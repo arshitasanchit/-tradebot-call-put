@@ -30,9 +30,18 @@ class SmartExitStrategy(ConfluenceStrategy):
         self._last_day: Optional[object] = None
         self.last_adx: Optional[float] = None
         self.event_kind: str = "normal"
+        self.vol_rising: bool = False
+        self.vol_dry: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
+        self.vol_rising = False
+        self.vol_dry = False
+        if len(bars) >= 3:
+            vols = [b.volume for b in bars[-21:-1]]
+            avg_vol = sum(vols) / len(vols) if vols else 0.0
+            self.vol_rising = bars[-1].volume > bars[-2].volume
+            self.vol_dry = bool(avg_vol > 0 and bars[-1].volume < 0.7 * avg_vol)
         if bars and self.config.event_days:
             day_str = bars[-1].timestamp.strftime("%Y-%m-%d")
             self.event_kind = "event_day" if day_str in self.config.event_days else "normal"

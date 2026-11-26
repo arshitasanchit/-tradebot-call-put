@@ -166,3 +166,23 @@ def test_event_day_sizing_boost():
     strat.event_kind = "normal"
     normal = risk.position_size(1.0)
     assert boosted == max(1, int(normal * 1.5))
+
+
+def test_volume_sizing_mults():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat,
+                               vol_rising_mult=2.0, vol_dry_mult=0.5)
+    strat.last_adx = 27.0
+    strat.vol_rising = True
+    strat.vol_dry = False
+    rising = risk.position_size(1.0)
+    strat.vol_rising = False
+    strat.vol_dry = True
+    dry = risk.position_size(1.0)
+    strat.vol_rising = False
+    strat.vol_dry = False
+    normal = risk.position_size(1.0)
+    assert rising == normal * 2
+    assert dry == max(1, int(normal * 0.5))

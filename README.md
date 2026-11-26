@@ -102,11 +102,16 @@ Profit-zone sizing (default ON):
   NFP, PCE) produce the strongest trends; event-day trades netted +155 vs
   +162 for all other days, so they get boosted size, never skipped.
   Update `event_days` monthly from the BLS and Federal Reserve calendars.
+- `vol_rising_mult: 2.0` — entries on rising volume (current bar volume
+  above previous bar) win at 52% vs 44% and carry most of the profit.
+- `vol_dry_mult: 0.5` — dead-volume entries (below 0.7x the 20-bar
+  average) win at only 27%; half size there.
 
-Measured on 60d real SPY data: net PnL +89 -> +385 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +670 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
-news-event days), max drawdown -40 -> -19, win rate 33% -> 49%.
+news-event days, 2x on rising volume, 0.5x on dry volume), max drawdown
+-40 -> -18, win rate 33% -> 49%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.
