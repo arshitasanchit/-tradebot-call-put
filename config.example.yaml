@@ -11,6 +11,8 @@ strategy:
   trend_adx_min: 20.0
   trend_require_macd: true
   skip_first_bar: true
+  rsi_block_hi: 75.0
+  rsi_block_lo: 25.0
 
 risk:
   adaptive_sizing: true

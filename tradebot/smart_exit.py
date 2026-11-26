@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Optional
 
 from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
-from tradebot.indicators import adx, macd_hist
+from tradebot.indicators import adx, macd_hist, rsi
 from tradebot.strategy import Position
 
 
@@ -18,6 +18,8 @@ class SmartExitConfig(ConfluenceConfig):
     trend_adx_min: float = 0.0
     trend_require_macd: bool = False
     skip_first_bar: bool = False
+    rsi_block_hi: float = 0.0
+    rsi_block_lo: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -49,6 +51,13 @@ class SmartExitStrategy(ConfluenceStrategy):
                 return None
             if direction.value == "put" and hist >= 0:
                 return None
+        if self.config.rsi_block_hi > 0 or self.config.rsi_block_lo > 0:
+            value = rsi([b.close for b in bars])
+            if value is not None:
+                if direction.value == "call" and self.config.rsi_block_hi > 0 and value > self.config.rsi_block_hi:
+                    return None
+                if direction.value == "put" and self.config.rsi_block_lo > 0 and value < self.config.rsi_block_lo:
+                    return None
         return direction
 
     def should_exit(self, position: Position, bars: List, current_premium: float) -> Optional[str]:

@@ -63,6 +63,8 @@ def main():
                     trend_adx_min=strat_cfg.get("trend_adx_min", 0.0),
                     trend_require_macd=strat_cfg.get("trend_require_macd", False),
                     skip_first_bar=strat_cfg.get("skip_first_bar", False),
+                    rsi_block_hi=strat_cfg.get("rsi_block_hi", 75.0),
+                    rsi_block_lo=strat_cfg.get("rsi_block_lo", 25.0),
                 )
             )
             logging.getLogger("tradebot").info(

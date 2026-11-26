@@ -121,3 +121,20 @@ def macd_hist(closes: List[float]) -> Optional[float]:
     if sig is None or sig[-1] is None or sig[-2] is None or len(pairs) < 2:
         return None
     return (pairs[-1] - sig[-1]) - (pairs[-2] - sig[-2])
+
+
+def rsi(closes: List[float], period: int = 14) -> Optional[float]:
+    values = list(closes)
+    if len(values) < period + 1:
+        return None
+    gains = 0.0
+    losses = 0.0
+    for i in range(len(values) - period, len(values)):
+        diff = values[i] - values[i - 1]
+        if diff > 0:
+            gains += diff
+        else:
+            losses -= diff
+    if losses == 0:
+        return 100.0
+    return 100.0 - 100.0 / (1.0 + gains / losses)

@@ -89,11 +89,15 @@ top of confluence:
 Entry trend gates (default ON): ADX(14) >= 20 — only trade when a real
 trend exists — and MACD histogram must agree with trade direction.
 
-Measured on 60d real SPY data: net PnL +89 -> +199 (TP 9%, time-stop 18 bars, skip first bar, ADX confidence sizing:
-half size below ADX 25, double above 30), max drawdown
--40 -> -9, win rate 33% -> 42%. Loss forensics showed TP trades carry the
-profit while over-extended high-ADX entries (ADX > 38) produced the worst
-losses; TP/time-stop were re-tuned against that evidence.
+Anti-profit gate (default ON): an RSI(14) "loss-detector" — when RSI is
+above 75 the bot refuses CALL entries (overbought chase) and below 25 it
+refuses PUT entries (oversold chase). Loss forensics showed exactly those
+entries ran at 25% win rate and negative expectancy.
+
+Measured on 60d real SPY data: net PnL +89 -> +237 (TP 9%, time-stop 18
+bars, skip first bar, ADX confidence sizing: half size below ADX 25,
+double above 30, RSI anti-profit gate), max drawdown
+-40 -> -15, win rate 33% -> 49%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

@@ -1,5 +1,6 @@
 from datetime import datetime, timedelta, timezone
 
+from tradebot.indicators import Bar
 from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
 from tradebot.strategy import Direction, Position
 
@@ -112,3 +113,28 @@ def test_adaptive_sizing_scales_with_adx():
     assert weak < strong
     assert weak == max(1, int(mid * 0.5))
     assert strong == mid * 2
+
+
+def test_rsi_block_rejects_chase_entries():
+    from tradebot.indicators import rsi
+
+    assert rsi([float(i) for i in range(1, 20)]) == 100.0
+    assert rsi([float(i) for i in range(20, 1, -1)]) == 0.0
+    assert rsi([1.0] * 5) is None
+
+    base = datetime(2024, 1, 2, 9, 30)
+    rising = [
+        Bar(timestamp=base + timedelta(minutes=3 * i),
+            open=100 + i * 0.5, high=100.6 + i * 0.5, low=99.4 + i * 0.5,
+            close=100.3 + i * 0.5, volume=1000)
+        for i in range(40)
+    ]
+    strat = SmartExitStrategy(SmartExitConfig(rsi_block_hi=75.0, rsi_block_lo=25.0))
+    blocked = 0
+    for i in range(15, 40):
+        if strat.entry_signal(rising[: i + 1]) is None:
+            blocked += 1
+    assert blocked == 25
+    open_strat = SmartExitStrategy(SmartExitConfig(rsi_block_hi=0.0, rsi_block_lo=0.0))
+    open_strat.entry_signal(rising)
+    assert open_strat.last_adx is not None
