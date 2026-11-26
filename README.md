@@ -76,6 +76,21 @@ bot = KiteBroker(underlying="NIFTY")
 bot.connect(api_key="...", access_token="...")
 ```
 
+## Smart exit (baked from backtest experiments)
+
+Real-data experiments (60d SPY) showed entry filters barely move win rate,
+but exit tuning improves results. `smart_exit: true` (default ON) layers on
+top of confluence:
+
+- **take-profit**: book at +10% premium instead of waiting for EMA breach
+- **time-stop**: exit a dead trade after 12 bars without +2% gain
+- optional **trailing stop** (`smart_trail_arm_pct` / `smart_trail_give_pct`)
+
+Measured on 60d real SPY data: net PnL +89 -> +103, and dead trades exit
+12 bars (36 min) sooner. Win rate stays ~33% — the edge is the 3:1
+win/loss ratio, not win rate. No indicator combo reaches 80% win rate;
+anyone claiming that is selling something.
+
 ## Backtesting — test the strategy on past data first
 
 Before paper or live trading, replay historical bars through the exact same

@@ -5,6 +5,9 @@ strategy:
   exit_on_ema_breach: true
   confluence_mode: true
   max_confirmation_bars: 3
+  smart_exit: true
+  smart_tp_pct: 10.0
+  smart_time_stop_bars: 12
 
 risk:
   capital: 10000.0

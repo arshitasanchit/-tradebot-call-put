@@ -10,6 +10,7 @@ from tradebot.broker.paper import PaperBroker
 from tradebot.risk import RiskConfig, RiskManager
 from tradebot.runner import Runner
 from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
+from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
 from tradebot.strategy import Strategy, StrategyConfig
 
 
@@ -49,16 +50,35 @@ def main():
         exit_on_ema_breach=strat_cfg["exit_on_ema_breach"],
     )
     if strat_cfg.get("confluence_mode"):
-        strategy = ConfluenceStrategy(
-            ConfluenceConfig(
-                **common,
-                max_confirmation_bars=strat_cfg.get("max_confirmation_bars", 3),
+        if strat_cfg.get("smart_exit"):
+            strategy = SmartExitStrategy(
+                SmartExitConfig(
+                    **common,
+                    max_confirmation_bars=strat_cfg.get("max_confirmation_bars", 3),
+                    tp_pct=strat_cfg.get("smart_tp_pct", 10.0),
+                    trail_arm_pct=strat_cfg.get("smart_trail_arm_pct", 0.0),
+                    trail_give_pct=strat_cfg.get("smart_trail_give_pct", 0.0),
+                    time_stop_bars=strat_cfg.get("smart_time_stop_bars", 12),
+                    time_stop_min_gain_pct=strat_cfg.get("smart_time_stop_min_gain_pct", 2.0),
+                )
             )
-        )
-        logging.getLogger("tradebot").info(
-            "confluence mode: trade only when EMA9/VWAP cross and EMA-close confirmation agree within %d bars",
-            strat_cfg.get("max_confirmation_bars", 3),
-        )
+            logging.getLogger("tradebot").info(
+                "confluence + smart exit: TP +%.0f%%, stop -%.0f%%, time-stop %d bars",
+                strat_cfg.get("smart_tp_pct", 10.0),
+                strat_cfg.get("stop_loss_pct", 27.0),
+                strat_cfg.get("smart_time_stop_bars", 12),
+            )
+        else:
+            strategy = ConfluenceStrategy(
+                ConfluenceConfig(
+                    **common,
+                    max_confirmation_bars=strat_cfg.get("max_confirmation_bars", 3),
+                )
+            )
+            logging.getLogger("tradebot").info(
+                "confluence mode: trade only when EMA9/VWAP cross and EMA-close confirmation agree within %d bars",
+                strat_cfg.get("max_confirmation_bars", 3),
+            )
     else:
         strategy = Strategy(StrategyConfig(**common))
     risk = RiskManager(
