@@ -8,6 +8,8 @@ strategy:
   smart_exit: true
   smart_tp_pct: 10.0
   smart_time_stop_bars: 12
+  trend_adx_min: 20.0
+  trend_require_macd: true
 
 risk:
   capital: 10000.0

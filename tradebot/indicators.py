@@ -84,3 +84,40 @@ def detect_cross(ema_series: List[Optional[float]], vwap_series: List[Optional[f
     if prev_diff >= 0 and curr_diff < 0:
         return "cross_down"
     return None
+
+
+def adx(bars: List[Bar], period: int = 14) -> Optional[float]:
+    if len(bars) < period * 2:
+        return None
+    trs, plus_dm, minus_dm = [], [], []
+    for i in range(1, len(bars)):
+        h, l, pc = bars[i].high, bars[i].low, bars[i - 1].close
+        trs.append(max(h - l, abs(h - pc), abs(l - pc)))
+        up, dn = h - bars[i - 1].high, bars[i - 1].low - l
+        plus_dm.append(up if up > dn and up > 0 else 0.0)
+        minus_dm.append(dn if dn > up and dn > 0 else 0.0)
+    tr = sum(trs[-period:]) / period
+    pdm = sum(plus_dm[-period:]) / period
+    mdm = sum(minus_dm[-period:]) / period
+    if tr <= 0:
+        return None
+    pdi = 100 * pdm / tr
+    mdi = 100 * mdm / tr
+    denom = pdi + mdi
+    if denom <= 0:
+        return None
+    return 100 * abs(pdi - mdi) / denom
+
+
+def macd_hist(closes: List[float]) -> Optional[float]:
+    e12 = ema(closes, 12)
+    e26 = ema(closes, 26)
+    if e12 is None or e26 is None:
+        return None
+    pairs = [a - b for a, b in zip(e12, e26) if a is not None and b is not None]
+    if len(pairs) < 11:
+        return None
+    sig = ema(pairs, 9)
+    if sig is None or sig[-1] is None or sig[-2] is None or len(pairs) < 2:
+        return None
+    return (pairs[-1] - sig[-1]) - (pairs[-2] - sig[-2])

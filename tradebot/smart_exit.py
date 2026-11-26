@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Optional
 
 from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
+from tradebot.indicators import adx, macd_hist
 from tradebot.strategy import Position
 
 
@@ -14,12 +15,32 @@ class SmartExitConfig(ConfluenceConfig):
     trail_give_pct: float = 0.0
     time_stop_bars: int = 12
     time_stop_min_gain_pct: float = 2.0
+    trend_adx_min: float = 0.0
+    trend_require_macd: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
     def __init__(self, config: SmartExitConfig):
         super().__init__(config)
         self._exit_state: Dict[str, Dict] = {}
+
+    def entry_signal(self, bars: List) -> Optional[object]:
+        direction = super().entry_signal(bars)
+        if direction is None:
+            return None
+        if self.config.trend_adx_min > 0:
+            value = adx(bars)
+            if value is None or value < self.config.trend_adx_min:
+                return None
+        if self.config.trend_require_macd:
+            hist = macd_hist([b.close for b in bars])
+            if hist is None:
+                return None
+            if direction.value == "call" and hist <= 0:
+                return None
+            if direction.value == "put" and hist >= 0:
+                return None
+        return direction
 
     def should_exit(self, position: Position, bars: List, current_premium: float) -> Optional[str]:
         st = self._exit_state.setdefault(position.contract, {"peak": position.entry_premium, "bars": 0})

@@ -51,3 +51,27 @@ def test_trailing_exit():
     assert strat.should_exit(pos, _bars(), 1.10) is None
     assert strat.should_exit(pos, _bars(), 1.12) is None
     assert strat.should_exit(pos, _bars(), 1.07) == "trail_exit"
+
+
+def test_adx_gate_blocks_weak_trend():
+    from tradebot.indicators import Bar
+
+    strat = SmartExitStrategy(SmartExitConfig(trend_adx_min=99.0))
+    bars = [
+        Bar(timestamp=datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc) + timedelta(minutes=3 * i),
+            open=100, high=100.1, low=99.9, close=100, volume=1000)
+        for i in range(40)
+    ]
+    assert strat.entry_signal(bars) is None
+
+
+def test_macd_gate_blocks_counter_momentum():
+    from tradebot.indicators import Bar
+
+    strat = SmartExitStrategy(SmartExitConfig(trend_require_macd=True))
+    bars = [
+        Bar(timestamp=datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc) + timedelta(minutes=3 * i),
+            open=100 - i * 0.5, high=100.5 - i * 0.5, low=99.5 - i * 0.5, close=100 - i * 0.5, volume=1000)
+        for i in range(40)
+    ]
+    assert strat.entry_signal(bars) is None

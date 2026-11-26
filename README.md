@@ -86,10 +86,14 @@ top of confluence:
 - **time-stop**: exit a dead trade after 12 bars without +2% gain
 - optional **trailing stop** (`smart_trail_arm_pct` / `smart_trail_give_pct`)
 
-Measured on 60d real SPY data: net PnL +89 -> +103, and dead trades exit
-12 bars (36 min) sooner. Win rate stays ~33% — the edge is the 3:1
-win/loss ratio, not win rate. No indicator combo reaches 80% win rate;
-anyone claiming that is selling something.
+Entry trend gates (default ON): ADX(14) >= 20 — only trade when a real
+trend exists — and MACD histogram must agree with trade direction.
+
+Measured on 60d real SPY data: net PnL +89 -> +129, max drawdown
+-40 -> -9, win rate 33% -> 41%. Dead trades exit 12 bars (36 min) sooner.
+The edge is the win/loss ratio plus trend filtering, not win rate. No
+indicator combo reaches 80% win rate; anyone claiming that is selling
+something.
 
 ## Backtesting — test the strategy on past data first
 
