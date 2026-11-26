@@ -46,6 +46,9 @@ class DualBroker(Broker):
         primary_result = self.primary.buy_option(contract, qty, premium)
         direction = direction or Direction.CALL
         mirror_map: Dict[int, str] = {}
+        if not primary_result.filled:
+            log.warning("primary buy failed for %s, skipping mirrors", contract)
+            return primary_result
         for i, mirror in enumerate(self.mirrors):
             try:
                 mirror_contract = mirror.pick_contract(self.symbol, direction)

@@ -89,3 +89,88 @@ def test_api_server_token_auth():
         assert j.loads(urllib.request.urlopen(req, timeout=3).read())["symbol"] == "SPY"
     finally:
         api.stop()
+
+
+def test_alpaca_canceled_order_not_filled():
+    from tradebot.broker.alpaca import AlpacaBroker
+
+    class FakeResp:
+        def __init__(self, payload):
+            self.payload = payload
+
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return self.payload
+
+    broker = AlpacaBroker.__new__(AlpacaBroker)
+    broker.mode = "paper"
+    broker.underlying = "SPY"
+
+    class FakeSession:
+        def __init__(self, payloads):
+            self.payloads = payloads
+            self.calls = 0
+
+        def get(self, *args, **kwargs):
+            p = self.payloads[min(self.calls, len(self.payloads) - 1)]
+            self.calls += 1
+            return FakeResp(p)
+
+    broker.session = FakeSession([{"status": "canceled"}])
+    assert broker._wait_fill_price("o1", "SPY260116C00500000") is None
+    broker.session = FakeSession([{"status": "rejected"}])
+    assert broker._wait_fill_price("o2", "SPY260116C00500000") is None
+    broker.session = FakeSession([{"status": "expired"}])
+    assert broker._wait_fill_price("o3", "SPY260116C00500000") is None
+    broker.session = FakeSession([{"status": "new"}, {"status": "filled", "filled_avg_price": "1.25"}])
+    assert broker._wait_fill_price("o4", "SPY260116C00500000") == 1.25
+
+
+def test_alpaca_buy_sell_return_not_filled_on_failure():
+    from tradebot.broker.alpaca import AlpacaBroker
+
+    class FakeResp:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"status": "rejected", "id": "x"}
+
+    broker = AlpacaBroker.__new__(AlpacaBroker)
+    broker.mode = "paper"
+    broker.underlying = "SPY"
+    class S:
+        def post(self, *a, **k):
+            return FakeResp()
+
+        def get(self, *a, **k):
+            return FakeResp()
+
+    broker.session = S()
+    res = broker.buy_option("SPY260116C00500000", 1, 1.0)
+    assert res.filled is False and res.premium == 0.0
+    res = broker.sell_option("SPY260116C00500000", 1)
+    assert res.filled is False and res.premium == 0.0
+
+
+def test_persist_state_atomic(tmp_path):
+    from tradebot.risk import RiskManager
+    from tradebot.runner import Runner
+
+    class DummyBroker:
+        pass
+
+    class DummyStrategy:
+        pass
+
+    state_path = tmp_path / "state.json"
+    runner = Runner(DummyBroker(), DummyStrategy(), RiskManager(RiskConfig()), "SPY", "2026-01-16",
+                    state_path=str(state_path))
+    runner.current_day = "2026-01-05"
+    runner.persist_state()
+    import json as _json
+    assert _json.loads(state_path.read_text())["current_day"] == "2026-01-05"
+    leftovers = [p for p in tmp_path.iterdir() if p.suffix == ".tmp"]
+    assert leftovers == []

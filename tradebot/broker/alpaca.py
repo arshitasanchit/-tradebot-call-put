@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import logging
 import os
 import time
 from datetime import datetime, timedelta, timezone
@@ -10,6 +11,8 @@ import requests
 from tradebot.broker.base import Broker, OrderResult, Quote
 from tradebot.indicators import filter_closed_bars
 from tradebot.strategy import Direction, Position
+
+log = logging.getLogger("tradebot")
 
 
 class AlpacaBroker(Broker):
@@ -145,26 +148,36 @@ class AlpacaBroker(Broker):
         resp.raise_for_status()
         return resp.json()["id"]
 
-    def _wait_fill_price(self, order_id: str, contract: str, timeout_s: float = 6.0) -> float:
+    TERMINAL_FAILURE_STATES = frozenset({"canceled", "cancelled", "rejected", "expired"})
+
+    def _wait_fill_price(self, order_id: str, contract: str, timeout_s: float = 6.0) -> Optional[float]:
         deadline = time.time() + timeout_s
         while time.time() < deadline:
             resp = self.session.get(f"{self.BASE[self.mode]}/orders/{order_id}", timeout=10)
             resp.raise_for_status()
             order = resp.json()
-            if order.get("status") == "filled" and order.get("filled_avg_price"):
+            status = str(order.get("status", "")).lower()
+            if status in self.TERMINAL_FAILURE_STATES:
+                log.error("order %s for %s ended in status=%s, treating as not filled", order_id, contract, status)
+                return None
+            if status == "filled" and order.get("filled_avg_price"):
                 return float(order["filled_avg_price"])
             time.sleep(0.5)
-        quote = self.get_option_premium(contract)
-        return quote.premium
+        log.error("order %s for %s not filled within %.1fs, treating as not filled", order_id, contract, timeout_s)
+        return None
 
     def buy_option(self, contract: str, qty: int, premium: float, direction=None) -> OrderResult:
         order_id = self._submit_option_order(contract, qty, "buy")
         fill_price = self._wait_fill_price(order_id, contract)
-        return OrderResult(filled=True, qty=qty, premium=fill_price or premium, contract=contract)
+        if fill_price is None:
+            return OrderResult(filled=False, qty=qty, premium=0.0, contract=contract)
+        return OrderResult(filled=True, qty=qty, premium=fill_price, contract=contract)
 
     def sell_option(self, contract: str, qty: int) -> OrderResult:
         order_id = self._submit_option_order(contract, qty, "sell")
         fill_price = self._wait_fill_price(order_id, contract)
+        if fill_price is None:
+            return OrderResult(filled=False, qty=qty, premium=0.0, contract=contract)
         return OrderResult(filled=True, qty=qty, premium=fill_price, contract=contract)
 
     def open_position(self, expected_contract: Optional[str] = None) -> Optional[Position]:

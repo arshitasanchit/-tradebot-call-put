@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 import logging
+import os
+import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
@@ -82,7 +84,19 @@ class Runner:
                 "contract": self._position.contract,
             }
         try:
-            self.state_path.write_text(json.dumps(data))
+            fd, tmp_name = tempfile.mkstemp(
+                dir=str(self.state_path.parent), prefix=self.state_path.name, suffix=".tmp"
+            )
+            try:
+                with os.fdopen(fd, "w") as fh:
+                    fh.write(json.dumps(data))
+                os.replace(tmp_name, self.state_path)
+            except Exception:
+                try:
+                    os.unlink(tmp_name)
+                except OSError:
+                    pass
+                raise
         except Exception:
             log.exception("failed to persist state")
 
