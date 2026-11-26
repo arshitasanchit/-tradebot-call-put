@@ -3,12 +3,15 @@ from __future__ import annotations
 import json
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import parse_qs, urlparse
 
 
 class ApiServer:
-    def __init__(self, runner, port: int = 8080):
+    def __init__(self, runner, port: int = 8080, host: str = "127.0.0.1", token: str = ""):
         self.runner = runner
         self.port = port
+        self.host = host
+        self.token = token
         self.httpd = None
         self.thread = None
 
@@ -48,14 +51,26 @@ class ApiServer:
             self.end_headers()
             self.wfile.write(body)
 
+        def _authorized(self) -> bool:
+            if not self.api.token:
+                return True
+            if self.headers.get("X-Api-Token") == self.api.token:
+                return True
+            qs = parse_qs(urlparse(self.path).query)
+            return qs.get("token", [""])[0] == self.api.token
+
         def do_GET(self):
-            if self.path == "/status":
+            if not self._authorized():
+                self._send(401, {"error": "unauthorized"})
+            elif urlparse(self.path).path == "/status":
                 self._send(200, self.api.snapshot())
             else:
                 self._send(404, {"error": "not found"})
 
         def do_POST(self):
-            if self.path == "/stop":
+            if not self._authorized():
+                self._send(401, {"error": "unauthorized"})
+            elif urlparse(self.path).path == "/stop":
                 self.api.runner.stopped = True
                 self._send(200, {"ok": True, "status": "stopping"})
             else:
@@ -63,7 +78,7 @@ class ApiServer:
 
     def start(self) -> None:
         Handler = type("H", (self.Handler,), {"api": self})
-        self.httpd = ThreadingHTTPServer(("0.0.0.0", self.port), Handler)
+        self.httpd = ThreadingHTTPServer((self.host, self.port), Handler)
         self.thread = threading.Thread(target=self.httpd.serve_forever, daemon=True)
         self.thread.start()
 

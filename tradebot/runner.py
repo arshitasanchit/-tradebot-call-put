@@ -110,7 +110,7 @@ class Runner:
 
     def step(self) -> Optional[str]:
         self._roll_day()
-        new_bars = self.broker.get_bars(self.symbol, "3Min", 120)
+        new_bars = self.broker.get_bars(self.symbol, "3Min", 500)
         if not new_bars:
             return None
         if (
@@ -121,15 +121,20 @@ class Runner:
             return None
         self.bars = new_bars
 
-        self._position = self.broker.open_position()
+        expected = self._position.contract if self._position else None
+        self._position = self.broker.open_position(expected_contract=expected)
         position = self._position
         if position:
             quote = self.broker.get_option_premium(position.contract)
-            reason = self.strategy.should_exit(position, self.bars, quote.premium)
-            if reason and quote.premium > 0:
+            if quote.premium > 0:
+                reason = self.strategy.should_exit(position, self.bars, quote.premium)
+            else:
+                log.warning("premium unavailable for %s, checking EMA-breach only", position.contract)
+                reason = self.strategy.ema_breach_only(position, self.bars)
+            if reason:
                 result = self.broker.sell_option(position.contract, position.qty)
                 if result.filled:
-                    pnl = (result.premium - position.entry_premium) * 100 * position.qty
+                    pnl = (result.premium - position.entry_premium) * self.risk.config.option_multiplier * position.qty
                     self.risk.record_trade_close(pnl)
                     log.info(
                         "EXIT %s %s reason=%s qty=%d entry=%.2f exit=%.2f pnl=%.2f daily_pnl=%.2f",
@@ -162,7 +167,7 @@ class Runner:
 
         result = self.broker.buy_option(contract, qty, quote.premium, direction=direction)
         if result.filled:
-            self._position = self.broker.open_position()
+            self._position = self.broker.open_position(expected_contract=contract)
             self.persist_state()
             log.info(
                 "ENTRY BUY %s contract=%s qty=%d premium=%.2f",

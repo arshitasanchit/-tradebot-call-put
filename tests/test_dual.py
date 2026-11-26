@@ -47,7 +47,7 @@ class FakeLiveBroker(Broker):
         self.position = None
         return OrderResult(filled=True, qty=qty, premium=1.0, contract=contract)
 
-    def open_position(self):
+    def open_position(self, expected_contract=None):
         return self.position
 
 

@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Iterable, List, Optional
 
 
@@ -35,8 +35,20 @@ def ema(values: Iterable[float], period: int) -> List[Optional[float]]:
 
 
 def session_key(ts: datetime) -> str:
-    dt = ts.astimezone(timezone.utc) if ts.tzinfo is None else ts
+    if ts.tzinfo is None:
+        dt = ts.replace(tzinfo=timezone.utc)
+    else:
+        dt = ts.astimezone(timezone.utc)
     return dt.strftime("%Y-%m-%d")
+
+
+def filter_closed_bars(bars: List[Bar], now: datetime, timeframe_minutes: int = 3) -> List[Bar]:
+    out = []
+    for bar in bars:
+        ts = bar.timestamp if bar.timestamp.tzinfo else bar.timestamp.replace(tzinfo=timezone.utc)
+        if ts + timedelta(minutes=timeframe_minutes) <= now:
+            out.append(bar)
+    return out
 
 
 def session_vwap(bars: List[Bar]) -> List[Optional[float]]:

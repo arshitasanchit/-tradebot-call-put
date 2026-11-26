@@ -49,6 +49,17 @@ class Strategy:
             return Direction.PUT
         return None
 
+    def ema_breach_only(self, position: Position, bars: List[Bar]) -> Optional[str]:
+        ema_val = self.ema_series(bars)[-1] if bars else None
+        if ema_val is None:
+            return None
+        close = bars[-1].close
+        if position.direction == Direction.CALL and close < ema_val:
+            return "ema_breach"
+        if position.direction == Direction.PUT and close > ema_val:
+            return "ema_breach"
+        return None
+
     def should_exit(self, position: Position, bars: List[Bar], current_premium: float) -> Optional[str]:
         if current_premium <= position.entry_premium * (1 - self.config.stop_loss_pct / 100.0):
             return "stop_loss"

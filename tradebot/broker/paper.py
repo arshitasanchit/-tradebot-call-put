@@ -84,5 +84,7 @@ class PaperBroker(Broker):
         self.position = None
         return OrderResult(filled=True, qty=qty, premium=quote.premium, contract=contract)
 
-    def open_position(self) -> Optional[Position]:
+    def open_position(self, expected_contract: Optional[str] = None) -> Optional[Position]:
+        if expected_contract and self.position and self.position.contract != expected_contract:
+            return None
         return self.position

@@ -47,5 +47,5 @@ class Broker(ABC):
         ...
 
     @abstractmethod
-    def open_position(self) -> Optional[Position]:
+    def open_position(self, expected_contract: Optional[str] = None) -> Optional[Position]:
         ...

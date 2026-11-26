@@ -212,3 +212,22 @@ strategy:
 Set `confluence_mode: false` for the original immediate-cross behavior. The
 confirmation filter typically reduces the number of trades (fewer fake-outs
 get through) — expect fewer entries than plain cross mode.
+
+## Security & correctness notes
+
+- Monitor API binds to `127.0.0.1` by default. For phone access from outside,
+  never open a public port without auth: start with
+  `python run.py --api-port 8080 --api-host 0.0.0.0 --api-token YOUR_LONG_TOKEN`
+  and in the Android app enter the URL as `http://IP:8080|YOUR_LONG_TOKEN`.
+  Better: keep loopback and use an SSH tunnel or reverse proxy with TLS.
+- Bars used for signals are **closed 3-minute bars only** — the in-progress bar
+  from the feed is discarded before any entry/exit decision.
+- Live option orders use `client_order_id: tradebot-*` and position sync only
+  adopts the contract the bot itself traded — manual positions in the same
+  account are never touched by the bot.
+- Exit P&L in live mode uses the actual order fill price (polled after
+  submission), not the initial quote.
+- If the option premium feed fails, EMA-breach exit still evaluates (P&L-only
+  stop is skipped until quotes recover) instead of freezing the position.
+- Option multiplier and stop-loss % are configurable (`market.option_multiplier`,
+  e.g. 75 for NIFTY) and used consistently in P&L and position sizing.

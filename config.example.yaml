@@ -20,6 +20,7 @@ market:
   timeframe: 3Min
   poll_seconds: 20
   state_file: state.json
+  option_multiplier: 100
 
 paper:
   starting_balance: 10000.0

@@ -1,12 +1,14 @@
 from __future__ import annotations
 
 import os
-from datetime import datetime
+import time
+from datetime import datetime, timedelta, timezone
 from typing import List, Optional
 
 import requests
 
 from tradebot.broker.base import Broker, OrderResult, Quote
+from tradebot.indicators import filter_closed_bars
 from tradebot.strategy import Direction, Position
 
 
@@ -39,6 +41,10 @@ class AlpacaBroker(Broker):
         resp.raise_for_status()
         return bool(resp.json().get("is_open", False))
 
+    @staticmethod
+    def _keep_closed(bars: List, timeframe_minutes: int = 3) -> List:
+        return filter_closed_bars(bars, datetime.now(timezone.utc), timeframe_minutes)
+
     def get_bars(self, symbol: str, timeframe: str = "3Min", limit: int = 100) -> List:
         tf_map = {"3Min": "3Min", "3min": "3Min", "1Min": "1Min", "5Min": "5Min"}
         tf = tf_map.get(timeframe, timeframe)
@@ -65,7 +71,7 @@ class AlpacaBroker(Broker):
                     },
                 )()
             )
-        return bars
+        return self._keep_closed(bars)
 
     def get_option_premium(self, contract: str) -> Quote:
         resp = self.session.get(
@@ -105,7 +111,13 @@ class AlpacaBroker(Broker):
         )
         resp.raise_for_status()
         contracts = resp.json().get("option_contracts", [])
-        best = min(contracts, key=lambda c: abs(float(c["strike_price"]) - spot), default=None)
+        near = [
+            c
+            for c in contracts
+            if abs(float(c["strike_price"]) - spot) <= spot * 0.02
+        ]
+        pool = near or contracts
+        best = min(pool, key=lambda c: abs(float(c["strike_price"]) - spot), default=None)
         if best is None:
             raise RuntimeError(f"No {cp} contracts found for {self.underlying} expiring {expiry}")
         return best["symbol"]
@@ -116,49 +128,58 @@ class AlpacaBroker(Broker):
             raise RuntimeError(f"No bars available for {self.underlying}")
         return bars[-1].close
 
-    def buy_option(self, contract: str, qty: int, premium: float, direction=None) -> OrderResult:
+    def _submit_option_order(self, contract: str, qty: int, side: str) -> str:
         resp = self.session.post(
             f"{self.BASE[self.mode]}/orders",
             json={
                 "symbol": contract,
                 "qty": str(qty),
-                "side": "buy",
+                "side": side,
                 "type": "market",
                 "time_in_force": "day",
                 "asset_class": "us_option",
+                "client_order_id": f"tradebot-{int(time.time() * 1000)}",
             },
             timeout=10,
         )
         resp.raise_for_status()
-        return OrderResult(filled=True, qty=qty, premium=premium, contract=contract)
+        return resp.json()["id"]
+
+    def _wait_fill_price(self, order_id: str, contract: str, timeout_s: float = 6.0) -> float:
+        deadline = time.time() + timeout_s
+        while time.time() < deadline:
+            resp = self.session.get(f"{self.BASE[self.mode]}/orders/{order_id}", timeout=10)
+            resp.raise_for_status()
+            order = resp.json()
+            if order.get("status") == "filled" and order.get("filled_avg_price"):
+                return float(order["filled_avg_price"])
+            time.sleep(0.5)
+        quote = self.get_option_premium(contract)
+        return quote.premium
+
+    def buy_option(self, contract: str, qty: int, premium: float, direction=None) -> OrderResult:
+        order_id = self._submit_option_order(contract, qty, "buy")
+        fill_price = self._wait_fill_price(order_id, contract)
+        return OrderResult(filled=True, qty=qty, premium=fill_price or premium, contract=contract)
 
     def sell_option(self, contract: str, qty: int) -> OrderResult:
-        resp = self.session.post(
-            f"{self.BASE[self.mode]}/orders",
-            json={
-                "symbol": contract,
-                "qty": str(qty),
-                "side": "sell",
-                "type": "market",
-                "time_in_force": "day",
-                "asset_class": "us_option",
-            },
-            timeout=10,
-        )
-        resp.raise_for_status()
-        return OrderResult(filled=True, qty=qty, premium=0.0, contract=contract)
+        order_id = self._submit_option_order(contract, qty, "sell")
+        fill_price = self._wait_fill_price(order_id, contract)
+        return OrderResult(filled=True, qty=qty, premium=fill_price, contract=contract)
 
-    def open_position(self) -> Optional[Position]:
+    def open_position(self, expected_contract: Optional[str] = None) -> Optional[Position]:
+        if not expected_contract:
+            return None
         resp = self.session.get(f"{self.BASE[self.mode]}/positions", timeout=10)
         resp.raise_for_status()
         for p in resp.json():
-            if not p.get("symbol"):
+            if p.get("symbol") != expected_contract:
                 continue
             side = p["symbol"].rsplit("-", 1)[-1]
             direction = Direction.CALL if side.startswith("C") else Direction.PUT
             return Position(
                 direction=direction,
-                entry_time=datetime.now(),
+                entry_time=datetime.now(timezone.utc),
                 entry_premium=float(p.get("avg_entry_price", 0.0)),
                 qty=int(float(p.get("qty", 0))),
                 contract=p["symbol"],

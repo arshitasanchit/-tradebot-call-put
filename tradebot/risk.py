@@ -13,6 +13,8 @@ class RiskConfig:
     daily_loss_cap_pct: float = 5.0
     max_trades_per_day: int = 10
     min_premium: float = 0.10
+    stop_loss_pct: float = 27.0
+    option_multiplier: int = 100
 
 
 @dataclass
@@ -46,7 +48,7 @@ class RiskManager:
         if premium < self.config.min_premium:
             return 0
         risk_budget = self.config.capital * self.config.risk_per_trade_pct / 100.0
-        stop_risk = premium * 100 * 0.30
+        stop_risk = premium * self.config.option_multiplier * self.config.stop_loss_pct / 100.0
         if stop_risk <= 0:
             return 0
         return max(1, int(risk_budget / stop_risk))

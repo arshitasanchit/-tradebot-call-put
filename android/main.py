@@ -75,6 +75,8 @@ class TradebotApp(App):
         root.add_widget(self.log)
 
         self.log_lines = []
+        self._server_text = "server: \u2014"
+        threading.Thread(target=self.server_loop, daemon=True).start()
         Clock.schedule_interval(self.refresh, 1.0)
         return root
 
@@ -99,7 +101,6 @@ class TradebotApp(App):
     def stop_demo(self, _):
         self.demo_running = False
         self.append_log("demo stopped")
-        self._sync_server()
 
     def demo_loop(self):
         while self.demo_running:
@@ -113,9 +114,6 @@ class TradebotApp(App):
             self.price = max(1.0, self.price + drift)
             bar = synth_bar(self.tick, self.price)
             self.bars.append(bar)
-            changed = self._pull_bars()
-            if not changed:
-                return
             position = self.broker.open_position()
             if position:
                 quote = self.broker.get_option_premium(position.contract)
@@ -136,27 +134,33 @@ class TradebotApp(App):
                     if result.filled:
                         self.append_log(f"ENTRY {direction.value.upper()} qty={qty}")
 
-    def _pull_bars(self):
-        if self.demo_started_at is None:
-            return False
-        needed = (datetime.now(timezone.utc) - self.demo_started_at).total_seconds() / 3
-        self.demo_bars = self.bars[-120:] if hasattr(self, "bars") else []
-        return True
+    def server_loop(self):
+        while True:
+            self._sync_server()
+            time.sleep(5)
 
     def _sync_server(self):
-        url = self.url_input.text.strip().rstrip("/")
-        if not url:
+        raw = self.url_input.text.strip()
+        if not raw:
+            self._server_text = "server: \u2014"
             return
+        url, token = (raw.split("|", 1) + [None])[:2] if "|" in raw else (raw, None)
+        url = url.rstrip("/")
         try:
-            data = json.loads(requests.get(f"{url}/status", timeout=3).text)
+            headers = {"X-Api-Token": token} if token else {}
+            res = requests.get(f"{url}/status", timeout=3, headers=headers)
+            if res.status_code == 401:
+                self._server_text = "server: unauthorized (token? use url|token)"
+                return
+            data = res.json()
             pos = data.get("position")
-            self.server_status.text = (
+            self._server_text = (
                 f"server: {data.get('symbol')} {data.get('broker')} | "
                 f"{'OPEN ' + pos['direction'] + ' x' + str(pos['qty']) if pos else 'flat'} | "
                 f"pnl {data.get('daily_pnl')}"
             )
         except Exception:
-            self.server_status.text = "server: unreachable"
+            self._server_text = "server: unreachable"
 
     def refresh(self, _):
         with self.lock:
@@ -168,7 +172,7 @@ class TradebotApp(App):
             self.pnl.text = (
                 f"pnl: {self.risk.state.daily_pnl:+.2f} | trades: {self.risk.state.trades_today}"
             )
-        self._sync_server()
+        self.server_status.text = self._server_text
 
 
 if __name__ == "__main__":

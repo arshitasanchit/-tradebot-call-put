@@ -74,5 +74,5 @@ class DualBroker(Broker):
                 continue
         return primary_result
 
-    def open_position(self) -> Optional[Position]:
-        return self.primary.open_position()
+    def open_position(self, expected_contract: Optional[str] = None) -> Optional[Position]:
+        return self.primary.open_position(expected_contract=expected_contract)

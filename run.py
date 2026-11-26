@@ -31,6 +31,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", default="config.example.yaml")
     parser.add_argument("--api-port", type=int, default=0, help="serve monitor API on this port")
+    parser.add_argument("--api-host", default="127.0.0.1", help="monitor API bind host (keep loopback unless protected)")
+    parser.add_argument("--api-token", default="", help="optional auth token for the monitor API")
     args = parser.parse_args()
 
     logging.basicConfig(
@@ -66,6 +68,8 @@ def main():
             daily_loss_cap_pct=cfg["risk"]["daily_loss_cap_pct"],
             max_trades_per_day=cfg["risk"]["max_trades_per_day"],
             min_premium=cfg["risk"]["min_premium"],
+            stop_loss_pct=cfg["strategy"]["stop_loss_pct"],
+            option_multiplier=int(cfg.get("market", {}).get("option_multiplier", 100)),
         )
     )
 
@@ -117,7 +121,7 @@ def main():
     if args.api_port:
         from tradebot.api_server import ApiServer
 
-        api = ApiServer(runner, port=args.api_port)
+        api = ApiServer(runner, port=args.api_port, host=args.api_host, token=args.api_token)
         api.start()
         logging.getLogger("tradebot").info("monitor API on port %d", args.api_port)
     runner.run_forever()
