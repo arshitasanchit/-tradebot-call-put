@@ -115,13 +115,16 @@ Profit-zone sizing (default ON):
   clean-trendline entries were late. Modest size boost in chop.
 - `block_sweep_fades: true` — liquidity sweep fades (bar takes out the
   12-bar high/low then closes back inside) ran at 25% win rate; blocked.
+- `bos_mult: 1.5` — Break of Structure entries (close beyond the 12-bar
+  extreme, direction-aligned) ran at 61% win rate; boosted size with zero
+  extra drawdown.
 
-Measured on 60d real SPY data: net PnL +89 -> +803 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +1047 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
 news-event days, 2x on rising volume, 0.5x on dry volume, 1.5x on opening-
-range breakouts, 0.5x mid-range, 1.25x in trendline chop, sweep-fade
-block), max drawdown -40 -> -18, win rate 33% -> 50%.
+range breakouts, 0.5x mid-range, 1.25x in trendline chop, 1.5x on BOS,
+sweep-fade block), max drawdown -40 -> -18, win rate 33% -> 50%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

@@ -112,6 +112,7 @@ def main():
             or_break_mult=cfg["risk"].get("or_break_mult", 1.0),
             range_middle_mult=cfg["risk"].get("range_middle_mult", 1.0),
             chop_mult=cfg["risk"].get("chop_mult", 1.0),
+            bos_mult=cfg["risk"].get("bos_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

@@ -229,3 +229,16 @@ def test_trend_r2_and_sweep_block():
     for i in range(len(bars) - 1):
         strat.entry_signal(bars[: i + 1])
     assert strat.entry_signal(bars) is None
+
+
+def test_bos_sizing_mult():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, bos_mult=1.5)
+    strat.last_adx = 27.0
+    strat.bos = True
+    boosted = risk.position_size(1.0)
+    strat.bos = False
+    normal = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 1.5))

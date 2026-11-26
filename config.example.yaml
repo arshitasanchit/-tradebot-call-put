@@ -32,6 +32,7 @@ risk:
   or_break_mult: 1.5
   range_middle_mult: 0.5
   chop_mult: 1.25
+  bos_mult: 1.5
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0
