@@ -55,10 +55,10 @@ def main():
                 SmartExitConfig(
                     **common,
                     max_confirmation_bars=strat_cfg.get("max_confirmation_bars", 3),
-                    tp_pct=strat_cfg.get("smart_tp_pct", 10.0),
+                    tp_pct=strat_cfg.get("smart_tp_pct", 9.0),
                     trail_arm_pct=strat_cfg.get("smart_trail_arm_pct", 0.0),
                     trail_give_pct=strat_cfg.get("smart_trail_give_pct", 0.0),
-                    time_stop_bars=strat_cfg.get("smart_time_stop_bars", 15),
+                    time_stop_bars=strat_cfg.get("smart_time_stop_bars", 18),
                     time_stop_min_gain_pct=strat_cfg.get("smart_time_stop_min_gain_pct", 2.0),
                     trend_adx_min=strat_cfg.get("trend_adx_min", 0.0),
                     trend_require_macd=strat_cfg.get("trend_require_macd", False),
@@ -67,9 +67,9 @@ def main():
             )
             logging.getLogger("tradebot").info(
                 "confluence + smart exit: TP +%.0f%%, stop -%.0f%%, time-stop %d bars",
-                strat_cfg.get("smart_tp_pct", 10.0),
+                strat_cfg.get("smart_tp_pct", 9.0),
                 strat_cfg.get("stop_loss_pct", 27.0),
-                strat_cfg.get("smart_time_stop_bars", 15),
+                strat_cfg.get("smart_time_stop_bars", 18),
             )
         else:
             strategy = ConfluenceStrategy(

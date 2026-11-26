@@ -82,16 +82,18 @@ Real-data experiments (60d SPY) showed entry filters barely move win rate,
 but exit tuning improves results. `smart_exit: true` (default ON) layers on
 top of confluence:
 
-- **take-profit**: book at +10% premium instead of waiting for EMA breach
-- **time-stop**: exit a dead trade after 12 bars without +2% gain
+- **take-profit**: book at +9% premium instead of waiting for EMA breach
+- **time-stop**: exit a dead trade after 18 bars without +2% gain
 - optional **trailing stop** (`smart_trail_arm_pct` / `smart_trail_give_pct`)
 
 Entry trend gates (default ON): ADX(14) >= 20 — only trade when a real
 trend exists — and MACD histogram must agree with trade direction.
 
-Measured on 60d real SPY data: net PnL +89 -> +185 (time-stop 15 bars + skip first bar + ADX confidence sizing:
+Measured on 60d real SPY data: net PnL +89 -> +199 (TP 9%, time-stop 18 bars, skip first bar, ADX confidence sizing:
 half size below ADX 25, double above 30), max drawdown
--40 -> -9, win rate 33% -> 42%. Dead trades exit 15 bars (45 min) sooner.
+-40 -> -9, win rate 33% -> 42%. Loss forensics showed TP trades carry the
+profit while over-extended high-ADX entries (ADX > 38) produced the worst
+losses; TP/time-stop were re-tuned against that evidence.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

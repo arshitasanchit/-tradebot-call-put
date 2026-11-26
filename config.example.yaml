@@ -6,8 +6,8 @@ strategy:
   confluence_mode: true
   max_confirmation_bars: 3
   smart_exit: true
-  smart_tp_pct: 10.0
-  smart_time_stop_bars: 15
+  smart_tp_pct: 9.0
+  smart_time_stop_bars: 18
   trend_adx_min: 20.0
   trend_require_macd: true
   skip_first_bar: true
