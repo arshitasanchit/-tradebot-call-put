@@ -13,9 +13,10 @@ android.permissions = INTERNET
 android.api = 33
 android.minapi = 24
 android.archs = arm64-v8a
+android.ndk = 25b
+p4a.branch = 2023.9.16
 android.allow_backup = True
 
 [buildozer]
 log_level = 2
 warn_on_root = 1
-android.ndk = 25b
