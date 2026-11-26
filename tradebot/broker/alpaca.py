@@ -116,7 +116,7 @@ class AlpacaBroker(Broker):
             raise RuntimeError(f"No bars available for {self.underlying}")
         return bars[-1].close
 
-    def buy_option(self, contract: str, qty: int, premium: float) -> OrderResult:
+    def buy_option(self, contract: str, qty: int, premium: float, direction=None) -> OrderResult:
         resp = self.session.post(
             f"{self.BASE[self.mode]}/orders",
             json={

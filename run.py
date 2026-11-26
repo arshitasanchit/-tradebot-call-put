@@ -1,9 +1,11 @@
 import argparse
 import logging
+import os
 
 import yaml
 
 from tradebot.broker.alpaca import AlpacaBroker
+from tradebot.broker.dual import DualBroker
 from tradebot.broker.paper import PaperBroker
 from tradebot.risk import RiskConfig, RiskManager
 from tradebot.runner import Runner
@@ -13,6 +15,15 @@ from tradebot.strategy import Strategy, StrategyConfig
 def load_config(path):
     with open(path) as f:
         return yaml.safe_load(f)
+
+
+def validate_live_mode(cfg):
+    mode = cfg.get("alpaca", {}).get("mode", "paper")
+    if mode == "live" and os.environ.get("TRADEBOT_CONFIRM_LIVE") != "yes":
+        raise RuntimeError(
+            "Real-money mode is set (alpaca.mode=live) but TRADEBOT_CONFIRM_LIVE is not 'yes'. "
+            "Real options trading can lose all invested capital. To enable, start with: TRADEBOT_CONFIRM_LIVE=yes"
+        )
 
 
 def main():
@@ -25,6 +36,7 @@ def main():
         format="%(asctime)s %(levelname)s %(name)s %(message)s",
     )
     cfg = load_config(args.config)
+    validate_live_mode(cfg)
 
     strategy = Strategy(
         StrategyConfig(
@@ -53,6 +65,24 @@ def main():
         )
     elif broker_name == "alpaca":
         broker = AlpacaBroker(mode=cfg["alpaca"]["mode"], underlying=market["symbol"])
+    elif broker_name == "dual":
+        primary = AlpacaBroker(mode=cfg["alpaca"]["mode"], underlying=market["symbol"])
+        mirrors = []
+        if cfg.get("dual", {}).get("paper_mirror", True):
+            mirrors.append(
+                PaperBroker(
+                    starting_balance=cfg["paper"]["starting_balance"],
+                    leverage_proxy=cfg["paper"]["leverage_proxy"],
+                    underlying=market["symbol"],
+                )
+            )
+        broker = DualBroker(primary=primary, mirrors=mirrors)
+        logging.getLogger("tradebot").info(
+            "dual mode: primary=%s mode=%s paper_mirror=%s",
+            type(primary).__name__,
+            cfg["alpaca"]["mode"],
+            bool(mirrors),
+        )
     elif broker_name == "kite":
         from tradebot.broker.kite import KiteBroker
 

@@ -98,6 +98,15 @@ class Runner:
             self.current_day = today
             self.persist_state()
 
+    def _pick_contract(self, direction) -> str:
+        picker = getattr(self.broker, "pick_atm_contract", None)
+        if picker is not None:
+            try:
+                return picker(self.expiry, direction)
+            except NotImplementedError:
+                log.info("ATM picker unavailable on %s, using pick_contract", type(self.broker).__name__)
+        return self.broker.pick_contract(self.symbol, direction)
+
     def step(self) -> Optional[str]:
         self._roll_day()
         new_bars = self.broker.get_bars(self.symbol, "3Min", 120)
@@ -143,17 +152,14 @@ class Runner:
             log.info("SKIPPED entry halted=%s", self.risk.state.halted_reason)
             return None
 
-        if hasattr(self.broker, "pick_atm_contract"):
-            contract = self.broker.pick_atm_contract(self.expiry, direction)
-        else:
-            contract = self.broker.pick_contract(self.symbol, direction)
+        contract = self._pick_contract(direction)
         quote = self.broker.get_option_premium(contract)
         qty = self.risk.position_size(quote.premium)
         if qty == 0 or quote.premium <= 0:
             log.info("SKIPPED entry premium=%.2f qty=%d", quote.premium, qty)
             return None
 
-        result = self.broker.buy_option(contract, qty, quote.premium)
+        result = self.broker.buy_option(contract, qty, quote.premium, direction=direction)
         if result.filled:
             self._position = self.broker.open_position()
             self.persist_state()

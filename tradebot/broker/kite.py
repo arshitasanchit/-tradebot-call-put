@@ -36,7 +36,7 @@ class KiteBroker(Broker):
     def pick_contract(self, symbol: str, direction: Direction) -> str:
         raise NotImplementedError("Connect Zerodha credentials first: bot.connect(api_key, access_token)")
 
-    def buy_option(self, contract: str, qty: int, premium: float) -> OrderResult:
+    def buy_option(self, contract: str, qty: int, premium: float, direction=None) -> OrderResult:
         raise NotImplementedError("Connect Zerodha credentials first: bot.connect(api_key, access_token)")
 
     def sell_option(self, contract: str, qty: int) -> OrderResult:

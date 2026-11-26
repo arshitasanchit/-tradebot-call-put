@@ -39,7 +39,7 @@ class Broker(ABC):
         ...
 
     @abstractmethod
-    def buy_option(self, contract: str, qty: int, premium: float) -> OrderResult:
+    def buy_option(self, contract: str, qty: int, premium: float, direction=None) -> OrderResult:
         ...
 
     @abstractmethod

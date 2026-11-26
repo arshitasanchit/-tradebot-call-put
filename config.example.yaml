@@ -25,3 +25,7 @@ paper:
 
 alpaca:
   mode: paper
+
+# Paper + real money side-by-side: set market.broker: dual
+# dual:
+#   paper_mirror: true

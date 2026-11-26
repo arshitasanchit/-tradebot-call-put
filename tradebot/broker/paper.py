@@ -61,7 +61,7 @@ class PaperBroker(Broker):
         self._contract_counter += 1
         return self._contract_for(direction)
 
-    def buy_option(self, contract: str, qty: int, premium: float) -> OrderResult:
+    def buy_option(self, contract: str, qty: int, premium: float, direction=None) -> OrderResult:
         cost = premium * 100 * qty
         if cost > self.balance:
             return OrderResult(filled=False, qty=0, premium=premium, contract=contract)

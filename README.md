@@ -152,3 +152,39 @@ or better, in a protected env file.
 - **India (NIFTY):** 9:15–15:30 IST on Zerodha.
 - If you want true 24/7 trading, that means crypto options (e.g., Deribit BTC/ETH)
   — a new adapter can be added to `tradebot/broker/`.
+
+## Paper + real money side-by-side (dual mode)
+
+Set `market.broker: dual` and the bot runs both at once on every signal:
+
+- **primary** = Alpaca (`alpaca.mode`: `paper` first, `live` later) — real orders
+- **paper mirror** = simulated fill of the exact same trade, for comparison
+
+```yaml
+market:
+  broker: dual
+  symbol: SPY
+  expiry: "YYYY-MM-DD"
+alpaca:
+  mode: paper
+```
+
+Dual mode with `alpaca.mode: paper` is also fully simulated — start there.
+Every entry/exit is logged with `MIRROR` lines so you can compare real vs
+simulated fills over time.
+
+### Switching on real money — safety gate
+
+Real-money mode (`alpaca.mode: live`) is blocked by default. The bot refuses
+to start until you explicitly opt in:
+
+```bash
+export TRADEBOT_CONFIRM_LIVE=yes
+```
+
+Plus a strict daily guard: `risk.daily_loss_cap_pct` (default 5%) halts all
+trading for the rest of the day once hit.
+
+Known limitation: after a restart, if the primary is mid_position, the paper
+mirror does not rebuild its shadow position for that trade — the comparison
+resumes from the next complete trade.
