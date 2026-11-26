@@ -6,11 +6,11 @@ source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 source.exclude_dirs = tests, .git, __pycache__
 version = 0.1.0
-requirements = python3,kivy==2.2.1,requests
+requirements = python3,kivy==2.1.0,requests
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
-android.api = 34
+android.api = 33
 android.minapi = 24
 android.archs = arm64-v8a
 android.allow_backup = True
@@ -18,3 +18,4 @@ android.allow_backup = True
 [buildozer]
 log_level = 2
 warn_on_root = 1
+android.ndk = 25b
