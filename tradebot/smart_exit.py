@@ -32,6 +32,8 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.event_kind: str = "normal"
         self.vol_rising: bool = False
         self.vol_dry: bool = False
+        self.or_break: bool = False
+        self.range_middle: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -74,7 +76,30 @@ class SmartExitStrategy(ConfluenceStrategy):
                     return None
                 if direction.value == "put" and self.config.rsi_block_lo > 0 and value < self.config.rsi_block_lo:
                     return None
+        self._behaviour_flags(bars, direction)
         return direction
+
+    def _behaviour_flags(self, bars: List, direction: object) -> None:
+        self.or_break = False
+        self.range_middle = False
+        if not bars:
+            return
+        day = bars[-1].timestamp.date()
+        dbars = [b for b in bars if b.timestamp.date() == day]
+        if len(dbars) < 7:
+            return
+        b = bars[-1]
+        dhigh = max(x.high for x in dbars)
+        dlow = min(x.low for x in dbars)
+        rng = dhigh - dlow
+        pos_in_range = (b.close - dlow) / rng if rng > 0 else 0.5
+        or_high = max(x.high for x in dbars[:6])
+        or_low = min(x.low for x in dbars[:6])
+        if direction.value == "call" and b.close > or_high:
+            self.or_break = True
+        elif direction.value == "put" and b.close < or_low:
+            self.or_break = True
+        self.range_middle = 0.35 <= pos_in_range <= 0.65
 
     def should_exit(self, position: Position, bars: List, current_premium: float) -> Optional[str]:
         st = self._exit_state.setdefault(position.contract, {"peak": position.entry_premium, "bars": 0})

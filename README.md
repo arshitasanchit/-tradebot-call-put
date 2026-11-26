@@ -106,12 +106,17 @@ Profit-zone sizing (default ON):
   above previous bar) win at 52% vs 44% and carry most of the profit.
 - `vol_dry_mult: 0.5` — dead-volume entries (below 0.7x the 20-bar
   average) win at only 27%; half size there.
+- `or_break_mult: 1.5` — entries breaking the first-30-minute opening
+  range in the trade direction win at 70%; boosted size.
+- `range_middle_mult: 0.5` — entries in the middle of the day's range
+  (35-65%) are chop; half size there.
 
-Measured on 60d real SPY data: net PnL +89 -> +670 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +676 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
-news-event days, 2x on rising volume, 0.5x on dry volume), max drawdown
--40 -> -18, win rate 33% -> 49%.
+news-event days, 2x on rising volume, 0.5x on dry volume, 1.5x on opening-
+range breakouts, 0.5x mid-range), max drawdown -40 -> -15, win rate
+33% -> 49%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

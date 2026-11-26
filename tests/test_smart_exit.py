@@ -186,3 +186,23 @@ def test_volume_sizing_mults():
     normal = risk.position_size(1.0)
     assert rising == normal * 2
     assert dry == max(1, int(normal * 0.5))
+
+
+def test_behaviour_sizing_mults():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat,
+                               or_break_mult=1.5, range_middle_mult=0.5)
+    strat.last_adx = 27.0
+    strat.or_break = True
+    strat.range_middle = False
+    orb = risk.position_size(1.0)
+    strat.or_break = False
+    strat.range_middle = True
+    mid = risk.position_size(1.0)
+    strat.or_break = False
+    strat.range_middle = False
+    normal = risk.position_size(1.0)
+    assert orb == max(1, int(normal * 1.5))
+    assert mid == max(1, int(normal * 0.5))

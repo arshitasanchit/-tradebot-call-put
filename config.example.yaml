@@ -28,6 +28,8 @@ risk:
   event_day_mult: 1.5
   vol_rising_mult: 2.0
   vol_dry_mult: 0.5
+  or_break_mult: 1.5
+  range_middle_mult: 0.5
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

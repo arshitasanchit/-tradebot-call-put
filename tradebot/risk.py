@@ -62,7 +62,7 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
@@ -73,6 +73,8 @@ class AdaptiveRiskManager(RiskManager):
         self.event_day_mult = event_day_mult
         self.vol_rising_mult = vol_rising_mult
         self.vol_dry_mult = vol_dry_mult
+        self.or_break_mult = or_break_mult
+        self.range_middle_mult = range_middle_mult
         self._last_trade_loss = False
 
     def record_trade_close(self, pnl: float) -> None:
@@ -94,4 +96,8 @@ class AdaptiveRiskManager(RiskManager):
             base = max(1, int(base * self.vol_rising_mult))
         if self.vol_dry_mult != 1.0 and getattr(self._strategy, "vol_dry", False):
             base = max(1, int(base * self.vol_dry_mult))
+        if self.or_break_mult != 1.0 and getattr(self._strategy, "or_break", False):
+            base = max(1, int(base * self.or_break_mult))
+        if self.range_middle_mult != 1.0 and getattr(self._strategy, "range_middle", False):
+            base = max(1, int(base * self.range_middle_mult))
         return base
