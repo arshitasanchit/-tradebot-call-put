@@ -285,3 +285,33 @@ def test_dead_zone_sizing_mult():
     strat.vap_dead = False
     live = risk.position_size(1.0)
     assert live == normal
+
+
+def test_high_vol_regime_flag():
+    from tradebot.indicators import Bar
+    from datetime import datetime, timedelta, timezone
+
+    t0 = datetime(2026, 1, 5, 14, 30, tzinfo=timezone.utc)
+    quiet = [Bar(timestamp=t0 + timedelta(minutes=3 * i), open=100, high=100.05, low=99.95, close=100, volume=1000) for i in range(30)]
+    wild = [Bar(timestamp=t0 + timedelta(minutes=3 * i), open=100, high=102, low=98, close=100, volume=1000) for i in range(30)]
+    day2 = [Bar(timestamp=t0 + timedelta(days=1, minutes=3 * i), open=100, high=100.05, low=99.95, close=100, volume=1000) for i in range(30)]
+    cfg = SmartExitConfig(high_vol_range_pct=0.011)
+    strat = SmartExitStrategy(cfg)
+    strat.entry_signal(wild + day2)
+    assert strat.high_vol_regime is True
+    strat2 = SmartExitStrategy(cfg)
+    strat2.entry_signal(quiet + day2)
+    assert strat2.high_vol_regime is False
+
+
+def test_high_vol_sizing_mult():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig(high_vol_range_pct=0.011))
+    strat.high_vol_regime = True
+    strat.last_adx = 27.0
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, high_vol_mult=1.25)
+    risk2 = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, high_vol_mult=1.0)
+    assert risk.position_size(1.0) == max(1, int(risk2.position_size(1.0) * 1.25))
+    strat.high_vol_regime = False
+    assert risk.position_size(1.0) == risk2.position_size(1.0)

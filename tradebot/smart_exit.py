@@ -23,6 +23,7 @@ class SmartExitConfig(ConfluenceConfig):
     block_sweep_fades: bool = False
     event_days: tuple = ()
     dead_zone_vap: float = 0.0
+    high_vol_range_pct: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -43,6 +44,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.breadth_strong: bool = False
         self.vap_ratio: Optional[float] = None
         self.vap_dead: bool = False
+        self.high_vol_regime: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -56,6 +58,19 @@ class SmartExitStrategy(ConfluenceStrategy):
             avg_vol = sum(vols) / len(vols) if vols else 0.0
             self.vol_rising = bars[-1].volume > bars[-2].volume
             self.vol_dry = bool(avg_vol > 0 and bars[-1].volume < 0.7 * avg_vol)
+        self.high_vol_regime = False
+        if self.config.high_vol_range_pct > 0 and len(bars) >= 50:
+            today = bars[-1].timestamp.date()
+            prev_day = None
+            for b in reversed(bars[:-1]):
+                if b.timestamp.date() != today:
+                    prev_day = b.timestamp.date()
+                    break
+            if prev_day is not None:
+                pbars = [b for b in bars if b.timestamp.date() == prev_day]
+                if pbars and pbars[0].open > 0:
+                    prev_range = (max(x.high for x in pbars) - min(x.low for x in pbars)) / pbars[0].open
+                    self.high_vol_regime = bool(prev_range >= self.config.high_vol_range_pct)
         if bars and self.config.event_days:
             day_str = bars[-1].timestamp.strftime("%Y-%m-%d")
             self.event_kind = "event_day" if day_str in self.config.event_days else "normal"

@@ -18,6 +18,9 @@ strategy:
   # (little traded there). Reverse of the classic lesson: dead-zone entries
   # ran at 75% win rate here, so they get dead_zone_mult sizing, not a block
   dead_zone_vap: 0.15
+  # high-vol regime: previous day's range >= this fraction of open = risk-off
+  # day (VIX-20+ equivalent). Those entries get high_vol_mult sizing
+  high_vol_range_pct: 0.011
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -42,6 +45,8 @@ risk:
   breadth_strong_mult: 1.25
   # 1.5x size when entering at a dead price zone (see dead_zone_vap)
   dead_zone_mult: 1.5
+  # 1.1x size on days following a high-volatility (risk-off) session
+  high_vol_mult: 1.1
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

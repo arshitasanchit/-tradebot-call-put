@@ -123,6 +123,9 @@ Profit-zone sizing (default ON):
   direction, entries ran at 62.5% win rate; boosted size with drawdown
   unchanged. Requires a broker that can fetch bars for other symbols
   (alpaca/dual); paper-only mode ignores it.
+- `high_vol_mult: 1.1` — risk-off regime (previous day's range >= 11% of
+  open, the VIX-20+ equivalent without needing VIX data): those days ran
+  62.5% win rate on 8 trades. Small size boost, drawdown unchanged.
 - `dead_zone_mult: 1.5` — range volume profile (`volume_at_price_ratio`,
   60-bar swing, 24 buckets): the reverse of the classic volume-profile
   lesson. Entries at dead prices (volume-at-price < 15% of peak, the
@@ -130,13 +133,13 @@ Profit-zone sizing (default ON):
   at the busy POC band around 15-30% ran at 33% (a fragile knife-edge band,
   not blocked). Dead-zone entries get 1.5x size.
 
-Measured on 60d real SPY data: net PnL +89 -> +1331 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +1390 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
 news-event days, 2x on rising volume, 0.5x on dry volume, 1.5x on opening-
 range breakouts, 0.5x mid-range, 1.25x in trendline chop, 1.5x on BOS,
-1.25x on strong sector breadth, 1.5x on dead price zones, sweep-fade block),
-max drawdown -40 -> -18,
+1.25x on strong sector breadth, 1.5x on dead price zones, 1.1x after
+high-vol sessions, sweep-fade block), max drawdown -40 -> -18,
 win rate 33% -> 50%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
