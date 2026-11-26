@@ -3,6 +3,8 @@ strategy:
   ema_length: 9
   stop_loss_pct: 27.0
   exit_on_ema_breach: true
+  confluence_mode: true
+  max_confirmation_bars: 3
 
 risk:
   capital: 10000.0

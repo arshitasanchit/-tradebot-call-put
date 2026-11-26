@@ -9,6 +9,7 @@ from tradebot.broker.dual import DualBroker
 from tradebot.broker.paper import PaperBroker
 from tradebot.risk import RiskConfig, RiskManager
 from tradebot.runner import Runner
+from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
 from tradebot.strategy import Strategy, StrategyConfig
 
 
@@ -38,13 +39,25 @@ def main():
     cfg = load_config(args.config)
     validate_live_mode(cfg)
 
-    strategy = Strategy(
-        StrategyConfig(
-            ema_length=cfg["strategy"]["ema_length"],
-            stop_loss_pct=cfg["strategy"]["stop_loss_pct"],
-            exit_on_ema_breach=cfg["strategy"]["exit_on_ema_breach"],
-        )
+    strat_cfg = cfg["strategy"]
+    common = dict(
+        ema_length=strat_cfg["ema_length"],
+        stop_loss_pct=strat_cfg["stop_loss_pct"],
+        exit_on_ema_breach=strat_cfg["exit_on_ema_breach"],
     )
+    if strat_cfg.get("confluence_mode"):
+        strategy = ConfluenceStrategy(
+            ConfluenceConfig(
+                **common,
+                max_confirmation_bars=strat_cfg.get("max_confirmation_bars", 3),
+            )
+        )
+        logging.getLogger("tradebot").info(
+            "confluence mode: trade only when EMA9/VWAP cross and EMA-close confirmation agree within %d bars",
+            strat_cfg.get("max_confirmation_bars", 3),
+        )
+    else:
+        strategy = Strategy(StrategyConfig(**common))
     risk = RiskManager(
         RiskConfig(
             capital=cfg["risk"]["capital"],

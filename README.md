@@ -188,3 +188,27 @@ trading for the rest of the day once hit.
 Known limitation: after a restart, if the primary is mid_position, the paper
 mirror does not rebuild its shadow position for that trade — the comparison
 resumes from the next complete trade.
+
+## Confluence mode — both setups must agree before trading
+
+The second strategy from the source video is implemented as **confluence
+mode** (`tradebot/confluence.py`). When enabled, a trade is only taken when
+both conditions meet at the same time:
+
+1. **Cross:** EMA(9) crosses above VWAP (call) / below VWAP (put)
+2. **Confirmation:** a candle **closes** beyond the EMA in the trade direction
+   (close above EMA9 for calls, below EMA9 for puts)
+
+The confirmation must arrive within `max_confirmation_bars` (default 3) of the
+cross bar, otherwise the signal is discarded. Exits are unchanged: EMA-breach
+close plus the fake-out stop loss.
+
+```yaml
+strategy:
+  confluence_mode: true      # require cross + candle-close confirmation
+  max_confirmation_bars: 3   # confirmation must land within N bars of the cross
+```
+
+Set `confluence_mode: false` for the original immediate-cross behavior. The
+confirmation filter typically reduces the number of trades (fewer fake-outs
+get through) — expect fewer entries than plain cross mode.
