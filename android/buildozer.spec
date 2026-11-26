@@ -14,7 +14,7 @@ android.api = 33
 android.minapi = 24
 android.archs = arm64-v8a
 android.ndk = 25b
-p4a.branch = 2023.9.16
+p4a.commit = e155baf9f94ef6ef0589541210e9cdb20f960d52
 android.allow_backup = True
 
 [buildozer]
