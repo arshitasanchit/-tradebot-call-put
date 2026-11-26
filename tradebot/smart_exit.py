@@ -20,6 +20,7 @@ class SmartExitConfig(ConfluenceConfig):
     skip_first_bar: bool = False
     rsi_block_hi: float = 0.0
     rsi_block_lo: float = 0.0
+    event_days: tuple = ()
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -28,9 +29,15 @@ class SmartExitStrategy(ConfluenceStrategy):
         self._exit_state: Dict[str, Dict] = {}
         self._last_day: Optional[object] = None
         self.last_adx: Optional[float] = None
+        self.event_kind: str = "normal"
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
+        if bars and self.config.event_days:
+            day_str = bars[-1].timestamp.strftime("%Y-%m-%d")
+            self.event_kind = "event_day" if day_str in self.config.event_days else "normal"
+        else:
+            self.event_kind = "normal"
         if self.config.skip_first_bar and bars:
             day = bars[-1].timestamp.date()
             if day != self._last_day:

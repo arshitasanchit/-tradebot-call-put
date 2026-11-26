@@ -153,3 +153,16 @@ def test_after_loss_sizing_boost():
     back = risk.position_size(1.0)
     assert boosted == max(1, int(normal * 1.5))
     assert back == normal
+
+
+def test_event_day_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig(event_days=("2026-09-16",)))
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, event_day_mult=1.5)
+    strat.last_adx = 27.0
+    strat.event_kind = "event_day"
+    boosted = risk.position_size(1.0)
+    strat.event_kind = "normal"
+    normal = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 1.5))

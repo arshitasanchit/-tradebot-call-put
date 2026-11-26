@@ -13,6 +13,10 @@ strategy:
   skip_first_bar: true
   rsi_block_hi: 75.0
   rsi_block_lo: 25.0
+  # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
+  # bls.gov schedule and federalreserve.gov calendar; trades on these days
+  # get event_day_mult sizing because event-day trends are the strongest
+  event_days: ["2026-09-16", "2026-10-28", "2026-09-11", "2026-10-13", "2026-11-10", "2026-10-02", "2026-11-06", "2026-10-29", "2026-11-25"]
 
 risk:
   adaptive_sizing: true
@@ -21,6 +25,7 @@ risk:
   adx_lo_mult: 0.5
   adx_hi_mult: 2.0
   after_loss_mult: 1.5
+  event_day_mult: 1.5
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0
