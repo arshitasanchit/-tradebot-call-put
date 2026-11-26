@@ -1,0 +1,59 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+from typing import Optional
+
+from tradebot.strategy import Position
+
+
+@dataclass
+class RiskConfig:
+    capital: float = 10000.0
+    risk_per_trade_pct: float = 1.0
+    daily_loss_cap_pct: float = 5.0
+    max_trades_per_day: int = 10
+    min_premium: float = 0.10
+
+
+@dataclass
+class RiskState:
+    daily_pnl: float = 0.0
+    trades_today: int = 0
+    halted_reason: Optional[str] = None
+
+
+class RiskManager:
+    def __init__(self, config: RiskConfig):
+        self.config = config
+        self.state = RiskState()
+
+    def reset_day(self) -> None:
+        self.state = RiskState()
+
+    def can_enter(self) -> bool:
+        if self.state.halted_reason:
+            return False
+        if self.state.trades_today >= self.config.max_trades_per_day:
+            self.state.halted_reason = "max_trades_per_day"
+            return False
+        loss_cap = self.config.capital * self.config.daily_loss_cap_pct / 100.0
+        if self.state.daily_pnl <= -loss_cap:
+            self.state.halted_reason = "daily_loss_cap"
+            return False
+        return True
+
+    def position_size(self, premium: float) -> int:
+        if premium < self.config.min_premium:
+            return 0
+        risk_budget = self.config.capital * self.config.risk_per_trade_pct / 100.0
+        stop_risk = premium * 100 * 0.30
+        if stop_risk <= 0:
+            return 0
+        return max(1, int(risk_budget / stop_risk))
+
+    def record_trade_close(self, pnl: float) -> None:
+        self.state.daily_pnl += pnl
+        self.state.trades_today += 1
+        loss_cap = self.config.capital * self.config.daily_loss_cap_pct / 100.0
+        if self.state.daily_pnl <= -loss_cap:
+            self.state.halted_reason = "daily_loss_cap"

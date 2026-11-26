@@ -1,0 +1,27 @@
+# EMA9 / VWAP cross strategy — 3-minute timeframe
+strategy:
+  ema_length: 9
+  stop_loss_pct: 27.0
+  exit_on_ema_breach: true
+
+risk:
+  capital: 10000.0
+  risk_per_trade_pct: 1.0
+  daily_loss_cap_pct: 5.0
+  max_trades_per_day: 10
+  min_premium: 0.10
+
+market:
+  broker: paper
+  symbol: SPY
+  expiry: "2026-01-16"
+  timeframe: 3Min
+  poll_seconds: 20
+  state_file: state.json
+
+paper:
+  starting_balance: 10000.0
+  leverage_proxy: 8.0
+
+alpaca:
+  mode: paper

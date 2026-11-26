@@ -1,0 +1,154 @@
+# Tradebot — EMA9 / VWAP Cross Call/Put Automation
+
+Automated options trading bot implementing the strategy from the source video:
+
+- **Indicators:** EMA(9, source: Close) + VWAP (anchor: Session, source: OHLC-4) on the **3-minute** timeframe
+- **Entries:**
+  - BUY **PUT** when EMA 9 crosses **below** VWAP
+  - BUY **CALL** when EMA 9 crosses **above** VWAP
+- **Exits:**
+  - Exit when a candle breaches the EMA 9 on the 3-minute chart
+  - Cut the position at **−27% (configurable 25–30%)** if the cross is a fake-out
+- **Risk controls:** per-trade risk budget, daily loss cap, max trades per day
+
+## Project layout
+
+```
+tradebot/
+  indicators.py    EMA, session-anchored VWAP (OHLC-4), cross detection
+  strategy.py      entry signals (call/put) and exit rules
+  risk.py          position sizing, daily loss cap, trade limits
+  runner.py        bar polling loop, order orchestration
+  broker/
+    base.py        broker interface
+    paper.py       simulated broker (default, no credentials needed)
+    alpaca.py      Alpaca US options — paper & live
+    kite.py        Zerodha Kite Connect stub (requires subscription)
+run.py              entrypoint
+config.example.yaml default configuration
+```
+
+## Quick start (paper mode)
+
+```bash
+pip install -r requirements.txt
+python run.py --config config.example.yaml
+```
+
+Paper mode requires no API keys and simulates fills using an option-leverage model
+(`leverage_proxy`). It is for strategy validation only — simulated premium does not
+match real option pricing (no Greeks, no IV, no decay modeling).
+
+## Live / paper broker: Alpaca (US — SPY, QQQ)
+
+1. Create an account at [alpaca.markets](https://alpaca.markets)
+2. Generate API keys (paper keys first)
+3. Set environment variables:
+
+```bash
+export ALPACA_KEY_ID="your_key"
+export ALPACA_SECRET_KEY="your_secret"
+```
+
+4. In `config.example.yaml` set:
+
+```yaml
+market:
+  broker: alpaca
+  symbol: SPY
+  expiry: "YYYY-MM-DD"
+alpaca:
+  mode: paper
+```
+
+Only switch `mode: live` after running in paper mode for weeks and being
+satisfied with the results.
+
+## India: Zerodha Kite (NIFTY/BANKNIFTY)
+
+Requires a [Kite Connect](https://developers.kite.trade) app subscription.
+The `kite.py` adapter is a documented stub — wire it once you have API access:
+
+```python
+from tradebot.broker.kite import KiteBroker
+
+bot = KiteBroker(underlying="NIFTY")
+bot.connect(api_key="...", access_token="...")
+```
+
+## Important risks — read before running
+
+- This strategy was described in a social-media video. Past or claimed returns
+  (the "$255K October" claim) are not evidence of future performance and cannot
+  be verified.
+- EMA/VWAP crosses on a 3-minute chart produce **many fake-outs**. The 25–30%
+  stop on option premium means most losing trades lose that full amount; the
+  edge, if any, comes entirely from the rare trend that follows a genuine cross.
+- Options can go to zero. Never risk capital you cannot afford to lose.
+- The bot defaults to **paper trading**. Moving to `live` is entirely your
+  decision and your risk.
+- Nothing here is financial advice.
+
+## Configuration reference
+
+| Key | Meaning |
+| --- | --- |
+| `strategy.ema_length` | EMA period (video uses 9) |
+| `strategy.stop_loss_pct` | fake-out stop on premium (25–30 range) |
+| `strategy.exit_on_ema_breach` | exit when close crosses back over EMA9 |
+| `risk.risk_per_trade_pct` | % of capital risked per trade |
+| `risk.daily_loss_cap_pct` | halt trading for the day after this loss |
+| `risk.max_trades_per_day` | hard daily trade limit |
+| `market.broker` | `paper`, `alpaca`, or `kite` |
+
+## Tests
+
+```bash
+python -m pytest tests/ -q
+```
+
+## 24/7 hands-free deployment
+
+The bot auto-trades on its own: it polls for new 3-minute bars, enters on
+EMA9/VWAP crosses, exits on EMA-breach or the fake-out stop, halts itself on
+the daily loss cap, and resets its daily limits at UTC midnight. Its position
+and daily P&L survive restarts via `state.json`. Market closed? It idles and
+resumes automatically — no manual action needed.
+
+Run it on any always-on machine (a $5 VPS is enough).
+
+### Option A — Docker (recommended)
+
+```bash
+docker build -t tradebot .
+docker run -d --name tradebot --restart always \
+  -v $(pwd)/config.yaml:/app/config.yaml \
+  -v $(pwd)/state:/app/data \
+  --env ALPACA_KEY_ID=your_key \
+  --env ALPACA_SECRET_KEY=your_secret \
+  tradebot
+```
+
+`--restart always` brings it back after crashes and server reboots.
+
+### Option B — systemd (Linux VPS)
+
+```bash
+sudo cp -r tradebot-call-put /opt/tradebot
+sudo cp deploy/tradebot.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now tradebot      # starts now + on every boot
+journalctl -u tradebot -f                 # watch live logs
+```
+
+Make sure your real API keys are in `/etc/systemd/system/tradebot.service`
+or better, in a protected env file.
+
+### What "24/7" really means
+
+- **US options (SPY/QQQ):** trades only during US market hours (9:30–16:00 ET).
+  Options simply cannot trade 24/7 — the bot idles outside hours and resumes
+  automatically.
+- **India (NIFTY):** 9:15–15:30 IST on Zerodha.
+- If you want true 24/7 trading, that means crypto options (e.g., Deribit BTC/ETH)
+  — a new adapter can be added to `tradebot/broker/`.

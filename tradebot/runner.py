@@ -1,0 +1,184 @@
+from __future__ import annotations
+
+import json
+import logging
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Optional
+
+from tradebot.broker.base import Broker
+from tradebot.risk import RiskManager, RiskState
+from tradebot.strategy import Direction, Position, Strategy, StrategyConfig
+
+log = logging.getLogger("tradebot")
+
+
+class Runner:
+    def __init__(
+        self,
+        broker: Broker,
+        strategy: Strategy,
+        risk: RiskManager,
+        symbol: str,
+        expiry: str,
+        poll_seconds: int = 20,
+        state_path: Optional[str] = None,
+    ):
+        self.broker = broker
+        self.strategy = strategy
+        self.risk = risk
+        self.symbol = symbol
+        self.expiry = expiry
+        self.poll_seconds = poll_seconds
+        self.state_path = Path(state_path) if state_path else None
+        self.bars = []
+        self._position = None
+        self.current_day = None
+        self._restore_state()
+
+    def _restore_state(self) -> None:
+        if not self.state_path or not self.state_path.exists():
+            return
+        try:
+            data = json.loads(self.state_path.read_text())
+            if data.get("position"):
+                p = data["position"]
+                self._position = Position(
+                    direction=Direction(p["direction"]),
+                    entry_time=datetime.fromisoformat(p["entry_time"]),
+                    entry_premium=p["entry_premium"],
+                    qty=p["qty"],
+                    contract=p["contract"],
+                )
+            if data.get("risk_state"):
+                self.risk.state = RiskState(**data["risk_state"])
+            self.current_day = data.get("current_day")
+            log.info("restored state from %s", self.state_path)
+        except Exception:
+            log.exception("failed to restore state, starting clean")
+
+    def persist_state(self) -> None:
+        if not self.state_path:
+            return
+        data = {
+            "position": None,
+            "risk_state": {
+                "daily_pnl": self.risk.state.daily_pnl,
+                "trades_today": self.risk.state.trades_today,
+                "halted_reason": self.risk.state.halted_reason,
+            },
+            "current_day": self.current_day,
+        }
+        if self._position:
+            data["position"] = {
+                "direction": self._position.direction.value,
+                "entry_time": self._position.entry_time.isoformat(),
+                "entry_premium": self._position.entry_premium,
+                "qty": self._position.qty,
+                "contract": self._position.contract,
+            }
+        try:
+            self.state_path.write_text(json.dumps(data))
+        except Exception:
+            log.exception("failed to persist state")
+
+    def _sync_position(self) -> None:
+        pos = self.broker.open_position()
+        if pos and self._position is None:
+            self._position = pos
+        elif pos is None and self._position is not None and not hasattr(self.broker, "position"):
+            self._position = None
+
+    def _roll_day(self) -> None:
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        if self.current_day != today:
+            log.info("new day %s, resetting daily risk", today)
+            self.risk.reset_day()
+            self.current_day = today
+            self.persist_state()
+
+    def step(self) -> Optional[str]:
+        self._roll_day()
+        new_bars = self.broker.get_bars(self.symbol, "3Min", 120)
+        if not new_bars:
+            return None
+        if (
+            self.bars
+            and new_bars[-1].timestamp == self.bars[-1].timestamp
+            and len(new_bars) == len(self.bars)
+        ):
+            return None
+        self.bars = new_bars
+
+        self._position = self.broker.open_position()
+        position = self._position
+        if position:
+            quote = self.broker.get_option_premium(position.contract)
+            reason = self.strategy.should_exit(position, self.bars, quote.premium)
+            if reason and quote.premium > 0:
+                result = self.broker.sell_option(position.contract, position.qty)
+                if result.filled:
+                    pnl = (result.premium - position.entry_premium) * 100 * position.qty
+                    self.risk.record_trade_close(pnl)
+                    log.info(
+                        "EXIT %s %s reason=%s qty=%d entry=%.2f exit=%.2f pnl=%.2f daily_pnl=%.2f",
+                        position.contract,
+                        position.direction.value,
+                        reason,
+                        position.qty,
+                        position.entry_premium,
+                        result.premium,
+                        pnl,
+                        self.risk.state.daily_pnl,
+                    )
+                    self._position = None
+                    self.persist_state()
+            return None
+
+        direction = self.strategy.entry_signal(self.bars)
+        if direction is None:
+            return None
+        if not self.risk.can_enter():
+            log.info("SKIPPED entry halted=%s", self.risk.state.halted_reason)
+            return None
+
+        if hasattr(self.broker, "pick_atm_contract"):
+            contract = self.broker.pick_atm_contract(self.expiry, direction)
+        else:
+            contract = self.broker.pick_contract(self.symbol, direction)
+        quote = self.broker.get_option_premium(contract)
+        qty = self.risk.position_size(quote.premium)
+        if qty == 0 or quote.premium <= 0:
+            log.info("SKIPPED entry premium=%.2f qty=%d", quote.premium, qty)
+            return None
+
+        result = self.broker.buy_option(contract, qty, quote.premium)
+        if result.filled:
+            self._position = self.broker.open_position()
+            self.persist_state()
+            log.info(
+                "ENTRY BUY %s contract=%s qty=%d premium=%.2f",
+                direction.value.upper(),
+                contract,
+                qty,
+                quote.premium,
+            )
+        return None
+
+    def run_forever(self) -> None:
+        log.info(
+            "24/7 loop started broker=%s symbol=%s poll=%ds",
+            type(self.broker).__name__,
+            self.symbol,
+            self.poll_seconds,
+        )
+        while True:
+            try:
+                if self.broker.is_market_open():
+                    self.step()
+                else:
+                    log.info("market closed, idle %ds", self.poll_seconds)
+            except Exception:
+                log.exception("runner error, continuing")
+            time.sleep(self.poll_seconds)
