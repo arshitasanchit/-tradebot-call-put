@@ -21,7 +21,7 @@ jobs:
           sudo apt-get install -y build-essential git python3-dev ffmpeg libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libunwind-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-base autoconf automake libtool pkg-config libffi-dev ccache
 
       - name: Install buildozer
-        run: pip install buildozer cython==0.29.36
+        run: pip install buildozer==1.6.0 python-for-android==2024.1.21 cython==0.29.36
 
       - name: Build APK
         run: |
