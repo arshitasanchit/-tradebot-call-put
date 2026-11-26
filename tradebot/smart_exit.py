@@ -37,6 +37,9 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.range_middle: bool = False
         self.chop: bool = False
         self.bos: bool = False
+        self.breadth_pos_frac: Optional[float] = None
+        self.breadth_neg_frac: Optional[float] = None
+        self.breadth_strong: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -98,6 +101,12 @@ class SmartExitStrategy(ConfluenceStrategy):
             prior_low = min(x.low for x in bars[-13:-1])
             if (direction.value == "call" and b.close > prior_high) or (direction.value == "put" and b.close < prior_low):
                 self.bos = True
+        self.breadth_strong = False
+        if self.breadth_pos_frac is not None:
+            if direction.value == "call" and self.breadth_pos_frac >= 0.7:
+                self.breadth_strong = True
+            if direction.value == "put" and self.breadth_neg_frac is not None and self.breadth_neg_frac >= 0.7:
+                self.breadth_strong = True
         self._behaviour_flags(bars, direction)
         return direction
 

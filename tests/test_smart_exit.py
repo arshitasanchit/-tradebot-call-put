@@ -242,3 +242,18 @@ def test_bos_sizing_mult():
     strat.bos = False
     normal = risk.position_size(1.0)
     assert boosted == max(1, int(normal * 1.5))
+def test_breadth_strong_sizing_mult():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, breadth_strong_mult=1.25)
+    strat.last_adx = 27.0
+    strat.breadth_pos_frac = 0.8
+    strat.breadth_neg_frac = 0.1
+    risk2 = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, breadth_strong_mult=1.0)
+    strong = risk.position_size(1.0)
+    normal = risk2.position_size(1.0)
+    assert strong == max(1, int(normal * 1.25))
+    strat.breadth_pos_frac = 0.5
+    weak = risk.position_size(1.0)
+    assert weak == normal

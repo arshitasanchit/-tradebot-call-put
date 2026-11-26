@@ -33,6 +33,9 @@ risk:
   range_middle_mult: 0.5
   chop_mult: 1.25
   bos_mult: 1.5
+  # breadth_strong_mult: extra size when >=70% of breadth symbols move with us
+  # (sector ETFs list under market.breadth_symbols) - 1.0 disables
+  breadth_strong_mult: 1.25
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0
@@ -47,6 +50,9 @@ market:
   poll_seconds: 20
   state_file: state.json
   option_multiplier: 100
+  # sector ETFs used to compute market breadth (advancers vs decliners);
+  # requires broker that can fetch bars for other symbols (alpaca/dual)
+  breadth_symbols: [XLK, XLF, XLE, XLV, XLI, XLY, XLP, XLB, XLU, XLRE, IWM, SMH]
 
 paper:
   starting_balance: 10000.0

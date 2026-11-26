@@ -113,6 +113,7 @@ def main():
             range_middle_mult=cfg["risk"].get("range_middle_mult", 1.0),
             chop_mult=cfg["risk"].get("chop_mult", 1.0),
             bos_mult=cfg["risk"].get("bos_mult", 1.0),
+            breadth_strong_mult=cfg["risk"].get("breadth_strong_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",
@@ -167,6 +168,7 @@ def main():
         expiry=str(market["expiry"]),
         poll_seconds=market["poll_seconds"],
         state_path=cfg.get("market", {}).get("state_file", "state.json"),
+        breadth_symbols=tuple(cfg.get("market", {}).get("breadth_symbols", [])),
     )
     logging.getLogger("tradebot").info("starting broker=%s symbol=%s", broker_name, market["symbol"])
     if args.api_port:

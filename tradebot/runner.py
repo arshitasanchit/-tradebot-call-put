@@ -24,6 +24,7 @@ class Runner:
         expiry: str,
         poll_seconds: int = 20,
         state_path: Optional[str] = None,
+        breadth_symbols: tuple = (),
     ):
         self.broker = broker
         self.strategy = strategy
@@ -32,6 +33,7 @@ class Runner:
         self.expiry = expiry
         self.poll_seconds = poll_seconds
         self.state_path = Path(state_path) if state_path else None
+        self.breadth_symbols = tuple(breadth_symbols)
         self.bars = []
         self.stopped = False
         self._position = None
@@ -108,6 +110,29 @@ class Runner:
                 log.info("ATM picker unavailable on %s, using pick_contract", type(self.broker).__name__)
         return self.broker.pick_contract(self.symbol, direction)
 
+    def _breadth_fracs(self) -> tuple:
+        if not self.breadth_symbols:
+            return (None, None)
+        pos = 0
+        neg = 0
+        total = 0
+        for sym in self.breadth_symbols:
+            try:
+                bars = self.broker.get_bars(sym, "3Min", 4)
+                if not bars or len(bars) < 2:
+                    continue
+                ret = bars[-1].close / bars[0].close - 1.0
+                total += 1
+                if ret > 0.0003:
+                    pos += 1
+                elif ret < -0.0003:
+                    neg += 1
+            except Exception:
+                log.warning("breadth fetch failed for %s, skipping", sym)
+        if total == 0:
+            return (None, None)
+        return (pos / total, neg / total)
+
     def step(self) -> Optional[str]:
         self._roll_day()
         new_bars = self.broker.get_bars(self.symbol, "3Min", 500)
@@ -150,6 +175,11 @@ class Runner:
                     self._position = None
                     self.persist_state()
             return None
+
+        if not self._position and self.breadth_symbols:
+            pos_frac, neg_frac = self._breadth_fracs()
+            self.strategy.breadth_pos_frac = pos_frac
+            self.strategy.breadth_neg_frac = neg_frac
 
         direction = self.strategy.entry_signal(self.bars)
         if direction is None:
