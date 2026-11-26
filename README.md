@@ -94,10 +94,14 @@ above 75 the bot refuses CALL entries (overbought chase) and below 25 it
 refuses PUT entries (oversold chase). Loss forensics showed exactly those
 entries ran at 25% win rate and negative expectancy.
 
-Measured on 60d real SPY data: net PnL +89 -> +237 (TP 9%, time-stop 18
+Profit-zone sizing (default ON): `after_loss_mult: 1.5` — winners cluster
+right after a loss (the trend re-asserts), so the next trade after a loss
+takes 1.5x size. 2x was tested and gains more but deepens drawdown.
+
+Measured on 60d real SPY data: net PnL +89 -> +314 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
-double above 30, RSI anti-profit gate), max drawdown
--40 -> -15, win rate 33% -> 49%.
+double above 30, RSI anti-profit gate, 1.5x size after loss), max drawdown
+-40 -> -16, win rate 33% -> 49%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

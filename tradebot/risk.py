@@ -62,19 +62,27 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
         self.adx_hi_th = adx_hi_th
         self.lo_mult = lo_mult
         self.hi_mult = hi_mult
+        self.after_loss_mult = after_loss_mult
+        self._last_trade_loss = False
+
+    def record_trade_close(self, pnl: float) -> None:
+        super().record_trade_close(pnl)
+        self._last_trade_loss = pnl <= 0
 
     def position_size(self, premium: float) -> int:
         base = super().position_size(premium)
         adx_value = getattr(self._strategy, "last_adx", None)
         if adx_value is None or adx_value < self.adx_lo_th:
-            return max(1, int(base * self.lo_mult))
-        if adx_value >= self.adx_hi_th:
-            return max(1, int(base * self.hi_mult))
+            base = max(1, int(base * self.lo_mult))
+        elif adx_value >= self.adx_hi_th:
+            base = max(1, int(base * self.hi_mult))
+        if self.after_loss_mult != 1.0 and self._last_trade_loss:
+            base = max(1, int(base * self.after_loss_mult))
         return base

@@ -103,6 +103,7 @@ def main():
             adx_hi_th=cfg["risk"].get("adx_hi_th", 30.0),
             lo_mult=cfg["risk"].get("adx_lo_mult", 0.5),
             hi_mult=cfg["risk"].get("adx_hi_mult", 2.0),
+            after_loss_mult=cfg["risk"].get("after_loss_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

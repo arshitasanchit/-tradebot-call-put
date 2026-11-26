@@ -138,3 +138,18 @@ def test_rsi_block_rejects_chase_entries():
     open_strat = SmartExitStrategy(SmartExitConfig(rsi_block_hi=0.0, rsi_block_lo=0.0))
     open_strat.entry_signal(rising)
     assert open_strat.last_adx is not None
+
+
+def test_after_loss_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, after_loss_mult=1.5)
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    risk.record_trade_close(-5.0)
+    boosted = risk.position_size(1.0)
+    risk.record_trade_close(7.0)
+    back = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 1.5))
+    assert back == normal
