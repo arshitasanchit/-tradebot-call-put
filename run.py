@@ -7,7 +7,7 @@ import yaml
 from tradebot.broker.alpaca import AlpacaBroker
 from tradebot.broker.dual import DualBroker
 from tradebot.broker.paper import PaperBroker
-from tradebot.risk import RiskConfig, RiskManager
+from tradebot.risk import AdaptiveRiskManager, RiskConfig, RiskManager
 from tradebot.runner import Runner
 from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
 from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
@@ -84,8 +84,7 @@ def main():
             )
     else:
         strategy = Strategy(StrategyConfig(**common))
-    risk = RiskManager(
-        RiskConfig(
+    risk_cfg_obj = RiskConfig(
             capital=cfg["risk"]["capital"],
             risk_per_trade_pct=cfg["risk"]["risk_per_trade_pct"],
             daily_loss_cap_pct=cfg["risk"]["daily_loss_cap_pct"],
@@ -93,8 +92,25 @@ def main():
             min_premium=cfg["risk"]["min_premium"],
             stop_loss_pct=cfg["strategy"]["stop_loss_pct"],
             option_multiplier=int(cfg.get("market", {}).get("option_multiplier", 100)),
+            )
+    if cfg["risk"].get("adaptive_sizing"):
+        risk = AdaptiveRiskManager(
+            risk_cfg_obj,
+            strategy,
+            adx_lo_th=cfg["risk"].get("adx_lo_th", 25.0),
+            adx_hi_th=cfg["risk"].get("adx_hi_th", 30.0),
+            lo_mult=cfg["risk"].get("adx_lo_mult", 0.5),
+            hi_mult=cfg["risk"].get("adx_hi_mult", 2.0),
         )
-    )
+        logging.getLogger("tradebot").info(
+            "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",
+            cfg["risk"].get("adx_lo_th", 25.0),
+            cfg["risk"].get("adx_lo_mult", 0.5),
+            cfg["risk"].get("adx_hi_th", 30.0),
+            cfg["risk"].get("adx_hi_mult", 2.0),
+        )
+    else:
+        risk = RiskManager(risk_cfg_obj)
 
     market = cfg["market"]
     broker_name = market["broker"]

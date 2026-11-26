@@ -96,3 +96,19 @@ def test_skip_first_bar_of_new_day():
     )
     bars.append(first_of_next_day)
     assert strat.entry_signal(bars) is None
+
+
+def test_adaptive_sizing_scales_with_adx():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat)
+    strat.last_adx = 22.0
+    weak = risk.position_size(1.0)
+    strat.last_adx = 27.0
+    mid = risk.position_size(1.0)
+    strat.last_adx = 32.0
+    strong = risk.position_size(1.0)
+    assert weak < strong
+    assert weak == max(1, int(mid * 0.5))
+    assert strong == mid * 2

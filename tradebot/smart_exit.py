@@ -25,8 +25,10 @@ class SmartExitStrategy(ConfluenceStrategy):
         super().__init__(config)
         self._exit_state: Dict[str, Dict] = {}
         self._last_day: Optional[object] = None
+        self.last_adx: Optional[float] = None
 
     def entry_signal(self, bars: List) -> Optional[object]:
+        self.last_adx = adx(bars) if bars else None
         if self.config.skip_first_bar and bars:
             day = bars[-1].timestamp.date()
             if day != self._last_day:
@@ -36,7 +38,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         if direction is None:
             return None
         if self.config.trend_adx_min > 0:
-            value = adx(bars)
+            value = self.last_adx
             if value is None or value < self.config.trend_adx_min:
                 return None
         if self.config.trend_require_macd:

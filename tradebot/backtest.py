@@ -95,10 +95,11 @@ def run_backtest(
     risk_config: Optional[RiskConfig] = None,
     balance: float = 10000.0,
     leverage_proxy: float = 8.0,
+    risk: Optional[RiskManager] = None,
 ) -> BacktestResult:
     strategy = strategy or ConfluenceStrategy(ConfluenceConfig())
     broker = PaperBroker(starting_balance=balance, leverage_proxy=leverage_proxy, underlying="BT")
-    risk = RiskManager(risk_config or RiskConfig(capital=balance))
+    risk = risk or RiskManager(risk_config or RiskConfig(capital=balance))
 
     window: List[Bar] = []
     equity: List[float] = [balance]

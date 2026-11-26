@@ -13,6 +13,11 @@ strategy:
   skip_first_bar: true
 
 risk:
+  adaptive_sizing: true
+  adx_lo_th: 25.0
+  adx_hi_th: 30.0
+  adx_lo_mult: 0.5
+  adx_hi_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

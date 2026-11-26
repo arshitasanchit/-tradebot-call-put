@@ -59,3 +59,22 @@ class RiskManager:
         loss_cap = self.config.capital * self.config.daily_loss_cap_pct / 100.0
         if self.state.daily_pnl <= -loss_cap:
             self.state.halted_reason = "daily_loss_cap"
+
+
+class AdaptiveRiskManager(RiskManager):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0):
+        super().__init__(config)
+        self._strategy = strategy
+        self.adx_lo_th = adx_lo_th
+        self.adx_hi_th = adx_hi_th
+        self.lo_mult = lo_mult
+        self.hi_mult = hi_mult
+
+    def position_size(self, premium: float) -> int:
+        base = super().position_size(premium)
+        adx_value = getattr(self._strategy, "last_adx", None)
+        if adx_value is None or adx_value < self.adx_lo_th:
+            return max(1, int(base * self.lo_mult))
+        if adx_value >= self.adx_hi_th:
+            return max(1, int(base * self.hi_mult))
+        return base
