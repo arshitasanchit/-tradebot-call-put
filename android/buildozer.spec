@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 source.exclude_dirs = tests, .git, __pycache__
 version = 0.1.0
-requirements = python3,kivy==2.3.0,requests
+requirements = python3,kivy==2.2.1,requests
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
