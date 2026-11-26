@@ -30,6 +30,7 @@ def validate_live_mode(cfg):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", default="config.example.yaml")
+    parser.add_argument("--api-port", type=int, default=0, help="serve monitor API on this port")
     args = parser.parse_args()
 
     logging.basicConfig(
@@ -113,6 +114,12 @@ def main():
         state_path=cfg.get("market", {}).get("state_file", "state.json"),
     )
     logging.getLogger("tradebot").info("starting broker=%s symbol=%s", broker_name, market["symbol"])
+    if args.api_port:
+        from tradebot.api_server import ApiServer
+
+        api = ApiServer(runner, port=args.api_port)
+        api.start()
+        logging.getLogger("tradebot").info("monitor API on port %d", args.api_port)
     runner.run_forever()
 
 

@@ -33,6 +33,7 @@ class Runner:
         self.poll_seconds = poll_seconds
         self.state_path = Path(state_path) if state_path else None
         self.bars = []
+        self.stopped = False
         self._position = None
         self.current_day = None
         self._restore_state()
@@ -179,7 +180,7 @@ class Runner:
             self.symbol,
             self.poll_seconds,
         )
-        while True:
+        while not self.stopped:
             try:
                 if self.broker.is_market_open():
                     self.step()

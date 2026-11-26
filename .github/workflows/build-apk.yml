@@ -1,0 +1,39 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install system deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential git python3-dev ffmpeg libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev gstreamer1.0-plugins-base autoconf automake libtool pkg-config libffi-dev ccache
+
+      - name: Install buildozer
+        run: pip install buildozer cython==0.29.36
+
+      - name: Build APK
+        run: |
+          cp android/main.py . && cp android/buildozer.spec .
+          yes | buildozer android debug || buildozer android debug
+          mkdir -p bin
+          find . -name "*.apk" -exec cp {} bin/ \; || true
+          ls -la bin/ || true
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: tradebot-apk
+          path: bin/*.apk
+          if-no-files-found: error
