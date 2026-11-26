@@ -17,14 +17,21 @@ class SmartExitConfig(ConfluenceConfig):
     time_stop_min_gain_pct: float = 2.0
     trend_adx_min: float = 0.0
     trend_require_macd: bool = False
+    skip_first_bar: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
     def __init__(self, config: SmartExitConfig):
         super().__init__(config)
         self._exit_state: Dict[str, Dict] = {}
+        self._last_day: Optional[object] = None
 
     def entry_signal(self, bars: List) -> Optional[object]:
+        if self.config.skip_first_bar and bars:
+            day = bars[-1].timestamp.date()
+            if day != self._last_day:
+                self._last_day = day
+                return None
         direction = super().entry_signal(bars)
         if direction is None:
             return None

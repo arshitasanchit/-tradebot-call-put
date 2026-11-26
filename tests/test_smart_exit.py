@@ -75,3 +75,24 @@ def test_macd_gate_blocks_counter_momentum():
         for i in range(40)
     ]
     assert strat.entry_signal(bars) is None
+
+
+def test_skip_first_bar_of_new_day():
+    from tradebot.indicators import Bar
+
+    strat = SmartExitStrategy(SmartExitConfig(skip_first_bar=True))
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i),
+            open=100 + i * 0.3, high=100.5 + i * 0.3, low=99.5 + i * 0.3,
+            close=100 + i * 0.3, volume=1000)
+        for i in range(40)
+    ]
+    for b in bars[:39]:
+        strat.entry_signal([x for x in bars[: bars.index(b) + 1]])
+    first_of_next_day = Bar(
+        timestamp=base + timedelta(days=1),
+        open=111, high=111.5, low=110.5, close=111, volume=1000,
+    )
+    bars.append(first_of_next_day)
+    assert strat.entry_signal(bars) is None

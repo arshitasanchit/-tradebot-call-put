@@ -62,6 +62,7 @@ def main():
                     time_stop_min_gain_pct=strat_cfg.get("smart_time_stop_min_gain_pct", 2.0),
                     trend_adx_min=strat_cfg.get("trend_adx_min", 0.0),
                     trend_require_macd=strat_cfg.get("trend_require_macd", False),
+                    skip_first_bar=strat_cfg.get("skip_first_bar", False),
                 )
             )
             logging.getLogger("tradebot").info(
