@@ -7,7 +7,7 @@ strategy:
   max_confirmation_bars: 3
   smart_exit: true
   smart_tp_pct: 10.0
-  smart_time_stop_bars: 12
+  smart_time_stop_bars: 15
   trend_adx_min: 20.0
   trend_require_macd: true
 

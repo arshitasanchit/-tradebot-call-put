@@ -13,7 +13,7 @@ class SmartExitConfig(ConfluenceConfig):
     tp_pct: float = 10.0
     trail_arm_pct: float = 0.0
     trail_give_pct: float = 0.0
-    time_stop_bars: int = 12
+    time_stop_bars: int = 15
     time_stop_min_gain_pct: float = 2.0
     trend_adx_min: float = 0.0
     trend_require_macd: bool = False
