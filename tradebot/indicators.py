@@ -138,3 +138,22 @@ def rsi(closes: List[float], period: int = 14) -> Optional[float]:
     if losses == 0:
         return 100.0
     return 100.0 - 100.0 / (1.0 + gains / losses)
+
+
+def trend_r2(closes: List[float], period: int = 20) -> Optional[float]:
+    values = list(closes)[-period:]
+    if len(values) < 3:
+        return None
+    n = len(values)
+    xs = list(range(n))
+    mx = sum(xs) / n
+    my = sum(values) / n
+    num = sum((x - mx) * (y - my) for x, y in zip(xs, values))
+    den = sum((x - mx) ** 2 for x in xs)
+    if den == 0:
+        return None
+    ss_tot = sum((y - my) ** 2 for y in values)
+    if ss_tot <= 0:
+        return None
+    ss_res = sum((y - (num / den * (x - mx) + my)) ** 2 for x, y in zip(xs, values))
+    return 1.0 - ss_res / ss_tot

@@ -110,13 +110,18 @@ Profit-zone sizing (default ON):
   range in the trade direction win at 70%; boosted size.
 - `range_middle_mult: 0.5` — entries in the middle of the day's range
   (35-65%) are chop; half size there.
+- `chop_mult: 1.25` — counterintuitive but measured: entries during
+  trendline-chop (20-bar regression R2 < 0.25) carried most of the profit;
+  clean-trendline entries were late. Modest size boost in chop.
+- `block_sweep_fades: true` — liquidity sweep fades (bar takes out the
+  12-bar high/low then closes back inside) ran at 25% win rate; blocked.
 
-Measured on 60d real SPY data: net PnL +89 -> +676 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +803 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
 news-event days, 2x on rising volume, 0.5x on dry volume, 1.5x on opening-
-range breakouts, 0.5x mid-range), max drawdown -40 -> -15, win rate
-33% -> 49%.
+range breakouts, 0.5x mid-range, 1.25x in trendline chop, sweep-fade
+block), max drawdown -40 -> -18, win rate 33% -> 50%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

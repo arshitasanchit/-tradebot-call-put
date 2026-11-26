@@ -206,3 +206,26 @@ def test_behaviour_sizing_mults():
     normal = risk.position_size(1.0)
     assert orb == max(1, int(normal * 1.5))
     assert mid == max(1, int(normal * 0.5))
+
+
+def test_trend_r2_and_sweep_block():
+    from tradebot.indicators import trend_r2
+
+    assert trend_r2([100.0 + i * 0.5 for i in range(20)]) > 0.99
+    assert trend_r2([100, 102, 99, 103, 98, 104, 97, 105, 96, 106] * 2) < 0.05
+    assert trend_r2([1.0, 1.0, 1.0]) is None
+
+    base = datetime(2024, 1, 3, 9, 30)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i),
+            open=100 - i * 0.1, high=100.5 - i * 0.1, low=99.5 - i * 0.1,
+            close=100 - i * 0.1, volume=1000)
+        for i in range(30)
+    ]
+    sweep_bar = Bar(timestamp=base + timedelta(minutes=90),
+                    open=97.2, high=101.5, low=96.9, close=97.0, volume=1000)
+    bars.append(sweep_bar)
+    strat = SmartExitStrategy(SmartExitConfig(block_sweep_fades=True))
+    for i in range(len(bars) - 1):
+        strat.entry_signal(bars[: i + 1])
+    assert strat.entry_signal(bars) is None

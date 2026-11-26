@@ -66,6 +66,7 @@ def main():
                     rsi_block_hi=strat_cfg.get("rsi_block_hi", 75.0),
                     rsi_block_lo=strat_cfg.get("rsi_block_lo", 25.0),
                     event_days=tuple(strat_cfg.get("event_days", [])),
+                    block_sweep_fades=strat_cfg.get("block_sweep_fades", False),
                 )
             )
             logging.getLogger("tradebot").info(
@@ -110,6 +111,7 @@ def main():
             vol_dry_mult=cfg["risk"].get("vol_dry_mult", 1.0),
             or_break_mult=cfg["risk"].get("or_break_mult", 1.0),
             range_middle_mult=cfg["risk"].get("range_middle_mult", 1.0),
+            chop_mult=cfg["risk"].get("chop_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

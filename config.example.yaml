@@ -13,6 +13,7 @@ strategy:
   skip_first_bar: true
   rsi_block_hi: 75.0
   rsi_block_lo: 25.0
+  block_sweep_fades: true
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -30,6 +31,7 @@ risk:
   vol_dry_mult: 0.5
   or_break_mult: 1.5
   range_middle_mult: 0.5
+  chop_mult: 1.25
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

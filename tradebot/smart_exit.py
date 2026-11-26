@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Optional
 
 from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
-from tradebot.indicators import adx, macd_hist, rsi
+from tradebot.indicators import adx, macd_hist, rsi, trend_r2
 from tradebot.strategy import Position
 
 
@@ -20,6 +20,7 @@ class SmartExitConfig(ConfluenceConfig):
     skip_first_bar: bool = False
     rsi_block_hi: float = 0.0
     rsi_block_lo: float = 0.0
+    block_sweep_fades: bool = False
     event_days: tuple = ()
 
 
@@ -34,9 +35,12 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.vol_dry: bool = False
         self.or_break: bool = False
         self.range_middle: bool = False
+        self.chop: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
+        r2 = trend_r2([b.close for b in bars]) if bars else None
+        self.chop = bool(r2 is not None and r2 < 0.25)
         self.vol_rising = False
         self.vol_dry = False
         if len(bars) >= 3:
@@ -75,6 +79,16 @@ class SmartExitStrategy(ConfluenceStrategy):
                 if direction.value == "call" and self.config.rsi_block_hi > 0 and value > self.config.rsi_block_hi:
                     return None
                 if direction.value == "put" and self.config.rsi_block_lo > 0 and value < self.config.rsi_block_lo:
+                    return None
+        if self.config.block_sweep_fades and len(bars) >= 13:
+            b = bars[-1]
+            if direction.value == "call":
+                prior_low = min(x.low for x in bars[-13:-1])
+                if b.low < prior_low and b.close > prior_low:
+                    return None
+            else:
+                prior_high = max(x.high for x in bars[-13:-1])
+                if b.high > prior_high and b.close < prior_high:
                     return None
         self._behaviour_flags(bars, direction)
         return direction
