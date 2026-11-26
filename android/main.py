@@ -1,4 +1,3 @@
-import json
 import math
 import random
 import threading
@@ -23,7 +22,7 @@ from tradebot.strategy import Strategy, StrategyConfig
 def synth_bar(i, price):
     return Bar(
         timestamp=datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc) + timedelta(minutes=3 * i),
-        open=price, high=price, low=price, close=price, volume=1000, ohlc4=price,
+        open=price, high=price, low=price, close=price, volume=1000,
     )
 
 
@@ -105,7 +104,12 @@ class TradebotApp(App):
     def demo_loop(self):
         while self.demo_running:
             time.sleep(1 / 3)
-            self.step_demo()
+            try:
+                self.step_demo()
+            except Exception as e:
+                self.demo_running = False
+                self.append_log(f"ERROR: {type(e).__name__}: {e}")
+                break
 
     def step_demo(self):
         with self.lock:
@@ -114,6 +118,7 @@ class TradebotApp(App):
             self.price = max(1.0, self.price + drift)
             bar = synth_bar(self.tick, self.price)
             self.bars.append(bar)
+            self.broker.feed_bars(self.bars)
             position = self.broker.open_position()
             if position:
                 quote = self.broker.get_option_premium(position.contract)
@@ -163,6 +168,12 @@ class TradebotApp(App):
             self._server_text = "server: unreachable"
 
     def refresh(self, _):
+        try:
+            self._refresh_now()
+        except Exception as e:
+            self.append_log(f"UI ERROR: {type(e).__name__}: {e}")
+
+    def _refresh_now(self):
         with self.lock:
             pos = self.broker.open_position()
             self.status.text = f"bars: {len(getattr(self, 'bars', []))} | price: {self.price:.2f}"
