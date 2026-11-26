@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from typing import Dict, List, Optional
 
 from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
-from tradebot.indicators import adx, macd_hist, rsi, trend_r2
+from tradebot.indicators import adx, macd_hist, rsi, trend_r2, volume_at_price_ratio
 from tradebot.strategy import Position
 
 
@@ -22,6 +22,7 @@ class SmartExitConfig(ConfluenceConfig):
     rsi_block_lo: float = 0.0
     block_sweep_fades: bool = False
     event_days: tuple = ()
+    dead_zone_vap: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -40,6 +41,8 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.breadth_pos_frac: Optional[float] = None
         self.breadth_neg_frac: Optional[float] = None
         self.breadth_strong: bool = False
+        self.vap_ratio: Optional[float] = None
+        self.vap_dead: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -107,6 +110,12 @@ class SmartExitStrategy(ConfluenceStrategy):
                 self.breadth_strong = True
             if direction.value == "put" and self.breadth_neg_frac is not None and self.breadth_neg_frac >= 0.7:
                 self.breadth_strong = True
+        self.vap_ratio = volume_at_price_ratio(bars)
+        self.vap_dead = bool(
+            self.config.dead_zone_vap > 0
+            and self.vap_ratio is not None
+            and self.vap_ratio < self.config.dead_zone_vap
+        )
         self._behaviour_flags(bars, direction)
         return direction
 

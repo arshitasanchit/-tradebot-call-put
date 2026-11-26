@@ -257,3 +257,31 @@ def test_breadth_strong_sizing_mult():
     strat.breadth_pos_frac = 0.5
     weak = risk.position_size(1.0)
     assert weak == normal
+
+
+def test_volume_at_price_ratio():
+    from tradebot.indicators import Bar, volume_at_price_ratio
+    from datetime import datetime, timezone
+
+    t = datetime(2026, 1, 5, 14, 30, tzinfo=timezone.utc)
+    bars = [Bar(timestamp=t, open=100 + i, high=101 + i, low=99 + i, close=100.5 + i, volume=1000) for i in range(30)]
+    ratio = volume_at_price_ratio(bars)
+    assert ratio is not None and 0.0 <= ratio <= 1.0
+    assert volume_at_price_ratio(bars[:2]) is None
+
+
+def test_dead_zone_sizing_mult():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig(dead_zone_vap=0.15))
+    strat.vap_ratio = 0.10
+    strat.vap_dead = True
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, dead_zone_mult=1.5)
+    risk2 = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, dead_zone_mult=1.0)
+    strat.last_adx = 27.0
+    dead = risk.position_size(1.0)
+    normal = risk2.position_size(1.0)
+    assert dead == max(1, int(normal * 1.5))
+    strat.vap_dead = False
+    live = risk.position_size(1.0)
+    assert live == normal

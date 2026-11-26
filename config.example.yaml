@@ -14,6 +14,10 @@ strategy:
   rsi_block_hi: 75.0
   rsi_block_lo: 25.0
   block_sweep_fades: true
+  # range volume profile: volume-at-price ratio below this = dead price zone
+  # (little traded there). Reverse of the classic lesson: dead-zone entries
+  # ran at 75% win rate here, so they get dead_zone_mult sizing, not a block
+  dead_zone_vap: 0.15
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -36,6 +40,8 @@ risk:
   # breadth_strong_mult: extra size when >=70% of breadth symbols move with us
   # (sector ETFs list under market.breadth_symbols) - 1.0 disables
   breadth_strong_mult: 1.25
+  # 1.5x size when entering at a dead price zone (see dead_zone_vap)
+  dead_zone_mult: 1.5
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

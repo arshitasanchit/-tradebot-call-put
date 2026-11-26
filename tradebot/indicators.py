@@ -157,3 +157,29 @@ def trend_r2(closes: List[float], period: int = 20) -> Optional[float]:
         return None
     ss_res = sum((y - (num / den * (x - mx) + my)) ** 2 for x, y in zip(xs, values))
     return 1.0 - ss_res / ss_tot
+
+
+def volume_at_price_ratio(bars: List, lookback: int = 60, buckets: int = 24) -> Optional[float]:
+    segment = list(bars)[-lookback:]
+    if len(segment) < 3:
+        return None
+    low = min(x.low for x in segment)
+    high = max(x.high for x in segment)
+    rng = high - low
+    if rng <= 0:
+        return None
+    width = rng / buckets
+    profile = [0.0] * buckets
+    for bar in segment:
+        if bar.volume is None or bar.volume <= 0:
+            continue
+        lo_i = max(0, int((bar.low - low) / width))
+        hi_i = min(buckets - 1, int((bar.high - low) / width))
+        span = hi_i - lo_i + 1
+        for i in range(lo_i, hi_i + 1):
+            profile[i] += bar.volume / span
+    peak = max(profile)
+    if peak <= 0:
+        return None
+    idx = min(buckets - 1, max(0, int((segment[-1].close - low) / width)))
+    return profile[idx] / peak
