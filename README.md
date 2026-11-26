@@ -76,6 +76,26 @@ bot = KiteBroker(underlying="NIFTY")
 bot.connect(api_key="...", access_token="...")
 ```
 
+## Backtesting — test the strategy on past data first
+
+Before paper or live trading, replay historical bars through the exact same
+strategy/risk code used in production:
+
+```bash
+# from a CSV (timestamp,open,high,low,close,volume)
+python3 backtest.py --csv my_data.csv --balance 10000
+
+# fetch 30 days of 3-minute bars from Alpaca (needs ALPACA_KEY_ID / ALPACA_SECRET_KEY)
+export ALPACA_KEY_ID=...
+export ALPACA_SECRET_KEY=...
+python3 backtest.py --symbol SPY --days 30
+```
+
+The report shows total trades, win rate, total PnL, final balance, max
+drawdown and the worst losing streak. Backtesting is instant and free — run
+it before committing weeks to paper trading. Remember: past results never
+guarantee future performance.
+
 ## Important risks — read before running
 
 - This strategy was described in a social-media video. Past or claimed returns
