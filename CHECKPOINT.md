@@ -6,11 +6,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +1710 (baseline +89 se)
-- Win rate: 55.3% (33% se)
-- Max drawdown: -17.58 harness units (-40 se)
-- Trades: 38 | Tests: 53 pass
-- Baked rules: 17 (~160+ combos tested)
+- Net PnL: +3616 (baseline +89 se)
+- Win rate: 61.3% (33% se)
+- Max drawdown: -17.22 harness units (-40 se)
+- Trades: 31 | Tests: 66 pass
+- Baked rules: 21 (~180+ combos tested)
 - NOTE: production position_size me int-truncation order ki wajah se
   exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
   numbers production harness se liye jaate hai
@@ -72,6 +72,15 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     +2045 -> +3435 (+68%), dd -17.22 BETTER, WR same — journey ka
     sabse bada single-round jump. Caveat: OHLCV proxies, real
     GEX/delta/L2 feed paid hai.
+21. TPO single-print 2x (tpo_single_mult 2.0, exp71 VolumexDeltaxTPO):
+    leg profile (78 bars, 0.25 bins) par entry-price bin me <=2-bar
+    time coverage (single prints = fast-rejection zone) wali entries
+    66.7% WR, avg +222 vs +84; boost monotonic 1.5x/2x/3x ->
+    +3532.78/+3616.18/+3634.01, dd SAB me exactly -17.22 - free
+    improvement, conservative 2x baked (+3435 -> +3616, 6/31 boosted).
+    Siblings reject: lvn_thin boost (dd -34.45), delta_wall block
+    (net -72, winners removed - 17th inversion), any-2+ stack boost
+    (dd -19.83).
 
 ## Rejected (imaandari list, sab tested)
 
@@ -243,6 +252,18 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   (gamma expiry, delta fade, VA breakout) TRIPLE 2x → +3435 (+68%)
   dd −17.22 — BAKE #20 (BAKED). vwap_far block dd −6.50 par net −876
   — observe-list. of_dom3/tape_fast/vp_prevpoc/mp_trendday reject.
+- Volume x Delta x TPO (exp71): video ka triple-stack concept -
+  "volume kahan, delta kaun, TPO kitni der" - leg profile (78 bars,
+  0.25 bins) par teeno flags alag: tpo_single PASS (n=6, 66.7% WR,
+  avg +222 vs +84) → family 1.5x/2x/3x +3533/+3616/+3634, dd har
+  step exactly −17.22 — BAKE #21 (BAKED, tpo_single_mult=2.0) →
+  +3435 → +3616, dd/WR unchanged. lvn_thin boost REJECT (dd −34.45
+  double), delta_wall block REJECT (net −72 — delta-wall entries
+  winners nikle, 17th inversion), any-2+ full-stack boost REJECT
+  (dd −19.83). Verify note: production "boosted 15" vs exp71 "hit 6"
+  sirf diagnostic-counter fark tha — verify script 4 baked flags ka
+  union ginta hai, exp71 sirf tpo_single; numbers byte-perfect match
+  (31/+3616.18/61.3/−17.22). Naya official baseline +3616/61.3%.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
@@ -268,7 +289,7 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 ## Pending tasks
 
 1. Alpaca free keys -> 10-year backtest (backtest.py --days 3650) —
-   14 bakes + observe-list validate
+   21 bakes + observe-list validate
 2. Repo rename: GitHub Settings me -tradebot-call-put -> tradebot-call-put
 3. Deferred LOW: API token CLI arg (env var behtar), Kite live-guard,
    paper-mode restart phantom position
@@ -277,10 +298,10 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Agla baby step
 
-- exp51 (3-indicator video re-verification on current stack: RSI 55/45
-  no-trade zone, DI>25 require, EMA33 band) — written, run interrupted,
-  complete karna hai. Fir classic candlestick patterns (engulfing,
-  hammer/pin bar, inside bar) — abhi tak alag se test nahi hue.
+- exp51 (RSI 55/45, DI>25, EMA33 band) current stack par re-verify +
+  classic candlestick patterns (engulfing, hammer/pin bar, inside bar)
+  alag se test — abhi tak nahi hue. Bada step: Alpaca 10-year
+  backtest (pending tasks #1) — 21 bakes + observe-list validate.
 
 ## Journey directive (user ka standing rule)
 

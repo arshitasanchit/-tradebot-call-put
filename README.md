@@ -426,6 +426,22 @@ something.
   risk: dollar drawdown is ~$18 on $10k capital and the hard stop never
   binds. Protection comes from not entering bad setups, not from exit
   stops. Nothing baked.
+- Volume x Delta x TPO stack video (exp71): "volume hai kahan, delta hai
+  kaun, TPO hai kitni der" - teeno sawaal ALAG ALAG test hue, leg
+  volume profile (78 bars, 0.25-price bins) par: lvn_thin (entry at a
+  low-volume node, n=19, 57.9% WR, avg +35 vs +84) boost REJECT -
+  dd -34.45 (2.3x worse, risk-adjusted fatal); delta_wall (high delta
+  at entry price) block REJECT - n=6, 50% WR par avg +6.3 vs +135.9,
+  block karne se net -72 (yeh "wall" trades actually winners hain -
+  17th inversion); tpo_single (entry-price bin me <=2-bar time
+  coverage = single prints / fast-rejection zone) PASS - n=6, 66.7%
+  WR, avg +222 vs +84. Boost family monotonic 1.5x/2x/3x ->
+  +3532.78/+3616.18/+3634.01 with dd EXACTLY -17.22 in sab me (no
+  knife-edge) - conservative 2x BAKED (bake #21, tpo_single_mult=2.0):
+  +3435 -> +3616, WR 61.3% unchanged, dd unchanged -17.22, 6/31
+  boosted; production verify byte-perfect. Full any-2+ stack boost
+  bhi reject (dd -19.83). Naya official baseline: +3616 / 61.3% /
+  dd -17.22 / 31 trades / 21 bakes.
 
 ## Backtesting — test the strategy on past data first
 

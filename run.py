@@ -72,6 +72,8 @@ def main():
                     round_dist_atr=strat_cfg.get("round_dist_atr", 0.0),
                     min_truth_score=strat_cfg.get("min_truth_score", 0),
                     gamma_expiry_weekdays=tuple(strat_cfg.get("gamma_expiry_weekdays", [])),
+                    tpo_single_lookback=strat_cfg.get("tpo_single_lookback", 78),
+                    tpo_single_max_time=strat_cfg.get("tpo_single_max_time", 2),
                 )
             )
             logging.getLogger("tradebot").info(
@@ -129,6 +131,7 @@ def main():
             gamma_expiry_mult=cfg["risk"].get("gamma_expiry_mult", 1.0),
             delta_fade_mult=cfg["risk"].get("delta_fade_mult", 1.0),
             va_breakout_mult=cfg["risk"].get("va_breakout_mult", 1.0),
+            tpo_single_mult=cfg["risk"].get("tpo_single_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

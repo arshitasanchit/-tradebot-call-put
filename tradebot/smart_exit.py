@@ -31,6 +31,8 @@ class SmartExitConfig(ConfluenceConfig):
     operator_sig_p90_bars: int = 200
     operator_sig_body_frac: float = 0.6
     gamma_expiry_weekdays: tuple = ()
+    tpo_single_lookback: int = 78
+    tpo_single_max_time: int = 2
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -58,6 +60,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.gamma_expiry: bool = False
         self.delta_fade: bool = False
         self.va_breakout: bool = False
+        self.tpo_single: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -189,6 +192,11 @@ class SmartExitStrategy(ConfluenceStrategy):
             self.va_breakout = (direction.value == "call" and bars[-1].close > vah) or (
                 direction.value == "put" and bars[-1].close < val
             )
+        self.tpo_single = False
+        if self.config.tpo_single_lookback > 0:
+            t = self._tpo_time_at_price(bars, self.config.tpo_single_lookback)
+            if t is not None:
+                self.tpo_single = t <= self.config.tpo_single_max_time
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:
@@ -272,6 +280,27 @@ class SmartExitStrategy(ConfluenceStrategy):
                 lo = nxt_lo
                 acc += max(vlo, 0.0)
         return lo, hi
+
+    def _tpo_time_at_price(self, bars: List, lookback: int) -> Optional[int]:
+        seg = bars[-lookback:]
+        if len(seg) < 30:
+            return None
+        lo = min(x.low for x in seg)
+        hi = max(x.high for x in seg)
+        nbin = int((hi - lo) / 0.25) + 1
+        if nbin < 4 or nbin > 400:
+            return None
+        price = seg[-1].close
+        i = int((price - lo) / 0.25)
+        if i < 0 or i >= nbin:
+            return None
+        bin_lo = lo + i * 0.25
+        bin_hi = bin_lo + 0.25
+        count = 0
+        for x in seg:
+            if x.low <= bin_hi and x.high >= bin_lo:
+                count += 1
+        return count
 
     def _behaviour_flags(self, bars: List, direction: object) -> None:
         self.or_break = False

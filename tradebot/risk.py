@@ -67,7 +67,7 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0, tpo_single_mult: float = 1.0):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
@@ -93,6 +93,7 @@ class AdaptiveRiskManager(RiskManager):
         self.gamma_expiry_mult = gamma_expiry_mult
         self.delta_fade_mult = delta_fade_mult
         self.va_breakout_mult = va_breakout_mult
+        self.tpo_single_mult = tpo_single_mult
         self._last_trade_loss = False
         self._consec_losses = 0
 
@@ -144,6 +145,8 @@ class AdaptiveRiskManager(RiskManager):
             base = max(1, int(base * self.delta_fade_mult))
         if self.va_breakout_mult != 1.0 and getattr(self._strategy, "va_breakout", False):
             base = max(1, int(base * self.va_breakout_mult))
+        if self.tpo_single_mult != 1.0 and getattr(self._strategy, "tpo_single", False):
+            base = max(1, int(base * self.tpo_single_mult))
         return self._affordability(base, premium, balance)
 
     def _affordability(self, qty: int, premium: float, balance: Optional[float]) -> int:

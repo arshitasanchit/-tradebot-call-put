@@ -40,6 +40,13 @@ strategy:
   # (4), NIFTY weekly = Thursday (3). Bot ke expiry-day entries 83.3% WR
   # (n=6) vs 56% baaki din; 0 disables
   gamma_expiry_weekdays: [4]
+  # tpo single-print flag (exp71, volume x delta x tpo stack video):
+  # entry price jis level par pichle 78 bars (ek din) me sirf <=2 baar
+  # cover hua ("single print" - price yahan se tezi se nikal gaya) —
+  # wapas aane par fast rejection zone; entries yahan 66.7% WR (avg
+  # +222 vs +84), boost family 1.5x/2x/3x monotonic, dd UNCHANGED
+  tpo_single_lookback: 78
+  tpo_single_max_time: 2
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -96,6 +103,8 @@ risk:
   gamma_expiry_mult: 2.0
   delta_fade_mult: 2.0
   va_breakout_mult: 2.0
+  # tpo single-print entries 2x (exp71): +3435 -> +3616, dd exactly same
+  tpo_single_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

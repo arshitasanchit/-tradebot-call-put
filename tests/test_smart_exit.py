@@ -616,3 +616,23 @@ def test_va_breakout_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2.entry_signal(_two_day_bars(last_close=100.0))
         assert strat2.va_breakout is False
+
+
+def test_tpo_single_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig())
+        thick = list(_bars(40, close=100.0))
+        strat.entry_signal(thick)
+        assert strat.tpo_single is False
+        thin = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0, high=100.1,
+                low=99.9, close=100.0, volume=1000)
+            for i in range(40)
+        ]
+        thin.append(Bar(timestamp=base + timedelta(minutes=3 * 40), open=100.0,
+                        high=110.0, low=100.0, close=105.0, volume=1000))
+        strat.entry_signal(thin)
+        assert strat.tpo_single is True
