@@ -75,6 +75,7 @@ def main():
                     tpo_single_lookback=strat_cfg.get("tpo_single_lookback", 78),
                     tpo_single_max_time=strat_cfg.get("tpo_single_max_time", 2),
                     tight_cross_sep=strat_cfg.get("tight_cross_sep", 0.0),
+                    crowd_rush_th=strat_cfg.get("crowd_rush_th", 0.0),
                 )
             )
             logging.getLogger("tradebot").info(
@@ -134,6 +135,7 @@ def main():
             va_breakout_mult=cfg["risk"].get("va_breakout_mult", 1.0),
             tpo_single_mult=cfg["risk"].get("tpo_single_mult", 1.0),
             tight_cross_mult=cfg["risk"].get("tight_cross_mult", 1.0),
+            crowd_rush_mult=cfg["risk"].get("crowd_rush_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

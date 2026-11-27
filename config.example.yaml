@@ -53,6 +53,13 @@ strategy:
   # entries 86.7% WR (n=15, avg +190) vs extended 37.5% (avg +48);
   # sep <= 0.092 ATR par boost lagta hai (tight_cross_mult), 0 disable
   tight_cross_sep: 0.092
+  # crowd-rush flag (exp74, festival-rush round): pichle 5 bars ka
+  # volume density vs 20-bar average — mandi me bheed ka dhakka-mukki.
+  # Heavy rush (>= 1.386x = 5-bar density 39% above normal) entries
+  # 100% WR (n=5, avg +256) vs normal ~54%; empty mandi (<=0.62) 20%
+  # WR par block reject (net positive). crowd_rush_mult boost, 0
+  # disables
+  crowd_rush_th: 1.386
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -116,6 +123,11 @@ risk:
   # +4232 — 2x dd 0.01 worse (bar fail), 3x dd -19.88, isliye
   # conservative 1.5x (bake bar: dd not worse)
   tight_cross_mult: 1.5
+  # crowd-rush entries 2x (exp74): +3964 -> +4115, dd -17.22 -> -17.20
+  # BETTER; engine-side family 1.5x/2x/3x -> +4054/+4115/+4175, dd
+  # sab me -17.20; thresholds @1.184/@1.6 identical (no knife-edge);
+  # empty-mandi block reject (net -229, 20th WR-vs-money case)
+  crowd_rush_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

@@ -6,11 +6,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +3964 (baseline +89 se)
+- Net PnL: +4115 (baseline +89 se)
 - Win rate: 61.3% (33% se)
-- Max drawdown: -17.22 harness units (-40 se)
-- Trades: 31 | Tests: 68 pass
-- Baked rules: 22 (~210+ combos tested)
+- Max drawdown: -17.20 harness units (-40 se)
+- Trades: 31 | Tests: 70 pass
+- Baked rules: 23 (~220+ combos tested)
 - NOTE: production position_size me int-truncation order ki wajah se
   exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
   numbers production harness se liye jaate hai
@@ -90,6 +90,14 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     +3872/+3964/+4061/+4232 — 2x dd 0.01 worse (bar fail), 3x
     −19.88 — conservative 1.5x. Block side reject (net −1250) par
     observe-list (WR 81.2%, dd −7.13).
+23. Crowd-rush 2x (crowd_rush_mult 2.0 @ density>=1.386, exp74
+    festival-rush): last-5-bar volume density vs 20-bar avg — heavy
+    rush (39% above normal) entries 100% WR (n=5, avg +256) vs
+    baaki 53.8%; boost 2x → +3963.93 → +4114.56, WR same, dd
+    −17.22 → −17.20 BETTER, 4/31 boosted; engine family 1.5x/2x/3x
+    +4054/+4115/+4175 sab me dd −17.20, thresholds @1.184/@1.6
+    identical (no knife-edge) — 2x (house convention, teeno pass).
+    Empty-mandi block reject (net −229, 20th WR-vs-money case).
 
 ## Rejected (imaandari list, sab tested)
 
@@ -293,6 +301,12 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   harness-side EMA (first-close seed) vs engine EMA (SMA-seed) se
   ek boundary trade flip hota hai — ab se official numbers
   engine-side verify se; 2x sirf 0.01 dd se miss, 3x fail.
+- Festival-rush (exp74): mandi ka dhakka-mukki — 4 rush concepts alag
+  (crowd density, escalation streak, climax bar, day pace); asli
+  signal crowd density (rush5): heavy ≥1.386 → 100% WR n=5 avg +256,
+  empty ≤0.62 → 20% WR; block reject (net −229, 20th WR-vs-money),
+  boost PASS — BAKE #23 (crowd_rush 2x): +3964 → +4115, dd −17.20
+  BETTER; family/neighbors stable, no knife-edge.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
@@ -312,6 +326,8 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   10y pe 2x/3x re-try
 - sep>=0.094 extended-entry block (exp73): WR 81.2%, dd −7.13 (2.4x
   better), par net −1250 — risk-reduction profile, 10y pe dekho
+- empty-mandi block rush5<=0.62 (exp74): 20% WR bucket n=5, par net
+  −229 — kam-WR trades bhi paise dete hai; 10y pe dekho
 
 ## Key insights (journey se seekha)
 

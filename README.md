@@ -483,6 +483,24 @@ something.
   dd -17.20 the, engine SMA-seed EMA se boundary trade flip -
   official numbers engine-side). Naya official baseline: +3964 /
   61.3% / dd -17.22 / 31 trades / 22 bakes.
+- Festival-rush round (exp74) - mandi/machi market ka dhakka-mukki
+  crowd effect, 4 rush concepts alag-alag: crowd density (last-5-bar
+  volume vs 20-bar avg), escalation streak (consecutive rising
+  volume bars), rush climax (entry bar = 30-bar volume max), day
+  pace (aaj ka volume typical din ke schedule se kitna aage).
+  Distractors: escal/climax n chhota, day_pace zero separation.
+  ASLI SIGNAL crowd density (rush5): heavy rush (>= 1.386 = density
+  39% above normal) entries 100% WR (n=5, avg +255.74) vs baaki
+  53.8%; empty mandi (<= 0.62) 20% WR (n=5, avg +11) - gradient
+  consistent (0.72 -> 70.8%, 1.39/1.93 -> 100%), knife-edge nahi.
+  BLOCK empty-mandi REJECT (net -229/-485 - 20th WR-vs-money case:
+  kam-WR trades bhi net positive); boost PASS - crowd-rush 2x BAKED
+  (bake #23, crowd_rush_th 1.386 + crowd_rush_mult 2.0):
+  +3963.93 -> +4114.56, WR 61.3% unchanged, dd -17.22 -> -17.20
+  BETTER, 4/31 boosted; engine-side family 1.5x/2x/3x ->
+  +4053.82/+4114.56/+4175.03 sab me dd -17.20; thresholds @1.184/
+  @1.6 identical (no knife-edge). Naya official baseline: +4115 /
+  61.3% / dd -17.20 / 31 trades / 23 bakes.
 
 ## Backtesting — test the strategy on past data first
 

@@ -34,6 +34,7 @@ class SmartExitConfig(ConfluenceConfig):
     tpo_single_lookback: int = 78
     tpo_single_max_time: int = 2
     tight_cross_sep: float = 0.0
+    crowd_rush_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -63,6 +64,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.va_breakout: bool = False
         self.tpo_single: bool = False
         self.tight_cross: bool = False
+        self.crowd_rush: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -211,6 +213,13 @@ class SmartExitStrategy(ConfluenceStrategy):
             if ev is not None and vv is not None and a > 0:
                 sgn = 1.0 if direction.value == "call" else -1.0
                 self.tight_cross = sgn * (ev - vv) / a <= self.config.tight_cross_sep
+        self.crowd_rush = False
+        if self.config.crowd_rush_th > 0 and len(bars) >= 21:
+            vols = [b.volume for b in bars[-21:-1]]
+            avg20 = sum(vols) / len(vols) if vols else 0.0
+            if avg20 > 0:
+                density = sum(b.volume for b in bars[-5:]) / (5.0 * avg20)
+                self.crowd_rush = density >= self.config.crowd_rush_th
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:

@@ -657,3 +657,25 @@ def test_tight_cross_flag():
         ]
         strat.entry_signal(ext)
         assert strat.tight_cross is False
+
+
+def test_crowd_rush_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(crowd_rush_th=1.386))
+        calm = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=1000)
+            for i in range(21)
+        ]
+        strat.entry_signal(calm)
+        assert strat.crowd_rush is False
+        rush = calm[:-5] + [
+            Bar(timestamp=base + timedelta(minutes=3 * (16 + j)), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=3000)
+            for j in range(5)
+        ]
+        strat.entry_signal(rush)
+        assert strat.crowd_rush is True
