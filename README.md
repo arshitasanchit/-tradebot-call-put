@@ -154,6 +154,18 @@ Profit-zone sizing (default ON):
   strict beyond-range gate 90% WR but net collapses +1548 -> +521, right-
   side-of-mid gate -448 with dd -24. The bot's OR logic already sizes
   breakouts 1.5x (baked earlier). Nothing baked.
+- Mindset-list round (business/trader/CEO/billionaire/tycoon, holiday,
+  crash, market-rich, company profit/loss/loan/bankrupt): psychology
+  mindsets are not numeric - skipped honestly. The 4 testable dimensions
+  all degenerate or harmful: short/holiday sessions - 1 such day in 60d,
+  bot already takes 0 trades there (block variant identical); crash days
+  (price <= -1% from prev close) - bot's SINGLE BEST trade (+520) came on
+  a crash day, blocking it cuts net +1548 -> +1028 (crash days are where
+  the money is, not the danger); market-rich (20-day-high entries) - bot
+  NEVER enters at a 20d high (0 blocks, rule inert); big-gap days
+  (>=0.3%) - blocking removes 19/38 trades, net +466, WR 40%, dd -23.
+  Company-level mindsets (earnings/loans/bankruptcy) need fundamentals
+  data we don't have for an index. Nothing baked.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,

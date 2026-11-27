@@ -87,6 +87,13 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   agreement strong par n=3/5; strict gate 90% WR par net +521 (collapse),
   side-gate -448 dd -24. Bot ka or_break 1.5x sizing already baked hai.
   Nothing baked.
+- Mindset-list round (exp56): psych mindsets (CEO/billionaire/tycoon
+  etc.) numeric nahi - skip. Testable 4 dimensions degenerate: short
+  session day 1 hi (bot wahan 0 trades), crash-day block bot ka BEST
+  trade (+520) kaat deta (+1548 -> +1028) — crash days me paisa hai,
+  rich (20d-high) entries me bot kabhi enter hi nahi karta (0 blocks),
+  big-gap block 19 trades kaat ke +466/dd -23. Company fundamentals
+  (earnings/loans/bankrupt) index ke liye data nahi. Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
