@@ -452,3 +452,64 @@ def test_block_call_after_time():
         assert strat3.entry_signal(bars) == Direction.PUT
     finally:
         ConfluenceStrategy.entry_signal = orig
+
+
+def _truth_bars(prev_close, prev_vol, o, h, l, c, vol):
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    return [
+        Bar(timestamp=base, open=100.0, high=100.2, low=99.8, close=prev_close, volume=prev_vol),
+        Bar(timestamp=base + timedelta(minutes=3), open=prev_close, high=prev_close + 0.1,
+            low=prev_close - 0.1, close=prev_close, volume=prev_vol),
+        Bar(timestamp=base + timedelta(minutes=6), open=o, high=h, low=l, close=c, volume=vol),
+    ]
+
+
+def _with_fake_signal(direction):
+    from contextlib import contextmanager
+
+    @contextmanager
+    def patched():
+        from tradebot.confluence import ConfluenceStrategy
+
+        base = ConfluenceStrategy.entry_signal
+        ConfluenceStrategy.entry_signal = lambda self, bars: direction
+        try:
+            yield
+        finally:
+            ConfluenceStrategy.entry_signal = base
+    return patched()
+
+
+def test_truth_score_counts_transparency_checks():
+    strat = SmartExitStrategy(SmartExitConfig())
+    opaque = _truth_bars(101.0, 1000, 100.5, 100.6, 99.9, 100.0, 900)
+    assert strat.truth_score(opaque, "call") == 1
+    clear = _truth_bars(100.0, 1000, 100.0, 101.0, 99.95, 100.9, 1200)
+    assert strat.truth_score(clear, "call") == 4
+    assert strat.truth_score(_bars(2), "call") is None
+
+
+def test_min_truth_score_blocks_opaque_entries():
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(min_truth_score=3))
+        opaque = _truth_bars(101.0, 1000, 100.5, 100.6, 99.9, 100.0, 900)
+        assert strat.entry_signal(opaque) is None
+        clear = _truth_bars(100.0, 1000, 100.0, 101.0, 99.95, 100.9, 1200)
+        assert strat.entry_signal(clear) == Direction.CALL
+        assert strat.entry_signal(_bars(2)) == Direction.CALL
+
+
+def test_min_truth_score_put_direction():
+    with _with_fake_signal(Direction.PUT):
+        strat = SmartExitStrategy(SmartExitConfig(min_truth_score=3))
+        opaque = _truth_bars(99.0, 1000, 99.5, 100.1, 99.4, 100.0, 900)
+        assert strat.entry_signal(opaque) is None
+        clear = _truth_bars(100.0, 1000, 100.0, 100.05, 99.0, 99.1, 1200)
+        assert strat.entry_signal(clear) == Direction.PUT
+
+
+def test_truth_filter_disabled_by_default():
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig())
+        opaque = _truth_bars(101.0, 1000, 100.5, 100.6, 99.9, 100.0, 900)
+        assert strat.entry_signal(opaque) == Direction.CALL

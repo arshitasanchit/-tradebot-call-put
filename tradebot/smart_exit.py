@@ -26,6 +26,7 @@ class SmartExitConfig(ConfluenceConfig):
     high_vol_range_pct: float = 0.0
     round_dist_atr: float = 0.0
     block_call_after: float = 0.0
+    min_truth_score: int = 0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -149,8 +150,39 @@ class SmartExitStrategy(ConfluenceStrategy):
                 if b.low < p.low and b.close > b.open:
                     self.crook_up = True
                     break
+        if self.config.min_truth_score > 0:
+            score = self.truth_score(bars, direction.value)
+            if score is not None and score < self.config.min_truth_score:
+                return None
         self._behaviour_flags(bars, direction)
         return direction
+
+    def truth_score(self, bars: List, direction: str) -> Optional[int]:
+        if len(bars) < 3:
+            return None
+        b = bars[-1]
+        p = bars[-2]
+        rng = b.high - b.low
+        if rng <= 0:
+            rng = 0.0001
+        clv = (b.close - b.low) / rng
+        if direction == "call":
+            checks = (
+                clv >= 0.7,
+                b.close > b.open,
+                (b.close - b.low) <= (b.high - b.close),
+                b.volume > p.volume,
+                b.close > p.close,
+            )
+        else:
+            checks = (
+                clv <= 0.3,
+                b.close < b.open,
+                (b.high - b.close) <= (b.close - b.low),
+                b.volume > p.volume,
+                b.close < p.close,
+            )
+        return sum(checks)
 
     def _behaviour_flags(self, bars: List, direction: object) -> None:
         self.or_break = False

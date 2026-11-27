@@ -29,6 +29,12 @@ strategy:
   # Calls at 13:30+ ran 0% win rate (n=4) while puts stayed strong; verified
   # across 12:30-14:30 thresholds, all same sign
   block_call_after: 13.5
+  # param-satya truth filter (exp68): each entry bar scores 0-5 on candle
+  # transparency (close location, body direction, volume vs prev, close vs
+  # prev); entries scoring below this threshold are skipped as "opaque"
+  # (conflicting signals). score>=3 requirement: 31 trades, win% 55.3 ->
+  # 61.3, dd unchanged (-17.74); 0 disables the filter
+  min_truth_score: 3
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest

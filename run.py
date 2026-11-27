@@ -70,6 +70,7 @@ def main():
                     dead_zone_vap=strat_cfg.get("dead_zone_vap", 0.0),
                     high_vol_range_pct=strat_cfg.get("high_vol_range_pct", 0.0),
                     round_dist_atr=strat_cfg.get("round_dist_atr", 0.0),
+                    min_truth_score=strat_cfg.get("min_truth_score", 0),
                 )
             )
             logging.getLogger("tradebot").info(

@@ -180,6 +180,17 @@ Profit-zone sizing (default ON):
   observe-list candidate yet. YUKTA moderation (big boosts capped 1.5x):
   +983.96 - the boosts ARE the money; capping them cuts net -726.
   Nothing baked from this round.
+- Param Satya / X-ray round (exp68): har entry bar ka "truth score" 0-5
+  (close location in range, body direction, volume vs prev bar, close vs
+  prev bar) - candle kitni "transparent" hai. FILTER ke roop me kaam
+  karta hai: opaque entries (score<=2) skip karne se WR 55.3% -> 61.3%
+  (+6 pts), dd unchanged -17.74, 38 -> 31 trades, net +1710 -> +1599
+  (opaque trades me kuch winners bhi the, isliye net thoda kam). SIZER
+  ke roop me TRAP: high-score (>=3) par 2x size net 1.9x (+3232) par dd
+  DOUBLE -34.7 - risk-adjusted (net/dd) baseline se neeche, leverage ka
+  illusion. Best balanced (block<=2 + 1.5x boost): WR 61.3%, +2384, dd
+  -26 - risk-adjusted still slightly worse than baseline. VERDICT: sirf
+  filter baked (min_truth_score=3, bake #18); boost sizing rejected.
 - Tom Hougaard "School Run" opening-range breakout video (tested 3 ways):
   (1) standalone strategy on SPY 60d (OR = first 30 min, first close outside,
   SL opposite end, TP 5/10/15 pts, one trade/day) ran 42-44% win rate and

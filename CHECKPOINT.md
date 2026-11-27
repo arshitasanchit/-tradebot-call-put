@@ -45,6 +45,13 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     dd EXACTLY same -17.58; 3x bhi +40/dd same — monotonic, no
     knife-edge, conservative 2x baked; crook-DN put 2x reject (dd
     -28.49 EXPLODE), hook-up boost no-op (n=1)
+18. Param Satya truth filter (min_truth_score 3, exp68): har entry bar
+    ka transparency score 0-5 (close location, body direction, volume
+    vs prev, close vs prev); score<3 = "opaque" entry SKIP. 38 -> 31
+    trades; WR 55.3% -> 61.3% (+6 pts), dd -17.74 same, net +1710 ->
+    +1599. Boost side reject (2x on score>=3: net +3232 par dd -34.7
+    DOUBLE — risk-adjusted worse; leverage illusion). Truth-score
+    boost/filter combos sab tested, sirf filter pass.
 
 ## Rejected (imaandari list, sab tested)
 
@@ -193,6 +200,16 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   −275 par WR 57.1% + dd −13.04 — net bar fail, sabse strong
   observe-list candidate; YUKTA (boost cap 1.5x) +983.96 — boosts hi
   paisa hai. Nothing baked.
+- Param Satya / X-ray (exp68): entry-bar truth score 0-5. Filter
+  block<=2 → 31 trades, WR 61.3%, dd −17.74 same, net +1599 —
+  BAKE #18 (BAKED, min_truth_score=3). Sizer boost 2x score>=3 →
+  +3232 par dd −34.7 double — reject (risk-adjusted worse); block<=1
+  58.3% WR; block<=2+boost2x 61.3%/+3127/dd −35; block<=2+boost1.5x
+  61.3%/+2384/dd −26 — balanced but risk-adjusted baseline se neeche.
+  NOTE: exp68 ka pehla run 0-trades bug tha (block threshold default
+  inverted — baseline bhi block ho raha tha); fix ke baad baseline
+  +1710/55.3% byte-perfect reproduce hua, phir bake verify bhi exact
+  match (31/+1599.20/61.3/−17.74).
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
