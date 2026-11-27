@@ -315,3 +315,30 @@ def test_high_vol_sizing_mult():
     assert risk.position_size(1.0) == max(1, int(risk2.position_size(1.0) * 1.25))
     strat.high_vol_regime = False
     assert risk.position_size(1.0) == risk2.position_size(1.0)
+
+
+def test_round_number_dist():
+    from tradebot.indicators import Bar, round_number_dist
+    from datetime import datetime, timedelta, timezone
+
+    t0 = datetime(2026, 1, 5, 14, 30, tzinfo=timezone.utc)
+    near = [Bar(timestamp=t0 + timedelta(minutes=3 * i), open=100, high=100.4, low=99.6, close=100.2, volume=1000) for i in range(20)]
+    d = round_number_dist(near, grid=5.0)
+    assert d is not None and abs(d - 0.2 / 0.8) < 1e-6
+    far = [Bar(timestamp=t0 + timedelta(minutes=3 * i), open=102, high=102.7, low=101.9, close=102.3, volume=1000) for i in range(20)]
+    d2 = round_number_dist(far, grid=5.0)
+    assert d2 is not None and d2 > 2.0
+    assert round_number_dist(near[:5]) is None
+
+
+def test_round_near_sizing_mult():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig(round_dist_atr=0.5))
+    strat.round_near = True
+    strat.last_adx = 27.0
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, round_near_mult=1.25)
+    risk2 = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, round_near_mult=1.0)
+    assert risk.position_size(1.0) == max(1, int(risk2.position_size(1.0) * 1.25))
+    strat.round_near = False
+    assert risk.position_size(1.0) == risk2.position_size(1.0)

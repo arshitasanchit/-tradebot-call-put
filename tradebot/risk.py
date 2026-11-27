@@ -62,7 +62,7 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
@@ -80,6 +80,7 @@ class AdaptiveRiskManager(RiskManager):
         self.breadth_strong_mult = breadth_strong_mult
         self.dead_zone_mult = dead_zone_mult
         self.high_vol_mult = high_vol_mult
+        self.round_near_mult = round_near_mult
         self._last_trade_loss = False
 
     def record_trade_close(self, pnl: float) -> None:
@@ -115,4 +116,6 @@ class AdaptiveRiskManager(RiskManager):
             base = max(1, int(base * self.dead_zone_mult))
         if self.high_vol_mult != 1.0 and getattr(self._strategy, "high_vol_regime", False):
             base = max(1, int(base * self.high_vol_mult))
+        if self.round_near_mult != 1.0 and getattr(self._strategy, "round_near", False):
+            base = max(1, int(base * self.round_near_mult))
         return base

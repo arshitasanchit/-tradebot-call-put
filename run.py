@@ -69,6 +69,7 @@ def main():
                     block_sweep_fades=strat_cfg.get("block_sweep_fades", False),
                     dead_zone_vap=strat_cfg.get("dead_zone_vap", 0.0),
                     high_vol_range_pct=strat_cfg.get("high_vol_range_pct", 0.0),
+                    round_dist_atr=strat_cfg.get("round_dist_atr", 0.0),
                 )
             )
             logging.getLogger("tradebot").info(
@@ -118,6 +119,7 @@ def main():
             breadth_strong_mult=cfg["risk"].get("breadth_strong_mult", 1.0),
             dead_zone_mult=cfg["risk"].get("dead_zone_mult", 1.0),
             high_vol_mult=cfg["risk"].get("high_vol_mult", 1.0),
+            round_near_mult=cfg["risk"].get("round_near_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

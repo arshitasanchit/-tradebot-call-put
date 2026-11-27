@@ -183,3 +183,17 @@ def volume_at_price_ratio(bars: List, lookback: int = 60, buckets: int = 24) -> 
         return None
     idx = min(buckets - 1, max(0, int((segment[-1].close - low) / width)))
     return profile[idx] / peak
+
+
+def round_number_dist(bars: List, grid: float = 5.0, atr_period: int = 14) -> Optional[float]:
+    if len(bars) < atr_period + 1 or grid <= 0:
+        return None
+    trs = []
+    for i in range(len(bars) - atr_period, len(bars)):
+        h, l, pc = bars[i].high, bars[i].low, bars[i - 1].close
+        trs.append(max(h - l, abs(h - pc), abs(l - pc)))
+    atr = sum(trs) / len(trs)
+    if atr <= 0:
+        return None
+    nearest = round(bars[-1].close / grid) * grid
+    return abs(bars[-1].close - nearest) / atr

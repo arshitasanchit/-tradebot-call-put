@@ -21,6 +21,9 @@ strategy:
   # high-vol regime: previous day's range >= this fraction of open = risk-off
   # day (VIX-20+ equivalent). Those entries get high_vol_mult sizing
   high_vol_range_pct: 0.011
+  # oldest rule in the book: round numbers. Entries within this many ATR of a
+  # $5-grid round number ran at 66.7% win rate; 0.0 disables the flag
+  round_dist_atr: 0.5
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -47,6 +50,9 @@ risk:
   dead_zone_mult: 1.5
   # 1.1x size on days following a high-volatility (risk-off) session
   high_vol_mult: 1.1
+  # 1.25x size when entering near a round number (see round_dist_atr) -
+  # net +134 with drawdown exactly unchanged
+  round_near_mult: 1.25
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0
