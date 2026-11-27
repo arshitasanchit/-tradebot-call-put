@@ -160,6 +160,16 @@ something.
 - Bollinger %B: inverted (%B>1 ran 61.5% win rate, %B<0 42.1%).
 - Volatility targeting (high ATR% boost): drawdown worsened (-18.45).
 - DIA-momentum size boost: drawdown exploded (-32.7).
+- Pre-market routine video (Indian market, tested via US equivalents):
+  Nasdaq-prev-day alignment (QQQ): require cuts net +1524 -> +810, dd
+  -26.3 - the bot's best trades come AFTER QQQ-red days (31 trades,
+  51.6% WR, +1352), inverted vs the video; Dow alignment (DIA): require
+  +1306, dd -22.3 - directionally right (57.1% after green days) but
+  net/dd worse; India-VIX-15 threshold (real VIX): blocking VIX<15 days
+  removes 1 trade (+2) - calm days already produce no entries; VIX>=15
+  boost 1.5x: +1986 but dd -39.2 explode. Advances/declines already
+  baked (breadth_strong_mult 1.25). Singapore Nifty: no free overnight
+  futures data. Nothing baked.
 - Support/Resistance 3-method video: (1) breakout->retest->rejection
   entries ran 50.0% (calls) / 42.9% (puts) - no edge; (2) rejection
   reversal at resistance - n=2, too small; (3) trap second-breakout

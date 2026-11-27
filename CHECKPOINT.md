@@ -44,6 +44,10 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 - Dow Theory DIA-confirm require (RE-CHECKED: knife-edge on lookback
   4-bar +1407 / 6-bar +1537 / 7-bar +1444 / 8-bar +1542; live 3Min
   behaviour unverified) — observe-list
+- Pre-market routine video (US equivalents): QQQ-align require +810/dd
+  -26.3 (INVERTED - best trades after QQQ-red days), DIA-align +1306/dd
+  -22.3, VIX-15 block removes 1 trade, VIX>=15 boost dd -39.2 explode;
+  adv/decl already baked (breadth); SGX Nifty no free data. Nothing baked.
 - S/R 3-method video: retest entries 50/43% WR (no edge), rejection
   reversal n=2, trap 2nd-breakout calls 58.3% WR +731 but ALL boost
   variants explode dd (-26 to -46) - observe-list, nothing baked.
