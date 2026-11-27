@@ -180,6 +180,17 @@ Profit-zone sizing (default ON):
   Also noted: PaperBroker buy_option silently rejects orders when cost
   exceeds balance (filled=False, no error) - boost studies must check
   fill, production real brokers do this properly. Nothing baked.
+- Equal Highs/Lows (EQH/EQL) liquidity sweep-fade video: detector
+  (two equal highs/lows in 40-bar base zone, wick sweep within 6 bars,
+  close back inside) fires 275/308 times on 4661 bars, but bot entries
+  coincide with it only n=1-2 per bucket (EQH-call 1, EQH-put 2, EQL-call
+  2, EQL-put 1) - the EMA9xVWAP engine simply never enters at these
+  reversal moments. Blocks: call-at-EQH +4.3 (n=1, noise), put-at-EQL
+  removes the +368 winner (reject). Boosts: puts-2x-at-EQH-sweep +74
+  with dd -17.51 (slightly better) and calls-2x-at-EQL-sweep +37 - real
+  direction but n=2, too small to bake. Observe-list with the trap
+  second-breakout bucket, pending Alpaca 10-year validation. Nothing
+  baked.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,

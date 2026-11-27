@@ -101,6 +101,12 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   explode (puts 2x far: +2095 par dd -35.28). NOTHING BAKED. NOTE:
   PaperBroker buy_option balance se zyada cost par silently reject
   karta hai - boost studies me fill check karo.
+- Equal Highs/Lows liquidity sweep-fade video (exp58): detector 275/308
+  baar fire hota hai par bot entries sirf n=1-2 per bucket (EMA9xVWAP
+  engine in reversal moments pe enter hi nahi karta). Blocks noise ya
+  winner-killer; boosts (puts-2x-at-EQH +74/dd -17.51, calls-2x-at-EQL
+  +37) direction sahi par n=2 — observe-list (trap 2nd-breakout ke
+  saath, Alpaca 10-year validation ka intezaar). Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
