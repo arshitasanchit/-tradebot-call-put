@@ -160,6 +160,14 @@ something.
 - Bollinger %B: inverted (%B>1 ran 61.5% win rate, %B<0 42.1%).
 - Volatility targeting (high ATR% boost): drawdown worsened (-18.45).
 - DIA-momentum size boost: drawdown exploded (-32.7).
+- Double top / double bottom (classic chart patterns, swing pivots k=3,
+  120-bar lookback): ZERO bot entries occur at a double-tested swing level
+  (calls at double-bottom, puts at double-top) — the EMA9+VWAP entries just
+  never land in those zones. Direction-split also exposed the mixed-bucket
+  trap: the naive 75% win-rate bucket was call breakout trades, not pattern
+  trades. double-top-broken calls ran 100% WR but n=4 — too small to bake.
+  Calls entering far from the swing low ran 62.5% WR vs 38.9% near it, but
+  boosting them exploded drawdown (-18 -> -26/32). Nothing baked.
 
 ## Backtesting — test the strategy on past data first
 
