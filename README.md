@@ -164,6 +164,22 @@ Profit-zone sizing (default ON):
   hook-up boost (bot overlap n=1, no-op). Standalone: hook-up 30m
   drift +0.014% (54% up, n=150), crook-up 60m +0.033% (n=683) -
   weak alone but real at the bot's entry moments.
+- Bhagwad Gita round (exp67): Gita's teachings as testable rules, all
+  tested against the fully-baked stack. NISHKAMA KARMA (no profit
+  target, tp=0): +1703.96 vs +1710.03 - detachment from fruit costs
+  almost nothing (-6, dd same) because only 4/38 exits hit TP, but it
+  does not improve either - not baked. SAMATVAM (2.48 equanimity, all
+  sizing mults flat): +248.84, dd -14.32 - proof that the baked sizing
+  mults earn +1461 of the profit (85%); equanimity is expensive here.
+  KRODHA (2.62-63 anger chain) challenged bake #16 directly: cooling
+  0.5x after 2 losses +1383.50, skipping next entry +1564.48 - BOTH
+  lose to the measured 1.5x Dand bump (+1690); on this data the
+  Chanakya answer beats the Gita answer after consecutive losses.
+  VAIRAGYA (0.75x after a win): net -275 (+1435.39) BUT win rate up to
+  57.1% and drawdown much better (-13.04) - fails the net bar, strongest
+  observe-list candidate yet. YUKTA moderation (big boosts capped 1.5x):
+  +983.96 - the boosts ARE the money; capping them cuts net -726.
+  Nothing baked from this round.
 - Tom Hougaard "School Run" opening-range breakout video (tested 3 ways):
   (1) standalone strategy on SPY 60d (OR = first 30 min, first close outside,
   SL opposite end, TP 5/10/15 pts, one trade/day) ran 42-44% win rate and

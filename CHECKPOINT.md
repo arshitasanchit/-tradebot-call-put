@@ -184,9 +184,20 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   overlap: hook-up 1/38 (no-op), crook-up 7/38, crook-dn 6/38.
   Crook-up CALL 2x → +1710/dd same — BAKE #17 (BAKED). Crook-dn PUT
   2x → +4 par dd −28.49 EXPLODE — reject. Hook-dn overlap 0.
+- Bhagwad Gita (exp67): NISHKAMA (tp=0) +1703.96 — phal se detach
+  almost free (−6, dd same, sirf 4/38 TP exits) par improvement nahi;
+  SAMATVAM (sab mults flat) +248.84, dd −14.32 — sizing mults hi
+  +1461 (85%) kamate hai; KRODHA challenge: cool 0.5x +1383 / skip
+  +1564 — dono Dand 1.5x (+1690) se haare, Chanakya > Gita after
+  consecutive losses (is data pe); VAIRAGYA (0.75x after win) net
+  −275 par WR 57.1% + dd −13.04 — net bar fail, sabse strong
+  observe-list candidate; YUKTA (boost cap 1.5x) +983.96 — boosts hi
+  paisa hai. Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
+- VAIRAGYA 0.75x-after-win (exp67): net −275 par WR 57.1% / dd −13.04
+  — dd aur WR dono better, net compromise; 10y data pe dekho
 - Sector dispersion block (0.20-0.35 @ 1h lookback)
 - Pairs |z|>2 boost (n=3)
 - Volume>=avg boost 1.10x (prod dd -19.2)
