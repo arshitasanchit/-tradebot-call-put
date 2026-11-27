@@ -117,6 +117,15 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   puts +368; block variants winners kaatte hain (-364/-468); Krishna
   0-layer boost 2x span 2.5-3.0 ATR pe pass (+1735, dd same) par span
   1.5 ATR par dd -35.29 EXPLODE — knife-edge = reject. Nothing baked.
+- Lakshagraha fire-exit (exp61): pre-planned emergency exits — velocity
+  (adverse 0.5/1.0/1.5 ATR in 2-3 bars → turant exit) aur breadth
+  (neg_frac >= 0.8/0.9 while holding → exit). SAB reject: vel 0.5
+  +504.82, vel 1.0 +734.22, vel 1.0/3bars +1423.51 dd -26.44, breadth
+  0.9 +1063.20 dd -27.19, breadth 0.8 WR 57.9% par dd -36.42 EXPLODE,
+  combo +728.75 dd -28.87. Sirf vel 1.5 'pass' +1548.69 par wo 38 me
+  1 fire, +0.73 = noise/non-binding. exp53 ka conclusion confirm:
+  emergency exit damage ke BAAD fire hota hai — protection entry
+  filters me hai, exit stops me nahi. Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

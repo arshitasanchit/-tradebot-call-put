@@ -214,6 +214,18 @@ Profit-zone sizing (default ON):
   (a doubled loser enters the set) - knife-edge on the span parameter,
   same reason as DIA-confirm and dispersion-block rejections. Nothing
   baked.
+- Lakshagraha fire-exit (pre-planned emergency escape exits: Pandav
+  tunnel out of the burning house): velocity fire-exit (adverse move >=
+  0.5/1.0/1.5 ATR within 2-3 bars -> exit immediately instead of waiting
+  for the time-stop) and breadth fire-exit (sector breadth neg_frac >=
+  0.8/0.9 while holding -> exit). ALL variants rejected: vel 0.5 ATR
+  +504.82, vel 1.0 ATR +734.22, vel 1.0/3 bars +1423.51 with dd -26.44;
+  breadth neg>=0.9 +1063.20 dd -27.19, neg>=0.8 WR 57.9% (up from 55.3%)
+  but dd EXPLODES to -36.42; combo +728.75 dd -28.87. Only vel 1.5 ATR
+  'passed' at +1548.69 but that is 1 fire in 38 trades (+0.73 net) =
+  pure noise, non-binding. Confirms the secure-algo (exp53) finding:
+  emergency/protection exits fire after the damage is done and cut net -
+  protection lives in entry filters, not exit stops. Nothing baked.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
