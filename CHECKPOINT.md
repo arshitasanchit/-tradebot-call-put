@@ -81,6 +81,12 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   hota — untestable. Block-after-11:30 catastrophic (+280), block
   everything after 13:30 kills the put side (+1081) — sirf call-side
   block bake hua.
+- Tom Hougaard School Run ORB video (exp55): standalone on SPY 42-44% WR
+  +9..+37 pts/60d (EOD exits dominate) — weak, video claims nahi mile;
+  bot entries me 28/38 INSIDE opening range (+992 net), beyond-range
+  agreement strong par n=3/5; strict gate 90% WR par net +521 (collapse),
+  side-gate -448 dd -24. Bot ka or_break 1.5x sizing already baked hai.
+  Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

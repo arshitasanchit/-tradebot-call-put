@@ -142,6 +142,18 @@ Profit-zone sizing (default ON):
   puts at 13:30+ ran 66.7% (+465) — block is call-side only. Verified across
   thresholds 12:30/13:00/13:30/14:00/14:30, all same sign, drawdown
   unchanged/better. Net +1524 -> +1548.
+- Tom Hougaard "School Run" opening-range breakout video (tested 3 ways):
+  (1) standalone strategy on SPY 60d (OR = first 30 min, first close outside,
+  SL opposite end, TP 5/10/15 pts, one trade/day) ran 42-44% win rate and
+  +9 to +37 POINTS total over 60 days (+0.16-0.63 pts/day) - 34 of 59 trades
+  exit at EOD with almost nothing; weak here, nothing like the video's
+  claims (likely ES/NQ-futures specific or period-specific); (2) bot-entry
+  agreement buckets: agreed-beyond-range entries are strong (calls >OR-high
+  100% WR n=3, puts <OR-low 80% n=5) but 28 of 38 bot entries are INSIDE the
+  range carrying +992 of the +1548 net - blocking them is fatal; (3) gates:
+  strict beyond-range gate 90% WR but net collapses +1548 -> +521, right-
+  side-of-mid gate -448 with dd -24. The bot's OR logic already sizes
+  breakouts 1.5x (baked earlier). Nothing baked.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
