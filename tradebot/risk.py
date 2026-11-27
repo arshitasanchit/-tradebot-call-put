@@ -67,7 +67,7 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0, tpo_single_mult: float = 1.0, tight_cross_mult: float = 1.0, crowd_rush_mult: float = 1.0, gap_dn_mult: float = 1.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0, tpo_single_mult: float = 1.0, tight_cross_mult: float = 1.0, crowd_rush_mult: float = 1.0, gap_dn_mult: float = 1.0, gas_ignite_mult: float = 1.0):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
@@ -97,6 +97,7 @@ class AdaptiveRiskManager(RiskManager):
         self.tight_cross_mult = tight_cross_mult
         self.crowd_rush_mult = crowd_rush_mult
         self.gap_dn_mult = gap_dn_mult
+        self.gas_ignite_mult = gas_ignite_mult
         self._last_trade_loss = False
         self._consec_losses = 0
 
@@ -156,6 +157,8 @@ class AdaptiveRiskManager(RiskManager):
             base = max(1, int(base * self.crowd_rush_mult))
         if self.gap_dn_mult != 1.0 and getattr(self._strategy, "gap_dn", False):
             base = max(1, int(base * self.gap_dn_mult))
+        if self.gas_ignite_mult != 1.0 and getattr(self._strategy, "gas_ignite", False):
+            base = max(1, int(base * self.gas_ignite_mult))
         return self._affordability(base, premium, balance)
 
     def _affordability(self, qty: int, premium: float, balance: Optional[float]) -> int:

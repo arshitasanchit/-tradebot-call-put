@@ -6,11 +6,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +4647 (baseline +89 se)
+- Net PnL: +4737 (baseline +89 se)
 - Win rate: 61.3% (33% se)
 - Max drawdown: -17.20 harness units (-40 se)
-- Trades: 31 | Tests: 72 pass
-- Baked rules: 24 (~230+ combos tested)
+- Trades: 31 | Tests: 74 pass
+- Baked rules: 25 (~240+ combos tested)
 - NOTE: production position_size me int-truncation order ki wajah se
   exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
   numbers production harness se liye jaate hai
@@ -108,6 +108,19 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     IPO khud: real calendar/lockup data nahi (single-stock effect,
     bot index leta hai) — proxies se month-start n=3 reject, gap-up
     extreme block net −49 reject.
+25. Gas+matchstick 2x (gas_box_th 3.434 + ignite_vol_th 1.235 +
+    gas_ignite_mult 2.0, exp76): compression box (12-bar high-low
+    range ATR me) tight = gas accumulated, aur last-10 volume prior-30
+    se ≥1.235x = matchstick lagi — dono SAME TIME par = boom.
+    Harness-side: tight box n=16 WR 87.5% avg +216 vs loose 33.3%
+    (+34, smooth 2.57–3.56 plateau); ignition surge n=8 WR 100% avg
+    +379; dono milke n=6 sab wins avg +452. Boost 2x → +4647.45 →
+    +4736.85, WR same, dd EXACTLY −17.20, 4/31 boosted; family
+    1.5x/2x/3x → +4720/+4737/+4764 sab me dd −17.20; neighbors box
+    3.063/3.562, ign 1.001 identical, ign 1.641 no regression. Triple
+    gas_leak combo (tight+dry vol+small match) n=0 — hypothesis
+    inverted: ignition volume SURGE chahiye, dry nahi. Loose-box
+    block reject (net +510.82 positive money, 21st WR-vs-money case).
 
 ## Rejected (imaandari list, sab tested)
 

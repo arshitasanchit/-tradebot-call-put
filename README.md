@@ -518,6 +518,30 @@ something.
   baseline: +4647 / 61.3% / dd -17.20 / 31 trades / 24 bakes.
   NOTE: real IPO-calendar/lockup study paid data + single-stock
   trading ke saath hi possible - pending list me.
+- Gas+matchstick round (exp76): compression (gas accumulate) + chhota
+  ignition (matchstick) = boom effect. 5 features scan kiye: 12-bar
+  box height ATR me (gas), last-10 vs prior-30 volume ratio
+  (ignition), trigger bar range (matchstick), box-edge ignition close,
+  triple gas_leak combo. Triple combo (tight box + dry vol + small
+  match) N=0 - hypothesis inverted: volume DRY hone se boom nahi,
+  ignition VOLUME SURGE se boom milta hai. Do asli signal mile:
+  tight box smooth gradient (box_h <= 3.434: n=16 WR 87.5% avg
+  +215.82 vs loose 33.3% avg +34.05, thresholds 2.57-3.56 sab 77-87%
+  - no knife-edge) aur ignition surge (vol ratio >= 1.235: n=8 WR
+  100% avg +379, >= 1.001: 90%). Dono same time (gas + matchstick
+  dono) harness-side n=6 sab wins avg +452. Block side REJECT
+  (loose-box 15 trades net +510.82 positive money, 21st WR-vs-money
+  case). Boost PASS - BAKE #25 (gas_box_th 3.434 + ignite_vol_th
+  1.235 + gas_ignite_mult 2.0): engine-side full-stack +4647.45 ->
+  +4736.85, WR 61.3% unchanged, dd EXACTLY -17.20, 4/31 boosted;
+  family 1.5x/2x/3x -> +4720.06/+4736.85/+4763.91 sab me dd -17.20;
+  threshold neighbors box 3.063/3.562 @2x identical +4736.85, ign
+  1.001 same, 1.641 +4647.45 (no regression kahin bhi). Wiring:
+  SmartExitConfig gas_box_th + ignite_vol_th, strategy gas_ignite
+  flag, AdaptiveRiskManager gas_ignite_mult, run.py +
+  config.example.yaml plumbing, 2 tests added (74 pass); README +
+  CHECKPOINT updated (official baseline now +4737 / 61.3% / -17.20,
+  25 bakes)
 
 ## Backtesting — test the strategy on past data first
 

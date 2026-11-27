@@ -706,3 +706,25 @@ def test_gap_dn_flag():
         ]
         strat.entry_signal(day1 + gapdn_day2)
         assert strat.gap_dn is True
+
+
+def test_gas_ignite_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(gas_box_th=3.434, ignite_vol_th=1.235))
+        calm = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=1000)
+            for i in range(45)
+        ]
+        strat.entry_signal(calm)
+        assert strat.gas_ignite is False
+        ignited = calm[:-10] + [
+            Bar(timestamp=base + timedelta(minutes=3 * (35 + j)), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=3000)
+            for j in range(10)
+        ]
+        strat.entry_signal(ignited)
+        assert strat.gas_ignite is True

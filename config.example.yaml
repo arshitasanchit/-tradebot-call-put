@@ -65,6 +65,14 @@ strategy:
   # supply absorption din, aise din ke entries 75-85% WR aur bot ke
   # sabse bade winners (exp65 se known). gap_dn_mult boost, 0 disable
   gap_dn_boost_th: -4.567
+  # gas+matchstick boost (exp76): compression box (pichle 12 bars ka
+  # high-low range ATR me) tight ho = gas accumulated, aur last 10 bars
+  # ka volume pichle 30 bars se >= ignite_vol_th x ho = matchstick
+  # lagi. Boom effect: aise entries 100% WR (n=6, avg +452) vs tight
+  # box bina ignition 80% (avg +56), loose box 33.3% (avg +34). Dono
+  # conditions same time par honi chahiye, 0 disable
+  gas_box_th: 3.434
+  ignite_vol_th: 1.235
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -138,6 +146,10 @@ risk:
   # threshold family -5.845/-4.567/-3.195 @2x -> +4645/+4647/+4652
   # monotonic, dd sab me same — conservative middle threshold
   gap_dn_mult: 2.0
+  # gas+matchstick entries 2x (exp76): tight compression box + ignition
+  # volume surge dono same time par (engine-side family verify dekho
+  # CHECKPOINT); 0 disable
+  gas_ignite_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

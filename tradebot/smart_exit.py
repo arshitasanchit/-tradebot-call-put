@@ -36,6 +36,8 @@ class SmartExitConfig(ConfluenceConfig):
     tight_cross_sep: float = 0.0
     crowd_rush_th: float = 0.0
     gap_dn_boost_th: float = 0.0
+    gas_box_th: float = 0.0
+    ignite_vol_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -67,6 +69,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.tight_cross: bool = False
         self.crowd_rush: bool = False
         self.gap_dn: bool = False
+        self.gas_ignite: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -227,6 +230,16 @@ class SmartExitStrategy(ConfluenceStrategy):
             if avg20 > 0:
                 density = sum(b.volume for b in bars[-5:]) / (5.0 * avg20)
                 self.crowd_rush = density >= self.config.crowd_rush_th
+        self.gas_ignite = False
+        if self.config.gas_box_th > 0 and self.config.ignite_vol_th > 0 and len(bars) >= 45:
+            a = self._atr14(bars)
+            if a:
+                box = (max(b.high for b in bars[-12:]) - min(b.low for b in bars[-12:])) / a
+                prior = bars[-40:-10]
+                base_vol = sum(b.volume for b in prior) / 30.0
+                recent_vol = sum(b.volume for b in bars[-10:]) / 10.0
+                if box <= self.config.gas_box_th and base_vol > 0 and recent_vol / base_vol >= self.config.ignite_vol_th:
+                    self.gas_ignite = True
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:
