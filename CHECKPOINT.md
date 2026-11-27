@@ -126,6 +126,15 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   1 fire, +0.73 = noise/non-binding. exp53 ka conclusion confirm:
   emergency exit damage ke BAAD fire hota hai — protection entry
   filters me hai, exit stops me nahi. Nothing baked.
+- Girgit smart-switch (exp62): combo flip hone par bet ulta karne ka
+  switch — full-signal flip 316 held bars me ZERO baar fire hua (engine
+  fresh EMA9xVWAP cross pe signal deta hai, state nahi; 18-bar hold ke
+  andar ulta fresh cross kabhi nahi bana). Raw regime flip (EMA9 vs
+  VWAP ulta) sirf 3 baar — sab 09:30 open bar pe, sab OVERNIGHT-held
+  puts, sab +pnl → +45 net / dd −17.57. PaperBroker overnight premium
+  artifact + n=3 → observe-list. Side discovery: bot overnight position
+  hold kar sakta hai (time-stop sessions span karta hai);
+  day-end-flat exit agla natural experiment. Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

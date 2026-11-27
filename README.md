@@ -226,6 +226,22 @@ Profit-zone sizing (default ON):
   pure noise, non-binding. Confirms the secure-algo (exp53) finding:
   emergency/protection exits fire after the damage is done and cut net -
   protection lives in entry filters, not exit stops. Nothing baked.
+- Girgit smart-switch (flip the bet when the indicator combo flips
+  direction mid-trade): tested exit-on-opposite-signal and
+  exit-and-reverse variants. Result: the combo NEVER flips mid-trade -
+  0 opposite signals in 316 held bars across 38 trades, because our
+  engine signals on a fresh EMA9xVWAP cross (a one-bar event), not a
+  standing bullish/bearish state; a fresh opposite cross never happened
+  inside an 18-bar hold. Loosening to the raw regime flip (EMA9 vs VWAP
+  relation reversing while holding) fired only 3 times - all at the
+  09:30 open bar on puts held OVERNIGHT (session VWAP resets, EMA9 is
+  window-scale), all with positive premium (+117.48, +21.55, +22.22):
+  net +1593.06 vs +1547.96 (+45), dd -17.57 vs -17.64. That is an
+  overnight-hold/session-reset artifact of the PaperBroker premium sim,
+  not a real intraday direction flip, and n=3 - observe-list, nothing
+  baked. Side discovery: the bot CAN hold a position overnight (the
+  18-bar time stop spans sessions); a day-end-flat exit rule is the
+  natural follow-up experiment.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
