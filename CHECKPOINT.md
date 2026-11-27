@@ -59,6 +59,14 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 - Double top/bottom chart patterns (ZERO bot entries at double-tested
   levels; direction split exposed mixed-bucket trap; call far-from-low
   boost dd -26/32 explode; double-top-broken calls 100% WR but n=4)
+- Secure-algo / capital-protection layer, 21 variants (exp53): premium
+  SL 10-35% all identical (no trade's premium ever falls 10% before
+  another exit), trails arm4-8/give2-5 (only arm5/give2 binds and it
+  CUTS net +1524 -> +1175 by exiting winners early), daily cap 1-5%
+  identical (worst day loss < $100), DD circuit breaker 0.15-5%
+  (identical or worse; binding 0.15% breaker is sticky - blocks 34/42
+  trades, net +226). Protection = entry filters, not exit stops.
+  Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
@@ -91,8 +99,10 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Agla baby step
 
-- Classic candlestick patterns (engulfing, hammer/pin bar, inside bar) —
-  abhi tak alag se test nahi hue
+- exp51 (3-indicator video re-verification on current stack: RSI 55/45
+  no-trade zone, DI>25 require, EMA33 band) — written, run interrupted,
+  complete karna hai. Fir classic candlestick patterns (engulfing,
+  hammer/pin bar, inside bar) — abhi tak alag se test nahi hue.
 
 ## Journey directive (user ka standing rule)
 

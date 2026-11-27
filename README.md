@@ -195,6 +195,18 @@ something.
   trades. double-top-broken calls ran 100% WR but n=4 — too small to bake.
   Calls entering far from the swing low ran 62.5% WR vs 38.9% near it, but
   boosting them exploded drawdown (-18 -> -26/32). Nothing baked.
+- Secure-algo / capital-protection layer (21 variants): premium stop-loss
+  10-35% (all identical to baseline - no trade's premium ever drops 10%
+  below entry before another exit fires), trailing stops (arm4-8/give2-5 -
+  only arm5/give2 binds and it CUTS net +1524 -> +1175 by exiting winners
+  early), daily loss cap 1-5% (identical - worst day never loses $100),
+  equity drawdown circuit breaker 0.15-5% (identical or worse; a binding
+  0.15% breaker is sticky - it never resets and blocks 34 of 42 trades,
+  net collapses to +226). The existing protection (TP9, time-stop 18 bars,
+  daily cap 5%, max 10 trades/day) plus entry filters already contains
+  risk: dollar drawdown is ~$18 on $10k capital and the hard stop never
+  binds. Protection comes from not entering bad setups, not from exit
+  stops. Nothing baked.
 
 ## Backtesting — test the strategy on past data first
 
