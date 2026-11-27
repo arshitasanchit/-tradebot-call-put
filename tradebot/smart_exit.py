@@ -30,6 +30,7 @@ class SmartExitConfig(ConfluenceConfig):
     operator_sig_lookback: int = 6
     operator_sig_p90_bars: int = 200
     operator_sig_body_frac: float = 0.6
+    gamma_expiry_weekdays: tuple = ()
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -54,6 +55,9 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.round_near: bool = False
         self.crook_up: bool = False
         self.operator_footprint: bool = False
+        self.gamma_expiry: bool = False
+        self.delta_fade: bool = False
+        self.va_breakout: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -165,6 +169,26 @@ class SmartExitStrategy(ConfluenceStrategy):
                 if b.volume >= th and rng > 0 and abs(b.close - b.open) >= self.config.operator_sig_body_frac * rng:
                     self.operator_footprint = True
                     break
+        self.gamma_expiry = bool(
+            self.config.gamma_expiry_weekdays
+            and bars[-1].timestamp.weekday() in self.config.gamma_expiry_weekdays
+        )
+        self.delta_fade = False
+        if len(bars) >= 7 and bars[-1].high > bars[-1].low:
+            d6 = sum(
+                x.volume * (2 * (x.close - x.low) / (x.high - x.low) - 1)
+                for x in bars[-6:]
+            )
+            self.delta_fade = (direction.value == "call" and d6 <= 0) or (
+                direction.value == "put" and d6 >= 0
+            )
+        self.va_breakout = False
+        va = self._prev_day_value_area(bars)
+        if va is not None:
+            val, vah = va
+            self.va_breakout = (direction.value == "call" and bars[-1].close > vah) or (
+                direction.value == "put" and bars[-1].close < val
+            )
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:
@@ -198,6 +222,56 @@ class SmartExitStrategy(ConfluenceStrategy):
                 b.close < p.close,
             )
         return sum(checks)
+
+    def _prev_day_value_area(self, bars: List):
+        if not bars:
+            return None
+        today = bars[-1].timestamp.date()
+        prev = None
+        for b in reversed(bars[:-1]):
+            if b.timestamp.date() != today:
+                prev = b.timestamp.date()
+                break
+        if prev is None:
+            return None
+        dbars = [b for b in bars if b.timestamp.date() == prev]
+        if len(dbars) < 12:
+            return None
+        bins = {}
+        for b in [x for x in bars if x.timestamp.date() <= prev][-500:]:
+            rng = b.high - b.low
+            if rng <= 0:
+                key = round(b.close * 4) / 4
+                bins[key] = bins.get(key, 0) + b.volume
+                continue
+            steps = max(1, int(rng / 0.25))
+            per = b.volume / steps
+            for k in range(steps):
+                key = round((b.low + (k + 0.5) * (rng / steps)) * 4) / 4
+                bins[key] = bins.get(key, 0) + per
+        if not bins:
+            return None
+        total = sum(bins.values())
+        poc = max(bins, key=bins.get)
+        acc = bins[poc]
+        lo = hi = poc
+        keys = sorted(bins)
+        while acc < 0.7 * total:
+            i = keys.index(lo)
+            j = keys.index(hi)
+            nxt_lo = keys[i - 1] if i > 0 else None
+            nxt_hi = keys[j + 1] if j + 1 < len(keys) else None
+            if nxt_lo is None and nxt_hi is None:
+                break
+            vlo = bins[nxt_lo] if nxt_lo is not None else -1.0
+            vhi = bins[nxt_hi] if nxt_hi is not None else -1.0
+            if vhi >= vlo:
+                hi = nxt_hi
+                acc += max(vhi, 0.0)
+            else:
+                lo = nxt_lo
+                acc += max(vlo, 0.0)
+        return lo, hi
 
     def _behaviour_flags(self, bars: List, direction: object) -> None:
         self.or_break = False

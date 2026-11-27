@@ -549,3 +549,70 @@ def test_operator_footprint_sizing_boost():
     strat.operator_footprint = False
     normal = risk.position_size(1.0)
     assert boosted == max(1, int(normal * 2.0))
+
+
+def _two_day_bars(last_close=101.0, last_ts_day=6):
+    from tradebot.indicators import Bar
+
+    bars = []
+    for d, day in ((0, 5), (1, last_ts_day)):
+        for i in range(14):
+            bars.append(Bar(
+                timestamp=datetime(2026, 1, day, 9, 30, tzinfo=timezone.utc) + timedelta(minutes=3 * i),
+                open=100.0, high=100.3, low=99.7, close=100.0, volume=1000,
+            ))
+    bars[-1] = Bar(
+        timestamp=bars[-1].timestamp, open=100.0, high=last_close + 0.2,
+        low=99.9, close=last_close, volume=1000,
+    )
+    return bars
+
+
+def test_gamma_expiry_flag():
+    from tradebot.indicators import Bar
+
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(gamma_expiry_weekdays=(4,)))
+        b = _bars(4, close=100.0)
+        friday = b[:-1] + [Bar(timestamp=datetime(2026, 1, 9, 10, 0, tzinfo=timezone.utc),
+                               open=100.0, high=100.0, low=100.0, close=100.0, volume=1000)]
+        strat.entry_signal(friday)
+        assert strat.gamma_expiry is True
+        monday = b[:-1] + [Bar(timestamp=datetime(2026, 1, 5, 10, 0, tzinfo=timezone.utc),
+                               open=100.0, high=100.0, low=100.0, close=100.0, volume=1000)]
+        strat.entry_signal(monday)
+        assert strat.gamma_expiry is False
+
+
+def test_delta_fade_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig())
+        weak = list(_bars(7, close=100.0))
+        weak[-6:] = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.2, high=100.3,
+                low=99.5, close=99.6, volume=1000)
+            for i in range(6)
+        ]
+        strat.entry_signal(weak)
+        assert strat.delta_fade is True
+        strong = list(_bars(7, close=100.0))
+        strong[-6:] = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=99.7, high=100.5,
+                low=99.6, close=100.4, volume=1000)
+            for i in range(6)
+        ]
+        strat.entry_signal(strong)
+        assert strat.delta_fade is False
+
+
+def test_va_breakout_flag():
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig())
+        strat.entry_signal(_two_day_bars(last_close=101.0))
+        assert strat.va_breakout is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2.entry_signal(_two_day_bars(last_close=100.0))
+        assert strat2.va_breakout is False

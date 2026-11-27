@@ -43,3 +43,26 @@ def test_position_size_balance_clamp():
     assert clamped == 5
     assert clamped < unclamped
     assert risk.position_size(1.0, balance=100000.0) == unclamped
+
+
+def test_exp70_mults_size_boosts():
+    from tradebot.risk import AdaptiveRiskManager
+    from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat,
+                               gamma_expiry_mult=2.0, delta_fade_mult=2.0,
+                               va_breakout_mult=2.0)
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    strat.gamma_expiry = True
+    g = risk.position_size(1.0)
+    strat.gamma_expiry = False
+    strat.delta_fade = True
+    d = risk.position_size(1.0)
+    strat.delta_fade = False
+    strat.va_breakout = True
+    v = risk.position_size(1.0)
+    assert g == max(1, int(normal * 2.0))
+    assert d == max(1, int(normal * 2.0))
+    assert v == max(1, int(normal * 2.0))

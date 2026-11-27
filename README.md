@@ -207,6 +207,23 @@ Profit-zone sizing (default ON):
   Balance-aware affordability clamp added to position_size (a 2x-boosted
   entry previously got REJECTED whole when cost > balance, losing a +197
   winner; now it fills floor-to-afford), wired through runner.py.
+- 10-concepts round (exp70): heat map, time & sales, gamma exposure,
+  footprint, delta, VWAP, order flow, AMT, volume profile, market
+  profile - EACH tested separately via best-possible OHLCV proxy (real
+  order-book/options-chain/tick feed paid hai, honest proxies):
+  heatmap_hvn n=2 (no data), fp_stack n=0 (no overlap), tape_fast
+  block REJECT (dd -27.84 explode), of_dom3 boost REJECT (+3171 par dd
+  -34.95 double, risk-adjusted worse), vp_prevpoc block REJECT
+  (winners removed, net -918), mp_trendday block REJECT (net -82, no
+  WR gain), vwap_far block: dd -17.47 -> -6.50 par net -876 -
+  observe-list risk-reduction option, not dominant. THREE PASS:
+  gamma_friday (expiry-day entries 83.3% WR n=6), delta_fade (entry
+  AGAINST 6-bar cumulative delta, 71.4% WR n=7 - 16th inversion),
+  va_breakout (entry outside prev-day 70% value area, 100% WR n=4).
+  TRIPLE STACK 2x each BAKED (bake #20): +2045 -> +3435 (+68%), dd
+  -17.47 -> -17.22 BETTER, WR 61.3% unchanged, 13/31 boosted;
+  production verify byte-perfect. Caveat: proxies, not real GEX/
+  delta/tape - 10-year validation pending.
 - Tom Hougaard "School Run" opening-range breakout video (tested 3 ways):
   (1) standalone strategy on SPY 60d (OR = first 30 min, first close outside,
   SL opposite end, TP 5/10/15 pts, one trade/day) ran 42-44% win rate and

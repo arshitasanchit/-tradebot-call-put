@@ -35,6 +35,11 @@ strategy:
   # (conflicting signals). score>=3 requirement: 31 trades, win% 55.3 ->
   # 61.3, dd unchanged (-17.74); 0 disables the filter
   min_truth_score: 3
+  # gamma-expiry sizing flag (exp70): weekday numbers (Mon=0) jis din index
+  # options expire — dealer gamma pinning/unpinning din; US weekly = Friday
+  # (4), NIFTY weekly = Thursday (3). Bot ke expiry-day entries 83.3% WR
+  # (n=6) vs 56% baaki din; 0 disables
+  gamma_expiry_weekdays: [4]
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -80,6 +85,17 @@ risk:
   # bot entries in their shadow won 5/5 (+887, avg +177 vs 53.8% clean);
   # boost family monotonic 1.5x/2x/3x with dd IMPROVING (-17.74 -> -17.34)
   operator_mult: 2.0
+  # exp70 winners (2x each, stacking capped by affordability):
+  # gamma_expiry = index-expiry day entries (83.3% WR bucket)
+  # delta_fade = entry AGAINST 6-bar cumulative delta (71.4% WR bucket —
+  #   16th inversion: crowd chases delta, fade wins)
+  # va_breakout = entry outside previous day's 70% value area in trade
+  #   direction (100% WR bucket n=4)
+  # triple stack: +2045 -> +3435 (+68%), dd -17.47 -> -17.22 BETTER,
+  # WR unchanged; 13/31 trades boosted
+  gamma_expiry_mult: 2.0
+  delta_fade_mult: 2.0
+  va_breakout_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

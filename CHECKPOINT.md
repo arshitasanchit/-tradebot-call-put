@@ -62,6 +62,16 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     IMPROVE (-17.57/-17.47/-17.34) — conservative 2x baked. Balance-aware
     affordability clamp bhi add (pura trade reject hone ki jagah ab
     affordable qty fill hoti hai).
+20. Expiry-day + delta-fade + VA-breakout 2x triple (exp70, 10-concepts
+    round): gamma_expiry (expiry weekday entries, 83.3% WR n=6),
+    delta_fade (entry against 6-bar cumulative delta, 71.4% WR — 16th
+    inversion), va_breakout (prev-day 70% VA breakout entries, 100% WR
+    n=4). Har concept ALAG test hua; 4 reject (tape_fast dd explode,
+    of_dom3 risk-adjusted worse, vp_prevpoc/mp_trendday net negative),
+    vwap_far block dd -6.50 par net -876 (observe-list). TRIPLE 2x:
+    +2045 -> +3435 (+68%), dd -17.22 BETTER, WR same — journey ka
+    sabse bada single-round jump. Caveat: OHLCV proxies, real
+    GEX/delta/L2 feed paid hai.
 
 ## Rejected (imaandari list, sab tested)
 
@@ -228,6 +238,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   attempt (no-clamp) ek +197 winner trade reject kar raha tha (cost >
   balance, buy_option all-or-nothing); position_size ab balance-aware
   hai (affordability floor), baseline byte-perfect re-verified.
+- 10-concepts (exp70): heat map/time&sales/GEX/footprint/delta/VWAP/
+  order-flow/AMT/volume-profile/market-profile sab alag — 3 winners
+  (gamma expiry, delta fade, VA breakout) TRIPLE 2x → +3435 (+68%)
+  dd −17.22 — BAKE #20 (BAKED). vwap_far block dd −6.50 par net −876
+  — observe-list. of_dom3/tape_fast/vp_prevpoc/mp_trendday reject.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
