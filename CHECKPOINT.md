@@ -147,6 +147,16 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   contributors hai. Note: bot loss side pe ALREADY ek-ek-run hai
   (32/38 fast small cuts, avgL −5.28; winners avg +78). Nothing
   baked.
+- Ghar ka bhedi / insider-footprint (exp64, Wyckoff effort-vs-result):
+  absorption bars (vol≥2x, tiny body, n=132) weak drift (+0.018%/30m);
+  block entries 3/6 bars after → −77/−447, 6-bar dd −24.11 EXPLODE
+  (rare entries winners the) — reject. ASLI RAAZ: ignition bars
+  (vol≥2.5x, bada body) ke baad market FADE karta hai — big green
+  high-volume ke baad 60m mean −0.161%, sirf 30% up; boom chase karna
+  crowd-trap hai (INVERTED, 13+ video lessons jaisa). Par bot wahan
+  kabhi enter hi nahi karta (0/38 overlap) — fresh-cross engine
+  already chase nahi karta. Nothing baked; bot mole ke raaz ke sahi
+  side pe already khada hai.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

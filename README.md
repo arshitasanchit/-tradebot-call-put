@@ -258,6 +258,19 @@ Profit-zone sizing (default ON):
   Note: the bot ALREADY trades the ek-ek-run spirit on the loss side:
   32/38 exits are fast small cuts (avg loss -5.28) while winners run to
   avg +77.99 - the profile is already cut-loss-fast / let-winners-run.
+- Ghar ka bhedi / insider-footprint round (effort-vs-result, Wyckoff):
+  absorption bars (vol >= 2x avg, tiny body, n=132) drift mildly up
+  (+0.018%/30m) - weak signal alone; blocking bot entries within 3/6
+  bars of absorption cuts net -77/-447 and 6-bar version explodes dd
+  to -24.11 (those rare entries were winners) - reject. The REAL
+  secret found: IGNITION bars (vol >= 2.5x, big body, n=30 up / 48
+  down) are followed by FADES, not continuation - after big green
+  high-volume bars the market falls (fwd 60m mean -0.161%, only 30%
+  up); chasing the boom is the crowd-trap, INVERTED like 13+ earlier
+  video lessons. But the bot NEVER enters on/after ignition bars (0/38
+  overlap) - the fresh-cross entry engine already refuses to chase -
+  so no block/boost is even applicable. Nothing baked; bot is already
+  standing on the right side of the mole's secret.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
