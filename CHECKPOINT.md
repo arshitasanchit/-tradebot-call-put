@@ -94,6 +94,13 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   rich (20d-high) entries me bot kabhi enter hi nahi karta (0 blocks),
   big-gap block 19 trades kaat ke +466/dd -23. Company fundamentals
   (earnings/loans/bankrupt) index ke liye data nahi. Nothing baked.
+- Rotation video (large->mid->small cap catch-up, exp57): IWM lead-lag
+  INVERTED (IWM@high -> next-day SPY -0.42%, IWM far -> +0.09%); bot
+  already trades the IWM-far side (29/38 entries, calls 81.8% WR);
+  boosts trivial (n=1, PaperBroker balance-rejection artifact) ya dd
+  explode (puts 2x far: +2095 par dd -35.28). NOTHING BAKED. NOTE:
+  PaperBroker buy_option balance se zyada cost par silently reject
+  karta hai - boost studies me fill check karo.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

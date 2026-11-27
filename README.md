@@ -166,6 +166,20 @@ Profit-zone sizing (default ON):
   (>=0.3%) - blocking removes 19/38 trades, net +466, WR 40%, dd -23.
   Company-level mindsets (earnings/loans/bankruptcy) need fundamentals
   data we don't have for an index. Nothing baked.
+- Large-cap -> mid/small-cap rotation video (crypto BTC->ETH->XRP story,
+  tested with SPY/IWM + 12 sector ETFs): day-level lead-lag INVERTED -
+  when IWM (small caps) is near its 20d high, next-day SPY averaged
+  -0.421% (n=13); when IWM lags far below its high, next-day SPY averaged
+  +0.087% (n=13) - the opposite of the catch-up story on this period.
+  Bot entries cluster when IWM is far below its high (29/38 trades, calls
+  there 81.8% WR) - the bot already trades the lagging-rotation side.
+  Boost variants: calls-2x-when-IWM@high is an artifact (PaperBroker
+  balance cap silently rejects the 122-contract buy, deleting the trade);
+  puts-2x-when-IWM-far +2095 but drawdown explodes -17.64 -> -35.28
+  (just doubling exposure on 18 trades); block-puts-when-IWM@high n=1.
+  Also noted: PaperBroker buy_option silently rejects orders when cost
+  exceeds balance (filled=False, no error) - boost studies must check
+  fill, production real brokers do this properly. Nothing baked.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
