@@ -44,6 +44,9 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 - Dow Theory DIA-confirm require (RE-CHECKED: knife-edge on lookback
   4-bar +1407 / 6-bar +1537 / 7-bar +1444 / 8-bar +1542; live 3Min
   behaviour unverified) — observe-list
+- S/R 3-method video: retest entries 50/43% WR (no edge), rejection
+  reversal n=2, trap 2nd-breakout calls 58.3% WR +731 but ALL boost
+  variants explode dd (-26 to -46) - observe-list, nothing baked.
 - DMC video strategy (all 4 concepts + fail-to-extend early exit):
   untested body levels 1 entry / regained n=2 / wicks 0 entries /
   HTF-align degenerate (bot already skips all red-prev days; blocking

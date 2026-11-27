@@ -160,6 +160,13 @@ something.
 - Bollinger %B: inverted (%B>1 ran 61.5% win rate, %B<0 42.1%).
 - Volatility targeting (high ATR% boost): drawdown worsened (-18.45).
 - DIA-momentum size boost: drawdown exploded (-32.7).
+- Support/Resistance 3-method video: (1) breakout->retest->rejection
+  entries ran 50.0% (calls) / 42.9% (puts) - no edge; (2) rejection
+  reversal at resistance - n=2, too small; (3) trap second-breakout
+  calls (the video's "most powerful") ran 58.3% WR / +731 on 12 trades
+  but boosting them explodes drawdown in every variant (1.5x: -26.3,
+  2x: -31.3, 3x: -46.2 vs -17.65 baseline) - net gain is real but
+  concentrated risk. Observe-list. Nothing baked.
 - Dumb Money Concepts (DMC) video strategy, all 4 core concepts + early
   exit rule tested separately: (1) untested HTF daily-body levels - only
   1 bot entry ever near one (entries never land at these levels);
