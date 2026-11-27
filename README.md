@@ -574,6 +574,13 @@ something.
   positive money kaata hai (net +307); RSI-ge block catastrophic.
   Wiring revert. Official baseline unchanged: +4737 / 61.3% /
   -17.20 / 25 bakes
+- Greedy-day round (exp80, "crazy day" video - fat profit protect karo, revenge mat karo):
+  3 concepts. Early booking (gain >= 6%/7% ya 6% + 0.5 ATR reversal bar) monsters ko early
+  kaat deta hai (net +3452/+4104/+3921 vs +4737) - REJECT. Anti-revenge cooldown (big-win
+  ke baad 0.5x): win>=300 kabhi trigger nahi, win>=150 par 2 trades net +4.21 = noise -
+  bake nahi. Violent-reversal-day 0.5x guard (day swing >= 3 ATR): 24/31 trades, net
+  +3143 par dd -8.55 - paisa aadha, dd aadha; risk-reduction observe profile, bake bar
+  fail. Koi bake nahi, baseline unchanged +4737/61.3%/-17.20/25 bakes.
 - FVG-differentiation round (exp79): FVG ke teen types video ke
   rules se classify kiye (third candle bar2 ki wick ke andar close
   = pullback expected, wick se upar = breakaway, body ke andar =

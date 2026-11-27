@@ -124,6 +124,14 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Rejected (imaandari list, sab tested)
 
+- Greedy-day/profit-protection (exp80, "crazy day - 1.2L profit 15 min me gaya, jo mila le ke niklo"):
+  teen concepts test kiye. (A) Early profit-booking (gain >= 6%/7% ya >=6% + reversal bar 0.5 ATR):
+  net +3452/+4104/+3921 vs +4737 — monsters ko early kaat deta hai, REJECT. (B) Anti-revenge
+  (big win ke baad next size 0.5x): win>=300 par koi effect nahi (kabhi trigger nahi hua),
+  win>=150 par sirf 2 trades, net +4741 (+4.21 = noise-level, bake nahi). (C) Violent-reversal-day
+  guard 0.5x (day swing >= 3/4 ATR par 24/31 trades affected): net +3142.99 par dd -8.55 —
+  paisa aadha, dd aadha. Risk-reduction OBSERVE profile (bare minimum trading wale din ke liye
+  option), bake bar fail (net girna). Koi bake nahi.
 - FVG differentiation (exp79, wick-close=Pullback / breakaway /
   IFVG body-close teen types): direction-FVG last-10-bars me
   classify karke scan. Data video se INVERTED: breakaway FVG
