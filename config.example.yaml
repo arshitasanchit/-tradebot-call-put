@@ -63,6 +63,11 @@ risk:
   # drawdown -17.57 vs -17.64 (slightly better), 6 boosted trades
   consec_loss_mult: 1.5
   consec_loss_th: 2
+  # 2x size on CALL entries right after a "crook" bar (bar breaks the
+  # previous bar's low but closes green - failed down-move, hook-or-crook
+  # round exp66): net +20 on 7 boosted trades, drawdown exactly unchanged;
+  # 3x also positive (+40) with dd unchanged - conservative 2x baked
+  crook_up_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

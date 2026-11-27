@@ -6,11 +6,14 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +1693 (baseline +89 se)
+- Net PnL: +1710 (baseline +89 se)
 - Win rate: 55.3% (33% se)
-- Max drawdown: -17.57 harness units (-40 se)
-- Trades: 38 | Tests: 52 pass
-- Baked rules: 16 (~150+ combos tested)
+- Max drawdown: -17.58 harness units (-40 se)
+- Trades: 38 | Tests: 53 pass
+- Baked rules: 17 (~160+ combos tested)
+- NOTE: production position_size me int-truncation order ki wajah se
+  exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
+  numbers production harness se liye jaate hai
 
 ## Baked rules (order me)
 
@@ -33,9 +36,15 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     12:30-14:30 same sign; +1524 -> +1548, dd same/better
 16. Chanakya DAND — consec-loss 1.5x (consec_loss_mult 1.5 @ 2+ consecutive
     losses, exp65): single measured bump, NOT geometric martingale;
-    6 boosted trades; +1548 -> +1693 (+145), dd -17.64 -> -17.57
-    (BETTER), WR 55.3% same; family robust (1.5x/2x, 2/3-loss all
+    6 boosted trades; +1548 -> +1690 production (+142), dd -17.64 ->
+    -17.58 (BETTER), WR 55.3% same; family robust (1.5x/2x, 2/3-loss all
     positive, no knife-edge)
+17. Crook-up CALL 2x (crook_up_mult 2.0, exp66 hook-or-crook): bar jo
+    pichle bar ka low tote par green close kare — aisi bar ke 1-bar
+    andar CALL entry 2x size; 7 boosted trades; +1690 -> +1710 (+20),
+    dd EXACTLY same -17.58; 3x bhi +40/dd same — monotonic, no
+    knife-edge, conservative 2x baked; crook-DN put 2x reject (dd
+    -28.49 EXPLODE), hook-up boost no-op (n=1)
 
 ## Rejected (imaandari list, sab tested)
 
@@ -168,8 +177,13 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   sizing better, reject. BHED (gap-day blocks gapdn/gapup/flat) →
   +694/+1376/+1067 — gap-down day entries bot ke sabse bade winners
   (+854), flat-day block WR 72%/dd −14 deta par net −481 — reject.
-  SIRF DAND pass: consec-loss 1.5x @2+ losses → +1693, dd −17.57
-  better — BAKE #16 (BAKED).
+  SIRF DAND pass: consec-loss 1.5x @2+ losses → +1690 production, dd
+  −17.58 better — BAKE #16 (BAKED).
+- Hook-or-crook (exp66): hook-up (20-bar low sweep + up close) n=150
+  standalone 30m +0.014% 54% up; crook-up n=683 60m +0.033%; bot
+  overlap: hook-up 1/38 (no-op), crook-up 7/38, crook-dn 6/38.
+  Crook-up CALL 2x → +1710/dd same — BAKE #17 (BAKED). Crook-dn PUT
+  2x → +4 par dd −28.49 EXPLODE — reject. Hook-dn overlap 0.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

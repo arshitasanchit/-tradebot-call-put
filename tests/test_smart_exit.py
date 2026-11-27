@@ -185,6 +185,55 @@ def test_consec_loss_sizing_boost():
     assert risk_off.position_size(1.0) == max(1, int(base_n * 1.5))
 
 
+def test_crook_up_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig(trend_adx_min=0.0, trend_require_macd=False,
+                                              rsi_block_hi=0.0, rsi_block_lo=0.0,
+                                              block_sweep_fades=False))
+    from tradebot.confluence import ConfluenceStrategy
+
+    base = ConfluenceStrategy.entry_signal
+
+    def fake_signal(self, bars):
+        return Direction.CALL
+
+    ConfluenceStrategy.entry_signal = fake_signal
+    try:
+        flat = _bars(4, close=100.0)
+        assert strat.entry_signal(flat) == Direction.CALL
+        assert strat.crook_up is False
+        crook_bars = [
+            Bar(
+                timestamp=datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc) + timedelta(minutes=3 * i),
+                open=100.0,
+                high=100.5 if i != 2 else 101.5,
+                low=100.0 if i != 2 else 99.0,
+                close=100.0 if i != 2 else 101.0,
+                volume=1000,
+            )
+            for i in range(4)
+        ]
+        strat2 = SmartExitStrategy(SmartExitConfig(trend_adx_min=0.0, trend_require_macd=False,
+                                                   rsi_block_hi=0.0, rsi_block_lo=0.0,
+                                                   block_sweep_fades=False))
+        assert strat2.entry_signal(crook_bars) == Direction.CALL
+        assert strat2.crook_up is True
+    finally:
+        ConfluenceStrategy.entry_signal = base
+
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat2,
+                               crook_up_mult=2.0)
+    risk._strategy.last_adx = 27.0
+    normal = AdaptiveRiskManager(RiskConfig(capital=10000.0),
+                                 SmartExitStrategy(SmartExitConfig()),
+                                 crook_up_mult=1.0)
+    normal._strategy.last_adx = 27.0
+    boosted = risk.position_size(1.0)
+    plain = normal.position_size(1.0)
+    assert boosted == max(1, int(plain * 2.0))
+
+
 def test_event_day_sizing_boost():
     from tradebot.risk import AdaptiveRiskManager, RiskConfig
 

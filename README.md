@@ -145,13 +145,25 @@ Profit-zone sizing (default ON):
 - `consec_loss_mult: 1.5` (with `consec_loss_th: 2`) — Chanakya DAND
   ("punish"): after 2+ consecutive losses the next entry gets one
   measured 1.5x bump (single bump, NOT geometric martingale). 6 boosted
-  trades; net +1548 -> +1693 (+145), drawdown -17.64 -> -17.57 (slightly
-  BETTER), win rate unchanged 55.3%. Robust across the family: 2x @
-  2-losses +303 (dd -18.09 slightly worse - rejected, 1.5x chosen),
-  2x/1.5x @ 3-losses also positive (dd same) - no knife-edge. The other
-  three Chanakya upays (Saam: block wild candles; Daam: hard ADX>=25
-  gate; Bhed: gap-day blocks) all REJECTED - wild candles and gap-down
-  days are where the bot's biggest winners live.
+  trades; net +1548 -> +1690 in the production harness (the pre-bake
+  experiment showed +1693; -3 is int-truncation order in production
+  position_size), drawdown -17.64 -> -17.58 (BETTER), win rate unchanged
+  55.3%. Robust across the family: 2x @ 2-losses +303 (dd -18.09
+  slightly worse - rejected, 1.5x chosen), 2x/1.5x @ 3-losses also
+  positive (dd same) - no knife-edge. The other three Chanakya upays
+  (Saam: block wild candles; Daam: hard ADX>=25 gate; Bhed: gap-day
+  blocks) all REJECTED - wild candles and gap-down days are where the
+  bot's biggest winners live.
+- `crook_up_mult: 2.0` — hook-or-crook round (exp66): a "crook" bar
+  breaks the previous bar's low but closes green (failed down-move).
+  CALL entries within 1 bar of a crook bar get 2x size. 7 boosted
+  trades; net +1690 -> +1710 (+20), drawdown EXACTLY unchanged (-17.58);
+  multiplier family monotonic (3x also +40 with dd unchanged, no
+  knife-edge) - conservative 2x baked. REJECTED from the same round:
+  PUT-2x after crook-DOWN (net +4 but dd EXPLODES to -28.49) and
+  hook-up boost (bot overlap n=1, no-op). Standalone: hook-up 30m
+  drift +0.014% (54% up, n=150), crook-up 60m +0.033% (n=683) -
+  weak alone but real at the bot's entry moments.
 - Tom Hougaard "School Run" opening-range breakout video (tested 3 ways):
   (1) standalone strategy on SPY 60d (OR = first 30 min, first close outside,
   SL opposite end, TP 5/10/15 pts, one trade/day) ran 42-44% win rate and
@@ -282,15 +294,16 @@ Profit-zone sizing (default ON):
   so no block/boost is even applicable. Nothing baked; bot is already
   standing on the right side of the mole's secret.
 
-Measured on 60d real SPY data: net PnL +89 -> +1693 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +1710 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
 news-event days, 2x on rising volume, 0.5x on dry volume, 1.5x on opening-
 range breakouts, 0.5x mid-range, 1.25x in trendline chop, 1.5x on BOS,
 1.25x on strong sector breadth, 1.5x on dead price zones, 1.1x after
 high-vol sessions, 1.25x near round numbers, late-day call block,
-sweep-fade block, 1.5x after 2+ consecutive losses), max drawdown -40 ->
--17.6, win rate 33% -> 55%.
+sweep-fade block, 1.5x after 2+ consecutive losses, 2x calls after
+failed-down-move crook bars), max drawdown -40 -> -17.6, win rate
+33% -> 55%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

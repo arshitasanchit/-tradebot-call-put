@@ -48,6 +48,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.vap_dead: bool = False
         self.high_vol_regime: bool = False
         self.round_near: bool = False
+        self.crook_up: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -142,6 +143,12 @@ class SmartExitStrategy(ConfluenceStrategy):
         if self.config.round_dist_atr > 0:
             rnd = round_number_dist(bars)
             self.round_near = rnd is not None and rnd <= self.config.round_dist_atr
+        self.crook_up = False
+        if direction.value == "call" and len(bars) >= 3:
+            for b, p in ((bars[-1], bars[-2]), (bars[-2], bars[-3])):
+                if b.low < p.low and b.close > b.open:
+                    self.crook_up = True
+                    break
         self._behaviour_flags(bars, direction)
         return direction
 
