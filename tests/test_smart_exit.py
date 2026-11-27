@@ -813,3 +813,22 @@ def test_flag_count_and_min_flags_block():
         strat.breadth_neg_frac = None
         assert strat.entry_signal(bars) is None
         assert strat.flag_count == 0
+
+
+def test_aligned_streak_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0 + i, high=100.5 + i,
+            low=99.8 + i, close=100.3 + i, volume=1000)
+        for i in range(10)
+    ]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(streak_th=4))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.aligned_streak >= 4
+        assert strat.streak_hot is True
+        strat2 = SmartExitStrategy(SmartExitConfig(streak_th=0))
+        strat2._behaviour_flags(bars, Direction.CALL)
+        assert strat2.streak_hot is False
