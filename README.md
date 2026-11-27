@@ -556,6 +556,24 @@ something.
   @1.1x se +5353 @2x tak) par dd -17.20 -> -18.77/-21.37/-25.55/
   -34.41 blast - dd bar har multiplier par FAIL, wiring revert.
   Official baseline unchanged: +4737 / 61.3% / -17.20 / 25 bakes
+- Curtain/shadow round (exp78, "hathi ke dant khane ke aur,
+  dikhane ke aur - parde ke piche shadow see-through"): entry-bar
+  anatomy ka 7-feature scan (close position, direction-aligned
+  honest/anti close, body fraction, adverse wick, 10-bar extreme,
+  RSI confirmation, shadow flag). Curtain ka raaz INVERTED nikla:
+  shadow-heavy candles (chhota body, bada wick - parde ke piche ka
+  asli elephant) par entries 75% WR avg +210.28 (n=16, smooth
+  plateau 0.65-0.71, no knife-edge) jabki full-body conviction
+  candles (dikhane ke dant - crowd ke liye display) 46.7% WR avg
+  +91.50, extreme pe 37-44% WR avg +35-45. RSI confirmation bhi
+  inverted: RSI quiet (le) 90% WR par avg +97, RSI confirmed (ge)
+  47.6% WR par monsters (+1224/+1039) usi side. Par koi action
+  bake bar pass nahi kar paya: shadow boost engine-side +4827 @1.5x
+  se +4914 @2x tak net badhata hai par dd -21.13/-29.05/-29.28/
+  -34.41 (bar -17.20) - har multiplier pe FAIL; full-body block
+  positive money kaata hai (net +307); RSI-ge block catastrophic.
+  Wiring revert. Official baseline unchanged: +4737 / 61.3% /
+  -17.20 / 25 bakes
 
 ## Backtesting — test the strategy on past data first
 

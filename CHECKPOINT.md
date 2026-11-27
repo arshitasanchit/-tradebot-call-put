@@ -124,6 +124,20 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Rejected (imaandari list, sab tested)
 
+- Curtain/shadow elephant "hathi ke dant khane ke aur dikhane ke aur"
+  (exp78): entry-bar anatomy scan (close_pos, direction-aligned hon/
+  anti close, body_frac, adverse wick ATR, 10-bar extreme close,
+  RSI confirmation, shadow flag). ASLI FINDING (inverted): shadow-
+  heavy candles (body <= 0.69 of range, parde ke piche chhupa
+  elephant) entries 75% WR avg +210.28 (n=16, smooth plateau
+  0.65-0.71) vs full-body dikhane-ke-dant display candles 46.7%
+  avg +91.50 (ge 0.783+: 37-44% WR, avg +35-45) — dikhawa crowd ke
+  liye hai. Par dono actions fail: shadow boost engine-side har
+  multiplier par dd bar FAIL — 1.5x @0.688 +4827.20/dd −21.13,
+  2x +4913.54/dd −29.05, @0.653 −29.28, @0.712 −34.41 (bar −17.20);
+  full-body block positive money kaata hai (n=8 net +307);
+  RSI-conf le side 90% WR par avg sirf +97 (ge side me +1224/+1039
+  monsters hai — block catastrophic). Wiring revert, sirf docs.
 - Silent-guard "kutta chor ko dekh ke na bhoonke" (exp77): threat bar
   (entry ke against bada body pichle 3 bars me) ke baad entries avg
   +72 vs clean tape avg +219; chup threat (kam volume, n=11) avg sirf
