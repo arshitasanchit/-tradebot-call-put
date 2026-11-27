@@ -203,6 +203,17 @@ Profit-zone sizing (default ON):
   the video's fade-the-fake-breakout and drawdown improves, but n=4 is
   below our bake bar (same bar as double-top-broken calls). Observe-list
   for Alpaca 10-year validation. Nothing baked.
+- Chakravyuh strategy (layered formation; Abhimanyu = entry without exit
+  plan): counted stacked opposing swing layers within 2 ATR of entry.
+  Video's fear INVERTED on our data: 1-layer-ahead calls were the best
+  bucket (85.7% WR, +737 on 7 trades) and the biggest put (+368, n=2) sat
+  3+ layers deep inside the formation - the "impossible escape" trades
+  paid. Blocking 2+/3+ layers cuts net -468/-364 (removes those winners).
+  "Krishna" 0-layer clean-path boost 2x passed at span 2.5-3.0 ATR
+  (+1735, dd unchanged) but at span 1.5 ATR drawdown EXPLODES to -35.29
+  (a doubled loser enters the set) - knife-edge on the span parameter,
+  same reason as DIA-confirm and dispersion-block rejections. Nothing
+  baked.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,

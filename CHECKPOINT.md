@@ -112,6 +112,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   n=138), bear_traps weak; bot overlap 9/38 entries. Boost PUTS-2x
   after bull_trap +441 / dd -17.51 (BETTER) par n=4 — bake bar se
   neeche, observe-list (Alpaca 10-year validation). Nothing baked.
+- Chakravyuh strategy (exp60): layer-count (stacked opposing swings in
+  2 ATR). INVERTED - 1-layer calls best bucket (85.7% +737), 3+ layer
+  puts +368; block variants winners kaatte hain (-364/-468); Krishna
+  0-layer boost 2x span 2.5-3.0 ATR pe pass (+1735, dd same) par span
+  1.5 ATR par dd -35.29 EXPLODE — knife-edge = reject. Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
