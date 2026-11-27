@@ -73,6 +73,13 @@ strategy:
   # conditions same time par honi chahiye, 0 disable
   gas_box_th: 3.434
   ignite_vol_th: 1.235
+  # flash-sale flag (exp81): pichle 5 bars me se kisi ek bar ka volume
+  # pichle 20 bars ke average se >= flash_th x ho = "sab ek saath"
+  # one-shot buying (flash sale concept). Aise entries 2x size par net
+  # +4802 vs +4737 baseline, dd EXACTLY -17.20 unchanged (flash trades
+  # me monsters nahi hain). Left neighbor @1.7 dd -20.10 (fail), right
+  # side @2.203/+ neutral — plateau 1.853 se 2.4 tak. 0 disable
+  flash_th: 1.986
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -150,6 +157,11 @@ risk:
   # volume surge dono same time par (engine-side family verify dekho
   # CHECKPOINT); 0 disable
   gas_ignite_mult: 2.0
+  # flash-sale entries 2x (exp81, engine-side official, full stack):
+  # +4737 -> +4802, dd EXACTLY -17.20 unchanged, 6/31 boosted;
+  # 1.5x +4764 dd same, 2x best; monopoly (6/6 directional closes)
+  # boost REJECT — dd -21.13 (22/31 trades boosted = leverage, edge nahi)
+  flash_sale_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

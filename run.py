@@ -79,6 +79,8 @@ def main():
                     gap_dn_boost_th=strat_cfg.get("gap_dn_boost_th", 0.0),
                     gas_box_th=strat_cfg.get("gas_box_th", 0.0),
                     ignite_vol_th=strat_cfg.get("ignite_vol_th", 0.0),
+                    flash_th=strat_cfg.get("flash_th", 0.0),
+                    monop_th=strat_cfg.get("monop_th", 0.0),
                 )
             )
             logging.getLogger("tradebot").info(
@@ -141,6 +143,8 @@ def main():
             crowd_rush_mult=cfg["risk"].get("crowd_rush_mult", 1.0),
             gap_dn_mult=cfg["risk"].get("gap_dn_mult", 1.0),
             gas_ignite_mult=cfg["risk"].get("gas_ignite_mult", 1.0),
+            flash_sale_mult=cfg["risk"].get("flash_sale_mult", 1.0),
+            monopoly_mult=cfg["risk"].get("monopoly_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

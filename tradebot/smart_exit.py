@@ -38,6 +38,8 @@ class SmartExitConfig(ConfluenceConfig):
     gap_dn_boost_th: float = 0.0
     gas_box_th: float = 0.0
     ignite_vol_th: float = 0.0
+    flash_th: float = 0.0
+    monop_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -70,6 +72,8 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.crowd_rush: bool = False
         self.gap_dn: bool = False
         self.gas_ignite: bool = False
+        self.flash_sale: bool = False
+        self.monopoly: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -231,6 +235,8 @@ class SmartExitStrategy(ConfluenceStrategy):
                 density = sum(b.volume for b in bars[-5:]) / (5.0 * avg20)
                 self.crowd_rush = density >= self.config.crowd_rush_th
         self.gas_ignite = False
+        self.flash_sale = False
+        self.monopoly = False
         if self.config.gas_box_th > 0 and self.config.ignite_vol_th > 0 and len(bars) >= 45:
             a = self._atr14(bars)
             if a:
@@ -240,6 +246,18 @@ class SmartExitStrategy(ConfluenceStrategy):
                 recent_vol = sum(b.volume for b in bars[-10:]) / 10.0
                 if box <= self.config.gas_box_th and base_vol > 0 and recent_vol / base_vol >= self.config.ignite_vol_th:
                     self.gas_ignite = True
+        self.flash_sale = False
+        if self.config.flash_th > 0 and len(bars) >= 25:
+            avg20 = sum(b.volume for b in bars[-25:-5]) / 20.0
+            if avg20 > 0 and max(b.volume for b in bars[-5:]) / avg20 >= self.config.flash_th:
+                self.flash_sale = True
+        self.monopoly = False
+        if self.config.monop_th > 0 and len(bars) >= 6:
+            up = sum(1 for b in bars[-6:] if b.close >= b.open)
+            if direction.value.lower() == "put":
+                up = 6 - up
+            if up >= self.config.monop_th:
+                self.monopoly = True
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:

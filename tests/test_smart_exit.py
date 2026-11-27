@@ -728,3 +728,43 @@ def test_gas_ignite_flag():
         ]
         strat.entry_signal(ignited)
         assert strat.gas_ignite is True
+
+
+def test_flash_sale_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(flash_th=1.986))
+        calm = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=1000)
+            for i in range(25)
+        ]
+        strat.entry_signal(calm)
+        assert strat.flash_sale is False
+        flash = calm[:-1] + [
+            Bar(timestamp=base + timedelta(minutes=3 * 24), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=4000)
+        ]
+        strat.entry_signal(flash)
+        assert strat.flash_sale is True
+
+
+def test_monopoly_flag_directional_closes():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.PUT):
+        strat = SmartExitStrategy(SmartExitConfig(monop_th=4.0))
+        down = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.6, high=100.8,
+                low=100.0, close=100.1, volume=1000)
+            for i in range(6)
+        ]
+        strat.entry_signal(down)
+        assert strat.monopoly is True
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(monop_th=4.0))
+        strat.entry_signal(down)
+        assert strat.monopoly is False
