@@ -149,6 +149,18 @@ The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.
 
+### Rejected after testing (era-completion round)
+- Dow Theory two-average confirmation (DIA vs SPY, 1880s original rule):
+  first pass looked good (+26 net, drawdown unchanged), but re-verification
+  with production code showed the result is a knife-edge on the lookback
+  (4-bar +1407, 6-bar +1537, 7-bar +1444, 8-bar +1542 vs +1524 baseline).
+  Rejected, same reason as the sector-dispersion block. On observe-list
+  pending validation with real 3-minute DIA data (Alpaca).
+- Stochastic %K: inverted on our data (K>80 ran 70% win rate, K<20 36.8%).
+- Bollinger %B: inverted (%B>1 ran 61.5% win rate, %B<0 42.1%).
+- Volatility targeting (high ATR% boost): drawdown worsened (-18.45).
+- DIA-momentum size boost: drawdown exploded (-32.7).
+
 ## Backtesting — test the strategy on past data first
 
 Before paper or live trading, replay historical bars through the exact same
