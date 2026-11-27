@@ -679,3 +679,30 @@ def test_crowd_rush_flag():
         ]
         strat.entry_signal(rush)
         assert strat.crowd_rush is True
+
+
+def test_gap_dn_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(gap_dn_boost_th=-4.567))
+        day1 = [
+            Bar(timestamp=datetime(2026, 1, 2, 9, 30, tzinfo=timezone.utc) + timedelta(minutes=3 * i),
+                open=100.0, high=100.3, low=99.7, close=100.0, volume=1000)
+            for i in range(21)
+        ]
+        flat_day2 = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=1000)
+            for i in range(21)
+        ]
+        strat.entry_signal(day1 + flat_day2)
+        assert strat.gap_dn is False
+        gapdn_day2 = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=95.0, high=95.3,
+                low=94.7, close=95.0, volume=1000)
+            for i in range(21)
+        ]
+        strat.entry_signal(day1 + gapdn_day2)
+        assert strat.gap_dn is True

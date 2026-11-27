@@ -60,6 +60,11 @@ strategy:
   # WR par block reject (net positive). crowd_rush_mult boost, 0
   # disables
   crowd_rush_th: 1.386
+  # gap-down-day boost (exp75, IPO round ka proxy scan): din ka open
+  # pichle close se kitna neeche (ATR units) — bada gap-down = heavy
+  # supply absorption din, aise din ke entries 75-85% WR aur bot ke
+  # sabse bade winners (exp65 se known). gap_dn_mult boost, 0 disable
+  gap_dn_boost_th: -4.567
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -128,6 +133,11 @@ risk:
   # sab me -17.20; thresholds @1.184/@1.6 identical (no knife-edge);
   # empty-mandi block reject (net -229, 20th WR-vs-money case)
   crowd_rush_mult: 2.0
+  # gap-down-day entries 2x (exp75, engine-side official, full stack):
+  # +4115 -> +4647, dd EXACTLY -17.20 unchanged, 7/31 boosted;
+  # threshold family -5.845/-4.567/-3.195 @2x -> +4645/+4647/+4652
+  # monotonic, dd sab me same — conservative middle threshold
+  gap_dn_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

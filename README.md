@@ -501,6 +501,23 @@ something.
   +4053.82/+4114.56/+4175.03 sab me dd -17.20; thresholds @1.184/
   @1.6 identical (no knife-edge). Naya official baseline: +4115 /
   61.3% / dd -17.20 / 31 trades / 23 bakes.
+- IPO round (exp75): asli IPO calendar/lockup data is dataset ke liye
+  available nahi (dates future-mapped, koi free feed match nahi karta;
+  IPO effect single-stock hota hai, bot index entries leta hai) -
+  isliye testable proxies scan kiye: month-start inflow (n=3, honest
+  reject - n too small), big gap-up "IPO-pop" days (extreme bucket 40%
+  WR par avg +9.87, block net -49 - reject, exp72 consistent), aur
+  scan ne ek ASLI candidate diya: big gap-DOWN days (supply
+  absorption). Gap-down boost PASS - BAKE #24 (gap_dn_boost_th
+  -4.567 ATR + gap_dn_mult 2.0): engine-side full-stack +4114.56 ->
+  +4647.45, WR 61.3% unchanged, dd EXACTLY -17.20, 7/31 boosted;
+  threshold family -5.845/-4.567/-3.195 @2x -> +4644.51/+4647.45/
+  +4652.27 monotonic with dd same har step (no knife-edge), 1.5x
+  +4375.23; exp65 se known tha ki gap-down-day entries bot ke sabse
+  bade winners hai (+854) - ab sizing me confirm. Naya official
+  baseline: +4647 / 61.3% / dd -17.20 / 31 trades / 24 bakes.
+  NOTE: real IPO-calendar/lockup study paid data + single-stock
+  trading ke saath hi possible - pending list me.
 
 ## Backtesting — test the strategy on past data first
 

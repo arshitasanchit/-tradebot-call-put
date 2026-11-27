@@ -6,11 +6,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +4115 (baseline +89 se)
+- Net PnL: +4647 (baseline +89 se)
 - Win rate: 61.3% (33% se)
 - Max drawdown: -17.20 harness units (-40 se)
-- Trades: 31 | Tests: 70 pass
-- Baked rules: 23 (~220+ combos tested)
+- Trades: 31 | Tests: 72 pass
+- Baked rules: 24 (~230+ combos tested)
 - NOTE: production position_size me int-truncation order ki wajah se
   exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
   numbers production harness se liye jaate hai
@@ -98,6 +98,16 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     +4054/+4115/+4175 sab me dd −17.20, thresholds @1.184/@1.6
     identical (no knife-edge) — 2x (house convention, teeno pass).
     Empty-mandi block reject (net −229, 20th WR-vs-money case).
+24. Gap-down-day 2x (gap_dn_boost_th −4.567 ATR + gap_dn_mult 2.0,
+    exp75 IPO-round scan): din ka open pichle close se ≥4.567 ATR
+    neeche = heavy supply-absorption din — entries 75-85% WR, bot ke
+    sabse bade winners (exp65 se known +854); boost 2x → +4114.56 →
+    +4647.45, WR same, dd EXACTLY −17.20, 7/31 boosted; threshold
+    family −5.845/−4.567/−3.195 @2x → +4644.51/+4647.45/+4652.27
+    monotonic, dd same har step (no knife-edge); 1.5x +4375.23.
+    IPO khud: real calendar/lockup data nahi (single-stock effect,
+    bot index leta hai) — proxies se month-start n=3 reject, gap-up
+    extreme block net −49 reject.
 
 ## Rejected (imaandari list, sab tested)
 
@@ -307,6 +317,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   empty ≤0.62 → 20% WR; block reject (net −229, 20th WR-vs-money),
   boost PASS — BAKE #23 (crowd_rush 2x): +3964 → +4115, dd −17.20
   BETTER; family/neighbors stable, no knife-edge.
+- IPO (exp75): real IPO data unavailable (dataset future-mapped,
+  effect single-stock, bot index) — honest limitation documented;
+  proxies: month-start n=3 reject, gap-up extreme block reject
+  (net −49, exp72 consistent); scan ka asli gift gap-DOWN day boost
+  — BAKE #24: +4115 → +4647, dd exactly −17.20, family monotonic.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
@@ -346,6 +361,8 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 2. Repo rename: GitHub Settings me -tradebot-call-put -> tradebot-call-put
 3. Deferred LOW: API token CLI arg (env var behtar), Kite live-guard,
    paper-mode restart phantom position
+6. Real IPO calendar/lockup study — paid data + single-stock trading
+   chahiye (exp75 me proxies se honest reject)
 4. Real order-book/L2/footprint studies — paid feed chahiye
 5. Overfitting caveat: sab tuning single 60d dataset par
 

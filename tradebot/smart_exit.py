@@ -35,6 +35,7 @@ class SmartExitConfig(ConfluenceConfig):
     tpo_single_max_time: int = 2
     tight_cross_sep: float = 0.0
     crowd_rush_th: float = 0.0
+    gap_dn_boost_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -65,6 +66,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.tpo_single: bool = False
         self.tight_cross: bool = False
         self.crowd_rush: bool = False
+        self.gap_dn: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -205,14 +207,19 @@ class SmartExitStrategy(ConfluenceStrategy):
         if self.config.tight_cross_sep > 0 and len(bars) >= 15:
             ev = self.ema_series(bars)[-1]
             vv = self.vwap_series(bars)[-1]
-            trs = [
-                max(b.high - b.low, abs(b.high - p.close), abs(b.low - p.close))
-                for b, p in zip(bars[-14:], bars[-15:-1])
-            ]
-            a = sum(trs) / len(trs)
-            if ev is not None and vv is not None and a > 0:
+            a = self._atr14(bars)
+            if ev is not None and vv is not None and a:
                 sgn = 1.0 if direction.value == "call" else -1.0
                 self.tight_cross = sgn * (ev - vv) / a <= self.config.tight_cross_sep
+        self.gap_dn = False
+        if self.config.gap_dn_boost_th < 0:
+            a = self._atr14(bars)
+            if a:
+                dbars = [x for x in bars if x.timestamp.date() == bars[-1].timestamp.date()]
+                tail = bars[:-len(dbars)] if dbars and len(bars) > len(dbars) else []
+                if dbars and tail:
+                    gap = (dbars[0].open - tail[-1].close) / a
+                    self.gap_dn = gap <= self.config.gap_dn_boost_th
         self.crowd_rush = False
         if self.config.crowd_rush_th > 0 and len(bars) >= 21:
             vols = [b.volume for b in bars[-21:-1]]
@@ -226,6 +233,15 @@ class SmartExitStrategy(ConfluenceStrategy):
                 return None
         self._behaviour_flags(bars, direction)
         return direction
+
+    def _atr14(self, bars: List) -> Optional[float]:
+        if len(bars) < 15:
+            return None
+        trs = [
+            max(b.high - b.low, abs(b.high - p.close), abs(b.low - p.close))
+            for b, p in zip(bars[-14:], bars[-15:-1])
+        ]
+        return sum(trs) / len(trs)
 
     def truth_score(self, bars: List, direction: str) -> Optional[int]:
         if len(bars) < 3:
