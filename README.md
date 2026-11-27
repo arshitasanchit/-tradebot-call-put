@@ -136,15 +136,21 @@ Profit-zone sizing (default ON):
   FVG-like low-activity zones) ran at 75% win rate — early entries; entries
   at the busy POC band around 15-30% ran at 33% (a fragile knife-edge band,
   not blocked). Dead-zone entries get 1.5x size.
+- `block_call_after: 13.5` — late-day call block from the SEBI/institutional
+  desk story ("desk pumps at open, dumps 2 hours later"): new CALL entries
+  at/after 13:30 ET are skipped. Calls at 13:30+ ran 0% win rate (n=4) while
+  puts at 13:30+ ran 66.7% (+465) — block is call-side only. Verified across
+  thresholds 12:30/13:00/13:30/14:00/14:30, all same sign, drawdown
+  unchanged/better. Net +1524 -> +1548.
 
-Measured on 60d real SPY data: net PnL +89 -> +1524 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
 news-event days, 2x on rising volume, 0.5x on dry volume, 1.5x on opening-
 range breakouts, 0.5x mid-range, 1.25x in trendline chop, 1.5x on BOS,
 1.25x on strong sector breadth, 1.5x on dead price zones, 1.1x after
-high-vol sessions, 1.25x near round numbers, sweep-fade block), max
-drawdown -40 -> -18, win rate 33% -> 50%.
+high-vol sessions, 1.25x near round numbers, late-day call block,
+sweep-fade block), max drawdown -40 -> -18, win rate 33% -> 55%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

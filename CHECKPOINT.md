@@ -6,11 +6,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +1524 (baseline +89 se)
-- Win rate: 50.0% (33% se)
-- Max drawdown: -18.08 (-40 se)
-- Trades: 42 | Tests: 50 pass
-- Baked rules: 14 (~100+ combos tested)
+- Net PnL: +1548 (baseline +89 se)
+- Win rate: 55.3% (33% se)
+- Max drawdown: -17.64 harness units (-40 se)
+- Trades: 38 | Tests: 51 pass
+- Baked rules: 15 (~120+ combos tested)
 
 ## Baked rules (14, order me)
 
@@ -28,6 +28,9 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 12. Sector breadth 1.25x (12 ETFs, breadth_strong)
 13. Dead-zone 1.5x (VAP < 0.15) + high-vol regime 1.1x
 14. Round-number 1.25x (round_dist_atr 0.5, $5 grid, 66.7% WR, robust 0.35-0.70)
+15. Late-day call block (block_call_after 13.5 = 13:30 ET, SEBI desk-story
+    round): calls 13:30+ 0% WR n=4, puts 66.7% +465; all thresholds
+    12:30-14:30 same sign; +1524 -> +1548, dd same/better
 
 ## Rejected (imaandari list, sab tested)
 
@@ -67,6 +70,17 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   (identical or worse; binding 0.15% breaker is sticky - blocks 34/42
   trades, net +226). Protection = entry filters, not exit stops.
   Nothing baked.
+- SEBI/Jane Street Bank-Nifty desk story round (exp54) — 3 testable
+  concepts: (1) entry time-of-day buckets: midday calls 77.8% WR +752,
+  late calls 0% WR — BAKED as block_call_after 13.5 (see baked #15);
+  (2) narrow pump (index up, breadth weak): weak-breadth call/put blocks
+  net neutral-to-worse (+3.64 best, dd worse in most) — nothing baked;
+  (3) call-put premium skew: PaperBroker premium is a leveraged-move
+  simulation, skew naapega hi nahi — untestable on paper harness;
+  (4) expiry-day effect: PaperBroker daily expiry, distinguish nahi
+  hota — untestable. Block-after-11:30 catastrophic (+280), block
+  everything after 13:30 kills the put side (+1081) — sirf call-side
+  block bake hua.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

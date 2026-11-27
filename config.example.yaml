@@ -24,6 +24,11 @@ strategy:
   # oldest rule in the book: round numbers. Entries within this many ATR of a
   # $5-grid round number ran at 66.7% win rate; 0.0 disables the flag
   round_dist_atr: 0.5
+  # late-day call block (institutional after-pump dump window): new CALL
+  # entries at/after this hour-of-day are skipped (13.5 = 13:30 ET, 0.0 = off).
+  # Calls at 13:30+ ran 0% win rate (n=4) while puts stayed strong; verified
+  # across 12:30-14:30 thresholds, all same sign
+  block_call_after: 13.5
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest

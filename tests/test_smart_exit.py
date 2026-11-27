@@ -342,3 +342,34 @@ def test_round_near_sizing_mult():
     assert risk.position_size(1.0) == max(1, int(risk2.position_size(1.0) * 1.25))
     strat.round_near = False
     assert risk.position_size(1.0) == risk2.position_size(1.0)
+
+
+def test_block_call_after_time():
+    from tradebot.indicators import Bar
+    from tradebot.strategy import Direction
+    from tradebot.confluence import ConfluenceStrategy
+
+    base = datetime(2026, 1, 5, 14, 0, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i),
+            open=100, high=100.1, low=99.9, close=100, volume=1000)
+        for i in range(20)
+    ]
+    early_bars = [Bar(timestamp=datetime(2026, 1, 5, 10, 0, tzinfo=timezone.utc) + timedelta(minutes=3 * i),
+                      open=100, high=100.1, low=99.9, close=100, volume=1000) for i in range(20)]
+
+    orig = ConfluenceStrategy.entry_signal
+    try:
+        ConfluenceStrategy.entry_signal = lambda self, bs: Direction.CALL
+        strat = SmartExitStrategy(SmartExitConfig(block_call_after=13.5))
+        assert strat.entry_signal(bars) is None
+        assert strat.entry_signal(early_bars) == Direction.CALL
+
+        ConfluenceStrategy.entry_signal = lambda self, bs: Direction.PUT
+        strat2 = SmartExitStrategy(SmartExitConfig(block_call_after=13.5))
+        assert strat2.entry_signal(bars) == Direction.PUT
+
+        strat3 = SmartExitStrategy(SmartExitConfig())
+        assert strat3.entry_signal(bars) == Direction.PUT
+    finally:
+        ConfluenceStrategy.entry_signal = orig

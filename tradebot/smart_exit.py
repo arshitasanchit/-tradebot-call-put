@@ -25,6 +25,7 @@ class SmartExitConfig(ConfluenceConfig):
     dead_zone_vap: float = 0.0
     high_vol_range_pct: float = 0.0
     round_dist_atr: float = 0.0
+    block_call_after: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -86,6 +87,10 @@ class SmartExitStrategy(ConfluenceStrategy):
         direction = super().entry_signal(bars)
         if direction is None:
             return None
+        if self.config.block_call_after > 0 and direction.value == "call":
+            ts = bars[-1].timestamp
+            if ts.hour + ts.minute / 60.0 >= self.config.block_call_after:
+                return None
         if self.config.trend_adx_min > 0:
             value = self.last_adx
             if value is None or value < self.config.trend_adx_min:
