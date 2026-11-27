@@ -574,6 +574,19 @@ something.
   positive money kaata hai (net +307); RSI-ge block catastrophic.
   Wiring revert. Official baseline unchanged: +4737 / 61.3% /
   -17.20 / 25 bakes
+- FVG-differentiation round (exp79): FVG ke teen types video ke
+  rules se classify kiye (third candle bar2 ki wick ke andar close
+  = pullback expected, wick se upar = breakaway, body ke andar =
+  IFVG) direction-FVG lookback-10 par. Data video se INVERTED:
+  breakaway FVG entries ("buyers strong, no pullback" claim) WR
+  sirf 42.9% (n=7); IFVG/body-close type money-heavy (net +2817.58,
+  59% of total) par WR flat 63.6% aur monsters (+1224/+1039) usi
+  bucket me; small-gap gradient real tha (size <= 0.243 ATR: n=7
+  WR 71.4% avg +356.20, smooth decay) par engine-side boost dd bar
+  fail — 1.5x +4721.14/dd -21.13, 2x +4702.48/dd -28.17, @0.354
+  +5211.44/dd -34.41 (bar -17.20). Lagataar TISRI baar: WR-driven
+  boost dd phodta hai. Wiring revert. Official baseline unchanged:
+  +4737 / 61.3% / -17.20 / 25 bakes
 
 ## Backtesting — test the strategy on past data first
 

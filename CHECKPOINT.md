@@ -124,6 +124,18 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Rejected (imaandari list, sab tested)
 
+- FVG differentiation (exp79, wick-close=Pullback / breakaway /
+  IFVG body-close teen types): direction-FVG last-10-bars me
+  classify karke scan. Data video se INVERTED: breakaway FVG
+  (c3 bar2.high ke upar close = "buyers strong, seedha continuation"
+  claim) entries WR 42.9% (n=7) — claim FAIL; IFVG/body-close type
+  money-heavy (n=11 net +2817.58 = 59% of total, par WR 63.6% baseline
+  jitna hi, monsters +1224/+1039 usi me — boost = monster leverage,
+  dd risk); small-gap gradient real (size <= 0.243 ATR: n=7 WR 71.4%
+  avg +356, smooth decay 0.24→0.39) par engine-side boost dd bar
+  FAIL — 1.5x +4721.14/dd −21.13, 2x +4702.48/dd −28.17, @0.354
+  +5211.44/dd −34.41 (bar −17.20). Teesri baar wahi pattern: WR-
+  driven boost dd phodta hai. Wiring revert, sirf docs.
 - Curtain/shadow elephant "hathi ke dant khane ke aur dikhane ke aur"
   (exp78): entry-bar anatomy scan (close_pos, direction-aligned hon/
   anti close, body_frac, adverse wick ATR, 10-bar extreme close,
