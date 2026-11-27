@@ -107,6 +107,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   winner-killer; boosts (puts-2x-at-EQH +74/dd -17.51, calls-2x-at-EQL
   +37) direction sahi par n=2 — observe-list (trap 2nd-breakout ke
   saath, Alpaca 10-year validation ka intezaar). Nothing baked.
+- Shakuni trap / SMC model (exp59): 325 events; standalone bull_traps
+  (fake breakouts) genuinely reverse (4h +0.125% favored, 59.4% win,
+  n=138), bear_traps weak; bot overlap 9/38 entries. Boost PUTS-2x
+  after bull_trap +441 / dd -17.51 (BETTER) par n=4 — bake bar se
+  neeche, observe-list (Alpaca 10-year validation). Nothing baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

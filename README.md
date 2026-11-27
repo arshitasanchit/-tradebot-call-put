@@ -191,6 +191,18 @@ Profit-zone sizing (default ON):
   direction but n=2, too small to bake. Observe-list with the trap
   second-breakout bucket, pending Alpaca 10-year validation. Nothing
   baked.
+- Shakuni trap / SMC model (composite: 20-bar extreme swept by wick,
+  close back inside, confirmed by reversal extension within 2 bars): 325
+  events on 4661 bars. Standalone forward returns: bull_traps (fake
+  breakouts) genuinely reverse - 4h favored return +0.125% at 59.4% win
+  (n=138); bear_traps (fake breakdowns) weak (+0.03%, ~50%). Bot
+  overlap tiny: only 9/38 entries near traps. Block calls-after-bull-trap
+  +15.4 (n=1 noise); block puts-after-bear-trap -9.8 (reject);
+  boost CALLS-after-bear-trap +9.4 (n=1). Boost PUTS-2x-after-bull-trap
+  +441 with dd -17.51 (BETTER) on 4 boosted trades - direction matches
+  the video's fade-the-fake-breakout and drawdown improves, but n=4 is
+  below our bake bar (same bar as double-top-broken calls). Observe-list
+  for Alpaca 10-year validation. Nothing baked.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
