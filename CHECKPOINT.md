@@ -135,6 +135,18 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   artifact + n=3 → observe-list. Side discovery: bot overnight position
   hold kar sakta hai (time-stop sessions span karta hai);
   day-end-flat exit agla natural experiment. Nothing baked.
+- Ek-ek-run strategy (exp63, 300 balls/300 runs — chhote TP se
+  consistent runs): TP 6/5/4/3% aur time-stop 12/10/8 — SAB results
+  byte-identical baseline se (+1547.96/55.3%/dd −17.64, same 32
+  ema_breach/4 TP/2 time_stop exits). Wajah: PaperBroker premium
+  proxy ~8% steps me move karta hai (1% SPY move = 8% premium), to
+  TP3-9 sab ek hi bar pe bind hote hai. Chhota TP is sim pe
+  UNTESTABLE — 1-min bars ya tick-level premium model chahiye.
+  Day-end flat exit (exp62 follow-up) REJECT: net −100.64
+  (+1447.32), dd −17.77 worse — overnight positions sim me net
+  contributors hai. Note: bot loss side pe ALREADY ek-ek-run hai
+  (32/38 fast small cuts, avgL −5.28; winners avg +78). Nothing
+  baked.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

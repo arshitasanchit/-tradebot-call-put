@@ -242,6 +242,22 @@ Profit-zone sizing (default ON):
   baked. Side discovery: the bot CAN hold a position overnight (the
   18-bar time stop spans sessions); a day-end-flat exit rule is the
   natural follow-up experiment.
+- "Ek ek run" strategy (300 balls, 300 runs: many small booked profits,
+  no big swings): lowered take-profit TP 6/5/4/3% and time-stop 12/10/8
+  bars - ALL variants produced byte-identical results to baseline
+  (+1547.96, 55.3%, dd -17.64, same 32 ema_breach / 4 take_profit / 2
+  time_stop exits). Reason: the PaperBroker premium proxy moves in
+  ~8%-per-1%-SPY-move steps, so a 3-9% TP all bind on the same bar
+  (premium jumps past +9% in one bar). Small-TP grinding is UNTESTABLE
+  on the current sim - it needs finer premium resolution (1-min bars or
+  a tick-level premium model) to distinguish TP3 from TP9. Not a
+  failure of the idea - a limitation of the instrument. Day-end flat
+  exit (the exp62 follow-up) REJECTED: forces open trades closed at
+  15:50, cuts net -100.64 (+1447.32) and dd slightly worse (-17.77) -
+  the overnight-held positions were net contributors in the sim.
+  Note: the bot ALREADY trades the ek-ek-run spirit on the loss side:
+  32/38 exits are fast small cuts (avg loss -5.28) while winners run to
+  avg +77.99 - the profile is already cut-loss-fast / let-winners-run.
 
 Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
