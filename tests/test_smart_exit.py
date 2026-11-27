@@ -768,3 +768,25 @@ def test_monopoly_flag_directional_closes():
         strat = SmartExitStrategy(SmartExitConfig(monop_th=4.0))
         strat.entry_signal(down)
         assert strat.monopoly is False
+
+
+def test_ghost_flag_dry_volume_range():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(ghost_vol_th=0.8, ghost_rng_th=1.2))
+        busy = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=1000)
+            for i in range(25)
+        ]
+        strat.entry_signal(busy)
+        assert strat.ghost is False
+        ghost = busy[:-5] + [
+            Bar(timestamp=base + timedelta(minutes=3 * (20 + j)), open=99.4, high=101.6,
+                low=99.2, close=101.4, volume=200)
+            for j in range(5)
+        ]
+        strat.entry_signal(ghost)
+        assert strat.ghost is True
