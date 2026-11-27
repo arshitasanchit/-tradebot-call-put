@@ -10,7 +10,8 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 - Win rate: 61.3% (33% se)
 - Max drawdown: -17.22 harness units (-40 se)
 - Trades: 31 | Tests: 66 pass
-- Baked rules: 21 (~180+ combos tested)
+- Baked rules: 21 (~200+ combos tested) | exp72 Vardan: nothing
+  baked (honest rejection — stack dataset-edge par hai)
 - NOTE: production position_size me int-truncation order ki wajah se
   exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
   numbers production harness se liye jaate hai
@@ -264,6 +265,16 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   sirf diagnostic-counter fark tha — verify script 4 baked flags ka
   union ginta hai, exp71 sirf tpo_single; numbers byte-perfect match
   (31/+3616.18/61.3/−17.22). Naya official baseline +3616/61.3%.
+- Vardan (exp72): chart se hi edge maanga — 22 raw-OHLCV features har
+  entry par, win/loss separation scan. Strongest: vwap_dist (losses
+  VWAP se far below cluster, n=4 0% WR bucket) — par block family
+  SAB net negative (−1.5: +3255.87/dd −15.94 … −2.2: +3605.51) —
+  18th inversion, WR follow karna paise khota. Profit-zone
+  (vwap_dist>=0) boost har mult par dd bigaadta: 1.25x +3765.68/dd
+  −17.33 (marginal 0.11 fail), 1.5x −20.98, 2x −28.47, 3x −41.27;
+  tighter thresholds bhi −28.4. Gap-up-open block −1400 (winners
+  wahin hain). NOTHING BAKED — honest rejection; stack is dataset
+  ka edge extract kar chuka hai.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
@@ -275,6 +286,10 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 - Just-crossed-level 0-1 ATR bucket (70% WR)
 - Deep-pullback >0.62 (61.1% WR, guarded boost +8 rejected)
 - Dow Theory DIA-confirm (real 3Min DIA data chahiye)
+- vwap_far_dn block vwap_dist<=−1.5 (exp72): WR 75%, dd −15.94
+  BETTER, net −360 — risk-reduction option, 10y pe dekho
+- vwap_dist>=0 boost 1.25x (exp72): net +149, dd −17.33 (0.11
+  marginal worse) — sabse paas se miss kiya, 10y pe pehle try
 
 ## Key insights (journey se seekha)
 

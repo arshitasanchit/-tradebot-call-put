@@ -442,6 +442,27 @@ something.
   boosted; production verify byte-perfect. Full any-2+ stack boost
   bhi reject (dd -19.83). Naya official baseline: +3616 / 61.3% /
   dd -17.22 / 31 trades / 21 bakes.
+- Vardan round (exp72) - "chart se hi vardan manglo": koi external
+  video/concept nahi, raw OHLCV se hi 22 features har entry par mine
+  kiye (body/wick shape, vol ratio, day position, session-VWAP
+  distance, momentum, streak, open gap, time-of-day...) aur win/loss
+  separation scan (31 trades 19W/12L, buckets n>=5). Strongest signal
+  vwap_dist nikla - losses session VWAP se FAR BELOW cluster (bucket
+  vwap_dist < -1.67 ATR: n=4, 0% WR; win-mean +0.14 vs loss-mean
+  -0.97 ATR). Par harness ne ulta bola - block family SAB
+  net-negative: -1.5 -> +3255.87/dd -15.94, -1.7 -> +3557.18,
+  -2.0 -> +3569.94, -2.2 -> +3605.51 vs baseline +3616.18 (zone ke
+  chhote losses ke beech bada winner hai; WR follow karna paise khota
+  - 18th inversion). Profit-zone boost (vwap_dist>=0, jahan wins
+  cluster) har mult par dd bigaadta hai: 1.25x +3765.68/dd -17.33
+  (marginal fail, 0.11 worse), 1.5x +3911.36/-20.98, 2x
+  +4215.79/-28.47, 3x +4776.51/-41.27 - leverage illusion (exp68
+  jaisa); tighter thresholds (>=0.5/1.0/1.5 @2x) bhi dd -28.4.
+  Gap-up-open block catastrophic (+2215.39, net -1400) - bot ke
+  sabse bade winners gap-up open days par hain (crash-day finding ka
+  mirror). NOTHING BAKED - chart ka vardan ye nikla ki bake #21
+  stack is 60d dataset ka available edge extract kar chuka hai;
+  2 observe-list candidates 10-year validation ke liye.
 
 ## Backtesting — test the strategy on past data first
 
