@@ -42,6 +42,7 @@ class SmartExitConfig(ConfluenceConfig):
     monop_th: float = 0.0
     ghost_vol_th: float = 0.0
     ghost_rng_th: float = 0.0
+    min_flags: int = 0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -77,6 +78,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.flash_sale: bool = False
         self.monopoly: bool = False
         self.ghost: bool = False
+        self.flag_count: int = 0
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -274,6 +276,15 @@ class SmartExitStrategy(ConfluenceStrategy):
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:
                 return None
+        self.flag_count = sum(
+            1 for f in ("flash_sale", "gas_ignite", "crowd_rush", "gap_dn", "bos")
+            if getattr(self, f, False)
+        )
+        if (self.breadth_pos_frac is not None and self.breadth_neg_frac is not None
+                and self.breadth_pos_frac > self.breadth_neg_frac):
+            self.flag_count += 1
+        if self.config.min_flags > 0 and self.flag_count < self.config.min_flags:
+            return None
         self._behaviour_flags(bars, direction)
         return direction
 

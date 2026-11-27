@@ -80,6 +80,14 @@ strategy:
   # me monsters nahi hain). Left neighbor @1.7 dd -20.10 (fail), right
   # side @2.203/+ neutral — plateau 1.853 se 2.4 tak. 0 disable
   flash_th: 1.986
+  # full-consciousness filter (exp85, '100 percent brain unlocked' round):
+  # positive flags ka count (flash, gas_ignite, crowd_rush, gap_dn, bos,
+  # breadth bias). Flag-gradient clean monotonic: 0 flags = WR 20% net
+  # negative (bilkul unconscious entries), 3+ flags = WR 100%. min_flags=1
+  # zero-consciousness trades block karta hai: net +4834 vs +4802, WR
+  # 61.3 -> 69.2%, dd -17.19 (same/better) - bake #27. min_flags=2 half
+  # money (WR 92.3% par net +2444) - observe profile. 0 disable
+  min_flags: 1
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest

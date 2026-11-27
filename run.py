@@ -81,6 +81,7 @@ def main():
                     ignite_vol_th=strat_cfg.get("ignite_vol_th", 0.0),
                     flash_th=strat_cfg.get("flash_th", 0.0),
                     monop_th=strat_cfg.get("monop_th", 0.0),
+                    min_flags=strat_cfg.get("min_flags", 0),
                 )
             )
             logging.getLogger("tradebot").info(
