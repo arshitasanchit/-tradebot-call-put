@@ -120,6 +120,8 @@ def main():
             dead_zone_mult=cfg["risk"].get("dead_zone_mult", 1.0),
             high_vol_mult=cfg["risk"].get("high_vol_mult", 1.0),
             round_near_mult=cfg["risk"].get("round_near_mult", 1.0),
+            consec_loss_mult=cfg["risk"].get("consec_loss_mult", 1.0),
+            consec_loss_th=cfg["risk"].get("consec_loss_th", 2),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

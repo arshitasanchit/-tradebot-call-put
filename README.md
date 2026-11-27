@@ -142,6 +142,16 @@ Profit-zone sizing (default ON):
   puts at 13:30+ ran 66.7% (+465) — block is call-side only. Verified across
   thresholds 12:30/13:00/13:30/14:00/14:30, all same sign, drawdown
   unchanged/better. Net +1524 -> +1548.
+- `consec_loss_mult: 1.5` (with `consec_loss_th: 2`) — Chanakya DAND
+  ("punish"): after 2+ consecutive losses the next entry gets one
+  measured 1.5x bump (single bump, NOT geometric martingale). 6 boosted
+  trades; net +1548 -> +1693 (+145), drawdown -17.64 -> -17.57 (slightly
+  BETTER), win rate unchanged 55.3%. Robust across the family: 2x @
+  2-losses +303 (dd -18.09 slightly worse - rejected, 1.5x chosen),
+  2x/1.5x @ 3-losses also positive (dd same) - no knife-edge. The other
+  three Chanakya upays (Saam: block wild candles; Daam: hard ADX>=25
+  gate; Bhed: gap-day blocks) all REJECTED - wild candles and gap-down
+  days are where the bot's biggest winners live.
 - Tom Hougaard "School Run" opening-range breakout video (tested 3 ways):
   (1) standalone strategy on SPY 60d (OR = first 30 min, first close outside,
   SL opposite end, TP 5/10/15 pts, one trade/day) ran 42-44% win rate and
@@ -272,14 +282,15 @@ Profit-zone sizing (default ON):
   so no block/boost is even applicable. Nothing baked; bot is already
   standing on the right side of the mole's secret.
 
-Measured on 60d real SPY data: net PnL +89 -> +1548 (TP 9%, time-stop 18
+Measured on 60d real SPY data: net PnL +89 -> +1693 (TP 9%, time-stop 18
 bars, skip first bar, ADX confidence sizing: half size below ADX 25,
 double above 30, RSI anti-profit gate, 1.5x size after loss, 1.5x size on
 news-event days, 2x on rising volume, 0.5x on dry volume, 1.5x on opening-
 range breakouts, 0.5x mid-range, 1.25x in trendline chop, 1.5x on BOS,
 1.25x on strong sector breadth, 1.5x on dead price zones, 1.1x after
 high-vol sessions, 1.25x near round numbers, late-day call block,
-sweep-fade block), max drawdown -40 -> -18, win rate 33% -> 55%.
+sweep-fade block, 1.5x after 2+ consecutive losses), max drawdown -40 ->
+-17.6, win rate 33% -> 55%.
 The edge is the win/loss ratio plus trend filtering, not win rate. No
 indicator combo reaches 80% win rate; anyone claiming that is selling
 something.

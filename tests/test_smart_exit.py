@@ -155,6 +155,36 @@ def test_after_loss_sizing_boost():
     assert back == normal
 
 
+def test_consec_loss_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(
+        RiskConfig(capital=10000.0), strat, after_loss_mult=1.5,
+        consec_loss_mult=1.5, consec_loss_th=2,
+    )
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    risk.record_trade_close(-5.0)
+    after_one = risk.position_size(1.0)
+    assert after_one == max(1, int(normal * 1.5))
+    risk.record_trade_close(-4.0)
+    after_two = risk.position_size(1.0)
+    assert after_two == max(1, int(normal * 1.5 * 1.5))
+    risk.record_trade_close(7.0)
+    assert risk.position_size(1.0) == normal
+    risk_off = AdaptiveRiskManager(
+        RiskConfig(capital=10000.0), SmartExitStrategy(SmartExitConfig()),
+        after_loss_mult=1.5, consec_loss_mult=1.0,
+    )
+    risk_off.strat_last_adx = None
+    risk_off._strategy.last_adx = 27.0
+    base_n = risk_off.position_size(1.0)
+    risk_off.record_trade_close(-5.0)
+    risk_off.record_trade_close(-4.0)
+    assert risk_off.position_size(1.0) == max(1, int(base_n * 1.5))
+
+
 def test_event_day_sizing_boost():
     from tradebot.risk import AdaptiveRiskManager, RiskConfig
 

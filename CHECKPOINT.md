@@ -6,13 +6,13 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +1548 (baseline +89 se)
+- Net PnL: +1693 (baseline +89 se)
 - Win rate: 55.3% (33% se)
-- Max drawdown: -17.64 harness units (-40 se)
-- Trades: 38 | Tests: 51 pass
-- Baked rules: 15 (~120+ combos tested)
+- Max drawdown: -17.57 harness units (-40 se)
+- Trades: 38 | Tests: 52 pass
+- Baked rules: 16 (~150+ combos tested)
 
-## Baked rules (14, order me)
+## Baked rules (order me)
 
 1. TP 9% (config 10 se)
 2. Time-stop 18 bars
@@ -31,6 +31,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 15. Late-day call block (block_call_after 13.5 = 13:30 ET, SEBI desk-story
     round): calls 13:30+ 0% WR n=4, puts 66.7% +465; all thresholds
     12:30-14:30 same sign; +1524 -> +1548, dd same/better
+16. Chanakya DAND — consec-loss 1.5x (consec_loss_mult 1.5 @ 2+ consecutive
+    losses, exp65): single measured bump, NOT geometric martingale;
+    6 boosted trades; +1548 -> +1693 (+145), dd -17.64 -> -17.57
+    (BETTER), WR 55.3% same; family robust (1.5x/2x, 2/3-loss all
+    positive, no knife-edge)
 
 ## Rejected (imaandari list, sab tested)
 
@@ -157,6 +162,14 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   kabhi enter hi nahi karta (0/38 overlap) — fresh-cross engine
   already chase nahi karta. Nothing baked; bot mole ke raaz ke sahi
   side pe already khada hai.
+- Chanakya Saam-Daam-Dand-Bhed (exp65): SAAM (block rng>=1.5/1.2 ATR
+  wild bars) → +880/+213 — wild bars me hi paisa hai, reject. DAAM
+  (hard ADX>=25/28 gate) → +1525/+1302 — existing ADX confidence
+  sizing better, reject. BHED (gap-day blocks gapdn/gapup/flat) →
+  +694/+1376/+1067 — gap-down day entries bot ke sabse bade winners
+  (+854), flat-day block WR 72%/dd −14 deta par net −481 — reject.
+  SIRF DAND pass: consec-loss 1.5x @2+ losses → +1693, dd −17.57
+  better — BAKE #16 (BAKED).
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
