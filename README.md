@@ -542,6 +542,20 @@ something.
   config.example.yaml plumbing, 2 tests added (74 pass); README +
   CHECKPOINT updated (official baseline now +4737 / 61.3% / -17.20,
   25 bakes)
+- Silent-guard round (exp77, "kutta chor ko dekh ke na bhoonke =
+  kutta chor ka dost"): threat bar (entry direction ke against bada
+  body, pichle 3 bars) ka guard-response scan kiya - volume bark,
+  RSI displacement, silent flag. Metaphor ne data me haan maari:
+  clean-tape entries (koi threat nahi, n=17) avg +219.26 vs threat
+  ke baad entries (n=14) avg +72.10; aur threat CHUP ho (kam volume
+  bark <= 0.95, n=11) to avg sirf +33.12 vs bhoonka threat (n=4)
+  +160.58 - chupachaap accepted threat hi sabse kharab. Par koi
+  action bake bar pass nahi kar paya: silent-threat block positive
+  money kaata hai (net +364), loud-threat/RSI-silent buckets n=3
+  (too small), clean-tape boost engine-side net badhata hai (+4851
+  @1.1x se +5353 @2x tak) par dd -17.20 -> -18.77/-21.37/-25.55/
+  -34.41 blast - dd bar har multiplier par FAIL, wiring revert.
+  Official baseline unchanged: +4737 / 61.3% / -17.20 / 25 bakes
 
 ## Backtesting — test the strategy on past data first
 

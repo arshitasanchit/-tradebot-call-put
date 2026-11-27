@@ -124,6 +124,17 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Rejected (imaandari list, sab tested)
 
+- Silent-guard "kutta chor ko dekh ke na bhoonke" (exp77): threat bar
+  (entry ke against bada body pichle 3 bars me) ke baad entries avg
+  +72 vs clean tape avg +219; chup threat (kam volume, n=11) avg sirf
+  +33 vs bhoonka threat (n=4) +161 — metaphor CONFIRM hota hai, par
+  dono actions fail: silent-threat block positive money kaata hai
+  (n=11 net +364), loud-threat boost n=3 (too small), RSI-silent
+  block n=3 (too small); clean-tape boost engine-side har multiplier
+  par dd bar FAIL — 1.1x +4851/dd −18.77, 1.25x +5015/dd −21.37,
+  1.4x +5187/dd −23.98, 1.5x +5311/dd −25.55, 2x +5353/dd −34.41
+  (net badhta hai par dd −17.20 se blast — bake bar dono maangta
+  hai). Wiring revert kar di, sirf documentation.
 - Sector dispersion block 0.20-0.35 (knife-edge on lookback)
 - Volume>=avg agree boost (prod dd fail)
 - RSI 55/45 no-trade zone, DI>25, EMA33 band (biggest winner block hota)
