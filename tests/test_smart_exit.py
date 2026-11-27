@@ -636,3 +636,24 @@ def test_tpo_single_flag():
                         high=110.0, low=100.0, close=105.0, volume=1000))
         strat.entry_signal(thin)
         assert strat.tpo_single is True
+
+
+def test_tight_cross_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(tight_cross_sep=0.092))
+        flat = [
+            Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0, high=100.3,
+                low=99.7, close=100.0, volume=1000)
+            for i in range(40)
+        ]
+        strat.entry_signal(flat)
+        assert strat.tight_cross is True
+        ext = flat[:-1] + [
+            Bar(timestamp=base + timedelta(minutes=3 * 40), open=100.0, high=110.0,
+                low=100.0, close=105.0, volume=1000)
+        ]
+        strat.entry_signal(ext)
+        assert strat.tight_cross is False

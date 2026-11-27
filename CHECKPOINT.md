@@ -6,12 +6,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +3616 (baseline +89 se)
+- Net PnL: +3964 (baseline +89 se)
 - Win rate: 61.3% (33% se)
 - Max drawdown: -17.22 harness units (-40 se)
-- Trades: 31 | Tests: 66 pass
-- Baked rules: 21 (~200+ combos tested) | exp72 Vardan: nothing
-  baked (honest rejection — stack dataset-edge par hai)
+- Trades: 31 | Tests: 68 pass
+- Baked rules: 22 (~210+ combos tested)
 - NOTE: production position_size me int-truncation order ki wajah se
   exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
   numbers production harness se liye jaate hai
@@ -82,6 +81,15 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     Siblings reject: lvn_thin boost (dd -34.45), delta_wall block
     (net -72, winners removed - 17th inversion), any-2+ stack boost
     (dd -19.83).
+22. Tight-cross 1.5x (tight_cross_mult 1.5 @ sep<=0.092 ATR, exp73
+    noise-remover): EMA9-VWAP separation direction-aligned, ATR
+    units — fresh/tight entries 86.7% WR (n=15, avg +190) vs
+    extended 37.5% (avg +48), smooth gradient (knife-edge nahi);
+    boost 1.5x → +3616.18 → +3963.93, dd EXACTLY -17.22, WR same,
+    15/31 boosted. Engine-side family 1.25x/1.5x/2x/3x →
+    +3872/+3964/+4061/+4232 — 2x dd 0.01 worse (bar fail), 3x
+    −19.88 — conservative 1.5x. Block side reject (net −1250) par
+    observe-list (WR 81.2%, dd −7.13).
 
 ## Rejected (imaandari list, sab tested)
 
@@ -275,6 +283,16 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   tighter thresholds bhi −28.4. Gap-up-open block −1400 (winners
   wahin hain). NOTHING BAKED — honest rejection; stack is dataset
   ka edge extract kar chuka hai.
+- Noise-remover (exp73): kaan ki maal nikali — engine ke aas-paas ke
+  5 noise metrics alag: whipsaw count (12/24-bar crosses) aur spike
+  bars me separation ZERO (distractor); asli signal sep_align_atr
+  (EMA9−VWAP, direction-aligned, ATR) — tight ≤0.092: 86.7% WR avg
+  +190, extended ≥0.094: 37.5% avg +48. Block reject (net −1250,
+  19th lesson: WR follow karna paise nahi), boost PASS — BAKE #22
+  (tight_cross 1.5x): +3616 → +3964, dd exactly −17.22. NOTE:
+  harness-side EMA (first-close seed) vs engine EMA (SMA-seed) se
+  ek boundary trade flip hota hai — ab se official numbers
+  engine-side verify se; 2x sirf 0.01 dd se miss, 3x fail.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 
@@ -290,6 +308,10 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   BETTER, net −360 — risk-reduction option, 10y pe dekho
 - vwap_dist>=0 boost 1.25x (exp72): net +149, dd −17.33 (0.11
   marginal worse) — sabse paas se miss kiya, 10y pe pehle try
+- tight-cross 2x (exp73): +4061 net, dd −17.23 — sirf 0.01 dd worse;
+  10y pe 2x/3x re-try
+- sep>=0.094 extended-entry block (exp73): WR 81.2%, dd −7.13 (2.4x
+  better), par net −1250 — risk-reduction profile, 10y pe dekho
 
 ## Key insights (journey se seekha)
 

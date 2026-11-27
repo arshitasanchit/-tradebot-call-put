@@ -463,6 +463,26 @@ something.
   mirror). NOTHING BAKED - chart ka vardan ye nikla ki bake #21
   stack is 60d dataset ka available edge extract kar chuka hai;
   2 observe-list candidates 10-year validation ke liye.
+- Noise-remover round (exp73) - "kaan ki maal nikalo, asli cheez
+  dekho": entry engine ke aas-paas ka noise alag-alag measure kiya -
+  whipsaw cross count (last 12/24 bars me EMA9-VWAP crosses), signal
+  strength (EMA9-VWAP separation, direction-aligned, ATR units),
+  spike bars, cross age. Distractor maal: n_cross12/n_cross24 aur
+  spike_atr me win/loss separation ZERO (whipsaw count noise NAHI
+  hai). Asli maal: sep_align_atr - tight (fresh) entries vs extended:
+  sep <= 0.092 ATR -> n=15, 86.7% WR, avg +189.94; sep >= 0.094 ->
+  n=16, 37.5% WR, avg +47.94; smooth monotonic gradient (0.015 ->
+  100%, 0.071 -> 90%, 0.094 -> 37.5%) - knife-edge nahi. Block side
+  reject (net -1250, extended entries bhi paise kamate hai) par
+  risk-reduction profile observe-list (WR 81.2%, dd -7.13). BOOST
+  side PASS: tight-cross (sep <= 0.092) 1.5x BAKED (bake #22):
+  +3616.18 -> +3963.93, WR 61.3% unchanged, dd EXACTLY -17.22;
+  engine-side family 1.25x/1.5x/2x/3x -> +3871.76/+3963.93/+4061.28/
+  +4232.40 - 2x dd 0.01 worse (bar fail), 3x dd -19.88, isliye
+  conservative 1.5x (harness-side numbers +3882/+3977/+4079/+4272
+  dd -17.20 the, engine SMA-seed EMA se boundary trade flip -
+  official numbers engine-side). Naya official baseline: +3964 /
+  61.3% / dd -17.22 / 31 trades / 22 bakes.
 
 ## Backtesting — test the strategy on past data first
 

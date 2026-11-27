@@ -47,6 +47,12 @@ strategy:
   # +222 vs +84), boost family 1.5x/2x/3x monotonic, dd UNCHANGED
   tpo_single_lookback: 78
   tpo_single_max_time: 2
+  # tight-cross flag (exp73, noise-remover round): EMA9-VWAP separation
+  # trade ki direction me, ATR units me — chhota separation = fresh
+  # cross (cross ke turant baad), bada = move already extended. Fresh
+  # entries 86.7% WR (n=15, avg +190) vs extended 37.5% (avg +48);
+  # sep <= 0.092 ATR par boost lagta hai (tight_cross_mult), 0 disable
+  tight_cross_sep: 0.092
   # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
@@ -105,6 +111,11 @@ risk:
   va_breakout_mult: 2.0
   # tpo single-print entries 2x (exp71): +3435 -> +3616, dd exactly same
   tpo_single_mult: 2.0
+  # tight-cross entries 1.5x (exp73): +3616 -> +3964, dd EXACTLY same
+  # -17.22; engine-side family 1.25x/1.5x/2x/3x -> +3872/+3964/+4061/
+  # +4232 — 2x dd 0.01 worse (bar fail), 3x dd -19.88, isliye
+  # conservative 1.5x (bake bar: dd not worse)
+  tight_cross_mult: 1.5
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

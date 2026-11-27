@@ -33,6 +33,7 @@ class SmartExitConfig(ConfluenceConfig):
     gamma_expiry_weekdays: tuple = ()
     tpo_single_lookback: int = 78
     tpo_single_max_time: int = 2
+    tight_cross_sep: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -61,6 +62,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.delta_fade: bool = False
         self.va_breakout: bool = False
         self.tpo_single: bool = False
+        self.tight_cross: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -197,6 +199,18 @@ class SmartExitStrategy(ConfluenceStrategy):
             t = self._tpo_time_at_price(bars, self.config.tpo_single_lookback)
             if t is not None:
                 self.tpo_single = t <= self.config.tpo_single_max_time
+        self.tight_cross = False
+        if self.config.tight_cross_sep > 0 and len(bars) >= 15:
+            ev = self.ema_series(bars)[-1]
+            vv = self.vwap_series(bars)[-1]
+            trs = [
+                max(b.high - b.low, abs(b.high - p.close), abs(b.low - p.close))
+                for b, p in zip(bars[-14:], bars[-15:-1])
+            ]
+            a = sum(trs) / len(trs)
+            if ev is not None and vv is not None and a > 0:
+                sgn = 1.0 if direction.value == "call" else -1.0
+                self.tight_cross = sgn * (ev - vv) / a <= self.config.tight_cross_sep
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:
