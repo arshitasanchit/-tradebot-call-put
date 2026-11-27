@@ -513,3 +513,39 @@ def test_truth_filter_disabled_by_default():
         strat = SmartExitStrategy(SmartExitConfig())
         opaque = _truth_bars(101.0, 1000, 100.5, 100.6, 99.9, 100.0, 900)
         assert strat.entry_signal(opaque) == Direction.CALL
+
+
+def test_operator_footprint_flag_detected():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+
+    def sig_bars(vol, close):
+        bars = list(_bars(20, close=100.0))
+        bars[17] = Bar(timestamp=base + timedelta(minutes=3 * 17), open=100.0, high=102.2,
+                       low=99.8, close=close, volume=vol)
+        return bars
+
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig())
+        strat.entry_signal(sig_bars(5000, 102.0))
+        assert strat.operator_footprint is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2.entry_signal(sig_bars(5000, 100.05))
+        assert strat2.operator_footprint is False
+        strat3 = SmartExitStrategy(SmartExitConfig())
+        strat3.entry_signal(sig_bars(1000, 102.0))
+        assert strat3.operator_footprint is True
+
+
+def test_operator_footprint_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager, RiskConfig
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, operator_mult=2.0)
+    strat.last_adx = 27.0
+    strat.operator_footprint = True
+    boosted = risk.position_size(1.0)
+    strat.operator_footprint = False
+    normal = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 2.0))

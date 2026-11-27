@@ -28,3 +28,18 @@ def test_reset_day():
     rm.reset_day()
     assert rm.can_enter() is True
     assert rm.state.trades_today == 0
+
+
+def test_position_size_balance_clamp():
+    from tradebot.risk import AdaptiveRiskManager
+    from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, operator_mult=2.0)
+    strat.last_adx = 27.0
+    strat.operator_footprint = True
+    unclamped = risk.position_size(1.0)
+    clamped = risk.position_size(1.0, balance=500.0)
+    assert clamped == 5
+    assert clamped < unclamped
+    assert risk.position_size(1.0, balance=100000.0) == unclamped

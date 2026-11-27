@@ -204,7 +204,7 @@ class Runner:
 
         contract = self._pick_contract(direction)
         quote = self.broker.get_option_premium(contract)
-        qty = self.risk.position_size(quote.premium)
+        qty = self.risk.position_size(quote.premium, balance=getattr(self.broker, "balance", None))
         if qty == 0 or quote.premium <= 0:
             log.info("SKIPPED entry premium=%.2f qty=%d", quote.premium, qty)
             return None

@@ -74,6 +74,12 @@ risk:
   # round exp66): net +20 on 7 boosted trades, drawdown exactly unchanged;
   # 3x also positive (+40) with dd unchanged - conservative 2x baked
   crook_up_mult: 2.0
+  # 2x size when an "operator footprint" bar printed in the last 30 min
+  # (top-decile rolling-200-bar volume + directional body >= 60% of range).
+  # Creator-replication study (exp69): market fades after these bars, but
+  # bot entries in their shadow won 5/5 (+887, avg +177 vs 53.8% clean);
+  # boost family monotonic 1.5x/2x/3x with dd IMPROVING (-17.74 -> -17.34)
+  operator_mult: 2.0
   capital: 10000.0
   risk_per_trade_pct: 1.0
   daily_loss_cap_pct: 5.0

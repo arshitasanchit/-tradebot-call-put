@@ -52,6 +52,16 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
     +1599. Boost side reject (2x on score>=3: net +3232 par dd -34.7
     DOUBLE — risk-adjusted worse; leverage illusion). Truth-score
     boost/filter combos sab tested, sirf filter pass.
+19. Operator-footprint 2x (operator_mult 2.0, exp69 creator-replication):
+    last 6 bars me koi bar jiska volume rolling-200-bar p90+ ho aur
+    directional body >= 60% of range — aise footprint ke 30-min shadow
+    me bot entries 5/5 WINNERS (+887, avg +177) vs clean-zone 53.8% WR;
+    standalone market fade karta hai in bars ke baad (15th inversion),
+    par bot ka fresh-cross engine pullback-continuation pe entry leta
+    hai; boost monotonic 1.5x/2x/3x → +1836/+2045/+2414, dd har step
+    IMPROVE (-17.57/-17.47/-17.34) — conservative 2x baked. Balance-aware
+    affordability clamp bhi add (pura trade reject hone ki jagah ab
+    affordable qty fill hoti hai).
 
 ## Rejected (imaandari list, sab tested)
 
@@ -210,6 +220,14 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
   inverted — baseline bhi block ho raha tha); fix ke baad baseline
   +1710/55.3% byte-perfect reproduce hua, phir bake verify bhi exact
   match (31/+1599.20/61.3/−17.74).
+- Creator-replication (exp69): operator footprint (top-decile rolling
+  vol + 60% directional body) ke baad market FADE (60m −0.18/−0.25%,
+  up-rate ~35%) — 15th inversion; par bot ke footprint-shadow entries
+  5/5 winners +887. Boost 2x → +1599 → +2045 (+28%), dd −17.74 →
+  −17.47 BETTER — BAKE #19 (BAKED, operator_mult=2.0). Pehla baked
+  attempt (no-clamp) ek +197 winner trade reject kar raha tha (cost >
+  balance, buy_option all-or-nothing); position_size ab balance-aware
+  hai (affordability floor), baseline byte-perfect re-verified.
 
 ## Observe-list (Alpaca 10-year validation ke liye)
 

@@ -44,14 +44,19 @@ class RiskManager:
             return False
         return True
 
-    def position_size(self, premium: float) -> int:
+    def position_size(self, premium: float, balance: Optional[float] = None) -> int:
         if premium < self.config.min_premium:
             return 0
         risk_budget = self.config.capital * self.config.risk_per_trade_pct / 100.0
         stop_risk = premium * self.config.option_multiplier * self.config.stop_loss_pct / 100.0
         if stop_risk <= 0:
             return 0
-        return max(1, int(risk_budget / stop_risk))
+        qty = max(1, int(risk_budget / stop_risk))
+        if balance is not None and premium > 0:
+            affordable = int(balance / (premium * self.config.option_multiplier))
+            if qty > affordable:
+                qty = max(0, affordable)
+        return qty
 
     def record_trade_close(self, pnl: float) -> None:
         self.state.daily_pnl += pnl
@@ -62,7 +67,7 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
@@ -84,6 +89,7 @@ class AdaptiveRiskManager(RiskManager):
         self.consec_loss_mult = consec_loss_mult
         self.consec_loss_th = consec_loss_th
         self.crook_up_mult = crook_up_mult
+        self.operator_mult = operator_mult
         self._last_trade_loss = False
         self._consec_losses = 0
 
@@ -92,7 +98,7 @@ class AdaptiveRiskManager(RiskManager):
         self._last_trade_loss = pnl <= 0
         self._consec_losses = self._consec_losses + 1 if pnl <= 0 else 0
 
-    def position_size(self, premium: float) -> int:
+    def position_size(self, premium: float, balance: Optional[float] = None) -> int:
         base = super().position_size(premium)
         adx_value = getattr(self._strategy, "last_adx", None)
         if adx_value is None or adx_value < self.adx_lo_th:
@@ -127,4 +133,14 @@ class AdaptiveRiskManager(RiskManager):
             base = max(1, int(base * self.round_near_mult))
         if self.crook_up_mult != 1.0 and getattr(self._strategy, "crook_up", False):
             base = max(1, int(base * self.crook_up_mult))
-        return base
+        if self.operator_mult != 1.0 and getattr(self._strategy, "operator_footprint", False):
+            base = max(1, int(base * self.operator_mult))
+        return self._affordability(base, premium, balance)
+
+    def _affordability(self, qty: int, premium: float, balance: Optional[float]) -> int:
+        if balance is None or premium <= 0:
+            return qty
+        affordable = int(balance / (premium * self.config.option_multiplier))
+        if qty > affordable:
+            return max(0, affordable)
+        return qty

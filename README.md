@@ -191,6 +191,22 @@ Profit-zone sizing (default ON):
   illusion. Best balanced (block<=2 + 1.5x boost): WR 61.3%, +2384, dd
   -26 - risk-adjusted still slightly worse than baseline. VERDICT: sirf
   filter baked (min_truth_score=3, bake #18); boost sizing rejected.
+- Creator-replication round (exp69): "operator footprint" = top-decile
+  (rolling 200-bar) volume + directional body >= 60% of range.
+  Standalone market study: after these bars price FADES (60m fwd
+  -0.18%/-0.25%, up-rate ~35% both directions; 90m after down-sigs 30.6%
+  up) - the creator's playbook repeats as a fade, 15th inversion lesson.
+  BUT the bot's entries in the 30-min shadow of a footprint are its BEST
+  trades: 5/5 winners, +887 (avg +177) vs clean-zone entries 53.8% WR
+  (+712/26) - the fresh-cross engine enters the continuation/pullback
+  AFTER the operator move, never chases the bar itself. Boost family
+  monotonic: 1.5x -> +1836, 2x -> +2045, 3x -> +2414 with dd IMPROVING
+  each step (-17.57/-17.47/-17.34) - boosted trades are all winners so
+  they raise equity without deepening drawdown. Baked 2x
+  (operator_mult=2.0, bake #19) - conservative, no knife-edge.
+  Balance-aware affordability clamp added to position_size (a 2x-boosted
+  entry previously got REJECTED whole when cost > balance, losing a +197
+  winner; now it fills floor-to-afford), wired through runner.py.
 - Tom Hougaard "School Run" opening-range breakout video (tested 3 ways):
   (1) standalone strategy on SPY 60d (OR = first 30 min, first close outside,
   SL opposite end, TP 5/10/15 pts, one trade/day) ran 42-44% win rate and

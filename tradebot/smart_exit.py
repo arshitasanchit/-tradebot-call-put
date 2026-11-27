@@ -27,6 +27,9 @@ class SmartExitConfig(ConfluenceConfig):
     round_dist_atr: float = 0.0
     block_call_after: float = 0.0
     min_truth_score: int = 0
+    operator_sig_lookback: int = 6
+    operator_sig_p90_bars: int = 200
+    operator_sig_body_frac: float = 0.6
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -50,6 +53,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.high_vol_regime: bool = False
         self.round_near: bool = False
         self.crook_up: bool = False
+        self.operator_footprint: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -149,6 +153,17 @@ class SmartExitStrategy(ConfluenceStrategy):
             for b, p in ((bars[-1], bars[-2]), (bars[-2], bars[-3])):
                 if b.low < p.low and b.close > b.open:
                     self.crook_up = True
+                    break
+        self.operator_footprint = False
+        if self.config.operator_sig_lookback > 0 and len(bars) >= 2:
+            look = bars[-self.config.operator_sig_lookback:]
+            seg = bars[-self.config.operator_sig_p90_bars:] if self.config.operator_sig_p90_bars > 0 else bars
+            vols = sorted(x.volume for x in seg)
+            th = vols[int(len(vols) * 0.9)]
+            for b in look:
+                rng = b.high - b.low
+                if b.volume >= th and rng > 0 and abs(b.close - b.open) >= self.config.operator_sig_body_frac * rng:
+                    self.operator_footprint = True
                     break
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
