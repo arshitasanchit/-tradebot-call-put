@@ -160,6 +160,16 @@ something.
 - Bollinger %B: inverted (%B>1 ran 61.5% win rate, %B<0 42.1%).
 - Volatility targeting (high ATR% boost): drawdown worsened (-18.45).
 - DIA-momentum size boost: drawdown exploded (-32.7).
+- Dumb Money Concepts (DMC) video strategy, all 4 core concepts + early
+  exit rule tested separately: (1) untested HTF daily-body levels - only
+  1 bot entry ever near one (entries never land at these levels);
+  (2) regained zones - n=2, too small; (3) failed-break wicks at prior-day
+  high/low - 0 bot entries; (4) HTF daily alignment - degenerate: the bot
+  already takes ZERO trades after red days (34 red-prev days, 0 trades),
+  and its 25 puts after green days ran 44% WR / +619 - blocking them
+  removes +619; (5) fail-to-extend early exit (6-10 bars, <0-3% gain) -
+  every variant loses money (best: net -4.5, worst: -280 with dd -22).
+  Nothing baked.
 - Double top / double bottom (classic chart patterns, swing pivots k=3,
   120-bar lookback): ZERO bot entries occur at a double-tested swing level
   (calls at double-bottom, puts at double-top) — the EMA9+VWAP entries just

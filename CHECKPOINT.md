@@ -44,6 +44,11 @@ AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
 - Dow Theory DIA-confirm require (RE-CHECKED: knife-edge on lookback
   4-bar +1407 / 6-bar +1537 / 7-bar +1444 / 8-bar +1542; live 3Min
   behaviour unverified) — observe-list
+- DMC video strategy (all 4 concepts + fail-to-extend early exit):
+  untested body levels 1 entry / regained n=2 / wicks 0 entries /
+  HTF-align degenerate (bot already skips all red-prev days; blocking
+  its 44%-WR green-day puts removes +619) / early-exit variants net
+  -4.5 to -280. Nothing baked.
 - Double top/bottom chart patterns (ZERO bot entries at double-tested
   levels; direction split exposed mixed-bucket trap; call far-from-low
   boost dd -26/32 explode; double-top-broken calls 100% WR but n=4)
