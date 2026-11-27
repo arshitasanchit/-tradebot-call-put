@@ -1,0 +1,88 @@
+# CHECKPOINT 1 — Journey State (save date: current session)
+
+Ye file journey ka durable record hai. Har nayi chat me isay parh kar
+wahin se continue karo. Rule: sirf wo cheez bake hoti hai jo net badhaye
+AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
+
+## Current official state (60d SPY 5m, production harness)
+
+- Net PnL: +1524 (baseline +89 se)
+- Win rate: 50.0% (33% se)
+- Max drawdown: -18.08 (-40 se)
+- Trades: 42 | Tests: 50 pass
+- Baked rules: 14 (~100+ combos tested)
+
+## Baked rules (14, order me)
+
+1. TP 9% (config 10 se)
+2. Time-stop 18 bars
+3. Skip first bar
+4. ADX confidence sizing (<25 = 0.5x, >30 = 2x)
+5. RSI anti-profit gate (block 75/25)
+6. After-loss 1.5x
+7. Event-day 1.5x (FOMC/CPI/NFP/PCE days)
+8. Vol rising 2x / vol dry 0.5x
+9. Opening-range breakout 1.5x / mid-range 0.5x
+10. Trendline chop 1.25x
+11. BOS 1.5x; sweep-fade block
+12. Sector breadth 1.25x (12 ETFs, breadth_strong)
+13. Dead-zone 1.5x (VAP < 0.15) + high-vol regime 1.1x
+14. Round-number 1.25x (round_dist_atr 0.5, $5 grid, 66.7% WR, robust 0.35-0.70)
+
+## Rejected (imaandari list, sab tested)
+
+- Sector dispersion block 0.20-0.35 (knife-edge on lookback)
+- Volume>=avg agree boost (prod dd fail)
+- RSI 55/45 no-trade zone, DI>25, EMA33 band (biggest winner block hota)
+- ATR breakout require (>1 ATR = catastrophic; 0-1 ATR bucket observe)
+- OU half-life / pairs z filters; |z|>2 boost (n=3)
+- HVN>=0.7 (inverted 30% WR); POC pullback; absorption; order-book proxies
+- Fib zone require (inverted 35%); deep-pullback >0.62 guarded boost (+8, dd worse)
+- Day-of-week blocks (n too small)
+- Stochastic %K (inverted: K>80 = 70% WR); Bollinger %B (inverted: %B>1 = 61.5%)
+- Vol targeting high-ATR boost (dd -18.45); DIA-momentum boost (dd -32.7)
+- Dow Theory DIA-confirm require (RE-CHECKED: knife-edge on lookback
+  4-bar +1407 / 6-bar +1537 / 7-bar +1444 / 8-bar +1542; live 3Min
+  behaviour unverified) — observe-list
+- Double top/bottom chart patterns (ZERO bot entries at double-tested
+  levels; direction split exposed mixed-bucket trap; call far-from-low
+  boost dd -26/32 explode; double-top-broken calls 100% WR but n=4)
+
+## Observe-list (Alpaca 10-year validation ke liye)
+
+- Sector dispersion block (0.20-0.35 @ 1h lookback)
+- Pairs |z|>2 boost (n=3)
+- Volume>=avg boost 1.10x (prod dd -19.2)
+- Just-crossed-level 0-1 ATR bucket (70% WR)
+- Deep-pullback >0.62 (61.1% WR, guarded boost +8 rejected)
+- Dow Theory DIA-confirm (real 3Min DIA data chahiye)
+
+## Key insights (journey se seekha)
+
+- Win rate <-> expectancy seesaw; avoid-loss filtering kaam karti hai,
+  require-profit filtering over-filter karti hai
+- Video lessons 7+ baar INVERTED nikle (volume-price, RVP, POC, quadrants,
+  RSI 55/45, fib, Stochastic, Bollinger, HVN)
+- Sizing paise scale karti hai, win rate nahi badalti
+- Mixed-bucket trap: buckets hamesha direction-split kar ke check karo
+- Knife-edge (adjacent threshold/lookback par result palat jaye) = reject
+
+## Pending tasks
+
+1. Alpaca free keys -> 10-year backtest (backtest.py --days 3650) —
+   14 bakes + observe-list validate
+2. Repo rename: GitHub Settings me -tradebot-call-put -> tradebot-call-put
+3. Deferred LOW: API token CLI arg (env var behtar), Kite live-guard,
+   paper-mode restart phantom position
+4. Real order-book/L2/footprint studies — paid feed chahiye
+5. Overfitting caveat: sab tuning single 60d dataset par
+
+## Agla baby step
+
+- Classic candlestick patterns (engulfing, hammer/pin bar, inside bar) —
+  abhi tak alag se test nahi hue
+
+## Journey directive (user ka standing rule)
+
+Baby steps, root (oldest rules) se aaj tak — har cheez raste me check,
+jo pass ho wahi jodo, har round ka before/after table, honest rejection.
