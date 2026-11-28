@@ -169,6 +169,22 @@ strategy:
   # net rises AND dd not worse - fail. htf_sweep flag + htf_sweep_mult
   # wiring kept disabled-by-default with tests. true/false gate (bool)
   htf_sweep: false
+  # LVN-stack flag (exp98, 'volume kahan / delta kaun / TPO kitni der'
+  # stack round) - HONEST REJECT, 11th WR-boost-blows-dd: flag = entry-
+  # side LVN (bucket touched by <=1 of last 30 bars with volume <= 0.5x
+  # median) exists at/below close (CALL) / at/above (PUT). Scan results:
+  # video ka composite stack (LVN + delta outlier + TPO single prints
+  # ek hi level par) engine entries par n=1 (ek +1254 monster) - koi
+  # conclusion nahi; LVN-reject n=2 (ek loss ek win); LVN-reject-with-
+  # delta-stack n=1; near-HVN n=2. Ekmatra separation: 'LVN entry-side
+  # par exists' (n=15, avg +187) vs 'koi LVN nahi' (n=8, avg +93) - par
+  # 15/26 trades (58%) boost karna pure leverage hai; complement block
+  # karna +741 positive money kaat-ta (net +4335, worse). Engine-side
+  # lvn_stack on full bake#30 stack (+5076.74/-17.19) FAILS dd bar:
+  # 1.5x +5601.79/dd -25.53, 2x +5667.87/dd -34.38. lvn_stack flag +
+  # lvn_stack_mult wiring kept disabled-by-default with tests.
+  # true/false gate (bool)
+  lvn_stack: false
 
 risk:
   adaptive_sizing: true
@@ -217,6 +233,9 @@ risk:
   # HTF-sweep boost (exp97) - HONEST REJECT (dd blows, both-directions-
   # win = volatility not direction), 1.0
   htf_sweep_mult: 1.0
+  # LVN-stack boost (exp98) - HONEST REJECT (dd blows, 58%-of-trades
+  # boost = leverage; composite stack n=1), 1.0
+  lvn_stack_mult: 1.0
 
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,

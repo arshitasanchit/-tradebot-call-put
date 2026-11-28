@@ -49,6 +49,7 @@ class SmartExitConfig(ConfluenceConfig):
     liq_th: float = 0.0
     pd_deep: bool = False
     htf_sweep: bool = False
+    lvn_stack: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -93,6 +94,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.liq_sweep: bool = False
         self.pd_deep: bool = False
         self.htf_sweep: bool = False
+        self.lvn_stack: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -423,6 +425,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.liq_sweep = False
         self.pd_deep = False
         self.htf_sweep = False
+        self.lvn_stack = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -500,6 +503,28 @@ class SmartExitStrategy(ConfluenceStrategy):
                     self.htf_sweep = True
                 elif direction.value == "put" and h1[0] > h2[0] and h1[2] < h2[0]:
                     self.htf_sweep = True
+        self.lvn_stack = False
+        if self.config.lvn_stack and atr and len(bars) >= 30:
+            lookback = bars[-31:-1]
+            step = 0.25 * atr
+            buckets = {}
+            for bb in lookback:
+                i = int(bb.low / step)
+                touched = set()
+                while i * step < bb.high:
+                    touched.add(round(i * step, 6))
+                    i += 1
+                for t in touched:
+                    v, c = buckets.get(t, (0.0, 0))
+                    buckets[t] = (v + bb.volume, c + 1)
+            if buckets:
+                vols = sorted(v for v, c in buckets.values())
+                med = vols[len(vols) // 2]
+                lvn = [k for k, (v, c) in buckets.items() if c <= 1 and v <= 0.5 * med]
+                if direction.value == "call":
+                    self.lvn_stack = any(k <= b.close for k in lvn)
+                else:
+                    self.lvn_stack = any(k >= b.close for k in lvn)
         self.poc_near = False
         if atr and self.config.poc_th > 0 and dbars:
             step = 0.25 * atr

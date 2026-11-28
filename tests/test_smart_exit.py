@@ -977,3 +977,25 @@ def test_htf_sweep_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2._behaviour_flags(bars, Direction.CALL)
         assert strat2.htf_sweep is False
+
+
+def test_lvn_stack_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=105.0, high=105.4,
+            low=104.6, close=105.0, volume=10000)
+        for i in range(29)
+    ]
+    bars[25] = Bar(timestamp=base + timedelta(minutes=3 * 25), open=104.8,
+                   high=105.0, low=104.2, close=104.9, volume=50)
+    bars.append(Bar(timestamp=base + timedelta(minutes=3 * 29), open=104.8,
+                    high=105.0, low=104.2, close=104.9, volume=50))
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(lvn_stack=True))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.lvn_stack is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(bars, Direction.CALL)
+        assert strat2.lvn_stack is False
