@@ -954,3 +954,26 @@ def test_pd_deep_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2._behaviour_flags(day1 + day2, Direction.CALL)
         assert strat2.pd_deep is False
+
+
+def test_htf_sweep_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 0, tzinfo=timezone.utc)
+
+    def hb(hour, minute, high, low, close):
+        return Bar(timestamp=base + timedelta(hours=hour, minutes=minute),
+                   open=close + 0.1, high=high, low=low, close=close, volume=1000)
+
+    bars = []
+    bars += [hb(0, m, 101.0, 99.0, 100.0) for m in (0, 15, 30, 45)]
+    bars += [hb(1, m, 102.0, 100.0, 101.5) for m in (0, 15, 30, 45)]
+    bars += [hb(2, m, 101.8, 99.5, 101.0) for m in (0, 15, 30, 45)]
+    bars += [hb(3, m, 101.0, 98.5, 100.5) for m in (0, 15, 30, 45)]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(htf_sweep=True))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.htf_sweep is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(bars, Direction.CALL)
+        assert strat2.htf_sweep is False

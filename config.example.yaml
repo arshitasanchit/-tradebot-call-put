@@ -153,6 +153,22 @@ strategy:
   # with tests (test_pd_deep_flag incl. disabled check,
   # test_pd_deep_sizing_boost). true/false gate (bool)
   pd_deep: false
+  # HTF-sweep flag (exp97, 'temporalidades alignment' round: 1h direction
+  # via liquidity sweep, 5m entry) - HONEST REJECT, 10th
+  # WR-boost-blows-dd: flag = last CLOSED 1h candle (5m bars aggregated)
+  # swept prior 1h low and closed back above (CALL) / mirror for PUT.
+  # Scan me dono dikhava strong tha: 1h bullish sweep ke baad CALL WR
+  # 83.3% (n=6, avg +232) - par same sweep ke baad PUT bhi WR 80% avg
+  # +454! Dono directions jeet rahi hain = ye direction signal nahi,
+  # volatility/monster magnet hai (us set me +956 aur +1254 monsters).
+  # Combined aligned-sweep set avg +163 < baseline avg +195. 1h EMA
+  # aligned vs against: +210 vs +186 - no separation. Sweep-AGAINST
+  # groups me sabse bade winners hain, block karna monster winners
+  # kaat-ta. Engine-side htf_sweep on full bake#30 stack (+5076.74/-17.19)
+  # FAILS dd bar: 1.5x +5645.17/dd -24.33, 2x +5756.93/dd -28.15. Bar:
+  # net rises AND dd not worse - fail. htf_sweep flag + htf_sweep_mult
+  # wiring kept disabled-by-default with tests. true/false gate (bool)
+  htf_sweep: false
 
 risk:
   adaptive_sizing: true
@@ -198,6 +214,9 @@ risk:
   liq_mult: 1.0
   # PD-deep boost (exp96) - HONEST REJECT (dd blows), 1.0
   pd_deep_mult: 1.0
+  # HTF-sweep boost (exp97) - HONEST REJECT (dd blows, both-directions-
+  # win = volatility not direction), 1.0
+  htf_sweep_mult: 1.0
 
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,

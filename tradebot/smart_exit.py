@@ -48,6 +48,7 @@ class SmartExitConfig(ConfluenceConfig):
     poc_th: float = 0.0
     liq_th: float = 0.0
     pd_deep: bool = False
+    htf_sweep: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -91,6 +92,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.poc_near: bool = False
         self.liq_sweep: bool = False
         self.pd_deep: bool = False
+        self.htf_sweep: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -420,6 +422,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.poc_near = False
         self.liq_sweep = False
         self.pd_deep = False
+        self.htf_sweep = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -475,6 +478,28 @@ class SmartExitStrategy(ConfluenceStrategy):
                 self.pd_deep = True
             elif direction.value == "put" and b.close > prev_high:
                 self.pd_deep = True
+        self.htf_sweep = False
+        if self.config.htf_sweep and len(bars) >= 12:
+            hours = {}
+            for bb in bars:
+                hk = bb.timestamp.replace(minute=0, second=0, microsecond=0)
+                h = hours.get(hk)
+                if h is None:
+                    hours[hk] = [bb.high, bb.low, bb.close]
+                else:
+                    h[0] = max(h[0], bb.high)
+                    h[1] = min(h[1], bb.low)
+                    h[2] = bb.close
+            hkeys = sorted(hours)
+            if hkeys and hkeys[-1] == b.timestamp.replace(minute=0, second=0, microsecond=0):
+                hkeys = hkeys[:-1]
+            if len(hkeys) >= 3:
+                h1 = hours[hkeys[-1]]
+                h2 = hours[hkeys[-2]]
+                if direction.value == "call" and h1[1] < h2[1] and h1[2] > h2[1]:
+                    self.htf_sweep = True
+                elif direction.value == "put" and h1[0] > h2[0] and h1[2] < h2[0]:
+                    self.htf_sweep = True
         self.poc_near = False
         if atr and self.config.poc_th > 0 and dbars:
             step = 0.25 * atr
