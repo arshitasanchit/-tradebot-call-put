@@ -114,6 +114,16 @@ risk:
   dead_zone_mult: 1.5
   # 1.1x size on days following a high-volatility (risk-off) session
   high_vol_mult: 1.1
+  # bullseye boost (exp92, 'andhere me teer nahi sirf bullseye' round):
+  # chipak-gayä extreme — price magnet se <= 0.3 ATR par. Aisi entries
+  # 100% WR (n=4-6), koi loss nahi. Engine-side family on bake#29 stack:
+  # 1.5x +5012, 2x +5021, 3x +5039, 5x +5077, 8x +5141, 12x +5214,
+  # 20x +5233 (affordability saturation) — dd EXACTLY -17.19 everywhere.
+  # 5x baked conservative: monotone family 12x tak rising, out-of-sample
+  # tail-risk bounded rakha (bullseye loss abhi dataset me nahi, par live
+  # me ho sakta hai). Threshold stable 0.25-0.35 (no knife-edge).
+  # 0 disable
+  bullseye_th: 0.3
   # chumbak-loha boost (exp86 re-bake, was 1.25x): price $5 round-number
   # magnet se chipak gaya (dist <= round_dist_atr) = size boost. Magnet
   # gradient engine-side full stack par: 1.25x +4835, 1.5x +4860, 2x +4920,
@@ -129,6 +139,8 @@ risk:
   # -17.19 (secret set me monsters nahi). Family smooth 1.5x/2x/2.5x,
   # saturation ke paas. 0/1.0 disable
   secret_mult: 2.5
+  # bullseye entries 5x (exp92) — curve dekho bullseye_th comment me
+  bullseye_mult: 5.0
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,
   # drawdown -17.57 vs -17.64 (slightly better), 6 boosted trades

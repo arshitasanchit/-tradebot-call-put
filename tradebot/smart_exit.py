@@ -44,6 +44,7 @@ class SmartExitConfig(ConfluenceConfig):
     ghost_rng_th: float = 0.0
     min_flags: int = 0
     streak_th: int = 0
+    bullseye_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -174,9 +175,12 @@ class SmartExitStrategy(ConfluenceStrategy):
             and self.vap_ratio < self.config.dead_zone_vap
         )
         self.round_near = False
+        self.bullseye = False
         if self.config.round_dist_atr > 0:
             rnd = round_number_dist(bars)
             self.round_near = rnd is not None and rnd <= self.config.round_dist_atr
+            if self.config.bullseye_th > 0:
+                self.bullseye = rnd is not None and rnd <= self.config.bullseye_th
         self.crook_up = False
         if direction.value == "call" and len(bars) >= 3:
             for b, p in ((bars[-1], bars[-2]), (bars[-2], bars[-3])):

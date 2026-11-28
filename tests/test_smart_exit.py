@@ -850,3 +850,23 @@ def test_secret_agree_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2._behaviour_flags(bars, Direction.PUT)
         assert strat2.secret_agree is False
+
+
+def test_bullseye_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=105.0, high=105.3,
+            low=104.7, close=105.0, volume=1000)
+        for i in range(20)
+    ]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(round_dist_atr=0.5, bullseye_th=0.3))
+        strat.entry_signal(bars)
+        assert strat.bullseye is True
+        assert strat.round_near is True
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(round_dist_atr=0.5))
+        strat.entry_signal(bars)
+        assert strat.bullseye is False
