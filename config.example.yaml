@@ -269,6 +269,38 @@ strategy:
   # tests. false = disable
   stoch_rsi_block: false
 
+  # ==================== exp104: candlestick-reading video ====================
+  # "Every Candlestick Tells a Story" ke 7 concepts engine entries par
+  # scan kiye (official stack, baseline +5096.13/69.2%/-17.19 exact
+  # reproduce). Results:
+  #   strength candle dir: n=8 WR 62.5% avg +310 par set me DONO
+  #   monsters (+1039/+1254) - boosting = leverage not edge, reject.
+  #   flat top n=0; flat bottom n=2 (ek +1254 monster), no edge.
+  #   engulfing dir: n=2 0/2 dono losses (n chhota, no bake value).
+  #   pin bar dir: n=2 2/2 avg +173 < overall +196, no edge.
+  #   demand/supply zone retest (indecision-then-strength): n=0 -
+  #   engine entries aise zones par kabhi nahi aate.
+  #   speed comparison: CALL against 7/7 vs align 50% separation dikha
+  #   par PUT side none + monsters dono taraf - volatility-magnet,
+  #   reject. (48-bar up-speed har entry par > down-speed, no gradient.)
+  #   DOJI/indecision (chhoti body, dono taraf wicks): video kehta hai
+  #   do-not-trade, DATA bolti hai ulta - doji-last entries 5/5 WINS
+  #   (CALL 2/2 +424, PUT 3/3 +1381, avg +361 vs overall +196). Sirf
+  #   is concept ko engine verify kiya (baaki sab reject-grade the):
+  #   doji 2x -> +5232.36, 3x -> +5358.26, 4x -> +5484.72, dd sab par
+  #   -17.19 unchanged, 26 trades. Interaction check: bullseye-off
+  #   stack par bhi doji 2x contribution +126.35 (with-bullseye +136.23)
+  #   - independent, kisi aur booster ka sahara nahi. Monotonic curve.
+  #   BAKE at 2.0x (conservative; 3x/4x bhi pass karte hain par n=5
+  #   sample par overfit-leverage risk). doji_body_frac disabled
+  #   default 0.0, doji_mult disabled default 1.0.
+  # ==========================================================================
+  # doji/indecision candle boost (exp104) - BAKE: entry se pehli closed
+  # candle doji ho (body <= 0.25*range, dono wicks >= 0.25*range) toh
+  # size doji_mult x. Engine: net +5096.13 -> +5232.36 (+136.23), dd
+  # -17.19 unchanged, 26 trades, WR unchanged. 0.0 disable
+  doji_body_frac: 0.25
+
 risk:
   # ==================== ENGINE BAKE-AUDIT (exp103) ====================
   # Stack-minus-one audit: har baked booster/threshold ko disable karke
@@ -337,6 +369,9 @@ risk:
   secret_mult: 2.5
   # bullseye entries 5x (exp92) — curve dekho bullseye_th comment me
   bullseye_mult: 5.0
+  # doji-last entries 2x (exp104) - 5/5 wins scan, engine +136.23 net
+  # dd unchanged; bullseye-independent contribution. 1.0 disable
+  doji_mult: 2.0
   # POC-near boost (exp94) - HONEST REJECT (bug-fix ke baad no-op), 1.0
   poc_mult: 1.0
   # equal-pool sweep boost (exp95) - HONEST REJECT (dd blows), 1.0

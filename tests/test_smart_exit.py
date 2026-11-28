@@ -1104,3 +1104,21 @@ def test_stoch_rsi_block():
         assert strat.entry_signal(mk(rise)) == Direction.PUT
         strat2 = SmartExitStrategy(SmartExitConfig())
         assert strat2.entry_signal(mk(fall)) == Direction.PUT
+
+
+def test_doji_last_flag():
+    with _with_fake_signal(Direction.CALL):
+        bars = _bars(20)
+        d = bars[-2]
+        bars[-2] = Bar(timestamp=d.timestamp, open=100.0, high=101.0,
+                       low=99.0, close=100.0, volume=1000)
+        strat = SmartExitStrategy(SmartExitConfig(doji_body_frac=0.25))
+        assert strat.entry_signal(bars) == Direction.CALL
+        assert strat.doji_last is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2.entry_signal(bars)
+        assert strat2.doji_last is False
+        bars3 = _bars(20)
+        strat3 = SmartExitStrategy(SmartExitConfig(doji_body_frac=0.25))
+        strat3.entry_signal(bars3)
+        assert strat3.doji_last is False

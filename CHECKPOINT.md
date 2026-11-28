@@ -37,12 +37,13 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +5096.13 (baseline +89 se)
+- Net PnL: +5232.36 (baseline +89 se)
 - Win rate: 69.2% (33% se)
 - Max drawdown: -17.19 harness units (-40 se)
-- Trades: 26 | Tests: 106 pass
-- Baked rules: 30 total, 28 active (exp103 audit ne tpo 2x aur
-  consec-loss 1.5x un-bake kiye — dead weight)
+- Trades: 26 | Tests: 108 pass
+- Baked rules: 31 total, 29 active (exp103 audit ne tpo 2x aur
+  consec-loss 1.5x un-bake kiye — dead weight; exp104 doji 2x bake
+  hua)
 - Pura bake/reject documentation: config.example.yaml (thresholds
   `strategy:` section, mults `risk:` section)
 - NOTE: production position_size me int-truncation order ki wajah se
@@ -155,6 +156,23 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
     gas_leak combo (tight+dry vol+small match) n=0 — hypothesis
     inverted: ignition volume SURGE chahiye, dry nahi. Loose-box
     block reject (net +510.82 positive money, 21st WR-vs-money case).
+    (Bakes #26-30 — flash-sale, min_flags, chumbak, secret-handover,
+    bullseye — config.example.yaml me documented.)
+31. Doji/indecision-candle 2x (doji_body_frac 0.25 + doji_mult 2.0,
+    exp104 candlestick-reading video): entry se pehli CLOSED candle
+    doji (body <= 0.25*range, dono wicks >= 0.25*range) toh size 2x.
+    Video ka daava INVERTED nikla — video kehta hai indecision par
+    trade mat karo, data bolti hai doji-last entries 5/5 WINS (CALL
+    2/2 +424, PUT 3/3 +1381, avg +361 vs overall +196). OFFICIAL
+    BAKE BAR poora guzra: engine verify 2x/3x/4x → +5232.36/
+    +5358.26/+5484.72, dd SAB par exactly −17.19, 26 trades;
+    interaction check bullseye-off stack par bhi contribution
+    +126.35 (with-bullseye +136.23) — independent; conservative 2x
+    baked (3x/4x pass par n=5 overfit-leverage risk). Round ke baaki
+    6 concepts honest REJECT (strength-candle set me dono monsters,
+    engulf n=2, pin-bar no edge, demand-zone retest n=0, speed
+    comparison volatility-magnet). +5096.13 → +5232.36 (+136.23).
+    NOTE: n=5 chhota hai — 10y backtest par re-verify zaroori.
 
 ## Rejected (imaandari list, sab tested)
 

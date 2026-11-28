@@ -55,6 +55,7 @@ class SmartExitConfig(ConfluenceConfig):
     h4_align: bool = False
     session_block: tuple = ()
     stoch_rsi_block: bool = False
+    doji_body_frac: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -90,6 +91,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.flash_sale: bool = False
         self.monopoly: bool = False
         self.ghost: bool = False
+        self.doji_last: bool = False
         self.flag_count: int = 0
         self.aligned_streak: int = 0
         self.streak_hot: bool = False
@@ -309,6 +311,16 @@ class SmartExitStrategy(ConfluenceStrategy):
                 rng = (bars[-1].high - bars[-1].low) / self._atr14(bars)
                 if vavg <= self.config.ghost_vol_th and rng >= self.config.ghost_rng_th:
                     self.ghost = True
+        self.doji_last = False
+        if self.config.doji_body_frac > 0 and len(bars) >= 2:
+            c = bars[-2]
+            full = c.high - c.low
+            if full > 0:
+                body = abs(c.close - c.open)
+                uw = c.high - max(c.open, c.close)
+                lw = min(c.open, c.close) - c.low
+                self.doji_last = (body <= self.config.doji_body_frac * full
+                                  and uw >= 0.25 * full and lw >= 0.25 * full)
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:
