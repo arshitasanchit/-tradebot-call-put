@@ -176,6 +176,15 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Ty Reynolds trading-roadmap video (exp106): 200 EMA bias daava INVERTED
+  (anti-EMA trades 60% WR POSITIVE net +1826 me +1039 monster; with-EMA side
+  me dono top monsters — block ya boost dono reject); ORB aligned entries
+  3/3 par +1273 SABSE BADA monster ke saath — monster-leverage reject (ORB
+  ka ek roop or_break_mult 1.5x pehle se baked); day-of-week daava INVERTED
+  (Mon 5/5 100% WR, koi day net-negative nahi — skip-day candidate zero);
+  EMA200-retest n=2, FVG variants exp79/96/100 se covered, DXY/USDT.D/BTC.D
+  ke paas data nahi, 1R-2% sizing wholesale change single-60d par unjustified.
+  ZERO bakes, ZERO wiring.
 - Psychology/mental-game video (exp105, "How I Beat the Mental Game of Trading"): 7
   mechanical-testable concepts scan kiye official stack par (baseline +5232.36 exact
   reproduce). FINDING: bot video ke har rule pehle se PASS karta hai — revenge trade

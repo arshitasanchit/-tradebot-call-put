@@ -312,6 +312,37 @@ strategy:
   # hota, exits TP/time-stop/behaviour se. Contract/journal/desk-leave human
   # rules - mechanical bot N/A. ZERO bakes, ZERO wiring. Koi naya config key
   # nahi add hua (exp104 doji hi last baked addition).
+  # ====================================================================================
+
+  # ==================== exp106: Ty Reynolds trading-roadmap video ============
+  # Roadmap video ke mechanical concepts scan kiye (baseline +5232.36/
+  # 69.2%/-17.19 exact reproduce). Sab REJECT, video claims phir INVERTED:
+  #   200 EMA bias ("anti-EMA trades 80% loss rate" daava): DATA - anti200
+  #   n=10 WR 60% net +1825.76 POSITIVE (me +1039 monster), with200 n=16
+  #   WR 75% avg +213 par me +956.65/+1273.88 dono top monsters. Anti-EMA
+  #   block = -1826 net. Boost = monster leverage. Dono reject.
+  #   EMA200 retest entries (0.25 ATR ke andar): n=2 (ek +956.65), n chhota.
+  #   ORB model (first-15min range, 5m close outside, aligned entry):
+  #   ORB_aligned n=3 3/3 wins avg +555 PAR set me +1273.88 = SABSE BADA
+  #   monster - boost = pure monster leverage (WR-boost-blows-dd family,
+  #   step-1 monster-check par hi reject). ORB_anti n=0 - anti block
+  #   no-op. ORB concept already stack me hai (or_break_mult 1.5x baked).
+  #   Day-of-week audit ("Mon/Wed par losses" daava): INVERTED - Mon 5/5
+  #   100% WR +741.93; Wed 50% WR par +2332.90 (monsters 956+1039); Fri
+  #   +1742.93 (+1273 monster); Thu sabse kamzor (60% WR, avg +38.75) par
+  #   bhi POSITIVE. Koi bhi day net-negative NAHI - koi skip-day candidate
+  #   nahi. Tue-Fri-only rule bhi reject (Mon best WR hai).
+  #   FVG variations (standard/inversion/BPR): exp79 (IFVG inverted claim),
+  #   exp96 (FVG n=2), exp100 (FVG-proximity ANTI-edge) me already covered
+  #   - koi naya angle nahi. DXY/USDT.D/BTC.D correlators: harness me data
+  #   nahi (sirf 12-ETF breadth hai) - honest limitation. Red-folder news
+  #   blackout: event_days already baked (event_day_mult 1.5), intraday
+  #   release-time data nahi. 1R=2% sizing model: poora adaptive risk stack
+  #   isse pehle hi baked - restructure = wholesale change, single-60d
+  #   dataset par unjustified. Neutral candle colors / TradingView setup:
+  #   bot ke liye N/A.
+  # ZERO bakes, ZERO wiring. Official baseline unchanged: +5232.36 /
+  # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
 risk:
