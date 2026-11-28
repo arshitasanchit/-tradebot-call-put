@@ -47,6 +47,7 @@ class SmartExitConfig(ConfluenceConfig):
     bullseye_th: float = 0.0
     poc_th: float = 0.0
     liq_th: float = 0.0
+    pd_deep: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -89,6 +90,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.pd_break: bool = False
         self.poc_near: bool = False
         self.liq_sweep: bool = False
+        self.pd_deep: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -417,6 +419,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.pd_break = False
         self.poc_near = False
         self.liq_sweep = False
+        self.pd_deep = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -466,6 +469,12 @@ class SmartExitStrategy(ConfluenceStrategy):
                 self.pd_break = True
             elif direction.value == "put" and b.close < prev_low:
                 self.pd_break = True
+        self.pd_deep = False
+        if self.config.pd_deep and prev_high is not None:
+            if direction.value == "call" and b.close < prev_low:
+                self.pd_deep = True
+            elif direction.value == "put" and b.close > prev_high:
+                self.pd_deep = True
         self.poc_near = False
         if atr and self.config.poc_th > 0 and dbars:
             step = 0.25 * atr

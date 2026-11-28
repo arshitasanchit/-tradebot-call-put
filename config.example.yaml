@@ -135,6 +135,24 @@ strategy:
   # bahut weak (bake layak nahi). liq_sweep flag + liq_mult wiring kept
   # disabled-by-default with tests. 0 disable
   liq_th: 0.0
+  # PD-deep flag (exp96, 'PDH/PDL sweep -> structure break -> FVG +
+  # engulfing' round) - HONEST REJECT, 9th WR-boost-blows-dd: flag = CALL
+  # entry jab close previous-day LOW ke NEECHE ho (PUT: close > PDH).
+  # Scan me promising: sweep-ke-baad-still-below-PDL entries WR 100% (n=4,
+  # avg +382 vs baseline +192, koi loss nahi) - exp93 ke 'beyond-level-
+  # against-side WR 83.3%' se consistent. Par video ki exact chain (sweep
+  # + structure break) engine entries par n=0, FVG-touch entries n=0,
+  # engulf-only n=2 - wahan kuch bake layak nahi. Engine-side pd_deep on
+  # full bake#30 stack (+5076.74/-17.19) FAILS dd bar at EVERY multiplier:
+  # 1.5x +5653.84/dd -24.32, 2x +5779.18/dd -26.86, 2.5x +5857.60/dd
+  # -26.86 - set me 5 winners hain (2026-11-25 +1639.89 monster bhi) par
+  # ek real loser (2026-10-02, -31.37 at 2.5x) bhi; monster-win peak
+  # upar uthata hai aur us peak se aage ke losses ka dd% aur gehra ho
+  # jaata hai. Net rise = leverage, edge nahi (bar: net rises AND dd not
+  # worse). pd_deep flag + pd_deep_mult wiring kept disabled-by-default
+  # with tests (test_pd_deep_flag incl. disabled check,
+  # test_pd_deep_sizing_boost). true/false gate (bool)
+  pd_deep: false
 
 risk:
   adaptive_sizing: true
@@ -178,6 +196,8 @@ risk:
   poc_mult: 1.0
   # equal-pool sweep boost (exp95) - HONEST REJECT (dd blows), 1.0
   liq_mult: 1.0
+  # PD-deep boost (exp96) - HONEST REJECT (dd blows), 1.0
+  pd_deep_mult: 1.0
 
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,

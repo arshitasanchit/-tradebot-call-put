@@ -930,3 +930,27 @@ def test_liq_sweep_flag():
         strat2 = SmartExitStrategy(SmartExitConfig(liq_th=0.0))
         strat2._behaviour_flags(bars, Direction.CALL)
         assert strat2.liq_sweep is False
+
+
+def test_pd_deep_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    day1 = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0 + i * 0.5,
+            high=100.8 + i * 0.5, low=99.6 + i * 0.5, close=100.4 + i * 0.5, volume=1000)
+        for i in range(10)
+    ]
+    day2_start = base + timedelta(days=1)
+    day2 = [
+        Bar(timestamp=day2_start + timedelta(minutes=3 * i), open=98.0 - i,
+            high=99.0 - i, low=97.5 - i, close=98.5 - i, volume=1000)
+        for i in range(10)
+    ]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(pd_deep=True))
+        strat._behaviour_flags(day1 + day2, Direction.CALL)
+        assert strat.pd_deep is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(day1 + day2, Direction.CALL)
+        assert strat2.pd_deep is False
