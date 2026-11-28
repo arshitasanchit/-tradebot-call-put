@@ -53,6 +53,7 @@ class SmartExitConfig(ConfluenceConfig):
     stretch_th: float = 0.0
     fvg15: bool = False
     h4_align: bool = False
+    session_block: tuple = ()
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -144,6 +145,12 @@ class SmartExitStrategy(ConfluenceStrategy):
             ts = bars[-1].timestamp
             if ts.hour + ts.minute / 60.0 >= self.config.block_call_after:
                 return None
+        if self.config.session_block:
+            ts = bars[-1].timestamp
+            hm = ts.hour + ts.minute / 60.0
+            for lo, hi in self.config.session_block:
+                if lo <= hm < hi:
+                    return None
         if self.config.trend_adx_min > 0:
             value = self.last_adx
             if value is None or value < self.config.trend_adx_min:

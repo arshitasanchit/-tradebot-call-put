@@ -226,6 +226,24 @@ strategy:
   # +5131.05/dd -21.11, 2x +5176.78/dd -28.15. h4_align flag +
   # h4_align_mult wiring kept disabled-by-default with tests. 0 disable
   h4_align: false
+  # Session-time-block gate (exp101, 'session algorithm: time-blocking'
+  # round) - HONEST REJECT, no bake: gate = entries blocked in (lo, hi)
+  # ET hour windows, list of pairs. Video claim: Asia consolidate,
+  # London fake-move/reversal, NY continuation, golden rule = sirf
+  # London-NY overlap (9:30-12:00 ET proxy for SPY) mein trade karo.
+  # Scan on full bake#30 stack (26 trades, +5076.74/69.2%/-17.19):
+  # overlap 9:30-12:00 n=12 WR 75% avg +203 vs after-12 n=14 WR 64.3%
+  # avg +188 - farq noise-level ka, aur dono groups monsters rakhte
+  # hain (overlap mein +1254, after-12 mein +1039 aur +956).
+  # Overlap-only restriction +2639 kaat-ti (net +2437) - REJECT.
+  # Weak windows 11:00-11:30 (WR 25%, n=4) aur 13:00-13:30 (WR 40%,
+  # n=5) block karne se WR 88.2% hota par net -95 girta (+4982) - net
+  # bar FAIL, WR-boost-blows-dd (WR-only form). Note: forex sessions
+  # SPY par direct map nahi hote - SPY NY-session-only hai, aur
+  # block_call_after=13.5 (baked) late-CALL edge pehle se handle karta
+  # hai. Gate wiring kept disabled-by-default (empty list) with test.
+  # Empty list = disable
+  session_block: []
 
 risk:
   adaptive_sizing: true

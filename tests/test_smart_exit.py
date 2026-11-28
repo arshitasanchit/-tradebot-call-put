@@ -1070,3 +1070,13 @@ def test_h4_align_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2._behaviour_flags(bars, Direction.CALL)
         assert strat2.h4_align is False
+
+
+def test_session_block_gate():
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(session_block=((10.0, 11.0),)))
+        assert strat.entry_signal(_bars(20)) is None
+        strat2 = SmartExitStrategy(SmartExitConfig(session_block=((11.0, 12.0),)))
+        assert strat2.entry_signal(_bars(20)) == Direction.CALL
+        strat3 = SmartExitStrategy(SmartExitConfig())
+        assert strat3.entry_signal(_bars(20)) == Direction.CALL
