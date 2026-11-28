@@ -382,6 +382,39 @@ strategy:
   #   par compound hota hai — covered.
   # ============================================================================
 
+  # ==================== exp110: SMC masterclass video =========================
+  # "MASTER Smart Money Concepts in 49 Minutes" ke concepts causal state-
+  # machine se scan kiye (pivots lb=2 confirm, koi lookahead nahi; baseline
+  # +5598.75/69.2%/-17.19 EXACT reproduce; lb=3 robustness run bhi). ZERO
+  # bakes, ZERO wiring — har structure concept VOLATILITY-MAGNET nikla
+  # (dono direction positive — house rule step-2 reject):
+  #   Market structure trend state (HH/HL vs LH/LL pivots se): TR_align
+  #   n=15 WR 60.0% net +3014.11 vs TR_anti n=11 WR 81.8% net +2584.63 —
+  #   dono POSITIVE, anti side me +956.65 #3 monster, align side me
+  #   +1303.5 top + +1039.37 #2 monster. Structure-bias block = -2585 net
+  #   kaat deta; boost = monster leverage. lb=3 pe bhi same (align +3319.92
+  #   / anti +2278.83, dono positive). Video ka "structure ki direction me
+  #   trade karo" daava data me separation nahi deta.
+  #   BOS (fresh break of structure, last 6 bars): align n=11 WR 54.5%
+  #   net +1902.53 (me -18.08 worst loss + +1303.5 monster) vs anti n=8
+  #   WR 87.5% net +1846.63 (me +956.65 monster). Dono positive — anti WR
+  #   zyada (daava phir inverted). lb=3 same signature.
+  #   CHoCH (change of character): align n=7 WR 57.1% net +1266.68 (me
+  #   +1039.37 #2 monster) vs anti n=4 WR 100% net +1242.55 (me +956.65
+  #   monster). Dono chhote-n, dono monsters pakde — reject.
+  #   Strong high/low proximity (0.5 ATR14 andar): n=4 total (1+1+2) —
+  #   untestable chhota sample.
+  #   Supply/demand zones (momentum candle body >= 2.5x median prior 4,
+  #   preceding candle = zone, entry price zone ke andar): Z_dem n=2 net
+  #   +3.62 (negligible); Z_sup n=2 2/2 wins +434.92 monster-free PAR
+  #   n=2 — exp108 displacement (n=2) jaisa hi honest reject, bake ke
+  #   layak evidence nahi; 10y re-verify observe-list pe.
+  #   Liquidity grab = sweep family — exp95/96/108 me TEEN baar reject ho
+  #   chuka, re-test nahi kiya (covered-reference). FVG = exp79/96/100/106
+  #   se covered. Internal/external structure fractal = exp97 (temporalidades)
+  #   + exp100 (h4_align) se covered.
+  # ============================================================================
+
   # ==================== exp105: psychology/mental-game video ====================
   # "How I Beat the Mental Game of Trading" ke 7 mechanical-testable concepts
   # scan kiye (baseline +5232.36/69.2%/-17.19 exact reproduce). VERDICT: bot

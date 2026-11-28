@@ -190,6 +190,18 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- SMC masterclass video (exp110, "MASTER Smart Money Concepts in 49 Minutes"):
+  causal structure state-machine (pivot lb=2 confirm + lb=3 robustness, baseline
+  exact reproduce) se saare SMC concepts scan kiye — sab VOLATILITY-MAGNET (dono
+  direction positive): structure trend state align n=15 WR 60% +3014.11 vs anti
+  n=11 WR 81.8% +2584.63 (monsters dono side split — align me 1303.5+1039, anti
+  me 956.65); fresh BOS align 54.5% WR vs anti 87.5% WR dono positive (daava
+  inverted); CHoCH align n=7 vs anti n=4 100% WR dono monsters ke saath; strong
+  high/low proximity n=4 untestable; supply/demand zones Z_dem n=2 +3.62, Z_sup
+  n=2 2/2 +434.92 monster-free par n=2 chhota (10y observe-list). Liquidity grab
+  = sweep family exp95/96/108 me teen baar reject; FVG exp79/96/100/106 se
+  covered; internal/external fractal exp97/100 se covered. ZERO bakes, ZERO
+  wiring.
 - Umar Ashraf risk video (exp109): badi honest finding — planned risk per
   trade median 20.92% / max 27% (1-2% rule se 10-25x bada), par realized
   losses tiny (stop kabhi trigger nahi hota). Risk-cap curve: 2% cap net
