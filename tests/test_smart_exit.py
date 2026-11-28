@@ -895,3 +895,18 @@ def test_pd_break_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2._behaviour_flags(day1 + day2, Direction.PUT)
         assert strat2.pd_break is False
+
+
+def test_poc_near_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=105.0, high=105.4,
+            low=104.6, close=105.0, volume=10000)
+        for i in range(20)
+    ]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(poc_th=0.5))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.poc_near is True

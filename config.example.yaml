@@ -124,6 +124,21 @@ risk:
   # me ho sakta hai). Threshold stable 0.25-0.35 (no knife-edge).
   # 0 disable
   bullseye_th: 0.3
+  # session-POC flag (exp94, order-flow round) - HONEST REJECT after bug
+  # fix, wiring disabled-by-default: din ka volume-by-price POC (0.25 ATR
+  # buckets), entry us level se <= poc_th ATR par = 'POC par wapas aaya'.
+  # Pehla poc bucket loop me float drift tha (x += step accumulation se
+  # keys 104.40000000000148 jaisi ban gayi) aur tie-break max() sabse
+  # pehla (lowest) bucket uthata tha - isliye 'POC' actually biased-low
+  # level tha aur flag galat entries par fire karta tha; us bug se hi
+  # +5843 wala curve aaya tha. Fix: integer step-index + round keys +
+  # tie me close ke nearest max-volume bucket. Fix ke baad engine-side
+  # full bake#30 stack par: poc_off +5076.74/-17.19, 3x SAME, 6x SAME -
+  # flag sirf 2 entries par fire hota hai aur dono affordability-cap par
+  # already max qty par hain (boost = pure no-op). Purana harness-scan
+  # 'WR 75% avg +307' bhi biased-POC se aaya tha, unreliable. Sahi POC
+  # computation par koi engine edge NAHI mila. 0 disable
+  poc_th: 0.0
   # chumbak-loha boost (exp86 re-bake, was 1.25x): price $5 round-number
   # magnet se chipak gaya (dist <= round_dist_atr) = size boost. Magnet
   # gradient engine-side full stack par: 1.25x +4835, 1.5x +4860, 2x +4920,
@@ -141,6 +156,8 @@ risk:
   secret_mult: 2.5
   # bullseye entries 5x (exp92) — curve dekho bullseye_th comment me
   bullseye_mult: 5.0
+  # POC-near boost (exp94) - HONEST REJECT (bug-fix ke baad no-op), 1.0
+  # poc_mult: 1.0
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,
   # drawdown -17.57 vs -17.64 (slightly better), 6 boosted trades

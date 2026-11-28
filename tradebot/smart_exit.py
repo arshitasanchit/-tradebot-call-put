@@ -45,6 +45,7 @@ class SmartExitConfig(ConfluenceConfig):
     min_flags: int = 0
     streak_th: int = 0
     bullseye_th: float = 0.0
+    poc_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -85,6 +86,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.streak_hot: bool = False
         self.secret_agree: bool = False
         self.pd_break: bool = False
+        self.poc_near: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -411,6 +413,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.streak_hot = False
         self.secret_agree = False
         self.pd_break = False
+        self.poc_near = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -460,6 +463,24 @@ class SmartExitStrategy(ConfluenceStrategy):
                 self.pd_break = True
             elif direction.value == "put" and b.close < prev_low:
                 self.pd_break = True
+        self.poc_near = False
+        if atr and self.config.poc_th > 0 and dbars:
+            step = 0.25 * atr
+            buckets = {}
+            for bb in dbars:
+                i0 = int(bb.low / step)
+                i = i0
+                while i * step < bb.high:
+                    key = round(i * step, 6)
+                    buckets[key] = buckets.get(key, 0) + bb.volume
+                    i += 1
+            if buckets:
+                max_vol = max(buckets.values())
+                poc_price = min(
+                    (k for k, v in buckets.items() if v == max_vol),
+                    key=lambda k: abs(b.close - k),
+                )
+                self.poc_near = abs(b.close - poc_price) / atr <= self.config.poc_th
 
     def should_exit(self, position: Position, bars: List, current_premium: float) -> Optional[str]:
         st = self._exit_state.setdefault(position.contract, {"peak": position.entry_premium, "bars": 0})
