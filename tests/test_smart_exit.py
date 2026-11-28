@@ -870,3 +870,28 @@ def test_bullseye_flag():
         strat = SmartExitStrategy(SmartExitConfig(round_dist_atr=0.5))
         strat.entry_signal(bars)
         assert strat.bullseye is False
+
+
+def test_pd_break_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    day1 = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0 + i * 0.5,
+            high=100.8 + i * 0.5, low=99.6 + i * 0.5, close=100.4 + i * 0.5, volume=1000)
+        for i in range(10)
+    ]
+    day2_start = base + timedelta(days=1)
+    day2 = [
+        Bar(timestamp=day2_start + timedelta(minutes=3 * i), open=110.0 + i,
+            high=111.0 + i, low=109.5 + i, close=110.5 + i, volume=1000)
+        for i in range(10)
+    ]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig())
+        strat._behaviour_flags(day1 + day2, Direction.CALL)
+        assert strat.pd_break is True
+    with _with_fake_signal(Direction.PUT):
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(day1 + day2, Direction.PUT)
+        assert strat2.pd_break is False

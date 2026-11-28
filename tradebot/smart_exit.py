@@ -84,6 +84,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.aligned_streak: int = 0
         self.streak_hot: bool = False
         self.secret_agree: bool = False
+        self.pd_break: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -409,6 +410,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.aligned_streak = 0
         self.streak_hot = False
         self.secret_agree = False
+        self.pd_break = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -441,6 +443,23 @@ class SmartExitStrategy(ConfluenceStrategy):
             sgn2 = 1.0 if direction.value == "call" else -1.0
             if sgn2 * (b.close - dbars[0].open) >= 0.5 * atr:
                 self.secret_agree = True
+        self.pd_break = False
+        prev_high = prev_low = None
+        seen = {day}
+        for bb in reversed(bars[:-len(dbars)]):
+            d2 = bb.timestamp.date()
+            if d2 in seen:
+                continue
+            seen.add(d2)
+            d2bars = [x for x in bars if x.timestamp.date() == d2]
+            prev_high = max(x.high for x in d2bars)
+            prev_low = min(x.low for x in d2bars)
+            break
+        if prev_high is not None:
+            if direction.value == "call" and b.close > prev_high:
+                self.pd_break = True
+            elif direction.value == "put" and b.close < prev_low:
+                self.pd_break = True
 
     def should_exit(self, position: Position, bars: List, current_premium: float) -> Optional[str]:
         st = self._exit_state.setdefault(position.contract, {"peak": position.entry_premium, "bars": 0})

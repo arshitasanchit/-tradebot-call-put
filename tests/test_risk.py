@@ -196,3 +196,16 @@ def test_bullseye_sizing_boost():
     strat.bullseye = True
     boosted = risk.position_size(1.0)
     assert boosted == max(1, int(normal * 5.0))
+
+
+def test_pd_break_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager
+    from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, pd_break_mult=2.0)
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    strat.pd_break = True
+    boosted = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 2.0))
