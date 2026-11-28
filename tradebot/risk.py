@@ -67,7 +67,7 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0, tpo_single_mult: float = 1.0, tight_cross_mult: float = 1.0, crowd_rush_mult: float = 1.0, gap_dn_mult: float = 1.0, gas_ignite_mult: float = 1.0, flash_sale_mult: float = 1.0, monopoly_mult: float = 1.0, ghost_mult: float = 1.0, streak_mult: float = 1.0, secret_mult: float = 1.0, bullseye_mult: float = 1.0, pd_break_mult: float = 1.0, poc_mult: float = 1.0, liq_mult: float = 1.0, pd_deep_mult: float = 1.0, htf_sweep_mult: float = 1.0, lvn_stack_mult: float = 1.0, stretch_mult: float = 1.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0, tpo_single_mult: float = 1.0, tight_cross_mult: float = 1.0, crowd_rush_mult: float = 1.0, gap_dn_mult: float = 1.0, gas_ignite_mult: float = 1.0, flash_sale_mult: float = 1.0, monopoly_mult: float = 1.0, ghost_mult: float = 1.0, streak_mult: float = 1.0, secret_mult: float = 1.0, bullseye_mult: float = 1.0, pd_break_mult: float = 1.0, poc_mult: float = 1.0, liq_mult: float = 1.0, pd_deep_mult: float = 1.0, htf_sweep_mult: float = 1.0, lvn_stack_mult: float = 1.0, stretch_mult: float = 1.0, fvg15_mult: float = 1.0, h4_align_mult: float = 1.0):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
@@ -111,6 +111,8 @@ class AdaptiveRiskManager(RiskManager):
         self.htf_sweep_mult = htf_sweep_mult
         self.lvn_stack_mult = lvn_stack_mult
         self.stretch_mult = stretch_mult
+        self.fvg15_mult = fvg15_mult
+        self.h4_align_mult = h4_align_mult
         self._last_trade_loss = False
         self._consec_losses = 0
 
@@ -198,6 +200,10 @@ class AdaptiveRiskManager(RiskManager):
             base = max(1, int(base * self.lvn_stack_mult))
         if self.stretch_mult != 1.0 and getattr(self._strategy, "stretched", False):
             base = max(1, int(base * self.stretch_mult))
+        if self.fvg15_mult != 1.0 and getattr(self._strategy, "fvg15", False):
+            base = max(1, int(base * self.fvg15_mult))
+        if self.h4_align_mult != 1.0 and getattr(self._strategy, "h4_align", False):
+            base = max(1, int(base * self.h4_align_mult))
         return self._affordability(base, premium, balance)
 
     def _affordability(self, qty: int, premium: float, balance: Optional[float]) -> int:

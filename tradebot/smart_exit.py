@@ -51,6 +51,8 @@ class SmartExitConfig(ConfluenceConfig):
     htf_sweep: bool = False
     lvn_stack: bool = False
     stretch_th: float = 0.0
+    fvg15: bool = False
+    h4_align: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -97,6 +99,8 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.htf_sweep: bool = False
         self.lvn_stack: bool = False
         self.stretched: bool = False
+        self.fvg15: bool = False
+        self.h4_align: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -429,6 +433,8 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.htf_sweep = False
         self.lvn_stack = False
         self.stretched = False
+        self.fvg15 = False
+        self.h4_align = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -548,6 +554,44 @@ class SmartExitStrategy(ConfluenceStrategy):
                     ema = ema + (2.0 / (len(closes) + 1)) * (c - ema)
                 if abs(b.close - ema) / atr >= self.config.stretch_th:
                     self.stretched = True
+        self.fvg15 = False
+        if self.config.fvg15 and atr and len(bars) >= 16:
+            fifteen = {}
+            for bb in bars[:-1]:
+                fts = bb.timestamp.replace(minute=(bb.timestamp.minute // 15) * 15, second=0, microsecond=0)
+                h = fifteen.get(fts)
+                if h is None:
+                    fifteen[fts] = [bb.open, bb.high, bb.low, bb.close]
+                else:
+                    h[1] = max(h[1], bb.high)
+                    h[2] = min(h[2], bb.low)
+                    h[3] = bb.close
+            fkeys = sorted(fifteen)
+            for i in range(max(0, len(fkeys) - 4), max(0, len(fkeys) - 2)):
+                p2 = fifteen[fkeys[i]]
+                p0 = fifteen[fkeys[i + 2]]
+                if direction.value == "call" and p2[1] < p0[2] and p2[1] - 0.25 * atr <= b.close <= p0[2] + 0.25 * atr:
+                    self.fvg15 = True
+                if direction.value == "put" and p2[2] > p0[0] and p0[0] - 0.25 * atr <= b.close <= p2[2] + 0.25 * atr:
+                    self.fvg15 = True
+        self.h4_align = False
+        if self.config.h4_align and len(bars) >= 49:
+            h4 = {}
+            for bb in bars[:-1]:
+                hts = bb.timestamp.replace(hour=(bb.timestamp.hour // 4) * 4, minute=0, second=0, microsecond=0)
+                h = h4.get(hts)
+                if h is None:
+                    h4[hts] = [bb.open, bb.close]
+                else:
+                    h[1] = bb.close
+            hkeys = sorted(h4)
+            curk = b.timestamp.replace(hour=(b.timestamp.hour // 4) * 4, minute=0, second=0, microsecond=0)
+            if hkeys and hkeys[-1] == curk:
+                hkeys = hkeys[:-1]
+            if hkeys:
+                col = 1 if h4[hkeys[-1]][1] > h4[hkeys[-1]][0] else (-1 if h4[hkeys[-1]][1] < h4[hkeys[-1]][0] else 0)
+                if (direction.value == "call" and col > 0) or (direction.value == "put" and col < 0):
+                    self.h4_align = True
         self.poc_near = False
         if atr and self.config.poc_th > 0 and dbars:
             step = 0.25 * atr

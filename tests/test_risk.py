@@ -287,3 +287,29 @@ def test_stretch_sizing_boost():
     strat.stretched = True
     boosted = risk.position_size(1.0)
     assert boosted == max(1, int(normal * 2.0))
+
+
+def test_fvg15_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager
+    from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, fvg15_mult=2.0)
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    strat.fvg15 = True
+    boosted = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 2.0))
+
+
+def test_h4_align_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager
+    from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, h4_align_mult=2.0)
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    strat.h4_align = True
+    boosted = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 2.0))

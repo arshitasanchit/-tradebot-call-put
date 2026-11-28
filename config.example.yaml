@@ -200,6 +200,32 @@ strategy:
   # 1.5x +5698.67/dd -24.32, 2x +5888.95/dd -28.15. stretched flag +
   # stretch_mult wiring kept disabled-by-default with tests. 0 disable
   stretch_th: 0.0
+  # 15m FVG pullback flag (exp100, '4H candle color + 15m FVG entry'
+  # round) - HONEST REJECT: flag = price inside (±0.25 ATR) a directional
+  # 15m FVG (3-candle gap, 5m bars aggregated, last 4 closed 15m
+  # candles). Scan on full bake#30 stack: video ka core tell 'enter in
+  # the FVG' engine entries par EXACTLY n=0 - koi bhi entry 15m FVG ke
+  # andar nahi hui, untestable. Zone-existence variant (FVG paas ho,
+  # andar nahi) ulta anti-edge nikla: FVG-paas CALL WR 50% avg +122
+  # (n=2) vs bina-FVG CALL WR 88.9% avg +201 (n=9); FVG-paas PUT WR
+  # 50% avg +84 (n=6) vs bina-FVG PUT WR 66.7% avg +281 (n=9). Block
+  # karne par +745 positive kaat-ta (net +4332) - dono tareeke se
+  # fail. fvg15 flag + fvg15_mult wiring kept disabled-by-default with
+  # tests. 0 disable
+  fvg15: false
+  # 4H candle-color alignment flag (exp100, same round) - HONEST
+  # REJECT, 13th WR-boost-blows-dd: flag = last CLOSED true 4H candle
+  # (hour//4 blocks, 5m bars aggregated) ka color direction se match
+  # kare. Scan on full bake#30 stack: aligned set n=7 (WR 85.7% avg
+  # +268) vs against n=19 (WR 63.2% avg +168) - separation dikhta hai
+  # par aligned set mein +1254 monster hai aur call-side aligned sirf
+  # n=1 (useless); against-call khud WR 80% (n=10, +1039 monster)
+  # jeet-ta hai - 4H color call outcomes predict nahi karta, put-side
+  # separation (n=6) sample bahut chhota. Engine-side h4_align on
+  # bake#30 baseline (+5076.74/-17.19) FAILS dd bar: 1.5x
+  # +5131.05/dd -21.11, 2x +5176.78/dd -28.15. h4_align flag +
+  # h4_align_mult wiring kept disabled-by-default with tests. 0 disable
+  h4_align: false
 
 risk:
   adaptive_sizing: true
@@ -254,6 +280,11 @@ risk:
   # HTF-stretch boost (exp99) - HONEST REJECT (dd blows, 69%-of-trades
   # boost = leverage; blowout tell n=0), 1.0
   stretch_mult: 1.0
+  # exp100 rejects (4H+15m round) - see strategy-section notes above.
+  # fvg15: n=0 samples at entries, boosting = no-op; h4_align: dd bar
+  # FAIL at every level (WR-boost-blows-dd signature).
+  fvg15_mult: 1.0
+  h4_align_mult: 1.0
 
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,

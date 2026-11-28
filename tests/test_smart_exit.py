@@ -1024,3 +1024,49 @@ def test_stretched_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2._behaviour_flags(bars, Direction.CALL)
         assert strat2.stretched is False
+
+
+def test_fvg15_flag():
+    base = datetime(2026, 1, 5, 9, 0, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=5 * i), open=100.0, high=100.4,
+            low=99.6, close=100.0, volume=1000)
+        for i in range(12)
+    ]
+    bars += [
+        Bar(timestamp=base + timedelta(minutes=60 + 5 * j), open=98.8, high=99.0,
+            low=98.6, close=98.8, volume=1000)
+        for j in range(3)
+    ]
+    bars += [
+        Bar(timestamp=base + timedelta(minutes=75 + 5 * j), open=101.2, high=101.4,
+            low=101.0, close=101.2, volume=1000)
+        for j in range(3)
+    ]
+    bars.append(Bar(timestamp=base + timedelta(minutes=95), open=100.8, high=101.1,
+                    low=100.7, close=100.9, volume=1000))
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(fvg15=True))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.fvg15 is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(bars, Direction.CALL)
+        assert strat2.fvg15 is False
+
+
+def test_h4_align_flag():
+    base = datetime(2026, 1, 5, 0, 0, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=5 * i), open=100.0, high=100.6,
+            low=99.8, close=100.5, volume=1000)
+        for i in range(48)
+    ]
+    bars.append(Bar(timestamp=base + timedelta(hours=4), open=100.5, high=100.9,
+                    low=100.1, close=100.5, volume=1000))
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(h4_align=True))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.h4_align is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(bars, Direction.CALL)
+        assert strat2.h4_align is False
