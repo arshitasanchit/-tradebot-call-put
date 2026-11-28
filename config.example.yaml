@@ -270,6 +270,32 @@ strategy:
   stoch_rsi_block: false
 
 risk:
+  # ==================== ENGINE BAKE-AUDIT (exp103) ====================
+  # Stack-minus-one audit: har baked booster/threshold ko disable karke
+  # FULL engine run (run harness, PaperBroker) vs baseline. Seedha
+  # seekh exp102 se: scan estimates par bake kabhi nahi, sirf engine.
+  # Marginal contribution (net delta vs baseline, dd unchanged -17.19
+  # unless noted):
+  #   flash_th=1.986: +1231.28 | gap_dn 2x: +529.98 | gap_dn_th: +537.34
+  #   chumbak 2.5x: +213.44 | delta_fade 2x: +147.62 | crook 2x: +134.26
+  #   tight_cross 1.5x: +114.90 | gamma 2x: +114.16 | bullseye 5x: +83.39
+  #   gas pair 2x: +82.11 | flash 2x: +82.11 | crowd_rush 2x: +82.86
+  #   operator 2x: +69.64 | min_flags=1: +68.06 (dd -23.90 -> -17.19)
+  #   secret 2.5x: +24.84
+  #   dd-protectors (net cost, dd saved): min_truth_score=3: net -272.73
+  #   par dd -48.38 -> -17.19; block_call_after=13.5: net -154.75 par dd
+  #   -89.69 -> -17.19. Ye filters dd-bar ke liye baked hain, net ke
+  #   liye nahi.
+  #   UN-BAKED (dead weight): tpo_single 2x (net -19.39), consec_loss
+  #   1.5x (exact no-op).
+  # INTERACTION LESSON: chaaron dead-weight mults ek saath hatane par
+  # net +4957.12 gir gaya (individual minus-one sums jhooth) - operator
+  # aur va_breakout old stack par no-op the par tpo-off stack par
+  # +69.64/+100.11 contribute karte hain, isliye KEEP. Har bake ka
+  # contribution STACK-DEPENDENT hai - audit bakes ko re-baseline karna
+  # padta hai. Old official +5076.74 -> NEW official baseline:
+  # +5096.13 / 69.2% WR / -17.19 dd (26 trades).
+  # ===================================================================
   adaptive_sizing: true
   adx_lo_th: 25.0
   adx_hi_th: 30.0
@@ -328,10 +354,13 @@ risk:
   fvg15_mult: 1.0
   h4_align_mult: 1.0
 
-  # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
-  # measured, single 1.5x bump - NOT geometric martingale) - net +145,
-  # drawdown -17.57 vs -17.64 (slightly better), 6 boosted trades
-  consec_loss_mult: 1.5
+  # 1.5x extra size after 2+ consecutive losses (Chanakya DAND) - bake
+  # day par net +145, dd -17.57 vs -17.64. ENGINE BAKE-AUDIT (exp103):
+  # aaj ke stack par EXACT no-op (minus-consec run = baseline, same
+  # trades/net/dd) - naye stack par bhi zero contribution, UN-BAKED to
+  # 1.0 (wiring intact, future data par evidence mile to re-enable).
+  # 1.0 disable
+  consec_loss_mult: 1.0
   consec_loss_th: 2
   # 2x size on CALL entries right after a "crook" bar (bar breaks the
   # previous bar's low but closes green - failed down-move, hook-or-crook
@@ -355,8 +384,14 @@ risk:
   gamma_expiry_mult: 2.0
   delta_fade_mult: 2.0
   va_breakout_mult: 2.0
-  # tpo single-print entries 2x (exp71): +3435 -> +3616, dd exactly same
-  tpo_single_mult: 2.0
+  # tpo single-print entries (exp71): bake day par 2x = +181 (+3435 ->
+  # +3616). ENGINE BAKE-AUDIT (exp103, stack-minus-one on today's full
+  # stack): tpo 2x ab NET -19.39 KHA raha hai (baad ke bakes stack hone
+  # se iske boosted entries ab affordability-cap par doosre flags se
+  # cover ho gaye) - UN-BAKED to 1.0: net +5096.13 vs +5076.74, dd
+  # EXACTLY -17.19 same. Flag/thresholds wired rehte hain (tpo_single_*
+  # calibration), sirf sizing mult off. 1.0 disable
+  tpo_single_mult: 1.0
   # tight-cross entries 1.5x (exp73): +3616 -> +3964, dd EXACTLY same
   # -17.22; engine-side family 1.25x/1.5x/2x/3x -> +3872/+3964/+4061/
   # +4232 — 2x dd 0.01 worse (bar fail), 3x dd -19.88, isliye
