@@ -90,6 +90,7 @@ def main():
                     fvg15=strat_cfg.get("fvg15", False),
                     h4_align=strat_cfg.get("h4_align", False),
                     session_block=tuple(tuple(w) for w in strat_cfg.get("session_block", [])),
+                    stoch_rsi_block=strat_cfg.get("stoch_rsi_block", False),
                     monop_th=strat_cfg.get("monop_th", 0.0),
                     min_flags=strat_cfg.get("min_flags", 0),
                 )

@@ -54,6 +54,7 @@ class SmartExitConfig(ConfluenceConfig):
     fvg15: bool = False
     h4_align: bool = False
     session_block: tuple = ()
+    stoch_rsi_block: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -151,6 +152,10 @@ class SmartExitStrategy(ConfluenceStrategy):
             for lo, hi in self.config.session_block:
                 if lo <= hm < hi:
                     return None
+        if self.config.stoch_rsi_block and direction.value == "put":
+            _, dk = self._stoch_rsi_state([b.close for b in bars])
+            if dk is not None and dk < 0:
+                return None
         if self.config.trend_adx_min > 0:
             value = self.last_adx
             if value is None or value < self.config.trend_adx_min:
@@ -328,6 +333,33 @@ class SmartExitStrategy(ConfluenceStrategy):
             for b, p in zip(bars[-14:], bars[-15:-1])
         ]
         return sum(trs) / len(trs)
+
+    def _stoch_rsi_state(self, closes: List) -> tuple:
+        n = 14
+        if len(closes) < n + n + 1:
+            return None, None
+        rsis = []
+        ag = al = 0.0
+        for i in range(1, n + 1):
+            d = closes[i] - closes[i - 1]
+            ag += max(d, 0.0)
+            al += max(-d, 0.0)
+        ag, al = ag / n, al / n
+        rsis.append(100.0 if al == 0 else 100.0 - 100.0 / (1.0 + ag / al))
+        for i in range(n + 1, len(closes)):
+            d = closes[i] - closes[i - 1]
+            ag = (ag * (n - 1) + max(d, 0.0)) / n
+            al = (al * (n - 1) + max(-d, 0.0)) / n
+            rsis.append(100.0 if al == 0 else 100.0 - 100.0 / (1.0 + ag / al))
+        if len(rsis) < n + 1:
+            return None, None
+        win = rsis[-n:]
+        lo, hi = min(win), max(win)
+        k = 50.0 if hi == lo else (rsis[-1] - lo) / (hi - lo) * 100.0
+        pwin = rsis[-n - 1:-1]
+        lo2, hi2 = min(pwin), max(pwin)
+        kprev = 50.0 if hi2 == lo2 else (rsis[-2] - lo2) / (hi2 - lo2) * 100.0
+        return k, k - kprev
 
     def truth_score(self, bars: List, direction: str) -> Optional[int]:
         if len(bars) < 3:

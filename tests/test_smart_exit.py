@@ -1080,3 +1080,27 @@ def test_session_block_gate():
         assert strat2.entry_signal(_bars(20)) == Direction.CALL
         strat3 = SmartExitStrategy(SmartExitConfig())
         assert strat3.entry_signal(_bars(20)) == Direction.CALL
+
+
+def test_stoch_rsi_block():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    rise = [100.0, 99.1, 98.2, 97.3, 97.6, 97.9, 97.0, 96.1, 95.2, 94.3,
+            94.6, 93.7, 94.0, 93.1, 93.4, 93.7, 92.8, 91.9, 92.2, 91.3,
+            90.4, 89.5, 88.6, 87.7, 86.8, 87.1, 87.4, 87.7, 86.8, 87.1]
+    fall = [100.0, 99.7, 100.6, 100.3, 101.2, 102.1, 103.0, 103.9, 104.8,
+            105.7, 105.4, 105.1, 106.0, 105.7, 105.4, 105.1, 106.0, 105.7,
+            105.4, 106.3, 106.0, 105.7, 105.4, 105.1, 104.8, 104.5, 104.2,
+            105.1, 104.8, 104.5]
+
+    def mk(closes):
+        return [Bar(timestamp=base + timedelta(minutes=3 * i), open=c, high=c + 0.2,
+                    low=c - 0.2, close=c, volume=1000) for i, c in enumerate(closes)]
+
+    with _with_fake_signal(Direction.PUT):
+        strat = SmartExitStrategy(SmartExitConfig(stoch_rsi_block=True))
+        assert strat.entry_signal(mk(fall)) is None
+        assert strat.entry_signal(mk(rise)) == Direction.PUT
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        assert strat2.entry_signal(mk(fall)) == Direction.PUT

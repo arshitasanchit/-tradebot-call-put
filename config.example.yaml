@@ -244,6 +244,30 @@ strategy:
   # hai. Gate wiring kept disabled-by-default (empty list) with test.
   # Empty list = disable
   session_block: []
+  # Stoch-RSI confirmation gate (exp102, 'ICT base trading' chart-
+  # patterns round: confirm entry / double confirmation / flag+StochRSI /
+  # head&shoulders / market-structure+supply / wedge breakdown / lower
+  # highs) - HONEST REJECT, no bake: gate = PUT entry blocked when
+  # Stoch RSI (Wilder RSI-14, 14-window stoch) is FALLING (dk < 0);
+  # call-side untouched. Scan on full bake#30 stack (26 trades,
+  # +5076.74/69.2%/-17.19): combined stochALIGN WR 82.4% avg +225
+  # (n=17) vs stochAGAINST WR 44.4% avg +139 (n=9) LOOKED strong, par
+  # direction-split ne asli picture dikhayi: CALL side NO separation
+  # (aligned WR 83.3% avg +124 vs against WR 80% avg +261 - against
+  # mein +1039 monster); PUT side aligned WR 81.8% avg +280 (n=11,
+  # monsters +956/+1254) vs against 0/4 all losses - PUT-block scan
+  # estimate net +5132, WR 81.8%. ENGINE VERIFY ne dhokha khola:
+  # block trajectory-cascade karta hai (risk-manager state, position
+  # timing, subsequent entries sab badal jaate hain) - 26 ke bajaye 15
+  # trades, net +1891.17, WR 60.0%, dd -18.43 = net AND dd dono bar
+  # FAIL. Scan-side blocking estimates on small n LIE; engine is
+  # ground truth (14th WR-boost-blows-dd family failure). Other tells
+  # us round mein: flag pattern (pole+pullback) engine entries par
+  # n=0; wedge call n=4 WR 50%; H&S n=6 WR 83.3% par +1254 monster
+  # ke saath aur n chhota; LH/HL structure no clean split. Gate +
+  # _stoch_rsi_state helper wiring kept disabled-by-default with
+  # tests. false = disable
+  stoch_rsi_block: false
 
 risk:
   adaptive_sizing: true
