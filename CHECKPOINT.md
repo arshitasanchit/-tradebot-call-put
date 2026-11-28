@@ -190,6 +190,13 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Umar Ashraf risk video (exp109): badi honest finding — planned risk per
+  trade median 20.92% / max 27% (1-2% rule se 10-25x bada), par realized
+  losses tiny (stop kabhi trigger nahi hota). Risk-cap curve: 2% cap net
+  93% kaat deta (+343.63) par dd sirf 1.8 better (-15.39); 10% cap dd
+  WORSE — dd cumulative givebacks se banta hai, single-trade risk se
+  nahi. Daily-cap 2%/1% exact no-op. Stage-A profile for real money,
+  edge nahi — ZERO bakes.
 - Sweeps & displacements video (exp108): sweep-align WR 80% vs anti 50%
   dikha par direction-split me separation sirf PUT side (n=4, +956 #3
   monster ke saath) aur CALL n=1; displacement n=2 one-sided (+1303.5

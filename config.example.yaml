@@ -357,6 +357,31 @@ strategy:
   # baseline unchanged: +5598.75 / 69.2% WR / -17.19 dd / 26 trades.
   # ===========================================================================
 
+  # ==================== exp109: Umar Ashraf risk-management video ============
+  # "I risk $107 to make $7,500" ke concepts scan + engine test kiye
+  # (baseline exact reproduce). ZERO bakes, par ek BADI HONEST FINDING:
+  #   Per-trade planned risk (stop-loss pct x premium x qty / balance):
+  #   median 20.92%, max 27.00%, min 0.20% — bot 1-2% rule se 10-25x
+  #   bada risk le raha hai. PAR realized losses tiny (worst -18.08,
+  #   R-mult -0.08) kyunki stop 60d me kabhi trigger nahi hota — exits
+  #   TP/time-stop se. Risk-cap curve (engine, same WR 69.2% sab me):
+  #   2% cap -> net +343.63 (93% cut), dd -15.39 (sirf 1.8 better);
+  #   5% -> +950.40/dd -14.89; 10% -> +1934.31/dd -17.74 (dd WORSE).
+  #   Matlab: dd single-trade risk se nahi, cumulative givebacks se
+  #   banta hai — risk-cap paisa kaat ta hai, dd bacha-ta nahi. Ye
+  #   Stage-A (beginner stay-alive) profile hai, edge nahi — real-money
+  #   deployment par user ka size-kar decision, bake nahi.
+  #   Daily loss cap 5% -> 2% -> 1%: EXACT no-op (daily realized losses
+  #   1% kabhi cross hi nahi karte). Bad-green/low-R-win filter: bot ke
+  #   SAB wins low-R hain (+0.01..+0.43R by design, TP 9% premium) —
+  #   wins filter nahi kar sakte. 2:1 R trade selection: TP/SL sab trades
+  #   me identical — koi variance, untestable; SL tightening exp105 me
+  #   no-op proved. Technical-level stop: stop kabhi hit hi nahi hota.
+  #   Journal/R-language/mental-acceptance: human rules, mechanical bot
+  #   N/A. Bankroll-scaling (Stage B): sizing pehle se broker.balance
+  #   par compound hota hai — covered.
+  # ============================================================================
+
   # ==================== exp105: psychology/mental-game video ====================
   # "How I Beat the Mental Game of Trading" ke 7 mechanical-testable concepts
   # scan kiye (baseline +5232.36/69.2%/-17.19 exact reproduce). VERDICT: bot
