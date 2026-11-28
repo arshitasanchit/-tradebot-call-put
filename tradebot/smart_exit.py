@@ -56,6 +56,7 @@ class SmartExitConfig(ConfluenceConfig):
     session_block: tuple = ()
     stoch_rsi_block: bool = False
     doji_body_frac: float = 0.0
+    csd_lookback: int = 0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -92,6 +93,8 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.monopoly: bool = False
         self.ghost: bool = False
         self.doji_last: bool = False
+        self.csd_checked: bool = False
+        self.fresh_csd: bool = False
         self.flag_count: int = 0
         self.aligned_streak: int = 0
         self.streak_hot: bool = False
@@ -321,6 +324,20 @@ class SmartExitStrategy(ConfluenceStrategy):
                 lw = min(c.open, c.close) - c.low
                 self.doji_last = (body <= self.config.doji_body_frac * full
                                   and uw >= 0.25 * full and lw >= 0.25 * full)
+        self.csd_checked = False
+        self.fresh_csd = False
+        if self.config.csd_lookback > 0 and len(bars) >= 3 + self.config.csd_lookback:
+            self.csd_checked = True
+            c = bars[-2]
+            up = c.close > c.open
+            for j in range(len(bars) - 3, len(bars) - 3 - self.config.csd_lookback, -1):
+                p = bars[j]
+                if up != (p.close > p.open):
+                    if up and c.close > p.high:
+                        self.fresh_csd = True
+                    if (not up) and c.close < p.low:
+                        self.fresh_csd = True
+                    break
         if self.config.min_truth_score > 0:
             score = self.truth_score(bars, direction.value)
             if score is not None and score < self.config.min_truth_score:

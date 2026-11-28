@@ -1122,3 +1122,26 @@ def test_doji_last_flag():
         strat3 = SmartExitStrategy(SmartExitConfig(doji_body_frac=0.25))
         strat3.entry_signal(bars3)
         assert strat3.doji_last is False
+
+
+def test_csd_flag():
+    with _with_fake_signal(Direction.CALL):
+        bars = _bars(20)
+        c = bars[-2]
+        bars[-2] = Bar(timestamp=c.timestamp, open=100.0, high=100.1,
+                       low=99.9, close=100.0, volume=1000)
+        opp = bars[-3]
+        bars[-3] = Bar(timestamp=opp.timestamp, open=100.05, high=100.06,
+                       low=99.95, close=99.98, volume=1000)
+        strat = SmartExitStrategy(SmartExitConfig(csd_lookback=4))
+        strat.entry_signal(bars)
+        assert strat.csd_checked is True and strat.fresh_csd is False
+        up_c = bars[-2]
+        bars[-2] = Bar(timestamp=up_c.timestamp, open=99.97, high=100.4,
+                       low=99.9, close=100.2, volume=1000)
+        strat2 = SmartExitStrategy(SmartExitConfig(csd_lookback=4))
+        strat2.entry_signal(bars)
+        assert strat2.fresh_csd is True
+        strat3 = SmartExitStrategy(SmartExitConfig())
+        strat3.entry_signal(bars)
+        assert strat3.csd_checked is False and strat3.fresh_csd is False

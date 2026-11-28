@@ -331,3 +331,25 @@ def test_doji_sizing_boost():
     strat2.last_adx = 27.0
     strat2.doji_last = True
     assert risk2.position_size(1.0) == risk2.position_size(1.0)
+
+
+def test_no_csd_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager
+    from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+    strat = SmartExitStrategy(SmartExitConfig(csd_lookback=4))
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, no_csd_mult=2.0)
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    strat.csd_checked = True
+    strat.fresh_csd = False
+    boosted = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 2.0))
+    strat.fresh_csd = True
+    assert risk.position_size(1.0) == normal
+    strat2 = SmartExitStrategy(SmartExitConfig())
+    risk2 = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat2, no_csd_mult=2.0)
+    strat2.last_adx = 27.0
+    strat2.csd_checked = False
+    strat2.fresh_csd = False
+    assert risk2.position_size(1.0) == risk2.position_size(1.0)

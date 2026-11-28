@@ -92,6 +92,7 @@ def main():
                     session_block=tuple(tuple(w) for w in strat_cfg.get("session_block", [])),
                     stoch_rsi_block=strat_cfg.get("stoch_rsi_block", False),
                     doji_body_frac=strat_cfg.get("doji_body_frac", 0.0),
+                    csd_lookback=int(strat_cfg.get("csd_lookback", 0)),
                     monop_th=strat_cfg.get("monop_th", 0.0),
                     min_flags=strat_cfg.get("min_flags", 0),
                 )
@@ -169,6 +170,7 @@ def main():
             fvg15_mult=cfg["risk"].get("fvg15_mult", 1.0),
             h4_align_mult=cfg["risk"].get("h4_align_mult", 1.0),
             doji_mult=cfg["risk"].get("doji_mult", 1.0),
+            no_csd_mult=cfg["risk"].get("no_csd_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

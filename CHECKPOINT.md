@@ -37,13 +37,13 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +5232.36 (baseline +89 se)
+- Net PnL: +5598.75 (baseline +89 se)
 - Win rate: 69.2% (33% se)
 - Max drawdown: -17.19 harness units (-40 se)
-- Trades: 26 | Tests: 108 pass
-- Baked rules: 31 total, 29 active (exp103 audit ne tpo 2x aur
-  consec-loss 1.5x un-bake kiye — dead weight; exp104 doji 2x bake
-  hua)
+- Trades: 26 | Tests: 110 pass
+- Baked rules: 32 total, 30 active (exp103 audit ne tpo 2x aur
+  consec-loss 1.5x un-bake kiye — dead weight; exp104 doji 2x aur
+  exp107 no-CSD 2x bake hue)
 - Pura bake/reject documentation: config.example.yaml (thresholds
   `strategy:` section, mults `risk:` section)
 - NOTE: production position_size me int-truncation order ki wajah se
@@ -173,6 +173,20 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
     engulf n=2, pin-bar no edge, demand-zone retest n=0, speed
     comparison volatility-magnet). +5096.13 → +5232.36 (+136.23).
     NOTE: n=5 chhota hai — 10y backtest par re-verify zaroori.
+32. No-CSD 2x (csd_lookback 4 + no_csd_mult 2.0, exp107 TTrades
+    top-down video): CSD (change in state of delivery — last closed
+    candle opposing-candle series ko cross karke close dena) video ka
+    core confirmation concept hai, aur daava INVERTED nikla — fresh
+    CSD-in-direction ke saath entries WR 56.2% (n=16), CSD ke BINA
+    entries WR 90.0% (n=10, 9/10), avg +150.67, monster-free set (max
+    +316.1). CSD-block impossible (CSD set me saare monsters 956/
+    1039/1273). No-CSD boost: direction-split CALL 5/5 / PUT 4/5 dono
+    strong; engine 1.5x/2x (pre-doji stack) +119.22/+250.82, official
+    stack (doji 2x saath) 2x → +5232.36 → +5598.75 (+366.39), dd SAB
+    par exactly −17.19, 26 trades; 3x → +5917.63 monotonic.
+    Conservative 2x baked; n=10 — 10y re-verify flag. Round ke baaki
+    rejects: NWOG volatility-magnet, prev-day bias negligible, 0.5-
+    wick n=1, propulsion/3-TF framework pehle ke rounds me covered.
 
 ## Rejected (imaandari list, sab tested)
 

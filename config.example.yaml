@@ -301,6 +301,40 @@ strategy:
   # -17.19 unchanged, 26 trades, WR unchanged. 0.0 disable
   doji_body_frac: 0.25
 
+  # ==================== exp107: TTrades top-down analysis video ==============
+  # CSD/0.5-wick/NWOG/prev-day-bias/propulsion concepts engine entries par
+  # scan kiye (baseline +5232.36/69.2%/-17.19 exact reproduce). VERDICTS:
+  #   CSD confirmation claim INVERTED: fresh CSD-in-direction ke saath
+  #   entries n=16 WR 56.2%; CSD ke BINA entries n=10 WR 90.0% (9/10),
+  #   avg +150.67, aur us set me KOI MONSTER NAHI (max +316.1). CSD-block
+  #   reject (set me saare monsters 956/1039/1273 hain - kaat nahi sakte).
+  #   No-CSD BOOST engine-verify hua: direction-split CALL 5/5 +754.14 /
+  #   PUT 4/5 +752.54 dono strong; engine (pre-doji comparison stack)
+  #   1.5x -> +5215.35 (+119.22), 2x -> +5346.95 (+250.82), dd SAB par
+  #   exactly -17.19, 26 trades. Official stack (doji 2x ke saath):
+  #   +5232.36 -> +5598.75 (+366.39) @ 2x; 3x -> +5917.63 (+685.27)
+  #   monotonic. Conservative 2x BAKE (#32). n=10 sample - 10y re-verify
+  #   flag.
+  #   NWOG (week-open gap >= 0.25 ATR): anti 76.9% vs with 61.5% - mild
+  #   separation par dono sides positive net (anti me 956+1039, with me
+  #   1273) = volatility-magnet, reject. Prev-day-close bias: 72.7% vs
+  #   66.7% - negligible, dono positive, reject. 0.5-wick (consequent
+  #   encroachment) retest: n=1 - untestable. Propulsion block: order-
+  #   block+retest ke liye 5m data me samples bahut chhote (exp96 OB
+  #   family already reject ho chuki). HTF wick-then-body anatomy: intraday
+  #   daily-candle proxy me separation nahi mili scan me (not tagged
+  #   separately - prevday/NWOG tags hi daily-bias proxies hain, dono
+  #   reject). Top-down 3-TF framework ka core (h4_align) exp100 me
+  #   already reject, temporalidades exp97 me already reject.
+  # ===========================================================================
+  # CSD (change in state of delivery) fresh-confirmation flag (exp107):
+  # last closed candle opposing-candle series ko cross karke close de
+  # (bullish: down-close candle ke high ke upar; bearish: mirror).
+  # csd_lookback = kitne pichhle bars me opposing candle dhoondhna hai.
+  # Boost condition: CSD FRESH NAHI hai (no-CSD entries 90% WR scan me,
+  # monster-free set). 0 disable
+  csd_lookback: 4
+
   # ==================== exp105: psychology/mental-game video ====================
   # "How I Beat the Mental Game of Trading" ke 7 mechanical-testable concepts
   # scan kiye (baseline +5232.36/69.2%/-17.19 exact reproduce). VERDICT: bot
@@ -416,6 +450,12 @@ risk:
   # doji-last entries 2x (exp104) - 5/5 wins scan, engine +136.23 net
   # dd unchanged; bullseye-independent contribution. 1.0 disable
   doji_mult: 2.0
+  # no-CSD entries 2x (exp107) - CSD-confirmation claim INVERTED: bina
+  # fresh CSD ke entries 90% WR (9/10), monster-free set (max +316).
+  # Engine official stack +5232.36 -> +5598.75 (+366.39), dd -17.19
+  # unchanged; 3x bhi pass (+5917.63) par n=10 conservative 2x baked.
+  # 1.0 disable
+  no_csd_mult: 2.0
   # POC-near boost (exp94) - HONEST REJECT (bug-fix ke baad no-op), 1.0
   poc_mult: 1.0
   # equal-pool sweep boost (exp95) - HONEST REJECT (dd blows), 1.0
