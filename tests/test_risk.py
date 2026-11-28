@@ -170,3 +170,16 @@ def test_streak_sizing_boost():
     strat.streak_hot = True
     boosted = risk.position_size(1.0)
     assert boosted == max(1, int(normal * 2.0))
+
+
+def test_secret_sizing_boost():
+    from tradebot.risk import AdaptiveRiskManager
+    from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+    strat = SmartExitStrategy(SmartExitConfig())
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0), strat, secret_mult=2.0)
+    strat.last_adx = 27.0
+    normal = risk.position_size(1.0)
+    strat.secret_agree = True
+    boosted = risk.position_size(1.0)
+    assert boosted == max(1, int(normal * 2.0))

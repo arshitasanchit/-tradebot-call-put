@@ -832,3 +832,21 @@ def test_aligned_streak_flag():
         strat2 = SmartExitStrategy(SmartExitConfig(streak_th=0))
         strat2._behaviour_flags(bars, Direction.CALL)
         assert strat2.streak_hot is False
+
+
+def test_secret_agree_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=100.0 + 2 * i,
+            high=101.0 + 2 * i, low=99.5 + 2 * i, close=100.8 + 2 * i, volume=1000)
+        for i in range(18)
+    ]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig())
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.secret_agree is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(bars, Direction.PUT)
+        assert strat2.secret_agree is False

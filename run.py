@@ -146,6 +146,7 @@ def main():
             gas_ignite_mult=cfg["risk"].get("gas_ignite_mult", 1.0),
             flash_sale_mult=cfg["risk"].get("flash_sale_mult", 1.0),
             monopoly_mult=cfg["risk"].get("monopoly_mult", 1.0),
+            secret_mult=cfg["risk"].get("secret_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

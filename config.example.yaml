@@ -122,6 +122,13 @@ risk:
   # dist<=0.3, near-magnet n=8 WR 75% avg +329 vs baseline avg +155);
   # 2.5x baked (plateau, saturation se pehle). 0 disable
   round_near_mult: 2.5
+  # secret-handover boost (exp90, 'market hands over its secrets' round):
+  # din ka pehla reveal (close vs day-open, >= 0.5 ATR trade-direction me)
+  # = market ne apna secret bata diya. Aisi entries WR 81.8% (n=11) vs
+  # against/silent 57.1%; engine-side 2.5x: net +4993 vs +4969, dd EXACTLY
+  # -17.19 (secret set me monsters nahi). Family smooth 1.5x/2x/2.5x,
+  # saturation ke paas. 0/1.0 disable
+  secret_mult: 2.5
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,
   # drawdown -17.57 vs -17.64 (slightly better), 6 boosted trades
