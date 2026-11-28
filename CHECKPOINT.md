@@ -1,16 +1,50 @@
 # CHECKPOINT 1 — Journey State (save date: current session)
 
 Ye file journey ka durable record hai. Har nayi chat me isay parh kar
-wahin se continue karo. Rule: sirf wo cheez bake hoti hai jo net badhaye
-AUR drawdown same ya behtar kare — baqi imaandari se reject report hoti hai.
+wahin se continue karo.
+
+## OFFICIAL BAKE BAR (exp102-103 learnings included)
+
+Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
+
+1. **Scan first** (full current stack): n / WR / net / avg + pura pnl
+   list, monster-check zaroori (n chhota ya monster-set = dhakosla).
+2. **Direction-split**: aligned vs against DONO sides dekho. Agar same
+   event ke baad dono directions high WR = volatility magnet, direction
+   signal nahi — reject (exp97 diagnostic).
+3. **Engine verify mandatory** — scan estimate par kabhi bake nahi.
+   exp102 seekh: blocking-type changes poori trajectory cascade karte
+   hain (risk-manager state, timing, aage ke entries) — scan-side
+   blocking estimates on small n JHOOTH bolti hain, engine ground
+   truth hai.
+4. **Stack-minus-one contribution** (exp103): bake/current-stack par
+   marginal contribution engine-side napo (bake disable karke full
+   engine run). Dead-weight (contribution <= 0) = un-bake candidate.
+5. **Interaction check** (exp103): combined add/un-bake run bhi karo —
+   individual deltas ka sum jhooth bolta hai (4 dead-weight ek saath
+   hatane par net +4957 gir gaya tha). Operator/va_breakout no-op
+   tabhi the jab tpo 2x wahi trades kha raha tha. Har bake ka
+   contribution STACK-DEPENDENT hai.
+6. **dd bar**: net rises AND max drawdown same ya behtar. dd-protector
+   filters allowed (net cost ho par dd bachaye — min_truth_score,
+   block_call_after isliye baked hain).
+7. **Reject wiring**: rejected concepts code mein disabled-by-default
+   rehte hain (th 0.0 / bool false / mult 1.0) + tests + full reject
+   documentation config.example.yaml mein.
+8. **Re-audit duty**: stack har bake ke baad badalta hai — bakes ka
+   contribution re-baseline karna padta hai (exp103: tpo 2x bake-day
+   par +181, 7 bakes baad -19.39).
 
 ## Current official state (60d SPY 5m, production harness)
 
-- Net PnL: +4737 (baseline +89 se)
-- Win rate: 61.3% (33% se)
-- Max drawdown: -17.20 harness units (-40 se)
-- Trades: 31 | Tests: 74 pass
-- Baked rules: 25 (~240+ combos tested)
+- Net PnL: +5096.13 (baseline +89 se)
+- Win rate: 69.2% (33% se)
+- Max drawdown: -17.19 harness units (-40 se)
+- Trades: 26 | Tests: 106 pass
+- Baked rules: 30 total, 28 active (exp103 audit ne tpo 2x aur
+  consec-loss 1.5x un-bake kiye — dead weight)
+- Pura bake/reject documentation: config.example.yaml (thresholds
+  `strategy:` section, mults `risk:` section)
 - NOTE: production position_size me int-truncation order ki wajah se
   exp65 ka +1693 production me +1690 banta hai (−3.2) — ab official
   numbers production harness se liye jaate hai

@@ -295,6 +295,10 @@ risk:
   # contribution STACK-DEPENDENT hai - audit bakes ko re-baseline karna
   # padta hai. Old official +5076.74 -> NEW official baseline:
   # +5096.13 / 69.2% WR / -17.19 dd (26 trades).
+  # OFFICIAL BAKE BAR (saari seekh included): CHECKPOINT.md dekho - scan
+  # -> direction-split -> ENGINE VERIFY (scan estimate par bake nahi)
+  # -> stack-minus-one contribution -> interaction check -> dd bar ->
+  # reject wiring disabled + docs -> periodic re-audit.
   # ===================================================================
   adaptive_sizing: true
   adx_lo_th: 25.0
