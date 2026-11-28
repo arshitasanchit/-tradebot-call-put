@@ -190,6 +190,11 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Sweeps & displacements video (exp108): sweep-align WR 80% vs anti 50%
+  dikha par direction-split me separation sirf PUT side (n=4, +956 #3
+  monster ke saath) aur CALL n=1; displacement n=2 one-sided (+1303.5
+  naya monster PUT, CALL loss). Sweep family exp95/96 me do baar reject,
+  200-EMA exp106 me covered. ZERO bakes.
 - Ty Reynolds trading-roadmap video (exp106): 200 EMA bias daava INVERTED
   (anti-EMA trades 60% WR POSITIVE net +1826 me +1039 monster; with-EMA side
   me dono top monsters — block ya boost dono reject); ORB aligned entries
