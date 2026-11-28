@@ -93,27 +93,6 @@ strategy:
   # get event_day_mult sizing because event-day trends are the strongest
   event_days: ["2026-09-16", "2026-10-28", "2026-09-11", "2026-10-13", "2026-11-10", "2026-10-02", "2026-11-06", "2026-10-29", "2026-11-25"]
 
-risk:
-  adaptive_sizing: true
-  adx_lo_th: 25.0
-  adx_hi_th: 30.0
-  adx_lo_mult: 0.5
-  adx_hi_mult: 2.0
-  after_loss_mult: 1.5
-  event_day_mult: 1.5
-  vol_rising_mult: 2.0
-  vol_dry_mult: 0.5
-  or_break_mult: 1.5
-  range_middle_mult: 0.5
-  chop_mult: 1.25
-  bos_mult: 1.5
-  # breadth_strong_mult: extra size when >=70% of breadth symbols move with us
-  # (sector ETFs list under market.breadth_symbols) - 1.0 disables
-  breadth_strong_mult: 1.25
-  # 1.5x size when entering at a dead price zone (see dead_zone_vap)
-  dead_zone_mult: 1.5
-  # 1.1x size on days following a high-volatility (risk-off) session
-  high_vol_mult: 1.1
   # bullseye boost (exp92, 'andhere me teer nahi sirf bullseye' round):
   # chipak-gayä extreme — price magnet se <= 0.3 ATR par. Aisi entries
   # 100% WR (n=4-6), koi loss nahi. Engine-side family on bake#29 stack:
@@ -139,25 +118,6 @@ risk:
   # 'WR 75% avg +307' bhi biased-POC se aaya tha, unreliable. Sahi POC
   # computation par koi engine edge NAHI mila. 0 disable
   poc_th: 0.0
-  # chumbak-loha boost (exp86 re-bake, was 1.25x): price $5 round-number
-  # magnet se chipak gaya (dist <= round_dist_atr) = size boost. Magnet
-  # gradient engine-side full stack par: 1.25x +4835, 1.5x +4860, 2x +4920,
-  # 2.5x +4969, 3x +4974 (affordability saturation) — dd har level par
-  # EXACTLY -17.19 (magnet entries me monsters nahi, scan WR 100% n=4
-  # dist<=0.3, near-magnet n=8 WR 75% avg +329 vs baseline avg +155);
-  # 2.5x baked (plateau, saturation se pehle). 0 disable
-  round_near_mult: 2.5
-  # secret-handover boost (exp90, 'market hands over its secrets' round):
-  # din ka pehla reveal (close vs day-open, >= 0.5 ATR trade-direction me)
-  # = market ne apna secret bata diya. Aisi entries WR 81.8% (n=11) vs
-  # against/silent 57.1%; engine-side 2.5x: net +4993 vs +4969, dd EXACTLY
-  # -17.19 (secret set me monsters nahi). Family smooth 1.5x/2x/2.5x,
-  # saturation ke paas. 0/1.0 disable
-  secret_mult: 2.5
-  # bullseye entries 5x (exp92) — curve dekho bullseye_th comment me
-  bullseye_mult: 5.0
-  # equal-pool sweep boost (exp95) - HONEST REJECT (dd blows), 1.0
-  liq_mult: 1.0
   # equal-pool liquidity sweep boost (exp95, 'liquidity ke 3 types' round:
   # equal highs/lows, trend liquidity, swing lows) - HONEST REJECT, 8th
   # WR-boost-blows-dd: flag = entry bar ne trade-direction ke equal-pool
@@ -175,6 +135,50 @@ risk:
   # bahut weak (bake layak nahi). liq_sweep flag + liq_mult wiring kept
   # disabled-by-default with tests. 0 disable
   liq_th: 0.0
+
+risk:
+  adaptive_sizing: true
+  adx_lo_th: 25.0
+  adx_hi_th: 30.0
+  adx_lo_mult: 0.5
+  adx_hi_mult: 2.0
+  after_loss_mult: 1.5
+  event_day_mult: 1.5
+  vol_rising_mult: 2.0
+  vol_dry_mult: 0.5
+  or_break_mult: 1.5
+  range_middle_mult: 0.5
+  chop_mult: 1.25
+  bos_mult: 1.5
+  # breadth_strong_mult: extra size when >=70% of breadth symbols move with us
+  # (sector ETFs list under market.breadth_symbols) - 1.0 disables
+  breadth_strong_mult: 1.25
+  # 1.5x size when entering at a dead price zone (see dead_zone_vap)
+  dead_zone_mult: 1.5
+  # 1.1x size on days following a high-volatility (risk-off) session
+  high_vol_mult: 1.1
+  # chumbak-loha boost (exp86 re-bake, was 1.25x): price $5 round-number
+  # magnet se chipak gaya (dist <= round_dist_atr) = size boost. Magnet
+  # gradient engine-side full stack par: 1.25x +4835, 1.5x +4860, 2x +4920,
+  # 2.5x +4969, 3x +4974 (affordability saturation) — dd har level par
+  # EXACTLY -17.19 (magnet entries me monsters nahi, scan WR 100% n=4
+  # dist<=0.3, near-magnet n=8 WR 75% avg +329 vs baseline avg +155);
+  # 2.5x baked (plateau, saturation se pehle). 0 disable
+  round_near_mult: 2.5
+  # secret-handover boost (exp90, 'market hands over its secrets' round):
+  # din ka pehla reveal (close vs day-open, >= 0.5 ATR trade-direction me)
+  # = market ne apna secret bata diya. Aisi entries WR 81.8% (n=11) vs
+  # against/silent 57.1%; engine-side 2.5x: net +4993 vs +4969, dd EXACTLY
+  # -17.19 (secret set me monsters nahi). Family smooth 1.5x/2x/2.5x,
+  # saturation ke paas. 0/1.0 disable
+  secret_mult: 2.5
+  # bullseye entries 5x (exp92) — curve dekho bullseye_th comment me
+  bullseye_mult: 5.0
+  # POC-near boost (exp94) - HONEST REJECT (bug-fix ke baad no-op), 1.0
+  poc_mult: 1.0
+  # equal-pool sweep boost (exp95) - HONEST REJECT (dd blows), 1.0
+  liq_mult: 1.0
+
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,
   # drawdown -17.57 vs -17.64 (slightly better), 6 boosted trades
