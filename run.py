@@ -86,6 +86,7 @@ def main():
                     pd_deep=strat_cfg.get("pd_deep", False),
                     htf_sweep=strat_cfg.get("htf_sweep", False),
                     lvn_stack=strat_cfg.get("lvn_stack", False),
+                    stretch_th=strat_cfg.get("stretch_th", 0.0),
                     monop_th=strat_cfg.get("monop_th", 0.0),
                     min_flags=strat_cfg.get("min_flags", 0),
                 )
@@ -159,6 +160,7 @@ def main():
             pd_deep_mult=cfg["risk"].get("pd_deep_mult", 1.0),
             htf_sweep_mult=cfg["risk"].get("htf_sweep_mult", 1.0),
             lvn_stack_mult=cfg["risk"].get("lvn_stack_mult", 1.0),
+            stretch_mult=cfg["risk"].get("stretch_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",

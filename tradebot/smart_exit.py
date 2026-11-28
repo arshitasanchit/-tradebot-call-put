@@ -50,6 +50,7 @@ class SmartExitConfig(ConfluenceConfig):
     pd_deep: bool = False
     htf_sweep: bool = False
     lvn_stack: bool = False
+    stretch_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -95,6 +96,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.pd_deep: bool = False
         self.htf_sweep: bool = False
         self.lvn_stack: bool = False
+        self.stretched: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -426,6 +428,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.pd_deep = False
         self.htf_sweep = False
         self.lvn_stack = False
+        self.stretched = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -525,6 +528,26 @@ class SmartExitStrategy(ConfluenceStrategy):
                     self.lvn_stack = any(k <= b.close for k in lvn)
                 else:
                     self.lvn_stack = any(k >= b.close for k in lvn)
+        self.stretched = False
+        if atr and self.config.stretch_th > 0 and len(bars) >= 12:
+            hours = {}
+            for bb in bars:
+                hk = bb.timestamp.replace(minute=0, second=0, microsecond=0)
+                h = hours.get(hk)
+                if h is None:
+                    hours[hk] = [bb.close]
+                else:
+                    h[0] = bb.close
+            hkeys = sorted(hours)
+            if hkeys and hkeys[-1] == b.timestamp.replace(minute=0, second=0, microsecond=0):
+                hkeys = hkeys[:-1]
+            closes = [hours[k][0] for k in hkeys[-9:]]
+            if len(closes) >= 3:
+                ema = closes[0]
+                for c in closes[1:]:
+                    ema = ema + (2.0 / (len(closes) + 1)) * (c - ema)
+                if abs(b.close - ema) / atr >= self.config.stretch_th:
+                    self.stretched = True
         self.poc_near = False
         if atr and self.config.poc_th > 0 and dbars:
             step = 0.25 * atr

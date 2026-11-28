@@ -185,6 +185,21 @@ strategy:
   # lvn_stack_mult wiring kept disabled-by-default with tests.
   # true/false gate (bool)
   lvn_stack: false
+  # HTF-stretch flag (exp99, 'true reversal vs pullback' round) - HONEST
+  # REJECT, 12th WR-boost-blows-dd: flag = price stretched >= stretch_th
+  # ATR away from the 1h EMA (9 closed hourly closes, 5m bars
+  # aggregated), ANY direction. Scan: video ka blowout-exhaustion tell
+  # (2x range + 2x volume candle) engine entries ke aas-paas kabhi nahi
+  # bana - n=0, untestable on 5m SPY. Stretch direction se koi farq
+  # nahi: stretched-toward-mean (fade) WR 88.9% avg +227 vs stretched-
+  # away (chase) WR 77.8% avg +234 - dono same, claim fail; sirf
+  # near-mean (<2 ATR) weak (WR 37.5% avg +116) par usme +956 monster
+  # bhi hai. Stretched set = 18/26 trades (69%) - boost = leverage.
+  # Near-mean block +930 positive kaat-ta (net -741). Engine-side
+  # stretch_th=2.0 on bake#30 baseline (+5076.74/-17.19) FAILS dd bar:
+  # 1.5x +5698.67/dd -24.32, 2x +5888.95/dd -28.15. stretched flag +
+  # stretch_mult wiring kept disabled-by-default with tests. 0 disable
+  stretch_th: 0.0
 
 risk:
   adaptive_sizing: true
@@ -236,6 +251,9 @@ risk:
   # LVN-stack boost (exp98) - HONEST REJECT (dd blows, 58%-of-trades
   # boost = leverage; composite stack n=1), 1.0
   lvn_stack_mult: 1.0
+  # HTF-stretch boost (exp99) - HONEST REJECT (dd blows, 69%-of-trades
+  # boost = leverage; blowout tell n=0), 1.0
+  stretch_mult: 1.0
 
   # 1.5x extra size after 2+ consecutive losses (Chanakya DAND: hit back
   # measured, single 1.5x bump - NOT geometric martingale) - net +145,

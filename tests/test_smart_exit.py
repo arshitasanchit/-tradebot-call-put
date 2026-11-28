@@ -999,3 +999,28 @@ def test_lvn_stack_flag():
         strat2 = SmartExitStrategy(SmartExitConfig())
         strat2._behaviour_flags(bars, Direction.CALL)
         assert strat2.lvn_stack is False
+
+
+def test_stretched_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 0, tzinfo=timezone.utc)
+    bars = []
+    for h in range(3):
+        bars += [
+            Bar(timestamp=base + timedelta(hours=h, minutes=m), open=100.0,
+                high=100.4, low=99.6, close=100.0, volume=1000)
+            for m in (0, 15, 30, 45)
+        ]
+    bars += [
+        Bar(timestamp=base + timedelta(hours=3, minutes=m), open=105.0,
+            high=105.4, low=104.6, close=105.0, volume=1000)
+        for m in (0, 15, 30, 45)
+    ]
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(stretch_th=2.0))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.stretched is True
+        strat2 = SmartExitStrategy(SmartExitConfig())
+        strat2._behaviour_flags(bars, Direction.CALL)
+        assert strat2.stretched is False
