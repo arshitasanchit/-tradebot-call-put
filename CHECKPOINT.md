@@ -176,6 +176,18 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Psychology/mental-game video (exp105, "How I Beat the Mental Game of Trading"): 7
+  mechanical-testable concepts scan kiye official stack par (baseline +5232.36 exact
+  reproduce). FINDING: bot video ke har rule pehle se PASS karta hai — revenge trade
+  (loss ke 15min ke andar entry) n=0, 30min me n=1 (-0.27 scratch); 2-loss days n=0
+  (video ka max-1-loss rule already satisfied); din ke 3rd+ trades n=0 (max 2/day);
+  kisi bhi close ke 15min ke andar re-entry n=0. 1-loss-day-stop block test karna
+  hoga hi nahi tha kyunki loss-ke-baad wali 2 trades me +956.38 ka doji-boosted WIN
+  hai — block net kaat deta. Video ka 2:1 R:R rule (tighter SL) engine par NO-OP:
+  stop_loss_pct 27→13.5→9.0 teeno par EXACT same curve (+5096.13/69.2%/-17.19) —
+  60d me stop kabhi trigger hi nahi hota, exits TP/time-stop/behaviour se hote hain.
+  Morning contract/journal/desk-leave = human-discipline rules, bot mechanical hai
+  — by construction N/A. ZERO bakes, zero wiring — poora round honest no-op.
 - Greedy-day/profit-protection (exp80, "crazy day - 1.2L profit 15 min me gaya, jo mila le ke niklo"):
   teen concepts test kiye. (A) Early profit-booking (gain >= 6%/7% ya >=6% + reversal bar 0.5 ATR):
   net +3452/+4104/+3921 vs +4737 — monsters ko early kaat deta hai, REJECT. (B) Anti-revenge

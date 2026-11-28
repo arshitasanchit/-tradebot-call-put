@@ -301,6 +301,19 @@ strategy:
   # -17.19 unchanged, 26 trades, WR unchanged. 0.0 disable
   doji_body_frac: 0.25
 
+  # ==================== exp105: psychology/mental-game video ====================
+  # "How I Beat the Mental Game of Trading" ke 7 mechanical-testable concepts
+  # scan kiye (baseline +5232.36/69.2%/-17.19 exact reproduce). VERDICT: bot
+  # video ka har rule pehle se PASS karta hai — revenge trade (loss ke 15min
+  # andar) n=0, 2-loss days n=0, 3rd+ trades/day n=0, close ke 15min andar
+  # re-entry n=0. 1-loss-day-stop block ka sample hi loss-ke-baad +956.38
+  # doji-boosted win hai - block net kaat deta, REJECT. 2:1 R:R (SL 27 ->
+  # 13.5 -> 9.0) engine par EXACT NO-OP - stop 60d me kabhi trigger nahi
+  # hota, exits TP/time-stop/behaviour se. Contract/journal/desk-leave human
+  # rules - mechanical bot N/A. ZERO bakes, ZERO wiring. Koi naya config key
+  # nahi add hua (exp104 doji hi last baked addition).
+  # ============================================================================
+
 risk:
   # ==================== ENGINE BAKE-AUDIT (exp103) ====================
   # Stack-minus-one audit: har baked booster/threshold ko disable karke
