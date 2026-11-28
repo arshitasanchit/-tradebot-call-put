@@ -46,6 +46,7 @@ class SmartExitConfig(ConfluenceConfig):
     streak_th: int = 0
     bullseye_th: float = 0.0
     poc_th: float = 0.0
+    liq_th: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -87,6 +88,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.secret_agree: bool = False
         self.pd_break: bool = False
         self.poc_near: bool = False
+        self.liq_sweep: bool = False
 
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
@@ -414,6 +416,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.secret_agree = False
         self.pd_break = False
         self.poc_near = False
+        self.liq_sweep = False
         if not bars:
             return
         day = bars[-1].timestamp.date()
@@ -481,6 +484,28 @@ class SmartExitStrategy(ConfluenceStrategy):
                     key=lambda k: abs(b.close - k),
                 )
                 self.poc_near = abs(b.close - poc_price) / atr <= self.config.poc_th
+        self.liq_sweep = False
+        if atr and self.config.liq_th > 0 and len(bars) >= 20:
+            k = 2
+            n = len(bars)
+            ph, pl = [], []
+            for i in range(k, n - 3):
+                if bars[i].high == max(bars[j].high for j in range(i - k, i + k + 1)):
+                    ph.append(bars[i].high)
+                if bars[i].low == min(bars[j].low for j in range(i - k, i + k + 1)):
+                    pl.append(bars[i].low)
+            tol = self.config.liq_th * atr
+            pool = pl if direction.value == "call" else ph
+            level = None
+            for j in range(len(pool) - 1, 0, -1):
+                if abs(pool[j] - pool[j - 1]) <= tol:
+                    level = max(pool[j], pool[j - 1]) if direction.value == "call" else min(pool[j], pool[j - 1])
+                    break
+            if level is not None:
+                if direction.value == "call" and b.low < level and b.close < level:
+                    self.liq_sweep = True
+                elif direction.value == "put" and b.high > level and b.close > level:
+                    self.liq_sweep = True
 
     def should_exit(self, position: Position, bars: List, current_premium: float) -> Optional[str]:
         st = self._exit_state.setdefault(position.contract, {"peak": position.entry_premium, "bars": 0})

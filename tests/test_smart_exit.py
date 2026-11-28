@@ -910,3 +910,23 @@ def test_poc_near_flag():
         strat = SmartExitStrategy(SmartExitConfig(poc_th=0.5))
         strat._behaviour_flags(bars, Direction.CALL)
         assert strat.poc_near is True
+
+
+def test_liq_sweep_flag():
+    from tradebot.indicators import Bar
+
+    base = datetime(2026, 1, 5, 9, 30, tzinfo=timezone.utc)
+    bars = [
+        Bar(timestamp=base + timedelta(minutes=3 * i), open=105.0, high=105.4,
+            low=104.6, close=105.0, volume=10000)
+        for i in range(19)
+    ]
+    bars.append(Bar(timestamp=base + timedelta(minutes=3 * 19), open=104.5,
+                    high=105.4, low=104.2, close=104.4, volume=10000))
+    with _with_fake_signal(Direction.CALL):
+        strat = SmartExitStrategy(SmartExitConfig(liq_th=0.15))
+        strat._behaviour_flags(bars, Direction.CALL)
+        assert strat.liq_sweep is True
+        strat2 = SmartExitStrategy(SmartExitConfig(liq_th=0.0))
+        strat2._behaviour_flags(bars, Direction.CALL)
+        assert strat2.liq_sweep is False

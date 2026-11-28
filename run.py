@@ -82,6 +82,7 @@ def main():
                     flash_th=strat_cfg.get("flash_th", 0.0),
                     bullseye_th=strat_cfg.get("bullseye_th", 0.0),
                     poc_th=strat_cfg.get("poc_th", 0.0),
+                    liq_th=strat_cfg.get("liq_th", 0.0),
                     monop_th=strat_cfg.get("monop_th", 0.0),
                     min_flags=strat_cfg.get("min_flags", 0),
                 )
@@ -151,6 +152,7 @@ def main():
             secret_mult=cfg["risk"].get("secret_mult", 1.0),
             bullseye_mult=cfg["risk"].get("bullseye_mult", 1.0),
             poc_mult=cfg["risk"].get("poc_mult", 1.0),
+            liq_mult=cfg["risk"].get("liq_mult", 1.0),
         )
         logging.getLogger("tradebot").info(
             "adaptive sizing: ADX<%.0f -> %.1fx, ADX>=%.0f -> %.1fx",
