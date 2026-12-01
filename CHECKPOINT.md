@@ -751,6 +751,10 @@ jo pass ho wahi jodo, har round ka before/after table, honest rejection.
 
 **BOOK-TEST PROTOCOL (user mandate, ALL future books ke liye FIXED):**
 - Har book page 1 se last tak FULLY read (har line/diagram, kuch unread nahi)
+- **PAGE-COVERAGE AUDIT MANDATORY (user re-confirmation):** har book ke end me
+  page-by-page coverage table CHECKPOINT.md me likhi jayegi (p1..last, har range ka
+  content + kya hua: tested / inherent / N-A reason). Ek bhi page account se bahar
+  nahi — zero-miss proof har book ke liye durable record me hoga
 - Book ka har engine-relevant rule CLEAN test hota hai: baseline vs book-mode,
   sirf difference = book rule. Old experiments/rules/fixed cheezain beech me NAHI aayengi
 - Jo rule overall system better kare (win rate up / profit up / loss down) wahi apply,
