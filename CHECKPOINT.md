@@ -248,6 +248,10 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Tom Hougaard School Run (exp120): COVERED-REFERENCE reject — reference-
+  candle breakout = ORB (exp106 monster-leverage, exp111 no-op), range-break
+  sizing = or_break_mult 1.5x ALREADY BAKED, Anti = sweep family 4x,
+  first-30-min timing = exp101, discretionary exit = fixed-design N/A.
 - Spanish SMC loop (exp119, "Liquidity Sweep, cambio de estructura, FVG,
   Take Profit"): COVERED-REFERENCE reject — sweep 4x (exp95/96/108/110),
   CHoCH exp110 (INVERTED), FVG 4x (exp79/96/100/106), TP fixed N/A.

@@ -459,6 +459,24 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp120: Tom Hougaard School Run Strategy ============
+  # School Run (tradertom.com) — ZERO bakes, COVERED-REFERENCE reject.
+  # Strategy: reference candle (DAX 09:15-09:30 CET open range) mark karo;
+  # first 30 min chaos (institutional blocks) cool hone ke baad range-break
+  # ko trade karo (School Run = trend/breakout); Anti School Run =
+  # counter-trend (liquidity hunt + reversal); Advanced = 4th 5m candle
+  # (10 min pehle). Stop = signal bar extremes; exit = DISCRETIONARY ("I
+  # do not have an exit rule").
+  # Coverage: reference-candle breakout = ORB — exp106 (aligned 3/3 par
+  # +1273.88 top monster = monster-leverage reject), exp111 (skip-day
+  # filter exact no-op n=0); range-break SIZING = or_break_mult 1.5x
+  # ALREADY BAKED stack me; Anti = counter-trend sweep/fade — 4x reject
+  # (exp95/96/108/110); first-30-min session timing = exp101 session
+  # blocking reject; discretionary exit = bot ke fixed TP/exit design ke
+  # against, N/A. Core mechanism stack me already live hai — naya koi
+  # numeric angle nahi (web-verified rules, DAX-family markets; harness
+  # SPY-5m). Scan skip at coverage-check. Koi wiring nahi.
+
   # ==================== exp119: Spanish SMC loop (sweep-CHoCH-FVG-TP) =======
   # Spanish SMC video ("Liquidity Sweep, cambio de estructura, FVG, Take
   # Profit") — ZERO bakes, COVERED-REFERENCE reject. Har component covered:
