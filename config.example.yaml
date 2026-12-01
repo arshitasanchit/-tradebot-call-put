@@ -459,6 +459,24 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp116: Mia Nakamura CRT/RunRox strategy ============
+  # "$40K August recap + strategy" post + 11 screenshots — ZERO bakes,
+  # COVERED-REFERENCE reject (koi naya testable angle nahi, exp111 ILM
+  # precedent: covered-components ka composite re-test nahi hota).
+  # Full inventory: (1) CRT Model = HTF (1H/4H) liquidity sweep + LTF (5m/
+  # 15m) entry — sweep family 4x reject (exp95/96/108/110); (2) MTF FVG
+  # (7 TFs, extend 8 bars, delete-filled, hide-lower) — FVG family 4x
+  # reject (exp79/96/100/106); (3) FVG midline/C.E. — zone-band variant,
+  # exp112 Fib-zone n=1 precedent; (4) HTF bias 1H-4H — multi-TF exp97/
+  # 100, h4_align exp100, 200-EMA exp106; (5) Market Shift Mode = CHoCH
+  # shift — exp110 volatility-magnet/BOS-inverted; (6) Only-with-Divergence
+  # — exp112 RSI-div n=2 observe-list (aur video me khud OFF); (7) Bounce/
+  # Same-Wave/Entry-Model-2&3 filters — RunRox proprietary, koi numeric
+  # definition screenshots me NAHI (untestable); (8) Open Price line —
+  # exp115 volatility-magnet reject; (9) prop-firm/$40K recap + XAU
+  # (gold) examples — marketing N/A, harness SPY-5m.
+  # Scan skip at coverage-check (exp111 precedent). Koi wiring nahi.
+
   # ==================== exp115: Open Price indicator (S/R line) =============
   # "Open Price" indicator video — ZERO bakes, VOLATILITY-MAGNET +
   # MONSTER-LEVERAGE reject. Day-open pehle se stack me hai (secret_mult

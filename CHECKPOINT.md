@@ -248,6 +248,14 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Mia Nakamura CRT/RunRox strategy (exp116, "$40K August" post + 11
+  screenshots): ZERO bakes, COVERED-REFERENCE reject — CRT = HTF sweep +
+  LTF entry (sweep family 4x: exp95/96/108/110), MTF FVG (4x:
+  exp79/96/100/106), HTF bias (exp97/100/106), Market Shift Mode = CHoCH
+  (exp110), divergence filter OFF tha + exp112 observe-list, Bounce/Same-
+  Wave filters RunRox-proprietary (koi numeric definition nahi —
+  untestable), Open Price exp115, XAU/prop-firm N/A. Scan skip at
+  coverage-check (exp111 composite precedent).
 - Open Price indicator (exp115, S/R line video): ZERO bakes — day-open pehle
   se stack me (secret_mult exp90); naya angle = retest/rejection S/R
   entries. Video claims direction-split se KILLED: sup-retest me dono side
