@@ -1590,3 +1590,55 @@ Wall Street" discipline = behavioral INHERENT (bot automated).
 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10.
 BOOKS ERA: 13/13 COMPLETE. Artifacts: harness/scan140.py (tags+sims),
 harness/v140.py (pyramid engine-verify, PYR_THS env), /tmp/drive140.py (chunk driver).
+
+---
+
+## BOOK 14 — "Stock Investing for Individuals" (ZebraLearn, 361p) — exp141
+
+User diya `DOC-20261129-WA0009 (1).pdf` → identify: **"Stock Investing for
+Individuals" (ZebraLearn publication — Indian retail-investing guide, 361p)**.
+Copied `books/stock_investing_individuals.pdf`, extracted
+`books/stock_investing_individuals_fulltext.txt` (361/361 contiguous, ~306k chars).
+DUPLICATE CHECK: library me ZebraLearn/ye title nahi — NEW BOOK ✓.
+
+**PAGE-COVERAGE AUDIT: 361/361 pages** (zero gaps; ~40 pages near-empty = image/
+graphics-only spreads: p8-23, p76-91, p106-119; NOTE: kuch pages me font-glyph
+cipher hai — Zebra's embedded font encoding, text abhi bhi pattern-level readable).
+Structure: retail-investor intro p3-7; stock basics/types p24-45 (large/mid/small/
+micro-cap, IT/small-cap/banks examples); portfolio construction p46-104
+(diversification 25-stocks vs concentration 10-stocks p97-99, SIP, profit-reinvest,
+stop-loss philosophy); IPO process p120-127 (red-herring prospectus ONGC 2011 case,
+QIB/HNI/retail, DRHP); company deep-dive p128-250 (annual report, income statement,
+balance sheet, cash-flow statement, depreciation, MARICO/Asian-Paints case studies);
+ratios p251-280 (ROCE/ROA/ROE, P/E, EV/EBITDA, DCF intrinsic-value walkthrough
+p278-279); management/promoter analysis p281-300 (pledging, salary, red flags);
+portfolio management + selling rules p301-352 (Peter Lynch "cut weeds water flowers"
+p313 — sell losers keep winners, "money in 30-40% investments, lose 30%, get-back
+30%", valuation-band selling p317, P/E re-rating, business-deterioration selling);
+**equity research checklist p353-361** (industry research / business model /
+management / financial statements / ratios — full Q&A weightage sheets, ZEBRALEARN).
+
+**Family-map — book 100% FUNDAMENTAL/LONG-HORIZON retail-investing hai; SPY-5m
+options engine ke liye koi naya testable mechanical rule NAHI:**
+- Diversification-vs-concentration (10/25 stocks, Rs-100 examples) = portfolio
+  construction, buy-and-hold horizon — N/A (bot: 1 position, max 2 trades/day).
+- Valuation (DCF p278-279, P/E bands, EV/EBITDA, intrinsic value "art of
+  understanding real value" p257) = fundamentals data NAHI harness me — UNTESTABLE
+  (exp136-139 precedent); book khud kehta hai valuation = subjectivity/guesswork.
+- Financial statements/ratios teaching (ROCE/ROE/ROA, cash-flow, depreciation,
+  annual-report reading) = educational fundamental material, 5m-bar trigger nahi.
+- IPO/red-herring/QIB process = Indian primary-market mechanics — N/A.
+- Management/promoter analysis (pledging, salaries, red flags) = fundamental
+  qualitative — data NAHI, UNTESTABLE.
+- Peter Lynch "cut weeds, water flowers" (sell losers, keep winners, don't cut
+  winners) = behavioral/human discipline — bot mechanically pass (exp105 precedent);
+  "winners let-run" = engine TP-9% model ke against, aur scale-out EDIT-1 exp128 me
+  REJECT ho chuka (same family).
+- Valuation-band/P/E-re-rating selling = months-years horizon — N/A + EPS data NAHI.
+- Equity-research checklist (industry stage, market size, bargaining power) =
+  fundamental research process — mechanical intraday trigger nahi.
+- S&P 500 1992-2003 examples, NIFTY P/E anecdotes = long-run market history.
+
+**Book 14 ZERO bakes (zero testable new rules), no scan (exp136-140 precedent).
+Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) /
+119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10. BOOKS ERA: 14/14 COMPLETE.
