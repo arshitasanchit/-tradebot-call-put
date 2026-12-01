@@ -2265,3 +2265,62 @@ B/C me duplicate bars jaate; fix ke baad bhi nets stable rahe (A -21.86, B
 +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests;
 4y reference: 351 trades +4962.50 WR 34.5% 6/10 chunks. VIDEO ERA: 9/9
 family-mapped (8 reference + 1 scanned-reject).
+
+## exp151 — VIDEO BATCH 2: 11 videos, SAB closed families — ZERO scans, ZERO bakes
+
+**Input**: user ne 11 videos ek batch me diye ("next" separated). Family-map
+protocol ke hisaab se pehle map kiya — koi genuinely-naya testable mechanical
+concept nahi nikla, isliye KOI SCAN NAHI (exp136-150 precedent).
+
+**11 reference-rejects (family-map, no scan):**
+1. **Power of 3 / AMD (ICT)** — daily-candle accumulation/manipulation/
+   distribution; "bullish → buy sirf daily open ke neeche, bearish → sell sirf
+   open ke upar"; sell-side liquidity sweep + strong-candle BOS + FVG retest
+   entry, stop din ke low ke neeche = SMC/structure CLOSED exp110 + sweeps 3x
+   CLOSED exp95/96/108 + FVG/level family CLOSED exp134/135 + day-type gates
+   CLOSED exp118/134. Daily-open directional gate = level-formula family
+   (Camarilla/pivot jaisa) exp134/135.
+2. **Judas de Nueva York (Spanish)** — NY-open manipulation of range, TRUE
+   change-of-structure confirmation, Fib 50% context filter, TP at range high
+   + fractal 50% = SMC exp110 + sweeps exp95/96/108 + Fib/level exp134/135
+   CLOSED. Video ka apna point — "ye CHoCH nahi hai" — wahi SMC-structure
+   ambiguity jiska poora family exp110 me INVERTED nikla tha.
+3. **Candle anatomy class (Urdu)** — body/wick = decision/rejection, close
+   location, liquidity story = education; mechanical content (wick rejection)
+   already exp133 candlestick family CLOSED. "Akeli candle adhi jankari" =
+   exp105 INHERENT.
+4. **Failed auction** — price previous high ke upar try kare, follow-through
+   nahi, turant wapas = fade trade, stop failed high ke upar, target value
+   area = breakout family CLOSED exp106/111/121/140/142/147/149 + TPO/value
+   area CLOSED exp94/98 + sweep-fade 3x exp95/96/108.
+5. **CRT Turtle Soup indicator (Spanish)** — turtle soup = classic liquidity
+   sweep fade (Larry Williams CRT) = sweeps 3x CLOSED exp95/96/108.
+6. **Daily-open directional entry** — bearish → sell above opening price,
+   wick-into-inefficiency entry (video claims 74% WR 198 trades roboquant
+   backtest — dusra platform/universe, verify nahi ho sakta) = #1 ke hi
+   family: direction/trend INVERTED exp106/110/130/132 + level CLOSED.
+7. **Gold TPO + volume profile + CVD + heatmap orderflow** — TPO CLOSED
+   exp94/98 + CVD/footprint/heatmap = ORDER-FLOW DATA NAHI harness me
+   (bid/ask-level feeds nahi hain).
+8. **Footprint delta divergence** — green candle with negative delta =
+   footprint DATA NAHI + candlestick exp133 CLOSED.
+9. **200 EMA 90° pierce (gold)** — MA-slope/angle trend filter = trend/
+   direction family INVERTED exp106/110/130/132.
+10. **Order-flow realistic-expectations** — "tool is not the edge" = no
+    signal rule, philosophy = exp105 INHERENT.
+11. **Spanish basics** — candles + S/R zones + order block (last red candle
+    before big move) = candlestick exp133 + S/R exp134/135 + order block =
+    SMC exp110 CLOSED.
+
+**exp151 ZERO scans, ZERO bakes.** Baseline UNCHANGED (verify exact):
++5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests;
+4y reference: 351 trades +4962.50 WR 34.5% 6/10 chunks. VIDEO ERA total:
+20/20 videos family-mapped (18 reference + 2 scanned: EMT exp150 REJECT;
+[earlier batch already counted in exp150]).
+
+NOTE: ab tak 22 books + 20 videos — ZERO naye bakes. Last bake exp107
+(no-CSD). Ye consistent hai: popular retail SMC/sweep/level/trend concepts
+ya closed families hain ya INVERTED nikle hain. Highest-value pending:
+10y backtest (32 bakes validate + 10y watchlist: doji n=5, no-CSD n=10,
+Z_sup n=2, displacement PUT, DIV_bull_call n=2, OP_below n=6, PMA_dn_anti
+4y-8/10, cycle-timing exp143, EMT-SHORT n=18).
