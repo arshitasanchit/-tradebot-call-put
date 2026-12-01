@@ -2477,3 +2477,53 @@ bakes. Baseline UNCHANGED (verified this round, exact): +5598.75 / 69.2% /
   z-cwhUpUyko, 2EWNl0zHT0w, triTm6Jpnmw, wCbEn_DjPe8, +1). 43 still pending.
 - House standard for future video-dumps: user extension bulk-export JSON =
   fastest no-block path (this round's dataset proves it).
+
+---
+
+## exp155 — 5-CHANNEL AUDIT (user dataset #2, 2218 items / 1909 full transcripts, 15.5MB) — har channel = ek book
+
+**Source: user-uploaded `dataset_youtube-channel-transcripts_2026-12-01_23-23.json`.
+Zero overlap with exp154 dataset (videoId compare). 5 channels:**
+
+### Book 6 — Craig Percoco (756 unique-text videos, 297 zero-family = lifestyle/shorts)
+- Full scan + deep-read: "Most EFFECTIVE Day Trading Strategy", "10x Strategy"
+  live crypto, "BEST Daily Scalping Strategy".
+- System = 15m structure guide + 1m entry model (BOS/CHoCH swings), FVG
+  retrace entries, PDH/PDL key levels, risk-unit sizing, winners-run.
+- Family-map: SMC/structure exp110 INVERTED + MTF exp97/100 + level
+  exp134/135 + FVG=imbalance + risk exp109 + sweeps. "Proprietary buy
+  indicator" = hidden/untestable (DATA NAHI). NOTE: Percoco pehle era me
+  "N/A" tha — ab poora transcript-audit done, verdict same.
+
+### Book 7 — Trade with Purab (485 videos; 320 Hindi/Hinglish; 405 zero-family = beginner/lifestyle)
+- Beginner education: demand/supply basics (levels exp134/135), paper-trading
+  META (harness already), capital/broker guides (off-topic), psych = exp105.
+- No concrete mechanical entry model anywhere in scan — REFERENCE-REJECT.
+
+### Book 8 — El Sensei (477 videos, Spanish; 133 zero-family = lifestyle)
+- Deep-read: "Scalping 5 Minutos", "Estrategia Aburrida $100k".
+- Scalping = order-block entry + SL 3 pips beyond OB extreme + TP next
+  swing low/high = SMC exp110 + level exp134/135 + risk exp109.
+- News strategy (economic events, no fixed TP, run-it) = NEWS DATA NAHI in
+  harness — untestable, reference-reject.
+
+### Book 9 — Umar Punjabi (134 videos; 82 zero-family = Hindi beginner/lifestyle)
+- SMC + session-time + prop-firm meta + psych — sab exp110/exp118/exp152/
+  exp105 families. No new mechanical rule.
+
+### Book 10 — Data Trader (57 videos, 0 zero-family — 100% strategy content)
+- Deep-read: Heikin Ashi guide (HA color trend-follow + doji indecision +
+  stop under HA candle = smoothed-candle trend filter = trend INVERTED
+  exp106/110/130/132 + candlestick exp133), 5-min scalping (indicators
+  family), liquidity concepts (sweeps 3x). Sab closed.
+
+**exp155 VERDICT: 5 books read (100% keyword coverage per channel + flagship
+deep-reads). ZERO genuinely-new mechanical rules (news-data strategy = DATA
+NAHI, untestable). ZERO scans, ZERO bakes. In-dataset duplicate re-uploads =
+reference-dup, no exp spent.**
+
+**Baseline verified this round (exact): official_stack: 26 trades net
++5598.75 win% 69.2 dd -17.19 boosted 6; 4y +4962.50 6/10; 119 tests pass.**
+
+nq_cam channel-audit part 2 still pending: 36/79 read, 43 to go
+(proxy-rotation jugaad ready: /tmp/fetch_proxied.py).

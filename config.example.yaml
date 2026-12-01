@@ -1563,3 +1563,21 @@ alpaca:
   # nq_cam 36/79 read, 43 pending; user extension bulk-export JSON = house
   # standard for video-dump delivery (fastest no-block path).
   # ------------------------------------------------------------------
+
+  # ------------------------------------------------------------------
+  # exp155 — 5-CHANNEL audit (user dataset #2, 1909 transcripts, 15.5MB,
+  # zero overlap with exp154) — har channel = ek book, book rule applied:
+  #   Percoco (756) = 15m-structure + 1m BOS/CHoCH entry model + FVG retrace
+  #     + PDH/PDL + risk-units = SMC exp110 INVERTED + MTF exp97/100 +
+  #     level exp134/135 + risk exp109; proprietary indicator = DATA NAHI
+  #   Purab (485, 320 Hindi) = beginner education, no mechanical model — REJECT
+  #   El Sensei (477, Spanish) = order-block + 3-pip SL + next-swing TP =
+  #     SMC exp110 + level exp134/135 + risk exp109; news run-it strategy =
+  #     NEWS DATA NAHI untestable
+  #   Umar Punjabi (134) = SMC + session + prop meta = exp110/118/152/105
+  #   Data Trader (57, 100% strategy) = Heikin Ashi trend filter = trend
+  #     INVERTED exp106/110/130/132 + candlestick exp133; sweeps 3x
+  # ZERO genuinely-new mechanical rules — ZERO scans, ZERO bakes.
+  # Baseline exact: +5598.75 / 69.2% / -17.19 / 26 trades; 4y +4962.50
+  # 6/10; 119 tests. nq_cam part-2: 36/79, 43 pending (proxy-jugaad).
+  # ------------------------------------------------------------------
