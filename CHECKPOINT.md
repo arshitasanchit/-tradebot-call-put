@@ -248,6 +248,14 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- "No Wick Strategy" video (exp113, X Ghost Wickless Candles): core claim
+  INVERTED — video: flat-top bearish candle retrace tap -> dump "every single
+  time"; data: NW_sell_align n=8 WR 37.5% avg +19.31 (worst group), tap ke
+  bina wale entries NW_none n=13 WR 84.6% avg +361.52 (saare 4 monsters
+  yahin). Buy side bhi baseline-avg se neeche (n=3) aur strict variant me
+  0/1. 3rd wickless/zone-tap family rejection (exp104 flat-top n=0, exp106
+  zone-retest n=0). Boosting = below-average sets me leverage; blocking =
+  net cut. ZERO bakes, ZERO wiring.
 - Craig Percoco TradingView tutorial (exp112, "How To Use TradingView For
   Beginners [Full 2026 Tutorial]") — ZERO bakes. Video 90% UI/UX = bot N/A
   (colors/margins/shortcuts/watchlist flags/multi-chart sync/bar-replay/

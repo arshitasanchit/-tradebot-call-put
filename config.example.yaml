@@ -459,6 +459,22 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp113: No Wick Strategy (X Ghost Wickless) =========
+  # "No wick strategy" video — ZERO bakes, core claim INVERTED (5th inverted
+  # video-claim; 3rd wickless/zone-tap family rejection after exp104
+  # flat-top/bottom + exp106 zone-retest).
+  # Scan (official baseline exact reproduce +5598.75/69.2%/-17.19):
+  #   fire-check: exact-wickless 393/4505 bars (8.7%), <=5%-wick 1291 (28.7%)
+  #   NW_sell_align n=8 WR 37.5% avg +19.31 (5 losers; video: tap -> dump)
+  #   NW_buy_align n=3 WR 66.7% avg +112.56 (baseline avg se NEECHE)
+  #   NW_none     n=13 WR 84.6% avg +361.52 — SAARE 4 MONSTERS yahin
+  #     (+956.65/+1039.37/+1303.50/+433.0)
+  #   Strict variant (tol=0, age<=10): buy 0/1 (-15.44), sell 3 n 33.3% —
+  #   inversion robust. Boosting below-average sets = leverage, blocking
+  #   wickless groups cuts net. Koi naya flag wire nahi hua (reject at scan).
+  # Definition: bearish flat-top (top wick <=5% range) + downtrend (close<
+  # EMA20) zone = candle box, tap = entry/last-closed bar re-enters box,
+  # zone age <=15 bars; mirror for bullish flat-bottom.
   # ==================== exp112: Craig Percoco TradingView tutorial ==========
   # "How To Use TradingView For Beginners [Full 2026 Tutorial]" — ZERO bakes.
   # REDO NOTE (undo+redo round): pehli baar scan GALAT window (Nov 30 tak,
