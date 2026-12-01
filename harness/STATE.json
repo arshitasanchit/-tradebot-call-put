@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 135,
-  "next_exp": 136,
-  "last_round_name": "BOOK ERA - Book 8 'Secrets of a Pivot Boss' (Ochoa, 314p) fully read, PAGE-COVERAGE AUDIT 314/314. Sifat: camarilla H3/L3/H4/L4 scan (scan135.py) ALL REJECT (L4 book-aligned 3/10 4y; anti-side 60d small-n LIE; H3/L3 n tiny; CAM_inside monster 77%); baaki sab family reference-reject (candlestick exp133 closed, volume-profile exp94/98/114, prev-day-level exp107/115/122+134, day-type exp118/134, regime exp130/132). ZERO bakes. Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests. BOOKS ERA 8/8 COMPLETE. Level-formula family closed till 10y.",
-  "last_round_commit": "8369eb6 (exp135 Book 8 round-close; poori history GIT LOG me house-style messages me hai)",
+  "last_exp": 136,
+  "next_exp": 137,
+  "last_round_name": "BOOK ERA - Book 9 'Mastering the Market Cycle' (Howard Marks, 176p) fully read, PAGE-COVERAGE AUDIT 176/176. Book qualitative/macro - koi naya mechanical rule NAHI: cycle-position = regime-gate family (exp130 REJECT), temperature = breadth INHERENT, valuation/credit/sentiment = data nahi (untestable), probability thinking = INHERENT. ZERO bakes, no scan needed (koi testable rule nahi). Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests. BOOKS ERA 9/9 COMPLETE. (Duplicate note: Trading-in-the-Zone toaz PDF = Book 1 duplicate, 141/143 identical, no re-test.)",
+  "last_round_commit": "exp136 Book 9 (Marks Mastering the Market Cycle) round-close",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,9 +20,9 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "Next: user ka agla concept/video/reel/BOOK -> exp136 OFFICIAL BAKE BAR se (official baseline +5598.75/-17.19 verify karna mandatory; candlestick + level-formula families canonically closed till 10y). Fresh-chat resume: harness/STATE.json -> RESTORE.md -> JOURNEY.md -> CHECKPOINT.md",
+  "next_action": "Next: user ka agla concept/video/reel/BOOK -> exp137 OFFICIAL BAKE BAR se (official baseline +5598.75/-17.19 verify karna mandatory; candlestick + level-formula families canonically closed till 10y). Fresh-chat resume: harness/STATE.json -> RESTORE.md -> JOURNEY.md -> CHECKPOINT.md",
   "pending_user": [
-    "Agla concept/video/BOOK (exp136)",
+    "Agla concept/video/BOOK (exp137)",
     "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)",
     "APK build (user machine) - parked"
   ],

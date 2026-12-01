@@ -1268,3 +1268,41 @@ PDF diya — page-by-page compare vs Book 1 (`books/trading_in_the_zone.pdf`):
 jo exp128 me fully tested (coverage 143/143, EDIT-1/EDIT-2 implemented+REJECT,
 ZERO bakes). House rule: duplicate re-test NAHI — reference-reject. No new exp
 number spent. Baseline UNCHANGED +5598.75/69.2%/-17.19.
+
+## BOOK ERA — Book 9: Howard Marks, "Mastering the Market Cycle" (176p) — exp136
+
+**PAGE-COVERAGE AUDIT: 176/176 pages** (books/market_cycle_fulltext.txt, PAGE
+markers; p1, 176 near-empty). Content: Intro+Why Study Cycles p6-16; Nature of
+Cycles p17-24 (pendulum, cycle progression a-f, "floor" concept); Regularity
+p25-28 (cycles irregular, no formulas); Economic Cycle p29-39; Government/
+Central Banks p40-42; Cycle in Profits p43-46 (leverage amplification);
+Pendulum of Investor Psychology p47-56 (greed-fear extremes); Cycle in
+Attitudes Toward Risk p57-75 (capital market line, risk aversion); Credit
+Cycle p76-87 ("window open/closed"); Distressed Debt p88-91; Real Estate
+p92-98; Putting It Together p99-110 (bull-market 3 stages, cycle temperature);
+How to Cope p111-129 (valuation vs history, taking-the-temperature); Cycle
+Positioning p130-140 (aggressive/defensive tilt); Limits on Coping p141-144;
+Cycle in Success p145-151; Future of Cycles p152-156; Essence p157-166;
+Index p167-175.
+
+**Clean-rule mapping — book mein ENGINE ke liye koi naya mechanical rule NAHI:**
+- Cycle-position tilt (aggressive/defensive by cycle stage) = regime-gate
+  family — exp130 EDIT-4 market-type gate REJECT (dono windows) + day-type
+  exp118/134 REJECT. REFERENCE-REJECT.
+- "Temperature of market" via observable proxies = engine ALREADY consumes
+  breadth data (breadth_strong_mult 1.25 baked, fracs_for per-bar) — INHERENT.
+- Valuation vs history (rich/cheap), credit spreads, capital-market-line
+  slope, investor-sentiment pendulum = REQUIRED DATA harness mein NAHI hai
+  (P/E, spreads, sentiment indices) — UNTESTABLE (DXY precedent).
+- Probability-distribution/asymmetry thinking = engine INHERENT (probability
+  model + SL guards + boost mults).
+- Real-estate/distressed-debt cycles = asset-class specific N/A (SPY 5m
+  options bot).
+- Bull-market 3 stages/capitulation = descriptive narrative, mechanical
+  trigger NAHI.
+- Psychology/philosophy (p47-56, 145-166) = human rules, bot already passes
+  (exp105 precedent).
+
+**Book 9 ZERO bakes (zero testable new rules). Baseline UNCHANGED:** +5598.75 /
+69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked:
+351 trades +4962.50 34.5% 6/10. BOOKS ERA: 9/9 COMPLETE.
