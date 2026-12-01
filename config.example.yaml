@@ -1030,3 +1030,17 @@ alpaca:
 #   market_type_align: false     # bull->call only, bear->put only, sideways->block
 #   market_type_regime_json: ""  # precomputed regime JSON path (runner reads daily)
 # =====================================================================
+
+# =====================================================================
+# exp131 — BOOK 4: Andrew Aziz, "How to Day Trade for a Living" (75p FIGS ed.)
+#   EDIT-5a Break of High/Low of Day (p70-71, book stats 78-84%) — REJECT:
+#     60d BOD_put +1303.50 monster = 91% of group net; 4y top-5 wins ~+3391 >
+#     group net +1571 (without them negative); BOD_inside holds both top monsters.
+#     exp106 ORB precedent (monster-leverage, no separation). Scan-stage reject,
+#     no engine code.
+#   EDIT-5b Hammer/Shooting-star reversal entries — REJECT: n=1 (60d),
+#     HAM_anti 4y n=8 monster-dominated (+817.86), STAR_put +103/12tr.
+#   Baaki book: 2:1 R:R = exp105 family; MA-trend/ORB = exp106; Red-to-Green =
+#   exp107; VWAP/rel-vol/candle basics/10-rules = engine INHERENT; tools = N/A.
+#   ZERO bakes. Baseline +5598.75 / 69.2% / -17.19 / 119 tests.
+# =====================================================================

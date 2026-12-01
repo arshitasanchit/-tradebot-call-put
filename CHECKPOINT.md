@@ -961,3 +961,68 @@ rahe hain — ALIGN ke 0-trades proof). Volatile axis humare data pe degenerate.
 
 **Book 3 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
 32 bakes (30 active) / **119 tests**; 4y chunked: 351 trades / +4962.50 / 34.5% / 6/10.
+
+
+## BOOK ERA (exp131) — Book 4: Andrew Aziz, "How to Day Trade for a Living" (AUDIOBOOK-FIGS ed., 75 pages)
+
+**READ PROOF:** user-uploaded PDF -> `books/aziz_day_trade.pdf` -> `books/aziz_fulltext.txt`
+(15,417 chars, 75 `===PAGE N===` markers; figures-companion edition — mostly figure captions
++ tables + 10 Rules page; poora text padha, har page accounted).
+
+**PAGE-COVERAGE AUDIT (75/75 pages):**
+- p1-2 title/disclaimer: N/A. p3-7 Ch1 figures (COVID/market context): N/A.
+- p8 Ch3 risk/reward figures (3:1 good, <2:1 "not tradeable"): 2:1 min R:R = exp105
+  family (SL tightening exact no-op, stop never triggers) + exp109 R-mults measured =
+  REJECT by reference.
+- p9 relative-volume days: engine INHERENT (vol_rising/ignite_vol_th/vol_dry).
+- p10 stock-categories table (float x price x strategy): hum SPY (large float) options
+  trade karte hain = N/A.
+- p11-13 scanner figures (gappers, volume radar, bull flag, reversal): tooling figures
+  = N/A (confluence engine = scanner-equivalent).
+- p14 broker table (PDT): N/A. p15-18 Level 2 / chart setup / hotkeys: execution
+  tooling = N/A.
+- p19-27 candlestick basics (bullish/bearish series, spinning top, doji, hammer p26,
+  shooting star p27): doji = BAKE #31 already; hammer/star -> **EDIT-5b TESTED**.
+- p28-36 ABCD + Bull Flag figures: pullback/consolidation-breakout family = exp96/99/
+  gas_box INHERENT.
+- p37-43 Reversal strategy figures (hammer/shooting star entries): EDIT-5b TESTED.
+- p44-49 Moving Average Trend strategy: 200-EMA bias = exp106 REJECT (inverted claim).
+- p50-51 VWAP strategy: engine core (VWAP cross) = INHERENT.
+- p52 blank: N/A. p53-56 Support/Resistance strategy: engine levels (round_near, PDH/
+  PDL families) = INHERENT.
+- p57-58 Red-to-Green short strategy: prev-day-close cross = exp107 prev-day bias
+  (negligible) family = REJECT by reference.
+- p59-63 ORB (5-min + 1-min): exp106 REJECT.
+- p64-69 live trade walkthroughs (SRPT/OXY ORB): ORB family = exp106 REJECT.
+- p70-71 **John's Break of High of Day strategy + book's own stats (78%/79%/84%
+  success, avg R 0.24-0.63): -> EDIT-5a TESTED** (neeche).
+- p72-74 watchlist + if-then planning: human discipline = N/A.
+- p75 Andrew's 10 Rules: no-overnight = engine INHERENT (intraday only); 2:1 R:R =
+  exp105 family; risk-management-central = exp109 finding documented; Stocks-in-Play
+  (relative volume) = INHERENT; guerrilla quick-exit = time_stop INHERENT; no-emotion
+  = mechanical engine INHERENT; hollow/filled candles = close-vs-open = INHERENT;
+  "is it market or catalyst" = no news data N/A.
+
+**EDIT-5a — Break of High/Low of Day (p70-71):** scan-side tags (causal: aaj ke prior
+bars ka running HOD/LOD vs entry close), full official stack, 60d + 4y 10-chunk:
+- 60d: BOD_call n=2 +434.92 (100%); BOD_put n=3 +1425.53 BUT +1303.50 = 91% of group
+  (top #1 monster) = monster-check FAIL; BOD_inside n=21 +3738.30 (holds +1039.37 and
+  +956.65) -> inside-block catastrophic; BOD_anti n=0.
+- 4y: BOD_put 61 tr +1571.78 BUT top-5 wins (909.60/758.93/679.40/522.23/521.21 =
+  ~+3391) > group net -> without them NEGATIVE; WR 37.7% vs baseline 34.5% = negligible
+  separation; chunk-deltas: -413/+1493/+355/-318/+69/+54/-13/+160/+62/+125 (7/10 positive
+  par monster-leverage-driven). BOD_call 4y me sirf 1-2 trades.
+- **VERDICT: REJECT — scan-stage step-1 monster-check fail dono windows pe (exp106
+  ORB precedent). Book ka 78-84% success SPY-options intraday scalping pe transfer
+  nahi hota — hamara edge range/inside days pe bhi hai (BOD_inside holds top monsters).**
+  Koi engine code nahi likhi gayi (scan-stage reject).
+
+**EDIT-5b — Hammer / Shooting-star reversal entries (p26-27/37-43):** scan-side tags,
+both windows:
+- 60d: HAM_call n=1 (+265.48), STAR_put n=1 (-8.06) — n=1, no statistical value.
+- 4y: HAM_anti n=8 total (+856) BUT +817.86 ek hi trade (chunk01 monster) = dominated;
+  STAR_put n=12, net ~+103, WR ~25% — kuch nahi.
+- **VERDICT: REJECT — n too small + monster-dominated (exp106 n=1-reject precedent).**
+
+**Book 4 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / 119 tests; 4y chunked: 351 trades / +4962.50 / 34.5% / 6/10.
