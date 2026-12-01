@@ -1,49 +1,49 @@
 {
-  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 136,
-  "next_exp": 137,
-  "last_round_name": "BOOK ERA - Book 9 'Mastering the Market Cycle' (Howard Marks, 176p) fully read, PAGE-COVERAGE AUDIT 176/176. Book qualitative/macro - koi naya mechanical rule NAHI: cycle-position = regime-gate family (exp130 REJECT), temperature = breadth INHERENT, valuation/credit/sentiment = data nahi (untestable), probability thinking = INHERENT. ZERO bakes, no scan needed (koi testable rule nahi). Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests. BOOKS ERA 9/9 COMPLETE. (Duplicate note: Trading-in-the-Zone toaz PDF = Book 1 duplicate, 141/143 identical, no re-test.)",
-  "last_round_commit": "exp136 Book 9 (Marks Mastering the Market Cycle) round-close",
-  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
-  "official_baseline": {
-    "net": 5598.75,
-    "win_pct": 69.2,
-    "max_dd": -17.19,
-    "max_dd_note": "dd harness-units me hai (percent x 100, poori journey ka convention). 69.2% baseline OFFICIALLY RESTORED — recovery trim se exact reproduce hua",
-    "trades": 26,
-    "bakes_total": 32,
-    "bakes_active": 30,
-    "tests_pass": 110,
-    "expected_output_line": "official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6",
-    "window": "SPY 5m 2026-09-04 .. 2026-11-25 (58 trading days, 4505 bars, canonical — repo me committed)"
-  },
-  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
-  "data_status": "repo",
-  "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "Next: user ka agla concept/video/reel/BOOK -> exp137 OFFICIAL BAKE BAR se (official baseline +5598.75/-17.19 verify karna mandatory; candlestick + level-formula families canonically closed till 10y). Fresh-chat resume: harness/STATE.json -> RESTORE.md -> JOURNEY.md -> CHECKPOINT.md",
-  "pending_user": [
-    "Agla concept/video/BOOK (exp137)",
-    "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)",
-    "APK build (user machine) - parked"
-  ],
-  "concept_watchlist_10y": [
-    "doji 2x (n=5)",
-    "no-CSD 2x (n=10)",
-    "Z_sup (n=2, exp110)",
-    "displacement PUT (exp108)",
-    "DIV_bull_call (n=2, exp112 — 69% window pe bhi 2/2 +268.24 monster-free)",
-    "OP_below (n=6, exp115 - 83.3% WR avg +244, open-price ke niche entries)",
-    "vairagya (exp67)",
-    "ORB (exp106)",
-    "10y re-verify: saare 32 bakes (jab 10y data mile)"
-  ],
-  "read_order": [
-    "harness/STATE.json (ye file - resume point)",
-    "RESTORE.md (kya missing/blocked + restore raasta)",
-    "JOURNEY.md (pichli saari chat ka poora record - exp1 se exp112 tak, undo+redo event bhi)",
-    "CHECKPOINT.md (journey + OFFICIAL BAKE BAR + ROUND-CLOSE RULE)",
-    "harness/README.md (gotchas + resume steps)",
-    "config.example.yaml (har bake/reject ka poora record)"
-  ],
-  "watchlist_4y_note": "4y chunked baseline: 351 trades +4962.50 WR 34.5% (chunk-sum, cascade nahi). Official 60d +5598.75/69.2%/-17.19 UNCHANGED (favorable window). Do numbers alag-alag report hote hain."
+ "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
+ "last_exp": 137,
+ "next_exp": 138,
+ "last_round_name": "BOOK ERA - Book 10 'You Can Be a Stock Market Genius' (Joel Greenblatt, 299p) fully read, PAGE-COVERAGE AUDIT 299/299. Book FUNDAMENTAL/EVENT-DRIVEN special-situations (spinoffs, merger securities, bankruptcy orphans, restructurings, recaps/stub stocks, LEAPS/warrants) - SPY-5m index-options engine ke liye koi testable mechanical rule NAHI: per-stock event investing months-years horizon + SEC-filing data nahi (untestable/N-A timeframe, exp136 precedent), LEAPS event-calendar data nahi, margin-of-safety/Mr.Market = engine INHERENT. ZERO bakes, no scan needed. Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests. BOOKS ERA 10/10 COMPLETE.",
+ "last_round_commit": "exp137 Book 10 (Greenblatt You Can Be a Stock Market Genius) round-close",
+ "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
+ "official_baseline": {
+  "net": 5598.75,
+  "win_pct": 69.2,
+  "max_dd": -17.19,
+  "max_dd_note": "dd harness-units me hai (percent x 100, poori journey ka convention). 69.2% baseline OFFICIALLY RESTORED \u2014 recovery trim se exact reproduce hua",
+  "trades": 26,
+  "bakes_total": 32,
+  "bakes_active": 30,
+  "tests_pass": 110,
+  "expected_output_line": "official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6",
+  "window": "SPY 5m 2026-09-04 .. 2026-11-25 (58 trading days, 4505 bars, canonical \u2014 repo me committed)"
+ },
+ "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
+ "data_status": "repo",
+ "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
+ "next_action": "Next: user ka agla concept/video/reel/BOOK -> exp137 OFFICIAL BAKE BAR se (official baseline +5598.75/-17.19 verify karna mandatory; candlestick + level-formula families canonically closed till 10y). Fresh-chat resume: harness/STATE.json -> RESTORE.md -> JOURNEY.md -> CHECKPOINT.md",
+ "pending_user": [
+  "Agla concept/video/BOOK (exp137)",
+  "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)",
+  "APK build (user machine) - parked"
+ ],
+ "concept_watchlist_10y": [
+  "doji 2x (n=5)",
+  "no-CSD 2x (n=10)",
+  "Z_sup (n=2, exp110)",
+  "displacement PUT (exp108)",
+  "DIV_bull_call (n=2, exp112 \u2014 69% window pe bhi 2/2 +268.24 monster-free)",
+  "OP_below (n=6, exp115 - 83.3% WR avg +244, open-price ke niche entries)",
+  "vairagya (exp67)",
+  "ORB (exp106)",
+  "10y re-verify: saare 32 bakes (jab 10y data mile)"
+ ],
+ "read_order": [
+  "harness/STATE.json (ye file - resume point)",
+  "RESTORE.md (kya missing/blocked + restore raasta)",
+  "JOURNEY.md (pichli saari chat ka poora record - exp1 se exp112 tak, undo+redo event bhi)",
+  "CHECKPOINT.md (journey + OFFICIAL BAKE BAR + ROUND-CLOSE RULE)",
+  "harness/README.md (gotchas + resume steps)",
+  "config.example.yaml (har bake/reject ka poora record)"
+ ],
+ "watchlist_4y_note": "4y chunked baseline: 351 trades +4962.50 WR 34.5% (chunk-sum, cascade nahi). Official 60d +5598.75/69.2%/-17.19 UNCHANGED (favorable window). Do numbers alag-alag report hote hain."
 }

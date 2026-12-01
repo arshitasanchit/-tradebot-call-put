@@ -1313,3 +1313,65 @@ _copy.pdf' dobara diya — normalized page-hash compare vs books/market_cycle.pd
 re-test NAHI — reference-reject, no new exp number spent. Baseline UNCHANGED
 +5598.75/69.2%/-17.19. Ab tak 2 duplicates: toaz Trading-in-the-Zone (=Book 1)
 + ye Mastering-the-Market-Cycle copy (=Book 9).
+
+## BOOK ERA — Book 10: Joel Greenblatt, "You Can Be a Stock Market Genius" (299p) — exp137
+
+**PAGE-COVERAGE AUDIT: 299/299 pages** (books/stock_market_genius_fulltext.txt,
+===PAGE N=== markers; p2,10,12,14,24,26,54(p1),128,130,202,238,264,270,272
+near-empty). Content: Ch1 "Follow the Yellow Brick Road" p13-24 (efficient-market
+critique, professional's constraints, in-laws bargain-hunting, secret hiding
+places intro); Ch2 "Some Basics" p25-52 (do-your-own-work, dog-track Lucky story,
+margin-of-safety/Graham, Mr. Market, Buffett franchise-quality, Lynch, Value Line,
+"look down not up", volatility ≠ risk); Ch3 "Spinoffs" p53-127 (spinoff mechanics,
+Penn State +10%/yr study, Host Marriott toxic-waste case, HSN/Silver King,
+AmEx/Lehman parent case, Strattec Form-10, Liberty Media/TCI rights-offering 10x
+case, TEN COMMANDMENTS summary); Ch4 "Risk Arbitrage and Merger Securities"
+p129-162 (arb mechanics + Florida Cypress Gardens sinkhole loss, Ryan Insurance
+cold-feet, merger securities: Super Rite preferred+warrants, Paramount/Viacom
+CVRs + warrants); Ch5 "Bankruptcy and Restructuring" p163-201 (bankruptcy claim
+priority, orphan equities, Altman 200-day outperformance study, Charter Medical,
+selling rules "trade the bad ones invest in the good ones", Greenman/Noodle
+Kidoodle, General Dynamics dutch tender); Ch6 "Recaps, Stub Stocks, LEAPS,
+Warrants, Options" p203-236 (recap tax math, FMC stub case, LEAPS = "create your
+own recap", Wells Fargo LEAPS, warrants, special-situation options — Marriott
+spinoff-date options mispriced-by-volatility case); Ch7 "Seeing the Trees Through
+the Forest" p237-262 (position sizing caution LEAPS 10-15% max, WSJ/Forbes/OID/
+newsletters as idea sources, SEC filing forms 8-K/S-4/Form-10/13D/13E-3, EDGAR,
+free-cash-flow primer = NI + D&A − capex, book list); Ch8 "All the Fun's in
+Getting There" p263-269 (philosophy, money = time); Appendix Gotham +50%/yr
+p271; Glossary p273-286; Index p287-298; About author p299.
+
+**Clean-rule mapping — book mein SPY-5m-options engine ke liye koi naya
+testable mechanical rule NAHI:**
+- Spinoffs/partial-spinoffs/rights-offerings = per-stock corporate-event
+  investing, holding period months-years, SEC-filing research. Bot SPY index
+  5m intraday options; koi spinoff universe, koi SEC-filing data harness mein
+  NAHI — UNTESTABLE + N/A timeframe (exp136 DXY/valuation precedent).
+- Risk arbitrage/merger securities (spread-after-announcement, back-end
+  securities, CVRs) = event-driven stock-level arbitrage; deal-calendar +
+  proxy data NAHI — UNTESTABLE/N/A.
+- Bankruptcy orphans / restructurings / recaps / stub stocks = fundamental
+  balance-sheet equity picks — N/A asset class (index options bot, koi
+  fundamentals data nahi).
+- LEAPS/warrants/special-situation options ("buy options expiring after a
+  known spinoff date because vol-models misprice events") = event-calendar
+  rule — required data (event dates per underlying) harness mein NAHI;
+  SPY par koi event-spinoff edge scan mechanically define hi nahi ho sakta —
+  UNTESTABLE. (Note: bot ALREADY trades short-dated SPY options intraday —
+  LEAPS leverage logic long-horizon hai, exp109 sizing precedent.)
+- Margin of safety / "look down, not up" = sizing philosophy — engine already
+  SL-guarded + dd-protected (exp109 dd-root-cause finding: dd cumulative
+  givebacks se, single-trade risk se nahi). No new mechanical trigger.
+- Mr. Market extremes = buy-fear-sell-greed = mean-reversion-at-extremes —
+  engine INHERENT (bot ka edge range/mean-reversion hai; RSI blocks, fade
+  logic, chumbak/magnet mults baked).
+- "Volatility ≠ risk", Value Line timeliness, cash-flow primers, SEC-form
+  catalog, reading lists = philosophy/reference/data-source material — koi
+  5m-bar mechanical trigger NAHI.
+- "Trade the bad, invest in the good" (holding rule) = position-holding
+  philosophy weeks-months horizon — engine ka time_stop_bars=18 intraday
+  model se mismatch; mechanical intraday translation nahi.
+
+**Book 10 ZERO bakes (zero testable new rules). Baseline UNCHANGED:** +5598.75 /
+69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked:
+351 trades +4962.50 34.5% 6/10. BOOKS ERA: 10/10 COMPLETE.
