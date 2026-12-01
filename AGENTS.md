@@ -13,7 +13,9 @@ python harness/bootstrap.py
 - `bootstrap.py` khud batayega: kahan pahunche (STATE.json), kya missing
   hai (RESTORE.md steps), tests, baseline match/new.
 - Iske baad READ ORDER: `harness/STATE.json` → `RESTORE.md` →
-  `CHECKPOINT.md` → `harness/README.md` → `config.example.yaml`.
+  `JOURNEY.md` (pichli saari chat ka poora record — har round ka number,
+  69%-era context preserved) → `CHECKPOINT.md` → `harness/README.md` →
+  `config.example.yaml`.
 - **Jab tak data missing hai (harness/data/ khali), naya engine experiment
   MAT shuru karo — pehle RESTORE.md section-A ke steps ke liye user se
   Alpaca keys maango. Docs/journey kaam tab bhi ho sakte hain.**

@@ -4,7 +4,7 @@
   "next_exp": 113,
   "last_round_name": "Craig Percoco TradingView tutorial (ZERO bakes: Fib-0.618 n=1, RSI-divergence align n=2 chhota/anti me monster; bada event: data yfinance se RESTORE hua, NAYA official baseline)",
   "last_round_commit": "SEE GIT LOG (round-close commit)",
-  "last_housekeeping": "resume-kit + AGENTS.md + self-boot system (9875cf7)",
+  "last_housekeeping": "JOURNEY.md added - pichli saari chat ka poora record (69%-era context preserved) (JOURNEY round)",
   "official_baseline": {
     "net": 5458.55,
     "win_pct": 66.7,
@@ -38,6 +38,7 @@
   ],
   "read_order": [
     "harness/STATE.json (ye file - resume point)",
+    "JOURNEY.md (pichli saari chat ka poora record - exp1 se exp112 tak, har round ka number)   ",
     "RESTORE.md (kya missing/blocked + restore raasta)",
     "CHECKPOINT.md (journey + OFFICIAL BAKE BAR + ROUND-CLOSE RULE)",
     "harness/README.md (gotchas + resume steps)",

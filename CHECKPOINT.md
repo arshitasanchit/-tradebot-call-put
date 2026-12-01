@@ -33,10 +33,14 @@ Repo khud me apna poora setup carry karta hai. Order me:
 3. Data: `python harness/setup_data.py --from-repo` (repo copies se
    guaranteed same baseline) — ya keys ho to `--fetch`
 4. Baseline check: `python harness/official_stack.py`
-   → expected: `26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6`
-   (alag aaya to ye NAYA official baseline — pehle note karo)
+   → expected: `27 trades net +5458.55 win% 66.7 dd -89.88 boosted 6`
+   (alag aaya to ye NAYA official baseline — pehle note karo. dd units =
+   pct×100: -89.88 units = -0.90% actual. PURANA +5598.75/69.2 lost-data-window
+   ka historical number hai — JOURNEY.md me poora 69%-era context saved hai)
 5. `python -m pytest tests/ -q` (sab pass chahiye)
-6. Ye file + `harness/README.md` (gotchas + BAKE BAR) parho — continue
+6. `JOURNEY.md` (pichli saari chat ka poora record — exp1→exp112, har
+   round ke numbers, 69%-era context preserved) + ye file +
+   `harness/README.md` (gotchas + BAKE BAR) parho — continue
 
 **PUSH CONVENTION (remotes sandbox me blocked hain — FULL URL use karo):**
 ```

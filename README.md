@@ -16,10 +16,12 @@ baseline verify (STATE.json se match), pytest, aur **exact resume point**
 Manually padhna ho to READ ORDER:
 1. `harness/STATE.json` — current state + resume point (machine-readable)
 2. `RESTORE.md` — kya missing/blocked hai + har cheez ka restore-raasta
-3. `CHECKPOINT.md` — poori journey + OFFICIAL BAKE BAR (8 steps) +
+3. `JOURNEY.md` — **pichli saari chat ka poora record** (exp1→exp112, har
+   round ke numbers, 69%-era context preserved, covered-concepts list)
+4. `CHECKPOINT.md` — poori journey + OFFICIAL BAKE BAR (8 steps) +
    **ROUND-CLOSE RULE** (har round ke end me STATE.json + docs update + push)
-4. `harness/README.md` — verify/scan gotchas + data setup
-5. `config.example.yaml` — har bake/reject ka poora data-curve record
+5. `harness/README.md` — verify/scan gotchas + data setup
+6. `config.example.yaml` — har bake/reject ka poora data-curve record
 
 Branch: **master** (default `main` purana hai). Push: full-URL —
 `git push https://github.com/arshitasanchit/-tradebot-call-put.git master`
