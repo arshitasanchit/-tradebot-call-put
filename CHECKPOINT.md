@@ -1261,3 +1261,10 @@ p289-296; App B code p297-309; index p311-314.
 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 34.5% 6/10.
 BOOKS ERA: 8/8 COMPLETE. Level-formula family (floor pivots, CPR, camarilla)
 ab 3 alag formulas pe scan-stage reject ho chuka — 10y tak closed.
+
+**DUPLICATE DETECTION (post-exp135):** user ne 'toaz.info' Trading-in-the-Zone
+PDF diya — page-by-page compare vs Book 1 (`books/trading_in_the_zone.pdf`):
+**141/143 pages identical** (p1 cover-stamp, p9 minor fark only) = SAME book
+jo exp128 me fully tested (coverage 143/143, EDIT-1/EDIT-2 implemented+REJECT,
+ZERO bakes). House rule: duplicate re-test NAHI — reference-reject. No new exp
+number spent. Baseline UNCHANGED +5598.75/69.2%/-17.19.
