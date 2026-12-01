@@ -248,6 +248,9 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Win-rate vs R:R video (exp123): COVERED-REFERENCE reject — 2:1 SL
+  tightening exp105 exact no-op; "loss fix" already true (worst -18.08,
+  -0.08R exp109); TP redesign wholesale N/A; risk caps exp109 user-decision.
 - Prev-daily 50% equilibrium fade (exp122, decoding NQ video): claims
   FAIL/WEAK — SELL fade (PDH sweep + sustain) n=4 WR 50% with +956.65
   monster = 86% of net; BUY fade avg +14.12 weakest; mid-avoid INVERTED

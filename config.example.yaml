@@ -459,6 +459,17 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp123: Win-rate vs R:R video =======================
+  # "90% WR hone par bhi loss ho sakta hai" video — ZERO bakes, COVERED-
+  # REFERENCE reject. Video: 2:1 R:R banao (1 loss, 2 profit); loss fix
+  # karo profit apne aap aayega; WR ke peeche mat bhaago. Coverage:
+  # SL tightening exp105 EXACT no-op (stop 60d me kabhi trigger nahi);
+  # realized-loss profile exp109: worst -18.08, worst R-mult -0.08R
+  # (losses already tiny/fixed — video ke disciplined-trader profile me
+  # bot already hai: 69.2% WR + tiny losses + big wins); TP redesign =
+  # wholesale change unjustified (exp105/111); risk caps = exp109 user
+  # decision (Stage-A). Koi naya testable angle nahi — scan skip.
+
   # ==================== exp122: Prev-daily 50% equilibrium fade =============
   # "decoding NQ" strategy video — ZERO bakes, claims FAIL/WEAK dono side.
   # Video: prev daily candle high/low/50% mark; 50% ke upar + PDH sweep +
