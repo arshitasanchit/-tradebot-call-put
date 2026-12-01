@@ -459,6 +459,17 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp121: Bombing Bulls 15m-ORB variant ===============
+  # "15-min first candle high/low mark karo, 5m pe close range ke bahar =
+  # entry, SL high ke thoda upar, 1:2 R:R" — ZERO bakes, COVERED-REFERENCE
+  # reject. Ye ORB ka close-confirmation variant hai — exp106 ka ORB EXACT
+  # yehi tha (poori M5 close beyond 15-min range): aligned 3/3 par +1273.88
+  # top monster andar = monster-leverage reject. exp111 ne poora ORB map
+  # kiya (ORB_early n=23 +5032.34, ORB_none n=1, ORB_prebreak n=0).
+  # Range-break sizing = or_break_mult 1.5x ALREADY BAKED. SL/target =
+  # exp105 exact no-op (stop kabhi trigger nahi) + TP-side fixed design.
+  # Scan skip at coverage-check. Koi wiring nahi.
+
   # ==================== exp120: Tom Hougaard School Run Strategy ============
   # School Run (tradertom.com) — ZERO bakes, COVERED-REFERENCE reject.
   # Strategy: reference candle (DAX 09:15-09:30 CET open range) mark karo;

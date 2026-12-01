@@ -248,6 +248,10 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Bombing Bulls 15m-ORB (exp121): COVERED-REFERENCE reject — close-
+  confirmation ORB = exp106 ka exact ORB (3/3 par +1273.88 monster),
+  exp111 full mapping (ORB_early n=23), or_break_mult 1.5x already baked,
+  SL/R:R exp105 exact no-op.
 - Tom Hougaard School Run (exp120): COVERED-REFERENCE reject — reference-
   candle breakout = ORB (exp106 monster-leverage, exp111 no-op), range-break
   sizing = or_break_mult 1.5x ALREADY BAKED, Anti = sweep family 4x,
