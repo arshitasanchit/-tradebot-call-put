@@ -1,8 +1,8 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 128,
-  "next_exp": 129,
-  "last_round_name": "BOOK ERA START - Book 1 'Mark Douglas - Trading in the Zone' (books/titz_fulltext.txt, 143 pages) fully read; BOOK-TEST PROTOCOL fixed: har book page 1 se last tak clean test hogi, old experiments/rules beech me NAHI aayenge (baseline vs book-mode, sirf book rule difference). EDIT-1 (p135-136 scale-out thirds): implemented (scaleout_gain_pct, disabled default), safety EXACT baseline + 110 tests, 60d net -347.81, 4y chunks net -439.91 -> REJECT. EDIT-2 (p87-90 risk pre-definition, planned_risk_cap_pct): implemented (disabled default), safety EXACT + 110 tests; 60d: 10%->+2064.80, 15%->+3272.39, 20%->+4443.47 (sab worse, dd bhi better nahi); 4y 10-chunk RCAP15: 352 trades +2795.73 6/10 positive vs baseline 351/+4962.50/6-10 -> -2166.77 WORSE -> REJECT. Book 1 ka engine-relevant rule dono REJECT; 'take every edge/big sample' inherent hai, daily-trend gate pehle se hai. Zero bakes, zero dhakosla.",
+  "last_exp": 129,
+  "next_exp": 130,
+  "last_round_name": "BOOK ERA - Book 2 'Market Wizards' (Schwager, Bookey ed. 230 pages) fully read, PAGE-COVERAGE AUDIT done. EDIT-3 (ch7 drawdown size-reduction: equity-peak dd-th -> size x mult, risk.py disabled default): safety EXACT + 110 tests; 60d EXACT baseline (0 fires - cash-dd < 5% kabhi nahi); 4y 10-chunk with REAL rerun baseline (351 tr +4962.50 6/10 maxdd -1727.25): best variant th5/m0.5 -> +5118.56 (+156) but 5/10 chunks = FAIL fixed bake-bar (6/10+ required), th10/m0.5 +4788.64 worse, th5/m0.75 +4936.08 worse -> REJECT. Book 2 baaki rules: 1% Hite cap = EDIT-2 family REJECT; scale-in/out = EDIT-1 family REJECT; stop-before-entry/conviction-sizing/patience/anti-overfit = engine inherent; market-response/off-the-hook = no-data/human N/A. ZERO bakes. HONEST CORRECTION: pehli comparison me per-chunk baseline hand-written galat tha - REAL baseline chunks rerun karke authoritative numbers use hue (BASE4Y_01..10).",
   "last_round_commit": "SEE GIT LOG (undo+redo round-close commit)",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
@@ -20,9 +20,9 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "BOOK ERA: agla book PDF do (protocol fixed - page 1..last sab read, har book rule clean test, old experiments beech me nahi). Fresh-chat resume: harness/STATE.json -> RESTORE.md -> JOURNEY.md -> CHECKPOINT.md -> harness/README.md",
+  "next_action": "BOOK ERA: agla book PDF do (protocol: page 1..last full read + PAGE-COVERAGE AUDIT mandatory, har rule clean test 60d+4y dono pe, old experiments beech me nahi). Fresh-chat resume: harness/STATE.json -> RESTORE.md -> JOURNEY.md -> CHECKPOINT.md",
   "pending_user": [
-    "Agla BOOK PDF (Book 2)",
+    "Agla BOOK PDF (Book 3)",
     "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)",
     "APK build (user machine) - parked"
   ],

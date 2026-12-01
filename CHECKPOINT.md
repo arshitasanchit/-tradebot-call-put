@@ -808,3 +808,46 @@ mechanical rules follow karta hai.
 - p138-143: exercise wrap-up + index — no rules.
 RESULT: har page account me hai. Engine-relevant mechanical rules = EDIT-1, EDIT-2
 (both tested, both rejected), baaki sab psychology ya engine-inherent. Zero misses.
+
+## BOOK ERA (exp129) — Book 2: Jack Schwager, "Market Wizards" (Bookey ed., 230 pages)
+
+**PAGE-COVERAGE AUDIT (full sweep, 230/230 pages):**
+- p1-7: Bookey front matter/ToC — N/A. p8-90: 23 chapter summaries (failure-not-
+  predictive, no-single-methodology, personality-fit, need-for-edge, hard-work,
+  effortlessness, drawdown-coping, risk-management, discipline, independence,
+  confidence, losing-part-of-game, patience, no-loyalty, size-matters, uncomfortable-
+  thing, emotions, dynamic-vs-static, market-response, value-of-mistakes,
+  implementation-vs-idea, off-the-hook, love-of-endeavor). p92-120: quotes per chapter.
+  p122-205: Q&A per chapter. p207-229: quiz/true-false. p230: blank.
+- Engine-relevant mechanical rules found:
+  1. **Ch7 drawdown size-reduction (PTJ/Seykota/Schwartz/McKay)** — EDIT-3, TESTED
+     (see below)
+  2. Ch8 Larry Hite 1%-risk cap — EDIT-2 family, ALREADY TESTED/REJECT (exp128 +
+     exp109 curve; 1% < 2% cap by documented monotonicity, strictly worse)
+  3. Ch8 "decide exit before entry" / O'Shea stop logic — engine stop_loss_pct
+     pre-defined per trade = INHERENT
+  4. Ch15 bet-more-on-conviction (Thorp/Marcus 5-6x) — boost mults (bullseye 5x
+     etc.) = INHERENT; "undertrade half" = risk-cap family REJECT
+  5. Ch18 scaling in/out — Book 1 EDIT-1 family, ALREADY TESTED/REJECT
+  6. Ch13 patience/selectivity — 26-trade/352-trade windows = selective already;
+     engine takes only confluence-fires = INHERENT
+  7. Ch19 market-response/news — no news data = N/A
+  8. Ch22 "off the hook" — discretionary position-holding, human rule = N/A
+  9. Ch16 over-optimization warning — 4y chunk-audit practice = INHERENT
+  10. Rest (ch1-6, 9-12, 14, 17, 20, 21, 23) — psychology/mindset, zero mechanical
+      rules = N/A
+
+**EDIT-3 — Drawdown size-reduction (ch7):** balance equity-peak se dd_th% niche ->
+size x mult (`drawdown_size_dd_th_pct`/`drawdown_size_mult` risk.py, disabled default
+0.0). Safety EXACT +5598.75, 110/110 tests. 60d: EXACT baseline at 5/10/15% (rule
+never fires — realized losses tiny, cash-dd < 5%). 4y 10-chunk REAL baseline rerun
+(authoritative): BASE 351 tr +4962.50 6/10 maxdd -1727.25. Variants: th5/m0.5 ->
++5118.56 (+156.06) BUT 5/10 chunks (FAIL bar), 4 chunks worse; th10/m0.5 -> +4788.64
+worse; th5/m0.75 -> +4936.08 worse. **VERDICT: REJECT per fixed bake-bar step 9
+(6/10+ required, best 5/10; +156 within chunk-sum noise).** Code stays disabled.
+NOTE: ek galti pakdi gayi aur theek ki — pehli comparison me per-chunk baseline
+hand-written galat numbers se hui; REAL baseline chunks rerun karke authoritative
+numbers hi use hue (BASE4Y_01..10).
+
+**Book 2 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / 110 tests; 4y chunked: 351 trades / +4962.50 / 34.5% / 6/10

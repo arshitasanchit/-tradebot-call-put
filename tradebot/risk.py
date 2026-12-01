@@ -67,7 +67,8 @@ class RiskManager:
 
 
 class AdaptiveRiskManager(RiskManager):
-    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0, tpo_single_mult: float = 1.0, tight_cross_mult: float = 1.0, crowd_rush_mult: float = 1.0, gap_dn_mult: float = 1.0, gas_ignite_mult: float = 1.0, flash_sale_mult: float = 1.0, monopoly_mult: float = 1.0, ghost_mult: float = 1.0, streak_mult: float = 1.0, secret_mult: float = 1.0, bullseye_mult: float = 1.0, pd_break_mult: float = 1.0, poc_mult: float = 1.0, liq_mult: float = 1.0, pd_deep_mult: float = 1.0, htf_sweep_mult: float = 1.0, lvn_stack_mult: float = 1.0, stretch_mult: float = 1.0, fvg15_mult: float = 1.0, h4_align_mult: float = 1.0, doji_mult: float = 1.0, no_csd_mult: float = 1.0, planned_risk_cap_pct: float = 0.0):
+    def __init__(self, config: RiskConfig, strategy, adx_lo_th: float = 25.0, adx_hi_th: float = 30.0, lo_mult: float = 0.5, hi_mult: float = 2.0, after_loss_mult: float = 1.0, event_day_mult: float = 1.0, vol_rising_mult: float = 1.0, vol_dry_mult: float = 1.0, or_break_mult: float = 1.0, range_middle_mult: float = 1.0, chop_mult: float = 1.0, bos_mult: float = 1.0, breadth_strong_mult: float = 1.0, dead_zone_mult: float = 1.0, high_vol_mult: float = 1.0, round_near_mult: float = 1.0, consec_loss_mult: float = 1.0, consec_loss_th: int = 2, crook_up_mult: float = 1.0, operator_mult: float = 1.0, gamma_expiry_mult: float = 1.0, delta_fade_mult: float = 1.0, va_breakout_mult: float = 1.0, tpo_single_mult: float = 1.0, tight_cross_mult: float = 1.0, crowd_rush_mult: float = 1.0, gap_dn_mult: float = 1.0, gas_ignite_mult: float = 1.0, flash_sale_mult: float = 1.0, monopoly_mult: float = 1.0, ghost_mult: float = 1.0, streak_mult: float = 1.0, secret_mult: float = 1.0, bullseye_mult: float = 1.0, pd_break_mult: float = 1.0, poc_mult: float = 1.0, liq_mult: float = 1.0, pd_deep_mult: float = 1.0, htf_sweep_mult: float = 1.0, lvn_stack_mult: float = 1.0, stretch_mult: float = 1.0, fvg15_mult: float = 1.0, h4_align_mult: float = 1.0, doji_mult: float = 1.0, no_csd_mult: float = 1.0, planned_risk_cap_pct: float = 0.0,
+                 drawdown_size_dd_th_pct: float = 0.0, drawdown_size_mult: float = 0.5):
         super().__init__(config)
         self._strategy = strategy
         self.adx_lo_th = adx_lo_th
@@ -109,6 +110,12 @@ class AdaptiveRiskManager(RiskManager):
         # BOOK EDIT-2 (Trading in the Zone p87-90 risk pre-definition): planned-risk
         # cap — qty capped so planned risk per trade <= cap% of balance. 0.0 = disabled.
         self.planned_risk_cap_pct = planned_risk_cap_pct
+        # BOOK2 EDIT-3 (Market Wizards ch7 "reduce size in drawdown" — PTJ/Seykota/
+        # Schwartz): jab balance equity-peak se >= dd_th% niche ho, size ko mult se
+        # scale karo. dd_th_pct 0.0 = disabled.
+        self.drawdown_size_dd_th_pct = drawdown_size_dd_th_pct
+        self.drawdown_size_mult = drawdown_size_mult
+        self._equity_peak = None
         self.pd_break_mult = pd_break_mult
         self.poc_mult = poc_mult
         self.liq_mult = liq_mult
@@ -214,6 +221,14 @@ class AdaptiveRiskManager(RiskManager):
             base = max(1, int(base * self.fvg15_mult))
         if self.h4_align_mult != 1.0 and getattr(self._strategy, "h4_align", False):
             base = max(1, int(base * self.h4_align_mult))
+        # BOOK2 EDIT-3 drawdown size-reduction (equity-peak tracking)
+        if self.drawdown_size_dd_th_pct > 0 and balance is not None:
+            if self._equity_peak is None or balance > self._equity_peak:
+                self._equity_peak = balance
+            if self._equity_peak and self._equity_peak > 0:
+                dd_pct = (self._equity_peak - balance) / self._equity_peak * 100.0
+                if dd_pct >= self.drawdown_size_dd_th_pct:
+                    base = max(1, int(base * self.drawdown_size_mult))
         # BOOK EDIT-2 planned-risk cap (applies AFTER all boosts, BEFORE affordability)
         if self.planned_risk_cap_pct > 0:
             cap_balance = balance if balance is not None else self.config.capital

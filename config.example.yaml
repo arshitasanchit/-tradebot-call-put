@@ -994,3 +994,19 @@ alpaca:
 # Zero bakes from Book 1. Baseline UNCHANGED:
 #   60d: 26 trades +5598.75 / 69.2% WR / -17.19 dd / 32 bakes (30 active) / 110 tests
 #   4y chunks: 351 trades +4962.50 / 34.5% WR / 6/10 positive
+
+# ============================================================
+# BOOK ERA (exp129) - Book 2: "Market Wizards" (Jack Schwager)
+# ============================================================
+# EDIT-3 drawdown size-reduction (ch7 PTJ/Seykota/Schwartz) - REJECTED, disabled:
+#   balance equity-peak se dd_th% niche -> qty x mult.
+#   60d: EXACT baseline (0 fires); 4y: best variant +5118.56 (+156) but 5/10
+#   chunks positive (FAIL fixed bar 6/10+), 2 of 3 variants worse.
+# drawdown_size_dd_th_pct: 0.0   # 0=disabled (reject); tested 5.0/10.0
+# drawdown_size_mult: 0.5        # tested 0.5/0.75
+# Book 2 remaining rules: 1% Hite cap = EDIT-2 family REJECT; scale-in/out =
+# Book 1 EDIT-1 family REJECT; stop-before-entry/conviction-sizing/patience/
+# anti-overfit = engine INHERENT; market-response/off-the-hook = no data/human N/A.
+# Zero bakes from Book 2. Baseline UNCHANGED:
+#   60d: 26 trades +5598.75 / 69.2% WR / -17.19 dd / 32 bakes (30 active) / 110 tests
+#   4y chunks: 351 trades +4962.50 / 34.5% WR / 6/10 positive
