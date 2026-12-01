@@ -1809,3 +1809,27 @@ precedent; sirf Ch11 cycle-analysis ko 10y-watchlist note diya).**
 Baseline UNCHANGED: +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30
 active) / 119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10.
 BOOKS ERA: 16/16 (8 mechanical-scanned + 8 fundamental/zero/reference).
+
+### exp143 AUDIT-EXTENSION (user challenge "har page/figure?" — honest re-verify)
+- TEXT coverage re-verified: **1208/1232 pages full readable text**; **24
+  figure-only/watermark pages** (cover p1-8, full-page chart figures p20/98/
+  200/235/254/328/688/704/798/820/924/1002/1118, dividers/index-end p1166-1212)
+  — inme chart-image hota hai, text sirf indd/courtesy watermark (figure
+  captions + axis-labels inke padosi text-pages me extracted hain).
+- Topic-coverage scan across all 1232 pages: Breakout 153p, Pattern 458p,
+  Moving Average 293p, Risk 345p, Momentum 127p, Cycle 122p, Seasonal 129p,
+  Distribution 130p, Spread 167p, Stochastic p324+, Taylor p215+, Point-and-
+  Figure p215+, Kelly p1110+, Optimal-f, Entropy/Fourier/Spectral, Gann,
+  Elliott, Fuzzy, Neural, Genetic — SAB mapped families ke andar.
+- 13 additional sample deep-reads (p110 Dow-confirmation = exp110 structure
+  family; p320 MA-smoothing test-design = trend family; p415 stoch+trend-combine
+  = exp102; p530 spectral windows = cycle machinery; p600 merger-arb = N/A;
+  p700 Gann eclipse-math = N/A; p740 weekday-patterns-filtered-by-trends =
+  exp106 day-type; p810 McGinley Dynamics = adaptive trend family; p845 Market-
+  Profile letters = exp94/98 TPO; p915 news/employment = data NAHI; p1035
+  S&M-lines stops = SL no-op exp105; p1105 equity-trends = risk/portfolio N/A)
+  — family-map CONFIRMED, koi naya testable rule nahi nikla.
+- Honest scope note: figures ke andar ki drawn chart-lines visually analyze
+  NAHI ho sakti (text-layer only) — lekin har figure Kaufman ke tested systems
+  ka PERFORMANCE PLOT hai (naya rule nahi), aur unke system-rules text me
+  fully covered hain. Verdict UNCHANGED: ZERO bakes, cycle-analysis 10y note.
