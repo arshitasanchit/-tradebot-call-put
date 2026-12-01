@@ -2324,3 +2324,37 @@ ya closed families hain ya INVERTED nikle hain. Highest-value pending:
 10y backtest (32 bakes validate + 10y watchlist: doji n=5, no-CSD n=10,
 Z_sup n=2, displacement PUT, DIV_bull_call n=2, OP_below n=6, PMA_dn_anti
 4y-8/10, cycle-timing exp143, EMT-SHORT n=18).
+
+## exp152 — VIDEO: "How To Trade PROP FIRMS and EASILY Get PAID" (tokennq, 16:51) — REFERENCE-REJECT, ZERO bakes
+
+**Transcript full-read** (yt-dlp auto-subs en, 19.2k chars — pehli baar yt-dlp
+subtitle pipeline use hui, YouTube page-fetch transcript nahi deta tha).
+
+**Content**: prop-firm guide — NO trading signal rules at all. Covers: (1)
+funded-account firms Lucid Flex / Blue Guardian / MFFU Builder / Alpha Funded
+Instant; (2) evaluation rules (50K: $3K target, $2K max loss, EOD drawdown,
+daily loss limit $1200 optional); (3) payout rules (5 winning days >$150-250,
+consistency 0-50%, 80% split); (4) scaling across firms (max 5 accounts);
+(5) risk plan: beginners 1% risk ($500-750/trade on 50K), daily loss limit
+ON jab tak consistent payouts nahi; experienced: evaluation me bada risk
+($1500 on 2 A+ setups) to pass fast, funded me 1%.
+
+**Family-map:**
+- Koi entry/exit signal rule NAHI — chart pe koi mechanical concept discuss
+  hi nahi hota → scan ka subject hai hi nahi
+- Risk plan (1% per trade, daily loss limits, consistency discipline) =
+  position-sizing family exp109 (planned risk-cap REJECT) + exp105 INHERENT
+- "Evaluation me bada risk, funded me chhota" = prop-firm evaluation META
+  (business model optimization), signal edge nahi; exp109 ke opposite bhi —
+  humara engine sizing fixed hai aur risk-cap rejects documented
+- Prop firms = deployment-instrument choice, engine change NAHI
+
+**VERDICT: REFERENCE-REJECT — zero scans, zero bakes, no wiring.** User ke
+liye note: real-money Stage-A parked hai (SEBI 2025 algo approval) — prop
+firms ek ALTERNATIVE deployment path ho sakte hain, par wo user ka decision
+hai, engine/rules change nahi karta.
+
+Baseline UNCHANGED (verified exp151 me): +5598.75 / 69.2% / -17.19 / 26
+trades / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10. VIDEO ERA
+21/21. TOOL-NOTE: yt-dlp auto-sub pipeline ab house-standard hai video
+URLs ke liye (URL do → transcript nikal ke full-read hota hai).
