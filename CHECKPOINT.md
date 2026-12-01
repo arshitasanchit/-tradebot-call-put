@@ -1375,3 +1375,84 @@ testable mechanical rule NAHI:**
 **Book 10 ZERO bakes (zero testable new rules). Baseline UNCHANGED:** +5598.75 /
 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked:
 351 trades +4962.50 34.5% 6/10. BOOKS ERA: 10/10 COMPLETE.
+
+---
+
+## BOOK 11 — "A Random Walk Down Wall Street" (Burton Malkiel, 426p) — exp138
+
+User diya `DOC-20261129-WA0005.pdf` → pypdf first-pages se identify: **Burton Malkiel,
+"A Random Walk Down Wall Street" (12th ed., 426p)**. Copied `books/random_walk.pdf`,
+extracted `books/random_walk_fulltext.txt` (===PAGE N=== markers, 426 pages, ~758k chars).
+
+**PAGE-COVERAGE AUDIT: 426/426 pages** (contiguous, ZERO gaps p1-p426). Near-empty pages
+sirf 7: p1 (blank), p3 (dedication), p17 (part-divider), p73 (blank), p167 (part-divider),
+p346 (blank), p395 (acknowledgments-divider). Page-map (first-2-lines per page) all 426
+pages generated + rule-relevant chapters deep-read + remaining chapters spot-read:
+
+- TOC p4-12; Preface p13-16; Part One p17-98 (Ch1 firm-foundation vs castle-in-the-air
+  p18-28, Ch2 madness-of-crowds/bubbles: tulip/South-Sea/1929 p29-46, Ch3 60s
+  conglomerate/Nifty-Fifty/biotech p47-65, Ch4 internet/housing/bitcoin bubbles p66-98)
+- Part Two p99-166 (Ch5 technical-vs-fundamental p100-122, **Ch6 TA & random-walk
+  p123-143 DEEP-READ**, Ch7 fundamental-analysis-fails p144-166)
+- Part Three p167-266 (Ch8 MPT p168-189, Ch9 beta/CAPM/APT p190-208, **Ch10 behavioral
+  p209-237 DEEP-READ**, Ch11 smart-beta/risk-parity p238-266 spot+deep)
+- Part Four p267-385 (Ch12 fitness-manual p268-305, Ch13 handicapping p306-325,
+  Ch14 life-cycle p326-355, Ch15 three-giant-steps/index-funds p356-385)
+- Epilogue p382-385, Address Book p386-394, Acknowledgments p395-397, Index p398-424,
+  copyright p425-426.
+
+**Deep-read evidence (Ch6, p126-134):** momentum short-term exist karta hai par
+"momentum crashes", trend-following ke liye enough persistence NAHI; coin-toss chart
+experiment — random data me head-and-shoulders/triple-top dikhte hain; weak-form EMH.
+**Elaborate systems ALL FAIL per Malkiel:** Filter system (buy +5% off low / sell -5%
+off high) "cannot consistently beat buy-and-hold"; Dow theory (resistance/support
+breakout) "signals have no significance"; relative-strength "not useful after costs";
+price-volume systems "no information"; 548-stock 32-pattern computer study — bearish
+patterns ke baad POSITIVE returns (contrarian). **Ch10 (p231-237):** avoid herd behavior,
+avoid overtrading ("frequent traders invariably earn lower returns"), sell losers not
+winners, market-timing penalty. **Ch11 (p244-248):** momentum = last-12-months factor,
+months/years horizon, "sharp reversals" after long runs; factor premiums attenuate after
+publicity. **Ch13 (p307-325):** long-run returns = dividend-yield + earnings-growth +
+P/E-change; initial market CAPE predicts ~decade-horizon returns only — "if your
+investment period is less than a decade, no one can predict returns with accuracy."
+
+**Family-map — book mein SPY-5m-options engine ke liye koi naya testable mechanical
+rule NAHI; Malkiel ke apne TA-rejections humari accumulated rejects se ALIGN hain:**
+- Filter systems (±% channel on price) ≈ blocking/entry-filter family — exp102 KE
+  LESSON: scan-side blocking estimates LIE, engine trajectory cascade; filter+Dow+RS
+  teeno Malkiel khud FAIL bolta hai — testing = dhakosla, book ka claim hi reject hai.
+- Dow theory resistance/support breakout ≈ structure/SMC family (exp110 SMC masterclass
+  REJECT, sweeps exp95/96/108 CLOSED).
+- Relative-strength/direction gates ≈ EMA/DI/ADX-regime family (exp106 EMA INVERTED,
+  exp132 ADX INVERTED, exp130 regime REJECT) — engine ka edge range/mean-reversion hai.
+- Chart patterns ≈ candlestick-pattern family CANONICALLY CLOSED till 10y (exp133);
+  Malkiel ka computer-study contrarian result humare inversions se match.
+- Price-volume systems ≈ order-flow/volume family (exp94 order-flow bug-catch, exp98
+  volume-delta REJECT).
+- Short-term momentum claim ("slightly more likely followed by increases") + "momentum
+  crashes" = direction-gate family — humare data me ye INVERTED nikla hai (bot edge
+  range-reversion), aur Malkiel khud persistence insufficient bolta hai — koi new
+  mechanical trigger nahi.
+- Behavioral rules (avoid herding/overtrading, sell losers, journaling) = human-
+  discipline rules — bot INHERENTLY pass karta hai (exp105 precedent: revenge n=0,
+  2-loss days n=0, max 2 trades/day, SL never triggers).
+- MPT/CAPM/beta/APT/Sharpe (Ch8-9) = long-horizon portfolio-construction theory — N/A
+  asset class + timeframe for SPY-5m options scalper.
+- Smart-beta factors value/size/momentum/low-beta + risk-parity (Ch11) = cross-sectional
+  stock-picking factors, monthly/annual horizon — N/A (single-asset SPY index options).
+- Ch12 fitness (savings/insurance/tax/529/IRA), Ch14 life-cycle (dollar-cost averaging,
+  rebalancing, withdrawal rates), Ch15 index funds = personal-finance portfolio guide —
+  N/A engine domain.
+- Ch13 handicapping = decade-horizon return forecasting (CAPE, dividend yield) — book
+  khud kehta hai <decade predictable nahi — N/A intraday.
+
+**Book 11 ZERO bakes (zero testable new rules), no scan — koi testable mechanical
+rule exist nahi karta (exp136/137 precedent). Baseline UNCHANGED:** +5598.75 / 69.2% /
+-17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades
++4962.50 WR 34.5% 6/10. BOOKS ERA: 11/11 COMPLETE.
+
+**IMAANDARI NOTE:** book "philosophy/index-fund" genre hai — jaisa exp137 ke baad
+user ko bataya tha, fundamental/philosophy books se ZERO bake niklega, kyunki unme
+5m-bar mechanical trigger hi nahi hota. Malkiel ka apna thesis hai ki SAARE technical
+systems fail karte hain — ye humari 100+ honest rejects se consistent hai. Agla
+mechanical/technical input (video/screenshot/concept) ya naya book = exp139.

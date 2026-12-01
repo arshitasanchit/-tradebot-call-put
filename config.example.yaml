@@ -1152,3 +1152,28 @@ alpaca:
   # Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
   # BOOKS ERA 10/10 COMPLETE.
   # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp138: Book 11 'A Random Walk Down Wall
+  # Street' (Burton Malkiel, 426p) ===================================
+  # 426/426 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md, zero gaps).
+  # Book INDEX-FUND / PHILOSOPHY / long-horizon portfolio book hai.
+  # Malkiel khud SAARE technical systems FAIL declare karta hai (Ch6):
+  #   filter systems  = blocking family (exp102: scan-side blocking LIE)
+  #   Dow theory      = structure/SMC family (exp110, sweeps exp95/96/108)
+  #   relative-strength = direction-gate family (exp106/130/132 INVERTED)
+  #   chart patterns  = candlestick family CLOSED till 10y (exp133);
+  #                     Malkiel ka 548-stock study contrarian result =
+  #                     humare inversions se ALIGN
+  #   price-volume    = order-flow family (exp94/98 REJECT)
+  # Behavioral (avoid herding/overtrading) = bot INHERENT (exp105: revenge
+  # n=0, 2-loss days n=0, max 2 trades/day). MPT/CAPM/beta/Sharpe (Ch8-9),
+  # smart-beta factors + risk-parity (Ch11), fitness manual (Ch12),
+  # decade-horizon CAPE handicapping (Ch13), life-cycle/DCA (Ch14), index
+  # funds (Ch15) = portfolio/personal-finance philosophy — N/A asset class
+  # + timeframe for SPY-5m options scalper, koi 5m-bar mechanical trigger
+  # nahi.
+  # ZERO bakes, ZERO wiring, no scan (koi testable rule exist nahi karta;
+  # exp136/137 precedent). Baseline UNCHANGED +5598.75 / 69.2% / -17.19 /
+  # 32 bakes (30 active) / 119 tests; 4y +4962.50 34.5% 6/10.
+  # BOOKS ERA 11/11 COMPLETE.
+  # ------------------------------------------------------------------
