@@ -1843,3 +1843,55 @@ Following' 5th ed (Covel, exp142)**. House rule: duplicate re-test NAHI,
 reference-reject, no exp number spent. exp142 record complete (coverage 161/161,
 GRAB fade-box REJECT all configs, zero bakes). No exp144 assigned — agla naya
 book/concept exp144 hoga. Baseline UNCHANGED +5598.75/69.2%/-17.19.
+
+## BOOK 17 — "The Art & Science of Technical Analysis" (Adam Grimes, 663p) — exp144
+
+User diya `DOC-20261129-WA0012.pdf` → identify: **"The Art & Science of
+Technical Analysis: Market Structure, Price Action, and Trading Strategies"
+(Adam Grimes, Wiley, 663p calibre conversion)** — MECHANICAL/technical book
+with 8 concrete trading templates. Copied `books/grimes_technical_analysis.pdf`,
+extracted `books/grimes_technical_analysis_fulltext.txt` (663/663, 1.0M chars).
+DUPLICATE CHECK: library me Grimes nahi — NEW BOOK ✓.
+
+**PAGE-COVERAGE AUDIT: 663/663 pages** (zero extract-fails; TOC p2-6 mapped;
+section-locate + DEEP-READS: Ch6 templates p220-257 + failure-test theory
+p193-194 + trend-terminations p218 + parabolic-climax Ch10 p454-455).
+Structure: Part I foundation (Ch1 edge, Ch2 Wyckoff cycle + four trades);
+Part II market structure (Ch3 trends/pullbacks, Ch4 ranges, Ch5 momentum);
+Part III strategies (Ch6 eight templates: FAILURE TEST, PULLBACK-S/R,
+PULLBACK-lower-TF, BREAKOUT, complex pullbacks, THE ANTI, BREAKOUTS-before/
+after, + examples; Ch7 tools; Ch8 trade management; Ch9 risk; Ch10 examples
+incl. parabolic climaxes); Part IV (Ch11 trader psychology, Ch12 process;
+Appendix A primer, B MA/MACD).
+
+**Family-map — Grimes ke saare 8 templates + structure concepts humari
+closed/rejected families me map hote hain:**
+- FAILURE TEST (trade beyond level, immediate reversal, close back inside) =
+  sweep/liquidity family — exp95, exp96, exp108 me 3x REJECT (third sweep-
+  family rejection documented). Grimes ka apne "stop-cluster probe + trap"
+  logic = exp110 SMC INVERTED wala hi mechanism.
+- PULLBACK continuation (flags/pennants "functionally same") = trend/
+  direction family INVERTED (exp106/110/130/132) + chart-pattern CLOSED
+  (exp133); Grimes khud: intraday index products 3+ legs trend karte hi nahi
+  = humare range-edge ka independent confirmation.
+- PULLBACK lower-TF entry = MTF family exp97/100 REJECT.
+- BREAKOUT (before/on/after entry) + complex pullbacks + breakouts-in-base =
+  breakout family exp106/111/121/140/142 REJECT.
+- THE ANTI (Raschke credit: first-pullback-after-trend-change, stochastic
+  two-timeframe momentum slope) = exp102 Stoch-RSI REJECT (engine-verified
+  cascade) + MTF exp97/100 + direction-gate INVERTED.
+- PARABOLIC CLIMAX: Grimes explicit "do not enter within the climax" — uska
+  preferred entry = failure test on retest (= sweep CLOSED) ya Anti setup
+  (= exp102). Climax-fade as standalone book rule exist nahi karta.
+- Momentum divergence (trend-termination requirement) = humare 10y-watchlist
+  me already (DIV_bull_call exp112, n=2 monster-free) — naya rule nahi.
+- Ch2 Wyckoff accumulation/distribution = exp94/96; Ch9 risk/position-sizing =
+  exp109; Ch12 psychology/process = exp105 INHERENT; Appendix MA/MACD = trend
+  family; Ch7 tools = momentum/exp102.
+
+**Book 17 ZERO bakes (zero genuinely-new testable mechanical rules — saare
+8 templates closed/rejected families me map; Grimes ka quantitative framework
+humare accumulated rejects se ALIGN karta hai), no scan (exp136-143 precedent).**
+Baseline UNCHANGED: +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30
+active) / 119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10.
+BOOKS ERA: 17/17 (9 mechanical-scanned + 8 fundamental/zero/reference).
