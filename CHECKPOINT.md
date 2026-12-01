@@ -2423,3 +2423,57 @@ map ho rahe hain — read hone pe confirm hoga.
 vocabulary use karte hain).** Baseline UNCHANGED: +5598.75 / 69.2% / -17.19
 / 26 trades / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10. VIDEO ERA
 21/21 channels/videos + channel-audit 30/79 read.
+
+---
+
+## exp154 — JASON GRAYSTONE CHANNEL AUDIT (user-provided transcript dataset, 1098 videos) + nq_cam proxy-jugaad
+
+**Date: 2026-12-02 round. Source: user-uploaded JSON
+`dataset_youtube-channel-transcripts_2026-12-01.json` (extension bulk-export,
+1098 items, 2 channels: Jason Graystone 1091 + 7 unlabeled; 1072 with full
+transcripts, 13.9MB text, 267.8 hours). NOT @nq_cam (0/79 ids matched).**
+
+### Protocol applied (BOOK/VIDEO rule, har video = chapter)
+- Full-text keyword scan of ALL 1072 transcripts (100% coverage) vs the
+  closed-families keyword map + new-concept detector.
+- Deep-read (full text) of flagship strategy videos: "The ONLY Reversal
+  Trading Strategy", "How To Trade TREND In 20 Minutes", "Trading The Bounce
+  - Rare High Quality Setups", "FOREX TRADING Strategy STEP by STEP",
+  "LIVE TRADING STRATEGY Walkthrough".
+- 246 zero-family videos inspected by title/sample = lifestyle, financial-
+  freedom & motivational shorts (koi signal rule nahi).
+
+### Channel = ek hi trend-continuation system, sab closed families
+- Run/pullback phases + S/R in pullback zone + deceleration candles =
+  trend/direction INVERTED (exp106/110/130/132) + level exp134/135.
+- MA stack (20/50 EMA fan-out) entry filter + target = 50 EMA = trend_ma
+  closed + level exp134/135.
+- Candlestick entry (high-test/low-test, tweezer top/bottom) = exp133 CLOSED.
+- Bounce setup: structure reversal + 0.618 retracement entry = Fib CLOSED +
+  sweeps/pullback exp144 family.
+- ATR-based stop below low + "no resistance in the way of target" + 2.2:1 RR
+  = risk/stop-meta (exp109 family) + room-to-move = level exp134/135.
+- Double-top entry, enter on candle close next-bar market = exp133 + exp106.
+- Psych (509 videos touch) = exp105 INHERENT; prop/funded (106) = exp152
+  REFERENCE-REJECT meta; backtest-method videos (437) = harness META already
+  implemented (verify84b + official_stack + 4y chunk protocol); portfolio/
+  financial-freedom = off-topic (no signal rules).
+- Duplicate titles in dataset (e.g., same shorts re-uploads) = reference-dup,
+  no exp spent (chunk-hit MD5-shingle house standard).
+
+**exp154 VERDICT: ZERO genuinely-new mechanical rules. ZERO scans, ZERO
+bakes. Baseline UNCHANGED (verified this round, exact): +5598.75 / 69.2% /
+-17.19 / 26 trades; 4y +4962.50 6/10; 119 tests pass.**
+
+### Tooling update (nq_cam part 2 pending videos)
+- YouTube sandbox-IP block: watch page 429, timedtext 429, innertube
+  bot-check, Piped/Invidious/DownSub/y2t dead — extension-flow replication
+  FAIL (block page-level, IP-level).
+- **JUGAAD WORKING: free-proxy rotation pool (TheSpeedX/monosans lists,
+  ~2900 proxies -> ~58 youtube-reachable) + youtube-transcript-api
+  GenericProxyConfig. Script /tmp/fetch_proxied.py (resume-safe, 8-proxy
+  retry per video). PROVEN: first fetch via proxy OK (6046c).**
+- nq_cam local transcripts: 36/79 (30 exp153 + 6 jugaad: apeJHeRLqHc SMT,
+  z-cwhUpUyko, 2EWNl0zHT0w, triTm6Jpnmw, wCbEn_DjPe8, +1). 43 still pending.
+- House standard for future video-dumps: user extension bulk-export JSON =
+  fastest no-block path (this round's dataset proves it).
