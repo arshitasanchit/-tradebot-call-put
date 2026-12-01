@@ -15,8 +15,9 @@ me** (data, keys, APK, live-run, data-limitations — sab ek jagah).
    ```
 2. `pip install -r requirements.txt` (pytest included)
 3. Data restore:
-   - `python harness/setup_data.py --from-repo` (agar `harness/data/` populated hai — guaranteed same baseline)
-   - warna keys ke saath: `ALPACA_KEY_ID=... ALPACA_SECRET_KEY=... python harness/setup_data.py --fetch` (NAYA data — baseline shift ho sakta hai, step 4 zaroori)
+   - `python harness/setup_data.py --from-repo` (ab POPULATED hai, exp112 se — guaranteed same baseline)
+   - ya: `python harness/setup_data.py --fetch-yf` (yfinance — keys KI ZAROORAT NAHI)
+   - ya keys ke saath: `--fetch` (Alpaca; NAYA data — baseline shift ho sakta hai, step 4 zaroori)
 4. Baseline verify: `python harness/official_stack.py`
    - Expected (original data): `official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6`
    - Agar alag aaya (naya data): **ye naya official baseline hai** — CHECKPOINT.md me update karo, purane numbers se compare band
@@ -29,14 +30,19 @@ me** (data, keys, APK, live-run, data-limitations — sab ek jagah).
   `run(label, box_th, ign_th, mult, fl_th, fl_mult, mp_th, mp_mult, gh_mult, riskx=None, **fx)`.
   SAB baked mults `riskx` se aate hain, file me kuch hardcoded nahi.
 - `official_stack.py` — RX + BASE + `run_official()`. Ek command baseline.
-- `setup_data.py` — data re-setup (--from-repo ya --fetch)
-- `data/` — (agar populated) exact SPY 60d 5m csv + breadth json repo-copies
+- `setup_data.py` — data re-setup (--from-repo / --fetch-yf / --fetch)
+- `data/` — canonical SPY 60d 5m csv + breadth json repo-copies (exp112 se COMMITTED)
+- `STATE.json` — machine-readable current state (har round update)
+- `bootstrap.py` — fresh-chat ek-command auto-setup
+- `scan112.py` — exp112 ka scan (Fib + RSI divergence) — example ke liye rakha
 
 ## OFFICIAL STACK (exp107/exp110 ke baad, exact invocation)
 
 ```python
 from harness.official_stack import run_official, RX, BASE
-run_official()   # -> 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6
+run_official()   # -> 27 trades net +5458.55 win% 66.7 dd -89.88 boosted 6
+                 #    (exp112 se NAYA canonical baseline; purana +5598.75/-17.19
+                 #     historical; dd harness-units = pct x 100)
 ```
 
 ## Scan/verify house-gotchas (sab exps me seekhe gaye)

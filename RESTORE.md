@@ -10,8 +10,19 @@ gotchas harness/README.md me.)
 
 ## A. ABHI MISSING (restore ka intezaar)
 
-### A1. Harness DATA — `/tmp/spy_60d_5m.csv` + `/tmp/breadth_5m.json`  ⛔ SABSE ZAROORI
-- **Status:** KHO GAYA (sandbox reset). `harness/data/` khali hai (sirf README).
+### A1. Harness DATA — ✅ SOLVED (exp112 par)
+- **Status:** RESTORED — `harness/data/` me canonical copies COMMIT ho gayi
+  (spy_60d_5m.csv + breadth_5m.json, yfinance se fresh 60d fetch,
+  2026-09-04..11-30). Original /tmp data byte-identical wapas NAHI aayi thi
+  — isliye **NAYA OFFICIAL BASELINE: +5458.55 / 66.7% / -89.88 units /
+  27 trades** (purana +5598.75/-17.19 historical reference).
+- **Ab restore kaise:** `python harness/setup_data.py --from-repo`
+  (guaranteed same baseline) — ya re-fetch: `--fetch-yf` (yfinance, keys
+  nahi chahiye) / `--fetch` (Alpaca keys).
+- **Purana text (history):** original data KHO GAYA tha (sandbox reset);
+  baseline reproduce nahi hota tha jab tak yfinance-fallback mila.
+
+### A1-OLD. (archived — original state jab data missing tha)
 - **Asar:** official baseline (+5598.75) reproduce NAHI hota; engine verify
   nahi chalega; naya experiment nahi hoga.
 - **Restore raasta (best):**
@@ -95,11 +106,12 @@ Sandbox reset(s) me ye gaye aur inka kya hua:
 
 ## F. RESTORE PRIORITY ORDER (jab bhi kaam resume ho)
 
-1. Alpaca keys (user) → 2. `setup_data.py --fetch` → 3. `harness/data/`
-   COMMIT+PUSH (DATA DUTY) → 4. `python harness/official_stack.py` (naya ya
-   wahi baseline note karo) → 5. CHECKPOINT.md me official baseline update →
-   6. `pytest` (110 pass chahiye) → 7. 10y backtest pending → 8. normal
-   rounds (naya concept → OFFICIAL BAKE BAR).
+1. ~~Alpaca keys~~ (ab OPTIONAL — yfinance fallback hai) → 2. data check:
+   `python harness/bootstrap.py` (khud restore/kar deta hai) → 3. baseline
+   verify (`official_stack.py` — STATE.json se match) → 4. `pytest` (110
+   pass chahiye) → 5. normal rounds (naya concept → OFFICIAL BAKE BAR) →
+   6. 10y backtest ab bhi keys/intezaar pe pending.
+   ROUND-CLOSE RULE har round ke end me (CHECKPOINT.md).
 
 ---
 *Ye file har round ke baad update hoti hai agar koi naya gap khule ya band
