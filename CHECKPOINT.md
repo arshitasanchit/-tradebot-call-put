@@ -2013,3 +2013,77 @@ p94-95 (2%/daily-5% risk rules).
 WR 34.5% 6/10. BOOKS ERA: 19/19 (9 mechanical-scanned + 10 fundamental/zero/
 reference). NOTE: pehla image-based PDF — OCR pipeline (fitz+RapidOCR) ab
 proven, future scanned PDFs ke liye ready.
+
+## BOOK 20 — "The Subtle Art of Intraday Trading" (Indrazith Shantharaj, 170p) — exp147
+
+**Identity**: "The Subtle Art of Intraday Trading: A Handbook on How to Bank
+on Intraday Trading" — Indrazith Shantharaj (Notion Press 2021, calibre
+5.19.0, text-layer PDF). 170p, 162k chars. **TEESRI book same author**
+(Books 18/19/20). PDF: books/subtle_art_intraday.pdf + fulltext
+books/subtle_art_intraday_fulltext.txt (===PAGE N=== house format).
+
+**Duplicate check**: vs Book 18 = 0.8%, vs Book 19 = 1.5% → NEW ✓ (exp
+spent legitimately; keyword/page-map sanity confirms distinct book).
+
+**PAGE-COVERAGE AUDIT**: pypdf 170/170 pages, ZERO extract-fails, no-text
+only [1] (cover). Page-map: p2-11 front matter + TOC (p6-8); Ch1 p12-27
+(losing game); Ch2 p28-36 (stock selection via volume-spike screeners);
+Ch3 p37-59 (price levels: PDH/PDL/day-HL/swing-highs, balanced vs imbalanced
+open); Ch4 p60-72 (5 candlestick patterns: pin bar, engulfing, harami,
+hammer, doji); **Ch5 p73-108 (10 intraday systems with book's OWN 10-year
+Banknifty-futures backtest tables)**; Ch6 p109-115 (money management:
+% risk sizing, loss-recovery math, losing-streak formula ln(n)/ln(P)); Ch7
+p116-126 (psychology); Ch8 p127-136 (F&O general); Ch9 p137-156 (4 options
+strategies: futures-gap-hedge, credit spread, debit spread, short strangle
++25% SL rule, iron condor); Ch10 p157-170 (6 free tools list). Deep-reads:
+p74-108 full Ch5 (all 10 systems + result tables), p137-156 full Ch9,
+p37-46 Ch3, p60-64 Ch4, p109-118 Ch6/7.
+
+**Family-map — saara content humari closed/rejected families me:**
+- Ch5 System 1 (MA/Price crossover, EMA 63/82/100, 0.5% SL, EOD exit) +
+  System 2 (two-EMA crossover) = trend/direction family INVERTED
+  (exp106/110/130/132; Kaufman MA mapping exp143).
+- Ch5 System 3 (imbalanced open at PDH/PDL + 15-min acceptance + initiative
+  entry) = PDH/PDL level family (exp96) + day-type/open-action gates
+  (exp118/134 CLOSED) + Market-Profile balanced/imbalanced = TPO family
+  exp94/98.
+- Ch5 System 4 (ORB + wick-filter: breakout candle wick >10-20% of body =
+  reject) = ORB/breakout family (exp106 ORB monster-leverage, exp111/121/
+  140/142) + candlestick-wick CLOSED exp133. Book ITSELF admits p92: "Earlier
+  this system was giving good results. But it doesn't show good results in
+  the current market" = independent validation of humare breakout rejects.
+- Ch5 System 5 (Stochastics: long ABOVE 80, short below 20 — book's
+  'opposite' trend-continuation trick) = stochastic/momentum family exp102
+  CLOSED till 10y + direction INVERTED (exp106/110/130/132).
+- Ch5 System 6 (initiative FAILURE fade: open above PDH fails → short)
+  = sweep/liquidity fade 3x REJECT (exp95/96/108) + PDH/PDL levels CLOSED.
+- Ch5 System 7 (first 15-min candle breakout + RSI 60/40 filter) =
+  breakout family + RSI regime gate exp130/132 REJECT.
+- Ch5 System 8 (ABCD pattern: gap+volume spike A→rally B→pullback C→entry D,
+  trail above swing highs) = chart-pattern CLOSED exp133 + breakout family +
+  trail exp132.
+- Book's own 10y backtests (Banknifty futures): accuracy ~40-41%, PF
+  1.25-1.4, max DD 12-15% — PF<1.5 single-signal systems, humare bar se
+  neeche; aur ye 2-lot futures EOD systems hain, 0DTE-style option scalps
+  nahi.
+- Ch2 volume-spike stock screeners = selection for Indian cash stocks, SPY
+  single-underlying pe N/A + volume family (baked flags).
+- Ch3 price levels = level-formula CLOSED exp134/135.
+- Ch4 candlestick patterns = CLOSED exp133.
+- Ch6 % risk sizing + losing-streak formula = statistics/education, signal
+  rule nahi; position-sizing family exp109 REJECT.
+- Ch7 psychology = exp105 INHERENT.
+- Ch9 4 options strategies (futures gap-hedge, credit/debit spreads, short
+  strangle +25% SL, iron condor) = MULTI-LEG instrument structures, signal
+  edge nahi — humara PaperBroker single-leg SPY options model pe N/A
+  (PaperBroker.buy_option REPLACES position — exp140 lesson; multi-leg
+  spread P&L modeling = harness change without signal edge).
+- Ch8 F&O general + Ch10 free-tools list = educational/N-A.
+
+**Book 20 ZERO bakes (zero genuinely-new testable mechanical rules), no scan
+(exp136-146 precedent). Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 /
+26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50
+WR 34.5% 6/10. BOOKS ERA: 20/20 (9 mechanical-scanned + 11 fundamental/zero/
+reference). Author-note: Shantharaj ke 3 books (18/19/20) me saara mechanical
+content overlapping-closed-families hai; ye 20th book ke baad same-author
+books par bhi duplicate-style content-check pehle hi ho chuka hai.

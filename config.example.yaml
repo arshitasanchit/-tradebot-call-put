@@ -1390,3 +1390,31 @@ alpaca:
   # 6/10. BOOKS ERA 19/19. OCR pipeline proven for future scanned
   # PDFs.
   # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp147: Book 20 'The Subtle Art of
+  # Intraday Trading' (Indrazith Shantharaj, 2021, 170p) =============
+  # 3rd book same author; text-layer PDF, 170/170 pages ZERO fails.
+  # Duplicate check: 0.8% vs B18, 1.5% vs B19 = NEW. Page-map +
+  # deep-reads Ch5 (10 systems, book's own 10y Banknifty backtests
+  # ~41% acc / PF 1.25-1.4) + Ch9 (4 options strategies). Family-map:
+  #   MA/EMA crossovers = trend INVERTED exp106/110/130/132
+  #   imbalanced open PDH/PDL + acceptance = levels exp96/exp134 +
+  #     day-type CLOSED exp118/134 + TPO exp94/98
+  #   ORB + wick>10-20%-of-body filter = breakout family
+  #     exp106/111/121/140/142 + wick CLOSED exp133 (book itself:
+  #     ORB 'doesn't show good results in current market' p92)
+  #   Stochastics long>80 trend-continuation = exp102 CLOSED +
+  #     direction INVERTED
+  #   initiative-failure fade = sweep 3x REJECT exp95/96/108
+  #   first-candle breakout + RSI 60/40 = breakout + regime
+  #     exp130/132 REJECT
+  #   ABCD pattern + trail = pattern CLOSED exp133 + breakout +
+  #     trail exp132
+  #   % risk sizing + streak formula = exp109; psychology = exp105
+  #   credit/debit spreads, short strangle, iron condor = MULTI-LEG
+  #     instrument structures, signal edge nahi, single-leg SPY
+  #     PaperBroker pe N/A
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 20/20.
+  # ------------------------------------------------------------------
