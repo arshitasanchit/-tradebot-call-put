@@ -39,13 +39,22 @@ Round teeno ke bina ADHOORA hai:
 
 ## 2. OFFICIAL BAKE BAR (naye concept par — CHECKPOINT.md me full text)
 
-8 steps, koi skip nahi: scan full official stack par (n/WR/net/avg + pnl
+9 steps, koi skip nahi: scan full official stack par (n/WR/net/avg + pnl
 lists + monster-check) → direction-split (dono direction win =
 volatility-magnet reject) → **engine verify MANDATORY** (scan estimate par
 kabhi bake nahi) → stack-minus-one contribution → interaction check →
 dd bar (net badhe AND dd kharab na ho) → rejects disabled-by-default +
-tests → re-baseline. Scan template: `harness/scan_template.py`.
-Engine runner: `harness/official_stack.py`.
+tests → re-baseline → **4y chunk-audit (step 9, FIXED: 10 chunks x 2-month,
+5-parallel `harness/chunk_run.py`, pass = 6/10+ chunks positive)**.
+Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stack.py`.
+
+## 2b. BOOK PROTOCOL (koi bhi book aaye — MANDATORY)
+
+- PDF `books/` me → pypdf se full-text extract `===PAGE N===` markers ke saath
+- **HAR PAGE padho — PAGE-COVERAGE AUDIT CHECKPOINT.md me** (p1..last content map)
+- Sirf book ke apne clean rules test karo (purani experiments beech me nahi)
+- Pehle family-map karo: covered family ho to REFERENCE-reject, sirf genuinely
+  naya scan karo (scan13X.py, 60d + 4y chunks)
 
 ## 3. IMAANDARI RULES (kabhi nahi tootenge)
 
@@ -69,5 +78,12 @@ Engine runner: `harness/official_stack.py`.
 
 - Sab gaps + restore steps: `RESTORE.md` (data, Alpaca keys, APK,
   live-run, data-limitations — exp references ke saath)
+- **CLOSED families (10y data aane tak re-test NAHI — reference-reject):**
+  candlestick patterns (exp133, doji exp104 BAKE already in stack),
+  level-formulas floor-pivots/CPR/camarilla (exp134/135), sweeps
+  (exp95/96/108), SMC/structure (exp110), day-type gates (exp118/134),
+  regime gates (exp130/132 — direction gates INVERT hote hain)
 - Already-rejected families dobara test MAT karo (config.example.yaml
   rejected-list me sab exp-references hain)
+- 10y watchlist: `harness/STATE.json` → `concept_watchlist_10y` (doji n=5,
+  no-CSD n=10, PMA_dn_anti, ORB, etc. — 10y pe re-verify honge)
