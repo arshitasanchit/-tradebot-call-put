@@ -1306,3 +1306,10 @@ Index p167-175.
 **Book 9 ZERO bakes (zero testable new rules). Baseline UNCHANGED:** +5598.75 /
 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked:
 351 trades +4962.50 34.5% 6/10. BOOKS ERA: 9/9 COMPLETE.
+
+**DUPLICATE DETECTION (post-exp136):** user ne 'Mastering_the_Market_Cycle_...
+_copy.pdf' dobara diya — normalized page-hash compare vs books/market_cycle.pdf
+= **176/176 pages IDENTICAL**. Same Book 9 (exp136). House rule: duplicate
+re-test NAHI — reference-reject, no new exp number spent. Baseline UNCHANGED
++5598.75/69.2%/-17.19. Ab tak 2 duplicates: toaz Trading-in-the-Zone (=Book 1)
++ ye Mastering-the-Market-Cycle copy (=Book 9).
