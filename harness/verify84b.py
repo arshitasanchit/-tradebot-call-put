@@ -34,15 +34,27 @@ from tradebot.broker.paper import PaperBroker
 from tradebot.risk import AdaptiveRiskManager, RiskConfig
 from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
 
-bars = load_bars_csv('/tmp/spy_60d_5m.csv')
+try:
+    bars = load_bars_csv('/tmp/spy_60d_5m.csv')
+except FileNotFoundError:
+    raise SystemExit(
+        "HARNESS DATA MISSING: /tmp/spy_60d_5m.csv nahi mila.\n"
+        "Pehle data setup karo:  python harness/setup_data.py --from-repo\n"
+        "(ya keys ho to: ALPACA_KEY_ID=... ALPACA_SECRET_KEY=... "
+        "python harness/setup_data.py --fetch)")
 EV_DAYS = ("2026-09-16", "2026-10-28", "2026-09-11", "2026-10-13", "2026-11-10",
            "2026-10-02", "2026-11-06", "2026-10-29", "2026-11-25")
 
 def naive(dt):
     return dt if dt.tzinfo is None else dt.replace(tzinfo=None)
 
-with open('/tmp/breadth_5m.json') as f:
-    breadth = json.load(f)
+try:
+    with open('/tmp/breadth_5m.json') as f:
+        breadth = json.load(f)
+except FileNotFoundError:
+    raise SystemExit(
+        "HARNESS DATA MISSING: /tmp/breadth_5m.json nahi mila. "
+        "python harness/setup_data.py --from-repo (ya --fetch) chalao.")
 BREADTH = {}
 for s, closes in breadth.items():
     BREADTH[s] = {naive(datetime.fromisoformat(t)): v for t, v in closes.items()}
