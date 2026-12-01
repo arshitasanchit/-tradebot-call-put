@@ -1456,3 +1456,77 @@ user ko bataya tha, fundamental/philosophy books se ZERO bake niklega, kyunki un
 5m-bar mechanical trigger hi nahi hota. Malkiel ka apna thesis hai ki SAARE technical
 systems fail karte hain — ye humari 100+ honest rejects se consistent hai. Agla
 mechanical/technical input (video/screenshot/concept) ya naya book = exp139.
+
+---
+
+## BOOK 12 — "How to Make Money in Stocks" (William J. O'Neil, 143p condensed 2nd ed.) — exp139
+
+User diya `DOC-20261129-WA0007 (3).pdf` → identify: **William J. O'Neil, "How to Make
+Money in Stocks" (CANSLIM system, condensed 143p)**. Copied `books/oneil_how_to_make_money.pdf`,
+extracted `books/oneil_fulltext.txt` (===PAGE N=== markers, 143/143 contiguous, ~486k chars).
+DUPLICATE CHECK: library ke 11 books me O'Neil nahi — NEW BOOK ✓.
+
+**PAGE-COVERAGE AUDIT: 143/143 pages** (zero gaps; near-empty sirf p1, p2 blank, p9
+part-divider). Structure: Contents p6-7; Preface p8; Introduction+Ch1 CANSLIM p11-34
+(C earnings p12-16 accelerating-quarterly-EPS, A annual p17-20, N new-products/highs
+p21-24, S supply p25-26, L leader/RS-rating p27-29, I institutional p30-32, M market-
+direction p33-34); Ch2 M detail p35-49 (Fed/discount-rate history, advance-decline
+line "imprecise", follow-through days p40, "let the daily Dow tell you what market HAS
+done", Dow Theory khud O'Neil REJECT "too late and obsolete" p40); Ch3 broker + Be-Smart
+p50-79 (red-dress cut-losers p55, cutting-losses = insurance p56, never-average-down
+p57, 30+ sell rules list p63: upper-channel-line, third/fourth-stage-base new-highs,
+200-day MA, 10-week MA weekly close, largest-weekly-volume breakdown; hold-through-
+correction "it's the sitting" p64); Ch4 greatest-winners models p80-89 (500 winners
+40yr: pivot breakout +20% sell, pyramid ≤5% past buy point); Ch5 chart-reading p90-99
+(cup-with-handle 7-65 weeks, 12-33% correction, handle upper-half + above 200-day MA,
+wedge-up handle = failure-prone, volume ≥50% above avg on breakout, p99 warning: bear-
+market me patterns "phony, faulty"); Ch6 news-reading p100-117; Ch7 industry-picking
+p118-124; Ch8 pension-management p125-136; Ch9 18-common-mistakes p137-138; Index
+p139-143.
+
+**Family-map — O'Neil ke rules humari covered/CLOSED/rejected families me hi girti
+hain, koi naya SPY-5m mechanical trigger NAHI:**
+- C/A (quarterly/annual EPS acceleration ≥25%) = FUNDAMENTAL earnings data — harness
+  me NAHI (SPY index options, koi EPS/fundamentals feed nahi) — UNTESTABLE + N/A
+  (exp136/137/138 precedent: valuation/earnings data nahi).
+- N + pivot-breakout buy ("line of least resistance", pyramid ≤5%, sell +20%) =
+  breakout/momentum family — exp106 ORB-aligned (monster-contaminated), exp111 Ewen
+  ORB REJECT, exp121 15m-ORB REJECT; engine edge range/mean-reversion hai, breakout
+  entries direction-gate family (INVERTED exp106/110/130/132).
+- Cup-with-handle base patterns = chart-pattern family CANONICALLY CLOSED till 10y
+  (exp133 candlestick; exp102 ICT patterns); Malkiel 548-stock study: patterns ke baad
+  contrarian returns; O'Neil khud p99 warning: galat regime me patterns "phony, faulty,
+  unsound" — pattern-family ke andar hi quality-filter hai, naya rule nahi.
+- L (RS rating 1-99) = relative-strength = direction-gate family INVERTED (exp106/110/
+  130/132) + Malkiel RS "not useful after costs" — 40 hits full-text, ek bhi naya
+  intraday trigger nahi.
+- I (institutional sponsorship) = fund-holdings data NAHI — UNTESTABLE; volume proxy =
+  price-volume family (exp94 order-flow bug-catch, exp98 volume-delta REJECT).
+- M (market direction: follow-through days, distribution-day counts, rally-failures,
+  advance-decline) = regime/day-type gate family — exp130 EDIT-4 REJECT dono windows,
+  exp118 Three-Doors REJECT, exp132 ADX-regime INVERTED, exp134 day-type REJECT;
+  O'Neil khud Dow Theory REJECT karta hai p40 ("too late and obsolete") — family ALIGN.
+- Cut-loss 7-8% hard stop = SL-tightening family — exp105 EXACT no-op (27→13.5→9.0
+  stop kabhi trigger nahi hota 60d me; 8% aur tight = wahi no-op expected); exp109
+  root-cause: dd cumulative givebacks se aata hai, single-trade risk se NAHI — planned-
+  risk cap curve REJECT (2% cap = 93% net cut, dd sirf 1.8pts better).
+- Never average down = bot INHERENT (single entry per signal, averaging code exist
+  hi nahi karta).
+- 30+ sell rules (200-day MA, 10-week MA weekly close, channel lines, base stages) =
+  days-weeks-months holding horizon — engine time_stop_bars=18 intraday model se
+  mismatch, N/A.
+- Red-dress/cut-losers-keep-winners = behavioral discipline — exp105 psychology
+  precedent: bot mechanically pass (revenge n=0, 2-loss days n=0, max 2 trades/day);
+  "sell into strength" ≈ engine TP/scale-out already EDIT-1 (Douglas scale-out) se
+  REJECT ho chuka (exp128).
+- Ch6 news-reading/Ch7 industry-picking/Ch8 pension = data-source/fundamental
+  material — N/A engine domain.
+
+**Book 12 ZERO bakes (zero NEW testable rules — saare mechanical rules closed/rejected
+families me ya untestable data), no scan (exp136-138 precedent).** Note: ye book
+pichli 3 se zyada mechanical thi, isliye family-map puri tarah honestly likhi — har
+rule ya CLOSED family (chart-patterns exp133) me hai, ya INVERTED direction-gate
+(exp106/110/130/132), ya UNTESTABLE data (EPS/RS-rank/institutional), ya no-op family
+(SL-tightening exp105, risk-cap exp109). **Baseline UNCHANGED:** +5598.75 / 69.2% /
+-17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades
++4962.50 WR 34.5% 6/10. BOOKS ERA: 12/12 COMPLETE.

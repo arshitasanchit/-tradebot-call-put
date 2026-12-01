@@ -1,8 +1,8 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 138,
-  "next_exp": 139,
-  "last_round_name": "BOOK ERA - Book 11 'A Random Walk Down Wall Street' (Burton Malkiel, 426p) fully read, PAGE-COVERAGE AUDIT 426/426 (zero gaps). Book INDEX-FUND/PHILOSOPHY/long-horizon portfolio book - Malkiel khud saare technical systems FAIL declare karta hai (Ch6: filter, Dow theory, relative-strength, price-volume, chart patterns) - ye humari accumulated rejects se ALIGN (blocking exp102, structure exp110, direction-gates exp106/130/132, candlestick exp133 CLOSED, order-flow exp94/98). MPT/CAPM/smart-beta/CAPE/life-cycle = decade-horizon portfolio theory N/A asset class+timeframe. Behavioral rules = bot INHERENT (exp105). ZERO bakes, no scan needed. Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests, 4y +4962.50 6/10. BOOKS ERA 11/11 COMPLETE.",
+  "last_exp": 139,
+  "next_exp": 140,
+  "last_round_name": "BOOK ERA - Book 12 'How to Make Money in Stocks' (William J. O'Neil, CANSLIM, 143p condensed) fully read, PAGE-COVERAGE AUDIT 143/143 zero gaps. CANSLIM family-map: C/A EPS = fundamentals data NAHI untestable; N+pivot-breakout = breakout family REJECT (exp106/111/121); cup-with-handle = chart-pattern CLOSED (exp133); L RS-rating = direction-gate INVERTED (exp106/110/130/132); I institutional = data NAHI; M follow-through days = regime/day-type REJECT (exp118/130/132/134); 7-8% cut-loss = SL no-op family (exp105/109); behavioral INHERENT (exp105). ZERO bakes, no scan. Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests, 4y +4962.50 6/10. BOOKS ERA 12/12 COMPLETE.",
   "last_round_commit": "exp137 Book 10 (Greenblatt You Can Be a Stock Market Genius) round-close",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
@@ -20,9 +20,9 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "exp139: agla user input (concept/video/screenshot/book). Covered concepts = reference-reject; CLOSED families (candlestick, level-formulas, sweeps, SMC, day-type, regime) till 10y. Naya mechanical/technical input = OFFICIAL BAKE BAR 9 steps. Fresh-chat: AGENTS.md auto-read -> bootstrap.py -> resume.",
+  "next_action": "exp140: agla user input (concept/video/screenshot/book). Covered concepts = reference-reject; CLOSED families (candlestick, level-formulas, sweeps, SMC, day-type, regime) till 10y. Naya mechanical/technical input = OFFICIAL BAKE BAR 9 steps. Fresh-chat: AGENTS.md auto-read -> bootstrap.py -> resume.",
   "pending_user": [
-    "agla concept/BOOK exp139",
+    "agla concept/BOOK exp140",
     "real-money decision (SEBI algo approval + Stage-A risk profile)",
     "APK build"
   ],
