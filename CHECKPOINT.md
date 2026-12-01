@@ -2154,3 +2154,52 @@ trades +4962.50 WR 34.5% 6/10. BOOKS ERA: 21/21 (9 mechanical-scanned +
 kuch nahi — uska edge swing-position (multi-week) + cross-sectional
 universe me hai, SPY 5m 0DTE scalping domain se bahar; VCP/breakout
 components already engine-rejected.
+
+## BOOK 22 — "Trade Like a Stock Market Wizard" (Mark Minervini, 353p) — exp149
+
+**Identity**: "Trade Like a Stock Market Wizard: How to Achieve
+Superperformance in Stocks in Any Market" — Mark Minervini (McGraw Hill
+2013 — uski PEHLI book; Book 21 'Think & Trade Like a Champion' 2017 uski
+dusri). **DEMO flipbook** (jsPDF, har page 'DEMO VERSION' watermark, zero
+text-layer — pure images). PDF: books/stock_market_wizard.pdf + OCR fulltext
+books/stock_market_wizard_fulltext.txt.
+
+**OCR**: fitz 150dpi + RapidOCR → **353/353 pages, ZERO fails**, 484k chars
+(sabse bada fulltext). Near-empty [2,3,7,13-15,25,131,175,203,273,331,333-335,
+347,349] = chapter dividers + blank + watermark-only pages.
+
+**Duplicate check**: pehle chunk-hit kiya tha Book 21 upload ke waqt —
+alag book (2013 vs 2017, different text) ✓. LEKIN **system-duplicate**:
+same author, same SEPA® methodology — Book 21 uska evolved edition.
+
+**PAGE-COVERAGE AUDIT + page-map** (13 chapters): Ch1 intro; Ch2 what you
+need to know first; Ch3 SEPA strategy p27; Ch4 value-comes-at-a-price p41;
+Ch5 trading-with-the-trend p63 (stage 1→2→3→4 analysis); Ch6 categories/
+industry-groups/catalysts p95; Ch7 fundamentals p117; Ch8 earnings quality
+p141; Ch9 follow-the-leaders p161; Ch10 picture-worth-a-million p189 (VCP,
+volume-contraction-during-pivot, extrapolating-volume-intraday, early-day-
+reversal rule, watchlist organization, natural-reaction, power play/high-
+tight-flag); Ch11 don't-just-buy-what-you-know p259; Ch12 risk mgmt-1 p269;
+Ch13 risk mgmt-2 p291; acknowledgments + index. Deep-reads: p240-258 (VCP
+pivot/volume/reversal rules), p270-330 samples (risk chapters), p70-99
+(trend/stage analysis).
+
+**Family-map**: Ch5 stage analysis + trading-with-trend = trend/direction
+family INVERTED (exp106/110/130/132); Ch3+Ch10 SEPA/VCP/pivot-breakout/
+volume-contraction/early-day-reversal = breakout family CLOSED
+(exp106/111/121/140/142) + chart-pattern CLOSED exp133 + volume baked;
+power play/high-tight-flag = pattern CLOSED exp133; Ch4 value + Ch7/8
+earnings-fundamentals = fundamental domain (Greenblatt exp137 mapping), SPY
+5m scalping pe N/A; Ch6/9 industry-groups/leaders = cross-sectional
+universe N/A single-underlying; Ch12/13 risk (10% loss = something wrong,
+pilot-buy sizing, defend capital) = position-sizing/stop family exp109
+REJECT + exp105 INHERENT; Ch11 qualitative. Koi aisa mechanical rule NAHI jo
+Book 21 (exp148) me already family-mapped na ho.
+
+**Book 22 ZERO bakes, no scan — REFERENCE: same-author earlier edition of
+Book 21's SEPA system (exp148 full read supersedes)**. Baseline UNCHANGED:
++5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests;
+4y chunked: 351 trades +4962.50 WR 34.5% 6/10. BOOKS ERA: 22/22 (9
+mechanical-scanned + 13 fundamental/zero/reference). NOTE: ye 2nd
+DEMO-watermarked flipbook — OCR pipeline ne dono handle kar diye (Book 19
+print-to-PDF + Book 22 jsPDF demo).

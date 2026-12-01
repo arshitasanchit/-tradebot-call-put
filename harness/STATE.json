@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 148,
-  "next_exp": 149,
-  "last_round_name": "BOOK ERA - Book 21 'Think & Trade Like a Champion' (Mark Minervini, 218p, 402k chars, chunk-hit dup-check 0.0% vs full library = NEW) - Stage Analysis/Trend-Template/VCP/3-C/RS-line all closed families (trend INVERTED, breakout, patterns exp133, sizing exp109, R:R exp105) - ZERO bakes, no scan",
-  "last_round_commit": "exp148",
+  "last_exp": 149,
+  "next_exp": 150,
+  "last_round_name": "BOOK ERA - Book 22 'Trade Like a Stock Market Wizard' (Minervini 2013, 353p DEMO flipbook, OCR 353/353 zero fails 484k chars) - system-duplicate of Book 21 SEPA (stage/VCP/trend/risk all closed families) - ZERO bakes, REFERENCE",
+  "last_round_commit": "exp149",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,9 +20,9 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "exp149 - agla concept/video/BOOK; 10y backtest pending (highest value: 32 bakes validate + 10y watchlist)",
+  "next_action": "exp150 - agla concept/video/BOOK; 10y backtest pending (highest value: 32 bakes validate + 10y watchlist)",
   "pending_user": [
-    "agla concept/BOOK exp149",
+    "agla concept/BOOK exp150",
     "10y backtest approval",
     "real-money decision (SEBI algo approval + Stage-A risk)",
     "APK build parked"
