@@ -781,3 +781,26 @@ mechanical rules follow karta hai.
 
 **Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 110 tests
 4y chunked (separate number): 351 trades / +4962.50 / 34.5% WR / 6/10 positive
+
+**PAGE-COVERAGE AUDIT (Book 1, full-text sweep verify):**
+- p1-8: front matter/ToC — N/A. p9-11 foreword/preface — psychology, no system
+  ("I do not offer a trading system" — Douglas explicitly). p12-14: Attitude Survey —
+  human self-check N/A for mechanical bot.
+- p15-50 (ch1-3): fundamental/technical/mental analysis history, responsibility,
+  random-rewards addiction — psychology, zero mechanical rules.
+- p51-70 (ch4-5): consistency mindset, perception/association — psychology.
+- p71-100 (ch6-7): uncertainty principle, 5 Fundamental Truths (p92), thinking in
+  probabilities — INHERENT in engine (probability model, SL-guarded trades, full-window
+  runs = "participate in every event"). Three fundamental principles (p~85-87):
+  predefine risk (EDIT-2 TESTED/REJECT), cut losses (engine stop-loss active),
+  systematic profit-taking (EDIT-1 scale-out TESTED/REJECT).
+- p101-124 (ch7-8): managing expectations, eliminating emotional risk, beliefs —
+  human-only. Mechanical Stage spec (p121-122): precise entry/exit variables + one
+  timeframe + filters allowed = EXACTLY our engine architecture.
+- p125-137 (ch8-11): belief work, Casino Exercise (p132-136): precise edge vars ✅,
+  stop-loss exit ✅, single-timeframe signals ✅, trend-pullback buy-dips rule = engine
+  trend gates (trend_adx_min + MACD) ✅, scale-out thirds + breakeven = EDIT-1
+  TESTED/REJECT, 20-trade sample size ✅ (26-trade 60d + 4y 352-trade audits).
+- p138-143: exercise wrap-up + index — no rules.
+RESULT: har page account me hai. Engine-relevant mechanical rules = EDIT-1, EDIT-2
+(both tested, both rejected), baaki sab psychology ya engine-inherent. Zero misses.
