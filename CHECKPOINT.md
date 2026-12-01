@@ -2087,3 +2087,70 @@ WR 34.5% 6/10. BOOKS ERA: 20/20 (9 mechanical-scanned + 11 fundamental/zero/
 reference). Author-note: Shantharaj ke 3 books (18/19/20) me saara mechanical
 content overlapping-closed-families hai; ye 20th book ke baad same-author
 books par bhi duplicate-style content-check pehle hi ho chuka hai.
+
+## BOOK 21 — "Think & Trade Like a Champion" (Mark Minervini, 218p) — exp148
+
+**Identity**: "Think & Trade Like a Champion: The Secrets, Rules & Blunt
+Truths of a Stock Market Wizard" — Mark Minervini (Access Publishing 2017,
+calibre 3.12.0, text-layer PDF). 218p, 402k chars (sabse lamba fulltext
+ab tak). PDF: books/minervini_champion.pdf + fulltext
+books/minervini_champion_fulltext.txt. NOTE: Minervini interview already
+covered via Book 2 Market Wizards (exp129) — ye uska full book hai.
+
+**Duplicate check**: chunk-hit compare (400-char/200-step MD5 shingles,
+1907 chunks) vs POORA 20-book library = **0.0% hits sab pe** → NEW ✓.
+
+**PAGE-COVERAGE AUDIT**: pypdf 218/218 pages, ZERO extract-fails, no-text
+only [1, 215-217] (cover + trailing blanks). Page-map (11 sections):
+p22 Sec1 plan; p42 Sec2 risk-first; p52 Sec3 R:R/batting-average; p65 Sec4
+journaling; p82 Sec5 compounding math; p102 Sec6 buy-1 (Stage Analysis,
+Trend Template 8 criteria, VCP); p119 Sec7 buy-2 (RS line, 3-C cheat,
+cup-with-handle, double bottom, high-tight-flag); p142 Sec8 position
+sizing (1.25-2.5% risk, 10% max stop, 50% max position); p148 Sec9 sell
+rules (sell into strength, 8-of-9-day climaxes, P/E, David Ryan MVP
+12-of-15); p168 Sec10 eight keys (VCP, concentration, turnover, sell into
+strength, compounding, never buy falling stock); p180 Sec11 mindset;
+p183-207 index/appendix. Deep-reads: Sec6 p102-118 FULL, Sec7 p119-141
+FULL, Sec10 p168-179, Sec9 samples p148-166, Sec8 p142-147, Sec3 p52-55.
+
+**Family-map — saara content humari closed/rejected families me:**
+- Sec6 Stage Analysis (sirf Stage-2 uptrend trade karo) + Trend Template
+  (price >150/200 MA, 200MA rising, within 25% of 52-wk high, RS strong =
+  8 non-negotiable criteria) = trend/direction-regime family INVERTED
+  (exp106 200EMA, exp110, exp130/132 regime gates; Kaufman exp143).
+- Sec6 VCP (volatility contraction pattern: 2-4 contractions, decreasing
+  depth, volume contraction, pivot breakout) = breakout family
+  (exp106/111/121/140/142) + volatility-squeeze (= BB-squeeze mapping
+  Book18) + chart-pattern CLOSED exp133; volume-contraction confirm =
+  volume family baked flags.
+- Sec7 RS line (IBD-style cross-sectional strength) = SPY single-underlying
+  pe N/A (need multi-asset universe); 3-C cheat / cup-with-handle / double
+  bottom (W-undershoot) / high-tight-flag = chart-pattern CLOSED exp133 +
+  breakout family.
+- Sec8 position sizing 1.25-2.5% total-equity risk, 10% max stop, 50% max
+  position, two-for-one reallocation = position-sizing family exp109
+  planned-risk-cap REJECT.
+- Sec9 sell rules: sell-into-strength early = scale-out/exit family
+  (exp128); 8-of-9-days-up + gap runs = parabolic-climax exhaustion =
+  exp144 Grimes climax mapping (book khud climax entry forbid karta hai
+  spirit me); David Ryan MVP indicator (12-of-15 days up = hold for larger
+  move) = day-count trend-continuation = direction family INVERTED
+  (exp106 day-of-week style count logic).
+- Sec10 eight keys: VCP repeat + concentration + turnover taboo + sell
+  into strength + compounding table (2×40% = 96% etc.) + "I never buy a
+  falling stock. I always trade directionally" = direction family INVERTED
+  + qualitative portfolio wisdom (SPY single-underlying pe portfolio keys
+  N/A).
+- Sec2 risk-first thinking + Sec3 2:1 R:R + batting-average + geometric
+  loss math + Sec4 journaling + Sec5 compounding + Sec11 champion mindset
+  = exp105 INHERENT (bot already passes) + education/statistics (signal
+  rule nahi).
+
+**Book 21 ZERO bakes (zero genuinely-new testable mechanical rules), no
+scan (exp136-147 precedent). Baseline UNCHANGED:** +5598.75 / 69.2% /
+-17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351
+trades +4962.50 WR 34.5% 6/10. BOOKS ERA: 21/21 (9 mechanical-scanned +
+12 fundamental/zero/reference). NOTE: Minervini ka intraday-equivalent
+kuch nahi — uska edge swing-position (multi-week) + cross-sectional
+universe me hai, SPY 5m 0DTE scalping domain se bahar; VCP/breakout
+components already engine-rejected.
