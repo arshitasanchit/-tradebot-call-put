@@ -75,13 +75,18 @@ class PaperBroker(Broker):
         )
         return OrderResult(filled=True, qty=qty, premium=premium, contract=contract)
 
-    def sell_option(self, contract: str, qty: int) -> OrderResult:
+    def sell_option(self, contract: str, qty: int, partial: bool = False) -> OrderResult:
         if not self.position or self.position.contract != contract:
             return OrderResult(filled=False, qty=0, premium=0.0, contract=contract)
+        if partial and qty >= self.position.qty:
+            partial = False  # poori qty = full close
         quote = self.get_option_premium(contract)
         proceeds = quote.premium * 100 * qty
         self.balance += proceeds
-        self.position = None
+        if partial:
+            self.position.qty -= qty
+        else:
+            self.position = None
         return OrderResult(filled=True, qty=qty, premium=quote.premium, contract=contract)
 
     def open_position(self, expected_contract: Optional[str] = None) -> Optional[Position]:

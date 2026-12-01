@@ -116,6 +116,7 @@ def run_backtest(
     equity: List[float] = [balance]
     trade_pnls: List[float] = []
     current_day = None
+    pos_accum = 0.0  # BOOK scale-out: partial profits accumulator
 
     for bar in bars:
         day = bar.timestamp.date()
@@ -128,21 +129,39 @@ def run_backtest(
         pos = broker.open_position()
         if pos:
             quote = broker.get_option_premium(pos.contract)
-            reason = strategy.should_exit(pos, window, quote.premium)
+            # BOOK (Trading in the Zone p135-136): scale-out thirds + risk-free stop
+            sc = getattr(strategy, "config", None)
+            so = float(getattr(sc, "scaleout_gain_pct", 0.0) or 0.0)
+            if (so > 0 and not pos.scaled_out and pos.qty >= 3
+                    and quote.premium >= pos.entry_premium * (1 + so)):
+                part = max(1, pos.qty // 3)
+                res_p = broker.sell_option(pos.contract, part, partial=True)
+                if res_p.filled:
+                    pos_accum += (res_p.premium - pos.entry_premium) * 100 * part
+                    pos.scaled_out = True
+                    pos.stop_premium = pos.entry_premium  # risk-free opportunity
+                    equity.append(broker.balance)
+            reason = None
+            if pos.scaled_out and pos.stop_premium and quote.premium <= pos.stop_premium:
+                reason = "scaleout_breakeven"
+            if not reason:
+                reason = strategy.should_exit(pos, window, quote.premium)
             if reason:
                 res = broker.sell_option(pos.contract, pos.qty)
                 if res.filled:
-                    pnl = (res.premium - pos.entry_premium) * 100 * res.qty
+                    pnl = pos_accum + (res.premium - pos.entry_premium) * 100 * res.qty
                     risk.record_trade_close(pnl)
                     trade_pnls.append(pnl)
                     equity.append(broker.balance)
+                    pos_accum = 0.0
         else:
             direction = strategy.entry_signal(window)
             if direction and risk.can_enter():
                 contract = broker.pick_contract("BT", direction)
                 quote = broker.get_option_premium(contract)
                 qty = risk.position_size(quote.premium)
-                broker.buy_option(contract, qty, quote.premium)
+                if broker.buy_option(contract, qty, quote.premium).filled:
+                    pos_accum = 0.0
 
     wins = [t for t in trade_pnls if t > 0]
     losses = [t for t in trade_pnls if t <= 0]

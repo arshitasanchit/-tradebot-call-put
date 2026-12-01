@@ -746,3 +746,38 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 Baby steps, root (oldest rules) se aaj tak — har cheez raste me check,
 jo pass ho wahi jodo, har round ka before/after table, honest rejection.
+
+## BOOK ERA (exp128) — Book 1: Mark Douglas, "Trading in the Zone"
+
+**BOOK-TEST PROTOCOL (user mandate, ALL future books ke liye FIXED):**
+- Har book page 1 se last tak FULLY read (har line/diagram, kuch unread nahi)
+- Book ka har engine-relevant rule CLEAN test hota hai: baseline vs book-mode,
+  sirf difference = book rule. Old experiments/rules/fixed cheezain beech me NAHI aayengi
+- Jo rule overall system better kare (win rate up / profit up / loss down) wahi apply,
+  warna honest reject — code disabled-default rehta hai
+- Safety bar har edit se pehle: EXACT baseline reproduce + saare tests pass
+
+**EDIT-1 — Scale-out thirds (p135-136):** 1/3 qty gain>=5% par partial-exit, baaki
+breakeven-stop par. Implemented (`scaleout_gain_pct`, disabled default; paper.py partial
+sell; strategy.Position scaled_out/stop_premium). Safety EXACT +5598.75, 110 tests.
+60d: +5250.94 (net -347.81, dd -16.79) — worse. 4y chunks (so=0.05): +4522.59 vs
++4962.50 (-439.91) — worse. **VERDICT: REJECT** (disabled).
+
+**EDIT-2 — Risk pre-definition / planned-risk cap (p87-90):** qty capped so planned
+risk per trade <= cap% of balance (`planned_risk_cap_pct` in risk.py, disabled default,
+post-boost pre-affordability). Safety EXACT +5598.75, 110 tests.
+60d: 10% -> +2064.80, 15% -> +3272.39, 20% -> +4443.47 (sab worse; dd 10% par -17.74 worse,
+15/20 par marginally better) — trade-off kabhi favorable nahi.
+4y 10-chunk (RCAP15): 352 trades +2795.73, 6/10 positive vs baseline 351 trades
++4962.50, 6/10 = **-2166.77 WORSE**. **VERDICT: REJECT** (disabled).
+Note: exp109 ka 2%-cap finding independent confirm hua — clean protocol me bhi same.
+
+**Book 1 baaki rules:** 5 Fundamental Truths / probabilistic mindset / "anything can
+happen" = engine inherent (har trade SL-guarded). Casino Exercise / consistency drill =
+human psychology exercise, mechanical bot ke liye N/A. Daily-trend-before-entry (p134)
+= engine already trend_adx_min + MACD gate. "Take every edge / large sample" = inherent
+(26/352 trades, full-window runs). Zero bakes from Book 1 — bot pehle se hi book ke
+mechanical rules follow karta hai.
+
+**Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 110 tests
+4y chunked (separate number): 351 trades / +4962.50 / 34.5% WR / 6/10 positive

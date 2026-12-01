@@ -969,3 +969,28 @@ alpaca:
 # Paper + real money side-by-side: set market.broker: dual
 # dual:
 #   paper_mirror: true
+
+# ============================================================
+# BOOK ERA (exp128) - Book 1: "Trading in the Zone" (Mark Douglas)
+# ============================================================
+# BOOK-TEST PROTOCOL (FIXED for all books): book page 1..last fully read,
+# har rule clean test (baseline vs book-mode, old experiments beech me nahi),
+# jo overall better kare wahi apply warna honest reject.
+#
+# EDIT-1 scale-out thirds (p135-136) - REJECTED, disabled:
+#   1/3 qty partial-exit at gain threshold, rest at breakeven stop.
+#   60d: +5250.94 (worse -347.81); 4y chunks: +4522.59 (worse -439.91).
+# scaleout_gain_pct: 0.0        # 0=disabled (reject); test value tha 0.05
+#
+# EDIT-2 planned-risk cap (p87-90) - REJECTED, disabled:
+#   qty capped so planned risk/trade <= cap% of balance (risk.py,
+#   post-boost pre-affordability). 60d: 10%->+2064.80, 15%->+3272.39,
+#   20%->+4443.47 (sab worse); 4y RCAP15: +2795.73 vs +4962.50 (-2166.77).
+# planned_risk_cap_pct: 0.0     # 0=disabled (reject); test value tha 15.0
+#
+# Book 1 remaining rules: probabilistic mindset/SL-guard = inherent;
+# casino/consistency drill = human exercise N/A; daily-trend gate already
+# present (trend_adx_min + MACD); every-edge/large-sample = inherent.
+# Zero bakes from Book 1. Baseline UNCHANGED:
+#   60d: 26 trades +5598.75 / 69.2% WR / -17.19 dd / 32 bakes (30 active) / 110 tests
+#   4y chunks: 351 trades +4962.50 / 34.5% WR / 6/10 positive

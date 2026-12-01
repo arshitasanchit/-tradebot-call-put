@@ -98,6 +98,7 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
     window, day = [], None
     trades = []
     hit = 0
+    pos_accum = 0.0  # BOOK scale-out: partial profits accumulator
     peak, equity, max_dd = 10000.0, 10000.0, 0.0
     broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT")
     for bar in bars:
@@ -110,16 +111,35 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
         pos = broker.open_position()
         if pos:
             q = broker.get_option_premium(pos.contract)
-            reason = strat.should_exit(pos, window, q.premium)
+            # BOOK (Trading in the Zone p135-136): scale-out thirds + risk-free stop
+            so = float(getattr(getattr(strat, "config", None), "scaleout_gain_pct", 0.0) or 0.0)
+            if (so > 0 and not pos.scaled_out and pos.qty >= 3
+                    and q.premium >= pos.entry_premium * (1 + so)):
+                part = max(1, pos.qty // 3)
+                res_p = broker.sell_option(pos.contract, part, partial=True)
+                if res_p.filled:
+                    p_pnl = (res_p.premium - pos.entry_premium) * 100 * part
+                    pos_accum += p_pnl
+                    equity += p_pnl
+                    peak = max(peak, equity)
+                    max_dd = min(max_dd, (equity - peak) / peak * 100)
+                    pos.scaled_out = True
+                    pos.stop_premium = pos.entry_premium  # risk-free opportunity
+            reason = None
+            if pos.scaled_out and pos.stop_premium and q.premium <= pos.stop_premium:
+                reason = "scaleout_breakeven"
+            if not reason:
+                reason = strat.should_exit(pos, window, q.premium)
             if reason:
                 res = broker.sell_option(pos.contract, pos.qty)
                 if res.filled:
-                    pnl = (res.premium - pos.entry_premium) * 100 * res.qty
+                    pnl = pos_accum + (res.premium - pos.entry_premium) * 100 * res.qty
                     risk.record_trade_close(pnl)
                     equity += pnl
                     peak = max(peak, equity)
                     max_dd = min(max_dd, (equity - peak) / peak * 100)
                     trades.append(pnl)
+                    pos_accum = 0.0
         else:
             pf, nf = fracs_for(bar.timestamp)
             strat.breadth_pos_frac = pf
@@ -130,6 +150,7 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
                 qt = broker.get_option_premium(c2)
                 qty = int(risk.position_size(qt.premium, balance=broker.balance))
                 if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
+                    pos_accum = 0.0  # naya position — partial accumulator reset
                     if strat.flash_sale or strat.monopoly:
                         hit += 1
     w = sum(1 for t in trades if t > 0)

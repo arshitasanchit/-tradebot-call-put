@@ -57,6 +57,9 @@ class SmartExitConfig(ConfluenceConfig):
     stoch_rsi_block: bool = False
     doji_body_frac: float = 0.0
     csd_lookback: int = 0
+    # BOOK (Trading in the Zone p135-136): scale-out thirds + risk-free stop
+    # 0 = disabled; >0 = premium is itne % gain par 1/3 book + stop entry pe
+    scaleout_gain_pct: float = 0.0
 
 
 class SmartExitStrategy(ConfluenceStrategy):

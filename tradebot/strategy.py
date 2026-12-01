@@ -19,6 +19,9 @@ class Position:
     entry_premium: float
     qty: int
     contract: Optional[str] = None
+    # BOOK scale-out (Trading in the Zone p135-136)
+    scaled_out: bool = False
+    stop_premium: float = 0.0  # 0 = koi breakeven-stop nahi
 
 
 @dataclass
