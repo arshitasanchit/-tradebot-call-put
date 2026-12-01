@@ -105,6 +105,28 @@
 - Scan: Fib-0.618 pullback n=1 untestable; RSI divergence DIV_bull_call n=2 2/2 +268.24 monster-free but too small (observe-list); DIV_bull_anti holds +956.65 #3 monster → reject.
 - ROUND-CLOSE RULE followed poora: STATE.json + CHECKPOINT.md + RESTORE.md (A1 SOLVED) + config.example.yaml + harness READMEs. Commit `feb0191`.
 
+## ERA 5 — ROUNDS exp113 → exp135 (compact record — poora data-curve GIT LOG me hai)
+
+### exp113→exp122 (video/reel rounds) — ZERO bakes
+- exp113 No-Wick (`c07d89d`), exp114 AMD (`6260996`), exp115 Open-Price (`efca3dc`), exp116 CRT/RunRox (`4c3b689`), exp117 Fib golden-zone (`177bc24`), exp118 Three Doors (`db7d89d`), exp119 Spanish SMC loop (`72c22f6`), exp120 School-Run (`564f4db`), exp121 15m-ORB (`14fe11f`), exp122 PD-50% fade (`7ebeaab`) — sab covered-family ya monster/n=0 reject.
+- exp123 win-rate-vs-R:R (`b12e1c8`), exp124 AI-bot promo N/A (`ae88ce4`), exp125 Patrick Nill (`3941b32`) — covered-reference rejects.
+
+### exp126 ROOT-CAUSE AUDIT (`d04db54`) — diagnostic, no bake
+- 5 root causes: monster-concentration (top-1 23.3% of net), stat-power ceiling (26 trades → CI 51-87%), day-coverage 21/58 din, entry-universe mismatch (bot=momentum, fed videos=retest), genre saturation + raised bake bar.
+
+### exp127 6-MONTH + 4-YEAR CHUNKED PROTOCOL (`d72d800`, `9dee96e`, `f11a9b3`)
+- Alpaca keys working; 4y data fetched; chunk_run.py (10 chunks, 5-parallel FIXED RULE); 4y reference: **351 trades +4962.50 WR 34.5% 6/10 chunks** — 60d 69.2% = favorable regime (honest caveat). 4y chunk-audit ab OFFICIAL BAKE BAR step-9.
+
+### BOOK ERA (exp128→exp135) — 8 books, ZERO bakes, PAGE-COVERAGE AUDIT har book
+- Book 1 Douglas Trading-in-the-Zone (`c76951a`): EDIT-1 scale-out thirds + EDIT-2 risk-cap IMPLEMENTED, dono REJECT (60d+4y worse).
+- Book 2 Market Wizards (`15c7328`): EDIT-3 dd-size-reduction implemented disabled-default, 4y 5/10 = FAIL step-9. Honest correction: wrong hand-written chunk baseline pakda, real rerun.
+- Book 3 Super Trader (`6a94233`): EDIT-4 market-type gate REJECT dono windows.
+- Book 4 Aziz (`fb2fcc3`): BoD/hammer/star monster-check fail.
+- Book 5 Gujral 459p (`b33f996`): DI INVERTED, ADX<20 INVERTED, doji-exit no edge, 8DMA trail curve-destroyer.
+- Book 6 Candlestick Bible 168p (`af6c5b9`): IFB 60d 10/11 wins = 4y WR 38% small-n LIE; **candlestick family CANONICALLY CLOSED till 10y**.
+- Book 7 Fisher Logical Trader 135p (`8a1d732`): ACD/CPR/failed-A/PM/NL/PMA scan — ALL REJECT; PMA_dn_anti 4y 8/10 positive par 60d 83% monster → 10y watchlist.
+- Book 8 Ochoa Pivot Boss 314p (`8369eb6`): Camarilla H3/L3/H4/L4 scan — ALL REJECT (L4 book-aligned 3/10; anti-side small-n LIE); **level-formula family (floor/CPR/camarilla) CLOSED till 10y**.
+
 ## MONSTER-CHECK LIST (scan stage pe in trades wale sets = leverage not edge = reject)
 
 `+956.65` (#3) · `+1039.37` · `+1273.88` (biggest) · `+1303.50` (top, displacement PUT)
@@ -134,9 +156,9 @@ FVG variants (79/96/100/106) · order blocks/propulsion (96) · sweeps (95/96/10
 - Scan conventions: causal state machines (closed bars = `window[:-1]`, pivot confirm at i+lb), tag entries, pnl trade-close pe, groups + sorted pnl lists
 - Config layout: thresholds `strategy:` section, mults `risk:` section
 
-## ABHI PENDING (yahi se resume hota hai — STATE.json bhi dekho)
+## ABHI PENDING (yahi se resume hota hai — AUTHORITATIVE: harness/STATE.json)
 
-1. ~~FRESH-WINDOW RE-AUDIT~~ — RESOLVED: baseline 69% pe RESTORE ho gaya (window recovery), re-audit ki zaroorat khatam. 10y re-verify chhote-n bakes ke liye abhi bhi khada hai.
-2. **10y backtest**: Alpaca keys (ya yfinance 730d limit tak) — chhote-n bakes re-verify (doji n=5, no-CSD n=10, Z_sup n=2, DIV_bull_call n=2).
-3. User decisions parked: real-money SEBI algo approval, Stage-A 1-2% cap vs aggressive sizing, APK build (user machine), live paper-mode validation.
-4. Agla concept = exp113, OFFICIAL BAKE BAR se, NAYE baseline (+5458.55) se compare.
+1. **Agla concept/video/reel/BOOK → exp136** — OFFICIAL BAKE BAR (9 steps incl. 4y chunk-audit) se. Official baseline verify MANDATORY: `official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6`.
+2. **10y backtest**: Alpaca keys — chhote-n bakes + 10y-watchlist re-verify (doji n=5, no-CSD n=10, Z_sup n=2, displacement PUT, DIV_bull_call n=2, OP_below n=6, PMA_dn_anti exp134, ORB; 32 bakes full re-verify).
+3. **CLOSED families (10y tak re-test nahi)**: candlestick patterns (exp133), level-formulas floor/CPR/camarilla (exp134/135), sweeps 3x, SMC/structure (exp110).
+4. User decisions parked: real-money SEBI algo approval, Stage-A 1-2% cap vs aggressive sizing (exp109 finding — config.example.yaml documented), APK build (user machine), live paper-mode validation.
