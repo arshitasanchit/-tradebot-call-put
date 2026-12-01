@@ -1274,3 +1274,44 @@ alpaca:
   # -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
   # BOOKS ERA 15/15 (8 mechanical-scanned + 7 fundamental/zero).
   # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp143: Book 16 'Trading Systems and
+  # Methods' 5th ed (Perry J. Kaufman, Wiley 2013, 1232p) ============
+  # 1232/1232 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; full TOC
+  # mapped; deep-reads Ch16 Day-Trading p757-798 + Ch20 volatility
+  # p876-885). Encyclopedia = closed-families catalog:
+  #   charting/patterns/thrust/CCI = chart-pattern CLOSED (exp133) +
+  #     pivot-points level-formula CLOSED (exp134/135) + breakout
+  #     family (exp106/111/121/140/142)
+  #   swing/PnF/N-day-breakout = daily-horizon N/A + breakout family
+  #   regression/ARIMA/MA/trend-systems/adaptive = direction-gate
+  #     INVERTED (exp106/110/130/132)
+  #   momentum/oscillators = exp102 Stoch-RSI REJECT (RSI blocks
+  #     baked rsi_block 75/25)
+  #   seasonality/weekday/time-of-day = day-type gates REJECT
+  #     (exp106/118/134); time-of-day BAKED block_call_after=13.5
+  #   volume/breadth/MFI/Market-Profile/TPO = exp94/98 REJECT
+  #   spreads/arbitrage/carry = N/A single-underlying
+  #   Fibonacci/Elliott/Gann/news/COT = exp117 + chart-pattern
+  #     CLOSED + data NAHI
+  #   projected-daily-H/L/gaps = level-formula CLOSED + gap boost
+  #     BAKED + PD-fade exp122
+  #   Ch16 DEEP-READ: Taylor 3-day cycle = day-type REJECT; ORB +
+  #     Fisher confirmation = ORB family REJECT (Kaufman khud
+  #     reversal-risk 'shockingly large' likhta hai); pivot-ranges
+  #     DPP/AHL/DPD = level-formula CLOSED; Rudd setups = chart-
+  #     pattern CLOSED
+  #   Ch19 MTF/Elder-triple-screen = exp97/100 REJECT
+  #   Ch20 low-vol entry filter = blocking family (exp102 scan-lie)
+  #     + vol gates BAKED (high_vol_range_pct, dead_zone_vap,
+  #     vol_dry/rising mults) + regime-gate exp130/132
+  #   Ch21 testing/robustness = OFFICIAL BAKE BAR se ALIGN
+  #   Ch23 stops/optimal-f = exp109 + SL no-op exp105
+  #   Ch11 cycle analysis = sirf untested family — koi clean
+  #     mechanical trigger nahi (estimation machinery + blocking-
+  #     gate type + 58d stat-power insufficient exp126) -> 10y
+  #     watchlist note only, abhi test nahi
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 16/16.
+  # ------------------------------------------------------------------

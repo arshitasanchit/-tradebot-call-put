@@ -1715,3 +1715,97 @@ ALIGN hota hai (aur khud Malkiel-type evidence ke against bhi):**
 **Book 15 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 /
 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50
 WR 34.5% 6/10. BOOKS ERA: 15/15 (8 mechanical-scanned + 7 fundamental/zero).
+
+## BOOK 16 — "Trading Systems and Methods" 5th ed (Perry J. Kaufman, 1232p) — exp143
+
+User diya `DOC-20261129-WA0011.pdf` → identify: **"Trading Systems and Methods,
+Fifth Edition" (Perry J. Kaufman, Wiley 2013, 1232p)** — trading-systems ENCYCLOPEDIA
+(sabse badi book ab tak, 2.8M chars). Copied `books/kaufman_systems_methods.pdf`,
+extracted `books/kaufman_systems_methods_fulltext.txt`.
+DUPLICATE CHECK: library me Kaufman nahi — NEW BOOK ✓.
+
+**PAGE-COVERAGE AUDIT: 1232/1232 pages** (zero extract-fails, full TOC pp.9-16
+mapped, chapter-start locate + deep-reads Ch16 p757-798 aur Ch20 p876-885).
+Structure: Ch1 intro/noise; Ch2 basic concepts/stats; Ch3-4 charting + charting
+systems (Dow, formations, trendlines, one-day patterns, Dunnigan thrust, Nofri
+congestion, outside/inside days, pivot points, channel breakout, CCI, Wyckoff,
+Bulkowski rankings); Ch5 event-driven trends (swing charts, point-and-figure,
+N-day breakout); Ch6 regression/ARIMA; Ch7-8 time-based trends + trend systems
+(MAs, smoothing, bands, two-trendline); Ch9 momentum/oscillators (divergence
+index, velocity/acceleration, hybrid); Ch10 seasonality/calendar; Ch11 cycle
+analysis (entropy, cycle channel); Ch12 volume/OI/breadth (MFI, intraday volume);
+Ch13 spreads/arbitrage/carry; Ch14 behavioral (news, COT, contrary opinion,
+Fibonacci, Elliott, Gann); Ch15 pattern recognition (projected daily H/L, time
+of day, opening gaps, weekday patterns, AI); Ch16 DAY TRADING (costs, key
+levels, Taylor 3-day, intraday breakouts, ORB variants, Fisher confirmation,
+pivot ranges, midday S/R, Rudd setups, gap rules); Ch17 adaptive techniques;
+Ch18 price distribution/Market Profile (Steidlmayer); Ch19 multiple time frames
+(Elder triple-screen, Krausz, Pring KST); Ch20 advanced (volatility filters,
+liquidity, noise, fuzzy, neural nets, genetic); Ch21 system testing; Ch22
+practical (runs theory); Ch23 risk control (stops, optimal f, compounding);
+Ch24 diversification/portfolio.
+
+**Family-map — encyclopedia ka HAR system family humari closed/rejected families
+me map hota hai (1232p systematically):**
+- Ch3-4 charting/patterns/thrust/congestion/outside-inside-days/CCI = chart-
+  pattern family CLOSED till 10y (exp133, exp102 ICT) + level-formula pivot
+  points CLOSED (exp134/135); channel breakout = breakout family (exp106/111/
+  121/140/142).
+- Ch5 swing/point-and-figure/N-day-breakout = daily-horizon swing N/A + breakout
+  family; exp140 Darvas precedent.
+- Ch6 regression/ARIMA = trend-model family, daily-horizon, direction-gate
+  INVERTED (exp106/110/130/132).
+- Ch7-8 MA/smoothing/trend-systems = direction-gate family INVERTED (wahi 4
+  experiments) + horizon N/A.
+- Ch9 momentum/oscillators = exp102 Stoch-RSI REJECT (engine-verified cascade
+  lesson); RSI blocks engine me baked (rsi_block 75/25).
+- Ch10 seasonality/calendar + Ch15 weekday/time-of-day = day-type gate family
+  REJECT (exp106 day-of-week INVERTED Mon-100%, exp118 Three Doors, exp134);
+  time-of-day engine me BAKED (block_call_after=13.5).
+- Ch11 cycle analysis = EK UNTESTED family (honest note): lekin koi CLEAN
+  mechanical trigger rule nahi (Fourier/entropy estimation machinery, cycle-
+  timing gate = blocking-gate type jiska scan estimate exp102 lesson se LIE
+  karta hai; 58-day window me stat-power insufficient exp126) — 10y-data
+  watchlist note, abhi test nahi.
+- Ch12 volume/breadth/MFI = price-volume family (exp94 order-flow, exp98
+  Volume-Delta-TPO stack REJECT).
+- Ch13 spreads/arbitrage/carry = N/A (single underlying SPY options).
+- Ch14 news/COT/contrarian/Fibonacci/Elliott/Gann = Fibonacci exp117 REJECT +
+  chart-pattern CLOSED + news data NAHI.
+- Ch15 projected-daily-H/L = level-formula CLOSED (exp134/135); opening gaps =
+  engine me BAKED gap boost (gap_dn_boost_th) + exp122 PD-fade REJECT family.
+- Ch16 DAY TRADING DEEP-READ (p757-798): key-levels = PDH/PDL (exp96 sweep
+  family); Taylor 3-day cycle = day-count/day-type gate REJECT (exp118/134) +
+  prior-day H/L objectives (exp96/122); ORB + Fisher confirmation variant =
+  ORB family exp106/111/121 REJECT (Kaufman khud likhta hai reversal risk
+  "shockingly large"); pivot-ranges DPP/AHL/DPD = level-formula CLOSED
+  (exp134/135); midday S/R breakout + Rudd dip-and-rally/consolidation =
+  chart-pattern CLOSED + breakout family; gap rules/Williams lapse = gap boost
+  BAKED + PD-fade exp122.
+- Ch17 adaptive MA/momentum/adaptive-intraday-breakout = trend family INVERTED
+  + breakout family.
+- Ch18 Market Profile/Steidlmayer/distribution S/R = TPO family exp94/98 REJECT
+  + POC = exp94.
+- Ch19 multiple time frames (Elder triple-screen etc.) = temporalidades exp97/
+  exp100 REJECT.
+- Ch20 volatility filters DEEP-READ (p876-885): Kaufman ka core finding —
+  LOW-volatility entry filter trend systems improve karta hai (20-day std-dev
+  threshold ~0.35, S&P losing MA system improved) = volatility ENTRY GATE =
+  blocking family (exp102 scan-lie lesson, engine-verify mandatory) + engine me
+  vol gates ALREADY BAKED (high_vol_range_pct=0.011, dead_zone_vap=0.15,
+  vol_dry_mult/vol_rising_mult sizing) + regime-gate family exp130/132 REJECT;
+  Kaufman ka result daily trend-systems pe — horizon N/A.
+- Ch21 system testing/robustness = methodology — humare OFFICIAL BAKE BAR se
+  ALIGN (Kaufman khud parameter-instability/overfit warning deta hai = exp140
+  pyramid +7% n=1 fluke lesson ka independent confirmation).
+- Ch22 runs-theory/extreme-events = exp105 psychology INHERENT + risk family.
+- Ch23 risk control/stops/optimal-f/compounding = exp109 planned-risk-cap
+  REJECT family; "Kaufman on stops" = SL no-op exp105 (stop never triggers).
+- Ch24 diversification/portfolio = N/A (single underlying).
+
+**Book 16 ZERO bakes (zero genuinely-new testable mechanical rules — 1232p
+encyclopedia humari closed families ka catalog nikla), no scan (exp136-142
+precedent; sirf Ch11 cycle-analysis ko 10y-watchlist note diya).**
+Baseline UNCHANGED: +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30
+active) / 119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10.
+BOOKS ERA: 16/16 (8 mechanical-scanned + 8 fundamental/zero/reference).

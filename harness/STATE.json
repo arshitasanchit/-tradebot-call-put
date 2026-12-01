@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 142,
-  "next_exp": 143,
-  "last_round_name": "BOOK ERA - Book 15 'Trend Following' 5th ed (Michael W. Covel, 161p condensed research excerpt) fully read 161/161 (p91 = Figure 21.1 chart, pdfminer-recovered). Family-map: MA10x100/CB25-150 channel-breakouts = daily/weekly horizon (60-292 days/trade) N/A + breakout family (exp106/111/121/140); Kelly/risk-basis sizing (Ch24) = exp109 planned-risk-cap REJECT; multicentennial/carry/tactical-macro research (Ch19-28) = horizon N/A. ONE genuinely-new mechanical rule mila: GRAB Trading System (Ch25 p493-501, full pseudocode) = far-box trend + near-box FADE (box-FADE, Darvas box-BREAKOUT exp140 ka opposite) - standalone sim (harness/scan142b.py): book primary X=80/Y=40 47 trades net -280.27 WR 29.8% LOSS; X=140/110 net -1.09 noise; X=240/120 net +80.46 lekin monster-contaminated (max +121.64 = 151% of net) -> GRAB REJECT all configs. Overlay scan (scan142.py): 0/26 overlap with official entries. ZERO bakes. Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests, 4y +4962.50 6/10. BOOKS ERA 15/15.",
-  "last_round_commit": "exp142 Book 15 (Covel Trend Following) round-close - GRAB fade-box REJECT",
+  "last_exp": 143,
+  "next_exp": 144,
+  "last_round_name": "BOOK ERA - Book 16 Trading Systems and Methods 5th ed (Perry J. Kaufman, Wiley 2013, 1232p ENCYCLOPEDIA, 2.8M chars) fully read 1232/1232, zero extract-fails, full TOC mapped, deep-reads Ch16 (Day Trading) + Ch20 (volatility filters). HAR system family closed/rejected families me map hua: charting/patterns=pattern CLOSED exp133; pivots/level-formulas=CLOSED exp134/135; ORB/N-day/channel-breakout=breakout REJECT exp106/111/121/140/142; MA/regression/trend/adaptive=direction-gate INVERTED exp106/110/130/132; oscillators=exp102; seasonality/weekday/time-of-day=day-type REJECT exp106/118/134 (time-of-day BAKED); volume/MFI/Market-Profile/TPO=exp94/98; MTF/Elder=exp97/100; low-vol entry filter=blocking exp102 + vol gates BAKED; stops/optimal-f=exp109/exp105; Ch11 cycle-analysis=only untested family, no clean trigger + stat-power insufficient -> 10y watchlist note. ZERO bakes, no scan. Baseline UNCHANGED +5598.75/69.2%/-17.19, 119 tests, 4y +4962.50 6/10. BOOKS ERA 16/16.",
+  "last_round_commit": "exp143 Book 16 (Kaufman Trading Systems and Methods) round-close - encyclopedia = closed-families catalog, cycle-analysis 10y note",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,9 +20,9 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "exp143: agla user input (concept/video/screenshot/book). Covered concepts = reference-reject; CLOSED families (candlestick, level-formulas, sweeps, SMC, day-type, regime) till 10y; GRAB fade-box (exp142) REJECT. Naya mechanical/technical input = OFFICIAL BAKE BAR 9 steps. Fresh-chat: AGENTS.md auto-read -> bootstrap.py -> resume.",
+  "next_action": "exp144: agla user input (concept/video/screenshot/book). Covered concepts = reference-reject; CLOSED families (candlestick, level-formulas, sweeps, SMC, day-type, regime, breakout, trend/direction, MTF, TPO, volatility-blocking) till 10y. Naya mechanical/technical input = OFFICIAL BAKE BAR 9 steps. Fresh-chat: AGENTS.md auto-read -> bootstrap.py -> resume.",
   "pending_user": [
-    "agla concept/BOOK exp143",
+    "agla concept/BOOK exp144",
     "real-money decision (SEBI algo approval + Stage-A risk profile)",
     "APK build"
   ],
@@ -35,7 +35,8 @@
     "OP_below (n=6, exp115 - 83.3% WR avg +244, open-price ke niche entries)",
     "vairagya (exp67)",
     "ORB (exp106)",
-    "10y re-verify: saare 32 bakes (jab 10y data mile)"
+    "10y re-verify: saare 32 bakes (jab 10y data mile)",
+    "cycle-timing gate (Kaufman Ch11, exp143 note — no clean trigger, stat-power insufficient 58d)"
   ],
   "read_order": [
     "harness/STATE.json (ye file - resume point)",
