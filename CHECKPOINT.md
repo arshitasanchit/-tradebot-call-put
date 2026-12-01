@@ -1026,3 +1026,67 @@ both windows:
 
 **Book 4 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades / +4962.50 / 34.5% / 6/10.
+
+---
+
+## BOOK ERA — Book 5: Ashwani Gujral, "How To Make Money Trading With Charts" (3rd ed., 459p) — exp132
+
+**READ COVERAGE AUDIT: 459/459 pages.** Full text extracted (books/charts_fulltext.txt,
+PAGE markers); read: front matter p3-15 (ToC + chapter map), Ch1 intro p16-64, Ch2 ADX
+p65-84, Ch3 trend lines+candlesticks p85-129, Ch4 reversal patterns (H&S, failed-H&S,
+double top/bottom, basing, broadening) p130-144, Ch5 triangles p145-~199, Ch6
+flags/pennants/wedges/rectangles p200-202, Ch7 continuation p203-~239, Ch8 volume+OI+OBV
+p240-~269, Ch9 MA/MACD/RSI/stochastic p270-309, Ch10 momentum strategies p310-339,
+Ch11 money management (2%/6% rules, position sizing) p340-~380, Ch12 sector
+selection/rotation p~381-409, Ch13 Railway-Line Theory p410-437, Ch14 mind of
+successful trader p438-459 (euphoria/fear/greed/hope/depression + common mistakes).
+
+**Clean-rule mapping (old experiments beech me nahi — sirf book ke apne rules):**
+- Ch2 ADX trending/trading gate (block ADX<20 "range" market): **TESTED — engine me
+  trend_adx_min=20 + adx_lo/hi sizing already hai; scan ne actual DI/ADX distribution
+  nikala (Wilder-14 on 5m, incremental state)**.
+- Ch2 +DI/-DI crossover direction gate (call only +DI>-DI, put only -DI>+DI): **TESTED
+  (scan-side tags, causal)**.
+- Ch3 doji = exit-warning (book: exit on doji formation): **TESTED (exit-time doji tag)**.
+- Ch13 Railway-Line 8DMA trailing stop + partial booking at prior high: **TESTED via
+  hold-time distribution** (trail feasible only if trades hold >8 bars).
+- Ch11 2% per-trade / 6% circuit-breaker: exp109 risk-cap curve + exp129 drawdown_size
+  family REJECT (dd cumulative givebacks se banta hai, single-trade risk se nahi).
+- Ch9 MACD-H divergence: exp112 divergence (DIV) family — already tested, watchlist n=2.
+- Ch9 RSI/stochastic entries: exp102 cascade-reject family.
+- Ch4-7 chart patterns (H&S/double top/triangles/flags/wedges): exp102 ICT-patterns
+  family (n too small / monster-dominated on 5m intraday).
+- Ch8 volume-confirmation: INHERENT (ignite_vol/crowd_rush/ghost_vol thresholds already
+  baked). Ch13 20/50-DMA parallel trend: MA-family = exp106 (EMA inverted on harness).
+- Ch12 sector rotation: no sector data for SPY harness = N/A. Ch14 psychology = exp105
+  (bot already passes all mechanical rules) + human N/A.
+
+**RESULTS (60d official baseline EXACT +5598.75/69.2%/-17.19 reproduce hua; 4y = 10
+chunks, BASE4Y baseline 351 tr +4962.50):**
+
+1. **DI direction gate (Ch2) — INVERTED + monster-check FAIL → REJECT.**
+   60d: DI_anti n=5 **100% WR +2060.28** (holds +1303.50 top #1 monster); DI_align
+   (call+put) n=21 61.9% +3538. Blocking anti = monster kill (exp106 EMA-bias precedent).
+   4y: DI_anti n~37 mixed (+655/-225/-57/-11/-220/-20/+186/+37/-62/...) — koi separation
+   nahi. Book ka claim dono windows pe fail.
+2. **ADX<20 range-block (Ch2) — INVERTED → REJECT.**
+   60d: ADX_lo n=11 +2008.24 (63.6% WR; holds +956.65 aur +433.00) — "range" regime me
+   hamare sabse bade wins; ADX_mid n=12 +3399.74; ADX_hi n=3. Block ADX<20 = -2008
+   direct. 4y: ADX_lo chunk-nets +488/+549/-100/+18/-441/+1137/-213/**-1044**/+1227/+1206
+   = 6/10 positive, koi consistent edge nahi, block karna overall loss. Engine ka existing
+   trend_adx_min=20 gate ko strengthen karne ka koi data-support NAHI.
+3. **Doji-exit warning (Ch3) — no edge → REJECT.** 60d: EXIT_DOJI n=6 83.3% avg +250.46
+   vs EXIT_NDOJI n=20 65.0% avg +204.80 — dono positive, n small, no actionable split.
+   (exp104 ka doji 2x sizing-bake already better use karta hai.)
+4. **8DMA trailing stop (Ch13) — curve-destroyer → REJECT.** 60d hold-distribution:
+   HOLD_9..24 buckets ka combined net ≈ +5464 of +5599 total (incl. +1303.50 @hold20,
+   +1039.37 @hold15). 8-bar trail = top monsters sab cut + exp102-jaisa trajectory
+   cascade risk. Monster-check FAIL at scan-stage; engine code nahi likhi.
+
+**Book 5 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 34.5% 6/10.
+Key lesson (consistent exp106/exp112 ke saath): **indicator-direction gates (EMA, DI,
+ADX-regime) is harness pe repeatedly INVERTED aate hain — bot ka edge range/
+mean-reversion regime me hai, "trend-following filter" lagane se curve katta hai.**
+
+**BOOKS ERA COMPLETE: 5/5 books read (page-coverage audit ke saath), ZERO dhakosla-bakes.**

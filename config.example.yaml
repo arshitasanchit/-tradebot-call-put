@@ -1044,3 +1044,23 @@ alpaca:
 #   exp107; VWAP/rel-vol/candle basics/10-rules = engine INHERENT; tools = N/A.
 #   ZERO bakes. Baseline +5598.75 / 69.2% / -17.19 / 119 tests.
 # =====================================================================
+
+# ------------------------------------------------------------------
+# exp132 - BOOK 5: Ashwani Gujral, "How To Make Money Trading With
+# Charts" (3rd ed., 459p). READ COVERAGE AUDIT 459/459 (CHECKPOINT.md).
+# Clean rules tested scan-side (60d + 4y 10-chunk), ZERO bakes:
+#   1. Ch2 DI+/-DI direction gate: INVERTED - 60d DI_anti n=5 100% WR
+#      +2060.28 (holds +1303.50 top monster); 4y n~37 no separation. REJECT.
+#   2. Ch2 ADX<20 range-block: INVERTED - 60d ADX_lo n=11 +2008.24
+#      (63.6% WR, holds +956.65/+433.00); 4y ADX_lo 6/10 chunks positive.
+#      Engine trend_adx_min=20 ko strengthen karne ka support NAHI. REJECT.
+#   3. Ch3 doji-exit warning: EXIT_DOJI n=6 avg +250 vs EXIT_NDOJI n=20
+#      avg +205 - no split, n small. REJECT.
+#   4. Ch13 8DMA trail: hold>8 bars = ~+5464 of +5599 (monsters hold 15-24
+#      bars) - trail sab cut karta. REJECT (scan-stage, no engine code).
+#   Families referenced: 2%/6% = exp109/exp129; MACD-H div = exp112;
+#   stoch = exp102; patterns = exp102; volume-confirm = INHERENT;
+#   20/50-DMA = exp106 MA-family; sector = N/A; psychology = exp105.
+# Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+# BOOKS ERA COMPLETE: 5/5 books, ZERO dhakosla-bakes.
+# ------------------------------------------------------------------
