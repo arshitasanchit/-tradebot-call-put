@@ -1833,3 +1833,13 @@ BOOKS ERA: 16/16 (8 mechanical-scanned + 8 fundamental/zero/reference).
   NAHI ho sakti (text-layer only) — lekin har figure Kaufman ke tested systems
   ka PERFORMANCE PLOT hai (naya rule nahi), aur unke system-rules text me
   fully covered hain. Verdict UNCHANGED: ZERO bakes, cycle-analysis 10y note.
+
+### DUPLICATE DETECTION (post-exp143): 'DOC-20261129-WA0010 (1).pdf' = Book 15 (exp142)
+User diya `AYyQDa5g-DOC-20261129-WA0010 (1).pdf` → page-hash compare vs
+`books/trend_following_covel.pdf`: **160/161 pages identical** (p91 difference =
+extraction-fail marker artifact on the same pypdf stream-limit chart page —
+effective 161/161 identical). CONFIRMED: **same book as Book 15 'Trend
+Following' 5th ed (Covel, exp142)**. House rule: duplicate re-test NAHI,
+reference-reject, no exp number spent. exp142 record complete (coverage 161/161,
+GRAB fade-box REJECT all configs, zero bakes). No exp144 assigned — agla naya
+book/concept exp144 hoga. Baseline UNCHANGED +5598.75/69.2%/-17.19.
