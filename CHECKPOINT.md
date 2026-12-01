@@ -248,6 +248,12 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Fibonacci golden zone (exp117, 0.618-0.79 retrace video): UNTESTABLE at
+  engine entries — golden band me n=0 (loose 0.5-0.79 me bhi n=1, sirf
+  PUT +14.72; CALL kabhi nahi). exp112 ka zone-band reject airtight hua
+  (FIB618_call n=1 tha). BONUS: deep-retrace (0.79 paar) n=3 me +1303.50
+  top monster — video ka SL context monster-leverage. exp114/exp106
+  n=0 family. ZERO bakes, ZERO wiring.
 - Mia Nakamura CRT/RunRox strategy (exp116, "$40K August" post + 11
   screenshots): ZERO bakes, COVERED-REFERENCE reject — CRT = HTF sweep +
   LTF entry (sweep family 4x: exp95/96/108/110), MTF FVG (4x:

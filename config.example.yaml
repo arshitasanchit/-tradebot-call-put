@@ -459,6 +459,29 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp117: Fibonacci golden zone (0.618-0.79) =========
+  # Fib retracement strategy video (levels 0/0.618/0.705/0.79) — ZERO bakes,
+  # UNTESTABLE at engine entries (exp112 zone-band reject + exp114 AMD
+  # n=0 family). Video: uptrend -> fib swing low->high -> golden zone
+  # (0.618-0.79) me retrace + candle rejection = entry; FVG overlap =
+  # confluence; SL swing low ke niche, target swing high.
+  # Coverage: exp112 ne ISI restored window pe Fib bands (0.382/0.5/0.618/
+  # 0.786) scan kiye the — FIB618_call n=1 untestable. Naya angle = wider
+  # golden band (0.705 mid) + rejection candle + FVG confluence — honestly
+  # scan kiya (causal swing: 60-bar confirmed max-high + preceding min-low,
+  # recency<=40).
+  # SCAN (official baseline exact reproduce +5598.75/69.2%/-17.19):
+  #   GOLDEN (0.618-0.79): n=0 — koi engine entry zone me NAHI girti
+  #     (shallow n=9 retrace 0.618 tak hi nahi pahuncha; deep n=3 zone
+  #     paar; na n=14). Rejection-candle + FVG sub-tags unreachable.
+  #   LOOSE (0.5-0.79): FIB_gold n=1 sirf (anti/PUT +14.72 tiny; call
+  #     side kabhi nahi) — video ka CALL-entry setup 60d me AUR bhi nahi.
+  #   BONUS: FIB_deep (0.79 se aage retrace = trend fail context) n=3
+  #     +1303.50 TOP MONSTER hold karta hai — video ka SL-swing-low
+  #     context deep-retrace me monster-leverage, reject.
+  # exp112 reference + dono variants -> airtight. Koi wiring nahi.
+  # scan117.py + scan117b.py harness/ me worked examples.
+
   # ==================== exp116: Mia Nakamura CRT/RunRox strategy ============
   # "$40K August recap + strategy" post + 11 screenshots — ZERO bakes,
   # COVERED-REFERENCE reject (koi naya testable angle nahi, exp111 ILM
