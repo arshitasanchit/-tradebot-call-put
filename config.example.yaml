@@ -1064,3 +1064,20 @@ alpaca:
 # Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
 # BOOKS ERA COMPLETE: 5/5 books, ZERO dhakosla-bakes.
 # ------------------------------------------------------------------
+
+# ------------------------------------------------------------------
+# exp133 - BOOK 6: "The Candlestick Trading Bible" (KohanFx, 168p).
+# READ COVERAGE AUDIT 168/168. Clean rules scan-tested (60d + 4y):
+#   1. Inside-bar FALSE BREAKOUT (book flagship): 60d 10/11 wins +3037
+#      Lekin 4y n~164 WR ~38% mixed - 60d scan LIE. REJECT.
+#   2. Inside-bar breakout: 60d +1656 = 79% ek monster (+1303.50);
+#      4y no edge. REJECT.
+#   3. Tweezers: 60d monster-check fail (+956.65 = 63% of group);
+#      4y wild mixed. REJECT.
+#   4. Dragonfly/gravestone doji: n=1-2. REJECT.
+#   Families: pin bar=exp131, engulfing=exp104, doji=exp104-BAKE,
+#   MTF=exp97/100, S/R=exp95/96, Fib=exp79/106, risk=exp105/109.
+# Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+# Candlestick-pattern family CANONICALLY CLOSED (5m intraday pe n-too-
+# small/monster-dominated) - 10y data aane tak naya test nahi.
+# ------------------------------------------------------------------

@@ -1090,3 +1090,47 @@ ADX-regime) is harness pe repeatedly INVERTED aate hain — bot ka edge range/
 mean-reversion regime me hai, "trend-following filter" lagane se curve katta hai.**
 
 **BOOKS ERA COMPLETE: 5/5 books read (page-coverage audit ke saath), ZERO dhakosla-bakes.**
+
+---
+
+## BOOK ERA — Book 6: "The Candlestick Trading Bible" (KohanFx ed., 168p) — exp133
+
+**READ COVERAGE AUDIT: 168/168 pages** (books/candle_fulltext.txt, PAGE markers).
+Content: candle anatomy p11-13; patterns p14-50 (engulfing, doji, dragonfly/gravestone
+doji, morning/evening star, hammer/shooting star=pin bar, harami, tweezers); market
+structure (trend/range/choppy) p51-69; top-down MTF p70-78; pin bar strategy p79-108
+(trend+confluence, 50% retrace entry, Bollinger confirm); engulfing strategy p109-132
+(MA/Fib/trendlines/sideways/supply-demand); money mgmt p133-136 (1-2% risk, 1:2 R:R);
+inside bar strategy p137-161 (breakout at levels, FALSE BREAKOUT stop-hunt); conclusion.
+
+**Clean-rule mapping (old experiments beech me nahi):**
+- Pin bar/hammer/shooting star = exp131 (n=1, monster-dominated) family REJECT.
+- Engulfing = exp104 (n=2, 0/2) REJECT. Doji = exp104 BAKE already in stack.
+- Morning/evening star (3-candle) = exp102 patterns family (n tiny on 5m).
+- Top-down MTF = exp97/100; S/R, trendlines, supply-demand = exp95/96; Fib 50/61
+  pullback = exp79/106 retracement family; Bollinger-confirm = dead-zone/range family
+  (engine already has range logic); 1-2% risk + 1:2 R:R + stops = exp105/109 REJECT.
+- **NEW tested (scan133.py, causal tags, 60d + 4y 10-chunk):** inside bar (harami)
+  breakout, inside-bar FALSE BREAKOUT (book's flagship stop-hunt reversal), tweezers
+  top/bottom, dragonfly/gravestone doji.
+
+**RESULTS (60d official baseline EXACT +5598.75/69.2%/-17.19 reproduce hua):**
+
+1. **Inside-bar false breakout (IFB) — 60d scan LIE, 4y kill → REJECT.**
+   60d: IFB total n=11, **10/11 wins (90.9%)** net +3037 — lagta tha strongest candidate
+   months me. 4y: n~164, WR ~38%, chunk-nets IFB_bear_put
+   +779/+863/-150/-266/+459/+769/-173/-274/+209/+444 (mixed), IFB_bull_put 4/10 chunks
+   negative, ek hi chunk +2028 se dominated. exp102 ka lesson phir confirm: **small-n
+   scan estimates LIE; 4y is ground truth.**
+2. **Inside-bar breakout entry (INSIDE_BREAK_dn_put)** — 60d n=8 +1656 BUT +1303.50
+   top monster = 79% of group (monster-check FAIL step-1); 4y n=131, WR 27-61% mixed,
+   no consistent edge. INSIDE (harami) itself: 4y mixed, koi edge nahi. REJECT.
+3. **Tweezers** — 60d TWZ_top n=5 +1388 holds +956.65 (63% of group) = monster-check
+   FAIL; 4y n~90 TWZ_top chunk-nets -782 se +1438 tak wild swing, WR ~30%. REJECT.
+4. **Dragonfly/gravestone doji** — 60d n=2/n=1; 4y mostly negative. REJECT (n tiny).
+
+**Book 6 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 34.5% 6/10.
+Pattern note: candlestick-pattern entries 5m intraday options pe (6 books me se 2
+books pure candlesticks) consistently n-too-small ya monster-dominated — ye family
+ab CANONICALLY closed: koi naya candlestick-pattern experiment tabhi jab 10y data aaye.
