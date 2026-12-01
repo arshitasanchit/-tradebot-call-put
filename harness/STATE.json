@@ -20,7 +20,7 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "exp128: user agla concept de to 6mo/60d par scan+verify, aur CANDIDATE 4y chunk-audit se guzarna (naya bake-bar step); chhote-n observe groups (doji, no-CSD, OP_below) ko 4y chunks par re-test karke report karo",
+  "next_action": "FIXED RULE ab live (CHECKPOINT.md bake-bar step 9): har bake candidate 4y chunk-audit se guzarega - python harness/chunk_run.py --chunks 10 --parallel 5 --label C4Y (10 chunks EK SAATH, kabhi serial nahi). User agla concept de to exp128: 60d/6mo scan+verify + 4y chunk-audit; chhote-n bakes 4y re-verify bhi pending",
   "pending_user": [
     "Agla concept/video feed (exp128)",
     "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)",

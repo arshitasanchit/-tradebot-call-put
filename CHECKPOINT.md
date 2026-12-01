@@ -92,6 +92,24 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 8. **Re-audit duty**: stack har bake ke baad badalta hai — bakes ka
    contribution re-baseline karna padta hai (exp103: tpo 2x bake-day
    par +181, 7 bakes baad -19.39).
+9. **4Y CHUNK-AUDIT (FIXED RULE — 10 chunks EK SAATH parallel)**:
+   har bake candidate ko 4y chunk-audit se bhi guzarna hai. Standard
+   command (FIXED — hamesha yehi, 10 chunks ek saath, kabhi serial nahi):
+
+       python harness/chunk_run.py --chunks 10 --parallel 5 --label C4Y
+
+   - 10 chunks x ~100 trading days (~5 mahine), 5 cores par 2 waves,
+     total ~5 min (serial 45-90 min hota — isliye parallel HI rule).
+   - Pass = combined WR/net positive AND zyadatar chunks (6/10+)
+     positive. Kisi ek regime ka chamcha (best-chunk-only) = reject.
+   - Honest caveats: chunk-sum approximation hai (cascade across
+     chunks nahi, per-chunk dd) — continuous 4y run se exact match
+     nahi hoga; approximation as audit-tool ke liye kaafi hai.
+   - 4y reference: 351 trades +4962.50 WR 34.5%, 6/10 chunks positive
+     (exp127-extension). Official 60d +5598.75/69.2% alag document hai.
+   - 2y/6mo/10y variants isi tool se: --chunks N --csv ... --json ...
+   - Data: /tmp/spy_4y_5m.csv + /tmp/breadth_4y.json (fetch: setup_data.py
+     --fetch --days 1460, Alpaca keys se; breadth_4y.json repo me nahi hai).
 
 ## Current official state (60d SPY 5m, production harness)
 
