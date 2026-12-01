@@ -1,0 +1,71 @@
+# AGENTS.md — IS REPO ME KAAM KARNE WALE AGENT KE LIYE STANDING RULES
+
+**Ye file HAR naye chat/session me sabse pehle apne-aap apply hoti hai.**
+In rules ko follow karna mandatory hai — user ko ye samjhana NAHI padega.
+
+## 0. SESSION START (sabse pehla kaam, bina puche)
+
+```
+cd /workspace/tradebot-call-put   # ya fresh clone: gh repo clone arshitasanchit/-tradebot-call-put <dir> && git checkout master
+python harness/bootstrap.py
+```
+
+- `bootstrap.py` khud batayega: kahan pahunche (STATE.json), kya missing
+  hai (RESTORE.md steps), tests, baseline match/new.
+- Iske baad READ ORDER: `harness/STATE.json` → `RESTORE.md` →
+  `CHECKPOINT.md` → `harness/README.md` → `config.example.yaml`.
+- **Jab tak data missing hai (harness/data/ khali), naya engine experiment
+  MAT shuru karo — pehle RESTORE.md section-A ke steps ke liye user se
+  Alpaca keys maango. Docs/journey kaam tab bhi ho sakte hain.**
+
+## 1. ROUND-CLOSE RULE (har round/kaam ke END me — MANDATORY)
+
+Round teeno ke bina ADHOORA hai:
+
+1. **`harness/STATE.json` update** — last_exp/next_exp, last_round_name +
+   commit, official_baseline numbers, data_status, next_action,
+   pending_user, 10y-watchlist (housekeeping-only round me exp numbers
+   mat chhedo — `last_housekeeping` field use karo)
+2. **Docs update** — config.example.yaml (bake/reject record),
+   CHECKPOINT.md (baked/rejected lists + current state), RESTORE.md
+   (koi gap khula/band hua to)
+3. **House-style commit + FULL-URL push:**
+   `git push https://github.com/arshitasanchit/-tradebot-call-put.git master`
+   - Branch sirf **master** (default `main` PURANA hai — use mat chhedo)
+   - Commit message me round ka POORA data-curve likha jata hai (ye hi
+     journey ka backup hai — scripts kabhi bhi wipe ho sakte hain)
+
+## 2. OFFICIAL BAKE BAR (naye concept par — CHECKPOINT.md me full text)
+
+8 steps, koi skip nahi: scan full official stack par (n/WR/net/avg + pnl
+lists + monster-check) → direction-split (dono direction win =
+volatility-magnet reject) → **engine verify MANDATORY** (scan estimate par
+kabhi bake nahi) → stack-minus-one contribution → interaction check →
+dd bar (net badhe AND dd kharab na ho) → rejects disabled-by-default +
+tests → re-baseline. Scan template: `harness/scan_template.py`.
+Engine runner: `harness/official_stack.py`.
+
+## 3. IMAANDARI RULES (kabhi nahi tootenge)
+
+- **Dhakosla-bake NAHI** — jo data me na dikhe wo bake nahi hoga, chahe
+  video-kitna-bhi-strong claim kare. "kuch add hua?" ka jawab hamesha
+  sachchai se (zero bakes ho to ZERO bakes hi bolna).
+- Monster-check: candidate set me +956.65/+1039.37/+1273.88/+1303.50
+  monsters ho to boost = leverage, edge nahi.
+- Har reject ka poora record config.example.yaml + CHECKPOINT.md me —
+  covered-reference rejections bhi likhna (kya pehle reject hua, kaunse
+  exp me).
+
+## 4. REPLY FORMAT (user ki preference)
+
+- **Hinglish**, seedha, numbers ke saath (before/after)
+- Har round ke end me official baseline isi format me:
+  **+net / WR% / dd / N bakes (M active) / T tests**
+- User puchhe "kuch add hua?" to sirf sachchai — pending/zero bhi bolna
+
+## 5. KNOWN GAPS / LIMITS (ghalti se re-test ya naya promise nahi)
+
+- Sab gaps + restore steps: `RESTORE.md` (data, Alpaca keys, APK,
+  live-run, data-limitations — exp references ke saath)
+- Already-rejected families dobara test MAT karo (config.example.yaml
+  rejected-list me sab exp-references hain)

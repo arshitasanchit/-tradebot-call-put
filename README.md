@@ -2,6 +2,9 @@
 
 ## 🔴 FRESH CHAT / RESET? PEHLE YE (A-to-Z AUTO-SETUP)
 
+**AGENT HO TO `AGENTS.md` padho — standing rules wahan hain (apne-aap
+apply hone wali file).**
+
 ```
 python harness/bootstrap.py
 ```
