@@ -5,6 +5,10 @@ wahin se continue karo.
 
 ## NAYA CHAT / SANDBOX RESET — FULL RESUME (ek ek tinka wapas)
 
+**Pehla sawal hamesha: "kuch reh gaya? kya nahi hai?" — uska jawab
+`RESTORE.md` me hai** (har missing/blocked cheez + restore raasta +
+fallback, ek hi file me).
+
 Repo khud me apna poora setup carry karta hai. Order me:
 
 1. Clone + branch: `git checkout master` (default `main` PURANA hai —

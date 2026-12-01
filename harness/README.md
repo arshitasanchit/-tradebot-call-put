@@ -3,6 +3,9 @@
 Ye directory ka maqsad: **fresh chat ya sandbox reset ke baad bhi ek ek tinka
 resume ho jaye.** /tmp wipe ho jaye to bhi sab yahan se wapas aata hai.
 
+**Kya missing/blocked hai aur kaise restore hoga: repo-root ke `RESTORE.md`
+me** (data, keys, APK, live-run, data-limitations — sab ek jagah).
+
 ## Fresh-chat resume steps (order me)
 
 1. Repo clone karo (branch **master** — default branch `main` purana hai):
