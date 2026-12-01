@@ -1341,3 +1341,26 @@ alpaca:
   # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
   # 6/10. BOOKS ERA 17/17.
   # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp145: Book 18 'Trade and Grow Rich'
+  # (Shantharaj & Nayak, Notion Press 2018, 168p) ====================
+  # 168/168 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; 3 near-
+  # empty: p1-2 cover + p124 divider). Family-map:
+  #   Dow theory basics = structure exp110 INVERTED
+  #   ADX/DMI trend-reversal = exp132 INVERTED (DI + ADX)
+  #   BB squeeze = volatility-breakout family
+  #   RSI 40-60 zone-regime = regime exp130/132; regular + HIDDEN
+  #     RSI divergences = divergence family (exp112 watchlist DIV)
+  #   trail-SL = trailing exp132; time-based exit = BAKED
+  #     time_stop_bars=18; R:R exit = exp105/123
+  #   2% position sizing = exp109 REJECT
+  #   H&S/cup-handle/flag/triangle = chart-pattern CLOSED exp133
+  #   Flexi-Fixing 25% partial + trail = scale-out exp128 EDIT-1
+  #     REJECT
+  #   pyramiding/adding-positions = exp140 REJECT (engine-verified)
+  #   news examples = data NAHI; interviews/quotes = exp105
+  #     INHERENT/educational; S/R basics = engine INHERENT
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 18/18.
+  # ------------------------------------------------------------------

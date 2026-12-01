@@ -1895,3 +1895,53 @@ humare accumulated rejects se ALIGN karta hai), no scan (exp136-143 precedent).*
 Baseline UNCHANGED: +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30
 active) / 119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10.
 BOOKS ERA: 17/17 (9 mechanical-scanned + 8 fundamental/zero/reference).
+
+## BOOK 18 — "Trade and Grow Rich" (Indrazith Shantharaj & Kirankumar Nayak, 168p) — exp145
+
+User diya `DOC-20261129-WA0013.pdf` → identify: **"Trade and Grow Rich:
+Adventurous Journey to Successful Trading" (Indrazith Shantharaj & Kirankumar
+Nayak, Notion Press 2018, 168p)** — Indian retail trader guide (basics se
+interviews tak). Copied `books/trade_and_grow_rich.pdf`, extracted
+`books/trade_and_grow_rich_fulltext.txt` (168/168, 206k chars).
+DUPLICATE CHECK: library me nahi — NEW BOOK ✓.
+
+**PAGE-COVERAGE AUDIT: 168/168 pages** (zero extract-fails; sirf 3 near-empty:
+p1-2 cover + p124 divider; full page-map + chapter-heading scan + spot reads).
+Structure: Ch1 failure-psychology/journal; Ch2 basics (bar/candlestick charts,
+Dow theory trends, timeframe selection table); Ch3 S/R + trendlines + volume +
+cricket-analogy trading styles; Ch4 indicators demystified (momentum class,
++/-DMI, ADX trend-reversal system, Bollinger-Band squeeze, RSI 40-60/60+/-60
+zone-regime rules, RSI regular + HIDDEN divergences with multiple failure
+examples); Ch5 entry/exit (Abhimanyu metaphor, ideal entries, R:R exits, trail
+SL, time-based exit, dynamic exit); Ch6 risks + 2% position sizing; Ch7
+holding rules + chart patterns (H&S, cup-and-handle, flags, triangles) +
+"Flexi-Fixing" (book 25% at target, trail rest) + news examples; Ch8 journal +
+pyramiding/adding-positions worked example (17-risk → 182-point win); Ch9
+mindset/trading-as-business; Ch10 interviews (8 Indian traders) + quotes.
+
+**Family-map — saara content humari closed/rejected families me:**
+- Ch2 Dow theory uptrend/downtrend definitions = structure family exp110
+  INVERTED (+ O'Neil/Malkiel khud Dow REJECT).
+- Ch4 ADX trend-reversal + DMI = exp132 ADX<20 INVERTED + DI gate INVERTED
+  (direction family); BB squeeze = volatility-squeeze breakout = breakout/
+  volatility family; RSI zone-regime (40-60 sideways) = regime gate exp130/132
+  REJECT; RSI regular divergence = exp112 (watchlist DIV_bull_call n=2, 10y);
+  RSI HIDDEN divergence = same divergence family (daily-chart regime context =
+  INVERTED) — watchlist DIV already covers.
+- Ch5 trail-SL = trailing family exp132 curve-destroyer; time-based exit =
+  engine BAKED (time_stop_bars=18); R:R-based exit = exp105/123.
+- Ch6 2% risk/position-sizing = exp109 planned-risk-cap REJECT.
+- Ch7 H&S/cup-handle/flag/triangle = chart-pattern family CLOSED till 10y
+  (exp133); Flexi-Fixing (25% partial booking + trail) = scale-out family
+  exp128 Douglas EDIT-1 REJECT; news-heading examples = news data NAHI.
+- Ch8 pyramiding/adding positions = exp140 Darvas pyramid REJECT (engine-
+  verified: net girta hai ya monster-fluke).
+- Ch9-10 mindset/interviews/quotes = exp105 INHERENT + educational.
+- Ch3 S/R basics = level concepts engine me INHERENT (range edge) — koi naya
+  formula/trigger nahi.
+
+**Book 18 ZERO bakes (zero genuinely-new testable mechanical rules), no scan
+(exp136-144 precedent). Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 /
+26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50
+WR 34.5% 6/10. BOOKS ERA: 18/18 (9 mechanical-scanned + 9 fundamental/zero/
+reference).
