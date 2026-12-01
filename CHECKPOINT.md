@@ -2358,3 +2358,68 @@ Baseline UNCHANGED (verified exp151 me): +5598.75 / 69.2% / -17.19 / 26
 trades / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10. VIDEO ERA
 21/21. TOOL-NOTE: yt-dlp auto-sub pipeline ab house-standard hai video
 URLs ke liye (URL do → transcript nikal ke full-read hota hai).
+
+## exp153 — CHANNEL AUDIT: @nq_cam (NQ futures SMC/ICT channel, 79 videos) — 30/79 full transcripts read, ZERO scans, ZERO bakes
+
+**TOOLING (house-standard upgrade):** YouTube page-fetch + yt-dlp both
+bot-blocked hain (429/IpBlocked/cookies). Naya pipeline: pip
+`youtube-transcript-api` (innertube direct) — seconds me transcript, par
+~30 rapid fetches ke baad YouTube IP-block (IpBlocked) lagta hai.
+Fallback repo try kiya: mjzd7/youtube-transcript-downloader (proxy-rotation)
+— is sandbox ke network se uske proxy-sources unreachable. Invidious
+instances (10) bhi dead/blocked. CONCLUSION: youtube-transcript-api +
+cool-down cycles (batches of ~25-30, 20-30 min gap) = house standard.
+**STATUS: 30/79 transcripts fetched+read, 49 pending (block clear hone pe
+next round me fetch honge — pending list /tmp me + niche documented).**
+
+**CHANNEL STRUCTURE (79 videos):** ~30 "backtesting session (IFVG's)" +
+~15 "price action recap" (sab EK HI model ka application/demo) + ~14
+concept-teaching + ~7 psychology + shorts. Vocab-analysis confirmed:
+sessions/recaps me wahi Po3/KeyOpens/RB/SMT/DOL/PDA/OTE/Judas terms —
+koi alag system nahi.
+
+**READ (30): concept-teaching 9** — main model session (Po3+KeyOpens+IFVG+RB,
+65min), Key Opens (guQ2ctgXYCg), Key Opens-why/time-shapes (afLme-akOwE),
+Rejection Blocks (lDN_RTJshSk), OTE (xlWRHxrIdII), Top/Bottom-tick LTF-Po3
+(J0w-GEGsHtk), LTF-entries-in-HTF-conditions (vZo5pNebgzI), KeyOpens+Po3+IFVG
+(kpdkMD257-I), Po3+KeyOpens+RB (Awe9T80uxZM); **sessions 13** (incl. 41RR
+week, 2 full 65-80min backtests); **week recaps 6**; **psych 2**.
+
+**FAMILY-MAP (channel = ek hi ICT/SMC system):**
+1. **Po3 / AMD / OXXC (open-high-low-close fractal, manipulation leg)** =
+   SMC/structure exp110 CLOSED (INVERTED) + ICT Power-of-3 already rejected
+   exp151 (video-1) — fractality/sec-level entry = MTF exp97/100 CLOSED
+2. **Key Opens (midnight/8:30/9:30/10am, "location not bias", time-based
+   PO3)** = day-type gates exp118/134 + level-formula exp134/135 + TPO
+   exp94/98 CLOSED; "open ke neeche buy" gate exp151 me hi reject
+3. **IFVG (inverted FVG)** = level/imbalance family exp134/135 + SMC exp110
+4. **RB (Rejection Blocks: body-extreme zone after sweep + displacement,
+   reaction-entry)** = level-formula exp134/135 (body-derived level,
+   Camarilla/pivot family) + wick-rejection exp133 + sweeps exp95/96/108
+5. **OTE (Fib 62-79%, sweet-spot 0.705)** = Fib/level exp134/135 CLOSED
+   (golden-pocket exp150 batch me hi reject)
+6. **SMT (NQ/ES correlated divergence)** = cross-instrument DATA NAHI
+   (single-underlying SPY harness)
+7. **DOL / LR-vs-HR liquidity / PDA attack-defense** = liquidity/sweep
+   family exp95/96/108 + SMC exp110
+8. **MMXM (unmitigated FVGs)** = SMC exp110
+9. **HR-vs-HR conditional reaction, all-time-highs rules** = qualitative
+   context (mechanical rule nahi)
+10. **Psych videos (self-perception loop, process-over-PnL, revenge trading)**
+    = exp105 INHERENT
+11. **"100% Win Rate Backtesting" titles** = hand-picked winning sessions —
+    survivorship demo (exp133 ka LIE-lesson: claimed 91% → real 38%)
+
+**PENDING (49, IpBlocked):** concept — SMT(apeJHeRLqHc), Stacked-Po3(QM69ib4Y-30),
+PDA-attack-vs-defense(tu6TOfQNQWA), TRUE-manipulation(wx0R6cZk6dM),
+HTF-narrative-via-LTF-PDAs(jacIi-MAfxo), Daily-Bias(KUF4V_OtulI),
+IFVG-pattern(hJHkpHrH004), OXXC&Po3(zAHRlnCIVFw), Current-DOL(ulurCGAf6JQ),
+HR-vs-LR-liquidity(xYQqgeXox10), MMXM-unmitigated-FVG(k-26aPpVXak),
+A+-IFVG-model(zBRIc7PUPyA), Sponsorship-continuation(VOAL3J_Vobg) + psych
+4 + sessions/recaps ~28. NOTE: titles se ye sab upar ke hi 8 families me
+map ho rahe hain — read hone pe confirm hoga.
+
+**exp153 ZERO scans, ZERO bakes (pending videos bhi closed families ka
+vocabulary use karte hain).** Baseline UNCHANGED: +5598.75 / 69.2% / -17.19
+/ 26 trades / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10. VIDEO ERA
+21/21 channels/videos + channel-audit 30/79 read.
