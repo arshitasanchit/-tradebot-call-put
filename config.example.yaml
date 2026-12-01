@@ -459,6 +459,15 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp119: Spanish SMC loop (sweep-CHoCH-FVG-TP) =======
+  # Spanish SMC video ("Liquidity Sweep, cambio de estructura, FVG, Take
+  # Profit") — ZERO bakes, COVERED-REFERENCE reject. Har component covered:
+  # sweep 4x (exp95/96/108/110), CHoCH exp110 (volatility-magnet, BOS
+  # INVERTED), FVG 4x (exp79/96/100/106), fixed TP = design N/A (exp111/
+  # 105). Composite = covered-components ka combination — exp111 ILM
+  # precedent (re-test nahi hota). Video me koi numeric angle/definition
+  # nahi. Scan skip at coverage-check. Koi wiring nahi.
+
   # ==================== exp118: Three Doors (open vs yesterday VA) =========
   # Market-profile day-type video — ZERO bakes. Video: yesterday ka range
   # + value area (70% business) mark karo; open location se day-type:

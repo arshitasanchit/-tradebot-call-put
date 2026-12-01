@@ -248,6 +248,10 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Spanish SMC loop (exp119, "Liquidity Sweep, cambio de estructura, FVG,
+  Take Profit"): COVERED-REFERENCE reject — sweep 4x (exp95/96/108/110),
+  CHoCH exp110 (INVERTED), FVG 4x (exp79/96/100/106), TP fixed N/A.
+  Composite = exp111 precedent, no new angle, scan skip.
 - Three Doors day-type (exp118, open vs yesterday value-area video): ZERO
   bakes — DOOR3_run n=10 WR 80% avg +363 strongest group in weeks PAR both
   top monsters andar (+1303.50 + +1039.37 = 64% net) = monster-check
