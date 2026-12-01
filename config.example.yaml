@@ -459,6 +459,30 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp114: AMD model (Accum-Manipulation-Distribution) =
+  # "Accumulation, Volume Profile, Manipulation, Distribution" video — ZERO
+  # bakes, UNTESTABLE at engine entries (exp104 flat-top n=0 / exp106
+  # zone-retest n=0 family ka 3rd composite-context reject).
+  # Video model: sideways accumulation range -> fixed-range VP -> POC ->
+  # sweep below range low (manipulation) -> push through POC -> wait pullback
+  # -> POC retest from above with bullish reaction = BUY; SL below manip low.
+  # Coverage-check: VP/HVN-LVN exp29/98, sweeps exp95/96/108, POC proxy
+  # exp94 — exact composite naya tha, honestly scan kiya.
+  # scan114.py (pehla run): saare 26 entries AMD_none me — kisi entry ke
+  # waqt 24-bar sideways range (<=3xATR) hi nahi. BUG CAUGHT + FIXED:
+  # scan114.py me sweep check acc-window ke andar hi tha (self-comparison —
+  # kabhi True nahi ho sakta). scan114b.py me range-part/manip-part ALAG
+  # kiye (range = closed[-(R+S):-S], manip = closed[-S:]):
+  #   FIXED (R24,S8,3.0xATR): AMD_none n=3 3/3 +759.33 avg +253 (sirf
+  #     sideways context, sweep/retest NAHI — video ka entry-rule nahi;
+  #     n=3 too small, Z_sup/DIV observe-list precedent) | AMD_notrend n=23
+  #   LOOSE (R36,S12,4.0xATR): AMD_sweep_only n=1 +265.48 | AMD_notrend n=25
+  #   DONO variants me AMD_full n=0, AMD_retest_nosweep n=0,
+  #   AMD_sweep_nearpoc n=0 — sweep+POC-retest entry context engine ke
+  #   EMA9/VWAP-cross momentum entries ke saath KABHI coincide nahi hota.
+  # Airtight: fix + loose dono ke baad bhi n=0. Koi naya flag wire nahi hua.
+  # scan114.py + scan114b.py harness/ me worked examples.
+
   # ==================== exp113: No Wick Strategy (X Ghost Wickless) =========
   # "No wick strategy" video — ZERO bakes, core claim INVERTED (5th inverted
   # video-claim; 3rd wickless/zone-tap family rejection after exp104

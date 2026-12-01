@@ -248,6 +248,15 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- AMD model (exp114, "Accumulation, Volume Profile, Manipulation,
+  Distribution" video): UNTESTABLE at engine entries — saare 26 entries
+  AMD_none/notrend me; AMD_full/retest_nosweep/sweep_nearpoc sab n=0.
+  Scan bug pakda gaya aur fix kiya (sweep acc-window ke andar self-compare
+  tha — kabhi True nahi hota); FIXED + LOOSE (R36/S12/4xATR) dono variants
+  me composite context kabhi coincide nahi hota (sirf sideways-context n=3
+  3/3 +253 avg, sweep_only n=1 — chhote-n, video ka entry-rule nahi).
+  exp104/exp106 family ka 3rd n=0 composite-context reject. ZERO bakes,
+  ZERO wiring.
 - "No Wick Strategy" video (exp113, X Ghost Wickless Candles): core claim
   INVERTED — video: flat-top bearish candle retrace tap -> dump "every single
   time"; data: NW_sell_align n=8 WR 37.5% avg +19.31 (worst group), tap ke
