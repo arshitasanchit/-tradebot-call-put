@@ -459,6 +459,18 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp124: Cloud AI self-evolving bot promo ============
+  # "Mera cloud trading bot kuch ghanton me itna profit bana deta hai"
+  # video — ZERO bakes, N/A / MARKETING round. Claims: news/tweets se
+  # self-evolve (harness me news data NAHI — untestable, exp106 no-data
+  # precedent; profit screenshot unverifiable, exp116 marketing precedent);
+  # 'simulation pehle, phir real' = bot me ALREADY HAI (PaperBroker paper
+  # mode + real switch — video ka sabse sensible point); 24/7 = already
+  # design goal; crypto/US/India multi-market = scope-badhaav N/A;
+  # episodes/lessons/evolution dashboard = UI N/A (exp112 precedent).
+  # NOTE for future: news-sentiment feed ek din data mile to scan-able —
+  # abhi harness me no data. Scan skip. Koi wiring nahi.
+
   # ==================== exp123: Win-rate vs R:R video =======================
   # "90% WR hone par bhi loss ho sakta hai" video — ZERO bakes, COVERED-
   # REFERENCE reject. Video: 2:1 R:R banao (1 loss, 2 profit); loss fix
