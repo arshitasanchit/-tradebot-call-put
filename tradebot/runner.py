@@ -40,6 +40,7 @@ class Runner:
         self.stopped = False
         self._position = None
         self.current_day = None
+        self._market_type_regime = None  # BOOK3 EDIT-4 regime cache
         self._restore_state()
 
     def _restore_state(self) -> None:
@@ -113,6 +114,17 @@ class Runner:
             log.info("new day %s, resetting daily risk", today)
             self.risk.reset_day()
             self.current_day = today
+            # BOOK3 EDIT-4: aaj ka Tharp market-type regime (precomputed JSON)
+            regime_path = getattr(self.strategy, "market_type_regime_path", None)
+            if regime_path:
+                try:
+                    from tradebot.market_type import load_regime
+                    if getattr(self, "_market_type_regime", None) is None:
+                        self._market_type_regime = load_regime(regime_path)
+                    if hasattr(self.strategy, "market_type_today"):
+                        self.strategy.market_type_today = self._market_type_regime.get(today, "")
+                except Exception as exc:  # regime data missing -> gate open (no data)
+                    log.warning("market_type regime load failed: %s", exc)
             self.persist_state()
 
     def _pick_contract(self, direction) -> str:

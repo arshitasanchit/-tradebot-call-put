@@ -60,6 +60,12 @@ class SmartExitConfig(ConfluenceConfig):
     # BOOK (Trading in the Zone p135-136): scale-out thirds + risk-free stop
     # 0 = disabled; >0 = premium is itne % gain par 1/3 book + stop entry pe
     scaleout_gain_pct: float = 0.0
+    # BOOK3 EDIT-4 (Tharp, Super Trader p6/p117): market-type regime gate.
+    # market_type_allow: empty tuple = gate OFF; else allow-list of the six
+    # Tharp types (bull/bear/sideways x volatile/quiet). market_type_align:
+    # bull -> call only, bear -> put only, sideways -> no trade.
+    market_type_allow: tuple = ()
+    market_type_align: bool = False
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -75,6 +81,8 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.range_middle: bool = False
         self.chop: bool = False
         self.bos: bool = False
+        # BOOK3 EDIT-4: aaj ka Tharp market-type (runner/harness set karta hai)
+        self.market_type_today: str = ""
         self.breadth_pos_frac: Optional[float] = None
         self.breadth_neg_frac: Optional[float] = None
         self.breadth_strong: bool = False
@@ -150,6 +158,15 @@ class SmartExitStrategy(ConfluenceStrategy):
         direction = super().entry_signal(bars)
         if direction is None:
             return None
+        # BOOK3 EDIT-4 (Tharp market-type regime gate)
+        if self.config.market_type_allow:
+            from tradebot.market_type import gate_allows
+            if not gate_allows(self.market_type_today, self.config.market_type_allow):
+                return None
+        if self.config.market_type_align:
+            from tradebot.market_type import align_allows
+            if not align_allows(self.market_type_today, direction.value):
+                return None
         if self.config.block_call_after > 0 and direction.value == "call":
             ts = bars[-1].timestamp
             if ts.hour + ts.minute / 60.0 >= self.config.block_call_after:

@@ -851,3 +851,113 @@ numbers hi use hue (BASE4Y_01..10).
 
 **Book 2 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
 32 bakes (30 active) / 110 tests; 4y chunked: 351 trades / +4962.50 / 34.5% / 6/10
+
+
+## BOOK ERA (exp130) — Book 3: Van K. Tharp, "Super Trader" (256 pages, full text read)
+
+**READ PROOF:** PDF user-uploaded -> `books/super_trader.pdf` -> `books/supertrader_fulltext.txt`
+(411,882 chars, 256 `===PAGE N===` markers, null-bytes cleaned). Front matter + ToC (p4-7),
+Preface (p8-11, Joe Smith story + market-type teaser), Introduction + Five Steps (p12-27),
+Part 1 self-work (p28-111), Part 2 business plan (p112-151), Part 3 system design (p152-191),
+Part 4 position sizing (p192-223), Part 5 optimal performance (p224-247), Glossary (p248-251),
+Index (p252-256). Engine-relevant sections (market-type model, exits, six keys, CPR sizing,
+equity models, sizing models list, R-multiple simulator) padhe line-by-line.
+
+**PAGE-COVERAGE AUDIT (256/256 pages, PDF p = book p + 13):**
+- p1-3 cover/copyright: N/A. p4-7 Contents: N/A.
+- p8-11 Preface (Joe Smith average-investor): psychology N/A.
+- p12-27 Introduction + Five Steps (p19-20: MARKET-TYPE MODEL DEFINITION — 13-week
+  rolling window, |change| < 5.53% = sideways else bull/bear; 13-week ATR% >= 2.87%
+  = volatile; six types; Table 1-1 58-year distribution): -> **EDIT-4 TESTED** (neeche).
+  Marble game / expectancy 0.8R (p20-22): R-multiple thinking = exp109 already measured
+  (planned risk + R-mults per trade) = INHERENT.
+- p28-111 Part 1 (trading type, commitment, responsibility, beliefs, mindfulness,
+  dissociation, stuck states, vitamins-for-soul, discipline, stored charge, self-work
+  completion): psychology/human-only, zero mechanical rules = N/A.
+- p112-151 Part 2 (business plan, mission, objectives, market beliefs, big picture
+  p128-131 incl. Table 2-1 weekly market types, tactical strategies checklist
+  p132 six-type coverage question, daily procedures, worst-case contingency p140-143,
+  business systems, four quadrants): planning/human rules = N/A. Six-type coverage
+  question = EDIT-4 family (tested). Relative-strength big-picture (p128-129) = needs
+  world-ETF RS data = no data N/A.
+- p152-155 System-design-beliefs (Schwager fit): human N/A. p156-159 Trading Concepts
+  (trend following, value, band, seasonal, spread, arbitrage, intermarket): concept
+  catalogue, koi naya mechanical rule nahi (band/value/seasonal = already-rejected
+  families ya no-data) = N/A.
+- p160-163 Setups-not-important + CANSLIM: setup catalogue = engine confluence already
+  = INHERENT. p164-167 stock-selection myth: N/A.
+- p168-175 Exits Are the Key (random-entry 3x20-day-ATR trailing abort/exit; tight vs
+  wide initial stops; 4R target -> tighten stop 3x -> 1.6x vol; 25% trailing stock
+  exit): **exit-family test.** Hamara engine = low-R scalper, stop kabhi trigger nahi
+  hota (exp105 exact no-op), realized losses tiny (worst -18.08); 4R-target tighten
+  kabhi fire nahi hota (wins max +0.43R) -> never-fires on our system = INHERENT/
+  unreachable (same never-fires proof pattern as EDIT-3 60d). Daily-ATR 3x wide stop
+  = opposite direction (wide stops) — exp105 ne tighter SL no-op dikhaya, wider =
+  sirf risk badhata = rejected by monotonicity.
+- p176-179 R-multiple exercise tables (task: express trades as R): INHERENT (exp109
+  measured full R-distribution; R-multiple simulator problems p220-223 documented).
+- p180-183 Six Keys to a Great System (reliability, profit size, costs, opportunity,
+  capital, position sizing) + 10 common elements: framework — hamare paas sab covered
+  (69.2% WR, tiny losses, zero commissions modelled, opportunity = confluence fires,
+  position sizing = boost stack) = INHERENT.
+- p184-187 "It didn't work" mentality + MAE example: research philosophy = INHERENT
+  (humara step-by-step protocol isi ka live form). MAE tighter stops = exp105/109
+  family REJECT.
+- p188-191 Trading Reality Check: psychology N/A.
+- p192-199 System Quality and Position Sizing + Position Sizing More Important
+  (Brinson 91% asset-allocation, marble game 100 equities): framework = INHERENT.
+- p204-207 CPR Model (P = C/R percent-risk sizing, 1% default): **= EDIT-2
+  planned_risk_cap_pct EXACTLY** — ALREADY TESTED on 60d (10/15/20% worse) AND 4y
+  (RCAP15 10-chunk -2166.77 worse) = REJECT by reference.
+- p208-211 Position Sizing Basics + 1% risk table + Types of Equity Models (core/
+  total/reduced-total equity): single-position engine (ek waqt me 1 position) ->
+  equity-model differences kabhi fire nahi karte = INHERENT-unreachable.
+- p212-215 Different Position Sizing Models (20-model list): (1) fixed units, (3)
+  percent-margin, (11) fixed-ratio, (16) optimal f, (17) Kelly — wholesale sizing
+  replacements; EDIT-2/exp109 family curve already dikhata hai ki risk-cut monotone
+  worse hai, aur Kelly/opt-f MORE risk = dd worse = rejected by documented curve.
+  (14) scaling out = EDIT-1 REJECT. (15) scaling in = EDIT-1 family REJECT. (20)
+  max-drawdown sizing = EDIT-3 REJECT. (19) market's-money = dd-reducer family
+  (EDIT-3) REJECT. (6) portfolio heat / (5) group risk = single-position engine me
+  = planned-risk-cap = EDIT-2 family REJECT.
+- p216-223 Purpose of Position Sizing + optimizer simulation + R-multiple simulator
+  problems: methodology — already used (4y chunk audits) = INHERENT.
+- p224-234 Part 5: Keep It Simple (7-chunk mind limit), Holy Grail (heuristics,
+  mistakes-cost-4R), Misc Ways to Grow (more systems/markets/traders), fundamentals
+  chapter, Answers quiz: philosophy/business = N/A. "Avoid predictions" (p247):
+  engine already prediction-free (signals-only) = INHERENT.
+- p248-251 Glossary, p252-256 Index: reference = N/A.
+RESULT: har page accounted. Sirf EK genuinely new testable rule mila = Tharp
+market-type regime gate. Baaki ya to already-rejected families (by reference, dono
+windows pe tested) ya engine-inherent/never-fires/human-only.
+
+**EDIT-4 — Tharp market-type regime gate (p19/p117 + p132):** `tradebot/market_type.py`
+(NEW: exact book spec — 13-week = 65 trading days, |chg| 5.53% trend th, 65d ATR%
+2.87% vol th -> 6 types) + `SmartExitConfig.market_type_allow: tuple = ()` +
+`market_type_align: bool = False` (both DISABLED default) + gate in
+`SmartExitStrategy.entry_signal` + runner/_roll_day regime JSON wiring
+(`market_type_regime_json` config) + verify84b HARNESS_MARKETTYPE_JSON env. Regime
+series precomputed: `/tmp/regime_full.json` (Alpaca pre-2022-12 daily bars 149d +
+4y 5m->daily; builder /tmp/build_regime.py saved in /tmp + logic in market_type.py).
+KEY DATA FINDING: SPY 2022-12..2026-11 = **0 volatile days** (Tharp's 2.87% ATR th
+2008-era hai), bull_quiet 444 / sideways_quiet 555 / bear_quiet 84.
+Safety: 119/119 tests (+9 new), official_stack EXACT +5598.75.
+Results:
+- 60d TREND-gate (allow bull/bear only): 3 trades +2040.70 vs 26 tr +5598.75 = -3558.05 worse
+- 60d ALIGN-gate (bull->call, bear->put, sideways->block): 1 trade +987.50 = -4611.25 worse
+- 60d VOL-gate (volatile-only): 0 trades — rule kabhi fire nahi karta
+- 4y TREND 10-chunk: 180 tr **+324.93** vs +4962.50 = **-4637.57 worse**, 4/10 chunks
+  positive (bar 6/10) -> FAIL
+- 4y ALIGN 10-chunk: 22 tr **-132.52**, 1/10 positive -> FAIL
+- Sanity check kiya: chunk01 ALIGN 0-trades legit (saare 47 ungated signals PUTS,
+  sideways/bull days pe ALIGN unhe block karta hai — wiring sahi).
+**ROOT CAUSE (honest):** bot ka edge = frequent small-R scalps HAR condition me.
+Sideways days (555/1083 = 51% of 4y) block karna = Tharp ka apna Key #4 (trading
+opportunity) destroy; bacha hua trend-day subset WR collapse (25-30% vs 69.2%) kyunki
+confluence signals trend-days pe direction-mixed hote hain (puts on bull days profitable
+rahe hain — ALIGN ke 0-trades proof). Volatile axis humare data pe degenerate.
+**VERDICT: REJECT — dono variants, dono windows. Code disabled-default rehta hai
+(config me documented, kabhi bhi on kar sakte ho).**
+
+**Book 3 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / **119 tests**; 4y chunked: 351 trades / +4962.50 / 34.5% / 6/10.

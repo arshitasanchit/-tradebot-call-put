@@ -1010,3 +1010,23 @@ alpaca:
 # Zero bakes from Book 2. Baseline UNCHANGED:
 #   60d: 26 trades +5598.75 / 69.2% WR / -17.19 dd / 32 bakes (30 active) / 110 tests
 #   4y chunks: 351 trades +4962.50 / 34.5% WR / 6/10 positive
+
+# =====================================================================
+# exp130 — BOOK 3: Van K. Tharp, "Super Trader" (256 pages) — EDIT-4
+#   Tharp market-type regime gate (p19/p117/p132) — REJECT (both windows)
+#   Spec: 13-week (65 trading days) rolling window. change = close/close[-65]-1.
+#   |change| < 5.53% -> sideways, else bull/bear. 65d daily ATR% >= 2.87%
+#   -> volatile, else quiet. 6 types. Gate: trade only types in allow-list
+#   (empty = OFF), align mode: bull->call-only / bear->put-only / sideways->block.
+#   Data finding: SPY 2022-2026 has ZERO volatile days (threshold is 2008-era).
+#   60d:  TREND 3 tr +2040.70 (-3558.05), ALIGN 1 tr +987.50 (-4611.25), VOL 0 tr
+#   4y:   TREND 180 tr +324.93 (4/10 chunks) vs baseline +4962.50 (6/10);
+#         ALIGN 22 tr -132.52 (1/10). REJECT both — opportunity destroyed,
+#         trend-day subset WR collapses to 25-30%.
+#   LIVE USE (agar kabhi on karna ho): strategy: section me ye keys (neeche
+#   disabled values documented):
+# exp130 DISABLED-DEFAULT KEYS (strategy: section ke andar daale jaate hain):
+#   market_type_allow: []        # allow-list of 6 types; empty = gate OFF
+#   market_type_align: false     # bull->call only, bear->put only, sideways->block
+#   market_type_regime_json: ""  # precomputed regime JSON path (runner reads daily)
+# =====================================================================

@@ -62,6 +62,12 @@ for s, closes in breadth.items():
 syms = list(BREADTH.keys())
 _SORTED = {s: sorted(BREADTH[s].keys()) for s in syms}
 
+# BOOK3 EDIT-4: Tharp market-type regime series (optional)
+REGIME = {}
+if os.environ.get("HARNESS_MARKETTYPE_JSON"):
+    with open(os.environ["HARNESS_MARKETTYPE_JSON"]) as _f:
+        REGIME = json.load(_f)
+
 def fracs_for(ts):
     target = naive(ts)
     pos = neg = tot = 0
@@ -86,6 +92,8 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
                           gamma_expiry_weekdays=(4,), tight_cross_sep=0.092,
                           gas_box_th=box_th, ignite_vol_th=ign_th, gap_dn_boost_th=-4.567, crowd_rush_th=1.386, flash_th=fl_th, monop_th=mp_th, ghost_vol_th=0.8, ghost_rng_th=1.2)
     defaults.update(fx)
+    if isinstance(defaults.get("market_type_allow"), list):
+        defaults["market_type_allow"] = tuple(defaults["market_type_allow"])
     cfg = SmartExitConfig(**defaults)
     strat = SmartExitStrategy(cfg)
     risk = AdaptiveRiskManager(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), strat,
@@ -106,6 +114,8 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
         if day != ts.date():
             day = ts.date()
             risk.reset_day()
+            # BOOK3 EDIT-4: aaj ka Tharp market-type strategy ko batao
+            strat.market_type_today = REGIME.get(str(day), "")
         window.append(bar)
         broker.feed_bars(window)
         pos = broker.open_position()

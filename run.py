@@ -95,8 +95,13 @@ def main():
                     csd_lookback=int(strat_cfg.get("csd_lookback", 0)),
                     monop_th=strat_cfg.get("monop_th", 0.0),
                     min_flags=strat_cfg.get("min_flags", 0),
+                    market_type_allow=tuple(strat_cfg.get("market_type_allow", [])),
+                    market_type_align=bool(strat_cfg.get("market_type_align", False)),
                 )
             )
+            # BOOK3 EDIT-4: precomputed Tharp market-type regime JSON (optional)
+            if strat_cfg.get("market_type_regime_json"):
+                strategy.market_type_regime_path = strat_cfg["market_type_regime_json"]
             logging.getLogger("tradebot").info(
                 "confluence + smart exit: TP +%.0f%%, stop -%.0f%%, time-stop %d bars",
                 strat_cfg.get("smart_tp_pct", 9.0),
