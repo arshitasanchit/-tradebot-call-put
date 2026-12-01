@@ -1,0 +1,123 @@
+"""MASTER ENGINE VERIFY HARNESS (verify84b) — repo-persisted copy.
+
+Ye wahi /tmp/verify84b.py hai jo poora exp84+ era chala raha hai (sandbox
+reset me /tmp wipe ho jaye to yahan se recover karo — byte-identical copy).
+
+run() signature:
+    run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0,
+        mp_mult=1.0, gh_mult=1.0, riskx=None, **fx)
+
+  box_th/ign_th/mult  = gas_box_th / ignite_vol_th / gas_ignite_mult
+  fl_th/fl_mult       = flash_th / flash_sale_mult
+  mp_th/mp_mult       = monop_th / monopoly_mult
+  gh_mult             = ghost_mult
+  riskx               = AdaptiveRiskManager overrides (SAB baked mults yahin
+                        se jaate hain — file me koi mult hardcoded NAHI hai)
+  fx                  = SmartExitConfig overrides (csd_lookback, doji_body_frac,
+                        min_flags, bullseye_th, ...)
+
+GOTCHAS (exp-era me do baar phansa):
+  - bullseye_th=0.3 riskx/BASE me dena bhool gaye to stack silently revert
+  - har full engine run ~35s; batch me max 3-4 runs per call
+  - PaperBroker.balance buy ke BAAD ka balance hota hai (cost deducted) —
+    risk calc ke liye pre-buy balance capture karo
+  - direction.value LOWERCASE hai ("call"/"put")
+  - _atr14 ko 15+ bars chahiye, warna None
+  - data: /tmp/spy_60d_5m.csv + /tmp/breadth_5m.json chahiye
+    (regenerate: harness/setup_data.py)
+"""
+import sys, json, bisect
+sys.path.insert(0, '/workspace/tradebot-call-put')
+from datetime import datetime
+from tradebot.backtest import load_bars_csv
+from tradebot.broker.paper import PaperBroker
+from tradebot.risk import AdaptiveRiskManager, RiskConfig
+from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+
+bars = load_bars_csv('/tmp/spy_60d_5m.csv')
+EV_DAYS = ("2026-09-16", "2026-10-28", "2026-09-11", "2026-10-13", "2026-11-10",
+           "2026-10-02", "2026-11-06", "2026-10-29", "2026-11-25")
+
+def naive(dt):
+    return dt if dt.tzinfo is None else dt.replace(tzinfo=None)
+
+with open('/tmp/breadth_5m.json') as f:
+    breadth = json.load(f)
+BREADTH = {}
+for s, closes in breadth.items():
+    BREADTH[s] = {naive(datetime.fromisoformat(t)): v for t, v in closes.items()}
+syms = list(BREADTH.keys())
+_SORTED = {s: sorted(BREADTH[s].keys()) for s in syms}
+
+def fracs_for(ts):
+    target = naive(ts)
+    pos = neg = tot = 0
+    for s in syms:
+        st = _SORTED[s]
+        m = BREADTH[s]
+        i = bisect.bisect_right(st, target)
+        if i < 4:
+            continue
+        ret = m[st[i-1]] / m[st[i-4]] - 1.0
+        tot += 1
+        if ret > 0.0003: pos += 1
+        elif ret < -0.0003: neg += 1
+    return (pos / tot, neg / tot) if tot else (None, None)
+
+def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=1.0, gh_mult=1.0, riskx=None, **fx):
+    defaults = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
+                          tp_pct=9.0, time_stop_bars=18, rsi_block_hi=75.0, rsi_block_lo=25.0,
+                          block_sweep_fades=True, event_days=EV_DAYS,
+                          dead_zone_vap=0.15, high_vol_range_pct=0.011, round_dist_atr=0.5,
+                          stop_loss_pct=27.0, block_call_after=13.5, min_truth_score=3,
+                          gamma_expiry_weekdays=(4,), tight_cross_sep=0.092,
+                          gas_box_th=box_th, ignite_vol_th=ign_th, gap_dn_boost_th=-4.567, crowd_rush_th=1.386, flash_th=fl_th, monop_th=mp_th, ghost_vol_th=0.8, ghost_rng_th=1.2)
+    defaults.update(fx)
+    cfg = SmartExitConfig(**defaults)
+    strat = SmartExitStrategy(cfg)
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), strat,
+                               adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
+                               after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
+                               vol_dry_mult=0.5, or_break_mult=1.5, range_middle_mult=0.5,
+                               chop_mult=1.25, bos_mult=1.5, breadth_strong_mult=1.25,
+                               dead_zone_mult=1.5, high_vol_mult=1.1,
+                               gas_ignite_mult=mult, flash_sale_mult=fl_mult, monopoly_mult=mp_mult, ghost_mult=gh_mult, **(riskx or {}))
+    window, day = [], None
+    trades = []
+    hit = 0
+    peak, equity, max_dd = 10000.0, 10000.0, 0.0
+    broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT")
+    for bar in bars:
+        ts = naive(bar.timestamp)
+        if day != ts.date():
+            day = ts.date()
+            risk.reset_day()
+        window.append(bar)
+        broker.feed_bars(window)
+        pos = broker.open_position()
+        if pos:
+            q = broker.get_option_premium(pos.contract)
+            reason = strat.should_exit(pos, window, q.premium)
+            if reason:
+                res = broker.sell_option(pos.contract, pos.qty)
+                if res.filled:
+                    pnl = (res.premium - pos.entry_premium) * 100 * res.qty
+                    risk.record_trade_close(pnl)
+                    equity += pnl
+                    peak = max(peak, equity)
+                    max_dd = min(max_dd, (equity - peak) / peak * 100)
+                    trades.append(pnl)
+        else:
+            pf, nf = fracs_for(bar.timestamp)
+            strat.breadth_pos_frac = pf
+            strat.breadth_neg_frac = nf
+            d = strat.entry_signal(window)
+            if d and risk.can_enter():
+                c2 = broker.pick_contract("BT", d)
+                qt = broker.get_option_premium(c2)
+                qty = int(risk.position_size(qt.premium, balance=broker.balance))
+                if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
+                    if strat.flash_sale or strat.monopoly:
+                        hit += 1
+    w = sum(1 for t in trades if t > 0)
+    print(f"{label}: {len(trades)} trades net {sum(trades):+.2f} win% {100*w/max(len(trades),1):.1f} dd {max_dd*100:.2f} boosted {hit}")

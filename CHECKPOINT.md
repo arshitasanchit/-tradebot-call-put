@@ -3,6 +3,27 @@
 Ye file journey ka durable record hai. Har nayi chat me isay parh kar
 wahin se continue karo.
 
+## NAYA CHAT / SANDBOX RESET — FULL RESUME (ek ek tinka wapas)
+
+Repo khud me apna poora setup carry karta hai. Order me:
+
+1. Clone + branch: `git checkout master` (default `main` PURANA hai —
+   saara kaam `master` par pushed hai)
+2. `pip install -r requirements.txt`
+3. Data: `python harness/setup_data.py --from-repo` (repo copies se
+   guaranteed same baseline) — ya keys ho to `--fetch`
+4. Baseline check: `python harness/official_stack.py`
+   → expected: `26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6`
+   (alag aaya to ye NAYA official baseline — pehle note karo)
+5. `python -m pytest tests/ -q` (sab pass chahiye)
+6. Ye file + `harness/README.md` (gotchas + BAKE BAR) parho — continue
+
+Current state niche "Current official state" section me hai. Purane
+/tmp scripts (scan110.py, v107b.py, ...) reset me gaye — unka PATTERN
+`harness/verify84b.py` + `harness/official_stack.py` me preserved hai;
+har scan isi pattern se likha jata hai (official baseline pehle exact
+reproduce, phir concept tags).
+
 ## OFFICIAL BAKE BAR (exp102-103 learnings included)
 
 Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
