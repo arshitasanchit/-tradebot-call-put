@@ -1,8 +1,8 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 117,
-  "next_exp": 118,
-  "last_round_name": "Fibonacci golden zone (0.618-0.79 retrace entry) - ZERO bakes, UNTESTABLE at engine entries (golden band n=0; loose 0.5-0.79 n=1 sirf PUT +14.72; deep-retrace n=3 holds +1303.50 top monster)",
+  "last_exp": 118,
+  "next_exp": 119,
+  "last_round_name": "Three Doors day-type (open vs yesterday VA) - ZERO bakes: DOOR3_run n=10 WR 80% avg +363 strongest in weeks PAR both top monsters andar (monster-check reject); DOOR1 'be patient' INVERTED (4/4 wins)",
   "last_round_commit": "SEE GIT LOG (undo+redo round-close commit)",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
@@ -20,7 +20,7 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
-  "next_action": "User feeds next concept -> exp118 with OFFICIAL BAKE BAR",
+  "next_action": "User feeds next concept -> exp119 with OFFICIAL BAKE BAR",
   "pending_user": [
     "Agla concept/video feed (exp113)",
     "10y backtest (Alpaca keys ya yfinance 730d limit) — chhote-n bakes re-verify (doji n=5, no-CSD n=10, Z_sup n=2, DIV_bull_call n=2)",

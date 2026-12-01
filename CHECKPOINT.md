@@ -248,6 +248,12 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Three Doors day-type (exp118, open vs yesterday value-area video): ZERO
+  bakes — DOOR3_run n=10 WR 80% avg +363 strongest group in weeks PAR both
+  top monsters andar (+1303.50 + +1039.37 = 64% net) = monster-check
+  reject; DOOR1 "be patient" INVERTED (4/4 wins +507); DOOR3_fill n=0;
+  DOOR2_accept holds #3 monster; DOOR2_reject n=2 noise. VA 30-bucket
+  stability variant identical. Gap-day data point: 25/58 din gap-open.
 - Fibonacci golden zone (exp117, 0.618-0.79 retrace video): UNTESTABLE at
   engine entries — golden band me n=0 (loose 0.5-0.79 me bhi n=1, sirf
   PUT +14.72; CALL kabhi nahi). exp112 ka zone-band reject airtight hua

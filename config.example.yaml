@@ -459,6 +459,31 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp118: Three Doors (open vs yesterday VA) =========
+  # Market-profile day-type video — ZERO bakes. Video: yesterday ka range
+  # + value area (70% business) mark karo; open location se day-type:
+  # DOOR1 open inside VA = balanced, patient | DOOR2 outside VA inside
+  # range = lean, acceptance/rejection decide | DOOR3 outside range = gap,
+  # fill ya run? pehle 30 min se answer.
+  # Coverage: gap_dn baked, PDH/PDL exp96, VA/TPO exp98 (un-baked exp103),
+  # ORB exp106/111 — par open-location day-type classification untested.
+  # SCAN (official baseline exact reproduce +5598.75/69.2%/-17.19; VA =
+  # yesterday's 5m volume profile expand-from-POC 70%, 50 buckets):
+  #   DAY-TYPES 58d: DOOR1 balanced 12 din, DOOR2 lean 20, DOOR3 gap 25
+  #   (SPY me 58 me se 25 gap-open din!)
+  #   DOOR3_run n=10 WR 80% avg +363.04 — SABSE STRONG group in weeks, PAR
+  #     BOTH TOP MONSTERS andar (+1303.50 + +1039.37 = 64% of net);
+  #     bina monster +1287/8 avg +161 below-baseline — MONSTER-CHECK
+  #     REJECT (exp106 ORB precedent: boosting monster-set = leverage).
+  #   Video claim INVERTED: DOOR1 "be patient" — par balanced days 4/4
+  #     WINS +507.48 (block karna = wins cut). DOOR3_fill n=0 (gap-fill
+  #     context me kabhi entry nahi — "first 30 min" rule untestable).
+  #   DOOR2_accept n=10 WR 60% avg +147 (holds +956.65 #3 monster);
+  #   DOOR2_reject n=2 0/2 -9.75 noise-level. DOOR1 direction-split dono
+  #   side 100% (volatility-magnet pattern). Stability variant (VA 30
+  #   buckets): groups IDENTICAL. Koi wiring nahi.
+  # scan118.py + scan118b.py harness/ me worked examples.
+
   # ==================== exp117: Fibonacci golden zone (0.618-0.79) =========
   # Fib retracement strategy video (levels 0/0.618/0.705/0.79) — ZERO bakes,
   # UNTESTABLE at engine entries (exp112 zone-band reject + exp114 AMD
