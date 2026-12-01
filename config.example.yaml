@@ -459,6 +459,27 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp122: Prev-daily 50% equilibrium fade =============
+  # "decoding NQ" strategy video — ZERO bakes, claims FAIL/WEAK dono side.
+  # Video: prev daily candle high/low/50% mark; 50% ke upar + PDH sweep +
+  # candle ke andar sustain = SELL (t: 50%, low); 50% ke neeche + PDL sweep
+  # + sustain = BUY (t: 50%, high); 50% ke aas-paas = avoid.
+  # Coverage: PDH/PDL exp96 (pd_deep dd-blows), prev-day bias exp107
+  # (negligible), sweep 4x, range_middle_mult 0.5 baked, block_sweep_fades
+  # baked, no-trade filter exp111 precedent.
+  # SCAN (official baseline exact reproduce +5598.75/69.2%/-17.19; causal:
+  # sweep = aaj PDH/PDL touch hua, sustain = close candle ke andar,
+  # mid-zone = 50% +- 10% range):
+  #   Video SELL claim (PD_fadehi): n=4 WR 50% avg +277 PAR +956.65 #3
+  #     monster = 86% of net (bina: +151/3 avg +50) — 50% WR = coin-flip
+  #     + monster-leverage reject.
+  #   Video BUY claim (PD_fadelo): n=3 WR 66.7% avg +14.12 — SABSE WEAK
+  #     group, baseline +215 se door.
+  #   Video 'avoid-mid' claim INVERTED: mid entries +152.83 net (+177.75
+  #     win andar) — block karna = net cut.
+  #   Stability variant (mid tol 20%): fade groups IDENTICAL. Koi wiring
+  #   nahi. scan122.py + scan122b.py harness/.
+
   # ==================== exp121: Bombing Bulls 15m-ORB variant ===============
   # "15-min first candle high/low mark karo, 5m pe close range ke bahar =
   # entry, SL high ke thoda upar, 1:2 R:R" — ZERO bakes, COVERED-REFERENCE

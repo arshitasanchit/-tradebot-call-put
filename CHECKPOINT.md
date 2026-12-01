@@ -248,6 +248,11 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Prev-daily 50% equilibrium fade (exp122, decoding NQ video): claims
+  FAIL/WEAK — SELL fade (PDH sweep + sustain) n=4 WR 50% with +956.65
+  monster = 86% of net; BUY fade avg +14.12 weakest; mid-avoid INVERTED
+  (mid entries +152.83 net). exp96/exp107 covered components. Stability
+  variant identical. ZERO bakes.
 - Bombing Bulls 15m-ORB (exp121): COVERED-REFERENCE reject — close-
   confirmation ORB = exp106 ka exact ORB (3/3 par +1273.88 monster),
   exp111 full mapping (ORB_early n=23), or_break_mult 1.5x already baked,
