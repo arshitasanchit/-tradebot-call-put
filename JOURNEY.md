@@ -4,6 +4,15 @@
 > **69%-ERA CONTEXT YAHIN PRESERVED HAI.** Fresh chat me sabse pehle STATE.json → RESTORE.md → CHECKPOINT.md →
 > is file → harness/README.md → config.example.yaml padho. Phir experiments wahin se aage badho.
 >
+> 🎉 **RECOVERY EVENT (undo+redo round, user order: 'last two experiments undo, pichli rules se redo'):**
+> exp111+exp112 REVERT kiye gaye, aur **69.2% baseline OFFICIALLY RESTORE ho gaya** — exp112 ki
+> Nov-30-tak fetch se Nov 25 tak trim karke original window banaya, official stack ne EXACT
+> `26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6` reproduce kiya. Canonical window:
+> **Sep 4..Nov 25, 58 trading days, 4505 bars** (repo me committed). Nov 26 = Thanksgiving
+> holiday, Nov 27 ka -140.20 loss trade recovery-window me nahi hai — wahi difference tha.
+> exp112 ka scan naye-restored baseline pe RE-RUN hua — verdicts EXACT same (ZERO bakes).
+> Neeche wala 66.7% imaandari-note ab HISTORY hai — official baseline wapas 69% era ka hai.
+>
 > ⚠️ IMAANDARI NOTE (69 vs 66.7): 69.2% WR **purane (lost) data window** (Feb–Apr era, 26 trades, dd -17.19) ka
 > number tha. Wo /tmp data sandbox reset me ja chuka hai — wapas laana IMPOSSIBLE. Naya canonical window
 > (Sep 4 – Nov 30, yfinance, repo me committed) par same stack **66.7% WR / +5458.55 / 27 trades** deta hai.
@@ -127,7 +136,7 @@ FVG variants (79/96/100/106) · order blocks/propulsion (96) · sweeps (95/96/10
 
 ## ABHI PENDING (yahi se resume hota hai — STATE.json bhi dekho)
 
-1. **FRESH-WINDOW RE-AUDIT**: saare 32 bakes naye canonical window pe re-verify (exp103 lesson — bake contributions window-dependent). exp113 candidate.
+1. ~~FRESH-WINDOW RE-AUDIT~~ — RESOLVED: baseline 69% pe RESTORE ho gaya (window recovery), re-audit ki zaroorat khatam. 10y re-verify chhote-n bakes ke liye abhi bhi khada hai.
 2. **10y backtest**: Alpaca keys (ya yfinance 730d limit tak) — chhote-n bakes re-verify (doji n=5, no-CSD n=10, Z_sup n=2, DIV_bull_call n=2).
 3. User decisions parked: real-money SEBI algo approval, Stage-A 1-2% cap vs aggressive sizing, APK build (user machine), live paper-mode validation.
 4. Agla concept = exp113, OFFICIAL BAKE BAR se, NAYE baseline (+5458.55) se compare.

@@ -33,10 +33,10 @@ Repo khud me apna poora setup carry karta hai. Order me:
 3. Data: `python harness/setup_data.py --from-repo` (repo copies se
    guaranteed same baseline) — ya keys ho to `--fetch`
 4. Baseline check: `python harness/official_stack.py`
-   → expected: `27 trades net +5458.55 win% 66.7 dd -89.88 boosted 6`
-   (alag aaya to ye NAYA official baseline — pehle note karo. dd units =
-   pct×100: -89.88 units = -0.90% actual. PURANA +5598.75/69.2 lost-data-window
-   ka historical number hai — JOURNEY.md me poora 69%-era context saved hai)
+   → expected: `26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6`
+   (alag aaya to data ya stack galat — pehle note karo. dd units = pct×100.
+   NOTE: 69%-window RECOVER ho chuka hai — canonical data Sep 4..Nov 25,
+   Nov 27+30 ka extra data hata ke; JOURNEY.md me recovery event documented)
 5. `python -m pytest tests/ -q` (sab pass chahiye)
 6. `JOURNEY.md` (pichli saari chat ka poora record — exp1→exp112, har
    round ke numbers, 69%-era context preserved) + ye file +
@@ -248,6 +248,27 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Craig Percoco TradingView tutorial (exp112, "How To Use TradingView For
+  Beginners [Full 2026 Tutorial]") — ZERO bakes. Video 90% UI/UX = bot N/A
+  (colors/margins/shortcuts/watchlist flags/multi-chart sync/bar-replay/
+  object-tree); paper trading = bot ka apna PaperBroker; position-size tools
+  exp109; FVG exp79/96/100/106; SMC BOS/CHoCH exp110; multi-TF exp97/100;
+  RSI over/under-valued zones = rsi_block 75/25 gate pehle se baked.
+  DO naye concepts — REDO NOTE: pehli baar scan GALAT window (Nov 30 tak)
+  pe chala tha; window recovery ke BAAD restored 69% baseline pe RE-RUN kiya,
+  verdicts EXACT same: (1) Fib 0.618 pullback zone — FIB618_call n=1 (+229.06)
+  untestable, zone-band reject; (2) RSI-14 divergence — DIV_bull_call n=2 2/2
+  +268.24 monster-free BUT n=2 too small (observe-list, Z_sup precedent);
+  DIV_bull_anti holds +956.65 #3 monster — block/boost dono reject;
+  fib-extension 1.618 targets = TP-side fixed design, N/A.
+- Ewen Collier ILM+ORB video (exp111, "A to Z trading strategy"): ILM = sweep
+  + FVG + IFVG ka combination — teeno pehle reject (sweep exp95/96/108, FVG
+  exp79/96/100, IFVG exp79/106), Asia/London session data harness me nahi; ORB
+  exp106 me covered (monster-leverage + or_break cousin baked). Video ka NAYA
+  angle — no-trade filter (2.5h andar first-15min range breakout nahi to skip
+  day) — causal scan: ORB_skipday_hit n=0 EXACT NO-OP, block karne ko koi entry
+  hi nahi mili (ORB_prebreak bhi n=0). Fib SD stop/target: stop kabhi trigger
+  nahi hota (exp105/109 no-op). ZERO bakes, ZERO wiring.
 - SMC masterclass video (exp110, "MASTER Smart Money Concepts in 49 Minutes"):
   causal structure state-machine (pivot lb=2 confirm + lb=3 robustness, baseline
   exact reproduce) se saare SMC concepts scan kiye — sab VOLATILITY-MAGNET (dono

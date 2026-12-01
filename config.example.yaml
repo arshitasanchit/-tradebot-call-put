@@ -459,6 +459,45 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp112: Craig Percoco TradingView tutorial ==========
+  # "How To Use TradingView For Beginners [Full 2026 Tutorial]" — ZERO bakes.
+  # REDO NOTE (undo+redo round): pehli baar scan GALAT window (Nov 30 tak,
+  # 66.7% baseline) pe chala tha; window recovery (Nov 25 tak trim) ke BAAD
+  # restored 69% baseline pe RE-RUN — verdicts EXACT same:
+  #   Video 90% UI/UX = bot N/A; paper trading = bot ka PaperBroker;
+  #   position-size tools exp109; FVG exp79/96/100/106; SMC BOS/CHoCH exp110;
+  #   multi-TF exp97/100; RSI 75/25 gate pehle se baked.
+  #   (1) Fib 0.618 pullback zone: FIB618_call n=1 (+229.06) — untestable,
+  #       zone-band reject.
+  #   (2) RSI-14 divergence: DIV_bull_call n=2 2/2 +268.24 monster-free BUT
+  #       n=2 too small (observe-list, Z_sup precedent). DIV_bull_anti holds
+  #       +956.65 #3 monster — block/boost dono reject.
+  #   fib-extension 1.618 targets = TP-side fixed design, N/A.
+  # Koi naya config key NAHI (sirf reject-record).
+  # ==================== exp111: Ewen Collier ILM + ORB video =================
+  # "A to Z trading strategy" video ke concepts causal scan kiye (baseline
+  # +5598.75/69.2%/-17.19 exact reproduce). ZERO bakes, ZERO wiring.
+  #   ILM (inverted liquidity model) = sweep + FVG + IFVG ka COMBINATION —
+  #   teeno components pehle hi reject: sweep family exp95/96/108 (teen
+  #   baar), FVG exp79/96/100, IFVG exp79/106 — covered-reference, re-test
+  #   nahi kiya. Asia/London session levels: harness me 9:30-15:00 ET
+  #   regular-hours data hai, pre-market session data nahi.
+  #   ORB model exp106 me covered (aligned entries 3/3 par +1273.88 top
+  #   monster ke saath — monster-leverage reject; or_break_mult 1.5x cousin
+  #   pehle se baked).
+  #   VIDEO KA NAYA ANGLE — no-trade filter (open ke 2.5h andar first-15min
+  #   range ka 5m-close breakout nahi to us din no-trade): causal scan me
+  #   ORB_skipday_hit n=0 — 60d me AISI KOI ENTRY HI NAHI jo ye rule block
+  #   karta. Saari 26 entries breakout-wale dinon par: ORB_early n=23
+  #   +5032.34, ORB_none n=1 +265.48 (nobreak-early), ORB_na (first-15min
+  #   range abhi bana nahi) n=2 +300.93. EXACT NO-OP — block-set khali,
+  #   bot ka entry-cadence pehle se is trap se bacha hai. ORB_prebreak n=0.
+  #   Fib 0.5-SD stop / 1.5-2-SD targets: TP/SL design me fixed (TP 9%
+  #   premium, SL 27%) aur stop 60d me kabhi trigger nahi hota (exp105/109
+  #   proved no-op) — untestable. Journal/scaling/mindset: exp105/exp109 se
+  #   covered (sizing pehle se broker.balance par compound hota hai).
+  # ============================================================================
+
 risk:
   # ==================== ENGINE BAKE-AUDIT (exp103) ====================
   # Stack-minus-one audit: har baked booster/threshold ko disable karke

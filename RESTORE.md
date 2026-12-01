@@ -10,22 +10,22 @@ gotchas harness/README.md me.)
 
 ## A. ABHI MISSING (restore ka intezaar)
 
-### A1. Harness DATA — `/tmp/spy_60d_5m.csv` + `/tmp/breadth_5m.json`  ⛔ SABSE ZAROORI
-- **Status:** KHO GAYA (sandbox reset). `harness/data/` khali hai (sirf README).
-- **Asar:** official baseline (+5598.75) reproduce NAHI hota; engine verify
-  nahi chalega; naya experiment nahi hoga.
-- **Restore raasta (best):**
-  1. User free Alpaca keys de (alpaca.markets → paper trading account free)
-  2. `ALPACA_KEY_ID=... ALPACA_SECRET_KEY=... python harness/setup_data.py --fetch`
-  3. Fetch khud `harness/data/` me copies save karta hai → **COMMIT + PUSH karo**
-     (CHECKPOINT.md me DATA DUTY rule) → us din se ye gap HAMESHA ke liye band
-- **Restore raasta (alt):** user ke paas original files hain to unhe
-  `harness/data/` me daal ke commit karo — guaranteed same baseline
-- **Fallback:** koi bhi fetch chalega, par naya data = **NAYA baseline** —
-  `python harness/official_stack.py` se naye numbers note karke CHECKPOINT.md
-  me official baseline update karo. Purane numbers se compare band.
-- **IMPORTANT:** original 2026-dated data byte-identical KABHI regenerate
-  nahi hoga — isliye hi fetch hote hi repo-copy commit karna mandatory hai.
+### A1. Harness DATA — `/tmp/spy_60d_5m.csv` + `/tmp/breadth_5m.json`  ✅ SOLVED (RECOVERED)
+- **Status:** SOLVED. Original /tmp files sandbox reset me gayi thi, PAR
+  69%-window RECOVER ho gaya: exp112 me commit hui Nov-30-tak wali fetch se
+  **Nov 25 tak trim** karke original window banaya — official stack EXACT
+  `26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6` reproduce hua.
+  (Original Alpaca bytes me 2 extra zero-trade din the — Sep 2-3 — engine
+  result par zero asar.)
+- **Canonical data ab repo me COMMITTED:** `harness/data/spy_60d_5m.csv`
+  (4505 bars, Sep 4..Nov 25, 58 trading days) + `breadth_5m.json`.
+  Restore: `python harness/setup_data.py --from-repo` (guaranteed +5598.75).
+- **Re-fetch:** `--fetch-yf` (yfinance, keys-free) — CANONICAL-WINDOW TRIM
+  ke saath (repo copy ke end din tak kaat-ta hai, baseline shift nahi hoga);
+  ya `--fetch` (Alpaca keys).
+- **DATA DUTY (standing rule):** naya fetch = pehle official_stack baseline
+  note, phir `harness/data/` copies COMMIT + PUSH. Baseline tabhi badle jab
+  user bole.
 
 ### A2. Alpaca keys
 - **Status:** nahi hain (env me nahi).

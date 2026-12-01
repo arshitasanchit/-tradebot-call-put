@@ -1,26 +1,29 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 111,
-  "next_exp": 112,
-  "last_round_name": "Ewen Collier ILM + ORB video (ZERO bakes, ORB skip-day filter exact no-op)",
-  "last_round_commit": "11c9ec5",
-  "last_housekeeping": "AGENTS.md added - standing rules file jo har naye chat me agent ke liye auto-apply hoti hai (bootstrap-first, ROUND-CLOSE RULE, BAKE BAR, imaandari rules, reply format)",
+  "last_exp": 112,
+  "next_exp": 113,
+  "last_round_name": "UNDO + REDO round (user order: 'last two experiments undo karo, pichli chat ke rules se redo'): exp111+exp112 REVERT kiye (4e9fc8f, d9a13e5), 69%-WINDOW RECOVER kiya (trimmed canonical Sep 4..Nov 25 se +5598.75/69.2%/-17.19/26 EXACT reproduce), fir dono experiments pichli rules se REDO kiye — dono ZERO bakes confirm",
+  "last_round_commit": "SEE GIT LOG (undo+redo round-close commit)",
+  "last_housekeeping": "JOURNEY.md + recovery event (JOURNEY round, 76d560d)",
   "official_baseline": {
     "net": 5598.75,
     "win_pct": 69.2,
     "max_dd": -17.19,
+    "max_dd_note": "dd harness-units me hai (percent x 100, poori journey ka convention). 69.2% baseline OFFICIALLY RESTORED — recovery trim se exact reproduce hua",
     "trades": 26,
     "bakes_total": 32,
     "bakes_active": 30,
     "tests_pass": 110,
-    "expected_output_line": "official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6"
+    "expected_output_line": "official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6",
+    "window": "SPY 5m 2026-09-04 .. 2026-11-25 (58 trading days, 4505 bars, canonical — repo me committed)"
   },
-  "data_status": "missing",
-  "data_note": "Original /tmp data sandbox reset me gaya; harness/data/ khali. Restore = RESTORE.md section-A (Alpaca keys -> setup_data.py --fetch -> data files COMMIT). Fresh fetch = NAYA baseline (STATE.json update karna).",
-  "next_action": "User agla concept/video/reel bhejo -> exp112, OFFICIAL BAKE BAR (8 steps) se. Naya scan harness/scan_template.py se banao, baseline pehle exact reproduce.",
+  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
+  "data_status": "repo",
+  "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
+  "next_action": "User agla concept/video/reel bhejo -> exp113, OFFICIAL BAKE BAR (8 steps) se, RESTORED 69% baseline (+5598.75 / 69.2% / -17.19 / 26 trades) se compare. Scan harness/scan_template.py se (worked example scan112.py).",
   "pending_user": [
-    "Alpaca free keys (RESTORE.md A2) -> data restore + 10y backtest unlock",
-    "Agla concept/video feed (exp112)",
+    "Agla concept/video feed (exp113)",
+    "10y backtest (Alpaca keys ya yfinance 730d limit) — chhote-n bakes re-verify (doji n=5, no-CSD n=10, Z_sup n=2, DIV_bull_call n=2)",
     "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)"
   ],
   "concept_watchlist_10y": [
@@ -28,12 +31,15 @@
     "no-CSD 2x (n=10)",
     "Z_sup (n=2, exp110)",
     "displacement PUT (exp108)",
+    "DIV_bull_call (n=2, exp112 — 69% window pe bhi 2/2 +268.24 monster-free)",
     "vairagya (exp67)",
-    "ORB (exp106)"
+    "ORB (exp106)",
+    "10y re-verify: saare 32 bakes (jab 10y data mile)"
   ],
   "read_order": [
     "harness/STATE.json (ye file - resume point)",
     "RESTORE.md (kya missing/blocked + restore raasta)",
+    "JOURNEY.md (pichli saari chat ka poora record - exp1 se exp112 tak, undo+redo event bhi)",
     "CHECKPOINT.md (journey + OFFICIAL BAKE BAR + ROUND-CLOSE RULE)",
     "harness/README.md (gotchas + resume steps)",
     "config.example.yaml (har bake/reject ka poora record)"
