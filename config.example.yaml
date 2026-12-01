@@ -483,29 +483,6 @@ strategy:
   #   covered (sizing pehle se broker.balance par compound hota hai).
   # ============================================================================
 
-  # ==================== exp112: Craig Percoco TradingView tutorial ==========
-  # "How To Use TradingView For Beginners [Full 2026 Tutorial]" (baseline naye
-  # canonical data par exact reproduce). ZERO bakes, ZERO wiring.
-  #   DATA EVENT: original data sandbox reset me gaya tha — yfinance se fresh
-  #   60d restore (2026-09-04..11-30, 4623 bars, ET 9-15) aur harness/data/
-  #   me COMMIT (DATA DUTY). NAYA OFFICIAL BASELINE: +5458.55 / 66.7% /
-  #   -89.88 units / 27 trades. Shift ka reason EXACT: ek extra trade
-  #   (-140.20, Nov 27) — isi se net -140.20 aur dd -89.88 units (=-0.90%
-  #   actual; dd units = percent x 100, journey convention). Purane numbers
-  #   (+5598.75/-17.19) historical. Fresh-window re-audit pending.
-  #   Video ke concepts: 90% UI/UX (colors, margins, shortcuts, watchlist
-  #   flags, multi-chart sync, bar-replay, object tree) — mechanical bot N/A.
-  #   Paper trading = bot ka khud ka PaperBroker; position-size tools exp109;
-  #   FVG exp79/96/100/106; SMC BOS/CHoCH exp110; multi-TF exp97/100; RSI
-  #   over/under-valued zones = rsi_block 75/25 gate pehle se baked.
-  #   NAYE TESTED: (1) Fib retracement pullback zones (0.382/0.5/0.618/0.786
-  #   bands, last swing leg par): FIB618_call n=1 (+229.06) untestable;
-  #   zone-band reject. (2) RSI-14 divergence (price/RSI pivot mismatch):
-  #   DIV_bull_call n=2 2/2 +268.24 monster-free PAR n=2 chhota (observe-list,
-  #   Z_sup precedent); DIV_bull_anti me +956.65 #3 monster — block/boost
-  #   dono reject. Fib-extension 1.618 targets = TP-side, design fixed, N/A.
-  # ============================================================================
-
 risk:
   # ==================== ENGINE BAKE-AUDIT (exp103) ====================
   # Stack-minus-one audit: har baked booster/threshold ko disable karke

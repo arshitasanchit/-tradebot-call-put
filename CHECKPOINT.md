@@ -93,19 +93,12 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
    contribution re-baseline karna padta hai (exp103: tpo 2x bake-day
    par +181, 7 bakes baad -19.39).
 
-## Current official state (60d SPY 5m, production harness — exp112 se NAYA canonical data)
+## Current official state (60d SPY 5m, production harness)
 
-- **DATA EVENT (exp112):** original data sandbox reset me gaya tha; yfinance
-  se fresh 60d restore hua (2026-09-04..11-30, 4623 bars) aur
-  `harness/data/` me COMMIT ho gaya — data gap HAMESHA ke liye band.
-- Net PnL: **+5458.55** (purana +5598.75 historical reference hai)
-- Win rate: **66.7%**
-- Max drawdown: **-89.88 harness units** (= -0.90% actual — dd units
-  percent×100 hain, poori journey ka convention; naye -140.20 loss se)
-- Trades: 27 | Tests: 110 pass
-- **FRESH-WINDOW RE-AUDIT pending:** saare 32 bakes naye data par dobara
-  verify karne hain (10y re-verify ke saath) — bake contributions
-  window-dependent hote hain (exp103 lesson)
+- Net PnL: +5598.75 (baseline +89 se)
+- Win rate: 69.2% (33% se)
+- Max drawdown: -17.19 harness units (-40 se)
+- Trades: 26 | Tests: 110 pass
 - Baked rules: 32 total, 30 active (exp103 audit ne tpo 2x aur
   consec-loss 1.5x un-bake kiye — dead weight; exp104 doji 2x aur
   exp107 no-CSD 2x bake hue)
@@ -255,17 +248,6 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
-- TradingView tutorial video (exp112, Craig Percoco "How To Use TradingView
-  For Beginners"): video ka 90% UI/UX hai (colors/margins/shortcuts/watchlist/
-  multi-chart sync/bar-replay) — mechanical bot N/A; paper trading = bot ka
-  khud ka PaperBroker; position-size tools exp109 covered; FVG exp79/96/100/
-  106, SMC BOS/CHoCH exp110, multi-TF exp97/100, RSI 75/25 over/under-valued
-  gate pehle se baked. DO NAYE concepts scan kiye naye canonical data par
-  (naya baseline exact reproduce): Fib retracement zones (0.618 pullback
-  entries) — FIB618_call n=1 untestable, zone-band reject; RSI divergence —
-  DIV_bull_call n=2 2/2 +268.24 monster-free PAR n=2 chhota (observe-list,
-  Z_sup precedent), DIV_bull_anti me +956.65 #3 monster (block/boost dono
-  reject). ZERO bakes, ZERO wiring.
 - Ewen Collier ILM+ORB video (exp111, "A to Z trading strategy"): ILM = sweep
   + FVG + IFVG ka combination — teeno pehle reject (sweep exp95/96/108, FVG
   exp79/96/100, IFVG exp79/106), Asia/London session data harness me nahi; ORB

@@ -3,9 +3,8 @@
 Usage (repo root se):
     python harness/official_stack.py
 
-EXPECTED (canonical data, exp112 se — SPY 5m 2026-09-04..11-30):
-    official_stack: 27 trades net +5458.55 win% 66.7 dd -89.88 boosted 6
-    (purana +5598.75/-17.19 historical hai; dd harness-units = pct x 100)
+EXPECTED (SPY 60d 5m harness data par, exact):
+    official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6
 
 Agar ye print NAHI aaya to data ya stack galat hai — aage ke results par
 bharosa mat karo. (Data /tmp/spy_60d_5m.csv + /tmp/breadth_5m.json chahiye;

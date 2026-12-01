@@ -1,44 +1,38 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 112,
-  "next_exp": 113,
-  "last_round_name": "Craig Percoco TradingView tutorial (ZERO bakes: Fib-0.618 n=1, RSI-divergence align n=2 chhota/anti me monster; bada event: data yfinance se RESTORE hua, NAYA official baseline)",
-  "last_round_commit": "SEE GIT LOG (round-close commit)",
-  "last_housekeeping": "JOURNEY.md added - pichli saari chat ka poora record (69%-era context preserved) (JOURNEY round)",
+  "last_exp": 111,
+  "next_exp": 112,
+  "last_round_name": "Ewen Collier ILM + ORB video (ZERO bakes, ORB skip-day filter exact no-op)",
+  "last_round_commit": "11c9ec5",
+  "last_housekeeping": "AGENTS.md added - standing rules file jo har naye chat me agent ke liye auto-apply hoti hai (bootstrap-first, ROUND-CLOSE RULE, BAKE BAR, imaandari rules, reply format)",
   "official_baseline": {
-    "net": 5458.55,
-    "win_pct": 66.7,
-    "max_dd": -89.88,
-    "max_dd_note": "dd harness-units me hai (percent x 100, poori journey ka convention; -89.88 units = -0.90% actual, naye -140.20 loss se)",
-    "trades": 27,
+    "net": 5598.75,
+    "win_pct": 69.2,
+    "max_dd": -17.19,
+    "trades": 26,
     "bakes_total": 32,
     "bakes_active": 30,
     "tests_pass": 110,
-    "expected_output_line": "official_stack: 27 trades net +5458.55 win% 66.7 dd -89.88 boosted 6",
-    "window": "SPY 5m 2026-09-04 .. 2026-11-30 (yfinance, ET hours 9-15), 4623 bars"
+    "expected_output_line": "official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6"
   },
-  "baseline_change_event": "exp112 par original /tmp data restore IMPOSSIBLE thi (sandbox reset), yfinance se fresh 60d fetch kiya aur harness/data/ me COMMIT kar diya (DATA DUTY). Naye window me ek extra trade aaya (-140.20, Nov 27) -> baseline shift. PURANE numbers (+5598.75/-17.19) ab sirf historical reference — comparisons isi naye baseline se. Saare 32 bakes ka fresh-window re-audit pending (10y re-verify ke saath).",
-  "data_status": "repo",
-  "data_note": "RESOLVED exp112 par: harness/data/ me canonical copies COMMIT ho gayi (spy_60d_5m.csv + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed same baseline). Re-fetch chahiye to: --fetch-yf (yfinance, keys NAHI chahiye) ya --fetch (Alpaca keys).",
-  "next_action": "User agla concept/video/reel bhejo -> exp113, OFFICIAL BAKE BAR (8 steps) se, NAYE baseline (+5458.55) se compare. Scan harness/scan_template.py se.",
+  "data_status": "missing",
+  "data_note": "Original /tmp data sandbox reset me gaya; harness/data/ khali. Restore = RESTORE.md section-A (Alpaca keys -> setup_data.py --fetch -> data files COMMIT). Fresh fetch = NAYA baseline (STATE.json update karna).",
+  "next_action": "User agla concept/video/reel bhejo -> exp112, OFFICIAL BAKE BAR (8 steps) se. Naya scan harness/scan_template.py se banao, baseline pehle exact reproduce.",
   "pending_user": [
-    "Agla concept/video feed (exp113)",
-    "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)",
-    "(Alpaca keys ab OPTIONAL — yfinance fallback AA GAYA; keys sirf 10y backtest ke liye)"
+    "Alpaca free keys (RESTORE.md A2) -> data restore + 10y backtest unlock",
+    "Agla concept/video feed (exp112)",
+    "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)"
   ],
   "concept_watchlist_10y": [
     "doji 2x (n=5)",
     "no-CSD 2x (n=10)",
     "Z_sup (n=2, exp110)",
     "displacement PUT (exp108)",
-    "DIV_bull_call (n=2, exp112)",
     "vairagya (exp67)",
-    "ORB (exp106)",
-    "FRESH-WINDOW RE-AUDIT: saare 32 bakes naye data par (baseline shift)"
+    "ORB (exp106)"
   ],
   "read_order": [
     "harness/STATE.json (ye file - resume point)",
-    "JOURNEY.md (pichli saari chat ka poora record - exp1 se exp112 tak, har round ka number)   ",
     "RESTORE.md (kya missing/blocked + restore raasta)",
     "CHECKPOINT.md (journey + OFFICIAL BAKE BAR + ROUND-CLOSE RULE)",
     "harness/README.md (gotchas + resume steps)",
