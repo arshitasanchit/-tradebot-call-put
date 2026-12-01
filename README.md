@@ -1,5 +1,28 @@
 # Tradebot — EMA9 / VWAP Cross Call/Put Automation
 
+## 🔴 FRESH CHAT / RESET? PEHLE YE (A-to-Z AUTO-SETUP)
+
+```
+python harness/bootstrap.py
+```
+
+Ye EK command apne aap: dependencies install, data restore/check, OFFICIAL
+baseline verify (STATE.json se match), pytest, aur **exact resume point**
+(last exp, next action, pending items, read-order) print karta hai.
+
+Manually padhna ho to READ ORDER:
+1. `harness/STATE.json` — current state + resume point (machine-readable)
+2. `RESTORE.md` — kya missing/blocked hai + har cheez ka restore-raasta
+3. `CHECKPOINT.md` — poori journey + OFFICIAL BAKE BAR (8 steps) +
+   **ROUND-CLOSE RULE** (har round ke end me STATE.json + docs update + push)
+4. `harness/README.md` — verify/scan gotchas + data setup
+5. `config.example.yaml` — har bake/reject ka poora data-curve record
+
+Branch: **master** (default `main` purana hai). Push: full-URL —
+`git push https://github.com/arshitasanchit/-tradebot-call-put.git master`
+
+---
+
 Automated options trading bot implementing the strategy from the source video:
 
 - **Indicators:** EMA(9, source: Close) + VWAP (anchor: Session, source: OHLC-4) on the **3-minute** timeframe

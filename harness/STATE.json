@@ -1,0 +1,40 @@
+{
+  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
+  "last_exp": 111,
+  "next_exp": 112,
+  "last_round_name": "Ewen Collier ILM + ORB video (ZERO bakes, ORB skip-day filter exact no-op)",
+  "last_round_commit": "11c9ec5",
+  "official_baseline": {
+    "net": 5598.75,
+    "win_pct": 69.2,
+    "max_dd": -17.19,
+    "trades": 26,
+    "bakes_total": 32,
+    "bakes_active": 30,
+    "tests_pass": 110,
+    "expected_output_line": "official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6"
+  },
+  "data_status": "missing",
+  "data_note": "Original /tmp data sandbox reset me gaya; harness/data/ khali. Restore = RESTORE.md section-A (Alpaca keys -> setup_data.py --fetch -> data files COMMIT). Fresh fetch = NAYA baseline (STATE.json update karna).",
+  "next_action": "User agla concept/video/reel bhejo -> exp112, OFFICIAL BAKE BAR (8 steps) se. Naya scan harness/scan_template.py se banao, baseline pehle exact reproduce.",
+  "pending_user": [
+    "Alpaca free keys (RESTORE.md A2) -> data restore + 10y backtest unlock",
+    "Agla concept/video feed (exp112)",
+    "Real-money decision: SEBI algo approval + Stage-A risk profile (RESTORE.md C1)"
+  ],
+  "concept_watchlist_10y": [
+    "doji 2x (n=5)",
+    "no-CSD 2x (n=10)",
+    "Z_sup (n=2, exp110)",
+    "displacement PUT (exp108)",
+    "vairagya (exp67)",
+    "ORB (exp106)"
+  ],
+  "read_order": [
+    "harness/STATE.json (ye file - resume point)",
+    "RESTORE.md (kya missing/blocked + restore raasta)",
+    "CHECKPOINT.md (journey + OFFICIAL BAKE BAR + ROUND-CLOSE RULE)",
+    "harness/README.md (gotchas + resume steps)",
+    "config.example.yaml (har bake/reject ka poora record)"
+  ]
+}

@@ -3,6 +3,22 @@
 Ye file journey ka durable record hai. Har nayi chat me isay parh kar
 wahin se continue karo.
 
+## ROUND-CLOSE RULE (HAR ROUND KE END ME — MANDATORY, push tak)
+
+Naya house rule: **har kaam ke saath resume-kit bhi sath-sath update hoti
+hai** — taaki koi bhi fresh chat bina kuch puche apne aap ready ho jaye:
+
+1. `harness/STATE.json` UPDATE: last_exp/next_exp, last_round_name+commit,
+   official_baseline numbers (net/WR/dd/trades/bakes/tests), data_status,
+   next_action, pending_user, 10y-watchlist
+2. Docs update (jo bhi lage): config.example.yaml (bake/reject record),
+   CHECKPOINT.md (baked/rejected lists + current state), RESTORE.md (koi
+   naya gap khula ya band hua to)
+3. House-style commit (poora data-curve message me) + FULL-URL push
+
+In teeno ke bina round ADHOORA hai. Fresh chat ka pehla command:
+`python harness/bootstrap.py` — ye STATE.json se sab khud utha lega.
+
 ## NAYA CHAT / SANDBOX RESET — FULL RESUME (ek ek tinka wapas)
 
 **Pehla sawal hamesha: "kuch reh gaya? kya nahi hai?" — uska jawab
