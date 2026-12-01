@@ -459,6 +459,30 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp127: 6-MONTH PROTOCOL (ready, keys pending) =====
+  # User: '6 months add karlo pichle backtest ke liye' — PROTOCOL BUILT,
+  # fetch keys-intaazar par (yfinance 5m = 60d hard cap, Alpaca keys
+  # pending). Jo bana:
+  #   (1) setup_data.py --fetch --days 126 = EXTENDED 6mo mode — ALAG
+  #       files (spy_6mo_5m.csv + breadth_6mo.json, /tmp + repo dono);
+  #       CANONICAL 60d files kabhi overwrite NAHI hote (69% baseline
+  #       safe); end canonical-end (2026-11-25) tak trim — earlier days
+  #       add hote hain.
+  #   (2) --from-repo6mo = repo 6mo copies /tmp me restore (naya machine).
+  #   (3) verify84b me env-var path override (HARNESS_SPY_CSV /
+  #       HARNESS_BREADTH_JSON, defaults unchanged) — zero-risk.
+  #   (4) 6mo RUN: HARNESS_SPY_CSV=/tmp/spy_6mo_5m.csv
+  #       HARNESS_BREADTH_JSON=/tmp/breadth_6mo.json python
+  #       harness/official_stack.py — TESTED via path-override: identical
+  #       baseline +5598.75/69.2%/-17.19 print hua (proof: override works).
+  # BASELINE-ISOLATION WARNING (exp112 denominator-lesson): 6mo window me
+  # balance-cascade pichle (Jun-Sep) trades se sizing badalta hai — Sep-Nov
+  # ke trades bhi change ho sakte hain. 6mo baseline ALAG number hoga;
+  # official 60d +5598.75 wahi documented rahega. 6mo = aadha stat-power
+  # fix (n 26->~56, WR CI +-17.7% -> +-12%); 10y = poora fix (n ~1130,
+  # CI +-2.7%); entry-universe mismatch aur genre saturation data se
+  # solve NAHI hote (design sawal).
+
   # ==================== exp126: ROOT-CAUSE AUDIT (kyun bakes nahi mil rahe) =
   # User asked: 'check karo hum rules ke andar aage kyun nahi badh rahe —
   # 69.2%/-17.19 ka root cause reverse-engineering se nikalo.' exp108-125 =

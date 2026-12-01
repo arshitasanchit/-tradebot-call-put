@@ -114,33 +114,71 @@ def fetch_yf():
     print("breadth ->", TMP_JSON)
 
 
-def fetch():
+def fetch(days=None):
+    """Alpaca fetch. days=60 (default) = CANONICAL 60d window — canonical
+    files direct update hote hain. days>60 (jaise --fetch --days 126 =
+    6-month) = EXTENDED window — ALAG files (spy_6mo_5m.csv/breadth_6mo.json)
+    me jata hai, canonical 60d baseline data UNTOUCHED rehta hai. End
+    canonical-end-date tak trim hota hai (continuity), earlier days add
+    hote hain. WARNING: 6mo run par baseline numbers CHANGE honge
+    (sizing cascade — balance pichle trades par depend karta hai);
+    official 60d baseline +5598.75 wahi rahega."""
     from tradebot.backtest import fetch_alpaca_bars
     os.makedirs(REPO_DATA, exist_ok=True)
+    days = days or 60
+    extended = days > 60
+    spy_name = "spy_6mo_5m.csv" if extended else "spy_60d_5m.csv"
+    breadth_name = "breadth_6mo.json" if extended else "breadth_5m.json"
+    tmp_csv = "/tmp/" + spy_name if extended else TMP_CSV
+    tmp_json = "/tmp/" + breadth_name if extended else TMP_JSON
     # SPY 5m, ET hours 9-15 (harness convention)
-    spy = fetch_alpaca_bars("SPY", days=60, timeframe="5Min")
+    spy = fetch_alpaca_bars("SPY", days=days, timeframe="5Min")
     spy = [b for b in spy
            if b.timestamp.astimezone(ET).hour in (9, 10, 11, 12, 13, 14, 15)]
-    _write_csv(spy, TMP_CSV)
-    _write_csv(spy, os.path.join(REPO_DATA, "spy_60d_5m.csv"))
-    print(f"spy: {len(spy)} bars -> {TMP_CSV}")
+    spy = _trim_canonical(spy)
+    _write_csv(spy, tmp_csv)
+    _write_csv(spy, os.path.join(REPO_DATA, spy_name))
+    print(f"spy: {len(spy)} bars -> {tmp_csv}")
     breadth = {}
     for s in BREADTH_SYMBOLS:
-        bs = fetch_alpaca_bars(s, days=60, timeframe="5Min")
+        bs = _trim_canonical(fetch_alpaca_bars(s, days=days, timeframe="5Min"))
         breadth[s] = {b.timestamp.astimezone(ET).isoformat(): b.close for b in bs}
         print(f"breadth {s}: {len(bs)} bars")
-    for dst in (TMP_JSON, os.path.join(REPO_DATA, "breadth_5m.json")):
+    for dst in (tmp_json, os.path.join(REPO_DATA, breadth_name)):
         with open(dst, "w") as f:
             json.dump(breadth, f)
-    print("breadth ->", TMP_JSON)
+    print("breadth ->", tmp_json)
+    if extended:
+        print("6-MO PROTOCOL: extended run = "
+              "HARNESS_SPY_CSV=/tmp/spy_6mo_5m.csv "
+              "HARNESS_BREADTH_JSON=/tmp/breadth_6mo.json "
+              "python harness/official_stack.py")
+
+
+def from_repo6mo():
+    """Repo ki 6mo copies ko /tmp me restore karo (extended-mode runs)."""
+    import shutil
+    for name, dst in (("spy_6mo_5m.csv", "/tmp/spy_6mo_5m.csv"),
+                      ("breadth_6mo.json", "/tmp/breadth_6mo.json")):
+        src = os.path.join(REPO_DATA, name)
+        if not os.path.exists(src):
+            raise SystemExit(f"repo me {name} nahi hai — "
+                             "pehle --fetch --days 126 chalao")
+        shutil.copy(src, dst)
+        print(f"{name} -> {dst}")
 
 
 if __name__ == "__main__":
     if "--from-repo" in sys.argv:
         from_repo()
+    elif "--from-repo6mo" in sys.argv:
+        from_repo6mo()
     elif "--fetch-yf" in sys.argv:
         fetch_yf()
     elif "--fetch" in sys.argv:
-        fetch()
+        days = 60
+        if "--days" in sys.argv:
+            days = int(sys.argv[sys.argv.index("--days") + 1])
+        fetch(days)
     else:
         print(__doc__)

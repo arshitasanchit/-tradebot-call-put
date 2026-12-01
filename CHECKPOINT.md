@@ -259,6 +259,12 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 - Win-rate vs R:R video (exp123): COVERED-REFERENCE reject — 2:1 SL
   tightening exp105 exact no-op; "loss fix" already true (worst -18.08,
   -0.08R exp109); TP redesign wholesale N/A; risk caps exp109 user-decision.
+- 6-MONTH PROTOCOL (exp127, READY — Alpaca keys pending): --fetch --days
+  126 = separate 6mo files (canonical untouched), --from-repo6mo restore,
+  verify84b env path-override (tested: identical baseline). 6mo run:
+  HARNESS_SPY_CSV=/tmp/spy_6mo_5m.csv HARNESS_BREADTH_JSON=/tmp/breadth_6mo.json
+  python harness/official_stack.py. 6mo baseline alag number hoga
+  (balance-cascade) — official 60d +5598.75 stays.
 - ROOT-CAUSE AUDIT (exp126, user-requested: 'aage kyun nahi badh rahe'):
   18 rounds (exp108-125) ZERO bakes. diag126.py autopsy: (1) top-4 monsters
   = 66.7% of net, baaki 22 trades avg +85; (2) 26 trades par WR CI =

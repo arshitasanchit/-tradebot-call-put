@@ -26,7 +26,7 @@ GOTCHAS (exp-era me do baar phansa):
   - data: /tmp/spy_60d_5m.csv + /tmp/breadth_5m.json chahiye
     (regenerate: harness/setup_data.py)
 """
-import sys, json, bisect
+import sys, json, bisect, os
 sys.path.insert(0, '/workspace/tradebot-call-put')
 from datetime import datetime
 from tradebot.backtest import load_bars_csv
@@ -35,13 +35,14 @@ from tradebot.risk import AdaptiveRiskManager, RiskConfig
 from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
 
 try:
-    bars = load_bars_csv('/tmp/spy_60d_5m.csv')
+    bars = load_bars_csv(os.environ.get("HARNESS_SPY_CSV", "/tmp/spy_60d_5m.csv"))
 except FileNotFoundError:
     raise SystemExit(
         "HARNESS DATA MISSING: /tmp/spy_60d_5m.csv nahi mila.\n"
         "Pehle data setup karo:  python harness/setup_data.py --from-repo\n"
         "(ya keys ho to: ALPACA_KEY_ID=... ALPACA_SECRET_KEY=... "
-        "python harness/setup_data.py --fetch)")
+        "python harness/setup_data.py --fetch)\n"
+        "(6mo/extended mode: HARNESS_SPY_CSV env se path override karo)")
 EV_DAYS = ("2026-09-16", "2026-10-28", "2026-09-11", "2026-10-13", "2026-11-10",
            "2026-10-02", "2026-11-06", "2026-10-29", "2026-11-25")
 
@@ -49,7 +50,7 @@ def naive(dt):
     return dt if dt.tzinfo is None else dt.replace(tzinfo=None)
 
 try:
-    with open('/tmp/breadth_5m.json') as f:
+    with open(os.environ.get("HARNESS_BREADTH_JSON", "/tmp/breadth_5m.json")) as f:
         breadth = json.load(f)
 except FileNotFoundError:
     raise SystemExit(
