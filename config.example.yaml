@@ -459,6 +459,37 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp126: ROOT-CAUSE AUDIT (kyun bakes nahi mil rahe) =
+  # User asked: 'check karo hum rules ke andar aage kyun nahi badh rahe —
+  # 69.2%/-17.19 ka root cause reverse-engineering se nikalo.' exp108-125 =
+  # 18 rounds ZERO bakes. diag126.py micro-autopsy (26 trades) ke HARD
+  # NUMBERS — 5 root causes:
+  #   (1) MONSTER CONCENTRATION: top-1 +1303.50 = 23.3% of net, top-2 =
+  #       41.8%, top-4 = 66.7%. Baaki 22 trades avg +84.83. Naya flag ke
+  #       saamne do hi raste: monsters pakdo (-> monster-check reject) ya
+  #       +85-avg base par chhota improvement saboon (-> n small, dd bar).
+  #   (2) STAT-POWER CEILING: 26 trades par WR 69.2% ka 95% CI = 51-87%!
+  #       n=4 group par '100% WR' bhi 51-100% CI — bake-proof mathematically
+  #       impossible. Exp113-122 ke n=1-3 groups isiliye sab observe-list.
+  #   (3) DAY COVERAGE: trades sirf 21/58 din (36%) par, avg 1.24/day.
+  #       Entry-context filters (trend/volatility/dead-zone...) pehle hi
+  #       universe ko tight kar chuke; naya concept ko un 21 moments se
+  #       coincide karna padta hai.
+  #   (4) ENTRY-UNIVERSE MISMATCH: engine momentum entries (EMA9/VWAP)
+  #       leta hai; fed videos ~60-70% retest/pullback/zone-reaction entry
+  #       wale — mechanically alag duniya (exp113 INVERTED, 114/117 n=0,
+  #       122 weak).
+  #   (5) GENRE SATURATION + RAISED BAR: SMC/sweep/FVG/ORB/VP families 3-4x
+  #       covered; exp103 ke baad bake bar jaan-boojh kar raised hai
+  #       (monster-check + direction-split + dd-bar) — leverage-improvements
+  #       by-design reject hote hain. Last 2 bakes INVERTED claims se aaye
+  #       (doji, no-CSD) — textbook setups ka juice khatam.
+  #   UNLOCKS (priority): (a) 10y backtest — asli data 100x, doji n=5 /
+  #       no-CSD n=10 / Z_sup n=2 / DIV n=2 re-verify, 32 bakes validation
+  #       (Alpaca keys pending); (b) aur symbols (QQQ/IWM) — N badhe;
+  #       (c) user momentum-compatible concepts feed kare (trend-strength,
+  #       volatility, exit-side) — zone-entry videos n=0 trend jaari.
+
   # ==================== exp125: Patrick Nill impulse-consolidation ==========
   # World-championship trader strategy video — ZERO bakes, COVERED-
   # REFERENCE reject. Video: 15m pe sudden one-direction move -> wait

@@ -259,6 +259,13 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 - Win-rate vs R:R video (exp123): COVERED-REFERENCE reject — 2:1 SL
   tightening exp105 exact no-op; "loss fix" already true (worst -18.08,
   -0.08R exp109); TP redesign wholesale N/A; risk caps exp109 user-decision.
+- ROOT-CAUSE AUDIT (exp126, user-requested: 'aage kyun nahi badh rahe'):
+  18 rounds (exp108-125) ZERO bakes. diag126.py autopsy: (1) top-4 monsters
+  = 66.7% of net, baaki 22 trades avg +85; (2) 26 trades par WR CI =
+  51-87% — n≤4 groups bake-proof ho hi nahi sakte; (3) trades sirf
+  21/58 din par; (4) engine momentum-entry vs video pullback/zone-entry
+  mismatch; (5) genre saturation + raised bake bar. UNLOCK = 10y data
+  (keys pending), more symbols, ya momentum-compatible concepts.
 - Prev-daily 50% equilibrium fade (exp122, decoding NQ video): claims
   FAIL/WEAK — SELL fade (PDH sweep + sustain) n=4 WR 50% with +956.65
   monster = 86% of net; BUY fade avg +14.12 weakest; mid-avoid INVERTED
