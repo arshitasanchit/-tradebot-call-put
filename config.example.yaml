@@ -459,6 +459,20 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp125: Patrick Nill impulse-consolidation ==========
+  # World-championship trader strategy video — ZERO bakes, COVERED-
+  # REFERENCE reject. Video: 15m pe sudden one-direction move -> wait
+  # consolidation (VAH/VAL par bane) -> rectangle -> breakout -> entry
+  # NAHI, pullback ka wait -> pullback candle low pe entry. Coverage:
+  # (1) consolidation + volume breakout = gas-box/ignite family ALREADY
+  # BAKED (gas_box_th 3.434 + ignite_vol_th 1.235 + gas_ignite_mult 2.0);
+  # (2) VAH/VAL edge zone = HVN/LVN exp98 reject (lvn_stack), POC exp94;
+  # (3) impulse = displacement exp108 reject; (4) pullback-tap entry =
+  # retrace family engine entries pe n=0/weak (exp117 golden-zone n=0,
+  # exp113 wickless-tap INVERTED, exp114 AMD n=0) — bot EMA9/VWAP
+  # momentum entries leta hai. Naya angle zero — scan skip. Koi wiring
+  # nahi.
+
   # ==================== exp124: Cloud AI self-evolving bot promo ============
   # "Mera cloud trading bot kuch ghanton me itna profit bana deta hai"
   # video — ZERO bakes, N/A / MARKETING round. Claims: news/tweets se

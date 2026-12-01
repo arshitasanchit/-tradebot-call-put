@@ -248,6 +248,10 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Patrick Nill impulse-consolidation (exp125): COVERED-REFERENCE reject —
+  consolidation+volume breakout = gas-box family ALREADY BAKED
+  (gas_ignite_mult 2.0), VAH/VAL = exp98, impulse = exp108 displacement,
+  pullback-tap entry = retrace family n=0/weak (exp113/114/117).
 - Cloud AI self-evolving bot promo (exp124): N/A/marketing — news-tweet
   data harness me nahi (untestable), profit screenshot unverifiable,
   'simulation-first' bot me ALREADY hai (PaperBroker), dashboard UI N/A.
