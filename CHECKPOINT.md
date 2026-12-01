@@ -1205,3 +1205,59 @@ Index p132-135.
 **Book 7 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 34.5% 6/10.
 BOOKS ERA: 7/7 COMPLETE — ek bhi book ne baked system ko beat nahi kiya.
+
+## BOOK ERA — Book 8: Frank Ochoa, "Secrets of a Pivot Boss" (314p) — exp135
+
+**PAGE-COVERAGE AUDIT: 314/314 pages** (books/pivot_boss_fulltext.txt, PAGE
+markers; p1,2,12,56,70,180,200,258,288,310 blanks/section-breaks). Content:
+Ch1 six market day types p13-28; Ch2 candlestick reversal setups p29-56 (wick
+2:1 ratio, extreme, outside, doji 10% rule); Ch3 Money Zone/Market Profile
+p57-70 (POC/VA/VAH/VAL/VPOC/VAP); Ch4 advanced MZ p71-110 (7 two-day value
+relationships, value-area width, virgin POC/VPOC, LVA/HVA); Ch5 floor pivots
+p111-134 (PP=(H+L+C)/3, R1-S3 expanded, pivot trend, ambush); Ch6 central
+pivot range p135-180 (BC/TC, 7 pivot-range relationships, pivot width, magnet
+trade); Ch7 Camarilla p181-200 (H3=C+1.1R/4, H4=C+1.1R/2 + L-side; H3/L3
+reversal, H4/L4 breakout); Ch8 advanced camarilla p201-234 (DC3, two-day
+relationships, breakaway, hidden layers); Ch9 HTF pivots p235-258; Ch10 hot
+zones p259-280 (DPZ/GPZ/MTZ); Ch11 flight plan p281-288; App A pivot stats
+p289-296; App B code p297-309; index p311-314.
+
+**Clean-rule mapping:**
+- Candlestick setups (wick/extreme/outside/doji) = candlestick family
+  CANONICALLY CLOSED (exp133; doji exp104 BAKE in stack; wick=exp131;
+  outside=exp104). REFERENCE-REJECT.
+- Money Zone POC/VA/VPOC/virgin POC/LVA = volume-profile family
+  (exp94/98/114) + sweeps exp95/96/108. REFERENCE-REJECT.
+- Floor pivots + CPR (BC/TC) = prev-day-level family (exp107/115/122) AND
+  CPR exact formula exp134 me hi scan-stage test hua (REJECT). REFERENCE-REJECT.
+- Two-day value/pivot relationships (7 types) = day-type family
+  (exp118 Three Doors, exp134 PM, exp130 market-type). REFERENCE-REJECT.
+- Pivot width (narrow->trend, wide->range) = regime-gate family
+  (exp130 market-type REJECT, exp132 ADX<20 INVERTED). REFERENCE-REJECT.
+- Magnet trade (gap-fill to CPR) = gap/NWOG/sweep family (exp107 + engine
+  gap_dn_boost already). REFERENCE-REJECT.
+- Flight plan/journal/ambush/human process = N/A mechanical bot.
+- **NEW tested (scan135.py): Camarilla H3/L3 reversal + H4/L4 breakout**
+  (book flagship, ch7-8; C +/- 1.1xR/4 and 1.1xR/2 prev-day levels).
+
+**RESULTS (60d official baseline EXACT +5598.75/69.2%/-17.19 reproduce hua;
+4y 10-chunk 5+5 parallel drive135.py):**
+
+1. **L4 breakout (book: bearish continuation PUT)** — book-aligned L4brk_anti
+   4y chunks: -889.90/-518.89/-84.44/-194.84/-44.61/-73.03/+236.82/+456.20/
+   +769.16/-141.17 = 3/10 positive. REJECT.
+2. **L4brk_call (ANTI-book side)** — 60d n=4 100% +1536.66 holds +1039.37
+   monster (68% of group) — par 4y pe tag lagbhag fire hi nahi hota =
+   60d small-n LIE (exp102/133 lesson). REJECT.
+3. **H4 breakout (book: bullish CALL)** — H4brk_anti 60d +1351 (40% WR,
+   +956.65+433.0 monsters); 4y mixed ~4/10, magnitudes tiny. H4brk_call 60d
+   n=1. Book claim data me support nahi. REJECT.
+4. **H3/L3 reversal** — 60d H3rev n=1, L3rev n=0; 4y n=1-4/chunk, mixed/
+   negative. Untestable-chhota. REJECT.
+5. **CAM_inside band** — 60d n=7 71.4% +1705 holds +1303.5 (77%); 4y 5/10
+   chunks positive. Monster-check FAIL. REJECT.
+
+**Book 8 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 34.5% 6/10.
+BOOKS ERA: 8/8 COMPLETE. Level-formula family (floor pivots, CPR, camarilla)
+ab 3 alag formulas pe scan-stage reject ho chuka — 10y tak closed.
