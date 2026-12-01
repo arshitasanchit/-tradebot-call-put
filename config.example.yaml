@@ -1239,3 +1239,38 @@ alpaca:
   # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
   # BOOKS ERA 14/14 COMPLETE.
   # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp142: Book 15 'Trend Following' 5th ed
+  # (Michael W. Covel, 161p condensed research excerpt) ==============
+  # 161/161 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; p91 =
+  # Figure 21.1 chart page, pdfminer-recovered).
+  # Family-map: MA10x100 crossover + CB25-150 channel breakouts
+  #   (Ch23 full specs) = direction-gate INVERTED (exp106/110/130/132)
+  #   + breakout family (exp106/111/121/140) + horizon N/A (avg 40-292
+  #   DAYS/trade daily/weekly bars vs 18-bar intraday time-stop)
+  #   Ch19-21 simulated trend models (Turtle-Donchian/ATR/Bollinger-BO/
+  #   MOP/HOB/LDSPB/Z-Score/Trend-Deviation, monthly) = same closed
+  #   families + horizon N/A
+  #   Kelly/optimal-bet-fraction/risk-basis sizing (Ch24) = exp109
+  #   planned-risk-cap REJECT
+  #   multicentennial/carry/tactical-macro (Ch19-20/26/27) = research,
+  #   horizon N/A
+  # ONE genuinely-new rule: GRAB Trading System (Ch25 p493-501 FULL
+  #   pseudocode) = far-box(X=80) trend gate + near-box(Y=40) FADE
+  #   limit entries + near-res limit exit / far-box stop exit
+  #   (Darvas box-BREAKOUT exp140 ka opposite = box-FADE, engine ke
+  #   mean-reversion edge ki direction me) -> HONEST FULL SCAN:
+  #   overlay 0/26 overlap (standalone system hai);
+  #   standalone sim (harness/scan142b.py, book exits stop-priority
+  #   EOD-force broker-premium-proxy 10% sizing):
+  #     GRAB-A book primary X=80/Y=40: 47 trades net -280.27 WR 29.8%
+  #       = OUTRIGHT LOSS (long -133.75 + short -146.52 dono lose)
+  #     GRAB-B X=140/Y=110: net -1.09 noise
+  #     GRAB-C X=240/Y=120: net +80.46 BUT monster-contaminated (max
+  #       +121.64 = 151% of net; sans-monster negative) + dd 14x net
+  #   -> GRAB REJECT ALL CONFIGS (negative scan, engine verify tak
+  #   nahi pahuncha; exp140 precedent)
+  # ZERO bakes, ZERO wiring. Baseline UNCHANGED +5598.75 / 69.2% /
+  # -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
+  # BOOKS ERA 15/15 (8 mechanical-scanned + 7 fundamental/zero).
+  # ------------------------------------------------------------------

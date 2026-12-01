@@ -1642,3 +1642,76 @@ options engine ke liye koi naya testable mechanical rule NAHI:**
 **Book 14 ZERO bakes (zero testable new rules), no scan (exp136-140 precedent).
 Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) /
 119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10. BOOKS ERA: 14/14 COMPLETE.
+
+## BOOK 15 — "Trend Following" 5th ed (Michael W. Covel, 161p) — exp142
+
+User diya `DOC-20261129-WA0010.pdf` → identify: **"Trend Following: How to Make
+a Fortune in Bull, Bear, and Black Swan Markets" (Michael W. Covel, 5th
+Edition, 2017)** — 161p **condensed research excerpt** (Ch1-10 principles/
+performance + Ch19-28 research appendix). Copied `books/trend_following_covel.pdf`,
+extracted `books/trend_following_covel_fulltext.txt` (~106k chars).
+DUPLICATE CHECK: library me Covel nahi — NEW BOOK ✓.
+
+**PAGE-COVERAGE AUDIT: 161/161 pages** (zero gaps; p91 pypdf stream-limit fail →
+pdfminer.six se recovered = sirf FIGURE 21.1 chart page (simulated trend-model
+performance curves MOP/DMI/Turtle-*/MA-Crossover/Z-Score/HOB/RSI/LDSPB/Trend-
+Deviation); p1 near-empty title page). Structure: Ch1-2 principles + Dunn/Henry/
+Winton performance tables p3-12; Ch3 performance proof/correlations p13-20; Ch4
+big-events-crashes-panics (Enron/Chesapeake/Niederhoffer/crude) p21-52; Ch5
+outside-the-box p53; Ch7-10 decision-making/scientific-method/holy-grails/rules
+p54-60; Ch19 multicentennial trend p61-78; Ch20 two centuries p79-91; Ch21 model
+simulations 1999-2016 p92-97; Ch22 evaluating strategies p98-100; Ch23 **Black
+Box Trend Following — Lifting the Veil** p101-114; Ch24 **Risk Management**
+(Kelly/luck-payoff/value-vs-risk-basis sizing) p115-123; Ch25 **GRAB Trading
+System (full pseudocode)** p124-132; Ch26 tactical macro p133-152; Ch27 carry +
+trend p153-160; Ch28 p161.
+
+**Family-map — book ka core trend/momentum content humari rejected families se
+ALIGN hota hai (aur khud Malkiel-type evidence ke against bhi):**
+- MA10×100 crossover, CB25/50/75/100/125/150 channel breakouts (Ch23 p101-114,
+  full specs) = direction-gate family INVERTED (exp106 200EMA, exp110 SMC
+  structure, exp130 DI, exp132 ADX) + breakout family (exp106/111/121/140) +
+  horizon N/A: avg 40-292 DAYS per trade, daily/weekly bars — intraday 5m N/A.
+- Ch19-21 simulated models (MOP/HOB/LDSPB/Turtle-Donchian/ATR/Bollinger-BO/
+  Z-Score/Trend-Deviation, 1999-2016 monthly) = daily/monthly horizon N/A +
+  same breakout/trend families CLOSED by our data.
+- Kelly formula / Timid-Bold trader / optimal-bet-fraction (Ch24 p118-120) =
+  sizing family — exp109 planned-risk-cap REJECT (dd = cumulative givebacks,
+  not per-trade risk).
+- Value-basis vs risk-basis position sizing p123 = exp109 same family.
+- Multicentennial (Ch19-20), carry-and-trend (Ch27), tactical macro (Ch26),
+  evaluating-strategies/bootstrap (Ch22) = research/philosophy, horizon N/A.
+- Ch10 Kovner/Pauley 1-2% risk quotes = exp109 same; "stay with winners" =
+  scale-out family exp128 REJECT.
+- **ONE genuinely-new mechanical rule: GRAB Trading System** (Ch25 p493-501,
+  full Mechanica pseudocode p500-501) = far-box (X=80) trend gate + near-box
+  (Y=40) FADE limit entries (uptrend me near-support pe buy = "bargain",
+  downtrend me near-resistance pe sell), exit limit at near-box opposite side /
+  stop at far-box break. Ye Darvas box-BREAKOUT (exp140) ka OPPOSITE (box-FADE)
+  aur humare engine ke mean-reversion edge ki direction me hai — isliye HONEST
+  SCAN kiya (book ke apne rules only).
+
+**exp142 SCAN RESULTS (harness/scan142.py + harness/scan142b.py):**
+1. Overlay test (scan142.py): baseline EXACT +5598.75/69.2/-17.19 ✓; GRAB
+   fade-touch condition official entry-signal candles pe **0/26 overlap** —
+   GRAB standalone system hai, overlay nahi.
+2. Standalone sim (scan142b.py, book exits, stop-priority, EOD force-exit,
+   broker premium-proxy model, 10% sizing):
+   - **GRAB-A (book primary X=80/Y=40 5m-bars): 47 trades net -280.27
+     WR 29.8% dd -1193 = LOSS** (long 24/-133.75, short 23/-146.52 — dono
+     direction lose)
+   - GRAB-B (book 'parameters close together' X=140/Y=110): 13 trades net
+     -1.09 = noise
+   - GRAB-C (X=240/Y=120): 21 trades net +80.46 WR 42.9% lekin **monster-
+     contaminated: max trade +121.64 = 151% of net** (usko hatao → net
+     negative) + dd -1117.81 net se 14x bada — FAIL monster-check step-1.
+   → **GRAB REJECT on ALL configs** (book ka primary config khud outright
+   LOSS; survivor monster-dependent). Engine verify tak nahi pahuncha
+   (negative scan = reject, exp140 precedent).
+3. Lessons re-proven: daily/weekly trend systems intraday me translate NAHI
+   hote (horizon mismatch = 60-292 days/trade vs 18-bar time-stop); fade-box
+   entries bina engine-edge context ke negative.
+
+**Book 15 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 /
+26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50
+WR 34.5% 6/10. BOOKS ERA: 15/15 (8 mechanical-scanned + 7 fundamental/zero).
