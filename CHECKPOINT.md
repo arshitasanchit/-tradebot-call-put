@@ -1134,3 +1134,74 @@ inside bar strategy p137-161 (breakout at levels, FALSE BREAKOUT stop-hunt); con
 Pattern note: candlestick-pattern entries 5m intraday options pe (6 books me se 2
 books pure candlesticks) consistently n-too-small ya monster-dominated — ye family
 ab CANONICALLY closed: koi naya candlestick-pattern experiment tabhi jab 10y data aaye.
+
+## BOOK ERA — Book 7: Mark Fisher, "The Logical Trader" (135p) — exp134
+
+**PAGE-COVERAGE AUDIT: 135/135 pages** (books/logical_fulltext.txt, PAGE markers;
+p1 cover near-empty). Content: front p1-7; Introduction p8-12; Ch1 ACD system
+p13-47 (opening range 20-min, A-up/A-down values, failed-A reversal, first-hour
+"meet the call" scenarios p43, A-through-pivot p35); Ch2 pivot concept p25-33
+(pivot=(H+L+C)/3 p25, pivot range width differential p26, strategies p27-31,
+plus/minus days p32, longer-term pivots p33); Ch3 putting together p34-47;
+Ch4 MacroACD p48-60 (number line +/-1 per day, 30-day cum, +/-9 threshold p56-58);
+Ch5 midterm + pivot moving averages p61-77 (3/14/50-day pivot MA, slope change
+p64-68, island reversals p71); Ch6 advanced reversal signals p74-87 (outside
+reversal week, TRT setups, trend-duration stats p83); Ch7 risk/mindset stories
+p88-107 (5-10 tick risk p37/60, press-hot-streak p100, market selection p101);
+Appendix p110-125 (ACD value tables, Gartman 20 rules p124); Glossary p126-131;
+Index p132-135.
+
+**Clean-rule mapping (sirf book ke apne rules):**
+- A-up/A-down breakout bias (ch1) — NEW scan tags AUP/ADN.
+- Failed-A reversal fade (ch1) — NEW scan tags FAIL_A.
+- Pivot range CPR = (H+L+C)/3 +/- (H-L)/4 (ch2) — NEW scan tags CPR_above/
+  below/inside. (NOTE: Tharp-CPR exp130 alag cheez thi — position-sizing CPR;
+  Fisher pivot range pehle test nahi hua tha.)
+- A-through-pivot double signal (ch2 p35) — NEW tag ATHRU.
+- Plus/minus day (ch2 p32) — NEW tag PM (open vs prev pivot).
+- MacroACD number line (ch4) — NEW tag NL (simplified daily +/-1 close-vs-OR,
+  30-day cum, +/-9 gate; C-event terms omit — honest note).
+- Pivot-MA slope (ch5) — NEW tag PMA (3-day pivot MA rising/falling).
+- ORB core (opening-range break) = exp106/exp111 covered (or_break_mult 1.5x
+  already baked); "meet the call" day filter = exp130 market-type gate family;
+  risk 5-10 ticks/press-hot-streak = exp109/EDIT-2 + boost-inherent families.
+
+**RESULTS (60d official baseline EXACT +5598.75/69.2%/-17.19 reproduce hua;
+4y 10-chunk 5+5 parallel drive134.py):**
+
+1. **AUP/ADN bias (A-break direction)** — 60d: AUP_call n=2 +466.38 aur
+   AUP_anti n=9 +1578.49 DONO positive = volatility-magnet (house step-2);
+   AUP_anti +956.65 +433.0 monsters pakadta hai. 4y AUP_anti 7/10 chunks
+   positive par avg chhota, chunks mixed magnitude. REJECT.
+2. **Failed-A reversal (FAIL_A_dn_anti)** — 60d n=12 +3074.46 BUT top-2
+   monsters (+1303.5 +956.65) = 74% of group (monster-check FAIL step-1);
+   4y chunks -52.76/+92.05/-517.62/-27.99/-870.28/+1004.30/-396.41/-274.19/
+   +597.82/+1395.14 = 5/10 positive, no consistency. REJECT.
+3. **Pivot range CPR** — 60d CPR_above_call +353.13 (n=2) aur CPR_above_anti
+   +1531.54 dono positive = magnet; CPR_below_anti +1303.5 monster. 4y
+   CPR_above_anti 7/10 par ATHRU ke saath ~100% overlap (same trades),
+   ek chunk +1744.73 dominated. REJECT.
+4. **A-through-pivot (ATHRU)** — 60d ATHRU_dn_anti n=3 100% +1634.33 (n tiny,
+   +1303.5 monster); 4y 6/10 positive par +1744.73 single-chunk dominated.
+   REJECT.
+5. **Plus/minus day (PM)** — 60d PM_minus n=15 80% +3552 (holds +1303.5) vs
+   PM_plus n=11 +2046 (holds +956.65) — dono positive, no separation; 4y
+   PM_minus 5/10 positive. Day-type gate = exp118 Three Doors precedent.
+   REJECT.
+6. **MacroACD number line (+/-9)** — 60d NL_mid n=26 = SAB trades (threshold
+   kabhi fire nahi hota 58-din window me) = untestable; 4y NL_hi_anti
+   -326.62/+43.42/-72.46/-195.38/-131.62/-88.74/-1125.23/+1102.78 = mostly
+   negative. REJECT (10y pe bhi low priority).
+7. **Pivot-MA slope (3-day)** — 60d PMA_up_call n=11 81.8% +2086.16 (holds
+   +1039.37 monster) lekin 4y pe PMA_up_call sirf chunk-07 me fire (n=2,
+   -41.92) = direction-split kill (exp108 sweep-align precedent). Ek genuine
+   gradient mila: **PMA_dn_anti** (falling pivot-MA + PUT) 60d n=10 60% +2717
+   LEKIN top-2 monsters = 83% of group (monster-check FAIL); 4y 8/10 chunks
+   positive (-420/+2607/-86/+204/-62/+1253/+368/+1476/+1218/+1610) vs
+   PMA_up_anti 4/10 (-3033 sum) — real 4y separation, par 60d scan-stage
+   monster-check fail => bake-bar ke mutabik engine code NahiN. 10y watchlist
+   me add kiya. REJECT (documented observation).
+
+**Book 7 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 34.5% 6/10.
+BOOKS ERA: 7/7 COMPLETE — ek bhi book ne baked system ko beat nahi kiya.

@@ -1081,3 +1081,26 @@ alpaca:
 # Candlestick-pattern family CANONICALLY CLOSED (5m intraday pe n-too-
 # small/monster-dominated) - 10y data aane tak naya test nahi.
 # ------------------------------------------------------------------
+  # ==================== exp134: Book 7 'The Logical Trader' (Fisher) ==========
+  # 135/135 pages read (PAGE-COVERAGE AUDIT in CHECKPOINT.md). Sirf book ke
+  # apne rules scan kiye (scan134.py: causal tags AUP/ADN, FAIL_A, CPR, ATHRU,
+  # PM, NL, PMA; 60d baseline EXACT + 4y 10-chunk 5+5 parallel drive134.py).
+  # ZERO bakes, ZERO engine wiring:
+  #   A-up/A-down bias: 60d dono directions positive (magnet), 4y mixed. REJECT
+  #   Failed-A fade: 60d n=12 +3074 par top-2 monsters 74% (monster-check
+  #   FAIL); 4y 5/10 chunks. REJECT
+  #   Pivot range CPR (H+L+C)/3 +/- (H-L)/4: 60d both-directions positive;
+  #   4y ATHRU se overlap + single-chunk dominated. REJECT
+  #   A-through-pivot: 60d n=3 + monster; 4y one-chunk dominated. REJECT
+  #   Plus/minus day: 60d dono positive; 4y 5/10 = exp118 day-type precedent. REJECT
+  #   MacroACD +/-9: 60d kabhi fire nahi (NL_mid n=26 = sab); 4y mostly
+  #   negative. REJECT (10y low priority)
+  #   Pivot-MA slope: PMA_up_call 60d 81.8% par 4y n=2 (direction-split kill);
+  #   PMA_dn_anti 4y 8/10 chunks positive (real separation) LEKIN 60d 83%
+  #   monster-dominated => monster-check FAIL => no engine code. 10y
+  #   watchlist add: 'PMA_dn_anti (exp134, 4y 8/10)'.
+  # ORB core = exp106/111 covered (or_break_mult baked); meet-the-call =
+  # exp130 family; 5-10 tick risk/press-hot-streak = exp109/EDIT-2/inherent.
+  # Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+  # BOOKS ERA 7/7 COMPLETE.
+  # ------------------------------------------------------------------
