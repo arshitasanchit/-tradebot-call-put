@@ -190,6 +190,14 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Ewen Collier ILM+ORB video (exp111, "A to Z trading strategy"): ILM = sweep
+  + FVG + IFVG ka combination — teeno pehle reject (sweep exp95/96/108, FVG
+  exp79/96/100, IFVG exp79/106), Asia/London session data harness me nahi; ORB
+  exp106 me covered (monster-leverage + or_break cousin baked). Video ka NAYA
+  angle — no-trade filter (2.5h andar first-15min range breakout nahi to skip
+  day) — causal scan: ORB_skipday_hit n=0 EXACT NO-OP, block karne ko koi entry
+  hi nahi mili (ORB_prebreak bhi n=0). Fib SD stop/target: stop kabhi trigger
+  nahi hota (exp105/109 no-op). ZERO bakes, ZERO wiring.
 - SMC masterclass video (exp110, "MASTER Smart Money Concepts in 49 Minutes"):
   causal structure state-machine (pivot lb=2 confirm + lb=3 robustness, baseline
   exact reproduce) se saare SMC concepts scan kiye — sab VOLATILITY-MAGNET (dono
