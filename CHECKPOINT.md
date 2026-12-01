@@ -1530,3 +1530,63 @@ rule ya CLOSED family (chart-patterns exp133) me hai, ya INVERTED direction-gate
 (SL-tightening exp105, risk-cap exp109). **Baseline UNCHANGED:** +5598.75 / 69.2% /
 -17.19 / 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades
 +4962.50 WR 34.5% 6/10. BOOKS ERA: 12/12 COMPLETE.
+
+---
+
+## BOOK 13 — "How I Made $2,000,000 in the Stock Market" (Nicolas Darvas, 106p) — exp140
+
+User diya `DOC-20261129-WA0008.pdf` → identify: **Nicolas Darvas, "How I Made
+$2,000,000 in the Stock Market" (Darvas Box, 106p Lyle Stuart ed. + Q&A appendix)**.
+Copied `books/darvas_2million.pdf`, extracted `books/darvas_fulltext.txt` (106/106
+contiguous, ~251k chars). DUPLICATE CHECK: library me Darvas nahi — NEW BOOK ✓.
+**PEHLI book jisme FULL PIPELINE chala: scan + engine verify + 4y chunk-audit.**
+
+**PAGE-COVERAGE AUDIT: 106/106 pages** (zero gaps; near-empty p1 pub-blurb, p9, p16
+part-seps, p72 Time-interview sep). Structure: Publisher's Preface p4-7; Ch1 Canadian
+Period p10-15; Ch2 Entering Wall Street p17-25; Ch3 First Crisis p26-29; **Ch4 Box
+Theory p30-36 DEEP-READ** (box top/bottom = 3-consecutive-day untouched high/low;
+buy only upper-box movement; "no fixed rule — observed and instantly acted"); Ch5
+Cables p37-44 **DEEP-READ** (mechanics: on-stop buy GTC a fraction above box top +
+automatic stop-loss a fraction below broken box top; "BUY 200 CHRYSLER 67 ON STOP 65
+STOPLOSS"); Ch6 p45-49; Ch7 Theory Works p50-71 (Lorillard/E.L.Bruce/Thiokol/Texas
+Instruments pyramids); Time Interview p72-85 (pilot-buy then add, trailing stop
+behind rise); case charts p86-94; stock index p95-96; **Q&A appendix p96-106
+DEEP-READ** (box rules clarified: upper limit = high not touched 3 consecutive days;
+buy AT breakthrough, no 3-day wait needed for entry; stop a fraction BELOW broken
+ceiling; sell-out on stop-loss then re-buy on new all-time high; boxes only from
+historical highs; profit-taking drops to lower HALF of new box not old box).
+
+**Clean rules tested — FULL PIPELINE (60d scan + engine verify + 4y chunk-audit):**
+1. **Box-breakout entry** (1h-lookback 5m box, tight box ≤3%, close above top,
+   volume ≥1.5x proxy): scan groups — Dbox_brk_call n=3 wr 66.7 net +1037.76
+   **BUT monster-check FAIL**: pnl [-15.44, +13.83, +1039.37] — +1039.37 monster =
+   100% of group net; sans monster -1.61. Step-1 monster REJECT (exp106 ORB
+   precedent). Dbox_brk_call_vol n=1 wr 0% -15.44 REJECT (n=1).
+2. **Tight trailing stop** (premium falls 10%/15% from running peak): EXACT NO-OP —
+   engine TP (9%) pehle exit kar deta hai, premium kabhi 10% peak-se nahi girta.
+   Confirms exp105 (SL never triggers) + exp132 (trail curve-destroyer family).
+3. **PYRAMID into winners** (Darvas core rule; add 1 lot when unrealized >= th):
+   - Scan estimate: add@+5% n=5 wr 80% incremental +1064.27 — SCAN LIE.
+   - **Engine verify** (v140.py, manual pyramid-lot, balance-adjusted, real dd):
+     pyr_OFF +5598.75/69.2/-17.19 ✓; +5% → +4945.11 (GIRA -653.64, adds +3.59/+52.74);
+     +7% → +5790.05 (+191.30 par n=1 single add); +3% → +5026.29 (-572).
+   - **4y chunk-audit (10 chunks, 5-parallel, FIXED rule)**: pyr_OFF total
+     **+4962.50 6/10 positive ✓ exact reference match**; pyr@+7% = adds 0/10 chunks
+     fire = IDENTICAL +4962.50 (60d +191.30 = n=1 fluke, stat-power ceiling exp126);
+     pyr@+5% total delta **+131.58** (~noise; chunk-06 WR 33.3→31.1; add-par risk
+     double); pyr@+3% delta **-497.53** → +4464.97 WORSE.
+   - **REJECT on step-9 4y chunk-audit** (nahi nikla 6/10-improvement ya meaningful
+     net-rise; adds risk double karte hain, exp109 dd-root-cause consistent).
+
+**Family-map (baki book rules):** new-high/hot-group selection = RS/momentum family
+(exp106/110/130/132 INVERTED); box-breakout-with-volume = breakout + price-volume
+families (exp94/98/106/111/121); on-stop buy = entry mechanics not a signal; stop
+fraction-below-breakout = ultra-tight SL = no-op family (exp105); trail-behind-box =
+trailing family (exp132 REJECT); sell-then-rebuy-on-new-high = churn, bot max-2-
+trades/day INHERENT; daily-chart boxes/18-month holds = timeframe N/A; "far from
+Wall Street" discipline = behavioral INHERENT (bot automated).
+
+**Book 13 ZERO bakes. Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 / 26 trades /
+32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50 WR 34.5% 6/10.
+BOOKS ERA: 13/13 COMPLETE. Artifacts: harness/scan140.py (tags+sims),
+harness/v140.py (pyramid engine-verify, PYR_THS env), /tmp/drive140.py (chunk driver).
