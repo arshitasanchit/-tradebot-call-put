@@ -1364,3 +1364,29 @@ alpaca:
   # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
   # 6/10. BOOKS ERA 18/18.
   # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp146: Book 19 'Price Action Trading'
+  # (Indrazith Shantharaj, 115p, image-based PDF) ====================
+  # IMAGE-BASED PDF (Print-to-PDF, zero text layer) — full OCR via
+  # fitz 200dpi + RapidOCR: 115/115 pages, ZERO fails (106k chars).
+  # Duplicate check vs Book 18 (same author): 0.7% similarity = NEW.
+  # Family-map:
+  #   S/R + boxes + trendlines = level-formula CLOSED exp134/135 +
+  #     trend/direction INVERTED exp106/110/130/132
+  #   10 candlestick patterns = CLOSED till 10y exp133
+  #   swing/trend-following (1:2 R:R + 50-75% exit + trail rest) =
+  #     scale-out exp128 REJECT + trail exp132 + R:R exp105/123
+  #   breakout-candle entry (Ch5/6) = breakout family
+  #     exp106/111/121/140/142
+  #   acceptance/rejection + sellers-ran-for-cover = sweep/liquidity
+  #     3x REJECT exp95/96/108
+  #   volume-spike + buying-wick % = volume family (baked
+  #     ghost_vol/ignite_vol/crowd_rush/flash) + wick CLOSED, no
+  #     clean thresholds (discretionary)
+  #   2% intraday risk + daily 5% cap + 2-3 trades/day = exp109
+  #     REJECT/no-op; 10% positional = exp109; psychology = exp105
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 19/19. OCR pipeline proven for future scanned
+  # PDFs.
+  # ------------------------------------------------------------------

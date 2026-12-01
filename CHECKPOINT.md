@@ -1945,3 +1945,71 @@ mindset/trading-as-business; Ch10 interviews (8 Indian traders) + quotes.
 26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50
 WR 34.5% 6/10. BOOKS ERA: 18/18 (9 mechanical-scanned + 9 fundamental/zero/
 reference).
+
+## BOOK 19 — "Price Action Trading" (Indrazith Shantharaj, 115p) — exp146
+
+**Identity**: "Price Action Trading: A Simple Stock Market Trading Book for
+Beginners (Applicable to Intraday + Positional)" — Indrazith Shantharaj
+(Notion Press; same author as Book 18 "Trade and Grow Rich"). 115p.
+**IMAGE-BASED PDF (Microsoft Print-to-PDF, zero text layer)** — pypdf +
+pdfminer both 0 chars on every page; fitz/PyMuPDF get_text also 0. Full OCR
+done: fitz 200dpi render + RapidOCR (rapidocr-onnxruntime) page-by-page →
+**115/115 pages OCR'd, ZERO fails**, fulltext 106k chars in
+books/price_action_trading_shantharaj_fulltext.txt (===PAGE N=== markers,
+house format). PDF: books/price_action_trading_simple.pdf (20MB).
+
+**Duplicate check**: vs Book 18 (same author!) normalized chunk similarity
+**0.7%** — DIFFERENT book, NEW ✓ (exp number spent legitimately). Keyword
+sanity: 'price action' b19=57 vs b18=2; 'volume' 112 vs 27.
+
+**PAGE-COVERAGE AUDIT**: 115/115 OCR text present; near-empty = [3] only
+(inside-cover). Page-map: p1-2 title; p4-8 dedication/disclaimer/TOC/preface/
+acknowledgments; Ch1 p9-17 (why indicators ditched — indicator-lag critique);
+Ch2 p18-22 (PA intro); Ch3 p23-33 (S/R + trendlines + resistance boxes);
+Ch4 p34-50 (10 candlestick patterns: engulfing, hammer, hanging man, harami,
+morning/evening star, dragonfly doji, pinbar); Ch5 p51-61 (PA strategies:
+swing + trend-following + breakout); Ch6 p62-80 (price acceptance/rejection
++ 5 case studies); Ch7 p81-91 (volume spikes + buying-wick % analysis);
+Ch8 p92-99 (4 pillars: technique/money-management/psychology/process);
+Ch9 p100-103 (trading for a living); Ch10 p104-111 (9-5 job + F&O caution);
+p112-115 final words + course promos. Deep-reads done: p54 (swing rules),
+p58-59 (trend-following 50-75% exit + trail), p80 (breakout candle entry +
+sellers-running-for-cover explanation), p90 (volume-spike wick analysis),
+p94-95 (2%/daily-5% risk rules).
+
+**Family-map — saara content humari closed/rejected families me:**
+- Ch3 S/R + support/resistance boxes = level-formula family CLOSED till 10y
+  (exp134/135); S/R concepts = engine INHERENT range-edge; trendlines
+  (support/resistance/angled) = trend/direction family INVERTED
+  (exp106/110/130/132); "valid trendline" rules (2+ peaks, slope) = same.
+- Ch4 ten candlestick patterns = candlestick family CANONICALLY CLOSED till
+  10y (exp133 — small-n LIE 91%→38% engine-verified).
+- Ch5 swing (pattern at S/R + 1:2 R:R) = pattern CLOSED exp133 + R:R
+  exp105/123; trend-following (pullback + confirmation candle + trail rest
+  after 50-75% exit) = direction INVERTED + trail exp132 curve-destroyer +
+  50-75% partial = scale-out exp128 Douglas EDIT-1 REJECT (Flexi-Fixing
+  equivalent); breakout trade p61 = breakout family
+  exp106/111/121/140/142.
+- Ch6 acceptance/rejection at crucial boxes = level-formula CLOSED +
+  sweep/liquidity family 3x REJECT (exp95/96/108); p80 explicit: "sellers ran
+  for cover — their stop-loss orders are buy orders" = humara sweep/liquidity
+  mechanics (already engine-tested, REJECT); breakout-candle-high entry +
+  stop below candle low = breakout family.
+- Ch7 volume-spike + buying-wick-% analysis = volume family (engine baked
+  ghost_vol/ignite_vol/crowd_rush/flash flags) + candlestick wick CLOSED;
+  discretionary daily-chart examples, NO clean mechanical thresholds →
+  nothing to scan honestly (inventing parameters = dhakosla).
+- Ch8 2% intraday risk = exp109 planned-risk-cap REJECT; daily 5% loss cap +
+  2-3 trades/day limit = exp109 daily-cap exact no-op; 10% positional deploy
+  = position-sizing family exp109; psychology 4 emotions (greed/fear/regret/
+  hope) = exp105 INHERENT.
+- Ch1 indicator-lag critique = qualitative, humare indicator-sparce design se
+  ALIGN; Ch2/9/10 trading-for-living/9-5/F&O caution = purely qualitative
+  (exp136-145 precedent).
+
+**Book 19 ZERO bakes (zero genuinely-new testable mechanical rules), no scan
+(exp136-145 precedent). Baseline UNCHANGED:** +5598.75 / 69.2% / -17.19 /
+26 trades / 32 bakes (30 active) / 119 tests; 4y chunked: 351 trades +4962.50
+WR 34.5% 6/10. BOOKS ERA: 19/19 (9 mechanical-scanned + 10 fundamental/zero/
+reference). NOTE: pehla image-based PDF — OCR pipeline (fitz+RapidOCR) ab
+proven, future scanned PDFs ke liye ready.
