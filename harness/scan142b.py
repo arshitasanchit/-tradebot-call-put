@@ -107,7 +107,7 @@ for X, Y, nm in GRAB_SETS:
             return "n=0"
         return f"n={len(lst)} wr={100*sum(1 for x in lst if x>0)/len(lst):.1f} net {sum(lst):+.2f}"
     print(f"GRAB-{nm} (X={X},Y={Y}): trades {len(trades)} net {net:+.2f} "
-          f"wr {100*wins/max(len(trades),1):.1f}% dd {max_dd*100:.2f} "
+          f"wr {100*wins/max(len(trades),1):.1f}% dd {max_dd:.2f} "
           f"touch_events={touch_events}")
     print(f"   LONG  {stat(longs)}")
     print(f"   SHORT {stat(shorts)}")

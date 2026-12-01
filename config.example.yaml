@@ -1458,3 +1458,33 @@ alpaca:
   # UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active) /
   # 119 tests; 4y +4962.50 6/10. BOOKS ERA 22/22.
   # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp150: VIDEO BATCH ROUND (9 videos) =========
+  # 8 reference-rejects (family-map only, no scan):
+  #   5m-support+1m-breakout = MTF exp97/100 + breakout exp106/111/121/
+  #     140/142 + S/R exp134/135 CLOSED
+  #   COT report = DATA NAHI (weekly futures positioning)
+  #   CHoCH+HTF-zone+FVG = SMC exp110 CLOSED
+  #   sweep+BOS+FVG+Fib-golden-pocket = sweeps 3x exp95/96/108 + SMC +
+  #     Fib/level exp134/135 CLOSED
+  #   neuroscience/patterns = exp105 INHERENT
+  #   morning-checklist (VA/ON-HL/open/naked-POC/news) = TPO exp94/98 +
+  #     day-type exp118/134 CLOSED + news DATA NAHI
+  #   9/20EMA+ADX-rising+regression-channel = trend INVERTED exp106/110/
+  #     130/132 + ADX exp132 INVERTED
+  #   30m-range/10m-close/2m-20EMA = ORB multi-TF breakout+MTF CLOSED
+  # 1 genuinely-new scan: EMT (Exhaustion Mean Theory) — VWAP+9EMA stretch
+  #   -> exhaustion wick candle closes -> next-candle break entry; stop
+  #   beyond wick; target VWAP. scan150.py standalone sim, 3 variants:
+  #   A(0.002,0.33) 116t net -21.86 wr 42.2% dd -10.66
+  #   B(0.0035,0.40) 52t net +166.94 wr 51.9% dd -10.75 (LONG n=34 -11.18
+  #     / SHORT n=18 wr 61.1 +178.12)
+  #   C(0.005,0.50) 29t net -75.83 wr 34.5% dd -10.63
+  #   VERDICT REJECT: both-directions-win FAIL (LONG negative all
+  #   variants), SHORT-only n=18 insufficient; dd-print x100 + shared-
+  #   window bugs fixed in scan150.py (same dd bug scan142b.py me bhi
+  #   fix); 10y watchlist: EMT-SHORT re-test candidate (n=18 chhota)
+  # ZERO bakes, ZERO wiring. Baseline UNCHANGED +5598.75 / 69.2% /
+  # -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
+  # VIDEO ERA 9/9 (8 reference + 1 scanned-reject).
+  # ------------------------------------------------------------------

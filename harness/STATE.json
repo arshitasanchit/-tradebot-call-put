@@ -1,23 +1,23 @@
 {
-  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 149,
-  "next_exp": 150,
-  "last_round_name": "BOOK ERA - Book 22 'Trade Like a Stock Market Wizard' (Minervini 2013, 353p DEMO flipbook, OCR 353/353 zero fails 484k chars) - system-duplicate of Book 21 SEPA (stage/VCP/trend/risk all closed families) - ZERO bakes, REFERENCE",
-  "last_round_commit": "exp149",
+  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
+  "last_exp": 150,
+  "next_exp": 151,
+  "last_round_name": "VIDEO BATCH round: 9 videos family-mapped (8 reference-rejects) + 1 genuinely-new scan EMT (exhaustion mean theory, VWAP+9EMA) - scan150.py 3 variants REJECT (LONG side negative all variants, SHORT-only n=18 insufficient) - scan150.py dd-print x100 + shared-window bugs FIXED (scan142b.py dd print bhi) - ZERO bakes",
+  "last_round_commit": "exp150",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
     "win_pct": 69.2,
     "max_dd": -17.19,
-    "max_dd_note": "dd harness-units me hai (percent x 100, poori journey ka convention). 69.2% baseline OFFICIALLY RESTORED \u2014 recovery trim se exact reproduce hua",
+    "max_dd_note": "dd harness-units me hai (percent x 100, poori journey ka convention). 69.2% baseline OFFICIALLY RESTORED — recovery trim se exact reproduce hua",
     "trades": 26,
     "bakes_total": 32,
     "bakes_active": 30,
     "tests_pass": 119,
     "expected_output_line": "official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6",
-    "window": "SPY 5m 2026-09-04 .. 2026-11-25 (58 trading days, 4505 bars, canonical \u2014 repo me committed)"
+    "window": "SPY 5m 2026-09-04 .. 2026-11-25 (58 trading days, 4505 bars, canonical — repo me committed)"
   },
-  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
+  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo",
   "data_note": "RESOLVED (recovered window): harness/data/ me canonical copies COMMIT (spy_60d_5m.csv 4505 bars Sep 4..Nov 25 + breadth_5m.json). Restore: python harness/setup_data.py --from-repo (guaranteed +5598.75 baseline). Re-fetch: --fetch-yf (yfinance, keys-free, CANONICAL-WINDOW TRIM ke saath) ya --fetch (Alpaca keys).",
   "next_action": "exp150 - agla concept/video/BOOK; 10y backtest pending (highest value: 32 bakes validate + 10y watchlist)",
@@ -32,12 +32,12 @@
     "no-CSD 2x (n=10)",
     "Z_sup (n=2, exp110)",
     "displacement PUT (exp108)",
-    "DIV_bull_call (n=2, exp112 \u2014 69% window pe bhi 2/2 +268.24 monster-free)",
+    "DIV_bull_call (n=2, exp112 — 69% window pe bhi 2/2 +268.24 monster-free)",
     "OP_below (n=6, exp115 - 83.3% WR avg +244, open-price ke niche entries)",
     "vairagya (exp67)",
     "ORB (exp106)",
     "10y re-verify: saare 32 bakes (jab 10y data mile)",
-    "cycle-timing gate (Kaufman Ch11, exp143 note \u2014 no clean trigger, stat-power insufficient 58d)"
+    "cycle-timing gate (Kaufman Ch11, exp143 note — no clean trigger, stat-power insufficient 58d)"
   ],
   "read_order": [
     "harness/STATE.json (ye file - resume point)",

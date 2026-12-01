@@ -2203,3 +2203,65 @@ Book 21's SEPA system (exp148 full read supersedes)**. Baseline UNCHANGED:
 mechanical-scanned + 13 fundamental/zero/reference). NOTE: ye 2nd
 DEMO-watermarked flipbook — OCR pipeline ne dono handle kar diye (Book 19
 print-to-PDF + Book 22 jsPDF demo).
+
+## exp150 — VIDEO BATCH ROUND: 9 videos, 1 genuinely-new scan (EMT), ZERO bakes
+
+**Input**: user ne 9 trading videos ek batch me diye (har ek pe "next" — sab ek-ek
+karke experiment karne ka instruction, book-rule-only style). Family-map pehle
+hua, sirf genuinely-naya concept scan hua.
+
+**8 reference-rejects (family-map, no scan):**
+1. 5m-support + 1m-breakout (bidding-approxinity scalper) = MTF CLOSED exp97/100
+   + breakout CLOSED exp106/111/121/140/142 + S/R level CLOSED exp134/135
+2. COT Commitment-of-Traders report = DATA NAHI (weekly futures positioning,
+   SPY 5m intraday harness me feed hi nahi)
+3. CHoCH + HTF-zone (4h OB/FVG) + FVG limit entry = SMC/structure CLOSED
+   exp110 (SMC masterclass INVERTED) + FVG = level-family
+4. Sweep + BOS + FVG + Fib golden-pocket (4-piece puzzle) = sweeps 3x CLOSED
+   exp95/96/108 + SMC exp110 + Fib/level CLOSED exp134/135
+5. Neuroscience/patterns-in-your-mind = psychology exp105 INHERENT (no signal)
+6. Morning checklist (value area, ON high/low, open location, naked POC, news)
+   = TPO/Market-Profile CLOSED exp94/98 + day-type gates CLOSED exp118/134
+   + news flat-before-event = DATA NAHI
+7. 9/20EMA + ADX-rising + linear-regression-channel (Nifty) = trend/direction
+   INVERTED exp106/110/130/132 + ADX exp132 INVERTED
+8. 30m-range → 10m-close-outside → 2m-20EMA-touch entry = ORB multi-TF CLOSED
+   (breakout + MTF + exp147 System 7 mapping)
+
+**1 genuinely-new scan candidate — EMT (Exhaustion Mean Theory):**
+VWAP + 9EMA; price STRETCH far from mean (close beyond vwap*(1±stretch) AND
+beyond 9EMA side) → exhaustion candle (wick ≥ frac of range against the
+stretch, CLOSES) → NEXT candle breaks exhaustion extreme = entry; stop beyond
+wick extreme; target back at VWAP; EOD force. Standalone broker-flow sim
+(harness/scan150.py, scan142b pattern). Variants (stretch, wick_frac):
+A(0.002,0.33) B(0.0035,0.40) C(0.005,0.50).
+
+**Results (60d, honest dd):**
+- EMT-A: 116t net -21.86 wr 42.2% dd -10.66 (LONG n=55 -131.05 / SHORT n=61 +109.19)
+- EMT-B: 52t net +166.94 wr 51.9% dd -10.75 (LONG n=34 -11.18 / SHORT n=18 wr 61.1 +178.12)
+- EMT-C: 29t net -75.83 wr 34.5% dd -10.63 (LONG n=20 -128.87 / SHORT n=9 +53.04)
+
+**BUGS FIXED in scan150.py (honesty note):** (1) dd print ×100 tha (max_dd
+already percent) → fake -1065/-1075% dikha tha; real dd -10.63..-10.75 hai —
+debug-replica (min_bal/peak per-bar) se cross-verified (-10.13 B ke liye).
+(2) `window` list SETS variants ke beech shared thi (window.clear() missing) —
+B/C me duplicate bars jaate; fix ke baad bhi nets stable rahe (A -21.86, B
++166.94, C -75.83). Same dd-print bug scan142b.py me bhi tha — wahan bhi fix
+(scan bhi reject tha isliye verdict pe effect nahi).
+
+**EMT VERDICT: REJECT (honest, no bake):**
+- both-directions-win FAIL: har variant me LONG side negative (A -131, B -11,
+  C -129); sirf SHORT positive
+- SHORT-only n=18 (B) insufficient statistical power
+- monster-check: B max +43.04, koi single trade dominant nahi — fir bhi net
+  +166.94 chhota hai aur LONG fail kill karta hai
+- engine-verify / stack-minus-one / 4y chunk-audit ka stage tak pahuncha hi nahi
+- insight: SPY 5m me VWAP-stretch mean-reversion SHORT side pe mildly positive
+  hai (trend INVERTED exp106/110/130/132 se consistent — up-stretch fade hi
+  kaam karta hai) par stand-alone edge bar se neeche. 10y watchlist: EMT-SHORT
+  variant re-test candidate (n=18 chhota).
+
+**exp150 ZERO bakes.** Baseline UNCHANGED (verify exact):
++5598.75 / 69.2% / -17.19 / 26 trades / 32 bakes (30 active) / 119 tests;
+4y reference: 351 trades +4962.50 WR 34.5% 6/10 chunks. VIDEO ERA: 9/9
+family-mapped (8 reference + 1 scanned-reject).
