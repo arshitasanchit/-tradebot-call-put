@@ -459,6 +459,32 @@ strategy:
   # 69.2% WR / -17.19 dd / 26 trades.
   # ============================================================================
 
+  # ==================== exp115: Open Price indicator (S/R line) =============
+  # "Open Price" indicator video — ZERO bakes, VOLATILITY-MAGNET +
+  # MONSTER-LEVERAGE reject. Day-open pehle se stack me hai (secret_mult
+  # exp90 = pehla reveal close-vs-open); video ka NAYA angle = open price
+  # as S/R + retest/rejection scalping entries — wo honestly scan kiya.
+  # Scan (official baseline exact reproduce +5598.75/69.2%/-17.19):
+  #   day_open = aaj ke pehle bar ka open; touch = wick 0.1 ATR ke andar,
+  #   near = close 0.25 ATR ke andar; flip = close-across last 6 bars.
+  #   Video claim (a) res-retest -> DOWN: PUT n=3 WR 66.7% avg +475 PAR
+  #     +1303.50 TOP MONSTER = 91% of group net (bina monster +122/2) —
+  #     monster-leverage reject.
+  #   Video claim (b) sup-retest/bounce -> UP: CALL n=2 2/2 avg +91.64
+  #     (baseline avg +215 se NEECHE); anti side (PUT) me +956.65 #3
+  #     monster.
+  #   DIRECTION-SPLIT KILL (BAKE BAR step 2): sup-retest context me dono
+  #     side jeet-te hain (call 2/2 +183, put 2/3 +1007); res-retest me
+  #     bhi dono (call 1/2 +213, put 2/3 +1425) = line S/R nahi, ACTIVITY
+  #     magnet hai.
+  #   dist-buckets (open se ATR door): koi gradient nahi — wins/losses
+  #     0.1 se 7.3 ATR tak scattered (|6.1 ATR| par bhi +433 win, |0.1| par
+  #     loss). flip_up n=1 untestable. OP_below n=6 WR 83.3% avg +244 vs
+  #     OP_above n=8 62.5% +152 — observe-list (10y re-verify), bake nahi.
+  # Koi naya flag wire nahi hua (reject at scan — monster-check + both-
+  # directions rule; engine verify exp106 precedent se skip).
+  # scan115.py harness/ me worked example.
+
   # ==================== exp114: AMD model (Accum-Manipulation-Distribution) =
   # "Accumulation, Volume Profile, Manipulation, Distribution" video — ZERO
   # bakes, UNTESTABLE at engine entries (exp104 flat-top n=0 / exp106

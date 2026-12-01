@@ -248,6 +248,13 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 
 ## Rejected (imaandari list, sab tested)
 
+- Open Price indicator (exp115, S/R line video): ZERO bakes — day-open pehle
+  se stack me (secret_mult exp90); naya angle = retest/rejection S/R
+  entries. Video claims direction-split se KILLED: sup-retest me dono side
+  jeette (call 2/2 +183 avg +92 below-baseline; put 2/3 +1007 with +956
+  monster), res-retest me bhi dono (put 2/3 +1425 par +1303.50 TOP monster
+  = 91% of group) = volatility magnet, S/R nahi. Dist-buckets me koi
+  gradient nahi (0.1-7.3 ATR scattered). OP_below n=6 83.3% observe-list.
 - AMD model (exp114, "Accumulation, Volume Profile, Manipulation,
   Distribution" video): UNTESTABLE at engine entries — saare 26 entries
   AMD_none/notrend me; AMD_full/retest_nosweep/sweep_nearpoc sab n=0.
