@@ -127,8 +127,13 @@ def fetch(days=None):
     os.makedirs(REPO_DATA, exist_ok=True)
     days = days or 60
     extended = days > 60
-    spy_name = "spy_6mo_5m.csv" if extended else "spy_60d_5m.csv"
-    breadth_name = "breadth_6mo.json" if extended else "breadth_5m.json"
+    if not extended:
+        spy_name, breadth_name = "spy_60d_5m.csv", "breadth_5m.json"
+    elif days >= 1095:  # 3y+ = multi-year window (jaise --days 1460 = 4y)
+        yrs = round(days / 365)
+        spy_name, breadth_name = f"spy_{yrs}y_5m.csv", f"breadth_{yrs}y.json"
+    else:
+        spy_name, breadth_name = "spy_6mo_5m.csv", "breadth_6mo.json"
     tmp_csv = "/tmp/" + spy_name if extended else TMP_CSV
     tmp_json = "/tmp/" + breadth_name if extended else TMP_JSON
     # SPY 5m, ET hours 9-15 (harness convention)
@@ -149,9 +154,9 @@ def fetch(days=None):
             json.dump(breadth, f)
     print("breadth ->", tmp_json)
     if extended:
-        print("6-MO PROTOCOL: extended run = "
-              "HARNESS_SPY_CSV=/tmp/spy_6mo_5m.csv "
-              "HARNESS_BREADTH_JSON=/tmp/breadth_6mo.json "
+        print(f"EXTENDED PROTOCOL ({days}d): run = "
+              f"HARNESS_SPY_CSV={tmp_csv} "
+              f"HARNESS_BREADTH_JSON={tmp_json} "
               "python harness/official_stack.py")
 
 

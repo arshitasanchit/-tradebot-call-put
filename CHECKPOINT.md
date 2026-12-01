@@ -259,6 +259,24 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
 - Win-rate vs R:R video (exp123): COVERED-REFERENCE reject — 2:1 SL
   tightening exp105 exact no-op; "loss fix" already true (worst -18.08,
   -0.08R exp109); TP redesign wholesale N/A; risk caps exp109 user-decision.
+- 4-YEAR CHUNKED AUDIT (exp127 extension, Alpaca keys aane ke baad):
+  fetch --days 1460 complete (spy_4y_5m.csv 78k bars Dec 2022..Nov 2025+
+  breadth_4y.json — 50MB json repo me NAHI committed, refetch keys se
+  1 command). BUGFIX: smart_exit.py delta_fade d6-sum me zero-range bar
+  (high==low) par ZeroDivisionError tha — `if x.high > x.low` guard add
+  (canonical 60d me aisa bar nahi tha, 4y me mila; 110/110 tests pass).
+  NAYA TOOL: harness/chunk_run.py — 4y/2y ko N chunks (~2-5 mahine) me
+  todkar PARALLEL chalata hai (5 cores, 10 chunks 2 waves = ~5 min vs
+  45-90 min serial; chunk-sum approximation — cascade across chunks
+  NAHI, per-chunk dd). RESULT (10 x 100-day chunks, Dec 2022..Nov 2026):
+  COMBINED 351 trades net +4962.50 WR 34.5% dd -1727.25 (max chunk),
+  positive chunks 6/10; best Apr-Sep 2023 +1999.88, worst Jul-Nov 2024
+  -974.34. **SABSE BADA HONEST FINDING: official 60d window (69.2% WR)
+  ek favorable regime hai — 4y par WR 34.5%** (chunks 18.2-45.9% range).
+  Stack ka edge regime-dependent hai; 32 bakes ko 4y/10y par re-verify
+  karna ZARURI. 60d official baseline +5598.75 wahi rahega, par ab
+  4y chunk-audit bhi bake-bar ka hissa bana (naya bake 4y pe bhi
+  positive chunks me rehna chahiye).
 - 6-MONTH PROTOCOL (exp127, READY — Alpaca keys pending): --fetch --days
   126 = separate 6mo files (canonical untouched), --from-repo6mo restore,
   verify84b env path-override (tested: identical baseline). 6mo run:

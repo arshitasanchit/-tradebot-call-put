@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import csv
 import os
+import time
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from typing import List, Optional
@@ -56,18 +57,28 @@ def fetch_alpaca_bars(symbol: str, days: int, timeframe: str = "3Min", key_id: s
     if not key_id or not secret_key:
         raise SystemExit("Alpaca keys missing: set ALPACA_KEY_ID / ALPACA_SECRET_KEY")
     headers = {"APCA-API-KEY-ID": key_id, "APCA-API-SECRET-KEY": secret_key}
-    end = datetime.now(timezone.utc)
+    # free plan = SIP feed par RECENT data (~15min) query nahi kar sakte ->
+    # end ko 1 din peeche + Z-format me bhejo (warna 403 'recent SIP data')
+    end = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0,
+                                             microsecond=0) - timedelta(days=1)
     start = end - timedelta(days=days)
+    end_s, start_s = end.strftime("%Y-%m-%dT%H:%M:%SZ"), start.strftime("%Y-%m-%dT%H:%M:%SZ")
     bars: List[Bar] = []
     params = {
         "timeframe": timeframe,
-        "start": start.isoformat(),
-        "end": end.isoformat(),
+        "start": start_s,
+        "end": end_s,
         "limit": 10000,
     }
     url = f"https://data.alpaca.markets/v2/stocks/{symbol}/bars"
     while True:
-        r = requests.get(url, headers=headers, params=params, timeout=30)
+        # transient 403/429/5xx par retry-backoff (Alpaca rate-limit/warm-up)
+        r = None
+        for attempt in range(5):
+            r = requests.get(url, headers=headers, params=params, timeout=30)
+            if r.status_code == 200:
+                break
+            time.sleep(10 * (attempt + 1))
         r.raise_for_status()
         data = r.json()
         for b in data.get("bars", []):

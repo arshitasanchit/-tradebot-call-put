@@ -240,7 +240,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         if len(bars) >= 7 and bars[-1].high > bars[-1].low:
             d6 = sum(
                 x.volume * (2 * (x.close - x.low) / (x.high - x.low) - 1)
-                for x in bars[-6:]
+                for x in bars[-6:] if x.high > x.low  # zero-range bar guard (4y data me bad print mila)
             )
             self.delta_fade = (direction.value == "call" and d6 <= 0) or (
                 direction.value == "put" and d6 >= 0
