@@ -18,11 +18,24 @@ Repo khud me apna poora setup carry karta hai. Order me:
 5. `python -m pytest tests/ -q` (sab pass chahiye)
 6. Ye file + `harness/README.md` (gotchas + BAKE BAR) parho — continue
 
+**PUSH CONVENTION (remotes sandbox me blocked hain — FULL URL use karo):**
+```
+git push https://github.com/arshitasanchit/-tradebot-call-put.git master
+```
+Kaam ki branch sirf `master` hai; commit messages house-style me — round ka
+poora data curve message me (ye hi journey ka backup hai).
+
+**DATA DUTY (kabhi mat bhoolna):** jis din Alpaca keys mil jayein aur
+`harness/setup_data.py --fetch` chal jaye, US DIN `harness/data/` ki dono
+files (spy_60d_5m.csv + breadth_5m.json) COMMIT + PUSH karo. In files ke
+bina fresh chat me baseline reproduce NAHI hota. Naya fetch = naya baseline
+— `official_stack.py` se naye numbers note karke CHECKPOINT.md update karo.
+
 Current state niche "Current official state" section me hai. Purane
 /tmp scripts (scan110.py, v107b.py, ...) reset me gaye — unka PATTERN
 `harness/verify84b.py` + `harness/official_stack.py` me preserved hai;
-har scan isi pattern se likha jata hai (official baseline pehle exact
-reproduce, phir concept tags).
+naya scan `harness/scan_template.py` se banao (baseline exact reproduce
+pehle, phir concept tags).
 
 ## OFFICIAL BAKE BAR (exp102-103 learnings included)
 
