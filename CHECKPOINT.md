@@ -2986,3 +2986,25 @@ LOSS-COOLDOWN-6 ne ek chhota losing trade skip kiya (net +0.27, win% +2.8) — *
 **VERDICT: ZERO testable tinkas — koi screen nahi, koi bake nahi.** Poora "AI trading repo" wave LLM-agent architectures hai (debate, prompts, RL-training, report-generation) — unka value workflow/automation me hai, mechanical alpha nahi. Hamare SPY 5m OHLC+breadth stack ke liye data hi nahi hai inka. Positive: hamara mechanical stack exp1-170 se tested hai; ye repos edge ka proof bhi nahi rakhte (koi backtest-result claim inme systematic nahi).
 
 **Baseline UNTOUCHED**: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+## exp172 — MICRO-CURL LOSS HUNTER: 10y ka god's-eye loss study (round-close)
+
+**User request**: 10y backtest me har loss ka micro/mini-micro reason dhundo — har chhota curl, har hidden loophole.
+
+**Method (anti-stuck)**: 120 chunks x PAR=8 subprocess, resume-safe staged per-chunk json (harness/micro172_worker.py + micro172.py, 220s total). Har trade ka micro-record: entry (hh:mm, gap%, curl5, last3_bps, range%, vol_ratio, breadth, streak) + hold (premium MFE/MAE path) + exit (reason, curl, given-back). BUG FIX: feed_bars missing tha (sab pnl 0) — add karke re-run.
+
+**DATA (harness/data/micro172_trades_10y.json)**: 869 trades = 279 win (+46,744) / 590 lose (−45,941), chunk-sum net +803.
+
+**LOSS TAXONOMY (har micro reason quantified)**:
+1. **ema_breach = poori loss-machine**: 588 losers −45.9k (median −42, avg −78). take_profit 19t +18.7k (100% win), time_stop 16t +1.6k. System = kuch bade TP wins + ema_breach ki chhoti-chhoti bleed.
+2. **Profit-given-back loophole NAHI hai**: 96% losers kabhi green nahi hue (MFE<2%) — loss immediate-water hai. (exp167 trailing-fail iska stack-level proof tha.)
+3. **MICRO-CURL discovery (10y)**: DDDD avg +39.5, DUDD +44.9/44%win vs DDUD −27.7, UDDD −17.9, UUDD −14.6. Worst-3 combined −4.6k. **Official screen CURL-BLOCK-3: 19t +4099.16 vs BASE +5598.75 = RULE FAIL** (blocked 7 me winners the, win% 69→74 par net −1499). Raw-curl ≠ stack-edge (exp164-172 ka 9th confirmation).
+4. **Stack 99.4% PUT-only**: 10y me sirf 5 CALL (60% win). Saare top-12 monsters PUT + late-day (19:35-20:45) + crisis windows (2020-03, 2022).
+5. **TOD flat**: har ghante lose% 62-73 — koi clock loophole nahi.
+6. **Streak>=2 ke baad trades BETTER**: win 37%, avg +26.1 (consec_loss_mult sahi kaam kar raha — loss ke baad ghabrana nahi).
+7. **vol_ratio>=2 entries**: win 29% par avg +26.4 (bade winners volume-spike me) — low-vol entries avg −2.1 bleed.
+8. Top-15 monsters = 19.2% of all losses.
+
+**VERDICT: NO BAKE (curl-block RULE FAIL). Ye STUDY round tha — god's-eye atlas ab staged hai.** Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+**Files**: harness/micro172.py, harness/micro172_worker.py, harness/exp172_curlblock.py, harness/data/{micro172_trades_10y.json, exp172_curlblock_results.json}.
