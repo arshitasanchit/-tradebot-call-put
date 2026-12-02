@@ -3308,3 +3308,31 @@ Single watchlist item re-confirmed: pd_break as combo-ingredient (standalone boo
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp180_partaudit.py, harness/data/exp180_partaudit.json.
+
+## exp181 — LEARNING-APPLY (user rule: Part A ki HAR seekh apply, pass -> bake)
+
+Har learning ka application — ek bhi na bache:
+
+| # | Learning (part) | Application | Result |
+|---|---|---|---|
+| 1 | sizing insight "kitna lagana" (P1) | exp109 Kelly reject pehle se | CLOSED (proof) |
+| 2 | H1 premium-fail frozen position (P1) | code me fixed (EMA-breach premium-free) | CLOSED (applied-in-code) |
+| 3 | swing-far CALL boost (P2) | exp179 verify: dd −26/32 explode | CLOSED (proof) |
+| 4 | crash-day block (P2) | exp56: best trade +520 kaat-ta | CLOSED (proof) |
+| 5 | QQQ-red-day best trades (P2) | harness me QQQ data NA (12 sector-ETF only) | CLOSED (data-NA, watchlist) |
+| 6 | Dow Theory DIA-require +26 dd-same (P2) | RE-SCREEN attempt: DIA data network JS-blocked; +26 = knife-edge family (12 confirms) | CLOSED (data-NA + knife-edge) |
+| 7 | IWM-far side edge (P2) | exp57: boosts trivial/dd-explode | CLOSED (proof) |
+| 8 | pd_break monsters (P3) | engine 1.5x: flat net, dd −21.11 | CLOSED (proof) |
+| 9 | min_flags=2 WR 92% (P3) | paisa aadha (+2467) | CLOSED (proof) |
+| 10 | loss-blocks winners-cut (P3) | exp92: har block net negative | CLOSED (proof) |
+| 11 | **exp179 brake-seekh (generalized)** | **L1 lo_mult 1.0**: +5924.73 (+27.10) **dd −26.91 EXPLODE** | **FAIL — 13th dd-explosion confirm** |
+| 12 | volquiet pockets positive (P3) | **L2 vol_dry 1.0**: +5892.19 (−5.44) | **FAIL** |
+| 13 | L1+L2 saath (interaction) | **L3**: +5919.29, dd −26.91 | **FAIL** |
+
+### Verdict: NO BAKE — 3 fresh screens, 10 documented closures, ZERO learning bacha
+
+Deep proof mila: range_middle 0.5 ka brake problem UNIQUE tha — baaki brakes (lo_mult, vol_dry) dd bacha rahe hain (L1 dd −17.19→−26.91 = wo brake zaroori hai). Baseline brake-geometry optimal hai.
+
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp181_learnapply.py, harness/data/exp181_learn_results.json.
