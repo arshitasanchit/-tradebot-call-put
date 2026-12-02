@@ -129,6 +129,15 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
    official me jeetkar 10y me haara tha; core-cause ka fix (exp174)
    dono jeeta. Ye rule har finding round pe LAGU — finding complete =
    core cause ya core-nahi-proof, dono me se ek.
+11. **SEEKH-APPLY RULE (FIXED — user order, exp176 ke baad)**: har ek
+   nayi seekh (learning) pe turant APPLY-EXPERIMENT hoga — seekh sirf
+   document nahi, testable action hai. Seekh ke type ke hisaab se:
+     - "X edge hai"  -> boost/sizing screen (capped 1.25-1.5, Kelly limit)
+     - "X poison hai" -> block/pocket screen (AND-condition, pocket hi unit)
+     - "X direction galat" -> existing bake ka stack-minus-one audit
+     - "X no-edge" -> closed forever, dobara try nahi
+   Har seekh ka apply-experiment official screen + 10y verify se guzrega
+   (bake bar same). Seekh bina apply-experiment ke round-close nahi hoga.
 
 ## Current official state (60d SPY 5m, production harness)
 
@@ -3158,3 +3167,42 @@ Baked `after_loss_mult=1.5` (loss ke baad size 1.5x) — exp170-cooldown lesson 
 **Baseline UNTOUCHED**: 25t +5606.81/72.0%/−17.19, 124 tests.
 
 **Files**: harness/exp176_cause2.py, harness/exp176_10y.py, harness/data/{exp176_cause2_results.json, exp176_10y_results.json}.
+
+## exp177 — SEEKH-APPLY: FIXED RULE #11 ka pehla full round (round-close)
+
+**User request**: "har ek seekh pe apply-experiment karenge — ye rule banao, aur aaj ki saari seekhon pe lagao."
+
+### Naya FIXED RULE #11 — SEEKH-APPLY RULE (CHECKPOINT BAKE BAR me)
+Har nayi seekh pe turant apply-experiment: "edge hai" → boost screen (1.25-1.5 Kelly-cap); "poison hai" → pocket block (AND); "direction galat" → stack-minus-one audit; "no-edge" → closed forever. Official screen + 10y verify mandatory. **Seekh bina apply kiye round-close nahi hoga.**
+
+### Aaj ki seekhon ka apply-status (a to z audit)
+
+| Seekh | Apply-experiment | Result |
+|---|---|---|
+| immediate-water = structural (75%) | exp174 pocket-block | **BAKE #33 (+2889 10y)** ✅ |
+| single-feature impossible, pocket hi unit | exp176 pocket-mining | P12 mila, 10y +1471, watchlist ✅ |
+| cooldown direction galat | exp175 POSTLOSS-BOOST | official no-op → watchlist ✅ |
+| after_loss_mult 1.5 shayad wrong-direction | exp176 stack-minus-one | **VALIDATED** (hatane par −203.60) ✅ |
+| exit geometry (fast + 9% TP) | exp173/175 EARLY-EXIT, TP75, TP15 | sab fail → **proven-optimal** ✅ |
+| thin edge (+0.92/trade) = size-up zeher | exp169 Kelly (fail) | core proof ✅ |
+| **positive pockets (brweak/volhot/volquiet/gapflat)** | **exp177 boost screens (NEECHA)** | **sab FAIL** ❌→closed |
+
+### exp177 boost screens (naye baseline 25t +5606.81 ke upar, Kelly-cap 1.25)
+
+| Screen | Seekh | Official result |
+|---|---|---|
+| B1-BRWEAK-125 | breadth<0.2 fear-regime winners | 22t +4854.05 — **FAIL (−752.76, dd −17.73)** |
+| B2-VOLHOT-125 | vol_ratio≥2 spike winners | 24t +5414.85 — **FAIL (−191.96)** |
+| B3-VOLQUIET-125 | quiet accumulation | 23t +5177.17 — **FAIL (−429.64)** |
+| B4-GAPFLAT-125 | no-gap clean days | 24t +5485.44 — **FAIL (−121.37)** |
+| B-ALL-125 | chaaro saath | 20t +4403.58 — **FAIL (−1203.23)** |
+
+**Kyun fail hua (core)**: atlas ka raw-trade avg (+5246 brweak etc.) sirf un trades ka hota hai jo huye — boost lagane par CASCADE hota hai: sized-up losers zyada khaate hain, equity-swing se aage ke entries hi badal jaate hain (25→20-24 trades). Kelly lesson ka 11th confirm: **thin per-trade edge pe koi bhi size-up net-negative hai** — positive pockets pehle se existing mults me captured hain.
+
+### Verdict: NO BAKE (honest) — par SEEKH-APPLY RULE ki value proof ho gayi
+
+Aaj ki SAARI seekhein ab closed-with-proof hain (koi open-loop seekh nahi bachi). Rule aage har round me enforce hoga.
+
+**Baseline UNTOUCHED**: 25t +5606.81/72.0%/−17.19, 124 tests.
+
+**Files**: harness/exp177_seekhapply.py, harness/data/exp177_seekhapply_results.json.

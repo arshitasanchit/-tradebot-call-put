@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 176,
-  "next_exp": 177,
-  "last_round_name": "exp176: CAUSE IMPROVE-2 (ROOT-CAUSE seekh ka direct application, user request) — do tracks: (A) pocket-mining: 2 naye toxic pockets mile (P1 l3dn+voldead 34t -2179 win 18% dead-volume-fall-chase; P2 brdmid+voldead 31t -1220 win 23%) — official window me no-op (0 blocked) -> NO BAKE, par 10y 120-chunk engine-verify (zones+P12): 780t +5164.62 vs zones-only +3693.08 = P12 upar se +1471.54, dono era better -> watchlist (20 items) strong evidence ke saath; (B) wrong-direction audit: baked after_loss_mult 1.5 VALIDATED (1.0/1.2 par net -203.60 girta hai — size-up-after-loss sahi direction hai). Baseline 25t +5606.81/72.0%/-17.19 UNCHANGED, 124 tests.",
-  "last_round_commit": "exp176",
+  "last_exp": 177,
+  "next_exp": 178,
+  "last_round_name": "exp177: SEEKH-APPLY (FIXED RULE #11 ka pehla full round, user request) — exp176 ki 4 positive seekhon pe boost-screens (Kelly-cap 1.25): B1 brweak +4854 FAIL (-752.76), B2 volhot +5414 FAIL (-192), B3 volquiet +5177 FAIL (-430), B4 gapflat +5485 FAIL (-121), B-ALL +4403 FAIL (-1203). SAB FAIL — Kelly lesson 11th confirm: thin per-trade edge (+0.92/trade 10y) pe size-up cascade se nuksaan (boosted losers zyada khaate hain, trade-count bhi cascade me badalta hai 25->20-24). Positive pockets pehle se stack me captured hain. SEEKH-APPLY RULE ne kaam kiya: 4 seekh ko bina apply kiye close nahi hone diya — ab sab closed with proof. NO BAKE, baseline 25t +5606.81/72.0%/-17.19 UNCHANGED, 124 tests.",
+  "last_round_commit": "exp177",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5606.81,
@@ -21,8 +21,8 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
-  "next_action": "exp177: naya rules-bearing dataset ya watchlist batch re-verify (20 items) ya live-prep",
-  "pending_user": "exp177 options: naya transcript dataset (book upload), watchlist batch ek saath, ya live-prep",
+  "next_action": "exp178: naya rules-bearing dataset ya watchlist batch re-verify (20 items) ya live-prep",
+  "pending_user": "exp178 options: naya transcript dataset (book upload), watchlist batch ek saath, ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
     "items": [
@@ -64,6 +64,12 @@
       "rule": "Jab bhi koi result (loss/bleed/anomaly/edge) dikhe, cause ka cause ka cause = CORE tak khodo. Har layer pe 'ye KYU ho raha hai?' Continue finding tabhi rukegi jab (a) CORE CAUSE mile jisme hate-able action ho (block/filter/sizing), ya (b) PROOF ho ki aur gehra layer nahi hai. Final decision (pass/fail, bake/no-bake) CORE ke BAAD hi hoga — symptom-layer pe kabhi nahi.",
       "evidence": "exp172 symptom (ema_breach bleed) -> exp173 exit-side myth-test (fail = cause ENTRY hai) -> exp174 entry forensics (toxic pocket voldead AND gapdip) -> BAKE #33 (10y +2889). Contrast: exp173 TP15 symptom-fix official jeeta, 10y haara.",
       "added_after_exp": 174
+    },
+    {
+      "name": "SEEKH-APPLY RULE (FIXED, user order exp176 ke baad)",
+      "rule": "Har nayi seekh pe turant apply-experiment: edge->boost screen (1.25-1.5 cap), poison->pocket block (AND-condition), wrong-direction->stack-minus-one audit, no-edge->closed forever. Official screen + 10y verify mandatory (bake bar same). Seekh bina apply kiye round-close nahi.",
+      "evidence": "exp176 pehla example: brweak/volhot/volquiet/gapflat positive-pockets seekh aayi, exp177 me boost-screens chalengi.",
+      "added_after_exp": 176
     }
   ]
 }
