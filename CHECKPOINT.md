@@ -3386,3 +3386,26 @@ System line ke behavior ke saath aligned hai: engine mean-reversion (A2), jerky 
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp183_linedriver.py, harness/data/exp183_linedriver.json.
+
+## exp184 — BUTTON-MAP (controllers ke dimaag ke buttons)
+
+User: "controllers ka button kya hai jo line upar/niche le jata hai?" — 5m OHLCV se 3 microstructure buttons infer kiye (harness/exp184_buttonmap.py, 4531 bars):
+
+### Button -> next-bar behavior (n, P(up), avg ret%)
+
+| Button | Kya hai (dimaag me) | n | P(up) | avg ret% | Matlab |
+|---|---|---|---|---|---|
+| **PUSH-DN** (market-sell) | taker jaldi me bechta hai | 40 | **60.0%** | +0.023 | **sell-push ke baad line UPAR** — taker exhaust, wall wapas line khinch-ti hai |
+| **PUSH-UP** (market-buy) | taker jaldi me kharidta hai | 34 | 50.0% | −0.010 | continuation nahi |
+| **WALL-UP** (upper wick) | buy push seller-wall me absorb | 595 | 47.6% | −0.003 | **wall jeeta, push mara** — line next down lean |
+| **WALL-DN** (lower wick) | sell push buyer-wall me absorb | 474 | 50.2% | +0.004 | mirror |
+| **STOPRUN-HI/LO** (crook) | stops trigger hoke wapas andar | 2211 | 48.6/51.2% | −0.003 | **breakout continuation ≈ zero** — stops khana hi game hai |
+| **QUIET** | koi button nahi | 1150 | 50.5% | 0.000 | pure noise coin-flip |
+
+### Core jawab
+Line ko koi EK button nahi dhakelta — **3 groups ek doosre se ladte hain**: takers (market button), wall-sitters (limit button), stop-holders (cascade button). Line unki ladai ka scoreboard hai. Ladai ki fitrat: **push fade hota hai, wall jeet-ta hai, stops khaaye jaate hain** — yahi 51.5% mean-reversion ka button-level proof hai, aur yahi baked engine ka edge (EMA9×VWAP fade entries, crook/sweep-block, dand).
+
+### Verdict: NO BAKE — sab button-edges existing baked mean-reversion ke andar, tiny-n/knife-edge family
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp184_buttonmap.py, harness/data/exp184_buttonmap.json.
