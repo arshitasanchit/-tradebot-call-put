@@ -3409,3 +3409,22 @@ Line ko koi EK button nahi dhakelta — **3 groups ek doosre se ladte hain**: ta
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp184_buttonmap.py, harness/data/exp184_buttonmap.json.
+
+## exp185 — BUTTON-EYE (button ke saath ho jaana — hum = market)
+
+User: button pe aankh laga, button dabe to uske saath ho jao. Screens (harness/exp185_buttoneye.py, official window):
+
+| Variant | Result |
+|---|---|
+| NEW-BASE | 25t +5897.63/72.0/dd −17.19 ✅ reproduce |
+| E1 DIR-GATE (button-ke-khilaaf block) | 4t +1139.30 — **21/25 entries blocked = OPPORTUNITY DESTROYED** (exp106 ALIGN precedent) |
+| E2 ALIGN-BOOST 1.25 | 24t +4663.55 — **FAIL** (Kelly cascade, dd −18.01) |
+| E3 BOTH | 3t +200.48 — FAIL |
+
+### Kyun fail (root-cause)
+Engine ki entries **pullback-cross moments** pe hoti hain (QUIET/normal bars) — buttons **extreme bars** pe dabte hain (PUSH/STOPRUN). Hard gate dono ko alag kar deta hai: jahan line wapas mudi hai (humara entry) wahan button abhi-dab chuka hota hai. Button-map **observation tool** hai, trade-gate nahi — engine ka apna timing button-read se tez hai (pullback-cross hi fade ka sahi moment hai, button-dekhne se pehle).
+
+### Verdict: NO BAKE — button-eye gate/boost dono band; engine-market alignment already engine ke DNA me hai
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp185_buttoneye.py, harness/data/exp185_buttoneye.json.
