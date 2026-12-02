@@ -2889,3 +2889,27 @@ TRAIL-30-50   : 26t net +4527.25  -> -1071.50 RULE FAIL
 ## Watchlist CONSOLIDATION (user order, exp167 round ke baad)
 
 **User order**: "jo jo watchlist hai watchlist me daaldo ek bar jab hoga sath hi karlena" — ab se SAB watchlist items ek consolidated batch me test honge jab 10y re-verify round hoga; per-item alag rounds nahi. STATE.json ke concept_watchlist_10y me 17 items + batch-rule + exp156/157 10y-audit note staged. Naya book upload pending — aate hi exp167 wala pipeline (stage -> family-map -> dedupe -> scan -> screen) turant chalega.
+
+## exp168 — Book #12 Theta Gainers (option-selling) — TOD filter test (round-close)
+
+**Books (books-rule, 100% coverage)**: vIKYANyC-4.json = Theta Gainers channel, 499 videos / 7.8MB (TG), zero overlap with exp167 books. Family-map: options 490/499 dominant, levels_sr 336, day_type 138, breakout 137, smc_ict 122, zero-family 0. Flagships: Batman strategy (Bitcoin options), monthly strangle entry/adjustment/exit, intraday straddle, advance debit spreads, classic calendar spreads. Baaki content = multi-leg option structures = DATA-NAHI hamare SPY 5m stack pe (chain/greeks nahi hai).
+
+**1 testable tinka: TIME-OF-DAY entry filter** ("9:20 pe entry ka criteria" — straddle book).
+
+**nature168 (10y, 210622 bars, next-12-bar, era-split)**:
+```
+19:00-19:55 UTC (14:00-14:55 ET): +2.3..+3.9bps  era-stable (dono eras positive) — strongest cluster
+13:55-14:05 UTC: era-stable negative dip (-0.79/-0.80)
+20:00-20:55: old +2.7..+4.8 / new -0.9..+1.7 = ERA-DECAY (not stable)
+```
+
+**Official-stack screen (TodRisk subclass, production untouched)**:
+```
+OFFICIAL-BASE : 26t net +5598.75 / 69.2% / dd -17.19  (exact reproduce)
+BLOCK-DIP     : 26t net +5598.75  -> NO-OP (n=0 trades us window me, untestable)
+PM-BOOST      : 25t net +2640.66  -> net -2958.09 RULE FAIL (dd -8.55 better, par bada winner off-peak tha)
+```
+
+**VERDICT: NO BAKE.** Nature-level afternoon drift era-stable hai par stack-level translate nahi hua — exp164-168 ka ab pakka pattern: raw-price time/context effects hamare signal-driven option-premium stack me value add nahi karte.
+
+**Files**: harness/nature168.py, harness/exp168_tod.py, harness/data/{nature168_results,exp168_results,b168_scan,b168_flag}.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.

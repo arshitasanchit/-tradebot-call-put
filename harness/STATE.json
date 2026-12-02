@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 167,
-  "next_exp": 168,
-  "last_round_name": "exp167: 3 naye YouTube-transcript books (books-rule, 1202 videos/13.1MB, 100% coverage) se 2 naye testable tinkas: (1) NR7/NR4 daily-squeeze breakout 10y scan — NR7 +17.57bps/65.1% vs CTRL +17.81/63.7% delta ~0, NR4 +0.34 noise = RULE FAIL (generic prev-day-range breakout edge hai par squeeze-conditioning kuch nahi jodti); (2) trailing-exit (book: Power of Stocks, 1st target ke baad SL trail) official-stack screen — BASE +5598.75 vs TRAIL-45-40 +3779.28 / TRAIL-30-50 +4527.25 = RULE FAIL (trailing winners kaat deta hai, fixed TP+time-stop better). Zero bakes. Baseline +5598.75/69.2% UNCHANGED, 119 tests. Anti-stuck lesson: catastrophic regex-backtracking flag-stage me tha — linear keyword-match + length-guard se fix (12 min -> 5 sec).",
-  "last_round_commit": "exp167",
+  "last_exp": 168,
+  "next_exp": 169,
+  "last_round_name": "exp168: Book #12 Theta Gainers (option-selling, 499 videos/7.8MB, zero overlap) — family-map options 490/499 dominant, baaki content multi-leg option structures (straddle/strangle/calendar/debit spreads) = DATA-NAHI stack pe. 1 testable tinka: time-of-day entry filter (9:20 criteria) — nature168 10y scan: 19:00-19:55 UTC era-stable strong (+2.3..+3.9bps dono eras), 13:55-14:05 era-stable dip, 20:00+ era-decay. Official-stack screen: BLOCK-DIP no-op (n=0 trades us window me), PM-BOOST 0.5x-offpeak net +2640.66 vs BASE +5598.75 RULE FAIL (dd better -8.55 par net aadha — bada winner off-peak tha). NO BAKE, baseline +5598.75/69.2% UNCHANGED, 119 tests.",
+  "last_round_commit": "exp168",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,8 +20,8 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
-  "next_action": "exp168: naya rules-bearing dataset ya watchlist 10y spot-check ya live-prep (Stage-A risk cap validation)",
-  "pending_user": "watchlist CONSOLIDATED (17 items, batch-retest rule ke saath) — exp168: NAYA BOOK upload pending (user bole next book dekhna — abhi uploads me naya json nahi aaya); book aate hi exp167 pipeline (stage->family-map->dedupe->scan->screen) turant chalega",
+  "next_action": "exp169: naya rules-bearing dataset ya watchlist batch re-verify ya live-prep (Stage-A risk cap validation)",
+  "pending_user": "exp169 options: naya transcript dataset, watchlist batch re-verify (17 items ek saath), ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
     "items": [
