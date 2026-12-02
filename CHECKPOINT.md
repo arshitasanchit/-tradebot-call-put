@@ -2527,3 +2527,23 @@ reference-dup, no exp spent.**
 
 nq_cam channel-audit part 2 still pending: 36/79 read, 43 to go
 (proxy-rotation jugaad ready: /tmp/fetch_proxied.py).
+
+---
+
+## exp156 — Neeraj Joshi audit + 10-YEAR CHUNK AUDIT (round-close: exp156)
+
+### (a) Neeraj Joshi channel audit (Book #11 channel-series)
+- Dataset: 1239 items / 1231 full transcripts (73.7MB JSON). 100% family-coverage scan + flagship deep-reads (English + Hindi keyword-window — transcripts Devanagari me hain).
+- Channel = **Hindi beginner education**: trading basics, hammer-buy SL-low 1:2, double top/bottom breakout-retest, ICT/SMC concepts, options basics. Sab **closed families** (candlestick exp133, patterns/levels exp134/135, SMC exp110). 742/1231 zero-family = lifestyle/motivation shorts.
+- Verdict: **REFERENCE-REJECT (education channel)** — zero scans, zero bakes. Duplicate-check clean (2 title-dups, 0 shingle hits).
+
+### (b) 10-YEAR CHUNK AUDIT — SACHCHAI KA DIN (Alpaca keys se pehli baar possible)
+- Data: SPY 5m **210,622 bars** (2016-12-05..2026-11-25) + 12 ETF breadth (breadth_10y.json.gz committed). `setup_data.py --fetch --days 3650` se fetch, canonical-end trim.
+- Protocol: **30 chunks x ~84d, 5-parallel** (chunk_run.py — wahi 4y protocol, 10x scale).
+- **COMBINED (chunk-sum approximation): 894 trades, net -155.18, WR 32.1%, positive chunks 13/30 (bar 20/30 = FAIL)**
+- Era-split (honest picture):
+  - **2016-2019: 287 trades, net -2381.92, pos 4/10 — LOSE**
+  - **2020-2021: 209 trades, net -922.61, pos 2/6 — LOSE** (COVID crash worst chunk -1935.02; 2021 chop -612/-1433)
+  - **2022-2026: 398 trades, net +3149.35, pos 7/14 — mixed** (best chunk 2026-08..11 +2257.46/43.5% = canonical-window era)
+- **HONEST VERDICT: 32-bake stack ERA-SPECIFIC hai.** 60d +5598.75/69.2% aur 4y +4962.50 favorable recent eras the; pre-2022 market regime (5m options-proxy premium sim tuning bhi recent-era hai) pe stack lose karta hai. Ye exp126 root-cause (overfitting/regime) ka final confirmation hai. Koi bake UNDO nahi kiya (chunk-audit = approximation tool), par ab **har bake ka tag = "recent-era verified"**. 10y-watchlist items (doji, no-CSD, Z_sup, DIV_bull, OP_below, PMA_dn_anti, ORB, vairagya) ka case WEAKEN — ye recent-window verified hi rahenge jab tak era-aware study na ho.
+- Agla natural experiment (exp157 candidate): 2022+ era sub-audit — kaunse bakes recent-era carriers hain (stack-minus-one on 2022-26 chunks).

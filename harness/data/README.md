@@ -15,3 +15,9 @@ missing theek hai, par in files ke bina numbers shift ho jaate hain).
 CURRENT STATUS: **KHALI** — original /tmp data (spy_60d_5m.csv +
 breadth_5m.json) sandbox reset me gaya, Alpaca keys abhi available nahi.
 Jab tak ye populate nahi hota, resume = fresh fetch + NAYA baseline.
+
+## 10y files (exp156)
+- `spy_10y_5m.csv` — SPY 5m 210,622 bars, 2016-12-05..2026-11-25 (Alpaca, canonical-end trim)
+- `breadth_10y.json.gz` — 12 ETF breadth closes, 2016-2026 (raw 116MB GitHub 100MB-limit se bada tha — GZIP commit; restore: `gunzip -k breadth_10y.json.gz`)
+- `y10_chunk_results.json` — exp156 30-chunk audit per-chunk detail (COMBINED 894t net -155.18 WR 32.1% 13/30 = era-specific verdict)
+- 60d canonical (`spy_60d_5m.csv` + `breadth_5m.json`) UNTOUCHED — baseline +5598.75 wahi hai.
