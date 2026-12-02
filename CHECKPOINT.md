@@ -2859,3 +2859,29 @@ Scan165 ki prediction exact sahi nikli: official window ki EK hi gap_dn trade (m
 **BIG LESSON (exp164-166 trilogy ka conclusion)**: nature-level raw-price signal ≠ stack-level edge. gap_dn×compress raw bars pe era-stable strong hai, par hamare stack ke actual trades me gap_dn condition compress-context ke saath aata hi nahi (n=0). Block-fit ka test official stack pe hota hai, raw distributions pe nahi — warna exp163 jaisa destroyer ban jata.
 
 **Files**: harness/exp166_cond.py, harness/data/exp166_results.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+## exp167 — 3 naye books (1202 videos) se 2 naye tinkas: NR7-squeeze + trailing-exit (round-close)
+
+**Books (books-rule, 100% coverage)**: ZvmUg1EZ + hryflzoR + mmUs70a8 transcripts = 1202 videos / 13.1MB (Z:403, H:430, M:369). Family-map + rule-candidate extraction (English + Devanagari, 1612 rule-sentences staged), flagship deep-reads (Power of Stocks golden setup/5-EMA/Traffic Light, LDCHL, NR7, 44FR). Dedupe ke baad sirf 2 genuinely-naye testable tinkas bache — baaki closed families me (S/R, candlestick, day-type, options, psych).
+
+**T-A: NR7/NR4 daily-squeeze breakout (harness/nature167.py, 10y linear scan)** — pichla din apne pichle 7/4 dino ka narrowest range ho to agle din prev-day high/low breakout follow karo vs wahi rule non-squeeze days (control):
+```
+NR7:  n=321  +17.57bps/65.1%  (OLD +16.65/59.9  NEW +18.44/70.1)
+CTRL: n=1929 +17.81bps/63.7%  (OLD +18.36/64.6  NEW +17.25/62.7)  -> delta ~0
+NR4:  n=498  +18.04bps/64.3%  vs CTRL +17.70/63.8  -> delta +0.34 noise
+```
+**RULE FAIL** — generic prev-day-range breakout edge real hai (+17bps/64%) par NR squeeze-conditioning usme kuch nahi jodti (dono eras).
+
+**T-B: Trailing-exit screen (harness/exp167_trail.py, official 60d, TrailStrategy subclass — production untouched)** — arm_pct ke baad peak-gain ka give_frac gira to exit:
+```
+OFFICIAL-BASE : 26t net +5598.75 / 69.2% / dd -17.19  (exact reproduce)
+TRAIL-45-40   : 26t net +3779.28  -> -1819.47 RULE FAIL
+TRAIL-30-50   : 26t net +4527.25  -> -1071.50 RULE FAIL
+```
+**RULE FAIL** — trailing winners ko kaat deta hai (SPY option premium quick-TP mean-reversion me fixed tp=9% + time-stop better). Same trade count/win% — sirf exits kharab.
+
+**VERDICT: NO BAKE, NO 10y stage** (dono rules official level pe hi fail). Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+**ANTI-STUCK LESSON (permanent)**: flag-stage me catastrophic regex-backtracking (`[^.?!।]*` punctuation-less 100k-char chunks pe O(n²) spin, 12+ min CPU) — FIX: keyword substring-match + sentence length-guard (≤320 chars) regex se PEHLE. 12 min → 5 sec. Ye pattern ab transcript-processing ka standard hai.
+
+**Files**: harness/nature167.py, harness/exp167_trail.py, harness/data/{nature167_results,exp167_trail_results,b167_scan,b167_flag}.json.
