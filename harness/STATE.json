@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 170,
-  "next_exp": 171,
-  "last_round_name": "exp170: REPO TRY round 2 (freqtrade, Vibe-Trading, nofx) — Vibe-Trading (LLM agent) + nofx (assistant spec) N/A; freqtrade protections se 1 tinka: entry-cooldown — LOSS-COOLDOWN-6: 25t net +5599.02 vs +5598.75 = +0.27 noise-level (n=1 trade fark, dd same) honest NO BAKE (effect size insufficient), watchlist candidate; ANY-COOLDOWN-2 no-op. Baseline +5598.75/69.2% UNCHANGED, 119 tests.",
-  "last_round_commit": "exp170",
+  "last_exp": 171,
+  "next_exp": 172,
+  "last_round_name": "exp171: REPO TRY round 3 (9 famous AI-trading repos, 2 pehle se audited) — TradingAgents (LLM research-desk specs, TS rewrite), ai-hedge-fund (buffett/graham/munger fundamental + pead earnings signals + LLM prompts), FinGPT (finance LLM toolkit), AI-Trader (LLM leaderboard), FinRL (RL framework), FinRobot (LLM equity reports), ai-berkshire (repo 404/gone) — SAB data-N/A hamare SPY 5m stack ke liye: LLM-agent/architecture repos hai, koi hardcoded mechanical rule nahi jo closed families na ho. ZERO testable tinkas = koi screen nahi hui, koi bake nahi. LESSON: AI-trading repo wave ka value workflow/automation me hai, mechanical alpha nahi. Baseline +5598.75/69.2% UNCHANGED, 119 tests.",
+  "last_round_commit": "exp171",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,8 +20,8 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
-  "next_action": "exp171: naya rules-bearing dataset ya watchlist batch re-verify (17 items) ya live-prep (Stage-A risk cap validation)",
-  "pending_user": "exp171 options: naya transcript dataset (book upload), watchlist batch re-verify ek saath (user order), ya live-prep",
+  "next_action": "exp172: naya rules-bearing dataset ya watchlist batch re-verify (18 items) ya live-prep (Stage-A risk cap validation)",
+  "pending_user": "exp172 options: naya transcript dataset (book upload), watchlist batch ek saath, ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
     "items": [

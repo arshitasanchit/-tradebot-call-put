@@ -2967,3 +2967,22 @@ LOSS-COOLDOWN-6 ne ek chhota losing trade skip kiya (net +0.27, win% +2.8) — *
 **VERDICT: NO BAKE.** Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
 
 **Files**: harness/exp170_freqtrade.py, harness/data/exp170_results.json.
+
+## exp171 — REPO TRY round 3: 9 famous AI-trading repos (round-close)
+
+**Sweep result (7 naye + 2 pehle audited exp170 me)**:
+| Repo | Stars | Verdict |
+|---|---|---|
+| TauricResearch/TradingAgents | ~108.7k | LLM research-desk (bull/bear/risk debate, TS agent-specs) — mechanical rule N/A |
+| virattt/ai-hedge-fund | ~63.8k | signals: buffett/graham/munger (fundamental stmts), pead (earnings events — SPY pe N/A), druckenmiller = LLM prompt; strategies/*.yaml = blend configs — SPY-5m-testable kuch nahi |
+| HKUDS/Vibe-Trading | ~34.1k | exp170 me audited — N/A |
+| AI4Finance-Foundation/FinGPT | ~21.3k | finance LLM fine-tune toolkit — N/A |
+| HKUDS/AI-Trader | ~21.0k | LLM agents leaderboard — N/A |
+| AI4Finance-Foundation/FinRL | ~16.5k | RL training framework (fixed rule nahi, future live-prep option) — N/A |
+| xbt1in/ai-berkshire | ~13.2k | repo 404 (deleted/renamed) — N/A |
+| NoFxAiOS/nofx | ~13.0k | exp170 me audited — N/A |
+| AI4Finance-Foundation/FinRobot | ~8.1k | LLM equity-research reports — N/A |
+
+**VERDICT: ZERO testable tinkas — koi screen nahi, koi bake nahi.** Poora "AI trading repo" wave LLM-agent architectures hai (debate, prompts, RL-training, report-generation) — unka value workflow/automation me hai, mechanical alpha nahi. Hamare SPY 5m OHLC+breadth stack ke liye data hi nahi hai inka. Positive: hamara mechanical stack exp1-170 se tested hai; ye repos edge ka proof bhi nahi rakhte (koi backtest-result claim inme systematic nahi).
+
+**Baseline UNTOUCHED**: 26t +5598.75/69.2%/−17.19, 119 tests.
