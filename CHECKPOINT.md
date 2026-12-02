@@ -2913,3 +2913,32 @@ PM-BOOST      : 25t net +2640.66  -> net -2958.09 RULE FAIL (dd -8.55 better, pa
 **VERDICT: NO BAKE.** Nature-level afternoon drift era-stable hai par stack-level translate nahi hua — exp164-168 ka ab pakka pattern: raw-price time/context effects hamare signal-driven option-premium stack me value add nahi karte.
 
 **Files**: harness/nature168.py, harness/exp168_tod.py, harness/data/{nature168_results,exp168_results,b168_scan,b168_flag}.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+## exp169 — REPO TRY (5 GitHub repos, book-rule) — Kelly + circuit-breaker screens (round-close)
+
+**User request**: 5 repos dekho, sirf wahi add jo baseline improve kare.
+
+**Repos audited**:
+| Repo | Verdict |
+|---|---|
+| mattpocock/skills | dev-tooling (TS/AI skills) — trading content N/A |
+| nansen-ai/nansen-cli | crypto analytics CLI (API-key tool) — rules N/A |
+| daviddme TradingView Unified-MCP + indicator-search MCP | chart/indicator tooling — rules N/A |
+| tradermonty/claude-trading-skills | 70+ skill docs — 2 testable tinkas mile |
+
+**T-A: Kelly criterion (position-sizer skill, harness/exp169_repos.py)** — official window stats: W=0.692, avgW=315.24, avgL=9.44, R=33.39 → f*=0.683 (full Kelly absurd — 68% of account per trade), clamp 2x scale:
+```
+OFFICIAL-BASE : 26t net +5598.75 / 69.2% / dd -17.19
+KELLY-2x      : 10t net -64.30 / 20.0% / dd -114.25  -> RULE FAIL (catastrophic)
+```
+LESSON: R=33 wale stack pe full-Kelly over-betting bolta hai; hamara sizing (mults + affordability + daily cap) pehle se constrained hai. Kelly formula apne aap me high-RR option stacks pe directly apply nahi hota.
+
+**T-B: Drawdown circuit-breaker (drawdown-circuit-breaker skill)** — daily cap 5%->2%, weekly -5% halt, monthly -8% halt:
+```
+CIRCUIT-BREAKER : 26t net +5598.75 / 69.2% / dd -17.19  -> EXACT BASE = no-op
+```
+60d window me ek bhi halt trigger nahi hua — hamara risk layer (5% daily cap + consec_loss_mult + event/vol mults) repo ke defaults se pehle se tighter/active hai. Positive finding: risk-layer robustness ka external validation.
+
+**VERDICT: NO BAKE (dono).** Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+**Files**: harness/exp169_repos.py, harness/data/exp169_results.json.

@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 168,
-  "next_exp": 169,
-  "last_round_name": "exp168: Book #12 Theta Gainers (option-selling, 499 videos/7.8MB, zero overlap) — family-map options 490/499 dominant, baaki content multi-leg option structures (straddle/strangle/calendar/debit spreads) = DATA-NAHI stack pe. 1 testable tinka: time-of-day entry filter (9:20 criteria) — nature168 10y scan: 19:00-19:55 UTC era-stable strong (+2.3..+3.9bps dono eras), 13:55-14:05 era-stable dip, 20:00+ era-decay. Official-stack screen: BLOCK-DIP no-op (n=0 trades us window me), PM-BOOST 0.5x-offpeak net +2640.66 vs BASE +5598.75 RULE FAIL (dd better -8.55 par net aadha — bada winner off-peak tha). NO BAKE, baseline +5598.75/69.2% UNCHANGED, 119 tests.",
-  "last_round_commit": "exp168",
+  "last_exp": 169,
+  "next_exp": 170,
+  "last_round_name": "exp169: REPO TRY (user ke 5 GitHub repos, book-rule: add ONLY if baseline improves) — mattpocock/skills (dev-tooling N/A), nansen-cli (crypto API tool N/A), 2x TradingView MCPs (chart tools N/A), tradermonty/claude-trading-skills (70+ docs, 2 testable tinkas): (1) Kelly criterion sizing — f*=0.68 (R=33.4), 2x-clamp scale par 10 trades net -64.30 dd -114% RULE FAIL (over-sizing destroys); (2) drawdown-circuit-breaker (daily 2%/weekly -5%/monthly -8% halts) — official window me kabhi trigger nahi (no-op, hamara risk layer pehle se tighter). NO BAKE, baseline +5598.75/69.2% UNCHANGED, 119 tests.",
+  "last_round_commit": "exp169",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,8 +20,8 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
-  "next_action": "exp169: naya rules-bearing dataset ya watchlist batch re-verify ya live-prep (Stage-A risk cap validation)",
-  "pending_user": "exp169 options: naya transcript dataset, watchlist batch re-verify (17 items ek saath), ya live-prep",
+  "next_action": "exp170: naya rules-bearing dataset ya watchlist batch re-verify ya live-prep (Stage-A risk cap validation)",
+  "pending_user": "exp170 options: naya transcript dataset (book upload), watchlist batch re-verify (17 items ek saath), ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
     "items": [
