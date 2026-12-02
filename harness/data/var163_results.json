@@ -1,0 +1,45 @@
+{
+  "variant": "10 destroyers neutral (secret,doji,gap_dn,crowd_rush,tight_cross,operator,gamma_expiry,no_csd,delta_fade,bullseye=1.0); keepers crook_up/va_breakout/round_near",
+  "official_60d": {
+    "variant": [
+      26,
+      3282.98,
+      69.2,
+      -17.33
+    ],
+    "baseline": [
+      26,
+      5598.75,
+      69.2,
+      -17.19
+    ],
+    "verdict": "FAIL net -2315.77 dd worse"
+  },
+  "full_10y_120x21d": {
+    "variant": [
+      871,
+      6682.45,
+      56
+    ],
+    "baseline": [
+      869,
+      803.04,
+      59
+    ],
+    "verdict": "10y +5879.41 better, pos chunks 56 vs 59"
+  },
+  "era_2022_26_15x84d": {
+    "variant": [
+      425,
+      3071.04,
+      10
+    ],
+    "baseline": [
+      424,
+      2103.54,
+      null
+    ],
+    "verdict": "era +967.50 better"
+  },
+  "final": "NO BAKE CHANGE \u2014 official window rule fail (net down, dd worse); stack recent-era optimized by design"
+}

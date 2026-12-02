@@ -2751,3 +2751,34 @@ Dump ka literal rule "RSI<30 = Buy, RSI>70 = Sell (10-min candles)" → 5m close
 **Honest count**: 1 scan (3 passes), ZERO bakes. Baseline UNTOUCHED: 26 trades net +5598.75 / 69.2% / −17.19 dd, 32 bakes (30 active), 119 tests. scan162 results committed (`harness/data/scan162_results.json`).
 
 **Sachchai note**: dump ka 95% content random code + naam hai; jo 2 asli rules nikle wo dono reject. Bina kisi naye bake ke.
+
+## exp163 — FULL 10-YEAR leave-one-out of ALL baked experiments (round-close)
+
+**User request**: exp1 se ab tak ke sab experiments (pass + failed) 10y pe test karo, parallel chunks se max fast.
+
+**Scope (honest)**: PASS-hue = 13 boost-bakes + BASELINE (14 configs) — SAB full 10y (120×21d, 2016-12-05..2026-11-25, exp157 chunking). FAILED experiments system me nahi hain (zero bakes) — unka 10y spot-check exp164 option.
+
+**Speed**: per-chunk breadth slices (120 files, 5d margin) + PAR=8 → **115s/config** (exp157 me 4.5 min tha). Total 14 configs ≈ 27 min + variant 3-window test ≈ 6 min.
+
+**FULL 10Y RANKING (delta = minus_bake − baseline +803.04/869t/59pos; POSITIVE = bake nuksaan)**:
+```
++1107.37  minus_secret          +628.57  minus_doji        +490.74  minus_gap_dn
+ +471.53  minus_crowd_rush      +441.64  minus_tight_cross +357.08  minus_operator
+ +313.63  minus_gamma_expiry    +206.40  minus_no_csd      +188.21  minus_delta_fade
+ +160.54  minus_bullseye          -4.45  minus_crook_up (neutral)
+  -77.15  minus_va_breakout (carrier)   -179.49  minus_round_near (carrier)
+```
+**10/13 boost-bakes 10y pe system GIRAATE hain; sirf 3 carry karte hain.**
+
+**VARIANT TEST (10 destroyers neutral, 3 keepers rakhe) — teeno windows**:
+| Window | Baseline | Variant | Verdict |
+|---|---|---|---|
+| OFFICIAL 60d | 26t **+5598.75**/69.2%/−17.19 | 26t +3282.98/69.2%/−17.33 | ❌ **FAIL** net −2315.77, dd worse |
+| FULL 10y | 869t +803.04 (59/120 pos) | 871t **+6682.45** (56/120) | 10y me +5879.41 |
+| ERA 2022-26 | 424t +2103.54 | 425t **+3071.04** | era me +967.50 |
+
+**VERDICT: NO BAKE CHANGE.** House rule (official window pe net badhe AUR dd same/better) FAIL — boost mults recent-60d window pe hi +2315.77 dete hain. Ye exp156/157 ke era-specific verdict ki confirmation hai: stack recent-era optimized by design, purane eras me wahi bakes bojh hain (secret worst: 10y me +1107.37 nuksan).
+
+**LESSON (permanent)**: boost mults window-specific hain — 60d window pe jo bake hota hai wo long-window attribution me bojh ban sakta hai. Har bake ab do-tag ke saath rahega: "official-window verified" (existing) + "10y attribution: destroyer/carrier" (exp163).
+
+**Files**: harness/era163_10y.py (runner), harness/variant163.py (3-window variant test), harness/data/era163_full_results.json + var163_results.json (staged-resume results). Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
