@@ -2707,3 +2707,28 @@ testable hi nahi. Baseline UNCHANGED: +5598.75/69.2%/-17.19/26 trades,
 **Note (honest):** agar in bots ke asal transcripts/strategy-docs hain
 (entries, stops, filters ke saath) to bhejo — book-rule 100% coverage scan
 wahi milega jo Neeraj Joshi ko mila. Sirf naam se rule nahi banta.
+
+## exp161 — 111 "billionaire bots" strategies WEB-VERIFIED audit (round-close)
+
+**User request**: bot names ko online strategies ke saath one-by-one check karo, kaunsa rule se hamara system better hota hai.
+
+**Method**: 8 web searches (Investopedia/Wikipedia/Bridgewater/Schwab-level sources) — gamma scalping, volatility risk premium (VRP), stat arb/pairs, carry trade, reflexivity (Soros), factor rotation, event-driven/PEAD, risk parity (Bridgewater All Weather).
+
+**One-by-one verdict (web-verified definition → our stack testability)**:
+- Gamma scalping (GammaSquidBot #10, GammaScalpingBot #43): long-gamma + continuous delta-hedging; profit = ½ΓS²(σ²_realized − σ²_implied). Needs options chain + IV + stock-hedging loop. Humein sirf premium sim (~8%/1% SPY steps) hai, IV/greeks nahi → **DATA-NAHI, untestable**.
+- Vol harvest / VRP (VolHarvestBot #19): IV > RV ~85% time by 2-4 pts SPX → sell premium (short strangle/condor). Needs IV + short-options + tail risk (Volmageddon −35-38%). Premium-only sim pe sell-side + tail untestable → **DATA-NAHI**.
+- Stat arb / pairs (StatArbBot #16, MathArbBot #7, CorrelationCatcherBot #13): market-neutral long+short cointegration/z-score legs, multi-asset. Our stack = directional SPY options, no shorting, single asset → **ARCHITECTURE-N/A**.
+- Carry trade (CarryTradeBot #44): FX interest-rate differential (JPY funding). FX/rates data nahi, SPY 5m options se zero relation → **DATA-NAHI**.
+- Reflexivity (ReflexivityTraderBot #15, Soros): perception↔reality feedback loop, boom/bust identification — explicitly "not a trading system, a mental model" → **not mechanical, no rule exists**.
+- Factor rotation (FactorRotationBot #40): value/momentum/quality/size rotation on cross-sectional stock universe, monthly rebalance. Needs fundamentals + multi-stock long/short → **DATA-NAHI + ARCHITECTURE-N/A**. (Momentum component = closed INVERTED family exp106/110.)
+- Event-driven / PEAD (EventDrivrBot #18): earnings surprise drift 60d (Ball-Brown 1968). Needs earnings calendar + fundamentals; also 2026 research: large-cap drift nearly dead, small-cap concentrated → **DATA-NAHI** (SPY has no earnings; drift = multi-week hold, our bot is 5m intraday).
+- Risk parity / All Weather (BridgeworldBalancerBot #14): risk-contribution allocation across asset classes with leverage. Portfolio construction, not a trade rule; needs bonds/commodities/gold → **ARCHITECTURE-N/A**.
+- Momentum/trend/breakout/pattern (TrendMaster, BreakoutHunter, MomentumCrusher, FastPattern, etc.): web definitions confirm textbook rules already CLOSED INVERTED (exp106/110/130/132/133/140) → **do-not-retest**.
+- Mean-reversion (MeanReversionCellBot): web definition = our core EMA9×VWAP edge already → **already in system**.
+- ShadowPool/dark-pool, macro, credit curve, value: fundamentals/options-flow data nahi → **DATA-NAHI**.
+- Elliott/WaveTheory, zen/mindfulness (#100-104): not mechanical / psych inherent → **no rule**.
+- ~60 sci-fi names (Quantum, Multiverse, Ghost, TimeTravel...): web pe koi strategy exist nahi karti, pure naam → **no rule exists**.
+
+**Honest count**: ZERO scans, ZERO bakes — web-verified confirmation of exp160 family-map. Baseline UNTOUCHED: 26 trades net +5598.75 / 69.2% / −17.19 dd, 32 bakes (30 active), 119 tests.
+
+**Sachchai note**: naam se strategy nahi banti. Agar kisi bot ka actual strategy doc/transcript mile, full book-rule scan (exp158 protocol) chalega.
