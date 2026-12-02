@@ -2732,3 +2732,22 @@ wahi milega jo Neeraj Joshi ko mila. Sirf naam se rule nahi banta.
 **Honest count**: ZERO scans, ZERO bakes — web-verified confirmation of exp160 family-map. Baseline UNTOUCHED: 26 trades net +5598.75 / 69.2% / −17.19 dd, 32 bakes (30 active), 119 tests.
 
 **Sachchai note**: naam se strategy nahi banti. Agar kisi bot ka actual strategy doc/transcript mile, full book-rule scan (exp158 protocol) chalega.
+
+## exp162 — "billionaire arsenal dump" full study + RSI-extreme gate scan (round-close)
+
+**User request**: poora dump study karo (4 billionaire profiles + tools + 111-bot JS "arsenal" code), har cheez bot ke roop me add karo, aur rule ke hisaab se jo system improve kare wo bake karo.
+
+**Dump audit (honest, code-as-proof)**:
+- ~90 "underground/cosmic" bots (NexusProtocol, ShadowReality, TemporalFlux, ConsciousnessCollapse, MultiverseArb, EntropyWarfare, ...) — **pasted code me khud `Math.random()` hai** + `Date.now() % N` fake triggers + confidence `0.85 + random*0.15`. Ye random signal generators hain, strategy nahi. Scan impossible/meaningless — code khud saboot hai.
+- Real but CLOSED families: 50/200 EMA cross + volume (trend, exp106/110/130/132 INVERTED), 52wk-high breakout + 1.5% SL (breakout, exp133/140 INVERTED), 2x pre-market volume / 13F / dark-pool / unusual options flow (DATA-NAHI), Elliott/Dow waves (not mechanical).
+- Already-in-system: VaR/position limiters = AdaptiveRiskManager (daily_loss_cap, event_day_mult, vol mults); multi-strategy diversification = confluence stack 30 bakes; Renaissance "60% WR many weak factors" — hum 69.2% WR already.
+- Data feeds/execution platforms (TickData, Upstox, Angel One, Binance) = broker/data infra, strategy nahi.
+
+**GENUINELY-NEW testable tinka (scan162.py, full OFFICIAL stack, baseline exact +5598.75/69.2%/−17.19 reproduce)**:
+Dump ka literal rule "RSI<30 = Buy, RSI>70 = Sell (10-min candles)" → 5m closed bars RSI(14) entry-gate, 2 variants:
+- **strict_rsi30_70**: call ONLY if RSI<30, put ONLY if RSI>70 → **REJECT — 25/26 entries blocked, sirf 1 trade (+186.23). System dead.** SPY 5m RSI 30/70 extreme me aana hi rare hai intraday.
+- **counter_block** (complement: call block if RSI>70, put block if RSI<30) → **REJECT — 24t net +5493.35 (−105.40 vs baseline, net WORSE), dd −11.94 (better) par rule = net badhne chahiye.** Blocked trades me loss bhi tha.
+
+**Honest count**: 1 scan (3 passes), ZERO bakes. Baseline UNTOUCHED: 26 trades net +5598.75 / 69.2% / −17.19 dd, 32 bakes (30 active), 119 tests. scan162 results committed (`harness/data/scan162_results.json`).
+
+**Sachchai note**: dump ka 95% content random code + naam hai; jo 2 asli rules nikle wo dono reject. Bina kisi naye bake ke.
