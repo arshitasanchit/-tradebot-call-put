@@ -3085,3 +3085,44 @@ LOSS-COOLDOWN-6 ne ek chhota losing trade skip kiya (net +0.27, win% +2.8) — *
 **Lessons**: (1) immediate-water single-feature se predict nahi hota — pocket (AND-condition) hi kaam karta hai; (2) dead-volume fake-cross + dip-chase combo hi poison hai, akela kaunsa bhi nahi; (3) 75% water rate structural hai — pocket-block se 10y +2889 aaya bina ek bhi winner kaate.
 
 **Files**: tradebot/smart_exit.py, harness/verify84b.py, config.example.yaml, harness/exp174_water.py, harness/exp174_10y.py, tests/test_exp174_entry_block.py, harness/data/{exp174_water_results.json, exp174_10y_results.json}.
+
+## exp175 — ROOT-CAUSE AUDIT: recent fails ko FIXED RULE #10 se guzara (round-close)
+
+**User request**: "recently jitne experiments fail hue unko root-cause rule se le jao — sabhi ko core cause tak pohoncho, kuch mile toh sahi."
+
+**Method**: micro172 10y atlas (869 trades, staged) + official screens. Har fail pe FIXED RULE #10: "kyu?" → "kyu?" → core.
+
+### CORE-CAUSE TABLE (har recent fail ab closed with core)
+
+| Fail | Pehla lagta tha | CORE CAUSE (ab proven) |
+|---|---|---|
+| exp167 trailing exit | exit tight karne se profit bachega | 96%+ losers KABHI green nahi hue — trail ke paas kuch hai hi nahi. Immediate-water structural hai |
+| exp167 NR7/NR4 squeeze | compression → breakout | raw-price compression premium-path stack me translate nahi hota (9th raw-signal≠stack-edge) |
+| exp168 TOD filter | specific ghante me edge | har ghante lose-rate 62-73% flat — TIME me predictive power hi zero |
+| exp169 Kelly sizing | edge hai toh size badhao | per-trade edge THIN hai (+0.92/trade 10y) — size-up dd explode karta hai (−114%). Thin edge = max safe size pehle se baked |
+| exp169 circuit-breaker | dd protection chahiye | kabhi trigger nahi hota — risk layer pehle se tight. No-op = positive validation |
+| exp170 loss-cooldown | losses ke baad rukna chahiye | **DIRECTION hi galat thi**: streak≥2 ke baad trades BETTER (avg +2.3 vs streak0 +0.6, n=284). Market revenge-regime nahi karta |
+| exp171 AI-trading repos | famous repos me alpha | LLM frameworks ko text/fundamentals chahiye — stack OHLC+breadth only. Data-N/A core |
+| exp172 curl-block | entry curl se water predict | single feature se water predict IMPOSSIBLE (dry/water medians identical) — pocket hi unit hai (exp174 isse BAKE ban gaya) |
+| exp173 TP15 | winners ko daudne do | 10y me winners TP ke aage nahi daudte (official +39 noise). 9% TP composite-optimal |
+| exp173 CONFIRM2/BUF15 | breach pe deri = noise filter | dheema exit = zeher (dd −57/−351). Immediate-water ka mirror: jaldi nikalna FEATURE hai |
+
+### Naye candidates jo cores se nikle (Part B screens)
+
+| Screen | Core logic | Official result |
+|---|---|---|
+| POSTLOSS-BOOST-125/150 | cooldown ulta hai → size-UP after streak≥2 | **no-op** — 60d window me streak≥2 ke baad koi trade hi nahi (n=0) |
+| EARLY-EXIT-05/10 | exit aur jaldi (breach se pehle) | **no-op** — 5m bar pe breach binary hai, beech ka band exist nahi karta |
+| TP75 | TP chhota = aur winners TP tak | **+4953.87 FAIL** — winners 19/19 MFE>TP (max 19.4x) par chhota TP bade winners ko kaat deta hai |
+
+### Verdict: ZERO naya bake (sab honest)
+
+- POSTLOSS-BOOST: official no-op = bake bar fail (n=0 window me) → **watchlist me add (19 items)**, batch round me 10y test hoga (atlas-approx +163 marginal)
+- EARLY-EXIT: structural no-op — closed forever
+- TP75: RULE FAIL — exit geometry ab proven-optimal (fast breach exit + 9% TP)
+
+**Bada seekh**: fails ab "dead-ends" nahi — har ek ka CORE written hai. Ye table aage koi bhi similar idea aaye toh turant compare hoga. exp172→173→174 ka chain is rule ki winning proof hai (symptom-fix 10y haara, core-fix 10y jeeta +2889).
+
+**Baseline UNTOUCHED**: 25t +5606.81/72.0%/−17.19, 124 tests.
+
+**Files**: harness/exp175_rootaudit.py, harness/data/exp175_rootaudit_results.json.
