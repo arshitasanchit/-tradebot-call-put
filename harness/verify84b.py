@@ -100,7 +100,7 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
     risk = AdaptiveRiskManager(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), strat,
                                adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
                                after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
-                               vol_dry_mult=0.5, or_break_mult=1.5, range_middle_mult=0.5,
+                               vol_dry_mult=0.5, or_break_mult=1.5, range_middle_mult=1.0,
                                chop_mult=1.25, bos_mult=1.5, breadth_strong_mult=1.25,
                                dead_zone_mult=1.5, high_vol_mult=1.1,
                                gas_ignite_mult=mult, flash_sale_mult=fl_mult, monopoly_mult=mp_mult, ghost_mult=gh_mult, **(riskx or {}))

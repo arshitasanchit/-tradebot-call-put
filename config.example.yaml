@@ -565,7 +565,9 @@ strategy:
   # candle ke andar sustain = SELL (t: 50%, low); 50% ke neeche + PDL sweep
   # + sustain = BUY (t: 50%, high); 50% ke aas-paas = avoid.
   # Coverage: PDH/PDL exp96 (pd_deep dd-blows), prev-day bias exp107
-  # (negligible), sweep 4x, range_middle_mult 0.5 baked, block_sweep_fades
+  # (negligible), sweep 4x, range_middle_mult 1.0 baked (exp179 bake #34:
+  # 0.5 winners kaat raha tha — mid-entries positive exp115-seekh; official
+  # +5606.81 -> +5897.63 dd SAME, 10y +3693.08 -> +3865.50), block_sweep_fades
   # baked, no-trade filter exp111 precedent.
   # SCAN (official baseline exact reproduce +5598.75/69.2%/-17.19; causal:
   # sweep = aaj PDH/PDL touch hua, sustain = close candle ke andar,
@@ -830,7 +832,7 @@ risk:
   vol_rising_mult: 2.0
   vol_dry_mult: 0.5
   or_break_mult: 1.5
-  range_middle_mult: 0.5
+  range_middle_mult: 1.0  # exp179 bake #34 (0.5 = winner-killer, mid-entries positive)
   chop_mult: 1.25
   bos_mult: 1.5
   # breadth_strong_mult: extra size when >=70% of breadth symbols move with us

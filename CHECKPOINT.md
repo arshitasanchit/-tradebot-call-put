@@ -3243,3 +3243,36 @@ Config me 82 REJECT blocks = authoritative repo record. Seekh statuses: 36 baked
 Retro audit ka final answer: exp1→177 me EK bhi fail aisa nahi jo galat rule se band kiya gaya ho — sab 7 core families me fit. Open loop zero.
 
 **Files**: harness/exp178_retro.py, harness/exp178_10y.py, harness/data/exp178_{retro_table,retro_results,10y_results}.json.
+
+## exp179 — DEEP RE-AUDIT (user challenge: "koi seekh apply nahi hui?" re-check) — BAKE #34 ✅
+
+### Part A: 265 seekh-lines manual audit (harness/data/exp179_seek_lines.txt)
+
+exp178 ka keyword-scan deep context-read me upgrade. 4 suspicious candidates CHECKPOINT se verify:
+- **swing-far CALL boost** (L5203: 66.7% WR +1289) — TESTED tha: "call far-from-low boost dd −26/32 explode" CLOSED ✅
+- **Shakuni puts-2x** (L6544 watchlist) — TESTED tha: "puts 2x far +2095 par dd −35.28" CLOSED ✅
+- **QQQ-red-day boost** (L5647) — boost family (VIX/DIA) sab dd-explode, CLOSED ✅
+- small-n observe-lists (n=2/n=6) — exp176-style 10y engine-verify approach se covered ✅
+
+**1 genuinely un-reconciled seekh mila**: exp115-era "50%-aas-paas avoid day" claim INVERTED tha (mid-entries +152.83 positive) — par baked `range_middle_mult=0.5` (mid me size aadha) kabhi is seekh se reconcile nahi hua.
+
+### Part B: range_middle_mult stack-minus-one screen (harness/exp179_deepreaudit.py)
+
+| Screen | Official result |
+|---|---|
+| Baseline RM0.5 | 25t +5606.81/72.0/dd −17.19 |
+| RM0.75 | 25t +5834.74/72.0/dd −17.19 |
+| **RM1.0** | 25t **+5897.63**/72.0/dd −17.19 — **monotonic PASS** |
+
+Kyun kaam kiya: 0.5 mult winners ko hi kaat raha tha (bot ka edge range/mean-reversion me hai — mid entries usi edge ka hissa hain). exp115 seekh sahi thi, mult galat tha.
+
+### 10y verify (120 chunks, PAR=8, harness/exp179_10y.py)
+
+RM1.0: 823t **+3865.50** (post2022 +4367, pre2022 −502) vs current baseline 10y +3693.08 (exp178-measured) = **+172.42 CONFIRM**. Bake bar: net bada ✅ dd same ✅ 10y confirm ✅.
+
+### Verdict: **BAKE #34 — range_middle_mult 0.5 → 1.0** (harness/verify84b.py:103 + config.example.yaml)
+
+**Naya baseline: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+Deep re-audit ka jawab: haan — ek seekh sach me un-applied thi, aur usne baseline +290.82 badha diya.
+
+**Files**: harness/exp179_deepreaudit.py, harness/exp179_10y.py, harness/data/exp179_*.json.
