@@ -3361,3 +3361,28 @@ Saare 7 families ke core 3 ultimate causes me converge — koi family aisi nahi 
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp182_rootofroot.py, harness/data/exp182_rootofroot.json.
+
+## exp183 — LINE-DRIVER STUDY (line ka behavior kaun control karta hai)
+
+User metaphor: seedhi line par chal rahe hain, line har second upar-niche marti hai — controller kaun hai? Study (4505 bars, jerkiness = next-bar |ret%|, harness/exp183_linedriver.py):
+
+### Controller hierarchy (strongest -> weakest)
+
+| # | Driver | Jerk separation | Matlab | Baked cover |
+|---|---|---|---|---|
+| 1 | **rng (bar stretch vs ATR)** | 0.026 → **0.126** (4.8x) | volatility clustering — jo bar khinch chuki wo agla move bada karta hai | high_vol_range_pct gate ✅ stretch_mult ✅ |
+| 2 | **vol_ratio** | 0.053 → 0.089 (1.67x) | participation spikes = jerk | vol_rising 2.0x, dead_zone ✅ |
+| 3 | **breadth extremes** | agree 0.076 vs mixed 0.049 | crowd ek side = line jhagadti hai | breadth_strong 1.25 ✅ |
+| 4 | body_frac | flat 0.058-0.066 | **conviction jerk predict NAHI karta** (wick/shadow rejects consistent) | — |
+
+### Line ki asli nature (A2/A3)
+- **Reversal-rate 51.5%** — line halki mean-revert hai (upar-niche inherent, jaisa user bol raha tha) — 51.5% hi kaafi hai kyunki baked engine usi reversion pe edge kamata hai.
+- **Joint regime**: hot+agree jerk 0.100 = 2x mid+mixed 0.051 — jerky zone predictable hai.
+- **Time-of-day**: 9h (0.086) aur 15h (0.089) jerkiest, 13-14h calmest (0.044) — block_call_after 13.5 baked isko cover karta hai.
+
+### Verdict: NO BAKE — saare 5 controllers already baked
+System line ke behavior ke saath aligned hai: engine mean-reversion (A2), jerky zones se bachav (high_vol/dead_zone/breadth/block_call). Naya actionable controller nahi mila — body_frac definitively NOT a controller (5th confirm wick-family rejects).
+
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp183_linedriver.py, harness/data/exp183_linedriver.json.
