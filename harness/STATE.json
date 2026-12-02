@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 164,
-  "next_exp": 165,
+  "last_exp": 165,
+  "next_exp": 166,
   "last_round_name": "exp160: 111 'billionaire bots' naam-list audit \u2014 ye strategies nahi NAAM hai (koi entry/SL/param nahi). Family-map: ~20 real families -> momentum/trend/breakout/pattern CLOSED (INVERTED exp106/110/130/132/133/140), mean-reversion = CORE edge already, gamma/vol-harvest/stat-arb/pairs/macro/credit/carry/value/event = DATA-NAHI ya architecture-N/A, reflexivity/Elliott = not mechanical, zen = psych inherent, ~60 sci-fi naam = koi rule exist nahi. ZERO scans ZERO bakes. nq_cam cancel (exp159), baseline +5598.75/69.2% UNCHANGED, 119 tests.",
-  "last_round_commit": "exp164",
+  "last_round_commit": "exp165",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,8 +20,8 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
-  "next_action": "exp164 complete: 10y candle-nature catalogue (10 behaviours, cause-effect tables, era-split) \u2014 gap_dn bounce strongest (ret6 +3.33bps/58.1%, era-decay 4.62->2.32), vol_spike most era-stable (dono eras +1.0-1.5bps); NO new bake \u2014 blocks already fitted (gap_dn/vol/doji/round_near baked, sweeps closed)",
-  "pending_user": "exp165 options: 2nd-order nature catalogue (behaviour combos) ya naya rules-bearing dataset ya failed-experiments 10y spot-check",
+  "next_action": "exp165 complete: 2nd-order nature catalogue (28 combos n>=200) \u2014 top: gap_dn+round_near(ctx) +4.61bps/59.5%, gap_dn+compress(ctx) +3.62/60.2% era-stable (NEW era me aur strong 3.26->3.89), gap_dn+vol_spike(ctx) +3.40/58.2%; 22 era-stable-positive combos; scan165 tag-scan official window: gapdn_active n=1 (INCONCLUSIVE) \u2014 NO bake",
+  "pending_user": "exp166 options: conditional-mult block ka 10y chunk test (gap_dn x compress, code change chahiye) ya naya rules-bearing dataset ya failed-experiments 10y spot-check",
   "concept_watchlist_10y": [
     "doji 2x (n=5)",
     "no-CSD 2x (n=10)",

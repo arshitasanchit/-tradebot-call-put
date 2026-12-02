@@ -2815,3 +2815,28 @@ gap_up       719   -0.63bps 50.8%      -0.19           -1.06           <- FADE (
 **Pani-analogy ka jawab**: block pani jaisa fit hota hai par container badalta hai (era-decay) — isliye har block ka era-tag mandatory (exp163 standard).
 
 **Files**: harness/nature164.py, harness/data/nature164_results.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+## exp165 — 2ND-ORDER NATURE STUDY (combos) + scan165 tag-scan (round-close)
+
+**User request**: "as you recommend" → 2nd-order nature catalogue (behaviour combos).
+
+**Method**: nature165.py — 10y full, 28 pairs × 2 modes (same-bar, ctx = B last-3-bars me) — jo n≥200. In-process, 2s runtime, staged json.
+
+**TOP COMBOS (ret6, ALL/OLD/NEW, era-stability)**:
+```
+gap_dn+round_near(ctx)   n=  274  +4.61bps/59.5%  OLD +6.62  NEW +3.26  stable (decay)
+gap_dn+compress(ctx)     n=  304  +3.62bps/60.2%  OLD +3.26  NEW +3.89  stable (NEW me STRONGER!)
+gap_dn+vol_spike(ctx)    n=  522  +3.40bps/58.2%  OLD +4.71  NEW +2.40  stable (decay)
+gap_dn+compress(same)    n=  369  +3.06bps/59.3%  OLD +3.23  NEW +2.94  stable
+doji+vol_spike(same)     n= 3788  +1.42bps/53.9%  OLD +1.77  NEW +0.97  stable
+compress+vol_spike(same) n= 9087  +1.25bps/54.1%  OLD +1.45  NEW +0.87  stable
+```
+22 combos era-stable-positive; sab mean-reversion family (gap_dn ke combos top pe).
+
+**scan165 tag-scan (official window, gap_dn×compress split)**: gapdn_active n=1 (monster +1303.50), gapdn_compress n=0, gapdn_nocompress n=1 → **INCONCLUSIVE (n=1 << 40 bar)**. Official window me gap_dn condition entries ke saath almost never coincide.
+
+**VERDICT: NO BAKE.** Nature-level signal real hai (era-stable, 10y) par stack-level n=1 — conditional-mult block (gap_dn boost sirf compress context me) ek CODE-CHANGE experiment hai jo 10y chunk test maangta hai (exp166 option). Honest: raw-price edge stack-trades me translate nahi hua official window pe.
+
+**LESSON**: 1st-order (exp164) aur 2nd-order (exp165) dono nature studies same conclusion — mean-reversion + volume hi nature hai, era-decay universal. Jo combos strong hain wo baked blocks ke overlaps hain; genuinely-naya sirf gap_dn×compress conditional hai jo stack-level untestable-chhota hai.
+
+**Files**: harness/nature165.py, harness/scan165.py, harness/data/nature165_results.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
