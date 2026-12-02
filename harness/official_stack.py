@@ -4,7 +4,7 @@ Usage (repo root se):
     python harness/official_stack.py
 
 EXPECTED (SPY 60d 5m harness data par, exact):
-    official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6
+    official_stack: 25 trades net +5606.81 win% 72.0 dd -17.19 boosted 6
 
 Agar ye print NAHI aaya to data ya stack galat hai — aage ke results par
 bharosa mat karo. (Data /tmp/spy_60d_5m.csv + /tmp/breadth_5m.json chahiye;

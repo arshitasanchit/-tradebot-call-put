@@ -29,6 +29,14 @@ strategy:
   # Calls at 13:30+ ran 0% win rate (n=4) while puts stayed strong; verified
   # across 12:30-14:30 thresholds, all same sign
   block_call_after: 13.5
+  # exp174 ENTRY-WATER killer (BAKED bake#33): toxic entry block — entry jis
+  # bar par volume dead-zone (vol_ratio 0.8-1.0 vs 12-bar avg) AND day gap-dip
+  # (-0.5..-0.2%) dono me ho = immediate-water pocket (10y micro-atlas: 47t
+  # net -2933, win 21%). Block karne par official 26t +5598.75/69.2 ->
+  # 25t +5606.81/72.0 (dd -17.19 same) AUR 10y 120-chunk verify +803 ->
+  # +3693 (dono era better). tuple = (lo, hi); empty tuple = off
+  entry_vol_dead_zone: [0.8, 1.0]
+  entry_gap_dip_zone: [-0.5, -0.2]
   # param-satya truth filter (exp68): each entry bar scores 0-5 on candle
   # transparency (close location, body direction, volume vs prev, close vs
   # prev); entries scoring below this threshold are skipped as "opaque"

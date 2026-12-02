@@ -66,6 +66,11 @@ class SmartExitConfig(ConfluenceConfig):
     # bull -> call only, bear -> put only, sideways -> no trade.
     market_type_allow: tuple = ()
     market_type_align: bool = False
+    # exp174 ENTRY-WATER killer (baked): toxic entry block — voldead(0.8-1.0)
+    # + gap-dip(-0.5..-0.2) dono ek saath = immediate-water pocket (10y: 47t
+    # net -2933; block karne par 10y +803 -> +3693, official +5606.81)
+    entry_vol_dead_zone: tuple = ()
+    entry_gap_dip_zone: tuple = ()
 
 
 class SmartExitStrategy(ConfluenceStrategy):
@@ -120,6 +125,31 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.fvg15: bool = False
         self.h4_align: bool = False
 
+    def _entry_toxic_block(self, bars: List) -> bool:
+        if not self.config.entry_vol_dead_zone or not self.config.entry_gap_dip_zone:
+            return False
+        if len(bars) < 14:
+            return False
+        closed = bars[:-1]
+        vols = [b.volume for b in closed[-13:-1]]
+        if not vols or not sum(vols):
+            return False
+        vr = closed[-1].volume / (sum(vols) / len(vols))
+        lo_v, hi_v = self.config.entry_vol_dead_zone
+        if not (lo_v <= vr < hi_v):
+            return False
+        today = bars[-1].timestamp.date()
+        prev_close = None
+        for b in reversed(bars):
+            if b.timestamp.date() != today:
+                prev_close = b.close
+                break
+        if not prev_close:
+            return False
+        gap = (bars[-1].close / prev_close - 1.0) * 100
+        lo_g, hi_g = self.config.entry_gap_dip_zone
+        return lo_g <= gap < hi_g
+
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
         self.bos = False
@@ -157,6 +187,9 @@ class SmartExitStrategy(ConfluenceStrategy):
                 return None
         direction = super().entry_signal(bars)
         if direction is None:
+            return None
+        if (self.config.entry_vol_dead_zone and self.config.entry_gap_dip_zone
+                and self._entry_toxic_block(bars)):
             return None
         # BOOK3 EDIT-4 (Tharp market-type regime gate)
         if self.config.market_type_allow:

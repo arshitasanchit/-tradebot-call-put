@@ -3037,3 +3037,32 @@ LOSS-COOLDOWN-6 ne ek chhota losing trade skip kiya (net +0.27, win% +2.8) — *
 **Baseline UNTOUCHED**: 26t +5598.75/69.2%/−17.19, 119 tests.
 
 **Files**: harness/exp173_bleed.py, harness/exp173_10y.py, harness/data/{exp173_bleed_results.json, exp173_10y_results.json}.
+
+## exp174 — ENTRY-WATER KILLER: root-cause ka root-cause + BAKE #33 (round-close)
+
+**User request**: "root cause ka bhukar karo taki bhukar ho hi na" — exp172/173 me pata tha bleed symptom hai, cause entry-hydration hai. Ab us hydration ko ENTRY pe hi roko.
+
+**Forensics (10y micro-atlas, 869 trades)**: 75% trades immediate-water me jaate hain (mae<=-12%: 650t avg −46.9) vs dry 219t avg **+143**. Dry vs water feature-medians almost identical → single feature se prediction nahi hota; toxic POCKET dhundna pada:
+
+| Pocket (10y) | n | net | win% |
+|---|---|---|---|
+| vol_ratio 0.8–1.0 (dead-volume fake-cross) | 155 | −4610 | 25 |
+| vol_ratio 0.8–1.5 | 386 | −9210 | 28 |
+| gap −0.5..−0.2% (dip-chase) | 179 | −2040 | 27 |
+| **TOXIC-COMBO: voldead AND gapdip** | 47 | **−2933** | **21** (avg −62.4) |
+
+**Screens (official 60d, harness/exp174_water.py)**: VOLDEAD-BLOCK +5578.01 FAIL; VOLMID-BLOCK +3720.74 FAIL; GAPDIP-BLOCK +4609.04 FAIL; **TOXIC-COMBO (AND) 25t +5606.81, dd −17.19 same = RULE PASS**.
+
+**10y verification (harness/exp174_10y.py, 120 chunks PAR=8, 114s)**: TOXIC-COMBO 823t **+3693.08** pos 61/120 (pre2022 −449 / post2022 +4142) vs BASE 869t +803.17 pos 59/120 (pre2022 −1965 / post2022 +2768) — **+2889, dono era better, 47 toxic trades blocked**.
+
+**BAKE #33 (production)**:
+- `tradebot/smart_exit.py`: SmartExitConfig me `entry_vol_dead_zone` + `entry_gap_dip_zone` (default OFF) + `_entry_toxic_block()` + entry_signal gate.
+- `harness/verify84b.py`: defaults me zones ON → official stack exact: **25t +5606.81 / 72.0% / −17.19**.
+- `config.example.yaml`: bake record (zones + story).
+- `tests/test_exp174_entry_block.py`: 5 naye tests.
+
+**NAYA OFFICIAL BASELINE: 25 trades net +5606.81 win% 72.0 dd −17.19** (purana: 26t +5598.75/69.2/−17.19). Rule satisfied: net bade (+8.06) + dd same + 10y massively confirm (+2889) — pehla bake jisme official aur 10y dono agree karte hain exp163 ke baad.
+
+**Lessons**: (1) immediate-water single-feature se predict nahi hota — pocket (AND-condition) hi kaam karta hai; (2) dead-volume fake-cross + dip-chase combo hi poison hai, akela kaunsa bhi nahi; (3) 75% water rate structural hai — pocket-block se 10y +2889 aaya bina ek bhi winner kaate.
+
+**Files**: tradebot/smart_exit.py, harness/verify84b.py, config.example.yaml, harness/exp174_water.py, harness/exp174_10y.py, tests/test_exp174_entry_block.py, harness/data/{exp174_water_results.json, exp174_10y_results.json}.

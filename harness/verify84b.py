@@ -86,6 +86,7 @@ def fracs_for(ts):
 def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=1.0, gh_mult=1.0, riskx=None, **fx):
     defaults = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
                           tp_pct=9.0, time_stop_bars=18, rsi_block_hi=75.0, rsi_block_lo=25.0,
+                          entry_vol_dead_zone=(0.8, 1.0), entry_gap_dip_zone=(-0.5, -0.2),
                           block_sweep_fades=True, event_days=EV_DAYS,
                           dead_zone_vap=0.15, high_vol_range_pct=0.011, round_dist_atr=0.5,
                           stop_loss_pct=27.0, block_call_after=13.5, min_truth_score=3,
