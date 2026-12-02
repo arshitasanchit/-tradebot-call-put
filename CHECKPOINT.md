@@ -2945,4 +2945,4 @@ CIRCUIT-BREAKER : 26t net +5598.75 / 69.2% / dd -17.19  -> EXACT BASE = no-op
 
 ## Watchlist update (exp169 ke baad — user order)
 
-Repo-sweep ke 2 naye testable candidates (IBD Distribution-Day count gate, FTD Follow-Through Day) watchlist me add — **19 items total, sab EK SAATH ek hi batch round me test honge** jab 10y re-verify round hoga (user order: "ek bar may"). Per-item alag rounds nahi.
+Repo-sweep ke 2 naye testable candidates (IBD Distribution-Day count gate, FTD Follow-Through Day) watchlist me add — **17 items total, sab EK SAATH ek hi batch round me test honge** jab 10y re-verify round hoga (user order: "ek bar may"). Per-item alag rounds nahi.

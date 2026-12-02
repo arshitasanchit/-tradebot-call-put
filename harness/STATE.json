@@ -21,7 +21,7 @@
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
   "next_action": "exp170: naya rules-bearing dataset ya watchlist batch re-verify ya live-prep (Stage-A risk cap validation)",
-  "pending_user": "watchlist ab 19 items — sab EK SAATH batch me test honge (user order). exp170: naya transcript dataset ya live-prep ya watchlist batch",
+  "pending_user": "watchlist ab 17 items — sab EK SAATH batch me test honge (user order). exp170: naya transcript dataset ya live-prep ya watchlist batch",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
     "items": [
