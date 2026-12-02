@@ -3489,3 +3489,28 @@ Window me 3 OPEX-weeks (12 din). OPEX-BOOST 1.25: 23t **+4406.38, dd −21.77 EX
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp187_dotmap.py, harness/data/exp187_{dotmap,opex}.json.
+
+---
+
+## exp188 — DATA-UNLOCK (external buttons ka data mil gaya, look-ahead trap pakda gaya)
+
+### Part A: DATA-UNLOCK
+Yahoo chart API **keyless** khula mila (yfinance wala endpoint). 5 series 10y daily download: DXY (DX-Y.NYB), OIL (CL=F), GOLD (GC=F), TNX (^TNX), VIX (^VIX) — ~2515 din each. exp187 ke 3 data-NA buttons (DXY, commodities, VIX-10y) ab measurable. VIX series repo me committed: harness/data/vix_10y_chg.json.gz.
+
+### Part B: God's-eye join (1738 trades x 5 factors)
+- Poison bucket: **VIX-crash day (chg <= -3.94%) avg -62.22, win 19.4%, n=350** vs calm +11.53
+- Edge buckets: TNX chg_up +72.70 (n=92), VIX chg_up +81.16 (n=106), GOLD chg_up +60.12 (n=72), DXY gap_dn +28.68 (n=484)
+
+### Part C: 10y screens — LOOK-AHEAD TRAP (round ka sabse bada seekh)
+- Same-day VIX-close block: 10y **+13,796** vs baseline +3,865 — par **CONTAMINATED**: close-based chg 4:15pm pe pata chalta hai, entries 9:30-15:45 hoti hain. Fantasy result, discard.
+- **Causal prev-day block** (kal VIX giri, aaj block): 10y **+6,084.25** (th -3.941), sensitivity plateau: th -3.0 +7,888 / th -5.0 +6,955 — dono eras positive (pre2022 -502 → +681 flip), worst-chunk dd better (-1378 → -1039). ROBUST.
+- 4 same-day boost screens (DXY/GOLD/VIX/TNX): sab FAIL (17th-20th boost-confirm).
+
+### Part D: Official screen — bake bar FAIL
+Prev-crash block (15 din blocked): 19t **+5096.84** vs baseline +5897.63 = **-800.76 WORSE** (dd same -17.19). 10y-up + official-down = **DIVERGENCE** — dono windows agree nahi → **NO BAKE** (bar sahi kaam kiya).
+
+### Parked infrastructure
+- `blocked_days` config (SmartExitConfig, event_days ka symmetric): default OFF, official EXACT no-op verified (25t +5897.63/72.0/-17.19). 4 naye tests, total **128 pass**.
+- Verdict: **NO BAKE, baseline UNTOUCHED: 25t +5897.63 / 72.0% / -17.19, bakes 34 (32 active), 128 tests.**
+
+**Files**: harness/exp188_dataunlock.py, harness/exp188_10y.py, tests/test_exp188_blocked_days.py, harness/data/exp188_{results,stageA,stageB}.json, harness/data/vix_10y_chg.json.gz.

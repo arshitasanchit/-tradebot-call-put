@@ -1,0 +1,128 @@
+{
+ "exp": 188,
+ "name": "DATA-UNLOCK",
+ "data_unlock": "Yahoo chart API keyless \u2014 5 series 10y daily (DXY DX-Y.NYB, OIL CL=F, GOLD GC=F, TNX ^TNX, VIX ^VIX), ~2515 days each, /tmp/exp188/*.json; vix commit: harness/data/vix_10y_chg.json.gz",
+ "stageA_godseye_join": {
+  "n_trades": 1738,
+  "top_edge_buckets": {
+   "TNX_chg_up": {
+    "n": 92,
+    "avg": 72.7
+   },
+   "VIX_chg_up": {
+    "n": 106,
+    "avg": 81.16
+   },
+   "GOLD_chg_up": {
+    "n": 72,
+    "avg": 60.12
+   },
+   "DXY_gap_dn": {
+    "n": 484,
+    "avg": 28.68
+   }
+  },
+  "poison_bucket": {
+   "VIX_chg_dn": {
+    "n": 350,
+    "avg": -62.22,
+    "win_pct": 19.4
+   }
+  }
+ },
+ "stageB_official_screens": {
+  "baseline": "exp188base: 25 trades net +5897.63 win% 72.0 dd -17.19 boosted 6",
+  "screens": {
+   "DXY_gap_dn_boost1.5": {
+    "line": "DXY_gap_dn_boost1.5: 24 trades net +5821.83 win% 70.8 dd -17.19 boosted 6",
+    "net": 5821.83,
+    "dd": -17.19
+   },
+   "DXY_chg_up_boost1.5": {
+    "line": "DXY_chg_up_boost1.5: 25 trades net +5897.63 win% 72.0 dd -17.19 boosted 6",
+    "net": 5897.63,
+    "dd": -17.19
+   },
+   "GOLD_gap_up_boost1.5": {
+    "line": "GOLD_gap_up_boost1.5: 24 trades net +5820.87 win% 70.8 dd -17.19 boosted 6",
+    "net": 5820.87,
+    "dd": -17.19
+   },
+   "GOLD_chg_up_boost1.5": {
+    "line": "GOLD_chg_up_boost1.5: 25 trades net +5897.63 win% 72.0 dd -17.19 boosted 6",
+    "net": 5897.63,
+    "dd": -17.19
+   },
+   "VIX_gap_dn_boost1.5": {
+    "line": "VIX_gap_dn_boost1.5: 21 trades net +4074.40 win% 66.7 dd -30.60 boosted 3",
+    "net": 4074.4,
+    "dd": -30.6
+   },
+   "VIX_chg_dn_block": {
+    "line": "VIX_chg_dn_block: 25 trades net +5897.63 win% 72.0 dd -17.19 boosted 6",
+    "net": 5897.63,
+    "dd": -17.19
+   },
+   "VIX_chg_dn_brake0.5": {
+    "line": "VIX_chg_dn_brake0.5: 25 trades net +5897.63 win% 72.0 dd -17.19 boosted 6",
+    "net": 5897.63,
+    "dd": -17.19
+   },
+   "VIX_chg_up_boost1.5": {
+    "line": "VIX_chg_up_boost1.5: 25 trades net +5897.63 win% 72.0 dd -17.19 boosted 6",
+    "net": 5897.63,
+    "dd": -17.19
+   }
+  }
+ },
+ "stageC_10y_same_day_block": {
+  "warning": "LOOK-AHEAD (close-based VIX chg, 4:15pm known AFTER entries) \u2014 contaminated, NOT a result",
+  "VIX_chg_dn_block": {
+   "net": 13796.51,
+   "trades": 658,
+   "baseline": 3865.5
+  }
+ },
+ "causal_prev_day_block_10y": {
+  "baseline": {
+   "net": 3865.5,
+   "trades": 823,
+   "worst_chunk_dd": -1378.75
+  },
+  "th_3.0": {
+   "net": 7888.21,
+   "trades": 556,
+   "era_pre": 629,
+   "era_post": 7260,
+   "worstDD": -978.93
+  },
+  "th_3.941": {
+   "net": 6084.25,
+   "trades": 615,
+   "era_pre": 681,
+   "era_post": 5404,
+   "worstDD": -1039.25
+  },
+  "th_5.0": {
+   "net": 6955.25,
+   "trades": 667,
+   "era_pre": 1420,
+   "era_post": 5535,
+   "worstDD": -1039.25
+  }
+ },
+ "official_prevcrash_block": {
+  "trades": 19,
+  "net": 5096.84,
+  "win": 73.7,
+  "dd": -17.19,
+  "blocked_days": 15
+ },
+ "official_baseline_check": "25t +5897.63/72.0/-17.19 EXACT (blocked_days mechanism default-off no-op verified)",
+ "verdict": "NO BAKE \u2014 10y causal edge robust (plateau 3 thresholds, both eras up, dd better) PAR official window ME WORSE (-800.76) \u2014 bake bar fail (dono windows agree nahi). blocked_days mechanism parked (default off, 4 tests).",
+ "seekhs": [
+  "LOOK-AHEAD TRAP: close-based external factor = future info (entries 9:30-15:45 vs VIX close 4:15pm) \u2014 sirf causal (prev-day / open-based) external features engine me ja sakte hain. Same-day block +13796 fantasy tha, causal +6084 real.",
+  "DIVERGENCE FAMILY (naya): 10y-up + official-window-down \u2014 external day-blocks current regime me kaam nahi kar rahe; bake bar dono windows demand karta hai \u2014 sahi raha.",
+  "DATA-UNLOCK: Yahoo chart API keyless \u2014 3 data-NA buttons (DXY, commodities, VIX-10y) ab measurable; watchlist family ab test-ready."
+ ]
+}

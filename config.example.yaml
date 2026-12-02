@@ -100,6 +100,11 @@ strategy:
   # bls.gov schedule and federalreserve.gov calendar; trades on these days
   # get event_day_mult sizing because event-day trends are the strongest
   event_days: ["2026-09-16", "2026-10-28", "2026-09-11", "2026-10-13", "2026-11-10", "2026-10-02", "2026-11-06", "2026-10-29", "2026-11-25"]
+  # exp188 parked mechanism (default OFF): day-level entry block — external
+  # CAUSAL day-sets ke liye (prev-day VIX crash etc.). 10y causal edge robust
+  # tha par official window me worse (-800.76) — divergence, isliye park.
+  # Look-ahead rule: sirf prev-day / open-based external features yahan daalo.
+  # blocked_days: []
 
   # bullseye boost (exp92, 'andhere me teer nahi sirf bullseye' round):
   # chipak-gayä extreme — price magnet se <= 0.3 ATR par. Aisi entries

@@ -22,6 +22,7 @@ class SmartExitConfig(ConfluenceConfig):
     rsi_block_lo: float = 0.0
     block_sweep_fades: bool = False
     event_days: tuple = ()
+    blocked_days: tuple = ()
     dead_zone_vap: float = 0.0
     high_vol_range_pct: float = 0.0
     round_dist_atr: float = 0.0
@@ -80,6 +81,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self._last_day: Optional[object] = None
         self.last_adx: Optional[float] = None
         self.event_kind: str = "normal"
+        self.blocked_today: bool = False
         self.vol_rising: bool = False
         self.vol_dry: bool = False
         self.or_break: bool = False
@@ -180,6 +182,13 @@ class SmartExitStrategy(ConfluenceStrategy):
             self.event_kind = "event_day" if day_str in self.config.event_days else "normal"
         else:
             self.event_kind = "normal"
+        if bars and self.config.blocked_days:
+            day_str = bars[-1].timestamp.strftime("%Y-%m-%d")
+            self.blocked_today = day_str in self.config.blocked_days
+        else:
+            self.blocked_today = False
+        if self.blocked_today:
+            return None
         if self.config.skip_first_bar and bars:
             day = bars[-1].timestamp.date()
             if day != self._last_day:
