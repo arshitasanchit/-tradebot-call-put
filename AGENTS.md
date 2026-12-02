@@ -87,3 +87,20 @@ Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stac
   rejected-list me sab exp-references hain)
 - 10y watchlist: `harness/STATE.json` → `concept_watchlist_10y` (doji n=5,
   no-CSD n=10, PMA_dn_anti, ORB, etc. — 10y pe re-verify honge)
+
+## 6. FAST AUDIT THUMB RULE (exp159 se STANDARD — koi bhi backtest/audit)
+
+- **Multi-chunks ek saath, jitna chhota ho sake:** 21d chunks default
+  (84d sirf jab era-history chahiye). Har chunk ka DATA SLICE banao
+  (CSV + breadth JSON sirf chunk-window + 5d margin) — warna har
+  subprocess 116MB breadth parse karta hai (~1.4s x N chunks = dead time).
+- **PAR = cores + 3** (5-core sandbox pe 8 workers).
+- **Background hi:** nohup + `python3 -u` + staged resume-safe results
+  json (/tmp/..._results.json) + short polls (koi blocking sleep nahi).
+- **Screen -> Verify (2-stage):** pehle sampled windows pe screen
+  (~2 min, ranking ke liye), phir SIRF top findings full window pe verify.
+  WARNING (exp159 proof): 41-42 trades ke sample ne 6/13 rankings me sign
+  hi palat diya (secret: sample +446, full -226). Sample RANK deta hai,
+  FULL WINDOW DECIDE karta hai — scan/sample par kabhi bake nahi.
+- Measured speeds: 10y 120x21d = ~4.5 min; 15x84d config = ~3.6 min;
+  6x21d config = ~6.5s; 14-config leave-one-out screen = ~2.5 min.

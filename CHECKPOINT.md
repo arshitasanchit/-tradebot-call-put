@@ -2621,3 +2621,45 @@ ab FULLY read hai: Book #11 CLOSED, koi pending transcript nahi.
 - `harness/scan_template.py` — purane-session hardcoded path fix (repo-relative,
   verify84b.py wala same bug).
 - 119 tests pass. Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes.
+
+---
+
+## exp159 — 2022+ ERA SUB-AUDIT (stack-minus-one) + FAST AUDIT THUMB RULE (round-close: exp159)
+
+**User order:** (c) nq_cam CANCEL, (a) era sub-audit complete, aur backtest
+ka thumb rule banao — jitna chhota runtime, multi-chunks parallel, anti-stuck.
+
+### FAST AUDIT THUMB RULE (AGENTS.md #6 me standard)
+- 21d chunks default + per-chunk DATA SLICE (CSV + breadth, 5d margin —
+  fracs_for bisect-right hai isliye safe) + PAR=8 + nohup/-u/staged json.
+- 2-stage: SCREEN (sampled windows, ~2.5 min) -> VERIFY (top findings full
+  window). exp159 proof: 41t sample ne 6/13 signs palte — sample rank,
+  full window decide.
+
+### Screen (6 x 21d sampled windows, 2022-01..2026-03, baseline 41t net -3192.12)
+Top |delta| candidates: minus_secret +446.26, minus_no_csd +371.84,
+minus_va_breakout +171.93 | carriers: operator -95.93, crowd_rush -86.57,
+delta_fade -79.35.
+
+### FULL-WINDOW VERIFY (2022-26, 15 x 84d, baseline 424t net +2103.54)
+| minus (bake neutral 1.0) | net | delta | verdict |
+|---|---|---|---|
+| minus_no_csd_mult | +1769.79 | **-333.75** | CARRIER (sabse strong) |
+| minus_secret_mult | +1877.37 | **-226.17** | CARRIER (sample ne ulTa bola tha!) |
+| minus_va_breakout_mult | +1973.86 | **-129.68** | CARRIER |
+| minus_round_near_mult | +1987.35 | **-116.19** | CARRIER |
+| minus_operator_mult | +2082.03 | -21.51 | weak |
+| minus_crowd_rush_mult | +2113.81 | +10.27 | neutral/halka hurt |
+
+**VERDICT: ZERO bakes (attribution audit).** Recent-era profit ke carriers:
+no_csd 2x, secret 2.5x, va_breakout 2x, round_near 2.5x — ye 4 sizing bakes
+2022-26 ka profit carry karte hain. crowd_rush 2x recent-era me ~neutral hai
+(purane era me iska role alag ho sakta hai — exp160 candidate: era-aware
+regime filter, par regime-gates INVERTED family hai, dhyan se). Koi bake
+UNDO/change nahi hua — baseline +5598.75/69.2% UNCHANGED, 119 tests pass.
+
+### Tooling
+- `harness/era_sub159.py` — full leave-one-out runner (slices + PAR=8 +
+  resume-safe staged results)
+- `harness/era_sub159_fast.py` — screen runner (6x21d, ~2.5 min total)
+- `harness/data/era159_results.json` + `era159_fast_results.json` committed
