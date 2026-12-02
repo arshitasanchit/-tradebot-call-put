@@ -21,20 +21,28 @@
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
   "next_action": "exp168: naya rules-bearing dataset ya watchlist 10y spot-check ya live-prep (Stage-A risk cap validation)",
-  "pending_user": "exp168 options: naya transcript dataset, failed-experiments 10y audit continuation, ya live-prep",
-  "concept_watchlist_10y": [
-    "doji 2x (n=5)",
-    "no-CSD 2x (n=10)",
-    "Z_sup (n=2, exp110)",
-    "displacement PUT (exp108)",
-    "DIV_bull_call (n=2, exp112 — 69% window pe bhi 2/2 +268.24 monster-free)",
-    "OP_below (n=6, exp115 - 83.3% WR avg +244, open-price ke niche entries)",
-    "vairagya (exp67)",
-    "ORB (exp106)",
-    "10y re-verify: saare 32 bakes (jab 10y data mile)",
-    "cycle-timing gate (Kaufman Ch11, exp143 note — no clean trigger, stat-power insufficient 58d)",
-    "NOTE exp156+157: 10y audit FAIL (13/30; 120-chunk fast re-run 59/120 — verdict same, era-specific confirmed) — watchlist items ab bhi sirf recent-window verified; 2022+ era sub-audit karke dekho kaunse bakes recent-era carriers hai"
-  ],
+  "pending_user": "watchlist CONSOLIDATED (17 items, batch-retest rule ke saath) — exp168: NAYA BOOK upload pending (user bole next book dekhna — abhi uploads me naya json nahi aaya); book aate hi exp167 pipeline (stage->family-map->dedupe->scan->screen) turant chalega",
+  "concept_watchlist_10y": {
+    "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
+    "items": [
+      "doji 2x (n=5)",
+      "no-CSD 2x (n=10)",
+      "Z_sup (n=2, exp110)",
+      "displacement PUT (exp108)",
+      "DIV_bull_call (n=2, exp112 — 69% window pe 2/2 +268.24 monster-free)",
+      "OP_below (n=6, exp115 — 83.3% WR avg +244, open-price ke niche entries)",
+      "vairagya (exp67)",
+      "ORB (exp106)",
+      "LOG_tail (watchlist se)",
+      "T6/T7 (watchlist se)",
+      "H1 (watchlist se)",
+      "sanity (watchlist se)",
+      "cycle-timing gate (Kaufman Ch11, exp143 note — no clean trigger, stat-power insufficient 58d)",
+      "10y re-verify: SAARE 32 bakes ek saath (13 boost-bakes ka leave-one-out era163 me done; baaki bake types bhi cover karna)",
+      "2022+ era sub-audit: kaunse bakes recent-era carriers hai (era159 results ke saath merge)"
+    ],
+    "note_10y_audit": "NOTE exp156+157: 10y audit FAIL (13/30; 120-chunk fast re-run 59/120 — verdict same, era-specific confirmed) — watchlist items ab bhi sirf recent-window verified; batch re-verify hi inka final verdict dega"
+  },
   "read_order": [
     "harness/STATE.json (ye file - resume point)",
     "RESTORE.md (kya missing/blocked + restore raasta)",

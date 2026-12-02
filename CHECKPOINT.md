@@ -2885,3 +2885,7 @@ TRAIL-30-50   : 26t net +4527.25  -> -1071.50 RULE FAIL
 **ANTI-STUCK LESSON (permanent)**: flag-stage me catastrophic regex-backtracking (`[^.?!।]*` punctuation-less 100k-char chunks pe O(n²) spin, 12+ min CPU) — FIX: keyword substring-match + sentence length-guard (≤320 chars) regex se PEHLE. 12 min → 5 sec. Ye pattern ab transcript-processing ka standard hai.
 
 **Files**: harness/nature167.py, harness/exp167_trail.py, harness/data/{nature167_results,exp167_trail_results,b167_scan,b167_flag}.json.
+
+## Watchlist CONSOLIDATION (user order, exp167 round ke baad)
+
+**User order**: "jo jo watchlist hai watchlist me daaldo ek bar jab hoga sath hi karlena" — ab se SAB watchlist items ek consolidated batch me test honge jab 10y re-verify round hoga; per-item alag rounds nahi. STATE.json ke concept_watchlist_10y me 17 items + batch-rule + exp156/157 10y-audit note staged. Naya book upload pending — aate hi exp167 wala pipeline (stage -> family-map -> dedupe -> scan -> screen) turant chalega.
