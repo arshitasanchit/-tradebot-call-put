@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 157,
-  "next_exp": 158,
-  "last_round_name": "exp157: 10y chunk audit FAST re-run (user request: chunks badhao, 3-5 min target, anti-stuck) — 120 chunks x ~21d 6-parallel, ~4.5 min (exp156 wala 30x84d ~20 min tha): COMBINED 869 trades net +803.04 WR 32.1% positive 59/120 (49.2% < 50% bar) = FAIL, verdict UNCHANGED — era-split directional agreement: 2016-19 -557.15 (17/37), 2020-21 -1407.78 (8/24), 2022-26 +2767.97 (34/59) — chunk-granularity sensitivity note (combined net -155↔+803 chunk-sum artifact, fresh-balance-per-chunk); BONUS bug fix: verify84b.py ka old-session hardcoded path (/workspace/tradebot-call-put) repo-relative banaya",
-  "last_round_commit": "exp157",
+  "last_exp": 158,
+  "next_exp": 159,
+  "last_round_name": "exp158: Neeraj Joshi book-rule FULL read (user order: ek tinka nahi chhorna) — 1231/1231 transcripts 100% coverage (family-map + 2956 conditional/parameter rule-candidates from 537 videos, English+Devanagari windows, staged anti-stuck) — sab top candidates textbook-beginner rules: 200/50/20 EMA position filters, RSI 50/30/70 gates, 20-50 EMA cross, ADX>20, Bollinger squeeze, ORB 9:20, CRT candle-range, OB retest, liquidity-sweep MTF, 1:2/1:3 RR — sab closed families me mapped — 2 genuinely-new testable tinkas nikale: (1) weekday daily-bias gate (2) RSI-50 direction gate — clean scan158.py full OFFICIAL stack pe (baseline exact +5598.75 reproduce): WEEKDAY REJECT (cells n=1-4 zero stat-power, wed cell me dono monsters 1039.37+956.65 = leverage-not-edge, har weekday dono-direction-positive = volatility-magnet), RSI50 REJECT (rsi50up_put n=2 with monster, rsi50dn_call n=3, koi cell improve nahi, both-directions-win) — ZERO bakes, scan-stage reject (engine verify bar nahi mila, exp102 lesson)",
+  "last_round_commit": "exp158",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,9 +20,9 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157)",
-  "next_action": "exp158: 2022+ era sub-audit (stack-minus-one on 2022-26 chunks — kaunse bakes recent-era carriers hai) YA agla concept/video/book",
+  "next_action": "exp159: 2022+ era sub-audit (stack-minus-one on 2022-26 chunks — kaunse bakes recent-era carriers hai) YA agla concept/video/book",
   "pending_user": [
-    "agla concept/video/BOOK exp158",
+    "agla concept/video/BOOK exp159",
     "nq_cam 43 transcripts (proxy-jugaad ready)",
     "real-money decision (SEBI algo approval + Stage-A risk)",
     "APK build parked"

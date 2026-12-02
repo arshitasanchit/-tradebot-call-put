@@ -14,9 +14,10 @@ dono direction positive = volatility-magnet, reject (house rule step-2).
 Engine-verify ke liye: harness/official_stack.run_official(label, risk_over,
 fx_over) — scan estimate par KABHI bake nahi (exp102 lesson).
 """
-import sys
-sys.path.insert(0, '/workspace/tradebot-call-put')
-sys.path.insert(0, '/workspace/tradebot-call-put/harness')
+import sys, os
+_REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, _REPO)
+sys.path.insert(0, os.path.join(_REPO, 'harness'))
 from collections import defaultdict
 
 # ---- OFFICIAL STACK (verify84b ke run ko hi use karo, local config NAHI) ----

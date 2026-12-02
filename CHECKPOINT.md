@@ -2579,3 +2579,45 @@ nq_cam channel-audit part 2 still pending: 36/79 read, 43 to go
   chhote chunks me losing streak chunk-boundary pe reset hota hai). Direction
   (era-split) dono me SAME. Verdict UNCHANGED: stack ERA-SPECIFIC, 10y audit
   FAIL. Zero bakes (validation round). Results: `harness/data/y10_fast120_results.json`.
+
+---
+
+## exp158 — Neeraj Joshi BOOK-RULE FULL READ (ek tinka nahi chhorna) + 2 clean scans (round-close: exp158)
+
+**User order:** purane chat wala book rule full apply — har video = chapter,
+100% coverage, har naya tinka backtest, closed families beech me na aayein.
+
+### Full coverage (anti-stuck staged, ~40s + ~40s, zero stuck)
+- **1231/1231 transcripts** family-mapped (18 families, English + Devanagari
+  keyword windows). Zero-family: 724 (lifestyle/motivation shorts).
+- **2956 conditional/parameter rule-candidates** nikale 537 videos se
+  (if/jab/agar + number/indicator/candle scoring, per-video top-10, full JSON
+  staged). Har top candidate manually padha (English + Hindi dono).
+- Candidate families (top recurring): 200/50/20-EMA position filters, RSI
+  50/30/70 gates, 20-50 EMA crossover, ADX>20 regime, Bollinger squeeze+volume,
+  ORB 9:20 first-candle, CRT candle-range breakout, order-block retest,
+  liquidity-sweep MTF, trendline SL-marjin + 1:2 RR, fib swing-SL + 0.786.
+  **Sab closed families me mapped** (trend INVERTED exp106/110/130/132, sweeps
+  exp95/96/108, SMC exp110, candlestick exp133, levels exp134/135, day-type
+  exp118, ORB exp106 watchlist, risk-meta exp109, heatmap/liquidation = crypto
+  DATA-NAHI).
+
+### Genuinely-new testable tinkas → scan158.py (clean: sirf naya tag, baaki official stack)
+Baseline EXACT reproduce: +5598.75 / 69.2% / 26 trades.
+1. **WEEKDAY daily-bias gate — REJECT (scan stage):** cells n=1-4 (zero
+   stat-power), Wednesday cell me DONO monsters (1039.37 + 956.65) = leverage
+   not edge, har weekday dono direction positive = volatility-magnet signature
+   (house rule step-2).
+2. **RSI-50 direction gate — REJECT (scan stage):** rsi50up_put n=2 (956.65
+   monster), rsi50dn_call n=3, koi cell baseline improve nahi karta,
+   rsi50up/don dono directions positive = clean gate nahi.
+
+**VERDICT: ZERO bakes.** Dono naye tinkas scan-stage pe fail (engine-verify ka
+bar nahi mila — exp102 lesson: scan estimate par kabhi bake nahi). Neeraj Joshi
+ab FULLY read hai: Book #11 CLOSED, koi pending transcript nahi.
+
+### Tooling
+- `harness/scan158.py` — weekday + RSI-50 tags, full pnl lists (monster-check).
+- `harness/scan_template.py` — purane-session hardcoded path fix (repo-relative,
+  verify84b.py wala same bug).
+- 119 tests pass. Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes.
