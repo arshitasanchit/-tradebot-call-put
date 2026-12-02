@@ -2840,3 +2840,22 @@ compress+vol_spike(same) n= 9087  +1.25bps/54.1%  OLD +1.45  NEW +0.87  stable
 **LESSON**: 1st-order (exp164) aur 2nd-order (exp165) dono nature studies same conclusion — mean-reversion + volume hi nature hai, era-decay universal. Jo combos strong hain wo baked blocks ke overlaps hain; genuinely-naya sirf gap_dn×compress conditional hai jo stack-level untestable-chhota hai.
 
 **Files**: harness/nature165.py, harness/scan165.py, harness/data/nature165_results.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+## exp166 — gap_dn × compress CONDITIONAL block screen test (round-close)
+
+**User request**: "as you recommend" → cautious screen-first test of the only genuinely-new nature candidate (exp165).
+
+**Block candidate**: gap_dn boost (2.0x) sirf tab jab compress context ho (last 3 closed bars me tight bar, range<0.12%) — nature165 me ye combo era-stable tha (OLD +3.26 / NEW +3.89).
+
+**SCREEN RESULT (official 60d window, CondRisk subclass — production risk.py untouched)**:
+```
+OFFICIAL-BASE : 26t net +5598.75 / 69.2% / dd -17.19  (exact reproduce)
+OFFICIAL-COND : 26t net +5079.06 / 69.2% / dd -17.19  → net -519.69 RULE FAIL
+```
+Scan165 ki prediction exact sahi nikli: official window ki EK hi gap_dn trade (monster +1303.50) compress-context ke BINA thi — conditional block ne uska boost hataya, net gira. dd unchanged (trade count same).
+
+**VERDICT: NO BAKE. 10y stage SKIP** (official-window rule pehle hi fail — screen-first ne 30 min bachaye).
+
+**BIG LESSON (exp164-166 trilogy ka conclusion)**: nature-level raw-price signal ≠ stack-level edge. gap_dn×compress raw bars pe era-stable strong hai, par hamare stack ke actual trades me gap_dn condition compress-context ke saath aata hi nahi (n=0). Block-fit ka test official stack pe hota hai, raw distributions pe nahi — warna exp163 jaisa destroyer ban jata.
+
+**Files**: harness/exp166_cond.py, harness/data/exp166_results.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
