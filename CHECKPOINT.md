@@ -3008,3 +3008,32 @@ LOSS-COOLDOWN-6 ne ek chhota losing trade skip kiya (net +0.27, win% +2.8) — *
 **VERDICT: NO BAKE (curl-block RULE FAIL). Ye STUDY round tha — god's-eye atlas ab staged hai.** Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
 
 **Files**: harness/micro172.py, harness/micro172_worker.py, harness/exp172_curlblock.py, harness/data/{micro172_trades_10y.json, exp172_curlblock_results.json}.
+
+## exp173 — BLEED-KILLER: 97% ema_breach bleed pe direct attack (round-close)
+
+**User request**: "97% losses ki wajah pata chal gayi toh hata do" — exp172 god's-eye finding ko implement karo.
+
+**Method**: 5 attack vectors ek official-window run me (harness/exp173_bleed.py, seconds):
+
+| Variant | Idea | Official result |
+|---|---|---|
+| OFFICIAL-BASE | anchor | 26t +5598.75 / 69.2% / dd −17.19 |
+| TP12 | tp_pct 9→12 (winners daudo) | +5314.73 — RULE FAIL |
+| **TP15** | tp_pct 9→15 | **+5638.01 (+39.26), dd same — OFFICIAL RULE PASS** |
+| CONFIRM2 | ema_breach sirf 2 consecutive breach-bars par | +5407.01, dd −57.06 — RULE FAIL |
+| BUF15 | breach buffer 0.15% (chhui-matr breach ignore) | +3181.99, dd −350.99 — RULE FAIL |
+| TP12-CONFIRM2 | combo | +4982.31, dd −57.71 — RULE FAIL |
+
+**TP15 10y verification (harness/exp173_10y.py, 120 era163 chunks PAR=8, 113s, 0 errors)**:
+- TP15: 869t net **+769.67** pos 59/120 | era pre2022 456t −1962 / post2022 413t +2732
+- BASE: 869t net **+803.17** pos 59/120 | era pre2022 456t −1965 / post2022 413t +2768
+- **10y me TP15 WORSE (−33.50)** — official +39.26 delta = noise.
+
+**VERDICT: NO BAKE.** exp172 ke bleed-finding se entry-side "bleed hatao" screen bana, par:
+1. TP relax (15) official window me jeeta par 10y me haar gaya — chhota delta noise hai (exp170 LOSS-COOL-6 +0.27 wala hi pattern, ab 10th baar).
+2. EMA-breach ko "soft" karna (confirm/buffer) = disaster (dd 17→57→351) — ema_breach exit fast hone me hi faayda hai, dheema karna loss ko bada karta hai. Ye exp172 ke "immediate-water" finding ka mirror-proof: trade galat hai toh jaldi nikalo, deri se nahi.
+3. **Bleed exit-reason hai, cause nahi** — cause entry hai. Entry-filter attempts (curl-block exp172) bhi fail. 97% losses structural hain (chhoti PUT bleeds jo TP winners se 8x zyada cover hoti hain) — system ka DNA hai, "hatao" nahi hota, sirf winners ko bada karke offset hota hai aur wo 10y me hold nahi karta.
+
+**Baseline UNTOUCHED**: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+**Files**: harness/exp173_bleed.py, harness/exp173_10y.py, harness/data/{exp173_bleed_results.json, exp173_10y_results.json}.

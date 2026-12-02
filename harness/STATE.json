@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 172,
-  "next_exp": 173,
-  "last_round_name": "exp172: MICRO-CURL LOSS HUNTER (god's-eye 10y study, user request) — 869 trades ka poora micro-record (869t: 279 win +46744 / 590 lose -45941, chunk-sum net +803): (1) ema_breach hi loss-machine hai (588 losers -45.9k, median -42, 96% losers kabhi green nahi hue = profit-given-back loophole NAHI hai, trailing bekaar — exp167 confirm); (2) MICRO-CURL discovery: DDDD +39.5 avg, DUDD +44.9/44% vs DDUD -27.7/UDDD -17.9/UUDD -14.6 (worst-3 combined -4.6k) — par official screen CURL-BLOCK-3 RULE FAIL (+4099 vs +5598, winners block hue); (3) stack 99.4% PUT-only (5 CALL/10y), monsters sab PUT+late-day; (4) TOD flat (62-73% lose har ghante); (5) streak>=2 ke baad trades BETTER (win 37%, avg +26 — consec_loss_mult kaam kar raha); (6) vol_spike entries = bade winners (avg +26.4). NO BAKE, baseline +5598.75/69.2% UNCHANGED, 119 tests.",
-  "last_round_commit": "exp172",
+  "last_exp": 173,
+  "next_exp": 174,
+  "last_round_name": "exp173: BLEED-KILLER (exp172 follow-up) — 97% ema_breach bleed pe 5 attack screens: TP12 +5314 FAIL, TP15 +5638.01 official RULE PASS (+39.26, dd same) par 10y 120-chunk verify FAIL (+769.67 vs BASE +803.17, −33.5) — delta noise, CONFIRM2 (dd −57) FAIL, BUF15 (+3182, dd −351) FAIL, combo FAIL. NO BAKE, 10th raw-signal!=stack-edge confirm (baak baseline sacred), baseline +5598.75/69.2% UNCHANGED, 119 tests.",
+  "last_round_commit": "exp173",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5598.75,
@@ -20,8 +20,8 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
-  "next_action": "exp173: naya rules-bearing dataset ya watchlist batch re-verify (18 items) ya live-prep",
-  "pending_user": "exp173 options: naya transcript dataset (book upload), watchlist batch ek saath, ya live-prep",
+  "next_action": "exp174: naya rules-bearing dataset ya watchlist batch re-verify (18 items) ya live-prep",
+  "pending_user": "exp174 options: naya transcript dataset (book upload), watchlist batch ek saath, ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
     "items": [
