@@ -2946,3 +2946,24 @@ CIRCUIT-BREAKER : 26t net +5598.75 / 69.2% / dd -17.19  -> EXACT BASE = no-op
 ## Watchlist update (exp169 ke baad — user order)
 
 Repo-sweep ke 2 naye testable candidates (IBD Distribution-Day count gate, FTD Follow-Through Day) watchlist me add — **17 items total, sab EK SAATH ek hi batch round me test honge** jab 10y re-verify round hoga (user order: "ek bar may"). Per-item alag rounds nahi.
+
+## exp170 — REPO TRY round 2: freqtrade + Vibe-Trading + nofx (round-close)
+
+**Repos audited**:
+| Repo | Verdict |
+|---|---|
+| freqtrade/freqtrade | framework; protections module (CooldownPeriod, StoplossGuard, MaxDrawdown, LowProfitPairs) — 1 testable tinka |
+| HKUDS/Vibe-Trading | LLM trading-agent framework — mechanical rules N/A |
+| NoFxAiOS/nofx (NOFXi) | trading assistant agent spec (Go, config/ops) — strategy rules N/A |
+
+**T: Entry-cooldown (freqtrade StoplossGuard-style, harness/exp170_freqtrade.py, official 60d)**:
+```
+OFFICIAL-BASE  : 26t net +5598.75 / 69.2% / dd -17.19
+LOSS-COOL-6    : 25t net +5599.02 / 72.0% / dd -17.19  -> +0.27 NOISE-LEVEL
+ANY-COOL-2     : 26t net +5598.75  -> EXACT BASE, no-op (kabhi 2-bar re-entry nahi hota)
+```
+LOSS-COOLDOWN-6 ne ek chhota losing trade skip kiya (net +0.27, win% +2.8) — **technically net bada par effect size 0.005% = noise**. Honest call: NO BAKE (overfitting hogi). Watchlist candidate: "loss-cooldown n=1 borderline — batch me 10y pe dekhna".
+
+**VERDICT: NO BAKE.** Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+**Files**: harness/exp170_freqtrade.py, harness/data/exp170_results.json.
