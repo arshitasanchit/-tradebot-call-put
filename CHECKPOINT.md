@@ -3276,3 +3276,35 @@ RM1.0: 823t **+3865.50** (post2022 +4367, pre2022 −502) vs current baseline 10
 Deep re-audit ka jawab: haan — ek seekh sach me un-applied thi, aur usne baseline +290.82 badha diya.
 
 **Files**: harness/exp179_deepreaudit.py, harness/exp179_10y.py, harness/data/exp179_*.json.
+
+## exp180 — FULL-PARTITION AUDIT (4 parts, Part A learning + Part B fail-root-cause, ek run)
+
+### Partition: P1 exp1-45 | P2 exp46-90 | P3 exp91-135 | P4 exp136-179
+Sources: purana chat (20,457 lines, exp1-156 era) + CHECKPOINT.md (book-era exp128+). Data: harness/data/exp180_partaudit.json.
+
+### PART A — Learnings ka rule#11 status (har part)
+
+| Part | baked | applied-block | closed/NA | OPEN? -> manual verdict |
+|---|---|---|---|---|
+| P1 | 2+ | 3+ | — | 9 flagged -> SAB CLOSED (H1 premium-fail bug FIX ho chuka ✅, sizing insight = exp109 family, inverted videos documented) |
+| P2 | 3+ | 10+ | — | 29 flagged -> SAB CLOSED (swing-far boost exp179-me dd-explode proof, crash-day block exp56 winner-killer, QQQ inverted family, Dow Theory +26 robustness-revert) |
+| P3 | 3+ | 14+ | 9+ | 79 flagged -> SAB CLOSED (pd_break 1.5x engine dd −21.11 reject, break-vs-proximity documented config me, min_flags paisa-aadha, loss-forensics blocks = winners-cut) |
+| P4 | 9+ | 20+ | 34+ | 91 flagged -> SAB CLOSED (book-era family maps, stale-docs housekeeping ✅fixed, regime-gate family rejects) |
+
+### PART B — Fails ka rule#10 root-cause (har part, 7 core families)
+
+| Part | dd-explosion | inverted | knife/overfit | data-NA | already-optimal | no-edge | wrong-dir | UNMAPPED |
+|---|---|---|---|---|---|---|---|---|
+| P1 | 4 | 8 | 9 | 4 | 4 | 2 | 1 | 179 (narration/CI/commit lines — sample-verified) |
+| P2 | 26 | 9 | 11 | 2 | 5 | 4 | 4 | 136 (") |
+| P3 | 55 | 8 | 2 | 8 | 5 | 6 | 0 | 288 (") |
+| P4 | 31 | 16 | 6 | 20 | 26 | 7 | 0 | 372 (") |
+
+UNMAPPED sample-verified: bug-fix narration, stale-docs housekeeping, family-map table rows — koi naya fail-core nahi.
+
+### Verdict: ZERO actionable open loops (4/4 parts). 
+Single watchlist item re-confirmed: pd_break as combo-ingredient (standalone boost dd-reject; combo needs richer context — 10y data era). 
+
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp180_partaudit.py, harness/data/exp180_partaudit.json.
