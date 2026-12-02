@@ -27,7 +27,7 @@ GOTCHAS (exp-era me do baar phansa):
     (regenerate: harness/setup_data.py)
 """
 import sys, json, bisect, os
-sys.path.insert(0, '/workspace/tradebot-call-put')
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from datetime import datetime
 from tradebot.backtest import load_bars_csv
 from tradebot.broker.paper import PaperBroker

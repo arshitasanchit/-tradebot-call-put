@@ -20,4 +20,5 @@ Jab tak ye populate nahi hota, resume = fresh fetch + NAYA baseline.
 - `spy_10y_5m.csv` — SPY 5m 210,622 bars, 2016-12-05..2026-11-25 (Alpaca, canonical-end trim)
 - `breadth_10y.json.gz` — 12 ETF breadth closes, 2016-2026 (raw 116MB GitHub 100MB-limit se bada tha — GZIP commit; restore: `gunzip -k breadth_10y.json.gz`)
 - `y10_chunk_results.json` — exp156 30-chunk audit per-chunk detail (COMBINED 894t net -155.18 WR 32.1% 13/30 = era-specific verdict)
+- `y10_fast120_results.json` — exp157 120-chunk fast re-run (~21d chunks, 6-parallel, ~4.5 min; COMBINED 869t net +803.04 59/120 = verdict same, chunk-sum granularity artifact dekho CHECKPOINT exp157)
 - 60d canonical (`spy_60d_5m.csv` + `breadth_5m.json`) UNTOUCHED — baseline +5598.75 wahi hai.

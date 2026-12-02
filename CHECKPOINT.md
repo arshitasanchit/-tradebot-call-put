@@ -2547,3 +2547,35 @@ nq_cam channel-audit part 2 still pending: 36/79 read, 43 to go
   - **2022-2026: 398 trades, net +3149.35, pos 7/14 — mixed** (best chunk 2026-08..11 +2257.46/43.5% = canonical-window era)
 - **HONEST VERDICT: 32-bake stack ERA-SPECIFIC hai.** 60d +5598.75/69.2% aur 4y +4962.50 favorable recent eras the; pre-2022 market regime (5m options-proxy premium sim tuning bhi recent-era hai) pe stack lose karta hai. Ye exp126 root-cause (overfitting/regime) ka final confirmation hai. Koi bake UNDO nahi kiya (chunk-audit = approximation tool), par ab **har bake ka tag = "recent-era verified"**. 10y-watchlist items (doji, no-CSD, Z_sup, DIV_bull, OP_below, PMA_dn_anti, ORB, vairagya) ka case WEAKEN — ye recent-window verified hi rahenge jab tak era-aware study na ho.
 - Agla natural experiment (exp157 candidate): 2022+ era sub-audit — kaunse bakes recent-era carriers hain (stack-minus-one on 2022-26 chunks).
+
+---
+
+## exp157 — 10y chunk audit FAST re-run (120 chunks, ~4.5 min) + path bug fix (round-close: exp157)
+
+**User request:** chunks badhao taaki 10y audit 3-5 min me ho, anti-stuck only.
+
+### Bug fix (bonus, zaroori tha)
+- `harness/verify84b.py` me old-session ka hardcoded path tha:
+  `sys.path.insert(0, '/workspace/tradebot-call-put')` — is sandbox me repo
+  `/workspace/github__arshitasanchit__-tradebot-call-put` pe hai, isliye
+  standalone `official_stack.py` runs PYTHONPATH ke bina fail the. Ab
+  repo-root file-se derive hota hai (portable). 119/119 tests pass.
+
+### Timing model (measured, is sandbox: 5 cores / 6GB)
+- 14d chunk = 5.5s, 84d chunk = 57.9s → ~0.65 s/day + ~3s fixed per chunk.
+- Parse bottleneck nahi (116MB breadth JSON = 1.4s), to chhote chunks net
+  fast hue — fixed overhead + parallelism se wall time giri.
+
+### Run (anti-stuck protocol: nohup + `python3 -u` + staged json + short polls)
+- `chunk_run.py --chunks 120 --parallel 6` (~21d chunks) → **COMPLETE ~4.5 min**
+  (exp156 ka 30×84d 5-parallel ~20 min tha).
+- **COMBINED (chunk-sum approximation): 869 trades, net +803.04, WR 32.1%, positive 59/120 (49.2% < 50% bar) = FAIL**
+- Era-split:
+  - 2016-2019: 254t, net -557.15, pos 17/37 — LOSE
+  - 2020-2021: 202t, net -1407.78, pos 8/24 — LOSE (best chunk +3290.04 2020-06 COVID-rebound bhi is era me, par era net negative)
+  - 2022-2026: 413t, net +2767.97, pos 34/59 — win-side (34/59 = 58%)
+- **Granularity honesty:** 30-chunk (exp156) vs 120-chunk combined net
+  -155.18 ↔ +803.04 — chunk-sum artifact (fresh 10000 balance per chunk;
+  chhote chunks me losing streak chunk-boundary pe reset hota hai). Direction
+  (era-split) dono me SAME. Verdict UNCHANGED: stack ERA-SPECIFIC, 10y audit
+  FAIL. Zero bakes (validation round). Results: `harness/data/y10_fast120_results.json`.
