@@ -3428,3 +3428,30 @@ Engine ki entries **pullback-cross moments** pe hoti hain (QUIET/normal bars) �
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp185_buttoneye.py, harness/data/exp185_buttoneye.json.
+
+## exp186 — CONTROLLER-ALIGN (button kiske haath me + us par respond)
+
+User: "button kiske haath me hai mila toh ab bas humein us button par respond karna jaise market kar rahi hai, fir hum aur market same."
+
+### Stage A — Instrument (har entry ka controller-context naapa)
+
+| State | Entries | Total pnl | Avg/trade | Monsters (top-4) |
+|---|---|---|---|---|
+| **HOT** (stretch≥1.5x ya vol≥1.5x) | 11/25 | +1934.41 | +175.9 | **1/4** |
+| **CALM** (pullback/quiet) | 14/25 | +3963.22 | **+283.1** | **3/4** |
+
+**Finding**: real controller (stretch/vol-clustering, 4.8x boss) ke saath hamara entry-button PEHLE SE aligned hai — **monsters calm pullback-moments se aate hain, stretched moments se NAHI**. Hot moments meWR bhi gir-ta hai aur jitna milta hai wo chhota hai.
+
+### Stage B — Respond screen
+
+| Screen | Result |
+|---|---|
+| C1 HOT-BOOST 1.25 (hot me size-up = "button ke saath jao") | 18t **+3492.04, dd −39.62 EXPLODE** — FAIL (14th dd-explosion confirm) |
+
+### Core seekh — "hum = market" ka instrument-proof
+Respond-to-button ke do roop: (1) hot me bhaag-na = disaster (C1 proof), (2) **calm/pullback me full size + hot me brake** = exactly hamara baked geometry (dead_zone, high_vol gate, vol_dry, lo_mult — exp181 ne brakes ki zaroorat bhi prove ki). Market "respond" nahi karti hot me — market INTZAAR karti hai pullback ka. Hum bhi wahi karte hain. Same.
+
+### Verdict: NO BAKE — controller-align already complete, C1 ne ulta confirm kiya
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp186_controlleralign.py, harness/data/exp186_{stageA,results}.json.
