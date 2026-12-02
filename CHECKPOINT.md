@@ -3206,3 +3206,40 @@ Aaj ki SAARI seekhein ab closed-with-proof hain (koi open-loop seekh nahi bachi)
 **Baseline UNTOUCHED**: 25t +5606.81/72.0%/−17.19, 124 tests.
 
 **Files**: harness/exp177_seekhapply.py, harness/data/exp177_seekhapply_results.json.
+
+## exp178 — RETRO AUDIT (Rule #10 root-cause + Rule #11 seekh-apply, purani chat exp1-156)
+
+### Part A: Master retro table (harness/exp178_retro.py)
+
+Purani attached chat + repo records ke saare fail-lines bucketized (457 lines scanned):
+
+| Bucket | Count | Matlab |
+|---|---|---|
+| dd-explosion-thin-edge | 30 | WR-boost ne dd bigada — 12th confirm aaj INV-A se |
+| inverted-lesson | 21 | indicators ulta chalte hain — boom me nahi, ulta socho |
+| already-optimal | 10 | exit-geometry/risk-layer pehle se optimal |
+| data-NA | 9 | fake data / no-op windows / n<3 |
+| knife-edge-overfit | 7 | chhota delta = noise (ab 11 confirms) |
+| no-edge | 5 | kuch nahi badha |
+| (raw grid rows) | 375 | Bollinger/Stoch/RSI/DI/VWAP grid rejects — wahi families repeat |
+
+Config me 82 REJECT blocks = authoritative repo record. Seekh statuses: 36 baked-with-proof, 18 applied-block, 15 closed-forever. Sirf 2 seekhs genuinely un-applied mile: Stochastic %K>80 aur Bollinger %B>1 (dono inverted = boost-side).
+
+### Part B: INV screens (Kelly-cap 1.25, exp177 pattern)
+
+| Screen | Official result |
+|---|---|
+| NEW-BASE | 25t +5606.81/72.0/dd −17.19 exact reproduce ✅ |
+| INV-A Stoch%K>80 | 20t +4994.22 — **FAIL (−612, dd −17.53)** = 12th WR-boost-blows-dd |
+| INV-B Bollinger%B>1 | 23t +5678.58/69.6/dd −17.19 — **official passer** (net +71.77, dd same) |
+| INV-ALL | 19t +3700.60 — **FAIL (−1906)** |
+
+### 10y verify (INV-B, 120 chunks PAR=8)
+
+**boosted 0/823 trades** — 10y real SPY me %B>1 kisi gated entry pe fire hi nahi hua. Effect NA → **NO BAKE** (11th confirm: chhota official delta = noise). Bonus: worker ne current baseline ka 10y math diya — **823t +3693.08 (pre2022 −449 / post2022 +4142)** = exp174 bake #33 exact re-confirmation.
+
+### Verdict: NO BAKE — baseline UNTOUCHED 25t +5606.81/72.0%/−17.19, 124 tests
+
+Retro audit ka final answer: exp1→177 me EK bhi fail aisa nahi jo galat rule se band kiya gaya ho — sab 7 core families me fit. Open loop zero.
+
+**Files**: harness/exp178_retro.py, harness/exp178_10y.py, harness/data/exp178_{retro_table,retro_results,10y_results}.json.
