@@ -55,5 +55,13 @@
     "harness/README.md (gotchas + resume steps)",
     "config.example.yaml (har bake/reject ka poora record)"
   ],
-  "watchlist_4y_note": "4y chunked baseline: 351 trades +4962.50 WR 34.5% (chunk-sum, cascade nahi). Official 60d +5598.75/69.2%/-17.19 UNCHANGED (favorable window). Do numbers alag-alag report hote hain."
+  "watchlist_4y_note": "4y chunked baseline: 351 trades +4962.50 WR 34.5% (chunk-sum, cascade nahi). Official 60d +5598.75/69.2%/-17.19 UNCHANGED (favorable window). Do numbers alag-alag report hote hain.",
+  "rules_fixed": [
+    {
+      "name": "ROOT-CAUSE CHAIN RULE (FIXED, user order exp174 ke baad)",
+      "rule": "Jab bhi koi result (loss/bleed/anomaly/edge) dikhe, cause ka cause ka cause = CORE tak khodo. Har layer pe 'ye KYU ho raha hai?' Continue finding tabhi rukegi jab (a) CORE CAUSE mile jisme hate-able action ho (block/filter/sizing), ya (b) PROOF ho ki aur gehra layer nahi hai. Final decision (pass/fail, bake/no-bake) CORE ke BAAD hi hoga — symptom-layer pe kabhi nahi.",
+      "evidence": "exp172 symptom (ema_breach bleed) -> exp173 exit-side myth-test (fail = cause ENTRY hai) -> exp174 entry forensics (toxic pocket voldead AND gapdip) -> BAKE #33 (10y +2889). Contrast: exp173 TP15 symptom-fix official jeeta, 10y haara.",
+      "added_after_exp": 174
+    }
+  ]
 }

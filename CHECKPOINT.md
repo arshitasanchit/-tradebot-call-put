@@ -110,6 +110,25 @@ Har naye bake ko ye saare steps SE guzarna padega — koi step skip nahi:
    - 2y/6mo/10y variants isi tool se: --chunks N --csv ... --json ...
    - Data: /tmp/spy_4y_5m.csv + /tmp/breadth_4y.json (fetch: setup_data.py
      --fetch --days 1460, Alpaca keys se; breadth_4y.json repo me nahi hai).
+10. **ROOT-CAUSE CHAIN RULE (FIXED — exp172-174 se bana, user order)**:
+   jab bhi koi result (loss-machine, bleed, anomaly, edge) dikhe, tab tak
+   khodte raho JAB TAK cause ka cause ka cause = CORE na mil jaye. Har
+   layer pe ek sawal: "ye KYU ho raha hai?" — jawab feature ho toh uska
+   bhi "kyu" poocho. Continue finding sirf tab rukegi jab:
+     a) CORE CAUSE mila ho — wajah aisi ki usme HATE-able action ho
+        (block/filter/sizing), sirf observation nahi;
+     b) ya PROOF ho gaya ho ki aur gehra layer nahi hai (single-feature
+        medians identical, pocket hi unit hai — exp174 pattern).
+   FINAL decision (pass/fail, bake/no-bake) CORE tak pahunchne ke BAAD
+   hi hoga — beech ke layer pe kabhi nahi. Evidence chain:
+     exp172 (symptom: ema_breach bleed) → exp173 (myth-test: exit-side
+     fixes = zeher, cause ENTRY hai) → exp174 (entry forensics: 75%
+     immediate-water, dry +143 vs water -47 → toxic POCKET voldead 0.8-1.0
+     AND gap-dip -0.5..-0.2 → block → BAKE #33, 10y +2889).
+   Symptom-layer pe bake KABHI nahi: symptom ka fix (exp173 TP15)
+   official me jeetkar 10y me haara tha; core-cause ka fix (exp174)
+   dono jeeta. Ye rule har finding round pe LAGU — finding complete =
+   core cause ya core-nahi-proof, dono me se ek.
 
 ## Current official state (60d SPY 5m, production harness)
 
