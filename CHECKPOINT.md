@@ -2663,3 +2663,47 @@ UNDO/change nahi hua — baseline +5598.75/69.2% UNCHANGED, 119 tests pass.
   resume-safe staged results)
 - `harness/era_sub159_fast.py` — screen runner (6x21d, ~2.5 min total)
 - `harness/data/era159_results.json` + `era159_fast_results.json` committed
+
+---
+
+## exp160 — 111 "BILLIONAIRE BOTS" LIST AUDIT (round-close: exp160)
+
+**User input:** 111 bot-names ki list ("famous billionaire strategies").
+**Sachchai pehle:** ye NAAM hai, strategies nahi — koi entry/SL/target/
+parameter nahi. Jo test hi na ho wo bake nahi ho sakta (house rule).
+
+### Family-map (111 naam -> ~20 real families -> verdict)
+- **Momentum/Trend (1,3,8,45,48,49 MA-ribbon):** CLOSED — trend family
+  INVERTED (exp106/110/130/132). Re-test nahi.
+- **MeanReversion (2):** hamara CORE edge hi fade/mean-reversion hai
+  (CSD/sweep-fade/doji bakes isi direction me hain). Already core.
+- **Breakout (4), FastPattern (6):** CLOSED — exp140 box + breakout family,
+  candlestick/patterns exp133.
+- **GammaSquid/GammaScalping (10,43), VolHarvest (19):** options-chain +
+  IV/greeks DATA NAHI (premium sim ~8%/1%-SPY steps). Untestable.
+- **StatArb/MathArb/CorrelationCatcher (7,13,16,30,36):** market-neutral
+  pairs architecture — hamara stack directional SPY-options hai; breadth
+  ETF closes se pairs overlay stack-improvement rule nahi banata. N/A.
+- **MacroMaven/EventDriven/Catalyst (12,18,39), CreditCurve/CreditArb
+  (17,41), CarryTrade (44), FactorRotation (40), ValueHound (9):
+  DATA NAHI (news/rates/fundamentals/daily-factor data). Untestable.
+- **Crypto (5,20), ShadowPool/dark-pool (11,21):** DATA NAHI / order-flow
+  data nahi.
+- **Reflexivity (15), WaveTheory/Elliott (42):** koi discrete mechanical
+  trigger nahi (subjective interpretation). Not mechanical.
+- **Zen/Mindfulness/Buddha/Karma (100-104):** psych meta — engine-inherent
+  (exp105), bot rule N/A.
+- **Baaki ~60 naam (Quantum*/Ghost*/Time*/DarkMatter*/Schrodinger*/art-
+  names/physics-names):** marketing/sci-fi labels — inme koi mechanical
+  rule EXIST hi nahi karta, map hi nahi ban sakta.
+
+### VERDICT
+**ZERO scans, ZERO bakes, ZERO naye testable rules.** 111 me se jo real
+strategies hain wo ya CLOSED families hai (INVERTED proofs ke saath), ya
+hamare core edge ka hi naam-doosra-roop hai, ya hamare data/architecture me
+testable hi nahi. Baseline UNCHANGED: +5598.75/69.2%/-17.19/26 trades,
+32 bakes (30 active), 119 tests pass.
+
+**Note (honest):** agar in bots ke asal transcripts/strategy-docs hain
+(entries, stops, filters ke saath) to bhejo — book-rule 100% coverage scan
+wahi milega jo Neeraj Joshi ko mila. Sirf naam se rule nahi banta.
