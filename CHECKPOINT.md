@@ -3455,3 +3455,37 @@ Respond-to-button ke do roop: (1) hot me bhaag-na = disaster (C1 proof), (2) **c
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp186_controlleralign.py, harness/data/exp186_{stageA,results}.json.
+
+## exp187 — DOT-MAP (har external factor ka button, ek ek tinka, har dot juda)
+
+### Part A: 12 external buttons — START -> CONNECT -> PROXY -> STATUS
+
+| # | Factor (button) | START | CONNECT | Proxy in harness | STATUS |
+|---|---|---|---|---|---|
+| 1 | Overnight global futures | Asia/Europe close | SPY gap + first-hour | gap (prev_day_close) | **BAKED** (gap_dn_mult 2.0) |
+| 2 | Sector rotation | sector-to-sector money | index internals | breadth_pos_frac | **BAKED** (breadth_strong 1.25) |
+| 3 | Rates/Fed | FOMC/CPI prints | discount rates + rotation | event_days | **PARTIAL** (event_days baked, live yields NA) |
+| 4 | Dollar/DXY | Fed divergence, risk | multinationals, EM flows | NONE | data-NA |
+| 5 | Commodities | supply/inflation trade | inflation -> rates | NONE | data-NA |
+| 6 | News/macro calendar | scheduled prints | vol expansion, trend day | event_days + 1.5 mult | **BAKED** |
+| 7 | VIX/vol complex | dealer hedging | gamma imbalance | premium sim | TESTED-REJECT (boost dd −39.2) |
+| 8 | Gamma/expiry cycle | dealer hedge + expiry | pinning, OPEX flow | gamma_friday baked | **PARTIAL → Stage B** |
+| 9 | Session auctions | exchange mechanics | first-hour jerk, close | tod (9h/15h jerkiest) | **BAKED** (block_call_after 13.5) |
+| 10 | Algo/HFT buttons | takers/walls/stops | clustering, push-fade | vol_ratio, stretch | **BAKED** (vol_rising, dead_zone, high_vol) |
+| 11 | Retail sentiment | social flow, FOMO | chases, spikes | NONE direct | data-NA |
+| 12 | Multi-day regime | institutional cycles | drift, persistence | ADX, prev-day | TESTED-REJECT/INVERTED (trend family) |
+
+### Part B: OPEX-week quantify (akhri measurable dot)
+
+Window me 3 OPEX-weeks (12 din). OPEX-BOOST 1.25: 23t **+4406.38, dd −21.77 EXPLODE** — FAIL (15th dd-explosion confirm). Gamma-Friday baked already hai; OPEX-week size-up doom.
+
+### Final dot-join
+
+- **6/12 buttons pe hum = market already** (baked responses, har ek screen-test se proven)
+- **3/12 data-NA** (DXY, commodities, retail-sentiment) — inke haath ki pehchaan ke liye data-pipeline chahiye (Alpaca 10y / FRED) — watchlist
+- **3/12 tested-reject** (VIX-boost, multi-day-trend, OPEX-boost) — dd-explosion family, 15 confirms
+
+**Verdict: NO BAKE — har measurable external button pe baked response, koi naya passer nahi.**
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp187_dotmap.py, harness/data/exp187_{dotmap,opex}.json.
