@@ -2782,3 +2782,36 @@ Dump ka literal rule "RSI<30 = Buy, RSI>70 = Sell (10-min candles)" → 5m close
 **LESSON (permanent)**: boost mults window-specific hain — 60d window pe jo bake hota hai wo long-window attribution me bojh ban sakta hai. Har bake ab do-tag ke saath rahega: "official-window verified" (existing) + "10y attribution: destroyer/carrier" (exp163).
 
 **Files**: harness/era163_10y.py (runner), harness/variant163.py (3-window variant test), harness/data/era163_full_results.json + var163_results.json (staged-resume results). Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
+
+## exp164 — 10Y CANDLE-NATURE STUDY (reverse cause-effect catalogue) (round-close)
+
+**User request**: reverse/nature study of candles — har behaviour ka cause-effect, taaki "blocks" ban sake jo chart me fit ho (pani analogy). 10y full data pe.
+
+**Method**: nature164.py — 210,622 bars (2016-12-05..2026-11-25), 10 behaviours trigger (closed bar) → forward outcome ret3/ret6/ret12 (bps) + up12/dn12 range, era-split mandatory (purane <2022-01-01 vs new). In-process, staged json, 5s runtime.
+
+**NATURE TABLE (ret6 = 30-min forward, ALL/OLD/NEW)**:
+```
+behaviour   n       ALL                 OLD             NEW
+gap_dn      530    +3.33bps 58.1%      +4.62 (58.6%)   +2.32 (57.7%)   <- strongest, bounce
+vol_spike  17414   +1.14bps 54.0%      +1.22 (54.6%)   +1.04 (53.4%)   <- ERA-STABLE
+body_dn    23110   +1.02bps 53.1%      +1.78           +0.18           <- era-decay
+doji       53111   +0.39bps 52.6%      +0.50           +0.28           <- neutral drift
+sweep_hi   16845   +0.38bps 52.8%      +0.58           +0.19
+compress  143857   +0.41bps 52.9%      +0.52           +0.28
+round_near 40357   +0.18bps 52.2%      +0.32           +0.03
+sweep_dn   14627   +0.21bps 52.4%
+body_up    25673   +0.06bps 52.2%      -0.06           +0.19
+gap_up       719   -0.63bps 50.8%      -0.19           -1.06           <- FADE (mirror of gap_dn)
+```
+
+**NATURE READINGS (10y ka sach)**:
+1. **Mean-reversion hi chart ki nature hai 5m SPY pe**: gap_dn ke baad bounce (+3.33bps/58.1%), gap_up ke baad fade (−0.63bps) — asymmetric, dono direction me reversion. Hamara core edge (EMA9×VWAP reversion) nature ke saath aligned hai.
+2. **vol_spike = sabse era-stable behaviour** — dono eras me same sign/magnitude (+1.0-1.5bps, ~54%). Volume-awareness hamare baked mults (rising/dry) ke saath confirmed.
+3. **Era-decay everywhere else**: gap_dn 4.62→2.32, body_dn 1.78→0.18, round_near 0.32→0.03 — exp163 ka lesson nature level pe bhi confirm.
+4. **Koi binary edge nahi** — sab 50-58% pos band me, distribution hi signal hai.
+
+**BLOCK-FIT VERDICT (honest)**: jo blocks nature ke top behaviours ke hain, wo ALREADY BAKED hain (gap_dn mult 2.0, doji mult 2.0, round_near mult 2.5, vol rising/dry mults, sweep family closed exp95/96/108). Nature study ne hamare existing blocks ko 10y distributions se VALIDATE kiya — naya bake qualify nahi hua (rule: official window net up + dd not worse). ZERO bakes.
+
+**Pani-analogy ka jawab**: block pani jaisa fit hota hai par container badalta hai (era-decay) — isliye har block ka era-tag mandatory (exp163 standard).
+
+**Files**: harness/nature164.py, harness/data/nature164_results.json. Baseline UNTOUCHED: 26t +5598.75/69.2%/−17.19, 119 tests.
