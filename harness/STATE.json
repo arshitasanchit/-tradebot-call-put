@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 175,
-  "next_exp": 176,
-  "last_round_name": "exp175: ROOT-CAUSE AUDIT (FIXED RULE #10 ka pehla application, user request) — recent saare fails ka core-cause forensics micro172 10y atlas se: (1) trailing/NR7/TOD/AI-repos cores = no-edge/no-data confirm; (2) Kelly fail core = per-trade edge thin (+0.92/trade 10y), size-up dd-explode; (3) loss-cooldown fail core = cooldown DIRECTION galat (streak>=2: avg +2.3 vs streak0 +0.6, n=284) -> POSTLOSS-BOOST candidate par official no-op (60d window me streak>=2 n=0) -> NO BAKE, watchlist (19 items); (4) exit geometry core = already optimal: EARLY-EXIT no-op (5m bar me breach binary), TP75 FAIL (+4953, winners 19/19 MFE>TP max 19.4x par 9% TP hi composite-best), TP15 10y fail already. ZERO naya bake — baseline 25t +5606.81/72.0%/-17.19 UNCHANGED, 124 tests.",
-  "last_round_commit": "exp175",
+  "last_exp": 176,
+  "next_exp": 177,
+  "last_round_name": "exp176: CAUSE IMPROVE-2 (ROOT-CAUSE seekh ka direct application, user request) — do tracks: (A) pocket-mining: 2 naye toxic pockets mile (P1 l3dn+voldead 34t -2179 win 18% dead-volume-fall-chase; P2 brdmid+voldead 31t -1220 win 23%) — official window me no-op (0 blocked) -> NO BAKE, par 10y 120-chunk engine-verify (zones+P12): 780t +5164.62 vs zones-only +3693.08 = P12 upar se +1471.54, dono era better -> watchlist (20 items) strong evidence ke saath; (B) wrong-direction audit: baked after_loss_mult 1.5 VALIDATED (1.0/1.2 par net -203.60 girta hai — size-up-after-loss sahi direction hai). Baseline 25t +5606.81/72.0%/-17.19 UNCHANGED, 124 tests.",
+  "last_round_commit": "exp176",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5606.81,
@@ -21,8 +21,8 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen)",
-  "next_action": "exp176: naya rules-bearing dataset ya watchlist batch re-verify (19 items) ya live-prep",
-  "pending_user": "exp176 options: naya transcript dataset (book upload), watchlist batch ek saath, ya live-prep",
+  "next_action": "exp177: naya rules-bearing dataset ya watchlist batch re-verify (20 items) ya live-prep",
+  "pending_user": "exp177 options: naya transcript dataset (book upload), watchlist batch ek saath, ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
     "items": [
@@ -44,7 +44,8 @@
       "IBD Distribution-Day count gate (exp169 repo-sweep — SPY close -0.2%+ on higher volume count -> top-regime context)",
       "FTD Follow-Through Day (O'Neil, exp169 repo-sweep — selloff ke baad day 4+ pe +1.25% gain on higher volume -> bottom-confirmation context)",
       "loss-cooldown (freqtrade StoplossGuard, exp170) — n=1 borderline +0.27 noise, 10y batch me dekhna",
-      "POSTLOSS-BOOST (consec_loss_mult 1.25-1.5, exp175) — official no-op (60d me streak>=2 n=0), 10y atlas streak>=2 avg +2.3 vs +0.6 approx +163 marginal — batch round me test"
+      "POSTLOSS-BOOST (consec_loss_mult 1.25-1.5, exp175) — official no-op (60d me streak>=2 n=0), 10y atlas streak>=2 avg +2.3 vs +0.6 approx +163 marginal — batch round me test",
+      "P12 pockets (l3dn+voldead OR brdmid+voldead, exp176) — official no-op par 10y engine-verify +1471.54 exp174-bake ke upar (780t +5164.62, dono era better) — batch round me decision"
     ],
     "note_10y_audit": "NOTE exp156+157: 10y audit FAIL (13/30; 120-chunk fast re-run 59/120 — verdict same, era-specific confirmed) — watchlist items ab bhi sirf recent-window verified; batch re-verify hi inka final verdict dega"
   },

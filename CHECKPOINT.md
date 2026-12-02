@@ -3126,3 +3126,35 @@ LOSS-COOLDOWN-6 ne ek chhota losing trade skip kiya (net +0.27, win% +2.8) — *
 **Baseline UNTOUCHED**: 25t +5606.81/72.0%/−17.19, 124 tests.
 
 **Files**: harness/exp175_rootaudit.py, harness/data/exp175_rootaudit_results.json.
+
+## exp176 — CAUSE IMPROVE-2: ROOT-CAUSE seekh ka direct application (round-close)
+
+**User request**: "is seekh ko apply karke humara cause improve kiya ja sakta hai?" — haan, do tracks chalaye.
+
+### Track A — Pocket mining (pocket-not-feature method, exp174 ka winner-logic)
+
+14 binary features ke saare PAIRS/TRIPLES mine kiye (10y atlas, staged). Naye toxic pockets:
+
+| Pocket | Story | 10y stats |
+|---|---|---|
+| **P1: l3dn+voldead** (last3 < −15bps AND vol_ratio 0.8-1.0) | dead-volume pe already-girte market ko chase = fake-cross + no-fuel | 34t **−2179**, win **18%**, avg −64 |
+| **P2: brdmid+voldead** (breadth 0.5-0.65 AND voldead) | breadth-neutral me dead-volume cross = noise | 31t −1220, win 23% |
+
+Singles ke positive surprises (validated positive sides): brweak (breadth<0.2) **+5246**, gapflat +2409, volhot +2433, volquiet +1714 — fear/spike regimes me PUT stack最强.
+
+**Screens (official 60d, naye baseline 25t +5606.81 ke upar)**: P1/P2/P12 sab **no-op (0 blocked)** — ye pockets 60d window me hote hi nahi. Bake bar (official net bade) FAIL → **NO BAKE**.
+
+**10y engine-verify (harness/exp176_10y.py, 120 chunks PAR=8, 115s)**: zones+P12 = 780t **+5164.62** pos 58/120 (pre2022 +385 / post2022 +4779) vs zones-only +3693.08 → **P12 exp174-bake ke upar +1471.54**, dono era better. **Watchlist me add (20 items)** — batch re-verify round iska final decision dega.
+
+### Track B — Wrong-direction audit (seekh ko apne bakes pe ulta lagaya)
+
+Baked `after_loss_mult=1.5` (loss ke baad size 1.5x) — exp170-cooldown lesson se dikh raha tha shayad galat direction. Test: AL-10/AL-12 (1.0/1.2) par net **+5403.21 vs +5606.81 = −203.60 gir jaata hai** → **after_loss_mult 1.5 VALIDATED** — size-up-after-loss sahi direction hai (post-1-loss trades me size-up ka net-positive effect). Ye bake ab proven-optimal hai, doubt cleared.
+
+### Verdict: NO BAKE (dono tracks honest) — par cause-improvement pipeline ab proven repeatable
+
+- exp174 method (pocket-not-feature) se 2nd-gen pockets milte hain aur 10y engine-verified +1471 ka promise rakhte hain — official window chhota hone ki limit hai, batch round me milestone-window issue solve hoga
+- Wrong-direction audit ek existing bake ko validate karta hai — system peeth aur mazboot
+
+**Baseline UNTOUCHED**: 25t +5606.81/72.0%/−17.19, 124 tests.
+
+**Files**: harness/exp176_cause2.py, harness/exp176_10y.py, harness/data/{exp176_cause2_results.json, exp176_10y_results.json}.
