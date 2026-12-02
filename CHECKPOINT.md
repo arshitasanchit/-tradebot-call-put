@@ -3336,3 +3336,28 @@ Deep proof mila: range_middle 0.5 ka brake problem UNIQUE tha — baaki brakes (
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
 
 **Files**: harness/exp181_learnapply.py, harness/data/exp181_learn_results.json.
+
+## exp182 — ROOT-OF-ROOT AUDIT (cause ka cause... core tak, kuch bhi na bache)
+
+7 families ko 3 ULTIMATE CAUSES me toda, har ek official-baseline quantification ke saath (harness/exp182_rootofroot.py, 25t +5897.63 reproduce):
+
+### U1 — Tail-heavy distribution + TP-cap (roots: dd-explosion 116, no-edge 24, knife/overfit 28)
+- **Top-4 trades = 67.2% of total profit** (4/25 trades = 16% → 67% paisa). Monsters: +1333/+1039/+957/+633.
+- Exit split: **take_profit 3t +3329.15 (avg +1110/trade)** vs **ema_breach 20t +2187.05 (avg +109)**, time_stop 2t +381.
+- Core math: TP 9% winner-upside cap karta hai → size-up/boost sirf losers aur dd scale karta hai, winners ka upside fixed. **Isliye har boost dd-explosion hai — 13 confirms ka mathematical proof.**
+- Cure ka proof: **total losers sirf −79.38** (7 trades, sab ema_breach, avg −11.3) — exp172 ka "97% loss ema_breach bleed" era ab CURED (bakes #33/#34 ne bleed negligible kar di, ema_breach ab net POSITIVE +2187).
+
+### U2 — Timeframe-education mismatch (roots: inverted-lesson 57, wrong-direction 9)
+- Retail videos/books trend/daily-frame sikhate hain; engine 5m SPY intraday mean-reversion hai → inversion structural expected, bug nahi.
+- Right direction pehle se baked: fade/mean-reversion entries, streak/after-loss handling (exp174 core-fix +2889), brakes (exp181 ne prove kiya lo/vol_dry brakes zaroori hain).
+
+### U3 — Window-noise + data-limits (roots: data-NA 34, already-optimal 40)
+- Official 58d window ka delta-noise σ ±300 hai (era history: chhote deltas 11 baar 10y me fail) → knife-edge rule = bake-bar ka 10y-mandatory step.
+- Data-NA (QQQ/DIA/news/sentiment/footprint) = harness environment limit; ek hi lever bacha: **Alpaca 10y validation (user pending)**.
+
+### Verdict: NO BAKE — bhukhar (loss fever) quantified-cured (−79.38 total bleed), koi naya direction passer nahi
+Saare 7 families ke core 3 ultimate causes me converge — koi family aisi nahi jiska root-of-root untested direction de. System core-level par converged hai.
+
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 34 (32 active), 124 tests.**
+
+**Files**: harness/exp182_rootofroot.py, harness/data/exp182_rootofroot.json.
