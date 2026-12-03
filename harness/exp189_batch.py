@@ -22,7 +22,7 @@ WORKER = r'''
 import sys, os, json
 sys.path.insert(0, %(repo)r)
 sys.path.insert(0, os.path.join(%(repo)r, 'harness'))
-from verify84b import bars, naive, fracs_for, EV_DAYS
+from verify84b import bars, naive, fracs_for, EV_DAYS, load_vix_spikes
 from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
 from tradebot.risk import AdaptiveRiskManager, RiskConfig
 from tradebot.broker.paper import PaperBroker
@@ -158,6 +158,10 @@ BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", True))  # BAKE #38 default-ON
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
 BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0
 BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
+# exp214 BRIDGE: FRED VIXCLS prev-day spike (+3pt jump) din pe entries dono-era
+# -17.7bps avg (nature214, n=1662) — bleed-cluster detector #2. Default-off (screen).
+VIX_BLOCK = bool(OV.get("vix_block", False))
+VIX_SPIKE = load_vix_spikes() if VIX_BLOCK else {}
 CRUSH_DAYS = {}
 if (CRUSH_BLOCK or CRUSH_MULT != 1.0) and OV.get("iv_crush_sidecar"):
     try:
@@ -285,6 +289,7 @@ entries_on_crush = 0
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
+entries_on_vix = 0
 lock_until = -1
 bar_i = 0
 peak, equity, max_dd = 10000.0, 10000.0, 0.0
@@ -338,6 +343,9 @@ for bar in bars:
                 if BOOKSCORE_BLOCK and _bs <= -2:
                     entries_on_bs += 1
                     continue
+            if VIX_BLOCK and VIX_SPIKE.get(dy):
+                entries_on_vix += 1
+                continue
             _hm = ts.hour * 60 + ts.minute
             _fw = FADE_WINDOWS.get(dy)
             _in_fade = bool(_fw and _fw[0] <= _hm <= _fw[1])
@@ -366,7 +374,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_gapup=entries_on_gapup,
            entries_on_crush=entries_on_crush,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
-           entries_on_bs=entries_on_bs)
+           entries_on_bs=entries_on_bs,
+           entries_on_vix=entries_on_vix)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))

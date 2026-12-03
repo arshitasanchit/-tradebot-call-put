@@ -1,0 +1,193 @@
+{
+ "exp": 213,
+ "probe": "BRIDGE PROBE #2 \u2014 pre-books weak signals (curl/button) composite",
+ "decision_rule": "bridge EXISTS iff ge2 bucket both-era >= +1.0 dono-era positive (ya le2 <= -1.0 negative), n>=30",
+ "entries": 41112,
+ "root_cause": "entry-moment curls 100% U-ending (cross-up condition) -> D-ending exp172 curls structurally impossible at entry = exp172 curl-block fail ka CORE cause (timing mismatch, not weak edge)",
+ "buckets": {
+  "score_ge2": {
+   "old": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "new": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   }
+  },
+  "score_mid": {
+   "old": {
+    "n": 20538,
+    "mean": -0.0,
+    "pos": 51.8
+   },
+   "new": {
+    "n": 20574,
+    "mean": -0.1,
+    "pos": 51.1
+   },
+   "both": {
+    "n": 41112,
+    "mean": -0.1,
+    "pos": 51.4
+   }
+  },
+  "score_le2": {
+   "old": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "new": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   }
+  }
+ },
+ "indicators": {
+  "curl_DDDD": {
+   "n": 0,
+   "old": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "new": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   }
+  },
+  "curl_DUUD": {
+   "n": 0,
+   "old": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "new": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   }
+  },
+  "push_dn": {
+   "n": 51,
+   "old": {
+    "n": 30,
+    "mean": 2.5,
+    "pos": 50.0
+   },
+   "new": {
+    "n": 21,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 51,
+    "mean": 2.2,
+    "pos": 58.8
+   }
+  },
+  "curl_DDUD": {
+   "n": 0,
+   "old": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "new": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   }
+  },
+  "curl_UDDD": {
+   "n": 0,
+   "old": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "new": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   }
+  },
+  "curl_UUDD": {
+   "n": 0,
+   "old": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "new": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   },
+   "both": {
+    "n": 0,
+    "mean": null,
+    "pos": null
+   }
+  },
+  "wall_up": {
+   "n": 2961,
+   "old": {
+    "n": 1505,
+    "mean": 0.8,
+    "pos": 53.0
+   },
+   "new": {
+    "n": 1456,
+    "mean": -0.4,
+    "pos": 51.4
+   },
+   "both": {
+    "n": 2961,
+    "mean": 0.2,
+    "pos": 52.2
+   }
+  }
+ },
+ "score_hist": {
+  "-1": 2961,
+  "0": 38100,
+  "1": 51
+ }
+}

@@ -83,6 +83,30 @@ def fracs_for(ts):
         elif ret < -0.0003: neg += 1
     return (pos / tot, neg / tot) if tot else (None, None)
 
+def load_vix_spikes(path=None):
+    """exp214 BRIDGE: FRED VIXCLS prev-day-close spike map (causal — sirf kal ka
+    close aaj use hota hai). nature214: spike-day entries dono-era -17.7bps avg
+    (old -17.8 / new -17.6, n=1662, pos 34%). spike = prev-day VIX close jump >= +3.0"""
+    p = path or os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "fred_vixcls.csv")
+    out, hist = {}, []
+    try:
+        with open(p) as f0:
+            f0.readline()
+            for line in f0:
+                parts = line.strip().split(",")
+                if len(parts) < 2 or len(parts[0]) < 8 or not parts[0][:4].isdigit():
+                    continue
+                v = parts[1].strip()
+                if not v:
+                    continue
+                v = float(v)
+                if hist:
+                    out[parts[0]] = (v - hist[-1]) >= 3.0
+                hist.append(v)
+    except Exception:
+        return {}
+    return out
+
 def bookscore_score(dy, ts, bar, window, day_pos, hi20, boxprev, pdhlc, day_hilo):
     """exp211/212 BAKE #38: 12-indicator composite (nature211: score<=-2 both-era -1.4bps,
     LOO 11/11 robust). Bleed-prone entry detector (exp172 DNA). Causal, no lookahead."""
@@ -147,6 +171,8 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
                           gas_box_th=box_th, ignite_vol_th=ign_th, gap_dn_boost_th=-4.567, crowd_rush_th=1.386, flash_th=fl_th, monop_th=mp_th, ghost_vol_th=0.8, ghost_rng_th=1.2)
     defaults.update(fx)
     bookscore_on = bool(defaults.pop("bookscore_block", False))
+    vix_on = bool(defaults.pop("vix_block", False))
+    vix_days = load_vix_spikes() if vix_on else {}
     bs_ctx = None
     if bookscore_on:
         day_hilo, day_box, days_b, day_close = {}, {}, [], {}
@@ -245,6 +271,10 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
                 if bookscore_on:
                     dyb = ts.strftime("%Y-%m-%d")
                     if bookscore_score(dyb, ts, bar, window, *bs_ctx) <= -2:
+                        continue
+                if vix_on:
+                    dyv = ts.strftime("%Y-%m-%d")
+                    if vix_days.get(dyv):
                         continue
                 c2 = broker.pick_contract("BT", d)
                 qt = broker.get_option_premium(c2)

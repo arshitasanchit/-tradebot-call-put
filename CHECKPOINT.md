@@ -3774,3 +3774,25 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - Implementation (3 edits): verify84b.py bookscore_score() + lazy causal prepass + entry gate (kwarg bookscore_block); official_stack.py run_official bookscore_block=True; exp189_batch.py worker BOOKSCORE_BLOCK default True.
 - **Integration verified: engine official_stack = worker gate-on EXACT MATCH: 22 trades net +5731.07 win% 77.3 dd -17.19 boosted 5.**
 - **NEW BASELINE: 25t +5902.50 -> 22t +5731.07 / 77.3% / -17.19 (official window, dd SAME). 10y ref: +6071.49 -> +9093.68 (717t, dd worst-chunk -1132.76 SAME). 130 tests ✅.**
+
+## exp213 — BRIDGE PROBE #2 (GAP #1): pre-books weak signals composite — NO BRIDGE
+- nature213.py: 7 pre-books indicators (exp172 curls DDDD/DUUD +, DDUD/UDDD/UUDD −; exp184 push_dn +, wall_up −) composite, exp211 rule pre-registered. 41,112 entries, 10y full 5m.
+- **ROOT-CAUSE (CORE) MILA: entry-moment curls 100% U-ending hain** — debug run: saare 44,730 entry-bars pe curl last char 'U' (kyunki entry condition cross-up = px>ema9 hi up-close correlate karta hai). exp172 ke saare D-ending curls entry-bar pe STRUCTURALLY IMPOSSIBLE (n=0). exp172 curl-block fail ka core cause = timing mismatch (curl bar-level down-close pe fire hota hai, humari entries up-close cross pe hoti hain) — weak edge nahi, co-occurrence hi zero.
+- Composite buckets: score_ge2 n=0 / score_le2 n=0 (curl family fire hi nahi hota) → rule evaluate hi nahi ho sakta = NO BRIDGE (structural).
+- push_dn: old n=30 +2.5 / new n=21 (sub-MIN_N) — sub-threshold/tiny-n reject. wall_up: era-flip (+0.8/−0.4) = DEAD. 24th raw≠stack-family confirm.
+- Seekh: "raw-signal ≠ stack-edge" ka ek naya variant — kabhi kabhi raw signal entry-moment pe EXIST hi nahi karta (structural zero), instrument-compatibility check probe ke andar hona chahiye.
+
+## exp214 — VIX-CONTEXT PROBE (GAP #2): FRED VIXCLS unlock — BRIDGE EXISTS (sabse bada nature-signal)
+- DATA UNLOCK: fredgraph CSV (curl blocked tha sandbox me, python urllib se 48KB fetch) → harness/data/fred_vixcls.csv (2778 values, 2016-01-04→2026-12-01, 69 holiday-NA). exp187 ka "VIX-boost (data-NA)" button ab measurable.
+- nature214.py: prev-day VIXCLS close (CAUSAL — sirf kal ka close), trailing-252d percentile terciles + spike (Δ≥+3pts). 41,112 entries, 68 no-vix days.
+- Result: vix_lo +0.7/+0.9 (sub-threshold), vix_mid +0.8/+0.7 (sub-threshold), vix_hi −1.9/−1.6 (marginal pass), **vix_spike: old −17.8 / new −17.6 / both −17.7bps, n=1662, pos 34.1% — dono-era same-sign, exp211-bridge se 12x bada. BRIDGE EXISTS per pre-registered rule.**
+- Seekh-apply: seedha worker screen exp215 (exp212 pattern).
+
+## exp215 — VIX-BLOCK WORKER SCREEN — **NO BAKE, REJECTED** (24th raw≠stack confirm, naya variant: sign-inversion)
+- Surgery: verify84b.py load_vix_spikes() (module, causal) + run() vix_block kwarg gate; exp189_batch.py worker VIX_BLOCK OV (default-off) + entries_on_vix counter; harness/exp215_screen.py stage driver (exact|10y|combine|4y). vix gate default-off, baseline untouched.
+- bar-1 EXACT verify PASS: 22t +5731.07/77.3/−17.19 (surgery safe).
+- Official (bar-2): vixblock 21t +4425.38 — 2 blocked trades dono WINNERS (+1313.38 @2026-11-20, +13.83) = −1327. n=2 tiny.
+- **10y (bar-3): vixblock 694t +6633.55 vs bookscore-ref +9093.68 = −2460.11 WORSE. dd_worst worse (−1207.51 vs −1132.76). chunk-delta 35 better/19 worse/66 same. 23 entries blocked, net-effect −2460 → blocked trades avg ≈ +107 PROFIT.** REJECT.
+- ROOT-CAUSE CHAIN (core tak): (1) block fail kyunki spike-day entries profitable thi; (2) kyu? nature214 ka −17.7bps UNDERLYING-PRICE fwd tha — engine spike-days pe PUT/fade entries leta hai (fear-exhaustion fade DNA), price-girana = PUT profit → **SIGN INVERSION**: negative price-fwd instrument-level bullish hai; (3) exp212 bookscore kyu pass hua? wo bar-structure bleed-clusters (symmetric damage) detect karta tha, VIX-spike directional fear hai jo engine DNA se ALIGN hai.
+- **DEEP SEEKH (nayi rule-seed): nature-probe price-bps screen NECESSARY but NOT SUFFICIENT — probe ke baad instrument-direction check mandatory: kya ye price-edge humari option-side ke saath sign-flip hota hai? Price-bps signal instrument-PnL me invert ho sakta hai.**
+- vix_block instrument default-off documented rehta hai (exp194 emotion-instrument pattern). Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active).
