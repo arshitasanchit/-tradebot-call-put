@@ -3651,3 +3651,12 @@ Baseline 10y +3865.50. LOO results:
 - dom 1-5 / mid / 25-31: sab ~0.0 — DEAD.
 - **Closed (documented)**: intraday first-hour H/L (exp201 ORB dead), afternoon/midday zones (tod baked), VIX context (IV family closed + data NA), low-volume filter (vol gates baked), post-shock sizing (emo/gap mults baked), spreads/arb (cross-asset NA), FFT/cycles (noise family), VaR/robustness (methodology — hamare bake-bar ka validation, "fewest trades in most liquid markets" = hamari philosophy se aligned).
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
+
+## exp205 — PDF APPLY P5 (PDF page 201-250: kaufman tail + logical_trader/Fisher + market_cycle/Howard Marks + Bookey-summary) — NO BAKE
+- PDF p201-250 = kaufman tail (portfolio-composition/GA/mean-variance/index) + logical_trader (Fisher ACD system, 135p) + market_wizards tail + Howard Marks (pendulum/cycles) + Bookey-summary Q&A book. 2 testable candidates nature-studied (`harness/nature205.py` -> `harness/data/exp205_nature.json`, 41,112 entries, era-split, causal per exp204 bar-0).
+- **Tested 2**:
+  - Fisher ACD first-hour extremes (60-min ORB): above −0.2/0.1, inside −0.0/−0.1, below 0.2/−0.1 — sab ≤0.3bps, era-flips — DEAD (30-min ORB exp201 + 60-min ACD dono dead = ORB family ab dono windows me closed)
+  - Fisher "never trades the opening": first_hour n=0 — hamare entries j<20-bar minimum se pehle hoti hi nahi — **engine structurally pehle se Fisher rule follow karta hai (validation, no fix needed)**
+- **Closed (documented)**: kaufman portfolio/GA/mean-variance (portfolio-level NA), averaging-into-trade (exp109 sizing), A-up 2x-pivot-range targets + pivot-range stops (exit geometry exp172/173 already-optimal), Howard Marks pendulum/cycles (psychology — sentiment data NA watchlist, emo-gates baked), Bookey Q&A (no quantifiable trigger).
+- Seekh (18th confirm — 4th books-layer): ACD-style opening-range systems index-intraday fade pe kaam nahi karte; books ki "when NOT to trade" rules hamare engine me pehle se built-in hain.
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
