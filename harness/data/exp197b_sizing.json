@@ -1,0 +1,54 @@
+{
+ "official": {
+  "base": {
+   "trades": 25,
+   "net": 5902.5,
+   "dd": -17.19,
+   "boosted": 0,
+   "win": 72.0,
+   "entries_on_blocked": 0,
+   "entries_on_gapup": 0,
+   "entries_on_crush": 0,
+   "entries_in_fade": 0,
+   "fade_blocked": 0
+  },
+  "m05": {
+   "trades": 25,
+   "net": 5895.58,
+   "dd": -17.19,
+   "boosted": 0,
+   "win": 72.0,
+   "entries_on_blocked": 0,
+   "entries_on_gapup": 0,
+   "entries_on_crush": 0,
+   "entries_in_fade": 0,
+   "fade_blocked": 0
+  }
+ },
+ "y10": {
+  "base": {
+   "tag": "e197m05base",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 784,
+   "net": 6071.49,
+   "era": {
+    "pre2022": 1296.06,
+    "post2022": 4775.43
+   },
+   "worst_chunk_dd": -1132.76
+  },
+  "m05": {
+   "tag": "e197m05",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 785,
+   "net": 6989.01,
+   "era": {
+    "pre2022": 1924.85,
+    "post2022": 5064.16
+   },
+   "worst_chunk_dd": -1132.76
+  }
+ }
+}

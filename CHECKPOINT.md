@@ -3576,3 +3576,10 @@ Baseline 10y +3865.50. LOO results:
 - **Screen** (worker gate `iv_crush_block` default-off, official EXACT +5902.50 no-op proof): official 1 crush-day entry blocked = WINNER kata −13.83; 10y continuous 758t +7948.72 (+1877!) dono-era positive — **PAR 4y chunk-audit ne trap pakda**: chunk-sum −363.64, sirf 4/10 chunks improved (bar-9 FAIL), 1 blocked entry ne −680 ka winner-chain kata. Continuous-run gains = balance-cascade artifact, trajectory-fragile.
 - **Seekh (FIXED)**: block-gate candidates me continuous-10y +N cascade-gains AKELA evidence KABHI nahi — bar-6 (official) + bar-9 (4y chunks) dono zaroori; cascade-gains chunk/official views me survive nahi karte to reject. 13th raw-signal≠stack-edge confirm.
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49 EXACT re-proven; 130 tests.
+
+## exp197b — IV-CRUSH SIZING (cause→improvement conversion attempt) — NO BAKE
+- Block fail ke baad cause ka dusra jawab try kiya: **half-size** (`iv_crush_mult 0.5`, default-off).
+- Official −6.92 (bar-6 FAIL) | 10y continuous +917.5 dono-era positive | 4y chunk-audit: **−200.23, 3/10 improved** (bar-9 FAIL) — 2026-02-13 me −339 winner-chain (wahi cascade-trap).
+- **Core-proof (exp174 pattern-b)**: crush-day direct edge ~1bps — actionable threshold se neeche; block aur sizing dono ke continuous-10y gains = balance-cascade artifact. **IV-context family CLOSED** (nature + block + sizing — teeno tested, teeno reject).
+- Naya FIXED seekh double-proof: continuous-10y cascade-gain akela evidence kabhi bake nahi.
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 130 tests.
