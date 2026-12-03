@@ -3818,3 +3818,12 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - Layer-2 seekh ka verdict: bake #38 ab direction-proven + day-type-proven — "water takes shape" state ka direct proof: system pehle se dono nayi layers ke hisaab se optimally fitted hai (blocked set me na koi direction-mixing, na koi day-type-mixing, na koi winner cut).
 - Improvement na milna bhi result hai: 2-layer test ne 3 galat-refinement paths (call-sparing, day-exemption, size-change) evidence-se band kiye. Layers ab FUTURE probes ke mandatory steps (exp218+ pe apply honge; CHECKPOINT rule already fixed exp215/216 me).
 - Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active). No code change (sirf log-analysis).
+
+## exp218 — DXY + OIL UNLOCK (exp187 ke 2 data-NA buttons) — NO BRIDGE, dono CLOSED
+- Data unlock (FRED, VIX-method): DTWEXBGS broad dollar (2968 vals) + DCOILWTICO WTI (2975 vals) → harness/data/fred_dxy.csv, fred_wti.csv. (DCOILWTICI 404 tha, sahi ID DCOILWTICO.)
+- nature218.py: prev-day causal (bar-0), trailing-252d terciles + move-spikes (DXY ≥1.0%, WTI ≥2.5%). 41,112 entries, pre-registered rule exp211/214.
+- Result: DXY sab buckets flat (|both| ≤0.5, dxy_spike era-flip −0.6/+0.4) = pure noise. Oil terciles ~0; oil_spike old −4.5 / new −0.8 — same-sign par dono-era bar FAIL (new sub-threshold) + 5x decay = dying signal, NOT actionable.
+- **Verdict: NO BRIDGE — exp187 ke 3 data-NA buttons me se 2 (DXY, commodities) ab measured-closed. Bacha sirf retail-sentiment (exp194 emotion-instrument default-off, data pending).**
+- Seekh: data-NA unlock ka full pipeline ab PROVEN repeatable (VIX → DXY/oil): fetch → causal probe → pre-registered rule → direction-layer agar bridge mile. 2 me se 2 unlock "kuch nahi" nikla = data ki kami thi, edge ki kami nahi — exp187 ka "direction ki kami nahi, data ki kami hai" claim ab quantified.
+- Bridge-audit note (user order): root-cause→bridge coverage exp1-217 audit complete, open items STATE me documented (watchlist-batch ~12 items + sentiment-data + curl-architecture + stoprun-unprobed).
+- Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active).
