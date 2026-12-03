@@ -3718,3 +3718,18 @@ Baseline 10y +3865.50. LOO results:
 - Closed-documented (prior evidence): Turtle/Donchian proximity (exp209 pb_depth + exp201 darvas box), 110-day channel (box family exp201/203), CPR/percent-risk + timid/bold (exp109), R-multiple expectancy (= bake bar methodology), trend-only (exp187 reject), hammer/harami (candle 6x), holding rule (exp172/173), techno-funda (fundamental NA), Douglas zone (emo-gates), Covel portfolio/tactical-macro (NA/tables).
 - **PDF APPLY PROGRAM COMPLETE: 494/494 pages, 10 chunks (exp201-210), ~411k entries total, 23 candidate-tests (all era-flip ya sub-threshold), 23rd raw!=stack confirm. Program verdict documented: 22 books ka koi bhi raw book-signal humare entry-moment pe >=1bps causal edge nahi deta — stack-edge (EMA9xVWAP fade + gates + mults) hi edge hai. Program band, watchlist items (Dec-seasonality multi-season recheck, 3C/base-count, sentiment feeds) concept_watchlist_10y batch rule ke under re-test ke liye documented.**
 - NO BAKE. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
+
+## exp211 — BRIDGE FEASIBILITY PROBE (PDF-apply fails ka cause-ka-cause test)
+- Root-cause chain: L1 symptom (sab book-signals era-flip/sub-threshold) -> L2 (signals past-bar describe karte hain, predict nahi) -> L3 (stack entry-moment pe structure already soakh) -> L4 CORE QUESTION: kya 12 same-sign sub-threshold signals ek COMMON FACTOR hain? (bridge possible?) ya independent noise? (lever dead forever?)
+- Pre-registered rule: bridge EXISTS iff composite score>=+2 bucket dono-era mean >= +1.0bps dono-era positive (ya mirror <= -1.0 negative), n>=30.
+- 12 indicators (sab causal, exact replication exp201/202/207/208/209 se): POS false_brk/jan/dow_mon/q2/box_brk; NEG rsi_lo/rsi_hi/q4/dow_tue/cam_H3/pb_mid/pct_lo.
+- RESULT (harness/nature211.py, 40,782 entries):
+  | bucket | old | new | both | n |
+  |---|---|---|---|---|
+  | score>=+2 | +0.7 | +1.2 | **+1.0** | 7917 |
+  | mid | -0.1 | -0.3 | -0.2 | 30229 |
+  | score<=-2 | **-1.9** | **-1.0** | **-1.4** | 2636 |
+- **VERDICT: BRIDGE EXISTS — dono side pre-registered rule PASS.** Hypothesis A confirm: 12 weak signals ek common market-state factor share karte hain (calendar-context + bar-exhaustion cluster). Individual 0.3-0.9bps -> composite +1.0/−1.4bps. Ye poore books-program (exp201-210, 23 candidates) ka pehla >=1bps causal signal hai.
+- Caveats documented: (1) 12-of-60+ buckets selection = hypothesis status, abhi bake NAHI — official worker screen (bake-bar steps) mandatory; (2) calendar day-constants = effective clusters days hain, entries nahi; (3) negative side (−1.4 dono-era, n=2636 = 6.5% entries) blocking-use ke liye stronger/cleaner hai vs +1.0 boost (knife-edge family, exp197 winner-cut risk).
+- Next: exp212 = official worker screen — bookscore_block gate (score<=-2 block) default-off, EXACT verify pehle, phir official + 10y.
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
