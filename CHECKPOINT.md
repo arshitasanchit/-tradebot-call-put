@@ -3677,3 +3677,16 @@ Baseline 10y +3865.50. LOO results:
 - **Closed (documented)**: opening-print breakout (gap gates baked), multiple-pivot hot zones (confluence = knife-edge family; PDL dead), morning star/harami (candle family 6x dead), trail-SL (exit already-optimal), 10%-capital-per-trade (sizing exp109), bear-trap (false_brk sub-threshold exp201), Dogs-of-Dow/CAPM/diversification (portfolio NA), behavioral finance (emo-gates baked).
 - Seekh (20th confirm — 6th books-layer): pivot_boss ka CORE trade (Camarilla reversal) bhi index-intraday fade pe sub-threshold — S/R-level family (PDL, camarilla, value-area) ab 3x proven dead on our entries; fade ki asli level = EMA9×VWAP (baked), static overnight levels nahi.
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
+
+## exp208 — PDF APPLY P8 (PDF pages 351-400: random_walk-tail + stock_investing_individuals + stock_market_genius)
+- Map: Malkiel tail (asset-class tables 1926-2017, index-funds, retirement, "avid reader of financial pages"), stock_investing_individuals (intrinsic value, red-herring prospectus, AGM/annual-report research, sector caps, valuation bands — India fundamental), Greenblatt stock_market_genius (spinoffs, rights offerings 36%-takeup neglect, recaps, merger securities, restructuring — special situations exp200 vision note).
+- Nature-tested (harness/nature208.py, 41,112 entries, causal — calendar variables lookahead-free by construction):
+  | candidate | old | new | both | verdict |
+  |---|---|---|---|---|
+  | jan (Malkiel Jan effect) | +0.4 (n1620) | +0.9 (n1658) | +0.7 (n3278) | dono-era positive par delta vs rest ~0.8bps sub-threshold — direction Malkiel-confirm, no screen (exp174/197b) |
+  | dow_mon | +0.3 (n3885) | +1.4 (n3806) | +0.9 (n7691) | era-inconsistent (old me fri 0.4 > mon) — knife-edge family, no screen |
+  | dow_tue | -0.8 (n4350) | -0.5 (n4397) | -0.7 (n8747) | dono-era negative par delta ~0.5bps sub-threshold |
+  | dow_wed/thu/fri | ~0.0 | ~-0.4/0.0 | ~0.0 | DEAD |
+- Closed-documented (no test): index-funds/buy-and-hold (universe NA + intraday engine), asset-allocation/retirement tables (portfolio NA), intrinsic-value/AGM/red-herring research (single-stock NA), 40%-sector cap + concentrated portfolio (sizing exp109), averaging (exp109), "don't sell on small moves" hold-forever (exit geometry exp172/173), Greenblatt spinoffs/rights/recaps/merger-securities/restructurings (event-driven single-stock NA-on-index), bargain-neglect (universe NA), P/E bands (fundamental NA).
+- Seekh: **21st raw-signal != stack-edge confirm (books-layer 7th)**. January effect direction sahi (Malkiel ka pakka calendar anomaly bhi humare entry-moment pe 0.8bps hi deta hai — seasonality family ab fully closed: Q1-Q4 + Dec + Jan). Weekday family first formal test — Mon best par era-inconsistent, Tue dono-era negative sub-threshold — dow family closed sub-threshold.
+- NO BAKE. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).

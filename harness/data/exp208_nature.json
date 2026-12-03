@@ -1,0 +1,127 @@
+{
+ "exp": 208,
+ "chunk": "PDF p351-400 random_walk-tail + stock_investing_individuals + stock_market_genius",
+ "entries": 41112,
+ "entry": "EMA9 pullback-cross causal j>=20 fwd12 same-day bps",
+ "buckets": {
+  "jan": {
+   "old": {
+    "n": 1620,
+    "mean": 0.4,
+    "pos": 52.4
+   },
+   "new": {
+    "n": 1658,
+    "mean": 0.9,
+    "pos": 53.7
+   },
+   "both": {
+    "n": 3278,
+    "mean": 0.7,
+    "pos": 53.1
+   }
+  },
+  "rest": {
+   "old": {
+    "n": 18918,
+    "mean": -0.1,
+    "pos": 51.7
+   },
+   "new": {
+    "n": 18916,
+    "mean": -0.1,
+    "pos": 50.9
+   },
+   "both": {
+    "n": 37834,
+    "mean": -0.1,
+    "pos": 51.3
+   }
+  },
+  "dow_mon": {
+   "old": {
+    "n": 3885,
+    "mean": 0.3,
+    "pos": 52.2
+   },
+   "new": {
+    "n": 3806,
+    "mean": 1.4,
+    "pos": 52.2
+   },
+   "both": {
+    "n": 7691,
+    "mean": 0.9,
+    "pos": 52.2
+   }
+  },
+  "dow_tue": {
+   "old": {
+    "n": 4350,
+    "mean": -0.8,
+    "pos": 49.4
+   },
+   "new": {
+    "n": 4397,
+    "mean": -0.5,
+    "pos": 50.0
+   },
+   "both": {
+    "n": 8747,
+    "mean": -0.7,
+    "pos": 49.7
+   }
+  },
+  "dow_wed": {
+   "old": {
+    "n": 4287,
+    "mean": 0.1,
+    "pos": 52.4
+   },
+   "new": {
+    "n": 4306,
+    "mean": -0.4,
+    "pos": 50.4
+   },
+   "both": {
+    "n": 8593,
+    "mean": -0.1,
+    "pos": 51.4
+   }
+  },
+  "dow_thu": {
+   "old": {
+    "n": 4337,
+    "mean": -0.2,
+    "pos": 52.2
+   },
+   "new": {
+    "n": 4146,
+    "mean": -0.2,
+    "pos": 51.7
+   },
+   "both": {
+    "n": 8483,
+    "mean": -0.2,
+    "pos": 52.0
+   }
+  },
+  "dow_fri": {
+   "old": {
+    "n": 3679,
+    "mean": 0.4,
+    "pos": 52.9
+   },
+   "new": {
+    "n": 3919,
+    "mean": -0.4,
+    "pos": 51.3
+   },
+   "both": {
+    "n": 7598,
+    "mean": -0.0,
+    "pos": 52.1
+   }
+  }
+ }
+}
