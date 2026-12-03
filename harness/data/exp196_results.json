@@ -1,0 +1,41 @@
+{
+ "experiment": "exp196 PREHIGH-BREAK-FADE stack-test (exp195 ka parked candidate)",
+ "method": "sidecar 720 fade-events (10y causal, pre-market context) + worker fade-window gate (block/call_block/boost modes, default-off)",
+ "baseline": {
+  "ten_y": 6071.49,
+  "trades": 784,
+  "worst_dd": -1132.76,
+  "official": "25t +5902.50 EXACT no-op (official window me fade-windows me ZERO engine entries)"
+ },
+ "teny_results": {
+  "boost15": {
+   "net": 5966.35,
+   "delta": -105.14,
+   "trades": 774,
+   "verdict": "FAIL \u2014 Kelly lesson 12th confirm (thin-edge size-up cascade)"
+  },
+  "boost20": {
+   "net": 5909.85,
+   "delta": -161.64,
+   "trades": 773,
+   "verdict": "FAIL \u2014 worse"
+  },
+  "block": {
+   "net": 6243.58,
+   "delta": 172.09,
+   "trades": 758,
+   "era_pre": 1789,
+   "era_post": 4455,
+   "verdict": "10y better + dd same + official no-op, PAR era-dependent: pre +493 / post -320 \u2014 both-era-better bar FAIL"
+  },
+  "call_block": {
+   "net": 6071.49,
+   "delta": 0.0,
+   "trades": 784,
+   "verdict": "EXACT no-op \u2014 engine ke fade-window entries SAB ALREADY PUT (4th hum=market confirm)"
+  }
+ },
+ "verdict": "NO BAKE \u2014 block mode 10y +172 deta hai par both-era-better bar fail (post-era -320) + n=26 chhota + window-params (6 bars) family-robustness untested.",
+ "seekh": "BIG SEEKH: call_block EXACT no-op \u2014 fade zone (failed pre-high breakout) me engine ki saari entries pehle se PUT hain. Matlab mean-reversion engine ne pre-market fade context ko KHUD absorb kar liya \u2014 direction sahi bina is signal ke. Buttons\u2192controllers\u2192emotions\u2192ab pre-market context: 4th hum=market confirm. Boost = zeher (12th Kelly confirm). Block era-dependent hai (pre-2022 ka effect) \u2014 regime-conditional candidate watchlist pe, par ye overfit-knife-edge territory hai.",
+ "rules": "Bake bar unchanged (official no-harm + 10y better + dd same + both-era better). Rule #10/#11 lagu."
+}

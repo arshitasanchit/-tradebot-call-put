@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 195,
- "next_exp": 196,
- "last_round_name": "exp195 PRE-MARKET ILM (Alpaca keys LIVE verify + 10y full-day fetch 462k bars pre-market included): ILM pre-low claim INVERTED (day-low sirf 0.4-0.5%), pre-high breakouts ZERO continuation, naya era-stable candidate PREHIGH-BREAK-FADE (-5..-7bps dono era) — exp196 stack-test parked (chunk rebuild with pre-market needed). FRED key bhi live. 130 tests.",
- "last_round_commit": "exp195",
+ "last_exp": 196,
+ "next_exp": 197,
+ "last_round_name": "exp196 PREHIGH-BREAK-FADE stack-test (sidecar 720 events, 4 modes): official EXACT no-op (fade windows me zero official entries); 10y — boost FAIL (Kelly 12th), block +172 par era-dependent (pre +493/post -320, both-era bar FAIL), call_block EXACT no-op = engine fade-zone entries SAB PUT already (4th hum=market confirm). NO BAKE. 130 tests.",
+ "last_round_commit": "exp196",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5902.5,
