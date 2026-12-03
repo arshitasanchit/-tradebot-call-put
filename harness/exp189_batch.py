@@ -1,0 +1,351 @@
+"""exp189 BATCH ROUND — teeno streams (seekh A-to-Z, cause-ka-cause, watchlist) ek saath.
+
+Part-B (divergence root-cause): official + 10y me prev-crash blocked days pe
+  baseline trades ka PnL profile — divergence ka asli reason quantify.
+Part-C (watchlist batch): W1 loss-cooldown 6/12, W2 POSTLOSS-BOOST (consec 1.25/1.5),
+  W3 P12 pockets official, W4 IBD Distribution-Day gate (block), W5 FTD boost.
+Part-A (10y re-verify): gate-bakes ka leave-one-out (10 variants) + era-carrier table.
+
+Sab 120-chunk PAR=8 resume-safe (/tmp/exp189/*_%03d.json). Baseline EXACT gate.
+"""
+import os, sys, json, glob, time, re, subprocess
+from concurrent.futures import ThreadPoolExecutor
+from collections import defaultdict
+
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAR = 8
+OUT = "/tmp/exp189"
+os.makedirs(OUT, exist_ok=True)
+JOBS = [p for p in sorted(glob.glob("/tmp/era163_*.csv")) if "bj" not in p]
+
+WORKER = r'''
+import sys, os, json
+sys.path.insert(0, %(repo)r)
+sys.path.insert(0, os.path.join(%(repo)r, 'harness'))
+from verify84b import bars, naive, fracs_for, EV_DAYS
+from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+from tradebot.risk import AdaptiveRiskManager, RiskConfig
+from tradebot.broker.paper import PaperBroker
+from official_stack import BASE, RX
+
+OV = json.loads(os.environ.get("EXP189_OVERRIDES", "{}"))
+
+d = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
+         tp_pct=9.0, time_stop_bars=18, rsi_block_hi=75.0, rsi_block_lo=25.0,
+         block_sweep_fades=True, event_days=EV_DAYS,
+         dead_zone_vap=0.15, high_vol_range_pct=0.011, round_dist_atr=0.5,
+         stop_loss_pct=27.0, block_call_after=13.5, min_truth_score=3,
+         gamma_expiry_weekdays=(4,), tight_cross_sep=0.092,
+         gas_box_th=3.434, ignite_vol_th=1.235, gap_dn_boost_th=-4.567,
+         crowd_rush_th=1.386, flash_th=1.986, monop_th=0.0,
+         ghost_vol_th=0.8, ghost_rng_th=1.2,
+         entry_vol_dead_zone=(0.8, 1.0), entry_gap_dip_zone=(-0.5, -0.2))
+for k, v in OV.get("fx", {}).items():
+    d[k] = v
+cfg = SmartExitConfig(**{**d, **BASE})
+s = SmartExitStrategy(cfg)
+
+
+class P12(SmartExitStrategy):
+    def entry_signal(self, bars):
+        dd = super().entry_signal(bars)
+        if dd is None:
+            return dd
+        closed = bars[:-1]
+        if len(closed) < 4:
+            return dd
+        l3 = (closed[-1].close / closed[-4].close - 1.0) * 10000
+        vols = [b.volume for b in closed[-13:-1]]
+        vr = closed[-1].volume / (sum(vols) / len(vols)) if vols and sum(vols) else 0.0
+        bp = getattr(self, "breadth_pos_frac", 0.5) or 0.5
+        vd = 0.8 <= vr < 1.0
+        if vd and l3 < -15 and OV.get("pocket_mode") in ("p1", "p12"):
+            return None
+        if vd and 0.5 <= bp < 0.65 and OV.get("pocket_mode") in ("p2", "p12"):
+            return None
+        return dd
+
+
+if OV.get("pocket_mode"):
+    s = P12(cfg)
+
+RISK_KW = dict(adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
+               after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
+               vol_dry_mult=0.5, or_break_mult=1.5, range_middle_mult=1.0,
+               chop_mult=1.25, bos_mult=1.5, breadth_strong_mult=1.25,
+               dead_zone_mult=1.5, high_vol_mult=1.1,
+               gas_ignite_mult=2.0, flash_sale_mult=2.0,
+               monopoly_mult=1.0, ghost_mult=1.0, **RX)
+RISK_KW.update(OV.get("risk", {}))
+
+BOOST_SET = set(OV.get("boost_days", []))
+BOOST_MULT = float(OV.get("boost_mult", 1.0))
+
+if BOOST_SET:
+    class BoostRisk(AdaptiveRiskManager):
+        day_tag = None
+
+        def position_size(self, premium, balance=None):
+            base = super().position_size(premium, balance=balance)
+            if self.day_tag in BOOST_SET:
+                return max(1, int(base * BOOST_MULT))
+            return base
+    risk = BoostRisk(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
+else:
+    risk = AdaptiveRiskManager(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
+
+# day-level context (causal): daily close/vol from 5m bars, dd_count rolling 25 CLOSED days
+day_stats = {}
+days_seq = []
+for bar in bars:
+    ts = naive(bar.timestamp)
+    dy = ts.strftime("%%Y-%%m-%%d")
+    if dy not in day_stats:
+        day_stats[dy] = dict(close=bar.close, vol=0.0)
+        days_seq.append(dy)
+    day_stats[dy]["close"] = bar.close
+    day_stats[dy]["vol"] += bar.volume
+prev_close = None
+prev_vol = None
+dd_hist = []
+for dy in days_seq:
+    st = day_stats[dy]
+    if prev_close:
+        chg = (st["close"] / prev_close - 1.0) * 100.0
+        hi_vol = prev_vol is not None and st["vol"] > prev_vol
+        st["chg"] = chg
+        dd_hist.append(1 if (chg <= -0.2 and hi_vol) else 0)
+        st["dd_count"] = sum(dd_hist[-25:])
+        st["hi_vol"] = hi_vol
+    prev_close, prev_vol = st["close"], st["vol"]
+
+DD_GATE = OV.get("dd_gate")  # truthy = block entries in selloff state
+BLOCKED = set()
+BOOST_FTD = set()
+if DD_GATE or OV.get("ftd"):
+    selloff_seen = False
+    for i, dy in enumerate(days_seq):
+        st = day_stats[dy]
+        if st.get("dd_count", 0) >= 5:
+            selloff_seen = True
+        if "chg" not in st:
+            continue
+        if DD_GATE and selloff_seen:
+            BLOCKED.add(dy)
+        if OV.get("ftd") and selloff_seen and st["chg"] >= 1.25 and st["hi_vol"]:
+            for j in range(1, 6):
+                if i + j < len(days_seq):
+                    BOOST_FTD.add(days_seq[i + j])
+            selloff_seen = False
+
+if BOOST_SET:
+    BOOST_FTD |= BOOST_SET
+
+COOLDOWN = int(OV.get("cooldown_loss", 0))
+
+broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT")
+window, day = [], None
+trades, trade_log, boosted = [], [], 0
+entries_on_blocked = 0
+lock_until = -1
+bar_i = 0
+peak, equity, max_dd = 10000.0, 10000.0, 0.0
+for bar in bars:
+    ts = naive(bar.timestamp)
+    bar_i += 1
+    dy = ts.strftime("%%Y-%%m-%%d")
+    if day != ts.date():
+        day = ts.date()
+        risk.day_tag = dy
+        risk.reset_day()
+    window.append(bar)
+    broker.feed_bars(window)
+    pos = broker.open_position()
+    if pos:
+        q = broker.get_option_premium(pos.contract)
+        reason = s.should_exit(pos, window, q.premium)
+        if reason:
+            res = broker.sell_option(pos.contract, pos.qty)
+            if res.filled:
+                pnl = (res.premium - pos.entry_premium) * 100 * res.qty
+                risk.record_trade_close(pnl)
+                equity += pnl
+                peak = max(peak, equity)
+                max_dd = min(max_dd, (equity - peak) / peak * 100)
+                trades.append(pnl)
+                trade_log.append(dict(ts=dy, pnl=round(pnl, 2)))
+                if COOLDOWN and pnl < 0:
+                    lock_until = max(lock_until, bar_i + COOLDOWN)
+    else:
+        blocked_now = (DD_GATE and dy in BLOCKED)
+        if COOLDOWN and bar_i <= lock_until:
+            continue
+        pf, nf = fracs_for(bar.timestamp)
+        s.breadth_pos_frac = pf
+        s.breadth_neg_frac = nf
+        dd = s.entry_signal(window)
+        if dd and risk.can_enter():
+            if blocked_now:
+                entries_on_blocked += 1
+                continue
+            c2 = broker.pick_contract("BT", dd)
+            qt = broker.get_option_premium(c2)
+            qty = int(risk.position_size(qt.premium, balance=broker.balance))
+            if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
+                if dy in BOOST_FTD:
+                    boosted += 1
+w = sum(1 for t in trades if t > 0)
+out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100, 2),
+           boosted=boosted, win=round(100.0 * w / max(len(trades), 1), 1),
+           entries_on_blocked=entries_on_blocked)
+if OV.get("log_trades"):
+    out["trade_log"] = trade_log
+print("EXP189R:" + json.dumps(out))
+''' % dict(repo=REPO)
+
+
+def chunk_start(p):
+    with open(p) as f:
+        f.readline()
+        return f.readline().split(",")[0][:10]
+
+
+def parse_out(p):
+    for line in p.stdout.splitlines():
+        if line.startswith("EXP189R:"):
+            return json.loads(line[8:])
+    return None
+
+
+def run_local(label, over, log_trades=False):
+    env = dict(os.environ, EXP189_OVERRIDES=json.dumps({**over, "log_trades": log_trades}))
+    p = subprocess.run([sys.executable, "-c", WORKER], capture_output=True, text=True,
+                       env=env, cwd=REPO)
+    r = parse_out(p)
+    if r is None:
+        print(f"{label} WORKER-FAIL:", p.stdout[-200:], p.stderr[-300:], flush=True)
+        return None
+    print(f"{label}: {r['trades']}t net {r['net']:+.2f} win {r['win']}% dd {r['dd']} boosted {r['boosted']}", flush=True)
+    return r
+
+
+PROGRESS = {}
+
+
+def save_progress():
+    json.dump(PROGRESS, open(f"{OUT}/progress.json", "w"), indent=1)
+
+
+def run_10y(tag, over, par=PAR):
+    def run_chunk(i, csv_path):
+        out = f"{OUT}/{tag}_%03d.json" % i
+        if os.path.exists(out):
+            return json.load(open(out))
+        bj = glob.glob("/tmp/era163_bj_%03d.json" % i)
+        env = dict(os.environ, EXP189_OVERRIDES=json.dumps(over),
+                   HARNESS_SPY_CSV=csv_path, HARNESS_BREADTH_JSON=bj[0] if bj else "")
+        p = subprocess.run([sys.executable, "-c", WORKER], capture_output=True, text=True,
+                           env=env, cwd=REPO)
+        r = parse_out(p)
+        if r is None:
+            return None
+        r["start"] = chunk_start(csv_path)
+        json.dump(r, open(out, "w"))
+        return r
+
+    t0 = time.time()
+    res, errs = [], []
+    with ThreadPoolExecutor(max_workers=par) as ex:
+        futs = {ex.submit(run_chunk, i, c): i for i, c in enumerate(JOBS)}
+        for f in futs:
+            i = futs[f]
+            r = f.result()
+            (res.append(r) if r else errs.append(i))
+    rows = [r for r in res if r]
+    tot = sum(r["net"] for r in rows)
+    tr = sum(r["trades"] for r in rows)
+    era = {"pre2022": round(sum(r["net"] for r in rows if r["start"] < "2022-01-01"), 2),
+           "post2022": round(sum(r["net"] for r in rows if r["start"] >= "2022-01-01"), 2)}
+    worst = min((r["dd"] for r in rows), default=0.0)
+    out = dict(tag=tag, chunks=len(rows), errors=len(errs), trades=tr, net=round(tot, 2),
+               era=era, worst_chunk_dd=worst)
+    print(f"[{tag}] {len(rows)}/120 {tr}t net {tot:+.2f} era pre {era['pre2022']:+.0f} post {era['post2022']:+.0f} worstDD {worst} errors {len(errs)}", flush=True)
+    json.dump(out, open(f"{OUT}/y10_{tag}.json", "w"), indent=1)
+    PROGRESS[f"y10_{tag}"] = out
+    save_progress()
+    return out
+
+
+if __name__ == "__main__":
+    t0 = time.time()
+    print("=== STAGE 0: BASELINE EXACT CHECK ===", flush=True)
+    base = run_local("BASE", {})
+    if not base or abs(base["net"] - 5897.63) > 1.0:
+        print("BASELINE MISMATCH — STOP", flush=True)
+        sys.exit(1)
+    PROGRESS["baseline"] = base
+    save_progress()
+
+    print("=== STAGE B: DIVERGENCE FORENSICS ===", flush=True)
+    base_log = run_local("BASE-LOG", {}, log_trades=True)
+    vix = json.load(open("/tmp/exp188/VIX_10y.json"))
+    from datetime import datetime, timezone
+    vix_chg, prev_c = {}, None
+    for t, o, h, l, c in vix:
+        dy = datetime.fromtimestamp(t, tz=timezone.utc).strftime("%Y-%m-%d")
+        if prev_c:
+            vix_chg[dy] = (c / prev_c - 1.0) * 100.0
+        prev_c = c
+    prev_crash_days = {d for d, v in vix_chg.items() if v <= -3.941}
+    removed = [t for t in base_log["trade_log"] if t["ts"] in prev_crash_days]
+    div = dict(removed_n=len(removed), removed_net=round(sum(t["pnl"] for t in removed), 2),
+               removed_win=round(100.0 * sum(1 for t in removed if t["pnl"] > 0) / max(len(removed), 1), 1))
+    by_year = defaultdict(lambda: [0, 0.0])
+    for t in removed:
+        y = t["ts"][:4]
+        by_year[y][0] += 1
+        by_year[y][1] += t["pnl"]
+    div["removed_by_year"] = {y: [n, round(s, 2)] for y, (n, s) in sorted(by_year.items())}
+    print("DIVERGENCE:", json.dumps(div), flush=True)
+    json.dump(div, open(f"{OUT}/divergence.json", "w"), indent=1)
+    PROGRESS["divergence"] = div
+    save_progress()
+
+    print("=== STAGE C: WATCHLIST OFFICIAL SCREENS ===", flush=True)
+    screens = {}
+    screens["W1_cooldown6"] = run_local("W1-COOLDOWN-6", {"cooldown_loss": 6})
+    screens["W1_cooldown12"] = run_local("W1-COOLDOWN-12", {"cooldown_loss": 12})
+    screens["W2_consec125"] = run_local("W2-CONSEC-1.25", {"risk": {"consec_loss_mult": 1.25}})
+    screens["W2_consec150"] = run_local("W2-CONSEC-1.5", {"risk": {"consec_loss_mult": 1.5}})
+    screens["W3_p12"] = run_local("W3-P12", {"pocket_mode": "p12"})
+    screens["W4_dd_gate_block"] = run_local("W4-DDGATE-BLOCK", {"dd_gate": "block"})
+    screens["W5_ftd_boost"] = run_local("W5-FTD-BOOST", {"ftd": True, "boost_mult": 1.5})
+    json.dump(screens, open(f"{OUT}/screens.json", "w"), indent=1)
+    PROGRESS["screens"] = {k: {kk: v[kk] for kk in ("trades", "net", "dd")} for k, v in screens.items() if v}
+    save_progress()
+
+    print("=== STAGE C2: 10y FOR OPEN WATCHLIST ITEMS ===", flush=True)
+    run_10y("consec125", {"risk": {"consec_loss_mult": 1.25}})
+    run_10y("consec150", {"risk": {"consec_loss_mult": 1.5}})
+    run_10y("cooldown6", {"cooldown_loss": 6})
+    run_10y("p12", {"pocket_mode": "p12"})
+    run_10y("ddgate_block", {"dd_gate": "block"})
+    run_10y("ftd_boost", {"ftd": True, "boost_mult": 1.5})
+
+    print("=== STAGE A: GATE-BAKES LEAVE-ONE-OUT 10y ===", flush=True)
+    GATE_LOO = [
+        ("loo_block_sweep", {"block_sweep_fades": False}),
+        ("loo_block_call_after", {"block_call_after": 0.0}),
+        ("loo_dead_zone", {"dead_zone_vap": 0.0}),
+        ("loo_high_vol", {"high_vol_range_pct": 0.0}),
+        ("loo_entry_vol_dead", {"entry_vol_dead_zone": ()}),
+        ("loo_gap_dip", {"entry_gap_dip_zone": ()}),
+        ("loo_tight_cross", {"tight_cross_sep": 0.0}),
+        ("loo_gamma_fri", {"gamma_expiry_weekdays": ()}),
+        ("loo_event_days", {"event_days": ()}),
+        ("loo_round_dist", {"round_dist_atr": 0.0}),
+    ]
+    for tag, fx in GATE_LOO:
+        run_10y(tag, {"fx": fx})
+
+    print(f"EXP189 BATCH DONE in {time.time()-t0:.0f}s", flush=True)

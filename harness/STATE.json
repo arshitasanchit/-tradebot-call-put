@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 188,
- "next_exp": 189,
- "last_round_name": "exp188 DATA-UNLOCK \u2014 Yahoo chart API keyless mila, 5 external series 10y daily download (DXY/OIL/GOLD/TNX/VIX), 3 data-NA buttons unlock. God's-eye join (1738 trades): poison bucket VIX-crash-day (avg -62.22, win 19.4%). Same-day block 10y +13796 tha par LOOK-AHEAD pakda gaya (close 4:15pm vs entries 9:30-15:45) \u2014 causal prev-day block 10y robust plateau (+7888/+6084/+6955 vs baseline +3865, dono eras up, dd better) PAR official window me WORSE (19t +5096.84 vs +5897.63, -800.76) \u2014 bake bar fail, NO BAKE. blocked_days mechanism engine me parked (default off, EXACT baseline no-op verified, 4 naye tests, 128 total pass). 4 boost screens bhi fail (17th-20th confirm).",
- "last_round_commit": "exp188",
+ "last_exp": 189,
+ "next_exp": 190,
+ "last_round_name": "exp189 TRIPLE-COMPLETE \u2014 (B) divergence root-cause: official window ke prev-crash trades WINNERS the (+684.70, 66.7% win), poison era-dependent \u2014 VIX block ka cause-ka-cause CLOSE. (C) watchlist batch 7 items: P12 pockets BAKE #35 (10y +5430.90, dono eras up, official EXACT no-op), loss-cooldown/POSTLOSS-BOOST/DD-gate/FTD sab CLOSED with 10y proof. (A) 10y gate-bake LOO: block_call_after/entry_vol_dead/gap_dip massive carriers, tight_cross+gamma_fri removal-candidates (official check pending exp190). 130 tests. Baseline UNTOUCHED.",
+ "last_round_commit": "exp189",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5897.63,
@@ -11,9 +11,9 @@
   "max_dd": -17.19,
   "max_dd_note": "dd harness-units me hai (percent x 100, poori journey ka convention). exp179 bake #34 (range_middle_mult 0.5->1.0) se baseline upgrade: 25t +5606.81/72.0 -> 25t +5897.63/72.0, dd -17.19 SAME. 10y confirm: +3693.08 -> +3865.50 (+172.42).",
   "trades": 25,
-  "bakes_total": 34,
-  "bakes_active": 32,
-  "tests_pass": 124,
+  "bakes_total": 35,
+  "bakes_active": 33,
+  "tests_pass": 130,
   "expected_output_line": "official_stack: 25 trades net +5897.63 win% 72.0 dd -17.19 boosted 6",
   "window": "SPY 5m 2026-09-04 .. 2026-11-25 (58 trading days, 4505 bars, canonical \u2014 repo me committed)",
   "baseline_change_note": "exp179 bake #34 (range_middle_mult 0.5->1.0, exp115 seekh ka reconciliation \u2014 deep re-audit me mila): net +290.82 bada, dd SAME, 10y +172.42 confirm (post2022 +225, pre2022 -53)."
@@ -21,7 +21,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py",
- "next_action": "exp189 options: causal external-factor family deep-dive (prev-day DXY/TNX/GOLD blocks + official window disagreement ka reason), ya watchlist batch, ya live-prep",
+ "next_action": "exp190: bake-removal candidates ka official+10y check (tight_cross_sep, gamma_expiry_weekdays) \u2014 bake-removal bar: 10y bada AND official same/better",
  "pending_user": "exp188 report dekho; bolo agla kya kare \u2014 external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -39,15 +39,16 @@
    "H1 (watchlist se)",
    "sanity (watchlist se)",
    "cycle-timing gate (Kaufman Ch11, exp143 note \u2014 no clean trigger, stat-power insufficient 58d)",
-   "10y re-verify: SAARE 32 bakes ek saath (13 boost-bakes ka leave-one-out era163 me done; baaki bake types bhi cover karna)",
+   "10y re-verify DONE (exp189: 10 gate-bakes LOO \u2014 block_call_after/entry_vol_dead/gap_dip massive carriers; tight_cross/gamma_fri removal-candidates exp190 ke liye)",
    "2022+ era sub-audit: kaunse bakes recent-era carriers hai (era159 results ke saath merge)",
    "IBD Distribution-Day count gate (exp169 repo-sweep \u2014 SPY close -0.2%+ on higher volume count -> top-regime context)",
    "FTD Follow-Through Day (O'Neil, exp169 repo-sweep \u2014 selloff ke baad day 4+ pe +1.25% gain on higher volume -> bottom-confirmation context)",
-   "loss-cooldown (freqtrade StoplossGuard, exp170) \u2014 n=1 borderline +0.27 noise, 10y batch me dekhna",
-   "POSTLOSS-BOOST (consec_loss_mult 1.25-1.5, exp175) \u2014 official no-op (60d me streak>=2 n=0), 10y atlas streak>=2 avg +2.3 vs +0.6 approx +163 marginal \u2014 batch round me test",
-   "P12 pockets (l3dn+voldead OR brdmid+voldead, exp176) \u2014 official no-op par 10y engine-verify +1471.54 exp174-bake ke upar (780t +5164.62, dono era better) \u2014 batch round me decision",
-   "VIX prev-crash causal block (exp188 \u2014 10y +6084 robust par official -800 divergence, parked)",
-   "blocked_days mechanism (exp188 \u2014 default-off parked, causal external day-sets ke liye ready)"
+   "loss-cooldown CLOSED (exp189: 10y -272, no-edge)",
+   "POSTLOSS-BOOST CLOSED (exp189: 10y consec1.25 -92 / 1.5 -200, no-edge)",
+   "P12 pockets BAKED #35 (exp189: 10y +5430.90 dono eras up, dd better, official EXACT no-op \u2014 pocket_block default ON)",
+   "VIX prev-crash block CLOSED (exp189 root-cause: official-window prev-crash trades WINNERS +684.70 \u2014 poison era-dependent, current regime inverted)",
+   "blocked_days mechanism DONE (parked infra, tested)",
+   "bake-removal candidates (exp189 LOO): tight_cross_sep (+634 10y bina), gamma_expiry_weekdays (+222) \u2014 exp190 me official+10y removal-bar check"
   ],
   "note_10y_audit": "NOTE exp156+157: 10y audit FAIL (13/30; 120-chunk fast re-run 59/120 \u2014 verdict same, era-specific confirmed) \u2014 watchlist items ab bhi sirf recent-window verified; batch re-verify hi inka final verdict dega"
  },
@@ -83,5 +84,6 @@
  "note_exp184": "exp184 BUTTON-MAP: controllers ke 3 buttons quantified (4531 bars). Market-order button (PUSH): PUSH-DN ke baad next-bar P(up)=60% (n=40) \u2014 taker-exhaustion fade, mean-reversion button-level proof; PUSH-UP no continuation. Limit-wall button (WALL wicks): WALL-UP (buy push absorbed) -> next down lean 47.6%, wall jeeta. Stop-cascade button (STOPRUN 2211 bars): P(up) 48.6/51.2% = near-zero continuation \u2014 breakouts fake (inverted lessons button-level confirm). QUIET = coin flip 50.5%. NO BAKE \u2014 sab edges existing baked engine/mean-reversion ke andar, tiny-n family. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp185": "exp185 BUTTON-EYE: button-aware engine screens. E1 DIR-GATE: 21/25 entries blocked -> 4t +1139 = OPPORTUNITY DESTROYED (exp106 ALIGN precedent \u2014 engine entries QUIET/pullback moments pe hote hain, buttons extreme bars pe; hard gate dono ko alag rakh deta). E2 ALIGN-BOOST 1.25: +4663.55 FAIL (Kelly cascade). E3 BOTH: +200 FAIL. NO BAKE. Seekh: button-map observation tool hai, trade-gate nahi \u2014 engine ka apna pullback-cross timing buttons se pehle-sahi hai. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp186": "exp186 CONTROLLER-ALIGN: button kis ke haath me + us par respond test. Stage-A instrument: monsters (top-4=67% paisa) me se 3/4 CALM-state entries se aate hain (hot avg +175.9 vs calm avg +283.1) \u2014 real controller (stretch/vol-clustering) ke saath hamara pullback-cross entry-button PEHLE SE ALIGNED hai. C1 HOT-BOOST-125: FAIL (+3492.04, dd -39.62 EXPLODE, trades 25->18) = 14th dd-explosion confirm \u2014 hot moments pe size-up disaster. NO BAKE: respond-to-button ka sahi roop already baked (calm me full size, hot me brake: dead_zone/high_vol/vol_dry). Hum=market proven instrument-level. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
- "note_exp187": "exp187 DOT-MAP: 12 external buttons ka poora chain (START->CONNECT->PROXY->STATUS). 6 BAKED (gap, breadth, event_days, session-tod, HFT-buttons, gamma-friday), 3 data-NA (DXY, commodities, retail-sentiment), 2 tested-reject (VIX-boost dd-explode, multi-day-trend inverted), 1 quantified abhi: OPEX-week boost FAIL (+4406.38, dd -21.77, 15th dd-explosion confirm). Har MEASURABLE button pe baked response hai; baaki 3 data-pipeline (Alpaca 10y/FRED) ke wait me. NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34."
+ "note_exp187": "exp187 DOT-MAP: 12 external buttons ka poora chain (START->CONNECT->PROXY->STATUS). 6 BAKED (gap, breadth, event_days, session-tod, HFT-buttons, gamma-friday), 3 data-NA (DXY, commodities, retail-sentiment), 2 tested-reject (VIX-boost dd-explode, multi-day-trend inverted), 1 quantified abhi: OPEX-week boost FAIL (+4406.38, dd -21.77, 15th dd-explosion confirm). Har MEASURABLE button pe baked response hai; baaki 3 data-pipeline (Alpaca 10y/FRED) ke wait me. NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
+ "bakes_note": "bake #35: pocket_block (P12 pockets: voldead+l3dn / voldead+brdmid) \u2014 official EXACT no-op, 10y +5430.90 dono eras up, dd better"
 }

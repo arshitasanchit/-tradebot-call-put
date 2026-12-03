@@ -23,6 +23,7 @@ class SmartExitConfig(ConfluenceConfig):
     block_sweep_fades: bool = False
     event_days: tuple = ()
     blocked_days: tuple = ()
+    pocket_block: bool = True
     dead_zone_vap: float = 0.0
     high_vol_range_pct: float = 0.0
     round_dist_atr: float = 0.0
@@ -197,6 +198,17 @@ class SmartExitStrategy(ConfluenceStrategy):
         direction = super().entry_signal(bars)
         if direction is None:
             return None
+        if self.config.pocket_block and len(bars) >= 5:
+            closed = bars[:-1]
+            l3 = (closed[-1].close / closed[-4].close - 1.0) * 10000
+            vols = [b.volume for b in closed[-13:-1]]
+            vr = closed[-1].volume / (sum(vols) / len(vols)) if vols and sum(vols) else 0.0
+            bp = self.breadth_pos_frac if self.breadth_pos_frac is not None else 0.5
+            vd = 0.8 <= vr < 1.0
+            if vd and l3 < -15:
+                return None
+            if vd and 0.5 <= bp < 0.65:
+                return None
         if (self.config.entry_vol_dead_zone and self.config.entry_gap_dip_zone
                 and self._entry_toxic_block(bars)):
             return None

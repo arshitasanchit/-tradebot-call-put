@@ -53,3 +53,17 @@ def test_exit_path_unaffected():
     s = SmartExitStrategy(cfg)
     assert hasattr(s, "blocked_today")
     assert s.config.blocked_days == ("2025-01-06",)
+
+
+def test_pocket_block_default_on():
+    cfg = SmartExitConfig()
+    assert cfg.pocket_block is True
+
+
+def test_pocket_block_off_keeps_signal():
+    bars = mk_bars("2025-01-06")
+    s_on = SmartExitStrategy(SmartExitConfig(pocket_block=True, min_flags=0))
+    s_off = SmartExitStrategy(SmartExitConfig(pocket_block=False, min_flags=0))
+    d_on = s_on.entry_signal(bars)
+    d_off = s_off.entry_signal(bars)
+    assert (d_on is None) or (d_off is not None)

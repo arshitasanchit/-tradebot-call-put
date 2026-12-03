@@ -3514,3 +3514,34 @@ Prev-crash block (15 din blocked): 19t **+5096.84** vs baseline +5897.63 = **-80
 - Verdict: **NO BAKE, baseline UNTOUCHED: 25t +5897.63 / 72.0% / -17.19, bakes 34 (32 active), 128 tests.**
 
 **Files**: harness/exp188_dataunlock.py, harness/exp188_10y.py, tests/test_exp188_blocked_days.py, harness/data/exp188_{results,stageA,stageB}.json, harness/data/vix_10y_chg.json.gz.
+
+---
+
+## exp189 — TRIPLE-COMPLETE (seekh A-to-Z + cause-ka-cause + watchlist, ek saath)
+
+### Part B: divergence ka CAUSE-KA-CAUSE (CLOSE)
+exp188 ke VIX prev-crash block divergence ka core mila: official window (2026 Sep-Nov) me prev-crash days pe engine ke sirf 6 trades the — **net +684.70, win 66.7% (WINNERS)**. Block unhe hatata — isliye official worse. Poison purane eras ka hai (era-dependence): 10y edge real, current regime inverted. **Bake bar ne sahi roka. Item CLOSE with root cause.**
+
+### Part C: watchlist batch (7 items, sab 10y proof ke saath)
+| Item | Official | 10y | Verdict |
+|---|---|---|---|
+| loss-cooldown 6 | +5898.45 no-op | +3593.29 (−272) | CLOSED no-edge |
+| loss-cooldown 12 | +4666.57 FAIL | — | CLOSED |
+| POSTLOSS-BOOST 1.25 | EXACT no-op | +3772.85 (−92) | CLOSED |
+| POSTLOSS-BOOST 1.5 | EXACT no-op | +3665.05 (−200) | CLOSED |
+| **P12 pockets** | **EXACT no-op (harmless)** | **+5430.90 (+1565), pre2022 +479 FLIP, dd better** | **BAKE #35** |
+| IBD DD-gate block | 5t +1543.24 (opportunity destroyed) | post2022 WORSE −754 | CLOSED era-inverted |
+| FTD boost | EXACT | EXACT (FTD din entries hi nahi) | CLOSED no-edge |
+
+**BAKE #35: pocket_block (default ON)** — voldead(0.8-1.0) + l3dn(<-15bps) ya voldead + breadth-mid(0.5-0.65) pe entry block. Official EXACT +5897.63/72.0/-17.19 (window me pockets nahi), 10y +5430.90 dono eras up, worst-chunk dd −1378.75 → −1132.76.
+
+### Part A: 10y gate-bake leave-one-out (re-verify complete)
+Baseline 10y +3865.50. LOO results:
+- **Massive carriers**: block_call_after 13.5 (LOO → −800.86, dd −5663.74!), entry_vol_dead_zone (LOO → +886.65), entry_gap_dip_zone (LOO → +886.65)
+- **Moderate carriers**: block_sweep_fades (−390), dead_zone_vap (−142)
+- **Neutral 10y**: high_vol_range (−3.5), event_days (+12), round_dist_atr (−2.6)
+- **Removal candidates**: tight_cross_sep (bina +634), gamma_expiry_weekdays (bina +222) — exp190 me official check ke saath removal-bar lagega
+
+**Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 35 (33 active), 130 tests.**
+
+**Files**: harness/exp189_batch.py, tests/test_exp188_blocked_days.py (+pocket tests), tradebot/smart_exit.py (pocket_block), harness/data/exp189_{results,progress,divergence}.json.
