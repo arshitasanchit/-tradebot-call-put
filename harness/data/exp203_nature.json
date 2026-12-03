@@ -1,0 +1,140 @@
+{
+ "_comment": "exp203 PDF-P3 nature: kaufman seasonality + band z-score vs engine entry-moment fwd12 bps, era-split 2022",
+ "entries_scored": 41110,
+ "q1": {
+  "old": {
+   "n": 4911,
+   "mean": -0.0,
+   "pos": 52.4
+  },
+  "new": {
+   "n": 5073,
+   "mean": 0.3,
+   "pos": 51.5
+  },
+  "both": {
+   "n": 9984,
+   "mean": 0.1,
+   "pos": 51.9
+  }
+ },
+ "q2": {
+  "old": {
+   "n": 5095,
+   "mean": 0.6,
+   "pos": 52.5
+  },
+  "new": {
+   "n": 5157,
+   "mean": 0.1,
+   "pos": 52.0
+  },
+  "both": {
+   "n": 10252,
+   "mean": 0.4,
+   "pos": 52.2
+  }
+ },
+ "q3": {
+  "old": {
+   "n": 5069,
+   "mean": 0.1,
+   "pos": 52.0
+  },
+  "new": {
+   "n": 5412,
+   "mean": 0.0,
+   "pos": 50.9
+  },
+  "both": {
+   "n": 10481,
+   "mean": 0.1,
+   "pos": 51.4
+  }
+ },
+ "q4": {
+  "old": {
+   "n": 5461,
+   "mean": -0.8,
+   "pos": 50.5
+  },
+  "new": {
+   "n": 4932,
+   "mean": -0.8,
+   "pos": 50.0
+  },
+  "both": {
+   "n": 10393,
+   "mean": -0.8,
+   "pos": 50.2
+  }
+ },
+ "yearend": {
+  "old": {
+   "n": 1994,
+   "mean": -1.5,
+   "pos": 49.3
+  },
+  "new": {
+   "n": 1421,
+   "mean": -0.7,
+   "pos": 50.8
+  },
+  "both": {
+   "n": 3415,
+   "mean": -1.2,
+   "pos": 50.0
+  }
+ },
+ "z_lo": {
+  "old": {
+   "n": 0,
+   "mean": null,
+   "pos": null
+  },
+  "new": {
+   "n": 0,
+   "mean": null,
+   "pos": null
+  },
+  "both": {
+   "n": 0,
+   "mean": null,
+   "pos": null
+  }
+ },
+ "z_hi": {
+  "old": {
+   "n": 392,
+   "mean": -1.0,
+   "pos": 53.6
+  },
+  "new": {
+   "n": 393,
+   "mean": 1.5,
+   "pos": 56.0
+  },
+  "both": {
+   "n": 785,
+   "mean": 0.3,
+   "pos": 54.8
+  }
+ },
+ "z_mid": {
+  "old": {
+   "n": 20144,
+   "mean": -0.0,
+   "pos": 51.8
+  },
+  "new": {
+   "n": 20181,
+   "mean": -0.1,
+   "pos": 51.0
+  },
+  "both": {
+   "n": 40325,
+   "mean": -0.1,
+   "pos": 51.4
+  }
+ }
+}

@@ -3635,3 +3635,12 @@ Baseline 10y +3865.50. LOO results:
 - **Closed (already-baked/proven, no test)**: grimes swing-far pullback (P2-audit dd-explode reject), failure-pullback first-trade (crook/sweep baked + exp201 false_brk sub-threshold), partial profits/fixed-fractional/stop-structure (exp109/172/173 already-optimal), breakout-pay-up (vol_rising baked + exp184 stoprun continuation≈0), market_wizards psychology (emo-gates baked).
 - **Seekh (15th confirm — 2nd books-layer)**: index (SPY) pe single-stock book rules (darvas year-range) NA hote hain; baaki momentum/zone rules directionally sahi par edge 0.2-0.4bps = stack already soak chuka.
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
+
+## exp203 — PDF APPLY P3 (PDF page 101-150: grimes tail + kaufman p13-500) — NO BAKE
+- PDF p101-150 = grimes appendix/glossary/pairs + kaufman_systems_methods ka bada chunk (book pages ~13-500: Dow, triangles, P&F, swing-index, MA systems, RSI Wilder, bands, seasonality). 2 testable candidates engine entry-moment pe nature-studied (`harness/nature203.py` -> `harness/data/exp203_nature.json`, 41,110 entries, era-split, MIN_N=30).
+- **Tested 2 — dono sub-threshold/dead**:
+  - Kaufman seasonality: **Q4 −0.8/−0.8 dono-era negative; Dec year-end −1.5/−0.7 (both −1.2bps)** — sabse strong book-derived signal ab tak, par exp174/197b core-proof threshold (~1bps = not actionable) ke aas-paas; block/sizing-gate banta to exp197/197b jaisa winner-cut/cascade risk — borderline-sub-threshold, no screen
+  - Kaufman band z-score (SMA50/std50): z_hi −1.0/+1.5 era-flip, z_lo 0 entries (pullback-cross kabhi 2σ neeche nahi) — DEAD
+- **Closed (documented, no test)**: RSI Wilder 70/30-too-close (exp201 sub-threshold), daily MA-cross (dot-map multi-day trend reject), Dow theory (P2-audit robustness-revert), triangles/P&F/swing-index/price-channel (box family dead exp202), vol-targeting (vol gates baked + IV-crush closed), regression/ARIMA (system-building methods, entry-rule NA), fixed-fractional (exp109), grimes pairs (cross-asset data NA).
+- **Seekh (16th confirm — 3rd books-layer)**: encyclopedia-level system rules bhi 1-1.2bps se upar nahi jaate; December-weakness ek documented observation hai (future multi-season data me re-check watchlist).
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
