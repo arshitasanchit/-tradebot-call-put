@@ -3669,3 +3669,11 @@ Baseline 10y +3865.50. LOO results:
 - **Closed (documented)**: Minervini VCP/stage-2/25-100%-prior-move (single-stock daily = exp202 NA-on-index family), 1.25-2.5% risk/10% stop/limits (exp109/169), breakeven/trailing (exp172/173 already-optimal), CANSLIM fundamentals/fund-ownership (NA intraday index), follow-through-day (dot-map multi-day trend reject), value-area/POC/VAH entries (VWAP in engine entries + z-score dead exp203), double-distribution day-types (session-end classification lookahead-prone, tod baked).
 - Seekh (19th confirm — 5th books-layer): pivot_boss ke bar-anatomy rules (wick 35%, outside reversal) bhi engine entries pe dead — candle-anatomy family ab 6x proven non-predictive.
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
+
+## exp207 — PDF APPLY P7 (PDF page 301-350: pivot_boss rest + price_action + random_walk) — NO BAKE
+- PDF p301-350 = pivot_boss rest (Camarilla L3/H3 reversal trades, opening prints, pivot hot zones, appendix) + price_action_trading_simple (morning star/harami/trail-SL/capital rules) + random_walk (CAPM/bubbles/bear-trap/Dogs-of-Dow/behavioral). 1 testable candidate nature-studied (`harness/nature207.py` -> `harness/data/exp207_nature.json`, 41,102 entries, era-split, causal).
+- **Tested 1 — sub-threshold/dead**:
+  - Camarilla L3/H3 reversal zones (prev-day H/L/C se, 10bps proximity): near_L3 0.6/−1.0 era-flip DEAD; near_H3 −0.4/−0.4 dono-era negative par delta sirf ~0.4bps (direction pivot-resistance logic se align, magnitude threshold ~1bps se aadha) — sub-threshold reject
+- **Closed (documented)**: opening-print breakout (gap gates baked), multiple-pivot hot zones (confluence = knife-edge family; PDL dead), morning star/harami (candle family 6x dead), trail-SL (exit already-optimal), 10%-capital-per-trade (sizing exp109), bear-trap (false_brk sub-threshold exp201), Dogs-of-Dow/CAPM/diversification (portfolio NA), behavioral finance (emo-gates baked).
+- Seekh (20th confirm — 6th books-layer): pivot_boss ka CORE trade (Camarilla reversal) bhi index-intraday fade pe sub-threshold — S/R-level family (PDL, camarilla, value-area) ab 3x proven dead on our entries; fade ki asli level = EMA9×VWAP (baked), static overnight levels nahi.
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
