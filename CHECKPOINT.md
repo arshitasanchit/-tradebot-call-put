@@ -3611,3 +3611,16 @@ Baseline 10y +3865.50. LOO results:
 - Section A = exp200 VISION diagram-learnings (22/22 books). Section B = per-book full pages (22 books, book-header + stats).
 - Output: 494 PDF pages, 1.97MB. Regenerate kabhi bhi: `python3 harness/book_pdf_report.py`.
 - Baseline UNTOUCHED; 130 tests.
+
+## exp201 — PDF APPLY P1 (PDF page 1-50: aziz + candle_bible + Gujral charts + darvas start) — NO BAKE
+- PDF ke first 50 pages = cover + vision section + aziz (75p) + candle_bible (168p) + charts_book/Gujral (459p) + darvas start. Har testable learning engine entry-moment (EMA9 pullback-cross, fwd12 bps, 39,519 entries, era-split 2022, MIN_N=30) pe nature-studied (`harness/nature201.py` -> `harness/data/exp201_nature.json`).
+- **Tested 7 candidates — SAB sub-threshold/dead**:
+  - aziz ORB context (above/inside/below first-30min range): |Δ| ≤ 0.5bps, era-flip — DEAD
+  - candle_bible engulfing (bull): −0.5 old / 0.0 new — DEAD; inside-bar: 0.5/−0.2 era-flip — DEAD
+  - candle_bible false-breakout: 1.0/0.2 both-era positive par sirf ~0.7bps delta — **exp174 core-proof threshold (~1bps actionable) ke neeche** — sub-threshold reject, no screen
+  - Gujral MACD-hist tick: 0.4/−0.0 era-flip — DEAD
+  - Gujral RSI extremes (≤30: −0.7/−1.7; ≥70: −1.1/−0.2 dono-era negative): delta ~1.3bps — threshold ke neeche, block-gate banta to winner-cut risk (exp197 seekh) — sub-threshold reject
+  - darvas intraday box-break: ±0.0 — DEAD
+- **Closed (already-baked, no test needed)**: Gujral 2%-rule sizing (exp109 family), 20%-dd limit (exp169 breaker never triggers), volume-confirm (vol_ratio baked), candle_bible one-timeframe (engine design), darvas box-continuation (exp184: stop-run continuation ≈ zero, 13+ inverted lessons).
+- **Seekh (14th confirm)**: BOOK-derived raw signals bhi stack-edge nahi dete — "raw-signal ≠ stack-edge" ab books-layer pe bhi proven. Books ki asli value context/psychology me hai (jo engine me already baked), indicator-level signals me nahi.
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
