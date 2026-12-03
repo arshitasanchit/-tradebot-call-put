@@ -3796,3 +3796,17 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - ROOT-CAUSE CHAIN (core tak): (1) block fail kyunki spike-day entries profitable thi; (2) kyu? nature214 ka −17.7bps UNDERLYING-PRICE fwd tha — engine spike-days pe PUT/fade entries leta hai (fear-exhaustion fade DNA), price-girana = PUT profit → **SIGN INVERSION**: negative price-fwd instrument-level bullish hai; (3) exp212 bookscore kyu pass hua? wo bar-structure bleed-clusters (symmetric damage) detect karta tha, VIX-spike directional fear hai jo engine DNA se ALIGN hai.
 - **DEEP SEEKH (nayi rule-seed): nature-probe price-bps screen NECESSARY but NOT SUFFICIENT — probe ke baad instrument-direction check mandatory: kya ye price-edge humari option-side ke saath sign-flip hota hai? Price-bps signal instrument-PnL me invert ho sakta hai.**
 - vix_block instrument default-off documented rehta hai (exp194 emotion-instrument pattern). Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active).
+
+## exp216 — SEEKH-APPLY: instrument-direction check (exp215 ki nayi rule ka application) — SIGN-INVERSION CONFIRMED, boost REJECT
+- Application of exp215 seekh ("post-probe instrument-direction check mandatory"): worker trade_log me `side` field add (open_side = dd.value at buy; log-only, default behavior unchanged). 10y bslog run (120 chunks, log_trades) EXACT match +9093.68 / 717t — surgery safe.
+- **DIRECTION SPLIT (10y, VIX spike-days vs normal):**
+  | split | n | net | avg | win% |
+  |---|---|---|---|---|
+  | spike-days (100% PUT) | 22 | +6218.07 | +282.64 | 59.1 |
+  | normal days | 695 | +2875.55 | +4.14 | 34.4 |
+  | spike-CALL | 0 | — | — | engine pehle se direction-aware (calls n=0) |
+- **CONFIRM: 10y ke 68% profit sirf 22 spike-day PUT trades se** — avg 22x normal trade. exp215 ka sign-inversion seekh instrument-level pe PROVEN: negative price-fwd = PUT bullish, engine ka fade-DNA + risk-layer ye alignment pehle se karta hai.
+- vix_call_block = structural no-op (spike-days pe calls exist hi nahi) — koi improvement possible nahi us side.
+- **vix_put_boost screens (dono REJECT):** 1.5x → +6891.77 (−2202 vs ref), 1.25x → +6847.46 (−2246). Monotonic harm, era damage post +5484→+3058, dd same. Boost family 16th confirm + "already-optimal" family: risk-layer position_size spike-day PUTs pe pehle se tuned hai (avg +282 designed edge) — artificial qty inflation risk-cascade todta hai (700 vs 717 trades, 17 downstream trades kate).
+- Seekh-apply verdict: exp215 ki seekh POORI tarah apply ho gayi — (1) rule instrument-level confirm hua, (2) ek candidate (call-block) structural no-op nikla, (3) doosra (put-boost) 10y me reject. VIX spike signal ka poora decision-tree ab closed: block ❌ (exp215) | call-block no-op | put-boost ❌ (exp216). Signal khud engine ka DESIGNED profit hai — chhedna hi nuksan.
+- Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active).

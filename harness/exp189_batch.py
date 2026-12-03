@@ -161,7 +161,9 @@ BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
 # exp214 BRIDGE: FRED VIXCLS prev-day spike (+3pt jump) din pe entries dono-era
 # -17.7bps avg (nature214, n=1662) — bleed-cluster detector #2. Default-off (screen).
 VIX_BLOCK = bool(OV.get("vix_block", False))
-VIX_SPIKE = load_vix_spikes() if VIX_BLOCK else {}
+VIX_PUT_MULT = float(OV.get("vix_put_mult", 1.0))
+VIX_ON = VIX_BLOCK or VIX_PUT_MULT != 1.0
+VIX_SPIKE = load_vix_spikes() if VIX_ON else {}
 CRUSH_DAYS = {}
 if (CRUSH_BLOCK or CRUSH_MULT != 1.0) and OV.get("iv_crush_sidecar"):
     try:
@@ -283,6 +285,7 @@ COOLDOWN = int(OV.get("cooldown_loss", 0))
 broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT")
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
+open_side = None
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
@@ -316,7 +319,7 @@ for bar in bars:
                 peak = max(peak, equity)
                 max_dd = min(max_dd, (equity - peak) / peak * 100)
                 trades.append(pnl)
-                trade_log.append(dict(ts=dy, pnl=round(pnl, 2)))
+                trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side))
                 if COOLDOWN and pnl < 0:
                     lock_until = max(lock_until, bar_i + COOLDOWN)
     else:
@@ -364,7 +367,10 @@ for bar in bars:
                 qty = max(1, int(qty * CRUSH_MULT))
             if _bs_ge2 and BOOKSCORE_MULT != 1.0 and qty > 0:
                 qty = max(1, int(qty * BOOKSCORE_MULT))
+            if VIX_SPIKE.get(dy) and dd.value == "put" and VIX_PUT_MULT != 1.0 and qty > 0:
+                qty = max(1, int(qty * VIX_PUT_MULT))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
+                open_side = dd.value
                 if dy in BOOST_FTD:
                     boosted += 1
 w = sum(1 for t in trades if t > 0)
