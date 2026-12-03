@@ -3604,3 +3604,10 @@ Baseline 10y +3865.50. LOO results:
 - **Cross-book seekh**: diagram-rules baked engine se pehle se aligned (CPR-pullback=EMA9×VWAP pullback-cross; VCP=vol gates; fade-headline/exhaustion-gap=emo/fade families). Minervini context-rule ("pattern utna achha jitna uska trend context") = 13x "raw-signal ≠ stack-edge" ka independent book-proof.
 - **Naya book-derived candidate (watchlist)**: 3C-cheat / base-count lifecycle nature-study (late-stage bases 3-5 = fade zone) — proxy buildable humare data se.
 - NO BAKE (observation/documentation round — koi gate candidate screen nahi hua). Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 130 tests.
+
+## exp200b — FULL PAGE-LEARNINGS PDF (user order: har page + har diagram ek PDF me, kuch skip nahi)
+- `harness/book_pdf_report.py` (reportlab canvas, fast) -> `harness/data/book_pages/PAGE_LEARNINGS_FULL.pdf`
+- **6371/6371 pages covered** — har page ka entry: heading + rule-sentences (12 tak) + numbers + candle/chart/table/image flags + (scanned pages) OCR excerpt + blank/no-text marks. Koi page skip nahi.
+- Section A = exp200 VISION diagram-learnings (22/22 books). Section B = per-book full pages (22 books, book-header + stats).
+- Output: 494 PDF pages, 1.97MB. Regenerate kabhi bhi: `python3 harness/book_pdf_report.py`.
+- Baseline UNTOUCHED; 130 tests.
