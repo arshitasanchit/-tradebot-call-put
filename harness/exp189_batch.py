@@ -135,6 +135,17 @@ GAPUP_DAYS = {d for d, g in day_gap.items() if g >= GAPUP_TH}
 
 DD_GATE = OV.get("dd_gate")  # truthy = block entries in selloff state
 
+# exp197 IV-CRUSH gate: sidecar {date: iv_chg} (DoltHub volatility_history, causal
+# D-1/D-2 ctx). nature197: crush-day fade-edge dono era negative (-0.8/-1.5bps).
+CRUSH_BLOCK = bool(OV.get("iv_crush_block", False))
+CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
+CRUSH_DAYS = {}
+if (CRUSH_BLOCK or CRUSH_MULT != 1.0) and OV.get("iv_crush_sidecar"):
+    try:
+        CRUSH_DAYS = json.load(open(OV["iv_crush_sidecar"]))
+    except Exception:
+        CRUSH_DAYS = {}
+
 # exp196 PREHIGH-BREAK-FADE: sidecar windows (causal, pre-market context se
 # bane). Modes: block / call_block / boost-mult on entries inside window.
 FADE_MODE = OV.get("fade_mode")
@@ -190,6 +201,7 @@ window, day = [], None
 trades, trade_log, boosted = [], [], 0
 entries_on_blocked = 0
 entries_on_gapup = 0
+entries_on_crush = 0
 entries_in_fade = 0
 fade_blocked = 0
 lock_until = -1
@@ -236,9 +248,13 @@ for bar in bars:
             if GAPUP_BLOCK and dy in GAPUP_DAYS:
                 entries_on_gapup += 1
                 continue
+            if CRUSH_BLOCK and dy in CRUSH_DAYS:
+                entries_on_crush += 1
+                continue
             _hm = ts.hour * 60 + ts.minute
             _fw = FADE_WINDOWS.get(dy)
             _in_fade = bool(_fw and _fw[0] <= _hm <= _fw[1])
+            _in_crush = dy in CRUSH_DAYS
             if _in_fade:
                 entries_in_fade += 1
                 if FADE_MODE == "block" or (FADE_MODE == "call_block" and dd.value == "call"):
@@ -249,6 +265,8 @@ for bar in bars:
             qty = int(risk.position_size(qt.premium, balance=broker.balance))
             if _in_fade and FADE_MODE == "boost" and qty > 0:
                 qty = max(1, int(qty * FADE_MULT))
+            if _in_crush and CRUSH_MULT != 1.0 and qty > 0:
+                qty = max(1, int(qty * CRUSH_MULT))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 if dy in BOOST_FTD:
                     boosted += 1
@@ -257,6 +275,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            boosted=boosted, win=round(100.0 * w / max(len(trades), 1), 1),
            entries_on_blocked=entries_on_blocked,
            entries_on_gapup=entries_on_gapup,
+           entries_on_crush=entries_on_crush,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log

@@ -3569,3 +3569,10 @@ Baseline 10y +3865.50. LOO results:
 **Baseline: 25t +5902.50 / 72.0% / −17.19, bakes 36 (33 active + 1 removed), 130 tests.**
 
 **Files**: harness/verify84b.py, config.example.yaml, harness/data/exp190 logs (/tmp/exp190*.log), STATE.json.
+
+## exp197 — IV-CRUSH CONTEXT (DoltHub unlock) — NO BAKE
+- **Data unlock**: DoltHub `post-no-preference/options` volatility_history — NO KEY, SQL-over-HTTP (`/api/v1alpha1/post-no-preference/options/master?q=`, branch=**master**). Full-table scan timeout → per-symbol+date windows. SPY IV/HV 1325 din (2019-02→2026-12) = GammaSquid P1 partial-unlock. Kaggle SPY surface 2010-2023 abhi bhi locked (kaggle.json chahiye).
+- **Nature** (`harness/nature197.py`): D-1 IV-rank / IV-HV spread pe next-day fade-edge DEAD (±0.4bps era-inconsistent). Sirf IV-crush (D-2→D-1 IV drop ≥2 vol pts, 124 din) era-consistent negative (old −0.8 / new −1.5 bps).
+- **Screen** (worker gate `iv_crush_block` default-off, official EXACT +5902.50 no-op proof): official 1 crush-day entry blocked = WINNER kata −13.83; 10y continuous 758t +7948.72 (+1877!) dono-era positive — **PAR 4y chunk-audit ne trap pakda**: chunk-sum −363.64, sirf 4/10 chunks improved (bar-9 FAIL), 1 blocked entry ne −680 ka winner-chain kata. Continuous-run gains = balance-cascade artifact, trajectory-fragile.
+- **Seekh (FIXED)**: block-gate candidates me continuous-10y +N cascade-gains AKELA evidence KABHI nahi — bar-6 (official) + bar-9 (4y chunks) dono zaroori; cascade-gains chunk/official views me survive nahi karte to reject. 13th raw-signal≠stack-edge confirm.
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49 EXACT re-proven; 130 tests.

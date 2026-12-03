@@ -1596,3 +1596,24 @@ alpaca:
   # Baseline exact: +5598.75 / 69.2% / -17.19 / 26 trades; 4y +4962.50
   # 6/10; 119 tests. nq_cam part-2: 36/79, 43 pending (proxy-jugaad).
   # ------------------------------------------------------------------
+
+  # ------------------------------------------------------------------
+  # exp197 — IV-CRUSH CONTEXT (DoltHub volatility_history unlock —
+  # GammaSquid P1 data partial-unlock, no-key SQL-over-HTTP API,
+  # branch=master, per-symbol+date queries only — full scan timeout).
+  # Data: /tmp/spy_iv_history.csv (1325 din 2019-02..2026-12, fetch
+  # parallel-quarterly; commit nahi — refetch-able, 1 quarterly FAIL = retry).
+  # NATURE (harness/nature197.py): fade-edge D-1 IV-rank/IV-HV spread pe
+  # DEAD (era-inconsistent ±0.4bps), sirf IV-crush (iv drop >= 2 vol pts,
+  # 124 din/10y) era-consistent negative (-0.8 old/-1.5 new).
+  # SCREEN (worker gate iv_crush_block, default-off): official 1 entry
+  # blocked = winner kata, -13.83 (n=1 = noise, par bar-6 fail);
+  # 10y continuous +1877.23 dono-era positive — PAR chunk-audit ne pakda:
+  # ye sirf balance-cascade tha — 4y chunk-sum -363.64, 4/10 chunks
+  # improved (bar-9 fail), 1 blocked entry ne -680 winner-chain kata.
+  # REJECT: IV-crush day block = trajectory-fragile, koi direct edge nahi.
+  # 13th "raw-signal != stack-edge" + cascade-gains trap documented
+  # (continuous-10y block-gains chunk/official views me survive nahi karte).
+  # Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19; 10y ref +6071.49
+  # (EXACT match is round me re-proven); 130 tests.
+  # ------------------------------------------------------------------

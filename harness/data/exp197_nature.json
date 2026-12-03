@@ -1,0 +1,128 @@
+{
+ "_comment": "exp197 nature study: IV context (D-1 EOD) vs next-day fade edge (bps), era-split 2022",
+ "days_scored": 1147,
+ "iv_coverage": {
+  "from": "2019-02-09",
+  "to": "2026-12-02",
+  "days": 1298
+ },
+ "iv_rank_lo": {
+  "old": {
+   "n": 236,
+   "mean": 0.4,
+   "pos": 54.2
+  },
+  "new": {
+   "n": 613,
+   "mean": 0.0,
+   "pos": 52.2
+  },
+  "both": {
+   "n": 849,
+   "mean": 0.1,
+   "pos": 52.8
+  }
+ },
+ "iv_rank_mid": {
+  "old": {
+   "n": 28,
+   "mean": null,
+   "pos": null
+  },
+  "new": {
+   "n": 188,
+   "mean": -0.4,
+   "pos": 48.4
+  },
+  "both": {
+   "n": 216,
+   "mean": -0.1,
+   "pos": 50.9
+  }
+ },
+ "iv_rank_hi": {
+  "old": {
+   "n": 15,
+   "mean": null,
+   "pos": null
+  },
+  "new": {
+   "n": 67,
+   "mean": 1.6,
+   "pos": 59.7
+  },
+  "both": {
+   "n": 82,
+   "mean": -1.3,
+   "pos": 58.5
+  }
+ },
+ "iv_crush": {
+  "old": {
+   "n": 47,
+   "mean": -0.8,
+   "pos": 55.3
+  },
+  "new": {
+   "n": 64,
+   "mean": -1.5,
+   "pos": 51.6
+  },
+  "both": {
+   "n": 0,
+   "mean": null,
+   "pos": null
+  }
+ },
+ "iv_normal": {
+  "old": {
+   "n": 232,
+   "mean": -0.2,
+   "pos": 55.6
+  },
+  "new": {
+   "n": 804,
+   "mean": 0.2,
+   "pos": 52.0
+  },
+  "both": {
+   "n": 0,
+   "mean": null,
+   "pos": null
+  }
+ },
+ "spread_lo": {
+  "old": {
+   "n": 91,
+   "mean": 0.4,
+   "pos": 59.3
+  },
+  "new": {
+   "n": 317,
+   "mean": -0.0,
+   "pos": 50.5
+  },
+  "both": {
+   "n": 0,
+   "mean": null,
+   "pos": null
+  }
+ },
+ "spread_hi": {
+  "old": {
+   "n": 188,
+   "mean": -0.6,
+   "pos": 53.7
+  },
+  "new": {
+   "n": 551,
+   "mean": 0.1,
+   "pos": 52.8
+  },
+  "both": {
+   "n": 0,
+   "mean": null,
+   "pos": null
+  }
+ }
+}
