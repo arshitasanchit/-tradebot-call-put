@@ -1,0 +1,59 @@
+{
+ "exp": 210,
+ "chunk": "PDF p451-494 FINAL: zone-tail + super_trader + trade_and_grow_rich + covel",
+ "entries": 41102,
+ "entry": "EMA9 pullback-cross causal j>=20 fwd12 same-day bps",
+ "buckets": {
+  "rv20_lo": {
+   "old": {
+    "n": 6137,
+    "mean": 0.1,
+    "pos": 51.8
+   },
+   "new": {
+    "n": 7923,
+    "mean": 0.1,
+    "pos": 52.0
+   },
+   "both": {
+    "n": 14060,
+    "mean": 0.1,
+    "pos": 51.9
+   }
+  },
+  "rv20_mid": {
+   "old": {
+    "n": 6088,
+    "mean": 0.2,
+    "pos": 52.6
+   },
+   "new": {
+    "n": 4760,
+    "mean": -0.5,
+    "pos": 49.2
+   },
+   "both": {
+    "n": 10848,
+    "mean": -0.1,
+    "pos": 51.1
+   }
+  },
+  "rv20_hi": {
+   "old": {
+    "n": 6462,
+    "mean": -0.4,
+    "pos": 50.7
+   },
+   "new": {
+    "n": 7891,
+    "mean": 0.0,
+    "pos": 51.3
+   },
+   "both": {
+    "n": 14353,
+    "mean": -0.2,
+    "pos": 51.0
+   }
+  }
+ }
+}

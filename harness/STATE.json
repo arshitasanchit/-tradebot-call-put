@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 209,
-  "next_exp": 210,
-  "last_round_name": "exp209 PDF APPLY P9 (PDF p401-450 stock_market_genius-tail+stock_market_wizard+subtle_art-start+tharp/zone) \u2014 2 candidates nature-tested (40782 entries causal): pb_depth sab flat (shallow/mid/deep), vol_dry/norm/hot sab flat; Minervini depth-axis index pe zero, volume-dry formally closed; 22nd raw!=stack. NO BAKE. 130 tests.",
-  "last_round_commit": "exp209",
+  "last_exp": 210,
+  "next_exp": 211,
+  "last_round_name": "exp210 PDF APPLY P10 FINAL (PDF p451-494 zone-tail/super_trader/trade_and_grow_rich/covel) \u2014 rv20-regime tested (41102 entries causal): lo +0.1 sub-threshold, mid/hi era-flip \u2014 sab DEAD; PDF APPLY PROGRAM COMPLETE 494/494, 10 chunks (exp201-210), 23rd raw!=stack; program verdict: koi book-signal >=1bps causal edge nahi. NO BAKE. 130 tests.",
+  "last_round_commit": "exp210",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5902.5,
@@ -21,7 +21,7 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
-  "next_action": "exp210 = PDF APPLY P10 FINAL (PDF p451-494: subtle_art tail + super_trader + trade_and_grow_rich + trading_in_the_zone + trend_following_covel) same methodology; ya user 'sweep' bole to BAKE-AUDIT SWEEP of 33 active bakes.",
+  "next_action": "PDF APPLY program COMPLETE. Next: user 'sweep' bole to BAKE-AUDIT SWEEP of 33 active bakes (recommended lever); ya watchlist batch 10y re-verify; ya new direction.",
   "pending_user": "exp188 report dekho; bolo agla kya kare \u2014 external-factor divergence deep-dive, watchlist batch, ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",

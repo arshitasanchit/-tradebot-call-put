@@ -3705,3 +3705,16 @@ Baseline 10y +3865.50. LOO results:
 - Seekh: **22nd raw-signal != stack-edge confirm (books-layer 8th)**. Minervini pullback-DEPTH axis (shallow vs deep correction) index pe flat — stage-2 context stock-specific hai, index pe depth koi edge nahi deta (multi-day trend exp187 reject ke saath consistent). Volume-dry-up (base completion) exp204 ka documented closure ab formally quantified. vol_hot slightly negative = inverted-family direction confirm (exp184 button-map).
 - Closed-documented (no test): Greenblatt glossary, market-leaders/earnings-growth (fundamental NA-on-index), P/E cycle timing (NA), cheat scale-in (sizing exp109), 1R-marble expectancy + line-in-the-sand (exp109/169), wedge-into-supply (VCP/stage exp206), gap-fill futures (gap gates baked), iron condor/options (data NA), MIS mechanics (NA), Douglas psychology (emo-gates baked).
 - NO BAKE. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
+
+## exp210 — PDF APPLY P10 FINAL (PDF pages 451-494: trading_in_the_zone-tail + super_trader + trade_and_grow_rich + trend_following_covel) — PROGRAM COMPLETE 494/494
+- Map: Van Tharp super_trader (R-multiples, CPR/percent-risk sizing, 110-day channel breakout, market types), trade_and_grow_rich (trend-only, hammer/harami confirm, holding golden rule, techno-funda), Douglas zone tail (five fundamental truths), Covel trend-following tail (Turtle-Donchian, timid/bold trader, tactical macro tables).
+- Nature-tested (harness/nature210.py, 41,102 entries, causal — rolling 20d realized-vol vs trailing 252d rv20 distribution terciles; 2 bug-fixes during build: scale-mismatch terciles, then hist bootstrap chicken-egg):
+  | candidate | old | new | both | verdict |
+  |---|---|---|---|---|
+  | rv20_lo (low-vol regime) | +0.1 (n6137) | +0.1 (n7923) | +0.1 | dono-era positive par ~0.3bps delta sub-threshold DEAD |
+  | rv20_mid | +0.2 | -0.5 | -0.1 | era-flip DEAD |
+  | rv20_hi (high-vol regime) | -0.4 | 0.0 | -0.2 | era-flip DEAD |
+- Seekh: **23rd raw-signal != stack-edge confirm (books-layer 9th)**. Van Tharp "market type" (realized-vol regime) exp204 ke VIX-context NA-watchlist ka measurable proxy nikla — bhi flat. Low-vol>high-vol direction hint baked low-vol filter ke saath consistent par magnitude zero.
+- Closed-documented (prior evidence): Turtle/Donchian proximity (exp209 pb_depth + exp201 darvas box), 110-day channel (box family exp201/203), CPR/percent-risk + timid/bold (exp109), R-multiple expectancy (= bake bar methodology), trend-only (exp187 reject), hammer/harami (candle 6x), holding rule (exp172/173), techno-funda (fundamental NA), Douglas zone (emo-gates), Covel portfolio/tactical-macro (NA/tables).
+- **PDF APPLY PROGRAM COMPLETE: 494/494 pages, 10 chunks (exp201-210), ~411k entries total, 23 candidate-tests (all era-flip ya sub-threshold), 23rd raw!=stack confirm. Program verdict documented: 22 books ka koi bhi raw book-signal humare entry-moment pe >=1bps causal edge nahi deta — stack-edge (EMA9xVWAP fade + gates + mults) hi edge hai. Program band, watchlist items (Dec-seasonality multi-season recheck, 3C/base-count, sentiment feeds) concept_watchlist_10y batch rule ke under re-test ke liye documented.**
+- NO BAKE. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
