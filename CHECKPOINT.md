@@ -3840,3 +3840,19 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **DECISION: NO BAKE — 4y bar explicit fail (5/10) + official −1538 (4/5 winners cut) dono against; 10y +287 aur sensitivity-pass akela bake ke layak nahi.** brkdn_block worker key default-OFF instrument ke roop me documented rehta hai. w6b nature-edge observation-tool ke roop me recorded (future PUT-side study ka input).
 - Seekh: bridge-probe pass karna BAKE ke liye zaroori hai par KAAFI nahi — instrument-direction + cascade-effect screen (4y + official blocked-trade PnL) bake-bar ka hissa hai. Ye exp215/216 seekh ka 3rd application.
 - Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active), tests 130.
+
+## exp220 — SENTIMENT UNLOCK (aakhri data-NA gap, exp187 ke 3rd button): CNN Fear&Greed fetched + probed — NO BRIDGE, ALL-GAPS ROUND COMPLETE
+- Data unlock (3rd proof of pipeline, VIX→DXY/oil→FNG): CNN fearandgreed graphdata API (headers-required; bare UA = HTTP 418). Date-walk 2021→2026: **1487 daily vals, 2021-01-04 → 2026-12-03** → harness/data/cnn_fng_daily.json. 2019-2020 endpoint HTTP 500 (not archived) — honest caveat: pre-era sirf 2021 (~1y) vs post ~5y.
+- nature220.py: prev-day FNG causal (bar-0), trailing-252d terciles + absolute extremes (fear<25, greed>75) + spike (|Δ|≥10), pre-registered rule (dono-era same-sign, |mean|≥1.0 both, n≥30). 47,026 entries. Bug-fix documented: bucket-accumulate + pct-skip logic (pre absolute-buckets kabhi nahi aaye pehle 2 runs me).
+- **RESULT: NO BRIDGE — sab 6 buckets fail:**
+  | bucket | pre | post | fail-reason |
+  |---|---|---|---|
+  | fng_fear (<25) | +1.16 (n=579) ✅ | +0.41 (n=3191) | post sub-threshold — dying signal (oil_spike pattern) |
+  | fng_greed (>75) | −0.60 (n=94) | −0.35 (n=1420) | dono sub-threshold |
+  | fng_spike (|Δ|≥10) | +1.56 (n=413) | −1.22 (n=1212) | **era-flip** (classic family) |
+  | fng_lo tercile | data-limited (pre n=0) | +0.44 | post sub-threshold |
+  | fng_mid / fng_hi | — | −0.41 / −0.05 | noise |
+- Direction seekh: fear = contrarian-bounce sign SAHI hai (pre +1.16, fear me entries better) — par post-era decay 0.41 = edge khaa gaya, actionable nahi. exp194 emotion-instrument ab data-side se bhi justified-default-off: sentiment signal measurable hai aur weak/dying nikla — na block, na boost bake-bar cross karta hai.
+- **exp187 ke 3 data-NA buttons ab SAB measured-closed: DXY ✅ (exp218), commodities/oil ✅ (exp218), retail-sentiment ✅ (exp220). ALL-GAPS BRIDGE ROUND COMPLETE** (user order "ye sab pe bridge laga ke try"): watchlist-batch (exp219, 14/15 no-bridge, 1 bridge→screen→NO BAKE root-cause core tak), STOPRUN dead (2nd confirm), curl-arch sub-threshold, sentiment no-bridge, data-unlock pipeline 3x proven repeatable.
+- Nature-study seekh (round-level): 3 successive unlocks (VIX, DXY+oil, FNG) = 3 "kuch nahi" — exp187 ka claim quantified-final: **direction ki kami nahi thi, data ki kami thi, aur jab data aaya to edge bhi thi hi nahi** — jo edge tha (VIX spike PUT, breakdown bounce) wo engine ka designed-edge already hai. External buttons ka poora measurable map ab closed.
+- Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active), tests 130.
