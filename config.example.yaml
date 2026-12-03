@@ -44,10 +44,11 @@ strategy:
   # 61.3, dd unchanged (-17.74); 0 disables the filter
   min_truth_score: 3
   # gamma-expiry sizing flag (exp70): weekday numbers (Mon=0) jis din index
-  # options expire — dealer gamma pinning/unpinning din; US weekly = Friday
-  # (4), NIFTY weekly = Thursday (3). Bot ke expiry-day entries 83.3% WR
-  # (n=6) vs 56% baaki din; 0 disables
-  gamma_expiry_weekdays: [4]
+  # options expire — dealer gamma pinning/unpinning din. BAKE-REMOVED #36
+  # (exp189 10y LOO): bina iske 10y +222 (823t same, dono eras better),
+  # official +4.87 no-harm — 17th-20th boost-poison confirms ke consistent:
+  # expiry-day 2.0 boostCascade me nuksaan karta tha. [] disables
+  gamma_expiry_weekdays: []
   # tpo single-print flag (exp71, volume x delta x tpo stack video):
   # entry price jis level par pichle 78 bars (ek din) me sirf <=2 baar
   # cover hua ("single print" - price yahan se tezi se nikal gaya) —
@@ -914,13 +915,8 @@ risk:
   # boost family monotonic 1.5x/2x/3x with dd IMPROVING (-17.74 -> -17.34)
   operator_mult: 2.0
   # exp70 winners (2x each, stacking capped by affordability):
-  # gamma_expiry = index-expiry day entries (83.3% WR bucket)
-  # delta_fade = entry AGAINST 6-bar cumulative delta (71.4% WR bucket —
-  #   16th inversion: crowd chases delta, fade wins)
-  # va_breakout = entry outside previous day's 70% value area in trade
-  #   direction (100% WR bucket n=4)
-  # triple stack: +2045 -> +3435 (+68%), dd -17.47 -> -17.22 BETTER,
-  # WR unchanged; 13/31 trades boosted
+  # gamma_expiry = index-expiry day entries — 2.0 mult BAKE-REMOVED #36
+  # (exp189/exp190: 10y LOO removal +222, official no-harm; boost-poison family)
   gamma_expiry_mult: 2.0
   delta_fade_mult: 2.0
   va_breakout_mult: 2.0

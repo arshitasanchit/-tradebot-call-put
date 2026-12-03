@@ -90,7 +90,7 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
                           block_sweep_fades=True, event_days=EV_DAYS,
                           dead_zone_vap=0.15, high_vol_range_pct=0.011, round_dist_atr=0.5,
                           stop_loss_pct=27.0, block_call_after=13.5, min_truth_score=3,
-                          gamma_expiry_weekdays=(4,), tight_cross_sep=0.092,
+                          gamma_expiry_weekdays=(), tight_cross_sep=0.092,
                           gas_box_th=box_th, ignite_vol_th=ign_th, gap_dn_boost_th=-4.567, crowd_rush_th=1.386, flash_th=fl_th, monop_th=mp_th, ghost_vol_th=0.8, ghost_rng_th=1.2)
     defaults.update(fx)
     if isinstance(defaults.get("market_type_allow"), list):

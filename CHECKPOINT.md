@@ -3545,3 +3545,27 @@ Baseline 10y +3865.50. LOO results:
 **Baseline UNTOUCHED: 25t +5897.63 / 72.0% / −17.19, bakes 35 (33 active), 130 tests.**
 
 **Files**: harness/exp189_batch.py, tests/test_exp188_blocked_days.py (+pocket tests), tradebot/smart_exit.py (pocket_block), harness/data/exp189_{results,progress,divergence}.json.
+
+---
+
+## exp190 — BHUKAR-HATANE KA ROUND (har fail ka cause-ka-cause + improvement attempt)
+
+### Fail-inventory aur unke bhukar
+1. **Boost-family (17th-20th confirms)** — bhukar: thin per-trade edge (+0.92/trade) pe size-up → balance/daily-cap cascade → trade-path hijack. Improvement attempt: Kelly-cap 1.25 (exp177) — SAB FAIL. **Family closed with proof** — cascade ko hataya nahi ja sakta, edge hi thin hai.
+2. **DD-gate era-bhukar** — block pre-2022 me +1694, post-2022 me −754 (era-inverted). Improvement attempt: brake 0.5 (zhal nahi, kam size) — official EXACT no-op (brake days pe qty already minimum). **CLOSED** — current regime me DD-gate ka koi fayda nahi.
+3. **VIX prev-crash block** — already exp189 me root-caused (official-window trades WINNERS +684.70, era-dependence). CLOSED.
+
+### Bake-removal bar (naya, pehli baar apply)
+| Candidate | Official | 10y | Verdict |
+|---|---|---|---|
+| tight_cross_sep removal | **−82.08 FAIL** | +634 | **BAKE RETAINED** (divergence — official me kaam kar raha hai) |
+| **gamma_expiry_weekdays removal** | **+4.87 no-harm** | **+222 (same 823 trades, dono eras better, dd same)** | **BAKE-REMOVED #36** |
+
+### Naya baseline (bake-removal #36)
+- **official_stack: 25 trades net +5902.50 win% 72.0 dd −17.19 boosted 6** (dd SAME)
+- 10y ref: +3865.50 → **+4087.57** (same 823 trades — sirf expiry-day 2.0 sizing hataya, clean causal read)
+- Note: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcode rakhte hain (purane baseline); naye runs () use karein
+
+**Baseline: 25t +5902.50 / 72.0% / −17.19, bakes 36 (33 active + 1 removed), 130 tests.**
+
+**Files**: harness/verify84b.py, config.example.yaml, harness/data/exp190 logs (/tmp/exp190*.log), STATE.json.
