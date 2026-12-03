@@ -101,7 +101,7 @@ for bar in bars:
     ts = naive(bar.timestamp)
     dy = ts.strftime("%%Y-%%m-%%d")
     if dy not in day_stats:
-        day_stats[dy] = dict(close=bar.close, vol=0.0)
+        day_stats[dy] = dict(close=bar.close, open=bar.open, vol=0.0)
         days_seq.append(dy)
     day_stats[dy]["close"] = bar.close
     day_stats[dy]["vol"] += bar.volume
@@ -118,6 +118,20 @@ for dy in days_seq:
         st["dd_count"] = sum(dd_hist[-25:])
         st["hi_vol"] = hi_vol
     prev_close, prev_vol = st["close"], st["vol"]
+
+# exp194 EMOTION-BRIDGE: gap-up open day = GREEDGAP (nature194 Stage A:
+# next-6-bar -2.68bps, dono era negative). Gap causal: today open vs
+# prev CLOSED day close.
+GAPUP_MULT = float(OV.get("emo_gapup_mult", 1.0))
+GAPUP_TH = float(OV.get("emo_gapup_th", 0.5))
+GAPUP_BLOCK = bool(OV.get("emo_gapup_block", False))
+day_gap = {}
+for _k in range(1, len(days_seq)):
+    _pc = day_stats[days_seq[_k - 1]].get("close")
+    _o = day_stats[days_seq[_k]].get("open")
+    if _pc and _o:
+        day_gap[days_seq[_k]] = (_o / _pc - 1.0) * 100.0
+GAPUP_DAYS = {d for d, g in day_gap.items() if g >= GAPUP_TH}
 
 DD_GATE = OV.get("dd_gate")  # truthy = block entries in selloff state
 BLOCKED = set()
@@ -141,12 +155,22 @@ if DD_GATE or OV.get("ftd"):
 if BOOST_SET:
     BOOST_FTD |= BOOST_SET
 
+if (GAPUP_MULT != 1.0 or GAPUP_BLOCK) and GAPUP_DAYS:
+    class GapRiskWrap(type(risk)):
+        def position_size(self, premium, balance=None):
+            base = super().position_size(premium, balance=balance)
+            if self.day_tag in GAPUP_DAYS:
+                return max(1, int(base * GAPUP_MULT)) if GAPUP_MULT > 0 else 0
+            return base
+    risk.__class__ = GapRiskWrap
+
 COOLDOWN = int(OV.get("cooldown_loss", 0))
 
 broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT")
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 entries_on_blocked = 0
+entries_on_gapup = 0
 lock_until = -1
 bar_i = 0
 peak, equity, max_dd = 10000.0, 10000.0, 0.0
@@ -188,6 +212,9 @@ for bar in bars:
             if blocked_now:
                 entries_on_blocked += 1
                 continue
+            if GAPUP_BLOCK and dy in GAPUP_DAYS:
+                entries_on_gapup += 1
+                continue
             c2 = broker.pick_contract("BT", dd)
             qt = broker.get_option_premium(c2)
             qty = int(risk.position_size(qt.premium, balance=broker.balance))
@@ -197,7 +224,8 @@ for bar in bars:
 w = sum(1 for t in trades if t > 0)
 out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100, 2),
            boosted=boosted, win=round(100.0 * w / max(len(trades), 1), 1),
-           entries_on_blocked=entries_on_blocked)
+           entries_on_blocked=entries_on_blocked,
+           entries_on_gapup=entries_on_gapup)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))
