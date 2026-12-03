@@ -164,6 +164,14 @@ VIX_BLOCK = bool(OV.get("vix_block", False))
 VIX_PUT_MULT = float(OV.get("vix_put_mult", 1.0))
 VIX_ON = VIX_BLOCK or VIX_PUT_MULT != 1.0
 VIX_SPIKE = load_vix_spikes() if VIX_ON else {}
+# exp219 BRIDGE: breakdown bars (poora bar prior-20d-close-low ke neeche) price-fwd
+# dono-era +1.5/+1.1bps (n=33610) — sign-inversion layer: positive fwd = PUT-kill.
+BRKDN_BLOCK = bool(OV.get("brkdn_block", False))
+BRKDN_LO20 = {}
+if BRKDN_BLOCK:
+    for _i, _dy in enumerate(days_seq):
+        if _i >= 20:
+            BRKDN_LO20[_dy] = min(day_stats[days_seq[_m]]["close"] for _m in range(_i - 20, _i))
 CRUSH_DAYS = {}
 if (CRUSH_BLOCK or CRUSH_MULT != 1.0) and OV.get("iv_crush_sidecar"):
     try:
@@ -293,6 +301,7 @@ entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
 entries_on_vix = 0
+entries_on_brkdn = 0
 lock_until = -1
 bar_i = 0
 peak, equity, max_dd = 10000.0, 10000.0, 0.0
@@ -349,6 +358,11 @@ for bar in bars:
             if VIX_BLOCK and VIX_SPIKE.get(dy):
                 entries_on_vix += 1
                 continue
+            if BRKDN_BLOCK:
+                _l20 = BRKDN_LO20.get(dy)
+                if _l20 and bar.high <= _l20 * 1.0025:
+                    entries_on_brkdn += 1
+                    continue
             _hm = ts.hour * 60 + ts.minute
             _fw = FADE_WINDOWS.get(dy)
             _in_fade = bool(_fw and _fw[0] <= _hm <= _fw[1])
@@ -381,7 +395,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_crush=entries_on_crush,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
            entries_on_bs=entries_on_bs,
-           entries_on_vix=entries_on_vix)
+           entries_on_vix=entries_on_vix,
+           entries_on_brkdn=entries_on_brkdn)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))
