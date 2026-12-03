@@ -1,4 +1,4 @@
-# darvas_2million — 106 pages (images: 106)
+# darvas_2million — 106 pages (images: 106, OCR pages: 3)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
@@ -10,14 +10,14 @@
 | 6 |  |  |  |  | While I was trying to reach my girlfriend in Paris on the phone and deciding that she was probably out cheating on me—Charlie proceeded with his usual |
 | 7 | IN THE STOCK MARKET |  | Y |  | But I have never been unhappy with what I did ac¬ complish. |
 | 8 |  |  |  |  |  |
-| 9 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 9 | OCR(11c) | - | img:1 | - | The Gambler |
 | 10 | CHAPTER ONE |  |  |  |  |
 | 11 |  | Y | Y |  | I have never gone back on this decision, but little did I know what problems I would encounter in this unknown jungle. |
 | 12 |  | Y |  |  | The dividend was 80 cents so his father must have paid only 16 cents for the stock. |
 | 13 | OLD SMOKY GAS & OILS | Y |  |  | There must be a different way. |
 | 14 |  |  | Y |  | They were always filled with much unselfishness and brotherly love. |
 | 15 |  |  |  |  | It was always a complete accident. |
-| 16 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 16 | OCR(18c) | - | img:1 | - | The Fundamentalist |
 | 17 | CHAPTER TWO |  |  |  | I cannot describe Wall Street because I have never been there physically, but even its name had an almost mystical attraction for me. |
 | 18 |  | Y |  |  |  |
 | 19 | NATIONAL CONTAINER 11 124 |  |  |  | Besides, whenever a trade was successful I praised myself; when I lost, I blamed it on the broker. |
@@ -73,7 +73,7 @@
 | 69 |  |  | Y |  | I had always allowed thiokol a greater leeway than other stocks—partly because I really "felt” this stock, and also because I had the great advantage  |
 | 70 | ZENITH RADIO |  |  |  | Using the technique I had employed so successfully with universal controls and thiokol, I made a pilot buy into all four of them on May 13, 1959: 500  |
 | 71 |  |  |  |  | I found that if I were to sell out before flying to Europe I could realize my stocks for over $2,250,000. |
-| 72 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 72 | OCR(30c) | - | img:1 | - | Interview with / Time Magazine |
 | 73 |  |  |  |  |  |
 | 74 |  |  |  |  | I have never seen a man so interested. |
 | 75 |  |  |  |  |  |

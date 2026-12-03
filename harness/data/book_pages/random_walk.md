@@ -1,10 +1,10 @@
-# random_walk — 426 pages (images: 72)
+# random_walk — 426 pages (images: 72, OCR pages: 52)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(220c) | - | img:1 | - | OVER1.5MILLIONC0PIESS0LD / COMPLETELY REVISED / and UPDATED / A RANDOM / WALK DOWN / WALL STREET / The / TIME-TESTED / STRATEGY / ERALRESE / |
 | 2 | A RANDOM WALK |  |  |  |  |
-| 3 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 3 | OCR(19c) | - | img:0 | - | FOR NANCY AND PIPER |
 | 4 | CONTENTS |  |  |  |  |
 | 5 |  |  |  |  | THE EXPLOSIVE BUBBLES OF THE EARLY 2000S The Internet Bubble A Broad-Scale High-Tech Bubble Yet Another New-Issue Craze TheGlobe.com Security Analysts |
 | 6 | HOW THE PROS PLAY THE BIGGEST GAME IN TOWN |  | Y |  |  |
@@ -18,7 +18,7 @@
 | 14 |  |  |  |  | In 1973, we did not have money-market funds, ATMs, index mutual funds, ETFs, tax-exempt funds, emerging-market funds, target-date funds, floating-rate |
 | 15 |  |  | Y |  | As I have counseled individuals and families about financial strategy, it has become increasingly clear to me that one’s capacity for risk-bearing dep |
 | 16 |  |  |  |  |  |
-| 17 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 17 | OCR(30c) | - | img:1 | - | Part One / STOCKSANDTHEIRVALUE |
 | 18 | FIRM FOUNDATIONS AND CASTLES IN THE |  |  |  |  |
 | 19 |  |  | Y |  | Now, financial analysts in pin-striped suits do not like being compared to bare-assed apes. |
 | 20 |  | Y |  |  | the professionals in arguing that the stock market was at least somewhat predictable after all. |
@@ -74,13 +74,13 @@
 | 70 |  |  |  |  | If you wanted to buy PalmPilot, you could have bought 3Com and owned the rest of 3Com’s business for minus $61 per share. |
 | 71 |  | Y |  |  |  |
 | 72 |  | Y |  |  | Nevertheless, its bankers, Credit Suisse First Boston, brought it to market at a price of $9 per share. |
-| 73 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 73 | OCR(407c) | - | img:1 | - | Doonesbury / INTHEINTERNETBUSINESS,PROF / WOW, POPPY! / WELL, WE'RE / ITABILITY IS FOR WIMPS. IT / WE'RESURE / TRYING TO / POSITION OUR- / M |
 | 74 |  | Y | Y |  | Stock selections were described in terms of powerful baseball hits: A stock that would be expected to quadruple was a “Four Bagger.” More exciting sto |
 | 75 |  | Y |  |  | After all, the New Economy stocks were a breed apart —they should certainly not be held to the fuddy-duddy old-fashioned standards such as price-earni |
 | 76 |  | Y |  |  | And the big equipment companies such as Lucent and Nortel, which had engaged in risky vendor financing deals, suffered staggering losses. |
 | 77 |  | Y |  |  | Trading was cheap, at least in terms of the small dollar amount of commissions charged. |
 | 78 |  | Y |  |  | People who would spend hours researching the pros and cons of buying a $50 kitchen appliance would risk tens of thousands on a chat-room tip. |
-| 79 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 79 | OCR(2345c) | - | img:0 | - | quintessential killer app, paradigm-shifting company. Unfortunately, it also / set new standards for obfuscation and deception. / One of the |
 | 80 |  |  |  |  | While analysts were praising stocks like Enron and WorldCom to the skies, some corporate officers were transforming the meaning of EBITDA from earning |
 | 81 | EARLY 2000S |  |  |  |  |
 | 82 |  |  |  |  |  |
@@ -146,28 +146,28 @@
 | 142 | IMPLICATIONS FOR INVESTORS | Y |  |  | Because there is a long-term uptrend in the stock market, it can be very risky to be in cash. |
 | 143 |  |  |  |  |  |
 | 144 | THE EFFICIENT-MARKET HYPOTHESIS | Y |  |  |  |
-| 145 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 146 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 147 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 148 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 149 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 150 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 151 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 152 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 153 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 154 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 155 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 156 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 157 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 158 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 159 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 160 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 161 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 162 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 163 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 164 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 165 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 166 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 145 | OCR(1790c) | - | img:0 | - | now equity research stars. Some, however, whispered unkindly that they / were investment banking whores. / THEVIEWSFROMWALLSTREETANDACADEMIA |
+| 146 | OCR(2227c) | - | img:0 | - | the helm, the course of future earnings growth should continue as it has in / the past, or so the argument goes. While it sounds suspiciousl |
+| 147 | OCR(2097c) | - | img:0 | - | These findings have been confirmed in several academic studies. Financial / Amid these accusations is a deadly serious message: Security ana |
+| 148 | OCR(2060c) | - | img:0 | - | There are, I believe, five factors that help explain why security analysts / have such difficulty in predicting the future. These are (1) th |
+| 149 | OCR(2176c) | - | img:0 | - | 2. The Production of Dubious Reported Earnings through “Creative" / AccountingProcedures / A firm's income statement may be likened to a bik |
+| 150 | OCR(1732c) | - | img:0 | - | uncollectable andhad tobe written off later. / · Xerox boosted its profits in the short term by allowing its overseas units / in Europe and  |
+| 151 | OCR(2406c) | - | img:0 | - | To be perfectly blunt, many security analysts are not particularly / perceptive or critical, and they often make egregious errors. I found t |
+| 152 | OCR(2170c) | - | img:0 | - | all agree with you. As Keynes put it, “Worldly wisdom teaches that it is / better for reputation to fail conventionally than to succeed / un |
+| 153 | OCR(1910c) | - | img:0 | - | to injury, the company was forced to make an accounting restatement that / reduced its historical earnings even further. In June 2018 GE was |
+| 154 | OCR(2395c) | - | img:0 | - | The analyst's goal is to ring as many cash registers as possible, and the / fullest cash registers for the major brokers are to be found in  |
+| 155 | OCR(2414c) | - | img:0 | - | There is convincing evidence that analyst recommendations are tainted / by the very profitable investment banking relationships of the broke |
+| 156 | OCR(2011c) | - | img:0 | - | community was that the stock price had overreacted and that BP was a / "screaming buy.” As one analyst put it, the decline was “disproportio |
+| 157 | OCR(1645c) | - | img:0 | - | Fortunately, the records of one group of professionals—the mutual funds / —are publicly available. Better still for my argument, the men and |
+| 158 | OCR(1938c) | - | img:0 | - | 25 years to December 31, / 2017 / Index Advantage (percentage / 1.14% / points) / Sources: Lipper and Vanguard. / In addition to the scienti |
+| 159 | OCR(2322c) | - | img:0 | - | market hit from 1969 through 1976, it was fly now, pay later. The top funds / of 1968 had a perfectly disastrous subsequent performance. / S |
+| 160 | OCR(1629c) | - | img:1 | - | reminds me of the story of the doctor who claimed he had developed a cure / for cancer in chickens. He proudly announced that in 33 percent  |
+| 161 | OCR(1581c) | - | img:0 | - | quarters of active managers are outperformed by their benchmark indexes. / And each year's report is much the same. Every time I do a revisi |
+| 162 | OCR(1102c) | - | img:1 | - | from “survivorship bias." The surviving funds are the ones with the best / records. There is a nasty secret in the mutual-fund industry that |
+| 163 | OCR(2112c) | - | img:0 | - | The point is that it is highly unlikely you can beat the market. It is so / rare that it's like looking for a needle in a haystack. A strate |
+| 164 | OCR(2151c) | - | img:0 | - | prices already takes into account any public information that may be / contained in balance sheets, income statements, dividends, and so for |
+| 165 | OCR(2256c) | - | img:0 | - | all of the possible favorable and unfavorable developments affecting the / company that might be studied by the fundamental analyst, is alre |
+| 166 | OCR(240c) | - | img:0 | - | * If we had let the losers continue to play (as mutual-fund managers do, even after a bad year), we / would have found several more contesta |
 | 167 | THE NEW INVESTMENT TECHNOLOGY |  |  |  |  |
 | 168 | A NEW WALKING SHOE: MODERN |  |  |  |  |
 | 169 | THE ROLE OF RISK |  |  |  | This chapter is about modern portfolio theory, whose insights will enable you to reduce risk while possibly earning a higher return. |
@@ -239,34 +239,34 @@
 | 235 |  | Y |  |  | that if you don’t sell, you have not taken a loss. |
 | 236 |  | Y |  |  | And remember: Never buy anything from someone who is out of breath. |
 | 237 | DOES BEHAVIORAL FINANCE TEACH WAYS TO BEAT |  | Y |  | In fact, however, earning such returns year after year in the stock market (or in any other market) is not remotely possible, and such claims should h |
-| 238 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 238 | OCR(1018c) | - | img:1 | - | 11 / NEWMETHODSOFPORTFOLIO / CONSTRUCTION:SMARTBETAANDRISK / PARITY / Results? Why, man, I have gotten a lot of results. I know several / th |
 | 239 |  |  |  |  | risky? |
 | 240 |  |  |  |  | Thus, the equity investor must be able to accept long periods of underperformance. |
-| 241 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 242 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 241 | OCR(1847c) | - | img:0 | - | Other tilts or flavors that have been suggested include “quality' / (encompassing attributes such as stable sales and earnings growth, and l |
+| 242 | OCR(1326c) | - | img:1 | - | about the dangers of fashionable high-multiple stocks. Particularly because / earnings growth is so hard to forecast, it's far better to be  |
 | 243 |  |  | Y |  | Low P/E multiples and low price-to-book-value (P/BV) ratios can reflect risk factors that are priced into the market. |
-| 244 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 245 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 244 | OCR(1945c) | - | img:0 | - | 2.SmallerIsBetter / Another pattern that academic investigators have found in stock returns / generate larger returns than large-company sto |
+| 245 | OCR(1152c) | - | img:1 | - | Returns / 1.6 / 1.5 / 1.4 / 1.3 / 1.2 / 1.1 / 1.0 / 0.9 / 0.8 / 0 / 2 / 3 / 4 / 5 / 6 / 7 / 8 / 9 / 10 / Size / Smallest / →Largest / Portfo |
 | 246 |  |  |  |  | Individuals see stock prices rising and are drawn into the market in a kind of “bandwagon effect.” The second explanation is based on the argument tha |
-| 247 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 247 | OCR(2237c) | - | img:0 | - | 4.Low-BetaStocksReturn asMuchasHigh-BetaStocks / Recall the discussion in chapter 9 demonstrating the empirical result that / the relationsh |
 | 248 |  |  |  |  | If the factor returns are caused by behavioral errors rather than reflections of risks, they may get arbitraged away over time, particularly as more i |
-| 249 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 250 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 251 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 252 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 253 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 254 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 255 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 256 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 249 | OCR(1376c) | - | img:0 | - | evidence of how they work in practice. The evidence is clear that single- / factor smart beta products have not produced superior results. / |
+| 250 | OCR(1537c) | - | img:0 | - | *Comparison made with Vanguard 500 Index Fund VFIAX. / Blended Factor Strategies / Thus far we have considered employing factor tilts (or fl |
+| 251 | OCR(1103c) | - | img:0 | - | Andrew Berkin and Larry Swedroe, the authors of an excellent guide to / factor investing, simulated results from building portfolios by comb |
+| 252 | OCR(2010c) | - | img:0 | - | Dimensional Fund Advisors (DFA) / Dimensional Fund Advisors was formed in the early 1980s to provide / investors with vehicles that apply bl |
+| 253 | OCR(1958c) | - | img:0 | - | big a share of overpriced growth stocks. He avoids this problem by / adjusting the weight of each stock to its economic footprint such as /  |
+| 254 | OCR(1510c) | - | img:0 | - | would include each stock at a 1/500th weight. Equal-weighting therefore / increases the weight of both small companies and value stocks whil |
+| 255 | OCR(1514c) | - | img:0 | - | Excess Return vs. / Excess SharpeRatio vs. / TotalStockMarket / TotalStockMarketIndex / Fund / IndexVTSAX / VTSAX / Power Shares / +.24 / -. |
+| 256 | OCR(2115c) | - | img:0 | - | a sophisticated, better mousetrap for investors. Investors should be wary of / getting caught in the riskier mousetrap themselves. / Smart b |
 | 257 |  | Y |  |  | investment strategies must be “evidence based” and tested against vigorous debate and criticism of others. |
-| 258 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 259 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 260 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 261 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 262 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 263 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 264 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 265 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 258 | OCR(2267c) | - | img:0 | - | The Risk-Parity Technique / There are two methods by which an investor can hope to increase the / return and risk of a portfolio. One techni |
+| 259 | OCR(1961c) | - | img:0 | - | for long shots and the excitement of the possibility of winning big. While in / general the betting odds do a good job of predicting the ord |
+| 260 | OCR(1719c) | - | img:0 | - | Risk parity recognizes such apparent empirical regularities and attempts / to take advantage of them by buying bonds on margin to increase t |
+| 261 | OCR(1228c) | - | img:1 | - | percent portion invested in stocks. Moreover, in the “crisis" year 2008, / 60/40 portfolios lost over 25 percent of their market values. We  |
+| 262 | OCR(2311c) | - | img:0 | - | Two additional points along the curved locus are of interest. Note that / the portfolio consisting of 60 percent stocks and 40 percent bonds |
+| 263 | OCR(1994c) | - | img:0 | - | than overall portfolio volatility. What is required is that asset allocations are / adjusted so that all components of the portfolio contrib |
+| 264 | OCR(1970c) | - | img:0 | - | Commodities as an asset class are often praised as a low volatility asset / with the desirable feature that their correlation with inflation |
+| 265 | OCR(1801c) | - | img:0 | - | Bridgewater / Vanguard / Vanguard / All Weather / 500 / Vanguard Total / Balanced / 12% / Index / Stock Market / Index / Strategy / Admiral  |
 | 266 |  | Y |  |  | Such offerings should only be considered, however, if they are low cost and if their potentially adverse tax effects can be offset in other parts of t |
 | 267 | A PRACTICAL GUIDE FOR RANDOM |  |  |  |  |
 | 268 | A FITNESS MANUAL FOR RANDOM |  |  |  | 12 A FITNESS MANUAL FOR RANDOM WALKERS AND OTHER INVESTORS In investing money, the amount of interest you want should depend on whether you want to ea |
@@ -347,7 +347,7 @@
 | 343 | HOW RETIREMENT FUNDS CAN BUILD: WHAT HAPPENS TO AN | Y |  |  |  |
 | 344 | THE LIFE-CYCLE INVESTMENT GUIDE | Y | Y |  | In the Talmud, Rabbi Isaac said that one should always divide one’s wealth into three parts: a third in land, a third in merchandise (business), and a |
 | 345 |  | Y |  |  | First, most people do not have sufficient capital to buy properly diversified portfolios themselves. |
-| 346 | SCANNED (OCR pending) | - | img:2 | - | - |
+| 346 | OCR(1332c) | - | img:2 | - | smaller growth companies, one-half / international stocks, including / emerging markets. / REAL ESTATE (10%): portfolio of / REITs. / Age:La |
 | 347 | LIFE-CYCLE FUNDS |  |  |  |  |
 | 348 | INVESTMENT MANAGEMENT ONCE YOU HAVE | Y | Y |  | You should then buy a life-cycle fund with a “target maturity 2050.” Subsequent contributions can be directed to the same fund. |
 | 349 | INVESTING A RETIREMENT NEST EGG | Y |  |  | Indeed, I would recommend that everyone should delay retirement as long as possible and put off taking Social Security until full retirement age so as |
@@ -396,7 +396,7 @@
 | 392 |  |  |  |  |  |
 | 393 | SELECTED EMERGING-MARKET CLOSED-END FUNDS SELLING  |  |  |  |  |
 | 394 |  |  |  |  |  |
-| 395 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 395 | OCR(15c) | - | img:0 | - | ACKNOWLEDGMENTS |
 | 396 |  | Y | Y |  |  |
 | 397 |  | Y |  |  |  |
 | 398 |  |  |  |  |  |
@@ -427,4 +427,4 @@
 | 423 |  |  |  |  | Rowe Price, 365 Truman, Harry S., 330 Trump, Donald, 170 Trump’s Taj Mahal, 170 tuition, 357 tulip-bulb craze, 35, 37–40, 76, 90, 235 Tversky, Amos, 2 |
 | 424 |  |  |  |  |  |
 | 425 |  |  |  |  |  |
-| 426 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 426 | OCR(1197c) | - | img:0 | - | All rights reserved / For information about permission to reproduce selections from this book, / write to Permissions, W. W. Norton & Compan |

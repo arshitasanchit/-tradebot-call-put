@@ -3590,3 +3590,9 @@ Baseline 10y +3865.50. LOO results:
 - Coverage: 5233 pages text-layer se padhe; **1138 scanned pages OCR-pending** (stock_market_wizard 353, shantharaj 115, stock_market_genius 227, pivot_boss 129, stock_investing_individuals 90, random_walk 52, market_wizards 35, subtle_art 33, charts 26, baaki chhote).
 - Diagrams/figures: har page ka image-count captured; scanned pages ke charts OCR ke baad hi text-me aayenge (PDFs khud repo me hain — kuch bhi lost nahi).
 - 130 tests pass.
+
+## exp199 — SCANNED-PAGE OCR — COMPLETE COVERAGE
+- `harness/book_ocr.py` (rapidocr-onnxruntime + pymupdf, 3-worker, resume-safe): **1138/1138 scanned pages OCR'd** (~55 min) — stock_market_wizard 353, stock_market_genius 227, pivot_boss 129, shantharaj 115, stock_investing 90, random_walk 52, market_wizards 35, subtle_art 33, charts 26, baaki chhote.
+- Master CSV + 22 per-book MD refreshed — **ab 6371/6371 pages me text hai** (text-layer ya OCR). Koi page nahi bacha.
+- OCR caveats: chart/diagram ke andar ke labels OCR me aate hain par figure-interpretation manual hai (PDF repo me hai, vision-round possible).
+- 130 tests pass.

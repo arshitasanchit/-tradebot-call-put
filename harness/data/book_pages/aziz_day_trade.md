@@ -1,4 +1,4 @@
-# aziz_day_trade — 75 pages (images: 78)
+# aziz_day_trade — 75 pages (images: 78, OCR pages: 3)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
@@ -21,9 +21,9 @@
 | 17 |  |  |  |  |  |
 | 18 | DAILY CHART F4 |  | Y |  |  |
 | 19 |  | Y |  |  |  |
-| 20 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 20 | OCR(39c) | - | img:1 | - | 中口 / Figure 6.2 - Bullish candles. / 20 |
 | 21 |  | Y |  |  |  |
-| 22 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 22 | OCR(34c) | - | img:1 | - | Figure 6.4 - Bearish candles. / 22 |
 | 23 |  | Y |  |  |  |
 | 24 |  | Y |  |  |  |
 | 25 |  | Y |  |  |  |
@@ -53,7 +53,7 @@
 | 49 |  |  |  |  |  |
 | 50 |  |  |  |  |  |
 | 51 |  |  |  |  |  |
-| 52 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 52 | OCR(76c) | - | img:1 | - | b0SCTY-1Day / Price (Candle) / 1Day / 27.0M / 20.2M / 13.5M / 3/02/2016 / 52 |
 | 53 |  |  | Y |  |  |
 | 54 |  |  | Y |  |  |
 | 55 |  |  | Y |  |  |

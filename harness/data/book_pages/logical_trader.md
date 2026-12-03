@@ -1,8 +1,8 @@
-# logical_trader — 135 pages (images: 135)
+# logical_trader — 135 pages (images: 135, OCR pages: 1)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(60c) | - | img:1 | - | THELOGICALTRADER / APPLYINGAMETHODTETHEMADNESS / MARKRFISHER |
 | 2 | THE LOGICAL TRADER |  |  |  |  |
 | 3 |  |  |  |  | Requests to  the Publisher for permission should be addressed to the Permissions  Department, john Wiley&. |
 | 4 | TABLE OF CONTENTS I |  | Y |  |  |

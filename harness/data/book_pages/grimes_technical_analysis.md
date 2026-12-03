@@ -1,15 +1,15 @@
-# grimes_technical_analysis — 663 pages (images: 262)
+# grimes_technical_analysis — 663 pages (images: 262, OCR pages: 35)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(137c) | - | img:1 | - | WILEYTrading / MARKETSTRUCTURE / PRICEACTION,AND / TRADINGSTRATEGIES / THE / ART / SCIENCE / AND / OF / TECHNICAL / ANALYSIS / ADAMGRIMES |
 | 2 | DEFINING A TRADING EDGE |  | Y |  |  |
 | 3 | CHARTING BY HAND |  | Y |  |  |
 | 4 | FAILURE TEST |  | Y |  | Part III: Trading Strategies CHAPTER 6: Practical Trading Templates FAILURE TEST PULLBACK, BUYING SUPPORT OR SHORTING RESISTANCE PULLBACK, ENTERING LO |
 | 5 | RISK AND POSITION SIZING |  | Y |  | CHAPTER 9: Risk Management RISK AND POSITION SIZING THEORETICAL PERSPECTIVES ON RISK MISUNDERSTOOD RISK PRACTICAL RISKS IN TRADING SUMMARY CHAPTER 10: |
 | 6 | SUMMARY |  | Y |  |  |
 | 7 |  |  |  |  |  |
-| 8 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 8 | OCR(162c) | - | img:1 | - | The Art and / Science of / Technical / Analysis / MarketStructure,PriceAction, / andTradingStrategies / ADAMGRIMES / WILEY / John Wiley&Sons |
 | 9 |  |  | Y |  | Requests to the Publisher for permission should be addressed to the Permissions Department, John Wiley & Sons, Inc., 111 River Street, Hoboken, NJ 070 |
 | 10 |  |  |  |  |  |
 | 11 |  |  | Y |  |  |
@@ -83,7 +83,7 @@
 | 79 |  |  | Y |  | By the time you see the support level is holding, the market will already be far from the level, increasing the size of the stop loss needed. |
 | 80 | SUMMARY |  | Y |  | This is not a fatal flaw, but it must be considered in your risk management scheme. |
 | 81 |  |  |  |  |  |
-| 82 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 82 | OCR(43c) | - | img:0 | - | PART II / Market Structure / OceanofPDF.com |
 | 83 | CHAPTER 3 |  | Y |  | The classic chart patterns (head and shoulders, double top, pennant, flag, wedge, etc.) are one attempt at providing structure. |
 | 84 |  |  | Y |  | It is also reasonable to ask why this structure should exist at all, and there are several possible answers. |
 | 85 |  |  | Y |  | There must be a firm theoretical foundation for anything in the market; you should be able to clearly articulate why something should be the way it is |
@@ -195,7 +195,7 @@
 | 191 |  |  | Y |  | The point is that we do not know and can never understand the real motivations of these large players, especially since we are presenting a composite  |
 | 192 |  |  | Y |  | There are a few valuable lessons here: Do not expect levels to hold cleanly. |
 | 193 |  |  | Y |  | If this campaign is successful, you will be able to sell a significant portion of your position into the volatility resulting from those orders, and,  |
-| 194 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 194 | OCR(2098c) | - | img:0 | - | described, where a market trades beyond a significant level just far enough / to trigger stops without any significant follow-through beyond |
 | 195 |  |  | Y |  | FIGURE 5.6 Points A Show Good Examples of Breakout Failures; B is More Typical of Continuation Below the Level At the risk of confusing the issue slig |
 | 196 |  |  | Y |  | Even so, traders who focus on these trades must be prepared to be wrong many times and perhaps to make multiple adjustments to positions as the market |
 | 197 |  |  | Y |  | If they give up or fail, buyers will step in aggressively and bid the market back above support, which will show on price charts as a few large bars w |
@@ -242,7 +242,7 @@
 | 238 |  |  | Y |  | All of the information in the sections on trend structure must eventually be considered in trading these patterns and incorporated into your trading p |
 | 239 | PULLBACK, ENTERING LOWER TIME |  | Y |  | This entry has the advantage of offering the confirmation of momentum with the trade-off that trade location will not be as good. |
 | 240 |  |  | Y |  |  |
-| 241 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 241 | OCR(1377c) | - | img:1 | - | Figure 6.9 A Breakout on the Intraday (Left Pane) Serves as an Entry into / the Higher Time Frame Pattern / DNDN-78min DendreonCorp / -42.00 |
 | 242 |  |  | Y |  | If you do enter on the gap, will you enter your entire position or perhaps only a partial and look to add the rest at a later point? |
 | 243 |  |  | Y |  | very tight stop with the plan to reenter will incur multiple transaction costs (including paying the spread, which is not trivial in some markets or t |
 | 244 | TRADING COMPLEX PULLBACKS |  |  |  |  |
@@ -342,7 +342,7 @@
 | 338 |  | Y | Y |  | The most important thing is that every trade, without exception, has a precise initial risk point defined at the time of entry. |
 | 339 | SETTING PRICE TARGETS |  |  |  | where you are getting out if you are wrong, and you must always respect that level. |
 | 340 |  |  |  |  | As much as possible, you want these profit-taking limit orders to be working in overnight, thin markets, because sometimes other traders will make mis |
-| 341 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 341 | OCR(2378c) | - | img:0 | - | be traded through to be filled. In other words, a limit to sell at $10.00 will / certainly not be filled if the highest price is $9.99, and, |
 | 342 |  |  | Y |  | that move with the trade according to some rule set. |
 | 343 |  |  | Y |  | The Parabolic, as it is usually called, was originally intended to be a complete trading system designed to keep traders always in the market, flippin |
 | 344 |  |  |  |  | Though it is difficult to trade the Parabolic as a stand-alone system in the always-in context that was originally intended, it can be an extremely us |
@@ -485,42 +485,42 @@
 | 481 | SUMMARY |  | Y |  | In particular, the broad ideas for managing exposure in developing trades and for clearly defining the risk for all initial trade entries are nearly u |
 | 482 | PART IV |  |  |  |  |
 | 483 | CHAPTER 11 |  |  |  | 6 BCE) At one point or another, everyone who has interactions with the market asks oneself, “Why is trading so hard?” There are legitimate reasons why |
-| 484 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 485 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 486 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 487 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 488 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 489 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 484 | OCR(2057c) | - | img:0 | - | enemy in the marketplace. It is not so much that the market is against us; it / is that the market sets us against ourselves. / These issues |
+| 485 | OCR(1946c) | - | img:0 | - | PSYCHOLOGICAL CHALLENGES OF / THEMARKETPLACE / The psychological demands of trading are almost unique in the human / experience. First, ther |
+| 486 | OCR(1918c) | - | img:0 | - | adrenaline flood associated with the fight-or-flight response might have / been useful in fleeing from a saber-toothed tiger. It is easy to  |
+| 487 | OCR(2012c) | - | img:0 | - | fluctuations in the market. It is impossible to overestimate the seriousness / of thisbias. / Heuristics / A heuristic is a rule of thumb, a |
+| 488 | OCR(2090c) | - | img:0 | - | (HFT) algorithms stealing from traders, or big banks heedlessly pushing / markets around. Some or all of these things may happen, but here i |
+| 489 | OCR(2137c) | - | img:0 | - | action, but then we sit at our desk and maybe squeeze a stress ball if we're / really worked up. Nothing in the history of our evolution has |
 | 490 |  | Y |  |  | If you are a short-term trader, immediately exit any position that is showing a loss, and place breakeven or better stops on any other open trades. |
-| 491 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 492 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 493 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 491 | OCR(1996c) | - | img:0 | - | over time, but breaking the destructive cycle before it has a serious effect on / your trading account is the key. / COGNITIVEBIASES / This  |
+| 492 | OCR(2142c) | - | img:0 | - | It is also worth considering that there are cases in which the gambler's / fallacy must be modified in market situations. The market is not  |
+| 493 | OCR(2374c) | - | img:0 | - | even. There is good justification for the old adage to “cut your losers and let / d un  on n s pu    u sm os / Another related problem, espe |
 | 494 |  |  | Y |  | never as good as we think we are, and markets are far more random and far less knowable than we wished they were. |
-| 495 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 496 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 497 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 498 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 499 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 500 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 501 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 502 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 503 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 495 | OCR(2029c) | - | img:0 | - | Recency Bias / Recency bias is the tendency to overweight recent information, or / information near the end of a series. Good public speaker |
+| 496 | OCR(2020c) | - | img:0 | - | competitive tasks with clearly defined and familiar outcomes where the / individual seems to have the ability to make a choice. In an experi |
+| 497 | OCR(2282c) | - | img:0 | - | sometimes more than once, while a student who puts a big “X" in the / middle of a single sheet of paper receives a perfect score for what wa |
+| 498 | OCR(1962c) | - | img:0 | - | statistics to separate reality from your emotional perceptions. Learn from 20 / or 30 trades, not one. Make decisions about changing your tr |
+| 499 | OCR(2069c) | - | img:0 | - | ego can lead traders to the point where they are fighting the market, or / where they hold a position at a significant loss because they are |
+| 500 | OCR(2511c) | - | img:0 | - | ourselves for susceptibility to errors, we can often intervene before the / emotional reaction has resulted in a poor decision. / The reason |
+| 501 | OCR(2322c) | - | img:0 | - | INTUITION / Intuition is an important part of the trading process for many traders and / styles of trading. It is certainly more important t |
+| 502 | OCR(2137c) | - | img:0 | - | activated the cognitive machinery on another level. There are two important / structured data, which is the focus of much of this book. Equa |
+| 503 | OCR(3066c) | - | img:0 | - | Where Does Intuition Come From? / There have been many studies in the social sciences and in psychology that have established / the reality  |
 | 504 |  |  | Y |  |  |
-| 505 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 506 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 505 | OCR(2340c) | - | img:0 | - | intuition, but it is also important to guard against emotional distortions due / to fear and greed. / The interplay of emotion and intuition |
+| 506 | OCR(2150c) | - | img:0 | - | progress to memorizing full games of grandmasters. The novice martial / artist spends a lot of time learning to do basic things like standin |
 | 507 |  |  |  |  | The task must have clearly defined goals, so we know what must be done and how much progress we are making toward accomplishing those goals. |
-| 508 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 509 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 508 | OCR(2307c) | - | img:0 | - | conditions does not guarantee that flow will be achieved, but, without them, / it is not possible. / 1. The activity must have clearly defin |
+| 509 | OCR(929c) | - | img:1 | - | FIGURE 11.1 Csikszentmihalyi's Performer State as a Function of / Challenges and Skills / Source: Adapted from Mihaly Csikszentmihalyi, Find |
 | 510 |  |  |  |  | There is the risk that when we focus on many things at the same time we will do many things, but do nothing well. |
 | 511 | PRACTICAL PSYCHOLOGY | Y | Y |  | Turn off the television, avoid Internet chats, do not check e- mail, and sequester yourself physically. |
 | 512 |  |  |  |  | Many new traders are trading methods and ideas in the market that do not have an edge and, rather than rectifying the real problem, they focus on the  |
 | 513 |  | Y |  |  | Every piece of their trading methodology and trading plan must be shaped by who the trader is. |
-| 514 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 515 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 514 | OCR(2266c) | - | img:0 | - | intuitive,but these traders are at a disadvantage because shorting stocks / also needs to quickly become intuitive. / Choose a Time Frame /  |
+| 515 | OCR(2274c) | - | img:0 | - | euphoria to despair, usually several times in a single trading day. Unless / you have the emotional control of a Buddhist monk, day trading  |
 | 516 |  |  |  |  | There are advantages to trend following: with-trend trades tend to be less transactionally oriented, and it is possible for a single successful trend  |
-| 517 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 518 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 519 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 517 | OCR(1998c) | - | img:0 | - | Scalping refers to a style of trading that focuses on a large number of very / small trades. We usually think of this on very short time fra |
+| 518 | OCR(2368c) | - | img:0 | - | and they could be well-equipped to do quantitative system development. / Some traders also find success with a hybrid approach, utilizing a  |
+| 519 | OCR(2078c) | - | img:0 | - | reason that many traders fail: they are drawn to the markets and to trading / by what they perceive as a challenging, glamorous adventure, a |
 | 520 | CHAPTER 12 |  |  |  | The lessons of statistical tendencies and market structure are universal; ideas regarding trade and risk management are important for everyone, and ca |
 | 521 | THE PROCESS | Y | Y |  | Most traders should probably spend three months or so in this stage. |
 | 522 |  | Y |  |  | Mistakes are common in this stage, but they are also learning opportunities, so trade size must be kept small enough that they are not too destructive |
@@ -588,8 +588,8 @@
 | 584 |  |  |  |  |  |
 | 585 |  |  |  |  |  |
 | 586 | APPENDIX C |  | Y |  |  |
-| 587 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 588 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 587 | OCR(3192c) | - | img:1 | - | Trade / Position / Initial / Account / Net / P&L as / P&L as % / Pro Forma / ID / System / Value / Risk / Net Liq / P&L / %R / Position Val  |
+| 588 | OCR(14c) | - | img:0 | - | OceanofPDF.com |
 | 589 |  |  | Y |  | always-in A colloquialism for styles of trading that seek to always have a position in the market, reversing from long to short based on technical sig |
 | 590 |  |  | Y |  | backtesting Applying a rule set to historical prices to see how it would have performed in terms of returns, volatility, and stability. |
 | 591 |  | Y | Y |  | black boxes A term usually reserved for completely computerized and rule-based trading systems. |

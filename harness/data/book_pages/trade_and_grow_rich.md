@@ -1,9 +1,9 @@
-# trade_and_grow_rich — 168 pages (images: 103)
+# trade_and_grow_rich — 168 pages (images: 103, OCR pages: 3)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 2 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(98c) | - | img:1 | - | TRADE / AND / GROW / ADVENTUROUSJOURNEYTOSUCCESSFULTRADING / INDRAZITHSHANTHARAJ / KIRANKUMARNAYAK |
+| 2 | OCR(153c) | - | img:1 | - | TRADE / AND GROW / RICH / ADVENTUROUSJOURNEY TO SUCCESSFULTRADING / INDRAZITHSHANTHARAJ / KIRANKUMARNAYAK / notionpress / INDIA .S / SINGAPO |
 | 3 |  |  |  |  | Neither the Publisher nor Editor endorse or approve the Content of this book or guarantee the reliability, accuracy or completeness of the Content pub |
 | 4 |  |  |  |  |  |
 | 5 |  |  | Y |  | Each individual risk appetite and expectation from the market is different. |
@@ -125,7 +125,7 @@
 | 121 |  | Y |  |  | One of Jim Rohn’s famous quotes is, ‘You are the average of the 5 people you spend the most time with,’ and by having a mentor you will spend at least |
 | 122 |  |  |  |  | Be Respectful of Your Mentor’s Time Do not overburden him by demanding too much time or too many contacts. |
 | 123 |  | Y |  |  |  |
-| 124 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 124 | OCR(10c) | - | img:0 | - | Interviews |
 | 125 |  | Y |  |  | One should never stop learning and should complete their basic education first, as there is a saying, ‘Once we stop learning, we die —or at least we s |
 | 126 |  | Y | Y |  | Loss equals failure, and we are never taught properly how to take failures. |
 | 127 |  | Y |  |  | Limit your risk when you are starting out to ensure you can profit over the long term. |

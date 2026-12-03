@@ -1,8 +1,8 @@
-# kaufman_systems_methods — 1232 pages (images: 2891)
+# kaufman_systems_methods — 1232 pages (images: 2891, OCR pages: 6)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:2 | - | - |
+| 1 | OCR(124c) | - | img:2 | - | WILEYTrading / TRADING / SYSTEMS / AND / METHODS / +Website / FIFTH EDITION / PERRYJ.KAUFMAN /  Courtesy www.pdfbooksfree.pk |
 | 2 |  |  |  |  |  |
 | 3 |  |  |  |  |  |
 | 4 |  |  |  |  | Book topics range from portfolio management to e-commerce, risk management,  fi nancial engineering, valuation and fi nancial instrument analysis, as  |
@@ -394,7 +394,7 @@
 | 390 | MOMENTUM |  |  |  | Having made a point of saying that momentum is change over time, which it is, the  “industry” uses momentum to mean price change with the time implied |
 | 391 |  |  | Y |  | If prices had increased to point p2, then the momentum would have been greater, and the angle a′ would have been larger. |
 | 392 |  |  | Y |  |  |
-| 393 | SCANNED (OCR pending) | - | img:4 | - | - |
+| 393 | OCR(1985c) | - | img:4 | - | MomentumandOscillators / 373 / AOLCSV-Daily 02/08/2002C=27.36▪1.917.50% 0=25.45 H=27.70 L=25.40 V=298429 MovAvg2lines(Close,20.40.0)27.5429. |
 | 394 |  |  | Y |  |  |
 | 395 |  |  |  |  | A buy signal  occurs whenever the value of the momentum turns from negative to positive, and a sell signal is when the opposite occurs, as shown in Fi |
 | 396 |  |  | Y |  |  |
@@ -705,7 +705,7 @@
 | 701 |  | Y |  |  | To remove the ambiguity of this last situation, calculate ω =ω  0.00464 cos W, where sinWW  W = γ If u f < ω then the eclipse is annular-total; otherw |
 | 702 |  |  |  |  |  |
 | 703 |  |  |  |  |  |
-| 704 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 704 | OCR(28c) | - | img:1 | - | Courtesy www.pdfbooksfree.pk |
 | 705 | C HAPTER 15 | Y | Y |  | Traders have always looked for patterns  in price movement. |
 | 706 |  |  | Y |  |  |
 | 707 | PROJECTING DAILY HIGHS AND LOWS |  | Y |  | Nevertheless, many traders project these values and seem to use them with success. |
@@ -759,9 +759,9 @@
 | 755 | ARTIFICIAL INTELLIGENCE METHODS | Y | Y |  | Pattern Recognition 735 market is about 55%, due to investor bias and the uptick rule. |
 | 756 |  | Y | Y |  | The computer starts with rules relative to the problem, then  records the successful and unsuccessful experiences. |
 | 757 | C HAPTER 1 6 |  | Y |  | While trading for a liv- ing is always diffi cult, day trading puts more restrictions on the rules, requiring you to  extract a profi t during a very  |
-| 758 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 759 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 760 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 758 | OCR(3442c) | - | img:1 | - | 882 / TRADINGSYSTEMSANDMETHODS / EUREX, the largest European exchange, has been fully electronic since its inception; France's / MATIF, Lond |
+| 759 | OCR(1914c) | - | img:1 | - | 5,850,680 / 188,980,271 / 72,251,080 / 7,294,318 / 26,463,757 / 15,242,295 / 3,182,011 / 2010 / 1.72 / 0.46 / 0.42 / 4.13 / 1.06 / 0.73 / 11 |
+| 760 | OCR(3108c) | - | img:1 | - | 740 / TRADINGSYSTEMSANDMETHODS / dailypricemoves in dollars oreuros,the averagepercentage volatility,and the average / volume,for a selectio |
 | 761 |  | Y | Y |  | Rather than chasing an entry price, waiting for prices to reverse will  reduce risk and increase the chance of a profi t. |
 | 762 |  |  |  |  | The impact of slippage on a mean-reverting strategy depends on how often it achieves  its profi t targets because taking profi ts is also trading agai |
 | 763 |  |  | Y |  | If, however, there are  10% unables, those missed opportunities must come from the profi ts; if the market was moving in the opposite way, you would g |

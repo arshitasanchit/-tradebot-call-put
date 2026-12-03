@@ -1,8 +1,8 @@
-# trend_following_covel — 161 pages (images: 74)
+# trend_following_covel — 161 pages (images: 74, OCR pages: 5)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(186c) | - | img:1 | - | ForewordbyBARRYRITHOLTZ / THE BESTSELLING CLASSIC / TREND / FOLLOWING / REVISED& EXTENDED FIFTH EDITION / How to Make a Fortune in Bull, Bea |
 | 2 |  |  |  |  |  |
 | 3 |  | Y |  |  |  |
 | 4 |  |  |  |  |  |
@@ -22,10 +22,10 @@
 | 18 |  |  | Y |  |  |
 | 19 |  |  |  |  |  |
 | 20 |  |  |  |  |  |
-| 21 | SCANNED (OCR pending) | - | img:2 | - | - |
+| 21 | OCR(438c) | - | img:2 | - | 122 / Big Events, Crashes, and Panics / 86.000 / 84.000 / US:Dollar Index / 82.000 / 80.000 / 78.000 / 76.000 / 74.000 / 72.000 / Mar 30 / J |
 | 22 |  |  |  |  |  |
-| 23 | SCANNED (OCR pending) | - | img:2 | - | - |
-| 24 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 23 | OCR(445c) | - | img:2 | - | 124 / Big Events, Crashes, and Panics / 140 / 120 / 100 / December Crude Oil / 80 / 60 / ... / May 30 / Jun 16 / Jun 30 / Jul15 / Jul 31 / A |
+| 24 | OCR(619c) | - | img:1 | - | Trend Following Principles / 125 / Itmaysurprisemanyto / knove that in my method of / trading,ehen I see by my / records that an upeard / tr |
 | 25 |  |  |  |  |  |
 | 26 |  |  |  |  |  |
 | 27 |  |  |  |  |  |
@@ -92,7 +92,7 @@
 | 88 |  |  |  |  | Trend Following Research 419 c20 419 15 March 2017 6:44 PM ∆() *tanh () * (),tabs st s tn=+ ⎛ ⎝⎜ ⎞ ⎠⎟ + ξ (4.1) FIGURE 20.5: Fit of the Scatter Plot o |
 | 89 |  |  |  |  |  |
 | 90 |  |  |  |  |  |
-| 91 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 91 | OCR(429c) | - | img:0 | - | 426 / Trend Following / 350% / CumulativeUncompoundedPerformance( / 300% / 250% / 200% / 150% / 100% / 50% / 0% / -50% / 998 / 6 / 000000000 |
 | 92 |  |  |  |  | BO Turtle-Donchian Turtle-3x MA Z-Score Trend Deviation MA Crossover Percentile Information Ratio FIGURE 21.2: Simulated Risk-Adjusted Performance of  |
 | 93 |  |  |  |  |  |
 | 94 |  |  |  |  |  |

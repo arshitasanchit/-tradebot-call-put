@@ -1,8 +1,8 @@
-# candle_bible — 168 pages (images: 281)
+# candle_bible — 168 pages (images: 281, OCR pages: 4)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:2 | - | - |
+| 1 | OCR(153c) | - | img:2 | - | THE CANDLESTICK TRADING BIBLE / THE / CANDLESTICK / TRADING / BIBLE / INVENTEDBYMUNEHISAHOMMA / The most successful trader in history / KFX  |
 | 2 | THE CANDLESTICK TRADING BIBLE | Y | Y |  |  |
 | 3 | THE CANDLESTICK TRADING BIBLE | Y | Y |  | 3    THE CANDLESTICK TRADING BIBLE  Trading the Pin Bar Candle With The Trend 88  Trading Tactics 92  Trading Pin Bars with Confluence 96  Pin Bar Tra |
 | 4 | THE CANDLESTICK TRADING BIBLE | Y | Y |  | The Candlestick trading bible is the trading method that is going to  finally take your trading to where it should be, consistent, profitable,  easy a |
@@ -117,10 +117,10 @@
 | 113 | THE CANDLESTICK TRADING BIBLE | Y | Y |  | When you are analyzing your charts, bear in mind that the markets  move in trends, and trading with the trend is the most important  element in your t |
 | 114 | THE CANDLESTICK TRADING BIBLE | Y | Y |  |  |
 | 115 | THE CANDLESTICK TRADING BIBLE | Y | Y |  | 3-The signal:  The signal here is an engulfing bar pattern; you can apply the same  rules when trading the inside bar candlestick pattern  Your abilit |
-| 116 | SCANNED (OCR pending) | - | img:2 | - | - |
+| 116 | OCR(272c) | - | img:2 | - | THE CANDLESTICK TRADING BIBLE / →AUDNZD,H4 1.10520 1.11128 1.10453 1,11065 / engulfing bar / resistancebecomessupport / 26 Sep 201628Sep 00: |
 | 117 | THE CANDLESTICK TRADING BIBLE | Y | Y |  | This trading technical tool doesn’t apply to all markets, don’t never try  to use it in range bound or untradeable markets. |
 | 118 | THE CANDLESTICK TRADING BIBLE | Y | Y |  |  |
-| 119 | SCANNED (OCR pending) | - | img:2 | - | - |
+| 119 | OCR(302c) | - | img:2 | - | THECANDLESTICKTRADINGBIBLE / OIL,Daily 48.82 49.63 48.74 49.36 / engulfing bar signal / 21movingaverage / engulfing bar signal / 8 moving av |
 | 120 | THE CANDLESTICK TRADING BIBLE | Y | Y |  |  |
 | 121 | THE CANDLESTICK TRADING BIBLE | Y | Y |  | 121    THE CANDLESTICK TRADING BIBLE  In the example above, the engulfing bar price action signal matches up  with the 50 % and 61 % Fibonacci retrace |
 | 122 | THE CANDLESTICK TRADING BIBLE | Y | Y |  |  |
@@ -165,7 +165,7 @@
 | 161 | THE CANDLESTICK TRADING BIBLE | Y | Y |  |  |
 | 162 | THE CANDLESTICK TRADING BIBLE | Y |  |  | i don’t want you to think like  them, you should think differently if you want to become a successful  trader. |
 | 163 | THE CANDLESTICK TRADING BIBLE | Y |  |  | If you open a mini trading account, you should think in term of the  dollars risked instead of pips. |
-| 164 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 164 | OCR(139c) | - | img:1 | - | THECANDLESTICKTRADINGBIBLE / can take the advantage of the risk to reward ratio, you will always be / profitable. / 164 / KFX / KohanFx.com |
 | 165 | THE CANDLESTICK TRADING BIBLE | Y |  |  | 165    THE CANDLESTICK TRADING BIBLE  The importance of a Stop loss  All good methodologies use stops. |
 | 166 | THE CANDLESTICK TRADING BIBLE | Y |  |  | Don’t ever borrow  money or risk big amounts of money that you can’t afford to lose. |
 | 167 | THE CANDLESTICK TRADING BIBLE | Y |  |  | If you don’t follow the rules, you will end up blowing up your entire  trading account. |

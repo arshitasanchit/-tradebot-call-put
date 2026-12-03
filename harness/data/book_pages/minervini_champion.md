@@ -1,9 +1,9 @@
-# minervini_champion — 218 pages (images: 87)
+# minervini_champion — 218 pages (images: 87, OCR pages: 6)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 2 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 1 | OCR(188c) | - | img:1 | - | The Secrets, / Rules & Blunt / TruthsofaStock / MarketWizard / Think / &Trade / Like a / Champion / MARKMINERVINI / U.S.INVESTINGCHAMPION /  |
+| 2 | OCR(31c) | - | img:0 | - | Think and Trade Like a Champion |
 | 3 | MARK MINERVINI |  |  |  | Think and Trade Like a Champion The Secrets, Rules & Blunt Truths of a Stock Market Wizard MARK MINERVINI Access Publishing Group, LLC |
 | 4 |  |  |  |  | Readers should consult with a professional where appropriate. |
 | 5 | INTRODUCTION |  |  |  | Contents INTRODUCTION First Steps to Thinking and Trading Like a Champion SECTION 1 Always Go in with a Plan SECTION 2 Approach Every Trade Risk-First |
@@ -216,7 +216,7 @@
 | 212 |  |  | Y |  | keeping a journal, 75 keeping yourself honest, 73–75 measuring results, 72–73 monthly tracker, 78 personal bell curve, 80–81 spreadsheets, 76 statisti |
 | 213 |  |  | Y |  |  |
 | 214 |  |  | Y |  |  |
-| 215 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 216 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 217 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 218 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 215 | OCR(79c) | - | img:1 | - | Better Investing. / Minervini Private Access / A Click Away / www.minervini.com |
+| 216 | OCR(1026c) | - | img:1 | - | EARNWHILEYOULEARN / TradewithMarkMinervini-LIVE！ / Buys&sells / Access archive and / in real-time. / current holdings. / Forward alerts to y |
+| 217 | OCR(648c) | - | img:1 | - | Lean / Becomea / howto / Smarter / greatly / improve / your / More Successful / trading / results / Investor / AttendaStockInvestingWorkshop |
+| 218 | OCR(34c) | - | img:0 | - | Table of Contents / Champion_ebook |

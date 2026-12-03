@@ -1,17 +1,17 @@
-# oneil_how_to_make_money — 143 pages (images: 259)
+# oneil_how_to_make_money — 143 pages (images: 259, OCR pages: 5)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 2 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 3 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(93c) | - | img:1 | - | InvestingEbooks.NET / WALLS / ←1-9 / ST / VisitInvestingEbooks.NETformorefinancialinformation |
+| 2 | OCR(1551c) | - | img:1 | - | HOW TO / $10.95 U.S.A. / Get 2 fpee / Investing / weeks vf / Investor's / The best-selling guide to mastering the market, / Business / now r |
+| 3 | OCR(41c) | - | img:1 | - | How to Make / Money in / Stocks / 19A3265 |
 | 4 |  |  | Y |  |  |
 | 5 |  |  |  |  |  |
 | 6 |  | Y | Y |  |  |
 | 7 | THE MARKET RECOVERED AND ULTIMATELYSOARED INTO NEW |  | Y |  | Should You Diversify, Invest for the Long Pull, Buy on Margin, Seil Short? |
 | 8 |  |  | Y |  | It's that they don't understand the market, and when you don't understand something you are unsure, maybe even afraid. |
-| 9 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 10 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 9 | OCR(31c) | - | img:0 | - | How to Make / Money in / Stocks |
+| 10 | OCR(167c) | - | img:1 | - | PART / A Winning / 101 Prescott Street, Wellesley Hils, MA 02181-3319. / America's Great Continuing Growth Story / System: / C-A-N S-L-I-M / |
 | 11 | YOU CAN | Y | Y |  | I believe that most people in this country and many others through- out the free world, young and old, regardless of profession, education, background |
 | 12 |  | Y | Y |  | Would you like to know the common characteristics and secret rules of success we discovered from this intensive study of all past glamorous stock mark |
 | 13 |  | Y |  |  | If the best Stocks had profit increases of this magnitude before they advanced rapidly in price, why should you settle for mediocre or down earnings? |

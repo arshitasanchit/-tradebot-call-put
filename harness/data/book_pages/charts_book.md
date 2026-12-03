@@ -1,14 +1,14 @@
-# charts_book — 459 pages (images: 571)
+# charts_book — 459 pages (images: 571, OCR pages: 26)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(345c) | - | img:1 | - | BESTSELLER / 17,000+ / HOWTOMAKE / COPIESSOLD / MONEY / TRADING / WITHCHARTS / With 175+Large-Sized Charts / from Indian Markets / "Gujral h |
 | 2 |  |  | Y |  | In this bestselling book, Ashwani Gujral shows how you too can make money in any type of market by correctly identifying the market’s mood from the va |
 | 3 |  |  |  |  | “A must read for anyone interested in trading the Indian markets.” – Technical Analysis of Stocks and Commodities Magazine, USA |
 | 4 |  |  | Y |  |  |
 | 5 |  |  |  |  |  |
-| 6 | SCANNED (OCR pending) | - | img:0 | - | - |
-| 7 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 6 | OCR(0c) | - | img:0 | - |  |
+| 7 | OCR(133c) | - | img:1 | - | HOW TO MAKE / MONEY / TRADING / WITHCHARTS / Edition / Ashwani Gujral / PrasannaKhemariya / VISION / BOOKS / www.visionbooksindia.com |
 | 8 |  | Y |  |  | They always inspire me to remain bullish on life. |
 | 9 |  |  |  |  |  |
 | 10 |  |  | Y |  |  |
@@ -23,11 +23,11 @@
 | 19 |  | Y | Y |  | Reversal patterns like head and shoulder patterns, basing formations and broadening formations are dealt with in the fourth chapter. |
 | 20 |  |  | Y |  | If they buy two stocks, they exit from the one which is giving them profit and stick with the loser. |
 | 21 |  | Y | Y |  | If you follow the simple rules of the game, you will reap market profits. |
-| 22 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 22 | OCR(39c) | - | img:0 | - | New Delhi / ASHWANIGUJRAL / 21 May 2018 |
 | 23 |  |  | Y |  |  |
 | 24 |  |  |  |  |  |
-| 25 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 26 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 25 | OCR(14c) | - | img:1 | - | Chapter 1 / P√ |
+| 26 | OCR(12c) | - | img:0 | - | Introduction |
 | 27 |  |  | Y |  |  |
 | 28 |  |  |  |  |  |
 | 29 |  |  |  |  | Working of the Indian Stock Markets If you want to buy / sell shares on the India stock market, you have to first place your order with a broker. |
@@ -66,10 +66,10 @@
 | 62 |  |  | Y |  | That should be your objective too; train your eyes to see the charts. |
 | 63 |  |  | Y |  | One should use at least two time frames to get a feel of the market’s direction. |
 | 64 |  |  | Y |  | Use at least two or three time frames to analyze the market’s direction. |
-| 65 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 65 | OCR(14c) | - | img:1 | - | Chapter 2 / P√ |
 | 66 |  |  |  |  |  |
 | 67 |  | Y | Y |  |  |
-| 68 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 68 | OCR(39c) | - | img:0 | - | the ADX is not a directional indicator. |
 | 69 |  |  | Y |  |  |
 | 70 |  |  |  |  |  |
 | 71 |  |  |  |  | Directional Indicator Trading Rules In its most basic form, buy and sell decisions can be taken by +DI and –DI crossovers: One can go long when +DI mo |
@@ -81,12 +81,12 @@
 | 77 |  | Y | Y |  |  |
 | 78 |  | Y | Y |  | You should not consider a stock to be trending if its ADX is under 30 and declining towards 20, or if it is below 20. |
 | 79 |  | Y |  |  | Summary If ADX is between 0 and 25, then the security concerned is in a trading range. |
-| 80 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 81 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 80 | OCR(14c) | - | img:1 | - | Chapter 3 / P√ |
+| 81 | OCR(40c) | - | img:0 | - | Trend Lines / "The trend is your friend" |
 | 82 |  |  | Y |  | Trend lines are an important tool in technical analysis for both trend identification and confirmation. |
 | 83 |  |  | Y |  | How Trend Lines Are Drawn Trend lines connect a series of high or low price points in order to define or confirm a trend. |
 | 84 |  | Y | Y |  | The second low must be higher than the first one for the line to have a positive slope. |
-| 85 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 85 | OCR(0c) | - | img:1 | - |  |
 | 86 |  |  | Y |  | The second price high must be lower than the first one for the line to have a negative slope. |
 | 87 |  |  | Y |  |  |
 | 88 |  |  | Y |  | The general rule in technical analysis is that it takes two points to draw a trend line and a third point confirms its validity. |
@@ -105,7 +105,7 @@
 | 101 |  | Y | Y |  | A doji invariably occurs whenever a trend stalls, or when a reversal is imminent. |
 | 102 |  | Y | Y |  | The lower wick should be longer than the upper body. |
 | 103 |  | Y | Y |  |  |
-| 104 | SCANNED (OCR pending) | - | img:3 | - | - |
+| 104 | OCR(947c) | - | img:3 | - | be bottoming out. It indicates that bulls may be coming back which will lead / to a trend reversal. / Dark Cloud — Bearish / Dark Cloud / (D |
 | 105 |  | Y | Y |  | This will be confirmed if the next day is another down session. |
 | 106 |  | Y | Y |  |  |
 | 107 |  | Y | Y |  | Using Candlesticks in Conjunction with Trend Lines By now it should be clear that in contrast to the Western indicators, candlestick patterns directly |
@@ -117,7 +117,7 @@
 | 113 |  |  | Y |  | Other tools — such as horizontal support and resistance levels or peak-and-trough analysis — should be employed to validate trend line breaks. |
 | 114 |  | Y | Y |  | An up sloping trend line along with rising volumes confirms the reliability of a trend line. |
 | 115 |  | Y | Y |  |  |
-| 116 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 116 | OCR(14c) | - | img:1 | - | Chapter 4 / P√ |
 | 117 |  |  | Y |  | Reversal Patterns – 1 Head and Shoulders, Basing Formation, Broadening Formations In Chapter 3 we learnt about charts, trend lines, and support and re |
 | 118 |  |  | Y |  | Some patterns are very reliable, while others do not end in the price target one would expect. |
 | 119 |  |  | Y |  |  |
@@ -146,7 +146,7 @@
 | 142 |  |  |  |  | You should stay out of the market during such choppy periods as more and more wild swings indicate the possible likelihood of a trend reversal. |
 | 143 |  | Y | Y |  | The head and shoulders pattern is generally a top reversal pattern. |
 | 144 |  |  | Y |  | A failed head and shoulders top often leads to a very strong rally. |
-| 145 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 145 | OCR(14c) | - | img:1 | - | Chapter 5 / P√ |
 | 146 |  |  | Y |  |  |
 | 147 |  |  | Y |  |  |
 | 148 |  |  | Y |  | Triangle breakouts and breakdowns often tend to correct back towards the apex of the triangle, which acts as support or resistance and provides a low  |
@@ -169,8 +169,8 @@
 | 165 |  | Y | Y |  | In Figure 5.16, the curious and confusing bottom formation that Indian Oil Corporation (IOC) developed in June 2006 at    309, turned into symmetrical |
 | 166 |  |  | Y |  | confidence to take the trade, you must have a defined exit point that allows you to minimize risk if you are wrong and have to exit, and you have to a |
 | 167 |  |  | Y |  | Look for as much confirmation as possible before entering a trade. |
-| 168 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 169 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 168 | OCR(0c) | - | img:1 | - |  |
+| 169 | OCR(14c) | - | img:1 | - | Chapter 6 / P√ |
 | 170 |  | Y | Y |  |  |
 | 171 |  |  | Y |  | You must have seen cricketers scoring a thousand or more runs in a calendar year. |
 | 172 |  |  | Y |  | enough; the price must also stay within that range for a reasonable amount of time. |
@@ -204,7 +204,7 @@
 | 200 |  |  | Y |  |  |
 | 201 |  |  | Y |  | If the previous move was up, then the flag would slope down. |
 | 202 |  |  | Y |  |  |
-| 203 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 203 | OCR(14c) | - | img:1 | - | Chapter 7 / P√ |
 | 204 |  |  | Y |  | Continuation Patterns – 2 Ascending and Descending Triangles and Head and Shoulders as Consolidation Patterns In Chapter 4 we discussed head and shoul |
 | 205 |  |  | Y |  | Typically, though, even if the market is bearish this chart pattern should be considered as bullish. |
 | 206 |  |  | Y |  | In order for an ascending triangle to qualify as a continuation pattern, the top horizontal line should be formed by the existence of two price highs. |
@@ -232,10 +232,10 @@
 | 228 |  |  | Y |  | Figure 7.16: Head and shoulders pattern for Bajaj Hindustan in a down trend shows the continuation of the existing down trend. |
 | 229 |  |  | Y |  | The minimum target for this pattern is the width of the ascending triangle at its widest point. |
 | 230 |  |  | Y |  | The most common price targets are generally set to equal the entry price minus the vertical height between the two trend lines. |
-| 231 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 231 | OCR(9c) | - | img:1 | - | Chapter 8 |
 | 232 |  |  | Y |  | A match can be fully enjoyed only if there is a crowd present. |
 | 233 |  | Y | Y |  |  |
-| 234 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 234 | OCR(0c) | - | img:1 | - |  |
 | 235 |  | Y | Y |  | The Importance of Volume Volume and Trends In technical analysis, volume is used both for confirming trends and also for confirming the validity of ch |
 | 236 |  | Y | Y |  | Volume and Chart Patterns Volume is also used to confirm chart patterns. |
 | 237 |  |  | Y |  |  |
@@ -265,7 +265,7 @@
 | 261 |  |  | Y |  | Rising prices should be accompanied by rising volume for a healthy up trend. |
 | 262 |  | Y | Y |  | confirm the reversal in trend. |
 | 263 |  |  | Y |  |  |
-| 264 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 264 | OCR(9c) | - | img:1 | - | Chapter 9 |
 | 265 |  |  | Y |  |  |
 | 266 |  | Y | Y |  | But if the car slows down, say to avoid a pot hole or to negotiate a bump, you will not be able to see it slowing down until the speed is noticeably s |
 | 267 |  |  | Y |  | Once the trend is known, we should then be able to successfully trade the trend in order to maximize profits and to keep the cash register ringing. |
@@ -306,7 +306,7 @@
 | 302 |  | Y | Y |  | When all these three indicators are in agreement, traders can take that as a confirmed signal. |
 | 303 |  | Y | Y |  | Summary Moving averages can be effective tools for identifying and confirming trends, identifying support and resistance levels, and developing tradin |
 | 304 |  |  | Y |  |  |
-| 305 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 305 | OCR(15c) | - | img:1 | - | Chapter 10 / P√ |
 | 306 |  |  | Y |  | Do you remember the famous Hutch television advertisement, where a child was shown visiting various places and was always followed by his pet dog — a  |
 | 307 |  |  | Y |  | It’s a great risk management tool because of its ability to identify strategic areas for stop losses. |
 | 308 |  |  | Y |  | Longer periods are used for long term investment as they smoothen the shorter term volatility and are also found to be useful in trading securities th |
@@ -318,7 +318,7 @@
 | 314 |  |  | Y |  |  |
 | 315 |  |  | Y |  |  |
 | 316 |  | Y | Y |  | Some traders also use the center line crossover above or below the zero line to confirm a possible trend reversal. |
-| 317 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 317 | OCR(36c) | - | img:0 | - | consider initiating a long position. |
 | 318 |  |  | Y |  |  |
 | 319 |  | Y | Y |  | One should have exited when prices closed below the 20EMA in May after the occurrence of the divergence. |
 | 320 |  | Y | Y |  | In sideways markets do not follow EMA for either buy or sell signals. |
@@ -340,7 +340,7 @@
 | 336 |  |  | Y |  | Indicator RSI Appropriate Market Phase Trading / Sideways / Consolidation / Range Bound Trading Rules and Setups Use divergences, resistance and suppo |
 | 337 |  |  |  |  | %K and %D lines pointed in the same direction are used to confirm the direction of the short term trend. |
 | 338 |  |  | Y |  | Trending / Trading Trading Rules and Setups Buy setup: Slow stochastic makes a low for the day, but the market does not make a new low for the day. |
-| 339 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 339 | OCR(15c) | - | img:1 | - | Chapter 11 / P√ |
 | 340 |  | Y |  |  | Money Management How Much Capital to Risk on Each Trade Money management is not about risk and reward management. |
 | 341 |  | Y |  |  | Some will place close stop losses and will therefore be stopped early, others will take quick profits, some will ride a trade further, some will ride  |
 | 342 |  |  |  |  | Most traders believe that money management consists merely of placing protective stop losses. |
@@ -376,7 +376,7 @@
 | 372 |  |  | Y |  | Summary Money management answers the question, “How much?” At all times you must know the optimal number of shares or contracts to be long or short, b |
 | 373 |  |  | Y |  | Always exit losing short term positions before the close of the day. |
 | 374 |  | Y |  |  | Only trade with genuine risk capital, and be aware of the risk that you might lose it. |
-| 375 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 375 | OCR(15c) | - | img:1 | - | Chapter 12 / P√ |
 | 376 |  |  | Y |  | But there are certain areas in every field where application of common sense combined with some insight is always helpful. |
 | 377 |  |  | Y |  | You do not have to be a rocket scientist to understand the basic nuances of chart reading and application of technical analysis. |
 | 378 |  |  | Y |  | You should use pattern recognition to identify profitable turning points and enter the position in whatever direction the market or stocks breaks out. |
@@ -400,7 +400,7 @@
 | 396 |  | Y | Y |  | Oscillators should not be used at the beginning of a trend. |
 | 397 |  | Y | Y |  | Similarly in an up trend, never sell a dull market; in a down trend, never buy a dull market. |
 | 398 |  |  | Y |  | You should use weekly signals to determine market direction and the daily signals to fine tune entry and exit points. |
-| 399 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 399 | OCR(15c) | - | img:1 | - | Chapter 13 / P√ |
 | 400 |  | Y |  |  | This anecdote is not meant to scare you away from the markets but rather to highlight that it takes a very specific set of well defined rules to map y |
 | 401 |  |  | Y |  | Should one enter a trend immediately upon seeing one? |
 | 402 |  |  |  |  | A well-defined trading system should give a clear indication of the momentum behind the move. |
@@ -439,7 +439,7 @@
 | 435 |  |  | Y |  |  |
 | 436 |  |  |  |  |  |
 | 437 |  |  |  |  | Conclusion A last but a very important print: always listen closely to what the markets are saying. |
-| 438 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 438 | OCR(15c) | - | img:1 | - | Chapter 14 / P√ |
 | 439 |  | Y |  |  | Mind of the Successful Trader by Ashwani Gujral and Rtunjya Gujral We have always wondered how two cricketers who started out and played together ende |
 | 440 |  |  |  |  | You must stick to your rules and monitor your own progress to do well in this field. |
 | 441 |  | Y |  |  | Indeed, there is a very thin line between confidence and euphoria; when you’re confident, you’re sure of your strategy but you are aware of the risk. |

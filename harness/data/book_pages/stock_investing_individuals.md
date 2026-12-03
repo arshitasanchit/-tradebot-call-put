@@ -1,4 +1,4 @@
-# stock_investing_individuals — 361 pages (images: 1882)
+# stock_investing_individuals — 361 pages (images: 1882, OCR pages: 90)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
@@ -9,22 +9,22 @@
 | 5 |  |  |  |  |  |
 | 6 |  |  |  |  |  |
 | 7 |  | Y |  |  | If the answer to any of these is  “YES”  then you are a retail investor. |
-| 8 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 9 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 8 | OCR(515c) | - | img:1 | - | How will this book help you? / Byavoidingcommon mistakesthatretailerinvestorsmake. / By simplifying the analysisofcomplexstocksthroughvariou |
+| 9 | OCR(1224c) | - | img:1 | - | Who thisbookisNoTfor? / Ifyou arelookingfor / Ifyou have / a job asanEquity / significantamount / ResearchAnalyst? / sayyouhave crores / ofi |
 | 10 |  |  |  |  |  |
 | 11 |  | Y |  |  |  |
 | 12 |  |  |  |  |  |
 | 13 |  |  |  |  |  |
-| 14 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 15 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 16 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 17 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 18 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 19 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 20 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 21 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 22 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 23 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 14 | OCR(32c) | - | img:1 | - | . / Stock / Market / LOL / ZEBRA |
+| 15 | OCR(91c) | - | img:1 | - | Basics of Stock Market / 2 / HowStock Prices Move? / 3 Set-Up your Trading Account / AZEBRA |
+| 16 | OCR(146c) | - | img:1 | - | 1 / Basics of / Stock Market / 1.1 RoleofStockMarket / 1.2 Whatis StockMarket& Market Cap? / 1.3 Size of Companies / 1.4 What is Sensex and  |
+| 17 | OCR(357c) | - | img:1 | - | StocklnvestingforIndividuals / Introduction / Ifyouarea laymaninthestockmarket,thischapterwill helpyoucomprehend / thestockmarketandhave and |
+| 18 | OCR(1375c) | - | img:1 | - | Role of StockMarket / 1.1 / Acommonperson earnsinmultipleways.Theymighthavejobsandownsmallenterprisesatthe / sametime,thereforetheyearnalive |
+| 19 | OCR(753c) | - | img:1 | - | Investing Options for Retail Investors / StockInvestingforindividuals / Aretail investor,alsoknownasanindividual investor,isanon / professio |
+| 20 | OCR(1023c) | - | img:1 | - | Need forStockMarket / Stockmarketisaplatformthatchannelizestheflowofcapitalfromordinarypeopletolarger / enterprisesinthecountry,whotheninves |
+| 21 | OCR(991c) | - | img:1 | - | StockInvestingforIndividuals / Economicdevelopmenthappenswhenthereisacontinuousflowofmoneyfromcommonpeople / tocompanies,whichthengoesbackto |
+| 22 | OCR(1168c) | - | img:1 | - | CBi / SEBI / (Securitiesand ExchangeBoard ofIndia) / OneofthemostimportantrolesoftheStockExchangeBoardOf India(SEBl)isensuringinvestment / s |
+| 23 | OCR(5c) | - | img:1 | - | Notes |
 | 24 |  |  |  |  | Since raising a large amount of funds from a few people are not always viable, the company  divides itself into say 100 small parts called ‘shares’ an |
 | 25 |  |  | Y |  |  |
 | 26 |  |  |  |  |  |
@@ -77,50 +77,50 @@
 | 73 |  |  | Y |  | 75 Stock Investing for Individuals 1.2   Our understanding may have gaps: Thus the second risk is that we have misinterpreted the facts. |
 | 74 |  | Y |  |  | 1.3   Over-optimism: Over-optimism can be categorized as a psychological risk. |
 | 75 |  |  |  |  | o We also saw the risks we might face while evaluating the real value of any company. |
-| 76 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 77 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 78 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 79 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 80 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 81 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 82 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 83 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 84 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 85 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 86 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 87 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 88 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 89 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 90 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 91 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 76 | OCR(83c) | - | img:1 | - | 3 / Set-upyour / Trading Accounts / 3.1 Acocunts Required to Trade in / StockMarket |
+| 77 | OCR(300c) | - | img:1 | - | StockInvestingforIndividuals / Introduction / Beforewemoveforwardtothenextmodulelet'squicklycover theaccounts / needed to trade in the stock |
+| 78 | OCR(162c) | - | img:1 | - | BANK / BankAccount / DematAccount / AllocatesFund / SharesCredited / toDematAccount / Within2days / Trading Account / Order Placed / TradeCo |
+| 79 | OCR(883c) | - | img:1 | - | Accounts Required to / 3.1 / Trade in StockMarket / BankAccount / A normal bank account whereyour money resides.It can bewith banks such asS |
+| 80 | OCR(13c) | - | img:1 | - | Stock / ZEBRA |
+| 81 | OCR(93c) | - | img:1 | - | Research / Investing v/s Trading / Institutional Investors v/s / 2 / Retail Investors / ZEBRA |
+| 82 | OCR(131c) | - | img:1 | - | Investing v/s / Trading / 1.1 Difference between Investing & / Trading / 1.2 Differences in the mindsets of / traders and Investors |
+| 83 | OCR(453c) | - | img:1 | - | StockInvestingforIndividuals / Introduction / It isimportanttohavea clearunderstandingofwhatisinvesting andwhat / is trading.Thebasicprincip |
+| 84 | OCR(511c) | - | img:1 | - | Difference between / 2.4 / Trading & Investing / StockInvestingforIndividuals / Trading / Investing / v/s / Short Term / Long Term / Technic |
+| 85 | OCR(2413c) | - | img:1 | - | Trading / Investing / v/s / forIndividuals / Tradingreferstobuyingandsellingofshares / Investingincorporatesalong-term approachto / tobenefi |
+| 86 | OCR(1773c) | - | img:1 | - | 手 / Generate / Grow / Capital / Capital / Trading generates capital.It follows a high- / Investingisacomparativelylow-risklow-return / riskh |
+| 87 | OCR(1592c) | - | img:1 | - | Built around / Builtaround / CrowdFollowing / ContrarianApproach / Trading principlesare formulatedaround / Investing isbuilt around a contr |
+| 88 | OCR(282c) | - | img:1 | - | Differences in the / 2.4 / mindsets of / Traders and Investors / BUY / BUY. / SELL / Trading / Investing / InstantResults / Delayed Results  |
+| 89 | OCR(1307c) | - | img:1 | - | Instant Result / Delayed Result / Trading provides with immediate resultsof / Growthintruevaluedemandsariseinquantity / whetherwemadeprofits |
+| 90 | OCR(497c) | - | img:1 | - | Difference between the Conduct and Day / in Life ofa Trader and An Investor / Traders / Investors / TypicalHours:9:30am-3:30pm / Nofixedmark |
+| 91 | OCR(55c) | - | img:1 | - | Notes / StockInvestingforIndividuals / WZEBRALEARN / 93 |
 | 92 |  |  |  |  |  |
 | 93 |  |  |  |  |  |
 | 94 |  |  |  |  | *YPPXMQINSFMRXLIƼIPHSJ equity research) *YPPXMQINSFMREƼIPHSXLIV than equity research) Those who take investment decisions on  their own |
-| 95 | SCANNED (OCR pending) | - | img:10 | - | - |
-| 96 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 97 | SCANNED (OCR pending) | - | img:4 | - | - |
-| 98 | SCANNED (OCR pending) | - | img:8 | - | - |
-| 99 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 100 | SCANNED (OCR pending) | - | img:3 | - | - |
-| 101 | SCANNED (OCR pending) | - | img:3 | - | - |
-| 102 | SCANNED (OCR pending) | - | img:6 | - | - |
-| 103 | SCANNED (OCR pending) | - | img:5 | - | - |
+| 95 | OCR(721c) | - | img:10 | - | 2.4 Advantages to / Institutional Investors / Stock Investing for Individuals / over Retail Investors / Resources / Information / Level of T |
+| 96 | OCR(475c) | - | img:5 | - | What could be the / solution / Awareness / The very first thing is to acknowledge / that we have a disadvantage over / institutional investo |
+| 97 | OCR(1275c) | - | img:4 | - | How Diversification / 2.4 / Works? / First Method / SecondMethod / Concentration / Diversification / Aportfoliowherewehold / Aportfoliowhere |
+| 98 | OCR(1247c) | - | img:8 | - |  Stock Investing for Individuals / Features of Diversification / Impactofeach / stockislow / :Lowdependence / on individual / Lowvolatilityd |
+| 99 | OCR(1481c) | - | img:5 | - | In a concentrated portfolio we'd have invested in just 5 companies, we would have been largely / Stock Investing for Individuals / dependent |
+| 100 | OCR(1604c) | - | img:3 | - | Stock Investing for Indlividuals / LowVolatility due to stock-specific factors / Due to low stock-specific dependence, we have low volatilit |
+| 101 | OCR(500c) | - | img:3 | - | Conclusion / As retail investors, we will try to create a diversified / portfolio, so that we are less dependent on stock-specific / factors |
+| 102 | OCR(1165c) | - | img:6 | - | How Diversification Works? / Diversified / Concentrated / Portfolio / Portfolio / Companies / Companies / Consider individual stocks as pill |
+| 103 | OCR(1488c) | - | img:5 | - |  Individuals / Diversified / Concentrated / Portfolio / Portfolio / for / Investing / If one or more blocks becomered due to some / However, |
 | 104 |  |  |  |  | 106 Stock Investing for Individuals Diversiﬁcation Rule   o Make a rule for maximum weight for a  particular stock  o It is suggested, as a rule that  |
 | 105 |  |  |  |  |  |
-| 106 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 107 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 108 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 109 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 110 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 111 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 112 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 113 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 114 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 115 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 116 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 117 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 118 | SCANNED (OCR pending) | - | img:1 | - | - |
-| 119 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 106 | OCR(30c) | - | img:1 | - | Evaluating / Companies / ZEBRA |
+| 107 | OCR(229c) | - | img:1 | - | How to Generate Investment Ideas? / StockMarket Report-Where to / 2 / Find Information / 3How to Read an Annual Report / Basics of Financial |
+| 108 | OCR(258c) | - | img:1 | - | 1 / How / /to / Generate / Investment / Ideas? / How your Profession Helps / 1.1 / Generating Ideas / 1.2 Look Around Yourself i.e / Your En |
+| 109 | OCR(473c) | - | img:1 | - | Stocklnvestingforlndividuals / Introduction / LetuslookathowRETAILINVESToRScanproduceinvestmentideasthatare / Wewilldiscussthetriedandtested |
+| 110 | OCR(1427c) | - | img:1 | - | How does your / 1.1 / Profession Helps / forlndividuals / Generating ldeas / Retail investorsareprofessionalsinfieldsotherthanfinanceand inv |
+| 111 | OCR(1285c) | - | img:1 | - | Look Around Yourself i.e / 1.2 / Your Environment / Nowletuslearn-howcanwegenerate investmentideasfromourenvironment.Weusenumerous / product |
+| 112 | OCR(1292c) | - | img:1 | - | Leg Work / 1.3 / Oneof thewell-knowninvestors,PeterLynchiscreditedwithcoining thetermlegwork.Thismethod / ideas.Howeverthisisamethodthatrequ |
+| 113 | OCR(2427c) | - | img:1 | - | Analyse what You Read / 1.4 / Another alternative togenerateinvestmentideasisbyreading newspapersand / magazines. / StockInvestingforIndivi  |
+| 114 | OCR(1588c) | - | img:1 | - | StocklnvestingforIndividuals / AirIndia SaleHighlights:Reserve price for Air / IndiawassetatRs12,906crore;Tatasquoted Rs / 18,000 crore / Rs |
+| 115 | OCR(780c) | - | img:1 | - | Use Tools likeScreener / 1.5 / Whatisascreener? / Ascreenerisadatabasethatcontainsinformationonallpubliclytradedfirmswhere / wecandefineourc |
+| 116 | OCR(2869c) | - | img:1 | - | Ananalystmaybeinterestedinmarketcapitalization,fixedassetsoperatingcashflow,earningsper / S / share,multi-yearreturn oninvestment（Rol),divid |
+| 117 | OCR(1160c) | - | img:1 | - | What Friends & Reports / 1.6 / Says / StockInvestingforIndividuals / Thelast2methodsthatwewilldiscussforgeneratinginvestmentideasarePeerReco |
+| 118 | OCR(3383c) | - | img:1 | - | BrokerageReports / Thelastmethod togenerateinvestmentideasistouseabrokeragereport.Analystsatbrokerage / houseshaveaccesstoalotofgoodinformat |
+| 119 | OCR(946c) | - | img:1 | - | Places you shouldn't look for investing ideas: / Don'tlookatNews- / Too Incentivized / Newspapershave a lotofmarketnoiseand areusually / inc |
 | 120 |  |  |  |  | 122 .2 Company  Reports -  Where to Find  Information .2 2.1 2.2 2.3 2.4 Primary Sources of Information Secondary Sources of Information Sources Which |
 | 121 |  |  |  |  |  |
 | 122 |  |  | Y |  |  |
@@ -141,7 +141,7 @@
 | 137 |  |  |  |  |  |
 | 138 |  |  |  |  |  |
 | 139 |  |  |  |  | They also  talk about the risks in the market, industry outlook, opportunities, dangers, and the  background of their forecast. |
-| 140 | SCANNED (OCR pending) | - | img:6 | - | - |
+| 140 | OCR(5271c) | - | img:6 | - |  for Individuals / HIRA / stueryReports / FinencialStatenents / ARPOWERAISPR / Stock Investing f / The lockdowns and restrictions imposed on |
 | 141 |  |  |  |  |  |
 | 142 |  |  |  |  | 144 Stock Investing for Individuals Annexure 1: Secretarial Audit Report (YHU\ŢUPLVUHTXLUHGWRFRPSO\ZLWKWKHCompanies Act of 2013,  a company  V |
 | 143 |  |  |  |  | 145 Stock Investing for Individuals Annexure 2: Secretarial Compliance Report Companies must appoint a company secretary, whose primary duty is to mak |
@@ -169,13 +169,13 @@
 | 165 |  |  |  |  | Anything important must go through this. |
 | 166 |  |  |  |  |  |
 | 167 |  |  |  |  |  |
-| 168 | SCANNED (OCR pending) | - | img:4 | - | - |
-| 169 | SCANNED (OCR pending) | - | img:7 | - | - |
+| 168 | OCR(933c) | - | img:4 | - | Income Statement & / 4.1 / Balance Sheet / Stock Investing for Individuals / Theincome statement isprepared for one of thefollowing timeperi |
+| 169 | OCR(450c) | - | img:7 | - | Income / Statement / Revenue Side / Revenue from operations / Otherrevenue / Break-up of revenue from notes to accounts / Expense Side / Cos |
 | 170 |  |  | Y |  |  |
-| 171 | SCANNED (OCR pending) | - | img:4 | - | - |
-| 172 | SCANNED (OCR pending) | - | img:9 | - | - |
+| 171 | OCR(1048c) | - | img:4 | - | BalanceSheet / Individua / A balance sheet lists down a / Stock Investing for l / company's assets, liabilities, and / shareholders' equity  |
+| 172 | OCR(793c) | - | img:9 | - | Stock Investing for Individuals / Balance Sheet / Long-Term / Equity / Assets / Profit/Loss after taxes / Fixed Assets and workin progress / |
 | 173 |  |  |  |  |  |
-| 174 | SCANNED (OCR pending) | - | img:8 | - | - |
+| 174 | OCR(573c) | - | img:8 | - | 天 / Cash Flow / Statement / Cash flow from Operating / Activities / Working Capital Changes / Direct taxes paid /  Net cash flow from/(used  |
 | 175 |  | Y |  |  |  |
 | 176 |  |  |  |  | Whenever a company buys long term assets of any kind it is called investing. |
 | 177 |  |  |  |  |  |
@@ -183,18 +183,18 @@
 | 179 |  |  |  |  |  |
 | 180 |  | Y |  |  |  |
 | 181 |  | Y |  |  | We should be good with the free version. |
-| 182 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 183 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 184 | SCANNED (OCR pending) | - | img:7 | - | - |
-| 185 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 186 | SCANNED (OCR pending) | - | img:3 | - | - |
+| 182 | OCR(1104c) | - | img:5 | - | Screener.in / 5.1 /  Stock Investing for Individuals /  Enter the name of any /  company in the search / +FOLLOW / In the "About" section, / |
+| 183 | OCR(1107c) | - | img:5 | - |  Stock Investing for Individuals /  suaweounouue aieodioo s,uedwoo au  / DEALS/TRADES / are available. Con call transcripts are also / aa se |
+| 184 | OCR(1040c) | - | img:7 | - | Ticker by Finology / 5.2 / A lot of features in screener and ticker are / similar. / Wecanuseeitheroneorbothofthem.Wegetafreeaccount / to us |
+| 185 | OCR(1738c) | - | img:5 | - | Morning Star / 5.3 / MRNINGSTAR / Stock Investing for Individuals / Welcome! / Products & Services / QMF/Stock/ULIP / ogir / Home / Portfoli |
+| 186 | OCR(168c) | - | img:3 | - | .6 / How to / Analyze a / company / 6.1 Introduction / 6.2 Product & Services of the Company / 6.3 Industry Research / 6.4 Business Research |
 | 187 |  |  |  |  |  |
 | 188 |  | Y |  |  | Who are their target audience? |
-| 189 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 190 | SCANNED (OCR pending) | - | img:7 | - | - |
-| 191 | SCANNED (OCR pending) | - | img:8 | - | - |
-| 192 | SCANNED (OCR pending) | - | img:6 | - | - |
-| 193 | SCANNED (OCR pending) | - | img:4 | - | - |
+| 189 | OCR(390c) | - | img:5 | - | Product & Services / 6.2 / of the Company / Welcome to thefirstsection ofevaluating stocks: / Firstly we will go ahead with the evaluation o |
+| 190 | OCR(1170c) | - | img:7 | - | Let us look at two examples - MARlcO and APAR Industries. /  Stock Investing for Individuals / Consumer / Industrial / Goods / Electrical /  |
+| 191 | OCR(1425c) | - | img:8 | - | Stock Investing for Individuals / Whousestheproductsandwhy? / This provides a clearer picture of who utilizes / the items and why. Who are t |
+| 192 | OCR(1613c) | - | img:6 | - | Uniquenessofproducts&services /  Stock Investing for Individuals / Toevaluate aproduct/servicewe mustunderstand its uniquenessof / it in the |
+| 193 | OCR(1064c) | - | img:4 | - | AvailableSubstitutesFor Company'sProduct / WemustbeawareofthesubstitutesavailableforaCompany'sproduct / resting for Individuals / Substitute |
 | 194 |  |  |  |  | Major Risks Growth Outlook  List of industry leaders in the past  and their current market position? |
 | 195 |  |  |  |  |  |
 | 196 |  |  |  |  |  |
@@ -202,8 +202,8 @@
 | 198 |  |  |  |  | This means  that everything related to EVs such as  charging infrastructure, various parts of  EV vehicles, and battery manufacturers  LEZIEKSSHPSR |
 | 199 |  | Y |  |  | Are the other industry  players doing well?What are the industry- speciﬁc risks? |
 | 200 |  |  |  |  |  |
-| 201 | SCANNED (OCR pending) | - | img:4 | - | - |
-| 202 | SCANNED (OCR pending) | - | img:5 | - | - |
+| 201 | OCR(1188c) | - | img:4 | - | Introduction / In this section, we will learn about Business Research. / What aspects helpa companyin becoming a market leader? / Howcana co |
+| 202 | OCR(1427c) | - | img:5 | - | 2 / Cost Advantages / Doesthecompanyhave a cost advantage overits competitors? / Can thecompanymanufactureproducts ata pricelower than its / |
 | 203 |  |  |  |  | 205 Stock Investing for Individuals Does the company have any unique resources that its competitors do not have that  reduces its cost of production o |
 | 204 |  | Y | Y |  | For example: If the incentives of Parachute are not favorable or do not have satisfactory earnings  then the retailers and wholesalers will shift to a |
 | 205 |  | Y | Y |  | o If the product sales rise, then the distribution channels can  increase manifold in a short period of time. |
@@ -223,7 +223,7 @@
 | 219 |  |  |  |  | 221 Stock Investing for Individuals Understanding of  Various Ratios 7.2 Solvency RatioSolvency Ratio Cash Flow RatioCash Flow Ratio Proﬁtability Rati |
 | 220 |  |  |  |  | If the company is illiquid or solvent, then  MXƅWEWLSVXXIVQTVSFPIQFYXMJXLIGSQTER]MWMRWSPZIRXXLIRMXQMKLXFIPSSOMRKEX bankruptcy proced |
 | 221 |  |  |  |  |  |
-| 222 | SCANNED (OCR pending) | - | img:5 | - | - |
+| 222 | OCR(1113c) | - | img:5 | - |  Stock Investing for Individuals / Interest Coverage Ratios / The interest Coverage Ratio is used to assess how easily a business can repay  |
 | 223 |  |  |  |  | 225 Stock Investing for Individuals We must check these ratios over time, so as to judge how the debt to equity ratio has changed over  time. |
 | 224 |  |  |  |  |  |
 | 225 |  |  |  |  | -J E GSQTER] RIIHW EWWIXW [SVXL 6W  GVSVIWXSKIRIVEXIWEPIWSJ6WGVSVIW Asset required  6W'V Asset required  6W'V 6 |
@@ -253,11 +253,11 @@
 | 249 |  |  |  |  | We’re interested to see if the  price makes sense for us to buy or not. |
 | 250 |  |  |  |  |  |
 | 251 |  | Y |  |  | However when we think of investing in a business, we must determine whether  the price at which the share is trading for that makes sense or not.It ma |
-| 252 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 253 | SCANNED (OCR pending) | - | img:9 | - | - |
+| 252 | OCR(959c) | - | img:5 | - | What is Valuation? / 1.1 / Understanding the True Value / Identifying quality companies that generate good profits at low cost is the first  |
+| 253 | OCR(1612c) | - | img:9 | - |  Individuals / Any stock or securityhas2 types of values: / JO1 / Market Value / Instrinsic Value / MarketvalueisthecurrentpriceofIntrinsicv |
 | 254 |  |  |  |  |  |
-| 255 | SCANNED (OCR pending) | - | img:3 | - | - |
-| 256 | SCANNED (OCR pending) | - | img:3 | - | - |
+| 255 | OCR(975c) | - | img:3 | - | Stock Investing for Individuals / Now let us compare TATA with its competitors in the current scenario. Let us compare their prices / to ear |
+| 256 | OCR(1567c) | - | img:3 | - | senpiapul / AbsoluteValuation / The analyst uses a discounted cash flow (DcF) analysis to assess a company's financial worth to / JO1 / obta |
 | 257 |  |  |  |  |  |
 | 258 |  |  |  |  |  |
 | 259 |  |  |  |  |  |
@@ -290,25 +290,25 @@
 | 286 |  |  |  |  | The range should  ideally be 4 to 12%, which is a large range, and thus it is very likely  that our return will fall within this range. |
 | 287 |  |  | Y |  | Then we discovered the exit multiple approach, which must be  employed with extreme caution. |
 | 288 |  |  |  |  |  |
-| 289 | SCANNED (OCR pending) | - | img:3 | - | - |
-| 290 | SCANNED (OCR pending) | - | img:6 | - | - |
-| 291 | SCANNED (OCR pending) | - | img:3 | - | - |
+| 289 | OCR(617c) | - | img:3 | - | Introduction / So far, we've gone through the idea generation and evaluation process, along / with various valuation concepts. So now, we ar |
+| 290 | OCR(393c) | - | img:6 | - | What Price do we / 1.1 / Buy at? /  Stock Investing for Individuals / Patience / Patience is very important. / Wait for market to give you o |
+| 291 | OCR(1668c) | - | img:3 | - |  Individuals / Patience / JO1 / A company appears to be very good as per our analysis. However, / Patience will / if it is trading at a high |
 | 292 |  |  |  |  |  |
-| 293 | SCANNED (OCR pending) | - | img:5 | - | - |
-| 294 | SCANNED (OCR pending) | - | img:4 | - | - |
-| 295 | SCANNED (OCR pending) | - | img:8 | - | - |
+| 293 | OCR(1711c) | - | img:5 | - | Letus understand amajorcheck-markbeforeinvesting inany company: / Individua / Do we expect a company's product and services to be relevant f |
+| 294 | OCR(480c) | - | img:4 | - | If the answers to at least one of / these questions is positive, the / company is said to have a positive / long-term outlook. / Whenacompan |
+| 295 | OCR(1624c) | - | img:8 | - | Invest when something is changing / esting for Indlividuals / NewProductLaunch / With market changes, new opportunities open up. It can be a |
 | 296 | GARPGARP |  |  |  |  |
-| 297 | SCANNED (OCR pending) | - | img:7 | - | - |
+| 297 | OCR(1166c) | - | img:7 | - |  Individual / esting for / 天 / Value Investing / Triestofind abusiness thatis trading atavaluelowerthan / itsestimatedtruevaluei.ecompaniest |
 | 298 |  |  |  |  |  |
 | 299 | GARPGARP |  |  |  | But the risk is that is that  you have paid signiﬁcantly high amounts, and the downside is  also relatively high if the growth does not play out. |
-| 300 | SCANNED (OCR pending) | - | img:9 | - | - |
-| 301 | SCANNED (OCR pending) | - | img:7 | - | - |
-| 302 | SCANNED (OCR pending) | - | img:9 | - | - |
+| 300 | OCR(1218c) | - | img:9 | - | Developing / 1.3 / your own Philosophy / Stock Investing for Individuals / Now that we know some investment philosophies, we will go ahead a |
+| 301 | OCR(525c) | - | img:7 | - |  Individual / Time in marketwill get experience. / Thisshapesbeliefsandexperience. / experience with ideas, once they begin to work.Our beli |
+| 302 | OCR(329c) | - | img:9 | - | At the Time of Buying / 1.4 / Know Your Hypothesis / Before making any / investments, it is very / important to know, what / your hypothesis |
 | 303 |  |  |  |  | We should always know about the risks we knew and willingly took,  and should write them down too. |
-| 304 | SCANNED (OCR pending) | - | img:4 | - | - |
+| 304 | OCR(856c) | - | img:4 | - | senpiaipu / Let us take an example / After CoVID 19, we assume that offline education will experience a 40% decrease in its customers.As / J |
 | 305 |  |  |  |  | We  will try to analyze if the company is on the road to achieving its targets. |
-| 306 | SCANNED (OCR pending) | - | img:4 | - | - |
-| 307 | SCANNED (OCR pending) | - | img:10 | - | - |
+| 306 | OCR(834c) | - | img:4 | - |  for Individuals / Finding KPls and creating an excel spreadsheet for each company allows us to track if a company is / struggling at an bus |
+| 307 | OCR(618c) | - | img:10 | - | We must look at and have / 1 / Positive long-term outlook / 2 / Evidence of change / 3 / Invest as per our own investment philosophies / Be  |
 | 308 |  |  |  |  |  |
 | 309 |  |  |  |  |  |
 | 310 |  |  |  |  | If the company’s performance is deteriorating, we must determine if  the problem is a temporary due to external factors or a fundamental  shift. |
@@ -319,7 +319,7 @@
 | 315 |  |  |  |  | We must know that even the most sophisticated investors are often  wrong. |
 | 316 |  |  |  |  | Although selling such stocks may result in either proﬁts or losses,  still, we should sell the stocks immediately if the management does  something wr |
 | 317 |  |  |  |  | We do not need  to spend time on companies with poor management track record, no matter the  opportunity. |
-| 318 | SCANNED (OCR pending) | - | img:3 | - | - |
+| 318 | OCR(1299c) | - | img:3 | - | Stock Investing for Individuals / O / We will not sell our stocks due to small movements or slight changes, as / we will miss out on the lon |
 | 319 |  |  |  |  | If the thesis behind our investment is no  longer valid, then it is a good reason to exit  the market. |
 | 320 |  |  |  |  |  |
 | 321 |  |  |  |  |  |
@@ -359,7 +359,7 @@
 | 355 | INDUSTRY RESEARCH |  |  |  | āCustomers  āSuppliers  āCompetitors  What are the Major Risks? |
 | 356 |  |  |  |  | Our content and illustrations are intended to  and must be used only for educational purposes. |
 | 357 |  |  |  |  |  |
-| 358 | SCANNED (OCR pending) | - | img:7 | - | - |
+| 358 | OCR(54c) | - | img:7 | - | Stock Investing for Individuals / ZEBRALEARN / N / 371 |
 | 359 |  |  |  |  |  |
 | 360 |  |  |  |  |  |
-| 361 | SCANNED (OCR pending) | - | img:3 | - | - |
+| 361 | OCR(52c) | - | img:3 | - |  Stock Investing for Individuals / WZEBRALEARN / 374 |

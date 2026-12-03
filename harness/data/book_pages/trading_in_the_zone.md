@@ -1,8 +1,8 @@
-# trading_in_the_zone — 143 pages (images: 1)
+# trading_in_the_zone — 143 pages (images: 1, OCR pages: 2)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(230c) | - | img:1 | - | MASTER THE MARKET WITH / CONFIDENCE,DISCIPLINE AND / A WINNING ATTITUDE / TRADING / IN THE / Z / 105 / ONE / 127174 / TWA / PG / AT / 121164 |
 | 2 | MASTER THE MARKET WITH |  |  |  |  |
 | 3 | ATTENTION: CORPORATIONS AND SCHOOLS |  |  |  | If legal advice or other expert assistance is required,  the services of a competent professional person should be sought. |
 | 4 | DEDICATION |  |  |  |  |
@@ -80,7 +80,7 @@
 | 76 |  | Y |  |  | He didn't know much about technical  analysis, because he never needed it to make money on the floor. |
 | 77 |  |  | Y |  | Because only the  best traders consistently predefine their risks before entering a trade. |
 | 78 |  |  |  |  | These are the constant, never-ending, unknown,  hidden variables that are always operating in every market—always] The best traders don't try to hide  |
-| 79 | SCANNED (OCR pending) | - | img:0 | - | - |
+| 79 | OCR(2656c) | - | img:0 | - | foundation for building every other belief and attitude that he needs to be a successful trader. Without / that belief, his mind will automa |
 | 80 |  | Y | Y |  | In blackjack, the casinos have  approximately a 4.5-percent edge over the player, based on the rules they require players to adhere to. |
 | 81 |  |  | Y |  | They have learned and completely  accepted the fact that they don't know what's going to happen next. |
 | 82 | TRADING IN THE MOMENT |  | Y |  | Furthermore, if the  outcome of each individual trade is statistically independent of every other trade, there must also be a  random distribution bet |

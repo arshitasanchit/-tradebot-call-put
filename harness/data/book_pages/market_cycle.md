@@ -1,8 +1,8 @@
-# market_cycle — 176 pages (images: 41)
+# market_cycle — 176 pages (images: 41, OCR pages: 2)
 
 | page | heading | candles | charts | tables | key rules |
 |---|---|---|---|---|---|
-| 1 | SCANNED (OCR pending) | - | img:1 | - | - |
+| 1 | OCR(130c) | - | img:1 | - | MASTERING / THE / MARKET CYCLE / GETTING THE ODDS / ON YOUR SIDE / Howard Marks / Houghton Miflin Harcourt / BostonNew York / 2018 |
 | 2 |  |  |  |  | TheNatureofCycles TheRegularity ofCycles TheEconomicCycle Government Involvement withtheEconomicCycle TheCycleinProfits ThePendulumofInvestorPsycholog |
 | 3 |  |  |  |  |  |
 | 4 |  |  |  |  |  |
@@ -177,4 +177,4 @@
 | 173 |  |  |  |  | capitalmarketline, 108–9, 112 definitionof, 13, 102–3 lotterycomparison, 14 returnand, 104–9, 112–13 tolerance, 120–22, 125–26 Seealso probabilitydist |
 | 174 |  |  |  |  |  |
 | 175 |  |  |  |  |  |
-| 176 | SCANNED (OCR pending) | - | img:4 | - | - |
+| 176 | OCR(60c) | - | img:4 | - | Pinterest / Instagram / YouTube / Houghton Mifflin Harcourt. |
