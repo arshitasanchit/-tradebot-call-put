@@ -3583,3 +3583,10 @@ Baseline 10y +3865.50. LOO results:
 - **Core-proof (exp174 pattern-b)**: crush-day direct edge ~1bps — actionable threshold se neeche; block aur sizing dono ke continuous-10y gains = balance-cascade artifact. **IV-context family CLOSED** (nature + block + sizing — teeno tested, teeno reject).
 - Naya FIXED seekh double-proof: continuous-10y cascade-gain akela evidence kabhi bake nahi.
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 130 tests.
+
+## exp198 — BOOK PAGE-LEVEL READER (user order: har book har page, kuch nahi chhorna)
+- `harness/book_page_reader.py` — 22 PDFs, **6371 pages, sab covered**: per-page heading + rule-sentences + numbers + candle/chart/table flags + image-count.
+- Deliverables: `harness/data/book_pages/MASTER_page_learnings.csv` (6371 rows) + 22 per-book `.md` + per-book `.json.gz` (full page data).
+- Coverage: 5233 pages text-layer se padhe; **1138 scanned pages OCR-pending** (stock_market_wizard 353, shantharaj 115, stock_market_genius 227, pivot_boss 129, stock_investing_individuals 90, random_walk 52, market_wizards 35, subtle_art 33, charts 26, baaki chhote).
+- Diagrams/figures: har page ka image-count captured; scanned pages ke charts OCR ke baad hi text-me aayenge (PDFs khud repo me hain — kuch bhi lost nahi).
+- 130 tests pass.
