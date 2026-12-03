@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 192,
- "next_exp": 193,
- "last_round_name": "exp191+192 COMPLETE BHUKAR-SWEEP: har active bake artifact ka leave-one-out (10y 120-era, PAR=8) + official-window checks. 26 runs, 0 errors. INFRA-FIX: exp189_batch worker gamma_expiry_weekdays=(4,) hardcoded tha -> () canonical; infa-baseline +5763.23/784t (pocket ON + gamma OFF); loo_pocket_block EXACT +4087.57/823t reproduce -> stored '10y ref +4087.57' pocket_block-pre-bake number tha (mislabeled), infra verified. CARRIERS CONFIRMED (removal -100 se zyada nuksan): pocket_block -1,676 (sabse bada), va_breakout -965, no_csd -407, round_near -290, dead_zone -308. REMOVAL-CANDIDATES (10y better, dd same/better): secret +1,091 (dd bhi better), bos +606, vol_dry +484, after_loss +456 (dd thoda worse), or_break +365, flash_sale +350, crowd_rush +308, delta_fade +281, doji +276, tight_cross +268, bullseye +266. OFFICIAL GATE (exp190 precedent): sirf crowd_rush EXACT no-op (25t +5902.50 unchanged, mult official window me fire hi nahi hota) -> BAKE-REMOVAL #37 (crowd_rush_mult 2.0 -> 1.0, RX + config.example 1:1). Baaki 10 candidates official harm (-5 se -417) -> RETAINED, 10y-positive status documented (exp192_results.json) future combined-sweep material. BAKE-#37 VERIFY: official EXACT +5902.50/72.0/-17.19, boosted 0. NAYA 10y ref: +5763.23 -> +6,071.49 (naya baseline, same 784t, dd -1132.76 same). 130 tests.",
- "last_round_commit": "exp191+192",
+ "last_exp": 193,
+ "next_exp": 194,
+ "last_round_name": "exp193 COMBINED-BRIDGE: exp192 ke 10 retained mults ko 3 subsets me combined-un-bake (ALL10/MILD4/MILD6). Sab 3 combos 10y me BADA better (MILD6 +1,955 = best, dd bhi better -1128.57) par official gate pe SAB FAIL (-136 / -310 / -2,890) - NO BAKE, 10 mults RETAINED. STRUCTURAL SEEKH: combined removal pe 10y/official divergence explode hoti hai - official window ke monsters in mults pe khade hain (exp163 'boost mults window-specific' ka 3rd confirm). 10y potential documented - regime-change trigger pe revisit. 130 tests.",
+ "last_round_commit": "exp193",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5902.5,
