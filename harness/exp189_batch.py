@@ -154,7 +154,7 @@ CRUSH_BLOCK = bool(OV.get("iv_crush_block", False))
 CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
 # exp211 BRIDGE: 12 same-sign sub-threshold book-signals composite (nature211 proof
 # score<=-2 both-era -1.4bps, score>=+2 both-era +1.0bps). Default-off.
-BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", False))
+BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", True))  # BAKE #38 default-ON
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
 BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0
 BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))

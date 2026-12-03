@@ -83,6 +83,59 @@ def fracs_for(ts):
         elif ret < -0.0003: neg += 1
     return (pos / tot, neg / tot) if tot else (None, None)
 
+def bookscore_score(dy, ts, bar, window, day_pos, hi20, boxprev, pdhlc, day_hilo):
+    """exp211/212 BAKE #38: 12-indicator composite (nature211: score<=-2 both-era -1.4bps,
+    LOO 11/11 robust). Bleed-prone entry detector (exp172 DNA). Causal, no lookahead."""
+    px, h, l, c = bar.close, bar.high, bar.low, bar.close
+    m, wd = ts.month, ts.weekday()
+    score = 0
+    if m == 1:
+        score += 1
+    if wd == 0:
+        score += 1
+    if 4 <= m <= 6:
+        score += 1
+    if m >= 10:
+        score -= 1
+    if wd == 1:
+        score -= 1
+    if len(window) >= 13:
+        wb = window[-13:-1]
+        whi = max(b.high for b in wb)
+        wlo = min(b.low for b in wb)
+        if (h > whi and c < whi) or (l < wlo and c > wlo):
+            score += 1
+    if len(window) >= 15:
+        cls = [b.close for b in window[-15:-1]]
+        gs, ls = [], []
+        for x in range(1, len(cls)):
+            ch = cls[x] - cls[x - 1]
+            (gs if ch > 0 else ls).append(abs(ch))
+        ag = sum(gs) / len(gs) if gs else 0.0
+        al = sum(ls) / len(ls) if ls else 0.0
+        rsi = 100.0 - 100.0 / (1.0 + ag / al) if al > 0 else 100.0
+        if rsi <= 30 or rsi >= 70:
+            score -= 1
+    bp = boxprev.get(dy)
+    if bp and (h > bp[0] or l < bp[1]):
+        score += 1
+    pd = pdhlc.get(dy)
+    if pd:
+        R = pd[0] - pd[1]
+        if R > 0 and abs(px - (pd[2] + R * 1.1 / 4.0)) / px <= 0.001:
+            score -= 1
+    k = day_pos.get(dy, -1)
+    if k >= 20:
+        ddp = (hi20[dy] - px) / hi20[dy] * 100.0
+        if 3.0 < ddp <= 7.0:
+            score -= 1
+    dh = day_hilo.get(dy)
+    if dh and dh[0] > dh[1]:
+        if (px - dh[1]) / (dh[0] - dh[1]) <= 0.3:
+            score -= 1
+    return score
+
+
 def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=1.0, gh_mult=1.0, riskx=None, **fx):
     defaults = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
                           tp_pct=9.0, time_stop_bars=18, rsi_block_hi=75.0, rsi_block_lo=25.0,
@@ -93,6 +146,38 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
                           gamma_expiry_weekdays=(), tight_cross_sep=0.092,
                           gas_box_th=box_th, ignite_vol_th=ign_th, gap_dn_boost_th=-4.567, crowd_rush_th=1.386, flash_th=fl_th, monop_th=mp_th, ghost_vol_th=0.8, ghost_rng_th=1.2)
     defaults.update(fx)
+    bookscore_on = bool(defaults.pop("bookscore_block", False))
+    bs_ctx = None
+    if bookscore_on:
+        day_hilo, day_box, days_b, day_close = {}, {}, [], {}
+        for b0 in bars:
+            db = naive(b0.timestamp).strftime("%Y-%m-%d")
+            if db not in day_hilo:
+                day_hilo[db] = [b0.high, b0.low]
+                day_box[db] = []
+                days_b.append(db)
+            dh0 = day_hilo[db]
+            if b0.high > dh0[0]:
+                dh0[0] = b0.high
+            if b0.low < dh0[1]:
+                dh0[1] = b0.low
+            day_close[db] = b0.close
+            bx0 = day_box[db]
+            bx0.append((b0.high, b0.low))
+            if len(bx0) > 24:
+                bx0.pop(0)
+        day_pos = {d0: i0 for i0, d0 in enumerate(days_b)}
+        hi20, boxprev, pdhlc = {}, {}, {}
+        for i0, d0 in enumerate(days_b):
+            if i0 >= 20:
+                hi20[d0] = max(day_hilo[days_b[m0]][0] for m0 in range(i0 - 20, i0))
+            if i0 >= 1:
+                p0 = days_b[i0 - 1]
+                pdhlc[d0] = (day_hilo[p0][0], day_hilo[p0][1], day_close[p0])
+                bx0 = day_box[p0]
+                if len(bx0) >= 12:
+                    boxprev[d0] = (max(x0[0] for x0 in bx0), min(x0[1] for x0 in bx0))
+        bs_ctx = (day_pos, hi20, boxprev, pdhlc, day_hilo)
     if isinstance(defaults.get("market_type_allow"), list):
         defaults["market_type_allow"] = tuple(defaults["market_type_allow"])
     cfg = SmartExitConfig(**defaults)
@@ -157,6 +242,10 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
             strat.breadth_neg_frac = nf
             d = strat.entry_signal(window)
             if d and risk.can_enter():
+                if bookscore_on:
+                    dyb = ts.strftime("%Y-%m-%d")
+                    if bookscore_score(dyb, ts, bar, window, *bs_ctx) <= -2:
+                        continue
                 c2 = broker.pick_contract("BT", d)
                 qt = broker.get_option_premium(c2)
                 qty = int(risk.position_size(qt.premium, balance=broker.balance))

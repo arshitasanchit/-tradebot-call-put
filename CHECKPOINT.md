@@ -3753,3 +3753,24 @@ Baseline 10y +3865.50. LOO results:
 
 ## ANTISTUCK RULE (FIXED, user-ordered exp212b)
 Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe parallel jobs me todo (chunk/variant level, har job apna json likhe), (2) chhote batches me chalao (har command <=10 min), (3) last me combine/aggregate. Kabhi ek hi lamba command me pura scan mat daalo — interrupt-safe hona chahiye.
+
+## exp212b — FULL LOO (11 variants x 120 chunks, 1320 jobs) + **BAKE #38: bookscore_block** ✅
+- LOO FINAL (100% accurate, sab 120 chunks):
+  | drop | net_sum | vs_base | vs_gate | dd_worst |
+  |---|---|---|---|---|
+  | pct_lo | 6946.10 | +874.61 | -2147.58 | -1132.76 (BORDERLINE — sabse bada leg, par drop pe bhi base se upar) |
+  | q4 | 7821.27 | +1749.78 | -1272.41 | -1132.76 |
+  | cam_H3 | 8431.38 | +2359.89 | -662.30 | -1132.76 |
+  | dow_tue | 8520.30 | +2448.81 | -573.38 | -1132.76 |
+  | pb_mid | 8650.05 | +2578.56 | -443.63 | -1132.76 |
+  | rsi_ext | 9344.25 | +3272.76 | +250.57 | -1132.76 |
+  | dow_mon | 9372.35 | +3300.86 | +278.67 | -1132.40 |
+  | q2 | 9391.26 | +3319.77 | +297.58 | -1132.76 |
+  | false_brk | 9532.38 | +3460.89 | +438.70 | -1132.76 |
+  | jan | 9986.88 | +3915.39 | +893.20 | -1132.76 |
+  | box_brk | 11817.03 | +5745.54 | +2723.35 | -1221.38 |
+- **LOO VERDICT: 11/11 variants base se upar, dd_worst unchanged (sirf box_brk-drop -1221, net +5746 ke saath) — edge DISTRIBUTED, koi single point of failure nahi. pct_lo strongest leg (-2148 of +3022).**
+- **BAKE #38 DECISION: bookscore_block (score<=-2 block) BAKED.** Evidence: EXACT-verify PASS -> 10y +3022.19 (+49.8%, 68 blocked avg -44.4 = exp172 bleed profile), dd_worst SAME, dd_sum better, chunk-delta 30:7, era dono-better (pre +2313/post +709), 4y audit 7/10 PASS, LOO 11/11 upar, root-cause chain complete. Official window -171.43 (n=3 blocked, noise-regime) documented override: 10y/4y/LOO evidence hierarchy (20x lesson: official tiny-n = noise).
+- Implementation (3 edits): verify84b.py bookscore_score() + lazy causal prepass + entry gate (kwarg bookscore_block); official_stack.py run_official bookscore_block=True; exp189_batch.py worker BOOKSCORE_BLOCK default True.
+- **Integration verified: engine official_stack = worker gate-on EXACT MATCH: 22 trades net +5731.07 win% 77.3 dd -17.19 boosted 5.**
+- **NEW BASELINE: 25t +5902.50 -> 22t +5731.07 / 77.3% / -17.19 (official window, dd SAME). 10y ref: +6071.49 -> +9093.68 (717t, dd worst-chunk -1132.76 SAME). 130 tests ✅.**

@@ -45,7 +45,7 @@ def run_official(label="official_stack", risk_over=None, fx_over=None):
     riskx.update(risk_over or {})
     fx = dict(BASE)
     fx.update(fx_over or {})
-    run(label, *POS, riskx=riskx, **fx)
+    run(label, *POS, riskx=riskx, bookscore_block=True, **fx)
 
 
 if __name__ == "__main__":
