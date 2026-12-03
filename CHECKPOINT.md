@@ -3750,3 +3750,6 @@ Baseline 10y +3865.50. LOO results:
 - Root-cause chain (bar-10): blocked 68 trades avg -44.4 net = EXACT small-bleed profile (exp172: 588 losers -45.9k avg). Composite le2 cluster (Q4/Tue calendar + RSI-extremes + deep-pullback + low-in-range + cam-H3) = bleed-prone entry detector. Coherent with baked DNA: winners TP (avg +983), losers small bleeds — gate ne bleed entries pe block kiya, winners untouched.
 - Bake-bar status: 10y ✅, dd ✅, 4y ✅ 7/10, era ✅ dono better, root-cause ✅. PENDING: official window -171 (n=3, noise-regime — bar-6 official-rise ambiguous); LOO over 12 indicators (stack-minus-one analog) = exp212b, selection-bias ka robustness check (12-of-60 same-sign selection in-sample tha).
 - NO BAKE YET — exp212b LOO pending. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
+
+## ANTISTUCK RULE (FIXED, user-ordered exp212b)
+Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe parallel jobs me todo (chunk/variant level, har job apna json likhe), (2) chhote batches me chalao (har command <=10 min), (3) last me combine/aggregate. Kabhi ek hi lamba command me pura scan mat daalo — interrupt-safe hona chahiye.

@@ -157,6 +157,7 @@ CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
 BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", False))
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
 BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0
+BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
 CRUSH_DAYS = {}
 if (CRUSH_BLOCK or CRUSH_MULT != 1.0) and OV.get("iv_crush_sidecar"):
     try:
@@ -221,17 +222,18 @@ if BOOKSCORE_ON:
     def bookscore(dy, ts, bar, window):
         _px, _h, _l, _c = bar.close, bar.high, bar.low, bar.close
         _m, _wd = ts.month, ts.weekday()
+        _d = BOOKSCORE_DROP
         _score = 0
-        if _m == 1: _score += 1
-        if _wd == 0: _score += 1
-        if 4 <= _m <= 6: _score += 1
-        if _m >= 10: _score -= 1
-        if _wd == 1: _score -= 1
+        if "jan" not in _d and _m == 1: _score += 1
+        if "dow_mon" not in _d and _wd == 0: _score += 1
+        if "q2" not in _d and 4 <= _m <= 6: _score += 1
+        if "q4" not in _d and _m >= 10: _score -= 1
+        if "dow_tue" not in _d and _wd == 1: _score -= 1
         if len(window) >= 13:
             _wb = window[-13:-1]
             _whi = max(b.high for b in _wb)
             _wlo = min(b.low for b in _wb)
-            if (_h > _whi and _c < _whi) or (_l < _wlo and _c > _wlo):
+            if "false_brk" not in _d and ((_h > _whi and _c < _whi) or (_l < _wlo and _c > _wlo)):
                 _score += 1
         if len(window) >= 15:
             _cls = [b.close for b in window[-15:-1]]
@@ -242,23 +244,23 @@ if BOOKSCORE_ON:
             _ag = sum(_gs) / len(_gs) if _gs else 0.0
             _al = sum(_ls) / len(_ls) if _ls else 0.0
             _rsi = 100.0 - 100.0 / (1.0 + _ag / _al) if _al > 0 else 100.0
-            if _rsi <= 30 or _rsi >= 70:
+            if "rsi_ext" not in _d and (_rsi <= 30 or _rsi >= 70):
                 _score -= 1
         _bp = boxprev_at.get(dy)
-        if _bp and (_h > _bp[0] or _l < _bp[1]):
+        if "box_brk" not in _d and _bp and (_h > _bp[0] or _l < _bp[1]):
             _score += 1
         _pd = pdhlc_at.get(dy)
-        if _pd:
+        if "cam_H3" not in _d and _pd:
             _R = _pd[0] - _pd[1]
             if _R > 0 and abs(_px - (_pd[2] + _R * 1.1 / 4.0)) / _px <= 0.001:
                 _score -= 1
         _k = day_pos.get(dy, -1)
-        if _k >= 20:
+        if "pb_mid" not in _d and _k >= 20:
             _ddp = (hi20_at[dy] - _px) / hi20_at[dy] * 100.0
             if 3.0 < _ddp <= 7.0:
                 _score -= 1
         _dh = day_hilo.get(dy)
-        if _dh and _dh[0] > _dh[1]:
+        if "pct_lo" not in _d and _dh and _dh[0] > _dh[1]:
             if (_px - _dh[1]) / (_dh[0] - _dh[1]) <= 0.3:
                 _score -= 1
         return _score, _score >= 2
