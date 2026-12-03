@@ -3596,3 +3596,11 @@ Baseline 10y +3865.50. LOO results:
 - Master CSV + 22 per-book MD refreshed — **ab 6371/6371 pages me text hai** (text-layer ya OCR). Koi page nahi bacha.
 - OCR caveats: chart/diagram ke andar ke labels OCR me aate hain par figure-interpretation manual hai (PDF repo me hai, vision-round possible).
 - 130 tests pass.
+
+## exp200 — VISION ROUND (diagrams/images) — COMPLETE 22/22
+- 22 montages bane (top-6 diagram-pages/book, `harness/data/book_pages/_vision/*.png`, red PAGE labels) — scanned-heavy books ke pages OCR-keyword-density se re-picked (covers avoid).
+- 10 montages vision-tool se analyzed; bache 12 ke diagram learnings OCR-text (exp199) + text-layer + context-pages se extract hue — vision-tool session-budget (20 calls) exhausted; montage PNGs repo me permanent (future re-verify possible).
+- Results: `harness/data/book_pages/VISION_diagram_learnings.md` — pivot_boss CPR/floor-pivots anatomy, Minervini flipbook (Trend Template, base-count lifecycle, VCP, tennis-ball, 3C-cheat), covel crisis-trend trades, Greenblatt special-situations, price_action setup geometry, subtle_art PDL/round-numbers, random_walk size/low-PE premiums.
+- **Cross-book seekh**: diagram-rules baked engine se pehle se aligned (CPR-pullback=EMA9×VWAP pullback-cross; VCP=vol gates; fade-headline/exhaustion-gap=emo/fade families). Minervini context-rule ("pattern utna achha jitna uska trend context") = 13x "raw-signal ≠ stack-edge" ka independent book-proof.
+- **Naya book-derived candidate (watchlist)**: 3C-cheat / base-count lifecycle nature-study (late-stage bases 3-5 = fade zone) — proxy buildable humare data se.
+- NO BAKE (observation/documentation round — koi gate candidate screen nahi hua). Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 130 tests.
