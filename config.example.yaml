@@ -937,7 +937,11 @@ risk:
   # BETTER; engine-side family 1.5x/2x/3x -> +4054/+4115/+4175, dd
   # sab me -17.20; thresholds @1.184/@1.6 identical (no knife-edge);
   # empty-mandi block reject (net -229, 20th WR-vs-money case)
-  crowd_rush_mult: 2.0
+  # exp191 LOO-sweep (25 bake-artifacts, 10y 120-era): removal 10y
+  # +308 (5763->6071) dd same, official 25t EXACT no-op (mult window
+  # me kabhi fire hi nahi) -> BAKE-REMOVAL #37 (exp190 gamma_fri
+  # precedent: official no-harm + 10y better = removal bake)
+  crowd_rush_mult: 1.0
   # gap-down-day entries 2x (exp75, engine-side official, full stack):
   # +4115 -> +4647, dd EXACTLY -17.20 unchanged, 7/31 boosted;
   # threshold family -5.845/-4.567/-3.195 @2x -> +4645/+4647/+4652

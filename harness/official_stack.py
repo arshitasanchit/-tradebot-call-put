@@ -27,7 +27,7 @@ RX = dict(round_near_mult=2.5, secret_mult=2.5, bullseye_mult=5.0,
           consec_loss_mult=1.0, consec_loss_th=2, crook_up_mult=2.0,
           operator_mult=2.0, gamma_expiry_mult=2.0, delta_fade_mult=2.0,
           va_breakout_mult=2.0, tpo_single_mult=1.0, tight_cross_mult=1.5,
-          crowd_rush_mult=2.0, gap_dn_mult=2.0,
+          crowd_rush_mult=1.0, gap_dn_mult=2.0,
           doji_mult=2.0, no_csd_mult=2.0)
 
 # Official stack ke strategy-side overrides (strategy: section)
