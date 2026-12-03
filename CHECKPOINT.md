@@ -3624,3 +3624,14 @@ Baseline 10y +3865.50. LOO results:
 - **Closed (already-baked, no test needed)**: Gujral 2%-rule sizing (exp109 family), 20%-dd limit (exp169 breaker never triggers), volume-confirm (vol_ratio baked), candle_bible one-timeframe (engine design), darvas box-continuation (exp184: stop-run continuation ≈ zero, 13+ inverted lessons).
 - **Seekh (14th confirm)**: BOOK-derived raw signals bhi stack-edge nahi dete — "raw-signal ≠ stack-edge" ab books-layer pe bhi proven. Books ki asli value context/psychology me hai (jo engine me already baked), indicator-level signals me nahi.
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
+
+## exp202 — PDF APPLY P2 (PDF page 51-100: darvas rest + grimes + market_wizards start) — NO BAKE
+- PDF p51-100 = darvas baki (~96 book pages) + grimes_technical_analysis (~460 book pages) + market_wizards start. 4 testable candidates engine entry-moment pe nature-studied (`harness/nature202.py` -> `harness/data/exp202_nature.json`, 41,112 entries, era-split, MIN_N=30).
+- **Tested 4 — SAB sub-threshold/dead/NA**:
+  - darvas higher-box momentum (entry near same-day high vs low): hi +0.1 / mid −0.1 / lo −0.3 bps — direction darvas-jaisa par delta sirf ~0.4bps (threshold ~1bps se aadha) — sub-threshold reject
+  - darvas year-range filter (252-day hi/lo ratio ≥2): SPY index pe ratio KABHI ≥2 nahi hota — 0 entries in hi/mid buckets — **NA for index** (single-stock filter)
+  - grimes overextension (|px−ema9|/ATR14 ≥1): −0.7 old / +0.5 new — era-flip — DEAD
+  - grimes PDL zone (15bps se prior-day H/L ke paas): −0.2 vs mid 0.0 — delta 0.2bps — DEAD
+- **Closed (already-baked/proven, no test)**: grimes swing-far pullback (P2-audit dd-explode reject), failure-pullback first-trade (crook/sweep baked + exp201 false_brk sub-threshold), partial profits/fixed-fractional/stop-structure (exp109/172/173 already-optimal), breakout-pay-up (vol_rising baked + exp184 stoprun continuation≈0), market_wizards psychology (emo-gates baked).
+- **Seekh (15th confirm — 2nd books-layer)**: index (SPY) pe single-stock book rules (darvas year-range) NA hote hain; baaki momentum/zone rules directionally sahi par edge 0.2-0.4bps = stack already soak chuka.
+- Baseline UNTOUCHED: 25t +5902.50 / 72.0% / −17.19; 10y ref +6071.49; 130 tests.
