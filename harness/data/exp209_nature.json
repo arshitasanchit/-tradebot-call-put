@@ -1,0 +1,110 @@
+{
+ "exp": 209,
+ "chunk": "PDF p401-450 stock_market_genius-tail + stock_market_wizard + subtle_art_start + tharp/zone",
+ "entries": 40782,
+ "entry": "EMA9 pullback-cross causal j>=20 fwd12 same-day bps",
+ "buckets": {
+  "pb_shallow": {
+   "old": {
+    "n": 16079,
+    "mean": -0.0,
+    "pos": 51.8
+   },
+   "new": {
+    "n": 14626,
+    "mean": -0.0,
+    "pos": 51.5
+   },
+   "both": {
+    "n": 30705,
+    "mean": -0.0,
+    "pos": 51.6
+   }
+  },
+  "pb_mid": {
+   "old": {
+    "n": 3006,
+    "mean": -0.4,
+    "pos": 51.9
+   },
+   "new": {
+    "n": 3959,
+    "mean": -0.3,
+    "pos": 50.0
+   },
+   "both": {
+    "n": 6965,
+    "mean": -0.3,
+    "pos": 50.9
+   }
+  },
+  "pb_deep": {
+   "old": {
+    "n": 1123,
+    "mean": 0.2,
+    "pos": 50.7
+   },
+   "new": {
+    "n": 1989,
+    "mean": 0.0,
+    "pos": 50.3
+   },
+   "both": {
+    "n": 3112,
+    "mean": 0.1,
+    "pos": 50.4
+   }
+  },
+  "vol_dry": {
+   "old": {
+    "n": 8531,
+    "mean": 0.1,
+    "pos": 51.6
+   },
+   "new": {
+    "n": 8523,
+    "mean": -0.1,
+    "pos": 50.4
+   },
+   "both": {
+    "n": 17054,
+    "mean": 0.0,
+    "pos": 51.0
+   }
+  },
+  "vol_norm": {
+   "old": {
+    "n": 7701,
+    "mean": -0.2,
+    "pos": 51.9
+   },
+   "new": {
+    "n": 8362,
+    "mean": 0.0,
+    "pos": 52.2
+   },
+   "both": {
+    "n": 16063,
+    "mean": -0.1,
+    "pos": 52.0
+   }
+  },
+  "vol_hot": {
+   "old": {
+    "n": 3976,
+    "mean": -0.1,
+    "pos": 51.8
+   },
+   "new": {
+    "n": 3689,
+    "mean": -0.3,
+    "pos": 50.1
+   },
+   "both": {
+    "n": 7665,
+    "mean": -0.2,
+    "pos": 50.9
+   }
+  }
+ }
+}

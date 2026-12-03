@@ -3690,3 +3690,18 @@ Baseline 10y +3865.50. LOO results:
 - Closed-documented (no test): index-funds/buy-and-hold (universe NA + intraday engine), asset-allocation/retirement tables (portfolio NA), intrinsic-value/AGM/red-herring research (single-stock NA), 40%-sector cap + concentrated portfolio (sizing exp109), averaging (exp109), "don't sell on small moves" hold-forever (exit geometry exp172/173), Greenblatt spinoffs/rights/recaps/merger-securities/restructurings (event-driven single-stock NA-on-index), bargain-neglect (universe NA), P/E bands (fundamental NA).
 - Seekh: **21st raw-signal != stack-edge confirm (books-layer 7th)**. January effect direction sahi (Malkiel ka pakka calendar anomaly bhi humare entry-moment pe 0.8bps hi deta hai — seasonality family ab fully closed: Q1-Q4 + Dec + Jan). Weekday family first formal test — Mon best par era-inconsistent, Tue dono-era negative sub-threshold — dow family closed sub-threshold.
 - NO BAKE. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
+
+## exp209 — PDF APPLY P9 (PDF pages 401-450: stock_market_genius-tail + stock_market_wizard + subtle_art_intraday-start + tharp/zone)
+- Map: Greenblatt glossary/index (reference), Minervini flipbook (stage-2, base volume-reduction, cheat scale-in, risk ch13 line-in-the-sand), subtle_art_intraday start (MIS, gap-fill, iron condor), Van Tharp 70%-1R-losers marble, Trading-in-the-Zone start (Douglas psychology).
+- Nature-tested (harness/nature209.py, 40,782 entries, causal — rolling 20d-high + running 20-bar vol-mean, no lookahead):
+  | candidate | old | new | both | verdict |
+  |---|---|---|---|---|
+  | pb_shallow (<=3% below 20d-high) | -0.0 (n16079) | -0.0 (n14626) | -0.0 | DEAD |
+  | pb_mid (3-7%) | -0.4 (n3006) | -0.3 (n3959) | -0.3 | dono-era negative par 0.3bps sub-threshold DEAD |
+  | pb_deep (>7%) | +0.2 (n1123) | 0.0 (n1989) | +0.1 | era-inconsistent DEAD |
+  | vol_dry (<0.7x 20-bar mean) | +0.1 | -0.1 | 0.0 | era-flip DEAD |
+  | vol_norm | -0.2 | 0.0 | -0.1 | DEAD |
+  | vol_hot (>=2x) | -0.1 | -0.3 | -0.2 | DEAD (push-fade direction consistent, magnitude ~0 = nothing) |
+- Seekh: **22nd raw-signal != stack-edge confirm (books-layer 8th)**. Minervini pullback-DEPTH axis (shallow vs deep correction) index pe flat — stage-2 context stock-specific hai, index pe depth koi edge nahi deta (multi-day trend exp187 reject ke saath consistent). Volume-dry-up (base completion) exp204 ka documented closure ab formally quantified. vol_hot slightly negative = inverted-family direction confirm (exp184 button-map).
+- Closed-documented (no test): Greenblatt glossary, market-leaders/earnings-growth (fundamental NA-on-index), P/E cycle timing (NA), cheat scale-in (sizing exp109), 1R-marble expectancy + line-in-the-sand (exp109/169), wedge-into-supply (VCP/stage exp206), gap-fill futures (gap gates baked), iron condor/options (data NA), MIS mechanics (NA), Douglas psychology (emo-gates baked).
+- NO BAKE. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
