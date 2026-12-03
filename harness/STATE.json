@@ -1,9 +1,9 @@
 {
   "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
-  "last_exp": 211,
-  "next_exp": 212,
-  "last_round_name": "exp211 BRIDGE FEASIBILITY PROBE \u2014 12 same-sign sub-threshold signals ka composite: score>=+2 both +1.0 (old +0.7/new +1.2), score<=-2 both -1.4 (old -1.9/new -1.0) \u2014 dono pre-registered rule PASS = BRIDGE EXISTS (hypothesis A confirm, common factor mila). Candidate status, abhi NO BAKE \u2014 exp212 worker screen next. 130 tests.",
-  "last_round_commit": "exp211",
+  "last_exp": 212,
+  "next_exp": 213,
+  "last_round_name": "exp212 WORKER SCREEN bookscore bridge \u2014 EXACT PASS; 10y +9093.68 vs +6071.49 (+3022, 68 blocked avg -44 = bleed profile), dd_worst SAME, chunk-delta 30:7, era dono-better (pre +2313/post +709), 4y 7/10 PASS; official -171 (n=3 noise); ge2-mult REJECTED (winner-risk). Root-cause chain complete (bleed-cluster detector). NO BAKE YET \u2014 exp212b LOO (12 indicators) pending.",
+  "last_round_commit": "exp212",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 5902.5,
@@ -21,7 +21,7 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
-  "next_action": "exp212 = official worker screen of bookscore_block gate (score<=-2) + optional ge2 mult \u2014 EXACT verify, official, 10y, 4y chunks (bake bar).",
+  "next_action": "exp212b = LOO over 12 bookscore indicators (10y, stack-minus-one analog) -> robustness confirm ho to BAKE decision (bar-6 official n=3 note ke saath).",
   "pending_user": "exp188 report dekho; bolo agla kya kare \u2014 external-factor divergence deep-dive, watchlist batch, ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",

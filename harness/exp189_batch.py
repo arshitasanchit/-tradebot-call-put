@@ -97,14 +97,27 @@ else:
 # day-level context (causal): daily close/vol from 5m bars, dd_count rolling 25 CLOSED days
 day_stats = {}
 days_seq = []
+day_hilo = {}
+day_box = {}
 for bar in bars:
     ts = naive(bar.timestamp)
     dy = ts.strftime("%%Y-%%m-%%d")
     if dy not in day_stats:
         day_stats[dy] = dict(close=bar.close, open=bar.open, vol=0.0)
         days_seq.append(dy)
+        day_hilo[dy] = [bar.high, bar.low]
+        day_box[dy] = []
     day_stats[dy]["close"] = bar.close
     day_stats[dy]["vol"] += bar.volume
+    _dh = day_hilo[dy]
+    if bar.high > _dh[0]:
+        _dh[0] = bar.high
+    if bar.low < _dh[1]:
+        _dh[1] = bar.low
+    _dbx = day_box[dy]
+    _dbx.append((bar.high, bar.low))
+    if len(_dbx) > 24:
+        _dbx.pop(0)
 prev_close = None
 prev_vol = None
 dd_hist = []
@@ -139,6 +152,11 @@ DD_GATE = OV.get("dd_gate")  # truthy = block entries in selloff state
 # D-1/D-2 ctx). nature197: crush-day fade-edge dono era negative (-0.8/-1.5bps).
 CRUSH_BLOCK = bool(OV.get("iv_crush_block", False))
 CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
+# exp211 BRIDGE: 12 same-sign sub-threshold book-signals composite (nature211 proof
+# score<=-2 both-era -1.4bps, score>=+2 both-era +1.0bps). Default-off.
+BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", False))
+BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
+BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0
 CRUSH_DAYS = {}
 if (CRUSH_BLOCK or CRUSH_MULT != 1.0) and OV.get("iv_crush_sidecar"):
     try:
@@ -185,6 +203,66 @@ if DD_GATE or OV.get("ftd"):
 if BOOST_SET:
     BOOST_FTD |= BOOST_SET
 
+if BOOKSCORE_ON:
+    day_pos = {dy: i for i, dy in enumerate(days_seq)}
+    hi20_at = {}
+    boxprev_at = {}
+    pdhlc_at = {}
+    for _i, _dy in enumerate(days_seq):
+        if _i >= 20:
+            hi20_at[_dy] = max(day_hilo[days_seq[_m]][0] for _m in range(_i - 20, _i))
+        if _i >= 1:
+            _pdy = days_seq[_i - 1]
+            pdhlc_at[_dy] = (day_hilo[_pdy][0], day_hilo[_pdy][1], day_stats[_pdy]["close"])
+            _dbx = day_box[_pdy]
+            if len(_dbx) >= 12:
+                boxprev_at[_dy] = (max(x[0] for x in _dbx), min(x[1] for x in _dbx))
+
+    def bookscore(dy, ts, bar, window):
+        _px, _h, _l, _c = bar.close, bar.high, bar.low, bar.close
+        _m, _wd = ts.month, ts.weekday()
+        _score = 0
+        if _m == 1: _score += 1
+        if _wd == 0: _score += 1
+        if 4 <= _m <= 6: _score += 1
+        if _m >= 10: _score -= 1
+        if _wd == 1: _score -= 1
+        if len(window) >= 13:
+            _wb = window[-13:-1]
+            _whi = max(b.high for b in _wb)
+            _wlo = min(b.low for b in _wb)
+            if (_h > _whi and _c < _whi) or (_l < _wlo and _c > _wlo):
+                _score += 1
+        if len(window) >= 15:
+            _cls = [b.close for b in window[-15:-1]]
+            _gs, _ls = [], []
+            for _x in range(1, len(_cls)):
+                _ch = _cls[_x] - _cls[_x - 1]
+                (_gs if _ch > 0 else _ls).append(abs(_ch))
+            _ag = sum(_gs) / len(_gs) if _gs else 0.0
+            _al = sum(_ls) / len(_ls) if _ls else 0.0
+            _rsi = 100.0 - 100.0 / (1.0 + _ag / _al) if _al > 0 else 100.0
+            if _rsi <= 30 or _rsi >= 70:
+                _score -= 1
+        _bp = boxprev_at.get(dy)
+        if _bp and (_h > _bp[0] or _l < _bp[1]):
+            _score += 1
+        _pd = pdhlc_at.get(dy)
+        if _pd:
+            _R = _pd[0] - _pd[1]
+            if _R > 0 and abs(_px - (_pd[2] + _R * 1.1 / 4.0)) / _px <= 0.001:
+                _score -= 1
+        _k = day_pos.get(dy, -1)
+        if _k >= 20:
+            _ddp = (hi20_at[dy] - _px) / hi20_at[dy] * 100.0
+            if 3.0 < _ddp <= 7.0:
+                _score -= 1
+        _dh = day_hilo.get(dy)
+        if _dh and _dh[0] > _dh[1]:
+            if (_px - _dh[1]) / (_dh[0] - _dh[1]) <= 0.3:
+                _score -= 1
+        return _score, _score >= 2
+
 if (GAPUP_MULT != 1.0 or GAPUP_BLOCK) and GAPUP_DAYS:
     class GapRiskWrap(type(risk)):
         def position_size(self, premium, balance=None):
@@ -204,6 +282,7 @@ entries_on_gapup = 0
 entries_on_crush = 0
 entries_in_fade = 0
 fade_blocked = 0
+entries_on_bs = 0
 lock_until = -1
 bar_i = 0
 peak, equity, max_dd = 10000.0, 10000.0, 0.0
@@ -251,6 +330,12 @@ for bar in bars:
             if CRUSH_BLOCK and dy in CRUSH_DAYS:
                 entries_on_crush += 1
                 continue
+            _bs_ge2 = False
+            if BOOKSCORE_ON:
+                _bs, _bs_ge2 = bookscore(dy, ts, bar, window)
+                if BOOKSCORE_BLOCK and _bs <= -2:
+                    entries_on_bs += 1
+                    continue
             _hm = ts.hour * 60 + ts.minute
             _fw = FADE_WINDOWS.get(dy)
             _in_fade = bool(_fw and _fw[0] <= _hm <= _fw[1])
@@ -267,6 +352,8 @@ for bar in bars:
                 qty = max(1, int(qty * FADE_MULT))
             if _in_crush and CRUSH_MULT != 1.0 and qty > 0:
                 qty = max(1, int(qty * CRUSH_MULT))
+            if _bs_ge2 and BOOKSCORE_MULT != 1.0 and qty > 0:
+                qty = max(1, int(qty * BOOKSCORE_MULT))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 if dy in BOOST_FTD:
                     boosted += 1
@@ -276,7 +363,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_blocked=entries_on_blocked,
            entries_on_gapup=entries_on_gapup,
            entries_on_crush=entries_on_crush,
-           entries_in_fade=entries_in_fade, fade_blocked=fade_blocked)
+           entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
+           entries_on_bs=entries_on_bs)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))

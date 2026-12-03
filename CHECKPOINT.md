@@ -3733,3 +3733,20 @@ Baseline 10y +3865.50. LOO results:
 - Caveats documented: (1) 12-of-60+ buckets selection = hypothesis status, abhi bake NAHI — official worker screen (bake-bar steps) mandatory; (2) calendar day-constants = effective clusters days hain, entries nahi; (3) negative side (−1.4 dono-era, n=2636 = 6.5% entries) blocking-use ke liye stronger/cleaner hai vs +1.0 boost (knife-edge family, exp197 winner-cut risk).
 - Next: exp212 = official worker screen — bookscore_block gate (score<=-2 block) default-off, EXACT verify pehle, phir official + 10y.
 - Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
+
+## exp212 — OFFICIAL WORKER SCREEN of bookscore bridge (exp211) — BAKE-BAR STAGE 1-4 DONE
+- Worker surgery (exp189_batch.py): bookscore gate default-off — day-level pre-pass extend (day hi/lo + last-24-bar box), hi20/boxprev/pdhlc causal lookups, bookscore() = 12-indicator composite (exact nature211 replication: POS false_brk/jan/dow_mon/q2/box_brk, NEG rsi_lo/rsi_hi/q4/dow_tue/cam_H3/pb_mid/pct_lo), OV keys bookscore_block (score<=-2 block) + bookscore_mult (score>=+2 qty mult).
+- EXACT verify: PASS (25t +5902.50 / 72.0% / -17.19, assert-guarded).
+- Screens:
+  | test | result |
+  |---|---|
+  | official BS-BLOCK | 22t +5731.07 dd -17.19 — 3 entries blocked, official -171.43 (n=3, tiny-window noise-regime; blocked 3 happened winners here) |
+  | official BS-GE2 x1.5 | 24t +5636.76 dd -17.53 — boost HURT (exp197 winner-risk family) -> ge2-mult REJECTED |
+  | 10y BS-BLOCK | 717t **+9093.68** vs base 784t +6071.49 = **+3022.19 (+49.8%)** |
+  | 10y dd | worst-chunk -1132.76 SAME (untouched worst chunk), dd_sum -31208 vs -34367 BETTER |
+  | 10y chunk-delta | gate better 30 / worse 7 / same 83 |
+  | 10y era-split | pre +1296->+3609 (+2313), post +4775->+5484 (+709) — DONO-ERA BETTER |
+  | 4y audit (bar-9) | gate 7/10 pos (+4462.40, dd -1147.93 vs base 8/10 +4323.66 dd -1150.82) — PASS >=6/10 |
+- Root-cause chain (bar-10): blocked 68 trades avg -44.4 net = EXACT small-bleed profile (exp172: 588 losers -45.9k avg). Composite le2 cluster (Q4/Tue calendar + RSI-extremes + deep-pullback + low-in-range + cam-H3) = bleed-prone entry detector. Coherent with baked DNA: winners TP (avg +983), losers small bleeds — gate ne bleed entries pe block kiya, winners untouched.
+- Bake-bar status: 10y ✅, dd ✅, 4y ✅ 7/10, era ✅ dono better, root-cause ✅. PENDING: official window -171 (n=3, noise-regime — bar-6 official-rise ambiguous); LOO over 12 indicators (stack-minus-one analog) = exp212b, selection-bias ka robustness check (12-of-60 same-sign selection in-sample tha).
+- NO BAKE YET — exp212b LOO pending. Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19, 10y ref +6071.49, bakes 37 (33 active).
