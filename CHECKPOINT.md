@@ -3856,3 +3856,17 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **exp187 ke 3 data-NA buttons ab SAB measured-closed: DXY ✅ (exp218), commodities/oil ✅ (exp218), retail-sentiment ✅ (exp220). ALL-GAPS BRIDGE ROUND COMPLETE** (user order "ye sab pe bridge laga ke try"): watchlist-batch (exp219, 14/15 no-bridge, 1 bridge→screen→NO BAKE root-cause core tak), STOPRUN dead (2nd confirm), curl-arch sub-threshold, sentiment no-bridge, data-unlock pipeline 3x proven repeatable.
 - Nature-study seekh (round-level): 3 successive unlocks (VIX, DXY+oil, FNG) = 3 "kuch nahi" — exp187 ka claim quantified-final: **direction ki kami nahi thi, data ki kami thi, aur jab data aaya to edge bhi thi hi nahi** — jo edge tha (VIX spike PUT, breakdown bounce) wo engine ka designed-edge already hai. External buttons ka poora measurable map ab closed.
 - Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active), tests 130.
+
+## exp221 — SEEKH-APPLY BAKE-AUDIT (exp219/220 round ki seekh → 34 active bakes pe lens): AUDIT PASS + seekh UPGRADED, candidate REJECT — NO BAKE
+- Seekh-apply method: exp219/220 ki round-seekh ("nature-edge jo probe-pass hota hai wo engine ke designed-edge me already hai") ko audit-lens banaya — kya 2 proven designed-edge zones (VIX-spike PUT, w6b brkdn-bounce PUT) final-stack me survive karte hain ya koi active bake unhe block karta hai? nature221.py: 400 brkdn days + 110 VIX-spike days (fred_vixcls, prev-day +3pt) vs 120 bslog chunks ke 717 final-stack trades.
+- **AUDIT RESULT — SEEKH CONFIRMED + UPGRADED (10y scale pe quantified):**
+  | zone | trades | net | win% | side | verdict |
+  |---|---|---|---|---|---|
+  | brkdn days (400 din = 15.5% calendar) | 108 | **+11,120.01** | 44.4 | 100% PUT | engine harvest karta hai (99/400 days traded) |
+  | VIX-spike days | 22 | +6,218.07 | 59.1 | 100% PUT | exp216 EXACT match ✅ |
+  | **baaki sab days** | 609 | **−2,026.39** | 33.5 | 603 PUT | near-zero noise, TP tail se covered |
+  - **NAYA FACT: engine ka poora 10y profit (+9,094) designed-edge zones se 122% cover hota hai** — brkdn-days akele +11,120; non-zone 609 trades combined −2,026. exp172 (97% bleed) → exp216 (68% spike-profit) → exp221 (122% zone-profit): profit-concentration chain ab complete. Koi active bake dono zones ko nahi kaat raha (brkdn-zone ab direct-proven, VIX-zone exp217 zero-overlap).
+- Candidate test (audit ka direct actionable): non-brkdn days pe size-reduce — worker `nonbrkdn_size` OV key add (default 1.0 = off; BRKDN_ON unified map-build, _is_brkdn flag reuse; EXACT verify PASS 22t +5731.07/77.3%/−17.19, 130 tests).
+- **10y screens: MONOTONIC REJECT** — 0.75x: +6,560.54 (−2,533 vs ref +9,093.68; era pre 3609→2502, post 5484→4059 dono worse); 0.5x: +4,231.40 (−4,862). Wajah (U1 tail-heavy, exp182): non-brkdn days ka −2,026 noise asal me rare TP tail-winners se balance hota hai — size-cut unhi winners ko proportionally kaat deta hai. **Sizing-mult family 17th confirm + already-optimal 18th confirm (exp109/exp216 sizing pehle se tuned).**
+- Root-cause closure: non-zone negative expectancy ka core = bleed already −79 (exp182) + noise, koi HATE-able action nahi (reduce = winner-cut, block = exp219-fail mirror, boost = 17x dead). Direction poora evidence-closed: zone-profit chhedna bhi nuksan (brkdn_block exp219), non-zone chhedna bhi nuksan (aaj) — **engine ka fitted-state optimal hai, "water takes shape" 3rd quantified proof.**
+- Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active), tests 130.

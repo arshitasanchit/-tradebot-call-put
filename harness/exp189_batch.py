@@ -167,8 +167,10 @@ VIX_SPIKE = load_vix_spikes() if VIX_ON else {}
 # exp219 BRIDGE: breakdown bars (poora bar prior-20d-close-low ke neeche) price-fwd
 # dono-era +1.5/+1.1bps (n=33610) — sign-inversion layer: positive fwd = PUT-kill.
 BRKDN_BLOCK = bool(OV.get("brkdn_block", False))
+NONBRKDN_SIZE = float(OV.get("nonbrkdn_size", 1.0))
+BRKDN_ON = BRKDN_BLOCK or NONBRKDN_SIZE != 1.0
 BRKDN_LO20 = {}
-if BRKDN_BLOCK:
+if BRKDN_ON:
     for _i, _dy in enumerate(days_seq):
         if _i >= 20:
             BRKDN_LO20[_dy] = min(day_stats[days_seq[_m]]["close"] for _m in range(_i - 20, _i))
@@ -358,9 +360,11 @@ for bar in bars:
             if VIX_BLOCK and VIX_SPIKE.get(dy):
                 entries_on_vix += 1
                 continue
-            if BRKDN_BLOCK:
+            _is_brkdn = False
+            if BRKDN_ON:
                 _l20 = BRKDN_LO20.get(dy)
-                if _l20 and bar.high <= _l20 * 1.0025:
+                _is_brkdn = bool(_l20 and bar.high <= _l20 * 1.0025)
+                if BRKDN_BLOCK and _is_brkdn:
                     entries_on_brkdn += 1
                     continue
             _hm = ts.hour * 60 + ts.minute
@@ -383,6 +387,8 @@ for bar in bars:
                 qty = max(1, int(qty * BOOKSCORE_MULT))
             if VIX_SPIKE.get(dy) and dd.value == "put" and VIX_PUT_MULT != 1.0 and qty > 0:
                 qty = max(1, int(qty * VIX_PUT_MULT))
+            if NONBRKDN_SIZE != 1.0 and not _is_brkdn and qty > 0:
+                qty = max(1, int(qty * NONBRKDN_SIZE))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 open_side = dd.value
                 if dy in BOOST_FTD:
