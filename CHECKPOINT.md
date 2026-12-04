@@ -4094,3 +4094,13 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 **Bake verification:** official EXACT post-bake + 3-chunk determinism MATCH (screened b9_lateup_block caches vs baked default) + 130 tests. Disable: OV `lateup_block: false`.
 
 **New refs:** 10y base = 615t +13,191.25 (era pre +5,324 / post +7,867, worstDD −1,132.4); official base UNCHANGED 22t +5,731.07 / 77.3% / −17.19. Bakes: 39 (35 active).
+
+## exp225 — MISSED-PROFIT TIME-ANATOMY + BAKE #40 OPEN20-BLOCK
+
+**Signal-fate map (log-only surgery, 791 signals):** 616 taken / 107 lateup-blocked (bake #39 kaam kar raha) / 68 bs-blocked (protective) — **zero cooldown/risk/gapup/vix/gex rejections** = engine ka signal-flow clean. Hour map: har hour net-positive EXCEPT 13h (−143). **Minute-level (10-min buckets): bleed pocket = 9:30-9:50 ET** — n=25 (7W +649 / 18L −1,636 = −987), dono-eras negative, **andha-guard CLEAN** (10y top-8 winners sab 10:45+ ET, block window me max +214).
+
+**B11 screens (base = baked #39 ref 615t +13,191.25):** block 591t **+14,146.91 (+955.66)**, era pre +5,761/post +8,386 dono-better, **worstDD −963.42 BETTER by 169**; s05 +13,682.59 (+491.34).
+
+**BAKE #40: open20_block default-ON (6/6 PASS)** — 10y↑ ✅ / eras ✅ / dd better ✅ / official EXACT ✅ / monotone ✅ / 4y audit 8-better-2-worse-0-same ✅. Verification: official EXACT post-bake + 3-chunk determinism MATCH + 130 tests + full baked 10y confirm. New 10y ref: **591t +14,146.91** (era +5,761/+8,386, dd −963.42). Official UNCHANGED 22t +5,731.07 / 77.3% / −17.19. Bakes 40 (36 active). Disable: `open20_block: false`.
+
+**Seekh:** profit-absence ka cause-ka-cause = (1) pre-market hours structural (signal design), (2) rejection pools proven-correct blocks (lateup/bs), (3) asli minute-level leak = opening-20-min whipsaw (stop-hunt zone) — ab blocked. Time-anatomy (hour/minute buckets) naya standard tool hai.
