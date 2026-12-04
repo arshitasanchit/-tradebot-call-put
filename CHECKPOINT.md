@@ -4065,3 +4065,16 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 **Proof:** official 8 losers par div/doji/pma_dn_anti sab False → in gates ke official triggers 0 (EXACT preserve hota) — par inhi gates ki 10y power zero/era-flip. Aur jo gates official trigger karte hain wo hurt karte hain (8/8 losers). **Do requirement-sets measured feature-space me DISJOINT = rule-4 UNREACHABLE BY PROOF.** RSI-lo recovery family closure ab assertion nahi, PROVEN final. Observe-list #2 closed-form.
 
 **State:** Baseline UNTOUCHED (22t +5,731.07 / 77.3% / −17.19; 10y +9,093.68); 130 tests ✅; stage exp223_rsilo_b7_exit.json updated (rule4_unreachability_proof section).
+
+## exp224 — MICRO-BLEED ANATOMY + B9 LATEUP (cause-ka-cause + 6/6 bake-bar PASS)
+
+**Loss anatomy (10y base 465 losers −36,324):** micro 0-10 = 86t sirf −400 (0.9% mass — micro-bleeds WORTHLESS target, natural spread-churn: 100% put, 100% late-day, avg −4.6, no concentration). **Asli leak = tail:** 200+ losses 38t = **−14,849 (40.9%)** — loss-mass bhi TAIL-HEAVY (U1).
+
+**Concentration forensics:** `pdchg-up & put & tod≥1080` (late-day put-fade-into-strength): n=104, −4,200, win 26%, DONO eras negative. ANDHA-guard: tod≥1080 full-pop +2,561 positive (crisis-harvester winner tail) — sirf intersection cell negative. bs≤−1&put cell bhi both-eras-negative par official regime-flip (4t −583) = REJECT.
+
+**B9 lateup bridge (lateup_size dose + lateup_block, default-off, EXACT PASS, official EXACT 0-triggers by construction):**
+- Dose MONOTONE: 0.75 +877 / 0.5 +1,949 / 0.25 +2,995 / block **+4,097.57** (10y +13,191.25, 615t)
+- Block: era pre +5,324 ✅ post +7,867 ✅; dd −1,132.4 (marginally better) ✅; 10y chunks 46↑/20↓/54=; 4y audit **7 better/3 worse/0 same = PASS 6/10** (worse deltas chhote −49/−62/−177)
+- **Bake-bar: 6/6 PASS — session ka pehla FULL pass** (10y net↑ + eras + dd + official EXACT + sensitivity monotone + 4y audit). Bake pending user confirm (baseline flip = 10y ref 9,093.68 → 13,191.25, official UNCHANGED).
+
+**State:** Baseline UNTOUCHED. Staged: exp224_microbleed_lateup.json. OV keys: lateup_size/lateup_block/bsneg_size (default-off). 130 tests ✅.
