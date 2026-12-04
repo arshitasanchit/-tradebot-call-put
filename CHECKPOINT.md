@@ -4368,3 +4368,10 @@ User: "jaha bake fail hua waha bridge banao." exp237 veto (-258.58) ka forensic:
 - Cause-ka-cause: 2-point satisfiability failure — hurt-trade ka ride 1.09-1.095 band me; arm≥9.5 = unarmed; arm<9.5 = (a) give≥0.25 pe exit<1.09 (official worse), (b) early-arm 10y runners ko micro-retrace pe kaata (plain tp10 +802 se worse). Koi (arm,give) pair dono constraints satisfy nahi karta.
 - Trail route CLOSED FOREVER; observe #1 (tp10+g375) remains — official-regime change = re-audit trigger.
 Staged: exp238_trail_bridges.json + exp238_trail_bridges.py + exp238_tp_forensic.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
+
+## exp239 — FLOOR-TRAIL BRIDGE (2-point-frame ka escape route) — DEAD + BINARY-MECHANISM PROOF
+User: "inka bridge bana sakte hain?" exp238 ke structural closure ka teesra dimension try kiya: trail_floor_pct (surgery, default-off, EXACT PASS) — threshold = max(peak×(1−give), entry×(1+floor)).
+- ftA/ftB/ftC (give 0.5/1.0/1.5, floor 9) = EXACT IDENTICAL +17,960.15 (−152.11): floor dominate → mechanism collapse = "first close ≤1.09 after 1.09-touch exits" = TP9-equivalent + slippage (base se bhi worse)
+- ftD (+g3.75) = +18,050.70 (−61.56) — still worse than base
+- GOLD SEEKH: 10y tp10-gain (+802) aur official-hurt (−262) EK HI BINARY ke do pehlu — "1.09-touch pe exit vs ride-past". Continuous knobs (arm/give/floor) binary split nahi kar sakte. Trail family TRIPLE-closed (plain/floor/early-arm-gradient).
+Staged: exp239_floor_trail.json + exp239_floor_trail.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
