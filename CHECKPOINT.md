@@ -4395,3 +4395,10 @@ User: "konse wins humne book nahi kiye jo andha ne kiye — farak nikaalo." 522 
 - Missed-green sirf crisis tails (COVID PUTs max +80.50) — engine ke apne tails bade (max +999)
 - VERDICT: engine ne paisa MISS nahi kiya — selection-layer 2.2% hi edge hai (34th confirm). Koi naya bridge nahi.
 Staged: exp241_green_gap.json + exp241_green_gap.py. Baseline UNTOUCHED, 130 tests.
+
+## exp241b — MISSED-WIN REASONING LEAK (exp241 ke 10,599 missed winners ke peeche kya hai)
+- ONE real reason: **day-direction drift alignment** — missed winners 62.7% day-final-direction me vs losers 35.3%; par POST-HOC (direction close pe confirm)
+- Ex-ante features IDENTICAL: entry-minute 1006=1006, big-move-day 17.4%=17.6%, 18+bars 93.9%=98.7%, hour-profile me W≈L har hour
+- Crisis concentration: top-8 missed-win days sab COVID March-2020
+- VERDICT: missed-win = post-hoc drift + crisis tails; ex-ante separator ZERO → koi bridge nahi (exp241 zero-net finding ka mechanism-proof)
+Staged: exp241b_missed_win_reasoning.json + .py. Baseline UNTOUCHED, 130 tests.

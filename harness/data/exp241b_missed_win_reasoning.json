@@ -1,0 +1,28 @@
+{
+ "exp": "exp241b_missed_win_reasoning",
+ "user_order": "har missed win ke peeche ki reasoning leak karo",
+ "data": {
+  "missed_winners": 10599,
+  "missed_losers": 10606,
+  "day_ctx": "era163 chunk CSVs (2,508 days): day_ret join per trade"
+ },
+ "reasoning_leak": {
+  "ONE_real_reason": "DAY-DIRECTION DRIFT ALIGNMENT — missed winners 62.7% us din ki final direction me chale (PUT girti day pe, CALL udti day pe); missed losers sirf 35.3% aligned",
+  "BUT_post_hoc": "alignment din ke CLOSE pe pata chalta hai, entry-time pe nahi — ex-ante winners aur losers IDENTICAL hain:",
+  "identical_features": {
+   "avg_entry_minute": "1006 vs 1006 (EXACT same)",
+   "big-move-day rate": "17.4% vs 17.6% (same day-type mix)",
+   "18+ bars (time-stop churn)": "93.9% vs 98.7%",
+   "micro-wins |pnl|<=2": "70.6% vs 61.7%",
+   "hour profile": "har UTC-hour me W gross ~ L gross (13h: +2820/-2752 ... 19h: +5634/-5508) — koi hour-edge nahi"
+  },
+  "crisis_concentration": "top-8 missed-win days SAB COVID March-2020 (2020-03-13 +178, 03-12 +144, 03-16 +130...) — crisis-drift days",
+  "why_net_zero_despite_62.7": "winner-size aur loser-size mirror hain (avg +2.40 vs -2.42); 62.7% alignment ka matlab ye NAHI ki ex-ante pata hota — wo sirf ye batata hai ki jeet drift ke saath hui, haar drift ke khilaaf. Direction end-of-day pe hi confirmed hota hai."
+ },
+ "verdict": "Missed-win ki reasoning LEAKED: (1) drift-alignment (62.7%) — par ye post-hoc hai, ex-ante invisible; (2) crisis days — wahan engine already trade karta hai (crisis-harvester); (3) baaki sab features winners/losers identical = noise. Isliye koi ex-ante separator nahi banta, koi bridge nahi. Ye exp241 ka zero-net-missed-cells finding ka MECHANISM-proof hai.",
+ "baseline": {
+  "official": "22t +5812.00/77.3%/-17.19",
+  "ten_y": "522t +18,112.26",
+  "tests": 130
+ }
+}
