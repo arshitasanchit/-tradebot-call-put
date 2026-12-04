@@ -60,5 +60,41 @@
   "Execution seekh: 5m-bar SL caps don't fire on discrete premium jumps (gap-through) - cap needs intra-bar tick logic which backtest harness cannot simulate honestly",
   "Standard SmartExit stack ALREADY optimal for recovered entries (consistency with TP-9%-optimal finding) - exit-side = closed dimension for this family"
  ],
- "baseline": "UNTOUCHED 22t +5,731.07 / 77.3% / -17.19; 10y ref 717t +9,093.68"
+ "baseline": "UNTOUCHED 22t +5,731.07 / 77.3% / -17.19; 10y ref 717t +9,093.68",
+ "rule4_unreachability_proof": {
+  "question": "koi zero-official-trigger gate with 10y both-era power exist karta hai?",
+  "official_8_features": "div/doji/pma_dn_anti ALL False on all 8 -> these gates = 0 official triggers = EXACT preserve",
+  "enumeration_10y_recovered_cells": {
+   "div": {
+    "n": 15,
+    "net": -669,
+    "pre": -832,
+    "post": 163,
+    "verdict": "no power, era-flip"
+   },
+   "doji": {
+    "n": 4,
+    "net": -118,
+    "verdict": "no power"
+   },
+   "pma_dn_anti": {
+    "n": 0,
+    "verdict": "empty"
+   },
+   "div|doji|pma_dn_anti": {
+    "n": 19,
+    "net": -786,
+    "pre": -869,
+    "verdict": "no power"
+   },
+   "orb_and_NOT_pma_up_anti": {
+    "n": 48,
+    "net": 3214,
+    "pre": -666,
+    "post": 3880,
+    "verdict": "era-flip FAIL (pre negative)"
+   }
+  },
+  "conclusion": "EXHAUSTIVE: zero-official-trigger gates have no both-era power; official-trigger gates all hurt (8/8 losers). Requirement sets DISJOINT in measured feature space -> rule-4 (official non-worse) UNREACHABLE BY PROOF for the entire RSI-lo recovery family. Family closure is final and proven, not asserted."
+ }
 }

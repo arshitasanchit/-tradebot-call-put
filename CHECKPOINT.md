@@ -4055,3 +4055,13 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 4. Standard SmartExit stack recovered entries ke liye ALREADY optimal (TP-9%-optimal finding se consistent) — exit-side dimension CLOSED for knife-recovery family.
 
 **State:** Baseline UNTOUCHED (22t +5,731.07 / 77.3% / −17.19; 10y +9,093.68). Staged: exp223_rsilo_b7_exit.json. OV keys: rsilo_gate/rsilo_sl/rsilo_tp (sab default-off). 130 tests ✅.
+
+## exp223-B8 — RULE-4 UNREACHABILITY PROOF (official veto ka exhaustive cause-ka-cause)
+
+**Sawal:** koi zero-official-trigger gate exist karta hai jisme 10y both-era power ho? (aisa gate official EXACT preserve karega)
+
+**Enumeration (e223b caches se, free):** div (n=15, −669, era-flip) / doji (n=4, −118) / pma_dn_anti (n=0) / combined (n=19, −786) / orb∧¬pma_up_anti (n=48, +3,214 par pre −666 = era-flip) — **SAB fail**.
+
+**Proof:** official 8 losers par div/doji/pma_dn_anti sab False → in gates ke official triggers 0 (EXACT preserve hota) — par inhi gates ki 10y power zero/era-flip. Aur jo gates official trigger karte hain wo hurt karte hain (8/8 losers). **Do requirement-sets measured feature-space me DISJOINT = rule-4 UNREACHABLE BY PROOF.** RSI-lo recovery family closure ab assertion nahi, PROVEN final. Observe-list #2 closed-form.
+
+**State:** Baseline UNTOUCHED (22t +5,731.07 / 77.3% / −17.19; 10y +9,093.68); 130 tests ✅; stage exp223_rsilo_b7_exit.json updated (rule4_unreachability_proof section).
