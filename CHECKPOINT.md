@@ -3914,3 +3914,13 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **Root-cause (CORE):** 4y meta bucket-negative ≠ current-regime-negative — era-flip (exp220 sentiment spike jaisa). Tail-winners har negative bucket me itne bade hain (pdchg≥0: +5,257; bs=−1 current: 100% win) ki koi bhi historical-expectancy block current-regime tail kaata hai. **U1 tail-heavy ab 5th quantified mirror: block/size/adaptive/threshold — charo intervention families same physics.** Entry-separator family (bs/pdchg/vr/tod sab tested ya invalid) ab measured-closed.
 - **Verdict: NO BAKE.** BS_BLOCK_TH default −2 (bake #38 unchanged) worker me documented.
 - Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / −17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130. exp222 next.
+
+## exp222-GEX-PROBE — options-chain data-unlock #4 (yfinance FREE, no key): dealer-gamma 'remote-button map' nikla — SHORT-GAMMA regime, walls 730/747 mapped; par OI=0 sandbox limitation documented, backtest Kaggle-key pending
+- **User direction:** remote chalane wale (dealers) ko fingerprint se pakadna — dealer hedging rule-based forced flow = sabse exposed operator. GEX uska button-map hai.
+- **Unlock path (3 fails → 1 success):** CBOE delayed-quotes 403 (curl blocked bhi), Yahoo direct 401 (crumb), `pip install yfinance` → **LIVE**: 27 expiries, chain prices + IV + volume milte hain.
+- **Sandbox limitations (honest):** OI = 0 on ALL contracts (Yahoo yahan OI nahi de raha — intraday-retry scheduled) → GEX VOL-proxy mode (volume = aaj ka flow, positioning NAHI); bid/ask mostly 0; NaN-gotcha fixed (NaN truthy — `not (vol>0)` filter).
+- **Snapshot result (spot 739.18, 590 contracts, 4 expiries):** NET GEX −1,010,714 = **SHORT-GAMMA** (dealers amplify); zero-gamma flip 735.0; put-walls 730 (−1.33M)/731/732, call-wall 747 (+622K)/755. Ye "kaunsa button kahan dab raha hai" ka live map hai.
+- **Engine link:** `gamma_expiry_weekdays` designed-edge pehle se baked hai (expiry-day dealer behavior) — GEX study usi ka extension hai.
+- **SCOPE (pre-registered, delays/regime-flip in mind):** ye SNAPSHOT hai — 10y backtest ke liye HISTORICAL chain chahiye (Kaggle key pending). Jab aaye: (a) daily GEX time-series build (OI-mode), (b) day-level gate candidate: GEX-regime (long/short gamma) × humare designed-edge zones crosscheck — user ka delay-point: hedging flow lag variable, regime flip ho sakta hai, isliye regime-day-level precompute causal (prev-day GEX state), (c) same bake-bar (10y + era + 4y audit + official).
+- **Files:** harness/exp222_gex_probe.py + harness/data/exp222_gex_profile.json + exp222_spy_chain_raw.json (staged per zero-loss rule).
+- Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / −17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130.
