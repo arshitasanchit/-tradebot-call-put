@@ -199,6 +199,10 @@ T67_SIZE = float(OV.get("t67_size", 1.0))
 # jab engine signal None aur pichle 2 bars red -> CALL entry (reversion-friend). Default-off.
 BARSFRIEND = bool(OV.get("barsfriend", False))
 BARSFRIEND_SIZE = float(OV.get("barsfriend_size", 1.0))
+# exp243 bridges: paper-fC edge sirf UP-day pullback me (dn<=-1: -2.29/t, up>=1: +2.57/t);
+# UPDAY gate = close > day-open (units-safe); LATE = bars-since-day-start >= 60 (units-safe)
+BARSFRIEND_UPDAY = bool(OV.get("barsfriend_upday", False))
+BARSFRIEND_LATE = bool(OV.get("barsfriend_late", False))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -591,9 +595,16 @@ for bar in bars:
         if dd is None and BARSFRIEND and len(window) >= 2:
             _fb1, _fb2 = window[-2], window[-1]
             if _fb1.close < _fb1.open and _fb2.close < _fb2.open:
-                dd = Direction.CALL
-                _bf_entry = True
-                entries_barsfriend += 1
+                _bf_ok = True
+                if BARSFRIEND_UPDAY:
+                    _dopen_b = day_stats.get(dy, {}).get("open")
+                    _bf_ok = bool(_dopen_b is not None and _fb2.close > _dopen_b)
+                if _bf_ok and BARSFRIEND_LATE:
+                    _bf_ok = bool(j_in_day >= 60)
+                if _bf_ok:
+                    dd = Direction.CALL
+                    _bf_entry = True
+                    entries_barsfriend += 1
         if dd and risk.can_enter():
             if blocked_now:
                 _rej(ts, "ddgate")
