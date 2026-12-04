@@ -4189,3 +4189,18 @@ Same andha data, sides alag accounts ki tarah (1-lot unlimited balance me sides 
 **Verdict:** dono single-side accounts near-zero — CALL ka +975/10y = +0.083/trade = noise (no-theta optimistic bound), aur PUT mirror-negative. Side chunne se koi edge ya insurance nahi milti; mirror structural hai. **NO BRIDGE.**
 
 **Staged:** `harness/exp228b_split_accounts.py` + `harness/data/exp228_split_accounts.json`.
+
+## exp228c — RIDE ACCOUNTS (user: "sell nahi karna jab tak kheech sakte ho, fir next second agli entry, 10y continuous")
+
+Always-in accounts, NO TP / NO time-stop, sirf SL (−27%) pe exit, instant re-entry, position chunks ke beech carry. Same paper premium model (no theta).
+
+| Account | Trades | Net | Win% | Note |
+|---|---|---|---|---|
+| CALL-only RIDE | **0 completed** (1 open) | realized **0** | — | Entry 2016-12-05 @ SPY 220.54 — SL 10 SAAL me kabhi fire nahi hua. Unrealized **+1,799.98** aaj bhi open. "Sell nahi karna" = paisa sirf PAPER pe, ek rupaya book nahi hua |
+| PUT-only RIDE | 37 | **−1,022.37** | **0/37** | Har exit loss. Longest ride 46,497 bars (2.2 saal, 2021→2024) aur phir bhi −27.03 |
+
+**Gold forensic — give-back physics:** PUT account ne paper peak **+1,464.95** banaya (COVID me 2020-01-16 entry peak +270.16!) par sell nahi kiya → sab wapas diya aur −29.54 pe SL hua. Total give-back **−2,487** vs realized −1,022. **Ye hai TP +9% ka reason** — engine ka profit-taking hi ride ka paisa book karta hai; bina TP har ride wapas deti hai.
+
+**Verdict:** "kabhi na bechna" rule = CALL pe 10y+ pending (kabhi realize nahi), PUT pe 0/37 winners. NO BRIDGE — ye exit-design ka proof-of-need hai, naya gate nahi.
+
+**Staged:** `harness/exp228c_ride_accounts.py` + `harness/data/exp228c_ride_accounts.json`.
