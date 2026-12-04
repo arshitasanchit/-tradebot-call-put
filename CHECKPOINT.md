@@ -4262,3 +4262,18 @@ Baaki dono directions measure kiye (exp229 ne sirf worst-single-cell block kiya 
 **Cause-ka-cause:** DIRECT = adverse 5m move ne exit trigger kiya. DEEP = 5m space symmetric hai (exp228 combined −0.50) — ye 11,624 losses mirror-wins ka doosra pehlu hain; inhe alag se hatana = mirror-wins bhi hatane = exp229/230 me proven anti-selection (−1,446/−6,494). Time-stop-bleeds = design FEATURE (bleeds ko SL-catastrophe se pehle kaat-ta hai; bina time-stop ke ye 11,590 SL tak girti). **NO BRIDGE** — in losses ka fix "in trades me entry na karna" hai, aur wahi engine ka selection-layer already hai.
 
 **State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, 130 tests.
+
+## exp232 — exp231 SEEKH APPLY: TIME-STOP STRUCTURE SWEEP (user: "nayi seekh se naye experiments, dekho improvement")
+
+exp231 ka cause-ka-cause (exit-timing = 99.7% loss mechanism) pehli baar ENGINE ke time-stop params pe sweep hua (`fx` OV se, no surgery, EXACT default):
+
+| Variant (10y) | Net | Δ vs base | Official | Verdict |
+|---|---|---|---|---|
+| **gain4** (ts_min_gain 2→4) | +17,899.62 | **+285.37** | +5,812.00 (+81) | 3/5 rules PASS |
+| gain6 / gain8 | +17,773 / +17,798 | +159 / +184 | +26 / −474 | peak ke neeche |
+| ts12 / ts24 / gain1 / ts12g1 / ts24g4 | −55 se −314 | | | FAIL |
+| tp7 / tp12 | −816 / −354 | | | FAIL (TP+9% phir optimal) |
+
+**gain4 bake-bar:** rule1 ✅ (+285) / rule2 ❌ (era-post −115) / rule3 ✅ (dd same) / rule4 ✅ (official +81) / rule5 ❌ (hump — gain6 < gain4) → **NO BAKE, observe-list**. Pehla exit-param jo itna close aaya; exp231 seekh ka direction-validation (exit-timing responsive hai) par bar cross nahi hua. OV: `fx.time_stop_min_gain_pct=4.0` (default 2.0 UNCHANGED).
+
+**State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, bakes 43 (39 active), 130 tests.
