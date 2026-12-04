@@ -4036,3 +4036,22 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 5. dd-physics: full-size knife-recovery dd bigaadta hai (worst-chunk 2022-09-08), soft-size 0.5 dd ko EXACT-base pe wapas laata hai — dose-family monotone + dd-proportional.
 
 **State:** Baseline UNTOUCHED (22t +5,731.07 / 77.3% / −17.19; 10y +9,093.68). Staged: exp223_rsilo_b6_gate.json + exp223_rsilo_recovered.json. OV keys: rsilo_gate (default off). 130 tests ✅.
+
+## exp223-B7 — EXIT-SIDE BRIDGES (B6 residual fails ka cause-ka-cause + Part B apply)
+
+**Forensic (bridge design base):** official 8 losers = small bleeds (avg −59.5, median −54, max −154 — full stops NAHI); 10y orb cell = tail-heavy (51W avg +218.7, max +998.9; 27 winners ≥+100 = +10,373 gross) / bleed-losers (50L avg −124.8). Hypothesis: **loss-cap official bleeds ko protect kare, tail-winners untouched** → dono sides improve.
+
+**Surgery:** `rsilo_sl` / `rsilo_tp` OV keys (recovered-entry-only exit overrides, default-off). EXACT PASS 22t +5,731.07.
+
+**Results:**
+- **Official:** sl50/sl100 = ZERO-effect (losses gap-through — koi intermediate 5m-bar −50 touch nahi karta; execution seekh: bar-level cap honestly simulate nahi ho sakta); tp100 = +189 improve (+5,561.74) par baseline se −169, dd −154 → rule-4 FAIL.
+- **10y (fresh 120/120):** b7_orb_sl50 +12,148.53 (**−2,409 vs gate_orb**, pre +2,168 = −2,134 worse) = REJECT; b7_orb_tp100 +11,075.36 (**−3,482**, dd −1,509.72) = REJECT.
+- **Bake verdict: NO BAKE** — dono exit-side bridges dead. **B6 gate_orb (standard exits, full size) = family OPTIMUM.** Family CLOSE: RSI-lo recovery NO BAKE final, observe-list #2 (era-flip cured at 10y, blocked by official-regime + dd).
+
+**Naye seekhs (Part B applied + closed):**
+1. **ANTI-SELECTION MIRROR #9:** loss-cap on knife-recovery = bounce-room cut — recovered entries bounce se PEHLE deep dip karti hain; tight SL would-be-winners (+200 tail) ko −50 losses me convert karta hai (stop-hunt physics; crisis-harvester CORE ka 9th confirm).
+2. Quick-TP on knife-recovery = tail-cut (U1 tail-heavy confirm) — official chhota improve karta hai par 10y tail kha jata hai.
+3. Gap-through execution seekh: 5m-bar SL caps discrete premium jumps pe fire nahi hote.
+4. Standard SmartExit stack recovered entries ke liye ALREADY optimal (TP-9%-optimal finding se consistent) — exit-side dimension CLOSED for knife-recovery family.
+
+**State:** Baseline UNTOUCHED (22t +5,731.07 / 77.3% / −17.19; 10y +9,093.68). Staged: exp223_rsilo_b7_exit.json. OV keys: rsilo_gate/rsilo_sl/rsilo_tp (sab default-off). 130 tests ✅.
