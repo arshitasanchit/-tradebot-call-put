@@ -203,6 +203,7 @@ BARSFRIEND_SIZE = float(OV.get("barsfriend_size", 1.0))
 # UPDAY gate = close > day-open (units-safe); LATE = bars-since-day-start >= 60 (units-safe)
 BARSFRIEND_UPDAY = bool(OV.get("barsfriend_upday", False))
 BARSFRIEND_LATE = bool(OV.get("barsfriend_late", False))
+BARSFRIEND_MAXDAY = int(OV.get("barsfriend_maxday", 0))  # 0 = off; N = max friend entries per day
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -458,6 +459,8 @@ _rsi_prev = None
 orb_hi = orb_lo = None
 orb_up_used = orb_dn_used = False
 j_in_day = 0
+_bf_day = None
+_bf_daycount = 0
 last_trade_win = False
 entries_on_upday = 0
 entries_on_logtail = 0
@@ -592,6 +595,9 @@ for bar in bars:
                     _rsilo_rec = True
                     entries_rsilo += 1
         _bf_entry = False
+        if dy != _bf_day:
+            _bf_day = dy
+            _bf_daycount = 0
         if dd is None and BARSFRIEND and len(window) >= 2:
             _fb1, _fb2 = window[-2], window[-1]
             if _fb1.close < _fb1.open and _fb2.close < _fb2.open:
@@ -601,9 +607,12 @@ for bar in bars:
                     _bf_ok = bool(_dopen_b is not None and _fb2.close > _dopen_b)
                 if _bf_ok and BARSFRIEND_LATE:
                     _bf_ok = bool(j_in_day >= 60)
+                if _bf_ok and BARSFRIEND_MAXDAY and _bf_daycount >= BARSFRIEND_MAXDAY:
+                    _bf_ok = False
                 if _bf_ok:
                     dd = Direction.CALL
                     _bf_entry = True
+                    _bf_daycount += 1
                     entries_barsfriend += 1
         if dd and risk.can_enter():
             if blocked_now:
