@@ -77,6 +77,10 @@ RSILO_ADAPT_K = int(OV.get("rsilo_adapt_k", 3))
 RSILO_SOFT = float(OV.get("rsilo_soft", 1.0))
 RSILO_SOFT_ON = "rsilo_soft" in OV
 RSILO_GATE = str(OV.get("rsilo_gate", ""))
+_rsilo_sl_raw = OV.get("rsilo_sl")
+RSILO_SL = float(_rsilo_sl_raw) if _rsilo_sl_raw else None
+_rsilo_tp_raw = OV.get("rsilo_tp")
+RSILO_TP = float(_rsilo_tp_raw) if _rsilo_tp_raw else None
 RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
 S2 = None
 if RSILO_ON:
@@ -482,6 +486,12 @@ for bar in bars:
     if pos:
         q = broker.get_option_premium(pos.contract)
         reason = s.should_exit(pos, window, q.premium)
+        if not reason and entry_rsilo:
+            _upnl = (q.premium - pos.entry_premium) * 100.0 * pos.qty
+            if RSILO_SL is not None and _upnl <= -RSILO_SL:
+                reason = "rsilo_sl"
+            elif RSILO_TP is not None and _upnl >= RSILO_TP:
+                reason = "rsilo_tp"
         if reason:
             res = broker.sell_option(pos.contract, pos.qty)
             if res.filled:
