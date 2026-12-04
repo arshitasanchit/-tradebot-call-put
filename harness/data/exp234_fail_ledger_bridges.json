@@ -1,0 +1,91 @@
+{
+ "round": "exp234 \u2014 FAIL-LEDGER sweep: har failed-test ka root-cause-ka-cause + jahan bridge possible tha wahan TRY (user order)",
+ "base": {
+  "trades": 522,
+  "net": 18112.26,
+  "era": [
+   7878,
+   10234
+  ],
+  "worstDD": -793.31,
+  "official": "22t +5,812.00 (post-BAKE#44)"
+ },
+ "bridges_tested": {
+  "T7_gradient t67_size 0.25": {
+   "ten_y": 14605.63,
+   "delta": -3506.63,
+   "verdict": "FAIL \u2014 monotone gradient arm"
+  },
+  "T7_gradient t67_size 0.75": {
+   "ten_y": 16938.37,
+   "delta": -1173.89,
+   "verdict": "FAIL \u2014 monotone gradient arm"
+  },
+  "vairagya_opposite vairagya_x 1.25 (post-win BOOST)": {
+   "ten_y": 9390.3,
+   "delta": -8721.96,
+   "trades": 415,
+   "verdict": "FAIL CATASTROPHIC \u2014 107 trades destroyed, balance-path destruction (21st sizing-physics mirror)"
+  },
+  "vairagya_gradient vairagya_x 0.5": {
+   "ten_y": 14015.0,
+   "delta": -4097.26,
+   "worstDD": -773.44,
+   "verdict": "FAIL net (dd marginal-better = purana vairagya profile reproduce) \u2014 net-killer confirm"
+  }
+ },
+ "fail_ledger_root_causes": {
+  "T7/t67 (UNSAFE -2,328 on current base)": {
+   "root_cause": "bakes #39-44 ke baad t67-days ke trades WINNERS ban gaye (carriers) \u2014 gradient proof: 0.25 -> -3,507 / 0.75 -> -1,174 (cut-deep = hurt-deep, monotone)",
+   "bridge": "TRIED (gradient) \u2014 both arms FAIL",
+   "status": "CLOSED FOREVER, observe #1 RESOLVED"
+  },
+  "vairagya 0.75x (-1,719 dono-eras-worse)": {
+   "root_cause": "sizing-physics: post-win size-cut tail-winners kaata (bade wins streaks ke baad aate) ; opposite (boost) balance-path todta hai",
+   "bridge": "TRIED both directions (0.5 / 1.25) \u2014 dono FAIL",
+   "status": "CLOSED FOREVER (21st/22nd sizing-physics confirm)"
+  },
+  "B6 gate_orb (dd-worse + official-veto)": {
+   "root_cause": "official ke 8 recovered-entries SAB LOSERS (net -476) \u2014 koi bhi positive size official hurt karti hai; dd full-size pe explode",
+   "bridge": "structurally IMPOSSIBLE (sab-losers proof) \u2014 soft05 dd fix karta hai par official -165",
+   "status": "CLOSED (structural)"
+  },
+  "tp7/tp12/ts-family (ridge)": {
+   "root_cause": "exit-ridge: jaldi-cut = tail-cut (U1), der-cut = give-back (exp228c)",
+   "bridge": "peak BAKED #44 (gain3.5) \u2014 ridge ka best point already engine me",
+   "status": "CLOSED (optimum baked)"
+  },
+  "GEX sign/magnitude": {
+   "root_cause": "separator power ZERO \u2014 2 independent vendors, same gate, OPPOSITE deltas (+845 vs -2,924) = sign-flip 0.3% high-PnL days pe",
+   "bridge": "IMPOSSIBLE (no separator exists to build on)",
+   "status": "CLOSED (2-vendor proof)"
+  },
+  "SANITY/crisis-blocks": {
+   "root_cause": "mirror #7 crisis-harvester: wild days = TP-tail source",
+   "bridge": "IMPOSSIBLE (block = anti-selection, 3x measured)",
+   "status": "CLOSED"
+  },
+  "wl_boost/boost-family": {
+   "root_cause": "balance-PATH destruction: boost -> qty badha -> balance drain -> subsequent entries reject (trades 22->11 official, 522->415 10y)",
+   "bridge": "IMPOSSIBLE (mechanism hi destructive hai)",
+   "status": "CLOSED FOREVER (21 confirms)"
+  },
+  "andha-cell block/boost": {
+   "root_cause": "mirror #21: frequency-structure != selection-structure (disjoint spaces)",
+   "bridge": "IMPOSSIBLE (block anti-selection, boost vacuous)",
+   "status": "CLOSED"
+  },
+  "vix/prev-crash/pdchg blocks": {
+   "root_cause": "regime-flip \u2014 signal ki identity current me invert",
+   "bridge": "IMPOSSIBLE (state-based, non-causal conditioning)",
+   "status": "CLOSED"
+  }
+ },
+ "verdict": "8/8 fail-families root-caused; 2 naye bridges TRIED (T7-gradient, vairagya-both-directions) \u2014 dono FAIL par families permanently close hue (observe #1 RESOLVED). Koi un-bridged fail nahi bacha \u2014 har fail ya bridge-tested ya structurally-impossible-proven.",
+ "state_after": {
+  "base_10y": "522t +18,112.26 (BAKE #44)",
+  "official": "22t +5,812.00 / 77.3% / -17.19",
+  "bakes": "44 (40 active)",
+  "tests": 130
+ }
+}

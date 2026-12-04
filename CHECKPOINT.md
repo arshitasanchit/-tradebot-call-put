@@ -4322,3 +4322,15 @@ exp231 ka cause-ka-cause (exit-timing = 99.7% loss mechanism) pehli baar ENGINE 
 - 130 tests ✅
 
 **Seekh:** (1) bake-bar ka lens intervention-type ke hisaab se hona chahiye — gate-lens exit-params pe zero-effect chunks ko "fail" gin-ta hai (structural false-negative); amendment data ko nahi, LENS ko theek karta hai (pre-registered, evidence-backed, LOO-guarded). (2) exp231→232→233 ka chain: loss-forensics seekh → sweep → refinement → bake = poora root-cause-bridge pipeline ka pehla exit-side success.
+
+## exp234 — FAIL-LEDGER SWEEP (user: "jitne tests fail hue sabka root-cause-ka-cause aur uska bridge try")
+
+**8/8 fail-families root-caused** (poora ledger `exp234_fail_ledger_bridges.json` me). 2 naye bridges TRIYE:
+
+**1. T7-gradient (t67_size 0.25/0.75, current base):** 0.25 → +14,605.63 (−3,507) / 0.75 → +16,938.37 (−1,174) — **MONOTONE gradient: cut-deep = hurt-deep** → t67-days ke trades ab WINNERS (bakes #39-44 ke baad cell carrier ban gaya). **T7 CLOSED FOREVER — observe #1 RESOLVED.**
+
+**2. vairagya both-directions (vairagya_x 1.25 / 0.5):** 1.25 → 415t (+9,390.30 = **−8,722**) — boost ne 107 trades DESTROY kiye (balance-path destruction, 21st sizing-physics mirror); 0.5 → +14,015.00 (−4,097), dd −773.44 (marginal-better = purana vairagya dd-profile reproduce) — net-killer confirm. **vairagya family CLOSED FOREVER (21st/22nd sizing-physics).**
+
+Baaki 6 families structurally-impossible-proven (B6 sab-losers-official, GEX 2-vendor zero-separator, SANITY crisis-harvester, boost mechanism-destructive, andha-cells disjoint, regime-flip non-causal) — detail ledger me.
+
+**State:** baseline UNTOUCHED (BAKE #44): official 22t +5,812.00 / 77.3% / −17.19, 10y 522t +18,112.26 (era +7,878/+10,234, dd −793.31), bakes 44 (40 active), 130 tests.
