@@ -253,6 +253,13 @@ if BRKDN_ON:
     for _i, _dy in enumerate(days_seq):
         if _i >= 20:
             BRKDN_LO20[_dy] = min(day_stats[days_seq[_m]]["close"] for _m in range(_i - 20, _i))
+PMA_SLOPE = {}
+if LOG_META:
+    for _k in range(4, len(days_seq)):
+        _p1 = day_stats[days_seq[_k - 1]].get("close")
+        _p4 = day_stats[days_seq[_k - 4]].get("close")
+        if _p1 and _p4:
+            PMA_SLOPE[days_seq[_k]] = _p1 - _p4
 CRUSH_DAYS = {}
 if (CRUSH_BLOCK or CRUSH_MULT != 1.0) and OV.get("iv_crush_sidecar"):
     try:
@@ -378,6 +385,13 @@ open_side = None
 entry_meta = None
 entry_upday = False
 upday_trade_pnls = []
+closes_all = []
+rsi_all = []
+_rsi_a = _rsi_b = 0.0
+_rsi_prev = None
+orb_hi = orb_lo = None
+orb_up_used = orb_dn_used = False
+j_in_day = 0
 last_trade_win = False
 entries_on_upday = 0
 entries_on_logtail = 0
@@ -403,7 +417,24 @@ for bar in bars:
         day = ts.date()
         risk.day_tag = dy
         risk.reset_day()
+        orb_hi = orb_lo = None
+        orb_up_used = orb_dn_used = False
+        j_in_day = 0
     window.append(bar)
+    j_in_day += 1
+    closes_all.append(bar.close)
+    if _rsi_prev is not None:
+        _ch = bar.close - _rsi_prev
+        _rsi_a = (_rsi_a * 13.0 + max(_ch, 0.0)) / 14.0
+        _rsi_b = (_rsi_b * 13.0 + max(-_ch, 0.0)) / 14.0
+        _rsi_v = 100.0 if _rsi_b == 0 else 100.0 - 100.0 / (1.0 + _rsi_a / _rsi_b)
+    else:
+        _rsi_v = None
+    _rsi_prev = bar.close
+    rsi_all.append(_rsi_v)
+    if j_in_day <= 6:
+        orb_hi = bar.high if orb_hi is None else max(orb_hi, bar.high)
+        orb_lo = bar.low if orb_lo is None else min(orb_lo, bar.low)
     broker.feed_bars(window)
     pos = broker.open_position()
     if pos:
@@ -532,8 +563,39 @@ for bar in bars:
                 open_side = dd.value
                 entry_upday = _is_upday
                 if LOG_META:
+                    _c = bar.close
+                    _o = bar.open
+                    _l = bar.low
+                    _rng = bar.high - bar.low
+                    _i = bar_i - 1
+                    _div = False
+                    if _i >= 32 and rsi_all[_i] is not None:
+                        _seg = closes_all[_i - 30:_i - 2]
+                        if _seg:
+                            _mi = (_i - 30) + _seg.index(min(_seg))
+                            if _c < min(_seg) and rsi_all[_mi] is not None and rsi_all[_i] > rsi_all[_mi] + 2.0:
+                                _div = True
+                    _pma = PMA_SLOPE.get(dy)
+                    _orb = False
+                    if j_in_day >= 7 and not (dd.value == "call" and orb_up_used) and not (dd.value == "put" and orb_dn_used):
+                        if dd.value == "call" and orb_hi is not None and _c > orb_hi:
+                            _orb = True
+                            orb_up_used = True
+                        elif dd.value == "put" and orb_lo is not None and _c < orb_lo:
+                            _orb = True
+                            orb_dn_used = True
+                    _l20 = BRKDN_LO20.get(dy)
+                    _dopen = day_stats[dy].get("open")
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
-                                      bs=_bs_val, brkdn=_is_brkdn)
+                                      bs=_bs_val, brkdn=_is_brkdn,
+                                      zsup=bool(_l20 is not None and _l <= _l20 * 1.0025),
+                                      div=_div,
+                                      opbelow=bool(_dopen is not None and _c < _dopen),
+                                      pma_dn_anti=bool(_pma is not None and _pma < 0 and dd.value == "call"),
+                                      pma_up_anti=bool(_pma is not None and _pma > 0 and dd.value == "put"),
+                                      orb=_orb,
+                                      doji=(_rng > 0 and abs(_c - _o) / _rng <= 0.10),
+                                      nocsd=bool(s.csd_checked and not s.fresh_csd))
                 if dy in BOOST_FTD:
                     boosted += 1
 w = sum(1 for t in trades if t > 0)
