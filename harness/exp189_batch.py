@@ -68,6 +68,20 @@ class P12(SmartExitStrategy):
 
 if OV.get("pocket_mode"):
     s = P12(cfg)
+# exp222 B5: RSI-lo oversold block = anti-selection mirror #8 (rsi_lo=0 10y
+# +3,710 — 178 blocked PUT falling-knife winners kaate gaye). S2 = same
+# strategy rsi_block_lo=0 ke saath — oversold-blocked entries RECOVER karne
+# ke liye (soft-size ya trailing-K causal detector se gated). Default off.
+RSILO_ADAPT = bool(OV.get("rsilo_adapt", False))
+RSILO_ADAPT_K = int(OV.get("rsilo_adapt_k", 3))
+RSILO_SOFT = float(OV.get("rsilo_soft", 1.0))
+RSILO_SOFT_ON = "rsilo_soft" in OV
+RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON
+S2 = None
+if RSILO_ON:
+    _d2 = dict(d)
+    _d2["rsi_block_lo"] = 0.0
+    S2 = type(s)(SmartExitConfig(**{**_d2, **BASE}))
 
 RISK_KW = dict(adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
                after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
@@ -422,6 +436,9 @@ entries_on_gex = 0
 nc_hist = []
 entry_nc = False
 entries_on_nc = 0
+rsilo_hist = []
+entry_rsilo = False
+entries_rsilo = 0
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
@@ -480,6 +497,9 @@ for bar in bars:
                 if entry_nc:
                     nc_hist.append(pnl)
                     entry_nc = False
+                if entry_rsilo:
+                    rsilo_hist.append(pnl)
+                    entry_rsilo = False
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       **(entry_meta or {})))
                 entry_meta = None
@@ -492,7 +512,24 @@ for bar in bars:
         pf, nf = fracs_for(bar.timestamp)
         s.breadth_pos_frac = pf
         s.breadth_neg_frac = nf
+        if S2 is not None:
+            S2.breadth_pos_frac = pf
+            S2.breadth_neg_frac = nf
         dd = s.entry_signal(window)
+        dd2_probe = None
+        if S2 is not None:
+            dd2_probe = S2.entry_signal(window)
+        _rsilo_rec = False
+        if dd is None and dd2_probe is not None:
+            _ok = False
+            if RSILO_SOFT_ON:
+                _ok = True
+            elif RSILO_ADAPT and len(rsilo_hist) >= RSILO_ADAPT_K and sum(rsilo_hist[-RSILO_ADAPT_K:]) > 0:
+                _ok = True
+            if _ok:
+                dd = dd2_probe
+                _rsilo_rec = True
+                entries_rsilo += 1
         if dd and risk.can_enter():
             if blocked_now:
                 entries_on_blocked += 1
@@ -633,6 +670,8 @@ for bar in bars:
                 entries_on_t67 += 1
             if WL_BOOST != 1.0 and _wl is not None and (_wl.get("opbelow") or _wl.get("orb") or _wl.get("nocsd")) and qty > 0:
                 qty = max(1, int(qty * WL_BOOST))
+            if RSILO_SOFT != 1.0 and _rsilo_rec and qty > 0:
+                qty = max(1, int(qty * RSILO_SOFT))
             _nc_tag = bool(_wl is not None and (_wl.get("div") or _wl.get("doji") or _wl.get("zsup") or _wl.get("pma_dn_anti") or _wl.get("pma_up_anti")))
             if NONCARRIER_SIZE != 1.0 and _nc_tag and qty > 0:
                 qty = max(1, int(qty * NONCARRIER_SIZE))
@@ -643,6 +682,7 @@ for bar in bars:
                 open_side = dd.value
                 entry_upday = _is_upday
                 entry_nc = _nc_tag
+                entry_rsilo = _rsilo_rec
                 if LOG_META and _wl is not None:
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
                                       bs=_bs_val, brkdn=_is_brkdn, **_wl)
@@ -663,7 +703,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_t67=entries_on_t67,
            entries_on_sanity=entries_on_sanity,
            entries_on_gex=entries_on_gex,
-           entries_on_nc=entries_on_nc)
+           entries_on_nc=entries_on_nc,
+           entries_rsilo=entries_rsilo)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))
