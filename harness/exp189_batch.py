@@ -85,6 +85,8 @@ RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
 LATEUP_SIZE = float(OV.get("lateup_size", 1.0))
 LATEUP_BLOCK = bool(OV.get("lateup_block", True))
 LOG_REJECT = bool(OV.get("log_reject", False))
+OPEN20_BLOCK = bool(OV.get("open20_block", False))
+OPEN20_SIZE = float(OV.get("open20_size", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:
@@ -450,6 +452,7 @@ entry_rsilo = False
 entries_rsilo = 0
 entries_lateup = 0
 entries_bsneg = 0
+entries_open20 = 0
 REJECT_LOG = {}
 def _rej(ts, reason):
     k = str((ts.hour * 60 + ts.minute) // 60) + "_" + reason
@@ -711,6 +714,14 @@ for bar in bars:
                 qty = max(1, int(qty * VIX_PUT_MULT))
             if NONBRKDN_SIZE != 1.0 and not _is_brkdn and qty > 0:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
+            _open20 = bool(810 <= _hm < 830)
+            if _open20 and OPEN20_BLOCK:
+                _rej(ts, "open20")
+                entries_open20 += 1
+                continue
+            if OPEN20_SIZE != 1.0 and _open20 and qty > 0:
+                qty = max(1, int(qty * OPEN20_SIZE))
+                entries_open20 += 1
             _lateup = bool(dd.value == "put" and (PDCHG.get(dy) or 0) > 0 and _hm >= 1080)
             if _lateup and LATEUP_BLOCK:
                 _rej(ts, "lateup")
@@ -767,7 +778,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_nc=entries_on_nc,
            entries_rsilo=entries_rsilo,
            entries_lateup=entries_lateup,
-           entries_bsneg=entries_bsneg)
+           entries_bsneg=entries_bsneg,
+           entries_open20=entries_open20)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 if LOG_REJECT:
