@@ -4416,3 +4416,10 @@ User: "missed green trades ki common entry-exit nature nikaalo, reverse-engineer
 - Exit: 93.9% time-stop churn, 70.6% micro
 - VERDICT: common nature MILA par wo losers ki nature bhi hai — koi distinct fingerprint nahi (4th lens). Crack exist nahi karta: jeet ka driver entry-ke-BAAD ka drift hai (post-hoc), entry ki nature nahi. 4-lens closure COMPLETE (tod / drift-at-entry / hour / range-pos+momentum).
 Staged: exp241d_reverse_nature.json + .py. Baseline UNTOUCHED, 130 tests.
+
+## exp241e — VOLUME LENS (missed-wins vs losers, saare bache features) — ZERO SIGNAL
+User: "volume etc sab padhlo, kya connected hai." Chunk CSV ke saare fields pe ab test:
+- Entry-vol 820,930 vs 800,557 (~noise); vol/prev3 1.63x vs 1.65x; spike-rate 19.7% vs 19.5%; bar-range/body identical; day-avg-vol same
+- Filter tests: spike>=1.5x net −309 / >=2.0x +7 / >=3.0x +0.36 — har threshold ZERO
+- VERDICT: 5-lens closure COMPLETE (tod / drift-at-entry / hour / range-pos+momentum / volume). Missed-wins me koi ex-ante connected signal NAHI — jeet ka driver post-hoc drift. Chunk data exhausted.
+Staged: exp241e_volume_lens.json + .py. Baseline UNTOUCHED, 130 tests.
