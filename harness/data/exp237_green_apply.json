@@ -1,0 +1,137 @@
+{
+ "round": "exp237 green-seekh complete apply: exp236 families ke saare exit-levers fine-grid on current base",
+ "base_ref": {
+  "trades": 522,
+  "net": 18112.26,
+  "pre": 7878,
+  "post": 10234,
+  "dd": -793.31
+ },
+ "screens": {
+  "e237_tp08": {
+   "trades": 522,
+   "net": 18268.25,
+   "delta": 155.99,
+   "era_pre": 8261.94,
+   "era_post": 10006.31,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_tp10": {
+   "trades": 522,
+   "net": 18914.62,
+   "delta": 802.36,
+   "era_pre": 8350.08,
+   "era_post": 10564.54,
+   "both_eras_better": true,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_g325": {
+   "trades": 522,
+   "net": 18179.53,
+   "delta": 67.27,
+   "era_pre": 7820.75,
+   "era_post": 10358.78,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_g375": {
+   "trades": 522,
+   "net": 18202.81,
+   "delta": 90.55,
+   "era_pre": 7878.37,
+   "era_post": 10324.44,
+   "both_eras_better": true,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_g40": {
+   "trades": 522,
+   "net": 17899.62,
+   "delta": -212.64,
+   "era_pre": 7878.37,
+   "era_post": 10021.25,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_ts16": {
+   "trades": 522,
+   "net": 18225.07,
+   "delta": 112.81,
+   "era_pre": 7818.61,
+   "era_post": 10406.46,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_ts20": {
+   "trades": 522,
+   "net": 18133.29,
+   "delta": 21.03,
+   "era_pre": 7877.39,
+   "era_post": 10255.9,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_sl24": {
+   "trades": 522,
+   "net": 18112.26,
+   "delta": 0.0,
+   "era_pre": 7878.37,
+   "era_post": 10233.89,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e237_sl30": {
+   "trades": 522,
+   "net": 18112.26,
+   "delta": 0.0,
+   "era_pre": 7878.37,
+   "era_post": 10233.89,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  }
+ },
+ "verdict": "GREEN-SEEKH APPLY RESULT: ek GENUINE 10y improvement mila \u2014 tp10 (+802.36) aur COMBO tp10+g375 (+892.91, 522t same, pre 8,350/post 10,655 both-better, dd SAME -793.31) = TP-ridge POST-#44 SHIFT proof (pre-#44 tp12 -354 tha, ab tp12 -357 par tp10 +802: gain3.5 ne TP-interaction badla). TP-grid: 8:+156/9:0/10:+802/11:+305/12:-357 (peak 10, sign-consistent). Gain-grid: 3.25:+67/3.5:0/3.75:+91/4.0:-213 (peak 3.75). SL 24/30 = EXACT 0.00 (SL lever 24-30 zone me kabhi bind nahi hota = red-cap lever dead-confirm). ts16 +113 pre-worse / ts20 +21 marginal. BAKE-BAR: rules 1,2,3,5 PASS (net+era-both+dd-same+sensitivity-hump-consistent) par RULE-4 OFFICIAL VETO FAIL (official 22t +5,553.42 = -258.58 vs +5,812.00; ek official TP9-winner TP10 pe ride karke lower exit hota hai) = NO BAKE. B6-pattern repeat: 10y-real improvement, current-regime veto. OBSERVE-LIST #1: tp10+g375 (full evidence staged) \u2014 re-audit trigger: official-window regime change ya next bake round.",
+ "tp_extension": {
+  "e237b_tp11": {
+   "trades": 522,
+   "net": 18417.01,
+   "delta": 304.75,
+   "era_pre": 8145.52,
+   "era_post": 10271.49,
+   "both_eras_better": true,
+   "worst_chunk_dd": -793.31
+  },
+  "e237b_tp12": {
+   "trades": 522,
+   "net": 17755.1,
+   "delta": -357.16,
+   "era_pre": 7426.81,
+   "era_post": 10328.29,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e237b_tp10g375": {
+   "trades": 522,
+   "net": 19005.17,
+   "delta": 892.91,
+   "era_pre": 8350.08,
+   "era_post": 10655.09,
+   "both_eras_better": true,
+   "worst_chunk_dd": -793.31
+  }
+ },
+ "official_screens": {
+  "combo tp10+g375": {
+   "trades": 22,
+   "net": 5553.42,
+   "delta_vs_5812": -258.58,
+   "verdict": "RULE-4 VETO FAIL"
+  },
+  "tp10_only": {
+   "trades": 22,
+   "net": 5553.42,
+   "delta_vs_5812": -258.58,
+   "verdict": "RULE-4 VETO FAIL (same trade diff; gain3.75 official me zero-effect)"
+  }
+ }
+}

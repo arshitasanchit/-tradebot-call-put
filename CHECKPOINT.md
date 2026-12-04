@@ -4350,3 +4350,13 @@ Saare 11,738 winning trades individually classified (zero unclassified), per-tra
 - Bars: 1-5 = 149, 6-17 = 552, 18+ = 11,037 (94%) — green bhi wahi 18-bar churn-zone se aata hai
 - Cause-ka-cause: green = symmetric-noise ka doosra pehlu (exp228 zero ka mirror); 95%+ micro-churn; bade green sirf TP-full (7%) + crisis tails (COVID top-20 me dominant); engine TP+9%/gain3.5 = inhi ka optimal ridge. Selection disjoint (mirror #21) = andha-green engine-capture IMPOSSIBLE — engine apne 522 trades me +33.74/trade harvest karta hai.
 Staged: exp236_andha_winner_forensics.json + exp236_andha_winners_every_trade.csv (11,738 rows) + exp236_winner_forensics.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
+
+## exp237 — GREEN-SEEKH COMPLETE APPLY (exp236 causes ke saare exit-levers) — NO BAKE (RULE-4 official veto) + OBSERVE #1
+User: "green ke saare causes engine me apply karo, bridge ho ya bina bridge." 12 pure-fx screens (no surgery), current base 522t +18,112.26:
+- TP grid: tp8 +155.99 / tp9 base / **tp10 +802.36** / tp11 +304.75 / tp12 −357.16 → peak 10, POST-#44 RIDGE-SHIFT proof (pre-#44 me tp12 −354 tha)
+- Gain grid: 3.25 +67.27 / 3.5 base / **3.75 +90.55** / 4.0 −212.64 → peak 3.75
+- COMBO **tp10+g375 = +18,905.17 (+892.91), era BOTH-better (pre 8,350 / post 10,655), dd SAME −793.31, 522t same**
+- SL 24/30 = EXACT 0.00 (SL 24-30 zone me kabhi bind nahi — red-cap lever dead-confirm); ts16 +112.81 (pre-worse) / ts20 +21.03
+- BAKE-BAR: rules 1/2/3/5 PASS; RULE-4 OFFICIAL VETO FAIL — tp10-only aur combo dono official 22t +5,553.42 (−258.58 vs +5,812.00): ek official TP9-winner TP10 pe ride karke lower exit. NO BAKE per rules.
+- Seekh: gain3.5 (#44) ne exit-landscape badla — TP-interaction shift hua; 10y-real improvement mila par current-regime veto karta hai (B6-pattern repeat). OBSERVE-LIST #1: tp10+g375, re-audit on official-regime change.
+Staged: exp237_green_apply.json + exp237b_tp_extension.json + drivers. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
