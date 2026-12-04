@@ -3924,3 +3924,10 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **SCOPE (pre-registered, delays/regime-flip in mind):** ye SNAPSHOT hai — 10y backtest ke liye HISTORICAL chain chahiye (Kaggle key pending). Jab aaye: (a) daily GEX time-series build (OI-mode), (b) day-level gate candidate: GEX-regime (long/short gamma) × humare designed-edge zones crosscheck — user ka delay-point: hedging flow lag variable, regime flip ho sakta hai, isliye regime-day-level precompute causal (prev-day GEX state), (c) same bake-bar (10y + era + 4y audit + official).
 - **Files:** harness/exp222_gex_probe.py + harness/data/exp222_gex_profile.json + exp222_spy_chain_raw.json (staged per zero-loss rule).
 - Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / −17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130.
+
+## exp222-FINGERPRINT — dealer transparency suite (6 expiries, full leak from available fields): TOTAL LONG-GAMMA +2.33M par near-expiries SHORT, PC-flow 1.68 put-dominant, MAX-PAIN 747 (spot 7.82 neeche = upside magnet)
+- **OI-retry result:** UTC 09:00 (4 AM ET pre-market) — OI phir bhi 0/ALL expiries (1392 vol>0). Retry-during-US-hours scheduled; OI probably post-close update ya Yahoo stripped — VOL-proxy is the honest mode ab.
+- **Fingerprint suite (exp222g_fingerprint.py):** per-expiry GEX regime + walls + zero-gamma + PC-flow ratio + IV-skew + volume-weighted max-pain. **Result:** total +2.33M LONG (12-07/10/11 expiries LONG, big call-walls 750) par 12-04/08/09 SHORT (put-walls 730-732) — **near-term amplified, far-term damped**; spot 739.18 neeche max-pain 747 se 7.82 → upside magnet; PC 1.68 = fear-hedging flow dominant.
+- **IV-skew proxy weak (0.0 = min-IV band-edge artifact)** — delta-matched skew ko OI/contract-level data chahiye (Kaggle).
+- **Read (fingerprint interpretation, delay+regime-flip in mind):** dealers ka rule-based button abhi UPAR ki taraf magnet (750 call-wall cluster) + neeche 730-732 floor dikhata hai; near-expiry SHORT-gamma = intraday moves amplified. Ye SNAPSHOT interpretation hai, backtest nahi — regime flip ho sakta hai.
+- Baseline UNTOUCHED. 130 tests.

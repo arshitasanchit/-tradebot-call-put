@@ -1,0 +1,169 @@
+{
+ "fetched_utc": "2026-12-04T09:01:39.828074+00:00",
+ "spot": 739.1799926757812,
+ "expiries": [
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "per_expiry": [
+  {
+   "expiry": "2026-12-04",
+   "call_vol": 347030.0,
+   "put_vol": 630336.0,
+   "pc_ratio": 1.82,
+   "net_gex": -5146.0,
+   "regime": "SHORT",
+   "zero_gamma": 735.0,
+   "walls": [
+    {
+     "strike": 794.0,
+     "net": -4862.0
+    },
+    {
+     "strike": 732.0,
+     "net": -827.0
+    },
+    {
+     "strike": 743.0,
+     "net": 459.0
+    }
+   ],
+   "iv_skew_put_minus_call": 0.0
+  },
+  {
+   "expiry": "2026-12-07",
+   "call_vol": 54564.0,
+   "put_vol": 106913.0,
+   "pc_ratio": 1.96,
+   "net_gex": 177513.0,
+   "regime": "LONG",
+   "zero_gamma": 732.0,
+   "walls": [
+    {
+     "strike": 732.0,
+     "net": -718410.0
+    },
+    {
+     "strike": 747.0,
+     "net": 617822.0
+    },
+    {
+     "strike": 755.0,
+     "net": 340438.0
+    }
+   ],
+   "iv_skew_put_minus_call": 0.0
+  },
+  {
+   "expiry": "2026-12-08",
+   "call_vol": 20931.0,
+   "put_vol": 61425.0,
+   "pc_ratio": 2.93,
+   "net_gex": -123087.0,
+   "regime": "SHORT",
+   "zero_gamma": 731.0,
+   "walls": [
+    {
+     "strike": 731.0,
+     "net": -362982.0
+    },
+    {
+     "strike": 748.0,
+     "net": 225946.0
+    },
+    {
+     "strike": 730.0,
+     "net": -150885.0
+    }
+   ],
+   "iv_skew_put_minus_call": 0.0
+  },
+  {
+   "expiry": "2026-12-09",
+   "call_vol": 25138.0,
+   "put_vol": 45687.0,
+   "pc_ratio": 1.82,
+   "net_gex": -1057964.0,
+   "regime": "SHORT",
+   "zero_gamma": 730.0,
+   "walls": [
+    {
+     "strike": 730.0,
+     "net": -1035631.0
+    },
+    {
+     "strike": 720.0,
+     "net": -237409.0
+    },
+    {
+     "strike": 759.0,
+     "net": 81910.0
+    }
+   ],
+   "iv_skew_put_minus_call": 0.0
+  },
+  {
+   "expiry": "2026-12-10",
+   "call_vol": 27209.0,
+   "put_vol": 60856.0,
+   "pc_ratio": 2.24,
+   "net_gex": 1753992.0,
+   "regime": "LONG",
+   "zero_gamma": 725.0,
+   "walls": [
+    {
+     "strike": 750.0,
+     "net": 2006389.0
+    },
+    {
+     "strike": 715.0,
+     "net": -247946.0
+    },
+    {
+     "strike": 695.0,
+     "net": -6458.0
+    }
+   ],
+   "iv_skew_put_minus_call": 0.0
+  },
+  {
+   "expiry": "2026-12-11",
+   "call_vol": 108487.0,
+   "put_vol": 77016.0,
+   "pc_ratio": 0.71,
+   "net_gex": 1585476.0,
+   "regime": "LONG",
+   "zero_gamma": 728.0,
+   "walls": [
+    {
+     "strike": 750.0,
+     "net": 1793745.0
+    },
+    {
+     "strike": 728.0,
+     "net": -362788.0
+    },
+    {
+     "strike": 715.0,
+     "net": -192920.0
+    }
+   ],
+   "iv_skew_put_minus_call": 0.0
+  }
+ ],
+ "totals": {
+  "net_gex": 2330784.0,
+  "regime": "LONG-GAMMA (dampen)",
+  "call_vol": 583359.0,
+  "put_vol": 982233.0,
+  "pc_ratio": 1.68,
+  "max_pain_strike": 747.0,
+  "spot_vs_max_pain": -7.82,
+  "oi_available": false,
+  "note": "VOL-proxy flow-map (OI=0 sandbox, retry scheduled); max-pain volume-weighted proxy"
+ }
+}
