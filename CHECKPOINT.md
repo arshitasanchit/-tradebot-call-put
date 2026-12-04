@@ -4402,3 +4402,10 @@ Staged: exp241_green_gap.json + exp241_green_gap.py. Baseline UNTOUCHED, 130 tes
 - Crisis concentration: top-8 missed-win days sab COVID March-2020
 - VERDICT: missed-win = post-hoc drift + crisis tails; ex-ante separator ZERO → koi bridge nahi (exp241 zero-net finding ka mechanism-proof)
 Staged: exp241b_missed_win_reasoning.json + .py. Baseline UNTOUCHED, 130 tests.
+
+## exp241c — EX-ANTE DRIFT FILTER (missed-wins "bina loss capture" ki aakhri koshish) — SEPARATOR ZERO
+User: "indicator banao jo missed andha-wins bina loss pakde." Aakhri untested separator: entry-time intraday drift (entry-bar close vs day-open, EX-ANTE) on 21,205 missed trades:
+- Winners vs losers at entry: avg drift +0.022% vs +0.026% IDENTICAL; side-aligned 50.0% vs 44.9% (coin-flip)
+- Filter screens NON-MONOTONE: |drift|>=0.3 → +516 (+0.11/trade noise) / 0.5 → +58 / 0.8 → −165 / 1.0 → −284
+- VERDICT: ex-ante separator ZERO — "win-only no-loss" mathematically impossible (mirror structure, mirror #21). Structured harvest already in engine (crisis-harvester + designed-edges). 34th selection-confirm mechanism-proof COMPLETE.
+Staged: exp241c_ex_ante_drift_filter.json + .py. Baseline UNTOUCHED, 130 tests.
