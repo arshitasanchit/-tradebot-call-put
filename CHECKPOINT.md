@@ -4360,3 +4360,11 @@ User: "green ke saare causes engine me apply karo, bridge ho ya bina bridge." 12
 - BAKE-BAR: rules 1/2/3/5 PASS; RULE-4 OFFICIAL VETO FAIL — tp10-only aur combo dono official 22t +5,553.42 (−258.58 vs +5,812.00): ek official TP9-winner TP10 pe ride karke lower exit. NO BAKE per rules.
 - Seekh: gain3.5 (#44) ne exit-landscape badla — TP-interaction shift hua; 10y-real improvement mila par current-regime veto karta hai (B6-pattern repeat). OBSERVE-LIST #1: tp10+g375, re-audit on official-regime change.
 Staged: exp237_green_apply.json + exp237b_tp_extension.json + drivers. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
+
+## exp238 — BAKE-FAIL BRIDGE (rule-4 veto ka trail-route) — BRIDGE DEAD (structural 2-point failure)
+User: "jaha bake fail hua waha bridge banao." exp237 veto (-258.58) ka forensic: 16/522 trades changed (sab PUT), poora hurt EK trade (2026-09-16 PUT, base +956.65→combo +681.21 = TP9-exiter jo 1.09 ke baad retrace hua); winners ex-ante identical (side/hour separator impossible) → bridge = TRAIL family (give-back cap, fx-only: trail_arm_pct/trail_give_pct).
+- 10y screens: trA tp10+arm9+g0.5 = −289.40 / trB arm9+g1.0 = −117.30 / **trC tp10+arm9.5+g0.5 = +494.21 (era both-better, dd same)** / trD +g3.75+arm9 = −198.85
+- trC official = **+5,139.93 (−672.07) RULE-4 FAIL WORSE** — hurt-trade UNARMED reh gaya (peak<1.095) + NAYA hurt 2026-11-20 (+1,323→+968)
+- Cause-ka-cause: 2-point satisfiability failure — hurt-trade ka ride 1.09-1.095 band me; arm≥9.5 = unarmed; arm<9.5 = (a) give≥0.25 pe exit<1.09 (official worse), (b) early-arm 10y runners ko micro-retrace pe kaata (plain tp10 +802 se worse). Koi (arm,give) pair dono constraints satisfy nahi karta.
+- Trail route CLOSED FOREVER; observe #1 (tp10+g375) remains — official-regime change = re-audit trigger.
+Staged: exp238_trail_bridges.json + exp238_trail_bridges.py + exp238_tp_forensic.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
