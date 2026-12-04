@@ -1,0 +1,32 @@
+{
+ "exp": "exp241d_reverse_nature_entry_exit",
+ "user_order": "missed green trades ki common entry-exit nature nikaalo — reverse-engineering crack dhundo",
+ "data": "10,599 missed winners vs 10,606 missed losers; bar-OHLC join from era163 (210,622 bars, 2,508 days)",
+ "results": {
+  "entry_position_in_day_range": {
+   "winners": 0.53,
+   "losers": 0.548,
+   "note": "dono MID-RANGE"
+  },
+  "dip_entries(<=25pct of range)": {
+   "winners": "15.9%",
+   "losers": "13.3%"
+  },
+  "top_entries(>=75pct of range)": {
+   "winners": "23.1%",
+   "losers": "24.8%"
+  },
+  "3bar_momentum_at_entry": {
+   "winners": "+0.0050%",
+   "losers": "+0.0005%",
+   "note": "dono ~ZERO"
+  },
+  "exit_nature": "93.9% winners 18+ bars time-stop se, 70.6% micro (+0..+2) — exit bhi losers ke mirror"
+ },
+ "verdict": "COMMON NATURE MILA — par wo losers ki nature BHI hai: mid-range entry + flat micro-momentum + time-stop churn exit. Missed-winners ki koi distinct fingerprint NAHI — entry pe winners/losers indistinguishable (4th lens: tod, drift-at-entry, hour, now range-position+momentum). Reverse-engineering crack EXISTS HI NAHI KARTA kyunki jeet ka driver entry ke BAAD ka drift hai (post-hoc), entry ki nature nahi. exp241/241b/241c/241d = 4-lens closure, mechanism-proof COMPLETE.",
+ "baseline": {
+  "official": "22t +5812.00/77.3%/-17.19",
+  "ten_y": "522t +18,112.26",
+  "tests": 130
+ }
+}

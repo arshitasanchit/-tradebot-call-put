@@ -4409,3 +4409,10 @@ User: "indicator banao jo missed andha-wins bina loss pakde." Aakhri untested se
 - Filter screens NON-MONOTONE: |drift|>=0.3 → +516 (+0.11/trade noise) / 0.5 → +58 / 0.8 → −165 / 1.0 → −284
 - VERDICT: ex-ante separator ZERO — "win-only no-loss" mathematically impossible (mirror structure, mirror #21). Structured harvest already in engine (crisis-harvester + designed-edges). 34th selection-confirm mechanism-proof COMPLETE.
 Staged: exp241c_ex_ante_drift_filter.json + .py. Baseline UNTOUCHED, 130 tests.
+
+## exp241d — REVERSE-NATURE of missed-wins (entry-exit fingerprint) — COMMON NATURE = LOSERS KI BHI
+User: "missed green trades ki common entry-exit nature nikaalo, reverse-engineer karo." Bar-OHLC join (210,622 bars):
+- Entry pos in day-range: 0.530 vs 0.548 (dono mid-range); dip-entries 15.9% vs 13.3%; top-entries 23.1% vs 24.8%; 3-bar momentum +0.0050% vs +0.0005% (dono ~zero)
+- Exit: 93.9% time-stop churn, 70.6% micro
+- VERDICT: common nature MILA par wo losers ki nature bhi hai — koi distinct fingerprint nahi (4th lens). Crack exist nahi karta: jeet ka driver entry-ke-BAAD ka drift hai (post-hoc), entry ki nature nahi. 4-lens closure COMPLETE (tod / drift-at-entry / hour / range-pos+momentum).
+Staged: exp241d_reverse_nature.json + .py. Baseline UNTOUCHED, 130 tests.
