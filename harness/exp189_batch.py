@@ -83,6 +83,7 @@ _rsilo_tp_raw = OV.get("rsilo_tp")
 RSILO_TP = float(_rsilo_tp_raw) if _rsilo_tp_raw else None
 RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
 LATEUP_SIZE = float(OV.get("lateup_size", 1.0))
+LATEUP_BLOCK = bool(OV.get("lateup_block", False))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:
@@ -690,6 +691,9 @@ for bar in bars:
             if NONBRKDN_SIZE != 1.0 and not _is_brkdn and qty > 0:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
             _lateup = bool(dd.value == "put" and (PDCHG.get(dy) or 0) > 0 and _hm >= 1080)
+            if _lateup and LATEUP_BLOCK:
+                entries_lateup += 1
+                continue
             if LATEUP_SIZE != 1.0 and _lateup and qty > 0:
                 qty = max(1, int(qty * LATEUP_SIZE))
                 entries_lateup += 1
