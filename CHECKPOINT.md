@@ -4140,3 +4140,16 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 **Pehla scan (615t):** 5 death-cells nikle — bs≤−1/bs≤0 (KNOWN bsneg family, official-rejected, closed), pdchg≤−3/−4 (crashfade, observe #2), aur **NAYA: pdchg≥+2 & PUT & early-day: n=15, −849.86, dono-eras-negative, post-concentrated (−840.69 post)**. Parent 0..+2 = +1,536 positive → intersection-only. 2 members bake #40 se already blocked; c4y me ~0-1 triggers → rule-6 structurally unreachable → **surgery NAHI, observe-list #3** (live-watch: >+2% up-day ke agle din early PUT post-2022 = danger).
 
 **Seekh #7 (bake-bar formal):** har continuous variable pe threshold-decay scan ab standard lens — edge kahan maut marti hai ye variable-axis pe check hota hai, population-percentage pe nahi. Count-weighted lens rare cells dilute karta hai; dd/threshold-scan = tail-weighted lenses.
+
+## exp227 Part 2 — INSURANCE SWITCHES ON (user-ratif: "on kardo if they are safe")
+
+**Current-base fresh screens (ref 535t +15,883.29):**
+- **T7 (t67_s05): UNSAFE** — +13,555.38 (−2,327.91), era pre +4,577 much-worse. Old-base ka +825 bake-interactions se palat gaya → **OFF rahega** (seekh: screens current base pe, old numbers stale hote hain)
+- **Upgap akela:** +16,536.53 (+653.24) par worstDD −881.68 (−44 worse) = crashfade-off artifact (crash trade bada position le leta)
+- **Insurance pair (crashfade+upgap, T7-excluded): SAFE** — **522t +17,614.25 (+1,730.96)**, era +7,479/+10,136 dono-better, **worstDD −793.31 BETTER**, official EXACT, 522-535 = 13 upgap + 4 crashfade blocked
+
+**Flipped:** `crashfade_block` + `upgap_block` → default **ON** (user ratif "if safe and give insurance" — safe verify hua). Post-flip official EXACT + baked 10y confirm 120/120 EXACT-match + 130 tests.
+
+**New 10y ref: 522t +17,614.25 (era +7,479/+10,136, worstDD −793.31). Bakes 43 (39 active).** Disable: `crashfade_block: false` / `upgap_block: false`.
+
+**Seekh:** (1) insurance pieces TOGETHER test hote hain — akela dd-artifact de sakta hai; (2) T7 jaise old-proven bhi current base pe re-verify zaroori.

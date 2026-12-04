@@ -2,8 +2,8 @@
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
  "last_exp": 227,
  "next_exp": 228,
- "last_round_name": "exp227 DECAY-SCAN LENS (blind-spot meta-bridge): threshold-sweep tool committed (exp227_decay_scan.py) \u2014 first scan 615t: 5 death-cells (bs<=-1 KNOWN closed, crashfade obs#2, NEW pdchg>=+2&PUT&early n=15 -849.86 post-concentrated = observe-list #3, no surgery \u2014 density bar unreachable); seekh #7: threshold-decay scan = standard lens har anatomy round me. Baseline UNTOUCHED 535t +15,883.29, bakes 41 (37 active).",
- "last_round_commit": "exp227-decay-scan-lens",
+ "last_round_name": "exp227 Part 2 INSURANCE ON (user-ratif): crashfade+upgap pair baked (safe: 10y +15,883.29 -> +17,614.25 (+1,730.96), era +7,479/+10,136, worstDD -837.6 -> -793.31 BETTER, official EXACT, baked confirm 120/120 deterministic); T7 UNSAFE on current base (-2,328, era-pre much-worse) -> stays OFF. New 10y ref 522t +17,614.25. Bakes 43 (39 active). 130 tests.",
+ "last_round_commit": "exp227-insurance-on",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5731.07,
@@ -21,7 +21,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "exp227 DONE. Observe-list: #1 T7, #2 crashfade (pdchg<=-3&PUT, screens +1,049), #3 upgap-early (pdchg>=+2&PUT&early, -849.86 post-heavy). Teeno density-bar-blocked (rare cells) \u2014 live-watch items, bade event pe pehle ON karne ke candidates. Open pending: OI US-hours retry, older-chat-backup (user-blocked). 130 tests.",
+ "next_action": "INSURANCE ON DONE: crashfade_block + upgap_block default True (pair-safe, user-ratif), T7 stays OFF (current-base unsafe). 10y ref 522t +17,614.25 (era +7,479/+10,136, worstDD -793.31). Observe-list #1 T7 remains (current-base re-verify kabhi bake-bar me). Open pending: OI US-hours retry, older-chat-backup (user-blocked). 130 tests.",
  "pending_user": "exp188 report dekho; bolo agla kya kare \u2014 external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -102,11 +102,11 @@
  "bakes_note": "bake #35: pocket_block (P12 pockets: voldead+l3dn / voldead+brdmid) \u2014 official EXACT no-op, 10y +5430.90 dono eras up, dd better",
  "official_baseline_note": "official UNTOUCHED 22t +5,731.07/77.3%/-17.19 (0 wm-triggers, EXACT pre+post bake)",
  "ten_year_base": {
-  "trades": 535,
-  "net": 15883.29,
-  "era_pre": 6540,
-  "era_post": 9343,
-  "worstDD": -837.6,
-  "tag": "e226_baked41_base"
+  "trades": 522,
+  "net": 17614.25,
+  "era_pre": 7479,
+  "era_post": 10136,
+  "worstDD": -793.31,
+  "tag": "e227_insurance_base"
  }
 }

@@ -119,5 +119,52 @@
   "pdchg<=-3": "crashfade \u2014 observe-list #2 (exp226 Part 2)",
   "tod-cells": "wm/open20/lateup sab baked (#39/#40/#41)"
  },
- "bridge_purpose": "lens permanent: har anatomy round me decay-scan standard; count-weighted audits rare death-cells dilute karte hain, ye threshold-sweep unhe expose karta hai"
+ "bridge_purpose": "lens permanent: har anatomy round me decay-scan standard; count-weighted audits rare death-cells dilute karte hain, ye threshold-sweep unhe expose karta hai",
+ "insurance_round_user_ratif": {
+  "user": "on kardo bhai if they are safe and give insurance",
+  "screens_on_current_base_535t_15883.29": {
+   "t67_s05_alone": {
+    "net": 13555.38,
+    "delta": -2327.91,
+    "era_pre": 4577,
+    "era_post": 8978,
+    "verdict": "UNSAFE on current base (old-base +825 flip ho gaya current pe -2,328; era pre much-worse) -> STAYS OFF"
+   },
+   "upgap_block_alone": {
+    "net": 16536.53,
+    "delta": 653.24,
+    "era_pre": 6597,
+    "era_post": 9940,
+    "worstDD": -881.68,
+    "verdict": "net better par dd -44 worse = crashfade-off balance-path artifact (crash trade bada position le leta hai)"
+   },
+   "insurance_all_with_t67": {
+    "net": 15286.34,
+    "delta": -596.95,
+    "verdict": "T7 combo ko poison karta hai -> T7 excluded"
+   },
+   "insurance_cf_up_FINAL": {
+    "trades": 522,
+    "net": 17614.25,
+    "delta": 1730.96,
+    "era_pre": 7479,
+    "era_post": 10136,
+    "worstDD": -793.31,
+    "verdict": "SAFE -> BAKED ON (user ratif 'if safe and give insurance' \u2014 safe nikla)"
+   }
+  },
+  "flipped_defaults": {
+   "crashfade_block": "False -> True",
+   "upgap_block": "False -> True",
+   "t67_size": "stays 1.0 (UNSAFE on current base)"
+  },
+  "verification": "post-flip official EXACT 22t +5731.07 / baked 10y confirm 120/120 522t +17,614.25 EXACT-match screened combo / 130 tests",
+  "new_10y_ref": "522t +17,614.25 (era +7,479/+10,136, worstDD -793.31)",
+  "bakes": "43 (39 active) \u2014 crashfade + upgap insurance pair",
+  "seekh": [
+   "screens CURRENT base pe hi chalo \u2014 T7 old-base +825 -> current-base -2,328 (bake interactions sensivity ko palat dete hain)",
+   "insurance pieces TOGETHER design hoti hain \u2014 upgap-akela dd worse (artifact), pair me dd better",
+   "user-ratif safety condition: 'safe and insurance' = net better + eras better + dd not-worse + official EXACT \u2014 teeno pass to flip"
+  ]
+ }
 }
