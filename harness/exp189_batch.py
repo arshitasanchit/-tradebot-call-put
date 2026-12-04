@@ -539,6 +539,7 @@ for bar in bars:
                     rsilo_hist.append(pnl)
                     entry_rsilo = False
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
+                                      bars=(s._exit_state.get(pos.contract, {}) or {}).get("bars"),
                                       **(entry_meta or {})))
                 entry_meta = None
                 if COOLDOWN and pnl < 0:
