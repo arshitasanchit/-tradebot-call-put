@@ -83,7 +83,7 @@ _rsilo_tp_raw = OV.get("rsilo_tp")
 RSILO_TP = float(_rsilo_tp_raw) if _rsilo_tp_raw else None
 RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
 LATEUP_SIZE = float(OV.get("lateup_size", 1.0))
-LATEUP_BLOCK = bool(OV.get("lateup_block", False))
+LATEUP_BLOCK = bool(OV.get("lateup_block", True))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:

@@ -4078,3 +4078,19 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **Bake-bar: 6/6 PASS — session ka pehla FULL pass** (10y net↑ + eras + dd + official EXACT + sensitivity monotone + 4y audit). Bake pending user confirm (baseline flip = 10y ref 9,093.68 → 13,191.25, official UNCHANGED).
 
 **State:** Baseline UNTOUCHED. Staged: exp224_microbleed_lateup.json. OV keys: lateup_size/lateup_block/bsneg_size (default-off). 130 tests ✅.
+
+## BAKE #39 — LATEUP BLOCK (late-day put-fade-into-strength gate)
+
+**User confirm ke baad baked** (`lateup_block` default-ON in exp189_batch.py). Sab-se pehla 6/6 FULL bake-bar pass:
+1. 10y net: +9,093.68 → **+13,191.25 (+4,097.57)**, 717t → 615t (102 bleed trades removed)
+2. Era both-better: pre +3,609 → +5,324 / post +5,484 → +7,867
+3. dd not-worse: −1,132.76 → −1,132.4 (marginally better)
+4. Official non-worse: **EXACT 22t +5,731.07 / 77.3% / −17.19 UNCHANGED** (0 triggers — fresh confirm post-bake)
+5. Sensitivity monotone: 0.75x +877 / 0.5x +1,949 / 0.25x +2,995 / block +4,098 (increasing = uniformly bad cell)
+6. 4y chunk-audit: 7 better / 3 worse / 0 same (PASS 6/10; worse deltas chhote −49/−62/−177)
+
+**Gate rule:** entry = PUT + prev-day UP day (pdchg>0) + tod≥1080 (late-day) → block. Cause: late-day put-fade-into-strength cell n=104 −4,200 both-eras-negative win 26%; andha-guard se sirf intersection targeted (full late-pop +2,561 positive = crisis-harvester tail, untouched).
+
+**Bake verification:** official EXACT post-bake + 3-chunk determinism MATCH (screened b9_lateup_block caches vs baked default) + 130 tests. Disable: OV `lateup_block: false`.
+
+**New refs:** 10y base = 615t +13,191.25 (era pre +5,324 / post +7,867, worstDD −1,132.4); official base UNCHANGED 22t +5,731.07 / 77.3% / −17.19. Bakes: 39 (35 active).
