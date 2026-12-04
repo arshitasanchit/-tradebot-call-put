@@ -87,6 +87,8 @@ LATEUP_BLOCK = bool(OV.get("lateup_block", True))
 LOG_REJECT = bool(OV.get("log_reject", False))
 OPEN20_BLOCK = bool(OV.get("open20_block", True))
 OPEN20_SIZE = float(OV.get("open20_size", 1.0))
+WM_BLOCK = bool(OV.get("wmorning_block", False))
+WM_SIZE = float(OV.get("wmorning_size", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:
@@ -453,6 +455,7 @@ entries_rsilo = 0
 entries_lateup = 0
 entries_bsneg = 0
 entries_open20 = 0
+entries_wm = 0
 REJECT_LOG = {}
 def _rej(ts, reason):
     k = str((ts.hour * 60 + ts.minute) // 60) + "_" + reason
@@ -722,6 +725,14 @@ for bar in bars:
             if OPEN20_SIZE != 1.0 and _open20 and qty > 0:
                 qty = max(1, int(qty * OPEN20_SIZE))
                 entries_open20 += 1
+            _wm = bool(ts.month in (11, 12, 1, 2, 3) and 870 <= _hm < 930)
+            if _wm and WM_BLOCK:
+                _rej(ts, "wmorning")
+                entries_wm += 1
+                continue
+            if WM_SIZE != 1.0 and _wm and qty > 0:
+                qty = max(1, int(qty * WM_SIZE))
+                entries_wm += 1
             _lateup = bool(dd.value == "put" and (PDCHG.get(dy) or 0) > 0 and _hm >= 1080)
             if _lateup and LATEUP_BLOCK:
                 _rej(ts, "lateup")
@@ -779,7 +790,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_rsilo=entries_rsilo,
            entries_lateup=entries_lateup,
            entries_bsneg=entries_bsneg,
-           entries_open20=entries_open20)
+           entries_open20=entries_open20,
+           entries_wm=entries_wm)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 if LOG_REJECT:
