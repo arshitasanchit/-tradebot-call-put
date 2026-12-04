@@ -76,7 +76,8 @@ RSILO_ADAPT = bool(OV.get("rsilo_adapt", False))
 RSILO_ADAPT_K = int(OV.get("rsilo_adapt_k", 3))
 RSILO_SOFT = float(OV.get("rsilo_soft", 1.0))
 RSILO_SOFT_ON = "rsilo_soft" in OV
-RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON
+RSILO_GATE = str(OV.get("rsilo_gate", ""))
+RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
 S2 = None
 if RSILO_ON:
     _d2 = dict(d)
@@ -521,15 +522,26 @@ for bar in bars:
             dd2_probe = S2.entry_signal(window)
         _rsilo_rec = False
         if dd is None and dd2_probe is not None:
-            _ok = False
-            if RSILO_SOFT_ON:
-                _ok = True
-            elif RSILO_ADAPT and len(rsilo_hist) >= RSILO_ADAPT_K and sum(rsilo_hist[-RSILO_ADAPT_K:]) > 0:
-                _ok = True
-            if _ok:
-                dd = dd2_probe
-                _rsilo_rec = True
-                entries_rsilo += 1
+            _gate_ok = True
+            if RSILO_GATE == "orb":
+                _gate_ok = bool(orb_lo is not None and bar.close < orb_lo
+                                and not orb_dn_used and j_in_day >= 7
+                                and dd2_probe.value == "put")
+            elif RSILO_GATE == "opbelow":
+                _dopen_g = day_stats.get(dy, {}).get("open")
+                _gate_ok = bool(_dopen_g is not None and bar.close < _dopen_g)
+            if _gate_ok:
+                _ok = False
+                if RSILO_GATE:
+                    _ok = True
+                elif RSILO_SOFT_ON:
+                    _ok = True
+                elif RSILO_ADAPT and len(rsilo_hist) >= RSILO_ADAPT_K and sum(rsilo_hist[-RSILO_ADAPT_K:]) > 0:
+                    _ok = True
+                if _ok:
+                    dd = dd2_probe
+                    _rsilo_rec = True
+                    entries_rsilo += 1
         if dd and risk.can_enter():
             if blocked_now:
                 entries_on_blocked += 1
@@ -685,7 +697,7 @@ for bar in bars:
                 entry_rsilo = _rsilo_rec
                 if LOG_META and _wl is not None:
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
-                                      bs=_bs_val, brkdn=_is_brkdn, **_wl)
+                                      bs=_bs_val, brkdn=_is_brkdn, rsilo_rec=_rsilo_rec, **_wl)
                 if dy in BOOST_FTD:
                     boosted += 1
 w = sum(1 for t in trades if t > 0)
