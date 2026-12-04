@@ -3955,3 +3955,16 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **Verdict: GEX sign-gate NO BRIDGE vendor-robust CONFIRM** — do independent sources, same gate, opposite delta-sign (+845 vs -2,924) = separator power zero, jo gain dikha wo cascade-luck knife-edge (bake-bar sensitivity bar ka exact kaam). Dudesurfin full-coverage (2016-23, 241 blocks) hi honest test tha. Dealer SIGN separator nahi — aftermath-don't-predict rule aur gehra confirm.
 - **2020-22 window note:** base us window me negative tha (36 chunks -979.58) — COVID+2022 vol era, engine-dna ke liye hostile; par sign-gate se recover nahi hota (upar wala verdict).
 - Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / -17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130. Pending: watchlist-batch (Z_sup/DIV_bull/OP_below/PMA_dn_anti/ORB/doji/no-CSD), T7 observe-list re-audit, OI US-hours retry, older-chat-backup (LOG_tail/T6/T7/sanity originals).
+
+## exp222-WATCHLIST-BATCH round: 7 items 10y re-verify EK round me (batch-rule) — NO NEW BRIDGE; opbelow/orb/nocsd = engine profit-carriers quantified (+10.8k/+7.6k/+8.5k)
+- **Surgery:** log_meta me 8 watchlist entry-tags (zsup/div/opbelow/pma_dn_anti/pma_up_anti/orb/doji/nocsd) — exp219 definitions, log-only (EXACT PASS 22t +5731.07, commit c18a181). ORB in-loop 30min-OR track + RSI-14 Wilder incremental; PMA = causal close-proxy (day_stats me high/low nahi — scan134 pivot ki jagah close[dy-1]-close[dy-4], deviation documented); no-CSD strategy ke fresh_csd/csd_checked se (bake#32 wahi condition).
+- **10y run (e222_wl, 120 chunks, 0 errors): 717t +9,093.68 EXACT base match.** Per-tag (n/net/win, era pre/post):
+  - **opbelow n=509 +10,789.30 (37.3%)** — 71% SAARE trades! pre +4,569 / post +6,221 dono positive. Engine ka dominant profit-condition (exp115 confirm @10y scale). Block = 71% profit kaatna = no bridge.
+  - **orb n=349 +7,613.25 (38.4%)** — pre +3,370 / post +4,243 dono strong. Institutional opening-drive aftermath = designed-edge zone.
+  - **nocsd n=389 +8,482.83 (33.2%)** — pre +5,047 / post +3,436 dono positive. Bake#32 boost-condition real profit-carrier (engine me already ON).
+  - **div n=47 +594.29 era-FLIP** (pre +784 / post −189) — no bridge (era-flip rule). exp112 ka 69%-window monster 10y pe hold nahi karta.
+  - **pma_up_anti n=384 +559.25 era-mixed** (pre +697 / post −137) ≈ zero-edge; **pma_dn_anti n=3** no stat power. Closed.
+  - **doji n=25 +12.29 ≈ zero, era-flip** (pre −138 / post +150). Closed (no-edge).
+  - **zsup n=5 −286.63** — n=5 = no stat power (official window me wahi tags +1,532 3-winners = contradiction hi rarity-proof hai). Observe, no action.
+- **Verdict: BATCH = NO NEW BRIDGE (7/7).** Watchlist do tarah nikli: (1) massive profit-carriers jo engine ALREADY harvest karta hai (opbelow+orb+nocsd = designed-edge zones, ~122% cover — exp221 brkdn-zone seekh ka repeat @batch scale), (2) tiny/era-flipped/no-power. Seekh 3rd baar quantified: nature-edge designed-edge me hota hai; watchlist batch ka kaam ab complete.
+- Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / -17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130. Pending: T7 observe-list re-audit, OI US-hours retry, older-chat-backup (LOG_tail/T6/T7/sanity originals).
