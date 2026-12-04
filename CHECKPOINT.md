@@ -4215,3 +4215,19 @@ End-of-data liquidation add kiya (dono sides, 2026-11-25 last bar pe final-sell)
 | PUT-only RIDE | 38 | **−961.63** (win 2.6%) | +1,553.35 | −2,514.98 |
 
 **Interpretation:** CALL 10y-hold ne +1,800 banaya PAR entry 10-saal-pehle ke bottom pe hui (2016-12-05 @ 220.54) = luck, strategy nahi — entry date 3 mahine pehle/aage hota to COVID-crash drawdown path alag, aur PUT wahi rule pe 37/38 losers. Ride-accounts ka asli seekh wahi hai: no-TP give-back (−2,515 PUT side) + "kabhi na bechna" realization-risk. Engine TP+9% ka proof-of-need.
+
+## exp229 — exp228-FAMILY SEEKHS APPLIED (user: "jo jo seekha call and put may, bridge banao")
+
+**Seekhs (6):** blind=0 / side-mirror=0 / give-back=TP-proof / CALL-hold=luck / andha-lens permanent (done) / ek-AKLA transferable cell: **PUT & UTC-hour-18** (n=1,619, −287.2, both-eras-negative).
+
+**Bridges (2, pre-registered expectation: FAIL per andha-zero seekh):**
+| Bridge | Official | 10y | Verdict |
+|---|---|---|---|
+| B-A1 `andha_block` (PUT hour-18 block) | EXACT no-op (0 triggers) | 488t +16,167.99 (**−1,446**, dono-eras-worse) | FAIL |
+| B-A2 `andha_size` 0.5 | EXACT no-op | 522t +16,969.19 (**−645**, dono-eras-worse) | FAIL |
+
+**NO BAKE.** **NAYA MIRROR #21: frequency-structure ≠ selection-structure** — andha ka WORST cell engine ke liye WINNER-cell hai (34 blocked = −1,446). Selection hi frequency ko palat deta hai. exp228 seekh (koi frequency pocket nahi) ab dono directions se confirmed: block bhi nuksan deta hai, blind bhi zero.
+
+Baaki seekhs bridge-able nahi (design-confirmations): blind=0 → kuch harvest nahi; side-mirror → side-gate bekaar; give-back → TP pehle se ON; CALL-hold-luck → entry-date sensitivity koi gate nahi ban sakta.
+
+**State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, bakes 43 (39 active), 130 tests. Staged: `exp229_andha_bridges.json`, OV keys `andha_block`/`andha_size` default-off.
