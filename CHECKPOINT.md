@@ -4375,3 +4375,14 @@ User: "inka bridge bana sakte hain?" exp238 ke structural closure ka teesra dime
 - ftD (+g3.75) = +18,050.70 (−61.56) — still worse than base
 - GOLD SEEKH: 10y tp10-gain (+802) aur official-hurt (−262) EK HI BINARY ke do pehlu — "1.09-touch pe exit vs ride-past". Continuous knobs (arm/give/floor) binary split nahi kar sakte. Trail family TRIPLE-closed (plain/floor/early-arm-gradient).
 Staged: exp239_floor_trail.json + exp239_floor_trail.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
+
+## exp240 — CONDITIONAL-RIDE BRIDGE (gold-seekh apply) — DEAD (DST-units mirage + n=1 same-trade)
+User: "gold seekh ko apply karke bridge?" — exp238 ka 2-point-failure escape route #3: binary ko STATE-AT-TOUCH se split karna. Surgery: `tp_ride_level_pct` + `tp_ride_band` (default-off, EXACT PASS) — 1.09-touch par session-minute `_sm` band me ho to touch pe exit, warna TP10 ride.
+- Official touch-time screens: **O-245-350 = +5,901.88 (+89.88 BETTER than base)**; O-240-340 miss; O-250-360 same — par
+- 10y screens b245/b240/b250: **ALL = +19,005.17 = EXACTLY ungated combo** — gate 10y me KABHI fire nahi hota (inert)
+- Debug (chunk 117): hurt-touch 19:15 UTC me `_sm=375.0` — day-first-bar = 13:00 UTC = 9:00 ET PRE-MARKET (data me pre-market hai, day = 84 bars)
+- DST-corrected local touch-times: winners {105,120,160,190,195,195,355,420,~460,465} vs hurts {230,295,375} — **INTERLEAVED (195W<230H<295H<355W<375H)**. "Clean separator" = UTC+DST units-mirage (B6 seekh 3rd confirm, DST nuance ke saath deeper)
+- **MAJOR REVELATION: official-veto trade (2026-09-16 PUT) = 10y-hurt trade — SAME single trade (n=1) dono windows me.** exp237 ka "current-regime veto" framing GALAT tha; rule-4 n=1 trade ki wajah se fail hota hai. Koi bhi isko fix karne wala band = 1-trade overfit.
+- Bridge CLOSED; trail family ab QUADRUPLE-closed (plain/floor/early-arm/conditional-ride). Observe #1 (tp10+g375) stands, re-audit = official-regime change.
+- RIDE_DEBUG removed post-forensics; EXACT re-verified 22t +5812.00, 130 tests.
+Staged: exp239c_conditional_ride.json + exp239d_conditional_ride_close.json. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.

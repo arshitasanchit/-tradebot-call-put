@@ -1,0 +1,29 @@
+{
+ "e239c_b245": {
+  "trades": 522,
+  "net": 19005.17,
+  "delta": 892.91,
+  "era_pre": 8350.08,
+  "era_post": 10655.09,
+  "both_eras_better": true,
+  "worst_chunk_dd": -793.31
+ },
+ "e239c_b240": {
+  "trades": 522,
+  "net": 19005.17,
+  "delta": 892.91,
+  "era_pre": 8350.08,
+  "era_post": 10655.09,
+  "both_eras_better": true,
+  "worst_chunk_dd": -793.31
+ },
+ "e239c_b250": {
+  "trades": 522,
+  "net": 18829.03,
+  "delta": 716.77,
+  "era_pre": 8350.08,
+  "era_post": 10478.95,
+  "both_eras_better": true,
+  "worst_chunk_dd": -793.31
+ }
+}
