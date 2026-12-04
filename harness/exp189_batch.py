@@ -167,6 +167,9 @@ CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
 # exp211 BRIDGE: 12 same-sign sub-threshold book-signals composite (nature211 proof
 # score<=-2 both-era -1.4bps, score>=+2 both-era +1.0bps). Default-off.
 BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", True))  # BAKE #38 default-ON
+# exp221-bridge: block-threshold family (default -2 = BAKE #38 EXACT unchanged;
+# -1 = bs=-1 bucket candidate — sirf negative bucket jahan tail-mass < non-tail loss).
+BS_BLOCK_TH = int(OV.get("bs_block_th", -2))
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
 BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0 or LOG_META
 BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
@@ -390,7 +393,7 @@ for bar in bars:
             if BOOKSCORE_ON:
                 _bs, _bs_ge2 = bookscore(dy, ts, bar, window)
                 _bs_val = _bs
-                if BOOKSCORE_BLOCK and _bs <= -2:
+                if BOOKSCORE_BLOCK and _bs <= BS_BLOCK_TH:
                     entries_on_bs += 1
                     continue
             if VIX_BLOCK and VIX_SPIKE.get(dy):
