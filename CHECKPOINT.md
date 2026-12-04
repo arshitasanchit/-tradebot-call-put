@@ -4334,3 +4334,11 @@ exp231 ka cause-ka-cause (exit-timing = 99.7% loss mechanism) pehli baar ENGINE 
 Baaki 6 families structurally-impossible-proven (B6 sab-losers-official, GEX 2-vendor zero-separator, SANITY crisis-harvester, boost mechanism-destructive, andha-cells disjoint, regime-flip non-causal) — detail ledger me.
 
 **State:** baseline UNTOUCHED (BAKE #44): official 22t +5,812.00 / 77.3% / −17.19, 10y 522t +18,112.26 (era +7,878/+10,234, dd −793.31), bakes 44 (40 active), 130 tests.
+
+## exp235 — SELECTION-SEEKH RE-APPLY (post-BAKE#44 base) — NO BRIDGE (user: "is seekh ko apply karo, result dekho")
+Seekh: "sirf wahi 2.2% chunna jahan operator-aftermath kaam kar raha hai, baaki CHHODNA." Direct engine-apply purane base (717t +9,093.68) pe already 3x measured (boost catastrophic / fixed-cut negative / adaptive dead). exp234 seekh (populations flip post-bakes) se current base (522t +18,112.26) pe FRESH re-screen zaroori tha — no surgery, keys default-off.
+- noncarrier_size 0.75x = +17,689.72 (−422.54; pre 7,403 worse / post 10,286 better)
+- noncarrier_size 0.5x  = +17,256.86 (−855.40; pre 6,920 worse / post 10,337 better)
+- noncarrier_size 0.25x = +16,843.96 (−1,268.30; pre 6,451 worse / post 10,393 better)
+MONOTONE cut-deep=hurt-deep gradient; pre-era bears ALL damage, post-era marginal gain kabhi cover nahi karta. Non-carrier watchlist population (div/doji/zsup/pma_anti tags) NET-POSITIVE mass hai — 4th independent confirm (old fixed-cut, old boost, old adaptive, current gradient). NO BRIDGE; selection-seekh ka engine-apply space current base pe bhi measured-closed — seekh DESCRIPTION hai engine ka, naya lever nahi.
+Staged: exp235_seekh_reapply.json + exp235_seekh_reapply.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
