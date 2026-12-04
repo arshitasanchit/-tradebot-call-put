@@ -3931,3 +3931,10 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **IV-skew proxy weak (0.0 = min-IV band-edge artifact)** — delta-matched skew ko OI/contract-level data chahiye (Kaggle).
 - **Read (fingerprint interpretation, delay+regime-flip in mind):** dealers ka rule-based button abhi UPAR ki taraf magnet (750 call-wall cluster) + neeche 730-732 floor dikhata hai; near-expiry SHORT-gamma = intraday moves amplified. Ye SNAPSHOT interpretation hai, backtest nahi — regime flip ho sakta hai.
 - Baseline UNTOUCHED. 130 tests.
+
+## exp222-ARCHAEOLOGY — definition-lost items sweep (dono chat-backups sandbox me MILE): vairagya/H1/no-CSD recovered, LOG_tail/T6/T7/sanity lost-forever-unless-older-chat; vairagya TESTED = NO BAKE (10y -1,719, dono eras worse)
+- **Chat-backup files recovered:** uploads me dono transcripts the (tympYgSM-1.txt 20,457 lines + CHAT BACKUP 2 10,717 lines) — grep-archaeology se definitions nikaali.
+- **Recovered:** (1) **vairagya** = "jeet ke baad ahankar nahi" → post-win 0.75x size (chat1:7168); purana 60d test −275/WR 57.1/dd −13 (observe-list #8). (2) **H1** = premium-fail frozen-position bug — CLOSED in-code (EMA-breach premium-free). (3) **no-CSD** = bake #32 documented (CSD = change in state of delivery).
+- **Still lost (pre-chat1 era, exp1-81):** LOG_tail, T6/T7, sanity — sirf watchlist lists me naam; recovery = OLDEST chat-backup user attach kare (RESTORE.md ledger ke saath aligned).
+- **vairagya surgery + screens:** VAIRAGYA_X OV key default-off (7c85b7a, EXACT PASS). Official: 0.75x +5,129.30/dd −12.56 (dd-better), 0.5x +4,549.33/−8.42. **10y: +7,374.35 = −1,719 vs base, dono eras worse (pre +3,157, post +4,218) = NO BAKE.** Wahi sizing-physics (18th confirm): bade tail-winners win-streaks ke BAAD aate hain — post-win size-cut unhi ko kaata. Risk-averse dd-profile real hai par net-bar fail.
+- Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / −17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130. exp222 remaining: GEX backtest (Kaggle key) + OI US-hours retry + watchlist-batch (Z_sup/DIV_bull/OP_below/PMA_dn_anti/ORB etc. definitions zinda hain).
