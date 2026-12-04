@@ -3870,3 +3870,13 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **10y screens: MONOTONIC REJECT** — 0.75x: +6,560.54 (−2,533 vs ref +9,093.68; era pre 3609→2502, post 5484→4059 dono worse); 0.5x: +4,231.40 (−4,862). Wajah (U1 tail-heavy, exp182): non-brkdn days ka −2,026 noise asal me rare TP tail-winners se balance hota hai — size-cut unhi winners ko proportionally kaat deta hai. **Sizing-mult family 17th confirm + already-optimal 18th confirm (exp109/exp216 sizing pehle se tuned).**
 - Root-cause closure: non-zone negative expectancy ka core = bleed already −79 (exp182) + noise, koi HATE-able action nahi (reduce = winner-cut, block = exp219-fail mirror, boost = 17x dead). Direction poora evidence-closed: zone-profit chhedna bhi nuksan (brkdn_block exp219), non-zone chhedna bhi nuksan (aaj) — **engine ka fitted-state optimal hai, "water takes shape" 3rd quantified proof.**
 - Baseline UNTOUCHED: 22t +5731.07 / 77.3% / −17.19, 10y ref +9093.68, bakes 38 (34 active), tests 130.
+
+## MID-ROUND BACKUP RULE (FIXED, exp221-bridge loss ke baad — AGENTS.md #1b + STATE.json rules_fixed)
+- **Usool:** Session kabhi bhi mar sakta hai. Round ke andar ka kaam bhi GitHub-durable hona chahiye — sirf /tmp staged NAHI. exp221-bridge proof: worker surgery (log_meta/pdchg/upday_block gates, default-off, EXACT-verified) + 4y meta separator-study + honest-path sirf /tmp me the; session end = poora surgery lost (look-ahead bug waise bhi redo mangta tha, par separator-evidence + bug-forensics bhi gaye).
+- **4 trigger points — har ek ke baad chhota commit + full-URL push master:**
+  1. Surgery + EXACT verify pass (code default-off wired, baseline EXACT) → turant commit
+  2. Har staged results JSON → /tmp ke saath-saath `harness/data/` me copy + commit (DATA DUTY style; >80MB gzip)
+  3. Har milestone decision (bar pass/fail, bake/no-bake, root-cause CORE) → commit
+  4. Session end / user-ruko → chahe ADHOORA ho: `[mid-round] WIP` commit + push + STATE.json `next_action` me EXACT resume-point
+- Mid-round commits `[mid-round]` prefix se — history clean; round-close final commit wahi poora data-curve wala. Commit SASTA hai, kaam-dobara-karna MEHNGA hai — "end me ek saath commit kar lunga" = exp221-bridge wali galti, kabhi nahi.
+- Resume proof: naya session mid-round commit se uthega — bootstrap + STATE + staged JSONs se zero kaam dobara nahi.

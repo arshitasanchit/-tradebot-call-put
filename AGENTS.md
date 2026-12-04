@@ -37,6 +37,33 @@ Round teeno ke bina ADHOORA hai:
    - Commit message me round ka POORA data-curve likha jata hai (ye hi
      journey ka backup hai — scripts kabhi bhi wipe ho sakte hain)
 
+## 1b. MID-ROUND BACKUP RULE (har round ke ANDAR ka backup — exp221-bridge loss ke baad FIXED)
+
+Session kabhi bhi mar sakta hai. Round ke andar ka kaam bhi GitHub-durable
+hona chahiye — sirf /tmp staged NAHI (exp221-bridge: surgery sirf /tmp me
+thi, session end = poora surgery lost, waise bhi look-ahead-redo tha).
+
+**4 trigger points — har ek ke baad chhota commit + FULL-URL push master:**
+1. **Surgery + EXACT verify pass** — koi bhi code change (worker/scan/gate)
+   default-off wired ho aur official baseline EXACT reproduce ho gaya ho
+   → turant commit.
+2. **Har staged results JSON** — koi bhi scan/screen/meta/10y run complete
+   ho: results /tmp ke saath-saath `harness/data/` me copy karke commit
+   (DATA DUTY style; >80MB ho to gzip, GitHub 100MB limit).
+3. **Har milestone decision** — bar pass/fail, bake/no-bake verdict,
+   root-cause CORE milna → commit.
+4. **Session end / user ka "ruko"** — chahe kaam ADHOORA ho:
+   `git add -A` + `[mid-round] WIP ...` commit + push, aur
+   `harness/STATE.json` → `next_action` me EXACT resume-point likho
+   (kaunsa step poora, kya baaki).
+
+- Mid-round commit messages `[mid-round]` prefix se — history clean rahe;
+  round-close ka final commit wahi poora data-curve wala.
+- Commit SASTA hai, kaam-dobara-karna MEHNGA hai. Kabhi "end me ek saath
+  commit kar lunga" mat karo — wahi exp221-bridge wali galti hai.
+- Resume proof: naya session mid-round commit se uthega — bootstrap +
+  STATE + staged JSONs se zero kaam dobara nahi.
+
 ## 2. OFFICIAL BAKE BAR (naye concept par — CHECKPOINT.md me full text)
 
 9 steps, koi skip nahi: scan full official stack par (n/WR/net/avg + pnl
