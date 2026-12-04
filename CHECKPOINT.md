@@ -4447,3 +4447,10 @@ fC paper-signal (+1,039) ko engine me integrate kiya (BARSFRIEND OV default-off 
 - CAUSE-KA-CAUSE: paper-model +0.11/trade real spread/premium + confluence-exits + balance-path me survive nahi hua. Paper-signal ≠ engine-edge — rule-4 ka honest kaam.
 - Family CLOSED. Baseline UNTOUCHED: 22t +5,812.00/77.3%/−17.19; 10y 522t +18,112.26; bakes 44 (40 active); 130 tests.
 Staged: exp242b_barsfriend_engine.json. Surgery BARSFRIEND/BARSFRIEND_SIZE default-off EXACT-committed.
+
+## exp243 — BARS-FRIEND FAILED-RULE BRIDGES — CLOSEST-EVER CANDIDATE, rule-3 dd-floor STRUCTURAL, NO BAKE
+User: "jitne bake rules failed sabka bridge try." Forensic gold: paper-fC edge = UP-day pullback + late-session (18-20h UTC); falling-day friend = −2.29/t (dd driver). Bridges (sab default-off OV): UPDAY gate ❌ official-worse; **LATE gate (j_in_day≥60) = BREAKTHROUGH — official +8,169.17 (+2,357 BETTER, pehli baar friend-positive)**; size-ladder sab base-better; MAXDAY cap m2s25 official +1,002 dd −42.77; NOFALL gate (day-so-far ≥ −1%) dd aur neeche.
+- 10y best variants: m2s10 +19,819 (+1,707) / nfm2s10 +19,612 (+1,500) / nfm2s25 +20,788 (+2,675) — **SAB era-both-better (rule-2 pehli baar PASS)**, official-better (rule-4 PASS), sensitivity monotone (rule-5 PASS)
+- **rule-3 dd FLOOR STRUCTURAL**: 8 variants me dd −809..−885, base −793.31 kabhi cross nahi. Cause: qty-granularity (friend min-lot = base full lot) + friend-loss clustering with base-dd stretches
+- VERDICT: NO BAKE (rule-3), par CLOSEST-EVER CANDIDATE (4/6 rules, pehli baar era+official dono better). Observe #2: LATE+max2+s10(+NOFALL), re-audit trigger = base-dd change ya cost-model change.
+Staged: exp243_barsfriend_bridges.json. Surgery BARSFRIEND_{UPDAY,LATE,MAXDAY,SIZE,NOFALL} default-off EXACT-committed. Baseline UNTOUCHED, 130 tests.

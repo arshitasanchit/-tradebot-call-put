@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 242,
- "next_exp": 243,
- "last_round_name": "exp242 BARS-FRIEND: exp241f bars mean-reversion ka follow-up — paper-model fC (2-red→CALL) 9,411t +1,039 54.3% FIRST positive standalone; engine-integration (exp242b) 10y +10,709 par era-post WORSE + dd 4.6x (−3,638) + official −1,260 (soft-size unfixed) = NO BAKE rules 2/3/4 FAIL, family CLOSED. Seekh: paper-model signal ≠ engine edge. Baseline UNTOUCHED BAKE#44: official 22t +5,812.00/77.3%/-17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.",
- "last_round_commit": "exp242-bars-friend-closed",
+ "last_exp": 243,
+ "next_exp": 244,
+ "last_round_name": "exp243 barsfriend rule-bridges: LATE gate BREAKTHROUGH (official +2,357 better, pehli baar), maxday+NOFALL+size — best 10y +2,675 era-both-better official-better sensitivity-clean par dd floor structural (-809..-885 vs -793, 8 variants) = NO BAKE rule-3. CLOSEST-EVER candidate = Observe #2, re-audit: base-dd change/cost-model. Baseline UNTOUCHED BAKE#44: official 22t +5,812.00/77.3%/-17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.",
+ "last_round_commit": "exp243-barsfriend-bridges",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5812.0,
@@ -114,6 +114,12 @@
    "item": "tp10+g375 exit-combo",
    "evidence": "10y +892.91 both-eras-better dd-same; official -258.58 RULE-4 VETO; bridge routes QUADRUPLE-closed (plain trail exp238, floor exp239, early-arm gradient, conditional-ride/touch-time exp239c/d-exp240); binary mechanism proof: gain aur hurt same coin ke do pehlu. REVELATION: official-veto trade = 10y-hurt trade SAME n=1 (2026-09-16 PUT) — veto = single-trade sensitivity, regime-veto nahi.",
    "added": "exp237-239"
+  },
+  {
+   "item": "barsfriend LATE+max2+s10(+NOFALL) entry-source",
+   "evidence": "10y +1,500..+2,675 era-both-better, official +381..+1,002, sensitivity monotone — par dd floor structural (8 variants -809..-885 vs base -793; qty-granularity + loss-clustering). NO BAKE rule-3.",
+   "added": "exp243",
+   "re_audit": "base-dd change (naya bake) ya cost-model change"
   }
  ]
 }
