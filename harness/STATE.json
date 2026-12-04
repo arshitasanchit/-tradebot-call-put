@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 232,
- "next_exp": 233,
- "last_round_name": "exp232 exp231-seekh APPLY: TIME-STOP STRUCTURE SWEEP (10 variants, fx OV, no surgery). BEST: time_stop_min_gain_pct 2->4 = 10y +285.37 (522t same), official +80.93, dd same — 3/5 bake-bar rules PASS, par era-post -115 worse + sensitivity hump (gain6<gain4) = NO BAKE, observe-list (pehla exit-param itna close). Baaki 9 variants FAIL (tp7/tp12 bhi — TP+9% phir optimal). Baseline UNTOUCHED 522t +17,614.25, 130 tests.",
- "last_round_commit": "exp232-timestop-sweep",
+ "last_exp": 233,
+ "next_exp": 234,
+ "last_round_name": "exp233 exp232-seekh BRIDGE: gain-level refinement (2.5/3.0/3.5). gain3.5 = 10y +18,112.26 (+498.01), era BOTH-BETTER (+399/+98), dd same, official +80.93, sensitivity plateau positive (2.5 +2 / 3.0 +437 / 3.5 +498 peak / 4.0 +285) = 4.5/6 rules PASS (best-ever exit candidate). Rule-6 4y audit FAIL: 4 better/1 worse/5 same (fresh base e233_c4y_base, +87.61; low trigger-density = zyada tar chunks same) = NO BAKE, observe-list #2. Flip: fx.time_stop_min_gain_pct=3.5 (default 2.0 UNCHANGED). Baseline UNTOUCHED 522t +17,614.25, 130 tests.",
+ "last_round_commit": "exp233-gain35-bridge",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5731.07,
@@ -21,7 +21,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "exp232 CLOSED: time-stop sweep se gain4 observe-list candidate (rules 1/3/4 pass, 2/5 fail). Agar future round exit-side dobara khule to gain4 + era-post forensic pehle dekho. Baseline UNTOUCHED: official 22t +5,731.07/77.3%/-17.19 EXACT, 10y ref 522t +17,614.25 (era +7,479/+10,136, worstDD -793.31), bakes 43 (39 active). T7 stays OFF. Open pending: OI US-hours retry, older-chat-backup (user-blocked). 130 tests.",
+ "next_action": "exp233 CLOSED: gain3.5 observe-list #2 (strongest exit candidate, 4.5/6 rules; rule-6 density bar fail). Exit-side 3 rounds se consistent signal 3.0-3.5 — future rounds me pehla forensic. Baseline UNTOUCHED: official 22t +5,731.07/77.3%/-17.19 EXACT, 10y ref 522t +17,614.25 (era +7,479/+10,136, worstDD -793.31), bakes 43 (39 active). T7 stays OFF. Open pending: OI US-hours retry, older-chat-backup (user-blocked). 130 tests.",
  "pending_user": "exp188 report dekho; bolo agla kya kare — external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",

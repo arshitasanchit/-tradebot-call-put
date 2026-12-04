@@ -4277,3 +4277,25 @@ exp231 ka cause-ka-cause (exit-timing = 99.7% loss mechanism) pehli baar ENGINE 
 **gain4 bake-bar:** rule1 ✅ (+285) / rule2 ❌ (era-post −115) / rule3 ✅ (dd same) / rule4 ✅ (official +81) / rule5 ❌ (hump — gain6 < gain4) → **NO BAKE, observe-list**. Pehla exit-param jo itna close aaya; exp231 seekh ka direction-validation (exit-timing responsive hai) par bar cross nahi hua. OV: `fx.time_stop_min_gain_pct=4.0` (default 2.0 UNCHANGED).
 
 **State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, bakes 43 (39 active), 130 tests.
+
+## exp233 — exp232 SEEKH ka BRIDGE: gain-level refinement (user: "3 seekh ka bridge ban sakta hai?")
+
+**Bridge:** gain4 ke 2 fails (era-post −115 + hump) ko fix karne ke liye level-refinement gain ∈ {2.5, 3.0, 3.5} (pure fx, no surgery):
+
+| Level | 10y | Δ | Era pre/post | Official |
+|---|---|---|---|---|
+| gain2.5 | +17,616.51 | +2.26 | +7,474 / +10,142 | — |
+| **gain3.0** | +18,051.66 | **+437.41** | +7,759 ✅ / +10,293 ✅ | +5,812.00 |
+| **gain3.5** | **+18,112.26** | **+498.01** | +7,878 ✅ / +10,234 ✅ | +5,812.00 |
+
+**gain3.5 bake-bar (BEST-EVER exit candidate):**
+- Rule 1 (10y↑): ✅ +498.01
+- Rule 2 (era both-better): ✅ +399 / +98
+- Rule 3 (dd): ✅ −793.31 SAME
+- Rule 4 (official): ✅ +80.93
+- Rule 5 (sensitivity): ⚠️ plateau — 2.5 (+2) / 3.0 (+437) / 3.5 (+498 peak) / 4.0 (+285) / 6.0 (+159) / 8.0 (+184); sab ≥3.0 sign-consistent positive, par strict monotone nahi
+- Rule 6 (4y audit 6/10): ❌ **4 better / 1 worse / 5 same** (fresh base e233_c4y_base, +87.61 total)
+
+**NO BAKE** — rule-6 fail (low trigger-density: gain change sirf bar-18+ prem 1.03-1.05 wale trades pe lagta hai, isliye zyada tar chunks 'same'). Par ye ab **observe-list #2 — strongest exit-param candidate ever (4.5/6 rules)**. Flip switch: `fx.time_stop_min_gain_pct=3.5` (default 2.0 UNCHANGED).
+
+**Seekh:** exit-side ab 3 rounds se consistently wahi jagah signal de raha hai (gain 3.0-3.5) — future bake-bar rounds me pehla forensic candidate; agar kabhi rule-6 ka density-lens exit-screens ke liye adjust hota (same ≠ harm), to gain3.5 pehla re-audit hoga.
