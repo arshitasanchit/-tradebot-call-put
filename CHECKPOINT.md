@@ -4231,3 +4231,17 @@ End-of-data liquidation add kiya (dono sides, 2026-11-25 last bar pe final-sell)
 Baaki seekhs bridge-able nahi (design-confirmations): blind=0 → kuch harvest nahi; side-mirror → side-gate bekaar; give-back → TP pehle se ON; CALL-hold-luck → entry-date sensitivity koi gate nahi ban sakta.
 
 **State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, bakes 43 (39 active), 130 tests. Staged: `exp229_andha_bridges.json`, OV keys `andha_block`/`andha_size` default-off.
+
+## exp230 — exp228 SEEKHS ka COMPLETE APPLICATION (user: "ek bar apply bridge if passes")
+
+Baaki dono directions measure kiye (exp229 ne sirf worst-single-cell block kiya tha):
+
+| Bridge | 10y | Verdict |
+|---|---|---|
+| B-A3 `andha_block2` (PUT h19/20 + CALL h20 block) | 450t +11,119.92 (**−6,494**, dono-eras much-worse, 72 blocked) | ❌ FAIL CATASTROPHIC |
+| B-A4 `andha_boost` 1.25 (CALL h17/18/19) | 522t +17,614.25 EXACT, **entries_andha = 0** | ⚪ VACUOUS — engine ne 10y me wahan EK CALL bhi nahi li |
+| B-A5 `andha_boost` 1.5 | same, 0 triggers | ⚪ VACUOUS |
+
+**3/3 NO BRIDGE — application COMPLETE.** Mirror #21 ab TIN tarah proven: (1) blind = 0; (2) worst-cell block = anti-selection (−1,446 / −6,494); (3) best-cell boost = disjoint spaces (0 triggers). Engine ki selection blind-frequency space se OVERLAP hi nahi karti — dono direction me. Kuch pass nahi → kuch bake nahi.
+
+**State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, bakes 43 (39 active), 130 tests. OV keys `andha_block2`/`andha_boost` default-off.
