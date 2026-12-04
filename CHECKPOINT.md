@@ -4342,3 +4342,11 @@ Seekh: "sirf wahi 2.2% chunna jahan operator-aftermath kaam kar raha hai, baaki 
 - noncarrier_size 0.25x = +16,843.96 (−1,268.30; pre 6,451 worse / post 10,393 better)
 MONOTONE cut-deep=hurt-deep gradient; pre-era bears ALL damage, post-era marginal gain kabhi cover nahi karta. Non-carrier watchlist population (div/doji/zsup/pma_anti tags) NET-POSITIVE mass hai — 4th independent confirm (old fixed-cut, old boost, old adaptive, current gradient). NO BRIDGE; selection-seekh ka engine-apply space current base pe bhi measured-closed — seekh DESCRIPTION hai engine ka, naya lever nahi.
 Staged: exp235_seekh_reapply.json + exp235_seekh_reapply.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
+
+## exp236 — ANDHA WINNER FORENSICS (green mirror of exp231) — NO BRIDGE (user: "green har ek boond ka cause-ka-cause, ek tinka na chhodna")
+Saare 11,738 winning trades individually classified (zero unclassified), per-trade CSV staged.
+- Families: time-stop-zone-win n=10,806 +18,697.75 (pre +8,716/post +9,982) | TP-full n=817 +9,230.83 (pre +4,873/post +4,358) | mid-exit n=115 +162.16
+- PnL buckets: micro(0-2) 8,275 (70.5%) / small(2-5) 1,933 / mid(5-9) 713 / TP-full(9+) 817
+- Bars: 1-5 = 149, 6-17 = 552, 18+ = 11,037 (94%) — green bhi wahi 18-bar churn-zone se aata hai
+- Cause-ka-cause: green = symmetric-noise ka doosra pehlu (exp228 zero ka mirror); 95%+ micro-churn; bade green sirf TP-full (7%) + crisis tails (COVID top-20 me dominant); engine TP+9%/gain3.5 = inhi ka optimal ridge. Selection disjoint (mirror #21) = andha-green engine-capture IMPOSSIBLE — engine apne 522 trades me +33.74/trade harvest karta hai.
+Staged: exp236_andha_winner_forensics.json + exp236_andha_winners_every_trade.csv (11,738 rows) + exp236_winner_forensics.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
