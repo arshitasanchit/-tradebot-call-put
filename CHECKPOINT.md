@@ -4430,3 +4430,10 @@ User: "bars se khud poochlo kya chahte ho." 10y ke saare bars se seedha sawal �
 - Big-red ke baad 47.94% (reversion sabse zyada gire hue pe); big-green 49.72%; volume ka zor NIL; hours 48.4-50.0 noise
 - ROOT-CAUSE-PROOF: 5-min scale pe persistence NIL — isliye blind churn net-zero, andha-missed-jeet post-hoc drift, aur engine ka fade/crisis-harvester design bars ki apni ichchha (mean-reversion) ke saath hai. 5-lens closure ka mechanism-root mil gaya.
 Staged: exp241f_ask_bars.json + .py. Baseline UNTOUCHED, 130 tests.
+
+## exp242 — BARS-FRIEND (bars ke saath chalo) — PEHLA POSITIVE STANDALONE SIGNAL (fC), par paper-model thin
+User: "bars ka hath pakad lo, dost bana lo." exp241f me bars ne kaha micro mean-reverting; entries sirf bars-ichchha pe:
+- fA big-red→CALL: 5,255t +379.26 (52.8%) | fB +green→PUT: −147.27 (green-friend HURTS, exp241f 49.72% match) | **fC 2-red→CALL: 9,411t +1,039.29 (54.3%)**
+- fC forensics: era pre +903.90 / post +135.39 (dono positive, post thin); 76/120 chunks better; LOO-min +751.77 (stable); edge fast-exits me (<18-bar +2,395 vs 18+ −1,356); TS-variants (6/8/10) sab worse — TS18 = family peak
+- VERDICT: FIRST positive standalone (andha-zero → +1,039) = bars-ki-ichchha follow karne ka real asymmetry. HONEST: +0.11/trade paper-model NO COSTS; post-era thin; engine-integration untested. NO BAKE. Next: bars_friend entry-source surgery (default-off) + full bake-bar + cost-reality.
+Staged: exp242_bars_friend.json + exp242_bars_friend.py. Baseline UNTOUCHED, 130 tests.
