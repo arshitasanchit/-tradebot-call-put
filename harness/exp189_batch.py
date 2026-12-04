@@ -158,6 +158,7 @@ LOGTAIL_TH = float(OV.get("logtail_th", 0.03))
 # T6/T7 = consecutive falling-bars exhaustion trigger.
 T67_BLOCK = bool(OV.get("t67_block", False))
 T67_N = int(OV.get("t67_n", 6))
+T67_SIZE = float(OV.get("t67_size", 1.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -166,7 +167,8 @@ SANITY_TH = float(OV.get("sanity_th", 0.03))
 # (pre-2016/post-2023) = SKIP (None-pattern, exp221 rule).
 GEX_BLOCK = str(OV.get("gex_block", ""))
 GEX_REGIME = {}
-if GEX_BLOCK in ("short", "long"):
+GEX_EXTREME_PCT = float(OV.get("gex_extreme_pct", 0))
+if GEX_BLOCK in ("short", "long") or GEX_EXTREME_PCT > 0:
     _gpath = os.environ.get("HARNESS_GEX_CSV", os.path.join(%(repo)r, "harness/data/exp222_daily_gex.csv"))
     if os.path.exists(_gpath):
         import bisect as _bis
@@ -190,6 +192,11 @@ if GEX_BLOCK in ("short", "long"):
                 return None
             return _gvals[_i - 1]
         GEX_REGIME = {"fn": _prev_gex}
+GEX_EX_TH = None
+if GEX_EXTREME_PCT > 0 and GEX_REGIME:
+    _short_abs = sorted(abs(_v) for _v in _gvals if _v < 0)
+    if _short_abs:
+        GEX_EX_TH = _short_abs[min(len(_short_abs) - 1, int(len(_short_abs) * GEX_EXTREME_PCT))]
 
 # exp194 EMOTION-BRIDGE: gap-up open day = GREEDGAP (nature194 Stage A:
 # next-6-bar -2.68bps, dono era negative). Gap causal: today open vs
@@ -238,6 +245,7 @@ NONBRKDN_SIZE = float(OV.get("nonbrkdn_size", 1.0))
 # behavior change). BRKDN map + bookscore structures isse bhi build hote
 # hain taaki meta me brkdn/bs flags milein (lost-session bug-fix).
 LOG_META = bool(OV.get("log_meta", False))
+WL_BOOST = float(OV.get("wl_boost", 1.0))
 # exp221-bridge gate: prev-day chg UP-day block (CAUSAL pdchg se). Chunk
 # day-1/2 (pdchg None) = SKIP, default-0 NAHI. Default-off.
 UPDAY_BLOCK = bool(OV.get("upday_block", False))
@@ -496,6 +504,11 @@ for bar in bars:
                     if GEX_BLOCK == "long" and _pgx >= 0:
                         entries_on_gex += 1
                         continue
+            if GEX_EX_TH is not None and GEX_REGIME:
+                _pgx_e = GEX_REGIME["fn"](dy)
+                if _pgx_e is not None and _pgx_e < 0 and abs(_pgx_e) >= GEX_EX_TH:
+                    entries_on_gex += 1
+                    continue
             _pdg = PDCHG.get(dy)
             _is_upday = _pdg is not None and _pdg >= UPDAY_TH
             if LOGTAIL_BLOCK:
@@ -503,7 +516,8 @@ for bar in bars:
                 if _lr is not None and _lr >= LOGTAIL_TH:
                     entries_on_logtail += 1
                     continue
-            if T67_BLOCK and len(window) >= T67_N:
+            _t67_hit = False
+            if (T67_BLOCK or T67_SIZE != 1.0) and len(window) >= T67_N:
                 _fall = 0
                 for _bi in range(len(window) - 1, 0, -1):
                     if window[_bi].close < window[_bi - 1].close:
@@ -511,8 +525,11 @@ for bar in bars:
                     else:
                         break
                 if _fall >= T67_N:
-                    entries_on_t67 += 1
-                    continue
+                    if T67_SIZE != 1.0:
+                        _t67_hit = True
+                    else:
+                        entries_on_t67 += 1
+                        continue
             if SANITY_BLOCK and window:
                 _dhi = max(b.high for b in window)
                 _dlo = min(b.low for b in window)
@@ -544,6 +561,39 @@ for bar in bars:
                 if FADE_MODE == "block" or (FADE_MODE == "call_block" and dd.value == "call"):
                     fade_blocked += 1
                     continue
+            _wl = None
+            if LOG_META or WL_BOOST != 1.0:
+                _c = bar.close
+                _o = bar.open
+                _l = bar.low
+                _rng = bar.high - bar.low
+                _i = bar_i - 1
+                _div = False
+                if _i >= 32 and rsi_all[_i] is not None:
+                    _seg = closes_all[_i - 30:_i - 2]
+                    if _seg:
+                        _mi = (_i - 30) + _seg.index(min(_seg))
+                        if _c < min(_seg) and rsi_all[_mi] is not None and rsi_all[_i] > rsi_all[_mi] + 2.0:
+                            _div = True
+                _pma = PMA_SLOPE.get(dy)
+                _orb = False
+                if j_in_day >= 7 and not (dd.value == "call" and orb_up_used) and not (dd.value == "put" and orb_dn_used):
+                    if dd.value == "call" and orb_hi is not None and _c > orb_hi:
+                        _orb = True
+                        orb_up_used = True
+                    elif dd.value == "put" and orb_lo is not None and _c < orb_lo:
+                        _orb = True
+                        orb_dn_used = True
+                _l20 = BRKDN_LO20.get(dy)
+                _dopen = day_stats[dy].get("open")
+                _wl = dict(zsup=bool(_l20 is not None and _l <= _l20 * 1.0025),
+                           div=_div,
+                           opbelow=bool(_dopen is not None and _c < _dopen),
+                           pma_dn_anti=bool(_pma is not None and _pma < 0 and dd.value == "call"),
+                           pma_up_anti=bool(_pma is not None and _pma > 0 and dd.value == "put"),
+                           orb=_orb,
+                           doji=(_rng > 0 and abs(_c - _o) / _rng <= 0.10),
+                           nocsd=bool(s.csd_checked and not s.fresh_csd))
             c2 = broker.pick_contract("BT", dd)
             qt = broker.get_option_premium(c2)
             qty = int(risk.position_size(qt.premium, balance=broker.balance))
@@ -559,43 +609,17 @@ for bar in bars:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
             if VAIRAGYA_X != 1.0 and last_trade_win and qty > 0:
                 qty = max(1, int(qty * VAIRAGYA_X))
+            if T67_SIZE != 1.0 and _t67_hit and qty > 0:
+                qty = max(1, int(qty * T67_SIZE))
+                entries_on_t67 += 1
+            if WL_BOOST != 1.0 and _wl is not None and (_wl.get("opbelow") or _wl.get("orb") or _wl.get("nocsd")) and qty > 0:
+                qty = max(1, int(qty * WL_BOOST))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 open_side = dd.value
                 entry_upday = _is_upday
-                if LOG_META:
-                    _c = bar.close
-                    _o = bar.open
-                    _l = bar.low
-                    _rng = bar.high - bar.low
-                    _i = bar_i - 1
-                    _div = False
-                    if _i >= 32 and rsi_all[_i] is not None:
-                        _seg = closes_all[_i - 30:_i - 2]
-                        if _seg:
-                            _mi = (_i - 30) + _seg.index(min(_seg))
-                            if _c < min(_seg) and rsi_all[_mi] is not None and rsi_all[_i] > rsi_all[_mi] + 2.0:
-                                _div = True
-                    _pma = PMA_SLOPE.get(dy)
-                    _orb = False
-                    if j_in_day >= 7 and not (dd.value == "call" and orb_up_used) and not (dd.value == "put" and orb_dn_used):
-                        if dd.value == "call" and orb_hi is not None and _c > orb_hi:
-                            _orb = True
-                            orb_up_used = True
-                        elif dd.value == "put" and orb_lo is not None and _c < orb_lo:
-                            _orb = True
-                            orb_dn_used = True
-                    _l20 = BRKDN_LO20.get(dy)
-                    _dopen = day_stats[dy].get("open")
+                if LOG_META and _wl is not None:
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
-                                      bs=_bs_val, brkdn=_is_brkdn,
-                                      zsup=bool(_l20 is not None and _l <= _l20 * 1.0025),
-                                      div=_div,
-                                      opbelow=bool(_dopen is not None and _c < _dopen),
-                                      pma_dn_anti=bool(_pma is not None and _pma < 0 and dd.value == "call"),
-                                      pma_up_anti=bool(_pma is not None and _pma > 0 and dd.value == "put"),
-                                      orb=_orb,
-                                      doji=(_rng > 0 and abs(_c - _o) / _rng <= 0.10),
-                                      nocsd=bool(s.csd_checked and not s.fresh_csd))
+                                      bs=_bs_val, brkdn=_is_brkdn, **_wl)
                 if dy in BOOST_FTD:
                     boosted += 1
 w = sum(1 for t in trades if t > 0)
