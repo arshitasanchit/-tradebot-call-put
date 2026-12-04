@@ -4015,3 +4015,24 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 - **Seekh (round ka gold):** engine ke saare protective gates me se sirf EK gate profit suppress karta hai (RSI-lo), aur wo bhi current regime me loss-side hai — matlab baaki 717-trade stack apni protective-gates ke saath OPTIMAL hai; missed-profit ka mamla "regime-dependent suppressed family" hai, "free money" nahi.
 - Surgery: RSILO_ADAPT/_K/_SOFT OV keys + S2 second-strategy recovery path + rsilo_hist detector + entries_rsilo counter (default-off, EXACT PASS). Staged: exp222_missed_profit.json (8 screens + B5 bridges + verdict). Driver: exp222p_missed_profit.py.
 - Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / −17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130.
+
+## exp223 — RSI-LO PART A/B: CAUSE-KA-CAUSE + SEPARATOR BRIDGE (B6)
+
+**Part A — era-flip ka cause-ka-cause + separator-gate bridge:**
+- **run_local trade_log bug (cause-ka-cause):** merge-order `{**over, "log_trades": log_trades}` — positional param (default False) ne over-dict ka `log_trades: True` clobber kiya. 10y path unaffected (seedha over pass hota hai). Fix: positional arg. Seekh: wrapper-layer merge-order OV flags ko silently disarm kar sakta hai — har wrapper ke baad trigger-count verify (loader-arm family #6).
+- **Official recovered-8 forensics:** 8 recovered entries net −476.23, SAB losers. Split: 4 orb (−268.22) / 4 non-orb (−208.01) — hypothesis "official non-orb" FALSE. orb-4 == opbelow-4 (same trades). tod cross-source units mismatch (10y UTC vs official ET) = tod-separation INVALID. **Structural: koi bhi non-empty gate jo official me trigger hota hai, baseline ko hurt karega (sab 8 losers).**
+- **B6 surgery:** `rsilo_gate` OV key (""/"orb"/"opbelow") — recovery-point pe ORB/opbelow pre-evaluation, orb flags READ-ONLY (consume nahi hote, _wl block naturally set karta hai). **UNARMED-filter trap caught:** gate-akela arming nahi deta tha (_ok False) → 0 triggers = seekh #1 exact repeat; fix: gate-pass khud arm karta hai (full-size). EXACT PASS 22t +5,731.07/77.3/−17.19 har surgery ke baad.
+- **B6 10y screens (fresh caches, 120/120):** base ref 717t +9,093.68 (pre +3,609/post +5,484, dd −1,132.76):
+  - **b6_gate_orb:** 822t **+14,557.51 (+5,464)** — pre +4,302 ✅ / post +10,255 ✅ = **ERA-FLIP CURED** (dono eras better); dd −1,259.90 ❌ (2022-09-08 chunk −333→−1,260; 36/120 chunks dd-worse); official 26t +5,372.42 (−358) ❌ → FAIL
+  - **b6_gate_opbelow:** 839t +14,811.22 (+5,718) — pre +4,210 ✅ / post +10,601 ✅; dd −1,509.72 ❌; official −358 ❌ → FAIL
+  - **b6_gate_orb_s05:** 822t +11,868.86 (+2,775) — pre +3,871 ✅ / post +7,998 ✅; **dd −1,132.76 = EXACT base** ✅; official 26t +5,565.86 (−165) ❌ → FAIL (sirf rule-4); sensitivity monotone ✅ (full +5,464 > 0.5x +2,775 > off 0)
+- **Bake verdict: NO BAKE per rules** — official non-worse structurally unreachable (current-regime veto). **Mirror #8 refined:** separator (ORB state-at-entry) history ka era-flip cure kar deta hai, par present regime me oversold-recoveries 100% losers — bake-bar rule-4 working as designed. Observe-list #2 updated (ab working-separator ke saath quantified).
+
+**Part B — learnings applied (if improves):**
+1. State-at-entry seekh 5th confirmation — ORB confirmation state both-eras winners ko separate karta hai (applied, 10y-verified: pre-era −1,379 raw → +693 era-gain gated).
+2. Current-regime veto seekh (naya): separator cure-history-not-present — official-window rule ka kaam hi yahi hai.
+3. Merge-order wrapper bug class seekh family me add.
+4. Gate-alone-arm trap (UNARMED-filter) — armed-but-filtered-to-nothing red-flag repeat.
+5. dd-physics: full-size knife-recovery dd bigaadta hai (worst-chunk 2022-09-08), soft-size 0.5 dd ko EXACT-base pe wapas laata hai — dose-family monotone + dd-proportional.
+
+**State:** Baseline UNTOUCHED (22t +5,731.07 / 77.3% / −17.19; 10y +9,093.68). Staged: exp223_rsilo_b6_gate.json + exp223_rsilo_recovered.json. OV keys: rsilo_gate (default off). 130 tests ✅.
