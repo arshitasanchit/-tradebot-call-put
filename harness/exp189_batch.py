@@ -251,6 +251,14 @@ WL_BOOST = float(OV.get("wl_boost", 1.0))
 # carrier-boost catastrophic nikla (balance-PATH destruction), ab non-carrier
 # soft-size cut (state-based, seekh-endorsed). Default 1.0 = off.
 NONCARRIER_SIZE = float(OV.get("noncarrier_size", 1.0))
+# exp222 root-cause bridge: non-carrier cut fail ka cause-ka-cause = tags era-FLIP
+# labels hain (pma_up_anti pre +696/post -137, div pre +784/post -189), era causal
+# nahi — fixed cut positive-regime mass bhi kaatta hai. Bridge: causal trailing-K
+# realized-PnL detector (UPDAY_ADAPT pattern) — cut SIRF jab tagged population
+# currently bleed kar rahi ho. Cold-start disarmed (conservative). Default off.
+NONCARRIER_ADAPT = bool(OV.get("noncarrier_adapt", False))
+NONCARRIER_ADAPT_K = int(OV.get("noncarrier_adapt_k", 12))
+NONCARRIER_ADAPT_SIZE = float(OV.get("noncarrier_adapt_size", 0.5))
 # exp221-bridge gate: prev-day chg UP-day block (CAUSAL pdchg se). Chunk
 # day-1/2 (pdchg None) = SKIP, default-0 NAHI. Default-off.
 UPDAY_BLOCK = bool(OV.get("upday_block", False))
@@ -411,6 +419,9 @@ entries_on_logtail = 0
 entries_on_t67 = 0
 entries_on_sanity = 0
 entries_on_gex = 0
+nc_hist = []
+entry_nc = False
+entries_on_nc = 0
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
@@ -466,6 +477,9 @@ for bar in bars:
                 if entry_upday:
                     upday_trade_pnls.append(pnl)
                     entry_upday = False
+                if entry_nc:
+                    nc_hist.append(pnl)
+                    entry_nc = False
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       **(entry_meta or {})))
                 entry_meta = None
@@ -567,7 +581,7 @@ for bar in bars:
                     fade_blocked += 1
                     continue
             _wl = None
-            if LOG_META or WL_BOOST != 1.0 or NONCARRIER_SIZE != 1.0:
+            if LOG_META or WL_BOOST != 1.0 or NONCARRIER_SIZE != 1.0 or NONCARRIER_ADAPT:
                 _c = bar.close
                 _o = bar.open
                 _l = bar.low
@@ -619,11 +633,16 @@ for bar in bars:
                 entries_on_t67 += 1
             if WL_BOOST != 1.0 and _wl is not None and (_wl.get("opbelow") or _wl.get("orb") or _wl.get("nocsd")) and qty > 0:
                 qty = max(1, int(qty * WL_BOOST))
-            if NONCARRIER_SIZE != 1.0 and _wl is not None and (_wl.get("div") or _wl.get("doji") or _wl.get("zsup") or _wl.get("pma_dn_anti") or _wl.get("pma_up_anti")) and qty > 0:
+            _nc_tag = bool(_wl is not None and (_wl.get("div") or _wl.get("doji") or _wl.get("zsup") or _wl.get("pma_dn_anti") or _wl.get("pma_up_anti")))
+            if NONCARRIER_SIZE != 1.0 and _nc_tag and qty > 0:
                 qty = max(1, int(qty * NONCARRIER_SIZE))
+            if NONCARRIER_ADAPT and _nc_tag and len(nc_hist) >= NONCARRIER_ADAPT_K and sum(nc_hist[-NONCARRIER_ADAPT_K:]) < 0 and qty > 0:
+                qty = max(1, int(qty * NONCARRIER_ADAPT_SIZE))
+                entries_on_nc += 1
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 open_side = dd.value
                 entry_upday = _is_upday
+                entry_nc = _nc_tag
                 if LOG_META and _wl is not None:
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
                                       bs=_bs_val, brkdn=_is_brkdn, **_wl)
@@ -643,7 +662,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_logtail=entries_on_logtail,
            entries_on_t67=entries_on_t67,
            entries_on_sanity=entries_on_sanity,
-           entries_on_gex=entries_on_gex)
+           entries_on_gex=entries_on_gex,
+           entries_on_nc=entries_on_nc)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))

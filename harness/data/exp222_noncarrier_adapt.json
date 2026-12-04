@@ -1,0 +1,72 @@
+{
+ "base_ref": {
+  "trades": 717,
+  "net": 9093.68,
+  "pre": 3609.46,
+  "post": 5484.22,
+  "dd": -1132.76
+ },
+ "screens": {
+  "e222_ncad_k12": {
+   "trades": 717,
+   "net": 9093.68,
+   "delta": 0.0,
+   "era_pre": 3609.46,
+   "era_post": 5484.22,
+   "both_eras_better": false,
+   "worst_chunk_dd": -1132.76
+  },
+  "e222_ncad_k6": {
+   "trades": 717,
+   "net": 9093.68,
+   "delta": 0.0,
+   "era_pre": 3609.46,
+   "era_post": 5484.22,
+   "both_eras_better": false,
+   "worst_chunk_dd": -1132.76
+  },
+  "e222_ncad_k3": {
+   "k": 3,
+   "trades": 717,
+   "net": 9093.68,
+   "delta": 0.0,
+   "era_pre": 3609.46,
+   "era_post": 5484.22,
+   "worst_chunk_dd": -1132.76,
+   "triggers": 0
+  },
+  "e222_ncad_k2": {
+   "k": 2,
+   "trades": 717,
+   "net": 9093.68,
+   "delta": 0.0,
+   "era_pre": 3609.46,
+   "era_post": 5484.22,
+   "worst_chunk_dd": -1132.76,
+   "triggers": 0
+  },
+  "e223_ncad_k3": {
+   "k": 3,
+   "trades": 717,
+   "net": 9093.68,
+   "delta": 0.0,
+   "era_pre": 3609.46,
+   "era_post": 5484.22,
+   "worst_chunk_dd": -1132.76,
+   "triggers": 0
+  },
+  "e223_ncad_k2": {
+   "k": 2,
+   "trades": 717,
+   "net": 9082.11,
+   "delta": -11.57,
+   "era_pre": 3597.89,
+   "era_post": 5484.22,
+   "worst_chunk_dd": -1132.76,
+   "triggers": 1
+  }
+ },
+ "root_cause": "non-carrier fixed-cut fail: tags era-FLIP labels (pma_up_anti pre +696/post -137, div pre +784/post -189), era causal nahi, fixed cut positive-regime mass bhi kaatta hai; bridge = causal trailing-K bleed detector (cut only when tagged population currently bleeding), cold-start disarmed",
+ "verdict": "B4 NONCARRIER_ADAPT REJECT/DEAD: k3 = 0 triggers (3 consecutive tagged losers entry-time pe kabhi nahi), k2 = 1 trigger/10y \u2192 delta -11.57 (winner cut). Root-cause chain: fixed-cut fail (era-FLIP labels, era causal nahi) \u2192 adapt bridge (trailing-K realized-PnL detector) \u2192 fail kyunki tagged population ~break-even-positive hai, trailing sum entry-time pe rarely negative; cause ka cause: non-carrier tags me KOI stable bleed-signature nahi \u2014 era-flip noise-around-zero hai, exploitable state nahi. DEEPER SEEKH CONFIRM: state-based-AT-ENTRY (T7 7-falling-bars, structural, entry pe measurable) hi kaam karta hai; history-based arming (realized trailing) break-even populations pe kabhi fire nahi hota = dead family. Engineering: loader-arm bug 3rd instance (_wl build me NONCARRIER_ADAPT missing tha \u2192 k12/k6/k3 unarmed 0.00-runs; fix + armed rerun) + adaptive-K ko chunk-density scale (k>3.9/chunk = structural disarm).",
+ "root_cause_2": "k12/k6 +0.00 = STRUCTURAL DISARM: 21d chunks ~3.9 tagged trades/chunk, nc_hist chunk-cold-start, k>density kabhi arm nahi hota; learning: adaptive-K detectors ko chunk trade-density ke scale pe rakhna (k<=3) ya cross-chunk state chahiye (parallel chunks me causal nahi)"
+}
