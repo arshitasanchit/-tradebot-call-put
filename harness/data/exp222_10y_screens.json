@@ -1,0 +1,90 @@
+{
+ "step": "exp222 10y screens: GEX-regime gates + REBUILT gates (logtail/t67 family)",
+ "ref": "base 717t +9093.68 pre+3609 post+5484",
+ "runs": {
+  "gex_block_short": {
+   "tag": "e222_gex_block_short",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 476,
+   "net": 6170.01,
+   "era": {
+    "pre2022": 901.33,
+    "post2022": 5268.68
+   },
+   "worst_chunk_dd": -1087.65
+  },
+  "gex_block_long": {
+   "tag": "e222_gex_block_long",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 445,
+   "net": 8025.28,
+   "era": {
+    "pre2022": 2711.54,
+    "post2022": 5313.74
+   },
+   "worst_chunk_dd": -848.72
+  },
+  "logtail": {
+   "tag": "e222_logtail",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 713,
+   "net": 9538.65,
+   "era": {
+    "pre2022": 3541.52,
+    "post2022": 5997.13
+   },
+   "worst_chunk_dd": -1200.34
+  },
+  "t67_n5": {
+   "tag": "e222_t67_n5",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 641,
+   "net": 6410.87,
+   "era": {
+    "pre2022": 658.77,
+    "post2022": 5752.1
+   },
+   "worst_chunk_dd": -1132.76
+  },
+  "t67_n6": {
+   "tag": "e222_t67_n6",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 685,
+   "net": 5542.42,
+   "era": {
+    "pre2022": -77.16,
+    "post2022": 5619.58
+   },
+   "worst_chunk_dd": -1132.76
+  },
+  "t67_n7": {
+   "tag": "e222_t67_n7",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 704,
+   "net": 10727.46,
+   "era": {
+    "pre2022": 3877.55,
+    "post2022": 6849.91
+   },
+   "worst_chunk_dd": -1132.76
+  },
+  "t67_n8": {
+   "tag": "e222_t67_n8",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 715,
+   "net": 8947.11,
+   "era": {
+    "pre2022": 3462.89,
+    "post2022": 5484.22
+   },
+   "worst_chunk_dd": -1132.76
+  }
+ }
+}
