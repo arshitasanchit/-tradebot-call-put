@@ -170,6 +170,10 @@ BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", True))  # BAKE #38 default-ON
 # exp221-bridge: block-threshold family (default -2 = BAKE #38 EXACT unchanged;
 # -1 = bs=-1 bucket candidate — sirf negative bucket jahan tail-mass < non-tail loss).
 BS_BLOCK_TH = int(OV.get("bs_block_th", -2))
+# exp222 archaeology: VAIRAGYA (definition recovered from chat-backup): 'jeet ke
+# baad ahankar nahi' — next trade after a WIN gets reduced size (0.75x).
+# Default 1.0 = off. Purana 60d test: -275 net par WR 57.1 pct + dd -13.04.
+VAIRAGYA_X = float(OV.get("vairagya_x", 1.0))
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
 BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0 or LOG_META
 BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
@@ -327,6 +331,7 @@ open_side = None
 entry_meta = None
 entry_upday = False
 upday_trade_pnls = []
+last_trade_win = False
 entries_on_upday = 0
 entries_on_blocked = 0
 entries_on_gapup = 0
@@ -362,6 +367,7 @@ for bar in bars:
                 peak = max(peak, equity)
                 max_dd = min(max_dd, (equity - peak) / peak * 100)
                 trades.append(pnl)
+                last_trade_win = pnl > 0
                 if entry_upday:
                     upday_trade_pnls.append(pnl)
                     entry_upday = False
@@ -438,6 +444,8 @@ for bar in bars:
                 qty = max(1, int(qty * VIX_PUT_MULT))
             if NONBRKDN_SIZE != 1.0 and not _is_brkdn and qty > 0:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
+            if VAIRAGYA_X != 1.0 and last_trade_win and qty > 0:
+                qty = max(1, int(qty * VAIRAGYA_X))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 open_side = dd.value
                 entry_upday = _is_upday
