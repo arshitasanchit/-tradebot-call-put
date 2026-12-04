@@ -95,6 +95,8 @@ UPGAP_BLOCK = bool(OV.get("upgap_block", True))
 UPGAP_SIZE = float(OV.get("upgap_size", 1.0))
 ANDHA_BLOCK = bool(OV.get("andha_block", False))
 ANDHA_SIZE = float(OV.get("andha_size", 1.0))
+ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
+ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:
@@ -765,6 +767,15 @@ for bar in bars:
                 continue
             if ANDHA_SIZE != 1.0 and _andha and qty > 0:
                 qty = max(1, int(qty * ANDHA_SIZE))
+                entries_andha += 1
+            _ah2 = (_hm // 60) in ((19, 20) if dd.value == "put" else (20,))
+            if _ah2 and ANDHA_BLOCK2:
+                _rej(ts, "andha2")
+                entries_andha += 1
+                continue
+            _abst = bool(dd.value == "call" and (_hm // 60) in (17, 18, 19))
+            if ANDHA_BOOST != 1.0 and _abst and qty > 0:
+                qty = max(1, int(qty * ANDHA_BOOST))
                 entries_andha += 1
             _lateup = bool(dd.value == "put" and (PDCHG.get(dy) or 0) > 0 and _hm >= 1080)
             if _lateup and LATEUP_BLOCK:
