@@ -82,6 +82,8 @@ RSILO_SL = float(_rsilo_sl_raw) if _rsilo_sl_raw else None
 _rsilo_tp_raw = OV.get("rsilo_tp")
 RSILO_TP = float(_rsilo_tp_raw) if _rsilo_tp_raw else None
 RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
+LATEUP_SIZE = float(OV.get("lateup_size", 1.0))
+BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:
     _d2 = dict(d)
@@ -444,6 +446,8 @@ entries_on_nc = 0
 rsilo_hist = []
 entry_rsilo = False
 entries_rsilo = 0
+entries_lateup = 0
+entries_bsneg = 0
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
@@ -685,6 +689,14 @@ for bar in bars:
                 qty = max(1, int(qty * VIX_PUT_MULT))
             if NONBRKDN_SIZE != 1.0 and not _is_brkdn and qty > 0:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
+            _lateup = bool(dd.value == "put" and (PDCHG.get(dy) or 0) > 0 and _hm >= 1080)
+            if LATEUP_SIZE != 1.0 and _lateup and qty > 0:
+                qty = max(1, int(qty * LATEUP_SIZE))
+                entries_lateup += 1
+            _bsneg = bool(_bs_val is not None and _bs_val <= -1)
+            if BSNEG_SIZE != 1.0 and _bsneg and qty > 0:
+                qty = max(1, int(qty * BSNEG_SIZE))
+                entries_bsneg += 1
             if VAIRAGYA_X != 1.0 and last_trade_win and qty > 0:
                 qty = max(1, int(qty * VAIRAGYA_X))
             if T67_SIZE != 1.0 and _t67_hit and qty > 0:
@@ -726,7 +738,9 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_sanity=entries_on_sanity,
            entries_on_gex=entries_on_gex,
            entries_on_nc=entries_on_nc,
-           entries_rsilo=entries_rsilo)
+           entries_rsilo=entries_rsilo,
+           entries_lateup=entries_lateup,
+           entries_bsneg=entries_bsneg)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))
