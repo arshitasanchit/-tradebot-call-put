@@ -132,6 +132,18 @@ for dy in days_seq:
         st["hi_vol"] = hi_vol
     prev_close, prev_vol = st["close"], st["vol"]
 
+# exp221-bridge CAUSAL pdchg: prev-DAY close-to-close chg (close[k-1] vs
+# close[k-2]) — dono CLOSED days, aaj ke OPEN pe known. day_stats["chg"]
+# (aaj ka close-vs-prev) din ke END pe pata chalta hai = LOOK-AHEAD, gate
+# me KABHI nahi (exp204/215 bar-0). Chunk day-1/2 me prev-prev close nahi
+# hota → pdchg None → gate SKIP karega (default-0 NAHI — exp221 bug-fix).
+PDCHG = {}
+for _k in range(2, len(days_seq)):
+    _c1 = day_stats[days_seq[_k - 1]].get("close")
+    _c2 = day_stats[days_seq[_k - 2]].get("close")
+    if _c1 and _c2:
+        PDCHG[days_seq[_k]] = (_c1 / _c2 - 1.0) * 100.0
+
 # exp194 EMOTION-BRIDGE: gap-up open day = GREEDGAP (nature194 Stage A:
 # next-6-bar -2.68bps, dono era negative). Gap causal: today open vs
 # prev CLOSED day close.
@@ -156,7 +168,7 @@ CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
 # score<=-2 both-era -1.4bps, score>=+2 both-era +1.0bps). Default-off.
 BOOKSCORE_BLOCK = bool(OV.get("bookscore_block", True))  # BAKE #38 default-ON
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
-BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0
+BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0 or LOG_META
 BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
 # exp214 BRIDGE: FRED VIXCLS prev-day spike (+3pt jump) din pe entries dono-era
 # -17.7bps avg (nature214, n=1662) — bleed-cluster detector #2. Default-off (screen).
@@ -168,7 +180,15 @@ VIX_SPIKE = load_vix_spikes() if VIX_ON else {}
 # dono-era +1.5/+1.1bps (n=33610) — sign-inversion layer: positive fwd = PUT-kill.
 BRKDN_BLOCK = bool(OV.get("brkdn_block", False))
 NONBRKDN_SIZE = float(OV.get("nonbrkdn_size", 1.0))
-BRKDN_ON = BRKDN_BLOCK or NONBRKDN_SIZE != 1.0
+# exp221-bridge: log_meta = entry-level causal meta logging (log-only, no
+# behavior change). BRKDN map + bookscore structures isse bhi build hote
+# hain taaki meta me brkdn/bs flags milein (lost-session bug-fix).
+LOG_META = bool(OV.get("log_meta", False))
+# exp221-bridge gate: prev-day chg UP-day block (CAUSAL pdchg se). Chunk
+# day-1/2 (pdchg None) = SKIP, default-0 NAHI. Default-off.
+UPDAY_BLOCK = bool(OV.get("upday_block", False))
+UPDAY_TH = float(OV.get("upday_th", 0.0))
+BRKDN_ON = BRKDN_BLOCK or NONBRKDN_SIZE != 1.0 or LOG_META
 BRKDN_LO20 = {}
 if BRKDN_ON:
     for _i, _dy in enumerate(days_seq):
@@ -296,6 +316,8 @@ broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="B
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
+entry_meta = None
+entries_on_upday = 0
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
@@ -330,7 +352,9 @@ for bar in bars:
                 peak = max(peak, equity)
                 max_dd = min(max_dd, (equity - peak) / peak * 100)
                 trades.append(pnl)
-                trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side))
+                trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
+                                      **(entry_meta or {})))
+                entry_meta = None
                 if COOLDOWN and pnl < 0:
                     lock_until = max(lock_until, bar_i + COOLDOWN)
     else:
@@ -352,14 +376,21 @@ for bar in bars:
                 entries_on_crush += 1
                 continue
             _bs_ge2 = False
+            _bs_val = None
             if BOOKSCORE_ON:
                 _bs, _bs_ge2 = bookscore(dy, ts, bar, window)
+                _bs_val = _bs
                 if BOOKSCORE_BLOCK and _bs <= -2:
                     entries_on_bs += 1
                     continue
             if VIX_BLOCK and VIX_SPIKE.get(dy):
                 entries_on_vix += 1
                 continue
+            if UPDAY_BLOCK:
+                _pdg = PDCHG.get(dy)
+                if _pdg is not None and _pdg >= UPDAY_TH:
+                    entries_on_upday += 1
+                    continue
             _is_brkdn = False
             if BRKDN_ON:
                 _l20 = BRKDN_LO20.get(dy)
@@ -391,6 +422,9 @@ for bar in bars:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 open_side = dd.value
+                if LOG_META:
+                    entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
+                                      bs=_bs_val, brkdn=_is_brkdn)
                 if dy in BOOST_FTD:
                     boosted += 1
 w = sum(1 for t in trades if t > 0)
@@ -402,7 +436,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
            entries_on_bs=entries_on_bs,
            entries_on_vix=entries_on_vix,
-           entries_on_brkdn=entries_on_brkdn)
+           entries_on_brkdn=entries_on_brkdn,
+           entries_on_upday=entries_on_upday)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))
