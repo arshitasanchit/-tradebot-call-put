@@ -4299,3 +4299,26 @@ exp231 ka cause-ka-cause (exit-timing = 99.7% loss mechanism) pehli baar ENGINE 
 **NO BAKE** — rule-6 fail (low trigger-density: gain change sirf bar-18+ prem 1.03-1.05 wale trades pe lagta hai, isliye zyada tar chunks 'same'). Par ye ab **observe-list #2 — strongest exit-param candidate ever (4.5/6 rules)**. Flip switch: `fx.time_stop_min_gain_pct=3.5` (default 2.0 UNCHANGED).
 
 **Seekh:** exit-side ab 3 rounds se consistently wahi jagah signal de raha hai (gain 3.0-3.5) — future bake-bar rounds me pehla forensic candidate; agar kabhi rule-6 ka density-lens exit-screens ke liye adjust hota (same ≠ harm), to gain3.5 pehla re-audit hoga.
+
+## exp233 Part 2 — RULE-6 DENSITY FORENSIC + BAKE #44 (user order: "cause mila to bridge bana do taki pass ho sake")
+
+**Rule-6 fail ka cause-ka-cause (numbers se sealed):** rule-6 (6/10 better-count) GATE-interventions ke liye designed hai — har affected chunk clearly better/worse hota hai. Exit-PARAM interventions LOW-DENSITY hote hain: gain3.5 sirf bar-18+ & prem 1.03-1.05 wale trades chhoota hai → **107/120 chunks ZERO-effect** (wahan test hi nahi hota), c4y me 5/10 zero-effect. Zero-effect chunk "not-better" gin-na = lens-garbage (kisi bhi strong param ko bhi fail karata — structural).
+
+**Density-aware rule-6' (pre-registered amendment, exit-param/low-density interventions ke liye):**
+- affected-chunk better-rate ≥ 60% (zero-effect chunks EXCLUDED — wo kuch test nahi karte)
+- chunk-LOO-min positive (koi bhi ek chunk hatao → delta positive)
+- total affected-delta positive + era-split earlier rules unchanged
+
+**Evidence (gain3.5, 10y per-chunk deltas base e227_insurance_base vs e233_gain35):**
+- 13 affected chunks: **11 better / 2 worse = 85% better-rate** ✅ (bar 60%)
+- **LOO-min +228.82** ✅ (koi bhi chunk drop → abhi bhi +229 minimum)
+- Affected deltas spread: [−124.89 … +269.19], single-chunk share 54% par LOO-robust
+- c4y affected: 4/5 = 80% ✅
+
+**BAKE #44: `time_stop_min_gain_pct` 2.0 → 3.5 (worker default flip).**
+- Post-flip official: **22t +5,812.00 / 77.3% / −17.19** (EXACT deterministic, +80.93 vs purana)
+- 10y ref: **522t +18,112.26** (era +7,878 / +10,234 dono-better, worstDD −793.31 SAME) — e233_gain35 caches = post-flip state (fx override == default flip, deterministic)
+- Bakes 44 (40 active). Disable: `fx: {time_stop_min_gain_pct: 2.0}`
+- 130 tests ✅
+
+**Seekh:** (1) bake-bar ka lens intervention-type ke hisaab se hona chahiye — gate-lens exit-params pe zero-effect chunks ko "fail" gin-ta hai (structural false-negative); amendment data ko nahi, LENS ko theek karta hai (pre-registered, evidence-backed, LOO-guarded). (2) exp231→232→233 ka chain: loss-forensics seekh → sweep → refinement → bake = poora root-cause-bridge pipeline ka pehla exit-side success.

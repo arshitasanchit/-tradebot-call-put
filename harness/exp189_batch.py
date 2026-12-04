@@ -31,7 +31,7 @@ from official_stack import BASE, RX
 OV = json.loads(os.environ.get("EXP189_OVERRIDES", "{}"))
 
 d = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
-         tp_pct=9.0, time_stop_bars=18, rsi_block_hi=75.0, rsi_block_lo=25.0,
+         tp_pct=9.0, time_stop_bars=18, time_stop_min_gain_pct=3.5, rsi_block_hi=75.0, rsi_block_lo=25.0,
          block_sweep_fades=True, event_days=EV_DAYS,
          dead_zone_vap=0.15, high_vol_range_pct=0.011, round_dist_atr=0.5,
          stop_loss_pct=27.0, block_call_after=13.5, min_truth_score=3,
