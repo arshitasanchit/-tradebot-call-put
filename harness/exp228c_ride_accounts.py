@@ -66,7 +66,20 @@ def ride_side(ts_all, close_all, side):
                 "peak_pnl": round((peak_prem - 1.0) * 100.0, 2),
             })
             holding = False
-    return trades, holding, (round((max(0.01, 1.0 + sgn * LEV * (close_all[-1] / ref - 1.0)) - 1.0) * 100.0, 2) if holding else None)
+    if holding:
+        last_i = n - 1
+        last_prem = max(0.01, 1.0 + sgn * LEV * (close_all[last_i] / ref - 1.0))
+        trades.append({
+            "entry_ts": entry_ts,
+            "exit_ts": ts_all[last_i],
+            "bars": last_i - entry_i,
+            "pnl": round((last_prem - 1.0) * 100.0, 2),
+            "peak_prem": round(peak_prem, 3),
+            "peak_pnl": round((peak_prem - 1.0) * 100.0, 2),
+            "exit_reason": "end-of-data-final-sell",
+        })
+        return trades, False, None
+    return trades, False, None
 
 
 def anatomy(trades, label, open_left):
@@ -128,6 +141,14 @@ def main():
             f"(10y pehle ki entry ne SL kabhi touch nahi kiya — ride aaj tak chal rahi, profit sirf PAPER pe) | "
             f"PUT-ride: {p['n']} trades net {p['net']} (har exit loss — SPY upar jata hi hai) — "
             f"'sell nahi karna' rule = CALL pe kabhi book nahi hota, PUT pe har trade loss"
+        )
+    else:
+        out["verdict"] = (
+            f"CALL-ride: {c['n']} trade, 10y continuous hold (2016-12-05 -> 2026-11-25 final-sell), "
+            f"booked {c['net']} (peak paper {c['total_peak_paper_profit']}, give-back {c['give_back']}) | "
+            f"PUT-ride: {p['n']} trades net {p['net']} win {p['win_pct']}% (paper peak {p['total_peak_paper_profit']}, "
+            f"give-back {p['give_back']}) — final-sell ke baad bhi: CALL ka 10y-hold +1,800 jeeta par ye luck hai "
+            f"(entry 2016-bottom pe hua), PUT wahi rule pe 38 me se ~37 loss — aur dono me give-back TP ke bina wapas gaya"
         )
     with open(OUT, "w") as f:
         json.dump(out, f, indent=1)

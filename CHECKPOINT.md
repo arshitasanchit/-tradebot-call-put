@@ -4204,3 +4204,14 @@ Always-in accounts, NO TP / NO time-stop, sirf SL (−27%) pe exit, instant re-e
 **Verdict:** "kabhi na bechna" rule = CALL pe 10y+ pending (kabhi realize nahi), PUT pe 0/37 winners. NO BRIDGE — ye exit-design ka proof-of-need hai, naya gate nahi.
 
 **Staged:** `harness/exp228c_ride_accounts.py` + `harness/data/exp228c_ride_accounts.json`.
+
+## exp228c FINAL-SELL update (user: "call ko last me sell karna hai to know result")
+
+End-of-data liquidation add kiya (dono sides, 2026-11-25 last bar pe final-sell):
+
+| Account | Trades | Booked Net | Peak paper | Give-back |
+|---|---|---|---|---|
+| CALL-only RIDE | 1 (2016-12-05 → 2026-11-25, 210,621 bars) | **+1,799.98** | +2,034.57 | −234.59 |
+| PUT-only RIDE | 38 | **−961.63** (win 2.6%) | +1,553.35 | −2,514.98 |
+
+**Interpretation:** CALL 10y-hold ne +1,800 banaya PAR entry 10-saal-pehle ke bottom pe hui (2016-12-05 @ 220.54) = luck, strategy nahi — entry date 3 mahine pehle/aage hota to COVID-crash drawdown path alag, aur PUT wahi rule pe 37/38 losers. Ride-accounts ka asli seekh wahi hai: no-TP give-back (−2,515 PUT side) + "kabhi na bechna" realization-risk. Engine TP+9% ka proof-of-need.
