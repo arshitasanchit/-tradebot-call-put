@@ -4386,3 +4386,12 @@ User: "gold seekh ko apply karke bridge?" — exp238 ka 2-point-failure escape r
 - Bridge CLOSED; trail family ab QUADRUPLE-closed (plain/floor/early-arm/conditional-ride). Observe #1 (tp10+g375) stands, re-audit = official-regime change.
 - RIDE_DEBUG removed post-forensics; EXACT re-verified 22t +5812.00, 130 tests.
 Staged: exp239c_conditional_ride.json + exp239d_conditional_ride_close.json. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.
+
+## exp241 — GREEN-GAP: engine-booked vs andha-unlimited-booked (day+side cell match)
+User: "konse wins humne book nahi kiye jo andha ne kiye — farak nikaalo." 522 engine trades vs 23,442 andha trades, day+side cells:
+- Andha winners 11,738 gross +28,090.74 → sirf 1,139 (+2,617) engine-cells ke andar; 10,599 (+25,473) bahar
+- Par outside-cells NET ~−299 (gross W ke barabar losers wahi cells me) = ZERO-NET noise; engine-flat days andha NET +29.40 (9,494W vs 9,494L perfect mirror)
+- Engine-booked cells: andha sab-trades-milakar +298.57 vs ENGINE +17,465.41 = **58x exit-design multiple**; cell-level engine better 193 vs andha 286 par total edge +17,166.84 (asymmetric: engine-jeet badi, andha-jeet micro)
+- Missed-green sirf crisis tails (COVID PUTs max +80.50) — engine ke apne tails bade (max +999)
+- VERDICT: engine ne paisa MISS nahi kiya — selection-layer 2.2% hi edge hai (34th confirm). Koi naya bridge nahi.
+Staged: exp241_green_gap.json + exp241_green_gap.py. Baseline UNTOUCHED, 130 tests.
