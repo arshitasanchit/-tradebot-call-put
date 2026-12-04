@@ -13,6 +13,7 @@ class SmartExitConfig(ConfluenceConfig):
     tp_pct: float = 10.0
     trail_arm_pct: float = 0.0
     trail_give_pct: float = 0.0
+    trail_floor_pct: float = 0.0
     time_stop_bars: int = 15
     time_stop_min_gain_pct: float = 2.0
     trend_adx_min: float = 0.0
@@ -785,7 +786,10 @@ class SmartExitStrategy(ConfluenceStrategy):
         if self.config.tp_pct and current_premium >= position.entry_premium * (1 + self.config.tp_pct / 100.0):
             return "take_profit"
         if self.config.trail_arm_pct and st["peak"] >= position.entry_premium * (1 + self.config.trail_arm_pct / 100.0):
-            if current_premium <= st["peak"] * (1 - self.config.trail_give_pct / 100.0):
+            _th = st["peak"] * (1 - self.config.trail_give_pct / 100.0)
+            if self.config.trail_floor_pct:
+                _th = max(_th, position.entry_premium * (1 + self.config.trail_floor_pct / 100.0))
+            if current_premium <= _th:
                 return "trail_exit"
         if (
             self.config.time_stop_bars
