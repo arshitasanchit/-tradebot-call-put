@@ -246,6 +246,11 @@ NONBRKDN_SIZE = float(OV.get("nonbrkdn_size", 1.0))
 # hain taaki meta me brkdn/bs flags milein (lost-session bug-fix).
 LOG_META = bool(OV.get("log_meta", False))
 WL_BOOST = float(OV.get("wl_boost", 1.0))
+# exp222 seekh-apply: watchlist-batch seekh (carriers opbelow/orb/nocsd cover ~122
+# pct; non-carriers div/doji/zsup/pma_anti no-power/era-flip) ka doosra ratha —
+# carrier-boost catastrophic nikla (balance-PATH destruction), ab non-carrier
+# soft-size cut (state-based, seekh-endorsed). Default 1.0 = off.
+NONCARRIER_SIZE = float(OV.get("noncarrier_size", 1.0))
 # exp221-bridge gate: prev-day chg UP-day block (CAUSAL pdchg se). Chunk
 # day-1/2 (pdchg None) = SKIP, default-0 NAHI. Default-off.
 UPDAY_BLOCK = bool(OV.get("upday_block", False))
@@ -562,7 +567,7 @@ for bar in bars:
                     fade_blocked += 1
                     continue
             _wl = None
-            if LOG_META or WL_BOOST != 1.0:
+            if LOG_META or WL_BOOST != 1.0 or NONCARRIER_SIZE != 1.0:
                 _c = bar.close
                 _o = bar.open
                 _l = bar.low
@@ -614,6 +619,8 @@ for bar in bars:
                 entries_on_t67 += 1
             if WL_BOOST != 1.0 and _wl is not None and (_wl.get("opbelow") or _wl.get("orb") or _wl.get("nocsd")) and qty > 0:
                 qty = max(1, int(qty * WL_BOOST))
+            if NONCARRIER_SIZE != 1.0 and _wl is not None and (_wl.get("div") or _wl.get("doji") or _wl.get("zsup") or _wl.get("pma_dn_anti") or _wl.get("pma_up_anti")) and qty > 0:
+                qty = max(1, int(qty * NONCARRIER_SIZE))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 open_side = dd.value
                 entry_upday = _is_upday
