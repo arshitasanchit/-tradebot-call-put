@@ -24,6 +24,7 @@ sys.path.insert(0, %(repo)r)
 sys.path.insert(0, os.path.join(%(repo)r, 'harness'))
 from verify84b import bars, naive, fracs_for, EV_DAYS, load_vix_spikes
 from tradebot.smart_exit import SmartExitConfig, SmartExitStrategy
+from tradebot.strategy import Direction
 from tradebot.risk import AdaptiveRiskManager, RiskConfig
 from tradebot.broker.paper import PaperBroker
 from official_stack import BASE, RX
@@ -194,6 +195,9 @@ LOGTAIL_TH = float(OV.get("logtail_th", 0.03))
 T67_BLOCK = bool(OV.get("t67_block", False))
 T67_N = int(OV.get("t67_n", 6))
 T67_SIZE = float(OV.get("t67_size", 1.0))
+# exp242 bars-friend: exp241f bars micro mean-reverting (49.04 cont, red pe 47.94);
+# jab engine signal None aur pichle 2 bars red -> CALL entry (reversion-friend). Default-off.
+BARSFRIEND = bool(OV.get("barsfriend", False))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -438,6 +442,7 @@ broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="B
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
+entries_barsfriend = 0
 entry_meta = None
 entry_upday = False
 upday_trade_pnls = []
@@ -581,6 +586,11 @@ for bar in bars:
                     dd = dd2_probe
                     _rsilo_rec = True
                     entries_rsilo += 1
+        if dd is None and BARSFRIEND and len(window) >= 2:
+            _fb1, _fb2 = window[-2], window[-1]
+            if _fb1.close < _fb1.open and _fb2.close < _fb2.open:
+                dd = Direction.CALL
+                entries_barsfriend += 1
         if dd and risk.can_enter():
             if blocked_now:
                 _rej(ts, "ddgate")
@@ -833,6 +843,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_gex=entries_on_gex,
            entries_on_nc=entries_on_nc,
            entries_rsilo=entries_rsilo,
+           entries_barsfriend=entries_barsfriend,
            entries_lateup=entries_lateup,
            entries_bsneg=entries_bsneg,
            entries_open20=entries_open20,
