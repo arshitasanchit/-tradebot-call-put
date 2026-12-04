@@ -4245,3 +4245,20 @@ Baaki dono directions measure kiye (exp229 ne sirf worst-single-cell block kiya 
 **3/3 NO BRIDGE — application COMPLETE.** Mirror #21 ab TIN tarah proven: (1) blind = 0; (2) worst-cell block = anti-selection (−1,446 / −6,494); (3) best-cell boost = disjoint spaces (0 triggers). Engine ki selection blind-frequency space se OVERLAP hi nahi karti — dono direction me. Kuch pass nahi → kuch bake nahi.
 
 **State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, bakes 43 (39 active), 130 tests. OV keys `andha_block2`/`andha_boost` default-off.
+
+## exp231 — ANDHA LOSS FORENSICS (user: "har ek loss ka cause nikaalo, ek bhi trade na chhori")
+
+**Har ek losing trade individually classified** — 11,624/11,624 losses, zero skipped. Per-trade table (entry/exit/side/pnl/bars/exit_type/cause/adverse-move/hour/year/era) staged: `exp231_andha_losses_every_trade.csv` (11,624 rows).
+
+**Cause families:**
+| Cause | n | Net | Kya hai |
+|---|---|---|---|
+| **time-stop-bleed** | **11,590 (99.7%)** | −26,900.7 | Entry ke baad 18 bars me <2% gain + prem <1.02 → chhota bleed exit (avg −2.32, median −1.44). Ye symmetric-noise ka churn hai |
+| SL-standard | 17 | −481.3 | Clean −27% stop hit |
+| SL-gap-through | 17 | −709.2 | 5m discrete premium jump ne stop level KE PAAR fire kiya (worst: −88.79, CALL 2020-03-13 COVID, 1-bar hold) |
+
+**Worst-10 me 9 = COVID March-2020 crash bars** (gap-through family).
+
+**Cause-ka-cause:** DIRECT = adverse 5m move ne exit trigger kiya. DEEP = 5m space symmetric hai (exp228 combined −0.50) — ye 11,624 losses mirror-wins ka doosra pehlu hain; inhe alag se hatana = mirror-wins bhi hatane = exp229/230 me proven anti-selection (−1,446/−6,494). Time-stop-bleeds = design FEATURE (bleeds ko SL-catastrophe se pehle kaat-ta hai; bina time-stop ke ye 11,590 SL tak girti). **NO BRIDGE** — in losses ka fix "in trades me entry na karna" hai, aur wahi engine ka selection-layer already hai.
+
+**State:** baseline UNTOUCHED 522t +17,614.25, official EXACT, 130 tests.
