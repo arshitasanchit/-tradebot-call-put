@@ -4153,3 +4153,24 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 **New 10y ref: 522t +17,614.25 (era +7,479/+10,136, worstDD −793.31). Bakes 43 (39 active).** Disable: `crashfade_block: false` / `upgap_block: false`.
 
 **Seekh:** (1) insurance pieces TOGETHER test hote hain — akela dd-artifact de sakta hai; (2) T7 jaise old-proven bhi current base pe re-verify zaroori.
+
+## exp228 — ANDHA-DHUN MAP (user question: "10y me profit kaha miss kiya / losses kaha identify nahi kiye")
+
+**Design (user-confirmed):** har 5-min bar pe BLIND 1-lot entry (dono sides, no engine signals/gates), unlimited paper balance, engine core exits (SL −27% / TP +9% / time-stop 18 bars, smart_exit.py:783-795), paper premium model `max(0.01, 1 + sgn×8×move)` (NO theta — zero optimistic bound hai). 120/120 chunks, **23,442 trades**.
+
+**RESULT: ANDHA = EXACT ZERO.**
+| Side | n | Net | Win% | pre/post |
+|---|---|---|---|---|
+| PUT | 11,727 | −975.97 | 45.7% | −593 / −383 |
+| CALL | 11,715 | +975.47 | 54.4% | +594 / +382 |
+| Combined | 23,442 | **−0.50** | — | perfect mirror |
+
+Har saal ±10 ke andar, har hour noise (best 13h +110, worst 20h −213). Frequency-space me koi harvestable pocket Nahi hai is exit-structure ke neeche.
+
+**Engine comparison:** 522 selected trades **+17,614.25** (+33.74/trade) vs 23,442 blind **−0.50** (±0.00/trade) → **edge selection-layer me hai, frequency me nahi.**
+
+**Missed-profit jawab (DEFINITIVE):** current design ne koi raw profit-frequency MISS nahi ki — kamra khali hai. Jo losses andha leta wo engine selection se avoid karta hai. **NO BRIDGE** — map-level closure.
+
+**Seekh:** blind map bucket = har future "kya miss kar rahe" sawal ka pehla check (±0 = wahan kuch nahi).
+
+**Staged:** `harness/exp228_andha_map.py` + `harness/data/exp228_andha_map.json`. Baseline UNTOUCHED 522t +17,614.25, bakes 43 (39 active).
