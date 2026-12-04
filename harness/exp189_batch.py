@@ -188,6 +188,11 @@ LOG_META = bool(OV.get("log_meta", False))
 # day-1/2 (pdchg None) = SKIP, default-0 NAHI. Default-off.
 UPDAY_BLOCK = bool(OV.get("upday_block", False))
 UPDAY_TH = float(OV.get("upday_th", 0.0))
+# exp221-bridge adaptive variant: block UP-day entries ONLY jab trailing-K
+# realized UP-day-trade PnL < 0 (regime detector, causal — sirf realized
+# trades; chunk cold-start = disarmed = conservative). Default-off.
+UPDAY_ADAPT = bool(OV.get("upday_adapt", False))
+UPDAY_ADAPT_K = int(OV.get("upday_adapt_k", 20))
 BRKDN_ON = BRKDN_BLOCK or NONBRKDN_SIZE != 1.0 or LOG_META
 BRKDN_LO20 = {}
 if BRKDN_ON:
@@ -317,6 +322,8 @@ window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
 entry_meta = None
+entry_upday = False
+upday_trade_pnls = []
 entries_on_upday = 0
 entries_on_blocked = 0
 entries_on_gapup = 0
@@ -352,6 +359,9 @@ for bar in bars:
                 peak = max(peak, equity)
                 max_dd = min(max_dd, (equity - peak) / peak * 100)
                 trades.append(pnl)
+                if entry_upday:
+                    upday_trade_pnls.append(pnl)
+                    entry_upday = False
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       **(entry_meta or {})))
                 entry_meta = None
@@ -386,9 +396,14 @@ for bar in bars:
             if VIX_BLOCK and VIX_SPIKE.get(dy):
                 entries_on_vix += 1
                 continue
-            if UPDAY_BLOCK:
-                _pdg = PDCHG.get(dy)
-                if _pdg is not None and _pdg >= UPDAY_TH:
+            _pdg = PDCHG.get(dy)
+            _is_upday = _pdg is not None and _pdg >= UPDAY_TH
+            if _is_upday:
+                if UPDAY_BLOCK:
+                    entries_on_upday += 1
+                    continue
+                if UPDAY_ADAPT and len(upday_trade_pnls) >= UPDAY_ADAPT_K \
+                        and sum(upday_trade_pnls[-UPDAY_ADAPT_K:]) < 0:
                     entries_on_upday += 1
                     continue
             _is_brkdn = False
@@ -422,6 +437,7 @@ for bar in bars:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 open_side = dd.value
+                entry_upday = _is_upday
                 if LOG_META:
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
                                       bs=_bs_val, brkdn=_is_brkdn)
