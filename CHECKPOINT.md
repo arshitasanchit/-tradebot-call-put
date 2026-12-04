@@ -4174,3 +4174,18 @@ Har saal ±10 ke andar, har hour noise (best 13h +110, worst 20h −213). Freque
 **Seekh:** blind map bucket = har future "kya miss kar rahe" sawal ka pehla check (±0 = wahan kuch nahi).
 
 **Staged:** `harness/exp228_andha_map.py` + `harness/data/exp228_andha_map.json`. Baseline UNTOUCHED 522t +17,614.25, bakes 43 (39 active).
+
+## exp228b — ANDHA SPLIT ACCOUNTS (user: "ek account sirf CALL 24/7, ek sirf PUT 24/7")
+
+Same andha data, sides alag accounts ki tarah (1-lot unlimited balance me sides independent):
+
+| Account | n | Net | Win% | avg W/L | maxDD |
+|---|---|---|---|---|---|
+| PUT-ONLY 24/7 | 11,727 | −975.97 | 45.7% | +2.54 / −2.29 | −1,048.01 |
+| CALL-ONLY 24/7 | 11,715 | +975.47 | 54.4% | +2.27 / −2.53 | −349.94 |
+
+**Perfect year-by-year mirror** (2016 −16.18/+16.19 … 2026 −55.56/+56.10) — ek account ka best chunk doosre ka worst (2020-05-08: PUT −83.89 / CALL +83.91; 2020-02-07: PUT +150.04 / CALL −149.72).
+
+**Verdict:** dono single-side accounts near-zero — CALL ka +975/10y = +0.083/trade = noise (no-theta optimistic bound), aur PUT mirror-negative. Side chunne se koi edge ya insurance nahi milti; mirror structural hai. **NO BRIDGE.**
+
+**Staged:** `harness/exp228b_split_accounts.py` + `harness/data/exp228_split_accounts.json`.
