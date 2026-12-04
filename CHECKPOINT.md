@@ -4423,3 +4423,10 @@ User: "volume etc sab padhlo, kya connected hai." Chunk CSV ke saare fields pe a
 - Filter tests: spike>=1.5x net −309 / >=2.0x +7 / >=3.0x +0.36 — har threshold ZERO
 - VERDICT: 5-lens closure COMPLETE (tod / drift-at-entry / hour / range-pos+momentum / volume). Missed-wins me koi ex-ante connected signal NAHI — jeet ka driver post-hoc drift. Chunk data exhausted.
 Staged: exp241e_volume_lens.json + .py. Baseline UNTOUCHED, 130 tests.
+
+## exp241f — ASK THE BARS (201,663 bar-pairs ki direct transition anatomy) — BARS MICRO MEAN-REVERTING
+User: "bars se khud poochlo kya chahte ho." 10y ke saare bars se seedha sawal — next-bar continuation:
+- Overall SAME-direction next bar: **49.04%** (coin=50%) — bars micro mean-reverting
+- Big-red ke baad 47.94% (reversion sabse zyada gire hue pe); big-green 49.72%; volume ka zor NIL; hours 48.4-50.0 noise
+- ROOT-CAUSE-PROOF: 5-min scale pe persistence NIL — isliye blind churn net-zero, andha-missed-jeet post-hoc drift, aur engine ka fade/crisis-harvester design bars ki apni ichchha (mean-reversion) ke saath hai. 5-lens closure ka mechanism-root mil gaya.
+Staged: exp241f_ask_bars.json + .py. Baseline UNTOUCHED, 130 tests.
