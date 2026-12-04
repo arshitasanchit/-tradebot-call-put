@@ -204,6 +204,8 @@ BARSFRIEND_SIZE = float(OV.get("barsfriend_size", 1.0))
 BARSFRIEND_UPDAY = bool(OV.get("barsfriend_upday", False))
 BARSFRIEND_LATE = bool(OV.get("barsfriend_late", False))
 BARSFRIEND_MAXDAY = int(OV.get("barsfriend_maxday", 0))  # 0 = off; N = max friend entries per day
+# exp243c: paper-forensic — friend on falling days = -2.29/trade (dd driver); NOFALL gate = day-so-far >= -1 pct
+BARSFRIEND_NOFALL = bool(OV.get("barsfriend_nofall", False))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -607,6 +609,9 @@ for bar in bars:
                     _bf_ok = bool(_dopen_b is not None and _fb2.close > _dopen_b)
                 if _bf_ok and BARSFRIEND_LATE:
                     _bf_ok = bool(j_in_day >= 60)
+                if _bf_ok and BARSFRIEND_NOFALL:
+                    _dopen_f = day_stats.get(dy, {}).get("open")
+                    _bf_ok = bool(_dopen_f is not None and _dopen_f > 0 and _fb2.close / _dopen_f - 1.0 >= -0.01)
                 if _bf_ok and BARSFRIEND_MAXDAY and _bf_daycount >= BARSFRIEND_MAXDAY:
                     _bf_ok = False
                 if _bf_ok:
