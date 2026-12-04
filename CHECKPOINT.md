@@ -4104,3 +4104,19 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 **BAKE #40: open20_block default-ON (6/6 PASS)** — 10y↑ ✅ / eras ✅ / dd better ✅ / official EXACT ✅ / monotone ✅ / 4y audit 8-better-2-worse-0-same ✅. Verification: official EXACT post-bake + 3-chunk determinism MATCH + 130 tests + full baked 10y confirm. New 10y ref: **591t +14,146.91** (era +5,761/+8,386, dd −963.42). Official UNCHANGED 22t +5,731.07 / 77.3% / −17.19. Bakes 40 (36 active). Disable: `open20_block: false`.
 
 **Seekh:** profit-absence ka cause-ka-cause = (1) pre-market hours structural (signal design), (2) rejection pools proven-correct blocks (lateup/bs), (3) asli minute-level leak = opening-20-min whipsaw (stop-hunt zone) — ab blocked. Time-anatomy (hour/minute buckets) naya standard tool hai.
+
+## exp226 — WORST-CHUNK-DD MINUTE-FORENSIC + BAKE #41 WMORNING-BLOCK
+
+**Request:** "Worst chunk dd worst kyu hai — har ek 1 minute ka dekho, cause ka cause, fir bridge."
+
+**Worst chunk:** 2022-01-06 (dd −963.42, 5 trades, net −844.10). **DD-driver = 2022-01-25 PUT −720.70** (tod 890, bs −1, pdchg +0.43, orb, opbelow). Minute-path (era163_061): session open 14:30 UTC @ 433.06 → 20-min knife-drop 433→427.4 → **entry 9:50 ET exactly day-LOW bottom pe (~428.5)** → 15:00 dip 427.40 (day low) → V-bounce 433.98 (15:45) → rally 439.72 (19:50) = PUT ne +11pt adverse bounce FULL ride kiya.
+
+**Cause-ka-cause:** EST-winter me session open 14:30 UTC — baked open20 gate (UTC tod 810-830) sirf EDT-summer 9:30-9:50 ET catch karta hai; **winter first-hour whipsaw UTC 870-930 me shift = structural blindspot**. Same whipsaw physics, DST ke do alag UTC windows.
+
+**Population audit (e225_baked_meta 615t):** FULL tod 870-930 all-months +502 ~flat (andha-guard: whole-tod block = anti-selection, 2020-06-16 +1,412 andar) vs **WINTER (Nov-Mar) 870-930: n=56 all-PUT −1,654.11 win 30% dono-eras-negative** (pre −757 / post −897); 10/11 saal negative (sirf 2026 +1,173 — 2 winners +679/+481 vs −2,814 gross losses).
+
+**B12 bridge:** `wmorning_block`/`wmorning_size` OV keys — gate `month∈(11,12,1,2,3) & 870≤tod<930` (open20-pattern, season-conditional).
+
+**BAKE #41: wmorning_block default-ON (6/6 PASS)** — 10y +14,146.91 → **+15,883.29 (+1,736.38, 591→535t)** / era pre +6,540 (+779) post +9,343 (+957) dono-better / **worstDD −963.42 → −837.6 BETTER** / official EXACT UNCHANGED (0 triggers, pre+post verified) / sensitivity monotone (block +1,736 > s05 +856) / **4y audit 9-better-1-worse-0-same** (session-best; total +2,491.59). Baked 10y confirm 120/120 535t +15,883.29 EXACT-match screened caches (determinism), 0 errors. **Worst chunk flip: −844.10/dd −963.42 → +111.31/dd −1.71 POSITIVE.** New 10y ref: **535t +15,883.29** (era +6,540/+9,343, dd −837.6). Bakes 41 (37 active). Disable: `wmorning_block: false`. Staged: exp226_worstdd_forensic.json.
+
+**Seekh:** (1) UTC-tod gates DST-blind — season-conditional cell banao; (2) worst-dd driver trade-level nahi, CELL-level bridge (trade-targeting = anti-selection mirror #10); (3) season-intersection (month×tod) andha-guard-safe jab full cell flat ho.

@@ -1,0 +1,75 @@
+{
+ "round": "exp226 WORST-CHUNK-DD minute-forensic + B12 WMORNING (cause-ka-cause + 6/6 bake-bar PASS, BAKE #41)",
+ "request": "Worst chunk dd worst kyu hai — har ek 1 minute ka dekho, cause ka cause, fir bridge",
+ "worst_chunk_forensic": {
+  "worst5_by_dd_baked40": {
+   "2022-01-06": -963.42,
+   "2022-02-07": -840.65,
+   "2020-03-10": -837.6,
+   "2020-05-08": -793.31,
+   "2020-02-07": -715.62
+  },
+  "chunk_2022-01-06": {
+   "dd": -963.42,
+   "trades": 5,
+   "net": -844.1,
+   "trade_list": [
+    {"ts": "2022-01-07", "tod": 1245, "pnl": -1.71, "side": "put"},
+    {"ts": "2022-01-19", "tod": 1125, "pnl": 46.27, "side": "put", "orb": true},
+    {"ts": "2022-01-21", "tod": 890, "pnl": -247.01, "side": "put", "bs": 2},
+    {"ts": "2022-01-25", "tod": 890, "pnl": -720.7, "side": "put", "bs": -1, "pdchg": 0.427, "orb": true, "opbelow": true, "role": "DD-DRIVER"},
+    {"ts": "2022-02-03", "tod": 1010, "pnl": 79.05, "side": "put"}
+   ]
+  },
+  "dd_driver_minute_path_2022-01-25": {
+   "entry": "tod 890 UTC = 9:50 ET (EST winter), PUT @ ~428.5",
+   "context": "prev-day UP +0.43%; session open 14:30 UTC @ 433.06; 20-min knife-drop 433 -> 427.4; entry EXACTLY day-LOW zone ke bottom pe (14:50 bar o=429.91 l=428.38 c=428.54)",
+   "aftermath": "15:00 dip 427.40 (day low), phir V-bounce: 15:25 -> 432.52, 15:45 high 433.98, 18:30+ 434, 19:50 high 439.72 — PUT ne +11pt adverse rally ka FULL bounce ride kiya = -720.70",
+   "survived_gates": "tod 890 open20-window (810-830) se BAHAR; pdchg +0.43 < lateup tod>=1080; bs=-1 cell bsneg REJECTED earlier (official regime-flip)",
+   "exit_mechanism": "SmartExit standard stack (loss cap families B7 me DEAD prove hue — gap-through physics)"
+  },
+  "cause_ka_cause": {
+   "surface": "PUT entry din-ke-LOW pe early-morning knife-drop me",
+   "cause": "EST-winter me session open 14:30 UTC hota hai — baked open20 gate (UTC tod 810-830) sirf EDT-summer 9:30-9:50 ET catch karta hai; winter first-hour whipsaw UTC 870-930 me shift ho jata hai = gate structural BLINDspot",
+   "cause_ka_cause": "open20 pocket UTC-fixed-tod me define hua tha; DST season ke saath session-open UTC-tod shift (810 vs 870) hota hai — same whipsaw physics, do alag UTC windows",
+   "lesson": "time-of-day gates ko season-conditional banana padta hai jab tod UTC me hai"
+  }
+ },
+ "population_audit_e225_baked_meta_615t": {
+  "FULL_tod870-930_all_months": {"n": 138, "net": 502.24, "win_pct": 36, "andha_guard": "FULL-cell ~flat -> whole-tod block ANTI-SELECTION (2020-06-16 +1,412 inside)"},
+  "SUMMER_870-930": {"n": 82, "net": 2156.35, "win_pct": 39, "pre": 832.58, "post": 1323.77},
+  "WINTER_870-930_Nov-Mar": {"n": 56, "net": -1654.11, "win_pct": 30, "all_put": true, "pre": -757.31, "post": -896.8, "both_eras_negative": true},
+  "WINTER_870-890": {"n": 10, "net": -221.11},
+  "WINTER_890-930": {"n": 46, "net": -1433.0},
+  "winter_by_year": {"2016": -45.6, "2017": -0.6, "2018": -7.6, "2019": -108.1, "2020": -305.9, "2021": -289.5, "2022": -1134.3, "2023": -356.5, "2024": -263.4, "2025": -315.2, "2026": 1172.6},
+  "andha_guard_intersection": "winter-intersection 10/11 saal negative (sirf 2026 +1,173 — 2 winners +679/+481); tail-winners winter-cell me chhote (max +679) vs losses -2,814 gross"
+ },
+ "b12_surgery": {
+  "ov_keys": {"wmorning_block": "bool, BAKE #41 se default True", "wmorning_size": "float default 1.0", "gate": "ts.month in (11,12,1,2,3) and 870 <= tod < 930"},
+  "official_EXACT": "22t +5731.07 / 77.3% / -17.19 UNCHANGED (0 triggers) — pre aur post bake dono verified"
+ },
+ "b12_screens_vs_ref_591t_14146.91": {
+  "wm_block": {"trades": 535, "net": 15883.29, "delta": 1736.38, "era_pre": 6540, "era_post": 9343, "worstDD": -837.6},
+  "wm_s05": {"trades": 591, "net": 15003.0, "delta": 856.09, "era_pre": 6154, "era_post": 8849, "worstDD": -837.6}
+ },
+ "bakebar_scorecard_6_of_6": {
+  "rule1_10y_net_up": "PASS +1,736.38 (14,146.91 -> 15,883.29)",
+  "rule2_era_both_better": "PASS pre +779 / post +957",
+  "rule3_dd_not_worse": "PASS worstDD -963.42 -> -837.6 (BETTER by ~126)",
+  "rule4_official_non_worse": "PASS EXACT UNCHANGED (0 triggers)",
+  "rule5_sensitivity_monotone": "PASS block +1,736.38 > s05 +856.09",
+  "rule6_4y_chunk_audit": "PASS 9-better / 1-worse / 0-same (bar 6/10) — total delta +2,491.59, single worse chunk -459.70 (2026 winners chunk)"
+ },
+ "bake_41": {
+  "action": "WM_BLOCK default False -> True",
+  "post_bake_official": "22t +5731.07 / 77.3% / -17.19 EXACT",
+  "baked_10y_confirm_tag": "e226_baked41_base",
+  "new_10y_ref": "535t +15,883.29 (era +6,540 / +9,343, worstDD -837.6)",
+  "bakes_total": "41 (37 active)"
+ },
+ "seekh": [
+  "UTC-tod gates DST-blind hote hain — season-conditional cell banao jab tod UTC me ho (open20 ka winter mirror yahi tha)",
+  "worst-dd chunk ka driver akela trade hota hai par CELL-level population hi bridge doonga — trade-level targeting anti-selection mirror #10 hota",
+  "season-intersection targeting (month x tod) = andha-guard-safe jab full-tod cell ~flat ho"
+ ]
+}
