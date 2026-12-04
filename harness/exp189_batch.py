@@ -198,6 +198,7 @@ T67_SIZE = float(OV.get("t67_size", 1.0))
 # exp242 bars-friend: exp241f bars micro mean-reverting (49.04 cont, red pe 47.94);
 # jab engine signal None aur pichle 2 bars red -> CALL entry (reversion-friend). Default-off.
 BARSFRIEND = bool(OV.get("barsfriend", False))
+BARSFRIEND_SIZE = float(OV.get("barsfriend_size", 1.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -586,10 +587,12 @@ for bar in bars:
                     dd = dd2_probe
                     _rsilo_rec = True
                     entries_rsilo += 1
+        _bf_entry = False
         if dd is None and BARSFRIEND and len(window) >= 2:
             _fb1, _fb2 = window[-2], window[-1]
             if _fb1.close < _fb1.open and _fb2.close < _fb2.open:
                 dd = Direction.CALL
+                _bf_entry = True
                 entries_barsfriend += 1
         if dd and risk.can_enter():
             if blocked_now:
@@ -739,6 +742,8 @@ for bar in bars:
                 qty = max(1, int(qty * VIX_PUT_MULT))
             if NONBRKDN_SIZE != 1.0 and not _is_brkdn and qty > 0:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
+            if BARSFRIEND_SIZE != 1.0 and _bf_entry and qty > 0:
+                qty = max(1, int(qty * BARSFRIEND_SIZE))
             _open20 = bool(810 <= _hm < 830)
             if _open20 and OPEN20_BLOCK:
                 _rej(ts, "open20")

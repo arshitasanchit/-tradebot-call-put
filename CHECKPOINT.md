@@ -4437,3 +4437,13 @@ User: "bars ka hath pakad lo, dost bana lo." exp241f me bars ne kaha micro mean-
 - fC forensics: era pre +903.90 / post +135.39 (dono positive, post thin); 76/120 chunks better; LOO-min +751.77 (stable); edge fast-exits me (<18-bar +2,395 vs 18+ −1,356); TS-variants (6/8/10) sab worse — TS18 = family peak
 - VERDICT: FIRST positive standalone (andha-zero → +1,039) = bars-ki-ichchha follow karne ka real asymmetry. HONEST: +0.11/trade paper-model NO COSTS; post-era thin; engine-integration untested. NO BAKE. Next: bars_friend entry-source surgery (default-off) + full bake-bar + cost-reality.
 Staged: exp242_bars_friend.json + exp242_bars_friend.py. Baseline UNTOUCHED, 130 tests.
+
+## exp242b — BARS-FRIEND ENGINE-INTEGRATION (honest bake-bar) — NO BAKE (rules 2/3/4 FAIL), family CLOSED
+fC paper-signal (+1,039) ko engine me integrate kiya (BARSFRIEND OV default-off + BARSFRIEND_SIZE soft):
+- 10y: 20,726t **+28,821.55 (+10,709)** rule-1 PASS — par ye frequency-explosion hai
+- Era: pre +21,144 ✓ / post +7,678 ✗ WORSE (base +10,234) — rule-2 FAIL
+- dd: **−3,638.49** (base −793.31, 4.6x) — rule-3 FAIL
+- Official: 406t +4,551.52 (−1,260), dd −987.57 — rule-4 FAIL; soft-size 0.5/0.25 → +4,571/+4,339 = still worse (friend-trades khud current-regime me negative)
+- CAUSE-KA-CAUSE: paper-model +0.11/trade real spread/premium + confluence-exits + balance-path me survive nahi hua. Paper-signal ≠ engine-edge — rule-4 ka honest kaam.
+- Family CLOSED. Baseline UNTOUCHED: 22t +5,812.00/77.3%/−17.19; 10y 522t +18,112.26; bakes 44 (40 active); 130 tests.
+Staged: exp242b_barsfriend_engine.json. Surgery BARSFRIEND/BARSFRIEND_SIZE default-off EXACT-committed.
