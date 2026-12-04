@@ -84,6 +84,7 @@ RSILO_TP = float(_rsilo_tp_raw) if _rsilo_tp_raw else None
 RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
 LATEUP_SIZE = float(OV.get("lateup_size", 1.0))
 LATEUP_BLOCK = bool(OV.get("lateup_block", True))
+LOG_REJECT = bool(OV.get("log_reject", False))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:
@@ -449,6 +450,10 @@ entry_rsilo = False
 entries_rsilo = 0
 entries_lateup = 0
 entries_bsneg = 0
+REJECT_LOG = {}
+def _rej(ts, reason):
+    k = str((ts.hour * 60 + ts.minute) // 60) + "_" + reason
+    REJECT_LOG[k] = REJECT_LOG.get(k, 0) + 1
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
@@ -524,6 +529,7 @@ for bar in bars:
     else:
         blocked_now = (DD_GATE and dy in BLOCKED)
         if COOLDOWN and bar_i <= lock_until:
+            _rej(ts, "cooldown")
             continue
         pf, nf = fracs_for(bar.timestamp)
         s.breadth_pos_frac = pf
@@ -559,12 +565,15 @@ for bar in bars:
                     entries_rsilo += 1
         if dd and risk.can_enter():
             if blocked_now:
+                _rej(ts, "ddgate")
                 entries_on_blocked += 1
                 continue
             if GAPUP_BLOCK and dy in GAPUP_DAYS:
+                _rej(ts, "gapup")
                 entries_on_gapup += 1
                 continue
             if CRUSH_BLOCK and dy in CRUSH_DAYS:
+                _rej(ts, "crush")
                 entries_on_crush += 1
                 continue
             _bs_ge2 = False
@@ -573,23 +582,28 @@ for bar in bars:
                 _bs, _bs_ge2 = bookscore(dy, ts, bar, window)
                 _bs_val = _bs
                 if BOOKSCORE_BLOCK and _bs <= BS_BLOCK_TH:
+                    _rej(ts, "bs")
                     entries_on_bs += 1
                     continue
             if VIX_BLOCK and VIX_SPIKE.get(dy):
+                _rej(ts, "vix")
                 entries_on_vix += 1
                 continue
             if GEX_BLOCK in ("short", "long") and GEX_REGIME:
                 _pgx = GEX_REGIME["fn"](dy)
                 if _pgx is not None:
                     if GEX_BLOCK == "short" and _pgx < 0:
+                        _rej(ts, "gex")
                         entries_on_gex += 1
                         continue
                     if GEX_BLOCK == "long" and _pgx >= 0:
+                        _rej(ts, "gex")
                         entries_on_gex += 1
                         continue
             if GEX_EX_TH is not None and GEX_REGIME:
                 _pgx_e = GEX_REGIME["fn"](dy)
                 if _pgx_e is not None and _pgx_e < 0 and abs(_pgx_e) >= GEX_EX_TH:
+                    _rej(ts, "gex")
                     entries_on_gex += 1
                     continue
             _pdg = PDCHG.get(dy)
@@ -597,6 +611,7 @@ for bar in bars:
             if LOGTAIL_BLOCK:
                 _lr = LOGRET.get(dy)
                 if _lr is not None and _lr >= LOGTAIL_TH:
+                    _rej(ts, "logtail")
                     entries_on_logtail += 1
                     continue
             _t67_hit = False
@@ -611,6 +626,7 @@ for bar in bars:
                     if T67_SIZE != 1.0:
                         _t67_hit = True
                     else:
+                        _rej(ts, "t67")
                         entries_on_t67 += 1
                         continue
             if SANITY_BLOCK and window:
@@ -618,14 +634,17 @@ for bar in bars:
                 _dlo = min(b.low for b in window)
                 _dop = window[0].open
                 if _dop > 0 and (_dhi - _dlo) / _dop >= SANITY_TH:
+                    _rej(ts, "sanity")
                     entries_on_sanity += 1
                     continue
             if _is_upday:
                 if UPDAY_BLOCK:
+                    _rej(ts, "upday")
                     entries_on_upday += 1
                     continue
                 if UPDAY_ADAPT and len(upday_trade_pnls) >= UPDAY_ADAPT_K \
                         and sum(upday_trade_pnls[-UPDAY_ADAPT_K:]) < 0:
+                    _rej(ts, "upday")
                     entries_on_upday += 1
                     continue
             _is_brkdn = False
@@ -633,6 +652,7 @@ for bar in bars:
                 _l20 = BRKDN_LO20.get(dy)
                 _is_brkdn = bool(_l20 and bar.high <= _l20 * 1.0025)
                 if BRKDN_BLOCK and _is_brkdn:
+                    _rej(ts, "brkdn")
                     entries_on_brkdn += 1
                     continue
             _hm = ts.hour * 60 + ts.minute
@@ -642,6 +662,7 @@ for bar in bars:
             if _in_fade:
                 entries_in_fade += 1
                 if FADE_MODE == "block" or (FADE_MODE == "call_block" and dd.value == "call"):
+                    _rej(ts, "fade")
                     fade_blocked += 1
                     continue
             _wl = None
@@ -692,6 +713,7 @@ for bar in bars:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
             _lateup = bool(dd.value == "put" and (PDCHG.get(dy) or 0) > 0 and _hm >= 1080)
             if _lateup and LATEUP_BLOCK:
+                _rej(ts, "lateup")
                 entries_lateup += 1
                 continue
             if LATEUP_SIZE != 1.0 and _lateup and qty > 0:
@@ -717,6 +739,7 @@ for bar in bars:
                 qty = max(1, int(qty * NONCARRIER_ADAPT_SIZE))
                 entries_on_nc += 1
             if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
+                _rej(ts, "taken")
                 open_side = dd.value
                 entry_upday = _is_upday
                 entry_nc = _nc_tag
@@ -747,6 +770,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_bsneg=entries_bsneg)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
+if LOG_REJECT:
+    out["reject_log"] = REJECT_LOG
 print("EXP189R:" + json.dumps(out))
 ''' % dict(repo=REPO)
 
