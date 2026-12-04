@@ -19,7 +19,7 @@ os.makedirs(OUT, exist_ok=True)
 JOBS = [p for p in sorted(glob.glob("/tmp/era163_*.csv")) if "bj" not in p]
 
 WORKER = r'''
-import sys, os, json
+import sys, os, json, math
 sys.path.insert(0, %(repo)r)
 sys.path.insert(0, os.path.join(%(repo)r, 'harness'))
 from verify84b import bars, naive, fracs_for, EV_DAYS, load_vix_spikes
@@ -143,6 +143,53 @@ for _k in range(2, len(days_seq)):
     _c2 = day_stats[days_seq[_k - 2]].get("close")
     if _c1 and _c2:
         PDCHG[days_seq[_k]] = (_c1 / _c2 - 1.0) * 100.0
+
+# exp222 REBUILT definitions (originals pre-chat1 lost — pre-registered guesses,
+# default-off; older-chat-backup milne par original-compare hoga):
+# LOG_tail = prev-day LOG-return upper tail (blowoff) gate.
+LOGRET = {}
+for _k in range(2, len(days_seq)):
+    _c1 = day_stats[days_seq[_k - 1]].get("close")
+    _c2 = day_stats[days_seq[_k - 2]].get("close")
+    if _c1 and _c2:
+        LOGRET[days_seq[_k]] = math.log(_c1 / _c2)
+LOGTAIL_BLOCK = bool(OV.get("logtail_block", False))
+LOGTAIL_TH = float(OV.get("logtail_th", 0.03))
+# T6/T7 = consecutive falling-bars exhaustion trigger.
+T67_BLOCK = bool(OV.get("t67_block", False))
+T67_N = int(OV.get("t67_n", 6))
+# sanity = day-range gate (wild/broken day).
+SANITY_BLOCK = bool(OV.get("sanity_block", False))
+SANITY_TH = float(OV.get("sanity_th", 0.03))
+# exp222 GEX: prev-day EOD net-GEX regime gate (Kaggle dudesurfin chain,
+# VOL-GEX 2016-2023). Causal: day EOD value known next open. Uncovered days
+# (pre-2016/post-2023) = SKIP (None-pattern, exp221 rule).
+GEX_BLOCK = str(OV.get("gex_block", ""))
+GEX_REGIME = {}
+if GEX_BLOCK in ("short", "long"):
+    _gpath = os.environ.get("HARNESS_GEX_CSV", os.path.join(%(repo)r, "harness/data/exp222_daily_gex.csv"))
+    if os.path.exists(_gpath):
+        import bisect as _bis
+        _gdates, _gvals = [], []
+        with open(_gpath) as _gf:
+            _gf.readline()
+            for _gl in _gf:
+                _p = _gl.strip().split(",")
+                if len(_p) >= 3:
+                    _gdates.append(_p[0])
+                    _gvals.append(float(_p[1]))
+        from datetime import date as _date
+        def _prev_gex(dy):
+            _i = _bis.bisect_left(_gdates, dy)
+            if _i == 0:
+                return None
+            _pd = _gdates[_i - 1]
+            _y1, _m1, _d1 = int(dy[:4]), int(dy[5:7]), int(dy[8:10])
+            _y0, _m0, _d0 = int(_pd[:4]), int(_pd[5:7]), int(_pd[8:10])
+            if (_date(_y1, _m1, _d1) - _date(_y0, _m0, _d0)).days > 10:
+                return None
+            return _gvals[_i - 1]
+        GEX_REGIME = {"fn": _prev_gex}
 
 # exp194 EMOTION-BRIDGE: gap-up open day = GREEDGAP (nature194 Stage A:
 # next-6-bar -2.68bps, dono era negative). Gap causal: today open vs
@@ -333,6 +380,10 @@ entry_upday = False
 upday_trade_pnls = []
 last_trade_win = False
 entries_on_upday = 0
+entries_on_logtail = 0
+entries_on_t67 = 0
+entries_on_sanity = 0
+entries_on_gex = 0
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
@@ -405,8 +456,39 @@ for bar in bars:
             if VIX_BLOCK and VIX_SPIKE.get(dy):
                 entries_on_vix += 1
                 continue
+            if GEX_BLOCK in ("short", "long") and GEX_REGIME:
+                _pgx = GEX_REGIME["fn"](dy)
+                if _pgx is not None:
+                    if GEX_BLOCK == "short" and _pgx < 0:
+                        entries_on_gex += 1
+                        continue
+                    if GEX_BLOCK == "long" and _pgx >= 0:
+                        entries_on_gex += 1
+                        continue
             _pdg = PDCHG.get(dy)
             _is_upday = _pdg is not None and _pdg >= UPDAY_TH
+            if LOGTAIL_BLOCK:
+                _lr = LOGRET.get(dy)
+                if _lr is not None and _lr >= LOGTAIL_TH:
+                    entries_on_logtail += 1
+                    continue
+            if T67_BLOCK and len(window) >= T67_N:
+                _fall = 0
+                for _bi in range(len(window) - 1, 0, -1):
+                    if window[_bi].close < window[_bi - 1].close:
+                        _fall += 1
+                    else:
+                        break
+                if _fall >= T67_N:
+                    entries_on_t67 += 1
+                    continue
+            if SANITY_BLOCK and window:
+                _dhi = max(b.high for b in window)
+                _dlo = min(b.low for b in window)
+                _dop = window[0].open
+                if _dop > 0 and (_dhi - _dlo) / _dop >= SANITY_TH:
+                    entries_on_sanity += 1
+                    continue
             if _is_upday:
                 if UPDAY_BLOCK:
                     entries_on_upday += 1
@@ -464,7 +546,11 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_bs=entries_on_bs,
            entries_on_vix=entries_on_vix,
            entries_on_brkdn=entries_on_brkdn,
-           entries_on_upday=entries_on_upday)
+           entries_on_upday=entries_on_upday,
+           entries_on_logtail=entries_on_logtail,
+           entries_on_t67=entries_on_t67,
+           entries_on_sanity=entries_on_sanity,
+           entries_on_gex=entries_on_gex)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 print("EXP189R:" + json.dumps(out))
