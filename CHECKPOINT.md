@@ -4120,3 +4120,13 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 **BAKE #41: wmorning_block default-ON (6/6 PASS)** — 10y +14,146.91 → **+15,883.29 (+1,736.38, 591→535t)** / era pre +6,540 (+779) post +9,343 (+957) dono-better / **worstDD −963.42 → −837.6 BETTER** / official EXACT UNCHANGED (0 triggers, pre+post verified) / sensitivity monotone (block +1,736 > s05 +856) / **4y audit 9-better-1-worse-0-same** (session-best; total +2,491.59). Baked 10y confirm 120/120 535t +15,883.29 EXACT-match screened caches (determinism), 0 errors. **Worst chunk flip: −844.10/dd −963.42 → +111.31/dd −1.71 POSITIVE.** New 10y ref: **535t +15,883.29** (era +6,540/+9,343, dd −837.6). Bakes 41 (37 active). Disable: `wmorning_block: false`. Staged: exp226_worstdd_forensic.json.
 
 **Seekh:** (1) UTC-tod gates DST-blind — season-conditional cell banao; (2) worst-dd driver trade-level nahi, CELL-level bridge (trade-targeting = anti-selection mirror #10); (3) season-intersection (month×tod) andha-guard-safe jab full cell flat ho.
+
+## exp226 Part 2 — NEW worstDD (−837.6) forensic: cuts + cause-ka-cause + B13 crashfade (NO BAKE)
+
+**New worst chunk:** 2020-03-10 (dd −837.60, 3 trades). Driver = 2020-03-13 PUT −837.60 — entry 12:35 ET day AFTER −9.57% mega-crash (COVID rebound-fade; market +9.3% bounce continue kiya). Worst-2/3 drivers (2020-06-08 −547.8, 2022-02-23 −611.4) = late-day mild-down PUTs.
+
+**Invisible cuts mapped:** (1) open20 rejects = baked saves; (2) sizing-cascade MINIMAL — position_size capital-based, balance sirf affordability cap (risk.py:47-59); (3) chunk me 3 trades/21d = COVID cooldown/vol-gate structural suppression (opportunity cost, not bug); (4) micro-bleed 2020-03-23 −44.08.
+
+**Cause-ka-cause (crash-fade):** pdchg≤−3 & PUT cell = n=4/10y, **0/4 winners, −1,035, both-eras-negative**; parent pdchg −3..0 = +11,066 core carrier → edge monotone decay: mild-down fade gold, crash-fade 100% losers (regime boundary, anti-selection nahi). Late-day down-fade cell +3,996 POSITIVE → worst-2/3 = U1-tail inside carrier = **NO BRIDGE** (mirror #10).
+
+**B13 screens (base 535t +15,883.29):** cf_block 531t **+16,932.98 (+1,049.69)** era +7,395/+9,538 dono-better, worstDD **−793.31 better**, official EXACT, monotone (s05 +520.45). **Bake-bar: rules 1-5 PASS, rule-6 FAIL STRUCTURAL — c4y (Dec-2022+) me 0 triggers** → **NO BAKE, observe-list #2** (`crashfade_block` OV default-off). Honest caveat: bake#41 4y-audit base stale tha (bakes 39+40+wm combined measure hua, wm ke 24 triggers c4y me the — vacuous nahi, par isolated nahi); future audits base-refresh rule.

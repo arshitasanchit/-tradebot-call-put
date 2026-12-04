@@ -1,6 +1,6 @@
 {
  "round": "exp226 WORST-CHUNK-DD minute-forensic + B12 WMORNING (cause-ka-cause + 6/6 bake-bar PASS, BAKE #41)",
- "request": "Worst chunk dd worst kyu hai — har ek 1 minute ka dekho, cause ka cause, fir bridge",
+ "request": "Worst chunk dd worst kyu hai \u2014 har ek 1 minute ka dekho, cause ka cause, fir bridge",
  "worst_chunk_forensic": {
   "worst5_by_dd_baked40": {
    "2022-01-06": -963.42,
@@ -14,43 +14,130 @@
    "trades": 5,
    "net": -844.1,
    "trade_list": [
-    {"ts": "2022-01-07", "tod": 1245, "pnl": -1.71, "side": "put"},
-    {"ts": "2022-01-19", "tod": 1125, "pnl": 46.27, "side": "put", "orb": true},
-    {"ts": "2022-01-21", "tod": 890, "pnl": -247.01, "side": "put", "bs": 2},
-    {"ts": "2022-01-25", "tod": 890, "pnl": -720.7, "side": "put", "bs": -1, "pdchg": 0.427, "orb": true, "opbelow": true, "role": "DD-DRIVER"},
-    {"ts": "2022-02-03", "tod": 1010, "pnl": 79.05, "side": "put"}
+    {
+     "ts": "2022-01-07",
+     "tod": 1245,
+     "pnl": -1.71,
+     "side": "put"
+    },
+    {
+     "ts": "2022-01-19",
+     "tod": 1125,
+     "pnl": 46.27,
+     "side": "put",
+     "orb": true
+    },
+    {
+     "ts": "2022-01-21",
+     "tod": 890,
+     "pnl": -247.01,
+     "side": "put",
+     "bs": 2
+    },
+    {
+     "ts": "2022-01-25",
+     "tod": 890,
+     "pnl": -720.7,
+     "side": "put",
+     "bs": -1,
+     "pdchg": 0.427,
+     "orb": true,
+     "opbelow": true,
+     "role": "DD-DRIVER"
+    },
+    {
+     "ts": "2022-02-03",
+     "tod": 1010,
+     "pnl": 79.05,
+     "side": "put"
+    }
    ]
   },
   "dd_driver_minute_path_2022-01-25": {
    "entry": "tod 890 UTC = 9:50 ET (EST winter), PUT @ ~428.5",
    "context": "prev-day UP +0.43%; session open 14:30 UTC @ 433.06; 20-min knife-drop 433 -> 427.4; entry EXACTLY day-LOW zone ke bottom pe (14:50 bar o=429.91 l=428.38 c=428.54)",
-   "aftermath": "15:00 dip 427.40 (day low), phir V-bounce: 15:25 -> 432.52, 15:45 high 433.98, 18:30+ 434, 19:50 high 439.72 — PUT ne +11pt adverse rally ka FULL bounce ride kiya = -720.70",
+   "aftermath": "15:00 dip 427.40 (day low), phir V-bounce: 15:25 -> 432.52, 15:45 high 433.98, 18:30+ 434, 19:50 high 439.72 \u2014 PUT ne +11pt adverse rally ka FULL bounce ride kiya = -720.70",
    "survived_gates": "tod 890 open20-window (810-830) se BAHAR; pdchg +0.43 < lateup tod>=1080; bs=-1 cell bsneg REJECTED earlier (official regime-flip)",
-   "exit_mechanism": "SmartExit standard stack (loss cap families B7 me DEAD prove hue — gap-through physics)"
+   "exit_mechanism": "SmartExit standard stack (loss cap families B7 me DEAD prove hue \u2014 gap-through physics)"
   },
   "cause_ka_cause": {
    "surface": "PUT entry din-ke-LOW pe early-morning knife-drop me",
-   "cause": "EST-winter me session open 14:30 UTC hota hai — baked open20 gate (UTC tod 810-830) sirf EDT-summer 9:30-9:50 ET catch karta hai; winter first-hour whipsaw UTC 870-930 me shift ho jata hai = gate structural BLINDspot",
-   "cause_ka_cause": "open20 pocket UTC-fixed-tod me define hua tha; DST season ke saath session-open UTC-tod shift (810 vs 870) hota hai — same whipsaw physics, do alag UTC windows",
+   "cause": "EST-winter me session open 14:30 UTC hota hai \u2014 baked open20 gate (UTC tod 810-830) sirf EDT-summer 9:30-9:50 ET catch karta hai; winter first-hour whipsaw UTC 870-930 me shift ho jata hai = gate structural BLINDspot",
+   "cause_ka_cause": "open20 pocket UTC-fixed-tod me define hua tha; DST season ke saath session-open UTC-tod shift (810 vs 870) hota hai \u2014 same whipsaw physics, do alag UTC windows",
    "lesson": "time-of-day gates ko season-conditional banana padta hai jab tod UTC me hai"
   }
  },
  "population_audit_e225_baked_meta_615t": {
-  "FULL_tod870-930_all_months": {"n": 138, "net": 502.24, "win_pct": 36, "andha_guard": "FULL-cell ~flat -> whole-tod block ANTI-SELECTION (2020-06-16 +1,412 inside)"},
-  "SUMMER_870-930": {"n": 82, "net": 2156.35, "win_pct": 39, "pre": 832.58, "post": 1323.77},
-  "WINTER_870-930_Nov-Mar": {"n": 56, "net": -1654.11, "win_pct": 30, "all_put": true, "pre": -757.31, "post": -896.8, "both_eras_negative": true},
-  "WINTER_870-890": {"n": 10, "net": -221.11},
-  "WINTER_890-930": {"n": 46, "net": -1433.0},
-  "winter_by_year": {"2016": -45.6, "2017": -0.6, "2018": -7.6, "2019": -108.1, "2020": -305.9, "2021": -289.5, "2022": -1134.3, "2023": -356.5, "2024": -263.4, "2025": -315.2, "2026": 1172.6},
-  "andha_guard_intersection": "winter-intersection 10/11 saal negative (sirf 2026 +1,173 — 2 winners +679/+481); tail-winners winter-cell me chhote (max +679) vs losses -2,814 gross"
+  "FULL_tod870-930_all_months": {
+   "n": 138,
+   "net": 502.24,
+   "win_pct": 36,
+   "andha_guard": "FULL-cell ~flat -> whole-tod block ANTI-SELECTION (2020-06-16 +1,412 inside)"
+  },
+  "SUMMER_870-930": {
+   "n": 82,
+   "net": 2156.35,
+   "win_pct": 39,
+   "pre": 832.58,
+   "post": 1323.77
+  },
+  "WINTER_870-930_Nov-Mar": {
+   "n": 56,
+   "net": -1654.11,
+   "win_pct": 30,
+   "all_put": true,
+   "pre": -757.31,
+   "post": -896.8,
+   "both_eras_negative": true
+  },
+  "WINTER_870-890": {
+   "n": 10,
+   "net": -221.11
+  },
+  "WINTER_890-930": {
+   "n": 46,
+   "net": -1433.0
+  },
+  "winter_by_year": {
+   "2016": -45.6,
+   "2017": -0.6,
+   "2018": -7.6,
+   "2019": -108.1,
+   "2020": -305.9,
+   "2021": -289.5,
+   "2022": -1134.3,
+   "2023": -356.5,
+   "2024": -263.4,
+   "2025": -315.2,
+   "2026": 1172.6
+  },
+  "andha_guard_intersection": "winter-intersection 10/11 saal negative (sirf 2026 +1,173 \u2014 2 winners +679/+481); tail-winners winter-cell me chhote (max +679) vs losses -2,814 gross"
  },
  "b12_surgery": {
-  "ov_keys": {"wmorning_block": "bool, BAKE #41 se default True", "wmorning_size": "float default 1.0", "gate": "ts.month in (11,12,1,2,3) and 870 <= tod < 930"},
-  "official_EXACT": "22t +5731.07 / 77.3% / -17.19 UNCHANGED (0 triggers) — pre aur post bake dono verified"
+  "ov_keys": {
+   "wmorning_block": "bool, BAKE #41 se default True",
+   "wmorning_size": "float default 1.0",
+   "gate": "ts.month in (11,12,1,2,3) and 870 <= tod < 930"
+  },
+  "official_EXACT": "22t +5731.07 / 77.3% / -17.19 UNCHANGED (0 triggers) \u2014 pre aur post bake dono verified"
  },
  "b12_screens_vs_ref_591t_14146.91": {
-  "wm_block": {"trades": 535, "net": 15883.29, "delta": 1736.38, "era_pre": 6540, "era_post": 9343, "worstDD": -837.6},
-  "wm_s05": {"trades": 591, "net": 15003.0, "delta": 856.09, "era_pre": 6154, "era_post": 8849, "worstDD": -837.6}
+  "wm_block": {
+   "trades": 535,
+   "net": 15883.29,
+   "delta": 1736.38,
+   "era_pre": 6540,
+   "era_post": 9343,
+   "worstDD": -837.6
+  },
+  "wm_s05": {
+   "trades": 591,
+   "net": 15003.0,
+   "delta": 856.09,
+   "era_pre": 6154,
+   "era_post": 8849,
+   "worstDD": -837.6
+  }
  },
  "bakebar_scorecard_6_of_6": {
   "rule1_10y_net_up": "PASS +1,736.38 (14,146.91 -> 15,883.29)",
@@ -58,7 +145,7 @@
   "rule3_dd_not_worse": "PASS worstDD -963.42 -> -837.6 (BETTER by ~126)",
   "rule4_official_non_worse": "PASS EXACT UNCHANGED (0 triggers)",
   "rule5_sensitivity_monotone": "PASS block +1,736.38 > s05 +856.09",
-  "rule6_4y_chunk_audit": "PASS 9-better / 1-worse / 0-same (bar 6/10) — total delta +2,491.59, single worse chunk -459.70 (2026 winners chunk)"
+  "rule6_4y_chunk_audit": "PASS 9-better / 1-worse / 0-same (bar 6/10) \u2014 total delta +2,491.59, single worse chunk -459.70 (2026 winners chunk)"
  },
  "bake_41": {
   "action": "WM_BLOCK default False -> True",
@@ -68,8 +155,70 @@
   "bakes_total": "41 (37 active)"
  },
  "seekh": [
-  "UTC-tod gates DST-blind hote hain — season-conditional cell banao jab tod UTC me ho (open20 ka winter mirror yahi tha)",
-  "worst-dd chunk ka driver akela trade hota hai par CELL-level population hi bridge doonga — trade-level targeting anti-selection mirror #10 hota",
+  "UTC-tod gates DST-blind hote hain \u2014 season-conditional cell banao jab tod UTC me ho (open20 ka winter mirror yahi tha)",
+  "worst-dd chunk ka driver akela trade hota hai par CELL-level population hi bridge doonga \u2014 trade-level targeting anti-selection mirror #10 hota",
   "season-intersection targeting (month x tod) = andha-guard-safe jab full-tod cell ~flat ho"
- ]
+ ],
+ "part2_worstdd_after_bake41": {
+  "request": "worst dd ab bhi -837.6 \u2014 chote se chote cuts kahan hain (dikhte + invisible), cause ka cause, bridge",
+  "new_worst5_by_dd_baked41": {
+   "2020-03-10": -837.6,
+   "2020-05-08": -793.31,
+   "2022-02-07": -773.71,
+   "2020-02-07": -717.84,
+   "2021-09-08": -602.73
+  },
+  "chunk_2020-03-10_anatomy": {
+   "trades": 3,
+   "driver": "2020-03-13 PUT -837.60 \u2014 entry 12:35 ET day AFTER -9.57% mega-crash (COVID); opbelow; bs -1; tod 1115",
+   "context": "crash-rebound fade \u2014 market +9.3% bounce continue kiya, PUT died",
+   "invisible_cuts": {
+    "open20_rejects": "2 signals blocked (baked #40 saves \u2014 PnL unknowable)",
+    "sizing_cascade": "MINIMAL \u2014 position_size capital-based (risk_budget/stop_risk), balance sirf affordability cap karta hai (tradebot/risk.py:47-59)",
+    "signal_scarcity": "chunk me sirf 3 trades 21d me \u2014 COVID regime me cooldown/vol-gates ka structural suppression (opportunity cost, not a bug)",
+    "micro_bleed": "2020-03-23 -44.08 (crash-cell member #2)"
+   }
+  },
+  "cause_ka_cause_crashfade": {
+   "surface": "mega-crash ke agle din fade-PUT entry",
+   "cell": "pdchg<=-3 & PUT: n=4 in 10y, net -1,035, 0/4 WINNERS, both-eras-negative (2020-03-13 -837.6 / 2020-03-23 -44.1 / 2022-09-14 -120.1 / 2022-06-14 -33.2)",
+   "parent_andha_guard": "pdchg -3..0 (mild-down) = n=286 +11,066 = engine ka CORE carrier \u2014 edge monotone decay: -3..0 gold, crash par mrityu",
+   "crisis_harvester_check": "harvester edge -3..0 me zinda hai, crash-cell me NAHI \u2014 ye anti-selection nahi, regime-boundary hai"
+  },
+  "b13_crashfade_screens_vs_ref_535t_15883.29": {
+   "cf_block": {
+    "trades": 531,
+    "net": 16932.98,
+    "delta": 1049.69,
+    "era_pre": 7395,
+    "era_post": 9538,
+    "worstDD": -793.31
+   },
+   "cf_s05": {
+    "trades": 535,
+    "net": 16403.74,
+    "delta": 520.45,
+    "era_pre": 6985,
+    "era_post": 9419,
+    "worstDD": -793.31
+   },
+   "official": "EXACT 22t +5731.07 (0 triggers)"
+  },
+  "bakebar_verdict_crashfade": {
+   "rules_1_to_5": "PASS (net up / eras both better / dd better / official EXACT / monotone)",
+   "rule6_4y_audit": "FAIL STRUCTURAL \u2014 c4y window Dec-2022+ me 0 triggers (4 crash-cell trades sab window ke bahar: 2020 x2, 2022-06, 2022-09... note: c4y start Dec-2022 so 2022-06/09 bhi bahar) = 0-better/0-worse/10-same, bar 6/10-better unreachable (T7-pattern)",
+   "verdict": "NO BAKE \u2014 observe-list #2 (crashfade_block OV key default-off available)"
+  },
+  "late_down_fade_check_worst23": {
+   "drivers": "2020-06-08 -547.8 (pdchg -0.29, tod1185) / 2022-02-23 -611.4 (pdchg -0.65, tod1245)",
+   "cell_LATE_and_pdchg<0": "n=84 +3,996 POSITIVE both eras (pre +922 / post +3,074) = U1-tail inside CARRIER",
+   "verdict": "NO BRIDGE \u2014 block = anti-selection mirror #10 (crisis-harvester physics)"
+  },
+  "audit_caveat_honest": "bake #41 ke 4y audit me base stale tha (e221d_c4y_base pre-bake#39) \u2014 audit ne bakes 39+40+wm combined measure kiya (wm ke 24 triggers c4y me the, to vacuous nahi), par isolated-wm-effect nahi. Future audits: base refresh rule.",
+  "seekh_part2": [
+   "worstDD ek nahi \u2014 family stack hai: crash-fade (n=4 0/4) + carrier-internal U1 tails (late-day) + structural signal-scarcity (COVID)",
+   "crash-cell = regime boundary: mild-down fade gold (+11k), crash fade 100% losers \u2014 threshold -3 pe edge mrityu hoti hai",
+   "invisible cuts: rejects=saves, sizing-cascade minimal, scarcity=regime \u2014 sirf crash-cell bridgeable, wo bhi density-bar se observe-list pe"
+  ]
+ }
 }
