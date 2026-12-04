@@ -3880,3 +3880,8 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
   4. Session end / user-ruko → chahe ADHOORA ho: `[mid-round] WIP` commit + push + STATE.json `next_action` me EXACT resume-point
 - Mid-round commits `[mid-round]` prefix se — history clean; round-close final commit wahi poora data-curve wala. Commit SASTA hai, kaam-dobara-karna MEHNGA hai — "end me ek saath commit kar lunga" = exp221-bridge wali galti, kabhi nahi.
 - Resume proof: naya session mid-round commit se uthega — bootstrap + STATE + staged JSONs se zero kaam dobara nahi.
+
+## ZERO-LOSS IMPORT RULE (FIXED, 4-item unimportable-ledger ke baad — AGENTS.md #1c + RESTORE.md G)
+- **Usool:** har session-start + round-close par IMPORT SWEEP (5 sawaal): naya aaya = ya repo-durable, ya UNIMPORTABLE LEDGER me tracked — teesra koi state nahi. (1) uploads session-ephemeral → dataset/book aate hi RAW repo me copy (books/, harness/data/, >80MB gzip); (2) fetch → RAW bytes turant commit, sirf derived nahi (DATA DUTY ab raw-level); (3) /tmp inventory → dobara-kaam-aane-wala commit, discard bhi ledger line me; (4) scripts+results har round commit (pre-harness exp1-81 era ka bhukar kabhi nahi); (5) jo import NAHI ho sakta → RESTORE.md G-ledger me KYA/KYUN/RECOVERY/OWNER, entry user-close ke bina khuli rahegi.
+- **Seedha trigger:** exp221-bridge loss (surgery sirf /tmp) + 4-item ledger (/tmp exp188 copies, Alpaca raw bytes, purane transcript datasets, exp1-81 micro-records) — sab ka common root: "baad me commit kar lunga" + ephemeral-storage pe raw rehna.
+- **Ledger initial state:** RESTORE.md G me 4 entries (3 OPEN with recovery-path, 1 CLOSED-AS-IMPOSSIBLE with exp180 proof) + 13-area crosscheck verdict: koi aur un-imported item nahi.

@@ -64,6 +64,39 @@ thi, session end = poora surgery lost, waise bhi look-ahead-redo tha).
 - Resume proof: naya session mid-round commit se uthega — bootstrap +
   STATE + staged JSONs se zero kaam dobara nahi.
 
+## 1c. ZERO-LOSS IMPORT RULE (koi information/data/script lost na rahe — exp221-bridge + 4-item ledger ke baad FIXED)
+
+Har session-START aur har ROUND-CLOSE par ek **IMPORT SWEEP** (5 sawaal,
+5 min): jo bhi naya aaya, wo ya to repo-durable hoga ya RESTORE.md ke
+UNIMPORTABLE LEDGER me likha hoga — **teeesra koi state nahi.**
+
+1. **Naye uploads** (`/mnt/vibefs/uploads/`) — kya attach hua? Upload area
+   SESSION-EPHEMERAL hai (session end = file gone). Dataset/book/transcript
+   aate hi RAW repo me copy karo: `books/` (PDF/txt), `harness/data/`
+   (JSON, >80MB gzip) — verdict ke saath-saath RAW bhi durable. "Pehle scan
+   kar lunga, copy baad me" = exp221-bridge wali galti.
+2. **Naya fetch / derived data** — RAW bytes turant `harness/data/` commit
+   (sirf derived/trimmed/processed NAHI — original bytes bhi; DATA DUTY ab
+   raw-level par). Derived data bina raw ke dobara ban sakta hai, raw bina
+   commit ke NAHI.
+3. **/tmp inventory** — round me /tmp me kya bana? Jo dobara kaam aayega
+   (results JSON, helper scripts, merged outputs) wo `harness/data/` ya
+   `harness/` me commit. Jo sirf /tmp-worthy hai wo bhi ledger me ek line
+   me likho (kya, kyun discard).
+4. **Scripts har round me committed?** — pre-harness era (exp1-81) ka
+   bhukar kabhi nahi: scripts /tmp me rehte the, git-squash + wipe = gone.
+   Ab har round ka script + results JSON round-close me commit MANDATORY.
+5. **Jo import NAHI ho sakta** (user-side data, paid feed, wiped bytes) →
+   RESTORE.md **G. UNIMPORTABLE LEDGER** me entry: KYA / KYUN nahi /
+   RECOVERY-path / OWNER (user ya agent). Har entry ke saath action-plan
+   likha hona chahiye — ledger kabhi khali-wali excuse nahi, tracked backlog
+   hai. Ledger entry tabhi close hogi jab item import ho jaye ya user
+   explicitly close kare.
+
+**Session-end/"ruko" par bhi sweep** (MID-ROUND BACKUP #4 ke saath) —
+uploads + /tmp usi mar jaate hain. Sweep ka jawab hamesha Sachchai se:
+"kuch reh gaya?" — AGAR bacha hai to ledger me hai, warna EMPTY likho.
+
 ## 2. OFFICIAL BAKE BAR (naye concept par — CHECKPOINT.md me full text)
 
 9 steps, koi skip nahi: scan full official stack par (n/WR/net/avg + pnl

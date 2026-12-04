@@ -81,6 +81,12 @@
    "rule": "Round ke andar ka kaam bhi GitHub-durable ho \u2014 sirf /tmp staged nahi. 4 trigger points par chhota commit + full-URL push master: (1) surgery + EXACT verify pass, (2) har staged results JSON ko harness/data/ me copy karke, (3) har milestone decision (bar pass/fail, bake/no-bake, CORE milna), (4) session end/user-ruko par [mid-round] WIP commit + STATE.json next_action me exact resume-point. Mid-round commits [mid-round] prefix se; round-close final commit poora data-curve wala.",
    "evidence": "exp221-bridge: worker surgery (log_meta/pdchg/upday_block gates) + meta separator-study + honest-path sirf /tmp me thi, session end = sab lost. Ek bhi commit hota to resume zero-cost hota. Look-ahead bug waise bhi redo mangta tha, par evidence loss hua.",
    "added_after_exp": 221
+  },
+  {
+   "name": "ZERO-LOSS IMPORT RULE (FIXED, 4-item ledger ke baad; AGENTS.md #1c + RESTORE.md G)",
+   "rule": "Har session-start + round-close par IMPORT SWEEP: naya aaya = repo-durable ya UNIMPORTABLE LEDGER (RESTORE.md G) me tracked \u2014 teesra state nahi. (1) uploads session-ephemeral \u2192 dataset RAW aate hi books/ ya harness/data/ me copy; (2) fetch \u2192 RAW bytes turant commit (sirf derived nahi); (3) /tmp inventory \u2192 reusable commit, discard bhi ledger-line; (4) scripts+results har round commit; (5) non-importable \u2192 G-ledger me KYA/KYUN/RECOVERY/OWNER, user-close tak khuli.",
+   "evidence": "exp221-bridge (surgery sirf /tmp) + 4-item ledger (/tmp exp188 copies, Alpaca raw bytes, transcript datasets re-attach, exp1-81 micro-records) \u2014 common root: 'baad me commit kar lunga' + ephemeral storage pe raw.",
+   "added_after_exp": 221
   }
  ],
  "note_exp178": "exp178 RETRO AUDIT: old-chat fail-lines bucketized (457 lines: dd-explosion-thin-edge 30, inverted 21, already-optimal 10, data-NA 9, knife-edge 7, no-edge 5; config 82 REJECT blocks authoritative). 2 un-applied inverted seekhs screened: INV-A Stoch%K>80 FAIL (+4994.22, 12th WR-boost-blows-dd), INV-B Bollinger%B>1 official passer (+5678.58 dd same) par 10y 120-chunk boosted 0 = effect NA -> NO BAKE (11th chhota-delta-noise). Bonus: current baseline 10y +3693.08 (823t, pre2022 -449/post2022 +4142) = exp174 bake re-confirmed.",

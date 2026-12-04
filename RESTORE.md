@@ -101,6 +101,24 @@ Sandbox reset(s) me ye gaye aur inka kya hua:
    6. `pytest` (110 pass chahiye) → 7. 10y backtest pending → 8. normal
    rounds (naya concept → OFFICIAL BAKE BAR).
 
+## G. UNIMPORTABLE LEDGER (ZERO-LOSS IMPORT RULE — AGENTS.md #1c; abhi jo import NAHI hua, kyun, kaise hoga)
+
+Har entry: KYA / KYUN nahi import hua / RECOVERY-path / OWNER. Entry tabhi
+close hogi jab item import ho jaye ya user explicitly close kare.
+
+| # | Kya | Kyun nahi import hua | Recovery-path | Owner | Status |
+|---|---|---|---|---|---|
+| 1 | /tmp/exp188 DXY/OIL/GOLD/TNX 10y copies + /tmp/spy_iv_history.csv | /tmp session-ephemeral hai — session end par wipe; raw copies kabhi commit nahi hue (sirf repo-me-source wale files commit hue) | Source data repo me hai (fred_dxy.csv, fred_wti.csv, vix_10y_chg.json.gz) — GOLD/TNX/IV refetch scripts documented (harness/exp188_dataunlock.py pattern, /tmp/fetch_iv4.py pattern) | agent (refetch jab gold/IV study khule) | OPEN (low priority — VIX/DXY/oil probed, verdicts committed) |
+| 2 | Original Alpaca raw bytes: Sep 2-3 zero-trade din + Nov 27 partial | Fetch-time par DATA-DUTY-raw rule nahi tha — sirf trimmed CANONICAL commit hua | Engine-equivalent canonical repo me (4505 bars); zero-trade din engine par zero asar (documented A1); naya raw fetch = A2 keys | user (keys) → agent | OPEN (cosmetic — engine-equivalent verified EXACT) |
+| 3 | Purane transcript datasets: Neeraj Joshi 11MB (1231), Graystone 1098, 5-channel 1909, nq_cam 79 | Upload area session-ephemeral; us waqt raw files repo me copy nahi hui (sirf scan verdicts commit hue) | Verdicts + family-maps committed (exp153-155, exp158, exp160-162); repeat-scan chahiye to user dobara attach karega — raw size ~30MB total, aate hi books/harness/data me archive hoga (ab rule #1 ke hisaab se) | user (re-attach) | OPEN (verdicts final — re-attach sirf re-scan ke liye) |
+| 4 | exp1-81 micro-records (per-trade curl-level detail, /tmp scripts) | Pre-harness era: scripts /tmp me rehte the; git history exp111/112 pe squash | Har round ka data-curve COMMIT MESSAGES me; patterns verify84b.py + scan_template.py me preserved; exp180 ne P1 (exp1-45) family-level 100% map kiya — micro-granularity ki kami hai, knowledge ki nahi | NONE (physically gone — documented, recover nahi hoga) | CLOSED-AS-IMPOSSIBLE (family-level coverage 100%, exp180 proof) |
+
+**Sweep-status (har session/round ke end me update):** is ledger ke alawa
+koi un-imported item NAHI hai (13-area crosscheck: 2 chats, AGENTS,
+CHECKPOINT, JOURNEY, RESTORE, README, harness/README, STATE all-fields,
+config, harness/ scripts+data, books/, git+tests — sab imported). Naya
+session aaye to pehla kaam: ye table refresh + uploads check.
+
 ---
 *Ye file har round ke baad update hoti hai agar koi naya gap khule ya band
 ho. Imaandari rule: "kuch reh gaya?" ka jawab yahan se aata hai.*
