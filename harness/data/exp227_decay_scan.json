@@ -1,0 +1,123 @@
+{
+ "round": "exp227 decay-scan lens (blind-spot meta-bridge)",
+ "parent": {
+  "n": 615,
+  "net": 13191.29,
+  "win_pct": 36.6,
+  "pre_net": 5611.7,
+  "pre_n": 312,
+  "post_net": 7579.59,
+  "post_n": 303,
+  "both_eras_negative": false
+ },
+ "death_cells": [
+  {
+   "n": 3,
+   "net": -1001.77,
+   "win_pct": 0.0,
+   "pre_net": -881.68,
+   "pre_n": 2,
+   "post_net": -120.09,
+   "post_n": 1,
+   "both_eras_negative": true,
+   "var": "pdchg",
+   "op": "<=",
+   "threshold": -4
+  },
+  {
+   "n": 4,
+   "net": -1034.99,
+   "win_pct": 0.0,
+   "pre_net": -881.68,
+   "pre_n": 2,
+   "post_net": -153.31,
+   "post_n": 2,
+   "both_eras_negative": true,
+   "var": "pdchg",
+   "op": "<=",
+   "threshold": -3
+  },
+  {
+   "n": 15,
+   "net": -849.86,
+   "win_pct": 40.0,
+   "pre_net": -9.17,
+   "pre_n": 8,
+   "post_net": -840.69,
+   "post_n": 7,
+   "both_eras_negative": true,
+   "var": "pdchg",
+   "op": ">=",
+   "threshold": 2
+  },
+  {
+   "n": 128,
+   "net": -4278.68,
+   "win_pct": 24.2,
+   "pre_net": -1648.16,
+   "pre_n": 63,
+   "post_net": -2630.52,
+   "post_n": 65,
+   "both_eras_negative": true,
+   "var": "bs",
+   "op": "<=",
+   "threshold": -1
+  },
+  {
+   "n": 314,
+   "net": -4131.29,
+   "win_pct": 30.6,
+   "pre_net": -2480.51,
+   "pre_n": 165,
+   "post_net": -1650.78,
+   "post_n": 149,
+   "both_eras_negative": true,
+   "var": "bs",
+   "op": "<=",
+   "threshold": 0
+  }
+ ],
+ "covered_by_existing_gates": {
+  "pdchg<=-3 (crashfade)": "observe-list #2 (n=4, 0/4, screens +1,049 \u2014 density bar structural fail)",
+  "tod 870-930 winter (wm)": "BAKED #41",
+  "tod 810-830 summer (open20)": "BAKED #40",
+  "pdchg>0 late-day (lateup)": "BAKED #39"
+ },
+ "rule": "har future anatomy round me standard lens; bake-bar seekh #7",
+ "first_catch_new_cell": {
+  "cell": "pdchg>=+2 & PUT & early-day (tod<1080)",
+  "n": 15,
+  "net": -849.86,
+  "win_pct": 40.0,
+  "era": "pre -9.17 (flat) / post -840.69 \u2014 RECENT-regime concentrated",
+  "andha_guard": "parent pdchg 0..+2 = n=252 +1,536.67 POSITIVE -> intersection-only valid",
+  "overlap_existing_gates": "2 trades (tod 810-830) already blocked by bake #40; lateup n/a (sab tod<1080); residual ~13 trades ~-680",
+  "density": "c4y (Dec-2022+) me ~0-1 triggers -> bake-bar rule-6 structurally unreachable (T7/crashfade-pattern)",
+  "verdict": "observe-list #3 candidate \u2014 surgery nahi (kabhi bake nahi pass hoga), live-watch: strong up-day (>+2%) ke agle din early-morning PUT = danger zone post-2022",
+  "worst_members": [
+   [
+    "2022-05-16",
+    -403.3
+   ],
+   [
+    "2022-10-05",
+    -270.0
+   ],
+   [
+    "2020-04-23",
+    -214.7
+   ],
+   [
+    "2022-11-11",
+    -196.8
+   ]
+  ]
+ },
+ "known_cells_reflagged": {
+  "bs<=-1": "KNOWN \u2014 bsneg family, official regime-flip se REJECTED (4t -583); scan re-flags par bridge closed",
+  "bs<=0": "subset-superset of bsneg, same fate",
+  "pdchg<=-3": "crashfade \u2014 observe-list #2 (exp226 Part 2)",
+  "tod-cells": "wm/open20/lateup sab baked (#39/#40/#41)"
+ },
+ "bridge_purpose": "lens permanent: har anatomy round me decay-scan standard; count-weighted audits rare death-cells dilute karte hain, ye threshold-sweep unhe expose karta hai"
+}

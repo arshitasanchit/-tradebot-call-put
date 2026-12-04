@@ -4130,3 +4130,13 @@ Har bada scan jo >10 min lage wo MANDATORY todo me: (1) sabse chhote resume-safe
 **Cause-ka-cause (crash-fade):** pdchg≤−3 & PUT cell = n=4/10y, **0/4 winners, −1,035, both-eras-negative**; parent pdchg −3..0 = +11,066 core carrier → edge monotone decay: mild-down fade gold, crash-fade 100% losers (regime boundary, anti-selection nahi). Late-day down-fade cell +3,996 POSITIVE → worst-2/3 = U1-tail inside carrier = **NO BRIDGE** (mirror #10).
 
 **B13 screens (base 535t +15,883.29):** cf_block 531t **+16,932.98 (+1,049.69)** era +7,395/+9,538 dono-better, worstDD **−793.31 better**, official EXACT, monotone (s05 +520.45). **Bake-bar: rules 1-5 PASS, rule-6 FAIL STRUCTURAL — c4y (Dec-2022+) me 0 triggers** → **NO BAKE, observe-list #2** (`crashfade_block` OV default-off). Honest caveat: bake#41 4y-audit base stale tha (bakes 39+40+wm combined measure hua, wm ke 24 triggers c4y me the — vacuous nahi, par isolated nahi); future audits base-refresh rule.
+
+## exp227 — DECAY-SCAN LENS (blind-spot META-BRIDGE)
+
+**Cause-ka-cause recap:** blind spot ka cause binary-pdchg design + count-weighted audits (n=4 cell 286-carrier me dooba) + harvester prior ("extreme = profit") ne dekhna hi block kiya. **Bridge = lens permanent karna, cell ka gate nahi.**
+
+**Tool:** `harness/exp227_decay_scan.py` — trade-log variables (pdchg/bs/tod/hour) pe threshold sweep (≤t, ≥t), flag = both-eras-negative + win-collapse, min-n=3. Staged: `exp227_decay_scan.json`.
+
+**Pehla scan (615t):** 5 death-cells nikle — bs≤−1/bs≤0 (KNOWN bsneg family, official-rejected, closed), pdchg≤−3/−4 (crashfade, observe #2), aur **NAYA: pdchg≥+2 & PUT & early-day: n=15, −849.86, dono-eras-negative, post-concentrated (−840.69 post)**. Parent 0..+2 = +1,536 positive → intersection-only. 2 members bake #40 se already blocked; c4y me ~0-1 triggers → rule-6 structurally unreachable → **surgery NAHI, observe-list #3** (live-watch: >+2% up-day ke agle din early PUT post-2022 = danger).
+
+**Seekh #7 (bake-bar formal):** har continuous variable pe threshold-decay scan ab standard lens — edge kahan maut marti hai ye variable-axis pe check hota hai, population-percentage pe nahi. Count-weighted lens rare cells dilute karta hai; dd/threshold-scan = tail-weighted lenses.
