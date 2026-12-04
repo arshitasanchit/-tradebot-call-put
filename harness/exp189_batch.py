@@ -93,6 +93,8 @@ CRASHFADE_BLOCK = bool(OV.get("crashfade_block", True))
 CRASHFADE_SIZE = float(OV.get("crashfade_size", 1.0))
 UPGAP_BLOCK = bool(OV.get("upgap_block", True))
 UPGAP_SIZE = float(OV.get("upgap_size", 1.0))
+ANDHA_BLOCK = bool(OV.get("andha_block", False))
+ANDHA_SIZE = float(OV.get("andha_size", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
 S2 = None
 if RSILO_ON:
@@ -462,6 +464,7 @@ entries_open20 = 0
 entries_wm = 0
 entries_crashfade = 0
 entries_upgap = 0
+entries_andha = 0
 REJECT_LOG = {}
 def _rej(ts, reason):
     k = str((ts.hour * 60 + ts.minute) // 60) + "_" + reason
@@ -755,6 +758,14 @@ for bar in bars:
             if UPGAP_SIZE != 1.0 and _upgap and qty > 0:
                 qty = max(1, int(qty * UPGAP_SIZE))
                 entries_upgap += 1
+            _andha = bool(dd.value == "put" and (_hm // 60) == 18)
+            if _andha and ANDHA_BLOCK:
+                _rej(ts, "andha")
+                entries_andha += 1
+                continue
+            if ANDHA_SIZE != 1.0 and _andha and qty > 0:
+                qty = max(1, int(qty * ANDHA_SIZE))
+                entries_andha += 1
             _lateup = bool(dd.value == "put" and (PDCHG.get(dy) or 0) > 0 and _hm >= 1080)
             if _lateup and LATEUP_BLOCK:
                 _rej(ts, "lateup")
@@ -815,7 +826,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_open20=entries_open20,
            entries_wm=entries_wm,
            entries_crashfade=entries_crashfade,
-           entries_upgap=entries_upgap)
+           entries_upgap=entries_upgap,
+           entries_andha=entries_andha)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 if LOG_REJECT:
