@@ -360,8 +360,8 @@ CRUSH_BLOCK = bool(OV.get("iv_crush_block", False))
 # exp272 BS-TP BRIDGE: bookscore-conditional TP (exp270 tp15ts18 fail-bridge, exp271 forensics:
 # changed trades bs>=+1 -> -1,661.8 / bs<=0 -> +1,061.7). TP15 sirf bs<=th entries pe, baaki TP9.
 # Default-off = EXACT-safe. Causal: bookscore entry-se-pehle compute hota hai (BAKE #38 path).
-BS_TP_BRIDGE = bool(OV.get("bs_tp_bridge", False))
-BS_TP_BRIDGE_TH = float(OV.get("bs_tp_bridge_th", 0.0))
+BS_TP_BRIDGE = bool(OV.get("bs_tp_bridge", True))
+BS_TP_BRIDGE_TH = float(OV.get("bs_tp_bridge_th", 1.0))
 BS_TP_BRIDGE_TP = float(OV.get("bs_tp_bridge_tp", 15.0))
 _cur_bs_bridge = {"bs": None}
 

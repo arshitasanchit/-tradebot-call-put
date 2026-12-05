@@ -4874,3 +4874,16 @@ Staged: exp272_bsbridge_results.json (harness/data/).
 - VTS keys EXACT-safe documented (vts_ref/vts_k/vts_cap) — dd-sensitive future regime ke liye.
 - Baseline UNTOUCHED: 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests.
 Staged: exp273_vts_results.json (harness/data/).
+
+## exp274 BAKE #46 — BS-TP BRIDGE bsp1 (bookscore<=+1 -> TP 15%) DEFAULT-ON — user-approved 'kardo bake'
+- Chain: exp272 surgery + no-bake (monster-fragility) -> user 'fail kyu, cause ka cause' -> PART-2 COMPLETE-UNIVERSE forensics (2 forensic bugs fix: same-day trade dict-key collisions 1,949 keys vs 2,927 trades overwritten + 14-chunk tp15-sample cancel-chunks miss) -> rebuilt 120-chunk x 2-config x 2-candidate trade-log universe -> reconciliation EXACT (bs0 sum +899.49 == run; bsp1 +2,087.31 == run).
+- CORRECTIONS from complete universe: bs=1 bucket actually +1,236 (n=7, sample ne -708 bola tha); bs0 ka 2026 artifact -272 -> trade-level -9.5; bsp1 designed population n=15, top1-share 29% (monster-lump myth gira), jackknife 0/15 negative cells, per-year 6-2, eras pre +1,632 post +456 dono positive, 4y audit +518.42 PASS, th-curve all-positive (-1:+243 / 0:+899 / 1:+2,087 / 2:+516).
+- Bake-bar: 10/11 PASS with 3 marginal flags DISCLOSED to user (official dd -3.28 marginally worse; top1 29% structural-but-small; 2026 designed -519 residual). User approved: 'kardo bake'.
+- BAKE FLIP (exp274, this commit): worker defaults BS_TP_BRIDGE False->True, BS_TP_BRIDGE_TH 0.0->1.0 (bs_tp_bridge_tp=15.0 already). Mechanism: buy_option pe bookscore<=+1 positions ko tp_pct_override=15 — high-bs (late-PUT continuation-chase) dinon pe wider TP.
+- VERIFICATION (all EXACT): NEWBASE official 70t +6,187.57 / 55.7% / dd -217.69 to-the-cent | disable-switch {'bs_tp_bridge': false} -> 70t +5,958.13 / dd -214.41 (OLD-OFF_B46) | 10y fresh tag base10_b46: 120/120, 2,927t +22,620.02 (pre +9,985 / post +12,635, worstDD -938.5, errors 0) | tests 130 PASS.
+- TRADES before/after (user question): OFFICIAL 70t -> 70t, 10Y 2,927t -> 2,927t — bridge exit-side only, entries untouched, sirf exits (TP 10->15 on bs<=+1 subset) change hue.
+- NET before/after: official +5,958.13 -> +6,187.57 (+229.44); 10y +20,532.72 -> +22,620.02 (+2,087.30).
+- Purana baseline reproduce via disable switch documented (STATE authoritative_verifier + legacy_note); stale 10y cache tags (base10/bs0/bsp1) note kiye — fresh authoritative tag base10_b46.
+- 🎯 SEEKH: BRIDGE-DEATH PATTERN ka PEHLA SURVIVOR — exit-side separator (bookscore) genuine tha, monster-lump sample-artifact tha (forensic bugs); complete-universe + index-wise reconciliation forensic discipline ka payooff. exp262/269 inverted-signal seekh ab engine me BAKED.
+- Baseline NEW: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (2,927t); 130 tests; bakes 46 (45 active).
+Staged: exp274_bake_attempt.json, exp274_part2_fulluniverse.json (harness/data/).
