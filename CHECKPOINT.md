@@ -4728,3 +4728,11 @@ Staged: exp256b_ddbridge.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.
 - Real-life ₹100k/10y (exp257): combo ₹3,05,330 (+205%) — sabse bada real number.
 - OV keys live for tuning: m15_on/m15_size/m15_side/m15_clean/m15_ddpause/m15_max/m15_k/m15_timeout. Legacy-baseline reproduce: {"m15_on":0}.
 - 130 tests ✅. Pehla EXTERNAL claim (zenchartism) jo bake hua — selection-layer discipline ke saath (guards+cooldown+day-cap applied).
+
+## exp258 m15-MANAGER (VIX-governor) — user-asked "manager jo kamzoriyan pakde" — 2025 session
+- Surgery: OV m15_vixmin default-off; prev-day FRED VIXCLS causal gate (known at open) on module entries. EXACT-BAKED PASS (70t +5,958.13 — bake untouched).
+- Official: vix15 62t +5,895.50 (−62.63 ❌) / vix18 40t +5,895.69 (−62.44 ❌) / vix22 31t +5,842.13 (−116 ❌) — r1 fail teeno pe.
+- 10y vix18: 1,586t +19,613.32 (−919.40 vs baked +20,532.72), eras pre +8,139 / post +11,474 dono WORSE; worstDD UNCHANGED −938.5.
+- CAUSE-KA-CAUSE (round ka gold): 1,341 module trades kaate gaye, net phir bhi gira — VIX-low calm days = module ke PROFIT days (93.8%-spot wale clean retrace setups calm me milte hain). Aur worst-dd chunk ENGINE-OWN hai — module-side koi bhi manager (equity/vix/rolling) us chunk ko chhua hi nahi sakta.
+- MANAGER-FAMILY 4/4 measured-dead: ddpause-equity, K2P-adapt-thermometer, rolling-pause, vix-governor. Baked s05 = config-space ka measured OPTIMUM. Kamzoriyan trade-offs hain, cure nahi.
+Staged: exp258_manager_vix.json. Baseline (baked) UNTOUCHED: 70t +5,958.13 / 55.7% / −214.41; 10y +20,532.72; 130 tests.
