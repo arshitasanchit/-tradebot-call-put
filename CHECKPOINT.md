@@ -4826,3 +4826,12 @@ Staged: exp267_tl_choch_fvg_audit.json (+2 evidence JSONs + scan267_tl_choch_fvg
 - 🎯 SEEKH — MECHANISM-VS-MECHANISM test: structural-pass + premium-zero claim ko engine ke against paison me khada karo — difference khud bolta hai (264x). Compounding me era-mix matter: post-2022 ne 2/3rd growth diya.
 - Imaandari: real broker orders sandbox se nahi — 'real money environment' = native engine premium paths + compounding (exp257 convention). Scheme arm approx (no spread/theta) = usko fayda mila, phir bhi haara.
 Staged: exp268_lakh_shootout.json (+2 evidence JSONs). Baseline UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp269 Po3/AMD CANDLE-ANATOMY → NEXT-SESSION BIAS AUDIT (trade_with_israt "4H POWER OF 3" reel, 5 screenshots) — user order
+- Claim: ONE 4H/daily candle (Accumulation → Manipulation → Distribution) agle session ka pura bias change kar deta hai; "Reversal Expansion Candle" wick-anatomy.
+- Method (causal, next-session forward only): 5m → daily + 4H-block candles; classes MANIP_LOW (dn-wick≥40%, close top-30% = bull bias) / MANIP_HIGH (mirror) / EXPANS_UP/DN (body≥70%) / DOJIISH (body≤20%); fwd = next candle open→close; premium pre-check ×8.
+- RESULT (10y): baseline P_up 54.5% (daily) / 52.9% (4H). Best class MANIP_LOW: +1.4pt/+2.1pt P_up, avg +0.03-0.04%/session, premium ×8 = +0.3%/trade — whisper-scale; post-2022 daily +2.1% / 4H −0.5% (era-fragile). **Bear-side poora INVERTED** (MANIP_HIGH ke baad bhi 51-53% up; EXPANS_DN ke baad 53% up) — candle "bias-change" nahi karta, SPY up-drift hi chal raha hai. 60d pe sab noise (n=3-15).
+- VERDICT: DEAD-BY-WEAKNESS — "ONE candle changes your ENTIRE market bias" = FALSE. Observe/feature nahi; case CLOSED.
+- 🎯 SEEKH — HTF-CANDLE ANATOMY = UP-DRIFT MIRROR: wick-anatomy sirf utna batata hai jo up-drift pehle se deta hai. MANIP_HIGH ka inversion proof hai (anatomy ke against bhi up). exp230-era Po3 family-map REFERENCE-REJECT ab MEASURED-DEAD — Po3/AMD family ab poora quantified (exp110 + exp114 + exp100 + exp269).
+- External claims: 11 tested → 1 BAKED, 2 audit-survive-expired, 8 dead. Baseline UNTOUCHED.
+Staged: exp269_po3_bias_audit.json (+evidence JSON + scanner). Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
