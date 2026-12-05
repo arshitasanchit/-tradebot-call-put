@@ -4530,3 +4530,11 @@ Green-mirror ka best ex-ante pocket apply kiya: skipped CALL 14:00-hour cells (+
 - CAUSE-KA-CAUSE: (1) era-flip — capture churn pre2022 +1.29/trade, post2022 −0.61/trade (0DTE regime first-hour no-signal CALL = loser); worst chunk 2022-12-07 base −14.61 → gc −1,180.31 (20 captures, churn-streak dd); (2) BRIDGE WALL: size-cut monotone asymptote — dd base ki taraf ghata par kabhi cross nahi hua, post-era delta 0 ki taraf ghata par kabhi flip nahi hua = dd-floor family additive-nahi proof repeat, size-lever structurally insufficient
 - VERDICT: NO BAKE. Seekh confirmed: andha missed-green ka BEST pocket bhi capture-kabil nahi — churn alpha (+1.23/trade) era-dependent hai aur dd-budget me fit nahi hota. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
 Staged: exp245g_greencap.json. Surgery default-off committed (bf3de39 + size-lever).
+
+## exp245g-bridge — GREEN_CAP_MODE refinement (era-flip cause apply) — NO BAKE, green-capture family FULLY CLOSED
+Cause-ka-cause apply: era-flip culprit = normal-days capture (pd 0..+1: pre +3,788 / post −1,306); forensic separator = fear-days (vix 104t +717 both-era / pd<−1 276t post +318). GREEN_CAP_MODE surgery (vix/pddn/fear, default-off) + EXACT PASS.
+- Official: pddn/fear +6,990.79 (+1,179) ✅; vix EXACT (0 fires)
+- 10y: vix EXACT — **VIX_BLOCK gate capture ko veto karta hai** (forensic +717 paper-level tha, engine me dead-on-arrival = loader-arm/gate-interaction family #6 ka naya member); pddn/fear 773t +19,011.42 (+899.16 ✅) par pre +1,197 ✅ / **post −297 ❌** / **dd −1,238.76 ❌**
+- CAUSE-OF-FAIL: forensic estimate honest engine run me survive nahi hua — gate vetoes + balance-path effects + approximate identification; post −297 + dd −1,239 = wahi asymptote wall (size-lever se bhi cross nahi hota)
+- VERDICT: NO BAKE. Green-capture family ab poora closed: plain (era+dd fail) / size-cut (asymptote proof) / mode-refinement (post residual + vix-dead). Seekh: paper-level capture estimates ko engine gates + path-effects ke against verify karna zaroori hai — forensic net ≠ engine net.
+Staged: exp245g_greencap_mode.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.

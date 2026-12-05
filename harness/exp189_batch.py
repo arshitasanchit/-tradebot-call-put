@@ -219,6 +219,8 @@ PUT_RANGEFLOOR = float(OV.get("put_rangefloor", 0.0))
 # when no signal and no CALL trade yet today (andha missed-green pocket, default-off)
 GREEN_CAP_H = float(OV.get("green_cap_hour", 0.0))
 GREEN_CAP_SIZE = float(OV.get("green_cap_size", 1.0))
+# exp245g refinement: capture only on fear-days (vix spike after / prev-day crash <= -1) - dono-era positive separator
+GREEN_CAP_MODE = str(OV.get("green_cap_mode", ""))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -663,8 +665,18 @@ for bar in bars:
                     _bf_daycount += 1
                     entries_barsfriend += 1
         if dd is None and GREEN_CAP_H > 0.0 and j_in_day < int(GREEN_CAP_H * 12) and _gc_calls == 0:
-            dd = Direction.CALL
-            _gc_entry = True
+            _gc_ok = True
+            if GREEN_CAP_MODE == "vix":
+                _gc_ok = bool(VIX_SPIKE.get(dy))
+            elif GREEN_CAP_MODE == "pddn":
+                _gp = PDCHG.get(dy)
+                _gc_ok = _gp is not None and _gp <= -1.0
+            elif GREEN_CAP_MODE == "fear":
+                _gp = PDCHG.get(dy)
+                _gc_ok = bool(VIX_SPIKE.get(dy)) or (_gp is not None and _gp <= -1.0)
+            if _gc_ok:
+                dd = Direction.CALL
+                _gc_entry = True
         if dd and risk.can_enter():
             if blocked_now:
                 _rej(ts, "ddgate")
