@@ -1,0 +1,390 @@
+{
+ "skipped_cells_missed_green": 2264,
+ "missed_green_pnl": 13024.88,
+ "missed_green_trades": 10554,
+ "avoided_red_cells": 2273,
+ "avoided_red_pnl": -13323.95,
+ "avoided_red_trades": 10651,
+ "net_skipped": -299.07,
+ "shared_cells": 479,
+ "shared_andha_net": 298.57,
+ "top_missed_green": [
+  {
+   "day": "2020-03-11",
+   "side": "put",
+   "cell_net": 66.01,
+   "n": 6
+  },
+  {
+   "day": "2025-04-09",
+   "side": "call",
+   "cell_net": 62.49,
+   "n": 8
+  },
+  {
+   "day": "2020-03-13",
+   "side": "put",
+   "cell_net": 59.21,
+   "n": 6
+  },
+  {
+   "day": "2020-03-20",
+   "side": "put",
+   "cell_net": 59.1,
+   "n": 7
+  },
+  {
+   "day": "2025-04-04",
+   "side": "put",
+   "cell_net": 50.83,
+   "n": 6
+  },
+  {
+   "day": "2020-04-06",
+   "side": "call",
+   "cell_net": 47.56,
+   "n": 5
+  },
+  {
+   "day": "2020-03-24",
+   "side": "call",
+   "cell_net": 45.99,
+   "n": 8
+  },
+  {
+   "day": "2020-06-15",
+   "side": "call",
+   "cell_net": 45.59,
+   "n": 5
+  },
+  {
+   "day": "2020-03-06",
+   "side": "put",
+   "cell_net": 43.3,
+   "n": 5
+  },
+  {
+   "day": "2020-03-02",
+   "side": "call",
+   "cell_net": 42.33,
+   "n": 8
+  },
+  {
+   "day": "2025-04-07",
+   "side": "call",
+   "cell_net": 41.25,
+   "n": 9
+  },
+  {
+   "day": "2020-11-06",
+   "side": "call",
+   "cell_net": 40.26,
+   "n": 5
+  },
+  {
+   "day": "2018-12-21",
+   "side": "put",
+   "cell_net": 38.51,
+   "n": 5
+  },
+  {
+   "day": "2020-03-23",
+   "side": "call",
+   "cell_net": 38.4,
+   "n": 8
+  },
+  {
+   "day": "2020-03-31",
+   "side": "put",
+   "cell_net": 36.57,
+   "n": 5
+  },
+  {
+   "day": "2022-02-24",
+   "side": "call",
+   "cell_net": 35.26,
+   "n": 5
+  },
+  {
+   "day": "2022-10-13",
+   "side": "call",
+   "cell_net": 34.29,
+   "n": 5
+  },
+  {
+   "day": "2022-05-05",
+   "side": "put",
+   "cell_net": 34.19,
+   "n": 6
+  },
+  {
+   "day": "2024-08-02",
+   "side": "put",
+   "cell_net": 33.15,
+   "n": 5
+  },
+  {
+   "day": "2022-12-12",
+   "side": "call",
+   "cell_net": 32.79,
+   "n": 5
+  },
+  {
+   "day": "2020-03-05",
+   "side": "put",
+   "cell_net": 32.42,
+   "n": 5
+  },
+  {
+   "day": "2022-06-10",
+   "side": "put",
+   "cell_net": 32.34,
+   "n": 5
+  },
+  {
+   "day": "2025-04-22",
+   "side": "call",
+   "cell_net": 32.2,
+   "n": 5
+  },
+  {
+   "day": "2022-05-18",
+   "side": "put",
+   "cell_net": 29.52,
+   "n": 4
+  },
+  {
+   "day": "2022-11-30",
+   "side": "call",
+   "cell_net": 28.82,
+   "n": 5
+  },
+  {
+   "day": "2020-04-16",
+   "side": "call",
+   "cell_net": 28.72,
+   "n": 4
+  },
+  {
+   "day": "2018-02-05",
+   "side": "put",
+   "cell_net": 28.18,
+   "n": 5
+  },
+  {
+   "day": "2018-02-06",
+   "side": "call",
+   "cell_net": 28.16,
+   "n": 8
+  },
+  {
+   "day": "2024-08-01",
+   "side": "put",
+   "cell_net": 26.95,
+   "n": 5
+  },
+  {
+   "day": "2018-10-10",
+   "side": "put",
+   "cell_net": 26.6,
+   "n": 5
+  },
+  {
+   "day": "2022-06-09",
+   "side": "put",
+   "cell_net": 26.6,
+   "n": 5
+  },
+  {
+   "day": "2020-05-15",
+   "side": "call",
+   "cell_net": 26.54,
+   "n": 4
+  },
+  {
+   "day": "2025-04-03",
+   "side": "put",
+   "cell_net": 26.39,
+   "n": 5
+  },
+  {
+   "day": "2020-09-25",
+   "side": "call",
+   "cell_net": 26.32,
+   "n": 4
+  },
+  {
+   "day": "2022-05-11",
+   "side": "put",
+   "cell_net": 26.24,
+   "n": 5
+  },
+  {
+   "day": "2020-04-08",
+   "side": "call",
+   "cell_net": 26.23,
+   "n": 5
+  },
+  {
+   "day": "2022-10-21",
+   "side": "call",
+   "cell_net": 26.02,
+   "n": 5
+  },
+  {
+   "day": "2022-11-02",
+   "side": "put",
+   "cell_net": 25.98,
+   "n": 6
+  },
+  {
+   "day": "2018-04-04",
+   "side": "call",
+   "cell_net": 25.65,
+   "n": 5
+  },
+  {
+   "day": "2022-01-28",
+   "side": "call",
+   "cell_net": 25.48,
+   "n": 5
+  },
+  {
+   "day": "2026-04-07",
+   "side": "call",
+   "cell_net": 25.19,
+   "n": 5
+  },
+  {
+   "day": "2025-03-03",
+   "side": "put",
+   "cell_net": 25.07,
+   "n": 4
+  },
+  {
+   "day": "2022-10-17",
+   "side": "call",
+   "cell_net": 24.81,
+   "n": 5
+  },
+  {
+   "day": "2018-02-08",
+   "side": "put",
+   "cell_net": 24.8,
+   "n": 6
+  },
+  {
+   "day": "2020-04-03",
+   "side": "call",
+   "cell_net": 24.35,
+   "n": 4
+  },
+  {
+   "day": "2020-06-12",
+   "side": "put",
+   "cell_net": 24.26,
+   "n": 5
+  },
+  {
+   "day": "2020-04-07",
+   "side": "put",
+   "cell_net": 24.14,
+   "n": 7
+  },
+  {
+   "day": "2022-01-25",
+   "side": "call",
+   "cell_net": 23.61,
+   "n": 5
+  },
+  {
+   "day": "2020-05-12",
+   "side": "put",
+   "cell_net": 23.59,
+   "n": 5
+  },
+  {
+   "day": "2022-09-21",
+   "side": "put",
+   "cell_net": 23.48,
+   "n": 6
+  }
+ ],
+ "by_side": {
+  "put": {
+   "n": 3948,
+   "net": 5338.34
+  },
+  "call": {
+   "n": 6606,
+   "net": 7686.54
+  }
+ },
+ "by_year": {
+  "2016": {
+   "n": 73,
+   "net": 51.1
+  },
+  "2017": {
+   "n": 1067,
+   "net": 573.96
+  },
+  "2018": {
+   "n": 1086,
+   "net": 1393.48
+  },
+  "2019": {
+   "n": 1096,
+   "net": 1005.84
+  },
+  "2020": {
+   "n": 1066,
+   "net": 2299.79
+  },
+  "2021": {
+   "n": 1067,
+   "net": 1024.57
+  },
+  "2022": {
+   "n": 1090,
+   "net": 2089.71
+  },
+  "2023": {
+   "n": 1024,
+   "net": 1173.43
+  },
+  "2024": {
+   "n": 1014,
+   "net": 1032.08
+  },
+  "2025": {
+   "n": 1010,
+   "net": 1321.1
+  },
+  "2026": {
+   "n": 961,
+   "net": 1059.82
+  }
+ },
+ "cause": {
+  "engine_cells_traded": 479,
+  "andha_cells_total": 5016,
+  "engine_net_on_missed_green_days": 744.4,
+  "engine_alpha_per_trade": 34.7,
+  "missed_green_per_trade": 1.23,
+  "alpha_ratio": 28.1,
+  "missed_green_best_trade": 80.5,
+  "engine_best_winner": 2095.38,
+  "missed_green_trades_ge5_pct": 10.8,
+  "engine_trades_ge5_pct": 34.9,
+  "skipped_call_cells": 2502,
+  "skipped_call_net": 982.76,
+  "skipped_call_green_rate": 56.5,
+  "skipped_put_cells": 2035,
+  "skipped_put_net": -1281.83,
+  "skipped_put_green_rate": 41.8,
+  "missed_green_winners_avg": 2.82,
+  "missed_green_losers_avg": -1.72,
+  "engine_winners_avg": 193.04
+ }
+}

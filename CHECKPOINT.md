@@ -4511,3 +4511,13 @@ Staged: exp248_sanity_thladder.json.
 ## exp248b — mechanism anatomy: sanity-flip ka cause + bridge-impossibility proof
 Loser-days vs winner-days ka entry-time anatomy (pos-in-running-range / bars-since-high / range-height): **ZERO separation** (losers 0.52/0.31/0.53/0.00 vs winners 0.86/0.00/0.08/0.33 — overlap, dono taraf 0.00). Range-blowout = MILESTONE, state nahi: same ex-ante anatomy +2,095 (collapse-ride) bhi de sakta hai aur -611 (climax-fade) bhi — separator entry ke BAAD ke path me hai jo ex-ante unknowable.
 **BRIDGE-IMPOSSIBILITY (structural)**: koi bhi refinement classifier (1) 8-12 trades pe fit = overfit, (2) trigger-days nahi badhata = chunk-distribution same = rule-6 (6/10) unreachable rahega. Bridge quality density wall cure NAHI kar sakti — sirf TIME/data-growth cure hai (observe #3). Baseline UNTOUCHED, 130 tests.
+
+## exp245g — GREEN-MIRROR addendum: andha profits jo engine ne miss kiye (user: "andha ne konse profit book kiye jo engine ne nahi")
+Red-mirror (exp245) ka exact complement, same skipped-cell universe doosri lens se. Engine ne 479/5,016 andha-cells trade kiye (9.6%).
+- **MISSED-GREEN**: 2,264 cells / 10,554 trades / +13,024.88 (winners avg +2.82 = micro-churn)
+- **AVOIDED-RED**: 2,273 cells / 10,651 trades / −13,323.95
+- **NET −299.07 ≈ ZERO** — exp245 red-mirror ka wahi number (engine ka skip-filter net-POSITIVE tha)
+- CAUSE-KA-CAUSE: (1) missed-green me TAIL hi nahi hai — best trade +80.50 vs engine best +2,095.38; ≥+5 trades 10.8% vs engine 34.9%; (2) alpha 28.1x ka gap: engine +34.70/trade vs missed-cells +1.23/trade — selection layer TAIL harvest karta hai, churn nahi; (3) 89.8% missed-green days pe engine kahin trade nahi kar raha tha (gate-stack designed-edge zones me hi rehta hai); overlap days pe engine +744.40 (badi side harvest kar chuka)
+- BRIDGE CLOSED-STRUCTURAL: koi ex-ante filter jo green cells pakde wo red cells bhi uthata hai (net −299 = filter proof); side-split bhi no-separation (skipped call +982/2,502 cells @56.5% green vs put −1,282 @41.8%); ye exp241 red-mirror 5-lens closure + exp229/230 andha-cell capture (mirror #21) ka complement — koi naya bridge possible nahi
+- SEEKH (4th confirm @batch-scale): selection-layer = tail-harvester — miss hue profits micro-churn the (+2.82 avg), engine ka paisa selected-cells ke tail me hai (+193 avg win, +2,095 max). Churn-capture = anti-selection, 28x dilution.
+Staged: exp245_greenmap.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
