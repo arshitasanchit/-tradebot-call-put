@@ -1,0 +1,74 @@
+{
+ "exp": "exp245g-adapt GREEN_CAP_ADAPT capture-local thermometer (right-place thermometer)",
+ "mechanism": "green_cap_adapt=K: pause captures while sum(last-K capture pnls) < 0 \u2014 capture-local recent-PnL, replaces equity-side thermometer (proven wrong-place by causality-trap)",
+ "base": {
+  "official": "22t +5812.00 dd -17.19",
+  "y10": "522t +18112.26 pre +7878 post +10234 dd -793.31"
+ },
+ "screens": [
+  {
+   "cfg": "K1",
+   "y10": "+18368.34 (+256)",
+   "era": "+8486/+9882(post worse)",
+   "dd": "-802.77 (9.5 short)",
+   "official": "n/a"
+  },
+  {
+   "cfg": "K2",
+   "y10": "+18221.92 (+110)",
+   "era": "+8600/+9622",
+   "dd": "-822.2",
+   "official": "+5545.14 (-267)"
+  },
+  {
+   "cfg": "K3",
+   "y10": "+19205.49 (+1093)",
+   "era": "+8549/+10657 BOTH-BETTER",
+   "dd": "-865.17",
+   "official": "+5778.56 (-33.4)",
+   "r6": "22/120 better = 18.3% FAIL"
+  },
+  {
+   "cfg": "K4",
+   "y10": "+18954.56 (+842)",
+   "era": "+8404/+10550",
+   "dd": "-1002.15",
+   "official": "n/a"
+  },
+  {
+   "cfg": "K2P (adapt2+pause05)",
+   "y10": "+18221.92 == K2 EXACT",
+   "note": "adapt DOMINATES equity-pause \u2014 pause adds zero on top (upstream causality)"
+  },
+  {
+   "cfg": "K2S (adapt2+s.6)",
+   "y10": "+18173.42 (+61)",
+   "era": "+8319/+9854",
+   "dd": "-806.01",
+   "official": "+5645.63 (-166)"
+  },
+  {
+   "cfg": "K3S08 (adapt3+s.8)",
+   "y10": "+18980.02 (+868)",
+   "era": "+8417/+10563 BOTH-BETTER",
+   "dd": "-834.13",
+   "official": "+5784.77 (-27.2)"
+  },
+  {
+   "cfg": "K3S06 (adapt3+s.6)",
+   "y10": "+18761.42 (+649)",
+   "era": "+8288/+10473 BOTH-BETTER",
+   "dd": "-805.51 (12.2 short, == s.6 structural asymptote)",
+   "official": "+5791.78 (-20.2, closest-ever)"
+  }
+ ],
+ "verdict": "NO BAKE \u2014 r1 official all fail (best -20.2), r3 dd all fail (best -805.51 vs floor -793.31), r6 density 18.3% vs 60% (T7-wall 4th confirm)",
+ "seekhs": [
+  "ADAPT-DOMINANCE: capture-local pause fires UPSTREAM of equity-dd \u2014 equity-side pause adds zero on top (K2P == K2 exact); right-place thermometer replaces wrong-place one",
+  "DD-ASYMPTOTE -805.51: same value from size-grid s.6 AND K3S06 = worst-chunk capture loss at 0.6-size is the structural floor; reactive adapt needs K losses BEFORE pausing = first losses unavoidable",
+  "OFFICIAL-PATH-RESIDUAL: balance-path shift + added capture trades keep official 20-33 short of base structurally",
+  "Capture-space family now QUINTUPLE-closed: size-cut / mode-refine / dd-pause / compromise / adapt \u2014 density bar unreachable in all"
+ ],
+ "observe": "K3S06 = closest-ever capture profile (net +649 both-eras, official -20.2, dd -805.51) \u2014 re-audit trigger: official-regime change",
+ "baseline": "UNTOUCHED 22t +5812.00 / 77.3% / -17.19; y10 +18112.26; 130 tests"
+}

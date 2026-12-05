@@ -1,0 +1,1 @@
+- exp245g-adapt: GREEN_CAP_ADAPT (capture-local thermometer, default-off) measured — K3S06 closest-ever (net +649 both-eras, official −20.2, dd −805.51 asymptote); NO BAKE, family quintuple-closed; observe-item stands

@@ -4577,3 +4577,12 @@ Hypothesis: rolling-window peak (fast local-dd catch) shallow-zone captures ko r
 - CONCLUSION: floor −805.51 ab equity-side se bhi measured-structural. Green-capture family QUADRUPLE-closed (size / mode / all-time-pause / rolling-pause) — capture-dd sirf count×size se scale hota hai, dono asymptote.
 - VERDICT: NO BAKE. Observe-item #4 stands (trigger: base-dd improvement ya data-growth — denominator change hi cure hai).
 Staged: exp245g_cure.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-ADAPT (right-place thermometer) — 2025 session
+- Hypothesis: equity thermometer galat jagah laga tha (causality-trap proof) — sahi jagah = capture ka APNA recent P&L. GREEN_CAP_ADAPT=K: last-K capture pnls sum<0 → captures pause. UPDAY_ADAPT pattern, default-off.
+- EXACT PASS (22t +5,812.00 ✅). 10y grid: K1 +256 (post worse) / K2 +110 / K3 +1,093 BOTH-ERAS-BETTER / K4 +842 / K2P == K2 EXACT (adapt DOMINATES equity-pause — upstream causality) / K2S +61 / K3S08 +868 both-better / K3S06 +649 both-better.
+- Official: sab fail — best K3S06 −20.22 (closest-ever). dd: sab fail — best K1 −802.77 (9.5 short), K3S06 −805.51 (== size-grid s.6 asymptote, worst-chunk 0.6-size capture loss = structural floor).
+- r6 density: K3 22/120 better = 18.3% vs 60% bar — T7-wall 4th confirm (capture-space me density structurally unreachable).
+- SEEKH: ADAPT-DOMINANCE (capture-local pause equity-dd state ban-ne se pehle fire; equity-side pause additive NAHI) + DD-ASYMPTOTE −805.51 (reactive adapt ke pehle K losses unavoidable) + OFFICIAL-PATH-RESIDUAL (balance-path shift official 20-33 short rakhta hai).
+- VERDICT: NO BAKE. Green-capture family QUINTUPLE-closed (size / mode / all-time-pause / rolling-pause / adapt). Observe-item: K3S06 closest-ever profile (net +649 both-eras, official −20.2, dd −805.51) — re-audit trigger: official-regime change.
+Staged: exp245g_adapt.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
