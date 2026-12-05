@@ -1,0 +1,32 @@
+{
+  "exp": "exp265 MSS-MODULE in-engine (exp259/264 survivors: sweep->MSS->0.71-fib entry + negative-fib deep-TP, ms_* OV keys default-off)",
+  "surgery": "m15 aggregation + K=3 confirmed pivots (detect-then-update = exp264 exact semantics); sweep of pivot -> MSS close beyond sweep-candle extreme -> pending limit at 0.71 retrace (fill-to 40 m15 bars, invalidation close-beyond-SL) -> fill on 5m touch; SL = sweep extreme, TP = leg-origin + ms_tp legs; native spot exits + SmartExit backstop; MS_HOLD=200; MS_MAX=3/day; MS_SIZE sizing",
+  "exact_check": "default-off official 70t +5,958.13 / 55.7% / -214.41 to-the-cent; 130 tests (commit 83cf67b, mid-round trigger-1)",
+  "results": {
+    "official_60d_ms_on": {
+      "trades": 95, "net": 3943.02, "win": 53.7, "dd": -110.07, "boosted": 0,
+      "delta_vs_base": -2015.11,
+      "anatomy": {
+        "direct": {"n_ms_trades": 25, "sum": -67.21, "avg": -2.69},
+        "knock_on": {"engine_trades": 70, "engine_pnl_with_ms": 4010.24, "engine_pnl_base": 5958.13, "sum": -1947.89,
+          "note": "balance-path bigad gaya - module ke fills ne engine ke apne 70 trades ka PnL gira diya; knock-on direct se 29x bada = primary killer"},
+        "check": "direct + knock_on = -2015.10 == delta -2015.11 (rounding)"
+      }
+    },
+    "ten_y_120_chunks_rerun": {
+      "base10": {"trades": 2927, "net": 20532.72, "pre2022": 8353.43, "post2022": 12179.29, "worst_chunk_dd": -938.5, "note": "EXACT re-verify of recorded 10y baseline"},
+      "ms45": {"over": {"ms_on": 1}, "trades": 4152, "net": 21629.65, "delta_vs_base": 1096.93, "pre2022": 9477.06, "post2022": 12152.59, "post_delta": -26.70, "worst_chunk_dd": -979.7, "note": "chat-3 tag-1 to-the-penny match; post-era marginal FAIL + worstDD worse"},
+      "mstp10": {"over": {"ms_on": 1, "ms_tp": 1.0}, "trades": 4152, "net": 21676.04, "delta_vs_base": 1143.32, "pre2022": 9477.06, "post2022": 12198.98, "post_delta": 19.69, "worst_chunk_dd": -979.7, "note": "chat-3 tag-2 number chat me kabhi likha nahi gaya tha - engine se derived; post-era bhi marginal, worstDD worse"}
+    },
+    "size_bridge": {
+      "ms_size_0.25": {"trades": 95, "net": 4894.82, "delta": -1063.31},
+      "ms_size_0.10": {"trades": 95, "net": 5580.65, "delta": -377.48},
+      "note": "monotone asymptote - sirf ms_size->0 hi r1 recover karta hai = module off"
+    }
+  },
+  "verdict": "FAILED - module OFF (ms_* default-off permanent). r1 official FAIL (-2,015.11); 10y tag-level net-positive par r2-strict (dono eras better) fail (post -26.70 / +19.69 marginal) aur worstDD -979.7 vs -938.5 worse; size-bridge dead-monotone. exp259/264 audit-survivors ka in-engine translation mara - AUDIT-R != ENGINE-R seekh.",
+  "seekh": "AUDIT-R != ENGINE-R: standalone causal audit (R-units, SL-first walk) aur in-engine module (balance-path, sizing interactions, SmartExit backstop) alag physics hain. 3-stage survivor chain (exp259 entry -> exp264 exit -> exp265 module) final stage pe knock-on se mari (-1,947.89 vs direct -67.21, 29x). In-engine round ke bina bake-claim adhura hai - bake-bar ka engine-verify step yahi pakadta hai (exp256 spot-WR-mirage seekh ka 2nd confirm).",
+  "external_claims_tally": {"tested": 8, "survive_audit": 3, "baked": 1, "dead": 4, "note": "zenchartism BAKED (#45); sweep-fib entry + negfib TP-ladder audit-survive par in-engine translation exp265 me FAILED; dead: vwap-ema, ote-alone, candlesticks, fib+ema8"},
+  "baseline": "UNTOUCHED: 70t +5,958.13 / 55.7% / -214.41; 10y +20,532.72; 130 tests",
+  "staged_evidence": ["harness/data/exp265_official_anatomy.json", "harness/data/exp265_anatomy_split.json", "harness/data/exp265_10y_results.json", "harness/data/exp265_size_bridge.json"]
+}

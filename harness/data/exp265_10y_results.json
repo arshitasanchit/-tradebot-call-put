@@ -1,0 +1,38 @@
+{
+ "base10": {
+  "tag": "base10",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 2927,
+  "net": 20532.72,
+  "era": {
+   "pre2022": 8353.43,
+   "post2022": 12179.29
+  },
+  "worst_chunk_dd": -938.5
+ },
+ "ms45": {
+  "tag": "ms45",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 4152,
+  "net": 21629.65,
+  "era": {
+   "pre2022": 9477.06,
+   "post2022": 12152.59
+  },
+  "worst_chunk_dd": -979.7
+ },
+ "mstp10": {
+  "tag": "mstp10",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 4152,
+  "net": 21676.04,
+  "era": {
+   "pre2022": 9477.06,
+   "post2022": 12198.98
+  },
+  "worst_chunk_dd": -979.7
+ }
+}
