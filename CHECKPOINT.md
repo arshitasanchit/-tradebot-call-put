@@ -4769,3 +4769,11 @@ Staged: exp261_ote_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 /
 - 🎯 SEEKH — TEXTBOOK-CANDLE INVERSION: reversal-patterns (star/bear-engulf) mark CONTINUATION, not reversal; single-candle geometry ~zero info on SPY intraday. exp251 geometry-bina-context seekh 2nd confirm (chart-level → candle-level).
 - External claims: 5 tested → 2 survive (zenchartism BAKED, sweep-fib pending), 3 dead (VWAP-EMA, OTE-alone, candlesticks).
 Staged: exp262_candlesticks_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp263 FIB + EMA8 TREND-PULLBACK AUDIT (1 screenshot: bearish setup + long mirror) — 2025 session
+- Model: downtrend (LH&LL via K=3 confirmed pivots) → fib swing-high→low → pullback 38.2-61.8% → rejection candle + close beyond EMA8 → entry on break of rejection-candle extreme; SL = swing extreme, T1 = swing origin. Fully causal (pivot-lag), SL-first conservative, fill-timeout 60, hold 200, dono sides.
+- Result: n=2,031, win 55.4%, avgR −0.031, sumR −62.1R — pre −38.7 / post −23.3 dono negative; short −25.4 / long −36.7 dono negative; density ~200/yr (chunks-poora).
+- VERDICT: DEAD — flat-negative; costs ke saath clearly negative. Win 55.4% healthy DIKHTA hai par payoff structure kha jata hai (T1 ~1R vs wide swing-SL).
+- 🎯 SEEKH — 4-FILTER CONJUNCTION STILL NO EDGE: trend + fib-zone + EMA8-confirm + break-entry = 4 filters conjunct, phir bhi negative. Rejection-candle + EMA8 confirmation noise ke aage kuch nahi. Conjunction-matrix (exp261) extend: 4 conjunct filters bhi 2x2 optimum (structure AND entry-price) ko beat nahi karte — filter-COUNT edge nahi, RIGHT 2 filters edge hain.
+- External claims: 6 tested → 2 survive (zenchartism BAKED, sweep-fib pending), 4 dead (VWAP-EMA, OTE-alone, candlesticks, fib+EMA8). Baseline UNTOUCHED.
+Staged: exp263_fibema_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.

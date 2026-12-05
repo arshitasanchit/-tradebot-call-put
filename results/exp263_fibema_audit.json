@@ -1,0 +1,17 @@
+{
+ "exp": "exp263 FIB + EMA8 TREND-PULLBACK audit (1 screenshot: bearish setup, mirrored long)",
+ "method": "10y SPY m15, fully causal: downtrend = last two confirmed PHs descending + last two confirmed PLs descending (K=3 lag); fib leg = confirmed swing-high->swing-low; pullback zone [0.382, 0.618]; rejection candle (bearish close below EMA8 for bear / bullish above EMA8 for bull mirror); entry = break of rejection-candle low/high; SL = swing extreme; T1 = swing origin (0%); SL-first conservative; fill-timeout 60 bars; hold 200 bars; both directions",
+ "result": {
+  "n": 2031,
+  "win_pct": 55.4,
+  "avgR": -0.031,
+  "sumR": -62.1,
+  "eras": {"pre_2022": {"n": 1020, "sumR": -38.7}, "post_2022": {"n": 1011, "sumR": -23.3}},
+  "sides": {"short_bear_trend": {"n": 947, "sumR": -25.4}, "long_bull_trend": {"n": 1084, "sumR": -36.7}},
+  "density_per_year": {"2016": 12, "2017": 198, "2018": 201, "2019": 198, "2020": 207, "2021": 204, "2022": 211, "2023": 217, "2024": 204, "2025": 197, "2026": 182}
+ },
+ "verdict": "DEAD — flat-negative expectancy (-0.031R/trade), both eras negative, both sides negative; with costs clearly negative. Win 55.4% looks healthy but payoff structure eats it: T1 = swing origin gives ~1R at best while SL = swing extreme is wide.",
+ "seekh": "4-FILTER CONJUNCTION STILL NO EDGE: trend-context + fib-zone + EMA8-confirm + break-entry = 4 filters conjunct and STILL negative on 10y SPY m15. Rejection-candle + EMA8 confirmation adds nothing beyond noise. Conjunction-matrix seekh (exp261) extends: even 4 conjunct filters don't beat the 2x2 optimum (structure AND entry-price); filter-count is not the edge — the RIGHT two filters are.",
+ "external_claims_scoreboard": {"tested": 6, "survive": 2, "dead": 4, "dead_list": ["vwap-ema (exp260)", "ote-alone (exp261)", "classic-candlesticks (exp262)", "fib+ema8-pullback (exp263)"], "survive_list": ["zenchartism m15 (BAKED exp256c)", "sweep->MSS->0.71-fib (exp259, premium-translation pending)"]},
+ "baseline": "UNTOUCHED (baked combo): 70t +5,958.13 / 55.7% / -214.41 official; 10y +20,532.72"
+}
