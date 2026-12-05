@@ -4507,3 +4507,7 @@ User: "timing karlo, years add jab tak density puri ho jaye." Ladder (base 522t 
 - Backward-years route blocked: pre-2016 breadth/bookscore stack nahi (degraded apples-to-oranges).
 - VERDICT: NO BAKE — observe #3 evidence updated (full curve). Baseline UNTOUCHED, 130 tests.
 Staged: exp248_sanity_thladder.json.
+
+## exp248b — mechanism anatomy: sanity-flip ka cause + bridge-impossibility proof
+Loser-days vs winner-days ka entry-time anatomy (pos-in-running-range / bars-since-high / range-height): **ZERO separation** (losers 0.52/0.31/0.53/0.00 vs winners 0.86/0.00/0.08/0.33 — overlap, dono taraf 0.00). Range-blowout = MILESTONE, state nahi: same ex-ante anatomy +2,095 (collapse-ride) bhi de sakta hai aur -611 (climax-fade) bhi — separator entry ke BAAD ke path me hai jo ex-ante unknowable.
+**BRIDGE-IMPOSSIBILITY (structural)**: koi bhi refinement classifier (1) 8-12 trades pe fit = overfit, (2) trigger-days nahi badhata = chunk-distribution same = rule-6 (6/10) unreachable rahega. Bridge quality density wall cure NAHI kar sakti — sirf TIME/data-growth cure hai (observe #3). Baseline UNTOUCHED, 130 tests.
