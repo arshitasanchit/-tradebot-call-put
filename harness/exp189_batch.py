@@ -229,6 +229,9 @@ GREEN_CAP_DDPAUSE = float(OV.get("green_cap_ddpause", 0.0))
 GREEN_CAP_DDROLL = float(OV.get("green_cap_ddroll", 0.0))
 GREEN_CAP_DDROLL_W = int(OV.get("green_cap_ddroll_w", 1680))
 GREEN_CAP_ADAPT = int(OV.get("green_cap_adapt", 0))
+FVG_TOUCH_ON = bool(int(OV.get("fvg_touch_on", 0)))
+FVG_TOUCH_SIZE = float(OV.get("fvg_touch_size", 1.0))
+FVG_TOUCH_MAX = int(OV.get("fvg_touch_max", 2))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -523,6 +526,16 @@ _gc_calls = 0
 _gc_entry = False
 _eq_hist = []
 _gc_pnls = []
+_fvg_zones = []
+_fvg_signal = None
+_fvg_prev_h = None
+_fvg_prev_l = None
+_fvg_prev2_h = None
+_fvg_prev2_l = None
+_fvg_day_count = 0
+_fvt_entered_bar = False
+entries_fvgtouch = 0
+entry_fvgtouch = False
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -542,6 +555,14 @@ for bar in bars:
         orb_hi = orb_lo = None
         orb_up_used = orb_dn_used = False
         j_in_day = 0
+        _fvg_zones = []
+        _fvg_signal = None
+        _fvg_prev_h = None
+        _fvg_prev_l = None
+        _fvg_prev2_h = None
+        _fvg_prev2_l = None
+        _fvg_day_count = 0
+        _fvt_entered_bar = False
         _rf_hi = None
         _rf_lo = None
     window.append(bar)
@@ -563,6 +584,27 @@ for bar in bars:
     if j_in_day <= 6:
         orb_hi = bar.high if orb_hi is None else max(orb_hi, bar.high)
         orb_lo = bar.low if orb_lo is None else min(orb_lo, bar.low)
+    if FVG_TOUCH_ON:
+        _fvt_entered_bar = False
+        if _fvg_prev2_h is not None and bar.low > _fvg_prev2_h:
+            _fvg_zones.append(dict(top=bar.low, bot=_fvg_prev2_h, expire=bar_i + 24, created=bar_i, min_low=None, used=False))
+            if len(_fvg_zones) > 10:
+                _fvg_zones.pop(0)
+        for _fz in _fvg_zones:
+            if _fz["used"] or bar_i <= _fz["created"] or bar_i > _fz["expire"]:
+                continue
+            if bar.low <= _fz["top"]:
+                _fz["min_low"] = bar.low if _fz["min_low"] is None else min(_fz["min_low"], bar.low)
+                _fz["mid"] = _fz["bot"] + 0.5 * (_fz["top"] - _fz["bot"])
+                if _fz["min_low"] <= _fz["mid"]:
+                    _fz["used"] = True
+                elif _fvg_signal is None:
+                    _fvg_signal = _fz
+        _fvg_zones = [z for z in _fvg_zones if z["expire"] > bar_i and not z["used"]]
+        _fvg_prev2_h = _fvg_prev_h
+        _fvg_prev2_l = _fvg_prev_l
+        _fvg_prev_h = bar.high
+        _fvg_prev_l = bar.low
     broker.feed_bars(window)
     pos = broker.open_position()
     if pos:
@@ -596,6 +638,8 @@ for bar in bars:
                 if entry_gc:
                     _gc_pnls.append(pnl)
                     entry_gc = False
+                if entry_fvgtouch:
+                    entry_fvgtouch = False
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       bars=(s._exit_state.get(pos.contract, {}) or {}).get("bars"),
                                       **(entry_meta or {})))
@@ -610,6 +654,30 @@ for bar in bars:
         pf, nf = fracs_for(bar.timestamp)
         s.breadth_pos_frac = pf
         s.breadth_neg_frac = nf
+        if FVG_TOUCH_ON and _fvg_signal is not None and _fvg_day_count < FVG_TOUCH_MAX:
+            _fvt_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter()
+            if not _fvt_block and j_in_day >= 3:
+                _ft2 = broker.pick_contract("BT", Direction.CALL)
+                _ftq = broker.get_option_premium(_ft2)
+                _ftqty = int(risk.position_size(_ftq.premium, balance=broker.balance))
+                if FVG_TOUCH_SIZE != 1.0 and _ftqty > 0:
+                    _ftqty = max(1, int(_ftqty * FVG_TOUCH_SIZE))
+                if _ftqty > 0 and broker.buy_option(_ft2, _ftqty, _ftq.premium).filled:
+                    open_side = "call"
+                    entry_upday = False
+                    entry_nc = False
+                    entry_rsilo = False
+                    entry_gc = False
+                    entry_fvgtouch = True
+                    entries_fvgtouch += 1
+                    _fvg_day_count += 1
+                    _fvg_signal["used"] = True
+                    _fvt_entered_bar = True
+                    if LOG_META:
+                        entry_meta = dict(pdchg=PDCHG.get(dy), tod=ts.hour * 60 + ts.minute, fvt=True)
+                    if dy in BOOST_FTD:
+                        boosted += 1
+            _fvg_signal = None
         if S2 is not None:
             S2.breadth_pos_frac = pf
             S2.breadth_neg_frac = nf
@@ -703,7 +771,7 @@ for bar in bars:
                     _gc_qty = int(risk.position_size(_gc_qt.premium, balance=broker.balance))
                     if GREEN_CAP_SIZE != 1.0 and _gc_qty > 0:
                         _gc_qty = max(1, int(_gc_qty * GREEN_CAP_SIZE))
-                    if _gc_qty > 0 and broker.buy_option(_gc_c2, _gc_qty, _gc_qt.premium).filled:
+                    if not _fvt_entered_bar and _gc_qty > 0 and broker.buy_option(_gc_c2, _gc_qty, _gc_qt.premium).filled:
                         open_side = "call"
                         entry_upday = False
                         entry_nc = False
@@ -957,7 +1025,7 @@ for bar in bars:
             if NONCARRIER_ADAPT and _nc_tag and len(nc_hist) >= NONCARRIER_ADAPT_K and sum(nc_hist[-NONCARRIER_ADAPT_K:]) < 0 and qty > 0:
                 qty = max(1, int(qty * NONCARRIER_ADAPT_SIZE))
                 entries_on_nc += 1
-            if qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
+            if not _fvt_entered_bar and qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 _rej(ts, "taken")
                 open_side = dd.value
                 entry_upday = _is_upday
@@ -982,6 +1050,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_flatput=entries_on_flatput,
            entries_on_rangefloor=entries_on_rangefloor,
            entries_greencap=entries_greencap,
+           entries_fvgtouch=entries_fvgtouch,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
            entries_on_bs=entries_on_bs,
            entries_on_vix=entries_on_vix,

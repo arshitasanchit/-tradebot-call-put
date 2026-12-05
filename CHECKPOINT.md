@@ -4636,3 +4636,10 @@ Staged: exp249_smc_audit.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.
 - BRIDGE CANDIDATE (pre-registered, observe-list #1): CLEAN-TOUCH CALL module — ~185 clean touches/yr, long-side; needs new 5-min entry-module surgery + premium/spread modeling; NOT baked (no surgery this round, register-only).
 - VERDICT: taxonomy claims measured; decision-tree claim verified; module candidate registered, NO BAKE (not built yet).
 Staged: exp250_fvg_taxonomy.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp250b CLEAN-TOUCH MODULE (bridge built + baked) — 2025 session
+- Surgery: FVG_TOUCH_ON/SIZE/MAX (default-off) — causal bull-FVG zones, clean-touch CALL entries, SmartExit stack, double-entry guards. EXACT PASS (22t +5,812.00 ✅).
+- 10y: ft_on +24,244.85 (+6,132) / ft_s05 +20,430 / ft_max1 +19,678 — net sab UP, post-era strong (+6,376 @on). PAR r1 official ALL FAIL (−1,738 best), r2 pre-era ALL FAIL, r3 dd ALL FAIL (−2,127 best vs floor −793).
+- CAUSE-KA-CAUSE: (1) SPOT-EDGE vs PREMIUM-REALITY — +0.15% spot bounce option-premium me spread+theta se mar jaata hai (5-min holding); (2) path-displacement (4,495t balance-path shift, pre-era sab me worse); (3) dd-clustering (FVG volatile bursts); (4) regime-asymmetry (post-2022 strong, pre weak).
+- SEEKH: audit-layer spot-edges ko premium-model karke BAKE karna chahiye tha pehle — translation floor ~0.3%/30min ke neeche option-edges dead.
+- VERDICT: NO BAKE (3/4 rules fail decisively). Module default-off repo me staged. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
