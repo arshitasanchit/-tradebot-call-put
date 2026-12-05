@@ -1,0 +1,643 @@
+{
+ "60d": {
+  "exp": 275,
+  "label": "60d",
+  "n": 3,
+  "kills": {
+   "SL": 0,
+   "TP": 3,
+   "HOLD": 0
+  },
+  "avg_sl_pct": 1.417,
+  "avg_r": 0.534,
+  "prem_x8_pct": 6.053,
+  "by_sl_pct": {
+   "sl<0.15": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.478,
+    "avg_sl_pct": 0.089,
+    "prem_x8_pct": 0.34,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.48
+   },
+   "sl<0.5": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.99,
+    "avg_sl_pct": 0.408,
+    "prem_x8_pct": 3.231,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.99
+   },
+   "sl>=0.5": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.134,
+    "avg_sl_pct": 3.753,
+    "prem_x8_pct": 4.023,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.13
+   }
+  },
+  "by_atr_pct": {
+   "atr<0.1": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.478,
+    "avg_sl_pct": 0.089,
+    "prem_x8_pct": 0.34,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.48
+   },
+   "atr<0.25": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.99,
+    "avg_sl_pct": 0.408,
+    "prem_x8_pct": 3.231,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.99
+   },
+   "atr>=0.25": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.134,
+    "avg_sl_pct": 3.753,
+    "prem_x8_pct": 4.023,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.13
+   }
+  },
+  "by_vix": {
+   "vix<16": {
+    "n": 2,
+    "win": 100.0,
+    "avg_r": 0.734,
+    "avg_sl_pct": 0.248,
+    "prem_x8_pct": 1.459,
+    "years": 1,
+    "trades_per_year": 2.0,
+    "era_pre": 0,
+    "era_post": 1.47
+   },
+   "vix>=25": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.134,
+    "avg_sl_pct": 3.753,
+    "prem_x8_pct": 4.023,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.13
+   }
+  },
+  "sl_x_vix": {
+   "sl<0.3|vix<20": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.478,
+    "avg_sl_pct": 0.089,
+    "prem_x8_pct": 0.34,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.48
+   },
+   "sl>=0.3|vix<20": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.99,
+    "avg_sl_pct": 0.408,
+    "prem_x8_pct": 3.231,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.99
+   },
+   "sl>=0.3|vix>=20": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.134,
+    "avg_sl_pct": 3.753,
+    "prem_x8_pct": 4.023,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.13
+   }
+  },
+  "sl_x_atr": {
+   "sl<0.3|atr<0.15": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.478,
+    "avg_sl_pct": 0.089,
+    "prem_x8_pct": 0.34,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": 0.48
+   },
+   "sl>=0.3|atr>=0.15": {
+    "n": 2,
+    "win": 100.0,
+    "avg_r": 0.562,
+    "avg_sl_pct": 2.081,
+    "prem_x8_pct": 9.354,
+    "years": 1,
+    "trades_per_year": 2.0,
+    "era_pre": 0,
+    "era_post": 1.12
+   }
+  }
+ },
+ "4y": {
+  "exp": 275,
+  "label": "4y",
+  "n": 36,
+  "kills": {
+   "SL": 8,
+   "TP": 28,
+   "HOLD": 0
+  },
+  "avg_sl_pct": 0.492,
+  "avg_r": 0.328,
+  "prem_x8_pct": 1.291,
+  "by_sl_pct": {
+   "sl<0.15": {
+    "n": 7,
+    "win": 71.4,
+    "avg_r": 0.446,
+    "avg_sl_pct": 0.12,
+    "prem_x8_pct": 0.426,
+    "years": 3,
+    "trades_per_year": 2.3,
+    "era_pre": 0,
+    "era_post": 3.12
+   },
+   "sl<0.3": {
+    "n": 13,
+    "win": 69.2,
+    "avg_r": 0.453,
+    "avg_sl_pct": 0.208,
+    "prem_x8_pct": 0.755,
+    "years": 4,
+    "trades_per_year": 3.2,
+    "era_pre": 0,
+    "era_post": 5.89
+   },
+   "sl<0.5": {
+    "n": 7,
+    "win": 85.7,
+    "avg_r": 0.497,
+    "avg_sl_pct": 0.381,
+    "prem_x8_pct": 1.515,
+    "years": 3,
+    "trades_per_year": 2.3,
+    "era_pre": 0,
+    "era_post": 3.48
+   },
+   "sl>=0.5": {
+    "n": 9,
+    "win": 66.7,
+    "avg_r": -0.077,
+    "avg_sl_pct": 1.276,
+    "prem_x8_pct": -0.787,
+    "years": 4,
+    "trades_per_year": 2.2,
+    "era_pre": 0,
+    "era_post": -0.69
+   }
+  },
+  "by_atr_pct": {
+   "atr<0.1": {
+    "n": 1,
+    "win": 0.0,
+    "avg_r": -1.0,
+    "avg_sl_pct": 0.089,
+    "prem_x8_pct": -0.712,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": -1.0
+   },
+   "atr<0.15": {
+    "n": 5,
+    "win": 100.0,
+    "avg_r": 0.928,
+    "avg_sl_pct": 0.146,
+    "prem_x8_pct": 1.081,
+    "years": 3,
+    "trades_per_year": 1.7,
+    "era_pre": 0,
+    "era_post": 4.64
+   },
+   "atr<0.25": {
+    "n": 18,
+    "win": 55.6,
+    "avg_r": 0.018,
+    "avg_sl_pct": 0.359,
+    "prem_x8_pct": 0.051,
+    "years": 4,
+    "trades_per_year": 4.5,
+    "era_pre": 0,
+    "era_post": 0.32
+   },
+   "atr>=0.25": {
+    "n": 12,
+    "win": 91.7,
+    "avg_r": 0.653,
+    "avg_sl_pct": 0.869,
+    "prem_x8_pct": 4.54,
+    "years": 4,
+    "trades_per_year": 3.0,
+    "era_pre": 0,
+    "era_post": 7.84
+   }
+  },
+  "by_vix": {
+   "vix<16": {
+    "n": 11,
+    "win": 72.7,
+    "avg_r": 0.444,
+    "avg_sl_pct": 0.237,
+    "prem_x8_pct": 0.841,
+    "years": 3,
+    "trades_per_year": 3.7,
+    "era_pre": 0,
+    "era_post": 4.88
+   },
+   "vix<20": {
+    "n": 14,
+    "win": 64.3,
+    "avg_r": 0.318,
+    "avg_sl_pct": 0.365,
+    "prem_x8_pct": 0.927,
+    "years": 4,
+    "trades_per_year": 3.5,
+    "era_pre": 0,
+    "era_post": 4.45
+   },
+   "vix<25": {
+    "n": 10,
+    "win": 90.0,
+    "avg_r": 0.347,
+    "avg_sl_pct": 0.691,
+    "prem_x8_pct": 1.915,
+    "years": 4,
+    "trades_per_year": 2.5,
+    "era_pre": 0,
+    "era_post": 3.47
+   },
+   "vix>=25": {
+    "n": 1,
+    "win": 0.0,
+    "avg_r": -1.0,
+    "avg_sl_pct": 3.084,
+    "prem_x8_pct": -24.672,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0,
+    "era_post": -1.0
+   }
+  },
+  "sl_x_vix": {
+   "sl<0.3|vix<20": {
+    "n": 16,
+    "win": 68.8,
+    "avg_r": 0.442,
+    "avg_sl_pct": 0.165,
+    "prem_x8_pct": 0.585,
+    "years": 4,
+    "trades_per_year": 4.0,
+    "era_pre": 0,
+    "era_post": 7.08
+   },
+   "sl<0.3|vix>=20": {
+    "n": 4,
+    "win": 75.0,
+    "avg_r": 0.484,
+    "avg_sl_pct": 0.225,
+    "prem_x8_pct": 0.872,
+    "years": 2,
+    "trades_per_year": 2.0,
+    "era_pre": 0,
+    "era_post": 1.94
+   },
+   "sl>=0.3|vix<20": {
+    "n": 9,
+    "win": 66.7,
+    "avg_r": 0.251,
+    "avg_sl_pct": 0.563,
+    "prem_x8_pct": 1.128,
+    "years": 4,
+    "trades_per_year": 2.2,
+    "era_pre": 0,
+    "era_post": 2.26
+   },
+   "sl>=0.3|vix>=20": {
+    "n": 7,
+    "win": 85.7,
+    "avg_r": 0.076,
+    "avg_sl_pct": 1.299,
+    "prem_x8_pct": 0.785,
+    "years": 4,
+    "trades_per_year": 1.8,
+    "era_pre": 0,
+    "era_post": 0.53
+   }
+  },
+  "sl_x_atr": {
+   "sl<0.3|atr<0.15": {
+    "n": 6,
+    "win": 83.3,
+    "avg_r": 0.607,
+    "avg_sl_pct": 0.136,
+    "prem_x8_pct": 0.661,
+    "years": 3,
+    "trades_per_year": 2.0,
+    "era_pre": 0,
+    "era_post": 3.64
+   },
+   "sl<0.3|atr>=0.15": {
+    "n": 14,
+    "win": 64.3,
+    "avg_r": 0.384,
+    "avg_sl_pct": 0.195,
+    "prem_x8_pct": 0.598,
+    "years": 4,
+    "trades_per_year": 3.5,
+    "era_pre": 0,
+    "era_post": 5.37
+   },
+   "sl>=0.3|atr>=0.15": {
+    "n": 16,
+    "win": 75.0,
+    "avg_r": 0.174,
+    "avg_sl_pct": 0.885,
+    "prem_x8_pct": 1.232,
+    "years": 4,
+    "trades_per_year": 4.0,
+    "era_pre": 0,
+    "era_post": 2.78
+   }
+  }
+ },
+ "10y": {
+  "exp": 275,
+  "label": "10y",
+  "n": 84,
+  "kills": {
+   "SL": 18,
+   "TP": 66,
+   "HOLD": 0
+  },
+  "avg_sl_pct": 0.507,
+  "avg_r": 0.205,
+  "prem_x8_pct": 0.831,
+  "by_sl_pct": {
+   "sl<0.15": {
+    "n": 17,
+    "win": 76.5,
+    "avg_r": 0.429,
+    "avg_sl_pct": 0.106,
+    "prem_x8_pct": 0.365,
+    "years": 7,
+    "trades_per_year": 2.4,
+    "era_pre": 4.17,
+    "era_post": 3.12
+   },
+   "sl<0.3": {
+    "n": 23,
+    "win": 69.6,
+    "avg_r": 0.229,
+    "avg_sl_pct": 0.217,
+    "prem_x8_pct": 0.399,
+    "years": 9,
+    "trades_per_year": 2.6,
+    "era_pre": -1.72,
+    "era_post": 6.99
+   },
+   "sl<0.5": {
+    "n": 17,
+    "win": 76.5,
+    "avg_r": 0.228,
+    "avg_sl_pct": 0.381,
+    "prem_x8_pct": 0.696,
+    "years": 8,
+    "trades_per_year": 2.1,
+    "era_pre": -0.77,
+    "era_post": 4.65
+   },
+   "sl>=0.5": {
+    "n": 27,
+    "win": 81.5,
+    "avg_r": 0.029,
+    "avg_sl_pct": 1.085,
+    "prem_x8_pct": 0.25,
+    "years": 9,
+    "trades_per_year": 3.0,
+    "era_pre": 1.34,
+    "era_post": -0.56
+   }
+  },
+  "by_atr_pct": {
+   "atr<0.1": {
+    "n": 10,
+    "win": 70.0,
+    "avg_r": 0.033,
+    "avg_sl_pct": 0.131,
+    "prem_x8_pct": 0.035,
+    "years": 5,
+    "trades_per_year": 2.0,
+    "era_pre": 1.33,
+    "era_post": -1.0
+   },
+   "atr<0.15": {
+    "n": 15,
+    "win": 80.0,
+    "avg_r": 0.288,
+    "avg_sl_pct": 0.188,
+    "prem_x8_pct": 0.432,
+    "years": 7,
+    "trades_per_year": 2.1,
+    "era_pre": -0.33,
+    "era_post": 4.64
+   },
+   "atr<0.25": {
+    "n": 29,
+    "win": 72.4,
+    "avg_r": 0.121,
+    "avg_sl_pct": 0.431,
+    "prem_x8_pct": 0.416,
+    "years": 7,
+    "trades_per_year": 4.1,
+    "era_pre": 2.01,
+    "era_post": 1.49
+   },
+   "atr>=0.25": {
+    "n": 30,
+    "win": 80.0,
+    "avg_r": 0.303,
+    "avg_sl_pct": 0.865,
+    "prem_x8_pct": 2.095,
+    "years": 9,
+    "trades_per_year": 3.3,
+    "era_pre": 0.01,
+    "era_post": 9.07
+   }
+  },
+  "by_vix": {
+   "vix<16": {
+    "n": 30,
+    "win": 76.7,
+    "avg_r": 0.216,
+    "avg_sl_pct": 0.245,
+    "prem_x8_pct": 0.422,
+    "years": 7,
+    "trades_per_year": 4.3,
+    "era_pre": 1.58,
+    "era_post": 4.88
+   },
+   "vix<20": {
+    "n": 25,
+    "win": 76.0,
+    "avg_r": 0.241,
+    "avg_sl_pct": 0.411,
+    "prem_x8_pct": 0.793,
+    "years": 8,
+    "trades_per_year": 3.1,
+    "era_pre": 1.51,
+    "era_post": 4.52
+   },
+   "vix<25": {
+    "n": 16,
+    "win": 87.5,
+    "avg_r": 0.345,
+    "avg_sl_pct": 0.873,
+    "prem_x8_pct": 2.41,
+    "years": 8,
+    "trades_per_year": 2.0,
+    "era_pre": 0.96,
+    "era_post": 4.56
+   },
+   "vix>=25": {
+    "n": 13,
+    "win": 61.5,
+    "avg_r": -0.061,
+    "avg_sl_pct": 0.846,
+    "prem_x8_pct": -0.413,
+    "years": 5,
+    "trades_per_year": 2.6,
+    "era_pre": -1.02,
+    "era_post": 0.23
+   }
+  },
+  "sl_x_vix": {
+   "sl<0.3|vix<20": {
+    "n": 35,
+    "win": 71.4,
+    "avg_r": 0.272,
+    "avg_sl_pct": 0.163,
+    "prem_x8_pct": 0.355,
+    "years": 9,
+    "trades_per_year": 3.9,
+    "era_pre": 2.45,
+    "era_post": 7.08
+   },
+   "sl<0.3|vix>=20": {
+    "n": 5,
+    "win": 80.0,
+    "avg_r": 0.607,
+    "avg_sl_pct": 0.219,
+    "prem_x8_pct": 1.064,
+    "years": 3,
+    "trades_per_year": 1.7,
+    "era_pre": 0,
+    "era_post": 3.03
+   },
+   "sl>=0.3|vix<20": {
+    "n": 20,
+    "win": 85.0,
+    "avg_r": 0.148,
+    "avg_sl_pct": 0.595,
+    "prem_x8_pct": 0.706,
+    "years": 8,
+    "trades_per_year": 2.5,
+    "era_pre": 0.64,
+    "era_post": 2.33
+   },
+   "sl>=0.3|vix>=20": {
+    "n": 24,
+    "win": 75.0,
+    "avg_r": 0.071,
+    "avg_sl_pct": 0.994,
+    "prem_x8_pct": 0.562,
+    "years": 9,
+    "trades_per_year": 2.7,
+    "era_pre": -0.06,
+    "era_post": 1.76
+   }
+  },
+  "sl_x_atr": {
+   "sl<0.3|atr<0.15": {
+    "n": 24,
+    "win": 75.0,
+    "avg_r": 0.192,
+    "avg_sl_pct": 0.157,
+    "prem_x8_pct": 0.241,
+    "years": 8,
+    "trades_per_year": 3.0,
+    "era_pre": 0.95,
+    "era_post": 3.64
+   },
+   "sl<0.3|atr>=0.15": {
+    "n": 16,
+    "win": 68.8,
+    "avg_r": 0.498,
+    "avg_sl_pct": 0.189,
+    "prem_x8_pct": 0.754,
+    "years": 6,
+    "trades_per_year": 2.7,
+    "era_pre": 1.5,
+    "era_post": 6.47
+   },
+   "sl>=0.3|atr<0.15": {
+    "n": 1,
+    "win": 100.0,
+    "avg_r": 0.048,
+    "avg_sl_pct": 0.345,
+    "prem_x8_pct": 0.132,
+    "years": 1,
+    "trades_per_year": 1.0,
+    "era_pre": 0.05,
+    "era_post": 0
+   },
+   "sl>=0.3|atr>=0.15": {
+    "n": 43,
+    "win": 79.1,
+    "avg_r": 0.107,
+    "avg_sl_pct": 0.824,
+    "prem_x8_pct": 0.707,
+    "years": 9,
+    "trades_per_year": 4.8,
+    "era_pre": 0.53,
+    "era_post": 4.08
+   }
+  }
+ }
+}
