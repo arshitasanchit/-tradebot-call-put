@@ -4661,3 +4661,14 @@ Staged: exp251_reversal_patterns.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t
 - PRE-REGISTERED observe-list: day-scale double-top fade candidate (dt +1d edge), re-audit trigger = new data accumulation (density badhne pe hi bake possible).
 - VERDICT: seekh-2 pre-filter = APPLIED SUCCESSFULLY (rejected 30x-below-floor surgery); seekh-1 day-scale = VALIDATED but n-insufficient -> NO BAKE, candidate registered. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19.
 Staged: exp252_dayscale.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp253 M15 SMC-SEQUENCE-AUDIT (zenchartism "Easiest m15 Strategy", Instagram 6-screens) — 2025 session
+- Claim: 4-step sequence — (1) CHoCH wait (2) find FVG (3) last swing high=TARGET / swing low=SL (4) retrace-to-FVG ENTRY. First FULL-SEQUENCE test (exp249/250 tested parts at 5-min); m15 = new scale.
+- Method: 10y 5-min -> 70,223 m15 bars (2,508 days); causal pivots K=3 (lag-respected); CHoCH = first close beyond last CONFIRMED pivot; FVG zone from 3-bar pattern; entry = limit at zone edge on LATER bar (formation-bar entry bug caught + fixed: same-bar entry inflated win% to 97); conservative SL-first resolution incl. same-bar pierce.
+- RESULTS (arm A full sequence, spot R-multiples): n=3,070 | win 93.8% | avg R +0.318 | sum R +975.21 | risk 0.98% / reward 0.41% (RR 0.42) | bull n=1,717 94.2% +536R, bear n=1,353 93.4% +439R | pre-era 93.1%/+491R, post-era 94.6%/+484R (BOTH ERAS IDENTICAL — era-robust) | density 120/120 chunks, 25.6/chunk (NO rarity wall).
+- CLEAN-TOUCH seekh TRANSFERS to m15 (3rd cross-scale confirm): clean n=1,595 win 97.4% +633R vs sweep n=1,475 win 90.0% +342R — touch-quality separation holds at every scale tested.
+- ARM B (CHoCH alone, SL+time-exit): bull +1,182R vs bear −4,058R — CHoCH is ASYMMETRIC: bullish trend-shift has drift, bearish trend-shift FADES (exp251/252 fade-tilt seekh 3rd confirm). Sequence ka edge CHoCH direction se nahi, RETRACE-ENTRY TIMING se aata hai.
+- STRUCTURE: winners FAST (91% resolve in 1 bar, avg hold 1.75h, +0.43% spot) / losers SLOW+DEEP (avg hold 14.3h, max 167h, −0.52..−0.98% spot) = negative-skew high-win-rate profile.
+- PREMIUM-TRANSLATION pre-check (exp250b seekh as pre-filter): winners 0.43%/15min ≈ 2.8x the 0.3%/30min floor -> WINNER SIDE PASSES (unlike exp250b's +0.15%/30min which failed). Loser side = long theta-bleed holds (14h avg) + wide stop = translation risk concentrated in the 6.2% tail.
+- VERDICT: FIRST CLAIM IN PROGRAM TO SURVIVE CAUSAL 10y AUDIT WITH POSITIVE EXPECTANCY AT ITS OWN TIMEFRAME (spot-level). Module build (m15 CHoCH/FVG retrace entry in engine, OV default-off) PRE-REGISTERED as next round — bake decision only after official-window/eras/dd/density full bake-bar per rules. NO BAKE YET (module not built).
+Staged: exp253_m15_smc.json + exp253_m15_trades.csv. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
