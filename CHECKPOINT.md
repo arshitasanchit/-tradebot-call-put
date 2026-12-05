@@ -4609,3 +4609,13 @@ Staged: exp247_component_secrets.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t
 - Teaching routes teeno closed: red-bar filter = +15,469 destroy (anti-selective); boost = sizing family (19 mirrors); more-captures = capture family (formal r6 proof 47.5% ceiling).
 - SEEKH: SELECTION-ABSORPTION — achhi selection-layer raw micro-signals ko absorb kar leti hai; secret sikhana redundant hai jab machine usse deeper form me already use kare.
 - VERDICT: NO NEW BRIDGE. Staged: exp247b_teach_secrets.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp248 INDICATOR-AUDIT (TikTok TOP-8 claims vs 10y data) — 2025 session
+- 5 popular indicators, claims test kiye causal 5-min signals pe: market-level 210k bars next-bar + engine 522t conditional PnL. Sab ex-ante (causal), moon via synodic formula.
+- ICHIMOKU "direction": market 50.3-50.9% = NO edge; trade-level ichi_bear +68.77 avg = dip-state proxy (engine ka home turf); ichi_inside −14.83 (n=68, −1,008) observe-item — gate-family closed pattern.
+- VOLUME PROFILE "zones": poc_near +56.68 vs far +29.26 — descriptive (dip-entries near POC), market-level 50.03/50.92 no edge.
+- VWAP "continuations": below-vwap n=322 +36.5 avg = engine dip-entries; market-level nothing.
+- 13EMA "entry": engine below-EMA n=326 +38.9 = dip-entries; market-level 50.2/51.2 nothing.
+- MOON "Bitcoin": 8 phases × 210k bars SAB 50.42-50.91% = CLEANEST NULL — moon ka is market me koi secret nahi; full-moon +92 trade-level = engine-clustering noise (n=62).
+- VERDICT: NO NEW BRIDGE — 4 indicators descriptive of already-harvested dip/crisis states; moon formally dead. Sab claims TikTok-views se bade nahi.
+Staged: exp248_indicator_audit.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
