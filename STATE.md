@@ -1,2 +1,3 @@
 - exp245g-adapt: GREEN_CAP_ADAPT (capture-local thermometer, default-off) measured — K3S06 closest-ever (net +649 both-eras, official −20.2, dd −805.51 asymptote); NO BAKE, family quintuple-closed; observe-item stands
 - exp245g-seekh-apply: r6 formal proof (47.5% density ceiling — capture-bake mathematically impossible), dd-invariance −802.77 (path-driven asymptote), official best −10.78; NO BAKE formal; closest profile K3S05 observe-list
+- exp247 component-secrets: bars/graph/volume/time/prevday/breadth/buyers sab interrogated — graph ex-ante running-low = 78% profit (mirage 5th confirm), bars micro-reversion sub-spread, breadth separation = closed bookscore family; NO NEW BRIDGE, baseline UNTOUCHED

@@ -4594,3 +4594,11 @@ Staged: exp245g_adapt.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 
 - Official: K1S05 −10.78 (0.19% short, closest-ever) — K1-aggressive-pause residual chhota karta hai par structural.
 - Best profile: K3S05 (+547 both-eras, official −16.72, dd −802.77). VERDICT: NO BAKE — teeno walls ab formal (proof) ya measured-invariant.
 Staged: exp245g_seekhapply.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp247 COMPONENT-SECRETS — 2025 session
+- Har component se uska secret seedha poocha: BARS (210,439 5-min bars) / GRAPH / VOLUME / TIME / SELLERS(prevday) / BREADTH / BUYERS — 10y conditional interrogation, base-meta run EXACT (522t +18,112.26, log-only proven).
+- BARS ka secret: red->next-up 51.73% / grn->49.59% micro mean-reversion; vol-climax-red -> 56.41% bounce (n=156); body-size/wicks no secret.
+- GRAPH ka secret: EX-ANTE running-day-low entries = 78% of saara profit (avg +66.74) — RETROSPECTIVE-RANGE MIRAGE 5th confirm (look-ahead lens ne ULTA dikhaya: low=bleed).
+- SELLERS: prevday_dn avg +110.21 = biggest per-trade edge. BREADTH: neg-breadth avg −19.34 separation strong par bookscore family measured-closed (regime-flip). BUYERS: put-harvester (516/522).
+- VERDICT: NO NEW BRIDGE — sab secrets ya designed-edge me already harvested, ya sub-spread micro, ya closed family. Component-interrogation COMPLETE.
+Staged: exp247_component_secrets.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
