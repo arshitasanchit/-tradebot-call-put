@@ -525,7 +525,7 @@ for bar in bars:
         _rf_lo = None
     window.append(bar)
     j_in_day += 1
-    if PUT_RANGEFLOOR > 0.0:
+    if PUT_RANGEFLOOR > 0.0 or SANITY_BLOCK:
         _rf_c = bar.close
         _rf_hi = _rf_c if _rf_hi is None else max(_rf_hi, _rf_c)
         _rf_lo = _rf_c if _rf_lo is None else min(_rf_lo, _rf_c)
@@ -727,11 +727,9 @@ for bar in bars:
                         _rej(ts, "t67")
                         entries_on_t67 += 1
                         continue
-            if SANITY_BLOCK and window:
-                _dhi = max(b.high for b in window)
-                _dlo = min(b.low for b in window)
-                _dop = window[0].open
-                if _dop > 0 and (_dhi - _dlo) / _dop >= SANITY_TH:
+            if SANITY_BLOCK and _rf_hi is not None and _rf_lo is not None and j_in_day and len(window) >= j_in_day:
+                _dop = window[-j_in_day].open
+                if _dop > 0 and (_rf_hi - _rf_lo) / _dop >= SANITY_TH:
                     _rej(ts, "sanity")
                     entries_on_sanity += 1
                     continue
