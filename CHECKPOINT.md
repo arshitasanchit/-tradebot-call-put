@@ -4651,3 +4651,13 @@ Staged: exp250_fvg_taxonomy.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,8
 - CONSISTENT: exp249 SMC (geometry=noise) + exp248 indicators — chart-geometry bina context ke directional edge nahi rakhta. Pattern-failure fade tilt documented (observe, not bridge).
 - VERDICT: NO BRIDGE — 8/8 patterns noise ya wrong-direction; classic reversal playbook is market pe formally dead (5-min scale).
 Staged: exp251_reversal_patterns.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp252 SEEKH-APPLY (exp251 fails ka cause-ka-cause -> learning apply) — 2025 session
+- Seekh-2 (SPOT-EDGE vs PREMIUM-REALITY) as PRE-FILTER applied: 5-min fade-module surgery REJECTED pre-build — exp251 fade-tilt +0.0089%/30min 30x below 0.3% translation floor; zero surgery wasted (learning = saved build cost, negative-space application).
+- Seekh-1 (fade-tilt) taken to DAY-SCALE where premium translation survives: 120 chunks aggregated -> 2,508 daily OHLC bars; day-scale double/triple-top/bottom breaks, causal pivots K=5, TOL=0.01, trigger = neckline break, fwd +1/+3/+5d.
+- RESULTS (fwd from trigger close): dt n=35 +1d +0.342% w60.0 (baseline +0.054/55.0 = 6.3x, ABOVE 0.3% floor); +3d +0.068/57.1; +5d +0.229/57.1. tt n=14 +0.185/64.3, +3d −0.357 (inconsistent). db n=67 +0.124/58.2, +3d +0.203/64.2, +5d +0.335/62.7 (baseline +0.259/60.6).
+- FADE-TILT VALIDATED AT SCALE: day-scale double-top break = bullish drift 6.3x baseline (5-min me sub-spread tha, day-scale me floor-cross). Seekh-1 CONFIRMED at day-scale.
+- NO BAKE: n=35/14 formally insufficient (r6 density-bar concept — 35 triggers/120 chunks ≈ 0.29/chunk, most chunks "same", 6/10-better mathematically unreachable; T7-wall exact repeat). tt n=14 +3d negative = pattern inconsistent.
+- PRE-REGISTERED observe-list: day-scale double-top fade candidate (dt +1d edge), re-audit trigger = new data accumulation (density badhne pe hi bake possible).
+- VERDICT: seekh-2 pre-filter = APPLIED SUCCESSFULLY (rejected 30x-below-floor surgery); seekh-1 day-scale = VALIDATED but n-insufficient -> NO BAKE, candidate registered. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19.
+Staged: exp252_dayscale.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
