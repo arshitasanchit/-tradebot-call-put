@@ -4454,3 +4454,12 @@ User: "jitne bake rules failed sabka bridge try." Forensic gold: paper-fC edge =
 - **rule-3 dd FLOOR STRUCTURAL**: 8 variants me dd −809..−885, base −793.31 kabhi cross nahi. Cause: qty-granularity (friend min-lot = base full lot) + friend-loss clustering with base-dd stretches
 - VERDICT: NO BAKE (rule-3), par CLOSEST-EVER CANDIDATE (4/6 rules, pehli baar era+official dono better). Observe #2: LATE+max2+s10(+NOFALL), re-audit trigger = base-dd change ya cost-model change.
 Staged: exp243_barsfriend_bridges.json. Surgery BARSFRIEND_{UPDAY,LATE,MAXDAY,SIZE,NOFALL} default-off EXACT-committed. Baseline UNTOUCHED, 130 tests.
+
+## exp243d — DD-FLOOR BRIDGES (NOVIX + ONLYPEAK) — rule-3 PROVEN STRUCTURAL, family FULLY CLOSED
+- NOVIX (crisis-day friend off): 10y +19,386 (+1,273) eras ✓✓, dd −812.69 ❌
+- ONLYPEAK (equity within 1% of peak only): 10y +19,630 (+1,518) eras ✓✓, dd −806.39 ❌
+- Combo: +19,138, dd −806.09 ❌ (gap sirf −12.8)
+- 11 variants total: dd floor −806..−885, base −793.31 kabhi cross nahi
+- FINAL CAUSE-KA-CAUSE: **dd additively-safe nahi** — correlated-positive stream combined-maxDD base se upar uthata hai jab tak base-dd stretch me WIN na kare; anti-correlated stream (crisis-PUT) engine ALREADY hai. Friend pro-cyclical hai → combined dd floor structural. Gates/size floor tod nahi sakte.
+- VERDICT: NO BAKE, family FULLY CLOSED. Observe #2 evidence updated (best dd −806.09).
+Staged: exp243d_ddfloor_bridges.json. Baseline UNTOUCHED, 130 tests.
