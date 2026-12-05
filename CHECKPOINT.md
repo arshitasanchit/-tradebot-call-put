@@ -4556,3 +4556,10 @@ r3/r6 dedicated bridges. DDPAUSE surgery (capture paused while equity < peak*(1�
 - r6: vix density structural (0.85/chunk T7-wall); fear density OK (7.2/chunk) par uska dd wall alag hai (−1,430)
 - VERDICT: NO BAKE. r3+r6 ke teeno dedicated bridges (size-cut / mode-refine / dd-pause) ab measured — dd wall cross-impossible har add-on se; green-capture family TRIPLE-closed. Naya seekh: dd-pause "loss-pause" ne net bhi badhaya (losing captures drawdown-periods me cluster karte hain = loss-clustering-under-dd fingerprint).
 Staged: exp245g_greencap_ddpause.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-frontier — r3-dd × r6-density TENSION mapping (last bridge frontier) — NO BAKE, capture-space COMPLETE
+Do decisive screens: (1) vix+pause.05+s.5: +18,542.99 (+430.73), dd **−859.04** — pause05-full (−811.5) se WORSE = dd size me non-monotone (additive-nahi re-confirm); (2) **fear+s.25: density PASS (868 = 7.2/chunk)** par dd −898.16 ❌ + post-era −60 flip.
+- **TENSION PROOF (measured)**: r6 needs high capture-density = fear-family = dd ≥ −898 har size pe (size density nahi badalta); r3 needs minimal capture-dd = vix-family = density 0.85/chunk = r6 structural. **2-point satisfiability — koi (mode × size × pause) triple dono rules satisfy nahi kar sakta.**
+- 10 variants measured (plain/size×3/mode×3/bypass/armed/pause+size) — closest-ever: vix+arm+bypass+pause05 (r1+r2+r4 PASS, dd 18.19 short, r6 fail).
+- VERDICT: NO BAKE. Green-capture space COMPLETE — koi ex-ante bridge route bacha nahi (dd-vs-density trade-off curve khud hi wall hai). Naya seekh: dd non-monotone in size on paused sets — dd additive-nahi proof ka 4th member.
+Staged: exp245g_frontier.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
