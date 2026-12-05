@@ -4602,3 +4602,10 @@ Staged: exp245g_seekhapply.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,81
 - SELLERS: prevday_dn avg +110.21 = biggest per-trade edge. BREADTH: neg-breadth avg −19.34 separation strong par bookscore family measured-closed (regime-flip). BUYERS: put-harvester (516/522).
 - VERDICT: NO NEW BRIDGE — sab secrets ya designed-edge me already harvested, ya sub-spread micro, ya closed family. Component-interrogation COMPLETE.
 Staged: exp247_component_secrets.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp247b TEACH-SECRETS — 2025 session
+- Sawal: kya exp247 ke secrets machine ko sikhaye ja sakte hain (improve ke liye)? Direct forensic: 522 trades × entry-bar anatomy.
+- Nikla: machine secrets ALREADY JAANTI hai (measurably) — grn-bar entries n=25 avg +105.72 (puts +124) = machine bars ke micro-secret ko DEEPER form me absorb kar chuki (bounce-fade timing); vol-climax 2/2 wins +4,046; running-low 78% profit; h19 +101; prevday_dn +110.
+- Teaching routes teeno closed: red-bar filter = +15,469 destroy (anti-selective); boost = sizing family (19 mirrors); more-captures = capture family (formal r6 proof 47.5% ceiling).
+- SEEKH: SELECTION-ABSORPTION — achhi selection-layer raw micro-signals ko absorb kar leti hai; secret sikhana redundant hai jab machine usse deeper form me already use kare.
+- VERDICT: NO NEW BRIDGE. Staged: exp247b_teach_secrets.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
