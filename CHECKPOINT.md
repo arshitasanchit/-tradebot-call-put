@@ -4806,3 +4806,13 @@ Staged: exp265_mss_module.json (+4 evidence JSONs harness/data/). Baseline (bake
 - 🎯 SEEKH — VOLUME-PROFILE LEVELS INFORMATIONAL HAIN, TRADABLE NAHI (SPY 5m): LVN/HVN/POC structure ka har wiring (size-mult, boost, standalone entry) ab 4 alag rounds me dead. Engine ka apna entry-water/tail physics hi edge hai — auction-theory levels pe relentry ka koi premium nahi.
 - External claims: 9 tested → 1 BAKED (zenchartism #45), 2 audit-survive-expired, 5 dead. Baseline UNTOUCHED.
 Staged: exp266_lvn_hvn_audit.json (+2 evidence JSONs + scan266_lvn_hvn.py). Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp267 TRENDLINE-LIQUIDITY SWEEP → CHoCH → FVG+GOLDEN-ZONE → fib-ext TARGET AUDIT (manhdainhan gold SMC reel, 9 screenshots) — user order
+- Claim (composite, screenshots se assembled): downtrend trendline pe liquidity build → trendline sweep (grab) → CHoCH (close beyond pivot-high) → entry pullback pe FVG ∩ golden-zone (0.618 fib of sweep-low→CHoCH leg) → SL sweep-low → TP fib 1.618 extension (ek screenshot R:R 2.09).
+- Method (causal, exp259/264/266 conventions): 5m→m15, K=3 pivots; sweep = wick-pierce + close-back-inside; entry arms GZ0618 (0.618±0.03) / OTE (0.618-0.786) / FVGANY (no-fib control); TP arms T10 (CHoCH level) / T1272 / T1618; SL-first walk, fill-to 40, hold 200, cap 2/day.
+- RESULT (10y, n=990 total sumR −6.2): sirf **GZ0618|T10** positive (n=84, win 76.2%, +17.2R); FVGANY|T10 +12.4R (fib value marginal), OTE|T10 +8.0R; **saare deep TPs (1.272/1.618 = reel headline) NEGATIVE** (−0.8 to −10.5R).
+- Survivor deep-dive (GZ0618|T10): eras pre +3.0R (win 78.6%) / post +14.2R (win 73.8%) dono positive ✅; 8/11 years positive ✅; **PAR premium-translation (x8 lev, decay/costs excluded): total +0.17% over 84 trades/10y = avg +0.002%/trade = ZERO** ❌. Tight-TP spot moves premium-scale pe vanish.
+- VERDICT: DEAD-BY-PREMIUM (economic-negligibility). Structural whisper-edge hai, paisa nahi. Reel ka headline target dead.
+- 🎯 SEEKH — SPOT-R SURVIVAL ≠ PREMIUM VALUE: dono-eras-positive cell bhi economically zero ho sakta hai. R-units ka economic-size check (avg spot-move × leverage) premium-translation se pehle. Structurally-surviving-but-zero = whisper-edge → na bake, na observe-list (exp256 spot-WR-mirage 3rd confirm).
+- External claims: 10 tested → 1 BAKED (zenchartism #45), 2 audit-survive-expired, 7 dead. Baseline UNTOUCHED.
+Staged: exp267_tl_choch_fvg_audit.json (+2 evidence JSONs + scan267_tl_choch_fvg.py). Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
