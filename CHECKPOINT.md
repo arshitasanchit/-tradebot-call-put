@@ -4538,3 +4538,13 @@ Cause-ka-cause apply: era-flip culprit = normal-days capture (pd 0..+1: pre +3,7
 - CAUSE-OF-FAIL: forensic estimate honest engine run me survive nahi hua — gate vetoes + balance-path effects + approximate identification; post −297 + dd −1,239 = wahi asymptote wall (size-lever se bhi cross nahi hota)
 - VERDICT: NO BAKE. Green-capture family ab poora closed: plain (era+dd fail) / size-cut (asymptote proof) / mode-refinement (post residual + vix-dead). Seekh: paper-level capture estimates ko engine gates + path-effects ke against verify karna zaroori hai — forensic net ≠ engine net.
 Staged: exp245g_greencap_mode.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-bridge2 — GREEN_CAP_BYPASS + loader-arm fix (failure-of-failure bridge) — NO BAKE, asymptote-proof complete, family CLOSED
+Failure-of-failure round. CORRECTED CAUSE: vix-mode "dead" ka asli reason VIX_BLOCK nahi — **VIX_SPIKE loader un-armed** tha (load_vix_spikes() sirf VIX_ON/BARSFRIEND_NOVIX pe chalta hai, gc-akela arm nahi karta) = loader-arm family #6 ka 3rd member. barsfriend_novix=True se arm. GREEN_CAP_BYPASS surgery (direct mini-entry, veto-gates bypass, structural limits only) + EXACT PASS.
+- vix+arm+bypass 10y: +18,836.10 (+723.84), pre +440 ✅ / **post +285 ✅ = PEHLI BAAR dono eras better**, official EXACT ✅ — sirf dd ❌ (−1,084.27)
+- Size ladder: s.5 +18,472.13 (+360, dd −902) / s.25 +18,274.13 (+162, pre +116 ✅ post +46 ✅, dd **−808.78** = base se sirf 15.5 door) — dd base ki taraf asymptote, kabhi cross nahi = rule-3 har size pe fail
+- r6 bhi fail: 105 captures/10y = 0.875/chunk (T7-wall density)
+- dd-forensic: 34/120 chunks dd-worse; worst 2020-02-07 COVID-onset (5 captures, −718→−1,084) — 5-trade chunk refine = overfit (bridge-impossibility proof apply)
+- pddn+bypass: +18,747.32 — bypass ne chain-path ko WORSE kiya (vetoed captures hi acche the) = veto-gates ka kaam validate
+- VERDICT: NO BAKE. Asymptote-proof ab POORE capture-space pe measured (plain/size/mode/bypass/armed = 6 variants) — koi bhi refinement dd-cross nahi kar sakta. Green-capture family CLOSED PERMANENTLY.
+Staged: exp245g_greencap_bypass.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.

@@ -1,0 +1,56 @@
+{
+ "experiment": "exp245g-bridge2 GREEN_CAP_BYPASS + loader-arm (failure-of-failure bridge)",
+ "corrected_cause": "vix-mode 'dead' ka asli cause VIX_BLOCK nahi tha - VIX_SPIKE loader un-armed tha (load_vix_spikes sirf VIX_ON/BARSFRIEND_NOVIX pe chalta hai) = loader-arm family #6 3rd member; barsfriend_novix=True se arm",
+ "surgery": "green_cap_bypass OV: capture direct mini-entry (veto-gates bypass, structural limits only: cooldown/position/taken)",
+ "official": {
+  "vix+arm+bypass": "EXACT (0 vix days in window)",
+  "pddn+bypass": 7894.26,
+  "base": 5812.0
+ },
+ "ladder": {
+  "vix_s10": {
+   "teny": 18836.1,
+   "delta": 723.84,
+   "pre_d": 440,
+   "post_d": 285,
+   "dd": -1084.27
+  },
+  "vix_s05": {
+   "teny": 18472.13,
+   "delta": 359.87,
+   "pre_d": 231,
+   "post_d": 129,
+   "dd": -902.02
+  },
+  "vix_s025": {
+   "teny": 18274.13,
+   "delta": 161.87,
+   "pre_d": 116,
+   "post_d": 46,
+   "dd": -808.78
+  },
+  "fear_arm": {
+   "teny": 19192.32,
+   "delta": 1080.06,
+   "pre_d": 879,
+   "post_d": 201,
+   "dd": -1429.78
+  },
+  "pddn_byp": {
+   "teny": 18747.32,
+   "delta": 635.06,
+   "dd": -1228.59,
+   "note": "bypass made chain-pddn WORSE (vetoed captures were the good ones)"
+  }
+ },
+ "rules_vix_s025": {
+  "r1": "PASS +162",
+  "r2": "PASS both eras (+116/+46) - PEHLI BAAR",
+  "r3": "FAIL dd -808.78 vs -793.31 (asymptote, never crosses)",
+  "r6": "FAIL density (105 captures/10y = 0.875/chunk, T7-wall)",
+  "r4": "PASS EXACT official"
+ },
+ "dd_forensic": "34/120 chunks dd-worse; worst 2020-02-07 (COVID onset, 5 captures, dd -718 -> -1084); refinement of 5-trade chunk = overfit (bridge-impossibility)",
+ "verdict": "NO BAKE - asymptote proof ab har capture-variant pe measured (plain/size/mode/bypass/armed: 6 ways); family CLOSED PERMANENTLY",
+ "baseline": "UNTOUCHED"
+}

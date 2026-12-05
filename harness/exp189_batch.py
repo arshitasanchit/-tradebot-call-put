@@ -221,6 +221,8 @@ GREEN_CAP_H = float(OV.get("green_cap_hour", 0.0))
 GREEN_CAP_SIZE = float(OV.get("green_cap_size", 1.0))
 # exp245g refinement: capture only on fear-days (vix spike after / prev-day crash <= -1) - dono-era positive separator
 GREEN_CAP_MODE = str(OV.get("green_cap_mode", ""))
+# exp245g-bridge: capture bypasses veto-gates via direct mini-entry (structural limits only)
+GREEN_CAP_BYPASS = bool(OV.get("green_cap_bypass", False))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -674,7 +676,28 @@ for bar in bars:
             elif GREEN_CAP_MODE == "fear":
                 _gp = PDCHG.get(dy)
                 _gc_ok = bool(VIX_SPIKE.get(dy)) or (_gp is not None and _gp <= -1.0)
-            if _gc_ok:
+            if _gc_ok and GREEN_CAP_BYPASS:
+                _gc_block = bool(COOLDOWN and bar_i <= lock_until) or not risk.can_enter()
+                if not _gc_block:
+                    _gc_c2 = broker.pick_contract("BT", Direction.CALL)
+                    _gc_qt = broker.get_option_premium(_gc_c2)
+                    _gc_qty = int(risk.position_size(_gc_qt.premium, balance=broker.balance))
+                    if GREEN_CAP_SIZE != 1.0 and _gc_qty > 0:
+                        _gc_qty = max(1, int(_gc_qty * GREEN_CAP_SIZE))
+                    if _gc_qty > 0 and broker.buy_option(_gc_c2, _gc_qty, _gc_qt.premium).filled:
+                        open_side = "call"
+                        entry_upday = False
+                        entry_nc = False
+                        entry_rsilo = False
+                        _gc_calls += 1
+                        entries_greencap += 1
+                        if LOG_META:
+                            entry_meta = dict(pdchg=PDCHG.get(dy), tod=ts.hour * 60 + ts.minute, gc=True)
+                        if dy in BOOST_FTD:
+                            boosted += 1
+                dd = None
+                _gc_entry = False
+            elif _gc_ok:
                 dd = Direction.CALL
                 _gc_entry = True
         if dd and risk.can_enter():
