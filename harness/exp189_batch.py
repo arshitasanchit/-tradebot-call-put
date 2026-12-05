@@ -243,6 +243,37 @@ M15_TIMEOUT = int(OV.get("m15_timeout", 96))
 M15_SIDE = str(OV.get("m15_side", "both"))
 M15_CLEAN = int(OV.get("m15_clean", 0))
 M15_DDPAUSE = float(OV.get("m15_ddpause", 0.0))  # pause module entries while equity < peak*(1-X)
+# exp258 m15-MANAGER: VIX-regime governor - module entries only when prev-day
+# VIXCLS >= X (causal: FRED prev-day close known at open). Uncovered/None = allow.
+M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
+_M15_VIX = {"fn": None}
+if M15_VIXMIN > 0.0:
+    _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
+    if os.path.exists(_vpath):
+        import bisect as _vbis
+        _vdates, _vvals = [], []
+        with open(_vpath) as _vf:
+            _vf.readline()
+            for _vl in _vf:
+                _p = _vl.strip().split(",")
+                if len(_p) >= 2 and _p[1] not in (".", ""):
+                    try:
+                        _vvals.append(float(_p[1]))
+                        _vdates.append(_p[0])
+                    except ValueError:
+                        pass
+        from datetime import date as _vdate
+        def _prev_vix(dy):
+            _i = _vbis.bisect_left(_vdates, dy)
+            if _i == 0:
+                return None
+            _pd = _vdates[_i - 1]
+            _y1, _m1, _d1 = int(dy[:4]), int(dy[5:7]), int(dy[8:10])
+            _y0, _m0, _d0 = int(_pd[:4]), int(_pd[5:7]), int(_pd[8:10])
+            if (_vdate(_y1, _m1, _d1) - _vdate(_y0, _m0, _d0)).days > 10:
+                return None
+            return _vvals[_i - 1]
+        _M15_VIX = {"fn": _prev_vix}
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -797,6 +828,9 @@ for bar in bars:
             _fvg_signal = None
         elif M15_ON and _m15_sig_dir is not None and _m15_day_count < M15_MAX:
             _m15_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter() or (M15_DDPAUSE > 0.0 and equity < peak * (1.0 - M15_DDPAUSE))
+            if not _m15_block and M15_VIXMIN > 0.0 and _M15_VIX["fn"] is not None:
+                _mv = _M15_VIX["fn"](dy)
+                _m15_block = _mv is not None and _mv < M15_VIXMIN
             if not _m15_block and j_in_day >= 3:
                 _m15_dc = Direction.CALL if _m15_sig_dir == "bull" else Direction.PUT
                 _m15_c2 = broker.pick_contract("BT", _m15_dc)
