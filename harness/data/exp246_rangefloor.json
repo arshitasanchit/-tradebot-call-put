@@ -1,0 +1,17 @@
+{
+  "exp": "exp246",
+  "title": "SEEKH-APPLY: PUT_RANGEFLOOR (dip-bottom guard) — REJECT, look-ahead artifact + ex-ante INVERSION",
+  "user_ask": "andha-avoidance seekh apply karke bake try karo",
+  "bucket_forensic_lookahead": "FULL-day-range buckets (entry ke BAAD ke bars ka high/low): 0-20: -3402 / 20-40: -2101 / 40-60: +4049 / 60-80: +14295 / 80-100: +4985 — PERFECT monotone lag",
+  "surgery": "PUT_RANGEFLOOR (entry close running-day-range position < X -> PUT block, default-off); EXACT PASS 22t +5812.00",
+  "official": "rf20 15t +4037.74 / rf30 14t +4066.86 / rf40 13t +2999.64 / rf50 9t +1851.05 — SAB WORSE",
+  "ten_y": "rf20 275t +1440.75 (-16671!) / rf30 -1758.73 / rf40 95t -588.77 / rf50 32t -765.89 — CATASTROPHIC, eras destroyed",
+  "cause_ka_cause": [
+    "1. LOOK-AHEAD ARTIFACT: bucket forensic full-day hi/lo use kiya jo entry-time par available NAHI (post-entry bars included). Gate ne running-range use kiya = alag set block hua (247 blocked vs intended 99)",
+    "2. EX-ANTE INVERSION: running-range (honest) buckets me 0-20 dip-bottom = 247t +15,232 (+61.67 avg) = engine ka GOLD — full-day retrospective me wahi -3,402 dikha. Direction ULTA",
+    "3. Mechanism: engine dip-fade entries din ke shuruati fall me hote hain (running range chhota, price us range ke bottom par) — crash-days me wahi entries trend-down ride karti hain (+2,095/+1,950 1-bar monsters isi bucket me). Bounce-loss days (132, exp245c) aur crash-gold days (exp246) SAME ex-ante state = 2-point satisfiability, ab range-position space me",
+    "4. exp245c ka 'entry 0.434 vs 0.560' bhi full-day range tha — cause (bounce) sahi, par ex-ante separator ZERO: dev<0.3pct band me 160t +1,146, developed-range me bhi 0-20 bucket +6,169 (+514 avg)"
+  ],
+  "verdict": "NO BAKE — REJECT. Surgery default-off repo me hai (EXACT-safe). Baseline UNTOUCHED: 522t +18,112.26 10y, 22t +5,812.00 official, 130 tests.",
+  "naya_seekh": "RETROSPECTIVE-RANGE MIRAGE: kisi bhi forensic ka range/level definition entry-time par computable hona chahiye — full-day range look-ahead hai aur structure ko INVERT kar sakta hai (DST-units mirage ka bhai, B6-units family #4)"
+}

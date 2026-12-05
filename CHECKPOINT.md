@@ -4481,3 +4481,12 @@ User: "andha-dhun me konse losses nahi hain jo engine me hain." Full cross-map (
 - CAUSE-KA-CAUSE: engine-created losses flat-PUT carrier cell (364t +8,877 = SABSE BADA cell) ke loss-half hain; premium-timing asymmetry (engine fade = expensive-end buying, andha = average) — exp241c zero-separator physics red side; fast-loss exit-space exp237/239/240 quadruple-closed
 - VERDICT: NO BAKE — cure = carrier kill = suicide. Crisis-harvester CORE 10th confirm. Baseline UNTOUCHED: 22t +5,812.00/77.3%/-17.19; 130 tests.
 Staged: exp245_redmap.json. Surgery FLATPUT_BLOCK default-off EXACT-committed.
+
+## exp246 — SEEKH-APPLY: PUT_RANGEFLOOR (dip-bottom guard) — REJECT, look-ahead artifact + ex-ante INVERSION
+User: "andha-avoidance seekh apply karke bake try karo." Bucket forensic (FULL-day-range) ne PERFECT monotone dikhaya (0-20: -3402 ... 60-80: +14295, dono eras) — gate banaya (PUT_RANGEFLOOR, entry running-range position < X block, default-off, EXACT PASS).
+- Official: rf20/30/40/50 SAB WORSE (+4,038/+4,067/+3,000/+1,851 vs +5,812)
+- 10y: rf20 275t +1,440.75 (**-16,671 CATASTROPHIC**), rf30 -1,759, rf40 -589, rf50 -766 — eras destroyed
+- CAUSE-KA-CAUSE: (1) bucket forensic LOOK-AHEAD tha (full-day hi/lo entry-time par unknown; gate ne running-range block kiya = 247 vs intended 99); (2) **EX-ANTE INVERSION** — honest running-range buckets me 0-20 dip-bottom = 247t **+15,232 (+61.67 avg) = engine ka GOLD**, retrospective me wahi -3,402 dikha; (3) crash-gold (+2,095/+1,950 1-bar monsters) aur bounce-bleeds (exp245c ke 132) SAME ex-ante state = 2-point satisfiability range-space me
+- NAYA SEEKH: **RETROSPECTIVE-RANGE MIRAGE** — forensic definition entry-time computable hona chahiye, warna structure invert ho sakta hai (B6-units family #4: DST-units, trade-units, ab range-units)
+- VERDICT: NO BAKE. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00; 130 tests.
+Staged: exp246_rangefloor.json. Surgery PUT_RANGEFLOOR default-off EXACT-committed (203e0d3).
