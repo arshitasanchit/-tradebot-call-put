@@ -206,6 +206,9 @@ BARSFRIEND_LATE = bool(OV.get("barsfriend_late", False))
 BARSFRIEND_MAXDAY = int(OV.get("barsfriend_maxday", 0))  # 0 = off; N = max friend entries per day
 # exp243c: paper-forensic — friend on falling days = -2.29/trade (dd driver); NOFALL gate = day-so-far >= -1 pct
 BARSFRIEND_NOFALL = bool(OV.get("barsfriend_nofall", False))
+# exp243d dd-floor bridges: NOVIX (crisis-day friend off) + ONLYPEAK (equity within 1 pct of peak only)
+BARSFRIEND_NOVIX = bool(OV.get("barsfriend_novix", False))
+BARSFRIEND_ONLYPEAK = bool(OV.get("barsfriend_onlypeak", False))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -283,7 +286,7 @@ BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
 VIX_BLOCK = bool(OV.get("vix_block", False))
 VIX_PUT_MULT = float(OV.get("vix_put_mult", 1.0))
 VIX_ON = VIX_BLOCK or VIX_PUT_MULT != 1.0
-VIX_SPIKE = load_vix_spikes() if VIX_ON else {}
+VIX_SPIKE = load_vix_spikes() if (VIX_ON or BARSFRIEND_NOVIX) else {}
 # exp219 BRIDGE: breakdown bars (poora bar prior-20d-close-low ke neeche) price-fwd
 # dono-era +1.5/+1.1bps (n=33610) — sign-inversion layer: positive fwd = PUT-kill.
 BRKDN_BLOCK = bool(OV.get("brkdn_block", False))
@@ -612,6 +615,10 @@ for bar in bars:
                 if _bf_ok and BARSFRIEND_NOFALL:
                     _dopen_f = day_stats.get(dy, {}).get("open")
                     _bf_ok = bool(_dopen_f is not None and _dopen_f > 0 and _fb2.close / _dopen_f - 1.0 >= -0.01)
+                if _bf_ok and BARSFRIEND_NOVIX and VIX_SPIKE.get(dy):
+                    _bf_ok = False
+                if _bf_ok and BARSFRIEND_ONLYPEAK and equity < peak * 0.99:
+                    _bf_ok = False
                 if _bf_ok and BARSFRIEND_MAXDAY and _bf_daycount >= BARSFRIEND_MAXDAY:
                     _bf_ok = False
                 if _bf_ok:
