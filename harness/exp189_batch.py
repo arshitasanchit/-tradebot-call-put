@@ -211,6 +211,8 @@ BARSFRIEND_NOVIX = bool(OV.get("barsfriend_novix", False))
 BARSFRIEND_ONLYPEAK = bool(OV.get("barsfriend_onlypeak", False))
 # exp244 dd-circuit-breaker: trip when equity < peak*(1-X), latch until new peak; 0 = off
 BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
+# exp245 red-map bridge: block PUT entries on flat prev-day (pdchg -1..+1 pct), 0 = off
+FLATPUT_BLOCK = bool(OV.get("flatput_block", False))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -496,6 +498,7 @@ def _rej(ts, reason):
 entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
+entries_on_flatput = 0
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -651,6 +654,12 @@ for bar in bars:
                 _rej(ts, "crush")
                 entries_on_crush += 1
                 continue
+            if FLATPUT_BLOCK and dd == Direction.PUT:
+                _fp = PDCHG.get(dy)
+                if _fp is not None and -1.0 < _fp < 1.0:
+                    _rej(ts, "flatput")
+                    entries_on_flatput += 1
+                    continue
             _bs_ge2 = False
             _bs_val = None
             if BOOKSCORE_ON:
@@ -881,6 +890,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_blocked=entries_on_blocked,
            entries_on_gapup=entries_on_gapup,
            entries_on_crush=entries_on_crush,
+           entries_on_flatput=entries_on_flatput,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
            entries_on_bs=entries_on_bs,
            entries_on_vix=entries_on_vix,
