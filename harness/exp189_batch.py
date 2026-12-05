@@ -209,6 +209,8 @@ BARSFRIEND_NOFALL = bool(OV.get("barsfriend_nofall", False))
 # exp243d dd-floor bridges: NOVIX (crisis-day friend off) + ONLYPEAK (equity within 1 pct of peak only)
 BARSFRIEND_NOVIX = bool(OV.get("barsfriend_novix", False))
 BARSFRIEND_ONLYPEAK = bool(OV.get("barsfriend_onlypeak", False))
+# exp244 dd-circuit-breaker: trip when equity < peak*(1-X), latch until new peak; 0 = off
+BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -454,6 +456,7 @@ window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
 entries_barsfriend = 0
+friend_ddbreak_blocks = 0
 entry_meta = None
 entry_upday = False
 upday_trade_pnls = []
@@ -466,6 +469,7 @@ orb_up_used = orb_dn_used = False
 j_in_day = 0
 _bf_day = None
 _bf_daycount = 0
+_bf_break = False
 last_trade_win = False
 entries_on_upday = 0
 entries_on_logtail = 0
@@ -603,6 +607,11 @@ for bar in bars:
         if dy != _bf_day:
             _bf_day = dy
             _bf_daycount = 0
+        if BARSFRIEND_DDBREAK > 0.0:
+            if equity < peak * (1.0 - BARSFRIEND_DDBREAK):
+                _bf_break = True
+            elif equity >= peak:
+                _bf_break = False
         if dd is None and BARSFRIEND and len(window) >= 2:
             _fb1, _fb2 = window[-2], window[-1]
             if _fb1.close < _fb1.open and _fb2.close < _fb2.open:
@@ -621,6 +630,9 @@ for bar in bars:
                     _bf_ok = False
                 if _bf_ok and BARSFRIEND_MAXDAY and _bf_daycount >= BARSFRIEND_MAXDAY:
                     _bf_ok = False
+                if _bf_ok and _bf_break:
+                    _bf_ok = False
+                    friend_ddbreak_blocks += 1
                 if _bf_ok:
                     dd = Direction.CALL
                     _bf_entry = True
@@ -881,6 +893,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_nc=entries_on_nc,
            entries_rsilo=entries_rsilo,
            entries_barsfriend=entries_barsfriend,
+           friend_ddbreak_blocks=friend_ddbreak_blocks,
            entries_lateup=entries_lateup,
            entries_bsneg=entries_bsneg,
            entries_open20=entries_open20,
