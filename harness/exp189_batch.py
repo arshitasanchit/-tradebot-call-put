@@ -345,6 +345,14 @@ DD_GATE = OV.get("dd_gate")  # truthy = block entries in selloff state
 # exp197 IV-CRUSH gate: sidecar {date: iv_chg} (DoltHub volatility_history, causal
 # D-1/D-2 ctx). nature197: crush-day fade-edge dono era negative (-0.8/-1.5bps).
 CRUSH_BLOCK = bool(OV.get("iv_crush_block", False))
+# exp272 BS-TP BRIDGE: bookscore-conditional TP (exp270 tp15ts18 fail-bridge, exp271 forensics:
+# changed trades bs>=+1 -> -1,661.8 / bs<=0 -> +1,061.7). TP15 sirf bs<=th entries pe, baaki TP9.
+# Default-off = EXACT-safe. Causal: bookscore entry-se-pehle compute hota hai (BAKE #38 path).
+BS_TP_BRIDGE = bool(OV.get("bs_tp_bridge", False))
+BS_TP_BRIDGE_TH = float(OV.get("bs_tp_bridge_th", 0.0))
+BS_TP_BRIDGE_TP = float(OV.get("bs_tp_bridge_tp", 15.0))
+_cur_bs_bridge = {"bs": None}
+
 CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
 # exp211 BRIDGE: 12 same-sign sub-threshold book-signals composite (nature211 proof
 # score<=-2 both-era -1.4bps, score>=+2 both-era +1.0bps). Default-off.
@@ -357,7 +365,7 @@ BS_BLOCK_TH = int(OV.get("bs_block_th", -2))
 # Default 1.0 = off. Purana 60d test: -275 net par WR 57.1 pct + dd -13.04.
 VAIRAGYA_X = float(OV.get("vairagya_x", 1.0))
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
-BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0 or LOG_META
+BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0 or LOG_META or BS_TP_BRIDGE
 BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
 # exp214 BRIDGE: FRED VIXCLS prev-day spike (+3pt jump) din pe entries dono-era
 # -17.7bps avg (nature214, n=1662) — bleed-cluster detector #2. Default-off (screen).
@@ -529,6 +537,15 @@ COOLDOWN = int(OV.get("cooldown_loss", 0))
 
 START_BAL = float(OV.get("start_balance", 10000.0))
 broker = PaperBroker(starting_balance=START_BAL, leverage_proxy=8.0, underlying="BT")
+if BS_TP_BRIDGE:
+    _orig_buy = broker.buy_option
+    def _buy_bs_bridge(contract, qty, premium, direction=None):
+        res = _orig_buy(contract, qty, premium, direction)
+        if res.filled and broker.position is not None and _cur_bs_bridge["bs"] is not None \
+                and _cur_bs_bridge["bs"] <= BS_TP_BRIDGE_TH:
+            broker.position.tp_pct_override = BS_TP_BRIDGE_TP
+        return res
+    broker.buy_option = _buy_bs_bridge
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
@@ -1155,6 +1172,8 @@ for bar in bars:
             if BOOKSCORE_ON:
                 _bs, _bs_ge2 = bookscore(dy, ts, bar, window)
                 _bs_val = _bs
+                if BS_TP_BRIDGE:
+                    _cur_bs_bridge["bs"] = _bs
                 if BOOKSCORE_BLOCK and _bs <= BS_BLOCK_TH:
                     _rej(ts, "bs")
                     entries_on_bs += 1

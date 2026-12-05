@@ -799,7 +799,11 @@ class SmartExitStrategy(ConfluenceStrategy):
             if self.config.tp_ride_band and _sm is not None \
                     and self.config.tp_ride_band[0] <= _sm <= self.config.tp_ride_band[1]:
                 return "take_profit"
-        if self.config.tp_pct and current_premium >= position.entry_premium * (1 + self.config.tp_pct / 100.0):
+        # exp272 bs-TP bridge: per-position override (default None = config.tp_pct, EXACT-safe)
+        _tp_pct = getattr(position, "tp_pct_override", None)
+        if _tp_pct is None:
+            _tp_pct = self.config.tp_pct
+        if self.config.tp_pct and current_premium >= position.entry_premium * (1 + _tp_pct / 100.0):
             return "take_profit"
         if self.config.trail_arm_pct and st["peak"] >= position.entry_premium * (1 + self.config.trail_arm_pct / 100.0):
             _th = st["peak"] * (1 - self.config.trail_give_pct / 100.0)
