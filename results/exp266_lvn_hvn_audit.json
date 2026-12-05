@@ -1,0 +1,137 @@
+{
+ "exp": "exp266 LVN-PULLBACK->HVN-TARGET composite setup audit (dariusfxtrading reel 4/5: pullback into thin zone + big-traders step in + stop beyond + target next HVN)",
+ "method": "prior-day completed 5m volume profile ($0.5 bins, 3-bin smooth) -> HVN local maxima + LVN min-volume zones; long: pullback INTO zone after move-away + bull reaction (house CLV-delta proxy + volume surge) -> entry next bar open; SL zone_lo - buf*ATR; TP nearest HVN above; short mirror; SL-first walk, EOD flat, cap 3/day; causal closed-bars only",
+ "base_scan": {
+  "60d": {
+   "label": "60d",
+   "n": 4,
+   "win": 50.0,
+   "sum_r": -0.5,
+   "avg_r": -0.122,
+   "L": {
+    "n": 4,
+    "sum_r": -0.5
+   },
+   "S": {
+    "n": 0,
+    "sum_r": 0
+   },
+   "top4_share": null,
+   "worst5": [
+    -1.0,
+    -0.208,
+    0.082,
+    0.637
+   ],
+   "best5": [
+    0.637,
+    0.082,
+    -0.208,
+    -1.0
+   ],
+   "months": 1
+  },
+  "4y": {
+   "label": "4y",
+   "n": 15,
+   "win": 53.3,
+   "sum_r": -3.5,
+   "avg_r": -0.23,
+   "L": {
+    "n": 4,
+    "sum_r": -1.9
+   },
+   "S": {
+    "n": 11,
+    "sum_r": -1.6
+   },
+   "top4_share": null,
+   "worst5": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "best5": [
+    0.934,
+    0.752,
+    0.66,
+    0.601,
+    0.329
+   ],
+   "months": 12
+  },
+  "10y": {
+   "label": "10y",
+   "n": 24,
+   "win": 41.7,
+   "sum_r": -10.3,
+   "avg_r": -0.429,
+   "L": {
+    "n": 8,
+    "sum_r": -4.8
+   },
+   "S": {
+    "n": 16,
+    "sum_r": -5.5
+   },
+   "top4_share": null,
+   "worst5": [
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0
+   ],
+   "best5": [
+    0.934,
+    0.752,
+    0.66,
+    0.601,
+    0.329
+   ],
+   "months": 21
+  }
+ },
+ "family_sweep": {
+  "grid": "surge {1.2,1.5,2.0} x buf {0.1,0.25} x away {0,0.25} ATR = 12 cells x (4y+10y)",
+  "cells_10y": 12,
+  "negative_cells_10y": 12,
+  "best_cell_10y": {
+   "label": "10y:s2.0_b0.1_a0.0",
+   "n": 6,
+   "win": 50.0,
+   "sum_r": -1.9,
+   "avg_r": -0.323,
+   "L": {
+    "n": 3,
+    "sum_r": -0.1
+   },
+   "S": {
+    "n": 3,
+    "sum_r": -1.9
+   },
+   "kills": {
+    "SL": 3,
+    "TP": 3
+   },
+   "months": 5
+  }
+ },
+ "verdict": "DEAD - poora family flat-negative: har parameter cell 10y sumR negative (n up to 79, win 46.8-50.6%), dono directions ~negative (S-margin sirf low-buffer cells me +3..+5R par L ne usse zyada kaata), kills SL 40 vs TP 37 coin-flip, koi monotone pocket nahi, koi knife-edge survivor nahi. Spot-R pe hi negative - premium translation (exp256 seekh) pe aur worse hoga.",
+ "seekh": "VOLUME-PROFILE STRUCTURE SETUP DEAD (composite): LVN-pullback + delta-surge + HVN-target as independent entry = no edge. Consistent with prior coverage: lvn_stack FAILS dd bar at every multiplier (bake#30 era), lvn_thin boost REJECT (dd -34.45), HVN inverted 30% WR (video-era), POC pullback observe-list. LVN/HVN levels informational hain SPY 5m pe, tradable edge nahi - engine ka apna entry-water/tail physics hi edge hai.",
+ "external_claims_tally": {
+  "tested": 9,
+  "baked": 1,
+  "audit_survive_expired": 2,
+  "dead": 5,
+  "note": "9th claim dead; baked: zenchartism #45"
+ },
+ "baseline": "UNTOUCHED: 70t +5,958.13 / 55.7% / -214.41; 10y +20,532.72; 130 tests",
+ "staged_evidence": [
+  "harness/data/exp266_scan.json",
+  "harness/data/exp266_sweep.json",
+  "harness/scan266_lvn_hvn.py"
+ ]
+}
