@@ -4736,3 +4736,11 @@ Staged: exp256b_ddbridge.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.
 - CAUSE-KA-CAUSE (round ka gold): 1,341 module trades kaate gaye, net phir bhi gira — VIX-low calm days = module ke PROFIT days (93.8%-spot wale clean retrace setups calm me milte hain). Aur worst-dd chunk ENGINE-OWN hai — module-side koi bhi manager (equity/vix/rolling) us chunk ko chhua hi nahi sakta.
 - MANAGER-FAMILY 4/4 measured-dead: ddpause-equity, K2P-adapt-thermometer, rolling-pause, vix-governor. Baked s05 = config-space ka measured OPTIMUM. Kamzoriyan trade-offs hain, cure nahi.
 Staged: exp258_manager_vix.json. Baseline (baked) UNTOUCHED: 70t +5,958.13 / 55.7% / −214.41; 10y +20,532.72; 130 tests.
+
+## exp259 ICT/SMC SWEEP→MSS→0.71-FIB AUDIT (5 naye screenshots, "SIMPLE AND EASY MODEL") — 2025 session
+- Model: liquidity sweep (prior confirmed pivot K=3 taken) → MSS (close beyond sweep-candle extreme) → 0.71-fib retrace limit; TP = MSS extreme, SL = sweep extreme. Causal m15, SL-first conservative.
+- Arm-A (full model): n=2,002, win 34.2%, avgR +0.180, sumR +360.1R, pre +217.6 / post +142.5 dono positive, density 165-215/yr har saal → 2nd external claim jo 10y causal audit survive kiya (positive expectancy).
+- Arm-B (sweep+MSS close, no fib): n=3,129, win 68.8% par avgR −0.179, sumR −559.2R dono eras negative.
+- 🎯 GOLD SEEKH — ENTRY-PRICE INVERSION: same structure, sirf entry-location badla → sign ULTAT (−559R → +360R). Pattern/structure edge NAHI hai; 0.71-fib retrace entry-price discipline hi edge hai. Geometry bhi ulta: tight-stop (0.29R) far-target (2.45R) — zenchartism ka mirror-image design.
+- Quality-compare zenchartism (exp253): avgR 0.180 vs 0.318, sumR 360 vs 975, win 34.2% vs 93.8% (spot) — sweep-model weaker cousin. NO immediate bake; premium-translation + shootout round pending user call.
+Staged: exp259_sweepmss_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
