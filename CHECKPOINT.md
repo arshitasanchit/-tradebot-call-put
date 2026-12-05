@@ -4569,3 +4569,11 @@ User: "dono ka samjhota karwao." Teeno dimensions sweep: (1) **rule-6 group-audi
 - COMPROMISE PROFILE: vix+arm+bypass+pause05 (s1.0-0.9): r1 ✅ (+950..+1,062) / r2 ✅ dono eras / r4 ✅ EXACT / **r6 ✅ 7/10** / r3 ❌ floor −805.51 (12.20 short) — 9 size-points + 3 pause-levels me floor measured
 - VERDICT: NO BAKE stands. Ye ab closest-ever bake-candidate observe-item hai: re-audit trigger = base-dd improvement (koi future bake −793.31 ko sudhaare) ya data-growth — denominator badalne par 12.20 gap closable.
 Staged: exp245g_compromise.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-cure — rolling-peak dd-pause (12.20-gap fever-cure attempt) — DEAD, floor equity-side se bhi structural
+Hypothesis: rolling-window peak (fast local-dd catch) shallow-zone captures ko rok dega. 3 configs (X .05/.03 × W 1680/420) + EXACT PASS.
+- Results: A/C = pause05 EXACT identical; B (.03) = 4 captures paused, net +2.81, dd SAME −811.5
+- CAUSE-OF-DEAD: equity capture-decision points (vix-day mornings) pe apne local peak ke paas hoti hai — damaging captures by-construction PEAK-ADJACENT fire hote hain; dd unke baad deep hota hai (capture loss + path) = causality-trap rolling-form me. Equity-side switch se chunk-dd-future pehle se pehchanna impossible.
+- CONCLUSION: floor −805.51 ab equity-side se bhi measured-structural. Green-capture family QUADRUPLE-closed (size / mode / all-time-pause / rolling-pause) — capture-dd sirf count×size se scale hota hai, dono asymptote.
+- VERDICT: NO BAKE. Observe-item #4 stands (trigger: base-dd improvement ya data-growth — denominator change hi cure hai).
+Staged: exp245g_cure.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.

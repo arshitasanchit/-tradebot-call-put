@@ -225,6 +225,9 @@ GREEN_CAP_MODE = str(OV.get("green_cap_mode", ""))
 GREEN_CAP_BYPASS = bool(OV.get("green_cap_bypass", False))
 # exp245g-bridge3: pause capture while engine in drawdown (equity < peak*(1-X)) - dd-compounding guard
 GREEN_CAP_DDPAUSE = float(OV.get("green_cap_ddpause", 0.0))
+# exp245g-cure: rolling-window peak dd-pause (fast local drawdown catch, causal)
+GREEN_CAP_DDROLL = float(OV.get("green_cap_ddroll", 0.0))
+GREEN_CAP_DDROLL_W = int(OV.get("green_cap_ddroll_w", 1680))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -516,6 +519,7 @@ entries_greencap = 0
 _gc_day = None
 _gc_calls = 0
 _gc_entry = False
+_eq_hist = []
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -669,7 +673,12 @@ for bar in bars:
                     _bf_daycount += 1
                     entries_barsfriend += 1
         if dd is None and GREEN_CAP_H > 0.0 and j_in_day < int(GREEN_CAP_H * 12) and _gc_calls == 0:
+            if GREEN_CAP_DDROLL > 0.0:
+                _eq_hist.append(equity)
             _gc_ok = GREEN_CAP_DDPAUSE <= 0.0 or equity >= peak * (1.0 - GREEN_CAP_DDPAUSE)
+            if _gc_ok and GREEN_CAP_DDROLL > 0.0 and _eq_hist:
+                _rp = max(_eq_hist[-GREEN_CAP_DDROLL_W:])
+                _gc_ok = equity >= _rp * (1.0 - GREEN_CAP_DDROLL)
             if _gc_ok and GREEN_CAP_MODE == "vix":
                 _gc_ok = bool(VIX_SPIKE.get(dy))
             elif GREEN_CAP_MODE == "pddn":
