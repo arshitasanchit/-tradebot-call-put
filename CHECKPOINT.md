@@ -4619,3 +4619,11 @@ Staged: exp247_component_secrets.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t
 - MOON "Bitcoin": 8 phases × 210k bars SAB 50.42-50.91% = CLEANEST NULL — moon ka is market me koi secret nahi; full-moon +92 trade-level = engine-clustering noise (n=62).
 - VERDICT: NO NEW BRIDGE — 4 indicators descriptive of already-harvested dip/crisis states; moon formally dead. Sab claims TikTok-views se bade nahi.
 Staged: exp248_indicator_audit.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp249 SMC-AUDIT (Instagram "SIMPLE STRATEGY": Uptrend→BOS→LiquidityGrab→FVG→Entry) — 2025 session
+- 10y 5-min bars (210k), sab causal (swings k=3 confirmation-lagged), horizons +30min/+1h vs baseline (52.6%/53.4% win).
+- FULL SMC LONG: n=3 in 10y — pattern itna restrictive ki untradeable (density-bar concept hi inka病).
+- Components: bull FVG (n=25,373) ≈ baseline (+0.0014/+0.0062, win 52.8/53.5) — no edge; grab-reclaim long (n=109) NEGATIVE (−0.033%, win 41-49% vs baseline 52-53%); grab-short mirror (n=11,638) ≈ baseline; full-short (n=22,045) ≈ baseline.
+- SEEKH: SCALE-DEPENDENCE — 5-min stop-hunt grab-reclaim = chop/negative; wahi structure day-scale + breadth/regime context me (engine brkdn designed-edge) = +edge. Pattern ke paas context nahi, sirf geometry hai.
+- VERDICT: NO BRIDGE — SMC template is market pe formally noise (har component ≈ baseline ya worse, full pattern n=3). AI-content strategy verified-as-noise.
+Staged: exp249_smc_audit.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
