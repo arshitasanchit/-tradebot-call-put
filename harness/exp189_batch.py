@@ -234,8 +234,9 @@ FVG_TOUCH_SIZE = float(OV.get("fvg_touch_size", 1.0))
 FVG_TOUCH_MAX = int(OV.get("fvg_touch_max", 2))
 # exp256 m15-retrace module (zenchartism 4-step): m15 CHoCH->FVG->retrace entry,
 # native spot tgt/SL exits + SmartExit backstop. Causal: pivots K m15-bars lag.
-M15_ON = int(OV.get("m15_on", 0))
-M15_SIZE = float(OV.get("m15_size", 1.0))
+# BAKED (exp256b, user-authorized r3-waiver): defaults = s05 config (on, 0.5x).
+M15_ON = int(OV.get("m15_on", 1))
+M15_SIZE = float(OV.get("m15_size", 0.5))
 M15_MAX = int(OV.get("m15_max", 3))
 M15_K = int(OV.get("m15_k", 3))
 M15_TIMEOUT = int(OV.get("m15_timeout", 96))

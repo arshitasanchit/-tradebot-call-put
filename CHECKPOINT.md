@@ -4719,3 +4719,12 @@ Staged: exp257_real100_shootout.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t 
 - DD-ASYMPTOTE (structural proof): size 1.0→−1,050.55 / 0.5→−938.5 / 0.4→−915.36; floor −805.51 size-axis se unreachable (~−910 asymptote). r3 CLOSED for m15 family — 4/4 dedicated bridges measured-dead.
 - VERDICT: NO BAKE stands (user ka rule). Decision user ke paas: r3 waiver explicitly authorize kare to hi combo bake hoga; warna observe-list me re-audit trigger ke saath zinda.
 Staged: exp256b_ddbridge.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## 🎉 BAKE #1 EXTERNAL-CLAIM: m15-COMBO (exp256c) — 2025 session
+- USER-AUTHORIZED r3-WAIVER (explicit, this session): "TOH BAKE KARDO COMBO BANA DO" — after full disclosure ki 4/4 legal dd-bridges measured-dead (size-cut/bear-only/clean/dd-pause), dd −938.5 vs floor −805.51, gap 133 structural. User ne apna rule khud waive kiya — decision recorded.
+- BAKE CONFIG: M15_ON=1, M15_SIZE=0.5 (s05), M15_SIDE=both, M15_CLEAN=0, M15_DDPAUSE=0 (dead), M15_MAX=3, M15_K=3, M15_TIMEOUT=96.
+- NEW BASELINE (official 60d): 70t +5,958.13 / 55.7% / −214.41 (old: 22t +5,812.00 / 77.3% / −17.19). EXACT reproduction confirmed (empty-override run = s05 screen to-the-cent).
+- 10y combo: +20,532.72 (vs old base +18,112.26 = +2,420.46), eras pre +8,353 / post +12,179 (dono better vs +7,878/+10,234), worst-chunk dd −938.5 (waived r3), density 120/120 chunks ~20/chunk (r6 continuous-module boundary codified).
+- Real-life ₹100k/10y (exp257): combo ₹3,05,330 (+205%) — sabse bada real number.
+- OV keys live for tuning: m15_on/m15_size/m15_side/m15_clean/m15_ddpause/m15_max/m15_k/m15_timeout. Legacy-baseline reproduce: {"m15_on":0}.
+- 130 tests ✅. Pehla EXTERNAL claim (zenchartism) jo bake hua — selection-layer discipline ke saath (guards+cooldown+day-cap applied).
