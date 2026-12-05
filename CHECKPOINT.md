@@ -4490,3 +4490,12 @@ User: "andha-avoidance seekh apply karke bake try karo." Bucket forensic (FULL-d
 - NAYA SEEKH: **RETROSPECTIVE-RANGE MIRAGE** — forensic definition entry-time computable hona chahiye, warna structure invert ho sakta hai (B6-units family #4: DST-units, trade-units, ab range-units)
 - VERDICT: NO BAKE. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00; 130 tests.
 Staged: exp246_rangefloor.json. Surgery PUT_RANGEFLOOR default-off EXACT-committed (203e0d3).
+
+## exp247 — SEEKH-APPLY AUDIT: SANITY gate BUG FIX + ex-ante sanity = CLEANEST-EVER zero-harm candidate, NO BAKE (density)
+exp246 seekh (retrospective-range mirage) ko poore gate-stack pe apply kiya — causal audit: VIX_SPIKE OK (prev-day close), UPDAY OK (pdchg), T67 OK (backward-break). **SANITY me BUG mila**: window chunk-global (all-history hi/lo + window[0] = chunk-first-bar) — sanity_block=True sirf 4t (18/22 wrongly blocked).
+- FIX: ex-ante day-scoped running range vs day-open. EXACT PASS 22t +5,812.00
+- Official: 0 blocks (all thresholds) = EXACT. 10y: th.04 EXACT / th.03 +334 (2 blocks) / **th.02 +1,377.37 (4 blocks, 518t +19,489.63)**
+- Blocked 4 = SAB LOSERS (-18.98/-431.72/-315.31/-611.36 = -1,377.37 chunk-exact), dd EXACT -793.31, post-era EXACT, official EXACT, sensitivity monotone — **5/6 rules PASS, zero measured downside**
+- rule-6 (4y chunk-audit 6/10) FAIL STRUCTURAL: 4 triggers/10y = 0.4/yr density (T7-wall). NO BAKE.
+- GOLD: exp245-246 era me sanity REJECT tha retrospective definition pe (-4,275) — ex-ante definition pe FLIP ho ke +1,377 zero-harm nikla. Observe #3 created (re-audit: data growth / density).
+Staged: exp247_sanity_exante.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00; 130 tests.

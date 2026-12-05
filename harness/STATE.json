@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 246,
- "next_exp": 247,
+ "last_exp": 247,
+ "next_exp": 248,
  "last_round_name": "exp243d dd-floor bridges (NOVIX/ONLYPEAK): best dd -806.09 (gap -12.8), 11 variants \u2014 rule-3 PROVEN STRUCTURAL (dd additive-nahi seekh: correlated-positive stream combined-dd badhata hai, anti-correlated = engine already). Family FULLY CLOSED, observe #2 stands. Baseline UNTOUCHED BAKE#44: official 22t +5,812.00/77.3%/-17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.",
- "last_round_commit": "exp246-rangefloor-rejected",
+ "last_round_commit": "exp247-sanity-exante-closed",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5812.0,
@@ -120,6 +120,12 @@
    "evidence": "17 variants (exp243/243d/244): 10y +739..+2,675 era-both-better, official +56..+1,002, sensitivity monotone \u2014 dd floor -804..-885 vs base -793.31 unreachable. exp244 detect-and-act breaker (equity<peak*(1-X) latch) bhi floor cross nahi kar sakta: causality trap (trigger equity<peak, damage equity~peak chunk-41 start) + trade-level 2-point satisfiability (chunk-41 micro-bleeds -4.65 vs chunk-38 tail-gold +147 inseparable). Threshold->0 = friend OFF = degenerate. NO BAKE rule-3.",
    "added": "exp243",
    "re_audit": "base-dd change (naya bake) ya cost-model change"
+  },
+  {
+   "item": "ex-ante sanity gate (day running-range >= 2pct at entry-time, day-open denom)",
+   "evidence": "5/6 rules PASS: 10y +1,377.37 (4 blocked, SAB losers, chunk-exact), dd EXACT -793.31, official EXACT, post-era EXACT, sensitivity monotone. rule-6 density FAIL structural (0.4 triggers/yr). exp246 seekh ne retrospective-REJECT (-4,275) ko FLIP kiya.",
+   "added": "exp247",
+   "re_audit": "data growth ya density change (naye triggers accumulate ho to 4y chunk-audit phir se)"
   }
  ]
 }
