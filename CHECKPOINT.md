@@ -4845,3 +4845,13 @@ Staged: exp269_po3_bias_audit.json (+evidence JSON + scanner). Baseline (baked c
 - 🎯 SEEKH (3): (1) TP x TIME-STOP COUPLED — deep-TP ko time chahiye par extra-time bina deep-TP ke losers ko lamba karta hai; interaction surface ab poora measured. (2) EXIT-PEAK REAL — pehli baar exit-param pe monotone-nahi PEAK (AUDIT-R != ENGINE-R seekh ka 5th confirm: exp264 standalone depth-monotone, in-engine peak). (3) Pre-registration discipline: 4-cell bounded refinement, koi fishing nahi.
 - Baseline UNTOUCHED: 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests.
 Staged: exp270_tailroom_results.json + exp270_official_screens.json (harness/data/). Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp271 tp15ts18 FAIL-BRIDGE forensics — BRIDGE IMPOSSIBLE (exp237 seekh 2nd confirm at 10y scale)
+- User order: "jaha fail hua waha bridge laga sakta hai?" — exp270 ke dono fail-points (pre-era -119.99, 2026 -653.90) pe bridge attempt.
+- Method: 14 changed 10y chunks (8 better +3,071 / 6 worse -2,555) dono configs me trade-logs ke saath rerun -> 35 changed trades -> causal separator sweep.
+- Official 60d diff: TP15 gain EK monster runner (2026-11-25 +580.66, 1524->2105) minus EK give-back (2026-09-16 -275.44 = wahi exp237 TP9-exiter) minus small bleed — exp237 ka exact echo.
+- Chunk-level VIX split FAIL (VIX<16 me bhi loss-chunk 2018-10-05 VIX 14.8; VIX>=20 dono-side). Trade-level: side FAIL (put n=24 sum -601.9, winners+losers dono put), VIX-level FAIL (sab thresholds mixed), VIX-chg FAIL.
+- VERDICT: changed trades ex-ante INDISTINGUISHABLE — separator-conditional TP bridge DEAD; trail give-back bridge pehle hi DEAD (exp238 floor-collapse). tp15ts18 bridge IMPOSSIBLE — observe-list #4 flip-switch (fx:{tp_pct:15.0}) documented state me rahega, koi in-code change nahi.
+- 🎯 SEEKH — BRIDGE-DEATH PATTERN: exit-side improvements ka bridge feature-space me exist hi nahi karta — TP9/TP15 dono same entry pe lagte hain, farak entry-ke-BAAD premium path ka hai jo ex-ante unknowable. Entry-side candidates ke paas separator hota hai (structure/gate), exit-side ke paas nahi. exp237 (official) + exp271 (10y) = 2 confirms.
+- Baseline UNTOUCHED: 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests.
+Staged: exp271_bridge_forensics.json (harness/data/).

@@ -1,0 +1,24 @@
+{
+ "exp": 271,
+ "name": "tp15ts18 FAIL-BRIDGE forensics (exp270 fail-points: pre-era -119.99 / 2026 -653.90 / per-year 4-7)",
+ "method": "14 changed 10y chunks dono configs (base TP9 vs TP15) trade-log ke saath rerun -> 35 changed trades -> causal separator sweep (side / VIX level / VIX chg) chunk-level + trade-level",
+ "official_60d_diff": "20 changed day-aggregates of 70; gain EK trade (2026-11-25 +580.66 monster runner 1524->2105) minus EK give-back (2026-09-16 -275.44, wahi exp237 TP9-exiter) minus small bleed",
+ "chunk_level": {
+  "changed_chunks": 14,
+  "better": "8 (+3,071)",
+  "worse": "6 (-2,555)",
+  "vix_split": "FAIL - VIX<16 +771 par 2018-10-05 (VIX 14.8) loss-chunk; VIX>=20 mixed (2020-08-07 VIX 22.2 +1069 vs 2020-06-09 VIX 27.6 -954)"
+ },
+ "trade_level_35": {
+  "side_split": "FAIL - put n=24 sum -601.9 (biggest winners AND losers dono put: 2024-12-18 +928.9 / 2020-06-16 -955.9 / 2018-02-28 -879.8); call n=11 +1.8",
+  "vix_split": "FAIL - VIX<16/20/25 sab thresholds pe dono-side mixed",
+  "verdict": "changed trades ex-ante INDISTINGUISHABLE - runner-continues vs give-back ka koi causal separator nahi (side, VIX, VIX-chg sab fail)"
+ },
+ "bridge_paths_status": {
+  "separator-conditional TP": "DEAD - koi causal feature nahi mila (exp237 seekh 2nd confirm at 10y scale)",
+  "trail give-back family (exp238)": "DEAD already - floor dominate, TP9-equivalent + slippage collapse",
+  "conclusion": "tp15ts18 bridge IMPOSSIBLE - candidate observe-list #4 pe documented flip-switch ke saath rahega (fx:{tp_pct:15.0}), koi in-code change nahi"
+ },
+ "seekh": "BRIDGE-DEATH PATTERN: exp237 (official) + exp271 (10y) dono jagah TP-exit delta trades ex-ante identical nikle - exit-side improvements ka bridge feature-space me exist hi nahi karta kyunki TP9/TP15 dono same entry pe lagte hain; farak sirf ENTRY-KE-BAAD premium path ka hai jo ex-ante unknowable hai. Entry-side candidates ke paas separator hota hai, exit-side ke paas nahi.",
+ "baseline": "UNTOUCHED 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests"
+}
