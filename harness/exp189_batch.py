@@ -241,6 +241,7 @@ M15_K = int(OV.get("m15_k", 3))
 M15_TIMEOUT = int(OV.get("m15_timeout", 96))
 M15_SIDE = str(OV.get("m15_side", "both"))
 M15_CLEAN = int(OV.get("m15_clean", 0))
+M15_DDPAUSE = float(OV.get("m15_ddpause", 0.0))  # pause module entries while equity < peak*(1-X)
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -794,7 +795,7 @@ for bar in bars:
                         boosted += 1
             _fvg_signal = None
         elif M15_ON and _m15_sig_dir is not None and _m15_day_count < M15_MAX:
-            _m15_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter()
+            _m15_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter() or (M15_DDPAUSE > 0.0 and equity < peak * (1.0 - M15_DDPAUSE))
             if not _m15_block and j_in_day >= 3:
                 _m15_dc = Direction.CALL if _m15_sig_dir == "bull" else Direction.PUT
                 _m15_c2 = broker.pick_contract("BT", _m15_dc)
