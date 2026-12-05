@@ -232,6 +232,13 @@ GREEN_CAP_ADAPT = int(OV.get("green_cap_adapt", 0))
 FVG_TOUCH_ON = bool(int(OV.get("fvg_touch_on", 0)))
 FVG_TOUCH_SIZE = float(OV.get("fvg_touch_size", 1.0))
 FVG_TOUCH_MAX = int(OV.get("fvg_touch_max", 2))
+# exp256 m15-retrace module (zenchartism 4-step): m15 CHoCH->FVG->retrace entry,
+# native spot tgt/SL exits + SmartExit backstop. Causal: pivots K m15-bars lag.
+M15_ON = int(OV.get("m15_on", 0))
+M15_SIZE = float(OV.get("m15_size", 1.0))
+M15_MAX = int(OV.get("m15_max", 3))
+M15_K = int(OV.get("m15_k", 3))
+M15_TIMEOUT = int(OV.get("m15_timeout", 96))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -536,6 +543,26 @@ _fvg_day_count = 0
 _fvt_entered_bar = False
 entries_fvgtouch = 0
 entry_fvgtouch = False
+_m15_bars = []
+_m15_cur = None
+_m15_bucket = None
+_m15_m = -1
+_m15_last_ph = None
+_m15_last_pl = None
+_m15_state = 0
+_m15_tgt = None
+_m15_sl = None
+_m15_arm_m = -1
+_m15_fvg_top = None
+_m15_fvg_bot = None
+_m15_fvg_form = -1
+_m15_sig_dir = None
+_m15_day_count = 0
+_m15_entered_bar = False
+_m15_entry_bar = -1
+_m15_lvl = None
+entries_m15 = 0
+entry_m15 = False
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -563,6 +590,9 @@ for bar in bars:
         _fvg_prev2_l = None
         _fvg_day_count = 0
         _fvt_entered_bar = False
+        _m15_day_count = 0
+        _m15_entered_bar = False
+        _m15_sig_dir = None
         _rf_hi = None
         _rf_lo = None
     window.append(bar)
@@ -605,11 +635,89 @@ for bar in bars:
         _fvg_prev2_l = _fvg_prev_l
         _fvg_prev_h = bar.high
         _fvg_prev_l = bar.low
+    if M15_ON:
+        _m15_entered_bar = False
+        _m15_slot = (ts.hour * 60 + ts.minute) // 15
+        if _m15_cur is None or _m15_slot != _m15_bucket:
+            if _m15_cur is not None:
+                _m15_bars.append(list(_m15_cur))
+                _m15_m += 1
+                _mb = _m15_bars
+                _mm = len(_mb) - 1
+                if _mm >= 2 * M15_K:
+                    _mj = _mm - M15_K
+                    _mh = _mb[_mj][1]
+                    if _mh > max(_mb[_z][1] for _z in range(_mj - M15_K, _mj)) and _mh > max(_mb[_z][1] for _z in range(_mj + 1, _mj + M15_K + 1)):
+                        _m15_last_ph = (_mj, _mh)
+                    _ml = _mb[_mj][2]
+                    if _ml < min(_mb[_z][2] for _z in range(_mj - M15_K, _mj)) and _ml < min(_mb[_z][2] for _z in range(_mj + 1, _mj + M15_K + 1)):
+                        _m15_last_pl = (_mj, _ml)
+                if _m15_state == 0 and _m15_last_ph is not None and _m15_last_pl is not None:
+                    _m15_c = _mb[_mm][3]
+                    _m15_cp = _mb[_mm - 1][3] if _mm > 0 else None
+                    if _m15_c > _m15_last_ph[1] and not (_m15_cp is not None and _m15_cp > _m15_last_ph[1]):
+                        if _m15_last_pl[1] < _m15_last_ph[1]:
+                            _m15_state = 1
+                            _m15_tgt = _m15_last_ph[1]
+                            _m15_sl = _m15_last_pl[1]
+                            _m15_arm_m = _mm
+                            _m15_fvg_top = _m15_fvg_bot = None
+                            _m15_fvg_form = -1
+                    elif _m15_c < _m15_last_pl[1] and not (_m15_cp is not None and _m15_cp < _m15_last_pl[1]):
+                        if _m15_last_ph[1] > _m15_last_pl[1]:
+                            _m15_state = 1
+                            _m15_tgt = _m15_last_pl[1]
+                            _m15_sl = _m15_last_ph[1]
+                            _m15_arm_m = _mm
+                            _m15_fvg_top = _m15_fvg_bot = None
+                            _m15_fvg_form = -1
+                elif _m15_state == 1:
+                    _m15_bull = _m15_sl < _m15_tgt
+                    if (_m15_bull and _mb[_mm][3] < _m15_sl) or ((not _m15_bull) and _mb[_mm][3] > _m15_sl):
+                        _m15_state = 0
+                    else:
+                        if _mm - 2 >= _m15_arm_m:
+                            if _m15_bull and _mb[_mm][2] > _mb[_mm - 2][1]:
+                                _m15_fvg_top = _mb[_mm][2]
+                                _m15_fvg_bot = _mb[_mm - 2][1]
+                                _m15_fvg_form = _mm
+                            elif (not _m15_bull) and _mb[_mm][1] < _mb[_mm - 2][2]:
+                                _m15_fvg_bot = _mb[_mm][1]
+                                _m15_fvg_top = _mb[_mm - 2][2]
+                                _m15_fvg_form = _mm
+            _m15_cur = [bar.open, bar.high, bar.low, bar.close]
+            _m15_bucket = _m15_slot
+        else:
+            _m15_cur[1] = max(_m15_cur[1], bar.high)
+            _m15_cur[2] = min(_m15_cur[2], bar.low)
+            _m15_cur[3] = bar.close
+        if _m15_state == 1 and _m15_fvg_top is not None and _m15_sig_dir is None:
+            _m15_bull = _m15_sl < _m15_tgt
+            if _m15_bull and bar.low <= _m15_fvg_top and bar.low > _m15_sl and bar.close > _m15_sl:
+                _m15_sig_dir = "bull"
+            elif (not _m15_bull) and bar.high >= _m15_fvg_bot and bar.high < _m15_sl and bar.close < _m15_sl:
+                _m15_sig_dir = "bear"
     broker.feed_bars(window)
     pos = broker.open_position()
     if pos:
         q = broker.get_option_premium(pos.contract)
-        reason = s.should_exit(pos, window, q.premium)
+        reason = None
+        if entry_m15 and _m15_lvl is not None:
+            _m_dir, _m_tgt, _m_sl = _m15_lvl
+            if _m_dir == "bull":
+                if bar.low <= _m_sl:
+                    reason = "m15_sl"
+                elif bar.high >= _m_tgt:
+                    reason = "m15_tgt"
+            else:
+                if bar.high >= _m_sl:
+                    reason = "m15_sl"
+                elif bar.low <= _m_tgt:
+                    reason = "m15_tgt"
+        if not reason and M15_TIMEOUT > 0 and entry_m15 and _m15_entry_bar >= 0 and bar_i - _m15_entry_bar >= M15_TIMEOUT:
+            reason = "m15_to"
+        if not reason:
+            reason = s.should_exit(pos, window, q.premium)
         if not reason and entry_rsilo:
             _upnl = (q.premium - pos.entry_premium) * 100.0 * pos.qty
             if RSILO_SL is not None and _upnl <= -RSILO_SL:
@@ -640,6 +748,9 @@ for bar in bars:
                     entry_gc = False
                 if entry_fvgtouch:
                     entry_fvgtouch = False
+                if entry_m15:
+                    entry_m15 = False
+                    _m15_lvl = None
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       bars=(s._exit_state.get(pos.contract, {}) or {}).get("bars"),
                                       **(entry_meta or {})))
@@ -678,6 +789,32 @@ for bar in bars:
                     if dy in BOOST_FTD:
                         boosted += 1
             _fvg_signal = None
+        elif M15_ON and _m15_sig_dir is not None and _m15_day_count < M15_MAX:
+            _m15_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter()
+            if not _m15_block and j_in_day >= 3:
+                _m15_dc = Direction.CALL if _m15_sig_dir == "bull" else Direction.PUT
+                _m15_c2 = broker.pick_contract("BT", _m15_dc)
+                _m15_q = broker.get_option_premium(_m15_c2)
+                _m15_qty = int(risk.position_size(_m15_q.premium, balance=broker.balance))
+                if M15_SIZE != 1.0 and _m15_qty > 0:
+                    _m15_qty = max(1, int(_m15_qty * M15_SIZE))
+                if _m15_qty > 0 and broker.buy_option(_m15_c2, _m15_qty, _m15_q.premium).filled:
+                    open_side = "call" if _m15_sig_dir == "bull" else "put"
+                    entry_upday = False
+                    entry_nc = False
+                    entry_rsilo = False
+                    entry_gc = False
+                    entry_fvgtouch = False
+                    entry_m15 = True
+                    entries_m15 += 1
+                    _m15_day_count += 1
+                    _m15_entered_bar = True
+                    _m15_entry_bar = bar_i
+                    _m15_lvl = (_m15_sig_dir, _m15_tgt, _m15_sl)
+                    if LOG_META:
+                        entry_meta = dict(pdchg=PDCHG.get(dy), tod=ts.hour * 60 + ts.minute, m15=True)
+                    _m15_state = 0
+            _m15_sig_dir = None
         if S2 is not None:
             S2.breadth_pos_frac = pf
             S2.breadth_neg_frac = nf
@@ -771,7 +908,7 @@ for bar in bars:
                     _gc_qty = int(risk.position_size(_gc_qt.premium, balance=broker.balance))
                     if GREEN_CAP_SIZE != 1.0 and _gc_qty > 0:
                         _gc_qty = max(1, int(_gc_qty * GREEN_CAP_SIZE))
-                    if not _fvt_entered_bar and _gc_qty > 0 and broker.buy_option(_gc_c2, _gc_qty, _gc_qt.premium).filled:
+                    if not _fvt_entered_bar and not _m15_entered_bar and _gc_qty > 0 and broker.buy_option(_gc_c2, _gc_qty, _gc_qt.premium).filled:
                         open_side = "call"
                         entry_upday = False
                         entry_nc = False
@@ -1025,7 +1162,7 @@ for bar in bars:
             if NONCARRIER_ADAPT and _nc_tag and len(nc_hist) >= NONCARRIER_ADAPT_K and sum(nc_hist[-NONCARRIER_ADAPT_K:]) < 0 and qty > 0:
                 qty = max(1, int(qty * NONCARRIER_ADAPT_SIZE))
                 entries_on_nc += 1
-            if not _fvt_entered_bar and qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
+            if not _fvt_entered_bar and not _m15_entered_bar and qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 _rej(ts, "taken")
                 open_side = dd.value
                 entry_upday = _is_upday
@@ -1051,6 +1188,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_rangefloor=entries_on_rangefloor,
            entries_greencap=entries_greencap,
            entries_fvgtouch=entries_fvgtouch,
+           entries_m15=entries_m15,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
            entries_on_bs=entries_on_bs,
            entries_on_vix=entries_on_vix,
