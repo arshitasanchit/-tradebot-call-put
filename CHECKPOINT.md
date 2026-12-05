@@ -4744,3 +4744,11 @@ Staged: exp258_manager_vix.json. Baseline (baked) UNTOUCHED: 70t +5,958.13 / 55.
 - 🎯 GOLD SEEKH — ENTRY-PRICE INVERSION: same structure, sirf entry-location badla → sign ULTAT (−559R → +360R). Pattern/structure edge NAHI hai; 0.71-fib retrace entry-price discipline hi edge hai. Geometry bhi ulta: tight-stop (0.29R) far-target (2.45R) — zenchartism ka mirror-image design.
 - Quality-compare zenchartism (exp253): avgR 0.180 vs 0.318, sumR 360 vs 975, win 34.2% vs 93.8% (spot) — sweep-model weaker cousin. NO immediate bake; premium-translation + shootout round pending user call.
 Staged: exp259_sweepmss_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp260 VWAP+EMA SHORT-FLIP AUDIT (Investalogy) — 2025 session
+- Scheme: short when close < VWAP AND < EMA; exit when both above. NO SL/target defined (finding #1: unbounded risk). VWAP futures-only caveat documented (spot proxy used).
+- Result (10y m15, causal): EMA9 n=4,203 win 23.8% avg −0.0214%/t | EMA20 n=3,201 win 23.5% −0.0283% | EMA50 n=1,899 win 23.1% −0.0259% — SAB negative, dono eras raw-sum negative. Worst trade −6.26% (open-ended).
+- Compounded +38-58% = log-dominance artifact (units-mirage family) — additive expectancy NEGATIVE = honest verdict.
+- 🎯 SEEKH — LATE-SHORT ANTI-EDGE: shorting AFTER the fall (below both anchors) = late chase; fade-tilt family 4th confirm. Short-only flip on rising SPY = structural headwind.
+- VERDICT: FAILS 10y causal audit — 3rd external claim tested, 2nd rejected (zenchartism + sweep-fib survive; VWAP-EMA dead). Baseline UNTOUCHED.
+Staged: exp260_vwapema_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
