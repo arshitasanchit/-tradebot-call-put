@@ -213,6 +213,8 @@ BARSFRIEND_ONLYPEAK = bool(OV.get("barsfriend_onlypeak", False))
 BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
 # exp245 red-map bridge: block PUT entries on flat prev-day (pdchg -1..+1 pct), 0 = off
 FLATPUT_BLOCK = bool(OV.get("flatput_block", False))
+# exp246 seekh-apply: block PUT entry when entry close sits below X of day-range (dip-bottom fade guard); 0 = off
+PUT_RANGEFLOOR = float(OV.get("put_rangefloor", 0.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -499,6 +501,7 @@ entries_on_blocked = 0
 entries_on_gapup = 0
 entries_on_crush = 0
 entries_on_flatput = 0
+entries_on_rangefloor = 0
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -518,8 +521,14 @@ for bar in bars:
         orb_hi = orb_lo = None
         orb_up_used = orb_dn_used = False
         j_in_day = 0
+        _rf_hi = None
+        _rf_lo = None
     window.append(bar)
     j_in_day += 1
+    if PUT_RANGEFLOOR > 0.0:
+        _rf_c = bar.close
+        _rf_hi = _rf_c if _rf_hi is None else max(_rf_hi, _rf_c)
+        _rf_lo = _rf_c if _rf_lo is None else min(_rf_lo, _rf_c)
     closes_all.append(bar.close)
     if _rsi_prev is not None:
         _ch = bar.close - _rsi_prev
@@ -659,6 +668,11 @@ for bar in bars:
                 if _fp is not None and -1.0 < _fp < 1.0:
                     _rej(ts, "flatput")
                     entries_on_flatput += 1
+                    continue
+            if PUT_RANGEFLOOR > 0.0 and dd == Direction.PUT and _rf_hi and _rf_hi > _rf_lo:
+                if (bar.close - _rf_lo) / (_rf_hi - _rf_lo) < PUT_RANGEFLOOR:
+                    _rej(ts, "rangefloor")
+                    entries_on_rangefloor += 1
                     continue
             _bs_ge2 = False
             _bs_val = None
@@ -891,6 +905,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_gapup=entries_on_gapup,
            entries_on_crush=entries_on_crush,
            entries_on_flatput=entries_on_flatput,
+           entries_on_rangefloor=entries_on_rangefloor,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
            entries_on_bs=entries_on_bs,
            entries_on_vix=entries_on_vix,
