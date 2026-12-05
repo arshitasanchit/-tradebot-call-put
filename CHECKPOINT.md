@@ -4816,3 +4816,13 @@ Staged: exp266_lvn_hvn_audit.json (+2 evidence JSONs + scan266_lvn_hvn.py). Base
 - 🎯 SEEKH — SPOT-R SURVIVAL ≠ PREMIUM VALUE: dono-eras-positive cell bhi economically zero ho sakta hai. R-units ka economic-size check (avg spot-move × leverage) premium-translation se pehle. Structurally-surviving-but-zero = whisper-edge → na bake, na observe-list (exp256 spot-WR-mirage 3rd confirm).
 - External claims: 10 tested → 1 BAKED (zenchartism #45), 2 audit-survive-expired, 7 dead. Baseline UNTOUCHED.
 Staged: exp267_tl_choch_fvg_audit.json (+2 evidence JSONs + scan267_tl_choch_fvg.py). Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp268 LAKH-SHOOTOUT (dono mechanisms ko ₹1,00,000, poora 10y, real-premium environment) — user order
+- Order: exp267 reel-mechanism (GZ0618|T10) aur humara engine — dono alag, dono ko ₹1,00,000, paper-flat nahi, premium-wala real environment, compounding, kaun badhta hai.
+- Surgery: start_balance OV key (default 10000.0 = EXACT-safe) — PaperBroker + equity/dd baseline; EXACT PASS 70t +5,958.13 to-the-cent, 130 tests (mid-round commit).
+- ENGINE ARM (native, sequential 120 chunks, balance-carry): ₹1,00,000 → **₹2,65,730.86 (+165.7%, CAGR ~10.4%)**; 2,902 trades; era PnL pre +52,921 / post +112,810; worst point chunk-9 (2017-09-06) ₹97,089 (−9.3%) se recover; 58/120 chunks negative — tail-physics (chhote losses, bade winners) balance-path upar rakha.
+- SCHEME ARM (reel GZ0618|T10, same ₹1L, same 3.704% deploy rule, premium ×8 sim): ₹1,00,000 → **₹1,00,629.57 (+0.63% poore 10y me)**, maxDD −0.95%. Spread/theta bhi EXCLUDE the (approx, exp257 convention) — phir bhi zero.
+- VERDICT: ENGINE 264x zyada growth. Reel-mechanism premium me paise hi nahi banata (exp267 seekh ka live-confirm); engine ka baked stack real-premium compounding me bhi edge rakhta hai.
+- 🎯 SEEKH — MECHANISM-VS-MECHANISM test: structural-pass + premium-zero claim ko engine ke against paison me khada karo — difference khud bolta hai (264x). Compounding me era-mix matter: post-2022 ne 2/3rd growth diya.
+- Imaandari: real broker orders sandbox se nahi — 'real money environment' = native engine premium paths + compounding (exp257 convention). Scheme arm approx (no spread/theta) = usko fayda mila, phir bhi haara.
+Staged: exp268_lakh_shootout.json (+2 evidence JSONs). Baseline UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
