@@ -105,6 +105,13 @@ if RSILO_ON:
     _d2["rsi_block_lo"] = 0.0
     S2 = type(s)(SmartExitConfig(**{**_d2, **BASE}))
 
+# exp273 VOL-TARGET SIZING (tail-risk sizing seekh exp272): qty mult = (vts_ref/prev-day-VIX)^vts_k,
+# capped vts_cap. Monster-din (VIX-spike) size chhota, calm bread-and-butter din bada = anti-monster
+# by construction (delta distributed, monster-lumpy NAHI). Causal: FRED prev-day close.
+VTS_REF = float(OV.get("vts_ref", 0.0))  # 0 = off (EXACT-safe)
+VTS_K = float(OV.get("vts_k", 0.5))
+VTS_CAP = float(OV.get("vts_cap", 2.0))
+
 RISK_KW = dict(adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
                after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
                vol_dry_mult=0.5, or_break_mult=1.5, range_middle_mult=1.0,
@@ -117,15 +124,20 @@ RISK_KW.update(OV.get("risk", {}))
 BOOST_SET = set(OV.get("boost_days", []))
 BOOST_MULT = float(OV.get("boost_mult", 1.0))
 
-if BOOST_SET:
+if BOOST_SET or VTS_REF > 0.0:
     class BoostRisk(AdaptiveRiskManager):
         day_tag = None
 
         def position_size(self, premium, balance=None):
             base = super().position_size(premium, balance=balance)
-            if self.day_tag in BOOST_SET:
-                return max(1, int(base * BOOST_MULT))
-            return base
+            out = base
+            if BOOST_SET and self.day_tag in BOOST_SET:
+                out = max(1, int(out * BOOST_MULT))
+            if VTS_REF > 0.0:
+                _v = _prev_vix(self.day_tag)
+                if _v:
+                    out = max(1, int(out * min(VTS_CAP, (VTS_REF / _v) ** VTS_K)))
+            return out
     risk = BoostRisk(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
 else:
     risk = AdaptiveRiskManager(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
@@ -247,7 +259,7 @@ M15_DDPAUSE = float(OV.get("m15_ddpause", 0.0))  # pause module entries while eq
 # VIXCLS >= X (causal: FRED prev-day close known at open). Uncovered/None = allow.
 M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
 _M15_VIX = {"fn": None}
-if M15_VIXMIN > 0.0:
+if M15_VIXMIN > 0.0 or VTS_REF > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
     if os.path.exists(_vpath):
         import bisect as _vbis

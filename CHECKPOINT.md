@@ -4864,3 +4864,13 @@ Staged: exp271_bridge_forensics.json (harness/data/).
 - 🎯 SEEKH (2): (1) BRIDGE-DEATH PATTERN REFINED — exit-side bridge feature-space me exist KARTA hai (bookscore separator genuine: dono monsters sahi bucket, pre-era fix real), par exit-side edge ka NATURE hi monster-lumpy hai — separator milne se tail-fragility nahi jati (U1 tail-mirror). (2) exp262/269 inverted-signal seekh ka pehla POSITIVE engine-application: high-bs din pe late-PUT continuation-chase = bookscore-conditional exit ka mechanism.
 - Baseline UNTOUCHED: 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests.
 Staged: exp272_bsbridge_results.json (harness/data/).
+
+## exp273 VOL-TARGET SIZING (tail-risk sizing seekh apply, try-bake) — REJECTED official veto — CRISIS-HARVESTER 2nd confirm
+- User order: exp272 seekh (tail-risk sizing = genuine lever) apply karo, try bake. Design: qty mult = (vts_ref/prev-day-VIX)^k cap vts_cap — monster-din chhota, calm-din bada, by-design anti-monster (distributed delta).
+- Surgery: VTS_REF/VTS_K/VTS_CAP OV keys default-off + BoostRisk extended + VIX-map hoist. EXACT PASS +5,958.13 to-the-cent.
+- Official screens (5 variants): full-VTS r18 62t +2,575.70 (8 trades UNFILLED = calm-boost balance-path destruction, 19-21x physics reconfirm) | r14 70t -1,050.60 | cut-only r18 -469.25 (dd -173.69 better) | r14 -1,050.60 (dd -153.05). k↑ = worse, ref↓ = worse — MONOTONE wrong-direction.
+- VERDICT: NO BAKE — rule-1/rule-4 fail har variant me, official-veto decisive (10y tak nahi pahuncha). dd trade-off real par net-diye-bina bekaar.
+- 🎯 SEEKH — CRISIS-HARVESTER 2nd direct confirm + TAIL-FRAGILITY PARADOX CLOSED: engine monster-dinon se kamata hai (extreme = TP-tail source); tail-dependence EARNING MECHANISM hai, bug nahi. Vol-target/smoothing usi harvest ko kaat-ta hai. Tail-fragility "fix" karna = engine khatam karna. Monster-lumpy edge ke saath jeena hi design hai (exp268 lakh-shootout +165.7% isi physics pe) — position: sizing interventions ab 23x measured-closed.
+- VTS keys EXACT-safe documented (vts_ref/vts_k/vts_cap) — dd-sensitive future regime ke liye.
+- Baseline UNTOUCHED: 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests.
+Staged: exp273_vts_results.json (harness/data/).

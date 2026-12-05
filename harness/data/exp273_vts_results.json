@@ -1,0 +1,39 @@
+{
+ "exp": 273,
+ "name": "VOL-TARGET SIZING (tail-risk sizing seekh exp272 apply, try-bake order) \u2014 REJECTED official veto (CRISIS-HARVESTER confirm)",
+ "seekh_applied": "exp272: 'exit-side edge monster-lumpy \u2014 tail-fragility ka solution tail-risk sizing hai' -> vol-target sizing: qty mult = (vts_ref/prev-day-VIX)^k capped, causal FRED prev-close; monster-din chhota, calm-din bada = anti-monster by construction",
+ "surgery": "VTS_REF/VTS_K/VTS_CAP OV keys default-off + BoostRisk extended (boost + vts) + VIX map hoist (M15_VIXMIN ya VTS on pe load); EXACT PASS 70t +5,958.13 to-the-cent",
+ "screens_official_60d": {
+  "vts_k05_ref18": {
+   "trades": 62,
+   "net": 2575.7,
+   "note": "8 trades UNFILLED = balance-path destruction (calm-boost ne balance khaya, 19-21x sizing-physics confirm)"
+  },
+  "vts_k10_ref18": {
+   "trades": 62,
+   "net": 2246.78
+  },
+  "vts_k05_ref14": {
+   "trades": 70,
+   "net": 4907.53,
+   "delta": -1050.6
+  },
+  "vts_cutonly_r14": {
+   "trades": 70,
+   "net": 4907.53,
+   "delta": -1050.6,
+   "dd": -153.05
+  },
+  "vts_cutonly_r18": {
+   "trades": 70,
+   "net": 5488.88,
+   "delta": -469.25,
+   "dd": -173.69,
+   "note": "BEST cell \u2014 dd better par net-veto"
+  }
+ },
+ "verdict": "NO BAKE \u2014 rule-1 (net rises) + rule-4 (official not-worse) FAIL har variant me. dd trade-off real hai (fear-cut dd -153/-174 vs -214) par net-diye-bina dd ka koi kaam nahi (exp105/123 R:R-lineage)",
+ "root_cause": "CRISIS-HARVESTER seekh ka 2nd direct confirm: engine ka net FEAR-DIN se aata hai (extreme = TP-tail source, exp222 SANITY fail root-cause) \u2014 vol-target unhi din size kaatta hai = harvest kaatna. Calm-day boost = balance-path destruction. Tail-fragility (monster-dependence) engine ki EARNING MECHANISM hai, bug nahi \u2014 smoothing usi ko maarta hai",
+ "bake_attempt_status": "user 'try bake' order pe 5 variants screen kiye \u2014 koi bake-bar tak nahi pahuncha (official veto decisive, 10y zaroori nahi hua)",
+ "baseline": "UNTOUCHED 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests"
+}
