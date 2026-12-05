@@ -1,0 +1,21 @@
+{
+  "exp": "exp245c",
+  "title": "CAUSE-KA-CAUSE: engine created-losses (132) vs andha — dip-bottom fade-timing vs uniform sampling",
+  "method": "era163 5-min bars se har created-loss day ka underlying anatomy: entry range-position, pre-entry move, hold-window move, day move; contrast = andha same-day PUT entries (597)",
+  "numbers": {
+    "created_loss_days_day_move": "-0.27pct avg = day CLOSED LOWER (PUT-friendly day — direction Sahi tha!)",
+    "engine_pre_entry_3bar": "-0.10pct = fade-trigger: engine ne girawat ke BAAD entry ki",
+    "engine_hold_move": "+0.10pct = entry ke BAAD market BOUNCE hua (micro mean-reversion, exp241f 49.04pct) — PUT isi bounce me mari",
+    "entry_pos_day_range": "engine 0.434 vs andha 0.560 — engine day-range ke NEECHE ke hisse me PUT kharida (dip-bottom), andha upar ka average",
+    "andha_contrast": "597 same-day PUT entries: 231 losses avg -1.50 vs 366 wins avg +2.74 = cell micro-green"
+  },
+  "cause_chain": [
+    "1. Day PUT-friendly tha (day -0.27pct) — engine ka DIRECTION sahi, andha bhi wahi side",
+    "2. Engine ka fade-signal girawat ke BAAD fire hota hai = dip ke bottom ke paas entry (range 43pct) = PUT ka WORST price",
+    "3. Bars micro mean-reverting (exp241f) — dip ke baad bounce (+0.10pct hold-window) = engine ka PUT 1-6 bar me SL/fast-exit",
+    "4. Andha ka uniform sampling upar se leta hai (range 56pct) — wahi day-fall bina bounce-ke-jhatke monetize hua",
+    "5. CAUSE-KA-CAUSE: engine ka within-day fade-timing structurally LATE hai (move ke baad premium kharidta hai); andha timing-less hai isliye average pe jeeta. Wahi physics jisse engine crisis-days pe jeetta hai — dip-fade crisis me gold, mean-reversion-chop me yahi micro-bleeds. Inseparable (exp245 bridge -8,699 REJECT proven)"
+  ],
+  "symmetry": "exp241d missed-WINS: entry 0.530 vs 0.548 (andha jeeta drift se) — same timing-lag physics ka green mirror; exp245c: 0.434 vs 0.560 (engine haara bounce se) — red mirror",
+  "verdict": "CAUSE DOCUMENTED — fix = fade-design hi badalna = engine-redesign (out of scope + crisis-harvester CORE contradict). Bridge already REJECT (exp245). Baseline UNTOUCHED."
+}
