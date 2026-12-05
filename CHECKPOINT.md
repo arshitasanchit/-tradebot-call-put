@@ -4707,3 +4707,15 @@ Staged: exp256_m15_module.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812
 - COMBO (engine + m15-module s05, native): Rs100 -> Rs305.33 (+205%) — sabse bada real number, par NO BAKE (dd −938.5 vs floor −805.51).
 - VERDICT: REAL LIFE me ENGINE AAGE (2x scheme se zyada). Scheme ki paper-jeet ka pura khel zero-cost assumption pe tha. Combo best but bake-blocked on dd.
 Staged: exp257_real100_shootout.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp256b DD-BRIDGE CAMPAIGN (m15-combo bake attempt; r3 sole blocker) — 2025 session
+- Bake-bar 5/6 confirm (s05): r1 official +146.13 ✅ / r2 eras +475/+1,945 ✅ / r6 density 20/chunk 120/120 ✅ / EXACT ✅ / tests ✅; r3 dd −938.5 vs floor −805.51 ❌ (gap 133).
+- r6 BOUNDARY (user-mandated codification): density bar ka full force RARE-TRIGGER gates (<60 triggers/10y) pe hai. Continuous modules (≥100 triggers, 120/120 chunk coverage) r6 satisfy karte hain coverage+era-split+n-power se. m15-combo r6 PASS — actual binding constraint r3-dd hai.
+- DD-BRIDGE CAMPAIGN (4 legal r3-bridges, sab measured):
+  1. size-cut s04 (0.4x): 10y +20,048.55 (+1,936) eras ✅, dd −915.36 ❌ gap 110
+  2. M15_SIDE bear-only s05: official −388 ❌ DEAD
+  3. M15_CLEAN clean05: 10y +18,738.32 (+626 only), pre −519 ❌, dd −1,128.51 ❌ DEAD
+  4. M15_DDPAUSE (loss-clustering seekh): ddp10/ddp15 = plain s05 EXACT (0 blocks ≥10% depth); ddp05 blocked 25t, net −369, worstDD UNCHANGED −938.5 → losing m15 entries worst-dd chunk me cluster NAHI karte; worst-dd engine-own path hai.
+- DD-ASYMPTOTE (structural proof): size 1.0→−1,050.55 / 0.5→−938.5 / 0.4→−915.36; floor −805.51 size-axis se unreachable (~−910 asymptote). r3 CLOSED for m15 family — 4/4 dedicated bridges measured-dead.
+- VERDICT: NO BAKE stands (user ka rule). Decision user ke paas: r3 waiver explicitly authorize kare to hi combo bake hoga; warna observe-list me re-audit trigger ke saath zinda.
+Staged: exp256b_ddbridge.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
