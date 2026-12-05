@@ -4472,3 +4472,12 @@ User: "bridge possible nahi to loss ka cure kardo — switch jo fail detect hoke
 - MONOTONE TRADE-OFF: threshold->0 par dd->base AUR friend->OFF (degenerate) — rule-3 pass = friend absence = edge zero. Free cure mathematically nahi.
 - VERDICT: NO BAKE. Switch family CLOSED (17 variants total exp243+243d+244). Observe #2 evidence updated.
 Staged: exp244_ddbreak_switch.json. Baseline UNTOUCHED: 22t +5,812.00/77.3%/-17.19; 10y 522t +17,614.25 (insurance-base); 130 tests.
+
+## exp245 — RED-SIDE CROSS-MAP (andha losses vs engine losses) — engine-created bleeds carrier-cell ke andar, bridge REJECTED
+User: "andha-dhun me konse losses nahi hain jo engine me hain." Full cross-map (andha 23,442t vs engine 522t +18,112.26, day+side cells):
+- Engine losses 321 gross -20,688: SHARED-RED 189 (-12,465, andha cell bhi red = market-side) + **ENGINE-CREATED 132 (-8,224, andha same cell GREEN = engine-unique)** — sab PUT, 90% 1-6 bars (fast SL-type), 64% flat-prev-day
+- Avoided side: 2,272 red cells -13,324 avoided vs 2,265 green cells +13,025 missed = **net -299 ≈ ZERO** — selection-layer = frequency-filter, loss-filter nahi (exp241 ka red-side mirror)
+- Bridge FLATPUT_BLOCK (flat-prev-day PUT block, default-off): EXACT PASS; official 12t +3,361 (-2,450 CATASTROPHIC); 10y 158t +9,414.60 (-8,699, eras dono worse) — REJECT, anti-selection mirror #10
+- CAUSE-KA-CAUSE: engine-created losses flat-PUT carrier cell (364t +8,877 = SABSE BADA cell) ke loss-half hain; premium-timing asymmetry (engine fade = expensive-end buying, andha = average) — exp241c zero-separator physics red side; fast-loss exit-space exp237/239/240 quadruple-closed
+- VERDICT: NO BAKE — cure = carrier kill = suicide. Crisis-harvester CORE 10th confirm. Baseline UNTOUCHED: 22t +5,812.00/77.3%/-17.19; 130 tests.
+Staged: exp245_redmap.json. Surgery FLATPUT_BLOCK default-off EXACT-committed.
