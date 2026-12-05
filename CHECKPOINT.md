@@ -4760,3 +4760,12 @@ Staged: exp260_vwapema_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.
 - 🎯 GOLD — 2x2 MATRIX COMPLETE: structure-alone −559R | structure+0.71-entry +360R | no-structure+0.705-entry −51R | nothing ~0. EDGE = CONJUNCTION (structure-filter AND entry-price-filter) — dono ek saath, akela koi nahi. Prediction (missing cell ≈ 0) exact confirm.
 - External claims: 4 tested, 2 survive (zenchartism BAKED, sweep-fib pending), 2 dead (VWAP-EMA, OTE-alone). Baseline UNTOUCHED.
 Staged: exp261_ote_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp262 CANDLESTICK-PATTERNS AUDIT (9 screenshots: Hammer/Star/Engulfing/Soldiers/Crows) — 2025 session
+- 6 patterns, 2 TFs (m15 + 5m), 10y causal, directional fwd-return vs baseline. v1 counter-bug pakda (win 189% impossible) → clean v2/v3.
+- m15: hammer 52.7% ≈ base / star 45.4% (WRONG dir) / bull_eng 55.4% (+1.4pts, noise) / bear_eng 45.9% (WRONG dir) / soldiers 51.4% (n=70) / crows 55.2% (n=58, avg +0.10% par density-fail).
+- 5m mirror: same shape (star 45.0, bear_eng 44.0 wrong-dir; bull_eng 54.8 ≈ base).
+- VERDICT: DEAD 4/6, noise-marginal 2/6. NO BAKE, no bridge — baseline UNTOUCHED.
+- 🎯 SEEKH — TEXTBOOK-CANDLE INVERSION: reversal-patterns (star/bear-engulf) mark CONTINUATION, not reversal; single-candle geometry ~zero info on SPY intraday. exp251 geometry-bina-context seekh 2nd confirm (chart-level → candle-level).
+- External claims: 5 tested → 2 survive (zenchartism BAKED, sweep-fib pending), 3 dead (VWAP-EMA, OTE-alone, candlesticks).
+Staged: exp262_candlesticks_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
