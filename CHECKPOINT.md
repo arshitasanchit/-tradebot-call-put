@@ -4643,3 +4643,11 @@ Staged: exp250_fvg_taxonomy.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,8
 - CAUSE-KA-CAUSE: (1) SPOT-EDGE vs PREMIUM-REALITY — +0.15% spot bounce option-premium me spread+theta se mar jaata hai (5-min holding); (2) path-displacement (4,495t balance-path shift, pre-era sab me worse); (3) dd-clustering (FVG volatile bursts); (4) regime-asymmetry (post-2022 strong, pre weak).
 - SEEKH: audit-layer spot-edges ko premium-model karke BAKE karna chahiye tha pehle — translation floor ~0.3%/30min ke neeche option-edges dead.
 - VERDICT: NO BAKE (3/4 rules fail decisively). Module default-off repo me staged. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp251 REVERSAL-PATTERNS-AUDIT (TOP-10 classic chart patterns) — 2025 session
+- 10y 5-min, causal pivots (k=3 lag-respected), trigger = neckline break, fwd +30min/+1hr vs baseline (52.6/53.4% win).
+- Results: double_top n=6,571 (+0.0089%/54.8), triple_top n=4,893 (+0.0069/55.0), H&S n=907 (+0.0087/+0.0235), double_bottom n=7,887 (+0.0005/51.6), triple_bottom (+0.0006/51.0), inv-H&S (−0.0022/51.0), rising_wedge (−0.0010), falling_wedge (−0.0117/48.4).
+- GOLD: claimed DIRECTIONS don't hold — TOPS (bearish claims) me break ke baad slight BULLISH drift (fade-tilt, win 54.8-55.0 > baseline); BOTTOMS (bullish claims) me kuch nahi (≈baseline). Sab magnitudes ±0.01-0.02% = sub-spread untradable (SPOT-EDGE vs PREMIUM-REALITY floor).
+- CONSISTENT: exp249 SMC (geometry=noise) + exp248 indicators — chart-geometry bina context ke directional edge nahi rakhta. Pattern-failure fade tilt documented (observe, not bridge).
+- VERDICT: NO BRIDGE — 8/8 patterns noise ya wrong-direction; classic reversal playbook is market pe formally dead (5-min scale).
+Staged: exp251_reversal_patterns.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
