@@ -4499,3 +4499,11 @@ exp246 seekh (retrospective-range mirage) ko poore gate-stack pe apply kiya — 
 - rule-6 (4y chunk-audit 6/10) FAIL STRUCTURAL: 4 triggers/10y = 0.4/yr density (T7-wall). NO BAKE.
 - GOLD: exp245-246 era me sanity REJECT tha retrospective definition pe (-4,275) — ex-ante definition pe FLIP ho ke +1,377 zero-harm nikla. Observe #3 created (re-audit: data growth / density).
 Staged: exp247_sanity_exante.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00; 130 tests.
+
+## exp248 — SANITY th-ladder (density attempt) — loosening REJECT, knife-edge peak @0.02, NO BAKE stands
+User: "timing karlo, years add jab tak density puri ho jaye." Ladder (base 522t +18,112.26): th .04 EXACT / .03 +334 (2 blocks) / **.02 +1,377.37 (4 blocks, PEAK)** / .015 **−187** (12 blocks, post-era −720) / .01 **−4,874** (38 blocks, eras both worse).
+- CAUSE: 2%+ band ke triggers = ultra-wild morning losers (4/4); 1-1.5% band me crash-ride winners (+2,095 Fed / +1,298 / +981) aate hain — loose threshold unhe block karta hai = anti-selection mirror #11
+- Edge sirf 2% band me = density wall + knife-edge dono structural. Threshold-rasta se density escape nahi.
+- Backward-years route blocked: pre-2016 breadth/bookscore stack nahi (degraded apples-to-oranges).
+- VERDICT: NO BAKE — observe #3 evidence updated (full curve). Baseline UNTOUCHED, 130 tests.
+Staged: exp248_sanity_thladder.json.
