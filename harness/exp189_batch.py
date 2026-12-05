@@ -215,6 +215,9 @@ BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
 FLATPUT_BLOCK = bool(OV.get("flatput_block", False))
 # exp246 seekh-apply: block PUT entry when entry close sits below X of day-range (dip-bottom fade guard); 0 = off
 PUT_RANGEFLOOR = float(OV.get("put_rangefloor", 0.0))
+# exp245g seekh-apply: green-churn capture - force one CALL entry in first H hours of day
+# when no signal and no CALL trade yet today (andha missed-green pocket, default-off)
+GREEN_CAP_H = float(OV.get("green_cap_hour", 0.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -502,6 +505,10 @@ entries_on_gapup = 0
 entries_on_crush = 0
 entries_on_flatput = 0
 entries_on_rangefloor = 0
+entries_greencap = 0
+_gc_day = None
+_gc_calls = 0
+_gc_entry = False
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -616,6 +623,10 @@ for bar in bars:
                     _rsilo_rec = True
                     entries_rsilo += 1
         _bf_entry = False
+        _gc_entry = False
+        if dy != _gc_day:
+            _gc_day = dy
+            _gc_calls = 0
         if dy != _bf_day:
             _bf_day = dy
             _bf_daycount = 0
@@ -650,6 +661,9 @@ for bar in bars:
                     _bf_entry = True
                     _bf_daycount += 1
                     entries_barsfriend += 1
+        if dd is None and GREEN_CAP_H > 0.0 and j_in_day < int(GREEN_CAP_H * 12) and _gc_calls == 0:
+            dd = Direction.CALL
+            _gc_entry = True
         if dd and risk.can_enter():
             if blocked_now:
                 _rej(ts, "ddgate")
@@ -891,9 +905,13 @@ for bar in bars:
                 entry_upday = _is_upday
                 entry_nc = _nc_tag
                 entry_rsilo = _rsilo_rec
+                if dd.value == "call":
+                    _gc_calls += 1
+                if _gc_entry:
+                    entries_greencap += 1
                 if LOG_META and _wl is not None:
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
-                                      bs=_bs_val, brkdn=_is_brkdn, rsilo_rec=_rsilo_rec, bf=_bf_entry, **_wl)
+                                      bs=_bs_val, brkdn=_is_brkdn, rsilo_rec=_rsilo_rec, bf=_bf_entry, gc=_gc_entry, **_wl)
                 if dy in BOOST_FTD:
                     boosted += 1
 w = sum(1 for t in trades if t > 0)
@@ -904,6 +922,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_crush=entries_on_crush,
            entries_on_flatput=entries_on_flatput,
            entries_on_rangefloor=entries_on_rangefloor,
+           entries_greencap=entries_greencap,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
            entries_on_bs=entries_on_bs,
            entries_on_vix=entries_on_vix,
