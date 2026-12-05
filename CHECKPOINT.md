@@ -4855,3 +4855,12 @@ Staged: exp270_tailroom_results.json + exp270_official_screens.json (harness/dat
 - 🎯 SEEKH — BRIDGE-DEATH PATTERN: exit-side improvements ka bridge feature-space me exist hi nahi karta — TP9/TP15 dono same entry pe lagte hain, farak entry-ke-BAAD premium path ka hai jo ex-ante unknowable. Entry-side candidates ke paas separator hota hai (structure/gate), exit-side ke paas nahi. exp237 (official) + exp271 (10y) = 2 confirms.
 - Baseline UNTOUCHED: 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests.
 Staged: exp271_bridge_forensics.json (harness/data/).
+
+## exp272 BS-TP BRIDGE (bookscore-conditional TP) — cause-ka-cause round — NO BAKE (monster-fragility), surgery EXACT-safe
+- Chain: exp270 fail (L1) -> exp271 no-separator (L2) -> exp272 cause-ka-cause: log_meta surgery se bs (bookscore) split MILA — bs>=+1 changed-trades -1,661.8 / bs<=0 +1,061.7; dono TP15-losers (2018 bs=1, 2020 bs=2) aur dono winners (2021 bs=-1, 2024 bs=0) sahi bucket. exp271 ka 'impossible' feature-gap tha — bookscore engine me pehle se tha (BAKE #38).
+- Surgery: smart_exit.py tp_pct_override getattr + worker bs_tp_bridge/bs_tp_bridge_th/bs_tp_bridge_tp OV keys default-off + buy_option wrap (13e122d). EXACT PASS +5,958.13 to-the-cent.
+- RESULTS: official bs0 +6,514.25 (+556.12) dd SAME | 10y: bsm1 +243 (1/0), bs0 +899.49 (3/2, dono-eras better: pre +243/post +656), bsp1 +2,087.30 (5/3, pre +1,632). tp15ts18 ke muqable: pre-era FIXED, 2026 -654 -> -272 (bs0).
+- BAKE-BAR: bs0 rules 1-4 PASS par MONSTER-CHECK FAIL — edge 78% EK trade (2024-12-18 bs=0 +913; minus = -14 ~ base). bsm1 100% EK trade. bsp1: 2026 -653.90 + knife-edge th (th1 +2,087 vs th2 +516 = bs=2 bucket -1,571 swing). SAB cells NO BAKE — monster-fragility.
+- 🎯 SEEKH (2): (1) BRIDGE-DEATH PATTERN REFINED — exit-side bridge feature-space me exist KARTA hai (bookscore separator genuine: dono monsters sahi bucket, pre-era fix real), par exit-side edge ka NATURE hi monster-lumpy hai — separator milne se tail-fragility nahi jati (U1 tail-mirror). (2) exp262/269 inverted-signal seekh ka pehla POSITIVE engine-application: high-bs din pe late-PUT continuation-chase = bookscore-conditional exit ka mechanism.
+- Baseline UNTOUCHED: 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests.
+Staged: exp272_bsbridge_results.json (harness/data/).
