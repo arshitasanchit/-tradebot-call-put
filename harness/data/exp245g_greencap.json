@@ -1,0 +1,56 @@
+{
+ "experiment": "exp245g-apply GREEN_CAP (andha missed-green capture surgery)",
+ "seekh_applied": "green-mirror: skipped CALL 14:00-hour pocket +343.54 (55.8 pct green) = best ex-ante capturable pocket; capture = 1 CALL/day in first hour when no signal and no CALL trade yet",
+ "surgery": {
+  "ov": "green_cap_hour (float H, 0=off), green_cap_size (float, 1.0=off)",
+  "pattern": "barsfriend-style dd=CALL force, same gate chain + standard exits, gc tag in entry_meta"
+ },
+ "exact": "22t +5812.00 / 77.3 / -17.19 PASS (default-off)",
+ "ladder": {
+  "full": {
+   "official": 9465.91,
+   "teny": 19734.0,
+   "delta": 1621.74,
+   "pre": 10950.01,
+   "post": 8783.99,
+   "dd": -1587.42
+  },
+  "s05": {
+   "official": 7600.5,
+   "teny": 19053.69,
+   "delta": 941.43,
+   "pre": 9500.0,
+   "post": 9554.0,
+   "dd": -1157.29
+  },
+  "s025": {
+   "official": 6722.99,
+   "teny": 18610.5,
+   "delta": 498.24,
+   "pre": 8645.0,
+   "post": 9966.0,
+   "dd": -935.53
+  }
+ },
+ "base": {
+  "official": 5812.0,
+  "teny": 18112.26,
+  "pre": 7878.37,
+  "post": 10233.89,
+  "dd": -793.31
+ },
+ "rules": {
+  "r1_net": "PASS all sizes",
+  "r2_era": "FAIL all sizes (post worse: -1449.90 / -679.89 / -267.89)",
+  "r3_dd": "FAIL all sizes (-1587 / -1157 / -935 vs -793.31)",
+  "r4_official": "PASS all sizes",
+  "r6_density": "PASS (2380 captures, ~20/chunk)"
+ },
+ "cause": {
+  "era_flip": "capture = first-hour no-signal CALL churn: pre2022 +1.29/trade, post2022 -0.61/trade (0DTE regime) = era-flip family",
+  "dd": "worst chunk 2022-12-07: base -14.61 -> gc -1180.31 (20 captures); churn streaks compound dd",
+  "bridge_wall": "size-cut asymptote: dd -1587 -> -1157 -> -935 approaches base -793 but never crosses; post-era delta -1450 -> -680 -> -268 approaches 0 but never flips = monotone-asymptote-to-base, dd-floor family structural (additive-nahi proof repeat)"
+ },
+ "verdict": "NO BAKE - rules 2+3 fail at every size; size-lever structurally cannot cross",
+ "baseline": "UNTOUCHED"
+}

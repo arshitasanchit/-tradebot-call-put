@@ -4521,3 +4521,12 @@ Red-mirror (exp245) ka exact complement, same skipped-cell universe doosri lens 
 - BRIDGE CLOSED-STRUCTURAL: koi ex-ante filter jo green cells pakde wo red cells bhi uthata hai (net −299 = filter proof); side-split bhi no-separation (skipped call +982/2,502 cells @56.5% green vs put −1,282 @41.8%); ye exp241 red-mirror 5-lens closure + exp229/230 andha-cell capture (mirror #21) ka complement — koi naya bridge possible nahi
 - SEEKH (4th confirm @batch-scale): selection-layer = tail-harvester — miss hue profits micro-churn the (+2.82 avg), engine ka paisa selected-cells ke tail me hai (+193 avg win, +2,095 max). Churn-capture = anti-selection, 28x dilution.
 Staged: exp245_greenmap.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-apply — GREEN_CAP surgery: andha missed-green capture (seekh-apply) — NO BAKE (era + dd wall), size-bridge asymptote proof
+Green-mirror ka best ex-ante pocket apply kiya: skipped CALL 14:00-hour cells (+343.54, 55.8% green) → GREEN_CAP_H OV (first-hour CALL force jab no-signal + no-CALL-yet, barsfriend-pattern, default-off) + GREEN_CAP_SIZE bridge lever. EXACT PASS 22t +5812.00.
+- Official: full +9,465.91 (+3,654) / s.5 +7,600.50 / s.25 +6,722.99 — SAB net-better ✅
+- 10y: full 2,892t +19,734.00 (+1,621.74 ✅) / s.5 +19,053.69 (+941) / s.25 +18,610.50 (+498)
+- RULES: r1 PASS, r4 PASS, r6 density PASS (2,380 captures ~20/chunk) — par r2 era FAIL (post2022 −1,450/−680/−268 worse har size pe) + r3 dd FAIL (−1,587/−1,157/−935 vs −793.31)
+- CAUSE-KA-CAUSE: (1) era-flip — capture churn pre2022 +1.29/trade, post2022 −0.61/trade (0DTE regime first-hour no-signal CALL = loser); worst chunk 2022-12-07 base −14.61 → gc −1,180.31 (20 captures, churn-streak dd); (2) BRIDGE WALL: size-cut monotone asymptote — dd base ki taraf ghata par kabhi cross nahi hua, post-era delta 0 ki taraf ghata par kabhi flip nahi hua = dd-floor family additive-nahi proof repeat, size-lever structurally insufficient
+- VERDICT: NO BAKE. Seekh confirmed: andha missed-green ka BEST pocket bhi capture-kabil nahi — churn alpha (+1.23/trade) era-dependent hai aur dd-budget me fit nahi hota. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+Staged: exp245g_greencap.json. Surgery default-off committed (bf3de39 + size-lever).

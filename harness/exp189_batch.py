@@ -218,6 +218,7 @@ PUT_RANGEFLOOR = float(OV.get("put_rangefloor", 0.0))
 # exp245g seekh-apply: green-churn capture - force one CALL entry in first H hours of day
 # when no signal and no CALL trade yet today (andha missed-green pocket, default-off)
 GREEN_CAP_H = float(OV.get("green_cap_hour", 0.0))
+GREEN_CAP_SIZE = float(OV.get("green_cap_size", 1.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -823,6 +824,8 @@ for bar in bars:
                 qty = max(1, int(qty * NONBRKDN_SIZE))
             if BARSFRIEND_SIZE != 1.0 and _bf_entry and qty > 0:
                 qty = max(1, int(qty * BARSFRIEND_SIZE))
+            if GREEN_CAP_SIZE != 1.0 and _gc_entry and qty > 0:
+                qty = max(1, int(qty * GREEN_CAP_SIZE))
             _open20 = bool(810 <= _hm < 830)
             if _open20 and OPEN20_BLOCK:
                 _rej(ts, "open20")
