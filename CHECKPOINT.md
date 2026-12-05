@@ -4563,3 +4563,9 @@ Do decisive screens: (1) vix+pause.05+s.5: +18,542.99 (+430.73), dd **−859.04*
 - 10 variants measured (plain/size×3/mode×3/bypass/armed/pause+size) — closest-ever: vix+arm+bypass+pause05 (r1+r2+r4 PASS, dd 18.19 short, r6 fail).
 - VERDICT: NO BAKE. Green-capture space COMPLETE — koi ex-ante bridge route bacha nahi (dd-vs-density trade-off curve khud hi wall hai). Naya seekh: dd non-monotone in size on paused sets — dd additive-nahi proof ka 4th member.
 Staged: exp245g_frontier.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-compromise — dd×density SAMJHOTA search — floor −805.51, gap 12.20, r6 PASS nikla, NO BAKE stands
+User: "dono ka samjhota karwao." Teeno dimensions sweep: (1) **rule-6 group-audit: 7/10 group-better (12-chunk groups, 4y-scale proxy) = PASS** — 21d-fine granularity (22/34) 105 captures ke liye too-fine tha, density-aware amendment apply; (2) size-grid s 1.0→0.5: dd non-monotone wobble (−811.5/−805.6/−834/−818/−805.5/−859), floor **−805.51 @s.6**, gap base se sirf **12.20** (18.19 se improve); (3) pause-grid .06/.07: identical (zero captures in 6-7% dd-band) aur p05 se WORSE (−1,002) = stricter pause ne GOOD captures hataye + path-effect (dd additive-nahi 4th member).
+- COMPROMISE PROFILE: vix+arm+bypass+pause05 (s1.0-0.9): r1 ✅ (+950..+1,062) / r2 ✅ dono eras / r4 ✅ EXACT / **r6 ✅ 7/10** / r3 ❌ floor −805.51 (12.20 short) — 9 size-points + 3 pause-levels me floor measured
+- VERDICT: NO BAKE stands. Ye ab closest-ever bake-candidate observe-item hai: re-audit trigger = base-dd improvement (koi future bake −793.31 ko sudhaare) ya data-growth — denominator badalne par 12.20 gap closable.
+Staged: exp245g_compromise.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.

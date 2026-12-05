@@ -3,7 +3,7 @@
  "last_exp": 248,
  "next_exp": 249,
  "last_round_name": "exp243d dd-floor bridges (NOVIX/ONLYPEAK): best dd -806.09 (gap -12.8), 11 variants \u2014 rule-3 PROVEN STRUCTURAL (dd additive-nahi seekh: correlated-positive stream combined-dd badhata hai, anti-correlated = engine already). Family FULLY CLOSED, observe #2 stands. Baseline UNTOUCHED BAKE#44: official 22t +5,812.00/77.3%/-17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.",
- "last_round_commit": "exp245g-frontier-closed",
+ "last_round_commit": "exp245g-compromise-closed",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 5812.0,
@@ -126,6 +126,10 @@
    "evidence": "5/6 rules PASS @th0.02: 10y +1,377.37 (4 blocked SAB losers, chunk-exact), dd/official/post EXACT. FULL LADDER (exp248): .04 EXACT / .03 +334 / .02 +1,377 PEAK / .015 -187 / .01 -4,874 \u2014 knife-edge sweet-spot, loosening = anti-selection mirror #11 (crash-ride winners +2,095/+1,298/+981 1-1.5pct band me). rule-6 density FAIL structural (0.4/yr). Re-audit: sirf data-growth (naye 2pct+ triggers), threshold move nahi.",
    "added": "exp247",
    "re_audit": "data growth ya density change (naye triggers accumulate ho to 4y chunk-audit phir se)"
+  },
+  {
+   "item": "green-capture vix+arm+bypass+pause05 (closest-ever 4/6+r6, dd-floor -805.51 gap 12.20)",
+   "trigger": "base-dd improvement ya data-growth"
   }
  ]
 }
