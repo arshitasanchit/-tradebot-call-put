@@ -4548,3 +4548,11 @@ Failure-of-failure round. CORRECTED CAUSE: vix-mode "dead" ka asli reason VIX_BL
 - pddn+bypass: +18,747.32 — bypass ne chain-path ko WORSE kiya (vetoed captures hi acche the) = veto-gates ka kaam validate
 - VERDICT: NO BAKE. Asymptote-proof ab POORE capture-space pe measured (plain/size/mode/bypass/armed = 6 variants) — koi bhi refinement dd-cross nahi kar sakta. Green-capture family CLOSED PERMANENTLY.
 Staged: exp245g_greencap_bypass.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-bridge3 — GREEN_CAP_DDPAUSE (r3-dd dedicated add-on bridge) — NO BAKE, dd-asymptote holds @18.19 gap
+r3/r6 dedicated bridges. DDPAUSE surgery (capture paused while equity < peak*(1−X), default-off) + EXACT PASS. exp244 dd-breaker se alag: ye damage-detect nahi, "drawdown me extra-risk-pause" overlay hai.
+- **vix+pause.05: 10y +19,174.59 (+1,062.33!), pre +727 ✅ / post +335 ✅, dd −1,084 → −811.5** (pause ne LOSING captures hi hata diye — net +338 improve) — base −793.31 se sirf **18.19 door**, par asymptote ne cross nahi hone diya
+- fear+pause.05/.10: no-pause se identical (fear captures kabhi drawdown me nahi hue = zero pause-events)
+- r6: vix density structural (0.85/chunk T7-wall); fear density OK (7.2/chunk) par uska dd wall alag hai (−1,430)
+- VERDICT: NO BAKE. r3+r6 ke teeno dedicated bridges (size-cut / mode-refine / dd-pause) ab measured — dd wall cross-impossible har add-on se; green-capture family TRIPLE-closed. Naya seekh: dd-pause "loss-pause" ne net bhi badhaya (losing captures drawdown-periods me cluster karte hain = loss-clustering-under-dd fingerprint).
+Staged: exp245g_greencap_ddpause.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
