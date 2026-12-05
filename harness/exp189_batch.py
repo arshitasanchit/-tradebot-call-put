@@ -527,7 +527,8 @@ if (GAPUP_MULT != 1.0 or GAPUP_BLOCK) and GAPUP_DAYS:
 
 COOLDOWN = int(OV.get("cooldown_loss", 0))
 
-broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT")
+START_BAL = float(OV.get("start_balance", 10000.0))
+broker = PaperBroker(starting_balance=START_BAL, leverage_proxy=8.0, underlying="BT")
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
@@ -637,7 +638,7 @@ entries_on_vix = 0
 entries_on_brkdn = 0
 lock_until = -1
 bar_i = 0
-peak, equity, max_dd = 10000.0, 10000.0, 0.0
+peak, equity, max_dd = START_BAL, START_BAL, 0.0
 for bar in bars:
     ts = naive(bar.timestamp)
     bar_i += 1
