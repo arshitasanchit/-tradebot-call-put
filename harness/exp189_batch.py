@@ -274,6 +274,19 @@ if M15_VIXMIN > 0.0:
                 return None
             return _vvals[_i - 1]
         _M15_VIX = {"fn": _prev_vix}
+# exp265 sweep->MSS->0.71-fib entry + negative-fib deep-TP module (exp259/264 survivors).
+# Sweep of confirmed K-pivot -> MSS close beyond sweep-candle extreme -> pending limit at 0.71 retrace
+# -> fill on touch; SL = sweep extreme, TP = leg-origin + ms_tp legs beyond (deep-tail target).
+# Native spot exits + SmartExit backstop. All default-off (EXACT-safe).
+MS_ON = int(OV.get("ms_on", 0))
+MS_SIZE = float(OV.get("ms_size", 0.5))
+MS_K = int(OV.get("ms_k", 3))
+MS_TP = float(OV.get("ms_tp", 4.5))
+MS_FIB = float(OV.get("ms_fib", 0.71))
+MS_FILL_TO = int(OV.get("ms_fill_to", 40))
+MS_HOLD = int(OV.get("ms_hold", 200))
+MS_MAX = int(OV.get("ms_max", 3))
+MS_SIDE = str(OV.get("ms_side", "both"))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -598,6 +611,25 @@ _m15_entry_bar = -1
 _m15_lvl = None
 entries_m15 = 0
 entry_m15 = False
+_ms_bars = []
+_ms_cur = None
+_ms_bucket = None
+_ms_last_ph = None
+_ms_last_pl = None
+_ms_st = 0
+_ms_sweep_lo = 0.0
+_ms_sweep_hi = 0.0
+_ms_leg = None
+_ms_entry = None
+_ms_sl = 0.0
+_ms_tgt = 0.0
+_ms_arm_m = -1
+_ms_pend = None
+_ms_day_count = 0
+entries_ms = 0
+entry_ms = False
+_ms_entry_bar = -1
+_ms_lvl = None
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -628,6 +660,7 @@ for bar in bars:
         _m15_day_count = 0
         _m15_entered_bar = False
         _m15_sig_dir = None
+        _ms_day_count = 0
         _rf_hi = None
         _rf_lo = None
     window.append(bar)
@@ -734,6 +767,83 @@ for bar in bars:
             elif (not _m15_bull) and bar.high >= _m15_fvg_bot and bar.high < _m15_sl and bar.close < _m15_sl:
                 if (M15_SIDE in ("both", "bear")) and (not M15_CLEAN or bar.high < _m15_fvg_top):
                     _m15_sig_dir = "bear"
+    if MS_ON:
+        _ms_slot = (ts.hour * 60 + ts.minute) // 15
+        if _ms_cur is None or _ms_slot != _ms_bucket:
+            if _ms_cur is not None:
+                _ms_bars.append(list(_ms_cur))
+                _mbb = _ms_bars
+                _mmi = len(_mbb) - 1
+                _mcc = _mbb[_mmi][3]
+                _mhh = _mbb[_mmi][1]
+                _mll = _mbb[_mmi][2]
+                if _ms_st == 0:
+                    if _ms_last_pl is not None and _mll < _ms_last_pl:
+                        _ms_st = 1
+                        _ms_sweep_lo = _mll
+                        _ms_sweep_hi = _mhh
+                        _ms_leg = _ms_last_ph if (_ms_last_ph is not None and _ms_last_ph > _mll) else None
+                    elif _ms_last_ph is not None and _mhh > _ms_last_ph:
+                        _ms_st = 2
+                        _ms_sweep_hi = _mhh
+                        _ms_sweep_lo = _mll
+                        _ms_leg = _ms_last_pl if (_ms_last_pl is not None and _ms_last_pl < _mhh) else None
+                elif _ms_st == 1:
+                    if _mcc < _ms_sweep_lo:
+                        _ms_st = 0
+                    elif _mcc > _ms_sweep_hi:
+                        if _ms_leg is not None and _ms_leg > _mhh:
+                            _lg = _ms_leg - _ms_sweep_lo
+                            if _lg > 0:
+                                _ms_entry = _mhh - MS_FIB * (_mhh - _ms_sweep_lo)
+                                _ms_sl = _ms_sweep_lo
+                                _ms_tgt = _ms_leg + MS_TP * _lg
+                                _ms_arm_m = _mmi
+                                _ms_st = 3
+                        else:
+                            _ms_st = 0
+                elif _ms_st == 2:
+                    if _mcc > _ms_sweep_hi:
+                        _ms_st = 0
+                    elif _mcc < _ms_sweep_lo:
+                        if _ms_leg is not None and _ms_leg < _mll:
+                            _lg = _ms_sweep_hi - _ms_leg
+                            if _lg > 0:
+                                _ms_entry = _mll + MS_FIB * (_ms_sweep_hi - _mll)
+                                _ms_sl = _ms_sweep_hi
+                                _ms_tgt = _ms_leg - MS_TP * _lg
+                                _ms_arm_m = _mmi
+                                _ms_st = 4
+                        else:
+                            _ms_st = 0
+                elif _ms_st == 3:
+                    if _mcc < _ms_sl or _mmi - _ms_arm_m > MS_FILL_TO:
+                        _ms_st = 0
+                    elif _mll <= _ms_entry and _mll > _ms_sl:
+                        if MS_SIDE in ("both", "bull"):
+                            _ms_pend = dict(d="bull", e=_ms_entry, sl=_ms_sl, tg=_ms_tgt, arm=bar_i)
+                        _ms_st = 0
+                elif _ms_st == 4:
+                    if _mcc > _ms_sl or _mmi - _ms_arm_m > MS_FILL_TO:
+                        _ms_st = 0
+                    elif _mhh >= _ms_entry and _mhh < _ms_sl:
+                        if MS_SIDE in ("both", "bear"):
+                            _ms_pend = dict(d="bear", e=_ms_entry, sl=_ms_sl, tg=_ms_tgt, arm=bar_i)
+                        _ms_st = 0
+                if _mmi >= 2 * MS_K:
+                    _mkj = _mmi - MS_K
+                    _khi = _mbb[_mkj][1]
+                    if _khi > max(_mbb[_z][1] for _z in range(_mkj - MS_K, _mkj)) and _khi > max(_mbb[_z][1] for _z in range(_mkj + 1, _mkj + MS_K + 1)):
+                        _ms_last_ph = _khi
+                    _kli = _mbb[_mkj][2]
+                    if _kli < min(_mbb[_z][2] for _z in range(_mkj - MS_K, _mkj)) and _kli < min(_mbb[_z][2] for _z in range(_mkj + 1, _mkj + MS_K + 1)):
+                        _ms_last_pl = _kli
+            _ms_cur = [bar.open, bar.high, bar.low, bar.close]
+            _ms_bucket = _ms_slot
+        else:
+            _ms_cur[1] = max(_ms_cur[1], bar.high)
+            _ms_cur[2] = min(_ms_cur[2], bar.low)
+            _ms_cur[3] = bar.close
     broker.feed_bars(window)
     pos = broker.open_position()
     if pos:
@@ -753,6 +863,20 @@ for bar in bars:
                     reason = "m15_tgt"
         if not reason and M15_TIMEOUT > 0 and entry_m15 and _m15_entry_bar >= 0 and bar_i - _m15_entry_bar >= M15_TIMEOUT:
             reason = "m15_to"
+        if not reason and entry_ms and _ms_lvl is not None:
+            _xs_dir, _xs_tgt, _xs_sl = _ms_lvl
+            if _xs_dir == "bull":
+                if bar.low <= _xs_sl:
+                    reason = "ms_sl"
+                elif bar.high >= _xs_tgt:
+                    reason = "ms_tgt"
+            else:
+                if bar.high >= _xs_sl:
+                    reason = "ms_sl"
+                elif bar.low <= _xs_tgt:
+                    reason = "ms_tgt"
+        if not reason and MS_HOLD > 0 and entry_ms and _ms_entry_bar >= 0 and bar_i - _ms_entry_bar >= MS_HOLD:
+            reason = "ms_to"
         if not reason:
             reason = s.should_exit(pos, window, q.premium)
         if not reason and entry_rsilo:
@@ -788,6 +912,9 @@ for bar in bars:
                 if entry_m15:
                     entry_m15 = False
                     _m15_lvl = None
+                if entry_ms:
+                    entry_ms = False
+                    _ms_lvl = None
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       bars=(s._exit_state.get(pos.contract, {}) or {}).get("bars"),
                                       **(entry_meta or {})))
@@ -855,6 +982,39 @@ for bar in bars:
                         entry_meta = dict(pdchg=PDCHG.get(dy), tod=ts.hour * 60 + ts.minute, m15=True)
                     _m15_state = 0
             _m15_sig_dir = None
+        elif MS_ON and _ms_pend is not None:
+            _pd = _ms_pend["d"]
+            if (_pd == "bull" and bar.close < _ms_pend["sl"]) or (_pd == "bear" and bar.close > _ms_pend["sl"]) or bar_i - _ms_pend["arm"] > MS_FILL_TO * 4:
+                _ms_pend = None
+            elif _ms_day_count < MS_MAX and j_in_day >= 3 and risk.can_enter() and not (COOLDOWN and bar_i <= lock_until):
+                _fill = False
+                if _pd == "bull" and bar.low <= _ms_pend["e"] and bar.low > _ms_pend["sl"]:
+                    _fill = True
+                elif _pd == "bear" and bar.high >= _ms_pend["e"] and bar.high < _ms_pend["sl"]:
+                    _fill = True
+                if _fill:
+                    _xs_dc = Direction.CALL if _pd == "bull" else Direction.PUT
+                    _xs_c2 = broker.pick_contract("BT", _xs_dc)
+                    _xs_q = broker.get_option_premium(_xs_c2)
+                    _xs_qty = int(risk.position_size(_xs_q.premium, balance=broker.balance))
+                    if MS_SIZE != 1.0 and _xs_qty > 0:
+                        _xs_qty = max(1, int(_xs_qty * MS_SIZE))
+                    if _xs_qty > 0 and broker.buy_option(_xs_c2, _xs_qty, _xs_q.premium).filled:
+                        open_side = "call" if _pd == "bull" else "put"
+                        entry_upday = False
+                        entry_nc = False
+                        entry_rsilo = False
+                        entry_gc = False
+                        entry_fvgtouch = False
+                        entry_m15 = False
+                        entry_ms = True
+                        entries_ms += 1
+                        _ms_day_count += 1
+                        _ms_entry_bar = bar_i
+                        _ms_lvl = (_pd, _ms_pend["tg"], _ms_pend["sl"])
+                        if LOG_META:
+                            entry_meta = dict(pdchg=PDCHG.get(dy), tod=ts.hour * 60 + ts.minute, ms=True)
+                    _ms_pend = None
         if S2 is not None:
             S2.breadth_pos_frac = pf
             S2.breadth_neg_frac = nf
