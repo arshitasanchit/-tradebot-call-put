@@ -228,6 +228,7 @@ GREEN_CAP_DDPAUSE = float(OV.get("green_cap_ddpause", 0.0))
 # exp245g-cure: rolling-window peak dd-pause (fast local drawdown catch, causal)
 GREEN_CAP_DDROLL = float(OV.get("green_cap_ddroll", 0.0))
 GREEN_CAP_DDROLL_W = int(OV.get("green_cap_ddroll_w", 1680))
+GREEN_CAP_ADAPT = int(OV.get("green_cap_adapt", 0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -498,6 +499,7 @@ entry_nc = False
 entries_on_nc = 0
 rsilo_hist = []
 entry_rsilo = False
+entry_gc = False
 entries_rsilo = 0
 entries_lateup = 0
 entries_bsneg = 0
@@ -520,6 +522,7 @@ _gc_day = None
 _gc_calls = 0
 _gc_entry = False
 _eq_hist = []
+_gc_pnls = []
 entries_in_fade = 0
 fade_blocked = 0
 entries_on_bs = 0
@@ -590,6 +593,9 @@ for bar in bars:
                 if entry_rsilo:
                     rsilo_hist.append(pnl)
                     entry_rsilo = False
+                if entry_gc:
+                    _gc_pnls.append(pnl)
+                    entry_gc = False
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       bars=(s._exit_state.get(pos.contract, {}) or {}).get("bars"),
                                       **(entry_meta or {})))
@@ -679,6 +685,8 @@ for bar in bars:
             if _gc_ok and GREEN_CAP_DDROLL > 0.0 and _eq_hist:
                 _rp = max(_eq_hist[-GREEN_CAP_DDROLL_W:])
                 _gc_ok = equity >= _rp * (1.0 - GREEN_CAP_DDROLL)
+            if _gc_ok and GREEN_CAP_ADAPT > 0 and len(_gc_pnls) >= GREEN_CAP_ADAPT and sum(_gc_pnls[-GREEN_CAP_ADAPT:]) < 0:
+                _gc_ok = False
             if _gc_ok and GREEN_CAP_MODE == "vix":
                 _gc_ok = bool(VIX_SPIKE.get(dy))
             elif GREEN_CAP_MODE == "pddn":
@@ -700,6 +708,7 @@ for bar in bars:
                         entry_upday = False
                         entry_nc = False
                         entry_rsilo = False
+                        entry_gc = True
                         _gc_calls += 1
                         entries_greencap += 1
                         if LOG_META:
@@ -954,6 +963,7 @@ for bar in bars:
                 entry_upday = _is_upday
                 entry_nc = _nc_tag
                 entry_rsilo = _rsilo_rec
+                entry_gc = _gc_entry
                 if dd.value == "call":
                     _gc_calls += 1
                 if _gc_entry:
