@@ -239,6 +239,8 @@ M15_SIZE = float(OV.get("m15_size", 1.0))
 M15_MAX = int(OV.get("m15_max", 3))
 M15_K = int(OV.get("m15_k", 3))
 M15_TIMEOUT = int(OV.get("m15_timeout", 96))
+M15_SIDE = str(OV.get("m15_side", "both"))
+M15_CLEAN = int(OV.get("m15_clean", 0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -694,9 +696,11 @@ for bar in bars:
         if _m15_state == 1 and _m15_fvg_top is not None and _m15_sig_dir is None:
             _m15_bull = _m15_sl < _m15_tgt
             if _m15_bull and bar.low <= _m15_fvg_top and bar.low > _m15_sl and bar.close > _m15_sl:
-                _m15_sig_dir = "bull"
+                if (M15_SIDE in ("both", "bull")) and (not M15_CLEAN or bar.low > _m15_fvg_bot):
+                    _m15_sig_dir = "bull"
             elif (not _m15_bull) and bar.high >= _m15_fvg_bot and bar.high < _m15_sl and bar.close < _m15_sl:
-                _m15_sig_dir = "bear"
+                if (M15_SIDE in ("both", "bear")) and (not M15_CLEAN or bar.high < _m15_fvg_top):
+                    _m15_sig_dir = "bear"
     broker.feed_bars(window)
     pos = broker.open_position()
     if pos:

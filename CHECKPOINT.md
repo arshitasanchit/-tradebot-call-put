@@ -4700,3 +4700,10 @@ Staged: exp255_shootout.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.0
 - SEEKH (units-mirage family): SPOT-WIN-RATE MIRAGE — 93.8% ka jaadu spot-geometry (tight target/far stop) ka tha; premium me theta+spread+entry-lag ne usse 50.7% kar diya. Scheme premium me 51% coin-flip + slight edge hai, 93.8% machine nahi. exp250b translation-floor seekh ka win-rate-version.
 - NEXT (dd-bridge candidates): s04 size, M15_SIDE bear-only (bull −464 kaat), M15_CLEAN sweep-filter. Round-close staged, NO BAKE, baseline UNTOUCHED.
 Staged: exp256_m15_module.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp257 REAL-LIFE Rs100 SHOOTOUT (dono ko Rs100, sab cuts, compounding, 10y) — 2025 session
+- Engine alone (native broker path, costs included): Rs100 -> Rs281.12 (+181%, CAGR 10.9%, dd −11.6%, win 38.1%).
+- Scheme alone (premium vehicle, s05 measured trade-returns compounded, approx): Rs100 -> Rs125.69 (+26%, CAGR 2.3%, win 50.7%); full-size ~Rs148. Spot-paper ka +975% (Rs1075) = ZERO-cost fantasy, real nahi.
+- COMBO (engine + m15-module s05, native): Rs100 -> Rs305.33 (+205%) — sabse bada real number, par NO BAKE (dd −938.5 vs floor −805.51).
+- VERDICT: REAL LIFE me ENGINE AAGE (2x scheme se zyada). Scheme ki paper-jeet ka pura khel zero-cost assumption pe tha. Combo best but bake-blocked on dd.
+Staged: exp257_real100_shootout.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
