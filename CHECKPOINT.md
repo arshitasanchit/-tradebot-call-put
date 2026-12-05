@@ -4586,3 +4586,11 @@ Staged: exp245g_cure.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 /
 - SEEKH: ADAPT-DOMINANCE (capture-local pause equity-dd state ban-ne se pehle fire; equity-side pause additive NAHI) + DD-ASYMPTOTE −805.51 (reactive adapt ke pehle K losses unavoidable) + OFFICIAL-PATH-RESIDUAL (balance-path shift official 20-33 short rakhta hai).
 - VERDICT: NO BAKE. Green-capture family QUINTUPLE-closed (size / mode / all-time-pause / rolling-pause / adapt). Observe-item: K3S06 closest-ever profile (net +649 both-eras, official −20.2, dd −805.51) — re-audit trigger: official-regime change.
 Staged: exp245g_adapt.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp245g-SEEKH-APPLY — 2025 session
+- Teen seekhs ko bridges me convert kiya: (S2) s.5-below-asymptote grid K1S05/K2S05/K3S05, (S3) K1-official + officials, (S1) formal r6 proof.
+- FORMAL PROOF r6: captures 57/120 chunks me = 47.5% max density < 60% bar — capture-space bake MATHEMATICAL IMPOSSIBLE (measured-closure ab proof-closure).
+- DD-INVARIANCE: −802.77 EXACT across K1/K1S05/K2S05/K3S05 — worst-chunk dd capture-LOSS se nahi, capture balance-PATH (base-trade sizing shift) se aata hai; size/K independent = ADAPT-DOMINANCE 3rd confirm. Naya asymptote 9.46 floor ke upar.
+- Official: K1S05 −10.78 (0.19% short, closest-ever) — K1-aggressive-pause residual chhota karta hai par structural.
+- Best profile: K3S05 (+547 both-eras, official −16.72, dd −802.77). VERDICT: NO BAKE — teeno walls ab formal (proof) ya measured-invariant.
+Staged: exp245g_seekhapply.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
