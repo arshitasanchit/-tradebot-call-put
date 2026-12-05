@@ -872,7 +872,7 @@ for bar in bars:
                 entry_rsilo = _rsilo_rec
                 if LOG_META and _wl is not None:
                     entry_meta = dict(pdchg=PDCHG.get(dy), tod=_hm,
-                                      bs=_bs_val, brkdn=_is_brkdn, rsilo_rec=_rsilo_rec, **_wl)
+                                      bs=_bs_val, brkdn=_is_brkdn, rsilo_rec=_rsilo_rec, bf=_bf_entry, **_wl)
                 if dy in BOOST_FTD:
                     boosted += 1
 w = sum(1 for t in trades if t > 0)

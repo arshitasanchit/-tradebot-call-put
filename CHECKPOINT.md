@@ -4463,3 +4463,12 @@ Staged: exp243_barsfriend_bridges.json. Surgery BARSFRIEND_{UPDAY,LATE,MAXDAY,SI
 - FINAL CAUSE-KA-CAUSE: **dd additively-safe nahi** — correlated-positive stream combined-maxDD base se upar uthata hai jab tak base-dd stretch me WIN na kare; anti-correlated stream (crisis-PUT) engine ALREADY hai. Friend pro-cyclical hai → combined dd floor structural. Gates/size floor tod nahi sakte.
 - VERDICT: NO BAKE, family FULLY CLOSED. Observe #2 evidence updated (best dd −806.09).
 Staged: exp243d_ddfloor_bridges.json. Baseline UNTOUCHED, 130 tests.
+
+## exp244 — DD-CIRCUIT-BREAKER SWITCH (detect-and-act) — rule-3 cure IMPOSSIBLE, trade-level proof, NO BAKE
+User: "bridge possible nahi to loss ka cure kardo — switch jo fail detect hoke action le." Surgery: BARSFRIEND_DDBREAK (equity < peak*(1-X) -> LATCH friend-off, re-arm at new peak) + friend_ddbreak_blocks telemetry + log-only bf tag.
+- Official: switch HELPS — dd01 +6,457.72 (+56 vs base-config), 24 blocks; nfdd01 +6,461.87. EXACT default-off 22t +5,812.00 PASS
+- 10y (base ref 522t +17,614.25, dd -793.31): dd0001 (1-unit probe) +18,388.64 dd -804.44; dd001 +18,620 dd -806.39; dd002 +18,869 dd -806.39; dd005 +19,413 dd -806.39; nfdd001 +18,353 dd -808.55 — SAB rule-3 FAIL, net+eras+official+monotone PASS (4/6)
+- CAUSE-KA-CAUSE (3 walls): (1) CAUSALITY TRAP — trigger (equity<peak) damage-location (equity~peak, chunk-41 start) se geometrically disjoint, detector structurally late; (2) WORST CHUNK 41 = base monotone losing stretch (net=dd=-793.31, peak kabhi renew nahi) — friend ke 9 micro-entries net -4.65 hi global dd ko 1:1 deepens; (3) 2-POINT SATISFIABILITY trade-level — chunk-38 friend tail-gold +147 (+60.11, +97.61 monsters) same regime-family: pdchg<=-2 block +97.61 killed, VIX<25 +60.11 killed — micro-bleeds inseparable
+- MONOTONE TRADE-OFF: threshold->0 par dd->base AUR friend->OFF (degenerate) — rule-3 pass = friend absence = edge zero. Free cure mathematically nahi.
+- VERDICT: NO BAKE. Switch family CLOSED (17 variants total exp243+243d+244). Observe #2 evidence updated.
+Staged: exp244_ddbreak_switch.json. Baseline UNTOUCHED: 22t +5,812.00/77.3%/-17.19; 10y 522t +17,614.25 (insurance-base); 130 tests.
