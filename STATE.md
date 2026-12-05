@@ -18,3 +18,4 @@
 - exp258 vix-manager: 4th/4 manager variant measured-dead (official teeno levels worse, 10y −919 both-eras-worse, worstDD unchanged — module calm-days hi profit-days, worst-dd engine-own); baked s05 = measured optimum; baseline UNTOUCHED
 - exp259 sweep→MSS→0.71-fib audit: Arm-A +360.1R dono-eras-positive (2nd surviving external claim, weaker than zenchartism), Arm-B (no fib) −559.2R — ENTRY-PRICE INVERSION seekh (structure anti-edge, entry-location edge); premium-translation/shootout pending; baseline UNTOUCHED
 - exp260 vwap+ema short-flip: FAIL (teeno EMA negative avg, dono eras, no-SL unbounded risk, compounded = log-mirage); LATE-SHORT ANTI-EDGE seekh (fade-tilt 4th); claim #3 tested, 2nd rejected; baseline UNTOUCHED
+- exp261 OTE-alone audit: DEAD (n=1725 sumR -51.4 flat-negative both eras both sides); 2x2 conjunction-matrix COMPLETE (edge = structure AND entry-price, akela koi nahi); external claims 4 tested / 2 survive / 2 dead; baseline UNTOUCHED

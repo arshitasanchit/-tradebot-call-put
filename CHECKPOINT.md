@@ -4752,3 +4752,11 @@ Staged: exp259_sweepmss_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958
 - 🎯 SEEKH — LATE-SHORT ANTI-EDGE: shorting AFTER the fall (below both anchors) = late chase; fade-tilt family 4th confirm. Short-only flip on rising SPY = structural headwind.
 - VERDICT: FAILS 10y causal audit — 3rd external claim tested, 2nd rejected (zenchartism + sweep-fib survive; VWAP-EMA dead). Baseline UNTOUCHED.
 Staged: exp260_vwapema_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
+
+## exp261 OTE FIBONACCI AUDIT (5 screenshots, ICT OTE 0.62-0.705) — 2025 session
+- Model: confirmed pivot leg (K=3) → deep 70.5% retrace limit entry → target = impulse extreme, SL = leg origin (R 2.388:1). NO sweep/MSS precondition = exp259 2x2 matrix ka missing cell.
+- Result: n=1,725, win 28.6%, avgR −0.030, sumR −51.4R — FLAT-NEGATIVE, dono eras (−19.7/−31.7), long/short dono (−26.2/−25.3), density 153-200/yr. Costs ke saath clearly negative.
+- VERDICT: DEAD — "OTE = most favorable entry" claim 10y SPY m15 pe FALSE.
+- 🎯 GOLD — 2x2 MATRIX COMPLETE: structure-alone −559R | structure+0.71-entry +360R | no-structure+0.705-entry −51R | nothing ~0. EDGE = CONJUNCTION (structure-filter AND entry-price-filter) — dono ek saath, akela koi nahi. Prediction (missing cell ≈ 0) exact confirm.
+- External claims: 4 tested, 2 survive (zenchartism BAKED, sweep-fib pending), 2 dead (VWAP-EMA, OTE-alone). Baseline UNTOUCHED.
+Staged: exp261_ote_audit.json. Baseline (baked combo) UNTOUCHED: 70t +5,958.13 / 55.7%; 10y +20,532.72; 130 tests.
