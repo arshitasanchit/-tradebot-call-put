@@ -4627,3 +4627,12 @@ Staged: exp248_indicator_audit.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +
 - SEEKH: SCALE-DEPENDENCE — 5-min stop-hunt grab-reclaim = chop/negative; wahi structure day-scale + breadth/regime context me (engine brkdn designed-edge) = +edge. Pattern ke paas context nahi, sirf geometry hai.
 - VERDICT: NO BRIDGE — SMC template is market pe formally noise (har component ≈ baseline ya worse, full pattern n=3). AI-content strategy verified-as-noise.
 Staged: exp249_smc_audit.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
+
+## exp250 FVG-TAXONOMY-AUDIT (@sirpickle_ claims + decision-tree) — 2025 session
+- 10y 5-min bull-FVGs (n=25,152), 3rd-candle taxonomy (expansion/consolidation/rejection) causal classes, retrace/fill tracking + touch-entry forensics.
+- TAXONOMY REFUTED: "consolidation=high-prob" FALSE (74% full-fill, weakest touch +0.0066%); "rejection=avoid" FALSE (rejection clean-touch 94.5% win = BEST); "expansion=BAG" PARTIAL truth (lowest fill 58%, strongest touch +0.027/+0.037).
+- GOLD: TOUCH-QUALITY separation (decision-tree image claim SUPPORTED) — CLEAN touches (dip stays above zone-mid): n=1,846, +0.13-0.22%/30min, win 82-94%; SWEEP: ≈0/negative, win 49-51%. Era-robust: pre +0.1437/85.5%, post +0.1681/85.7%.
+-_seekh: FVG ka signal 3rd-candle TYPE me nahi, TOUCH-DEPTH me hai — shallow dip = level-defense bounce (buy-dip-in-momentum), deep fill = level-lost. Class-independent.
+- BRIDGE CANDIDATE (pre-registered, observe-list #1): CLEAN-TOUCH CALL module — ~185 clean touches/yr, long-side; needs new 5-min entry-module surgery + premium/spread modeling; NOT baked (no surgery this round, register-only).
+- VERDICT: taxonomy claims measured; decision-tree claim verified; module candidate registered, NO BAKE (not built yet).
+Staged: exp250_fvg_taxonomy.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.
