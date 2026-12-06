@@ -57,8 +57,16 @@ except FileNotFoundError:
         "HARNESS DATA MISSING: /tmp/breadth_5m.json nahi mila. "
         "python harness/setup_data.py --from-repo (ya --fetch) chalao.")
 BREADTH = {}
-for s, closes in breadth.items():
-    BREADTH[s] = {naive(datetime.fromisoformat(t)): v for t, v in closes.items()}
+# exp295: HARNESS_BREADTH_UTC=1 -> causal tz-fix (exp292 seekh: naive() ET-offset
+# strip = ~5h hindsight skew; UTC conversion = ex-ante bp). Default OFF = legacy
+# engine-faithful behavior byte-identical.
+if os.environ.get("HARNESS_BREADTH_UTC") == "1":
+    from datetime import timezone as _tz
+    for s, closes in breadth.items():
+        BREADTH[s] = {datetime.fromisoformat(t).astimezone(_tz.utc).replace(tzinfo=None): v for t, v in closes.items()}
+else:
+    for s, closes in breadth.items():
+        BREADTH[s] = {naive(datetime.fromisoformat(t)): v for t, v in closes.items()}
 syms = list(BREADTH.keys())
 _SORTED = {s: sorted(BREADTH[s].keys()) for s in syms}
 

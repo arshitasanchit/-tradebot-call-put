@@ -5207,3 +5207,20 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **Power-limit**: window sirf 2023-2026, 9 disclosure days — pelosi-axis ka REAL test = House-wide PTR parse (disclosures-clerk.house.gov reachable, PDF-parse heavy) ya Senate alternate source. exp295 candidate.
 
 **Files**: harness/exp294_pelosi_v0.py (NEW), harness/data/pelosi/trades.parquet + options.parquet (NEW raw), harness/data/exp294_pelosi_v0.json (NEW).
+
+
+---
+
+## exp295 — SEEKH-APPLY: breadth tz-fix test on baked pocket_block (#35)  [2026-12-06]
+
+**User order**: "apply all these if improves." 5 nayi seekhs me se actionable apply-form sirf ek tha: exp292 ki tz-skew seekh. Test = baked #35 ko causal (UTC-fixed) breadth pe chalana. Mechanism: verify84b me HARNESS_BREADTH_UTC=1 env-gated fix (default OFF = legacy byte-identical; default EXACT re-verified +6,187.57 to-the-cent).
+
+**RESULT: NO BAKE — fix har bar pe worse.**
+- Official 60d: 70t +6,187.57 -> 68t +6,127.82 (-59.75, 2 trades cut; dd -213.67 halka better) = official no-harm FAIL
+- 10y: 2,927t +22,620.02 -> 2,847t +21,440.67 (**-1,179.35**; pre-era -1,573 / post +394; worstDD -938.5 -> -1,110.22 WORSE)
+
+**BADA LIVE-DEPLOYMENT FLAG (is apply-test ka asli fayda)**: #35 ka measured value (LOO OFF = -654) partially SKEW-DEPENDENT nikla — backtest me bp ~5h future-peek karta hai aur wahi peek losers ko block kar raha hai. LIVE me breadth real-time causal hogi (is UTC-variant jaisi), isliye live me #35 ka protection backtest jitna reproduce NAHI karega. Live-prep note: jab OI/IV live stack bane, #35 ko halka/neutralize evaluate karna. (Purana '10/10 LOO validated' skew-wale bp pe tha — ab honest correction record pe.)
+
+**Baaki seekhs ka apply-status**: FOMC-zero = no-edge CLOSED forever; pelosi = apply-path House-parse (n chahiye); alternate-route = process-applied; breadth-bounce = premium-translation negative, shield-only.
+
+**Files**: harness/verify84b.py (env-gated, default inert), harness/data/exp295_breadth_tzfix.json (NEW), /tmp cache tag base10_b46_utc.

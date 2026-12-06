@@ -1,0 +1,38 @@
+{
+ "exp": "exp295",
+ "idea": "SEEKH-APPLY: exp292 tz-skew seekh ka apply-test \u2014 baked pocket_block (#35) causal (UTC) breadth pe",
+ "mechanism": "verify84b HARNESS_BREADTH_UTC=1 env-gated tz-fix (default OFF = legacy byte-identical); naive(ET-offset) -> true-UTC keys",
+ "official_60d": {
+  "baseline_def": {
+   "trades": 70,
+   "net": 6187.57,
+   "dd": -217.69
+  },
+  "utc": {
+   "trades": 68,
+   "net": 6127.82,
+   "dd": -213.67
+  },
+  "delta": "net -59.75, 2 trades cut, dd +4.02 better \u2014 OFFICIAL NO-HARM FAIL"
+ },
+ "ten_y": {
+  "baseline_base10_b46": {
+   "trades": 2927,
+   "net": 22620.02,
+   "pre": 9985,
+   "post": 12635,
+   "worstDD": -938.5
+  },
+  "utc_base10_b46_utc": {
+   "trades": 2847,
+   "net": 21440.67,
+   "pre": 8412,
+   "post": 13029,
+   "worstDD": -1110.22
+  },
+  "delta": "net -1179.35, 80 trades cut, pre-era -1573, post +394, dd WORSE -171.7"
+ },
+ "verdict": "NO BAKE \u2014 official no-harm fail + 10y worse (net/pre/dd sab).",
+ "seekh_live_flag": "BAKE #35 (pocket_block) ka measured value (LOO OFF=-654) partially SKEW-DEPENDENT hai: backtest me bp ~5h future-peek karta hai aur wo blocks losers kaat rahe hain. LIVE me breadth real-time causal hogi (UTC-variant jaisi) \u2014 isliye live me #35 ka protection backtest jitna reproduce NAHI kar sakta. Live-deployment caution flag: #35 ko live me halka/neutralize consider karna jab OI/IV live stack bane. (exp282-era '10/10 LOO validated' skew wale bp pe tha.)",
+ "files": "harness/verify84b.py (env-gated edit, default inert)"
+}
