@@ -681,6 +681,14 @@ if TP15_VIXMIN > 0.0:
                 broker.position.tp_pct_override = TP15_VIX_TP
         return res
     broker.buy_option = _buy_tp15_vix
+PUT_MAY_SZ = float(OV.get("put_may_sz", 1.0))  # 1.0 = off (EXACT-safe); May put entry size multiplier (echo-soften bridge exp297i)
+if PUT_MAY_SZ != 1.0:
+    _orig_buy_may = broker.buy_option
+    def _buy_may_sz(contract, qty, premium, direction=None):
+        if "-C-" not in contract and dy[5:7] == "05":
+            qty = max(1, int(qty * PUT_MAY_SZ))
+        return _orig_buy_may(contract, qty, premium, direction)
+    broker.buy_option = _buy_may_sz
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
