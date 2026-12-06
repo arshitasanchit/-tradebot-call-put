@@ -1,0 +1,499 @@
+{
+ "exp": "exp279",
+ "repo": "Jakeschincariol/day-trader-skill",
+ "claim": "ORB long: 15m opening-range breakout, first 5m close above OR high, stop=OR-mid, target=1R/2R, flat 15:55",
+ "data": {
+  "chunks": 120,
+  "sessions": 2508,
+  "first": "2016-12-05",
+  "last": "2026-11-25"
+ },
+ "arms": {
+  "orb_mid_1R": {
+   "summary": {
+    "n": 1852,
+    "total_pct": 9.16,
+    "avg_pct": 0.0049,
+    "win_pct": 51.0
+   },
+   "pre_era": {
+    "n": 954,
+    "total_pct": 2.96,
+    "avg_pct": 0.0031,
+    "win_pct": 51.0
+   },
+   "post_era": {
+    "n": 898,
+    "total_pct": 6.2,
+    "avg_pct": 0.0069,
+    "win_pct": 51.0
+   },
+   "per_year": {
+    "2016": {
+     "n": 11,
+     "total_pct": 0.03,
+     "avg_pct": 0.0025,
+     "win_pct": 54.5
+    },
+    "2017": {
+     "n": 177,
+     "total_pct": 0.75,
+     "avg_pct": 0.0043,
+     "win_pct": 51.4
+    },
+    "2018": {
+     "n": 192,
+     "total_pct": -3.25,
+     "avg_pct": -0.0169,
+     "win_pct": 52.6
+    },
+    "2019": {
+     "n": 190,
+     "total_pct": 0.12,
+     "avg_pct": 0.0006,
+     "win_pct": 45.8
+    },
+    "2020": {
+     "n": 200,
+     "total_pct": 1.01,
+     "avg_pct": 0.0051,
+     "win_pct": 50.0
+    },
+    "2021": {
+     "n": 184,
+     "total_pct": 4.31,
+     "avg_pct": 0.0234,
+     "win_pct": 55.4
+    },
+    "2022": {
+     "n": 181,
+     "total_pct": 2.73,
+     "avg_pct": 0.0151,
+     "win_pct": 49.2
+    },
+    "2023": {
+     "n": 185,
+     "total_pct": -1.91,
+     "avg_pct": -0.0103,
+     "win_pct": 46.5
+    },
+    "2024": {
+     "n": 186,
+     "total_pct": 1.02,
+     "avg_pct": 0.0055,
+     "win_pct": 48.9
+    },
+    "2025": {
+     "n": 184,
+     "total_pct": 2.79,
+     "avg_pct": 0.0152,
+     "win_pct": 54.9
+    },
+    "2026": {
+     "n": 162,
+     "total_pct": 1.56,
+     "avg_pct": 0.0097,
+     "win_pct": 56.2
+    }
+   },
+   "reasons": {
+    "flat": 59,
+    "target": 910,
+    "stop": 882,
+    "target_gap": 1
+   },
+   "trades_sample": [
+    {
+     "date": "2016-12-05",
+     "tod": 585,
+     "entry": 220.81,
+     "stop": 220.56,
+     "target": 221.06,
+     "exit": 221.06,
+     "reason": "target",
+     "bars": 2,
+     "risk_pct": 0.1132195099859608,
+     "pnl_pct": 0.1132195099859608,
+     "R": 1.0
+    },
+    {
+     "date": "2016-12-06",
+     "tod": 740,
+     "entry": 221.27,
+     "stop": 220.98,
+     "target": 221.56,
+     "exit": 221.56,
+     "reason": "target",
+     "bars": 31,
+     "risk_pct": 0.13106159895151645,
+     "pnl_pct": 0.1310615989515036,
+     "R": 0.999999999999902
+    },
+    {
+     "date": "2016-12-07",
+     "tod": 605,
+     "entry": 221.67,
+     "stop": 221.49,
+     "target": 221.85,
+     "exit": 221.85,
+     "reason": "target",
+     "bars": 2,
+     "risk_pct": 0.08120178643929193,
+     "pnl_pct": 0.08120178643930474,
+     "R": 1.0000000000001577
+    },
+    {
+     "date": "2016-12-08",
+     "tod": 730,
+     "entry": 224.9,
+     "stop": 224.62,
+     "target": 225.18,
+     "exit": 225.18,
+     "reason": "target",
+     "bars": 2,
+     "risk_pct": 0.12449977767896893,
+     "pnl_pct": 0.12449977767896893,
+     "R": 1.0
+    },
+    {
+     "date": "2016-12-09",
+     "tod": 585,
+     "entry": 225.7065,
+     "stop": 225.51,
+     "target": 225.9,
+     "exit": 225.51,
+     "reason": "stop",
+     "bars": 6,
+     "risk_pct": 0.08705996504310445,
+     "pnl_pct": -0.08705996504310445,
+     "R": -1.0
+    }
+   ]
+  },
+  "orb_mid_2R": {
+   "summary": {
+    "n": 1852,
+    "total_pct": 22.35,
+    "avg_pct": 0.0121,
+    "win_pct": 38.1
+   },
+   "pre_era": {
+    "n": 954,
+    "total_pct": 8.73,
+    "avg_pct": 0.0092,
+    "win_pct": 38.3
+   },
+   "post_era": {
+    "n": 898,
+    "total_pct": 13.62,
+    "avg_pct": 0.0152,
+    "win_pct": 38.0
+   },
+   "per_year": {
+    "2016": {
+     "n": 11,
+     "total_pct": 0.35,
+     "avg_pct": 0.0316,
+     "win_pct": 45.5
+    },
+    "2017": {
+     "n": 177,
+     "total_pct": 0.12,
+     "avg_pct": 0.0007,
+     "win_pct": 37.3
+    },
+    "2018": {
+     "n": 192,
+     "total_pct": -2.62,
+     "avg_pct": -0.0137,
+     "win_pct": 36.5
+    },
+    "2019": {
+     "n": 190,
+     "total_pct": 3.9,
+     "avg_pct": 0.0205,
+     "win_pct": 36.8
+    },
+    "2020": {
+     "n": 200,
+     "total_pct": 0.38,
+     "avg_pct": 0.0019,
+     "win_pct": 37.5
+    },
+    "2021": {
+     "n": 184,
+     "total_pct": 6.61,
+     "avg_pct": 0.0359,
+     "win_pct": 42.9
+    },
+    "2022": {
+     "n": 181,
+     "total_pct": 5.77,
+     "avg_pct": 0.0319,
+     "win_pct": 38.1
+    },
+    "2023": {
+     "n": 185,
+     "total_pct": -0.26,
+     "avg_pct": -0.0014,
+     "win_pct": 34.6
+    },
+    "2024": {
+     "n": 186,
+     "total_pct": 1.51,
+     "avg_pct": 0.0081,
+     "win_pct": 35.5
+    },
+    "2025": {
+     "n": 184,
+     "total_pct": 3.91,
+     "avg_pct": 0.0213,
+     "win_pct": 38.6
+    },
+    "2026": {
+     "n": 162,
+     "total_pct": 2.7,
+     "avg_pct": 0.0166,
+     "win_pct": 43.8
+    }
+   },
+   "reasons": {
+    "stop": 1106,
+    "target": 546,
+    "flat": 199,
+    "stop_gap": 1
+   },
+   "trades_sample": [
+    {
+     "date": "2016-12-05",
+     "tod": 585,
+     "entry": 220.81,
+     "stop": 220.56,
+     "target": 221.31,
+     "exit": 221.31,
+     "reason": "target",
+     "bars": 3,
+     "risk_pct": 0.1132195099859608,
+     "pnl_pct": 0.2264390199719216,
+     "R": 2.0
+    },
+    {
+     "date": "2016-12-06",
+     "tod": 740,
+     "entry": 221.27,
+     "stop": 220.98,
+     "target": 221.85,
+     "exit": 221.69,
+     "reason": "flat",
+     "bars": 43,
+     "risk_pct": 0.13106159895151645,
+     "pnl_pct": 0.18981335020562545,
+     "R": 1.44827586206882
+    },
+    {
+     "date": "2016-12-07",
+     "tod": 605,
+     "entry": 221.67,
+     "stop": 221.49,
+     "target": 222.03,
+     "exit": 222.03,
+     "reason": "target",
+     "bars": 18,
+     "risk_pct": 0.08120178643929193,
+     "pnl_pct": 0.1624035728786095,
+     "R": 2.0000000000003153
+    },
+    {
+     "date": "2016-12-08",
+     "tod": 730,
+     "entry": 224.9,
+     "stop": 224.62,
+     "target": 225.46,
+     "exit": 225.46,
+     "reason": "target",
+     "bars": 7,
+     "risk_pct": 0.12449977767896893,
+     "pnl_pct": 0.24899955535793786,
+     "R": 2.0
+    },
+    {
+     "date": "2016-12-09",
+     "tod": 585,
+     "entry": 225.7065,
+     "stop": 225.51,
+     "target": 226.1,
+     "exit": 225.51,
+     "reason": "stop",
+     "bars": 6,
+     "risk_pct": 0.08705996504310445,
+     "pnl_pct": -0.08705996504310445,
+     "R": -1.0
+    }
+   ]
+  },
+  "orb_low_1R": {
+   "summary": {
+    "n": 1862,
+    "total_pct": 33.73,
+    "avg_pct": 0.0181,
+    "win_pct": 52.9
+   },
+   "pre_era": {
+    "n": 960,
+    "total_pct": 21.15,
+    "avg_pct": 0.022,
+    "win_pct": 53.2
+   },
+   "post_era": {
+    "n": 902,
+    "total_pct": 12.58,
+    "avg_pct": 0.0139,
+    "win_pct": 52.5
+   },
+   "per_year": {
+    "2016": {
+     "n": 12,
+     "total_pct": 0.33,
+     "avg_pct": 0.0271,
+     "win_pct": 50.0
+    },
+    "2017": {
+     "n": 182,
+     "total_pct": 2.87,
+     "avg_pct": 0.0158,
+     "win_pct": 54.4
+    },
+    "2018": {
+     "n": 192,
+     "total_pct": -0.33,
+     "avg_pct": -0.0017,
+     "win_pct": 52.1
+    },
+    "2019": {
+     "n": 190,
+     "total_pct": 5.09,
+     "avg_pct": 0.0268,
+     "win_pct": 51.6
+    },
+    "2020": {
+     "n": 200,
+     "total_pct": 5.95,
+     "avg_pct": 0.0298,
+     "win_pct": 52.0
+    },
+    "2021": {
+     "n": 184,
+     "total_pct": 7.24,
+     "avg_pct": 0.0394,
+     "win_pct": 56.5
+    },
+    "2022": {
+     "n": 181,
+     "total_pct": -5.76,
+     "avg_pct": -0.0318,
+     "win_pct": 48.1
+    },
+    "2023": {
+     "n": 185,
+     "total_pct": 4.5,
+     "avg_pct": 0.0243,
+     "win_pct": 53.0
+    },
+    "2024": {
+     "n": 190,
+     "total_pct": 1.12,
+     "avg_pct": 0.0059,
+     "win_pct": 51.1
+    },
+    "2025": {
+     "n": 184,
+     "total_pct": 10.11,
+     "avg_pct": 0.055,
+     "win_pct": 56.0
+    },
+    "2026": {
+     "n": 162,
+     "total_pct": 2.61,
+     "avg_pct": 0.0161,
+     "win_pct": 54.9
+    }
+   },
+   "reasons": {
+    "stop": 742,
+    "target": 803,
+    "flat": 317
+   },
+   "trades_sample": [
+    {
+     "date": "2016-12-05",
+     "tod": 585,
+     "entry": 220.81,
+     "stop": 220.42,
+     "target": 221.2,
+     "exit": 221.2,
+     "reason": "target",
+     "bars": 3,
+     "risk_pct": 0.1766224355781055,
+     "pnl_pct": 0.17662243557809265,
+     "R": 0.9999999999999273
+    },
+    {
+     "date": "2016-12-06",
+     "tod": 740,
+     "entry": 221.27,
+     "stop": 220.72,
+     "target": 221.82,
+     "exit": 221.69,
+     "reason": "flat",
+     "bars": 43,
+     "risk_pct": 0.24856510145976018,
+     "pnl_pct": 0.18981335020562545,
+     "R": 0.763636363636325
+    },
+    {
+     "date": "2016-12-07",
+     "tod": 605,
+     "entry": 221.67,
+     "stop": 221.38,
+     "target": 221.96,
+     "exit": 221.96,
+     "reason": "target",
+     "bars": 8,
+     "risk_pct": 0.13082510037442688,
+     "pnl_pct": 0.1308251003744397,
+     "R": 1.000000000000098
+    },
+    {
+     "date": "2016-12-08",
+     "tod": 730,
+     "entry": 224.9,
+     "stop": 224.35,
+     "target": 225.45,
+     "exit": 225.45,
+     "reason": "target",
+     "bars": 7,
+     "risk_pct": 0.2445531347265502,
+     "pnl_pct": 0.24455313472653753,
+     "R": 0.9999999999999483
+    },
+    {
+     "date": "2016-12-09",
+     "tod": 585,
+     "entry": 225.7065,
+     "stop": 225.37,
+     "target": 226.04,
+     "exit": 226.04,
+     "reason": "target",
+     "bars": 52,
+     "risk_pct": 0.14908742105344813,
+     "pnl_pct": 0.14775826128179143,
+     "R": 0.9910846953937167
+    }
+   ]
+  }
+ },
+ "filters": {
+  "spot_edge_floor_pct": 0.3,
+  "notes": "spot-level test; premium translation only if spot edge survives; pre-registered 3 arms only"
+ }
+}
