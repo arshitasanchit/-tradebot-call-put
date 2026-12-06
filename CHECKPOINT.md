@@ -5242,3 +5242,25 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **VERDICT: FORMAL NO BAKE** (removal-bar: dono-eras better fail — post -95, dd -64 worse). **USER-WAIVER OPTION** recorded: pocket_breadth_block=False (BAKE #47 candidate) arguments = +248/10y, official no-harm, live-correctness (skew-flag), mechanism-backed; against = post-era -95, dd -64. Boss ka decision.
 
 **Files**: tradebot/smart_exit.py (default-inert surgery), harness/data/exp296_pocket_anatomy.json (NEW).
+
+
+---
+
+## exp296b — BRIDGE round: #35 breadth-leg ke 2 fails (era, dd) ke bridges  [2026-12-06]
+
+**User order**: "jo jo fail hue un sabka bridge banao try." exp296 ke 2 fails: era-split (post -95) aur dd (-64 worse).
+
+**Forensic (free, cache se)**: per-chunk delta damage 5 chunks me concentrated (2022-05 -149 worst), fayda chunks me (2020-06 +1,318 chunk-sum). Chunk-sum != cascade (+2,234 vs +248 net) — cascade hi authoritative.
+
+**BRIDGE: pocket_breadth_band param (default (0.5,0.65) inert)** — band sub-split:
+- **BR1 bandLo (0.5-0.55)**: 2,931t **+23,037.86 (+417.84 BETTER)**, worstDD **-938.5 EXACT SAME**, pre +484, post -66 | official EXACT identical | 130 tests
+- BR2 bandHi (0.55-0.65): +22,450.53 (-169), dd -1,002 worse = upper-band blocking DAMAGE-SOURCE
+- (ref nobreadth: +248, dd -1,002)
+
+**BAKE-BAR ab**: official no-harm PASS | 10y better PASS | **dd no-worse PASS (fix ho gaya)** | era dono-better **FAIL marginal** (post -66 = 0.5% of post) | tests PASS. Bache: sirf 1 marginal era fail.
+
+**CAUSAL-FIDELITY (live ka jawab)**: UTC (causal) bp pe breadth blocking kisi bhi band me ~-1,180 value-negative (bandLo_utc +21,429 ≈ fullband_utc +21,441). **LIVE decision (bake-independent): breadth leg OFF in live; l3 leg causal + carrier = rahega.** bandLo = backtest-world (legacy skewed bp) ka optimal.
+
+**VERDICT: ab bhi formal NO BAKE (1 marginal era fail), par ab 4/5 rules pass — waiver case pehle se strong (+418 vs +248, dd same vs dd worse). Boss ka call: BAKE #47 = pocket_breadth_band (0.5, 0.55) default.**
+
+**Files**: tradebot/smart_exit.py (band param, default-inert), harness/data/exp296b_pocket_band_bridge.json (NEW).
