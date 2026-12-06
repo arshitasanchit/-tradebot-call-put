@@ -203,3 +203,13 @@ CAUSE → FIX → PASS? → BAKE
 - Registry status tags: CIRCLE-PENDING-P1 / CIRCLE-PENDING-P2 — koi cell ab adhure circle pe nahi reh sakta
 - Har swing = 1 queue cell: bounded bridge-form (naye-base proven seekhs se aligned) → EXACT → official cells → 10y era-split → bake-bar 5/5 → BAKE ya deeper CAUSE²
 - Imaandari bound wahi: cause-driven ilaaj hi, fishing nahi — bake-bar 5/5 quality-dwar
+
+### 8.1 ILAAJ TWO WHEELS (user-named 2026-12-07 — dono wheels SATH-SATH ghoomti hain)
+
+**Wheel 1 — CAUSE-WHEEL**: fail → cause → fix → fail? → cause-ka-cause → fix... (till fix)
+
+**Wheel 2 — SEEKH-WHEEL**: seekh → apply → fail? → fail-ka-cause → seekh ko DEEPEN (core tak) → apply again → fail? → cause → seekh aur deep → apply... **jab tak seekh khud apply hoke PASS na ho jaye.**
+
+- Dono wheels ek saath chalte hain: har fail peWheel-1 cause dhundta hai AUR Wheel-2 seekh ko deep karta hai
+- Seekh ke andar ki seekh (deep-core) = wheel-2 ka fuel — seekh tabhi "applied-pass" hoti hai jab uska apply-experiment bake-bar tak jaye
+- Name: ILAAJ TWO WHEELS. Status: wheel-2 events bhi CHECKPOINT me log honge (seekh-apply-fail → deepen → re-apply)
