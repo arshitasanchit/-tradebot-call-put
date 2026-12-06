@@ -398,6 +398,35 @@ VIX_BLOCK = bool(OV.get("vix_block", False))
 VIX_PUT_MULT = float(OV.get("vix_put_mult", 1.0))
 VIX_ON = VIX_BLOCK or VIX_PUT_MULT != 1.0
 VIX_SPIKE = load_vix_spikes() if (VIX_ON or BARSFRIEND_NOVIX) else {}
+# exp297b bridge: FOMC announcement intraday window block - decision din ke announcement
+# (2pm ET -> 18/19 UTC by DST) ke +-window me naye entries block (ex-ante calendar, repo data). Default-off.
+FOMC_PRE_MIN = float(OV.get("fomc_pre_min", 0.0))
+FOMC_POST_MIN = float(OV.get("fomc_post_min", 0.0))
+_FOMC_DAYS = set()
+if FOMC_PRE_MIN > 0.0 or FOMC_POST_MIN > 0.0:
+    from datetime import datetime as _fdt, timedelta as _ftd
+    _fdir = os.path.join(%(repo)r, "harness", "data", "fomc")
+    try:
+        for _fsrc in ("fomc_decision_dates_2021_2026.json", "fomc_monetary_gap_2018_2020.json"):
+            for _fdy in json.load(open(os.path.join(_fdir, _fsrc))):
+                _FOMC_DAYS.add(f"{_fdy[:4]}-{_fdy[4:6]}-{_fdy[6:8]}")
+    except Exception:
+        pass
+    try:
+        with open(os.path.join(_fdir, "fomcdates_1936_2018.csv")) as _fcsv:
+            for _fl in _fcsv:
+                _fp = _fl.strip().split(",")
+                if len(_fp) >= 2 and _fp[1].isdigit() and len(_fp[1]) == 8:
+                    _FOMC_DAYS.add(f"{_fp[1][:4]}-{_fp[1][4:6]}-{_fp[1][6:8]}")
+    except Exception:
+        pass
+    def _fomc_nth_sun(year, month, n):
+        _fd1 = _fdt(year, month, 1)
+        return _fd1 + _ftd(days=(6 - _fd1.weekday()) + 7 * (n - 1))
+    def _fomc_ann_utc(dy):
+        _fd0 = _fdt(int(dy[:4]), int(dy[5:7]), int(dy[8:10]))
+        _foff = -4 if (_fomc_nth_sun(_fd0.year, 3, 2) + _ftd(hours=2)) <= _fd0 < (_fomc_nth_sun(_fd0.year, 11, 1) + _ftd(hours=6)) else -5
+        return _fd0 + _ftd(hours=14 - _foff)
 # exp219 BRIDGE: breakdown bars (poora bar prior-20d-close-low ke neeche) price-fwd
 # dono-era +1.5/+1.1bps (n=33610) — sign-inversion layer: positive fwd = PUT-kill.
 BRKDN_BLOCK = bool(OV.get("brkdn_block", False))
@@ -1243,6 +1272,11 @@ for bar in bars:
                 _rej(ts, "vix")
                 entries_on_vix += 1
                 continue
+            if (FOMC_PRE_MIN > 0.0 or FOMC_POST_MIN > 0.0) and dy in _FOMC_DAYS:
+                _fann = _fomc_ann_utc(dy)
+                if (_fann - _ftd(minutes=FOMC_PRE_MIN)) <= ts < (_fann + _ftd(minutes=FOMC_POST_MIN)):
+                    _rej(ts, "fomc")
+                    continue
             if GEX_BLOCK in ("short", "long") and GEX_REGIME:
                 _pgx = GEX_REGIME["fn"](dy)
                 if _pgx is not None:

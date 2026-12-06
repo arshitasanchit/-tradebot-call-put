@@ -833,7 +833,8 @@
    "exp": "exp293",
    "title": "— NEWS-AXIS v0: FOMC decision-day screen (team-member 'news' ka pehla tested roo",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "FOMC 5/5 dead — bridge: unscheduled news axis (no data) PENDING-EXTERNAL; + FOMC *press-conference* start-time intraday slice (14:00 UTC) bounded screen — data federalreserve.gov se legal fetch"
+   "next_bridge": "FOMC 5/5 dead — bridge: unscheduled news axis (no data) PENDING-EXTERNAL; + FOMC *press-conference* start-time intraday slice (14:00 UTC) bounded screen — data federalreserve.gov se legal fetch",
+   "last_swing": "exp297b: FOMC intraday-window block REJECT (-3896, engine FOMC-window trades goldmine, monster-lumpy top1 44.9%); boost bhi fragility-fail; unlock = OI/IV data-axis"
   },
   {
    "exp": "exp294",

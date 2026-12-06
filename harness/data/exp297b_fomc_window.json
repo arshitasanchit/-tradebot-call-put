@@ -1,0 +1,32 @@
+{
+ "exp": "exp297b",
+ "name": "SETU CHAKRA swing #2: FOMC announcement intraday-window bridge (exp293 family)",
+ "registry_ref": "exp293 BRIDGE-PENDING -> still PENDING (next-bridge assigned)",
+ "surgery": "exp189_batch.py fomc_pre_min/fomc_post_min OV (inert 0.0): FOMC decision din (repo calendar: 69 sched 2021-2026 + 24 gap 2018-2020 + csv 1936-2018) ke 2pm-ET announcement (18/19 UTC DST-aware) window me naye entries block. Bug-fix: json dates YYYYMMDD -> dashed. 130 tests + EXACT identical PASS (gate official me kabhi fire nahi hota - engine FOMC windows me entry hi nahi karta official window me)",
+ "cells": [
+  {
+   "ov": "post90",
+   "official": "identical (no gate hits)",
+   "ten_y": {
+    "tag": "b48_fomc_post90",
+    "net": 20337.21,
+    "delta": -3895.98,
+    "era": {
+     "pre": 10794,
+     "post": 9543
+    },
+    "worstDD": -938.5,
+    "trades": 4298,
+    "verdict": "REJECT - block catastrophic"
+   }
+  }
+ ],
+ "forensics": {
+  "blocked_trades": "~30 over 10y, avg ~+130/trade PROFIT (block ne khoya)",
+  "concentration": "top-1 chunk 44.9% (2024-12-10, -1864.40), top-3 78.7% - MONSTER-LUMPY",
+  "year_wise": "2019 +51.6 | 2021 -68.5 | 2023 -1163.8 | 2024 -1866.1 | 2025 -206.5 | 2026 -642.7 (2023-2026 sab heavy)"
+ },
+ "seekh": "SCHEDULED-NEWS WINDOW = ENGINE PROFIT ZONE (sign-inversion seekh ka 3rd confirm, exp215/216 lineage): announcement window entries (PUT fade/vol-bomb) itne profitable hain ki block -3.9k. Inverse (boost) = monster-fragility (top-1 44.9%) + n=30 power-zero + sizing-family closed -> dono direction bake-bar fail.",
+ "next_bridge": "FOMC-window dedicated entry-module with per-event diversification cap (naya vehicle, n=30 events) - PENDING, low prior (monster-lumpy nature se bake-bar monster-check fail likely). Family ka asli unlock = OI/IV data (Monday exp297).",
+ "status": "exp293 BRIDGE-PENDING (static-day arms + intraday-window dono dead; unlock = data-axis)"
+}
