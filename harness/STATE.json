@@ -2,7 +2,7 @@
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
  "last_exp": 297,
  "next_exp": 297,
- "last_round_name": "ILAAJ TWO WHEELS seq BATCH: exp126-exp275 verified CIRCLE-COMPLETE (era159/nature164-168/era163/scan162/var163/b167-168/micro172 staged evidence; exp150-155 channel-audit tails = PENDING-EXTERNAL content-wait registry-tagged; exp157-175 infra/audit n/a; exp176-181 seekh-apply rounds closed-with-proof; exp278 LEDGER sweep ne poora band exp1-277 verify kiya - zero un-applied seekh)",
+ "last_round_name": "ILAAJ TWO WHEELS seq COMPLETE: exp276-exp297d sab recent rounds wheel-verified (exp278/280/282 seekh-chakra rounds, exp283-291c CLOSED-WITH-PROOF 8/8, exp292/295/296/296d applied, exp297a BAKE #48, exp297b reject-documented, exp297c/d swings #4-#7 done, exp272/274 BAKE #46, exp275 reject, exp279/280 repo-seekh applied) - SEQUENTIAL SWEEP exp1->297d COMPLETE",
  "last_round_commit": "exp297c-swing5-ms-forensics",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "ILAAJ TWO WHEELS seq: exp276 se aage (recent rounds - per-round wheel, yahan open items hain: registry CIRCLE-PENDING queue active)",
+ "next_action": "ILAAJ TWO WHEELS ab OPEN-QUEUE mode: 40 CIRCLE-PENDING cells (24 P1 / 16 P2) + PENDING-EXTERNAL (Monday OI/IV unlock) - har swing = 1 cell dono wheels se",
  "pending_user": "exp188 report dekho; bolo agla kya kare — external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
