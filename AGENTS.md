@@ -213,3 +213,5 @@ CAUSE → FIX → PASS? → BAKE
 - Dono wheels ek saath chalte hain: har fail peWheel-1 cause dhundta hai AUR Wheel-2 seekh ko deep karta hai
 - Seekh ke andar ki seekh (deep-core) = wheel-2 ka fuel — seekh tabhi "applied-pass" hoti hai jab uska apply-experiment bake-bar tak jaye
 - Name: ILAAJ TWO WHEELS. Status: wheel-2 events bhi CHECKPOINT me log honge (seekh-apply-fail → deepen → re-apply)
+
+### 8.2 BLANKET PERMISSION (user order 2026-12-07): ILAAJ TWO WHEELS ke saare cells ke liye permission GRANTED — har experiment pe pooche bina chalao. SIRF constraint: BAKE-BAR 5/5 rules se koi chhed-chhad nahi (official no-harm, 10y better, era dono-better, worstDD no-worse, tests+hindsight) — bake quality-dwar untouchable.
