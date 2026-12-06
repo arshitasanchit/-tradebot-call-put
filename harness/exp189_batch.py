@@ -112,6 +112,9 @@ VTS_REF = float(OV.get("vts_ref", 0.0))  # 0 = off (EXACT-safe)
 VTS_K = float(OV.get("vts_k", 0.5))
 VTS_CAP = float(OV.get("vts_cap", 2.0))
 
+AL_HOT_MULT = float(OV.get("al_hot_mult", 0.0))  # 0 = off (EXACT-safe); after-loss size mult override on high-VIX days
+AL_HOT_VIX = float(OV.get("al_hot_vix", 20.0))
+
 RISK_KW = dict(adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
                after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
                vol_dry_mult=0.5, or_break_mult=1.5, range_middle_mult=1.0,
@@ -124,12 +127,24 @@ RISK_KW.update(OV.get("risk", {}))
 BOOST_SET = set(OV.get("boost_days", []))
 BOOST_MULT = float(OV.get("boost_mult", 1.0))
 
-if BOOST_SET or VTS_REF > 0.0:
+if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0:
     class BoostRisk(AdaptiveRiskManager):
         day_tag = None
 
         def position_size(self, premium, balance=None):
-            base = super().position_size(premium, balance=balance)
+            if AL_HOT_MULT > 0.0 and self.day_tag and self._last_trade_loss:
+                _pv = _prev_vix(self.day_tag)
+                if _pv is not None and _pv >= AL_HOT_VIX:
+                    _orig = self.after_loss_mult
+                    self.after_loss_mult = AL_HOT_MULT
+                    try:
+                        base = super().position_size(premium, balance=balance)
+                    finally:
+                        self.after_loss_mult = _orig
+                else:
+                    base = super().position_size(premium, balance=balance)
+            else:
+                base = super().position_size(premium, balance=balance)
             out = base
             if BOOST_SET and self.day_tag in BOOST_SET:
                 out = max(1, int(out * BOOST_MULT))
