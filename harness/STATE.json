@@ -142,12 +142,12 @@
  "book_chakra": {
   "current_book": "book1_sinclair_volatility_trading_2ed",
   "pages_total": 298,
-  "pages_deep": 154,
-  "pages_scan": 174,
+  "pages_deep": 178,
+  "pages_scan": 150,
   "status": "OPEN",
   "page_map_pdf_drive_id": "1W9dqtzPl5xfL36ZNDU0cOcz3hf7jzkOX",
   "page_map_pdf_url": "https://drive.google.com/file/d/1W9dqtzPl5xfL36ZNDU0cOcz3hf7jzkOX/view",
-  "apply_queue_cells": 11,
-  "next": "deep-read b6: Ch8 rest 158-161 + Ch9 Trade Evaluation 182-206, then Ch10-15 + Resources; then run 11 QUEUED apply-cells (pure-data first: q2 vol-premium-VIX-bucket, q3 overnight-kurtosis, q9 volume check)"
+  "apply_queue_cells": 15,
+  "next": "deep-read b7: Ch9 rest 182-206, then Ch10-15 + Resources; 15 queued apply-cells (pure-data first: q2 VIX-bucket, q3 overnight-kurtosis, q9 volume-check)"
  }
 }
