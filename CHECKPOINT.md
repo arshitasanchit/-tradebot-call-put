@@ -5416,3 +5416,9 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 **Naya status tag**: CIRCLE-PENDING — registry me stale next_bridge wale actionable rounds ab isi tag se queue me hain. Har swing = 1 cell: bounded bridge-form (jo naye-base proven seekhs se align hai) → official cells → 10y era-split → bake-bar 5/5.
 
 **Staged**: exp297d_circle_audit.json (queue + priorities + stale-continuations). Baseline UNTOUCHED.
+
+### exp297d swing #6 — ILAAJ CHAKRA first cell: exp259 MS bp-axis [2026-12-07]
+- Rule: AGENTS.md section 8 (ILAAJ CHAKRA — cause→fix→fail→cause²→fix + seekh→apply cross-loop, till fix).
+- Surgery: MS_BPMIN/MS_BPMAX OV (inert), EXACT_msbp/msbp2 identical, 130 tests.
+- Cells: bpmin 0.5/0.6/0.7 = −233/−176/−174 (high-bp WORSE); bpmax 0.4/0.5/0.6 = −28 flat. bp-axis no-separator for MS.
+- ILAAJ loop: ilaaj-1 fail → cause (trend-days pe retrace chase) → ilaaj-2 (inverse) fail → cause-ka-cause: MS problem bp-separable nahi (297c era-decay consistent) → cell PENDING-EXTERNAL (IV/OI pricing).

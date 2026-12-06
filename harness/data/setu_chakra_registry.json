@@ -669,8 +669,9 @@
   {
    "exp": "exp259",
    "title": "ICT/SMC SWEEP→MSS→0.71-FIB AUDIT (5 naye screenshots, \"SIMPLE AND EASY MODEL\") —",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "sweep-MSS-fib — exp265 module fail; bridge: module sirf high-bp pocket regime pe"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "IV/OI unlock (MS premium-structure pricing, Monday batch)",
+   "last_swing": "exp297d ILAAJ swing #6 (bp-axis, dono directions): bpmin 0.5/0.6/0.7 WORSE (-174..-233), bpmax 0.4/0.5/0.6 flat (-26..-28) - bp MS ke liye separator NAHI; consistent with 297c era-wide decay. 130 tests + EXACT identical."
   },
   {
    "exp": "exp260",
@@ -859,5 +860,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d CIRCLE-AUDIT: 42 genuine circle-pending rounds tagged (24 P1 / 18 P2) - recursive circle purane base pe band tha, naye base pe re-run queue"
+ "last_swing": "exp297d ILAAJ CHAKRA started: AGENTS.md section-8 rule baked; swing#6 exp259 bp-axis dono-direction fail (official) -> PENDING-EXTERNAL"
 }

@@ -189,5 +189,18 @@
   "genuine_pending": 42,
   "P1": 24,
   "P2": 18
+ },
+ "swing6": {
+  "exp259_bp_axis": {
+   "cells": {
+    "bpmin05": -233.2,
+    "bpmin06": -175.51,
+    "bpmin07": -174.19,
+    "bpmax04": -27.99,
+    "bpmax05": -26.1,
+    "bpmax06": -25.92
+   },
+   "verdict": "bp-axis no-separator for MS (dono directions), 130 tests + EXACT_msbp/msbp2 identical"
+  }
  }
 }

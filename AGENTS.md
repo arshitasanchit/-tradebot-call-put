@@ -183,3 +183,23 @@ Har NO-BAKE round SETU CHAKRA me jayega. Chakra ke 6 pher:
 - Registry: harness/data/setu_chakra_registry.json — har no-bake round ka status + agla bridge-idea. Kabhi "closed" nahi, sirf PENDING ya BAKED
 - Pher ki chirya (grace): data-unlock wait (jaise OI/overnight/breadth-feed) = PENDING-EXTERNAL, round khulta hai jab data aata hai — ye exit nahi, wait hai
 - Imaandari bound: naya bridge hamesha CAUSE-DRIVEN hoga (cause-ka-cause se), fishing/overfit nahi — bake-bar 5/5 hi quality-dwar hai
+
+## 8. ILAAJ CHAKRA (exp297d ke baad — USER RATIFIED 2026-12-07, GURU-SETU ka FIX-LOOP avatar)
+
+**Naam ka matlab**: bimari (cause) ka ilaaj (fix) → ilaaj fail hua to bimari ki jad (cause-ka-cause) ka naya ilaaj → raste me seekh mili to uska turant ilaaj-apply → wo fail hua to us fail ka cause-ka-cause ka ilaaj... **circle tab tak, jab tak cell FIX (bake-bar 5/5 pass) na ho.**
+
+**Full recursive form** (user order 2026-12-07):
+```
+CAUSE → FIX → PASS? → BAKE
+                  └→ FAIL → kyoun-nahi-hua? → CAUSE² → FIX → ...
+                       └→ SEEKH mili? → APPLY → PASS? → BAKE
+                                              └→ FAIL → CAUSE² → FIX → ... (cross-loop)
+```
+
+**Scope (user order)**: exp1 se aaj tak ke SAARE no-bake rounds pe chalega — jab tak sab bake na ho (ya PENDING-EXTERNAL data-wait pe na pahunche).
+
+**Infrastructure**:
+- `harness/data/exp297d_circle_audit.json` — 42-cell CIRCLE-PENDING queue (24 P1 / 18 P2), priorities + stale-continuations documented
+- Registry status tags: CIRCLE-PENDING-P1 / CIRCLE-PENDING-P2 — koi cell ab adhure circle pe nahi reh sakta
+- Har swing = 1 queue cell: bounded bridge-form (naye-base proven seekhs se aligned) → EXACT → official cells → 10y era-split → bake-bar 5/5 → BAKE ya deeper CAUSE²
+- Imaandari bound wahi: cause-driven ilaaj hi, fishing nahi — bake-bar 5/5 quality-dwar

@@ -320,6 +320,10 @@ MODULE_VIXPCTL = float(OV.get("module_vixpctl", 0.0))
 # exp297c bridge-2: BAKE #48 nofall seekh reuse - MS retrace-continuation falling days pe fail;
 # gate = day-so-far >= -1 pct (inert default off)
 MS_NOFALL = bool(OV.get("ms_nofall", False))
+# exp297d ILAAJ CHAKRA P1 (exp259 bridge): MS sweep-continuation high-bp (trend/pocket) regime pe -
+# exp292/296d seekh: breadth-mid = bounce-priority days, wahan retrace-fail; gate = bp >= MS_BPMIN (inert 0=off)
+MS_BPMIN = float(OV.get("ms_bpmin", 0.0))
+MS_BPMAX = float(OV.get("ms_bpmax", 0.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -1095,7 +1099,7 @@ for bar in bars:
             _pd = _ms_pend["d"]
             if (_pd == "bull" and bar.close < _ms_pend["sl"]) or (_pd == "bear" and bar.close > _ms_pend["sl"]) or bar_i - _ms_pend["arm"] > MS_FILL_TO * 4:
                 _ms_pend = None
-            elif _ms_day_count < MS_MAX and j_in_day >= 3 and risk.can_enter() and not (COOLDOWN and bar_i <= lock_until) and (MODULE_VIXPCTL <= 0.0 or _vix_pctl_ok(dy, MODULE_VIXPCTL)) and (not MS_NOFALL or (day_stats.get(dy, {}).get("open") or 0) > 0 and bar.close / day_stats[dy]["open"] - 1.0 >= -0.01):
+            elif _ms_day_count < MS_MAX and j_in_day >= 3 and risk.can_enter() and not (COOLDOWN and bar_i <= lock_until) and (MODULE_VIXPCTL <= 0.0 or _vix_pctl_ok(dy, MODULE_VIXPCTL)) and (not MS_NOFALL or (day_stats.get(dy, {}).get("open") or 0) > 0 and bar.close / day_stats[dy]["open"] - 1.0 >= -0.01) and (MS_BPMIN <= 0.0 or (pf or 0.0) >= MS_BPMIN) and (MS_BPMAX <= 0.0 or (pf or 0.0) <= MS_BPMAX):
                 _fill = False
                 if _pd == "bull" and bar.low <= _ms_pend["e"] and bar.low > _ms_pend["sl"]:
                     _fill = True
