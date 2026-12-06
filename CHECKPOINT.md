@@ -5132,3 +5132,13 @@ Kya test hua: cause-ka-cause bridge - bleeder vs late-crisis ko K pe 'put losing
 - Dono bridges ab dead: unconditional (in-engine 60d -152..-1,058) + conditional (proxy -268..-328, mechanism clear).
 Seekh (FIXED): "NO-LOW PUT KA NUKSAN THETA KA SLOW BLEED HAI JISE KOI EXIT-TIMING NAHI KAT SAKTI - early exit ya to late-winners kaata hai (unconditional) ya recover-hone-wale losses lock karta hai (conditional). Put-side improvement ka rasta EXIT nahi, ENTRY-CONTEXT hai (kaunse dino me put lena hi nahi) - aur wo already bookscore/dd-layers me covered hai."
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp291_nolow_bridge2.json
+
+## exp291c - ENTRY-CONTEXT CORNER (user: deep seekh se improvement?)
+
+Kya test hua: seekh ka last untested corner - entry-context (exit-side 2 variants pehle hi dead the). Engine trades ko entry-bar ke fresh-high/near-high context pe split kiya.
+- call freshhi (n=475): +348.2 z+0.57 - calls fresh-high pe bhi theek (engine exits fast, fade use pakad nahi pata). Block-candidate NAHI.
+- put freshhi (n=88): -719.9 z-0.80, era-mixed (-1.52/+0.73) - direction sahi par SIGMA-GATE FAIL.
+- put mid (baaki sab): +23,639 z+3.83 - engine put-pnl ka core mid-context me hai.
+- POORA DEEP-SEEKH FAMILY ab mapped: exit-side 2/2 dead (exp291, exp291b), entry-context 2/2 dead (exp291c), spot-level arms (exp285/286/289/290) sab dead ya hindsight.
+Seekh (FINAL): "exp283-291b seekh-family IMPROVEMENT-EXHAUSTED hai - har switch-form test hua, ZERO SIGMA-GATE survivors. In seekhs ki value ab sirf PROTECTION hai (future value-destroy ideas ka 10y-proof vaccine) aur VALIDATION (engine ke existing layers - lateup_block, bookscore, dd - sab market-level pe confirm hue). Is family se naya paisa sirf NAYE DATA-AXES se nikal sakta hai (OI/IV/intraday-breadth)."
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp291c_entry_context.json
