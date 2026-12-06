@@ -4999,3 +4999,22 @@ Staged: exp280_seekh_apply.json (harness/data/).
 - SEEKH: bake-bar step-10 (threshold sensitivity) ab dono param-axes pe quantified -- BAKE #46 ki peak-status ab 5-point curve se PROVEN hai, sirf single-point nahi. Ye bake ko future doubt se protect karta hai.
 - Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
 Staged: /tmp/exp189/y10_exp281_tp*.json (4 configs, chunk-cache /tmp/exp189/exp281_tp*_NNN.json).
+
+## exp282 SEEKH-CHAKRA LOOP batch-2 (user order: 'seekh chakra of this recent one? apply') -- PURA BAKED STACK POST-#46 VALIDATED 10/10 + LATENT WORKER BUG FIXED
+- Chakra method: ledger re-run (178 sections: 12 BAKED / 39 APPLIED-REJECT / 6 CLOSED / 121 analysis), har un-applied GOLD seekh ka status trace. exp239 binary-seekh -> exp240 me DEAD; exp259/264 MSS survivors -> exp265 in-engine FAILED permanent; SIGMA-GATE/cell-fishing -> exp277/280 me applied; AUDIT-R!=ENGINE-R -> bake-bar mandatory step. Batch-2 waits (LOG_tail originals, official_stack reconcile) blocked as documented.
+- NAYA actionable item mila: purane baseline pe tune hue baked layers ka LOO (leave-one-out) re-validation post-BAKE #46 (balance-path badla hai). 9 layers x 120-chunk official 10y sweeps.
+- RESULT (vs baseline +22,620.02 / pre +9,985 / post +12,635 / dd -938.5) -- SAB layers ke bina WORSE = 10/10 VALIDATE:
+  * bookscore_block (#38) OFF: +20,515.12 (-2,104.90)
+  * lateup_block (#39) OFF: +17,733.25 (-4,886.77, sabse bada contributor)
+  * open20_block (#40) OFF: +22,009.16 (-610.86)
+  * wmorning_block (#41) OFF: +20,779.57 (-1,840.45, dd -1,163.8 worse bhi)
+  * crashfade_block OFF: +21,542.40 (-1,077.62, dd worse)
+  * upgap_block OFF: +21,966.94 (-653.08, dono eras worse)
+  * m15_on (#45) OFF: +20,240.19 (-2,379.83; dd -793 better par net bahut worse = keep)
+  * pocket/vol-dead-zone (#35) OFF: +21,965.36 (-654.66)
+  * time_stop 3.5 (#44; revert-2.0): +22,226.38 (-393.64)
+  * bs_tp_bridge (#46) OFF: +20,532.72 (-2,087.30, known OLD-OFF)
+- LATENT BUG FIX (LOO ne pakda): worker line 360 `BOOKSCORE_BLOCK or ... or LOG_META` short-circuit pe chupta tha -- `bookscore_block: false` (BAKE #38 ka DOCUMENTED disable switch) NameError se CRASH karta tha (LOG_META line 373 pe define). Surgery: LOG_META definition ko BOOKSCORE_ON se pehle move. EXACT PASS 70t +6,187.57 to-the-cent + disable-switch ab kaam karta hai (72t +6,443.29 official-window -- tiny-n noise-regime, 10y proof khada hai) + 130 tests PASS.
+- VERDICT: ZERO removal candidates = koi improvement bake nahi, par ye batch-2 ka sabse strong output hai -- BAKED STACK ka har layer ab post-#46 baseline pe non-redundancy PROVEN hai (pehle sirf apne bake-time pe prove tha). Engine ka pura selection+risk+exit stack ek dusre ke saath healthy hai. Chakra pattern continue: har naye bake ke baad ye LOO sweep repeat karna chahiye (naya ritual note).
+- Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
+Staged: /tmp/exp189/y10_loo*.json (9 configs) + /tmp/exp282_loo.log.

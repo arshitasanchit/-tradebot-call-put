@@ -377,6 +377,7 @@ BS_BLOCK_TH = int(OV.get("bs_block_th", -2))
 # Default 1.0 = off. Purana 60d test: -275 net par WR 57.1 pct + dd -13.04.
 VAIRAGYA_X = float(OV.get("vairagya_x", 1.0))
 BOOKSCORE_MULT = float(OV.get("bookscore_mult", 1.0))
+LOG_META = bool(OV.get("log_meta", False))
 BOOKSCORE_ON = BOOKSCORE_BLOCK or BOOKSCORE_MULT != 1.0 or LOG_META or BS_TP_BRIDGE
 BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
 # exp214 BRIDGE: FRED VIXCLS prev-day spike (+3pt jump) din pe entries dono-era
@@ -392,7 +393,6 @@ NONBRKDN_SIZE = float(OV.get("nonbrkdn_size", 1.0))
 # exp221-bridge: log_meta = entry-level causal meta logging (log-only, no
 # behavior change). BRKDN map + bookscore structures isse bhi build hote
 # hain taaki meta me brkdn/bs flags milein (lost-session bug-fix).
-LOG_META = bool(OV.get("log_meta", False))
 WL_BOOST = float(OV.get("wl_boost", 1.0))
 # exp222 seekh-apply: watchlist-batch seekh (carriers opbelow/orb/nocsd cover ~122
 # pct; non-carriers div/doji/zsup/pma_anti no-power/era-flip) ka doosra ratha —
