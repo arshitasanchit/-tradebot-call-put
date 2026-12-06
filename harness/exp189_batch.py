@@ -682,11 +682,17 @@ if TP15_VIXMIN > 0.0:
         return res
     broker.buy_option = _buy_tp15_vix
 PUT_MAY_SZ = float(OV.get("put_may_sz", 1.0))  # 1.0 = off (EXACT-safe); May put entry size multiplier (echo-soften bridge exp297i)
+PUT_MAY_VIXMAX = float(OV.get("put_may_vixmax", 0.0))  # 0.0 = off; shrink only on calm prev-VIX days (churn separator)
 if PUT_MAY_SZ != 1.0:
     _orig_buy_may = broker.buy_option
     def _buy_may_sz(contract, qty, premium, direction=None):
         if "-C-" not in contract and dy[5:7] == "05":
-            qty = max(1, int(qty * PUT_MAY_SZ))
+            _may_ok = True
+            if PUT_MAY_VIXMAX > 0.0:
+                _pvx = _M15_VIX["fn"](dy) if _M15_VIX.get("fn") else None
+                _may_ok = _pvx is not None and _pvx <= PUT_MAY_VIXMAX
+            if _may_ok:
+                qty = max(1, int(qty * PUT_MAY_SZ))
         return _orig_buy_may(contract, qty, premium, direction)
     broker.buy_option = _buy_may_sz
 window, day = [], None

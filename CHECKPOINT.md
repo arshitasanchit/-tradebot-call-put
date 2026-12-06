@@ -5542,3 +5542,11 @@ Near-miss list ke har actionable cell pe wheels ghumaye:
 - **C) exp291 call-side nolow**: same dead exit-family mirror — cause-driven reject (fishing), surgery nahi banayi.
 - **D) Structural/data gates re-confirmed**: exp238 trail (engine restructure), exp273 vol-target (era-split + 19x fishing), exp266 darius (module + OI/IV), exp246/162 fear-block family (OI/IV external) — sab PENDING-EXTERNAL.
 - NO BAKE kahin. Baseline UNTOUCHED: official 101t +6,203.68 EXACT; 10y +25,538.47 (BAKE #50); 130 tests; 50 bakes (49 active).
+
+## exp297i — ILAAJ CIRCLE turn-2/3 (exp297h ke dead cells pe) — round-close
+
+User order: circle chalao, bake karwao. Dono dead cells pe cause-ka-cause + naye bridges:
+- **Cell A (May) — naya bridge: block nahi, SOFTEN** (echo ∝ size-delta cause se): `put_may_sz` surgery (May-PUT entry size ×mult, inert default 1.0, EXACT ✓, 130 tests ✓, commit 77e8cc8). Arms (sab #50 baseline pe, sab EXACT-safe): half-size **−466.86** / min-size **−921.54** / half+calmVIX20 **−557.81** / half+calmVIX25 **−601.38** (naya `put_may_vixmax` OV, calm-churn separator).
+- **WHEEL-1 turn-3 = ROOT CAUSE**: half-size ne pre-era +185 + dd −806 (much better) diya par post-era −452 → **May-bleed ERA-dependent tha aur purane baseline ka ARTIFACT hai** — #49 (sanity) + #50 (al_hot) ne May-pool itna shift kar diya ki post-era May-PUTs ab WINNERS hain. Calm/hot-VIX separator bhi fail (post winners calm-VIX pe hi). **Month-axis = baseline-relative artifact seekh; axis tabhi recheck hoga jab baseline phir shift ho.** 7-arm exhaustive proof, sab worse → NO BAKE possible is axis pe ab.
+- **Cell B (high-IV exit)**: cause-chain (arrival-unpredictable, 4x family-dead) ke against ek hi naya bridge bacha — **SmartExit be-lock** (high-IV winner breakeven-lock = round-trip-into-breach ka direct counter). Ye tradebot/smart_exit.py ENGINE surgery hai (worker-side nahi) → **BRIDGE-PENDING** module-precondition status, implementation sketch registry me.
+- Baseline UNTOUCHED: official 101t +6,203.68 EXACT; 10y +25,538.47 (BAKE #50); 130 tests; 50 bakes (49 active).

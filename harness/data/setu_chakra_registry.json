@@ -906,6 +906,13 @@
       "status": "CLOSED-WITH-PROOF",
       "next_bridge": "A) May-block on BAKE#50 baseline: 10y +25,026.45 = -512.02 WORSE (post -670; sizing-echo cause 3rd confirm) - overlap family triple-closed. B) exp197b INVERSE tp25/tp35@VIX30: official EXACT but 10y +23,740.37 = -1,798.10 WORSE (pre -1,585, COVID high-VIX winners round-trip into breach) - high-IV exit-axis dono direction 4x dead (tp15 tight / tp25 tp35 wide / nolow-vix x3). C) exp291 call-nolow = same dead exit-family, fishing-reject. D) exp238 trail / exp273 vol-target / exp266 darius / exp246-162 fear-block = structural/OI-IV data-gated PENDING-EXTERNAL. Zero new in-engine handles.",
       "last_swing": "exp297h: 2 actionable cells measured-dead, 4 cells re-confirmed gated"
+    },
+    {
+      "exp": "exp297i",
+      "title": "ILAAJ CIRCLE turn-2/3 on exp297h dead cells: put_may_sz echo-soften bridge (block->soften) + calm-VIX gate - May axis 7-arm exhaustive",
+      "status": "CLOSED-WITH-PROOF",
+      "next_bridge": "May-axis proof-complete (7 arms): block-on-#50 -512.02 / half-size -466.86 / min-size -921.54 / half+calmvix20 -557.81 / half+calmvix25 -601.38 (sab EXACT-safe, sab worse). ROOT CAUSE (wheel-1 turn-3): May-bleed purane baseline ka artifact tha - #49+#50 ne pool shift kar diya, post-era May-PUTs ab winners hain; era-separator calm/hot-VIX bhi nahi (post winners calm-VIX pe hi). Month-axis baseline-relative artifact seekh. Axis sirf future bake ke baad recheck hoga. Cell-B (high-IV exit) next-bridge = SmartExit be-lock surgery (engine-side, cause 4x-family dead predict karta hai) - BRIDGE-PENDING module precondition.",
+      "last_swing": "exp297i: put_may_sz surgery + vixmax gate added (inert), 5 naye 10y arms, May-axis closed, B be-lock bridge-pending"
     }
   ],
   "counts": {
