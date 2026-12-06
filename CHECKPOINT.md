@@ -5142,3 +5142,27 @@ Kya test hua: seekh ka last untested corner - entry-context (exit-side 2 variant
 - POORA DEEP-SEEKH FAMILY ab mapped: exit-side 2/2 dead (exp291, exp291b), entry-context 2/2 dead (exp291c), spot-level arms (exp285/286/289/290) sab dead ya hindsight.
 Seekh (FINAL): "exp283-291b seekh-family IMPROVEMENT-EXHAUSTED hai - har switch-form test hua, ZERO SIGMA-GATE survivors. In seekhs ki value ab sirf PROTECTION hai (future value-destroy ideas ka 10y-proof vaccine) aur VALIDATION (engine ke existing layers - lateup_block, bookscore, dd - sab market-level pe confirm hue). Is family se naya paisa sirf NAYE DATA-AXES se nikal sakta hai (OI/IV/intraday-breadth)."
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp291c_entry_context.json
+
+
+---
+
+## exp292 — POCKET BREADTH-PORT (LOLIPOP batch-3 item A) + OI pipeline validation (item B)  [2026-12-06]
+
+**Kya test hua**: exp283 ka 5th deferred detector — breadth_pos_frac dead-area audit. harness/exp292_pocket_breadth.py: verify84b.fracs_for ka exact port (per-sector bisect i>=4, ret = m[st[i-1]]/m[st[i-4]]-1, +-0.0003 thresholds, per-chunk era163_bj files jaise 10y runner karta hai) + P12 gate context (l3 = 3-bar bps momentum, vr = last-vol/12-bar-mean, vd = 0.8<=vr<1.0). Arms: p2_gate (vd & 0.5<=bp<0.65), p12_full (+l3<-15), lowbp (bp<=0.30), highbp (bp>=0.85). Har arm 2 baar: _eng (engine-faithful) aur _cau (causal true-UTC keys). Fuel = forward SPY r1/r3/r5, SIGMA-GATE same exp283 template.
+
+**PORT ME FORENSIC MILA**: engine-faithful bp me ~5h HINDSIGHT SKEW hai — breadth JSONs ET offsets rakhte hain, naive() unhe strip karta hai, isliye UTC bar-ts ET-wall-keys ke against bisect hota hai = breadth instants ~5h AHEAD tak dekh leta hai. Causal variant (true-UTC keys) direction same deta hai, z thoda weaker — purane pocket conclusions robust, par aage ke pocket kaam me skew yaad rakhna.
+
+**RESULT (6 arms, sab put-direction FAIL)**:
+- p2_gate_eng n=1982 avg_r1 +0.086 z+3.32 (11/11 saal positive, era 0.105/0.068) | _cau n=2150 +0.062 z+2.74
+- p12_full_eng n=418 +0.170 z+2.17 | _cau n=224 +0.248 z+2.29
+- lowbp n=2484 +0.057 z+2.47 | highbp n=1524 +0.089 z+2.55
+- put_premium_est_8x_theta1p2: SAB NEGATIVE (-713 se -4,116) — put-fuel ZERO.
+- Pocket dead-zone days = phir se BOUNCE days (exp283 seekh ka 5th confirm: dead-area = bleed-zone for US, bounce-zone for MARKET). Baseline all-days r1 +0.054 vs p2_gate +0.086 — dead-zone din market ke LIYE thoda better hote hain.
+
+**Kyu**: breadth-mid band (0.5-0.65) mixed-breadth hai, crash-signal nahi. Pocket_block (BAKE #35) ka breadth-mid leg entries blocks karta hai un din jo NEXT DAY upar drift karte hain — par LOO #35 OFF = -654 (block net keeper hai; l3 leg carrier lagta hai, anatomy alag exp ho sakti hai). Engine-level entry-block != market fwd-return (engine selective trades), isliye ye shield-confirmation hai, removal-case NAHI.
+
+**VERDICT: NO BAKE.** Put-direction gate-fail (saare z positive); call-direction premium-translation marginal-negative (p2: +0.086x8-1.2 theta = -0.51%/trade). exp283 ki 5-detector family ab COMPLETE (5/5: put-fuel dead, bounce-zones). Item B: OI yfinance pipeline VALIDATED (weekend fetch = Friday chain: 140 calls/151 puts, 107 puts OI>0, IV included, 33 expirations, ~131k puts OI) — Monday US-hours live OI retry UNBLOCKED.
+
+**Seekh**: breadth-mid = mixed-breadth, dead-area nahi — "pocket" naam misleading; us din market bounce-priority me hota hai. Engine-faithful ports me data-tz skew forensic zaroori step hai (exp286 hindsight-check rule ka data-layer version).
+
+**Files**: harness/exp292_pocket_breadth.py (NEW), harness/data/exp292_pocket_breadth.json (NEW), harness/data/exp292_oi_pipeline_validation.json (NEW).
