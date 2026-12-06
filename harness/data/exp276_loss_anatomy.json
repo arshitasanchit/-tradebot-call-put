@@ -460,5 +460,44 @@
    "era_pre": -511.07,
    "era_post": -365.22
   }
+ },
+ "sigma_gate_check": {
+  "put_universe_per_trade_std": 159.4,
+  "fade_cells": {
+   "14-18|-5..-2": {
+    "n": 84,
+    "sum": -434.74,
+    "sigma": 651.7,
+    "z": -0.67
+   },
+   "18-24|-5..-2": {
+    "n": 55,
+    "sum": 1767.08,
+    "sigma": 1017.9,
+    "z": 1.74
+   },
+   "24-32|-5..-2": {
+    "n": 35,
+    "sum": -882.96,
+    "sigma": 698.2,
+    "z": -1.26
+   },
+   "<14|-5..-2": {
+    "n": 82,
+    "sum": -358.91,
+    "sigma": 292.8,
+    "z": -1.23
+   }
+  },
+  "spike_cell": {
+   ">=32|>=5": {
+    "n": 30,
+    "sum": -876.29,
+    "sigma": 429.5,
+    "z": -2.04
+   }
+  },
+  "multiple_testing": "~25 cells tested -> P(koi ek |z|>2 by chance) ~72% -> max |z|=2.04 expected",
+  "verdict": "SAB fade-cells noise-level (|z|<1.3); separator = CELL-FISHING TRAP, real edge nahi"
  }
 }
