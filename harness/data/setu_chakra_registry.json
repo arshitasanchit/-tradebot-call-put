@@ -475,14 +475,16 @@
   {
    "exp": "exp239",
    "title": "— FLOOR-TRAIL BRIDGE (2-point-frame ka escape route) — DEAD + BINARY-MECHANISM P",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "floor-trail dead — bridge: floor sirf post-noon pe (time-conditional)"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "precondition: ride/floor engine-module build (naya surgery round) - IV/OI unlock ke baad priority",
+   "last_swing": "exp297d ILAAJ swing #12: base structures (floor-trail / conditional-ride) harness-side the, engine me nahi - aur base hi empirically dead tha (exp239 floor-trail dead; exp240 DST-mirage). Dead base pe time/gap conditioning = koi mechanism nahi, fishing. Cause-closed dono; agar ride/floor kabhi engine-module bane to phir khulega (CIRCLE-PENDING module-build precondition)."
   },
   {
    "exp": "exp240",
    "title": "— CONDITIONAL-RIDE BRIDGE (gold-seekh apply) — DEAD (DST-units mirage + n=1 same",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "conditional-ride DST mirage — bridge: ride sirf gap-up din pe (gap-conditional)"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "precondition: ride/floor engine-module build (naya surgery round) - IV/OI unlock ke baad priority",
+   "last_swing": "exp297d ILAAJ swing #12: base structures (floor-trail / conditional-ride) harness-side the, engine me nahi - aur base hi empirically dead tha (exp239 floor-trail dead; exp240 DST-mirage). Dead base pe time/gap conditioning = koi mechanism nahi, fishing. Cause-closed dono; agar ride/floor kabhi engine-module bane to phir khulega (CIRCLE-PENDING module-build precondition)."
   },
   {
    "exp": "exp241",
@@ -865,5 +867,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d swing #11: exp238 trail-winners-only = built-in trail_arm_pct gate -> cause-closed; queue 36"
+ "last_swing": "exp297d swing #12: exp239/240 dead-base conditioning -> PENDING-EXTERNAL (module-build precondition); queue 34"
 }
