@@ -258,8 +258,10 @@ M15_DDPAUSE = float(OV.get("m15_ddpause", 0.0))  # pause module entries while eq
 # exp258 m15-MANAGER: VIX-regime governor - module entries only when prev-day
 # VIXCLS >= X (causal: FRED prev-day close known at open). Uncovered/None = allow.
 M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
+POCKET_VIXMIN = float(OV.get("pocket_vix_min", 0.0))
+POCKET_VIXMAX = float(OV.get("pocket_vix_max", 0.0))
 _M15_VIX = {"fn": None}
-if M15_VIXMIN > 0.0 or VTS_REF > 0.0:
+if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
     if os.path.exists(_vpath):
         import bisect as _vbis
@@ -984,6 +986,10 @@ for bar in bars:
         pf, nf = fracs_for(bar.timestamp)
         s.breadth_pos_frac = pf
         s.breadth_neg_frac = nf
+        if (POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0) and _M15_VIX["fn"] is not None:
+            _pv = _M15_VIX["fn"](dy)
+            s.pocket_vix_regime = (_pv is not None and _pv >= POCKET_VIXMIN
+                                   and (POCKET_VIXMAX <= 0.0 or _pv <= POCKET_VIXMAX))
         if FVG_TOUCH_ON and _fvg_signal is not None and _fvg_day_count < FVG_TOUCH_MAX:
             _fvt_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter()
             if not _fvt_block and j_in_day >= 3:
