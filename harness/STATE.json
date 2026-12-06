@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "BOOK CHAKRA Book#1 Sinclair: deep-read Ch6-7 + Ch9-15 (pages 108-149, 158-272), then run 5 QUEUED apply-experiments (pagemap apply_queue); baseline untouched",
+ "next_action": "BOOK CHAKRA book1 Sinclair: b6 deep-read (Ch8 rest + Ch9) -> Ch10-15 -> 11 queued apply-cells via ILAAJ TWO WHEELS; baseline untouched (101t +6203.68 / 10y +25538.47 / 130 tests / 50 bakes)",
  "pending_user": "exp188 report dekho; bolo agla kya kare \u2014 external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -140,10 +140,14 @@
  "bakes_active": 49,
  "max_dd_note": "BAKE #50 (exp297g): after-loss size mult 1.75x fires only on prev-VIX>=30 days AND balance within 0.5pct of equity-peak (rebound-regime gate). Official EXACT unchanged +6,203.68 (condition never fires there). 10y +25,538.47 (+211.45). Disable switch: OV al_hot_mult=0.0. Predecessor BAKE #49 sanity gate unchanged.",
  "book_chakra": {
-  "current_book": "sinclair_volatility_trading_2ed",
+  "current_book": "book1_sinclair_volatility_trading_2ed",
   "pages_total": 298,
-  "pages_deep": 85,
-  "pages_scan": 213,
-  "status": "OPEN"
+  "pages_deep": 154,
+  "pages_scan": 174,
+  "status": "OPEN",
+  "page_map_pdf_drive_id": "1W9dqtzPl5xfL36ZNDU0cOcz3hf7jzkOX",
+  "page_map_pdf_url": "https://drive.google.com/file/d/1W9dqtzPl5xfL36ZNDU0cOcz3hf7jzkOX/view",
+  "apply_queue_cells": 11,
+  "next": "deep-read b6: Ch8 rest 158-161 + Ch9 Trade Evaluation 182-206, then Ch10-15 + Resources; then run 11 QUEUED apply-cells (pure-data first: q2 vol-premium-VIX-bucket, q3 overnight-kurtosis, q9 volume check)"
  }
 }
