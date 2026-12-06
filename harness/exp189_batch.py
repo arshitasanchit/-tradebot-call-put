@@ -232,6 +232,8 @@ FLATPUT_BLOCK = bool(OV.get("flatput_block", False))
 # exp246 seekh-apply: block PUT entry when entry close sits below X of day-range (dip-bottom fade guard); 0 = off
 PUT_RANGEFLOOR = float(OV.get("put_rangefloor", 0.0))
 PUT_RANGEFLOOR_VIXMIN = float(OV.get("put_rangefloor_vixmin", 0.0))
+# exp297d zoom-out: 10y graph se nikla tinka - May (month-05) PUT bleed dono-era negative; comma months, default-off
+PUT_BLOCK_MONTHS = str(OV.get("put_block_months", ""))
 # exp245g seekh-apply: green-churn capture - force one CALL entry in first H hours of day
 # when no signal and no CALL trade yet today (andha missed-green pocket, default-off)
 GREEN_CAP_H = float(OV.get("green_cap_hour", 0.0))
@@ -676,6 +678,7 @@ entries_on_upday = 0
 entries_on_logtail = 0
 entries_on_t67 = 0
 entries_on_sanity = 0
+entries_on_putmonth = 0
 entries_on_gex = 0
 nc_hist = []
 entry_nc = False
@@ -1388,6 +1391,10 @@ for bar in bars:
                     _rej(ts, "sanity")
                     entries_on_sanity += 1
                     continue
+            if dd == Direction.PUT and PUT_BLOCK_MONTHS and dy[5:7] in PUT_BLOCK_MONTHS.split(","):
+                _rej(ts, "putmonth")
+                entries_on_putmonth += 1
+                continue
             if _is_upday:
                 if UPDAY_BLOCK:
                     _rej(ts, "upday")
@@ -1577,6 +1584,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_logtail=entries_on_logtail,
            entries_on_t67=entries_on_t67,
            entries_on_sanity=entries_on_sanity,
+           entries_on_putmonth=entries_on_putmonth,
            entries_on_gex=entries_on_gex,
            entries_on_nc=entries_on_nc,
            entries_rsilo=entries_rsilo,

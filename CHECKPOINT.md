@@ -5491,3 +5491,15 @@ User: "baki pending finish karo". Monday OI/IV batch ka jo hissa VIX-proxy (10y 
 **Registry: 8 BAKED / 47 CLOSED-WITH-PROOF / 34 CIRCLE-COMPLETE / 50 PENDING-EXTERNAL.**
 Bacha 50 PENDING-EXTERNAL — sab genuinely gated: 10y OI/IV chain history (free source pe exist nahi karta; live-chain pipeline validated exp292), pelosi House-parse (~13k PDFs, user-signal), overnight SPY 5m (sandbox data NA), live breadth feed, content re-reads (naya material chahiye), module-build preconditions (har ek badi surgery + dead-family evidence ke against).
 Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02; 130 tests; 49 bakes (48 active).
+
+## exp297e — 10-YEAR ZOOM-OUT GRAPH (user order: "10 years ka graph zoom out, har tinka se improve") — round-close
+
+120-chunk curve (BAKE #49 baseline) render kiya (harness/data/engine_10y_zoomout.png) + visual-analyze + 4,322 logged trades ki anatomy:
+- **Curve**: 2017 akela red year (−139.39, 596t = sabse zyada trades = calm-VIX churn); 2020-23 steep climbs; 2024-26 soft-positive.
+- **Concentration**: top-10 chunks = 65% profit, top-20 = 94% — tail-harvest DNA (selection-layer proof exp245/241 ke consistent).
+- **Monthly**: Feb +6,133 / Jun +5,378 vs May −965 / Sep −658 (sirf 2 red months). **Side**: PUT 10y +24,738.95 vs CALL +588.28 — engine PUT-tail-harvester; bleed bhi PUT (May PUT −1,168, worst-5 chunks PUT −757/−569/−512).
+- **CELL (put_block_months=05, naya inert OV)**: paper-forensic promising tha (May PUT era dono-negative) par 10y **+24,807.35 = −519.67 WORSE** (post −670, 58t path-shift) — paper-forensic ≠ engine-net seekh 4th confirm. NO BAKE.
+- Sep PUT: paper-level era-fail (post +342) → dead pre-run. 2017: calm-VIX family closed (swing #19). 
+- **SEEKH**: zoom-out graph ka asli improvement-vector = tail-protection — aur wo BAKE #49 (sanity gate) me already mil chuka. Graph pe bacha hua bleed path-effects me hai, ex-ante handle nahi.
+Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02; 130 tests; 49 bakes (48 active).
+Staged: harness/data/exp297e_zoomout.json.
