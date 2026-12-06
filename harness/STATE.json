@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 286,
- "next_exp": 287,
- "last_round_name": "exp286 HIDDEN AXES (user: chhupa hua secret jo engine use nahi karta?)",
- "last_round_commit": "exp286-hidden-axes",
+ "last_exp": 287,
+ "next_exp": 288,
+ "last_round_name": "exp287 OVERNIGHT LEG (user: chit bhi apni paat bhi apni - drift leg overlay)",
+ "last_round_commit": "exp287-overnight-leg",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 6187.57,
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "exp286 CLOSED: day-scale hidden-axis scan 14+ ex-ante arms ZERO SIGMA-GATE survivors (streak/rvol/range/close-pos/ToM/breadth/Friday - sab hindsight ya theta ke niche); drift anatomy: overnight +0.04-0.07%/day 10/11y, intraday ~0 = day-scale price/vol/calendar axis EXHAUSTED, naya edge sirf naye data-axes (OI/IV/breadth-intraday) se. NO BAKE. NEXT: exp287 - LOLIPOP batch-3 (OI retry US-hours, pocket breadth-port).",
+ "next_action": "exp287 CLOSED: overnight delta-1 leg - drift real (z+2.52 gross 10/11y) par cost ke baad z+1.16 GATE FAIL, 8x leverage = Covid gap -92% ek raat, safe size 0.17x = +7.4% per 10y = noise; theta 27x drift. NO BAKE. NEXT: exp288 - LOLIPOP batch-3 (OI retry US-hours, pocket breadth-port).",
  "pending_user": "exp188 report dekho; bolo agla kya kare \u2014 external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",

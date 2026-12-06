@@ -5068,3 +5068,16 @@ Kyu: day-scale pe jo edge dikhta hai wo ya (a) hindsight-selection hai, ya (b) t
 Seekh (FIXED): "DAY-SCALE PAR CHHUPA KOI SECRET NAHI BACHA - 3 sweep families (exp285 giri, exp286 hidden-axes, dead-area exp283) ne poora day-scale cover kar diya. Jo bache secrets wo (1) hindsight-only hain, (2) theta ke niche hain, ya (3) engine already 7.5x behtar kaat rha hai. Naya edge sirf NAYE DATA-AXES se aa sakta hai (OI, IV surface, breadth-intraday) - day-scale price/vol/calendar axis EXHAUSTED."
 + BONUS CONFIRMATION: overnight-drift anatomy = engine ke intraday-harvest design ki jeet (intraday drift-free, overnight drift engine touch nahi karta aur theta usko kha jaata hai).
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp286_hidden_axes.json
+
+## exp287 - OVERNIGHT LEG / "chit bhi apni paat bhi apni" (user: drift raat ko milta hai jo engine chhodta hai - game badal ke dono side apni kar do)
+
+Kya test hua: overnight delta-1 leg (close buy -> open sell, spot) 10y, gap-risk + costs + sizing ke saath. Idea: engine intraday harvest (chit) + overnight drift (paat) = dono side apni.
+- N1 everyday 1x GROSS: +92.8% 10y, z+2.52, 10/11 saal positive - DRIFT REAL hai. PAR maxDD -35.66%, worst gap -11.47% (2020-03-16 Covid).
+- COST KILL: 2bps round-trip ke baad +42.6% z+1.16 = SIGMA-GATE FAIL. Edge itna patla hai ki 2 chhoti costs usko kha jaate hain (financing/futures carry isse bhi zyada khaata).
+- LEVERAGE KILL: 8x pe +692% dikhta hai par maxDD -285% = 2020-03-16 ki ek raat me -91.8% (account blown). Overnight stop-loss IMPOSSIBLE (market band hai, gap seedha open pe).
+- SAFE SIZING KILL: worst gap ko -2% equity pe size karo to lev_eff 0.17x -> 10y me sirf +7.4% (~0.7%/saal) - engine ke +22,620 ke saamne noise.
+- Filters sab dead: after-down-day z+1.79, VIX<20 z+1.44, pstreak>=2 z+1.56, after-up-day z-0.21.
+- OPTIONS RATAL: overnight theta 1.2%/day vs drift 0.045%/day = theta drift ka 27x - options se overnight drift kabhi nahi kharida ja sakta.
+Kyu: drift ek patli steady stream hai jo (a) costs ke size ke barabar hai, (b) ek fat-tail gap (-11.5%) ke saath aati hai jo leverage aur sizing dono ko cap karta hai. "Chit" (intraday) me engine ka edge swing-capture hai; "paat" (overnight) me edge theta/cost/gap teeno se dhaka hua hai.
+Seekh (FIXED): "OVERNIGHT DRIFT REAL HAI PAR UNCAPTURABLE-AS-OVERLAY: gross z+2.52, cost ke baad z+1.16, leverage gap-se khatam, safe size = noise. Options theta = 27x drift. Dono-side-apni game sirf tab chalegi jab overnight capture ka cost-zero instrument ho - jo 10y me nahi mila. Engine ka intraday-only design phir sahi nikla."
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp287_overnight_leg.json
