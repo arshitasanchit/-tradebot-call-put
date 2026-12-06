@@ -1,0 +1,99 @@
+{
+ "exp": "exp294",
+ "idea": "pelosi-axis v0: PTR disclosure-day screen",
+ "window": "pelosi PTR 2023-01..2026-01 (15 filings; 35 equity + 14 options trades)",
+ "disclosure_days_total": 9,
+ "signals": {
+  "P1_equity_buy_disc": {
+   "n": 8,
+   "days": [
+    "2023-04-06",
+    "2023-06-22",
+    "2023-12-21",
+    "2024-02-23",
+    "2024-07-02",
+    "2024-07-30",
+    "2025-01-17",
+    "2026-01-23"
+   ],
+   "avg_r1": 0.3144,
+   "z_r1": 1.32,
+   "neg_pct": 25.0,
+   "avg_r3": 0.3215,
+   "avg_r5": 0.2526,
+   "splitA_n": 4,
+   "splitA_avg": -0.2024,
+   "splitB_n": 4,
+   "splitB_avg": 0.8313,
+   "put_prem_8x_th1p2": -29.7,
+   "call_prem_8x_th1p2": 10.5
+  },
+  "P2_equity_sell_disc": {
+   "n": 4,
+   "days": [
+    "2024-07-02",
+    "2025-01-17",
+    "2025-07-09",
+    "2026-01-23"
+   ],
+   "avg_r1": 0.5103,
+   "z_r1": 4.31,
+   "neg_pct": 0.0,
+   "avg_r3": 1.0526,
+   "avg_r5": 0.7393,
+   "splitA_n": 0,
+   "splitA_avg": null,
+   "splitB_n": 4,
+   "splitB_avg": 0.5103,
+   "put_prem_8x_th1p2": -21.1,
+   "call_prem_8x_th1p2": 11.5
+  },
+  "P3_opt_call_disc": {
+   "n": 3,
+   "days": [
+    "2023-12-21",
+    "2024-02-23",
+    "2025-01-17"
+   ],
+   "avg_r1": 0.2453,
+   "z_r1": 0.83,
+   "neg_pct": 33.3,
+   "avg_r3": 0.841,
+   "avg_r5": 0.6211,
+   "splitA_n": 2,
+   "splitA_avg": -0.0797,
+   "splitB_n": 1,
+   "splitB_avg": 0.8953,
+   "put_prem_8x_th1p2": -9.5,
+   "call_prem_8x_th1p2": 2.3
+  },
+  "P4_opt_put_disc": {
+   "n": 0
+  },
+  "P5_any_disc": {
+   "n": 9,
+   "days": [
+    "2023-04-06",
+    "2023-06-22",
+    "2023-12-21",
+    "2024-02-23",
+    "2024-07-02",
+    "2024-07-30",
+    "2025-01-17",
+    "2025-07-09",
+    "2026-01-23"
+   ],
+   "avg_r1": 0.3117,
+   "z_r1": 1.47,
+   "neg_pct": 22.2,
+   "avg_r3": 0.2985,
+   "avg_r5": 0.2272,
+   "splitA_n": 4,
+   "splitA_avg": -0.2024,
+   "splitB_n": 5,
+   "splitB_avg": 0.723,
+   "put_prem_8x_th1p2": -33.2,
+   "call_prem_8x_th1p2": 11.6
+  }
+ }
+}

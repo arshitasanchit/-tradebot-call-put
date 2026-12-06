@@ -5185,3 +5185,25 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **Pelosi axis status (exp294 candidate)**: Senate EFTS DNS-blocked (sandbox). disclosures-clerk.house.gov REACHABLE — House PTR YTD ZIP + PDF-parse feasible par heavy (10y ~hundreds PDFs, parser chahiye). Kaggle/HF datasets = 2025-only (bahut chhota). Next: House-parse feasibility spike ya user-alternative source.
 
 **Files**: harness/exp293_news_fomc.py (NEW), harness/data/fomc/ (3 raw files, NEW), harness/data/exp293_news_fomc.json (NEW).
+
+
+---
+
+## exp294 — PELOSI-AXIS v0: PTR disclosure-day screen (team-member 'pelosi' ka pehla tested roop)  [2026-12-06]
+
+**Route (user order: block ke liye alternate use karo)**: efts.senate.gov DNS-blocked hai — proxy-punch sandbox-rule violation hota, isliye LEGAL alternate: haijiang666/Pelosi_following repo (GitHub raw reachable) ka parsed Pelosi PTR dataset — 15 filings 2023-01..2026-01, 35 equity + 14 options trades, disclosure_date ke saath. Raw committed harness/data/pelosi/ (parquet).
+
+**EX-ANTE rule**: signal = disclosure_date (jis din public ne PTR dekha); transaction_date nahi (lag 20-30 din = hindsight poison, exp286 rule).
+
+**Arms (5, pre-registered)**:
+- P1 equity_buy_disc n=8 avg_r1 +0.314 z+1.32 (splitA -0.202 / splitB +0.831 era-mixed)
+- P2 equity_sell_disc n=4 avg_r1 +0.510 z+4.31, 4/4 positive, avg_r3 +1.05 — PAR splitA n=0 (era-split untestable) + n=4 = GATE FAIL (era condition + power)
+- P3 opt_call_disc n=3 z+0.83 | P4 opt_put_disc n=0 (window me koi put purchase nahi) | P5 any_disc n=9 z+1.47 (splitA -0.202 / splitB +0.723 era-mixed)
+
+**VERDICT: NO BAKE.** Sirf P2 nominally z+4.31 cross karta hai par era-split impossible (sab disclosures 2024-H2+) aur n=4 — SIGMA-GATE dono conditions fail. Koi bake-eligible edge nahi.
+
+**Seekh (descriptive nugget, untested)**: 'Pelosi sells = market girega' folk-narrative ULTA nikla — uske SELL disclosures ke baad SPY avg +0.51%/1d, +1.05%/3d upar gaya (n=4). 'Congress ko pata hota hai' wali kahani SPY-index level pe is window me koi dar nahi dikhati. Uske APNE tickers (NVDA/AAPL) ka follow-trade alag study hai (single-name, SPY-engine se bahar).
+
+**Power-limit**: window sirf 2023-2026, 9 disclosure days — pelosi-axis ka REAL test = House-wide PTR parse (disclosures-clerk.house.gov reachable, PDF-parse heavy) ya Senate alternate source. exp295 candidate.
+
+**Files**: harness/exp294_pelosi_v0.py (NEW), harness/data/pelosi/trades.parquet + options.parquet (NEW raw), harness/data/exp294_pelosi_v0.json (NEW).
