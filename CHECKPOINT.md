@@ -5166,3 +5166,22 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **Seekh**: breadth-mid = mixed-breadth, dead-area nahi — "pocket" naam misleading; us din market bounce-priority me hota hai. Engine-faithful ports me data-tz skew forensic zaroori step hai (exp286 hindsight-check rule ka data-layer version).
 
 **Files**: harness/exp292_pocket_breadth.py (NEW), harness/data/exp292_pocket_breadth.json (NEW), harness/data/exp292_oi_pipeline_validation.json (NEW).
+
+
+---
+
+## exp293 — NEWS-AXIS v0: FOMC decision-day screen (team-member 'news' ka pehla tested roop)  [2026-12-06]
+
+**Context (user order)**: day-trader-skill wali team ko humari team me complete karna hai — missing members news/alerts/pelosi. Rule: member tabhi team me jab uska alpha-claim SIGMA-GATE pass kare. alerts = pure plumbing (backtest nahi hota, live-prep item). news + pelosi = data-axes. exp293 = news ka pehla claim (FOMC event timing).
+
+**Data unlock (raw committed harness/data/fomc/)**: 10y FOMC decision calendar 3 sources se banaya — fomcdates_1936_2018.csv (returnandrisk, scheduled flag) + federalreserve.gov fomccalendars.htm statement-URLs (2021-2026, exact dates) + 24 monetary-statement days gap (2018-09..2020, incl. unscheduled 2020-03-03/03-15). SET-SCHED n=69 clean, SET-GAP n=24. Network forensic: federalreserve.gov OK, efts.senate.gov DNS-BLOCKED, disclosures-clerk.house.gov OK (200), BLS 403, GDELT 429.
+
+**Arms (5, pre-registered)**: F1 fomc_pre (open->2pm bar) n=62 avg+0.003 z+0.07 | F2 fomc_post (2pm->close, statement reaction) n=62 avg-0.136 z-1.12 | F3 fomc_r1 n=62 avg-0.029 z-0.21 | F4 gap_monetary_r1 n=23 z+0.22 | F5 allmonetary_r1 n=85 z+0.07. Baseline all-days r1 +0.054.
+
+**VERDICT: NO BAKE — FOMC family 5/5 DEAD.** Sab z |<1.13| << 2.8 gate. FOMC days SPY pe day-scale/intraday-session-scale koi tradeable drift nahi chhodte (post-statement -0.136% weak-negative bhi gate se 2.5x door, era-mixed). Classic 'FOMC pre-drift' bhi nahi (F1 pre +0.003, 2016-18 era -0.115 vs 2021+ +0.068 = unstable). exp286 seekh ('day-scale price/vol/calendar axis EXHAUSTED') ab FOMC-calendar slice pe bhi properly measured + confirmed.
+
+**Seekh**: 'news' member ka sabse testable alpha-claim ( scheduled macro-event timing) 10y SPY pe value ZERO. News-axis ka agla testable form = UNSCHEDULED news (headline flow) — uske liye clean timestamped 10y headline data chahiye jo sandbox me available NAHI (GDELT rate-limited, news aggregators key-only). CPI/NFP release-calendar v1 = BLS 403, alag source dhundna hoga.
+
+**Pelosi axis status (exp294 candidate)**: Senate EFTS DNS-blocked (sandbox). disclosures-clerk.house.gov REACHABLE — House PTR YTD ZIP + PDF-parse feasible par heavy (10y ~hundreds PDFs, parser chahiye). Kaggle/HF datasets = 2025-only (bahut chhota). Next: House-parse feasibility spike ya user-alternative source.
+
+**Files**: harness/exp293_news_fomc.py (NEW), harness/data/fomc/ (3 raw files, NEW), harness/data/exp293_news_fomc.json (NEW).
