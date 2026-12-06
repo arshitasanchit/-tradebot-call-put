@@ -1,0 +1,70 @@
+{
+ "exp": "exp297a",
+ "name": "SETU CHAKRA swing #1: bars-friend re-audit on NEW baseline (exp243 Observe#2 trigger LIVE: base-dd -793.31 -> -938.5)",
+ "registry_ref": "exp242/243/243d/244 BRIDGE-PENDING",
+ "official_baseline": "70t +6187.57 / 55.7% / dd -217.69",
+ "official_cells": [
+  {
+   "tag": "bf_nfm2s10",
+   "ov": "late+max2+s0.10+nofall",
+   "net": 6153.01,
+   "dd": -231.4,
+   "trades": 133,
+   "verdict": "rule-4 FAIL (net -34.56, dd -13.7 worse)"
+  },
+  {
+   "tag": "bf_nfm2s25",
+   "ov": "late+max2+s0.25+nofall",
+   "net": 6187.06,
+   "dd": -243.53,
+   "trades": 133,
+   "verdict": "rule-4 FAIL (net -0.51 flat, dd -25.8 worse)"
+  },
+  {
+   "tag": "bf_m2s10",
+   "ov": "late+max2+s0.10",
+   "net": 6134.38,
+   "dd": -231.39,
+   "trades": 136,
+   "verdict": "rule-4 FAIL"
+  },
+  {
+   "tag": "bf_nfm2s10_dd005",
+   "ov": "+ddbreak 0.05",
+   "net": 6153.01,
+   "dd": -231.4,
+   "verdict": "DDBREAK ZERO EFFECT (identical digits - latch never fires: friend entries equity-near-peak pe hote hain)"
+  },
+  {
+   "tag": "bf_nfm2s25_dd005",
+   "net": 6187.06,
+   "dd": -243.53,
+   "verdict": "same zero effect"
+  },
+  {
+   "tag": "bf_nfm2s25_dd010",
+   "net": 6187.06,
+   "dd": -243.53,
+   "verdict": "same zero effect"
+  },
+  {
+   "tag": "bf_nfm1s25",
+   "ov": "late+max1+s0.25+nofall",
+   "net": 6145.77,
+   "dd": -231.41,
+   "trades": 107,
+   "verdict": "rule-4 FAIL"
+  },
+  {
+   "tag": "bf_nfm1s10",
+   "ov": "late+max1+s0.10+nofall",
+   "net": 6151.29,
+   "dd": -226.33,
+   "trades": 107,
+   "verdict": "rule-4 FAIL (sabse close: net -36.28, dd -8.64)"
+  }
+ ],
+ "cause_ka_cause": "friend ka official-window edge DEAD hai: purane official (22t window) me LATE gate +2,357 tha, naye official (70t, 2026 H2) me ~37-63 friend entries net -36..-42. 10y friend value abhi bhi ho sakta hai par rule-4 official pehle fail. Yahi exp270 seekh ka echo: 2026-H2 late-session micro mean-reversion degraded (up-drift strong, reversion-fade run-over).",
+ "next_bridge": "trade-level forensics of official-window friend LOSERS (exp231 pattern): har friend loss ka day-context (day-so-far, bp, VIX, hour) -> ex-ante separator -> naya gate cell. 10y runs is swing me moot the (rule-4 pehle), jab official separator milega tab 10y verify.",
+ "no_exit": "exp242/243 family BRIDGE-PENDING hi rahega - forensic swing next"
+}

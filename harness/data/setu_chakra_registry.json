@@ -518,25 +518,29 @@
    "exp": "exp242",
    "title": "— BARS-FRIEND (bars ke saath chalo) — PEHLA POSITIVE STANDALONE SIGNAL (fC), par",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "bars-friend positive standalone — integration exp242b fail rules 2/3/4 — bridge: calm-VIX conditional (exp296d pattern)"
+   "next_bridge": "bars-friend positive standalone — integration exp242b fail rules 2/3/4 — bridge: calm-VIX conditional (exp296d pattern)",
+   "last_swing": "exp297a (2026-12-06): new-baseline re-audit 8 official cells sab rule-4 fail (friend 2026-H2 edge dead, DDBREAK zero-effect); next = official friend-loser forensics -> separator gate"
   },
   {
    "exp": "exp242b",
    "title": "— BARS-FRIEND ENGINE-INTEGRATION (honest bake-bar) — NO BAKE (rules 2/3/4 FAIL),",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "integration fail — same calm-VIX bridge + entry-coverage cap"
+   "next_bridge": "integration fail — same calm-VIX bridge + entry-coverage cap",
+   "last_swing": "exp297a (2026-12-06): new-baseline re-audit 8 official cells sab rule-4 fail (friend 2026-H2 edge dead, DDBREAK zero-effect); next = official friend-loser forensics -> separator gate"
   },
   {
    "exp": "exp243",
    "title": "— BARS-FRIEND FAILED-RULE BRIDGES — CLOSEST-EVER CANDIDATE, rule-3 dd-floor STRU",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "closest-ever candidate, rule-3 dd-floor structural — calm-VIX bridge candidate #1 priority"
+   "next_bridge": "closest-ever candidate, rule-3 dd-floor structural — calm-VIX bridge candidate #1 priority",
+   "last_swing": "exp297a (2026-12-06): new-baseline re-audit 8 official cells sab rule-4 fail (friend 2026-H2 edge dead, DDBREAK zero-effect); next = official friend-loser forensics -> separator gate"
   },
   {
    "exp": "exp243d",
    "title": "— DD-FLOOR BRIDGES (NOVIX + ONLYPEAK) — rule-3 PROVEN STRUCTURAL, family FULLY C",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "NOVIX/ONLYPEAK fail — bridge: NOVIX + bp-band conditioning combo (dono proven levers ka JOINT cell)"
+   "next_bridge": "NOVIX/ONLYPEAK fail — bridge: NOVIX + bp-band conditioning combo (dono proven levers ka JOINT cell)",
+   "last_swing": "exp297a (2026-12-06): new-baseline re-audit 8 official cells sab rule-4 fail (friend 2026-H2 edge dead, DDBREAK zero-effect); next = official friend-loser forensics -> separator gate"
   },
   {
    "exp": "exp244",
