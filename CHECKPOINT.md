@@ -5406,3 +5406,13 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 **VERDICT**: koi separator dono-eras positive nahi — side/gapup/hold/gate-space **exhausted on available data**. exp253 ka CHoCH-asymmetry seekh post-era me invert hua (decay-form). exp265 → **PENDING-EXTERNAL (Monday OI/IV: TP-tight/SL-gap premium-structure pricing)**.
 
 **Baseline UNTOUCHED**: 101t +6,203.68 / 10y +24,233.19; 130 tests. Staged: exp297c_ms_module_gen2.json (swing5 section). Housekeeping: official_stack.py FROZEN-LEGACY reconcile (EXPECTED = actual 22t +5,731.07 boosted 5; authoritative = exp189 EXACT) + STATE expected_output_line updated.
+
+### exp297d — CIRCLE-AUDIT (user sawal: kya seekh→apply→fail→cause²→apply→core→pass circle kahin ADHURA chhoota?) [2026-12-07]
+
+**Jawab: HAAN — missing tha.** Registry ke 134 BRIDGE-PENDING me se sirf 7 pe recursive circle deep-documented chala (recent swings). 46 actionable rounds ka circle **purane base pe band hua tha** — naye base10_b48 pe dobara NAHI chala. Aur 2 PROOFS hain ki old-base verdicts invert hote hain: exp243 (5-round-dead → BAKE #48) aur exp265 (edge decay).
+
+**Audit split**: 36 n/a (infra/descriptive — circle n/a) + 13 content-wait + 32 data-wait OI/IV + 46 actionable. 46 me se 8 stale the (circle later rounds me continue hua: BAKE #38/#46/#48, exp284 close) → **42 GENUINE CIRCLE-PENDING (24 P1 regime-conditional bounded cells, 18 P2)**.
+
+**Naya status tag**: CIRCLE-PENDING — registry me stale next_bridge wale actionable rounds ab isi tag se queue me hain. Har swing = 1 cell: bounded bridge-form (jo naye-base proven seekhs se align hai) → official cells → 10y era-split → bake-bar 5/5.
+
+**Staged**: exp297d_circle_audit.json (queue + priorities + stale-continuations). Baseline UNTOUCHED.

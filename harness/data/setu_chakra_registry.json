@@ -103,37 +103,37 @@
   {
    "exp": "exp165",
    "title": "— 2ND-ORDER NATURE STUDY (combos) + scan165 tag-scan (round-close)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "2nd-order combos — combo-space me bache cells bounded sweep (pre-registered)"
   },
   {
    "exp": "exp166",
    "title": "— gap_dn × compress CONDITIONAL block screen test (round-close)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "gap_dn x compress conditional — fail; bridge: compress-definition variant (ATR vs range percentile)"
   },
   {
    "exp": "exp167",
    "title": "— 3 naye books (1202 videos) se 2 naye tinkas: NR7-squeeze + trailing-exit (roun",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "NR7-squeeze + trailing-exit tinkas — in-engine screens pending thai; NR7 entry-gate screen"
   },
   {
    "exp": "exp168",
    "title": "— Book #12 Theta Gainers (option-selling) — TOD filter test (round-close)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "Theta Gainers TOD filter — TOD cells me jo best tha uska era-split bridge"
   },
   {
    "exp": "exp169",
    "title": "— REPO TRY (5 GitHub repos, book-rule) — Kelly + circuit-breaker screens (round-",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "Kelly/circuit-breaker screens — Kelly fraction cap bridge on R-multiple distribution (bounded)"
   },
   {
    "exp": "exp170",
    "title": "— REPO TRY round 2: freqtrade + Vibe-Trading + nofx (round-close)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "freqtrade/vibe/nofx — unke concrete filters ka port-screen"
   },
   {
@@ -151,7 +151,7 @@
   {
    "exp": "exp173",
    "title": "— BLEED-KILLER: 97% ema_breach bleed pe direct attack (round-close)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "bleed-killer ema_breach — bleed-cells ka entry-context gate variant (time-of-day conditioned)"
   },
   {
@@ -181,7 +181,7 @@
   {
    "exp": "exp181",
    "title": "— LEARNING-APPLY (user rule: Part A ki HAR seekh apply, pass -> bake)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "learning-apply — jo apply-fails nikle unka registry-entry per-seekh"
   },
   {
@@ -230,7 +230,7 @@
   {
    "exp": "exp190",
    "title": "— BHUKAR-HATANE KA ROUND (har fail ka cause-ka-cause + improvement attempt)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "bhukar-hatane — per-fail bridge-ideas is registry me hi dissolve"
   },
   {
@@ -278,7 +278,7 @@
   {
    "exp": "exp202",
    "title": "— PDF APPLY P2 (PDF page 51-100: darvas rest + grimes + market_wizards start) — ",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "darvas — box-break ex-ante port screen pending"
   },
   {
@@ -296,13 +296,13 @@
   {
    "exp": "exp205",
    "title": "— PDF APPLY P5 (PDF page 201-250: kaufman tail + logical_trader/Fisher + market_",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "fisher/howards — cycle-timing port"
   },
   {
    "exp": "exp206",
    "title": "— PDF APPLY P6 (PDF page 251-300: minervini_champion + oneil CANSLIM + pivot_bos",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "minervini/oneil — trend-filter port (trend_adx interaction)"
   },
   {
@@ -350,19 +350,19 @@
   {
    "exp": "exp214",
    "title": "— VIX-CONTEXT PROBE (GAP #2): FRED VIXCLS unlock — BRIDGE EXISTS (sabse bada nat",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "VIX unlock — bridge exists; exp215 variant fail; AGLE: VIX-chg (not level) conditional entry-gate bounded cells"
   },
   {
    "exp": "exp215",
    "title": "— VIX-BLOCK WORKER SCREEN — **NO BAKE, REJECTED** (24th raw≠stack confirm, naya ",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "VIX-block rejected (raw!=stack) — bridge: VIX-block sirf PUT-side pe (side-conditional) bounded"
   },
   {
    "exp": "exp216",
    "title": "— SEEKH-APPLY: instrument-direction check (exp215 ki nayi rule ka application) —",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "sign-inverse check — done; jo inverse-signals mile unka in-engine test pending list"
   },
   {
@@ -375,13 +375,13 @@
   {
    "exp": "exp219",
    "title": "— ALL-GAPS BRIDGE ROUND (user order \"ye sab pe bridge laga ke try if improves\"):",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "all-gaps bridge round — watchlist items ka batch-10y round PENDING (user batch-rule: ek saath hoga)"
   },
   {
    "exp": "exp220",
    "title": "— SENTIMENT UNLOCK (aakhri data-NA gap, exp187 ke 3rd button): CNN Fear&Greed fe",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "sentiment F&G — bridge: F&G extreme (>=80/<=20) din-conditional entry-gate bounded"
   },
   {
@@ -417,19 +417,19 @@
   {
    "exp": "exp228c",
    "title": "— RIDE ACCOUNTS (user: \"sell nahi karna jab tak kheech sakte ho, fir next second",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "ride accounts — exp229/230 me apply hue; bache ride-variants PENDING bounded"
   },
   {
    "exp": "exp229",
    "title": "— exp228-FAMILY SEEKHS APPLIED (user: \"jo jo seekha call and put may, bridge ban",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "seekhs applied — jo fail hue unka per-seekh pending bridge"
   },
   {
    "exp": "exp230",
    "title": "— exp228 SEEKHS ka COMPLETE APPLICATION (user: \"ek bar apply bridge if passes\")",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "complete application — same"
   },
   {
@@ -447,7 +447,7 @@
   {
    "exp": "exp235",
    "title": "— SELECTION-SEEKH RE-APPLY (post-BAKE#44 base) — NO BRIDGE (user: \"is seekh ko a",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "selection-seekh re-apply NO BRIDGE — bridge: selection-conditional sizing (naya vehicle) bounded"
   },
   {
@@ -465,19 +465,19 @@
   {
    "exp": "exp238",
    "title": "— BAKE-FAIL BRIDGE (rule-4 veto ka trail-route) — BRIDGE DEAD (structural 2-poin",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "trail-route structural — bridge: trail sirf winners pe (after +X gate) — bounded 2-cell"
   },
   {
    "exp": "exp239",
    "title": "— FLOOR-TRAIL BRIDGE (2-point-frame ka escape route) — DEAD + BINARY-MECHANISM P",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "floor-trail dead — bridge: floor sirf post-noon pe (time-conditional)"
   },
   {
    "exp": "exp240",
    "title": "— CONDITIONAL-RIDE BRIDGE (gold-seekh apply) — DEAD (DST-units mirage + n=1 same",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "conditional-ride DST mirage — bridge: ride sirf gap-up din pe (gap-conditional)"
   },
   {
@@ -489,13 +489,13 @@
   {
    "exp": "exp241b",
    "title": "— MISSED-WIN REASONING LEAK (exp241 ke 10,599 missed winners ke peeche kya hai)",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "missed-win reasoning leak — volume lens fail; bridge: breadth-fracs conditioning (bp/nf axes fresh)"
   },
   {
    "exp": "exp241c",
    "title": "— EX-ANTE DRIFT FILTER (missed-wins \"bina loss capture\" ki aakhri koshish) — SEP",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "drift filter separator zero — bridge: drift filter + time-of-day interaction"
   },
   {
@@ -571,19 +571,19 @@
   {
    "exp": "exp247",
    "title": "— SEEKH-APPLY AUDIT: SANITY gate BUG FIX + ex-ante sanity = CLEANEST-EVER zero-h",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "sanity zero-harm cleanest — value zero tha; bridge: sanity + sanity-th interaction (knife-edge document) bounded"
   },
   {
    "exp": "exp248",
    "title": "— SANITY th-ladder (density attempt) — loosening REJECT, knife-edge peak @0.02, ",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "sanity ladder knife-edge — interaction bridge (247)"
   },
   {
    "exp": "exp248b",
    "title": "— mechanism anatomy: sanity-flip ka cause + bridge-impossibility proof",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "sanity mechanism anatomy — same interaction bridge"
   },
   {
@@ -601,13 +601,13 @@
   {
    "exp": "exp249",
    "title": "SMC-AUDIT (Instagram \"SIMPLE STRATEGY\": Uptrend→BOS→LiquidityGrab→FVG→Entry) — 2",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "SMC simple strategy — in-engine port fail?; bridge: sequence-conditional (BOS only after trend filter) bounded"
   },
   {
    "exp": "exp250",
    "title": "FVG-TAXONOMY-AUDIT (@sirpickle_ claims + decision-tree) — 2025 session",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "FVG taxonomy — FVG module default-off; bridge: FVG-touch sirf high-bp regime pe"
   },
   {
@@ -626,7 +626,7 @@
   {
    "exp": "exp252",
    "title": "SEEKH-APPLY (exp251 fails ka cause-ka-cause -> learning apply) — 2025 session",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "seekh-apply — per-fail bridge ideas"
   },
   {
@@ -669,19 +669,19 @@
   {
    "exp": "exp259",
    "title": "ICT/SMC SWEEP→MSS→0.71-FIB AUDIT (5 naye screenshots, \"SIMPLE AND EASY MODEL\") —",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "sweep-MSS-fib — exp265 module fail; bridge: module sirf high-bp pocket regime pe"
   },
   {
    "exp": "exp260",
    "title": "VWAP+EMA SHORT-FLIP AUDIT (Investalogy) — 2025 session",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "VWAP+EMA short-flip — bridge: flip signal sirf post-2pm bounded"
   },
   {
    "exp": "exp261",
    "title": "OTE FIBONACCI AUDIT (5 screenshots, ICT OTE 0.62-0.705) — 2025 session",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "OTE fib — bridge: OTE zone entries sirf PUT-side"
   },
   {
@@ -693,13 +693,13 @@
   {
    "exp": "exp263",
    "title": "FIB + EMA8 TREND-PULLBACK AUDIT (1 screenshot: bearish setup + long mirror) — 20",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "fib+EMA8 — trend-pullback gate port bounded"
   },
   {
    "exp": "exp264",
    "title": "NEGATIVE-FIB-EXTENSION TP-LADDER AUDIT (4 screenshots: risky.traderr targets + f",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "neg-fib TP ladder — exp265 fail; bridge: ladder sirf runner-side (bs-conditional, #46 pattern)"
   },
   {
@@ -712,13 +712,13 @@
   {
    "exp": "exp266",
    "title": "LVN-PULLBACK → HVN-TARGET COMPOSITE SETUP AUDIT (dariusfxtrading reel 4/5: thin-",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "LVN pullback — level-distance conditional bridge bounded"
   },
   {
    "exp": "exp267",
    "title": "TRENDLINE-LIQUIDITY SWEEP → CHoCH → FVG+GOLDEN-ZONE → fib-ext TARGET AUDIT (manh",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "trendline liquidity — sequence-conditional port bounded"
   },
   {
@@ -730,7 +730,7 @@
   {
    "exp": "exp269",
    "title": "Po3/AMD CANDLE-ANATOMY → NEXT-SESSION BIAS AUDIT (trade_with_israt \"4H POWER OF ",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "Po3/AMD candle-anatomy — case CLOSED tha; AGLE bridge: anatomy sirf FOMC/event-days pe (event-conditional)"
   },
   {
@@ -748,7 +748,7 @@
   {
    "exp": "exp273",
    "title": "VOL-TARGET SIZING (tail-risk sizing seekh apply, try-bake) — REJECTED official v",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P1",
    "next_bridge": "vol-target sizing veto — bridge: sizing sirf post-era (regime-conditional size) bounded"
   },
   {
@@ -766,7 +766,7 @@
   {
    "exp": "exp279b",
    "title": "FULL TEAM-PIPELINE TEST (user challenge: 'trader skill ki full potential use kar",
-   "status": "BRIDGE-PENDING",
+   "status": "CIRCLE-PENDING-P2",
    "next_bridge": "full pipeline dead — same"
   },
   {
@@ -859,5 +859,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297c batch-3: swing#5 MS forensics (separators exhausted, era-wall) + official_stack reconcile + pelosi network-confirm. GURU-SETU data-wall reached: sab actionable bridges exhausted, sab bache = PENDING-EXTERNAL (Monday OI/IV unlock)"
+ "last_swing": "exp297d CIRCLE-AUDIT: 42 genuine circle-pending rounds tagged (24 P1 / 18 P2) - recursive circle purane base pe band tha, naye base pe re-run queue"
 }
