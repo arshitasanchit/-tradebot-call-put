@@ -356,8 +356,9 @@
   {
    "exp": "exp215",
    "title": "— VIX-BLOCK WORKER SCREEN — **NO BAKE, REJECTED** (24th raw≠stack confirm, naya ",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "VIX-block rejected (raw!=stack) — bridge: VIX-block sirf PUT-side pe (side-conditional) bounded"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed: VIX-spike signal = designed profit (exp215/216/216/221 tree ab poora empirical)",
+   "last_swing": "exp297d ILAAJ swing #9 (exp215 vix-block PUT-side, naye base pe): vixput_on = -1298, dd -327 WORSE - CRISIS-HARVESTER 9th confirm (spike-day puts = engine gold, block = anti-selection). Side-conditional bridge dead."
   },
   {
    "exp": "exp216",
@@ -862,5 +863,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d swing #8: exp250 FVG high-bp gate catastrophic on new base (U2 confirmed) -> CLOSED-WITH-PROOF; queue 39"
+ "last_swing": "exp297d swing #9: exp215 PUT-side vix-block -1298 (crisis-harvester 9th) -> CLOSED-WITH-PROOF; queue 38"
 }

@@ -432,6 +432,8 @@ BOOKSCORE_DROP = set(OV.get("bookscore_drop", []))
 # exp214 BRIDGE: FRED VIXCLS prev-day spike (+3pt jump) din pe entries dono-era
 # -17.7bps avg (nature214, n=1662) — bleed-cluster detector #2. Default-off (screen).
 VIX_BLOCK = bool(OV.get("vix_block", False))
+# exp297d ILAAJ P1 (exp215 bridge): vix-block sirf PUT-side pe (side-conditional, inert default off)
+VIX_PUT_SIDE = bool(OV.get("vix_put_side", False))
 VIX_PUT_MULT = float(OV.get("vix_put_mult", 1.0))
 VIX_ON = VIX_BLOCK or VIX_PUT_MULT != 1.0
 VIX_SPIKE = load_vix_spikes() if (VIX_ON or BARSFRIEND_NOVIX) else {}
@@ -1305,7 +1307,7 @@ for bar in bars:
                     _rej(ts, "bs")
                     entries_on_bs += 1
                     continue
-            if VIX_BLOCK and VIX_SPIKE.get(dy):
+            if VIX_BLOCK and VIX_SPIKE.get(dy) and (not VIX_PUT_SIDE or (dd is not None and dd.value == "put")):
                 _rej(ts, "vix")
                 entries_on_vix += 1
                 continue
