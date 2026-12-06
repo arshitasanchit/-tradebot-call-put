@@ -164,3 +164,22 @@ Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stac
   FULL WINDOW DECIDE karta hai — scan/sample par kabhi bake nahi.
 - Measured speeds: 10y 120x21d = ~4.5 min; 15x84d config = ~3.6 min;
   6x21d config = ~6.5s; 14-config leave-one-out screen = ~2.5 min.
+
+## 7. SETU CHAKRA (exp296d ke baad ka PERMANENT process — USER RATIFIED 2026-12-06, NO-EXIT VERSION)
+
+Har NO-BAKE round SETU CHAKRA me jayega. Chakra ke 6 pher:
+
+1. **TEST** — naya idea/seekh/bridge try karo
+2. **FAIL?** — rona nahi, DATA dekho
+3. **CAUSE²** — fail ka cause, phir us cause ka cause (jid tak)
+4. **SETU** — cause pe NAYA bridge banao (band/regime/vehicle/data-axis — jo cause bole)
+5. **GATE** — 5/5 bake-bar rules check (official no-harm, 10y better, era dono-better, worstDD no-worse, tests + hindsight-check)
+6. **BAKE** — sab pass? -> default flip + commit. Fail? -> wapas pher 2, NAYA bridge ke saath
+
+**NO-EXIT AMENDMENT (user order 2026-12-06: "till no bridge is possible wala exit hata do")**:
+- "DEAD END / IMPOSSIBLE / case CLOSED" verdicts ab LEGAL EXIT NAHI hain — wo **BRIDGE-PENDING** status ban jaate hain
+- Bridge banana HAI, pass karwana HAI, sab rules pass karake bake karwana HI hai
+- Fail ka matlab: ye bridge nahi chala — AGLE bridge ka idea chahiye (naya subset, naya regime-conditioning, naya vehicle, naya data-axis)
+- Registry: harness/data/setu_chakra_registry.json — har no-bake round ka status + agla bridge-idea. Kabhi "closed" nahi, sirf PENDING ya BAKED
+- Pher ki chirya (grace): data-unlock wait (jaise OI/overnight/breadth-feed) = PENDING-EXTERNAL, round khulta hai jab data aata hai — ye exit nahi, wait hai
+- Imaandari bound: naya bridge hamesha CAUSE-DRIVEN hoga (cause-ka-cause se), fishing/overfit nahi — bake-bar 5/5 hi quality-dwar hai

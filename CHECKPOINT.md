@@ -5304,3 +5304,25 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **Seekh**: bridge direction matter karta hai - crisis-gate ulta tha, value calm me thi. Era-decomposition triangle se source isolation. Post 0.00 EXACT delta bhi pass jab mechanism-proof ho (gate ne post me ek bhi trade nahi badla = no-harm).
 
 **Files**: tradebot/smart_exit.py, harness/exp189_batch.py (pocket_vix_max), harness/data/exp296d_vix_regime_bridge.json (NEW).
+
+
+---
+
+## exp297-pre - SETU CHAKRA NO-EXIT: rule amendment + FAIL-REGISTRY  [2026-12-06]
+
+**User order**: "till no bridge is possible wala exit bhi hata do - bridge banana hai, pass karwana hai, sab rules pass karake bake karwana hi hai."
+
+**Rule change (AGENTS.md section 7, USER RATIFIED)**: SETU CHAKRA ab NO-EXIT hai. "DEAD END / IMPOSSIBLE / case CLOSED" verdicts legal exit NAHI - wo **BRIDGE-PENDING** status hain. Pher: TEST -> FAIL -> CAUSE² -> NAYA SETU -> GATE 5/5 -> BAKE. Data-wait = PENDING-EXTERNAL (wait, exit nahi). Imaandari bound: naya bridge hamesha cause-driven, bake-bar 5/5 quality-dwar.
+
+**FAIL-REGISTRY bana (harness/data/setu_chakra_registry.json)**: **139 no-bake rounds** (exp143-exp295) - har ek ka status BRIDGE-PENDING + cause-driven AGLE-BRIDGE idea assigned. High-priority queue:
+1. exp243/242b bars-friend - calm-VIX conditional bridge (hiCALM #47 pattern REUSE - dono proven levers)
+2. exp243d - NOVIX + bp-band JOINT cell
+3. exp215 - VIX-block PUT-side-conditional
+4. exp197b/270/271 - tp15ts18 IV/OI separator (Monday OI data)
+5. exp294 - pelosi House-wide parse (disclosures-clerk 200-OK)
+6. exp293 - FOMC press-conference intraday slice (federalreserve.gov legal)
+7. exp220 - F&G extreme conditional gate
+8. exp218 - DXY/OIL 2-day-change conditional
+Baaki 131 rounds registry me apne bridge-idea ke saath.
+
+**Files**: AGENTS.md (section 7), harness/data/setu_chakra_registry.json (NEW).
