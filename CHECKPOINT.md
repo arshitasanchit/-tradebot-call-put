@@ -5224,3 +5224,21 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **Baaki seekhs ka apply-status**: FOMC-zero = no-edge CLOSED forever; pelosi = apply-path House-parse (n chahiye); alternate-route = process-applied; breadth-bounce = premium-translation negative, shield-only.
 
 **Files**: harness/verify84b.py (env-gated, default inert), harness/data/exp295_breadth_tzfix.json (NEW), /tmp cache tag base10_b46_utc.
+
+
+---
+
+## exp296 — SEEKH-APPLY: pocket_block (#35) leg-anatomy — l3 = carrier, breadth-mid = value-negative  [2026-12-06]
+
+**User order**: "jo jo seekh ab seekhi yaha se apply." exp295 round ki seekh (#35 skew-dependent) ka apply = anatomy test jo exp292 se pending tha. Surgery: tradebot/smart_exit.py me pocket_l3_block + pocket_breadth_block config fields (default True = byte-identical; OV fx se flip) — legs pehle hardcoded the. 130 tests pass, official EXACT dono leg-off pe IDENTICAL (window me legs fire nahi).
+
+**10y ANATOMY (base10_b46 = 2,927t +22,620.02, worstDD -938.5)**:
+- breadth-mid leg OFF (base10_b46_nobreadth): 2,936t **+22,868.38** (**+248.36 BETTER**; pre +344 / post -95; dd -1,002.29 worse)
+- l3 leg OFF (base10_b46_nol3): 2,936t +21,979.82 (**-640.20 worse**; dd SAME -938.5)
+- (ref: #35 fully OFF = +21,965.36, exp189 LOO)
+
+**ANATOMY SEEKH**: l3 leg = CARRIER (+640 ≈ #35 ka pura value). breadth-mid leg = **value-NEGATIVE (-248)** — aur wahi skewed leg (bp ~5h future-peek, exp295). Mechanism confirm: breadth-leg bounce-days (z+3.32, exp292) block karke winners kaat raha hai. Do problems (skew + negative value) ek hi leg me concentrated; l3 leg causal + carrier.
+
+**VERDICT: FORMAL NO BAKE** (removal-bar: dono-eras better fail — post -95, dd -64 worse). **USER-WAIVER OPTION** recorded: pocket_breadth_block=False (BAKE #47 candidate) arguments = +248/10y, official no-harm, live-correctness (skew-flag), mechanism-backed; against = post-era -95, dd -64. Boss ka decision.
+
+**Files**: tradebot/smart_exit.py (default-inert surgery), harness/data/exp296_pocket_anatomy.json (NEW).
