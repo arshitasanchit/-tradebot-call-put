@@ -1,0 +1,129 @@
+{
+ "arms": {
+  "R1_T-0.5": {
+   "n": 999,
+   "sum": 91.0,
+   "avg": 0.091,
+   "z": 0.38,
+   "era_pre_z": 0.45,
+   "era_post_z": 0.06,
+   "pre_sum": 81.0,
+   "post_sum": 9.9,
+   "pos_years": "5/11"
+  },
+  "R2_T-1.0": {
+   "n": 454,
+   "sum": 306.2,
+   "avg": 0.674,
+   "z": 1.81,
+   "era_pre_z": 1.2,
+   "era_post_z": 1.36,
+   "pre_sum": 152.6,
+   "post_sum": 153.6,
+   "pos_years": "6/11"
+  },
+  "R3_late13ET": {
+   "n": 594,
+   "sum": 470.4,
+   "avg": 0.792,
+   "z": 4.09,
+   "era_pre_z": 3.88,
+   "era_post_z": 1.8,
+   "pre_sum": 333.6,
+   "post_sum": 136.8,
+   "pos_years": "10/11"
+  },
+  "R4_retrigger3": {
+   "n": 2646,
+   "sum": 509.5,
+   "avg": 0.193,
+   "z": 1.34,
+   "era_pre_z": 1.54,
+   "era_post_z": 0.25,
+   "pre_sum": 449.8,
+   "post_sum": 59.7,
+   "pos_years": "5/11"
+  },
+  "R5_volconf": {
+   "n": 914,
+   "sum": 236.1,
+   "avg": 0.258,
+   "z": 1.04,
+   "era_pre_z": 0.79,
+   "era_post_z": 0.68,
+   "pre_sum": 132.7,
+   "post_sum": 103.4,
+   "pos_years": "7/11"
+  },
+  "R6_accel": {
+   "n": 465,
+   "sum": 129.2,
+   "avg": 0.278,
+   "z": 0.64,
+   "era_pre_z": 0.62,
+   "era_post_z": 0.27,
+   "pre_sum": 92.5,
+   "post_sum": 36.7,
+   "pos_years": "7/11"
+  },
+  "C1_T-0.5": {
+   "n": 999,
+   "sum": -1816.2,
+   "avg": -1.818,
+   "z": -7.6,
+   "era_pre_z": -5.24,
+   "era_post_z": -5.55,
+   "pre_sum": -943.6,
+   "post_sum": -872.5,
+   "pos_years": "0/11"
+  },
+  "C2_T-1.0": {
+   "n": 454,
+   "sum": -904.8,
+   "avg": -1.993,
+   "z": -5.35,
+   "era_pre_z": -3.61,
+   "era_post_z": -3.97,
+   "pre_sum": -456.7,
+   "post_sum": -448.1,
+   "pos_years": "0/11"
+  }
+ },
+ "r3_stress": {
+  "theta1x": {
+   "n": 594,
+   "sum": 470.4,
+   "avg": 0.792,
+   "z": 4.09,
+   "era": "3.88/1.80",
+   "posyr": "10/11"
+  },
+  "theta2x": {
+   "n": 594,
+   "sum": 260.6,
+   "avg": 0.439,
+   "z": 2.26,
+   "note": "realistic late-day ATM theta - family-gate FAIL"
+  },
+  "theta2x+1%RT": {
+   "n": 594,
+   "sum": -333.4,
+   "z": -2.89,
+   "note": "DEAD - option RT cost edge ka 2x kha gaya"
+  },
+  "engine_overlap": {
+   "r3_days": 594,
+   "engine_put_days": 425,
+   "overlap_pct": 72,
+   "engine_put_pnl_those_days": 23999.5
+  },
+  "r3_no_engineput_days": {
+   "n": 169,
+   "sum": 94.6,
+   "avg": 0.56,
+   "z": 1.49,
+   "note": "DEAD"
+  }
+ },
+ "verdict": "REVERSE-PSYCH PUT: direction SAHI nikla (new-low ke baad din ka baki down-drift: calls z-7.6 dead, puts +) par R3 edge +0.79/trade theta-floor ke UPAR sirf linear-theta model me; realistic theta (2x) pe z+2.26 gate-fail, +1% RT cost pe DEAD. 72% engine-redundant. NO BAKE."
+}

@@ -5090,3 +5090,13 @@ Kya test hua: overnight drift ko futures (ES, GLOBEX 24h) se pakdo jahan STOP RE
 - KYU: drift ki keemat hi hai raat ke path me baithe rehna - 37% raatein entry se -0.5% niche jaake wapas aati hain. Stop wo dips realized losses bana deta hai aur recovery miss karta hai. Fat-tail truncate karne ki keemat = drift ka 50-100%.
 Seekh (FIXED): "OVERNIGHT DRIFT PATH-PROTECTED HAI: use sirf wahi kaama sakta hai jo raat ke har dip me baithe rehne ko tayyar hai - stop lagao to drift gaya, stop na lagao to tail teri gardan pe. Free-lunch ka teesra darwaza bhi band (exp287 hold, exp288 stopped-hold). Engine ka intraday-only design 4th baar proof hua."
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp288_night_session.json (script harness/exp288_night_session.py; raw ES 1h /tmp/es1h.json 730d Yahoo-cap - refetch pattern script me)
+
+## exp289 - REVERSE-PSYCHOLOGY PUT (user: 'reverse laychology se put concept try maro', night plan dropped)
+
+Kya test hua: exp285 ka ulta - giri ka intezaar mat karo (hindsight), giri SHURU hone pe intraday momentum-continuation put pakdo. 8 pre-registered arms, 10y 5m, 8x, theta prorated.
+- R1 new-low@-0.5%: +91.0 z+0.38 | R2 @-1%: +306.2 z+1.81 | R3 late(13:00ET)+new-low@-0.5%: +470.4 avg+0.79 z+4.09 era 3.88/1.80 posyr 10/11 | R4 retrigger z+1.34 | R5 vol z+1.04 | R6 accel z+0.64.
+- CONTROLS: CALL on same triggers z-7.60 / z-5.35 (0/11 yrs) - naye low ke baad din ka baki hissa DOWN-drift me hai, momentum-continuation direction CONFIRMED (up-drift-mirror ka intraday downside form).
+- R3 stress: theta2x -> z+2.26 (family-gate 2.8 FAIL); theta2x+1%RT -> -333.4 DEAD. 72% R3 days pe engine already put laga chuka (engine put pnl +23,999 un dino pe); R3 on engine-empty days: +94.6 z+1.49 dead.
+Kyu: edge real par patla (+0.79/trade) - PREMIUM FIXED-COST FLOOR ke andar; late-day ATM theta linear se zyada hota hai; engine ka crisis-harvest isi zone pe 72% overlap me baitha hai.
+Seekh (FIXED): "NEW-LOW = DIN KA BAKI HISSA DOWN-DRIFT (calls -1.8/trade dead) - direction sahi, par continuation-edge theta+RT cost floor ke niche; aur engine already 72% overlap me isi ko kaat rha hai. Momentum-continuation ka paisa reversal-harvest se CHHOTA hai."
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp289_reverse_put.json (script harness/exp289_reverse_put.py)
