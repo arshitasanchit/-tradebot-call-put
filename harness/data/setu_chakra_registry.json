@@ -899,6 +899,13 @@
       "status": "BAKED",
       "next_bridge": "BAKED - cause-chain: echo amplifier = after_loss_mult 1.5 -> dose peak 1.75 -> EXACT-break -> VIX>=30 gate -> era-post drag -> dd-from-peak 0.5pct rebound-gate. 10y +211.45, era dono-better, dd better, EXACT identical",
       "last_swing": "exp297g: 2 wheels, 6 cause-turns, 3 bridges, BAKE #50"
+    },
+    {
+      "exp": "exp297h",
+      "title": "ILAAJ TWO WHEELS SWEEP on near-miss bakes (user order: jinka ek bhi rule pass hua sab pe) - mb50 overlap recheck + exp197b inverse TP-wider",
+      "status": "CLOSED-WITH-PROOF",
+      "next_bridge": "A) May-block on BAKE#50 baseline: 10y +25,026.45 = -512.02 WORSE (post -670; sizing-echo cause 3rd confirm) - overlap family triple-closed. B) exp197b INVERSE tp25/tp35@VIX30: official EXACT but 10y +23,740.37 = -1,798.10 WORSE (pre -1,585, COVID high-VIX winners round-trip into breach) - high-IV exit-axis dono direction 4x dead (tp15 tight / tp25 tp35 wide / nolow-vix x3). C) exp291 call-nolow = same dead exit-family, fishing-reject. D) exp238 trail / exp273 vol-target / exp266 darius / exp246-162 fear-block = structural/OI-IV data-gated PENDING-EXTERNAL. Zero new in-engine handles.",
+      "last_swing": "exp297h: 2 actionable cells measured-dead, 4 cells re-confirmed gated"
     }
   ],
   "counts": {

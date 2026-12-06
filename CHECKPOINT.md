@@ -5533,3 +5533,12 @@ User order: "is experiment pe ilaaj two wheels shuru karo." Dono wheels ghumaye 
 - 130 tests + monster-check: 10/120 chunks changed, removed=0/added=0 (pure same-trade size-echo), ledger sums EXACT zero-leakage, negatives all micro (sum −4.78), positives +216.23, chunk-dd 4↑/115=/1↓
 
 **Baseline (BAKE #50 ke baad)**: official 101t +6,203.68 / 59.4% / dd −217.42 (EXACT); 10y default **+25,538.47** (tag alhotdd05); 130 tests; **50 bakes (49 active)**.
+
+## exp297h — ILAAJ TWO WHEELS SWEEP on near-miss bakes (user order) — round-close
+
+Near-miss list ke har actionable cell pe wheels ghumaye:
+- **A) exp297e May-PUT block — BAKE #50 ke naye baseline pe recheck**: official EXACT ✓; 10y +25,026.45 = **−512.02 WORSE** (post −670, pre +157). Sizing-echo cause 3rd confirm — overlap family ab triple-closed (#49 pehle harvest kar chuka, doosra gate sirf echo noise khareedta hai).
+- **B) exp197b INVERSE bridge (TP-wider high-IV)**: tp25/tp30@VIX20 official −261 (fires) → VIX30 gate EXACT ✓ → 10y tp25v30 = tp35v30 = **+23,740.37 = −1,798.10 WORSE** (pre −1,585 — COVID high-VIX winners wider TP me ema_breach me round-trip). **High-IV exit-axis dono direction me 4x dead** (tp15 tight / tp25/35 wide / nolow-vix ×3). Seekh: high-IV me EXIT jo bhi karo — value-destroy; arrival-time-unpredictable regime-independent.
+- **C) exp291 call-side nolow**: same dead exit-family mirror — cause-driven reject (fishing), surgery nahi banayi.
+- **D) Structural/data gates re-confirmed**: exp238 trail (engine restructure), exp273 vol-target (era-split + 19x fishing), exp266 darius (module + OI/IV), exp246/162 fear-block family (OI/IV external) — sab PENDING-EXTERNAL.
+- NO BAKE kahin. Baseline UNTOUCHED: official 101t +6,203.68 EXACT; 10y +25,538.47 (BAKE #50); 130 tests; 50 bakes (49 active).
