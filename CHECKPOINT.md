@@ -5363,3 +5363,25 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 **Swing #3 (exp218 family)**: cause-check - DXY probe pehle hi terciles+spikes (41k entries) me ALL-flat tha = button noise hai. Streak-variant = fishing. PENDING-EXTERNAL (naya factor data chahiye).
 
 **Chakra score is batch ke baad**: registry 135 PENDING-EXTERNAL / 4 -> BAKED #48 | bakes 48 (47 active) | baseline official 101t +6,203.68 / 59.4% / dd -217.42 | 10y +24,233.19.
+
+## exp297c — SETU CHAKRA swing #4: seekh-reuse gen-2 (BAKE #48 seekhs → exp265 MS module) [2026-12-07]
+
+**User order**: "jab tak sabhi bake nahi hote chalte raho; seekhs/learnings chakra ka part bano."
+
+**Rationale**: exp265 MS module (ms45) old-base 10y +1,096.93 BETTER par dd −979.7 worse + post-era −26 = NO BAKE. #48 ki 2 seekhs (ADAPTIVE-vixpctl, NOFALL) exactly un fail-points pe target thi.
+
+**Surgery** (committed 7f578b3 + b61a0d1, dono inert): `MODULE_VIXPCTL` OV + shared `_vix_pctl_ok(dy,pctl)` helper (trailing-252d pctl, 60d-min, causal) + MS entry gate; phir `MS_NOFALL` OV (day-so-far ≥ −1%). 130 tests + EXACT_mspctl/EXACT_msnofall identical ✅.
+
+**SEEKH-INVENTORY (user order)**: `harness/data/setu_chakra_seekhs.json` — 261 seekh-lines extracted + classified: 21 BAKED / 65 APPLIED-REJECT / 35 CLOSED-WITH-PROOF / 1 PENDING-EXTERNAL / 137 analysis-context. 6 unapplied bridge-candidates ranked (U1 MS in-test → is swing; U2 FVG gate-bridge = cause-dead warning (translation-floor); U4 bp-band+rangefloor joint; U5 m15 conditioning; U6 era-triangle ab standard tool).
+
+**Results**:
+- Official: ms_only −2,415 (unconditioned interference) → ms_pctl25 **−28.15** (gate seekh worked directionally) → pctl10 **+0.62** (module silenced). Isolation (nofriend): MS −27.36 bhi bina friend ke = friend interaction NOT main cause. Size cuts (0.25/0.10) negative. max1 no-op. nofall official no-op.
+- 10y: pctl25 **+23,925.46 = −307.73** (pre −342, post +34, dd same); +nofall +24,001.27 = **−231.92** (+76 recovery, 5 trades trimmed).
+- Chunk anatomy: 39 neg chunks −1,094 vs 26 pos +786; **top-1 = 2017-11-03 −259.91 (2 MS trades, 84% concentration, NOFALL-immune)** = monster-lumpy loser; per-year 7 neg / 4 pos (2017 −296, 2023 +145).
+
+**Cause-ka-cause**: (1) exp265 ka old-base edge 12 intervening bakes (#35→#48) me decay — exp243-friend jaisa phenomenon, par yahan separator NAHI mila (VIX-pctl insufficient). (2) Dose-response monotone negative: jitna MS utna loss — genuine no-edge naye base pe. (3) Monster loss = SL-gap-through (premium-structure problem), entry-timing nahi. (4) Silenced (+0.62) aur active (−28) ke beech koi passing cell nahi.
+
+**Verdict: NO BAKE — status BRIDGE-PENDING.** Next-bridge: IV/OI-aware MS pricing (Monday OI unlock, exp293/197b axis); run_10y log_trades plumbing → 373-MS-trade separator hunt; 2017-11-03 SL-gap anatomy.
+
+**Baseline UNTOUCHED**: 101t +6,203.68 / 59.4% / −217.42; 10y base10_b48 +24,233.19; 130 tests; bakes 48 (47 active).
+**Staged**: exp297c_ms_module_gen2.json, setu_chakra_seekhs.json. 10y tags: b48_ms_pctl25, b48_ms_pctl25_nf.

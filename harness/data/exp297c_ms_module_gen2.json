@@ -1,0 +1,44 @@
+{
+  "_comment": "exp297c SETU CHAKRA swing #4 - seekh-reuse: BAKE #48 adaptive/nofall seekhs exp265 MS module pe (generation-2). Baseline: 101t +6203.68 / 10y base10_b48 +24233.19.",
+  "rationale": "exp265 ms45 old-base 10y +1096.93 BETTER but dd -979.7 worse + post-era -26 = NO BAKE. #48 seekhs (adaptive-vixpctl, nofall) target exactly those fail points.",
+  "surgery": [
+    "MODULE_VIXPCTL OV (default 0.0 inert) + shared _vix_pctl_ok(dy,pctl) helper (trailing-252d percentile, 60d min history, causal bisect)",
+    "MS entry gate: (MODULE_VIXPCTL <= 0.0 or _vix_pctl_ok(dy, MODULE_VIXPCTL))",
+    "MS_NOFALL OV (default False inert): day-so-far >= -1 pct (BAKE #48 nofall pattern reuse)"
+  ],
+  "verify": {"tests": 130, "EXACT_mspctl": "101t +6203.68 identical", "EXACT_msnofall": "identical"},
+  "official_cells": {
+    "ms_only_b48 (ms_on alone)": {"trades": 126, "net": 3788.47, "delta": -2415, "note": "MS interferes/displaces #48 friend entries"},
+    "ms_pctl25": {"trades": 109, "net": 6175.40, "delta": -28.15, "dd": -217.89},
+    "ms_pctl40": {"trades": 112, "net": 6168.19, "delta": -35.38, "dd": -218.0},
+    "ms_pctl25_nofriend": {"trades": 78, "net": 6160.21, "note": "isolation: MS net-negative even WITHOUT friend interference (-27.36 vs no-friend base) = friend interaction NOT main cause"},
+    "ms_pctl10": {"trades": 102, "net": 6204.30, "delta": 0.62, "note": "module silenced - no value"},
+    "ms_pctl25_max1": {"note": "identical to pctl25 (official window <=1 MS/day anyway)"},
+    "ms_pctl25_s025": {"trades": 109, "net": 6191.19, "delta": -12.49},
+    "ms_pctl25_s010": {"trades": 109, "net": 6196.86, "delta": -6.82},
+    "ms_pctl25_nofall_official": {"note": "no-op in official window (8 MS trades all non-falling days)"}
+  },
+  "ten_y": {
+    "b48_ms_pctl25": {"trades": 4701, "net": 23925.46, "delta_vs_base": -307.73, "pre": 10468.55, "post": 13456.91, "worstDD": -938.5},
+    "b48_ms_pctl25_nf": {"trades": 4696, "net": 24001.27, "delta_vs_base": -231.92, "note": "nofall trimmed 5 trades +76 but monster persists"},
+    "chunk_anatomy": {
+      "pctl25": {"neg_chunks": 39, "neg_sum": -1094.13, "pos_chunks": 26, "pos_sum": 786.40, "top1": "2017-11-03 -259.91 (2 MS trades) = 84% of total delta - MONSTER-LOUMPY"},
+      "per_year": {"2016": 12.71, "2017": -296.25, "2018": 3.7, "2019": -5.35, "2020": -83.69, "2021": 26.99, "2022": 38.81, "2023": 145.46, "2024": -47.89, "2025": -124.95, "2026": 22.73},
+      "nofall_vs_monster": "2017-11-03 chunk IDENTICAL with nofall - loss not falling-day-entry"
+    }
+  },
+  "cause_ka_cause": [
+    "1. exp265 old-base +1097 edge did NOT survive 12 intervening bakes (#35->#48 baseline evolution) - same decay phenomenon as exp243 friend edge, but here NO separator found (VIX-pctl insufficient)",
+    "2. Adaptive seekh WORKED directionally: official ms_only -2415 (unconditioned interference) -> -28 (gated); but dose-response monotone negative: more MS = more loss (10y -308, official -28, isolated -27)",
+    "3. Nofall bridge: +76 10y recovery but monster untouched - loss = SL-gap-through event (premium structure), not entry-timing",
+    "4. Monster-lumpy loser profile (top1 84%) = fails same robustness standard bakes must pass (top1 concentration)",
+    "5. pctl10 = silenced (+0.62) - no passing cell exists between silenced (no value) and active (loss)"
+  ],
+  "verdict": "NO BAKE - MS module net-negative on new base at every tested dose; seekh-reuse improved but insufficient",
+  "status": "BRIDGE-PENDING",
+  "next_bridges": [
+    "IV/OI-aware MS pricing (Monday OI batch unlock - same axis as exp293/197b): SL-gap loss = premium-structure problem",
+    "MS trade-level 10y forensics (log_trades plumbing into run_10y) - separator hunt on 373 MS trades",
+    "monster-event anatomy: 2017-11-03 2-trade -260 SL-gap event"
+  ]
+}

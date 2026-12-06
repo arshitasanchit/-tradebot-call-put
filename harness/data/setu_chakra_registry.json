@@ -703,7 +703,8 @@
    "exp": "exp265",
    "title": "MSS-MODULE IN-ENGINE (exp259/264 survivors: sweep→MSS→0.71-fib entry + negative-",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "MSS module in-engine fail — bridge: module + regime conditioning (VIX/bp) 2-cell"
+   "next_bridge": "IV/OI-aware MS pricing (Monday OI unlock - same axis as exp293/197b); MS 10y trade-level forensics (run_10y log_trades plumbing); 2017-11-03 SL-gap event anatomy",
+   "last_swing": "exp297c swing #4 (gen-2 seekh-reuse): adaptive-vixpctl + nofall bridges TESTED - improved (ms_only -2415 -> -28 official; 10y +76 nofall) par insufficient. Dose-response monotone negative (10y -308 pctl25 / -232 +nofall; official -28; isolated -27 no-friend). Monster-lumpy loser 2017-11-03 -259.91 (2 trades, 84% conc, nofall-immune = SL-gap premium-structure loss). exp265 old-base +1097 edge 12 intervening bakes me decay - no separator found."
   },
   {
    "exp": "exp266",
@@ -854,5 +855,6 @@
  "counts": {
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
- }
+ },
+ "last_swing": "exp297c swing #4 closed: MS module gen-2 bridges insufficient -> BRIDGE-PENDING (IV/OI axis)"
 }
