@@ -1,8 +1,8 @@
 {
  "_rule": "SETU CHAKRA NO-EXIT (AGENTS.md section 7): koi round closed nahi — PENDING / PENDING-EXTERNAL / BAKED. Har fail ka agla bridge-idea cause-driven.",
  "updated": "2026-12-06",
- "bakes_total": 47,
- "bakes_active": 46,
+ "bakes_total": 48,
+ "bakes_active": 47,
  "rounds": [
   {
    "exp": "exp143",
@@ -517,36 +517,41 @@
   {
    "exp": "exp242",
    "title": "— BARS-FRIEND (bars ke saath chalo) — PEHLA POSITIVE STANDALONE SIGNAL (fC), par",
-   "status": "BRIDGE-PENDING",
+   "status": "BAKED",
    "next_bridge": "bars-friend positive standalone — integration exp242b fail rules 2/3/4 — bridge: calm-VIX conditional (exp296d pattern)",
-   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate"
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
   },
   {
    "exp": "exp242b",
    "title": "— BARS-FRIEND ENGINE-INTEGRATION (honest bake-bar) — NO BAKE (rules 2/3/4 FAIL),",
-   "status": "BRIDGE-PENDING",
+   "status": "BAKED",
    "next_bridge": "integration fail — same calm-VIX bridge + entry-coverage cap",
-   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate"
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
   },
   {
    "exp": "exp243",
    "title": "— BARS-FRIEND FAILED-RULE BRIDGES — CLOSEST-EVER CANDIDATE, rule-3 dd-floor STRU",
-   "status": "BRIDGE-PENDING",
+   "status": "BAKED",
    "next_bridge": "closest-ever candidate, rule-3 dd-floor structural — calm-VIX bridge candidate #1 priority",
-   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate"
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
   },
   {
    "exp": "exp243d",
    "title": "— DD-FLOOR BRIDGES (NOVIX + ONLYPEAK) — rule-3 PROVEN STRUCTURAL, family FULLY C",
-   "status": "BRIDGE-PENDING",
+   "status": "BAKED",
    "next_bridge": "NOVIX/ONLYPEAK fail — bridge: NOVIX + bp-band conditioning combo (dono proven levers ka JOINT cell)",
-   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate"
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
   },
   {
    "exp": "exp244",
    "title": "— DD-CIRCUIT-BREAKER SWITCH (detect-and-act) — rule-3 cure IMPOSSIBLE, trade-lev",
-   "status": "BRIDGE-PENDING",
-   "next_bridge": "dd-circuit-breaker — cure impossible trade-level — bridge: breaker sirf size pe (not block) bounded"
+   "status": "BAKED",
+   "next_bridge": "dd-circuit-breaker — cure impossible trade-level — bridge: breaker sirf size pe (not block) bounded",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
   },
   {
    "exp": "exp245",
@@ -844,6 +849,7 @@
   }
  ],
  "counts": {
-  "total_no_bake_rounds": 139
+  "total_no_bake_rounds": 139,
+  "baked_this_chakra": 4
  }
 }

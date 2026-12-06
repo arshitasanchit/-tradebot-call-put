@@ -5326,3 +5326,29 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 Baaki 131 rounds registry me apne bridge-idea ke saath.
 
 **Files**: AGENTS.md (section 7), harness/data/setu_chakra_registry.json (NEW).
+
+
+---
+
+## exp297a - SETU CHAKRA SWING #1 COMPLETE: BARS-FRIEND FAMILY BAKED (BAKE #48)  [2026-12-06]
+
+**Registry target**: exp242/242b/243/243d/244 (BRIDGE-PENDING) -> **BAKED #48**
+
+**Swing 1 (re-audit)**: exp243 ka apna trigger LIVE tha (base-dd change -793->-938). 8 official cells naye baseline pe: sab rule-4 fail - friend 2026-H2 edge dead, DDBREAK zero-effect (latch kabhi fire nahi hota).
+
+**Swing 2 (loser forensics + separator)**: friend-only trades +45.51 POSITIVE (61t) - nuksaan displacement/compounding path ka tha. VIX separator MILA: VIX<16 = +109.18 (20W/10L) vs VIX 16-20 = -60.75 (8W/21L). barsfriend_vixmax surgery (inert). Official 2 cells PASS (+16/+49, dd BETTER) par 10y era FAIL (post -166) - static threshold era-blind.
+
+**Swing 3 (ADAPTIVE gate - JEET)**: barsfriend_vixpctl = friend allowed sirf jab prev-day VIX apni trailing-252d percentile ke <=25th me ho (self-adjusting, causal bisect window). Results:
+- m1s10_p25: 10y +23,407.70 (+305.52, pre +196/post +109), dd same
+- **m2s25_p25: 10y +24,233.19 (+1,131.17, pre +343/post +788), worstDD -938.5 EXACT SAME**
+- Official ladder 4/4 cells positive (best m1s25 +6,249.87), baked cell official +16.11/dd BETTER
+- Monster-check: 36/70 chunks better, top-1 sirf 22.5%, 8/11 years better, ~1400 friend trades avg +0.81 - NOT monster-lumpy
+- Sensitivity: dono 10y-tested cells positive, ladder monotone-clean
+
+**BAKE-BAR: 7/7 PASS -> BAKE #48 EXECUTED**: worker defaults flip (barsfriend ON + LATE + MAXDAY 2 + SIZE 0.25 + NOFALL + VIXPCTL 25). Verify: 130 tests | EXACT_b48 101t +6,203.68/59.4%/dd -217.42 | base10_b48 4,328t +24,233.19 pre +10,810 post +13,423 worstDD -938.5.
+
+**NAYA BASELINE**: official 101t +6,203.68 / 59.4% / dd -217.42 | 10y +24,233.19. Disable switch: OV {'barsfriend': false} -> purana baseline.
+
+**SEEKH (3)**: (1) NO-EXIT chakra ka pehla proof - 5-round-dead "structural" family naye baseline pe naye separator ke saath bake ho gaya. (2) ADAPTIVE percentile gate > static level gate (era-self-adjusting) - hiCALM pattern ka generation-2. (3) Re-audit triggers apne paas hi likhe hote hain (Observe-list) - unhe LIVE maano.
+
+**Files**: harness/exp189_batch.py (barsfriend_vixmax + vixpctl + defaults), harness/data/exp297a_barsfriend_reaudit.json, registry updated (4 rounds -> BAKED).

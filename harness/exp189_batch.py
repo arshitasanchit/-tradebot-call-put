@@ -209,22 +209,22 @@ T67_N = int(OV.get("t67_n", 6))
 T67_SIZE = float(OV.get("t67_size", 1.0))
 # exp242 bars-friend: exp241f bars micro mean-reverting (49.04 cont, red pe 47.94);
 # jab engine signal None aur pichle 2 bars red -> CALL entry (reversion-friend). Default-off.
-BARSFRIEND = bool(OV.get("barsfriend", False))
-BARSFRIEND_SIZE = float(OV.get("barsfriend_size", 1.0))
+BARSFRIEND = bool(OV.get("barsfriend", True))  # BAKE #48
+BARSFRIEND_SIZE = float(OV.get("barsfriend_size", 0.25))  # BAKE #48
 # exp243 bridges: paper-fC edge sirf UP-day pullback me (dn<=-1: -2.29/t, up>=1: +2.57/t);
 # UPDAY gate = close > day-open (units-safe); LATE = bars-since-day-start >= 60 (units-safe)
-BARSFRIEND_UPDAY = bool(OV.get("barsfriend_upday", False))
-BARSFRIEND_LATE = bool(OV.get("barsfriend_late", False))
-BARSFRIEND_MAXDAY = int(OV.get("barsfriend_maxday", 0))  # 0 = off; N = max friend entries per day
+BARSFRIEND_UPDAY = bool(OV.get("barsfriend_upday", False))  # (baked #48 set: late+max2+s25+nofall+pctl25)
+BARSFRIEND_LATE = bool(OV.get("barsfriend_late", True))  # BAKE #48
+BARSFRIEND_MAXDAY = int(OV.get("barsfriend_maxday", 2))  # BAKE #48; 0 = off; N = max friend entries per day
 # exp243c: paper-forensic — friend on falling days = -2.29/trade (dd driver); NOFALL gate = day-so-far >= -1 pct
-BARSFRIEND_NOFALL = bool(OV.get("barsfriend_nofall", False))
+BARSFRIEND_NOFALL = bool(OV.get("barsfriend_nofall", True))  # BAKE #48
 # exp243d dd-floor bridges: NOVIX (crisis-day friend off) + ONLYPEAK (equity within 1 pct of peak only)
 BARSFRIEND_NOVIX = bool(OV.get("barsfriend_novix", False))
 BARSFRIEND_ONLYPEAK = bool(OV.get("barsfriend_onlypeak", False))
 # exp297a bridge: friend only in calm regime - prev-day VIXCLS >= X -> friend entry blocked
 BARSFRIEND_VIXMAX = float(OV.get("barsfriend_vixmax", 0.0))
 # exp297a-swing3: adaptive calm gate - friend only when prev-day VIX <= its own trailing-252d PCTL percentile
-BARSFRIEND_VIXPCTL = float(OV.get("barsfriend_vixpctl", 0.0))
+BARSFRIEND_VIXPCTL = float(OV.get("barsfriend_vixpctl", 25.0))  # BAKE #48
 # exp244 dd-circuit-breaker: trip when equity < peak*(1-X), latch until new peak; 0 = off
 BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
 # exp245 red-map bridge: block PUT entries on flat prev-day (pdchg -1..+1 pct), 0 = off
