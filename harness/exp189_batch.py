@@ -221,6 +221,8 @@ BARSFRIEND_NOFALL = bool(OV.get("barsfriend_nofall", False))
 # exp243d dd-floor bridges: NOVIX (crisis-day friend off) + ONLYPEAK (equity within 1 pct of peak only)
 BARSFRIEND_NOVIX = bool(OV.get("barsfriend_novix", False))
 BARSFRIEND_ONLYPEAK = bool(OV.get("barsfriend_onlypeak", False))
+# exp297a bridge: friend only in calm regime - prev-day VIXCLS >= X -> friend entry blocked
+BARSFRIEND_VIXMAX = float(OV.get("barsfriend_vixmax", 0.0))
 # exp244 dd-circuit-breaker: trip when equity < peak*(1-X), latch until new peak; 0 = off
 BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
 # exp245 red-map bridge: block PUT entries on flat prev-day (pdchg -1..+1 pct), 0 = off
@@ -261,7 +263,7 @@ M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
 POCKET_VIXMIN = float(OV.get("pocket_vix_min", 0.0))
 POCKET_VIXMAX = float(OV.get("pocket_vix_max", 20.0))  # BAKE #47: calm-gate for hi-band
 _M15_VIX = {"fn": None}
-if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0:
+if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
     if os.path.exists(_vpath):
         import bisect as _vbis
@@ -1132,6 +1134,10 @@ for bar in bars:
                     _bf_ok = bool(_dopen_f is not None and _dopen_f > 0 and _fb2.close / _dopen_f - 1.0 >= -0.01)
                 if _bf_ok and BARSFRIEND_NOVIX and VIX_SPIKE.get(dy):
                     _bf_ok = False
+                if _bf_ok and BARSFRIEND_VIXMAX > 0.0 and _M15_VIX["fn"] is not None:
+                    _bf_vix = _M15_VIX["fn"](dy)
+                    if _bf_vix is not None and _bf_vix >= BARSFRIEND_VIXMAX:
+                        _bf_ok = False
                 if _bf_ok and BARSFRIEND_ONLYPEAK and equity < peak * 0.99:
                     _bf_ok = False
                 if _bf_ok and BARSFRIEND_MAXDAY and _bf_daycount >= BARSFRIEND_MAXDAY:
