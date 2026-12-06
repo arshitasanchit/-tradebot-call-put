@@ -5057,3 +5057,14 @@ Kya test hua: 10y SPY 5m (2508 din) har giri-day ka map + engine put-coverage + 
 Kyu result aaya: giri-selection outcome pe hai (close ke baad pata), aur giri ka return overnight gap me rehta hai; intraday to bounce karta hai. Engine already is edge ka best form kaata hai (multiple short swings, no overnight theta).
 Seekh (FIXED): "GIRI KA PAISA OVERNIGHT ME HOTA HAI AUR GIRI KA PATA CLOSE PE MILTA HAI - dono ex-ante ke against. Ex-ante gap/VIX/streak/f30 kuch nahi bolte. ENGINE = NAIVE PUT SE 7.5x BEHATAR giri days pe." Put-overlay idea ke saare 3 forms ab proven-dead (exp283 overlay, exp284 block-gate, exp285 ex-ante secret).
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp285_giri_forensic.json
+
+## exp286 - HIDDEN AXES SCAN (user: aisa koi secret jo chupa hai jo humara system strategy me use nahi kar rha?)
+
+Kya test hua: 10y SPY 5m + sector-breadth JSONs + VIX - har wo axis jo engine abhi use nahi karta, ex-ante form me, premium translation ke saath (8x, theta).
+- Arms: streak-continuation (prev-streak 2/3/4+ put, prev-up call), rvol-high, prev-wide-range, prev-close-low-25%, turn-of-month (overnight+intraday), sector-breadth >=7/9-down, Friday-weekend overnight call. Total 14+ ex-ante arms.
+- RESULT: ZERO SIGMA-GATE survivors. Jo bade-z dikhe (A1 streak2+ put z+18.6) wo hindsight-contaminated the (aaj ki giri condition me thi) - ex-ante fix (prev_streak only) pe sab negative/dead: pstreak>=2 put -0.96 z-2.27, pstreak>=4 put -2.26 z-1.44. Breadth-7down put -0.83 z-2.25. rvol dead. ToM dead (z-1.0). Friday-overnight call -1.02 (weekend theta). Har direction me theta+cost jeet jaata hai.
+- CONTROL (drift anatomy, spot): overnight drift +0.04~0.07%/day 10/11 years positive (sirf 2022 negative); intraday drift ~0/mixed. Market ka PURA drift OVERNIGHT me hai, intraday flat.
+Kyu: day-scale pe jo edge dikhta hai wo ya (a) hindsight-selection hai, ya (b) theta se chhota. Ex-ante koi bhi single-day feature (streak/gap/vix/vol/breadth/calendar) tradable edge nahi deta.
+Seekh (FIXED): "DAY-SCALE PAR CHHUPA KOI SECRET NAHI BACHA - 3 sweep families (exp285 giri, exp286 hidden-axes, dead-area exp283) ne poora day-scale cover kar diya. Jo bache secrets wo (1) hindsight-only hain, (2) theta ke niche hain, ya (3) engine already 7.5x behtar kaat rha hai. Naya edge sirf NAYE DATA-AXES se aa sakta hai (OI, IV surface, breadth-intraday) - day-scale price/vol/calendar axis EXHAUSTED."
++ BONUS CONFIRMATION: overnight-drift anatomy = engine ke intraday-harvest design ki jeet (intraday drift-free, overnight drift engine touch nahi karta aur theta usko kha jaata hai).
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp286_hidden_axes.json
