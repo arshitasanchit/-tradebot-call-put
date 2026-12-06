@@ -5385,3 +5385,8 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 
 **Baseline UNTOUCHED**: 101t +6,203.68 / 59.4% / −217.42; 10y base10_b48 +24,233.19; 130 tests; bakes 48 (47 active).
 **Staged**: exp297c_ms_module_gen2.json, setu_chakra_seekhs.json. 10y tags: b48_ms_pctl25, b48_ms_pctl25_nf.
+
+### exp297c BATCH-2 CLOSE (SETU CHAKRA continuous run)
+- Swing #4 (MS module gen-2) NO BAKE → BRIDGE-PENDING (IV/OI axis). SEEKH-INVENTORY built (261 lines classified). U2/U4/U5 cause-checks documented (FVG gate-bridge dead-on-cause = translation-floor; high-VIX rangefloor predict-fail by 3 seekhs = 2-point satisfiability; m15 conditioning premise-weak = era-robust module). Registry updated.
+- Chakra ka honest map ab: bakes ke liye eligible koi open family nahi bachi — sab ya CLOSED-WITH-PROOF (protection value) ya PENDING-EXTERNAL (Monday OI/IV unlock: exp197b/270/271 tp15ts18 separator, exp293 FOMC, exp294 pelosi, exp265 MS pricing, exp246 IV-floor, exp250b premium-vehicle).
+- Baseline UNTOUCHED: 101t +6,203.68 / 59.4% / −217.42; 10y base10_b48 +24,233.19; 130 tests; bakes 48 (47 active).

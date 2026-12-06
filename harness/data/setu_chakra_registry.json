@@ -565,7 +565,8 @@
    "exp": "exp246",
    "title": "— SEEKH-APPLY: PUT_RANGEFLOOR (dip-bottom guard) — REJECT, look-ahead artifact +",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "PUT_RANGEFLOOR look-ahead artifact — ex-ante version already zero; bridge: floor sirf high-IV pe"
+   "next_bridge": "PENDING-EXTERNAL: IV/OI separator (Monday OI batch) - high-IV conditional floor tab test hoga jab IV data hoga",
+   "last_swing": "exp297c batch-2 U4 cause-check: high-VIX rangefloor bridge PREDICT-FAIL by 3 proven seekhs - (1) ex-ante inversion: crash-gold (+61.67/t) aur bounce-bleed SAME ex-ante range-state (2-point satisfiability); (2) crisis-harvester: high-VIX = jahan puts JEETTE hain, wahan floor lagana = anti-selection; (3) VIX-poison family 7x: regime gates vol-expansion winners ko reject karte hain. Range/VIX separator mathematically impossible; sirf IV/OI (premium-level) de sakta hai."
   },
   {
    "exp": "exp247",
@@ -613,7 +614,8 @@
    "exp": "exp250b",
    "title": "CLEAN-TOUCH MODULE (bridge built + baked) — 2025 session",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "clean-touch BAKED — bache FVG-cells pending"
+   "next_bridge": "premium-vehicle redesign (0.3%/30min floor cross karne wala option structure) - IV data unlock se feasible; warna cause-closed",
+   "last_swing": "exp297c batch-2 U2 cause-check: BAKE #48 adaptive-vixpctl gate-bridge FVG module pe = DEAD-ON-CAUSE. exp250b ka fail-cause timing nahi hai - premium-translation floor hai (+0.15% spot/30min < 0.3% floor) + dd-clustering. VIX gate translation economics nahi badalta. Bridge-form = premium-vehicle change (wider strikes / longer expiry), gate-only bridge fishing hai."
   },
   {
    "exp": "exp251",
@@ -649,7 +651,8 @@
    "exp": "exp256",
    "title": "M15-RETRACE MODULE (zenchartism scheme IN-ENGINE, premium vehicle) — 2025 sessio",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "m15-retrace module — spot-WR mirage; bridge: retrace module sirf PUT-side high-IV pe bounded"
+   "next_bridge": "LOW priority - sirf tab agar IV data se module ki winner/loser premium-anatomy koi separator dikhaye",
+   "last_swing": "exp297c batch-2 U5 cause-check: m15-retrace module (BAKED, era-robust pre 93.1%/post 94.6%) pe regime-conditioning - conditioning edge ka premise hi weak: module dono eras identical; regime-conditioning sirf era-IMBALANCE wale modules pe kaam karta hai (#47/#48 seekh ka mechanism). Baked module ko chhedna = risk without mechanism."
   },
   {
    "exp": "exp257",
@@ -856,5 +859,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297c swing #4 closed: MS module gen-2 bridges insufficient -> BRIDGE-PENDING (IV/OI axis)"
+ "last_swing": "exp297c batch-2 complete: swing#4 MS-module (BRIDGE-PENDING IV/OI) + SEEKH-INVENTORY (261 lines) + U2/U4/U5 cause-checks documented"
 }
