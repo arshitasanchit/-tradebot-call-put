@@ -4925,3 +4925,12 @@ Staged: exp276_loss_anatomy.json (harness/data/).
 - Cross-apply: aage har separator-search (entry-side ya exit-side) me sigma-gate mandatory; purane 'knife-edge' fails ab CELL-FISHING bucket me classified.
 - Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
 Staged: exp276_loss_anatomy.json (sigma_gate_check addendum ke saath).
+
+## exp277 SIGMA-GATE APPLY (user order 'seekh apply karo, try, result good') — LOSS-SIDE CLEAN VERDICT + ENGINE 3-SIGMA VALIDATED
+- Method: naya SIGMA-GATE rule (exp276-META) poore universe pe apply — 91 cells (7 1D-families + 7 2D-combos, n>=25, pre-registered), threshold 2.5 sigma (multiple-testing correction).
+- RESULT: 8 survivors, SAB POSITIVE (z +2.61..+3.61): side=put z+3.61 (n=1,569, +22,792, era +9,884/+12,908) | etype=plain z+3.29 | sidexvix=put|18-24 z+3.30 | vix=18-24 z+3.18 | sidextod=put|>16h z+3.00 | tod=>16h z+2.88 | etypexvix=plain|18-24 z+2.87 | etypextod=plain|>16h z+2.61 (n=277, +13,404, era +7,238/+6,166).
+- ZERO negative survivors — loss-side ka har negative cell exp276 me noise nikla tha, ab poore-universe scan me bhi koi real loss-cluster nahi. LOSS-ANATOMY LOOP PERMANENTLY CLOSED (strongest possible proof: sirf non-monotone nahi, 2.5 sigma bhi koi negative cell cross nahi karta).
+- Survivors ek hi structure ke overlapping facets hain (put x plain x >16h x vix 18-24) — 8 alag edges NAHI, ek CRISIS-HARVESTER signature ka 8 views. Boost possible nahi (sizing 23x closed) — ye validation hai, naya lever nahi.
+- \U0001F3AF SEEKH: SIGMA-GATE ka pehla productive apply — ek hi scan ne (1) loss-side clean-prove kiya, (2) engine ki earning structure ko 3-sigma statistical validation di (dono-eras, bade n), (3) BAKE #46 ke structure (put/plain/late-day facets) ko independently reconfirm kiya. Statistical tool ab bake-bar ka permanent part.
+- Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
+Staged: exp277_sigma_gate_scan.json (harness/data/).

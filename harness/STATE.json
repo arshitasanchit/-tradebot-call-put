@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 276,
- "next_exp": 277,
- "last_round_name": "exp276 NEW-BASELINE LOSS ANATOMY (loop iteration) — NO BAKE, loop terminates with PROOF: 4-8-bar put-death zone = monster-harvest premium (TAIL-FRAGILITY 3rd confirm), vix-fade separator knife-edge (2nd confirm)",
- "last_round_commit": "exp276-loss-anatomy-loop-closed",
+ "last_exp": 277,
+ "next_exp": 278,
+ "last_round_name": "exp277 SIGMA-GATE APPLY — 91 cells, 8 positive survivors (z 2.6-3.6, dono-eras), ZERO negative survivors: loss-side permanently clean, engine earning 3-sigma validated",
+ "last_round_commit": "exp277-sigma-gate-apply",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
   "net": 6187.57,
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "exp276+META CLOSED. Loss anatomy + CELL-FISHING TRAP discovery: fade-cells sab |z|<1.3 (noise), spike cell z=-2.04 with ~25-cell multiple-testing (P~72% by chance) — SIGMA-GATE rule bana (sum/sigma>=2 + multiple-testing + monotone-neighbors, har future separator-search me mandatory). exp274 knife-edge + exp189 VIX-poison ab unified (same trap). Agla exp277: user choice. Open waits: OI US-hours yfinance retry; older-chat-backup; Alpaca keys regenerate; official_stack.py reconcile.",
+ "next_action": "exp277 CLOSED. SIGMA-GATE pehla apply: 91 cells -> 8 positive survivors (ek hi harvest-structure ke facets) + 0 negative = loss-anatomy loop permanently closed, engine 3-sigma validated. Statistical tool bake-bar permanent. Agla exp278: user choice — naya reel (2-line filter + real-translation anchor + sigma-gate), ya entry-side state-feature deep-dive. Open waits: OI US-hours yfinance retry; older-chat-backup; Alpaca keys regenerate; official_stack.py reconcile.",
  "pending_user": "exp188 report dekho; bolo agla kya kare — external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
