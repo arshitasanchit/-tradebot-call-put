@@ -5550,3 +5550,13 @@ User order: circle chalao, bake karwao. Dono dead cells pe cause-ka-cause + naye
 - **WHEEL-1 turn-3 = ROOT CAUSE**: half-size ne pre-era +185 + dd −806 (much better) diya par post-era −452 → **May-bleed ERA-dependent tha aur purane baseline ka ARTIFACT hai** — #49 (sanity) + #50 (al_hot) ne May-pool itna shift kar diya ki post-era May-PUTs ab WINNERS hain. Calm/hot-VIX separator bhi fail (post winners calm-VIX pe hi). **Month-axis = baseline-relative artifact seekh; axis tabhi recheck hoga jab baseline phir shift ho.** 7-arm exhaustive proof, sab worse → NO BAKE possible is axis pe ab.
 - **Cell B (high-IV exit)**: cause-chain (arrival-unpredictable, 4x family-dead) ke against ek hi naya bridge bacha — **SmartExit be-lock** (high-IV winner breakeven-lock = round-trip-into-breach ka direct counter). Ye tradebot/smart_exit.py ENGINE surgery hai (worker-side nahi) → **BRIDGE-PENDING** module-precondition status, implementation sketch registry me.
 - Baseline UNTOUCHED: official 101t +6,203.68 EXACT; 10y +25,538.47 (BAKE #50); 130 tests; 50 bakes (49 active).
+
+## exp297j — ILAAJ re-roll: Cell-B be-lock EXECUTED + terminal closure — round-close
+
+User order: "reroll ilaaj two wheels". Cell-B ka bacha hua bridge poora execute kiya:
+- **SmartExit engine surgery** (tradebot/smart_exit.py): per-position `be_lock_trigger_pct` — peak ≥ trigger ke baad entry ke niche pahla tick = `be_lock` exit (round-trip-into-breach ka direct counter). Inert default (getattr None) → EXACT +6,203.68 ✓, 130 tests ✓ (commit 04ee712).
+- Worker wrapper: `be_lock_vix` / `be_lock_trig` OVs (buy_option chain me tp15 pattern).
+- **Arms**: v30 (trig 1/2/3) + v25 + v20 + **v10** — SAB baseline-identical +25,538.47 = **zero firings across 4,322 trades**.
+- **LIVE-PROOF probe**: `be_lock_trig=-50` → official MASSIVE change (102t +2,895 / 48% win) → code path kaam karta hai; zero-firing genuine hai.
+- **WHEEL-1 ROOT CAUSE**: current engine me koi trade +2% peak ke baad entry ke niche girta hi nahi — exit-stack (TP/time-stop/deep-stop) be-lock ka kaam pehle se karti hai. **Round-trip-into-breach seekh (exp173/197b era) = OLD-BASELINE ARTIFACT** — #33 ENTRY-WATER + #49 + #50 bakes ne structurally cure kar diya (May-bleed artifact seekh ka bhai).
+- **Dono near-miss cells ab terminally closed WITH positive proof.** be_lock/put_may_sz OVs repo me inert pade hain — future baseline shift pe re-check hooks. NO BAKE (koi arm 5/5 cross nahi kar sakta bina fishing ke). Baseline: official 101t +6,203.68 EXACT; 10y +25,538.47 (BAKE #50); 130 tests; 50 bakes (49 active).

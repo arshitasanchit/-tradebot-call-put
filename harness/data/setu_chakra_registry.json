@@ -913,6 +913,13 @@
       "status": "CLOSED-WITH-PROOF",
       "next_bridge": "May-axis proof-complete (7 arms): block-on-#50 -512.02 / half-size -466.86 / min-size -921.54 / half+calmvix20 -557.81 / half+calmvix25 -601.38 (sab EXACT-safe, sab worse). ROOT CAUSE (wheel-1 turn-3): May-bleed purane baseline ka artifact tha - #49+#50 ne pool shift kar diya, post-era May-PUTs ab winners hain; era-separator calm/hot-VIX bhi nahi (post winners calm-VIX pe hi). Month-axis baseline-relative artifact seekh. Axis sirf future bake ke baad recheck hoga. Cell-B (high-IV exit) next-bridge = SmartExit be-lock surgery (engine-side, cause 4x-family dead predict karta hai) - BRIDGE-PENDING module precondition.",
       "last_swing": "exp297i: put_may_sz surgery + vixmax gate added (inert), 5 naye 10y arms, May-axis closed, B be-lock bridge-pending"
+    },
+    {
+      "exp": "exp297j",
+      "title": "ILAAJ re-roll: Cell-B be-lock bridge EXECUTED (SmartExit surgery live) + wheel-1 root-cause - exit-stack already preempts; round-trip-into-breach = old-baseline artifact",
+      "status": "CLOSED-WITH-PROOF",
+      "next_bridge": "be_lock surgery LIVE-proof: trig -50 probe changed official massively (102t +2,895 / 48pct) => code path works; trig 2.0 = ZERO firings across 10y (belv30/belv30t1/belv30t3/belv10/v20/v25 all baseline-identical +25,538.47) => no trade ever peaks +2pct then dips below entry - exit stack (TP/time-stop/deep-stop) already achieves be-lock naturally. ROOT CAUSE: round-trip-into-breach (exp173/197b era) = old-baseline artifact like May-bleed; #33/#49/#50 bakes cured it structurally. Cell-B closed WITH positive proof; be_lock OV stays inert in repo for future re-check after baseline shifts.",
+      "last_swing": "exp297j: engine surgery executed + live-proof + 6 no-op arms + probe proof"
     }
   ],
   "counts": {
