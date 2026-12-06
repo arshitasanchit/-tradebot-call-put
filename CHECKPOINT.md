@@ -5352,3 +5352,14 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 **SEEKH (3)**: (1) NO-EXIT chakra ka pehla proof - 5-round-dead "structural" family naye baseline pe naye separator ke saath bake ho gaya. (2) ADAPTIVE percentile gate > static level gate (era-self-adjusting) - hiCALM pattern ka generation-2. (3) Re-audit triggers apne paas hi likhe hote hain (Observe-list) - unhe LIVE maano.
 
 **Files**: harness/exp189_batch.py (barsfriend_vixmax + vixpctl + defaults), harness/data/exp297a_barsfriend_reaudit.json, registry updated (4 rounds -> BAKED).
+
+
+---
+
+## exp297b - SETU CHAKRA BATCH: swing #2 FOMC-window + swing #3 DXY-cause-check  [2026-12-06]
+
+**Swing #2 (exp293 family)**: FOMC announcement intraday-window block (repo calendar, DST-aware) - 10y post90: **-3,895.98 REJECT** (engine FOMC-window trades ~+130/t avg goldmine, block catastrophic; top-1 chunk 44.9% = monster-lumpy). Inverse boost bhi fragility+n=30 se fail. SEEKH: scheduled-news window = engine PROFIT zone (sign-inversion 3rd confirm). exp293 PENDING (unlock = OI/IV data-axis).
+
+**Swing #3 (exp218 family)**: cause-check - DXY probe pehle hi terciles+spikes (41k entries) me ALL-flat tha = button noise hai. Streak-variant = fishing. PENDING-EXTERNAL (naya factor data chahiye).
+
+**Chakra score is batch ke baad**: registry 135 PENDING-EXTERNAL / 4 -> BAKED #48 | bakes 48 (47 active) | baseline official 101t +6,203.68 / 59.4% / dd -217.42 | 10y +24,233.19.
