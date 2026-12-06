@@ -325,6 +325,8 @@ MS_NOFALL = bool(OV.get("ms_nofall", False))
 MS_BPMIN = float(OV.get("ms_bpmin", 0.0))
 MS_BPMAX = float(OV.get("ms_bpmax", 0.0))
 # exp297d ILAAJ P1 (exp220 bridge): F&G extreme day-gate - prev-day FNG >= hi (greed) / <= lo (fear) block (inert 0=off)
+# exp297d ILAAJ P1 (exp250 bridge): FVG-touch entries sirf high-bp (bounce-trend) regime pe (inert 0=off)
+FVG_BPMIN = float(OV.get("fvg_bpmin", 0.0))
 FNG_EXT_HI = float(OV.get("fng_ext_hi", 0.0))
 FNG_EXT_LO = float(OV.get("fng_ext_lo", 0.0))
 _FNG = {}
@@ -1058,7 +1060,7 @@ for bar in bars:
             _pv = _M15_VIX["fn"](dy)
             s.pocket_vix_regime = (_pv is not None and _pv >= POCKET_VIXMIN
                                    and (POCKET_VIXMAX <= 0.0 or _pv <= POCKET_VIXMAX))
-        if FVG_TOUCH_ON and _fvg_signal is not None and _fvg_day_count < FVG_TOUCH_MAX:
+        if FVG_TOUCH_ON and _fvg_signal is not None and _fvg_day_count < FVG_TOUCH_MAX and (FVG_BPMIN <= 0.0 or (pf or 0.0) >= FVG_BPMIN):
             _fvt_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter()
             if not _fvt_block and j_in_day >= 3:
                 _ft2 = broker.pick_contract("BT", Direction.CALL)
