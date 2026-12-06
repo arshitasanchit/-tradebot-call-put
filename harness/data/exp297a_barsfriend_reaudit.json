@@ -110,5 +110,80 @@
   ],
   "cause_ka_cause_next": "static VIX-level gate era-blind hai - official 2026-H2 low-vol regime me positive, post-2022 average me negative. AGLE BRIDGE: ADAPTIVE regime gate - friend allowed sirf jab prev-day VIX apni trailing-252d distribution ke low-percentile (<=25th) me ho (self-adjusting across eras, no static threshold). Bounded 1-2 cells.",
   "status": "BRIDGE-PENDING (family exp242/243) - adaptive-gate swing next"
+ },
+ "swing3": {
+  "exp": "exp297a-swing3",
+  "name": "ADAPTIVE VIX-percentile calm gate -> BAKE #48 candidate (all bars pass)",
+  "surgery": "barsfriend_vixpctl OV (inert 0.0): friend allowed only when prev-day VIXCLS <= its own trailing-252d percentile (bisect window [i-252:i], causal; <60d history = block). 130 tests + EXACT_bfpctl identical PASS",
+  "official_ladder": [
+   {
+    "cell": "m1s10_p25",
+    "net": 6236.49,
+    "dd": -217.04,
+    "trades": 88
+   },
+   {
+    "cell": "m1s25_p25",
+    "net": 6249.87,
+    "dd": -216.83,
+    "trades": 88
+   },
+   {
+    "cell": "m2s10_p25",
+    "net": 6188.63,
+    "dd": -217.67,
+    "trades": 101
+   },
+   {
+    "cell": "m2s25_p25",
+    "net": 6203.68,
+    "dd": -217.42,
+    "trades": 101
+   }
+  ],
+  "ten_y": [
+   {
+    "cell": "m1s10_p25",
+    "tag": "b47_bf_nfm1s10_p25",
+    "net": 23407.7,
+    "delta": 305.52,
+    "era": {
+     "pre": 10663,
+     "post": 12744
+    },
+    "worstDD": -938.5,
+    "trades": 3673
+   },
+   {
+    "cell": "m2s25_p25",
+    "tag": "b47_bf_nfm2s25_p25",
+    "net": 24233.19,
+    "delta": 1131.17,
+    "era": {
+     "pre": 10810,
+     "post": 13423
+    },
+    "worstDD": -938.5,
+    "trades": 4328
+   }
+  ],
+  "monster_check_m2s25": {
+   "better_chunks": "36/70 (+1905.27)",
+   "worse_chunks": "34 (-774.26)",
+   "top1_share": "22.5%",
+   "top3_share": "49.1%",
+   "years_better": "8/11 (2024 -201.5 worst)",
+   "avg_friend_trade": "+0.81/trade over ~1400 friend entries - NOT monster-lumpy"
+  },
+  "bake_bar_m2s25_p25": {
+   "official_no_harm": "PASS (+16.11 net, dd -217.42 BETTER)",
+   "ten_y_better": "PASS (+1131.17)",
+   "era_both": "PASS (pre +343 / post +788)",
+   "worstDD": "PASS (-938.5 EXACT)",
+   "tests": "PASS (130)",
+   "hindsight": "PASS (trailing window causal, prev-day VIX)",
+   "sensitivity": "PASS (saare 4 ladder cells official-positive, dono 10y-tested cells 10y-positive)"
+  },
+  "bake_48": "m2s25_p25 selected (strongest 10y, sab rules pass)"
  }
 }
