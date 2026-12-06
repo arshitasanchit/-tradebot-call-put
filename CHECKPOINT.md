@@ -5560,3 +5560,27 @@ User order: "reroll ilaaj two wheels". Cell-B ka bacha hua bridge poora execute 
 - **LIVE-PROOF probe**: `be_lock_trig=-50` → official MASSIVE change (102t +2,895 / 48% win) → code path kaam karta hai; zero-firing genuine hai.
 - **WHEEL-1 ROOT CAUSE**: current engine me koi trade +2% peak ke baad entry ke niche girta hi nahi — exit-stack (TP/time-stop/deep-stop) be-lock ka kaam pehle se karti hai. **Round-trip-into-breach seekh (exp173/197b era) = OLD-BASELINE ARTIFACT** — #33 ENTRY-WATER + #49 + #50 bakes ne structurally cure kar diya (May-bleed artifact seekh ka bhai).
 - **Dono near-miss cells ab terminally closed WITH positive proof.** be_lock/put_may_sz OVs repo me inert pade hain — future baseline shift pe re-check hooks. NO BAKE (koi arm 5/5 cross nahi kar sakta bina fishing ke). Baseline: official 101t +6,203.68 EXACT; 10y +25,538.47 (BAKE #50); 130 tests; 50 bakes (49 active).
+
+
+---
+
+## BOOK CHAKRA — Book #1: Sinclair, Volatility Trading (2nd ed) — ROUND 1 (2026-12-07)
+
+**Rule first**: AGENTS.md 2b upgraded to BOOK CHAKRA (user-ratified): zero-page-miss,
+page-map artifact per book, har page ki seekh apply, fail → ILAAJ TWO WHEELS.
+
+**Library**: books.zip (50 PDFs, 1.16GB) Drive-import complete (RESTORE #5).
+
+**Book #1 progress**: 298-page full-text extract; deep-read Ch1-4 complete + Ch5 core +
+Ch8 Kelly core (85 pages deep, rest scan-level, 0 omitted).
+Page-map: `harness/data/book1_sinclair/book1_sinclair_pagemap.json` (b1-b4 batches + merged).
+
+**Top seekhs (engine-relevant)**: vol-premium vs VIX table (flips NEGATIVE at VIX>50);
+overnight = tail-carrier (kurtosis 2-17x intraday); f=edge/variance sizing; full-Kelly
+1/3 halve-chance; estimator-spread signal; 200DMA vol-regime 21.6/12.1 split;
+hedge-frequency tax 2-20%; term-structure overreaction (PENDING-EXTERNAL).
+
+**Apply queue**: 5 QUEUED experiments + 1 PENDING-EXTERNAL (in page-map JSON).
+
+**Status**: BOOK-CHAKRA-OPEN (Book #1 continue: Ch6-7, Ch9-15 deep-read pending).
+Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 bakes.
