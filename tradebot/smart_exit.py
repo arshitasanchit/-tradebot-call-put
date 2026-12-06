@@ -30,6 +30,7 @@ class SmartExitConfig(ConfluenceConfig):
     pocket_l3_block: bool = True
     pocket_breadth_block: bool = True
     pocket_breadth_band: tuple = (0.5, 0.65)
+    pocket_breadth_negmin: float = 0.0
     dead_zone_vap: float = 0.0
     high_vol_range_pct: float = 0.0
     round_dist_atr: float = 0.0
@@ -214,7 +215,8 @@ class SmartExitStrategy(ConfluenceStrategy):
             if self.config.pocket_l3_block and vd and l3 < -15:
                 return None
             if (self.config.pocket_breadth_block and vd
-                    and self.config.pocket_breadth_band[0] <= bp < self.config.pocket_breadth_band[1]):
+                    and self.config.pocket_breadth_band[0] <= bp < self.config.pocket_breadth_band[1]
+                    and (self.breadth_neg_frac or 0.0) >= self.config.pocket_breadth_negmin):
                 return None
         if (self.config.entry_vol_dead_zone and self.config.entry_gap_dip_zone
                 and self._entry_toxic_block(bars)):

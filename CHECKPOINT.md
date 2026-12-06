@@ -5264,3 +5264,20 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **VERDICT: ab bhi formal NO BAKE (1 marginal era fail), par ab 4/5 rules pass — waiver case pehle se strong (+418 vs +248, dd same vs dd worse). Boss ka call: BAKE #47 = pocket_breadth_band (0.5, 0.55) default.**
 
 **Files**: tradebot/smart_exit.py (band param, default-inert), harness/data/exp296b_pocket_band_bridge.json (NEW).
+
+
+---
+
+## exp296c — BRIDGE-LOOP EXHAUSTION: era-fail ka re-bridge, cause-ka-cause tak  [2026-12-06]
+
+**User order**: fail ke baad fail ka reason + re-bridge, till no bridge possible.
+
+**Run 1 (quantization discovery)**: band125 (0.5-0.525) = bandLo EXACT identical; band175 (0.525-0.55) = nobreadth identical. bp QUANTIZED hai (12 sectors, 1/12 steps) — 0.5 = 6/12, 0.5833 = 7/12. Band anatomy discrete: bp=0.5 blocking +418 value, bp=0.5833 blocking -169. Finer band structurally IMPOSSIBLE.
+
+**Run 2 (neg_frac condition bridge)**: RB-neg33 (bp=0.5 block sirf jab neg_frac >= 1/3): +22,918.07 = bandLo se worse (-120), dd worse. Split forensics: high-neg blocks +298 value, low-neg blocks +120 value — DONO positive. Neg-conditioning bridge DEAD (koi split better nahi ho sakta).
+
+**BRIDGE LOOP COMPLETE**: fail-dd FIXED (worstDD same), fail-era DEAD END (post -66 = 0.5%, 9 chunks me spread, quantized signal pe koi aur structural bridge nahi). Live-jawab already milega: live me breadth-leg OFF (causal proof).
+
+**FINAL: bandLo (0.5-0.55) = 4/5 rules pass, 1 marginal era fail. BAKE #47 waiver boss ka decision. Baseline UNTOUCHED.**
+
+**Files**: tradebot/smart_exit.py (negmin param, default-inert), harness/data/exp296c_bridge_loop_end.json (NEW).
