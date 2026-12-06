@@ -381,8 +381,9 @@
   {
    "exp": "exp220",
    "title": "— SENTIMENT UNLOCK (aakhri data-NA gap, exp187 ke 3rd button): CNN Fear&Greed fe",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "sentiment F&G — bridge: F&G extreme (>=80/<=20) din-conditional entry-gate bounded"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed: sizing-family 19x + sentiment-weak (exp194) se naya bridge-form illegal; data-axis case complete",
+   "last_swing": "exp297d ILAAJ swing #7 (F&G extreme day-gate, prev-day causal): fear-block(<=20/25) = -4030 CATASTROPHIC (crisis-harvester 8th confirm - fear days = puts gold); greed-block(>=75/80) = EXACT no-op (0 official cells). Sentiment axis dead 2nd-gen confirm (exp194 ke baad)."
   },
   {
    "exp": "exp221",
@@ -860,5 +861,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d ILAAJ CHAKRA started: AGENTS.md section-8 rule baked; swing#6 exp259 bp-axis dono-direction fail (official) -> PENDING-EXTERNAL"
+ "last_swing": "exp297d ILAAJ swing #7 closed: exp220 F&G fear-block catastrophic / greed no-op -> CLOSED-WITH-PROOF (crisis-harvester 8th confirm)"
 }

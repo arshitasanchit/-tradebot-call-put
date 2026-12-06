@@ -202,5 +202,18 @@
    },
    "verdict": "bp-axis no-separator for MS (dono directions), 130 tests + EXACT_msbp/msbp2 identical"
   }
+ },
+ "swing7": {
+  "exp220_fng": {
+   "cells": {
+    "greed80": 0.0,
+    "greed75": 0.0,
+    "fear20": -4030.04,
+    "fear25": -4030.04,
+    "both": -4030.04
+   },
+   "verdict": "fear-block catastrophic (crisis-harvester 8th), greed no-op; sentiment CLOSED-WITH-PROOF",
+   "surgery": "FNG_EXT_HI/LO OVs + prev-day FNG loader (causal bisect), EXACT_fng identical, 130 tests"
+  }
  }
 }

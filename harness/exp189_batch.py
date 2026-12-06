@@ -324,6 +324,22 @@ MS_NOFALL = bool(OV.get("ms_nofall", False))
 # exp292/296d seekh: breadth-mid = bounce-priority days, wahan retrace-fail; gate = bp >= MS_BPMIN (inert 0=off)
 MS_BPMIN = float(OV.get("ms_bpmin", 0.0))
 MS_BPMAX = float(OV.get("ms_bpmax", 0.0))
+# exp297d ILAAJ P1 (exp220 bridge): F&G extreme day-gate - prev-day FNG >= hi (greed) / <= lo (fear) block (inert 0=off)
+FNG_EXT_HI = float(OV.get("fng_ext_hi", 0.0))
+FNG_EXT_LO = float(OV.get("fng_ext_lo", 0.0))
+_FNG = {}
+_FNG_D = []
+if FNG_EXT_HI > 0.0 or FNG_EXT_LO > 0.0:
+    _fngp = os.path.join(%(repo)r, "harness/data/cnn_fng_daily.json")
+    if os.path.exists(_fngp):
+        _FNG = json.load(open(_fngp))
+        _FNG_D = sorted(_FNG.keys())
+def _fng_prev(dy):
+    import bisect as _fb
+    _fi = _fb.bisect_left(_FNG_D, dy)
+    if _fi <= 0:
+        return None
+    return _FNG[_FNG_D[_fi - 1]]
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -1295,6 +1311,11 @@ for bar in bars:
                 _fann = _fomc_ann_utc(dy)
                 if (_fann - _ftd(minutes=FOMC_PRE_MIN)) <= ts < (_fann + _ftd(minutes=FOMC_POST_MIN)):
                     _rej(ts, "fomc")
+                    continue
+            if (FNG_EXT_HI > 0.0 or FNG_EXT_LO > 0.0) and _FNG:
+                _fv = _fng_prev(dy)
+                if _fv is not None and ((FNG_EXT_HI > 0.0 and _fv >= FNG_EXT_HI) or (FNG_EXT_LO > 0.0 and _fv <= FNG_EXT_LO)):
+                    _rej(ts, "fng")
                     continue
             if GEX_BLOCK in ("short", "long") and GEX_REGIME:
                 _pgx = GEX_REGIME["fn"](dy)

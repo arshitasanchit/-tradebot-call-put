@@ -5422,3 +5422,8 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 - Surgery: MS_BPMIN/MS_BPMAX OV (inert), EXACT_msbp/msbp2 identical, 130 tests.
 - Cells: bpmin 0.5/0.6/0.7 = −233/−176/−174 (high-bp WORSE); bpmax 0.4/0.5/0.6 = −28 flat. bp-axis no-separator for MS.
 - ILAAJ loop: ilaaj-1 fail → cause (trend-days pe retrace chase) → ilaaj-2 (inverse) fail → cause-ka-cause: MS problem bp-separable nahi (297c era-decay consistent) → cell PENDING-EXTERNAL (IV/OI pricing).
+
+### exp297d swing #7 — ILAAJ CHAKRA: exp220 F&G extreme day-gate [2026-12-07]
+- Surgery: FNG_EXT_HI/LO OVs + prev-day FNG loader (causal bisect, repo csv). EXACT_fng identical, 130 tests.
+- Cells: fear-block ≤20/≤25 = **−4,030 CATASTROPHIC** (fear days = engine puts gold — CRISIS-HARVESTER 8th confirm); greed-block ≥75/≥80 = EXACT no-op (0 cells).
+- ILAAJ loop: fear-side fail → cause-ka-cause (designed-edge anti-selection, exp215/216/221/222 family) → greed-side no-cell. Sentiment axis 2nd-gen CLOSED-WITH-PROOF. exp220 → CLOSED (cause-closed, naya bridge-form illegal: sizing 19x + sentiment-weak).
