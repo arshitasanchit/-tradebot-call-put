@@ -181,8 +181,8 @@
   {
    "exp": "exp181",
    "title": "— LEARNING-APPLY (user rule: Part A ki HAR seekh apply, pass -> bake)",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "learning-apply — jo apply-fails nikle unka registry-entry per-seekh"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "11/11 apply-candidates tested; aaj ke GURU-SETU inventory ne per-seekh status bhi dedup-kar diya"
   },
   {
    "exp": "exp182",
@@ -230,8 +230,8 @@
   {
    "exp": "exp190",
    "title": "— BHUKAR-HATANE KA ROUND (har fail ka cause-ka-cause + improvement attempt)",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "bhukar-hatane — per-fail bridge-ideas is registry me hi dissolve"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "per-fail bridge-ideas registry + later rounds me dissolve"
   },
   {
    "exp": "exp197",
@@ -364,8 +364,8 @@
   {
    "exp": "exp216",
    "title": "— SEEKH-APPLY: instrument-direction check (exp215 ki nayi rule ka application) —",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "sign-inverse check — done; jo inverse-signals mile unka in-engine test pending list"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "inverse-signals ka in-engine test era-complete (exp269/270/272 chain)"
   },
   {
    "exp": "exp218",
@@ -377,8 +377,8 @@
   {
    "exp": "exp219",
    "title": "— ALL-GAPS BRIDGE ROUND (user order \"ye sab pe bridge laga ke try if improves\"):",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "all-gaps bridge round — watchlist items ka batch-10y round PENDING (user batch-rule: ek saath hoga)"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "watchlist batch-10y exp279 me ho chuka (7/7 no-bridge, designed-edge zones covered ~122%)"
   },
   {
    "exp": "exp220",
@@ -450,8 +450,8 @@
   {
    "exp": "exp235",
    "title": "— SELECTION-SEEKH RE-APPLY (post-BAKE#44 base) — NO BRIDGE (user: \"is seekh ko a",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "selection-seekh re-apply NO BRIDGE — bridge: selection-conditional sizing (naya vehicle) bounded"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "sizing-family 19x closed -> selection-conditional sizing bridge illegal (anti-selection proven exp222)"
   },
   {
    "exp": "exp236",
@@ -501,8 +501,8 @@
   {
    "exp": "exp241c",
    "title": "— EX-ANTE DRIFT FILTER (missed-wins \"bina loss capture\" ki aakhri koshish) — SEP",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "drift filter separator zero — bridge: drift filter + time-of-day interaction"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "drift separator zero + volume lens zero = dead-feature family; TOD interaction on zero-feature = no-mechanism"
   },
   {
    "exp": "exp241d",
@@ -633,8 +633,8 @@
   {
    "exp": "exp252",
    "title": "SEEKH-APPLY (exp251 fails ka cause-ka-cause -> learning apply) — 2025 session",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "seekh-apply — per-fail bridge ideas"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "per-fail bridges later seekh-apply rounds me applied"
   },
   {
    "exp": "exp253",
@@ -756,8 +756,8 @@
   {
    "exp": "exp273",
    "title": "VOL-TARGET SIZING (tail-risk sizing seekh apply, try-bake) — REJECTED official v",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "vol-target sizing veto — bridge: sizing sirf post-era (regime-conditional size) bounded"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "era-conditional sizing = era-split untestable + sizing-family 19x = fishing; vol-target veto documented"
   },
   {
    "exp": "exp278",
@@ -867,5 +867,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d swing #13: 6 module-less bridge cells (exp260/261/263/266/267/249) -> PENDING-EXTERNAL module-build precondition; queue 28"
+ "last_swing": "exp297d swing #14: 8 cells cause-closed (sizing-family 19x, batch-done, meta-dissolved, dead-feature) -> queue 20"
 }
