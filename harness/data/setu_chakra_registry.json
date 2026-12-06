@@ -892,11 +892,18 @@
       "status": "CLOSED-WITH-PROOF",
       "next_bridge": "path-effect = equity->sizing echo on SAME trades (added=0 everywhere; 4 hooks in risk.py: affordability, risk-cap, dd-mult, streak). Identity EXACT: #49 +1,093.83 + mayblock -519.67 = +574.16. May-block vs pre-#49 base actually +574.16 BETTER - #49 already harvested that bleed, second gate redundant. Echo sign unpredictable ex-ante -> only measurable, not harvestable. PAPER-FORENSIC != ENGINE-NET 5th confirm.",
       "last_swing": "exp297f: 2 ledgers + mechanism proof + chunk71 multiset edge-case resolved"
+    },
+    {
+      "exp": "exp297g",
+      "title": "ILAAJ TWO WHEELS on exp297f displacement -> BAKE #50 (al_hot: after-loss 1.75x on VIX>=30 near-peak days) - 5/5 GATE PASS",
+      "status": "BAKED",
+      "next_bridge": "BAKED - cause-chain: echo amplifier = after_loss_mult 1.5 -> dose peak 1.75 -> EXACT-break -> VIX>=30 gate -> era-post drag -> dd-from-peak 0.5pct rebound-gate. 10y +211.45, era dono-better, dd better, EXACT identical",
+      "last_swing": "exp297g: 2 wheels, 6 cause-turns, 3 bridges, BAKE #50"
     }
   ],
   "counts": {
     "total_no_bake_rounds": 140,
-    "baked_this_chakra": 4
+    "baked_this_chakra": 5
   },
-  "last_swing": "exp297f displacement-mining: path-effect = equity->sizing echo PROVEN, ledgers staged"
+  "last_swing": "exp297g ILAAJ TWO WHEELS -> BAKE #50 (al_hot VIX>=30 dd-gated after-loss boost)"
 }

@@ -2,8 +2,8 @@
   "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
   "last_exp": 297,
   "next_exp": 297,
-  "last_round_name": "exp297f DISPLACEMENT-MINING: path-effects ke saare kone pakde - #49 ledger (direct +719.77 / path +374.06 = +1,093.83) + May-block-only ledger (direct +308.50 / path -828.17 = -519.67), identity EXACT; MECHANISM PROVEN: path-effect = equity->sizing echo on SAME trades (risk.py 4 hooks), added=0 => no replacement trades; May-block vs pre-#49 base +574.16 BETTER (exp297e correction); chunk71 multiset edge resolved. NO BAKE (measurement round).",
-  "last_round_commit": "exp297f-displacement-ledger",
+  "last_round_name": "exp297g ILAAJ TWO WHEELS on exp297f displacement -> BAKE #50: al_hot_mult=1.75 al_hot_vix=30 al_hot_ddmax=0.5 defaults flipped, 5/5 GATE (EXACT identical / 10y +211.45 / era dono-better / dd -938.13 / 130 tests + monster-check zero-leakage)",
+  "last_round_commit": "exp297g-bake50-alhot",
   "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
   "official_baseline": {
     "net": 6203.68,
@@ -23,7 +23,7 @@
   "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
   "data_status": "repo+10y",
   "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
-  "next_action": "In-engine ZERO open. 50 PENDING-EXTERNAL gated: 10y OI/IV chain history (NA free), pelosi House-parse (user-signal), overnight SPY 5m, live breadth feed, content re-reads, module-build preconditions. Path-effect seekh = measurement-only (echo unpredictable ex-ante).",
+  "next_action": "In-engine ZERO open. 50 PENDING-EXTERNAL gated (OI/IV chain history, pelosi user-signal, overnight SPY 5m, breadth feed, content re-reads, module preconditions). BAKE #50 disable switch: al_hot_mult=0.0.",
   "pending_user": "exp188 report dekho; bolo agla kya kare — external-factor divergence deep-dive, watchlist batch, ya live-prep",
   "concept_watchlist_10y": {
     "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -105,11 +105,11 @@
   "official_baseline_note": "official UNTOUCHED 22t +5,731.07/77.3%/-17.19 (0 wm-triggers, EXACT pre+post bake)",
   "ten_year_base": {
     "trades": 4322,
-    "net": 25327.02,
-    "era_pre": 11600.47,
-    "era_post": 13726.55,
-    "worstDD": -938.5,
-    "tag": "b48_sanity_th02 (BAKE #49 default; pre-#49 base = base10_b48 +24,233.19)"
+    "net": 25538.47,
+    "era_pre": 11810.0,
+    "era_post": 13729.0,
+    "worstDD": -938.13,
+    "tag": "alhotdd05 (BAKE #50 al_hot 1.75 x VIX30 x dd0.5)"
   },
   "observe_list": [
     {
@@ -135,5 +135,8 @@
     }
   ],
   "resume_point_name": "LOLIPOP POINT",
-  "resume_note": "SEEKH-CHAKRA yahan se continue hoga (user-named LOLIPOP POINT, exp282 ke baad). Batch-3: (A) OI yfinance retry (US-hours 14:30-21:00 UTC, SPY option-chain = naya data-axis), (B) cycle-timing gate quantification, (C) blocked waits: LOG_tail originals (older-chat-backup), official_stack.py reconcile. exp282 state: stack 10/10 LOO-validated, worker bug fixed, baseline untouched."
+  "resume_note": "SEEKH-CHAKRA yahan se continue hoga (user-named LOLIPOP POINT, exp282 ke baad). Batch-3: (A) OI yfinance retry (US-hours 14:30-21:00 UTC, SPY option-chain = naya data-axis), (B) cycle-timing gate quantification, (C) blocked waits: LOG_tail originals (older-chat-backup), official_stack.py reconcile. exp282 state: stack 10/10 LOO-validated, worker bug fixed, baseline untouched.",
+  "bakes_total": 50,
+  "bakes_active": 49,
+  "max_dd_note": "BAKE #50 (exp297g): after-loss size mult 1.75x fires only on prev-VIX>=30 days AND balance within 0.5pct of equity-peak (rebound-regime gate). Official EXACT unchanged +6,203.68 (condition never fires there). 10y +25,538.47 (+211.45). Disable switch: OV al_hot_mult=0.0. Predecessor BAKE #49 sanity gate unchanged."
 }

@@ -5516,3 +5516,20 @@ Path-effects (displacement) ko har kone se pakda — difflib trade-log alignment
 - **SEEKH (5th confirm)**: PAPER-FORENSIC ≠ ENGINE-NET — May-PUT paper direct ~+1,168 tha, engine me direct +308.50 aur path-echo −828.17 ne swallow kar diya.
 - **exp297e CORRECTION**: May-block "−519.67 worse" #49-baseline ke against tha; pre-#49 base pe May-block akela **+574.16 BETTER**. Contradiction nahi — OVERLAP: #49 ne wahi May-bleed tail already harvest kar liya, doosra gate redundant.
 - NO BAKE (pure measurement round, worker untouched). Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02; 130 tests; 49 bakes (48 active).
+
+## exp297g — ILAAJ TWO WHEELS on exp297f displacement → **BAKE #50** — round-close
+
+User order: "is experiment pe ilaaj two wheels shuru karo." Dono wheels ghumaye — 6 cause-turns, 3 bridges, **BAKE #50** (harness/data/exp297g_bake50_alhot.json):
+
+**WHEEL-1 (CAUSE)**: exp297f ka "echo unpredictable" fail → cause: baseline me echo sirf 2 hooks se flow karta hai (`_affordability` + `after_loss_mult=1.5`; dd-size/risk-cap/consec OFF) → cause²: `after_loss_mult` echo ka AMPLIFIER hai → flat dose-ladder: 1.0 −586 / 1.25 −393 / **1.75 +168** / 2.0 −143 → direct flip EXACT-break (+6,311) → **BRIDGE-1**: VIX-conditioned `al_hot_mult`/`al_hot_vix` surgery → v20/v25 official me fire → threshold-ladder: **v30 EXACT-safe** → v30×1.75 4/5 (era-post −18.55, single flip 2026-11-23 put −19.21) → cause⁵: continuation-crash me boost double-down karta hai → **BRIDGE-2**: `al_hot_ddmax` (sirf equity-peak ke 0.5% andar = rebound-regime) → **dd0.5 pe 2026-11 flip exclude, 2021-01-29 put +173.61 retain.**
+
+**WHEEL-2 (SEEKH)**: echo-damp → INVERTED seekh (damp hurts, amplifier = P&L-DNA); echo flips DISCRETE hain (1.6 = no-op proof, 1.7/1.75/1.8 identical = flip-plateau); direction-split reject (post-drag PUT-side par put-only aur kharab, call-only +3.51 fishing) → **asli separator REGIME hai, side nahi**: crisis-rebound (COVID 2020-04/05/10, GameStop 2021-01) = harvest; grind-crash (2022, 2025-04, 2026-11) = chhod do.
+
+**BAKE #50 (5/5 GATE PASS)**: defaults flip `al_hot_mult=1.75, al_hot_vix=30.0, al_hot_ddmax=0.5`; disable switch `OV al_hot_mult=0.0`:
+- Official EXACT **IDENTICAL** 101t +6,203.68 / 59.4% / dd −217.42 (condition official window me kabhi fire nahi hota — post-flip re-verified)
+- 10y **+25,538.47 = +211.45 BETTER** (4,322t same, +0.83%)
+- Era **dono-better**: pre +209.53 / post +2.42 (imaandari note: dd0.3/0.7 neighbors era-post fail; net/dd/pre poore family me robust +144..+211)
+- worstDD **−938.13 better** (vs −938.50)
+- 130 tests + monster-check: 10/120 chunks changed, removed=0/added=0 (pure same-trade size-echo), ledger sums EXACT zero-leakage, negatives all micro (sum −4.78), positives +216.23, chunk-dd 4↑/115=/1↓
+
+**Baseline (BAKE #50 ke baad)**: official 101t +6,203.68 / 59.4% / dd −217.42 (EXACT); 10y default **+25,538.47** (tag alhotdd05); 130 tests; **50 bakes (49 active)**.
