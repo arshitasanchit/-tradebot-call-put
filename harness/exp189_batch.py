@@ -265,7 +265,7 @@ M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
 POCKET_VIXMIN = float(OV.get("pocket_vix_min", 0.0))
 POCKET_VIXMAX = float(OV.get("pocket_vix_max", 20.0))  # BAKE #47: calm-gate for hi-band
 _M15_VIX = {"fn": None}
-if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0 or MODULE_VIXPCTL > 0.0:
+if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0 or MODULE_VIXPCTL > 0.0 or PUT_NOLOW_VIXMAX > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
     if os.path.exists(_vpath):
         import bisect as _vbis
@@ -413,6 +413,7 @@ _cur_bs_bridge = {"bs": None}
 # K bars me fresh session-low na bana de wo theta-bleed hai -> early exit. Default-off = EXACT-safe.
 PUT_NOLOW_EXIT = bool(OV.get("put_nolow_exit", False))
 PUT_NOLOW_BARS = int(OV.get("put_nolow_bars", 6))
+PUT_NOLOW_VIXMAX = float(OV.get("put_nolow_vixmax", 0.0))
 
 CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
 # exp211 BRIDGE: 12 same-sign sub-threshold book-signals composite (nature211 proof
@@ -1007,7 +1008,12 @@ for bar in bars:
             reason = s.should_exit(pos, window, q.premium)
         if not reason and PUT_NOLOW_EXIT and open_side == "put" and _pos_pre_lo is not None \
                 and bar_i - _pos_open_i >= PUT_NOLOW_BARS and _pos_minlo >= _pos_pre_lo:
-            reason = "put_nolow"
+            _nl_ok = True
+            if PUT_NOLOW_VIXMAX > 0.0:
+                _pvx = _M15_VIX["fn"](dy) if _M15_VIX.get("fn") else None
+                _nl_ok = _pvx is not None and _pvx <= PUT_NOLOW_VIXMAX
+            if _nl_ok:
+                reason = "put_nolow"
         if not reason and entry_rsilo:
             _upnl = (q.premium - pos.entry_premium) * 100.0 * pos.qty
             if RSILO_SL is not None and _upnl <= -RSILO_SL:

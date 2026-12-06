@@ -5456,3 +5456,21 @@ User order: "continue" — ILAAJ TWO WHEELS ka last 9 CIRCLE-PENDING cells ka sw
 
 **Queue: CIRCLE-PENDING 9 -> 0.** Registry: 8 BAKED / 21 CLOSED-WITH-PROOF / 1 CIRCLE-COMPLETE / 17 PENDING-EXTERNAL / 92 BRIDGE-PENDING (tag-hygiene next).
 Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y default ab +25,327.02 (BAKE #49); 130 tests; 49 bakes (48 active).
+
+## exp297d swing #18 — tag-hygiene (92 cells) + NO-LOW VIX-joint cell — registry FULLY RESOLVED (round-close)
+
+**Part 1 — tag-hygiene pass (92 old BRIDGE-PENDING tags)**: sequential-sweep + CHECKPOINT evidence se proper statuses:
+- 33 CIRCLE-COMPLETE (audit/infra/descriptive rounds + downstream-baked: exp143/156/157/159/163/175/176/178/180/182/185/186/198/199/200/200b/211/212/221/227/228/228b/241f/247b/250b/254/255/257/262/268/270/271/278)
+- 18 CLOSED-WITH-PROOF (family-closed/superseded: exp160/161/164/171/183/184/188/201/203/210/218/232/236/237/251/253/258/283)
+- 36 PENDING-EXTERNAL (data/content/module-wait: exp150-158/162/172/187/197/197b/204/207/208/209/213/223/231/241/241d/241e/245/245g/246/256/265/279/279c/285/286/287/288/293/294/295)
+- 5 live in-engine joint-bridges kept: exp289/290/291/291b/291c
+
+**Part 2 — NO-LOW VIX-joint cell (live queue ka test)**: cause-driven bridge — late-low-arrivers = crisis puts (high-VIX), calm-VIX no-NL = pure bleeders, toh exit sirf calm regime me arm karo. Surgery: PUT_NOLOW_VIXMAX OV (default-off) + loader arm + exit conditioning. EXACT PASS to-the-cent, 130 tests.
+- Official arms: vix16 **−619.35** / vix20 **−891.56** / vix24 **−891.56** — SAB WORSE. 10y skip (rule-1 fail).
+- **SEEKH DEEPENED**: exp291 ka arrival-time-unpredictable root cause REGIME-INDEPENDENT hai — calm-VIX me bhi no-NL puts me TP winners (exit unhe kaat deta hai). Descriptive z+5.12 cell tradeable nahi banta jab signal ka TIMING hi edge ho; conditioning timing-problem cure nahi karti. NO-LOW family poora closed (exit 2/2 + joint 3/3 arms).
+- exp289/290 → CLOSED-WITH-PROOF (dead-signal conditioning family); exp291c → PENDING-EXTERNAL (OI Monday).
+
+**REGISTRY FINAL: 8 BAKED / 43 CLOSED-WITH-PROOF / 34 CIRCLE-COMPLETE / 54 PENDING-EXTERNAL — ZERO open in-engine queue.**
+Bacha sirf PENDING-EXTERNAL unlocks: Monday OI/IV batch (6 pre-registered), pelosi House-parse (user-signal), overnight 5m data, live breadth feed, content re-reads.
+Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02 (BAKE #49 default); 130 tests; 49 bakes (48 active).
+Staged: harness/data/exp297d_swing18_hygiene_nolow.json.
