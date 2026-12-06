@@ -5111,3 +5111,15 @@ Kya test hua: exp289 ka exact mirror - new session HIGH momentum-continuation CA
 Kyu: intraday mean-reversion high pe strong hai (profit-taking + up-drift exhaustion), low pe mild continuation - dono premium level pe theta floor ke niche/negative.
 Seekh (FIXED): "NAYA HIGH = ULTANNE KA SIGNAL (0/11 yrs calls continuation) - naya low = halka continuation. Intraday: girega to thoda aur girega, ubhrega to wapas girega. Engine ka lateup_block isi ka 10y-proof."
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp290_call_mirror.json (script harness/exp290_call_mirror.py)
+
+## exp291 - NO-LOW SURGERY (user: exp289/290 seekh se engine improve karo)
+
+Kya test hua: seekh (new-low = down-continuation, new-high = reversal) ko engine me lagane ki koshish.
+- AUDIT (engine held-trades n=790): put x new-low-during-hold n=256 +22,974 z+5.12 win59% (dono era 2.94/4.42) vs put x noNL n=414 -3,348 win23%. Crisis-harvester ka purest form: put ka paisa sirf tab jab hold me NAYA SESSION LOW aata hai; clean puts theta-bleed (win 23%).
+- SURGERY: worker me OV keys put_nolow_exit (default FALSE) + put_nolow_bars - put jo pehle K bars me fresh low na banaye use early-exit. EXACT verify PASS 70t +6,187.57 to-the-cent.
+- 60d ARMS: K4 +5,128.93 (-1,058.64) | K6 +5,322.22 (-865.35) | K9 +5,967.55 (-220.02) | K12 +6,035.89 (-151.68). SAB WORSE, monotone no-op ki taraf.
+- ROOT CAUSE (K=6 split): triggered puts me late-low-arrivers n=31 pnl +3,952 (WINNERS jinka low der se aata hai - exit inko maarta hai) vs truly-no-low n=414 pnl -3,348 (bleeders). K bars pe dono alag NAHI ho sakte -> exit net value-destroy.
+Kyu: audit cell descriptive tha (kya hua), tradeable exit nahi (kya karna chahiye). New-low ka ARRIVAL TIME unpredictable - continuation der se aata hai.
+Seekh (FIXED): "PUT KA PAISA NAYE LOW ME HAI - PAR LOW KA AANA-TIME PREDICTABLE NAHI. Bleeder vs late-crisis pehle K bars me alag nahi hote; early-exit winners ko maarta hai. Descriptive z+5.12 cell bhi tradeable edge nahi banta jab signal ka TIMING hi edge ho."
++ Worker change default-off rakha gaya (EXACT-safe, disable = default) - future conditional forms ke liye documented.
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp291_nolow_audit.json + exp291_nolow_surgery.json

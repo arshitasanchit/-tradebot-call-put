@@ -365,6 +365,12 @@ BS_TP_BRIDGE_TH = float(OV.get("bs_tp_bridge_th", 1.0))
 BS_TP_BRIDGE_TP = float(OV.get("bs_tp_bridge_tp", 15.0))
 _cur_bs_bridge = {"bs": None}
 
+# exp291 PUT NO-LOW EXIT: seekh (new-low = down-continuation, new-high = reversal) -> audit: put x
+# new-low-during-hold n=256 +22,974 z+5.12 win59, put x noNL n=414 -3,348 win23. Rule: put jo pehle
+# K bars me fresh session-low na bana de wo theta-bleed hai -> early exit. Default-off = EXACT-safe.
+PUT_NOLOW_EXIT = bool(OV.get("put_nolow_exit", False))
+PUT_NOLOW_BARS = int(OV.get("put_nolow_bars", 6))
+
 CRUSH_MULT = float(OV.get("iv_crush_mult", 1.0))
 # exp211 BRIDGE: 12 same-sign sub-threshold book-signals composite (nature211 proof
 # score<=-2 both-era -1.4bps, score>=+2 both-era +1.0bps). Default-off.
@@ -666,6 +672,12 @@ entries_on_bs = 0
 entries_on_vix = 0
 entries_on_brkdn = 0
 lock_until = -1
+_day_lo = None
+_day_lo_prev = None
+_pos_contract = None
+_pos_pre_lo = None
+_pos_minlo = None
+_pos_open_i = -1
 bar_i = 0
 peak, equity, max_dd = START_BAL, START_BAL, 0.0
 for bar in bars:
@@ -693,6 +705,9 @@ for bar in bars:
         _ms_day_count = 0
         _rf_hi = None
         _rf_lo = None
+        _day_lo = None
+    _day_lo_prev = _day_lo
+    _day_lo = bar.low if _day_lo is None else min(_day_lo, bar.low)
     window.append(bar)
     j_in_day += 1
     if PUT_RANGEFLOOR > 0.0 or SANITY_BLOCK:
@@ -878,6 +893,13 @@ for bar in bars:
     pos = broker.open_position()
     if pos:
         q = broker.get_option_premium(pos.contract)
+        if pos.contract != _pos_contract:
+            _pos_contract = pos.contract
+            _pos_pre_lo = _day_lo_prev
+            _pos_minlo = bar.low
+            _pos_open_i = bar_i
+        else:
+            _pos_minlo = bar.low if _pos_minlo is None else min(_pos_minlo, bar.low)
         reason = None
         if entry_m15 and _m15_lvl is not None:
             _m_dir, _m_tgt, _m_sl = _m15_lvl
@@ -909,6 +931,9 @@ for bar in bars:
             reason = "ms_to"
         if not reason:
             reason = s.should_exit(pos, window, q.premium)
+        if not reason and PUT_NOLOW_EXIT and open_side == "put" and _pos_pre_lo is not None \
+                and bar_i - _pos_open_i >= PUT_NOLOW_BARS and _pos_minlo >= _pos_pre_lo:
+            reason = "put_nolow"
         if not reason and entry_rsilo:
             _upnl = (q.premium - pos.entry_premium) * 100.0 * pos.qty
             if RSILO_SL is not None and _upnl <= -RSILO_SL:
