@@ -103,32 +103,32 @@
   {
    "exp": "exp165",
    "title": "— 2ND-ORDER NATURE STUDY (combos) + scan165 tag-scan (round-close)",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "2nd-order combos — combo-space me bache cells bounded sweep (pre-registered)"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "combo-space sweep harness-side; engine-cell form module-build precondition"
   },
   {
    "exp": "exp166",
    "title": "— gap_dn × compress CONDITIONAL block screen test (round-close)",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "gap_dn x compress conditional — fail; bridge: compress-definition variant (ATR vs range percentile)"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "compress-definition variant (ATR vs range) harness-study; in-engine cell = module-build precondition"
   },
   {
    "exp": "exp167",
    "title": "— 3 naye books (1202 videos) se 2 naye tinkas: NR7-squeeze + trailing-exit (roun",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "NR7-squeeze + trailing-exit tinkas — in-engine screens pending thai; NR7 entry-gate screen"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "NR7 entry-gate module-build precondition"
   },
   {
    "exp": "exp168",
    "title": "— Book #12 Theta Gainers (option-selling) — TOD filter test (round-close)",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "Theta Gainers TOD filter — TOD cells me jo best tha uska era-split bridge"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "TOD era-split bridge harness-side structure; module-build precondition"
   },
   {
    "exp": "exp169",
    "title": "— REPO TRY (5 GitHub repos, book-rule) — Kelly + circuit-breaker screens (round-",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "Kelly/circuit-breaker screens — Kelly fraction cap bridge on R-multiple distribution (bounded)"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Kelly-cap = sizing-family 19x -> illegal bridge-form (boost catastrophic proven exp222 B2)"
   },
   {
    "exp": "exp170",
@@ -867,5 +867,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d swing #14: 8 cells cause-closed (sizing-family 19x, batch-done, meta-dissolved, dead-feature) -> queue 20"
+ "last_swing": "exp297d swing #15: 5 cells ek saath (exp169 sizing-illegal closed; 165/166/167/168 module-build pending) -> P1 khatam, queue 15"
 }
