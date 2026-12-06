@@ -5123,3 +5123,12 @@ Kyu: audit cell descriptive tha (kya hua), tradeable exit nahi (kya karna chahiy
 Seekh (FIXED): "PUT KA PAISA NAYE LOW ME HAI - PAR LOW KA AANA-TIME PREDICTABLE NAHI. Bleeder vs late-crisis pehle K bars me alag nahi hote; early-exit winners ko maarta hai. Descriptive z+5.12 cell bhi tradeable edge nahi banta jab signal ka TIMING hi edge ho."
 + Worker change default-off rakha gaya (EXACT-safe, disable = default) - future conditional forms ke liye documented.
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp291_nolow_audit.json + exp291_nolow_surgery.json
+
+## exp291b - NO-LOW BRIDGE-2 (user: exp291 se improve nikal sakta hai?)
+
+Kya test hua: cause-ka-cause bridge - bleeder vs late-crisis ko K pe 'put losing hai?' se alag karne ki koshish (conditional no-low exit: exit sirf jab no-low AND spot K pe entry se upar = put losing).
+- RESULT: SAVED NEGATIVE: K6 -268.2 | K9 -292.5 | K12 -328.5 (proxy 10y premium-%). Exited trades exit -417.8 vs same-trades-hold -149.5 - ye puts HOLD pe RECOVER karte hain.
+- ROOT CAUSE-2: no-low + losing-at-K = mean-reversion-positive condition (market hover, bounce aata hai) - dead-area bounce seekh ka put-side mirror. Exit loss LOCK karta hai.
+- Dono bridges ab dead: unconditional (in-engine 60d -152..-1,058) + conditional (proxy -268..-328, mechanism clear).
+Seekh (FIXED): "NO-LOW PUT KA NUKSAN THETA KA SLOW BLEED HAI JISE KOI EXIT-TIMING NAHI KAT SAKTI - early exit ya to late-winners kaata hai (unconditional) ya recover-hone-wale losses lock karta hai (conditional). Put-side improvement ka rasta EXIT nahi, ENTRY-CONTEXT hai (kaunse dino me put lena hi nahi) - aur wo already bookscore/dd-layers me covered hai."
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp291_nolow_bridge2.json
