@@ -468,8 +468,9 @@
   {
    "exp": "exp238",
    "title": "— BAKE-FAIL BRIDGE (rule-4 veto ka trail-route) — BRIDGE DEAD (structural 2-poin",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "trail-route structural — bridge: trail sirf winners pe (after +X gate) — bounded 2-cell"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed (trail already profit-gated)",
+   "last_swing": "exp297d ILAAJ swing #11 (exp238 trail-winners-only): bridge-form ENGINE ME PEHLE SE HAI - SmartExit trail_arm_pct gate (line 819): trail sirf tab arm hota hai jab peak >= entry_premium*(1+arm%) = winners-only by construction. Naya surgery redundant -> cause-closed."
   },
   {
    "exp": "exp239",
@@ -864,5 +865,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d swing #10: exp214 VIX-chg = VIX_SPIKE duplicate -> cause-closed without redundant surgery; queue 37"
+ "last_swing": "exp297d swing #11: exp238 trail-winners-only = built-in trail_arm_pct gate -> cause-closed; queue 36"
 }
