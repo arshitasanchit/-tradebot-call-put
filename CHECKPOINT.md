@@ -5503,3 +5503,16 @@ Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02; 
 - **SEEKH**: zoom-out graph ka asli improvement-vector = tail-protection — aur wo BAKE #49 (sanity gate) me already mil chuka. Graph pe bacha hua bleed path-effects me hai, ex-ante handle nahi.
 Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02; 130 tests; 49 bakes (48 active).
 Staged: harness/data/exp297e_zoomout.json.
+
+## exp297f — DISPLACEMENT-MINING (user order: "path-effects ke andar chhupa hai, har kona chhupke pakdo") — round-close
+
+Path-effects (displacement) ko har kone se pakda — difflib trade-log alignment se do ledgers + mechanism code-level PROVEN (harness/data/exp297f_displacement_ledger.json):
+- **#49 FULL-120 ledger** (b48_base_tlog vs b48_sanity_tlog): 5 affected chunks, direct +719.77 / **path +374.06** = delta +1,093.83. Har chunk me **added=0** — koi replacement trade NAHI. Biggest echo: chunk 2022-02-07 — blocked put +59.80 (winner) ke baad 2022-02-23 put −617.60 → +105.88 flip.
+- **May-block-ONLY ledger** (b48_sanity_tlog vs b48_putblock_tlog): 18 affected chunks, direct +308.50 / **path −828.17** = delta −519.67. Sabse bada echo: chunk 2023-04-11 (−793.38 path, 6 same-key trades shift).
+- **IDENTITY EXACT**: #49 (+1,093.83) + May-block (−519.67) = +574.16 = measured base→putblock. Zero leakage — displacement accounting poora band ho gaya.
+- **MECHANISM PROVEN (code)**: tradebot/risk.py `AdaptiveRiskManager.position_size(premium, balance)` me 4 equity-path hooks — `_affordability` (balance-based qty cap), `planned_risk_cap_pct` (balance-based risk cap), `drawdown_size_mult` (equity-peak dd scale), `streak/after-loss mults` (history). Ek trade block → balance trajectory shift → SAME trades ki qty badalti hai. Signature: chunk62 pnl ratios 1.064/1.085/1.064 = clean size-scale echo.
+- **Chunk-71 edge-case RESOLVED**: difflib 1-removed vs ts-SET none → duplicate (ts,side) keys; Counter multiset se pakda: 2022-12-01 call ×1 (sanity-blocked −7.43).
+- **SEEKH (nayi)**: PATH-EFFECT = EQUITY→SIZING ECHO — displacement second-order sizing feedback hai, trade-pool effect nahi. Echo ka sign ex-ante unpredictable (winner-block → +735 echo, loser-block → −375 echo) → sirf MEASURE ho sakta hai, HARVEST nahi.
+- **SEEKH (5th confirm)**: PAPER-FORENSIC ≠ ENGINE-NET — May-PUT paper direct ~+1,168 tha, engine me direct +308.50 aur path-echo −828.17 ne swallow kar diya.
+- **exp297e CORRECTION**: May-block "−519.67 worse" #49-baseline ke against tha; pre-#49 base pe May-block akela **+574.16 BETTER**. Contradiction nahi — OVERLAP: #49 ne wahi May-bleed tail already harvest kar liya, doosra gate redundant.
+- NO BAKE (pure measurement round, worker untouched). Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02; 130 tests; 49 bakes (48 active).
