@@ -265,7 +265,7 @@ M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
 POCKET_VIXMIN = float(OV.get("pocket_vix_min", 0.0))
 POCKET_VIXMAX = float(OV.get("pocket_vix_max", 20.0))  # BAKE #47: calm-gate for hi-band
 _M15_VIX = {"fn": None}
-if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0:
+if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0 or MODULE_VIXPCTL > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
     if os.path.exists(_vpath):
         import bisect as _vbis
@@ -292,6 +292,15 @@ if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0
                 return None
             return _vvals[_i - 1]
         _M15_VIX = {"fn": _prev_vix}
+        def _vix_pctl_ok(dy, pctl):
+            _pi = _vbis.bisect_left(_vdates, dy)
+            if _pi < 60:
+                return False
+            _pvwin = sorted(_vvals[max(0, _pi - 252):_pi])
+            _pvx = _prev_vix(dy)
+            if _pvx is None:
+                return False
+            return _pvx <= _pvwin[int(pctl / 100.0 * (len(_pvwin) - 1))]
 # exp265 sweep->MSS->0.71-fib entry + negative-fib deep-TP module (exp259/264 survivors).
 # Sweep of confirmed K-pivot -> MSS close beyond sweep-candle extreme -> pending limit at 0.71 retrace
 # -> fill on touch; SL = sweep extreme, TP = leg-origin + ms_tp legs beyond (deep-tail target).
@@ -305,6 +314,9 @@ MS_FILL_TO = int(OV.get("ms_fill_to", 40))
 MS_HOLD = int(OV.get("ms_hold", 200))
 MS_MAX = int(OV.get("ms_max", 3))
 MS_SIDE = str(OV.get("ms_side", "both"))
+# exp297c seekh-reuse: BAKE #48 adaptive calm-gate (generation-2) MS module pe -
+# module entries sirf jab prev-day VIX trailing-252d pctl ke niche (inert 0=off)
+MODULE_VIXPCTL = float(OV.get("module_vixpctl", 0.0))
 # sanity = day-range gate (wild/broken day).
 SANITY_BLOCK = bool(OV.get("sanity_block", False))
 SANITY_TH = float(OV.get("sanity_th", 0.03))
@@ -1080,7 +1092,7 @@ for bar in bars:
             _pd = _ms_pend["d"]
             if (_pd == "bull" and bar.close < _ms_pend["sl"]) or (_pd == "bear" and bar.close > _ms_pend["sl"]) or bar_i - _ms_pend["arm"] > MS_FILL_TO * 4:
                 _ms_pend = None
-            elif _ms_day_count < MS_MAX and j_in_day >= 3 and risk.can_enter() and not (COOLDOWN and bar_i <= lock_until):
+            elif _ms_day_count < MS_MAX and j_in_day >= 3 and risk.can_enter() and not (COOLDOWN and bar_i <= lock_until) and (MODULE_VIXPCTL <= 0.0 or _vix_pctl_ok(dy, MODULE_VIXPCTL)):
                 _fill = False
                 if _pd == "bull" and bar.low <= _ms_pend["e"] and bar.low > _ms_pend["sl"]:
                     _fill = True
