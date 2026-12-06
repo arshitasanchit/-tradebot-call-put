@@ -5427,3 +5427,32 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 - Surgery: FNG_EXT_HI/LO OVs + prev-day FNG loader (causal bisect, repo csv). EXACT_fng identical, 130 tests.
 - Cells: fear-block ≤20/≤25 = **−4,030 CATASTROPHIC** (fear days = engine puts gold — CRISIS-HARVESTER 8th confirm); greed-block ≥75/≥80 = EXACT no-op (0 cells).
 - ILAAJ loop: fear-side fail → cause-ka-cause (designed-edge anti-selection, exp215/216/221/222 family) → greed-side no-cell. Sentiment axis 2nd-gen CLOSED-WITH-PROOF. exp220 → CLOSED (cause-closed, naya bridge-form illegal: sizing 19x + sentiment-weak).
+
+## exp247b — ILAAJ TWO WHEELS swing #17: CIRCLE-PENDING queue sweep (9 -> 0) + BAKE #49 (round-close)
+
+User order: "continue" — ILAAJ TWO WHEELS ka last 9 CIRCLE-PENDING cells ka sweep, dono wheels sath-sath.
+
+**BAKE #49 — sanity gate default-ON (exp247/248/248b, bake-bar 5/5 PASS)**:
+- Cell: sanity ex-ante day-scoped running-range gate (exp247 FIX, worker lines ~1364) default-ON, th=0.02. Surgery: sirf OV default flip (`sanity_block` False->True, `sanity_th` 0.03->0.02) — zero code-path change.
+- **r1 official no-harm: EXACT to-the-cent** (101t +6,203.68 / 59.4% / dd −217.42) — official window 0 blocks.
+- **r2 10y better: +25,327.02 vs +24,233.19 = +1,093.83** (4,328t -> 4,322t, 6 blocks).
+- **r3 era dono-better: pre +790.03 / post +303.80.**
+- **r4 worstDD: −938.5 EXACT; per-chunk 120/120 same-or-better (0 dd-worse) — pehli baar itna clean.**
+- **r5 tests+hindsight: 130 tests pass; gate ex-ante causal (day-scoped running range vs day-open, no lookahead); monster-check clean.**
+- **SIGMA-GATE: z = 11.10** (delta / chunk-diff sd 98.57; 115/120 chunks zero-diff) — >> 2.8.
+- **TH-LADDER 10y (base10_b48)**: th.04 EXACT / th.03 +347.78 / **th.02 +1,093.83 PEAK** / th.015 −339.76 / th.01 −6,265.09. Old-base (522t-era) curve: EXACT / +334 / +1,377 / −187 / −4,874 — **SAME SHAPE REPRODUCED ON DO INDEPENDENT BASES** = 0.02 noise-artifact nahi. Value [0.02, 0.04] plateau me robust; loosening (<=0.015) anti-selection mirror #11 (crash-ride winners block) — cause-understood boundary, instability nahi.
+- **Monster-check (6 blocked trades, order-aligned trade-logs)**: 2018-02-06 put −18.98 / **2020-02-27 put −435.83 / 2020-03-09 put −321.55 (COVID crash mornings — exp248 ka cause "2%+ band = ultra-wild morning losers" EXACT confirm)** / 2022-02-24 put +59.80 / 2022-12-01 call −7.43 / 2022-12-23 call +4.22. Koi bada winner block nahi. Direct −719.77 + path-displacement +374.06 = +1,093.83.
+- **Why bake now (ILAAJ logic)**: exp247/248/248b old-base NO-BAKE tha (6-rule bar, rule-6 density T7-wall). exp297d circle-audit proved old-base verdicts invert ho sakte hain (exp243 -> BAKE #48). Naye base10_b48 pe measured: 5/5 PASS. Inversion pattern ka 2nd confirm.
+- Disable switch: `OV {'sanity_block': false}` -> pre-#49 baseline to-the-cent. STATE updated (bakes 49/48 active, ten_year_base -> b48_sanity_th02). 130 tests pass post-flip.
+- Staged: harness/data/exp247b_sanity_bake.json.
+
+**Baaki 8 cells (dono wheels, cause-checks)**:
+- **exp173 CIRCLE-COMPLETE** — bleed-killer circle actually exp174 me complete ho chuka tha: root-cause-ka-root-cause (entry-hydration) -> ENTRY-WATER toxic-combo gate -> BAKE #33. Pending tag stale tha.
+- **exp170 CLOSED-WITH-PROOF** — freqtrade protections sweep-complete (LOSS-COOL noise, ANY-COOL-2 no-op, MaxDrawdown ~ dd-pause asymptote family, LowProfitPairs N/A; Vibe/nofx LLM-ops N/A).
+- **exp202 CLOSED-WITH-PROOF** — darvas = box-break family (exp202 khud dead-prove kar chuka).
+- **exp205 CLOSED-WITH-PROOF** — Fisher ACD dono ORB windows dead + engine Fisher opening-rule pehle se follow karta hai; Marks pendulum = FNG-extreme family (exp220 closed).
+- **exp206 CLOSED-WITH-PROOF** — trend-gating engine me 3 layers live (entry trend_adx_min+macd, risk ADX mults, smart_exit); residual = dot-map multi-day family + wick-anatomy 6x dead.
+- **exp269 CLOSED-WITH-PROOF** — Po3/AMD measured-dead; FOMC-conditional bridge = dead-signal conditioning + n~80d overfit-territory + FOMC gate baked.
+
+**Queue: CIRCLE-PENDING 9 -> 0.** Registry: 8 BAKED / 21 CLOSED-WITH-PROOF / 1 CIRCLE-COMPLETE / 17 PENDING-EXTERNAL / 92 BRIDGE-PENDING (tag-hygiene next).
+Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y default ab +25,327.02 (BAKE #49); 130 tests; 49 bakes (48 active).

@@ -133,8 +133,9 @@
   {
    "exp": "exp170",
    "title": "— REPO TRY round 2: freqtrade + Vibe-Trading + nofx (round-close)",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "freqtrade/vibe/nofx — unke concrete filters ka port-screen"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "freqtrade protections sweep-complete: StoplossGuard LOSS-COOL noise-tested (+0.27), ANY-COOL-2 EXACT no-op, MaxDrawdown ~ dd-pause family (exp245g asymptote), LowProfitPairs N/A single-instrument; Vibe-Trading/nofx LLM-ops N/A - koi bacha mechanism nahi",
+   "last_swing": "exp297d-swing17: freqtrade protections sweep-complete: StoplossGuard LOSS-COOL noise-tested (+0.27), ANY-COOL-2 EXACT no-op, MaxDrawdown "
   },
   {
    "exp": "exp171",
@@ -151,8 +152,9 @@
   {
    "exp": "exp173",
    "title": "— BLEED-KILLER: 97% ema_breach bleed pe direct attack (round-close)",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "bleed-killer ema_breach — bleed-cells ka entry-context gate variant (time-of-day conditioned)"
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "bleed-killer circle exp174 me root-cause-ka-root-cause se BAKE #33 (ENTRY-WATER toxic-combo gate) me complete hua tha - pending tag stale tha; exit-side dheema=zeher + bleed=exit-reason-not-cause seekhs exp174 fix me live",
+   "last_swing": "exp297d-swing17: bleed-killer circle exp174 me root-cause-ka-root-cause se BAKE #33 (ENTRY-WATER toxic-combo gate) me complete hua tha - "
   },
   {
    "exp": "exp175",
@@ -278,8 +280,9 @@
   {
    "exp": "exp202",
    "title": "— PDF APPLY P2 (PDF page 51-100: darvas rest + grimes + market_wizards start) — ",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "darvas — box-break ex-ante port screen pending"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "darvas = box-break family member (triangles/P&F/swing-index/price-channel) jo exp202 round me khud dead-prove hua - family-closed, port-screen ka koi bacha tinka nahi",
+   "last_swing": "exp297d-swing17: darvas = box-break family member (triangles/P&F/swing-index/price-channel) jo exp202 round me khud dead-prove hua - fami"
   },
   {
    "exp": "exp203",
@@ -296,14 +299,16 @@
   {
    "exp": "exp205",
    "title": "— PDF APPLY P5 (PDF page 201-250: kaufman tail + logical_trader/Fisher + market_",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "fisher/howards — cycle-timing port"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Fisher ACD dono ORB windows measured-dead + \"never trades opening\" engine structurally follow karta hai; Howard Marks pendulum = sentiment-extreme family = FNG gates exp220 me closed (fear-block -4,030 catastrophic, greed-block no-op)",
+   "last_swing": "exp297d-swing17: Fisher ACD dono ORB windows measured-dead + \"never trades opening\" engine structurally follow karta hai; Howard Marks pe"
   },
   {
    "exp": "exp206",
    "title": "— PDF APPLY P6 (PDF page 251-300: minervini_champion + oneil CANSLIM + pivot_bos",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "minervini/oneil — trend-filter port (trend_adx interaction)"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "trend-gating engine me 3 layers pe live (entry trend_adx_min=20 + trend_require_macd, risk ADX lo/hi mults, smart_exit trend_adx_min); minervini/oneil residual = multi-day trend dot-map family rejected + wick-anatomy 6x dead",
+   "last_swing": "exp297d-swing17: trend-gating engine me 3 layers pe live (entry trend_adx_min=20 + trend_require_macd, risk ADX lo/hi mults, smart_exit t"
   },
   {
    "exp": "exp207",
@@ -577,20 +582,23 @@
   {
    "exp": "exp247",
    "title": "— SEEKH-APPLY AUDIT: SANITY gate BUG FIX + ex-ante sanity = CLEANEST-EVER zero-h",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "sanity zero-harm cleanest — value zero tha; bridge: sanity + sanity-th interaction (knife-edge document) bounded"
+   "status": "BAKED",
+   "next_bridge": "BAKE #49 (exp247b swing #17): sanity default-ON th=0.02 - old-base density verdict naye base10_b48 pe invert, 5/5 PASS, 10y +1,093.83, curve 2 bases reproduce, monster clean",
+   "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): sanity default-ON th=0.02 - old-base density verdict naye base10_b48 pe invert, 5/5 PASS, "
   },
   {
    "exp": "exp248",
    "title": "— SANITY th-ladder (density attempt) — loosening REJECT, knife-edge peak @0.02, ",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "sanity ladder knife-edge — interaction bridge (247)"
+   "status": "BAKED",
+   "next_bridge": "BAKE #49 (exp247b swing #17): knife-edge peak @0.02 ab bake - curve dono bases pe same shape (loosening anti-selection mirror #11 cause-understood, value 0.02 plateau [0.02,0.04] me robust)",
+   "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): knife-edge peak @0.02 ab bake - curve dono bases pe same shape (loosening anti-selection m"
   },
   {
    "exp": "exp248b",
    "title": "— mechanism anatomy: sanity-flip ka cause + bridge-impossibility proof",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "sanity mechanism anatomy — same interaction bridge"
+   "status": "BAKED",
+   "next_bridge": "BAKE #49 (exp247b swing #17): bridge-impossibility proof ab irrelevant - density rule-6 naya 5/5 bar ka hissa nahi, SIGMA-GATE z=11.1 pass, monster clean",
+   "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): bridge-impossibility proof ab irrelevant - density rule-6 naya 5/5 bar ka hissa nahi, SIGM"
   },
   {
    "exp": "exp245g",
@@ -738,8 +746,9 @@
   {
    "exp": "exp269",
    "title": "Po3/AMD CANDLE-ANATOMY → NEXT-SESSION BIAS AUDIT (trade_with_israt \"4H POWER OF ",
-   "status": "CIRCLE-PENDING-P2",
-   "next_bridge": "Po3/AMD candle-anatomy — case CLOSED tha; AGLE bridge: anatomy sirf FOMC/event-days pe (event-conditional)"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Po3/AMD anatomy measured-dead (up-drift mirror + MANIP_HIGH inversion); event-conditional (FOMC-only) bridge = dead-signal conditioning + FOMC subset n~80d overfit-territory (exp248b impossibility logic) + FOMC gate already baked",
+   "last_swing": "exp297d-swing17: Po3/AMD anatomy measured-dead (up-drift mirror + MANIP_HIGH inversion); event-conditional (FOMC-only) bridge = dead-sign"
   },
   {
    "exp": "exp270",

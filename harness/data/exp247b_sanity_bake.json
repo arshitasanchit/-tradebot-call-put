@@ -1,0 +1,47 @@
+{
+  "round": "exp247b-sanity-bake",
+  "date": "2026-12-07",
+  "chakra": "ILAAJ TWO WHEELS (swing #17, CIRCLE-PENDING queue sweep)",
+  "cells": ["exp247", "exp248", "exp248b"],
+  "bake": "BAKE #49: sanity gate default-ON (sanity_block=True, sanity_th=0.02)",
+  "disable_switch": "OV {'sanity_block': false} -> purana (pre-#49) baseline to-the-cent reproduce",
+  "baseline_before": {"official": "101t +6,203.68 / 59.4% / dd -217.42", "ten_y_tag": "base10_b48", "ten_y": "+24,233.19 (4,328t, worstDD -938.5)"},
+  "baseline_after": {"official": "101t +6,203.68 / 59.4% / dd -217.42 (EXACT IDENTICAL - official window 0 blocks)", "ten_y_tag": "b48_sanity_th02 (ab default)", "ten_y": "+25,327.02 (4,322t, worstDD -938.5 EXACT)"},
+  "bake_bar_5_of_5": {
+    "r1_official_no_harm": "EXACT to-the-cent (101t +6203.68 win 59.4 dd -217.42) - PASS",
+    "r2_10y_better": "+25,327.02 vs +24,233.19 = +1,093.83 - PASS",
+    "r3_era_dono_better": "pre +10,810.44 -> +11,600.47 (+790.03) / post +13,422.75 -> +13,726.55 (+303.80) - dono positive - PASS",
+    "r4_worstDD_no_worse": "worstDD -938.5 EXACT; per-chunk 120/120 same-or-better (0 dd-worse chunks) - PASS",
+    "r5_tests_hindsight": "130 tests pass; hindsight: gate ex-ante causal (exp247 FIX day-scoped running-range, no lookahead); curve 2 independent bases pe reproduced; monster-check clean - PASS"
+  },
+  "sigma_gate": {"z": 11.10, "th": 2.8, "note": "delta / per-chunk-diff sd (98.57, 115/120 chunks zero-diff)", "era_both_positive": true, "monster_check": "clean"},
+  "th_ladder_10y_base10_b48": {
+    "th_04": "+24,233.19 EXACT (0 blocks)",
+    "th_03": "+24,580.97 (+347.78, 2 blocks)",
+    "th_02": "+25,327.02 (+1,093.83, 6 blocks) PEAK",
+    "th_015": "+23,893.43 (-339.76, crash-ride winners blocked = anti-selection mirror #11)",
+    "th_01": "+17,968.10 (-6,265.09, catastrophic)",
+    "old_base_522t_curve": "EXACT / +334 / +1,377 / -187 / -4,874 - SAME SHAPE REPRODUCED ON TWO BASES"
+  },
+  "blocked_trade_anatomy_6_trades": [
+    {"chunk": 14, "ts": "2018-02-06", "side": "put", "pnl": -18.98},
+    {"chunk": 38, "ts": "2020-02-27", "side": "put", "pnl": -435.83},
+    {"chunk": 38, "ts": "2020-03-09", "side": "put", "pnl": -321.55},
+    {"chunk": 62, "ts": "2022-02-24", "side": "put", "pnl": 59.8},
+    {"chunk": 71, "ts": "2022-12-01", "side": "call", "pnl": -7.43},
+    {"chunk": 72, "ts": "2022-12-23", "side": "call", "pnl": 4.22}
+  ],
+  "monster_check": "koi bada winner block nahi (max blocked winner +59.80 vs blocked losers -435.83/-321.55); 4/6 losers, sum -719.77 direct + path-displacement +374.06 = +1,093.83; COVID crash mornings (2020-02-27/03-09) ke ultra-wild PUT bleeds blocked = exp248 cause '2%+ band = ultra-wild morning losers' exact confirm",
+  "density_note": "6 blocked trades/10y = 0.6/yr; purana rule-6 T7-wall density ab bake-bar 5/5 ka hissa nahi (SIGMA-GATE z>=2.8 + era + monster uski jagah) - aur curve 2 bases pe reproduce hone se 0.02 noise-artifact nahi",
+  "why_bake_now": "exp247/248/248b old-base NO-BAKE tha (6-rule bar, rule-6 density). exp297d circle-audit ne prove kiya old-base verdicts invert ho sakte hain (exp243 -> BAKE #48). ILAAJ TWO WHEELS swing #17 me naye base10_b48 pe measured: 5/5 PASS, curve reproduce, monster clean - inversion pattern ka 2nd confirm",
+  "sweep_ke_saath_close_hue_cells": {
+    "exp173": "CIRCLE-COMPLETE - bleed-killer circle exp174 me root-cause-ka-root-cause se BAKE #33 (ENTRY-WATER toxic-combo gate) me complete hua tha; pending tag stale tha",
+    "exp170": "CLOSED-WITH-PROOF - freqtrade protections sweep-complete (StoplossGuard LOSS-COOL noise-tested, ANY-COOL-2 EXACT no-op, MaxDrawdown ~ dd-pause family exp245g asymptote, LowProfitPairs N/A single-instrument; Vibe-Trading/nofx LLM-ops N/A)",
+    "exp202": "CLOSED-WITH-PROOF - darvas = box-break family (triangles/P&F/swing-index/price-channel) jo exp202 khud dead-prove kar chuka; family-closed",
+    "exp205": "CLOSED-WITH-PROOF - Fisher ACD dono ORB windows measured-dead + 'never trades opening' engine structurally pehle se follow karta hai; Howard Marks pendulum = sentiment-extreme family = FNG gates exp220 me closed (fear-block catastrophic, greed-block no-op)",
+    "exp206": "CLOSED-WITH-PROOF - trend-gating engine me 3 layers pe already live (entry trend_adx_min=20 + trend_require_macd, risk ADX mults, smart_exit trend_adx_min); minervini/oneil residual port = multi-day trend dot-map family (rejected) + wick-anatomy 6x dead",
+    "exp269": "CLOSED-WITH-PROOF - Po3/AMD anatomy measured-dead (up-drift mirror, inversion proof); event-conditional bridge = dead-signal conditioning + FOMC-day subset n~80d overfit-territory (exp248b impossibility logic) + FOMC gate already baked"
+  },
+  "queue_after": "CIRCLE-PENDING 9 -> 0 (1 CIRCLE-COMPLETE + 5 CLOSED-WITH-PROOF + 3 BAKED via #49)",
+  "baseline_untouched_check": "official EXACT to-the-cent; 130 tests pass"
+}

@@ -343,8 +343,8 @@ def _fng_prev(dy):
         return None
     return _FNG[_FNG_D[_fi - 1]]
 # sanity = day-range gate (wild/broken day).
-SANITY_BLOCK = bool(OV.get("sanity_block", False))
-SANITY_TH = float(OV.get("sanity_th", 0.03))
+SANITY_BLOCK = bool(OV.get("sanity_block", True))
+SANITY_TH = float(OV.get("sanity_th", 0.02))
 # exp222 GEX: prev-day EOD net-GEX regime gate (Kaggle dudesurfin chain,
 # VOL-GEX 2016-2023). Causal: day EOD value known next open. Uncovered days
 # (pre-2016/post-2023) = SKIP (None-pattern, exp221 rule).
