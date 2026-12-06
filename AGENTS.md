@@ -108,13 +108,25 @@ tests → re-baseline → **4y chunk-audit (step 9, FIXED: 10 chunks x 2-month,
 5-parallel `harness/chunk_run.py`, pass = 6/10+ chunks positive)**.
 Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stack.py`.
 
-## 2b. BOOK PROTOCOL (koi bhi book aaye — MANDATORY)
+## 2b. BOOK CHAKRA (koi bhi book aaye — MANDATORY; USER RATIFIED 2026-12-07, purane BOOK PROTOCOL ka full avatar)
 
-- PDF `books/` me → pypdf se full-text extract `===PAGE N===` markers ke saath
-- **HAR PAGE padho — PAGE-COVERAGE AUDIT CHECKPOINT.md me** (p1..last content map)
+- PDF `books/` (ya Drive-import) me → pypdf se full-text extract `===PAGE N===` markers ke saath
+- **HAR EK PAGE padho — ZERO-PAGE-MISS**: text, figure, diagram, graph, formula, table,
+  pattern, footnote — page me jo bhi hai (ink jitna) sab read + samjho. Ek bhi page/figure
+  reh gaya to book COMPLETE nahi hui.
+- **PAGE-MAP OUTPUT (har book ka)**: book khatam = ek page-map artifact (PDF, Drive par
+  upload bhi) jisme page-number-wise: kya tha, kya seekha, kaunsa formula/diagram, aur
+  us page ki seekh engine par kya bolegi.
+- **HAR PAGE KI SEEKH APPLY-KARO**: page se nikli seekh engine par test hogi — improvement
+  ya engine ki kami jo improve ho. **Apply FAIL hua to ILAAJ TWO WHEELS (8.1) shuru —
+  cause-ka-cause + seekh-deepen, dono wheels, jab tak page ki seekh apply hoke pass ho jaye
+  ya us page ka verdict PROVEN-NO-EDGE ho jaye (positive proof ke saath).**
 - Sirf book ke apne clean rules test karo (purani experiments beech me nahi)
 - Pehle family-map karo: covered family ho to REFERENCE-reject, sirf genuinely
   naya scan karo (scan13X.py, 60d + 4y chunks)
+- Book-by-book chalenge: ek book ka ZERO-PAGE-MISS + page-seekh-apply chakra complete
+  hoga tab agla. Page-map + apply-verdicts staged `harness/data/book_<n>_<slug>_pagemap.json`
+  me durable (mid-round backup rule).
 
 ## 3. IMAANDARI RULES (kabhi nahi tootenge)
 
