@@ -5046,3 +5046,14 @@ Staged: exp283_deadarea_audit.json (harness/data/).
 - SEEKH UPGRADED (v2): 'Dead-area = bleed-zone for OUR-ENTRY-GEOMETRY, bounce-zone for MARKET (day-scale), AUR intraday-put-harvest-zone for OUR-PUTS.' Ek hi din teen roles khel sakta hai -- scale alag, instrument alag.
 - Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
 Staged: exp284_deadarea_side_gate.json (harness/data/).
+
+## exp285 - GIRI FORENSIC (user: jaha market giri hai 10y every minute, humne put nahi lagaya kyun, reasons pe attack, secret nikalo)
+
+Kya test hua: 10y SPY 5m (2508 din) har giri-day ka map + engine put-coverage + secret-hunt.
+- GIRI events: G05 (546 din) / G10 (286) / G20 (88) / GID intraday-dd (457) / GAPD (328). Hindsight naive put (open->close, 8x, theta 0.6): G05 avg +6.66 z+22, G20 avg +14.7 z+14.7, dono eras +. PAR ye hindsight hai (giri close pe pata chalta hai) - tradeable nahi.
+- SECRET HUNT (ex-ante, open pe known): gapUP fade put -1.01 z-2.34 | gapUP+VIX24 -1.27 | gapUP+f30down-confirm +0.36 z+0.65 | gapDOWN intraday put -1.34 z-2.39 (deep gap -2.60) | SAB DEAD (SIGMA-GATE fail). Giri ka payload OVERNIGHT me hota hai (P2 gap-down +6.9) jo ex-ante capture nahi ho sakta; intraday me bounce (up-drift mirror gap-level confirm).
+- ENGINE COVERAGE: giri days pe engine put pnl +27,123 vs naive put +3,637 = 7.5x BEAT (G10 7.0x, G20 7.7x). Engine ka intraday-swing harvest naive insurance-put se 7-8x zyada kaama hai same dino pe.
+- NO-PUT days: 129 giri din engine ne put nahi lagaya; unka hindsight P1 = +878 total (~88/saal) - ex-ante koi signal nahi jo unhe alag kare (streak/gap/VIX mix = baaki giri days jaisa hi).
+Kyu result aaya: giri-selection outcome pe hai (close ke baad pata), aur giri ka return overnight gap me rehta hai; intraday to bounce karta hai. Engine already is edge ka best form kaata hai (multiple short swings, no overnight theta).
+Seekh (FIXED): "GIRI KA PAISA OVERNIGHT ME HOTA HAI AUR GIRI KA PATA CLOSE PE MILTA HAI - dono ex-ante ke against. Ex-ante gap/VIX/streak/f30 kuch nahi bolte. ENGINE = NAIVE PUT SE 7.5x BEHATAR giri days pe." Put-overlay idea ke saare 3 forms ab proven-dead (exp283 overlay, exp284 block-gate, exp285 ex-ante secret).
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp285_giri_forensic.json
