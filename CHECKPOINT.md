@@ -5100,3 +5100,14 @@ Kya test hua: exp285 ka ulta - giri ka intezaar mat karo (hindsight), giri SHURU
 Kyu: edge real par patla (+0.79/trade) - PREMIUM FIXED-COST FLOOR ke andar; late-day ATM theta linear se zyada hota hai; engine ka crisis-harvest isi zone pe 72% overlap me baitha hai.
 Seekh (FIXED): "NEW-LOW = DIN KA BAKI HISSA DOWN-DRIFT (calls -1.8/trade dead) - direction sahi, par continuation-edge theta+RT cost floor ke niche; aur engine already 72% overlap me isi ko kaat rha hai. Momentum-continuation ka paisa reversal-harvest se CHHOTA hai."
 Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp289_reverse_put.json (script harness/exp289_reverse_put.py)
+
+## exp290 - CALL MIRROR (user: 'jaise put ke liye dekha shuru se, ab call ki jagah dekho')
+
+Kya test hua: exp289 ka exact mirror - new session HIGH momentum-continuation CALL, 6 arms + 2 put-controls, 10y 5m, 8x, theta prorated.
+- CALL arms SAB STRONGLY NEGATIVE: K1 new-high+0.5%: -1350.1 z-5.83 | K2 +1%: z-3.42 | K3 late13ET: z-5.76 | K4 retrigger: -3311.7 z-9.10 | K5 vol: z-4.54 | K6 accel: z-2.32. SIRF 0-1/11 saal positive.
+- CONTROLS (PUT on same high): P1 z-1.06 / P2 z+0.76 - fade-the-high premium me bhi dead (theta floor).
+- ASYMMETRY SEEKH: new-LOW ke baad mild DOWN-continuation (exp289: calls z-7.6, puts +0.09-0.79) vs new-HIGH ke baad STRONG DOWN-reversal (calls z-5.8 se -9.1). Market upar rip karta hai phir wapas bleed - ultanne ki aadat, rukne ki nahi.
+- ENGINE VALIDATION: ye seekh engine ke lateup_block (BAKE layer, LOO -4,887) ka market-level proof hai - engine pehle se is sach pe khada hai. Koi naya switch nahi, koi surgery nahi.
+Kyu: intraday mean-reversion high pe strong hai (profit-taking + up-drift exhaustion), low pe mild continuation - dono premium level pe theta floor ke niche/negative.
+Seekh (FIXED): "NAYA HIGH = ULTANNE KA SIGNAL (0/11 yrs calls continuation) - naya low = halka continuation. Intraday: girega to thoda aur girega, ubhrega to wapas girega. Engine ka lateup_block isi ka 10y-proof."
+Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 130 tests. Evidence: harness/data/exp290_call_mirror.json (script harness/exp290_call_mirror.py)
