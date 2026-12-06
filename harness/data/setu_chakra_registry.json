@@ -575,9 +575,9 @@
   {
    "exp": "exp246",
    "title": "— SEEKH-APPLY: PUT_RANGEFLOOR (dip-bottom guard) — REJECT, look-ahead artifact +",
-   "status": "PENDING-EXTERNAL",
-   "next_bridge": "PUT_RANGEFLOOR high-IV conditional - Monday OI/IV separator",
-   "last_swing": "exp297c batch-2 U4 cause-check: high-VIX rangefloor bridge PREDICT-FAIL by 3 proven seekhs - (1) ex-ante inversion: crash-gold (+61.67/t) aur bounce-bleed SAME ex-ante range-state (2-point satisfiability); (2) crisis-harvester: high-VIX = jahan puts JEETTE hain, wahan floor lagana = anti-selection; (3) VIX-poison family 7x: regime gates vol-expansion winners ko reject karte hain. Range/VIX separator mathematically impossible; sirf IV/OI (premium-level) de sakta hai."
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Monday OI/IV separator bridge MEASURED (swing #19, VIX-proxy conditional): put_rangefloor_vixmin surgery inert, official arms rf20xvix20/25 + rf30xvix25 sab -1,298 (dd -327); 10y rf20-vix25 +15,870.52 = -9,456.50 CATASTROPHIC - high-IV dip-floor apne hi crisis-ride PUT winners kaata = CRISIS-HARVESTER 10th confirm; separator exist karta hai par galat direction me",
+   "last_swing": "exp297d-swing19: VIX-conditional rangefloor measured-dead"
   },
   {
    "exp": "exp247",

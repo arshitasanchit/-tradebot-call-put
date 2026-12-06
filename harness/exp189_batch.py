@@ -231,6 +231,7 @@ BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
 FLATPUT_BLOCK = bool(OV.get("flatput_block", False))
 # exp246 seekh-apply: block PUT entry when entry close sits below X of day-range (dip-bottom fade guard); 0 = off
 PUT_RANGEFLOOR = float(OV.get("put_rangefloor", 0.0))
+PUT_RANGEFLOOR_VIXMIN = float(OV.get("put_rangefloor_vixmin", 0.0))
 # exp245g seekh-apply: green-churn capture - force one CALL entry in first H hours of day
 # when no signal and no CALL trade yet today (andha missed-green pocket, default-off)
 GREEN_CAP_H = float(OV.get("green_cap_hour", 0.0))
@@ -265,7 +266,7 @@ M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
 POCKET_VIXMIN = float(OV.get("pocket_vix_min", 0.0))
 POCKET_VIXMAX = float(OV.get("pocket_vix_max", 20.0))  # BAKE #47: calm-gate for hi-band
 _M15_VIX = {"fn": None}
-if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0 or MODULE_VIXPCTL > 0.0 or PUT_NOLOW_VIXMAX > 0.0:
+if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0 or MODULE_VIXPCTL > 0.0 or PUT_NOLOW_VIXMAX > 0.0 or PUT_RANGEFLOOR_VIXMIN > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
     if os.path.exists(_vpath):
         import bisect as _vbis
@@ -1297,7 +1298,8 @@ for bar in bars:
                     _rej(ts, "flatput")
                     entries_on_flatput += 1
                     continue
-            if PUT_RANGEFLOOR > 0.0 and dd == Direction.PUT and _rf_hi and _rf_hi > _rf_lo:
+            if PUT_RANGEFLOOR > 0.0 and dd == Direction.PUT and _rf_hi and _rf_hi > _rf_lo \
+                    and (PUT_RANGEFLOOR_VIXMIN <= 0.0 or (_M15_VIX.get("fn") and ((_M15_VIX["fn"](dy) or 0.0) >= PUT_RANGEFLOOR_VIXMIN))):
                 if (bar.close - _rf_lo) / (_rf_hi - _rf_lo) < PUT_RANGEFLOOR:
                     _rej(ts, "rangefloor")
                     entries_on_rangefloor += 1
