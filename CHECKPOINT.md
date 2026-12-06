@@ -5474,3 +5474,20 @@ Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y default ab +
 Bacha sirf PENDING-EXTERNAL unlocks: Monday OI/IV batch (6 pre-registered), pelosi House-parse (user-signal), overnight 5m data, live breadth feed, content re-reads.
 Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02 (BAKE #49 default); 130 tests; 49 bakes (48 active).
 Staged: harness/data/exp297d_swing18_hygiene_nolow.json.
+
+## exp297d swing #19 — PENDING-EXTERNAL finish-pass: IV(VIX-proxy) conditional cells MEASURED (round-close)
+
+User: "baki pending finish karo". Monday OI/IV batch ka jo hissa VIX-proxy (10y fred_vixcls.csv) se measure ho sakta tha, wo measure kiya. Naye inert surgeries (sab default-off, EXACT pass to-the-cent, 130 tests):
+- `put_rangefloor_vixmin` (exp246 bridge) + `tp15_vixmin/tp15_vix_tp` (exp197b bridge, bs_tp_bridge chain ke upar wrap).
+
+**exp246 IV-floor (high-IV conditional rangefloor)**: official arms rf20xvix20/25 + rf30xvix25 SAB −1,298 (dd −327, 1 high-VIX winner kata). 10y rf20-vix25: +15,870.52 = **−9,456.50 CATASTROPHIC** (pre −7,354) — high-IV dip-floor ne apne hi crisis-ride PUT winners kaate. **CRISIS-HARVESTER 10th confirm.** → CLOSED-WITH-PROOF.
+
+**exp197b IV-conditional TP15**: official no-op (bs≤1 bookscore-bridge #46 pehle se TP15 deta hai), 10y vix12 −1,570.98 / vix20=vix25 −1,752.46 SAB WORSE vs +25,327.02. High-IV me TP relax = winners round-trip into ema_breach (exp173 immediate-water seekh). Mechanism verified: vix12 ≠ vix20 (threshold-sensitive, contamination nahi). → CLOSED-WITH-PROOF.
+
+**exp197**: IV-conditional lever family 2/2 measured-dead (upar dono) → CLOSED-WITH-PROOF. Real OI axis (positioning) alag cheez hai — exp231/241/291c me wait.
+
+**exp162** (RSI-extreme high-IV): high-IV ENTRY-BLOCK family proof — fear-block −4,030 (exp220) + VIX-put-block −1,298 (exp215) + rangefloor-vix −9,456 (swing #19) teeno catastrophic → cause-closed no surgery. **CRISIS-HARVESTER 11th confirm (family-proof).**
+
+**Registry: 8 BAKED / 47 CLOSED-WITH-PROOF / 34 CIRCLE-COMPLETE / 50 PENDING-EXTERNAL.**
+Bacha 50 PENDING-EXTERNAL — sab genuinely gated: 10y OI/IV chain history (free source pe exist nahi karta; live-chain pipeline validated exp292), pelosi House-parse (~13k PDFs, user-signal), overnight SPY 5m (sandbox data NA), live breadth feed, content re-reads (naya material chahiye), module-build preconditions (har ek badi surgery + dead-family evidence ke against).
+Baseline: official EXACT 101t +6,203.68 / 59.4% / dd −217.42; 10y +25,327.02; 130 tests; 49 bakes (48 active).

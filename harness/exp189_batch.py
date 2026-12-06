@@ -266,7 +266,7 @@ M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
 POCKET_VIXMIN = float(OV.get("pocket_vix_min", 0.0))
 POCKET_VIXMAX = float(OV.get("pocket_vix_max", 20.0))  # BAKE #47: calm-gate for hi-band
 _M15_VIX = {"fn": None}
-if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0 or MODULE_VIXPCTL > 0.0 or PUT_NOLOW_VIXMAX > 0.0 or PUT_RANGEFLOOR_VIXMIN > 0.0:
+if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0 or BARSFRIEND_VIXMAX > 0.0 or BARSFRIEND_VIXPCTL > 0.0 or MODULE_VIXPCTL > 0.0 or PUT_NOLOW_VIXMAX > 0.0 or PUT_RANGEFLOOR_VIXMIN > 0.0 or TP15_VIXMIN > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))
     if os.path.exists(_vpath):
         import bisect as _vbis
@@ -407,6 +407,9 @@ CRUSH_BLOCK = bool(OV.get("iv_crush_block", False))
 BS_TP_BRIDGE = bool(OV.get("bs_tp_bridge", True))
 BS_TP_BRIDGE_TH = float(OV.get("bs_tp_bridge_th", 1.0))
 BS_TP_BRIDGE_TP = float(OV.get("bs_tp_bridge_tp", 15.0))
+# exp197b bridge: TP relax sirf high-IV (prev-day VIX >= th) regime me - winners wahan aage daudte hain
+TP15_VIXMIN = float(OV.get("tp15_vixmin", 0.0))
+TP15_VIX_TP = float(OV.get("tp15_vix_tp", 15.0))
 _cur_bs_bridge = {"bs": None}
 
 # exp291 PUT NO-LOW EXIT: seekh (new-low = down-continuation, new-high = reversal) -> audit: put x
@@ -640,6 +643,16 @@ if BS_TP_BRIDGE:
             broker.position.tp_pct_override = BS_TP_BRIDGE_TP
         return res
     broker.buy_option = _buy_bs_bridge
+if TP15_VIXMIN > 0.0:
+    _orig_buy15 = broker.buy_option
+    def _buy_tp15_vix(contract, qty, premium, direction=None):
+        res = _orig_buy15(contract, qty, premium, direction)
+        if res.filled and broker.position is not None:
+            _pv = _M15_VIX["fn"](dy) if _M15_VIX.get("fn") else None
+            if _pv is not None and _pv >= TP15_VIXMIN:
+                broker.position.tp_pct_override = TP15_VIX_TP
+        return res
+    broker.buy_option = _buy_tp15_vix
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
