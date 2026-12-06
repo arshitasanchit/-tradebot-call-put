@@ -4,7 +4,13 @@ Usage (repo root se):
     python harness/official_stack.py
 
 EXPECTED (SPY 60d 5m harness data par, exact):
-    official_stack: 25 trades net +5606.81 win% 72.0 dd -17.19 boosted 6
+    official_stack: 22 trades net +5731.07 win% 77.3 dd -17.19 boosted 5
+
+FROZEN-LEGACY VERIFIER (exp297c reconcile): ye verify84b/60d-era stack hai -
+authoritative verifier ab harness/exp189_batch.py run_local('EXACT', {}) hai
+(101t +6203.68 baseline, STATE.json dekho). Legacy numbers bakes se drift
+hue hain (boosted 5 = gamma_fri removal #36 + sizing bakes ka shared-default
+effect); upar wala ACTUAL current output hai - use fresh note karo.
 
 Agar ye print NAHI aaya to data ya stack galat hai — aage ke results par
 bharosa mat karo. (Data /tmp/spy_60d_5m.csv + /tmp/breadth_5m.json chahiye;

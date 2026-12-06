@@ -706,8 +706,8 @@
    "exp": "exp265",
    "title": "MSS-MODULE IN-ENGINE (exp259/264 survivors: sweep→MSS→0.71-fib entry + negative-",
    "status": "BRIDGE-PENDING",
-   "next_bridge": "IV/OI-aware MS pricing (Monday OI unlock - same axis as exp293/197b); MS 10y trade-level forensics (run_10y log_trades plumbing); 2017-11-03 SL-gap event anatomy",
-   "last_swing": "exp297c swing #4 (gen-2 seekh-reuse): adaptive-vixpctl + nofall bridges TESTED - improved (ms_only -2415 -> -28 official; 10y +76 nofall) par insufficient. Dose-response monotone negative (10y -308 pctl25 / -232 +nofall; official -28; isolated -27 no-friend). Monster-lumpy loser 2017-11-03 -259.91 (2 trades, 84% conc, nofall-immune = SL-gap premium-structure loss). exp265 old-base +1097 edge 12 intervening bakes me decay - no separator found."
+   "next_bridge": "PENDING-EXTERNAL: Monday OI/IV batch (TP-tight/SL-gap premium-structure pricing)",
+   "last_swing": "exp297c swing #4 (gen-2 seekh-reuse): adaptive-vixpctl + nofall bridges TESTED - improved (ms_only -2415 -> -28 official; 10y +76 nofall) par insufficient. Dose-response monotone negative (10y -308 pctl25 / -232 +nofall; official -28; isolated -27 no-friend). Monster-lumpy loser 2017-11-03 -259.91 (2 trades, 84% conc, nofall-immune = SL-gap premium-structure loss). exp265 old-base +1097 edge 12 intervening bakes me decay - no separator found. || swing#5 forensics (379 MS trades, run_10y log plumbing): side/gapup/hold separators SAB era-split fail; koi subset dono-era positive nahi; PURE MS PnL -158 vs chunk-delta -308 = aadha loss path-displacement; separators EXHAUSTED on available data."
   },
   {
    "exp": "exp266",
@@ -859,5 +859,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297c batch-2 complete: swing#4 MS-module (BRIDGE-PENDING IV/OI) + SEEKH-INVENTORY (261 lines) + U2/U4/U5 cause-checks documented"
+ "last_swing": "exp297c swing #5 closed: MS separators exhausted (era-split wall) -> PENDING-EXTERNAL (IV/OI)"
 }

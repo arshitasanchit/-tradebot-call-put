@@ -5390,3 +5390,19 @@ Baaki 131 rounds registry me apne bridge-idea ke saath.
 - Swing #4 (MS module gen-2) NO BAKE → BRIDGE-PENDING (IV/OI axis). SEEKH-INVENTORY built (261 lines classified). U2/U4/U5 cause-checks documented (FVG gate-bridge dead-on-cause = translation-floor; high-VIX rangefloor predict-fail by 3 seekhs = 2-point satisfiability; m15 conditioning premise-weak = era-robust module). Registry updated.
 - Chakra ka honest map ab: bakes ke liye eligible koi open family nahi bachi — sab ya CLOSED-WITH-PROOF (protection value) ya PENDING-EXTERNAL (Monday OI/IV unlock: exp197b/270/271 tp15ts18 separator, exp293 FOMC, exp294 pelosi, exp265 MS pricing, exp246 IV-floor, exp250b premium-vehicle).
 - Baseline UNTOUCHED: 101t +6,203.68 / 59.4% / −217.42; 10y base10_b48 +24,233.19; 130 tests; bakes 48 (47 active).
+
+### exp297c swing #5 — MS 10y TRADE-LEVEL FORENSICS (GURU-SETU continue) [2026-12-07]
+
+**Method**: `run_10y` me `log_trades`+`log_meta` OV plumbing (b48_ms_tlog, EXACT match 4,701t +23,925.46) → 379 MS-tagged trades ka poora anatomy — exp297a friend-playbook ka 10y-scale repeat.
+
+**HEADLINE DISCOVERY**: pure MS-trade PnL = **−157.97** (W165/L214, avg −0.417) vs chunk-delta −307.73 → **aadha "loss" PATH-DISPLACEMENT hai, MS-trade bleed nahi**. Official −28 displacement-noise (2nd confirm).
+
+**Separator hunt (saare tested, era-split standard pe)**:
+- **SIDE**: calls = post-era bleeder (pre +1.5 / post −297, avg −2.11); puts positive (avg +0.57) par pre −187 — era-imbalanced, bake-bar era-split FAIL
+- **GAPUP**: +345.85 par 388.5 = 2023 single-year monster, coverage 21/120 — monster, family nahi
+- **HOLD-BARS**: winners LONG holds (q2 avg +100, n=4) — TP-tight symptom, gate nahi
+- **YEAR**: MS pre-era mass −185.31 (n=199) = era-wide decay
+
+**VERDICT**: koi separator dono-eras positive nahi — side/gapup/hold/gate-space **exhausted on available data**. exp253 ka CHoCH-asymmetry seekh post-era me invert hua (decay-form). exp265 → **PENDING-EXTERNAL (Monday OI/IV: TP-tight/SL-gap premium-structure pricing)**.
+
+**Baseline UNTOUCHED**: 101t +6,203.68 / 10y +24,233.19; 130 tests. Staged: exp297c_ms_module_gen2.json (swing5 section). Housekeeping: official_stack.py FROZEN-LEGACY reconcile (EXPECTED = actual 22t +5,731.07 boosted 5; authoritative = exp189 EXACT) + STATE expected_output_line updated.
