@@ -350,8 +350,9 @@
   {
    "exp": "exp214",
    "title": "— VIX-CONTEXT PROBE (GAP #2): FRED VIXCLS unlock — BRIDGE EXISTS (sabse bada nat",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "VIX unlock — bridge exists; exp215 variant fail; AGLE: VIX-chg (not level) conditional entry-gate bounded cells"
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed (VIX-chg = VIX_SPIKE, designed-edge)",
+   "last_swing": "exp297d ILAAJ swing #10 (exp214 VIX-chg conditional): bridge-form ALREADY EXISTS in engine = VIX_SPIKE (prev-day +3pt chg gate) - aur uska block poora decision-tree me 9x empirically dead (swing#9 -1298, exp215/216/221/220). Naya surgery redundant - cause-closed."
   },
   {
    "exp": "exp215",
@@ -863,5 +864,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d swing #9: exp215 PUT-side vix-block -1298 (crisis-harvester 9th) -> CLOSED-WITH-PROOF; queue 38"
+ "last_swing": "exp297d swing #10: exp214 VIX-chg = VIX_SPIKE duplicate -> cause-closed without redundant surgery; queue 37"
 }
