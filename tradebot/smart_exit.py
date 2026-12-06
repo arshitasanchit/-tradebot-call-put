@@ -822,6 +822,12 @@ class SmartExitStrategy(ConfluenceStrategy):
                 _th = max(_th, position.entry_premium * (1 + self.config.trail_floor_pct / 100.0))
             if current_premium <= _th:
                 return "trail_exit"
+        # exp297i be-lock bridge: per-position override (None = off, EXACT-safe).
+        # Peak trigger ke baad entry ke niche pahla tick = exit (round-trip-into-breach counter).
+        _be_trig = getattr(position, "be_lock_trigger_pct", None)
+        if _be_trig is not None and st["peak"] >= position.entry_premium * (1 + _be_trig / 100.0) \
+                and current_premium < position.entry_premium:
+            return "be_lock"
         if (
             self.config.time_stop_bars
             and st["bars"] >= self.config.time_stop_bars

@@ -695,6 +695,18 @@ if PUT_MAY_SZ != 1.0:
                 qty = max(1, int(qty * PUT_MAY_SZ))
         return _orig_buy_may(contract, qty, premium, direction)
     broker.buy_option = _buy_may_sz
+BE_LOCK_VIX = float(OV.get("be_lock_vix", 0.0))  # 0.0 = off (EXACT-safe); breakeven-lock arm on prev-VIX >= threshold (exp297i Cell-B bridge)
+BE_LOCK_TRIG = float(OV.get("be_lock_trig", 2.0))  # gain-pct at which lock arms
+if BE_LOCK_VIX > 0.0:
+    _orig_buy_bel = broker.buy_option
+    def _buy_be_lock(contract, qty, premium, direction=None):
+        res = _orig_buy_bel(contract, qty, premium, direction)
+        if res.filled and broker.position is not None:
+            _pv = _M15_VIX["fn"](dy) if _M15_VIX.get("fn") else None
+            if _pv is not None and _pv >= BE_LOCK_VIX:
+                broker.position.be_lock_trigger_pct = BE_LOCK_TRIG
+        return res
+    broker.buy_option = _buy_be_lock
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
