@@ -5018,3 +5018,9 @@ Staged: /tmp/exp189/y10_exp281_tp*.json (4 configs, chunk-cache /tmp/exp189/exp2
 - VERDICT: ZERO removal candidates = koi improvement bake nahi, par ye batch-2 ka sabse strong output hai -- BAKED STACK ka har layer ab post-#46 baseline pe non-redundancy PROVEN hai (pehle sirf apne bake-time pe prove tha). Engine ka pura selection+risk+exit stack ek dusre ke saath healthy hai. Chakra pattern continue: har naye bake ke baad ye LOO sweep repeat karna chahiye (naya ritual note).
 - Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
 Staged: /tmp/exp189/y10_loo*.json (9 configs) + /tmp/exp282_loo.log.
+
+## LOLIPOP POINT (user-named resume-point) -- SEEKH-CHAKRA YAHAN SE CONTINUE HOGA
+- User order: 'ha se pehle wala jo output hai waha se hum seekh chakra continue karenge, later; is point ko name do LOLIPOP POINT; yaad rahe seekh chakra yaha se continue hoga.'
+- LOLIPOP POINT ka exact state: exp282 complete = (1) pura baked stack 10/10 LOO-validated post-BAKE #46 (koi removal candidate nahi), (2) latent worker bug fixed (bookscore_block disable-switch crash, LOG_META order, EXACT +6,187.57 + 130 tests), (3) exp279-281 family closed (day-trader-skill repo base+pipeline+inverse dead, tp-axis swept, sim-odds seekh applied).
+- Chakra ka NEXT (jab resume ho): batch-3 items = (A) OI (open interest) yfinance retry -- pip install hua tha par fetch user-interrupt se cut gaya; US-hours 14:30-21:00 UTC window me retry karna hai (SPY option-chain OI = naya data-axis candidate), (B) cycle-timing gate quantification (abhi 'no trigger' parked), (C) blocked waits: LOG_tail/T6/T7/H1/sanity originals (older-chat-backup), official_stack.py reconcile, bookscore-ge2 (sizing-closed).
+- Baseline: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests; bakes 46 (45 active). Working tree clean, sab pushed.
