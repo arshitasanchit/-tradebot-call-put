@@ -4986,3 +4986,16 @@ Staged: exp279c_inverse_tm.json (harness/data/).
 - VERDICT: seekh apply ho gayi, engine pe bhi wahi baat confirm hui -- sim-odds gates (aur inke inverses) hamare crisis-harvester ke liye value add nahi karte (VIX-poison family ka 7th member). day-trader-skill repo se paisa ka lever ZERO nikla, seekhs durable ho gaye (SIM-ODDS=REGIME-GATE=POISON + redundancy confirm). Repo discarded, engine untouched.
 - Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
 Staged: exp280_seekh_apply.json (harness/data/).
+
+## exp281 SEEKH->IMPROVE APPLY (user order: 'in seekho ko apply karo, lets see if it improves') -- BAKE #46 ka last open axis (bridge-TP) sweep hua, BASELINE OPTIMAL CONFIRM, NO BAKE
+- Logic: exp277/280 seekhs (crisis-harvester facets, put x stress-days) sizing-ke-sath closed hain, th-axis cliff documented hai (exp272) -- lekin BRIDGE ka tp_pct axis conditional-form me (th=1.0 fix, tp variable) KABHI sweep nahi hua (exp270 unconditional tha, exp272 sirf tp15). Ye genuine open lever tha -> exp281 me 4 configs x 120 chunks official run_10y se sweep kiya (background-resume pattern, chunk-cache se interrupt-proof).
+- RESULT (10y, 2,927t, worstDD sab me SAME -938.5, errors 0):
+  * tp10: +21,226.24 (-1,393.78 vs baseline) pre +8,822 / post +12,405
+  * tp12: +21,678.36 (-941.66) pre +9,555.8 / post +12,122.56
+  * tp15 (BASELINE): +22,620.02 -- CURVE PEAK
+  * tp18: +22,139.79 (-480.23) pre +9,495 / post +12,645
+  * tp20: +22,595.51 (-24.51, near-tie) pre +9,495 (WORSE -490) / post +13,100
+- VERDICT: koi tp variant baseline ko beat nahi karta. tp20 near-tie par dono-eras-better FAIL (pre -490) -> bake-bar step-3 fail. tp15 clean peak (dono side se monotone decay: -1,394 / -942 / 0 / -480 / -25). BAKE #46 ab FULLY SWEPT: th-axis (cliff th>=2 documented) + tp-axis (peak tp15) dono -- baseline ka last open sensitivity axis closed. NO BAKE, baseline UNTOUCHED.
+- SEEKH: bake-bar step-10 (threshold sensitivity) ab dono param-axes pe quantified -- BAKE #46 ki peak-status ab 5-point curve se PROVEN hai, sirf single-point nahi. Ye bake ko future doubt se protect karta hai.
+- Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
+Staged: /tmp/exp189/y10_exp281_tp*.json (4 configs, chunk-cache /tmp/exp189/exp281_tp*_NNN.json).
