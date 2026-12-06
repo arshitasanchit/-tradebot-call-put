@@ -607,8 +607,8 @@
   {
    "exp": "exp249",
    "title": "SMC-AUDIT (Instagram \"SIMPLE STRATEGY\": Uptrend→BOS→LiquidityGrab→FVG→Entry) — 2",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "SMC simple strategy — in-engine port fail?; bridge: sequence-conditional (BOS only after trend filter) bounded"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
   },
   {
    "exp": "exp250",
@@ -683,14 +683,14 @@
   {
    "exp": "exp260",
    "title": "VWAP+EMA SHORT-FLIP AUDIT (Investalogy) — 2025 session",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "VWAP+EMA short-flip — bridge: flip signal sirf post-2pm bounded"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
   },
   {
    "exp": "exp261",
    "title": "OTE FIBONACCI AUDIT (5 screenshots, ICT OTE 0.62-0.705) — 2025 session",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "OTE fib — bridge: OTE zone entries sirf PUT-side"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
   },
   {
    "exp": "exp262",
@@ -701,8 +701,8 @@
   {
    "exp": "exp263",
    "title": "FIB + EMA8 TREND-PULLBACK AUDIT (1 screenshot: bearish setup + long mirror) — 20",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "fib+EMA8 — trend-pullback gate port bounded"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
   },
   {
    "exp": "exp264",
@@ -720,14 +720,14 @@
   {
    "exp": "exp266",
    "title": "LVN-PULLBACK → HVN-TARGET COMPOSITE SETUP AUDIT (dariusfxtrading reel 4/5: thin-",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "LVN pullback — level-distance conditional bridge bounded"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
   },
   {
    "exp": "exp267",
    "title": "TRENDLINE-LIQUIDITY SWEEP → CHoCH → FVG+GOLDEN-ZONE → fib-ext TARGET AUDIT (manh",
-   "status": "CIRCLE-PENDING-P1",
-   "next_bridge": "trendline liquidity — sequence-conditional port bounded"
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
   },
   {
    "exp": "exp268",
@@ -867,5 +867,5 @@
   "total_no_bake_rounds": 139,
   "baked_this_chakra": 4
  },
- "last_swing": "exp297d swing #12: exp239/240 dead-base conditioning -> PENDING-EXTERNAL (module-build precondition); queue 34"
+ "last_swing": "exp297d swing #13: 6 module-less bridge cells (exp260/261/263/266/267/249) -> PENDING-EXTERNAL module-build precondition; queue 28"
 }
