@@ -1,0 +1,34 @@
+{
+  "exp": "296d",
+  "name": "VIX-REGIME BRIDGE: era-fail ka bridge loop (vix20 -> hiCALM20 -> BAKE #47)",
+  "user_order": "jo jo pass nahi pehle bridge banao pass karwao tabhi bake",
+  "baseline": {"tag": "base10_b46", "net": 22620.02, "trades": 2927, "era": {"pre2022": 9985.01, "post2022": 12635.01}, "worstDD": -938.5},
+  "runs": [
+    {"tag": "base10_b46_bandLo_vix20", "ov": {"fx": {"pocket_breadth_band": [0.5, 0.55], "pocket_breadth_band_vix": [0.55, 0.65]}, "pocket_vix_min": 20.0}, "net": 22555.70, "trades": 2930, "era": {"pre2022": 9986.44, "post2022": 12569.26}, "worstDD": -938.5,
+     "verdict": "FAIL - crisis-gate (VIX>=20) hi-band pe post-era EXACT no-op (post == bandLo post, gate kabhi fire nahi hua post-2022), pre-era -482 (pre ke high-VIX hi-band entries PROFITABLE the). VIX-min family hi-band pe STRUCTURALLY DEAD: vix25/30 bas bandLo ki taraf converge karenge, post +65.75 kabhi nahi milega."},
+    {"tag": "base10_b46_bandLo_hiCALM20", "ov": {"fx": {"pocket_breadth_band": [0.5, 0.55], "pocket_breadth_band_vix": [0.55, 0.65]}, "pocket_vix_max": 20.0}, "net": 23102.18, "trades": 2928, "era": {"pre2022": 10467.17, "post2022": 12635.01}, "worstDD": -938.5,
+     "verdict": "PASS - 5/5 bake-bar. cause-ka-cause: hi-band (0.55-0.65) blocking value CALM days me rehti hai (post-era poora +65.75 calm-gate se capture, high-VIX blocking zero-value). pre +482.16, post 0.00 EXACT baseline, worstDD EXACT same."}
+  ],
+  "bake_bar_hicalm20": {
+    "official_exact": "70t +6187.57 / 55.7% / dd -217.69 IDENTICAL (no-harm PASS)",
+    "ten_y_better": "PASS (+482.16)",
+    "era_split": "PASS (pre +482.16, post 0.00 exact = no-harm; bandLo ka -65.75 FIXED)",
+    "worst_dd": "PASS (-938.5 EXACT same)",
+    "tests": "PASS (130)",
+    "hindsight_check": "PASS - VIX = _prev_vix prev-day close (bisect _i-1, >10d gap -> None), causal; breadth ~5h skew = pre-existing LIVE-FLAG (exp295), live me breadth-leg OFF decision bake-independent already recorded"
+  },
+  "bake_47": {
+    "number": 47,
+    "name": "pocket hiCALM20: pocket_breadth_band=(0.5,0.55) + pocket_breadth_band_vix=(0.55,0.65) calm-gate (pocket_vix_max=20) default-ON",
+    "flip": "smart_exit.py: pocket_breadth_band (0.5,0.65)->(0.5,0.55), pocket_breadth_band_vix ()->(0.55,0.65); exp189_batch.py: pocket_vix_max 0.0->20.0",
+    "verify": {"tests": 130, "exact": "EXACT_b47 70t +6187.57 identical", "ten_y": "base10_b47 2928t +23102.18 pre +10467 post +12635 worstDD -938.5"},
+    "disable_switch": "OV {'fx': {'pocket_breadth_band': [0.5, 0.65], 'pocket_breadth_band_vix': []}, 'pocket_vix_max': 0.0} -> purana baseline to-the-cent reproduce",
+    "mechanism": "bp=0.5 (6/12 sectors) vd-days blocking = +482 pre-era value; bp=0.5833 (7/12) blocking sirf CALM (VIX<=20) days = post-era +65.75 value; high-VIX me dono bands profitable rehte hain"
+  },
+  "seekhs": [
+    "fail ka bridge direction matter karta hai: crisis-gate (VIX>=20) ulta tha - value calm me thi, crisis me nahi",
+    "era-fail ka source isolation: era-sums decomposition (nobreadth/bandLo/baseline triangle) se hi-band calm-value nikla",
+    "bp quantized (1/12) + VIX regime = dono discrete levers milake full 5/5 bake-bar possible",
+    "post-era EXACT 0.00 delta bhi pass hai jab mechanism-proof ho ki gate ne post me ek bhi trade nahi badla (no-harm, not missing-value)"
+  ]
+}

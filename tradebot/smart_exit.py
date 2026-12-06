@@ -29,9 +29,9 @@ class SmartExitConfig(ConfluenceConfig):
     pocket_block: bool = True
     pocket_l3_block: bool = True
     pocket_breadth_block: bool = True
-    pocket_breadth_band: tuple = (0.5, 0.65)
+    pocket_breadth_band: tuple = (0.5, 0.55)  # BAKE #47: bandLo
     pocket_breadth_negmin: float = 0.0
-    pocket_breadth_band_vix: tuple = ()
+    pocket_breadth_band_vix: tuple = (0.55, 0.65)  # BAKE #47: calm-gate hi-band (pocket_vix_regime)
     dead_zone_vap: float = 0.0
     high_vol_range_pct: float = 0.0
     round_dist_atr: float = 0.0

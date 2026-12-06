@@ -259,7 +259,7 @@ M15_DDPAUSE = float(OV.get("m15_ddpause", 0.0))  # pause module entries while eq
 # VIXCLS >= X (causal: FRED prev-day close known at open). Uncovered/None = allow.
 M15_VIXMIN = float(OV.get("m15_vixmin", 0.0))
 POCKET_VIXMIN = float(OV.get("pocket_vix_min", 0.0))
-POCKET_VIXMAX = float(OV.get("pocket_vix_max", 0.0))
+POCKET_VIXMAX = float(OV.get("pocket_vix_max", 20.0))  # BAKE #47: calm-gate for hi-band
 _M15_VIX = {"fn": None}
 if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0.0:
     _vpath = os.environ.get("HARNESS_VIX_CSV", os.path.join(%(repo)r, "harness/data/fred_vixcls.csv"))

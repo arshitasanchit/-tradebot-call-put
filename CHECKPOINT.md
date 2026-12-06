@@ -5281,3 +5281,26 @@ Verdict: NO BAKE, NO GATE. Baseline UNTOUCHED 70t +6,187.57 / 10y +22,620.02 / 1
 **FINAL: bandLo (0.5-0.55) = 4/5 rules pass, 1 marginal era fail. BAKE #47 waiver boss ka decision. Baseline UNTOUCHED.**
 
 **Files**: tradebot/smart_exit.py (negmin param, default-inert), harness/data/exp296c_bridge_loop_end.json (NEW).
+
+
+---
+
+## exp296d - VIX-REGIME BRIDGE: era-fail pass karaya, BAKE #47 EXECUTED  [2026-12-06]
+
+**User order**: "jo jo pass nahi pehle bridge banao pass karwao tabhi bake" - bake sirf tabhi jab SAARE rules pass.
+
+**Run 1 vix20 (crisis-gate hi-band)**: bandLo + hi-band block sirf VIX>=20: +22,555.70 FAIL. Forensic: post-era EXACT no-op (post 12,569.26 == bandLo post; post-2022 me bp 0.55-0.65 + vd + VIX>=20 kabhi collide nahi hota), pre-era -482 (pre ke high-VIX hi-band entries PROFITABLE). VIX-min family hi-band pe STRUCTURALLY DEAD.
+
+**Cause-ka-cause (era decomposition triangle: nobreadth/bandLo/baseline)**: era-fail ka asli source hi-band blocking = post +65.75 value, pre -483.59. vix20 ne dikhaya: post ka poora hi-band value CALM days me hai (high-VIX post blocking = zero trades). Toh ulti-direction bridge: hi-band block sirf CALM (VIX<=20) me.
+
+**Run 2 hiCALM20 (calm-gate)**: bandLo (0.5-0.55 hamesha) + hi-band (0.55-0.65) sirf VIX<=20: **2,928t +23,102.18 (+482.16 BETTER), pre +10,467.17 (+482.16), post +12,635.01 (0.00 EXACT baseline), worstDD -938.5 EXACT SAME**. Official EXACT identical (+6,187.57). 130 tests. VIX causal (_prev_vix prev-day close).
+
+**BAKE-BAR: 5/5 PASS - BAKE #47 EXECUTED (user order "pass karwao tabhi bake" - waiver ki zaroorat nahi rahi)**:
+- Flip: smart_exit.py pocket_breadth_band (0.5,0.65)->(0.5,0.55), pocket_breadth_band_vix ()->(0.55,0.65); exp189_batch.py pocket_vix_max 0.0->20.0
+- Verify: EXACT_b47 70t +6,187.57 identical | base10_b47 2,928t +23,102.18 pre +10,467 post +12,635 worstDD -938.5 | 130 tests
+- NAYA 10y BASELINE: +23,102.18 (puraana base10_b46 +22,620.02; disable switch: OV {'fx': {'pocket_breadth_band': [0.5, 0.65], 'pocket_breadth_band_vix': []}, 'pocket_vix_max': 0.0})
+- LIVE-FLAG (unchanged, bake-independent): live me breadth-leg OFF (causal-proof exp295/exp296b); baked breadth gates backtest-world ke hain
+
+**Seekh**: bridge direction matter karta hai - crisis-gate ulta tha, value calm me thi. Era-decomposition triangle se source isolation. Post 0.00 EXACT delta bhi pass jab mechanism-proof ho (gate ne post me ek bhi trade nahi badla = no-harm).
+
+**Files**: tradebot/smart_exit.py, harness/exp189_batch.py (pocket_vix_max), harness/data/exp296d_vix_regime_bridge.json (NEW).
