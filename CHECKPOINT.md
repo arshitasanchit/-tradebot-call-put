@@ -5648,3 +5648,16 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - B2-9 days-since-20d-high (n=2427): stale(>=10d) fwd20 +1.92% vs fresh +0.68%, era-robust (pre +2.77/post +1.30); **engine entries already 47.5% stale vs 30.1% population, median 9 vs 4** = APPLIED-EXISTING unconscious harvest. PASS-CORE, no OV (explicit gate = 70% days block = harm risk).
 - B2-10 ADX(14) deciles: flat 0.28-0.75, no structure -> PROVEN-NO-EDGE.
 - 0 bakes (favourable-only; bake-bar 5/5 kisi ne cross nahi kiya). Baseline UNTOUCHED EXACT: 101t +6203.68 / 10y +25538.47 / 130 tests / 50 bakes.
+
+## [milestone] BOOK#3 COMPLETE — Gatheral "The Volatility Surface" (BOOK CHAKRA)
+- **Zero-miss deep-read**: 210/210 PDF pages (print 1-179 + front matter), batches b1-b7, 8 empty pages flagged. Pagination honesty note: print-130 text-empty (figure-only), b6/b7 footer jitter documented in master pagemap.
+- **Figure/diagram layer**: figure_ledger.json — 47 figures + 12 tables = 59/59 enumerated + dispositioned (8 APPLIED-EXISTING, 14 SUPPORTS-CELLS, 36 DATED-2006, 1 NO-APPLICABLE); 2 visual montage passes verified captions vs rendered plots (pymupdf + analyze_image).
+- **BOOK MANTRA**: book_mantra_apply.json — 210/210 dispositioned (27 APPLIED-EXISTING, 42 SUPPORTS-CELLS, 140 NO-APPLICABLE incl. end matter, 1 EMPTY). Apply queue B3-A1..A5 + B3-B1..B6.
+- **APPLY round-2 (pure-data, favourable-only, 0 bakes — honest)**:
+  - B3-A1 vol-of-vol vs level: CONFIRMED-ENHANCED — relative |dVIX| flat 6-6.7% mid-range (lognormal zone), SUPERLINEAR 10.1% at VIX>34 (2.2x calm); sqrt process REJECTED (points scale 7.6x). = al_hot/VIX-pctl architecture validated by data.
+  - B3-B4 level-mode share: PCA[VIX9D,VIX,VIX3M] 2508d → 96.7% first eigenvalue (book says 94% on full surface) — level-dominance CONFIRMED, single-factor regime complexity budget is right.
+  - B3-B1 variance risk premium: VIX² vs fwd-21d realized var (n=2486) — premium POSITIVE all buckets (12.6-28.3% of implied), COLLAPSES to 2.4% at VIX>34 (= book1 flip-at-50 from compression side); PEAKS at VIX 16-20 (28.3%). BAKE #50 al_hot cross-confirmed; "premium peaks 16-20" seekh recorded for future favourable-only design.
+- **Top seekhs**: fair variance = model-free log-strip (11.4); VIX² = its discretization (11.16); skew adds ZERO to fair variance (curvature only); jump error O(jump³); Carr-Lee mgf; Dupire self-calibration; stop-loss = knock-out + gap-risk premium; one-touch = 2× binary (zero-drift) but model-sensitive; BGK 0.58σ√(T/m) discrete shift; adverse selection ×2 (underpricer WINS the deal — digital cliquets, Napoleon); "intuition is always fallible — stress MODELING ASSUMPTIONS, not just parameters"; Postscript: edge decays as spreads tighten.
+- **PENDING-EXTERNAL (chain-dependent)**: B3-A2 forward-skew fork, B3-B2 skew-vs-curvature split, B3-B5 Dupire VIX-futures self-calibration, B3-A3 digital skew error.
+- Baseline UNTOUCHED, verified EXACT before milestone: **101t +6,203.68 / 59.4% / dd −217.42**; 10y +25,538.47; 130 tests; 50 bakes (49 active).
+- Commits: f937187 (b5), (b6), (b7+master merge), (figure+mantra), this milestone. Next: BOOK#4 (user's pick — Carver set / AFML / Kaufman pending order).

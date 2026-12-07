@@ -1072,7 +1072,8 @@
     {
       "round": 2,
       "scope": "QUEUED pure-data cells B3-B1 (variance risk premium VIX buckets) + B3-B4 (VIX level-mode share) + B3-A1 verification (vol-of-vol ~ level)",
-      "status": "RUNNING (this session)"
+      "status": "COMPLETE",
+      "result": "B3-A1 CONFIRMED-ENHANCED (vol-of-vol superlinear at extremes, sqrt rejected), B3-B4 CONFIRMED (96.7pct level mode vs book 94), B3-B1 PASS-CORE (premium positive all buckets 12.6-28.3pct, collapses to 2.4pct at VIX>34 = book1 flip side-confirm; peaks 16-20); 0 bakes favourable-only; see cells_apply_round2.json"
     }
   ],
   "zero_miss_check": {

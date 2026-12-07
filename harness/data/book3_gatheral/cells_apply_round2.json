@@ -1,0 +1,155 @@
+{
+  "book": 3,
+  "title": "Gatheral Volatility Surface \u2014 APPLY round-2 (pure-data cells, favourable-only)",
+  "run_date": "session book3",
+  "data": "fred_vixcls.csv (2778d), vix9d/vix3m yahoo (2512d), spy_10y_5m.csv daily closes (2508d, 2016-12-05\u21922026-11-25)",
+  "cells": {
+    "B3-A1": {
+      "seekh": "v approximately lognormal not sqrt \u2014 skew slope indep of vol level; vol-of-vol ~ proportional to level (Ch8 p101, TRIPLE cross-confirm with book1 Ch5 + book3 Ch3 Table 3.2)",
+      "test": "daily |dVIX| as % of level and as points, by VIX bucket; LOGNORMAL predicts flat %, SQRT predicts flat pts",
+      "results": [
+        {
+          "bucket": "10-16",
+          "n": 1126,
+          "pct": 4.547,
+          "pts": 0.619
+        },
+        {
+          "bucket": "16-20",
+          "n": 747,
+          "pct": 6.034,
+          "pts": 1.075
+        },
+        {
+          "bucket": "20-26",
+          "n": 515,
+          "pct": 6.505,
+          "pts": 1.469
+        },
+        {
+          "bucket": "26-34",
+          "n": 262,
+          "pct": 6.738,
+          "pts": 1.961
+        },
+        {
+          "bucket": "34+",
+          "n": 68,
+          "pct": 10.117,
+          "pts": 4.703
+        }
+      ],
+      "verdict": "CONFIRMED-ENHANCED: relative vol-of-vol roughly flat 6-6.7pct through mid-range (lognormal zone) but SUPERLINEAR at extremes (10.1pct at VIX>34 = 2.2x calm baseline) \u2014 vol-of-vol rises at least proportionally with level, exploding in crisis. Sqrt process REJECTED (points scale 7.6x from calm to hot, % does not collapse).",
+      "engine_disposition": "APPLIED-EXISTING: exactly the shape al_hot/VIX-pctl architecture assumes \u2014 hot-regime conditional sizing + calm-gate justified by data. No new OV warranted (favourable-only).",
+      "status": "CLOSED-WITH-PROOF (APPLIED-EXISTING)"
+    },
+    "B3-B4": {
+      "seekh": "Cont-da Fonseca: 94pct of SPX vol-surface variance = single LEVEL mode (p155)",
+      "test": "PCA of [VIX9D, VIX, VIX3M] daily levels, 2508 common days (term-structure proxy of the vol surface)",
+      "results": {
+        "corr": {
+          "v9-vix": 0.973,
+          "v9-v3": 0.906,
+          "vix-v3": 0.971
+        },
+        "eigen_shares": [
+          0.9667,
+          0.0314,
+          0.0019
+        ],
+        "level_mode_share_pct": 96.7
+      },
+      "verdict": "CONFIRMED: 96.7pct level mode on our own 3-point surface proxy vs book 94pct on full SPX surface \u2014 level-dominance even stronger on term structure.",
+      "engine_disposition": "APPLIED-EXISTING: single-level-factor regime architecture (VIX-pctl calm-gate, al_hot level gates) is the right complexity budget \u2014 no multi-factor vol model needed.",
+      "status": "CLOSED-WITH-PROOF (APPLIED-EXISTING)"
+    },
+    "B3-B1": {
+      "seekh": "fair variance = model-free log-strip (11.4); VIX^2 = its discretization (11.16); variance risk premium = implied fair variance - forward realized variance (book1 Ch4 predicted premium shrinks at high VIX, flips at >50)",
+      "test": "VIX^2 vs next-21-trading-day annualized realized variance of SPY (2508d overlap, n=2486), premium by VIX bucket",
+      "results": [
+        {
+          "bucket": "10-16",
+          "n": 960,
+          "impvar": 182.8,
+          "fwdrv": 159.8,
+          "prem_pct2": 23.0,
+          "prem_pct": 12.6
+        },
+        {
+          "bucket": "16-20",
+          "n": 688,
+          "impvar": 317.3,
+          "fwdrv": 227.6,
+          "prem_pct2": 89.6,
+          "prem_pct": 28.3
+        },
+        {
+          "bucket": "20-26",
+          "n": 468,
+          "impvar": 513.4,
+          "fwdrv": 375.1,
+          "prem_pct2": 138.3,
+          "prem_pct": 26.9
+        },
+        {
+          "bucket": "26-34",
+          "n": 244,
+          "impvar": 858.7,
+          "fwdrv": 646.8,
+          "prem_pct2": 211.9,
+          "prem_pct": 24.7
+        },
+        {
+          "bucket": "34+",
+          "n": 67,
+          "impvar": 2265.7,
+          "fwdrv": 2212.0,
+          "prem_pct2": 53.7,
+          "prem_pct": 2.4
+        }
+      ],
+      "overall": {
+        "n": 2486,
+        "mean_premium_pct2": 82.6
+      },
+      "verdict": "PASS-CORE: premium POSITIVE in every bucket (12.6-28.3pct of implied) \u2014 consistent variance risk premium 2016-2026; premium COLLAPSES to 2.4pct at VIX>34 (vs 24-28pct mid-range) = the book1 flip-at-VIX-50 phenomenon seen from the premium-compression side. Premium peaks in 16-20 bucket, not at calm lowest \u2014 mid-vol carries richest premium.",
+      "engine_disposition": "APPLIED-EXISTING cross-confirmed (BAKE #50 al_hot: high-VIX regime treated separately is precisely where the premium edge vanishes); new seekh RECORDED: premium peaks at VIX 16-20 (28.3pct) \u2014 potential future OV candidate only if a favourable, bake-bar-passing design emerges; not forced now (hankar-baje-nahi rule).",
+      "status": "PASS-CORE (APPLIED-EXISTING + seekh recorded)"
+    },
+    "B3-B5": {
+      "seekh": "Dupire self-calibration needs VIX futures history",
+      "status": "PENDING-EXTERNAL"
+    },
+    "B3-B2": {
+      "seekh": "skew-vs-curvature split of premium needs full smile strip",
+      "status": "PENDING-EXTERNAL"
+    },
+    "B3-A2": {
+      "seekh": "local-vol flat vs SV sticky forward skew",
+      "status": "PENDING-EXTERNAL (chain)"
+    },
+    "B3-A3": {
+      "seekh": "digital skew error / adverse selection",
+      "status": "PENDING-EXTERNAL + risk-governance note (conservative bias when model-uncertain)"
+    },
+    "B3-A4": {
+      "seekh": "BGK discrete-monitoring shift",
+      "status": "NO-APPLICABLE-ENGINE (daily-bar native)"
+    },
+    "B3-A5": {
+      "seekh": "stress modeling assumptions not just parameters",
+      "status": "PROCESS-SEEKH (bake-bar cross-confirm, no change)"
+    },
+    "B3-B3": {
+      "seekh": "var swap indep of vol-of-vol; vol swap = var + convexity ~ eta/lambda",
+      "status": "CONCEPTUAL-APPLIED (level-first exposure validated by B3-B4 result)"
+    },
+    "B3-B6": {
+      "seekh": "edge decays as spreads tighten (Postscript)",
+      "status": "PROCESS-SEEKH (continuous re-validation)"
+    }
+  },
+  "bakes_this_book": 0,
+  "bake_note": "Favourable-only: all three runnable cells came back APPLIED-EXISTING/PASS-CORE \u2014 engine already harvests these seekhs (al_hot, VIX-pctl, level-dominant design). Zero hankar bakes. New candidate (premium-peaks-at-16-20) recorded for future favourable-only design.",
+  "baseline_check": "EXACT 101t +6203.68 win 59.4pct dd -217.42 (verified before milestone commit)"
+}
