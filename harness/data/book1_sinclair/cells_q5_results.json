@@ -1,0 +1,78 @@
+{
+ "q5_kelly_sizing": {
+  "verdict": "PROVEN-NO-EDGE for sizing change (positive proof, both directions) + STRUCTURAL SEEKH: engine cap-boundary-calibrated",
+  "kelly_math": {
+   "source": "101t trade log with qty+prem (log extension, pos.qty/pos.entry_premium \u2014 ILAAJ: qty/qt scope bug on 2016-era exit path, fixed)",
+   "per_trade": {
+    "mean": 61.42,
+    "sd": 261.34,
+    "win_pct": 59.4,
+    "avg_stake": 56.29
+   },
+   "edge_frac_cap": 0.00614,
+   "sd_frac_cap": 0.02613,
+   "full_kelly_f": 8.99,
+   "full_kelly_pct_bankroll": 899.3,
+   "current_as_fraction_of_kelly": 0.001,
+   "caveat": "naive f* absurd: heavy-tailed options P/L + 101-trade estimation error (SR 0.235+-0.101) + stake caps; Sinclair/Browne seekh: drawdown-respecting sizing > asymptotic Kelly"
+  },
+  "engine_cells": {
+   "official_101t": {
+    "m0.50": {
+     "net": 2741.36,
+     "win": 59.4,
+     "dd": -222.72
+    },
+    "m0.75": {
+     "net": 4437.61,
+     "win": 59.4,
+     "dd": -220.23
+    },
+    "m1.25": {
+     "net": -314.39,
+     "win": 50.0,
+     "dd": -372.64,
+     "trades": 86
+    },
+    "m1.50": {
+     "net": -327.37,
+     "win": 50.0
+    },
+    "m2.00": {
+     "net": -352.78
+    },
+    "note": "upsize: trades 101->86, win 59.4->50.0 \u2014 risk-manager caps bind, position rejections cascade"
+   },
+   "y10": {
+    "m1.25": {
+     "net": 2408.25,
+     "era_pre": 3,
+     "era_post": 2405,
+     "worstDD": -438.19,
+     "vs_base": -23130
+    },
+    "m0.75": {
+     "net": 19692.92,
+     "era_pre": 8967,
+     "era_post": 10726,
+     "worstDD": -733.77,
+     "vs_base": -5846
+    },
+    "base": {
+     "net": 25538.47,
+     "era_pre": 11810,
+     "era_post": 13729,
+     "worstDD": -938.13
+    }
+   },
+   "bake_bar_5_5": "FAIL (official no-harm fails for every on-variant) => NO BAKE"
+  },
+  "seekhs": [
+   "ENGINE SIZING IS CAP-BOUNDARY-CALIBRATED: +25% size breaks risk structure (win 59->50, era-pre +11810 -> +3 on 10y)",
+   "downsize = proportional growth loss, modest dd relief (-938 -> -734 at 0.75x) \u2014 no free lunch",
+   "GROWTH MUST COME FROM EDGE, NOT SIZE \u2014 Sinclair Ch8 conclusion confirmed empirically",
+   "current sizing = 0.001x naive Kelly = intentionally conservative; Kelly dominance takes centuries (Browne), human timescale respects drawdown"
+  ],
+  "disposition": "APPLIED-VERIFIED (Kelly math documented) + PROVEN-NO-EDGE (sizing change) \u2014 22 pages q5 closed"
+ }
+}

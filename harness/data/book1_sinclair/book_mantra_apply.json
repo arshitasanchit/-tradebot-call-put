@@ -70,8 +70,9 @@
    "seekh_abbrev": "point-estimate nahi, RANGE chahiye (vol cones). Intro (vi): roadmap \u2014 vol clusters/mean-reversion/seasonality; forecast "
   },
   "17": {
-   "status": "q5",
-   "seekh_abbrev": "sizing \u2260 afterthought \u2014 humara AdaptiveRiskManager + BAKE #50 echo yahan ka theory hai. Intro (vii): Kelly/sizing chapte"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "sizing \u2260 afterthought \u2014 humara AdaptiveRiskManager + BAKE #50 echo yahan ka theory hai. Intro (vii): Kelly/sizing chapte",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "18": {
    "status": "APPLIED-VERIFIED",
@@ -275,8 +276,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "61": {
-   "status": "q5",
-   "seekh_abbrev": "DOWN-MOVES BIGGER \u2014 asymmetric stop/target sizing. Ch3 (p43): leverage effect: Black 1976, Christie 1982; financial-leve"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "DOWN-MOVES BIGGER \u2014 asymmetric stop/target sizing. Ch3 (p43): leverage effect: Black 1976, Christie 1982; financial-leve",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "62": {
    "status": "APPLIED-REPORTING",
@@ -666,12 +668,14 @@
    "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "146": {
-   "status": "q5",
-   "seekh_abbrev": "Martingale = buying skew with ruin risk: most sessions green, one red forever. Engine must never scale UP after losses t"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Martingale = buying skew with ruin risk: most sessions green, one red forever. Engine must never scale UP after losses t",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "147": {
-   "status": "q5",
-   "seekh_abbrev": "Kelly formalizes optimal f for asymmetric win/loss sizes \u2014 deep-read continues at p148-149 with the full derivation (b4 "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Kelly formalizes optimal f for asymmetric win/loss sizes \u2014 deep-read continues at p148-149 with the full derivation (b4 ",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "148": {
    "status": "q6",
@@ -682,36 +686,44 @@
    "seekh_abbrev": "(Ch8 Kelly chain \u2014 see b4.) Kelly derivation continued; leads into f = edge/variance results covered in b4 (p150-157)."
   },
   "150": {
-   "status": "q5",
-   "seekh_abbrev": "Kelly is general; binary forms are special cases. Ch8 (p137): general Kelly for continuous outcomes: maximize E[ln W]; c"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Kelly is general; binary forms are special cases. Ch8 (p137): general Kelly for continuous outcomes: maximize E[ln W]; c",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "151": {
-   "status": "q5",
-   "seekh_abbrev": "\u2b50 f = edge/variance SIZING FORMULA; over-betting kills growth; asymmetric penalty favors under-estimate. Ch8 (p138): sma"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "\u2b50 f = edge/variance SIZING FORMULA; over-betting kills growth; asymmetric penalty favors under-estimate. Ch8 (p138): sma",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "152": {
-   "status": "q5",
-   "seekh_abbrev": "\u2b50 FULL KELLY = 33% CHANCE OF HALVING \u2014 fractional Kelly is THE practical sizing; half-Kelly = humility about edge. Ch8 ("
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "\u2b50 FULL KELLY = 33% CHANCE OF HALVING \u2014 fractional Kelly is THE practical sizing; half-Kelly = humility about edge. Ch8 (",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "153": {
-   "status": "q5",
-   "seekh_abbrev": "FULL-KELLY MEDIAN PATH LOSES \u2014 growth-rate \u2260 typical path. Ch8 (p140): bankroll PDF evolution (Chapman 8.19); Figs 8.6-8"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "FULL-KELLY MEDIAN PATH LOSES \u2014 growth-rate \u2260 typical path. Ch8 (p140): bankroll PDF evolution (Chapman 8.19); Figs 8.6-8",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "154": {
-   "status": "q5",
-   "seekh_abbrev": "utility-dependence = the whole argument. Ch8 (p141): Kelly debate roster \u2014 anti: Samuelson; pro: Thorpe, Shannon, D.E. S"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "utility-dependence = the whole argument. Ch8 (p141): Kelly debate roster \u2014 anti: Samuelson; pro: Thorpe, Shannon, D.E. S",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "155": {
-   "status": "q5",
-   "seekh_abbrev": "myopia = practical usability test. Ch8 (p142): 2\u00d7Kelly figure; Kelly good points (asymptotic dominance, zero ruin-risk, "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "myopia = practical usability test. Ch8 (p142): 2\u00d7Kelly figure; Kelly good points (asymptotic dominance, zero ruin-risk, ",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "156": {
-   "status": "q5",
-   "seekh_abbrev": "\u2b50 LONG-RUN IS GEOLOGIC \u2014 Kelly dominance irrelevant at human timescales; practical sizing must respect drawdown, not asy"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "\u2b50 LONG-RUN IS GEOLOGIC \u2014 Kelly dominance irrelevant at human timescales; practical sizing must respect drawdown, not asy",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "157": {
-   "status": "q5",
-   "seekh_abbrev": "estimated-edge \u2260 true-edge \u2014 size for the posterior, not the point-estimate. Ch8 (p144): parameter mis-estimation (Medo "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "estimated-edge \u2260 true-edge \u2014 size for the posterior, not the point-estimate. Ch8 (p144): parameter mis-estimation (Medo ",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "158": {
    "status": "APPLIED-VERIFIED",
@@ -724,24 +736,29 @@
    "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "160": {
-   "status": "q5",
-   "seekh_abbrev": "Bankroll definition is a dial: engine ddmax should be interpreted against the capital base it protects, not the margin p"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Bankroll definition is a dial: engine ddmax should be interpreted against the capital base it protects, not the margin p",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "161": {
-   "status": "q5",
-   "seekh_abbrev": "Fraction-of-Kelly = averaging edge estimate with zero-edge prior (ties to b4 seekh); goal-based sizing is a DIFFERENT ob"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Fraction-of-Kelly = averaging edge estimate with zero-edge prior (ties to b4 seekh); goal-based sizing is a DIFFERENT ob",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "162": {
-   "status": "q5",
-   "seekh_abbrev": "Oscar: 99%+ of sessions end +1 unit, but rare disasters average -13,000 units \u2014 same shape as our dead-area/reel verdict"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Oscar: 99%+ of sessions end +1 unit, but rare disasters average -13,000 units \u2014 same shape as our dead-area/reel verdict",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "163": {
-   "status": "q5",
-   "seekh_abbrev": "Goal-based optimal sizing = binary-call delta: aggressive when far from goal, dials DOWN as goal nears. Sizing should de"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Goal-based optimal sizing = binary-call delta: aggressive when far from goal, dials DOWN as goal nears. Sizing should de",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "164": {
-   "status": "q5",
-   "seekh_abbrev": "Browne dominates Kelly on time-to-dominate at small bankruptcy tolerance \u2014 human-timescale sizing (our 10y horizon) sits"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Browne dominates Kelly on time-to-dominate at small bankruptcy tolerance \u2014 human-timescale sizing (our 10y horizon) sits",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "165": {
    "status": "q8",
@@ -757,8 +774,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "168": {
-   "status": "q5",
-   "seekh_abbrev": "Mean-reversion Kelly: size \u221d W\u00d7\u03c3/2, but position MAXES at 1.41 sd \u2014 beyond that stop adding even though edge is bigger, "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Mean-reversion Kelly: size \u221d W\u00d7\u03c3/2, but position MAXES at 1.41 sd \u2014 beyond that stop adding even though edge is bigger, ",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "169": {
    "status": "q13",
@@ -1005,16 +1023,19 @@
    "seekh_abbrev": "Stories are not edge; any thesis must survive statistical gate; overfit composite indicators marketed as stories (Hinden"
   },
   "221": {
-   "status": "q5",
-   "seekh_abbrev": "Reference-point dependence = loss framing distorts sizing Prospect theory setup: Kahneman-Tversky 1979 experiments; peop"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Reference-point dependence = loss framing distorts sizing Prospect theory setup: Kahneman-Tversky 1979 experiments; peop",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "222": {
-   "status": "q5",
-   "seekh_abbrev": "The natural human pattern is the losing pattern; engine must implement the counter-natural rule (cut losses, let winners"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "The natural human pattern is the losing pattern; engine must implement the counter-natural rule (cut losses, let winners",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "223": {
-   "status": "q5",
-   "seekh_abbrev": "Fractional Kelly is not just risk-aversion \u2014 it is the rational response to loss-weighted utility; existing fractional s"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Fractional Kelly is not just risk-aversion \u2014 it is the rational response to loss-weighted utility; existing fractional s",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "224": {
    "status": "APPLIED-VERIFIED",
@@ -1125,8 +1146,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "246": {
-   "status": "q5",
-   "seekh_abbrev": "Kelly critical leverage for a 146%-vol underlying was 0.04 \u2014 leverage must be sized vs realized variance, not convenienc"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Kelly critical leverage for a 146%-vol underlying was 0.04 \u2014 leverage must be sized vs realized variance, not convenienc",
+   "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "247": {
    "status": "APPLIED-VERIFIED",
@@ -1363,6 +1385,7 @@
   "PE-SMILE": "PENDING-EXTERNAL",
   "q20": "AUDIT-PASS (streak inactive)",
   "q22": "PENDING-RICHER-LOG",
-  "q1": "APPLIED-VERIFIED + engine-OV PROVEN-NO-EDGE (NO BAKE)"
+  "q1": "APPLIED-VERIFIED + engine-OV PROVEN-NO-EDGE (NO BAKE)",
+  "q5": "APPLIED-VERIFIED + PROVEN-NO-EDGE (NO BAKE)"
  }
 }

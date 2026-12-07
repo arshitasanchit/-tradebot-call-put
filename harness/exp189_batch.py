@@ -226,6 +226,11 @@ for _k in range(2, len(days_seq)):
 ESS_W = int(OV.get("ess_w", 20))
 ESS_MULT = float(OV.get("ess_size_mult", 1.0))
 ESS_TH = float(OV.get("ess_th", 0.70))
+# BOOK MANTRA q5 (Sinclair Ch8): plain sizing scale OV — Kelly growth/drawdown
+# empirical check. Default 1.0 = EXACT-safe. Pure-data: current sizing = 0.001x f*
+# (naive f* = 8.99 = absurd, heavy tails + 101t estimation error; Browne seekh:
+# human-timescale sizing respects drawdown, not asymptotic Kelly dominance).
+KS_MULT = float(OV.get("ks_mult", 1.0))
 ESS_MAP = {}
 if ESS_MULT != 1.0:
     _ess_lr = []
@@ -1148,6 +1153,7 @@ for bar in bars:
                     _ms_lvl = None
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
                                       bars=(s._exit_state.get(pos.contract, {}) or {}).get("bars"),
+                                      qty=pos.qty, prem=round(pos.entry_premium, 2),
                                       **(entry_meta or {})))
                 entry_meta = None
                 if COOLDOWN and pnl < 0:
@@ -1555,6 +1561,8 @@ for bar in bars:
             if ESS_MULT != 1.0 and ESS_MAP.get(dy) is not None and ESS_MAP[dy] < ESS_TH and qty > 0:
                 qty = max(1, int(qty * ESS_MULT))
                 entries_ess += 1
+            if KS_MULT != 1.0 and qty > 0:
+                qty = max(1, int(qty * KS_MULT))
             _open20 = bool(810 <= _hm < 830)
             if _open20 and OPEN20_BLOCK:
                 _rej(ts, "open20")
