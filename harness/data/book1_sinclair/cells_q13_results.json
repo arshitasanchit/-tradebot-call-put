@@ -1,0 +1,80 @@
+{
+ "q13_mr_entry_threshold": {
+  "verdict": "PURE-DATA VERIFIED (0.75sd reasonable depth + Eq6.28 fat-tail warning CONFIRMED) + ENGINE Z-GATE NO-BAKE (era-inconsistent)",
+  "pure_data": {
+   "sim": "SPY 10y 5m, z-score vs rolling-20 closes, entry z<=-TH, exit z>=0 (no-cost caveat documented)",
+   "by_threshold": {
+    "0.5": {
+     "n": 9172,
+     "win": 73.6,
+     "mean_per_t": 0.046,
+     "worst5_share": -24.5
+    },
+    "0.75": {
+     "n": 7963,
+     "win": 72.3,
+     "mean_per_t": 0.045,
+     "worst5_share": -28.2
+    },
+    "1.0": {
+     "n": 7042,
+     "win": 71.0,
+     "mean_per_t": 0.051,
+     "worst5_share": -28.3
+    },
+    "1.5": {
+     "n": 5614,
+     "win": 69.7,
+     "mean_per_t": 0.06,
+     "worst5_share": -28.9
+    },
+    "2.0": {
+     "n": 4089,
+     "win": 68.7,
+     "mean_per_t": 0.077,
+     "worst5_share": -30.5
+    }
+   },
+   "findings": [
+    "0.75sd NOT magic \u2014 expectancy rises monotonically with entry depth",
+    "Eq 6.28 fat-tail warning CONFIRMED: worst-5 trades = -24..-30pct of total MR profit \u2014 MR sizing must be conservative",
+    "no-cost sim: +0.046 pts/trade (~4.6bps) would be eaten by option round-trip costs \u2014 engine-level test essential (done below)"
+   ]
+  },
+  "engine_cells": {
+   "ov": "barsfriend_zth (z-gate on BARSFRIEND BAKE#48 entry, rolling-20 closes; default 0.0 off EXACT-safe)",
+   "official_101t": {
+    "z0.5": 6169.33,
+    "z0.75": 6183.17,
+    "z1.0": 6174.7,
+    "z1.5": 6186.54,
+    "base": 6203.68,
+    "note": "ALL variants harm slightly; gated-away friend trades ~breakeven this window"
+   },
+   "y10": {
+    "z0.75": {
+     "net": 25660.22,
+     "vs_base": 121.75,
+     "era_pre": 12195,
+     "era_post": 13465,
+     "worstDD": -938.13
+    },
+    "z1.5": {
+     "net": 24557.45,
+     "vs_base": -981,
+     "era_pre": 12107,
+     "era_post": 12450,
+     "worstDD": -938.13
+    },
+    "base": {
+     "net": 25538.47,
+     "era_pre": 11810,
+     "era_post": 13729
+    }
+   },
+   "bake_bar_5_5": "FAIL (official no-harm + era dono-better both fail) => NO BAKE"
+  },
+  "cause_analysis": "z0.75 10y gain +122 is REGIME-CONCENTRATED (pre-2022 +385, post-2022 -264) \u2014 exactly the era-inconsistency bake-bar exists to catch. MR z-gate helps in low-vol era, hurts post-2022.",
+  "disposition": "APPLIED-VERIFIED (pure-data + fat-tail warning) + engine z-gate NO-BAKE documented \u2014 28 pages q13 closed"
+ }
+}

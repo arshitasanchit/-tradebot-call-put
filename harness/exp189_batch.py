@@ -284,6 +284,13 @@ BARSFRIEND_VIXMAX = float(OV.get("barsfriend_vixmax", 0.0))
 BARSFRIEND_VIXPCTL = float(OV.get("barsfriend_vixpctl", 25.0))  # BAKE #48
 # exp244 dd-circuit-breaker: trip when equity < peak*(1-X), latch until new peak; 0 = off
 BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
+# BOOK MANTRA q13 (Sinclair 0.75sd MR-entry seekh + Eq 6.28 fat-tail warning):
+# z-score gate on BARSFRIEND (the engine's MR-flavored entry, BAKE #48) —
+# entry only when close z <= -ZTH vs rolling W closes. Default 0.0 = off (EXACT-safe).
+# Pure-data: per-trade expectancy RISES with depth (0.5sd +0.046 -> 2.0sd +0.077);
+# tail warning CONFIRMED: worst-5 trades = -24..-30pct of total MR profit.
+BF_ZTH = float(OV.get("barsfriend_zth", 0.0))
+BF_ZW = int(OV.get("barsfriend_zw", 20))
 # exp245 red-map bridge: block PUT entries on flat prev-day (pdchg -1..+1 pct), 0 = off
 FLATPUT_BLOCK = bool(OV.get("flatput_block", False))
 # exp246 seekh-apply: block PUT entry when entry close sits below X of day-range (dip-bottom fade guard); 0 = off
@@ -1310,6 +1317,11 @@ for bar in bars:
                 if _bf_ok and BARSFRIEND_NOFALL:
                     _dopen_f = day_stats.get(dy, {}).get("open")
                     _bf_ok = bool(_dopen_f is not None and _dopen_f > 0 and _fb2.close / _dopen_f - 1.0 >= -0.01)
+                if _bf_ok and BF_ZTH > 0.0 and len(closes_all) >= BF_ZW:
+                    _bf_zw = closes_all[-BF_ZW:]
+                    _bf_zm = sum(_bf_zw) / len(_bf_zw)
+                    _bf_zsd = math.sqrt(sum((x - _bf_zm) ** 2 for x in _bf_zw) / len(_bf_zw))
+                    _bf_ok = bool(_bf_zsd > 1e-9 and (_fb2.close - _bf_zm) / _bf_zsd <= -BF_ZTH)
                 if _bf_ok and BARSFRIEND_NOVIX and VIX_SPIKE.get(dy):
                     _bf_ok = False
                 if _bf_ok and BARSFRIEND_VIXMAX > 0.0 and _M15_VIX["fn"] is not None:

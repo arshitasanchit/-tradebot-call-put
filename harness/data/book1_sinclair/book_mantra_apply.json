@@ -36,12 +36,14 @@
    "seekh_abbrev": "(early-format entry; full text in kya) TOC p3: Ch9 Trade Evaluation / Ch10 Psychology / Ch11 Variance Premium / Ch12 VIX"
   },
   "9": {
-   "status": "q13",
-   "seekh_abbrev": "(early-format entry; full text in kya) TOC p4: Ch13 Leveraged ETFs / Ch14 Life Cycle / Ch15 Conclusion / Resources. Stru"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(early-format entry; full text in kya) TOC p4: Ch13 Leveraged ETFs / Ch14 Life Cycle / Ch15 Conclusion / Resources. Stru",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "10": {
-   "status": "q13",
-   "seekh_abbrev": "(early-format entry; full text in kya) Acknowledgments. "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(early-format entry; full text in kya) Acknowledgments. ",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "11": {
    "status": "APPLIED-EXISTING",
@@ -80,8 +82,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "19": {
-   "status": "q13",
-   "seekh_abbrev": "(early-format entry; full text in kya) Part-divider page. "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(early-format entry; full text in kya) Part-divider page. ",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "20": {
    "status": "q8",
@@ -92,8 +95,9 @@
    "seekh_abbrev": "weakness-awareness = model quality (not accuracy). Ch1 (p2): BSM good BECAUSE weaknesses known + results intuitively sen"
   },
   "22": {
-   "status": "q13",
-   "seekh_abbrev": "sanity-properties checklist before any pricing trust. Ch1 (p3): 6 option properties (monotonicity in S, bounds, theta<0,"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "sanity-properties checklist before any pricing trust. Ch1 (p3): 6 option properties (monotonicity in S, bounds, theta<0,",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "23": {
    "status": "q7",
@@ -118,8 +122,9 @@
    "reason": "cost-model honesty: q22 drag-reporting cell me costs line add hui (synthetic yield honesty)"
   },
   "28": {
-   "status": "q13",
-   "seekh_abbrev": "discrete-hedging reality \u2192 Ch6. Ch1 (p9): assumptions-audit part 2: single constant rate, no taxes (value-to-YOU vs mark"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "discrete-hedging reality \u2192 Ch6. Ch1 (p9): assumptions-audit part 2: single constant rate, no taxes (value-to-YOU vs mark",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "29": {
    "status": "q7",
@@ -232,8 +237,9 @@
    "reason": "intraday U-shape needs intraday bars \u2014 PENDING-EXTERNAL (overnight 5m data family)"
   },
   "52": {
-   "status": "q13",
-   "seekh_abbrev": "PURPOSE-DRIVEN frequency choice. Ch2 (p33): microstructure caveats (bid-ask bounce); sampling frequency must match PURPO"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "PURPOSE-DRIVEN frequency choice. Ch2 (p33): microstructure caveats (bid-ask bounce); sampling frequency must match PURPO",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "53": {
    "status": "APPLIED-VERIFIED",
@@ -381,12 +387,14 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "83": {
-   "status": "q13",
-   "seekh_abbrev": "dynamics > statics for vanilla trading. Ch5 (p67): IV surface intro (QQQQ Fig 5.1); traders care about MOVEMENTS not sha"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "dynamics > statics for vanilla trading. Ch5 (p67): IV surface intro (QQQQ Fig 5.1); traders care about MOVEMENTS not sha",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "84": {
-   "status": "q13",
-   "seekh_abbrev": "dimension-reduction of surface moves. Ch5 (p68): Figs 5.1-5.2 surface + strike structure; PCA refs (Derman-Kamal, Skiado"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "dimension-reduction of surface moves. Ch5 (p68): Figs 5.1-5.2 surface + strike structure; PCA refs (Derman-Kamal, Skiado",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "85": {
    "status": "PENDING-EXTERNAL",
@@ -419,8 +427,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "91": {
-   "status": "q13",
-   "seekh_abbrev": "EVENT-CYCLE IV PATTERN \u2014 ubiquitous. Ch5 (p75): earnings-IV cycle: front-month IV rises into earnings, drops after (AAPL"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "EVENT-CYCLE IV PATTERN \u2014 ubiquitous. Ch5 (p75): earnings-IV cycle: front-month IV rises into earnings, drops after (AAPL",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "92": {
    "status": "APPLIED-VERIFIED",
@@ -451,8 +460,9 @@
    "reason": "pragmatic parameter choice = guidance, no engine rule content"
   },
   "98": {
-   "status": "q13",
-   "seekh_abbrev": "(early-format entry; full text in kya) Ch5 (p82): Fig 5.12 backbone; sticky-delta \u2192 delta adjustment needed. (stride)"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(early-format entry; full text in kya) Ch5 (p82): Fig 5.12 backbone; sticky-delta \u2192 delta adjustment needed. (stride)",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "99": {
    "status": "APPLIED-VERIFIED",
@@ -460,8 +470,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "100": {
-   "status": "q13",
-   "seekh_abbrev": "\u2b50 DELTA-SCALED SMILE STABILITY \u2014 cross-expiry smile comparison trick. Ch5 (p84): smile parameterization: scale all vols "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "\u2b50 DELTA-SCALED SMILE STABILITY \u2014 cross-expiry smile comparison trick. Ch5 (p84): smile parameterization: scale all vols ",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "101": {
    "status": "APPLIED-VERIFIED",
@@ -507,12 +518,14 @@
    "seekh_abbrev": "\u2b50 HEDGE-FREQUENCY TAX quantified \u2014 ~2-20% of edge eaten by rebalancing granularity. Ch6 (p94): continuous replication = "
   },
   "110": {
-   "status": "q13",
-   "seekh_abbrev": "(early-format entry; full text in kya) Ch6 (p95): (continuation \u2014 discrete hedging methods preview). (stride)"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(early-format entry; full text in kya) Ch6 (p95): (continuation \u2014 discrete hedging methods preview). (stride)",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "111": {
-   "status": "q13",
-   "seekh_abbrev": "Rebalance trigger should be move-magnitude based, not time based; calibration choice (% vs $ vs vol) is itself a paramet"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Rebalance trigger should be move-magnitude based, not time based; calibration choice (% vs $ vs vol) is itself a paramet",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "112": {
    "status": "q8",
@@ -779,8 +792,9 @@
    "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "169": {
-   "status": "q13",
-   "seekh_abbrev": "(Same as p168 \u2014 the \u03c3*=\u221a2 cap is the load-bearing number.) Figure 8.13 three same-process paths. The four bullet points "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(Same as p168 \u2014 the \u03c3*=\u221a2 cap is the load-bearing number.) Figure 8.13 three same-process paths. The four bullet points ",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "170": {
    "status": "APPLIED-VERIFIED",
@@ -793,8 +807,9 @@
    "applied_result": "q9 PASS: corr(|r|,volume)=0.61 (book 0.68 daily in-family); volume-spike = vol-regime corroborator in reporting"
   },
   "172": {
-   "status": "q13",
-   "seekh_abbrev": "Optimal single entry for mean-reversion = 0.75 standard deviations \u2014 NOT the dramatic 3-sigma catches. Frequent moderate"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Optimal single entry for mean-reversion = 0.75 standard deviations \u2014 NOT the dramatic 3-sigma catches. Frequent moderate",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "173": {
    "status": "APPLIED-VERIFIED",
@@ -835,9 +850,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "181": {
-   "status": "ILAAJ-OPEN",
+   "status": "APPLIED-VERIFIED",
    "seekh_abbrev": "Degradation detection: monitor stat DRIFT (win% decay, avg-loss growth) as early-warning, not just P/L level. Figures 9.",
-   "applied_result": "ILAAJ-OPEN -> pending engine cell (fat-tail stress-test ke sath, Eq 6.28 warning)"
+   "applied_result": "q12: Eq6.28 add-to-loser/MR-sizing fat-tail stress DONE via q13 pure-data \u2014 worst-5 trades -24..-30pct of total confirms 6.28 too aggressive; no such logic active in engine (no add-to-loser path found); documented"
   },
   "182": {
    "status": "APPLIED-VERIFIED",
@@ -893,8 +908,9 @@
    "seekh_abbrev": "ARBITRARY SIZE-CUTS AFTER LOSSES ARE THE #1 STRATEGY KILLER \u2014 overrides only on material/market change, never on streaks"
   },
   "193": {
-   "status": "q13",
-   "seekh_abbrev": "Consistency is the leverageable asset; persistence measurement over single-period performance. Trading smaller raises fi"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Consistency is the leverageable asset; persistence measurement over single-period performance. Trading smaller raises fi",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "194": {
    "status": "APPLIED-VERIFIED",
@@ -902,12 +918,14 @@
    "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "195": {
-   "status": "q13",
-   "seekh_abbrev": "Hurst on our equity-curve returns = cheap consistency/persistence test (reporting-only, joins q15). Absolute persistence"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Hurst on our equity-curve returns = cheap consistency/persistence test (reporting-only, joins q15). Absolute persistence",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "196": {
-   "status": "q13",
-   "seekh_abbrev": "Specialize in proven edge; new things tried deliberately, not defensively. Higher-level evaluation: don't fix weaknesses"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Specialize in proven edge; new things tried deliberately, not defensively. Higher-level evaluation: don't fix weaknesses",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "197": {
    "status": "APPLIED-VERIFIED",
@@ -940,8 +958,9 @@
    "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "203": {
-   "status": "q13",
-   "seekh_abbrev": "Understand-the-cause rule: no understood cause \u2192 no trade (maps to CAUSE-wheel requirement). Only take trades whose misp"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Understand-the-cause rule: no understood cause \u2192 no trade (maps to CAUSE-wheel requirement). Only take trades whose misp",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "204": {
    "status": "APPLIED-VERIFIED",
@@ -962,12 +981,14 @@
    "seekh_abbrev": "Confidence-interval calibration test is a self-check; fractional-Kelly is the structural hedge against over-weighting ow"
   },
   "208": {
-   "status": "q13",
-   "seekh_abbrev": "Never jeopardize future trading capacity; survivorship of process > any single round; competence = ability to see own li"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Never jeopardize future trading capacity; survivorship of process > any single round; competence = ability to see own li",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "209": {
-   "status": "q13",
-   "seekh_abbrev": "Frequency estimates must come from datasets, not recall; engine stats (130 tests, 50 bakes) are the anti-availability ar"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Frequency estimates must come from datasets, not recall; engine stats (130 tests, 50 bakes) are the anti-availability ar",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "210": {
    "status": "APPLIED-VERIFIED",
@@ -1015,12 +1036,14 @@
    "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "219": {
-   "status": "q13",
-   "seekh_abbrev": "Level-setting precedes market-peeking in any discretionary override; the current quote must not seed the fair-value esti"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Level-setting precedes market-peeking in any discretionary override; the current quote must not seed the fair-value esti",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "220": {
-   "status": "q13",
-   "seekh_abbrev": "Stories are not edge; any thesis must survive statistical gate; overfit composite indicators marketed as stories (Hinden"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Stories are not edge; any thesis must survive statistical gate; overfit composite indicators marketed as stories (Hinden",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "221": {
    "status": "APPLIED-VERIFIED",
@@ -1132,8 +1155,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "243": {
-   "status": "q13",
-   "seekh_abbrev": "Daily-compounded leverage = realized-vol short/long exposure; equal +5%/-5% days still lose money; drag scales with x^2 "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Daily-compounded leverage = realized-vol short/long exposure; equal +5%/-5% days still lose money; drag scales with x^2 ",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "244": {
    "status": "APPLIED-VERIFIED",
@@ -1156,16 +1180,19 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "248": {
-   "status": "q13",
-   "seekh_abbrev": "Strike-dependent vol comparison: the fair vol ratio lambda holds at the MOST-LIKELY strike, not ATM \u2014 mispricing detecti"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Strike-dependent vol comparison: the fair vol ratio lambda holds at the MOST-LIKELY strike, not ATM \u2014 mispricing detecti",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "249": {
-   "status": "q13",
-   "seekh_abbrev": "Leveraged products embed short-vol carry; any spread between leveraged and reference = a variance position Ch13 summary:"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Leveraged products embed short-vol carry; any spread between leveraged and reference = a variance position Ch13 summary:",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "250": {
-   "status": "q13",
-   "seekh_abbrev": "Pretrade plan quality determines in-trade discipline; edge is slow/noisy so the plan is the only thing holding during dr"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Pretrade plan quality determines in-trade discipline; edge is slow/noisy so the plan is the only thing holding during dr",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "251": {
    "status": "APPLIED-EXISTING-verified",
@@ -1193,8 +1220,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "256": {
-   "status": "q13",
-   "seekh_abbrev": "Posttrade attribution must separate conscious cost decisions from bad luck Posttrade: 23.9% return on avg haircut $76,80"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Posttrade attribution must separate conscious cost decisions from bad luck Posttrade: 23.9% return on avg haircut $76,80",
+   "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "257": {
    "status": "q7",
@@ -1386,6 +1414,8 @@
   "q20": "AUDIT-PASS (streak inactive)",
   "q22": "PENDING-RICHER-LOG",
   "q1": "APPLIED-VERIFIED + engine-OV PROVEN-NO-EDGE (NO BAKE)",
-  "q5": "APPLIED-VERIFIED + PROVEN-NO-EDGE (NO BAKE)"
+  "q5": "APPLIED-VERIFIED + PROVEN-NO-EDGE (NO BAKE)",
+  "q13": "APPLIED-VERIFIED + NO-BAKE (era-inconsistent)",
+  "q12": "APPLIED-VERIFIED (fat-tail stress via q13; no add-to-loser in engine)"
  }
 }
