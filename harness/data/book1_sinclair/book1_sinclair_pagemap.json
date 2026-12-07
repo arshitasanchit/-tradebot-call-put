@@ -2,7 +2,7 @@
  "book": "Volatility Trading, 2nd ed \u2014 Euan Sinclair",
  "file": "_OceanofPDF.com_Volatility_Trading_2nd_ed_-_Euan_Sinclair.pdf",
  "total_pages": 298,
- "coverage": "298/298 pages mapped: 178 deep-read + 150 scan-level; zero omitted",
+ "coverage": "298/298 pages mapped: 203 deep-read + 95 scan-level remaining",
  "chapters": {
   "1_Option_Pricing": "pdf 20-31 (deep, complete)",
   "2_Volatility_Measurement": "pdf 32-53 (deep, complete)",
@@ -15,7 +15,7 @@
   "9-15": "scan-level",
   "Resources_Index": "scan-level",
   "7_Distribution_of_Hedged_Positions": "COMPLETE deep-read (b5 p131-143): path dependency, Kamal-Derman, hedge-vol choice, Table 7.3",
-  "9_Trade_Evaluation": "deep-read STARTED (b6 p176-181): records, goals, dd-duration, Table 9.1 template"
+  "9_Trade_Evaluation": "COMPLETE deep-read (b6 p176-181 + b7 p182-198): records, risk measures, goals, persistence, edge-death"
  },
  "top_engine_seekhs": [
   "Ch1: drift hedgeable, move-magnitude not; BSM=find-trades not risk-control; never estimate risk from the model that priced the trade",
@@ -114,6 +114,30 @@
    "id": "book1_q15",
    "seekh": "Ch9 p179-181: track drawdown DURATION + stat drift (win% decay, avg-loss growth) as early degradation warning; Sharpe on used vs allowed capital",
    "apply": "Extend harness reporting: per-module dd-duration + stat-drift metrics into staged JSONs (no engine surgery, reporting-only)",
+   "status": "QUEUED"
+  },
+  {
+   "id": "book1_q16",
+   "seekh": "p185 Lo/Christie: std(Sharpe) \u2248 same order as Sharpe on short samples \u2014 single-run SR is noise",
+   "apply": "harness reporting-only: add SR sampling-error context (sqrt formula 9.2) to verdict JSONs; never rank single-run SR",
+   "status": "QUEUED"
+  },
+  {
+   "id": "book1_q17",
+   "seekh": "p192: arbitrary size cuts after losing streaks = largest single profitability driver (badly); overrides only on material change",
+   "apply": "Codify override policy: streak-triggered size changes FORBIDDEN; document in AGENTS.md as rule (no engine surgery)",
+   "status": "QUEUED"
+  },
+  {
+   "id": "book1_q18",
+   "seekh": "p195: Hurst exponent on log returns = cheap absolute-persistence test",
+   "apply": "Add Hurst h to 10y verdict reporting (equity-curve log returns); h>0.5 = leverageable consistency",
+   "status": "QUEUED"
+  },
+  {
+   "id": "book1_q19",
+   "seekh": "p206: prediction overconfidence \u2014 wide strike range beats near-strike precision; elasticity punishes being almost-wrong",
+   "apply": "Review strike/wing placement logic: maximize range-of-profitability rather than peak-payout proximity",
    "status": "QUEUED"
   }
  ],
@@ -484,6 +508,106 @@
   "181": {
    "kya": "Figures 9.2/9.3 cumulative P/L and drawdown. Statistics interrelate (short straddle: more winning days but bigger losses). Watching stats over TIME detects strategy degradation faster than raw P/L.",
    "seekh": "Degradation detection: monitor stat DRIFT (win% decay, avg-loss growth) as early-warning, not just P/L level."
+  },
+  "182": {
+   "kya": "Style-drift early signals from stats; people not equally suited to long vs short vol; don't chase hot strategy, wait for regime swing; fundamental-view judgment calls must ALSO be tracked (incl. rejected trades); working bids/offers = quantifiable 'edge' that may be illusion.",
+   "seekh": "Every override and every rejection must be logged \u2014 untracked judgment calls are unmeasurable 'edges'."
+  },
+  "183": {
+   "kya": "Post-expiry analysis: segment long-vol vs short-vol trades, by SECTOR (retail stocks never worked for author \u2014 only sector breakdown revealed it). Daily P/L as $ and return on haircut; haircut is financing, NOT risk (15%-move rule overstates IBM risk, understates biotech risk).",
+   "seekh": "Sector-level performance attribution; haircut \u2260 risk measure \u2014 engine risk must be vol-based, not margin-based."
+  },
+  "184": {
+   "kya": "Sharpe ratio (9.1): strengths (simple, leverage-independent, industry standard) + weaknesses (risk-free rate ambiguity, historical basis).",
+   "seekh": "Sharpe useful but never sufficient \u2014 like BSM, an imperfect common framework."
+  },
+  "185": {
+   "kya": "Peso problem: high Sharpe from selling far-OTM options = risk not yet realized. Lo (2002): measured SR std = same order as the SR itself; example: true SR 0.66 over 100d, measured avg 0.5 with std 1.61 (Christie bias S/2T).",
+   "seekh": "SHORT-SAMPLE SHARPE IS NOISE: std(1.61) >> signal(0.5). Our verdicts must never rank on single-run Sharpe \u2014 10y + repeated runs mandatory."
+  },
+  "186": {
+   "kya": "Account-size ambiguity: return on used haircut vs allowed haircut (unused = breadth limitation \u2014 strategy with 1-2 trades/yr has limited capacity). Alternatives intro: volatility isn't 'bad', only LOSSES are bad; Figure 9.4 two equity curves, Sharpe 4.7 vs 7.4, upper 'better'.",
+   "seekh": "Return-on-used vs allowed capital distinction (q15); upside variance is not risk."
+  },
+  "187": {
+   "kya": "Sortino ratio (9.3, downside deviation); Calmar ratio (9.4) = excess return / max drawdown, 1.0 good \u2192 'x% return needs x% drawdown readiness'; Sterling (avg max dd over 3y minus 10%). All more prone to small-sample/peso errors. Need SEVERAL measures like several vol estimators.",
+   "seekh": "Calmar rule of thumb: expected return \u2248 dd you must be able to wear; multi-measure evaluation, no single magic stat."
+  },
+  "188": {
+   "kya": "Omega (9.5/9.6): full-distribution gain/loss ratio around threshold; = call/put on strategy at true (not risk-neutral) distribution. But extremes dominate omega \u2014 using whole distribution \u2260 robust measurement. Sharpe also fails on ORDER of returns.",
+   "seekh": "Full-distribution metrics still hostage to tail events; order-of-returns matters (path dependency again)."
+  },
+  "189": {
+   "kya": "K-ratio (Kestner): slope of regression on cumulative log returns / standard error of slope = t-score of 'true slope > 0'; comparable across track-record lengths (same sampling frequency). Figures 9.6/9.7: same 126 up(+1%)/126 down(-0.5%) days, both Sharpe 5.28, linear vs nonlinear curve \u2014 humans prefer linear.",
+   "seekh": "K-ratio adds consistency dimension Sharpe misses; smooth cumulative return = leverageable consistency."
+  },
+  "190": {
+   "kya": "All measures historical \u2014 quantify past balance, judgment decides future meaning. Conclusions: Sharpe strengths obvious not dominated; scalability > Sharpe (SR 3 with $1M capacity isn't a business); incentive gaming \u2192 independent risk management separate from trading.",
+   "seekh": "Independent risk oversight is structural protection, not bureaucracy \u2014 even honest traders drift into gaming their own metrics."
+  },
+  "191": {
+   "kya": "Setting goals via simulation: expected 100%/yr on haircut, SR 4 \u2014 one path +$2.5M, another \u2212$100K in a quarter. Pre-set reevaluation bands.",
+   "seekh": "Even excellent edge shows losing quarters \u2014 pre-committed benchmarks prevent variance-driven overreaction."
+  },
+  "192": {
+   "kya": "Example goal bands: >$400K = allocate more; $0-200K = cautious, same size; >$250K loss = stop and reevaluate. Do NOT drastically resize on recent results (80%-win-day scalper, two losing days = normal, arbitrary 50% cut = manager discomfort, not evidence); discretionary overrides become the LARGEST single driver of profitability.",
+   "seekh": "ARBITRARY SIZE-CUTS AFTER LOSSES ARE THE #1 STRATEGY KILLER \u2014 overrides only on material/market change, never on streaks. Directly protects our bake discipline."
+  },
+  "193": {
+   "kya": "Trading smaller raises fixed-cost drag; only trade ideas you'd fully size. Persistence: skill = REPEATABLE; consistency > return (smooth cumulative profits can be levered to any return). Relative vs absolute persistence distinction.",
+   "seekh": "Consistency is the leverageable asset; persistence measurement over single-period performance."
+  },
+  "194": {
+   "kya": "Relative persistence via cross-product ratio CPR = GG\u00b7BB/(GB\u00b7BG) (9.7), z-test (9.8): example 40 traders, CPR 1.23, z 0.32 \u2014 far from significant at 1.96.",
+   "seekh": "Ranking persistence needs big samples; mostly irrelevant to solo traders \u2014 absolute persistence is the real question."
+  },
+  "195": {
+   "kya": "Absolute persistence: Hurst exponent via R/S analysis: R/S = (aN)^h (9.12); h>0.5 persistent, <0.5 mean-reverting; log-regression (9.13) or Hurst quick approx (9.14, overstates >0.7, understates <0.4). Apply to LOG returns.",
+   "seekh": "Hurst on our equity-curve returns = cheap consistency/persistence test (reporting-only, joins q15)."
+  },
+  "196": {
+   "kya": "Higher-level evaluation: don't fix weaknesses \u2014 TRADE ONLY WHAT WORKS (trading isn't golf; no obligation to do all trade types). Diversification-from-fear and overconfidence both trap good specialists. Edge sources can die:",
+   "seekh": "Specialize in proven edge; new things tried deliberately, not defensively."
+  },
+  "197": {
+   "kya": "Edge death modes: (1) edge source disappears (QQQQ penny tick; baseball gambler 400% return 2003 \u2192 nothing 2007, market learned faster); (2) execution ability declines; (3) counterparties change (retail flow vs professionals). Compare current methodology vs winning-period behavior (shortcuts? boredom?). 'Would I choose this product today?' A million dollars is a million dollars \u2014 no minor leagues.",
+   "seekh": "Edge half-life is real: monitor stat-drift (q15) + periodically re-validate source; every 10y-era split is an edge-death check."
+  },
+  "198": {
+   "kya": "Ch9 summary: keep daily records; pre-established goals define success/failure; log ALL overrides; use multiple risk measures; don't quit on small-sample bad periods; consistency > level; focus on what works, stop what doesn't.",
+   "seekh": "The whole Ch9 = our harness philosophy: records, pre-set bands, multi-metric verdicts, no streak-driven overrides."
+  },
+  "199": {
+   "kya": "Ch10 Psychology: Bill James witchcraft quote; psychology is usually the EFFECT (losing money is unpleasant) not the cause; great psychology irrelevant without edge + money management; not self-help \u2014 behavioral psychology as edge-source AND trap.",
+   "seekh": "Psychology chapter = engine-relevant only via systematic biases of OTHERS (edge) and structural defenses of SELF."
+  },
+  "200": {
+   "kya": "Before blaming psychology, know the exact mechanism ('overconfidence + representativeness before earnings' is testable, 'fear and greed' is not). Behavioral finance: skeptics say just-so stories, biases often contradictory; truth in middle; virtually all non-arbitrage edges have a behavioral component.",
+   "seekh": "Every engine rule should name its mechanism precisely \u2014 testable cause or it's not a rule (CAUSE-wheel discipline)."
+  },
+  "201": {
+   "kya": "50+ biases catalogued; cognitive (education can fix) vs emotional (only exploit in others); biases \u2260 stupidity; everyone has them; knowing biases helps spot opportunities, evidence weak that it helps avoid own mistakes; CRT: higher cognitive ability \u2192 fewer biases but still substantial.",
+   "seekh": "Engine must DEFEND against own biases structurally (rules, pre-commitment) \u2014 knowledge alone doesn't (bias blind spot)."
+  },
+  "202": {
+   "kya": "CRT questions (bat-and-ball etc.); Bias Blind Spot study (West et al 2012): all show BBS, correlated with intelligence, awareness doesn't help. \u2192 trade with a partner; partner qualities list.",
+   "seekh": "Structural lesson: pre-committed rule frameworks are the 'partner' for a solo system \u2014 bake-bar = our critical friend."
+  },
+  "203": {
+   "kya": "Only take trades whose mispricing source is understood (arbitrage or psychology) \u2014 else can't know when it stops working. 10 thinking errors framework: cognitive vs emotional, trading examples, avoidance + exploitation.",
+   "seekh": "Understand-the-cause rule: no understood cause \u2192 no trade (maps to CAUSE-wheel requirement)."
+  },
+  "204": {
+   "kya": "Self-attribution bias (cognitive): success=skill, failure=bad luck; necessary dose for entrepreneurs but disaster untempered; OTM index put sellers' two edges (vol premium + drift) + blowup stories = 'clearinghouse panicked' etc., actually positive-expectation game with extreme downside; MM good run \u2192 attribute info-reading skill to luck \u2192 over-aggressive quotes; guard: no extra risk-taking after success streaks.",
+   "seekh": "After winning streaks: size stays RULE-BOUND (al_hot handles after-loss; after-WIN overconfidence needs symmetric guard). Best defense = statistical post-trade analysis."
+  },
+  "205": {
+   "kya": "Self-attribution: can't learn from errors if not seen as errors; luck is largest component of any single trade; good trades \u2260 winning trades; Gervais-Odean: bias decreases with experience.",
+   "seekh": "Judge TRADES by process quality, P/L by distribution \u2014 never single-trade attribution."
+  },
+  "206": {
+   "kya": "Overconfidence (cognitive): most prevalent/catastrophic; 'emotional socialism' (Steenbarger); Federer: confidence from ability not vice versa; DAX \u221220% 'I'll see it coming' quote; humans bad intuitive statisticians (near-certain projection of uncertain events). AtherGenics AGIX example: binary event, $45 calls at $1.15, certainty overconfidence; prediction overconfidence = too-narrow outcome range \u2014 buying 12.5s (4.5) gave broader profitability; trials failed, stock \u221260%, calls worthless.",
+   "seekh": "Near-strike maximization trap: option elasticity rewards being almost-right; WIDE strike range beats precision bets \u2014 our strike selection should maximize range of profitability, not peak payout."
   }
  },
  "scan_level": {
@@ -520,31 +644,6 @@
   "155": "[scan-level] MONEY MANAGEMENT | 0.6 | 0.7 | 0.8",
   "156": "[scan-level] MONEY MANAGEMENT | \u25a0 The amount bet becomes extremely large in situations where we have a | large amount of edge, that is, when the probability of a win is high or the | risk is very low.",
   "157": "[scan-level] MONEY MANAGEMENT | \u25a0 Effect of Parameter Mis-Estimation | In practical \ufb01nancial applications we will never really know the distribution | of outcomes of the trades. Do our errors in estimating the distribution",
-  "182": "[scan-level] TRADE EVALUATION | provide early signals of style drift. Finally, the more we dissect our results | the better. Familiarity with the results of our trading process is important. | We should be particularly wary of traders who cannot tell us how their",
-  "183": "[scan-level] TRADE EVALUATION | work? How often do you not sell the offer and end up chasing ever-lower | bids? There is no reason why you cannot quantify this. And as you can, | you should.",
-  "184": "[scan-level] TRADE EVALUATION | \u25a0 Risk-Adjusted Performance Measures | All measures of risk have weaknesses. Here we look at several of the | standard measures. Generally options traders are benchmarked to the return",
-  "185": "[scan-level] TRADE EVALUATION | \u25a0 The Sharpe ratio is based on historical numbers. This raises a number of | problems. The \ufb01rst is a form of the peso problem. Just because a strategy | hasn\u2019t had any losses in the past doesn\u2019t mean that it has no risk. Many",
-  "186": "[scan-level] TRADE EVALUATION | the capital the managers have allocated to the trade. If this money is not | entirely committed by the trader that re\ufb02ects lack of opportunity and | indicates breadth limitations of the strategy. This is a real effect. There",
-  "187": "[scan-level] TRADE EVALUATION | 0.02 | 0.04 | 0.06",
-  "188": "[scan-level] TRADE EVALUATION | errors. Another way to approach the issue is to risk term (the denominator) | on more than just the second moment of the return distribution. We could | use the entire distribution. The \ufb01rst two moments simply do not capture",
-  "189": "[scan-level] TRADE EVALUATION | 0.1 | 0.2 | 0.3",
-  "190": "[scan-level] TRADE EVALUATION | Like the other risk measures, the K ratio is de\ufb01ned as the ratio of | something good to something bad. Here the good thing is the slope of | the regression line \ufb01tted to the cumulative (logarithmic) returns, and the",
-  "191": "[scan-level] TRADE EVALUATION | \u25a0 Setting Goals | Now we have the necessary tools and statistics to estimate some reasonable | trading goals. This could be done using analytical formulae based on the",
-  "192": "[scan-level] TRADE EVALUATION | \u25a0 Pro\ufb01ts of more than $400,000 would indicate that everything is working | well and we can be reasonably con\ufb01dent that the trader is as good as | we expected. We might even consider allocating more capital to this",
-  "193": "[scan-level] TRADE EVALUATION | tested methodology that may generate hundreds or thousands of trades each | year with three or four externally generated override decisions? | Another reason against trading smaller in this way is that this reduces the",
-  "194": "[scan-level] TRADE EVALUATION | by applying the cross product ratio test. Here we split the time period in | two and look at the performances of each trader in each period. Those that | perform above the median (based on whatever criterion we might choose)",
-  "195": "[scan-level] TRADE EVALUATION | half indicates persistence. An exponent less than a half is indicative of | antipersistence or mean reversion. The Hurst exponent applies to data sets | that are statistically self-similar. This means that the statistical properties for",
-  "196": "[scan-level] TRADE EVALUATION | h when it is under 0.4. However, for short data series where regression | results will be unreliable it gives a reasonable estimate. | When applying rescaled range analysis to trading results, the time series",
-  "197": "[scan-level] TRADE EVALUATION | of more than 400 percent with a Sharpe ratio of 4. The bets were based | on extensive sabermetric analysis and computer simulations. By 2007 his | return had dwindled to nothing. He had learned more about baseball, but",
-  "198": "[scan-level] TRADE EVALUATION | \u25a0 All instances where a trading signal is overridden, either by a trader or a | manager, should be noted so that we know how successful such calls are. | \u25a0 All risk measures have weaknesses. Like our use of different volatility",
-  "199": "[scan-level] CHAPTER 10 | Psychology | T | he baseball writer, guru, and iconoclast Bill James once said,",
-  "200": "[scan-level] PSYCHOLOGY | can create market conditions that we can take advantage of, and how it can | lead us astray. This is important, as psychological biases are probably the | drivers behind most sources of edge available to a volatility trader.",
-  "201": "[scan-level] PSYCHOLOGY | More than 50 different behavioral biases, or systematic errors of | judgment, have been identi\ufb01ed (for an excellent repository of research | and papers, go to www.behavioural\ufb01nance.net). Currently, no generally",
-  "202": "[scan-level] PSYCHOLOGY | The CRT consists of three questions. Each has an \u2018\u2018obvious\u2019\u2019 but incorrect | answer and a correct answer that is simple enough to understand once the | obvious error is pointed out. The questions are:",
-  "203": "[scan-level] PSYCHOLOGY | \u25a0 Personable. You will be spending a lot of time around this person. You | needn\u2019t necessarily be great friends, but there must be a certain amount | of tolerance and mutual respect.",
-  "204": "[scan-level] PSYCHOLOGY | 30 delta puts and hedging their overall exposure by buying at-the-money or | upside options. There is a consistency in their stories: They carefully and | skillfully select the appropriate strike to sell and use their execution skills to",
-  "205": "[scan-level] PSYCHOLOGY | of other factors that were never even considered in our pretrade analysis. | Try to be as objective as possible and engage in as much posttrade analysis | as possible. Solid statistical analysis is the best defense against this bias. Try",
-  "206": "[scan-level] PSYCHOLOGY | the overcon\ufb01dence of individuals. Many technological and entrepreneurial | breakthroughs are examples of people succeeding against the odds. Over- | con\ufb01dent people attempt things that perfectly rational people would not.",
   "207": "[scan-level] PSYCHOLOGY | a position consisting of only the April 45 calls, and it is sometimes possible | that a trade that looks foolish in isolation can be perfectly acceptable when | incorporated into a portfolio of options or strategies.)",
   "208": "[scan-level] PSYCHOLOGY | \u25a0 The excessive trading of overcon\ufb01dent individuals leads to an increase of | volatility. Together, these last two effects probably help the formation | of price bubbles, which are characterized by strongly trending prices and",
   "209": "[scan-level] PSYCHOLOGY | these \ufb01ndings, giving a number of excuses. They said some picks came from | the \u2018\u2018Lightning Round\u2019\u2019 and should be excluded. They said viewers should | wait for a week before trading his recommendations. They said investors",
