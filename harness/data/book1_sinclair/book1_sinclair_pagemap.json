@@ -1,8 +1,8 @@
 {
- "book": "Volatility Trading, 2nd ed \u2014 Euan Sinclair",
+ "book": "Volatility Trading, 2nd ed — Euan Sinclair",
  "file": "_OceanofPDF.com_Volatility_Trading_2nd_ed_-_Euan_Sinclair.pdf",
  "total_pages": 298,
- "coverage": "298/298 pages mapped: 203 deep-read + 95 scan-level remaining",
+ "coverage": "229/298 deep, 69 scan-level remaining: [94, 95, 105, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298]",
  "chapters": {
   "1_Option_Pricing": "pdf 20-31 (deep, complete)",
   "2_Volatility_Measurement": "pdf 32-53 (deep, complete)",
@@ -15,16 +15,18 @@
   "9-15": "scan-level",
   "Resources_Index": "scan-level",
   "7_Distribution_of_Hedged_Positions": "COMPLETE deep-read (b5 p131-143): path dependency, Kamal-Derman, hedge-vol choice, Table 7.3",
-  "9_Trade_Evaluation": "COMPLETE deep-read (b6 p176-181 + b7 p182-198): records, risk measures, goals, persistence, edge-death"
+  "9_Trade_Evaluation": "COMPLETE deep-read (b6 p176-181 + b7 p182-198): records, risk measures, goals, persistence, edge-death",
+  "Ch10 Psychology & Decision Making": "COMPLETE (b7 p199-206 start + b8 207-224: overconfidence/availability/short-termism/loss-aversion/conservatism/representativeness(Feller streak formula)/confirmation/hindsight/anchoring/narrative-fallacy/prospect-theory->fractional-Kelly)",
+  "Ch11 Generating Returns through Volatility": "IN-PROGRESS (b8 p225-232: alpha-vs-beta, variance premium evidence, VIX<35 and EWMA filters, index-only effect Table 11.1, dispersion/skewness premium)"
  },
  "top_engine_seekhs": [
   "Ch1: drift hedgeable, move-magnitude not; BSM=find-trades not risk-control; never estimate risk from the model that priced the trade",
   "Ch2: estimator-spread (Parkinson/close-close) = intraday-range signal; b(N) small-sample vol bias; overnight variance-share ~85% stocks/90% index",
   "Ch3: overnight returns carry the TAILS (JNJ 119.4 vs 7.1 kurtosis); neg returns 13% bigger than pos (21/24 yrs); vol-volume corr 0.85; 200DMA regime split: median vol 21.6% vs 12.1%",
-  "Ch4: EWMA 'stupid' for events \u2014 event-aware exclusion; GARCH flat-likelihood instability; CONES>points; VOL-PREMIUM vs VIX table: 27.75%\u219219.78%\u219213.73%\u21929.26%\u2192\u221211.52% (VIX>50 flips!); de-bias by average premium (3.09 S&P)",
-  "Ch5: level-shift = 65-80% of IV variation; delta-scaled smile stable across expiries; VIX 2-regime + vol-of-VIX\u221dlevel; term-structure OVERREACTION (back months overshoot, persistent 20+yrs)",
+  "Ch4: EWMA 'stupid' for events — event-aware exclusion; GARCH flat-likelihood instability; CONES>points; VOL-PREMIUM vs VIX table: 27.75%→19.78%→13.73%→9.26%→−11.52% (VIX>50 flips!); de-bias by average premium (3.09 S&P)",
+  "Ch5: level-shift = 65-80% of IV variation; delta-scaled smile stable across expiries; VIX 2-regime + vol-of-VIX∝level; term-structure OVERREACTION (back months overshoot, persistent 20+yrs)",
   "Ch6: hedge-frequency tax 2-20% of edge; bid/ask bounce makes flat-delta impossible",
-  "Ch8: f = edge/variance; full-Kelly = 1/3 chance of halving before doubling; fractional Kelly table (0.4\u219294.1%); Kelly dominance takes 157-10,286 YEARS \u2014 human-timescale sizing must respect drawdown",
+  "Ch8: f = edge/variance; full-Kelly = 1/3 chance of halving before doubling; fractional Kelly table (0.4→94.1%); Kelly dominance takes 157-10,286 YEARS — human-timescale sizing must respect drawdown",
   "Ch6: Optimal hedging = BAND not continuous; long gamma lets deltas run, short gamma hedges defensively (HN asymmetry)",
   "Ch6: Hedge-tax can exceed edge (Leland: 10% fair vol + 1% spread + daily hedge needs 15.9% IV breakeven); chop must be decomposed into vol-component vs spread-component",
   "Ch7: Hedged P/L is path-dependent; correct vol call != profit; dispersion ~ 0.44*Vega*sigma/sqrt(N) (Kamal-Derman)",
@@ -44,7 +46,7 @@
   },
   {
    "seekh": "overnight tail-carrier",
-   "test": "SPY overnight vs intraday kurtosis 10y \u2014 confirm engine overnight-avoidance",
+   "test": "SPY overnight vs intraday kurtosis 10y — confirm engine overnight-avoidance",
    "status": "QUEUED"
   },
   {
@@ -71,18 +73,18 @@
   {
    "id": "book1_q8",
    "seekh": "Hedging at implied = deterministic P/L; hedging at realized = noisy path, uncertain final",
-   "apply": "Compare fixed-target vs trailing exit styles conditioned on regime (engine SmartExit variants) on 10y \u2014 path-certainty vs amount-certainty dial",
+   "apply": "Compare fixed-target vs trailing exit styles conditioned on regime (engine SmartExit variants) on 10y — path-certainty vs amount-certainty dial",
    "status": "QUEUED"
   },
   {
    "id": "book1_q9",
-   "seekh": "\u03c3\u00b2 \u221d volume (square-root impact law corollary, Ch6 p127)",
-   "apply": "Volume feature for vol-regime split \u2014 NEEDS volume data: check dataset; if absent PENDING-EXTERNAL",
+   "seekh": "σ² ∝ volume (square-root impact law corollary, Ch6 p127)",
+   "apply": "Volume feature for vol-regime split — NEEDS volume data: check dataset; if absent PENDING-EXTERNAL",
    "status": "QUEUED (data check first)"
   },
   {
    "id": "book1_q10",
-   "seekh": "Kamal-Derman \u03c3_P/L \u2248 0.44*Vega*\u03c3/\u221aN (p136)",
+   "seekh": "Kamal-Derman σ_P/L ≈ 0.44*Vega*σ/√N (p136)",
    "apply": "Per-trade sizing sanity: expected P/L dispersion cap vs AdaptiveRiskManager limits (joins book1_q5 Kelly cell)",
    "status": "QUEUED"
   },
@@ -118,7 +120,7 @@
   },
   {
    "id": "book1_q16",
-   "seekh": "p185 Lo/Christie: std(Sharpe) \u2248 same order as Sharpe on short samples \u2014 single-run SR is noise",
+   "seekh": "p185 Lo/Christie: std(Sharpe) ≈ same order as Sharpe on short samples — single-run SR is noise",
    "apply": "harness reporting-only: add SR sampling-error context (sqrt formula 9.2) to verdict JSONs; never rank single-run SR",
    "status": "QUEUED"
   },
@@ -136,127 +138,139 @@
   },
   {
    "id": "book1_q19",
-   "seekh": "p206: prediction overconfidence \u2014 wide strike range beats near-strike precision; elasticity punishes being almost-wrong",
+   "seekh": "p206: prediction overconfidence — wide strike range beats near-strike precision; elasticity punishes being almost-wrong",
    "apply": "Review strike/wing placement logic: maximize range-of-profitability rather than peak-payout proximity",
+   "status": "QUEUED"
+  },
+  {
+   "id": "q20",
+   "seekh": "Streak-no-upsizing: 8 consecutive wins at 55% win-rate has ~31% probability (Feller run formula Eq 10.1-10.3) — win-streaks must NEVER increase position size or trigger strategy-change conclusions",
+   "apply": "Check engine/AdaptiveRiskManager for any win-streak-based size scaling; if present, add streak-guard OV (cap: no size increase on N-win streaks); also add streak-probability line to reporting",
+   "status": "QUEUED"
+  },
+  {
+   "id": "q21",
+   "seekh": "VIX-regime filters for short-vol: level filter VIX<35 (robust, SR 1.30) vs VIX<EWMA(0.95) (SR 1.68 dd 10.3% but Sinclair flags curve-fit risk — MA edge existed only pre-2004)",
+   "apply": "On our VIX series: verify premium-by-bucket (q2) then test VIX<35 level-gate and VIX<EWMA gate as OV contexts on 10y; require era-dono-better stability (both halves) before any bake — Sinclair's own warning is the gate",
    "status": "QUEUED"
   }
  ],
  "deep_read": {
-  "1": "Cover: VOLATILITY TRADING. \u2014 (identification page)",
+  "1": "Cover: VOLATILITY TRADING. — (identification page)",
   "2": "Wiley Trading series blurb. Seekh: book-series context, no engine content.",
   "3": "Title page (2nd ed, Euan Sinclair).",
-  "4": "Copyright/ISBN. Seekh: 2013 edition \u2014 VIX-era data, 2008 crash in sample.",
-  "5": "Dedication. \u2014",
+  "4": "Copyright/ISBN. Seekh: 2013 edition — VIX-era data, 2008 crash in sample.",
+  "5": "Dedication. —",
   "6": "TOC p1: Ch1 Option Pricing / Ch2 Volatility Measurement / Ch3 Stylized Facts. Structure map.",
   "7": "TOC p2: Ch4 Forecasting / Ch5 IV Dynamics / Ch6 Hedging / Ch7 Distribution / Ch8 Money Mgmt. Structure map.",
   "8": "TOC p3: Ch9 Trade Evaluation / Ch10 Psychology / Ch11 Variance Premium / Ch12 VIX. Structure map.",
   "9": "TOC p4: Ch13 Leveraged ETFs / Ch14 Life Cycle / Ch15 Conclusion / Resources. Structure map.",
-  "10": "Acknowledgments. \u2014",
-  "11": "Intro-2nd-ed (i): vol-market changes; exchange-listed vol products. Seekh: process > rules \u2014 markets evolve, rules obsolete, principles durable.",
-  "12": "Intro (ii): trading-philosophy \u2014 success = profits; tools need only be useful, not provable/true. Seekh: pragmatism-dharm (humara paper-forensic vs engine-net seekh ka bada-bhai).",
-  "13": "Intro (iii): 'no magic-rules list' \u2014 general principles only; edge, variance, appropriate size = 3 firm pillars. Seekh: 3-pillar checklist har bake ke liye.",
-  "14": "Intro (iv): intuition vs systematic; measurable = manageable. Seekh: jo measure nahi hota wo manage nahi hota \u2014 humara EXACT-baseline discipline ka justification.",
+  "10": "Acknowledgments. —",
+  "11": "Intro-2nd-ed (i): vol-market changes; exchange-listed vol products. Seekh: process > rules — markets evolve, rules obsolete, principles durable.",
+  "12": "Intro (ii): trading-philosophy — success = profits; tools need only be useful, not provable/true. Seekh: pragmatism-dharm (humara paper-forensic vs engine-net seekh ka bada-bhai).",
+  "13": "Intro (iii): 'no magic-rules list' — general principles only; edge, variance, appropriate size = 3 firm pillars. Seekh: 3-pillar checklist har bake ke liye.",
+  "14": "Intro (iv): intuition vs systematic; measurable = manageable. Seekh: jo measure nahi hota wo manage nahi hota — humara EXACT-baseline discipline ka justification.",
   "15": "Intro (v): BSM as trader-language; 'model blown-up-by-others = good model' (known weaknesses). Seekh: apne engine ki known weaknesses document karo (bake-bar = usi ka operational form).",
-  "16": "Intro (vi): roadmap \u2014 vol clusters/mean-reversion/seasonality; forecast + range (cones); IV surface dynamics; hedging = risk-shaping. Seekh: point-estimate nahi, RANGE chahiye (vol cones).",
-  "17": "Intro (vii): Kelly/sizing chapter\u9884\u544a; traders under-appreciate sizing. Seekh: sizing \u2260 afterthought \u2014 humara AdaptiveRiskManager + BAKE #50 echo yahan ka theory hai.",
+  "16": "Intro (vi): roadmap — vol clusters/mean-reversion/seasonality; forecast + range (cones); IV surface dynamics; hedging = risk-shaping. Seekh: point-estimate nahi, RANGE chahiye (vol cones).",
+  "17": "Intro (vii): Kelly/sizing chapter预告; traders under-appreciate sizing. Seekh: sizing ≠ afterthought — humara AdaptiveRiskManager + BAKE #50 echo yahan ka theory hai.",
   "18": "Intro (viii): trade-evaluation most-overlooked; psychology defensive+offensive; variance premium. Seekh: record-keeping = most important aspect (humara CHECKPOINT/JSON-staging discipline).",
-  "19": "Part-divider page. \u2014",
+  "19": "Part-divider page. —",
   "20": "Ch1-Option-Pricing (p1): trade needs model only for pre-expiry opinions; model = translation framework, not truth. Seekh: model comparison-across, not truth-claim.",
   "21": "Ch1 (p2): BSM good BECAUSE weaknesses known + results intuitively sensible. Delta-hedge = directional-risk offset, obvious before math. Seekh: weakness-awareness = model quality (not accuracy).",
   "22": "Ch1 (p3): 6 option properties (monotonicity in S, bounds, theta<0, uncertainty>0, rates, dividends). Seekh: sanity-properties checklist before any pricing trust.",
-  "23": "Ch1 (p4): delta-hedged portfolio P&L decomposition: 0.5\u00b7\u0393\u00b7(\u0394S)\u00b2 + \u03b8 \u2212 r(C\u2212\u0394S). Gamma = profit\u221d(move)\u00b2, theta = cost, financing = lend. Seekh: CORE-FORMULA \u2014 hedged-option P&L; (\u0394S)\u00b2 magnitude central.",
-  "24": "Ch1 (p5): (\u0394S)\u00b2 \u2248 \u03c3\u00b2S\u00b2 on average; BSM-equation 0.5\u03c3\u00b2S\u00b2\u0393 + \u03b8 \u2212 r(C\u2212\u0394S)=0; DRIFT HEDGEABLE AWAY, magnitude not. Seekh: drift-free edge = humara overnight-theta finding ka exact theory (exp284-era).",
-  "25": "Ch1 (p6): two uses of model: forecast-vol\u2192price OR price\u2192implied-vol; edge = \u03c3\u00b2 \u2212 \u03c3\u00b2_implied. Seekh: implied-vs-realized spread = the trade.",
-  "26": "Ch1 (p7): vega-P&L form: vega\u00b7(\u03c3 \u2212 \u03c3_implied); linear in vol, realized as sum of hedges; gamma path-dependence. Seekh: vol-edge linear approx \u2014 path-dependence warning (Ch7\u9884\u544a).",
-  "27": "Ch1 (p8): assumptions-audit part 1: tradable underlying, dividends/storage, shorting-fees as fake-dividend. Seekh: costs must enter synthetic yield \u2014 engine cost-model honesty.",
-  "28": "Ch1 (p9): assumptions-audit part 2: single constant rate, no taxes (value-to-YOU vs market), tradable-in-any-size (min-ticket \u2192 discrete hedging). Seekh: discrete-hedging reality \u2192 Ch6.",
-  "29": "Ch1 (p10): assumptions-audit part 3: vol NOT constant (vega inconsistency accepted), normal-returns false \u2192 smile; jumps unhedgeable \u2192 semi-static hedging. Seekh: smile = wrong-number-in-wrong-formula-right-price.",
-  "30": "Ch1 (p11): BSM robust as pricing/translation tool, NOT risk control; tail risk \u2260 Gaussian moments; never estimate risk from same model that priced it. Seekh: RISK-MODEL SEPARATION \u2014 huge; humara worstDD checks external to engine-optimism.",
-  "31": "Ch1 Summary (p12): 4 properties \u2014 drift hedgeable, magnitude not, assumptions remembered, BSM=find-trades not risk-control. Seekh: 4-line chapter-dharm.",
+  "23": "Ch1 (p4): delta-hedged portfolio P&L decomposition: 0.5·Γ·(ΔS)² + θ − r(C−ΔS). Gamma = profit∝(move)², theta = cost, financing = lend. Seekh: CORE-FORMULA — hedged-option P&L; (ΔS)² magnitude central.",
+  "24": "Ch1 (p5): (ΔS)² ≈ σ²S² on average; BSM-equation 0.5σ²S²Γ + θ − r(C−ΔS)=0; DRIFT HEDGEABLE AWAY, magnitude not. Seekh: drift-free edge = humara overnight-theta finding ka exact theory (exp284-era).",
+  "25": "Ch1 (p6): two uses of model: forecast-vol→price OR price→implied-vol; edge = σ² − σ²_implied. Seekh: implied-vs-realized spread = the trade.",
+  "26": "Ch1 (p7): vega-P&L form: vega·(σ − σ_implied); linear in vol, realized as sum of hedges; gamma path-dependence. Seekh: vol-edge linear approx — path-dependence warning (Ch7预告).",
+  "27": "Ch1 (p8): assumptions-audit part 1: tradable underlying, dividends/storage, shorting-fees as fake-dividend. Seekh: costs must enter synthetic yield — engine cost-model honesty.",
+  "28": "Ch1 (p9): assumptions-audit part 2: single constant rate, no taxes (value-to-YOU vs market), tradable-in-any-size (min-ticket → discrete hedging). Seekh: discrete-hedging reality → Ch6.",
+  "29": "Ch1 (p10): assumptions-audit part 3: vol NOT constant (vega inconsistency accepted), normal-returns false → smile; jumps unhedgeable → semi-static hedging. Seekh: smile = wrong-number-in-wrong-formula-right-price.",
+  "30": "Ch1 (p11): BSM robust as pricing/translation tool, NOT risk control; tail risk ≠ Gaussian moments; never estimate risk from same model that priced it. Seekh: RISK-MODEL SEPARATION — huge; humara worstDD checks external to engine-optimism.",
+  "31": "Ch1 Summary (p12): 4 properties — drift hedgeable, magnitude not, assumptions remembered, BSM=find-trades not risk-control. Seekh: 4-line chapter-dharm.",
   "32": "Ch2-Volatility-Measurement (p13): estimators (close/close, Parkinson, Rogers/Satchell, Garman/Klass, Yang/Zhang); efficiency vs bias; cones; 'cheap/rich seldom good alone'. Seekh: estimator-choice matters; cheap-for-a-reason warning.",
-  "33": "Ch2 (p14): vol measurement \u2260 price measurement; instantaneous vol unobservable; 100+ forecasting refs (Poon 2005). Seekh: estimator pluralism \u2014 no single truth.",
-  "34": "Ch2 (p15): variance def 2.1a; dividend/split adjustment MUST (3% ex-div = 48% annualized artifact!); percentage-preserving backward adjustment factor (1\u2212div/price). Seekh: DATA-ADJUSTMENT TRAP \u2014 unadjusted series = fake vol (engine data hygiene).",
-  "35": "Ch2 (p16): set mean=0 (2.1b) \u2014 drift estimate too noisy, removing it increases accuracy; N/(N\u22121) unbiased variance (2.2); Excel VAR uses 1/(N\u22121) convention. Seekh: zero-mean return convention = standard.",
+  "33": "Ch2 (p14): vol measurement ≠ price measurement; instantaneous vol unobservable; 100+ forecasting refs (Poon 2005). Seekh: estimator pluralism — no single truth.",
+  "34": "Ch2 (p15): variance def 2.1a; dividend/split adjustment MUST (3% ex-div = 48% annualized artifact!); percentage-preserving backward adjustment factor (1−div/price). Seekh: DATA-ADJUSTMENT TRAP — unadjusted series = fake vol (engine data hygiene).",
+  "35": "Ch2 (p16): set mean=0 (2.1b) — drift estimate too noisy, removing it increases accuracy; N/(N−1) unbiased variance (2.2); Excel VAR uses 1/(N−1) convention. Seekh: zero-mean return convention = standard.",
   "36": "Ch2 (p17): sqrt of variance biased LOW (Jensen); sample-std distribution (2.4) shifts right with N; b(N) correction factor (2.6). Seekh: vol estimates systematically low at small N.",
-  "37": "Ch2 (p18): TABLE 2.1 b(N): N=5\u21920.841, 10\u21920.923, 20\u21920.962, 50\u21920.985, 100\u21920.992, 200\u21920.996; estimator inefficient \u2014 var(s) formula (2.7), Fig 2.2 convergence. Seekh: 20-day vol estimate \u22484% low before correction.",
-  "38": "Ch2 (p19): b(N)\u00b2 \u2248 1\u22123/2N; var(s) \u2248 \u03c3\u00b2/2N; confidence-interval table. Seekh: CI of vol ~\u03c3/\u221a(2N) \u2014 sampling error huge at small N (30d window \u2248 13% rel. error!).",
-  "39": "Ch2 (p20): typical-move translation: \u03c3 \u2248 19.896\u00b7mean|R| (2.11); avg move \u2248 \u03c3S/20 (2.13). Seekh: 'daily move \u00d7 20 = annualized vol' quick rule \u2014 1% daily \u2248 20% annual (NOT 16%).",
-  "40": "Ch2 (p21): Parkinson (2.14) \u2014 range-based, 5\u00d7 efficient; biased LOW by discrete sampling (Table 2.3: N=5\u21920.55, N=200\u21920.92). Seekh: range estimators underestimate (can't observe true extremes).",
-  "41": "Ch2 (p22): Parkinson bias-high misconception debunked (tradability irrelevant to estimation); Garman-Klass (2.15) \u2014 8\u00d7 efficient, worse bias (Table 2.4: N=5\u21920.38). Seekh: efficiency \u2260 unbiasedness; both need correction.",
-  "42": "Ch2 (p23): real-data correlations between estimators \u22480.91-0.999 (Table 2.5b) \u2014 much higher than simulated; first-exit-time viewpoint intro ('how fast' vs 'how far'). Seekh: on real data estimators nearly agree \u2014 differences are regime-info, not noise.",
-  "43": "Ch2 (p24): Fig 2.3 SPY corridor crossings; E[\u03c4] = \u0394\u00b2/\u03c3\u00b2 (2.18); \u03c3 = \u0394/\u221aE[\u03c4] (2.19); Jensen bias note. Seekh: BARRIER-VOL formula \u2014 vol from crossing times.",
-  "44": "Ch2 (p25): second-order bias correction (2.26): single-observation factor 0.8; Table 2.6 convergence (n=5\u21920.952, n=50\u21920.995). Seekh: bias shrinks fast with n.",
-  "45": "Ch2 (p26): Fig 2.4 barrier-method estimate dispersion (std 0.028) vs close-to-close (std 0.048) \u2192 barrier \u22481.7\u00d7 efficient; natural for ONLINE estimation. Seekh: streaming vol-estimation pattern.",
-  "46": "Ch2 (p27): estimator scorecards (good/bad) \u2014 close-close (well-understood, slow), Parkinson (separate info, GBM-only). Seekh: estimator = information-choice.",
-  "47": "Ch2 (p28): more scorecards \u2014 Garman-Klass (efficient, biased, no jumps), Yang-Zhang (drift+jumps, most efficient, degrades if jump-dominated), first-exit (online, HF-data). CONCLUSION: no single best; Parkinson/close-close ratio = intraday-range signal (ADR predictability). Seekh: ESTIMATOR-SPREAD AS SIGNAL \u2014 e.g. Parkinson\u226bclose-close = intraday-range-driven vol.",
-  "48": "Ch2 (p29): HF-data benefits; Fig 2.6 two paths same OHLC \u2014 hidden path info; microstructure noise at \u22641min (bid-ask 0.1% \u2248 2% vol error at 15min). Seekh: OHLC-blind to path; microstructure floor for sampling frequency.",
-  "49": "Ch2 (p30): sampling 15-30min sweet spot; overnight-return handling \u2014 3 methods; preferred: intraday-returns + variance-share adjustment (2.27 vs 2.28). Seekh: OVERNIGHT = separate variance component.",
-  "50": "Ch2 (p31): variance-share: US stocks ~85% intraday, indices ~90%, ADRs 60-70%; 250 half-hour bars = 20 days of calendar. Seekh: HF-data shrinks effective lookback \u2014 fresher estimate, less sampling error.",
-  "51": "Ch2 (p32): Figs 2.7-2.9 intraday vol U-shape: peak at open, midday lull, close resurgence (MSFT/C/DNA); documented across asset classes. Seekh: INTRADAY-VOL U-SHAPE \u2014 engine bar/period selection relevant.",
+  "37": "Ch2 (p18): TABLE 2.1 b(N): N=5→0.841, 10→0.923, 20→0.962, 50→0.985, 100→0.992, 200→0.996; estimator inefficient — var(s) formula (2.7), Fig 2.2 convergence. Seekh: 20-day vol estimate ≈4% low before correction.",
+  "38": "Ch2 (p19): b(N)² ≈ 1−3/2N; var(s) ≈ σ²/2N; confidence-interval table. Seekh: CI of vol ~σ/√(2N) — sampling error huge at small N (30d window ≈ 13% rel. error!).",
+  "39": "Ch2 (p20): typical-move translation: σ ≈ 19.896·mean|R| (2.11); avg move ≈ σS/20 (2.13). Seekh: 'daily move × 20 = annualized vol' quick rule — 1% daily ≈ 20% annual (NOT 16%).",
+  "40": "Ch2 (p21): Parkinson (2.14) — range-based, 5× efficient; biased LOW by discrete sampling (Table 2.3: N=5→0.55, N=200→0.92). Seekh: range estimators underestimate (can't observe true extremes).",
+  "41": "Ch2 (p22): Parkinson bias-high misconception debunked (tradability irrelevant to estimation); Garman-Klass (2.15) — 8× efficient, worse bias (Table 2.4: N=5→0.38). Seekh: efficiency ≠ unbiasedness; both need correction.",
+  "42": "Ch2 (p23): real-data correlations between estimators ≈0.91-0.999 (Table 2.5b) — much higher than simulated; first-exit-time viewpoint intro ('how fast' vs 'how far'). Seekh: on real data estimators nearly agree — differences are regime-info, not noise.",
+  "43": "Ch2 (p24): Fig 2.3 SPY corridor crossings; E[τ] = Δ²/σ² (2.18); σ = Δ/√E[τ] (2.19); Jensen bias note. Seekh: BARRIER-VOL formula — vol from crossing times.",
+  "44": "Ch2 (p25): second-order bias correction (2.26): single-observation factor 0.8; Table 2.6 convergence (n=5→0.952, n=50→0.995). Seekh: bias shrinks fast with n.",
+  "45": "Ch2 (p26): Fig 2.4 barrier-method estimate dispersion (std 0.028) vs close-to-close (std 0.048) → barrier ≈1.7× efficient; natural for ONLINE estimation. Seekh: streaming vol-estimation pattern.",
+  "46": "Ch2 (p27): estimator scorecards (good/bad) — close-close (well-understood, slow), Parkinson (separate info, GBM-only). Seekh: estimator = information-choice.",
+  "47": "Ch2 (p28): more scorecards — Garman-Klass (efficient, biased, no jumps), Yang-Zhang (drift+jumps, most efficient, degrades if jump-dominated), first-exit (online, HF-data). CONCLUSION: no single best; Parkinson/close-close ratio = intraday-range signal (ADR predictability). Seekh: ESTIMATOR-SPREAD AS SIGNAL — e.g. Parkinson≫close-close = intraday-range-driven vol.",
+  "48": "Ch2 (p29): HF-data benefits; Fig 2.6 two paths same OHLC — hidden path info; microstructure noise at ≤1min (bid-ask 0.1% ≈ 2% vol error at 15min). Seekh: OHLC-blind to path; microstructure floor for sampling frequency.",
+  "49": "Ch2 (p30): sampling 15-30min sweet spot; overnight-return handling — 3 methods; preferred: intraday-returns + variance-share adjustment (2.27 vs 2.28). Seekh: OVERNIGHT = separate variance component.",
+  "50": "Ch2 (p31): variance-share: US stocks ~85% intraday, indices ~90%, ADRs 60-70%; 250 half-hour bars = 20 days of calendar. Seekh: HF-data shrinks effective lookback — fresher estimate, less sampling error.",
+  "51": "Ch2 (p32): Figs 2.7-2.9 intraday vol U-shape: peak at open, midday lull, close resurgence (MSFT/C/DNA); documented across asset classes. Seekh: INTRADAY-VOL U-SHAPE — engine bar/period selection relevant.",
   "52": "Ch2 (p33): microstructure caveats (bid-ask bounce); sampling frequency must match PURPOSE; low-frequency vol predicts high-frequency vol better than reverse (Corsi 2009). Seekh: PURPOSE-DRIVEN frequency choice.",
   "53": "Ch2 Summary (p33-34): vol is average, art not formula; multi-estimator + balanced sample length. Seekh: 2-line chapter-dharm.",
-  "54": "Ch3 (p36): STYLIZED FACTS LIST: vol not constant (mean-reverts, clusters, long memory); large returns + aftershocks; vol-return negative asymmetric correlation (equities most); vol-volume positive; vol ~log-normal. Seekh: 5-fact checklist \u2014 engine assumptions test-list.",
-  "55": "Ch3 (p37): Fig 3.1 SPY 30d-vol 2000-2011; Mandelbrot quote (large\u2192large, small\u2192small); |R| and R\u00b2 autocorrelated (Figs 3.2-3.3), returns NOT (Fig 3.4). Seekh: VOL PREDICTABLE, DIRECTION NOT \u2014 core engine-philosophy confirmation.",
-  "56": "Ch3 (p38): clustering cross-market; |R| more correlated than R\u00b2; long memory; 'tomorrow's vol = today's vol' rule-of-thumb remarkable vs price. Seekh: persistence = the free forecast.",
-  "57": "Ch3 (p39): clustering stronger in bear markets, decays faster in crashes; mean-reversion via variance-ratio test (VIX: daily-vol 0.96, weekly 0.84, monthly 0.59!); changing mean problem (baseball analogy; Figs 3.5-3.6 VIX means differ by era). Seekh: VOL-OF-VIX HUGE (96% annualized); mean is REGIME-DEPENDENT \u2014 static mean-reversion models dangerous.",
-  "58": "Ch3 (p40): returns non-normal: skew + fat tails; S&P excess kurtosis 21.3 (1950-2011); 24 days < \u22125%, 17 days > +5%; 1987 \u221220.47% = 10\u207b\u20788 probability under 20% vol normal. Seekh: tails dominate \u2014 risk models must be jump-aware.",
-  "59": "Ch3 (p41): Fig 3.7 realized vs normal; Table 3.1 kurtosis across markets (Hang Seng 32.7, Gold 5.1, WTI 2.1); kurtosis mostly IN OVERNIGHT returns (Table 3.2: DJ 17.3 overnight vs 9.9 intraday; JNJ 119.4 vs 7.1). Seekh: OVERNIGHT = TAIL-CARRIER \u2014 earnings/news at night; engine's overnight-avoidance validated.",
+  "54": "Ch3 (p36): STYLIZED FACTS LIST: vol not constant (mean-reverts, clusters, long memory); large returns + aftershocks; vol-return negative asymmetric correlation (equities most); vol-volume positive; vol ~log-normal. Seekh: 5-fact checklist — engine assumptions test-list.",
+  "55": "Ch3 (p37): Fig 3.1 SPY 30d-vol 2000-2011; Mandelbrot quote (large→large, small→small); |R| and R² autocorrelated (Figs 3.2-3.3), returns NOT (Fig 3.4). Seekh: VOL PREDICTABLE, DIRECTION NOT — core engine-philosophy confirmation.",
+  "56": "Ch3 (p38): clustering cross-market; |R| more correlated than R²; long memory; 'tomorrow's vol = today's vol' rule-of-thumb remarkable vs price. Seekh: persistence = the free forecast.",
+  "57": "Ch3 (p39): clustering stronger in bear markets, decays faster in crashes; mean-reversion via variance-ratio test (VIX: daily-vol 0.96, weekly 0.84, monthly 0.59!); changing mean problem (baseball analogy; Figs 3.5-3.6 VIX means differ by era). Seekh: VOL-OF-VIX HUGE (96% annualized); mean is REGIME-DEPENDENT — static mean-reversion models dangerous.",
+  "58": "Ch3 (p40): returns non-normal: skew + fat tails; S&P excess kurtosis 21.3 (1950-2011); 24 days < −5%, 17 days > +5%; 1987 −20.47% = 10⁻⁸8 probability under 20% vol normal. Seekh: tails dominate — risk models must be jump-aware.",
+  "59": "Ch3 (p41): Fig 3.7 realized vs normal; Table 3.1 kurtosis across markets (Hang Seng 32.7, Gold 5.1, WTI 2.1); kurtosis mostly IN OVERNIGHT returns (Table 3.2: DJ 17.3 overnight vs 9.9 intraday; JNJ 119.4 vs 7.1). Seekh: OVERNIGHT = TAIL-CARRIER — earnings/news at night; engine's overnight-avoidance validated.",
   "60": "Ch3 (p42): Table 3.2 full; least-overnight-affected = XOM/CVX (oil inventory during hours); leverage-effect intro (vol rises when price falls). Seekh: event-timing determines tail location.",
-  "61": "Ch3 (p43): leverage effect: Black 1976, Christie 1982; financial-leverage explanation plausible but insufficient (Figlewski-Wang); applies to invested assets, NOT currencies; asymmetry robust: SPY avg +0.889% vs \u22121.007% (neg 13% larger), 21/24 years. Seekh: DOWN-MOVES BIGGER \u2014 asymmetric stop/target sizing.",
-  "62": "Ch3 (p44): vol-volume correlation: SPY 2011 range-vs-volume corr 0.85, |R|-vs-volume 0.68 (Figs 3.8-3.9); causality unclear but link solid. Seekh: VOLUME = VOL PROXY \u2014 filter usable.",
-  "63": "Ch3 (p45): vol distribution right-skewed/log-normal (Fig 3.10); vol spends more time LOW; bull/bear medians: below-200DMA 21.6% vs above 12.1% (200d-MA regime split, robust). Seekh: REGIME-CONDITIONED VOL \u2014 200DMA separator = nearly 2\u00d7 median vol.",
+  "61": "Ch3 (p43): leverage effect: Black 1976, Christie 1982; financial-leverage explanation plausible but insufficient (Figlewski-Wang); applies to invested assets, NOT currencies; asymmetry robust: SPY avg +0.889% vs −1.007% (neg 13% larger), 21/24 years. Seekh: DOWN-MOVES BIGGER — asymmetric stop/target sizing.",
+  "62": "Ch3 (p44): vol-volume correlation: SPY 2011 range-vs-volume corr 0.85, |R|-vs-volume 0.68 (Figs 3.8-3.9); causality unclear but link solid. Seekh: VOLUME = VOL PROXY — filter usable.",
+  "63": "Ch3 (p45): vol distribution right-skewed/log-normal (Fig 3.10); vol spends more time LOW; bull/bear medians: below-200DMA 21.6% vs above 12.1% (200d-MA regime split, robust). Seekh: REGIME-CONDITIONED VOL — 200DMA separator = nearly 2× median vol.",
   "64": "Ch3 (p46): Figs 3.11-3.12 bull/bear vol distributions. Seekh: regime-split visual.",
-  "65": "Ch3 Summary (p47): 6 facts \u2014 clusters, mean-reverts, fat tails, vol\u2191 when price\u2193, vol-volume correlated, log-normal. Seekh: chapter-dharm 6-liner.",
-  "66": "Ch4 (p49): forecasting intro; why vol predictable when direction not \u2014 EMH argument applies to direction (self-destroying), vol less so; Fama 3 efficiency conditions. Seekh: EDGE-LOCATION THEORY \u2014 inefficiency hides where EMH enforcement is weak.",
-  "67": "Ch4 (p50): Fama conditions audit for options: transaction costs \u2260 0 (hedging costly), information flow imperfect (INSIDER trading in equity options real + piggyback strategies), price-implication agreement slow (weeks to adjust). Seekh: 3 GAPS = 3 EDGE-SOURCES; insider-piggybacking documented.",
+  "65": "Ch3 Summary (p47): 6 facts — clusters, mean-reverts, fat tails, vol↑ when price↓, vol-volume correlated, log-normal. Seekh: chapter-dharm 6-liner.",
+  "66": "Ch4 (p49): forecasting intro; why vol predictable when direction not — EMH argument applies to direction (self-destroying), vol less so; Fama 3 efficiency conditions. Seekh: EDGE-LOCATION THEORY — inefficiency hides where EMH enforcement is weak.",
+  "67": "Ch4 (p50): Fama conditions audit for options: transaction costs ≠ 0 (hedging costly), information flow imperfect (INSIDER trading in equity options real + piggyback strategies), price-implication agreement slow (weeks to adjust). Seekh: 3 GAPS = 3 EDGE-SOURCES; insider-piggybacking documented.",
   "68": "Ch4 (p51): Fig 4.1 TRLG 30d-window vol jumps to 100% after one event. Seekh: single-event contamination of window forecasts.",
-  "69": "Ch4 (p52): EWMA \u03c3\u00b2_t = \u03bb\u03c3\u00b2_{t\u22121} + (1\u2212\u03bb)r\u00b2 (4.1), \u03bb 0.9-0.99; verdict: 'simple but STUPID' \u2014 earnings jump decays exponentially but real events don't (no lesser earnings tomorrow); ignores mean-reversion + context. Seekh: EXPONENTIAL-DECAY DODGES THE QUESTION \u2014 decide outlier-by-outlier (event-aware exclusion > mechanical smoothing). Engine: our event/regime OVs > blind EWMA.",
-  "70": "Ch4 (p53): GARCH(1,1): \u03c3\u00b2_t = \u03b3V + \u03b1r\u00b2 + \u03b2\u03c3\u00b2 (4.2), \u03b3+\u03b1+\u03b2=1; EWMA = \u03b3=0 special case; \u03c9-form (4.4); long-run V = \u03c9/(1\u2212\u03b1\u2212\u03b2) (4.5); GARCH(p,q) (4.6). Seekh: mean-reversion term = the upgrade over EWMA.",
-  "71": "Ch4 (p54): iteration \u2192 E[\u03c3\u00b2_{t+\u03c4}] = V + (\u03b1+\u03b2)^\u03c4(\u03c3\u00b2_t \u2212 V) (4.9); MSFT fit (\u03c9=5.05e-6, \u03b1=0.053, \u03b2=0.884). Seekh: decay-speed = \u03b1+\u03b2.",
-  "72": "Ch4 (p55): Fig 4.2 GARCH term structure (exponential to long-run mean); GARCH CANNOT make humped term structures \u2014 'option market does not believe in GARCH'. Seekh: model-shaped forecasts vs market-shaped reality \u2014 humps = info.",
-  "73": "Ch4 (p56): MLE intro \u2014 cab-number + coin examples; likelihood \u2260 probability (past vs future). Seekh: MLE maximizes P(observed|params).",
-  "74": "Ch4 (p57): GARCH log-likelihood (4.15); FLAT likelihood problem \u2192 variance targeting (\u03c9 set from unconditional variance, fit \u03b1,\u03b2 only); needs \u22651,000 points; daily = natural GARCH scale; normal-innovations GARCH may not capture fat tails; 330 GARCH variants compared (Hansen-Lunde 2005). Seekh: FIT-STABILITY warning \u2014 flat likelihood = parameter uncertainty = regime risk.",
-  "75": "Ch4 (p58): forecast ranges 11-35% \u2014 point forecast insufficient; VOLATILITY CONES (Burghart-Lane 1990): vol ranges by horizon (20/40/60/120/240d non-overlapping). Seekh: CONE > POINT \u2014 trade the distribution.",
-  "76": "Ch4 (p59): Fig 4.3 MSFT cone; overlapping-window bias correction (Hodges-Tompkins) m = 1/(1\u2212h/n+h\u00b2/3n\u00b2) (4.16); Table 4.1 MSFT cone numbers (20d: max 46.5%/med 15.9%/min 6.2%; 240d: much tighter). Seekh: OVERLAP-CORRECTION makes rolling cones honest.",
+  "69": "Ch4 (p52): EWMA σ²_t = λσ²_{t−1} + (1−λ)r² (4.1), λ 0.9-0.99; verdict: 'simple but STUPID' — earnings jump decays exponentially but real events don't (no lesser earnings tomorrow); ignores mean-reversion + context. Seekh: EXPONENTIAL-DECAY DODGES THE QUESTION — decide outlier-by-outlier (event-aware exclusion > mechanical smoothing). Engine: our event/regime OVs > blind EWMA.",
+  "70": "Ch4 (p53): GARCH(1,1): σ²_t = γV + αr² + βσ² (4.2), γ+α+β=1; EWMA = γ=0 special case; ω-form (4.4); long-run V = ω/(1−α−β) (4.5); GARCH(p,q) (4.6). Seekh: mean-reversion term = the upgrade over EWMA.",
+  "71": "Ch4 (p54): iteration → E[σ²_{t+τ}] = V + (α+β)^τ(σ²_t − V) (4.9); MSFT fit (ω=5.05e-6, α=0.053, β=0.884). Seekh: decay-speed = α+β.",
+  "72": "Ch4 (p55): Fig 4.2 GARCH term structure (exponential to long-run mean); GARCH CANNOT make humped term structures — 'option market does not believe in GARCH'. Seekh: model-shaped forecasts vs market-shaped reality — humps = info.",
+  "73": "Ch4 (p56): MLE intro — cab-number + coin examples; likelihood ≠ probability (past vs future). Seekh: MLE maximizes P(observed|params).",
+  "74": "Ch4 (p57): GARCH log-likelihood (4.15); FLAT likelihood problem → variance targeting (ω set from unconditional variance, fit α,β only); needs ≥1,000 points; daily = natural GARCH scale; normal-innovations GARCH may not capture fat tails; 330 GARCH variants compared (Hansen-Lunde 2005). Seekh: FIT-STABILITY warning — flat likelihood = parameter uncertainty = regime risk.",
+  "75": "Ch4 (p58): forecast ranges 11-35% — point forecast insufficient; VOLATILITY CONES (Burghart-Lane 1990): vol ranges by horizon (20/40/60/120/240d non-overlapping). Seekh: CONE > POINT — trade the distribution.",
+  "76": "Ch4 (p59): Fig 4.3 MSFT cone; overlapping-window bias correction (Hodges-Tompkins) m = 1/(1−h/n+h²/3n²) (4.16); Table 4.1 MSFT cone numbers (20d: max 46.5%/med 15.9%/min 6.2%; 240d: much tighter). Seekh: OVERLAP-CORRECTION makes rolling cones honest.",
   "77": "Ch4 (p60): cones + CONTEXT: sell 35% IV because 90th-percentile-of-cone = sensible; sell because GARCH says 20% = less sensible; use index implied-realized spread as BENCHMARK for single-stock edge; cones irritating for market-makers (already short). Seekh: PERCENTILE-TRADING plan + cross-sectional edge benchmark.",
-  "78": "Ch4 (p61): fundamental vol forecasting \u2014 different info than time-series; better for relative + longer-dated; Sridharan 2012: market UNDERestimates vol for high-R&D, high-cashflow-vol, earnings-management firms; OVERestimates for large size, high ROA, high leverage (bond market understands leverage better than vol market). Seekh: VOL-MARKET MISPRICING MAP by firm characteristics.",
-  "79": "Ch4 (p62): VARIANCE PREMIUM: implied \u2265 forecast almost always; reasons \u2014 insurance risk-premium, unhappened events, market-maker quote bias. Bakshi-Madan: spread tied to skew/kurtosis + risk aversion (4.18). Seekh: premium is STRUCTURAL, not edge by itself.",
-  "80": "Ch4 (p63): Table 4.2 SPY/EEM moments example \u2192 risk-aversion ~6.4; Table 4.3 VOL PREMIUM vs VIX: VIX<20 \u2192 27.75%, 20-30 \u2192 19.78%, 30-40 \u2192 13.73%, 40-50 \u2192 9.26%, VIX>50 \u2192 \u221211.52% (NEGATIVE!). Seekh: \u2b50 CRITICAL \u2014 premium SHRINKS as VIX rises and FLIPS at panics; high-VIX = wrong place to sell vol, mean-reversion expectation dominates. Engine: BAKE#50 VIX-conditioning family confirms this axis.",
-  "81": "Ch4 (p64): de-bias forecasts by subtracting usual spread (S&P proxy: VIX \u2212 30d realized, avg 3.09 pts); look for OUT-OF-ORDINARY spreads only. Seekh: PREMIUM-ADJUSTED EDGE = spread \u2212 historical-average-spread.",
-  "82": "Ch4 (p65): Fig 4.5 premium series; position traders should be selective \u2014 'lions don't fight rhinos, wait for wounded antelope'. Summary: prediction unavoidable; use cones; check whole-market context; wait for clear+measurable+understandable edge. Seekh: SELECTIVITY = free option of position trading.",
+  "78": "Ch4 (p61): fundamental vol forecasting — different info than time-series; better for relative + longer-dated; Sridharan 2012: market UNDERestimates vol for high-R&D, high-cashflow-vol, earnings-management firms; OVERestimates for large size, high ROA, high leverage (bond market understands leverage better than vol market). Seekh: VOL-MARKET MISPRICING MAP by firm characteristics.",
+  "79": "Ch4 (p62): VARIANCE PREMIUM: implied ≥ forecast almost always; reasons — insurance risk-premium, unhappened events, market-maker quote bias. Bakshi-Madan: spread tied to skew/kurtosis + risk aversion (4.18). Seekh: premium is STRUCTURAL, not edge by itself.",
+  "80": "Ch4 (p63): Table 4.2 SPY/EEM moments example → risk-aversion ~6.4; Table 4.3 VOL PREMIUM vs VIX: VIX<20 → 27.75%, 20-30 → 19.78%, 30-40 → 13.73%, 40-50 → 9.26%, VIX>50 → −11.52% (NEGATIVE!). Seekh: ⭐ CRITICAL — premium SHRINKS as VIX rises and FLIPS at panics; high-VIX = wrong place to sell vol, mean-reversion expectation dominates. Engine: BAKE#50 VIX-conditioning family confirms this axis.",
+  "81": "Ch4 (p64): de-bias forecasts by subtracting usual spread (S&P proxy: VIX − 30d realized, avg 3.09 pts); look for OUT-OF-ORDINARY spreads only. Seekh: PREMIUM-ADJUSTED EDGE = spread − historical-average-spread.",
+  "82": "Ch4 (p65): Fig 4.5 premium series; position traders should be selective — 'lions don't fight rhinos, wait for wounded antelope'. Summary: prediction unavoidable; use cones; check whole-market context; wait for clear+measurable+understandable edge. Seekh: SELECTIVITY = free option of position trading.",
   "83": "Ch5 (p67): IV surface intro (QQQQ Fig 5.1); traders care about MOVEMENTS not shapes; PCA approach. Seekh: dynamics > statics for vanilla trading.",
   "84": "Ch5 (p68): Figs 5.1-5.2 surface + strike structure; PCA refs (Derman-Kamal, Skiadopoulos, Alexander). Seekh: dimension-reduction of surface moves.",
-  "85": "Ch5 (p69): Alexander: LEVEL shift = 65-80% of vol variation, tilt 5-15%, curvature ~5% \u2014 LEVEL IS THE RISK FACTOR. Seekh: \u2b50 80/20 OF VOL SURFACE \u2014 trade level first, smile seduction trap.",
+  "85": "Ch5 (p69): Alexander: LEVEL shift = 65-80% of vol variation, tilt 5-15%, curvature ~5% — LEVEL IS THE RISK FACTOR. Seekh: ⭐ 80/20 OF VOL SURFACE — trade level first, smile seduction trap.",
   "86": "Ch5 (p70): VIX as broad IV measure; trade ATM level. Seekh: index-proxy vs tradeable-instrument gap.",
-  "87": "Ch5 (p71): Fig 5.5 VIX 1990-2007; VIX 2 regimes (10-20 quiet / 20-40 high); vol-of-VIX \u221d level; more big up-moves; locally mean-reverting. Seekh: VIX REGIME STRUCTURE \u2014 engine's VIX-conditioned OVs ka theoretical base.",
-  "88": "Ch5 (p72): mean-reversion definitions \u2014 informal (self-fulfilling, useless); formal: negative autocorrelation (VIX daily \u22120.04, weekly \u22120.21, monthly \u22120.12); AR(1) form (5.1). Seekh: falsifiable definitions only \u2014 informal MR claims are truisms.",
-  "89": "Ch5 (p73): Fig 5.6-5.7 MR process vs VIX 1990 weekly; TRADER'S DEFINITION: mean-reverting = profitably tradeable by reversal-assuming methods. Seekh: definition-by-tradability \u2014 humara bake-bar spirit.",
+  "87": "Ch5 (p71): Fig 5.5 VIX 1990-2007; VIX 2 regimes (10-20 quiet / 20-40 high); vol-of-VIX ∝ level; more big up-moves; locally mean-reverting. Seekh: VIX REGIME STRUCTURE — engine's VIX-conditioned OVs ka theoretical base.",
+  "88": "Ch5 (p72): mean-reversion definitions — informal (self-fulfilling, useless); formal: negative autocorrelation (VIX daily −0.04, weekly −0.21, monthly −0.12); AR(1) form (5.1). Seekh: falsifiable definitions only — informal MR claims are truisms.",
+  "89": "Ch5 (p73): Fig 5.6-5.7 MR process vs VIX 1990 weekly; TRADER'S DEFINITION: mean-reverting = profitably tradeable by reversal-assuming methods. Seekh: definition-by-tradability — humara bake-bar spirit.",
   "90": "Ch5 (p74): VIX Bollinger-band test: 62.2% wins, avg win 1.05 vs loss 0.93 (1990+); 'easy to price = hard to trade' (spot VIX untradeable); large IV moves often reverse. Seekh: reversal-edge in vol itself; instrument-reality check.",
-  "91": "Ch5 (p75): earnings-IV cycle: front-month IV rises into earnings, drops after (AAPL Fig 5.8); straddle-before-earnings test protocol (buy 10d before, sell day-before; normalize by spot). Seekh: EVENT-CYCLE IV PATTERN \u2014 ubiquitous.",
-  "92": "Ch5 (p76): 73-stock 2005-2010 results: 43% profitable, win/loss 1.70, skew +5.4, kurtosis 76.6. Seekh: low-WR/high-payoff structure \u2014 same shape as humara engine trades.",
+  "91": "Ch5 (p75): earnings-IV cycle: front-month IV rises into earnings, drops after (AAPL Fig 5.8); straddle-before-earnings test protocol (buy 10d before, sell day-before; normalize by spot). Seekh: EVENT-CYCLE IV PATTERN — ubiquitous.",
+  "92": "Ch5 (p76): 73-stock 2005-2010 results: 43% profitable, win/loss 1.70, skew +5.4, kurtosis 76.6. Seekh: low-WR/high-payoff structure — same shape as humara engine trades.",
   "93": "Ch5 (p77-79): results equity-curve + interpretation; IV term-structure dynamics preview. (stride-read)",
-  "96": "Ch5 (p80): sticky-strike vs sticky-delta paradigms; backbone path (Fig 5.12); total delta = BSM delta + vega\u00b7d\u03c3/dS (5.8). Seekh: DELTA MUST INCLUDE VOL-SENSITIVITY \u2014 dvega/dspot term.",
+  "96": "Ch5 (p80): sticky-strike vs sticky-delta paradigms; backbone path (Fig 5.12); total delta = BSM delta + vega·dσ/dS (5.8). Seekh: DELTA MUST INCLUDE VOL-SENSITIVITY — dvega/dspot term.",
   "97": "Ch5 (p81): backbone slope estimation via regression (inconclusive) vs market-behavior matching. Seekh: pragmatic parameter choice.",
-  "98": "Ch5 (p82): Fig 5.12 backbone; sticky-delta \u2192 delta adjustment needed. (stride)",
-  "99": "Ch5 (p83): SMILE REASONS: end-user put-buying, call overwriting, takeover-bid upside premium, market-maker hedging flow (self-fulfilling vol-level dependency), index-correlation effect (\u03c3\u00b2 = \u03a3w\u00b2\u03c3\u00b2 + cross-\u03c1 terms 5.9 \u2014 index smile > components), non-normal returns. Seekh: SMILE = FLOW+STRUCTURE, 6 causes; implied correlation embedded in index IV.",
-  "100": "Ch5 (p84): smile parameterization: scale all vols by ATM vol of month, plot by delta \u2192 curve REMARKABLY CONSTANT through time (Table 5.3 QQQQ: 10-delta put \u22481.44-1.47\u00d7 ATM across 4 expiries). Seekh: \u2b50 DELTA-SCALED SMILE STABILITY \u2014 cross-expiry smile comparison trick.",
-  "101": "Ch5 (p85): skewness/kurtosis definitions (5.10, 5.12); Var(skew)\u22486/N, Var(kurt)\u224824/N (5.11, 5.13) \u2014 moments NEED HUGE SAMPLES; Jarrow-Rudd price-expansion drawback. Seekh: moment-estimates noisy \u2014 kurtosis needs ~10x data for same precision as vol.",
-  "102": "Ch5 (p86): Corrado-Su Gram-Charlier: C = C_BSM + s3\u00b7Q3 + (k4\u22123)\u00b7Q4 (5.14) with Q3/Q4 formulas; 3 params (\u03c3, implied skew, implied kurt) replace per-strike vols. Seekh: implied-moments framework \u2014 skew/kurt become tradeable quotes.",
-  "103": "Ch5 (p87): GME example fit (\u03c3=0.508, s3=\u22120.701, k4=4.42); strengths: implied-skew/kurt records + cones; weakness: \u03c3 \u2260 ATM vol. Seekh: moment-cones possible.",
-  "104": "Ch5 (p88): Corrado-Su quirks: skew \u2260 curve slope; kurtosis-min of IV curve BELOW ATM, asymmetric (Figs 5.14-5.15); moments intertwined (Fig 5.16). Seekh: intuition-mapping pitfalls.",
-  "106": "Ch5 (p90): TERM-STRUCTURE OVERREACTION (Stein 1989, still true 2012): back-month IVs move MORE than rational-expectations predicts (constant 0.95 vs 0.85 theory); \u03c3l\u2212\u27e8\u03c3\u27e9 = \u00bd(\u03c3s\u2212\u27e8\u03c3\u27e9+E[\u03c3_future\u2212\u27e8\u03c3\u27e9]) (5.22-5.23); psychological component persists. Seekh: \u2b50 TERM-STRUCTURE OVERREACTION = tradeable \u2014 back months overshoot; persistent 20+ yrs.",
+  "98": "Ch5 (p82): Fig 5.12 backbone; sticky-delta → delta adjustment needed. (stride)",
+  "99": "Ch5 (p83): SMILE REASONS: end-user put-buying, call overwriting, takeover-bid upside premium, market-maker hedging flow (self-fulfilling vol-level dependency), index-correlation effect (σ² = Σw²σ² + cross-ρ terms 5.9 — index smile > components), non-normal returns. Seekh: SMILE = FLOW+STRUCTURE, 6 causes; implied correlation embedded in index IV.",
+  "100": "Ch5 (p84): smile parameterization: scale all vols by ATM vol of month, plot by delta → curve REMARKABLY CONSTANT through time (Table 5.3 QQQQ: 10-delta put ≈1.44-1.47× ATM across 4 expiries). Seekh: ⭐ DELTA-SCALED SMILE STABILITY — cross-expiry smile comparison trick.",
+  "101": "Ch5 (p85): skewness/kurtosis definitions (5.10, 5.12); Var(skew)≈6/N, Var(kurt)≈24/N (5.11, 5.13) — moments NEED HUGE SAMPLES; Jarrow-Rudd price-expansion drawback. Seekh: moment-estimates noisy — kurtosis needs ~10x data for same precision as vol.",
+  "102": "Ch5 (p86): Corrado-Su Gram-Charlier: C = C_BSM + s3·Q3 + (k4−3)·Q4 (5.14) with Q3/Q4 formulas; 3 params (σ, implied skew, implied kurt) replace per-strike vols. Seekh: implied-moments framework — skew/kurt become tradeable quotes.",
+  "103": "Ch5 (p87): GME example fit (σ=0.508, s3=−0.701, k4=4.42); strengths: implied-skew/kurt records + cones; weakness: σ ≠ ATM vol. Seekh: moment-cones possible.",
+  "104": "Ch5 (p88): Corrado-Su quirks: skew ≠ curve slope; kurtosis-min of IV curve BELOW ATM, asymmetric (Figs 5.14-5.15); moments intertwined (Fig 5.16). Seekh: intuition-mapping pitfalls.",
+  "106": "Ch5 (p90): TERM-STRUCTURE OVERREACTION (Stein 1989, still true 2012): back-month IVs move MORE than rational-expectations predicts (constant 0.95 vs 0.85 theory); σl−⟨σ⟩ = ½(σs−⟨σ⟩+E[σ_future−⟨σ⟩]) (5.22-5.23); psychological component persists. Seekh: ⭐ TERM-STRUCTURE OVERREACTION = tradeable — back months overshoot; persistent 20+ yrs.",
   "107": "Ch5 Summary (p91-92): ATM level = most important IV (level-shift dominates); IV mean-reverts; smile shape product-stable; Corrado-Su standardizes moments. Seekh: chapter-dharm.",
-  "108": "Ch6 (p93): hedging intro \u2014 'any trade profitable if hedged correctly' is FALSE; edge lives ONLY in implied-vs-realized spread; hedging = risk-shaping not profit-source; zero-sum: confused participants = fuel. Seekh: HEDGING \u2260 EDGE \u2014 dispersion of outcomes fools survivors.",
-  "109": "Ch6 (p94): continuous replication = infinite costs (math proof); bid/ask bounce \u2192 delta can never be flat (gamma vs spread); Table 6.1 hedge-frequency cost: weekly $9,791 \u2192 daily $9,220 \u2192 5x-daily $7,952 (vs $10,000 perfect). Seekh: \u2b50 HEDGE-FREQUENCY TAX quantified \u2014 ~2-20% of edge eaten by rebalancing granularity.",
-  "110": "Ch6 (p95): (continuation \u2014 discrete hedging methods preview). (stride)",
-  "150": "Ch8 (p137): general Kelly for continuous outcomes: maximize E[ln W]; condition (8.12) \u222bg/(1+fg) = 0 \u2014 applies to ALL distributions, not just binary. Seekh: Kelly is general; binary forms are special cases.",
-  "151": "Ch8 (p138): small-edge approximation: f = \u03bc/\u03c3\u00b2 (8.14) \u2014 need only expected return + variance; growth rate GR = (f\u2212f\u00b2/2)\u00b7\u03bc\u00b2/\u03c3\u00b2 (8.15), max at f=1, ZERO at f=2; symmetric around 1 \u2192 underestimate edge (bet less) is safer. Seekh: \u2b50 f = edge/variance SIZING FORMULA; over-betting kills growth; asymmetric penalty favors under-estimate.",
-  "152": "Ch8 (p139): P(doubling before halving) formula (8.17) \u2014 full Kelly: only 2/3! Table 8.1: fraction 0.8\u21920.739, 0.6\u21920.834, 0.4\u21920.941, 0.2\u21920.998; fractional Kelly = no utility-justification but 2 practical reasons; half-Kelly \u2248 averaging edge-estimate with zero-edge prior (poor man's Bayesian). Seekh: \u2b50 FULL KELLY = 33% CHANCE OF HALVING \u2014 fractional Kelly is THE practical sizing; half-Kelly = humility about edge.",
-  "153": "Ch8 (p140): bankroll PDF evolution (Chapman 8.19); Figs 8.6-8.8: full-Kelly PDF peak < 1 (most paths below start!); half-Kelly shifts peak right; 2\u00d7Kelly \u2192 PDF pulled to zero. Seekh: FULL-KELLY MEDIAN PATH LOSES \u2014 growth-rate \u2260 typical path.",
-  "154": "Ch8 (p141): Kelly debate roster \u2014 anti: Samuelson; pro: Thorpe, Shannon, D.E. Shaw, Bill Miller. Seekh: utility-dependence = the whole argument.",
-  "155": "Ch8 (p142): 2\u00d7Kelly figure; Kelly good points (asymptotic dominance, zero ruin-risk, myopic, fraction-tunable) + bad points begin. Seekh: myopia = practical usability test.",
-  "156": "Ch8 (p143): bad points \u2014 loss-then-win still behind; bets explode at high edge; probability-estimation crucial (overestimation = disaster); long-run dominance slow. TIME FOR KELLY TO DOMINATE (Browne 2000): 15%/30% stock vs 7% cash \u2014 95% confidence of beating cash by 10% takes 157 YEARS; beating all-stock takes 10,286 years. Seekh: \u2b50 LONG-RUN IS GEOLOGIC \u2014 Kelly dominance irrelevant at human timescales; practical sizing must respect drawdown, not asymptotics.",
-  "157": "Ch8 (p144): parameter mis-estimation (Medo et al): binary Kelly f=2p\u22121 (8.20); Bayesian posterior of p (8.21). Seekh: estimated-edge \u2260 true-edge \u2014 size for the posterior, not the point-estimate.",
+  "108": "Ch6 (p93): hedging intro — 'any trade profitable if hedged correctly' is FALSE; edge lives ONLY in implied-vs-realized spread; hedging = risk-shaping not profit-source; zero-sum: confused participants = fuel. Seekh: HEDGING ≠ EDGE — dispersion of outcomes fools survivors.",
+  "109": "Ch6 (p94): continuous replication = infinite costs (math proof); bid/ask bounce → delta can never be flat (gamma vs spread); Table 6.1 hedge-frequency cost: weekly $9,791 → daily $9,220 → 5x-daily $7,952 (vs $10,000 perfect). Seekh: ⭐ HEDGE-FREQUENCY TAX quantified — ~2-20% of edge eaten by rebalancing granularity.",
+  "110": "Ch6 (p95): (continuation — discrete hedging methods preview). (stride)",
+  "150": "Ch8 (p137): general Kelly for continuous outcomes: maximize E[ln W]; condition (8.12) ∫g/(1+fg) = 0 — applies to ALL distributions, not just binary. Seekh: Kelly is general; binary forms are special cases.",
+  "151": "Ch8 (p138): small-edge approximation: f = μ/σ² (8.14) — need only expected return + variance; growth rate GR = (f−f²/2)·μ²/σ² (8.15), max at f=1, ZERO at f=2; symmetric around 1 → underestimate edge (bet less) is safer. Seekh: ⭐ f = edge/variance SIZING FORMULA; over-betting kills growth; asymmetric penalty favors under-estimate.",
+  "152": "Ch8 (p139): P(doubling before halving) formula (8.17) — full Kelly: only 2/3! Table 8.1: fraction 0.8→0.739, 0.6→0.834, 0.4→0.941, 0.2→0.998; fractional Kelly = no utility-justification but 2 practical reasons; half-Kelly ≈ averaging edge-estimate with zero-edge prior (poor man's Bayesian). Seekh: ⭐ FULL KELLY = 33% CHANCE OF HALVING — fractional Kelly is THE practical sizing; half-Kelly = humility about edge.",
+  "153": "Ch8 (p140): bankroll PDF evolution (Chapman 8.19); Figs 8.6-8.8: full-Kelly PDF peak < 1 (most paths below start!); half-Kelly shifts peak right; 2×Kelly → PDF pulled to zero. Seekh: FULL-KELLY MEDIAN PATH LOSES — growth-rate ≠ typical path.",
+  "154": "Ch8 (p141): Kelly debate roster — anti: Samuelson; pro: Thorpe, Shannon, D.E. Shaw, Bill Miller. Seekh: utility-dependence = the whole argument.",
+  "155": "Ch8 (p142): 2×Kelly figure; Kelly good points (asymptotic dominance, zero ruin-risk, myopic, fraction-tunable) + bad points begin. Seekh: myopia = practical usability test.",
+  "156": "Ch8 (p143): bad points — loss-then-win still behind; bets explode at high edge; probability-estimation crucial (overestimation = disaster); long-run dominance slow. TIME FOR KELLY TO DOMINATE (Browne 2000): 15%/30% stock vs 7% cash — 95% confidence of beating cash by 10% takes 157 YEARS; beating all-stock takes 10,286 years. Seekh: ⭐ LONG-RUN IS GEOLOGIC — Kelly dominance irrelevant at human timescales; practical sizing must respect drawdown, not asymptotics.",
+  "157": "Ch8 (p144): parameter mis-estimation (Medo et al): binary Kelly f=2p−1 (8.20); Bayesian posterior of p (8.21). Seekh: estimated-edge ≠ true-edge — size for the posterior, not the point-estimate.",
   "111": {
    "kya": "Hedging rebalancing triggers: underlying moves should form basis for rebalancing; choose % vs $ vs technical level vs std-dev calibration. Utility-based methods intro: certainty equivalent, risk-aversion definition.",
    "seekh": "Rebalance trigger should be move-magnitude based, not time based; calibration choice (% vs $ vs vol) is itself a parameter."
@@ -274,236 +288,236 @@
    "seekh": "Optimal hedging is a BAND, not continuous: hedge only when delta exits the no-transaction region. Core idea = indifference point between mis-hedge risk and hedge cost."
   },
   "115": {
-   "kya": "Band mechanics: hedge to the EDGE of band, not to BSM delta. If counterparty is informed, hedge new trade delta immediately, then follow bands. Short positions: NARROWER band (hedge more defensively, time decay on your side); long positions: WIDER band (let deltas run) \u2014 matches trader folklore. Long vs short hedgers see different effective volatility (buying at offer vs selling at bid).",
+   "kya": "Band mechanics: hedge to the EDGE of band, not to BSM delta. If counterparty is informed, hedge new trade delta immediately, then follow bands. Short positions: NARROWER band (hedge more defensively, time decay on your side); long positions: WIDER band (let deltas run) — matches trader folklore. Long vs short hedgers see different effective volatility (buying at offer vs selling at bid).",
    "seekh": "Asymmetric hedging: long gamma = let deltas run, short gamma = hedge defensively. Directly maps to our put-buying (long gamma) legs: in strong moves DON'T over-adjust."
   },
   "116": {
-   "kya": "Leland (1985) adjusted volatility: long option sigma_hat = sigma*sqrt(1 - lambda*sigma*sqrt(8/pi*\u0394t)) (6.7); short option with plus sign (6.8). Bid/ask crossing means long and short positions face different realized vols.",
+   "kya": "Leland (1985) adjusted volatility: long option sigma_hat = sigma*sqrt(1 - lambda*sigma*sqrt(8/pi*Δt)) (6.7); short option with plus sign (6.8). Bid/ask crossing means long and short positions face different realized vols.",
    "seekh": "Hedge-cost formula: cost grows as lambda*sigma*sqrt(rebalance frequency). Fewer, larger rebalances = less edge erosion."
   },
   "117": {
    "kya": "Worked Leland impact: fair vol 10%, spread 1%, daily rehedged option needs IV > 15.9% to break even. Optimal delta band does NOT span BSM delta: OTM call acts higher-delta, ITM lower-delta (S-shaped modified delta center). US options similar to European.",
-   "seekh": "Hedge-tax can EXCEED the edge itself for low-vol illiquid underlyings \u2014 before any trade, estimate edge erosion from cumulative rebalancing. Our PaperBroker cost model should mirror this scaling."
+   "seekh": "Hedge-tax can EXCEED the edge itself for low-vol illiquid underlyings — before any trade, estimate edge erosion from cumulative rebalancing. Our PaperBroker cost model should mirror this scaling."
   },
   "118": {
-   "kya": "Whalley-Wilmott (1993/94) asymptotic bands: \u0394 = BSM delta \u00b1 (3/2 * e^{-r(T-t)} * lambda*S/Gamma * 1/gamma)^{1/3} (6.9); costs tc = lambda*|N|*S (6.10). Properties: costs\u2193\u2192band\u2192BSM; risk aversion\u2191\u2192band tighter; analytic formula (Excel-implementable); handles per-share costs. Figure 6.5.",
-   "seekh": "WW formula: band width ~ (lambda*S/Gamma)^{1/3} \u2014 cube-root scaling means costs matter less than intuition suggests; implementable closed form."
+   "kya": "Whalley-Wilmott (1993/94) asymptotic bands: Δ = BSM delta ± (3/2 * e^{-r(T-t)} * lambda*S/Gamma * 1/gamma)^{1/3} (6.9); costs tc = lambda*|N|*S (6.10). Properties: costs↓→band→BSM; risk aversion↑→band tighter; analytic formula (Excel-implementable); handles per-share costs. Figure 6.5.",
+   "seekh": "WW formula: band width ~ (lambda*S/Gamma)^{1/3} — cube-root scaling means costs matter less than intuition suggests; implementable closed form."
   },
   "119": {
-   "kya": "WW weaknesses: loses long/short-gamma asymmetry (only |Gamma| matters), band centered on BSM delta. KEY practical gotcha: raising volatility vs raising bid/ask spread have OPPOSITE effects on band width \u2014 vol\u2191 lowers gamma \u2192 TIGHTER band (hedge more); spread\u2191 \u2192 WIDER band (hedge less). Volatility = risk+reward (traded quantity); spread = pure cost. Estimate them separately (execution price vs previous trade = cost; vol from period with many relevant-size trades).",
-   "seekh": "Never treat 'choppy market' as one signal: separate the VOL component (hedge often) from the SPREAD component (hedge rarely). For engine: regime chopiness must be decomposed \u2014 cost-regime vs vol-regime."
+   "kya": "WW weaknesses: loses long/short-gamma asymmetry (only |Gamma| matters), band centered on BSM delta. KEY practical gotcha: raising volatility vs raising bid/ask spread have OPPOSITE effects on band width — vol↑ lowers gamma → TIGHTER band (hedge more); spread↑ → WIDER band (hedge less). Volatility = risk+reward (traded quantity); spread = pure cost. Estimate them separately (execution price vs previous trade = cost; vol from period with many relevant-size trades).",
+   "seekh": "Never treat 'choppy market' as one signal: separate the VOL component (hedge often) from the SPREAD component (hedge rarely). For engine: regime chopiness must be decomposed — cost-regime vs vol-regime."
   },
   "120": {
-   "kya": "WW can significantly underperform full HN (more variance for same costs). Zakamouline (2006a,b,c) / Risher (2004) double-asymptotic: bands \u0394 = dV(\u03c3m)/dS \u00b1 (H1 + H0) (6.11), centered on BSM delta at MODIFIED volatility \u03c3m^2 = \u03c3^2(1-K) (6.12); H0 = lambda/(gamma*S*\u03c3^2*T) (6.13) keeps band nonzero even at zero gamma (WW misses this); H1 and K fitted formulas (6.14, 6.15). Figures 6.6/6.7.",
+   "kya": "WW can significantly underperform full HN (more variance for same costs). Zakamouline (2006a,b,c) / Risher (2004) double-asymptotic: bands Δ = dV(σm)/dS ± (H1 + H0) (6.11), centered on BSM delta at MODIFIED volatility σm^2 = σ^2(1-K) (6.12); H0 = lambda/(gamma*S*σ^2*T) (6.13) keeps band nonzero even at zero gamma (WW misses this); H1 and K fitted formulas (6.14, 6.15). Figures 6.6/6.7.",
    "seekh": "Best-practice approximation preserves HN features: modified-vol-centered band + nonzero floor. Even zero-gamma positions need a hedging band."
   },
   "121": {
    "kya": "Figures 6.6/6.7 Zakamouline bands for long/short calls. Benchmark methodology for comparing hedging strategies: efficient frontier of replication-error mean vs variance across hedge intervals; calibrate all strategies to same risk, then compare cost.",
-   "seekh": "Comparison protocol: equalize RISK first, then compare COST \u2014 the same protocol we use for bake-bar (worstDD no-worse at equal or better return)."
+   "seekh": "Comparison protocol: equalize RISK first, then compare COST — the same protocol we use for bake-bar (worstDD no-worse at equal or better return)."
   },
   "122": {
-   "kya": "Zakamouline simulations (1.25d-50d hedge intervals, short 1y call): Zakamouline clearly dominates WW/Leland/time-based at given risk; no single dominant strategy across all risk-aversion/cost levels. Practicality ranking: HN impossible > Zakamouline harder (needs dDelta/dVol) > WW easy. Butterfly example setup: long 90/short 2x100/long 110 calls, zero cost \u2014 Figure 6.8 payoff.",
-   "seekh": "Zero-cost butterfly LOSES money if dynamically hedged \u2014 global gamma profile matters, not point gamma."
+   "kya": "Zakamouline simulations (1.25d-50d hedge intervals, short 1y call): Zakamouline clearly dominates WW/Leland/time-based at given risk; no single dominant strategy across all risk-aversion/cost levels. Practicality ranking: HN impossible > Zakamouline harder (needs dDelta/dVol) > WW easy. Butterfly example setup: long 90/short 2x100/long 110 calls, zero cost — Figure 6.8 payoff.",
+   "seekh": "Zero-cost butterfly LOSES money if dynamically hedged — global gamma profile matters, not point gamma."
   },
   "123": {
    "kya": "Butterfly lesson continued: while underlying fluctuates between strikes you are short gamma; hedging accumulated deltas = buying high/selling low = loss. Two lessons: (1) dynamic hedging must take GLOBAL gamma profile into account; (2) static hedge with other options vastly preferable to dynamic hedging with underlying. What is hedging FOR: market-makers hedge to keep bid/ask edge; vol-traders want to KEEP the vol risk. Jump-risk management summary bullets begin.",
    "seekh": "Static (option-based) hedges beat dynamic (underlying) hedges for jump risk. Match hedge structure to your actual edge source."
   },
   "124": {
-   "kya": "Jump-risk bullets: inoculate vol bet from jumps by buying wings if short ATM (long options WANT jump exposure); diversify jump risk across products; size to limit total losses; don't set worst case from worst past \u2014 short vol premium is payment for never-before-seen events. Transaction-cost estimation: fixed costs trivial; proportional costs dominated by bid/ask spread; half-spread for small size; market impact beyond a size threshold.",
-   "seekh": "Never size worst-case from historical worst \u2014 tail premium exists precisely for unhappened events. Engine ddmax/backtest extremes are LOWER BOUNDS on risk."
+   "kya": "Jump-risk bullets: inoculate vol bet from jumps by buying wings if short ATM (long options WANT jump exposure); diversify jump risk across products; size to limit total losses; don't set worst case from worst past — short vol premium is payment for never-before-seen events. Transaction-cost estimation: fixed costs trivial; proportional costs dominated by bid/ask spread; half-spread for small size; market impact beyond a size threshold.",
+   "seekh": "Never size worst-case from historical worst — tail premium exists precisely for unhappened events. Engine ddmax/backtest extremes are LOWER BOUNDS on risk."
   },
   "125": {
    "kya": "Table 6.2 real market depth (MERR 9:13 CST 2007): V-shaped cumulative depth; 1000-share buy fills at avg 75.475 not best-quote. Reality fills better: resting-limit-order inducement + dark liquidity / iceberg orders (only the tip visible). Figure 6.9 cumulative volume vs price. Gatheral (2001) Merrill Lynch market-impact framework intro; trading-time transformation (change of timescale so trades occur at equal intervals).",
-   "seekh": "Order book shows resting liquidity, not executable liquidity; interaction changes the market (Heisenberg analog). For our size (small) half-spread is the true cost \u2014 engine cost model correct at our scale."
+   "seekh": "Order book shows resting liquidity, not executable liquidity; interaction changes the market (Heisenberg analog). For our size (small) half-spread is the true cost — engine cost model correct at our scale."
   },
   "126": {
-   "kya": "Figure 6.10 Poisson distribution examples (lambda=5,10). Trading-time: N_\u0394t ~ Poisson(lambda); expected trades and variance both = lambda*\u0394t (6.17). Market impact F(n) defined as log-midprice change from n-share trade; \u0394lnS = \u03a3 sign(ni)F(|ni|) (6.16); Var[\u0394lnS] = \u03bb\u00b2*\u03bc*\u0394t via (6.18).",
+   "kya": "Figure 6.10 Poisson distribution examples (lambda=5,10). Trading-time: N_Δt ~ Poisson(lambda); expected trades and variance both = lambda*Δt (6.17). Market impact F(n) defined as log-midprice change from n-share trade; ΔlnS = Σ sign(ni)F(|ni|) (6.16); Var[ΔlnS] = λ²*μ*Δt via (6.18).",
    "seekh": "Formal setup: impact is additive in signed square-root terms; Poisson trade arrival makes volume and variance lock together."
   },
   "127": {
-   "kya": "Square-root market impact law: F(n) = alpha*sqrt(n) (6.19) \u2014 Hasbrouck 1991, Madhavan-Smidt 1991, BARRA 1997. Substituting: Var[\u0394lnS] = alpha^2 * mu * \u0394t (6.20); undoing trading-time change: \u03c3_t^2 = alpha^2 * mu_t (6.21) \u2014 DIRECT volume-volatility relationship, confirmed Clark 1973, Tauchen-Pitts 1983, Karpoff 1987.",
-   "seekh": "\u03c3\u00b2 \u221d volume is one of the most-confirmed relations in finance. If our data has volume, it's a free vol-regime feature; volume dry-up = vol dry-up."
+   "kya": "Square-root market impact law: F(n) = alpha*sqrt(n) (6.19) — Hasbrouck 1991, Madhavan-Smidt 1991, BARRA 1997. Substituting: Var[ΔlnS] = alpha^2 * mu * Δt (6.20); undoing trading-time change: σ_t^2 = alpha^2 * mu_t (6.21) — DIRECT volume-volatility relationship, confirmed Clark 1973, Tauchen-Pitts 1983, Karpoff 1987.",
+   "seekh": "σ² ∝ volume is one of the most-confirmed relations in finance. If our data has volume, it's a free vol-regime feature; volume dry-up = vol dry-up."
   },
   "128": {
-   "kya": "Impact-model strengths: captures volume-vol link, zero-impact equilibrium, position-unwind considerations (attentive trader matters). Weaknesses: buys and sells impact equally (false); ignores market-maker inventory (huge in practice). Aggregation of options on different underlies: aggregate deltas across underlyings, hedge net in index products; trade correlation risk for transaction-cost savings. Worked beta-hedge example: Stock A beta=1.5, 1000 deltas \u2192 short 150 ETFs; \u0394_I = beta*(S_A/S_I)*\u0394_A (6.23).",
+   "kya": "Impact-model strengths: captures volume-vol link, zero-impact equilibrium, position-unwind considerations (attentive trader matters). Weaknesses: buys and sells impact equally (false); ignores market-maker inventory (huge in practice). Aggregation of options on different underlies: aggregate deltas across underlyings, hedge net in index products; trade correlation risk for transaction-cost savings. Worked beta-hedge example: Stock A beta=1.5, 1000 deltas → short 150 ETFs; Δ_I = beta*(S_A/S_I)*Δ_A (6.23).",
    "seekh": "Hedge less often by NETTING correlated exposures. Costs saved but correlation risk taken; beta estimation harder than vol forecasting (needs two vols + correlation)."
   },
   "129": {
-   "kya": "Gamma normalization: Taylor-expand dC_A, substitute dS_A = beta*(S_A/S_I)*dS_I \u2192 \u0393_I = beta^2*(S_A/S_I)^2 * \u0393_A (6.26). Vega normalization: vol-beta = price-beta IF implied and realized vol changes perfectly correlated (6.27: \u03c3_A^2 \u2248 beta^2*\u03c3_I^2); empirical vol-beta regression too noisy.",
-   "seekh": "Gamma scales with beta SQUARED \u2014 vol exposure concentrates in high-beta legs even when delta looks neutral."
+   "kya": "Gamma normalization: Taylor-expand dC_A, substitute dS_A = beta*(S_A/S_I)*dS_I → Γ_I = beta^2*(S_A/S_I)^2 * Γ_A (6.26). Vega normalization: vol-beta = price-beta IF implied and realized vol changes perfectly correlated (6.27: σ_A^2 ≈ beta^2*σ_I^2); empirical vol-beta regression too noisy.",
+   "seekh": "Gamma scales with beta SQUARED — vol exposure concentrates in high-beta legs even when delta looks neutral."
   },
   "130": {
-   "kya": "Aggregation judgment call: don't conflate vol-forecast edge with beta-forecast bet; bills/notes/bonds yes aggregate, MSFT+GOOG into Nasdaq book questionable; BARRA/APT factor models for serious multi-underlying books. Conservative method: per-underlying hedging bands + separate index-level total risk monitor (protects when whole market moves but no individual band triggers). Chapter 6 summary: hedging removes risk, not directional trades; HN optimal/impractical, Zakamouline best working approx, WW rough approximation; aggregate to cut cost; dynamic hedging unreliable alone \u2014 combine with STATIC option hedges for jumps.",
-   "seekh": "Two-layer risk control: per-position rules + portfolio-level index monitor. This is exactly our per-trade risk + AdaptiveRiskManager split \u2014 validation of architecture."
+   "kya": "Aggregation judgment call: don't conflate vol-forecast edge with beta-forecast bet; bills/notes/bonds yes aggregate, MSFT+GOOG into Nasdaq book questionable; BARRA/APT factor models for serious multi-underlying books. Conservative method: per-underlying hedging bands + separate index-level total risk monitor (protects when whole market moves but no individual band triggers). Chapter 6 summary: hedging removes risk, not directional trades; HN optimal/impractical, Zakamouline best working approx, WW rough approximation; aggregate to cut cost; dynamic hedging unreliable alone — combine with STATIC option hedges for jumps.",
+   "seekh": "Two-layer risk control: per-position rules + portfolio-level index monitor. This is exactly our per-trade risk + AdaptiveRiskManager split — validation of architecture."
   },
   "131": {
-   "kya": "CHAPTER 7 Distribution of Hedged Option Positions. Central result P/L = Vega*(\u03c3_implied \u2212 \u03c3_realized) (7.1) is true only ON AVERAGE \u2014 wide fluctuations around it. Setup: $1000 vega 1y call, implied=realized=30%, hedged daily on close; 10 realizations listed: -516, +154, -108, -537, +331 (p131) \u2026",
-   "seekh": "Being RIGHT about vol \u2260 making money on that trade. Distribution of outcomes is wide even with perfect forecasting \u2014 judge engine on distribution, not single runs."
+   "kya": "CHAPTER 7 Distribution of Hedged Option Positions. Central result P/L = Vega*(σ_implied − σ_realized) (7.1) is true only ON AVERAGE — wide fluctuations around it. Setup: $1000 vega 1y call, implied=realized=30%, hedged daily on close; 10 realizations listed: -516, +154, -108, -537, +331 (p131) …",
+   "seekh": "Being RIGHT about vol ≠ making money on that trade. Distribution of outcomes is wide even with perfect forecasting — judge engine on distribution, not single runs."
   },
   "132": {
-   "kya": "Remaining realizations: -1741, -230, +138, +423, +1984; average -10.2 \u2248 0 expected. Figure 7.1: 100 simulations of replicating portfolio = short-call-like payoff with big dispersion; most variability when expiring NEAR STRIKE. Discrete hedging makes nondirectional strategy very PATH-DEPENDENT.",
-   "seekh": "P/L dispersion concentrates near the strike \u2014 path dependency is structural, not noise. Two paths with identical realized vol give different P/L."
+   "kya": "Remaining realizations: -1741, -230, +138, +423, +1984; average -10.2 ≈ 0 expected. Figure 7.1: 100 simulations of replicating portfolio = short-call-like payoff with big dispersion; most variability when expiring NEAR STRIKE. Discrete hedging makes nondirectional strategy very PATH-DEPENDENT.",
+   "seekh": "P/L dispersion concentrates near the strike — path dependency is structural, not noise. Two paths with identical realized vol give different P/L."
   },
   "133": {
-   "kya": "Extreme path-dependency example: single jump on day 1 vs day before expiry; P/L = C(T) - C(0) - \u03a3 \u0394(t)*(S(t)-S(t-1)) (7.2); ATM call case-one \u0394>0.5 vs case-two \u0394=0.5; difference \u0394(P/L) = (\u03941-\u03942)*(S(T)-S(0)) (7.3). Short call does better when jump comes early (hedge long more stock). Figures 7.2/7.3.",
+   "kya": "Extreme path-dependency example: single jump on day 1 vs day before expiry; P/L = C(T) - C(0) - Σ Δ(t)*(S(t)-S(t-1)) (7.2); ATM call case-one Δ>0.5 vs case-two Δ=0.5; difference Δ(P/L) = (Δ1-Δ2)*(S(T)-S(0)) (7.3). Short call does better when jump comes early (hedge long more stock). Figures 7.2/7.3.",
    "seekh": "TIMING of a move matters as much as its size for option P/L. Early move > late move for the short-hedger; engine entry timing has optionality value."
   },
   "134": {
-   "kya": "Realistic simulation: $100 stock, GBM 30% vol, $1000 vega 1y ATM calls, 100 paths, weekly hedging (Figure 7.4) + Table 7.1: Daily hedge: mean P/L -107.19, \u03c3_P/L 2615.2, kurtosis 4.05, skew 0.25. Weekly: mean -140.36, \u03c3 5714.6, kurtosis 3.66, skew 0.16. GBM path eq (7.4).",
-   "seekh": "Hedge-frequency halves \u2192 P/L std roughly \u00d7\u221a2 (5714.6/2615.2 = 2.18 \u2248 2 for 5x fewer hedges). Kurtosis ~4: fat-tailed even in pure GBM \u2014 plus signs confirm hedged short-vol P/L is mildly right-skewed."
+   "kya": "Realistic simulation: $100 stock, GBM 30% vol, $1000 vega 1y ATM calls, 100 paths, weekly hedging (Figure 7.4) + Table 7.1: Daily hedge: mean P/L -107.19, σ_P/L 2615.2, kurtosis 4.05, skew 0.25. Weekly: mean -140.36, σ 5714.6, kurtosis 3.66, skew 0.16. GBM path eq (7.4).",
+   "seekh": "Hedge-frequency halves → P/L std roughly ×√2 (5714.6/2615.2 = 2.18 ≈ 2 for 5x fewer hedges). Kurtosis ~4: fat-tailed even in pure GBM — plus signs confirm hedged short-vol P/L is mildly right-skewed."
   },
   "135": {
-   "kya": "Figure 7.5 daily-hedge P/L distribution (roughly normal-looking). Tentative conclusions: mean \u2248 0; distribution \u2248 normal; dispersion \u221d N^(-1/2) in number of hedges N (Figure 7.6 preview). Sampling error of measured vol: \u03c3_measured \u2248 \u03c3 \u00b1 \u03c3/\u221a(2N) (7.5, from Ch2).",
-   "seekh": "Dispersion shrinks only as \u221aN \u2014 doubling hedge frequency cuts P/L std by just 29%. There's a hard cost/precision trade-off."
+   "kya": "Figure 7.5 daily-hedge P/L distribution (roughly normal-looking). Tentative conclusions: mean ≈ 0; distribution ≈ normal; dispersion ∝ N^(-1/2) in number of hedges N (Figure 7.6 preview). Sampling error of measured vol: σ_measured ≈ σ ± σ/√(2N) (7.5, from Ch2).",
+   "seekh": "Dispersion shrinks only as √N — doubling hedge frequency cuts P/L std by just 29%. There's a hard cost/precision trade-off."
   },
   "136": {
-   "kya": "Kamal-Derman (1999) exact result: \u03c3_P/L \u2248 (\u221a\u03c0/4) * Vega * \u03c3 / \u221aN (7.7) \u2014 the naive \u221a(2N) formula (7.6) is wrong. ATM approximation C \u2248 (1/\u221a(2\u03c0)) * S * \u03c3 * \u221aT (7.8, Brenner-Subrahmanyam 1994); straddle vega \u2248 (2/\u221a(2\u03c0)) * S * \u221aT (7.9); hedged-once straddle \u03c3_P/L \u2248 (1/\u221a2) * S * \u221aT * \u03c3 \u2026(7.10). Only ACTUAL realized vol matters at expiry \u2014 not what option market implies after entry.",
-   "seekh": "Kamal-Derman constant \u221a\u03c0/4 \u2248 0.443: expected P/L dispersion \u2248 0.44 \u00d7 Vega \u00d7 \u03c3/\u221aN. Sizing formula: position vega should be scaled so 1-sigma P/L swing is tolerable."
+   "kya": "Kamal-Derman (1999) exact result: σ_P/L ≈ (√π/4) * Vega * σ / √N (7.7) — the naive √(2N) formula (7.6) is wrong. ATM approximation C ≈ (1/√(2π)) * S * σ * √T (7.8, Brenner-Subrahmanyam 1994); straddle vega ≈ (2/√(2π)) * S * √T (7.9); hedged-once straddle σ_P/L ≈ (1/√2) * S * √T * σ …(7.10). Only ACTUAL realized vol matters at expiry — not what option market implies after entry.",
+   "seekh": "Kamal-Derman constant √π/4 ≈ 0.443: expected P/L dispersion ≈ 0.44 × Vega × σ/√N. Sizing formula: position vega should be scaled so 1-sigma P/L swing is tolerable."
   },
   "137": {
-   "kya": "Traders can be CORRECT about realized vol and still not make money \u2014 the cost of not hedging infinitely. With JUMPS you cannot fix it by hedging more often: some risks can't be hedged away. Equity traders trade drift but carry vol risk + path dependency (100\u2192110 smoothly vs 100\u219250\u2192110). Volatility sampling risk \u2248 vol-of-vol. Hedging-vol choice intro: forecast vs implied. Figure 7.7: two paths, SAME annualized vol 23.44%, one drifting one not.",
-   "seekh": "Same terminal number, totally different risk. Path shape (drift vs chop) is a separate risk axis from vol level \u2014 engine should measure both."
+   "kya": "Traders can be CORRECT about realized vol and still not make money — the cost of not hedging infinitely. With JUMPS you cannot fix it by hedging more often: some risks can't be hedged away. Equity traders trade drift but carry vol risk + path dependency (100→110 smoothly vs 100→50→110). Volatility sampling risk ≈ vol-of-vol. Hedging-vol choice intro: forecast vs implied. Figure 7.7: two paths, SAME annualized vol 23.44%, one drifting one not.",
+   "seekh": "Same terminal number, totally different risk. Path shape (drift vs chop) is a separate risk axis from vol level — engine should measure both."
   },
   "138": {
-   "kya": "Table 7.2: same option portfolio hedged along drifting vs nondrifting path at implied vs realized vol: Drifting/implied $9,821, Drifting/realized $10,516, Nondrifting/implied $6,765, Nondrifting/realized $3,078 \u2014 choice matters hugely and is path-dependent. Long gamma in trending market: hedges are losers (selling into rising market) \u2192 hedge LESS (use higher vol). Choppy market: hedges are winners \u2192 hedge MORE. Table 7.3 mnemonic: Short gamma + trending \u2192 hedge at LOW vol; short gamma + range-bound \u2192 HIGH; long gamma + trending \u2192 HIGH; long gamma + range-bound \u2192 LOW.",
-   "seekh": "TABLE 7.3 IS AN ENGINE RULE: gamma sign \u00d7 trend regime \u2192 hedge-intensity dial. Long-gamma (our puts) in TRENDING markets: let profits run (wider trailing); in RANGE markets: harvest fast (tighter exits). Inverse for short-gamma legs."
+   "kya": "Table 7.2: same option portfolio hedged along drifting vs nondrifting path at implied vs realized vol: Drifting/implied $9,821, Drifting/realized $10,516, Nondrifting/implied $6,765, Nondrifting/realized $3,078 — choice matters hugely and is path-dependent. Long gamma in trending market: hedges are losers (selling into rising market) → hedge LESS (use higher vol). Choppy market: hedges are winners → hedge MORE. Table 7.3 mnemonic: Short gamma + trending → hedge at LOW vol; short gamma + range-bound → HIGH; long gamma + trending → HIGH; long gamma + range-bound → LOW.",
+   "seekh": "TABLE 7.3 IS AN ENGINE RULE: gamma sign × trend regime → hedge-intensity dial. Long-gamma (our puts) in TRENDING markets: let profits run (wider trailing); in RANGE markets: harvest fast (tighter exits). Inverse for short-gamma legs."
   },
   "139": {
-   "kya": "Hedged-portfolio P/L evolution math: mark-to-market P/L per step uses C at \u03c3_implied but \u0394 at \u03c3_realized (7.11); at realized vol the portfolio is correctly valued \u2192 identity (7.12); one-step P/L expression (7.13). Alternative form: P/L = 0.5*(\u03c3i\u00b2-\u03c3r\u00b2)*S\u00b2*\u0393(\u03c3i)*dt + (\u0394(\u03c3i)-\u0394(\u03c3r))*((\u03bc-r)*S*dt + \u03c3*S*dX) (7.14): profit arrives stochastically, depends on drift \u03bc. Figure 7.8: 5 P/L paths, short 1000 vega 1y ATM sold at 40% hedged at realized 30%.",
-   "seekh": "Hedging at realized vol: your P/L carries a RANDOM term driven by drift \u2014 the market marks options against you (carrying wrong amount of stock). 'Hedged in our mind but not according to the market.'"
+   "kya": "Hedged-portfolio P/L evolution math: mark-to-market P/L per step uses C at σ_implied but Δ at σ_realized (7.11); at realized vol the portfolio is correctly valued → identity (7.12); one-step P/L expression (7.13). Alternative form: P/L = 0.5*(σi²-σr²)*S²*Γ(σi)*dt + (Δ(σi)-Δ(σr))*((μ-r)*S*dt + σ*S*dX) (7.14): profit arrives stochastically, depends on drift μ. Figure 7.8: 5 P/L paths, short 1000 vega 1y ATM sold at 40% hedged at realized 30%.",
+   "seekh": "Hedging at realized vol: your P/L carries a RANDOM term driven by drift — the market marks options against you (carrying wrong amount of stock). 'Hedged in our mind but not according to the market.'"
   },
   "140": {
-   "kya": "P/L swings = other people marking options against your position (not conspiracy \u2014 you traded mispriced options, they still are). Hedging at IMPLIED vol: one-step mark-to-market P/L = 0.5*(\u03c3i\u00b2-\u03c3r\u00b2)*S\u00b2*\u0393(\u03c3i)*dt (7.15) \u2014 NO stochastic term. Profit arrives DETERMINISTICALLY; no mark-against-you issue; viable even with poor vol forecasting (just need IV too high). Figure 7.9: 5 P/L paths short 1y ATM sold 40% hedged at implied \u2014 much smoother.",
+   "kya": "P/L swings = other people marking options against your position (not conspiracy — you traded mispriced options, they still are). Hedging at IMPLIED vol: one-step mark-to-market P/L = 0.5*(σi²-σr²)*S²*Γ(σi)*dt (7.15) — NO stochastic term. Profit arrives DETERMINISTICALLY; no mark-against-you issue; viable even with poor vol forecasting (just need IV too high). Figure 7.9: 5 P/L paths short 1y ATM sold 40% hedged at implied — much smoother.",
    "seekh": "Hedge-at-implied = deterministic theta-like harvest of the vol premium. Engine analog: rules that LOCK defined premium (fixed-target exits) = hedging-at-implied; discretionary/trailing = hedging-at-realized (noisy but higher ceiling)."
   },
   "141": {
-   "kya": "Total P/L hedging at implied = 0.5*(\u03c3i\u00b2-\u03c3r\u00b2)*\u222be^{-rt}*S\u00b2*\u0393(\u03c3i)*dt (7.16). Path dependence: drift moves option away from ATM \u2192 gamma shrinks \u2192 profit pool shrinks. Want to END NEAR STRIKE at expiry (gamma largest there = max money for correct vol call). Argument for STRANGLES/STRIPS over STRADDLES: vol position over wider underlying range. Fair implied vol is gamma-dependent \u2192 different strikes SHOULD trade at different IVs (Dupire 2006 break-even volatility skews).",
+   "kya": "Total P/L hedging at implied = 0.5*(σi²-σr²)*∫e^{-rt}*S²*Γ(σi)*dt (7.16). Path dependence: drift moves option away from ATM → gamma shrinks → profit pool shrinks. Want to END NEAR STRIKE at expiry (gamma largest there = max money for correct vol call). Argument for STRANGLES/STRIPS over STRADDLES: vol position over wider underlying range. Fair implied vol is gamma-dependent → different strikes SHOULD trade at different IVs (Dupire 2006 break-even volatility skews).",
    "seekh": "Strangle > straddle structurally: gamma coverage across a range beats concentration at one point. Our multi-strike premium placement should prefer wings concentration."
   },
   "142": {
-   "kya": "Near-strike expiry good for LONG gamma too in theory \u2014 BUT practically hedging long position at very short timescales is impossible, and low realized vol near expiry means forecast was wrong. Expiring at strike increases market-maker gamma-hedging feedback: long-gamma MMs buy below/sell above strike \u2192 COMPRESSES realized vol. Bad for option holders, but it's the low vol that hurts, not nearness to strike \u2014 nearness CAUSES low vol. Figures 7.9 recap + simulation intro.",
-   "seekh": "Gamma-pinning is self-reinforcing: near-strike \u2192 MMs compress vol. Engine implication: pin-risk days (expiry-adjacent, price near strike) = structurally low-vol days \u2014 bad for long premium, and it's mechanical not predictive."
+   "kya": "Near-strike expiry good for LONG gamma too in theory — BUT practically hedging long position at very short timescales is impossible, and low realized vol near expiry means forecast was wrong. Expiring at strike increases market-maker gamma-hedging feedback: long-gamma MMs buy below/sell above strike → COMPRESSES realized vol. Bad for option holders, but it's the low vol that hurts, not nearness to strike — nearness CAUSES low vol. Figures 7.9 recap + simulation intro.",
+   "seekh": "Gamma-pinning is self-reinforcing: near-strike → MMs compress vol. Engine implication: pin-risk days (expiry-adjacent, price near strike) = structurally low-vol days — bad for long premium, and it's mechanical not predictive."
   },
   "143": {
-   "kya": "Figures 7.10/7.11 simulations: OTM positions have FAR more P/L variance than ATM; less variance if you err HIGH when choosing hedging vol (both ATM and 20-delta call shown). You can hedge at ANY vol (Carr-Henrotte general case); simulations easiest. Chapter 7 summary: hedged positions very path-dependent; correct vol prediction \u2260 profitable; more frequent hedging removes some variance; hedge at realized \u2192 final P/L more certain but noisy path; hedge at implied \u2192 smooth path but uncertain final amount.",
-   "seekh": "Err high on hedging vol for short positions (lower variance). OTM = variance amplifier. Summary table: certainty of PATH vs certainty of AMOUNT is a dial \u2014 engine exit design chooses where on this dial it sits."
+   "kya": "Figures 7.10/7.11 simulations: OTM positions have FAR more P/L variance than ATM; less variance if you err HIGH when choosing hedging vol (both ATM and 20-delta call shown). You can hedge at ANY vol (Carr-Henrotte general case); simulations easiest. Chapter 7 summary: hedged positions very path-dependent; correct vol prediction ≠ profitable; more frequent hedging removes some variance; hedge at realized → final P/L more certain but noisy path; hedge at implied → smooth path but uncertain final amount.",
+   "seekh": "Err high on hedging vol for short positions (lower variance). OTM = variance amplifier. Summary table: certainty of PATH vs certainty of AMOUNT is a dial — engine exit design chooses where on this dial it sits."
   },
   "144": {
    "kya": "CHAPTER 8 Money Management. Mike Tyson epigraph. Good money management can't save a bad method but poor sizing can ruin the best trades. Ad hoc sizing: two traders, identical trades (coin flip 550/1000 wins), only sizing differed: fixed-$ bettor ended $620, 5%-of-bankroll bettor ended $5,207. Figures 8.1/8.2.",
-   "seekh": "Sizing can produce a 8.4x wealth difference on IDENTICAL trade selection. Sizing is not admin \u2014 it's a first-order return driver."
+   "seekh": "Sizing can produce a 8.4x wealth difference on IDENTICAL trade selection. Sizing is not admin — it's a first-order return driver."
   },
   "145": {
    "kya": "Figure 8.1 (5% bankroll equity curve to $5,207) vs Figure 8.2 (fixed $5, to $620). Sizing by feel = terrible (lets moods/biases in, sizing decisions can dominate trade choices). Fixed trade size (100 options / 1000 vega always): any value-finding system profitable long-run; clearest in backtests. Fixed fraction (constant % of bankroll) introduced.",
    "seekh": "Fixed size in backtest isolates method edge; fixed-fraction compounds. Our engine backtests = fixed sizing (correct for evaluation); production sizing = separate layer."
   },
   "146": {
-   "kya": "Same 55% edge, wildly different outcomes across trials; proportional betting \u2192 vastly greater final wealth, never hits zero (idealized), but more volatile. Other schemes (win-equal-amount, martingale after win/loss) \u2014 martingale: many small wins, eventual total loss, unchanged expectation, massive skew (frequency of win traded for size of loss). Kelly (1956) teaser. Figure 8.3 three more trials.",
-   "seekh": "Martingale = buying skew with ruin risk: most sessions green, one red forever. Engine must never scale UP after losses to 'recover' \u2014 expectation unchanged, ruin added."
+   "kya": "Same 55% edge, wildly different outcomes across trials; proportional betting → vastly greater final wealth, never hits zero (idealized), but more volatile. Other schemes (win-equal-amount, martingale after win/loss) — martingale: many small wins, eventual total loss, unchanged expectation, massive skew (frequency of win traded for size of loss). Kelly (1956) teaser. Figure 8.3 three more trials.",
+   "seekh": "Martingale = buying skew with ruin risk: most sessions green, one red forever. Engine must never scale UP after losses to 'recover' — expectation unchanged, ruin added."
   },
   "147": {
    "kya": "Kelly criterion setup: win w%, lose l%, bankroll W0, bet fraction f each time (formulas begin 8.x). Figure 8.3 three trials of 55% edge coin game.",
-   "seekh": "Kelly formalizes optimal f for asymmetric win/loss sizes \u2014 deep-read continues at p148-149 with the full derivation (b4 already covered Kelly core at 150-157: f=edge/variance, growth-optimal, fractional-Kelly table)."
+   "seekh": "Kelly formalizes optimal f for asymmetric win/loss sizes — deep-read continues at p148-149 with the full derivation (b4 already covered Kelly core at 150-157: f=edge/variance, growth-optimal, fractional-Kelly table)."
   },
   "148": {
    "kya": "Kelly derivation continued (general w/l case, growth rate maximization setup).",
-   "seekh": "(Ch8 Kelly chain \u2014 core seekhs captured in b4 p150-157 deep entries; this page = derivation scaffolding.)"
+   "seekh": "(Ch8 Kelly chain — core seekhs captured in b4 p150-157 deep entries; this page = derivation scaffolding.)"
   },
   "149": {
    "kya": "Kelly derivation continued; leads into f = edge/variance results covered in b4 (p150-157).",
-   "seekh": "(Ch8 Kelly chain \u2014 see b4.)"
+   "seekh": "(Ch8 Kelly chain — see b4.)"
   },
   "158": {
    "kya": "Beta posterior on true win probability (6 wins in 10 plays, Figure 8.9): ~27% chance the game actually has negative expectation; posterior var (8.25), std 0.137. Kelly with uncertain p: growth over mixture -> f = 2*(<p>)-1 (8.27/8.28).",
-   "seekh": "With parameter uncertainty, Kelly uses the AVERAGE probability \u2014 but the tail chance of a losing game is real (27% here!). Edge uncertainty itself is a risk."
+   "seekh": "With parameter uncertainty, Kelly uses the AVERAGE probability — but the tail chance of a losing game is real (27% here!). Edge uncertainty itself is a risk."
   },
   "159": {
-   "kya": "f = (2w-N)/(N+2) (8.29) vs naive w/N: naive always overbets by factor N/(N+2) (8.30) \u2014 2% off at N=100. Delta-method var(f) (8.31/8.32): std(f)=0.274 at w=6,N=10; 0.097 at 60/100. Figure 8.10 std(f) vs sample size.",
-   "seekh": "Small samples OVERSTATE edge; Kelly fraction has its own std ~0.27 at N=10. Our 101t official sample: edge estimates carry meaningful sampling error \u2014 half-Kelly style conservatism is a variance-reduction, not cowardice."
+   "kya": "f = (2w-N)/(N+2) (8.29) vs naive w/N: naive always overbets by factor N/(N+2) (8.30) — 2% off at N=100. Delta-method var(f) (8.31/8.32): std(f)=0.274 at w=6,N=10; 0.097 at 60/100. Figure 8.10 std(f) vs sample size.",
+   "seekh": "Small samples OVERSTATE edge; Kelly fraction has its own std ~0.27 at N=10. Our 101t official sample: edge estimates carry meaningful sampling error — half-Kelly style conservatism is a variance-reduction, not cowardice."
   },
   "160": {
-   "kya": "What is bankroll? Not haircut (Leib 1995: amateurs can replenish from income -> bet bigger). Two Kelly interpretations: max expected growth vs max log-utility; both make total ruin INFINITELY bad \u2014 inconsistent with replenishable bankroll. Align by using TOTAL wealth with small fraction multiplier.",
+   "kya": "What is bankroll? Not haircut (Leib 1995: amateurs can replenish from income -> bet bigger). Two Kelly interpretations: max expected growth vs max log-utility; both make total ruin INFINITELY bad — inconsistent with replenishable bankroll. Align by using TOTAL wealth with small fraction multiplier.",
    "seekh": "Bankroll definition is a dial: engine ddmax should be interpreted against the capital base it protects, not the margin posted."
   },
   "161": {
-   "kya": "Worked example: $1M account inside $5M net worth -> bankroll $5M with 0.1 multiplier \u2248 $1M with 0.5. Alternatives to Kelly intro: personal account -> Kelly fraction OK; institutional/backed -> traders prefer certain short-term profit over optimal long-run growth; Oscar's system teaser (positive vs negative progressions).",
+   "kya": "Worked example: $1M account inside $5M net worth -> bankroll $5M with 0.1 multiplier ≈ $1M with 0.5. Alternatives to Kelly intro: personal account -> Kelly fraction OK; institutional/backed -> traders prefer certain short-term profit over optimal long-run growth; Oscar's system teaser (positive vs negative progressions).",
    "seekh": "Fraction-of-Kelly = averaging edge estimate with zero-edge prior (ties to b4 seekh); goal-based sizing is a DIFFERENT objective than growth-optimal."
   },
   "162": {
    "kya": "Positive progressions (raise after win, Kelly-like) vs negative (raise after loss, dangerous, seductive). Oscar's system: bet 1 unit, stop on win; after loss same size; after win +1 unit; never overshoot target. Table 8.2 success probabilities vs p and house limit M (0.99-0.999+). Braun simulation: 280,000 trials, 66 disasters hitting 500-unit limit, average loss 13,000 units.",
-   "seekh": "Oscar: 99%+ of sessions end +1 unit, but rare disasters average -13,000 units \u2014 same shape as our dead-area/reel verdicts: high-WR \u2260 positive expectation. Progressive sizing only RESHAPES the payout distribution, never the edge."
+   "seekh": "Oscar: 99%+ of sessions end +1 unit, but rare disasters average -13,000 units — same shape as our dead-area/reel verdicts: high-WR ≠ positive expectation. Progressive sizing only RESHAPES the payout distribution, never the edge."
   },
   "163": {
-   "kya": "Browne (1999,2000): dynamic strategy maximizing PROBABILITY of reaching wealth goal B in time T from wealth W: f* = (1/(sigma*sqrt(T)))*(B*exp(-rT)/W)*n(N^-1(...)) (8.33) with n,N (8.34). Equivalent to hedging a BINARY CALL (8.35-8.37: f* = \u0394S). Example: drift 22%, vol 45%, Kelly 0.6914, goal +50% in 100 days.",
+   "kya": "Browne (1999,2000): dynamic strategy maximizing PROBABILITY of reaching wealth goal B in time T from wealth W: f* = (1/(sigma*sqrt(T)))*(B*exp(-rT)/W)*n(N^-1(...)) (8.33) with n,N (8.34). Equivalent to hedging a BINARY CALL (8.35-8.37: f* = ΔS). Example: drift 22%, vol 45%, Kelly 0.6914, goal +50% in 100 days.",
    "seekh": "Goal-based optimal sizing = binary-call delta: aggressive when far from goal, dials DOWN as goal nears. Sizing should depend on distance-to-target, not just edge."
   },
   "164": {
    "kya": "Browne vs Kelly dynamics (Figures 8.11/8.12): Browne starts at leverage 1.8 (3x Kelly), dials down approaching goal; probability-of-success curve rises. Table 8.3: time for Browne to beat cash/stock by 10% at given bankruptcy prob: 5%->1.3y/85y; 1%->14y/900y; 0.1%->43y/2,780y; 0.01%->73y/4,774y vs Kelly's 10,286y to beat stock.",
-   "seekh": "Browne dominates Kelly on time-to-dominate at small bankruptcy tolerance \u2014 human-timescale sizing (our 10y horizon) sits in Browne territory, validating ddmax-capped sizing over pure Kelly."
+   "seekh": "Browne dominates Kelly on time-to-dominate at small bankruptcy tolerance — human-timescale sizing (our 10y horizon) sits in Browne territory, validating ddmax-capped sizing over pure Kelly."
   },
   "165": {
    "kya": "Browne success probability V = N(N^-1(W e^{rT}/B) + (mu-r)/sigma*sqrt(T)) (8.39). Static vs changing parameters: implied vol is mean-reverting (Ch5) -> Proebsting's paradox setup: 50% bet pays 2:1 -> Kelly f=0.25; then 5:1 offered on same event -> new f=0.225; total 0.425 > 0.4 (Kelly if only 5:1 existed). Better-and-better odds -> eventually bet 100%.",
-   "seekh": "Proebsting's paradox: applying Kelly separately to overlapping opportunities on the SAME event over-bets cumulatively \u2014 real in trading because edges on the same underlying overlap."
+   "seekh": "Proebsting's paradox: applying Kelly separately to overlapping opportunities on the SAME event over-bets cumulatively — real in trading because edges on the same underlying overlap."
   },
   "166": {
-   "kya": "Proebsting resolution via Aaron Brown: mark-to-market. Getting offered 5:1 means the 2:1 bet is ALREADY a loser marked-to-market (gamma = -0.5: 2/1 entry at 0.25 bankroll \u2261 bankroll -0.125W then bet 5:1). General: W' = (1+x)/(1+Y)*W0 (8.41/8.42). Daily P/L matters, not hold-to-expiry. Trading mean-reverting processes is similar.",
-   "seekh": "Mark-to-market discipline resolves overlapping-bet over-sizing: recompute size from CURRENT marked wealth, not entry-day bankroll. Our daily mark-to-market sim already does this \u2014 validation."
+   "kya": "Proebsting resolution via Aaron Brown: mark-to-market. Getting offered 5:1 means the 2:1 bet is ALREADY a loser marked-to-market (gamma = -0.5: 2/1 entry at 0.25 bankroll ≡ bankroll -0.125W then bet 5:1). General: W' = (1+x)/(1+Y)*W0 (8.41/8.42). Daily P/L matters, not hold-to-expiry. Trading mean-reverting processes is similar.",
+   "seekh": "Mark-to-market discipline resolves overlapping-bet over-sizing: recompute size from CURRENT marked wealth, not entry-day bankroll. Our daily mark-to-market sim already does this — validation."
   },
   "167": {
-   "kya": "(Proebsting/mean-reversion bridge: account-size feedback \u2014 trader's short position too large a function of shrunken account.) Ornstein-Uhlenbeck intro: dS = -mu*S*dt + sqrt(2mu)*dZ (8.43); paths with reversion speed 100% indistinguishable by eye (Figure 8.13).",
-   "seekh": "Visual inspection cannot even CONFIRM mean reversion \u2014 must measure. Reversion-speed estimation from paths is unreliable; engine regime detection needs statistical tests, not eyeballing."
+   "kya": "(Proebsting/mean-reversion bridge: account-size feedback — trader's short position too large a function of shrunken account.) Ornstein-Uhlenbeck intro: dS = -mu*S*dt + sqrt(2mu)*dZ (8.43); paths with reversion speed 100% indistinguishable by eye (Figure 8.13).",
+   "seekh": "Visual inspection cannot even CONFIRM mean reversion — must measure. Reversion-speed estimation from paths is unreliable; engine regime detection needs statistical tests, not eyeballing."
   },
   "168": {
-   "kya": "OU optimal sizing (Boguslavsky-Boguslavskaya 2004, Liu-Longstaff 2004): hold -W*sigma/2 (8.44) in the asset \u2014 position = wealth \u00d7 deviation/2. Worked: risk $100, 1.8 sd from mean -> position worth $90 at mean-reversion. Figures 8.14/8.15 session. Key notes: wealth and attractiveness interchangeable; MAX position at sigma = sqrt(2); below that ADD as trade goes against; above, wealth shrinkage dominates; result independent of reversion speed.",
-   "seekh": "Mean-reversion Kelly: size \u221d W\u00d7\u03c3/2, but position MAXES at 1.41 sd \u2014 beyond that stop adding even though edge is bigger, because bankroll damage dominates. Adding-to-losers is optimal ONLY in the OU world and only up to 1.41 sd."
+   "kya": "OU optimal sizing (Boguslavsky-Boguslavskaya 2004, Liu-Longstaff 2004): hold -W*sigma/2 (8.44) in the asset — position = wealth × deviation/2. Worked: risk $100, 1.8 sd from mean -> position worth $90 at mean-reversion. Figures 8.14/8.15 session. Key notes: wealth and attractiveness interchangeable; MAX position at sigma = sqrt(2); below that ADD as trade goes against; above, wealth shrinkage dominates; result independent of reversion speed.",
+   "seekh": "Mean-reversion Kelly: size ∝ W×σ/2, but position MAXES at 1.41 sd — beyond that stop adding even though edge is bigger, because bankroll damage dominates. Adding-to-losers is optimal ONLY in the OU world and only up to 1.41 sd."
   },
   "169": {
-   "kya": "Figure 8.13 three same-process paths. The four bullet points of (8.44) restated: wealth \u2261 attractiveness in the formula; max position at sigma=2^(1/2); add below, never above; reversion speed only changes trade count.",
-   "seekh": "(Same as p168 \u2014 the \u03c3*=\u221a2 cap is the load-bearing number.)"
+   "kya": "Figure 8.13 three same-process paths. The four bullet points of (8.44) restated: wealth ≡ attractiveness in the formula; max position at sigma=2^(1/2); add below, never above; reversion speed only changes trade count.",
+   "seekh": "(Same as p168 — the σ*=√2 cap is the load-bearing number.)"
   },
   "170": {
    "kya": "Figures 8.14/8.15 (OU price + wealth path). Fat tails danger: logistic innovations (excess kurtosis 9) degrade results badly (Figures 8.16/8.17). Fat-tailed distributions have THIN MIDDLES too: more big moves AND more small moves -> suggested modification: trade more aggressively for small moves, exit faster when moving against. Numerical experiments support it.",
-   "seekh": "Kurtosis 9 vs 0 flips sizing performance \u2014 fat tails need: smaller size, faster exits on adverse moves, more aggression only on small-target trades. Our 8x leverage premium sizing must assume kurtosis > normal."
+   "seekh": "Kurtosis 9 vs 0 flips sizing performance — fat tails need: smaller size, faster exits on adverse moves, more aggression only on small-target trades. Our 8x leverage premium sizing must assume kurtosis > normal."
   },
   "171": {
-   "kya": "Adding-to-losers danger clarified: NOT the folk rule 'only losers add to losers' \u2014 in OU theory adding IS optimal. Real danger: the MEAN ITSELF moves (regime change). IOC example setup: June 26 2007, 2PM: $40.2 -> $26.5 on huge volume (6M shares vs 600K ADV), July IV 94%->120%, no news = fundamental revaluation -> selling more would be foolhardy. Use experience defensively: look for things OUT OF PLACE, be extra cautious; bad way = overfitting to past (never-seen deviation \u2260 best trade ever). Scaling into mean-reverter = selling insurance for never-occurred events \u2014 be prepared to STOP even when it looks best.",
+   "kya": "Adding-to-losers danger clarified: NOT the folk rule 'only losers add to losers' — in OU theory adding IS optimal. Real danger: the MEAN ITSELF moves (regime change). IOC example setup: June 26 2007, 2PM: $40.2 -> $26.5 on huge volume (6M shares vs 600K ADV), July IV 94%->120%, no news = fundamental revaluation -> selling more would be foolhardy. Use experience defensively: look for things OUT OF PLACE, be extra cautious; bad way = overfitting to past (never-seen deviation ≠ best trade ever). Scaling into mean-reverter = selling insurance for never-occurred events — be prepared to STOP even when it looks best.",
    "seekh": "THE add-to-loser test: volume+IV signature separates 'few big orders on slow day' (safe to add) from 'fundamental revaluation' (never add). IOC signature: 10x volume + IV jump + no news. Our volume check (q9) feeds exactly this."
   },
   "172": {
    "kya": "IOC conclusion (context-dependent). Discrete entry-point choice for mean-reverters (Vidyamurthy 2004): normal iid deviations; in T steps expect 2T(1-N(S)) entries at |deviation|>=S, each paying S -> total profit 2TS(1-N(S)) (8.45); maximize -> Smax = 0.75*sigma (8.46). Figure 8.18 theoretical P/L vs entry level.",
-   "seekh": "Optimal single entry for mean-reversion = 0.75 standard deviations \u2014 NOT the dramatic 3-sigma catches. Frequent moderate entries beat rare deep ones."
+   "seekh": "Optimal single entry for mean-reversion = 0.75 standard deviations — NOT the dramatic 3-sigma catches. Frequent moderate entries beat rare deep ones."
   },
   "173": {
    "kya": "Real process vs toy: (1) fat tails, (2) asymmetric up/down moves (VIX mean-reverts but moves up bigger than down), (3) non-constant std. VIX Bollinger-band simulation (Figure 8.19): empirical P/L peak close to 0.75 sd theoretical; left tail of curve drops faster -> err on the LESS-frequent side.",
-   "seekh": "0.75\u03c3 entry rule survives contact with real fat-tailed data (approximately). Asymmetry fix: different bands for long/short sides. When in doubt, enter LESS often than the optimum (left tail safer)."
+   "seekh": "0.75σ entry rule survives contact with real fat-tailed data (approximately). Asymmetry fix: different bands for long/short sides. When in doubt, enter LESS often than the optimum (left tail safer)."
   },
   "174": {
    "kya": "Figure 8.19 VIX entry-level P/L curve. Chapter 8 SUMMARY bullets: sizing set BEFORE trading, adjust only after careful consideration; goals/time/max-drawdown specified in advance; more edge -> bigger; more variance/uncertainty -> smaller;",
-   "seekh": "Sizing parameters are pre-committed constants, not post-hoc adjustments \u2014 exactly our bake-bar philosophy (no overreacting to atypical runs)."
+   "seekh": "Sizing parameters are pre-committed constants, not post-hoc adjustments — exactly our bake-bar philosophy (no overreacting to atypical runs)."
   },
   "175": {
-   "kya": "Ch8 summary continued: Kelly eventually overwhelms all others; Browne for specific targets; volatility trading requires doing MORE as trade initially goes against; adding arbitrary PRICE-based stops is a poor idea \u2014 exit when WRONG; vol moving against you may not mean wrong; rule of thumb: trade big enough that profits mean something, small enough that losses aren't catastrophic; if no such size exists, the trade lacks edge.",
-   "seekh": "Vol-based sizing rule: exit on being WRONG (thesis), not on price stops. For our engine: stops should trigger on regime/edge-invalidation signals, not arbitrary price levels \u2014 and if no safe size exists, the signal isn't an edge."
+   "kya": "Ch8 summary continued: Kelly eventually overwhelms all others; Browne for specific targets; volatility trading requires doing MORE as trade initially goes against; adding arbitrary PRICE-based stops is a poor idea — exit when WRONG; vol moving against you may not mean wrong; rule of thumb: trade big enough that profits mean something, small enough that losses aren't catastrophic; if no such size exists, the trade lacks edge.",
+   "seekh": "Vol-based sizing rule: exit on being WRONG (thesis), not on price stops. For our engine: stops should trigger on regime/edge-invalidation signals, not arbitrary price levels — and if no safe size exists, the signal isn't an edge."
   },
   "176": {
-   "kya": "CHAPTER 9 Trade Evaluation. Yogi Berra. Options trade a PARAMETER (vol) not direction -> correct prediction can still lose (path dependence) -> records are the only way to separate luck from edge. Selective memory bias: big wins/losses remembered, solid unspectacular plays forgotten \u2014 the typical trades. High correlation between trader profitability and time spent planning/explaining/reporting trades.",
+   "kya": "CHAPTER 9 Trade Evaluation. Yogi Berra. Options trade a PARAMETER (vol) not direction -> correct prediction can still lose (path dependence) -> records are the only way to separate luck from edge. Selective memory bias: big wins/losses remembered, solid unspectacular plays forgotten — the typical trades. High correlation between trader profitability and time spent planning/explaining/reporting trades.",
    "seekh": "Record-keeping = the cheapest edge amplifier; process metrics > outcome worship. Our CHECKPOINT/JSON discipline is this chapter enacted."
   },
   "177": {
    "kya": "'Too hard because everything interacts' is no excuse. Planning procedures: set recurring review time (Monday after expiry); improvements at the margin across ALL operations (clearing, brokerage, software, data feeds).",
-   "seekh": "Marginal improvement cadence: scheduled review of every component, not just trade logic \u2014 applies to our harness/costs/data pipeline too."
+   "seekh": "Marginal improvement cadence: scheduled review of every component, not just trade logic — applies to our harness/costs/data pipeline too."
   },
   "178": {
    "kya": "Goal-setting example: $1M avg haircut -> acceptable +$400K to +$1M; -$200K to +$400K -> scale back; -$400K -> liquidate and reevaluate. Goals must reflect realistic skill vs opportunity (long-only 10%/30% stock can't expect +100%). Results matter but only PROCESS improves results ('run faster' coaching analogy). Denial about profit sources (MM claiming all positions win). Per-underlying records list begins: avg daily P/L gross+net, haircut, % winning days.",
    "seekh": "Pre-committed action bands on P/L (continue/scale-back/liquidate) remove in-the-moment judgment. Define engine equivalents: at what 10y-shape do we scale/disable a module."
   },
   "179": {
-   "kya": "Records list continued: avg win/loss size (short-vol ~75% winning days typical \u2014 knowing this prevents stopping out long-vol positions prematurely: how long do you WAIT for the predicted explosion?), max win/loss (scariness measure; largest loss so far \u2260 worst possible), cumulative P/L, max drawdown magnitude AND DURATION (path dependency invisible in return histogram; consecutive losing days = the trying times; you don't get paid in drawdown recovery). 10% dd = marketing issues, 30% dd = survival questions. Cost-inclusion depends on purpose (investor reporting vs idea evaluation).",
-   "seekh": "Track drawdown DURATION, not just depth. And: expected losing-streak length is a sizing input \u2014 if a module's typical recovery isn't tolerable, its size is wrong regardless of edge."
+   "kya": "Records list continued: avg win/loss size (short-vol ~75% winning days typical — knowing this prevents stopping out long-vol positions prematurely: how long do you WAIT for the predicted explosion?), max win/loss (scariness measure; largest loss so far ≠ worst possible), cumulative P/L, max drawdown magnitude AND DURATION (path dependency invisible in return histogram; consecutive losing days = the trying times; you don't get paid in drawdown recovery). 10% dd = marketing issues, 30% dd = survival questions. Cost-inclusion depends on purpose (investor reporting vs idea evaluation).",
+   "seekh": "Track drawdown DURATION, not just depth. And: expected losing-streak length is a sizing input — if a module's typical recovery isn't tolerable, its size is wrong regardless of edge."
   },
   "180": {
    "kya": "Table 9.1 IBM trade statistics template: total P/L $7,852, avg daily $356.90, max daily +$1,063/-$896, 16 winning/6 losing days, avg win $620, avg loss $344, haircut stats, Sharpe on used capital 9.45 vs allowable 10.13. Daily-level statistics capture most benefit; transaction-level = hassle (delta hedges belong to the overall trade). Figures 9.1-9.3 daily/cumulative P/L and drawdown charts.",
-   "seekh": "Statistics TEMPLATE to replicate for our engine per-module: win-day %, avg win/loss, max win/loss, dd depth+duration, Sharpe on used vs allowed capital \u2014 the used/allowed distinction is new and useful."
+   "seekh": "Statistics TEMPLATE to replicate for our engine per-module: win-day %, avg win/loss, max win/loss, dd depth+duration, Sharpe on used vs allowed capital — the used/allowed distinction is new and useful."
   },
   "181": {
    "kya": "Figures 9.2/9.3 cumulative P/L and drawdown. Statistics interrelate (short straddle: more winning days but bigger losses). Watching stats over TIME detects strategy degradation faster than raw P/L.",
@@ -511,66 +525,66 @@
   },
   "182": {
    "kya": "Style-drift early signals from stats; people not equally suited to long vs short vol; don't chase hot strategy, wait for regime swing; fundamental-view judgment calls must ALSO be tracked (incl. rejected trades); working bids/offers = quantifiable 'edge' that may be illusion.",
-   "seekh": "Every override and every rejection must be logged \u2014 untracked judgment calls are unmeasurable 'edges'."
+   "seekh": "Every override and every rejection must be logged — untracked judgment calls are unmeasurable 'edges'."
   },
   "183": {
-   "kya": "Post-expiry analysis: segment long-vol vs short-vol trades, by SECTOR (retail stocks never worked for author \u2014 only sector breakdown revealed it). Daily P/L as $ and return on haircut; haircut is financing, NOT risk (15%-move rule overstates IBM risk, understates biotech risk).",
-   "seekh": "Sector-level performance attribution; haircut \u2260 risk measure \u2014 engine risk must be vol-based, not margin-based."
+   "kya": "Post-expiry analysis: segment long-vol vs short-vol trades, by SECTOR (retail stocks never worked for author — only sector breakdown revealed it). Daily P/L as $ and return on haircut; haircut is financing, NOT risk (15%-move rule overstates IBM risk, understates biotech risk).",
+   "seekh": "Sector-level performance attribution; haircut ≠ risk measure — engine risk must be vol-based, not margin-based."
   },
   "184": {
    "kya": "Sharpe ratio (9.1): strengths (simple, leverage-independent, industry standard) + weaknesses (risk-free rate ambiguity, historical basis).",
-   "seekh": "Sharpe useful but never sufficient \u2014 like BSM, an imperfect common framework."
+   "seekh": "Sharpe useful but never sufficient — like BSM, an imperfect common framework."
   },
   "185": {
    "kya": "Peso problem: high Sharpe from selling far-OTM options = risk not yet realized. Lo (2002): measured SR std = same order as the SR itself; example: true SR 0.66 over 100d, measured avg 0.5 with std 1.61 (Christie bias S/2T).",
-   "seekh": "SHORT-SAMPLE SHARPE IS NOISE: std(1.61) >> signal(0.5). Our verdicts must never rank on single-run Sharpe \u2014 10y + repeated runs mandatory."
+   "seekh": "SHORT-SAMPLE SHARPE IS NOISE: std(1.61) >> signal(0.5). Our verdicts must never rank on single-run Sharpe — 10y + repeated runs mandatory."
   },
   "186": {
-   "kya": "Account-size ambiguity: return on used haircut vs allowed haircut (unused = breadth limitation \u2014 strategy with 1-2 trades/yr has limited capacity). Alternatives intro: volatility isn't 'bad', only LOSSES are bad; Figure 9.4 two equity curves, Sharpe 4.7 vs 7.4, upper 'better'.",
+   "kya": "Account-size ambiguity: return on used haircut vs allowed haircut (unused = breadth limitation — strategy with 1-2 trades/yr has limited capacity). Alternatives intro: volatility isn't 'bad', only LOSSES are bad; Figure 9.4 two equity curves, Sharpe 4.7 vs 7.4, upper 'better'.",
    "seekh": "Return-on-used vs allowed capital distinction (q15); upside variance is not risk."
   },
   "187": {
-   "kya": "Sortino ratio (9.3, downside deviation); Calmar ratio (9.4) = excess return / max drawdown, 1.0 good \u2192 'x% return needs x% drawdown readiness'; Sterling (avg max dd over 3y minus 10%). All more prone to small-sample/peso errors. Need SEVERAL measures like several vol estimators.",
-   "seekh": "Calmar rule of thumb: expected return \u2248 dd you must be able to wear; multi-measure evaluation, no single magic stat."
+   "kya": "Sortino ratio (9.3, downside deviation); Calmar ratio (9.4) = excess return / max drawdown, 1.0 good → 'x% return needs x% drawdown readiness'; Sterling (avg max dd over 3y minus 10%). All more prone to small-sample/peso errors. Need SEVERAL measures like several vol estimators.",
+   "seekh": "Calmar rule of thumb: expected return ≈ dd you must be able to wear; multi-measure evaluation, no single magic stat."
   },
   "188": {
-   "kya": "Omega (9.5/9.6): full-distribution gain/loss ratio around threshold; = call/put on strategy at true (not risk-neutral) distribution. But extremes dominate omega \u2014 using whole distribution \u2260 robust measurement. Sharpe also fails on ORDER of returns.",
+   "kya": "Omega (9.5/9.6): full-distribution gain/loss ratio around threshold; = call/put on strategy at true (not risk-neutral) distribution. But extremes dominate omega — using whole distribution ≠ robust measurement. Sharpe also fails on ORDER of returns.",
    "seekh": "Full-distribution metrics still hostage to tail events; order-of-returns matters (path dependency again)."
   },
   "189": {
-   "kya": "K-ratio (Kestner): slope of regression on cumulative log returns / standard error of slope = t-score of 'true slope > 0'; comparable across track-record lengths (same sampling frequency). Figures 9.6/9.7: same 126 up(+1%)/126 down(-0.5%) days, both Sharpe 5.28, linear vs nonlinear curve \u2014 humans prefer linear.",
+   "kya": "K-ratio (Kestner): slope of regression on cumulative log returns / standard error of slope = t-score of 'true slope > 0'; comparable across track-record lengths (same sampling frequency). Figures 9.6/9.7: same 126 up(+1%)/126 down(-0.5%) days, both Sharpe 5.28, linear vs nonlinear curve — humans prefer linear.",
    "seekh": "K-ratio adds consistency dimension Sharpe misses; smooth cumulative return = leverageable consistency."
   },
   "190": {
-   "kya": "All measures historical \u2014 quantify past balance, judgment decides future meaning. Conclusions: Sharpe strengths obvious not dominated; scalability > Sharpe (SR 3 with $1M capacity isn't a business); incentive gaming \u2192 independent risk management separate from trading.",
-   "seekh": "Independent risk oversight is structural protection, not bureaucracy \u2014 even honest traders drift into gaming their own metrics."
+   "kya": "All measures historical — quantify past balance, judgment decides future meaning. Conclusions: Sharpe strengths obvious not dominated; scalability > Sharpe (SR 3 with $1M capacity isn't a business); incentive gaming → independent risk management separate from trading.",
+   "seekh": "Independent risk oversight is structural protection, not bureaucracy — even honest traders drift into gaming their own metrics."
   },
   "191": {
-   "kya": "Setting goals via simulation: expected 100%/yr on haircut, SR 4 \u2014 one path +$2.5M, another \u2212$100K in a quarter. Pre-set reevaluation bands.",
-   "seekh": "Even excellent edge shows losing quarters \u2014 pre-committed benchmarks prevent variance-driven overreaction."
+   "kya": "Setting goals via simulation: expected 100%/yr on haircut, SR 4 — one path +$2.5M, another −$100K in a quarter. Pre-set reevaluation bands.",
+   "seekh": "Even excellent edge shows losing quarters — pre-committed benchmarks prevent variance-driven overreaction."
   },
   "192": {
    "kya": "Example goal bands: >$400K = allocate more; $0-200K = cautious, same size; >$250K loss = stop and reevaluate. Do NOT drastically resize on recent results (80%-win-day scalper, two losing days = normal, arbitrary 50% cut = manager discomfort, not evidence); discretionary overrides become the LARGEST single driver of profitability.",
-   "seekh": "ARBITRARY SIZE-CUTS AFTER LOSSES ARE THE #1 STRATEGY KILLER \u2014 overrides only on material/market change, never on streaks. Directly protects our bake discipline."
+   "seekh": "ARBITRARY SIZE-CUTS AFTER LOSSES ARE THE #1 STRATEGY KILLER — overrides only on material/market change, never on streaks. Directly protects our bake discipline."
   },
   "193": {
    "kya": "Trading smaller raises fixed-cost drag; only trade ideas you'd fully size. Persistence: skill = REPEATABLE; consistency > return (smooth cumulative profits can be levered to any return). Relative vs absolute persistence distinction.",
    "seekh": "Consistency is the leverageable asset; persistence measurement over single-period performance."
   },
   "194": {
-   "kya": "Relative persistence via cross-product ratio CPR = GG\u00b7BB/(GB\u00b7BG) (9.7), z-test (9.8): example 40 traders, CPR 1.23, z 0.32 \u2014 far from significant at 1.96.",
-   "seekh": "Ranking persistence needs big samples; mostly irrelevant to solo traders \u2014 absolute persistence is the real question."
+   "kya": "Relative persistence via cross-product ratio CPR = GG·BB/(GB·BG) (9.7), z-test (9.8): example 40 traders, CPR 1.23, z 0.32 — far from significant at 1.96.",
+   "seekh": "Ranking persistence needs big samples; mostly irrelevant to solo traders — absolute persistence is the real question."
   },
   "195": {
    "kya": "Absolute persistence: Hurst exponent via R/S analysis: R/S = (aN)^h (9.12); h>0.5 persistent, <0.5 mean-reverting; log-regression (9.13) or Hurst quick approx (9.14, overstates >0.7, understates <0.4). Apply to LOG returns.",
    "seekh": "Hurst on our equity-curve returns = cheap consistency/persistence test (reporting-only, joins q15)."
   },
   "196": {
-   "kya": "Higher-level evaluation: don't fix weaknesses \u2014 TRADE ONLY WHAT WORKS (trading isn't golf; no obligation to do all trade types). Diversification-from-fear and overconfidence both trap good specialists. Edge sources can die:",
+   "kya": "Higher-level evaluation: don't fix weaknesses — TRADE ONLY WHAT WORKS (trading isn't golf; no obligation to do all trade types). Diversification-from-fear and overconfidence both trap good specialists. Edge sources can die:",
    "seekh": "Specialize in proven edge; new things tried deliberately, not defensively."
   },
   "197": {
-   "kya": "Edge death modes: (1) edge source disappears (QQQQ penny tick; baseball gambler 400% return 2003 \u2192 nothing 2007, market learned faster); (2) execution ability declines; (3) counterparties change (retail flow vs professionals). Compare current methodology vs winning-period behavior (shortcuts? boredom?). 'Would I choose this product today?' A million dollars is a million dollars \u2014 no minor leagues.",
+   "kya": "Edge death modes: (1) edge source disappears (QQQQ penny tick; baseball gambler 400% return 2003 → nothing 2007, market learned faster); (2) execution ability declines; (3) counterparties change (retail flow vs professionals). Compare current methodology vs winning-period behavior (shortcuts? boredom?). 'Would I choose this product today?' A million dollars is a million dollars — no minor leagues.",
    "seekh": "Edge half-life is real: monitor stat-drift (q15) + periodically re-validate source; every 10y-era split is an edge-death check."
   },
   "198": {
@@ -578,114 +592,192 @@
    "seekh": "The whole Ch9 = our harness philosophy: records, pre-set bands, multi-metric verdicts, no streak-driven overrides."
   },
   "199": {
-   "kya": "Ch10 Psychology: Bill James witchcraft quote; psychology is usually the EFFECT (losing money is unpleasant) not the cause; great psychology irrelevant without edge + money management; not self-help \u2014 behavioral psychology as edge-source AND trap.",
+   "kya": "Ch10 Psychology: Bill James witchcraft quote; psychology is usually the EFFECT (losing money is unpleasant) not the cause; great psychology irrelevant without edge + money management; not self-help — behavioral psychology as edge-source AND trap.",
    "seekh": "Psychology chapter = engine-relevant only via systematic biases of OTHERS (edge) and structural defenses of SELF."
   },
   "200": {
    "kya": "Before blaming psychology, know the exact mechanism ('overconfidence + representativeness before earnings' is testable, 'fear and greed' is not). Behavioral finance: skeptics say just-so stories, biases often contradictory; truth in middle; virtually all non-arbitrage edges have a behavioral component.",
-   "seekh": "Every engine rule should name its mechanism precisely \u2014 testable cause or it's not a rule (CAUSE-wheel discipline)."
+   "seekh": "Every engine rule should name its mechanism precisely — testable cause or it's not a rule (CAUSE-wheel discipline)."
   },
   "201": {
-   "kya": "50+ biases catalogued; cognitive (education can fix) vs emotional (only exploit in others); biases \u2260 stupidity; everyone has them; knowing biases helps spot opportunities, evidence weak that it helps avoid own mistakes; CRT: higher cognitive ability \u2192 fewer biases but still substantial.",
-   "seekh": "Engine must DEFEND against own biases structurally (rules, pre-commitment) \u2014 knowledge alone doesn't (bias blind spot)."
+   "kya": "50+ biases catalogued; cognitive (education can fix) vs emotional (only exploit in others); biases ≠ stupidity; everyone has them; knowing biases helps spot opportunities, evidence weak that it helps avoid own mistakes; CRT: higher cognitive ability → fewer biases but still substantial.",
+   "seekh": "Engine must DEFEND against own biases structurally (rules, pre-commitment) — knowledge alone doesn't (bias blind spot)."
   },
   "202": {
-   "kya": "CRT questions (bat-and-ball etc.); Bias Blind Spot study (West et al 2012): all show BBS, correlated with intelligence, awareness doesn't help. \u2192 trade with a partner; partner qualities list.",
-   "seekh": "Structural lesson: pre-committed rule frameworks are the 'partner' for a solo system \u2014 bake-bar = our critical friend."
+   "kya": "CRT questions (bat-and-ball etc.); Bias Blind Spot study (West et al 2012): all show BBS, correlated with intelligence, awareness doesn't help. → trade with a partner; partner qualities list.",
+   "seekh": "Structural lesson: pre-committed rule frameworks are the 'partner' for a solo system — bake-bar = our critical friend."
   },
   "203": {
-   "kya": "Only take trades whose mispricing source is understood (arbitrage or psychology) \u2014 else can't know when it stops working. 10 thinking errors framework: cognitive vs emotional, trading examples, avoidance + exploitation.",
-   "seekh": "Understand-the-cause rule: no understood cause \u2192 no trade (maps to CAUSE-wheel requirement)."
+   "kya": "Only take trades whose mispricing source is understood (arbitrage or psychology) — else can't know when it stops working. 10 thinking errors framework: cognitive vs emotional, trading examples, avoidance + exploitation.",
+   "seekh": "Understand-the-cause rule: no understood cause → no trade (maps to CAUSE-wheel requirement)."
   },
   "204": {
-   "kya": "Self-attribution bias (cognitive): success=skill, failure=bad luck; necessary dose for entrepreneurs but disaster untempered; OTM index put sellers' two edges (vol premium + drift) + blowup stories = 'clearinghouse panicked' etc., actually positive-expectation game with extreme downside; MM good run \u2192 attribute info-reading skill to luck \u2192 over-aggressive quotes; guard: no extra risk-taking after success streaks.",
+   "kya": "Self-attribution bias (cognitive): success=skill, failure=bad luck; necessary dose for entrepreneurs but disaster untempered; OTM index put sellers' two edges (vol premium + drift) + blowup stories = 'clearinghouse panicked' etc., actually positive-expectation game with extreme downside; MM good run → attribute info-reading skill to luck → over-aggressive quotes; guard: no extra risk-taking after success streaks.",
    "seekh": "After winning streaks: size stays RULE-BOUND (al_hot handles after-loss; after-WIN overconfidence needs symmetric guard). Best defense = statistical post-trade analysis."
   },
   "205": {
-   "kya": "Self-attribution: can't learn from errors if not seen as errors; luck is largest component of any single trade; good trades \u2260 winning trades; Gervais-Odean: bias decreases with experience.",
-   "seekh": "Judge TRADES by process quality, P/L by distribution \u2014 never single-trade attribution."
+   "kya": "Self-attribution: can't learn from errors if not seen as errors; luck is largest component of any single trade; good trades ≠ winning trades; Gervais-Odean: bias decreases with experience.",
+   "seekh": "Judge TRADES by process quality, P/L by distribution — never single-trade attribution."
   },
   "206": {
-   "kya": "Overconfidence (cognitive): most prevalent/catastrophic; 'emotional socialism' (Steenbarger); Federer: confidence from ability not vice versa; DAX \u221220% 'I'll see it coming' quote; humans bad intuitive statisticians (near-certain projection of uncertain events). AtherGenics AGIX example: binary event, $45 calls at $1.15, certainty overconfidence; prediction overconfidence = too-narrow outcome range \u2014 buying 12.5s (4.5) gave broader profitability; trials failed, stock \u221260%, calls worthless.",
-   "seekh": "Near-strike maximization trap: option elasticity rewards being almost-right; WIDE strike range beats precision bets \u2014 our strike selection should maximize range of profitability, not peak payout."
+   "kya": "Overconfidence (cognitive): most prevalent/catastrophic; 'emotional socialism' (Steenbarger); Federer: confidence from ability not vice versa; DAX −20% 'I'll see it coming' quote; humans bad intuitive statisticians (near-certain projection of uncertain events). AtherGenics AGIX example: binary event, $45 calls at $1.15, certainty overconfidence; prediction overconfidence = too-narrow outcome range — buying 12.5s (4.5) gave broader profitability; trials failed, stock −60%, calls worthless.",
+   "seekh": "Near-strike maximization trap: option elasticity rewards being almost-right; WIDE strike range beats precision bets — our strike selection should maximize range of profitability, not peak payout."
+  },
+  "207": {
+   "kya": "Overconfidence studies: Russo-Shoemaker 90% confidence-interval test (analysts 64%, money managers 50% correct containment); Glaser 2007 — asking for RETURN estimates (vs price levels) lowers vol estimates = more overconfidence; Chuang-Lee 2006 — overconfident traders overreact to private info, underweight public consensus",
+   "seekh": "Confidence-interval calibration test is a self-check; fractional-Kelly is the structural hedge against over-weighting own forecast; gains increase aggression"
+  },
+  "208": {
+   "kya": "Overconfidence consequences: poor diversification, overtrading, ignoring extreme-move risk; Dunning-Kruger (incompetence robs ability to notice it); less skilled = MORE confident; stay in the game — law of large numbers pays once edge exists",
+   "seekh": "Never jeopardize future trading capacity; survivorship of process > any single round; competence = ability to see own limitations"
+  },
+  "209": {
+   "kya": "Availability heuristic: frequency judged by ease of recall; successful traders surrounded by successful traders overestimate ease of the game; dramatic+recent events dominate",
+   "seekh": "Frequency estimates must come from datasets, not recall; engine stats (130 tests, 50 bakes) are the anti-availability artifact"
+  },
+  "210": {
+   "kya": "Table 10.1 Google 9 earnings moves: mean |move| 7.7%, max 15.4%; straddle implied 16% jump = availability bias on the most recent 9.6% move extrapolated; actual move 1.4%; 'good trade != winning trade' — process-based evaluation independent of outcome",
+   "seekh": "Event vol estimates must use full historical event distribution (mean+max), never the last event; judge trades by process not P/L; good sale logic survived"
+  },
+  "211": {
+   "kya": "Short-term thinking (Taleb 2004): steady small gains preference = basis of short-gamma fondness; long-vol daily bleed is psychologically hard; hedging costs small each time but compound — cost-minimizing hedging can be the most important part of vol trading",
+   "seekh": "Long-vol equity curves lose most days by design (engine must expect it); per-hedge cost minimization (band width) is a first-class optimization target not a detail"
+  },
+  "212": {
+   "kya": "Loss aversion / getevenitis (Kahneman-Tversky 1991): hold losers hoping to scratch; cure = myopic risk management — 'Do I like this position RIGHT NOW? Would I enter at current levels?'; mean-reversion: rationale strengthens as you lose small; trends: cut losses; loss aversion may be why IV premium persists (Low 2004)",
+   "seekh": "Position evaluation must be state-based (would-we-enter-now), not P/L-anchored; regime decides wrongness direction (MR=add-on zone, trend=stop); entry-at-current test is a neutral exit rule"
+  },
+  "213": {
+   "kya": "Conservatism: slow belief updating -> underreaction -> momentum (PEAD, analyst slow updates); representativeness: stereotype classification; small-size-then-scale-up trap without knowing win/loss distribution",
+   "seekh": "New information must be weighted by an explicit rule, not anchor inertia; scaling up a live trade requires the pre-known distribution, not the early sample"
+  },
+  "214": {
+   "kya": "BOX Eq 10.1-10.3 (Feller): P(no run of j consecutive wins in N trials) approx formula; worked example p=0.55, j=8, N=100 -> ~31% chance of an 8-win streak occurring by pure chance",
+   "seekh": "An 8-win streak at 55% win-rate is UNREMARKABLE (31%); streaks must never trigger size increases or strategy-conclusion changes; managers must be shown this math"
+  },
+  "215": {
+   "kya": "Base-rate neglect + sample-size neglect ('law of small numbers', Kahneman-Tversky 1971); conservatism vs representativeness produce under- and overreaction in the same people (Poteshman 2001); Wu-Massey: humans misreact — overweight data fitting a known model, underweight data that fits nothing",
+   "seekh": "Both over- and under-reaction live in us; data that 'confirms our model' gets a dangerous overweight — the engine gate (TEST->FAIL->CAUSE) is the structural antidote; option distributions can need effectively infinite samples"
+  },
+  "216": {
+   "kya": "Confirmation bias: supporting evidence needs only plausibility, contradicting evidence needs near-impossible standards; disconfirming evidence can STRENGTHEN prior belief; investment bank forced traders to switch books to counter talking-their-book",
+   "seekh": "Asymmetric evidentiary standards are the failure mode; every closed experiment needs its falsifying test logged (CAUSE^2), not just confirmations"
+  },
+  "217": {
+   "kya": "Westen 2006 MRI: political reasoning bypasses dorsolateral prefrontal cortex (reasoning) — uses emotion/conflict circuits; intelligent people MORE prone (expect to be right); scientific method = pre-committed criteria + active falsification search",
+   "seekh": "Pre-registered evaluation criteria BEFORE seeing results (bake-bar 5/5 is exactly this); intelligent-agent failure mode = expecting to be right"
+  },
+  "218": {
+   "kya": "Hindsight bias ('I knew it all along'): memory stored by category not chronology, so post-result knowledge contaminates recall; affects historians too; nearly impossible to avoid even when warned",
+   "seekh": "Records with timestamps are the only defense; trade journal = what was known WHEN; hindsight drives over-sizing next round"
+  },
+  "219": {
+   "kya": "Anchoring-and-adjustment: relative > absolute thinking; George-Hwang 2004 52-week high predicts returns; volatility trading: asked 'would you sell 40%' anchors the brain — set levels BEFORE looking at current IV",
+   "seekh": "Level-setting precedes market-peeking in any discretionary override; the current quote must not seed the fair-value estimate"
+  },
+  "220": {
+   "kya": "Narrative fallacy: single-out causes assigned to luck-dominated outcomes (Bartman); far-OTM option buyers lose systematically (Bakshi-Kapadia, Coval-Shumway, Bondarenko) but always have a story (Black Swans, Hindenburg Omen = 'hilariously overfit indicator combination')",
+   "seekh": "Stories are not edge; any thesis must survive statistical gate; overfit composite indicators marketed as stories (Hindenburg Omen named as such)"
+  },
+  "221": {
+   "kya": "Prospect theory setup: Kahneman-Tversky 1979 experiments; people evaluate gains/losses relative to reference point, not final wealth",
+   "seekh": "Reference-point dependence = loss framing distorts sizing"
+  },
+  "222": {
+   "kya": "Experiment: 84% take sure gain (risk-averse in wins), 69% gamble on sure loss (risk-SEEKING in losses) — exactly opposite of 'cut losses, let profits run'; value function convex for gains, concave for losses; separate prospect evaluation per position ('found $1000 then lost it' = net unhappy)",
+   "seekh": "The natural human pattern is the losing pattern; engine must implement the counter-natural rule (cut losses, let winners run) because operators won't naturally"
+  },
+  "223": {
+   "kya": "Prospect theory is descriptive not prescriptive; modifying Kelly to maximize prospect function (losses weighted heavier) = mathematically equivalent to fractional Kelly",
+   "seekh": "Fractional Kelly is not just risk-aversion — it is the rational response to loss-weighted utility; existing fractional sizing is doubly justified"
+  },
+  "224": {
+   "kya": "Ch10 summary checklist: don't trade too often; don't trade too big; no trades needing perfection; long vol loses most days; admit wrongness; partner for alternative viewpoints; know your true edge source; weight new info by context/sample size; hunt contradicting evidence; evaluate each trade on continuing merits; set levels before looking at IV; audit news sources; keep learning",
+   "seekh": "Full checklist adopted as pre-bake review gate; each item maps to an existing engine rule (admit-wrong=q14, edge-source=CAUSE^2, levels-first=anchor rule)"
+  },
+  "225": {
+   "kya": "Ch11 start: alpha = return created by interaction with market, beta = return for assuming risk; beta not worth alpha prices; variance premium = largest source of beta in volatility trading",
+   "seekh": "Classify every engine return stream as alpha or beta first; variance premium harvesting is beta — regime filters are what convert it toward alpha"
+  },
+  "226": {
+   "kya": "Variance premium evidence: Coval-Shumway index straddles +3%/week SR 1.2; S&P call buying 1985-2002 unprofitable (Hodges); put buying unprofitable even INCLUDING 1987 (Broadie-Chernov-Johannes 2009); QQQ 2nd-expiration delta-hedged weekly-rebalanced selling, strategy margin, $100k start",
+   "seekh": "Systematic short-vol on index = persistent positive expectancy across variants; pure variance selling has fund-killing drawdowns — filter/size layer is mandatory"
+  },
+  "227": {
+   "kya": "QQQ strangle-selling stats (2000-2010): 10-delta ann 19.9% SR 1.32 dd 20.6%; 20-delta ann 26.7% SR 1.21 dd 34.2% (fig 11.3) — wider strikes = higher raw return but worse dd; robustness across strike choice noted",
+   "seekh": "Wing-selling carries higher return AND higher dd; delta choice is a dd/return dial (matches q19 wide-strike-range placement cell)"
+  },
+  "228": {
+   "kya": "30-delta strangle: ann 22.5% SR 1.14 dd 32.9%; ATM straddle: ann 21.7% SR 1.14 dd 32.7% — SR roughly flat across 10d-ATM, dd similar; raw premium similar across strikes",
+   "seekh": "No free SR lunch in strike choice alone; SR improvement must come from regime filters (next pages)"
+  },
+  "229": {
+   "kya": "VIX below its EWMA (decay 0.95) filter: ann 21.8% SR 1.68 dd 10.3% (fig 11.7) — best stats BUT explicitly flagged less robust: MA choice that dodges 2008 may be curve-fit; MA outperforms level filter only pre-2004",
+   "seekh": "MA filters on vol level look spectacular and are exactly where curve-fitting hides; must prove out-of-window stability before any engine adoption"
+  },
+  "230": {
+   "kya": "Correlation premium: dispersion = sell index vol + buy component vol = short correlation; profitable with SRs comparable to strangle-selling (Driessen-Maenhout-Vilkov) but suffers in turmoil exactly when index-var selling suffers",
+   "seekh": "Dispersion and index-var selling share the same crisis failure mode; no diversification credit between them in risk accounting"
+  },
+  "231": {
+   "kya": "Skewness premium: 30-delta risk reversal selling on QQQ: ann 13.5% SR 0.69 dd 26.9% — weaker than strangles; Kozhan-Neuberger-Schneider skew swaps: ~HALF of OTM-put excess return is realized-skewness (return-vol correlation) premium, model-free",
+   "seekh": "Put-side richness decomposes: half skew-premium, half variance-premium; risk-reversal harvesting is structurally weaker than pure vol selling"
+  },
+  "232": {
+   "kya": "Reasons for variance premium — seller side: insurance provision compensation; short-vol return profile (negative skew, excess kurtosis) priced by mean-variance extensions; loss-aversion of buyers (from p212, Low 2004) sustains the premium",
+   "seekh": "The premium's cause = overpaying for insurance by loss-averse buyers; as long as that psychology persists the premium persists — but crash-day exposure is the premium's invoice"
   }
  },
  "scan_level": {
-  "86": "[scan-level] IMPLIED VOLATILITY DYNAMICS | Short Straddle | \u22122.5 | \u22122",
+  "86": "[scan-level] IMPLIED VOLATILITY DYNAMICS | Short Straddle | −2.5 | −2",
   "87": "[scan-level] IMPLIED VOLATILITY DYNAMICS | 1/2/1990 | 1/2/1991 | 1/2/1992",
-  "88": "[scan-level] IMPLIED VOLATILITY DYNAMICS | volatility), but there is often a lack of precision in what they mean. | Here we look at several different de\ufb01nitions of mean reversion so we | can have some unambiguous things to look for when discussing the",
-  "89": "[scan-level] IMPLIED VOLATILITY DYNAMICS | \u221210 | \u22128 | \u22126",
-  "90": "[scan-level] IMPLIED VOLATILITY DYNAMICS | technical indicators can form the basis for such a system. (Please note | that we are asserting nothing about the general ef\ufb01cacy of technical | analysis; it is just being used as a test in this speci\ufb01c case.)",
+  "88": "[scan-level] IMPLIED VOLATILITY DYNAMICS | volatility), but there is often a lack of precision in what they mean. | Here we look at several different deﬁnitions of mean reversion so we | can have some unambiguous things to look for when discussing the",
+  "89": "[scan-level] IMPLIED VOLATILITY DYNAMICS | −10 | −8 | −6",
+  "90": "[scan-level] IMPLIED VOLATILITY DYNAMICS | technical indicators can form the basis for such a system. (Please note | that we are asserting nothing about the general efﬁcacy of technical | analysis; it is just being used as a test in this speciﬁc case.)",
   "91": "[scan-level] IMPLIED VOLATILITY DYNAMICS | 0.3 | 0.32 | 0.34",
   "92": "[scan-level] IMPLIED VOLATILITY DYNAMICS | 5,000 | 10,000 | 15,000",
-  "93": "[scan-level] IMPLIED VOLATILITY DYNAMICS | \u20132 | \u20131 | Dispersion",
-  "94": "[scan-level] IMPLIED VOLATILITY DYNAMICS | \u20135,000 | 5,000 | 10,000",
-  "95": "[scan-level] IMPLIED VOLATILITY DYNAMICS | already, that is, something contrary to expectations. Wide dispersion is a | re\ufb02ection of the fact that analysts, and hence the market, have no coherent | expectation. There can be no \u2018\u2018surprise\u2019\u2019 if no one agrees on what to expect.",
-  "96": "[scan-level] IMPLIED VOLATILITY DYNAMICS | Using Equation 5.4, we can \ufb01nd the expected jump from the front two | implied volatilities and compare this to our estimate of the actual move in | the underlying.",
-  "97": "[scan-level] IMPLIED VOLATILITY DYNAMICS | With X1 > X2 and \u03c3(X1) < \u03c3(X2) (i.e., a downward sloping implied | volatility curve). Now if we calculate the PL for this spread, the realized | variance terms cancel and we get",
+  "93": "[scan-level] IMPLIED VOLATILITY DYNAMICS | –2 | –1 | Dispersion",
+  "94": "[scan-level] IMPLIED VOLATILITY DYNAMICS | –5,000 | 5,000 | 10,000",
+  "95": "[scan-level] IMPLIED VOLATILITY DYNAMICS | already, that is, something contrary to expectations. Wide dispersion is a | reﬂection of the fact that analysts, and hence the market, have no coherent | expectation. There can be no ‘‘surprise’’ if no one agrees on what to expect.",
+  "96": "[scan-level] IMPLIED VOLATILITY DYNAMICS | Using Equation 5.4, we can ﬁnd the expected jump from the front two | implied volatilities and compare this to our estimate of the actual move in | the underlying.",
+  "97": "[scan-level] IMPLIED VOLATILITY DYNAMICS | With X1 > X2 and σ(X1) < σ(X2) (i.e., a downward sloping implied | volatility curve). Now if we calculate the PL for this spread, the realized | variance terms cancel and we get",
   "98": "[scan-level] IMPLIED VOLATILITY DYNAMICS | 0.1 | 0.2 | 0.3",
-  "99": "[scan-level] IMPLIED VOLATILITY DYNAMICS | create a different curve than the previous effect, and which effect is | stronger will be highly product- and period-speci\ufb01c.) | \u25a0 If customers are long puts and short calls, then the market makers will",
+  "99": "[scan-level] IMPLIED VOLATILITY DYNAMICS | create a different curve than the previous effect, and which effect is | stronger will be highly product- and period-speciﬁc.) | ■ If customers are long puts and short calls, then the market makers will",
   "100": "[scan-level] IMPLIED VOLATILITY DYNAMICS | We need a way to quantify the shape of the smile so that we can monitor | it for deviations from this equilibrium. At this point, we are not saying what | the skew should be. We are only saying what it typically is.",
-  "101": "[scan-level] IMPLIED VOLATILITY DYNAMICS | Skewness is de\ufb01ned by the third moment about the mean, normalized by | the standard deviation. | \u00b53 =",
+  "101": "[scan-level] IMPLIED VOLATILITY DYNAMICS | Skewness is deﬁned by the third moment about the mean, normalized by | the standard deviation. | µ3 =",
   "102": "[scan-level] IMPLIED VOLATILITY DYNAMICS | A better solution was proposed by Corrado and Su (1996). They | performed an expansion (technically a Gram-Charlier expansion) of the | return distribution. This means that the parameters are time invariant (unless",
   "103": "[scan-level] IMPLIED VOLATILITY DYNAMICS | 0.1 | 0.2 | 0.3",
   "104": "[scan-level] IMPLIED VOLATILITY DYNAMICS | 0.1 | 0.2 | 0.3",
   "105": "[scan-level] IMPLIED VOLATILITY DYNAMICS | 0.1 | 0.2 | 0.3",
-  "106": "[scan-level] IMPLIED VOLATILITY DYNAMICS | \u25a0 Term Structure Dynamics | Market makers are typically most focused on order \ufb02ow and risks in the | shorter maturity options. This is a sensible use of their resources. These",
+  "106": "[scan-level] IMPLIED VOLATILITY DYNAMICS | ■ Term Structure Dynamics | Market makers are typically most focused on order ﬂow and risks in the | shorter maturity options. This is a sensible use of their resources. These",
   "107": "[scan-level] IMPLIED VOLATILITY DYNAMICS | Stein actually downplayed the practical implications of the result. He | gave an example where long-term average volatility was 0.15 and the | front-month implied volatility was 0.25. With a proportionality constant of",
   "108": "[scan-level] CHAPTER 6 | Hedging | W | e saw in Chapter 1 that the idea of hedging is central to the Black-",
-  "109": "[scan-level] HEDGING | position to remain delta-neutral. As we saw in Chapter 1, this would make | our pro\ufb01t a function of the difference between the implied volatility and | the realized volatility. However, in the real world we can only trade in",
-  "110": "[scan-level] HEDGING | \u25a0 Ad Hoc Hedging Methods | Traders use a number of different methods for deciding when to rebalance | their hedge. Long after option pricing was considered a science, hedging",
+  "109": "[scan-level] HEDGING | position to remain delta-neutral. As we saw in Chapter 1, this would make | our proﬁt a function of the difference between the implied volatility and | the realized volatility. However, in the real world we can only trade in",
+  "110": "[scan-level] HEDGING | ■ Ad Hoc Hedging Methods | Traders use a number of different methods for deciding when to rebalance | their hedge. Long after option pricing was considered a science, hedging",
   "150": "[scan-level] MONEY MANAGEMENT | 8,000 | 10,000 | 12,000",
   "151": "[scan-level] MONEY MANAGEMENT | This equation is quite general. It applies to all distributions. It is sometimes | incorrectly stated that the Kelly criterion only applies to trades with binary | outcomes. This is untrue. However, in the case of binary events, certain",
-  "152": "[scan-level] MONEY MANAGEMENT | If we are trading according to the Kelly criterion the probability that we | reach a bankroll B \u00d7 W > W0 before we dip to A \u00d7 W < W0 is given by | P(A, B) = 1 \u2212 A1\u2212 2 f",
-  "153": "[scan-level] MONEY MANAGEMENT | 2. It is a poor man\u2019s Bayesian approach to acknowledging the general | dif\ufb01culty of beating markets. For example, half-Kelly corresponds to | taking an average of our edge estimate and the zero-edge alternative that",
+  "152": "[scan-level] MONEY MANAGEMENT | If we are trading according to the Kelly criterion the probability that we | reach a bankroll B × W > W0 before we dip to A × W < W0 is given by | P(A, B) = 1 − A1− 2 f",
+  "153": "[scan-level] MONEY MANAGEMENT | 2. It is a poor man’s Bayesian approach to acknowledging the general | difﬁculty of beating markets. For example, half-Kelly corresponds to | taking an average of our edge estimate and the zero-edge alternative that",
   "154": "[scan-level] MONEY MANAGEMENT | 0.4 | 0.5 | 0.6",
   "155": "[scan-level] MONEY MANAGEMENT | 0.6 | 0.7 | 0.8",
-  "156": "[scan-level] MONEY MANAGEMENT | \u25a0 The amount bet becomes extremely large in situations where we have a | large amount of edge, that is, when the probability of a win is high or the | risk is very low.",
-  "157": "[scan-level] MONEY MANAGEMENT | \u25a0 Effect of Parameter Mis-Estimation | In practical \ufb01nancial applications we will never really know the distribution | of outcomes of the trades. Do our errors in estimating the distribution",
-  "207": "[scan-level] PSYCHOLOGY | a position consisting of only the April 45 calls, and it is sometimes possible | that a trade that looks foolish in isolation can be perfectly acceptable when | incorporated into a portfolio of options or strategies.)",
-  "208": "[scan-level] PSYCHOLOGY | \u25a0 The excessive trading of overcon\ufb01dent individuals leads to an increase of | volatility. Together, these last two effects probably help the formation | of price bubbles, which are characterized by strongly trending prices and",
-  "209": "[scan-level] PSYCHOLOGY | these \ufb01ndings, giving a number of excuses. They said some picks came from | the \u2018\u2018Lightning Round\u2019\u2019 and should be excluded. They said viewers should | wait for a week before trading his recommendations. They said investors",
-  "210": "[scan-level] PSYCHOLOGY | TABLE 10.1 The Returns of Google Stock on the Day | after the Earnings Announcement | Date Return (%)",
-  "211": "[scan-level] PSYCHOLOGY | \u25a0 Short-Term Thinking | The irrational preference for short-term gains at the expense of long-term | performance is a cognitive bias and can have signi\ufb01cant effects on option",
-  "212": "[scan-level] PSYCHOLOGY | we still irrationally expect (against the laws of probability) the position to | go our way just long enough for us to exit at a better level. | The cure is to be myopic with respect to risk management. Always ask,",
-  "213": "[scan-level] PSYCHOLOGY | Finally we should note that loss aversion doesn\u2019t just affect poor or | marginal performers. NFL coaches (Romer 2006) and PGA golfers, includ- | ing Tiger Woods (Pope and Schweitzer 2011), have been shown to suffer",
-  "214": "[scan-level] PSYCHOLOGY | capital. This can be dangerous if we don\u2019t have a complete understanding | of the expected distribution of winning and losing days. Let\u2019s say we have | a trade that in back-testing and actual trading has shown that it produces",
-  "215": "[scan-level] PSYCHOLOGY | far. Some traders take this practice to extremes and use it to justify never | studying the history or statistics of various trading ideas. Things are never | exactly like another event, but things are never totally new, either.",
-  "216": "[scan-level] PSYCHOLOGY | that our currently held beliefs have been arrived at by a rational process. | Skepticism about discon\ufb01rming evidence is a normal reaction in science. | When a group of researchers claimed to have found evidence of neutrinos",
-  "217": "[scan-level] PSYCHOLOGY | someone else of the absurdity of their economic, political, or religious | beliefs has probably seen this effect already. | This also applies directly when evaluating our trading results. It is easy",
-  "218": "[scan-level] PSYCHOLOGY | active effort to discredit it, we can be more con\ufb01dent in its validity than if | we had just found con\ufb01rming evidence after searching for such con\ufb01rming | evidence.",
-  "219": "[scan-level] PSYCHOLOGY | keeping a trading journal (which everyone pays lip service to but few people | actually maintain) would help as well. | Another good habit to cultivate is to state all forecasts in terms where",
-  "220": "[scan-level] PSYCHOLOGY | selling levels before you look at the market\u2019s implied volatility to avoid this | kind of bias. Doing otherwise is more than just peeking at the answers; it | will actively change your answers.",
-  "221": "[scan-level] PSYCHOLOGY | events. This is typical of stories that hold our attention. On the other hand, | the truth is often dull by comparison. Margaret Thatcher recognized this | when she said, \u2018\u2018Of course it is the same old story. Truth usually is the same",
-  "222": "[scan-level] PSYCHOLOGY | that involved making choices between situations that involved potential | gains and losses. Among the questions was the following pair: | Question 1",
-  "223": "[scan-level] PSYCHOLOGY | \u20132,000 \u20131,000\u20131,500 0\u2013500 1,000500 1,500 2,000 | Money | Happiness",
-  "224": "[scan-level] PSYCHOLOGY | \u25a0 Summary | Behavioral \ufb01nance is a fascinating subject and, while it has so far failed to | provide a convincing alternative to standard \ufb01nance theory, it is useful for a",
-  "225": "[scan-level] CHAPTER 11 | Generating | Returns through | Volatility",
-  "226": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | \u25a0 The Variance Premium | As we mentioned brie\ufb02y in Chapter 4, implied volatility is generally | higher than realized volatility. Figure 4.4 is shown again to emphasize this",
-  "227": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | 100,000 | 200,000 | 300,000",
-  "228": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | 100,000 | 200,000 | 300,000",
-  "229": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | 100,000 | 200,000 | 300,000",
-  "230": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | 100,000 | 200,000 | 300,000",
-  "231": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | TABLE 11.1 Results for Selling Volatility in Dow Jones Stocks | Stock Symbol | Weekly",
-  "232": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | 50,000 | 100,000 | 150,000",
-  "233": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | 2005; Shefrin and Statman 2000) suggest that investors tend to dislike | both of these things and need to be compensated. | \u25a0 The fact that short volatility leads to losses at the same time as equity",
-  "234": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | \u25a0 Speculators may overestimate the occurrence of crashes. | \u25a0 The peso problem again. | OTM Call Variance Premium",
+  "156": "[scan-level] MONEY MANAGEMENT | ■ The amount bet becomes extremely large in situations where we have a | large amount of edge, that is, when the probability of a win is high or the | risk is very low.",
+  "157": "[scan-level] MONEY MANAGEMENT | ■ Effect of Parameter Mis-Estimation | In practical ﬁnancial applications we will never really know the distribution | of outcomes of the trades. Do our errors in estimating the distribution",
+  "233": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | 2005; Shefrin and Statman 2000) suggest that investors tend to dislike | both of these things and need to be compensated. | ■ The fact that short volatility leads to losses at the same time as equity",
+  "234": "[scan-level] GENERATING RETURNS THROUGH VOLATILITY | ■ Speculators may overestimate the occurrence of crashes. | ■ The peso problem again. | OTM Call Variance Premium",
   "235": "[scan-level] CHAPTER 12 | The VIX | O | ur derivation of Black-Scholes-Merton (BSM) made certain assump-",
-  "236": "[scan-level] THE VIX | \u25a0 The VIX Index | The Volatility Index (VIX) was introduced by the Chicago Board Options | Exchange (CBOE) in 1993. It was designed to be a benchmark index for",
+  "236": "[scan-level] THE VIX | ■ The VIX Index | The Volatility Index (VIX) was introduced by the Chicago Board Options | Exchange (CBOE) in 1993. It was designed to be a benchmark index for",
   "237": "[scan-level] THE VIX | The VIX index (also known as the cash VIX) is not a tradable asset. The | index can be instantaneously replicated but would need to be continuously | rebalanced both due to the need to stay at 30-day maturity and also because",
-  "238": "[scan-level] THE VIX | (meaning the future price is higher than the cash by this amount), with a | low decile of \u22121.40 and a high decile of 2.01. | In general, when the VIX is high the futures curve will be downward",
+  "238": "[scan-level] THE VIX | (meaning the future price is higher than the cash by this amount), with a | low decile of −1.40 and a high decile of 2.01. | In general, when the VIX is high the futures curve will be downward",
   "239": "[scan-level] THE VIX | TABLE 12.2 The Results of the Hedged | VIX-Basis Trade Strategy | Shorts Longs",
-  "240": "[scan-level] THE VIX | Here, the front future is trading 17.9 and the second future is trading | 19.5. So each day we lose (1/30) \u00d7 19.5 \u2212 17.9 = 0.05. Thus, contango | (an upward sloping term structure) leads to decay of VXX.",
+  "240": "[scan-level] THE VIX | Here, the front future is trading 17.9 and the second future is trading | 19.5. So each day we lose (1/30) × 19.5 − 17.9 = 0.05. Thus, contango | (an upward sloping term structure) leads to decay of VXX.",
   "241": "[scan-level] THE VIX | 350Portfolio Value | 8/13/2010 | 9/15/2010",
   "242": "[scan-level] THE VIX | could combine this fact with the basis effect and implement a short futures | position through a short vega option position. An example would be to buy | one by two put spreads. This will get us short variance and short directionally",
   "243": "[scan-level] CHAPTER 13 | Leveraged ETFs | R | ecently, many leveraged exchange-traded fund (ETFs) have been listed.",
   "244": "[scan-level] LEVERAGED ETFS | is larger as well. Also in the case of leveraged ETFs we have a reference | product to compare results to and the effect is more obvious. | As an example, consider FXI and FXP, two iShares ETFs. FXI is designed",
-  "245": "[scan-level] LEVERAGED ETFS | That is, | dL = L\u03bbdSt | S (13.1)",
-  "246": "[scan-level] LEVERAGED ETFS | \u25a0 Leveraged ETFs as a Trade-Sizing Problem | A complimentary way of thinking about leveraged ETFs is in terms of trade | sizing. The fund issuers are making a leveraged bet on the underlying. As",
-  "247": "[scan-level] LEVERAGED ETFS | \u25a0 Options on Leveraged ETFs | Because we have Equation 13.6 describing L as a function of S, we can price | options on L as a compound option on S. Carr and Madan (1998) showed",
-  "248": "[scan-level] LEVERAGED ETFS | where | k\u2217 = | ( k",
+  "245": "[scan-level] LEVERAGED ETFS | That is, | dL = LλdSt | S (13.1)",
+  "246": "[scan-level] LEVERAGED ETFS | ■ Leveraged ETFs as a Trade-Sizing Problem | A complimentary way of thinking about leveraged ETFs is in terms of trade | sizing. The fund issuers are making a leveraged bet on the underlying. As",
+  "247": "[scan-level] LEVERAGED ETFS | ■ Options on Leveraged ETFs | Because we have Equation 13.6 describing L as a function of S, we can price | options on L as a compound option on S. Carr and Madan (1998) showed",
+  "248": "[scan-level] LEVERAGED ETFS | where | k∗ = | ( k",
   "249": "[scan-level] LEVERAGED ETFS | 0.1 | 0.2 | 0.3",
   "250": "[scan-level] CHAPTER 14 | Life Cycle | of a Trade | I",
   "251": "[scan-level] LIFE CYCLE OF A TRADE | 0.1 | 0.2 | 0.3",
@@ -693,48 +785,48 @@
   "253": "[scan-level] LIFE CYCLE OF A TRADE | 0.1 | 0.2 | 0.3",
   "254": "[scan-level] LIFE CYCLE OF A TRADE | The Trade During the afternoon of June 25 we started to sell. We sold a 12 | lot of July 125 calls at 5.1 and bought 500 shares at 124.08 (giving an implied | volatility of 41.2). Later, as the market broke, we sold 50 of the July 125",
   "255": "[scan-level] LIFE CYCLE OF A TRADE | June 28, 2007 | This was another very quiet day. No hedging was required. | Daily Position",
-  "256": "[scan-level] LIFE CYCLE OF A TRADE | P/L, and we had few other positions in our book. This gave us an issue | with lack of diversi\ufb01cation and we had to be more risk-averse, particularly | with the July 4 holiday coming up. Further, we expected volatility to soften",
+  "256": "[scan-level] LIFE CYCLE OF A TRADE | P/L, and we had few other positions in our book. This gave us an issue | with lack of diversiﬁcation and we had to be more risk-averse, particularly | with the July 4 holiday coming up. Further, we expected volatility to soften",
   "257": "[scan-level] LIFE CYCLE OF A TRADE | TABLE 14.2 The P/L of the Paper Trade Held until Expiry | Date P/L ($) Total P/L ($) | 6/25/2007 (121) (121)",
-  "258": "[scan-level] LIFE CYCLE OF A TRADE | not because we predicted volatility incorrectly\u2014we were almost exactly | correct in our prediction. We were unlucky because we had a large move | that took us away from our short strike. The move occurred where we were",
+  "258": "[scan-level] LIFE CYCLE OF A TRADE | not because we predicted volatility incorrectly—we were almost exactly | correct in our prediction. We were unlucky because we had a large move | that took us away from our short strike. The move occurred where we were",
   "259": "[scan-level] CHAPTER 15 | Conclusion | T | his book has a central theme: Successful trading is about developing a",
   "260": "[scan-level] CONCLUSION | prey and options are the gun. Traders really do not need to know stochastic | calculus or to be able to rigorously derive a pricing model. However, it is | vital that they understand all the assumptions behind the model and how",
-  "261": "[scan-level] CONCLUSION | However, to do this you must keep comprehensive, accurate records. | You absolutely must know the pro\ufb01t and loss (P/L) pro\ufb01le of all your | trades. In fact, if you don\u2019t do this, there is really no way you can improve.",
-  "262": "[scan-level] CONCLUSION | in the way of smart, educated traders. It is far better to be a trader in the | sloppiest pit than to grind away in a highly competitive business. | \u25a0 Summary",
+  "261": "[scan-level] CONCLUSION | However, to do this you must keep comprehensive, accurate records. | You absolutely must know the proﬁt and loss (P/L) proﬁle of all your | trades. In fact, if you don’t do this, there is really no way you can improve.",
+  "262": "[scan-level] CONCLUSION | in the way of smart, educated traders. It is far better to be a trader in the | sloppiest pit than to grind away in a highly competitive business. | ■ Summary",
   "263": "[scan-level] RESOURCES | T | rading is often about making instant decisions, generally based on | incomplete information. This tends to put traders in a now-oriented",
-  "264": "[scan-level] RESOURCES | Option Market Making by Allen Jay Baird (John Wiley & Sons, 1992) | This is a wonderful book on how to be a \ufb02oor trader. It is about execution | and risk management. It is not at all quantitative, and with the lessening",
-  "265": "[scan-level] RESOURCES | or \ufb01nding trades with positive expected value. Despite the title, the basic | question of how to hedge a position is really not answered in anything other | than vague generalities. Despite all these criticisms, this was and still is a",
+  "264": "[scan-level] RESOURCES | Option Market Making by Allen Jay Baird (John Wiley & Sons, 1992) | This is a wonderful book on how to be a ﬂoor trader. It is about execution | and risk management. It is not at all quantitative, and with the lessening",
+  "265": "[scan-level] RESOURCES | or ﬁnding trades with positive expected value. Despite the title, the basic | question of how to hedge a position is really not answered in anything other | than vague generalities. Despite all these criticisms, this was and still is a",
   "266": "[scan-level] RESOURCES | Risk management is easy if all risks are avoided, but the best idea is to use | risk as a tunable parameter in the overall trading operation. There are no | numerical recipes or pseudo-code given here. This is a book on how to",
-  "267": "[scan-level] RESOURCES | theirs. If the A\u2019s tried to construct a team of all-stars like the Yankees, they | would lose. They were forced to try something else. If everyone is doing | one thing, to win we need to do it better. At some point it may be better",
+  "267": "[scan-level] RESOURCES | theirs. If the A’s tried to construct a team of all-stars like the Yankees, they | would lose. They were forced to try something else. If everyone is doing | one thing, to win we need to do it better. At some point it may be better",
   "268": "[scan-level] RESOURCES | www.nber.org | This is the website of the National Bureau of Economic Research. | Another large collection of papers is archived here. The focus is generally",
-  "269": "[scan-level] RESOURCES | http://\ufb01nance.yahoo.com | I have this set to be my home page. This is the best place to begin looking | for any \ufb01nancial data. It has historical data, press releases, insider trades,",
-  "270": "[scan-level] REFERENCES | Abura, S., and N. Wagner. 2010. \u2018\u2018Extreme Asymmetric Volatility, Leverage, | Feedback and Asset Prices.\u2019\u2019 Universite de Paris Dauphine working paper. | Ahmad, R., and P. Wilmott. 2005. \u2018\u2018Which Free Lunch Would You Like Today,",
-  "271": "[scan-level] REFERENCES | Andersen, T. 1996. \u2018\u2018Return Volatility and Trading Volume: An Information Flow | Interpretation of Stochastic Volatility.\u2019\u2019 Journal of Finance 51:169\u2013204. | Andersen, T., T. Bollerslev, F. Diebold, and H. Ebbens. 2001. \u2018\u2018The Distribution",
-  "272": "[scan-level] REFERENCES | Borodin, A., and P. Salminen. 2002. Handbook of Brownian Motion\u2014Facts and | Formulae (Probability and its Applications). Basel: Birkhauser-Verlag. | Bradley, D., B. Cline, and Q. Lian. 2009. \u2018\u2018Do Insiders Practice What They Preach?",
-  "273": "[scan-level] REFERENCES | Carr, P., and D. Madan. 1998. \u2018\u2018Towards a Theory of Volatility Trading.\u2019\u2019 In | Volatility: New Estimation Techniques for Pricing Derivatives. London: Risk Books. | Carr, P., and L. Wu. 2006. \u2018\u2018A Tale of Two Indices.\u2019\u2019 Journal of Derivatives",
-  "274": "[scan-level] REFERENCES | Derman, E., and M. Kamal. 1997. \u2018\u2018The Patterns of Change in Implied Index | Volatilities.\u2019\u2019 Quantitative Strategies Research Notes. Goldman Sachs. | Dimson, E., P. Marsh, and M. Staunton. 2002. Triumph of the Optimists: 101 Years",
-  "275": "[scan-level] REFERENCES | Gencay, R., M. Dacorogna, U. A. Muller, and O. Pictet. 2001. An Introduction to | High Frequency Finance. London: Academic Press. | George, T., and C. Hwang. 2004. \u2018\u2018The 52-Week High and Momentum Investing.\u2019\u2019",
-  "276": "[scan-level] REFERENCES | Hull, J. C. 2005. Options, Futures and Other Derivatives, 6th ed. New York: Prentice | Hall. | Hurst, H. 1951. \u2018\u2018Long-Term Storage of Reservoirs.\u2019\u2019 Transactions of the American",
-  "277": "[scan-level] REFERENCES | Kozhan, R., A. Neuberger, and P. Schneider. 2011. \u2018\u2018The Skew Risk Pre- | mium in Index Option Prices.\u2019\u2019 AFA 2011 Denver Meetings Paper. Available at | www.ssrn.com, SSRN-id 1571700.",
-  "278": "[scan-level] REFERENCES | Merton, R. C. 1976. \u2018\u2018Option Pricing When Underlying Stock Returns Are | Discontinuous.\u2019\u2019 Journal of Financial Economics 3:125\u2013144. | Miller, J. R. www.professionalgambler.com/debunking.html.",
-  "279": "[scan-level] REFERENCES | Romer, D. 2006. \u2018\u2018Do Firms Maximize? Evidence from Professional Football.\u2019\u2019 | Journal of Political Economy 114:340\u2013365. | Rubinstein, M. 1998. \u2018\u2018Edgeworth Binomial Trees.\u2019\u2019 Journal of Derivatives 5:20\u201327.",
-  "280": "[scan-level] REFERENCES | Tauchen, G., and M. Pitts. 1983. \u2018\u2018The Price Variability-Volume Relationship on | Speculative Markets.\u2019\u2019 Econometrica 51:485\u2013505. | Taylor, S. 1986. Modeling Financial Time Series. New York: John Wiley & Sons.",
-  "281": "[scan-level] REFERENCES | Zakamouline, V. 2006b. \u2018\u2018Ef\ufb01cient Analytic Approximation of the Optimal Hedg- | ing Strategy for a European Call Option with Transaction Costs.\u2019\u2019 Quantitative | Finance 6:435\u2013445.",
+  "269": "[scan-level] RESOURCES | http://ﬁnance.yahoo.com | I have this set to be my home page. This is the best place to begin looking | for any ﬁnancial data. It has historical data, press releases, insider trades,",
+  "270": "[scan-level] REFERENCES | Abura, S., and N. Wagner. 2010. ‘‘Extreme Asymmetric Volatility, Leverage, | Feedback and Asset Prices.’’ Universite de Paris Dauphine working paper. | Ahmad, R., and P. Wilmott. 2005. ‘‘Which Free Lunch Would You Like Today,",
+  "271": "[scan-level] REFERENCES | Andersen, T. 1996. ‘‘Return Volatility and Trading Volume: An Information Flow | Interpretation of Stochastic Volatility.’’ Journal of Finance 51:169–204. | Andersen, T., T. Bollerslev, F. Diebold, and H. Ebbens. 2001. ‘‘The Distribution",
+  "272": "[scan-level] REFERENCES | Borodin, A., and P. Salminen. 2002. Handbook of Brownian Motion—Facts and | Formulae (Probability and its Applications). Basel: Birkhauser-Verlag. | Bradley, D., B. Cline, and Q. Lian. 2009. ‘‘Do Insiders Practice What They Preach?",
+  "273": "[scan-level] REFERENCES | Carr, P., and D. Madan. 1998. ‘‘Towards a Theory of Volatility Trading.’’ In | Volatility: New Estimation Techniques for Pricing Derivatives. London: Risk Books. | Carr, P., and L. Wu. 2006. ‘‘A Tale of Two Indices.’’ Journal of Derivatives",
+  "274": "[scan-level] REFERENCES | Derman, E., and M. Kamal. 1997. ‘‘The Patterns of Change in Implied Index | Volatilities.’’ Quantitative Strategies Research Notes. Goldman Sachs. | Dimson, E., P. Marsh, and M. Staunton. 2002. Triumph of the Optimists: 101 Years",
+  "275": "[scan-level] REFERENCES | Gencay, R., M. Dacorogna, U. A. Muller, and O. Pictet. 2001. An Introduction to | High Frequency Finance. London: Academic Press. | George, T., and C. Hwang. 2004. ‘‘The 52-Week High and Momentum Investing.’’",
+  "276": "[scan-level] REFERENCES | Hull, J. C. 2005. Options, Futures and Other Derivatives, 6th ed. New York: Prentice | Hall. | Hurst, H. 1951. ‘‘Long-Term Storage of Reservoirs.’’ Transactions of the American",
+  "277": "[scan-level] REFERENCES | Kozhan, R., A. Neuberger, and P. Schneider. 2011. ‘‘The Skew Risk Pre- | mium in Index Option Prices.’’ AFA 2011 Denver Meetings Paper. Available at | www.ssrn.com, SSRN-id 1571700.",
+  "278": "[scan-level] REFERENCES | Merton, R. C. 1976. ‘‘Option Pricing When Underlying Stock Returns Are | Discontinuous.’’ Journal of Financial Economics 3:125–144. | Miller, J. R. www.professionalgambler.com/debunking.html.",
+  "279": "[scan-level] REFERENCES | Romer, D. 2006. ‘‘Do Firms Maximize? Evidence from Professional Football.’’ | Journal of Political Economy 114:340–365. | Rubinstein, M. 1998. ‘‘Edgeworth Binomial Trees.’’ Journal of Derivatives 5:20–27.",
+  "280": "[scan-level] REFERENCES | Tauchen, G., and M. Pitts. 1983. ‘‘The Price Variability-Volume Relationship on | Speculative Markets.’’ Econometrica 51:485–505. | Taylor, S. 1986. Modeling Financial Time Series. New York: John Wiley & Sons.",
+  "281": "[scan-level] REFERENCES | Zakamouline, V. 2006b. ‘‘Efﬁcient Analytic Approximation of the Optimal Hedg- | ing Strategy for a European Call Option with Transaction Costs.’’ Quantitative | Finance 6:435–445.",
   "282": "[scan-level] ABOUT THE WEBSITE | T | he companion website to this book, www.wiley.com/go/volatility | trading2e (password: sinclair532), includes tools and information",
-  "283": "[scan-level] ABOUT THE WEBSITE | \u25a0 Go to http://\ufb01nance.yahoo.com. | \u25a0 Enter the ticker symbol in the \u2018\u2018Get Quotes\u2019\u2019 box. | \u25a0 Go to the \u2018\u2018Historical Prices\u2019\u2019 link, which is third from the top in the box",
-  "284": "[scan-level] ABOUT THE WEBSITE | \u25a0 Scroll to the bottom of the page and click \u2018\u2018Download to Spreadsheet.\u2019\u2019 | Choose the option \u2018\u2018Open.\u2019\u2019 | \u25a0 Cut and paste all of the data to the Yahoo! Finance data tab in Volatility",
-  "285": "[scan-level] ABOUT THE WEBSITE | \u25a0 Trade Evaluation | This sheet is a template for the posttrade evaluation process. Daily pro\ufb01t | and losses (P/Ls) are entered in Column C and haircuts in Column H. The",
-  "286": "[scan-level] ABOUT THE WEBSITE | entry according to the optimal rule of Equation 6.28. The fat-tailed tabs | simulate the same trade but for the case where the noise is T-distributed. | This introduces excess kurtosis. The P/L curve generated in \u2018\u2018\u2018fat-tailed\u2019",
-  "287": "[scan-level] ABOUT THE AUTHOR | E | uan Sinclair is a trader with more than 15 years of professional option | trading experience. After clerking on the LIFFE \ufb02oor, he became a",
-  "288": "[scan-level] INDEX | AAPL. See Apple (AAPL) | Absolute persistence, 181\u2013183 | Ad hoc hedging methods,",
-  "289": "[scan-level] INDEX | Bear markets, distribution of | volatility in, 45\u201346 | Behavioral \ufb01nance, believers in,",
-  "290": "[scan-level] INDEX | Correlation premium, 218\u2013219 | Costs. See also Transaction costs | of hedging, 199",
+  "283": "[scan-level] ABOUT THE WEBSITE | ■ Go to http://ﬁnance.yahoo.com. | ■ Enter the ticker symbol in the ‘‘Get Quotes’’ box. | ■ Go to the ‘‘Historical Prices’’ link, which is third from the top in the box",
+  "284": "[scan-level] ABOUT THE WEBSITE | ■ Scroll to the bottom of the page and click ‘‘Download to Spreadsheet.’’ | Choose the option ‘‘Open.’’ | ■ Cut and paste all of the data to the Yahoo! Finance data tab in Volatility",
+  "285": "[scan-level] ABOUT THE WEBSITE | ■ Trade Evaluation | This sheet is a template for the posttrade evaluation process. Daily proﬁt | and losses (P/Ls) are entered in Column C and haircuts in Column H. The",
+  "286": "[scan-level] ABOUT THE WEBSITE | entry according to the optimal rule of Equation 6.28. The fat-tailed tabs | simulate the same trade but for the case where the noise is T-distributed. | This introduces excess kurtosis. The P/L curve generated in ‘‘‘fat-tailed’",
+  "287": "[scan-level] ABOUT THE AUTHOR | E | uan Sinclair is a trader with more than 15 years of professional option | trading experience. After clerking on the LIFFE ﬂoor, he became a",
+  "288": "[scan-level] INDEX | AAPL. See Apple (AAPL) | Absolute persistence, 181–183 | Ad hoc hedging methods,",
+  "289": "[scan-level] INDEX | Bear markets, distribution of | volatility in, 45–46 | Behavioral ﬁnance, believers in,",
+  "290": "[scan-level] INDEX | Correlation premium, 218–219 | Costs. See also Transaction costs | of hedging, 199",
   "291": "[scan-level] INDEX | Evaluating trades (Continued) | improvement through, 169 | persistence of performance, 180",
-  "292": "[scan-level] INDEX | Garman-Klass estimator, 20, | 21\u201323, 27 | Getevenitis, 199",
-  "293": "[scan-level] INDEX | Information. See also Fundamental | information | \ufb02ow of, 50",
-  "294": "[scan-level] INDEX | Parkinson estimator, 20\u201321, | 23, 27 | Rogers-Satchell estimator,",
+  "292": "[scan-level] INDEX | Garman-Klass estimator, 20, | 21–23, 27 | Getevenitis, 199",
+  "293": "[scan-level] INDEX | Information. See also Fundamental | information | ﬂow of, 50",
+  "294": "[scan-level] INDEX | Parkinson estimator, 20–21, | 23, 27 | Rogers-Satchell estimator,",
   "295": "[scan-level] INDEX | Performance measures, | risk-adjusted (Continued) | Omega, 175",
-  "296": "[scan-level] INDEX | Representativeness, 201\u2013203 | Rescaled range (R/S) analysis, | 182\u2013183",
+  "296": "[scan-level] INDEX | Representativeness, 201–203 | Rescaled range (R/S) analysis, | 182–183",
   "297": "[scan-level] INDEX | S&P 500 returns and volatility, | Standard derivation of BSM | equation, 2",
-  "298": "[scan-level] INDEX | Variance: | de\ufb01ned, 14 | drift compared to, 15"
+  "298": "[scan-level] INDEX | Variance: | deﬁned, 14 | drift compared to, 15"
  }
 }
