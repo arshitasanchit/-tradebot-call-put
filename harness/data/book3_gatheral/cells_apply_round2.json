@@ -147,9 +147,28 @@
     "B3-B6": {
       "seekh": "edge decays as spreads tighten (Postscript)",
       "status": "PROCESS-SEEKH (continuous re-validation)"
+    },
+    "B3-C1": {
+      "seekh": "B3-B1 spin-off: variance premium peaks at VIX 16-20 (28.3pct of implied) \u2014 and engine diagnosis shows our OWN trades earn 3.6x per-trade in prev-VIX 16-20 band (avg 68.86 vs 19.34 in 14-16 band, n=32 vs 55)",
+      "experiment": "al_mid_mult \u2014 size boost when prev-day VIX in [16,20) (causal FRED prev-close). Hook added to BoostRisk in exp189_batch.py, default 1.0 EXACT-safe.",
+      "tests": {
+        "baseline_recheck": "101t +6203.68 win 59.4 dd -217.42 EXACT (hook inert at 1.0)",
+        "mult_1.1": "95t +4380.86 win 55.8 dd -233.26 -> WORSE net AND dd",
+        "mult_1.25": "93t +3882.09 win 54.8 dd -239.26 -> WORSE",
+        "mult_1.5": "93t +3869.58 win 54.8 dd -240.91 -> WORSE",
+        "mult_2.0": "93t +3853.39 win 54.8 dd -244.38 -> WORSE"
+      },
+      "ilaj_two_wheels": {
+        "wheel1_cause": "PATH-DEPENDENCE: AdaptiveRiskManager is balance-path driven. Any mid-band size increase rewrites the whole trade sequence \u2014 bigger mid-band positions hit daily-loss-cap/dd gates earlier, which BLOCKS later trades (101->93) including the big 26-34 band winners (avg 452). The band edge is ALREADY harvested by existing adaptive sizing (vol_rising_mult=2.0, al_hot etc.). Monotone degradation across 1.1->2.0 confirms structural cause, not parameter tuning.",
+        "wheel2_seekh": "CORRECTED SEEKH: VRP band-facts (premium peaks 16-20) are INSTRUMENT-LEVEL truths about short-variance/option-selling payoffs \u2014 they do NOT transfer to directional entry sizing on a signal engine. Coincidental clustering of our entries in a band != harvestable sizing edge. Favourable-only rule held: no forced bake."
+      },
+      "verdict": "PROVEN-NO-EDGE (positive proof: 4/4 configs worse in net, worse or equal dd, fewer trades, monotone in mult)",
+      "engine_disposition": "Hook al_mid_mult kept INERT (default 1.0, baseline EXACT verified after) \u2014 documented re-check hook per be_lock/put_may pattern (re-check only after baseline shifts). Seekh recorded for future options-based strategy work (PE family).",
+      "status": "CLOSED-WITH-PROOF (PROVEN-NO-EDGE via ILAAJ TWO WHEELS)"
     }
   },
   "bakes_this_book": 0,
   "bake_note": "Favourable-only: all three runnable cells came back APPLIED-EXISTING/PASS-CORE \u2014 engine already harvests these seekhs (al_hot, VIX-pctl, level-dominant design). Zero hankar bakes. New candidate (premium-peaks-at-16-20) recorded for future favourable-only design.",
-  "baseline_check": "EXACT 101t +6203.68 win 59.4pct dd -217.42 (verified before milestone commit)"
+  "baseline_check": "EXACT 101t +6203.68 win 59.4pct dd -217.42 (verified before milestone commit)",
+  "ilaj_summary": "ILAAJ TWO WHEELS fired once (B3-C1): cause = AdaptiveRiskManager path-dependence; corrected seekh = VRP band facts are instrument-level. 0 bakes, favourable-only maintained, baseline EXACT verified post-surgery."
 }

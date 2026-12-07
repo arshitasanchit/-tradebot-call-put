@@ -116,6 +116,12 @@ AL_HOT_MULT = float(OV.get("al_hot_mult", 1.75))  # BAKE #50: after-loss size mu
 AL_HOT_VIX = float(OV.get("al_hot_vix", 30.0))
 AL_HOT_DDMAX = float(OV.get("al_hot_ddmax", 0.5))  # boost only when balance within this pct of equity-peak (rebound-regime gate)
 
+# BOOK3 B3-C1 candidate (Gatheral VRP seekh B3-B1: variance premium peaks at VIX 16-20): size mult when
+# prev-day VIX sits in the mid band. Causal: FRED prev-day close via _prev_vix. 1.0 = EXACT-safe off.
+AL_MID_MULT = float(OV.get("al_mid_mult", 1.0))
+AL_MID_LO = float(OV.get("al_mid_lo", 16.0))
+AL_MID_HI = float(OV.get("al_mid_hi", 20.0))
+
 RISK_KW = dict(adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
                after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
                vol_dry_mult=0.5, or_break_mult=1.5, range_middle_mult=1.0,
@@ -163,6 +169,10 @@ if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0:
                 _v = _prev_vix(self.day_tag)
                 if _v:
                     out = max(1, int(out * min(VTS_CAP, (VTS_REF / _v) ** VTS_K)))
+            if AL_MID_MULT > 1.0 and self.day_tag:
+                _pv_mid = _prev_vix(self.day_tag)
+                if _pv_mid is not None and AL_MID_LO <= _pv_mid < AL_MID_HI:
+                    out = max(1, int(out * AL_MID_MULT))
             return out
     risk = BoostRisk(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
 else:

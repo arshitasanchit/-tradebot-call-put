@@ -5661,3 +5661,10 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - **PENDING-EXTERNAL (chain-dependent)**: B3-A2 forward-skew fork, B3-B2 skew-vs-curvature split, B3-B5 Dupire VIX-futures self-calibration, B3-A3 digital skew error.
 - Baseline UNTOUCHED, verified EXACT before milestone: **101t +6,203.68 / 59.4% / dd −217.42**; 10y +25,538.47; 130 tests; 50 bakes (49 active).
 - Commits: f937187 (b5), (b6), (b7+master merge), (figure+mantra), this milestone. Next: BOOK#4 (user's pick — Carver set / AFML / Kaufman pending order).
+
+### BOOK#3 APPLY round-3 — B3-C1 (ILAAJ TWO WHEELS fired)
+- Seekh->engine: B3-B1 "VRP peaks VIX 16-20" + diagnosis (our trades avg +68.86 in 16-20 band vs +19.34 in 14-16, n=32) -> `al_mid_mult` size-boost hook (default 1.0 EXACT-safe).
+- FAIL: 1.1/1.25/1.5/2.0 all worse (best +4380.86 vs 6203.68; dd worse; trades 101->93), monotone.
+- ILAAJ: Wheel-1 CAUSE = AdaptiveRiskManager path-dependence (size boost rewrites trade sequence, blocks 26-34 big winners via risk gates; band edge already harvested by existing adaptive sizing). Wheel-2 SEEKH (corrected) = VRP band-facts are instrument-level (short-variance payoffs), not transferable to directional sizing.
+- Disposition: **PROVEN-NO-EDGE** (positive proof 4/4). Hook kept inert per be_lock/put_may re-check pattern. Baseline EXACT re-verified post-surgery: 101t +6203.68 / 59.4% / dd −217.42.
+- BOOK#3 final: 0 bakes (favourable-only), 3 confirmations + 1 proven-no-edge + 4 PE cells. All committed.
