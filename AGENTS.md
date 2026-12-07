@@ -140,6 +140,15 @@ Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stac
   cause-ka-cause + seekh-deepen — pass ya PROVEN-NO-EDGE (positive proof) tak; phir agla page.
 - Process ka naam: **BOOK MANTRA** = Book Read → Knowledge → Apply → Improve →
   Not-applied → ILAAJ cycle two wheels.
+- **2b-M1 STREAK RULE (q17, USER RATIFIED 2026-12-07, Book#1 Sinclair p214/Eq 10.1-10.3)**:
+  win-streak par size badhana FORBIDDEN — 8 consecutive wins p=0.55 par N=100 mein ~31%
+  chance se AAM hai (koi edge nahi). `streak_mult` (tradebot/risk.py) sirf neutral 1.0
+  rahega; streak-triggered size INCREASE kabhi bake nahi hoga. Streak = reporting-line
+  only, kabhi sizing/conclusion trigger nahi.
+- **2b-M2 SR REPORTING RULE (q16, Ch9/Lo)**: kisi bhi single-run SR ko bare number par
+  rank/verdict nahi — `SE = sqrt((1+0.5*SR^2)/N)` context ke saath report hoga
+  (reporting_metrics.json pattern). Baseline reference: 101t SR/trade 0.235 ± 0.101
+  (SR-2SE = +0.033, edge positive par marginal — ranking runs par bare SR use karna mana).
 
 ## 3. IMAANDARI RULES (kabhi nahi tootenge)
 

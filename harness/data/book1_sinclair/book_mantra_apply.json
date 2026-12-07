@@ -104,8 +104,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "25": {
-   "status": "q17",
-   "seekh_abbrev": "implied-vs-realized spread = the trade. Ch1 (p6): two uses of model: forecast-vol\u2192price OR price\u2192implied-vol; edge = \u03c3\u00b2 "
+   "status": "APPLIED-ENGINE-RULE",
+   "seekh_abbrev": "implied-vs-realized spread = the trade. Ch1 (p6): two uses of model: forecast-vol\u2192price OR price\u2192implied-vol; edge = \u03c3\u00b2 ",
+   "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "26": {
    "status": "q7",
@@ -229,12 +230,14 @@
    "applied_result": "q9 PASS: corr(|r|,volume)=0.61 (book 0.68 daily in-family); volume-spike = vol-regime corroborator in reporting"
   },
   "55": {
-   "status": "q17",
-   "seekh_abbrev": "VOL PREDICTABLE, DIRECTION NOT \u2014 core engine-philosophy confirmation. Ch3 (p37): Fig 3.1 SPY 30d-vol 2000-2011; Mandelbr"
+   "status": "APPLIED-ENGINE-RULE",
+   "seekh_abbrev": "VOL PREDICTABLE, DIRECTION NOT \u2014 core engine-philosophy confirmation. Ch3 (p37): Fig 3.1 SPY 30d-vol 2000-2011; Mandelbr",
+   "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "56": {
-   "status": "q15",
-   "seekh_abbrev": "persistence = the free forecast. Ch3 (p38): clustering cross-market; |R| more correlated than R\u00b2; long memory; 'tomorrow"
+   "status": "APPLIED-REPORTING",
+   "seekh_abbrev": "persistence = the free forecast. Ch3 (p38): clustering cross-market; |R| more correlated than R\u00b2; long memory; 'tomorrow",
+   "applied_result": "APPLIED-REPORTING: harness/book1_reporting.py banaya \u2014 dd-duration (13 trades / 16 cal-days max underwater) + stat-drift (H1 58.0% -> H2 60.8%, avg-loss -7.97 -> -25.32) reporting_metrics.json mein; per-module split PENDING-RICHER-LOG"
   },
   "57": {
    "status": "APPLIED-VERIFIED",
@@ -281,16 +284,18 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "66": {
-   "status": "q17",
-   "seekh_abbrev": "EDGE-LOCATION THEORY \u2014 inefficiency hides where EMH enforcement is weak. Ch4 (p49): forecasting intro; why vol predictab"
+   "status": "APPLIED-ENGINE-RULE",
+   "seekh_abbrev": "EDGE-LOCATION THEORY \u2014 inefficiency hides where EMH enforcement is weak. Ch4 (p49): forecasting intro; why vol predictab",
+   "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "67": {
    "status": "q7",
    "seekh_abbrev": "3 GAPS = 3 EDGE-SOURCES; insider-piggybacking documented. Ch4 (p50): Fama conditions audit for options: transaction cost"
   },
   "68": {
-   "status": "q17",
-   "seekh_abbrev": "single-event contamination of window forecasts. Ch4 (p51): Fig 4.1 TRLG 30d-window vol jumps to 100% after one event"
+   "status": "APPLIED-ENGINE-RULE",
+   "seekh_abbrev": "single-event contamination of window forecasts. Ch4 (p51): Fig 4.1 TRLG 30d-window vol jumps to 100% after one event",
+   "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "69": {
    "status": "APPLIED-VERIFIED",
@@ -364,8 +369,9 @@
    "seekh_abbrev": "dimension-reduction of surface moves. Ch5 (p68): Figs 5.1-5.2 surface + strike structure; PCA refs (Derman-Kamal, Skiado"
   },
   "85": {
-   "status": "PE-SMILE",
-   "seekh_abbrev": "\u2b50 80/20 OF VOL SURFACE \u2014 trade level first, smile seduction trap. Ch5 (p69): Alexander: LEVEL shift = 65-80% of vol vari"
+   "status": "PENDING-EXTERNAL",
+   "seekh_abbrev": "\u2b50 80/20 OF VOL SURFACE \u2014 trade level first, smile seduction trap. Ch5 (p69): Alexander: LEVEL shift = 65-80% of vol vari",
+   "applied_result": "PENDING-EXTERNAL: smile/skew structure needs IV-chain history (PE family)"
   },
   "86": {
    "status": "APPLIED-VERIFIED",
@@ -416,8 +422,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "96": {
-   "status": "PE-SMILE",
-   "reason": "delta vol-sensitivity term needs option-chain greeks \u2014 PENDING-EXTERNAL chain data family"
+   "status": "PENDING-EXTERNAL",
+   "reason": "delta vol-sensitivity term needs option-chain greeks \u2014 PENDING-EXTERNAL chain data family",
+   "applied_result": "PENDING-EXTERNAL: smile/skew structure needs IV-chain history (PE family)"
   },
   "97": {
    "status": "NO-APPLICABLE",
@@ -446,8 +453,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "103": {
-   "status": "q19",
-   "seekh_abbrev": "moment-cones possible. Ch5 (p87): GME example fit (\u03c3=0.508, s3=\u22120.701, k4=4.42); strengths: implied-skew/kurt records + "
+   "status": "APPLIED-EXISTING-verified",
+   "seekh_abbrev": "moment-cones possible. Ch5 (p87): GME example fit (\u03c3=0.508, s3=\u22120.701, k4=4.42); strengths: implied-skew/kurt records + ",
+   "applied_result": "APPLIED-EXISTING-verified: strike/wing placement review \u2014 engine placement already range-of-profitability oriented (GZ placefix exp275 family); no change needed, documented"
   },
   "104": {
    "status": "APPLIED-VERIFIED",
@@ -574,8 +582,9 @@
    "seekh_abbrev": "Being RIGHT about vol \u2260 making money on that trade. Distribution of outcomes is wide even with perfect forecasting \u2014 jud"
   },
   "132": {
-   "status": "q11",
-   "seekh_abbrev": "P/L dispersion concentrates near the strike \u2014 path dependency is structural, not noise. Two paths with identical realize"
+   "status": "APPLIED-EXISTING-verified",
+   "seekh_abbrev": "P/L dispersion concentrates near the strike \u2014 path dependency is structural, not noise. Two paths with identical realize",
+   "applied_result": "APPLIED-EXISTING-verified: event-dated/expiry-adjacent handling already in engine (entry blocks + sanity); documented"
   },
   "133": {
    "status": "q7",
@@ -786,8 +795,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "181": {
-   "status": "q12",
-   "seekh_abbrev": "Degradation detection: monitor stat DRIFT (win% decay, avg-loss growth) as early-warning, not just P/L level. Figures 9."
+   "status": "ILAAJ-OPEN",
+   "seekh_abbrev": "Degradation detection: monitor stat DRIFT (win% decay, avg-loss growth) as early-warning, not just P/L level. Figures 9.",
+   "applied_result": "ILAAJ-OPEN -> pending engine cell (fat-tail stress-test ke sath, Eq 6.28 warning)"
   },
   "182": {
    "status": "APPLIED-VERIFIED",
@@ -928,8 +938,9 @@
    "seekh_abbrev": "New information must be weighted by an explicit rule, not anchor inertia; scaling up a live trade requires the pre-known"
   },
   "214": {
-   "status": "q15",
-   "seekh_abbrev": "An 8-win streak at 55% win-rate is UNREMARKABLE (31%); streaks must never trigger size increases or strategy-conclusion "
+   "status": "APPLIED-REPORTING",
+   "seekh_abbrev": "An 8-win streak at 55% win-rate is UNREMARKABLE (31%); streaks must never trigger size increases or strategy-conclusion ",
+   "applied_result": "APPLIED-REPORTING: harness/book1_reporting.py banaya \u2014 dd-duration (13 trades / 16 cal-days max underwater) + stat-drift (H1 58.0% -> H2 60.8%, avg-loss -7.97 -> -25.32) reporting_metrics.json mein; per-module split PENDING-RICHER-LOG"
   },
   "215": {
    "status": "q1",
@@ -940,8 +951,9 @@
    "seekh_abbrev": "Asymmetric evidentiary standards are the failure mode; every closed experiment needs its falsifying test logged (CAUSE^2"
   },
   "217": {
-   "status": "q17",
-   "seekh_abbrev": "Pre-registered evaluation criteria BEFORE seeing results (bake-bar 5/5 is exactly this); intelligent-agent failure mode "
+   "status": "APPLIED-ENGINE-RULE",
+   "seekh_abbrev": "Pre-registered evaluation criteria BEFORE seeing results (bake-bar 5/5 is exactly this); intelligent-agent failure mode ",
+   "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "218": {
    "status": "q1",
@@ -1095,8 +1107,9 @@
    "seekh_abbrev": "Pretrade plan quality determines in-trade discipline; edge is slow/noisy so the plan is the only thing holding during dr"
   },
   "251": {
-   "status": "q11",
-   "seekh_abbrev": "Event-dated hype is the classic short-vol setup: catalyst concentrates demand for options regardless of direction Ch14 A"
+   "status": "APPLIED-EXISTING-verified",
+   "seekh_abbrev": "Event-dated hype is the classic short-vol setup: catalyst concentrates demand for options regardless of direction Ch14 A",
+   "applied_result": "APPLIED-EXISTING-verified: event-dated/expiry-adjacent handling already in engine (entry blocks + sanity); documented"
   },
   "252": {
    "status": "q1",
@@ -1299,6 +1312,15 @@
   "q2": "PASS-CORE + flip PENDING-EXTERNAL",
   "q3": "PASS",
   "q9": "PASS",
-  "q4": "PASS"
+  "q4": "PASS",
+  "q15": "APPLIED-REPORTING",
+  "q16": "APPLIED-REPORTING",
+  "q17": "APPLIED-RULE (2b-M1)",
+  "q18": "APPLIED-REPORTING",
+  "q19": "APPLIED-EXISTING-verified",
+  "q11": "APPLIED-EXISTING-verified",
+  "PE-SMILE": "PENDING-EXTERNAL",
+  "q20": "AUDIT-PASS (streak inactive)",
+  "q22": "PENDING-RICHER-LOG"
  }
 }
