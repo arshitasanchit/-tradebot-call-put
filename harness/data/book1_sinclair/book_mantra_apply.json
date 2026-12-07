@@ -68,8 +68,9 @@
    "reason": "bake-bar 5/5 + CHECKPOINT/RESTORE = known-weakness documentation discipline"
   },
   "16": {
-   "status": "q8",
-   "seekh_abbrev": "point-estimate nahi, RANGE chahiye (vol cones). Intro (vi): roadmap \u2014 vol clusters/mean-reversion/seasonality; forecast "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "point-estimate nahi, RANGE chahiye (vol cones). Intro (vi): roadmap \u2014 vol clusters/mean-reversion/seasonality; forecast ",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "17": {
    "status": "APPLIED-VERIFIED",
@@ -87,12 +88,14 @@
    "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "20": {
-   "status": "q8",
-   "seekh_abbrev": "model comparison-across, not truth-claim. Ch1-Option-Pricing (p1): trade needs model only for pre-expiry opinions; model"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "model comparison-across, not truth-claim. Ch1-Option-Pricing (p1): trade needs model only for pre-expiry opinions; model",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "21": {
-   "status": "q7",
-   "seekh_abbrev": "weakness-awareness = model quality (not accuracy). Ch1 (p2): BSM good BECAUSE weaknesses known + results intuitively sen"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "weakness-awareness = model quality (not accuracy). Ch1 (p2): BSM good BECAUSE weaknesses known + results intuitively sen",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "22": {
    "status": "APPLIED-VERIFIED",
@@ -100,8 +103,9 @@
    "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "23": {
-   "status": "q7",
-   "seekh_abbrev": "CORE-FORMULA \u2014 hedged-option P&L; (\u0394S)\u00b2 magnitude central. Ch1 (p4): delta-hedged portfolio P&L decomposition: 0.5\u00b7\u0393\u00b7(\u0394S"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "CORE-FORMULA \u2014 hedged-option P&L; (\u0394S)\u00b2 magnitude central. Ch1 (p4): delta-hedged portfolio P&L decomposition: 0.5\u00b7\u0393\u00b7(\u0394S",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "24": {
    "status": "APPLIED-VERIFIED",
@@ -114,8 +118,9 @@
    "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "26": {
-   "status": "q7",
-   "seekh_abbrev": "vol-edge linear approx \u2014 path-dependence warning (Ch7\u9884\u544a). Ch1 (p7): vega-P&L form: vega\u00b7(\u03c3 \u2212 \u03c3_implied); linear in vol, "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "vol-edge linear approx \u2014 path-dependence warning (Ch7\u9884\u544a). Ch1 (p7): vega-P&L form: vega\u00b7(\u03c3 \u2212 \u03c3_implied); linear in vol, ",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "27": {
    "status": "APPLIED-REPORTING",
@@ -127,8 +132,9 @@
    "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "29": {
-   "status": "q7",
-   "seekh_abbrev": "smile = wrong-number-in-wrong-formula-right-price. Ch1 (p10): assumptions-audit part 3: vol NOT constant (vega inconsist"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "smile = wrong-number-in-wrong-formula-right-price. Ch1 (p10): assumptions-audit part 3: vol NOT constant (vega inconsist",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "30": {
    "status": "APPLIED-VERIFIED",
@@ -312,8 +318,9 @@
    "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "67": {
-   "status": "q7",
-   "seekh_abbrev": "3 GAPS = 3 EDGE-SOURCES; insider-piggybacking documented. Ch4 (p50): Fama conditions audit for options: transaction cost"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "3 GAPS = 3 EDGE-SOURCES; insider-piggybacking documented. Ch4 (p50): Fama conditions audit for options: transaction cost",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "68": {
    "status": "APPLIED-ENGINE-RULE",
@@ -510,12 +517,14 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "108": {
-   "status": "q7",
-   "seekh_abbrev": "HEDGING \u2260 EDGE \u2014 dispersion of outcomes fools survivors. Ch6 (p93): hedging intro \u2014 'any trade profitable if hedged corr"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "HEDGING \u2260 EDGE \u2014 dispersion of outcomes fools survivors. Ch6 (p93): hedging intro \u2014 'any trade profitable if hedged corr",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "109": {
-   "status": "q7",
-   "seekh_abbrev": "\u2b50 HEDGE-FREQUENCY TAX quantified \u2014 ~2-20% of edge eaten by rebalancing granularity. Ch6 (p94): continuous replication = "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "\u2b50 HEDGE-FREQUENCY TAX quantified \u2014 ~2-20% of edge eaten by rebalancing granularity. Ch6 (p94): continuous replication = ",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "110": {
    "status": "APPLIED-VERIFIED",
@@ -528,28 +537,34 @@
    "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "112": {
-   "status": "q8",
-   "seekh_abbrev": "Sensible utility: slopes up (more>less) and curves down (more risk-averse at larger amounts). Engine sizing should encod"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Sensible utility: slopes up (more>less) and curves down (more risk-averse at larger amounts). Engine sizing should encod",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "113": {
-   "status": "q8",
-   "seekh_abbrev": "gamma = 2*(mean - certainty_equivalent)/variance: a measurable risk-aversion dial. Traders' risk appetite is inconsisten"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "gamma = 2*(mean - certainty_equivalent)/variance: a measurable risk-aversion dial. Traders' risk appetite is inconsisten",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "114": {
-   "status": "q7",
-   "seekh_abbrev": "Optimal hedging is a BAND, not continuous: hedge only when delta exits the no-transaction region. Core idea = indifferen"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Optimal hedging is a BAND, not continuous: hedge only when delta exits the no-transaction region. Core idea = indifferen",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "115": {
-   "status": "q7",
-   "seekh_abbrev": "Asymmetric hedging: long gamma = let deltas run, short gamma = hedge defensively. Directly maps to our put-buying (long "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Asymmetric hedging: long gamma = let deltas run, short gamma = hedge defensively. Directly maps to our put-buying (long ",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "116": {
-   "status": "q7",
-   "seekh_abbrev": "Hedge-cost formula: cost grows as lambda*sigma*sqrt(rebalance frequency). Fewer, larger rebalances = less edge erosion. "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Hedge-cost formula: cost grows as lambda*sigma*sqrt(rebalance frequency). Fewer, larger rebalances = less edge erosion. ",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "117": {
-   "status": "q7",
-   "seekh_abbrev": "Hedge-tax can EXCEED the edge itself for low-vol illiquid underlyings \u2014 before any trade, estimate edge erosion from cum"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Hedge-tax can EXCEED the edge itself for low-vol illiquid underlyings \u2014 before any trade, estimate edge erosion from cum",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "118": {
    "status": "APPLIED-VERIFIED",
@@ -562,12 +577,14 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "120": {
-   "status": "q7",
-   "seekh_abbrev": "Best-practice approximation preserves HN features: modified-vol-centered band + nonzero floor. Even zero-gamma positions"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Best-practice approximation preserves HN features: modified-vol-centered band + nonzero floor. Even zero-gamma positions",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "121": {
-   "status": "q7",
-   "seekh_abbrev": "Comparison protocol: equalize RISK first, then compare COST \u2014 the same protocol we use for bake-bar (worstDD no-worse at"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Comparison protocol: equalize RISK first, then compare COST \u2014 the same protocol we use for bake-bar (worstDD no-worse at",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "122": {
    "status": "APPLIED-VERIFIED",
@@ -575,8 +592,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "123": {
-   "status": "q7",
-   "seekh_abbrev": "Static (option-based) hedges beat dynamic (underlying) hedges for jump risk. Match hedge structure to your actual edge s"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Static (option-based) hedges beat dynamic (underlying) hedges for jump risk. Match hedge structure to your actual edge s",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "124": {
    "status": "APPLIED-VERIFIED",
@@ -604,16 +622,19 @@
    "applied_result": "q9 PASS: corr(|r|,volume)=0.61 (book 0.68 daily in-family); volume-spike = vol-regime corroborator in reporting"
   },
   "129": {
-   "status": "q8",
-   "seekh_abbrev": "Gamma scales with beta SQUARED \u2014 vol exposure concentrates in high-beta legs even when delta looks neutral. Gamma normal"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Gamma scales with beta SQUARED \u2014 vol exposure concentrates in high-beta legs even when delta looks neutral. Gamma normal",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "130": {
-   "status": "q7",
-   "seekh_abbrev": "Two-layer risk control: per-position rules + portfolio-level index monitor. This is exactly our per-trade risk + Adaptiv"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Two-layer risk control: per-position rules + portfolio-level index monitor. This is exactly our per-trade risk + Adaptiv",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "131": {
-   "status": "q7",
-   "seekh_abbrev": "Being RIGHT about vol \u2260 making money on that trade. Distribution of outcomes is wide even with perfect forecasting \u2014 jud"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Being RIGHT about vol \u2260 making money on that trade. Distribution of outcomes is wide even with perfect forecasting \u2014 jud",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "132": {
    "status": "APPLIED-EXISTING-verified",
@@ -621,8 +642,9 @@
    "applied_result": "APPLIED-EXISTING-verified: event-dated/expiry-adjacent handling already in engine (entry blocks + sanity); documented"
   },
   "133": {
-   "status": "q7",
-   "seekh_abbrev": "TIMING of a move matters as much as its size for option P/L. Early move > late move for the short-hedger; engine entry t"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "TIMING of a move matters as much as its size for option P/L. Early move > late move for the short-hedger; engine entry t",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "134": {
    "status": "APPLIED-VERIFIED",
@@ -635,12 +657,14 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "136": {
-   "status": "q7",
-   "seekh_abbrev": "Kamal-Derman constant \u221a\u03c0/4 \u2248 0.443: expected P/L dispersion \u2248 0.44 \u00d7 Vega \u00d7 \u03c3/\u221aN. Sizing formula: position vega should b"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Kamal-Derman constant \u221a\u03c0/4 \u2248 0.443: expected P/L dispersion \u2248 0.44 \u00d7 Vega \u00d7 \u03c3/\u221aN. Sizing formula: position vega should b",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "137": {
-   "status": "q7",
-   "seekh_abbrev": "Same terminal number, totally different risk. Path shape (drift vs chop) is a separate risk axis from vol level \u2014 engine"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Same terminal number, totally different risk. Path shape (drift vs chop) is a separate risk axis from vol level \u2014 engine",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "138": {
    "status": "APPLIED-VERIFIED",
@@ -648,8 +672,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "139": {
-   "status": "q7",
-   "seekh_abbrev": "Hedging at realized vol: your P/L carries a RANDOM term driven by drift \u2014 the market marks options against you (carrying"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Hedging at realized vol: your P/L carries a RANDOM term driven by drift \u2014 the market marks options against you (carrying",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "140": {
    "status": "APPLIED-VERIFIED",
@@ -667,8 +692,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "143": {
-   "status": "q7",
-   "seekh_abbrev": "Err high on hedging vol for short positions (lower variance). OTM = variance amplifier. Summary table: certainty of PATH"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Err high on hedging vol for short positions (lower variance). OTM = variance amplifier. Summary table: certainty of PATH",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "144": {
    "status": "APPLIED-VERIFIED",
@@ -774,12 +800,14 @@
    "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "165": {
-   "status": "q8",
-   "seekh_abbrev": "Proebsting's paradox: applying Kelly separately to overlapping opportunities on the SAME event over-bets cumulatively \u2014 "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Proebsting's paradox: applying Kelly separately to overlapping opportunities on the SAME event over-bets cumulatively \u2014 ",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "166": {
-   "status": "q8",
-   "seekh_abbrev": "Mark-to-market discipline resolves overlapping-bet over-sizing: recompute size from CURRENT marked wealth, not entry-day"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Mark-to-market discipline resolves overlapping-bet over-sizing: recompute size from CURRENT marked wealth, not entry-day",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "167": {
    "status": "APPLIED-VERIFIED",
@@ -837,12 +865,14 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "178": {
-   "status": "q7",
-   "seekh_abbrev": "Pre-committed action bands on P/L (continue/scale-back/liquidate) remove in-the-moment judgment. Define engine equivalen"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Pre-committed action bands on P/L (continue/scale-back/liquidate) remove in-the-moment judgment. Define engine equivalen",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "179": {
-   "status": "q8",
-   "seekh_abbrev": "Track drawdown DURATION, not just depth. And: expected losing-streak length is a sizing input \u2014 if a module's typical re"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Track drawdown DURATION, not just depth. And: expected losing-streak length is a sizing input \u2014 if a module's typical re",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "180": {
    "status": "APPLIED-VERIFIED",
@@ -904,8 +934,9 @@
    "seekh_abbrev": "Even excellent edge shows losing quarters \u2014 pre-committed benchmarks prevent variance-driven overreaction. Setting goals"
   },
   "192": {
-   "status": "q7",
-   "seekh_abbrev": "ARBITRARY SIZE-CUTS AFTER LOSSES ARE THE #1 STRATEGY KILLER \u2014 overrides only on material/market change, never on streaks"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "ARBITRARY SIZE-CUTS AFTER LOSSES ARE THE #1 STRATEGY KILLER \u2014 overrides only on material/market change, never on streaks",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "193": {
    "status": "APPLIED-VERIFIED",
@@ -973,12 +1004,14 @@
    "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "206": {
-   "status": "q8",
-   "seekh_abbrev": "Near-strike maximization trap: option elasticity rewards being almost-right; WIDE strike range beats precision bets \u2014 ou"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Near-strike maximization trap: option elasticity rewards being almost-right; WIDE strike range beats precision bets \u2014 ou",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "207": {
-   "status": "q7",
-   "seekh_abbrev": "Confidence-interval calibration test is a self-check; fractional-Kelly is the structural hedge against over-weighting ow"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Confidence-interval calibration test is a self-check; fractional-Kelly is the structural hedge against over-weighting ow",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "208": {
    "status": "APPLIED-VERIFIED",
@@ -1076,8 +1109,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "227": {
-   "status": "q8",
-   "seekh_abbrev": "Wing-selling carries higher return AND higher dd; delta choice is a dd/return dial (matches q19 wide-strike-range placem"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Wing-selling carries higher return AND higher dd; delta choice is a dd/return dial (matches q19 wide-strike-range placem",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "228": {
    "status": "APPLIED-VERIFIED",
@@ -1225,12 +1259,14 @@
    "applied_result": "q13: 0.75sd depth verified reasonable (expectancy rises with depth, not magic); Eq6.28 fat-tail warning CONFIRMED (worst-5 = -24..-30pct of MR profit); engine barsfriend z-gate NO-BAKE (official harm all variants; 10y z0.75 +122 but era-post -264 = regime-inconsistent)"
   },
   "257": {
-   "status": "q7",
-   "seekh_abbrev": "Path dependence: correct vol prediction still underdelivers; catalyst-timed early exits beat expiry-holding; daily-range"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Path dependence: correct vol prediction still underdelivers; catalyst-timed early exits beat expiry-holding; daily-range",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "258": {
-   "status": "q8",
-   "seekh_abbrev": "WRONGNESS-stops (q14) not P/L-stops: exit trigger = 'would we enter now?' recheck of forecast-vs-IV; size small = stop r"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "WRONGNESS-stops (q14) not P/L-stops: exit trigger = 'would we enter now?' recheck of forecast-vs-IV; size small = stop r",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "259": {
    "status": "APPLIED-VERIFIED",
@@ -1238,12 +1274,14 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "260": {
-   "status": "q7",
-   "seekh_abbrev": "Correct-but-losing is expected \u2014 judge on distributions; sizing scheme is what converts edge into business results Hedgi"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Correct-but-losing is expected \u2014 judge on distributions; sizing scheme is what converts edge into business results Hedgi",
+   "applied_result": "q7: regime-conditional exit intensity PROVEN-NO-EDGE (tighter TP on high-VIX = -1714 official / -3059 10y; wider = no-op/harm); Ch6 seekh confirmed \u2014 exits = risk-shaping not edge; trail space already dead (exp167/238/239)"
   },
   "261": {
-   "status": "q8",
-   "seekh_abbrev": "Record-keeping = CHECKPOINT/STATE/RESTORE discipline ratified by the book; execution and concentration are learnable edg"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Record-keeping = CHECKPOINT/STATE/RESTORE discipline ratified by the book; execution and concentration are learnable edg",
+   "applied_result": "q8: fixed-vs-trailing exit by regime NO-BAKE (VIX-TP both directions harm; post-2022 era insensitive = exit structure regime-robust); joins exp239 floor-trail dead proof"
   },
   "262": {
    "status": "APPLIED-VERIFIED",
@@ -1416,6 +1454,8 @@
   "q1": "APPLIED-VERIFIED + engine-OV PROVEN-NO-EDGE (NO BAKE)",
   "q5": "APPLIED-VERIFIED + PROVEN-NO-EDGE (NO BAKE)",
   "q13": "APPLIED-VERIFIED + NO-BAKE (era-inconsistent)",
-  "q12": "APPLIED-VERIFIED (fat-tail stress via q13; no add-to-loser in engine)"
+  "q12": "APPLIED-VERIFIED (fat-tail stress via q13; no add-to-loser in engine)",
+  "q7": "APPLIED-VERIFIED + NO-BAKE",
+  "q8": "APPLIED-VERIFIED + NO-BAKE"
  }
 }
