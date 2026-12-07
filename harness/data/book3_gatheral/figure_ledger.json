@@ -1,0 +1,380 @@
+{
+  "book": 3,
+  "title": "Gatheral Volatility Surface",
+  "method": "pymupdf caption regex (FIGURE|Table|TABLE \\d+\\.\\d+) over all 210 PDF pages + figure-page detector (image bbox >10pct area or >40 vector segments: 13 pages) + 2 visual montage passes (m1: PDF 34/62/72/78/103/114; m2: 120/136/149/161/185/191) via analyze_image \u2014 captions verified against rendered plots",
+  "counts": {
+    "figures": 47,
+    "tables": 12,
+    "total": 59,
+    "figure_heavy_pages_detected": 13
+  },
+  "visual_pass": {
+    "m1": "Fig1.2 fat-tail frequency + Fig1.3 Q-Q tail deviation confirmed; Fig3.1 3D surface flattens with expiry; Fig3.6 Heston fit overlays empirical (shifted -5 vols); Fig4.2 approx-vs-numerical local variance agreement",
+    "m2": "Fig7.1 local variance surface decays with tau; Fig8.1 SPX cliquet resets; Fig9.8 lookback decreasing convex in strike; Fig10.6 STOXX performance; Fig11.5 realized-var pdf; Fig11.6 VXB adjustment curve"
+  },
+  "figures": [
+    {
+      "item": "Figure 1.1",
+      "pdf_page": 33,
+      "caption_seekh": "SPX implied vol surface 3D \u2014 smile/skew flattens with expiry",
+      "disposition": "SUPPORTS-CELLS (smile flattening = PE B3-A2)"
+    },
+    {
+      "item": "Figure 1.2",
+      "pdf_page": 34,
+      "caption_seekh": "77yr SPX daily log returns frequency \u2014 fat-tailed leptokurtic",
+      "disposition": "APPLIED-EXISTING (fat tails -> overnight-avoidance, q3 tail-carrier)"
+    },
+    {
+      "item": "Figure 1.3",
+      "pdf_page": 34,
+      "caption_seekh": "Q-Q plot SPX log returns vs normal \u2014 tail deviation",
+      "disposition": "APPLIED-EXISTING (fat tails -> overnight-avoidance, q3 tail-carrier)"
+    },
+    {
+      "item": "Figure 3.1",
+      "pdf_page": 62,
+      "caption_seekh": "3D implied vol surface: higher IV low strikes, flattens with expiry",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 3.2",
+      "pdf_page": 67,
+      "caption_seekh": "ATM vol term structure family",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 3.3",
+      "pdf_page": 69,
+      "caption_seekh": "skew term structure: short-dated steep, flattens",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 3.4",
+      "pdf_page": 70,
+      "caption_seekh": "ATM variance/skew vs params",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 3.5",
+      "pdf_page": 71,
+      "caption_seekh": "Heston fit bid/offer vol graphs",
+      "disposition": "APPLIED-EXISTING (eta ~ vol level = B3-A1 cross-confirm)"
+    },
+    {
+      "item": "Figure 3.6",
+      "pdf_page": 72,
+      "caption_seekh": "empirical SPX surface vs Heston fit overlay (Heston shifted -5vols for clarity)",
+      "disposition": "APPLIED-EXISTING (level-dominant surface = B3-B4)"
+    },
+    {
+      "item": "Figure 4.1",
+      "pdf_page": 76,
+      "caption_seekh": "Heston-Nandi local variance numerics",
+      "disposition": "SUPPORTS-CELLS"
+    },
+    {
+      "item": "Figure 4.2",
+      "pdf_page": 78,
+      "caption_seekh": "approx formulas vs direct numerical local variance \u2014 agreement",
+      "disposition": "SUPPORTS-CELLS"
+    },
+    {
+      "item": "Figure 4.3",
+      "pdf_page": 79,
+      "caption_seekh": "local vol surfaces HN",
+      "disposition": "SUPPORTS-CELLS"
+    },
+    {
+      "item": "Figure 5.1",
+      "pdf_page": 83,
+      "caption_seekh": "JD known jump size: implied vols",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.2",
+      "pdf_page": 94,
+      "caption_seekh": "JD uncertain jump size smile",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.3",
+      "pdf_page": 95,
+      "caption_seekh": "SVJ smile components",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.4",
+      "pdf_page": 96,
+      "caption_seekh": "SVJ ATM variance skew",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.5",
+      "pdf_page": 98,
+      "caption_seekh": "SVJ fits \u2014 skew additivity",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.6",
+      "pdf_page": 98,
+      "caption_seekh": "SVJJ skew",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.7",
+      "pdf_page": 101,
+      "caption_seekh": "SVJJ ATM vol term structure",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.8",
+      "pdf_page": 102,
+      "caption_seekh": "SVJJ fit Sep-2005 params",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 5.9",
+      "pdf_page": 103,
+      "caption_seekh": "SVJ vs SVJJ comparison",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 6.1",
+      "pdf_page": 107,
+      "caption_seekh": "jump-to-ruin: equity as call on firm value",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 6.2",
+      "pdf_page": 110,
+      "caption_seekh": "default effect on option prices",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 6.3",
+      "pdf_page": 112,
+      "caption_seekh": "CreditGrades implied vols",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 6.4",
+      "pdf_page": 114,
+      "caption_seekh": "GT fit vs market",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 7.1",
+      "pdf_page": 120,
+      "caption_seekh": "local variance surface x,tau \u2014 asymptotic zone",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 8.1",
+      "pdf_page": 136,
+      "caption_seekh": "cliquet payoff illustration SPX resets",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 9.1",
+      "pdf_page": 141,
+      "caption_seekh": "reflected path (reflection principle)",
+      "disposition": "NO-APPLICABLE-ENGINE (conceptual)"
+    },
+    {
+      "item": "Figure 9.2",
+      "pdf_page": 142,
+      "caption_seekh": "one-touch/binary ratio SV vs LV \u2014 model-sensitive",
+      "disposition": "SUPPORTS-CELLS (model-free vs model-heavy claims)"
+    },
+    {
+      "item": "Figure 9.3",
+      "pdf_page": 142,
+      "caption_seekh": "European binary SV vs LV \u2014 indistinguishable (model-free)",
+      "disposition": "SUPPORTS-CELLS (model-free vs model-heavy claims)"
+    },
+    {
+      "item": "Figure 9.4",
+      "pdf_page": 143,
+      "caption_seekh": "one-touch value SV vs LV \u2014 model-dependent",
+      "disposition": "SUPPORTS-CELLS"
+    },
+    {
+      "item": "Figure 9.5",
+      "pdf_page": 146,
+      "caption_seekh": "knock-out K=1 vs barrier SV/LV",
+      "disposition": "SUPPORTS-CELLS (OTM barrier low model risk)"
+    },
+    {
+      "item": "Figure 9.6",
+      "pdf_page": 147,
+      "caption_seekh": "knock-out K=0.9 vs barrier",
+      "disposition": "SUPPORTS-CELLS"
+    },
+    {
+      "item": "Figure 9.7",
+      "pdf_page": 148,
+      "caption_seekh": "live-out value vs barrier \u2014 biggest SV/LV gap",
+      "disposition": "SUPPORTS-CELLS (live-out = max model risk)"
+    },
+    {
+      "item": "Figure 9.8",
+      "pdf_page": 149,
+      "caption_seekh": "lookback value vs strike \u2014 SV below LV, ratio decreases with strike",
+      "disposition": "SUPPORTS-CELLS"
+    },
+    {
+      "item": "Figure 10.1",
+      "pdf_page": 155,
+      "caption_seekh": "capped-floored cliquet value vs MinCoupon: LV underprices",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 10.2",
+      "pdf_page": 156,
+      "caption_seekh": "cliquet historical performance vs STOXX",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 10.3",
+      "pdf_page": 158,
+      "caption_seekh": "reverse cliquet value vs MaxCoupon: SV consistently above LV",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 10.4",
+      "pdf_page": 159,
+      "caption_seekh": "reverse cliquet historical performance \u2014 telecom -70pct",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 10.5",
+      "pdf_page": 160,
+      "caption_seekh": "Napoleon expected coupon vs MaxCoupon: SV~LV identical",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 10.6",
+      "pdf_page": 161,
+      "caption_seekh": "Napoleon/STOXX historical performance",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Figure 11.1",
+      "pdf_page": 174,
+      "caption_seekh": "variance swap (linear) vs vol swap (convex) payoff @30pct strike",
+      "disposition": "APPLIED-EXISTING (convexity concept -> B3-B3)"
+    },
+    {
+      "item": "Figure 11.2",
+      "pdf_page": 176,
+      "caption_seekh": "Heston convexity adjustment vs T (HN params)",
+      "disposition": "SUPPORTS-CELLS (B3-B3 eta/lambda)"
+    },
+    {
+      "item": "Figure 11.3",
+      "pdf_page": 176,
+      "caption_seekh": "Heston convexity adjustment vs T (BCC params, ~3.4x bigger)",
+      "disposition": "SUPPORTS-CELLS (B3-B3 eta/lambda)"
+    },
+    {
+      "item": "Figure 11.4",
+      "pdf_page": 184,
+      "caption_seekh": "variance call: lognormal approx vs exact Heston \u2014 close",
+      "disposition": "APPLIED-EXISTING (lognormal approx adequacy = B3-B3)"
+    },
+    {
+      "item": "Figure 11.5",
+      "pdf_page": 185,
+      "caption_seekh": "realized-var pdf: lognormal approx vs exact Heston \u2014 close",
+      "disposition": "APPLIED-EXISTING (same)"
+    },
+    {
+      "item": "Figure 11.6",
+      "pdf_page": 191,
+      "caption_seekh": "VXB convexity adjustment vs t \u2014 Heston fit bracket",
+      "disposition": "SUPPORTS-CELLS (B3-B5 PE)"
+    }
+  ],
+  "tables": [
+    {
+      "item": "Table 3.1",
+      "pdf_page": 68,
+      "caption_seekh": "short-dated skews: 1d -0.0955 steep \u2014 SV too stiff, jumps needed",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 3.2",
+      "pdf_page": 71,
+      "caption_seekh": "Heston fits: eta rises with vol level = vol-of-vol ~ level",
+      "disposition": "APPLIED-EXISTING (eta ~ vol level = B3-A1 cross-confirm)"
+    },
+    {
+      "item": "Table 5.1",
+      "pdf_page": 81,
+      "caption_seekh": "JD parameters",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 5.2",
+      "pdf_page": 94,
+      "caption_seekh": "JD fits",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 5.3",
+      "pdf_page": 95,
+      "caption_seekh": "SVJ params",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 5.4",
+      "pdf_page": 97,
+      "caption_seekh": "model fits from literature (BCC/DPS/JG)",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 5.5",
+      "pdf_page": 102,
+      "caption_seekh": "SVJ Sep-2005 SPX params",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 6.1",
+      "pdf_page": 109,
+      "caption_seekh": "GT/jump-to-ruin fit params (lambda 0.0193)",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 6.2",
+      "pdf_page": 113,
+      "caption_seekh": "CreditGrades calibration",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 10.1",
+      "pdf_page": 155,
+      "caption_seekh": "Mediobanca capped-floored cliquet deal estimates",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 10.2",
+      "pdf_page": 161,
+      "caption_seekh": "Napoleon worst monthly returns + est coupons 1.70/3.33/5.55pct",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    },
+    {
+      "item": "Table 11.1",
+      "pdf_page": 190,
+      "caption_seekh": "empirical VXB convexity adjustments Dec-2004: 4.89/6.33 pts",
+      "disposition": "DATED-2006 (market snapshot; structure still instructive)"
+    }
+  ],
+  "equation_layer": "formulas recorded per batch in pagemaps (zero_miss_check.formulas_in_batch b5: 13 groups, b6: 16 groups; b1-b4 inline in page entries); master pagemap carries all",
+  "summary_dispositions": {
+    "SUPPORTS-CELLS": 14,
+    "APPLIED-EXISTING": 8,
+    "DATED-2006": 36,
+    "NO-APPLICABLE-ENGINE": 1
+  }
+}
