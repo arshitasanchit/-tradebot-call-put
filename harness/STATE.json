@@ -237,5 +237,6 @@
    "ilaj_round4": "B3-D1 mirror test COMPLETE: official better (3 configs monotone, cuts path-safe) but 10y worse (2 positive proofs) -> PROVEN-NO-EDGE; PATH-CASCADE + MIRROR-TEST rule baked AGENTS.md 8.1a; 0 bakes favourable-only",
    "ilaj_round5": "B3-E1 era-stable percentile gate COMPLETE: official window ~3mo discovered; band n=5 = noise (one -47.92 put); pctl-cut anti-edge (winners on stress days), pctl-boost path-cascade; PROVEN-NO-EDGE 3-way proof; BAND-SIZING FAMILY CLOSED; stress-day edge-concentration seekh baked AGENTS.md 8.1a; 0 bakes favourable-only"
   }
- }
+ },
+ "final_cause_audit": "COMPLETE: 804/804 pages, 14 fail-chains all terminal (T1-T7 taxonomy in harness/data/final_cause_ledger_books123.json); zero open applicable cells; convergence = engine edge is stress-day long-premium expansion protected by path-architecture; 0 bakes; baseline EXACT"
 }

@@ -5699,3 +5699,16 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 **q22 CLOSED-MEASURED**: λ_prem 0.004–0.013 << Kelly-critical 0.04 → vol-drag ~0 current sizing pe; formula documented, re-measure trigger = sizing-architecture change.
 **BOOK#2 verified fully dispositioned** (B2-1..4, 9, 10; B2-5..8 exist hi nahi karte) — koi open cell nahi.
 **STATUS**: BOOK#1 + BOOK#2 ab ZERO open applicable cells (sirf true-external: pre-1990 VIX, PE-SMILE smile-data family). 0 number-bakes favourable-only. Baseline EXACT 101t +6203.68 / 59.4% / dd −217.42; 10y +25,538.47 untouchable.
+
+## [BOOKS 1+2+3] FINAL-CAUSE AUDIT (user question 2026-12: "har page ka ek final cause jiske baad NO CAUSE left — apply-fails till final cause pohnche?")
+**ANSWER: HAAN** — 804/804 pages zero-miss covered; sabhi 14 apply-fail chains root (terminal class) tak ghoom chuki. `harness/data/final_cause_ledger_books123.json` staged (full chains + taxonomy).
+**UNIVERSAL FINAL-CAUSE TAXONOMY (7 terminal classes — aage cause nahi, sirf architecture/data change pe re-open):**
+- **T1 PATH-ARCHITECTURE** (B3-C1): risk-gates balance-path driven; size-mult = path rewrite
+- **T2 ERA/REGIME/SAMPLE-STRUCTURE** (q13, B2-4, q2-flip, B3-D1): ~3-month official window + era-dependent regimes; small-n sign = noise; thresholds era-brittle
+- **T3 EDGE-SOURCE-STRUCTURE** (B3-E1): edge high-for-regime stress days pe concentrate — cut = anti-edge, boost = path-cascade. YE ENGINE KI SACHHAI hai, kami nahi
+- **T4 ENGINE-ALREADY-ALIGNED** (q1, q5, q10, q22, B2-9): book seekh engine already implement karta hai
+- **T5 EDGE-ABSENT** (B2-2, B2-10, q7_q8): positive proof — separator exist nahi karta / exit = risk-shaping not edge
+- **T6 INSTRUMENT-CLASS** (B2-1, q21): book context short-vol/other instruments — literal use misleads long-premium engine
+- **T7 DATA-EXTERNAL residuals**: pre-1990 VIX, PE-SMILE smile data, VIX term-structure chains
+**KEY CONVERGENCE**: 3 books ke independent fails EK HI jagah milte hain — engine edge = high-for-regime stress-day long-premium expansion, path-architecture se protected, era-stable. Books ne use confirm kiya, badalna nahi pada.
+**STATUS**: zero open applicable cells; 0 number-bakes (favourable-only); baseline EXACT 101t +6203.68 / 59.4% / dd −217.42; 10y +25,538.47 untouchable.
