@@ -1,0 +1,44 @@
+{
+ "B4-A1_turnover_cost_breakeven": {
+  "cost_layer_in_sim": "NONE (PaperBroker premium = leverage-proxy sim, no commission/slippage)",
+  "avg_trade_pnl": 61.42,
+  "avg_cost_basis": 4064.36,
+  "avg_pnl_pct_of_basis": 1.51,
+  "carver_benchmark": "public systems need +83-256%/yr just to break even on costs (p24-25)",
+  "scenarios_hypothetical_live": {
+   "cost_1pct_of_basis": {
+    "per_trade_cost": 40.64,
+    "avg_pnl_after": 20.78,
+    "edge_survives": true
+   },
+   "cost_2pct_of_basis": {
+    "per_trade_cost": 81.29,
+    "avg_pnl_after": -19.87,
+    "edge_survives": false
+   },
+   "cost_5pct_of_basis": {
+    "per_trade_cost": 203.22,
+    "avg_pnl_after": -141.8,
+    "edge_survives": false
+   }
+  },
+  "verdict": "HONEST (corrected): per-trade edge = 1.51pct of basis ONLY \u2014 THIN margin. Survives 1pct round-trip cost (+20.78/trade) but DIES at 2pct (-19.87) and 5pct (-141.80). This IS Carver's p24-25 warning aimed at US: low-turnover helps (101 trades/2y is slow), but live costs >1pct round-trip would erase the edge. ILAAJ wheel-1 cause: edge-per-trade is small relative to notional basis because premium-normalized sim has no cost friction; wheel-2 seekh: deployment gate = measure REAL round-trip cost (spread+fees) before any live use; if real cost >= 1.5pct, engine must reduce turnover further or size up winners. NO engine change now (sim-level finding).",
+  "status": "CLOSED-WITH-DATA (edge 1.51pct/basis: survives 1pct cost, DIES 2pct+ -> LIVE-COST GATE documented)"
+ },
+ "B4-A2_early_loss_asymmetry": {
+  "n": 101,
+  "avg_win": 114.62,
+  "avg_loss": -16.43,
+  "asymmetry_ratio": 6.98,
+  "max_win": 2105.07,
+  "max_loss": -142.17,
+  "win_loss_count": [
+   60,
+   41
+  ],
+  "total_win": 6877.3,
+  "total_loss": -673.65,
+  "skew_note": "engine = early-loss-taker (Carver 27/31 futures winner side): small crisp losses, tail-catching wins",
+  "family": "q7_q8 already proved exit-modification = no-edge (risk-shaping only) -> asymmetry is STRUCTURAL, not tunable"
+ }
+}
