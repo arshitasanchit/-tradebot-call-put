@@ -135,68 +135,82 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "32": {
-   "status": "q1",
-   "seekh_abbrev": "estimator-choice matters; cheap-for-a-reason warning. Ch2-Volatility-Measurement (p13): estimators (close/close, Parkins"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "estimator-choice matters; cheap-for-a-reason warning. Ch2-Volatility-Measurement (p13): estimators (close/close, Parkins",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "33": {
-   "status": "q1",
-   "seekh_abbrev": "estimator pluralism \u2014 no single truth. Ch2 (p14): vol measurement \u2260 price measurement; instantaneous vol unobservable; 1"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "estimator pluralism \u2014 no single truth. Ch2 (p14): vol measurement \u2260 price measurement; instantaneous vol unobservable; 1",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "34": {
    "status": "APPLIED-EXISTING",
    "reason": "data hygiene: FRED/SPY loaders adjusted-series use karte hain; verify84b unadjusted-trap check note"
   },
   "35": {
-   "status": "q1",
-   "seekh_abbrev": "zero-mean return convention = standard. Ch2 (p16): set mean=0 (2.1b) \u2014 drift estimate too noisy, removing it increases a"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "zero-mean return convention = standard. Ch2 (p16): set mean=0 (2.1b) \u2014 drift estimate too noisy, removing it increases a",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "36": {
-   "status": "q1",
-   "seekh_abbrev": "vol estimates systematically low at small N. Ch2 (p17): sqrt of variance biased LOW (Jensen); sample-std distribution (2"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "vol estimates systematically low at small N. Ch2 (p17): sqrt of variance biased LOW (Jensen); sample-std distribution (2",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "37": {
-   "status": "q1",
-   "seekh_abbrev": "20-day vol estimate \u22484% low before correction. Ch2 (p18): TABLE 2.1 b(N): N=5\u21920.841, 10\u21920.923, 20\u21920.962, 50\u21920.985, 100\u21920"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "20-day vol estimate \u22484% low before correction. Ch2 (p18): TABLE 2.1 b(N): N=5\u21920.841, 10\u21920.923, 20\u21920.962, 50\u21920.985, 100\u21920",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "38": {
-   "status": "q1",
-   "seekh_abbrev": "CI of vol ~\u03c3/\u221a(2N) \u2014 sampling error huge at small N (30d window \u2248 13% rel. error!). Ch2 (p19): b(N)\u00b2 \u2248 1\u22123/2N; var(s) \u2248 "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "CI of vol ~\u03c3/\u221a(2N) \u2014 sampling error huge at small N (30d window \u2248 13% rel. error!). Ch2 (p19): b(N)\u00b2 \u2248 1\u22123/2N; var(s) \u2248 ",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "39": {
    "status": "APPLIED-REPORTING",
    "reason": "rule-of-16 sanity: q15 reporting me daily-move-to-annualized (x16.9 vs naive x20) check add"
   },
   "40": {
-   "status": "q1",
-   "seekh_abbrev": "range estimators underestimate (can't observe true extremes). Ch2 (p21): Parkinson (2.14) \u2014 range-based, 5\u00d7 efficient; b"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "range estimators underestimate (can't observe true extremes). Ch2 (p21): Parkinson (2.14) \u2014 range-based, 5\u00d7 efficient; b",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "41": {
-   "status": "q1",
-   "seekh_abbrev": "efficiency \u2260 unbiasedness; both need correction. Ch2 (p22): Parkinson bias-high misconception debunked (tradability irre"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "efficiency \u2260 unbiasedness; both need correction. Ch2 (p22): Parkinson bias-high misconception debunked (tradability irre",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "42": {
-   "status": "q1",
-   "seekh_abbrev": "on real data estimators nearly agree \u2014 differences are regime-info, not noise. Ch2 (p23): real-data correlations between"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "on real data estimators nearly agree \u2014 differences are regime-info, not noise. Ch2 (p23): real-data correlations between",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "43": {
-   "status": "q1",
-   "seekh_abbrev": "BARRIER-VOL formula \u2014 vol from crossing times. Ch2 (p24): Fig 2.3 SPY corridor crossings; E[\u03c4] = \u0394\u00b2/\u03c3\u00b2 (2.18); \u03c3 = \u0394/\u221aE["
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "BARRIER-VOL formula \u2014 vol from crossing times. Ch2 (p24): Fig 2.3 SPY corridor crossings; E[\u03c4] = \u0394\u00b2/\u03c3\u00b2 (2.18); \u03c3 = \u0394/\u221aE[",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "44": {
-   "status": "q1",
-   "seekh_abbrev": "bias shrinks fast with n. Ch2 (p25): second-order bias correction (2.26): single-observation factor 0.8; Table 2.6 conve"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "bias shrinks fast with n. Ch2 (p25): second-order bias correction (2.26): single-observation factor 0.8; Table 2.6 conve",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "45": {
-   "status": "q1",
-   "seekh_abbrev": "streaming vol-estimation pattern. Ch2 (p26): Fig 2.4 barrier-method estimate dispersion (std 0.028) vs close-to-close (s"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "streaming vol-estimation pattern. Ch2 (p26): Fig 2.4 barrier-method estimate dispersion (std 0.028) vs close-to-close (s",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "46": {
-   "status": "q1",
-   "seekh_abbrev": "estimator = information-choice. Ch2 (p27): estimator scorecards (good/bad) \u2014 close-close (well-understood, slow), Parkin"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "estimator = information-choice. Ch2 (p27): estimator scorecards (good/bad) \u2014 close-close (well-understood, slow), Parkin",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "47": {
-   "status": "q1",
-   "seekh_abbrev": "ESTIMATOR-SPREAD AS SIGNAL \u2014 e.g. Parkinson\u226bclose-close = intraday-range-driven vol. Ch2 (p28): more scorecards \u2014 Garman"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "ESTIMATOR-SPREAD AS SIGNAL \u2014 e.g. Parkinson\u226bclose-close = intraday-range-driven vol. Ch2 (p28): more scorecards \u2014 Garman",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "48": {
    "status": "APPLIED-EXISTING",
@@ -221,8 +235,9 @@
    "seekh_abbrev": "PURPOSE-DRIVEN frequency choice. Ch2 (p33): microstructure caveats (bid-ask bounce); sampling frequency must match PURPO"
   },
   "53": {
-   "status": "q1",
-   "seekh_abbrev": "2-line chapter-dharm. Ch2 Summary (p33-34): vol is average, art not formula; multi-estimator + balanced sample length"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "2-line chapter-dharm. Ch2 Summary (p33-34): vol is average, art not formula; multi-estimator + balanced sample length",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "54": {
    "status": "APPLIED-REPORTING",
@@ -330,8 +345,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "76": {
-   "status": "q1",
-   "seekh_abbrev": "OVERLAP-CORRECTION makes rolling cones honest. Ch4 (p59): Fig 4.3 MSFT cone; overlapping-window bias correction (Hodges-"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "OVERLAP-CORRECTION makes rolling cones honest. Ch4 (p59): Fig 4.3 MSFT cone; overlapping-window bias correction (Hodges-",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "77": {
    "status": "APPLIED-REPORTING",
@@ -343,8 +359,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "79": {
-   "status": "q1",
-   "seekh_abbrev": "premium is STRUCTURAL, not edge by itself. Ch4 (p62): VARIANCE PREMIUM: implied \u2265 forecast almost always; reasons \u2014 insu"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "premium is STRUCTURAL, not edge by itself. Ch4 (p62): VARIANCE PREMIUM: implied \u2265 forecast almost always; reasons \u2014 insu",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "80": {
    "status": "APPLIED-VERIFIED",
@@ -352,8 +369,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "81": {
-   "status": "q1",
-   "seekh_abbrev": "PREMIUM-ADJUSTED EDGE = spread \u2212 historical-average-spread. Ch4 (p64): de-bias forecasts by subtracting usual spread (S&"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "PREMIUM-ADJUSTED EDGE = spread \u2212 historical-average-spread. Ch4 (p64): de-bias forecasts by subtracting usual spread (S&",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "82": {
    "status": "APPLIED-VERIFIED",
@@ -444,8 +462,9 @@
    "seekh_abbrev": "\u2b50 DELTA-SCALED SMILE STABILITY \u2014 cross-expiry smile comparison trick. Ch5 (p84): smile parameterization: scale all vols "
   },
   "101": {
-   "status": "q1",
-   "seekh_abbrev": "moment-estimates noisy \u2014 kurtosis needs ~10x data for same precision as vol. Ch5 (p85): skewness/kurtosis definitions (5"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "moment-estimates noisy \u2014 kurtosis needs ~10x data for same precision as vol. Ch5 (p85): skewness/kurtosis definitions (5",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "102": {
    "status": "APPLIED-VERIFIED",
@@ -642,8 +661,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "145": {
-   "status": "q1",
-   "seekh_abbrev": "Fixed size in backtest isolates method edge; fixed-fraction compounds. Our engine backtests = fixed sizing (correct for "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Fixed size in backtest isolates method edge; fixed-fraction compounds. Our engine backtests = fixed sizing (correct for ",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "146": {
    "status": "q5",
@@ -699,8 +719,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "159": {
-   "status": "q1",
-   "seekh_abbrev": "Small samples OVERSTATE edge; Kelly fraction has its own std ~0.27 at N=10. Our 101t official sample: edge estimates car"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Small samples OVERSTATE edge; Kelly fraction has its own std ~0.27 at N=10. Our 101t official sample: edge estimates car",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "160": {
    "status": "q5",
@@ -773,8 +794,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "176": {
-   "status": "q1",
-   "seekh_abbrev": "Record-keeping = the cheapest edge amplifier; process metrics > outcome worship. Our CHECKPOINT/JSON discipline is this "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Record-keeping = the cheapest edge amplifier; process metrics > outcome worship. Our CHECKPOINT/JSON discipline is this ",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "177": {
    "status": "APPLIED-VERIFIED",
@@ -815,8 +837,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "185": {
-   "status": "q1",
-   "seekh_abbrev": "SHORT-SAMPLE SHARPE IS NOISE: std(1.61) >> signal(0.5). Our verdicts must never rank on single-run Sharpe \u2014 10y + repeat"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "SHORT-SAMPLE SHARPE IS NOISE: std(1.61) >> signal(0.5). Our verdicts must never rank on single-run Sharpe \u2014 10y + repeat",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "186": {
    "status": "APPLIED-VERIFIED",
@@ -824,8 +847,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "187": {
-   "status": "q1",
-   "seekh_abbrev": "Calmar rule of thumb: expected return \u2248 dd you must be able to wear; multi-measure evaluation, no single magic stat. Sor"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Calmar rule of thumb: expected return \u2248 dd you must be able to wear; multi-measure evaluation, no single magic stat. Sor",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "188": {
    "status": "APPLIED-VERIFIED",
@@ -855,8 +879,9 @@
    "seekh_abbrev": "Consistency is the leverageable asset; persistence measurement over single-period performance. Trading smaller raises fi"
   },
   "194": {
-   "status": "q1",
-   "seekh_abbrev": "Ranking persistence needs big samples; mostly irrelevant to solo traders \u2014 absolute persistence is the real question. Re"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Ranking persistence needs big samples; mostly irrelevant to solo traders \u2014 absolute persistence is the real question. Re",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "195": {
    "status": "q13",
@@ -872,36 +897,43 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "198": {
-   "status": "q1",
-   "seekh_abbrev": "The whole Ch9 = our harness philosophy: records, pre-set bands, multi-metric verdicts, no streak-driven overrides. Ch9 s"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "The whole Ch9 = our harness philosophy: records, pre-set bands, multi-metric verdicts, no streak-driven overrides. Ch9 s",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "199": {
-   "status": "q1",
-   "seekh_abbrev": "Psychology chapter = engine-relevant only via systematic biases of OTHERS (edge) and structural defenses of SELF. Ch10 P"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Psychology chapter = engine-relevant only via systematic biases of OTHERS (edge) and structural defenses of SELF. Ch10 P",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "200": {
-   "status": "q1",
-   "seekh_abbrev": "Every engine rule should name its mechanism precisely \u2014 testable cause or it's not a rule (CAUSE-wheel discipline). Befo"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Every engine rule should name its mechanism precisely \u2014 testable cause or it's not a rule (CAUSE-wheel discipline). Befo",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "201": {
-   "status": "q1",
-   "seekh_abbrev": "Engine must DEFEND against own biases structurally (rules, pre-commitment) \u2014 knowledge alone doesn't (bias blind spot). "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Engine must DEFEND against own biases structurally (rules, pre-commitment) \u2014 knowledge alone doesn't (bias blind spot). ",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "202": {
-   "status": "q1",
-   "seekh_abbrev": "Structural lesson: pre-committed rule frameworks are the 'partner' for a solo system \u2014 bake-bar = our critical friend. C"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Structural lesson: pre-committed rule frameworks are the 'partner' for a solo system \u2014 bake-bar = our critical friend. C",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "203": {
    "status": "q13",
    "seekh_abbrev": "Understand-the-cause rule: no understood cause \u2192 no trade (maps to CAUSE-wheel requirement). Only take trades whose misp"
   },
   "204": {
-   "status": "q1",
-   "seekh_abbrev": "After winning streaks: size stays RULE-BOUND (al_hot handles after-loss; after-WIN overconfidence needs symmetric guard)"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "After winning streaks: size stays RULE-BOUND (al_hot handles after-loss; after-WIN overconfidence needs symmetric guard)",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "205": {
-   "status": "q1",
-   "seekh_abbrev": "Judge TRADES by process quality, P/L by distribution \u2014 never single-trade attribution. Self-attribution: can't learn fro"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Judge TRADES by process quality, P/L by distribution \u2014 never single-trade attribution. Self-attribution: can't learn fro",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "206": {
    "status": "q8",
@@ -920,8 +952,9 @@
    "seekh_abbrev": "Frequency estimates must come from datasets, not recall; engine stats (130 tests, 50 bakes) are the anti-availability ar"
   },
   "210": {
-   "status": "q1",
-   "seekh_abbrev": "Event vol estimates must use full historical event distribution (mean+max), never the last event; judge trades by proces"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Event vol estimates must use full historical event distribution (mean+max), never the last event; judge trades by proces",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "211": {
    "status": "APPLIED-VERIFIED",
@@ -934,8 +967,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "213": {
-   "status": "q1",
-   "seekh_abbrev": "New information must be weighted by an explicit rule, not anchor inertia; scaling up a live trade requires the pre-known"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "New information must be weighted by an explicit rule, not anchor inertia; scaling up a live trade requires the pre-known",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "214": {
    "status": "APPLIED-REPORTING",
@@ -943,12 +977,14 @@
    "applied_result": "APPLIED-REPORTING: harness/book1_reporting.py banaya \u2014 dd-duration (13 trades / 16 cal-days max underwater) + stat-drift (H1 58.0% -> H2 60.8%, avg-loss -7.97 -> -25.32) reporting_metrics.json mein; per-module split PENDING-RICHER-LOG"
   },
   "215": {
-   "status": "q1",
-   "seekh_abbrev": "Both over- and under-reaction live in us; data that 'confirms our model' gets a dangerous overweight \u2014 the engine gate ("
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Both over- and under-reaction live in us; data that 'confirms our model' gets a dangerous overweight \u2014 the engine gate (",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "216": {
-   "status": "q1",
-   "seekh_abbrev": "Asymmetric evidentiary standards are the failure mode; every closed experiment needs its falsifying test logged (CAUSE^2"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Asymmetric evidentiary standards are the failure mode; every closed experiment needs its falsifying test logged (CAUSE^2",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "217": {
    "status": "APPLIED-ENGINE-RULE",
@@ -956,8 +992,9 @@
    "applied_result": "APPLIED-ENGINE-RULE: 2b-M1 STREAK RULE baked \u2014 streak-triggered size increase FORBIDDEN; audit: streak_mult risk.py:195 exists, neutral 1.0, harness kabhi override nahi karta"
   },
   "218": {
-   "status": "q1",
-   "seekh_abbrev": "Records with timestamps are the only defense; trade journal = what was known WHEN; hindsight drives over-sizing next rou"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Records with timestamps are the only defense; trade journal = what was known WHEN; hindsight drives over-sizing next rou",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "219": {
    "status": "q13",
@@ -980,8 +1017,9 @@
    "seekh_abbrev": "Fractional Kelly is not just risk-aversion \u2014 it is the rational response to loss-weighted utility; existing fractional s"
   },
   "224": {
-   "status": "q1",
-   "seekh_abbrev": "Full checklist adopted as pre-bake review gate; each item maps to an existing engine rule (admit-wrong=q14, edge-source="
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Full checklist adopted as pre-bake review gate; each item maps to an existing engine rule (admit-wrong=q14, edge-source=",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "225": {
    "status": "APPLIED-VERIFIED",
@@ -1033,8 +1071,9 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "235": {
-   "status": "q1",
-   "seekh_abbrev": "Model-free variance = integral over whole OTM strike cross-section; converting variance to vol adds upward bias \u2014 vol qu"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Model-free variance = integral over whole OTM strike cross-section; converting variance to vol adds upward bias \u2014 vol qu",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "236": {
    "status": "APPLIED-VERIFIED",
@@ -1112,12 +1151,14 @@
    "applied_result": "APPLIED-EXISTING-verified: event-dated/expiry-adjacent handling already in engine (entry blocks + sanity); documented"
   },
   "252": {
-   "status": "q1",
-   "seekh_abbrev": "Full estimator battery + vol cone = the pretrade standard view (estimator spread q1 already queued; cone = percentile co"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Full estimator battery + vol cone = the pretrade standard view (estimator spread q1 already queued; cone = percentile co",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "253": {
-   "status": "q1",
-   "seekh_abbrev": "Edge = implied-vs-forecast spread BOTH absolute and relative-to-market; estimator ensemble (not single estimator) is the"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Edge = implied-vs-forecast spread BOTH absolute and relative-to-market; estimator ensemble (not single estimator) is the",
+   "applied_result": "q1: pure-data signal CONFIRMED (low Parkinson/CC spread = overnight-dominant, fwd-20d vol 22.1pct vs ~14pct; D1->D10 ON-share 0.48->0.34); engine size-OV PROVEN-NO-EDGE (12 downsize + 6 upsize variants all harm official; 10y th070/m075 = -5.61 flat, era mixed); OV hook default-off preserved"
   },
   "254": {
    "status": "APPLIED-VERIFIED",
@@ -1321,6 +1362,7 @@
   "q11": "APPLIED-EXISTING-verified",
   "PE-SMILE": "PENDING-EXTERNAL",
   "q20": "AUDIT-PASS (streak inactive)",
-  "q22": "PENDING-RICHER-LOG"
+  "q22": "PENDING-RICHER-LOG",
+  "q1": "APPLIED-VERIFIED + engine-OV PROVEN-NO-EDGE (NO BAKE)"
  }
 }

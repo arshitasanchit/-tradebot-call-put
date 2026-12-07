@@ -218,6 +218,32 @@ for _k in range(2, len(days_seq)):
     if _c1 and _c2:
         PDCHG[days_seq[_k]] = (_c1 / _c2 - 1.0) * 100.0
 
+# BOOK MANTRA q1 (Sinclair Ch2): estimator-spread regime — Parkinson(W)/CloseClose(W).
+# LOW spread = overnight/gap-dominant variance = forward-vol danger regime
+# (SPY 10y pure-data: bottom-decile spread fwd-20d vol 22.1pct vs ~14pct rest;
+#  ON-variance-share 0.48 D1 -> 0.34 D10 monotone). Causal: window ends YESTERDAY.
+# Default-off (ESS_MULT 1.0) = EXACT-safe. q1 cell, ILAAJ TWO WHEELS under bake-bar 5/5.
+ESS_W = int(OV.get("ess_w", 20))
+ESS_MULT = float(OV.get("ess_size_mult", 1.0))
+ESS_TH = float(OV.get("ess_th", 0.70))
+ESS_MAP = {}
+if ESS_MULT != 1.0:
+    _ess_lr = []
+    for _k in range(len(days_seq)):
+        _h = day_hilo[days_seq[_k]][0]
+        _l = day_hilo[days_seq[_k]][1]
+        _ess_lr.append(math.log(_h / _l) ** 2 if (_h > 0 and _l > 0) else 0.0)
+    for _k in range(ESS_W, len(days_seq)):
+        _ess_rets = [day_stats[days_seq[j]]["close"] / day_stats[days_seq[j - 1]]["close"] - 1.0
+                     for j in range(_k - ESS_W + 1, _k)]
+        if len(_ess_rets) < ESS_W - 2:
+            continue
+        _ess_m = sum(_ess_rets) / len(_ess_rets)
+        _ess_cc = math.sqrt(sum((r - _ess_m) ** 2 for r in _ess_rets) / len(_ess_rets) * 252)
+        if _ess_cc > 1e-9:
+            _ess_pk = math.sqrt(sum(_ess_lr[_k - ESS_W:_k]) / (ESS_W * 4 * math.log(2)) * 252)
+            ESS_MAP[days_seq[_k]] = _ess_pk / _ess_cc
+
 # exp222 REBUILT definitions (originals pre-chat1 lost — pre-registered guesses,
 # default-off; older-chat-backup milne par original-compare hoga):
 # LOG_tail = prev-day LOG-return upper tail (blowoff) gate.
@@ -756,6 +782,7 @@ entries_on_crush = 0
 entries_on_flatput = 0
 entries_on_rangefloor = 0
 entries_greencap = 0
+entries_ess = 0
 _gc_day = None
 _gc_calls = 0
 _gc_entry = False
@@ -1525,6 +1552,9 @@ for bar in bars:
                 qty = max(1, int(qty * BARSFRIEND_SIZE))
             if GREEN_CAP_SIZE != 1.0 and _gc_entry and qty > 0:
                 qty = max(1, int(qty * GREEN_CAP_SIZE))
+            if ESS_MULT != 1.0 and ESS_MAP.get(dy) is not None and ESS_MAP[dy] < ESS_TH and qty > 0:
+                qty = max(1, int(qty * ESS_MULT))
+                entries_ess += 1
             _open20 = bool(810 <= _hm < 830)
             if _open20 and OPEN20_BLOCK:
                 _rej(ts, "open20")
@@ -1626,6 +1656,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_on_flatput=entries_on_flatput,
            entries_on_rangefloor=entries_on_rangefloor,
            entries_greencap=entries_greencap,
+           entries_ess=entries_ess,
            entries_fvgtouch=entries_fvgtouch,
            entries_m15=entries_m15,
            entries_in_fade=entries_in_fade, fade_blocked=fade_blocked,
