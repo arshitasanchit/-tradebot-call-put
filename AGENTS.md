@@ -140,6 +140,21 @@ Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stac
   cause-ka-cause + seekh-deepen — pass ya PROVEN-NO-EDGE (positive proof) tak; phir agla page.
 - Process ka naam: **BOOK MANTRA** = Book Read → Knowledge → Apply → Improve →
   Not-applied → ILAAJ cycle two wheels.
+- **2b-M3 FINAL-CAUSE CLOSURE (USER RATIFIED 2026-12, BOOKS 1-3 audit se)**: BOOK MANTRA
+  kisi bhi book par tab tak COMPLETE NAHI jab tak ye FINAL-CAUSE CONDITION poora na ho:
+  (1) **har page ka ek FINAL CAUSE ho** jiske baad NO CAUSE left (applied / aligned / no-edge /
+  era-structure / instrument-class / external — sabhi terminal class me dispose);
+  (2) **har apply-FAIL ki cause-chain LAST CAUSE tak ghumi ho** — fail → cause → cause-ka-cause →
+  ... jab tak root (terminal) class na mile; adhoori chain = book kholi hui;
+  (3) **har NAYI SEEKH ke apply-fail par bhi yahi** — seekh → apply → fail → cause → apply-fail
+  → cause ... LAST CAUSE tak, aur seekh ke andar se nikli NAYI learning ka apply-fail bhi
+  cause-to-last-cause recursive — ILAAJ TWO WHEELS (8.1) har layer pe ghoomta rahega jab tak
+  har branch terminal na ho jaye. Proof standard: PROVEN-NO-EDGE (positive proof) ya
+  terminal-class disposition with evidence.
+  **Artifact**: har book ke end me `final_cause_ledger_books123.json` pattern ka FINAL-CAUSE
+  LEDGER staged hoga — page-rollup + fail-chain→terminal-class mapping + convergence seekh.
+  (Reference implementation: BOOKS 1+2+3 — 804/804 pages, 14 fail-chains ALL TERMINAL,
+  T1-T7 taxonomy.)
 - **2b-M1 STREAK RULE (q17, USER RATIFIED 2026-12-07, Book#1 Sinclair p214/Eq 10.1-10.3)**:
   win-streak par size badhana FORBIDDEN — 8 consecutive wins p=0.55 par N=100 mein ~31%
   chance se AAM hai (koi edge nahi). `streak_mult` (tradebot/risk.py) sirf neutral 1.0
