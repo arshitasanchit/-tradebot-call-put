@@ -5715,3 +5715,22 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 
 ## [RULE] 2b-M3 FINAL-CAUSE CLOSURE baked (user order 2026-12: "book mantra may add this ki till ye na ho — har page ka final cause jiske baad no cause left, learning ke apply fails till final cause tak pohnche")
 AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI jab tak (1) har page ka FINAL CAUSE (terminal class, no cause left) dispose na ho; (2) har apply-fail ki cause-chain LAST CAUSE tak ghumi ho (fail→cause→cause-ka-cause→...→terminal); (3) har nayi seekh ke apply-fail AND seekh ke andar se nikli nayi learning ke apply-fail bhi recursive cause-to-last-cause ILAAJ TWO WHEELS se terminal tak pohnche. End artifact: FINAL-CAUSE LEDGER per book (final_cause_ledger_books123.json pattern). Reference: BOOKS 1+2+3 audit — 804/804 pages, 14 fail-chains ALL TERMINAL, T1-T7 taxonomy.
+
+## [mid-round] BOOK#4 Carver b3 — CH3 Fitting COMPLETE (pages 71–105), cells B4-C1..C4 (favourable-only, 0 bakes)
+
+**Deep-read**: 35/35 pages zero-miss (CH3 p71–95 full + CH4 opening p96–105). Figures 6–17, Tables 3–7, footnotes 40–62 all logged in `harness/data/book4_carver/pagemap_b3.json` (strict 1-entry-per-page).
+
+**Key seekhs (Carver CH3)**:
+- **Equal-blend beats best-pick**: 90 gold-futures variations — pick-best SR 0.07 < random 0.2 < all-blend 0.33. Selecting the winner from a pool = selecting luck.
+- **Multiple-testing quantified**: pool 100 @ SR cutoff 1.0 → 16 bad rules admitted; realistic 0.3-SR rules need ~37y (Table 5) even solo.
+- **Hands-off selection**: choose on behaviour (speed/corr/cost), performance data reserved for weights-with-uncertainty.
+
+**Cells run (pure data, engine untouched, baseline EXACT)**:
+- **B4-C1 multiple-testing audit**: official window SR 0.234 FAILS Bonferroni cutoff at ALL K (10→0.26 … 300→0.36) — official 3-month window alone CANNOT prove edge = positive confirmation of T2 (era/sample-structure). **10y monthly series: SR_ann 1.29, T-stat 3.95, PASSES cutoff up to K=300.** 10y+era OOS structure is the load-bearing evidence = exactly what bake-bar 5/5 mandates.
+- **B4-C3 Carver years-to-T-test**: Y = 4(1+0.5SR²)/SR² (validated vs his Table 5) → SR_ann 1.29 needs **4.4y < 10y available** = engine edge PROVEN at Carver's own bar. Monthly skew +2.07 = positive-skew fast-proof side (footnote 50: neg-skew needs +3y MORE).
+- **B4-C2** skew-apples CLOSED-BY-B4-B2 (+5.89 trade / +2.07 monthly = SR not flattered).
+- **B4-C4** allocation methods CLOSED-N.A. (single-rule/single-instrument; VTS-aligned design guidance recorded).
+
+**No ILAAJ needed** (0 apply-fails); 0 engine changes; **0 bakes** (favourable-only — sab validation/closure, koi number-bake nahi). Baseline: official 101t +6203.68 / 59.4% / dd −217.42 EXACT verified.
+
+**Next**: b4 (p106–140: handcrafting method + incorporating Sharpe ratios + CH5 framework start) → b5+ → p348 → BOOK MANTRA sweep + FINAL-CAUSE LEDGER per 2b-M3.
