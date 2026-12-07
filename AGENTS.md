@@ -248,4 +248,11 @@ CAUSE → FIX → PASS? → BAKE
 - Seekh ke andar ki seekh (deep-core) = wheel-2 ka fuel — seekh tabhi "applied-pass" hoti hai jab uska apply-experiment bake-bar tak jaye
 - Name: ILAAJ TWO WHEELS. Status: wheel-2 events bhi CHECKPOINT me log honge (seekh-apply-fail → deepen → re-apply)
 
+### 8.1a PATH-CASCADE CAUSE + MIRROR TEST (BOOK#3 B3-C1 ILAAJ se seekha, user order 2026-12: "if se learn something new and find new causes add this to rule")
+
+- **PATH-CASCADE CAUSE**: koi bhi size-mult OV (boost YA cut) AdaptiveRiskManager ke balance-path ko REWRITE karta hai — daily-loss-cap/dd gates alag jagah hit hote hain → later trades (incl. big winners) block ho sakte hain. Net-only check GALAT hai; hamesha **trade-count + per-band PnL shift** dekho (B3-C1 proof: 101t→93t monotone, 26-34 band winners blocked).
+- **INSTRUMENT-LEVEL FACTS RULE**: book ke band-facts jo SHORT-VARIANCE/instrument payoffs ke bare me hain (VRP peaks at VIX 16-20 etc.) → directional ENTRY SIZING pe transfer NAHI hote without positive proof. Seekh ko transfer karne se pehle mirror-test.
+- **MIRROR TEST PRINCIPLE**: boost-fail (path-cascade se) ke baad size-REDUCTION mirror losing band pe try karo (favourable-only). Reduction bhi path rewrite karta hai — same trade-count/band-shift check.
+- Alag cause class mile (new) → yahin add hoti rahegi (user order: find new causes → add to rule → continue two wheels).
+
 ### 8.2 BLANKET PERMISSION (user order 2026-12-07): ILAAJ TWO WHEELS ke saare cells ke liye permission GRANTED — har experiment pe pooche bina chalao. SIRF constraint: BAKE-BAR 5/5 rules se koi chhed-chhad nahi (official no-harm, 10y better, era dono-better, worstDD no-worse, tests+hindsight) — bake quality-dwar untouchable.

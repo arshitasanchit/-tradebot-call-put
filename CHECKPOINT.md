@@ -5668,3 +5668,15 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - ILAAJ: Wheel-1 CAUSE = AdaptiveRiskManager path-dependence (size boost rewrites trade sequence, blocks 26-34 big winners via risk gates; band edge already harvested by existing adaptive sizing). Wheel-2 SEEKH (corrected) = VRP band-facts are instrument-level (short-variance payoffs), not transferable to directional sizing.
 - Disposition: **PROVEN-NO-EDGE** (positive proof 4/4). Hook kept inert per be_lock/put_may re-check pattern. Baseline EXACT re-verified post-surgery: 101t +6203.68 / 59.4% / dd −217.42.
 - BOOK#3 final: 0 bakes (favourable-only), 3 confirmations + 1 proven-no-edge + 4 PE cells. All committed.
+
+## [BOOK#3] ILAAJ TWO WHEELS round-4 — B3-D1 MIRROR TEST + PATH-CASCADE RULE BAKE (user order 2026-12)
+**ORDER**: "continue two wheels — if se learn something new and find new causes, add this to rule and continue two wheels"
+**RULE BAKED (AGENTS.md 8.1a)**: PATH-CASCADE CAUSE (size-mult OV rewrites AdaptiveRiskManager balance-path — net-only check galat, trade-count + per-band PnL shift dekho) + INSTRUMENT-LEVEL FACTS RULE (VRP/band-facts directional sizing pe transfer nahi hote bina proof) + MIRROR TEST principle (boost-fail ke baad size-REDUCTION mirror on losing band, favourable-only). New cause classes yahin add hoti rahengi.
+**B3-D1 MIRROR TEST** (al_mid guard >1.0 -> != 1.0, default 1.0 EXACT-safe re-verified):
+- Official 2y: mult 0.75 +6230.24 / 0.5 +6247.20 / **0.25 +6264.07** vs baseline +6203.68 — SAB BETTER, monotone, dd bhi better (-177.25 vs -217.42), trade-count 101 UNCHANGED (cuts path-safe hain, boosts nahi).
+- **BAKE-BAR FAIL**: 10y mult 0.25 = +24,358.53 (−1,180) / mult 0.5 = +24,730.04 (−808) vs +25,538.47; era dono-better FAIL (post +12,503/+12,902 vs +13,729). worstDD better tha (-751) lekin 10y-better rule sacred.
+- **Wheel-1 CAUSE**: SMALL-N BAND SIGN-INSTABILITY — n=5 2y "losing band" [20,26) 10y pe net-POSITIVE (esp. post-2022); band-conditioned sizing from n=5 cell = hankar overfit.
+- **Wheel-2 SEEKH DEEPENED**: band-facts instrument-level (B3-C1) AND era-level (B3-D1) — candidate band-sizing ko pehle era-stability check karna hoga, phir official window.
+- **Disposition**: PROVEN-NO-EDGE (positive proof: 3 official configs + 2x 10y runs + monotone evidence). al_mid hook inert reusable OV ke roop me rakha (EXACT-safe at 1.0).
+**Ledger**: cells_apply_round2.json (B3-D1 + ilaj_summary), book_mantra_apply.json (apply_rounds round-3), STATE.json.
+**STATUS**: BOOK#3 favourable-only maintained — 0 bakes, baseline EXACT 101t +6203.68 / 59.4% / dd −217.42; 10y +25,538.47 untouchable.

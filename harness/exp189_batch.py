@@ -169,7 +169,7 @@ if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0:
                 _v = _prev_vix(self.day_tag)
                 if _v:
                     out = max(1, int(out * min(VTS_CAP, (VTS_REF / _v) ** VTS_K)))
-            if AL_MID_MULT > 1.0 and self.day_tag:
+            if AL_MID_MULT != 1.0 and self.day_tag:  # != 1.0 (was > 1.0): B3-D1 mirror test needs mult<1 size-REDUCTION too; 1.0 default stays EXACT no-op
                 _pv_mid = _prev_vix(self.day_tag)
                 if _pv_mid is not None and AL_MID_LO <= _pv_mid < AL_MID_HI:
                     out = max(1, int(out * AL_MID_MULT))
