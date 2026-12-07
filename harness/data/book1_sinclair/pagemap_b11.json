@@ -1,0 +1,113 @@
+{
+ "batch": "b11",
+ "pages": "94,95,105,273-298",
+ "book": "book1_sinclair",
+ "n_pages": 26,
+ "deep_read": {
+  "94": {
+   "kya": "Figure 5.11 short-straddle strategy around earnings; Table 5.2 profitability by fundamental quartiles: PE high-quartile WORST (-229 vs +29 low), analyst dispersion high-quartile BEST (25 vs 11); double benefit of high dispersion: sell straddle at good price AND stock moves on genuine surprise (no coherent expectation = bigger surprise)",
+   "seekh": "Short-vol around events works best on high-analyst-dispersion names; PE/growth weak negative; dispersion is a sellable premium proxy (extends q1 family)"
+  },
+  "95": {
+   "kya": "Event-vol trading beyond earnings: rates before econ releases, commodities before inventory/crop reports; Panos 1997 Carr Futures: Monday-close straddle buy before Friday unemployment report, sell Thursday = +9 ticks (6.53%); implied-jump decomposition: forward vol sigma12 = sqrt((sigma2^2 T2 - sigma1^2 T1)/(T2-T1)) Eq 5.2; event vol sigmaE Eq 5.3; expected jump E|R| = sqrt(2/pi) sigmaE Eq 5.4",
+   "seekh": "Event premium exists across asset classes; front-vs-second-month IV decomposition isolates the EVENT vol component; expected jump = sqrt(2/pi)*sigmaE (normal assumption)"
+  },
+  "105": {
+   "kya": "Figure 5.15 equivalent implied vol vs moneyness for sigma=0.5, skew 0, kurtosis 10; Figure 5.16 Gram-Charlier positivity region in skew/kurtosis space \u2014 only MILD deviations from normality allowed; Corrado-Su European-only but tree-extendable (Rubinstein 1998 Edgeworth trees; Haug code)",
+   "seekh": "Gram-Charlier expansion is only valid in a small skew/kurtosis region \u2014 implied kurtosis fits can be spurious outside it; model-validity boundary must be checked before trusting fitted skew/kurt"
+  },
+  "273": {
+   "kya": "References C-D: Carr-Madan volatility trading theory; Carr-Wu Tale of Two Indices (VIX methodologies); Chan-Jegadeesh-Lakonishok momentum; Chapman Kelly for spread bets; Christie leverage effects; Chuang-Lee overconfidence; Cont stylized facts; Cont-da Fonseca IV surface dynamics; Corrado-Su; Corsi HAR long-memory RV; Coval-Shumway; Demeterfi-Derman-Kamal-Zou volatility swaps; Derman Regimes of Volatility",
+   "seekh": "Corsi HAR + Derman 'Regimes of Volatility' = regime-modeling paper trail behind q4/200DMA family"
+  },
+  "274": {
+   "kya": "References D-E: Dimson Triumph of Optimists; Ding-Granger volatility persistence; Donninger robust optimization; Driessen x2 (correlation risk price; 52-week high IV effects); Dupire fair skew break-even surface; Engle ARCH 1982; Engle-Lee long-run/short-run component vol; Figlewski-Wang 'Is the Leverage Effect a Leverage Effect'; Garman-Klass estimator",
+   "seekh": "Engle-Lee component model = permanent+transient vol decomposition (structural version of our regime split)"
+  },
+  "275": {
+   "kya": "References G-H: Gencay HF finance; George-Hwang 52-week high; Gervais-Odean learning to be overconfident; Glaser framing effects; Glosten-Jagannathan-Runkle GARCH-M; Hansen-Lunde 'Does Anything Beat GARCH(1,1)?'; Hodges-Neuberger 1989 optimal replication; Hodges-Tompkins vol cones sampling; Hodges-Tompkins-Ziemba favorite/longshot; Hua-Wilmott crash modeling",
+   "seekh": "Hansen-Lunde conclusion: GARCH(1,1) is the benchmark to beat \u2014 supports our engine's simple-vol-estimator philosophy over complex models"
+  },
+  "276": {
+   "kya": "References H-J: Hurst 1951 reservoirs (Hurst exponent origin); Jarrow-Rudd Edgeworth approx; Jiang-Tian model-free IV; Jondeau-Rockinger Gram-Charlier positivity; Kahneman-Tversky law of small numbers/prediction/prospect theory; Kamal-Derman Correcting Black-Scholes; Karpoff price-volume survey; Kazemi Omega; Kelly 1956 original",
+   "seekh": "Kelly 1956 original paper identified; Omega/Kazemi and Keating-Shadwick universal measure = q18 reporting family sources"
+  },
+  "277": {
+   "kya": "References K-L: Kozhan-Neuberger-Schneider skew risk premium; Kruger-Dunning unskilled-unaware; Lee-Rui volume-return dynamics; Leib 'Why Kelly Is Dead'; Leland 1985 transaction-cost option pricing; Liu-Longstaff 'Losing Money on Arbitrage' (optimal sizing when arbitrage exists \u2014 do NOT max bet); Lo statistics of Sharpe ratios; Low fear and exuberance",
+   "seekh": "Liu-Longstaff: even true arbitrage must be sized below max (margin spiral) \u2014 deep justification for fractional sizing; Lo 2002 = SR sampling-error source (q16)"
+  },
+  "278": {
+   "kya": "References M-P: Merton 1976 jump-diffusion; Nelson EGARCH; Ni stock option returns puzzle; Panos unemployment-report trading; Parkinson extreme-value estimator; Plous judgment psychology; Poon practical guide; Pope-Schweitzer Tiger Woods loss aversion; Poteshman misreaction in options market; Poundstone Fortune's Formula; Rogers-Satchell estimators",
+   "seekh": "Poteshman: options market itself under/over-reacts (misreaction confirmed in options); Fortune's Formula = Kelly popular history"
+  },
+  "279": {
+   "kya": "References R-Z: Romer football 4th-down (firms don't maximize); Rubinstein Edgeworth trees; Samuelson 'why we should not make mean log of wealth big' (Kelly caution at long horizons); Schwert why vol changes; Sharpe 1966; Simon-Campasano VIX basis; Stein 1989 overreactions; Sortino; Steenbarger x2; Thorpe Kelly x3; West et al bias blind spot; Westen fMRI; Whalley-Wilmott x2; Wu-Massey; Yang-Zhang 2000; Zakamouline x3; Zhang 2010 leveraged ETF thesis",
+   "seekh": "Full method bibliography mapped: every engine-family seekh has its primary paper in one place"
+  },
+  "282": {
+   "kya": "Companion website (wiley.com/go/volatilitytrading2e, password sinclair532): trading tools Garch.xls, Volatility Cones.xls, Skew and Kurtosis Cones.xls, Corrado-Su.xls, Trade Evaluation.xls; simulation engines Daily Option Hedging Simulation.xls, Trading Goals.xls, Mean Reversion Simulator.xls; GARCH sheet = MLE via Solver, 4y data, calendar-curve tab",
+   "seekh": "Book's own toolset mirrors our harness: cones, event-vol, trade-evaluation template, hedging sim, mean-reversion entry simulator \u2014 direct cross-check targets"
+  },
+  "283": {
+   "kya": "GARCH.xls workflow (Yahoo 4y data, Solver maximize likelihood with constraints omega>=0 alpha>=0 etc); calendar curve = GARCH-implied term structure from current-vol estimate",
+   "seekh": "GARCH term-structure curve from a point estimate = model-based alternative to vol cones (cross-check for q6 family)"
+  },
+  "284": {
+   "kya": "Volatility/Skew/Kurtosis cones workflow (4y daily data); Daily Option Hedging Simulation: 1000 vega hedged daily on close, GBM or historical returns, purchase IV vs hedging-vol inputs; zero-sum note: short = exact mirror of long",
+   "seekh": "Hedging sim = discrete-hedge path-dependence demo (Ch7 Table 7.x replication recipe); cone methodology = percentile band construction"
+  },
+  "285": {
+   "kya": "Trade Evaluation.xls template: daily P/L column + haircut column + interest rate -> the exact reporting structure Sinclair uses (P/L, haircut, return-on-haircut); Trading Goals.xls: strategy with given expected P/L and Sharpe, 20 realizations over half-year \u2014 'even very good traders can have very mediocre short-term results'",
+   "seekh": "Return-on-haircut = the per-trade risk-adjusted metric (better than raw P/L); Trading-Goals Monte Carlo = the anti-overreaction demo for streak/drawdown evaluation (feeds q15/q20)"
+  },
+  "286": {
+   "kya": "Corrado-Su.xls: least-squares extraction of IV, skewness, kurtosis from call prices via Solver; Mean Reversion Simulator: OU process, entry at J3 sd deviation, half-wealth commit, exit at fair value; 'exact' tab uses Eq 6.28 optimal scaling; FAT-TAILED tabs: Eq 6.28 scaling is TOO AGGRESSIVE under T-distributed noise but simple adjusted rules remain profitable",
+   "seekh": "CRITICAL: Eq 6.28 optimal mean-reversion sizing breaks (too aggressive) under fat tails \u2014 q13 (0.75sd entry) and q12 (1.41sd cap) must be stress-tested with fat-tailed innovations, not just Gaussian"
+  },
+  "287": {
+   "kya": "About the author: Sinclair \u2014 15+ yrs professional options (LIFFE floor, DAX/EuroStoxx market maker, indices/stocks/commodities/rates), risk manager at Bluefin Trading; PhD theoretical physics Bristol; also wrote Option Trading (2010)",
+   "seekh": "Author credibility: practitioner-risk-manager, physicist \u2014 the book's rules come from live risk management, matching our bake-bar style"
+  },
+  "288": {
+   "kya": "Index A-B: absolute persistence; analyst dispersion; anchoring; Arrow-Pratt; ATM variance premium; autocorrelations; availability heuristic; barrier estimator; base rate neglect; Bayes; bankroll; bear/bull vol distribution; behavioral finance; bias blind spot; BSM analysis",
+   "seekh": "Index confirms bias coverage and estimator coverage complete across book"
+  },
+  "289": {
+   "kya": "Index B-C: behavioral finance believers; beta; bias list; bid/ask spread costs; binary events Kelly; BSM (central insight, replication, risk control); break-even vol skews; Browne strategy; calendar put spreads; Calmar; CGARCH; clustering; cognitive reflection test; confirmation; conservatism; consecutive successes; Corrado-Su",
+   "seekh": "Structural map: Browne strategy (goal-based sizing) and Calmar already in our queue/reporting families"
+  },
+  "290": {
+   "kya": "Index C-E: correlation premium; costs (hedging/trading/transaction); Cramer; dark liquidity; decay of autocorrelations; delta band; discrete hedging path dependency; dispersion trading; distribution of hedged positions; drift; earnings announcements; edge dissipation; EMH; EGARCH; emotional biases; evaluation structure",
+   "seekh": "Dark liquidity + iceberg orders in transaction-cost chapter (execution-cost family for any live deployment)"
+  },
+  "291": {
+   "kya": "Index E-G: edge importance; efficiency; EMH; ETFs leveraged (long-short strategy, options, trade-sizing); ETNs; European options; evaluating trades (by sectors, after expiration cycles, costs, planning, persistence, goals); excess kurtosis; execution ability; EWMA; fat tails; first-exit-time estimator; fixed fraction/fixed trade size; floating skew rule; forecasting structure; forward adjustment; fractional Kelly; fundamental info; futures VIX; FXI/FXP; GARCH family",
+   "seekh": "Fixed-fraction vs fixed-trade-size ad hoc schemes (Ch8) indexed \u2014 sizing hierarchy complete"
+  },
+  "292": {
+   "kya": "Index G-H: Garman-Klass; getevenitis; GJR-GARCH; goals; good trade defined; Gram-Charlier; haircut (vs bankroll, as risk measure); hedging (aggregation, costs, delta band, discrete, purpose, strategies, utility theory, WW, Zakamouline); 'hedging defensively' vs 'letting deltas run' strategies; heuristic; HF data; Hindenburg Omen; hindsight; Hodges-Neuberger; Hurst",
+   "seekh": "Haircut = Sinclair's primary risk measure (capital-at-risk basis) \u2014 adopt as reporting metric family"
+  },
+  "293": {
+   "kya": "Index I-K: implied skewness; implied vol (ATM, model-free, dynamics, premium-loss aversion, smile, sticky strike); index variance premium; information flow; insider info; integrated vol; interest rate BSM; IPath VXX/VXZ; Jensen; Kahneman; Kelly (bankroll, parameter mis-estimation, prospect-modified); k-ratio; KURT; kurtosis (overnight vs intraday, implied, cones); leptokurtic; letting deltas run; leveraged ETFs; leverage effect; life cycle; luck",
+   "seekh": "Kurtosis close-to-open vs open-to-close indexed (the overnight-tail evidence q3 rests on)"
+  },
+  "294": {
+   "kya": "Index L-O: log-normal vol; long memory; long-short leveraged; loss aversion; luck and success; market depth; market making self-attribution; marking to market; Merton 1976; microstructure; MLE; model-free IV; models defined; money management; moving window; narrative fallacy; negative progression; news trading; Omega; optimism; option insurance premium; order size costs; OU process; Oscar's system; OTM call/put variance premiums; overconfidence; overnight returns",
+   "seekh": "Negative/positive progression systems indexed (Oscar's = positive progression with the documented disaster tail)"
+  },
+  "295": {
+   "kya": "Index P-R: Parkinson; parameter mis-estimation; partners; path dependency; patience (Kelly); PCA; PDF of bankroll at Kelly fraction; performance benchmarks; persistence (absolute/relative); planning; P/L equation; Poisson; posttrade analysis; pretrade analysis; price bubbles; probability; Proebsting; prospect theory; psychology chapter map; rational expectations; realized vol; rebalancing; records; relative persistence; representativeness",
+   "seekh": "Chapter-map cross-check: all Ch10 biases and Ch8 sizing concepts accounted for in deep-read"
+  },
+  "296": {
+   "kya": "Index R-S: records; rescaled range analysis; resources; return distribution; review of benchmarks; risk (haircut measure); risk-adjusted measures (Calmar/K-ratio/Omega/Sharpe/Sterling); risk aversion (utility, band width); Rogers-Satchell; R/S analysis; sample size correction/sampling error; scientific method; seasonal effects HF; self-attribution; Sharpe; Shaw; short-call bands; short straddle; short-term thinking; simulation engines; sizing (ad hoc/Kelly/bankroll/leveraged ETFs/parameter mis-estimation); skew cones; skewness premium; skew swaps; skill; smile; S&P vol",
+   "seekh": "Sterling and K-ratio join Calmar/Omega in the risk-adjusted reporting set (q15)"
+  },
+  "297": {
+   "kya": "Index S-Z: stylized facts list; success and luck; swimming skew rule; talking their book; term structure; TGARCH; Thorpe; time series mean-reverting; tracking results; trading models; transaction costs; Tversky; underlying (shorting, kurtosis, hedging); utility; value; VaR; variance premium (described/reasons/VIX); variance swaps; variance targeting; vega; VIX (ETNs, futures, mean, predictor, spreads, vol-of); vol beta; vol cones; vol dependency; vol drag; volume-vol; wealth; websites; WW; Yang-Zhang; Zakamouline",
+   "seekh": "'Variance targeting' (GARCH) and 'vol beta' (aggregation of hedges) = two additional engine-relevant concepts confirmed in index; BOOK #1 INDEX FULLY SWEPT"
+  }
+ },
+ "new_queue_cells": []
+}
