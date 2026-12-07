@@ -5689,3 +5689,13 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 **Verdict**: PROVEN-NO-EDGE (3-way positive proof: band-cut 10y-worse, pctl-cut net-worse, pctl-boost path-cascade). **BAKE NAHI** — favourable-only sacred. BAND-SIZING FAMILY CLOSED (B3-C1+D1+E1 = 9 configs).
 **NAYI SEEKH → AGENTS.md 8.1a**: (1) edge HIGH-FOR-REGIME stress days pe concentrate hota hai — wahan cut = anti-edge; (2) official window ~3 months — n<10 subgroup sign = NOISE, sizing input nahi.
 **STATUS**: baseline EXACT 101t +6203.68 / 59.4% / dd −217.42; 10y +25,538.47 untouchable; 0 bakes favourable-only; al_mid_* hooks inert reusable.
+
+## [BOOK#1+2] FINAL-SWEEP ILAAJ — saare bache cells close (user order 2026-12: "book 1 and 2 may causes new and seekh new jo apply nahi ki wha bhi ilaj two wheels run")
+**DATA UNBLOCK**: Yahoo se ^VIX + ^GSPC DAILY 1990–2016 (6572 rows each) urllib-fetch, staged `harness/data/vix_hist_1990_2016.csv` + `spx_hist_1990_2016.csv` (recovery documented).
+**q2 FLIP-TEST CLOSED-WITH-DATA** (Sinclair flip-at-50, ab real 2008-era data ke sath): premium monotone 25.9% (<20) → 22.3% → 20.2% → 18.2% → **5.4% (>50, mean VIX 61.45 vs RV 58.14)**; individual >50 din 39% flip-negative. Book direction CONFIRMED; humari 2016+ window (+20.7% at >50) REGIME-LUCKY thi. **SEEKH**: flip threshold nahi, REGIME phenomenon hai — era-brittle absolute rules B3-D1/E1 family lesson ka repeat. NO BAKE (long-premium engine, n=56).
+**q10 CLOSED-VERIFIED**: per-trade P/L std 262.6 (2.63% capital), max loss −142.17 << 500 daily cap → Kamal-Derman dispersion sanity PASS, cap-boundary-calibrated (q5 join).
+**q14 CLOSED-BY-FAMILY-PROOF + AUDIT-PASS**: SmartExit regime-aware (Tharp market_type, vol_rising, high_vol_regime...) — blind price-stops nahi; exit-intensity family q7_q8 me double-failed (risk-shaping ≠ edge); safe-size structurally enforced.
+**q21 CLOSED-N.A. + CONTRADICTED-BY-PROOF**: VIX<35 short-vol filter literal long-premium engine pe N.A.; transpose ("high-VIX avoid") humare BAKE #50 (al_hot VIX≥30 boost, 10y-validated) aur B3-E1 (winners stress days pe) se positively CONTRADICTED — humara edge high-VIX me hai.
+**q22 CLOSED-MEASURED**: λ_prem 0.004–0.013 << Kelly-critical 0.04 → vol-drag ~0 current sizing pe; formula documented, re-measure trigger = sizing-architecture change.
+**BOOK#2 verified fully dispositioned** (B2-1..4, 9, 10; B2-5..8 exist hi nahi karte) — koi open cell nahi.
+**STATUS**: BOOK#1 + BOOK#2 ab ZERO open applicable cells (sirf true-external: pre-1990 VIX, PE-SMILE smile-data family). 0 number-bakes favourable-only. Baseline EXACT 101t +6203.68 / 59.4% / dd −217.42; 10y +25,538.47 untouchable.
