@@ -342,8 +342,9 @@
    "reason": "GARCH decay-speed (alpha+beta) persistence stat -> q15/q18 reporting family"
   },
   "72": {
-   "status": "q6",
-   "seekh_abbrev": "model-shaped forecasts vs market-shaped reality \u2014 humps = info. Ch4 (p55): Fig 4.2 GARCH term structure (exponential to "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "model-shaped forecasts vs market-shaped reality \u2014 humps = info. Ch4 (p55): Fig 4.2 GARCH term structure (exponential to ",
+   "applied_result": "q6: term-structure data UNBLOCKED (Yahoo ^VIX3M/^VIX9D staged in repo); IVTS deciles MONOTONE mean-reversion (D1 fwd10 +26.6pct -> D10 -17.7pct); beta 3m-on-9d 0.333, half-lives 11.9d/40.9d; curve-extremes = contrarian vol signal; engine hook banked"
   },
   "73": {
    "status": "NO-APPLICABLE",
@@ -444,8 +445,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "93": {
-   "status": "q6",
-   "seekh_abbrev": "(early-format entry; full text in kya) Ch5 (p77-79): results equity-curve + interpretation; IV term-structure dynamics p"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(early-format entry; full text in kya) Ch5 (p77-79): results equity-curve + interpretation; IV term-structure dynamics p",
+   "applied_result": "q6: term-structure data UNBLOCKED (Yahoo ^VIX3M/^VIX9D staged in repo); IVTS deciles MONOTONE mean-reversion (D1 fwd10 +26.6pct -> D10 -17.7pct); beta 3m-on-9d 0.333, half-lives 11.9d/40.9d; curve-extremes = contrarian vol signal; engine hook banked"
   },
   "94": {
    "status": "APPLIED-VERIFIED",
@@ -717,12 +719,14 @@
    "applied_result": "q5: Kelly math documented (current=0.001x naive f*, f* absurd for heavy tails); engine scale PROVEN-NO-EDGE \u2014 upsize breaks cap-boundary structure (10y -91pct, win 59->50), downsize = proportional growth loss; NO BAKE; growth from edge not size"
   },
   "148": {
-   "status": "q6",
-   "seekh_abbrev": "(Ch8 Kelly chain \u2014 core seekhs captured in b4 p150-157 deep entries; this page = derivation scaffolding.) Kelly derivati"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(Ch8 Kelly chain \u2014 core seekhs captured in b4 p150-157 deep entries; this page = derivation scaffolding.) Kelly derivati",
+   "applied_result": "q6: term-structure data UNBLOCKED (Yahoo ^VIX3M/^VIX9D staged in repo); IVTS deciles MONOTONE mean-reversion (D1 fwd10 +26.6pct -> D10 -17.7pct); beta 3m-on-9d 0.333, half-lives 11.9d/40.9d; curve-extremes = contrarian vol signal; engine hook banked"
   },
   "149": {
-   "status": "q6",
-   "seekh_abbrev": "(Ch8 Kelly chain \u2014 see b4.) Kelly derivation continued; leads into f = edge/variance results covered in b4 (p150-157)."
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "(Ch8 Kelly chain \u2014 see b4.) Kelly derivation continued; leads into f = edge/variance results covered in b4 (p150-157).",
+   "applied_result": "q6: term-structure data UNBLOCKED (Yahoo ^VIX3M/^VIX9D staged in repo); IVTS deciles MONOTONE mean-reversion (D1 fwd10 +26.6pct -> D10 -17.7pct); beta 3m-on-9d 0.333, half-lives 11.9d/40.9d; curve-extremes = contrarian vol signal; engine hook banked"
   },
   "150": {
    "status": "APPLIED-VERIFIED",
@@ -930,8 +934,9 @@
    "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "191": {
-   "status": "q6",
-   "seekh_abbrev": "Even excellent edge shows losing quarters \u2014 pre-committed benchmarks prevent variance-driven overreaction. Setting goals"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Even excellent edge shows losing quarters \u2014 pre-committed benchmarks prevent variance-driven overreaction. Setting goals",
+   "applied_result": "q6: term-structure data UNBLOCKED (Yahoo ^VIX3M/^VIX9D staged in repo); IVTS deciles MONOTONE mean-reversion (D1 fwd10 +26.6pct -> D10 -17.7pct); beta 3m-on-9d 0.333, half-lives 11.9d/40.9d; curve-extremes = contrarian vol signal; engine hook banked"
   },
   "192": {
    "status": "APPLIED-VERIFIED",
@@ -1456,6 +1461,7 @@
   "q13": "APPLIED-VERIFIED + NO-BAKE (era-inconsistent)",
   "q12": "APPLIED-VERIFIED (fat-tail stress via q13; no add-to-loser in engine)",
   "q7": "APPLIED-VERIFIED + NO-BAKE",
-  "q8": "APPLIED-VERIFIED + NO-BAKE"
+  "q8": "APPLIED-VERIFIED + NO-BAKE",
+  "q6": "APPLIED-VERIFIED (data unblocked, seekh confirmed)"
  }
 }

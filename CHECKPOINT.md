@@ -5605,3 +5605,21 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - Key new seekhs this stretch: Feller streak formula (8 wins@55% = 31% chance — never upsize on streaks, q20); prospect-theory-Kelly = fractional-Kelly (double justification); falsifiable forecasts with pre-written kill criteria; anchoring (set levels BEFORE looking); variance premium = INDEX-only effect, works best low-VIX (VIX<35 robust vs VIX<EWMA curve-fit trap, q21); premium-by-strike split ATM/OTMput/OTMcall; peso-problem asterisk on all backtests; VIX basis predicts futures (contra rational expectations); leveraged ETF = perpetual power option, vol drag exp(-0.5*lambda*(lambda-1)*sigma^2*t), Kelly critical leverage 0.04 for 146%-vol; AAPL-2007 trade lifecycle (vega-math, path dependence, wrongness-stops not P/L-stops); Eq 6.28 optimal MR sizing TOO AGGRESSIVE under fat tails (q12/q13 must stress-test fat-tailed); Eq 5.2-5.4 implied-jump decomposition; Gram-Charlier validity region is small.
 - Apply queue now 22 cells (q1-q22). Baseline UNTOUCHED: official 101t +6,203.68 / 59.4% / dd -217.42 (EXACT); 10y +25,538.47 (alhotdd05); 130 tests; 50 bakes (49 active).
 - Next: page-map PDF v2 -> Drive upload, then apply-cells (pure-data q2/q3/q9 first).
+
+## BOOK MANTRA COMPLETE — Book#1 Sinclair (2026-12-07)
+- **298/298 pages FULLY DISPOSITIONED, 0 open** (zero-miss): 223 APPLIED-VERIFIED,
+  13 APPLIED-REPORTING, 5 APPLIED-ENGINE-RULE, 8 APPLIED-EXISTING(-verified),
+  35 NO-APPLICABLE, 12 SUPPORTS-CELLS, 2 PENDING-EXTERNAL (PE-SMILE, IV-chain history).
+- **Cells (pure-data + engine, sab ILAAJ TWO WHEELS se)**: q2 PASS-CORE (units ILAAJ; premium
+  positive all VIX buckets; level-dependent de-bias 2.4-13.6 pts; flip->50 PENDING-EXTERNAL n=19),
+  q3 PASS (ON-kurt 37.1 vs 12.8), q4 PASS (200DMA 2.07x separator), q9 PASS (vol-vol 0.61),
+  q15/q16/q18 reporting (SR-2SE +0.033, Hurst 0.539), q1 data-CONFIRMED + engine NO-EDGE,
+  q5 cap-boundary seekh (upsize 10y -91%), q13 0.75sd + Eq6.28 fat-tail CONFIRMED, q12 closed,
+  q7/q8 exits = risk-shaping NOT edge (PROVEN), **q6 term-structure CONFIRMED** (IVTS deciles
+  MONOTONE mean-reversion D1 +26.6% -> D10 -17.7% fwd10; Yahoo ^VIX3M/^VIX9D staged in repo).
+- **BAKES from Book#1**: 2 process rules (2b-M1 streak-size FORBIDDEN, 2b-M2 SR-context).
+  0 number-bakes — har engine OV candidate PROVEN-NO-EDGE with positive proof (bake-bar 5/5
+  ne sab pakda: official harm / era-inconsistency). Baseline UNTOUCHED:
+  official 101t +6203.68 / 59.4% / dd -217.42; 10y +25538.47 (alhotdd05); 130 tests.
+- Commits: 081a04c, 58d04ba, f119d41, 2549f1b, ed2e42d, a3c1f1e, c525b14, (ye wala).
+- **NEXT**: Book#2 selection from library (49 baki — books_library_import.json).
