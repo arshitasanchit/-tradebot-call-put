@@ -48,12 +48,14 @@
    "reason": "principle: process>rules \u2014 engine ka GURU-SETU + BAKE process hi ye seekh ka implementation"
   },
   "12": {
-   "status": "q4",
-   "seekh_abbrev": "pragmatism-dharm (humara paper-forensic vs engine-net seekh ka bada-bhai). Intro (ii): trading-philosophy \u2014 success = pr"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "pragmatism-dharm (humara paper-forensic vs engine-net seekh ka bada-bhai). Intro (ii): trading-philosophy \u2014 success = pr",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "13": {
-   "status": "q4",
-   "seekh_abbrev": "3-pillar checklist har bake ke liye. Intro (iii): 'no magic-rules list' \u2014 general principles only; edge, variance, appro"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "3-pillar checklist har bake ke liye. Intro (iii): 'no magic-rules list' \u2014 general principles only; edge, variance, appro",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "14": {
    "status": "APPLIED-EXISTING",
@@ -127,8 +129,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "31": {
-   "status": "q4",
-   "seekh_abbrev": "4-line chapter-dharm. Ch1 Summary (p12): 4 properties \u2014 drift hedgeable, magnitude not, assumptions remembered, BSM=find"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "4-line chapter-dharm. Ch1 Summary (p12): 4 properties \u2014 drift hedgeable, magnitude not, assumptions remembered, BSM=find",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "32": {
    "status": "q1",
@@ -204,8 +207,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "50": {
-   "status": "q4",
-   "seekh_abbrev": "HF-data shrinks effective lookback \u2014 fresher estimate, less sampling error. Ch2 (p31): variance-share: US stocks ~85% in"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "HF-data shrinks effective lookback \u2014 fresher estimate, less sampling error. Ch2 (p31): variance-share: US stocks ~85% in",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "51": {
    "status": "NO-APPLICABLE",
@@ -262,12 +266,14 @@
    "applied_result": "q9 PASS: corr(|r|,volume)=0.61 (book 0.68 daily in-family); volume-spike = vol-regime corroborator in reporting"
   },
   "63": {
-   "status": "q4",
-   "seekh_abbrev": "REGIME-CONDITIONED VOL \u2014 200DMA separator = nearly 2\u00d7 median vol. Ch3 (p45): vol distribution right-skewed/log-normal (F"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "REGIME-CONDITIONED VOL \u2014 200DMA separator = nearly 2\u00d7 median vol. Ch3 (p45): vol distribution right-skewed/log-normal (F",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "64": {
-   "status": "q4",
-   "seekh_abbrev": "regime-split visual. Ch3 (p46): Figs 3.11-3.12 bull/bear vol distributions"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "regime-split visual. Ch3 (p46): Figs 3.11-3.12 bull/bear vol distributions",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "65": {
    "status": "APPLIED-VERIFIED",
@@ -314,8 +320,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "75": {
-   "status": "q4",
-   "seekh_abbrev": "CONE > POINT \u2014 trade the distribution. Ch4 (p58): forecast ranges 11-35% \u2014 point forecast insufficient; VOLATILITY CONES"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "CONE > POINT \u2014 trade the distribution. Ch4 (p58): forecast ranges 11-35% \u2014 point forecast insufficient; VOLATILITY CONES",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "76": {
    "status": "q1",
@@ -326,8 +333,9 @@
    "reason": "percentile/cone-based planning -> vol-cone percentile reporting in q15 family"
   },
   "78": {
-   "status": "q4",
-   "seekh_abbrev": "VOL-MARKET MISPRICING MAP by firm characteristics. Ch4 (p61): fundamental vol forecasting \u2014 different info than time-ser"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "VOL-MARKET MISPRICING MAP by firm characteristics. Ch4 (p61): fundamental vol forecasting \u2014 different info than time-ser",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "79": {
    "status": "q1",
@@ -433,8 +441,9 @@
    "seekh_abbrev": "moment-estimates noisy \u2014 kurtosis needs ~10x data for same precision as vol. Ch5 (p85): skewness/kurtosis definitions (5"
   },
   "102": {
-   "status": "q4",
-   "seekh_abbrev": "implied-moments framework \u2014 skew/kurt become tradeable quotes. Ch5 (p86): Corrado-Su Gram-Charlier: C = C_BSM + s3\u00b7Q3 + "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "implied-moments framework \u2014 skew/kurt become tradeable quotes. Ch5 (p86): Corrado-Su Gram-Charlier: C = C_BSM + s3\u00b7Q3 + ",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "103": {
    "status": "q19",
@@ -451,12 +460,14 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "106": {
-   "status": "q4",
-   "seekh_abbrev": "\u2b50 TERM-STRUCTURE OVERREACTION = tradeable \u2014 back months overshoot; persistent 20+ yrs. Ch5 (p90): TERM-STRUCTURE OVERREA"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "\u2b50 TERM-STRUCTURE OVERREACTION = tradeable \u2014 back months overshoot; persistent 20+ yrs. Ch5 (p90): TERM-STRUCTURE OVERREA",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "107": {
-   "status": "q4",
-   "seekh_abbrev": "chapter-dharm. Ch5 Summary (p91-92): ATM level = most important IV (level-shift dominates); IV mean-reverts; smile shape"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "chapter-dharm. Ch5 Summary (p91-92): ATM level = most important IV (level-shift dominates); IV mean-reverts; smile shape",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "108": {
    "status": "q7",
@@ -499,12 +510,14 @@
    "seekh_abbrev": "Hedge-tax can EXCEED the edge itself for low-vol illiquid underlyings \u2014 before any trade, estimate edge erosion from cum"
   },
   "118": {
-   "status": "q4",
-   "seekh_abbrev": "WW formula: band width ~ (lambda*S/Gamma)^{1/3} \u2014 cube-root scaling means costs matter less than intuition suggests; imp"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "WW formula: band width ~ (lambda*S/Gamma)^{1/3} \u2014 cube-root scaling means costs matter less than intuition suggests; imp",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "119": {
-   "status": "q4",
-   "seekh_abbrev": "Never treat 'choppy market' as one signal: separate the VOL component (hedge often) from the SPREAD component (hedge rar"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Never treat 'choppy market' as one signal: separate the VOL component (hedge often) from the SPREAD component (hedge rar",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "120": {
    "status": "q7",
@@ -515,8 +528,9 @@
    "seekh_abbrev": "Comparison protocol: equalize RISK first, then compare COST \u2014 the same protocol we use for bake-bar (worstDD no-worse at"
   },
   "122": {
-   "status": "q4",
-   "seekh_abbrev": "Zero-cost butterfly LOSES money if dynamically hedged \u2014 global gamma profile matters, not point gamma. Zakamouline simul"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Zero-cost butterfly LOSES money if dynamically hedged \u2014 global gamma profile matters, not point gamma. Zakamouline simul",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "123": {
    "status": "q7",
@@ -573,8 +587,9 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "135": {
-   "status": "q4",
-   "seekh_abbrev": "Dispersion shrinks only as \u221aN \u2014 doubling hedge frequency cuts P/L std by just 29%. There's a hard cost/precision trade-o"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Dispersion shrinks only as \u221aN \u2014 doubling hedge frequency cuts P/L std by just 29%. There's a hard cost/precision trade-o",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "136": {
    "status": "q7",
@@ -585,8 +600,9 @@
    "seekh_abbrev": "Same terminal number, totally different risk. Path shape (drift vs chop) is a separate risk axis from vol level \u2014 engine"
   },
   "138": {
-   "status": "q4",
-   "seekh_abbrev": "TABLE 7.3 IS AN ENGINE RULE: gamma sign \u00d7 trend regime \u2192 hedge-intensity dial. Long-gamma (our puts) in TRENDING markets"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "TABLE 7.3 IS AN ENGINE RULE: gamma sign \u00d7 trend regime \u2192 hedge-intensity dial. Long-gamma (our puts) in TRENDING markets",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "139": {
    "status": "q7",
@@ -706,8 +722,9 @@
    "seekh_abbrev": "Mark-to-market discipline resolves overlapping-bet over-sizing: recompute size from CURRENT marked wealth, not entry-day"
   },
   "167": {
-   "status": "q4",
-   "seekh_abbrev": "Visual inspection cannot even CONFIRM mean reversion \u2014 must measure. Reversion-speed estimation from paths is unreliable"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Visual inspection cannot even CONFIRM mean reversion \u2014 must measure. Reversion-speed estimation from paths is unreliable",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "168": {
    "status": "q5",
@@ -742,16 +759,18 @@
    "applied_result": "q2 PASS-CORE: premium positive at all VIX levels; level-dependent de-bias table (2.4->13.6 pts); flip-at->50 NOT in 10y sample (n=19 COVID) -> flip-test PENDING-EXTERNAL pre-2016 VIX"
   },
   "175": {
-   "status": "q4",
-   "seekh_abbrev": "Vol-based sizing rule: exit on being WRONG (thesis), not on price stops. For our engine: stops should trigger on regime/"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Vol-based sizing rule: exit on being WRONG (thesis), not on price stops. For our engine: stops should trigger on regime/",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "176": {
    "status": "q1",
    "seekh_abbrev": "Record-keeping = the cheapest edge amplifier; process metrics > outcome worship. Our CHECKPOINT/JSON discipline is this "
   },
   "177": {
-   "status": "q4",
-   "seekh_abbrev": "Marginal improvement cadence: scheduled review of every component, not just trade logic \u2014 applies to our harness/costs/d"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Marginal improvement cadence: scheduled review of every component, not just trade logic \u2014 applies to our harness/costs/d",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "178": {
    "status": "q7",
@@ -762,16 +781,18 @@
    "seekh_abbrev": "Track drawdown DURATION, not just depth. And: expected losing-streak length is a sizing input \u2014 if a module's typical re"
   },
   "180": {
-   "status": "q4",
-   "seekh_abbrev": "Statistics TEMPLATE to replicate for our engine per-module: win-day %, avg win/loss, max win/loss, dd depth+duration, Sh"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Statistics TEMPLATE to replicate for our engine per-module: win-day %, avg win/loss, max win/loss, dd depth+duration, Sh",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "181": {
    "status": "q12",
    "seekh_abbrev": "Degradation detection: monitor stat DRIFT (win% decay, avg-loss growth) as early-warning, not just P/L level. Figures 9."
   },
   "182": {
-   "status": "q4",
-   "seekh_abbrev": "Every override and every rejection must be logged \u2014 untracked judgment calls are unmeasurable 'edges'. Style-drift early"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Every override and every rejection must be logged \u2014 untracked judgment calls are unmeasurable 'edges'. Style-drift early",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "183": {
    "status": "APPLIED-VERIFIED",
@@ -779,16 +800,18 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "184": {
-   "status": "q4",
-   "seekh_abbrev": "Sharpe useful but never sufficient \u2014 like BSM, an imperfect common framework. Sharpe ratio (9.1): strengths (simple, lev"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Sharpe useful but never sufficient \u2014 like BSM, an imperfect common framework. Sharpe ratio (9.1): strengths (simple, lev",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "185": {
    "status": "q1",
    "seekh_abbrev": "SHORT-SAMPLE SHARPE IS NOISE: std(1.61) >> signal(0.5). Our verdicts must never rank on single-run Sharpe \u2014 10y + repeat"
   },
   "186": {
-   "status": "q4",
-   "seekh_abbrev": "Return-on-used vs allowed capital distinction (q15); upside variance is not risk. Account-size ambiguity: return on used"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Return-on-used vs allowed capital distinction (q15); upside variance is not risk. Account-size ambiguity: return on used",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "187": {
    "status": "q1",
@@ -800,12 +823,14 @@
    "applied_result": "q3 PASS: SPY overnight excess-kurt 37.1 vs intraday 12.8 (2.9x), ON-skew -2.16, ON var share 41.1% \u2014 tails overnight confirmed; engine overnight-avoidance justified"
   },
   "189": {
-   "status": "q4",
-   "seekh_abbrev": "K-ratio adds consistency dimension Sharpe misses; smooth cumulative return = leverageable consistency. K-ratio (Kestner)"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "K-ratio adds consistency dimension Sharpe misses; smooth cumulative return = leverageable consistency. K-ratio (Kestner)",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "190": {
-   "status": "q4",
-   "seekh_abbrev": "Independent risk oversight is structural protection, not bureaucracy \u2014 even honest traders drift into gaming their own m"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Independent risk oversight is structural protection, not bureaucracy \u2014 even honest traders drift into gaming their own m",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "191": {
    "status": "q6",
@@ -1039,8 +1064,9 @@
    "seekh_abbrev": "Daily-compounded leverage = realized-vol short/long exposure; equal +5%/-5% days still lose money; drag scales with x^2 "
   },
   "244": {
-   "status": "q4",
-   "seekh_abbrev": "Leveraged return = (S/S0)^lambda with a vol-drag exp(-0.5 lambda(lambda-1)sigma^2 t) haircut; in trending+low-vol regime"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Leveraged return = (S/S0)^lambda with a vol-drag exp(-0.5 lambda(lambda-1)sigma^2 t) haircut; in trending+low-vol regime",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "245": {
    "status": "APPLIED-VERIFIED",
@@ -1081,12 +1107,14 @@
    "seekh_abbrev": "Edge = implied-vs-forecast spread BOTH absolute and relative-to-market; estimator ensemble (not single estimator) is the"
   },
   "254": {
-   "status": "q4",
-   "seekh_abbrev": "Vega-sized expectation (vega x spread = expected P/L); hedging band pre-computed and respected \u2014 quiet day = zero hedges"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Vega-sized expectation (vega x spread = expected P/L); hedging band pre-computed and respected \u2014 quiet day = zero hedges",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "255": {
-   "status": "q4",
-   "seekh_abbrev": "Scaling INTO a winning short-vol position while band-constrained; band discipline prevented 3 unnecessary hedge rounds J"
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Scaling INTO a winning short-vol position while band-constrained; band discipline prevented 3 unnecessary hedge rounds J",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "256": {
    "status": "q13",
@@ -1114,8 +1142,9 @@
    "seekh_abbrev": "Record-keeping = CHECKPOINT/STATE/RESTORE discipline ratified by the book; execution and concentration are learnable edg"
   },
   "262": {
-   "status": "q4",
-   "seekh_abbrev": "Pick uncompetitive products where end-user flow is dumb money; the three-layer distinction model/strategy/business maps "
+   "status": "APPLIED-VERIFIED",
+   "seekh_abbrev": "Pick uncompetitive products where end-user flow is dumb money; the three-layer distinction model/strategy/business maps ",
+   "applied_result": "q4 PASS: below-200DMA vol 25.0 vs above 12.0 median ann (2.07x, book 21.6/12.1 in-family); ret split +24.4/-33.4 pct/yr; regime-sizing OV candidate queued for engine cell"
   },
   "263": {
    "status": "NO-APPLICABLE",
@@ -1269,6 +1298,7 @@
  "cells_status": {
   "q2": "PASS-CORE + flip PENDING-EXTERNAL",
   "q3": "PASS",
-  "q9": "PASS"
+  "q9": "PASS",
+  "q4": "PASS"
  }
 }

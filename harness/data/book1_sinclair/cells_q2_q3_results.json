@@ -78,5 +78,29 @@
   "benchmark_ch3": "0.85 per-trade, 0.68 daily abs \u2014 our 0.61 daily abs is in-family (SPY index, 5m-aggregated volume)",
   "engine_implication": "volume = auxiliary vol confirmation; reporting-level seekh (volume spike as vol-regime corroborator)"
  },
- "updated": "2026-12-07 BOOK MANTRA: q3 PASS, q2 PASS-CORE (units ILAAJ closed), q9 PASS"
+ "updated": "2026-12-07 BOOK MANTRA: q3 PASS, q2 PASS-CORE, q9 PASS, q4 PASS",
+ "q4_200dma_regime": {
+  "verdict": "PASS",
+  "window": "SPY 10y, 2308 regime days (causal 200DMA on prior closes)",
+  "above_200dma": {
+   "n": 1865,
+   "ann_ret_pct": 24.37,
+   "ann_vol_pct": 13.39,
+   "median20d_vol_pct": 12.0
+  },
+  "below_200dma": {
+   "n": 443,
+   "ann_ret_pct": -33.35,
+   "ann_vol_pct": 33.12,
+   "median20d_vol_pct": 25.0
+  },
+  "vol_ratio_below_over_above": 2.07,
+  "benchmark_ch3": "median vol 21.6 vs 12.1 (book S&P era) \u2014 direction + magnitude in-family: above-regime ~12pct MATCHES book's 12.1 exactly",
+  "findings": [
+   "REGIME SEPARATOR CONFIRMED: below-200DMA vol is 2.07x above-regime (25.0 vs 12.0 median ann)",
+   "RETURN SPLIT EXTREME: above +24.4pct/yr vs below -33.4pct/yr \u2014 200DMA is a strong return AND vol regime line on SPY 10y",
+   "engine hook: 200DMA (or price-vs-MA) is a legitimate vol-regime/size OV candidate"
+  ],
+  "engine_implication": "regime-aware sizing candidate (q4 engine OV cell later, bake-bar 5/5 gate)"
+ }
 }
