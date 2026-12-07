@@ -231,6 +231,10 @@ ESS_TH = float(OV.get("ess_th", 0.70))
 # (naive f* = 8.99 = absurd, heavy tails + 101t estimation error; Browne seekh:
 # human-timescale sizing respects drawdown, not asymptotic Kelly dominance).
 KS_MULT = float(OV.get("ks_mult", 1.0))
+# BOOK MANTRA q1-fav (ILAAJ wheel-2, favourable-only): low-spread (high-fwd-vol) days par
+# PUT-side only size boost — vol expansion se puts benefit; blanket upsize cap-break karta
+# hai (q5), isliye side-targeted + gated. Default 1.0 = off (EXACT-safe).
+ESS_PUT_MULT = float(OV.get("ess_put_mult", 1.0))
 ESS_MAP = {}
 if ESS_MULT != 1.0:
     _ess_lr = []
@@ -291,6 +295,9 @@ BARSFRIEND_DDBREAK = float(OV.get("barsfriend_ddbreak", 0.0))
 # tail warning CONFIRMED: worst-5 trades = -24..-30pct of total MR profit.
 BF_ZTH = float(OV.get("barsfriend_zth", 0.0))
 BF_ZW = int(OV.get("barsfriend_zw", 20))
+# BOOK MANTRA q13-fav (ILAAJ wheel-2, favourable-only): z-gate sirf LOW-VIX dinon par —
+# 10y gain regime-concentrated tha (pre-2022 +385, post -264); low-vol regime = jahan help tha.
+BF_Z_VIXMAX = float(OV.get("barsfriend_z_vixmax", 0.0))  # 0 = off; >0 = gate only when M15 VIX proxy < this
 # exp245 red-map bridge: block PUT entries on flat prev-day (pdchg -1..+1 pct), 0 = off
 FLATPUT_BLOCK = bool(OV.get("flatput_block", False))
 # exp246 seekh-apply: block PUT entry when entry close sits below X of day-range (dip-bottom fade guard); 0 = off
@@ -1321,7 +1328,11 @@ for bar in bars:
                     _bf_zw = closes_all[-BF_ZW:]
                     _bf_zm = sum(_bf_zw) / len(_bf_zw)
                     _bf_zsd = math.sqrt(sum((x - _bf_zm) ** 2 for x in _bf_zw) / len(_bf_zw))
-                    _bf_ok = bool(_bf_zsd > 1e-9 and (_fb2.close - _bf_zm) / _bf_zsd <= -BF_ZTH)
+                    _bf_zgate = bool(_bf_zsd > 1e-9 and (_fb2.close - _bf_zm) / _bf_zsd <= -BF_ZTH)
+                    if _bf_zgate is False and BF_Z_VIXMAX > 0.0 and _M15_VIX["fn"] is not None:
+                        _bf_zv = _M15_VIX["fn"](dy)
+                        _bf_zgate = bool(_bf_zv is not None and _bf_zv < BF_Z_VIXMAX)
+                    _bf_ok = _bf_zgate
                 if _bf_ok and BARSFRIEND_NOVIX and VIX_SPIKE.get(dy):
                     _bf_ok = False
                 if _bf_ok and BARSFRIEND_VIXMAX > 0.0 and _M15_VIX["fn"] is not None:
@@ -1572,6 +1583,9 @@ for bar in bars:
                 qty = max(1, int(qty * GREEN_CAP_SIZE))
             if ESS_MULT != 1.0 and ESS_MAP.get(dy) is not None and ESS_MAP[dy] < ESS_TH and qty > 0:
                 qty = max(1, int(qty * ESS_MULT))
+                entries_ess += 1
+            if ESS_PUT_MULT != 1.0 and dd.value == "put" and ESS_MAP.get(dy) is not None and ESS_MAP[dy] < ESS_TH and qty > 0:
+                qty = max(1, int(qty * ESS_PUT_MULT))
                 entries_ess += 1
             if KS_MULT != 1.0 and qty > 0:
                 qty = max(1, int(qty * KS_MULT))
