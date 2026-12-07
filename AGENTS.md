@@ -128,6 +128,19 @@ Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stac
   hoga tab agla. Page-map + apply-verdicts staged `harness/data/book_<n>_<slug>_pagemap.json`
   me durable (mid-round backup rule).
 
+### 2b-BOOK MANTRA (USER RATIFIED 2026-12-07): book read - knowledge - apply - improve - not-applied - ilaj cycle two wheels
+- **Har page (1 se last tak, ek bhi miss nahi) ki seekh ENGINE PAR APPLY hogi** — text,
+  figure, diagram, formula, table, footnote, har element.
+- Apply karte waqt **existing rule lacking mile toh RULE-EDIT permission hai** (rule ko
+  better banana allowed) — par bake-bar 5/5 gate sacred rahega; baseline numbers sirf
+  reference hain, official shift sirf BAKE se.
+- Har page ki disposition `book_mantra_apply.json` me: **APPLIED-ENGINE / APPLIED-REPORTING /
+  NO-APPLICABLE (positive reason ke saath) / ILAAJ-OPEN**.
+- **Jis page se kuch apply na ho raha → page-wise ILAAJ TWO WHEELS (8.1)** chalao —
+  cause-ka-cause + seekh-deepen — pass ya PROVEN-NO-EDGE (positive proof) tak; phir agla page.
+- Process ka naam: **BOOK MANTRA** = Book Read → Knowledge → Apply → Improve →
+  Not-applied → ILAAJ cycle two wheels.
+
 ## 3. IMAANDARI RULES (kabhi nahi tootenge)
 
 - **Dhakosla-bake NAHI** — jo data me na dikhe wo bake nahi hoga, chahe

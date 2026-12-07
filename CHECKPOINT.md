@@ -5596,3 +5596,12 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - Ch9 start (176-181): records separate luck from edge; dd DURATION + stat-drift as early warning; Table 9.1 stats template (win-day %, avg win/loss, max win/loss, Sharpe on used vs allowed capital).
 - Coverage: 298/298 (178 deep + 150 scan, zero omitted). Apply-queue: 15 cells (+4: q12 add-loser cap+IOC signature, q13 0.75sd entry, q14 wrongness-stops, q15 dd-duration/stat-drift reporting).
 - Baseline UNTOUCHED: 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 bakes (49 active).
+
+
+## BOOK CHAKRA round-4 (2026-12-07): Book#1 Sinclair DEEP-READ COMPLETE — 298/298 ALL DEEP
+- Batches b7-b11 this stretch: b7 182-206 (pushed b557b00), b8 207-232 Ch10 COMPLETE (be4c5cf+d92710d), b9 233-250 Ch11+Ch12+Ch13 COMPLETE (44177f0), b10 251-272 Ch14+Ch15+Resources COMPLETE (194e8cc), b11 94/95/105+273-298 refs/website/author/index COMPLETE (dae318b).
+- ALL 298 pages deep-read (kya + seekh each), 0 scan-level, 30 stale scan dupes cleaned. Page-map master: harness/data/book1_sinclair/book1_sinclair_pagemap.json (status BOOK-CHAKRA-COMPLETE).
+- Chapter map ALL COMPLETE: Ch1-Ch15 + Resources + References + Website + Author + Index.
+- Key new seekhs this stretch: Feller streak formula (8 wins@55% = 31% chance — never upsize on streaks, q20); prospect-theory-Kelly = fractional-Kelly (double justification); falsifiable forecasts with pre-written kill criteria; anchoring (set levels BEFORE looking); variance premium = INDEX-only effect, works best low-VIX (VIX<35 robust vs VIX<EWMA curve-fit trap, q21); premium-by-strike split ATM/OTMput/OTMcall; peso-problem asterisk on all backtests; VIX basis predicts futures (contra rational expectations); leveraged ETF = perpetual power option, vol drag exp(-0.5*lambda*(lambda-1)*sigma^2*t), Kelly critical leverage 0.04 for 146%-vol; AAPL-2007 trade lifecycle (vega-math, path dependence, wrongness-stops not P/L-stops); Eq 6.28 optimal MR sizing TOO AGGRESSIVE under fat tails (q12/q13 must stress-test fat-tailed); Eq 5.2-5.4 implied-jump decomposition; Gram-Charlier validity region is small.
+- Apply queue now 22 cells (q1-q22). Baseline UNTOUCHED: official 101t +6,203.68 / 59.4% / dd -217.42 (EXACT); 10y +25,538.47 (alhotdd05); 130 tests; 50 bakes (49 active).
+- Next: page-map PDF v2 -> Drive upload, then apply-cells (pure-data q2/q3/q9 first).

@@ -171,121 +171,466 @@
   }
  ],
  "deep_read": {
-  "1": "Cover: VOLATILITY TRADING. — (identification page)",
-  "2": "Wiley Trading series blurb. Seekh: book-series context, no engine content.",
-  "3": "Title page (2nd ed, Euan Sinclair).",
-  "4": "Copyright/ISBN. Seekh: 2013 edition — VIX-era data, 2008 crash in sample.",
-  "5": "Dedication. —",
-  "6": "TOC p1: Ch1 Option Pricing / Ch2 Volatility Measurement / Ch3 Stylized Facts. Structure map.",
-  "7": "TOC p2: Ch4 Forecasting / Ch5 IV Dynamics / Ch6 Hedging / Ch7 Distribution / Ch8 Money Mgmt. Structure map.",
-  "8": "TOC p3: Ch9 Trade Evaluation / Ch10 Psychology / Ch11 Variance Premium / Ch12 VIX. Structure map.",
-  "9": "TOC p4: Ch13 Leveraged ETFs / Ch14 Life Cycle / Ch15 Conclusion / Resources. Structure map.",
-  "10": "Acknowledgments. —",
-  "11": "Intro-2nd-ed (i): vol-market changes; exchange-listed vol products. Seekh: process > rules — markets evolve, rules obsolete, principles durable.",
-  "12": "Intro (ii): trading-philosophy — success = profits; tools need only be useful, not provable/true. Seekh: pragmatism-dharm (humara paper-forensic vs engine-net seekh ka bada-bhai).",
-  "13": "Intro (iii): 'no magic-rules list' — general principles only; edge, variance, appropriate size = 3 firm pillars. Seekh: 3-pillar checklist har bake ke liye.",
-  "14": "Intro (iv): intuition vs systematic; measurable = manageable. Seekh: jo measure nahi hota wo manage nahi hota — humara EXACT-baseline discipline ka justification.",
-  "15": "Intro (v): BSM as trader-language; 'model blown-up-by-others = good model' (known weaknesses). Seekh: apne engine ki known weaknesses document karo (bake-bar = usi ka operational form).",
-  "16": "Intro (vi): roadmap — vol clusters/mean-reversion/seasonality; forecast + range (cones); IV surface dynamics; hedging = risk-shaping. Seekh: point-estimate nahi, RANGE chahiye (vol cones).",
-  "17": "Intro (vii): Kelly/sizing chapter预告; traders under-appreciate sizing. Seekh: sizing ≠ afterthought — humara AdaptiveRiskManager + BAKE #50 echo yahan ka theory hai.",
-  "18": "Intro (viii): trade-evaluation most-overlooked; psychology defensive+offensive; variance premium. Seekh: record-keeping = most important aspect (humara CHECKPOINT/JSON-staging discipline).",
-  "19": "Part-divider page. —",
-  "20": "Ch1-Option-Pricing (p1): trade needs model only for pre-expiry opinions; model = translation framework, not truth. Seekh: model comparison-across, not truth-claim.",
-  "21": "Ch1 (p2): BSM good BECAUSE weaknesses known + results intuitively sensible. Delta-hedge = directional-risk offset, obvious before math. Seekh: weakness-awareness = model quality (not accuracy).",
-  "22": "Ch1 (p3): 6 option properties (monotonicity in S, bounds, theta<0, uncertainty>0, rates, dividends). Seekh: sanity-properties checklist before any pricing trust.",
-  "23": "Ch1 (p4): delta-hedged portfolio P&L decomposition: 0.5·Γ·(ΔS)² + θ − r(C−ΔS). Gamma = profit∝(move)², theta = cost, financing = lend. Seekh: CORE-FORMULA — hedged-option P&L; (ΔS)² magnitude central.",
-  "24": "Ch1 (p5): (ΔS)² ≈ σ²S² on average; BSM-equation 0.5σ²S²Γ + θ − r(C−ΔS)=0; DRIFT HEDGEABLE AWAY, magnitude not. Seekh: drift-free edge = humara overnight-theta finding ka exact theory (exp284-era).",
-  "25": "Ch1 (p6): two uses of model: forecast-vol→price OR price→implied-vol; edge = σ² − σ²_implied. Seekh: implied-vs-realized spread = the trade.",
-  "26": "Ch1 (p7): vega-P&L form: vega·(σ − σ_implied); linear in vol, realized as sum of hedges; gamma path-dependence. Seekh: vol-edge linear approx — path-dependence warning (Ch7预告).",
-  "27": "Ch1 (p8): assumptions-audit part 1: tradable underlying, dividends/storage, shorting-fees as fake-dividend. Seekh: costs must enter synthetic yield — engine cost-model honesty.",
-  "28": "Ch1 (p9): assumptions-audit part 2: single constant rate, no taxes (value-to-YOU vs market), tradable-in-any-size (min-ticket → discrete hedging). Seekh: discrete-hedging reality → Ch6.",
-  "29": "Ch1 (p10): assumptions-audit part 3: vol NOT constant (vega inconsistency accepted), normal-returns false → smile; jumps unhedgeable → semi-static hedging. Seekh: smile = wrong-number-in-wrong-formula-right-price.",
-  "30": "Ch1 (p11): BSM robust as pricing/translation tool, NOT risk control; tail risk ≠ Gaussian moments; never estimate risk from same model that priced it. Seekh: RISK-MODEL SEPARATION — huge; humara worstDD checks external to engine-optimism.",
-  "31": "Ch1 Summary (p12): 4 properties — drift hedgeable, magnitude not, assumptions remembered, BSM=find-trades not risk-control. Seekh: 4-line chapter-dharm.",
-  "32": "Ch2-Volatility-Measurement (p13): estimators (close/close, Parkinson, Rogers/Satchell, Garman/Klass, Yang/Zhang); efficiency vs bias; cones; 'cheap/rich seldom good alone'. Seekh: estimator-choice matters; cheap-for-a-reason warning.",
-  "33": "Ch2 (p14): vol measurement ≠ price measurement; instantaneous vol unobservable; 100+ forecasting refs (Poon 2005). Seekh: estimator pluralism — no single truth.",
-  "34": "Ch2 (p15): variance def 2.1a; dividend/split adjustment MUST (3% ex-div = 48% annualized artifact!); percentage-preserving backward adjustment factor (1−div/price). Seekh: DATA-ADJUSTMENT TRAP — unadjusted series = fake vol (engine data hygiene).",
-  "35": "Ch2 (p16): set mean=0 (2.1b) — drift estimate too noisy, removing it increases accuracy; N/(N−1) unbiased variance (2.2); Excel VAR uses 1/(N−1) convention. Seekh: zero-mean return convention = standard.",
-  "36": "Ch2 (p17): sqrt of variance biased LOW (Jensen); sample-std distribution (2.4) shifts right with N; b(N) correction factor (2.6). Seekh: vol estimates systematically low at small N.",
-  "37": "Ch2 (p18): TABLE 2.1 b(N): N=5→0.841, 10→0.923, 20→0.962, 50→0.985, 100→0.992, 200→0.996; estimator inefficient — var(s) formula (2.7), Fig 2.2 convergence. Seekh: 20-day vol estimate ≈4% low before correction.",
-  "38": "Ch2 (p19): b(N)² ≈ 1−3/2N; var(s) ≈ σ²/2N; confidence-interval table. Seekh: CI of vol ~σ/√(2N) — sampling error huge at small N (30d window ≈ 13% rel. error!).",
-  "39": "Ch2 (p20): typical-move translation: σ ≈ 19.896·mean|R| (2.11); avg move ≈ σS/20 (2.13). Seekh: 'daily move × 20 = annualized vol' quick rule — 1% daily ≈ 20% annual (NOT 16%).",
-  "40": "Ch2 (p21): Parkinson (2.14) — range-based, 5× efficient; biased LOW by discrete sampling (Table 2.3: N=5→0.55, N=200→0.92). Seekh: range estimators underestimate (can't observe true extremes).",
-  "41": "Ch2 (p22): Parkinson bias-high misconception debunked (tradability irrelevant to estimation); Garman-Klass (2.15) — 8× efficient, worse bias (Table 2.4: N=5→0.38). Seekh: efficiency ≠ unbiasedness; both need correction.",
-  "42": "Ch2 (p23): real-data correlations between estimators ≈0.91-0.999 (Table 2.5b) — much higher than simulated; first-exit-time viewpoint intro ('how fast' vs 'how far'). Seekh: on real data estimators nearly agree — differences are regime-info, not noise.",
-  "43": "Ch2 (p24): Fig 2.3 SPY corridor crossings; E[τ] = Δ²/σ² (2.18); σ = Δ/√E[τ] (2.19); Jensen bias note. Seekh: BARRIER-VOL formula — vol from crossing times.",
-  "44": "Ch2 (p25): second-order bias correction (2.26): single-observation factor 0.8; Table 2.6 convergence (n=5→0.952, n=50→0.995). Seekh: bias shrinks fast with n.",
-  "45": "Ch2 (p26): Fig 2.4 barrier-method estimate dispersion (std 0.028) vs close-to-close (std 0.048) → barrier ≈1.7× efficient; natural for ONLINE estimation. Seekh: streaming vol-estimation pattern.",
-  "46": "Ch2 (p27): estimator scorecards (good/bad) — close-close (well-understood, slow), Parkinson (separate info, GBM-only). Seekh: estimator = information-choice.",
-  "47": "Ch2 (p28): more scorecards — Garman-Klass (efficient, biased, no jumps), Yang-Zhang (drift+jumps, most efficient, degrades if jump-dominated), first-exit (online, HF-data). CONCLUSION: no single best; Parkinson/close-close ratio = intraday-range signal (ADR predictability). Seekh: ESTIMATOR-SPREAD AS SIGNAL — e.g. Parkinson≫close-close = intraday-range-driven vol.",
-  "48": "Ch2 (p29): HF-data benefits; Fig 2.6 two paths same OHLC — hidden path info; microstructure noise at ≤1min (bid-ask 0.1% ≈ 2% vol error at 15min). Seekh: OHLC-blind to path; microstructure floor for sampling frequency.",
-  "49": "Ch2 (p30): sampling 15-30min sweet spot; overnight-return handling — 3 methods; preferred: intraday-returns + variance-share adjustment (2.27 vs 2.28). Seekh: OVERNIGHT = separate variance component.",
-  "50": "Ch2 (p31): variance-share: US stocks ~85% intraday, indices ~90%, ADRs 60-70%; 250 half-hour bars = 20 days of calendar. Seekh: HF-data shrinks effective lookback — fresher estimate, less sampling error.",
-  "51": "Ch2 (p32): Figs 2.7-2.9 intraday vol U-shape: peak at open, midday lull, close resurgence (MSFT/C/DNA); documented across asset classes. Seekh: INTRADAY-VOL U-SHAPE — engine bar/period selection relevant.",
-  "52": "Ch2 (p33): microstructure caveats (bid-ask bounce); sampling frequency must match PURPOSE; low-frequency vol predicts high-frequency vol better than reverse (Corsi 2009). Seekh: PURPOSE-DRIVEN frequency choice.",
-  "53": "Ch2 Summary (p33-34): vol is average, art not formula; multi-estimator + balanced sample length. Seekh: 2-line chapter-dharm.",
-  "54": "Ch3 (p36): STYLIZED FACTS LIST: vol not constant (mean-reverts, clusters, long memory); large returns + aftershocks; vol-return negative asymmetric correlation (equities most); vol-volume positive; vol ~log-normal. Seekh: 5-fact checklist — engine assumptions test-list.",
-  "55": "Ch3 (p37): Fig 3.1 SPY 30d-vol 2000-2011; Mandelbrot quote (large→large, small→small); |R| and R² autocorrelated (Figs 3.2-3.3), returns NOT (Fig 3.4). Seekh: VOL PREDICTABLE, DIRECTION NOT — core engine-philosophy confirmation.",
-  "56": "Ch3 (p38): clustering cross-market; |R| more correlated than R²; long memory; 'tomorrow's vol = today's vol' rule-of-thumb remarkable vs price. Seekh: persistence = the free forecast.",
-  "57": "Ch3 (p39): clustering stronger in bear markets, decays faster in crashes; mean-reversion via variance-ratio test (VIX: daily-vol 0.96, weekly 0.84, monthly 0.59!); changing mean problem (baseball analogy; Figs 3.5-3.6 VIX means differ by era). Seekh: VOL-OF-VIX HUGE (96% annualized); mean is REGIME-DEPENDENT — static mean-reversion models dangerous.",
-  "58": "Ch3 (p40): returns non-normal: skew + fat tails; S&P excess kurtosis 21.3 (1950-2011); 24 days < −5%, 17 days > +5%; 1987 −20.47% = 10⁻⁸8 probability under 20% vol normal. Seekh: tails dominate — risk models must be jump-aware.",
-  "59": "Ch3 (p41): Fig 3.7 realized vs normal; Table 3.1 kurtosis across markets (Hang Seng 32.7, Gold 5.1, WTI 2.1); kurtosis mostly IN OVERNIGHT returns (Table 3.2: DJ 17.3 overnight vs 9.9 intraday; JNJ 119.4 vs 7.1). Seekh: OVERNIGHT = TAIL-CARRIER — earnings/news at night; engine's overnight-avoidance validated.",
-  "60": "Ch3 (p42): Table 3.2 full; least-overnight-affected = XOM/CVX (oil inventory during hours); leverage-effect intro (vol rises when price falls). Seekh: event-timing determines tail location.",
-  "61": "Ch3 (p43): leverage effect: Black 1976, Christie 1982; financial-leverage explanation plausible but insufficient (Figlewski-Wang); applies to invested assets, NOT currencies; asymmetry robust: SPY avg +0.889% vs −1.007% (neg 13% larger), 21/24 years. Seekh: DOWN-MOVES BIGGER — asymmetric stop/target sizing.",
-  "62": "Ch3 (p44): vol-volume correlation: SPY 2011 range-vs-volume corr 0.85, |R|-vs-volume 0.68 (Figs 3.8-3.9); causality unclear but link solid. Seekh: VOLUME = VOL PROXY — filter usable.",
-  "63": "Ch3 (p45): vol distribution right-skewed/log-normal (Fig 3.10); vol spends more time LOW; bull/bear medians: below-200DMA 21.6% vs above 12.1% (200d-MA regime split, robust). Seekh: REGIME-CONDITIONED VOL — 200DMA separator = nearly 2× median vol.",
-  "64": "Ch3 (p46): Figs 3.11-3.12 bull/bear vol distributions. Seekh: regime-split visual.",
-  "65": "Ch3 Summary (p47): 6 facts — clusters, mean-reverts, fat tails, vol↑ when price↓, vol-volume correlated, log-normal. Seekh: chapter-dharm 6-liner.",
-  "66": "Ch4 (p49): forecasting intro; why vol predictable when direction not — EMH argument applies to direction (self-destroying), vol less so; Fama 3 efficiency conditions. Seekh: EDGE-LOCATION THEORY — inefficiency hides where EMH enforcement is weak.",
-  "67": "Ch4 (p50): Fama conditions audit for options: transaction costs ≠ 0 (hedging costly), information flow imperfect (INSIDER trading in equity options real + piggyback strategies), price-implication agreement slow (weeks to adjust). Seekh: 3 GAPS = 3 EDGE-SOURCES; insider-piggybacking documented.",
-  "68": "Ch4 (p51): Fig 4.1 TRLG 30d-window vol jumps to 100% after one event. Seekh: single-event contamination of window forecasts.",
-  "69": "Ch4 (p52): EWMA σ²_t = λσ²_{t−1} + (1−λ)r² (4.1), λ 0.9-0.99; verdict: 'simple but STUPID' — earnings jump decays exponentially but real events don't (no lesser earnings tomorrow); ignores mean-reversion + context. Seekh: EXPONENTIAL-DECAY DODGES THE QUESTION — decide outlier-by-outlier (event-aware exclusion > mechanical smoothing). Engine: our event/regime OVs > blind EWMA.",
-  "70": "Ch4 (p53): GARCH(1,1): σ²_t = γV + αr² + βσ² (4.2), γ+α+β=1; EWMA = γ=0 special case; ω-form (4.4); long-run V = ω/(1−α−β) (4.5); GARCH(p,q) (4.6). Seekh: mean-reversion term = the upgrade over EWMA.",
-  "71": "Ch4 (p54): iteration → E[σ²_{t+τ}] = V + (α+β)^τ(σ²_t − V) (4.9); MSFT fit (ω=5.05e-6, α=0.053, β=0.884). Seekh: decay-speed = α+β.",
-  "72": "Ch4 (p55): Fig 4.2 GARCH term structure (exponential to long-run mean); GARCH CANNOT make humped term structures — 'option market does not believe in GARCH'. Seekh: model-shaped forecasts vs market-shaped reality — humps = info.",
-  "73": "Ch4 (p56): MLE intro — cab-number + coin examples; likelihood ≠ probability (past vs future). Seekh: MLE maximizes P(observed|params).",
-  "74": "Ch4 (p57): GARCH log-likelihood (4.15); FLAT likelihood problem → variance targeting (ω set from unconditional variance, fit α,β only); needs ≥1,000 points; daily = natural GARCH scale; normal-innovations GARCH may not capture fat tails; 330 GARCH variants compared (Hansen-Lunde 2005). Seekh: FIT-STABILITY warning — flat likelihood = parameter uncertainty = regime risk.",
-  "75": "Ch4 (p58): forecast ranges 11-35% — point forecast insufficient; VOLATILITY CONES (Burghart-Lane 1990): vol ranges by horizon (20/40/60/120/240d non-overlapping). Seekh: CONE > POINT — trade the distribution.",
-  "76": "Ch4 (p59): Fig 4.3 MSFT cone; overlapping-window bias correction (Hodges-Tompkins) m = 1/(1−h/n+h²/3n²) (4.16); Table 4.1 MSFT cone numbers (20d: max 46.5%/med 15.9%/min 6.2%; 240d: much tighter). Seekh: OVERLAP-CORRECTION makes rolling cones honest.",
-  "77": "Ch4 (p60): cones + CONTEXT: sell 35% IV because 90th-percentile-of-cone = sensible; sell because GARCH says 20% = less sensible; use index implied-realized spread as BENCHMARK for single-stock edge; cones irritating for market-makers (already short). Seekh: PERCENTILE-TRADING plan + cross-sectional edge benchmark.",
-  "78": "Ch4 (p61): fundamental vol forecasting — different info than time-series; better for relative + longer-dated; Sridharan 2012: market UNDERestimates vol for high-R&D, high-cashflow-vol, earnings-management firms; OVERestimates for large size, high ROA, high leverage (bond market understands leverage better than vol market). Seekh: VOL-MARKET MISPRICING MAP by firm characteristics.",
-  "79": "Ch4 (p62): VARIANCE PREMIUM: implied ≥ forecast almost always; reasons — insurance risk-premium, unhappened events, market-maker quote bias. Bakshi-Madan: spread tied to skew/kurtosis + risk aversion (4.18). Seekh: premium is STRUCTURAL, not edge by itself.",
-  "80": "Ch4 (p63): Table 4.2 SPY/EEM moments example → risk-aversion ~6.4; Table 4.3 VOL PREMIUM vs VIX: VIX<20 → 27.75%, 20-30 → 19.78%, 30-40 → 13.73%, 40-50 → 9.26%, VIX>50 → −11.52% (NEGATIVE!). Seekh: ⭐ CRITICAL — premium SHRINKS as VIX rises and FLIPS at panics; high-VIX = wrong place to sell vol, mean-reversion expectation dominates. Engine: BAKE#50 VIX-conditioning family confirms this axis.",
-  "81": "Ch4 (p64): de-bias forecasts by subtracting usual spread (S&P proxy: VIX − 30d realized, avg 3.09 pts); look for OUT-OF-ORDINARY spreads only. Seekh: PREMIUM-ADJUSTED EDGE = spread − historical-average-spread.",
-  "82": "Ch4 (p65): Fig 4.5 premium series; position traders should be selective — 'lions don't fight rhinos, wait for wounded antelope'. Summary: prediction unavoidable; use cones; check whole-market context; wait for clear+measurable+understandable edge. Seekh: SELECTIVITY = free option of position trading.",
-  "83": "Ch5 (p67): IV surface intro (QQQQ Fig 5.1); traders care about MOVEMENTS not shapes; PCA approach. Seekh: dynamics > statics for vanilla trading.",
-  "84": "Ch5 (p68): Figs 5.1-5.2 surface + strike structure; PCA refs (Derman-Kamal, Skiadopoulos, Alexander). Seekh: dimension-reduction of surface moves.",
-  "85": "Ch5 (p69): Alexander: LEVEL shift = 65-80% of vol variation, tilt 5-15%, curvature ~5% — LEVEL IS THE RISK FACTOR. Seekh: ⭐ 80/20 OF VOL SURFACE — trade level first, smile seduction trap.",
-  "86": "Ch5 (p70): VIX as broad IV measure; trade ATM level. Seekh: index-proxy vs tradeable-instrument gap.",
-  "87": "Ch5 (p71): Fig 5.5 VIX 1990-2007; VIX 2 regimes (10-20 quiet / 20-40 high); vol-of-VIX ∝ level; more big up-moves; locally mean-reverting. Seekh: VIX REGIME STRUCTURE — engine's VIX-conditioned OVs ka theoretical base.",
-  "88": "Ch5 (p72): mean-reversion definitions — informal (self-fulfilling, useless); formal: negative autocorrelation (VIX daily −0.04, weekly −0.21, monthly −0.12); AR(1) form (5.1). Seekh: falsifiable definitions only — informal MR claims are truisms.",
-  "89": "Ch5 (p73): Fig 5.6-5.7 MR process vs VIX 1990 weekly; TRADER'S DEFINITION: mean-reverting = profitably tradeable by reversal-assuming methods. Seekh: definition-by-tradability — humara bake-bar spirit.",
-  "90": "Ch5 (p74): VIX Bollinger-band test: 62.2% wins, avg win 1.05 vs loss 0.93 (1990+); 'easy to price = hard to trade' (spot VIX untradeable); large IV moves often reverse. Seekh: reversal-edge in vol itself; instrument-reality check.",
-  "91": "Ch5 (p75): earnings-IV cycle: front-month IV rises into earnings, drops after (AAPL Fig 5.8); straddle-before-earnings test protocol (buy 10d before, sell day-before; normalize by spot). Seekh: EVENT-CYCLE IV PATTERN — ubiquitous.",
-  "92": "Ch5 (p76): 73-stock 2005-2010 results: 43% profitable, win/loss 1.70, skew +5.4, kurtosis 76.6. Seekh: low-WR/high-payoff structure — same shape as humara engine trades.",
-  "93": "Ch5 (p77-79): results equity-curve + interpretation; IV term-structure dynamics preview. (stride-read)",
-  "96": "Ch5 (p80): sticky-strike vs sticky-delta paradigms; backbone path (Fig 5.12); total delta = BSM delta + vega·dσ/dS (5.8). Seekh: DELTA MUST INCLUDE VOL-SENSITIVITY — dvega/dspot term.",
-  "97": "Ch5 (p81): backbone slope estimation via regression (inconclusive) vs market-behavior matching. Seekh: pragmatic parameter choice.",
-  "98": "Ch5 (p82): Fig 5.12 backbone; sticky-delta → delta adjustment needed. (stride)",
-  "99": "Ch5 (p83): SMILE REASONS: end-user put-buying, call overwriting, takeover-bid upside premium, market-maker hedging flow (self-fulfilling vol-level dependency), index-correlation effect (σ² = Σw²σ² + cross-ρ terms 5.9 — index smile > components), non-normal returns. Seekh: SMILE = FLOW+STRUCTURE, 6 causes; implied correlation embedded in index IV.",
-  "100": "Ch5 (p84): smile parameterization: scale all vols by ATM vol of month, plot by delta → curve REMARKABLY CONSTANT through time (Table 5.3 QQQQ: 10-delta put ≈1.44-1.47× ATM across 4 expiries). Seekh: ⭐ DELTA-SCALED SMILE STABILITY — cross-expiry smile comparison trick.",
-  "101": "Ch5 (p85): skewness/kurtosis definitions (5.10, 5.12); Var(skew)≈6/N, Var(kurt)≈24/N (5.11, 5.13) — moments NEED HUGE SAMPLES; Jarrow-Rudd price-expansion drawback. Seekh: moment-estimates noisy — kurtosis needs ~10x data for same precision as vol.",
-  "102": "Ch5 (p86): Corrado-Su Gram-Charlier: C = C_BSM + s3·Q3 + (k4−3)·Q4 (5.14) with Q3/Q4 formulas; 3 params (σ, implied skew, implied kurt) replace per-strike vols. Seekh: implied-moments framework — skew/kurt become tradeable quotes.",
-  "103": "Ch5 (p87): GME example fit (σ=0.508, s3=−0.701, k4=4.42); strengths: implied-skew/kurt records + cones; weakness: σ ≠ ATM vol. Seekh: moment-cones possible.",
-  "104": "Ch5 (p88): Corrado-Su quirks: skew ≠ curve slope; kurtosis-min of IV curve BELOW ATM, asymmetric (Figs 5.14-5.15); moments intertwined (Fig 5.16). Seekh: intuition-mapping pitfalls.",
-  "106": "Ch5 (p90): TERM-STRUCTURE OVERREACTION (Stein 1989, still true 2012): back-month IVs move MORE than rational-expectations predicts (constant 0.95 vs 0.85 theory); σl−⟨σ⟩ = ½(σs−⟨σ⟩+E[σ_future−⟨σ⟩]) (5.22-5.23); psychological component persists. Seekh: ⭐ TERM-STRUCTURE OVERREACTION = tradeable — back months overshoot; persistent 20+ yrs.",
-  "107": "Ch5 Summary (p91-92): ATM level = most important IV (level-shift dominates); IV mean-reverts; smile shape product-stable; Corrado-Su standardizes moments. Seekh: chapter-dharm.",
-  "108": "Ch6 (p93): hedging intro — 'any trade profitable if hedged correctly' is FALSE; edge lives ONLY in implied-vs-realized spread; hedging = risk-shaping not profit-source; zero-sum: confused participants = fuel. Seekh: HEDGING ≠ EDGE — dispersion of outcomes fools survivors.",
-  "109": "Ch6 (p94): continuous replication = infinite costs (math proof); bid/ask bounce → delta can never be flat (gamma vs spread); Table 6.1 hedge-frequency cost: weekly $9,791 → daily $9,220 → 5x-daily $7,952 (vs $10,000 perfect). Seekh: ⭐ HEDGE-FREQUENCY TAX quantified — ~2-20% of edge eaten by rebalancing granularity.",
-  "110": "Ch6 (p95): (continuation — discrete hedging methods preview). (stride)",
-  "150": "Ch8 (p137): general Kelly for continuous outcomes: maximize E[ln W]; condition (8.12) ∫g/(1+fg) = 0 — applies to ALL distributions, not just binary. Seekh: Kelly is general; binary forms are special cases.",
-  "151": "Ch8 (p138): small-edge approximation: f = μ/σ² (8.14) — need only expected return + variance; growth rate GR = (f−f²/2)·μ²/σ² (8.15), max at f=1, ZERO at f=2; symmetric around 1 → underestimate edge (bet less) is safer. Seekh: ⭐ f = edge/variance SIZING FORMULA; over-betting kills growth; asymmetric penalty favors under-estimate.",
-  "152": "Ch8 (p139): P(doubling before halving) formula (8.17) — full Kelly: only 2/3! Table 8.1: fraction 0.8→0.739, 0.6→0.834, 0.4→0.941, 0.2→0.998; fractional Kelly = no utility-justification but 2 practical reasons; half-Kelly ≈ averaging edge-estimate with zero-edge prior (poor man's Bayesian). Seekh: ⭐ FULL KELLY = 33% CHANCE OF HALVING — fractional Kelly is THE practical sizing; half-Kelly = humility about edge.",
-  "153": "Ch8 (p140): bankroll PDF evolution (Chapman 8.19); Figs 8.6-8.8: full-Kelly PDF peak < 1 (most paths below start!); half-Kelly shifts peak right; 2×Kelly → PDF pulled to zero. Seekh: FULL-KELLY MEDIAN PATH LOSES — growth-rate ≠ typical path.",
-  "154": "Ch8 (p141): Kelly debate roster — anti: Samuelson; pro: Thorpe, Shannon, D.E. Shaw, Bill Miller. Seekh: utility-dependence = the whole argument.",
-  "155": "Ch8 (p142): 2×Kelly figure; Kelly good points (asymptotic dominance, zero ruin-risk, myopic, fraction-tunable) + bad points begin. Seekh: myopia = practical usability test.",
-  "156": "Ch8 (p143): bad points — loss-then-win still behind; bets explode at high edge; probability-estimation crucial (overestimation = disaster); long-run dominance slow. TIME FOR KELLY TO DOMINATE (Browne 2000): 15%/30% stock vs 7% cash — 95% confidence of beating cash by 10% takes 157 YEARS; beating all-stock takes 10,286 years. Seekh: ⭐ LONG-RUN IS GEOLOGIC — Kelly dominance irrelevant at human timescales; practical sizing must respect drawdown, not asymptotics.",
-  "157": "Ch8 (p144): parameter mis-estimation (Medo et al): binary Kelly f=2p−1 (8.20); Bayesian posterior of p (8.21). Seekh: estimated-edge ≠ true-edge — size for the posterior, not the point-estimate.",
+  "1": {
+   "kya": "Cover: VOLATILITY TRADING. — (identification page)",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "2": {
+   "kya": "Wiley Trading series blurb",
+   "seekh": "book-series context, no engine content."
+  },
+  "3": {
+   "kya": "Title page (2nd ed, Euan Sinclair)",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "4": {
+   "kya": "Copyright/ISBN",
+   "seekh": "2013 edition — VIX-era data, 2008 crash in sample."
+  },
+  "5": {
+   "kya": "Dedication. ",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "6": {
+   "kya": "TOC p1: Ch1 Option Pricing / Ch2 Volatility Measurement / Ch3 Stylized Facts. Structure map",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "7": {
+   "kya": "TOC p2: Ch4 Forecasting / Ch5 IV Dynamics / Ch6 Hedging / Ch7 Distribution / Ch8 Money Mgmt. Structure map",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "8": {
+   "kya": "TOC p3: Ch9 Trade Evaluation / Ch10 Psychology / Ch11 Variance Premium / Ch12 VIX. Structure map",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "9": {
+   "kya": "TOC p4: Ch13 Leveraged ETFs / Ch14 Life Cycle / Ch15 Conclusion / Resources. Structure map",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "10": {
+   "kya": "Acknowledgments. ",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "11": {
+   "kya": "Intro-2nd-ed (i): vol-market changes; exchange-listed vol products",
+   "seekh": "process > rules — markets evolve, rules obsolete, principles durable."
+  },
+  "12": {
+   "kya": "Intro (ii): trading-philosophy — success = profits; tools need only be useful, not provable/true",
+   "seekh": "pragmatism-dharm (humara paper-forensic vs engine-net seekh ka bada-bhai)."
+  },
+  "13": {
+   "kya": "Intro (iii): 'no magic-rules list' — general principles only; edge, variance, appropriate size = 3 firm pillars",
+   "seekh": "3-pillar checklist har bake ke liye."
+  },
+  "14": {
+   "kya": "Intro (iv): intuition vs systematic; measurable = manageable",
+   "seekh": "jo measure nahi hota wo manage nahi hota — humara EXACT-baseline discipline ka justification."
+  },
+  "15": {
+   "kya": "Intro (v): BSM as trader-language; 'model blown-up-by-others = good model' (known weaknesses)",
+   "seekh": "apne engine ki known weaknesses document karo (bake-bar = usi ka operational form)."
+  },
+  "16": {
+   "kya": "Intro (vi): roadmap — vol clusters/mean-reversion/seasonality; forecast + range (cones); IV surface dynamics; hedging = risk-shaping",
+   "seekh": "point-estimate nahi, RANGE chahiye (vol cones)."
+  },
+  "17": {
+   "kya": "Intro (vii): Kelly/sizing chapter预告; traders under-appreciate sizing",
+   "seekh": "sizing ≠ afterthought — humara AdaptiveRiskManager + BAKE #50 echo yahan ka theory hai."
+  },
+  "18": {
+   "kya": "Intro (viii): trade-evaluation most-overlooked; psychology defensive+offensive; variance premium",
+   "seekh": "record-keeping = most important aspect (humara CHECKPOINT/JSON-staging discipline)."
+  },
+  "19": {
+   "kya": "Part-divider page. ",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "20": {
+   "kya": "Ch1-Option-Pricing (p1): trade needs model only for pre-expiry opinions; model = translation framework, not truth",
+   "seekh": "model comparison-across, not truth-claim."
+  },
+  "21": {
+   "kya": "Ch1 (p2): BSM good BECAUSE weaknesses known + results intuitively sensible. Delta-hedge = directional-risk offset, obvious before math",
+   "seekh": "weakness-awareness = model quality (not accuracy)."
+  },
+  "22": {
+   "kya": "Ch1 (p3): 6 option properties (monotonicity in S, bounds, theta<0, uncertainty>0, rates, dividends)",
+   "seekh": "sanity-properties checklist before any pricing trust."
+  },
+  "23": {
+   "kya": "Ch1 (p4): delta-hedged portfolio P&L decomposition: 0.5·Γ·(ΔS)² + θ − r(C−ΔS). Gamma = profit∝(move)², theta = cost, financing = lend",
+   "seekh": "CORE-FORMULA — hedged-option P&L; (ΔS)² magnitude central."
+  },
+  "24": {
+   "kya": "Ch1 (p5): (ΔS)² ≈ σ²S² on average; BSM-equation 0.5σ²S²Γ + θ − r(C−ΔS)=0; DRIFT HEDGEABLE AWAY, magnitude not",
+   "seekh": "drift-free edge = humara overnight-theta finding ka exact theory (exp284-era)."
+  },
+  "25": {
+   "kya": "Ch1 (p6): two uses of model: forecast-vol→price OR price→implied-vol; edge = σ² − σ²_implied",
+   "seekh": "implied-vs-realized spread = the trade."
+  },
+  "26": {
+   "kya": "Ch1 (p7): vega-P&L form: vega·(σ − σ_implied); linear in vol, realized as sum of hedges; gamma path-dependence",
+   "seekh": "vol-edge linear approx — path-dependence warning (Ch7预告)."
+  },
+  "27": {
+   "kya": "Ch1 (p8): assumptions-audit part 1: tradable underlying, dividends/storage, shorting-fees as fake-dividend",
+   "seekh": "costs must enter synthetic yield — engine cost-model honesty."
+  },
+  "28": {
+   "kya": "Ch1 (p9): assumptions-audit part 2: single constant rate, no taxes (value-to-YOU vs market), tradable-in-any-size (min-ticket → discrete hedging)",
+   "seekh": "discrete-hedging reality → Ch6."
+  },
+  "29": {
+   "kya": "Ch1 (p10): assumptions-audit part 3: vol NOT constant (vega inconsistency accepted), normal-returns false → smile; jumps unhedgeable → semi-static hedging",
+   "seekh": "smile = wrong-number-in-wrong-formula-right-price."
+  },
+  "30": {
+   "kya": "Ch1 (p11): BSM robust as pricing/translation tool, NOT risk control; tail risk ≠ Gaussian moments; never estimate risk from same model that priced it",
+   "seekh": "RISK-MODEL SEPARATION — huge; humara worstDD checks external to engine-optimism."
+  },
+  "31": {
+   "kya": "Ch1 Summary (p12): 4 properties — drift hedgeable, magnitude not, assumptions remembered, BSM=find-trades not risk-control",
+   "seekh": "4-line chapter-dharm."
+  },
+  "32": {
+   "kya": "Ch2-Volatility-Measurement (p13): estimators (close/close, Parkinson, Rogers/Satchell, Garman/Klass, Yang/Zhang); efficiency vs bias; cones; 'cheap/rich seldom good alone'",
+   "seekh": "estimator-choice matters; cheap-for-a-reason warning."
+  },
+  "33": {
+   "kya": "Ch2 (p14): vol measurement ≠ price measurement; instantaneous vol unobservable; 100+ forecasting refs (Poon 2005)",
+   "seekh": "estimator pluralism — no single truth."
+  },
+  "34": {
+   "kya": "Ch2 (p15): variance def 2.1a; dividend/split adjustment MUST (3% ex-div = 48% annualized artifact!); percentage-preserving backward adjustment factor (1−div/price)",
+   "seekh": "DATA-ADJUSTMENT TRAP — unadjusted series = fake vol (engine data hygiene)."
+  },
+  "35": {
+   "kya": "Ch2 (p16): set mean=0 (2.1b) — drift estimate too noisy, removing it increases accuracy; N/(N−1) unbiased variance (2.2); Excel VAR uses 1/(N−1) convention",
+   "seekh": "zero-mean return convention = standard."
+  },
+  "36": {
+   "kya": "Ch2 (p17): sqrt of variance biased LOW (Jensen); sample-std distribution (2.4) shifts right with N; b(N) correction factor (2.6)",
+   "seekh": "vol estimates systematically low at small N."
+  },
+  "37": {
+   "kya": "Ch2 (p18): TABLE 2.1 b(N): N=5→0.841, 10→0.923, 20→0.962, 50→0.985, 100→0.992, 200→0.996; estimator inefficient — var(s) formula (2.7), Fig 2.2 convergence",
+   "seekh": "20-day vol estimate ≈4% low before correction."
+  },
+  "38": {
+   "kya": "Ch2 (p19): b(N)² ≈ 1−3/2N; var(s) ≈ σ²/2N; confidence-interval table",
+   "seekh": "CI of vol ~σ/√(2N) — sampling error huge at small N (30d window ≈ 13% rel. error!)."
+  },
+  "39": {
+   "kya": "Ch2 (p20): typical-move translation: σ ≈ 19.896·mean|R| (2.11); avg move ≈ σS/20 (2.13)",
+   "seekh": "'daily move × 20 = annualized vol' quick rule — 1% daily ≈ 20% annual (NOT 16%)."
+  },
+  "40": {
+   "kya": "Ch2 (p21): Parkinson (2.14) — range-based, 5× efficient; biased LOW by discrete sampling (Table 2.3: N=5→0.55, N=200→0.92)",
+   "seekh": "range estimators underestimate (can't observe true extremes)."
+  },
+  "41": {
+   "kya": "Ch2 (p22): Parkinson bias-high misconception debunked (tradability irrelevant to estimation); Garman-Klass (2.15) — 8× efficient, worse bias (Table 2.4: N=5→0.38)",
+   "seekh": "efficiency ≠ unbiasedness; both need correction."
+  },
+  "42": {
+   "kya": "Ch2 (p23): real-data correlations between estimators ≈0.91-0.999 (Table 2.5b) — much higher than simulated; first-exit-time viewpoint intro ('how fast' vs 'how far')",
+   "seekh": "on real data estimators nearly agree — differences are regime-info, not noise."
+  },
+  "43": {
+   "kya": "Ch2 (p24): Fig 2.3 SPY corridor crossings; E[τ] = Δ²/σ² (2.18); σ = Δ/√E[τ] (2.19); Jensen bias note",
+   "seekh": "BARRIER-VOL formula — vol from crossing times."
+  },
+  "44": {
+   "kya": "Ch2 (p25): second-order bias correction (2.26): single-observation factor 0.8; Table 2.6 convergence (n=5→0.952, n=50→0.995)",
+   "seekh": "bias shrinks fast with n."
+  },
+  "45": {
+   "kya": "Ch2 (p26): Fig 2.4 barrier-method estimate dispersion (std 0.028) vs close-to-close (std 0.048) → barrier ≈1.7× efficient; natural for ONLINE estimation",
+   "seekh": "streaming vol-estimation pattern."
+  },
+  "46": {
+   "kya": "Ch2 (p27): estimator scorecards (good/bad) — close-close (well-understood, slow), Parkinson (separate info, GBM-only)",
+   "seekh": "estimator = information-choice."
+  },
+  "47": {
+   "kya": "Ch2 (p28): more scorecards — Garman-Klass (efficient, biased, no jumps), Yang-Zhang (drift+jumps, most efficient, degrades if jump-dominated), first-exit (online, HF-data). CONCLUSION: no single best; Parkinson/close-close ratio = intraday-range signal (ADR predictability)",
+   "seekh": "ESTIMATOR-SPREAD AS SIGNAL — e.g. Parkinson≫close-close = intraday-range-driven vol."
+  },
+  "48": {
+   "kya": "Ch2 (p29): HF-data benefits; Fig 2.6 two paths same OHLC — hidden path info; microstructure noise at ≤1min (bid-ask 0.1% ≈ 2% vol error at 15min)",
+   "seekh": "OHLC-blind to path; microstructure floor for sampling frequency."
+  },
+  "49": {
+   "kya": "Ch2 (p30): sampling 15-30min sweet spot; overnight-return handling — 3 methods; preferred: intraday-returns + variance-share adjustment (2.27 vs 2.28)",
+   "seekh": "OVERNIGHT = separate variance component."
+  },
+  "50": {
+   "kya": "Ch2 (p31): variance-share: US stocks ~85% intraday, indices ~90%, ADRs 60-70%; 250 half-hour bars = 20 days of calendar",
+   "seekh": "HF-data shrinks effective lookback — fresher estimate, less sampling error."
+  },
+  "51": {
+   "kya": "Ch2 (p32): Figs 2.7-2.9 intraday vol U-shape: peak at open, midday lull, close resurgence (MSFT/C/DNA); documented across asset classes",
+   "seekh": "INTRADAY-VOL U-SHAPE — engine bar/period selection relevant."
+  },
+  "52": {
+   "kya": "Ch2 (p33): microstructure caveats (bid-ask bounce); sampling frequency must match PURPOSE; low-frequency vol predicts high-frequency vol better than reverse (Corsi 2009)",
+   "seekh": "PURPOSE-DRIVEN frequency choice."
+  },
+  "53": {
+   "kya": "Ch2 Summary (p33-34): vol is average, art not formula; multi-estimator + balanced sample length",
+   "seekh": "2-line chapter-dharm."
+  },
+  "54": {
+   "kya": "Ch3 (p36): STYLIZED FACTS LIST: vol not constant (mean-reverts, clusters, long memory); large returns + aftershocks; vol-return negative asymmetric correlation (equities most); vol-volume positive; vol ~log-normal",
+   "seekh": "5-fact checklist — engine assumptions test-list."
+  },
+  "55": {
+   "kya": "Ch3 (p37): Fig 3.1 SPY 30d-vol 2000-2011; Mandelbrot quote (large→large, small→small); |R| and R² autocorrelated (Figs 3.2-3.3), returns NOT (Fig 3.4)",
+   "seekh": "VOL PREDICTABLE, DIRECTION NOT — core engine-philosophy confirmation."
+  },
+  "56": {
+   "kya": "Ch3 (p38): clustering cross-market; |R| more correlated than R²; long memory; 'tomorrow's vol = today's vol' rule-of-thumb remarkable vs price",
+   "seekh": "persistence = the free forecast."
+  },
+  "57": {
+   "kya": "Ch3 (p39): clustering stronger in bear markets, decays faster in crashes; mean-reversion via variance-ratio test (VIX: daily-vol 0.96, weekly 0.84, monthly 0.59!); changing mean problem (baseball analogy; Figs 3.5-3.6 VIX means differ by era)",
+   "seekh": "VOL-OF-VIX HUGE (96% annualized); mean is REGIME-DEPENDENT — static mean-reversion models dangerous."
+  },
+  "58": {
+   "kya": "Ch3 (p40): returns non-normal: skew + fat tails; S&P excess kurtosis 21.3 (1950-2011); 24 days < −5%, 17 days > +5%; 1987 −20.47% = 10⁻⁸8 probability under 20% vol normal",
+   "seekh": "tails dominate — risk models must be jump-aware."
+  },
+  "59": {
+   "kya": "Ch3 (p41): Fig 3.7 realized vs normal; Table 3.1 kurtosis across markets (Hang Seng 32.7, Gold 5.1, WTI 2.1); kurtosis mostly IN OVERNIGHT returns (Table 3.2: DJ 17.3 overnight vs 9.9 intraday; JNJ 119.4 vs 7.1)",
+   "seekh": "OVERNIGHT = TAIL-CARRIER — earnings/news at night; engine's overnight-avoidance validated."
+  },
+  "60": {
+   "kya": "Ch3 (p42): Table 3.2 full; least-overnight-affected = XOM/CVX (oil inventory during hours); leverage-effect intro (vol rises when price falls)",
+   "seekh": "event-timing determines tail location."
+  },
+  "61": {
+   "kya": "Ch3 (p43): leverage effect: Black 1976, Christie 1982; financial-leverage explanation plausible but insufficient (Figlewski-Wang); applies to invested assets, NOT currencies; asymmetry robust: SPY avg +0.889% vs −1.007% (neg 13% larger), 21/24 years",
+   "seekh": "DOWN-MOVES BIGGER — asymmetric stop/target sizing."
+  },
+  "62": {
+   "kya": "Ch3 (p44): vol-volume correlation: SPY 2011 range-vs-volume corr 0.85, |R|-vs-volume 0.68 (Figs 3.8-3.9); causality unclear but link solid",
+   "seekh": "VOLUME = VOL PROXY — filter usable."
+  },
+  "63": {
+   "kya": "Ch3 (p45): vol distribution right-skewed/log-normal (Fig 3.10); vol spends more time LOW; bull/bear medians: below-200DMA 21.6% vs above 12.1% (200d-MA regime split, robust)",
+   "seekh": "REGIME-CONDITIONED VOL — 200DMA separator = nearly 2× median vol."
+  },
+  "64": {
+   "kya": "Ch3 (p46): Figs 3.11-3.12 bull/bear vol distributions",
+   "seekh": "regime-split visual."
+  },
+  "65": {
+   "kya": "Ch3 Summary (p47): 6 facts — clusters, mean-reverts, fat tails, vol↑ when price↓, vol-volume correlated, log-normal",
+   "seekh": "chapter-dharm 6-liner."
+  },
+  "66": {
+   "kya": "Ch4 (p49): forecasting intro; why vol predictable when direction not — EMH argument applies to direction (self-destroying), vol less so; Fama 3 efficiency conditions",
+   "seekh": "EDGE-LOCATION THEORY — inefficiency hides where EMH enforcement is weak."
+  },
+  "67": {
+   "kya": "Ch4 (p50): Fama conditions audit for options: transaction costs ≠ 0 (hedging costly), information flow imperfect (INSIDER trading in equity options real + piggyback strategies), price-implication agreement slow (weeks to adjust)",
+   "seekh": "3 GAPS = 3 EDGE-SOURCES; insider-piggybacking documented."
+  },
+  "68": {
+   "kya": "Ch4 (p51): Fig 4.1 TRLG 30d-window vol jumps to 100% after one event",
+   "seekh": "single-event contamination of window forecasts."
+  },
+  "69": {
+   "kya": "Ch4 (p52): EWMA σ²_t = λσ²_{t−1} + (1−λ)r² (4.1), λ 0.9-0.99; verdict: 'simple but STUPID' — earnings jump decays exponentially but real events don't (no lesser earnings tomorrow); ignores mean-reversion + context",
+   "seekh": "EXPONENTIAL-DECAY DODGES THE QUESTION — decide outlier-by-outlier (event-aware exclusion > mechanical smoothing). Engine: our event/regime OVs > blind EWMA."
+  },
+  "70": {
+   "kya": "Ch4 (p53): GARCH(1,1): σ²_t = γV + αr² + βσ² (4.2), γ+α+β=1; EWMA = γ=0 special case; ω-form (4.4); long-run V = ω/(1−α−β) (4.5); GARCH(p,q) (4.6)",
+   "seekh": "mean-reversion term = the upgrade over EWMA."
+  },
+  "71": {
+   "kya": "Ch4 (p54): iteration → E[σ²_{t+τ}] = V + (α+β)^τ(σ²_t − V) (4.9); MSFT fit (ω=5.05e-6, α=0.053, β=0.884)",
+   "seekh": "decay-speed = α+β."
+  },
+  "72": {
+   "kya": "Ch4 (p55): Fig 4.2 GARCH term structure (exponential to long-run mean); GARCH CANNOT make humped term structures — 'option market does not believe in GARCH'",
+   "seekh": "model-shaped forecasts vs market-shaped reality — humps = info."
+  },
+  "73": {
+   "kya": "Ch4 (p56): MLE intro — cab-number + coin examples; likelihood ≠ probability (past vs future)",
+   "seekh": "MLE maximizes P(observed|params)."
+  },
+  "74": {
+   "kya": "Ch4 (p57): GARCH log-likelihood (4.15); FLAT likelihood problem → variance targeting (ω set from unconditional variance, fit α,β only); needs ≥1,000 points; daily = natural GARCH scale; normal-innovations GARCH may not capture fat tails; 330 GARCH variants compared (Hansen-Lunde 2005)",
+   "seekh": "FIT-STABILITY warning — flat likelihood = parameter uncertainty = regime risk."
+  },
+  "75": {
+   "kya": "Ch4 (p58): forecast ranges 11-35% — point forecast insufficient; VOLATILITY CONES (Burghart-Lane 1990): vol ranges by horizon (20/40/60/120/240d non-overlapping)",
+   "seekh": "CONE > POINT — trade the distribution."
+  },
+  "76": {
+   "kya": "Ch4 (p59): Fig 4.3 MSFT cone; overlapping-window bias correction (Hodges-Tompkins) m = 1/(1−h/n+h²/3n²) (4.16); Table 4.1 MSFT cone numbers (20d: max 46.5%/med 15.9%/min 6.2%; 240d: much tighter)",
+   "seekh": "OVERLAP-CORRECTION makes rolling cones honest."
+  },
+  "77": {
+   "kya": "Ch4 (p60): cones + CONTEXT: sell 35% IV because 90th-percentile-of-cone = sensible; sell because GARCH says 20% = less sensible; use index implied-realized spread as BENCHMARK for single-stock edge; cones irritating for market-makers (already short)",
+   "seekh": "PERCENTILE-TRADING plan + cross-sectional edge benchmark."
+  },
+  "78": {
+   "kya": "Ch4 (p61): fundamental vol forecasting — different info than time-series; better for relative + longer-dated; Sridharan 2012: market UNDERestimates vol for high-R&D, high-cashflow-vol, earnings-management firms; OVERestimates for large size, high ROA, high leverage (bond market understands leverage better than vol market)",
+   "seekh": "VOL-MARKET MISPRICING MAP by firm characteristics."
+  },
+  "79": {
+   "kya": "Ch4 (p62): VARIANCE PREMIUM: implied ≥ forecast almost always; reasons — insurance risk-premium, unhappened events, market-maker quote bias. Bakshi-Madan: spread tied to skew/kurtosis + risk aversion (4.18)",
+   "seekh": "premium is STRUCTURAL, not edge by itself."
+  },
+  "80": {
+   "kya": "Ch4 (p63): Table 4.2 SPY/EEM moments example → risk-aversion ~6.4; Table 4.3 VOL PREMIUM vs VIX: VIX<20 → 27.75%, 20-30 → 19.78%, 30-40 → 13.73%, 40-50 → 9.26%, VIX>50 → −11.52% (NEGATIVE!)",
+   "seekh": "⭐ CRITICAL — premium SHRINKS as VIX rises and FLIPS at panics; high-VIX = wrong place to sell vol, mean-reversion expectation dominates. Engine: BAKE#50 VIX-conditioning family confirms this axis."
+  },
+  "81": {
+   "kya": "Ch4 (p64): de-bias forecasts by subtracting usual spread (S&P proxy: VIX − 30d realized, avg 3.09 pts); look for OUT-OF-ORDINARY spreads only",
+   "seekh": "PREMIUM-ADJUSTED EDGE = spread − historical-average-spread."
+  },
+  "82": {
+   "kya": "Ch4 (p65): Fig 4.5 premium series; position traders should be selective — 'lions don't fight rhinos, wait for wounded antelope'. Summary: prediction unavoidable; use cones; check whole-market context; wait for clear+measurable+understandable edge",
+   "seekh": "SELECTIVITY = free option of position trading."
+  },
+  "83": {
+   "kya": "Ch5 (p67): IV surface intro (QQQQ Fig 5.1); traders care about MOVEMENTS not shapes; PCA approach",
+   "seekh": "dynamics > statics for vanilla trading."
+  },
+  "84": {
+   "kya": "Ch5 (p68): Figs 5.1-5.2 surface + strike structure; PCA refs (Derman-Kamal, Skiadopoulos, Alexander)",
+   "seekh": "dimension-reduction of surface moves."
+  },
+  "85": {
+   "kya": "Ch5 (p69): Alexander: LEVEL shift = 65-80% of vol variation, tilt 5-15%, curvature ~5% — LEVEL IS THE RISK FACTOR",
+   "seekh": "⭐ 80/20 OF VOL SURFACE — trade level first, smile seduction trap."
+  },
+  "86": {
+   "kya": "Ch5 (p70): VIX as broad IV measure; trade ATM level",
+   "seekh": "index-proxy vs tradeable-instrument gap."
+  },
+  "87": {
+   "kya": "Ch5 (p71): Fig 5.5 VIX 1990-2007; VIX 2 regimes (10-20 quiet / 20-40 high); vol-of-VIX ∝ level; more big up-moves; locally mean-reverting",
+   "seekh": "VIX REGIME STRUCTURE — engine's VIX-conditioned OVs ka theoretical base."
+  },
+  "88": {
+   "kya": "Ch5 (p72): mean-reversion definitions — informal (self-fulfilling, useless); formal: negative autocorrelation (VIX daily −0.04, weekly −0.21, monthly −0.12); AR(1) form (5.1)",
+   "seekh": "falsifiable definitions only — informal MR claims are truisms."
+  },
+  "89": {
+   "kya": "Ch5 (p73): Fig 5.6-5.7 MR process vs VIX 1990 weekly; TRADER'S DEFINITION: mean-reverting = profitably tradeable by reversal-assuming methods",
+   "seekh": "definition-by-tradability — humara bake-bar spirit."
+  },
+  "90": {
+   "kya": "Ch5 (p74): VIX Bollinger-band test: 62.2% wins, avg win 1.05 vs loss 0.93 (1990+); 'easy to price = hard to trade' (spot VIX untradeable); large IV moves often reverse",
+   "seekh": "reversal-edge in vol itself; instrument-reality check."
+  },
+  "91": {
+   "kya": "Ch5 (p75): earnings-IV cycle: front-month IV rises into earnings, drops after (AAPL Fig 5.8); straddle-before-earnings test protocol (buy 10d before, sell day-before; normalize by spot)",
+   "seekh": "EVENT-CYCLE IV PATTERN — ubiquitous."
+  },
+  "92": {
+   "kya": "Ch5 (p76): 73-stock 2005-2010 results: 43% profitable, win/loss 1.70, skew +5.4, kurtosis 76.6",
+   "seekh": "low-WR/high-payoff structure — same shape as humara engine trades."
+  },
+  "93": {
+   "kya": "Ch5 (p77-79): results equity-curve + interpretation; IV term-structure dynamics preview. (stride-read)",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "96": {
+   "kya": "Ch5 (p80): sticky-strike vs sticky-delta paradigms; backbone path (Fig 5.12); total delta = BSM delta + vega·dσ/dS (5.8)",
+   "seekh": "DELTA MUST INCLUDE VOL-SENSITIVITY — dvega/dspot term."
+  },
+  "97": {
+   "kya": "Ch5 (p81): backbone slope estimation via regression (inconclusive) vs market-behavior matching",
+   "seekh": "pragmatic parameter choice."
+  },
+  "98": {
+   "kya": "Ch5 (p82): Fig 5.12 backbone; sticky-delta → delta adjustment needed. (stride)",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "99": {
+   "kya": "Ch5 (p83): SMILE REASONS: end-user put-buying, call overwriting, takeover-bid upside premium, market-maker hedging flow (self-fulfilling vol-level dependency), index-correlation effect (σ² = Σw²σ² + cross-ρ terms 5.9 — index smile > components), non-normal returns",
+   "seekh": "SMILE = FLOW+STRUCTURE, 6 causes; implied correlation embedded in index IV."
+  },
+  "100": {
+   "kya": "Ch5 (p84): smile parameterization: scale all vols by ATM vol of month, plot by delta → curve REMARKABLY CONSTANT through time (Table 5.3 QQQQ: 10-delta put ≈1.44-1.47× ATM across 4 expiries)",
+   "seekh": "⭐ DELTA-SCALED SMILE STABILITY — cross-expiry smile comparison trick."
+  },
+  "101": {
+   "kya": "Ch5 (p85): skewness/kurtosis definitions (5.10, 5.12); Var(skew)≈6/N, Var(kurt)≈24/N (5.11, 5.13) — moments NEED HUGE SAMPLES; Jarrow-Rudd price-expansion drawback",
+   "seekh": "moment-estimates noisy — kurtosis needs ~10x data for same precision as vol."
+  },
+  "102": {
+   "kya": "Ch5 (p86): Corrado-Su Gram-Charlier: C = C_BSM + s3·Q3 + (k4−3)·Q4 (5.14) with Q3/Q4 formulas; 3 params (σ, implied skew, implied kurt) replace per-strike vols",
+   "seekh": "implied-moments framework — skew/kurt become tradeable quotes."
+  },
+  "103": {
+   "kya": "Ch5 (p87): GME example fit (σ=0.508, s3=−0.701, k4=4.42); strengths: implied-skew/kurt records + cones; weakness: σ ≠ ATM vol",
+   "seekh": "moment-cones possible."
+  },
+  "104": {
+   "kya": "Ch5 (p88): Corrado-Su quirks: skew ≠ curve slope; kurtosis-min of IV curve BELOW ATM, asymmetric (Figs 5.14-5.15); moments intertwined (Fig 5.16)",
+   "seekh": "intuition-mapping pitfalls."
+  },
+  "106": {
+   "kya": "Ch5 (p90): TERM-STRUCTURE OVERREACTION (Stein 1989, still true 2012): back-month IVs move MORE than rational-expectations predicts (constant 0.95 vs 0.85 theory); σl−⟨σ⟩ = ½(σs−⟨σ⟩+E[σ_future−⟨σ⟩]) (5.22-5.23); psychological component persists",
+   "seekh": "⭐ TERM-STRUCTURE OVERREACTION = tradeable — back months overshoot; persistent 20+ yrs."
+  },
+  "107": {
+   "kya": "Ch5 Summary (p91-92): ATM level = most important IV (level-shift dominates); IV mean-reverts; smile shape product-stable; Corrado-Su standardizes moments",
+   "seekh": "chapter-dharm."
+  },
+  "108": {
+   "kya": "Ch6 (p93): hedging intro — 'any trade profitable if hedged correctly' is FALSE; edge lives ONLY in implied-vs-realized spread; hedging = risk-shaping not profit-source; zero-sum: confused participants = fuel",
+   "seekh": "HEDGING ≠ EDGE — dispersion of outcomes fools survivors."
+  },
+  "109": {
+   "kya": "Ch6 (p94): continuous replication = infinite costs (math proof); bid/ask bounce → delta can never be flat (gamma vs spread); Table 6.1 hedge-frequency cost: weekly $9,791 → daily $9,220 → 5x-daily $7,952 (vs $10,000 perfect)",
+   "seekh": "⭐ HEDGE-FREQUENCY TAX quantified — ~2-20% of edge eaten by rebalancing granularity."
+  },
+  "110": {
+   "kya": "Ch6 (p95): (continuation — discrete hedging methods preview). (stride)",
+   "seekh": "(early-format entry; full text in kya)"
+  },
+  "150": {
+   "kya": "Ch8 (p137): general Kelly for continuous outcomes: maximize E[ln W]; condition (8.12) ∫g/(1+fg) = 0 — applies to ALL distributions, not just binary",
+   "seekh": "Kelly is general; binary forms are special cases."
+  },
+  "151": {
+   "kya": "Ch8 (p138): small-edge approximation: f = μ/σ² (8.14) — need only expected return + variance; growth rate GR = (f−f²/2)·μ²/σ² (8.15), max at f=1, ZERO at f=2; symmetric around 1 → underestimate edge (bet less) is safer",
+   "seekh": "⭐ f = edge/variance SIZING FORMULA; over-betting kills growth; asymmetric penalty favors under-estimate."
+  },
+  "152": {
+   "kya": "Ch8 (p139): P(doubling before halving) formula (8.17) — full Kelly: only 2/3! Table 8.1: fraction 0.8→0.739, 0.6→0.834, 0.4→0.941, 0.2→0.998; fractional Kelly = no utility-justification but 2 practical reasons; half-Kelly ≈ averaging edge-estimate with zero-edge prior (poor man's Bayesian)",
+   "seekh": "⭐ FULL KELLY = 33% CHANCE OF HALVING — fractional Kelly is THE practical sizing; half-Kelly = humility about edge."
+  },
+  "153": {
+   "kya": "Ch8 (p140): bankroll PDF evolution (Chapman 8.19); Figs 8.6-8.8: full-Kelly PDF peak < 1 (most paths below start!); half-Kelly shifts peak right; 2×Kelly → PDF pulled to zero",
+   "seekh": "FULL-KELLY MEDIAN PATH LOSES — growth-rate ≠ typical path."
+  },
+  "154": {
+   "kya": "Ch8 (p141): Kelly debate roster — anti: Samuelson; pro: Thorpe, Shannon, D.E. Shaw, Bill Miller",
+   "seekh": "utility-dependence = the whole argument."
+  },
+  "155": {
+   "kya": "Ch8 (p142): 2×Kelly figure; Kelly good points (asymptotic dominance, zero ruin-risk, myopic, fraction-tunable) + bad points begin",
+   "seekh": "myopia = practical usability test."
+  },
+  "156": {
+   "kya": "Ch8 (p143): bad points — loss-then-win still behind; bets explode at high edge; probability-estimation crucial (overestimation = disaster); long-run dominance slow. TIME FOR KELLY TO DOMINATE (Browne 2000): 15%/30% stock vs 7% cash — 95% confidence of beating cash by 10% takes 157 YEARS; beating all-stock takes 10,286 years",
+   "seekh": "⭐ LONG-RUN IS GEOLOGIC — Kelly dominance irrelevant at human timescales; practical sizing must respect drawdown, not asymptotics."
+  },
+  "157": {
+   "kya": "Ch8 (p144): parameter mis-estimation (Medo et al): binary Kelly f=2p−1 (8.20); Bayesian posterior of p (8.21)",
+   "seekh": "estimated-edge ≠ true-edge — size for the posterior, not the point-estimate."
+  },
   "111": {
    "kya": "Hedging rebalancing triggers: underlying moves should form basis for rebalancing; choose % vs $ vs technical level vs std-dev calibration. Utility-based methods intro: certainty equivalent, risk-aversion definition.",
    "seekh": "Rebalance trigger should be move-magnitude based, not time based; calibration choice (% vs $ vs vol) is itself a parameter."
