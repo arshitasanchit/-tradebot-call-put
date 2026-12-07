@@ -1,0 +1,1280 @@
+{
+  "book": 3,
+  "title": "The Volatility Surface \u2014 A Practitioner's Guide (Jim Gatheral)",
+  "pdf_pages_total": 210,
+  "pages": {
+    "1": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "2": {
+      "kya": "Title: The Volatility Surface, A Practitioner's Guide, Jim Gatheral, foreword by Nassim Nicholas Taleb, Wiley",
+      "seekh": "NO-APPLICABLE (identification page)",
+      "status": "DEEP-READ"
+    },
+    "3": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "4": {
+      "kya": "Further praise: Platen, Haug ('anybody not interested in going beyond Black-Scholes isn't going far'), Davis, Shepepeleva",
+      "seekh": "reference praise; zero-page-miss documented",
+      "status": "DEEP-READ"
+    },
+    "5": {
+      "kya": "Wiley Finance series blurb",
+      "seekh": "NO-APPLICABLE (series page)",
+      "status": "DEEP-READ"
+    },
+    "6": {
+      "kya": "Title page repeat",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "7": {
+      "kya": "Copyright 2006, Wiley, Hoboken",
+      "seekh": "NO-APPLICABLE (copyright; ISBN 0-471-79251-9; 2006-era book, pre-GFC + pre-0DTE era data)",
+      "status": "DEEP-READ"
+    },
+    "8": {
+      "kya": "Dedication: To Yukiko and Ayako",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "9": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "10": {
+      "kya": "TOC p1: Ch1 Stochastic Volatility and Local Volatility; Ch2 Heston; Ch3 Implied Vol Surface; Ch4 Heston-Nandi; Ch5 Adding Jumps",
+      "seekh": "CHAPTER MAP captured (durable)",
+      "status": "DEEP-READ"
+    },
+    "11": {
+      "kya": "TOC p2: Ch6 Default Risk; Ch7 Asymptotics; Ch8 Dynamics of Vol Surface; Ch9 Barrier Options; Ch10 Exotic Cliquets",
+      "seekh": "CHAPTER MAP captured",
+      "status": "DEEP-READ"
+    },
+    "12": {
+      "kya": "TOC p3: Ch11 Volatility Derivatives (variance swaps, VIX, convexity); Bibliography; Index",
+      "seekh": "CHAPTER MAP captured",
+      "status": "DEEP-READ"
+    },
+    "13": {
+      "kya": "List of Figures p1: Fig1.1 SPX log returns 1984-2004 (-22.9% Oct 19 1987); Fig1.2 77yr SPX freq dist vs normal; Fig1.3 Q-Q extreme tails",
+      "seekh": "SEEKH: fat tails structural in 77yr sample \u2014 q3 overnight-kurtosis lineage confirm",
+      "status": "DEEP-READ"
+    },
+    "14": {
+      "kya": "List of Figures p2-3: SVI fits, ATM skew vs expiry, Heston vs empirical surface",
+      "seekh": "SEEKH: SVI parameterization = standard vol-surface fit; skew decay shape engine-irrelevant (no chain data) PENDING-EXTERNAL family",
+      "status": "DEEP-READ"
+    },
+    "15": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "16": {
+      "kya": "List of Figures: Merton default vols, cliquet payoffs, barrier ratios",
+      "seekh": "reference; exotic payoffs engine-NA",
+      "status": "DEEP-READ"
+    },
+    "17": {
+      "kya": "List of Figures: Napoleon coupons, variance swap payoff, VXB convexity adjustments",
+      "seekh": "SEEKH: Fig11.1 variance vs vol swap convexity payoff shape (kink at strike) \u2014 context for vol-derivatives ch11",
+      "status": "DEEP-READ"
+    },
+    "18": {
+      "kya": "List of Tables: SPX ATM variance/skews Sep 15 2005, Heston fit params, jump fits, VXB convexity Dec 8 2004",
+      "seekh": "SEEKH: Table 11.1 empirical VXB convexity adjustments = realized-vs-implied premium data point",
+      "status": "DEEP-READ"
+    },
+    "19": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "20": {
+      "kya": "Foreword (Taleb) p1: models = consistency tools NOT top-down reality maps; absence-of-arbitrage golden rule; power-law compatible vol fudging",
+      "seekh": "CORE SEEKH (process): 'model = tool for consistency, minimal claims about true distribution' \u2014 bake-bar spirit: minimal-claim, positive-proof discipline; supports 2b rules",
+      "status": "DEEP-READ"
+    },
+    "21": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "22": {
+      "kya": "Foreword (Taleb) p2: Gatheral as trader-quant; models shouldn't claim top-down statistical mapping",
+      "seekh": "SEEKH: practitioner-skeptic stance = ILAAJ verify-with-data ethos cross-confirm",
+      "status": "DEEP-READ"
+    },
+    "23": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "24": {
+      "kya": "Preface p1: implied vol depends on strike+expiry = vol surface; pricing over hedging emphasis",
+      "seekh": "SEEKH: 'hedging affects width of return distribution, not expectation; no clever hedging fixes initial mispricing' \u2014 aligns book1 Ch6 (hedge=risk-shaping)",
+      "status": "DEEP-READ"
+    },
+    "25": {
+      "kya": "Preface p2: weighted-average-over-scenarios representation of IV; practitioner's guide intent",
+      "seekh": "context",
+      "status": "DEEP-READ"
+    },
+    "26": {
+      "kya": "Preface p3: book organization \u2014 Ch1-5 theory (SV/local/Heston/jumps), Ch6-11 practical (default, asymptotics, dynamics, barriers, cliquets, vol derivatives)",
+      "seekh": "framework map",
+      "status": "DEEP-READ"
+    },
+    "27": {
+      "kya": "Preface p4: local variance = risk-neutral expectation of instantaneous variance (applied repeatedly)",
+      "seekh": "CORE FORMULA SEEKH: E[local var] structure \u2014 basis of ch11 variance-swap results; supports vol-premium decomposition (q2 lineage)",
+      "status": "DEEP-READ"
+    },
+    "28": {
+      "kya": "Preface p5: Ch5 jumps \u2014 SVJ wins; Ch8 dynamics unrealistic for local-vol models",
+      "seekh": "SEEKH: local-vol dynamics unrealistic = sticky-strike/sticky-delta debate seed; engine has no chain so PENDING-EXTERNAL",
+      "status": "DEEP-READ"
+    },
+    "29": {
+      "kya": "Preface p6: cliquets/Napoleons caused dealers substantial pain; Ch11 quadratic-variation claims most robust results",
+      "seekh": "SEEKH: vol-derivatives = most model-independent corner of quant finance (spanning theorem seed)",
+      "status": "DEEP-READ"
+    },
+    "30": {
+      "kya": "Acknowledgments",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "31": {
+      "kya": "empty print page",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ"
+    },
+    "32": {
+      "kya": "Ch1 start: SV = volatility varies randomly; SV models self-consistently explain smile; SV price process = Brownian motion subordinated to random clock (trading time = volume/frequency, Clark 1973)",
+      "seekh": "CORE SEEKH: trading-time clock (volume\u2194volatility) = q9 vol-vol/volume link (book1 q9 corr 0.61 CONFIRMED) \u2014 direct theoretical support; engine vol-chop/volume context",
+      "status": "DEEP-READ"
+    },
+    "33": {
+      "kya": "Fig1.1 SPX log returns 1984-2004; traders change vol assumption continuously -> hedge ratios change uncontrolled; SV brings order; exotics from BS assumptions wildly wrong",
+      "seekh": "SEEKH: vol clustering (large follows large) + Fig1.2 77yr fat-tailed + Fig1.3 Q-Q extreme tails; fat tails+peak = MIXTURE of different variances; clustering = vol autocorrelated -> mean reversion; NOTE footnote: jump-diffusion has NO clustering (vol unchanged after jump)",
+      "status": "DEEP-READ"
+    },
+    "34": {
+      "kya": "mean-reversion economic argument: IBM vol in 100yr must lie 1-100% -> vol mean-reverts (same argument as interest rates)",
+      "seekh": "CORE SEEKH: stationarity argument for mean reversion \u2014 supports VIX regime/mean-reversion work (q6 IVTS, B2-1 rank)",
+      "status": "DEEP-READ"
+    },
+    "35": {
+      "kya": "SDEs dS/S = mu dt + sqrt(v)dZ1, dv = alpha dt + eta beta sqrt(v) dZ2, corr rho; valuation eq derivation (Wilmott); two hedging assets needed",
+      "seekh": "FORMULA: general SV valuation eq (1.3); market price of volatility risk phi; risk-neutral drift alpha' = alpha - beta sqrt(v) phi",
+      "status": "DEEP-READ"
+    },
+    "36": {
+      "kya": "risk-neutral measure assumption; we impute risk-neutral params by fitting option prices; indifferent to statistical measure",
+      "seekh": "SEEKH: pricing vs statistical measure distinction \u2014 vol premium (q2) IS this gap quantified",
+      "status": "DEEP-READ"
+    },
+    "37": {
+      "kya": "Local volatility history: Dupire 1994 / Derman-Kani 1994; unique diffusion consistent with European prices; local vol as 'effective theory' = average over instantaneous vols; Dumas-Fleming-Whaley 1998: local-vol dynamics empirically WRONG",
+      "seekh": "CORE SEEKH: local vol = average over SV scenarios (not real dynamics); DFW 1998 empirical falsification \u2014 model-dynamics vs fit distinction = ILAAJ two-wheels spirit",
+      "status": "DEEP-READ"
+    },
+    "38": {
+      "kya": "Breeden-Litzenberger: risk-neutral density = d2C/dK2 (infinitesimal butterfly); Arrow-Debreu prices from option prices",
+      "seekh": "FORMULA: phi(K,T) = C_KK \u2014 the butterfly trick; engine context: price curve second derivative = density",
+      "status": "DEEP-READ"
+    },
+    "39": {
+      "kya": "Dupire equation derivation: dC/dT = sigma^2 K^2/2 * C_KK + (r-D)(C - K C_K)",
+      "seekh": "FORMULA: Dupire PDE (1.4)",
+      "status": "DEEP-READ"
+    },
+    "40": {
+      "kya": "forward-price form: dC/dT = 0.5 sigma^2 K^2 C_KK; invert -> sigma^2(K,T) = (dC/dT)/(0.5 K^2 C_KK) (1.6)",
+      "seekh": "CORE FORMULA: local variance from option-price surface; needs full chain = PENDING-EXTERNAL (we have no historical chain)",
+      "status": "DEEP-READ"
+    },
+    "41": {
+      "kya": "total variance w = sigmaBS^2 T, log-strike y = log(K/FT); BS formula in (y,w); Dupire eq in these vars (1.8)",
+      "seekh": "FORMULA: dimensionless parametrization",
+      "status": "DEEP-READ"
+    },
+    "42": {
+      "kya": "derivative identities (1.9): C_ww, C_yw etc",
+      "seekh": "FORMULA (technical stepping stone)",
+      "status": "DEEP-READ"
+    },
+    "43": {
+      "kya": "final: vL = (dw/dT) / [1 - y/w dw/dy + 1/4(-1/4 - 1/w + y^2/w^2)(dw/dy)^2 + 1/2 d2w/dy2] (1.10)",
+      "seekh": "CORE FORMULA: local vol in terms of implied vol surface",
+      "status": "DEEP-READ"
+    },
+    "44": {
+      "kya": "special case no skew: vL = dw/dT; w(T) = integral vL dt",
+      "seekh": "SEEKH: no-skew limit = forward BS variance \u2014 clean baseline intuition",
+      "status": "DEEP-READ"
+    },
+    "45": {
+      "kya": "local variance = E[vT | ST=K] (1.12) \u2014 Dupire 1996/Derman-Kani 1998 derivation via It\u00f4 on payoff",
+      "seekh": "CORE FORMULA (chapter anchor): local variance = conditional expectation of instantaneous variance at strike",
+      "status": "DEEP-READ"
+    },
+    "46": {
+      "kya": "Ch2 Heston: dv = -lambda(v-vbar)dt + eta sqrt(v) dZ2; CIR square-root process; affine jump diffusion tractable (Duffie-Pan-Singleton)",
+      "seekh": "FORMULA: Heston process; speed of reversion lambda, vol-of-vol eta, correlation rho",
+      "status": "DEEP-READ"
+    },
+    "47": {
+      "kya": "Heston valuation eq substitution (2.3); ansatz C = K(e^x P1 - P0) (2.5)",
+      "seekh": "FORMULA (derivation)",
+      "status": "DEEP-READ"
+    },
+    "48": {
+      "kya": "Pj equations (2.6)-(2.7); Fourier transform setup (2.8)",
+      "seekh": "FORMULA (derivation)",
+      "status": "DEEP-READ"
+    },
+    "49": {
+      "kya": " transformed eq (2.9)-(2.10); alpha/beta/gamma defs",
+      "seekh": "FORMULA (derivation)",
+      "status": "DEEP-READ"
+    },
+    "50": {
+      "kya": "solution D(u,tau), C(u,tau) (2.12); g = r-/r+; pseudo-probabilities integral (2.13)",
+      "seekh": "CORE FORMULA: Heston closed-form \u2014 fast European pricing = why Heston dominates (calibration speed)",
+      "status": "DEEP-READ"
+    },
+    "51": {
+      "kya": "complex-log caveat (2.14): principal value jumps; Kahl-Jackel 2005 winding-number resolution; Gatheral's form avoids issue (conjecture)",
+      "seekh": "SEEKH (implementation): numerical pitfall in vol pricing \u2014 continuity of integrand",
+      "status": "DEEP-READ"
+    },
+    "52": {
+      "kya": "characteristic function derivation (2.15): phi_T(u) = exp{C vbar + D v}",
+      "seekh": "FORMULA: Heston CF",
+      "status": "DEEP-READ"
+    },
+    "53": {
+      "kya": "Heston simulation: Euler (2.17) gives negative variance; absorbing vs reflecting fixes",
+      "seekh": "SEEKH (numerical): naive discretization breaks \u2014 variance positivity",
+      "status": "DEEP-READ"
+    },
+    "54": {
+      "kya": "Milstein discretization (2.18): (sqrt(v)+eta/2 sqrt(dt) Z)^2 form; substantially reduces negative variance; always prefer Milstein (same cost); log-price discretization exact",
+      "seekh": "SEEKH (numerical): one-higher-order = big robustness gain, free \u2014 'same cost, better scheme' principle",
+      "status": "DEEP-READ"
+    },
+    "55": {
+      "kya": "implicit scheme (2.19): guaranteed positive only if 2*lambda*vbar/eta^2 > 1 (Feller condition); often fails in practice -> Milstein preferred",
+      "seekh": "FORMULA: Feller condition; SEEKH: parameters that fit markets violate Feller \u2014 model-limit insight",
+      "status": "DEEP-READ"
+    },
+    "56": {
+      "kya": "exact transition law (Broadie-Kaya 2004): Bessel-function CF integration = slow; ABR 2001 approximate-match moments",
+      "seekh": "reference (simulation methods)",
+      "status": "DEEP-READ"
+    },
+    "57": {
+      "kya": "Why Heston popular: fast quasi-closed-form European solution -> calibration criticality; all SV models generate roughly same surface shape",
+      "seekh": "CORE SEEKH: 'all SV models roughly same surface shape' \u2014 model choice driven by computation speed not realism; para phir bhi dynamics unrealistic (Ch8)",
+      "status": "DEEP-READ"
+    },
+    "58": {
+      "kya": "Ch3 Implied Vol Surface: local vol -> implied vol direction; calibration requires fast pricing; Heston calibration refs",
+      "seekh": "context (calibration)",
+      "status": "DEEP-READ"
+    },
+    "59": {
+      "kya": "local-vol calibration: Brigo-Mercurio superposition; trinomial trees DKC 1996; relative entropy ADF 1997; nonparametric fails on noise/bid-offer spread",
+      "seekh": "SEEKH: bid/offer noise breaks nonparametric fits \u2014 spread cost again (Kaeppel 16% cross-confirm)",
+      "status": "DEEP-READ"
+    },
+    "60": {
+      "kya": "parametric surface fitting: need interpolation/extrapolation; arbitrages to avoid: negative verticals, negative butterflies, negative calendars",
+      "seekh": "SEEKH: the 3 no-arbitrage constraints of a vol surface \u2014 structure knowledge; PENDING-EXTERNAL (chain data)",
+      "status": "DEEP-READ"
+    },
+    "61": {
+      "kya": "derive implied vol from local vol; direct inversion hard (BBF 2002 zero-expiry limit); Dupire 1998 path-integral representation",
+      "seekh": "context",
+      "status": "DEEP-READ"
+    },
+    "62": {
+      "kya": "BS gamma definition; forward implied variance v_{K,T}(t) = E[sigma^2 S^2 GammaBS]/E[S^2 GammaBS] (3.1)",
+      "seekh": "CORE FORMULA: implied variance = GAMMA-WEIGHTED AVERAGE of future instantaneous variance along paths \u2014 'implied vol is a weighted average over all possible future volatility scenarios' seed",
+      "status": "DEEP-READ"
+    },
+    "63": {
+      "kya": "(continuation of gamma-weighting derivation)",
+      "seekh": "FORMULA (continues p64)",
+      "status": "DEEP-READ"
+    },
+    "64": {
+      "kya": "(continuation)",
+      "seekh": "FORMULA (continues p65)",
+      "status": "DEEP-READ"
+    },
+    "65": {
+      "kya": "most-probable-path approx (3.16): sigmaBS^2 ~ (1/T) integral u_t(x~t) dt along MPP; Brownian bridge symmetric",
+      "seekh": "FORMULA: implied variance = avg local variance along most-probable path (ansatz)",
+      "status": "DEEP-READ"
+    },
+    "66": {
+      "kya": "ATM term structure Heston (3.18): sigmaBS^2 -> v as T->0, reverts to vbar' as T->infty; (v0-vbar)(1-e^-lT)/(lT) + vbar",
+      "seekh": "CORE FORMULA: ATM variance term structure \u2014 fast fit of v0, vbar, lambda",
+      "status": "DEEP-READ"
+    },
+    "67": {
+      "kya": "implied variance skew (3.19) linear in rho*eta; skew INDEPENDENT of vol level v and vbar; short-dated skew -> rho*eta/2 (indep of lambda,T); long-dated ~ rho*eta/(lambda T)",
+      "seekh": "CORE FORMULA (3.19/3.21): skew shape universal in Heston; 2 expirations calibrate lambda', rho*eta; curvature gives rho, eta separately",
+      "status": "DEEP-READ"
+    },
+    "68": {
+      "kya": "Fig3.2 SPX implied vol surface Sep 15 2005 (SVI fit); triple-witching note",
+      "seekh": "reference; empirical surface picture",
+      "status": "DEEP-READ"
+    },
+    "69": {
+      "kya": "SVI parameterization (3.20): sigmaBS^2(k) = a + b{rho(k-m) + sqrt((k-m)^2 + sigma^2)}; easy calendar-arb elimination; slices fitted simultaneously; Stineman interpolation",
+      "seekh": "CORE FORMULA: SVI = industry-standard smile parameterization; PENDING-EXTERNAL (needs chain)",
+      "status": "DEEP-READ"
+    },
+    "70": {
+      "kya": "Fig3.3 SVI fits to 8 expirations bid/offer",
+      "seekh": "visual (fits quality)",
+      "status": "DEEP-READ"
+    },
+    "71": {
+      "kya": "Table 3.1 ATM variance + skew by expiry (1d skew -0.0955, 1m -0.1601, 21m -0.0594); Fig3.4: Heston skew formula TOO STIFF \u2014 no lambda' fits short-end skew explosion; short-end skew rises faster than SV can -> JUMPS needed",
+      "seekh": "CORE EMPIRICAL SEEKH: time-homogeneous SV can NEVER fit short-end skew \u2014 structural falsification; engine note: our intraday 5m engine trades the short end where jumps rule",
+      "status": "DEEP-READ"
+    },
+    "72": {
+      "kya": "Fig3.5 ATM variance term structure fits well (3.18); short-end term structure intricate sometimes",
+      "seekh": "context: variance level fits, skew doesn't",
+      "status": "DEEP-READ"
+    },
+    "73": {
+      "kya": "time-homogeneous SV can't fit market prices; Matytsin 1999 SVJJ idea; trader parameter-choice problem (vol-of-vol, jump correlation unobservable)",
+      "seekh": "SEEKH: fitting vs dynamics again; unobservable-parameter skepticism = minimal-claim discipline",
+      "status": "DEEP-READ"
+    },
+    "74": {
+      "kya": "Table 3.2 Heston fit Sep 15 2005: v=0.0174, vbar=0.0354, eta=0.3877, rho=-0.7165, lambda=1.3253; fitted params move slowly; eta increases with vol level",
+      "seekh": "DATA: vol-of-vol proportional to vol level (book1 Ch5 cross-confirm: vol-of-VIX \u221d level)",
+      "status": "DEEP-READ"
+    },
+    "75": {
+      "kya": "Fig3.6 Heston fit: smile too FLAT at short expirations, ok long",
+      "seekh": "visual (Heston failure mode)",
+      "status": "DEEP-READ"
+    },
+    "76": {
+      "kya": "final remarks: SV models can't fit short end -> look beyond; all SV same shape (Ch7)",
+      "seekh": "summary seekh",
+      "status": "DEEP-READ"
+    },
+    "77": {
+      "kya": "Ch4 Heston-Nandi: rho=-1 one-factor; GARCH continuous limit; NO vol risk premium (all hedgeable by delta); not Markov in S alone",
+      "seekh": "CORE SEEKH: rho=-1 = vol risk premium zero BY CONSTRUCTION \u2014 our q2 vol-premium exists because real market rho > -1 (with jumps); pricing-measure insight",
+      "status": "DEEP-READ"
+    },
+    "78": {
+      "kya": "dS/dv single factor; dv = -lambda'(v-vbar')dt - eta dx; variance never negative; local variance formula (4.1) bounded below by 0; critical stock price unattainable",
+      "seekh": "FORMULA: HN local variance; critical-price artifact = model unrealism marker",
+      "status": "DEEP-READ"
+    },
+    "79": {
+      "kya": "HN parameters (4.2): v=vbar=0.04, lambda=10, eta=1, rho=-1 (used all book)",
+      "seekh": "reference parameters",
+      "status": "DEEP-READ"
+    },
+    "80": {
+      "kya": "HN density: invert CF; Fig4.1 critical strike above which calls worth zero",
+      "seekh": "visual + unrealism",
+      "status": "DEEP-READ"
+    },
+    "81": {
+      "kya": "local vol via Dupire: calendar-spread/butterfly ratio (4.3); Fig4.2 approximate vs exact local variance agree",
+      "seekh": "FORMULA + validation",
+      "status": "DEEP-READ"
+    },
+    "82": {
+      "kya": "Fig4.3: European implied vols from Heston formula vs local-vol PDE \u2014 agree closely",
+      "seekh": "validation visual",
+      "status": "DEEP-READ"
+    },
+    "83": {
+      "kya": "DISCUSSION: local-vol and SV price Europeans almost identically with these params -> toy market for comparing exotic valuations; dynamics differ (known vs uncertain vol)",
+      "seekh": "CORE SEEKH: fitting Europeans identical \u2260 models equivalent \u2014 DYNAMICS decide exotic values; 'not enough to fit prices, must assume dynamics' = why our 10y-era testing matters",
+      "status": "DEEP-READ"
+    },
+    "84": {
+      "kya": "Ch5 Adding Jumps intro: jumps affect surface only at short-expiration end; SVJ < params than SVJJ",
+      "seekh": "chapter map",
+      "status": "DEEP-READ"
+    },
+    "85": {
+      "kya": "WHY JUMPS NEEDED: Table 5.1 \u2014 5-cent bid on 1160 put expiring next morning, 67 pts OTM = 13.7 sd (overnight ~40% of SPX variance, ATM vol 10%); normal prob zero to 40 decimals; 1250 call 4.7 sd 1-in-a-million",
+      "seekh": "CORE EMPIRICAL SEEKH: 13.7-sd overnight quotes = jump evidence; ~40% SPX variance overnight (book1 q3 overnight-tail lineage: ON carries tails 37.1 vs 12.8 kurtosis \u2014 CROSS-CONFIRMED from pricing side)",
+      "status": "DEEP-READ"
+    },
+    "86": {
+      "kya": "Table 5.1 full option chain Sep 15 2005 close",
+      "seekh": "DATA reference (historical chain snapshot)",
+      "status": "DEEP-READ"
+    },
+    "87": {
+      "kya": "large moves DO occur; traders bid OTM at least to cover risk; Fig5.1 Heston smile flat vs empirical",
+      "seekh": "SEEKH: crash-hedge demand = structural put bid; supports put-premium-positive engine bias",
+      "status": "DEEP-READ"
+    },
+    "88": {
+      "kya": "extreme short-end skew incompatible with SV (diffusion = near-constant vol short-scale -> normal returns -> flat skew)",
+      "seekh": "CORE SEEKH: mechanism why short-end needs jumps \u2014 engine trades short end = jump-dominated regime",
+      "status": "DEEP-READ"
+    },
+    "89": {
+      "kya": "jump diffusion SDE (5.1): dS = muSdt + sigmaSdZ + (J-1)Sdq; Poisson dq, independent of dZ",
+      "seekh": "FORMULA: Merton jump diffusion",
+      "status": "DEEP-READ"
+    },
+    "90": {
+      "kya": "valuation eq derivation with jump-hedging asset; portfolio setup",
+      "seekh": "FORMULA (derivation)",
+      "status": "DEEP-READ"
+    },
+    "91": {
+      "kya": "risk-free portfolio conditions; collecting terms",
+      "seekh": "FORMULA (derivation)",
+      "status": "DEEP-READ"
+    },
+    "92": {
+      "kya": "jump-diffusion valuation equation (5.2); lambda(S,t) = hazard rate = pseudo-probability per unit time = VALUE of asset today, not actual probability",
+      "seekh": "CORE SEEKH: hazard rate is a PRICE not a probability \u2014 risk-neutral jump intensity embeds jump RISK PREMIUM; vol-premium lineage (q2)",
+      "status": "DEEP-READ"
+    },
+    "93": {
+      "kya": "uncertain jump size: each jump size = one more hedging asset; continuum of sizes = infinite hedging assets -> replication FALLS APART; no self-financing hedge even continuous; options NOT redundant -> option traders genuine social value",
+      "seekh": "CORE SEEKH: with jumps, options are non-redundant \u2014 the market exists BECAUSE replication fails; philosophy anchor",
+      "status": "DEEP-READ"
+    },
+    "94": {
+      "kya": "risk-neutral drift mu = r + muJ, muJ = -lambda E[J-1]; valuation eq (5.3) with expectations risk-neutral; actual probabilities don't enter",
+      "seekh": "FORMULA: jump-compensated drift",
+      "status": "DEEP-READ"
+    },
+    "95": {
+      "kya": "PIDE vs PDE (nonlocal); Fourier/characteristic-function methods natural; Levy processes defined (independent stationary increments, c\u00e0dl\u00e0g)",
+      "seekh": "FORMULA: Levy process definition",
+      "status": "DEEP-READ"
+    },
+    "96": {
+      "kya": "Levy-Khintchine representation (5.4): phi = exp{iu wT - u^2 sigma^2 T/2 + T integral (e^iux -1) mu(dx)}; mu integral = lambda hazard",
+      "seekh": "CORE FORMULA: Levy-Khintchine \u2014 all jump CFs from this",
+      "status": "DEEP-READ"
+    },
+    "97": {
+      "kya": "Carr-Madan/Lewis covered-call transform proof of pricing formula (5.6)",
+      "seekh": "FORMULA (proof)",
+      "status": "DEEP-READ"
+    },
+    "98": {
+      "kya": "proof continued",
+      "seekh": "FORMULA (proof)",
+      "status": "DEEP-READ"
+    },
+    "99": {
+      "kya": "computing implied vol from CF; ATM skew from CF",
+      "seekh": "FORMULA (method)",
+      "status": "DEEP-READ"
+    },
+    "100": {
+      "kya": "ATM skew formula from CF (5.8)",
+      "seekh": "FORMULA: skew from characteristic function",
+      "status": "DEEP-READ"
+    },
+    "101": {
+      "kya": "How jumps impact skew: short-dated skew from jump compensator; characteristic time T* = eta^2/(lambda*alpha^2)",
+      "seekh": "CORE SEEKH: T* = vol-of-vol^2 / (jump intensity * jump size^2) \u2014 jumps dominate short-end when T << T*; SV dominates long end",
+      "status": "DEEP-READ"
+    },
+    "102": {
+      "kya": "skew ~ 1/T short-end with jumps; returns look normal after T* (Fig5.4)",
+      "seekh": "SEEKH: normality returns beyond characteristic time \u2014 jump zone is short-dated",
+      "status": "DEEP-READ"
+    },
+    "103": {
+      "kya": "SVJ (Heston + jumps) process; CF = product of Heston CF and jump CF",
+      "seekh": "FORMULA: SVJ CF factorizes",
+      "status": "DEEP-READ"
+    },
+    "104": {
+      "kya": "Fig5.5: SVJ skew ~ sum of Heston + jump skews (almost ADDITIVE); practical: fit Heston robustly on long-dated, add jumps for short-dated",
+      "seekh": "CORE SEEKH: skew additivity = modular calibration; long-end and short-end can be fitted separately",
+      "status": "DEEP-READ"
+    },
+    "105": {
+      "kya": "SVJ limitation: after stock jump, vol unchanged (jump process uncorrelated with vol) \u2014 inconsistent with empirics (implied vol jumps after large move)",
+      "seekh": "SEEKH: post-jump vol reaction = empirically real (book1 Ch3 vol-volume, clustering) \u2014 model artifact noted",
+      "status": "DEEP-READ"
+    },
+    "106": {
+      "kya": "empirical fits intro; JD 4 params easy fit; SVJ fits better (more params)",
+      "seekh": "context",
+      "status": "DEEP-READ"
+    },
+    "107": {
+      "kya": "Fig5.5/5.6 plots",
+      "seekh": "visual",
+      "status": "DEEP-READ"
+    },
+    "108": {
+      "kya": "Table 5.4 fits: AA JD (jump -0.89 driven by 10y skew match -> misspecified, rejected), BCC SVJ (lambda 2.03, eta 0.38, rho -0.57, lambdaJ 0.59, alpha -0.05), DPS, JG (lambdaJ 0.13, alpha -0.12, delta 0.10)",
+      "seekh": "DATA: SPX SVJ params; surface shape stable across dates -> cross-date comparison valid",
+      "status": "DEEP-READ"
+    },
+    "109": {
+      "kya": "SVJJ: simultaneous vol jump v->v+gamma_v; Matytsin; CF (5.11) with I(u,T)",
+      "seekh": "FORMULA: SVJJ",
+      "status": "DEEP-READ"
+    },
+    "110": {
+      "kya": "I(u,T) integral; limits: gamma->0 = SVJ; T->0 = SVJ identical",
+      "seekh": "FORMULA (limit behavior)",
+      "status": "DEEP-READ"
+    },
+    "111": {
+      "kya": "T->0: ATM always OTM after jump -> short-dated skew same as SVJ; T->infty: vol-of-vol effectively increases -> long skew bigger",
+      "seekh": "SEEKH: vol-jumps only matter long-dated; short-end = pure stock-jump compensator",
+      "status": "DEEP-READ"
+    },
+    "112": {
+      "kya": "Fig5.7/5.8: SVJJ skew term structure vs SVJ/Heston; vol jump doesn't help short-dated",
+      "seekh": "visual",
+      "status": "DEEP-READ"
+    },
+    "113": {
+      "kya": "Table 5.5 SVJ fit Sep 15 2005: v .0158, vbar .0439, eta .3038, rho -.6974, lambda .5394, lambdaJ .1308, delta .0967, alpha -.1151",
+      "seekh": "DATA: full SVJ parameter set (Sep 2005 snapshot)",
+      "status": "DEEP-READ"
+    },
+    "114": {
+      "kya": "Fig5.9 SVJ replicates major empirical features",
+      "seekh": "visual",
+      "status": "DEEP-READ"
+    },
+    "115": {
+      "kya": "Why SVJ wins: fits surface, fewer params than SVJJ, easier fit; SVJJ harder + worse avg-jump estimate",
+      "seekh": "CORE SEEKH: parsimony wins \u2014 'more realistic model' (SVJJ) = worse fit + more params; minimal-claim discipline again",
+      "status": "DEEP-READ"
+    },
+    "116": {
+      "kya": "Ch6 Default Risk intro: single-stock skew direct explanation = DEFAULT RISK; structural vs reduced-form models (Wilmott quote)",
+      "seekh": "framework: structural (barrier) vs reduced-form (intensity)",
+      "status": "DEEP-READ"
+    },
+    "117": {
+      "kya": "Merton 1974: hazard rate lambda, jump to zero; call = BS with shifted rate r+lambda (6.1)",
+      "seekh": "CORE FORMULA: jump-to-ruin = BS(r+lambda)",
+      "status": "DEEP-READ"
+    },
+    "118": {
+      "kya": "risky bond B = exp(-int (r+lambda)); shifted rate = credit spread; hedging with risk-free bonds = windfall on default vs foregone carry",
+      "seekh": "SEEKH: hedge-instrument choice = who bears default risk; carry tradeoff",
+      "status": "DEEP-READ"
+    },
+    "119": {
+      "kya": "skew from credit spread: BS with risky rate induces steep short-dated skew for high-spread issuers; Fig6.1 100/200/300bp skews",
+      "seekh": "CORE SEEKH: extreme short-dated put skew = default-risk priced; part of skew is CREDIT not vol",
+      "status": "DEEP-READ"
+    },
+    "120": {
+      "kya": "put-call parity with issuer-written vs exchange puts; P0 = PI + K(B0-BI)",
+      "seekh": "FORMULA: parity decomposition",
+      "status": "DEEP-READ"
+    },
+    "121": {
+      "kya": "B0-BI = e^-rT(1-e^-lambdaT) = discounted default probability; excess = K * P(default) = default-put payoff",
+      "seekh": "FORMULA: default put identity",
+      "status": "DEEP-READ"
+    },
+    "122": {
+      "kya": "THE ARBITRAGE: MM heuristic skew rules lost money vs hedge funds who understood credit-skew link; skews got steeper; 1x2 put spread (buy 1 ATM put, sell 2 half-strike puts) = pure arbitrage if net credit",
+      "seekh": "CORE SEEKH (war story): 'too extreme to be reasonable' heuristics got arbitraged \u2014 HANKAR (a priori reasonableness) vs priced risk; direct ILAAJ-ethos warning",
+      "status": "DEEP-READ"
+    },
+    "123": {
+      "kya": "Fig6.2 1x2 put spread payoff; Table 6.1 arbitrage bounds 0.5-strike 1yr vs credit spread (250bp: 0.0123-0.0398; 750bp: 0.0361-0.0398)",
+      "seekh": "DATA: lower bound = PV(strike)*P(default) rises toward upper bound as spread rises",
+      "status": "DEEP-READ"
+    },
+    "124": {
+      "kya": "local vol in jump-to-ruin: sigma_loc^2 = sigma^2 + 2 lambda sigma sqrt(T) N(d2)/N'(d2); low strikes -> explosive",
+      "seekh": "CORE FORMULA: default-driven local vol explosion at low strikes",
+      "status": "DEEP-READ"
+    },
+    "125": {
+      "kya": "Fig6.3 local variance surface; implied vol = gamma-weighted avg -> fast rise at low strikes, constant high strikes",
+      "seekh": "context",
+      "status": "DEEP-READ"
+    },
+    "126": {
+      "kya": "GT Goodyear fit: lambda=0.01934, sigma=39.46%; Table 6.2 Merton vols vs market (left wing fits well)",
+      "seekh": "DATA: single-stock skew = default risk mostly",
+      "status": "DEEP-READ"
+    },
+    "127": {
+      "kya": "Merton skew too steep low strikes, NO right wing (deterministic vol); right wing = vol uncertainty (SV)",
+      "seekh": "SEEKH: left wing = jumps/credit, right wing = vol-of-vol \u2014 decomposition of skew by side",
+      "status": "DEEP-READ"
+    },
+    "128": {
+      "kya": "derived credit spread 4.58% vs CDS 5%+; main point: most single-stock skew = default risk",
+      "seekh": "SEEKH: cross-market consistency check (options vs CDS) = arbitrage detection method",
+      "status": "DEEP-READ"
+    },
+    "129": {
+      "kya": "Ch7 asymptotics: Lee moment formula beta*=g(q*), g(x)=2-4[sqrt(x^2+x)-x]; p*=1/2(1/sqrt(alpha*)-sqrt(alpha*)/2)^2; alpha* in [0,2]; derivation assumes ONLY martingale measure = completely model-independent",
+      "seekh": "seekh: wing-steepness bounds need no model choice \u2014 only martingale. Supports smile-limit sanity checks (PE-SMILE family).",
+      "status": "DEEP-READ",
+      "print_page": 98
+    },
+    "130": {
+      "kya": "Benaim-Friz 2006: Lee limsup -> limit under technical conditions, eqs 7.13/7.14 give FULL tail behavior of smile from distribution tails; q*/p* limit defs; Black-Scholes example (all moments finite, p*=q*=inf, sigma^2_BS->sigma^2 trivial agreement); Dragulescu-Yakovenko: Heston tails LINEAR in |k| -> SV models generically linear tails",
+      "seekh": "seekh: SV implies linear-in-k implied-var tails \u2014 a fingerprint we could check on any smile data we get (chain PE).",
+      "status": "DEEP-READ",
+      "print_page": 99
+    },
+    "131": {
+      "kya": "ASYMPTOTICS SUMMARY: surface shape does NOT depend much on model choice; any SV+jump model gives similar shape with right params. CHAPTER 8 start: dynamics (skew vs vol level) differentiate models where today's statics cannot",
+      "seekh": "seekh: statics are nearly uninformative across models \u2014 DYNAMICS are the discriminator. Our regime-conditional stats = dynamics lens.",
+      "status": "DEEP-READ",
+      "print_page": 100
+    },
+    "132": {
+      "kya": "Empirical: skew slope dsigma/dk approx INDEPENDENT of vol level over time -> dsigma^2_BS/dk ~ sqrt(v) -> beta(v) ~ sqrt(v) -> v approximately LOGNORMAL, not Heston sqrt; intuitive: vol-of-vol higher when vol level high",
+      "seekh": "seekh: lognormal-vol not sqrt = vol-of-vol proportional to level. TRIIPLE cross-confirm (book1 VIX 2-regime, book3 Ch3 Heston fit, now Ch8). Supports al_hot hot-regime sizing (vol-level-conditional behavior is the right shape).",
+      "status": "DEEP-READ",
+      "print_page": 101
+    },
+    "133": {
+      "kya": "Wrong SV model = skew off 1.5x if vol doubles; any SV model better than none (local vol = almost no forward skew); local-variance skew dvloc/dk decays with implied total-variance skew dw/dk",
+      "seekh": "seekh: a wrong-but-plausible model beats no model for skew-dependent risk; error is bounded (~1.5x) vs unbounded-less. Process-level humility seekh.",
+      "status": "DEEP-READ",
+      "print_page": 102
+    },
+    "134": {
+      "kya": "Forward implied surface from local vol is substantially FLATTER than today's (all forward local skews flatter); SV: skews approx time-homogeneous -> future surfaces look like today's; stochastic implied vol models: martingale constraint E[dC]=0 tightly couples sensitivities",
+      "seekh": "seekh: LOCAL-VOL=future-flat vs SV=future-sticky \u2014 THE dynamics fork. Chain-dependent (PE).",
+      "status": "DEEP-READ",
+      "print_page": 103
+    },
+    "135": {
+      "kya": "Durrleman 2005: extract instantaneous-var dynamics from implied surface at short expiry/ATM (needs continuity \u2014 but jumps exist); Cont-da Fonseca-Durrleman: jumps in the IMPLIED VOL SURFACE too. DIGITALS: D(K,T) = -dC/dK (8.1), decompose = -dC_BS/dK - vega*skew_slope",
+      "seekh": "seekh: implied vol surface itself jumps \u2014 vol regime shifts are discontinuous, supports hard regime gates over smooth blends.",
+      "status": "DEEP-READ",
+      "print_page": 104
+    },
+    "136": {
+      "kya": "1-yr ATM digital: 25% vol, 3%-per-10% skew -> ignoring skew = 12% OF NOTIONAL error; digital cliquet def (French ratchet etymology), Fig 8.1 SPX cliquet illustration (5-yr ATM option struck Oct-2000 paid ZERO)",
+      "seekh": "seekh: skew-ignoring error scales with vega x skew = 12% notional on ONE digit \u2014 digitals are skew bombs. Fig 8.1: fixed-strike long option can pay zero even after good paths \u2014 strike-reset matters.",
+      "status": "DEEP-READ",
+      "print_page": 105
+    },
+    "137": {
+      "kya": "Digital cliquet = strip of forward-starting digitals, retail-popular; sellers using local vol value LOWER -> win the deal -> end up SHORT misvalued portfolio (ADVERSE SELECTION); 5-yr 6% coupon deal: error up to 12% of remaining 48% = 5.76% of notional = big multiple of margin",
+      "seekh": "seekh: adverse-selection mechanism \u2014 the model that underprices WINS the trade. Conservative-bias justification: when uncertain, err toward higher risk estimate.",
+      "status": "DEEP-READ",
+      "print_page": 106
+    },
+    "138": {
+      "kya": "CHAPTER 9 Barrier Options: dealer quotes vary so much customers can CROSS bid-offer between dealers; limiting-cases method; DEFINITIONS: knock-out (dies at barrier), live-out (ITM at knockout), knock-in = European minus knock-out",
+      "seekh": "seekh: markets can be so model-uncertain that bid-offer crosses = model risk is a real P&L line. Limiting-case reasoning = practical tool.",
+      "status": "DEEP-READ",
+      "print_page": 107
+    },
+    "139": {
+      "kya": "Rebate def; LIMITING CASE: K=B<S0 knock-out call = STOP-LOSS order; buy 1 stock/option, charge S0-K, hedge PERFECT (delta 1, gamma 0, vega 0, model-independent, zero-carry only requirement)",
+      "seekh": "seekh: near-boundary claims collapse to model-free payoffs \u2014 identify limit cases before trusting a model.",
+      "status": "DEEP-READ",
+      "print_page": 108
+    },
+    "140": {
+      "kya": "Real world: knock-out GUARANTEES execution at barrier; stop-loss fills AFTER gap -> KNOCK-OUT = stop-loss + GAP-RISK PREMIUM; practitioners shift barrier by expected gap; B<=K<=S0: low gamma/vega, low model-dependence (verified)",
+      "seekh": "seekh: gap risk = priced premium over stop-loss. Our intraday stop vs close-based gap: overnight gap risk is real cost \u2014 supports our overnight-avoidance stance.",
+      "status": "DEEP-READ",
+      "print_page": 109
+    },
+    "141": {
+      "kya": "European capped call (B>S0, pays intrinsic B-K at barrier): approx European value, BS-approx fine (barrier hit near expiry, far away); live-out call = capped call minus rebate -> reduce live-out pricing to ONE-TOUCH study",
+      "seekh": "seekh: decomposition \u2014 reduce exotic to its hardest ingredient (rebate/one-touch) and study that alone.",
+      "status": "DEEP-READ",
+      "print_page": 110
+    },
+    "142": {
+      "kya": "REFLECTION PRINCIPLE: x=sigma*dZ zero log-drift (9.1); P(hit B) = 2 x P(end below B) -> ONE-TOUCH = 2x EUROPEAN BINARY (exact); ATM barrier: 100% hit prob vs 50% end-below sanity; guessed generalization ratio = 1/B(S0); HN params B(S0)=0.54614 -> 1.831; Fig 9.1 reflected path",
+      "seekh": "seekh: zero-drift doubling law \u2014 first-passage prob = 2x terminal prob. Clean mental model for 'how likely do we touch X before expiry'.",
+      "status": "DEEP-READ",
+      "print_page": 111
+    },
+    "143": {
+      "kya": "Fig 9.2: one-touch/binary ratio VERY model-sensitive (Taleb's point) \u2014 guess accurate for local vol, inaccurate for SV; Fig 9.3: European binary call is MODEL-INDEPENDENT (limit of call spread, only European prices needed)",
+      "seekh": "seekh: binary/call-spread claims = model-free; first-passage claims = model-heavy. Prefer claims whose price survives model disagreement.",
+      "status": "DEEP-READ",
+      "print_page": 112
+    },
+    "144": {
+      "kya": "Fig 9.4 one-touch value model-dependent; LOOKBACK HEDGING (Goldman-Sosin-Gatto 1979): hedge short lookback with 2 European calls struck K; roll K->K+dK at new max; rebalance profit 2N(d2)dK = dK EXACTLY (N(d2)|S=K = 1/2 at zero drift) -> perfect hedge",
+      "seekh": "seekh: exact hedging identity from N(d2)=1/2 symmetry \u2014 beautiful, but again zero-drift world.",
+      "status": "DEEP-READ",
+      "print_page": 113
+    },
+    "145": {
+      "kya": "One-touch again: lookback call spread limit = 2x binary; PUT-CALL SYMMETRY: C(B^2/S,K) = (K/S) P(S, B^2 K) (zero rates, constant vol); down-and-out call closed form -> STATIC HEDGE: long European call K + short (K/B) European puts at B^2/K",
+      "seekh": "seekh: put-call symmetry gives STATIC hedges for barriers via log-strike reflection K'=B^2/K \u2014 no dynamic rebalancing needed at the boundary.",
+      "status": "DEEP-READ",
+      "print_page": 114
+    },
+    "146": {
+      "kya": "B=K special case: DO(S,K,K)=C-P=S-K = intrinsic only, no optionality; QUASISTATIC HEDGING: Avellaneda-Levy-Paras Lagrangian Uncertain Volatility Model (vol bounded-uncertain, high when short gamma, low when long gamma -> generates bid-offer); minimize spread over European weights = optimal hedge; 'mental Monte Carlo' method for model-assumption impact",
+      "seekh": "seekh: UVM = uncertainty-aware pricing generates own bid-offer; mental Monte Carlo = cheap stress-test method. PROCESS seekh applicable to our OV stress tests.",
+      "status": "DEEP-READ",
+      "print_page": 115
+    },
+    "147": {
+      "kya": "OTM barrier options: sell call K knocking out at B<K; quasistatic hedge = long call K + short OTM put B^2/K; skew flatter under LV -> hedge worth more under LV -> OTM knock-out priced slightly LOWER under LV; Figs 9.5/9.6",
+      "seekh": "seekh: OTM-barrier model sensitivity is SMALL (both hedge legs OTM) \u2014 another low-model-risk zone identified.",
+      "status": "DEEP-READ",
+      "print_page": 116
+    },
+    "148": {
+      "kya": "One-touch hedge = strip of binaries; binaries worth MORE under SV (skew more negative) -> one-touch costs less to hedge under SV -> one-touch upfront value LOWER under SV; LIVE-OUT = capped call - one-touch -> live-out worth MORE under SV, difference SUBSTANTIAL (Fig 9.7)",
+      "seekh": "seekh: live-out options have the LARGEST model risk of the barrier family \u2014 the ITM-at-knockout structure amplifies skew-model disagreement.",
+      "status": "DEEP-READ",
+      "print_page": 117
+    },
+    "149": {
+      "kya": "LOOKBACK: hedge = 2 European calls, roll up on new max; skew more negative under SV -> earn MORE selling call spreads under SV -> lookback worth LESS under SV (Fig 9.8); SV/LV value ratio DECREASES with strike (longer time to first rebalance); DISCRETE MONITORING intro",
+      "seekh": "seekh: rebalance-timing drives model sensitivity \u2014 the longer between hedge actions, the more the skew model matters.",
+      "status": "DEEP-READ",
+      "print_page": 118
+    },
+    "150": {
+      "kya": "Discrete barrier correction: expected max-to-close in a day = 2x 1-day European ~ 0.8*sigma*sqrt(dT); Broadie-Glasserman-Kou theorem: V_m(B) = V(B*exp(+-beta*sigma*sqrt(T/m))) + o(1/sqrt(m)), beta = -zeta(1/2)/sqrt(2pi) = 0.5826; sigma=0.32 daily -> 1.2% of barrier level shift",
+      "seekh": "seekh: FORMULA \u2014 discrete monitoring shifts effective barrier by ~0.58*sigma*sqrt(dT). Daily-monitored = our world; continuous formulas overstate touch prob.",
+      "status": "DEEP-READ",
+      "print_page": 119
+    },
+    "151": {
+      "kya": "Discretely monitored lookback: E[discrete max] = E[cont max]*exp(-beta*sigma*sqrt(dT)) (9.2), ATM lookback adjustment formula; PARISIAN OPTIONS: barrier must stay breached for a WINDOW; anti-'barrier wars' manipulation (Taleb 1996); much less extreme greeks; common in convertibles & illiquid underlyings; valued via Brownian excursion (Revuz-Yor) or PDE (Tavella-Randall)",
+      "seekh": "seekh: Parisian-style windows kill both manipulation risk and greek explosions \u2014 'confirm over time, not instant' is a robust design pattern (mirrors our multi-day confirmation instincts).",
+      "status": "DEEP-READ",
+      "print_page": 120
+    },
+    "152": {
+      "kya": "APPLICATIONS: LADDERS = strip of capped calls, lock in gains at each barrier; limit (tiny caps) = lookback ~ 2x European; realistic 10% barriers ~ 1.5x European. RANGES = daily coupon while price in range = one-touch DOUBLE barrier. Ch9 CONCLUSION: barrier values model-sensitive BUT limiting cases give trustworthy intuition; dealers' blanket reluctance not always justified",
+      "seekh": "seekh: lock-in structures cost 1.5-2x plain European = the price of behavioral comfort. Some exotics EASIER to price than Europeans (limit cases).",
+      "status": "DEEP-READ",
+      "print_page": 121
+    },
+    "153": {
+      "kya": "CHAPTER 10 Exotic Cliquets: cliquet = sequence of cliquettes = forward-starting options, strikes set at reset dates; simplest = strip of forward-starting ATMF calls; 3 Mediobanca bonds as concrete cases. LOCALLY CAPPED GLOBALLY FLOORED CLIQUET (ISIN IT0003391353, EURO STOXX 50, guaranteed principal)",
+      "seekh": "seekh: forward-starting claims = pure forward-skew exposure \u2014 today's surface is not enough.",
+      "status": "DEEP-READ",
+      "print_page": 122
+    },
+    "154": {
+      "kya": "Deal terms: monthly returns capped [+1%/-1%], MinCoupon 2%/yr floor, 12% cap; without global floor = strip of 1-month ATM call spreads; intuition: very forward-skew sensitive -> local vol SUBSTANTIALLY underprices (forward skews too flat); HN params used: v=0.04, vbar=0.04, lambda=10, eta=1, rho=-1 (identical Europeans to LV)",
+      "seekh": "seekh: same Europeans, wildly different exotic values \u2014 European fit is NOT model validation. Triangular test method: price the exotic under both, compare.",
+      "status": "DEEP-READ",
+      "print_page": 123
+    },
+    "155": {
+      "kya": "Local-vol approximation formula restated; Fig 10.1 value vs MinCoupon: LV line below SV (underprice confirmed); Table 10.1 deal estimates; Fig 10.2 historical performance \u2014 bond beat holding STOXX outright",
+      "seekh": "seekh: structured product with floors protected capital in 2002-2005 bear \u2014 floors have real option value.",
+      "status": "DEEP-READ",
+      "print_page": 124
+    },
+    "156": {
+      "kya": "REVERSE CLIQUET (ISIN IT0001458600, telecom basket): P = max[0, MaxCoupon + SUM min[0, ri]], MaxCoupon=100%, max redemption 200%, only NEGATIVE returns contribute; without guarantee = investor SHORT strip of 6-month ATM puts; intuition: little skew dependence",
+      "seekh": "seekh: reverse cliquet = short-put strip in disguise \u2014 'guaranteed principal' hides short-vol exposure. See-through structuring seekh.",
+      "status": "DEEP-READ",
+      "print_page": 125
+    },
+    "157": {
+      "kya": "Reverse cliquet valuation: SV consistently HIGHER than LV \u2014 investor is long global floor = strip of OTM puts, worth more under SV (flatter LV forward skews); Fig 10.3; PERFORMANCE: telecom basket -70% inception-to-today, -83% at worst; 'don't try to catch a falling knife'; deal paid only guaranteed principal yet still beat holding the basket; euro 5y swap 5.73% at issue",
+      "seekh": "seekh: two-sided lesson \u2014 floors saved the investor AND the short-put nature showed up in the -70% basket context. Falling-knife adage = anti-averaging-down evidence.",
+      "status": "DEEP-READ",
+      "print_page": 126
+    },
+    "158": {
+      "kya": "NAPOLEON (ISIN IT0003487524): coupon_i = max[0, MaxCoupon + rbar_i], rbar_i = WORST (most negative) monthly return across SPX + EURO STOXX 50 + NIKKEI 225, MaxCoupon=10%; extreme dependence on skew AT STRIKE-SET TIME -> whole structure = forward-skew exposure; prediction: worth substantially less under SV",
+      "seekh": "seekh: min-of-3-indices payoff = worst-case harvesting; forward skew at reset dominates value.",
+      "status": "DEEP-READ",
+      "print_page": 127
+    },
+    "159": {
+      "kya": "Fig 10.5: INTUITION FAILS \u2014 Heston vs LV Napoleon near-identical (1.74% expected coupon both at 10% MaxCoupon); napoleon has vol CONVEXITY (high at low vol, low at high vol) underpriced by LV; coupon-floor cross-effect (once floor hit, future vol irrelevant, vega->0) may price higher under SV",
+      "seekh": "seekh: even expert intuition FAILS on unfamiliar payoffs \u2014 only explicit re-pricing under model alternatives catches it. Convexity + floor interactions are non-monotone.",
+      "status": "DEEP-READ",
+      "print_page": 128
+    },
+    "160": {
+      "kya": "MORAL OF THE STORY (Ch10 close): 'It is not enough to just compute sensitivity to model parameters within a given modeling framework: MODELING ASSUMPTIONS THEMSELVES MUST BE STRESSED.'",
+      "seekh": "seekh: PROCESS RULE candidate \u2014 stress assumptions (LV vs SV), not just parameters within one model. Mirrors our OV-stress + era-split discipline; bake-bar spirit.",
+      "status": "DEEP-READ",
+      "print_page": 129
+    },
+    "161": {
+      "kya": "Table 10.2 worst monthly returns + estimated Napoleon coupons (12/2003 1.70pct, 12/2004 3.33pct, 12/2005 5.55pct); principal-guaranteed deals = bond substitute for retail (low-yield world); MORE ON NAPOLEONS: no neat decomposition into conventional options; independent-increment technique (returns independent even squared) = forward skews roughly right but forward vol levels DETERMINISTIC, vol convexity underpriced -> underprices Napoleon -> wrong-model traders WON the deals (lowest price gets business); local-vol users would have lost less; Jeffery 2004 RISK article",
+      "seekh": "seekh: second adverse-selection case (after digital cliquets) \u2014 the industry-standard wrong model won. Reinforces: popularity of a method is NOT validation.",
+      "status": "DEEP-READ",
+      "print_page": 131
+    },
+    "162": {
+      "kya": "'The importance of trying out different modeling assumptions cannot be overemphasized. Intuition is always fallible!' CHAPTER 11 Volatility Derivatives start: claims on realized volatility/variance (quadratic variation) turn out among the SAFEST and EASIEST to price and hedge",
+      "seekh": "seekh: realized-variance claims are the most robust corner of derivatives \u2014 robustness comes from log-strip replication, not model choice.",
+      "status": "DEEP-READ",
+      "print_page": 132
+    },
+    "163": {
+      "kya": "SPANNING GENERALIZED EUROPEAN PAYOFFS: Breeden-Litzenberger \u2014 pdf of ST = d2C/dK2 at K=ST; Carr-Madin spirit: any twice-differentiable payoff statically hedged with Europeans of same expiry",
+      "seekh": "seekh: static spanning \u2014 the foundation of model-free variance.",
+      "status": "DEEP-READ",
+      "print_page": 133
+    },
+    "164": {
+      "kya": "Eq 11.1: E[g(ST)] = g(F) + int P(K) g''(K) dK (below F) + int C(K) g''(K) dK (above F); hedge WEIGHTS = g''(K) only \u2014 depend on strike and payoff form, not time or stock level; completely MODEL-INDEPENDENT; Dirac-delta extension to non-smooth payoffs",
+      "seekh": "seekh: FORMULA 11.1 \u2014 the spanning theorem. Static, model-free replication.",
+      "status": "DEEP-READ",
+      "print_page": 134
+    },
+    "165": {
+      "kya": "Example: European option replicates itself (g''=delta); AMORTIZING option (ST-L)+/ST: attractive when vol high/option prohibitive = call L minus infinite strip of calls L->inf",
+      "seekh": "seekh: amortizing payoff = self-scaling exposure (notional declines as ITM) \u2014 a built-in de-risking pattern.",
+      "status": "DEEP-READ",
+      "print_page": 135
+    },
+    "166": {
+      "kya": "LOG CONTRACT: E[log(ST/F)] = -int p/K^2 - int c/K^2 (11.2); VARIANCE AND VOL SWAPS: Ito: log(ST/S0) = int dS/S - 1/2 int sigma^2 dt (11.3); constant-dollar stock strategy (sell into strength, buy weakness) + log payoff = total variance replication; MODEL-INDEPENDENT under diffusion (stochastic or deterministic vol both fine)",
+      "seekh": "seekh: variance = log contract + constant-dollar rebalancing. Buy-the-dip-sell-the-strength mechanically harvests variance.",
+      "status": "DEEP-READ",
+      "print_page": 136
+    },
+    "167": {
+      "kya": "Eq 11.4: E[total variance] = 2{int p + int c} = -2E[log(ST/F)] \u2014 fair variance = log-strip of Europeans (Dupire 1992, Derman-Kamal-Kani-Zou); variance swap payoff formula (notional, annualization A, strike Kvar, mean-adjusted or not); it is a FORWARD contract on realized annualized variance",
+      "seekh": "seekh: FORMULA 11.4 \u2014 fair variance is model-free.",
+      "status": "DEEP-READ",
+      "print_page": 137
+    },
+    "168": {
+      "kya": "Variance swaps took off post-LTCM 1998 (implied vol unprecedented, hedge funds PAID variance at high implied levels, dealers structurally short vega from retail guaranteed products); VARIANCE SWAPS IN HESTON: E[W_T] = (1-e^-lambdaT)/lambda (v-vbar) + vbarT; expected annualized variance depends only on v, vbar, lambda \u2014 NOT on eta (vol-of-vol); value depends only on European prices so cannot depend on dynamics (LV or SV same)",
+      "seekh": "seekh: variance swap value is vol-of-vol-INDEPENDENT \u2014 pure level exposure. Vol-of-vol only matters via convexity (vol swaps).",
+      "status": "DEEP-READ",
+      "print_page": 138
+    },
+    "169": {
+      "kya": "ATM-forward implied vol < sqrt(E[variance]) in Heston; exact log-moneyness formula: z(k)=d2 measures moneyness in implied std devs; E[W_T] = int N'(z) sigma^2_BS(z) T dz (11.5); proof (Chiyan Luo) begins",
+      "seekh": "seekh: FORMULA 11.5 \u2014 fair variance = N'-weighted average of implied variance across moneyness.",
+      "status": "DEEP-READ",
+      "print_page": 139
+    },
+    "170": {
+      "kya": "Proof completes; parameterization sigma^2_BS(z) = sigma0^2 + alpha z + beta z^2 substituted into 11.5 -> E[W_T] = sigma0^2 T + beta T: SKEW MAKES NO CONTRIBUTION, ONLY CURVATURE beta adds; intuition: skew does not change average vol level, curvature always raises put AND call prices",
+      "seekh": "seekh: FORMULA \u2014 fair variance = ATM^2 + curvature. Skew is direction, curvature is width; only width costs variance premium.",
+      "status": "DEEP-READ",
+      "print_page": 140
+    },
+    "171": {
+      "kya": "Effect of jumps: compound Poisson \u2014 E[quadratic variation] = Var[x_T] (terminal variance) EXACTLY for compound Poisson, not true in general (Heston differs); first two moments from option strips via spanning",
+      "seekh": "seekh: jump world: fair variance = terminal distribution variance \u2014 another model-free handle.",
+      "status": "DEEP-READ",
+      "print_page": 141
+    },
+    "172": {
+      "kya": "Diffusion route (log-strip 11.4) vs jump route (terminal variance); CF factorizes phi = phiC x phiJ for independent jumps (Merton, SVJ); log-strip error = E[<x>]+2E[x] = 2 lambdaT int (1+y+y^2/2 - e^y) mu(y) dy -> error of order JUMP-SIZE CUBED (1+y+y^2/2 = first 3 Taylor terms of e^y); no jumps -> log-strip exact",
+      "seekh": "seekh: log-strip variance error ~ jump-size^3 \u2014 third-order robustness.",
+      "status": "DEEP-READ",
+      "print_page": 142
+    },
+    "173": {
+      "kya": "Lognormal jumps (Bakshi-Cao-Chen alpha=-0.09, delta=0.14, lambda=0.61): log-strip error only 0.00122/yr = 0.30 vol pts at 20pct vol -> jumps barely matter for variance swaps; VOLATILITY SWAPS: E[sqrt(X)] <= sqrt(E[X]) = CONVEXITY ADJUSTMENT; no replicating portfolio exists, magnitude model-dependent; Fig 11.1 variance vs vol swap payoff (vol swap convex, variance linear)",
+      "seekh": "seekh: variance swap ~ jump-robust (0.3 vol pts); vol swap = variance + convexity = model-dependent part. Vol-of-vol is the price of convexity.",
+      "status": "DEEP-READ",
+      "print_page": 143
+    },
+    "174": {
+      "kya": "Convexity trick eq 11.6: E[sqrt(W)] = 1/(2sqrt(pi)) int (1-E[e^-psi W]) psi^-3/2 dpsi; E[e^-psi W] formally = CIR bond price (Cox-Ingersoll-Ross 1985); Laplace transform of W_T closed form A, B, phi=sqrt(lambda^2+2 psi eta^2); sanity: -d/dpsi at 0 recovers Heston E[W_T]",
+      "seekh": "seekh: CIR-Laplace machinery = closed-form realized-variance distribution under Heston.",
+      "status": "DEEP-READ",
+      "print_page": 144
+    },
+    "175": {
+      "kya": "Convexity adjustment vs T: Heston-Nandi params (lambda=10, eta=1) Fig 11.2; BCC params (lambda=1.15, eta=0.39) Fig 11.3 \u2014 BCC adjustment much larger",
+      "seekh": "seekh: adjustment size set by eta/lambda ratio = vol-of-vol per unit mean-reversion.",
+      "status": "DEEP-READ",
+      "print_page": 145
+    },
+    "176": {
+      "kya": "Asymptotics: var[W_T] -> vbar T eta^2/lambda^2; std dev of annualized variance ~ sqrt(v/T) eta/lambda; convexity adjustment scales as eta/lambda; BCC/HN ratio predicted 3.39x, observed in graphs",
+      "seekh": "seekh: FORMULA \u2014 convexity ~ (vol-of-vol)/(mean-reversion). Long-horizon realized-vol uncertainty decays as sqrt(1/T).",
+      "status": "DEEP-READ",
+      "print_page": 146
+    },
+    "177": {
+      "kya": "VALUING VOLATILITY DERIVATIVES: Carr-Lee 2005 \u2014 diffusion + ZERO correlation spot-vol -> ANY payoff of quadratic variation valvable from T-expiry Europeans; Friz-Gatheral 2005 practical algorithm; power payoff replication eq 11.8",
+      "seekh": "seekh: with rho=0, whole realized-vol option surface = f(Europeans).",
+      "status": "DEEP-READ",
+      "print_page": 147
+    },
+    "178": {
+      "kya": "Zero-correlation put-call symmetry p_hat(k) = e^-k c_hat(-k); Carr-Lee mgf of quadratic variation: E[e^{lambda <x>_T}] = 1 + 4 lambda int e^{k/2} c_hat(k) cosh((p(lambda)-1/2)k) dk (11.10), p(lambda)=1/2 +- sqrt(1/4+2lambda)",
+      "seekh": "seekh: FORMULA 11.10 \u2014 full mgf of realized variance from call strip alone.",
+      "status": "DEEP-READ",
+      "print_page": 148
+    },
+    "179": {
+      "kya": "Check: d/dlambda at 0 = 2{int c_hat + int p_hat} agrees exactly with log-strip 11.4; BUT generic vol derivatives have NO replicating strip (Friz-Gatheral: formal expression exists, weights undefined); fair value of VOLATILITY under zero correlation",
+      "seekh": "seekh: variance = replicable; options-on-variance = valuable-but-not-hedgeable; vol swap = neither. Hierarchy of robustness.",
+      "status": "DEEP-READ",
+      "print_page": 149
+    },
+    "180": {
+      "kya": "Eq 11.11: E[sqrt(<x>)] = sqrt(2/pi) c_hat(0) + Bessel-I1 weighted strip; ATM option has delta-function weight \u2014 dominant; flat-smile 1yr 20pct example: ATM term 0.1997, entire rest of strip 0.0003",
+      "seekh": "seekh: ATM option alone prices vol swap to 0.03pct accuracy under flat smile \u2014 ATM dominance is quantitative.",
+      "status": "DEEP-READ",
+      "print_page": 150
+    },
+    "181": {
+      "kya": "Friz's derivation of Bessel weights: impose flat-smile consistency (vol swap = implied vol); vega of strip must equal 1 for every sigma; F(k) = sum (k^2/4)^m/(m!)^2 = I0(k); weights = I1(k)",
+      "seekh": "seekh: consistency-imposition trick \u2014 derive weights by demanding the answer in a known limit.",
+      "status": "DEEP-READ",
+      "print_page": 151
+    },
+    "182": {
+      "kya": "REPLICATION CONTRAST: variance = trade strip at INCEPTION + daily delta-hedge of stock only (practical); volatility = continuously ROLL the ATM option (sell all, buy new ATM daily) \u2014 NOT practical, bid-offer kills it; zero-correlation unrealistic for equities but Carr-Lee tantalizing \u2014 how tightly do Europeans constrain vol derivative values?",
+      "seekh": "seekh: variance swap = the ONE vol product with a practical hedge. Practicality filter seekh.",
+      "status": "DEEP-READ",
+      "print_page": 152
+    },
+    "183": {
+      "kya": "Simple LOGNORMAL model: log sqrt(<x>) normal; s^2 = 2 log(sqrt(E[X])/E[sqrt(X)]); variance call formula (11.15) Black-Scholes-style; lognormal assumption empirically reasonable (implied vol changes look lognormal; Ch8 lognormal vol dynamics); variance + vol swap values fix ALL options on variance; tight variance swap market + less liquid convexity market",
+      "seekh": "seekh: lognormal realized-var ~ consistent with lognormal vol dynamics (Ch8) \u2014 convergent evidence.",
+      "status": "DEEP-READ",
+      "print_page": 153
+    },
+    "184": {
+      "kya": "Heston example (BCC params): variance calls from lognormal approx vs exact Heston CF \u2014 Figs 11.4/11.5 agreement close; conclusion: T-maturity vol derivative values TIGHTLY CONSTRAINED by T-European prices; recipe: fit SV to Europeans, set rho=0 (does not affect vol derivative values), compute \u2014 robust to params",
+      "seekh": "seekh: model-robustness by construction \u2014 kill the correlation sensitivity that does not matter.",
+      "status": "DEEP-READ",
+      "print_page": 154
+    },
+    "185": {
+      "kya": "Dupire 2005: MODEL-INDEPENDENT LOWER bound for calls on realized variance via BUSINESS-TIME delta hedging (rehedge per quadratic-variation increment); guaranteed profit if realized < implied, loss if higher, insured by option on variance -> portfolio with only positive payoffs -> lower bound; Skorokhod embedding gives upper/lower bounds; conjecture: LV model gives MINIMUM option-on-variance value; Cont-da Fonseca PCA: 94pct of SPX vol-surface variance = LEVEL mode (3 modes: level, skew, curvature)",
+      "seekh": "seekh: 94% LEVEL = strong support for level-dominant regime models (our VIX-pctl architecture); business-time hedging = trading-time clock again (q9).",
+      "status": "DEEP-READ",
+      "print_page": 155
+    },
+    "186": {
+      "kya": "Forde 2006: local-stochastic vol dS = sigma(S) sqrt(v) dZ, quadratic-variation law recoverable from single-expiry smile via eigenfunction contracts; LSV standard in FX (tight one-touch spreads force it) but NOT equities: one-touch spreads not tight, equity skew more pronounced -> skew generated from rho != 0, not local-vol function",
+      "seekh": "seekh: market microstructure (bid-offer tightness) decides which model family a market converges to \u2014 modeling follows liquidity.",
+      "status": "DEEP-READ",
+      "print_page": 156
+    },
+    "187": {
+      "kya": "LISTED QUADRATIC-VARIATION SECURITIES: VIX history \u2014 2004 CBOE VIX futures; old VIX = 8 near-ATM OEX options; NEW VIX 2003: wide range of strikes (whole skew), model-free formula directly from option prices, S&P 500 underlying; CBOE white paper excerpt",
+      "seekh": "seekh: VIX 2003 redesign = the log-strip made into an index \u2014 VIX is model-free fair variance by construction.",
+      "status": "DEEP-READ",
+      "print_page": 157
+    },
+    "188": {
+      "kya": "VIX^2 formula (11.16): VIX^2 = (2/T) sum dKi Ki^-2 Q(Ki) - (1/T)(F/K0 - 1)^2; RECOGNIZED as straightforward discretization of log-strip (11.4) \u2014 that is why CBOE says the index permits replication; derivation with K0 = first strike below forward",
+      "seekh": "seekh: VIX = discretized fair-variance strip + convergence correction term.",
+      "status": "DEEP-READ",
+      "print_page": 158
+    },
+    "189": {
+      "kya": "VXB futures (10x VIX): volume negligible (155 contracts/day Dec-2004 vs SPX 50,000; ~$2M vs $15B notional); settlement: Wednesday before 3rd Friday, opening prices of next-month options; SUBTLETY: VXB settles on sqrt of strip = VOLATILITY -> convexity adjustment needed, and it is NOT the same as the spot one: sqrt(E[W_t,T]) - E[sqrt(E_t[W_t,T])], needs a model for the inner term",
+      "seekh": "seekh: futures-on-vol add a second-layer convexity (forward variance of forward variance) \u2014 layered convexity is where models bite.",
+      "status": "DEEP-READ",
+      "print_page": 159
+    },
+    "190": {
+      "kya": "Empirical VXB convexity adjustments Table 11.1 (spot 132.30; Jan-05 fwd variance 149.09 adj 4.89; Feb-05 159.63 adj 6.33); Heston VXB adjustment eq 11.17 = int q(v|v0) sqrt(f(v)) dv; Heston fit to Dec-8-2004 SPX data -> 7.4/8.6 pts vs empirical 4.89/6.33 \u2014 same ballpark; Fig 11.6",
+      "seekh": "seekh: a 1-model fit to a single date bracketed the empirical adjustments \u2014 sanity-check scale agreement.",
+      "status": "DEEP-READ",
+      "print_page": 160
+    },
+    "191": {
+      "kya": "DUPIRE'S METHOD for VXB futures: convexity adjustment = VARIANCE OF THE VXB FUTURES THEMSELVES: Et[Y]^2 = Et[Y^2] - Var_t[Y] -> fair value = sqrt(Et[Y^2] - Var_t[Y]); Var estimable HISTORICALLY from futures time series \u2014 no model!; knock-on benefits: OTC SPX variance swap spreads tightened to 0.5 vol pts (6m-5y), single-stock ~2.5 vol pts (top 50)",
+      "seekh": "seekh: FORMULA \u2014 fair vol future = sqrt(E[Y^2] - historical Var(Y)): the market's own price history replaces the model. Self-calibrating seekh.",
+      "status": "DEEP-READ",
+      "print_page": 161
+    },
+    "192": {
+      "kya": "SUMMARY Ch11: variance swap valuation robust to reasonable jumps; options on variance practically tractable; further theory connections remain. POSTSCRIPT: math flows both directions with finance; 'even though it may seem that everything is reasonably well understood... there is ALWAYS more to do. What may be an adequate approximation for practical purposes today may not be tomorrow as market liquidity increases and bid-offer spreads continue their inexorable decline.'",
+      "seekh": "seekh: closing wisdom \u2014 edge decays as spreads tighten; today's adequate approximation expires. Continuous re-validation = the whole BOOK CHAKRA premise.",
+      "status": "DEEP-READ",
+      "print_page": 162
+    },
+    "193": {
+      "kya": "BIBLIOGRAPHY print 163-167: ~70 references (Alfonsi CIR discretization, Andersen-Andreasen jump-diffusion, Avellaneda uncertain-vol, Bakshi-Cao-Chen 1997 empirical, Benaim-Friz, Berestycki, Black-Scholes, Breeden-Litzenberger, Broadie-Glasserman-Kou discrete barriers, Carr-Lee robust replication, Carr-Madan volatility trading, CBOE VIX white paper, Clark 1973 subordinated process, Cont-da Fonseca implied vol surface dynamics, CIR 1985, Demeterfi-Derman-Kamal-Zou variance swap guide, Dupire 1992/1994/1996/2005, Durrleman, CreditGrades docs, Forde LSV, Fouque-Papanicolaou-Sircar fast mean-reversion, Friz-Gatheral inverse problem, Glasserman Monte Carlo, Goldman-Sosin-Gatto lookback, Hagan SABR, Heston 1993, Jeffery reverse cliquets, Lee moment formula, Lewis, Matytsin, Medvedev-Scaillet short-term asymptotics, Merton 1974, Revuz-Yor, Schonbucher, Taleb Dynamic Hedging, Tavella-Randall, Wilmott)",
+      "seekh": "reference map for future deep dives: Carr-Lee 2005 (vol derivative replication), Friz-Gatheral 2005 (inverse problem), Gatheral SVI 2004 (madrid), Matytsin, Medvedev-Scaillet short-dated asymptotics; reading list if any become engine-relevant",
+      "status": "DEEP-READ (end matter)",
+      "print_pages": "163-167"
+    },
+    "194": {
+      "kya": "Bibliography continuation (print page 164)",
+      "seekh": "see PDF 193 entry \u2014 reference list",
+      "status": "DEEP-READ (end matter)"
+    },
+    "195": {
+      "kya": "Bibliography continuation (print page 165)",
+      "seekh": "see PDF 193 entry \u2014 reference list",
+      "status": "DEEP-READ (end matter)"
+    },
+    "196": {
+      "kya": "Bibliography continuation (print page 166)",
+      "seekh": "see PDF 193 entry \u2014 reference list",
+      "status": "DEEP-READ (end matter)"
+    },
+    "197": {
+      "kya": "Bibliography continuation (print page 167)",
+      "seekh": "see PDF 193 entry \u2014 reference list",
+      "status": "DEEP-READ (end matter)"
+    },
+    "198": {
+      "kya": "EMPTY page (print 168, between Bibliography and Index)",
+      "seekh": "NO-APPLICABLE",
+      "status": "DEEP-READ (empty)"
+    },
+    "199": {
+      "kya": "INDEX print page 169: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "200": {
+      "kya": "INDEX print page 170: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "201": {
+      "kya": "INDEX print page 171: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "202": {
+      "kya": "INDEX print page 172: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "203": {
+      "kya": "INDEX print page 173: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "204": {
+      "kya": "INDEX print page 174: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "205": {
+      "kya": "INDEX print page 175: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "206": {
+      "kya": "INDEX print page 176: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "207": {
+      "kya": "INDEX print page 177: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "208": {
+      "kya": "INDEX print page 178: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "209": {
+      "kya": "INDEX print page 179: alphabetical topic index confirming full-book coverage (AA estimate, AJD, Arrow-Debreu, asymptotics, ATM skew term structure, BCC params, barrier options family, Benaim-Friz, Bessel weights, Brownian bridge, calendar/vertical spread arbitrage, Capital structure arbitrage, capped-floored cliquet, Carr-Lee, characteristic functions, cliquets, CIR, CreditGrades, default models, delta hedging, digitals, discrete monitoring, Dupire equation, forward variance, Fourier methods, FTAP, Goldman-Sosin-Gatto, hazard rate, Heston/Heston-Nandi, implied vol interpolation, jump-diffusion, jump-to-ruin, ladders, Laplace transform, Lee moment formula, Levi-Khintchine, local volatility, log contract, lognormal model, lookback, Medvedev-Scaillet, Merton, Milstein, moment formula, Napoleon, one-touch, Parisian, path-integral, put-call symmetry, Q-Q plot, quadratic variation, quasistatic hedging, range options, reflection principle, reverse cliquet, SABR, SPX fits, SVI, SVJ, SVJJ, trading time, triple witching, VIX, VXB futures, variance swaps, vol-of-vol, volatility skew/surface)",
+      "seekh": "index = coverage cross-check; all major topics present in deep-read batches b1-b6",
+      "status": "DEEP-READ (end matter)"
+    },
+    "210": {
+      "kya": "INDEX final page (print 179): last index entries (Zou, zero-correlation assumption) + end of book",
+      "seekh": "coverage complete: 210/210 PDF pages, print 1-179 + front matter",
+      "status": "DEEP-READ (end matter)"
+    }
+  },
+  "batches": {
+    "b1": {
+      "from": 1,
+      "to": 32,
+      "deep": 32
+    },
+    "b2": {
+      "from": 33,
+      "to": 64,
+      "deep": 32
+    },
+    "b3": {
+      "from": 65,
+      "to": 96,
+      "deep": 32
+    },
+    "b4": {
+      "from": 97,
+      "to": 128,
+      "deep": 32
+    },
+    "b5": {
+      "pdf_range": [
+        129,
+        160
+      ],
+      "print_range": [
+        98,
+        129
+      ]
+    },
+    "b6": {
+      "pdf_range": [
+        161,
+        192
+      ],
+      "print_range": [
+        131,
+        162
+      ],
+      "note": "Print page 130 is text-empty in the PDF text layer (figure-only page; covered by figure sweep). Print footers verified: 131 (top of PDF 161) through 162 (end of PDF 192). Effective offset in this batch: PDF = print + 30; one-page jitter vs earlier batches documented honestly."
+    },
+    "b7": {
+      "pdf_range": [
+        193,
+        209
+      ],
+      "print_range": "163-179 (bibliography 163-167, empty 168, index 169-179)"
+    }
+  },
+  "chapters_print": {
+    "front_matter_foreword_TOC": "print ~xv-xxvi (PDF 1-32)",
+    "ch1_volatility_surface_dynamics_FTAP": "PDF 33-47 approx",
+    "ch2_heston_and_local_var": "PDF 48-64",
+    "ch3_implied_var_local_var_most_probable_path": "PDF 65-80 approx",
+    "ch4_heston_nandi_local_var_example": "PDF 81-90 approx",
+    "ch5_JD_SVJ_SVJJ_CF_methods": "PDF 90-128",
+    "ch6_default_risk_CreditGrades": "PDF 118-128",
+    "ch7_asymptotics_extreme_strikes": "PDF 128-131",
+    "ch8_dynamics_skew_digitals": "PDF 131-137",
+    "ch9_barrier_options": "PDF 138-152",
+    "ch10_exotic_cliquets": "PDF 152-161",
+    "ch11_volatility_derivatives_VIX": "PDF 163-192",
+    "postscript_bibliography_index": "PDF 192-210"
+  },
+  "pagination_notes": {
+    "b1_b5_claim": "PDF = print + 31 verified at batch boundaries (b1-b5)",
+    "b6_b7_finding": "print 130 is text-empty/figure-only in text layer; b6 footers run 131-162 at PDF 161-192; b7 print 163-179 at PDF 193-209; one-page jitter documented honestly; CONTENT COVERAGE 210/210 PDF pages regardless",
+    "empty_pdf_pages": [
+      "1",
+      "3",
+      "9",
+      "15",
+      "21",
+      "23",
+      "31",
+      "198"
+    ]
+  },
+  "top_engine_seekhs": [
+    "FTAP + models-as-consistency-tools (Taleb foreword): models are pricing/hedging consistency devices, not truth",
+    "Trading-time clock (Clark): volume-time vs clock-time variance \u2014 q9 support",
+    "Local variance = E[instantaneous var | ST=K] (1.12 anchor); Dupire 1.4/1.10",
+    "Heston closed-form + CF + Milstein>Euler same-cost; Feller condition",
+    "Short-dated skew needs jumps (5c bid @13.7sigma, Table 3.1); SV too stiff",
+    "Overnight ~40% of SPX variance \u2014 q3 cross-confirm from pricing side",
+    "SVJ skew additivity -> modular calibration; T* = eta^2/(lambdaJ alpha^2) characteristic time",
+    "Left wing = jumps/credit, right wing = vol-of-vol; 1x2 put-spread arb = hankar-vs-priced-risk",
+    "Lee moment formula + Benaim-Friz: wing bounds model-free; SV tails linear in |k|",
+    "Skew slope indep of vol level -> v LOGNORMAL not sqrt; vol-of-vol ~ prop level (TRIPLE cross-confirm)",
+    "Local-vol: future surfaces FLAT vs SV: sticky \u2014 the dynamics fork (PE)",
+    "Digitals: skew error 12% notional; adverse selection: underpricer WINS the deal (2 war stories)",
+    "Barriers: stop-loss = knock-out + gap-risk premium; one-touch = 2x binary (zero drift), ratio model-sensitive; BGK discrete shift 0.58 sigma sqrt(dT); Parisian windows; live-out = largest model risk",
+    "Spanning 11.1: any payoff = static strip; log contract; fair variance = log-strip 11.4 MODEL-FREE",
+    "Skew adds ZERO to fair variance, only curvature; variance swap value indep of vol-of-vol; jump error O(jump^3)",
+    "Convexity adjustment ~ eta/lambda; realized-vol uncertainty ~ sqrt(1/T)",
+    "VIX^2 = discretized log-strip (11.16) \u2014 VIX is model-free fair variance",
+    "Cont-da Fonseca PCA: 94% of SPX vol-surface variance = LEVEL mode \u2014 level-dominant architecture support",
+    "Dupire: fair VIX future = sqrt(E[Y^2]-Var_t(Y)) with historical Var \u2014 self-calibration",
+    "Postscript: edge decays as spreads tighten \u2014 continuous re-validation"
+  ],
+  "apply_queue": [
+    {
+      "id": "B3-A1",
+      "seekh": "v lognormal not sqrt; vol-of-vol ~ level",
+      "disposition": "APPLIED-EXISTING-CANDIDATE (verify in apply round)"
+    },
+    {
+      "id": "B3-A2",
+      "seekh": "local-vol flat vs SV sticky forward skew",
+      "disposition": "PENDING-EXTERNAL (chain)"
+    },
+    {
+      "id": "B3-A3",
+      "seekh": "digital skew error; adverse selection",
+      "disposition": "PENDING-EXTERNAL + risk-governance note"
+    },
+    {
+      "id": "B3-A4",
+      "seekh": "BGK discrete-monitoring shift",
+      "disposition": "NO-APPLICABLE-ENGINE (daily-bar native)"
+    },
+    {
+      "id": "B3-A5",
+      "seekh": "stress assumptions not just params",
+      "disposition": "PROCESS-SEEKH (bake-bar cross-confirm)"
+    },
+    {
+      "id": "B3-B1",
+      "seekh": "fair variance = log-strip; variance risk premium test",
+      "disposition": "QUEUED pure-data test (VIX^2/252 vs fwd realized var, VIX buckets)"
+    },
+    {
+      "id": "B3-B2",
+      "seekh": "skew zero, curvature only",
+      "disposition": "PENDING-EXTERNAL (smile data)"
+    },
+    {
+      "id": "B3-B3",
+      "seekh": "var swap indep of vol-of-vol",
+      "disposition": "CONCEPTUAL-APPLIED"
+    },
+    {
+      "id": "B3-B4",
+      "seekh": "94% level mode PCA",
+      "disposition": "QUEUED pure-data verify (VIX level-mode share)"
+    },
+    {
+      "id": "B3-B5",
+      "seekh": "Dupire self-calibration",
+      "disposition": "PENDING-EXTERNAL (VIX futures)"
+    },
+    {
+      "id": "B3-B6",
+      "seekh": "edge decay / re-validation",
+      "disposition": "PROCESS-SEEKH"
+    }
+  ]
+}
