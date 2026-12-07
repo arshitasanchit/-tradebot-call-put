@@ -181,7 +181,7 @@
   },
   "45": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "seekh: cheap OTM = low prob \u2014 engine trades near-money structure implicitly"
+   "seekh_abbrev": "seekh: cheap OTM = low prob — engine trades near-money structure implicitly"
   },
   "46": {
    "status": "NO-APPLICABLE",
@@ -257,7 +257,7 @@
   },
   "64": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "seekh: liquidity/spread \u2014 engine PaperBroker premium sim context"
+   "seekh_abbrev": "seekh: liquidity/spread — engine PaperBroker premium sim context"
   },
   "65": {
    "status": "NO-APPLICABLE",
@@ -269,7 +269,7 @@
   },
   "67": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "seekh: near-money = cleanest pricing \u2192 engine's premium fills most defensible at ATM"
+   "seekh_abbrev": "seekh: near-money = cleanest pricing → engine's premium fills most defensible at ATM"
   },
   "68": {
    "status": "NO-APPLICABLE",
@@ -281,7 +281,7 @@
   },
   "70": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "seekh: edge must survive spread \u2014 aligns Ch6 Sinclair hedge-tax seekh"
+   "seekh_abbrev": "seekh: edge must survive spread — aligns Ch6 Sinclair hedge-tax seekh"
   },
   "71": {
    "status": "NO-APPLICABLE",
@@ -297,7 +297,7 @@
   },
   "74": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "seekh: decay acceleration \u2014 engine's 18-bar time stop avoids final-week gamma/decay zone"
+   "seekh_abbrev": "seekh: decay acceleration — engine's 18-bar time stop avoids final-week gamma/decay zone"
   },
   "75": {
    "status": "NO-APPLICABLE",
@@ -309,7 +309,7 @@
   },
   "77": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "seekh: early move worth more \u2014 supports tp logic"
+   "seekh_abbrev": "seekh: early move worth more — supports tp logic"
   },
   "78": {
    "status": "NO-APPLICABLE",
@@ -337,7 +337,7 @@
   },
   "84": {
    "status": "SUPPORTS-CELLS",
-   "seekh_abbrev": "seekh: skew+term-structure \u2014 aligns q6 IVTS work"
+   "seekh_abbrev": "seekh: skew+term-structure — aligns q6 IVTS work"
   },
   "85": {
    "status": "NO-APPLICABLE",
@@ -349,7 +349,7 @@
   },
   "87": {
    "status": "SUPPORTS-CELLS",
-   "seekh_abbrev": "CORE SEEKH \u2014 2-year percentile-decile vol rank; candidate pure-data cell on VIX"
+   "seekh_abbrev": "CORE SEEKH — 2-year percentile-decile vol rank; candidate pure-data cell on VIX"
   },
   "88": {
    "status": "NO-APPLICABLE",
@@ -361,7 +361,7 @@
   },
   "90": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "CORE SEEKH \u2014 vol-rank gate"
+   "seekh_abbrev": "CORE SEEKH — vol-rank gate"
   },
   "91": {
    "status": "NO-APPLICABLE",
@@ -409,7 +409,7 @@
   },
   "102": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "seekh: margin asymmetry \u2014 risk not static"
+   "seekh_abbrev": "seekh: margin asymmetry — risk not static"
   },
   "103": {
    "status": "NO-APPLICABLE",
@@ -453,7 +453,7 @@
   },
   "113": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "CORE SEEKH: post-entry management by dollars \u2014 engine SmartExit does this"
+   "seekh_abbrev": "CORE SEEKH: post-entry management by dollars — engine SmartExit does this"
   },
   "114": {
    "status": "NO-APPLICABLE",
@@ -489,7 +489,7 @@
   },
   "122": {
    "status": "SUPPORTS-CELLS",
-   "seekh_abbrev": "CORE SEEKH: short/long vol-ratio as regime measure \u2014 candidate pure-data cell on SPY"
+   "seekh_abbrev": "CORE SEEKH: short/long vol-ratio as regime measure — candidate pure-data cell on SPY"
   },
   "123": {
    "status": "NO-APPLICABLE",
@@ -521,7 +521,7 @@
   },
   "130": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "CORE SEEKH: spread cost quantified \u2014 engine premium sim must respect spread; 'get in at your price, get out at market'"
+   "seekh_abbrev": "CORE SEEKH: spread cost quantified — engine premium sim must respect spread; 'get in at your price, get out at market'"
   },
   "131": {
    "status": "NO-APPLICABLE",
@@ -617,7 +617,7 @@
   },
   "154": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "CORE: rule-based discipline \u2014 direct support of our 130-test harness approach"
+   "seekh_abbrev": "CORE: rule-based discipline — direct support of our 130-test harness approach"
   },
   "155": {
    "status": "NO-APPLICABLE",
@@ -661,7 +661,7 @@
   },
   "165": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "SEEKH: exit BEFORE final-2wk decay zone \u2014 aligns time_stop_bars=18"
+   "seekh_abbrev": "SEEKH: exit BEFORE final-2wk decay zone — aligns time_stop_bars=18"
   },
   "166": {
    "status": "NO-APPLICABLE",
@@ -669,7 +669,7 @@
   },
   "167": {
    "status": "SUPPORTS-CELLS",
-   "seekh_abbrev": "CORE SEEKH: Great Paradox \u2014 one-liner of q5 cap-boundary seekh"
+   "seekh_abbrev": "CORE SEEKH: Great Paradox — one-liner of q5 cap-boundary seekh"
   },
   "168": {
    "status": "NO-APPLICABLE",
@@ -681,7 +681,7 @@
   },
   "170": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "SEEKH: backspread risk concentrated at expiry \u2014 exit before"
+   "seekh_abbrev": "SEEKH: backspread risk concentrated at expiry — exit before"
   },
   "171": {
    "status": "NO-APPLICABLE",
@@ -793,7 +793,7 @@
   },
   "198": {
    "status": "APPLIED-EXISTING",
-   "seekh_abbrev": "CORE STRATEGY RULE (74-day) \u2014 aligns time_stop discipline"
+   "seekh_abbrev": "CORE STRATEGY RULE (74-day) — aligns time_stop discipline"
   },
   "199": {
    "status": "NO-APPLICABLE",
@@ -949,7 +949,7 @@
   },
   "237": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "SEEKH: partial-write ratio keeps upside \u2014 direct analog of cap-boundary sizing seekh"
+   "seekh_abbrev": "SEEKH: partial-write ratio keeps upside — direct analog of cap-boundary sizing seekh"
   },
   "238": {
    "status": "NO-APPLICABLE",
@@ -1085,7 +1085,7 @@
   },
   "271": {
    "status": "NO-APPLICABLE",
-   "seekh_abbrev": "CORE STRATEGY TABLE \u2014 complete rule set per strategy"
+   "seekh_abbrev": "CORE STRATEGY TABLE — complete rule set per strategy"
   },
   "272": {
    "status": "NO-APPLICABLE (dated-2001 reference)",
@@ -1177,7 +1177,10 @@
    253,
    267
   ],
-  "status": "ZERO-MISS COMPLETE"
+  "status": "ZERO-MISS COMPLETE",
+  "figures_enumerated": 119,
+  "tables_enumerated": 45,
+  "figure_layer": "COMPLETE — figure_ledger.json (119 figures + 45 tables dispositioned: 50 APPLIED-EXISTING, 87 SUPPORTS-CELLS, 27 dated-2001 NO-APPLICABLE); 3 visual montage passes"
  },
  "cells_status": {
   "B2-1_rel_vol_rank_2yr_decile": {

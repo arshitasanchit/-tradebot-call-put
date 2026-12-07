@@ -5635,3 +5635,9 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - Book#2 page-map PDF -> Drive: PENDING (user ne PDF pause kiya; jab bole tab upload).
 - Baseline UNTOUCHED: official 101t +6,203.68 / 59.4% / dd -217.42 (EXACT); 10y +25,538.47 (alhotdd05); 130 tests; 50 bakes (49 active).
 - **NEXT**: Book#3 selection — user boss (library 48 baki: Gatheral Volatility Surface, Lopez de Prado AFML, Kaufman TS 6th ed, Carver set, Shreve, Hull, Tsay, ...).
+
+## BOOK#2 FIGURE-LEDGER sweep (2026-12-07) — figure/diagram/graph zero-miss layer COMPLETE
+- User ne corner-case audit maanga: pagemap me figure explicit mention sirf 1 tha -> ILAAJ: pymupdf visual sweep (76 figure pages detected: image-bbox>10% ya >40 vector segments), 119 numbered figures + 45 numbered tables enumerated, har ek dispositioned.
+- 3 VISUAL montage passes (real page renders): m1 decay+IV (p74/76/81/87/88/89 — decay%/wk accelerating ~29% wk9, successive risk curves BE-creep right, HV/IV mean-reverting, skew put-side), m2 payoff+signals (p92/100/109/118/119/121 — linear-vs-convex payoff, straddle V, prob-of-BE, dated OEX/Intel signals), m3 rank-trades (p151/159/186/199/212/220 — IV-at-rank-extreme entries, AOL rank=1 downtrend, support pullback).
+- Disposition: 50 APPLIED-EXISTING (risk curves = manage-by-dollars; decay visuals = time_stop_18), 87 SUPPORTS-CELLS (vol-rank entry examples = B2-1), 27 NO-APPLICABLE (Ch8 signal charts + Ch20 phone-order screenshots, 2001-era).
+- Artifact: harness/data/book2_natenberg/figure_ledger.json. Baseline UNTOUCHED: 101t +6203.68 EXACT / 130 tests / 50 bakes.

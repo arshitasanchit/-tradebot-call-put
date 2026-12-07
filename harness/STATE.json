@@ -196,7 +196,18 @@
     "process_rules": 0,
     "number_bakes": 0
    },
-   "artifact": "harness/data/book2_natenberg/book_mantra_apply.json"
+   "artifact": "harness/data/book2_natenberg/book_mantra_apply.json",
+   "figure_layer": {
+    "figures": 119,
+    "tables": 45,
+    "status": "COMPLETE",
+    "counts": {
+     "APPLIED-EXISTING": 50,
+     "SUPPORTS-CELLS": 87,
+     "NO-APPLICABLE-dated": 27
+    },
+    "artifact": "harness/data/book2_natenberg/figure_ledger.json"
+   }
   },
   "page_map_artifacts": {
    "book2": "harness/data/book2_natenberg/book2_kaeppel_pagemap.json (+ staged batches b1_b4/p1_192/p1_256)",
