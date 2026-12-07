@@ -2,7 +2,7 @@
  "book": "Volatility Trading, 2nd ed — Euan Sinclair",
  "file": "_OceanofPDF.com_Volatility_Trading_2nd_ed_-_Euan_Sinclair.pdf",
  "total_pages": 298,
- "coverage": "247/298 deep, 51 scan-level remaining: [94, 95, 105, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298]",
+ "coverage": "269/298 deep, 29 scan-level remaining: [94, 95, 105, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298]",
  "chapters": {
   "1_Option_Pricing": "pdf 20-31 (deep, complete)",
   "2_Volatility_Measurement": "pdf 32-53 (deep, complete)",
@@ -20,7 +20,10 @@
   "Ch11 Generating Returns through Volatility": "COMPLETE (b8 p225-232 + b9 233-234: premium reasons by strike ATM/OTMput/OTMcall, Carr-Wu variance-beta, peso problem, index-only premium summary)",
   "Ch12 The VIX": "COMPLETE (b9 235-242: model-free variance Eq12.1-12.6, basis trade Simon-Campasano, VXX/VXZ/IVTS Donninger weights, calendar put spreads, VIX variance premium 3.26%)",
   "Ch13 Leveraged ETFs": "COMPLETE (b9 243-249: vol drag Eq13.1/13.6, power-option equivalence, most-likely strike k* Eq13.20, Kelly critical leverage 0.04 for 146%-vol)",
-  "Ch14 Life Cycle of a Trade": "IN-PROGRESS (b9 p250 start: pretrade analysis primacy, AAPL 2007 setup)"
+  "Ch14 Life Cycle of a Trade": "COMPLETE (b9 p250 + b10 251-258: AAPL 2007 full walkthrough — estimator ensemble Table 14.1, Zakamouline band discipline, catalyst-timed early exit, path-dependence, wrongness-stops not P/L-stops)",
+  "Ch15 Conclusion": "COMPLETE (b10 259-262: process central theme, one-goal rule, edge naming, records essential, execution/concentration/product-selection, model!=strategy!=business)",
+  "Resources": "COMPLETE (b10 263-269: Hull/Haug/Baird/Vince/Poon/Taleb-critique/Steenbarger-endorsed/Gatheral/Joshi/AaronBrown/MarketWizards + website shelf SSRN/ivolatility etc)",
+  "References": "IN-PROGRESS (b10 270-272 A-C; b11 rest)"
  },
  "top_engine_seekhs": [
   "Ch1: drift hedgeable, move-magnitude not; BSM=find-trades not risk-control; never estimate risk from the model that priced the trade",
@@ -807,6 +810,94 @@
   "250": {
    "kya": "Ch14 Life Cycle: pretrade analysis is the MOST important part (edge accumulates slowly and noisily); without a written plan, in-trade second-guessing is near-certain; AAPL Jun 25 2007 example setup (5y rally +1,358% vs SPX 54%)",
    "seekh": "Pretrade plan quality determines in-trade discipline; edge is slow/noisy so the plan is the only thing holding during drawdown"
+  },
+  "251": {
+   "kya": "Ch14 AAPL June 2007 case: iPhone launch catalyst; July IV bid from mid-20s to high-30s over weeks; directional traders bid BOTH puts and calls on hype -> overpriced options; catalyst = known-dated event",
+   "seekh": "Event-dated hype is the classic short-vol setup: catalyst concentrates demand for options regardless of direction"
+  },
+  "252": {
+   "kya": "Figures 14.2-14.4: 30-day Parkinson, Garman-Klass, Rogers-Satchell estimator series; Figure 14.6 two-year AAPL vol cone (30-120 day horizons)",
+   "seekh": "Full estimator battery + vol cone = the pretrade standard view (estimator spread q1 already queued; cone = percentile context)"
+  },
+  "253": {
+   "kya": "Table 14.1 estimates: Yang-Zhang 31.1, close-close 28.3, Parkinson 27.2, Garman-Klass 29.9, Rogers-Satchell 27.4, GARCH 36.1, high-frequency 21.0; consensus forecast 29; IV 41 vs AAPL normal spread 20-25%; market context: VIX 16.5 vs forecast 12.6 = 31% edge; decision: short",
+   "seekh": "Edge = implied-vs-forecast spread BOTH absolute and relative-to-market; estimator ensemble (not single estimator) is the forecast; GARCH reads highest (36), HF lowest (21) — spread itself is information"
+  },
+  "254": {
+   "kya": "Trade execution Jun 25: sold 12x Jul 125 calls @5.1 + bought 500 shares (IV 41.2); later sold 50 125-straddles @10.7 + sold 300 shares (IV 40.85); net short $1,450 vega, expected profit ~$16,000; Zakamouline hedging band 800 shares (positions within band = do not hedge); daily Greeks table format",
+   "seekh": "Vega-sized expectation (vega x spread = expected P/L); hedging band pre-computed and respected — quiet day = zero hedges; haircut (capital-at-risk) tracked daily"
+  },
+  "255": {
+   "kya": "Jun 26-29 log: added Jul 125 calls at IV 42 (underhedged to stay in band); quiet days no hedging; Jun 29 bought 400 shares on rally",
+   "seekh": "Scaling INTO a winning short-vol position while band-constrained; band discipline prevented 3 unnecessary hedge rounds"
+  },
+  "256": {
+   "kya": "Posttrade: 23.9% return on avg haircut $76,805 in 7 days; 3 losing days all attributable to conscious costs (crossing spread, selling on offer)",
+   "seekh": "Posttrade attribution must separate conscious cost decisions from bad luck"
+  },
+  "257": {
+   "kya": "Paper trade to expiry (Table 14.2): dipped to -$7,795 on Jul 5 big move, finished +$6,718 — early exit VASTLY preferable; actual realized vol 30.1 vs sold 41.6: vega math $1,900 x (41.6-30.1) = $21,850 expected; got $18,390 = unlucky on PATH (big move while short gamma, quiet when no exposure); Jul 5 close would have lost money under ANY hedge policy (range implied ~110% vol)",
+   "seekh": "Path dependence: correct vol prediction still underdelivers; catalyst-timed early exits beat expiry-holding; daily-range-implied vol (~110%) quantifies unhedgeable gap risk"
+  },
+  "258": {
+   "kya": "Never stop out solely for losing money; exit when edge GONE (re-evaluate: new forecast, new IV, remaining vega); P/L stops are overly simplistic; plan = edge evaluation + initial size; keep trades small enough that bad outcomes don't hurt; summary: plan the trade/trade the plan; hold until edge realized, forecast changes, or expiry; continually evaluate portfolio risk",
+   "seekh": "WRONGNESS-stops (q14) not P/L-stops: exit trigger = 'would we enter now?' recheck of forecast-vs-IV; size small = stop rules matter less"
+  },
+  "259": {
+   "kya": "Ch15 Conclusion: central theme = consistent PROCESS; goal must be ONE thing expressible in one sentence; volatility predictability = clustering + mean reversion interplay; trading has no minor leagues — obsess over details",
+   "seekh": "Single-goal discipline; clustering+MR are THE two features all vol models exploit (engine already has both: regime + band mean-reversion)"
+  },
+  "260": {
+   "kya": "Hedging = cheapest management of the vol trade, not directional trading; makes vol trading path-dependent: possible to be correct and lose; inherently statistical business; sizing must match goal (max profit / target / hedge); good sizing turns uncertain events into consistently profitable business",
+   "seekh": "Correct-but-losing is expected — judge on distributions; sizing scheme is what converts edge into business results"
+  },
+  "261": {
+   "kya": "Records: comprehensive accurate records are ESSENTIAL ('having money is fun and keeping records is essential to get it'); without P/L profiles of all trades there is no way to improve; beyond knowledge: execution ability (often THE most important), concentration, product selection",
+   "seekh": "Record-keeping = CHECKPOINT/STATE/RESTORE discipline ratified by the book; execution and concentration are learnable edges outside math"
+  },
+  "262": {
+   "kya": "Product selection = biggest success factor; ego gets in the way of smart traders; 'better a trader in the sloppiest pit than grinding in a hyper-competitive business'; model != strategy != business; mundane things matter (software, hardware, sleep, routine); markets change -> keep learning; 'Good luck.'",
+   "seekh": "Pick uncompetitive products where end-user flow is dumb money; the three-layer distinction model/strategy/business maps to engine/harness/account"
+  },
+  "263": {
+   "kya": "Resources: Hull (standard derivatives intro), Haug Complete Guide (80+ pricing formulas, indispensable reference)",
+   "seekh": "Reference shelf for engine formula needs"
+  },
+  "264": {
+   "kya": "Baird Option Market Making ('difficult to take people seriously as option traders if they had not read this' — model-free risk management); Vince Mathematics of Money Management (Kelly math, idiosyncratic notation); Poon Practical Guide (93 seminal vol studies summarized — forecast evaluation, GARCH family, long memory, stochastic vol)",
+   "seekh": "Poon = the vol-forecast literature map in one book (candidate for library cross-check); Kelly math via Vince"
+  },
+  "265": {
+   "kya": "Taleb Dynamic Hedging critique: rules-of-thumb heavy, weak on theory/evidence, does not answer how-to-hedge — but good on what traders actually do; Steenbarger Psychology of Trading ENDORSED (working therapist, measurable results, stresses edge above all); Gatheral Volatility Surface endorsed (stochastic vol, practitioner view)",
+   "seekh": "Taleb = risk-intuition not edge-source; Steenbarger = the one psychology book Sinclair endorses (Book#2 candidate when psychology book comes up)"
+  },
+  "266": {
+   "kya": "Joshi Concepts/More Mathematical Finance (implementation over theory); Aaron Brown Red-Blooded Risk (risk as tunable parameter, no recipes); Market Wizards series ('many ways to trade — find a style temperamentally suited')",
+   "seekh": "Risk = tunable parameter (matches our OV dial philosophy); style-fit matters"
+  },
+  "267": {
+   "kya": "Schoonmaker poker psychology (pressure coping); Snyder Blackbelt in Blackjack (edge finding + money management analogy); Moneyball (do something different from the crowd — undervalued assets); Dixon On the Psychology of Military Incompetence ('far better study of biases than anything in the business section')",
+   "seekh": "Contrarian product/idea selection (Moneyball) = why our edge sources are tail-carrier/regime splits, not consensus signals"
+  },
+  "268": {
+   "kya": "Websites: nuclearphynance (high signal forum), gummy-stuff (math finance teaching), SSRN (working papers — first stop, may be retracted), NBER (macro focus), behaviouralfinance.net (BF papers by category), econophysics (scaling laws + order-book analysis; beware hammer-physicists)",
+   "seekh": "SSRN first-stop rule for new topics; econophysics hammer-warning = method-first bias warning"
+  },
+  "269": {
+   "kya": "More resources: citeseer (citation tracking), ivolatility.com (historical IV by strike, VIX-like indexes US/EU/Canada), earnings.com (earnings reactions), finance.yahoo (data start), moneyscience (quant aggregator)",
+   "seekh": "IV-by-strike historical data source (PENDING-EXTERNAL family for q6/term-structure)"
+  },
+  "270": {
+   "kya": "References A-C begin (Abura-Wagner extreme asymmetric volatility; Ahmad-Wilmott which free lunch; Ahoniemi VIX forecasting; Ait-Sahalia microstructure noise sampling; Akgiray GARCH evidence...",
+   "seekh": "Reference index: extreme-asymmetric-volatility + microstructure-noise-sampling papers flagged for possible follow-up"
+  },
+  "271": {
+   "kya": "References (Andersen volume-vol information flow; Andersen et al distribution of stock return volatility; Bakshi-Kapadia delta-hedged gains/negative vol premium; Bakshi-Madan theory of volatility spreads; Barnea-Hogan VIX variance premium; Bollerslev GARCH; Bondarenko why puts expensive; Browne goal deadline + better-than-Kelly short run)",
+   "seekh": "Bakshi-Kapadia = delta-hedged gains paper behind Ch11 claims; Browne both papers cited"
+  },
+  "272": {
+   "kya": "References (Britten-Jones-Neuberger model-free; Broadie-Chernov-Johannes index option returns; Browne; Burghart-Lane how to tell if options cheap; Carr static hedging exotics)",
+   "seekh": "Burghart-Lane 'How to Tell If Options Are Cheap' = practical cheapness metric candidate"
   }
  },
  "scan_level": {
@@ -843,28 +934,6 @@
   "155": "[scan-level] MONEY MANAGEMENT | 0.6 | 0.7 | 0.8",
   "156": "[scan-level] MONEY MANAGEMENT | ■ The amount bet becomes extremely large in situations where we have a | large amount of edge, that is, when the probability of a win is high or the | risk is very low.",
   "157": "[scan-level] MONEY MANAGEMENT | ■ Effect of Parameter Mis-Estimation | In practical ﬁnancial applications we will never really know the distribution | of outcomes of the trades. Do our errors in estimating the distribution",
-  "251": "[scan-level] LIFE CYCLE OF A TRADE | 0.1 | 0.2 | 0.3",
-  "252": "[scan-level] LIFE CYCLE OF A TRADE | 0.05 | 0.1 | 0.15",
-  "253": "[scan-level] LIFE CYCLE OF A TRADE | 0.1 | 0.2 | 0.3",
-  "254": "[scan-level] LIFE CYCLE OF A TRADE | The Trade During the afternoon of June 25 we started to sell. We sold a 12 | lot of July 125 calls at 5.1 and bought 500 shares at 124.08 (giving an implied | volatility of 41.2). Later, as the market broke, we sold 50 of the July 125",
-  "255": "[scan-level] LIFE CYCLE OF A TRADE | June 28, 2007 | This was another very quiet day. No hedging was required. | Daily Position",
-  "256": "[scan-level] LIFE CYCLE OF A TRADE | P/L, and we had few other positions in our book. This gave us an issue | with lack of diversiﬁcation and we had to be more risk-averse, particularly | with the July 4 holiday coming up. Further, we expected volatility to soften",
-  "257": "[scan-level] LIFE CYCLE OF A TRADE | TABLE 14.2 The P/L of the Paper Trade Held until Expiry | Date P/L ($) Total P/L ($) | 6/25/2007 (121) (121)",
-  "258": "[scan-level] LIFE CYCLE OF A TRADE | not because we predicted volatility incorrectly—we were almost exactly | correct in our prediction. We were unlucky because we had a large move | that took us away from our short strike. The move occurred where we were",
-  "259": "[scan-level] CHAPTER 15 | Conclusion | T | his book has a central theme: Successful trading is about developing a",
-  "260": "[scan-level] CONCLUSION | prey and options are the gun. Traders really do not need to know stochastic | calculus or to be able to rigorously derive a pricing model. However, it is | vital that they understand all the assumptions behind the model and how",
-  "261": "[scan-level] CONCLUSION | However, to do this you must keep comprehensive, accurate records. | You absolutely must know the proﬁt and loss (P/L) proﬁle of all your | trades. In fact, if you don’t do this, there is really no way you can improve.",
-  "262": "[scan-level] CONCLUSION | in the way of smart, educated traders. It is far better to be a trader in the | sloppiest pit than to grind away in a highly competitive business. | ■ Summary",
-  "263": "[scan-level] RESOURCES | T | rading is often about making instant decisions, generally based on | incomplete information. This tends to put traders in a now-oriented",
-  "264": "[scan-level] RESOURCES | Option Market Making by Allen Jay Baird (John Wiley & Sons, 1992) | This is a wonderful book on how to be a ﬂoor trader. It is about execution | and risk management. It is not at all quantitative, and with the lessening",
-  "265": "[scan-level] RESOURCES | or ﬁnding trades with positive expected value. Despite the title, the basic | question of how to hedge a position is really not answered in anything other | than vague generalities. Despite all these criticisms, this was and still is a",
-  "266": "[scan-level] RESOURCES | Risk management is easy if all risks are avoided, but the best idea is to use | risk as a tunable parameter in the overall trading operation. There are no | numerical recipes or pseudo-code given here. This is a book on how to",
-  "267": "[scan-level] RESOURCES | theirs. If the A’s tried to construct a team of all-stars like the Yankees, they | would lose. They were forced to try something else. If everyone is doing | one thing, to win we need to do it better. At some point it may be better",
-  "268": "[scan-level] RESOURCES | www.nber.org | This is the website of the National Bureau of Economic Research. | Another large collection of papers is archived here. The focus is generally",
-  "269": "[scan-level] RESOURCES | http://ﬁnance.yahoo.com | I have this set to be my home page. This is the best place to begin looking | for any ﬁnancial data. It has historical data, press releases, insider trades,",
-  "270": "[scan-level] REFERENCES | Abura, S., and N. Wagner. 2010. ‘‘Extreme Asymmetric Volatility, Leverage, | Feedback and Asset Prices.’’ Universite de Paris Dauphine working paper. | Ahmad, R., and P. Wilmott. 2005. ‘‘Which Free Lunch Would You Like Today,",
-  "271": "[scan-level] REFERENCES | Andersen, T. 1996. ‘‘Return Volatility and Trading Volume: An Information Flow | Interpretation of Stochastic Volatility.’’ Journal of Finance 51:169–204. | Andersen, T., T. Bollerslev, F. Diebold, and H. Ebbens. 2001. ‘‘The Distribution",
-  "272": "[scan-level] REFERENCES | Borodin, A., and P. Salminen. 2002. Handbook of Brownian Motion—Facts and | Formulae (Probability and its Applications). Basel: Birkhauser-Verlag. | Bradley, D., B. Cline, and Q. Lian. 2009. ‘‘Do Insiders Practice What They Preach?",
   "273": "[scan-level] REFERENCES | Carr, P., and D. Madan. 1998. ‘‘Towards a Theory of Volatility Trading.’’ In | Volatility: New Estimation Techniques for Pricing Derivatives. London: Risk Books. | Carr, P., and L. Wu. 2006. ‘‘A Tale of Two Indices.’’ Journal of Derivatives",
   "274": "[scan-level] REFERENCES | Derman, E., and M. Kamal. 1997. ‘‘The Patterns of Change in Implied Index | Volatilities.’’ Quantitative Strategies Research Notes. Goldman Sachs. | Dimson, E., P. Marsh, and M. Staunton. 2002. Triumph of the Optimists: 101 Years",
   "275": "[scan-level] REFERENCES | Gencay, R., M. Dacorogna, U. A. Muller, and O. Pictet. 2001. An Introduction to | High Frequency Finance. London: Academic Press. | George, T., and C. Hwang. 2004. ‘‘The 52-Week High and Momentum Investing.’’",
