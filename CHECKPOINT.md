@@ -5680,3 +5680,12 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - **Disposition**: PROVEN-NO-EDGE (positive proof: 3 official configs + 2x 10y runs + monotone evidence). al_mid hook inert reusable OV ke roop me rakha (EXACT-safe at 1.0).
 **Ledger**: cells_apply_round2.json (B3-D1 + ilaj_summary), book_mantra_apply.json (apply_rounds round-3), STATE.json.
 **STATUS**: BOOK#3 favourable-only maintained — 0 bakes, baseline EXACT 101t +6203.68 / 59.4% / dd −217.42; 10y +25,538.47 untouchable.
+
+## [BOOK#3] ILAAJ TWO WHEELS round-5 — B3-E1 era-stable percentile gate; BAND-SIZING FAMILY CLOSED (user order 2026-12: "bake jaha fail hua ilaj two wheels apply if favourable bake")
+**Wheel-1 CAUSE (B3-D1 bake-fail ka root)**: official window sirf ~3 mahine (2026-09-04..2026-11-25); band [20,26) n=5 jisme EK put (2026-11-17, −47.92) pura "losing band" signal banata hai → mirror-test ka +60 = us ek trade ka size-shrink = NOISE; 10y (band net-positive) hi truth tha.
+**Wheel-2 APPLY (era-stable fix try)**: naya OV `al_mid_pctl` + `_vix_hpctl_ok` helper (prev-VIX ≥ trailing-252d percentile — era-stable stress measure; default 0.0 off EXACT-safe verified 101t +6203.68):
+- pctl CUT 0.5 @70/80/90 → +4276.65/+4652.76/+4746.21 = net WORSE −1457..−1927 (dd better −99..−111 = winner-shrinking illusion)
+- pctl BOOST 1.25 @80/90 → 97-98t, dd −408/−411 = PATH-CASCADE (8.1a re-validated)
+**Verdict**: PROVEN-NO-EDGE (3-way positive proof: band-cut 10y-worse, pctl-cut net-worse, pctl-boost path-cascade). **BAKE NAHI** — favourable-only sacred. BAND-SIZING FAMILY CLOSED (B3-C1+D1+E1 = 9 configs).
+**NAYI SEEKH → AGENTS.md 8.1a**: (1) edge HIGH-FOR-REGIME stress days pe concentrate hota hai — wahan cut = anti-edge; (2) official window ~3 months — n<10 subgroup sign = NOISE, sizing input nahi.
+**STATUS**: baseline EXACT 101t +6203.68 / 59.4% / dd −217.42; 10y +25,538.47 untouchable; 0 bakes favourable-only; al_mid_* hooks inert reusable.

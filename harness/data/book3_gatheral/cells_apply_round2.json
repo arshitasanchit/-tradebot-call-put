@@ -184,10 +184,29 @@
    "verdict": "Official 2y better (all 3 configs, monotone, dd also better) BUT 10y worse on both tested configs (0.25: -1180, 0.5: -808) and era dono-better FAILS (post-era much worse). Favourable-only rule blocks the bake.",
    "engine_disposition": "PROVEN-NO-EDGE with positive proof (2 x 10y runs + 3 official configs + monotone evidence). Hook kept as inert reusable OV (al_mid_mult/al_mid_lo/al_mid_hi, default 1.0 EXACT-safe) for future band experiments after baseline shifts.",
    "status": "CLOSED-WITH-PROOF (PROVEN-NO-EDGE via ILAAJ TWO WHEELS round-4, mirror test)"
+  },
+  "B3-E1": {
+   "seekh": "B3-D1 ILAAJ round-5 (user order: 'bake jaha fail hua ilaj two wheels apply if favourable bake'): Wheel-1 dig showed official window is only ~3 months (2026-09-04..2026-11-25) and the 'losing band' [20,26) is n=5 with ONE put (-47.92 on 2026-11-17) driving the whole signal. Mirror-test '+60' was just shrinking that one trade = small-sample noise; 10y proves band net-positive. Deepened seekh: era-stable state = HIGH-FOR-REGIME VIX (trailing-252d percentile), not absolute band.",
+   "experiment": "al_mid_pctl OV added (era-stable high-for-regime percentile gate via _vix_hpctl_ok helper; default 0.0 = off, EXACT-safe). Three favourable-only doors tested: (a) percentile CUT mult 0.5 at pctl 70/80/90, (b) percentile BOOST 1.25 at pctl 80/90, (c) absolute-band cut (already B3-D1).",
+   "tests": {
+    "baseline_recheck_after_pctl_hook": "101t +6203.68 win 59.4 dd -217.42 EXACT (default pctl 0.0 + mult 1.0 no-op verified)",
+    "pctl_cut_70_05": "101t +4276.65 dd -99.42 -> net WORSE -1927, dd better (winners shrink)",
+    "pctl_cut_80_05": "101t +4652.76 dd -109.91 -> net WORSE -1551",
+    "pctl_cut_90_05": "101t +4746.21 dd -111.12 -> net WORSE -1457 (monotone: higher pctl = less damage)",
+    "pctl_boost_90_125": "98t +2736.54 dd -408.17 -> PATH-CASCADE: trades 101->98, dd doubles, net collapses",
+    "pctl_boost_80_125": "97t +2552.89 dd -410.90 -> same path-cascade signature"
+   },
+   "ilaj_two_wheels": {
+    "wheel1_cause": "B3-D1 bake-fail cause CONFIRMED = small-sample noise: official window ~3 months, band [20,26) n=5, one -47.92 put drives the signal. No real band edge exists to fix. Secondary discovery: engine edge CONCENTRATES on high-for-regime stress days (percentile cut destroyed net -1457..-1927 while improving dd to -99) - consistent with 26-34 band avg +452 and BAKE #50 al_hot.",
+    "wheel2_seekh": "SEEKH DEEPENED TWICE: (1) our engine's big winners live on high-for-regime VIX days - ANY cut there is anti-edge (dd improvement is just winner-shrinking, not quality); (2) ANY boost anywhere re-triggers path-cascade (8.1a rule re-validated: 101->98t, dd doubles). Band-conditioned sizing is now DOUBLE-PROVEN no-edge: absolute (B3-D1) and relative (B3-E1). Close the whole band-sizing family."
+   },
+   "verdict": "No favourable outcome - 3-way positive proof (band-cut 10y-worse, pctl-cut net-worse, pctl-boost path-cascade). Favourable-only rule blocks any bake.",
+   "engine_disposition": "PROVEN-NO-EDGE. BAND-SIZING FAMILY CLOSED (B3-C1 + B3-D1 + B3-E1 = 9 configs, all worse or bake-bar-fail). al_mid_mult/al_mid_lo/al_mid_hi/al_mid_pctl hooks kept inert (EXACT-safe defaults 1.0/16/20/0.0) as reusable OV instruments for post-baseline-shift re-checks only. NEW SEEKH for AGENTS.md 8.1a: edge concentrates on high-for-regime stress days - protect, never cut there.",
+   "status": "CLOSED-WITH-PROOF (PROVEN-NO-EDGE via ILAAJ TWO WHEELS round-5)"
   }
  },
  "bakes_this_book": 0,
  "bake_note": "Favourable-only: all three runnable cells came back APPLIED-EXISTING/PASS-CORE — engine already harvests these seekhs (al_hot, VIX-pctl, level-dominant design). Zero hankar bakes. New candidate (premium-peaks-at-16-20) recorded for future favourable-only design.",
  "baseline_check": "EXACT 101t +6203.68 win 59.4pct dd -217.42 (verified before milestone commit)",
- "ilaj_summary": "ILAAJ TWO WHEELS fired twice (B3-C1 boost, B3-D1 mirror cut): causes = path-dependence (boost rewrites trade sequence) + small-n band sign-instability (2y losing band flips net-positive over 10y, esp. post-2022). New cause class PATH-CASCADE + MIRROR-TEST rule baked into AGENTS.md 8.1a (user order: find new causes -> add to rule). 0 bakes, favourable-only, baseline EXACT verified after guard change."
+ "ilaj_summary": "ILAAJ TWO WHEELS fired 3x (B3-C1 boost, B3-D1 mirror cut, B3-E1 era-stable percentile): causes = path-dependence + small-n band sign-instability (official window only ~3 months; n=5 band = one -47.92 put) + edge-concentration-on-stress-days (percentile cut kills net). Band-sizing family CLOSED with 3-way positive proof. PATH-CASCADE + MIRROR-TEST + era-stability rules in AGENTS.md 8.1a. 0 bakes, favourable-only, baseline EXACT verified after each hook change."
 }

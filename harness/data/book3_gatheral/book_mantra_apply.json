@@ -1080,6 +1080,12 @@
    "scope": "ILAAJ TWO WHEELS round-4 (user order: 'continue two wheels, if se learn something new and find new causes add this to rule') — B3-D1 MIRROR TEST of B3-C1: size-REDUCTION (0.25/0.5/0.75) on losing band [20,26) via al_mid hook (guard >1.0 -> != 1.0)",
    "status": "COMPLETE",
    "result": "Official 2y: all 3 configs BETTER, monotone (0.75 +6230.24 / 0.5 +6247.20 / 0.25 +6264.07 vs 6203.68), dd also better (-177..-204 vs -217), trade-count 101 UNCHANGED (cuts are path-safe). BUT bake-bar FAIL: 10y worse both tested configs (0.25: +24358.53 = -1180; 0.5: +24730.04 = -808 vs +25538.47), era dono-better FAILS (post +12503/+12902 vs +13729). Disposition PROVEN-NO-EDGE with positive proof. NEW CAUSE baked into AGENTS.md 8.1a: (1) PATH-CASCADE (size mult rewrites AdaptiveRiskManager balance-path; net-only check galat); (2) INSTRUMENT-LEVEL FACTS RULE; (3) MIRROR-TEST principle; plus era-level small-n band sign-instability (n=5 2y band flips net-positive over 10y post-2022). 0 bakes, favourable-only, baseline EXACT verified after guard change."
+  },
+  {
+   "round": 4,
+   "scope": "ILAAJ TWO WHEELS round-5 (user order: 'bake jaha fail hua ilaj two wheels apply if favourable bake') - B3-E1: era-stable percentile gate (al_mid_pctl, _vix_hpctl_ok helper)",
+   "status": "COMPLETE",
+   "result": "Wheel-1: official window is ~3 months (2026-09-04..2026-11-25); 'losing band' [20,26) = n=5 with one -47.92 put driving the signal -> B3-D1's official-better was noise, 10y-worse was truth. Wheel-2 tested era-stable relative gate: pctl CUT 0.5 @70/80/90 -> net -1927/-1551/-1457 WORSE (dd better -99..-111 = winner-shrinking); pctl BOOST 1.25 @80/90 -> path-cascade (98t/97t, dd -408/-411). Verdict PROVEN-NO-EDGE, 3-way positive proof, BAND-SIZING FAMILY CLOSED. New seekh baked in 8.1a: edge concentrates on high-for-regime stress days. 0 bakes favourable-only; baseline EXACT after each change; 130 tests pass."
   }
  ],
  "zero_miss_check": {

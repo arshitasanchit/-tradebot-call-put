@@ -121,6 +121,9 @@ AL_HOT_DDMAX = float(OV.get("al_hot_ddmax", 0.5))  # boost only when balance wit
 AL_MID_MULT = float(OV.get("al_mid_mult", 1.0))
 AL_MID_LO = float(OV.get("al_mid_lo", 16.0))
 AL_MID_HI = float(OV.get("al_mid_hi", 20.0))
+# B3-D1 ILAAJ: al_mid_pctl > 0 switches the al_mid gate from absolute band to era-stable
+# HIGH-for-regime percentile (prev-VIX >= trailing-252d pctl). 0.0 = absolute-band mode.
+AL_MID_PCTL = float(OV.get("al_mid_pctl", 0.0))
 
 RISK_KW = dict(adx_lo_th=25.0, adx_hi_th=30.0, lo_mult=0.5, hi_mult=2.0,
                after_loss_mult=1.5, event_day_mult=1.5, vol_rising_mult=2.0,
@@ -171,8 +174,12 @@ if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0:
                     out = max(1, int(out * min(VTS_CAP, (VTS_REF / _v) ** VTS_K)))
             if AL_MID_MULT != 1.0 and self.day_tag:  # != 1.0 (was > 1.0): B3-D1 mirror test needs mult<1 size-REDUCTION too; 1.0 default stays EXACT no-op
                 _pv_mid = _prev_vix(self.day_tag)
-                if _pv_mid is not None and AL_MID_LO <= _pv_mid < AL_MID_HI:
-                    out = max(1, int(out * AL_MID_MULT))
+                if _pv_mid is not None:
+                    if AL_MID_PCTL > 0.0:  # era-stable high-for-regime mode (B3-D1 ILAAJ)
+                        if _vix_hpctl_ok(self.day_tag, AL_MID_PCTL):
+                            out = max(1, int(out * AL_MID_MULT))
+                    elif AL_MID_LO <= _pv_mid < AL_MID_HI:
+                        out = max(1, int(out * AL_MID_MULT))
             return out
     risk = BoostRisk(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
 else:
@@ -376,6 +383,17 @@ if M15_VIXMIN > 0.0 or VTS_REF > 0.0 or POCKET_VIXMIN > 0.0 or POCKET_VIXMAX > 0
                 return None
             return _vvals[_i - 1]
         _M15_VIX = {"fn": _prev_vix}
+        def _vix_hpctl_ok(dy, pctl):
+            # B3-D1 ILAAJ: era-stable HIGH-for-regime test - prev-VIX >= trailing-252d percentile.
+            # Absolute VIX bands flip sign across eras; relative stress is the era-stable state.
+            _pi = _vbis.bisect_left(_vdates, dy)
+            if _pi < 60:
+                return False
+            _pvwin = sorted(_vvals[max(0, _pi - 252):_pi])
+            _pvx = _prev_vix(dy)
+            if _pvx is None:
+                return False
+            return _pvx >= _pvwin[int(pctl / 100.0 * (len(_pvwin) - 1))]
         def _vix_pctl_ok(dy, pctl):
             _pi = _vbis.bisect_left(_vdates, dy)
             if _pi < 60:
