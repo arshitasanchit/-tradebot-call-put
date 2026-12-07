@@ -5641,3 +5641,10 @@ Baseline untouched: official 101t +6,203.68 / 10y +25,538.47 / 130 tests / 50 ba
 - 3 VISUAL montage passes (real page renders): m1 decay+IV (p74/76/81/87/88/89 — decay%/wk accelerating ~29% wk9, successive risk curves BE-creep right, HV/IV mean-reverting, skew put-side), m2 payoff+signals (p92/100/109/118/119/121 — linear-vs-convex payoff, straddle V, prob-of-BE, dated OEX/Intel signals), m3 rank-trades (p151/159/186/199/212/220 — IV-at-rank-extreme entries, AOL rank=1 downtrend, support pullback).
 - Disposition: 50 APPLIED-EXISTING (risk curves = manage-by-dollars; decay visuals = time_stop_18), 87 SUPPORTS-CELLS (vol-rank entry examples = B2-1), 27 NO-APPLICABLE (Ch8 signal charts + Ch20 phone-order screenshots, 2001-era).
 - Artifact: harness/data/book2_natenberg/figure_ledger.json. Baseline UNTOUCHED: 101t +6203.68 EXACT / 130 tests / 50 bakes.
+
+## BOOK#2 APPLY round-2 (2026-12-08) — har seekh engine-tested, ILAAJ TWO WHEELS
+- B2-3 high-vol-rank favourable direction = **APPLIED-BAKED** (BAKE #50 al_hot family hi iska avatar; B2-1 data confirm).
+- B2-4 time-stop 18->16/14 (decay-zone seekh): official EXACT no-op; 10y ts16 -225 / ts14 -254, dono **era dono-better FAIL** -> PROVEN-NO-EDGE (time_stop=18 optimal confirm). No bake.
+- B2-9 days-since-20d-high (n=2427): stale(>=10d) fwd20 +1.92% vs fresh +0.68%, era-robust (pre +2.77/post +1.30); **engine entries already 47.5% stale vs 30.1% population, median 9 vs 4** = APPLIED-EXISTING unconscious harvest. PASS-CORE, no OV (explicit gate = 70% days block = harm risk).
+- B2-10 ADX(14) deciles: flat 0.28-0.75, no structure -> PROVEN-NO-EDGE.
+- 0 bakes (favourable-only; bake-bar 5/5 kisi ne cross nahi kiya). Baseline UNTOUCHED EXACT: 101t +6203.68 / 10y +25538.47 / 130 tests / 50 bakes.

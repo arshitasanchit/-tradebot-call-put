@@ -207,7 +207,8 @@
      "NO-APPLICABLE-dated": 27
     },
     "artifact": "harness/data/book2_natenberg/figure_ledger.json"
-   }
+   },
+   "apply_round2": "COMPLETE (B2-3 baked-link, B2-4 no-edge, B2-9 pass-core+existing, B2-10 no-edge; 0 bakes, favourable-only)"
   },
   "page_map_artifacts": {
    "book2": "harness/data/book2_natenberg/book2_kaeppel_pagemap.json (+ staged batches b1_b4/p1_192/p1_256)",

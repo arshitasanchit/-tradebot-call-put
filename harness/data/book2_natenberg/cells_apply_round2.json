@@ -1,0 +1,62 @@
+{
+ "cell": "BOOK2 (Kaeppel) APPLY round-2 \u2014 har seekh engine-tested (favourable-only ILAAJ)",
+ "date": "2026-12-08",
+ "B2_3_high_vix_rank_direction": {
+  "pages": "p86-90 + p140 (inverse of Kaeppel literal rule, favourable direction)",
+  "status": "APPLIED-BAKED (already in engine)",
+  "proof": "BAKE #50 al_hot_mult family (al_hot_mult=1.75, al_hot_vix=30, ddmax 0.5): high-VIX near-peak days pe after-loss sizing = high-vol-rank regime ko favorable treat karta hai. B2-1 data (rank10 fwd20 +2.73%) isko confirm karta hai. Literal low-rank-buy gate PROVEN-MISLEADING (documented B2-1)."
+ },
+ "B2_4_time_stop_earlier_decay_zone": {
+  "pages": "p74/76-78/165/198 (decay accelerates final 2wk; exit before)",
+  "test": "OV fx time_stop_bars 18->16 / 14, official + 10y (ILAAJ TWO WHEELS)",
+  "official": {
+   "base": "101t +6203.68 EXACT",
+   "ts16": "101t +6203.68 EXACT (no trade reaches 16/14-bar stop)",
+   "ts14": "same EXACT"
+  },
+  "ten_y": {
+   "base": "4322t +25538.47 (pre +11810 / post +13729, worstDD -938.13)",
+   "ts16": "4324t +25313.48 (pre +11923 / post +13391, worstDD -938.13) net -225",
+   "ts14": "4327t +25284.22 (pre +12119 / post +13166, worstDD -938.13) net -254"
+  },
+  "verdict": "PROVEN-NO-EDGE (positive proof: pre-era gain post-era me haar ke deta hai, era dono-better FAIL dono variants). time_stop_bars=18 optimal confirm hua \u2014 decay seekh engine pe already tuned."
+ },
+ "B2_9_days_since_20d_high": {
+  "pages": "p122 (quiet-market measures: days-since-x-day-high)",
+  "test": "pure-data: SPY 10y daily, days-since-20d-high deciles vs fwd10/fwd20 (n=2427)",
+  "deciles_fwd10": {
+   "1": 0.165,
+   "2": 0.32,
+   "3": 0.302,
+   "4": 0.53,
+   "5": 0.416,
+   "6": 0.243,
+   "7": 0.173,
+   "8": 0.755,
+   "9": 1.172,
+   "10": 1.23
+  },
+  "finding": "STALE-HIGH structure: >=10d since 20d-high days fwd20 +1.92% vs fresh +0.68%, era-robust (pre +2.77 / post +1.30 dono positive). Threshold n=730 (29% of days).",
+  "engine_overlap": "official 101 entries: median since-high 9 vs population 4; stale(>=10d) 47.5% of entries vs 30.1% population \u2014 engine ALREADY preferentially trades the stale-high regime",
+  "verdict": "PASS-CORE + APPLIED-EXISTING (unconscious harvest confirmed). No new OV: explicit gate would block ~70% days = official harm risk; engine entry logic (pivot/MSS post-consolidation) already is this filter."
+ },
+ "B2_10_adx14_deciles": {
+  "pages": "p122 (ADX as quiet/trend measure)",
+  "test": "pure-data: ADX(14) deciles vs fwd10 (n=2427 approx)",
+  "deciles_fwd10": {
+   "1": 0.284,
+   "2": 0.337,
+   "3": 0.601,
+   "4": 0.696,
+   "5": 0.498,
+   "6": 0.497,
+   "7": 0.407,
+   "8": 0.657,
+   "9": 0.585,
+   "10": 0.747
+  },
+  "verdict": "PROVEN-NO-EDGE (positive proof: flat 0.28-0.75, no monotone structure, no separator)"
+ },
+ "bakes_this_round": 0,
+ "note": "Sab favourable-only; koi hankar bake nahi. Bake-bar 5/5 kisi candidate ne cross nahi kiya (B2-4 era-fail; B2-9/10 pure-data pass ya no-edge)."
+}

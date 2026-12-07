@@ -1199,5 +1199,16 @@
   "APPLIED-EXISTING": 18,
   "SUPPORTS-CELLS": 8,
   "NO-APPLICABLE (dated-2001 reference)": 9
+ },
+ "apply_rounds": {
+  "round2_date": "2026-12-08",
+  "engine_tested": [
+   "B2-3 (APPLIED-BAKED #50)",
+   "B2-4 time-stop 16/14 (PROVEN-NO-EDGE era-fail)",
+   "B2-9 stale-high (PASS-CORE + APPLIED-EXISTING: entries 47.5% stale vs 30.1% pop)",
+   "B2-10 ADX (PROVEN-NO-EDGE flat)"
+  ],
+  "bakes": 0,
+  "note": "har applicable seekh ab engine-tested ya disposition-proven; pure-data n=2427 10y; official EXACT untouched"
  }
 }
