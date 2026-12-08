@@ -5831,3 +5831,32 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **B4-I6** T4 architecture validation (vol-scaling dominance).
 
 **0 bakes, 0 engine changes.** Progress: 317/348. Next: b10 (p318–348) Glossary end + Appendices A–D = **BOOK END**, phir BOOK MANTRA sweep + FINAL-CAUSE LEDGER (2b-M3).
+
+---
+
+## [mid-round] BOOK#4 b10 (p318–348) + BOOK END + FINAL-CAUSE LEDGER — BOOK MANTRA COMPLETE (2b-M3 CERTIFIED)
+
+**b10 deep-read zero-miss (Glossary S–Z + Appendices A–D + Acknowledgements + p348 = BOOK ENDS)**:
+- **Glossary S–Z**: standardised cost restated, survivorship bias, trend = positive-skew class (hamara profile isi class me).
+- **Appendix A**: COMPULSORY reading list (Kahneman, Mallaby, When Genius Failed, Fooled by Randomness, Fortune's Formula); **ivolatility.com = option-prices source = PE-SMILE / IV-chain PENDING-EXTERNAL cells ka enabler (T7)**; Kaufman "bible" already library me; walk-forward + conservative costs = hamara doctrine; social trading advised against.
+- **Appendix B**: A-and-B system — loss-taker (A=20/B=5) = trend/positive-skew vs profit-taker (A=5/B=20) = range/negative-skew (teaching device, not for live); EWMAC full spec (decay A=2/(L+1), pairs 2:8…64:256, adjacent corr 0.90, prune cutoff 0.95); **ratio-4 ARTIFICIAL data par select → real par confirm = anti-overfit protocol**; Table 49 scalars 10.6…1.87 fitted with NO performance data; carry rule complete (raw carry = annualised SR, scalar 30, weekly update, turnover ~10).
+- **Appendix C**: block bootstrapping (block = 10% history, ~100 iterations, most consistent); shrinkage critique fn166; correlation Tables 50–57 (styles 0.25 / same-style 0.5 / adjacent 0.90 / ×0.7 dynamic restated).
+- **Appendix D**: forecast scalar = 10/avg|f| (forecasts-only); **DM = 1/√(W·H·Wᵀ) with NEGATIVE CORRELATIONS FLOORED AT ZERO = inflation guard**; EWMA 36d = 25d SMA half-life parity.
+- Slicing bug fixed (page number vs offset for `tot` → empty p334_348; re-slice with `end=offs[-1][0]` + page-348 tail `txt[d[348]:]`).
+
+**Cells B4-J1..J6 (0 engine change, ilaj fails 0)**:
+- **B4-J1**: A/B-dial — hamara measured profile (winners 7.6 vs losers 2.9 bars, pnl 6.98, skew +2.07) = LOSS-TAKER favourable side; BARSFRIEND MR-entry capped satellite rahega (BAKE #48 caps).
+- **B4-J2**: anti-overfit protocol aligned (no performance-fitting doctrine, B4-C1 audit, single-instrument no-prune).
+- **B4-J3**: carry spec REGISTRY + future-rule-family note (naya rule = apna ILAAJ/BAKE cycle, abhi nahi).
+- **B4-J4/J5**: bootstrap + correlation REGISTRY (multi-instrument future ke liye).
+- **B4-J6**: **negative-corr floor guard recorded** — future multi-component DM me negative correlations zero par floor, warna multiplier dangerously inflate.
+
+**FINAL-CAUSE LEDGER `harness/data/book4_carver/final_cause_ledger_book4_carver.json` (2b-M3 MANDATORY artifact) — CERTIFIED**:
+- All 10 pagemaps aggregated with correct entry-key schema (b1/b2 `pages[]` + merged −2→p6-8 TOC, −1→p14-15 archetypes; b3–b6 `entries[]`; b7–b10 `page_entries[]`); **union = 348/348, zero missing**; p213 b6/b7 boundary dedupe (b7 kept); p179/p196 within-b6 dupes noted.
+- Per-page terminal final-cause assigned. **Rollup**: T4-ENGINE-ALIGNED 211 / REGISTRY 57 / NO-ENGINE-CONTENT 21 / DEPLOYMENT-GATE 20 / T1 15 / T3 8 / T6 5 / T2 5 / T7 4 / T5 2 = 348.
+- **Apply-fail chains (sirf 2, dono terminal)**: B4-A1 (edge 1.51% basis = RT breakeven → DEPLOYMENT-GATE) + B4-G1 (speed-limit budget 60–800× over → ILAAJ T1×T6 → DEPLOYMENT-GATE). Book-wide open apply-fails = 0 (heuristic flags B4-C1/B4-G2/B4-H1 verified closed).
+- 2b-M3 certification block: check-1/2/3 all TRUE; engine_changes_book_wide = 0; number_bakes = 0; verdict = **BOOK#4 CARVER — BOOK MANTRA COMPLETE**.
+
+**STATE.json**: book4_carver status BOOK-MANTRA-COMPLETE, pages_deep 348, batches b1–b10, cells_closed 48 (B4-A1…J6). **Baseline EXACT untouched**: official 101t +6203.68 / 59.4% / dd −217.42; 10y +25538.47; 130 tests; 50 bakes (49 active).
+
+**Next**: user "go" → Book#5 selection (Kaufman Trading Systems 6th ed = Carver-flagged "bible", 113MB, high-priority) ya books123/book4 page-map PDF Drive uploads (pending).
