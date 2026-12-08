@@ -5979,3 +5979,18 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **Cells K5-D1..D9**: D1 breakout signal-day fwd20 44.5/6.3/−10.0 vs 107.0 baseline & fwd60 175.6/116.4/100.8 vs 323.3 → post-breakout UNDERPERFORMS on SPY (T5, ILAAJ: measurement-class mismatch system-P/L vs signal-conditional); D2 50%-retr stall 6.0% < 10% chance, 38.2% ~ chance (T5; Kaufman's own by-chance honesty quantified); D5 outside-close both sides +43.6/+41.8 vs +25.9 (drift dominance, T5); D6 Nofri fade +66.8 vs +52.7 (drift noise, T5); D7 3-bar-inside −12.9 (T5); D8 Turtle risk doctrine T4-CONFIRMED; D9 robustness doctrine T4-CONFIRMED.
 - **Artifacts**: pagemap_b4.json (100 entries), cells_b4_results.json (9 cells incl. ILAAJ chains).
 - **Discipline**: 0 bakes, 0 engine changes, 0 hankar. Baseline UNTOUCHED. Next: b5 (p367-432 CH6+CH7).
+
+[BOOK#5 KAUFMAN b5] (2026-12-09) — CH6 Regression end + CH7 Time-Based Trend Calculations, p367-432, 66/66 ZERO-MISS
+- Reading: CH6 end (confidence bands 1.65s/1.96s, regression-vs-MA lag distinction, slope method + delta-slope, Chande forecast oscillator, slope-ranking > return-ranking Table 6.10, notes) + CH7 complete (forecasting-vs-following, persistence assumption + lag-as-noise-zone, GE error analysis Tables 7.1/7.2 -> 1-day-ahead-only doctrine, momentum/ROC, MA full treatment: calc-period/cycle-phase rule, average-off, WMA step/percentage/group weighting, triangular+Gaussian, pivot-point negative weights, StdAvg, moving-median stuck problem, geometric, accumulative+reset, drop-off effect, exponential smoothing (Hutson 2/(n+1), residual-impact RI 13-14%, Tables 7.3-7.6 log-distribution parameter-spacing trap), double smoothing (=triangular center-weights, exp~sc^2), Blau double-smoothing of price changes, error correction, regularization, Hull MA, lead/lag plotting + Ichimoku, notes).
+- Cells K5-E1..E7 (2508 SPY daily bars, pure python, windows-end-yesterday convention):
+  E1 60d-slope>0 fwd5 17.4/fwd20 64.4 vs slope<0 50.9/239.1; terciles monotone DECREASING 38.1>21.8>16.3 -> MONOTONE-BUT-INVERTED, T1xT5 terminal (drift-era; fading down-slope = hankar-block).
+  E2 delta-slope>0 20.3/82.3 below baseline -> T5 (merged E1 chain).
+  E3 95% confidence-band penetration: upper n=80 fwd20 151.3, lower n=278 fwd20 172.4, both > baseline -> drift-dominance T5 (cross-confirms D5). Bands = risk-shaping not signals.
+  E4 20/50 crossover n=19: fwd20 80.2/-110.9, fwd60 319.5~322.5 (full recovery) -> T2xT5 benchmark-only (for b6 CH8 comparison).
+  E5 momentum20>0 fwd5 21.5 vs <0 35.3 -> persistence INVERTED, T1xT5 terminal — 3rd independent inversion (joins D1 breakout + C3 WRD).
+  E6 forecast-error stdev 1d 3.531 -> 10d 8.433 pct MONOTONE -> T4-CONFIRMED (1-day-ahead-only doctrine validated).
+  E7 EMA(0.10) vs SMA20 signal agreement 95.5% (n=2448) -> T4-CONFIRMED (keep SMA parsimony, no EMA migration).
+- Baselines: fwd5 +25.9 EXACT; fwd20 106.6 / fwd60 322.5 (~0.4bps pure-python rebuild drift vs b4 107.0/323.3 — documented, verdicts unaffected).
+- 0 bakes, 0 engine changes, hankar-0. Baseline EXACT (K5B5_VERIFY 101t +6203.68 / 59.4% / dd -217.42).
+- Artifacts: harness/data/book5_kaufman/pagemap_b5.json (66 entries) + cells_b5_results.json; STATE book5 b5 DONE pages_deep 432.
+- NEXT: b6 (p433-490) CH8 — trend SYSTEMS + Kaufman 6-method comparison (regression-slope vs 5 trending methods) — highest engine-overlap batch.

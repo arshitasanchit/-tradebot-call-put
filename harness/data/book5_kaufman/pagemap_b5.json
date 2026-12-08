@@ -1,0 +1,69 @@
+{
+ "book": "book5_kaufman_trading_systems_methods_6ed",
+ "batch": "b5",
+ "pages": "367-432",
+ "chapters": "CH6 Regression Analysis (end, p367-400) + CH7 Time-Based Trend Calculations (p401-432)",
+ "pages_covered": 66,
+ "zero_miss_assert": "66/66 pages, p367-432 contiguous, no gaps",
+ "figures": [
+  "6.18",
+  "6.19",
+  "6.20",
+  "7.1",
+  "7.2",
+  "7.3",
+  "7.4",
+  "7.5",
+  "7.6",
+  "7.7",
+  "7.8",
+  "7.9",
+  "7.10"
+ ],
+ "tables": [
+  "6.10",
+  "7.1",
+  "7.2",
+  "7.3",
+  "7.4",
+  "7.5",
+  "7.6",
+  "7.7"
+ ],
+ "formula_families": [
+  "linreg slope method + delta-slope faster version",
+  "Chande forecast oscillator (%residual 3d-MA cross)",
+  "momentum/ROC",
+  "SMA + average-off",
+  "WMA front-loaded/step-weighted/percentage/group",
+  "triangular + Gaussian filters",
+  "pivot-point MA (negative weights)",
+  "StdAvg (MA + 5% stdev-change)",
+  "moving median",
+  "geometric MA",
+  "drop-off effect (new-old)/n",
+  "exponential smoothing common form",
+  "Hutson sc=2/(n+1) + residual-impact RI formula",
+  "2nd/3rd-order exponential",
+  "double smoothing (center-weights, sc^2)",
+  "Blau double smoothing of price changes",
+  "error-correction (smoothed errors added back)",
+  "exponential regularization (alpha=w=9)",
+  "Hull MA WMA(2*WMA(p/2)-WMA(p),sqrt(p))",
+  "lead/lag plotting"
+ ],
+ "bake_status_summary": {
+  "NO-ENGINE-CONTENT": 48,
+  "T4-CONFIRMED": 5,
+  "T4-ALIGNED": 8,
+  "NO-EDGE-T5": 5
+ },
+ "top_engine_seekhs": [
+  "1-day-ahead-only doctrine (Table 7.2 error growth, K5-E6 CONFIRMED on SPY 3.53->8.43 monotone) \u2014 engine correctly avoids long-horizon forecasts",
+  "Equally-spaced smoothing-constant testing clusters at tiny MAs (log distribution) \u2014 parameter-grid design trap; validates our T2 spacing screens",
+  "Persistence assumption (direction today = tomorrow) INVERTED on SPY daily at 5-20d (K5-E5) \u2014 mean-reversion microstructure + drift era",
+  "Slope ranking > return ranking for relative strength (Table 6.10) \u2014 noted for multi-asset future, N/A single-name SPY",
+  "Lag is the noise-absorbing zone: reducing lag (HMA, pivot-point, leads) buys whipsaw risk \u2014 supports engine's conservative windows",
+  "'Simple was better' (Table 6.6 polynomial) + 'is it better than momentum?' \u2014 parsimony doctrine cross-confirm"
+ ]
+}

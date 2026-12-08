@@ -146,7 +146,7 @@
    "book2_natenberg(Kaeppel-actual-content)",
    "book3_gatheral"
   ],
-  "current_book": "book5_kaufman_trading_systems_methods_6ed (1561p; batches done b1+b2+b3+b4; 366/1561 deep-read)",
+  "current_book": "book5_kaufman_trading_systems_methods_6ed (1561p; batches done b1+b2+b3+b4+b5; 432/1561 deep-read)",
   "book2": {
    "title_actual": "Jay Kaeppel - The Option Trader's Guide to Probability, Volatility, and Timing (Wiley 2002)",
    "identity_note": "file label Natenberg tha par content Kaeppel hai (grep proof: Natenberg=0, Kaeppel=8; title/copyright pages 2/6/7); real Natenberg library me NAHI hai",
@@ -216,7 +216,7 @@
    "book2": "harness/data/book2_natenberg/book2_kaeppel_pagemap.json (+ staged batches b1_b4/p1_192/p1_256)",
    "book2_pdf_drive": "PENDING (user ne PDF pause kiya tha; book1 PDF uploaded tha, book2 ka compact PDF bana hoke upload karna hai jab user bole)"
   },
-  "next": "BOOK#4 \u2014 user to pick (Carver set / AFML / Kaufman / other from 47 remaining)",
+  "next": "Book#5 b6 (p433-490, CH8 per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL",
   "book3_gatheral": {
    "status": "COMPLETE (BOOK MANTRA 210/210 + ILAAJ rounds 3-4 closed)",
    "pages": "210/210 PDF (print 1-179)",
@@ -332,9 +332,9 @@
    }
   },
   "book5_kaufman": {
-   "status": "b4 DONE (CH4 Charting Systems + CH5 Event-Driven Trends COMPLETE p267-366 zero-miss, 100/100 pages, 36 figures (4.1-4.11, 5.1-5.26), Tables 5.1-5.3, 9 formula families (Dunnigan thrust, sqrt-theory, Nofri, CCI, Wilder SI/ASI, P&F horizontal/vertical counts, adaptive-N, Turtle units); 7 cells K5-D1..D9: D1 N-day-breakout signal-day fwd20/60 UNDERPERFORM baseline all N (T5, ILAAJ terminal - measurement-class mismatch); D2 50%-retracement BELOW chance 6.0% vs 10 (T5 terminal); D5 outside-close both-sides-positive no-asymmetry (T5); D6 Nofri fade +14.1bps drift-noise (T5); D7 3-bar-inside opposite (T5); D8 Turtle risk doctrine T4-CONFIRMED (AdaptiveRiskManager equivalent); D9 Kaufman robustness doctrine T4-CONFIRMED (our T2 screen); 0 bakes 0 engine changes hankar-0) - b5 (p367-432 CH6+CH7) NEXT",
+   "status": "b5 DONE (CH6 Regression end + CH7 Time-Based Trend Calculations COMPLETE p367-432 zero-miss, 66/66 pages, 13 figures (6.18-6.20, 7.1-7.10), Tables 6.10 + 7.1-7.7, 20 formula families (slope method, forecast oscillator, momentum, SMA/WMA/triangular/pivot-point/StdAvg/median/geometric, drop-off effect, exponential smoothing + Hutson + RI + 2nd/3rd-order, double smoothing + Blau + error-corr + regularization, Hull MA, lead/lag plotting); 7 cells K5-E1..E7: E1 slope-method MONOTONE-BUT-INVERTED on SPY (slope<0 fwd5 50.9 vs slope>0 17.4; T1xT5 terminal); E2 delta-slope inverted T5; E3 confidence-band both-sides-positive drift T5 (cross-confirms D5); E4 20/50 crossover n=19 T2xT5 benchmark-only; E5 momentum persistence INVERTED (mom<0 fwd5 35.3 vs mom>0 21.5, T1xT5 terminal \u2014 3rd independent inversion with D1/C3); E6 forecast-error horizon growth CONFIRMED on SPY (3.53->8.43 monotone, 1-day-ahead-only doctrine T4); E7 EMA/SMA equivalence 95.5% T4 (keep SMA parsimony); 0 bakes 0 engine changes hankar-0) - b6 (p433-490 CH8) NEXT",
    "pages_total": 1561,
-   "pages_deep": 366,
+   "pages_deep": 432,
    "source": "/tmp/book5/kaufman6.pdf (113MB, extracted from /tmp/books.zip)",
    "chapter_starts": {
     "CH1": 66,
@@ -387,7 +387,9 @@
     "b3",
     "b3 (167-266)",
     "b4",
-    "b4 (267-366)"
+    "b4 (267-366)",
+    "b5",
+    "b5 (367-432)"
    ],
    "cells_closed": [
     "K5-A1 (measured: ER doctrine confirmed in-engine, 10.5x clean-vs-noisy trade edge)",
@@ -413,13 +415,20 @@
     "K5-D6",
     "K5-D7",
     "K5-D8",
-    "K5-D9"
+    "K5-D9",
+    "K5-E1",
+    "K5-E2",
+    "K5-E3",
+    "K5-E4",
+    "K5-E5",
+    "K5-E6",
+    "K5-E7"
    ],
    "queued_cells": [
     "K5-B5",
     "K5-A1b(retest-after-baseline-shift)"
    ],
-   "next": "b5 (p367-432) CH6 Regression + CH7 Time-Based Trend Systems",
+   "next": "b6 (p433-490) CH8 Time-Based Trend Systems \u2014 systems + 6-method comparison (regression-slope vs 5 trending methods)",
    "k5a1b_verdict": {
     "bake_bar": "FAIL prong-1 (official no-harm) all 5 variants: m0.5/h20 6173.58, m0.5/h10 5823.74, m0.75/p0.33 6188.24, m0.5/p0.20 6173.58, m0.25/p0.10 6160.92 \u2014 all < 6203.68",
     "ilaj": "Wheel-1: same-day ER = look-ahead; causal ER terciles lo+47.18/mid+4.68/hi+128.35 NON-MONOTONE = trade-level edge ABSENT; n=101 tiny window (T2). Wheel-2: causal-window doctrine 3rd independent re-validation; ER = market-level descriptor only, PROVEN-NO-EDGE as trade gate.",
