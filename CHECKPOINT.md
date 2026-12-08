@@ -5911,3 +5911,22 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - Cross-book revalidation: K5-A1b look-ahead catch ne confirm kiya books 1-4 ke causal-gate tests sahi doctrine use karte the (ESS/ERG causal windows) — sirf K5-A1 me tha, corrected.
 
 ### Baseline: UNTOUCHED — official 101t +6203.68 / 59.4% / dd −217.42 EXACT; 10y +25538.47; 130 tests; 50 bakes (49 active). Next: Book#5 b2 (p94-166 CH2) on user "go".
+
+## [mid-round] 2026-12-08 — Books 1-3 FINAL-CAUSE LEDGERS consolidated + CORNER RE-VERIFICATION ALL-CLEAR
+
+**User order**: "kardo [ledgers] and anything pending in these books har ek konka hogaya jo prove hua till core ki not-bakaabke, toh check and verify again."
+
+### 1. Books 1-3 ko Book4-style FINAL-CAUSE LEDGERS mil gaye (2b-M3 format)
+- `final_cause_ledger_book1_sinclair.json` — 298/298 terminal (T4 261 / NO-ENGINE 35 / T7 2); 5 fail-chains terminal: q1 estimator-spread (T5+T1, 18-variant official proof), q5 Kelly (T5+T1, exp169/177 cascade), q7/q8 (T5+T4), q13 (T2 era), q2-flip (T2, direction holds magnitude era-dependent)
+- `final_cause_ledger_book2_natenberg.json` — 288/288 terminal (NO-ENGINE 262 / T4 26); 3 fail-chains terminal: B2-2 (T5 U-shape), B2-4 (T2 era-fail), B2-10 (T5 flat)
+- `final_cause_ledger_book3_gatheral.json` — 210/210 terminal (NO-ENGINE 141 / T4 69); 3 fail-chains terminal: B3-C1 (T1 path-dependence), B3-D1 (T2 small-n sign-instability), B3-E1 (T2+T1 edge-on-stress-days); 4 PE cells (IV/OI-chain)
+- Derivation: EXISTING per-page dispositions ka documented mapping — **koi naya verdict invent NAHI**, consolidation only. 5-book ledger set ab uniform (1+2+3+4+5-partial).
+
+### 2. CORNER RE-VERIFICATION SWEEP — ALL CLEAR (`reverify_books1234_corner_sweep.json`)
+- Check-1: har book artifact scan → **0 open states** (ILAAJ-OPEN/NEEDS-RUN/open_pages>0: zero)
+- Check-2: **11/11 positive-proof artifacts EXIST** (q1/q5/q7_q8/q13/q2flip, book2 round2, book3 round2, book4 ledger+sweep, K5-A1b, retro-sweep)
+- Check-3: PE inventory consolidated — book1: PE-SMILE; book2: 0; book3: 4 cells; book4: 4 T7 pages — sab EK unlock pe: historical IV/OI-chain data (ivolatility.com enabler Book4 se documented)
+- Check-4: har PROVEN-NO-EDGE numbered-proof artifact ke saath (decile tables / variant sweeps / era-splits) — bina-proof wala "not-capable" claim ZERO
+- Check-5: baseline LIVE EXACT — `REVERIFY: 101t net +6203.68 win 59.4% dd -217.42` ✅
+
+**Verdict**: Books 1-4 ke har ek kone me proof hai — jo "not possible" nikla wo POSITIVE PROOF ke saath closed hai, jo pending hai wo sirf EXTERNAL DATA (IV/OI-chain) pe hai. 0 hankar, 0 open fails. Next: Book#5 b2 on user "go".

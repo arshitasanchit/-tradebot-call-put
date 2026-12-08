@@ -2,7 +2,7 @@
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
  "last_exp": 297,
  "next_exp": 297,
- "last_round_name": "book5-kaufman-b1-closure-k5a1b-fail-ilaj + 2b-BAKE-BAR-EVERY-PAGE rule + retro-sweep-books1234-COMPLETE",
+ "last_round_name": "books1-3 final-cause ledgers consolidated + corner re-verification sweep ALL-CLEAR",
  "last_round_commit": "exp297j-belock-closed",
  "last_housekeeping": "undo+redo round (exp111+112 revert, 69% baseline RECOVERED + restored, canonical data re-committed)",
  "official_baseline": {
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "BOOK#5 Kaufman b2 (p94-166 CH2 Basic Concepts) deep-read zero-miss per 16-batch plan; har page bake-bar se guzarna (new rule); page-map + cells staged harness/data/book5_kaufman/",
+ "next_action": "Books 1-4 fully closed + certified. Next = Book#5 Kaufman b2 (p94-166 CH2 Basic Concepts) on user 'go'.",
  "pending_user": "user order 'han chalao [K5-A1b] and update rules...' \u2014 DONE: rule baked AGENTS.md, K5-A1b tested+failed+ILAAJ-terminal, retro-sweep complete. Next = b2 on user 'go'.",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -403,6 +403,17 @@
     "artifact": "harness/data/retro_bakebar_sweep_books1234.json",
     "result": "books1-4 SATISFIED \u2014 0 NEEDS-RUN, 0 ILAAJ-OPEN, number-bakes 0/0/0/0; live-repo verified (q1..q22, B2-*, B3-A..E, B4 48 cells + ledger + sweep)"
    }
+  },
+  "final_cause_ledgers": {
+   "book1_sinclair": "final_cause_ledger_book1_sinclair.json \u2014 298/298 terminal (T4 261 / NO-ENGINE 35 / T7 2); 5 fail-chains terminal (q1 T5+T1, q5 T5+T1, q7/q8 T5+T4, q13 T2, q2 T2)",
+   "book2_natenberg": "final_cause_ledger_book2_natenberg.json \u2014 288/288 terminal (NO-ENGINE 262 / T4 26); 3 fail-chains terminal (B2-2 T5, B2-4 T2, B2-10 T5)",
+   "book3_gatheral": "final_cause_ledger_book3_gatheral.json \u2014 210/210 terminal (NO-ENGINE 141 / T4 69); 3 fail-chains terminal (B3-C1 T1, B3-D1 T2, B3-E1 T2+T1); 4 PE cells",
+   "book4_carver": "(existing) 348/348 terminal",
+   "derived": "consolidation-only, koi naya verdict invent nahi \u2014 per-page dispositions ka documented mapping"
+  },
+  "corner_reverification": {
+   "artifact": "reverify_books1234_corner_sweep.json",
+   "result": "ALL CORNERS VERIFIED \u2014 0 open states (artifacts scan), 11/11 positive-proof artifacts EXIST, PE-family ek unlock pe (IV/OI-chain data), baseline live EXACT REVERIFY +6203.68/59.4/-217.42"
   }
  },
  "final_cause_audit": "COMPLETE: 804/804 pages, 14 fail-chains all terminal (T1-T7 taxonomy in harness/data/final_cause_ledger_books123.json); zero open applicable cells; convergence = engine edge is stress-day long-premium expansion protected by path-architecture; 0 bakes; baseline EXACT"
