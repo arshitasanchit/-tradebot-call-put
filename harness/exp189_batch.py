@@ -143,8 +143,13 @@ H8_BASELINE = json.load(gzip.open(H8_JSON, "rt")) if H8_VOLSPIKE else {}
 VIXRSI_GATE = bool(OV.get("vixrsi_gate", False))
 VIXRSI_HI = float(OV.get("vixrsi_hi", 90.0))
 VIXRSI_MULT = float(OV.get("vixrsi_mult", 1.0))  # 1.0 = EXACT-safe off
+# exp300 SETU bridges: PUT-block on VIX-spike-fade days (drift up = PUT fights it);
+# xonly = flag sirf RSI2 cross-above day pe (spike START, sustained nahi).
+VIXRSI_PUTBLOCK = bool(OV.get("vixrsi_putblock", False))
+VIXRSI_XONLY = bool(OV.get("vixrsi_xonly", False))
+VIXRSI_ON = VIXRSI_GATE or VIXRSI_PUTBLOCK
 VIXRSI_JSON = os.environ.get("HARNESS_VIXRSI_JSON", "harness/data/vix_rsi2_baseline.json.gz")
-VIXRSI_DAYS = json.load(gzip.open(VIXRSI_JSON, "rt")) if VIXRSI_GATE else {}
+VIXRSI_DAYS = json.load(gzip.open(VIXRSI_JSON, "rt")) if VIXRSI_ON else {}
 # B3-D1 ILAAJ: al_mid_pctl > 0 switches the al_mid gate from absolute band to era-stable
 # HIGH-for-regime percentile (prev-VIX >= trailing-252d pctl). 0.0 = absolute-band mode.
 AL_MID_PCTL = float(OV.get("al_mid_pctl", 0.0))
@@ -954,7 +959,9 @@ _h8_spike_dn = False
 entries_h8 = 0
 _vix_dy = None
 _vix_flag = False
+_vix_prsi = 0.0
 entries_vix = 0
+vixr_blocks = 0
 for bar in bars:
     ts = naive(bar.timestamp)
     bar_i += 1
@@ -989,10 +996,12 @@ for bar in bars:
         _h8_base = H8_BASELINE.get(dy, {}).get(str(ts.hour * 60 + ts.minute))
         _h8_spike_dn = bool(_h8_base is not None and _h8_pc is not None and bar.close < _h8_pc and bar.volume >= H8_SPIKE * _h8_base)
     _h8_pc = bar.close
-    if VIXRSI_GATE and dy != _vix_dy:
+    if VIXRSI_ON and dy != _vix_dy:
         _vix_dy = dy
         _vd = VIXRSI_DAYS.get(dy)
-        _vix_flag = bool(_vd is not None and _vd.get("rsi2", 0.0) > VIXRSI_HI and _vd.get("ma_ok"))
+        _vix_rsi = float(_vd.get("rsi2", 0.0)) if _vd else 0.0
+        _vix_flag = bool(_vix_rsi > VIXRSI_HI and _vd is not None and _vd.get("ma_ok") and (not VIXRSI_XONLY or _vix_prsi <= VIXRSI_HI))
+        _vix_prsi = _vix_rsi
     if PUT_RANGEFLOOR > 0.0 or SANITY_BLOCK:
         _rf_c = bar.close
         _rf_hi = _rf_c if _rf_hi is None else max(_rf_hi, _rf_c)
@@ -1743,6 +1752,10 @@ for bar in bars:
             if LATEUP_SIZE != 1.0 and _lateup and qty > 0:
                 qty = max(1, int(qty * LATEUP_SIZE))
                 entries_lateup += 1
+            if VIXRSI_PUTBLOCK and _vix_flag and dd.value == "put":
+                _rej(ts, "vixrsi_putblock")
+                vixr_blocks += 1
+                continue
             _bsneg = bool(_bs_val is not None and _bs_val <= -1)
             if BSNEG_SIZE != 1.0 and _bsneg and qty > 0:
                 qty = max(1, int(qty * BSNEG_SIZE))
@@ -1814,6 +1827,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_bsneg=entries_bsneg,
            entries_h8=entries_h8,
            entries_vix=entries_vix,
+           vixr_blocks=vixr_blocks,
            entries_open20=entries_open20,
            entries_wm=entries_wm,
            entries_crashfade=entries_crashfade,

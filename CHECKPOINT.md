@@ -6126,3 +6126,18 @@ Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains,
 - **Bakes: 0 is batch me** (total 50 / 48 active unchanged). Baseline UNTOUCHED (EXACT + 10y base dono reproduced).
 - Tests 130/130 ✓. Files: `harness/exp299_b10_cells.py`, `harness/exp299_vix_baseline.py`, `harness/data/vix_rsi2_baseline.json.gz`, `harness/data/book5_kaufman/{pagemap_b10,cells_b10_results}.json`, worker `exp189_batch.py` +VIXRSI knobs (default-off).
 - **Next**: b11 = CH21 System Testing (book p905+) — user go pe. Retroactive clause (books 1–4 pending cells) b10-batch ke baad queued.
+
+## [exp300] J7 SETU BRIDGE CHAKRA — saare bridges try kiye, ALL DEAD → TERMINAL CAUSE mila (2026-12-08)
+- User order: "setu bridge banao, jitne bhi bridge hain jo bake ho sake try karo". Teeno bridge banaye, sab honest-test kiye:
+- **Bridge A — engine PUT-block** (VIX-fade din PUT entries block, kyunki drift up = PUT fights it): worker knob `vixrsi_putblock` (+`vixrsi_xonly` cross-only refine). EXACT ✓. 60d: 1 blocked = WINNER (−194). 10y: `vixrpb` 4282t +20,824.81 (40 blocked, **−4,713.66**) / `vixrpbx` +22,121.12 (32 blocked, **−3,417.35**). **DEAD** — engine PUTs un dino pe avg +107 PROFITABLE (hypothesis ka exact ulta).
+- **Bridge B — engine CALL-boost**: exp299 me hi DEAD (+0.08%/+0.16%, dd unchanged).
+- **Bridge C — standalone swing book** (`exp300_swing_book.py`, asli Connors vehicle): 8-variant sensitivity grid + factor reconciliation.
+  - Kaufman exact rule (e90_x65_h10): **n=111 net −614.7, pre-era −1,633** = NEGATIVE.
+  - Sirf positive family (e90_x50_h5 +1,503) bhi pre-era −480 = **fails both-era bar**.
+  - Exposure-adjusted edge vs SPY drift: **har config me NEGATIVE** (best −567 bps) = rule un dino pe buy-hold se bhi worse.
+  - Strictly-causal (prev-day) version: all-negative (−614.7).
+- **RECONCILIATION (root-cause of the scan)**: cells-scan ka +556.6 bps / n=19 = **RSI-across-VIX-data-gap artifact** (Wilder smoothing gaps pe toota → 19 fake trades). Clean same-day RSI: n=113, avg sirf +10.1 bps. Costs lagane par +912. Par yeh bhi beta-disguise.
+- **TERMINAL CAUSE (cause-ka-cause complete, hankar-0)**: Connors rule me transfer-layak alpha tha hi nahi — jo dikha tha wo (1) indicator artifact + (2) **beta-disguise** (post-2022 bull-drift ka capture; pre-era negative). Chakra CLOSED, no cause left.
+- **NEW DOCTRINE CANDIDATE — BETA-DISGUISE BAR**: koi bhi long-only daily rule bake se pehle (1) exposure-adjusted SPY-drift ko haro, (2) clean-indicator check (RSI/smoothing across data gaps) pass kare. (J1 dip-drift, J4 vol-magnet — dono isi family ke pakke hue the; ab formal bar hai.)
+- Tests 130/130 ✓. Baseline UNTOUCHED. Files: `harness/exp300_swing_book.py`, `harness/data/exp300_swing_book_results.json`, worker +`vixrsi_putblock/vixrsi_xonly` knobs (default-off EXACT-safe), cells_b10 J7 setu-section updated. STATE last_exp=300.
+- **Next**: b11 = CH21 System Testing — user go pe.

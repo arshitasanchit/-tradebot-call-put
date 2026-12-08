@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 299,
- "next_exp": 300,
- "last_round_name": "exp299-BOOK5-KAUFMAN-b10-CH18-19-20 (p792-905 PDF812-925 zero-miss, K5-J1..J10 cells, ZERO BAKE, J7 engine NO-TRANSFER = AUDIT-R!=ENGINE-R 4th confirm)",
+ "last_exp": 300,
+ "next_exp": 301,
+ "last_round_name": "exp300-J7-SETU-BRIDGES-ALL-DEAD-TERMINAL (putblock/call-boost/swing-book) - beta-disguise + scan-artifact terminal cause; BETA-DISGUISE doctrine candidate",
  "last_round_commit": "exp297j-belock-closed",
  "last_housekeeping": "import sweep 2: 8 Kaggle dudesurfin SPY-EOD parquets LOST (/tmp-only, ledger #7 OPEN \u2014 derived exp222_daily_gex.csv survivor committed); books 22/22 extracts match; VIX chain complete; bootstrap PASS",
  "official_baseline": {
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "b10 CLOSED: 114 pages zero-miss (CH18 Price Distribution + CH19 Multi Time Frames + CH20 Advanced Techniques; STATE 'CH14' label corrected, book-page offset=20). 10 cells K5-J1..J10 run (daily SPY 10y + VIXCLS): ZERO bakeable. CONFIRMED informational: J5 lagged-RV vol-expansion, J6 rule9 TR3->next-day range (+65%), J8 noise coin-flip (50.7%), J4 spike=regime marker (ASYMMETRY 4th alignment). J7 Connors VIX-RSI2 scan-pass (+556bps, n=19, 78.9%WR) but engine-verify NO-TRANSFER (10y vixr15 +21.23/vixr20 +40.33 on +25,538 base, 39/4322 boosted, dd unchanged) - bridge: swing-book vehicle. Next: BOOK#5 b11 (CH21 System Testing, book p905+) on user go. Books library 61 PDFs durable.",
+ "next_action": "exp300 SETU chakra CLOSED-TERMINAL. Bridge A putblock DEAD (engine PUTs on VIX-fade days +107 avg profitable; 10y vixrpb -4713 / vixrpbx -3417). Bridge B call-boost DEAD (exp299, +0.08% noise). Bridge C swing book DEAD (exp300_swing_book.py: Kaufman exact rule e90_x65 NEGATIVE -615; edge-vs-drift negative every config, best -567; pre-2022 negative every config; strictly-causal prev-day all-negative). TERMINAL CAUSE: Connors +556bps scan = RSI-across-VIX-data-gap artifact (clean n=113 avg +10.1) + beta-disguise (post-2022-only drift capture, no alpha). NEW doctrine candidate: BETA-DISGUISE bar = long-only daily rules must (1) beat exposure-adjusted SPY drift, (2) survive clean-indicator check. Next: BOOK#5 b11 (CH21 System Testing, book p905+) on user go.",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",

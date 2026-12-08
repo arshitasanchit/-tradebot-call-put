@@ -46,7 +46,7 @@
     "verdict": "NO BAKE - AUDIT-R != ENGINE-R 4th confirm"
    }
   },
-  "batch_verdict": "b10: ZERO bakeable candidates. CONFIRMED/informational: J5 (lagged RV vol-expansion), J6 rule-9 (TR3->next-day range), J8 (noise coin-flip doctrine), J4 (spike=regime marker, ASYMMETRY-aligned 4th). Fails/noise: J1 (inverted-up), J2, J3, J9 (mixed), J10. J7 scan-pass but engine NO-TRANSFER."
+  "batch_verdict": "b10: ZERO bakeable candidates. CONFIRMED/informational: J5 (lagged RV vol-expansion), J6 rule-9 (TR3->next-day range), J8 (noise coin-flip doctrine), J4 (spike=regime marker, ASYMMETRY-aligned 4th). Fails/noise: J1 (inverted-up), J2, J3, J9 (mixed), J10. J7 scan-pass but engine NO-TRANSFER. | exp300 SETU: all 3 bridges (putblock/call-boost/swing-book) DEAD -> J7 terminal = beta-disguise + scan-artifact; NEW doctrine candidate: BETA-DISGUISE bar (long-only daily rules must beat exposure-adjusted SPY drift + clean-indicator check)."
  },
  "cells": {
   "K5-J1": {
@@ -312,7 +312,37 @@
     "wheel2_seekh": "daily-context regime gates add ~nothing on top of engine's existing VIX/regime conditioning (al_mid, vix_put_side, crush gates already own those days); daily-standalone edges need a daily/swing vehicle the bot does not have",
     "terminal": "vehicle-mismatch T1xT2 + filter-redundancy, family-aligned - no cause left"
    },
-   "status": "CLOSED-NO-TRANSFER (SETU BRIDGE-PENDING: swing-book vehicle out of engine scope)"
+   "status": "CLOSED-NO-TRANSFER -> exp300 SETU CLOSED-TERMINAL (beta-disguise + scan-artifact; 0 bridges survived)",
+   "setu_bridges_exp300": {
+    "bridge_A_putblock": {
+     "official_60d": "1 blocked, blocked trade = WINNER (-194.15)",
+     "teny": {
+      "vixrpb": "4282t +20824.81 (40 blocked, -4713.66 vs base)",
+      "vixrpbx": "4290t +22121.12 (32 blocked, -3417.35)"
+     },
+     "verdict": "DEAD - engine PUT entries on VIX-fade days are +107 avg PROFITABLE (opposite hypothesis)"
+    },
+    "bridge_B_call_boost": {
+     "ref": "exp299 vixr15/vixr20",
+     "verdict": "DEAD (+0.08%/+0.16% noise, dd unchanged)"
+    },
+    "bridge_C_swing_book": {
+     "module": "exp300_swing_book.py",
+     "grid": {
+      "e90_x65_h10": "n=111 net -614.7 (Kaufman exact rule NEGATIVE; pre -1633)",
+      "e90_x50_h5": "n=109 net +1503.6 BUT pre -480.4 (fails both-era), monster 23.2%",
+      "e80_x65_h5": "n=207 net -929.1 (pre -3096.8)"
+     },
+     "reconciliation": {
+      "cells_repl_same_day_nocap_nocost": "n=113 net +1138.6 avg +10.1 WR 66.4 (cells scan +556/n=19 was RSI-across-data-gap ARTIFACT)",
+      "same_day_nocap_cost": "+912.6, edgeVsDrift -793.2",
+      "prev_day_strict_causal": "-614.7 (ALL-negative)",
+      "edge_vs_drift_best_case": "-567.2 bps = UNDERPERFORMS buy-hold on same exposure days"
+     },
+     "verdict": "DEAD - beta-disguise: post-2022-only drift capture, pre-era negative, exposure-adjusted negative"
+    },
+    "terminal_cause": "Connors edge = beta-disguise + scan artifact (RSI across VIX data gaps inflated n=19/+556bps). Properly measured: no alpha exists to transfer. No cause left - chakra closed."
+   }
   },
   "K5-J8": {
    "claim": "Kaufman p868 noise: ~50% of moves reverse next day; equity index = highest-noise class so trend signals fire late",
