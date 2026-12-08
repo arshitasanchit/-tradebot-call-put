@@ -4,7 +4,7 @@
   "next_exp": 297,
   "last_round_name": "book5-kaufman-b2-CH2-complete-zero-miss + K5-B1 kurtosis-overfit ILAAJ terminal",
   "last_round_commit": "exp297j-belock-closed",
-  "last_housekeeping": "import round 2026-12-08: chat backups 1-4 RAW archive harness/data/chat_transcripts/ (61,074 lines), ledger #6 IMPORTED-COMPLETE",
+  "last_housekeeping": "import sweep 2: 8 Kaggle dudesurfin SPY-EOD parquets LOST (/tmp-only, ledger #7 OPEN — derived exp222_daily_gex.csv survivor committed); books 22/22 extracts match; VIX chain complete; bootstrap PASS",
   "official_baseline": {
     "net": 6203.68,
     "win_pct": 59.4,
