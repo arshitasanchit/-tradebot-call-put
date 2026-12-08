@@ -113,10 +113,12 @@ close hogi jab item import ho jaye ya user explicitly close kare.
 | 3 | Purane transcript datasets: Neeraj Joshi 11MB (1231), Graystone 1098, 5-channel 1909, nq_cam 79 | Upload area session-ephemeral; us waqt raw files repo me copy nahi hui (sirf scan verdicts commit hue) | Verdicts + family-maps committed (exp153-155, exp158, exp160-162); repeat-scan chahiye to user dobara attach karega — raw size ~30MB total, aate hi books/harness/data me archive hoga (ab rule #1 ke hisaab se) | user (re-attach) | OPEN (verdicts final — re-attach sirf re-scan ke liye) |
 | 4 | exp1-81 micro-records (per-trade curl-level detail, /tmp scripts) | Pre-harness era: scripts /tmp me rehte the; git history exp111/112 pe squash | Har round ka data-curve COMMIT MESSAGES me; patterns verify84b.py + scan_template.py me preserved; exp180 ne P1 (exp1-45) family-level 100% map kiya — micro-granularity ki kami hai, knowledge ki nahi | NONE (physically gone — documented, recover nahi hoga) | CLOSED-AS-IMPOSSIBLE (family-level coverage 100%, exp180 proof) |
 
+| 6 | Chat backups 1-4 (4 txt transcripts, 61,074 lines — bot-build se bakes#50 tak poori yaadash) | Upload area session-ephemeral; import round 2026-12-08 tak raw repo-copy nahi thi | **IMPORTED-COMPLETE:** `harness/data/chat_transcripts/` (chat1-exp1-111 / chat2-exp112-188 / chat3-exp189-266 / chat4-exp267-297j + README) | agent | IMPORTED-COMPLETE (2026-12-08) |
 | 5 | books.zip library (50 trading/quant PDFs, 1.16GB) — Google Drive se aaya 2026-12-06 | GitHub 100MB/file limit (sabse chhoti bhi >100MB nahi, sabse badi 212MB); PDFs repo me commit NAHI hongi (size + copyright) | Pura inventory staged: `harness/data/books_library_import.json` (naam, size, Drive file-id, recovery command). Sandbox me `/tmp/books/` scratch. Re-download: `gdown` drive.google.com/uc?id=1WfG8rs-txUriZaRXQz9zvL2G91IN-y2n (link-share ON chahiye) | user (Drive re-share) → agent | IMPORTED-COMPLETE (inventory durable, raw /tmp-scratch) |
 
 **Sweep-status (har session/round ke end me update):** is ledger ke alawa
-koi un-imported item NAHI hai (13-area crosscheck: 2 chats, AGENTS,
+koi un-imported item NAHI hai (13-area crosscheck: 4 chat backups (ab repo
+ke `harness/data/chat_transcripts/` me durable), AGENTS,
 CHECKPOINT, JOURNEY, RESTORE, README, harness/README, STATE all-fields,
 config, harness/ scripts+data, books/, git+tests — sab imported). Naya
 session aaye to pehla kaam: ye table refresh + uploads check.
