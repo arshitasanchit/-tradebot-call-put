@@ -6252,3 +6252,48 @@ Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains,
 
 **Location**: AGENTS.md section 9 (full formal form + avatars: BOOK MANTRA 2b, SETU CHAKRA 7, ILAAJ CHAKRA/TWO WHEELS 8, SEEKH-CHAKRA exp278 — sab ab iske special cases).
 **Quality dwar unchanged**: bake-bar 5/5 + MASTER BAKE GAUNTLET (CHECKPOINT [exp303]) — mantra = fishing license NAHI.
+
+---
+
+## [exp304] BOOK#5 b12 — CH22 Practical Considerations (book p983-1026 / PDF p1003-1046)
+
+**Read**: zero-miss 44/44 pages, pagemap_b12.json (runs census, Martingales, extreme events,
+Gustafson, S/M/E zones, Commodex, limits, silver/NASDAQ, Lukac similarity, ISAM).
+
+**Cells**: `harness/exp304_b12_cells.py` K5-M0..M9 on SPY daily 10y (buy-hold +13,435.7 bps)
++ `harness/exp304_b12_gauntlet.py` scan-stage bars on survivors.
+
+- **M0** C1 cross-impl check: MA60 two ways, 0/2508 mismatch PASS
+- **M1** Theory of Runs: SPY up/down runs ~ iid coin (mean 2.013 vs 2.0; census tracks geometric;
+  max 9/2504d) -> book's runs-departure claim NOT confirmed on SPY, no runs edge
+- **M2** Martingales-with-trend: mart_cap8 gross 18717 > ma60_8x 14499 = SCAN ILLUSION, killed at
+  3 bars: monster top5 = 128.8% of net (47 monsters = 394.7%); BETA-DISGUISE -5.11 bps/day
+  (expo 2.346u, drift 12.57 vs strat 7.47); dd -14545. Book Table 22.4 (capped worst on S&P)
+  CONFIRMED. NO BAKE
+- **M3** Anti-martingales: all caps < fixed 8x; no-cap era-fragile (pre -446) = book no-cap
+  warning confirmed. NO BAKE
+- **M4** Gustafson (dn4 buy next open / up5 / 8d): 51t 66.7% WR vs book 76%; holding-matched
+  drift 40.4 > 22.7 avg -> timing -902 bps. NO BAKE
+- **M5** S/M/E zones: E n=7 NOISE; S/M BETA-DISGUISE FAIL (-1.23/-2.33 bps/day). Impl erratum:
+  v1 per-trade accounting missed holding P&L -> exposure-accounting (C10) authoritative. NO BAKE
+- **M6** Similarity (Tables 22.6-22.9): corr declines with period gap (10_20 0.655 > 10_60
+  0.459), all positive, same-side 72.7% in book band 54-83% -> doctrine CONFIRMED, correlated-
+  risk input to CH23. No P&L rule
+- **M7** Shock-reversal (3.5x ATR10 census = exp302 aligned, 6 shocks, all down): 5d drift
+  +162 bps 6/6 directionally consistent but n=6 NOISE -> C7 standing monitor
+- **M8** Crisis MA-disconnect: shock-day MA10/60 disagreement 33.3% vs 27.3% baseline, n=6
+  NOISE -> C7 monitor
+- **M9** Data census: 0 O/C-outside-H-L, 0 gaps>6d, 27 moves>4% = real shocks. DATA CLEAN
+
+**ILAAJ TWO WHEELS** (`harness/data/exp304_ilaj_round.json`): C10 EXPOSURE-ACCOUNTING RULE
+(holding>1bar evaluators must accumulate units*ret daily; per-trade snapshots 1-bar only),
+C11 BETA-DISGUISE BAR 2ND CONFIRM (sizing overlays = highest-risk disguise class),
+C12 RARE-EVENT NOISE CEILING (n<10 directionally-consistent claims = MONITOR status via C7).
+
+**UNIVERSAL MANTRA ledger**: every b12 page passed through mantra -> cells above + pagemap
+T4-registry entries; ZERO BAKE from b12; baseline UNTOUCHED.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd -217.42 boosted 0`.
+
+**Next**: BOOK#5 b13 (CH23 Risk Control, book p1027+) on user go; pending syncs: SETU registry
+exp296-304, SEEKH-CHAKRA batch-3.
