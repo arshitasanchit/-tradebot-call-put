@@ -19,7 +19,7 @@ os.makedirs(OUT, exist_ok=True)
 JOBS = [p for p in sorted(glob.glob("/tmp/era163_*.csv")) if "bj" not in p]
 
 WORKER = r'''
-import sys, os, json, math
+import sys, os, json, math, gzip
 sys.path.insert(0, %(repo)r)
 sys.path.insert(0, os.path.join(%(repo)r, 'harness'))
 from verify84b import bars, naive, fracs_for, EV_DAYS, load_vix_spikes
@@ -121,6 +121,20 @@ AL_HOT_DDMAX = float(OV.get("al_hot_ddmax", 0.5))  # boost only when balance wit
 AL_MID_MULT = float(OV.get("al_mid_mult", 1.0))
 AL_MID_LO = float(OV.get("al_mid_lo", 16.0))
 AL_MID_HI = float(OV.get("al_mid_hi", 20.0))
+
+# K5-H8 ENGINE-APPLY-CANDIDATE #1 (Kaufman b8x seekh, chat-4 surgery resume):
+# per-bar same-interval volume-spike down-bar bounce boost — boost ONLY on the
+# spike bar itself (chat-4 proof: post-spike entries = 0.0 bps DEAD). Causal
+# IV baseline: expanding prior-days-only same-hm volume mean, min-history
+# guard. Default off = EXACT-safe.
+H8_VOLSPIKE = bool(OV.get("h8_volspike", False))
+H8_SPIKE = float(OV.get("h8_spike", 3.0))
+H8_MINHIST = int(OV.get("h8_minhist", 120))
+H8_MULT = float(OV.get("h8_mult", 1.0))  # 1.0 = EXACT-safe off
+# precomputed causal expanding baseline (exp298) — per-chunk expanding state
+# can never reach minhist inside 21d subprocess chunks (root-cause fix)
+H8_JSON = os.environ.get("HARNESS_H8_JSON", "harness/data/h8_iv_baseline.json.gz")
+H8_BASELINE = json.load(gzip.open(H8_JSON, "rt")) if H8_VOLSPIKE else {}
 # B3-D1 ILAAJ: al_mid_pctl > 0 switches the al_mid gate from absolute band to era-stable
 # HIGH-for-regime percentile (prev-VIX >= trailing-252d pctl). 0.0 = absolute-band mode.
 AL_MID_PCTL = float(OV.get("al_mid_pctl", 0.0))
@@ -925,6 +939,9 @@ _pos_minlo = None
 _pos_open_i = -1
 bar_i = 0
 peak, equity, max_dd = START_BAL, START_BAL, 0.0
+_h8_pc = None
+_h8_spike_dn = False
+entries_h8 = 0
 for bar in bars:
     ts = naive(bar.timestamp)
     bar_i += 1
@@ -955,6 +972,10 @@ for bar in bars:
     _day_lo = bar.low if _day_lo is None else min(_day_lo, bar.low)
     window.append(bar)
     j_in_day += 1
+    if H8_VOLSPIKE:
+        _h8_base = H8_BASELINE.get(dy, {}).get(str(ts.hour * 60 + ts.minute))
+        _h8_spike_dn = bool(_h8_base is not None and _h8_pc is not None and bar.close < _h8_pc and bar.volume >= H8_SPIKE * _h8_base)
+    _h8_pc = bar.close
     if PUT_RANGEFLOOR > 0.0 or SANITY_BLOCK:
         _rf_c = bar.close
         _rf_hi = _rf_c if _rf_hi is None else max(_rf_hi, _rf_c)
@@ -1724,6 +1745,9 @@ for bar in bars:
             if NONCARRIER_ADAPT and _nc_tag and len(nc_hist) >= NONCARRIER_ADAPT_K and sum(nc_hist[-NONCARRIER_ADAPT_K:]) < 0 and qty > 0:
                 qty = max(1, int(qty * NONCARRIER_ADAPT_SIZE))
                 entries_on_nc += 1
+            if H8_VOLSPIKE and H8_MULT != 1.0 and _h8_spike_dn and qty > 0:
+                qty = max(1, int(qty * H8_MULT))
+                entries_h8 += 1
             if not _fvt_entered_bar and not _m15_entered_bar and qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 _rej(ts, "taken")
                 open_side = dd.value
@@ -1768,6 +1792,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            friend_ddbreak_blocks=friend_ddbreak_blocks,
            entries_lateup=entries_lateup,
            entries_bsneg=entries_bsneg,
+           entries_h8=entries_h8,
            entries_open20=entries_open20,
            entries_wm=entries_wm,
            entries_crashfade=entries_crashfade,

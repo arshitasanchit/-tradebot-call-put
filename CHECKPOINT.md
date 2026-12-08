@@ -6108,3 +6108,10 @@ Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains,
 ### Discipline
 - 0 bakes, 0 engine changes, hankar-0. Baseline verified EXACT below before commit.
 - Baseline verified EXACT post-b9: K5B9_VERIFY 101t net +6203.68 win 59.4% dd -217.42
+
+## [exp298] K5-H8 ENGINE SURGERY (chat-4 resume) — NO BAKE
+- Surgery: worker knob H8_VOLSPIKE (default-off EXACT-safe) + precomputed causal expanding same-interval IV baseline (exp298_h8_baseline.py -> harness/data/h8_iv_baseline.json.gz, minhist120, prior-days-only). ROOT-CAUSE FIX: 10y 120x21d chunks me per-chunk expanding cnt max 21 < minhist 120 — baseline file bridge.
+- Official 60d: h8_mult 1.5 -> +6186.08 (n=3 entries, NOISE band); 3.0 -> +6127.98. EXACT off: 101t +6203.68 ✓
+- 10y: base 4322t +25,538.47 (pre +11,810/post +13,729, worstDD -938.13); H8-1.5 +24,071.66 (dono eras worse); H8-2.0 +24,051.97 (dono eras worse).
+- VERDICT: NO BAKE — b8x +7bps all-bars down-bounce edge engine entries par transfer nahi hota (AUDIT-R != ENGINE-R 3rd confirm; official n=3). SETU: BRIDGE-PENDING (next: spike-bar EXIT/TP vehicle change; engine-entry coincidence structural study).
+- Baseline UNTOUCHED. 130 tests ✓. Results: harness/data/exp298_h8_engine_results.json
