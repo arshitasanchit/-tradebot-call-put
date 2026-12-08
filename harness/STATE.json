@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 306,
- "next_exp": 307,
- "last_round_name": "exp306-BOOK5-b14-CH24-Diversification-Portfolio-Allocation (10 cells K5-O0..O9 + gauntlet; ZERO bake; ILAAJ C15 beta-disguise 4th confirm)",
- "last_round_commit": "exp306-b14-ch24",
+ "last_exp": 307,
+ "next_exp": 308,
+ "last_round_name": "exp307-BOOK5-UNIVERSAL-MANTRA-RETRO-AUDIT (partial compliance; CRITICAL: CH14/15/16/17-open 175 pages NEVER READ - extraction-switch hole; b15 queued)",
+ "last_round_commit": "exp307-mantra-retro-audit",
  "last_housekeeping": "import sweep 2: 8 Kaggle dudesurfin SPY-EOD parquets LOST (/tmp-only, ledger #7 OPEN \u2014 derived exp222_daily_gex.csv survivor committed); books 22/22 extracts match; VIX chain complete; bootstrap PASS",
  "official_baseline": {
   "net": 6203.68,
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "exp306 COMPLETE: BOOK#5 b14 (CH24 Diversification and Portfolio Allocation, PDF 1119-1166) ZERO BAKE - 10 cells K5-O0..O9: O1 diversification curve confirmed; O2 crisis-corr MONITOR (n=6); O3 equal-dollar=equal-risk (no diff); O4 mean-variance intermittent-cov failure CONFIRMED (corr gap -0.161); O5 vol-stabilization IR 0.10->0.244 but gauntlet KILLED (timing -3.46 to -3.91/day = risk-normalizer not alpha); O6 GA concentration 87.3% confirmed, GA loses OOS, KILLED (-4.06/day); O7 re-opt freq tested (no rule); O8 capping descriptive; O9 data clean; impl_erratum: O5 v1 unit-bug caught by C13 (2/2 catches); ILAAJ C15 = BETA-DISGUISE 4TH CONFIRM (allocation overlays join sizing/timing class). BOOK#5 Kaufman b1-b14 ALL CHAPTERS DONE (CH24 = last chapter; PDF 1167+ appendices = reference tables). Next options: BOOK#6 selection / SETU registry sync exp296-306 / SEEKH-CHAKRA batch-3 - on user decision.",
+ "next_action": "exp307 AUDIT COMPLETE: BOOK#5 mantra compliance PARTIAL (b12-b14 formal; b1-b11 via avatars). CRITICAL HOLE found: CH14 Behavioral + CH15 Pattern Recognition + CH16 Day Trading + CH17 opening (print 617-791 = fulltext PDF 637-811, 175 pages) NEVER READ - b1-b9 used lost /tmp 1561p extraction (ended print 616), b10 switched to committed fulltext (started print 792), switch never TOC-cross-checked. ILAAJ = batch b15 reads fulltext PDF 637-811 zero-miss + cells on user go. Minor: b5/b6 pagemaps aggregate-only (backfill candidate), b3/b4/b7/b8 24 content pages missing seekh. Ledger: harness/data/book5_kaufman/mantra_compliance_ledger.json. Next: b15 on user go; pending syncs: SETU registry exp296-307, SEEKH-CHAKRA batch-3.",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",

@@ -6401,3 +6401,38 @@ T4-registry entries; ZERO BAKE from b14; baseline UNTOUCHED. BOOK#5 b1-b14 COMPL
 
 **Next**: user decision — BOOK#6 selection / SETU registry sync exp296-306 / SEEKH-CHAKRA
 batch-3.
+
+---
+
+## [exp307] BOOK#5 UNIVERSAL MANTRA RETRO-AUDIT (user question: "book 5 may universal mantra lagaa diya?")
+
+**Verdict: PARTIAL** — b12-b14 (exp304-306) formal mantra (ledger lines + gauntlet + ILAAJ per
+round). b1-b11 substantively same process via avatars (BOOK MANTRA 2b / SETU / ILAAJ) but
+pre-date the ratified rule (exp303). Full matrix: `harness/data/book5_kaufman/mantra_compliance_ledger.json`.
+
+**Audit method**: per-batch pagemap/cells integrity (4-field check, page contiguity, claim-vs-count),
+content-traceability probes (every citation located in committed fulltext), TOC cross-check
+(fulltext PDF 9-15 chapter map), cause-chain continuity C1-C15.
+
+**CRITICAL FINDING — UNREAD HOLE (175 pages)**: Kaufman **CH14 Behavioral (print 617-684) +
+CH15 Pattern Recognition (685-736) + CH16 Day Trading (737-778) + CH17 opening (779-791) =
+fulltext PDF 637-811 NEVER READ by any batch**. Root cause: b1-b9 used a lost /tmp 1561-page
+extraction (own numbering ~print+88..195); b9 ended at print 616 = CH13 end; b10 switched to the
+committed 1232-page fulltext (offset 20) starting print 792 — the switch was never cross-checked
+against the TOC. exp299 caught b10's wrong "CH14" label but not the hole. Evidence: TOC page
+numbers, b9/b10 entry boundaries, Elliott/Fibonacci/opening-gaps/day-trading content located at
+fulltext 637-811 in no pagemap. **SETU NO-EXIT BRIDGE-PENDING -> ILAAJ = batch b15 reads
+fulltext PDF 637-811 (175 pages zero-miss + cells) on user go.**
+
+**Minor gaps (queued)**: b5/b6 pagemaps aggregate-only (124 pages, no per-page entries);
+b3/b4/b7/b8 24 content pages missing seekh field.
+
+**Verified clean**: no phantom citations (all spot-checks resolve to real Kaufman content);
+chapter attribution content-correct per batch; b10-b14 pagemaps complete; C1-C15 cause chain
+continuous; per-cell verdicts present everywhere.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd -217.42 boosted 0`.
+
+**Next**: b15 (CH14+CH15+CH16+CH17-open, fulltext PDF 637-811, 175 pages) on user go — THE
+mantra ILAAJ for the hole; ya pehle b5/b6 pagemap backfill. Pending syncs: SETU registry
+exp296-307, SEEKH-CHAKRA batch-3.
