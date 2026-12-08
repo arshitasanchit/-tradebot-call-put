@@ -6045,3 +6045,32 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **Artifacts**: harness/data/book5_kaufman/pagemap_b8.json (116 entries), cells_b8_results.json (7 cells + ILAAJ chains), STATE.json (pages_deep 737/1561, batches b1..b8, cells 52), this checkpoint.
 - **Baseline EXACT**: K5B8_VERIFY → 101t net +6203.68 / win 59.4% / dd −217.42 ✅
 - **Next**: b9 = p738-811 (CH13) on user "go".
+## [BOOK#5 KAUFMAN b8x] PENDING-CLEAR ROUND (user order: "pending kuch nahi rakhna bhai")
+
+**Kya chala**: 2 pending cells b8 ke baad — (1) intraday asymmetry ENGINE-CLASS test, (2) Ehlers MESA-level cycle detector (H5 pending closure).
+
+### K5-H8 — Intraday asymmetry at ENGINE CLASS (5m bars, same-interval-normalized) — ENGINE-APPLY-CANDIDATE #1
+- Setup: SPY 5m, IV same-interval volume baseline (b8 H1 doctrine), vol-spike = 3x same-interval avg; outcomes bar->day-close, MIN_BARS_AHEAD=6 (no self-lookahead); RSI2 channels parallel-tested.
+- **RESULT: volspike3x_down_bounce +7.6 bps (n=2758) vs all-bars baseline +0.2 = 38x — CONFIRMED, engine-class matched.**
+- volspike3x_up_fade: continuation +7.7 (fade LOSES) — asymmetry holds intraday, sides tested separately per NEW ASYMMETRY DOCTRINE.
+- RSI2 channels intraday: flat (-0.6 / +0.6) — **volume channel carries the intraday edge, oscillator does not.**
+- Status: **ENGINE-APPLY-CANDIDATE #1 staged — needs engine surgery (OV hook) + full bake-bar 5/5. Baseline-touching, so presented as headline choice per established pattern.**
+
+### K5-H9 — Ehlers MESA-lite autocorrelation cycle detector (daily bars)
+- v1 DEGENERATE: flat r>0.25 threshold flagged 99.9% days, median period 5 — VOID (threshold-not-calibrated lesson).
+- v2 CALIBRATED (ILAAJ wheel-2): white-noise band 2/sqrt(150)=0.163, first local max, lags 3-50, W=150, detrend SMA20-lag-10 -> n_cycle=428 (17%), periods 20-48d sensible (top: 30/20/41/48).
+- **Directional claim T5 on SPY daily**: cycle-regime fwd20 42.5 vs no-cycle 121.2 (cycle days UNDERPERFORM); bounce-asymmetry stronger in NO-cycle regime (+4.9 vs +2.3) = opposite of Ehlers claim. **H5 pending CLOSED.**
+
+### ILAAJ TWO WHEELS
+- H9 v1 fail -> wheel1 cause: flat threshold never calibrated vs white-noise null; wheel2 seekh: detector thresholds must come from the null distribution (2/sqrt(W) band), not intuition -> v2 pass-calibrated, then directional claim tested honestly and closed T5.
+
+### Pendings cleared
+- [x] engine-class asymmetry apply-test (H8 — candidate found)
+- [x] H5/Ehlers MESA-level (H9 v2 calibrated, CLOSED T5)
+- [ ] K5-B5 PENDING-EXTERNAL (econ-report expectation-vs-actual data) — data-blocked, honestly flagged, cannot clear locally.
+
+### Discipline
+- 0 bakes, 0 engine changes, hankar-0. H8 staged as CANDIDATE only — no bake without GATE 5/5.
+- Cross-confirm: ASYMMETRY doctrine now at 3 horizons (daily 5d H2-long 3.1x, daily fwd1 H7-lo 3.7x, intraday-to-close H8 +7.6bps) — carrier = VOLUME-spike, not oscillator.
+- Baseline verification: see K5B8X_VERIFY below (must be EXACT before commit).
+- Baseline verified EXACT post-b8x: K5B8X_VERIFY 101t net +6203.68 win 59.4% dd -217.42
