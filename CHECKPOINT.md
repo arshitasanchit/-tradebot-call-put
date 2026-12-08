@@ -5734,3 +5734,17 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 **No ILAAJ needed** (0 apply-fails); 0 engine changes; **0 bakes** (favourable-only — sab validation/closure, koi number-bake nahi). Baseline: official 101t +6203.68 / 59.4% / dd −217.42 EXACT verified.
 
 **Next**: b4 (p106–140: handcrafting method + incorporating Sharpe ratios + CH5 framework start) → b5+ → p348 → BOOK MANTRA sweep + FINAL-CAUSE LEDGER per 2b-M3.
+
+## [mid-round] BOOK#4 Carver b4 — CH4 COMPLETE + CH5 Framework + CH6 Instruments (pages 106–141), cells B4-D1..D4 (0 bakes)
+
+**Deep-read**: 36/36 zero-miss. CH4 handcrafting (Table 8 correlation-pattern weights, Table 12 SR-adjustment: **<10y data = NO re-weighting** — our discipline confirmed, Table 14 **pessimism factors**), Part 3 divider, CH5 modular framework (stops NEVER account-based — O'Shea pain-threshold warning; 3-layer separation rules/vol-target/sizing), CH6 instrument checklist, CH7 opening (Sergei: heart/gut/head — forecast must carry magnitude).
+
+**Cells (pure data, engine untouched, baseline EXACT)**:
+- **B4-D1** Table-14 pessimism: our OOS-structured backtest → honest live expectation = **70–75%** of measured (official 6203.68 → 4343–4653 band; 10y 25538 → 17877–19154) — expectation-honesty gate documented, NOT a forecast.
+- **B4-D2** <10y-no-reweight rule: T4 CLOSED-ALIGNED.
+- **B4-D3** modularity/stops audit: 4/4 PASS (market-based stops ✓, 3-layer separation ✓, inert-OV interfaces ✓, arithmetic simplicity ✓) = T4.
+- **B4-D4** instrument checklist: 7/9 PASS, correlation N.A.-single-instrument, **costs FLAGGED = B4-A1 LIVE-COST GATE cross-referenced** (skew item PASS — we ARE the positive side).
+
+**No ILAAJ** (0 apply-fails); 0 engine changes; **0 bakes**; baseline **EXACT** 101t +6203.68 / 59.4% / dd −217.42 verified.
+
+**Next**: b5 (p142–176: CH7 good-forecast properties + scaled forecasts + Carver's trend/carry rules) → to p348 → BOOK MANTRA sweep + FINAL-CAUSE LEDGER per 2b-M3.
