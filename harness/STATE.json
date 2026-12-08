@@ -522,5 +522,38 @@
  "note_exp302": "exp302 b11 cells K5-L1..L7 (exp302_b11_cells.py + cells_b11_results.json): doctrine-heavy chapter, 2 new doctrine candidates (KAUFMAN ADJUSTED BAR, time-in-market rule), 1 impl bug caught+fixed by house cross-check rule. NO BAKE, baseline EXACT 101t +6203.68 untouched.",
  "note_exp303": "exp303: full a-to-z bake gauntlet formalized and applied; scan-stage bar stack now = adjusted bar + beta-disguise + both-era + direction-split; ZERO bake, baseline EXACT untouched; ILAAJ 4/4 causes terminal+seekh.",
  "note_exp304": "b12 CH22 zero bake; martingale sizing = beta-disguise 2nd confirm (C11); exposure-accounting rule (C10); shock/E-zone claims -> C7 standing monitor (C12); M6 similarity/correlated-risk doctrine confirmed as CH23 input",
- "note_exp305": "b13 CH23 zero bake; beta-disguise bar 3x confirmed (entry/exit timing = same disguise class as sizing overlays); grid identity rule (C13); risk monitors: 12-losses-in-15 + PLR duty"
+ "note_exp305": "b13 CH23 zero bake; beta-disguise bar 3x confirmed (entry/exit timing = same disguise class as sizing overlays); grid identity rule (C13); risk monitors: 12-losses-in-15 + PLR duty",
+ "book_queue": {
+  "BOOK#6": {
+   "title": "Advances in Financial Machine Learning - Lopez de Prado",
+   "pages": 481,
+   "file": "books/lopez_de_prado_afml.pdf",
+   "fulltext": "books/lopez_de_prado_afml_fulltext.txt"
+  },
+  "BOOK#7": {
+   "title": "The Evaluation and Optimization of Trading Strategies - Pardo",
+   "pages": 450,
+   "file": "books/pardo_evaluation.pdf",
+   "fulltext": "books/pardo_evaluation_fulltext.txt"
+  },
+  "BOOK#8": {
+   "title": "Algorithmic Trading: Winning Strategies - Chan",
+   "pages": 225,
+   "file": "books/chan_algotrading_winning.pdf",
+   "fulltext": "books/chan_algotrading_winning_fulltext.txt"
+  },
+  "BOOK#9": {
+   "title": "Advanced Futures Trading Strategies - Carver",
+   "pages": 703,
+   "file": "books/carver_advanced_futures.pdf",
+   "fulltext": "books/carver_advanced_futures_fulltext.txt"
+  },
+  "BOOK#10": {
+   "title": "Leveraged Trading - Carver",
+   "pages": 370,
+   "file": "books/carver_leveraged.pdf",
+   "fulltext": "books/carver_leveraged_fulltext.txt"
+  },
+  "locked_by": "user order: any unread next 5 (2026-12-08)"
+ }
 }
