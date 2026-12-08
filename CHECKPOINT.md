@@ -5860,3 +5860,10 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 **STATE.json**: book4_carver status BOOK-MANTRA-COMPLETE, pages_deep 348, batches b1–b10, cells_closed 48 (B4-A1…J6). **Baseline EXACT untouched**: official 101t +6203.68 / 59.4% / dd −217.42; 10y +25538.47; 130 tests; 50 bakes (49 active).
 
 **Next**: user "go" → Book#5 selection (Kaufman Trading Systems 6th ed = Carver-flagged "bible", 113MB, high-priority) ya books123/book4 page-map PDF Drive uploads (pending).
+
+## [mid-round] BOOK#4 FULL-BOOK ILAAJ TWO WHEELS SWEEP — har ek page (348/348)
+
+- **Artifact**: `harness/data/book4_carver/ilaj_two_wheels_sweep_book4_carver.json` — per-page ilaj record (family + ilaj_trigger + Wheel-1 CAUSE + Wheel-2 SEEKH + terminal_final_cause) for ALL 348 pages, organised in 11 seekh-families (F1 front/TOC → F11 appendices), zero overlap, full coverage asserted.
+- **Result**: 286 pages = NO-GAP (apply passed / T4-aligned / registry / no-engine-content — fail ka surface hi nahi, wheels chal kar NO-GAP verdict aaya); 62 pages (2 clusters) = ILAAJ triggered: **B4-A1** (F2, cost-vs-edge → DEPLOYMENT-GATE terminal) aur **B4-G1** (F8, speed-limit 60–800× over → ILAAJ T1×T6 → DEPLOYMENT-GATE terminal).
+- **Favourable-only**: naya favourable cure 0; hankar bake 0; engine change 0. Dono fail-chains LAST CAUSE tak (cost-layer sim-absent = T1; options-premium class = T6; live-cost data = T7-adjacent).
+- Cross-checked with FINAL-CAUSE LEDGER (same terminal classes). Baseline EXACT: 101t +6203.68 / 59.4% / dd −217.42.
