@@ -6350,3 +6350,54 @@ T4-registry entries; ZERO BAKE from b13; baseline UNTOUCHED.
 
 **Next**: BOOK#5 b14 (CH24 Diversification and Portfolio Allocation, book p1099+ / PDF 1119+) on
 user go; pending syncs: SETU registry exp296-305, SEEKH-CHAKRA batch-3.
+
+---
+
+## [exp306] BOOK#5 b14 — CH24 Diversification and Portfolio Allocation (book p1099-1146 / PDF p1119-1166) — LAST CHAPTER
+
+**Read**: zero-miss 48/48 pages, pagemap_b14.json (diversification risk-curve, crisis correlation,
+equal-dollar/equal-risk, MPT + Solver, GASP genetic allocation, volatility stabilization,
+switching costs, capping). PDF 1167+ = Appendices (reference tables) — BOOK#5 b1-b14 COMPLETE.
+
+**Cells**: `harness/exp306_b14_cells.py` K5-O0..O9 on SPY daily 10y, 4 strategy streams
+(T60 trend, X10/40 crossover, MR z20, BO Donchian-20; C10 day-by-day accumulation)
++ `harness/exp306_b14_gauntlet.py` scan-stage bars on 3 survivors.
+
+- **O0** C1 cross-impl PASS + C9 synthetic sanity PASS (corr 0/+1/-1, min-var analytic, blend-sd)
+- **O1** Diversification curve DIRECTIONALLY CONFIRMED: vol 1825->1717->937->1079 bps,
+  dd -3828->-1962, IR 0.100->0.147 (1->4 assets)
+- **O2** Crisis correlation: shock-day corr unstable (X1040/BO 0.843 calm -> 0.034 shock;
+  MR/BO -> -0.999) — book "no diversification in crisis" supported, n=6 NOISE -> MONITOR (C7/C12)
+- **O3** Equal-dollar vs equal-risk: IR 0.147 vs 0.144 — no material difference on SPY streams
+- **O4** Mean-variance intermittent-cov failure CONFIRMED: all-day corr -0.618 vs co-active
+  -0.778 (gap -0.161); co-active-aware optimizer would mis-estimate mix risk -22% — book doctrine
+  (PDF 1135-1137) verified, flat days poison covariance
+- **O5** Volatility stabilization: v1 unit-bug caught pre-verdict by C13 identity-variance
+  (target% / realized-bps = dead-wired floor; C13 now 2/2 catches); v2 grid distinct, IR
+  0.100 -> 0.244 best (t16_w20_thr), realized vol tracks target -> gauntlet KILLED
+  (timing -3.91/-3.46 per day vs raw -4.51 = BETA-DISGUISE). Doctrine: vol-targeting =
+  RISK-NORMALIZER not alpha. NO BAKE
+- **O6** GASP GA allocation: concentration CONFIRMED (top1 87.3% in BO vs book "90% in 10%");
+  GA in-sample 0.147 vs equal 0.037 but OOS 0.208 vs 0.268 = optimization LOSES out-of-sample ->
+  gauntlet KILLED (timing -4.06, top5 129% of net). NO BAKE
+- **O7** Rebalancing frequency (book admits "no studies"): walk-forward re-opt IR 0.213 vs
+  static 0.147 — single observation, no rule
+- **O8** Exposure capping: pure scaling, IR ~unchanged, dd proportional; descriptive
+- **O9** Data census: 0 violations, 0 gaps, 27 moves>4%, 6 shocks — DATA CLEAN
+
+**Gauntlet** (`harness/data/exp306_b14_gauntlet.json`): 3/3 survivors FAILED
+(BETA-DISGUISE + monster concentration + adjusted-bar) -> ZERO BAKE from b14.
+
+**ILAAJ TWO WHEELS** (`harness/data/exp306_ilaj_round.json`): C15 BETA-DISGUISE BAR 4TH
+CONFIRM (allocation/weighting overlays join sizing C11 + timing C14 disguise class;
+4 independent kills: exp303 fade, exp304 martingale, exp305 wait-entry, exp306 allocation);
+C15-note MEAN-VARIANCE INTERMITTENT-COV DOCTRINE (use co-active cov / GASP for strategy
+streams, never all-day mean-variance); C15-note2 CRISIS-CORRELATION MONITOR (C7/C12).
+
+**UNIVERSAL MANTRA ledger**: every b14 page passed through mantra -> cells above + pagemap
+T4-registry entries; ZERO BAKE from b14; baseline UNTOUCHED. BOOK#5 b1-b14 COMPLETE.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd -217.42 boosted 0`.
+
+**Next**: user decision — BOOK#6 selection / SETU registry sync exp296-306 / SEEKH-CHAKRA
+batch-3.

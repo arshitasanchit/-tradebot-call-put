@@ -1,0 +1,62 @@
+{
+ "meta": {
+  "monster_bar_bps": 124.1,
+  "avg_daily_bh_bps": 5.36
+ },
+ "O5_vol_target_t12_w20_thr": {
+  "net_bps": 3298.5,
+  "timing_val_per_day_bps": -3.913,
+  "beta_verdict": "FAIL (BETA-DISGUISE)",
+  "top5_share%": 50.2,
+  "n_monsters": 157,
+  "monster_sum_%_of_net": 803.9,
+  "pre_bps": 2022.8,
+  "post_bps": 1275.7,
+  "era_pass": true,
+  "adjusted_bar_avg_minus_1sd": -85.753,
+  "adjusted_pass": false,
+  "max_dd_bps": -3303.7
+ },
+ "O5_vol_target_t16_w20_thr": {
+  "net_bps": 4425.1,
+  "timing_val_per_day_bps": -3.464,
+  "beta_verdict": "FAIL (BETA-DISGUISE)",
+  "top5_share%": 47.9,
+  "n_monsters": 305,
+  "monster_sum_%_of_net": 1265.1,
+  "pre_bps": 3011.4,
+  "post_bps": 1413.6,
+  "era_pass": true,
+  "adjusted_bar_avg_minus_1sd": -113.117,
+  "adjusted_pass": false,
+  "max_dd_bps": -4417.2
+ },
+ "O6_ga_portfolio": {
+  "net_bps": 3087.2,
+  "timing_val_per_day_bps": -4.057,
+  "beta_verdict": "FAIL (BETA-DISGUISE)",
+  "top5_share%": 129.0,
+  "n_monsters": 188,
+  "monster_sum_%_of_net": 1314.0,
+  "pre_bps": 1384.8,
+  "post_bps": 1702.5,
+  "era_pass": true,
+  "adjusted_bar_avg_minus_1sd": -110.295,
+  "adjusted_pass": false,
+  "max_dd_bps": -3750.6
+ },
+ "ref_T60_raw": {
+  "net_bps": 1812.5,
+  "timing_val_per_day_bps": -4.506,
+  "beta_verdict": "FAIL (BETA-DISGUISE)",
+  "top5_share%": 221.3,
+  "n_monsters": 206,
+  "monster_sum_%_of_net": 2406.9,
+  "pre_bps": 1093.3,
+  "post_bps": 719.2,
+  "era_pass": true,
+  "adjusted_bar_avg_minus_1sd": -114.213,
+  "adjusted_pass": false,
+  "max_dd_bps": -3828.1
+ }
+}
