@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "round": "exp301",
+    "name": "ILAAJ TWO WHEELS - all new causes/learnings from exp299 (BOOK#5 KAUFMAN b10) + exp300 (J7 SETU BRIDGE CHAKRA)",
+    "trigger": "user: 'if any new learning or cause ilaj two cycles chalo'",
+    "wheel1": "cause-ka-cause until TERMINAL (no deeper cause possible)",
+    "wheel2": "seekh doctrine + how it applies to the stack",
+    "scope": ["C1", "C2", "C3", "C4", "C5"],
+    "date_context": "session after commit fbb8902 (exp300)"
+  },
+  "causes": {
+    "C1_j7_scan_artifact": {
+      "symptom": "J7 Connors VIX-RSI2 cells scan: n=19, +556.6 bps, 78.9% WR - looked like a monster standalone edge; engine-verify and swing-book both showed nothing",
+      "wheel1_cause_chain": [
+        "scan +556.6 vs engine/swing ~+10 bps -> two independent implementations of the same rule disagreed 50x",
+        "isolation matrix (cells-loop x cells-RSI x MA variants): all 4 combos gave same 19 entries -> not MA/window, not loop structure",
+        "trade-list diff: cells trade 1 = 2017-10-05 -> 2018-04-17 (195-DAY hold); swing same day exits in 1-6 days -> cells EXITS almost never fire",
+        "exits fire on RSI<65; cells-RSI samples 94.3/99.5/99.9/99.3 -> RSI pinned ~99 = formula inflation, not data",
+        "data-gap hypothesis DISPROVEN: only 33 mid-window FRED gaps, all 2022+ Monday holidays, none in Oct-Nov 2017 divergence window",
+        "code diff: exp299_b10_cells.py rsi_wilder() rs = 100.0*ag/al (extra x100); correct implementations (exp300_swing_book.py rsi_series, exp299_vix_baseline.py rsi2_series) use rs = ag/al",
+        "effect: RSI = 100 - 100/(1+100*ag/al) ~ 99 whenever any gains exist; 0 only when ag=0 -> entries (RSI>90) fire trivially, exits (RSI<65) fire only on zero-gain days -> 19 accidental multi-month beta holds in a secular bull -> fake +556.6/78.9%"
+      ],
+      "terminal": "RSI formula 100x bug (one line) in cells rsi_wilder - TERMINAL, fixed in exp301 (rs = ag/al); re-run: J7 n=113 +11.4 bps 66.4% WR, exact match with exp300 clean; J6 rule-10 n=2 -> n=656; all other cells unchanged",
+      "wheel2_seekh": "INDICATOR CROSS-IMPLEMENTATION CHECK: whenever a scan verdict rests on an indicator, a second independent implementation of that indicator must agree (values AND signal count) before the verdict is trusted. Disagreement = bug hunt before edge hunt.",
+      "stack_application": "applies to every future book-cell script and any new worker indicator: RSI/EMA/ATR implementations get a cross-check against an existing trusted series (e.g. vix_rsi2_baseline.json.gz, h8_iv_baseline.json.gz) before scan-pass is reported. Cheap: one replay comparing signal counts.",
+      "status": "CLOSED-TERMINAL (bug fixed, J7 verdict withdrawn, NO BAKE stands stronger)"
+    },
+    "C2_beta_disguise": {
+      "symptom": "J7-corrected (+11.4 bps gross) and exp300 swing-book (e90_x65 n=111 -614.7, e90_x50_h5 +1503.6 but pre-era -480.4) all look 'positive post-2022' but lose to buy-hold on same exposure days",
+      "wheel1_cause_chain": [
+        "long-only close-to-close daily rule in 2016-26 SPY (secular bull, fwd20 baseline +106.6 bps, fwd60 +322.5) captures drift, not alpha",
+        "edge-vs-drift test: best config -567.2 bps vs buy-hold on the SAME days -> underperforms simple exposure in every variant",
+        "pre-2022 era (which includes 2018 Q4, 2020 crash) negative in every config -> edge disappears exactly when drift disappears",
+        "post-2022-only profit = the 2023-25 melt-up, not the rule",
+        "terminal: rule = leveraged beta in disguise; there is no alpha to transfer to the intraday engine"
+      ],
+      "terminal": "beta-disguise (no alpha exists to transfer) - TERMINAL",
+      "wheel2_seekh": "BETA-DISGUISE BAR (doctrine, formalized): any long-only daily/close-to-close rule must pass BOTH (1) exposure-adjusted test: beat buy-hold SPY on exactly its own signal days (edge-vs-drift >= 0), and (2) clean-indicator check: implementation cross-verified (C1). Failing (1) = beta, never bakes regardless of headline WR/net.",
+      "stack_application": "bakes into the bake-bar as a mandatory step for daily-rule cells (stack step: scan -> direction-split -> ENGINE-VERIFY -> BETA-DISGUISE BAR -> stack-minus-one -> interaction -> dd bar). Protects the 10y era-split too: both-era proof already house rule; exposure-adjustment is the new harder version.",
+      "status": "CLOSED-TERMINAL (doctrine candidate formalized, pending user ratification into official bake-bar)"
+    },
+    "C3_engine_puts_profitable_on_vix_fade_days": {
+      "symptom": "Bridge A (exp300): blocking engine PUT entries on VIX-fade days (prev-day VIX RSI2 high) LOST -4713.66 over 10y (40 blocked); blocked PUTs avg +107 profitable - exact OPPOSITE of Connors' 'VIX spike = market falls' claim",
+      "wheel1_cause_chain": [
+        "book rule is a close-to-close daily-context statement; engine entries are conditionally-selected intraday signals (EMA9/VWAP cross + candle-close confluence) that already fired through entry gates",
+        "on VIX-fade days the engine's own filters (al_mid, vix_put_side, crush protection, LATEUP) already select which PUTs to take; those selected PUTs are mean-reversion-timed intraday, not 'short the market all day'",
+        "VIX-fade day for the engine != VIX-spike day for the book: fade day = spike already happened yesterday, intraday regime often stabilizing -> PUT entries are dip-timed, not top-timed",
+        "terminal: daily-context regime labels are filter-REDUNDANT on the engine because the intraday confluence already owns day-type selection - AUDIT-R != ENGINE-R 5th confirm"
+      ],
+      "terminal": "engine entries are intraday-conditional, daily-context regime gates are redundant filters - TERMINAL (5th confirm of AUDIT-R != ENGINE-R)",
+      "wheel2_seekh": "DAILY-CONTEXT REDUNDANCY RULE: a daily-frequency book claim (VIX level, day-of-week, weekly trend) applied as an ENGINE gate must first be tested on the engine's OWN selected-entry population, not on all days. Book statistics on all days say nothing about engine-selected subsets.",
+      "stack_application": "future book cells (b11+, RETROACTIVE queue) that propose daily gates get tested against the 4322-entry 10y entry log partition, not the 2508-day calendar. Saves whole bridge-builds like Bridge A.",
+      "status": "CLOSED-TERMINAL (AUDIT-R != ENGINE-R 5th confirm recorded)"
+    },
+    "C4_j1_inversion_j9_mixed_drift_magnet": {
+      "symptom": "J1: upside 60d-cluster breakout fwd20 +49.1 bps vs baseline +106.6 (continuation INVERTED on up-side); dn-side breakout +211.1 (2x baseline) = dip-buy family. J9 Elder pullback: long_pullback fwd5 +19.6 weak, short_pullback works but n=80 mixed. J2/J3 fail/noise.",
+      "wheel1_cause_chain": [
+        "on a drifting index, post-decline bounce (dn-breakout, RSI<40 fade, dip-buy) is unconditional drift recovery - the drift-magnet family already seen in K5-I1 and BETA-DISGUISE",
+        "upside continuation signals (cluster-break up, Chande/Kroll momentum, Elder pullback timing) underperform because 60d-high entries buy short-term mean-reversion (SPOT-WR-MIRAGE family) - immediacy beats pullback timing at 5-20d horizon",
+        "terminal: single-index daily breakout/pullback rules collapse into two families: drift-recovery (dn-side) and short-term reversal (up-side); neither is engine-transferable alpha, both are exposure-shape effects"
+      ],
+      "terminal": "drift-magnet family consolidation - TERMINAL (family-aligned with SPOT-WR-MIRAGE + BETA-DISGUISE)",
+      "wheel2_seekh": "FAMILY CONSOLIDATION: book cells that land in an already-recorded family (drift-magnet, spot-mirage, asymmetry) close immediately at family level - no individual engine-verify bridge needed unless the cell beats the family's baseline test. Saves bridge budget.",
+      "stack_application": "RETROACTIVE CLAUSE queue (books 1-4 pending cells): first classify into known families; only family-NEW cells get full engine work.",
+      "status": "CLOSED-TERMINAL (family-aligned)"
+    },
+    "C5_day_of_week_era_fragility": {
+      "symptom": "Brower rule-8 (Monday lowest range, Tue/Fri highest) measured 126.0-137.6 flat band on SPY 2016-26 - Mon NOT lowest; Brower's 1987-95 pattern died",
+      "wheel1_cause_chain": [
+        "calendar seasonality is a regime artifact of the sample era (Brower's era had different market microstructure/weekend-info flow)",
+        "10y SPY includes regime shifts (2018 vol, 2020 crash, 2022 bear, 2023-25 melt-up) that wash out any weekday effect",
+        "terminal: weekday-of-range has no stable effect in the current era; the same fragility applies to ALL calendar seasonality claims"
+      ],
+      "terminal": "era-fragility of calendar seasonality - TERMINAL",
+      "wheel2_seekh": "BOTH-ERA PROOF FOR CALENDAR CLAIMS: any day-of-week/month-of-year/seasonality cell must show the effect in BOTH pre-2022 and post-2022 eras AND with stable rank order, else close as era-artifact (extends existing both-era house rule to seasonality explicitly).",
+      "stack_application": "cycle-timing watchlist item and any future calendar cell auto-tested with both-era split before deeper work.",
+      "status": "CLOSED-TERMINAL (era-artifact)"
+    }
+  },
+  "doctrine_updates": {
+    "new_candidates": [
+      "INDICATOR CROSS-IMPLEMENTATION CHECK (from C1)",
+      "BETA-DISGUISE BAR (from C2, formalized)",
+      "DAILY-CONTEXT REDUNDANCY RULE (from C3)",
+      "FAMILY CONSOLIDATION (from C4)",
+      "BOTH-ERA PROOF FOR CALENDAR CLAIMS (from C5)"
+    ],
+    "reinforced": [
+      "AUDIT-R != ENGINE-R - now 5th confirm (C3 / Bridge A PUT-block)",
+      "ASYMMETRY - 4th alignment (J4 moving-skew spike = regime marker, carrier = VOL/VOL-spike family)",
+      "SPOT-WR-MIRAGE - up-side continuation family (C4)",
+      "both-era proof - extended to calendar seasonality (C5)"
+    ]
+  },
+  "bake_impact": "ZERO bake (consistent with exp299/exp300). All 5 causes closed at TERMINAL with a seekh each. Baseline UNTOUCHED (EXACT 101t +6203.68 / 10y 4322t +25538.47).",
+  "verdict": "exp301 ILAAJ TWO WHEELS COMPLETE - 5/5 causes double-wheeled, chakra closed hankar-0"
+}

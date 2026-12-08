@@ -46,7 +46,15 @@
     "verdict": "NO BAKE - AUDIT-R != ENGINE-R 4th confirm"
    }
   },
-  "batch_verdict": "b10: ZERO bakeable candidates. CONFIRMED/informational: J5 (lagged RV vol-expansion), J6 rule-9 (TR3->next-day range), J8 (noise coin-flip doctrine), J4 (spike=regime marker, ASYMMETRY-aligned 4th). Fails/noise: J1 (inverted-up), J2, J3, J9 (mixed), J10. J7 scan-pass but engine NO-TRANSFER. | exp300 SETU: all 3 bridges (putblock/call-boost/swing-book) DEAD -> J7 terminal = beta-disguise + scan-artifact; NEW doctrine candidate: BETA-DISGUISE bar (long-only daily rules must beat exposure-adjusted SPY drift + clean-indicator check)."
+  "batch_verdict": "b10: ZERO bakeable candidates. CONFIRMED/informational: J5 (lagged RV vol-expansion), J6 rule-9 (TR3->next-day range) + rule-10 (RSI3<40 -> next-day TR +36%, n=656, informational), J8 (noise coin-flip doctrine), J4 (spike=regime marker, ASYMMETRY-aligned 4th). Fails/noise: J1 (inverted-up), J2, J3, J9 (mixed), J10. | exp301 ERRATUM: cells rsi_wilder() had a 100x bug (rs=100*ag/al) -> original J7 scan n=19/+556.6bps/78.9% was FAKE (RSI pinned ~99 -> 19 accidental multi-month beta holds in bull market). After fix: J7 true scan = n=113, +11.4 bps, 66.4% WR (matches exp300 clean exactly). exp300 SETU all 3 bridges DEAD -> J7 terminal = beta-disguise, edge-vs-drift negative every config. NEW doctrine candidates: INDICATOR CROSS-IMPLEMENTATION CHECK + BETA-DISGUISE BAR.",
+  "exp301_erratum": {
+   "bug": "exp299_b10_cells.py rsi_wilder(): rs = 100.0*ag/al instead of rs = ag/al -> RSI pinned ~99 whenever any gains exist, 0 only when ag=0",
+   "effect": "J7 entries fired trivially (RSI>90), exits (RSI<65) almost never -> 19 accidental multi-month beta holds in 2016-26 bull -> fake scan +556.6 bps n=19 78.9% WR; J6 rule-10 RSI3<40 collapsed to n=2",
+   "data_gap_hypothesis": "DISPROVEN - only 33 mid-window FRED gaps, all 2022+ Monday holidays, none in Oct-Nov 2017 divergence window",
+   "fix": "rs = ag / al (matches exp300_swing_book.py rsi_series and exp299_vix_baseline.py rsi2_series)",
+   "rerun": "J7 n=19/+556.6 -> n=113/+11.4/66.4% (exact match with exp300 clean n=113 +10.1); J6 rule-10 n=2 -> n=656 (+179.9 vs all 132.4 = +36%); all other cells unchanged (J1-J5, J8-J10 SAME)",
+   "verdict_change": "J7 scan-pass VERDICT WITHDRAWN -> NO BAKE stands even stronger; exp300 terminal cause wording corrected from 'RSI-across-VIX-data-gap ARTIFACT' to 'RSI formula 100x bug in cells rsi_wilder'"
+  }
  },
  "cells": {
   "K5-J1": {
@@ -257,8 +265,8 @@
      "mean_bps": 218.8
     },
     "rsi3_lt40_nextr": {
-     "n": 2,
-     "mean_bps": 366.3
+     "n": 656,
+     "mean_bps": 179.9
     },
     "day_of_week_nextr": {
      "Fri": {
@@ -287,17 +295,17 @@
      "mean_bps": 132.4
     }
    },
-   "verdict": "rule 9 CONFIRMED on SPY 2016-26: TR3>p80 -> next-day TR 218.8 vs all 132.4 (+65%, n=481); day-of-week NOT confirmed (126.0-137.6 flat band, Mon not lowest - era difference vs Brower 1987-95); rule 10 RSI3<40 n=2 NOISE",
-   "status": "CLOSED-CONFIRMED-PARTIAL (rule 9 informational)"
+   "verdict": "rule 9 CONFIRMED on SPY 2016-26: TR3>p80 -> next-day TR 218.8 vs all 132.4 (+65%, n=481); rule 10 (corrected RSI3): RSI3<40 -> next-day TR 179.9 vs 132.4 (+36%, n=656) = directionally consistent, weaker than rule 9, informational; day-of-week NOT confirmed (126.0-137.6 flat band, Mon not lowest - era difference vs Brower 1987-95). exp301 note: old rule-10 n=2 was the RSI 100x bug; corrected RSI3 yields n=656",
+   "status": "CLOSED-CONFIRMED-PARTIAL (rule 9 informational; rule 10 informational post-fix)"
   },
   "K5-J7": {
    "claim": "Kaufman p859 Connors: VIX 2d-RSI>90 + SPY>200d MA -> buy, exit VIX RSI2<65; VIX mean-reverts, S&P rallies on VIX spike fade",
    "test": "daily SPY 10y + VIXCLS: rule trades (bps) + raw VIX 10d-high next-5d SPY fwd",
    "result": {
     "connors_rsi2_trades": {
-     "n": 19,
-     "mean_bps": 556.6,
-     "win%": 78.9
+     "n": 113,
+     "mean_bps": 11.4,
+     "win%": 66.4
     },
     "vix_10dhigh_fwd5": {
      "n": 280,
@@ -306,7 +314,7 @@
      "sd_bps": 294.0
     }
    },
-   "verdict": "SCAN-PASS (n=19 trades, +556.6 bps, 78.9% WR standalone multi-day hold) but ENGINE-VERIFY NO-BAKE: official 60d entries_vix=1 (NOISE); 10y = 39/4322 entries boosted, vixr15 +25,559.70 / vixr20 +25,578.80 vs base +25,538.47 = +0.08%/+0.16% net, dd -938.13 UNCHANGED, era balance unchanged - NOISE band. AUDIT-R != ENGINE-R 4th confirm",
+   "verdict": "VERDICT WITHDRAWN (exp301 erratum): original scan n=19/+556.6bps/78.9%WR was a FAKE produced by the rsi_wilder 100x bug (RSI pinned ~99 -> exits never fired -> 19 accidental multi-month beta holds in bull market). Corrected scan: n=113, +11.4 bps, 66.4% WR (exact match with exp300 clean run). True edge = beta-disguise: edge-vs-drift NEGATIVE (-567 to -2234 bps every config), pre-2022 era negative. NO BAKE stands. AUDIT-R != ENGINE-R 4th confirm + now 5th (PUT-block)",
    "ilaj_two_wheels": {
     "wheel1_cause": "Connors edge lives in the MULTI-DAY HOLD of the index after a VIX spike; engine vehicle is intraday 0DTE CALL/PUT with own signal+exit set - the 39 qualifying-day engine entries are a different, already-filtered population (engine avg ~+5.9/trade vs boosted-entry avg ~+1.05)",
     "wheel2_seekh": "daily-context regime gates add ~nothing on top of engine's existing VIX/regime conditioning (al_mid, vix_put_side, crush gates already own those days); daily-standalone edges need a daily/swing vehicle the bot does not have",
@@ -334,14 +342,14 @@
       "e80_x65_h5": "n=207 net -929.1 (pre -3096.8)"
      },
      "reconciliation": {
-      "cells_repl_same_day_nocap_nocost": "n=113 net +1138.6 avg +10.1 WR 66.4 (cells scan +556/n=19 was RSI-across-data-gap ARTIFACT)",
+      "cells_repl_same_day_nocap_nocost": "n=113 net +1138.6 avg +10.1 WR 66.4 (cells scan +556/n=19 was an RSI formula 100x BUG in cells rsi_wilder, NOT a data-gap artifact - data-gap hypothesis disproven: 33 mid-window FRED gaps all 2022+ Monday holidays, none in Oct-Nov 2017)",
       "same_day_nocap_cost": "+912.6, edgeVsDrift -793.2",
       "prev_day_strict_causal": "-614.7 (ALL-negative)",
       "edge_vs_drift_best_case": "-567.2 bps = UNDERPERFORMS buy-hold on same exposure days"
      },
      "verdict": "DEAD - beta-disguise: post-2022-only drift capture, pre-era negative, exposure-adjusted negative"
     },
-    "terminal_cause": "Connors edge = beta-disguise + scan artifact (RSI across VIX data gaps inflated n=19/+556bps). Properly measured: no alpha exists to transfer. No cause left - chakra closed."
+    "terminal_cause": "Connors edge = beta-disguise + RSI formula 100x bug in cells rsi_wilder (scan artifact). Properly measured: no alpha exists to transfer. No cause left - chakra closed."
    }
   },
   "K5-J8": {

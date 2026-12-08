@@ -6141,3 +6141,30 @@ Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains,
 - **NEW DOCTRINE CANDIDATE — BETA-DISGUISE BAR**: koi bhi long-only daily rule bake se pehle (1) exposure-adjusted SPY-drift ko haro, (2) clean-indicator check (RSI/smoothing across data gaps) pass kare. (J1 dip-drift, J4 vol-magnet — dono isi family ke pakke hue the; ab formal bar hai.)
 - Tests 130/130 ✓. Baseline UNTOUCHED. Files: `harness/exp300_swing_book.py`, `harness/data/exp300_swing_book_results.json`, worker +`vixrsi_putblock/vixrsi_xonly` knobs (default-off EXACT-safe), cells_b10 J7 setu-section updated. STATE last_exp=300.
 - **Next**: b11 = CH21 System Testing — user go pe.
+
+---
+
+## [exp301] ILAAJ TWO WHEELS - exp299+exp300 ke saare naye causes/seekhs (ZERO BAKE)
+
+**Trigger:** user order "if any new learning or cause ilaj two cycles chalo" (exp300 close ke baad).
+
+### BREAKTHROUGH - J7 scan-artifact ka asli ROOT CAUSE (exp301 erratum)
+- **Root cause = ONE-LINE RSI 100x BUG** in exp299_b10_cells.py::rsi_wilder(): rs = 100.0*ag/al (extra x100) instead of rs = ag/al (correct form in exp300_swing_book.py::rsi_series + exp299_vix_baseline.py::rsi2_series).
+- Effect: RSI = 100 - 100/(1+100*ag/al) pinned ~99 whenever any gains exist; 0 only when ag=0 -> entries (RSI>90) trivially fire, exits (RSI<65) almost never -> **19 accidental multi-month beta holds in a secular bull** -> fake scan **n=19 +556.6 bps 78.9% WR**.
+- **Data-gap hypothesis DISPROVEN**: sirf 33 mid-window FRED gaps, all 2022+ Monday holidays, Oct-Nov 2017 divergence window me ZERO.
+- **FIX + re-run**: J7 -> **n=113, +11.4 bps, 66.4% WR** (exp300 clean n=113 +10.1 se EXACT match); J6 rule-10 -> **n=2 -> n=656** (+179.9 vs all 132.4 = +36%, informational); J1-J5, J8-J10 **UNCHANGED**.
+- J7 scan-pass **VERDICT WITHDRAWN**; NO BAKE stands stronger. cells_b10_results.json me exp301_erratum + corrected reconciliation/terminal wording.
+
+### 5 causes, dono wheels (formal ledger: harness/data/exp301_ilaj_round.json)
+| # | Cause | Wheel-1 terminal | Wheel-2 seekh (doctrine) |
+|---|-------|------------------|--------------------------|
+| C1 | J7 +556bps scan artifact | RSI 100x formula bug (fixed) | **INDICATOR CROSS-IMPLEMENTATION CHECK** - same indicator ke 2 independent implementations agree karein (values + signal count) before scan verdict |
+| C2 | beta-disguise (J7-corrected + swing-book: edge-vs-drift -567 to -2234 bps, pre-era negative) | no alpha, sirf drift exposure | **BETA-DISGUISE BAR** - long-only daily rules: (1) beat exposure-adjusted SPY drift on own signal days, (2) clean-indicator check |
+| C3 | engine PUTs on VIX-fade days +107 avg PROFITABLE (Bridge A ulta) | intraday-conditional entries; daily-context gates filter-redundant | **DAILY-CONTEXT REDUNDANCY RULE** - book stats all-days pe nahi, engine-selected population pe test karo; **AUDIT-R!=ENGINE-R 5th confirm** |
+| C4 | J1 upside-inversion / J9 mixed | drift-magnet family consolidation | **FAMILY CONSOLIDATION** - known-family cells family-level pe close, engine work sirf family-NEW pe |
+| C5 | day-of-week era-fragility (Brower Mon-lowest dead 2016-26) | calendar seasonality = era artifact | **BOTH-ERA PROOF FOR CALENDAR CLAIMS** - seasonality bhi both-era + stable rank order |
+
+**Reinforced:** AUDIT-R!=ENGINE-R (5th), ASYMMETRY (4th via J4), SPOT-WR-MIRAGE, both-era rule (extended to seasonality).
+
+**Bake impact:** ZERO. Baseline UNTOUCHED - EXACT 101t +6203.68 / 10y 4322t +25538.47. 130 tests.
+**Next:** BOOK#5 b11 (CH21 System Testing, book p905+) on user go.

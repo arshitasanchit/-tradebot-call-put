@@ -91,7 +91,7 @@ def rsi_wilder(vals, n):
             ch = vals[i] - vals[i - 1]
             ag = (ag * (n - 1) + max(ch, 0.0)) / n
             al = (al * (n - 1) + max(-ch, 0.0)) / n
-        rs = 100.0 * ag / al if al > 1e-12 else 100.0
+        rs = ag / al if al > 1e-12 else 100.0
         out[i] = 100.0 - 100.0 / (1.0 + rs)
     return out
 
