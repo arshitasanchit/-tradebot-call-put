@@ -6196,3 +6196,48 @@ Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains,
 
 **Bake impact:** ZERO. Baseline UNTOUCHED - EXACT 101t +6203.68 / 10y 4322t +25538.47. 130 tests.
 **Next:** BOOK#5 b12 (CH22 Practical Considerations, book p983+) on user go.
+
+---
+
+## [exp303] MASTER BLASTER BAKE GAUNTLET — a-to-z bake pipeline formalized + applied (ZERO BAKE)
+
+**Trigger:** user order — book mantra + ALL bake rules/bridges (ILAAJ, SETU, saare) apply, koi rule na bache.
+**Artifacts:** exp303_master_gauntlet.py + exp303_master_gauntlet.json (live step-by-step verdicts) + exp303_ilaj_round.json (C6-C9).
+
+### The compiled a-to-z gauntlet (ab OFFICIAL — har bake candidate isi order se)
+1. **Scan** (n/WR/net/avg + monster-check: top-trade concentration)
+2. **Direction-split / vol-magnet diagnostic** (exp97)
+3. **KAUFMAN ADJUSTED BAR** (grid avg − 1 SD >= 0) — NEW, exp303 B11-C2 adopted
+4. **BETA-DISGUISE BAR** (exposure-adjusted timing value >= 0, exp301 C2)
+5. **Both-era proof** (pre/post-2022 + calendar seasonality stable-rank)
+6. **AUDIT-R != ENGINE-R / SETU bridges** (engine-population test for daily-context claims, exp301 C3)
+7. **Engine-verify** (scan estimate par kabhi bake nahi)
+8. **Stack-minus-one contribution** (exp103)
+9. **Interaction check** (exp103)
+10. **dd bar** (net rises AND dd same/better)
+11. **4y chunk-audit** (10 chunks parallel, 6/10+ positive)
+12. **Reject wiring** (disabled-by-default + config.example.yaml documentation)
+13. **Re-audit duty** (contribution re-baseline)
+14. **ILAAJ TWO WHEELS** (har naye cause/seekh pe, round-close se pehle)
+
+### Live application to b11 candidates
+**B11-C1 (L4 fade timing)** — KILLED at 4 independent bars, zero ambiguity:
+- Step 1 monster-check FAIL-RISK: top5 trades = 62.7% of net; 53 monsters (>124bps) = 347% of net (losers offset)
+- Step 2 direction-split **INVERTED**: fast-MA6-UP days next-day +3.12 bps vs fast-DOWN +8.55 bps (slow-up context: +2.88 vs +7.97) — timing filter galat side pakadta hai
+- Step 3 adjusted bar: family grid (20 configs) passes (+3592) — DRIFT capture robust, TIMING nahi (19/20 configs timing negative)
+- Step 4 BETA-DISGUISE: post-2022 timing value **20/20 configs negative** (−0.67 se −4.19/day)
+- Steps 6-11 TERMINAL-SKIP (no alpha to transfer — exp300 chakra + exp301 C2/C3 doctrine)
+- **FINAL: NO BAKE**
+
+**B11-C2 (KAUFMAN ADJUSTED BAR)** — **ADOPTED** as scan-stage bar #1 (doctrine registry): b11 grids pe L2 (+2022 headline → −345 adjusted) aur L3 (+1875 → −198) flip hote hain — bar strictly stronger than 70%-prof bar.
+
+**Pre-gauntlet kills stand:** L1 (informational 19% of buy-hold), L2/L3 (adjusted FAIL), L5 (both-era FAIL), L6 (50% at bar).
+
+### ILAAJ TWO WHEELS (C6-C9, exp303_ilaj_round.json)
+- **C6 ENGINE-VALIDATION DOCTRINE**: Kaufman's own robustness tables validate intraday mean-reversion design; daily-trend cells on SPY auto-close (FAMILY CONSOLIDATION)
+- **C7 SHOCK-BAR monitor**: 3.5x-ATR10 shock census standing monitor (SPY at exactly 50% — fed-put era shocks resolve UP; Kaufman's asymmetry regime-dependent)
+- **C8 adjusted-bar adoption** (upar)
+- **C9 SYNTHETIC-SIGNAL SANITY**: har naya P/L evaluator 3-line synthetic test se guzrega; exp302 unsigned-returns bug = cross-check rule ka first live catch
+
+**Bake impact:** ZERO. Baseline UNTOUCHED — EXACT 101t +6203.68 / 10y 4322t +25538.47. Bakes 49 (48 active). 130 tests.
+**Next:** BOOK#5 b12 (CH22 Practical Considerations, book p983+) on user go.

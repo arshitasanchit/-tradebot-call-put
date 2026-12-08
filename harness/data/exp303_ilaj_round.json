@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "round": "exp303",
+    "name": "ILAAJ TWO WHEELS - causes/seekhs from BOOK#5 b11 (exp302) + MASTER BLASTER GAUNTLET (exp303)",
+    "trigger": "user order: apply book mantra + all bake rules, bridges a-to-z (ILAAJ, SETU, saare) - koi rule na bache",
+    "wheel1": "cause-ka-cause until TERMINAL",
+    "wheel2": "seekh doctrine + stack application",
+    "scope": ["C6", "C7", "C8", "C9"],
+    "date_context": "session after commit c0a0db0 (exp302)"
+  },
+  "causes": {
+    "C6_spy_trend_weak_confirmed": {
+      "symptom": "Kaufman claims S&P = worst trending market (19% robustness Table 21.9); does that hold on our 10y and what does it mean for the engine",
+      "wheel1_cause_chain": [
+        "MA trend grid 10-250d on SPY daily 10y: 96% of tests profitable BUT avg +2593 bps = 19% of buy-hold +13435.7 (best ma40 = 41%)",
+        "cause: always-in trend systems pay whipsaw + short-side losses in a drift-up noise-dominated index; 'profitable tests' = long-bias capturing drift, not trend alpha",
+        "adjusted bar makes it starker: LRS grid adjusted NEGATIVE (-345), crossover grid adjusted NEGATIVE (-198.5)",
+        "terminal: SPY daily is noise-dominated (Kaufman's own classification) - trend alpha does not exist at daily frequency on this index in this era"
+      ],
+      "terminal": "SPY daily noise-domination - TERMINAL (Kaufman thesis confirmed on 10y)",
+      "wheel2_seekh": "ENGINE-VALIDATION DOCTRINE: the book's own robustness tables independently validate the stack's design choice (intraday mean-reversion on a noise-dominated index, NOT daily trend-following). Future book cells proposing daily-trend engine gates auto-close at family level (exp301 C4 FAMILY CONSOLIDATION).",
+      "stack_application": "cells scan stage: daily-trend-family claims on SPY close immediately with C6 citation; only cross-market or intraday-frequency variants get further work",
+      "status": "CLOSED-TERMINAL"
+    },
+    "C7_shock_era_inversion": {
+      "symptom": "Kaufman: price shocks consistently hurt trends and profiting from >50% of shocks = overestimated profits/risk. SPY 10y: only 6 shocks @3.5x-ATR10, exactly 50% profitable, avg +22 bps (fed-put era shocks resolve UP)",
+      "wheel1_cause_chain": [
+        "Kaufman's shock asymmetry comes from crude-oil war-era shocks (1990-91) that resolve DOWN against trend positions",
+        "SPY 2016-26 shocks (2018 vol-melt, 2024-12-18, 2025-10-10, 2026-11-05) resolve UP next-day = central-bank-put regime",
+        "terminal: shock-loss asymmetry is regime-dependent, not universal; the 50% shock-profit bar itself is the right diagnostic (we sit exactly AT the bar = no action signal)"
+      ],
+      "terminal": "shock asymmetry = regime property - TERMINAL",
+      "wheel2_seekh": "SHOCK-BAR ADOPTED AS MONITOR: keep the 3.5x-ATR10 shock census as a standing monitor (not a bake); if shock-profit % moves clearly off 50% in either direction, re-open the shock-handling question. No current action.",
+      "stack_application": "add to watchlist monitors; recheck in the next 10y re-verify round",
+      "status": "CLOSED-TERMINAL (monitor registered)"
+    },
+    "C8_kaufman_adjusted_bar_adoption": {
+      "symptom": "70%-prof-tests bar passes grids that have no robust edge (L2 headline +2022, adjusted -345)",
+      "wheel1_cause_chain": [
+        "% of profitable tests ignores the SPREAD of outcomes; a wide-spread grid passes %prof while its expected (adjusted) outcome is negative",
+        "Kaufman's avg - 1 SD bar (p943, 84% confidence) directly penalizes spread; on b11 grids it flips L2/L3 from pass to fail while %prof bar passes both",
+        "terminal: %prof bar is strictly weaker; adjusted bar subsumes it"
+      ],
+      "terminal": "adjusted bar > %prof bar - TERMINAL",
+      "wheel2_seekh": "KAUFMAN ADJUSTED BAR ADOPTED (exp303 gauntlet B11-C2): every parameter grid at scan stage must report grid avg, SD, and adjusted = avg - 1 SD; adjusted < 0 = NO EDGE regardless of %prof. Paired with BETA-DISGUISE bar (exposure-adjusted timing value).",
+      "stack_application": "bake-bar registry: scan stage now has FOUR bars - (1) Kaufman adjusted bar, (2) BETA-DISGUISE bar, (3) both-era proof, (4) direction-split/vol-magnet diagnostic; only survivors reach engine-verify",
+      "status": "CLOSED-TERMINAL (doctrine adopted)"
+    },
+    "C9_second_impl_bug_cross_check_vindicated": {
+      "symptom": "exp302 eval_system v1 applied unsigned daily returns (sign only segmented trades) - every 'system' returned the buy-hold total; L1==L2 identical nets exposed it",
+      "wheel1_cause_chain": [
+        "v1 built day_pl as (s, ret) instead of (s, s*ret); net = sum of segment sums = sum of ALL unsigned returns",
+        "detection: two independent indicator implementations (MA cross vs linreg slope) producing EXACTLY identical per-test nets is statistically impossible -> exp301 C1 INDICATOR CROSS-IMPLEMENTATION CHECK fired on its first live deployment",
+        "terminal: structural unit-test gap - no synthetic-signal sanity test existed (known-signals -> known-P/L)"
+      ],
+      "terminal": "missing synthetic-signal sanity test - TERMINAL (fixed: pl = s*ret + cross-check rule proven)",
+      "wheel2_seekh": "SYNTHETIC-SIGNAL SANITY: any new P/L evaluator gets a 3-line synthetic test (constant up-drift series + known signals -> hand-computed P/L) before real data. Cost ~zero; catches sign/scale bugs the cross-check may miss.",
+      "stack_application": "house rule for all future evaluator code; exp302 erratum already recorded in cells_b11_results.json meta",
+      "status": "CLOSED-TERMINAL (fixed + rule registered)"
+    }
+  },
+  "doctrine_updates": {
+    "new_candidates": [
+      "ENGINE-VALIDATION DOCTRINE (from C6)",
+      "SHOCK-BAR standing monitor (from C7)",
+      "KAUFMAN ADJUSTED BAR - scan-stage bar #1 (from C8, gauntlet-tested)",
+      "SYNTHETIC-SIGNAL SANITY test rule (from C9)"
+    ],
+    "reinforced": [
+      "INDICATOR CROSS-IMPLEMENTATION CHECK (exp301 C1) - first live catch (C9)",
+      "BETA-DISGUISE BAR (exp301 C2) - fade family killed post-era 20/20 negative timing value",
+      "FAMILY CONSOLIDATION (exp301 C4) - daily-trend cells auto-close with C6",
+      "both-era proof - fade family both-era timing check",
+      "AUDIT-R != ENGINE-R - engine work gated behind scan-stage survivors (none in b11)"
+    ]
+  },
+  "bake_impact": "ZERO bake (gauntlet killed the only candidate at 4 independent bars). Baseline UNTOUCHED (EXACT 101t +6203.68 / 10y 4322t +25538.47). Bake count 49 (48 active).",
+  "verdict": "exp303 MASTER BLASTER GAUNTLET + ILAAJ TWO WHEELS COMPLETE - 4/4 causes double-wheeled, a-to-z bake pipeline applied with no rule skipped"
+}
