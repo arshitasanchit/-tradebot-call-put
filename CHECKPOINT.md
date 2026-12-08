@@ -5889,3 +5889,25 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **K5-A1 ER scan (2508 daily bars, 2016–2026)**: ER(n=10) mean 0.3345. **OUR 101 TRADES BY ENTRY-DAY ER TERCATILE: noisy +12.39 / mid +37.95 / clean +129.79 avg pnl — MONOTONE, 10.5× clean-vs-noisy** = Kaufman ka noise doctrine hamare engine me MEASURED-CONFIRMED. Market fwd1 bhi Q0→Q4 rising (4.25→7.50bps). fwd5 non-monotone (bull-drift mix). → **K5-A1b ER-gate OV candidate QUEUED** (full bake-bar cycle chahiye, abhi NO BAKE — official-window n=101 + multiple-testing risk).
 - **K5-A3 gap behaviour**: gap_up≥1% = 61.6% close-above-open (continuation, highest bucket); gap_dn≤−1% = +25bps bounce par 54.2% above open = "near open" haan, "above" nahi → **PARTIAL-CONFIRM**, magnitude chhota; hamara exp282 gap_dn entry-edge pehle se stronger measured. CLOSED.
 - Baseline EXACT (K5A_VERIFY): 101t +6203.68 / 59.4% / dd −217.42. Results: `harness/data/book5_kaufman/cells_b1_data_results.json`.
+
+## [mid-round] 2026-12-08 — 2b-BAKE-BAR-EVERY-PAGE rule (USER RATIFIED) + K5-A1b FAIL->ILAAJ + RETRO-SWEEP books1-4 COMPLETE
+
+**User order**: "han chalao [K5-A1b] and update rules ki humne har book ke har page ko bake rules se guzarna hai no matter what if it passes okay doesn't pass ilaj two wheels and ye karke aagay ki book read se pehle pichli books may bhi jo jo nahi kiya is rule se pehle wo complete karo."
+
+### 1. NAYA RULE BAKED — AGENTS.md "### 2b-BAKE-BAR-EVERY-PAGE (USER RATIFIED 2026-12-08)"
+- Har book ke har page ki seekh BAKE-BAR se guzaregi NO MATTER WHAT. Candidate baney = poora 5/5 run. Pass = bake; fail = ILAAJ TWO WHEELS (8.1) till pass ya PROVEN-NO-EDGE (positive proof).
+- No-candidate pages = VERIFICATION-RUN hi unka bake-bar pass (measured proof, boilerplate nahi). Page-bake-status har pagemap entry me: BAKE-PASSED / VERIFIED-ALIGNED / ILAAJ-OPEN / PENDING-EXTERNAL.
+- RETROACTIVE CLAUSE: books 1-4 incomplete items NEXT book batch se PEHLE complete.
+
+### 2. K5-A1b ER-GATE (Kaufman CH1 efficiency-ratio seekh) — 5/5 RUN → **FAIL → NO BAKE**
+- Engine edit (harness/exp189_batch.py, 2 edits): ERG_W/ERG_MULT/ERG_PCTL/ERG_MINHIST + causal ERG_MAP (window ends yesterday, ESS-mirror) + trailing-percentile ERG_PCTL_MAP; qty mult after ESS_PUT_MULT block. **OFF = EXACT** (101t +6203.68/59.4%/dd −217.42, tag K5A1B_OFF).
+- Prong-1 official no-harm: **SAB 5 variants FAIL** — m0.5/h20 → 6173.58; m0.5/h10 → 5823.74; m0.75/p0.33 → 6188.24; m0.5/p0.20 → 6173.58; m0.25/p0.10 → 6160.92 (all < 6203.68). Hard AND-gate → NO BAKE, prongs 2-5 not run.
+- **ILAAJ TWO WHEELS (last-cause tak)**: Wheel-1 CAUSE — original K5-A1 10.5× monotone tercile (noisy +12.39/mid +37.95/clean +129.79) SAME-DAY ER use karta tha = **LOOK-AHEAD BIAS** (entry-day window me usi din ka close). Causal re-test (window ends yesterday): lo +47.18 / mid +4.68 / hi +128.35 = **NON-MONOTONE, trade-level separation ABSENT** × n=101 tiny window (T2). Wheel-2 SEEKH — (1) causal-window doctrine 3rd independent re-validation (exp204, exp215, exp221 → K5-A1b); (2) ER = market-level descriptor, trade-gate ke roop me PROVEN-NO-EDGE (positive proof); (3) yehi prong-1 hard gate hai jo excitement se pehle sach pakadta hai.
+- **Terminal: T5 EDGE-ABSENT (causal trade-level) + T2 SAMPLE-STRUCTURE.** ERG code default-off inert OV rehta hai (documented negative result, house pattern). Artifact: harness/data/book5_kaufman/k5a1b_bakebar_results.json. cells_b1_data_results.json me K5-A1 correction note (superseded).
+- **0 bakes this cell, 0 hankar bakes, favourable-only respected.**
+
+### 3. RETRO-SWEEP BOOKS 1-4 — RETROACTIVE CLAUSE **SATISFIED, COMPLETE** (artifact: harness/data/retro_bakebar_sweep_books1234.json)
+- Live-repo audit (memory nahi): book1 q1..q22 sab closed-with-proof (q1 estimator-spread 18-variant official run PROVEN-NO-EDGE; q5 Kelly exp169/177 family proof; PE-SMILE PENDING-EXTERNAL); book2 B2-1..B2-10 done (figure_ledger 119F+45T); book3 14 cells + 3 ILAAJ chains terminal; book4 48 cells + 2b-M3 ledger + full-book sweep. **0 NEEDS-RUN, 0 ILAAJ-OPEN, number-bakes 0/0/0/0.**
+- Cross-book revalidation: K5-A1b look-ahead catch ne confirm kiya books 1-4 ke causal-gate tests sahi doctrine use karte the (ESS/ERG causal windows) — sirf K5-A1 me tha, corrected.
+
+### Baseline: UNTOUCHED — official 101t +6203.68 / 59.4% / dd −217.42 EXACT; 10y +25538.47; 130 tests; 50 bakes (49 active). Next: Book#5 b2 (p94-166 CH2) on user "go".

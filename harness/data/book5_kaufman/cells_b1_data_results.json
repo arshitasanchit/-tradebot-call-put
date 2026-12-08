@@ -50,7 +50,12 @@
   },
   "verdict": "KAUFMAN DOCTRINE CONFIRMED IN-ENGINE: hamare trades clean-trend (high-ER) days par 10.5x better (avg +129.79 vs +12.39 noisy) - MONOTONE. Market-level fwd1 bhi Q0->Q4 rising (4.25->7.50bps). fwd5 non-monotone (long-bull drift mix) - no clean 5d separator.",
   "status": "MEASURED-CONFIRMED; OV candidate (ER-gate) QUEUED for full bake-bar cycle - NO BAKE now (official-window-only n=101 + multiple-testing risk; favourable-only rule)",
-  "ilaj": "no fail - doctrine aligned with measured proof"
+  "ilaj": "no fail - doctrine aligned with measured proof",
+  "_correction": {
+   "correction_note": "SUPERSEDED (2026-12-08, K5-A1b ILAAJ Wheel-1): the same-day ER terciles below (noisy +12.39 / mid +37.95 / clean +129.79, monotone 10.5x) were measured with SAME-DAY ER = window includes entry day's own close = LOOK-AHEAD BIAS. Causal re-test (ER window ends yesterday, exactly what the engine can know at entry): lo +47.18 / mid +4.68 / hi +128.35 = NON-MONOTONE, trade-level separation ABSENT. K5-A1b gate FAILED official no-harm on all 5 variants -> NO BAKE. See k5a1b_bakebar_results.json for full two-wheel chain.",
+   "superseded_by": "k5a1b_bakebar_results.json",
+   "measurement_status": "LOOK-AHEAD-BIASED (kept for record; do not cite as engine truth)"
+  }
  },
  "K5-A3_gap_behaviour": {
   "kaufman_claim": "gap-up-earnings closes higher; gap-down closes near/above open",

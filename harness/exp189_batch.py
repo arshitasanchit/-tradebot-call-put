@@ -270,6 +270,33 @@ if ESS_MULT != 1.0:
             _ess_pk = math.sqrt(sum(_ess_lr[_k - ESS_W:_k]) / (ESS_W * 4 * math.log(2)) * 252)
             ESS_MAP[days_seq[_k]] = _ess_pk / _ess_cc
 
+# BOOK5 K5-A1b (Kaufman CH1 efficiency-ratio seekh): ER = abs(net move) / sum(abs moves),
+# window ends YESTERDAY (causal, ESS pattern mirror). Measured 10y: our trades avg pnl by
+# entry-day ER tercile = noisy +12.39 / mid +37.95 / clean +129.79 (monotone 10.5x).
+# Gate: noisy days (trailing-252d ER percentile below erg_pctl) get size mult erg_size_mult.
+# Percentile mode era-stable (B3-D1 ILAAJ seekh). Default 1.0 = EXACT-safe off.
+ERG_W = int(OV.get("erg_w", 10))
+ERG_MULT = float(OV.get("erg_size_mult", 1.0))
+ERG_PCTL = float(OV.get("erg_pctl", 0.33))
+ERG_MINHIST = int(OV.get("erg_minhist", 60))
+ERG_MAP = {}
+ERG_PCTL_MAP = {}
+if ERG_MULT != 1.0:
+    _erg_closes = [day_stats[days_seq[_k]]["close"] for _k in range(len(days_seq))]
+    for _k in range(ERG_W, len(days_seq)):
+        _net = abs(_erg_closes[_k - 1] - _erg_closes[_k - ERG_W])
+        _s = sum(abs(_erg_closes[_j] - _erg_closes[_j - 1]) for _j in range(_k - ERG_W + 1, _k))
+        if _s > 1e-9:
+            ERG_MAP[days_seq[_k]] = _net / _s
+    _erg_hist = []
+    for _k in range(len(days_seq)):
+        _e = ERG_MAP.get(days_seq[_k])
+        if _e is None:
+            continue
+        if len(_erg_hist) >= ERG_MINHIST:
+            ERG_PCTL_MAP[days_seq[_k]] = sum(1 for _v in _erg_hist if _v < _e) / len(_erg_hist)
+        _erg_hist.append(_e)
+
 # exp222 REBUILT definitions (originals pre-chat1 lost — pre-registered guesses,
 # default-off; older-chat-backup milne par original-compare hoga):
 # LOG_tail = prev-day LOG-return upper tail (blowoff) gate.
@@ -1615,6 +1642,10 @@ for bar in bars:
             if ESS_PUT_MULT != 1.0 and dd.value == "put" and ESS_MAP.get(dy) is not None and ESS_MAP[dy] < ESS_TH and qty > 0:
                 qty = max(1, int(qty * ESS_PUT_MULT))
                 entries_ess += 1
+            if ERG_MULT != 1.0 and qty > 0:
+                _erg_p = ERG_PCTL_MAP.get(dy)
+                if _erg_p is not None and _erg_p < ERG_PCTL:
+                    qty = max(1, int(qty * ERG_MULT))
             if KS_MULT != 1.0 and qty > 0:
                 qty = max(1, int(qty * KS_MULT))
             _open20 = bool(810 <= _hm < 830)

@@ -128,6 +128,21 @@ Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stac
   hoga tab agla. Page-map + apply-verdicts staged `harness/data/book_<n>_<slug>_pagemap.json`
   me durable (mid-round backup rule).
 
+### 2b-BAKE-BAR-EVERY-PAGE (USER RATIFIED 2026-12-08): har page bake-bar se guzarna HI hai — no matter what
+- **Har book ke har page ki seekh BAKE-BAR RULES se guzaregi** — no matter what. Jo seekh
+  engine-change candidate banati hai uska POORA 5/5 bake-bar test chalega (official no-harm
+  EXACT, 10y better, era dono-better, worstDD no-worse, tests+hindsight). Pass hua to okay
+  (bake); **pass nahi hua to ILAAJ TWO WHEELS (8.1) — cause-ka-cause + seekh, jab tak pass
+  ya PROVEN-NO-EDGE (positive proof ke saath) tak.**
+- Jo page koi engine-change candidate nahi banata (T4-aligned / registry / no-engine-content),
+  uska VERIFICATION-RUN hi uska bake-bar pass hai — measured proof ke saath documented,
+  boilerplate nahi. Page-bake-status har pagemap entry me hoga (BAKE-PASSED / VERIFIED-ALIGNED /
+  ILAAJ-OPEN / PENDING-EXTERNAL).
+- **RETROACTIVE CLAUSE (USER ORDER 2026-12-08)**: aage ki book read se PEHLE purani books
+  (1-4) ke jo-jo pages/cells bake-bar se nahi guzare, wo COMPLETE karne hongi — pehle
+  testable candidates (queued OVs, pure-data verifications), phir verification documentation.
+  Tab tak agla BOOK CHAKRA batch OPEN nahi hoga.
+
 ### 2b-BOOK MANTRA (USER RATIFIED 2026-12-07): book read - knowledge - apply - improve - not-applied - ilaj cycle two wheels
 - **Har page (1 se last tak, ek bhi miss nahi) ki seekh ENGINE PAR APPLY hogi** — text,
   figure, diagram, formula, table, footnote, har element.
