@@ -146,7 +146,7 @@
    "book2_natenberg(Kaeppel-actual-content)",
    "book3_gatheral"
   ],
-  "current_book": "book5_kaufman_trading_systems_methods_6ed (1561p; batches done b1+b2+b3+b4+b5; 432/1561 deep-read)",
+  "current_book": "book5_kaufman_trading_systems_methods_6ed (1561p; batches done b1+b2+b3+b4+b5+b6; 490/1561 deep-read)",
   "book2": {
    "title_actual": "Jay Kaeppel - The Option Trader's Guide to Probability, Volatility, and Timing (Wiley 2002)",
    "identity_note": "file label Natenberg tha par content Kaeppel hai (grep proof: Natenberg=0, Kaeppel=8; title/copyright pages 2/6/7); real Natenberg library me NAHI hai",
@@ -216,7 +216,7 @@
    "book2": "harness/data/book2_natenberg/book2_kaeppel_pagemap.json (+ staged batches b1_b4/p1_192/p1_256)",
    "book2_pdf_drive": "PENDING (user ne PDF pause kiya tha; book1 PDF uploaded tha, book2 ka compact PDF bana hoke upload karna hai jab user bole)"
   },
-  "next": "Book#5 b6 (p433-490, CH8 per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL",
+  "next": "Book#5 b7 (p491-621, CH9+CH10 per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL",
   "book3_gatheral": {
    "status": "COMPLETE (BOOK MANTRA 210/210 + ILAAJ rounds 3-4 closed)",
    "pages": "210/210 PDF (print 1-179)",
@@ -332,9 +332,9 @@
    }
   },
   "book5_kaufman": {
-   "status": "b5 DONE (CH6 Regression end + CH7 Time-Based Trend Calculations COMPLETE p367-432 zero-miss, 66/66 pages, 13 figures (6.18-6.20, 7.1-7.10), Tables 6.10 + 7.1-7.7, 20 formula families (slope method, forecast oscillator, momentum, SMA/WMA/triangular/pivot-point/StdAvg/median/geometric, drop-off effect, exponential smoothing + Hutson + RI + 2nd/3rd-order, double smoothing + Blau + error-corr + regularization, Hull MA, lead/lag plotting); 7 cells K5-E1..E7: E1 slope-method MONOTONE-BUT-INVERTED on SPY (slope<0 fwd5 50.9 vs slope>0 17.4; T1xT5 terminal); E2 delta-slope inverted T5; E3 confidence-band both-sides-positive drift T5 (cross-confirms D5); E4 20/50 crossover n=19 T2xT5 benchmark-only; E5 momentum persistence INVERTED (mom<0 fwd5 35.3 vs mom>0 21.5, T1xT5 terminal \u2014 3rd independent inversion with D1/C3); E6 forecast-error horizon growth CONFIRMED on SPY (3.53->8.43 monotone, 1-day-ahead-only doctrine T4); E7 EMA/SMA equivalence 95.5% T4 (keep SMA parsimony); 0 bakes 0 engine changes hankar-0) - b6 (p433-490 CH8) NEXT",
+   "status": "b6 DONE (CH8 Trend Systems COMPLETE p433-490 zero-miss, 58/58 pages, 31 figures 8.1-8.31, Tables 8.1-8.13, 26 formula families incl. six-system rules M/MA/EXP/BO/SWG/LRS, bands family (Keltner/percentage/ATR/stdev/Bollinger+modified/squeeze/APZ), MPTDI, Volatility System 2*ATR, TRIX, 2-trend + 3-trend crossovers, Donchian 5/20 + 20/40 (Turtle basis), Golden Cross, ROC method, Ichimoku, MA-sequence consensus, CP2/MDI, Ehlers; 7 cells K5-F1..F7: F1 trendline-direction INVERTED T1xT5 (4th family member); F2 trendline>=price-cross RELATIVE-CONFIRMED but absolute T5; F3 entry-sooner doctrine T4-ALIGNED 33.1>30.1 (n=75 T2); F4 ATR-shock INVERTED n=6 T2xT5 doubly-closed; F5 squeeze-BREAKOUT FAILS abs 281.5<343.5 T5 (vol clustering, C1 cross-confirm 2nd independent); F6 200d regime INVERTED (below-200d fwd60 499.9 vs 274.8) T1xT5 5th member (Sinclair 200DMA vol-side item stays queued separately); F7 MA-consensus monotone-inverted T1xT5 6th member; INVERSION FAMILY now SIX independent: D1/C3/E1/E2/E5/F1/F6/F7; Kaufman p470 himself confirms emini S&P extreme short-term noise; 0 bakes 0 engine changes hankar-0) - b7 (p491-621 CH9+CH10) NEXT",
    "pages_total": 1561,
-   "pages_deep": 432,
+   "pages_deep": 490,
    "source": "/tmp/book5/kaufman6.pdf (113MB, extracted from /tmp/books.zip)",
    "chapter_starts": {
     "CH1": 66,
@@ -389,7 +389,9 @@
     "b4",
     "b4 (267-366)",
     "b5",
-    "b5 (367-432)"
+    "b5 (367-432)",
+    "b6",
+    "b6 (433-490)"
    ],
    "cells_closed": [
     "K5-A1 (measured: ER doctrine confirmed in-engine, 10.5x clean-vs-noisy trade edge)",
@@ -422,13 +424,20 @@
     "K5-E4",
     "K5-E5",
     "K5-E6",
-    "K5-E7"
+    "K5-E7",
+    "K5-F1",
+    "K5-F2",
+    "K5-F3",
+    "K5-F4",
+    "K5-F5",
+    "K5-F6",
+    "K5-F7"
    ],
    "queued_cells": [
     "K5-B5",
     "K5-A1b(retest-after-baseline-shift)"
    ],
-   "next": "b6 (p433-490) CH8 Time-Based Trend Systems \u2014 systems + 6-method comparison (regression-slope vs 5 trending methods)",
+   "next": "b7 (p491-621) CH9 Momentum Divergence + CH10 Breakout Systems",
    "k5a1b_verdict": {
     "bake_bar": "FAIL prong-1 (official no-harm) all 5 variants: m0.5/h20 6173.58, m0.5/h10 5823.74, m0.75/p0.33 6188.24, m0.5/p0.20 6173.58, m0.25/p0.10 6160.92 \u2014 all < 6203.68",
     "ilaj": "Wheel-1: same-day ER = look-ahead; causal ER terciles lo+47.18/mid+4.68/hi+128.35 NON-MONOTONE = trade-level edge ABSENT; n=101 tiny window (T2). Wheel-2: causal-window doctrine 3rd independent re-validation; ER = market-level descriptor only, PROVEN-NO-EDGE as trade gate.",

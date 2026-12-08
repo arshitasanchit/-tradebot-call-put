@@ -5994,3 +5994,19 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - 0 bakes, 0 engine changes, hankar-0. Baseline EXACT (K5B5_VERIFY 101t +6203.68 / 59.4% / dd -217.42).
 - Artifacts: harness/data/book5_kaufman/pagemap_b5.json (66 entries) + cells_b5_results.json; STATE book5 b5 DONE pages_deep 432.
 - NEXT: b6 (p433-490) CH8 — trend SYSTEMS + Kaufman 6-method comparison (regression-slope vs 5 trending methods) — highest engine-overlap batch.
+
+[BOOK#5 KAUFMAN b6] (2026-12-09) — CH8 Trend Systems, p433-490, 58/58 ZERO-MISS
+- Reading: full CH8 — why trend systems work (fat tail, policy persistence, money flows); Table 8.1 five-market histograms (one big winner offsets 15 modal losses); Table 8.2 trendline-direction vs price-cross (trendline better all but fastest); Table 8.3 entry timing (ED sooner-better, S&P next-close); Table 8.4 NASDAQ profile (36% wins, win 47.3 bars vs loss 10.1, conservation of capital); delayed entries better price 75pct of time but SMALLER total profits; bands family (high-low MA, Keltner, percentage, 2xATR/stdev volatility bands, APZ, Bollinger 20d/2sd=87pct confidence + McNicholl modified, squeeze); p446 "use yesterday's trend calcs with today's prices" (causal convention independently prescribed); calc-period primacy; classic systems (momentum, MPTDI vol-adaptive steps, Volatility System 2*ATR shock, Keltner 10d, TRIX); SIX-SYSTEM comparison M/MA/EXP/BO/SWG/LRS (Tables 8.7/8.8: EXP poorest, momentum~MA, shorts unprofitable, "prove added features beat the simple approach"); 2-trend (Table 8.11 euro 100x30 beats 120 single; Table 8.12 improves trending NOT noisy markets) + 3-trend confirm; Donchian 5/20+ATR (60y corn profitable, no re-optimization) + 20/40 breakout (Turtle basis); Golden/Death Cross; ROC 5d-vs-252d; crowd-ahead 8/18; Ichimoku 5 lines; MA-sequence progression (orderly vs erratic, count consensus); techno-fundamental early exits; CP2 projected crossover + Lambert MDI; Ehlers early-onset.
+- Cells K5-F1..F7 (2508 SPY daily bars, windows-end-yesterday):
+  F1 SMA40 trendline-direction: rising 21.7/76.0 vs falling 37.5/186.9 — INVERTED, T1xT5 terminal (4th inversion-family member).
+  F2 price-cross vs trendline: trendline >= price-cross BOTH sides (21.7>21.3, 37.5>37.0) — Kaufman RELATIVE claim CONFIRMED directionally; absolute edge absent T5.
+  F3 fresh turn-up entries (n=75): immediate fwd5 33.1 vs delayed-2d 30.1 bps — "entering sooner is better" CONFIRMED, T4-ALIGNED + T2; engine already enters immediately, zero change.
+  F4 Volatility System up-shock (n=6) fwd5 -70.9 — INVERTED + tiny sample, T2xT5 doubly closed (commodity-shock class, not equity-index).
+  F5 Bollinger squeeze: abs_fwd20 281.5 < baseline 343.5 — compression does NOT precede breakouts on SPY; vol CLUSTERS (quiet follows quiet); 2nd independent cross-confirm of K5-C1. T5 terminal.
+  F6 200d regime: below-200d fwd20 196.8/fwd60 499.9 vs above 84.0/274.8 — Golden Cross returns-side INVERTED (V-recovery era), T1xT5 (Sinclair 200DMA item stays queued as VOL-focused, separate).
+  F7 MA-consensus (5..50): >=7-up 65.4 < mid 116.3 < <=3-up 219.6 monotone-inverted T1xT5; timing-quality (flip-reduction) interpretation compatible, return-edge absent.
+- INVERSION FAMILY now SIX independent members: D1, C3, E1, E2, E5, F1, F6, F7 — with Kaufman p470 himself stating emini S&P has "extreme short-term noise... rarely 3 same-direction days".
+- Baselines: fwd5 +25.9 / fwd20 106.6 / fwd60 322.5 / abs_fwd20 343.5 (consistent with b5 rebuild).
+- 0 bakes, 0 engine changes, hankar-0. Baseline EXACT (K5B6_VERIFY 101t +6203.68 / 59.4% / dd -217.42).
+- Artifacts: harness/data/book5_kaufman/pagemap_b6.json (58 entries) + cells_b6_results.json; STATE book5 b6 DONE pages_deep 490.
+- NEXT: b7 (p491-621) CH9 Momentum Divergence + CH10 Breakout Systems.
