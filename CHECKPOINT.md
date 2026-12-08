@@ -6537,3 +6537,46 @@ unread book — BOOK#11 candidate.
 
 **Next**: BOOK#6 AFML padhai (torch ke saath, queue locked) ya pehle B1-B4
 fulltext re-import.
+
+## [exp309] BOOK#6 AFML read - Lopez de Prado, Advances in Financial ML (481p)
+
+**Verdict**: ZERO BAKE. 481/481 pages read zero-miss, torch-tagged (protect
+149 / direction 136 / loss-kam 46). Both mantra wheels failed with documented
+core cause; SETU NO-EXIT BRIDGE-PENDING for event-timing class.
+
+**Method**: pagemap `harness/data/book6_afml/pagemap_book6_afml.json` (481
+entries {page, kya, seekh, bake_status, torch}, contiguous; NO-BAKE 300 /
+TESTED 96 / DATA-NA 85). Cells `exp309_b6_cells.py` P0-P9 + gauntlet
+`exp309_b6_gauntlet.py` scan-stage. ILAAJ
+`harness/data/book6_afml/exp309_ilaj_round.json`.
+
+**Cells**: P1 FFD CONFIRMED (d*=0.25-0.35 stationary, memory 0.99/0.98 kept;
+d=1 kills memory corr 0.02 - book 5.3 replicated). P2 purging/embargo
+CONFIRMED (unpurged CV MSE 0.918 vs purged 1.000, leakage 0.082). P3 TB
+asymmetry MONITOR (TP 34.2 vs SL 25.4 = drift). P4 time-decay NOT CONFIRMED
+(vol pred corr 0.291 vs 0.511 equal). P5 CUSUM: momentum tv -3.297 FAIL;
+fade tv +1.808 -> gauntlet. P6 OTR grid NO-BAKE (RW best Sharpe 0.187 vs SPY
+0.324, ratio 1.73 = coincidence zone, book p222 warning validated). P7
+bet-sizing ALL FAIL tv bar (-3.8 to -4.8) = C15 6TH CONFIRM. P8 PSR/DSR
+machinery CONFIRMED (SR* 0.131-0.205 for N=30-1000). P9 entropy: sign
+entropy 0.993/1.0 bits = weak-form efficiency; 5-letter max (binary encoding
+loses info).
+
+**Gauntlet**: P5b CUSUM-fade scan-stage KILL - tv +1.808 pass, but 59
+monsters = 259.2% of net, top5 64.8%, era FAIL (pre +7076.8 / post -593.2),
+adjusted bar -112.45 FAIL. Tail-day concentration, not timing edge. C1
+cross-impl: CUSUM events ~ exp302 shock census (both REVERSE, both killed
+same way). Look-ahead catch: gauntlet v1 applied pos on signal-day return
+(C10 violation) - fixed to enter close i+1.
+
+**Torch (protect-class highlights)**: CH7 leakage -> purged-CV cell now
+reusable; CH11 seven sins -> gauntlet doctrine; CH14 Marcos' Third Law
+(report ALL trials) -> future BAKE claims must state N and clear SR*(N);
+CH13 p222 RW-calibration warning -> validated live; CH19 predatory tactics
+awareness.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd
+-217.42 boosted 0` UNTOUCHED.
+
+**Next**: BOOK#7 Pardo (450p) same protocol. BLOCKED (user-side): Drive
+connector session-enablement for B1-B4 fulltext re-imports.
