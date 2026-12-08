@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "Book#5 b3 (p167-266, CH3 Charting etc per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL (econ-report expectation-vs-actual data)",
+ "next_action": "Book#5 b4 (p267-366, CH4+CH5 per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL (econ-report expectation-vs-actual data)",
  "pending_user": "user order 'han chalao [K5-A1b] and update rules...' \u2014 DONE: rule baked AGENTS.md, K5-A1b tested+failed+ILAAJ-terminal, retro-sweep complete. Next = b2 on user 'go'.",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -146,7 +146,7 @@
    "book2_natenberg(Kaeppel-actual-content)",
    "book3_gatheral"
   ],
-  "current_book": "book5_kaufman_trading_systems_methods_6ed (1561p/2.37M chars extracted from books.zip; 1550 nonempty, 11 blank; batches b1 done: 93/1561 deep-read)",
+  "current_book": "book5_kaufman_trading_systems_methods_6ed (1561p/2.37M chars extracted from books.zip; 1550 nonempty, 11 blank; batches done b1(1-93)+b2(94-166)+b3(167-266); 266/1561 deep-read)",
   "book2": {
    "title_actual": "Jay Kaeppel - The Option Trader's Guide to Probability, Volatility, and Timing (Wiley 2002)",
    "identity_note": "file label Natenberg tha par content Kaeppel hai (grep proof: Natenberg=0, Kaeppel=8; title/copyright pages 2/6/7); real Natenberg library me NAHI hai",
@@ -332,9 +332,9 @@
    }
   },
   "book5_kaufman": {
-   "status": "b2 DONE (CH2 COMPLETE p94-166 zero-miss, 73/73 pages, 5 cells K5-B1..B5: kurtosis-overfit ILAAJ terminal T2x(T1+T6) + Markov T5 + T2 sample-error; 0 bakes) \u2014 b3 (p167-266 CH3) NEXT",
+   "status": "b3 DONE (CH3 Charting COMPLETE p167-266 zero-miss, 100/100 pages, 36 figures Fig3.6-3.41, Tables 3.1-3.3, 9 formulas incl. spike-detector/key-reversal/body-momentum/Rule-of-Seven; 7 cells K5-C1..C7 pure-data causal on 2508 SPY daily bars: K5-C1 inside-day compression CONFIRMED (fwd5 abs 148 vs 167.7bps, T4) but direction no-edge; K5-C2 key-reversal vol-filter no-transfer (n=22, T5xT2, ILAAJ terminal); K5-C3 WRD close-direction OPPOSITE sign (n=38/63, T5, ILAAJ terminal); K5-C4 round-numbers absent on SPY (5.6% vs 10% uniform, T5/T6); K5-C5 sideways 63.6% vs 80% claim (definitional, T4); K5-C6 resistance-becomes-support CONFIRMED 92.9% of 126 pullbacks within 2% (T4, descriptive); K5-C7 Dow volume-test inverted (n=32/134, T5, ILAAJ terminal); 0 bakes 0 engine changes hankar-0) - b4 (p267-366 CH4+CH5) NEXT",
    "pages_total": 1561,
-   "pages_deep": 166,
+   "pages_deep": 266,
    "source": "/tmp/book5/kaufman6.pdf (113MB, extracted from /tmp/books.zip)",
    "chapter_starts": {
     "CH1": 66,
@@ -383,7 +383,9 @@
    "batches_done": [
     "b1",
     "b1 (1-93)",
-    "b2"
+    "b2",
+    "b3",
+    "b3 (167-266)"
    ],
    "cells_closed": [
     "K5-A1 (measured: ER doctrine confirmed in-engine, 10.5x clean-vs-noisy trade edge)",
@@ -395,12 +397,20 @@
     "K5-B1",
     "K5-B2",
     "K5-B3",
-    "K5-B4"
+    "K5-B4",
+    "K5-C1",
+    "K5-C2",
+    "K5-C3",
+    "K5-C4",
+    "K5-C5",
+    "K5-C6",
+    "K5-C7"
    ],
    "queued_cells": [
-    "K5-B5"
+    "K5-B5",
+    "K5-A1b(retest-after-baseline-shift)"
    ],
-   "next": "b2 (p94-166) CH2 Basic Concepts; K5-A1b ER-gate OV candidate queued",
+   "next": "b4 (p267-366) CH4 Charting Systems + CH5 Chart Analysis for Traders",
    "k5a1b_verdict": {
     "bake_bar": "FAIL prong-1 (official no-harm) all 5 variants: m0.5/h20 6173.58, m0.5/h10 5823.74, m0.75/p0.33 6188.24, m0.5/p0.20 6173.58, m0.25/p0.10 6160.92 \u2014 all < 6203.68",
     "ilaj": "Wheel-1: same-day ER = look-ahead; causal ER terciles lo+47.18/mid+4.68/hi+128.35 NON-MONOTONE = trade-level edge ABSENT; n=101 tiny window (T2). Wheel-2: causal-window doctrine 3rd independent re-validation; ER = market-level descriptor only, PROVEN-NO-EDGE as trade gate.",

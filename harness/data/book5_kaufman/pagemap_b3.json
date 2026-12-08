@@ -1,0 +1,585 @@
+{
+ "book": 5,
+ "book_slug": "kaufman_trading_systems_6ed",
+ "batch": "b3",
+ "pages": "167-266",
+ "pages_total": 100,
+ "chapter": "CH3 Charting (complete; CH4 starts p267)",
+ "reading_method": "zero-miss deep-read chunks: p167-184, 185-205, 205-222, 222-231, 231-240, 240-248, 248-256, 256-266",
+ "figures": {
+  "3.6": "trend in retrospect",
+  "3.7": "Intel trendlines",
+  "3.8": "bond futures S/R",
+  "3.9": "trendline signals",
+  "3.10": "horizontal S/R trading",
+  "3.11": "channel trading",
+  "3.12": "up-to-down channel",
+  "3.13": "Amazon gaps",
+  "3.14": "bond spikes",
+  "3.15": "AMR island reversal",
+  "3.16": "Russell reversal days",
+  "3.17": "Tyco WRD/inside/outside",
+  "3.18": "gold triangles",
+  "3.19": "continuation patterns",
+  "3.20": "GE wedge",
+  "3.21": "NASDAQ V-top",
+  "3.22": "cotton V-top 2011",
+  "3.23": "crude V-bottoms",
+  "3.24": "crude double top",
+  "3.25": "BAC triple bottom",
+  "3.26": "GS bottoms",
+  "3.27": "natgas triple top",
+  "3.28": "Yahoo extended bottoms",
+  "3.29": "DAX rounded tops",
+  "3.30": "yen rounded bottom",
+  "3.31": "yen wedge",
+  "3.32": "Nikkei H&S",
+  "3.33": "Raytheon episodic",
+  "3.34": "consolidation objectives",
+  "3.35": "channel objectives",
+  "3.36": "crude top targets",
+  "3.37": "H&S objective",
+  "3.38": "triangle/flag objectives",
+  "3.39": "candle formations",
+  "3.40": "S&P/GE/Exxon similarity",
+  "3.41": "Asian markets similarity"
+ },
+ "tables": {
+  "3.1": "gap closure within 1 week (Bulkowski): breakaway 1%/6%, continuation 11%/10%, exhaustion 58%/72%",
+  "3.2": "upward gaps 275 stocks: pullback -1.45..-4.15%, close ~flat/high",
+  "3.3": "downward gaps: pullback 1.53..5.90%, close positive"
+ },
+ "formulas": {
+  "spike_detector": "high[1]-highest(high,n)[2] > k*ATR(n) and high[1]-high > k*ATR(n), k>0.75 (k>1 better)",
+  "true_range": "TRn = max(Hn-Ln, Hn-Cn-1, Cn-1-Ln)",
+  "key_reversal_down": "close[1]>avg(close[2],n) and high>=highest(high[1],n) and low<low[1] and close<close[1]",
+  "body_momentum": "B=close-open; Bup/Bdown sums over 14d; >70 whites, <20 blacks",
+  "qstick": "MA of candle body (Chande)",
+  "person_pivots": "P=(H+L+C)/3; R1=2P-L; S1=2P-H; R2=P+(H-L); S2=P-(H-L)",
+  "rule_of_seven": "3 proportional objectives from initial leg L, asymmetric up/down",
+  "consolidation_target": "height projected from breakout; conservative = avg-vol or height-20%",
+  "channel_target": "perpendicular width projected from breakout",
+  "hs_target": "head-to-neckline projected from neckline break"
+ },
+ "top_engine_seekhs": [
+  "S1 Vol-compression/inside-day: fwd5 abs 148 vs 167.7 baseline = compression real (aligns engine vol-regime logic), but no directional edge (T4+T5)",
+  "S2 Key-reversal patterns incl. vol-filter: no SPY edge, Kaufman's own 'strikingly unimpressive' + vol-filter n=22 too small (T5)",
+  "S3 WRD close-direction: OPPOSITE sign on SPY (n=38/63) - single-market inconsistency, no gate (T5)",
+  "S4 Resistance-becomes-support: 92.9% of pullbacks hold within 2% of broken 60d-high level (n=126) - strongest CH3 confirmation, descriptive (T4)",
+  "S5 80%-sideways claim: 63.6% under 1sd-20d definition - definitional, not a rule (T4)",
+  "S6 Dow secondary-reaction volume test: inverted on SPY (upward-bias dominates), small-n (T5)",
+  "S7 Round-number clustering: absent in SPY daily closes (5.6% vs 10% uniform) - commodity-scale microstructure claim (T5)",
+  "S8 Price shocks cannot be forecast; backtests credit them as predictable - directly aligned with our T2/no-lookahead doctrine (T4)",
+  "S9 Pattern-failure/trap doctrine: failed breakout traded opposite = our failed-breakout handling aligned (T4)"
+ ],
+ "apply_queue": [
+  "K5-C1..C7 run same batch, results in cells_b3_results.json"
+ ],
+ "page_bake_status_summary": {
+  "T5-PROVEN-NO-EDGE": 4,
+  "T4-ALIGNED/VERIFIED": 5,
+  "NO-ENGINE-CONTENT": 91
+ },
+ "entries": [
+  {
+   "page": 167,
+   "kya": "CH3 Charting opener: Jiler characterization of commodity charts (cotton round tops, soybean triangles, wheat head-and-shoulders); charts = record of human habits/identity",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 168,
+   "kya": "Chart patterns arise from crowd habits; even-number order clustering intro; charts as fingerprints of mass behaviour",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 169,
+   "kya": "Round-number order clustering (orders sit at whole numbers); Gann grand rush; lost-motion ~10% overshoot beyond target",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-C4: SPY closes whole-number band 5.6% vs 10% uniform = no clustering; half-dollar 9.6% ~ uniform; commodity-scale claim does not transfer)"
+  },
+  {
+   "page": 170,
+   "kya": "Gann lost motion continued; Mackay Extraordinary Popular Delusions - mass psychology basis of patterns; crowds move prices to extremes",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 171,
+   "kya": "4 primary trend factors #1-2: government policy, international trade",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 172,
+   "kya": "4 primary trend factors #3-4: supply/demand fundamentals, expectations; these drive the long trends chartists trade",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 173,
+   "kya": "Dow Theory history (Charles Dow, Hamilton, Rhea); tenet 1: averages discount everything",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 174,
+   "kya": "Dow tenet 2-3: three trend classifications; 20% bull/bear definition via breakout signals on ~10% swings",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 175,
+   "kya": "Dow bull market phases: accumulation -> volume expansion -> explosive public participation",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 176,
+   "kya": "Dow bear market phases: distribution -> panic -> lack-of-buying drift; Schabacker end-of-bull/bear recognition rules",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 177,
+   "kya": "Secondary (intermediate) reactions: 3 weeks-3 months, retrace 1/3-2/3 of primary move",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 178,
+   "kya": "Secondary reaction volume test: volume rising during the drop = bear market likely; volume shrinking = reaction only",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 179,
+   "kya": "Minor trends <6 days: manipulable, noise; chart focus on secondary+primary",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 180,
+   "kya": "Confirmation principle: 2 of 3 averages must confirm; volume goes WITH the trend",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-C7: Dow volume test inverted on SPY - vol-rising fwd10 +26.3bps n=134 vs vol-falling +215.9bps n=32; small-n non-monotone, no gate)"
+  },
+  {
+   "page": 181,
+   "kya": "Only closing prices used (settlement price rationale); intraday extremes ignored",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 182,
+   "kya": "Trend persists (tenet): basis of trend-following; a trend in motion stays until definitive reversal signal",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 183,
+   "kya": "S&P application 1994-2003: 1998 20%-decline exception needed judgment; volume declining ~3 months before top = divergence signal; 'not every pattern falls neatly into a rule'",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 184,
+   "kya": "Futures adaptation: any 2 related markets as confirmation pair (SPY/T-notes/DX); use TOTAL futures volume not single contract",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 185,
+   "kya": "CHART FORMATIONS taxonomy: trendlines/channels, one-day patterns, continuation, accumulation-distribution, retracements, other; trendline most important; trend-in-retrospect problem",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 186,
+   "kya": "Fig 3.6 trend-in-retrospect; time interval key: weekly/monthly = direction, daily/15min = timing",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 187,
+   "kya": "TRENDLINES: up across lows, down across highs; Intel Fig 3.7 classic downtrend; trend is your friend",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 188,
+   "kya": "Redrawing trendlines across more touches (more touches = more important); regression-based automation: regression from lowest day + parallel through farthest low, break = reversal; SUPPORT/RESISTANCE lines defined; horizontal S through 2+ points",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 189,
+   "kya": "Resistance noisier than support (footnote 10: FRBNY study - 6 firms' S/R levels predicted intraday interruptions, valid ~5 days); bond futures Fig 3.8; failed breakout = bar penetrates but closes lower, confirms downward move",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 190,
+   "kya": "Resistance-becomes-support after breakout (market interprets move as new event, stays outside range); trendline is also S/R line",
+   "bake_status": "T4-VERIFIED-ALIGNED (K5-C6: resistance-becomes-support CONFIRMED - 92.9% of 126 pullbacks after 60d-high breakouts held within 2% of level; no engine hook, descriptive)"
+  },
+  {
+   "page": 191,
+   "kya": "Back-adjusted data caveat: long-term S/R lines wrong on back-adjusted futures; stock splits (Apple negative prices) make old S/R meaningless",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 192,
+   "kya": "Fig 3.9 trendline signals; confirming new trend direction: wait 1-2 days / wait for reversal / safety-zone band; delay helps entry but biggest profits come from breakouts that never pull back",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 193,
+   "kya": "Horizontal S/R trading rules: buy above R, sell below S; max risk = R-S distance; swing low needs reversal threshold; raise stop to each new swing low",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 194,
+   "kya": "Fig 3.10; 'markets move sideways about 80% of the time' claim; first pullback: old resistance should act as support but new swing low matters more",
+   "bake_status": "T4-ALIGNED (K5-C5: sideways share 63.6% by |20d drift|<1sd-20d definition vs 80% claim; definitional)"
+  },
+  {
+   "page": 195,
+   "kya": "Accumulation at lows: average-in solution; narrower lines inside quiet periods = less reliable (noise); two camps: low-vol breakouts more reliable vs high-vol breakouts; CHANNEL = trendline + parallel; channel width = volatility; too-little-data trendlines = noise",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 196,
+   "kya": "Fig 3.11 channel trading: buy near support zone, sell near resistance zone (bottom/top 20% of channel)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 197,
+   "kya": "Fig 3.12 down-channel: short upper zone, cover lower zone; never buy against trend; trading range = horizontal channel, no bias, penetration forces liquidation",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 198,
+   "kya": "ONE-DAY PATTERNS list (gaps, spikes, island reversals, reversal/inside/outside/wide-ranging days, thrust days); gaps: session mechanics, equities gap daily, futures only on reopen",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 199,
+   "kya": "Intraday liquidity pockets appear as gaps; 4 gap types: common (no significance), breakaway (bunched orders at obvious S/R after long sideways)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 200,
+   "kya": "Fig 3.13 Amazon gaps; exhaustion gap at end of move (confirms reversal); runaway gap mid-trend (no practical use, adds risk); gap = free exposure if positioned in advance",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 201,
+   "kya": "Filling the gap: tradition says all gaps fill eventually; breakaway gaps on commodities return; earnings gaps may not; Ch15 has computer study",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 202,
+   "kya": "Gap trading rules per type; Bulkowski Table 3.1: gaps closed within 1 week - breakaway 1%/6%, continuation 11%/10%, exhaustion 58%/72% -> breakaway continues trend",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 203,
+   "kya": "Kaufman gap study: 275 stocks 2012-2017; Tables 3.2/3.3: upward gaps >1% pull back ~40% from highs but close near high; downward gaps larger pullback, close above open; most opportunity in first part of day",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 204,
+   "kya": "SPIKES: single highly volatile day, recognizable only 1 day later; bonds Fig 3.14 series of 3 spikes = local tops/resistance",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 205,
+   "kya": "Quantifying spikes: code high[1]-highest(high,n)[2]>k*ATR(n) and > next-day high; k>0.75, k>1 more desirable; Excel TR formula",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 206,
+   "kya": "Island reversal: bar isolated by gaps both sides, exhaustion gap right side = major turning point; island bottoms rarer; pivot point reversals and swings: middle bar highest/lowest of 3+",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 207,
+   "kya": "Fig 3.15 AMR island reversal; Colby pivot point reverse system: DJIA 101 years ~7000 trades significant profits; CUPS AND CAPS = 3-bar pivot reversals",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 208,
+   "kya": "Cup/cap rules: middle day extreme; buy within 3 days on close above cup high; false if closes below cup low; forecasts only ~2 days; reversal days: new high + lower close = downward reversal day",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 209,
+   "kya": "Reversal day alone not significant - needs context (established trend + accelerating volatility + at extreme of weeks); KEY REVERSALS (outside reversal): new high + lower low + close below prior close; studies 'strikingly unimpressive' (Evans); developer's job = find environment where reliable",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 210,
+   "kya": "Fig 3.16 Russell 2000 reversal days at extremes have higher volatility; programming key reversal EasyLanguage code (uptrend n-day + highest high + lower low + lower close)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 211,
+   "kya": "Volatility factor: TR > 1.5x ATR20 filter selects better key reversals (heating oil 2005-11: basic marginal, filtered much better); 2-BAR REVERSAL (Pring): mirror-image 2 days; 4 success factors: stronger trend, wider pattern, higher volume, smaller retracement after",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-C2: key-reversal TR>1.5xATR20 filter fwd5 -25.9bps n=22 vs basic +23.5bps n=131 vs all +25.9; heating-oil improvement does not transfer, tiny n)"
+  },
+  {
+   "page": 212,
+   "kya": "WIDE-RANGING/INSIDE/OUTSIDE days; Fig 3.17 Tyco; WRD = 2-3x recent volatility, likely price-shock/breakout result; high vol cannot sustain -> expect reversal or pause",
+   "bake_status": "VERIFIED-ALIGNED (K5-C1: inside-day compression CONFIRMED - fwd5 abs 148.0 vs 167.7 baseline bps; direction claim no-edge: mean +18.9 ~ baseline)"
+  },
+  {
+   "page": 213,
+   "kya": "WRD close near high/low = strong continued-direction indication; outside day often precedes reversal (weak if small bar); INSIDE DAY = volatility compression, end-of-move signal, next move direction unknown",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-C3: WRD close-near-high fwd5 -107.3bps n=38 = OPPOSITE of continuation claim; close-near-low +24.9 n=63; inconsistent, no gate)"
+  },
+  {
+   "page": 214,
+   "kya": "Inside days at Tyco peaks preceded major sell-offs; low-vol breakout reliability debate; CONTINUATION PATTERNS: triangles, flags, pennants, wedges; symmetric triangle at trend start = uncertainty, breakout marks long-term trend begin",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 215,
+   "kya": "Fig 3.18 gold triangles; descending triangle mechanics: rallies sold sooner each time until support breaks",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 216,
+   "kya": "Triangle size: 2 weeks minimum to 3 months; larger = more uncertainty; FLAGS <2 weeks, lean away from trend, parallel-line congestion",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 217,
+   "kya": "Fig 3.19 pennants: small triangles leaning toward trend, converge without horizontal line; WEDGES: both lines same direction, steepening as trend clarifies; Fig 3.20 GE rising wedge",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 218,
+   "kya": "Wedge angle steeper as trend established; RUN DAYS: low above previous n lows + high below next n highs confirms trend; 5-day run day needs 11 days",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 219,
+   "kya": "Run days: no trading rules - entry too late; BASIC CONCEPTS IN CHART TRADING: subjectivity, near-miss patterns; major vs minor formations (longer = more significant); obvious patterns attract orders; MARKET NOISE: indexes noisiest, short rates least",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 220,
+   "kya": "Noise = normal range consistency; vol below noise = inactivity not breakout; triangle tip below noise = breakout only restores noise, unreliable; ACCUMULATION/DISTRIBUTION tops-bottoms: formation complexity order V < double/triple < rounded < broadening < H&S < complex",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 221,
+   "kya": "V-TOPS: easiest after, hardest to anticipate; 1974/1980/2000 episodes; news not a timing source; NASDAQ 2000 Fig 3.21; cotton 2011 Fig 3.22; $0.80 cotton resistance recurring",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 222,
+   "kya": "4 phenomena at price extremes kill demand: substitutes practical, competition feasible, inactive production restarts, consumers avoid; simultaneous announcements = sharp reversal; latecomers trapped, must exit first",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 223,
+   "kya": "V-top mechanics: mad rush to liquidate, liquidity voids, high vol+volume; blow-off = extreme V-top; V-BOTTOMS rarer, commodity markets, followed by rebound then sideways",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 224,
+   "kya": "Double tops/bottoms: same level because traders bet same failure repeats; extreme prices = speculation not fundamentals; second peak often lower (anticipatory selling); Fig 3.23 crude V-bottoms; Fig 3.24 crude double top",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 225,
+   "kya": "Fig 3.25 BAC triple bottom (third test slightly higher = advance buying); double bottoms more common than tops",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 226,
+   "kya": "Fig 3.26 GS triple bottom + double bottoms; traders buy when prices slow near old lows + declining volume + related-sector confirmation",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 227,
+   "kya": "Triple tops rarer (natural gas Fig 3.27: island + spike + extended top); hindsight problem: each top looked like the end",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 228,
+   "kya": "Triple top trading: confirmation entry $1.50-2.50 below top but position survives retest; persistence pays; triple bottom at low prices = value accumulation zone",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 229,
+   "kya": "Danger of trading tops: most double/triple tops dissolve in bull continuation; add declining volume/vol + S/R + reversal confirmation; EXTENDED RECTANGLE BOTTOM: Kroll Copper Caper - accumulate at lows, huge breakout profit",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 230,
+   "kya": "Extended-rectangle problems: capital allocation unknown duration; safer = buy breakout on volume; Yahoo Fig 3.28 two extended bottoms -> $40; only rounded top allows large short accumulation",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 231,
+   "kya": "Fig 3.29 DAX rounded tops = distribution, accelerate downward after double-bottom break; ROUNDED BOTTOM: accumulate long with low risk; breakout + runaway gap marks end",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 232,
+   "kya": "Wedge top/bottom: large ascending wedge = top, descending = bottom; vol declining toward end, breakout opposite = major reversal; H&S: 5 characteristics intro",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 233,
+   "kya": "Fig 3.30 classic rounded bottom yen (figure page)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 234,
+   "kya": "Fig 3.31 declining wedge + upside breakout yen (figure page)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 235,
+   "kya": "H&S 5 characteristics: (1) strong breakout on volume (2) consolidation on declining volume (3) head on further reduced volume - key point, unconfirmed new high (4) right shoulder on lowest volume, often lower than left (5) neckline from pattern lows; short on neckline break",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 236,
+   "kya": "Fig 3.32 Nikkei H&S; 3 trading approaches by anticipation level: (1a) sell on neckline penetration with stop above entry/shoulder/head",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 237,
+   "kya": "(1b) sell first rally after break; (2a-b) sell during right-shoulder formation, stop above head; (3) sell during head formation = highest risk/reward; volume no longer essential vs Edwards-Magee 1948 but declining volume still confirms",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 238,
+   "kya": "EPISODIC PATTERNS: price shocks from unexpected news; post-shock pattern = vol declines from high to new equilibrium; Raytheon 9/11 Fig 3.33 (defense stock moved opposite)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 239,
+   "kya": "Unless news was error, prices settle near extremes in new range; PRICE SHOCKS CANNOT BE FORECAST - critical for system testing: backtests credit patterns with shock profits as if predictable = false premise (Ch21/22 robustness)",
+   "bake_status": "T4-ALIGNED (price shocks cannot be forecast / backtest-credit fallacy = our T2 no-lookahead doctrine re-confirmed from an independent source)"
+  },
+  {
+   "page": 240,
+   "kya": "PRICE OBJECTIVES: most common = major S/R levels; long target below nearest resistance; false breakout = penetration + return = old range confirmed; flexible: 'close enough' exits; multiple profit targets (Ch22) fanned around objective reduce give-back",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 241,
+   "kya": "Trend violation takes priority over profit objective; common element of ALL pattern objectives = VOLATILITY; objective reflects formation's volatility measured from breakout",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 242,
+   "kya": "(figure/blank transition page - Fig 3.34 section setup; no body text)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 243,
+   "kya": "Fig 3.34 consolidation targets: (1) height of consolidation projected above breakout (2) extended rectangle: total width from support (3) conservative: average volatility or height -20%",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 244,
+   "kya": "Channel objective: perpendicular width projected from breakout; Fig 3.35 recalculating objectives as new channels form; primary trendline drawn first, objective on parallel",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 245,
+   "kya": "Top-formation targets farther than bottoms (vol asymmetry); natgas triple-top worked example: measure high-low, project from support break; crude oil 2011-14 top: first target 112.47-77.09 -> 41.71",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 246,
+   "kya": "Fig 3.36 crude oil two profit targets",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 247,
+   "kya": "Fig 3.37 H&S price objective; second crude target 106.77-79.11 -> 51.45 = first significant support; horizontal support stronger than slanting (structural shifts)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 248,
+   "kya": "Bottom targets: pattern height projected up from breakout (Cisco double bottom 5.00-6.25 -> 7.50); H&S objective = head-to-neckline distance measured down from neckline break",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 249,
+   "kya": "Fig 3.38 triangle objective = width of initial side (largest end); flag objective = size of move preceding flag; alternative triangle target from prior breakout to first peak",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 250,
+   "kya": "RULE OF SEVEN (Sklarew): 3 proportional objectives from initial leg L; asymmetric - downtrend reactions closer (bear = consolidation), bull expands",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 251,
+   "kya": "CANDLESTICK CHARTS: 1600s origin; body + shadows; white=close>open; new visual interpretation; Doji = indecision; double doji = breakout coming",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 252,
+   "kya": "(figure transition page - Fig 3.39 setup; candle pattern gallery)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 253,
+   "kya": "Fig 3.39 candle formations: engulfing (body-only outside day, exceptionally strong), morning/evening star (3-day island variant), piercing line/dark cloud cover (midpoint close reversals), hammer/hanging man/shooting star (shadow reversals)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 254,
+   "kya": "None exactly equals bar-chart counterparts; engulfing stronger than outside day; Bulkowski Encyclopedia of Candlestick Charts reference; quantifying: engulfing code, upper/lower shadow trends (MA-smoothed rising = resistance/support building), body momentum B_up/B_down 14-day: >70 whites, <20 blacks",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 255,
+   "kya": "Morning/evening star TSM programs: few signals with size restrictions; relaxed: day1 body > 20d avg, day2 less, day3 greater; S&P performs well day after both patterns; QSTICK (Chande): MA of candle body with trading rules",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 256,
+   "kya": "Qstick rules; Person pivot points + candles: P=(H+L+C)/3, R1=2P-L, S1=2P-H, R2=P+(H-L), S2=P-(H-L); key candle + pivot S/R = extent of following move (Dow futures)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 257,
+   "kya": "Bulkowski best candles: close within 1/3 of bar low best; bear-market candles outperform; high volume, long wicks, tall candles outperform; PRACTICAL USE: trends easier in retrospect; eye simplifies charts; trendline adds objectivity; trend-following needs only 30% wins - psychological hurdle",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 258,
+   "kya": "Long-term trends more reliable: trendline small penetrations = confirmation not failure; most reliable trends from government policy (Fed rates): 2001-02 cuts = bond bull; 2008+ zero-rates = protracted bull in rates and equities; more detail = harder to see long trend",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 259,
+   "kya": "Confirming signals: simultaneous short+long trendline break stronger; H&S neckline at old channel support = attention point; multiple signals at one price = significance; stock S/R at same place as S&P; PATTERN FAILURES: break of support = continue down, abandon longs; failed pattern = trade opposite (Wyckoff effort-vs-results)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 260,
+   "kya": "Change of character (Thompson): pullbacks shrink as trend develops; sudden larger reaction = move ending, prudent exit; market anticipation of Fed actions builds then sharp reversal when action missed; BULL/BEAR TRAPS: failed breakout = reversal signal; bear trap confirms above next resistance",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 261,
+   "kya": "Trap confirmation = retrace entire pattern; TESTING YOUR SKILL: 7-step paper-simulation protocol (chart ending year earlier, record trades weekly, no cheating); weekly data forces wider view; every trader should practice chart forecasting",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 262,
+   "kya": "EVOLUTION IN PRICE PATTERNS: index hedging + program trading keeps futures/ETF aligned with cash; individual stock patterns forced similar to S&P - one eye on stock, one on index; Fig 3.40 S&P/GE/Exxon same tops-bottoms; sector diversification reduced, risk increased",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 263,
+   "kya": "Fig 3.41 Asian index markets (HSI/SSG/STW/PHI/KLI) remarkably similar - globalization + cross-selling on bad signals",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 264,
+   "kya": "Money movement more important than fundamentals in volatile markets (2008: all markets moved together); NOTES 1-5 (Jiler, Bulkowski, Schabacker, Edwards-Magee)",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 265,
+   "kya": "Notes 6-16: Wyckoff, Rhea, Acampora/Pavlick Dow update, Maccaro early chartists, Oster FRBNY S/R study, Colby, Evans key reversals, Pring 2-bar, Sklarew, Chande-Kroll",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  },
+  {
+   "page": 266,
+   "kya": "Notes 17-20: Person pivot candles, Bulkowski candlesticks, Thompson change-of-character, Narcouzi winning with failures; CH3 COMPLETE",
+   "bake_status": "NO-ENGINE-CONTENT (conceptual charting lore; engine = option-premium trend class, no chart-pattern hook)"
+  }
+ ]
+}

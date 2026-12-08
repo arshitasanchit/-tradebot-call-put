@@ -5966,3 +5966,10 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **K5-B5** Ruggiero econ-report rules: PENDING-EXTERNAL (expectation-vs-actual data)
 
 **0 bakes, 0 engine changes, 0 hankar. Baseline UNTOUCHED. Next: b3 (p167+) on "go".**
+
+## [BOOK#5 KAUFMAN b3] 2026-12-09 — CH3 Charting COMPLETE (p167-266, zero-miss)
+- **Deep-read**: 100/100 pages (p167-266), chunks: 167-184, 185-205, 205-222, 222-231, 231-240, 240-248, 248-256, 256-266. 36 figures (Fig 3.6-3.41), Tables 3.1-3.3, 9 formulas (spike-detector k>0.75, TR, key-reversal, body-momentum >70/<20, Qstick, Person pivots, Rule-of-Seven, consolidation/channel/H&S targets). Notes 1-20 covered.
+- **Cells K5-C1..C7** (pure-data causal, 2508 SPY daily bars from spy_10y_5m.csv): K5-C1 inside-day compression CONFIRMED (fwd5 abs 148.0 vs 167.7bps baseline; direction no-edge +18.9 ~ baseline) T4+T5; K5-C2 key-reversal TR>1.5xATR20 filter NO-TRANSFER (n=22 sign-flipped) T5xT2 ILAAJ-terminal; K5-C3 WRD close-near-high OPPOSITE (-107.3bps n=38) T5 ILAAJ-terminal; K5-C4 round-number clustering ABSENT (5.6% vs 10% uniform) T5/T6; K5-C5 sideways 63.6% vs 80% claim (definitional) T4; K5-C6 resistance-becomes-support CONFIRMED (92.9% of 126 pullbacks hold within 2% of broken 60d-high) T4 descriptive; K5-C7 Dow volume-test INVERTED (vol-falling +215.9 vs vol-rising +26.3bps; n=32 small) T5 ILAAJ-terminal.
+- **Artifacts**: pagemap_b3.json (100 per-page entries + bake-status per page), cells_b3_results.json (7 cells with ILAAJ two-wheel chains on fails).
+- **Discipline**: 0 bakes, 0 engine changes, 0 hankar — favourable-only. Baseline UNTOUCHED.
+- **Next**: Book#5 b4 (p267-366, CH4 Charting Systems + CH5) on user 'go'.
