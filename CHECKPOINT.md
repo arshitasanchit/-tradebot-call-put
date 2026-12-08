@@ -4902,7 +4902,7 @@ Staged: exp275_gz_placefix.json (harness/data/).
 ## exp275b PLACE-FIX APPLY-AGAIN (user order: 'fail -> cause -> apply -> try again') — poora trendline-sweep family measured, TRANSLATION-CLOSED
 - exp275 fail-cause chain apply-again: (1) era-empty cause-ka-cause -> CORRECTION mila: era-empty GALAT tha — atr>=0.25 bucket me pre-2022 me 14 trades the (era_pre sum +0.01, winners-losers cancel; signal-level 26 pre events) — asli fail = edge post-2022-concentrated (era_post +9.1 of +9.1 total). FORENSIC RULE re-confirmed: bucket era_pre SUM 0 != no-trades, pre_n alag dekho (exp274 dict-collision discipline ka sibling).
 - (2) apply-again denser cousins pe (exp267 bhai-arms): OTE|T10 n=85, FVGANY|T10 n=161 — wahi place-fix (atr/vix buckets). BEST naive cells: FVGANY atr>=0.25 n=48 (pre_n=21, +1.05%/t, era_pre -1.3) | FVGANY vix<25 n=30 (dono-positive +0.6/+5.5, +1.00%/t) | GZ0618 atr>=0.25 +2.10%/t | OTE atr>=0.25 4y +6.30%/t (n=10 thin).
-- (3) REAL translation anchor (exp267_deep.json, authoritative): full-set REAL gross premium = +0.002%/trade vs naive prem_x8 +0.831%/t \u2192 naive-to-real kg ~0.0024x (delta/premium-ratio/theta). Best naive bucket +2.41%/t x kg ~ +0.006%/t REAL, costs se PEHLE hi ~zero. Place-fix naive translation 70x improve karta hai (0.035 -> 2.41) par family ka real translation BASE hi ~zero hai.
+- (3) REAL translation anchor (exp267_deep.json, authoritative): full-set REAL gross premium = +0.002%/trade vs naive prem_x8 +0.831%/t → naive-to-real kg ~0.0024x (delta/premium-ratio/theta). Best naive bucket +2.41%/t x kg ~ +0.006%/t REAL, costs se PEHLE hi ~zero. Place-fix naive translation 70x improve karta hai (0.035 -> 2.41) par family ka real translation BASE hi ~zero hai.
 - VERDICT: NO BAKE — trendline-sweep->FVG family (GZ0618 + OTE + FVGANY, saare arms x vol-place-fix) TRANSLATION-CLOSED. Pehla reel-family jiska POORA tree (3 arms x 2 vol-separators x era-split x signal-frequency) measured hai. 8th external claim dead (family-level).
 - 🎯 SEEKH (2): (1) UPPER-BOUND ke bina REAL-ANCHOR misleading hai — naive x8 model se buckets dikhte hain, real model se sab zero; translation gates me hamesha real-model kg-factor anchor karo. (2) PLACE-FIX seekh ka scope clear hua: wo REDISTRIBUTION tool hai (BAKE #46 jaisa, engine-internal edge pe) — jiski real translation base hi zero ho (reel premium-structures), uska koi subset bake nahi bana sakta. Entry-side naya edge sirf engine-native state-features se aata hai.
 - Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.
@@ -6241,3 +6241,14 @@ Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains,
 
 **Bake impact:** ZERO. Baseline UNTOUCHED — EXACT 101t +6203.68 / 10y 4322t +25538.47. Bakes 49 (48 active). 130 tests.
 **Next:** BOOK#5 b12 (CH22 Practical Considerations, book p983+) on user go.
+
+---
+
+## [RULE] UNIVERSAL MANTRA baked (USER RATIFIED, exp303 ke baad) — SABSE UPAR-WALA MASTER RULE
+
+**User ka flow**: bake-koshish → pass = BAKE; fail → cause → apply → fail → cause-ka-cause → apply... till CORE; beech me learning mili to uska turant apply → fail → cause till core → uske andar bhi learning to same recursion; ek approach fail to ILAAJ second approach, saare alternatives exhaust hone tak; SAB exhaust + sab causes-till-core + sab learnings-applied ke baad bhi fail = documented FINAL FAIL, par SETU NO-EXIT: BRIDGE-PENDING (naya cause-driven bridge jab tak BAKE na ho).
+
+**Scope = UNIVERSAL**: (1) har book page, diagram, formula, element, tinka; (2) books ke alawa SAB KUCH — chat ka har element/learning/result/idea, book ho ya na ho.
+
+**Location**: AGENTS.md section 9 (full formal form + avatars: BOOK MANTRA 2b, SETU CHAKRA 7, ILAAJ CHAKRA/TWO WHEELS 8, SEEKH-CHAKRA exp278 — sab ab iske special cases).
+**Quality dwar unchanged**: bake-bar 5/5 + MASTER BAKE GAUNTLET (CHECKPOINT [exp303]) — mantra = fishing license NAHI.

@@ -289,3 +289,33 @@ CAUSE → FIX → PASS? → BAKE
 - **STRESS-DAY EDGE-CONCENTRATION (BOOK#3 B3-E1 ILAAJ round-5, 2026-12)**: engine ke bade winners HIGH-FOR-REGIME (era-stable trailing-252d percentile) VIX days pe concentrate hote hain — wahan koi CUT anti-edge hai (net collapse, dd improvement = sirf winner-shrinking illusion). Stress days PROTECT karo, cut nahi. Aur: OFFICIAL WINDOW sirf ~3 mahine hai — kisi bhi band/subgroup ki n<10 ho to uska sign NOISE hai, use sizing ka input mat bano (n=5 band = ek hi −47.92 put ne pura signal banaya tha).
 
 ### 8.2 BLANKET PERMISSION (user order 2026-12-07): ILAAJ TWO WHEELS ke saare cells ke liye permission GRANTED — har experiment pe pooche bina chalao. SIRF constraint: BAKE-BAR 5/5 rules se koi chhed-chhad nahi (official no-harm, 10y better, era dono-better, worstDD no-worse, tests+hindsight) — bake quality-dwar untouchable.
+
+## 9. UNIVERSAL MANTRA (exp303 ke baad — USER RATIFIED 2026-12, SABSE UPAR-WALA MASTER RULE)
+
+**Naam ka matlab**: ye SETU CHAKRA + ILAAJ CHAKRA/TWO WHEELS + BOOK MANTRA ka merged UNIVERSAL form hai — EK hi mantra HAR cheez pe chalega.
+
+**The mantra (user ke exact flow ka formal form)**:
+```
+BAKE-KOSHISH → PASS? → BAKE (bake-bar 5/5 gauntlet)
+     └→ FAIL → CAUSE → APPLY-FIX → PASS? → BAKE
+          └→ FAIL → CAUSE-ka-CAUSE → APPLY → ... (till CORE/final cause)
+               └→ BEECH ME LEARNING mili? → turant APPLY → FAIL? → CAUSE till core
+                    → uske andar bhi learning? → same recursion (infinitely deep)
+               └→ EK APPROACH fail? → DUSRA APPROACH (ILAAJ second approach) → fail?
+                    → TISRA... → SAARE alternatives exhaust hone tak
+SAARE approaches + SAARI learnings + SAARE causes till core EXHAUST ho gaye
+aur phir bhi fail = FINAL FAIL (documented) → tab bake ka rasta band,
+par SETU NO-EXIT: BRIDGE-PENDING registry me jayega (naya bridge/vehicle/data-axis
+cause-driven banta rahega jab tak BAKE na ho ya PENDING-EXTERNAL data-wait na ho)
+```
+
+**SCOPE (user order — UNIVERSAL matlab UNIVERSAL)**:
+1. **Books**: HAR page, HAR diagram, HAR formula, HAR element, HAR tinka — ek-ek karke is mantra se jayega (BOOK MANTRA 2b ka FINAL-CAUSE closure isi ka book-avatar hai)
+2. **Books ke alawa SAB KUCH**: chat ke har element, har learning, har result, har anomaly, har idea — book ho ya na ho, jo bhi seekh rahe hain wo is mantra se niklega
+3. Har seekh ka apply-fail bhi mantra me ghumega; seekh ke andar se nikli NAYI seekh bhi same recursion me
+4. **Cycle kabhi adhoora nahi chhutega**: tab tak chalta hai jab tak (a) BAKE ho jaye, ya (b) saare alternatives + causes-till-core + learnings-applied EXHAUST ho jayein — tab hi documented final fail
+5. Beech me kahin bhi ILAAJ (second approach) lag sakta hai — approaches bhi exhaust karne hain
+
+**Quality dwar wahi rahega**: har APPLY/PASS bake-bar 5/5 + MASTER BAKE GAUNTLET (CHECKPOINT [exp303]) se hi hoga — mantra loop chalana = fishing ka license NAHI.
+
+**Existing avatars (ye mantra inka parent hai)**: BOOK MANTRA (AGENTS 2b) = book-pages pe; SETU CHAKRA (AGENTS 7) = no-bake rounds pe; ILAAJ CHAKRA/TWO WHEELS (AGENTS 8) = fix-loops pe; SEEKH-CHAKRA (exp278) = saari seekhs ka sweep. Ye sab ab UNIVERSAL MANTRA ke special cases hain.
