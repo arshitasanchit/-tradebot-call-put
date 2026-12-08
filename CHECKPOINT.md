@@ -6297,3 +6297,56 @@ T4-registry entries; ZERO BAKE from b12; baseline UNTOUCHED.
 
 **Next**: BOOK#5 b13 (CH23 Risk Control, book p1027+) on user go; pending syncs: SETU registry
 exp296-304, SEEKH-CHAKRA batch-3.
+
+---
+
+## [exp305] BOOK#5 b13 — CH23 Risk Control (book p1027-1098 / PDF p1047-1118)
+
+**Read**: zero-miss 72/72 pages, pagemap_b13.json (risk control, stop placement, profit-taking,
+staggered entry, averaging-in, wait-for-entry, equity-trend filter, efficiency ratio, ruin/Kelly,
+streaks). CH24 header confirmed at PDF 1119.
+
+**Cells**: `harness/exp305_b13_cells.py` K5-N0..N9 on SPY daily 10y (buy-hold +13,435.7 bps)
++ `harness/exp305_b13_gauntlet.py` scan-stage bars on 4 survivors.
+
+- **N0** C1 cross-impl check: MA60 two ways, 0/2508 mismatch PASS
+- **N1** Target-vol sizing: linear confirmed (realized 15.0% vol vs 15% target across vol-target
+  grid) -> doctrine CONFIRMED, no P&L rule
+- **N2** PT grid: slow MA80 best at none (2651 > all PT cells) CONFIRMED book's slow-trend-no-PT
+  claim; fast MA5 directionally rescued by PT but net still killed -> CONFIRMED direction,
+  NO BAKE
+- **N3** Stop heat map: stops beat no-stop only 35/60 (58%) vs book "nearly every case" -> NOT
+  confirmed on SPY daily. f8 portfolio survivor -> gauntlet KILLED (BETA-DISGUISE -1.65 to
+  -4.54 bps/day + monster concentration). NO BAKE
+- **N4** Averaging-in: non-monotone (11151/6832/2672/4346/11946 vs all-at-once 9062; avg 7389 <
+  9062) -> NOT confirmed. **Impl erratum v1**: stagger identical nets 9062.4 across all gaps =
+  `last_add = i - gap_days` self-trigger bug -> caught pre-verdict by C13 identity-variance
+  check; fixed (fill unit 1 on signal day). NO BAKE
+- **N5** Wait-for-better-entry: gross beat killed at gauntlet (BETA-DISGUISE + monster) ->
+  **C14 BETA-DISGUISE 3RD CONFIRM**. NO BAKE
+- **N6** Equity-trend filter: eq10 2671 < 2896 no-filter, eq60 -617 -> book's own caveat
+  CONFIRMED. NO BAKE
+- **N7** Efficiency ratio / noise framework: SPY ER(65d) 0.1503 / PF 1.09 vs book S&P 0.1203 /
+  1.16 -> directionally CONFIRMED, no P&L rule
+- **N8** Ruin/Kelly: descriptive PLR sensitivity; measurement duty noted. NO BAKE
+- **N9** Streaks: binomial P(>=12 losses in 15) = 0.2%, observed bad-windows 0 -> ADOPTED as
+  standing monitor (12-losses-in-15 review trigger)
+
+**Gauntlet** (`harness/data/exp305_b13_gauntlet.json`): 4 survivors (wait f0.5/f1, stop-f8
+portfolio, fast-PT f4..f10) ALL FAILED BETA-DISGUISE bar + monster-check -> ZERO BAKE from b13.
+
+**ILAAJ TWO WHEELS** (`harness/data/exp305_ilaj_round.json`): C13 IDENTITY-VARIANCE CHECK
+(parameter-grid outputs must be pairwise distinct — identical output across grid = dead-wired
+parameter, catch pre-verdict), C14 BETA-DISGUISE BAR 3RD CONFIRM (entry/exit timing = same
+disguise class as sizing overlays).
+
+**Monitors adopted**: 12-losses-in-15 review trigger (N9); PLR measurement duty (N8); C7/C12
+standing monitors unchanged.
+
+**UNIVERSAL MANTRA ledger**: every b13 page passed through mantra -> cells above + pagemap
+T4-registry entries; ZERO BAKE from b13; baseline UNTOUCHED.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd -217.42 boosted 0`.
+
+**Next**: BOOK#5 b14 (CH24 Diversification and Portfolio Allocation, book p1099+ / PDF 1119+) on
+user go; pending syncs: SETU registry exp296-305, SEEKH-CHAKRA batch-3.
