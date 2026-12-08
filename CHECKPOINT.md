@@ -5777,3 +5777,24 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 **No ILAAJ** (0 apply-fails); 0 engine changes; **0 bakes**; baseline **EXACT** 101t +6203.68 / 59.4% / dd −217.42 verified (B4F run).
 
 **Next**: b7 (p213–247: CH11 end + CH12 Speed and Size) → p348 → sweep + FINAL-CAUSE LEDGER per 2b-M3.
+
+## [mid-round] BOOK#4 Carver — batch b7 (pages 213–247) — CH12 Speed and Size COMPLETE
+
+**Integrity**: p231_247.txt read tool-truncated tha → pages 240–244 fulltext.txt se page-offset slice se re-read, gap CLOSED. Baseline EXACT verified (B4G_VERIFY: 101t +6203.68 / 59.4% / dd −217.42).
+
+**Deep-read seekhs (zero-miss 35/35 pages, Fig 24, Tables 34–36, footnotes 122–137)**:
+- **Standardised cost** = (2×C)/(16×ICV) SR units per round trip — vol-standardised cost comparability (future 0.002, spread bet 0.01, ETF 0.08).
+- **Turnover** = round trips/yr; 5 sources (forecast > ICV > capital > FX > params); simple-backtest formula blocks/yr ÷ (2×avg abs blocks).
+- **SPEED LIMIT**: annual cost drag ≤ one-third conservative pre-cost SR → 0.13 SR/yr systems / 0.08 semi-auto; day-trading precluded (bar 0.00025 SR/trip = 0.002% basis for us).
+- Tables 34/35 speed tables; Table 36: vol-lookback matters only at turnover <5/yr (4x effect low-turnover me).
+- Cost-filtering of rules encouraged (pre-cost fitting still banned); no cost-SR adjustment under speed limits; forecast-weight cost adjustments bounded.
+- **Max position** = 2×scalar×weight×FDM at max forecast 20; **≥4-blocks rule** (remedies: weight↑ moderation / fewer instruments / remove / live with it; ≥1 block hard floor).
+- Large-size execution: order > inside-spread depth ⇒ half-spread assumption breaks (5000-lot walk 4.3 pts vs 0.5). Min-size lumpiness (€40k example); portfolio-size principle.
+
+**Cells (7, pure data, engine untouched)**:
+- **B4-G1** CLOSED-WITH-DATA: LIVE-COST GATE prong-2 — turnover 424–432 RT/yr × std cost 0.0625–0.25 SR/trip (0.5–2% RT) = 27–108 units/yr drag vs pre-cost SR 1.29; speed-limit budget 0.0024–0.008% basis RT = 60–800× unreachable; per-trip edge 1.51% basis = 63× budget. ILAAJ TWO WHEELS: T1 (day-trading-class turnover) × T6 (options cost class), sim cost-layer-blind; terminal disposition = deployment gate (no forced unfavourable turnover cut = favourable-only). 
+- **B4-G2** CONFIRMS-GATE: 30-min avg hold = day-trading class, fails limit at every K in live markets.
+- **B4-G3/G5/G6** deployment-gate family notes (4-blocks, market-impact trigger, lumpiness/portfolio-size).
+- **B4-G4/G7** T4-ALIGNED (turnover 432 ≫ 5 ⇒ lookback-neutral; no cost-SR adjustment; cost-filtering doctrine aligned).
+
+**0 bakes, 0 engine changes.** Progress: 247/348 pages. Next: b8 (p248–282) CH12 end + Part-4 CH13.

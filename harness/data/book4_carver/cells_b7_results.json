@@ -1,0 +1,104 @@
+{
+ "book": "Carver - Systematic Trading (BOOK#4)",
+ "batch": "b7",
+ "pages": "213-247 (CH12 Speed and Size COMPLETE)",
+ "baseline_check": {
+  "official": "101t +6203.68 / 59.4% / dd -217.42",
+  "status": "EXACT verified via B4G_VERIFY run (no override)"
+ },
+ "cells": [
+  {
+   "id": "B4-G1",
+   "name": "Standardised-cost quantification applied to engine (formula p222: (2 x C)/(16 x ICV))",
+   "page_origin": "218-224",
+   "method": "Basis = avg cost basis 4064.36 (B4-A1); SPY daily vol 1.0pct -> ICV_ann = 16 x 0.01 x 4064.36 = 650.3; std cost/trip = 2C/650.3; turnover 432/yr (4322 trades/10y; official 101/60d annualises to 424 - consistent); edge/trip = 61.42/650.3 = 0.0945 SR units",
+   "result": {
+    "edge_per_trade_pct_of_basis": 1.51,
+    "turnover_per_year": {
+     "official_annualised": 424.2,
+     "ten_year": 432.2
+    },
+    "std_cost_SR_per_round_trip": {
+     "liquid_future_benchmark_Carver": 0.002,
+     "spread_bet_benchmark": 0.01,
+     "ETF_benchmark": 0.08,
+     "our_structure_at_0.5pct_RT_cost": 0.0625,
+     "our_structure_at_1pct_RT_cost": 0.125,
+     "our_structure_at_2pct_RT_cost": 0.25
+    },
+    "annual_cost_drag_Carver_units": "0.5-2pct RT cost x 432 trips = 27-108 SR units/yr (vs pre-cost SR 1.29); even optimistic 0.1pct RT = 5.4 units/yr",
+    "speed_limit_budget": {
+     "carver_conservative_0.13": "0.00030 SR/trip = 0.0024pct of basis RT",
+     "one_third_measured_1.29": "0.00099 SR/trip = 0.008pct of basis RT"
+    },
+    "over_budget_factor": "live SPY-options RT cost (realistically 0.5-2pct of premium basis) = 60-800x the speed-limit budget",
+    "reconciliation": "per-trip: edge 1.51pct basis vs RT-cost breakeven 1.51pct (B4-A1) = 63-190x the speed-limit budget (0.008-0.024pct... measured-conservative band) -> turnover makes the cost constraint ~63x STRICTER than per-trade breakeven"
+   },
+   "ilaj_two_wheels": {
+    "wheel1_cause": "T1 PATH-ARCHITECTURE (day-trading-class turnover, 30-min avg hold) x T6 INSTRUMENT-CLASS (options = ETF-class-or-worse standardised cost 0.06-0.25 SR/trip); sim has NO cost layer (PaperBroker premium-normalised) so engine is structurally blind to this",
+    "wheel2_seekh": "LIVE-COST GATE UPGRADED to two prongs: prong-1 per-trade breakeven (B4-A1: dies at 2pct RT) + prong-2 speed-limit drag (B4-G1: at 432 trips/yr, budget 0.0024-0.008pct RT = unreachable). Deployment requires EITHER turnover cut by ~2 orders of magnitude OR cost restructure; engine must NOT be pushed live on current structure. Favourable-only: no hankar bake - no engine number changed"
+   },
+   "disposition": "CLOSED-WITH-DATA (deployment-gate family; joins B4-A1). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-G2",
+   "name": "Speed-limit audit: turnover vs Carver Tables 34/35",
+   "page_origin": "229-232",
+   "result": "Measured turnover 424-432 round trips/yr + avg hold 6 bars (~30 min) = DAY-TRADING class by Carver taxonomy; Table 34 1-day hold max cost 0.00031 SR (no instrument qualifies), day-trade bar 0.00025 SR/trip = 0.002pct of our basis. Verdict: our speed is only viable in a zero-cost sim; in any live market current speed/edge/cost combination fails Carver's limit at every K. Documented as gate, not engine change (turnover cut would be an unfavourable-forced change; favourable-only rule says no forced hankar bake)",
+   "disposition": "CLOSED-CONFIRMS-GATE. NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-G3",
+   "name": ">=4-blocks max-position rule (p242-243) applied",
+   "page_origin": "240-243",
+   "result": "Max position = 2 x vol scalar x instrument weight x FDM at max forecast 20 (allocators 1x); >=4 blocks recommended, >=1 block hard floor; remedies (weight up in moderation / fewer instruments / remove / live with it). Engine: N.A. in sim (premium-normalised, fractional qty, no min-block friction) -> DEPLOYMENT-GUIDANCE recorded in sizing-chain template (B4-F2 family): at capital-denominated deployment, verify max position >= 4 blocks or apply remedy list before including instrument",
+   "disposition": "CLOSED-REPORTING (deployment-gate family). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-G4",
+   "name": "Table 36 vol-lookback/turnover interaction vs engine",
+   "page_origin": "236-238",
+   "result": "Carver: vol-lookback choice matters only when rule turnover < 5/yr. Our turnover 432/yr >> 5 -> lookback choice is performance-neutral for us = ALIGNED (vindicates not fitting VTS/AL windows); additionally AL_MID_PCTL 252d is a REGIME GATE not a vol-forecast lookback, so no conflict even in principle. Cross-ref B4-F4 (defaultism ALIGNED). Low-turnover 4x effect (5wk 1.6 vs 20wk 0.4) noted for any future slow-variant design",
+   "disposition": "CLOSED-ALIGNED (T4). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-G5",
+   "name": "Large-size execution cost (order-book depth) - deployment note",
+   "page_origin": "240-241, 247",
+   "result": "Order size > inside-spread depth breaks half-spread assumption (Carver: 5000-lot walk = 4.3 pts vs 0.5; 3 options all worse: market-walk / resting-offer adverse-selection / chunked drift). Deployment note: at any capital where per-order size approaches top-of-book depth, market-impact measurement becomes mandatory (Carver: 'simple cost calcs aren't enough'). Recorded in deployment-gate family",
+   "disposition": "CLOSED-REPORTING (deployment-gate family). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-G6",
+   "name": "Min-size lumpiness + portfolio-size determination (EUR40k example) - deployment note",
+   "page_origin": "241-244",
+   "result": "Small capital -> positions can't scale with forecast or vol (EUR40k: forecast -10 to -20 still 1 contract; vol doubling still 1 contract = risk lumpiness); portfolio-size principle: hold most diversified portfolio without max-position problems, >=1 instrument per asset class, avoid <4-block instruments. Deployment-gate family note: capital-denominated sizing must clear both lumpiness (B4-G6) and 4-blocks (B4-G3) checks",
+   "disposition": "CLOSED-REPORTING (deployment-gate family). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-G7",
+   "name": "No-cost-SR-adjustment conclusion (p240) + cost-filtered rule selection (p233-234)",
+   "page_origin": "233-240",
+   "result": "Under speed limits: assume same post-cost SR for all subsystems -> no Sharpe-ratio adjustment / no instrument-weight cost tweak (T4 for single-instrument engine); cost-FILTERING of rules is encouraged (reject variations whose costs exceed limit) while pre-cost performance fitting remains banned - ALIGNED with our no-fitting doctrine; bootstrap cost-correction = legitimate method (noted for any future slow-variant design)",
+   "disposition": "CLOSED-ALIGNED (T4). NO engine change",
+   "bake": "NO"
+  }
+ ],
+ "ilaj_summary": {
+  "fails_this_batch": 1,
+  "fail_detail": "B4-G1: cost-drag speed-limit breach (T1 x T6) - ILAAJ TWO WHEELS run, terminal cause = instrument-class cost x day-trading-class turnover with no cost layer in sim; terminal disposition = deployment gate (LIVE-COST GATE prong-2), NOT fixable by engine re-parameterisation without unfavourable forced turnover cut -> 2b-M3 final cause recorded",
+  "new_seekhs_baked": "speed-limit one-third rule + standardised-cost formula + day-trading preclusion + 4-blocks rule + no-cost-SR-adjustment (pagemap_b7 registry)"
+ },
+ "integrity": {
+  "bakes_this_batch": 0,
+  "engine_changes": 0,
+  "baseline": "EXACT (101t +6203.68 / 59.4% / dd -217.42)",
+  "zero_miss": "35/35 pages 213-247; truncation gap p240-244 re-read from fulltext.txt and closed"
+ }
+}
