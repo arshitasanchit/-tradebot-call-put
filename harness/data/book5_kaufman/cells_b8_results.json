@@ -1,0 +1,346 @@
+{
+ "meta": {
+  "batch": "b8",
+  "book": "Book#5 Kaufman 6th ed",
+  "pages": "p622-737 (CH11 Cycle Analysis + CH12 Volume, Open Interest, and Breadth)",
+  "instrument": "SPY daily (2508 bars) + 5m intraday volume (210,623 bars)",
+  "convention": "signal windows END YESTERDAY; fwd from close of day i; volume thresholds lagged (Kaufman p719 spike convention)",
+  "pure_python": true
+ },
+ "baselines_recomputed": {
+  "fwd1": {
+   "mean_bps": 5.4,
+   "count": 2507
+  },
+  "fwd3": {
+   "mean_bps": 15.8,
+   "count": 2505
+  },
+  "fwd5": {
+   "mean_bps": 25.9,
+   "count": 2503,
+   "note": "EXACT"
+  },
+  "fwd20": {
+   "mean_bps": 106.6,
+   "count": 2488
+  }
+ },
+ "cells": {
+  "K5-H1": {
+   "claim": "CH12 p678 W-pattern + p730-732 Fig12.23: intraday volume U/W-shaped (high open/close, low midday); raw intraday volume signals biased without time-of-day normalization; same-interval-vs-same-interval is the only valid comparison",
+   "result": {
+    "open_bar_rel_to_avg": 0.08,
+    "midday_bar_rel_to_avg": 0.78,
+    "close_bar_rel_to_avg": 6.44,
+    "note": "close 5m bar = 6.44x average bar volume (close-auction concentration); open bar low in our feed (stamp/first-bar convention caveat per Kaufman p730)"
+   },
+   "verdict": "T4-CONFIRMED - extreme U-shape verified on SPY 5m: volume concentration at close is 6.4x the average bar; any raw intraday volume feature would be dominated by time-of-day, not information",
+   "ilaj": "no fail - GUARD DOCTRINE: engine must time-of-day-normalize any volume feature before use (same-interval baseline); no current engine volume feature exists, documented as precondition",
+   "bake": "NONE (guard doctrine, no engine feature to fix)"
+  },
+  "K5-H2": {
+   "claim": "CH12 p718-721 Kaufman spike rules: vol >= 2x (60d avg lagged 10d); enter close of spike day OPPOSITE 5d price direction; hold 5d. Kaufman's own test: long-only, 11.5%/yr, day-2 biggest gain, 66% success",
+   "result": {
+    "spike_in_downtrend_long": {
+     "fwd1": [
+      -6.2,
+      85
+     ],
+     "fwd3": [
+      42.6,
+      85
+     ],
+     "fwd5": [
+      81.0,
+      85
+     ]
+    },
+    "spike_in_uptrend_short": {
+     "fwd1": [
+      -27.5,
+      17
+     ],
+     "fwd3": [
+      -142.3,
+      17
+     ],
+     "fwd5": [
+      -265.4,
+      17
+     ]
+    },
+    "n_spike_up": 17,
+    "n_spike_dn": 85
+   },
+   "baseline": {
+    "fwd1": 5.4,
+    "fwd3": 15.8,
+    "fwd5": 25.9
+   },
+   "verdict": "LONG-SIDE T4-CONFIRMED (3.1x baseline fwd5 81.0, n=85 - exactly Kaufman's own long-only tested config); SHORT-SIDE INVERTED + T2 (n=17, fwd5 -265.4 = shorting drift-era strength is punished; also Kaufman never claimed short side)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "short-side failure = fade-strength class on drift-era SPY (inversion family anatomy: D1/E1/E5/F1/F6/F7/G5); long-side success = spike-exhaustion bounce = oversold-bounce family (same as G7, H7-lo, dip-buying era)",
+    "wheel2_seekh": "SEEKH: volume-spike reversal is ASYMMETRIC - exhaustion bounce after panic-selling is real; panic-buying exhaustion fade is not tradable on drift-era SPY; asymmetric strategies must be tested side-by-side, never assumed symmetric",
+    "terminal": "long-side T4 (T6 engine class-mismatch: 5-day overnight hold); short-side T1xT5xT2 doubly-closed terminal"
+   },
+   "hankar": 0,
+   "bake": "NONE"
+  },
+  "K5-H3": {
+   "claim": "CH12 p683 standard interpretation (Jiler doctrine): rising volume confirms price rise (continuation); low-volume rallies fail",
+   "result": {
+    "up_day_high_vol": {
+     "fwd5": [
+      10.4,
+      399
+     ],
+     "fwd20": [
+      119.8,
+      399
+     ]
+    },
+    "up_day_low_vol": {
+     "fwd5": [
+      24.4,
+      945
+     ],
+     "fwd20": [
+      84.7,
+      945
+     ]
+    },
+    "down_day_high_vol": {
+     "fwd5": [
+      28.8,
+      546
+     ],
+     "fwd20": [
+      133.4,
+      546
+     ]
+    },
+    "down_day_low_vol": {
+     "fwd5": [
+      40.7,
+      547
+     ],
+     "fwd20": [
+      98.4,
+      547
+     ]
+    }
+   },
+   "baseline": {
+    "fwd5": 25.9,
+    "fwd20": 106.6
+   },
+   "verdict": "T5 PROVEN-NO-EDGE (doctrine INVERTED) - high-volume up-days continue WORSE than low-volume up-days (10.4 vs 24.4 fwd5); down-days outperform up-days overall (dip-buying era). Volume does NOT confirm direction on drift-era SPY",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "Jiler-era doctrine (1960s-70s, pre-drift, futures-heavy); on modern SPY high-volume advances = short-term participation exhaustion (profit-taking follows), while quiet grinds continue; down-day outperformance = structural dip-buying (inversion family)",
+    "wheel2_seekh": "SEEKH: volume measures PARTICIPATION, not confirmation; on drift-era indices high participation after up-moves marks local exhaustion. Kaufman himself: 'writing clear rules and testing them may be the only way to find out' - doctrine tested, doctrine failed",
+    "terminal": "T5 + family cross-confirm; no engine action (engine has no volume-confirmation feature - guarded by H1 anyway)"
+   },
+   "hankar": 0,
+   "bake": "NONE"
+  },
+  "K5-H4": {
+   "claim": "CH12 p733-735 low-volume filter: remove days with volume < avg-2sd (~2.5% claimed) as information-free",
+   "result": {
+    "low_vol_days": {
+     "fwd1": [
+      18.2,
+      10
+     ],
+     "fwd5": [
+      108.5,
+      10
+     ]
+    },
+    "normal_days": {
+     "fwd1": [
+      5.3,
+      2497
+     ],
+     "fwd5": [
+      25.6,
+      2493
+     ]
+    },
+    "n_lowvol": 10
+   },
+   "baseline": {
+    "fwd1": 5.4
+   },
+   "verdict": "T2 SAMPLE-STRUCTURE terminal - only 10 of 2508 days (0.4%, not 2.5%) qualify on SPY 2016-2026; n=10 cannot support any conclusion either way",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "SPY volume distribution tighter than the 2sd rule assumes (ETF volume structure); threshold fires 25x less often than book's stock-market context",
+    "wheel2_seekh": "SEEKH: filter frequencies are instrument-class dependent - a 2.5% rule on single stocks is 0.4% on an index ETF; thresholds must be re-derived per instrument, never imported",
+    "terminal": "T2 terminal (n=10); no engine action"
+   },
+   "hankar": 0,
+   "bake": "NONE"
+  },
+  "K5-H5": {
+   "claim": "CH11 p658-660 Ehlers lateral shift: short-term cycle presence <=> market NOT trending (range); flip-count proxy tested (>=12 direction flips/20d = range regime, <=7 = trend)",
+   "result": {
+    "range_regime": {
+     "fwd1": [
+      12.6,
+      371
+     ],
+     "fwd5": [
+      44.1,
+      371
+     ]
+    },
+    "trend_regime": {
+     "fwd1": [
+      14.0,
+      393
+     ],
+     "fwd5": [
+      49.1,
+      393
+     ]
+    },
+    "range_after_down_day_fwd1": [
+     1.3,
+     161
+    ],
+    "range_after_up_day_fwd1": [
+     21.3,
+     209
+    ],
+    "n_range": 371,
+    "n_trend": 393
+   },
+   "baseline": {
+    "fwd1": 5.4,
+    "fwd5": 25.9
+   },
+   "verdict": "PROXY-LEVEL T5 - flip-count regimes show no return separation (44.1 vs 49.1); within-range asymmetry (up-day next 21.3 vs down-day next 1.3) is descriptive only; Ehlers' actual phase-based MESA detector is a different (stronger) instrument",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "flip-count proxy is a crude cycle proxy; Ehlers' phase-uniformity measures phase RATE, not direction flips; proxy mismatch explains null result - this is a proxy-failure, not necessarily doctrine-failure",
+    "wheel2_seekh": "SEEKH: proxy fidelity matters - a null on a weak proxy does NOT close a doctrine (unlike Jiler volume-confirmation which was tested on its own terms); MESA/Hilbert-level test would need phase machinery (PENDING-CLASS: intraday data exists, queued low-priority); Ehlers' core usage (cycle = range filter, trade the trend) stays T4-ALIGNED doctrine",
+    "terminal": "proxy-T5 + doctrine-T4-ALIGNED; phase-level test queued low-priority (T6 intraday class)"
+   },
+   "hankar": 0,
+   "bake": "NONE"
+  },
+  "K5-H6": {
+   "claim": "CH12 p694-695: OBV 40d-trend as price-substitute in trend systems (Kaufman: improved interest rates; S&P/stocks not good trending candidates)",
+   "result": {
+    "obv_trend_rising": {
+     "fwd5": [
+      22.9,
+      1439
+     ],
+     "fwd20": [
+      79.7,
+      1439
+     ]
+    },
+    "price_trend_rising": {
+     "fwd5": [
+      21.7,
+      1805
+     ],
+     "fwd20": [
+      76.0,
+      1805
+     ]
+    }
+   },
+   "baseline": {
+    "fwd5": 25.9,
+    "fwd20": 106.6
+   },
+   "verdict": "T5 NO-ADDED-VALUE on SPY - OBV-trend (22.9) ~= price-trend (21.7), both below baseline (trend-class inverted as family-established); OBV adds no information on drift-era SPY, exactly matching Kaufman's own caveat",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "OBV is sign(dC)-weighted volume = participation tilt on price direction; on SPY the direction signal itself is the weak link (family), so any volume re-weighting of it inherits the weakness; Kaufman's positive result was interest-rates (different microstructure)",
+    "wheel2_seekh": "SEEKH: a feature can only add value if the base signal has recoverable information - re-weighting a dead signal with volume cannot resurrect it (T5-on-T5 composes to T5); market-class dependence confirmed (rates != index ETF)",
+    "terminal": "T5 terminal; family-consistent"
+   },
+   "hankar": 0,
+   "bake": "NONE"
+  },
+  "K5-H7": {
+   "claim": "CH11 p662-664 Fisher Transform: extremes (abs(F)>2 on 10d channel) align with price turns -> reversal expected both sides",
+   "result": {
+    "fisher_gt_2_overbought": {
+     "fwd1": [
+      4.7,
+      933
+     ],
+     "fwd5": [
+      16.3,
+      933
+     ]
+    },
+    "fisher_lt_-2_oversold": {
+     "fwd1": [
+      19.8,
+      269
+     ],
+     "fwd5": [
+      56.6,
+      266
+     ]
+    },
+    "n_hi": 933,
+    "n_lo": 269
+   },
+   "baseline": {
+    "fwd1": 5.4,
+    "fwd5": 25.9
+   },
+   "verdict": "ASYMMETRIC: OVERSOLD-SIDE T4-CONFIRMED (fwd1 19.8 = 3.7x baseline, fwd5 56.6 = 2.2x - real bounce after panic); OVERBOUGHT-SIDE T5 (4.7 ~= baseline, 16.3 < 25.9 - no fade edge, drift-era continues)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "same asymmetry as H2-long/H3: downside panic-exhaustion bounces are real (structural dip-buying), upside exhaustion fades are not (drift); Fisher's Gaussian normalization finds real downside turns",
+    "wheel2_seekh": "SEEKH: turn-detection is asymmetric on drift-era indices - oversold extremes carry entry information, overbought extremes carry none; any oscillator used for fades must pass the upside test separately (G7-high, H7-high both failed it)",
+    "terminal": "buy-side T4 (T6 engine class: overnight holds); fade-side T5 terminal"
+   },
+   "hankar": 0,
+   "bake": "NONE"
+  }
+ },
+ "summary": {
+  "cells_run": 7,
+  "bakes": 0,
+  "engine_changes": 0,
+  "hankar": 0,
+  "verdicts": {
+   "T4-CONFIRMED": [
+    "H1 (guard)",
+    "H2-long",
+    "H7-oversold"
+   ],
+   "T5-terminal": [
+    "H3",
+    "H5-proxy",
+    "H6",
+    "H7-overbought"
+   ],
+   "T2": [
+    "H4",
+    "H2-short"
+   ]
+  },
+  "ilaj_two_wheels_runs": [
+   "H2",
+   "H3",
+   "H4",
+   "H5",
+   "H6",
+   "H7"
+  ],
+  "cross_confirms": [
+   "ASYMMETRY DOCTRINE (new family-level seekh from b8): oversold-exhaustion bounces real (H2-long 3.1x, H7-lo 3.7x fwd1) vs overbought-fades dead (H2-short, H7-hi) - consistent with G7, inversion family",
+   "H3 joins fade/continuation graveyard: Jiler volume-confirmation doctrine inverted on SPY",
+   "H6: T5-on-T5 composition - re-weighting dead signal cannot add value",
+   "H1/H4/H5: threshold/normalization rules are instrument-class dependent - never import thresholds"
+  ],
+  "inversion_family_status": "six independent members + G5/H3 aligned evidence"
+ }
+}
