@@ -5930,3 +5930,19 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - Check-5: baseline LIVE EXACT — `REVERIFY: 101t net +6203.68 win 59.4% dd -217.42` ✅
 
 **Verdict**: Books 1-4 ke har ek kone me proof hai — jo "not possible" nikla wo POSITIVE PROOF ke saath closed hai, jo pending hai wo sirf EXTERNAL DATA (IV/OI-chain) pe hai. 0 hankar, 0 open fails. Next: Book#5 b2 on user "go".
+
+## [mid-round] 2026-12-08 — EXTERNAL DATA UNLOCK round (user order: "external data leke aao kahi se jaha se hai and test")
+
+### UNLOCKED + TESTED
+- **^VIX6M fetched** (Yahoo, 2748 daily bars 2016-01-04..2026-12-07) → `harness/data/vix6m_10y_yahoo.csv`. Term-structure chain ab **4-point**: VIX9D / VIX / VIX3M / VIX6M, poora 10y window overlap.
+- 4 causal quintile tests (ratio known at close d, SPY fwd5 d+1..d+5, n=2500): VIX/VIX6M, VIX3M/VIX6M, VIX9D/VIX, VIX/VIX3M — **koi naya monotone market-level gate candidate NAHI**. Ek interesting tail: VIX9D/VIX top-10pct fwd5 −23.2bps vs bottom +20.9 — par middle non-monotone = no separator (same doctrine as B2-2/B2-10: non-monotone = no gate). VERIFIED-ALIGNED, koi candidate queue nahi.
+- q6 cross-check note: q6 ka CONFIRMED result fwd10 IVTS deciles tha (mean-reversion D1 +26.6% → D10 −17.7%); aaj ka fwd5 quintile test alag horizon/method — contradiction nahi, method-difference documented.
+
+### ATTEMPTS — HONESTLY REJECTED (documented, artifact me)
+1. **VXX/VXZ price-ratio** as VIX-futures proxy: REJECTED — ratio 29x (2018) → 0.45x (2026) = do ETPs ke alag decay/split paths ka artifact, term-structure signal nahi. Data-trap seekh: *leveraged-decay ETPs ka price ratio path-dependent hota hai, futures ratio ka proxy NAHI*.
+2. **CBOE VX futures historical CSV**: 403/404 blocked → B3-B5 STAYS T7-external.
+3. **Yahoo SPY option chain** (cookie+crumb): placeholder junk (IV=50/25/12.5 pattern, OI=0) → PE-SMILE/B3-A2/A3/B2 STAY T7-external (ivolatility.com paid enabler, Book4-documented).
+
+### PE INVENTORY (post-unlock)
+- Ab bhi external: VIX futures history, options-level IV smile history, OI-chain history, pre-1990 VIX — sab paid/auth-tier dependency, FREE sources exhausted with proof.
+- **0 bakes, 0 engine changes, 0 hankar. Baseline UNTOUCHED (REVERIFY EXACT +6203.68/59.4/−217.42).**
