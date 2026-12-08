@@ -1,0 +1,101 @@
+{
+ "artifact": "universal_mantra_torch_audit",
+ "created": "2026-12-08",
+ "trigger": "user order: 'kya humne last 5 books me ye dekha ki kaunsi practical warning kar rahe the jisse loss kam ho / hum bachaye / right direction — ye method UNIVERSAL MANTRA TORCH — is rule ko add karo aur first 5 books pe retro lagao, har page/diagram/element/formula'",
+ "rule_added": "STATE.rules_fixed[UNIVERSAL MANTRA TORCH] (added_after_exp 308)",
+ "method": "warning-class keyword sweep (danger/warning/caution/trap/survivorship/be-careful/overfit/pitfall) on in-repo fulltext (B5 Kaufman) + protective-seekh coverage check on committed pagemaps/final-cause-ledgers/cells of B1-B4 + mapping to C1-C15 doctrine registry, config REJECT blocks, gauntlet bars",
+ "books": {
+  "BOOK#1_Sinclair_VolatilityTrading": {
+   "torch_verdict": "PARTIAL-PASS",
+   "protective_seekhs_found": [
+    "never estimate risk from the model that priced the trade (Ch1)",
+    "full-Kelly ruin risk; Smax=0.75sd cap (Ch8 money mgmt)",
+    "EWMA 'stupid' for events -> event-aware exclusion (Ch4)"
+   ],
+   "applied_evidence": [
+    "q1 estimator-spread: 12 downsize + 6 upsize OV variants ALL harm -> terminal T2, sizing causal chain closed",
+    "q2 vol-premium flip: era-dependent magnitude documented, direction holds -> T2 CLOSED-WITH-DATA",
+    "q5 Kelly: f*=0.683 absurd, KELLY-2x -64.30 dd -114.25, exp177 cascade proof -> T5+T1 sizing family CLOSED"
+   ],
+   "gaps": [
+    "fulltext + PDF not in repo (pagemaps only) -> page-level torch re-verification impossible",
+    "5 apply_queue items were QUEUED-then-closed via final-cause ledger, but no explicit warning-class tag existed at read time (torch retro-fitted)"
+   ]
+  },
+  "BOOK#2_Kaeppel_OptionGuide": {
+   "torch_verdict": "PARTIAL-PASS",
+   "protective_seekhs_found": [
+    "worst-case-first risk curves; expiration-only curve hides path risk (Ch1) = our dd-bars/gauntlet ancestor",
+    "exit before final decay zone (p74/165/198)",
+    "objective exit criteria for profit AND loss; worst-case in advance, safety net"
+   ],
+   "applied_evidence": [
+    "[BOOK#1+2] FINAL-SWEEP ILAAJ: B2-1..4,9,10 fully dispositioned, B2-5..8 exist hi nahi — koi open cell nahi",
+    "B2-1 rel-vol-rank: literal 'buy only low rank' flagged as MISLEADING for long-premium engine (protective catch)",
+    "worst-case-first maps to max_dd bar + adjusted bar in MASTER BAKE GAUNTLET"
+   ],
+   "gaps": [
+    "decay-zone exit seekh recorded but no explicit engine test line found (disposition via sweep only)",
+    "fulltext + PDF not in repo"
+   ]
+  },
+  "BOOK#3_Gatheral_VolSurface": {
+   "torch_verdict": "PASS",
+   "protective_seekhs_found": [
+    "models are consistency devices, not truth (Taleb foreword) -> model-trust doctrine",
+    "stress assumptions, not just parameters (B3-A5 PROCESS-SEEKH)",
+    "adverse selection / digital skew error -> risk-governance note"
+   ],
+   "applied_evidence": [
+    "B3-A5 process-seekh = bake-bar cross-confirm (stress before bake) — in use since",
+    "final_cause_ledger 2b-M3 certified, all pages terminal",
+    "BAND-SIZING FAMILY CLOSED + MIRROR TEST + era-stable percentile gate rounds all ran ILAAJ TWO WHEELS"
+   ],
+   "gaps": [
+    "fulltext + PDF not in repo (figure-only page p130 covered by figure sweep per ledger)"
+   ]
+  },
+  "BOOK#4_Carver_SystematicTrading": {
+   "torch_verdict": "PASS",
+   "protective_seekhs_found": [
+    "sizing/overtrading warnings -> sizing family",
+    "no-forecast / systematic-rules-only framing"
+   ],
+   "applied_evidence": [
+    "348/348 pages terminal final-cause (2b-M3), zero missing, boundary dedup documented",
+    "ilaj_two_wheels_sweep_book4_carver.json: 10 batches cells B4-B1..b10 all dispositioned",
+    "sizing warnings = same T5+T1 closure as B1 Kelly chain"
+   ],
+   "gaps": [
+    "Book#4 ka actual PDF (systematic_trading) repo me nahi — books/ me carver_art_science.pdf hai (703p, ALAG book, unread) — confusion risk documented"
+   ]
+  },
+  "BOOK#5_Kaufman_TSaM6e": {
+   "torch_verdict": "PASS (strongest)",
+   "protective_seekhs_found_and_mapped": {
+    "'particularly dangerous to use a timing rule for exiting'": "C14 TIMING-VALUE BAR — now 5x-confirmed BETA-DISGUISE killer (exp303/304/305/306/308)",
+    "'heuristic approach danger: extrapolation / new situations'": "C9 RW-parity + C12 noise ceiling + both-era bar",
+    "'extrapolating probable future performance = the mistake'": "MASTER BAKE GAUNTLET both-era + era-split mandatory",
+    "'rule should be carefully tested on different market conditions before it is used'": "gauntlet 4y-chunk + era-split bars (literal implementation)",
+    "'intraday volume: time-of-day normalize warning'": "b8 K5-H1 T4-CONFIRMED guard doctrine (engine rule: same-interval baseline)",
+    "'survivorship bias'": "NA for engine (no equity-selection surface) — documented",
+    "'be careful with percentages across years'": "C13 identity-variance + unit checks (v1 unit-bug catch exp306 O5 = live proof)"
+   },
+   "applied_evidence": [
+    "1232p + b15 175p full pagemaps; 15 batches; C1-C15 chain continuous; ZERO BAKE with full documented kill chain"
+   ],
+   "gaps": [
+    "none material — fulltext in repo, torch mappings explicit above"
+   ]
+  }
+ },
+ "overall_verdict": "B3/B4/B5 PASS, B1/B2 PARTIAL-PASS — torch ka kaam pahele se ho raha tha (unofficially, as doctrine/bars/guards) par named-rule + per-page warning-tag ab se mandatory; B1/B4 fulltext gap = zero-loss import issue, recovery queued",
+ "new_rule": "UNIVERSAL MANTRA TORCH (STATE.rules_fixed)",
+ "recovery_items": [
+  "B1 Sinclair Volatility Trading PDF+fulltext re-import (Drive library me hai: Volatility_Trading_2nd_ed_-_Euan_Sinclair.pdf 3.4MB)",
+  "B2 Kaeppel PDF+fulltext re-import",
+  "B3 Gatheral PDF+fulltext re-import",
+  "B4 Systematic Trading PDF re-import (library: systematic_trading_-_robert_carver.pdf 5.1MB)",
+  "carver_art_science.pdf (books/, 703p) = ALAG unread book — queue me add karna chahiye (candidate BOOK#11)"
+ ]
+}

@@ -6494,3 +6494,46 @@ for pattern-prevalence claims (Fib RW-parity).
 **Next**: user decision — BOOK#6 selection / b5-b6 pagemap backfill (124p
 aggregate-only) / b3-b8 seekh backfill (24p) / SETU registry sync exp296-308 /
 SEEKH-CHAKRA batch-3.
+
+
+---
+
+## [exp308b] UNIVERSAL MANTRA TORCH — rule add + Books #1-5 retro-audit (user order)
+
+**Naya rule** (`STATE.rules_fixed`, added_after_exp 308): har page/diagram/graph/
+formula pe torch sirf "kya seekh mili" pe nahi — teen aur sawaal: (1) LOSS-KAM
+warning? (2) PROTECT/BACHAO warning? (3) RIGHT-DIRECTION warning? Har warning-
+class lesson = seekh-jaisa disposition (apply -> fail -> cause -> final cause ->
+T-class). Books #6-10 queue pe mandatory.
+
+**Retro-audit** (`harness/data/universal_mantra_torch_audit.json`):
+- **BOOK#5 Kaufman PASS (strongest)** — keyword sweep (danger/warning/caution/
+  trap/survivorship/be-careful) ke har protective hit ka explicit mapping:
+  timing-rule danger -> C14 bar (5x-confirmed); extrapolation danger -> C9/C12 +
+  both-era; volume normalize -> b8 K5-H1; "different market conditions pe test"
+  -> gauntlet era-split (literal); percentages warning -> C13 (exp306 unit-bug
+  catch = live proof); survivorship -> NA documented.
+- **BOOK#3 Gatheral PASS** — model-trust doctrine, stress-assumptions process-
+  seekh (B3-A5, bake-bar me in-use), adverse-selection governance note.
+- **BOOK#4 Carver PASS** — 348/348 terminal final-cause, sizing/overtrading
+  warnings = T5+T1 sizing-family closure.
+- **BOOK#1 Sinclair PARTIAL-PASS** — Kelly ruin-risk (Ch8) -> q5 sizing chain
+  CLOSED with proof; estimator chains terminal; par fulltext repo me nahi +
+  warning-tag retro-fitted.
+- **BOOK#2 Kaeppel PARTIAL-PASS** — worst-case-first (= dd-bars ancestor) +
+  objective-exit + decay-zone recorded; FINAL-SWEEP ne sab disposition kiya;
+  par decay-zone ka explicit engine-test line nahi, fulltext missing.
+
+**Verdict**: torch ka kaam pehle se ho raha tha (bars/guards/governance ke roop
+me) par ab NAMED RULE hai — aage har page pe warning-tag mandatory.
+
+**Zero-loss import GAP (recovery queued)**: B1/B2/B3 fulltexts + Book#4 ka
+actual PDF (systematic_trading) repo me NAHI (sirf pagemaps/cells/ledgers hain;
+Drive library me files exist). books/ me carver_art_science.pdf (703p) = ALAG
+unread book — BOOK#11 candidate.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd
+-217.42 boosted 0` UNTOUCHED (audit-only round, koi engine change nahi).
+
+**Next**: BOOK#6 AFML padhai (torch ke saath, queue locked) ya pehle B1-B4
+fulltext re-import.
