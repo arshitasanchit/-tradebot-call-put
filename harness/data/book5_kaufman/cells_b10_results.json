@@ -1,0 +1,424 @@
+{
+ "meta": {
+  "batch": "b10",
+  "chapter": "CH18 Price Distribution p800-832 + CH19 Multiple Time Frames p833-844 + CH20 Advanced Techniques p845-903 (PDF p812-925 zero-miss; STATE 'CH14' label wrong, corrected)",
+  "baseline": "101t +6203.68 / 59.4% / dd -217.42 (EXACT, untouched)",
+  "daily_baselines": {
+   "fwd1": {
+    "n": 2507,
+    "mean_bps": 5.4,
+    "win%": 55.0,
+    "sd_bps": 115.0
+   },
+   "fwd5": {
+    "n": 2503,
+    "mean_bps": 25.9,
+    "win%": 60.6,
+    "sd_bps": 233.7
+   },
+   "fwd20": {
+    "n": 2488,
+    "mean_bps": 106.6,
+    "win%": 68.1,
+    "sd_bps": 449.4
+   },
+   "fwd60": {
+    "n": 2448,
+    "mean_bps": 322.5,
+    "win%": 76.2,
+    "sd_bps": 693.0
+   }
+  },
+  "data": "SPY daily from spy_10y_5m.csv (2508 days 2016-12-05..2026-11-25) + VIXCLS",
+  "engine_verify": {
+   "K5-J7": {
+    "EXACT_off": "101t +6203.68 reproduced (knob default-off EXACT-safe)",
+    "official_60d": {
+     "vixr_1.5": "101t +6190.45 dd -227.39 entries_vix=1",
+     "vixr_2.0": "101t +6177.22 dd -237.35 entries_vix=1",
+     "vixr_3.0": "101t +6152.75 dd -257.29 entries_vix=1"
+    },
+    "teny": {
+     "base10_now": "4322t +25538.47 pre +11809.79 post +13728.68 dd -938.13",
+     "vixr15": "4322t +25559.70 pre +11809 post +13751 dd -938.13 (39 boosted, +21.23)",
+     "vixr20": "4322t +25578.80 pre +11807 post +13772 dd -938.13 (+40.33)"
+    },
+    "verdict": "NO BAKE - AUDIT-R != ENGINE-R 4th confirm"
+   }
+  },
+  "batch_verdict": "b10: ZERO bakeable candidates. CONFIRMED/informational: J5 (lagged RV vol-expansion), J6 rule-9 (TR3->next-day range), J8 (noise coin-flip doctrine), J4 (spike=regime marker, ASYMMETRY-aligned 4th). Fails/noise: J1 (inverted-up), J2, J3, J9 (mixed), J10. J7 scan-pass but engine NO-TRANSFER."
+ },
+ "cells": {
+  "K5-J1": {
+   "claim": "Kaufman p831-832: move out of 60d price-distribution center cluster (86%) = valid breakout signal ahead of the crowd",
+   "test": "daily SPY 10y: close > p93/p < p07 of past-60d closes -> fwd5/fwd20 vs inside-cluster baseline",
+   "result": {
+    "break_up": {
+     "fwd5": {
+      "n": 964,
+      "mean_bps": 11.3,
+      "win%": 59.3,
+      "sd_bps": 150.3
+     },
+     "fwd20": {
+      "n": 964,
+      "mean_bps": 49.1,
+      "win%": 66.5,
+      "sd_bps": 377.0
+     }
+    },
+    "break_dn": {
+     "fwd5": {
+      "n": 186,
+      "mean_bps": 24.4,
+      "win%": 55.9,
+      "sd_bps": 454.3
+     },
+     "fwd20": {
+      "n": 186,
+      "mean_bps": 211.1,
+      "win%": 60.2,
+      "sd_bps": 734.9
+     }
+    },
+    "inside": {
+     "fwd5": {
+      "n": 1278,
+      "mean_bps": 38.8,
+      "win%": 62.4,
+      "sd_bps": 239.9
+     },
+     "fwd20": {
+      "n": 1278,
+      "mean_bps": 132.0,
+      "win%": 69.8,
+      "sd_bps": 448.4
+     }
+    }
+   },
+   "verdict": "break_dn fwd20 +211.1 bps (n=186) vs baseline +106.6 = 2x, BUT break_up fwd20 +49.1 < baseline = continuation claim INVERTED on upside; dn-side = SPY drift-era dip-buy family (same as K5-I1 inversion), engine already dip-protects",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "cluster-break dn-side edge = unconditional post-decline bounce (drift), not distribution-specific; up-side continuation fails because 60d-high closes mean-revert short-term (SPOT-WR-MIRAGE family)",
+    "wheel2_seekh": "distribution cluster breakout transfers as DIP-CONFIRMATION only, not directional breakout",
+    "terminal": "T1xT2 family-aligned, no cause left"
+   },
+   "status": "CLOSED-PROVEN-INVERTED (family-aligned, informational)"
+  },
+  "K5-J2": {
+   "claim": "Kaufman p811-812 Chande/Kroll zones: break of 2x-avg-change forecast band (H2=C+2A) = momentum continuation entry",
+   "test": "daily SPY 10y: first close beyond C[-1]+-2*A10 -> fwd5/fwd20",
+   "result": {
+    "cross_up": {
+     "fwd5": {
+      "n": 161,
+      "mean_bps": -2.8,
+      "win%": 54.7,
+      "sd_bps": 211.0
+     },
+     "fwd20": {
+      "n": 161,
+      "mean_bps": 79.8,
+      "win%": 65.2,
+      "sd_bps": 373.9
+     }
+    },
+    "cross_dn": {
+     "fwd5": {
+      "n": 171,
+      "mean_bps": 9.0,
+      "win%": 60.8,
+      "sd_bps": 284.8
+     },
+     "fwd20": {
+      "n": 171,
+      "mean_bps": 108.8,
+      "win%": 65.5,
+      "sd_bps": 508.9
+     }
+    }
+   },
+   "verdict": "cross_up fwd5 -2.8 bps (n=161) = momentum continuation claim FAILS on SPY daily; cross_dn fwd20 +108.8 ~= baseline +106.6 = no distinct edge",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "2x-avg-change band on a single drifting index = just a fast breakout trigger; after-fees short-horizon continuation ~= 0 (noise-dominated 1-5d)",
+    "wheel2_seekh": "forecast-vol zones need cross-sectional or intraday context; daily SPY Chande/Kroll bands = repackaged breakout",
+    "terminal": "family-aligned"
+   },
+   "status": "CLOSED-FAIL"
+  },
+  "K5-J3": {
+   "claim": "Kaufman p819-821 kurtosis-skew: excess-kurtosis cross below 0 + skew>0 + vol>min = trend long; kurt cross above 0 + skew<0 = MR fade long",
+   "test": "daily SPY 10y, 60d rolling moments, ATR-vol>median filter -> fwd5/fwd20 of rule-longs",
+   "result": {
+    "trend_long": {
+     "fwd5": {
+      "n": 2,
+      "mean_bps": 101.8,
+      "win%": 100.0,
+      "sd_bps": 20.7
+     },
+     "fwd20": {
+      "n": 2,
+      "mean_bps": -161.2,
+      "win%": 50.0,
+      "sd_bps": 303.2
+     }
+    },
+    "mr_long": {
+     "fwd5": {
+      "n": 9,
+      "mean_bps": 2.3,
+      "win%": 66.7,
+      "sd_bps": 219.6
+     },
+     "fwd20": {
+      "n": 9,
+      "mean_bps": 125.7,
+      "win%": 77.8,
+      "sd_bps": 474.1
+     }
+    }
+   },
+   "verdict": "n=2 trend / n=9 MR signals in 10y = NOISE (<10 house bar)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "triple-AND (kurt-cross + skew-sign + vol>median) on 60d moments is too restrictive for one index; Kaufman's example = cross-market portfolio scan",
+    "wheel2_seekh": "moment-based rules need wide asset pools; single-index n collapses below testability",
+    "terminal": "untestable on single index - closed"
+   },
+   "status": "CLOSED-NOISE"
+  },
+  "K5-J4": {
+   "claim": "Kaufman p816-817 McNicholl moving skewness: spikes in double-smoothed close skew = trend-change markers",
+   "test": "daily SPY 10y: |d(moving-skew)| > 95th pctile -> fwd5/fwd20 after up-spike vs down-spike",
+   "result": {
+    "spike_up": {
+     "fwd5": {
+      "n": 55,
+      "mean_bps": 74.7,
+      "win%": 63.6,
+      "sd_bps": 280.6
+     },
+     "fwd20": {
+      "n": 55,
+      "mean_bps": 350.8,
+      "win%": 80.0,
+      "sd_bps": 500.3
+     }
+    },
+    "spike_dn": {
+     "fwd5": {
+      "n": 64,
+      "mean_bps": 110.6,
+      "win%": 68.8,
+      "sd_bps": 479.8
+     },
+     "fwd20": {
+      "n": 64,
+      "mean_bps": 164.0,
+      "win%": 67.2,
+      "sd_bps": 1004.3
+     }
+    },
+    "threshold": 0.0368
+   },
+   "verdict": "spike_up fwd20 +350.8 (n=55, 80% win) AND spike_dn fwd20 +164.0 (n=64) - BOTH directions positive = volatility-magnet pattern (house step-2 reject for directional use); marker quality real but edge = drift+vol-regime, same carrier as ASYMMETRY doctrine (VOLUME/VOL spike)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "moving-skewness spike = smoothed vol-regime-change detector; post-spike SPY drift is positive regardless of spike sign -> no directional content, regime content only",
+    "wheel2_seekh": "VERIFIED-ALIGNED with ASYMMETRY carrier=spike doctrine (4th alignment); use as regime tag not signal",
+    "terminal": "family-aligned"
+   },
+   "status": "CLOSED-VERIFIED-ALIGNED (regime marker only)"
+  },
+  "K5-J5": {
+   "claim": "Kaufman p855: lagged non-overlapping RV (short vol - long lagged vol) catches vol expansion the overlapping version misses",
+   "test": "daily SPY 10y: RV top-tercile vs bottom -> next-day true-range bps (vol expansion predictor)",
+   "result": {
+    "rv_high_nextr": {
+     "n": 776,
+     "mean_bps": 171.0
+    },
+    "rv_low_nextr": {
+     "n": 795,
+     "mean_bps": 118.5
+    },
+    "all_nextr": {
+     "n": 2406,
+     "mean_bps": 132.4
+    }
+   },
+   "verdict": "CONFIRMED direction: rv_high next-day TR 171.0 bps vs rv_low 118.5 vs all 132.4 = +29% expansion prediction; modest effect, vol-predictor not direction-predictor",
+   "status": "CLOSED-CONFIRMED (informational; engine vol_rising_mult family already covers)"
+  },
+  "K5-J6": {
+   "claim": "Kaufman p857 Brower Table 20.1 (S&P): 3d-avg-TR high -> higher next-day range (rule 9); RSI3<40 -> higher vol (rule 10); Monday lowest range, Tue/Fri highest (rule 8)",
+   "test": "daily SPY 10y: next-day TR bps conditional on TR3>p80 / RSI3<40 / day-of-week",
+   "result": {
+    "tr3_high_nextr": {
+     "n": 481,
+     "mean_bps": 218.8
+    },
+    "rsi3_lt40_nextr": {
+     "n": 2,
+     "mean_bps": 366.3
+    },
+    "day_of_week_nextr": {
+     "Fri": {
+      "n": 483,
+      "mean_bps": 130.6
+     },
+     "Mon": {
+      "n": 451,
+      "mean_bps": 126.0
+     },
+     "Thu": {
+      "n": 484,
+      "mean_bps": 136.6
+     },
+     "Tue": {
+      "n": 496,
+      "mean_bps": 131.3
+     },
+     "Wed": {
+      "n": 492,
+      "mean_bps": 137.2
+     }
+    },
+    "all_nextr": {
+     "n": 2406,
+     "mean_bps": 132.4
+    }
+   },
+   "verdict": "rule 9 CONFIRMED on SPY 2016-26: TR3>p80 -> next-day TR 218.8 vs all 132.4 (+65%, n=481); day-of-week NOT confirmed (126.0-137.6 flat band, Mon not lowest - era difference vs Brower 1987-95); rule 10 RSI3<40 n=2 NOISE",
+   "status": "CLOSED-CONFIRMED-PARTIAL (rule 9 informational)"
+  },
+  "K5-J7": {
+   "claim": "Kaufman p859 Connors: VIX 2d-RSI>90 + SPY>200d MA -> buy, exit VIX RSI2<65; VIX mean-reverts, S&P rallies on VIX spike fade",
+   "test": "daily SPY 10y + VIXCLS: rule trades (bps) + raw VIX 10d-high next-5d SPY fwd",
+   "result": {
+    "connors_rsi2_trades": {
+     "n": 19,
+     "mean_bps": 556.6,
+     "win%": 78.9
+    },
+    "vix_10dhigh_fwd5": {
+     "n": 280,
+     "mean_bps": -3.0,
+     "win%": 58.6,
+     "sd_bps": 294.0
+    }
+   },
+   "verdict": "SCAN-PASS (n=19 trades, +556.6 bps, 78.9% WR standalone multi-day hold) but ENGINE-VERIFY NO-BAKE: official 60d entries_vix=1 (NOISE); 10y = 39/4322 entries boosted, vixr15 +25,559.70 / vixr20 +25,578.80 vs base +25,538.47 = +0.08%/+0.16% net, dd -938.13 UNCHANGED, era balance unchanged - NOISE band. AUDIT-R != ENGINE-R 4th confirm",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "Connors edge lives in the MULTI-DAY HOLD of the index after a VIX spike; engine vehicle is intraday 0DTE CALL/PUT with own signal+exit set - the 39 qualifying-day engine entries are a different, already-filtered population (engine avg ~+5.9/trade vs boosted-entry avg ~+1.05)",
+    "wheel2_seekh": "daily-context regime gates add ~nothing on top of engine's existing VIX/regime conditioning (al_mid, vix_put_side, crush gates already own those days); daily-standalone edges need a daily/swing vehicle the bot does not have",
+    "terminal": "vehicle-mismatch T1xT2 + filter-redundancy, family-aligned - no cause left"
+   },
+   "status": "CLOSED-NO-TRANSFER (SETU BRIDGE-PENDING: swing-book vehicle out of engine scope)"
+  },
+  "K5-J8": {
+   "claim": "Kaufman p868 noise: ~50% of moves reverse next day; equity index = highest-noise class so trend signals fire late",
+   "test": "daily SPY 10y: P(next-day same direction), split by 10d efficiency-ratio tercile and 2-day runs",
+   "result": {
+    "all": {
+     "n": 2406,
+     "cont%": 50.7
+    },
+    "er_hi": {
+     "n": 794,
+     "cont%": 49.7
+    },
+    "er_lo": {
+     "n": 795,
+     "cont%": 50.7
+    },
+    "run2": {
+     "n": 1221,
+     "cont%": 50.5
+    }
+   },
+   "verdict": "noise doctrine CONFIRMED: next-day continuation 50.7% (n=2406) ~ coin-flip; ER terciles 49.7/50.7 = efficiency ratio does NOT predict continuation either; 2-day runs 50.5%",
+   "status": "CLOSED-CONFIRMED (doctrine-aligned)"
+  },
+  "K5-J9": {
+   "claim": "Kaufman p835-838 Elder Triple Screen: major trend (smoothed weekly) sets direction, short-period pullback (Force Index cross to opposite) times the entry",
+   "test": "daily SPY 10y: 65d-EMA trend + 2d-EMA Force-Index pullback cross -> fwd5/fwd20",
+   "result": {
+    "long_pullback": {
+     "fwd5": {
+      "n": 204,
+      "mean_bps": 19.6,
+      "win%": 61.8,
+      "sd_bps": 202.8
+     },
+     "fwd20": {
+      "n": 204,
+      "mean_bps": 69.8,
+      "win%": 67.2,
+      "sd_bps": 402.4
+     }
+    },
+    "short_pullback": {
+     "fwd5": {
+      "n": 80,
+      "mean_bps": 38.4,
+      "win%": 56.2,
+      "sd_bps": 369.1
+     },
+     "fwd20": {
+      "n": 80,
+      "mean_bps": 186.9,
+      "win%": 72.5,
+      "sd_bps": 611.6
+     }
+    }
+   },
+   "verdict": "long_pullback fwd5 +19.6 vs baseline +5.4 (+14 bps short-horizon lift, n=204) BUT fwd20 +69.8 < baseline +106.6 = pullback entries UNDERPERFORM 20d drift; mixed, marginal, family-aligned with engine's existing pullback entry logic",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "pullback entry trades immediate bounce quality for missed drift; at 20d horizon the missed drift dominates on a secular-up index",
+    "wheel2_seekh": "timing filters only help at horizons <= their noise window; long horizons reward immediacy",
+    "terminal": "family-aligned"
+   },
+   "status": "CLOSED-MIXED (no distinct edge)"
+  },
+  "K5-J10": {
+   "claim": "Kaufman p860-861 Bookstaber volatility breakout: close move > k*ATR (k~3) = new-direction signal (volatility breakout class)",
+   "test": "daily SPY 10y: |dC| > 3*ATR20(prev) -> fwd5/fwd20 continuation",
+   "result": {
+    "up_break": {
+     "fwd5": {
+      "n": 1,
+      "mean_bps": -324.6,
+      "win%": 0.0,
+      "sd_bps": 0.0
+     },
+     "fwd20": {
+      "n": 1,
+      "mean_bps": 396.6,
+      "win%": 100.0,
+      "sd_bps": 0.0
+     }
+    },
+    "dn_break": {
+     "fwd5": {
+      "n": 14,
+      "mean_bps": -9.3,
+      "win%": 64.3,
+      "sd_bps": 427.2
+     },
+     "fwd20": {
+      "n": 14,
+      "mean_bps": -83.0,
+      "win%": 71.4,
+      "sd_bps": 982.1
+     }
+    }
+   },
+   "verdict": "n=1 up / n=14 dn in 10y at k=3 = NOISE (<10)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "3xATR20 daily moves on SPY are crash/rip days; engine event-day + stress-day machinery already dominates those dates",
+    "wheel2_seekh": "k~3 daily ATR breakouts are tail-events, untestable and pre-covered",
+    "terminal": "closed - pre-covered"
+   },
+   "status": "CLOSED-NOISE (pre-covered by event-day machinery)"
+  }
+ }
+}

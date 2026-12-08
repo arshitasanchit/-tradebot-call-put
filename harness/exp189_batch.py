@@ -135,6 +135,16 @@ H8_MULT = float(OV.get("h8_mult", 1.0))  # 1.0 = EXACT-safe off
 # can never reach minhist inside 21d subprocess chunks (root-cause fix)
 H8_JSON = os.environ.get("HARNESS_H8_JSON", "harness/data/h8_iv_baseline.json.gz")
 H8_BASELINE = json.load(gzip.open(H8_JSON, "rt")) if H8_VOLSPIKE else {}
+
+# K5-J7 ENGINE-APPLY-CANDIDATE #2 (Kaufman b10, Connors VIX RSI2 p859): prev-day
+# VIX 2d-RSI > hi + SPY > 200d MA -> CALL-entry qty boost. Strictly causal:
+# baseline built from prior-day VIX close + prior SPY closes only (exp299).
+# Default off = EXACT-safe.
+VIXRSI_GATE = bool(OV.get("vixrsi_gate", False))
+VIXRSI_HI = float(OV.get("vixrsi_hi", 90.0))
+VIXRSI_MULT = float(OV.get("vixrsi_mult", 1.0))  # 1.0 = EXACT-safe off
+VIXRSI_JSON = os.environ.get("HARNESS_VIXRSI_JSON", "harness/data/vix_rsi2_baseline.json.gz")
+VIXRSI_DAYS = json.load(gzip.open(VIXRSI_JSON, "rt")) if VIXRSI_GATE else {}
 # B3-D1 ILAAJ: al_mid_pctl > 0 switches the al_mid gate from absolute band to era-stable
 # HIGH-for-regime percentile (prev-VIX >= trailing-252d pctl). 0.0 = absolute-band mode.
 AL_MID_PCTL = float(OV.get("al_mid_pctl", 0.0))
@@ -942,6 +952,9 @@ peak, equity, max_dd = START_BAL, START_BAL, 0.0
 _h8_pc = None
 _h8_spike_dn = False
 entries_h8 = 0
+_vix_dy = None
+_vix_flag = False
+entries_vix = 0
 for bar in bars:
     ts = naive(bar.timestamp)
     bar_i += 1
@@ -976,6 +989,10 @@ for bar in bars:
         _h8_base = H8_BASELINE.get(dy, {}).get(str(ts.hour * 60 + ts.minute))
         _h8_spike_dn = bool(_h8_base is not None and _h8_pc is not None and bar.close < _h8_pc and bar.volume >= H8_SPIKE * _h8_base)
     _h8_pc = bar.close
+    if VIXRSI_GATE and dy != _vix_dy:
+        _vix_dy = dy
+        _vd = VIXRSI_DAYS.get(dy)
+        _vix_flag = bool(_vd is not None and _vd.get("rsi2", 0.0) > VIXRSI_HI and _vd.get("ma_ok"))
     if PUT_RANGEFLOOR > 0.0 or SANITY_BLOCK:
         _rf_c = bar.close
         _rf_hi = _rf_c if _rf_hi is None else max(_rf_hi, _rf_c)
@@ -1748,6 +1765,9 @@ for bar in bars:
             if H8_VOLSPIKE and H8_MULT != 1.0 and _h8_spike_dn and qty > 0:
                 qty = max(1, int(qty * H8_MULT))
                 entries_h8 += 1
+            if VIXRSI_GATE and VIXRSI_MULT != 1.0 and _vix_flag and dd.value == "call" and qty > 0:
+                qty = max(1, int(qty * VIXRSI_MULT))
+                entries_vix += 1
             if not _fvt_entered_bar and not _m15_entered_bar and qty > 0 and broker.buy_option(c2, qty, qt.premium).filled:
                 _rej(ts, "taken")
                 open_side = dd.value
@@ -1793,6 +1813,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_lateup=entries_lateup,
            entries_bsneg=entries_bsneg,
            entries_h8=entries_h8,
+           entries_vix=entries_vix,
            entries_open20=entries_open20,
            entries_wm=entries_wm,
            entries_crashfade=entries_crashfade,
