@@ -88,11 +88,450 @@
   "NO-EDGE-T5": 7
  },
  "top_engine_seekhs": [
-  "Six-system comparison: EXP consistently poorest, momentum~MA, MA/BO/LRS top-3 similar \u2014 'select markets that trend > picking best system' (our SPY-era inversion family is the market-selection answer)",
-  "emini S&P = extreme short-term noise, 'rarely 3 same-direction days' \u2014 Kaufman HIMSELF confirms our E1/E5/F1 5-20d inversion findings",
-  "Delayed entries: better price 75pct of time but SMALLER total profits (missed breakouts) \u2014 entering sooner is better (K5-F3 confirmed 33.1>30.1)",
-  "Profit-taking/stops kill fat-tail capture \u2014 pure trend needs the few-huge-winners distribution (K5-B1 anatomy cross-confirm)",
-  "Use yesterday's trend calcs with today's prices (Kaufman p446) \u2014 independent confirmation of our windows-end-yesterday convention",
-  "Squeeze/compression does NOT precede bigger moves on SPY (K5-F5) \u2014 quiet follows quiet (vol clustering), cross-confirms K5-C1"
- ]
+  "Six-system comparison: EXP consistently poorest, momentum~MA, MA/BO/LRS top-3 similar — 'select markets that trend > picking best system' (our SPY-era inversion family is the market-selection answer)",
+  "emini S&P = extreme short-term noise, 'rarely 3 same-direction days' — Kaufman HIMSELF confirms our E1/E5/F1 5-20d inversion findings",
+  "Delayed entries: better price 75pct of time but SMALLER total profits (missed breakouts) — entering sooner is better (K5-F3 confirmed 33.1>30.1)",
+  "Profit-taking/stops kill fat-tail capture — pure trend needs the few-huge-winners distribution (K5-B1 anatomy cross-confirm)",
+  "Use yesterday's trend calcs with today's prices (Kaufman p446) — independent confirmation of our windows-end-yesterday convention",
+  "Squeeze/compression does NOT precede bigger moves on SPY (K5-F5) — quiet follows quiet (vol clustering), cross-confirms K5-C1"
+ ],
+ "entries": [
+  {
+   "page": 309,
+   "kya": "CH8 Trend Systems opens: previous chapters developed the tools for calculating trends; now they become systems.",
+   "seekh": "KEY: tools -> systems transition; a system is a tool plus entry/exit/risk rules.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 310,
+   "kya": "Prices are not normally distributed but have a fat tail; the fat tail means unusual moves are more common than assumed.",
+   "seekh": "KEY: fat tails are structural - normality assumptions understate risk.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 311,
+   "kya": "It is possible to profit from a trend system BECAUSE prices are not normally distributed; price runs have a fat tail.",
+   "seekh": "Trend profits come from the same fat tail that creates risk.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 312,
+   "kya": "Results depend on both the trending nature of the market and the system parameters.",
+   "seekh": "Edge = market character x parameter choice, never parameter alone.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 313,
+   "kya": "Time intervals, market maturity, and trends: trends are most easily seen using long-term charts, weekly rather than daily.",
+   "seekh": "Longer intervals reveal trends more cleanly.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 314,
+   "kya": "BASIC BUY AND SELL SIGNALS: trends are based on the average always lagging price movement.",
+   "seekh": "The lag IS the signal mechanism - crossing happens after the turn.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 315,
+   "kya": "The trendline represents the netting of all prices; its purpose is to remove noise.",
+   "seekh": "Trendline = consensus price net of noise.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 316,
+   "kya": "Fewer trades (26-37% fewer) gave, for the most part, better performance; profit factor improves.",
+   "seekh": "KEY: trading LESS improved results - fewer, better trades beats activity.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 317,
+   "kya": "How important is this? A lot depends on the trending nature of the market (Chapter 1).",
+   "seekh": "No universal parameter; market character decides.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 318,
+   "kya": "TABLE 8.3 comparison of entries on the close, next open, and next close: results vary with the trending nature of the market.",
+   "seekh": "KEY C10-LINK: entry timing (close vs next open vs next close) measurably changes results - execution timing is part of the system.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 319,
+   "kya": "Trend-following profile: the percentage of profitable trades is low - often less than 35%.",
+   "seekh": "Expect low hit rate in trend following; profit comes from tail trades.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 320,
+   "kya": "Only a small amount of success is possible without changing the risk characteristics of trend following.",
+   "seekh": "Do not try to fix low hit rate without paying in risk profile.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 321,
+   "kya": "For a highly trending market such as Eurodollar rates, entering later on a penetration of the band can improve results.",
+   "seekh": "Band-penetration entries suit strongly trending markets.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 322,
+   "kya": "The band is oriented around the moving average trendline to prevent it from jumping up and down.",
+   "seekh": "Anchor bands to the trendline, not raw price.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 323,
+   "kya": "Chart shows the relative shape of the bands and their distance from the trendline.",
+   "seekh": "Band width visualization.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 324,
+   "kya": "Bollinger bands: the standard deviation represents a confidence level, and prices are not normally distributed.",
+   "seekh": "KEY WARNING: band 'confidence levels' are mislabeled when prices have fat tails - 2sd is not 95%.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 325,
+   "kya": "Standard deviation bands are slow to narrow as volatility declines; an excellent correction is given.",
+   "seekh": "Std-dev bands lag vol shifts; correction formula given.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 326,
+   "kya": "Band formulas: alpha adjustment and BU/BL band construction with multiplier f around deviation d.",
+   "seekh": "Adaptive band mechanics.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 327,
+   "kya": "Buy (go long) when prices close above the upper band; close out longs when prices reverse and close below.",
+   "seekh": "Band-break entry, band-fail exit - a complete rule pair.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 328,
+   "kya": "Reduce the order size by 50%, which is likely to improve the execution price and add liquidity for large orders.",
+   "seekh": "Splitting orders improves execution - size discipline is alpha.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 329,
+   "kya": "Once you have decided on a timing rule, you must test it carefully; the perception of improvement is not always real.",
+   "seekh": "KEY C15-SEED: perceived timing improvement can be illusion - only testing separates it.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 330,
+   "kya": "Combining Bollinger with other indicators (Williams5): multiple indicators can share band logic.",
+   "seekh": "Indicator combination on bands.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 331,
+   "kya": "Strategy development software makes it easy to test a range of calculation periods for faster trading.",
+   "seekh": "Easy mass-testing = overfitting temptation.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 332,
+   "kya": "If the method has distinct trading-range thresholds (steps), it is called a step-weighted method.",
+   "seekh": "Step-weighted variants defined.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 333,
+   "kya": "The Volatility System: another method that includes volatility and is computationally simple.",
+   "seekh": "Volatility-normalized trend system.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 334,
+   "kya": "Shorter calculation periods are not generally successful for current price moves; volatility filters help.",
+   "seekh": "KEY: fast periods fail; volatility filtering is the mitigation.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 335,
+   "kya": "Raschke's First Cross: trade the first pullback after a trend signal instead of the trend start.",
+   "seekh": "First-pullback entry beats chasing the breakout.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 336,
+   "kya": "Alternatively trade a longer-term trend using the first pullback, or trade only the short period.",
+   "seekh": "Pullback entry generalizes across timeframes.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 337,
+   "kya": "Data caveats: equity data adjusted for splits, futures are continuous back-adjusted series.",
+   "seekh": "Adjusted-series artifacts can distort tests - know your data construction.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 338,
+   "kya": "SWG swing breakout rules: buy when current swing high > previous swing high; sell on the opposite.",
+   "seekh": "Swing-structure breakout rules.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 339,
+   "kya": "Figure 8.12: cumulative returns of the Eurodollar trend systems compared.",
+   "seekh": "Cumulative-return comparison of systems.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 340,
+   "kya": "IBM example (Figure 8.14) should bear some relationship to the S&P results.",
+   "seekh": "Cross-check results across related markets.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 341,
+   "kya": "Tests on BAC and Ford shown as charts because visualization makes results easier to understand.",
+   "seekh": "Visualize equity curves; tables hide path risk.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 342,
+   "kya": "Different Trend Philosophies: moving average, exponential, and linear regression are the traditional families.",
+   "seekh": "Three classic trend engines; philosophy choice matters as much as length.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 343,
+   "kya": "The S&P, euro, and crude oil show similar profit factors for all trend methods from fastest to slowest.",
+   "seekh": "KEY: profit factor insensitive to method choice on strongly trending markets - engine matters less than risk control.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 344,
+   "kya": "Profit factor vs calculation period chart (periods 5-155).",
+   "seekh": "Parameter sweep visualization.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 345,
+   "kya": "The breakout system holds trades longer and has greater risk but is more likely to end with a profit.",
+   "seekh": "Longer holds = more risk AND more captured tail.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 346,
+   "kya": "Viewing the Big Picture: when deciding how fast or slow to trade, recognize the market's structure first.",
+   "seekh": "Choose speed from market character, not preference.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 347,
+   "kya": "Number of trades vs calculation period chart (periods 5-155).",
+   "seekh": "Trade count decays with period length.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 348,
+   "kya": "Keep your work correct: consider an engineer building a bridge over a large river - the design must be right before the build.",
+   "seekh": "BRIDGE METAPHOR: correctness of design precedes execution - direct echo of the SETU discipline.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 349,
+   "kya": "If costs are too low you will get unrealistically optimistic results; use costs that represent actual trading.",
+   "seekh": "KEY: optimistic cost assumptions fabricate edge - always test at real costs.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 350,
+   "kya": "TECHNIQUES USING TWO TRENDLINES: many situations use two trends of different calculation periods.",
+   "seekh": "Dual-trendline systems introduced.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 351,
+   "kya": "Bands can be placed around each trendline; prices must move through the upper band before a buy signal.",
+   "seekh": "Dual-line + band entry logic.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 352,
+   "kya": "Donchian's 5- and 20-day moving average system: the method claiming one of the longest recorded track records.",
+   "seekh": "KEY: Donchian 5/20 = longest live track record in trend following.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 353,
+   "kya": "Because price level and volatility have changed dramatically since 1960, new positions should be adjusted to current conditions.",
+   "seekh": "KEY ERA-SHIFT RULE: parameters valid in 1960 are not valid now - gauntlet both-era test is mandatory.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 354,
+   "kya": "The Golden Cross and the Death Cross: the most popular stock market trending methods (50/200-day).",
+   "seekh": "Golden/Death Cross defined - popularity is not proof.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 355,
+   "kya": "Compound-growth method: begin with an arbitrary large investment size, calculate daily returns from it.",
+   "seekh": "Compounding test mechanics.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 356,
+   "kya": "TrendDifference = FasterAverage - SlowerAverage; DifferenceAverage = Average(TrendDifference, d).",
+   "seekh": "Trend-difference oscillator construction.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 357,
+   "kya": "Questions about robustness will be addressed in Chapter 21, but some concepts should be clear now.",
+   "seekh": "Testing chapter pointer.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 358,
+   "kya": "Composite crosses above 4% for entry and falls below 4% for exit - threshold logic on a composite.",
+   "seekh": "Fixed-threshold composite signals.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 359,
+   "kya": "COMPREHENSIVE STUDIES: computerized testing platforms make it easy for anyone to test any number of variants.",
+   "seekh": "Mass-testing warning: easy testing multiplies selection bias.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 360,
+   "kya": "Looking for just one place to enter the market: a calculation period of 10 days may come closer for some markets.",
+   "seekh": "Per-market period selection, not one-size.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 361,
+   "kya": "Some traders immediately focus on long-term trends, others on shorter movements; find your own best trend speed by testing.",
+   "seekh": "Trend speed is a tested personal fit, not a doctrine.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 362,
+   "kya": "TABLE 8.9 performance of a 16-day moving average applied to IBM from July 2000 through May 2002.",
+   "seekh": "Single-market single-period worked example.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 363,
+   "kya": "The fast system holds the downtrend, but the much slower trend nets a significant loss over the 2-year period.",
+   "seekh": "Slow is not automatically safe - period mismatch can lose money in a trending market.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 364,
+   "kya": "A shadow turn in the 20-day range: is it a leading indicator or a false signal? All indications say false.",
+   "seekh": "Treat 'leading' turn claims as false until proven otherwise.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 365,
+   "kya": "FIGURE 8.27: sequences of moving averages - table of MA periods 1-17.",
+   "seekh": "MA-sequence table.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 366,
+   "kya": "The idea that trends are sensitive to small price changes and the drop-off effect is not a surprise.",
+   "seekh": "Drop-off effect: old values leaving the window move the MA.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 367,
+   "kya": "If a moving average trading strategy uses a single trend, the forecasted price (CP1) at which the position changes can be computed.",
+   "seekh": "Precompute the exact price that flips your position - critical-price concept.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 368,
+   "kya": "The trendline is smoother than price; there are two structural reasons why price deviates from the trendline.",
+   "seekh": "Price/trendline deviation is structural, not anomalous.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  }
+ ],
+ "renumbering_note": "RENUMBERING: pagemap_b5/b6 were originally logged against the OLD 1561-page Kaufman PDF (old pages: b5 367-432, b6 433-490). Current repo fulltext books/kaufman_systems_methods_fulltext.txt is the 1232-page edition where print page = PDF page - 20. Entries below are CONTENT-BASED backfill using the NEW print numbers: CH6 Regression print 235-278 (PDF 255-298), CH7 Time-Based Trend Calculations print 279-308 (PDF 299-328); CH8 Trend Systems print 309-368 (PDF 329-388). Old-batch page numbers in CHECKPOINT/JOURNEY refer to the old edition.",
+ "pages_covered_new_print": "309-368",
+ "chapters_new_print": "CH8 Trend Systems (complete) 309-368",
+ "zero_miss_check": {
+  "total": 60,
+  "first_page": 309,
+  "last_page": 368,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ },
+ "torch_counts": {
+  "loss-kam": 2,
+  "protect": 15,
+  "direction": 28,
+  "none": 15
+ }
 }

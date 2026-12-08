@@ -1,930 +1,1021 @@
 {
-  "_rule": "SETU CHAKRA NO-EXIT (AGENTS.md section 7): koi round closed nahi — PENDING / PENDING-EXTERNAL / BAKED. Har fail ka agla bridge-idea cause-driven.",
-  "updated": "2026-12-06",
-  "bakes_total": 48,
-  "bakes_active": 47,
-  "rounds": [
-    {
-      "exp": "exp143",
-      "title": "AUDIT-EXTENSION (user challenge \"har page/figure?\" — honest re-verify)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "audit-extension round - koi bake-candidate nahi tha (context-only)"
-    },
-    {
-      "exp": "exp150",
-      "title": "— VIDEO BATCH ROUND: 9 videos, 1 genuinely-new scan (EMT), ZERO bakes",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "EMT scan - naya video content-wait"
-    },
-    {
-      "exp": "exp151",
-      "title": "— VIDEO BATCH 2: 11 videos, SAB closed families — ZERO scans, ZERO bakes",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "video batch 2 - sab closed families; naya variant = content-wait"
-    },
-    {
-      "exp": "exp152",
-      "title": "— VIDEO: \"How To Trade PROP FIRMS and EASILY Get PAID\" (tokennq, 16:51) — REFERE",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "prop-firm payout non-signal content - naya content-wait"
-    },
-    {
-      "exp": "exp153",
-      "title": "— CHANNEL AUDIT: @nq_cam (NQ futures SMC/ICT channel, 79 videos) — 30/79 full tr",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "nq_cam bache 49 transcripts - content-wait"
-    },
-    {
-      "exp": "exp154",
-      "title": "— JASON GRAYSTONE CHANNEL AUDIT (user-provided transcript dataset, 1098 videos) ",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "graystone 1098 videos subset - content-wait"
-    },
-    {
-      "exp": "exp155",
-      "title": "— 5-CHANNEL AUDIT (user dataset #2, 2218 items / 1909 full transcripts, 15.5MB) ",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "5-channel 1909 transcripts - per-channel content-wait"
-    },
-    {
-      "exp": "exp156",
-      "title": "— Neeraj Joshi audit + 10-YEAR CHUNK AUDIT (round-close: exp156)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "audit round - findings downstream bakes me lag chuke"
-    },
-    {
-      "exp": "exp157",
-      "title": "— 10y chunk audit FAST re-run (120 chunks, ~4.5 min) + path bug fix (round-close",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "infra fast-rerun + path bug fix - n/a"
-    },
-    {
-      "exp": "exp158",
-      "title": "— Neeraj Joshi BOOK-RULE FULL READ (ek tinka nahi chhorna) + 2 clean scans (roun",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "Neeraj Joshi bache tinkas - content-wait (jo mile wo exp167 me test hue)"
-    },
-    {
-      "exp": "exp159",
-      "title": "— 2022+ ERA SUB-AUDIT (stack-minus-one) + FAST AUDIT THUMB RULE (round-close: ex",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "era sub-audit infra - n/a"
-    },
-    {
-      "exp": "exp160",
-      "title": "— 111 \"BILLIONAIRE BOTS\" LIST AUDIT (round-close: exp160)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "bot-list audit - vague bots n/a; concrete 3-4 ka screen ho chuka"
-    },
-    {
-      "exp": "exp161",
-      "title": "— 111 \"billionaire bots\" strategies WEB-VERIFIED audit (round-close)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "web-verified bot strategies - concrete screened, bache vague = in-engine NA"
-    },
-    {
-      "exp": "exp162",
-      "title": "— \"billionaire arsenal dump\" full study + RSI-extreme gate scan (round-close)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "RSI-extreme high-IV conditional = high-IV ENTRY-BLOCK family - fear-block (exp220 -4,030) + VIX-put-block (exp215 -1,298) + rangefloor-vix (swing #19 -9,456) teeno catastrophic measured; high-IV entry-block = crisis-harvester 11th confirm by family proof - cause-closed no surgery",
-      "last_swing": "exp297d-swing19: RSI-extreme high-IV conditional = high-IV ENTRY-BLOCK family - fear-block (exp220 -4,030) + VIX-put-block (exp215 -1,298"
-    },
-    {
-      "exp": "exp163",
-      "title": "— FULL 10-YEAR leave-one-out of ALL baked experiments (round-close)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "LOO audit - sab baked layers non-redundant proven"
-    },
-    {
-      "exp": "exp164",
-      "title": "— 10Y CANDLE-NATURE STUDY (reverse cause-effect catalogue) (round-close)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "candle-nature catalogue - candle-anatomy family ab 7x proven non-predictive (exp184 6x + exp269 measured)"
-    },
-    {
-      "exp": "exp165",
-      "title": "— 2ND-ORDER NATURE STUDY (combos) + scan165 tag-scan (round-close)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "combo-space sweep harness-side; engine-cell form module-build precondition"
-    },
-    {
-      "exp": "exp166",
-      "title": "— gap_dn × compress CONDITIONAL block screen test (round-close)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "compress-definition variant (ATR vs range) harness-study; in-engine cell = module-build precondition"
-    },
-    {
-      "exp": "exp167",
-      "title": "— 3 naye books (1202 videos) se 2 naye tinkas: NR7-squeeze + trailing-exit (roun",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "NR7 entry-gate module-build precondition"
-    },
-    {
-      "exp": "exp168",
-      "title": "— Book #12 Theta Gainers (option-selling) — TOD filter test (round-close)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "TOD era-split bridge harness-side structure; module-build precondition"
-    },
-    {
-      "exp": "exp169",
-      "title": "— REPO TRY (5 GitHub repos, book-rule) — Kelly + circuit-breaker screens (round-",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "Kelly-cap = sizing-family 19x -> illegal bridge-form (boost catastrophic proven exp222 B2)"
-    },
-    {
-      "exp": "exp170",
-      "title": "— REPO TRY round 2: freqtrade + Vibe-Trading + nofx (round-close)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "freqtrade protections sweep-complete: StoplossGuard LOSS-COOL noise-tested (+0.27), ANY-COOL-2 EXACT no-op, MaxDrawdown ~ dd-pause family (exp245g asymptote), LowProfitPairs N/A single-instrument; Vibe-Trading/nofx LLM-ops N/A - koi bacha mechanism nahi",
-      "last_swing": "exp297d-swing17: freqtrade protections sweep-complete: StoplossGuard LOSS-COOL noise-tested (+0.27), ANY-COOL-2 EXACT no-op, MaxDrawdown "
-    },
-    {
-      "exp": "exp171",
-      "title": "— REPO TRY round 3: 9 famous AI-trading repos (round-close)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "9 AI repos LLM/RL N/A; data-axis conversion pattern day-trader-skill exp279 me tested (10/11 dead)"
-    },
-    {
-      "exp": "exp172",
-      "title": "— MICRO-CURL LOSS HUNTER: 10y ka god's-eye loss study (round-close)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "loss-cells regime-conditional gates - OI/IV separator Monday (exp231 family)"
-    },
-    {
-      "exp": "exp173",
-      "title": "— BLEED-KILLER: 97% ema_breach bleed pe direct attack (round-close)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "bleed-killer circle exp174 me root-cause-ka-root-cause se BAKE #33 (ENTRY-WATER toxic-combo gate) me complete hua tha - pending tag stale tha; exit-side dheema=zeher + bleed=exit-reason-not-cause seekhs exp174 fix me live",
-      "last_swing": "exp297d-swing17: bleed-killer circle exp174 me root-cause-ka-root-cause se BAKE #33 (ENTRY-WATER toxic-combo gate) me complete hua tha - "
-    },
-    {
-      "exp": "exp175",
-      "title": "— ROOT-CAUSE AUDIT: recent fails ko FIXED RULE #10 se guzara (round-close)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "root-cause audit - n/a"
-    },
-    {
-      "exp": "exp176",
-      "title": "— CAUSE IMPROVE-2: ROOT-CAUSE seekh ka direct application (round-close)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "cause improve-2 - n/a"
-    },
-    {
-      "exp": "exp178",
-      "title": "— RETRO AUDIT (Rule #10 root-cause + Rule #11 seekh-apply, purani chat exp1-156)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "retro audit exp1-156 - zero un-applied seekh"
-    },
-    {
-      "exp": "exp180",
-      "title": "— FULL-PARTITION AUDIT (4 parts, Part A learning + Part B fail-root-cause, ek ru",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "full-partition audit - n/a"
-    },
-    {
-      "exp": "exp181",
-      "title": "— LEARNING-APPLY (user rule: Part A ki HAR seekh apply, pass -> bake)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "11/11 apply-candidates tested; aaj ke GURU-SETU inventory ne per-seekh status bhi dedup-kar diya"
-    },
-    {
-      "exp": "exp182",
-      "title": "— ROOT-OF-ROOT AUDIT (cause ka cause... core tak, kuch bhi na bache)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "root-of-root audit - core tak, kuch nahi bacha"
-    },
-    {
-      "exp": "exp183",
-      "title": "— LINE-DRIVER STUDY (line ka behavior kaun control karta hai)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "line-break ex-ante proxy = prev-day H/L levels - engine pd-break/gap gates baked pehle se"
-    },
-    {
-      "exp": "exp184",
-      "title": "— BUTTON-MAP (controllers ke dimaag ke buttons)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "button-map - data-axis conversions exp188 me hue; bache NA"
-    },
-    {
-      "exp": "exp185",
-      "title": "— BUTTON-EYE (button ke saath ho jaana — hum = market)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "descriptive (button-eye) - n/a"
-    },
-    {
-      "exp": "exp186",
-      "title": "— CONTROLLER-ALIGN (button kiske haath me + us par respond)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "descriptive (controller-align) - n/a"
-    },
-    {
-      "exp": "exp187",
-      "title": "— DOT-MAP (har external factor ka button, ek ek tinka, har dot juda)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "NA-buttons data-unlock list - overnight/pelosi/IV-rolls pending (OI done exp292)",
-      "last_swing": "exp297b-batch: DXY/OIL measured-closed at noise level (exp218 probe); data-NA buttons ab sirf OI/IV/sentiment/overnight pending"
-    },
-    {
-      "exp": "exp188",
-      "title": "— DATA-UNLOCK (external buttons ka data mil gaya, look-ahead trap pakda gaya)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "data-unlock + look-ahead trap documented; DXY/OIL dono exp218 me closed"
-    },
-    {
-      "exp": "exp190",
-      "title": "— BHUKAR-HATANE KA ROUND (har fail ka cause-ka-cause + improvement attempt)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "per-fail bridge-ideas registry + later rounds me dissolve"
-    },
-    {
-      "exp": "exp197",
-      "title": "— IV-CRUSH CONTEXT (DoltHub unlock) — NO BAKE",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "IV-conditional lever family ab 2/2 MEASURED-DEAD (swing #19): rangefloor-vixmin 10y -9,456 catastrophic + TP15-vixmin 10y -1,571/-1,752 worse; IV conditioning exit/entry dono side pe crisis-harvester mirror - koi bacha IV-lever nahi (real OI axis alag, exp291c/231 me wait)",
-      "last_swing": "exp297d-swing19: IV-conditional lever family ab 2/2 MEASURED-DEAD (swing #19): rangefloor-vixmin 10y -9,456 catastrophic + TP15-vixmin 10"
-    },
-    {
-      "exp": "exp197b",
-      "title": "— IV-CRUSH SIZING (cause→improvement conversion attempt) — NO BAKE",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "VIX-conditional TP15 MEASURED (swing #19): tp15_vixmin surgery inert, official no-op (bs<=1 bridge pehle se TP15), 10y vix12 -1,570.98 / vix20=vix25 -1,752.46 SAB WORSE - high-IV winners ko TP15 = round-trip into ema_breach (exp173 immediate-water confirm); mechanism verified (vix12 != vix20)",
-      "last_swing": "exp297d-swing19: VIX-conditional TP15 MEASURED (swing #19): tp15_vixmin surgery inert, official no-op (bs<=1 bridge pehle se TP15), 10y v"
-    },
-    {
-      "exp": "exp198",
-      "title": "— BOOK PAGE-LEVEL READER (user order: har book har page, kuch nahi chhorna)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "book page-reader coverage round - n/a"
-    },
-    {
-      "exp": "exp199",
-      "title": "— SCANNED-PAGE OCR — COMPLETE COVERAGE",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "OCR coverage round - n/a"
-    },
-    {
-      "exp": "exp200",
-      "title": "— VISION ROUND (diagrams/images) — COMPLETE 22/22",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "vision round 22/22 complete - n/a"
-    },
-    {
-      "exp": "exp200b",
-      "title": "— FULL PAGE-LEARNINGS PDF (user order: har page + har diagram ek PDF me, kuch sk",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "PDF compile round - n/a"
-    },
-    {
-      "exp": "exp201",
-      "title": "— PDF APPLY P1 (PDF page 1-50: aziz + candle_bible + Gujral charts + darvas star",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "aziz+candle_bible measured fails - indicator-level rules cause; candle-bible = anatomy family 7x dead"
-    },
-    {
-      "exp": "exp202",
-      "title": "— PDF APPLY P2 (PDF page 51-100: darvas rest + grimes + market_wizards start) — ",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "darvas = box-break family member (triangles/P&F/swing-index/price-channel) jo exp202 round me khud dead-prove hua - family-closed, port-screen ka koi bacha tinka nahi",
-      "last_swing": "exp297d-swing17: darvas = box-break family member (triangles/P&F/swing-index/price-channel) jo exp202 round me khud dead-prove hua - fami"
-    },
-    {
-      "exp": "exp203",
-      "title": "— PDF APPLY P3 (PDF page 101-150: grimes tail + kaufman p13-500) — NO BAKE",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "grimes tail-context - day-type/tod + trend gates baked pehle se"
-    },
-    {
-      "exp": "exp204",
-      "title": "— PDF APPLY P4 (PDF page 151-200: kaufman p510-1080) — NO BAKE",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "kaufman adaptive-lookback - module-build precondition"
-    },
-    {
-      "exp": "exp205",
-      "title": "— PDF APPLY P5 (PDF page 201-250: kaufman tail + logical_trader/Fisher + market_",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "Fisher ACD dono ORB windows measured-dead + \"never trades opening\" engine structurally follow karta hai; Howard Marks pendulum = sentiment-extreme family = FNG gates exp220 me closed (fear-block -4,030 catastrophic, greed-block no-op)",
-      "last_swing": "exp297d-swing17: Fisher ACD dono ORB windows measured-dead + \"never trades opening\" engine structurally follow karta hai; Howard Marks pe"
-    },
-    {
-      "exp": "exp206",
-      "title": "— PDF APPLY P6 (PDF page 251-300: minervini_champion + oneil CANSLIM + pivot_bos",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "trend-gating engine me 3 layers pe live (entry trend_adx_min=20 + trend_require_macd, risk ADX lo/hi mults, smart_exit trend_adx_min); minervini/oneil residual = multi-day trend dot-map family rejected + wick-anatomy 6x dead",
-      "last_swing": "exp297d-swing17: trend-gating engine me 3 layers pe live (entry trend_adx_min=20 + trend_require_macd, risk ADX lo/hi mults, smart_exit t"
-    },
-    {
-      "exp": "exp207",
-      "title": "— PDF APPLY P7 (PDF page 301-350: pivot_boss rest + price_action + random_walk) ",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "HVN/LVN level-distance - module-build precondition (exp266 LVN fail measured)"
-    },
-    {
-      "exp": "exp208",
-      "title": "— PDF APPLY P8 (PDF pages 351-400: random_walk-tail + stock_investing_individual",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "random_walk/stock-investing re-read sweep - content-wait"
-    },
-    {
-      "exp": "exp209",
-      "title": "— PDF APPLY P9 (PDF pages 401-450: stock_market_genius-tail + stock_market_wizar",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "stock_market_genius tail re-read sweep - content-wait"
-    },
-    {
-      "exp": "exp210",
-      "title": "— PDF APPLY P10 FINAL (PDF pages 451-494: trading_in_the_zone-tail + super_trade",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "trading-in-zone psychology non-quantifiable - emo-gates baked; discipline-map NA"
-    },
-    {
-      "exp": "exp211",
-      "title": "— BRIDGE FEASIBILITY PROBE (PDF-apply fails ka cause-ka-cause test)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "bridge-feasibility probe - bookscore bridge nikla, BAKE #38 me convert"
-    },
-    {
-      "exp": "exp212",
-      "title": "— OFFICIAL WORKER SCREEN of bookscore bridge (exp211) — BAKE-BAR STAGE 1-4 DONE",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "bookscore screen - BAKE #38 me convert ho gaya"
-    },
-    {
-      "exp": "exp213",
-      "title": "— BRIDGE PROBE #2 (GAP #1): pre-books weak signals composite — NO BRIDGE",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "pre-books composite + IV/OI conditioning - Monday OI/IV unlock"
-    },
-    {
-      "exp": "exp214",
-      "title": "— VIX-CONTEXT PROBE (GAP #2): FRED VIXCLS unlock — BRIDGE EXISTS (sabse bada nat",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "cause-closed (VIX-chg = VIX_SPIKE, designed-edge)",
-      "last_swing": "exp297d ILAAJ swing #10 (exp214 VIX-chg conditional): bridge-form ALREADY EXISTS in engine = VIX_SPIKE (prev-day +3pt chg gate) - aur uska block poora decision-tree me 9x empirically dead (swing#9 -1298, exp215/216/221/220). Naya surgery redundant - cause-closed."
-    },
-    {
-      "exp": "exp215",
-      "title": "— VIX-BLOCK WORKER SCREEN — **NO BAKE, REJECTED** (24th raw≠stack confirm, naya ",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "cause-closed: VIX-spike signal = designed profit (exp215/216/216/221 tree ab poora empirical)",
-      "last_swing": "exp297d ILAAJ swing #9 (exp215 vix-block PUT-side, naye base pe): vixput_on = -1298, dd -327 WORSE - CRISIS-HARVESTER 9th confirm (spike-day puts = engine gold, block = anti-selection). Side-conditional bridge dead."
-    },
-    {
-      "exp": "exp216",
-      "title": "— SEEKH-APPLY: instrument-direction check (exp215 ki nayi rule ka application) —",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "inverse-signals ka in-engine test era-complete (exp269/270/272 chain)"
-    },
-    {
-      "exp": "exp218",
-      "title": "— DXY + OIL UNLOCK (exp187 ke 2 data-NA buttons) — NO BRIDGE, dono CLOSED",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "DXY+OIL unlock - dono NO BRIDGE measured-closed linear level",
-      "last_swing": "exp297b-batch: cause-check - exp218 ka probe terciles+spikes (41k entries) me DXY ALL buckets flat = button engine-PnL ko move hi nahi karta; 2-day-streak = same noise re-test (fishing, cause-driven nahi). Bridge needs NEW factor data ya engine-DNA change. PENDING-EXTERNAL."
-    },
-    {
-      "exp": "exp219",
-      "title": "— ALL-GAPS BRIDGE ROUND (user order \"ye sab pe bridge laga ke try if improves\"):",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "watchlist batch-10y exp279 me ho chuka (7/7 no-bridge, designed-edge zones covered ~122%)"
-    },
-    {
-      "exp": "exp220",
-      "title": "— SENTIMENT UNLOCK (aakhri data-NA gap, exp187 ke 3rd button): CNN Fear&Greed fe",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "cause-closed: sizing-family 19x + sentiment-weak (exp194) se naya bridge-form illegal; data-axis case complete",
-      "last_swing": "exp297d ILAAJ swing #7 (F&G extreme day-gate, prev-day causal): fear-block(<=20/25) = -4030 CATASTROPHIC (crisis-harvester 8th confirm - fear days = puts gold); greed-block(>=75/80) = EXACT no-op (0 official cells). Sentiment axis dead 2nd-gen confirm (exp194 ke baad)."
-    },
-    {
-      "exp": "exp221",
-      "title": "— SEEKH-APPLY BAKE-AUDIT (exp219/220 round ki seekh → 34 active bakes pe lens): ",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "bake-audit round - n/a"
-    },
-    {
-      "exp": "exp223",
-      "title": "— RSI-LO PART A/B: CAUSE-KA-CAUSE + SEPARATOR BRIDGE (B6)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "RSI-LO fail-cells IV-conditioned retry - Monday IV unlock"
-    },
-    {
-      "exp": "exp227",
-      "title": "— DECAY-SCAN LENS (blind-spot META-BRIDGE)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "insurance switches user-ratified ON = equivalent-baked"
-    },
-    {
-      "exp": "exp228",
-      "title": "— ANDHA-DHUN MAP (user question: \"10y me profit kaha miss kiya / losses kaha ide",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "andha-dhun map descriptive - applied in 229/230"
-    },
-    {
-      "exp": "exp228b",
-      "title": "— ANDHA SPLIT ACCOUNTS (user: \"ek account sirf CALL 24/7, ek sirf PUT 24/7\")",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "split accounts accounting view - bridge n/a"
-    },
-    {
-      "exp": "exp228c",
-      "title": "— RIDE ACCOUNTS (user: \"sell nahi karna jab tak kheech sakte ho, fir next second",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "ride-variants: module-build precondition"
-    },
-    {
-      "exp": "exp229",
-      "title": "— exp228-FAMILY SEEKHS APPLIED (user: \"jo jo seekha call and put may, bridge ban",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "ride-variants: module-build precondition"
-    },
-    {
-      "exp": "exp230",
-      "title": "— exp228 SEEKHS ka COMPLETE APPLICATION (user: \"ek bar apply bridge if passes\")",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "ride-variants: module-build precondition"
-    },
-    {
-      "exp": "exp231",
-      "title": "— ANDHA LOSS FORENSICS (user: \"har ek loss ka cause nikaalo, ek bhi trade na chh",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "andha loss-cells OI/IV separator - Monday OI batch"
-    },
-    {
-      "exp": "exp232",
-      "title": "— exp231 SEEKH APPLY: TIME-STOP STRUCTURE SWEEP (user: \"nayi seekh se naye exper",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "time-stop structure sweep - tp15ts18 family exp270/271 me closed + BAKE #46"
-    },
-    {
-      "exp": "exp235",
-      "title": "— SELECTION-SEEKH RE-APPLY (post-BAKE#44 base) — NO BRIDGE (user: \"is seekh ko a",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "sizing-family 19x closed -> selection-conditional sizing bridge illegal (anti-selection proven exp222)"
-    },
-    {
-      "exp": "exp236",
-      "title": "— ANDHA WINNER FORENSICS (green mirror of exp231) — NO BRIDGE (user: \"green har ",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "winner forensics - missed-wins nature = losers jaisa PROVEN (common-nature proof)"
-    },
-    {
-      "exp": "exp237",
-      "title": "— GREEN-SEEKH COMPLETE APPLY (exp236 causes ke saare exit-levers) — NO BAKE (RUL",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "green exit-levers rule-4 veto - superseded by bookscore separator BAKE #46"
-    },
-    {
-      "exp": "exp238",
-      "title": "— BAKE-FAIL BRIDGE (rule-4 veto ka trail-route) — BRIDGE DEAD (structural 2-poin",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "cause-closed (trail already profit-gated)",
-      "last_swing": "exp297d ILAAJ swing #11 (exp238 trail-winners-only): bridge-form ENGINE ME PEHLE SE HAI - SmartExit trail_arm_pct gate (line 819): trail sirf tab arm hota hai jab peak >= entry_premium*(1+arm%) = winners-only by construction. Naya surgery redundant -> cause-closed."
-    },
-    {
-      "exp": "exp239",
-      "title": "— FLOOR-TRAIL BRIDGE (2-point-frame ka escape route) — DEAD + BINARY-MECHANISM P",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "precondition: ride/floor engine-module build (naya surgery round) - IV/OI unlock ke baad priority",
-      "last_swing": "exp297d ILAAJ swing #12: base structures (floor-trail / conditional-ride) harness-side the, engine me nahi - aur base hi empirically dead tha (exp239 floor-trail dead; exp240 DST-mirage). Dead base pe time/gap conditioning = koi mechanism nahi, fishing. Cause-closed dono; agar ride/floor kabhi engine-module bane to phir khulega (CIRCLE-PENDING module-build precondition)."
-    },
-    {
-      "exp": "exp240",
-      "title": "— CONDITIONAL-RIDE BRIDGE (gold-seekh apply) — DEAD (DST-units mirage + n=1 same",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "precondition: ride/floor engine-module build (naya surgery round) - IV/OI unlock ke baad priority",
-      "last_swing": "exp297d ILAAJ swing #12: base structures (floor-trail / conditional-ride) harness-side the, engine me nahi - aur base hi empirically dead tha (exp239 floor-trail dead; exp240 DST-mirage). Dead base pe time/gap conditioning = koi mechanism nahi, fishing. Cause-closed dono; agar ride/floor kabhi engine-module bane to phir khulega (CIRCLE-PENDING module-build precondition)."
-    },
-    {
-      "exp": "exp241",
-      "title": "— GREEN-GAP: engine-booked vs andha-unlimited-booked (day+side cell match)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "missed-win cells OI/IV conditioning - Monday"
-    },
-    {
-      "exp": "exp241b",
-      "title": "— MISSED-WIN REASONING LEAK (exp241 ke 10,599 missed winners ke peeche kya hai)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "missed-win = non-trade concept (volume lens zero, reasoning-leak documented) - breadth conditioning on non-trades = no-mechanism"
-    },
-    {
-      "exp": "exp241c",
-      "title": "— EX-ANTE DRIFT FILTER (missed-wins \"bina loss capture\" ki aakhri koshish) — SEP",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "drift separator zero + volume lens zero = dead-feature family; TOD interaction on zero-feature = no-mechanism"
-    },
-    {
-      "exp": "exp241d",
-      "title": "— REVERSE-NATURE of missed-wins (entry-exit fingerprint) — COMMON NATURE = LOSER",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "reverse-nature - naya feature (IV) chahiye - Monday"
-    },
-    {
-      "exp": "exp241e",
-      "title": "— VOLUME LENS (missed-wins vs losers, saare bache features) — ZERO SIGNAL",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "volume lens zero - OI lens Monday"
-    },
-    {
-      "exp": "exp241f",
-      "title": "— ASK THE BARS (201,663 bar-pairs ki direct transition anatomy) — BARS MICRO MEA",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "bars micro-anatomy - bars-friend family BAKE #48 me baked"
-    },
-    {
-      "exp": "exp242",
-      "title": "— BARS-FRIEND (bars ke saath chalo) — PEHLA POSITIVE STANDALONE SIGNAL (fC), par",
-      "status": "BAKED",
-      "next_bridge": "bars-friend positive standalone — integration exp242b fail rules 2/3/4 — bridge: calm-VIX conditional (exp296d pattern)",
-      "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
-      "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
-    },
-    {
-      "exp": "exp242b",
-      "title": "— BARS-FRIEND ENGINE-INTEGRATION (honest bake-bar) — NO BAKE (rules 2/3/4 FAIL),",
-      "status": "BAKED",
-      "next_bridge": "integration fail — same calm-VIX bridge + entry-coverage cap",
-      "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
-      "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
-    },
-    {
-      "exp": "exp243",
-      "title": "— BARS-FRIEND FAILED-RULE BRIDGES — CLOSEST-EVER CANDIDATE, rule-3 dd-floor STRU",
-      "status": "BAKED",
-      "next_bridge": "closest-ever candidate, rule-3 dd-floor structural — calm-VIX bridge candidate #1 priority",
-      "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
-      "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
-    },
-    {
-      "exp": "exp243d",
-      "title": "— DD-FLOOR BRIDGES (NOVIX + ONLYPEAK) — rule-3 PROVEN STRUCTURAL, family FULLY C",
-      "status": "BAKED",
-      "next_bridge": "NOVIX/ONLYPEAK fail — bridge: NOVIX + bp-band conditioning combo (dono proven levers ka JOINT cell)",
-      "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
-      "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
-    },
-    {
-      "exp": "exp244",
-      "title": "— DD-CIRCUIT-BREAKER SWITCH (detect-and-act) — rule-3 cure IMPOSSIBLE, trade-lev",
-      "status": "BAKED",
-      "next_bridge": "dd-circuit-breaker — cure impossible trade-level — bridge: breaker sirf size pe (not block) bounded",
-      "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
-    },
-    {
-      "exp": "exp245",
-      "title": "— RED-SIDE CROSS-MAP (andha losses vs engine losses) — engine-created bleeds car",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "red-side carrier-cell OI conditioning - Monday"
-    },
-    {
-      "exp": "exp246",
-      "title": "— SEEKH-APPLY: PUT_RANGEFLOOR (dip-bottom guard) — REJECT, look-ahead artifact +",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "Monday OI/IV separator bridge MEASURED (swing #19, VIX-proxy conditional): put_rangefloor_vixmin surgery inert, official arms rf20xvix20/25 + rf30xvix25 sab -1,298 (dd -327); 10y rf20-vix25 +15,870.52 = -9,456.50 CATASTROPHIC - high-IV dip-floor apne hi crisis-ride PUT winners kaata = CRISIS-HARVESTER 10th confirm; separator exist karta hai par galat direction me",
-      "last_swing": "exp297d-swing19: VIX-conditional rangefloor measured-dead"
-    },
-    {
-      "exp": "exp247",
-      "title": "— SEEKH-APPLY AUDIT: SANITY gate BUG FIX + ex-ante sanity = CLEANEST-EVER zero-h",
-      "status": "BAKED",
-      "next_bridge": "BAKE #49 (exp247b swing #17): sanity default-ON th=0.02 - old-base density verdict naye base10_b48 pe invert, 5/5 PASS, 10y +1,093.83, curve 2 bases reproduce, monster clean",
-      "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): sanity default-ON th=0.02 - old-base density verdict naye base10_b48 pe invert, 5/5 PASS, "
-    },
-    {
-      "exp": "exp248",
-      "title": "— SANITY th-ladder (density attempt) — loosening REJECT, knife-edge peak @0.02, ",
-      "status": "BAKED",
-      "next_bridge": "BAKE #49 (exp247b swing #17): knife-edge peak @0.02 ab bake - curve dono bases pe same shape (loosening anti-selection mirror #11 cause-understood, value 0.02 plateau [0.02,0.04] me robust)",
-      "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): knife-edge peak @0.02 ab bake - curve dono bases pe same shape (loosening anti-selection m"
-    },
-    {
-      "exp": "exp248b",
-      "title": "— mechanism anatomy: sanity-flip ka cause + bridge-impossibility proof",
-      "status": "BAKED",
-      "next_bridge": "BAKE #49 (exp247b swing #17): bridge-impossibility proof ab irrelevant - density rule-6 naya 5/5 bar ka hissa nahi, SIGMA-GATE z=11.1 pass, monster clean",
-      "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): bridge-impossibility proof ab irrelevant - density rule-6 naya 5/5 bar ka hissa nahi, SIGM"
-    },
-    {
-      "exp": "exp245g",
-      "title": "— GREEN-MIRROR addendum: andha profits jo engine ne miss kiye (user: \"andha ne k",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "green-mirror missed profits OI/IV conditioning - Monday"
-    },
-    {
-      "exp": "exp247b",
-      "title": "TEACH-SECRETS — 2025 session",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "teach-secrets session - n/a"
-    },
-    {
-      "exp": "exp249",
-      "title": "SMC-AUDIT (Instagram \"SIMPLE STRATEGY\": Uptrend→BOS→LiquidityGrab→FVG→Entry) — 2",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
-    },
-    {
-      "exp": "exp250",
-      "title": "FVG-TAXONOMY-AUDIT (@sirpickle_ claims + decision-tree) — 2025 session",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "cause-closed on gate-form; sirf premium-vehicle redesign (IV unlock) possible",
-      "last_swing": "exp297d ILAAJ swing #8 (exp250b FVG high-bp gate, naye base pe): bp05 -1798 / bp06 -894, dd -1005 CATASTROPHIC - U2 cause-warning EMPIRICALLY CONFIRMED (translation-floor + dd-clustering; timing-gate economics nahi badalta). Gate-bridge dead."
-    },
-    {
-      "exp": "exp250b",
-      "title": "CLEAN-TOUCH MODULE (bridge built + baked) — 2025 session",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "clean-touch module bridge built + baked",
-      "last_swing": "exp297c batch-2 U2 cause-check: BAKE #48 adaptive-vixpctl gate-bridge FVG module pe = DEAD-ON-CAUSE. exp250b ka fail-cause timing nahi hai - premium-translation floor hai (+0.15% spot/30min < 0.3% floor) + dd-clustering. VIX gate translation economics nahi badalta. Bridge-form = premium-vehicle change (wider strikes / longer expiry), gate-only bridge fishing hai."
-    },
-    {
-      "exp": "exp251",
-      "title": "REVERSAL-PATTERNS-AUDIT (TOP-10 classic chart patterns) — 2025 session",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "classic patterns - port-screen dead-family (pattern/anatomy 7x non-predictive)"
-    },
-    {
-      "exp": "exp252",
-      "title": "SEEKH-APPLY (exp251 fails ka cause-ka-cause -> learning apply) — 2025 session",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "per-fail bridges later seekh-apply rounds me applied"
-    },
-    {
-      "exp": "exp253",
-      "title": "M15 SMC-SEQUENCE-AUDIT (zenchartism \"Easiest m15 Strategy\", Instagram 6-screens)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "m15 scheme module measured-fail (exp256 spot-WR-mirage 3rd confirm) - low-vol conditioning dead-module pe"
-    },
-    {
-      "exp": "exp254",
-      "title": "ENGINE-vs-M15-SCHEME CROSS-MAP (kaha-kaha engine piche hai) — 2025 session",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "cross-map descriptive - n/a"
-    },
-    {
-      "exp": "exp255",
-      "title": "UNLIMITED-BALANCE PAPER SHOOTOUT (engine vs m15-scheme, same rules) — 2025 sessi",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "unlimited shootout - engine jeeta (descriptive)"
-    },
-    {
-      "exp": "exp256",
-      "title": "M15-RETRACE MODULE (zenchartism scheme IN-ENGINE, premium vehicle) — 2025 sessio",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "m15-retrace premium-anatomy - IV data unlock",
-      "last_swing": "exp297c batch-2 U5 cause-check: m15-retrace module (BAKED, era-robust pre 93.1%/post 94.6%) pe regime-conditioning - conditioning edge ka premise hi weak: module dono eras identical; regime-conditioning sirf era-IMBALANCE wale modules pe kaam karta hai (#47/#48 seekh ka mechanism). Baked module ko chhedna = risk without mechanism."
-    },
-    {
-      "exp": "exp257",
-      "title": "REAL-LIFE Rs100 SHOOTOUT (dono ko Rs100, sab cuts, compounding, 10y) — 2025 sess",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "Rs100 shootout - n/a (descriptive)"
-    },
-    {
-      "exp": "exp258",
-      "title": "m15-MANAGER (VIX-governor) — user-asked \"manager jo kamzoriyan pakde\" — 2025 ses",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "VIX-governor - target m15 module khud dead, governor ka subject hi nahi"
-    },
-    {
-      "exp": "exp259",
-      "title": "ICT/SMC SWEEP→MSS→0.71-FIB AUDIT (5 naye screenshots, \"SIMPLE AND EASY MODEL\") —",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "IV/OI unlock (MS premium-structure pricing, Monday batch)",
-      "last_swing": "exp297d ILAAJ swing #6 (bp-axis, dono directions): bpmin 0.5/0.6/0.7 WORSE (-174..-233), bpmax 0.4/0.5/0.6 flat (-26..-28) - bp MS ke liye separator NAHI; consistent with 297c era-wide decay. 130 tests + EXACT identical."
-    },
-    {
-      "exp": "exp260",
-      "title": "VWAP+EMA SHORT-FLIP AUDIT (Investalogy) — 2025 session",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
-    },
-    {
-      "exp": "exp261",
-      "title": "OTE FIBONACCI AUDIT (5 screenshots, ICT OTE 0.62-0.705) — 2025 session",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
-    },
-    {
-      "exp": "exp262",
-      "title": "CANDLESTICK-PATTERNS AUDIT (9 screenshots: Hammer/Star/Engulfing/Soldiers/Crows)",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "candlestick audit - inverted-signal positive use exp272 me mila (BAKE #46 chain); bache patterns dead-anatomy family"
-    },
-    {
-      "exp": "exp263",
-      "title": "FIB + EMA8 TREND-PULLBACK AUDIT (1 screenshot: bearish setup + long mirror) — 20",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
-    },
-    {
-      "exp": "exp264",
-      "title": "NEGATIVE-FIB-EXTENSION TP-LADDER AUDIT (4 screenshots: risky.traderr targets + f",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "neg-fib TP ladder: ladder structure engine me nahi (MS module hai, ladder nahi) - module-build precondition"
-    },
-    {
-      "exp": "exp265",
-      "title": "MSS-MODULE IN-ENGINE (exp259/264 survivors: sweep→MSS→0.71-fib entry + negative-",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "MSS-module TP-tight/SL-gap premium pricing - Monday OI/IV",
-      "last_swing": "exp297c swing #4 (gen-2 seekh-reuse): adaptive-vixpctl + nofall bridges TESTED - improved (ms_only -2415 -> -28 official; 10y +76 nofall) par insufficient. Dose-response monotone negative (10y -308 pctl25 / -232 +nofall; official -28; isolated -27 no-friend). Monster-lumpy loser 2017-11-03 -259.91 (2 trades, 84% conc, nofall-immune = SL-gap premium-structure loss). exp265 old-base +1097 edge 12 intervening bakes me decay - no separator found. || swing#5 forensics (379 MS trades, run_10y log plumbing): side/gapup/hold separators SAB era-split fail; koi subset dono-era positive nahi; PURE MS PnL -158 vs chunk-delta -308 = aadha loss path-displacement; separators EXHAUSTED on available data."
-    },
-    {
-      "exp": "exp266",
-      "title": "LVN-PULLBACK → HVN-TARGET COMPOSITE SETUP AUDIT (dariusfxtrading reel 4/5: thin-",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
-    },
-    {
-      "exp": "exp267",
-      "title": "TRENDLINE-LIQUIDITY SWEEP → CHoCH → FVG+GOLDEN-ZONE → fib-ext TARGET AUDIT (manh",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
-    },
-    {
-      "exp": "exp268",
-      "title": "LAKH-SHOOTOUT (dono mechanisms ko ₹1,00,000, poora 10y, real-premium environment",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "lakh shootout - engine won (descriptive)"
-    },
-    {
-      "exp": "exp269",
-      "title": "Po3/AMD CANDLE-ANATOMY → NEXT-SESSION BIAS AUDIT (trade_with_israt \"4H POWER OF ",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "Po3/AMD anatomy measured-dead (up-drift mirror + MANIP_HIGH inversion); event-conditional (FOMC-only) bridge = dead-signal conditioning + FOMC subset n~80d overfit-territory (exp248b impossibility logic) + FOMC gate already baked",
-      "last_swing": "exp297d-swing17: Po3/AMD anatomy measured-dead (up-drift mirror + MANIP_HIGH inversion); event-conditional (FOMC-only) bridge = dead-sign"
-    },
-    {
-      "exp": "exp270",
-      "title": "DEEP-TAIL ROOM COMBO (TP x time-stop joint 2D sweep) — seekh-apply round — NO BA",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "tp15ts18 joint sweep fail - chain 271/272/274 BAKE #46 me complete"
-    },
-    {
-      "exp": "exp271",
-      "title": "tp15ts18 FAIL-BRIDGE forensics — BRIDGE IMPOSSIBLE (exp237 seekh 2nd confirm at ",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "no-separator proof - exit-side separator bookscore mila exp272, BAKE #46"
-    },
-    {
-      "exp": "exp273",
-      "title": "VOL-TARGET SIZING (tail-risk sizing seekh apply, try-bake) — REJECTED official v",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "era-conditional sizing = era-split untestable + sizing-family 19x = fishing; vol-target veto documented"
-    },
-    {
-      "exp": "exp278",
-      "title": "SEEKH-CHAKRA LOOP (user order: exp1->277 har seekh apply, fail->cause->learn->ap",
-      "status": "CIRCLE-COMPLETE",
-      "next_bridge": "seekh-chakra meta-loop exp1-277 - zero un-applied seekh"
-    },
-    {
-      "exp": "exp279",
-      "title": "EXTERNAL REPO TEST (user order: 'day - trader - skill' repo experiment-only, 10y",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "day-trader-skill bache members - pelosi House-parse (network 200-OK, user-signal) + alerts"
-    },
-    {
-      "exp": "exp279b",
-      "title": "FULL TEAM-PIPELINE TEST (user challenge: 'trader skill ki full potential use kar",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "sim-odds/pipeline family closed (exp279b/c: VIX-poison 6th+7th member)"
-    },
-    {
-      "exp": "exp279c",
-      "title": "INVERSE TIMEMACHINE TEST (user order: 'he says win -> it loses -> hum ulta le, j",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "inverse-timemachine OI/IV conditioning - Monday"
-    },
-    {
-      "exp": "exp283",
-      "title": "DEAD-AREA PUT INSURANCE AUDIT (user idea: 'jahan engine ko pata hai loss hoga hi",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "dead-area insurance - exp284 measured: engine puts wahan already kaam le rahi, avoidance-signal crash-predictor nahi"
-    },
-    {
-      "exp": "exp285",
-      "title": "- GIRI FORENSIC (user: jaha market giri hai 10y every minute, humne put nahi lag",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "giri-forensic hidden axes - OI axis Monday"
-    },
-    {
-      "exp": "exp286",
-      "title": "- HIDDEN AXES SCAN (user: aisa koi secret jo chupa hai jo humara system strategy",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "hidden-axes scan - OI/pelosi/IV-rolls"
-    },
-    {
-      "exp": "exp287",
-      "title": "- OVERNIGHT LEG / \"chit bhi apni paat bhi apni\" (user: drift raat ko milta hai j",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "overnight drift - overnight 5m data NA (PENDING-EXTERNAL data)"
-    },
-    {
-      "exp": "exp288",
-      "title": "- NIGHT SESSION (user: raat bhar trade chalta rahe + subah first micro-second se",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "night session - overnight SPY 5m data sandbox me nahi"
-    },
-    {
-      "exp": "exp289",
-      "title": "- REVERSE-PSYCHOLOGY PUT (user: 'reverse laychology se put concept try maro', ni",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "reverse-psychology put spot-signal dead (own round) + bp-band joint = dead-signal conditioning (exp291c family map: spot-level arms sab dead ya hindsight); inverse-nature n=power-zero (exp279c)",
-      "last_swing": "exp297d-swing18: reverse-psychology put spot-signal dead (own round) + bp-band joint = dead-signal conditioning (exp291c family map: spot"
-    },
-    {
-      "exp": "exp290",
-      "title": "- CALL MIRROR (user: 'jaise put ke liye dekha shuru se, ab call ki jagah dekho')",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "call mirror dead (own round) + joint-cell same dead-family conditioning (exp291c map)",
-      "last_swing": "exp297d-swing18: call mirror dead (own round) + joint-cell same dead-family conditioning (exp291c map)"
-    },
-    {
-      "exp": "exp291",
-      "title": "- NO-LOW SURGERY (user: exp289/290 seekh se engine improve karo)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "VIX-conditioned joint cell MEASURED (swing #18): put_nolow_vixmax surgery inert default, official arms vix16 -619.35 / vix20 -891.56 / vix24 -891.56 SAB WORSE - arrival-time-unpredictable seekh regime-independent, calm-VIX me bhi no-NL puts me TP winners, exit value-destroy har regime me",
-      "last_swing": "exp297d-swing18: VIX-conditioned joint cell MEASURED (swing #18): put_nolow_vixmax surgery inert default, official arms vix16 -619.35 / v"
-    },
-    {
-      "exp": "exp291b",
-      "title": "- NO-LOW BRIDGE-2 (user: exp291 se improve nikal sakta hai?)",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "no-low bridge-2 khud dead (exp291b) + VIX-joint family swing #18 me measured-dead (exp291 cells) - family closed",
-      "last_swing": "exp297d-swing18: no-low bridge-2 khud dead (exp291b) + VIX-joint family swing #18 me measured-dead (exp291 cells) - family closed"
-    },
-    {
-      "exp": "exp291c",
-      "title": "- ENTRY-CONTEXT CORNER (user: deep seekh se improvement?)",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "entry-context 2/2 dead measured; bacha sirf OI-conditioning = Monday OI unlock",
-      "last_swing": "exp297d-swing18: entry-context 2/2 dead measured; bacha sirf OI-conditioning = Monday OI unlock"
-    },
-    {
-      "exp": "exp293",
-      "title": "— NEWS-AXIS v0: FOMC decision-day screen (team-member 'news' ka pehla tested roo",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "FOMC decision-day 5/5 dead - unscheduled news axis = no data (PENDING-EXTERNAL)",
-      "last_swing": "exp297b: FOMC intraday-window block REJECT (-3896, engine FOMC-window trades goldmine, monster-lumpy top1 44.9%); boost bhi fragility-fail; unlock = OI/IV data-axis"
-    },
-    {
-      "exp": "exp294",
-      "title": "— PELOSI-AXIS v0: PTR disclosure-day screen (team-member 'pelosi' ka pehla teste",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "pelosi House-parse - network 200-OK confirmed, ~13k PDFs quota-heavy, user-signal gate"
-    },
-    {
-      "exp": "exp295",
-      "title": "— SEEKH-APPLY: breadth tz-fix test on baked pocket_block (#35)  [2026-12-06]",
-      "status": "PENDING-EXTERNAL",
-      "next_bridge": "breadth tz-fix - live causal breadth FEED chahiye (live-data unlock)"
-    },
-    {
-      "exp": "exp297e",
-      "title": "10-YEAR ZOOM-OUT GRAPH (user order: graph dekho, har tinka se improve) - monthly/side/chunk anatomy + May-PUT throttle cell",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "zoom-out tinkas measured: May-PUT block 10y -519.67 worse (paper +1,168 path me kha gaya, exp245g seekh 4th confirm); Sep era-fail paper-level; 2017 = calm-VIX family closed; concentration = tail-DNA (BAKE #49 wahi cure); graph ka improvement-vector tail-protection hai jo #49 me already baked",
-      "last_swing": "exp297e: 10y curve render + 4,322t trade anatomy + 1 bounded cell measured"
-    },
-    {
-      "exp": "exp297f",
-      "title": "DISPLACEMENT-MINING (user order: path-effects har kona pakdo) - #49 full-120 ledger + May-block-only ledger + equity->sizing mechanism PROVEN",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "path-effect = equity->sizing echo on SAME trades (added=0 everywhere; 4 hooks in risk.py: affordability, risk-cap, dd-mult, streak). Identity EXACT: #49 +1,093.83 + mayblock -519.67 = +574.16. May-block vs pre-#49 base actually +574.16 BETTER - #49 already harvested that bleed, second gate redundant. Echo sign unpredictable ex-ante -> only measurable, not harvestable. PAPER-FORENSIC != ENGINE-NET 5th confirm.",
-      "last_swing": "exp297f: 2 ledgers + mechanism proof + chunk71 multiset edge-case resolved"
-    },
-    {
-      "exp": "exp297g",
-      "title": "ILAAJ TWO WHEELS on exp297f displacement -> BAKE #50 (al_hot: after-loss 1.75x on VIX>=30 near-peak days) - 5/5 GATE PASS",
-      "status": "BAKED",
-      "next_bridge": "BAKED - cause-chain: echo amplifier = after_loss_mult 1.5 -> dose peak 1.75 -> EXACT-break -> VIX>=30 gate -> era-post drag -> dd-from-peak 0.5pct rebound-gate. 10y +211.45, era dono-better, dd better, EXACT identical",
-      "last_swing": "exp297g: 2 wheels, 6 cause-turns, 3 bridges, BAKE #50"
-    },
-    {
-      "exp": "exp297h",
-      "title": "ILAAJ TWO WHEELS SWEEP on near-miss bakes (user order: jinka ek bhi rule pass hua sab pe) - mb50 overlap recheck + exp197b inverse TP-wider",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "A) May-block on BAKE#50 baseline: 10y +25,026.45 = -512.02 WORSE (post -670; sizing-echo cause 3rd confirm) - overlap family triple-closed. B) exp197b INVERSE tp25/tp35@VIX30: official EXACT but 10y +23,740.37 = -1,798.10 WORSE (pre -1,585, COVID high-VIX winners round-trip into breach) - high-IV exit-axis dono direction 4x dead (tp15 tight / tp25 tp35 wide / nolow-vix x3). C) exp291 call-nolow = same dead exit-family, fishing-reject. D) exp238 trail / exp273 vol-target / exp266 darius / exp246-162 fear-block = structural/OI-IV data-gated PENDING-EXTERNAL. Zero new in-engine handles.",
-      "last_swing": "exp297h: 2 actionable cells measured-dead, 4 cells re-confirmed gated"
-    },
-    {
-      "exp": "exp297i",
-      "title": "ILAAJ CIRCLE turn-2/3 on exp297h dead cells: put_may_sz echo-soften bridge (block->soften) + calm-VIX gate - May axis 7-arm exhaustive",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "May-axis proof-complete (7 arms): block-on-#50 -512.02 / half-size -466.86 / min-size -921.54 / half+calmvix20 -557.81 / half+calmvix25 -601.38 (sab EXACT-safe, sab worse). ROOT CAUSE (wheel-1 turn-3): May-bleed purane baseline ka artifact tha - #49+#50 ne pool shift kar diya, post-era May-PUTs ab winners hain; era-separator calm/hot-VIX bhi nahi (post winners calm-VIX pe hi). Month-axis baseline-relative artifact seekh. Axis sirf future bake ke baad recheck hoga. Cell-B (high-IV exit) next-bridge = SmartExit be-lock surgery (engine-side, cause 4x-family dead predict karta hai) - BRIDGE-PENDING module precondition.",
-      "last_swing": "exp297i: put_may_sz surgery + vixmax gate added (inert), 5 naye 10y arms, May-axis closed, B be-lock bridge-pending"
-    },
-    {
-      "exp": "exp297j",
-      "title": "ILAAJ re-roll: Cell-B be-lock bridge EXECUTED (SmartExit surgery live) + wheel-1 root-cause - exit-stack already preempts; round-trip-into-breach = old-baseline artifact",
-      "status": "CLOSED-WITH-PROOF",
-      "next_bridge": "be_lock surgery LIVE-proof: trig -50 probe changed official massively (102t +2,895 / 48pct) => code path works; trig 2.0 = ZERO firings across 10y (belv30/belv30t1/belv30t3/belv10/v20/v25 all baseline-identical +25,538.47) => no trade ever peaks +2pct then dips below entry - exit stack (TP/time-stop/deep-stop) already achieves be-lock naturally. ROOT CAUSE: round-trip-into-breach (exp173/197b era) = old-baseline artifact like May-bleed; #33/#49/#50 bakes cured it structurally. Cell-B closed WITH positive proof; be_lock OV stays inert in repo for future re-check after baseline shifts.",
-      "last_swing": "exp297j: engine surgery executed + live-proof + 6 no-op arms + probe proof"
-    }
-  ],
-  "counts": {
-    "total_no_bake_rounds": 140,
-    "baked_this_chakra": 5
+ "_rule": "SETU CHAKRA NO-EXIT (AGENTS.md section 7): koi round closed nahi — PENDING / PENDING-EXTERNAL / BAKED. Har fail ka agla bridge-idea cause-driven.",
+ "updated": "2026-12-08",
+ "bakes_total": 48,
+ "bakes_active": 47,
+ "rounds": [
+  {
+   "exp": "exp143",
+   "title": "AUDIT-EXTENSION (user challenge \"har page/figure?\" — honest re-verify)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "audit-extension round - koi bake-candidate nahi tha (context-only)"
   },
-  "last_swing": "exp297g ILAAJ TWO WHEELS -> BAKE #50 (al_hot VIX>=30 dd-gated after-loss boost)"
+  {
+   "exp": "exp150",
+   "title": "— VIDEO BATCH ROUND: 9 videos, 1 genuinely-new scan (EMT), ZERO bakes",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "EMT scan - naya video content-wait"
+  },
+  {
+   "exp": "exp151",
+   "title": "— VIDEO BATCH 2: 11 videos, SAB closed families — ZERO scans, ZERO bakes",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "video batch 2 - sab closed families; naya variant = content-wait"
+  },
+  {
+   "exp": "exp152",
+   "title": "— VIDEO: \"How To Trade PROP FIRMS and EASILY Get PAID\" (tokennq, 16:51) — REFERE",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "prop-firm payout non-signal content - naya content-wait"
+  },
+  {
+   "exp": "exp153",
+   "title": "— CHANNEL AUDIT: @nq_cam (NQ futures SMC/ICT channel, 79 videos) — 30/79 full tr",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "nq_cam bache 49 transcripts - content-wait"
+  },
+  {
+   "exp": "exp154",
+   "title": "— JASON GRAYSTONE CHANNEL AUDIT (user-provided transcript dataset, 1098 videos) ",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "graystone 1098 videos subset - content-wait"
+  },
+  {
+   "exp": "exp155",
+   "title": "— 5-CHANNEL AUDIT (user dataset #2, 2218 items / 1909 full transcripts, 15.5MB) ",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "5-channel 1909 transcripts - per-channel content-wait"
+  },
+  {
+   "exp": "exp156",
+   "title": "— Neeraj Joshi audit + 10-YEAR CHUNK AUDIT (round-close: exp156)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "audit round - findings downstream bakes me lag chuke"
+  },
+  {
+   "exp": "exp157",
+   "title": "— 10y chunk audit FAST re-run (120 chunks, ~4.5 min) + path bug fix (round-close",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "infra fast-rerun + path bug fix - n/a"
+  },
+  {
+   "exp": "exp158",
+   "title": "— Neeraj Joshi BOOK-RULE FULL READ (ek tinka nahi chhorna) + 2 clean scans (roun",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "Neeraj Joshi bache tinkas - content-wait (jo mile wo exp167 me test hue)"
+  },
+  {
+   "exp": "exp159",
+   "title": "— 2022+ ERA SUB-AUDIT (stack-minus-one) + FAST AUDIT THUMB RULE (round-close: ex",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "era sub-audit infra - n/a"
+  },
+  {
+   "exp": "exp160",
+   "title": "— 111 \"BILLIONAIRE BOTS\" LIST AUDIT (round-close: exp160)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "bot-list audit - vague bots n/a; concrete 3-4 ka screen ho chuka"
+  },
+  {
+   "exp": "exp161",
+   "title": "— 111 \"billionaire bots\" strategies WEB-VERIFIED audit (round-close)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "web-verified bot strategies - concrete screened, bache vague = in-engine NA"
+  },
+  {
+   "exp": "exp162",
+   "title": "— \"billionaire arsenal dump\" full study + RSI-extreme gate scan (round-close)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "RSI-extreme high-IV conditional = high-IV ENTRY-BLOCK family - fear-block (exp220 -4,030) + VIX-put-block (exp215 -1,298) + rangefloor-vix (swing #19 -9,456) teeno catastrophic measured; high-IV entry-block = crisis-harvester 11th confirm by family proof - cause-closed no surgery",
+   "last_swing": "exp297d-swing19: RSI-extreme high-IV conditional = high-IV ENTRY-BLOCK family - fear-block (exp220 -4,030) + VIX-put-block (exp215 -1,298"
+  },
+  {
+   "exp": "exp163",
+   "title": "— FULL 10-YEAR leave-one-out of ALL baked experiments (round-close)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "LOO audit - sab baked layers non-redundant proven"
+  },
+  {
+   "exp": "exp164",
+   "title": "— 10Y CANDLE-NATURE STUDY (reverse cause-effect catalogue) (round-close)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "candle-nature catalogue - candle-anatomy family ab 7x proven non-predictive (exp184 6x + exp269 measured)"
+  },
+  {
+   "exp": "exp165",
+   "title": "— 2ND-ORDER NATURE STUDY (combos) + scan165 tag-scan (round-close)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "combo-space sweep harness-side; engine-cell form module-build precondition"
+  },
+  {
+   "exp": "exp166",
+   "title": "— gap_dn × compress CONDITIONAL block screen test (round-close)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "compress-definition variant (ATR vs range) harness-study; in-engine cell = module-build precondition"
+  },
+  {
+   "exp": "exp167",
+   "title": "— 3 naye books (1202 videos) se 2 naye tinkas: NR7-squeeze + trailing-exit (roun",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "NR7 entry-gate module-build precondition"
+  },
+  {
+   "exp": "exp168",
+   "title": "— Book #12 Theta Gainers (option-selling) — TOD filter test (round-close)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "TOD era-split bridge harness-side structure; module-build precondition"
+  },
+  {
+   "exp": "exp169",
+   "title": "— REPO TRY (5 GitHub repos, book-rule) — Kelly + circuit-breaker screens (round-",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Kelly-cap = sizing-family 19x -> illegal bridge-form (boost catastrophic proven exp222 B2)"
+  },
+  {
+   "exp": "exp170",
+   "title": "— REPO TRY round 2: freqtrade + Vibe-Trading + nofx (round-close)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "freqtrade protections sweep-complete: StoplossGuard LOSS-COOL noise-tested (+0.27), ANY-COOL-2 EXACT no-op, MaxDrawdown ~ dd-pause family (exp245g asymptote), LowProfitPairs N/A single-instrument; Vibe-Trading/nofx LLM-ops N/A - koi bacha mechanism nahi",
+   "last_swing": "exp297d-swing17: freqtrade protections sweep-complete: StoplossGuard LOSS-COOL noise-tested (+0.27), ANY-COOL-2 EXACT no-op, MaxDrawdown "
+  },
+  {
+   "exp": "exp171",
+   "title": "— REPO TRY round 3: 9 famous AI-trading repos (round-close)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "9 AI repos LLM/RL N/A; data-axis conversion pattern day-trader-skill exp279 me tested (10/11 dead)"
+  },
+  {
+   "exp": "exp172",
+   "title": "— MICRO-CURL LOSS HUNTER: 10y ka god's-eye loss study (round-close)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "loss-cells regime-conditional gates - OI/IV separator Monday (exp231 family)"
+  },
+  {
+   "exp": "exp173",
+   "title": "— BLEED-KILLER: 97% ema_breach bleed pe direct attack (round-close)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "bleed-killer circle exp174 me root-cause-ka-root-cause se BAKE #33 (ENTRY-WATER toxic-combo gate) me complete hua tha - pending tag stale tha; exit-side dheema=zeher + bleed=exit-reason-not-cause seekhs exp174 fix me live",
+   "last_swing": "exp297d-swing17: bleed-killer circle exp174 me root-cause-ka-root-cause se BAKE #33 (ENTRY-WATER toxic-combo gate) me complete hua tha - "
+  },
+  {
+   "exp": "exp175",
+   "title": "— ROOT-CAUSE AUDIT: recent fails ko FIXED RULE #10 se guzara (round-close)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "root-cause audit - n/a"
+  },
+  {
+   "exp": "exp176",
+   "title": "— CAUSE IMPROVE-2: ROOT-CAUSE seekh ka direct application (round-close)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "cause improve-2 - n/a"
+  },
+  {
+   "exp": "exp178",
+   "title": "— RETRO AUDIT (Rule #10 root-cause + Rule #11 seekh-apply, purani chat exp1-156)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "retro audit exp1-156 - zero un-applied seekh"
+  },
+  {
+   "exp": "exp180",
+   "title": "— FULL-PARTITION AUDIT (4 parts, Part A learning + Part B fail-root-cause, ek ru",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "full-partition audit - n/a"
+  },
+  {
+   "exp": "exp181",
+   "title": "— LEARNING-APPLY (user rule: Part A ki HAR seekh apply, pass -> bake)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "11/11 apply-candidates tested; aaj ke GURU-SETU inventory ne per-seekh status bhi dedup-kar diya"
+  },
+  {
+   "exp": "exp182",
+   "title": "— ROOT-OF-ROOT AUDIT (cause ka cause... core tak, kuch bhi na bache)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "root-of-root audit - core tak, kuch nahi bacha"
+  },
+  {
+   "exp": "exp183",
+   "title": "— LINE-DRIVER STUDY (line ka behavior kaun control karta hai)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "line-break ex-ante proxy = prev-day H/L levels - engine pd-break/gap gates baked pehle se"
+  },
+  {
+   "exp": "exp184",
+   "title": "— BUTTON-MAP (controllers ke dimaag ke buttons)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "button-map - data-axis conversions exp188 me hue; bache NA"
+  },
+  {
+   "exp": "exp185",
+   "title": "— BUTTON-EYE (button ke saath ho jaana — hum = market)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "descriptive (button-eye) - n/a"
+  },
+  {
+   "exp": "exp186",
+   "title": "— CONTROLLER-ALIGN (button kiske haath me + us par respond)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "descriptive (controller-align) - n/a"
+  },
+  {
+   "exp": "exp187",
+   "title": "— DOT-MAP (har external factor ka button, ek ek tinka, har dot juda)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "NA-buttons data-unlock list - overnight/pelosi/IV-rolls pending (OI done exp292)",
+   "last_swing": "exp297b-batch: DXY/OIL measured-closed at noise level (exp218 probe); data-NA buttons ab sirf OI/IV/sentiment/overnight pending"
+  },
+  {
+   "exp": "exp188",
+   "title": "— DATA-UNLOCK (external buttons ka data mil gaya, look-ahead trap pakda gaya)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "data-unlock + look-ahead trap documented; DXY/OIL dono exp218 me closed"
+  },
+  {
+   "exp": "exp190",
+   "title": "— BHUKAR-HATANE KA ROUND (har fail ka cause-ka-cause + improvement attempt)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "per-fail bridge-ideas registry + later rounds me dissolve"
+  },
+  {
+   "exp": "exp197",
+   "title": "— IV-CRUSH CONTEXT (DoltHub unlock) — NO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "IV-conditional lever family ab 2/2 MEASURED-DEAD (swing #19): rangefloor-vixmin 10y -9,456 catastrophic + TP15-vixmin 10y -1,571/-1,752 worse; IV conditioning exit/entry dono side pe crisis-harvester mirror - koi bacha IV-lever nahi (real OI axis alag, exp291c/231 me wait)",
+   "last_swing": "exp297d-swing19: IV-conditional lever family ab 2/2 MEASURED-DEAD (swing #19): rangefloor-vixmin 10y -9,456 catastrophic + TP15-vixmin 10"
+  },
+  {
+   "exp": "exp197b",
+   "title": "— IV-CRUSH SIZING (cause→improvement conversion attempt) — NO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "VIX-conditional TP15 MEASURED (swing #19): tp15_vixmin surgery inert, official no-op (bs<=1 bridge pehle se TP15), 10y vix12 -1,570.98 / vix20=vix25 -1,752.46 SAB WORSE - high-IV winners ko TP15 = round-trip into ema_breach (exp173 immediate-water confirm); mechanism verified (vix12 != vix20)",
+   "last_swing": "exp297d-swing19: VIX-conditional TP15 MEASURED (swing #19): tp15_vixmin surgery inert, official no-op (bs<=1 bridge pehle se TP15), 10y v"
+  },
+  {
+   "exp": "exp198",
+   "title": "— BOOK PAGE-LEVEL READER (user order: har book har page, kuch nahi chhorna)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "book page-reader coverage round - n/a"
+  },
+  {
+   "exp": "exp199",
+   "title": "— SCANNED-PAGE OCR — COMPLETE COVERAGE",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "OCR coverage round - n/a"
+  },
+  {
+   "exp": "exp200",
+   "title": "— VISION ROUND (diagrams/images) — COMPLETE 22/22",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "vision round 22/22 complete - n/a"
+  },
+  {
+   "exp": "exp200b",
+   "title": "— FULL PAGE-LEARNINGS PDF (user order: har page + har diagram ek PDF me, kuch sk",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "PDF compile round - n/a"
+  },
+  {
+   "exp": "exp201",
+   "title": "— PDF APPLY P1 (PDF page 1-50: aziz + candle_bible + Gujral charts + darvas star",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "aziz+candle_bible measured fails - indicator-level rules cause; candle-bible = anatomy family 7x dead"
+  },
+  {
+   "exp": "exp202",
+   "title": "— PDF APPLY P2 (PDF page 51-100: darvas rest + grimes + market_wizards start) — ",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "darvas = box-break family member (triangles/P&F/swing-index/price-channel) jo exp202 round me khud dead-prove hua - family-closed, port-screen ka koi bacha tinka nahi",
+   "last_swing": "exp297d-swing17: darvas = box-break family member (triangles/P&F/swing-index/price-channel) jo exp202 round me khud dead-prove hua - fami"
+  },
+  {
+   "exp": "exp203",
+   "title": "— PDF APPLY P3 (PDF page 101-150: grimes tail + kaufman p13-500) — NO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "grimes tail-context - day-type/tod + trend gates baked pehle se"
+  },
+  {
+   "exp": "exp204",
+   "title": "— PDF APPLY P4 (PDF page 151-200: kaufman p510-1080) — NO BAKE",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "kaufman adaptive-lookback - module-build precondition"
+  },
+  {
+   "exp": "exp205",
+   "title": "— PDF APPLY P5 (PDF page 201-250: kaufman tail + logical_trader/Fisher + market_",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Fisher ACD dono ORB windows measured-dead + \"never trades opening\" engine structurally follow karta hai; Howard Marks pendulum = sentiment-extreme family = FNG gates exp220 me closed (fear-block -4,030 catastrophic, greed-block no-op)",
+   "last_swing": "exp297d-swing17: Fisher ACD dono ORB windows measured-dead + \"never trades opening\" engine structurally follow karta hai; Howard Marks pe"
+  },
+  {
+   "exp": "exp206",
+   "title": "— PDF APPLY P6 (PDF page 251-300: minervini_champion + oneil CANSLIM + pivot_bos",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "trend-gating engine me 3 layers pe live (entry trend_adx_min=20 + trend_require_macd, risk ADX lo/hi mults, smart_exit trend_adx_min); minervini/oneil residual = multi-day trend dot-map family rejected + wick-anatomy 6x dead",
+   "last_swing": "exp297d-swing17: trend-gating engine me 3 layers pe live (entry trend_adx_min=20 + trend_require_macd, risk ADX lo/hi mults, smart_exit t"
+  },
+  {
+   "exp": "exp207",
+   "title": "— PDF APPLY P7 (PDF page 301-350: pivot_boss rest + price_action + random_walk) ",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "HVN/LVN level-distance - module-build precondition (exp266 LVN fail measured)"
+  },
+  {
+   "exp": "exp208",
+   "title": "— PDF APPLY P8 (PDF pages 351-400: random_walk-tail + stock_investing_individual",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "random_walk/stock-investing re-read sweep - content-wait"
+  },
+  {
+   "exp": "exp209",
+   "title": "— PDF APPLY P9 (PDF pages 401-450: stock_market_genius-tail + stock_market_wizar",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "stock_market_genius tail re-read sweep - content-wait"
+  },
+  {
+   "exp": "exp210",
+   "title": "— PDF APPLY P10 FINAL (PDF pages 451-494: trading_in_the_zone-tail + super_trade",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "trading-in-zone psychology non-quantifiable - emo-gates baked; discipline-map NA"
+  },
+  {
+   "exp": "exp211",
+   "title": "— BRIDGE FEASIBILITY PROBE (PDF-apply fails ka cause-ka-cause test)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "bridge-feasibility probe - bookscore bridge nikla, BAKE #38 me convert"
+  },
+  {
+   "exp": "exp212",
+   "title": "— OFFICIAL WORKER SCREEN of bookscore bridge (exp211) — BAKE-BAR STAGE 1-4 DONE",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "bookscore screen - BAKE #38 me convert ho gaya"
+  },
+  {
+   "exp": "exp213",
+   "title": "— BRIDGE PROBE #2 (GAP #1): pre-books weak signals composite — NO BRIDGE",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "pre-books composite + IV/OI conditioning - Monday OI/IV unlock"
+  },
+  {
+   "exp": "exp214",
+   "title": "— VIX-CONTEXT PROBE (GAP #2): FRED VIXCLS unlock — BRIDGE EXISTS (sabse bada nat",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed (VIX-chg = VIX_SPIKE, designed-edge)",
+   "last_swing": "exp297d ILAAJ swing #10 (exp214 VIX-chg conditional): bridge-form ALREADY EXISTS in engine = VIX_SPIKE (prev-day +3pt chg gate) - aur uska block poora decision-tree me 9x empirically dead (swing#9 -1298, exp215/216/221/220). Naya surgery redundant - cause-closed."
+  },
+  {
+   "exp": "exp215",
+   "title": "— VIX-BLOCK WORKER SCREEN — **NO BAKE, REJECTED** (24th raw≠stack confirm, naya ",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed: VIX-spike signal = designed profit (exp215/216/216/221 tree ab poora empirical)",
+   "last_swing": "exp297d ILAAJ swing #9 (exp215 vix-block PUT-side, naye base pe): vixput_on = -1298, dd -327 WORSE - CRISIS-HARVESTER 9th confirm (spike-day puts = engine gold, block = anti-selection). Side-conditional bridge dead."
+  },
+  {
+   "exp": "exp216",
+   "title": "— SEEKH-APPLY: instrument-direction check (exp215 ki nayi rule ka application) —",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "inverse-signals ka in-engine test era-complete (exp269/270/272 chain)"
+  },
+  {
+   "exp": "exp218",
+   "title": "— DXY + OIL UNLOCK (exp187 ke 2 data-NA buttons) — NO BRIDGE, dono CLOSED",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "DXY+OIL unlock - dono NO BRIDGE measured-closed linear level",
+   "last_swing": "exp297b-batch: cause-check - exp218 ka probe terciles+spikes (41k entries) me DXY ALL buckets flat = button engine-PnL ko move hi nahi karta; 2-day-streak = same noise re-test (fishing, cause-driven nahi). Bridge needs NEW factor data ya engine-DNA change. PENDING-EXTERNAL."
+  },
+  {
+   "exp": "exp219",
+   "title": "— ALL-GAPS BRIDGE ROUND (user order \"ye sab pe bridge laga ke try if improves\"):",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "watchlist batch-10y exp279 me ho chuka (7/7 no-bridge, designed-edge zones covered ~122%)"
+  },
+  {
+   "exp": "exp220",
+   "title": "— SENTIMENT UNLOCK (aakhri data-NA gap, exp187 ke 3rd button): CNN Fear&Greed fe",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed: sizing-family 19x + sentiment-weak (exp194) se naya bridge-form illegal; data-axis case complete",
+   "last_swing": "exp297d ILAAJ swing #7 (F&G extreme day-gate, prev-day causal): fear-block(<=20/25) = -4030 CATASTROPHIC (crisis-harvester 8th confirm - fear days = puts gold); greed-block(>=75/80) = EXACT no-op (0 official cells). Sentiment axis dead 2nd-gen confirm (exp194 ke baad)."
+  },
+  {
+   "exp": "exp221",
+   "title": "— SEEKH-APPLY BAKE-AUDIT (exp219/220 round ki seekh → 34 active bakes pe lens): ",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "bake-audit round - n/a"
+  },
+  {
+   "exp": "exp223",
+   "title": "— RSI-LO PART A/B: CAUSE-KA-CAUSE + SEPARATOR BRIDGE (B6)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "RSI-LO fail-cells IV-conditioned retry - Monday IV unlock"
+  },
+  {
+   "exp": "exp227",
+   "title": "— DECAY-SCAN LENS (blind-spot META-BRIDGE)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "insurance switches user-ratified ON = equivalent-baked"
+  },
+  {
+   "exp": "exp228",
+   "title": "— ANDHA-DHUN MAP (user question: \"10y me profit kaha miss kiya / losses kaha ide",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "andha-dhun map descriptive - applied in 229/230"
+  },
+  {
+   "exp": "exp228b",
+   "title": "— ANDHA SPLIT ACCOUNTS (user: \"ek account sirf CALL 24/7, ek sirf PUT 24/7\")",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "split accounts accounting view - bridge n/a"
+  },
+  {
+   "exp": "exp228c",
+   "title": "— RIDE ACCOUNTS (user: \"sell nahi karna jab tak kheech sakte ho, fir next second",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "ride-variants: module-build precondition"
+  },
+  {
+   "exp": "exp229",
+   "title": "— exp228-FAMILY SEEKHS APPLIED (user: \"jo jo seekha call and put may, bridge ban",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "ride-variants: module-build precondition"
+  },
+  {
+   "exp": "exp230",
+   "title": "— exp228 SEEKHS ka COMPLETE APPLICATION (user: \"ek bar apply bridge if passes\")",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "ride-variants: module-build precondition"
+  },
+  {
+   "exp": "exp231",
+   "title": "— ANDHA LOSS FORENSICS (user: \"har ek loss ka cause nikaalo, ek bhi trade na chh",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "andha loss-cells OI/IV separator - Monday OI batch"
+  },
+  {
+   "exp": "exp232",
+   "title": "— exp231 SEEKH APPLY: TIME-STOP STRUCTURE SWEEP (user: \"nayi seekh se naye exper",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "time-stop structure sweep - tp15ts18 family exp270/271 me closed + BAKE #46"
+  },
+  {
+   "exp": "exp235",
+   "title": "— SELECTION-SEEKH RE-APPLY (post-BAKE#44 base) — NO BRIDGE (user: \"is seekh ko a",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "sizing-family 19x closed -> selection-conditional sizing bridge illegal (anti-selection proven exp222)"
+  },
+  {
+   "exp": "exp236",
+   "title": "— ANDHA WINNER FORENSICS (green mirror of exp231) — NO BRIDGE (user: \"green har ",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "winner forensics - missed-wins nature = losers jaisa PROVEN (common-nature proof)"
+  },
+  {
+   "exp": "exp237",
+   "title": "— GREEN-SEEKH COMPLETE APPLY (exp236 causes ke saare exit-levers) — NO BAKE (RUL",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "green exit-levers rule-4 veto - superseded by bookscore separator BAKE #46"
+  },
+  {
+   "exp": "exp238",
+   "title": "— BAKE-FAIL BRIDGE (rule-4 veto ka trail-route) — BRIDGE DEAD (structural 2-poin",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed (trail already profit-gated)",
+   "last_swing": "exp297d ILAAJ swing #11 (exp238 trail-winners-only): bridge-form ENGINE ME PEHLE SE HAI - SmartExit trail_arm_pct gate (line 819): trail sirf tab arm hota hai jab peak >= entry_premium*(1+arm%) = winners-only by construction. Naya surgery redundant -> cause-closed."
+  },
+  {
+   "exp": "exp239",
+   "title": "— FLOOR-TRAIL BRIDGE (2-point-frame ka escape route) — DEAD + BINARY-MECHANISM P",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "precondition: ride/floor engine-module build (naya surgery round) - IV/OI unlock ke baad priority",
+   "last_swing": "exp297d ILAAJ swing #12: base structures (floor-trail / conditional-ride) harness-side the, engine me nahi - aur base hi empirically dead tha (exp239 floor-trail dead; exp240 DST-mirage). Dead base pe time/gap conditioning = koi mechanism nahi, fishing. Cause-closed dono; agar ride/floor kabhi engine-module bane to phir khulega (CIRCLE-PENDING module-build precondition)."
+  },
+  {
+   "exp": "exp240",
+   "title": "— CONDITIONAL-RIDE BRIDGE (gold-seekh apply) — DEAD (DST-units mirage + n=1 same",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "precondition: ride/floor engine-module build (naya surgery round) - IV/OI unlock ke baad priority",
+   "last_swing": "exp297d ILAAJ swing #12: base structures (floor-trail / conditional-ride) harness-side the, engine me nahi - aur base hi empirically dead tha (exp239 floor-trail dead; exp240 DST-mirage). Dead base pe time/gap conditioning = koi mechanism nahi, fishing. Cause-closed dono; agar ride/floor kabhi engine-module bane to phir khulega (CIRCLE-PENDING module-build precondition)."
+  },
+  {
+   "exp": "exp241",
+   "title": "— GREEN-GAP: engine-booked vs andha-unlimited-booked (day+side cell match)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "missed-win cells OI/IV conditioning - Monday"
+  },
+  {
+   "exp": "exp241b",
+   "title": "— MISSED-WIN REASONING LEAK (exp241 ke 10,599 missed winners ke peeche kya hai)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "missed-win = non-trade concept (volume lens zero, reasoning-leak documented) - breadth conditioning on non-trades = no-mechanism"
+  },
+  {
+   "exp": "exp241c",
+   "title": "— EX-ANTE DRIFT FILTER (missed-wins \"bina loss capture\" ki aakhri koshish) — SEP",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "drift separator zero + volume lens zero = dead-feature family; TOD interaction on zero-feature = no-mechanism"
+  },
+  {
+   "exp": "exp241d",
+   "title": "— REVERSE-NATURE of missed-wins (entry-exit fingerprint) — COMMON NATURE = LOSER",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "reverse-nature - naya feature (IV) chahiye - Monday"
+  },
+  {
+   "exp": "exp241e",
+   "title": "— VOLUME LENS (missed-wins vs losers, saare bache features) — ZERO SIGNAL",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "volume lens zero - OI lens Monday"
+  },
+  {
+   "exp": "exp241f",
+   "title": "— ASK THE BARS (201,663 bar-pairs ki direct transition anatomy) — BARS MICRO MEA",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "bars micro-anatomy - bars-friend family BAKE #48 me baked"
+  },
+  {
+   "exp": "exp242",
+   "title": "— BARS-FRIEND (bars ke saath chalo) — PEHLA POSITIVE STANDALONE SIGNAL (fC), par",
+   "status": "BAKED",
+   "next_bridge": "bars-friend positive standalone — integration exp242b fail rules 2/3/4 — bridge: calm-VIX conditional (exp296d pattern)",
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
+  },
+  {
+   "exp": "exp242b",
+   "title": "— BARS-FRIEND ENGINE-INTEGRATION (honest bake-bar) — NO BAKE (rules 2/3/4 FAIL),",
+   "status": "BAKED",
+   "next_bridge": "integration fail — same calm-VIX bridge + entry-coverage cap",
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
+  },
+  {
+   "exp": "exp243",
+   "title": "— BARS-FRIEND FAILED-RULE BRIDGES — CLOSEST-EVER CANDIDATE, rule-3 dd-floor STRU",
+   "status": "BAKED",
+   "next_bridge": "closest-ever candidate, rule-3 dd-floor structural — calm-VIX bridge candidate #1 priority",
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
+  },
+  {
+   "exp": "exp243d",
+   "title": "— DD-FLOOR BRIDGES (NOVIX + ONLYPEAK) — rule-3 PROVEN STRUCTURAL, family FULLY C",
+   "status": "BAKED",
+   "next_bridge": "NOVIX/ONLYPEAK fail — bridge: NOVIX + bp-band conditioning combo (dono proven levers ka JOINT cell)",
+   "last_swing": "exp297a-swing2: VIX<16 separator found (official +109 vs -60 split), barsfriend_vixmax surgery inert, official 2 cells PASS (+16/+49, dd better), 10y era FAIL (post -166) -> next: adaptive VIX-percentile gate",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
+  },
+  {
+   "exp": "exp244",
+   "title": "— DD-CIRCUIT-BREAKER SWITCH (detect-and-act) — rule-3 cure IMPOSSIBLE, trade-lev",
+   "status": "BAKED",
+   "next_bridge": "dd-circuit-breaker — cure impossible trade-level — bridge: breaker sirf size pe (not block) bounded",
+   "bake": "BAKE #48 (exp297a): barsfriend ON late+max2+s0.25+nofall+vixpctl25 - 10y +1,131.17, era dono-better, dd same, official no-harm, monster-check pass"
+  },
+  {
+   "exp": "exp245",
+   "title": "— RED-SIDE CROSS-MAP (andha losses vs engine losses) — engine-created bleeds car",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "red-side carrier-cell OI conditioning - Monday"
+  },
+  {
+   "exp": "exp246",
+   "title": "— SEEKH-APPLY: PUT_RANGEFLOOR (dip-bottom guard) — REJECT, look-ahead artifact +",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Monday OI/IV separator bridge MEASURED (swing #19, VIX-proxy conditional): put_rangefloor_vixmin surgery inert, official arms rf20xvix20/25 + rf30xvix25 sab -1,298 (dd -327); 10y rf20-vix25 +15,870.52 = -9,456.50 CATASTROPHIC - high-IV dip-floor apne hi crisis-ride PUT winners kaata = CRISIS-HARVESTER 10th confirm; separator exist karta hai par galat direction me",
+   "last_swing": "exp297d-swing19: VIX-conditional rangefloor measured-dead"
+  },
+  {
+   "exp": "exp247",
+   "title": "— SEEKH-APPLY AUDIT: SANITY gate BUG FIX + ex-ante sanity = CLEANEST-EVER zero-h",
+   "status": "BAKED",
+   "next_bridge": "BAKE #49 (exp247b swing #17): sanity default-ON th=0.02 - old-base density verdict naye base10_b48 pe invert, 5/5 PASS, 10y +1,093.83, curve 2 bases reproduce, monster clean",
+   "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): sanity default-ON th=0.02 - old-base density verdict naye base10_b48 pe invert, 5/5 PASS, "
+  },
+  {
+   "exp": "exp248",
+   "title": "— SANITY th-ladder (density attempt) — loosening REJECT, knife-edge peak @0.02, ",
+   "status": "BAKED",
+   "next_bridge": "BAKE #49 (exp247b swing #17): knife-edge peak @0.02 ab bake - curve dono bases pe same shape (loosening anti-selection mirror #11 cause-understood, value 0.02 plateau [0.02,0.04] me robust)",
+   "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): knife-edge peak @0.02 ab bake - curve dono bases pe same shape (loosening anti-selection m"
+  },
+  {
+   "exp": "exp248b",
+   "title": "— mechanism anatomy: sanity-flip ka cause + bridge-impossibility proof",
+   "status": "BAKED",
+   "next_bridge": "BAKE #49 (exp247b swing #17): bridge-impossibility proof ab irrelevant - density rule-6 naya 5/5 bar ka hissa nahi, SIGMA-GATE z=11.1 pass, monster clean",
+   "last_swing": "exp297d-swing17: BAKE #49 (exp247b swing #17): bridge-impossibility proof ab irrelevant - density rule-6 naya 5/5 bar ka hissa nahi, SIGM"
+  },
+  {
+   "exp": "exp245g",
+   "title": "— GREEN-MIRROR addendum: andha profits jo engine ne miss kiye (user: \"andha ne k",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "green-mirror missed profits OI/IV conditioning - Monday"
+  },
+  {
+   "exp": "exp247b",
+   "title": "TEACH-SECRETS — 2025 session",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "teach-secrets session - n/a"
+  },
+  {
+   "exp": "exp249",
+   "title": "SMC-AUDIT (Instagram \"SIMPLE STRATEGY\": Uptrend→BOS→LiquidityGrab→FVG→Entry) — 2",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
+  },
+  {
+   "exp": "exp250",
+   "title": "FVG-TAXONOMY-AUDIT (@sirpickle_ claims + decision-tree) — 2025 session",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "cause-closed on gate-form; sirf premium-vehicle redesign (IV unlock) possible",
+   "last_swing": "exp297d ILAAJ swing #8 (exp250b FVG high-bp gate, naye base pe): bp05 -1798 / bp06 -894, dd -1005 CATASTROPHIC - U2 cause-warning EMPIRICALLY CONFIRMED (translation-floor + dd-clustering; timing-gate economics nahi badalta). Gate-bridge dead."
+  },
+  {
+   "exp": "exp250b",
+   "title": "CLEAN-TOUCH MODULE (bridge built + baked) — 2025 session",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "clean-touch module bridge built + baked",
+   "last_swing": "exp297c batch-2 U2 cause-check: BAKE #48 adaptive-vixpctl gate-bridge FVG module pe = DEAD-ON-CAUSE. exp250b ka fail-cause timing nahi hai - premium-translation floor hai (+0.15% spot/30min < 0.3% floor) + dd-clustering. VIX gate translation economics nahi badalta. Bridge-form = premium-vehicle change (wider strikes / longer expiry), gate-only bridge fishing hai."
+  },
+  {
+   "exp": "exp251",
+   "title": "REVERSAL-PATTERNS-AUDIT (TOP-10 classic chart patterns) — 2025 session",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "classic patterns - port-screen dead-family (pattern/anatomy 7x non-predictive)"
+  },
+  {
+   "exp": "exp252",
+   "title": "SEEKH-APPLY (exp251 fails ka cause-ka-cause -> learning apply) — 2025 session",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "per-fail bridges later seekh-apply rounds me applied"
+  },
+  {
+   "exp": "exp253",
+   "title": "M15 SMC-SEQUENCE-AUDIT (zenchartism \"Easiest m15 Strategy\", Instagram 6-screens)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "m15 scheme module measured-fail (exp256 spot-WR-mirage 3rd confirm) - low-vol conditioning dead-module pe"
+  },
+  {
+   "exp": "exp254",
+   "title": "ENGINE-vs-M15-SCHEME CROSS-MAP (kaha-kaha engine piche hai) — 2025 session",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "cross-map descriptive - n/a"
+  },
+  {
+   "exp": "exp255",
+   "title": "UNLIMITED-BALANCE PAPER SHOOTOUT (engine vs m15-scheme, same rules) — 2025 sessi",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "unlimited shootout - engine jeeta (descriptive)"
+  },
+  {
+   "exp": "exp256",
+   "title": "M15-RETRACE MODULE (zenchartism scheme IN-ENGINE, premium vehicle) — 2025 sessio",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "m15-retrace premium-anatomy - IV data unlock",
+   "last_swing": "exp297c batch-2 U5 cause-check: m15-retrace module (BAKED, era-robust pre 93.1%/post 94.6%) pe regime-conditioning - conditioning edge ka premise hi weak: module dono eras identical; regime-conditioning sirf era-IMBALANCE wale modules pe kaam karta hai (#47/#48 seekh ka mechanism). Baked module ko chhedna = risk without mechanism."
+  },
+  {
+   "exp": "exp257",
+   "title": "REAL-LIFE Rs100 SHOOTOUT (dono ko Rs100, sab cuts, compounding, 10y) — 2025 sess",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "Rs100 shootout - n/a (descriptive)"
+  },
+  {
+   "exp": "exp258",
+   "title": "m15-MANAGER (VIX-governor) — user-asked \"manager jo kamzoriyan pakde\" — 2025 ses",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "VIX-governor - target m15 module khud dead, governor ka subject hi nahi"
+  },
+  {
+   "exp": "exp259",
+   "title": "ICT/SMC SWEEP→MSS→0.71-FIB AUDIT (5 naye screenshots, \"SIMPLE AND EASY MODEL\") —",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "IV/OI unlock (MS premium-structure pricing, Monday batch)",
+   "last_swing": "exp297d ILAAJ swing #6 (bp-axis, dono directions): bpmin 0.5/0.6/0.7 WORSE (-174..-233), bpmax 0.4/0.5/0.6 flat (-26..-28) - bp MS ke liye separator NAHI; consistent with 297c era-wide decay. 130 tests + EXACT identical."
+  },
+  {
+   "exp": "exp260",
+   "title": "VWAP+EMA SHORT-FLIP AUDIT (Investalogy) — 2025 session",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
+  },
+  {
+   "exp": "exp261",
+   "title": "OTE FIBONACCI AUDIT (5 screenshots, ICT OTE 0.62-0.705) — 2025 session",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
+  },
+  {
+   "exp": "exp262",
+   "title": "CANDLESTICK-PATTERNS AUDIT (9 screenshots: Hammer/Star/Engulfing/Soldiers/Crows)",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "candlestick audit - inverted-signal positive use exp272 me mila (BAKE #46 chain); bache patterns dead-anatomy family"
+  },
+  {
+   "exp": "exp263",
+   "title": "FIB + EMA8 TREND-PULLBACK AUDIT (1 screenshot: bearish setup + long mirror) — 20",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
+  },
+  {
+   "exp": "exp264",
+   "title": "NEGATIVE-FIB-EXTENSION TP-LADDER AUDIT (4 screenshots: risky.traderr targets + f",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "neg-fib TP ladder: ladder structure engine me nahi (MS module hai, ladder nahi) - module-build precondition"
+  },
+  {
+   "exp": "exp265",
+   "title": "MSS-MODULE IN-ENGINE (exp259/264 survivors: sweep→MSS→0.71-fib entry + negative-",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "MSS-module TP-tight/SL-gap premium pricing - Monday OI/IV",
+   "last_swing": "exp297c swing #4 (gen-2 seekh-reuse): adaptive-vixpctl + nofall bridges TESTED - improved (ms_only -2415 -> -28 official; 10y +76 nofall) par insufficient. Dose-response monotone negative (10y -308 pctl25 / -232 +nofall; official -28; isolated -27 no-friend). Monster-lumpy loser 2017-11-03 -259.91 (2 trades, 84% conc, nofall-immune = SL-gap premium-structure loss). exp265 old-base +1097 edge 12 intervening bakes me decay - no separator found. || swing#5 forensics (379 MS trades, run_10y log plumbing): side/gapup/hold separators SAB era-split fail; koi subset dono-era positive nahi; PURE MS PnL -158 vs chunk-delta -308 = aadha loss path-displacement; separators EXHAUSTED on available data."
+  },
+  {
+   "exp": "exp266",
+   "title": "LVN-PULLBACK → HVN-TARGET COMPOSITE SETUP AUDIT (dariusfxtrading reel 4/5: thin-",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
+  },
+  {
+   "exp": "exp267",
+   "title": "TRENDLINE-LIQUIDITY SWEEP → CHoCH → FVG+GOLDEN-ZONE → fib-ext TARGET AUDIT (manh",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "module-build precondition (signal engine me nahi - flip/OTE/fib-EMA8/LVN/trendline/SMC-port); IV/OI unlock ke baad bounded 1-cell each"
+  },
+  {
+   "exp": "exp268",
+   "title": "LAKH-SHOOTOUT (dono mechanisms ko ₹1,00,000, poora 10y, real-premium environment",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "lakh shootout - engine won (descriptive)"
+  },
+  {
+   "exp": "exp269",
+   "title": "Po3/AMD CANDLE-ANATOMY → NEXT-SESSION BIAS AUDIT (trade_with_israt \"4H POWER OF ",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Po3/AMD anatomy measured-dead (up-drift mirror + MANIP_HIGH inversion); event-conditional (FOMC-only) bridge = dead-signal conditioning + FOMC subset n~80d overfit-territory (exp248b impossibility logic) + FOMC gate already baked",
+   "last_swing": "exp297d-swing17: Po3/AMD anatomy measured-dead (up-drift mirror + MANIP_HIGH inversion); event-conditional (FOMC-only) bridge = dead-sign"
+  },
+  {
+   "exp": "exp270",
+   "title": "DEEP-TAIL ROOM COMBO (TP x time-stop joint 2D sweep) — seekh-apply round — NO BA",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "tp15ts18 joint sweep fail - chain 271/272/274 BAKE #46 me complete"
+  },
+  {
+   "exp": "exp271",
+   "title": "tp15ts18 FAIL-BRIDGE forensics — BRIDGE IMPOSSIBLE (exp237 seekh 2nd confirm at ",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "no-separator proof - exit-side separator bookscore mila exp272, BAKE #46"
+  },
+  {
+   "exp": "exp273",
+   "title": "VOL-TARGET SIZING (tail-risk sizing seekh apply, try-bake) — REJECTED official v",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "era-conditional sizing = era-split untestable + sizing-family 19x = fishing; vol-target veto documented"
+  },
+  {
+   "exp": "exp278",
+   "title": "SEEKH-CHAKRA LOOP (user order: exp1->277 har seekh apply, fail->cause->learn->ap",
+   "status": "CIRCLE-COMPLETE",
+   "next_bridge": "seekh-chakra meta-loop exp1-277 - zero un-applied seekh"
+  },
+  {
+   "exp": "exp279",
+   "title": "EXTERNAL REPO TEST (user order: 'day - trader - skill' repo experiment-only, 10y",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "day-trader-skill bache members - pelosi House-parse (network 200-OK, user-signal) + alerts"
+  },
+  {
+   "exp": "exp279b",
+   "title": "FULL TEAM-PIPELINE TEST (user challenge: 'trader skill ki full potential use kar",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "sim-odds/pipeline family closed (exp279b/c: VIX-poison 6th+7th member)"
+  },
+  {
+   "exp": "exp279c",
+   "title": "INVERSE TIMEMACHINE TEST (user order: 'he says win -> it loses -> hum ulta le, j",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "inverse-timemachine OI/IV conditioning - Monday"
+  },
+  {
+   "exp": "exp283",
+   "title": "DEAD-AREA PUT INSURANCE AUDIT (user idea: 'jahan engine ko pata hai loss hoga hi",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "dead-area insurance - exp284 measured: engine puts wahan already kaam le rahi, avoidance-signal crash-predictor nahi"
+  },
+  {
+   "exp": "exp285",
+   "title": "- GIRI FORENSIC (user: jaha market giri hai 10y every minute, humne put nahi lag",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "giri-forensic hidden axes - OI axis Monday"
+  },
+  {
+   "exp": "exp286",
+   "title": "- HIDDEN AXES SCAN (user: aisa koi secret jo chupa hai jo humara system strategy",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "hidden-axes scan - OI/pelosi/IV-rolls"
+  },
+  {
+   "exp": "exp287",
+   "title": "- OVERNIGHT LEG / \"chit bhi apni paat bhi apni\" (user: drift raat ko milta hai j",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "overnight drift - overnight 5m data NA (PENDING-EXTERNAL data)"
+  },
+  {
+   "exp": "exp288",
+   "title": "- NIGHT SESSION (user: raat bhar trade chalta rahe + subah first micro-second se",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "night session - overnight SPY 5m data sandbox me nahi"
+  },
+  {
+   "exp": "exp289",
+   "title": "- REVERSE-PSYCHOLOGY PUT (user: 'reverse laychology se put concept try maro', ni",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "reverse-psychology put spot-signal dead (own round) + bp-band joint = dead-signal conditioning (exp291c family map: spot-level arms sab dead ya hindsight); inverse-nature n=power-zero (exp279c)",
+   "last_swing": "exp297d-swing18: reverse-psychology put spot-signal dead (own round) + bp-band joint = dead-signal conditioning (exp291c family map: spot"
+  },
+  {
+   "exp": "exp290",
+   "title": "- CALL MIRROR (user: 'jaise put ke liye dekha shuru se, ab call ki jagah dekho')",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "call mirror dead (own round) + joint-cell same dead-family conditioning (exp291c map)",
+   "last_swing": "exp297d-swing18: call mirror dead (own round) + joint-cell same dead-family conditioning (exp291c map)"
+  },
+  {
+   "exp": "exp291",
+   "title": "- NO-LOW SURGERY (user: exp289/290 seekh se engine improve karo)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "VIX-conditioned joint cell MEASURED (swing #18): put_nolow_vixmax surgery inert default, official arms vix16 -619.35 / vix20 -891.56 / vix24 -891.56 SAB WORSE - arrival-time-unpredictable seekh regime-independent, calm-VIX me bhi no-NL puts me TP winners, exit value-destroy har regime me",
+   "last_swing": "exp297d-swing18: VIX-conditioned joint cell MEASURED (swing #18): put_nolow_vixmax surgery inert default, official arms vix16 -619.35 / v"
+  },
+  {
+   "exp": "exp291b",
+   "title": "- NO-LOW BRIDGE-2 (user: exp291 se improve nikal sakta hai?)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "no-low bridge-2 khud dead (exp291b) + VIX-joint family swing #18 me measured-dead (exp291 cells) - family closed",
+   "last_swing": "exp297d-swing18: no-low bridge-2 khud dead (exp291b) + VIX-joint family swing #18 me measured-dead (exp291 cells) - family closed"
+  },
+  {
+   "exp": "exp291c",
+   "title": "- ENTRY-CONTEXT CORNER (user: deep seekh se improvement?)",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "entry-context 2/2 dead measured; bacha sirf OI-conditioning = Monday OI unlock",
+   "last_swing": "exp297d-swing18: entry-context 2/2 dead measured; bacha sirf OI-conditioning = Monday OI unlock"
+  },
+  {
+   "exp": "exp293",
+   "title": "— NEWS-AXIS v0: FOMC decision-day screen (team-member 'news' ka pehla tested roo",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "FOMC decision-day 5/5 dead - unscheduled news axis = no data (PENDING-EXTERNAL)",
+   "last_swing": "exp297b: FOMC intraday-window block REJECT (-3896, engine FOMC-window trades goldmine, monster-lumpy top1 44.9%); boost bhi fragility-fail; unlock = OI/IV data-axis"
+  },
+  {
+   "exp": "exp294",
+   "title": "— PELOSI-AXIS v0: PTR disclosure-day screen (team-member 'pelosi' ka pehla teste",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "pelosi House-parse - network 200-OK confirmed, ~13k PDFs quota-heavy, user-signal gate"
+  },
+  {
+   "exp": "exp295",
+   "title": "— SEEKH-APPLY: breadth tz-fix test on baked pocket_block (#35)  [2026-12-06]",
+   "status": "PENDING-EXTERNAL",
+   "next_bridge": "breadth tz-fix - live causal breadth FEED chahiye (live-data unlock)"
+  },
+  {
+   "exp": "exp297e",
+   "title": "10-YEAR ZOOM-OUT GRAPH (user order: graph dekho, har tinka se improve) - monthly/side/chunk anatomy + May-PUT throttle cell",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "zoom-out tinkas measured: May-PUT block 10y -519.67 worse (paper +1,168 path me kha gaya, exp245g seekh 4th confirm); Sep era-fail paper-level; 2017 = calm-VIX family closed; concentration = tail-DNA (BAKE #49 wahi cure); graph ka improvement-vector tail-protection hai jo #49 me already baked",
+   "last_swing": "exp297e: 10y curve render + 4,322t trade anatomy + 1 bounded cell measured"
+  },
+  {
+   "exp": "exp297f",
+   "title": "DISPLACEMENT-MINING (user order: path-effects har kona pakdo) - #49 full-120 ledger + May-block-only ledger + equity->sizing mechanism PROVEN",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "path-effect = equity->sizing echo on SAME trades (added=0 everywhere; 4 hooks in risk.py: affordability, risk-cap, dd-mult, streak). Identity EXACT: #49 +1,093.83 + mayblock -519.67 = +574.16. May-block vs pre-#49 base actually +574.16 BETTER - #49 already harvested that bleed, second gate redundant. Echo sign unpredictable ex-ante -> only measurable, not harvestable. PAPER-FORENSIC != ENGINE-NET 5th confirm.",
+   "last_swing": "exp297f: 2 ledgers + mechanism proof + chunk71 multiset edge-case resolved"
+  },
+  {
+   "exp": "exp297g",
+   "title": "ILAAJ TWO WHEELS on exp297f displacement -> BAKE #50 (al_hot: after-loss 1.75x on VIX>=30 near-peak days) - 5/5 GATE PASS",
+   "status": "BAKED",
+   "next_bridge": "BAKED - cause-chain: echo amplifier = after_loss_mult 1.5 -> dose peak 1.75 -> EXACT-break -> VIX>=30 gate -> era-post drag -> dd-from-peak 0.5pct rebound-gate. 10y +211.45, era dono-better, dd better, EXACT identical",
+   "last_swing": "exp297g: 2 wheels, 6 cause-turns, 3 bridges, BAKE #50"
+  },
+  {
+   "exp": "exp297h",
+   "title": "ILAAJ TWO WHEELS SWEEP on near-miss bakes (user order: jinka ek bhi rule pass hua sab pe) - mb50 overlap recheck + exp197b inverse TP-wider",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "A) May-block on BAKE#50 baseline: 10y +25,026.45 = -512.02 WORSE (post -670; sizing-echo cause 3rd confirm) - overlap family triple-closed. B) exp197b INVERSE tp25/tp35@VIX30: official EXACT but 10y +23,740.37 = -1,798.10 WORSE (pre -1,585, COVID high-VIX winners round-trip into breach) - high-IV exit-axis dono direction 4x dead (tp15 tight / tp25 tp35 wide / nolow-vix x3). C) exp291 call-nolow = same dead exit-family, fishing-reject. D) exp238 trail / exp273 vol-target / exp266 darius / exp246-162 fear-block = structural/OI-IV data-gated PENDING-EXTERNAL. Zero new in-engine handles.",
+   "last_swing": "exp297h: 2 actionable cells measured-dead, 4 cells re-confirmed gated"
+  },
+  {
+   "exp": "exp297i",
+   "title": "ILAAJ CIRCLE turn-2/3 on exp297h dead cells: put_may_sz echo-soften bridge (block->soften) + calm-VIX gate - May axis 7-arm exhaustive",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "May-axis proof-complete (7 arms): block-on-#50 -512.02 / half-size -466.86 / min-size -921.54 / half+calmvix20 -557.81 / half+calmvix25 -601.38 (sab EXACT-safe, sab worse). ROOT CAUSE (wheel-1 turn-3): May-bleed purane baseline ka artifact tha - #49+#50 ne pool shift kar diya, post-era May-PUTs ab winners hain; era-separator calm/hot-VIX bhi nahi (post winners calm-VIX pe hi). Month-axis baseline-relative artifact seekh. Axis sirf future bake ke baad recheck hoga. Cell-B (high-IV exit) next-bridge = SmartExit be-lock surgery (engine-side, cause 4x-family dead predict karta hai) - BRIDGE-PENDING module precondition.",
+   "last_swing": "exp297i: put_may_sz surgery + vixmax gate added (inert), 5 naye 10y arms, May-axis closed, B be-lock bridge-pending"
+  },
+  {
+   "exp": "exp297j",
+   "title": "ILAAJ re-roll: Cell-B be-lock bridge EXECUTED (SmartExit surgery live) + wheel-1 root-cause - exit-stack already preempts; round-trip-into-breach = old-baseline artifact",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "be_lock surgery LIVE-proof: trig -50 probe changed official massively (102t +2,895 / 48pct) => code path works; trig 2.0 = ZERO firings across 10y (belv30/belv30t1/belv30t3/belv10/v20/v25 all baseline-identical +25,538.47) => no trade ever peaks +2pct then dips below entry - exit stack (TP/time-stop/deep-stop) already achieves be-lock naturally. ROOT CAUSE: round-trip-into-breach (exp173/197b era) = old-baseline artifact like May-bleed; #33/#49/#50 bakes cured it structurally. Cell-B closed WITH positive proof; be_lock OV stays inert in repo for future re-check after baseline shifts.",
+   "last_swing": "exp297j: engine surgery executed + live-proof + 6 no-op arms + probe proof"
+  },
+  {
+   "exp": "exp298",
+   "title": "K5-H8 ENGINE SURGERY (chat-4 resume): volspike worker knob + causal expanding IV baseline - NO BAKE",
+   "status": "PENDING",
+   "next_bridge": "b8x +7bps all-bars down-bounce edge engine entries par transfer nahi hota (AUDIT-R != ENGINE-R 3rd confirm; official n=3). SETU BRIDGE-PENDING: spike-bar EXIT/TP vehicle change; engine-entry coincidence structural study."
+  },
+  {
+   "exp": "exp299",
+   "title": "BOOK#5 KAUFMAN b10 - CH18 Price Distribution + CH19 Multi Time Frames + CH20 Advanced Techniques (114p zero-miss) - ZERO BAKE",
+   "status": "PENDING",
+   "next_bridge": "J7 Connors VIX-RSI2 scan-pass (n=19 +556.6bps) engine me NO-transfer (AUDIT-R != ENGINE-R 4th confirm; +0.08%/+0.16% on 10y, dd unchanged). SETU BRIDGE-PENDING: swing/daily vehicle (engine scope ke bahar). J5 lagged-RV +29% next-TR aur J6 Brower +65% informational CONFIRMED."
+  },
+  {
+   "exp": "exp300",
+   "title": "J7 SETU BRIDGE CHAKRA - teeno bridges (PUT-block / CALL-boost / standalone swing book) ALL DEAD -> TERMINAL CAUSE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "TERMINAL CAUSE (hankar-0): J7 scan +556bps = RSI data-gap artifact (baad me exp301 me asli root = 100x formula bug) + BETA-DISGUISE (post-2022 drift capture, pre-era negative). Engine PUTs VIX-fade days par avg +107 PROFITABLE (Bridge A ka exact ulta). Chakra CLOSED, no cause left. NEW DOCTRINE CANDIDATE: BETA-DISGUISE BAR."
+  },
+  {
+   "exp": "exp301",
+   "title": "ILAAJ TWO WHEELS on exp299+exp300 causes - 5 causes, dono wheels - ZERO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "BREAKTHROUGH: J7 root cause = ONE-LINE RSI 100x BUG (rs=100*ag/al); fix ke baad J7 n=113 +11.4bps (exp300 clean +10.1 match), scan-pass VERDICT WITHDRAWN. Doctrines: C1 INDICATOR CROSS-IMPLEMENTATION CHECK, C2 BETA-DISGUISE BAR, C3 DAILY-CONTEXT REDUNDANCY RULE (AUDIT-R!=ENGINE-R 5th), C4 FAMILY CONSOLIDATION, C5 BOTH-ERA FOR CALENDAR CLAIMS."
+  },
+  {
+   "exp": "exp302",
+   "title": "BOOK#5 b11 - CH21 System Testing (78p zero-miss) - ZERO BAKE; impl-erratum = C1 rule ka pehla live catch",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "eval_system v1 unsigned-returns bug caught by C1 cross-check (L1==L2 nets). L2/L3 adjusted-bar FAIL, L4 fade timing BETA-DISGUISE, L5 both-era FAIL, L6 inverted-era. NEW DOCTRINE: KAUFMAN ADJUSTED BAR (grid avg - 1SD >= 0) strictly stronger than 70%-prof bar; time-in-market rule registry."
+  },
+  {
+   "exp": "exp303",
+   "title": "MASTER BAKE GAUNTLET - a-to-z bake pipeline (14 steps) formalized + live-applied - ZERO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "B11-C1 fade timing KILLED at 4 bars (monster top5=62.7% net, direction-split INVERTED, adjusted pass par timing 19/20 negative, post-2022 20/20 negative). B11-C2 KAUFMAN ADJUSTED BAR ADOPTED as scan-stage bar. ILAAJ C6-C9: engine-validation doctrine, shock-bar monitor, adjusted-bar adoption, SYNTHETIC-SIGNAL SANITY (C9)."
+  },
+  {
+   "exp": "rule-universal-mantra",
+   "title": "[RULE] UNIVERSAL MANTRA - USER RATIFIED (exp303 ke baad) - SABSE UPAR-WALA MASTER RULE",
+   "status": "ADOPTED-DOCTRINE",
+   "next_bridge": "bake-koshish -> pass=BAKE; fail -> cause -> apply -> fail -> cause-till-core; beech me learning -> turant apply -> same recursion; approaches exhaust = documented FINAL FAIL par SETU NO-EXIT BRIDGE-PENDING. Scope UNIVERSAL: har book page/diagram/formula + books ke bahar sab kuch. Location: AGENTS.md section 9. Quality dwar: bake-bar 5/5 + MASTER GAUNTLET unchanged."
+  },
+  {
+   "exp": "exp304",
+   "title": "BOOK#5 b12 - CH22 Practical Considerations (44p zero-miss) - ZERO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "M2 Martingale SCAN ILLUSION (top5=128.8% of net, BETA-DISGUISE -5.11bps/day); M4 Gustafson timing -902bps; M5 zones BETA-DISGUISE. ILAAJ: C10 EXPOSURE-ACCOUNTING RULE (holding>1bar = units*ret daily accumulation), C11 BETA-DISGUISE 2ND CONFIRM (sizing overlays), C12 RARE-EVENT NOISE CEILING (n<10 = MONITOR)."
+  },
+  {
+   "exp": "exp305",
+   "title": "BOOK#5 b13 - CH23 Risk Control (72p zero-miss) - ZERO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "N3 stops 58% only (book 'nearly every case' NOT confirmed); N4 averaging-in non-monotone; N5 wait-entry gauntlet KILLED (C14 3RD CONFIRM). ILAAJ: C13 IDENTITY-VARIANCE CHECK (identical grid outputs = dead-wired parameter; 2/2 live catches), C14 BETA-DISGUISE 3RD CONFIRM (entry/exit timing). Monitors: 12-losses-in-15, PLR duty."
+  },
+  {
+   "exp": "exp306",
+   "title": "BOOK#5 b14 - CH24 Diversification and Portfolio Allocation (48p zero-miss, LAST CHAPTER) - ZERO BAKE",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "O4 mean-variance intermittent-cov failure CONFIRMED (all-day -0.618 vs co-active -0.778); O5 vol-stabilization = risk-normalizer not alpha (C13 2nd catch); O6 GASP OOS 0.208 vs equal 0.268 = optimization LOSES OOS. ILAAJ: C15 BETA-DISGUISE 4TH CONFIRM (allocation overlays join sizing+timing; 4 independent kills)."
+  },
+  {
+   "exp": "exp307",
+   "title": "BOOK#5 UNIVERSAL MANTRA RETRO-AUDIT - PARTIAL verdict + CRITICAL FINDING: 175-page UNREAD HOLE (CH14-CH17open, PDF 637-811)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Root cause: b1-b9 lost 1561p /tmp extraction, b10 switched to 1232p fulltext without TOC cross-check. ILAAJ = exp308 b15 hole-fill (DONE, ZERO BAKE). Minor gaps queued: b5/b6 aggregate-only, b3-b8 seekh backfill, SETU registry sync."
+  },
+  {
+   "exp": "exp308",
+   "title": "BOOK#5 b15 HOLE-FILL - 175p zero-miss (CH14 Behavioral + CH15 Pattern + CH16 Day Trading + CH17 open) - ZERO BAKE, HOLE CLOSED",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "P1 Fib = RW-parity coincidence (descriptive); P2 gaps DEAD on liquid index; P3 weekday claims era-fragile; P5 shocks REVERSE on SPY. Gauntlet: mcginley60/kama_er20 KILLED at scan stage (timing -3.4/-3.8 per day). ILAAJ: C15 BETA-DISGUISE 5TH CONFIRM (adaptive-period overlays). BOOK#5 TRULY COMPLETE."
+  },
+  {
+   "exp": "exp308b",
+   "title": "UNIVERSAL MANTRA TORCH - rule add + Books #1-5 retro-audit (B3/B4/B5 PASS, B1/B2 PARTIAL-PASS)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Torch ka kaam pehle se ho raha tha (bars/guards/governance) par ab NAMED RULE - har page pe warning-tag mandatory. Zero-loss GAP: B1/B2/B3 fulltexts + Book#4 PDF missing -> exp309b Drive recovery DONE (byte-exact). B1/B2 fulltext torch sweep pending -> exp310 cleanup."
+  },
+  {
+   "exp": "exp309",
+   "title": "BOOK#6 AFML (Lopez de Prado, 481p zero-miss, torch-tagged) - ZERO BAKE; C15 6TH CONFIRM",
+   "status": "PENDING",
+   "next_bridge": "P1 FFD CONFIRMED (d*=0.25-0.35); P2 purging/embargo leakage CONFIRMED (MSE 0.918 vs 1.000); P5 CUSUM-fade scan-stage KILL (59 monsters = 259.2% of net); P7 bet-sizing ALL FAIL tv bar = C15 6TH; P8 PSR/DSR + P9 entropy machinery CONFIRMED. SETU NO-EXIT BRIDGE-PENDING: event-timing class (meta-labeling / triple-barrier engine-scope ke bahar)."
+  },
+  {
+   "exp": "exp309b",
+   "title": "Drive recovery - B1-B4 zero-loss re-import byte-exact (books.zip Range-extraction trick)",
+   "status": "CLOSED-WITH-PROOF",
+   "next_bridge": "Sinclair 298p + Kaeppel 288p (Natenberg-named entry = mislabeled-file finding CONFIRMED) + Gatheral 210p + Carver systematic_trading 348p PDFs + fulltexts repo me. torch_audit recovery_status = RECOVERED. Remaining: B1/B2 fulltext torch upgrade."
+  }
+ ],
+ "counts": {
+  "total_no_bake_rounds": 154,
+  "baked_this_chakra": 5
+ },
+ "last_swing": "exp297g ILAAJ TWO WHEELS -> BAKE #50 (al_hot VIX>=30 dd-gated after-loss boost)",
+ "sync_note": "exp310 pending-cleanup sync: exp298-exp309b + rule-universal-mantra appended (15 entries); last_swing unchanged (no new bake since exp297g BAKE #50)."
 }

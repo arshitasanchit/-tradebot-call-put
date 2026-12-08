@@ -15,7 +15,9 @@
    "formulas": [
     "M = C - C[n days ago]",
     "ROC = C/C[n]-1"
-   ]
+   ],
+   "seekh": "momentum defined as rate-of-change (ROC)",
+   "torch": "direction"
   },
   {
    "page": 492,
@@ -24,7 +26,8 @@
    "seekh": "normalize momentum by price or use ROC% for cross-asset comparability",
    "formulas": [
     "normalized momentum = (C-C[-n])/C[-n]"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 493,
@@ -33,7 +36,8 @@
    "seekh": "normalize momentum by price or use ROC% for cross-asset comparability",
    "formulas": [
     "normalized momentum = (C-C[-n])/C[-n]"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 494,
@@ -42,7 +46,8 @@
    "seekh": "momentum(n) sign == price vs C[-n] == SMA(n) cross class - one family",
    "formulas": [
     "momentum sign = sign(C - C[-n])"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 495,
@@ -51,47 +56,57 @@
    "seekh": "momentum(n) sign == price vs C[-n] == SMA(n) cross class - one family",
    "formulas": [
     "momentum sign = sign(C - C[-n])"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 496,
    "kya": "timing entries: short-period momentum within longer trend (trend filter + fast momentum entry); waiting for momentum confirmation costs entry price",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "two-timescale entry doctrine: slow trend filter + fast trigger"
+   "seekh": "two-timescale entry doctrine: slow trend filter + fast trigger",
+   "torch": "direction"
   },
   {
    "page": 497,
    "kya": "timing entries: short-period momentum within longer trend (trend filter + fast momentum entry); waiting for momentum confirmation costs entry price",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "two-timescale entry doctrine: slow trend filter + fast trigger"
+   "seekh": "two-timescale entry doctrine: slow trend filter + fast trigger",
+   "torch": "direction"
   },
   {
    "page": 498,
    "kya": "fading extremes + scale-unpredictability problem; 2008 lesson: countertrend entry vs falling knife = complete equity loss; declining momentum does NOT mean falling prices (momentum can decay while price drifts up)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "declining momentum != falling prices - momentum decays before price turns; countertrend fading carries tail risk"
+   "seekh": "declining momentum != falling prices - momentum decays before price turns; countertrend fading carries tail risk",
+   "torch": "protect"
   },
   {
    "page": 499,
    "kya": "fading extremes + scale-unpredictability problem; 2008 lesson: countertrend entry vs falling knife = complete equity loss; declining momentum does NOT mean falling prices (momentum can decay while price drifts up)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "declining momentum != falling prices - momentum decays before price turns; countertrend fading carries tail risk"
+   "seekh": "declining momentum != falling prices - momentum decays before price turns; countertrend fading carries tail risk",
+   "torch": "protect"
   },
   {
    "page": 500,
    "kya": "fading extremes + scale-unpredictability problem; 2008 lesson: countertrend entry vs falling knife = complete equity loss; declining momentum does NOT mean falling prices (momentum can decay while price drifts up)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "declining momentum != falling prices - momentum decays before price turns; countertrend fading carries tail risk"
+   "seekh": "declining momentum != falling prices - momentum decays before price turns; countertrend fading carries tail risk",
+   "torch": "protect"
   },
   {
    "page": 501,
    "kya": "high-momentum trading: strong momentum persists short-term but entry timing critical; momentum leaders vs laggards",
-   "bake_status": "T4-ALIGNED"
+   "bake_status": "T4-ALIGNED",
+   "seekh": "high-momentum trading: strong momentum persists short-term but entry timing critical",
+   "torch": "protect"
   },
   {
    "page": 502,
    "kya": "high-momentum trading: strong momentum persists short-term but entry timing critical; momentum leaders vs laggards",
-   "bake_status": "T4-ALIGNED"
+   "bake_status": "T4-ALIGNED",
+   "seekh": "high-momentum trading: strong momentum persists short-term but entry timing critical",
+   "torch": "protect"
   },
   {
    "page": 503,
@@ -104,7 +119,9 @@
     "MACD = EMA12(C) - EMA26(C)",
     "signal = EMA9(MACD)",
     "histogram = MACD - signal"
-   ]
+   ],
+   "seekh": "MACD full construction: EMA(fast)-EMA(slow), standard 12/26/9 or alternate 20/40",
+   "torch": "direction"
   },
   {
    "page": 504,
@@ -117,7 +134,9 @@
     "MACD = EMA12(C) - EMA26(C)",
     "signal = EMA9(MACD)",
     "histogram = MACD - signal"
-   ]
+   ],
+   "seekh": "MACD full construction: EMA(fast)-EMA(slow), standard 12/26/9 or alternate 20/40",
+   "torch": "direction"
   },
   {
    "page": 505,
@@ -130,19 +149,23 @@
     "MACD = EMA12(C) - EMA26(C)",
     "signal = EMA9(MACD)",
     "histogram = MACD - signal"
-   ]
+   ],
+   "seekh": "MACD full construction: EMA(fast)-EMA(slow), standard 12/26/9 or alternate 20/40",
+   "torch": "direction"
   },
   {
    "page": 506,
    "kya": "MACD thresholds: absolute MACD levels not comparable across price regimes; fitting threshold values unreliable (overfit); use relative/normalized forms",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "absolute indicator thresholds don't survive price-regime shifts - normalize or rank"
+   "seekh": "absolute indicator thresholds don't survive price-regime shifts - normalize or rank",
+   "torch": "protect"
   },
   {
    "page": 507,
    "kya": "MACD thresholds: absolute MACD levels not comparable across price regimes; fitting threshold values unreliable (overfit); use relative/normalized forms",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "absolute indicator thresholds don't survive price-regime shifts - normalize or rank"
+   "seekh": "absolute indicator thresholds don't survive price-regime shifts - normalize or rank",
+   "torch": "protect"
   },
   {
    "page": 508,
@@ -151,7 +174,9 @@
    "formulas": [
     "MV = momentum x volume",
     "%MV = MV / rolling total volume"
-   ]
+   ],
+   "seekh": "momentum + volume: MV (momentum x volume), %MV (volume-confirmed momentum), TRMV",
+   "torch": "direction"
   },
   {
    "page": 509,
@@ -160,7 +185,9 @@
    "formulas": [
     "MV = momentum x volume",
     "%MV = MV / rolling total volume"
-   ]
+   ],
+   "seekh": "momentum + volume: MV (momentum x volume), %MV (volume-confirmed momentum), TRMV",
+   "torch": "direction"
   },
   {
    "page": 510,
@@ -169,7 +196,9 @@
    "formulas": [
     "MFI = 100 - 100/(1+posMF/negMF)",
     "HPI = scale x k x (C-Cprev) x volume / OI-adjustment"
-   ]
+   ],
+   "seekh": "Money Flow Index (price x volume accumulation)",
+   "torch": "none"
   },
   {
    "page": 511,
@@ -178,19 +207,23 @@
    "formulas": [
     "MFI = 100 - 100/(1+posMF/negMF)",
     "HPI = scale x k x (C-Cprev) x volume / OI-adjustment"
-   ]
+   ],
+   "seekh": "Money Flow Index (price x volume accumulation)",
+   "torch": "none"
   },
   {
    "page": 512,
    "kya": "volume usage rules: smooth volume series before use; treat outliers/clusters separately; volume clusters mark institutional participation",
    "bake_status": "T4-ALIGNED",
-   "seekh": "volume must be smoothed; raw daily volume outliers poison indicators"
+   "seekh": "volume must be smoothed; raw daily volume outliers poison indicators",
+   "torch": "direction"
   },
   {
    "page": 513,
    "kya": "volume usage rules: smooth volume series before use; treat outliers/clusters separately; volume clusters mark institutional participation",
    "bake_status": "T4-ALIGNED",
-   "seekh": "volume must be smoothed; raw daily volume outliers poison indicators"
+   "seekh": "volume must be smoothed; raw daily volume outliers poison indicators",
+   "torch": "direction"
   },
   {
    "page": 514,
@@ -198,7 +231,9 @@
    "bake_status": "T4-ALIGNED",
    "formulas": [
     "Divergence Index = (MA_short - MA_long)/stdev, band test"
-   ]
+   ],
+   "seekh": "Divergence Index (vol-adjusted MA-spread with stdev bands)",
+   "torch": "direction"
   },
   {
    "page": 515,
@@ -210,7 +245,9 @@
    "formulas": [
     "RS = avgAU/avgAD (Wilder average-off)",
     "RSI = 100 - 100/(1+RS)"
-   ]
+   ],
+   "seekh": "oscillators = normalized/bounded momentum (0-100 or -1/+1)",
+   "torch": "direction"
   },
   {
    "page": 516,
@@ -222,7 +259,9 @@
    "formulas": [
     "RS = avgAU/avgAD (Wilder average-off)",
     "RSI = 100 - 100/(1+RS)"
-   ]
+   ],
+   "seekh": "oscillators = normalized/bounded momentum (0-100 or -1/+1)",
+   "torch": "direction"
   },
   {
    "page": 517,
@@ -234,19 +273,23 @@
    "formulas": [
     "RS = avgAU/avgAD (Wilder average-off)",
     "RSI = 100 - 100/(1+RS)"
-   ]
+   ],
+   "seekh": "oscillators = normalized/bounded momentum (0-100 or -1/+1)",
+   "torch": "direction"
   },
   {
    "page": 518,
    "kya": "RSI failure swing; RSI countertrend use; RSI-jump criterion (RSI crossing its own threshold fast = entry); trend vs range regime for RSI meaning",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "RSI 30/70 meaning flips with trend regime - range-fade only"
+   "seekh": "RSI 30/70 meaning flips with trend regime - range-fade only",
+   "torch": "protect"
   },
   {
    "page": 519,
    "kya": "RSI failure swing; RSI countertrend use; RSI-jump criterion (RSI crossing its own threshold fast = entry); trend vs range regime for RSI meaning",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "RSI 30/70 meaning flips with trend regime - range-fade only"
+   "seekh": "RSI 30/70 meaning flips with trend regime - range-fade only",
+   "torch": "protect"
   },
   {
    "page": 520,
@@ -255,7 +298,8 @@
    "seekh": "indicator performance REGIME-SHIFTS: 2-day RSI flipped character ~1998 - era-split mandatory before trusting any oscillator stat",
    "formulas": [
     "RSI2 = 100 x sum(2d up-moves)/sum(2d |moves|)"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 521,
@@ -264,12 +308,15 @@
    "seekh": "indicator performance REGIME-SHIFTS: 2-day RSI flipped character ~1998 - era-split mandatory before trusting any oscillator stat",
    "formulas": [
     "RSI2 = 100 x sum(2d up-moves)/sum(2d |moves|)"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 522,
    "kya": "RSI-MACD hybrid wrap; oscillator parameter sensitivity",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "RSI-MACD hybrid wrap - oscillator parameter sensitivity",
+   "torch": "none"
   },
   {
    "page": 523,
@@ -282,7 +329,9 @@
     "%K = 100x(C-LLn)/(HHn-LLn)",
     "%D = SMA3(%K)",
     "%D-slow = SMA3(%D)"
-   ]
+   ],
+   "seekh": "Stochastics full: %K = (C-LL)/(HH-LL), %D = SMA(%K), %D-slow",
+   "torch": "protect"
   },
   {
    "page": 524,
@@ -295,7 +344,9 @@
     "%K = 100x(C-LLn)/(HHn-LLn)",
     "%D = SMA3(%K)",
     "%D-slow = SMA3(%D)"
-   ]
+   ],
+   "seekh": "Stochastics full: %K = (C-LL)/(HH-LL), %D = SMA(%K), %D-slow",
+   "torch": "protect"
   },
   {
    "page": 525,
@@ -308,7 +359,9 @@
     "%K = 100x(C-LLn)/(HHn-LLn)",
     "%D = SMA3(%K)",
     "%D-slow = SMA3(%D)"
-   ]
+   ],
+   "seekh": "Stochastics full: %K = (C-LL)/(HH-LL), %D = SMA(%K), %D-slow",
+   "torch": "protect"
   },
   {
    "page": 526,
@@ -321,7 +374,9 @@
     "%K = 100x(C-LLn)/(HHn-LLn)",
     "%D = SMA3(%K)",
     "%D-slow = SMA3(%D)"
-   ]
+   ],
+   "seekh": "Stochastics full: %K = (C-LL)/(HH-LL), %D = SMA(%K), %D-slow",
+   "torch": "protect"
   },
   {
    "page": 527,
@@ -331,7 +386,8 @@
    "formulas": [
     "BP = C - max(L, Cprev)",
     "DRF = BP x SP"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 528,
@@ -341,7 +397,8 @@
    "formulas": [
     "BP = C - max(L, Cprev)",
     "DRF = BP x SP"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 529,
@@ -350,7 +407,9 @@
    "formulas": [
     "%R = 100x(HHn-C)/(HHn-LLn)",
     "UO = 100x(4*A7+2*A14+A28)/(4+2+1)"
-   ]
+   ],
+   "seekh": "%R (inverse stochastic) - Ultimate Oscillator: 3 periods 7/14/28 weighted 4/2/1 to combine buying-pressure across horizons",
+   "torch": "direction"
   },
   {
    "page": 530,
@@ -359,7 +418,9 @@
    "formulas": [
     "%R = 100x(HHn-C)/(HHn-LLn)",
     "UO = 100x(4*A7+2*A14+A28)/(4+2+1)"
-   ]
+   ],
+   "seekh": "%R (inverse stochastic) - Ultimate Oscillator: 3 periods 7/14/28 weighted 4/2/1 to combine buying-pressure across horizons",
+   "torch": "direction"
   },
   {
    "page": 531,
@@ -368,7 +429,9 @@
    "formulas": [
     "RVI = (C-O)/(H-L) smoothed",
     "AO = SMA5(median) - SMA34(median)"
-   ]
+   ],
+   "seekh": "Ehlers Relative Vigor Index (close-vs-range vigor, SMA-smoothed)",
+   "torch": "direction"
   },
   {
    "page": 532,
@@ -377,7 +440,9 @@
    "formulas": [
     "RVI = (C-O)/(H-L) smoothed",
     "AO = SMA5(median) - SMA34(median)"
-   ]
+   ],
+   "seekh": "Ehlers Relative Vigor Index (close-vs-range vigor, SMA-smoothed)",
+   "torch": "direction"
   },
   {
    "page": 533,
@@ -385,7 +450,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "TSI = EMA13(EMA25(mom))/EMA13(EMA25(|mom|))x100"
-   ]
+   ],
+   "seekh": "Raschke First Cross (RSI re-cross after pullback within trend)",
+   "torch": "protect"
   },
   {
    "page": 534,
@@ -393,7 +460,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "TSI = EMA13(EMA25(mom))/EMA13(EMA25(|mom|))x100"
-   ]
+   ],
+   "seekh": "Raschke First Cross (RSI re-cross after pullback within trend)",
+   "torch": "protect"
   },
   {
    "page": 535,
@@ -403,7 +472,9 @@
     "TRIX = ROC of EMA3(EMA3(EMA3(C)))",
     "velocity = C[i]-C[i-1]",
     "accel = (C[i]-C[i-1])-(C[i-1]-C[i-2])"
-   ]
+   ],
+   "seekh": "TRIX details (triple-EMA ROC + signal)",
+   "torch": "direction"
   },
   {
    "page": 536,
@@ -413,7 +484,9 @@
     "TRIX = ROC of EMA3(EMA3(EMA3(C)))",
     "velocity = C[i]-C[i-1]",
     "accel = (C[i]-C[i-1])-(C[i-1]-C[i-2])"
-   ]
+   ],
+   "seekh": "TRIX details (triple-EMA ROC + signal)",
+   "torch": "direction"
   },
   {
    "page": 537,
@@ -422,7 +495,8 @@
    "seekh": "velocity~=0 AND accel~=0 jointly flag range regime - cheap 2-number chop detector",
    "formulas": [
     "SAR/AF parabolic step"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 538,
@@ -431,47 +505,57 @@
    "seekh": "velocity~=0 AND accel~=0 jointly flag range regime - cheap 2-number chop detector",
    "formulas": [
     "SAR/AF parabolic step"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 539,
    "kya": "Kestner oscillator + ADX filter (only take oscillator signals when ADX confirms trend); Cambridge Hook: outside reversal day + RSI>60 + volume/OI confirmation - OI data unavailable for our class",
-   "bake_status": "T4-ALIGNED"
+   "bake_status": "T4-ALIGNED",
+   "seekh": "Kestner oscillator + ADX filter (only take oscillator signals when ADX confirms trend)",
+   "torch": "direction"
   },
   {
    "page": 540,
    "kya": "Kestner oscillator + ADX filter (only take oscillator signals when ADX confirms trend); Cambridge Hook: outside reversal day + RSI>60 + volume/OI confirmation - OI data unavailable for our class",
-   "bake_status": "T4-ALIGNED"
+   "bake_status": "T4-ALIGNED",
+   "seekh": "Kestner oscillator + ADX filter (only take oscillator signals when ADX confirms trend)",
+   "torch": "direction"
   },
   {
    "page": 541,
    "kya": "oscillator family wrap: composite readings, multi-indicator confirmation caution (correlated indicators double-count same information)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count"
+   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count",
+   "torch": "protect"
   },
   {
    "page": 542,
    "kya": "oscillator family wrap: composite readings, multi-indicator confirmation caution (correlated indicators double-count same information)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count"
+   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count",
+   "torch": "protect"
   },
   {
    "page": 543,
    "kya": "oscillator family wrap: composite readings, multi-indicator confirmation caution (correlated indicators double-count same information)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count"
+   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count",
+   "torch": "protect"
   },
   {
    "page": 544,
    "kya": "oscillator family wrap: composite readings, multi-indicator confirmation caution (correlated indicators double-count same information)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count"
+   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count",
+   "torch": "protect"
   },
   {
    "page": 545,
    "kya": "oscillator family wrap: composite readings, multi-indicator confirmation caution (correlated indicators double-count same information)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count"
+   "seekh": "stacking correlated oscillators = fake confirmation - diversity must be in information source, not formula count",
+   "torch": "protect"
   },
   {
    "page": 546,
@@ -479,7 +563,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "divergence: price HH + momentum lower-high"
-   ]
+   ],
+   "seekh": "MOMENTUM DIVERGENCE section opens: bearish divergence = prices rising while momentum falling",
+   "torch": "direction"
   },
   {
    "page": 547,
@@ -487,30 +573,37 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "divergence: price HH + momentum lower-high"
-   ]
+   ],
+   "seekh": "MOMENTUM DIVERGENCE section opens: bearish divergence = prices rising while momentum falling",
+   "torch": "direction"
   },
   {
    "page": 548,
    "kya": "divergence trading rules: enter at 2nd peak or MACD signal cross; exit at neutral/midpoint; exit if momentum exceeds last peak (invalidation)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "divergence invalidation rule: momentum new-high kills the setup - defined risk"
+   "seekh": "divergence invalidation rule: momentum new-high kills the setup - defined risk",
+   "torch": "loss-kam"
   },
   {
    "page": 549,
    "kya": "divergence trading rules: enter at 2nd peak or MACD signal cross; exit at neutral/midpoint; exit if momentum exceeds last peak (invalidation)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "divergence invalidation rule: momentum new-high kills the setup - defined risk"
+   "seekh": "divergence invalidation rule: momentum new-high kills the setup - defined risk",
+   "torch": "loss-kam"
   },
   {
    "page": 550,
    "kya": "anticipating divergence: enter at new price high while momentum still below prior peak (early, more signals, more risk); single/double/triple divergences; alternating peaks",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "anticipating divergence: enter at new price high while momentum still below prior peak (early, more signals, more risk)",
+   "torch": "protect"
   },
   {
    "page": 551,
    "kya": "programming divergence (TSM Divergence): swing-peak detection with strength% (5% default), stochastic-based divergence automation - the automated spec we mirrored in K5-G5",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "automatable spec: swing peaks + strength threshold - no discretion needed"
+   "seekh": "automatable spec: swing peaks + strength threshold - no discretion needed",
+   "torch": "none"
   },
   {
    "page": 552,
@@ -518,7 +611,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "slope divergence: sign(slope(price,n)) != sign(slope(momentum,n))"
-   ]
+   ],
+   "seekh": "SLOPE divergence: price-slope vs momentum-slope conflict over same window - works without needing peaks (more robust)",
+   "torch": "direction"
   },
   {
    "page": 553,
@@ -526,49 +621,58 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "slope divergence: sign(slope(price,n)) != sign(slope(momentum,n))"
-   ]
+   ],
+   "seekh": "SLOPE divergence: price-slope vs momentum-slope conflict over same window - works without needing peaks (more robust)",
+   "torch": "direction"
   },
   {
    "page": 554,
    "kya": "CH9 final comments: indicator stuck at extreme = period too short; never reaches extreme = too long; trending market keeps indicator pinned (oscillator death in trends)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "oscillator calibration diagnostic: pinned-at-extreme -> shorten period; never-extreme -> lengthen"
+   "seekh": "oscillator calibration diagnostic: pinned-at-extreme -> shorten period; never-extreme -> lengthen",
+   "torch": "protect"
   },
   {
    "page": 555,
    "kya": "CH9 final comments: indicator stuck at extreme = period too short; never reaches extreme = too long; trending market keeps indicator pinned (oscillator death in trends)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "oscillator calibration diagnostic: pinned-at-extreme -> shorten period; never-extreme -> lengthen"
+   "seekh": "oscillator calibration diagnostic: pinned-at-extreme -> shorten period; never-extreme -> lengthen",
+   "torch": "protect"
   },
   {
    "page": 556,
    "kya": "CH10 opens (title: Seasonality and Calendar Patterns - batch-plan 'Breakout Systems' title corrected): seasonality never disappears because storage/carry economics force producers/consumers to behave on calendar",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "seasonality survives only where a physical/economic cause forces calendar behaviour"
+   "seekh": "seasonality survives only where a physical/economic cause forces calendar behaviour",
+   "torch": "protect"
   },
   {
    "page": 557,
    "kya": "CH10 opens (title: Seasonality and Calendar Patterns - batch-plan 'Breakout Systems' title corrected): seasonality never disappears because storage/carry economics force producers/consumers to behave on calendar",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "seasonality survives only where a physical/economic cause forces calendar behaviour"
+   "seekh": "seasonality survives only where a physical/economic cause forces calendar behaviour",
+   "torch": "protect"
   },
   {
    "page": 558,
    "kya": "cash vs back-adjusted futures data problem: percentages computed on back-adjusted series are INVALID (price level distorted); wheat 1965 cash $1.72 vs adjusted $12.45 example",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "never compute percentage seasonality on back-adjusted futures - level distortion poisons ratios"
+   "seekh": "never compute percentage seasonality on back-adjusted futures - level distortion poisons ratios",
+   "torch": "protect"
   },
   {
    "page": 559,
    "kya": "cash vs back-adjusted futures data problem: percentages computed on back-adjusted series are INVALID (price level distorted); wheat 1965 cash $1.72 vs adjusted $12.45 example",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "never compute percentage seasonality on back-adjusted futures - level distortion poisons ratios"
+   "seekh": "never compute percentage seasonality on back-adjusted futures - level distortion poisons ratios",
+   "torch": "protect"
   },
   {
    "page": 560,
    "kya": "cash vs back-adjusted futures data problem: percentages computed on back-adjusted series are INVALID (price level distorted); wheat 1965 cash $1.72 vs adjusted $12.45 example",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "never compute percentage seasonality on back-adjusted futures - level distortion poisons ratios"
+   "seekh": "never compute percentage seasonality on back-adjusted futures - level distortion poisons ratios",
+   "torch": "protect"
   },
   {
    "page": 561,
@@ -578,7 +682,8 @@
    "tables": [
     "10.1",
     "10.2"
-   ]
+   ],
+   "torch": "none"
   },
   {
    "page": 562,
@@ -588,61 +693,78 @@
    "tables": [
     "10.1",
     "10.2"
-   ]
+   ],
+   "torch": "none"
   },
   {
    "page": 563,
    "kya": "wheat seasonal pattern detail; cash-vs-futures comparison distortion (Table 10.3, Fig 10.2): convergence effects bend futures seasonality vs cash",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "wheat seasonal pattern detail",
+   "torch": "protect"
   },
   {
    "page": 564,
    "kya": "wheat seasonal pattern detail; cash-vs-futures comparison distortion (Table 10.3, Fig 10.2): convergence effects bend futures seasonality vs cash",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "wheat seasonal pattern detail",
+   "torch": "protect"
   },
   {
    "page": 565,
    "kya": "trading seasonal in futures vs ETFs: ETFs (CORN/WEAT/SUGAR/JO) track CASH better than futures rolls; execution choice matters",
-   "bake_status": "T4-ALIGNED"
+   "bake_status": "T4-ALIGNED",
+   "seekh": "trading seasonal in futures vs ETFs: ETFs (CORN/WEAT/SUGAR/JO) track CASH better than futures rolls",
+   "torch": "none"
   },
   {
    "page": 566,
    "kya": "trading seasonal in futures vs ETFs: ETFs (CORN/WEAT/SUGAR/JO) track CASH better than futures rolls; execution choice matters",
-   "bake_status": "T4-ALIGNED"
+   "bake_status": "T4-ALIGNED",
+   "seekh": "trading seasonal in futures vs ETFs: ETFs (CORN/WEAT/SUGAR/JO) track CASH better than futures rolls",
+   "torch": "none"
   },
   {
    "page": 567,
    "kya": "seasonal extremes: cotton +45% Sep vs -22% Oct downside - asymmetric seasonal windows; small-sample warnings",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "seasonal extremes: cotton +45% Sep vs -22% Oct downside - asymmetric seasonal windows",
+   "torch": "protect"
   },
   {
    "page": 568,
    "kya": "seasonal extremes: cotton +45% Sep vs -22% Oct downside - asymmetric seasonal windows; small-sample warnings",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "seasonal extremes: cotton +45% Sep vs -22% Oct downside - asymmetric seasonal windows",
+   "torch": "protect"
   },
   {
    "page": 569,
    "kya": "stocks seasonality: single-name patterns (LUV), Amazon/eBay patterns shifting over years (pattern decay), platinum->Ford leading-relationship example (input-cost leader lags)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "single-name seasonal patterns DECAY - re-estimate per era"
+   "seekh": "single-name seasonal patterns DECAY - re-estimate per era",
+   "torch": "protect"
   },
   {
    "page": 570,
    "kya": "stocks seasonality: single-name patterns (LUV), Amazon/eBay patterns shifting over years (pattern decay), platinum->Ford leading-relationship example (input-cost leader lags)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "single-name seasonal patterns DECAY - re-estimate per era"
+   "seekh": "single-name seasonal patterns DECAY - re-estimate per era",
+   "torch": "protect"
   },
   {
    "page": 571,
    "kya": "volatility-by-month: wheat June USDA-report spike; heating oil Dec/Jan peak -> 'reduce position size to maintain consistent risk' = VOL-SCALED SIZING doctrine (Kaufman prescribes what our ARM does)",
    "bake_status": "T4-CONFIRMED",
-   "seekh": "Kaufman p570-572 independently prescribes vol-scaled sizing = our AdaptiveRiskManager core - engine CONFIRMED"
+   "seekh": "Kaufman p570-572 independently prescribes vol-scaled sizing = our AdaptiveRiskManager core - engine CONFIRMED",
+   "torch": "loss-kam"
   },
   {
    "page": 572,
    "kya": "volatility-by-month: wheat June USDA-report spike; heating oil Dec/Jan peak -> 'reduce position size to maintain consistent risk' = VOL-SCALED SIZING doctrine (Kaufman prescribes what our ARM does)",
    "bake_status": "T4-CONFIRMED",
-   "seekh": "Kaufman p570-572 independently prescribes vol-scaled sizing = our AdaptiveRiskManager core - engine CONFIRMED"
+   "seekh": "Kaufman p570-572 independently prescribes vol-scaled sizing = our AdaptiveRiskManager core - engine CONFIRMED",
+   "torch": "loss-kam"
   },
   {
    "page": 573,
@@ -651,7 +773,9 @@
    "formulas": [
     "X = T + S + R (additive)",
     "X = T x S x R (multiplicative)"
-   ]
+   ],
+   "seekh": "time-series decomposition: additive vs multiplicative models",
+   "torch": "direction"
   },
   {
    "page": 574,
@@ -660,7 +784,9 @@
    "formulas": [
     "X = T + S + R (additive)",
     "X = T x S x R (multiplicative)"
-   ]
+   ],
+   "seekh": "time-series decomposition: additive vs multiplicative models",
+   "torch": "direction"
   },
   {
    "page": 575,
@@ -669,22 +795,30 @@
    "formulas": [
     "X = T + S + R (additive)",
     "X = T x S x R (multiplicative)"
-   ]
+   ],
+   "seekh": "time-series decomposition: additive vs multiplicative models",
+   "torch": "direction"
   },
   {
    "page": 576,
    "kya": "detrending: first differences vs centered 12-month lagged MA; why detrend before isolating seasonal; artifacts of each method",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "detrending: first differences vs centered 12-month lagged MA",
+   "torch": "protect"
   },
   {
    "page": 577,
    "kya": "detrending: first differences vs centered 12-month lagged MA; why detrend before isolating seasonal; artifacts of each method",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "detrending: first differences vs centered 12-month lagged MA",
+   "torch": "protect"
   },
   {
    "page": 578,
    "kya": "detrending: first differences vs centered 12-month lagged MA; why detrend before isolating seasonal; artifacts of each method",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "detrending: first differences vs centered 12-month lagged MA",
+   "torch": "protect"
   },
   {
    "page": 579,
@@ -693,7 +827,9 @@
    "formulas": [
     "link relative = M_t/M_(t-1)",
     "chain index = cumprod of avg links"
-   ]
+   ],
+   "seekh": "Method of Yearly Averages (align years, average by month)",
+   "torch": "direction"
   },
   {
    "page": 580,
@@ -702,7 +838,9 @@
    "formulas": [
     "link relative = M_t/M_(t-1)",
     "chain index = cumprod of avg links"
-   ]
+   ],
+   "seekh": "Method of Yearly Averages (align years, average by month)",
+   "torch": "direction"
   },
   {
    "page": 581,
@@ -711,17 +849,23 @@
    "formulas": [
     "link relative = M_t/M_(t-1)",
     "chain index = cumprod of avg links"
-   ]
+   ],
+   "seekh": "Method of Yearly Averages (align years, average by month)",
+   "torch": "direction"
   },
   {
    "page": 582,
    "kya": "Moving Average Method (12-month centered MA, midpoint lag-6 problem); X-11/X-12-ARIMA (Census Bureau official; intervention analysis; CPI conflict-of-interest note)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Moving Average Method (12-month centered MA, midpoint lag-6 problem)",
+   "torch": "protect"
   },
   {
    "page": 583,
    "kya": "Moving Average Method (12-month centered MA, midpoint lag-6 problem); X-11/X-12-ARIMA (Census Bureau official; intervention analysis; CPI conflict-of-interest note)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Moving Average Method (12-month centered MA, midpoint lag-6 problem)",
+   "torch": "protect"
   },
   {
    "page": 584,
@@ -729,7 +873,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "Winter's: level/trend/seasonal triple update"
-   ]
+   ],
+   "seekh": "STL (Loess) seasonal decomposition - robust local regression",
+   "torch": "direction"
   },
   {
    "page": 585,
@@ -737,7 +883,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "Winter's: level/trend/seasonal triple update"
-   ]
+   ],
+   "seekh": "STL (Loess) seasonal decomposition - robust local regression",
+   "torch": "direction"
   },
   {
    "page": 586,
@@ -745,7 +893,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "tables": [
     "commodity rule tables"
-   ]
+   ],
+   "seekh": "trading rules per commodity: heating oil buy last day Dec -> exit Apr",
+   "torch": "loss-kam"
   },
   {
    "page": 587,
@@ -753,7 +903,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "tables": [
     "commodity rule tables"
-   ]
+   ],
+   "seekh": "trading rules per commodity: heating oil buy last day Dec -> exit Apr",
+   "torch": "loss-kam"
   },
   {
    "page": 588,
@@ -761,79 +913,100 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "tables": [
     "commodity rule tables"
-   ]
+   ],
+   "seekh": "trading rules per commodity: heating oil buy last day Dec -> exit Apr",
+   "torch": "loss-kam"
   },
   {
    "page": 589,
    "kya": "Bullish/Bearish years: January mean-reversion rule - buy if Jan price < 5-yr Jan average; year-classification approach",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Bullish/Bearish years: January mean-reversion rule - buy if Jan price < 5-yr Jan average",
+   "torch": "direction"
   },
   {
    "page": 590,
    "kya": "Bullish/Bearish years: January mean-reversion rule - buy if Jan price < 5-yr Jan average; year-classification approach",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Bullish/Bearish years: January mean-reversion rule - buy if Jan price < 5-yr Jan average",
+   "torch": "direction"
   },
   {
    "page": 591,
    "kya": "Seasonal vs Nonseasonal years: April<January = seasonal year -> sell end-April to end-Sep; nonseasonal (April>Jan & July>Apr) -> sell end-July to end-Nov; 9/12 and 9/10 profitable-year stats",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "conditional seasonality: classify the year FIRST, then apply that class's rule"
+   "seekh": "conditional seasonality: classify the year FIRST, then apply that class's rule",
+   "torch": "direction"
   },
   {
    "page": 592,
    "kya": "Seasonal vs Nonseasonal years: April<January = seasonal year -> sell end-April to end-Sep; nonseasonal (April>Jan & July>Apr) -> sell end-July to end-Nov; 9/12 and 9/10 profitable-year stats",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "conditional seasonality: classify the year FIRST, then apply that class's rule"
+   "seekh": "conditional seasonality: classify the year FIRST, then apply that class's rule",
+   "torch": "direction"
   },
   {
    "page": 593,
    "kya": "currency effects: Canadian dollar 30-40% seasonal swings; Dollar Index as proxy; fundamentals-cause filter for FX seasonality (weak)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "currency effects: Canadian dollar 30-40% seasonal swings",
+   "torch": "direction"
   },
   {
    "page": 594,
    "kya": "currency effects: Canadian dollar 30-40% seasonal swings; Dollar Index as proxy; fundamentals-cause filter for FX seasonality (weak)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "currency effects: Canadian dollar 30-40% seasonal swings",
+   "torch": "direction"
   },
   {
    "page": 595,
    "kya": "Bernstein seasonal study + seasonal calendar format; weekly reliability thresholds 64%/36% (only trade weeks beyond threshold)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "Bernstein threshold doctrine: trade only calendar weeks with historical reliability outside 36-64% band"
+   "seekh": "Bernstein threshold doctrine: trade only calendar weeks with historical reliability outside 36-64% band",
+   "torch": "none"
   },
   {
    "page": 596,
    "kya": "Bernstein seasonal study + seasonal calendar format; weekly reliability thresholds 64%/36% (only trade weeks beyond threshold)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "Bernstein threshold doctrine: trade only calendar weeks with historical reliability outside 36-64% band"
+   "seekh": "Bernstein threshold doctrine: trade only calendar weeks with historical reliability outside 36-64% band",
+   "torch": "none"
   },
   {
    "page": 597,
    "kya": "book/website references: Kaeppel 'Seasonal Stock Market Trends' flagged as the stock-seasonality reference; Formula Research (Freeburg) notes",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "book/website references: Kaeppel 'Seasonal Stock Market Trends' flagged as the stock-seasonality reference",
+   "torch": "protect"
   },
   {
    "page": 598,
    "kya": "book/website references: Kaeppel 'Seasonal Stock Market Trends' flagged as the stock-seasonality reference; Formula Research (Freeburg) notes",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "book/website references: Kaeppel 'Seasonal Stock Market Trends' flagged as the stock-seasonality reference",
+   "torch": "protect"
   },
   {
    "page": 599,
    "kya": "stock market seasonality: SPY/QQQ/DIA - summer weak, Oct-Dec strong, April+November best % profitable years; 'Buy in May and go away NO LONGER WORKS' (Kaufman's own update)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "Hirsch May-exit is DEAD per Kaufman himself - era-shifted doctrine"
+   "seekh": "Hirsch May-exit is DEAD per Kaufman himself - era-shifted doctrine",
+   "torch": "loss-kam"
   },
   {
    "page": 600,
    "kya": "stock market seasonality: SPY/QQQ/DIA - summer weak, Oct-Dec strong, April+November best % profitable years; 'Buy in May and go away NO LONGER WORKS' (Kaufman's own update)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "Hirsch May-exit is DEAD per Kaufman himself - era-shifted doctrine"
+   "seekh": "Hirsch May-exit is DEAD per Kaufman himself - era-shifted doctrine",
+   "torch": "loss-kam"
   },
   {
    "page": 601,
    "kya": "stock market seasonality: SPY/QQQ/DIA - summer weak, Oct-Dec strong, April+November best % profitable years; 'Buy in May and go away NO LONGER WORKS' (Kaufman's own update)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "Hirsch May-exit is DEAD per Kaufman himself - era-shifted doctrine"
+   "seekh": "Hirsch May-exit is DEAD per Kaufman himself - era-shifted doctrine",
+   "torch": "loss-kam"
   },
   {
    "page": 602,
@@ -841,7 +1014,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "10.39 SPY monthly seasonality"
-   ]
+   ],
+   "seekh": "monthly-pattern detail and figures for SPY/QQQ/DIA",
+   "torch": "direction"
   },
   {
    "page": 603,
@@ -849,7 +1024,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "10.39 SPY monthly seasonality"
-   ]
+   ],
+   "seekh": "monthly-pattern detail and figures for SPY/QQQ/DIA",
+   "torch": "direction"
   },
   {
    "page": 604,
@@ -857,22 +1034,30 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "10.39 SPY monthly seasonality"
-   ]
+   ],
+   "seekh": "monthly-pattern detail and figures for SPY/QQQ/DIA",
+   "torch": "direction"
   },
   {
    "page": 605,
    "kya": "Holiday Effect: Merrill 1897-1964 day-before-holiday 67.9% up, Thanksgiving->New Year 74%; Kaeppel rule buy close 3rd day before holiday, sell close 2 days later; Fosback buy 2 days before holiday 880% 1928-1975, 70% profitable; Freeburg update: still profitable but less impressive; also bonds",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Holiday Effect: Merrill 1897-1964 day-before-holiday 67.9% up, Thanksgiving->New Year 74%",
+   "torch": "direction"
   },
   {
    "page": 606,
    "kya": "Holiday Effect: Merrill 1897-1964 day-before-holiday 67.9% up, Thanksgiving->New Year 74%; Kaeppel rule buy close 3rd day before holiday, sell close 2 days later; Fosback buy 2 days before holiday 880% 1928-1975, 70% profitable; Freeburg update: still profitable but less impressive; also bonds",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Holiday Effect: Merrill 1897-1964 day-before-holiday 67.9% up, Thanksgiving->New Year 74%",
+   "torch": "direction"
   },
   {
    "page": 607,
    "kya": "Holiday Effect: Merrill 1897-1964 day-before-holiday 67.9% up, Thanksgiving->New Year 74%; Kaeppel rule buy close 3rd day before holiday, sell close 2 days later; Fosback buy 2 days before holiday 880% 1928-1975, 70% profitable; Freeburg update: still profitable but less impressive; also bonds",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Holiday Effect: Merrill 1897-1964 day-before-holiday 67.9% up, Thanksgiving->New Year 74%",
+   "torch": "direction"
   },
   {
    "page": 608,
@@ -880,7 +1065,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "Dec day-pattern"
-   ]
+   ],
+   "seekh": "Christmas Cheer: December intra-month day-pattern - positive start, mid-month sag, negative last 2 days",
+   "torch": "direction"
   },
   {
    "page": 609,
@@ -888,7 +1075,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "Dec day-pattern"
-   ]
+   ],
+   "seekh": "Christmas Cheer: December intra-month day-pattern - positive start, mid-month sag, negative last 2 days",
+   "torch": "direction"
   },
   {
    "page": 610,
@@ -896,7 +1085,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "Dec day-pattern"
-   ]
+   ],
+   "seekh": "Christmas Cheer: December intra-month day-pattern - positive start, mid-month sag, negative last 2 days",
+   "torch": "direction"
   },
   {
    "page": 611,
@@ -904,7 +1095,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "Dec day-pattern"
-   ]
+   ],
+   "seekh": "Christmas Cheer: December intra-month day-pattern - positive start, mid-month sag, negative last 2 days",
+   "torch": "direction"
   },
   {
    "page": 612,
@@ -916,7 +1109,8 @@
    ],
    "formulas": [
     "pattern: by trading-day-of-month position, ignore dates"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 613,
@@ -924,7 +1118,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "S&P rule: long from last-day close to 3rd-trading-day close"
-   ]
+   ],
+   "seekh": "Trading rules: 10-yr rates buy close 4-6 days before month-end, exit last day",
+   "torch": "loss-kam"
   },
   {
    "page": 614,
@@ -935,7 +1131,8 @@
     "10.42",
     "10.43",
     "10.44"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 615,
@@ -946,7 +1143,8 @@
     "10.42",
     "10.43",
     "10.44"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 616,
@@ -957,7 +1155,8 @@
     "10.42",
     "10.43",
     "10.44"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 617,
@@ -965,7 +1164,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "tables": [
     "10.12"
-   ]
+   ],
+   "seekh": "January Effect/barometer: first-5-days direction + full-January -> year prediction",
+   "torch": "protect"
   },
   {
    "page": 618,
@@ -976,24 +1177,29 @@
     "10.45",
     "10.46",
     "10.47"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 619,
    "kya": "COMMON SENSE AND SEASONALITY: restrict seasonal analysis to weather/consumer-behaviour markets (grains, livestock, energy, holiday retail); financial markets (bonds, FX) have no forced calendar cause; if pattern lacks explainable fundamentals - AVOID",
    "bake_status": "T4-CONFIRMED",
-   "seekh": "no-fundamental-cause seasonal = discard rule (discipline filter, matches our ILAAJ cause-first doctrine)"
+   "seekh": "no-fundamental-cause seasonal = discard rule (discipline filter, matches our ILAAJ cause-first doctrine)",
+   "torch": "protect"
   },
   {
    "page": 620,
    "kya": "Being Too Specific about Targets: weather/human behaviour not precise - optimal DAY-of-year entries don't survive; storage shifts move farmer selling; weekly too specific, MONTHLY data is the right grain; use overbought/oversold tools to time inside the seasonal window; averaging-in always safe",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "seasonal = window, not day - pair calendar window with tactical trigger"
+   "seekh": "seasonal = window, not day - pair calendar window with tactical trigger",
+   "torch": "protect"
   },
   {
    "page": 621,
    "kya": "CH10 notes (16 footnotes: Handmaker filters, X-11/X-12 Census, Henderson WA, Winter's sources, agweb/NOAA weather data, Merrill 1966, Freeburg Formula Research, Kaeppel, Fosback, Hirsch)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Handmaker filters, X-11/X-12 Census, Henderson WA, Winter's sources, agweb/NOAA weather data, Merrill 1966, Freeburg Formula Research, Kaeppel, Fosback, Hirsch)",
+   "torch": "direction"
   }
  ],
  "summary": {
@@ -1017,5 +1223,13 @@
  "queued_cells": [
   "K5-B5 PENDING-EXTERNAL (carried)",
   "G1/G2/G7 engine-apply blocked by T6 class-mismatch (documented)"
- ]
+ ],
+ "zero_miss_check": {
+  "total": 131,
+  "all_have_seekh": true,
+  "all_have_torch": true,
+  "seekh_backfill": "75 added",
+  "torch_backfill": "131 added"
+ },
+ "seekh_torch_backfill_note": "seekh distilled from existing kya (old 1561-page PDF pagination; content-based, not re-mapped) + UNIVERSAL MANTRA TORCH tags retro-applied"
 }

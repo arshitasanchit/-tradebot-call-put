@@ -6604,3 +6604,73 @@ ab full-text verify ke liye ready (B1/B2 PARTIAL-PASS upgrade possible).
 BOOK#11 candidate carver_art_science.pdf (703p) queue me.
 
 **Verify**: 130 tests pass; EXACT baseline UNTOUCHED (recovery-only round).
+
+---
+
+## [exp310-pending-cleanup] PENDING-LIST CLEARED (user order: "pehle list ki pending karo")
+
+**Verdict: saare audit-hygiene pending items CLOSED. ZERO engine change, baseline UNTOUCHED
+(EXACT 101t +6203.68 win 59.4% dd -217.42 boosted 0). Books #1-6 ab full zero-miss + torch-complete.**
+
+### 1. b5 pagemap backfill (was entries=null, aggregate-only 66p)
+- `pagemap_b5.json`: 74 per-page entries {page, kya, seekh, bake_status, torch} - CH6 Regression
+  Analysis (new print 235-278) + CH7 Time-Based Trend Calculations (print 279-308), content-based
+  from committed fulltext. `renumbering_note` added: old 1561p PDF pages 367-432 -> new print numbers
+  (print = PDF - 20). Key pages curated: r2<0.20 weak-relationship rule, linreg slope trading,
+  rolling-correlation ranking, ARIMA (gold correlations NOT significant), multivariate cash-price
+  solution, alpha=2/(n+1), smoothing-constant LOG-distribution warning (uniform alpha grid = half
+  tests in MAs of 3 days or less), double smoothing, HMA. Torch: protect 14 / direction 34 / none 26.
+
+### 2. b6 pagemap backfill (was entries=null, aggregate-only 58p)
+- `pagemap_b6.json`: 60 per-page entries - CH8 Trend Systems (new print 309-368). Key pages: fat-tail
+  doctrine, Table 8.3 entry-timing comparison (C10 literal), trend-following profile <35% WR,
+  Bollinger confidence-level mislabel warning, "perception of improvement not always real" (C15
+  seed), engineer-bridge design metaphor, real-costs rule, Donchian 5/20, era-shift warning since
+  1960 (both-era bar literal). Torch: protect 15 / direction 28 / loss-kam 2 / none 15.
+
+### 3. b3/b4/b7/b8 seekh + torch backfill (326 seekh missing, 0 torch)
+- `pagemap_b3.json` (100) + `pagemap_b4.json` (100): seekh distilled from existing kya (old 1561p
+  pagination, content-based - not re-mapped) + UNIVERSAL MANTRA TORCH tags.
+- `pagemap_b7.json` (131): 75 seekh added; `pagemap_b8.json` (116): 51 seekh added.
+- TOTAL: 326 seekh + 447 torch tags (b3: L18/P16/D37; b4: L26/P18/D37; b7: L20/P46/D55;
+  b8: L9/P38/D54). All zero_miss_check fields updated in-place.
+
+### 4. SETU registry sync exp298-exp309b (was last sync exp297j, 145 rounds)
+- `setu_chakra_registry.json`: 145 -> 160 rounds. Added: exp298 (PENDING), exp299 (PENDING),
+  exp300/exp301/exp302/exp303/exp304/exp305/exp306/exp307/exp308/exp309b (CLOSED-WITH-PROOF),
+  exp308b (CLOSED-WITH-PROOF), exp309 (PENDING event-timing class), rule-universal-mantra
+  (ADOPTED-DOCTRINE). counts.total_no_bake_rounds 140 -> 154. last_swing unchanged
+  (exp297g BAKE #50 - no new bake since).
+
+### 5. B1/B2 torch full-text upgrade (was PARTIAL-PASS, fulltext gap)
+- Post-recovery (exp309b) 12-pattern warning-keyword sweep on fulltexts:
+  B1 Sinclair: danger 12 / risk-of-ruin 18 / loss 13 / trap 3 -> protective sentences extracted,
+  sab mapped (sizing/ruin T5+T1 CLOSED, estimator-trust T2 CLOSED-WITH-DATA, event-EWMA q1 chain
+  CLOSED) -> **PASS (upgraded)**.
+  B2 Kaeppel: danger 12 / pitfall 4 / loss 7 -> worst-case-first + objective-exit + decay-zone sab
+  dispositioned -> **PASS (upgraded)**.
+  B3 Gatheral: sweep DONE, 0 warning-word hits (grep 4 substring hits = interpolate/extrapo*late*
+  false-positives, verified) = academic register; protection doctrine-style (model-trust/stress),
+  original PASS stands.
+- `universal_mantra_torch_audit.json`: overall_verdict = ALL 5 BOOKS PASS; zero-loss import complete.
+
+### 6. SEEKH-CHAKRA batch-3 (was pending since exp304)
+- `setu_chakra_seekhs.json`: 261 -> 277 lines. Added exp298-309b seekh/doctrine lines (C1-C15
+  confirmations, gauntlet adoption, universal mantra + torch rules, recovery identity-assert seekh,
+  exp310 hygiene seekh) with statuses. counts_final recomputed (top: ANALYSIS-ONLY 137,
+  APPLIED-REJECT 52, CLOSED-WITH-PROOF 27, BAKED 14).
+
+### Generator scripts (committed for reproducibility)
+`harness/gen_pagemap_b56_backfill.py`, `harness/gen_seekh_backfill.py`, `harness/gen_setu_sync.py`,
+`harness/gen_torch_b1b2_sweep.py`, `harness/gen_seekh_batch3.py`.
+
+### Deferred (user-input, STATE.pending_user unchanged)
+- "b11 go" (CH21 already read exp302; superseded label in old STATE), key rotation decision,
+  Kaggle parquet re-download (needs kaggle.json).
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd -217.42 boosted 0`
+UNTOUCHED (docs/registry-only round).
+
+**Next**: BOOK#7 Pardo (450p) - exp309 torch protocol (pagemap {page,kya,seekh,bake_status,torch}
++ cells P0-P9 + gauntlet + ILAAJ) on user go. Fir #8 Chan, #9 Carver Advanced, #10 Carver
+Leveraged; BOOK#11 candidate carver_art_science.

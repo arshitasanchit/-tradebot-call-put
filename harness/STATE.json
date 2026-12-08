@@ -2,8 +2,8 @@
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
  "last_exp": 309,
  "next_exp": 310,
- "last_round_name": "exp309-BOOK6-AFML-READ (481/481 pages torch-enabled, cells P0-P9 + gauntlet, ZERO BAKE: P5b CUSUM-fade scan-stage KILL (monsters 259% of net, era fail); P7 bet-sizing ALL FAIL tv bar = C15 6TH CONFIRM; P1 FFD d* 0.25-0.35 CONFIRMED; P2 purging/embargo leakage CONFIRMED; P6 OTR grid RW-coincidence CONFIRMED)",
- "last_round_commit": "exp309-book6-afml-read",
+ "last_round_name": "exp310-pending-cleanup (user order \"pehle list ki pending karo\"): b5 pagemap backfill 74 entries (CH6 print 235-278 + CH7 279-308, renumbering note old-1561p->new-print), b6 backfill 60 entries (CH8 print 309-368), b3/b4/b7/b8 seekh backfill 326 + torch retro 447, SETU registry sync 145->160 rounds (exp298-309b + rule-universal-mantra), B1/B2 torch upgraded PARTIAL-PASS->PASS (fulltext sweep post-recovery; B3 verified), SEEKH-CHAKRA batch-3 261->277 lines. ZERO engine change, baseline UNTOUCHED.",
+ "last_round_commit": "exp310-pending-cleanup",
  "last_housekeeping": "import sweep 2: 8 Kaggle dudesurfin SPY-EOD parquets LOST (/tmp-only, ledger #7 OPEN — derived exp222_daily_gex.csv survivor committed); books 22/22 extracts match; VIX chain complete; bootstrap PASS",
  "official_baseline": {
   "net": 6203.68,
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "RECOVERY DONE exp309b: B1-B4 PDFs+fulltexts repo me (books/sinclair_volatility_trading.pdf, kaeppel_option_traders_guide.pdf, gatheral_volatility_surface.pdf, systematic_trading.pdf) - Books #1-4 zero-loss import gap CLOSED. NEXT: BOOK#7 Pardo (450p) torch protocol, fir #8 Chan, #9 Carver Advanced, #10 Carver Leveraged; BOOK#11 candidate carver_art_science (703p). Books #1-4 fulltexts ab available - chaaho toh B1/B2 PARTIAL-PASS torch audits full-text verify se upgrade kar sakte hain.",
+ "next_action": "PENDING LIST CLEARED (exp310): saare audit hygiene items done - pagemaps b1-b15 zero-miss (b2 dict-form OK, b5 74 + b6 60 entries added), b3/b4/b7/b8 seekh+torch complete, SETU registry current, B1-B3 torch fulltext-verified, SEEKH-CHAKRA batch-3 synced. NEXT: BOOK#7 Pardo (450p) torch protocol, fir #8 Chan (225p), #9 Carver Advanced (703p), #10 Carver Leveraged (370p); BOOK#11 candidate carver_art_science (703p, books/ me unread).",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",
@@ -150,8 +150,8 @@
    "trigger": "base-dd improvement ya data-growth"
   }
  ],
- "resume_point_name": "LOLIPOP POINT",
- "resume_note": "SEEKH-CHAKRA yahan se continue hoga (user-named LOLIPOP POINT, exp282 ke baad). Batch-3: (A) OI yfinance retry (US-hours 14:30-21:00 UTC, SPY option-chain = naya data-axis), (B) cycle-timing gate quantification, (C) blocked waits: LOG_tail originals (older-chat-backup), official_stack.py reconcile. exp282 state: stack 10/10 LOO-validated, worker bug fixed, baseline untouched.",
+ "resume_point_name": "BOOKS-QUEUE-RESUME (exp310 cleanup done)",
+ "resume_note": "Pending-list cleanup round COMPLETE. Books #1-6 read+torch complete, all pagemaps/registries synced. Next book on user go: BOOK#7 Pardo. pending_user unchanged: b11 go / key rotation / Kaggle parquet.",
  "bakes_total": 50,
  "bakes_active": 49,
  "max_dd_note": "BAKE #50 (exp297g): after-loss size mult 1.75x fires only on prev-VIX>=30 days AND balance within 0.5pct of equity-peak (rebound-regime gate). Official EXACT unchanged +6,203.68 (condition never fires there). 10y +25,538.47 (+211.45). Disable switch: OV al_hot_mult=0.0. Predecessor BAKE #49 sanity gate unchanged.",

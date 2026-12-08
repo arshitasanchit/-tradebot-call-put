@@ -16,7 +16,8 @@
    "formulas": [
     "price = trend + seasonal + cycle + noise",
     "detrend: first differences or centered lagged MA"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 623,
@@ -25,7 +26,8 @@
    "seekh": "proportionality = cycle amplitude scales with period - same geometry as trend retracements",
    "tables": [
     "Hurst 5 principles"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 624,
@@ -34,7 +36,8 @@
    "seekh": "no-cause cycle = spurious (same discipline as p619 seasonality filter)",
    "figures": [
     "11.1 cattle cash prices"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 625,
@@ -43,7 +46,8 @@
    "seekh": "min 8 repetitions to claim a cycle; measure both peaks and valleys",
    "tables": [
     "11.1"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 626,
@@ -56,7 +60,9 @@
    "tables": [
     "11.1",
     "11.2"
-   ]
+   ],
+   "seekh": "Cattle cycle tables continued: 1978-84 avg 309 days (10.2 months)",
+   "torch": "direction"
   },
   {
    "page": 627,
@@ -65,7 +71,8 @@
    "seekh": "cycle-without-cause = data-mined; repatriation flow = same non-discretionary-flow class as month-end effect",
    "figures": [
     "11.4"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 628,
@@ -74,7 +81,8 @@
    "seekh": "cycle identification requires component removal - raw charts hide cycles in trends",
    "figures": [
     "11.4"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 629,
@@ -82,7 +90,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "11.5"
-   ]
+   ],
+   "seekh": "The Business Cycle: Armstrong 8.6-year global cycle (4.3yr top-to-bottom)",
+   "torch": "direction"
   },
   {
    "page": 630,
@@ -90,7 +100,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "11.6"
-   ]
+   ],
+   "seekh": "War and Politics: Wheeler 25-yr war index",
+   "torch": "direction"
   },
   {
    "page": 631,
@@ -100,7 +112,8 @@
    "figures": [
     "11.7",
     "11.8"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 632,
@@ -110,7 +123,8 @@
    "figures": [
     "11.7",
     "11.8"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 633,
@@ -121,7 +135,9 @@
    ],
    "formulas": [
     "periods: prev-year, first 10d, primaries (10-83), pre-convention (83-161), pre-election (161-195), election-to-year-end (195-253)"
-   ]
+   ],
+   "seekh": "Presidential Election Cycle: most consistent event cycle - incumbent party stimulates economy pre-election",
+   "torch": "direction"
   },
   {
    "page": 634,
@@ -130,7 +146,8 @@
    "seekh": "combined-period election trade: skip the erratic primaries/campaign windows, hold the 3 strong windows",
    "tables": [
     "11.3"
-   ]
+   ],
+   "torch": "none"
   },
   {
    "page": 635,
@@ -140,7 +157,8 @@
    "figures": [
     "11.10",
     "11.11"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 636,
@@ -149,7 +167,8 @@
    "seekh": "do not confuse normal variability with structural change",
    "figures": [
     "11.12"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 637,
@@ -158,13 +177,15 @@
    "seekh": "do not confuse normal variability with structural change",
    "figures": [
     "11.12"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 638,
    "kya": "UNCOVERING THE CYCLE: simple approach - subtract 20d MA lagged 10d (half-period lag) to remove trend; oscillators (stoch/RSI) can show cycles if period <= half the cycle length",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "centered-lag convention: lag MA by half its period to phase-align (used everywhere in this chapter)"
+   "seekh": "centered-lag convention: lag MA by half its period to phase-align (used everywhere in this chapter)",
+   "torch": "protect"
   },
   {
    "page": 639,
@@ -177,12 +198,16 @@
    "formulas": [
     "center weight = 2.0, edge = 1.0, linear ramp",
     "TMA-P - TMA-P/2 = triangular MACD"
-   ]
+   ],
+   "seekh": "Triangular weighting: weights smallest at ends, largest center",
+   "torch": "direction"
   },
   {
    "page": 640,
    "kya": "Triangular MACD traits: smooth but momentum-like (uneven peak spacing, variable amplitude); anticipates direction changes via double-smoothing",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Triangular MACD traits: smooth but momentum-like (uneven peak spacing, variable amplitude)",
+   "torch": "direction"
   },
   {
    "page": 641,
@@ -191,7 +216,9 @@
    "formulas": [
     "y = a*sin(w*phi + b)",
     "w = 1/T"
-   ]
+   ],
+   "seekh": "Terminology: cycle/wave, amplitude, period T, frequency w=1/T, phase, phase angle (clockwise from 3 o'clock), left/right translation (= skew of cycle peak)",
+   "torch": "direction"
   },
   {
    "page": 642,
@@ -204,7 +231,9 @@
    "formulas": [
     "y = a1*sin(w1*phi) + a2*sin(w2*phi)",
     "dy/dphi = a1*w1*cos(w1*phi) + a2*w2*cos(w2*phi)"
-   ]
+   ],
+   "seekh": "Compound waves: sum of sine waves with different (a,w,b)",
+   "torch": "none"
   },
   {
    "page": 643,
@@ -217,7 +246,9 @@
    "formulas": [
     "y = a1*sin(w1*phi) + a2*sin(w2*phi)",
     "dy/dphi = a1*w1*cos(w1*phi) + a2*w2*cos(w2*phi)"
-   ]
+   ],
+   "seekh": "Compound waves: sum of sine waves with different (a,w,b)",
+   "torch": "none"
   },
   {
    "page": 644,
@@ -230,7 +261,9 @@
    "formulas": [
     "y = a1*sin(w1*phi) + a2*sin(w2*phi)",
     "dy/dphi = a1*w1*cos(w1*phi) + a2*w2*cos(w2*phi)"
-   ]
+   ],
+   "seekh": "Compound waves: sum of sine waves with different (a,w,b)",
+   "torch": "none"
   },
   {
    "page": 645,
@@ -243,7 +276,9 @@
    "formulas": [
     "y = a1*sin(w1*phi) + a2*sin(w2*phi)",
     "dy/dphi = a1*w1*cos(w1*phi) + a2*w2*cos(w2*phi)"
-   ]
+   ],
+   "seekh": "Compound waves: sum of sine waves with different (a,w,b)",
+   "torch": "none"
   },
   {
    "page": 646,
@@ -258,7 +293,9 @@
    ],
    "formulas": [
     "minimize sum(detrended - (a*sin(wt) + b*cos(wt) + c))^2"
-   ]
+   ],
+   "seekh": "Excel Solver trigonometric fit: detrend (12m MA lagged 6m), fit a*sin+b*cos+c, minimize residual",
+   "torch": "loss-kam"
   },
   {
    "page": 647,
@@ -273,13 +310,16 @@
    ],
    "formulas": [
     "minimize sum(detrended - (a*sin(wt) + b*cos(wt) + c))^2"
-   ]
+   ],
+   "seekh": "Excel Solver trigonometric fit: detrend (12m MA lagged 6m), fit a*sin+b*cos+c, minimize residual",
+   "torch": "loss-kam"
   },
   {
    "page": 648,
    "kya": "Fourier analysis intro: complex trigonometric regression expressing any series as sine+cosine sum; FFT requires STATIONARITY - must detrend first; agricultural + seasonal stocks best candidates; remove inflation/FX effects for stability",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "FFT precondition: stationarity - non-detrended trend masquerades as dominant cycle"
+   "seekh": "FFT precondition: stationarity - non-detrended trend masquerades as dominant cycle",
+   "torch": "protect"
   },
   {
    "page": 649,
@@ -288,7 +328,8 @@
    "seekh": "phase: same-period cycles can lead/lag - alignment matters as much as period",
    "formulas": [
     "Fourier coefficients from sums of x*cos, x*sin"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 650,
@@ -299,7 +340,8 @@
     "11.19a",
     "11.19b",
     "11.20"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 651,
@@ -310,7 +352,8 @@
     "11.19a",
     "11.19b",
     "11.20"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 652,
@@ -319,7 +362,9 @@
    "formulas": [
     "Tukey window",
     "Parzen window"
-   ]
+   ],
+   "seekh": "Weighting factors/lag windows: accuracy decreases with lag k",
+   "torch": "protect"
   },
   {
    "page": 653,
@@ -328,7 +373,8 @@
    "seekh": "MA filter length sets cycle bandpass: cycles shorter than 2x period eliminated",
    "figures": [
     "11.21"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 654,
@@ -337,7 +383,8 @@
    "seekh": "MA filter length sets cycle bandpass: cycles shorter than 2x period eliminated",
    "figures": [
     "11.21"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 655,
@@ -348,7 +395,8 @@
     "11.22",
     "11.23",
     "11.24"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 656,
@@ -359,7 +407,8 @@
     "11.22",
     "11.23",
     "11.24"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 657,
@@ -370,7 +419,8 @@
     "11.22",
     "11.23",
     "11.24"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 658,
@@ -379,7 +429,8 @@
    "seekh": "cycle ABSENCE is information too (~80% of time)",
    "formulas": [
     "Shannon entropy = -sum(p_i*log2(p_i))"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 659,
@@ -388,7 +439,8 @@
    "seekh": "phase-rate breakdown = regime change detector",
    "figures": [
     "11.25"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 660,
@@ -399,7 +451,9 @@
    ],
    "formulas": [
     "theta = arctan(Quadrature/InPhase)"
-   ]
+   ],
+   "seekh": "Hilbert Transform: phasor = Quadrature + InPhase components",
+   "torch": "none"
   },
   {
    "page": 661,
@@ -408,7 +462,8 @@
    "seekh": "sharp-turning indicators suit mean-reversion; pinned indicators suit trends - match indicator shape to strategy class",
    "figures": [
     "11.27"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 662,
@@ -421,7 +476,8 @@
    ],
    "formulas": [
     "Fisher Transform equations"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 663,
@@ -434,7 +490,8 @@
    ],
    "formulas": [
     "Fisher Transform equations"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 664,
@@ -442,7 +499,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "Inverse Fisher on RSI"
-   ]
+   ],
+   "seekh": "Inverse Fisher Transform: wrapped around RSI: x1=0.1*(RSI-50), x2=WAVERAGE(x1), IF=100*(exp(2x2)-1)/(exp(2x2)+1)",
+   "torch": "protect"
   },
   {
    "page": 665,
@@ -454,7 +513,9 @@
    "formulas": [
     "super-smoother filter",
     "AGC normalization"
-   ]
+   ],
+   "seekh": "Ehlers Universal Oscillator: super-smoother filter + Automatic Gain Control",
+   "torch": "protect"
   },
   {
    "page": 666,
@@ -462,7 +523,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "code listing"
-   ]
+   ],
+   "seekh": "Universal Oscillator EasyLanguage code: initialization branches + AGC update",
+   "torch": "none"
   },
   {
    "page": 667,
@@ -474,7 +537,8 @@
    ],
    "formulas": [
     "LX = f(EMA-squared diff, stochastic)"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 668,
@@ -486,7 +550,8 @@
    ],
    "formulas": [
     "LX = f(EMA-squared diff, stochastic)"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 669,
@@ -499,7 +564,8 @@
    "formulas": [
     "phased MA plotted at t - N/2",
     "objective = crossing_Y - D"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 670,
@@ -512,47 +578,57 @@
    "formulas": [
     "phased MA plotted at t - N/2",
     "objective = crossing_Y - D"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 671,
    "kya": "Hurst trading rules: enter long when half-span turns up (cover shorts), short when turns down, exit at price objective minus 10%-of-cycle-height error factor; re-enter per signals",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "objective error factor: 10% of full cycle height - precision honesty built into rules"
+   "seekh": "objective error factor: 10% of full cycle height - precision honesty built into rules",
+   "torch": "loss-kam"
   },
   {
    "page": 672,
    "kya": "CH11 notes (21 footnotes: Ehlers Fourier/MESA/Hilbert/Fisher/Universal sources, K-wave, Appel election-cycle stats, LIM, Johnson two-trend detrending, Warren/Hutson spectral series, Lorca, Hurst 1970)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Ehlers Fourier/MESA/Hilbert/Fisher/Universal sources, K-wave, Appel election-cycle stats, LIM, Johnson two-trend detrending, Warren/Hutson spectral series, L...",
+   "torch": "direction"
   },
   {
    "page": 673,
    "kya": "CH11 notes (21 footnotes: Ehlers Fourier/MESA/Hilbert/Fisher/Universal sources, K-wave, Appel election-cycle stats, LIM, Johnson two-trend detrending, Warren/Hutson spectral series, Lorca, Hurst 1970)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "Ehlers Fourier/MESA/Hilbert/Fisher/Universal sources, K-wave, Appel election-cycle stats, LIM, Johnson two-trend detrending, Warren/Hutson spectral series, L...",
+   "torch": "direction"
   },
   {
    "page": 674,
    "kya": "CH12 opens: volume = valid non-price data; breadth = advances/declines count (equal-weighted vs cap-weighted index); new highs/lows as breadth adjunct; volume data underused; futures OI = outstanding positions; high-volume stocks dominate volume measures - breadth equalizes",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "breadth = equal-weighted participation vs cap-weighted price - diversification across information sources"
+   "seekh": "breadth = equal-weighted participation vs cap-weighted price - diversification across information sources",
+   "torch": "direction"
   },
   {
    "page": 675,
    "kya": "Futures volume/OI: OI = netted outstanding contracts; depth of participation; contract volume lifecycle (zero -> peak near delivery -> zero) vs total volume; session timing (stocks pre/post-market, futures business hours, Japanese/European overlap)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "contract-volume lifecycle forces total-volume use; OI more stable than volume"
+   "seekh": "contract-volume lifecycle forces total-volume use; OI more stable than volume",
+   "torch": "direction"
   },
   {
    "page": 676,
    "kya": "Futures volume/OI: OI = netted outstanding contracts; depth of participation; contract volume lifecycle (zero -> peak near delivery -> zero) vs total volume; session timing (stocks pre/post-market, futures business hours, Japanese/European overlap)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "contract-volume lifecycle forces total-volume use; OI more stable than volume"
+   "seekh": "contract-volume lifecycle forces total-volume use; OI more stable than volume",
+   "torch": "direction"
   },
   {
    "page": 677,
    "kya": "Futures volume/OI: OI = netted outstanding contracts; depth of participation; contract volume lifecycle (zero -> peak near delivery -> zero) vs total volume; session timing (stocks pre/post-market, futures business hours, Japanese/European overlap)",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "contract-volume lifecycle forces total-volume use; OI more stable than volume"
+   "seekh": "contract-volume lifecycle forces total-volume use; OI more stable than volume",
+   "torch": "direction"
   },
   {
    "page": 678,
@@ -562,7 +638,8 @@
    "figures": [
     "12.1a",
     "12.1b"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 679,
@@ -572,7 +649,8 @@
    "figures": [
     "12.1a",
     "12.1b"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 680,
@@ -582,7 +660,8 @@
    "figures": [
     "12.2",
     "12.3"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 681,
@@ -592,7 +671,8 @@
    "figures": [
     "12.2",
     "12.3"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 682,
@@ -601,7 +681,8 @@
    "seekh": "volume normally LEADS price per doctrine - testable claim (we test in H3)",
    "tables": [
     "vol-price interpretation"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 683,
@@ -609,7 +690,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "tables": [
     "buyer-seller OI table"
-   ]
+   ],
+   "seekh": "Open interest mechanics: New/New = OI up, New/Old or Old/New = unchanged, Old/Old = OI down",
+   "torch": "direction"
   },
   {
    "page": 684,
@@ -618,13 +701,15 @@
    "seekh": "in futures, OI is the more informative participation measure (more stable)",
    "tables": [
     "vol-OI tables"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 685,
    "kya": "Exceptions to volume patterns: low volume expected on Monday, pre-holiday, summer; high on earnings, economic releases, Fed days, triple-witching; futures: weather-market Friday/Monday effect, weekend liquidation/re-entry cycle",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "calendar-conditioned volume baseline needed before any volume anomaly claim"
+   "seekh": "calendar-conditioned volume baseline needed before any volume anomaly claim",
+   "torch": "direction"
   },
   {
    "page": 686,
@@ -632,13 +717,16 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "12.4"
-   ]
+   ],
+   "seekh": "Arms Equivolume: volume replaces time on x-axis (high-volume bar = wider box)",
+   "torch": "direction"
   },
   {
    "page": 687,
    "kya": "Herrick Payoff Index recap (price+volume+OI, futures-trend strength - detailed in CH9); VOLUME IS A PREDICTOR OF VOLATILITY: high volume + unchanged close = offsetting crowd = potential next-day breakout either way; high volume = high risk even when move doesn't materialize",
    "bake_status": "T4-ALIGNED",
-   "seekh": "high-volume unchanged-close = coiled spring (two-sided risk) - volume predicts volatility more reliably than direction"
+   "seekh": "high-volume unchanged-close = coiled spring (two-sided risk) - volume predicts volatility more reliably than direction",
+   "torch": "protect"
   },
   {
    "page": 688,
@@ -647,7 +735,9 @@
    "formulas": [
     "normalized volume = V/avg(V,N)",
     "volume stochastic"
-   ]
+   ],
+   "seekh": "Volume indicators: 50d average standard (match price-average period)",
+   "torch": "direction"
   },
   {
    "page": 689,
@@ -659,7 +749,9 @@
    "formulas": [
     "FI = dC x V, smoothed",
     "VolOsc = SMA14(V) - SMA34(V) or ratio"
-   ]
+   ],
+   "seekh": "Force Index (Elder): price-change x volume",
+   "torch": "direction"
   },
   {
    "page": 690,
@@ -671,7 +763,9 @@
    "formulas": [
     "FI = dC x V, smoothed",
     "VolOsc = SMA14(V) - SMA34(V) or ratio"
-   ]
+   ],
+   "seekh": "Force Index (Elder): price-change x volume",
+   "torch": "direction"
   },
   {
    "page": 691,
@@ -686,7 +780,9 @@
    ],
    "formulas": [
     "OBV += sign(dC) x V"
-   ]
+   ],
+   "seekh": "On-Balance Volume (Granville): all volume to buyers on up-close, sellers on down-close",
+   "torch": "direction"
   },
   {
    "page": 692,
@@ -701,7 +797,9 @@
    ],
    "formulas": [
     "OBV += sign(dC) x V"
-   ]
+   ],
+   "seekh": "On-Balance Volume (Granville): all volume to buyers on up-close, sellers on down-close",
+   "torch": "direction"
   },
   {
    "page": 693,
@@ -716,7 +814,9 @@
    ],
    "formulas": [
     "OBV += sign(dC) x V"
-   ]
+   ],
+   "seekh": "On-Balance Volume (Granville): all volume to buyers on up-close, sellers on down-close",
+   "torch": "direction"
   },
   {
    "page": 694,
@@ -725,7 +825,8 @@
    "seekh": "OBV-substitution value is market-class dependent (rates yes, indices no) - we test on SPY in H6",
    "figures": [
     "12.7"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 695,
@@ -734,7 +835,9 @@
    "formulas": [
     "MFI typical price",
     "VCI"
-   ]
+   ],
+   "seekh": "Money Flow Index: OBV variant using (H+L+C)/3 typical price",
+   "torch": "direction"
   },
   {
    "page": 696,
@@ -743,7 +846,8 @@
    "seekh": "proportional allocation (Chaikin) solves OBV's all-or-nothing arbitrariness",
    "formulas": [
     "VA = ((C-L)-(H-C))/(H-L) x V"
-   ]
+   ],
+   "torch": "none"
   },
   {
    "page": 697,
@@ -752,7 +856,8 @@
    "seekh": "proportional allocation (Chaikin) solves OBV's all-or-nothing arbitrariness",
    "formulas": [
     "VA = ((C-L)-(H-C))/(H-L) x V"
-   ]
+   ],
+   "torch": "none"
   },
   {
    "page": 698,
@@ -762,7 +867,8 @@
    "formulas": [
     "PVT += V x pct(dC)",
     "PVI/NVI variants"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 699,
@@ -771,7 +877,9 @@
    "formulas": [
     "K = 3C / avg(2d range,10)",
     "TVI = DEMA-based tick balance"
-   ]
+   ],
+   "seekh": "Aspray Demand Oscillator: Buying/Selling Pressure separation with vol-scaled K factor (3 x price / 10d avg 2-day range, e.g., K=200 at S&P 2000/30pts)",
+   "torch": "protect"
   },
   {
    "page": 700,
@@ -783,7 +891,9 @@
    ],
    "formulas": [
     "VWMACD = (MA12(C*V)/MA12(V) - MA26(C*V)/MA26(V))"
-   ]
+   ],
+   "seekh": "Blau TVI figure - Volume-Weighted MACD: price x volume MAs normalized by avg volume, 12/26 + 0.20 signal",
+   "torch": "direction"
   },
   {
    "page": 701,
@@ -795,7 +905,9 @@
    ],
    "formulas": [
     "VWMACD = (MA12(C*V)/MA12(V) - MA26(C*V)/MA26(V))"
-   ]
+   ],
+   "seekh": "Blau TVI figure - Volume-Weighted MACD: price x volume MAs normalized by avg volume, 12/26 + 0.20 signal",
+   "torch": "direction"
   },
   {
    "page": 702,
@@ -807,7 +919,9 @@
    ],
    "formulas": [
     "VWMACD = (MA12(C*V)/MA12(V) - MA26(C*V)/MA26(V))"
-   ]
+   ],
+   "seekh": "Blau TVI figure - Volume-Weighted MACD: price x volume MAs normalized by avg volume, 12/26 + 0.20 signal",
+   "torch": "direction"
   },
   {
    "page": 703,
@@ -820,7 +934,8 @@
    ],
    "formulas": [
     "eVWMA weight = (OS-V)/OS"
-   ]
+   ],
+   "torch": "none"
   },
   {
    "page": 704,
@@ -833,12 +948,15 @@
    ],
    "formulas": [
     "eVWMA weight = (OS-V)/OS"
-   ]
+   ],
+   "torch": "none"
   },
   {
    "page": 705,
    "kya": "VWAP vs TWAP execution: VWAP = volume-weighted average price (avoids market impact for large orders), TWAP = time-spaced (ignores liquidity) - execution-level doctrine",
-   "bake_status": "T4-ALIGNED"
+   "bake_status": "T4-ALIGNED",
+   "seekh": "VWAP vs TWAP execution: VWAP = volume-weighted average price (avoids market impact for large orders), TWAP = time-spaced (ignores liquidity) - execution-leve...",
+   "torch": "protect"
   },
   {
    "page": 706,
@@ -847,7 +965,8 @@
    "seekh": "breadth instrument-matching: confirmation from wrong universe = false confirm",
    "tables": [
     "breadth interpretation"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 707,
@@ -855,7 +974,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "DI = sum10(upvol)/sum10(downvol)"
-   ]
+   ],
+   "seekh": "Advance-Decline Index: cumulative net advances",
+   "torch": "none"
   },
   {
    "page": 708,
@@ -866,7 +987,9 @@
    ],
    "formulas": [
     "McClellan = EMA19(NA) - EMA39(NA)"
-   ]
+   ],
+   "seekh": "McClellan Oscillator: 19/39d smoothed net-advance difference (MACD-like",
+   "torch": "direction"
   },
   {
    "page": 709,
@@ -877,7 +1000,9 @@
    ],
    "formulas": [
     "McClellan = EMA19(NA) - EMA39(NA)"
-   ]
+   ],
+   "seekh": "McClellan Oscillator: 19/39d smoothed net-advance difference (MACD-like",
+   "torch": "direction"
   },
   {
    "page": 710,
@@ -886,7 +1011,9 @@
    "formulas": [
     "BT = (NA + sqrt(abs(NA))) / sqrt(U)",
     "Schultz = 100*A/(A+D+U)"
-   ]
+   ],
+   "seekh": "Bolton-Tremblay: net advances vs unchanged with sqrt geometric weighting",
+   "torch": "none"
   },
   {
    "page": 711,
@@ -899,7 +1026,9 @@
    "formulas": [
     "TRIN = (A/D)/(UV/DV)",
     "TO = (A*UV - D*DV)/(A*UV + D*DV)"
-   ]
+   ],
+   "seekh": "Upside/Downside Ratio asymmetry (upside unbounded, downside 0-1)",
+   "torch": "protect"
   },
   {
    "page": 712,
@@ -912,7 +1041,9 @@
    "formulas": [
     "TRIN = (A/D)/(UV/DV)",
     "TO = (A*UV - D*DV)/(A*UV + D*DV)"
-   ]
+   ],
+   "seekh": "Upside/Downside Ratio asymmetry (upside unbounded, downside 0-1)",
+   "torch": "protect"
   },
   {
    "page": 713,
@@ -925,7 +1056,9 @@
    "formulas": [
     "TRIN = (A/D)/(UV/DV)",
     "TO = (A*UV - D*DV)/(A*UV + D*DV)"
-   ]
+   ],
+   "seekh": "Upside/Downside Ratio asymmetry (upside unbounded, downside 0-1)",
+   "torch": "protect"
   },
   {
    "page": 714,
@@ -936,13 +1069,16 @@
    ],
    "formulas": [
     "HLR = NH_n/(NH_n+NL_n)"
-   ]
+   ],
+   "seekh": "New Highs/Lows: HLX = NH - NL",
+   "torch": "direction"
   },
   {
    "page": 715,
    "kya": "IS ONE VOLUME/BREADTH INDICATOR BETTER: only testing decides; volume/breadth data more erratic than price -> harder to translate to strategy; OBV/Bolton-Tremblay all-or-nothing allocation questioned; Chaikin proportional sensible; Sibbett 10d-sum avoids problem; 'Writing clear rules and testing them may be the only way to find out' - Kaufman's mandate = our cell doctrine",
    "bake_status": "T4-CONFIRMED",
-   "seekh": "Kaufman's own mandate: rules + testing is the only arbiter - exactly our TEST->FAIL->CAUSE cycle"
+   "seekh": "Kaufman's own mandate: rules + testing is the only arbiter - exactly our TEST->FAIL->CAUSE cycle",
+   "torch": "protect"
   },
   {
    "page": 716,
@@ -950,7 +1086,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "AD-ratio fade rules"
-   ]
+   ],
+   "seekh": "Breadth as countertrend (Connors): fade the AD ratio - sell high AD, buy low AD, exit 5d",
+   "torch": "loss-kam"
   },
   {
    "page": 717,
@@ -958,7 +1096,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "figures": [
     "12.16"
-   ]
+   ],
+   "seekh": "AD-countertrend SPX result figure (total PL)",
+   "torch": "direction"
   },
   {
    "page": 718,
@@ -970,7 +1110,8 @@
    ],
    "formulas": [
     "spike if V_t > T x avg(V, t-n-9 .. t-10)"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 719,
@@ -982,13 +1123,15 @@
    ],
    "formulas": [
     "spike if V_t > T x avg(V, t-n-9 .. t-10)"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 720,
    "kya": "Kaufman's spike trading rules (9 rules): 60d normal volume, 5d price direction, enter close of spike day OPPOSITE direction (up->short, down->long), target 3x20d-ATR, max 5d hold, equal-dollar allocation, no <$10 stocks; TEST RESULT: 275 stocks 14yrs, +$2,508 per $10k per stock, 11.5%/yr, LONG-ONLY; day-2 biggest average gain; 66% success; random-pick NAV parallels total return",
    "bake_status": "T4-ALIGNED",
-   "seekh": "spike-reversal tested BY KAUFMAN long-only: our H2 long-side test mirrors his exact configuration"
+   "seekh": "spike-reversal tested BY KAUFMAN long-only: our H2 long-side test mirrors his exact configuration",
+   "torch": "protect"
   },
   {
    "page": 721,
@@ -998,7 +1141,9 @@
     "12.18",
     "12.19",
     "12.20"
-   ]
+   ],
+   "seekh": "Spike results figures: per-day returns (day 2 max), total returns, random-selection NAV",
+   "torch": "protect"
   },
   {
    "page": 722,
@@ -1008,7 +1153,9 @@
     "12.18",
     "12.19",
     "12.20"
-   ]
+   ],
+   "seekh": "Spike results figures: per-day returns (day 2 max), total returns, random-selection NAV",
+   "torch": "protect"
   },
   {
    "page": 723,
@@ -1018,7 +1165,8 @@
    "figures": [
     "12.21",
     "12.22"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 724,
@@ -1028,7 +1176,8 @@
    "figures": [
     "12.21",
     "12.22"
-   ]
+   ],
+   "torch": "loss-kam"
   },
   {
    "page": 725,
@@ -1036,7 +1185,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "20% threshold doctrine"
-   ]
+   ],
+   "seekh": "Confirming trend with volume MA: 10d volume MA filter on 20d trend position - if net returns equal, filtered version better (less exposure, fewer reversals,...",
+   "torch": "direction"
   },
   {
    "page": 726,
@@ -1045,13 +1196,15 @@
    "seekh": "absolute thresholds DECAY - re-scale by rolling sd and by price level (2 examples)",
    "formulas": [
     "CHADTP = (sum5(A) - sum5(D))/5"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 727,
    "kya": "Breadth countertrend stats (Connors, 1996-2003): 3+ days declining>advancing NYSE -> S&P +0.50% next week; 2+ days NASDAQ -> NDX +0.80%; 2:1 declining ratio -> +0.60%; opposite setups = no gain; mean-reversion of breadth sums",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "breadth extremes mean-revert - same oversold-bounce family as H7 asymmetry"
+   "seekh": "breadth extremes mean-revert - same oversold-bounce family as H7 asymmetry",
+   "torch": "direction"
   },
   {
    "page": 728,
@@ -1061,13 +1214,15 @@
    "formulas": [
     "forecast_i = value + LinearRegSlope(value, n)",
     "index = w1*P + (1-w1)*(w2*V + w3*OI + w4*OBV)"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 729,
    "kya": "Intraday volume patterns: tick volume = good substitute for actual volume; CQG data structure",
    "bake_status": "NO-ENGINE-CONTENT",
-   "seekh": "tick volume substitutes actual volume when venue volume unavailable"
+   "seekh": "tick volume substitutes actual volume when venue volume unavailable",
+   "torch": "direction"
   },
   {
    "page": 730,
@@ -1076,7 +1231,8 @@
    "seekh": "bar-stamp convention + close-auction concentration - our SPY H1 curve shows the same extreme (close 6.4x avg)",
    "figures": [
     "12.23a-d"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 731,
@@ -1085,13 +1241,15 @@
    "seekh": "bar-stamp convention + close-auction concentration - our SPY H1 curve shows the same extreme (close 6.4x avg)",
    "figures": [
     "12.23a-d"
-   ]
+   ],
+   "torch": "direction"
   },
   {
    "page": 732,
    "kya": "Relative changes in volume: compare each 15-min interval vs SAME interval prior days (never vs previous interval - W-shape makes that always-true/always-false); opening-bar volume vs prior-day opening bar; bar-by-bar relative strength anticipates close; high-open-volume day => high-volume day => higher volatility expected",
    "bake_status": "T4-CONFIRMED",
-   "seekh": "same-interval-vs-same-interval is the ONLY valid intraday volume comparison (H1 doctrine operationalized)"
+   "seekh": "same-interval-vs-same-interval is the ONLY valid intraday volume comparison (H1 doctrine operationalized)",
+   "torch": "protect"
   },
   {
    "page": 733,
@@ -1099,7 +1257,9 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "formulas": [
     "Volumethreshold = avg(V,n) - f*stdev(V,n)"
-   ]
+   ],
+   "seekh": "FILTERING LOW VOLUME: low-activity periods = uncertain direction (GBP midafternoon example)",
+   "torch": "direction"
   },
   {
    "page": 734,
@@ -1108,7 +1268,8 @@
    "seekh": "two-sided noise gate: filter BOTH low-volume AND small-move days before accumulation indicators",
    "formulas": [
     "pricethreshold = avg(dC,n) + f*stdev(dC,n)"
-   ]
+   ],
+   "torch": "protect"
   },
   {
    "page": 735,
@@ -1116,17 +1277,23 @@
    "bake_status": "NO-ENGINE-CONTENT",
    "tables": [
     "MFI 4-quadrant table"
-   ]
+   ],
+   "seekh": "Market Facilitation Index (Williams): tick-volume x price-range willingness matrix - Up/Up confirm, Down/Down false direction, Down/Up poor timing, Up/Down p...",
+   "torch": "protect"
   },
   {
    "page": 736,
    "kya": "CH12 notes (17 footnotes: DeBuse, Arms, Colby&Meyers encyclopedia, Chaikin, Bollinger, Peterson PVT, Fosback, Aspray, Fries, Bhandari TRIN, Appel, Connors fade-the-breadth, Saitta, Waxenberg, CHADTP, CSI, Williams Trading Chaos)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "DeBuse, Arms, Colby&Meyers encyclopedia, Chaikin, Bollinger, Peterson PVT, Fosback, Aspray, Fries, Bhandari TRIN, Appel, Connors fade-the-breadth, Saitta, Wa...",
+   "torch": "none"
   },
   {
    "page": 737,
    "kya": "CH12 notes (17 footnotes: DeBuse, Arms, Colby&Meyers encyclopedia, Chaikin, Bollinger, Peterson PVT, Fosback, Aspray, Fries, Bhandari TRIN, Appel, Connors fade-the-breadth, Saitta, Waxenberg, CHADTP, CSI, Williams Trading Chaos)",
-   "bake_status": "NO-ENGINE-CONTENT"
+   "bake_status": "NO-ENGINE-CONTENT",
+   "seekh": "DeBuse, Arms, Colby&Meyers encyclopedia, Chaikin, Bollinger, Peterson PVT, Fosback, Aspray, Fries, Bhandari TRIN, Appel, Connors fade-the-breadth, Saitta, Wa...",
+   "torch": "none"
   }
  ],
  "summary": {
@@ -1151,5 +1318,13 @@
   "K5-B5 PENDING-EXTERNAL (carried)",
   "Ehlers phase-uniformity MESA-level test (low-priority, T6 intraday class)",
   "H2-long/H7-lo engine-apply blocked by T6 overnight class (documented)"
- ]
+ ],
+ "zero_miss_check": {
+  "total": 116,
+  "all_have_seekh": true,
+  "all_have_torch": true,
+  "seekh_backfill": "51 added",
+  "torch_backfill": "116 added"
+ },
+ "seekh_torch_backfill_note": "seekh distilled from existing kya (old 1561-page PDF pagination; content-based, not re-mapped) + UNIVERSAL MANTRA TORCH tags retro-applied"
 }
