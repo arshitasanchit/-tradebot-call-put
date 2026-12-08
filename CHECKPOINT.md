@@ -6074,3 +6074,37 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - Cross-confirm: ASYMMETRY doctrine now at 3 horizons (daily 5d H2-long 3.1x, daily fwd1 H7-lo 3.7x, intraday-to-close H8 +7.6bps) — carrier = VOLUME-spike, not oscillator.
 - Baseline verification: see K5B8X_VERIFY below (must be EXACT before commit).
 - Baseline verified EXACT post-b8x: K5B8X_VERIFY 101t net +6203.68 win 59.4% dd -217.42
+## [BOOK#5 KAUFMAN b9] CH13 Spreads and Arbitrage p738-811 (74/74 pages zero-miss)
+
+**Kya padha**: full spread/arbitrage family - intramarket/intermarket/pairs/program-trading/merger-arb/convertible-arb; carrying charges + contango/backwardation; interest rate parity + triangular arb; pairs qualification (corr 0.4-0.7 / z-test / cointegration DF) + vol-parity sizing; bond-utility arb; soybean crush + 3-2-1 crack + intercrop + butterfly; yield-curve strips + TED; pure carry + carry trade FORWARD-BIAS; IV/HV arb (ratio ~1.35, net-stoch rules); ratio non-stationarity (gold/silver 33:1 -> 75:1); J-curve; SPY-HYG/JNK timing arb; spread leverage traps; Dogs of the Dow persistence; low-vol filter.
+
+### K5-I cells (4 run, 0 bakes, hankar-0)
+| Cell | Claim | Result | Verdict |
+|---|---|---|---|
+| **I1** Dogs persistence | success persistent (p805-806) | past-20d bottom quintile -> next-20d **+203.9** (2.2x baseline) vs top +92.4 | **INVERTED** - cross-sectional != time-series (T1xT2 terminal, inversion family aligned) |
+| **I2** IV/HV ratio ~1.35 | IV premium persistent (p788) | our VIX/HV20 avg **1.465** (pct10 0.96 / pct90 2.07) | **T4-CONFIRMED cross-confirm** (2nd independent vol-premium confirm after Sinclair Ch4) |
+| **I2** net-stoch rules | shorts reliable (p791) | short-side fwd5 +25.5 = baseline (T5); long-side net<-80 **+51.2 = 2.0x** (n=297) | short **T5-TERMINAL** (vol-selling premium lives in vol instrument, T6 + up-fade graveyard); long T4-PARTIAL asymmetry-aligned |
+| **I3** VIX term structure (Chan analog) | extremes buyable | deep backwardation fwd20 **+277.8 = 2.6x** (n=48) vs contango +76.0 | T4-PARTIAL, T2 n=48 documented |
+| **I4** low-vol filter (p802-803) | vol too low = no profit | RSI2<10 bounce: low-vol **4.6** / mid 11.4 / high-vol **19.5** | **T4-CONFIRMED** - MR edges are vol-state dependent; future MR bake-candidates must carry vol-floor |
+
+### ILAAJ TWO WHEELS
+- I1: wheel1 = cross-sectional (10 Dow stocks) vs single-index time-series class mismatch x drift-era dip-buying; wheel2 = persistence claims transfer only within same selection-universe class -> TERMINAL T1xT2, family-aligned, no cause left.
+- I2-short: wheel1 = Kaufman's short profits = UVXY/VXX vol-instrument premium era, not SPY shorting; wheel2 = sides tested separately doctrine re-confirmed -> TERMINAL T5xT6.
+
+### Seekhs (top)
+- Volatility parity sizing ($invest/ATR$) 3x in book (p769/779/805) = Kaufman's ARM = OUR ARM cross-confirm #3.
+- Noise/trend horizon doctrine (p800) = our GURU doctrine cross-confirm.
+- Ratio non-stationarity (gold/silver): no fixed-threshold ratio trades without re-estimation.
+- Forward bias (p782): futures already discount rate differential.
+
+### External-data-needed (documented, PENDING-EXTERNAL family)
+Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains, XLU, UVXY/VXX, VX continuous chain.
+
+### Pendings status
+- K5-B5 PENDING-EXTERNAL (econ-report data) - data-blocked, honestly flagged.
+- DRIVE UPLOADS CANCELLED per user order 2026-12-08 (rule updated in AGENTS.md 2b, commit 0a172ae).
+- K5-H8 = ENGINE-APPLY-CANDIDATE #1 staged (bake-bar surgery, baseline-touching).
+
+### Discipline
+- 0 bakes, 0 engine changes, hankar-0. Baseline verified EXACT below before commit.
+- Baseline verified EXACT post-b9: K5B9_VERIFY 101t net +6203.68 win 59.4% dd -217.42
