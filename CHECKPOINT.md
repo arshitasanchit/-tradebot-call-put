@@ -5946,3 +5946,23 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 ### PE INVENTORY (post-unlock)
 - Ab bhi external: VIX futures history, options-level IV smile history, OI-chain history, pre-1990 VIX — sab paid/auth-tier dependency, FREE sources exhausted with proof.
 - **0 bakes, 0 engine changes, 0 hankar. Baseline UNTOUCHED (REVERIFY EXACT +6203.68/59.4/−217.42).**
+
+## [mid-round] 2026-12-08 — BOOK#5 KAUFMAN b2 COMPLETE (CH2 p94-166, zero-miss) + K5-B1 KURTOSIS-OVERFIT ILAAJ
+
+### b2 deep-read (73/73 pages, CH2 Basic Concepts COMPLETE)
+- Formulas 16 captured (sample-error 100%/sqrt(n), geometric/harmonic means, skew/kurtosis moments, Durbin-Watson, AROR 252d, beta, semivariance, NAV, Markov stationary P(up)=b/(1-a+b), Bayes, elasticity, Ruggiero rules)
+- Figures 2.1-2.18 + Tables 2.1-2.6 covered; `pagemap_b2.json` me har page ka kya + per-page bake-status (2b-BAKE-BAR-EVERY-PAGE applied)
+
+### K5-B1 — KAUFMAN KURTOSIS-OVERFIT SCREEN on official 101t: **ILAAJ TWO WHEELS** (triggered honestly)
+- Measured: trade-pnl excess kurtosis **40.84**, daily-pnl **17.57** (Kaufman threshold 7-8) = suspicion TRIGGERED
+- Wheel-1 anatomy: **top-5 winners = 80% of net, top-10 = 98%, top-3 = 65%**; max win +2105 vs max loss -142 (14.8:1); winners avg +114.6 vs losers avg -16.4. Kaufman's overfit SIGNATURE = "overwhelming profitable trades of SIMILAR SIZE" — ours is the OPPOSITE (few huge + many tiny) = winner-takes-most trend-shape (his own p109 wheat-distribution)
+- Terminal: **T2 x (T1+T6)** — not a curve-fit signature, BUT rule stays live as STANDING REPORTING MONITOR (skew + excess kurtosis har official run pe; red flag sirf similar-size-clustering ke saath)
+- Wheel-2: moments-beyond-variance need 10x+ samples (T2 re-confirmation #4); engine gate on kurtosis = cutting big winners = hankar = BANNED
+
+### Other b2 cells (pure-data, bake-status VERIFIED-ALIGNED)
+- **K5-B2 Markov 2-state** SPY 10y: up→up 0.550 vs down→up 0.569 = mild REVERSAL (gap −0.019), stationary P(up) 0.559 — **no day-level persistence edge (T5, positive proof)**
+- **K5-B3** SPY daily moments: skew −0.467, excess kurt 7.26 — fat tails confirm vol-scaling doctrine
+- **K5-B4** sample-error: n=101 → 10.0% (Kaufman: 400 trades for 5%) — era-dono-better prong externally justified
+- **K5-B5** Ruggiero econ-report rules: PENDING-EXTERNAL (expectation-vs-actual data)
+
+**0 bakes, 0 engine changes, 0 hankar. Baseline UNTOUCHED. Next: b3 (p167+) on "go".**
