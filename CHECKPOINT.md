@@ -5867,3 +5867,19 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **Result**: 286 pages = NO-GAP (apply passed / T4-aligned / registry / no-engine-content — fail ka surface hi nahi, wheels chal kar NO-GAP verdict aaya); 62 pages (2 clusters) = ILAAJ triggered: **B4-A1** (F2, cost-vs-edge → DEPLOYMENT-GATE terminal) aur **B4-G1** (F8, speed-limit 60–800× over → ILAAJ T1×T6 → DEPLOYMENT-GATE terminal).
 - **Favourable-only**: naya favourable cure 0; hankar bake 0; engine change 0. Dono fail-chains LAST CAUSE tak (cost-layer sim-absent = T1; options-premium class = T6; live-cost data = T7-adjacent).
 - Cross-checked with FINAL-CAUSE LEDGER (same terminal classes). Baseline EXACT: 101t +6203.68 / 59.4% / dd −217.42.
+
+---
+
+## [mid-round] BOOK#5 KAUFMAN "Trading Systems and Methods" 6th ed — CHAKRA OPEN + batch b1 (p1–93)
+
+**Extraction**: /tmp/books.zip me se Kaufman PDF (113MB) extract → pypdf fulltext **1561 pages / 2,374,646 chars**, 1550 nonempty, 11 blank (image pages). Chapter-start map complete (CH1 p66 … CH24 p1438). 16-batch plan STATE.json me.
+
+**b1 deep-read zero-miss (front matter p1–56 TOC+Lists + title/copyright p57–60 + PREFACE p61–65 + CH1 Introduction complete p66–93)**:
+- **PREFACE seekhs**: markets don't repeat — SPECIFIC→GENERAL patterns ("loose pants fit everyone", no fine-tuning); ACCEPT-RISK (risk relocate hota hai, khatam nahi — capitalize to avoid panic-selling); gap-up-earnings closes higher / gap-down closes near-open (observation).
+- **CH1 KEY FORMULA**: **Efficiency Ratio ER = |net move| / Σ|individual moves|** — noise ≠ volatility; high-noise → MR favour, low-noise → trend favour; fractal (sab timeframes); dual-use: market selection + entry timing. Price density + fractal dimension alternates. Table 1.1 worked example (ER 0.06 vs 0.56 same component-sums).
+- **9 System Development Guidelines**: premise-first (computer testing se premise NAHI milta), simplest-form/Occam, verify-everything, transparent-solutions, omission-check, **QUESTION-GOOD-RESULTS ("surprisingly good = often wrong")**, no shortcuts, start-at-end, tenacity.
+- Anti-scanning doctrine: "testing is misguided when used to DISCOVER by massive scanning" = B4-C1 alignment; filter-limit: "too many filters = overfitting or no trading"; transaction-cost **equal-damage principle** (overstate karna bhi understate jitna hi dangerous); performance monitoring/feedback loop.
+
+**Cells (5, 0 engine change)**: K5-A2 T4 (preface doctrines), K5-A4 T4 (9 guidelines = bake-bar external validation), K5-A5 DEPLOYMENT-GATE extended (equal-damage → B4-A1 family) — closed; **K5-A1 QUEUED** (ER noise scan SPY 10y pure-data), **K5-A3 QUEUED** (gap close-behaviour vs our exp282 data).
+
+**0 bakes, 0 engine changes. Baseline EXACT.** Progress: 93/1561. Next: b2 (CH2 p94–166 statistics foundations) ya K5-A1/A3 data cells — user "go".
