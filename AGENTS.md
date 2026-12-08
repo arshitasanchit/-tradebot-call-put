@@ -114,9 +114,11 @@ Scan template: `harness/scan_template.py`. Engine runner: `harness/official_stac
 - **HAR EK PAGE padho — ZERO-PAGE-MISS**: text, figure, diagram, graph, formula, table,
   pattern, footnote — page me jo bhi hai (ink jitna) sab read + samjho. Ek bhi page/figure
   reh gaya to book COMPLETE nahi hui.
-- **PAGE-MAP OUTPUT (har book ka)**: book khatam = ek page-map artifact (PDF, Drive par
-  upload bhi) jisme page-number-wise: kya tha, kya seekha, kaunsa formula/diagram, aur
-  us page ki seekh engine par kya bolegi.
+- **PAGE-MAP OUTPUT (har book ka)**: book khatam = ek page-map artifact (JSON in repo =
+  source of truth; PDF optional sirf local) jisme page-number-wise: kya tha, kya seekha,
+  kaunsa formula/diagram, aur us page ki seekh engine par kya bolegi.
+  **DRIVE UPLOAD CANCELLED (USER ORDER 2026-12-08)** — koi page-map PDF Drive par upload
+  nahi hogi, books/derived artifacts jahan hain wahi rahenge (repo JSON + /tmp PDFs).
 - **HAR PAGE KI SEEKH APPLY-KARO**: page se nikli seekh engine par test hogi — improvement
   ya engine ki kami jo improve ho. **Apply FAIL hua to ILAAJ TWO WHEELS (8.1) shuru —
   cause-ka-cause + seekh-deepen, dono wheels, jab tak page ki seekh apply hoke pass ho jaye

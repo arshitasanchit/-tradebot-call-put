@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "K5-H8 = ENGINE-APPLY-CANDIDATE #1 staged (intraday vol-spike down-bounce, engine-class matched) - surgery + bake-bar 5/5 on user go; ya b9 (p738-811 CH13); K5-B5 PENDING-EXTERNAL (data-blocked)",
+ "next_action": "BOOK#5 KAUFMAN b8x DONE (commit a49474e; K5-H8 ENGINE-APPLY-CANDIDATE #1 staged, K5-H9 closed T5, H5 pending CLOSED). DRIVE UPLOADS CANCELLED per user order 2026-12-08. Next: b9 (p738-811 CH13) -> b16; K5-H8 surgery = baseline-touching bake attempt, user go pe.",
  "pending_user": "user order 'han chalao [K5-A1b] and update rules...' \u2014 DONE: rule baked AGENTS.md, K5-A1b tested+failed+ILAAJ-terminal, retro-sweep complete. Next = b2 on user 'go'.",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -214,7 +214,8 @@
   },
   "page_map_artifacts": {
    "book2": "harness/data/book2_natenberg/book2_kaeppel_pagemap.json (+ staged batches b1_b4/p1_192/p1_256)",
-   "book2_pdf_drive": "PENDING (user ne PDF pause kiya tha; book1 PDF uploaded tha, book2 ka compact PDF bana hoke upload karna hai jab user bole)"
+   "book2_pdf_drive": "CANCELLED (user order 2026-12-08 - Drive uploads band)",
+   "drive_uploads": "CANCELLED (USER ORDER 2026-12-08): koi page-map PDF Drive par upload nahi hogi; page-map JSON in repo = source of truth; PDFs sirf /tmp local (optional). AGENTS.md 2b updated."
   },
   "next": "Book#5 b7 (p491-621, CH9+CH10 per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL",
   "book3_gatheral": {
