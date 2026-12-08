@@ -1,0 +1,585 @@
+{
+ "book": 5,
+ "book_slug": "kaufman_trading_systems_6ed",
+ "batch": "b4",
+ "pages": "267-366",
+ "pages_total": 100,
+ "chapters": "CH4 Charting Systems (267-310) + CH5 Event-Driven Trends (311-366)",
+ "reading_method": "zero-miss deep-read chunks: 267-283, 274-290, 284-297, 295-308, 308-320, 320-334, 331-344, 343-355, 354-363, 363-366",
+ "figures": {
+  "4.1": "Nofri wheat",
+  "4.2": "4 daily patterns",
+  "4.3": "T-bond pivots",
+  "4.4": "Tubbs proportion",
+  "4.5": "Trident",
+  "4.6": "soybean retracements",
+  "4.7": "S&P retracements",
+  "4.8": "declining channel",
+  "4.9": "channel calc",
+  "4.10": "DeMark sequential DM",
+  "4.11": "best candles a-i",
+  "5.1": "gold swings",
+  "5.2": "gold swing chart",
+  "5.3": "date-in-box",
+  "5.4": "Livermore trend rules",
+  "5.5": "failed reversal",
+  "5.6": "Wilder SI eurobund",
+  "5.7": "P&F chart",
+  "5.8": "Davis formations",
+  "5.9": "compound P&F signals",
+  "5.10": "P&F trendlines",
+  "5.11": "AAPL box tests",
+  "5.12": "ES box tests",
+  "5.13": "IBM pullback risk",
+  "5.14": "confirmation entry",
+  "5.15": "compounding positions",
+  "5.16": "P&F stops",
+  "5.17": "cashing in profits",
+  "5.18": "reversal-plotting alternatives",
+  "5.19": "horizontal count cocoa",
+  "5.20": "QQQ vertical count",
+  "5.21": "Renko",
+  "5.22": "Merck N-day",
+  "5.23": "AAPL breakout tests",
+  "5.24": "ES breakout tests",
+  "5.25": "copper Turtle S1/S2",
+  "5.26": "copper N-day optimization"
+ },
+ "tables": {
+  "5.1": "P&F box sizes by market 1975-2003 (Chartcraft)",
+  "5.2": "best P&F box size 2000-2017 per market",
+  "5.3": "N-day breakout tests 2000-2017 (best N ~93d avg, 79% prof tests vs P&F 63%, 15x P&F net)"
+ },
+ "formulas": {
+  "dunnigan_thrust": "preliminary pattern + next-day thrust (price-gain by level); ATR-based thrust modern variant",
+  "square_root": "P -> sqrt(P)*sqrt(P+1); multiples-of-sqrt targets",
+  "nofri_congestion": "top=high+2 lower closes; bottom=low+2 higher closes; 3-day reversal fade; 10d wait after large move (10d net > 2x avg)",
+  "cci": "M=(H+L+C)/3; ADP=avg(M,n); AvgDev=avg|M-ADP|; CCI=(M-ADP)/(0.015*AvgDev)",
+  "wilder_si": "SI=50*(C-C1+0.5(C-O+0.5(C1-O1))+K/M)/TR scaled; ASI=cumsum; HSP/LSP swing points; trailing SAR 60 ASI pts",
+  "pf_horizontal_count": "HU=PL+W*R; HD=PH-W*R (W=columns, R=reversal value)",
+  "pf_vertical_count": "objective=low + first_reversal_boxes*3*box (QQQ: 13x0.25x3+20=29.75)",
+  "adaptive_N": "N_t = N0*(sigma_normal/sigma_current) - shrinks as vol rises (Seidel-Ginsberg)",
+  "turtle_units": "unit risk = 1% portfolio; units=4 single/6 correlated/12 less-correlated; add per +L, max 5; stops 0.5L day1 then 2L; 10%DD->cut20%, 6.625% recovery->add10%"
+ },
+ "top_engine_seekhs": [
+  "S1 N-day breakout signal-day fwd-returns UNDERPERFORM baseline on SPY (fwd20 44.5/6.3/-10.0 vs 107.0; fwd60 175.6/116.4/100.8 vs 323.3) - breakout-day edge absent as our gate (T5); Kaufman's Table 5.3 claim is about full trend-system P/L, not signal-day conditionals (measurement-class mismatch)",
+  "S2 50% retracement doctrine: stall-below-chance (6.0% vs 10%), 38.2% ~ chance - no level doctrine on SPY (T5)",
+  "S3 Outside-close pattern: both sides positive (drift dominance), no asymmetry (T5)",
+  "S4 Nofri congestion fade: +14.1bps over baseline (66.8 vs 52.7, n=408) - drift-class noise, non-monotone (T5)",
+  "S5 3-bar inside continuation: -12.9bps vs +25.9 - opposite on SPY (T5)",
+  "S6 Turtle risk doctrine (2% loss exit, 10%DD->cut20%/add-back-6.625%) = AdaptiveRiskManager doctrine CONFIRMED from independent source (T4-aligned)",
+  "S7 Kaufman robustness doctrine: simple systems testable by period-variation, complex systems (DeMark Sequential) NOT - directly validates our T2/overfit screen (T4)",
+  "S8 Windfall-profit doctrine: extreme-move profit-taking different from small-profit-taking - SmartExit aligned (T4)",
+  "S9 Box-size dilemma (fixed increment sensitivity drifts with price level) = % or ATR-normalized units - engine premium-% normalization aligned (T4)"
+ ],
+ "apply_queue": [
+  "K5-D1,D2,D5,D6,D7 run same batch; results in cells_b4_results.json"
+ ],
+ "page_bake_status_summary": {
+  "T5-PROVEN-NO-EDGE": 5,
+  "T4-ALIGNED": 4,
+  "NO-ENGINE-CONTENT": 91
+ },
+ "entries": [
+  {
+   "page": 267,
+   "kya": "CH4 Charting Systems opener: automation of charting; Occam's razor quote; Dunnigan intro (early-1950s, Dow follower, breakaway system profitable but long loss strings)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 268,
+   "kya": "Dunnigan 2.5-Swing Method failure -> Percentage Wheat Method (2.5% penetration + 3-day swing = first thrust notion); swing method lets each market develop own volatility; $2 swing stocks vs Rhea $1",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 269,
+   "kya": "Dunnigan Thrust Method: upswing/downswing definitions; 5 key buy patterns (test-of-bottom, closing-price reversal, narrow range <1/2 largest, inside range, penetration of top); preliminary + next-day thrust confirmation; sell patterns reversed",
+   "bake_status": "K5-D-note: Dunnigan 5-patterns incl. narrow-range + inside-range = engine vol-compression family (K5-C1 CONFIRMED descriptive)"
+  },
+  {
+   "page": 270,
+   "kya": "Repeat signals (strongest part): test-of-bottom+inside-day, closing-reversal+inside-day; double thrust; ATR-based thrust suggestion (volatility instead of fixed points); One-Way Formula: thrust as preliminary, outside-day thrust, double-bottom confirmation, longer trends",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 271,
+   "kya": "One-Way Formula repeat signals identical to originals; Ruggiero updates: TSM Dunnigan Trend (2 consecutive higher-high/lower-low days confirmed above downtrend high); TSM Dunnigan One-Way Formula; Square Root Theory intro (Dunnigan 'golden key')",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 272,
+   "kya": "Square Root Theory: prices move in sqrt relationship (P -> sqrt(P)*sqrt(P+1) etc), multiple-of-sqrt targets; precursor to Gann; NOFRI'S Congestion-Phase System: 3-day reversal in congestion - 2 same-direction closes -> opposite position, profit on day-3 close",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-D6 Nofri fade: fwd10 +66.8 vs +52.7 baseline, +14.1bps delta n=408 = drift-class noise, non-monotone, no gate)"
+  },
+  {
+   "page": 273,
+   "kya": "Nofri details: congestion top = high followed by 2 lower closes, bottom = low followed by 2 higher closes; new high/low cancels; 10-day wait after large move; 7-day wait after false breakout; stops at congestion edges; 'large move' programming decision (10d net > 2x average)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 274,
+   "kya": "Nofri implementation: no stops (1-day holds), piggyback reentry on continued rule, exit on 1-day profit or range exit; Fig 4.1 wheat - no signals during Sep-2006 rally (large-move rule); good long performance but 2008-crisis losses -> high-vol filter suggestion; OUTSIDE DAYS intro",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 275,
+   "kya": "Outside day + outside close definitions; Arnold 1984 study: buy on close above prior high / sell below prior low, stop beyond outside-day extreme, exit close of day 3 (tested 1-5); Fig 4.2 four daily patterns",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-D5 outside-close: both sides +43.6/+41.8 vs +25.9 all = SPY upward-drift dominance, no directional asymmetry)"
+  },
+  {
+   "page": 276,
+   "kya": "Kaufman: 1970s-80s outside-close pattern worked, post-1985 REVERSED rules (sell above-prior-high volatile close) work better; low-vol removal suggestion; INSIDE days: Prathap 3-bar setup (up + inside + up) = continuation for gold/silver/crude; COMPRESSION: multiple days with range < range 3-4 days ago",
+   "bake_status": "T4-ALIGNED (K5-C1 inside-day compression family; compression-before-breakout = same doctrine, no new gate)"
+  },
+  {
+   "page": 277,
+   "kya": "Compression = filter not system; breakout-after-compression more reliable (studies); risk: compression may be anomaly/return-to-normal; PIVOT POINTS: middle extreme of 1-3 days each side; no minimum retracement needed; buy through previous pivot high, sell through pivot low; longer pivots = macrotrend-like",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 278,
+   "kya": "Fig 4.3 T-bond pivot-point signals (5-day each side); ACTION AND REACTION: Elliott wave principle; Tubbs Law of Proportion (1930s); Trident (1975); 100% retracement = unity; 50% = Gann; Schabacker 1/3-1/2; Angas 25%; Dunnigan/Tubbs 1/2-2/3-3/4; Gann inverse powers of 2; Elliott Fibonacci 0.618/0.382",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 279,
+   "kya": "Retracement theory catalogue; Gann multiples of historic lows + even numbers; Elliott 1.618 projections; FIBONACCI RATIOS: summation series, golden ratio 1.618, inverse 0.618; pyramid/art proportions; Chapter 14 cross-ref",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 280,
+   "kya": "Fibonacci targets in trading; retracement categories: proportional vs time-distance (Gann arc-of-circle); unrealistic to hit targets exactly -> use slightly-closer or multiple targets; Tubbs' Law of Proportion: runs on 1/2, 2/3, 3/4 of previous moves; $20->$26 example; Fig 4.4",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 281,
+   "kya": "Tubbs reversals 3,4,5 objectives; major support + proportions coincide = most likely; 'rarely exact but valuable guideline'; TRIDENT: trade main-trend direction using reactions for entry/exit; each wave = previous same-direction wave length projected from reaction end; Fig 4.5",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 282,
+   "kya": "Trident flexibility: enter after 25% of anticipated move, exit 25% before target; critical midpoint rule; trend-change finalization at 25% of last reaction; that 25% becomes trailing stop",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 283,
+   "kya": "Trident money-management bulletin: Martingale-style position increase after losses - 'eventually result in ruin' (Kaufman's warning); unique concept = capture middle 50% of trend; Overview of Percentage Retracements: soybeans + S&P tests",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 284,
+   "kya": "Retracements <100%: full retracement negates move; with many possible levels price stops at one by chance -> larger retracements more likely important (100%, 50%); Fibonacci exception claims; Fig 4.6 soybeans 1976-80; high-volume markets conform; S&P: no 100% long-term retrace (inflation + investment bias); Fig 4.7 2000-bear: A-B-C-D 100% decline + 50% retrace (support becomes resistance)",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-D2 retracement: 50% stall 6.0% < 10% chance; 38.2% 11.5% ~ chance; no level doctrine on SPY, n=704)"
+  },
+  {
+   "page": 285,
+   "kya": "(figure pages: Fig 4.6 soybean retracements, Fig 4.7 S&P retracement levels)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 286,
+   "kya": "Each retracement level = trading opportunity but anticipating tops is risky; confirmation needed (slowing price, declining vol/volume near level); DeMark retracement basis: highest point since last visit to current low (obsolete-data elimination), Fib 0.618/1.618 + alternatives 0.382/0.50/1.382/2.236/2.618; EVEN NUMBERS: prices stall at even numbers (NY Fed study confirms activity clustering)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 287,
+   "kya": "Even-number order bunching -> free exposure through levels; sell at $60.25 ahead of crowd (ImClone/Martha Stewart example); PROGRAMMING THE CHANNEL BREAKOUT: regression-line channel construction (Excel steps 1-3)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 288,
+   "kya": "Channel programming: y=aX+b; residuals Rmax/Rmin; bands = regression +/- residual; project bands 1 period ahead with slope; Fig 4.8 declining channel; close = conservative signal, low = sooner",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 289,
+   "kya": "Fig 4.8 trading declining channel; countertrend entry within 15% of band (channel-width based); scale-in technique; exit on channel-line break; sideways slope -> reverse preference; caution: all trends turn sideways at reversal",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 290,
+   "kya": "MOVING CHANNELS: M=(H+L+C)/3 midpoint, R=average range; bands = M +/- 0.5R; forecast projects midpoint path with factor f; long when price > upper forecast band, short when < lower; profit objective = channel width from breakout",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 291,
+   "kya": "Objective fixed at breakout-day level or ATR-adjusted distance (Fig 4.9); alternative: regression-slope 1-day forecast + stdev bands",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 292,
+   "kya": "COMMODITY CHANNEL INDEX (CCI): M=(H+L+C)/3; ADP=n-day avg of M; AvgDev=avg|M-ADP|; CCI=(M-ADP)/(0.015*AvgDev); deviation-of-price-from-n-day-average; mean-reversion tool; TSM CCI spreadsheet",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 293,
+   "kya": "CCI = stdev-channel variant; overbought can persist weeks; simple OB/OS rules = frequent small profits + occasional huge loss; WYCKOFF'S COMBINED TECHNIQUES: bar chart (direction) + point charts (extent) + waves (timing)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 294,
+   "kya": "Wyckoff: volume = intensity; group/index charts (Dow-style) to pick strongest sets -> today S&P/sector ETFs; P&F condenses price action, records events not time; horizontal-formation objectives preferred; wave chart = timing/leading indicator",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 295,
+   "kya": "Wyckoff: no unconfirmed fundamentals; no triangles/flags ('Rorschach test'); basic patterns only; successful trading, principles survived; COMPLEX PATTERNS: breakout systems = steady performers vs selectivity; DeMark Sequential intro (countertrend at exhaustion)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 296,
+   "kya": "Sequential buy: setup = 9+ consecutive closes strictly < close 4 days earlier; intersection (8th+ day high > low 3+ days earlier = orderly decline); countdown = close < close 2 days ago, need 13; cancel conditions (a) close > setup high (b) sell setup appears (c) new buy setup before countdown completes = recycling",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 297,
+   "kya": "Fig 4.10 sequential buy Deutsche mark; formation takes >=21 days typically 24-39; entry choices: countdown close / close>close-4d confirmation / close>high-2d compromise",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 298,
+   "kya": "Sequential exits: lowest price vs previous inactive-setup extreme; 2 stop-losses (TR of lowest range day below its low, or close-low distance); complex vs simple robustness: breakout testable by period variation, Sequential has one 13-count = no robustness measure - 'only time will decide'",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 299,
+   "kya": "COMPUTER RECOGNITION OF CHART PATTERNS: Lo/Mamaysky/Wang (2000 J Finance): kernel-regression smoothing, 10 formations defined via 5 local extrema; H&S top definition (middle max > sides, shoulders within 1.5% of average); broadening/triangular/rectangular top definitions",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 300,
+   "kya": "Double top definition; 38-day rolling window; math vs visual cognition trade-off; success = 3-day forward returns conditioned on volume trend; results: several hundred US stocks 1962-1996; double top/bottom >2000 occurrences each; H&S ~1600 each; random control series = 1/3 the H&S count -> patterns are participant-driven not random",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 301,
+   "kya": "H&S ~once/year per stock; all formations positive except triangular top; 5 statistically significant: H&S top, broadening bottom, rectangular top/bottom, double top; volume conditioning: rising volume improves most; falling volume better for H&S top + rectangular; analysts not disappointed; swing-chart automation path",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 302,
+   "kya": "Bulkowski rankings - best 5 bullish: upward breakout rectangular top, falling wedge, ascending triangle, double bottom, symmetric-triangle-after-downtrend (breaks UP contra-trend, high reliability)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 303,
+   "kya": "Best 5 bearish: descending scallops, symmetric-triangle-down in downtrend, broadening top, right-angled descending broadening, broadening bottom; broadening formations more reliable downside; symmetric triangle = most dependable (either direction); BULKOWSKI CANDLESTICK TESTS: 412 combos of 101 patterns, 100 (24%) >=60% success, 10% after >=51-occurrence filter; #1 above-the-stomach",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 304,
+   "kya": "#2 belt hold (bullish/bearish, like key reversal); #3 deliberation: intended reversal but forecast CONTINUATION 75% of time",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 305,
+   "kya": "#4 doji star bearish: intended reversal, prices CONTINUED higher 69% - 'the trend wins'; #5 bearish engulfing: reliable but small reversals",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 306,
+   "kya": "#6 last engulfing bottom/top: bottom = continued downtrend indicator; top = continuation higher",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 307,
+   "kya": "#7 three outside up/down: good reversals, downward breakouts best; #8 two black gapping candles: bullish reversal",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 308,
+   "kya": "#9 rising/falling windows (running gaps): good continuation patterns; caveat: no length/success-of-move info; NOTES 1",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 309,
+   "kya": "Notes 2-15: Gann swing charts, Ruggiero Dunnigan's Way, Nofri republication, Arnold, Prathap, Lindsay Trident, DeMark, Lambert CCI, Ehlers channels, Hutson, DeMark New Science, Lo-Mamaysky-Wang",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 310,
+   "kya": "Note 16: Bulkowski Encyclopedia of Candlestick Charts; CH4 COMPLETE",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 311,
+   "kya": "CH5 Event-Driven Trends opener: trends that ignore time; trend = accumulation of news reactions; breakout/point-and-figure/swing trading; shorter observation = more sensitive; 'ask what degree newer methods improved older simpler ways'",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 312,
+   "kya": "SWING TRADING: swing filter definition; Fig 5.1 gold 2.5% swings ($34 at 1380); percentage filter varies per swing; classic swing chart construction steps 1-3 (downswing continue/reverse tests)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 313,
+   "kya": "Swing chart steps 4-6; Fig 5.2 gold swing chart; rules similar to P&F; time removed from picture; Fig 5.3 date-in-box recording",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 314,
+   "kya": "Percentage swings: % filter most robust (markets doubled/halved); recalculate filter only at new swing; fixed-value filter = insensitive at low prices, jumpy at high prices",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 315,
+   "kya": "(figure/blank transition page)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 316,
+   "kya": "Fig 5.3; swing trading rules: conservative (2-columns-back penetration) vs aggressive (any new swing); swing philosophy: no action when sideways; event-driven = no agenda, robust at cost of higher risk; risk = entry-to-reverse distance",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 317,
+   "kya": "Swing signals without lag at events; LIVERMORE SYSTEM: greatest trader 1910-1940; column categories (secondary rally, natural rally, up/down trend, natural reaction, secondary reaction); 2 filters: swing filter + penetration filter (~1/2 swing filter, maybe 20%); pivot points defined retrospectively; only trade with major trend (HH+HL); stop beyond prior pivot",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 318,
+   "kya": "Fig 5.4 Livermore trend-change rules; FAILED REVERSAL: first penetration = liquidate, second penetration confirms; failed second (point K) = secondary reaction, reenter old trend easier than new",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 319,
+   "kya": "TSM Swing programming (test reversal before continuation); Fig 5.5 failed reversal; KELTNER'S MINOR TREND RULE: up = no new lows, down = no new highs; trade minor trend turns, always reverse; no minimum reversal requirement - many more swings",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 320,
+   "kya": "Keltner = short-term tool, risk varies with volatility; pivot points (weaker than swing, no minimum size, 2-day lag on 5-day pivot); WILDER'S SWING INDEX: 5 positive uptrend patterns (close>prior close, close>open, high>prior close, low>prior close, prior close>prior open); SI formula scaled +1/-1",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 321,
+   "kya": "SI internals: K = largest of range comparisons, M = limit move, TR weighted true range; SI uses net direction + open-to-close strength + prior-day memory + K/M volatility scaling",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 322,
+   "kya": "Updating SI: limit moves gone; M only scales - any large arbitrary value fine (results unchanged); Eurobund Fig 5.6; TSM Wilder Swing Index",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 323,
+   "kya": "Fig 5.6 SI on Eurobund; ASI = cumulative SI; trading terms: HSP/LSP swing points (2-day lag), 3 SAR types (index/price/trailing 60-ASI-points)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 324,
+   "kya": "SI system rules: long on ASI > HSP, short on ASI < LSP; SAR = most recent LSP (long), reset each new HSP; trailing SAR between extremes; TSM Accumulated Swing Index; POINT-AND-FIGURE CHARTING: credited to Dow; 3 characteristics (simple rules, box-size minimum, no time factor)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 325,
+   "kya": "P&F history: Hoyle 1898, De Villiers 1933 with Owen Taylor weekly service; original used every ticker change; De Villiers rationale (price = correct valuation, last price crystalizes everything, intentions revealed in action)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 326,
+   "kya": "Fig 5.7 P&F chart; X/O columns; box size = 20-day ATR at the time (S&P 15pts, gold $4, Apple $2.75); larger box = less sensitive; plotting rules: trend continuation first, reversal second; no box unless reached",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 327,
+   "kya": "3-box reversal traditional (fills 4th box); net reversal = box*boxes = swing-filter analog; NQ example: 25pt box 3-box = 75pt; small box captures more of move; Painless P&F: services convert but give no signals/performance",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 328,
+   "kya": "P&F formations: Davis 1965 Profit and Profitability - 2 stocks 1914-64 + 1100 stocks 1954-64; 8 buy/sell signals; best buy = ascending triple top, best sell = triple-bottom breakout (Fig 5.8); futures: few formations, basic approach (1 box above highest X / below lowest O)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 329,
+   "kya": "Fig 5.8 Davis best formations",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 330,
+   "kya": "(figure page: Fig 5.9a-b compound P&F buy/sell signals)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 331,
+   "kya": "Fig 5.9; P&F 45-degree trendlines from blank boxes; filter: longs only above 45-deg up line; FINDING BOX SIZE: Thiel & Davis 1970 - 53% profitable (strong-trend era); Zieg & Kaufman 1974: 375 signals 40% profitable, $306 net, 12.4-day duration vs 50 days - moves getting faster",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 332,
+   "kya": "Fig 5.10 P&F trendlines; Chartcraft (Investors Intelligence) box-size history Table 5.1",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 333,
+   "kya": "Table 5.1 P&F box sizes by market 1975-2003 (corn, soybeans, metals, currencies etc); all 3-box reversal",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 334,
+   "kya": "Box-size lesson: Chartcraft fixed 20 swings per page -> box auto-adjusted to volatility; every commodity had major swings since 1970s; Table 5.2 test (2000-Nov 2017, TSM Point & Figure)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 335,
+   "kya": "Table 5.2: best box sizes 2000-2017 - rate futures 44-97% prof tests, ES 30%, NQ 72%, DAX 95%, gold 73%, copper 78%; long profitable everywhere except few; BAC/WMT fail robustness",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 336,
+   "kya": "Best box favors large reversals = long trends few trades; AAPL center pattern not smooth; S&P improvement small->large like moving-average tests; each market needs unique box size; percentages fail on back-adjusted futures (negative prices)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 337,
+   "kya": "Fig 5.11/5.12; BOX SIZE DILEMMA: small reversal good for low prices, large for high volatile - market spanning both profits at one only; solutions: Chartcraft fixed-box-count, Zieg-Kaufman variable box, ATR-based box; 'problem yet to be solved'; % proportional = possible answer",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 338,
+   "kya": "P&F trading techniques: buy 1 box above previous X column, sell 1 box below previous O column; always-in-market unless long-only stocks; PULLBACK entries: wait for reversal to acceptable risk, logical support as stop; Fig 5.13 IBM $2 boxes - risk $16 vs stop at arbitrary 3-box = no logical basis",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 339,
+   "kya": "Pullback entry details: broad base formation increases confidence; triple-bottom test = good long spot; Fig 5.14; second-reversal entry (2nd upswing) limits risk to 4 boxes, avoids whipsaw; missed if no pullback; add-on each reversal",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 340,
+   "kya": "Fig 5.15 three ways to compound positions; irregular patterns: require confirming new high (momentum/speed increase); 2->3->4 box confirmation threshold as vol increases",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 341,
+   "kya": "Fig 5.15; P&F RISK: Livermore quote - 'go long or short as close as I can to the danger point'; Fig 5.16 same S/R lines on bar and P&F; stop below resistance for false breakout; WINDFALL PROFIT: price shock gives uncomfortably large unrealized profit - opportunity to take profits; beyond technical analysis but testable",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 342,
+   "kya": "Fig 5.16 P&F stops placement; S/R lines same as bar chart; stop below resistance for false-breakout; stop below support = more latitude; WINDFALL PROFIT: price-shock unrealized profit - opportunity to take profits; beyond TA but rigorously testable",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 343,
+   "kya": "System should not depend on single large profit; windfall = take profits; justify reducing size at extreme volatility (volatility stabilization Ch23); wait for 3-box reversal before exiting all/part (Fig 5.17a-b) - chance to reenter; small profits don't improve overall (miss biggest moves) but extreme-move profit-taking is different; Ch15 reversal studies",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 344,
+   "kya": "Fig 5.17; ALTERNATIVE REVERSAL TREATMENT: on volatile outside days both continuation and 3-box reversal occur - tradition records continuation; reversal-first alternative = stop 15pts closer; computer testing proved reversal-first works (except small reversal values)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 345,
+   "kya": "Plotting reversal first benefits trader; SELECTING TRADES: P&F gives objective+risk at entry; prefer return/risk > 2.0; 45-deg trendline direction filter; PRICE OBJECTIVES: horizontal + vertical counts unique to P&F",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 346,
+   "kya": "Horizontal count: HU = PL + W*R (width x reversal from base low); cocoa example: 19 columns x 12 = 228 + 570 = 798 objective reached at left shoulder; alternative wider base -> 870",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 347,
+   "kya": "Downside HD = PH - W*R; cocoa tops: 9-wide -> 632, 5-wide -> 680; farther objective coincides with support at 640; H&S-style objective also possible (20 boxes below neckline break -> 696)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 348,
+   "kya": "Fig 5.20 QQQ vertical count; horizontal count on triangle = width at center measured from center; VERTICAL COUNT: first reversal boxes after bottom x 3 (min reversal boxes) + low = objective; measures volatility rebound",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 349,
+   "kya": "Vertical count examples: QQQ Oct-2002 low: 13 boxes x $0.25 = 3.25 x 3 = 9.75 + 20.00 = 29.75 (reached May 2003); Feb-2003 secondary: 7 boxes -> 28.75 (targets confirm); can understate moves",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 350,
+   "kya": "Recent P&F: Madlem sector funds, Dorsey 2nd ed; RENKO BRICKS: fixed brick size, 45-deg always; same sensitivity problem as P&F - % increment or constant-sensitivity system better",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 351,
+   "kya": "Fig 5.21 Renko; THE N-DAY BREAKOUT: rolling breakout - buy high > N-day high, sell low < N-day low; close-based = conservative variant; reacts immediately to events",
+   "bake_status": "T5-PROVEN-NO-EDGE (K5-D1 N-day breakout signal-day fwd20 44.5/6.3/-10.0 vs 107.0 baseline; fwd60 175.6/116.4/100.8 vs 323.3 - post-breakout UNDERPERFORMS baseline on SPY; ILAAJ terminal)"
+  },
+  {
+   "page": 352,
+   "kya": "Fig 5.22 Merck 5-day breakout; risk = entry to reversal point; larger N = larger risk; distinguishes event-driven from time-driven; Ch8 comparison",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 353,
+   "kya": "Fig 5.22; Donchian 4-Week Rule: long > 4-week highs, short < 4-week lows; Playboy 'childishly simple...premiere'; 1970 Traders Note Book rated best; roll contracts; Keltner resemblance",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 354,
+   "kya": "4-week rule = trend + limited losses + defined rules; Modifying N-day: adaptive N = N0 * (normal vol / current vol) - N shrinks as vol increases (Seidel & Ginsberg); Ch17 cross-ref; stocks: N as multiple of quarter (earnings cycle)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 355,
+   "kya": "Adaptive N = volatility-adaptive technique; Fig 5.23 Apple breakout tests; Testing N-day: Table 5.3 (2000-Nov 2017, 10-120d in 10d steps)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 356,
+   "kya": "Table 5.3: average best period 93 days (macrotrend); 7 markets 100% prof tests; average 79% profitable tests vs P&F 63%; net profits 15x greater than P&F; no per-market range needed; consistency = robustness; Fig 5.23/5.24 patterns similar to MA tests",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 357,
+   "kya": "Table 5.3 full: TU 96%, FV 100%, US 87%, EBL 100%, ES 83%, NQ 72%, DAX 70%, CL 100%, HO 96%, GC 39%, HG 100%, PA 100%, CU 100%, AAPL 100%, AMZN 78%, BAC 30%, WMT 0%",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 358,
+   "kya": "Table 5.3 stocks continued; weekly breakout rules: Friday close beyond N-week high/low; weekend risk high but weekly smoothing offsets; individual-loss-serial = single larger loss view",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 359,
+   "kya": "Breakout = benchmark technique throughout book; weekly programming: last close of week on holidays - use converted weekly data, not daily; Dynamic Breakout System (Stridsman): anticipate entry/exit 1 day ahead via stdev factor; stopped-out-quickly vs long-hold bimodal pattern",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 360,
+   "kya": "N-day on stocks: futures leverage + negligible cost (ES ~0.4/100ths bp) vs stocks ~2.6bp - returns must be judged in $/contract or cents/share; Donchian 40/20 channel (long entry/short exit); THE TURTLES: Dennis & Eckhardt mid-1980s; rules public via Covel/Faith; 'can't miss the trade' imperative",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 361,
+   "kya": "Turtle S1: 20-day high entry / 10-day low exit (short reversed); filter: skip S1 entry if previous S1 was profitable; take if prior loss >= L (20-day avg-off TR * BPV); S2: 55/20 no filter",
+   "bake_status": "T4-ALIGNED (Turtle 2% portfolio loss exit = engine AdaptiveRiskManager dd-max doctrine, already baked)"
+  },
+  {
+   "page": 362,
+   "kya": "Turtle risk control: stop 2L from entry; exit on stop/reversal/2% portfolio loss; unit size = equalize L*BPV across markets, units = 1% portfolio risk; limits: 4 units single market, 6 correlated, 12 less-correlated; add unit per +L move, max 5; stops: 0.5L day 1 then 2L, total risk 2N constant; alternate 0.5L stops with reentry",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 363,
+   "kya": "Portfolio risk: cut size 20% per 10% drawdown from peak, add back 10% per 6.625% recovery - costs included; Dennis comment: floor-trader spread profits + overnight positions unknown; Will Rogers quote; TSM Turtle program; Fig 5.25 copper S1 vs S2 1980-2017",
+   "bake_status": "T4-ALIGNED (Turtle 10%-DD -> cut 20% size = volatility-stabilization; AdaptiveRiskManager equivalent already in engine)"
+  },
+  {
+   "page": 364,
+   "kya": "S2 (slow) = steady profits all 38 years; S1 (fast) = profits only early 1980s (Dennis's formation window); Fig 5.26 N-day breakout copper 10-120d: all but shortest 2 profitable; Dennis foresight credit",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 365,
+   "kya": "(figure pages: Fig 5.25 copper Turtle profits, Fig 5.26 N-day breakout copper optimization)",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  },
+  {
+   "page": 366,
+   "kya": "Notes 1-11: Lefevre Reminiscences, Thompson Livermore System, Wilder, De Villiers, Zieg-Kaufman, Hewison, Wyckoff, Bhandari Renko, Seidel-Ginsberg, Stridsman, Covel/Faith; CH5 COMPLETE",
+   "bake_status": "NO-ENGINE-CONTENT (classic charting-system lore; engine = option-premium class, system-level hooks absent or already-aligned)"
+  }
+ ]
+}

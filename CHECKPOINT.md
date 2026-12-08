@@ -5973,3 +5973,9 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **Artifacts**: pagemap_b3.json (100 per-page entries + bake-status per page), cells_b3_results.json (7 cells with ILAAJ two-wheel chains on fails).
 - **Discipline**: 0 bakes, 0 engine changes, 0 hankar — favourable-only. Baseline UNTOUCHED.
 - **Next**: Book#5 b4 (p267-366, CH4 Charting Systems + CH5) on user 'go'.
+
+## [BOOK#5 KAUFMAN b4] 2026-12-09 — CH4+CH5 COMPLETE (p267-366, zero-miss)
+- **Deep-read**: 100/100 pages. CH4: Dunnigan Thrust/One-Way/sqrt-theory, Nofri congestion-phase, outside/inside/compression, pivot points, retracement doctrines (Tubbs/Trident/Fibonacci), even-numbers, channel breakout + moving channels + CCI, Wyckoff combined techniques, DeMark Sequential, Lo-Mamaysky-Wang kernel study (random control = 1/3 H&S count), Bulkowski rankings + candle tests (24%→10% after n-filter). CH5: swing trading + Livermore + Keltner + Wilder SI/ASI, P&F full (box-size history Table 5.1, tests Table 5.2, horizontal/vertical counts, reversal-first alternative), Renko, N-day breakout (Table 5.3: best N~93d, 79% prof tests, 15x P&F net), adaptive-N, Donchian 40/20, Turtles S1/S2 full rules.
+- **Cells K5-D1..D9**: D1 breakout signal-day fwd20 44.5/6.3/−10.0 vs 107.0 baseline & fwd60 175.6/116.4/100.8 vs 323.3 → post-breakout UNDERPERFORMS on SPY (T5, ILAAJ: measurement-class mismatch system-P/L vs signal-conditional); D2 50%-retr stall 6.0% < 10% chance, 38.2% ~ chance (T5; Kaufman's own by-chance honesty quantified); D5 outside-close both sides +43.6/+41.8 vs +25.9 (drift dominance, T5); D6 Nofri fade +66.8 vs +52.7 (drift noise, T5); D7 3-bar-inside −12.9 (T5); D8 Turtle risk doctrine T4-CONFIRMED; D9 robustness doctrine T4-CONFIRMED.
+- **Artifacts**: pagemap_b4.json (100 entries), cells_b4_results.json (9 cells incl. ILAAJ chains).
+- **Discipline**: 0 bakes, 0 engine changes, 0 hankar. Baseline UNTOUCHED. Next: b5 (p367-432 CH6+CH7).

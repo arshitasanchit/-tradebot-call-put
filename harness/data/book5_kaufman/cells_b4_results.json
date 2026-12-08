@@ -1,0 +1,116 @@
+{
+ "batch": "b4",
+ "book": 5,
+ "chapters": "CH4+CH5 p267-366",
+ "data": "spy_10y_5m.csv -> 2508 daily bars, causal (windows end yesterday; fwd returns eval-only)",
+ "baselines": {
+  "fwd5_all_bps": 25.9,
+  "fwd10_all_bps": 52.7,
+  "fwd20_all_bps": 107.0,
+  "fwd60_all_bps": 323.3
+ },
+ "cells": {
+  "K5-D1_nday_breakout": {
+   "page": "351-358",
+   "claim": "N-day breakout = benchmark trend entry; Kaufman Table 5.3 best N~93d, 79% prof tests, 15x P&F net",
+   "result": {
+    "N20": {
+     "n": 361,
+     "fwd20_bps": 44.5,
+     "fwd60_bps": 175.6
+    },
+    "N60": {
+     "n": 264,
+     "fwd20_bps": 6.3,
+     "fwd60_bps": 116.4
+    },
+    "N120": {
+     "n": 231,
+     "fwd20_bps": -10.0,
+     "fwd60_bps": 100.8
+    }
+   },
+   "verdict": "POST-BREAKOUT fwd20/fwd60 UNDERPERFORM all-days baseline on every N - breakout-day conditional edge ABSENT (mildly adverse) on SPY",
+   "ILAAJ_two_wheels": {
+    "wheel1_cause": "trend-system P/L accrues BETWEEN signals not at them; signal-day conditional = wrong measurement class (T5-structure) x SPY post-breakout mean-reversion class (T6)",
+    "wheel2_seekh": "benchmark systems stay benchmarks; Kaufman's own caution 'ask what newer methods improved' - Table 5.3 proves SYSTEM-level, we tested SIGNAL-level; no engine hook",
+    "terminal": "T5 PROVEN-NO-EDGE as gate"
+   },
+   "class": "T5 PROVEN-NO-EDGE"
+  },
+  "K5-D2_retracement_levels": {
+   "page": "278-286",
+   "claim": "100%/50%/61.8% retracements are key stall levels",
+   "result": {
+    "n_pullbacks": 704,
+    "pct_stall_near_50": 6.0,
+    "pct_near_382": 11.5,
+    "pct_near_618": 5.7,
+    "chance_10pct_band": 10.0
+   },
+   "verdict": "50% BELOW chance, 61.8% below, 38.2% ~ chance - no retracement-level doctrine on SPY; Kaufman's own honesty ('price likely stops at one of them by chance') confirmed quantitatively",
+   "ILAAJ_two_wheels": {
+    "wheel1_cause": "with many candidate levels, stopping-at-one is near-certain by chance (Kaufman p283-284 says exactly this) - SPY quantifies it",
+    "wheel2_seekh": "retracement levels = narrative overlay; engine already uses measured ATR/ATM-normalized levels, no fixed-ratio hook",
+    "terminal": "T5 PROVEN-NO-EDGE"
+   },
+   "class": "T5 PROVEN-NO-EDGE"
+  },
+  "K5-D5_outside_close": {
+   "page": "274-276",
+   "claim": "Arnold: buy close-above-prior-high; Kaufman: post-1985 reversed (fade) better",
+   "result": {
+    "n_up": 58,
+    "fwd5_upclose_bps": 43.6,
+    "n_dn": 86,
+    "fwd5_dnclose_bps": 41.8,
+    "fwd5_all_bps": 25.9
+   },
+   "verdict": "BOTH sides above baseline (drift dominance), no directional asymmetry -> neither original nor reversed rule separates on SPY",
+   "class": "T5 PROVEN-NO-EDGE"
+  },
+  "K5-D6_nofri_congestion_fade": {
+   "page": "272-273",
+   "claim": "2 same-direction closes inside congestion -> fade, 1-day profit",
+   "result": {
+    "n_signals": 408,
+    "fwd10_bps": 66.8,
+    "fwd10_all_bps": 52.7
+   },
+   "verdict": "+14.1bps over baseline, n=408 - drift-class magnitude, non-monotone, no separator",
+   "ILAAJ_two_wheels": {
+    "wheel1_cause": "residual = SPY drift, not reversal structure; congestion definition approximated (T2 def-sensitivity)",
+    "wheel2_seekh": "Kaufman praises Nofri's range-DEFINITION not the fade; sideways filtering already engine-aligned",
+    "terminal": "T5 PROVEN-NO-EDGE"
+   },
+   "class": "T5 PROVEN-NO-EDGE"
+  },
+  "K5-D7_3bar_inside": {
+   "page": "276",
+   "claim": "Prathap: up+inside+up = continuation (gold/silver/crude)",
+   "result": {
+    "n_signals": 69,
+    "fwd5_bps": -12.9,
+    "fwd5_all_bps": 25.9
+   },
+   "verdict": "OPPOSITE sign, n=69 small - instrument-specific claim does not transfer",
+   "class": "T5 PROVEN-NO-EDGE"
+  },
+  "K5-D8_turtle_risk_doctrine": {
+   "page": "360-364",
+   "claim": "2%-portfolio-loss exit; 10%DD->cut 20% size, 6.625% recovery->add 10%",
+   "verdict": "T4-ALIGNED - AdaptiveRiskManager implements equivalent dd-max volatility-stabilization; independent-source confirmation, no change",
+   "class": "T4-VERIFIED-ALIGNED"
+  },
+  "K5-D9_robustness_doctrine": {
+   "page": "298,302",
+   "claim": "simple systems robustness-testable by period variation; complex one-shot patterns (Sequential) untestable - 'only time will decide'",
+   "verdict": "T4-ALIGNED - direct independent validation of our T2/overfit screen and 2b bake-bar structure",
+   "class": "T4-VERIFIED-ALIGNED"
+  }
+ },
+ "bakes": 0,
+ "engine_changes": 0,
+ "hankar": 0,
+ "note": "favourable-only: no cell produced a monotone separator for the option-premium engine; T4 alignments recorded (Turtle risk, robustness doctrine, compression family); baseline untouched"
+}
