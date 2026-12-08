@@ -15501,7 +15501,7 @@ Secret key paste karte hi 6mo fetch + full official-stack run shuru kar dunga. �
 
 
 Yesterday 1:17pm
-PKBYHBAPULZSRBUID5N2QDUJY6        , https://paper-api.alpaca.markets/v2
+<REDACTED-ALPACA-KEY-ID>        , https://paper-api.alpaca.markets/v2
 
 
 Yesterday 1:22pm
@@ -15511,7 +15511,7 @@ Base URL + Key ID mil gaya ✅ — par Secret Key abhi nahi aaya!
 
 Woh lambi wali string chahiye (Key ID ke saath generate hoti hai, sirf ek baar dikhti hai). Ye lagbhag 40-50 characters ki hoti hai, aise:
 
-Key ID:     PKBYHBAPULZSRBUID5N2QDUJY6   ← ye mil gaya
+Key ID:     <REDACTED-ALPACA-KEY-ID>   ← ye mil gaya
 Secret Key: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx  ← YE DO
 Kahan milega:
 
@@ -15519,7 +15519,7 @@ Agar abhi generate kiya tha → wahi screen pe "Secret" field me pada hai (copy 
 Agar chhod diya tha →  https://app.alpaca.markets/dashboard → API Keys → Regenerate kar naya nikalna padega (purana wapas nahi aata)
 Secret paste karte hi turant ye chalega:
 
-ALPACA_KEY_ID=PKBYHBAPULZSRBUID5N2QDUJY6 ALPACA_SECRET_KEY=<tumhara-secret> python harness/setup_data.py --fetch --days 126
+ALPACA_KEY_ID=<REDACTED-ALPACA-KEY-ID> ALPACA_SECRET_KEY=<tumhara-secret> python harness/setup_data.py --fetch --days 126
 Phir 6-month backtest full run. 🔑
 
 
@@ -15528,7 +15528,7 @@ Yesterday 1:22pm
 
 
 Analyzed an image
-Screenshot me Secret Key visible NAHI hai — sirf Key ID (PKBYHBAPULZSRBUID5N2QDUJY6) aur endpoint dikh raha hai. Alpaca me secret key masked rehta hai aur sirf generate karte waqt ek baar dikhta hai.
+Screenshot me Secret Key visible NAHI hai — sirf Key ID (<REDACTED-ALPACA-KEY-ID>) aur endpoint dikh raha hai. Alpaca me secret key masked rehta hai aur sirf generate karte waqt ek baar dikhta hai.
 
 Kya karna hai (30 seconds)
 Usi page pe "Regenerate" button dabao (screenshot me dikh raha hai)
@@ -15537,13 +15537,13 @@ Naya Secret Key ek baar dikhega — turant copy kar lo (yellow warning bhi aayeg
 Mujhe wo Secret string paste kar do (text me, ya naya screenshot jisme secret visible ho)
 Ya text me bhejo — screenshot ke bajaye directly paste karna best hai:
 
-PKBYHBAPULZSRBUID5N2QDUJY6 , <SECRET-KEY-YAHAN>
+<REDACTED-ALPACA-KEY-ID> , <SECRET-KEY-YAHAN>
 Secret milte hi 6-month fetch + full backtest run shuru. ⏳
 
 
 
 Yesterday 1:23pm
-https://paper-api.alpaca.markets/v2 , PKUHPKHX3TCZ4MSMFHPOUAIVFK , 9N3ShWZGDM62HBokv5ME1amNEtzpC4URGKxT8xUg5kHz
+https://paper-api.alpaca.markets/v2 , <REDACTED-ALPACA-KEY-ID> , <REDACTED-ALPACA-SECRET>
 
 
 Yesterday 1:24pm
@@ -20455,3 +20455,4 @@ Instagram reel Df67GOJvmAz content
 
 
 
+REDACTED-NOTE (2026-12-08): Alpaca paper key-IDs+secrets aur Databento key in transcripts se redact kiye gaye — secrets kabhi repo me nahi, sirf /tmp.
