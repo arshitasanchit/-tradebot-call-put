@@ -5813,3 +5813,21 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **B4-H2** caps analog aligned (BARSFRIEND_MAXDAY etc.); **B4-H3** risk-per-bet formula → deployment template; **B4-H4** fn142 T3 evidence (exits rule-driven only); **B4-H5** allocator slow-lane = deployment design path for expensive instruments; **B4-H6** registry; **B4-H7** benchmark: our 432 RT/yr = 6.6× Carver's fastest rule (B4-G2 reinforcement).
 
 **0 bakes, 0 engine changes.** Progress: 282/348. Next: b9 (p283–317) CH14 end + CH15.
+
+## [mid-round] BOOK#4 Carver — batch b9 (pages 283–317) — CH14 end + CH15 COMPLETE + EPILOGUE + Glossary A–S
+
+**Integrity**: dono split files full read, no truncation. Baseline EXACT verified (B4I_VERIFY: 101t +6203.68 / 59.4% / dd −217.42).
+
+**Deep-read seekhs (zero-miss 35/35, Tables 42–48, footnotes 148–162)**:
+- **CH14 COMPLETE**: Oct 2008 SR-view adjustments live (bounded 0.83/1.17, renormalise, view-inversion in 10 days); **VOL-SCALING DOMINANCE** — "most equity selling caused by price-vol increases, not weight changes" = crisis risk-reduction vol-targeting se aata hai, views se nahi.
+- **CH15 Staunch Systems Trader COMPLETE**: Table 42 (6 futures, std costs 0.002–0.009 SR); **Table 43 canonical rule-speed/cost table** (EWMAC 2,8: 54 RT/yr → max 0.0024; Carry 10 → 0.013); ensemble doctrine (≥3 variations, same pre-cost SR, no cherry-picking); pessimism chain production me: bootstrap SR 0.53 → ×0.75 → 0.40 → 20% vol target; **4-block rule ne Estxx ko 20% min-weight force kiya** (constraints = design inputs); FDM 1.31 (forecast) / 1.89 (instrument); ×0.7 dynamic correlations production use; 25d vs 20wk lookback: 0.008 SR saving not worth it → default vindicated.
+- **EPILOGUE**: pessimistic SR ceilings (diversified ~1.0 / semi-auto 0.5 / allocator 0.4); Half-Kelly (max vol target = half pessimistic SR); **"diligent when creating, lazy when running — don't meddle"** = hamara baseline-untouchable rule hi ye doctrine hai; steady-gains = negative-skew tell; fn162 "don't trust the author — this includes me".
+- **Glossary A–S**: skew sign convention (positive = many small losses/fewer bigger wins — hamara measured profile isi side), law of active management, data-mining definition (= B4-C1 ka target), single-period optimisation rejected.
+
+**Cells (6, pure data, engine untouched)**:
+- **B4-I1** GATE FINAL: fastest documented rule (54 RT/yr) bhi hamari 432 se 8× slow — teesra independent confirmation.
+- **B4-I2** T4 (mult 1.75 < 2.5 consistent; constraint-forced weights = deployment principle); **B4-I3** registry (×0.7); **B4-I4** deployment-chain consistent (0.53→0.40→20% vs ours 1.29→0.97→48%).
+- **B4-I5** DOCTRINE-COMPLETE: epilogue ke 7 qualities hamari discipline me mapped; honest note: measured SR 1.29 pre-cost hai, live expectation B4-G1 gate se govern hota hai.
+- **B4-I6** T4 architecture validation (vol-scaling dominance).
+
+**0 bakes, 0 engine changes.** Progress: 317/348. Next: b10 (p318–348) Glossary end + Appendices A–D = **BOOK END**, phir BOOK MANTRA sweep + FINAL-CAUSE LEDGER (2b-M3).
