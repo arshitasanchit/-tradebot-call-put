@@ -5883,3 +5883,9 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 **Cells (5, 0 engine change)**: K5-A2 T4 (preface doctrines), K5-A4 T4 (9 guidelines = bake-bar external validation), K5-A5 DEPLOYMENT-GATE extended (equal-damage → B4-A1 family) — closed; **K5-A1 QUEUED** (ER noise scan SPY 10y pure-data), **K5-A3 QUEUED** (gap close-behaviour vs our exp282 data).
 
 **0 bakes, 0 engine changes. Baseline EXACT.** Progress: 93/1561. Next: b2 (CH2 p94–166 statistics foundations) ya K5-A1/A3 data cells — user "go".
+
+### [mid-round] BOOK#5 b1 data cells RUN — K5-A1 + K5-A3 (pure-data, 0 engine change)
+
+- **K5-A1 ER scan (2508 daily bars, 2016–2026)**: ER(n=10) mean 0.3345. **OUR 101 TRADES BY ENTRY-DAY ER TERCATILE: noisy +12.39 / mid +37.95 / clean +129.79 avg pnl — MONOTONE, 10.5× clean-vs-noisy** = Kaufman ka noise doctrine hamare engine me MEASURED-CONFIRMED. Market fwd1 bhi Q0→Q4 rising (4.25→7.50bps). fwd5 non-monotone (bull-drift mix). → **K5-A1b ER-gate OV candidate QUEUED** (full bake-bar cycle chahiye, abhi NO BAKE — official-window n=101 + multiple-testing risk).
+- **K5-A3 gap behaviour**: gap_up≥1% = 61.6% close-above-open (continuation, highest bucket); gap_dn≤−1% = +25bps bounce par 54.2% above open = "near open" haan, "above" nahi → **PARTIAL-CONFIRM**, magnitude chhota; hamara exp282 gap_dn entry-edge pehle se stronger measured. CLOSED.
+- Baseline EXACT (K5A_VERIFY): 101t +6203.68 / 59.4% / dd −217.42. Results: `harness/data/book5_kaufman/cells_b1_data_results.json`.

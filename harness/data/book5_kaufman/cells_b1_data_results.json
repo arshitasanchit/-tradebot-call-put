@@ -1,0 +1,91 @@
+{
+ "cell": "K5-A1 + K5-A3 RESULTS (measured this session, pure-data, 0 engine change)",
+ "data": "spy_10y_5m.csv -> 2508 daily bars 2016-12-05..2026-11-25 + 101-trade official log",
+ "K5-A1_efficiency_ratio": {
+  "er_n10_10y": {
+   "mean": 0.3345,
+   "median": 0.3,
+   "quintile_cuts": [
+    0.1153,
+    0.2322,
+    0.3673,
+    0.5434
+   ]
+  },
+  "fwd_returns_bps_by_ER_quintile": {
+   "Q0_noisiest": {
+    "f1": 4.25,
+    "f5": 49.44
+   },
+   "Q1": {
+    "f1": 4.7,
+    "f5": 13.36
+   },
+   "Q2": {
+    "f1": 4.9,
+    "f5": 32.63
+   },
+   "Q3": {
+    "f1": 5.12,
+    "f5": 3.28
+   },
+   "Q4_cleanest": {
+    "f1": 7.5,
+    "f5": 30.55
+   }
+  },
+  "our_101_trades_by_entry_day_ER_tercile": {
+   "ER_lo_noisy": {
+    "n": 33,
+    "avg_pnl": 12.39
+   },
+   "ER_mid": {
+    "n": 33,
+    "avg_pnl": 37.95
+   },
+   "ER_hi_clean": {
+    "n": 35,
+    "avg_pnl": 129.79
+   }
+  },
+  "verdict": "KAUFMAN DOCTRINE CONFIRMED IN-ENGINE: hamare trades clean-trend (high-ER) days par 10.5x better (avg +129.79 vs +12.39 noisy) - MONOTONE. Market-level fwd1 bhi Q0->Q4 rising (4.25->7.50bps). fwd5 non-monotone (long-bull drift mix) - no clean 5d separator.",
+  "status": "MEASURED-CONFIRMED; OV candidate (ER-gate) QUEUED for full bake-bar cycle - NO BAKE now (official-window-only n=101 + multiple-testing risk; favourable-only rule)",
+  "ilaj": "no fail - doctrine aligned with measured proof"
+ },
+ "K5-A3_gap_behaviour": {
+  "kaufman_claim": "gap-up-earnings closes higher; gap-down closes near/above open",
+  "measured_10y": {
+   "gap_dn<=-1%": {
+    "n": 120,
+    "close_vs_open_bps": 25.0,
+    "pct_above_open": 54.2
+   },
+   "gap_dn -1..-0.2%": {
+    "n": 569,
+    "close_vs_open_bps": -0.2,
+    "pct_above_open": 54.0
+   },
+   "flat": {
+    "n": 880,
+    "close_vs_open_bps": 0.8,
+    "pct_above_open": 54.0
+   },
+   "gap_up 0.2..1%": {
+    "n": 826,
+    "close_vs_open_bps": 0.4,
+    "pct_above_open": 54.5
+   },
+   "gap_up>=1%": {
+    "n": 112,
+    "close_vs_open_bps": 2.3,
+    "pct_above_open": 61.6
+   }
+  },
+  "verdict": "PARTIAL-CONFIRM: gap_up>=1% = continuation (61.6% above open = highest of all buckets); gap_dn<=-1% = modest bounce (+25bps) par sirf 54.2% above open = 'NEAR open' haan, 'above' nahi. Directionally Kaufman sahi, magnitude chhota.",
+  "cross_ref": "our exp282 gap_dn entry-context measurement (+3.33bps 58.1%) already captured the actionable slice",
+  "status": "CLOSED-PARTIAL-CONFIRM (T2 sample-structure; no engine change - existing gap data already in baked context)"
+ },
+ "baseline_check": "EXACT K5A_VERIFY 101t +6203.68 / 59.4% / dd -217.42",
+ "bakes": 0,
+ "engine_changes": 0
+}
