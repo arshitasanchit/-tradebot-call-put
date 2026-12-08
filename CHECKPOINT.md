@@ -5763,3 +5763,17 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 **No ILAAJ** (0 apply-fails); 0 engine changes; **0 bakes**; baseline **EXACT** 101t +6203.68 / 59.4% / dd −217.42 verified.
 
 **Next**: b6 (p178–212: CH9 end + CH10 Position Sizing + CH11 Portfolios) → p348 → sweep + FINAL-CAUSE LEDGER per 2b-M3.
+
+## [mid-round] BOOK#4 Carver b6 — CH9+CH10 COMPLETE + CH11 inertia (pages 178–212), cells B4-F1..F4 (0 bakes)
+
+**Deep-read**: 35/35 zero-miss. CH9 end: **HALF-KELLY standard** (realistic SR ×0.75 degradation → full-Kelly → **HALVE**; neg-skew halve again; nobody >50% target; Thorpe bankroll warning), Table 27 implied-vol audit (1-week ×10% = 160% "suicidal"), **one-way-down risk ratchet**, rolling P/L anti-ruin (shrink on DD mechanically). CH10: 8-component sizing chain (block value → price vol → volatility scalar → subsystem position), 25d/36d vol-lookback defaultism (10d–6mo pre-cost neutral — don't fit). CH11: subsystem correlations ×0.7, multiplier ≤2.5 (crisis-correlation warning), **POSITION INERTIA 10%** (negligible pre-cost effect).
+
+**Cells (pure data, engine untouched, baseline EXACT)**:
+- **B4-F3** Half-Kelly path: SR 1.29 ×0.75 = 0.97 realistic → full-Kelly 97% → **Half-Kelly ~48%** target — deployment-gate family (B4-A1/D1/E2 ke saath).
+- **B4-F4** holding period measured: **avg 6.0 bars (~30 min)**, median 4, max 31; Table-27 mapping N.A. (premium-normalised), lookback defaultism ALIGNED.
+- **B4-F1** inertia/rolling-P/L: DD-shrink analog ALREADY in engine (AL_HOT_DDMAX, BAKE #50) = T4 aligned; inertia principle reinforces cost gate.
+- **B4-F2** sizing-chain recorded as deployment template.
+
+**No ILAAJ** (0 apply-fails); 0 engine changes; **0 bakes**; baseline **EXACT** 101t +6203.68 / 59.4% / dd −217.42 verified (B4F run).
+
+**Next**: b7 (p213–247: CH11 end + CH12 Speed and Size) → p348 → sweep + FINAL-CAUSE LEDGER per 2b-M3.

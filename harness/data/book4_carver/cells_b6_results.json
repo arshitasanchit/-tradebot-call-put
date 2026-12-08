@@ -1,0 +1,65 @@
+{
+  "book": "Carver - Systematic Trading (BOOK#4)",
+  "batch": "b6",
+  "pages": "178-212 (CH9 complete + CH10 complete + CH11 opening/inertia)",
+  "baseline_check": {"official": "101t +6203.68 / 59.4% / dd -217.42", "status": "EXACT verified via B4F log-trades run (no override)"},
+  "cells": [
+    {
+      "id": "B4-F3",
+      "name": "Half-Kelly + Table 25/26 vol-target path applied to engine",
+      "page_origin": "178-182, 187",
+      "method": "Carver chain: backtest SR x Table-14 degradation (0.75 OOS) = realistic SR -> full-Kelly target = realistic SR x 100pct -> Half-Kelly = halve -> (negative skew: halve again, N.A. for us)",
+      "result": {
+        "SR_ann_measured_10y": 1.29,
+        "degradation_factor": 0.75,
+        "realistic_SR": 0.97,
+        "full_kelly_target_pct": 97,
+        "half_kelly_target_pct": 48,
+        "negative_skew_adjustment": "N.A. (our skew positive +2.07)",
+        "note": "DEPLOYMENT-DESIGN guidance (capital-denominated mapping pending; premium-normalised sim has no capital basis) - joins B4-A1 LIVE-COST GATE + B4-D1 pessimism band + B4-E2 vol-target=SR as the deployment-gate family. NOT a bake, NOT a forecast",
+        "key_seekh_applied": "Carver's own caution (45-instrument system: 37pct not 100pct) + Thorpe bankroll-reduction warning = never push size on short-window results (favourable-only rule externally validated)"
+      },
+      "disposition": "CLOSED-REPORTING (deployment-gate family). NO engine change",
+      "bake": "NO"
+    },
+    {
+      "id": "B4-F4",
+      "name": "Table 27 implied-vol audit + vol-lookback defaultism",
+      "page_origin": "184, 191-192",
+      "result": {
+        "holding_period_measured": "avg 6.0 bars (5m intraday) = ~30 min; median 4; max 31 bars; N=59 with bars data (42 None = same-day close-outs)",
+        "table_27_mapping": "N.A. for premium-normalised sim (no %-of-capital sizing); recorded: intraday micro-holding means Table-27 implied vol target would be dominated by holding-period term - any capital-denominated deployment must recompute",
+        "vol_lookback": "Carver: 10d-6mo nearly performance-neutral pre-cost, default 25d MA / 36d EWMA, don't fit. Engine: vol measures use VIX-based trailing windows (252d percentile for AL_MID_PCTL gate; VTS standardisation) - different instrument (implied vs realised) so no direct conflict; defaultism principle (don't fit lookbacks) = ALIGNED"
+      },
+      "disposition": "CLOSED-REPORTING + ALIGNED. NO engine change",
+      "bake": "NO"
+    },
+    {
+      "id": "B4-F1",
+      "name": "Position inertia + rolling P/L anti-ruin vs engine",
+      "page_origin": "211-212, 183",
+      "result": "Position inertia (10pct no-trade band): N.A. to our discrete premium-entry structure (no continuous target-position tracking); the underlying principle (avoid small trades that pay costs without return) reinforces B4-A1 LIVE-COST GATE. Rolling P/L anti-ruin (shrink risk mechanically on drawdown, compound on profit): engine ALREADY has the drawdown-shrink analog (AL_HOT_DDMAX gate family, BAKE #50) - confirmed aligned; compounding-on-profit not modelled in sim (capital-basis N.A.)",
+      "disposition": "CLOSED-REPORTING + ALIGNED (T4 for DD-shrink). NO engine change",
+      "bake": "NO"
+    },
+    {
+      "id": "B4-F2",
+      "name": "Sizing-chain (volatility scalar / subsystem position) documentation",
+      "page_origin": "195-200",
+      "result": "Carver's 8-component sizing chain (forecast -> cash targets -> price vol -> block -> FX -> scalar -> position) recorded as the deployment-design template; premium-normalised sim collapses the chain (premium=1.0 normalisation); capital-denominated re-derivation = deployment-gate family item",
+      "disposition": "CLOSED-REPORTING. NO engine change",
+      "bake": "NO"
+    }
+  ],
+  "ilaj_summary": {
+    "fails_this_batch": 0,
+    "note": "All cells reporting/aligned. No new causes; ILAAJ wheels not triggered",
+    "new_seekhs_baked": "Half-Kelly standard + Table-27 audit + one-way-down ratchet + rolling P/L anti-ruin + position inertia + vol-lookback defaultism (pagemap_b6 registry)"
+  },
+  "integrity": {
+    "bakes_this_batch": 0,
+    "engine_changes": 0,
+    "baseline": "EXACT 101t +6203.68 / 59.4% / dd -217.42 (B4F run)",
+    "favourable_only": true
+  }
+}

@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "BOOK#4 Carver b5 done (177/348): CH7+CH8 complete, CH9 core in; cells B4-E1..E5 closed (mult-cap audit PASS 1.75<2.5, skew-tables confirmed, vol-target=SR recorded). 0 bakes, baseline EXACT. Next: b6 p178-212, then to p348, sweep + FINAL-CAUSE LEDGER per 2b-M3.",
+ "next_action": "BOOK#4 Carver b6 done (212/348): CH9+CH10 complete, CH11 in; cells B4-F1..F4 closed (Half-Kelly 48pct deployment guidance, Table-27 audit, inertia/rolling-P-L aligned). 0 bakes, baseline EXACT. Next: b7 p213-247, then to p348, sweep + FINAL-CAUSE LEDGER per 2b-M3.",
  "pending_user": "exp188 report dekho; bolo agla kya kare \u2014 external-factor divergence deep-dive, watchlist batch, ya live-prep",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -146,7 +146,7 @@
    "book2_natenberg(Kaeppel-actual-content)",
    "book3_gatheral"
   ],
-  "current_book": "book4_carver_systematic_trading (348p/579K chars extracted; batches b1-b5 done: 177/348 deep-read)",
+  "current_book": "book4_carver_systematic_trading (348p/579K chars extracted; batches b1-b6 done: 212/348 deep-read)",
   "book2": {
    "title_actual": "Jay Kaeppel - The Option Trader's Guide to Probability, Volatility, and Timing (Wiley 2002)",
    "identity_note": "file label Natenberg tha par content Kaeppel hai (grep proof: Natenberg=0, Kaeppel=8; title/copyright pages 2/6/7); real Natenberg library me NAHI hai",
@@ -240,19 +240,20 @@
   "book4_carver": {
    "status": "BOOK-CHAKRA-OPEN",
    "pages_total": 348,
-   "pages_deep": 177,
+   "pages_deep": 212,
    "batches_done": [
     "b1 (1-35)",
     "b2 (36-70)",
     "b3 (71-105)",
     "b4 (106-141)",
-    "b5 (142-177)"
+    "b5 (142-177)",
+    "b6 (178-212)"
    ],
    "queued_cells": [
     "B4-A1 turnover break-even",
     "B4-A2 early-loss asymmetry verify"
    ],
-   "next": "b6 (p178-212): CH9 end + CH10 Position Sizing + CH11 Portfolios start",
+   "next": "b7 (p213-247): CH11 end + CH12 Speed and Size",
    "cells_closed": [
     "B4-A1",
     "B4-A2",
@@ -271,11 +272,16 @@
     "B4-E2",
     "B4-E3",
     "B4-E4",
-    "B4-E5"
+    "B4-E5",
+    "B4-F1",
+    "B4-F2",
+    "B4-F3",
+    "B4-F4"
    ],
    "b3_summary": "CH3 Fitting COMPLETE: multiple-testing audit B4-C1 (official window FAILS cutoff at all K = T2 confirmation; 10y PASSES K<=300), B4-C3 Carver years-to-T-test 4.4y needed < 10y available at SR_ann 1.29, skew +2.07 favourable side; B4-B2/B4-C2 positive-skew apples-OK; B4-C4 N.A. design-guidance. 0 bakes, 0 engine changes, baseline EXACT",
    "b4_summary": "CH4 COMPLETE (handcrafting, TABLE 12 <10y=no-reweight alignment, TABLE 14 pessimism factors -> B4-D1 honest live expectation 70-75pct of backtest) + CH5 framework (B4-D3 all 4 modularity/stops checks PASS T4) + CH6 instruments (B4-D4 checklist, cost item = B4-A1 LIVE-COST GATE cross-ref). 0 bakes, 0 engine changes, baseline EXACT",
-   "b5_summary": "CH7 complete (scaled forecasts E|f|=10 cap +-20, EWMAC, carry, rule-adaptation 5 pointers) + CH8 complete (diversification multiplier, max 2.5) + CH9 opening (vol target = expected SR, TABLE 23 ruin probabilities, skew-conditioned loss tables). Cells: B4-E5 mult audit PASS (max 1.75 < 2.5), E3 skew-tables CONFIRMED, E2 deployment-guidance, E1/E4 T4. 0 bakes, 0 engine changes, baseline EXACT"
+   "b5_summary": "CH7 complete (scaled forecasts E|f|=10 cap +-20, EWMAC, carry, rule-adaptation 5 pointers) + CH8 complete (diversification multiplier, max 2.5) + CH9 opening (vol target = expected SR, TABLE 23 ruin probabilities, skew-conditioned loss tables). Cells: B4-E5 mult audit PASS (max 1.75 < 2.5), E3 skew-tables CONFIRMED, E2 deployment-guidance, E1/E4 T4. 0 bakes, 0 engine changes, baseline EXACT",
+   "b6_summary": "CH9 COMPLETE (Kelly tables, HALF-KELLY standard: realistic SR 0.97 -> ~48pct target deployment guidance, Table 27 implied-vol audit, one-way-down ratchet, rolling P/L anti-ruin) + CH10 COMPLETE (volatility scalar sizing chain) + CH11 opening (instrument weights, multiplier<=2.5, POSITION INERTIA 10pct). Holding period measured avg 6 bars. 0 bakes, 0 engine changes, baseline EXACT"
   }
  },
  "final_cause_audit": "COMPLETE: 804/804 pages, 14 fail-chains all terminal (T1-T7 taxonomy in harness/data/final_cause_ledger_books123.json); zero open applicable cells; convergence = engine edge is stress-day long-premium expansion protected by path-architecture; 0 bakes; baseline EXACT"
