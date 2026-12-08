@@ -6580,3 +6580,27 @@ awareness.
 
 **Next**: BOOK#7 Pardo (450p) same protocol. BLOCKED (user-side): Drive
 connector session-enablement for B1-B4 fulltext re-imports.
+
+## [exp309b] Drive recovery - B1-B4 zero-loss re-import DONE
+
+**Blocked -> FIXED**: google_drive_mcp session me re-enable (ask_enable_connector)
+-> sub-tools callable. books.zip (994MB) ke liye **Range-extraction trick**:
+central directory (last 6KB) + 4 members ke local headers/compressed streams
+sirf ~15MB fetch kiya, raw-deflate inflate, byte-exact (usize assert pass).
+
+**Recovered (byte-exact, %PDF verified, fulltext extracted, identity checked)**:
+- B1 Sinclair Volatility Trading 2nd ed -> books/sinclair_volatility_trading.pdf
+  (298p) + fulltext (296 non-empty; "Sinclair" 48 hits)
+- B2 Kaeppel Option Trader's Guide -> books/kaeppel_option_traders_guide.pdf
+  (288p) + fulltext (273 non-empty; Kaeppel 8 hits, Natenberg 0 - drive entry
+  "Natenberg" naam se thi, mislabeled-file finding CONFIRMED)
+- B3 Gatheral Volatility Surface -> books/gatheral_volatility_surface.pdf
+  (210p) + fulltext (201 non-empty; Gatheral 17 hits)
+- B4 Carver Systematic Trading -> books/systematic_trading.pdf (348p) +
+  fulltext (331 non-empty; "systematic trading" 34 hits)
+
+**Verdict**: Books #1-4 zero-loss import gap CLOSED. Books #1-4 torch audits
+ab full-text verify ke liye ready (B1/B2 PARTIAL-PASS upgrade possible).
+BOOK#11 candidate carver_art_science.pdf (703p) queue me.
+
+**Verify**: 130 tests pass; EXACT baseline UNTOUCHED (recovery-only round).

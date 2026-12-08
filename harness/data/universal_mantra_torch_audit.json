@@ -92,10 +92,42 @@
  "overall_verdict": "B3/B4/B5 PASS, B1/B2 PARTIAL-PASS — torch ka kaam pahele se ho raha tha (unofficially, as doctrine/bars/guards) par named-rule + per-page warning-tag ab se mandatory; B1/B4 fulltext gap = zero-loss import issue, recovery queued",
  "new_rule": "UNIVERSAL MANTRA TORCH (STATE.rules_fixed)",
  "recovery_items": [
-  "B1 Sinclair Volatility Trading PDF+fulltext re-import (Drive library me hai: Volatility_Trading_2nd_ed_-_Euan_Sinclair.pdf 3.4MB)",
-  "B2 Kaeppel PDF+fulltext re-import",
-  "B3 Gatheral PDF+fulltext re-import",
-  "B4 Systematic Trading PDF re-import (library: systematic_trading_-_robert_carver.pdf 5.1MB)",
-  "carver_art_science.pdf (books/, 703p) = ALAG unread book — queue me add karna chahiye (candidate BOOK#11)"
- ]
+  {
+   "item": "B1 Sinclair Volatility Trading PDF+fulltext",
+   "status": "RECOVERED",
+   "pdf": "books/sinclair_volatility_trading.pdf",
+   "fulltext": "books/sinclair_volatility_trading_fulltext.txt",
+   "pages": 298,
+   "identity": "Sinclair 48 hits, verified"
+  },
+  {
+   "item": "B2 Kaeppel PDF+fulltext",
+   "status": "RECOVERED",
+   "pdf": "books/kaeppel_option_traders_guide.pdf",
+   "fulltext": "books/kaeppel_option_traders_guide_fulltext.txt",
+   "pages": 288,
+   "identity": "Kaeppel 8 hits / Natenberg 0 - confirms mislabeled-file finding (drive entry named Natenberg)"
+  },
+  {
+   "item": "B3 Gatheral PDF+fulltext",
+   "status": "RECOVERED",
+   "pdf": "books/gatheral_volatility_surface.pdf",
+   "fulltext": "books/gatheral_volatility_surface_fulltext.txt",
+   "pages": 210,
+   "identity": "Gatheral 17 hits, verified"
+  },
+  {
+   "item": "B4 Systematic Trading PDF",
+   "status": "RECOVERED",
+   "pdf": "books/systematic_trading.pdf",
+   "fulltext": "books/systematic_trading_fulltext.txt",
+   "pages": 348,
+   "identity": "Carver 4 hits / 'systematic trading' 34 hits, verified"
+  },
+  {
+   "item": "carver_art_science.pdf = BOOK#11 candidate",
+   "status": "QUEUED (in books/, unread)"
+  }
+ ],
+ "recovery_status": "RECOVERED exp309b: Google Drive connector re-enabled in-session; books.zip central-directory Range-extraction used (only ~15MB fetched of 994MB zip). All 4 missing items now byte-exact in repo with fulltexts."
 }
