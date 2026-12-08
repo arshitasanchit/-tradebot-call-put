@@ -6010,3 +6010,20 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - 0 bakes, 0 engine changes, hankar-0. Baseline EXACT (K5B6_VERIFY 101t +6203.68 / 59.4% / dd -217.42).
 - Artifacts: harness/data/book5_kaufman/pagemap_b6.json (58 entries) + cells_b6_results.json; STATE book5 b6 DONE pages_deep 490.
 - NEXT: b7 (p491-621) CH9 Momentum Divergence + CH10 Breakout Systems.
+
+## [BOOK#5 KAUFMAN b7] 2026-12-08 — CH9 Momentum and Oscillators (p491-555) + CH10 Seasonality and Calendar Patterns (p556-621) — 131/131 pages zero-miss
+
+- **CH9 complete**: momentum=ROC, momentum≠vol, momentum(n)≈MA(n) family equivalence, two-timescale entries, fading-extremes 2008 tail lesson (declining momentum ≠ falling prices), MACD 12/26/9 + 20/40 + fitting-unreliability, MV/%MV/TRMV/MFI/HPI, volume smoothing rules, Divergence Index, RSI Wilder average-off + failure swing + RSI-jump, **2-day RSI (Stokes): PERFORMANCE REVERSED ~1998 (trend→mean-reversion)**, Stochastics Lane patterns (hinge/warning/setup/failure), Williams DRF gap-distortion + true-range fix (our TR convention confirmed), %R, Ultimate Oscillator 7/14/28 4-2-1, Ehlers RVI, Awesome Oscillator, Raschke First Cross, TSI Blau, TRIX, velocity/acceleration sideways detector, DPS, Kestner+ADX, Cambridge Hook (OI-blocked), **MOMENTUM DIVERGENCE full section (classic/anticipating/TSM swing-peak spec/slope divergence)**, oscillator calibration diagnostics (pinned-extreme = too short).
+- **CH10 complete** (title corrected: Seasonality and Calendar Patterns): seasonality=storage/carry economics, back-adjusted data invalid for %, median>mean, decomposition/link-relatives/X-11/STL/Winter's, per-commodity rules, conditional seasonal-vs-nonseasonal years, Bernstein 64/36 threshold doctrine, **vol-by-month → vol-scaled sizing = our ARM independently prescribed by Kaufman (T4-CONFIRMED)**, stock seasonality, holiday effect (Merrill/Kaeppel/Fosback/Freeburg), Christmas Cheer, **Month-End Effect = mechanical fund flows ($12T retirement)**, Hirsch, January barometer ("unpredictable"), October ricochet rallies, **p619 common-sense filter: no-fundamental-cause pattern = discard**, **p620: seasonal = window not day**.
+- **K5-G cells (7, pure-python causal, 2508 SPY bars, baselines fwd5 25.9 / fwd20 106.6 / fwd60 322.5 / abs_fwd20 343.5 EXACT)**:
+  - **G1 month-end last-day-buy**: fwd3 35.3 (n=119) = 2.2× baseline 15.8, fwd5 50.5 = 1.9× → **T4-CONFIRMED** (fund-flow cause); engine T6 class-mismatch (overnight) — documented, no bake.
+  - **G2 first-3-days-of-month**: fwd1 8.7 vs rest 4.8; first-day 13.6 = 2.5× → **T4-CONFIRMED**, cross-confirms G1.
+  - **G3 pre-holiday**: fwd1 **−9.3** vs normal +5.9 → **T1×T5 PROVEN-NO-EDGE** (Merrill 1897-1964 era arbitraged; SEEKH: only non-discretionary flow effects survive publication+arbitrage).
+  - **G4 monthly seasonality**: T4-PARTIAL (n=10/month T2) — **Sep weak (−161) + Nov best (+344.7) + May-go-away-DEAD (May +201.8, Jul +314.7) all CONFIRM Kaufman's own updated claims**; era-shifts: Dec −42 (book says strong), Oct-vol mid (Mar 147.6 highest).
+  - **G5 momentum divergence**: div fwd20 64.1 > clean-highs 43.5 (claim inverted), both ≪ baseline 106.6 → **T5, fade-strength graveyard, inversion-family-aligned**; ILAAJ two wheels terminal.
+  - **G6 slope divergence**: 65.4 < aligned 79.3 (relative CONFIRMED, F2 gate precedent) but absolute T5 (both ≪ 106.6) → **relative-confirmed/absolute-T5 terminal**.
+  - **G7 2-day RSI<10**: fwd1 12.3 = 2.3× baseline, fwd3 27.9 → **T4-CONFIRMED** post-1998 mean-reversion regime; >90 side no edge (4.7); engine T6.
+- **Discipline**: ILAAJ TWO WHEELS run on every fail (G3, G5, G6) till final cause; hankar=0; favourable-only; **0 bakes, 0 engine changes**; per-page bake-status per 2b-BAKE-BAR-EVERY-PAGE.
+- **Artifacts**: harness/data/book5_kaufman/pagemap_b7.json (131 entries), cells_b7_results.json (7 cells + ILAAJ chains), STATE.json (pages_deep 621/1561, batches b1..b7, cells 45), this checkpoint.
+- **Baseline EXACT**: K5B7_VERIFY → 101t net +6203.68 / win 59.4% / dd −217.42 ✅
+- **Next**: b8 = p622-737 (CH11+CH12) on user "go".

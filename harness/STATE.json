@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "Book#5 b5 (p367-432, CH6+CH7 per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL (econ-report expectation-vs-actual data)",
+ "next_action": "Book#5 b8 (p622-737, CH11+CH12 per 16-batch plan) on user 'go'; K5-B5 PENDING-EXTERNAL; G1/G2/G7 engine-apply documented T6 class-mismatch (overnight legs absent)",
  "pending_user": "user order 'han chalao [K5-A1b] and update rules...' \u2014 DONE: rule baked AGENTS.md, K5-A1b tested+failed+ILAAJ-terminal, retro-sweep complete. Next = b2 on user 'go'.",
  "concept_watchlist_10y": {
   "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
@@ -146,7 +146,7 @@
    "book2_natenberg(Kaeppel-actual-content)",
    "book3_gatheral"
   ],
-  "current_book": "book5_kaufman_trading_systems_methods_6ed (1561p; batches done b1+b2+b3+b4+b5+b6; 490/1561 deep-read)",
+  "current_book": "Book#5 Kaufman 6th ed - batches done b1..b7; 621/1561 deep-read",
   "book2": {
    "title_actual": "Jay Kaeppel - The Option Trader's Guide to Probability, Volatility, and Timing (Wiley 2002)",
    "identity_note": "file label Natenberg tha par content Kaeppel hai (grep proof: Natenberg=0, Kaeppel=8; title/copyright pages 2/6/7); real Natenberg library me NAHI hai",
@@ -332,9 +332,9 @@
    }
   },
   "book5_kaufman": {
-   "status": "b6 DONE (CH8 Trend Systems COMPLETE p433-490 zero-miss, 58/58 pages, 31 figures 8.1-8.31, Tables 8.1-8.13, 26 formula families incl. six-system rules M/MA/EXP/BO/SWG/LRS, bands family (Keltner/percentage/ATR/stdev/Bollinger+modified/squeeze/APZ), MPTDI, Volatility System 2*ATR, TRIX, 2-trend + 3-trend crossovers, Donchian 5/20 + 20/40 (Turtle basis), Golden Cross, ROC method, Ichimoku, MA-sequence consensus, CP2/MDI, Ehlers; 7 cells K5-F1..F7: F1 trendline-direction INVERTED T1xT5 (4th family member); F2 trendline>=price-cross RELATIVE-CONFIRMED but absolute T5; F3 entry-sooner doctrine T4-ALIGNED 33.1>30.1 (n=75 T2); F4 ATR-shock INVERTED n=6 T2xT5 doubly-closed; F5 squeeze-BREAKOUT FAILS abs 281.5<343.5 T5 (vol clustering, C1 cross-confirm 2nd independent); F6 200d regime INVERTED (below-200d fwd60 499.9 vs 274.8) T1xT5 5th member (Sinclair 200DMA vol-side item stays queued separately); F7 MA-consensus monotone-inverted T1xT5 6th member; INVERSION FAMILY now SIX independent: D1/C3/E1/E2/E5/F1/F6/F7; Kaufman p470 himself confirms emini S&P extreme short-term noise; 0 bakes 0 engine changes hankar-0) - b7 (p491-621 CH9+CH10) NEXT",
+   "status": "b7 DONE (CH9 Momentum and Oscillators p491-555 + CH10 Seasonality and Calendar Patterns p556-621 COMPLETE zero-miss, 131/131 pages, oscillator formula families (momentum/ROC normalization, MACD 12/26/9+20/40, MV/%MV/TRMV, MFI, HPI, Divergence Index, RSI Wilder average-off, RSI2 Stokes with ~1998 regime-reversal, Stochastics %K/%D/%D-slow Lane patterns, Williams DRF true-range fix, %R, Ultimate Oscillator 7/14/28 4-2-1, Ehlers RVI, Awesome Oscillator, Raschke First Cross, TSI Blau, TRIX, velocity/acceleration sideways detector, DPS, Kestner+ADX, Cambridge Hook OI-blocked), momentum-divergence family (classic/anticipating/TSM-swing spec/slope divergence), CH10 seasonality full (storage/carry cause, cash-vs-back-adjusted invalidity, median>mean, decomposition/link-relatives/X-11/STL/Winter's, per-commodity rules, conditional seasonal-vs-nonseasonal years, Bernstein 64/36 thresholds, stock seasonality, holiday effect, Christmas Cheer, Month-End fund-flow effect, Hirsch, January barometer, October ricochet rallies, common-sense cause filter, window-not-day doctrine); 7 cells K5-G1..G7: G1 month-end last-day-buy fwd3 35.3 = 2.2x baseline T4-CONFIRMED (fund-flow cause) but engine T6 class-mismatch (overnight); G2 first-3-days 8.7 vs rest 4.8 T4-CONFIRMED cross-confirms G1; G3 pre-holiday INVERTED -9.3 vs +5.9 T1xT5 terminal (Merrill 1897-1964 era arbitraged; seekh: only non-discretionary flow effects survive); G4 monthly seasonality T4-PARTIAL n=10/month (Sep weak + Nov best + May-go-away-DEAD all CONFIRM Kaufman's own updates; Dec/Oct-vol era-shifted); G5 momentum divergence INVERTED 64.1>43.5 both<<baseline T5 fade-strength graveyard family-aligned; G6 slope divergence RELATIVE-confirmed 65.4<79.3 but absolute T5 (F2 gate precedent); G7 RSI2<10 fwd1 12.3 = 2.3x baseline T4-CONFIRMED post-1998 mean-reversion regime, engine T6; INVERSION FAMILY: six independent members + G5 aligned; 0 bakes 0 engine changes hankar-0) - b8 (p622-737 CH11+CH12) NEXT",
    "pages_total": 1561,
-   "pages_deep": 490,
+   "pages_deep": 621,
    "source": "/tmp/book5/kaufman6.pdf (113MB, extracted from /tmp/books.zip)",
    "chapter_starts": {
     "CH1": 66,
@@ -391,7 +391,8 @@
     "b5",
     "b5 (367-432)",
     "b6",
-    "b6 (433-490)"
+    "b6 (433-490)",
+    "b7"
    ],
    "cells_closed": [
     "K5-A1 (measured: ER doctrine confirmed in-engine, 10.5x clean-vs-noisy trade edge)",
@@ -431,13 +432,20 @@
     "K5-F4",
     "K5-F5",
     "K5-F6",
-    "K5-F7"
+    "K5-F7",
+    "K5-G1 (T4 month-end 2.2x, T6 engine-blocked)",
+    "K5-G2 (T4 first-3-days, T6)",
+    "K5-G3 (T1xT5 holiday era-dead)",
+    "K5-G4 (T4-PARTIAL seasonality n=10)",
+    "K5-G5 (T5 divergence inversion-family)",
+    "K5-G6 (relative-T5 slope-divergence)",
+    "K5-G7 (T4 RSI2 2.3x, T6)"
    ],
    "queued_cells": [
     "K5-B5",
     "K5-A1b(retest-after-baseline-shift)"
    ],
-   "next": "b7 (p491-621) CH9 Momentum Divergence + CH10 Breakout Systems",
+   "next": "b8 (p622-737) CH11 + CH12 per 16-batch plan",
    "k5a1b_verdict": {
     "bake_bar": "FAIL prong-1 (official no-harm) all 5 variants: m0.5/h20 6173.58, m0.5/h10 5823.74, m0.75/p0.33 6188.24, m0.5/p0.20 6173.58, m0.25/p0.10 6160.92 \u2014 all < 6203.68",
     "ilaj": "Wheel-1: same-day ER = look-ahead; causal ER terciles lo+47.18/mid+4.68/hi+128.35 NON-MONOTONE = trade-level edge ABSENT; n=101 tiny window (T2). Wheel-2: causal-window doctrine 3rd independent re-validation; ER = market-level descriptor only, PROVEN-NO-EDGE as trade gate.",
