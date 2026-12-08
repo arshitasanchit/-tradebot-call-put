@@ -5798,3 +5798,18 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 - **B4-G4/G7** T4-ALIGNED (turnover 432 ≫ 5 ⇒ lookback-neutral; no cost-SR adjustment; cost-filtering doctrine aligned).
 
 **0 bakes, 0 engine changes.** Progress: 247/348 pages. Next: b8 (p248–282) CH12 end + Part-4 CH13.
+
+## [mid-round] BOOK#4 Carver — batch b8 (pages 248–282) — Part 4 opening + CH13 COMPLETE
+
+**Integrity**: dono split files (p248_265, p266_282) full read, koi truncation nahi. Baseline EXACT verified (B4H_VERIFY log-trades run: 101t +6203.68 / 59.4% / dd −217.42).
+
+**Deep-read seekhs (zero-miss 35/35, Tables 37–41, footnotes 122–147)**:
+- **CH13 Semi-automatic Trader COMPLETE**: discretionary forecasts + systematic risk cage; Table 37 (−20..+20 scale); **forecast freeze** once bet open; trailing stop = only exit; **Table 38 X-dial** (X=4 → 6.5-week holds, 8 RT/yr, max cost 0.01 SR); **NO PROFIT TARGET** (no evidence they work — cut trends early); pyramiding separate bets ≤40 forecast units/instrument, max-bets hard limit; **risk-constant automation** (vol doubling → stop widens + position halves = same capital at risk); trading diary Oct–Nov 2014 full worked example.
+- **CH14 opening**: no-rule allocator, ETFs, leverage-free; 20-week slow lookback because instruments expensive (0.032 vs 0.13 SR cost); max std cost = 0.08/T budget; leverage-constrained vol-target iteration (→7.5%); handcrafted Tables 40/41, FDM 1.61; SR-view weight adjustments (Table 12 col B, bounded).
+- fn135: Carver's own rules turnover 6–65 RT/yr; fn142: **random entry + stop exit profitable = exits capture trend premium**; fn139: higher vol target "almost always extremely dangerous".
+
+**Cells (7, pure data, engine untouched)**:
+- **B4-H1** CLOSED-T4-ALIGNED WITH DATA: winners avg 7.6 bars vs losers 2.9 bars (**2.67×**), pnl ratio **6.98** — let-winners-run/no-early-profit-target structure CONFIRMED measured, positive-skew profile (matches B4-A2/B4-E3).
+- **B4-H2** caps analog aligned (BARSFRIEND_MAXDAY etc.); **B4-H3** risk-per-bet formula → deployment template; **B4-H4** fn142 T3 evidence (exits rule-driven only); **B4-H5** allocator slow-lane = deployment design path for expensive instruments; **B4-H6** registry; **B4-H7** benchmark: our 432 RT/yr = 6.6× Carver's fastest rule (B4-G2 reinforcement).
+
+**0 bakes, 0 engine changes.** Progress: 282/348. Next: b9 (p283–317) CH14 end + CH15.
