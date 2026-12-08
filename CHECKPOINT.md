@@ -5748,3 +5748,18 @@ AGENTS.md 2b BOOK MANTRA me naya MANDATORY clause: book COMPLETE tab tak NAHI ja
 **No ILAAJ** (0 apply-fails); 0 engine changes; **0 bakes**; baseline **EXACT** 101t +6203.68 / 59.4% / dd −217.42 verified.
 
 **Next**: b5 (p142–176: CH7 good-forecast properties + scaled forecasts + Carver's trend/carry rules) → to p348 → BOOK MANTRA sweep + FINAL-CAUSE LEDGER per 2b-M3.
+
+## [mid-round] BOOK#4 Carver b5 — CH7+CH8 COMPLETE + CH9 opening (pages 142–177), cells B4-E1..E5 (0 bakes)
+
+**Deep-read**: 36/36 zero-miss. CH7: scaled-forecast doctrine (E|f|=10, cap ±20 — extremes data-starved AND regime-perverse, Carver's Jan-2013 Japan save), EWMAC + Carry rules (85% of his system's performance from 2 rules), rule-adaptation 5 pointers (**separate fixed exits usually overfitted**). CH8: diversification multiplier (Table 18), **max 2.5** (higher = degenerates to binary). CH9: **vol target = expected SR** (Kelly-in-disguise), Table 23 ruin probabilities (200% target → 93% chance of halving in 10y), **skew-conditioned loss tables** (positive skew = 4x milder singles, worse cumulative grind).
+
+**Cells (pure data, engine untouched, baseline EXACT)**:
+- **B4-E5** multiplier-cap audit: max active size mult = **1.75 (BAKE #50) < Carver 2.5** PASS.
+- **B4-E3** skew-loss tables: CONFIRMED — our +5.89/+2.07 skew = mild singles + cumulative grind, exactly the failure mode AL_HOT_DDMAX gate targets.
+- **B4-E2** vol-target=SR: deployment-design guidance recorded (capital-denominated mapping pending, B4-A1 gate family).
+- **B4-E1** scaled-forecast: T4 documented (magnitude via size modules).
+- **B4-E4** exits-overfit warning: SmartExit continuous management = aligned (T4).
+
+**No ILAAJ** (0 apply-fails); 0 engine changes; **0 bakes**; baseline **EXACT** 101t +6203.68 / 59.4% / dd −217.42 verified.
+
+**Next**: b6 (p178–212: CH9 end + CH10 Position Sizing + CH11 Portfolios) → p348 → sweep + FINAL-CAUSE LEDGER per 2b-M3.
