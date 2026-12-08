@@ -6436,3 +6436,61 @@ continuous; per-cell verdicts present everywhere.
 **Next**: b15 (CH14+CH15+CH16+CH17-open, fulltext PDF 637-811, 175 pages) on user go — THE
 mantra ILAAJ for the hole; ya pehle b5/b6 pagemap backfill. Pending syncs: SETU registry
 exp296-307, SEEKH-CHAKRA batch-3.
+
+
+---
+
+## [exp308] BOOK#5 b15 HOLE-FILL (exp307 ILAAJ: the 175-page unread hole)
+
+**Verdict: ZERO BAKE — HOLE CLOSED.** All 175 pages (fulltext PDF 637-811 =
+print 617-791: CH14 Behavioral + CH15 Pattern Recognition + CH16 Day Trading +
+CH17 Adaptive opening) READ zero-miss; pagemap_b15.json 175/175 contiguous.
+BOOK#5 is now TRULY COMPLETE — mantra 100%, no unread content pages per TOC
+cross-check. Ledger critical_finding marked CLOSED.
+
+**Cells** (`harness/exp308_b15_cells.py` -> cells_b15_results.json, P0-P9):
+- P0 C9 synthetic sanity PASS (after placeholder-check bugfix)
+- P1 Fib retracements: >=38.2% in 70-82% of SPY swings (th 3/5/8%, C13 distinct)
+  BUT random-walk control = 0.725 parity -> descriptive, NOT an edge; answers
+  the book's own p649 "coincidence vs significance" question: coincidence
+- P2 gaps (231 gaps >=100bp): cont/rev ~50/50, intraday fade -0.6bp -> gap
+  signal DEAD on liquid index; Kaufman p773 decay doctrine CONFIRMED
+- P3 weekday/weekend (Tuesday-rev, Friday XOOOX, Monday open-fade, reversal-day
+  follow-through): spreads <3pt vs unconditional on SPY 10y -> NOT CONFIRMED
+  (book numbers are per-market, 2000-2011 era = regime-fragile doctrine)
+- P4 DeMark projected ranges: CONFIRMED descriptive (C1 cross-impl of X formula
+  exact; levels not signals)
+- P5 shock continuation NOT CONFIRMED -> MONITOR: aligned 5d drift -104bp on
+  C7 census (n=12 @3.5x-ATR10, exp302-aligned) and -43bp on book's 2x-ATR60
+  (n=174); shocks REVERSE on SPY — cross-confirms C7/exp302/exp304; downward
+  shocks bounce +23bp at 5d (book's "downward most profitable" not reproduced)
+- P7 first-bar follow-through (prev-day direction, look-ahead bug found+fixed):
+  -1.17bp aligned rest-of-day = sub-cost NOT CONFIRMED (b8 K5-H1 volume
+  U-shape cell untouched, no duplicate)
+- P8 news/COT/sentiment: DATA-NA documented (no dataset in repo)
+- P9 Elliott mechanical core EWO (MA5-MA34): 95% agreement with MA60 trend =
+  C4 FAMILY-CONSOLIDATED; Gann/astro/lunar = noise-class doctrine
+- Zigzag shared-extreme bug caught by the P1 random-walk control itself
+  (rw_frac=0 exposed broken alternation) -> rewritten up-leg/down-leg zigzag
+
+**Gauntlet** (`harness/exp308_b15_gauntlet.py`): IR-survivors mcginley60
+(IR 0.268) and kama_er20 (IR 0.209) vs ma60 (0.058) both KILLED at scan stage:
+timing -3.407 / -3.839 per day (BETA-DISGUISE bar), kama_er20 also both-era
+FAIL (post-2022 -1118.1); adjusted bar fails all. Steps 6-14 moot (exp306
+protocol). ZERO BAKE.
+
+**ILAAJ TWO WHEELS** (`harness/data/exp308_ilaj_round.json`): **C15 BETA-DISGUISE
+BAR 5TH CONFIRM** — adaptive-period overlays (KAMA/VIDYA/McGinley) join sizing
+C11 + timing C14 + allocation overlays; 5 independent kills; doctrine: any
+overlay reshaping exposure to the same day-stream clears the timing-value bar
+BEFORE IR is discussed (adaptation = risk-normalizer). C12 note: shock-
+continuation claim not reproduced (reversal, n borderline -> monitor). C4 note:
+Elliott consolidated into trend family. C9 note: synthetic controls mandatory
+for pattern-prevalence claims (Fib RW-parity).
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd
+-217.42 boosted 0` UNTOUCHED.
+
+**Next**: user decision — BOOK#6 selection / b5-b6 pagemap backfill (124p
+aggregate-only) / b3-b8 seekh backfill (24p) / SETU registry sync exp296-308 /
+SEEKH-CHAKRA batch-3.

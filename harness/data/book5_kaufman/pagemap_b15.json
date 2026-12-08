@@ -1,0 +1,1052 @@
+[
+ {
+  "page": 637,
+  "kya": "CH14 Behavioral Techniques intro: behavior-driven approaches not pure math",
+  "seekh": "short-term systems target investor behavior more than economics",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 638,
+  "kya": "MEASURING THE NEWS: news = greatest single element affecting free-market pricing",
+  "seekh": "news flow is a first-class price driver class",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 639,
+  "kya": "Klein/Prestbo WSJ news-scoring example (net score -5)",
+  "seekh": "news can be scored numerically for direction",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 640,
+  "kya": "news categories: weather/disasters, WSJ in-depth studies, front-page dominance",
+  "seekh": "shock classes originate in identifiable news types",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 641,
+  "kya": "news impact decay I = 1/T^2 (physics analogy)",
+  "seekh": "news impact decays quadratically with elapsed time",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 642,
+  "kya": "agricultural weather markets run purely on news (5-day forecast waits)",
+  "seekh": "pure news markets = pure event-risk markets",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 643,
+  "kya": "media signals in 3 time frames; big-circulation magazines = contrarian long-term",
+  "seekh": "mainstream-cover euphoria is a contrarian long-term flag",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 644,
+  "kya": "most price moves big and small = reaction or anticipation of news",
+  "seekh": "shock/anticipation framework underlies event trading",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 645,
+  "kya": "event-trading candidate criteria: impulse move, reversal shape, volatility context",
+  "seekh": "event trades need orderly post-shock reaction structure",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 646,
+  "kya": "market discounts its best guess ahead of economic reports",
+  "seekh": "pre-report price = consensus expectation baseline",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 647,
+  "kya": "Warwick surprise thresholds: 0-0.2% no reaction; 0.2-0.4% noticeable reaction",
+  "seekh": "surprise size (vs expectation) gates market reaction",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 648,
+  "kya": "Warwick Treasury-stock index relationship can invert for long periods",
+  "seekh": "cross-market relationships are regime-dependent, not laws",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 649,
+  "kya": "use underlying trend of the index relationship as trade filter",
+  "seekh": "relationship drift itself is usable as filter direction",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 650,
+  "kya": "Ruggiero 175 Treasury report days: overreaction, 1-day stochastic play",
+  "seekh": "report-day overreaction = short-horizon reversion setup",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 651,
+  "kya": "price-shock definition code: true_range/ATR60 > 2.0 threshold",
+  "seekh": "shock = range multiple vs trailing ATR",
+  "bake_status": "TESTED (P5)"
+ },
+ {
+  "page": 652,
+  "kya": "TSM shock study: shocks >1.5x ATR60 continue in shock direction ~10 days; downward shocks most profitable",
+  "seekh": "shock-continuation claim (memory <10 days)",
+  "bake_status": "TESTED (P5)"
+ },
+ {
+  "page": 653,
+  "kya": "crude oil shocks geopolitical (not reports); large shocks continue",
+  "seekh": "shock continuation varies by shock origin class",
+  "bake_status": "TESTED (P5)"
+ },
+ {
+  "page": 654,
+  "kya": "after big drop prices sit at level for days; 30-pt shock likelier at high prices",
+  "seekh": "shock aftermath = consolidation before resolution",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 655,
+  "kya": "moves settle back toward original shock level; bonds uptrend context caution",
+  "seekh": "always condition shock stats on the regime trend",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 656,
+  "kya": "COT report history: weekly Fridays since Jan 2000, content stable",
+  "seekh": "COT = weekly positioning dataset",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 657,
+  "kya": "Jiler: large hedgers best forecasters, small traders worst",
+  "seekh": "positioning classes have forecast skill hierarchy",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 658,
+  "kya": "Arnold confirms commercials vs small speculators skill gap (1983-84)",
+  "seekh": "commercials skill hierarchy replicated",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 659,
+  "kya": "Briese COT Index = stochastic of net-long positions, n=1.5-4yr",
+  "seekh": "COT Index = %rank of net positioning",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 660,
+  "kya": "groups out-of-phase; best shorts at COT extremes with divergence",
+  "seekh": "positioning extremes + divergence = signal",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 661,
+  "kya": "Ruggiero: correlation of price and volume converted to entry filter",
+  "seekh": "volume-price correlation as acceleration trigger",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 662,
+  "kya": "contrary opinion: bull ends when everyone bullish; diminishing bull influence",
+  "seekh": "crowded positioning = reversal fuel",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 663,
+  "kya": "Hadady bullish consensus interpretation figure",
+  "seekh": "consensus scale interpretation chart",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 664,
+  "kya": "bullish consensus 0-100%, neutral 55% (novice bias + upward drift); at 80% avg buyer 1/4 size of seller",
+  "seekh": "neutral drift-corrected to 55%; extremes asymmetric",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 665,
+  "kya": "COT Sentiment Index = stochastic applied to CFTC positioning categories",
+  "seekh": "positioning can be ranked like an oscillator",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 666,
+  "kya": "Sentiment Index ranks commercial-vs-speculative spread historically",
+  "seekh": "spread percentile, not level, is the signal",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 667,
+  "kya": "Dogs of Dow / Foolish Four (Sheard) equity selection",
+  "seekh": "yield-based mean reversion selection",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 668,
+  "kya": "big block transactions analogous to commercials COT positioning",
+  "seekh": "blocks = informed-flow proxy",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 669,
+  "kya": "Fibonacci ratios: coincidence vs significance left open",
+  "seekh": "Fib levels popular but proof is anecdotal",
+  "bake_status": "TESTED (P1)"
+ },
+ {
+  "page": 670,
+  "kya": "nautilus/golden-spiral nature examples (up to F144)",
+  "seekh": "natural-growth analogy, not market proof",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 671,
+  "kya": "author: examples open an area, do not prove anything",
+  "seekh": "exploratory analogies are hypotheses only",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 672,
+  "kya": "ratios attributed to mass behavior; caution on single stocks/futures",
+  "seekh": "crowd-level claims need crowd-level instruments",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 673,
+  "kya": "Elliott wave shapes: consolidating/broadening triangles in trendlines",
+  "seekh": "wave geometry taxonomy",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 674,
+  "kya": "Elliott sideways markets: pause or volatile sideways after 5th leg",
+  "seekh": "post-impulse pause is expected, not a signal",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 675,
+  "kya": "Fibonacci ratios: Fi/Fi+1 -> 0.618, Fi+1/Fi -> 1.618, Fi+2/Fi -> 2.618",
+  "seekh": "core retracement ratios for P1 test",
+  "bake_status": "TESTED (P1)"
+ },
+ {
+  "page": 676,
+  "kya": "Trading Elliott: waves highly variable; do not expect continual proportionality",
+  "seekh": "wave counts are fragile under variability",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 677,
+  "kya": "look for markets/timeframes conforming to your pattern = selection bias",
+  "seekh": "conformity filtering inflates backtests",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 678,
+  "kya": "automating Elliott: Ruggiero EWO (wave 3 on turn, wave 4 at EWO=0, wave 5 at 5-bar high + EWO>0)",
+  "seekh": "EWO rules make waves quasi-mechanical",
+  "bake_status": "TESTED (P9)"
+ },
+ {
+  "page": 679,
+  "kya": "EWO wave rules: next wave found via retracement between waves",
+  "seekh": "retracement-based wave sequencing",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 680,
+  "kya": "Merrill: median bull move 7 legs, bear 5 legs",
+  "seekh": "compound wave counts outnumber 5/3",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 681,
+  "kya": "pentagon construction figures",
+  "seekh": "charting illustration",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 682,
+  "kya": "DeMark alternate arc: retrace measured from last-time-at-this-low high",
+  "seekh": "alternative swing-anchor definition",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 683,
+  "kya": "Fischer patterns; Elliott cycle = 5 waves + 3 correction",
+  "seekh": "cycle structure restated",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 684,
+  "kya": "GSC time-goal days: extreme used only twice per calculation; T from lows L3,L4",
+  "seekh": "time-goal construction rules",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 685,
+  "kya": "GSC T = 1.618x(Li - Li-1) + Li; price goals for profit-taking only",
+  "seekh": "time projections for exits, not entries",
+  "bake_status": "TESTED (P9)"
+ },
+ {
+  "page": 686,
+  "kya": "W.D. Gann time and space intro",
+  "seekh": "Gann = geometric cycle framework",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 687,
+  "kya": "Gann 360-degree year: half=26wk, quarter=13wk, eighth=45d, 16th=22.5d; time over price",
+  "seekh": "time divisions; time dominance rule",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 688,
+  "kya": "Gann soybean worksheet figure",
+  "seekh": "worked chart",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 689,
+  "kya": "Gann hexagon chart: geometric angles + 360-degree cyclic divisions",
+  "seekh": "support/resistance where angles+degrees+price coincide",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 690,
+  "kya": "hexagon: degrees=time, ring numbers=price; key point when both coincide",
+  "seekh": "time-price simultaneity rule",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 691,
+  "kya": "hexagon example: 588 predicted, supports 432/675",
+  "seekh": "anecdotal hit",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 692,
+  "kya": "astrology: natal-chart analogy applied to market inception dates",
+  "seekh": "planetary mapping of markets",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 693,
+  "kya": "Master Time Factor believed = Jupiter-Saturn cycle; Saturn line charts",
+  "seekh": "astro cycle claims undefined by author",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 694,
+  "kya": "planetary time-wheel positioning from a start date",
+  "seekh": "mechanics of astro plotting",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 695,
+  "kya": "conjunction vs opposition definitions",
+  "seekh": "astro vocabulary",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 696,
+  "kya": "aspects: squares bearish, conjunctions/oppositions bullish",
+  "seekh": "astro signal mapping",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 697,
+  "kya": "record major aspects at swing highs/lows to find reversal correlations",
+  "seekh": "astro data-mining approach",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 698,
+  "kya": "new/full moon + eclipse dates table 1996-2001",
+  "seekh": "lunar calendar reference",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 699,
+  "kya": "lunar phases via JDE formula (0/90/180/270 deg)",
+  "seekh": "phase computation",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 700,
+  "kya": "eclipse condition math (|sin Fn| > 0.36 -> no eclipse; corrections F1, A1)",
+  "seekh": "eclipse computation detail",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 701,
+  "kya": "umbral/penumbral cone radius u on fundamental plane",
+  "seekh": "eclipse geometry detail",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 702,
+  "kya": "partial/total phase semidurations; May 21 1993 worked example",
+  "seekh": "verification example",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 703,
+  "kya": "financial astrology software listing",
+  "seekh": "tooling note",
+  "bake_status": "NOISE-CLASS"
+ },
+ {
+  "page": 704,
+  "kya": "CH14 end marker (c14.indd page)",
+  "seekh": "chapter boundary",
+  "bake_status": "NO-BAKE (marker)"
+ },
+ {
+  "page": 705,
+  "kya": "CH15 Pattern Recognition intro: patterns basis of most systems",
+  "seekh": "pattern recognition = core of technical trading",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 706,
+  "kya": "NYSE 1854-1959 annual 2-month-interval X/O visualization",
+  "seekh": "long-history pattern visualization",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 707,
+  "kya": "patterns implicit throughout book; intraday volume in next chapter",
+  "seekh": "cross-reference note",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 708,
+  "kya": "DeMark Projected Ranges: open vs prev close selects bias; X=(H+C+2L)/2 or (H+C+2H)/2; proj high = X - L, proj low = X - H (mirrored)",
+  "seekh": "projected next-day range formula",
+  "bake_status": "TESTED (P4)"
+ },
+ {
+  "page": 709,
+  "kya": "TIME OF DAY: participant tides create periodic intraday movement",
+  "seekh": "intraday seasonality exists structurally",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 710,
+  "kya": "VWAP-type algo balancing time/volume; institutions favor active times",
+  "seekh": "volume concentrates at open/close (U-shape driver)",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 711,
+  "kya": "Merrill hourly grid: strong open follow-through to 11am",
+  "seekh": "morning follow-through claim",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 712,
+  "kya": "Kaufman 11y S&P 30-min study: 3 evaluation modes",
+  "seekh": "intraday seasonality evaluation design",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 713,
+  "kya": "regime-split results: 2001-02 bear ends day weak",
+  "seekh": "intraday shape is regime-dependent",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 714,
+  "kya": "small profit at end of first bar in direction of prev close; regime classification unstable",
+  "seekh": "first-bar momentum claim is regime-fragile",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 715,
+  "kya": "EURUSD time patterns differ from S&P",
+  "seekh": "patterns are instrument-specific",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 716,
+  "kya": "restrict trading to higher-volatility days to improve results",
+  "seekh": "volatility gating improves per-trade edge",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 717,
+  "kya": "interaction: open direction and large gap modify intraday pattern",
+  "seekh": "gap x time-of-day interaction",
+  "bake_status": "TESTED (P2)"
+ },
+ {
+  "page": 718,
+  "kya": "EURUSD sessions: 2-8AM highs/lows frequency similar; Asia/Europe/US blocks",
+  "seekh": "session-block structure",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 719,
+  "kya": "confidence in early extreme grows as day progresses",
+  "seekh": "early high/low persistence heuristic",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 720,
+  "kya": "strong-open-weak-close -> short near open; pullback buy after strong open",
+  "seekh": "open/close shape trade rules",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 721,
+  "kya": "ABX gap table in 25bp increments (cont/rev/cross-prev-close)",
+  "seekh": "gap study reference table",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 722,
+  "kya": "emini Globex session gap: only 1h45m close-to-open, few surprises",
+  "seekh": "session design shrinks equity index gaps",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 723,
+  "kya": "gap distributions near-normal, tails curve up beyond +/-1%",
+  "seekh": "gap size distribution shape",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 724,
+  "kya": "DAX gap table (more volatile market)",
+  "seekh": "gap study reference",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 725,
+  "kya": "gold gap table",
+  "seekh": "gap study reference",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 726,
+  "kya": "large downward gap in bonds/euros unlikely to continue next day; wheat/DAX differ",
+  "seekh": "down-gap reversal claim (rates)",
+  "bake_status": "TESTED (P2)"
+ },
+ {
+  "page": 727,
+  "kya": "bonds trend: upward gap retracing below prev close -> buy, expect close above open",
+  "seekh": "trend-market gap-pullback entry rule",
+  "bake_status": "TESTED (P2)"
+ },
+ {
+  "page": 728,
+  "kya": "XOM gap table",
+  "seekh": "gap study reference",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 729,
+  "kya": "AMZN gap table",
+  "seekh": "gap study reference",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 730,
+  "kya": "stocks 1% gap MR: +$0.057 long / +$0.034 short avg before costs",
+  "seekh": "gap MR exists but sub-cost on stocks",
+  "bake_status": "TESTED (P2)"
+ },
+ {
+  "page": 731,
+  "kya": "2-4% gap band possibly profitable but overfit risk flagged; TSM Close-to-Close MR",
+  "seekh": "wide-gap banding = overfit trap",
+  "bake_status": "TESTED (P2)"
+ },
+ {
+  "page": 732,
+  "kya": "WEEKDAY section: weekend sentiment build-up + position add-back",
+  "seekh": "behavioral rationale for weekday effects",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 733,
+  "kya": "emini S&P: Tuesday 54% reversal chance (up Monday -> down Tuesday)",
+  "seekh": "Tuesday-reversal claim",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 734,
+  "kya": "Intel: Tuesday reversal + Friday XOOOX 64%",
+  "seekh": "weekday pattern persistence on single stock",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 735,
+  "kya": "Intel weekday grid figure (Jan 2000-May 2011)",
+  "seekh": "reference grid",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 736,
+  "kya": "EURUSD weekday grid figure",
+  "seekh": "reference grid",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 737,
+  "kya": "heating oil: Friday reversals dominate",
+  "seekh": "seasonal energy weekday quirk",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 738,
+  "kya": "bonds: XOO 55% Tuesday; Thursday XOXO 57%",
+  "seekh": "bond weekday patterns",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 739,
+  "kya": "TSM Weekday with Trend: pattern counted only in trend direction (20/50/200 MA)",
+  "seekh": "trend filter on weekday stats",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 740,
+  "kya": "bond weekday patterns filtered by trend table",
+  "seekh": "reference table",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 741,
+  "kya": "gold weekday patterns filtered by trend table",
+  "seekh": "reference table",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 742,
+  "kya": "euro weekday patterns filtered by trend table",
+  "seekh": "reference table",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 743,
+  "kya": "Weekend pattern: Friday liquidation, Monday reset, Monday new entries",
+  "seekh": "3 behavioral drivers of Monday",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 744,
+  "kya": "weekend results table 7 markets (2000-2011)",
+  "seekh": "reference table",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 745,
+  "kya": "S&P Monday opens opposite prior weekly move (37% after up week); Monday close follows open",
+  "seekh": "Monday fade-the-week claim",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 746,
+  "kya": "holiday effect cross-ref Merrill ch10; day-of-month retirement flows",
+  "seekh": "calendar flows section opens",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 747,
+  "kya": "Eurodollar: buy last 3 days of month (1981-2000 pattern)",
+  "seekh": "end-of-month effect (rates)",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 748,
+  "kya": "GSCI commodity day-of-month patterns (2006-2011)",
+  "seekh": "end-of-month in commodities",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 749,
+  "kya": "gold end-of-month flip: lower 1975-2000, higher 2001-2011",
+  "seekh": "calendar effects flip by era = instability",
+  "bake_status": "MONITOR"
+ },
+ {
+  "page": 750,
+  "kya": "crude/gold/soybean day-of-month figures",
+  "seekh": "reference figures",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 751,
+  "kya": "trend day / reversal day / outside reversal definitions + 8-market follow-through table",
+  "seekh": "reversal-day follow-through stats",
+  "bake_status": "TESTED (P3)"
+ },
+ {
+  "page": 752,
+  "kya": "wheat opens opposite after down day; S&P = noise; reversal days rarer, <50% no follow-through",
+  "seekh": "noise regime dominates index day-shapes",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 753,
+  "kya": "computer pattern recognition: set-theory jockey descriptor example",
+  "seekh": "defining classes by attribute sets",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 754,
+  "kya": "build buy/sell-day tables + indicator menu (MA dir, RSI, volume dir, 10-day momentum)",
+  "seekh": "heuristic rule-discovery recipe",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 755,
+  "kya": "stocks ~55% up-day bias (uptick rule); 65% follow-through would be arbitraged extinct",
+  "seekh": "market-efficiency ceiling on day-following edges",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 756,
+  "kya": "heuristic programming = closest practical AI; maze-learning analogy; fails on new situations",
+  "seekh": "rule tables cannot extrapolate",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 757,
+  "kya": "CH16 Day Trading intro: ORB was 2000 darling; intraday = noise-dominated",
+  "seekh": "day trading = noise extraction with tight constraints",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 758,
+  "kya": "electronic exchanges, penny ticks, HFT squeezed market makers",
+  "seekh": "cost/latency arms race context",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 759,
+  "kya": "volatility+volume table 1995-2010 futures/stocks",
+  "seekh": "per-market cost context",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 760,
+  "kya": "volatility on true range; percent vs dollar units per market",
+  "seekh": "true-range convention for sizing",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 761,
+  "kya": "cost math: $931 range - $110 costs; trend 1/3 winners needs 2:1 payoff",
+  "seekh": "cost hurdle math for day trading",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 762,
+  "kya": "MR slippage ~50% of trend slippage; passive fills cheaper",
+  "seekh": "slippage asymmetry by strategy class",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 763,
+  "kya": "10% unables cut profit factor 1.66->1.50; daily-limit markets",
+  "seekh": "fill-miss drag must be modeled",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 764,
+  "kya": "Greer/Brorsen order-size/activity slippage ratio; TAS settlement orders",
+  "seekh": "slippage estimation method",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 765,
+  "kya": "migration: trend systems invalid <3-20 days; report-reaction day trading viable",
+  "seekh": "holding-period validity floor",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 766,
+  "kya": "intraday point-and-figure with smaller box; stops advance on reversals only",
+  "seekh": "faster pattern detection, tighter stops",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 767,
+  "kya": "bar-size choice: standard 5/10/15-min bars preferred",
+  "seekh": "nonstandard bars add noise, not edge",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 768,
+  "kya": "Equivolume/uneven bars: last bar tick-count differs; lumps distort",
+  "seekh": "bar construction pitfalls",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 769,
+  "kya": "key levels: yesterday H/L/C, today O/H/L, recent swing extremes",
+  "seekh": "level-based trading map",
+  "bake_status": "TESTED (P4)"
+ },
+ {
+  "page": 770,
+  "kya": "Bressert intraday timing figure",
+  "seekh": "illustration",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 771,
+  "kya": "Nikkei CME vs SIMEX: overnight gap exceeded daily range in 1990s",
+  "seekh": "session-time choice shapes gap exposure",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 772,
+  "kya": "gap-opening % of trading range table 1994-2011 (12 markets)",
+  "seekh": "gap share reference",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 773,
+  "kya": "gap openings declined in S&P/NQ/Brent/cattle/sugar -> gap signals decaying",
+  "seekh": "gap-edge regime decay doctrine",
+  "bake_status": "TESTED (P2)"
+ },
+ {
+  "page": 774,
+  "kya": "O/H/L combos with yesterday levels; midday S/R reversal or continuation",
+  "seekh": "midday reversal-vs-continuation rule",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 775,
+  "kya": "Taylor Trading Technique: 3-day cycle, fully systematic (1950)",
+  "seekh": "cycle day-trading method intro",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 776,
+  "kya": "Taylor objectives: selling-day and short-sale-day targets; trend latitude",
+  "seekh": "Taylor rules detail",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 777,
+  "kya": "Taylor worked example Nov 1975 soybeans; circle every 3rd low = buying days",
+  "seekh": "Taylor construction",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 778,
+  "kya": "Taylor D/R columns = max opportunity from H/L ordering",
+  "seekh": "Taylor evaluation",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 779,
+  "kya": "INTRADAY BREAKOUT SYSTEMS: N-bar breakout; intraday reversal risk shocking",
+  "seekh": "intraday breakouts = standard tool + tail risk",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 780,
+  "kya": "TSM Opening Range Breakout: fixed vs volatility-based breakout; 4 markets",
+  "seekh": "ORB test design",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 781,
+  "kya": "crude 5m ORB table: no-overnight vs overnight vs inside-day",
+  "seekh": "inside-day filter claim",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 782,
+  "kya": "inside-day = strong selector but only 10% of days qualify",
+  "seekh": "rare-filter tradeoff",
+  "bake_status": "MONITOR"
+ },
+ {
+  "page": 783,
+  "kya": "gold/bonds/S&P ORB profits per contract; S&P negative without options",
+  "seekh": "ORB edge market-dependent",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 784,
+  "kya": "fixed breakout threshold fails as price/vol drift; volatility breakout via ATR(20) rules",
+  "seekh": "adaptive breakout threshold doctrine",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 785,
+  "kya": "crude ORB volatility-threshold table",
+  "seekh": "reference table",
+  "bake_status": "NO-BAKE (example)"
+ },
+ {
+  "page": 786,
+  "kya": "1st-hour breakout; use anticipated H/L if first-hour range too large; risk controls",
+  "seekh": "first-hour range mechanics",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 787,
+  "kya": "Fisher ORB: complex additions; tiny targets = floor-trader-only",
+  "seekh": "micro-target strategies need micro costs",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 788,
+  "kya": "Fisher rules: +A++ buy confirm 0.5x OR; stop 1 tick above ORH; time exit 1x OR",
+  "seekh": "confirmation-time discipline",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 789,
+  "kya": "profit-taking and resets after target/failure",
+  "seekh": "reset logic",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 790,
+  "kya": "low-vol days small profits; Larry Williams %R filter for ORB",
+  "seekh": "oscillator gating of ORB",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 791,
+  "kya": "midday support/resistance program; afternoon-only breakout option",
+  "seekh": "time-window gating",
+  "bake_status": "TESTED (P7)"
+ },
+ {
+  "page": 792,
+  "kya": "stock set-ups: wide-ranging bar then rally -> buy day-high; sell substantial gap fades",
+  "seekh": "gap-fade set-up rule",
+  "bake_status": "TESTED (P2)"
+ },
+ {
+  "page": 793,
+  "kya": "Rudd reversal-bar 3-event set-up; S&P 30-min 1600 trades avg $32 no costs",
+  "seekh": "marginal pre-cost edge = cost-fragile",
+  "bake_status": "MONITOR"
+ },
+ {
+  "page": 794,
+  "kya": "exit choices: penetration-of-close entry + next-open exit best on 15-30m",
+  "seekh": "exit-on-open adds risk but pays",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 795,
+  "kya": "INTRADAY VOLUME PATTERNS: high volume = activity potential; rising vol = real move",
+  "seekh": "volume confirms intraday moves",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 796,
+  "kya": "intraday price-shock rules: open bar range > 3x prev-bar avg + close in top/bottom 20% -> fade next bar; non-open 2x that bar's avg",
+  "seekh": "intraday shock-fade ruleset",
+  "bake_status": "TESTED (P5)"
+ },
+ {
+  "page": 797,
+  "kya": "floor-trader noise exit: exit when volume fades toward bar average",
+  "seekh": "volume-decay exit",
+  "bake_status": "DATA-NA"
+ },
+ {
+  "page": 798,
+  "kya": "CH16 end marker (c16.indd page)",
+  "seekh": "chapter boundary",
+  "bake_status": "NO-BAKE (marker)"
+ },
+ {
+  "page": 799,
+  "kya": "CH17 Adaptive Techniques: auto-changing calculation period; slow in ranges, fast in trends",
+  "seekh": "adaptive period = core adaptation axis",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 800,
+  "kya": "KAMA: noise != volatility; ER = |net move| / sum(|diffs|); lag more in noise",
+  "seekh": "efficiency ratio drives adaptive speed",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 801,
+  "kya": "KAMA constants: fastest=2/(2+1), slowest=2/(30+1); squared slow end = 900-period freeze",
+  "seekh": "smoothing-constant mapping",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 802,
+  "kya": "KAMA sc range ~0.40 (5d) to ~0 (900d); trendline flattens when sc tiny",
+  "seekh": "adaptive freeze behavior",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 803,
+  "kya": "KAMA issues: minimum threshold for direction change; ESM always turns on penetration",
+  "seekh": "smoothing-constant floor to avoid flip-flops",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 804,
+  "kya": "fractal coastline + r-squared method: high vol -> slower trend",
+  "seekh": "correlation-based adaptive speed",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 805,
+  "kya": "VIDYA: k = stdev(C,n)/stdev(C,m), s = 0.20 (9d equivalent)",
+  "seekh": "volatility-ratio adaptive MA",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 806,
+  "kya": "MAMA (Ehlers): phase rate of change 360deg/cycle; MAMA/FAMA",
+  "seekh": "hilbert-style adaptation",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 807,
+  "kya": "Table 17.1: KAMA/r2/VIDYA/MAMA all profitable on average over 20y (1990-2011)",
+  "seekh": "adaptive MAs profitable long-run claim",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 808,
+  "kya": "success inversely related to trade count (KAMA best, VIDYA worst); trend-following robust",
+  "seekh": "fewer trades = better adaptive trend results",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 809,
+  "kya": "adaptive RSI: mirrored 0..-1; square the smoothing constant for sensitivity",
+  "seekh": "adaptive oscillator variant",
+  "bake_status": "NO-BAKE (mechanics)"
+ },
+ {
+  "page": 810,
+  "kya": "McGinley Dynamics formula (k=0.60, auto-tracking MA)",
+  "seekh": "price-following adaptive MA",
+  "bake_status": "TESTED (P6)"
+ },
+ {
+  "page": 811,
+  "kya": "Parabolic SAR: AF +0.02 per new extreme, cap 0.20; SAR at extreme of move",
+  "seekh": "accelerating stop mechanics",
+  "bake_status": "NO-BAKE (mechanics)"
+ }
+]

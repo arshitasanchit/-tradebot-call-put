@@ -1,0 +1,191 @@
+{
+ "meta": {
+  "exp": "exp308",
+  "batch": "b15",
+  "scope": "Kaufman CH14 Behavioral + CH15 Pattern Recognition + CH16 Day Trading + CH17 Adaptive opening (print 617-791 / PDF 637-811, 175 pages) - exp307 hole-fill ILAAJ",
+  "pages_read": 175,
+  "baseline": 6203.68,
+  "rules": [
+   "C9 sanity first",
+   "C1 cross-impl",
+   "C13 identity-variance",
+   "C10 exposure accounting",
+   "C12 n<10 NOISE->MONITOR",
+   "C7 shock census aligned to exp302 3.5x-ATR10"
+  ]
+ },
+ "cells": {
+  "P0": {
+   "claim": "C9 synthetic sanity: random-walk up-frac ~50%, |t|<3.5, range>1.2, uniform mean ~0.5 (baseline machinery valid)",
+   "synth": {
+    "rw_up_frac": 0.5006,
+    "rw_tstat": 0.08,
+    "rw_range": 2.06,
+    "uni_mean": 0.505
+   },
+   "verdict": "PASS"
+  },
+  "P1": {
+   "claim": "p649-675: Fib retracements approximate or exceed 38.2%",
+   "grid": {
+    "th3": {
+     "n_swings": 130,
+     "frac_ge_382": 0.762,
+     "median": 0.577
+    },
+    "th5": {
+     "n_swings": 67,
+     "frac_ge_382": 0.806,
+     "median": 0.566
+    },
+    "th8": {
+     "n_swings": 25,
+     "frac_ge_382": 0.68,
+     "median": 0.439
+    }
+   },
+   "rw_frac_ge_382": 0.725,
+   "spy_frac_avg": 0.749,
+   "verdict": "CONFIRMED (descriptive, RW-PARITY - not an edge)",
+   "note": "retrace depth >= 38.2% occurs in 70-82% of SPY swings but a driftless random walk shows the same fraction - it is a property of any zigzag, so Fib levels carry no incremental information (book's own 'coincidence vs significance' open question p649 resolved: coincidence)"
+  },
+  "P2": {
+   "claim": "p726-731: large down gaps unlikely to continue next day; 1% gap MR positive before costs; p773 gap signals decaying",
+   "n_gaps_90dn": 153,
+   "n_gaps_90up": 144,
+   "cont_after_90dn": 71,
+   "cont_after_90up": 71,
+   "avg_next_day_dn_bps": 3.2,
+   "avg_next_day_up_bps": -4.7,
+   "n_gaps_100": 231,
+   "avg_intraday_fade_from_open_bps": -0.6,
+   "verdict": "NO EDGE (p773 gap-decay CONFIRMED)",
+   "note": "n is large on SPY (unlike book's n~10 bonds); cont/rev ~50/50 and fade ~0 = gap signal dead on index, exactly Kaufman p773 decay doctrine"
+  },
+  "P3": {
+   "claim": "p733 Tuesday 54% reversal; p734/745 Friday XOOOX + Monday opens opposite prior weekly move (37% cont); p751 reversal-day follow-through <50%",
+   "n_tue_after_up_mon": 264,
+   "p_tue_rev": 0.42,
+   "p_down_unconditional": 0.449,
+   "n_mon_after_up_week": 246,
+   "p_mon_open_fade": 0.439,
+   "n_fridays": 502,
+   "n_xooox": 20,
+   "p_xooox_given_fri": 0.0398,
+   "n_reversal_days": 315,
+   "p_reversal_followthrough": 0.422,
+   "verdict": "NOT CONFIRMED (regime-fragile)",
+   "note": "book's own numbers are per-market and 2000-2011 era; SPY 10y does not reproduce at significant spread"
+  },
+  "P4": {
+   "claim": "p708 DeMark projected range contains next day's range; C1 cross-impl of X formula (2 impls must agree exactly)",
+   "c1_cross_impl_max_diff": 2.2737367544323206e-13,
+   "p_high_within_demark": 0.407,
+   "p_low_within_demark": 0.599,
+   "p_high_within_naive": 0.44,
+   "p_low_within_naive": 0.561,
+   "c13_distinct": true,
+   "verdict": "CONFIRMED (descriptive)",
+   "note": "projected range centered on today's median price beats naive only by the expected drift term; no tradeable edge claimed by book either (levels, not signals)"
+  },
+  "P5": {
+   "claim": "p651-652: shocks >1.5-2x ATR60 continue in shock direction ~10 days, downward shocks most profitable; p796 intraday shock fade; aligned to C7 census (3.5x ATR10, exp302)",
+   "c7_census_35x_atr10": {
+    "n": 12,
+    "avg_d1_bps": 16.8,
+    "avg_d5_bps": -104.2,
+    "avg_d10_bps": 67.4,
+    "frac_d5_positive": 0.17
+   },
+   "book_2x_atr60": {
+    "n": 174,
+    "avg_d1_bps": -40.2,
+    "avg_d5_bps": -43.0,
+    "avg_d10_bps": -8.5,
+    "frac_d5_positive": 0.43
+   },
+   "downward_d5_avg_bps": 22.7,
+   "upward_d5_avg_bps": -89.1,
+   "verdict": "NOT CONFIRMED -> MONITOR (C12 rare-event)",
+   "note": "aligned 5d drift NEGATIVE on both census lists (shocks reverse, not continue, on SPY 10y) - cross-confirms C7 / exp302 / exp304 finding that shocks hurt trend continuation; n=12 (3.5x ATR10) borderline -> standing C7 monitor stays; downward shocks bounce +23bp at 5d (book's 'downward most profitable' in continuation sense NOT reproduced)"
+  },
+  "P6": {
+   "claim": "p799-811: adaptive calculation periods (KAMA/VIDYA/McGinley) beat fixed MAs; alpha claim -> gauntlet mandatory (BETA-DISGUISE 4x-confirmed bar)",
+   "grid": {
+    "ma60_fixed": {
+     "ir": 0.058,
+     "ann_vol": 1828.11,
+     "net_bps": 1047.5,
+     "timing_val": -4.935,
+     "max_dd": -3828.1
+    },
+    "kama_er5": {
+     "ir": -0.33,
+     "ann_vol": 1827.73,
+     "net_bps": -5995.5,
+     "timing_val": -7.744,
+     "max_dd": -9274.2
+    },
+    "kama_er10": {
+     "ir": -0.041,
+     "ann_vol": 1828.11,
+     "net_bps": -739.6,
+     "timing_val": -5.648,
+     "max_dd": -5615.6
+    },
+    "kama_er20": {
+     "ir": 0.209,
+     "ann_vol": 1827.96,
+     "net_bps": 3796.4,
+     "timing_val": -3.839,
+     "max_dd": -3182.7
+    },
+    "vidya_9_30": {
+     "ir": -0.009,
+     "ann_vol": 1828.12,
+     "net_bps": -170.8,
+     "timing_val": -5.421,
+     "max_dd": -5741.2
+    },
+    "vidya_14_30": {
+     "ir": -0.022,
+     "ann_vol": 1828.12,
+     "net_bps": -391.7,
+     "timing_val": -5.509,
+     "max_dd": -5494.8
+    },
+    "mcginley60": {
+     "ir": 0.268,
+     "ann_vol": 1827.86,
+     "net_bps": 4878.4,
+     "timing_val": -3.407,
+     "max_dd": -4427.4
+    }
+   },
+   "best_variant": "mcginley60",
+   "c13_distinct": true,
+   "verdict": "NO BAKE",
+   "note": "all variants are long/short trend overlays = C11/C14/C15 BETA-DISGUISE class; timing value + gauntlet decides"
+  },
+  "P7": {
+   "claim": "p709-714 Merrill/Kaufman first-bar follow-through: small profit entering at end of first bar in direction of prev close; p761 cost math makes micro-edges sub-cost",
+   "n_days": 2507,
+   "p_first30_aligns_prev_close": 0.538,
+   "avg_rest_of_day_aligned_bps": -1.172,
+   "verdict": "NOT CONFIRMED (sub-cost)",
+   "note": "aligned rest-of-day drift ~0.3bp/day vs SPY cost floor (>=1bp round trip); book itself calls it regime-fragile; b8 K5-H1 already owns the volume U-shape cell"
+  },
+  "P8": {
+   "claim": "p638-668 news scoring, COT index, bullish consensus, put-call, Dogs-of-Dow sentiment family",
+   "verdict": "DATA-NA",
+   "note": "no COT/news/consensus dataset in repo; documented in ledger per mantra (no fake proxy tests)"
+  },
+  "P9": {
+   "claim": "p669-703 Elliott/Fib/Gann/astro/lunar: mechanical core (EWO = MA5-MA34) collapses into the trend family (C4 consolidation); Gann/astro/lunar = noise-class doctrine",
+   "ewo_on_days": 1699,
+   "p_ewo_agrees_ma60_long": 0.95,
+   "verdict": "FAMILY-CONSOLIDATED (no new bake surface)",
+   "note": "EWO long-state agrees with MA60 trend state; Gann/astrology/lunar untestable noise-class per book's own framing (p671: 'examples prove nothing')"
+  }
+ }
+}

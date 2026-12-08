@@ -140,7 +140,9 @@
    "b9 entries end at CH13 notes (print 616)",
    "Elliott/Fibonacci/opening-gaps/day-trading content located at fulltext 637-811, absent from every pagemap"
   ],
-  "status": "SETU NO-EXIT BRIDGE-PENDING -> ILAAJ = new batch b15 reading fulltext PDF 637-811 (175 pages, zero-miss, cells P-series?) on user go"
+  "status": "CLOSED by exp308 b15: all 175 pages (fulltext PDF 637-811) read, pagemap_b15.json 175/175 zero-miss, cells P0-P9 + gauntlet run, ZERO BAKE - BOOK#5 now 100% mantra-compliant, no unread content pages",
+  "ilaj_exp": "exp308",
+  "closure_commit_ref": "exp308 b15 hole-fill"
  },
  "minor_gaps": [
   "b5/b6 pagemaps aggregate-only: page-level kya/seekh/bake_status missing (124 pages) - backfill candidate (can fold into b15 round or separate cleanup)",
