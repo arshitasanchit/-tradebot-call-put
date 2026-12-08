@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 301,
- "next_exp": 302,
- "last_round_name": "exp301-ILAAJ-TWO-WHEELS-exp299+exp300-causes (5/5 causes double-wheeled, ZERO bake)",
- "last_round_commit": "exp301-ilaj-two-wheels",
+ "last_exp": 302,
+ "next_exp": 303,
+ "last_round_name": "exp302-BOOK5-b11-CH21-SYSTEM-TESTING-CELLS (7 cells K5-L1..L7, ZERO bake, 78/78 zero-miss pagemap)",
+ "last_round_commit": "exp302-b11-cells",
  "last_housekeeping": "import sweep 2: 8 Kaggle dudesurfin SPY-EOD parquets LOST (/tmp-only, ledger #7 OPEN — derived exp222_daily_gex.csv survivor committed); books 22/22 extracts match; VIX chain complete; bootstrap PASS",
  "official_baseline": {
   "net": 6203.68,
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "exp301 ILAAJ TWO WHEELS CLOSED-TERMINAL. BREAKTHROUGH: J7 +556bps scan root-cause = ONE-LINE RSI 100x bug in exp299_b10_cells.py rsi_wilder (rs=100*ag/al instead of rs=ag/al -> RSI pinned ~99 -> exits never fired -> 19 accidental multi-month beta holds). FIXED + re-run: J7 true scan n=113 +11.4bps 66.4% WR (exact match exp300 clean); J6 rule-10 corrected n=2 -> n=656 (+36% next-day TR, informational); baaki cells unchanged; data-gap hypothesis DISPROVEN (33 gaps all 2022+ Monday holidays). J7 scan-pass VERDICT WITHDRAWN, NO BAKE stands. 5 causes double-wheeled in harness/data/exp301_ilaj_round.json: C1 scan-artifact -> INDICATOR CROSS-IMPLEMENTATION CHECK; C2 beta-disguise -> BETA-DISGUISE BAR (exposure-adjusted drift test + clean-indicator check mandatory for long-only daily rules); C3 engine-PUTs-profitable-on-VIX-fade (+107 avg, opposite) -> DAILY-CONTEXT REDUNDANCY RULE, AUDIT-R!=ENGINE-R 5th confirm; C4 J1-inversion/J9 -> FAMILY CONSOLIDATION (drift-magnet); C5 day-of-week -> BOTH-ERA PROOF for calendar claims. Next: BOOK#5 b11 (CH21 System Testing, book p905+) on user go.",
+ "next_action": "exp302 BOOK#5 b11 (CH21 System Testing book p905-982 / PDF 925-1002) COMPLETE, ZERO bake, 130 tests, baseline EXACT untouched. Cells: L1 MA-grid (96% prof tests but avg +2593 = 19% of buy-hold +13435.7 -> Kaufman 'S&P worst trending market' thesis CONFIRMED on 10y); L2 LRS adjusted-bar NEGATIVE (-345); L3 crossover avg = 72% of single-MA (Kaufman 62% claim confirmed); L4 fast-trend fade = exp301 BETA-DISGUISE (net better but timing value -2.54/day); L5 N-day breakout era-fragile (pre-2022 7/7 positive, post-2022 6/7 negative -> both-era FAIL); L6 price-shock census INVERTED-era (6 shocks @3.5x, 50% prof at bar, fed-put era shocks resolve UP); L7 Kaufman ADJUSTED BAR (avg-1SD) proven STRICTLY stronger than 70%-prof bar -> NEW doctrine candidate: KAUFMAN ADJUSTED BAR for all scan grids. Impl-erratum: eval_system v1 unsigned-returns bug (every system = buy-hold) caught by exp301 C1 cross-check (L1 vs L2 identical nets), fixed pl=s*ret. pagemap_b11.json 78/78 zero-miss. Next: BOOK#5 b12 (CH22 Practical Considerations, book p983+) on user go.",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",
@@ -512,5 +512,6 @@
   }
  },
  "final_cause_audit": "COMPLETE: 804/804 pages, 14 fail-chains all terminal (T1-T7 taxonomy in harness/data/final_cause_ledger_books123.json); zero open applicable cells; convergence = engine edge is stress-day long-premium expansion protected by path-architecture; 0 bakes; baseline EXACT",
- "note_exp301": "exp301 ILAAJ TWO WHEELS: 5/5 causes C1-C5 terminal+seekh (exp301_ilaj_round.json). C1 ROOT: rsi_wilder 100x bug fixed, J7 erratum recorded in cells_b10_results.json (verdict withdrawn, reconciliation wording corrected from data-gap-artifact to formula-bug). C2 BETA-DISGUISE BAR doctrine candidate formalized. C3 AUDIT-R!=ENGINE-R 5th confirm. NO BAKE, baseline UNTOUCHED (EXACT 101t +6203.68 / 10y +25538.47)."
+ "note_exp301": "exp301 ILAAJ TWO WHEELS: 5/5 causes C1-C5 terminal+seekh (exp301_ilaj_round.json). C1 ROOT: rsi_wilder 100x bug fixed, J7 erratum recorded in cells_b10_results.json (verdict withdrawn, reconciliation wording corrected from data-gap-artifact to formula-bug). C2 BETA-DISGUISE BAR doctrine candidate formalized. C3 AUDIT-R!=ENGINE-R 5th confirm. NO BAKE, baseline UNTOUCHED (EXACT 101t +6203.68 / 10y +25538.47).",
+ "note_exp302": "exp302 b11 cells K5-L1..L7 (exp302_b11_cells.py + cells_b11_results.json): doctrine-heavy chapter, 2 new doctrine candidates (KAUFMAN ADJUSTED BAR, time-in-market rule), 1 impl bug caught+fixed by house cross-check rule. NO BAKE, baseline EXACT 101t +6203.68 untouched."
 }

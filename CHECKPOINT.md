@@ -6168,3 +6168,31 @@ Pairs legs (LEN-KBH/ICBC-BOC), HYG/JNK, FX carry/crossrates, crush/crack chains,
 
 **Bake impact:** ZERO. Baseline UNTOUCHED - EXACT 101t +6203.68 / 10y 4322t +25538.47. 130 tests.
 **Next:** BOOK#5 b11 (CH21 System Testing, book p905+) on user go.
+
+---
+
+## [exp302] BOOK#5 b11 - CH21 System Testing (book p905-982 / PDF p925-1002) - ZERO BAKE
+
+**Zero-miss:** pagemap_b11.json 78/78 pages (PDF 925-1002). Script: harness/exp302_b11_cells.py; results: cells_b11_results.json.
+
+### Cells K5-L1..L7 (SPY daily 10y, causal, gross bps; buy-hold 10y = +13435.7 = pre +8612 / post +4789)
+| Cell | Claim (Kaufman) | Result on SPY 10y | Verdict |
+|------|-----------------|-------------------|---------|
+| L1 | MA always-in trend grid 10-250d; S&P = worst trending market (19% robustness) | 96% of 25 tests prof, avg +2593 = **19% of buy-hold** (best ma40 +5509 = 41%) | CONFIRMED-WEAK - thesis holds, informational |
+| L2 | LRS trend triggers sooner, S&P 28% | avg +2022 but **adjusted bar NEGATIVE (-345)** | NO EDGE on single index |
+| L3 | 2-MA crossover = 62% of single MA, S&P ~0% | avg +1874.6 = **72% of single-MA**; adjusted -198.5 | CONFIRMED (Kaufman's own claim); whipsaw-tax |
+| L4 | fast-trend fade timing (PF 1.51->2.26 NASDAQ) | net +3571 > base +2644, half exposure, BUT timing value **-2.54/day** vs drift | BETA-DISGUISE (exp301 C2) - exposure reduction, not alpha |
+| L5 | N-day breakout, S&P weak/high-risk | pre-2022 7/7 positive, post-2022 **6/7 NEGATIVE** | ERA-FRAGILE, both-era FAIL |
+| L6 | shocks (>3.5-5x ATR10) hurt trends; >50% shock-profit = overestimated | SPY 10y: only 6 shocks @3.5x, 50% prof AT bar, avg +22 bps | INVERTED-era: fed-put era shocks resolve UP |
+| L7 | adjusted returns = avg - 1 SD; 70% prof tests | adjusted bar flips L2 (+2022 -> -345) and L3 (+1875 -> -198) while 70% bar passes both | **ADJUSTED BAR STRICTLY STRONGER** -> doctrine candidate |
+
+### Impl-erratum (exp301 C1 rule ka pehla live catch)
+- `eval_system` v1 applied **unsigned** daily returns (sign only segmented trades) -> every system returned buy-hold total (L1==L2 nets exposed it). Fixed: `pl = s * ret`. Cross-check rule vindicated in its first deployment.
+
+### Doctrine updates
+- **NEW candidate: KAUFMAN ADJUSTED BAR** (grid avg - 1 SD >= 0) for all scan grids, paired with BETA-DISGUISE BAR.
+- **NEW registry: time-in-market rule** (p1000: equal-return params -> choose less exposure = shock defense; engine already flat-dominant, aligned).
+- Reinforced: BETA-DISGUISE (L4), both-era rule (L5), SPY-noise classification (engine's mean-reversion design validated by book's own doctrine).
+
+**Bake impact:** ZERO. Baseline UNTOUCHED - EXACT 101t +6203.68 / 10y 4322t +25538.47. 130 tests.
+**Next:** BOOK#5 b12 (CH22 Practical Considerations, book p983+) on user go.
