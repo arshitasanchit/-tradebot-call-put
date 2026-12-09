@@ -3,7 +3,7 @@
 Method: embedded chart images extracted from PDF (169 chart-size images >300x250),
 4-up contact sheets at native resolution, analyzed visually per sheet.
 Pipeline: pymupdf extract -> PIL 2x2 sheets -> visual analysis (analyze_image).
-Status: sheets 00-12 done (52/169 charts), remaining 30 sheets next turn(s).
+Status: sheets 00-14 done (56/169 charts), remaining 29 sheets next turn(s) (per-turn visual-call limit).
 
 ## Sheet map
 x4, x30 = cover art. Chart order file: /workspace/.vsweep/charts_chartimgs.json (sandbox).
@@ -57,6 +57,14 @@ x4, x30 = cover art. Chart order file: /workspace/.vsweep/charts_chartimgs.json 
 - x466 ABB: FLAG POLE + EXPANDING TRIANGLE labeled.
 - x469 Mangalam Cement: bearish flag, pennant, bullish flag; annotation "New highs on low volumes are always deceptive". Lesson: volume-confirmed new highs only.
 - x472 Bajaj Hindustan: "New highs on large volumes must always be respected"; breakout = entry opportunity.
+- x483 Mangalam Cement: FAILED BEARISH FLAG labeled. Lesson: flag failure recognition.
+- x486 Mangalam Cement: flag trendline context (second view).
+- x487 CRISIL Aug2006-May2007: multiple breakouts, annotation "Every breakout was supported by rise in volume". Lesson: volume-confirmed breakouts only.
+- x500 McDowell's Feb-Aug: trendline chart.
+- x503 NTPC Mar-Nov: S/R circles (H peak, S trough), TWO "Buy here" arrows, trendlines. Lesson: buy at support in recovery.
+- x506 Balrampur Chini: S/H circles on trough/peak, S/R trendlines — consolidation levels.
+- x509 Jaiprakash Assoc: uptrend support/resistance trendlines, pullback points.
+- x512 (4th, partially read): trendline continuation.
 
 ## Torch notes (loss-protection / direction knowledge found visually)
 - Pattern-failure handling shown explicitly (failed right shoulder → stop loss on short sale).
@@ -65,5 +73,6 @@ x4, x30 = cover art. Chart order file: /workspace/.vsweep/charts_chartimgs.json 
 - ADX trend-strength filter for trend vs range.
 
 ## Remaining
-- Sheets 13-42 (117 charts): includes later chapters (moving averages, momentum, gaps, pivots, trade management visuals).
+- Sheets 15-42 (~113 charts): includes later chapters (moving averages, momentum, gaps, pivots, trade management visuals).
 - Light-visual pages (146 non-heavy pages) and vector drawings-only pages also pending classification.
+- Per-turn analyze_image limit = 20 calls; ~3 sheets/turn consumed with other work — plan: 3-4 sheets per turn until 43 done, then book 2.
