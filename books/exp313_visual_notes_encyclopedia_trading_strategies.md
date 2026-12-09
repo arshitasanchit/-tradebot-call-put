@@ -65,3 +65,18 @@
 | cs3_74..75 | p292..p296 | TABLE x4 | ++/+-/-- sign-grids: SYM x 01..18, Count 13..18/28..33 (per-market NN signal consistency). Image-only. |
 | cs3_76 | p298 area | TABLE x3 + CODE | NN summary ROA tables — THE overfit evidence: Reverse Slow %K IS +192.9/+181.9/+153.9 -> OOS -2.9/-2.9/+2.7; nets IS +768/+742/+468.8 -> OOS -13.4/-12.7/-1.8; Turning Point Long IS +9316/+9373/+10630 -> OOS -2327/-2197/-2868. TORCH: strongest IS->OOS collapse in book; NN curve-fitting destroys OOS — validates our boosted-0/no-overfit bake bar. |
 | cs3_77..79 | p300..p305 | CODE | Rule-template entry code: BiasedPosScale/LinearScale/Compare; cases: EMA distance, open-interest decline/incline thresholds, new highs/lows (Highest/Lowest lookback), AvgDirMov, StochOsc, MacdOsc slope — text-covered. |
+| cs3_80..81 | p307..p310 | CODE | Genetically-evolved rule-based entry model code (rule1/rule2/rule3, maxhold=10, ptlim=4, mmstp=1) — text-covered. GENETIC chapter. |
+| cs3_82 | p312 area | CODE + TABLE | Genetic test table: LINE, PROB 0.000087..0.000092, $TRD 7487..17284, NET 742352..1898618. |
+| cs3_83 | p314 area | TABLE x3 | Genetic rules ranked: ROA% 42.9..88.2, PFAC 1.53..2.99, TRDS 22..437, NET up to 3,655,208 (IS-era figures). |
+| cs3_84 | p316 area | TABLE x4 | Test 03/04 long/short entry-at-open/stop IS vs OUT (e.g. 42.2 -> 11.7; 54.9 -> -10.0); ++/--/+\-/-+ count grids per market. |
+| cs3_85 | p318 area | TABLE x2 + CHART x2 | Sign-grids (SM/BO/C/W/KW/MW/KC, CC/SB/JO/CT/LB) + IS equity curve (600k..1M) + OOS equity curve (0..400k). |
+| cs3_86 | p320 area | CHART x3 | IS equity (dates 850830.., y -100k..800k); OOS equity (0..400k); IS equity (250k..450k). |
+| cs3_87 | p322 area | CHART x2 + CODE | Account equity up-trend; **OOS equity DOWN-trend (-50000..0, dates 850301..980331)**; trade-sim code. TORCH: genetic IS beauty -> OOS bleed, same collapse family as NN. |
+| cs3_88 | p324 area | CODE + TABLE x3 | RANDOM-ENTRY benchmark chapter start: RAND column tables (NET/NETL/NETS/PFAC/ROAX/ARRR/PROB/DRAW/TRDS/WIN%/AVTR); RAND -6835..-8539, NET -2142..-3574 all negative. |
+| cs3_89 | p326 area | TABLE x4 | Random-entry IS results: NET -1087..-4738, WIN% 37..39, TRDS 2946..4886 — random entry loses. |
+| cs3_90 | p328 area | TABLE x3 + CODE | Random/verifier tables (values -481..130) + code header. |
+| cs3_91..93 | p330..p335 | CODE + TABLE | Random-entry sim code (ranseed, limit-locked guard, quantile 0.025/0.975) + RAND table (NET -6258..-8591, ROA ~-10%, WIN% ~31). |
+| cs3_94 | p337 area | TABLE | Per-market IS/OOS verifier: NETL -238..188, NETS -272..218, WIN% 28..40%, TRDS 30..113. |
+| cs3_95..97 | p339..p344 | CODE | Exit-logic code (ts.exitlonglimit/stop, exitshort*; stpprice = cls + 0.5*signal*exitatr) — text-covered. |
+| cs3_98 | p346 area | TABLE x4 | EXIT-OPTIMIZATION grids: ARRR/WIN%/AVTR across PTLIM x MMSTP levels. |
+| cs3_99 | p348 area | TABLE + CODE x3 | Exit grid averages: ARRR -1.46..-2.53, WIN% 19..39, AVTR -1604..-1847, AVG -2.08..-3.81 (all negative — exits alone cannot save a negative-edge entry). |
