@@ -6674,3 +6674,51 @@ UNTOUCHED (docs/registry-only round).
 **Next**: BOOK#7 Pardo (450p) - exp309 torch protocol (pagemap {page,kya,seekh,bake_status,torch}
 + cells P0-P9 + gauntlet + ILAAJ) on user go. Fir #8 Chan, #9 Carver Advanced, #10 Carver
 Leveraged; BOOK#11 candidate carver_art_science.
+
+---
+
+## [exp311] BOOK#7 Pardo - The Evaluation and Optimization of Trading Strategies (450p)
+
+**Verdict: ZERO BAKE.** 450/450 pages read zero-miss, torch-tagged (protect 88 / direction 173 /
+loss-kam 19 / none 170; TESTED 56 / NO-BAKE 366 / DATA-NA 28). Pardo = WFA/overfitting doctrine
+book - machinery ADOPTED as diagnostics, engine edge not claimed. SETU NO-EXIT BRIDGE-PENDING.
+
+**Method**: pagemap `harness/data/book7_pardo/pagemap_book7_pardo.json` (450 entries, contiguous;
+chapter map CH1 p39 ... CH14 p394, notes 415-424, index 425-450). Cells `harness/exp311_b7_cells.py`
+P0-P9 on SPY daily 10y (2508d, 2016-12-05..2026-11-25) + gauntlet `exp311_b7_gauntlet.py`
+(8 candidate families, ALL killed at scan stage) + ILAAJ `exp311_ilaj_round.json` (8 causes).
+
+**Cells** (MA-crossover long/flat grid 8x7, WFA IS 504d/OOS 126d rolling, C10-correct):
+- P0 C9 synthetic PASS + C1 cross-impl: caught agent-own incremental-MA init bug (2208/2208
+  mismatch), fixed -> 0/2208 PASS - C1 rule ka doosra live catch (first: exp302 unsigned returns)
+- P1 WFA/WFE: 15 windows, WFE median 24.9% (min -381.7/max 555.5), OOS positive 11/15
+  (pre-2022 5/7, post 6/8) - Pardo machinery works as diagnostic; degradation REAL
+- P2 anti-optimization raw CONFIRMED dramatically: OOS top 1715 < robust 3675 < random 7298 bps
+  PAR tv sab NEGATIVE (top -9205 / robust -7565 / random -3538) = raw ordering sirf exposure-rank
+  hai - **C15 BETA-DISGUISE 7TH CONFIRM** (WF-selected params = same disguise class)
+- P3 PLATEAU effect CONFIRMED directionally: smooth tops OOS +296.7 vs spiky -247.0 bps/window
+  -> **PLATEAU BAR ADOPTED** (neighbor avg within 15% of IS-top, spikes = artifacts)
+- P4 DOF degradation NOT confirmed (multi-rule tv -1675 > simple tv -9205, dono negative)
+- P5 objective-function doctrine CONFIRMED: RRR-OF OOS +6412 vs net-OF +1715, dd -26.3 vs -44.4
+  -> **ADOPTED: selection OF = risk-adjusted only; net-profit OF banned**
+- P6 reopt pace NOT reproduced: 6m reopt (raw 1715/tv -9205) WORSE than static (5576/-3418)
+  like-for-like -> REOPT-PACE standing monitor
+- P7 fine-grid degradation NOT reproduced (fine OOS +2403 > coarse +1715; n~3 trades/window
+  C12 NOISE) -> SCAN-GRANULARITY standing monitor; step-5 default hygiene kept
+- P8 sample-size: median 3 trades/WF-window, SE ~58% -> **ADOPTED: WFE basket-level only**
+- P9 data census: 0 OHLC violations, 0 gaps>6d, 27 moves>4% - DATA CLEAN
+
+**Gauntlet** (`exp311_b7_gauntlet.json`): B7-C1..C8 (WF-top / plateau / random / smooth-tertile /
+RRR-OF / static / fine-grid / multi-rule) - 6 killed at tv bar, 2 killed-by-association
+(C12 n=3). No survivor reached steps 2-14. ZERO BAKE.
+
+**ILAAJ TWO WHEELS** (8 causes): C15-7th (WF-selected params drift-disguise), selection-method
+comparisons must be tv-adjusted (raw ranks exposure), PLATEAU BAR + risk-adjusted-OF + WFE-
+basket-level ADOPTED, REOPT-PACE + SCAN-GRANULARITY monitors, DOF = hygiene only, C1 2nd live
+catch (agent bug), C12 extended to WFA windows.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd -217.42 boosted 0`
+UNTOUCHED.
+
+**Next**: BOOK#8 Chan (225p) - same torch protocol on user go. Fir #9 Carver Advanced (703p),
+#10 Carver Leveraged (370p); BOOK#11 candidate carver_art_science (703p).
