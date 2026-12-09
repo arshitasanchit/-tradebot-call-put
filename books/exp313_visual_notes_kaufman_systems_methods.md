@@ -219,3 +219,100 @@ Content coverage: ch5 tail COMPLETE (P&F split adjustment factors, N-day breakou
 121. NOISY-MARKET VERDICT (S&P + IBM, 160-day): S&P - MovAvg leads (the whole edge = one short 4/24/2007 -> 10/16/2008), momentum the only outright loss; IBM - ALL six worse than the S&P index, MovAvg the only profitable one; the index SMOOTHS erratic single-stock moves; and holding a 17-month position through equity swings is psychologically brutal for most traders - the risk profile, not the signal, is the product.
 
 BATCH 3 = pages 241-360 COMPLETE (sheets k9_024-030 + k9_031 straddle noted; fulltext lines 9066-14017, marker-verified, 3 truncation-gaps re-read). PROGRESS: 360/1232 pages (~29%). NEXT: Batch 4 pages 361-480 (fulltext lines 14018+; sheets k9_031-tail/k9_032 onward), ch8 tail (comparative results ED/CU/SP/CL + IBM/BAC) + ch9.
+
+## BATCH 4: PAGES 361-480 (ch8 tail + ch9 COMPLETE + ch10 pages 429-480)
+
+METHOD: fulltext ground truth (0 analyze calls), marker-anchored chunks lines 14018-19510, ===PAGE N=== verified. TRUNCATION-GAPS RE-READ: pages 403-406 (MACD trading/Divergence Index/oscillator normalization/RSI start) + pages 373-375 tail (Golden Cross results). ZERO PAGE-MISS vs markers.
+
+### SHEET TABLE (from /tmp/kaufman_sheet_map.json)
+| Sheet | Pages (figures) | Content |
+|---|---|---|
+| k9_031-tail | 363,363 | ED/euro/S&P profit-factor charts (straddle from Batch 3) |
+| k9_032 | 368,381,381,390,390,390 | MA-turn forecast (p368), high-momentum p381, momentum p390 |
+| k9_033 | 390,390,393,393,395,395 | momentum % / AOL momentum-vs-MA / Figure 9.7 S&P |
+| k9_034 | 395,396,397,397,399,399 | momentum fade bands, RSI area |
+| k9_035 | 403,403,405,405,407,410 | MACD AOL Figure 9.9, Divergence Index, RSI tops |
+| k9_036 | 410,411,411,411,411,414 | 2-day RSI charts, RSI-MACD, stochastics |
+| k9_037 | 414,415,416,416,416,416 | stochastic patterns Figure 9.16/9.17 |
+| k9_038 | 422,422,426,426,427,427 | divergence AMZN, TRIX/TSI, strength oscillator |
+| k9_039 | 433,439,439,441,441,446 | ch10 seasonality wheat/corn/cotton |
+| k9_040 | 459,459,459,459,508,508 | link relatives + STRADDLE into Batch 5 (508) |
+
+### CONTENT COVERAGE
+ch8 tail COMPLETE: comparative results (ED/euro/CL profitable most periods, S&P mostly losses, IBM/BAC/F losses nearly all; ED stable 25-160d = low noise; MA=lag vs breakout=event-driven; profit factors cluster on ED; rate-%-swing trap; reliability 34/43/50pct; >200 trades = worse; robust-testing 5 standards; no-best-system; two-trendline 3 rule sets + neutral zone + bands; Donchian 5/20 ATR-band (50yr corn, no params) + 20/40 breakout (=Turtles); Golden Cross +66.7pct SPX vs -7.8pct passive; ROC method beats it; crowd-edge 8/18; Table 8.7 two-trend economics; 3-trend Appel 3-ROC >4pct; Modified 3-crossover slope-confirm; 4-9-18 + Eurobund Table 8.8 20-40-80 = PF 2.80 42 trades; MA sequences signal progression X/O grid; averaging sequences; early exits (Fed-policy exception, 2011 record-trend counterexample); projected crossovers CP1/CP2 + Lambert MDI; trendline-signal = n-day momentum identity).
+ch9 Momentum & Oscillators COMPLETE (pages 369-429): momentum basics/speed/acceleration; momentum-vs-MA AOL; percentage momentum (stocks yes, back-adjusted futures no); fading extremes entry/exit ladders; 2006-2011 scale instability + 2008 countertrend = total loss; aggressive-fade = LOSING strategy (computer backfire proof); trend+pullback entry; high-momentum trading; MACD + thresholds + 19/39 NASDAQ; Divergence Index; oscillator normalization; RSI complete (average-off, Aan 72/32, n-day ups/downs, countertrend, CMO, 2-day RSI regime flip 1998, RSI-MACD); Stochastics complete (Lane patterns: left/right, hinge, warning, extremes, set-up, failure; trend-combo timing; exit-delay law); Williams (A/D oscillator DRF + gap fix, Ultimate Oscillator); RVI (Ehlers); Blau TSI + double-smoothed stochastics; TRIX; divisor change; Strength Oscillator; momentum-volume; Herrick Payoff; velocity & acceleration (Table 9.4, 7-combination table, 2nd-difference leading indicator); hybrids (Directional Parabolic, Kestner ADX-filter, oscillator timing); divergence complete (6 rules, anticipated divergence, 3-part scaling, multiple divergences, alternating peaks, programming, slope divergence).
+ch10 Seasonality pages 429-480 (ch10 open): why seasonality (copper, housing); monthly-data law; back-adjusted-futures distortion (wheat 1.72 vs 12.45, negative rates); cash-safer; seasonal decomposition; detrending; monthly avg/median tables + Adj; indexing; LUV vs AMZN; detrend-not-needed; Bernstein first-differences; volatile-year distortion (cotton); yearly-averages method; link-relatives 8-step; moving-average method; X-11 12 steps; X-12-ARIMA CPI conflict; Winters method; seasonal-pattern change (wheat June-to-April); seasonal volatility (heating oil); weather sensitivity (Table 10.6, HDD/CDD, CME weather futures); seasonal filters (heating-oil windows); corn bull/bear separation; seasonal-vs-nonseasonal year rules.
+
+### TORCH (continued from #121)
+122. ch8 verdict: ED/euro/CL trend-profitable, S&P mostly losses, stocks nearly-all losses - equity noise kills trends (2x-decay torch echo).
+123. ED stable 25-160d = low-noise market = most reliable trend target.
+124. Breakout = event-driven (no lag, single jump flips signal) vs MA = time-series (lag, trend must evolve).
+125. Profit-factor clustering: all trend methods converge on trending markets - the MARKET controls result, not the formula.
+126. Interest-rate %-swing trap: prices-not-yields, vol falls as prices rise; swings >1.375pct = zero trades.
+127. Reliability ladder: MA/momentum 34pct, slope/exp 43pct, breakout just-under-50pct with half the trades and much larger winners.
+128. >200 trades/20yr = profit factor decays - fewer-trades-higher-PF law (Figure 8.21).
+129. Robust-test 5 standards: same period, same start date (longest windup), 2-100 trades/yr, realistic costs, profit-factor/IR as primary metric.
+130. "No best system, only trade-offs" - MA conserves capital, breakout buys reliability with risk; 100-day breakout = investing not trading.
+131. Two-trendline doctrine: slow=primary trend, fast=timing; 3 rule sets; neutral zone = no position; exit-not-reverse = smaller orders + same-direction re-entry.
+132. Small band around trendlines kills whipsaws proportional to band size - keep band small.
+133. Donchian 5/20 + 1ATR penetration bands: 50 years profitable on corn, ZERO parameters changed; size = Investment/(ATR x BPV).
+134. Donchian 20/40-day breakout (exit 20, entry 40) = documented basis of Turtles.
+135. Golden Cross index system: 11yr mid-1999 passive -7.8pct vs GC +66.7pct (SPX) / +36.7pct (futures); T-bill interest when flat/short.
+136. ROC method (5d ROC < 252d ROC 2-day-confirm buy, half T-bill when flat) far outperformed Golden Cross at 14.1pct vol; SPY beat SP futures.
+137. Crowd-edge: 8/18 vs popular 10/20 + TrendDifference-vs-9d-avg = free exposure from crowd orders following yours.
+138. Two-trend economics (Table 8.7 ED): 60d = 149/trade 31d-held PF1.65; 20d = 62/trade; both = 92/trade 16d-held - HALF holding time for slightly less profit; in-market 50pct = price-shock protection.
+139. Computer-discovered trend combinations: do not trade unless every trend has a distinct purpose (policy-tracking + timing) or most combos profitable.
+140. Eurobund 20-40-80 triple crossover: net 61210, PF 2.80, only 42 trades, 1457/contract - beat 40d (1.11), 80d (1.88), 40-80 (1.45).
+141. Modified 3-crossover: 3rd FASTEST-MA slope as entry-direction gate - fewer trades, bigger per-contract, same profitability.
+142. IDENTITY TORCH: MA-trendline-turn signal = n-day momentum (price today vs price n-days-ago) - "seems too simple but results better than price penetration."
+143. Trendline-generated signals beat price-penetration signals (smoother, fewer trades, less cost).
+144. Projected crossover math (CP1 = (n-1)-day MA value; CP2 two-MA formula) + Lambert MDI zero-cross = execution edge when MAs converge.
+145. Momentum = speed = distance/time; interval MUST be stated; momentum is NOT volatility (gold round-trip = zero momentum high vol).
+146. Faster momentum peaks LEAD price; cost = noise. Momentum zero-cross = MA turn.
+147. Volatility scales NON-linearly across momentum periods (3-day not 3/20ths of 20-day).
+148. Fade entry ladder: aggressive (at band) / minor-confirm (first turn after band) / major-confirm (band-penetration moving back) / timing (n days beyond band). Exit ladder: reverse-condition / zero-minus-1-sigma / ZERO = benchmark / extended-move.
+149. Momentum-scale instability 2006-2011: bands 30 (2006) -> 150-loss (2007) -> 2008 countertrend = COMPLETE EQUITY LOSS; unpredictable scale = need dynamic bands or stand aside.
+150. COMPUTER-BACKFIRE PROOF: mis-coded momentum-following captured small consistent profits; aggressive fade = LOSING strategy. "Declining momentum does NOT mean prices are falling."
+151. Trend-plus-pullback entry: take trend signal only when 3-day momentum pulls back to lower band; no stop needed - trend flip exits.
+152. Fade exits: zero-line = benchmark mean-reversion; target 5-10pct SHORT of zero = more winners smaller size; beyond zero = bigger size, noise-dependent.
+153. High-momentum trading = full-time professional game: trade WITH extreme momentum, minutes-hours window, exit on volume drop.
+154. MACD whipsaw filter: require extreme-band penetration BEFORE the cross-signal (thresholds opposite direction); fitted thresholds = unreliable.
+155. Divergence Index: (fast-slow MA difference) with stdev-of-differences band (factor 1.0) = volatility self-adjusting; exit at zero.
+156. Oscillator = momentum / rolling-max = self-normalizing across decades (Amazon 2/2006 = 8.77/2011 = 0.52 both).
+157. RSI: Wilder average-off AU/AD, 14d = half-cycle, 30/70; Aan study: real tops/bottoms cluster 72/32 = 0.675-sigma -> 70-30 TOO TIGHT, 1.5-sigma comfort zone.
+158. RSI(2) REGIME FLIP (MarketSci): 1970-1998 = trend indicator, post-1998 = mean-reversion; thresholds 10/90, exit next close; scaling-in 100/75/50/25pct; longs AND shorts both worked 2000-2008 (rare).
+159. CMO = 100 x (Su-Sd)/(Su+Sd) = unsmoothed-RSI variant showing more extremes.
+160. Stochastic (Lane): close-position-in-range; sticks at extremes (distribution problem) -> ALWAYS combine with trend (60d MA + 20d stochastic 80-penetration = short timing).
+161. EXIT-DELAY LAW: "delays entering = lost opportunities; delays EXITING = real trading losses" - never use slow timing rules for exits.
+162. Lane pattern set: left-vs-right crossover (%D turning first = favorable), hinge (flattening = next-day reversal), warning (extreme %K turn = 2 days left), extremes (0/100 need 7 consecutive closes; retest after pullback = excellent entry), set-up (price HL up but %D LL = bear set-up), failure (pullback to %D without re-cross).
+163. Williams/Waters DRF = (BP+SP)/(2(H-L)); BP = high-open, SP = close-low, bounded 0-1; gap-open distortion FIXED by true-range prior-close substitution; locked-limit days = divisor zero.
+164. Ultimate Oscillator exit doctrine: shorts closed at 30pct level or oscillator >65pct after <50pct; longs mirror at 70pct/<30pct.
+165. RVI (Ehlers) = 4-day symmetric-weighted (C-O)/(H-L); targets specific cycle, eliminates 2-bar cycle noise; nominal period 10; signal line same weighting.
+166. Blau TSI = double-smoothed 1-day momentum over abs-value denominator = smooth with little lag ("speed up the price movement, then slow it down"); anticipate turn at near-zero flattening slope.
+167. TRIX: triple exponential smoothing of ln-price, differencing at the END = smoother than TSI (lag slightly more raw, less with n-day diffs); 2-3 consecutive rises = early trend signal.
+168. Divisor change: divide returns by CURRENT price instead of yesterday = small per-day change, cumulative stability.
+169. Strength Oscillator = avg(close-diffs)/avg(H-L) = trending-vs-sideways discriminator (trend strong when price far from fair value).
+170. Velocity/acceleration Table 9.4: ONLY 2nd-order-smoothing equations have non-zero acceleration (SMA/WMA/exp/straight-line = constant velocity); acceleration sign-flip = 1-day LEADING indicator of trend change; sideways market = BOTH velocity AND acceleration near zero.
+171. Directional Parabolic System: ADX direction gate + Parabolic stops (DPS); conflict = NO trade; 1980 rule - ADX above both DMs and reversing = liquidate (leading LIQUIDATION-ONLY indicator).
+172. Kestner countertrend: 10-50 MA oscillator + ADX(14)<30 no-trend filter, exit on osc turn.
+173. DIVERGENCE DOCTRINE: 6-rule ladder (enter at ID / enter at MACD-signal cross / exit when momentum exceeds last peak = divergence dead / exit at neutral 50-or-zero / exit at MACD re-cross / convert to trend position) + ANTICIPATED divergence (sell new price high while momentum below prev-peak momentum; best profit, highest risk) + 3-part scaling (1/3 at new high, 1/3 at MACD within 15-20pct of prev high, 1/3 at signal-cross; one choice = take 2nd).
+174. Multiple (double/triple) divergences = more reliable, rounded-top profile; alternating peaks (90-60-75) = ignore middle peak.
+175. Slope divergence: catches rounded tops with no swing peaks; slope(price) vs slope(momentum) same interval; momentum period must stay short or slope decays to zero.
+176. SEASONALITY DATA LAW: back-adjusted continuous futures DESTROY seasonal patterns (wheat 1965 cash 1.72 vs adjusted 12.45; interest rates go negative) - use cash prices (CSI).
+177. Cash-vs-futures seasonal divergence proven (wheat Table 10.1): cash = classic harvest-low pattern, futures = out-of-phase; futures may work for some markets, cash safer.
+178. Median > average for seasonal gauges (extremes distort averages); Adj-values = monthly / yearly-average.
+179. Detrending NOT needed for seasonal shape (Amazon test: Nov/Dec strongest either way; only Feb weaker detrended).
+180. Bernstein first-differences method works for range-bound crops (corn), fails for wide-range series (Amazon) - recent wide changes dominate.
+181. Few volatile years distort seasonal averages; nonseasonal extremes usually to the UPSIDE (cotton +45pct Sep vs -22pct Oct); harvest months = biggest moves BOTH directions.
+182. Link-relatives 8-step method (ratios -> averages -> chain relatives from Jan=1.00 -> compound-rate trend correction -> corrected chain -> Index of Seasonal Variation) = Courtney Smith standard.
+183. Moving-average method (12-month MA lag-6, midpoint = avg of months 6-7, index = 1 + factor/100) = simple and EQUALLY AS GOOD as the best method.
+184. X-12-ARIMA CPI CONFLICT OF INTEREST: intervention analysis delays big price shifts; government wants small CPI (Social Security COLA cost) -> CPI questionable for deflating commodity prices.
+185. Seasonal patterns CHANGE structurally (wheat low: June 1966-80 -> April 2001-10) - seasonal systems need broader windows.
+186. Seasonal-volatility confirmation: steady build into peak = genuine seasonal; single-month spike = price shock. Heating oil Dec/Jan = peak demand + peak uncertainty; 4 implications (longs-only winter, size-down winter, size-down May-Jun, buy options vol).
+187. Weather calendar (Table 10.6): Jan OJ-Florida-freeze; Feb S-hemisphere corn pollination; Jul Brazil coffee freeze; Sep hurricanes + corn freeze; Oct soybean freeze; Nov Brazil coffee rains. Thermal crop damage is NONLINEAR (critical thresholds); hybrid seeds = drought-resistant record-crop surprises.
+188. HDD/CDD = max(0, 65F -/+ avgTemp); CME Monthly + Seasonal-Strip Degree-Day futures; population-weight temperature for demand.
+189. Heating-oil seasonal filter windows: longs end-Feb-to-end-Mar, end-May-to-end-Aug, end-Oct-to-end-Dec; shorts end-Mar-to-end-May, end-Aug-to-end-Oct.
+190. Seasonal-vs-nonseasonal year classifier: abnormally HIGH January prices = nonseasonal year; LOW April or HIGH July = seasonal year; compare current prices vs 5-yr high/low or 3-5yr rolling average.
+
+PROGRESS: 480/1232 pages (~39%). kaufman TORCH total: 190. ch8 COMPLETE, ch9 COMPLETE, ch10 ~2/3 (seasonality core done; calendar-pattern tail pages 481+).
+NEXT: Batch 5 pages 481-600 (fulltext lines 19510+; sheets k9_040-tail/k9_041 onward), ch10 tail (corn seasonal/nonseasonal model, holding-period analysis, event-trading?) + ch11+.
