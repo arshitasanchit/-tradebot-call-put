@@ -52,3 +52,16 @@
 | cs3_54 | p243 area | SIGNAL-PLOTS x2 | Quadrature Mirror Filter signal-processing plots: Original/In-phase/In-quadrature/Instant waveforms; I signal, Q filter output, relative power. NOT price charts — spectral decomposition of cycles chapter. TORCH: cycle extraction via quadrature filtering (Hilbert-style I/Q). |
 | cs3_55 | p245 area | CHART x3 | Line chart (x 2..48); equity curve (85..89 years); in-phase/in-quadrature impulse response plot. |
 | cs3_56..59 | p247..p255 | CODE | Filter-bank cycle trading model code; wavelet filters (width 0.05..0.20, maxhold 10, per 3.0, lper 30.0, fcount 20); power-spectrum/spectral-analysis code — text-covered. |
+| cs3_60..61 | p257..p260 | CODE | Cycle-model signal code (peakpower/peaknoise/goodcycle/domperiod/phase/inphase) — text-covered. |
+| cs3_62 | p262 area | CODE + TABLE | Basic cycle model test table: P1=20, ROA% -1.47..-10.2, RRR -0.66..-0.46, WIN% 34..41, $TRD -3741..-1329, NETL 255..621 vs NETS -1352..-2000 (short side worse). TORCH: raw cycle models negative; short leg consistently weaker. |
+| cs3_63 | p264 area | TABLE x4 | Sign-grid tables. Image-only. |
+| cs3_64 | p266 area | CHART x3 + CODE | IS equity curve + OOS equity curve + unlabeled equity curve. |
+| cs3_65 | p268 area | CODE | Neural-net model code: trading time-reversed Slow %K predictions; pfac price-diff adjustment table; unit-amplitude normalization. NEURAL chapter start. |
+| cs3_66..67 | p270..p274 | CODE | NN data-prep code — text-covered. |
+| cs3_68..69 | p276..p280 | CODE | NN trade-simulation code (nt1load/nt1fire/PrepareNeuralInputs; limit-locked day guard; IS_DATE split) — text-covered. |
+| cs3_70..71 | p282..p286 | TABLE | NN test tables: NN3..NN9.NET variants; Test 01-05 Reverse Slow %K (18-6-1 net) etc. Test 03: IN +134.6/avg-trd 1.57 -> OUT +2.7/0.05; Test 04: IN +534.7 -> OUT -17.7; Test 05: IN +238.8 -> OUT -16.8. |
+| cs3_72 | p288 area | TABLE x3 + CHART | Short Turning Point nets (18-10-1, 18-20-6-1, 18-10-6-1) IS/OUT tables; in-sample equity chart (3.5M..4.5M scale). |
+| cs3_73 | p290 area | CHART x4 | 3 price/line charts + equity curve (500k..1M). |
+| cs3_74..75 | p292..p296 | TABLE x4 | ++/+-/-- sign-grids: SYM x 01..18, Count 13..18/28..33 (per-market NN signal consistency). Image-only. |
+| cs3_76 | p298 area | TABLE x3 + CODE | NN summary ROA tables — THE overfit evidence: Reverse Slow %K IS +192.9/+181.9/+153.9 -> OOS -2.9/-2.9/+2.7; nets IS +768/+742/+468.8 -> OOS -13.4/-12.7/-1.8; Turning Point Long IS +9316/+9373/+10630 -> OOS -2327/-2197/-2868. TORCH: strongest IS->OOS collapse in book; NN curve-fitting destroys OOS — validates our boosted-0/no-overfit bake bar. |
+| cs3_77..79 | p300..p305 | CODE | Rule-template entry code: BiasedPosScale/LinearScale/Compare; cases: EMA distance, open-interest decline/incline thresholds, new highs/lows (Highest/Lowest lookback), AvgDirMov, StochOsc, MacdOsc slope — text-covered. |
