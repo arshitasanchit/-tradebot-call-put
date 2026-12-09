@@ -20,7 +20,6 @@
   },
   "read_status": {
     "READ_PENDING": [
-      "candle_bible",
       "charts_book",
       "darvas_2million",
       "logical_trader",
@@ -34,7 +33,8 @@
       "tsam_unknown == kaufman_systems_methods"
     ],
     "READ_COMPLETE_EXP313": [
-      "aziz_day_trade (notes: books/exp313_read_notes_aziz_day_trade.md)"
+      "aziz_day_trade (notes: books/exp313_read_notes_aziz_day_trade.md)",
+      "candle_bible (notes: books/exp313_read_notes_candle_bible.md)"
     ]
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
