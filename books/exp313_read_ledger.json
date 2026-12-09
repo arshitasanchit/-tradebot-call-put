@@ -23,8 +23,7 @@
       "charts_book",
       "logical_trader",
       "oneil_how_to_make_money",
-      "super_trader",
-      "trading_in_the_zone"
+      "super_trader"
     ],
     "READ_COMPLETE_CHATS_1_5": "remaining 55 books with fulltext (read during chats 1-5 per BOOK CHAKRA protocol; notes in respective round docs)",
     "DUPLICATE": [
@@ -34,7 +33,8 @@
       "aziz_day_trade (notes: books/exp313_read_notes_aziz_day_trade.md)",
       "candle_bible (notes: books/exp313_read_notes_candle_bible.md)",
       "darvas_2million (notes: books/exp313_read_notes_darvas_2million.md)",
-      "market_wizards (notes: books/exp313_read_notes_market_wizards.md) - BOOKEY SUMMARY EDITION, not original interviews"
+      "market_wizards (notes: books/exp313_read_notes_market_wizards.md) - BOOKEY SUMMARY EDITION, not original interviews",
+      "trading_in_the_zone (notes: books/exp313_read_notes_trading_in_the_zone.md) - 143p ABRIDGED edition, flagged"
     ]
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"

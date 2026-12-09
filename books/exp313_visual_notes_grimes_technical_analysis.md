@@ -81,3 +81,27 @@
 | g7_49 | Silver + Cotton x2 + First Majestic | CHART | **Silver (Sep11) A-G letters + 'Long here' arrow caption - full trade walkthrough**; Cotton Dec11 x2; AG (First Majestic) A/B/C. |
 
 **Batch 5 TORCH (biggest of the book so far):** (1) g7_41 = Grimes' position-sizing comparison: fixed-dollar risk vs fixed-fractional 2% compared by TERMINAL EQUITY DISTRIBUTION (Monte-Carlo style histograms, not single equity curves) - directly relevant to our sizing wheel; his fixed-dollar peak sits ~2x higher but fractional tail is the tradeoff to note on next look. (2) g7_40 multi-line equity-curve family (5000-trade horizon). (3) 'Market vs P&L' overlay = trade-vs-instrument decomposition pedagogy. (4) 'Long here' full-trade walkthrough chart (g7_49).
+
+
+## Batch 6 - sheets g7_50-59 (60/61) + FINAL sheet g7_60 (61/61) - BOOK 7 COMPLETE
+| sheet | content | class | notes |
+|---|---|---|---|
+| g7_50 | AG D/E + BIDU x2 | CHART | First Majestic (12-26) D/E; Baidu (105-155) A/B/C and (115-155) D/E/F. |
+| g7_51 | EURUSD + YGE + KC + USDCHF | CHART | EURUSD (1.20-1.38) D/E/F; Yingli (7.5-13) A; Coffee (220-300) A/B/C; USDCHF. |
+| g7_52 | VHC x2 + JPM + panel | CHART | VirnetX (12-28) A/B/C and (15-40) D/E/F/G; JPM (41-48) A/B. |
+| g7_53 | DFS + FLOW diagram + equity + bar chart | CHART+DIAGRAM+QUANT | Discover (20-25.5) A/B/C/D; **Csikszentmihalyi FLOW diagram: CHALLENGES vs SKILLS axes, Anxiety/FLOW/Relaxation/Boredom zones**; equity-style line (-8000 to 6000); bar chart (-1500 to 1500). |
+| g7_54 | bar chart + equity + Actual-vs-ProForma + AAPL 1-tick | QUANT+CHART | **'Actual' vs 'Pro Forma 1% Risk' dual line w/ shaded bands (-1500 to 1500) = risk-normalized P&L comparison**; return bar chart (-1.5X to 2.5X); equity lines (-10K to 30K); AAPL 1-tick bars (353.2-353.9). |
+| g7_55 | AAPL 25-tick + 1-min + Daily + panel | CHART | **AAPL multi-resolution: 25-tick (353.2-355.4), 1-min (349-355), Daily (334-360) - same tape at 3 granularities**. |
+| g7_56 | 4x schematic line charts | DIAGRAM | Trend lines; **'There is a single large price shock not visible on this chart' annotation - hidden-shock/outlier illustration**; periodic wave pattern. |
+| g7_57 | dotted trends + line+histogram x2 | CHART | Triangles + histogram combos (10416-10508), A/B labels. |
+| g7_58 | 2Yr notes x2 + AAPL x2 | CHART | TU daily w/ Modified MACD vs Standard MACD comparison; AAPL daily A/B/C/D + A/B/C w/ Modified MACD. |
+| g7_59 | peak chart + 3x A-D error-bar lines + TRADE TABLE | QUANT+TABLE | **Trade-log table: Trade ID, System, Position Value, Initial Risk, Account Net Liq, Net P&L, P&L as %R, P&L as % Position Value, Pro Forma P&L** - Grimes' per-trade accounting template incl. %R normalization. |
+| g7_60 | single full table (final sheet) | TABLE | Same trade-log schema: Trade ID, Position System, Initial Value, Account Net Liq, Net P&L, P&L as %R, P&L as % Position Val, Pro Forma P&L. |
+
+**BOOK 7 FINAL TORCH (grimes_technical_analysis, 61/61 sheets zero-miss):**
+1. **Per-trade accounting template** (g7_59/60): P&L as %R (risk-normalized) + % of position value + Pro Forma P&L - the exact audit fields our trade ledger should mirror (RECORD ONLY).
+2. **Actual vs Pro Forma 1%-risk overlay** (g7_54): risk-normalized equity comparison - validates our fixed-risk bake protocol.
+3. **Position-sizing Monte Carlo** (g7_41, batch 5): fixed-dollar vs fixed-fractional terminal distributions.
+4. **Flow diagram** (g7_53): challenge-skill balance - psychology echo of trading_in_the_zone.
+5. Grimes stack = price action + MA pair + MACD variant + multi-TF (d/w, tick/1-min/daily), quiz-format setup validity, bar-anatomy statistics incl. random-data baseline, pullback-momentum rule (batch 3), Wyckoff Spring/Upthrust (batch 2).
+**STATUS: BOOK 7 grimes_technical_analysis COMPLETE - 61/61 sheets, 0 missed, ~244 embedded images across 6 batches + start.**
