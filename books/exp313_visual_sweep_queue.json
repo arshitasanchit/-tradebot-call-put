@@ -13,10 +13,16 @@
   },
   "queue": [
     {
+      "stem": "grimes_technical_analysis",
+      "figs": 240,
+      "pages": 663,
+      "status": "IN PROGRESS (book 7)"
+    },
+    {
       "stem": "penman_fsa",
       "figs": 1242,
       "pages": 760,
-      "status": "NEXT (book 7)",
+      "status": "RECLASSIFIED as SCANNED 1:1 (every page full-page image cover=1.00; 1242-fig count = scan artifact); moved to page-render treatment list",
       "note": "density artifact - verify scan vs figures on extraction"
     },
     {
@@ -24,7 +30,7 @@
     },
     {
       "stem": "SCANNED 1:1 books (page-render treatment)",
-      "note": "shreve_stoch_calc2, unknown_ilide_pr0d3c, steenbarger_psychology, stock_market_wizard, market_wizards"
+      "note": "shreve_stoch_calc2, unknown_ilide_pr0d3c, steenbarger_psychology, stock_market_wizard, market_wizards, penman_fsa"
     }
   ]
 }
