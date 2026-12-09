@@ -19,10 +19,6 @@
     ]
   },
   "read_status": {
-    "READ_PENDING": [
-      "logical_trader",
-      "oneil_how_to_make_money"
-    ],
     "READ_COMPLETE_CHATS_1_5": "remaining 55 books with fulltext (read during chats 1-5 per BOOK CHAKRA protocol; notes in respective round docs)",
     "DUPLICATE": [
       "tsam_unknown == kaufman_systems_methods"
@@ -35,7 +31,10 @@
       "trading_in_the_zone (notes: books/exp313_read_notes_trading_in_the_zone.md) - 143p ABRIDGED edition, flagged",
       "super_trader (notes: books/exp313_read_notes_super_trader.md) - 256p condensed edition flagged; market-type table 5.53%/2.87% + SQN quality table = implementable torch",
       "charts_book (notes: books/exp313_read_notes_charts_book.md) - Gujral 3rd ed Indian markets; railway-line 20/50 parallel trend filter + ADX regime gate + volume-confirm-breakout (false-breakout family 3rd book) = torch"
-    ]
+    ],
+    "READ_IN_PROGRESS": {
+      "logical_trader": "text-read in progress exp313: lines 1-7200/24117 (pages 1-~71/135) - ch1-2 ACD opening-range/time>price/failed-A + ch3 pivot ranges + Point-C pivot trades + late-day Point C overnight + pivot first-hour high/low + treacherous failed-C + system-failure + ch4 MacroACD 30-day number line +/-9 2-day rule + coffee 1997 Table 4.1 + midterm answer-key + ch5 pivot moving averages (14/30/50) MAFO + MAD + Island Reversal; next: line 7200+"
+    }
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
 }
