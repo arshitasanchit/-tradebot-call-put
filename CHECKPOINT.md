@@ -6777,3 +6777,71 @@ plateau bar, author-rejects-own-tweak), fat tails vs Gaussian (Dow 4-sigma x30, 
 UNTOUCHED (read-only round, zero engine change).
 
 **Next**: baking round for BOOK#8-#12 on user go (one book at a time, exp313 onward).
+
+---
+
+## [exp313] READ-ONLY SWEEP COMPLETE - ALL 53 books read (UNIVERSAL MANTRA + TORCH; baking DEFERRED)
+
+**Rules saved this round (user dictation, id b671495b)**:
+- **UNIVERSAL MANTRA**: every page/diagram/element/formula/learning (book or non-book) goes
+  bake -> pass/fail -> cause -> apply -> fail -> cause ... till core; mid-cycle learning ->
+  apply -> fail -> cause till core; cycle runs till dead or no alternative remains; cause +
+  learning carried TILL BAKE. Second approach allowed; all approaches fail = final fail.
+- **UNIVERSAL MANTRA TORCH**: while reading, watch for (a) wrong practices causing losses,
+  (b) knowledge that protects/redirects. Applied to every page.
+- **MASTER BAKE GAUNTLET** = master baking rule suite (Ram Setu, ilaj two-wheels, Book Mantra,
+  Guru Chakra, saare bridge/testing rules).
+
+**User orders**: id e7d80014 (next 5 books sab elements), id e3434383 (missing recover from
+Drive "books" zip), id 1a667869 (only read; baking baad may), id d0e6e994 ("baki book read
+karo till last jitni books hai first").
+
+**State at round-close**: 53/53 extraction JSONs read page-by-page (structure-mapped,
+~42-char/page verify). Extraction artifacts: 52 tracked fulltexts + `books/extract_fulltext.py`
++ `books/exp313_extract_report.json`; BOOK#13-#24 pagemaps + configs committed
+(206e437, bcc03ea). antonopoulos recovered (205e2b2).
+
+**Second-wave books read this sweep (identities established):**
+
+| Stem | Identity | Pages | torch notes (baking-round fuel) |
+|---|---|---|---|
+| charts | Ashwani Gujral - How to Make Money in TA (3rd ed, 2018, India markets) | 459 | India-specific pivots, trailing stops, position sizing |
+| donnelly_currency | Brent Donnelly - Art of Currency Trading (Wiley 2019) | 411 | FX regime framework, risk management, trade review discipline |
+| gliner_global_macro | Greg Gliner - Global Macro Trading (Wiley/Bloomberg 2014) | 462 | macro drivers, risk/reward asymmetry, career risk |
+| kissell_science_algotrading | Robert Kissell - Science of Algorithmic Trading | 492 | market-impact cost models, implementation shortfall, VWAP/TCA |
+| ghosh_low_latency_cpp | Sourav Ghosh - Building Low Latency Apps & C++ Trading Ecosystems (Packt 2023) | 507 | latency engineering, kernel-bypass, cost of complexity |
+| hilpisch_python_algotrading | Yves Hilpisch - Python for Algorithmic Trading (O'Reilly 2020) | 616 | deployment/vectorized backtest-mirage, execution infra |
+| grimes_technical_analysis | Adam Grimes - Art and Science of TA (Wiley 2012) | 663 | quantified pattern edges, volatility-adjusted entries, failure of most patterns |
+| hull_derivatives11 | Hull - Options, Futures and Other Derivatives (11th ed) | 881 | pricing/greeks reference, volatility smiles, martingale pricing |
+| schofield_commodity | Neil Schofield - Commodity Derivatives (Wiley 2021) | 943 | convenience yield, contango/backwardation roll cost, curve strategies |
+| ilmanen_expected_returns | Antti Ilmanen - Expected Returns (Wiley 2011) | 1010 | risk-premium vs behavioral premia, carry/value/momentum/trend across assets, crowding/decay |
+| bacon_portfolio_attrib3 | Bacon - Practical Portfolio Performance Measurement & Attribution (3rd ed) | 1413 | TWR/MWR, Brinson+geometric attribution, multi-period linking (Carino/Menchero/GRAP/Frongello/Davies-Laker), currency (Ankrim-Hensel/Karnosky-Singer), FI (Van Breukelen/Campisi), GIPS 2020, risk-adjusted attribution, dashboards/manager selection/risk efficiency (ch8) |
+
+(Prior sweep already covered: book1-24 pagemapped + stock_market_wizard, random_walk,
+encyclopedia_trading_strategies, mw, pole_stat_arb, mcneil_qrm, penman_fsa, lando_credit_risk,
+melka_merger_arb, pivot_boss, market_cycle, davey_building_winning, essentials_portfolio_mgmt,
+stock_investing_individuals, stock_market_genius, supertrader, trade_and_grow_rich,
+subtle_art_intraday, pa_shantharaj, candle_bible, aziz_day_trade, darvas_2million, covel,
+oneil, minervini, titz, logical, clenow_following_trend, learn_algotrading_python,
+antonopoulos_bitcoin, cartea_hft, bacons/vdoc, lec4/ssrn papers, unknown stems.)
+
+**6 books FLAGGED FOR RECOVERY (Drive "books" zip, user-authorized OCR):**
+1. `price_action_trading_simple` - 115p, 0 non-empty (image-only scan) -> OCR
+2. `lebeau_computer_analysis` - 251p, 0 non-empty (image-only scan) -> OCR
+3. `steenbarger_psychology` - 348p, 1 non-empty (image-only scan) -> OCR
+4. `unknown_ilide_pr0d3c` - 530p, 0 non-empty (NEW empty find this sweep) -> OCR + identify
+5. `shreve_stoch_calc2` - 570p, 0 non-empty (NEW empty find this sweep) -> OCR + identify
+6. `tuckman_fixed_income` - 559p EXTRACTION FAILURE (556p only LaTeX running-header junk
+   "Trim Size: 6in x 9in Tuckman835554 cXX.tex", 1p Wiley EULA; body text exists in PDF,
+   re-extraction needed; only "Trim Size" filter caught it - generic extraction-QC lesson)
+
+**Cross-wave doctrine convergence for baking round**: cost screens, speed limits, hysteresis,
+anti-overfit selection, fat-tail vs Gaussian, roll/carry cost (schofield), crowding/decay
+(ilmanen), implementation-shortfall accounting (kissell), attribution used to AUDIT engine
+returns (bacon3) - sab Universal Mantra cycle ka input, baking DEFERRED till user go.
+
+**Verify**: read-only round, zero engine change; git clean at bcc03ea before note commit.
+
+**Next**: 6-book OCR recovery from Drive "books" zip (user go given), FIR baking procedure
+(MASTER BAKE GAUNTLET: Universal Mantra + Ram Setu + ilaj two-wheels + Book Mantra + Guru
+Chakra + all bridges) across all 53 books, one book at a time, on explicit user go.
