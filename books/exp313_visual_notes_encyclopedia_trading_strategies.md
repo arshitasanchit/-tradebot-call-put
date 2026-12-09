@@ -88,3 +88,11 @@
 | cs3_106 | p364 area | TABLE x2 | Summary ARRR grid -1.24..-2.46 (WIN% 36..45); per-market IS/OOS verifier: SP NETL -13 IS -> -34 OOS, ROA -5.1 -> -13.1; YX +122 -> -24. TORCH: per-market OOS decay again — no symbol escapes. |
 | cs3_107..108 | p366..p370 | CODE | Random entry + modified standard exit code; NeuralForecast threshold code (thresh, ranseed, IS_DATE split) — text-covered. |
 | cs3_109 | p372 area | CODE x2 + TABLE | Position/exit code + SAMP/THR verifier: NETL -1881..-439, WIN% 37..41 (negative across thresholds). |
+| cs3_110 | p374 area | TABLE | Numeric verifier table (no headers visible). Image-only. |
+| cs3_111..113 | p376..p380 | TABLE + CODE | Per-market deltas table (-11..-257) + genetic/random model code (rule1-3, thresh, iseed; maxhold=10, ptlim=4.5, mmstp=1.5; quantile signals 0.025/0.975) — text-covered. |
+| cs3_114 | p382 area | CODE x2 + TABLE | Exit code + LONG SOLUTIONS genetic table: PROB 706728..737793, $TRD -324..-354, PFAC 0.96, AROA -4.4..-5.0. |
+| cs3_115 | p384 area | TABLE x3 | More solutions: PROB ~0.9998, $TRD -1645, PFAC 0.78..0.80, AROA -10.1..-10.2; long-only NET tables; per-market NETL table. |
+| cs3_116 | p386 area | TABLE x4 | Per-market results: PA..O (-116/-6.4/-2166), W..LB (-101/-5.6/-1814), JY/CD/ED/HO/GC/SI mixed (+158/+13.1). |
+| cs3_117 | p388 area | TABLE | MASTER SUMMARY: In-sample/Out-of-sample x Open/Limit/Stop for Close-only, channel breakout, HHLL breakout, Volatility breakout — per-market columns. Image-only; the book's benchmark-variant comparison. |
+| cs3_118 | p390 area | TABLE x2 | GRAND SUMMARY (trend): SMA/EMA/FWTMA/AMA +-CC/SR variants, Cross vs Slope: ROA -7..-24, $TRD -1045..-1942 — ALL NEGATIVE. |
+| cs3_119 | p392 area | TABLE x4 | GRAND SUMMARY (oscillator/seasonal): Stochastic ob/os -3672, RSI ob/os -2228, MACD -2588, divergence models negative, Seasonal momentum -1069..+275 mixed. TORCH: book's own final verdict tables — every classic model family negative on its tests. |
