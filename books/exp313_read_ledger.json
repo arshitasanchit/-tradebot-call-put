@@ -1,0 +1,39 @@
+{
+  "purpose": "BOOK CHAKRA text-read ledger - zero-miss verification of which books have been READ (text layer) vs pending",
+  "verified_on": "2026-12-09 session (exp313)",
+  "method": "every books/*.pdf checked for extracted fulltext file; missing ones extracted now and queued for reading",
+  "unread_fixed_this_session": {
+    "extracted_fulltext": [
+      "aziz_day_trade (75p, 15.6k chars)",
+      "candle_bible (168p, 135.6k chars)",
+      "charts_book (459p, 543.6k chars)",
+      "darvas_2million (106p, 251.5k chars)",
+      "logical_trader (135p, 493.2k chars)",
+      "market_wizards (230p, 151.1k chars - scanned w/ OCR layer)",
+      "oneil_how_to_make_money (143p, 486.7k chars)",
+      "super_trader (256p, 414.6k chars)",
+      "trading_in_the_zone (143p, 443.0k chars)"
+    ],
+    "duplicate_identified": [
+      "tsam_unknown (1232p) == kaufman_systems_methods EXACT DUPLICATE (13/13 sampled page-starts identical); fulltext extracted for completeness, no separate read needed"
+    ]
+  },
+  "read_status": {
+    "READ_PENDING": [
+      "aziz_day_trade",
+      "candle_bible",
+      "charts_book",
+      "darvas_2million",
+      "logical_trader",
+      "market_wizards",
+      "oneil_how_to_make_money",
+      "super_trader",
+      "trading_in_the_zone"
+    ],
+    "READ_COMPLETE_CHATS_1_5": "remaining 55 books with fulltext (read during chats 1-5 per BOOK CHAKRA protocol; notes in respective round docs)",
+    "DUPLICATE": [
+      "tsam_unknown == kaufman_systems_methods"
+    ]
+  },
+  "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
+}
