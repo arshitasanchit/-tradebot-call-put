@@ -64,3 +64,20 @@
 | g7_39 | EURUSD daily/weekly + CBG + panel 4 | CHART | EURUSD d/w (1.51-1.60, 1.40-1.62); CBG (22-29) w/ 2 oscillator sub-panels. |
 
 **Batch 4 TORCH:** (1) g7_33 bar-structure statistics table incl. RANDOMLY GENERATED DATA baseline - Grimes quantifies chart anatomy vs random; same spirit as our random-baseline discipline. (2) 'Price Turns' vs 'Moving Average Turns' comparative chart (g7_32). (3) Multi-timeframe daily+weekly pairs w/ MACD as the book's confirmation stack. (4) Quiz-format figures ('Short here?') = setup-validity self-testing pedagogy.
+
+
+## Batch 5 - sheets g7_40-49 (50/61)
+| sheet | content | class | notes |
+|---|---|---|---|
+| g7_40 | Silver Market-vs-P&L + candles + EQUITY CURVES + table | CHART+TABLE | **Panel 3: multiple equity curves \$50K-\$210K (x-axis = trade number 2,000-5,000) = simulation/trade-sequence output**; Panel 1: Silver daily w/ 'Market' vs 'P&L' dual line overlay; statistical table bottom. |
+| g7_41 | 4x terminal-value histograms | QUANT | **POSITION-SIZING MONTE CARLO: histograms of terminal account values, 'Constant \$2,000 risk' vs 'Fixed Fractional (2%)' labeled panels, x 0-400K, y = percent; peak ~200K (fixed) vs ~100K (fractional)** - Grimes compares risk models by terminal-equity distribution. |
+| g7_42 | PG + Silver weekly + PAY d/w | CHART | P&G (40-64); Silver weekly (10-45) big trend; Verifone daily+weekly A/B/C multi-TF pair. |
+| g7_43 | PAY D/E/F + ZAGG x2 | CHART | Verifone (38-58) w/ oscillator; ZAGG (7-13, 8-16) arrows A/B - entry examples. |
+| g7_44 | Silver + AMZN x2 | CHART | Silver (28K-48K) arrow A; AMZN (165-195) and (165-225) A/B/C - trend anatomy. |
+| g7_45 | Coffee + EURUSD x2 | CHART | KC (220-300) C/D/E; EURUSD (1.30-1.42) A/B and (1.30-1.48) C/D/E. |
+| g7_46 | TY + SSRI + Crude + Wheat | CHART | 10Yr notes C/D/E; Silver Standard A/B/C; Crude Sep11 A/B; Wheat Sep11 A/B/C - all MA pairs + volume. |
+| g7_47 | Live Cattle + ANN x2 + ES | CHART | Cattle (108K-126K) A/B/C; Ann Taylor up (22-32) and down (24-32) A/B/C - same stock both directions; ES daily. |
+| g7_48 | ES + Cotton Mar11 + FOSL | CHART | ES (1020-1180) B/C; Cotton (110-180) A/B/C; Fossil A/B/C. |
+| g7_49 | Silver + Cotton x2 + First Majestic | CHART | **Silver (Sep11) A-G letters + 'Long here' arrow caption - full trade walkthrough**; Cotton Dec11 x2; AG (First Majestic) A/B/C. |
+
+**Batch 5 TORCH (biggest of the book so far):** (1) g7_41 = Grimes' position-sizing comparison: fixed-dollar risk vs fixed-fractional 2% compared by TERMINAL EQUITY DISTRIBUTION (Monte-Carlo style histograms, not single equity curves) - directly relevant to our sizing wheel; his fixed-dollar peak sits ~2x higher but fractional tail is the tradeoff to note on next look. (2) g7_40 multi-line equity-curve family (5000-trade horizon). (3) 'Market vs P&L' overlay = trade-vs-instrument decomposition pedagogy. (4) 'Long here' full-trade walkthrough chart (g7_49).
