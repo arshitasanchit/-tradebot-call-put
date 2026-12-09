@@ -2,7 +2,7 @@
 
 NOTE: vector-drawn figures (only 3 embedded raster images) -> PAGE-RENDER pipeline
 (127 heavy pages >20 drawings, 4-up page sheets at 110dpi, 32 sheets).
-Status: sheets 00-12 done (48/127 pages), 20 sheets remaining.
+Status: **COMPLETE - all 32 sheets, 127/127 heavy pages visually analyzed**.
 
 ## Findings (sheets 00-12)
 
@@ -45,5 +45,50 @@ Status: sheets 00-12 done (48/127 pages), 20 sheets remaining.
 - I-Star concavity: cost grows sublinearly with size but superlinearly with urgency (POV).
 - Model validation loop (z-score error analysis) — never trust an unvalidated cost model.
 
-## Remaining
-- Sheets 13-31 (79 pages): MI model continuation, timing risk, algos (VWAP/TWAP/POV/IS), dark pools, portfolio management chapters.
+## Findings (sheets 13-31)
+
+- p209 T5.7: stock-specific error analysis — error negatively related to mktcap/price, positively to spreads/beta/TE. Lesson: cost model errors cluster in small/spread-wide/high-TE stocks.
+- p213 F6.1: log vs % change — diverge beyond +-10%.
+- p218 F6.2: volatility/correlation/dispersion 2000-2012 + SPX daily change — vol-corr-dispersion trio.
+- p226: VIX implied vs SPX realized + avg ratio — implied premium.
+- p228-230: RMSE & RMZSE equations; volatility model horse race (HMA, HMA-VIX, EWMA, GARCH) outlier bars for SP500 & R2000. Lesson: vol model choice matters; HMA-VIX fewer outliers.
+- p235: FALSE COVARIANCE schematics — false negative/positive price movement pairs (Stocks A-D). Torch: historical covariance can show relationships that do not exist.
+- p238: covariance matrix estimation needs 10+ years for 500 stocks — impractical; factor models required.
+- p242-250: factor independence transforms; single/multi-index models; PCA eigenvalue decomposition equations.
+- p253 F6.9: eigenvalue explanatory power (100-stock portfolio) — cumulative variance explained curve.
+- p258-265: POV/trade-rate/volume-time strategy equations; TIMING RISK derivation (price vol + volume variance + parameter error).
+- p267 T7.1: MI parameters by strategy (POV vs trade rate vs schedule; all/large/small samples) — R² nearly equivalent POV vs rate.
+- p270-275: ARMA daily volume forecasting — error reduction 17% (large) / 21% (small) vs 30-day ADV. Lesson: naive ADV is a weak forecast.
+- p278 F7.5: monthly volume seasonality bars 2002-2011.
+- p281: volume-price inverse relationship note; short-term risk models.
+- p284 F7.7: TRAJECTORY STRATEGIES A1-A4 — impact vs timing risk tradeoff visualized per strategy.
+- p287-308: algorithmic decision framework chapters — Best Execution Strategy must align with investment objective; benchmarks (arrival/historical/future); index managers use closing price to minimize tracking error.
+- p296: EFFICIENT TRADING FRONTIER with strategies (a)-(d) — cost/impact/risk per strategy choice.
+- p314 F8.5: Z-SCORE RE-OPTIMIZATION — trading rate adapts to price movement in real time. Lesson: adaptive execution.
+- p317: TRADER'S DILEMMA formulation — cost vs risk at specified risk aversion.
+- p320-329: portfolio algorithms — one-sided optimization, covariance adjustment, objective simplification (omitting permanent impact), trade-rate optimization.
+- p332 F9.1: OPTIMIZER SOLUTION TIME by technique vs portfolio size — quadratic optimizer practical only to ~100 stocks. Lesson: optimizer scalability limit.
+- p335-344: AIM/PIM portfolio trading; max trading opportunity; residual risk curve; program-block decomposition (min-max residual risk).
+- p350-356: portfolio construction with transaction costs — constraint matrices; PM and trader goal alignment.
+- p359 F10.2: UTILITY CURVES (U1-U3) on efficient investment frontier — optimal portfolio = highest utility curve intersecting frontier.
+- p362 F10.4: investment frontier + trading frontier overlay (portfolios A1, x, y, z) — cost-adjusted frontier inversion.
+- p365 F10.5: INDIFFERENCE CURVES intersecting trading frontier — single strategy x maximizes investor utility (VWAP shown). Lesson: Kissell's unified investment+execution selection.
+- p374-380: chapter conclusions; alpha capture, investment capacity, back-testing intro.
+- p389 T11.2: pre-trade of pre-trades regression table (ln(a1), a2-a4, R², F-stat).
+- p395 F11.2: MARKET IMPACT vs DOLLAR INVESTMENT (SP500 vs R2000 curves) — investment capacity by stock class.
+- p398 F11.5: cost to liquidate each position, $100mm 100-stock small-cap portfolio — highly uneven liquidation costs.
+- p401: acquisition vs liquidation cost asymmetry; strategy must be specified.
+- p404: MI factor scores as screening tool.
+- p410: ALPHA CAPTURE PROCESS chart (cost vs days) + trade characteristics tables — alpha decay vs cost tradeoff. Lesson: net profit = alpha - total cost; time is a cost.
+- p416-425: COST INDEX 2012 (large/small cap, VWAP 10% ADV); real-time cost index from buying/selling pressure imbalance; AAPL daily cost index + imbalance %ADV chart. Lesson: costs are time-varying; measure market state before trading.
+
+## Torch notes (final)
+- False covariance warning (p235): historical correlation can be spurious — validate before risking capital.
+- Optimizer scalability cliff (~100 stocks quadratic) — computational constraints shape strategy.
+- Alpha decay vs cost (alpha capture): waiting costs money; net profit accounting must include time.
+- Cost index time-variation: same trade costs different amounts on different days — market-state awareness.
+- Liquidation cost unevenness: portfolio risk must be computed per-position, not just aggregate.
+- Z-score re-optimization: adapt execution to realized price movement (regret minimization).
+
+## BOOK 4 VISUAL SWEEP: COMPLETE (127/127 pages, 32 sheets)
+Next: Book 5 (ghosh_low_latency_cpp) — likely vector-heavy, check pipeline.
