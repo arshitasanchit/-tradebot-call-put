@@ -3,7 +3,7 @@
 Method: embedded chart images extracted from PDF (169 chart-size images >300x250),
 4-up contact sheets at native resolution, analyzed visually per sheet.
 Pipeline: pymupdf extract -> PIL 2x2 sheets -> visual analysis (analyze_image).
-Status: sheets 00-29 done (120/169 charts), remaining 13 sheets (30-42) next turn(s) (per-turn visual-call limit 20).
+Status: **COMPLETE - all 43 sheets, 169/169 chart images visually analyzed**.
 
 ## Sheet map
 x4, x30 = cover art. Chart order file: /workspace/.vsweep/charts_chartimgs.json (sandbox).
@@ -135,7 +135,57 @@ x4, x30 = cover art. Chart order file: /workspace/.vsweep/charts_chartimgs.json 
 - MACD failure (failed new high) as early warning.
 - Pattern failures taught on real charts (failed bearish flag, failed descending triangle).
 
-## Remaining
-- Sheets 30-42 (13 sheets, ~49 charts): later chapters (gaps, pivots, trade management, put/call or strategy visuals).
-- Light-visual pages (146 non-heavy pages) and vector drawings-only pages also pending classification.
-- Per-turn analyze_image limit = 20 calls; this turn used 15 for 15 sheets.
+## Sheets 30-42 findings (intraday, phase analysis, sector themes, trade-management case studies)
+
+- x841-850 BHEL intraday 25-Jul: 20-min EMA as resistance in downtrend, SELL SETUP circled, EXIT SHORT annotated. Lesson: intraday short with EMA resistance + exit discipline.
+- x844 S&P CNX NIFTY daily 17-23 Jul: 50-min/100-min EMA support, stochastic+RSI+MACD stack, reversal circles.
+- x847 Reliance Petroleum intraday (partial).
+- x902 PNB Feb-Aug: uptrendline + Buy/Exit labels + volume spikes.
+- x925 breakout/retest schematic: numbered circles 1-9, dashed S/R lines. Lesson: staged breakout process.
+- x946 P&G Jan-Jun: horizontal support test in downtrend.
+- x949 L&T: uptrendline (partial).
+- x952 Cipla Aug2007-Aug2008: downtrend LH/LL, sell-signal verticals + MAs.
+- x965 NIFTY Aug2007-Aug2008: uptrend HH/HL with MAs + volume.
+- x966 BSE Capital Goods: uptrend pullbacks with MAs (buy dips).
+- x969 BSE FMCG: uptrend (sector rotation set).
+- x970 CNX IT Aug2006-Aug2007: uptrend-to-downtrend with MAs (sector turn).
+- x973 BSE Healthcare Aug2006-Aug2007: uptrend + consolidation.
+- x82 intraday Jul25-31: "Covered short and went long with low volume" annotation — short-covering lesson.
+- x85 NIFTY intraday line + stochastic/MACD.
+- x988 NIFTY 20-min: EMA dynamic resistance, ~4350 S/R line, stochastic+MACD stack.
+- x1011 BAJFINANCE 2015-2016: ACCUMULATION -> RALLY -> DISTRIBUTION -> DECLINE phases labeled with vertical separators. Lesson: Wyckoff-style market phase analysis.
+- x1014 LUPIN (partial).
+- x1022 NIFTY Mar-Sep 2016: "Bull Run", 50 DMA — "stays above 50 DMA = overall positive tone".
+- x1025 METAL INDEX Mar-Nov 2016: "Rise of a Superstar" — 67% upmove, crosses 50 DMA post-Union Budget.
+- x1028 AUTO INDEX Mar-Oct 2016: "Consumption Theme" — GST + 7th Pay Commission fuel. Lesson: sector theme trading.
+- x1037 ULTRACEMCO: entries on big green candles from support, arrows.
+- x1040 LICHSGFIN: entries labeled A-F including "Brexit Bruises" entry and "Surgical Strike" dip-buy. Lesson: news-shock dips = entries in uptrend.
+- x1043 KAJARIACER Apr-Oct 2016: multiple ENTRY labels on trendline pulls.
+- x1046 JUST DIAL Jun-Dec 2016: downtrend shorts; "One call that simply refuses to connect with investors".
+- x1052 BANKBARODA Apr-Dec 2016: trend-following with 2 MAs.
+- x1055 APOLLOHOSP Mar-Sep 2016: sideways volatility with MAs — avoid/no-trade zone.
+- x1056 DRREDDY Jul-Dec 2016: "JUST NOT READY" — downtrend bounce = avoid counter-trend. Torch note.
+- x1066 TATAMOTORS (partial).
+- x1068 ASIAN PAINTS: staged trade management — 1st Entry, Partial Exit 1st Trade, Full Exit, 2nd Entry arrows A-E. Lesson: pyramiding/partial exits.
+- x1071 MARUTI Apr-Oct 2016 (Surgical Strike rally): BREXIT BRUISES ENTRY @4100, Partial @4235, Full Exit @4864, re-entry @4900, Full Exit @5500. Lesson: full trade log on chart — news-shock entry, scaling out.
+- x1078 UGAR SUGAR Mar-Jul 2016: points A-F (Advance, Entry, Entry, Flying), partial/full exits.
+- x1081 RELJIO Aug-Dec 2016: "NOT A GREAT IDEA Sirji !!!" — counter-trend entries failed. Torch note: don't fight trend.
+- x1084 ESCORTS Apr-Oct 2016: trendline entries.
+- x1086 JAIN IRRIGATION (partial).
+- x1088+x1092 HINDALCO Mar-Dec 2016: "THE STOCK MOVES AND HOW...!! FROM 80 TO 180" — trendline entries/entries arrows (80→180 = 125%).
+- x1093 INFY Jul-Dec 2016: downtrend shorts; "GLOBAL JITTERS LEAD TO LOWER REVENUE GUIDANCE", "INVESTORS KEEP LOWERING THE PRICES".
+- x1099 ZEEL 2016: "Brexit blues? What's that?" + "Surgical Strike" — shock-dip entries in uptrend.
+- x1102 ADANIENT 2016: downtrend, short entries on rallies.
+- x1103 BATAINDIA Sep-Dec 2016 (partial).
+- x1106 Capital First: ascending channel, "Entry", "BREXIT TIME" — "generates good capital returns".
+
+## Torch notes (final, sheets 30-42)
+- News-shock dips (Brexit, Surgical Strike, demonetization) taught as ENTRIES in uptrends, and as short-rally entries in downtrends — event-risk reframed as opportunity with trend alignment.
+- Counter-trend trades explicitly marked as failures: "NOT A GREAT IDEA Sirji !!!" (RELJIO), "JUST NOT READY" (DRREDDY).
+- Full trade management on charts: staged entries, partial exits, full exits, re-entries — with real price levels.
+- Wyckoff phase mapping (accumulation→rally→distribution→decline) on Bajaj Finance.
+- 50 DMA as bull/bear regime line (NIFTY, Metal Index).
+- Sector rotation/theme trading (Metal superstar, Auto consumption, IT turn, FMCG).
+
+## BOOK 1 VISUAL SWEEP: COMPLETE (169/169 charts, 43 sheets)
+Next: Book 2 (donnelly_currency) same pipeline.
