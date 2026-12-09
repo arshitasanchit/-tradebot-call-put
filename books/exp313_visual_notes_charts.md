@@ -3,7 +3,7 @@
 Method: embedded chart images extracted from PDF (169 chart-size images >300x250),
 4-up contact sheets at native resolution, analyzed visually per sheet.
 Pipeline: pymupdf extract -> PIL 2x2 sheets -> visual analysis (analyze_image).
-Status: sheets 00-14 done (56/169 charts), remaining 29 sheets next turn(s) (per-turn visual-call limit).
+Status: sheets 00-29 done (120/169 charts), remaining 13 sheets (30-42) next turn(s) (per-turn visual-call limit 20).
 
 ## Sheet map
 x4, x30 = cover art. Chart order file: /workspace/.vsweep/charts_chartimgs.json (sandbox).
@@ -72,7 +72,70 @@ x4, x30 = cover art. Chart order file: /workspace/.vsweep/charts_chartimgs.json 
 - Spring/upthrust (Wyckoff-style) false-breakout protection.
 - ADX trend-strength filter for trend vs range.
 
+## Sheets 15-29 findings (chapters: triangles, volume, MA/MACD/RSI/stochastics)
+
+- x515 NTPC Nov2005-Nov2006 daily: S/R lines + MACD/RSI panels, 3x "Buy here" at support. Lesson: indicator-confirmed buys at S/R.
+- x532 Aban Loyd Jul2006-Jul2007: ascending triangle reversal -> FAILED descending triangle -> ascending continuation + bullish flag, phases 1-3. Lesson: pattern sequence & failure.
+- x537 CNX IT Oct2006: line+candles+volume (4th).
+- x543 Reliance Inds: uptrend HH/HL clean chart.
+- x546 ABB Aug2007-May2008: "Price target" marked with green vertical line + arrow. Lesson: measured-move price targets.
+- x553 Bajaj Hindustan: upper descending trendline + lower horizontal line, points 1-7. Lesson: descending-triangle construction steps.
+- x556 Ranbaxy Oct2007-Jun2008: downtrend LH/LL.
+- x559 Suzlon Oct2007-Jul2008: SYMMETRICAL TRIANGLE, converging trendlines + volume. Lesson: indecision consolidation -> breakout watch.
+- x562 Oil India Jun2007-May2008: DESCENDING TRIANGLE (CONTINUATION) + "Diminished Volume". Lesson: bearish continuation, volume-confirmed breakdown.
+- x569 Reliance Jun2007-Mar2008: descending triangle + symmetrical triangle both labeled.
+- x575 Taj GVK: descending channel, point 2 — bearish continuation.
+- x580 TELCO Oct2006-Jul2007: descending triangle with NECK LINE label, H/S marks — breakdown.
+- x583 Aegis Logistics Jun2006-Feb2007: descending trendline, H/S labels.
+- x586 (4th partial): trendline chart.
+- x589 Bajaj Hindustan Dec2007-: descending channel H/S labels, reversal context.
+- x601 NIFTY: uptrend with volume annotation — rising volume with rising price correlation.
+- x612 Champagne Indage: ascending channel, annotations: "Rising volume with rising price", "Breakouts w/ rising volume", "Low volume with declining prices", "Will need volume confirmation to break this trading range". Lesson: full volume-price doctrine chart.
+- x618 ICICI Bank: bullish flag + 2 pennants; "Look at the low volume during the consolidation and breakout off the patterns with good volumes".
+- x621 Alstom Projects: "Volume and price breakout", "Low volume during consolidation" circle.
+- x624 Infosys: "Sell off with increased volume" + "New high with decreasing volume" — distribution warning.
+- x630 Shipping Corpn 2003-2007: clean HH/HL uptrend.
+- x633 Ultratech Jul2006-Jul2007: H&S REVERSAL with "Breakdown of neckline with rise in volume" + "Breakdown of channel with rise in volume". Lesson: volume-confirmed neckline break.
+- x638 ACC Jul2006-Jul2007: "New high with low volume, always a suspect trend and sign of possible reversal". Torch note.
+- x641 (4th partial).
+- x649 TCS Jul2007-Jul2008: OBV + MAs, uptrend-to-downtrend transition.
+- x654 Sterling Biotech: "Divergence in volume and price, the move is suspect". Torch note.
+- x655 Siemens: "Flat OBV with rising price" — weak buying underneath. Torch note.
+- x700 SAIL: line + 10-day SMA annotation.
+- x703 SAIL: 20-day (blue) vs 10-day (red) MA trend tracking.
+- x706 Guj Ambuja: 50-day EMA (126.06) vs 50-day SMA (118.67) comparison. Lesson: EMA vs SMA.
+- x711: EMA-20 crossover WHIPSAWS circled, "MA gives whipsaws during". Torch note: MA crossover false signals.
+- x714 (4th partial): MA chart.
+- x719 Concor Jul2007-Jul2008: SMA(25) with +5%/-5% bands, pullback entries.
+- x728 BPCL 2005-2007: 50/20 EMA, "Sell here" at peak, "MACD sell" + "Bearish center line crossover". Lesson: MACD sell confirmation.
+- x729 Corporation Bank Nov2007-Jul2008: bearish flag + 12/26 EMA + MACD zero-line cross labels.
+- x743 TELCO: 20-MA + consolidation + "Giant divergence — divergence in price and MACD a buy signal".
+- x754 Gitanjali Gems Aug2007-Jul2008: RSI panel with 70/30 lines, H/G/S swing marks + volume.
+- x757 (partial).
+- x767 Asian Electronics: stochastic (66,5,3) + divergence + 20-EMA + RSI range.
+- x770 State Bank: stochastic (18,12,54) + bullish flag + 20-EMA.
+- x772 Aban Loyd: 20-EMA crossover buy, 50-EMA support, S/R, volume-supported breakouts.
+- x790 Reliance Petroleum (partial).
+- x793 HDFC Bank: weekly 20/50 EMA trend.
+- x796 Divis Labs: weekly EMAs with "Buy" circles at pullbacks.
+- x801 MACD schematic: line/signal/histogram with Buy/Sell arrows.
+- x802 Dr Reddy's: MACD positive/negative divergences + WHIPSAW labeled.
+- x805 Aurobindo: MACD failed new high (bearish divergence), buy/sell marks, 20/50 EMA.
+- x814 L&T: MACD histogram momentum, buy/sell circled.
+- x817 Maruti: DOUBLE TOP + MACD divergence, S/R lines.
+- x826 NIFTY 50: RSI + MACD divergences.
+- x829 (sheet 29): A-B-C arrow schematic (wave/momentum teaching).
+- x832 BHEL INTRADAY 10am-3:29pm: BUY SETUP circled + slow/fast stochastic. Lesson: intraday stochastic buy setup.
+- x835 S&P CNX NIFTY intraday: BUY SETUP + stochastics.
+- x838 L&T intraday: SELL SETUP + slow/fast stochastics.
+
+## Torch notes accumulated (sheets 15-29)
+- Volume-price doctrine (repeated 8+ times): rising volume confirms trend/breakout; low-volume new highs = suspect/reversal; flat OBV vs rising price = weak; volume-price divergence = suspect move; consolidation should be low-volume, breakout high-volume.
+- MA whipsaws circled explicitly (false-signal protection).
+- MACD failure (failed new high) as early warning.
+- Pattern failures taught on real charts (failed bearish flag, failed descending triangle).
+
 ## Remaining
-- Sheets 15-42 (~113 charts): includes later chapters (moving averages, momentum, gaps, pivots, trade management visuals).
+- Sheets 30-42 (13 sheets, ~49 charts): later chapters (gaps, pivots, trade management, put/call or strategy visuals).
 - Light-visual pages (146 non-heavy pages) and vector drawings-only pages also pending classification.
-- Per-turn analyze_image limit = 20 calls; ~3 sheets/turn consumed with other work — plan: 3-4 sheets per turn until 43 done, then book 2.
+- Per-turn analyze_image limit = 20 calls; this turn used 15 for 15 sheets.
