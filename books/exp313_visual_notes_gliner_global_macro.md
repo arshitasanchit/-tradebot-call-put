@@ -1,7 +1,7 @@
 # exp313 VISUAL SWEEP - Book 3: gliner_global_macro (Greg Gliner - Global Macro Trading, Bloomberg/Wiley 2014)
 
 Method: same pipeline (embedded images >300x250, normalized 620x560 boxes, 4-up sheets).
-149 chart-size images, 38 sheets. Status: sheets 00-10 done (44/149), 27 sheets remaining.
+149 chart-size images, 38 sheets. Status: sheets 00-30 done (128/149), 7 sheets remaining (31-37).
 
 ## Findings (sheets 00-10)
 
@@ -47,5 +47,69 @@ Method: same pipeline (embedded images >300x250, normalized 620x560 boxes, 4-up 
 - COT positioning extremes (gold net position 26-year view) — crowding signal.
 - Spurious-analog warning via labeled "Analog Period" charts (comparisons are hypotheses, not proof).
 
+## Findings (sheets 11-30)
+
+- x3252: SPX with "Goldman Sachs IPO May 3 1999" mark — cycle-top IPO timing signal.
+- x3265: SPX Jul-Dec 1987 with "9/14/87 Cover", "11/2/87 Cover" magazine covers before crash — contrarian markers pre-Black Monday.
+- x3481: IG credit spread vs Blackstone IPO 2002-2011 — LBO-top signal.
+- x3877: long growth line 1976-2012 (compounding).
+- x3810/x3901: currency composition bars/pie (USD 41.9%, EUR 37.4%, GBP 11.3%, JPY 9.4%).
+- x3816: USD/EUR/GBP weightings 2000-2012.
+- x3852: portfolio allocation pie (instruments).
+- x3857: CNY 12M NDF vs CNY spot 2011-2013 — forward-vs-spot expectation gap.
+- x3909: 1935-2005 line with green-highlighted period — historical regime window.
+- x3972: BRL/USD vs Bovespa 2006-2013 — EM FX-equity co-movement.
+- x3977: MXN vs Mexico 5y CDS — FX-credit risk link.
+- x3981: AUDMXN vs 5y CDS spread.
+- x3999: WTI vs CADUSD 2006-2013 (repeat correlation).
+- x4003: Debt/GDP bars by country (Australia 29%, Norway 30%...) — fiscal strength ranking.
+- x4007: BIG MAC INDEX bars (PPP under/over valuation, Switzerland 6.81 USD). Lesson: PPP as valuation anchor.
+- x4021: EURUSD vs ED1-ER1 spread 2005-2013 — rate-differential FX driver.
+- x4210: XOM/COP/CVX/SLB vs WTI 2002-2013 — energy equity-oil correlation.
+- x4215: BUSINESS CYCLE SECTOR ROTATION diagram — Contraction (Healthcare/Telecom/Staples/Utilities), Recovery (Financials/Materials/Discretionary/Tech), Expansion (Industrials/Energy/Materials/Tech), Slowing (Financials/Telecom/Staples/Utilities). Lesson: the book's sector-cycle map.
+- x4272: VIX daily 1990-2013.
+- x4278: variance/volatility/realized-vol vs strike K schematic — vol smile theory figure.
+- x4332, x4337, x4341, x4345, x4349: VALUATION BAND charts — "Overvalued and Expensive - Bearish" / "Undervalued and Cheap - Bullish" bands on multiple series (1986-2013 windows). Lesson: the book's valuation-envelope framework applied asset by asset.
+- x4370: band with 70/160 horizontal levels (oversold/overbought markers).
+- x4362: line with shaded event bars + 50 level.
+- x4376: sentiment cycle 1980-2012 "Optimism and Expensive" peaks / "Pessimism and Cheap" troughs.
+- x4379: AUDUSD 3m implied vol vs VIX 1995-2012 — FX vol tracks equity vol.
+- x4518: PLAYERS-FUNDING-HEDGING FLOWCHART — banks/corporates/insurance/institutions/governments; CP/CDs/BAs/muni instruments. Lesson: credit market plumbing.
+- x4743: rate spike-and-stabilize 2005-2013.
+- x4819: YIELD CURVE SEGMENTS diagram — Front End (0-2y: central banks/monetary policy), Belly (2-7/10y: inflation expectations, risk premium), Back End (10y+: growth expectations). Lesson: which macro factor drives which curve segment.
+- x4824: CBOT Treasury futures pricing table (TY1-TY5).
+- x4909: Bloomberg Portugal GVT bond screen (bid/ask, yields).
+- x4977: CDS MECHANICS FLOWCHART — protection buyer/seller, quarterly premium, default -> physical settlement, par minus recovery. Lesson: CDS structure.
+- x4884: sovereign default rates bars 1980-2005 (Ivory Coast...).
+- x5339: CRB index 1981-2015.
+- x5413: OIL 1861-2012 with world-event annotations (Pennsylvania boom, Spindletop, Russian exports...) — 150-year event-oil history.
+- x5418: crude quality scatter — sulfur % vs API gravity, CHEAPEST (Maya, Arab Heavy) to EXPENSIVE (WTI). Lesson: quality differentials drive spreads.
+- x5445/x5446: oil price 1988-2013.
+- x5451: OIL SPREAD 1988-2012 — contango/backwardation fluctuations. Lesson: curve structure cycles.
+- x5452: PADD map (US petroleum districts) — regional logistics.
+- x5458: Middle East oil/pipeline map.
+- x25 (sheet 25): four pipeline/geography maps (commodity infrastructure).
+- x5477: price 2003-2012.
+- x5581: PETROLEUM TRAP schematic — rig, gas cap, oil, water layers. Lesson: upstream geology basics.
+- x5592: natgas $/MMBtu 1990-2013.
+- x5637: gold $/oz 1975-2015.
+- x5657/x5658: gold lines 1978-2012.
+- x5685: price 1985-2013.
+- x5731: copper $/lb 1990-2012.
+- x5739: commodity $/ton 1990-2012.
+- x5785: US DROUGHT county choropleth map — ag supply risk geography.
+- x5796: grain cents/bushel 1990-2013.
+- x5806: CORN PRODUCTION bars 1986-2012 with 24% CAGR 2001-2010 note (incl. ethanol distillers grains). 
+- x5807: ETHANOL production bars by region (US ~13bn, Brazil 5.6bn, EU 1.2bn...).
+- x5830/x5850/x5862: softs cents/bushel lines 1990-2013; x5862 annotated "Brazilian drought", "Colombian supply glut" — weather-event price shocks.
+- x5854: seasonal significance bars (EU Spring, US Spring/Winter, China, India, Russia) — planting/harvest seasonality map.
+
+## Torch notes (accumulated, sheets 11-30)
+- Magazine covers as contrarian timing (1987 pre-crash covers; GS IPO/Blackstone IPO at cycle tops) — the book's sentiment-extreme markers.
+- Valuation envelope framework: overvalued/expensive=bearish, undervalued/cheap=bullish bands applied across assets.
+- Crisis correlations converge (repeated): EM FX-equity-credit (BRL-Bovespa, MXN-CDS) — cross-market confirmation required.
+- FX vol tracks VIX — risk regime detection across asset classes.
+- Curve-segment factor map (front end=policy, belly=inflation, back end=growth) — macro drivers localized on the curve.
+
 ## Remaining
-- Sheets 11-37 (~105 charts): fundamentals, central banks, sentiment, trade construction chapters.
+- Sheets 31-37 (~21 charts): trade construction/psychology tail chapters.
