@@ -20,7 +20,6 @@
   },
   "read_status": {
     "READ_PENDING": [
-      "aziz_day_trade",
       "candle_bible",
       "charts_book",
       "darvas_2million",
@@ -33,6 +32,9 @@
     "READ_COMPLETE_CHATS_1_5": "remaining 55 books with fulltext (read during chats 1-5 per BOOK CHAKRA protocol; notes in respective round docs)",
     "DUPLICATE": [
       "tsam_unknown == kaufman_systems_methods"
+    ],
+    "READ_COMPLETE_EXP313": [
+      "aziz_day_trade (notes: books/exp313_read_notes_aziz_day_trade.md)"
     ]
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
