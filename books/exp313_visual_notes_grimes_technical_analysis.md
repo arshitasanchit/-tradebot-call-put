@@ -47,3 +47,20 @@
 | g7_29 | XOMA 3-min + CREE x2 | CHART | XOMA 3-min oval pattern; CREE daily candles w/ MAs + volume (intraday + multi-month). |
 
 **Batch 3 TORCH:** (1) Grimes pullback rule = momentum-context filter: pullback buys VALID only after orderly trend/complex consolidation, INVALID after vertical climactic move — directly maps to a run-strength/momentum-regime filter on any pullback entry cell (RECORD ONLY, bake deferred). (2) Breakout→pullback→hold-retest entry structure repeated across schematics = the book's core entry template. (3) Signal-direction teaching via paired up-arrow/down-arrow examples on same instrument.
+
+
+## Batch 4 - sheets g7_30-39 (40/61)
+| sheet | content | class | notes |
+|---|---|---|---|
+| g7_30 | resistance schematics + EURUSD 5-min | DIAGRAM+CHART | Resistance-touch/reversal line diagrams w/ ovals; EURUSD 5-min (1.432-1.436) A/B + oscillator sub-panels. |
+| g7_31 | Crude + GS + Sugar candles | CHART | CL Aug11 (74-102) A/B, GS (145-175) A/B, SB Jul11 (12-30) trend - MAs throughout. |
+| g7_32 | ED 5-min + Coffee + Sugar MA-turns + Wheat weekly | CHART | SB panel labels 'Price Turns' vs 'Moving Average Turns' w/ arrows - MA-turn vs price-turn comparison pedagogy; KC (160-290); WC weekly (640-1664). |
+| g7_33 | Wheat weekly + stats table + T + line | CHART+TABLE | WC weekly w/ solid/dashed MA pair; bar-stats table: Mean/Min/Max, Inside/Free bars % for Large-Cap Stocks, Small-Cap Stocks, Futures, Forex, Randomly Generated Data - Grimes quantifies bar-range anatomy incl. random baseline; AT&T (26-32) A/B. |
+| g7_34 | GS + XLF weekly + ESU11 5-min | CHART | GS (160-250) peak arrows; XLF weekly (5-35) A/B/C crash-era; ESU11 5-min (1312-1328) A/B/C/D. |
+| g7_35 | Wheat + Sugar + ES + panel 4 | CHART | W Sep11 (736-992) A/B/C/D; SB Oct11 (10-20); ES Sep11 (1140-13xx) - MA pairs standard. |
+| g7_36 | FCX + Macys + Lean Hogs + panel 4 | CHART | FCX (46-60) reversal arrows; M (23-31) rectangles; LH w/ explicit 'S' and 'B' entry letters + arrows - trade-lettered examples. |
+| g7_37 | SPX x2 + LULU + panel 4 | CHART+QUIZ | Quiz captions: 'Short here?' (SPX 700-950) and 'Why is this a possible short?' (LULU 50-85) - setup-validity self-testing; SPX boxed range (700-1300). |
+| g7_38 | GS daily/weekly + USDCAD daily/weekly | CHART | Multi-timeframe pairs: daily + weekly w/ MACD sub-panels; 'Consider a long on a break of resistance?' quiz caption (USDCAD). |
+| g7_39 | EURUSD daily/weekly + CBG + panel 4 | CHART | EURUSD d/w (1.51-1.60, 1.40-1.62); CBG (22-29) w/ 2 oscillator sub-panels. |
+
+**Batch 4 TORCH:** (1) g7_33 bar-structure statistics table incl. RANDOMLY GENERATED DATA baseline - Grimes quantifies chart anatomy vs random; same spirit as our random-baseline discipline. (2) 'Price Turns' vs 'Moving Average Turns' comparative chart (g7_32). (3) Multi-timeframe daily+weekly pairs w/ MACD as the book's confirmation stack. (4) Quiz-format figures ('Short here?') = setup-validity self-testing pedagogy.
