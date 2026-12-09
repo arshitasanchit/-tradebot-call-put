@@ -1,0 +1,65 @@
+{
+ "stage": "exp313 OCR recovery",
+ "date": "2026-12-09",
+ "method": "pymupdf 170 DPI render -> rapidocr-onnxruntime -> y-gap(18px) line breaks; script /tmp/ocr_recover.py (sandbox-local)",
+ "source": "Drive books.zip (id 1WfG8rs-txUriZaRXQz9zvL2G91IN-y2n) via /tmp/books/books.zip (994MB, 50 entries)",
+ "books": [
+  {
+   "stem": "price_action_trading_simple",
+   "identity": "Indrazith Shantharaj - Price Action Trading: A Simple Stock Market Book (India markets)",
+   "pages": 115,
+   "nonempty": 114,
+   "fulltext_chars": 104769,
+   "prior_state": "0 nonempty (image-only scan)"
+  },
+  {
+   "stem": "lebeau_computer_analysis",
+   "identity": "LeBeau & Lucas - Technical Traders Guide to Computer Analysis of the Futures Market (1992)",
+   "pages": 251,
+   "nonempty": 247,
+   "fulltext_chars": 472228,
+   "prior_state": "0 nonempty (image-only scan)"
+  },
+  {
+   "stem": "steenbarger_psychology",
+   "identity": "Brett Steenbarger - The Psychology of Trading (Wiley 2003)",
+   "pages": 348,
+   "nonempty": 345,
+   "fulltext_chars": 800909,
+   "prior_state": "1 nonempty (image-only scan)"
+  },
+  {
+   "stem": "unknown_ilide_pr0d3c",
+   "identity": "Grinold & Kahn - Active Portfolio Management 2nd ed (Chinese translation, McGraw-Hill)",
+   "pages": 530,
+   "nonempty": 527,
+   "fulltext_chars": 958671,
+   "prior_state": "0 nonempty (NEW empty find)"
+  },
+  {
+   "stem": "shreve_stoch_calc2",
+   "identity": "Steven Shreve - Stochastic Calculus for Finance II: Continuous-Time Models (Springer 2004)",
+   "pages": 570,
+   "nonempty": 570,
+   "fulltext_chars": 938950,
+   "prior_state": "0 nonempty (NEW empty find)"
+  },
+  {
+   "stem": "tuckman_fixed_income",
+   "identity": "Bruce Tuckman & Angel Serrat - Fixed Income Securities 4th ed (Wiley 2022)",
+   "pages": 559,
+   "nonempty": 539,
+   "fulltext_chars": 1169355,
+   "prior_state": "extraction failure: 556p LaTeX running-header junk only"
+  }
+ ],
+ "read_status": "all 6 read page-by-page after recovery; 59/59 total book stems read",
+ "fulltext_files_replaced": [
+  "books/price_action_trading_simple_fulltext.txt",
+  "books/lebeau_computer_analysis_fulltext.txt",
+  "books/steenbarger_psychology_fulltext.txt",
+  "books/unknown_ilide_pr0d3c_fulltext.txt",
+  "books/shreve_stoch_calc2_fulltext.txt",
+  "books/tuckman_fixed_income_fulltext.txt"
+ ]
+}

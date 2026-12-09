@@ -6845,3 +6845,27 @@ returns (bacon3) - sab Universal Mantra cycle ka input, baking DEFERRED till use
 **Next**: 6-book OCR recovery from Drive "books" zip (user go given), FIR baking procedure
 (MASTER BAKE GAUNTLET: Universal Mantra + Ram Setu + ilaj two-wheels + Book Mantra + Guru
 Chakra + all bridges) across all 53 books, one book at a time, on explicit user go.
+
+## [exp313] OCR RECOVERY COMPLETE - ALL 6 FLAGGED BOOKS RECOVERED + READ (baking still DEFERRED)
+
+**Order**: id b907feb3 "read jitni books are pending first". Drive zip found locally at
+`/tmp/books/books.zip` (994 MB, 50 entries; no re-download needed). OCR stack: pymupdf
+170 DPI render -> rapidocr-onnxruntime -> y-gap(18px) line breaks (~1.05s/page CPU).
+All 6 books OCR-recovered (2373 pages), read page-by-page (~42-char/page verify, no gaps),
+fulltext stems replaced with OCR text, `books/exp313_ocr_recovery_report.json` committed.
+
+**Recovered + read (identities):**
+
+| Stem | Identity | Pages | torch notes (baking-round fuel) |
+|---|---|---|---|
+| price_action_trading_simple | Indrazith Shantharaj - Price Action Trading: A Simple Stock Market Book (India) | 115/114 | ditch indicators; PA pillars: 2% risk intraday, 10% positional; volume myths; capital planning |
+| lebeau_computer_analysis | LeBeau & Lucas - Technical Traders Guide to Computer Analysis of the Futures Market (1992) | 251/247 | DMI/ADX, RSI 87/93 test results, forward testing, NO-optimization doctrine, slippage/commission reality |
+| steenbarger_psychology | Brett Steenbarger - The Psychology of Trading (Wiley 2003) | 348/345 | case-study narrative therapy; problem-pattern dampening/intensification; trading from the couch |
+| unknown_ilide_pr0d3c | Grinold & Kahn - Active Portfolio Management 2nd ed (Chinese translation) | 530/527 | FUNDAMENTAL LAW IR^2=IC^2*BR; alpha=vol*IC*z-score; transfer coefficient, 1/10 rule; VA-vs-turnover frontier; coin-flip persistence |
+| shreve_stoch_calc2 | Shreve - Stochastic Calculus for Finance II (Springer 2004) | 570/570 | Brownian/Itô/Girsanov; FTAP; change of numéraire; HJM/BGM; jump processes - pricing math backbone |
+| tuckman_fixed_income | Tuckman & Serrat - Fixed Income Securities 4th ed (Wiley 2022) | 559/539 | DV01/key-rate/PCA hedging; repo/futures basis; swap pricing; CDS; MBS prepayment; Vasicek/Gauss+ models; P&L attribution |
+
+**State**: 59/59 book stems read (53 prior + 6 recovered). Nothing pending to read.
+Baking procedure still DEFERRED per user order (id 1a667869) - awaiting explicit go.
+
+**Verify**: read-only for engine; mid-round artifacts commit only.
