@@ -1,7 +1,7 @@
 # exp313 VISUAL SWEEP - Book 3: gliner_global_macro (Greg Gliner - Global Macro Trading, Bloomberg/Wiley 2014)
 
 Method: same pipeline (embedded images >300x250, normalized 620x560 boxes, 4-up sheets).
-149 chart-size images, 38 sheets. Status: sheets 00-30 done (128/149), 7 sheets remaining (31-37).
+149 chart-size images, 38 sheets. Status: **COMPLETE - all 38 sheets, 149/149 figures visually analyzed**.
 
 ## Findings (sheets 00-10)
 
@@ -111,5 +111,32 @@ Method: same pipeline (embedded images >300x250, normalized 620x560 boxes, 4-up 
 - FX vol tracks VIX — risk regime detection across asset classes.
 - Curve-segment factor map (front end=policy, belly=inflation, back end=growth) — macro drivers localized on the curve.
 
-## Remaining
-- Sheets 31-37 (~21 charts): trade construction/psychology tail chapters.
+## Findings (sheets 31-37)
+
+- x5871: yield forecast chart 2008-2014 with "High-Yield Years" / "Lower-Yield Years" bands.
+- x6160: FED OMO T-ACCOUNT diagram — bank + Fed balance sheets, "Fed Buying OMO" -> securities up, reserves up. Lesson: how QE mechanically works.
+- x6207: IMPOSSIBLE TRINITY triangle — fixed FX / monetary independence / free capital flows (pick two). Lesson: FX regime constraints framework.
+- x6487: 12 Federal Reserve districts map.
+- x6491: EMU TIMELINE flowchart 1990-present — Maastricht, EMI, ECB, euro launch, stages 1-3.
+- x6500: yield curve evolution Nov 2011-Mar 2012 (LTRO window).
+- x6513: SMP purchases (weekly + total) 2010-2012 — ECB crisis toolkit in action.
+- x6522: Germany/Spain/Greece/Netherlands/Italy 2006-2013 — eurozone divergence.
+- x6527: Greece Debt/GDP vs real GDP growth (reverse scale) 2003-2011 — debt-spiral visual.
+- x6545: inflation/rate twin peaks 1978-1983 (Volcker era) marked 1-2.
+- x6593/x6894: GDP growth bars by country (China/India top).
+- x6895: 3M LIBOR-OIS spread 2007-2011 — 2008 stress spike. Lesson: funding-stress gauge.
+- x6931: unemployment rates by country bars.
+- x6939: US real GDP growth vs nonfarm payrolls 2000-2013 — jobs-economy link.
+- x6981, x7020, x7026, x7064: country comparison bars (economic indicators; 0-250%, 0-60% scales).
+- x7144: retirement age bars by country (55-75).
+- x7151: POPULATION PYRAMIDS 1970 vs 2012 — demographics shift.
+- x7154 (last sheet): AGE-CURRENT ACCOUNT diagram — age bands 0-14/15-64/65+, "Net Savers" vs "Net Spenders", "Peak Savings", current account surplus/deficit. Lesson: demographics drive savings flows and CA balances.
+
+## Torch notes (final)
+- Impossible trinity — FX regime risk framework (pegs must break somewhere).
+- LIBOR-OIS as funding stress gauge — real-time crisis detector.
+- Demographics -> savings -> current account — long-horizon macro driver (population pyramids + net savers diagram).
+- Greece debt-growth reverse-scale chart — debt spiral visualization (austerity feedback).
+
+## BOOK 3 VISUAL SWEEP: COMPLETE (149/149 figures, 38 sheets)
+Next: Book 4 (kissell_science_algotrading) same pipeline.
