@@ -1193,7 +1193,7 @@
    "torch": "none"
   }
  ],
- "note": "PDF page = fulltext ===PAGE n=== (books/candle_bible_fulltext.txt); repetitive running header on every page; candle patterns + 3 setups.",
+ "note": "PDF page = fulltext ===PAGE n=== (books/candle_fulltext.txt); repetitive running header on every page; candle patterns + 3 setups.",
  "counters": {
   "bake_status": {
    "NO-BAKE": 168
