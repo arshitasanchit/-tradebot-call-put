@@ -30,8 +30,22 @@ Vector-drawn figures = page-render pipeline (next turn, Kissell pattern).
 5. **Snapshot + incremental stream synchronization** — recovery path is designed BEFORE the crash (STATE/RESTORE pattern at exchange scale).
 6. **Performance graphs show spikes against mean** — tail spikes are normal even in clean C++ components; p99/tail matters, mean lies (tail-heavy seekh echo).
 
-## Status
+## Page-render pass (vector/caption pages — 13 pages, pg2_00–03)
+
+- **Caption-only pages resolved (figures raster-covered pehle se):** p34=Fig1.1 (cs2_00), p207=Fig5.8 risk metrics (cs2_04), p225/227/236=Fig6.1 LOB design (cs2_05/07), p290=Fig8.1 (cs2_08/09), p200/208=cross-references (captions nahi)
+- **NEW figures captured (MM/liquidity order-book walkthrough, Ch10):**
+  - Fig 10.1 — price-level-aggregated order book snapshot (our-MM-bid/ask columns + market counts/qty/prices)
+  - Fig 10.3 — MM order book state jab strategy bid move karta hai
+  - Fig 10.4 — MM bid reposition event 10.21 → 10.20
+  - Fig 10.5 — hypothetical LOB state
+  - Fig 10.6 — large sell aggressor event (2,200 hits bid@10.21, best-bid qty 2,500→300)
+  - Fig 10.7 — liquidity-taking algo (aggressive sell 100@10.21, 300→200)
+
+**TORCH seekhs (Ch10 walkthrough se):** MM apna bid queue-PEECHE reposition karta hai jab aggressor flow dikhta hai; liquidity-taker best level ko systematically khata hai; order-count vs quantity dono columns zaroori (1 order ≠ 1 lot) — depth-reading discipline.
+
+## Status (UPDATED)
 
 - Raster pass: 49/49 ✅ (13 sheets)
-- Vector-figure page-render pass: PENDING (next turn — Kissell pattern, 110dpi, 4-up)
+- Page-render pass: 13/13 pages ✅ (pg2_00–03) — caption-pages resolved + 6 naye Ch10 figures
+- **BOOK 5 (ghosh_low_latency_cpp) VISUAL SWEEP: COMPLETE ✅ — 55/55 figure-pages zero-miss**
 - Universal Mantra baking (cells/gauntlet): DEFERRED per user order id 1a667869 — baking rounds baad me, ek book at a time
