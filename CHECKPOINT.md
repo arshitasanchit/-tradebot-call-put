@@ -6722,3 +6722,58 @@ UNTOUCHED.
 
 **Next**: BOOK#8 Chan (225p) - same torch protocol on user go. Fir #9 Carver Advanced (703p),
 #10 Carver Leveraged (370p); BOOK#11 candidate carver_art_science (703p).
+
+---
+
+## [exp312] READ-ONLY SWEEP - ALL remaining unread books (pagemap + TORCH only; baking DEFERRED)
+
+**User order (id 1a667869)**: "abhi only read books will apply baking procedure baad may sab read
+karko pehli all book jitni bhi hai" - READ ALL unread books first, cells/gauntlet/ILAAJ deferred
+to a dedicated baking round on user go. UNIVERSAL MANTRA + TORCH applied on every page.
+
+**5 books read this round, 2717 pages total, ALL pagemaps contiguous zero-miss:**
+
+| Book | Title | Pages | torch direction | torch protect | torch loss-kam | commit |
+|---|---|---|---|---|---|---|
+| #8 | Chan - Algorithmic Trading: Winning Strategies (2013) | 225/225 | 107 | 45 | 7 | d25169d |
+| #9 | Carver - Advanced Futures Trading Strategies (2023, 30 strategies + 4 tactics) | 703/703 | 252 | 106 | 93 | 64f251e |
+| #10 | Carver - Leveraged Trading (2019, 11 chapters) | 370/370 | 79 | 69 | 58 | 52772be |
+| #11 | Carver - The Art and Science of Trading (2026, 16 chapters) | 437/437 | 113 | 97 | 43 | 59efe76 |
+| #12 | Carver - Smart Portfolios (2017, 18 chapters) | 582/582 | 160 | 134 | 74 | f493e20 |
+
+Notes: BOOK#11 fulltext was extracted this round from carver_art_science.pdf via
+books/extract_fulltext.py (437p, 436 non-empty) and committed. BOOK#9 note: context had claimed
+703p for art_science - actually 703p = Advanced; art_science = 437p. BOOK#12 pages 557-582 blank
+(print-edition pad). aronson_evidence_based + LeBeau remain SCANS (0 usable text, no pagemap
+possible) - unchanged.
+
+**Key seekhs flagged by TORCH (baking-round fuel, not yet tested):**
+- #8 Chan: p-value inversion P(R|H0)!=P(H0|R) (p41), synthetic no-autocorr control (p171),
+  VX-future NOT mean-reverting though VIX is (p145), Kelly Gaussian caveat (p190), edge decay.
+- #9 Carver Adv: trading speed limit (EWMAC2 too expensive p204), anti-overfit selection - drop
+  extremes don't crown winners (p216), vol-regime degradation (p301), spot-vs-adjusted trend =
+  carry in disguise (p310), triplet risk amplification (p567), legging risk (p538), roll
+  prosecution case (p615), author rejects own strategy 12 as overfit (p294).
+- #10 Carver Lev: one-third cost rule (p108), prudent leverage = max bearable loss / worst
+  instrument loss (p128), stop-loss drop improves SR ~13% (p268), SR cap at 1.0 (p321),
+  instrument breadth > rule breadth (p236), universe-churn hysteresis (p230).
+- #11 Carver ArtSci: overfit = creature evolved for one niche (p63), 3/4 risk = 3/4 CAGR but
+  2x risk = ZERO CAGR (p105), day traders 0.5% beat a teller (p126), crowded-edge decay (p49),
+  75%-cautious estimation convention (p120), forecast-scaling audit (p337).
+- #12 Carver Smart: geometric mean = AM - 0.5*sd^2 (p57), Dow 4-sigma falls 30+ times (p60),
+  optimiser produces extreme weights (p118), 2008-test for alternatives (p241), NTZ + MTS
+  rebalancing doctrine (p432-435), hysteresis rank-111 (p424), model whipsaw (p346),
+  perfection cost > benefit (p479), asynchronicity biases correlations (p532).
+
+**Cross-book doctrine convergence (for baking round)**: cost screens (1/3 rule, bp accounting),
+speed limits (EWMAC2/Breakout10 dead on costs), hysteresis (NTZ, rank buffer, universe churn),
+min-constraint risk targets (tau = min of constraints), anti-overfit selection (drop extremes,
+plateau bar, author-rejects-own-tweak), fat tails vs Gaussian (Dow 4-sigma x30, 7.2% days x40).
+
+**Deferred to baking round (needs user go)**: cells P0-P9 + gauntlet + ILAAJ for #8, #9, #10,
+#11, #12. Bridge queued from exp311: PLATEAU BAR + RRR-OF on existing engine scan grids.
+
+**Verify**: 130 tests pass; EXACT baseline `101t net +6203.68 win 59.4% dd -217.42 boosted 0`
+UNTOUCHED (read-only round, zero engine change).
+
+**Next**: baking round for BOOK#8-#12 on user go (one book at a time, exp313 onward).
