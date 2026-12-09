@@ -1,7 +1,7 @@
 # exp313 VISUAL SWEEP - Book 2: donnelly_currency (Brent Donnelly - Art of Currency Trading, Wiley 2019)
 
 Method: same as book1 (embedded images >300x250, normalized 620x560 boxes, 4-up sheets).
-124 chart-size images, 31 sheets. Status: sheets 00-20 done (80/124), 11 sheets remaining.
+124 chart-size images, 31 sheets. Status: **COMPLETE - all 31 sheets, 124/124 figures visually analyzed**.
 
 ## Findings (sheets 00-04)
 
@@ -94,5 +94,53 @@ Method: same as book1 (embedded images >300x250, normalized 620x560 boxes, 4-up 
 - Slingshot reversal (stop-hunt then reverse) — Donnelly's protection pattern vs getting stopped in the hunt.
 - Flash-crash/EM crisis charts (EUR Aug 2015, TRY Aug 2018) — gap and illiquidity risk.
 
-## Remaining
-- Sheets 21-30 (~44 figures): trade entries/management, risk, central banks, psychology chapters.
+## Findings (sheets 21-30)
+
+- x3291: two-series line 2009-2014.
+- x3302: oil forecast NEWS CONTRAST annotated: "Investment bank 'cranks up its oil forecasts' (Business Insider)" vs "Same investment bank 'slashes oil price forecasts' (Reuters)" on same chart. Torch note: sell-side forecast churn — don't trade bank forecasts.
+- x3308: USDJPY 2012-2014: "Average Analyst forecast for end-2015" vs spot vs spot x1.08. Lesson: analyst forecasts systematically lag/miss.
+- x3321: histogram of PRICE LAST-2-DIGITS frequency — digit/round-number clustering (stop/option level evidence).
+- x3328: HORSE-RACE BETTING return-vs-odds curve (US races 1992-2001, break-even line) — favorite-longshot bias. Lesson: high-odds bets lose; edge shrinks as odds rise.
+- x3334: economist forecasts (blue) vs actual releases (red) bars — surprise gap. Torch: trade the surprise, not the consensus.
+- x3337: SPX daily with "August 1979" mark.
+- x3338: gold monthly with "DROWNING IN OIL hits the newsstands" — magazine-cover contrarian marker.
+- x3341: Bezos Time cover (Man of the Year) — cover-indicator humor sequence with x3338/x3351.
+- x3346: EUR=EBS daily 2001-2006.
+- x3351: Glencore stock 2003-2016, "goes public May 2011" — IPO-top context.
+- x3698: CAD hourly: "BANK OF CANADA SURPRISE INTEREST RATE CUT" — CB surprise gap.
+- x3705: AUDNZD daily Jun 2013-Jun 2014, points 1-5 (setup steps).
+- x3712: GBPJPY 10-min Sep 18 2014: "Polls gradually show NO vote will win" -> "Official announcement: NO VOTE WINS!" — Scottish referendum drift-then-event.
+- x3715: MXN 5-min Aug 2018: "Donald Trump announces US/Mexico Free Trade Deal" — headline gap.
+- x3723: line Oct 2010-Jan 2015.
+- x3726: 1-min candles, points 1-3 (entry sequence).
+- x3735: AUDUSD 10-min.
+- x3741/x3744: CADJPY 10-min/30-min: "Canadian CPI much stronger than expected" — data-release reaction charts (two timeframes).
+- x3754: EXPECTED VALUE TABLE for EURNOK Norges-bank decision: 65% cut @8.8500 vs 35% no-cut @8.6500 -> p*e -> EV of long = +63,277 on 10 EUR. Lesson: probabilistic trade sizing via scenario EV (book's core risk framework).
+- x3759: EURNOK hourly around decision window.
+- x3777: intraday line with OHLC stats block.
+- x3778: NZD 5-min Jun 11 2015 (RBNZ window).
+- x4234: daily vs YTD comparison.
+- x4251: EURCHF daily 2011-2015: "SNB announces 1.2000 floor" + Jan 2015 de-peg crash visible. Lesson: central-bank floor risk — the floor is removal risk.
+- x4254: 1-min Jan 15 2015 (SNB de-peg minute chart).
+- x4257: daily candles Jan-Feb 2015.
+- x4265: GBP 10-min Oct 6-7 2016 (flash crash window).
+- x4268: yearly bars 1990-2017 with points 1-9 (event history).
+- x4274: line 1990-2016.
+- x4277: pair participation % 2003-2008 (USD/EUR, JPY/USD, JPY/EUR) — liquidity share shift.
+- x4285: intraday 7:00-17:30 (session profile).
+- x4588: pair table Apr 21-May 31 (trade log/report).
+- x4603: candles with numbered points 1-9 (trade sequence teaching).
+- x4616: candles.
+- x4619: ACCOUNT SIZE performance comparison — 1m/3m/5m/10m/20m/50m EUR lines. Lesson: size affects execution/slippage.
+- x4631: EURUSD hourly.
+
+## Torch notes (final, sheets 21-30)
+- Sell-side forecast churn (same bank cranks then slashes oil forecasts) — analyst forecasts lag; trade surprises not consensus.
+- Favorite-longshot bias (horse-race odds curve) — high-odds = negative expectancy; maps to lottery-ticket trading.
+- CB event risk: SNB de-peg minute-by-minute charts, BoC surprise cut — floors/pegs are removal risk; size down around CB events.
+- Magazine-cover contrarian sequence (Drowning in Oil / Bezos cover) — sentiment extremes as markers.
+- EV-based scenario trading table (EURNOK) — probability-weighted P&L before entry; the book's core risk discipline.
+- Digit-frequency histogram — round-number clustering for stops/targets.
+
+## BOOK 2 VISUAL SWEEP: COMPLETE (124/124 figures, 31 sheets)
+Next: Book 3 (gliner_global_macro) same pipeline.
