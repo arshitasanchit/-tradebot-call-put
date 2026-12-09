@@ -6,18 +6,14 @@
     "gliner_global_macro",
     "kissell_science_algotrading",
     "ghosh_low_latency_cpp",
-    "encyclopedia_trading_strategies"
+    "encyclopedia_trading_strategies",
+    "grimes_technical_analysis"
   ],
   "done_stats": {
-    "encyclopedia_trading_strategies": "COMPLETE 128/128 sheets, 511 images, zero-miss; 10 TORCH points; final: genetic=random (-11.3 vs -11.1), NN IS +9316 -> OOS -2327, all classic families negative"
+    "encyclopedia_trading_strategies": "COMPLETE 128/128 sheets, 511 images, zero-miss; 10 TORCH points; final: genetic=random (-11.3 vs -11.1), NN IS +9316 -> OOS -2327, all classic families negative",
+    "grimes_technical_analysis": "COMPLETE 61/61 sheets, ~244 images, zero-miss; torch: per-trade %R accounting template, Actual-vs-ProForma-1%-risk overlay, sizing Monte Carlo (fixed-2000 vs fixed-fractional-2%), random-data bar-stats baseline, pullback-momentum rule, Wyckoff Spring/Upthrust"
   },
   "queue": [
-    {
-      "stem": "grimes_technical_analysis",
-      "figs": 240,
-      "pages": 663,
-      "status": "IN PROGRESS (book 7)"
-    },
     {
       "stem": "penman_fsa",
       "figs": 1242,
