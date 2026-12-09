@@ -31,3 +31,19 @@
 | g7_19 | 4x captioned line charts | DIAGRAM | Range-teaching captions: 'Drop below range just expands the range. Support is now lower.' Range-expansion logic. |
 
 **Batch 2 note:** Wyckoff Spring/Upthrust appears (false-breakout reversal family — same parked cell as candle_bible's inside-bar false breakout). |
+
+## Batch 3 — sheets g7_20–29 (30/61)
+| sheet | content | class | notes |
+|---|---|---|---|
+| g7_20 | 3x breakout schematics + DRYS candles | DIAGRAM+CHART | Resistance-breakout line diagrams (breakout→pullback→support-hold); DryShips daily breakout arrow. Classic breakout-pullback-entry pedagogy. |
+| g7_21 | 3x plain zigzag + Soybeans candles | DIAGRAM+CHART | @S Jul11 daily (1.280-1.472) A/A/B annotations. |
+| g7_22 | 4x annotated line | DIAGRAM | A-B-C-D peak/trough; consolidation-after-trend schematics (dashed level + tight range = pause). |
+| g7_23 | Wheat candles + zigzag + diagram | CHART+DIAGRAM | @W.C Jul11 daily (1.408-1.600) MAs+volume, A/B/C/D labels; magnified-fluctuation inset. |
+| g7_24 | DIS + VHC + pattern inset + FOSL | CHART | Disney (32-44), VirnetX (12-30, downtrend→uptrend reversal) w/ 2 MAs + entry arrows; candlestick-formation magnifier inset; Fossil daily. |
+| g7_25 | EURUSD + zoom + trend diagram + CAT | CHART | EURUSD (1.26-1.42) label A; circle-zoom peak anatomy; Caterpillar (42-58) A/B labels. |
+| g7_26 | EURGBP + Sugar + U.S. Steel x2 | CHART | Down-arrows on EURGBP; Sugar No.11 up-arrows; U.S. Steel (X) up+down arrows then A/B/C/D — signal-direction examples. |
+| g7_27 | DNDN 78-min + EURUSD x3 | CHART | Dendreon intraday magnifier; EURUSD daily (35-42? scale), (1.32-1.42) A/B/C/D + volume, rectangular zoom. |
+| g7_28 | Sugar channel + pullback rules + SPY 30-min | CHART+RULE | **CAPTION RULES: 'Do not buy this pullback after a vertical, climactic move. But, if the market is able to hold together in a complex consolidation, a pullback trade is often justified.'** + 'Enter Short' schematic; SPY 30-min channel A/B/C/B1. |
+| g7_29 | XOMA 3-min + CREE x2 | CHART | XOMA 3-min oval pattern; CREE daily candles w/ MAs + volume (intraday + multi-month). |
+
+**Batch 3 TORCH:** (1) Grimes pullback rule = momentum-context filter: pullback buys VALID only after orderly trend/complex consolidation, INVALID after vertical climactic move — directly maps to a run-strength/momentum-regime filter on any pullback entry cell (RECORD ONLY, bake deferred). (2) Breakout→pullback→hold-retest entry structure repeated across schematics = the book's core entry template. (3) Signal-direction teaching via paired up-arrow/down-arrow examples on same instrument.
