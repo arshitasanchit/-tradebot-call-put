@@ -20,7 +20,6 @@
   },
   "read_status": {
     "READ_PENDING": [
-      "charts_book",
       "logical_trader",
       "oneil_how_to_make_money"
     ],
@@ -34,7 +33,8 @@
       "darvas_2million (notes: books/exp313_read_notes_darvas_2million.md)",
       "market_wizards (notes: books/exp313_read_notes_market_wizards.md) - BOOKEY SUMMARY EDITION, not original interviews",
       "trading_in_the_zone (notes: books/exp313_read_notes_trading_in_the_zone.md) - 143p ABRIDGED edition, flagged",
-      "super_trader (notes: books/exp313_read_notes_super_trader.md) - 256p condensed edition flagged; market-type table 5.53%/2.87% + SQN quality table = implementable torch"
+      "super_trader (notes: books/exp313_read_notes_super_trader.md) - 256p condensed edition flagged; market-type table 5.53%/2.87% + SQN quality table = implementable torch",
+      "charts_book (notes: books/exp313_read_notes_charts_book.md) - Gujral 3rd ed Indian markets; railway-line 20/50 parallel trend filter + ADX regime gate + volume-confirm-breakout (false-breakout family 3rd book) = torch"
     ]
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
