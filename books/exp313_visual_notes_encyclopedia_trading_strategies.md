@@ -80,3 +80,11 @@
 | cs3_95..97 | p339..p344 | CODE | Exit-logic code (ts.exitlonglimit/stop, exitshort*; stpprice = cls + 0.5*signal*exitatr) — text-covered. |
 | cs3_98 | p346 area | TABLE x4 | EXIT-OPTIMIZATION grids: ARRR/WIN%/AVTR across PTLIM x MMSTP levels. |
 | cs3_99 | p348 area | TABLE + CODE x3 | Exit grid averages: ARRR -1.46..-2.53, WIN% 19..39, AVTR -1604..-1847, AVG -2.08..-3.81 (all negative — exits alone cannot save a negative-edge entry). |
+| cs3_100..101 | p350..p354 | CODE | Entry/exit plumbing code (entryposted, entrybar, atr-based limprice/stpprice) — text-covered. |
+| cs3_102 | p356 area | TABLE x4 | Parameter grids: FIRST/LATER trade buckets x thresholds (0.50..3.50, AVG); NET/NETL/NETS/PFAC/ROA%/ARRR/PROB/DRAW/WIN%/AVTR verifier. |
+| cs3_103 | p358 area | TABLE x2 | ATRO x COEFF grids (0.10..0.50): ARRR -1.41..-1.87, WIN% 35..44, AVTR -1508..-2003 (all negative). |
+| cs3_104 | p360 area | CODE x2 + TABLE | Adaptive-stop code (stpa/stpb, ptga) + INIT x COEFF grid: ARRR -1.76..-2.03, WIN% 42..51, AVTR -1686..-1805. |
+| cs3_105 | p362 area | TABLE x4 | Threshold sweeps 3.00..6.00: ARRR -1.31..-1.63, WIN% 36..38, AVTR -1383..-1519. |
+| cs3_106 | p364 area | TABLE x2 | Summary ARRR grid -1.24..-2.46 (WIN% 36..45); per-market IS/OOS verifier: SP NETL -13 IS -> -34 OOS, ROA -5.1 -> -13.1; YX +122 -> -24. TORCH: per-market OOS decay again — no symbol escapes. |
+| cs3_107..108 | p366..p370 | CODE | Random entry + modified standard exit code; NeuralForecast threshold code (thresh, ranseed, IS_DATE split) — text-covered. |
+| cs3_109 | p372 area | CODE x2 + TABLE | Position/exit code + SAMP/THR verifier: NETL -1881..-439, WIN% 37..41 (negative across thresholds). |
