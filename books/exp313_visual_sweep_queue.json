@@ -1,0 +1,30 @@
+{
+  "rule": "figure-density descending; scanned 1:1 books flagged for page-render treatment",
+  "done": [
+    "charts",
+    "donnelly_currency",
+    "gliner_global_macro",
+    "kissell_science_algotrading",
+    "ghosh_low_latency_cpp"
+  ],
+  "queue": [
+    {
+      "stem": "encyclopedia_trading_strategies",
+      "figs": 351,
+      "pages": 386,
+      "status": "IN PROGRESS (book 6)"
+    },
+    {
+      "stem": "penman_fsa",
+      "figs": 1242,
+      "pages": 760,
+      "note": "density artifact - verify scan vs figures"
+    },
+    {
+      "stem": "encyclopedia... then: grimes_technical_analysis 240figs/663p, kaufman_systems_methods 236/1232, carver_advanced_futures 215/703, carver_smart_portfolios 189/582, lopez_de_prado_afml 169/481, pivot_boss 156/314, clenow 155/339, logical_trader 134, schofield 131, learn_algotrading_python 124, subtle_art_intraday 116, candle_bible 106, darvas 106..."
+    },
+    {
+      "stem": "SCANNED 1:1 books (page-render treatment): shreve_stoch_calc2, unknown_ilide_pr0d3c, steenbarger_psychology, stock_market_wizard, market_wizards"
+    }
+  ]
+}
