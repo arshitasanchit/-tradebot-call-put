@@ -39,3 +39,16 @@
 | cs3_35 | p190 area | CHART+CHART+TABLE | Price line chart (0..400,000); OOS equity curve (-200k..100k); table Stochastic ob/os vs RSI ob/os: IS Open -10.2/-10.1 -> OOS -23.7/-21.1. TORCH: OOS decay ~2x IS — ob/os models degrade out-of-sample exactly like our BOOSTED=0 discipline demands. |
 | cs3_36 | p192 area | TABLE+CODE | Divergence vs MACD table (divergence negatives -1309..-3400; MACD mixed +26.3..-5.3; ROA% -1723..-2782) + code. |
 | cs3_37..39 | p195..p205 region | CODE | C Model() code (OHLCV vectors), MA/momentum model code — text-covered. |
+| cs3_40 | p205 area | CODE | MovAvg/SeasonalAvg/CrossesAbove-Below code (thresholds 25/75/100) — text-covered. |
+| cs3_41 | p207 area | CODE+TABLE | C++ order code (ts.buylimit/buystop/sellopen/selllimit/sellstop, ts.stdexitcls) + sign-grid table (SYM x 01-12, COUNT). |
+| cs3_42 | p210 area | TABLE x2 | Sign-grids: FC/LC/LH/PB/SM/BO/C/O/W x KW..LB; SYM/YX/US/TB/TY/BP/FM x FC..W. Image-only. |
+| cs3_43 | p212 area | TABLE x3 + CHART | Seasonal/crossover/momentum model tables (mostly negative: -1.3..-22.8 ROA; crossover+confirm+inversion worse); IS/OOS line chart. TORCH: model-stacking additions (confirmation, inversion) do NOT rescue seasonal crossovers — complexity added, edge not. |
+| cs3_44 | p215 area | CHART x4 | 4 equity curves: Open/Limit/Stop variants; Crossover vs Momentum vs Crossover+Confirmation vs Crossover+Confirmation+Inversion. TORCH: model-variant equity overlays — visual ranking matches table ROA ranking. |
+| cs3_45..46 | p218..p222 | CODE | Moon-phase date calc + lunar averages code — text-covered. LUNAR chapter recurring. |
+| cs3_47..48 | p224..p228 | CODE | Entry-model switch (thresholded momentum, crossover, +confirmation, +inversion; stoch 25/75) — text-covered. |
+| cs3_49 | p230 area | CODE + TABLE | Order-type/exit code (exitatr, ptlim, mmstp, maxhold) + Lunar/crossover/momentum IS table (Open/Limit/Stop, all negative: -5.6..-9.3 IS). |
+| cs3_50..52 | p232..p238 | TABLE x3 | Numeric report tables (negative ROA/-TRD values) + ++/--/== sign-grids. Image-only. |
+| cs3_53 | p240 area | TABLE x2 + CHART x2 | Sign-grids (PA/FC/LC/LH/PB..., O/W/KW/MW/KC/CC...) + 2 price line charts. |
+| cs3_54 | p243 area | SIGNAL-PLOTS x2 | Quadrature Mirror Filter signal-processing plots: Original/In-phase/In-quadrature/Instant waveforms; I signal, Q filter output, relative power. NOT price charts — spectral decomposition of cycles chapter. TORCH: cycle extraction via quadrature filtering (Hilbert-style I/Q). |
+| cs3_55 | p245 area | CHART x3 | Line chart (x 2..48); equity curve (85..89 years); in-phase/in-quadrature impulse response plot. |
+| cs3_56..59 | p247..p255 | CODE | Filter-bank cycle trading model code; wavelet filters (width 0.05..0.20, maxhold 10, per 3.0, lper 30.0, fcount 20); power-spectrum/spectral-analysis code — text-covered. |
