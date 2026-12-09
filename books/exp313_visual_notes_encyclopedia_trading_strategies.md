@@ -96,3 +96,26 @@
 | cs3_117 | p388 area | TABLE | MASTER SUMMARY: In-sample/Out-of-sample x Open/Limit/Stop for Close-only, channel breakout, HHLL breakout, Volatility breakout — per-market columns. Image-only; the book's benchmark-variant comparison. |
 | cs3_118 | p390 area | TABLE x2 | GRAND SUMMARY (trend): SMA/EMA/FWTMA/AMA +-CC/SR variants, Cross vs Slope: ROA -7..-24, $TRD -1045..-1942 — ALL NEGATIVE. |
 | cs3_119 | p392 area | TABLE x4 | GRAND SUMMARY (oscillator/seasonal): Stochastic ob/os -3672, RSI ob/os -2228, MACD -2588, divergence models negative, Seasonal momentum -1069..+275 mixed. TORCH: book's own final verdict tables — every classic model family negative on its tests. |
+| cs3_120 | p394 area | TABLE x5 | Grand-summary continuation: conf+inversion, Lunar, Solar breakout, Cycle top/bot (-9..-21); NN nets IS vs OOS: Reverse Slow %K 193/182/154 IS -> -3 OOS; Turning Point Long 700/772/706 -> -10; 18-10-1: 311/308/237 -> -17. |
+| cs3_121 | p396 area | TABLE + CHART x3 | FINAL TORCH TABLE: Short Genetic Mean ROA% -11.3 (StdDev 3.8) vs Baseline Random -11.1 (3.6), Mean $TRD -2243 vs -1930 — genetically evolved rules = random entry within noise. + total equity curve + 2 dollar-scaled price charts. |
+| cs3_122..127 | p397..end | INDEX | Book index pages (text-layer-covered). Zero figure content. |
+
+## Final status: COMPLETE — 128/128 sheets, 511 images, zero-miss
+
+### Book 6 TORCH (10 points)
+1. IS->OOS decay ~2x on ob/os models (Stoch -10.2->-23.7, RSI -10.1->-21.1) — cs3_35.
+2. Classic MA crossover/slope families ALL negative (ROA -7..-24) — cs3_23, cs3_118.
+3. Lunar + seasonal + solar/cycle models negative or noise — cs3_43, cs3_49, cs3_120.
+4. Cycle extraction via quadrature-mirror I/Q filtering = only non-trivial technique — cs3_54-55; raw cycle models still negative, short leg weaker — cs3_62.
+5. NN curve-fit collapse: Turning Point Long IS +9316 -> OOS -2327; Reverse Slow %K +192.9 -> -2.9 — cs3_70-76, cs3_120. Strongest overfit evidence in book.
+6. Genetic rules: IS beauty -> OOS bleed (OOS equity down-trend) — cs3_87.
+7. **Genetic = random within noise: Mean ROA% -11.3 vs -11.1** — cs3_121. Genetic optimization adds nothing over coin flips.
+8. Random-entry benchmark: NET -1087..-8591, WIN% 31-39 — cost-adjusted floor — cs3_88-93.
+9. Exit-only optimization (PTLIM/MMSTP/ATRO/COEFF grids) cannot rescue negative-edge entries (ARRR -1.24..-3.81) — cs3_98-99, cs3_103-105.
+10. Per-market OOS decay universal (SP ROA -5.1->-13.1, YX +122->-24) — cs3_106. No symbol escapes.
+
+### Disposition summary
+- Code screenshots: text-layer-covered.
+- Sign-grid/sweep/verifier tables: image-only, dispositions noted per sheet.
+- Real charts: equity curves (IS/OOS splits), S&P-500 candlestick + MACD/RSI/Stoch panels, price line charts, I/Q signal waveforms — all noted.
+- Verification consistency: book's own grand-summary negatives + NN/genetic OOS collapse independently confirm house rules (boosted=0, no-overfit bake bar, external-claims skepticism).
