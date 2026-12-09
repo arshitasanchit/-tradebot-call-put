@@ -19,3 +19,15 @@
 | g7_09 | BDU, JPM, X, AAPL candles | CHART | 4 daily equity charts w/ MAs + volume — trend/signal examples. |
 
 **Pattern so far:** Grimes = pure price-action/MA/oscillator teaching book; figures are annotated candlestick charts + schematic diagrams. Ticker/market-labeled examples. Equity/test tables rare so far. |
+| g7_10 | US bonds, @ES, diagram, GBPUSD candles | CHART | 30y bonds (114-126), E-mini S&P (1200-1360), GBPUSD (1.58-1.68) w/ volume + MAs; breakout/failed-breakout schematic. |
+| g7_11 | 4x annotated line | DIAGRAM | Peak/trough labels A-B-C — pullback structure teaching. |
+| g7_12 | trend-change diagram + Ford daily + 2 diagrams | DIAGRAM+CHART | 'Trend change?' quiz schematic; Ford daily (10-18) buy-signal arrows; A/B measured-move diagram; retracement arrows diagram. |
+| g7_13 | line + XLF daily x2 + SNX weekly | CHART | XLF financials (5-20) w/ equity-curve-style overlay + A-E labels; SNX weekly (850-1350) trend line + A-C. |
+| g7_14 | Silver, ES intraday, Coffee, IWM | CHART | Silver (20k-45k) uptrend+channel; ES 5-min (1300-1360); Coffee downtrend line (190-300); IWM (60-74) parallel channel. |
+| g7_15 | candles + diagram + BDU 3-min x2 | CHART | Intraday Baidu 3-min (101.5-105, 109-115) A-B-C labels; trendline A-B diagram; prior range chart (60-200). |
+| g7_16 | BDU 3-min + diagram + NFLX + FCX 5-min | CHART | BDU (77.5-80.5) A-B; 'Potential Support' schematic; NFLX daily (130-240) multi-MA; FCX 5-min (55-57) w/ volume. |
+| g7_17 | NatGas + Upthrust/Spring + AUDJPY + RIM 78-min | CHART | Natural Gas (3.5-5.5) A-B-C; **Upthrust & Spring pattern chart (break below support + recovery) = WYCKOFF**; AUDJPY (74-90); RIM intraday (37-45). |
+| g7_18 | GS 15-min x2 + SPX daily x2 | CHART | GS (158-167, 164-182) A/B/C points; SPX (750-1100) trend lines. |
+| g7_19 | 4x captioned line charts | DIAGRAM | Range-teaching captions: 'Drop below range just expands the range. Support is now lower.' Range-expansion logic. |
+
+**Batch 2 note:** Wyckoff Spring/Upthrust appears (false-breakout reversal family — same parked cell as candle_bible's inside-bar false breakout). |
