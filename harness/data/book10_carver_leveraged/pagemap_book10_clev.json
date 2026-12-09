@@ -1,0 +1,2641 @@
+{
+ "artifact": "pagemap_book10_clev",
+ "book": "BOOK#10 Leveraged Trading: A professional approach to trading FX, stocks on margin, CFDs, spread bets and futures - Robert Carver (2019)",
+ "created": "2026-12-08",
+ "exp": "exp312 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 370,
+ "chapter_map": {
+  "front": "p1-27",
+  "CH1": "p29-61",
+  "CH2": "p62-71",
+  "CH3": "p72-80",
+  "P2-open": "p81-81",
+  "CH4": "p82-100",
+  "CH5": "p101-155",
+  "CH6": "p156-200",
+  "P3-open": "p201-201",
+  "CH7": "p202-231",
+  "CH8": "p232-262",
+  "P4-open": "p263-263",
+  "CH9": "p264-280",
+  "CH10": "p281-312",
+  "CH11": "p313-325",
+  "epilogue": "p326-327",
+  "glossary": "p328-335",
+  "appendixA": "p336-340",
+  "appendixB": "p341-357",
+  "appendixC": "p358-366",
+  "back": "p367-370"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front/part-divider/reviews/preface: About this eBook If you are viewing this ebook as an online preview then please bear in mind the lay",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front/part-divider/reviews/preface: OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front/part-divider/reviews/preface: LEVERAGED TRADING A professional approach to trading FX, stocks on margin, CFDs, spread bets and fut",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front/part-divider/reviews/preface: OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front/part-divider/reviews/preface: Contents About the Author Preface Who should read this book? How does this book differ from my first",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front/part-divider/reviews/preface: Why you should use a trading system Common arguments against using trading systems What makes a good",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front/part-divider/reviews/preface: The theory of diversification Trading the Starter System adapted for multiple instruments Chapter Ei",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front/part-divider/reviews/preface: Appendix A: Useful Information Further reading Useful websites Appendix B: Costs Transaction costs H",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "Front/part-divider/reviews/preface: OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 11,
+   "kya": "Front/part-divider/reviews/preface: Reviews of Systematic Trading by Robert Carver “A remarkable look inside systematic trading never se",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "Front/part-divider/reviews/preface: Reviews of Smart Portfolios by Robert Carver “I’ve been a fan of Robert Carver’s work for quite a wh",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 13,
+   "kya": "Front/part-divider/reviews/preface: “When you combine ignorance and leverage, you get some pretty interesting results.” Warren Buffett, ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "Front/part-divider/reviews/preface: About the Author Robert Carver is an independent trader, investor and writer. He spent over a decade",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "PREFACE: leverage defined - use borrowed capital expecting profits > cost.",
+   "seekh": "Leverage is the book's central subject and central danger.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 16,
+   "kya": "Front/part-divider/reviews/preface: exclusively with systems. Now I trade my own money using purely systematic methods. Trading systems ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "Product inventory: futures, CFDs, spread betting, margin stocks, spot FX.",
+   "seekh": "Product taxonomy for leveraged trading.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 18,
+   "kya": "Systematic Trading systems need at least 100k; the Starter System needs far less.",
+   "seekh": "Capital-tiering: Starter System = retail entry point.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 19,
+   "kya": "Front/part-divider/reviews/preface: You are interested in combining your own trading intuition with a trading system: Semi-Automatic Tra",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 20,
+   "kya": "Front/part-divider/reviews/preface: 2 A hedge fund is a type of investment fund where leverage is usually used. 3 A stop loss closes you",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 21,
+   "kya": "Front/part-divider/reviews/preface: Introduction Anyone who is contemplating risking some, or all, of their bank balance in trading need",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 22,
+   "kya": "All quoted research is on amateur traders, not professionals.",
+   "seekh": "KEY: evidence base caveat - amateur loss statistics.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 23,
+   "kya": "Front/part-divider/reviews/preface: Whether you’re new to trading in the financial markets, or you consider yourself an expert, it’s imp",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 24,
+   "kya": "Front/part-divider/reviews/preface: being a client. According to an old story, a naive client visiting New York and admiring the boats o",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 25,
+   "kya": "Easy access to huge leverage is superficially attractive but dangerous for amateurs.",
+   "seekh": "KEY: leverage access = the retail trap.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 26,
+   "kya": "Front/part-divider/reviews/preface: on eBay for a fraction of its face value. Truly successful traders usually keep very low profiles. I",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 27,
+   "kya": "A trader pessimistic about likely performance will limit trading and avoid excess leverage.",
+   "seekh": "Calibrated pessimism = protective behaviour.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 28,
+   "kya": "Part One: Fundamentals OceanofPDF.com",
+   "seekh": "Part One: Fundamentals OceanofPDF.com",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 29,
+   "kya": "CHAPTER ONE opens: types of leveraged trading products.",
+   "seekh": "Product fundamentals begin.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 30,
+   "kya": "But most people don’t buy houses outright, as only the very wealthy have that kind of spare cash. Instead, I w",
+   "seekh": "But most people don’t buy houses outright, as only the very wealthy have that kind of spare cash. Instead, I w",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 31,
+   "kya": "from the price increase: 10%. With a mortgage, after the house increases in value by 10% I still make $50,000,",
+   "seekh": "from the price increase: 10%. With a mortgage, after the house increases in value by 10% I still make $50,000,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 32,
+   "kya": "Who decides how much leverage you can use when you buy a house? The bank will set a maximum level, but you as ",
+   "seekh": "Who decides how much leverage you can use when you buy a house? The bank will set a maximum level, but you as",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 33,
+   "kya": "allowable leverage factor of 5. Your opening ‘housing account’ will look like this: House value: $500,000 Loan",
+   "seekh": "allowable leverage factor of 5. Your opening ‘housing account’ will look like this: House value: $500,000 Loan",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 34,
+   "kya": "House value: $495,000 − $20,000 = $475,000 Loan: $400,000 − $20,000 = $380,000 Equity = House value − Loan = $",
+   "seekh": "House value: $495,000 − $20,000 = $475,000 Loan: $400,000 − $20,000 = $380,000 Equity = House value − Loan = $",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 35,
+   "kya": "So far, we have expected house prices to go up. What if we thought house prices were going to fall, rather tha",
+   "seekh": "So far, we have expected house prices to go up. What if we thought house prices were going to fall, rather tha",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 36,
+   "kya": "Example: Theoretical House Short Sale on margin I begin with $100,000 in cash. Just like with a mortgage the c",
+   "seekh": "Example: Theoretical House Short Sale on margin I begin with $100,000 in cash. Just like with a mortgage the c",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 37,
+   "kya": "2. Derivative products can be dated or undated. 3. Products can be traded on exchange or over the counter (OTC",
+   "seekh": "2. Derivative products can be dated or undated. 3. Products can be traded on exchange or over the counter (OTC",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "was currently January 2020, then the expiry date of the trade would be January 2021. You also receive any posi",
+   "seekh": "was currently January 2020, then the expiry date of the trade would be January 2021. You also receive any posi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 39,
+   "kya": "Over the counter (OTC) trading is done outside of exchanges, over electronic links between large banks and bro",
+   "seekh": "Over the counter (OTC) trading is done outside of exchanges, over electronic links between large banks and bro",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 40,
+   "kya": "relative to a reference rate like the London Interbank Offered Rate (LIBOR), with an additional funding spread",
+   "seekh": "relative to a reference rate like the London Interbank Offered Rate (LIBOR), with an additional funding spread",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "Funding spread example: interest paid on borrowed position each month.",
+   "seekh": "Financing cost mechanics.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 42,
+   "kya": "Margin accounts are relatively common in the US, but harder to find in the UK. Margin buying is a physical tra",
+   "seekh": "Margin accounts are relatively common in the US, but harder to find in the UK. Margin buying is a physical tra",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 43,
+   "kya": "Short sellers earn interest on proceeds - at least in theory; many brokers do not pay.",
+   "seekh": "Short rebate is broker-dependent.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 44,
+   "kya": "Here is a tangible example of a short sale. We want to bet on Citigroup stock falling in price, and we want to",
+   "seekh": "Here is a tangible example of a short sale. We want to bet on Citigroup stock falling in price, and we want to",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 45,
+   "kya": "commodities. You can buy them with leverage, or sell them short. This opens up trading in many different kinds",
+   "seekh": "commodities. You can buy them with leverage, or sell them short. This opens up trading in many different kinds",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 46,
+   "kya": "deposit we can borrow 9 times that amount, £675. That gives us a total of £750 to trade with. My broker curren",
+   "seekh": "deposit we can borrow 9 times that amount, £675. That gives us a total of £750 to trade with. My broker curren",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 47,
+   "kya": "FX moved ~6% but leveraged return was 65.3%.",
+   "seekh": "Leverage amplification example.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 48,
+   "kya": "We start with £1,000 We bet £10,000 on GBPUSD falling The CFD provider is making a spread of 1.3332 to 1.3334 ",
+   "seekh": "We start with £1,000 We bet £10,000 on GBPUSD falling The CFD provider is making a spread of 1.3332 to 1.3334",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 49,
+   "kya": "The date when the size of the dividend payment is announced. The ex-dividend date. If you buy the stock on or ",
+   "seekh": "The date when the size of the dividend payment is announced. The ex-dividend date. If you buy the stock on or",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 50,
+   "kya": "Trading vs gambling distinction examined.",
+   "seekh": "Trading with rules != gambling.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 51,
+   "kya": "Most traders must worry about tax.",
+   "seekh": "Tax is a real cost line.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 52,
+   "kya": "Betting on share prices in this way is known as spread betting. The name comes from the trading spread quoted ",
+   "seekh": "Betting on share prices in this way is known as spread betting. The name comes from the trading spread quoted",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "£813.67, or around 61% on our original investment. We can also spread bet on share prices. As with CFDs, if yo",
+   "seekh": "£813.67, or around 61% on our original investment. We can also spread bet on share prices. As with CFDs, if yo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 54,
+   "kya": "Some futures, like crude oil, have actively traded expiries stretching years into the future. Others, like the",
+   "seekh": "Some futures, like crude oil, have actively traded expiries stretching years into the future. Others, like the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 55,
+   "kya": "Neither buyer or seller has to worry about the financing spread which would reduce the positive carry earned o",
+   "seekh": "Neither buyer or seller has to worry about the financing spread which would reduce the positive carry earned o",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 56,
+   "kya": "Margin calls exist with futures; deposit sized to survive drawdowns.",
+   "seekh": "Margin call mechanics.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 57,
+   "kya": "imminent, you can close your trade and open the same trade in the next expiry date. As with futures, this is k",
+   "seekh": "imminent, you can close your trade and open the same trade in the next expiry date. As with futures, this is k",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 58,
+   "kya": "Futures based spread bet Derivative Dated OTC Futures based CFD Derivative Dated OTC * Includes short selling ",
+   "seekh": "Futures based spread bet Derivative Dated OTC Futures based CFD Derivative Dated OTC * Includes short selling",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 59,
+   "kya": "Quarterly spread-bet / CFD ✓ ✓ Spread-bet on future ✓ ✓ ✓ Futures ✓ ✓ ✓ Table 1b: Leveraged products and under",
+   "seekh": "Quarterly spread-bet / CFD ✓ ✓ Spread-bet on future ✓ ✓ ✓ Futures ✓ ✓ ✓ Table 1b: Leveraged products and under",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 60,
+   "kya": "indices owners to interest payments. Like shares they can form part of an index. Futures on government bonds a",
+   "seekh": "indices owners to interest payments. Like shares they can form part of an index. Futures on government bonds a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 61,
+   "kya": "Going long GBPUSD at 1.3333 = going short USDGBP at 0.75.",
+   "seekh": "FX pair duality math.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 62,
+   "kya": "M Chapter Two Getting Ready to Start Trading Y FIRST JOB IN THE financial world was rather mundane. I worked p",
+   "seekh": "M Chapter Two Getting Ready to Start Trading Y FIRST JOB IN THE financial world was rather mundane. I worked p",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 63,
+   "kya": "Trading-desk theatre: multiple monitors with dazzling coloured lines.",
+   "seekh": "Complexity theatre is not edge.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 64,
+   "kya": "Even the more complex systems can be deployed with free data and a spreadsheet.",
+   "seekh": "KEY: simplicity doctrine - no exotic tooling needed.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 65,
+   "kya": "The allowable maximum leverage also varies from product to product, but, as you will discover later in the boo",
+   "seekh": "The allowable maximum leverage also varies from product to product, but, as you will discover later in the boo",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 66,
+   "kya": "Broker safety: capital backing and implicit/explicit government guarantee.",
+   "seekh": "Counterparty due-diligence checklist.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 67,
+   "kya": "through (also known as ‘pass through’) your broker will usually pass your order straight through to the exchan",
+   "seekh": "through (also known as ‘pass through’) your broker will usually pass your order straight through to the exchan",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "Missed stop loss: the stop is an instruction, fills can slip through gaps.",
+   "seekh": "Stop-loss execution risk.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 69,
+   "kya": "this product. If you want to trade inside a tax-free wrapper (UK ISA or SIPP, US IRA or 401K), then again you ",
+   "seekh": "this product. If you want to trade inside a tax-free wrapper (UK ISA or SIPP, US IRA or 401K), then again you",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 70,
+   "kya": "MF Global bankruptcy 2011 - broker failure is real, funds were trapped.",
+   "seekh": "KEY: real broker-bankruptcy case.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 71,
+   "kya": "How much money do you need for the Starter System?",
+   "seekh": "Minimum capital question answered concretely.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 72,
+   "kya": "I Chapter Three Introduction to Trading Systems N 2012, I WAS WORKING at AHL, a large systematic hedge fund. M",
+   "seekh": "I Chapter Three Introduction to Trading Systems N 2012, I WAS WORKING at AHL, a large systematic hedge fund. M",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 73,
+   "kya": "Trading systems have two jobs: open/close decisions and position sizing.",
+   "seekh": "System = entry rule + sizing rule.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 74,
+   "kya": "slew of good news stocks can experience some weakness, as they have been sold by humans taking a quick profit.",
+   "seekh": "slew of good news stocks can experience some weakness, as they have been sold by humans taking a quick profit.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 75,
+   "kya": "Beginners should delegate decisions to systematic trading rules.",
+   "seekh": "Discretion ban for novices.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 76,
+   "kya": "Following rules rigorously avoids human failings: too much risk, too much trading.",
+   "seekh": "KEY: rigour beats intuition.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 77,
+   "kya": "Trading should be fun. All these rules are so boring. If your motivation for trading is purely to have fun, th",
+   "seekh": "Trading should be fun. All these rules are so boring. If your motivation for trading is purely to have fun, th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 78,
+   "kya": "Trade daily for $500/week or hourly for $4,000? Faster trading has costs.",
+   "seekh": "KEY: trading faster is not free money - speed/cost trade.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 79,
+   "kya": "systems in this book can be traded with data that is available for free from many websites, and a simple sprea",
+   "seekh": "systems in this book can be traded with data that is available for free from many websites, and a simple sprea",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 80,
+   "kya": "29 Had I acted upon the information then it probably would not have been ‘insider trading’ – a criminal activi",
+   "seekh": "29 Had I acted upon the information then it probably would not have been ‘insider trading’ – a criminal activi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 81,
+   "kya": "Front/part-divider/reviews/preface: Part Two: Starting to Trade OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 82,
+   "kya": "W Chapter Four Concepts Trading has its own jargon. HEN I FIRST STARTED TRADING professionally, I was working ",
+   "seekh": "W Chapter Four Concepts Trading has its own jargon. HEN I FIRST STARTED TRADING professionally, I was working",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 83,
+   "kya": "Stop loss: designed to limit losses, sized by position sizing rule.",
+   "seekh": "Stop-loss role definition.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 84,
+   "kya": "Daily profits are small relative to risk, even for exceptional traders.",
+   "seekh": "Expectation calibration: edge is small.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 85,
+   "kya": "HEALTH WARNING: market returns are badly behaved, do not fit neat statistical assumptions.",
+   "seekh": "KEY: distributional fragility of all backtest math.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 86,
+   "kya": "of 1 GBP = 1.33 USD. Our exposure is $10,000. Futures A futures contract is equivalent to a specific number of",
+   "seekh": "of 1 GBP = 1.33 USD. Our exposure is $10,000. Futures A futures contract is equivalent to a specific number of",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 87,
+   "kya": "(UK only) that it’s often possible to bet in your home currency even on foreign instruments. So, a UK investor",
+   "seekh": "(UK only) that it’s often possible to bet in your home currency even on foreign instruments. So, a UK investor",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 88,
+   "kya": "(8% × $2,000) – (2% × $1,000) = $140 per year As a proportion of my original $1,000, I will receive 14% annual",
+   "seekh": "(8% × $2,000) – (2% × $1,000) = $140 per year As a proportion of my original $1,000, I will receive 14% annual",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 89,
+   "kya": "This is the same as before. Let’s unpick this calculation in more detail: With leverage factor L, we will earn",
+   "seekh": "This is the same as before. Let’s unpick this calculation in more detail: With leverage factor L, we will earn",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 90,
+   "kya": "Forum quote: 'my daily target is $1,000 per day' - the daily-target fallacy.",
+   "seekh": "Daily targets = overtrading fuel.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 91,
+   "kya": "Most traders assume you should always take more risk if you can - wrong.",
+   "seekh": "Risk target is a choice with survival consequences.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 92,
+   "kya": "Leverage table: -5.65% total return at factor 1 vs -100% at high leverage.",
+   "seekh": "Leverage turns recoverable losses into ruin.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 93,
+   "kya": "Leverage factor = 3 For a leverage factor of 3, we have to borrow another $2,000 to have $3,000 to invest; we ",
+   "seekh": "Leverage factor = 3 For a leverage factor of 3, we have to borrow another $2,000 to have $3,000 to invest",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 94,
+   "kya": "Optimal risk target = (r - b)/s - the SR-derived leverage formula.",
+   "seekh": "Kelly-style optimal sizing formula.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 95,
+   "kya": "The incremental trade size in a margin account is one share. Buying 11 or 12 shares is as economically viable ",
+   "seekh": "The incremental trade size in a margin account is one share. Buying 11 or 12 shares is as economically viable",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 96,
+   "kya": "All costs calculated in risk-adjusted terms: annual proportion of target risk.",
+   "seekh": "Cost unit = fraction of risk target, the book's core cost metric.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 97,
+   "kya": "Holding costs: funding spread, borrowing fees, roll costs.",
+   "seekh": "Cost taxonomy part 1: holding.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 98,
+   "kya": "Holding cost as a proportion of risk is unchanged after applying all that leverage. Transaction costs Transact",
+   "seekh": "Holding cost as a proportion of risk is unchanged after applying all that leverage. Transaction costs Transact",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 99,
+   "kya": "For the simple example our total costs each year would be 0.061 in holding costs, plus 0.025 in transaction co",
+   "seekh": "For the simple example our total costs each year would be 0.061 in holding costs, plus 0.025 in transaction co",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 100,
+   "kya": "The cost of carry is NOT equal to the holding cost.",
+   "seekh": "KEY: carry vs holding-cost distinction.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 101,
+   "kya": "CHAPTER FIVE opens: the Starter System.",
+   "seekh": "The flagship starter strategy.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 102,
+   "kya": "trades. As you read through the rest of the book you will learn how and when to change it, and which parts are",
+   "seekh": "trades. As you read through the rest of the book you will learn how and when to change it, and which parts are",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 103,
+   "kya": "'Forex trading is faster, more risky, but may be more profitable' - extremely poor advice.",
+   "seekh": "Author debunks retail Forex marketing.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 104,
+   "kya": "worth, most Forex markets (like the instrument labeled AUD, which is AUDUSD) fall somewhere in the middle. But",
+   "seekh": "worth, most Forex markets (like the instrument labeled AUD, which is AUDUSD) fall somewhere in the middle. But",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 105,
+   "kya": "average height of my sample. This is also known as my central estimate for the average height in the room. How",
+   "seekh": "average height of my sample. This is also known as my central estimate for the average height in the room. How",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 106,
+   "kya": "Figure 2: statistical uncertainty of Sharpe ratio estimates per instrument.",
+   "seekh": "KEY: SR estimates have wide error bars.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 107,
+   "kya": "In the middle of each vertical box is a horizontal line showing the average Sharpe ratio (SR) for a given inst",
+   "seekh": "In the middle of each vertical box is a horizontal line showing the average Sharpe ratio (SR) for a given inst",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 108,
+   "kya": "The one-third of costs rule: a speed limit on trading.",
+   "seekh": "KEY DOCTRINE: spend max 1/3 of expected return on costs.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 109,
+   "kya": "you can start margin trading with just a few thousand dollars, although many brokers require a minimum account",
+   "seekh": "you can start margin trading with just a few thousand dollars, although many brokers require a minimum account",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 110,
+   "kya": "Why spot FX is often expensive to trade despite accessibility.",
+   "seekh": "Accessible != cheap.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 111,
+   "kya": "The FX broker I used to calculate the costs in this book has funding spreads between 0.25% and 0.5%, making FX",
+   "seekh": "The FX broker I used to calculate the costs in this book has funding spreads between 0.25% and 0.5%, making FX",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "AUDUSD Spot FX 550 0.045 EURGBP Spot FX 800 0.048 JPYUSD Spot FX 450 0.048 GBPUSD Spot FX 450 0.054 EURUSD Spo",
+   "seekh": "AUDUSD Spot FX 550 0.045 EURGBP Spot FX 800 0.048 JPYUSD Spot FX 450 0.048 GBPUSD Spot FX 450 0.054 EURUSD Spo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 113,
+   "kya": "JPYUSD Spot FX 550 0.048 GBPUSD Spot FX 600 0.054 EURUSD Spot FX 550 0.058 European Volatility index, Future 5",
+   "seekh": "JPYUSD Spot FX 550 0.048 GBPUSD Spot FX 600 0.054 EURUSD Spot FX 550 0.058 European Volatility index, Future 5",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 114,
+   "kya": "products, all trading the same underlying instrument: gold. I’ve also broken out the holding cost on the botto",
+   "seekh": "products, all trading the same underlying instrument: gold. I’ve also broken out the holding cost on the botto",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 115,
+   "kya": "Starter System expected to trade only ~5.4 times per year.",
+   "seekh": "Ultra-low turnover by design.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 116,
+   "kya": "All the cost figures I’ve shown here ignore the impact of taxes. Tax treatment in the US is fairly similar acr",
+   "seekh": "All the cost figures I’ve shown here ignore the impact of taxes. Tax treatment in the US is fairly similar acr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 117,
+   "kya": "chapter). So, a gold futures trader with £339,327 in capital can expect to make 4.9% – 0.07% = 4.83% a year af",
+   "seekh": "chapter). So, a gold futures trader with £339,327 in capital can expect to make 4.9% – 0.07% = 4.83% a year af",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 118,
+   "kya": "will discover in the rest of the chapter. Still, it’s important to have a decent opening rule. What makes a go",
+   "seekh": "will discover in the rest of the chapter. Still, it’s important to have a decent opening rule. What makes a go",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 119,
+   "kya": "The opening rule is simple and objective; used by many professionals.",
+   "seekh": "Rule-selection criteria: simple, objective, professionally validated.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 120,
+   "kya": "How do we choose the right pair of crossover lengths?",
+   "seekh": "MA-pair selection framework.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 121,
+   "kya": "The rules go from relatively fast (lower values of f and s (on the left-hand side)) to relatively slow (higher",
+   "seekh": "The rules go from relatively fast (lower values of f and s (on the left-hand side)) to relatively slow (higher",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 122,
+   "kya": "Faster crossovers are more expensive - cost depends on the product.",
+   "seekh": "Cost-per-speed varies by instrument.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 123,
+   "kya": "Trading costs Average trades per year 1/3 of Pre-cost Sharpe ratio Gold quarterly spread-bet AUDUSD spot FX S&",
+   "seekh": "Trading costs Average trades per year 1/3 of Pre-cost Sharpe ratio Gold quarterly spread-bet AUDUSD spot FX S&",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 124,
+   "kya": "Faster crossovers avoided: prohibitively expensive for most products.",
+   "seekh": "KEY: speed limit applied to rule selection.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 125,
+   "kya": "Step one: determine the required notional exposure in your home currency for your chosen instrument. For examp",
+   "seekh": "Step one: determine the required notional exposure in your home currency for your chosen instrument. For examp",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 126,
+   "kya": "This is a leverage factor60 of £7,500 ÷ £10,000 = 0.75. Because this particular instrument has a higher risk t",
+   "seekh": "This is a leverage factor60 of £7,500 ÷ £10,000 = 0.75. Because this particular instrument has a higher risk t",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 127,
+   "kya": "Leverage is more generous in derivative markets. To trade the S&P 500 as a spread bet requires 5% margin with ",
+   "seekh": "Leverage is more generous in derivative markets. To trade the S&P 500 as a spread bet requires 5% margin with",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 128,
+   "kya": "Prudent leverage factor = Maximum bearable loss / worst possible instrument loss.",
+   "seekh": "KEY: leverage formula anchored to worst-case loss.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 129,
+   "kya": "12% 14% 1.6% * * * 24% 26% 10% 0.07% * * 48% 37% 26% 5.3% 0.07% * 96% 43% 37% 21% 5.3% 0.07% 192% 46% 43% 34% ",
+   "seekh": "12% 14% 1.6% * * * 24% 26% 10% 0.07% * * 48% 37% 26% 5.3% 0.07% * 96% 43% 37% 21% 5.3% 0.07% 192% 46% 43% 34%",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 130,
+   "kya": "12% 28% 18% 5.8% 0.02% * 24% 33% 26% 15% 1.3% 0.06% 48% 37% 33% 26% 11% 4.1% 96% 39% 37% 33% 23% 16% 192% 40% ",
+   "seekh": "12% 28% 18% 5.8% 0.02% * 24% 33% 26% 15% 1.3% 0.06% 48% 37% 33% 26% 11% 4.1% 96% 39% 37% 33% 23% 16% 192% 40%",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 131,
+   "kya": "24% risk could be far too high; back-tested returns cannot precisely forecast the future.",
+   "seekh": "Backtest humility in risk targeting.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 132,
+   "kya": "The LOWEST and most conservative risk target from the list is the one to use.",
+   "seekh": "Same min-constraint rule as Advanced book.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 133,
+   "kya": "and achieve a higher return. But this would be dangerous. You would need much higher performance expectations ",
+   "seekh": "and achieve a higher return. But this would be dangerous. You would need much higher performance expectations",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 134,
+   "kya": "(Exposure home currency × FX Rate) ÷ (Multiplier × price) = (2,000,000 × 1.33) ÷ (50 × 2,700) = 19.7 Of course",
+   "seekh": "(Exposure home currency × FX Rate) ÷ (Multiplier × price) = (2,000,000 × 1.33) ÷ (50 × 2,700) = 19.7 Of course",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 135,
+   "kya": "S&P 500 priced at 2,700 with an exchange rate of 1.333 GBP per USD we bet the following number of dollars per ",
+   "seekh": "S&P 500 priced at 2,700 with an exchange rate of 1.333 GBP per USD we bet the following number of dollars per",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 136,
+   "kya": "Notional exposure = (target risk % × capital) ÷ instrument risk % Substituting in the minimum notional exposur",
+   "seekh": "Notional exposure = (target risk % × capital) ÷ instrument risk % Substituting in the minimum notional exposur",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 137,
+   "kya": "leverage factor that is well below the maximum (12.5, much less than 20). Even better, I would only need one-t",
+   "seekh": "leverage factor that is well below the maximum (12.5, much less than 20). Even better, I would only need one-t",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 138,
+   "kya": "of contracts you hold for a given date by the price and the futures multiplier. Corn futures currently have a ",
+   "seekh": "of contracts you hold for a given date by the price and the futures multiplier. Corn futures currently have a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 139,
+   "kya": "smaller traders who start with only just enough capital. Suppose you started trading US Eurodollar futures wit",
+   "seekh": "smaller traders who start with only just enough capital. Suppose you started trading US Eurodollar futures wit",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 140,
+   "kya": "Instrument choice should not be personal whims; same discipline as system rules.",
+   "seekh": "Instrument selection discipline.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 141,
+   "kya": "Stop loss story: catching a profitable trend, staying in during the trade.",
+   "seekh": "Stop-loss framing.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 142,
+   "kya": "account). 2. The size of their position (larger positions need tighter stops, because smaller movements in pri",
+   "seekh": "account). 2. The size of their position (larger positions need tighter stops, because smaller movements in pri",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 143,
+   "kya": "will automatically calculate smaller positions when risk is higher, so you do not need to worry about the risk",
+   "seekh": "will automatically calculate smaller positions when risk is higher, so you do not need to worry about the risk",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 144,
+   "kya": "12. For the Starter System, which uses the MAC 16,64 crossover pair, the table implies we should use a stop lo",
+   "seekh": "12. For the Starter System, which uses the MAC 16,64 crossover pair, the table implies we should use a stop lo",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 145,
+   "kya": "All values calculated from back-testing different MAV opening rules and stop loss fractions over the instrumen",
+   "seekh": "All values calculated from back-testing different MAV opening rules and stop loss fractions over the instrumen",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 146,
+   "kya": "Formula 24: Stop loss level Stop loss level (when long) = Highest price since trade opened – stop loss gap Sto",
+   "seekh": "Formula 24: Stop loss level Stop loss level (when long) = Highest price since trade opened – stop loss gap Sto",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 147,
+   "kya": "However, in the Starter System we put on a position of a given size to target a certain level of risk, and the",
+   "seekh": "However, in the Starter System we put on a position of a given size to target a certain level of risk, and the",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 148,
+   "kya": "Makes no sense to set an arbitrary constant percentage stop without considering the system.",
+   "seekh": "KEY: stops must be system-consistent, not arbitrary.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 149,
+   "kya": "an automated trading system, then it makes sense to leave stop loss orders with your broker before going on ho",
+   "seekh": "an automated trading system, then it makes sense to leave stop loss orders with your broker before going on ho",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 150,
+   "kya": "I’ve mentioned several times in this book that I’m not a fan of day trading – a type of trading where you have",
+   "seekh": "I’ve mentioned several times in this book that I’m not a fan of day trading – a type of trading where you have",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 151,
+   "kya": "instruments where day trading futures is feasible. Day trading the Nasdaq future would cost around 0.034 annua",
+   "seekh": "instruments where day trading futures is feasible. Day trading the Nasdaq future would cost around 0.034 annua",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 152,
+   "kya": "market volatility. Since instrument risk is estimated based on daily closing prices it will account for both i",
+   "seekh": "market volatility. Since instrument risk is estimated based on daily closing prices it will account for both i",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 153,
+   "kya": "Extremely sceptical that discretionary trade selection can beat the rule success rate.",
+   "seekh": "Discretion overlay scepticism.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 154,
+   "kya": "fast moving average length goes up in multiples of 2: f=2,4,8,16 and so on. Crossovers which use the missing i",
+   "seekh": "fast moving average length goes up in multiples of 2: f=2,4,8,16 and so on. Crossovers which use the missing i",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 155,
+   "kya": "then offer to buy any experienced OTC trader a few drinks. By the end of the evening you will have heard count",
+   "seekh": "then offer to buy any experienced OTC trader a few drinks. By the end of the evening you will have heard count",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 156,
+   "kya": "T Chapter Six Trading the Starter System HE PREVIOUS CHAPTER DISCUSSED THE design of the Starter System. In th",
+   "seekh": "T Chapter Six Trading the Starter System HE PREVIOUS CHAPTER DISCUSSED THE design of the Starter System. In th",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 157,
+   "kya": "NEVER trade with borrowed money; only capital you can afford to lose.",
+   "seekh": "Capital-preservation commandment.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 158,
+   "kya": "Choose instrument and product to trade First you need to choose your instrument and product. As I explained in",
+   "seekh": "Choose instrument and product to trade First you need to choose your instrument and product. As I explained in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 159,
+   "kya": "Gold futures spread bet £1,200 Corn future $40,000 Euro Stoxx 50, CFD on future $13,000 AUDUSD spot FX £1,100 ",
+   "seekh": "Gold futures spread bet £1,200 Corn future $40,000 Euro Stoxx 50, CFD on future $13,000 AUDUSD spot FX £1,100",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 160,
+   "kya": "Spread bet (per point) Currency contract is priced in Point size (fraction of a price unit that we bet on) Min",
+   "seekh": "Spread bet (per point) Currency contract is priced in Point size (fraction of a price unit that we bet on) Min",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 161,
+   "kya": "* The minimum is actually one share, but the costs are prohibitive unless at least ten shares are traded. Task",
+   "seekh": "* The minimum is actually one share, but the costs are prohibitive unless at least ten shares are traded. Task",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 162,
+   "kya": "that it’s May 2020, the current dated bet expires in mid-June 2020, and we’ve been trading the current incarna",
+   "seekh": "that it’s May 2020, the current dated bet expires in mid-June 2020, and we’ve been trading the current incarna",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 163,
+   "kya": "exactly the same as the June 2020 price on the switch date, and there would be no spurious price change. You c",
+   "seekh": "exactly the same as the June 2020 price on the switch date, and there would be no spurious price change. You c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 164,
+   "kya": "Figure 7: Back-adjusted price of Corn as of June 2018 Figure 8: Back-adjusted price of gold as of June 2018",
+   "seekh": "Figure 7: Back-adjusted price of Corn as of June 2018 Figure 8: Back-adjusted price of gold as of June 2018",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 165,
+   "kya": "Figure 9: Price of S&P 500 as of June 2018 – not back-adjusted as we are using an undated product Table 15: Pr",
+   "seekh": "Figure 9: Price of S&P 500 as of June 2018 – not back-adjusted as we are using an undated product Table 15: Pr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 166,
+   "kya": "Futures spread bet Gold 1,268 Future Corn 379 CFD on future (per contract) Euro Stoxx 50 3,391 Spot FX AUDUSD ",
+   "seekh": "Futures spread bet Gold 1,268 Future Corn 379 CFD on future (per contract) Euro Stoxx 50 3,391 Spot FX AUDUSD",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 167,
+   "kya": "The annual standard deviation will be about 1% ×16 = 16% per year. Table 16: Volatility for example instrument",
+   "seekh": "The annual standard deviation will be about 1% ×16 = 16% per year. Table 16: Volatility for example instrument",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 168,
+   "kya": "If the 16-day MA is higher than the 64-day go long; lower go short.",
+   "seekh": "The Starter System's actual rule.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 169,
+   "kya": "Figure 11: Euro Stoxx 50 Figure 12: Corn (futures prices)",
+   "seekh": "Figure 11: Euro Stoxx 50 Figure 12: Corn (futures prices)",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 170,
+   "kya": "Figure 13: Gold Figure 14: S&P 500 ETF price",
+   "seekh": "Figure 13: Gold Figure 14: S&P 500 ETF price",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 171,
+   "kya": "Note: Figures 10 to 14 show that when I wrote this chapter in late June 2018 the opening rule was long S&P 500",
+   "seekh": "Note: Figures 10 to 14 show that when I wrote this chapter in late June 2018 the opening rule was long S&P 500",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 172,
+   "kya": "Futures spread bet Gold 11.0% £1,200 £1,309 Future Corn 11.9% $40,000 $40,336 CFD on future Euro Stoxx 50 9.6%",
+   "seekh": "Futures spread bet Gold 11.0% £1,200 £1,309 Future Corn 11.9% $40,000 $40,336 CFD on future Euro Stoxx 50 9.6%",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 173,
+   "kya": "Corn: Futures Futures contracts = (Exposure home currency × FX Rate) ÷ (price × contract multiplier) For corn,",
+   "seekh": "Corn: Futures Futures contracts = (Exposure home currency × FX Rate) ÷ (price × contract multiplier) For corn,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 174,
+   "kya": "increment $100) or A$3,000 (smallest increment A$1,000). For my broker I have to round it to short A$2,700. S&",
+   "seekh": "increment $100) or A$3,000 (smallest increment A$1,000). For my broker I have to round it to short A$2,700. S&",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 175,
+   "kya": "Equity index Government bonds FX Metals For these instruments only the nearest contract is usually liquid enou",
+   "seekh": "Equity index Government bonds FX Metals For these instruments only the nearest contract is usually liquid enou",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 176,
+   "kya": "Gold spread bet, based on future: My spread betting broker only offers the next date that the futures expire, ",
+   "seekh": "Gold spread bet, based on future: My spread betting broker only offers the next date that the futures expire,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 177,
+   "kya": "you should adjust it. Increase the stop level slightly if you are long; reduce it slightly if you are short. I",
+   "seekh": "you should adjust it. Increase the stop level slightly if you are long",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 178,
+   "kya": "Some advice on how to place orders and reduce trading costs is given in appendix B. Table 19 shows the trade l",
+   "seekh": "Some advice on how to place orders and reduce trading costs is given in appendix B. Table 19 shows the trade l",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 179,
+   "kya": "be obtained for free, rather than expensive intraday data. In this section, I discuss the daily tasks required",
+   "seekh": "be obtained for free, rather than expensive intraday data. In this section, I discuss the daily tasks required",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 180,
+   "kya": "Traders using DIY stop losses should compare the last closing price88 to their stop loss level. If long, then ",
+   "seekh": "Traders using DIY stop losses should compare the last closing price88 to their stop loss level. If long, then",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 181,
+   "kya": "When trading the Starter System, you should expect to hold positions for a couple of months or so, though some",
+   "seekh": "When trading the Starter System, you should expect to hold positions for a couple of months or so, though some",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 182,
+   "kya": "AUDUSD: Spot FX As an undated trade no rolling is required. S&P 500 ETF: Margin trade As an undated trade no r",
+   "seekh": "AUDUSD: Spot FX As an undated trade no rolling is required. S&P 500 ETF: Margin trade As an undated trade no r",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 183,
+   "kya": "CFD, and spot FX. P&L is profit or loss in price points for closing trades only. Trading diary This section sh",
+   "seekh": "CFD, and spot FX. P&L is profit or loss in price points for closing trades only. Trading diary This section sh",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 184,
+   "kya": "Next, I need to check to see if the opening rule has reversed its position, to see if a new trade is justified",
+   "seekh": "Next, I need to check to see if the opening rule has reversed its position, to see if a new trade is justified",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 185,
+   "kya": "Table 23: Trade log after closing corn and Euro Stoxx positions, and opening new Euro Stoxx trade Trade Date i",
+   "seekh": "Table 23: Trade log after closing corn and Euro Stoxx positions, and opening new Euro Stoxx trade Trade Date i",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 186,
+   "kya": "Euro Stoxx 50 CFD (per point) 19 June Sep 2018 Long €4.12 per point 3,391 0 19 Sep Sep 2018 Close €4.12 per po",
+   "seekh": "Euro Stoxx 50 CFD (per point) 19 June Sep 2018 Long €4.12 per point 3,391 0 19 Sep Sep 2018 Close €4.12 per po",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 187,
+   "kya": "CFD on future (per contract) 20.4% $12,809 $7,534 CFD on future (per point) 20.4% $12,803 $7,531 Instrument ri",
+   "seekh": "CFD on future (per contract) 20.4% $12,809 $7,534 CFD on future (per point) 20.4% $12,803 $7,531 Instrument ri",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 188,
+   "kya": "Instrument risk (A) and initial price (B) as of 10 October. 24 October 2018: hit a stop in S&P 500 The market ",
+   "seekh": "Instrument risk (A) and initial price (B) as of 10 October. 24 October 2018: hit a stop in S&P 500 The market",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 189,
+   "kya": "‘Comm’: commissions. Excludes spread cost, since the price shown reflects the effect of paying the spread. P&L",
+   "seekh": "‘Comm’: commissions. Excludes spread cost, since the price shown reflects the effect of paying the spread. P&L",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 190,
+   "kya": "0.5 × C) S&P 500 Short 18.5% 265 49.03 24.51 289.51 Instrument risk (A) and initial price (B) as of 24 October",
+   "seekh": "0.5 × C) S&P 500 Short 18.5% 265 49.03 24.51 289.51 Instrument risk (A) and initial price (B) as of 24 October",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 191,
+   "kya": "Corn future 19 June Dec 2018 Short 2 contracts 379 $2 26 Sep Dec 2018 Close 2 contracts 362.75 16.25 $2 26 Sep",
+   "seekh": "Corn future 19 June Dec 2018 Short 2 contracts 379 $2 26 Sep Dec 2018 Close 2 contracts 362.75 16.25 $2 26 Sep",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 192,
+   "kya": "This needs to be rounded: go long one contract of corn futures. Table 31: Initial stop loss for 26 October cor",
+   "seekh": "This needs to be rounded: go long one contract of corn futures. Table 31: Initial stop loss for 26 October cor",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 193,
+   "kya": "On gold, I made a total of 39.9+13.2 = 53.1 points. At £1.03 per point, with no commissions or holding costs, ",
+   "seekh": "On gold, I made a total of 39.9+13.2 = 53.1 points. At £1.03 per point, with no commissions or holding costs,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 194,
+   "kya": "Trade date in 2018 Dated expiry Trade Size Price P&L Euro Stoxx 50 CFD (per contract) 19 June Sep 2018 Long 2 ",
+   "seekh": "Trade date in 2018 Dated expiry Trade Size Price P&L Euro Stoxx 50 CFD (per contract) 19 June Sep 2018 Long 2",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 195,
+   "kya": "€2 × 26.5 = €53 = $60 The total loss is –$197 + $60 = $137 AUDUSD Table 35: Final trade log for AUDUSD spot FX",
+   "seekh": "€2 × 26.5 = €53 = $60 The total loss is –$197 + $60 = $137 AUDUSD Table 35: Final trade log for AUDUSD spot FX",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 196,
+   "kya": "S&P 500 Table 36: Final trade log for S&P 500 margin trading Trade date in 2018 Dated expiry Trade Size Price ",
+   "seekh": "S&P 500 Table 36: Final trade log for S&P 500 margin trading Trade date in 2018 Dated expiry Trade Size Price",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 197,
+   "kya": "Gold spread bet £1,200 +£54.69 +4.6% Corn future $40,000 +$1,165 +2.9% Euro Stoxx 50 CFD (per contract) $13,00",
+   "seekh": "Gold spread bet £1,200 +£54.69 +4.6% Corn future $40,000 +$1,165 +2.9% Euro Stoxx 50 CFD (per contract) $13,00",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 198,
+   "kya": "quite as accurate as using your own back-adjusted price series and a spreadsheet to calculate the crossovers. ",
+   "seekh": "quite as accurate as using your own back-adjusted price series and a spreadsheet to calculate the crossovers.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 199,
+   "kya": "Do any opening trades that are required, using pre-calculated position sizes. Do any rolling trades that are r",
+   "seekh": "Do any opening trades that are required, using pre-calculated position sizes. Do any rolling trades that are r",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 200,
+   "kya": "82 There are roughly 251 trading days in a year, depending on where and what you are trading. But as standard ",
+   "seekh": "82 There are roughly 251 trading days in a year, depending on where and what you are trading. But as standard",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 201,
+   "kya": "Front/part-divider/reviews/preface: Part Three: Diversifying OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 202,
+   "kya": "CHAPTER SEVEN opens: adding new markets.",
+   "seekh": "Diversification part begins.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 203,
+   "kya": "previous chapter. By trading a variety of instruments simultaneously you will be in a better position to catch",
+   "seekh": "previous chapter. By trading a variety of instruments simultaneously you will be in a better position to catch",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 204,
+   "kya": "Lower risk is nice, but most traders would prefer higher expected return.",
+   "seekh": "Diversification's real payoff = return per unit risk.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 205,
+   "kya": "15.6% × (9.2% ÷ 12%) = 12% So now we have: Euro Stoxx CFD trading, with a target risk of 15.6% and an expected",
+   "seekh": "15.6% × (9.2% ÷ 12%) = 12% So now we have: Euro Stoxx CFD trading, with a target risk of 15.6% and an expected",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 206,
+   "kya": "Formula 19: r = (SR x s) + b for comparing instrument additions.",
+   "seekh": "Expected-return math for universe expansion.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 207,
+   "kya": "Cynicism is a very desirable quality in any trader.",
+   "seekh": "KEY: scepticism doctrine.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 208,
+   "kya": "Performance expectation when trading two instruments.",
+   "seekh": "Diversification math in practice.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 209,
+   "kya": "Let’s return to the example of trading two CFDs: Euro Stoxx, and US 10- year bond. The respective minima are $",
+   "seekh": "Let’s return to the example of trading two CFDs: Euro Stoxx, and US 10- year bond. The respective minima are $",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 210,
+   "kya": "few minutes to process each additional instrument – especially if you follow the time saving tips from chapter",
+   "seekh": "few minutes to process each additional instrument – especially if you follow the time saving tips from chapter",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 211,
+   "kya": "Asset-class correlation matrix: bonds/STIR 0.4, others ~0.1.",
+   "seekh": "Correlation assumptions for handcrafting.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 212,
+   "kya": "Add instruments from other asset classes until capital or menu runs out.",
+   "seekh": "Universe-building algorithm.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 213,
+   "kya": "Table 39 has my recommended menu of options for CFD traders. Like all menus, there are choices for the well-he",
+   "seekh": "Table 39 has my recommended menu of options for CFD traders. Like all menus, there are choices for the well-he",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 214,
+   "kya": "Table 40: Indicative costs and minimum capital for spread betters Product Asset class Minimum capital £ Minimu",
+   "seekh": "Table 40: Indicative costs and minimum capital for spread betters Product Asset class Minimum capital £ Minimu",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 215,
+   "kya": "Strong preference to avoid volatility (high correlation, cost issues).",
+   "seekh": "Asset-class exclusion reasoning.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 216,
+   "kya": "Minimum capital has been rounded up. Cost calculations using appendix B, and minimum capital calculations usin",
+   "seekh": "Minimum capital has been rounded up. Cost calculations using appendix B, and minimum capital calculations usin",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 217,
+   "kya": "There is a varied and ever-changing number of ETFs available on the market. For this reason, I haven’t include",
+   "seekh": "There is a varied and ever-changing number of ETFs available on the market. For this reason, I haven’t include",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 218,
+   "kya": "Single asset class means lower instrument diversification multiplier.",
+   "seekh": "IDM shrinks without breadth.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 219,
+   "kya": "Base metals: Copper Oil and products: WTI Crude, Brent Crude, Gasoline, Ethanol, Heating oil Natural Gas: US N",
+   "seekh": "Base metals: Copper Oil and products: WTI Crude, Brent Crude, Gasoline, Ethanol, Heating oil Natural Gas: US N",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 220,
+   "kya": "When capital-constrained, remove the last instrument you added.",
+   "seekh": "Universe-shrinking rule.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 221,
+   "kya": "IDM: the factor used to calculate target risk on individual instruments.",
+   "seekh": "IDM definition.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 222,
+   "kya": "Higher IDM values increase leverage.",
+   "seekh": "IDM-leverage link.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 223,
+   "kya": "With two instruments from different asset classes, the IDM from table 43 is 1.2: SRnew = 0.24 × 1.2 = 0.288 Ta",
+   "seekh": "With two instruments from different asset classes, the IDM from table 43 is 1.2: SRnew = 0.24 × 1.2 = 0.288 Ta",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 224,
+   "kya": "In backtests the SR from higher diversification is lower than theoretically expected.",
+   "seekh": "KEY: theoretical diversification benefit overstates reality.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 225,
+   "kya": "Sharpe ratio (SR), theoretical and recommended account level risk targets for a single asset class Number of i",
+   "seekh": "Sharpe ratio (SR), theoretical and recommended account level risk targets for a single asset class Number of i",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 226,
+   "kya": "performance expectations, and (b) applying a diversification multiplier to the risk targets on each individual",
+   "seekh": "performance expectations, and (b) applying a diversification multiplier to the risk targets on each individual",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 227,
+   "kya": "Trading the Starter System adapted for multiple instruments Before you start trading There is a bit more work ",
+   "seekh": "Trading the Starter System adapted for multiple instruments Before you start trading There is a bit more work",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 228,
+   "kya": "Use instrument level target risk to scale positions. Instrument level target risk equals account level risk ta",
+   "seekh": "Use instrument level target risk to scale positions. Instrument level target risk equals account level risk ta",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 229,
+   "kya": "have a lower minimum capital ($4,165). Then, once your total capital is under $9,165, you will have to drop US",
+   "seekh": "have a lower minimum capital ($4,165). Then, once your total capital is under $9,165, you will have to drop US",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 230,
+   "kya": "Frequent capital-threshold crossing causes extra costs from constantly closing/reopening trades.",
+   "seekh": "KEY: universe churn cost - hysteresis needed.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 231,
+   "kya": "happen to get a set of instruments whose returns is slightly worse. But this slight degradation in performance",
+   "seekh": "happen to get a set of instruments whose returns is slightly worse. But this slight degradation in performance",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 232,
+   "kya": "CHAPTER EIGHT opens: adding new trading rules.",
+   "seekh": "Rule diversification part.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 233,
+   "kya": "Traders love complexity because it validates their search effort.",
+   "seekh": "KEY: complexity as ego validation - the psychological trap.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 234,
+   "kya": "If additional rules don't provide higher returns, why bother?",
+   "seekh": "Marginal-rule value question posed.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 235,
+   "kya": "improves it further,112 and so it continues. It’s clear that adding trading rules improves the expected perfor",
+   "seekh": "improves it further,112 and so it continues. It’s clear that adding trading rules improves the expected perfor",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 236,
+   "kya": "More diversification from a few instruments than from the same number of rules.",
+   "seekh": "KEY: instrument breadth > rule breadth.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 237,
+   "kya": "days). I also said that the slower moving average pairs probably trade too infrequently (32 & 128 days, and 64",
+   "seekh": "days). I also said that the slower moving average pairs probably trade too infrequently (32 & 128 days, and 64",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 238,
+   "kya": "Breakout formula: rolling max/min over N days.",
+   "seekh": "Breakout rule definition.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 239,
+   "kya": "I’ve added the rolling minimum, maximum and average values to the price of crude oil in figure 23, using N=320",
+   "seekh": "I’ve added the rolling minimum, maximum and average values to the price of crude oil in figure 23, using N=320",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 240,
+   "kya": "Selecting the right N for breakouts involves the same cost tradeoffs.",
+   "seekh": "Breakout speed/cost tradeoff.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 241,
+   "kya": "Trading costs Average Trades per year 1/3 of Pre-cost Sharpe ratio Gold Quarterly spread-bet S&P 500 Margin tr",
+   "seekh": "Trading costs Average Trades per year 1/3 of Pre-cost Sharpe ratio Gold Quarterly spread-bet S&P 500 Margin tr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 242,
+   "kya": "Carry: the return you expect if asset prices remain static.",
+   "seekh": "Carry definition.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 243,
+   "kya": "Dividend yield, % The expected dividend yield per year during the holding period, or for simplicity the histor",
+   "seekh": "Dividend yield, % The expected dividend yield per year during the holding period, or for simplicity the histor",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 244,
+   "kya": "We would go long S&P 500 because the carry return is (just) positive. Equities: undated contracts for differen",
+   "seekh": "We would go long S&P 500 because the carry return is (just) positive. Equities: undated contracts for differen",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 245,
+   "kya": "This is negative, so we’d have a short position in AUDUSD. Derivatives: Futures, and CFD or spread bet based o",
+   "seekh": "This is negative, so we’d have a short position in AUDUSD. Derivatives: Futures, and CFD or spread bet based o",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 246,
+   "kya": "The price of December 2018 corn: $379. Nearer contract price The price of the next closest contract: September",
+   "seekh": "The price of December 2018 corn: $379. Nearer contract price The price of the next closest contract: September",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 247,
+   "kya": "be 0.25. Net expected annual return in price units Net expected return over bet period divided by time to matu",
+   "seekh": "be 0.25. Net expected annual return in price units Net expected return over bet period divided by time to matu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 248,
+   "kya": "Next contract price The price of the contract with the next expiry. So if you had June 2020 US Treasury bonds ",
+   "seekh": "Next contract price The price of the contract with the next expiry. So if you had June 2020 US Treasury bonds",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 249,
+   "kya": "Trading costs The trading costs of the carry rule are similar to those of the 16,64 moving average crossover u",
+   "seekh": "Trading costs The trading costs of the carry rule are similar to those of the 16,64 moving average crossover u",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 250,
+   "kya": "Only one recommended solution for rule-position conflicts: trade separately - AVOID combining.",
+   "seekh": "Position-conflict resolution doctrine.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 251,
+   "kya": "rule, 10% for a breakout rule, and 50% for the carry rule. If their respective positions are long, short, and ",
+   "seekh": "rule, 10% for a breakout rule, and 50% for the carry rule. If their respective positions are long, short, and",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 252,
+   "kya": "Risk-target table by number of rules: 3 rules 15%, 4-9 17%, 10+ 17.5%.",
+   "seekh": "Rule-count risk ladder.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 253,
+   "kya": "1 instrument 12% 13% 14% 15% 16% 2 instruments 13% 14% 15% 16% 17% 3 instruments 14% 15% 16% 18% 19% 4 instrum",
+   "seekh": "1 instrument 12% 13% 14% 15% 16% 2 instruments 13% 14% 15% 16% 17% 3 instruments 14% 15% 16% 18% 19% 4 instrum",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 254,
+   "kya": "8 to 14 instruments 15% 16% 17% 18% 19% 15+ instruments 15% 16% 18% 19% 20% Multiply the proportionate increas",
+   "seekh": "8 to 14 instruments 15% 16% 17% 18% 19% 15+ instruments 15% 16% 18% 19% 20% Multiply the proportionate increas",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 255,
+   "kya": "We can safely ignore pre-cost performance and capital requirements in rule selection.",
+   "seekh": "Simplification: cost-adjusted screening only.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 256,
+   "kya": "S&P 500 margin trade: MAC 2,8. MAC 4,16 Breakout From table 48: Euro Stoxx CFD: Breakout 10. Breakout 20. Gold",
+   "seekh": "S&P 500 margin trade: MAC 2,8. MAC 4,16 Breakout From table 48: Euro Stoxx CFD: Breakout 10. Breakout 20. Gold",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 257,
+   "kya": "following is one style (which includes both moving average crossovers, and breakout); whilst carry is another ",
+   "seekh": "following is one style (which includes both moving average crossovers, and breakout)",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 258,
+   "kya": "Moving average 64,256 4.17% 6.25% 6.25% 6.25% 6.25% Breakout 10 4.17% 0% 0% 0% 0% Breakout 20 4.17% 0% 5% 5% 5",
+   "seekh": "Moving average 64,256 4.17% 6.25% 6.25% 6.25% 6.25% Breakout 10 4.17% 0% 0% 0% 0% Breakout 20 4.17% 0% 5% 5% 5",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 259,
+   "kya": "those rules. For example, suppose you are running a system with 25% in the 16,64 moving average crossover (5.4",
+   "seekh": "those rules. For example, suppose you are running a system with 25% in the 16,64 moving average crossover (5.4",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 260,
+   "kya": "1.1 1.4 1.0 1.5 All values calculated from back-testing different MAV opening rules and stop loss fractions ov",
+   "seekh": "1.1 1.4 1.0 1.5 All values calculated from back-testing different MAV opening rules and stop loss fractions ov",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 261,
+   "kya": "If a rule loses money with statistically significant losses, drop it - but with care.",
+   "seekh": "Rule-retirement criterion.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 262,
+   "kya": "Running the system with multiple opening rules The only change when operating the Starter System is to the ope",
+   "seekh": "Running the system with multiple opening rules The only change when operating the Starter System is to the ope",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 263,
+   "kya": "Front/part-divider/reviews/preface: Part Four: Advanced Trading OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 264,
+   "kya": "K Chapter Nine From Discrete to Continuous Trading “You’ve got to know when to hold ‘em. Know when to fold ‘em",
+   "seekh": "K Chapter Nine From Discrete to Continuous Trading “You’ve got to know when to hold ‘em. Know when to fold ‘em",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 265,
+   "kya": "of 6%, on any given trade. We can work this out using formula 25: Capital at risk per trade % = Annualised ris",
+   "seekh": "of 6%, on any given trade. We can work this out using formula 25: Capital at risk per trade % = Annualised ris",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 266,
+   "kya": "months the price drifted downwards, reaching £4.77 on 28 September. Although this was disappointing, I console",
+   "seekh": "months the price drifted downwards, reaching £4.77 on 28 September. Although this was disappointing, I console",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 267,
+   "kya": "Take a weighted average of your rules to determine the combined forecast.",
+   "seekh": "Forecast-weighted combination.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 268,
+   "kya": "Evidence: dropping the stop loss improves Starter System performance by ~13%.",
+   "seekh": "KEY: stop-loss cost quantified - doctrine conflict with CH5 stop.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 269,
+   "kya": "it is automated there is no extra work involved in recalculating the forecasts for each rule. The second part ",
+   "seekh": "it is automated there is no extra work involved in recalculating the forecasts for each rule. The second part",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 270,
+   "kya": "stop loss Comparing the original trade log (table 56) to the new one (table 57), you can see there is an addit",
+   "seekh": "stop loss Comparing the original trade log (table 56) to the new one (table 57), you can see there is an addit",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 271,
+   "kya": "‘Comm’: commissions. Excludes spread cost, since the price shown reflects the effect of paying the spread. P&L",
+   "seekh": "‘Comm’: commissions. Excludes spread cost, since the price shown reflects the effect of paying the spread. P&L",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 272,
+   "kya": "Table 58: Gold trade log with stop loss Date in 2018 Dated expiry Trade Size Price P&L Gold spread bet 19 June",
+   "seekh": "Table 58: Gold trade log with stop loss Date in 2018 Dated expiry Trade Size Price P&L Gold spread bet 19 June",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 273,
+   "kya": "Gold spread bet 19 June Aug 2018 Short £1.03 per point 1,268 26 July Aug 2018 Close £1.03 per point 1,228.1 39",
+   "seekh": "Gold spread bet 19 June Aug 2018 Short £1.03 per point 1,268 26 July Aug 2018 Close £1.03 per point 1,228.1 39",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 274,
+   "kya": "Now let’s look at Euro Stoxx. Euro Stoxx 50 This was a pretty disastrous trade in chapter six; I went long and",
+   "seekh": "Now let’s look at Euro Stoxx. Euro Stoxx 50 This was a pretty disastrous trade in chapter six",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 275,
+   "kya": "The initial long is short lived and gets closed after only a few weeks. Then I go short for a month or so, aga",
+   "seekh": "The initial long is short lived and gets closed after only a few weeks. Then I go short for a month or so, aga",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 276,
+   "kya": "There are no commissions. Excludes spread cost, since the price shown reflects the effect of paying the spread",
+   "seekh": "There are no commissions. Excludes spread cost, since the price shown reflects the effect of paying the spread",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 277,
+   "kya": "S&P 500 Finally, have a look at figure 29 which shows the S&P 500. Originally the stop loss got out of this tr",
+   "seekh": "S&P 500 Finally, have a look at figure 29 which shows the S&P 500. Originally the stop loss got out of this tr",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 278,
+   "kya": "S&P 500 ETF margin trade 19 June N/A Long 19 shares 276 $1 24 Oct N/A Close 19 shares 265 −11 $1 24 Oct N/A Sh",
+   "seekh": "S&P 500 ETF margin trade 19 June N/A Long 19 shares 276 $1 24 Oct N/A Close 19 shares 265 −11 $1 24 Oct N/A Sh",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 279,
+   "kya": "Commissions cost me another $2, but as I was short I also had to pay a borrowing fee of 0.25% a year; this cam",
+   "seekh": "Commissions cost me another $2, but as I was short I also had to pay a borrowing fee of 0.25% a year",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 280,
+   "kya": "trading the actual shares in this account rather than CFDs or spread bets, and actual UK shares are quite expe",
+   "seekh": "trading the actual shares in this account rather than CFDs or spread bets, and actual UK shares are quite expe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 281,
+   "kya": "I Chapter Ten Position Adjustment MAGINE YOU ARE PLAYING TEXAS hold ‘em poker. Do not worry if you are not fam",
+   "seekh": "I Chapter Ten Position Adjustment MAGINE YOU ARE PLAYING TEXAS hold ‘em poker. Do not worry if you are not fam",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 282,
+   "kya": "CHAPTER TEN opens: position adjustment - non-binary trading.",
+   "seekh": "Continuous sizing part.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 283,
+   "kya": "In one situation (Euro Stoxx) we go long two CFD contracts, and in the other (corn) we go short two futures co",
+   "seekh": "In one situation (Euro Stoxx) we go long two CFD contracts, and in the other (corn) we go short two futures co",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 284,
+   "kya": "Non-binary trading only makes sense combined with continuous forecasts.",
+   "seekh": "Framework link between forecasts and sizing.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 285,
+   "kya": "As I write this chapter, interest rates are at these levels: for USD 1.919%, for AUD 1.898%, and for GBP 0.569",
+   "seekh": "As I write this chapter, interest rates are at these levels: for USD 1.919%, for AUD 1.898%, and for GBP 0.569",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 286,
+   "kya": "System. The first box in each set of three shows the rule with a stop loss and binary trading, as used in the ",
+   "seekh": "System. The first box in each set of three shows the rule with a stop loss and binary trading, as used in the",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 287,
+   "kya": "Notional exposure = [(forecast/10) x risk target x capital] / instrument risk %.",
+   "seekh": "The continuous sizing formula.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 288,
+   "kya": "What's wrong with large forecasts - capped at 20x average for reasons.",
+   "seekh": "KEY: forecast capping rationale.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 289,
+   "kya": "Thailand 1997: 11% interest rates vs 6% US produced extreme carry forecasts.",
+   "seekh": "Carry forecast extremes = regime artefacts.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 290,
+   "kya": "forecast is 10 (it is unlikely that the risk-adjusted forecast will have the right scaling, so a second adjust",
+   "seekh": "forecast is 10 (it is unlikely that the risk-adjusted forecast will have the right scaling, so a second adjust",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 291,
+   "kya": "Instrument risk in price units = 3391 × 9.6% = 325.54 for Euro Stoxx Now we need to divide the MAC value (–20 ",
+   "seekh": "Instrument risk in price units = 3391 × 9.6% = 325.54 for Euro Stoxx Now we need to divide the MAC value (–20",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 292,
+   "kya": "Scaling factors for MAC pairs: 8,32 -> 83.84 ... 64,256 -> 25.28.",
+   "seekh": "Per-speed forecast scalars.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 293,
+   "kya": "Table 66: Scaling factors for different breakout look backs Breakout N Scaling factor 10 28.6 20 31.6 40 32.7 ",
+   "seekh": "Table 66: Scaling factors for different breakout look backs Breakout N Scaling factor 10 28.6 20 31.6 40 32.7",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 294,
+   "kya": "chapter six. We also need the scaling factor. After back-testing I would recommend using a scaling factor of 3",
+   "seekh": "chapter six. We also need the scaling factor. After back-testing I would recommend using a scaling factor of 3",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 295,
+   "kya": "For example, suppose your weights are 40% for the moving average 16,64 rule, 10% for a breakout rule, and 50% ",
+   "seekh": "For example, suppose your weights are 40% for the moving average 16,64 rule, 10% for a breakout rule, and 50%",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 296,
+   "kya": "If you lost half your money you'd be down to two contracts - minimum position granularity.",
+   "seekh": "Small-account granularity problem.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 297,
+   "kya": "US 10-year bond CFD on future, $ bet per point Capital $45,000. FX rate is 1.0. Risk target 12% Forecast +10 (",
+   "seekh": "US 10-year bond CFD on future, $ bet per point Capital $45,000. FX rate is 1.0. Risk target 12% Forecast +10 (",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 298,
+   "kya": "Current position nearly three times larger than it should be.",
+   "seekh": "Position-drift example - adjustment necessity.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 299,
+   "kya": "CFD (per contract) exposure = (CFD contracts × price × contract size) ÷ FX Rate CFD (per point) exposure = (be",
+   "seekh": "CFD (per contract) exposure = (CFD contracts × price × contract size) ÷ FX Rate CFD (per point) exposure = (be",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 300,
+   "kya": "Price $119. Value of a point 0.01. Notional exposure: $180,000 which works out to $15 per point (calculated ea",
+   "seekh": "Price $119. Value of a point 0.01. Notional exposure: $180,000 which works out to $15 per point (calculated ea",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 301,
+   "kya": "Since this is less than 10% we would not do any adjusting trade. Now, imagine things get a little more excitin",
+   "seekh": "Since this is less than 10% we would not do any adjusting trade. Now, imagine things get a little more excitin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 302,
+   "kya": "is: $ bet per point = (Ideal exposure home currency × FX Rate × point size) ÷ price = ($160,744 × 1 × 0.01) ÷ ",
+   "seekh": "is: $ bet per point = (Ideal exposure home currency × FX Rate × point size) ÷ price = ($160,744 × 1 × 0.01) ÷",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 303,
+   "kya": "Position management (new rule) Ideal exposure = (forecast ÷ 10) × (target risk % × capital) ÷ instrument risk ",
+   "seekh": "Position management (new rule) Ideal exposure = (forecast ÷ 10) × (target risk % × capital) ÷ instrument risk",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 304,
+   "kya": "AUDUSD 8.7% £1,100 −14.9 Short £2,261 S&P 500 16.0% $7,100 +1.42 Long $765 Instrument risk (A) from table 16. ",
+   "seekh": "AUDUSD 8.7% £1,100 −14.9 Short £2,261 S&P 500 16.0% $7,100 +1.42 Long $765 Instrument risk (A) from table 16.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 305,
+   "kya": "Euro Stoxx: CFD per contract CFD contracts to bet = (Exposure home currency × FX Rate) ÷ (price × contract siz",
+   "seekh": "Euro Stoxx: CFD per contract CFD contracts to bet = (Exposure home currency × FX Rate) ÷ (price × contract siz",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 306,
+   "kya": "Check daily that exposure implied by open positions hasn't deviated from ideal.",
+   "seekh": "Daily position-audit ritual.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 307,
+   "kya": "Gold: Spread bet on future Exposure = (bet per point × price) ÷ (FX Rate × point size) = (£1.88 × 1,267) ÷ (1 ",
+   "seekh": "Gold: Spread bet on future Exposure = (bet per point × price) ÷ (FX Rate × point size) = (£1.88 × 1,267) ÷ (1",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 308,
+   "kya": "Adjust when actual exposure deviates by 10% of average exposure.",
+   "seekh": "Buffered adjustment threshold.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 309,
+   "kya": "No adjusting trade is necessary. Corn Futures Futures contracts = (Exposure home currency × FX Rate) ÷ (price ",
+   "seekh": "No adjusting trade is necessary. Corn Futures Futures contracts = (Exposure home currency × FX Rate) ÷ (price",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 310,
+   "kya": "S&P 500: Margin account Number of shares = Exposure home currency × FX Rate ÷ price For the S&P 500 SPY ETF th",
+   "seekh": "S&P 500: Margin account Number of shares = Exposure home currency × FX Rate ÷ price For the S&P 500 SPY ETF th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 311,
+   "kya": "Keeping a tiny position after the forecast changed sign makes no sense.",
+   "seekh": "Sign-flip handling in continuous sizing.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 312,
+   "kya": "OceanofPDF.com",
+   "seekh": "OceanofPDF.com",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 313,
+   "kya": "CHAPTER ELEVEN opens: what next after the Starter System.",
+   "seekh": "Progression roadmap.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 314,
+   "kya": "0.24 × 1.25 = 0.30. This option is only available if you have sufficient capital to share between multiple ins",
+   "seekh": "0.24 × 1.25 = 0.30. This option is only available if you have sufficient capital to share between multiple ins",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 315,
+   "kya": "Do not commit chapter-three sins: excessive risk, too-fast trading, trusting backtests blindly.",
+   "seekh": "KEY: the three sins recap.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 316,
+   "kya": "Semi-automatic trader: hybrid of person and machine.",
+   "seekh": "Discretion-overlay framework.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 317,
+   "kya": "Which instruments and products to trade If you are making discretionary judgements you may feel you can only t",
+   "seekh": "Which instruments and products to trade If you are making discretionary judgements you may feel you can only t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 318,
+   "kya": "with a systematic opening rule. You may also want to use both subjective and systematic opening rules for the ",
+   "seekh": "with a systematic opening rule. You may also want to use both subjective and systematic opening rules for the",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 319,
+   "kya": "costs is based on spending one-third of your expected returns. This would translate to a lower stop loss fract",
+   "seekh": "costs is based on spending one-third of your expected returns. This would translate to a lower stop loss fract",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 320,
+   "kya": "The SR you can be reasonably confident of achieving given what you've done.",
+   "seekh": "Expectation-shrunk SR concept.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 321,
+   "kya": "Expected Sharpe ratio capped at 1.0 even when theory says higher.",
+   "seekh": "KEY: SR cap = anti-optimism doctrine.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 322,
+   "kya": "With a higher Sharpe ratio you can also afford to spend more on costs. Remember from chapter five that using m",
+   "seekh": "With a higher Sharpe ratio you can also afford to spend more on costs. Remember from chapter five that using m",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 323,
+   "kya": "Values calculated from back-testing different stop loss fractions over the instruments in my data set. Row in ",
+   "seekh": "Values calculated from back-testing different stop loss fractions over the instruments in my data set. Row in",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 324,
+   "kya": "If volatility target and stop loss fraction are too high, they must be reduced.",
+   "seekh": "Parameter sanity ceiling.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 325,
+   "kya": "147 See page 94. 148 For traders with multiple instruments: This calculation is the same, even if you started ",
+   "seekh": "147 See page 94. 148 For traders with multiple instruments: This calculation is the same, even if you started",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 326,
+   "kya": "EPILOGUE: 'A little learning is a dangerous thing' - Pope.",
+   "seekh": "Closing warning on partial knowledge.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 327,
+   "kya": "Front/part-divider/reviews/preface: OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 328,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 329,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 330,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 331,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 332,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 333,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 334,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 335,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 336,
+   "kya": "Appendix divider / OceanofPDF marker.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 337,
+   "kya": "Appendix divider / OceanofPDF marker.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 338,
+   "kya": "Appendix A: Useful Information Further reading Systematic Trading, Robert Carver, 2015, Harriman House My firs",
+   "seekh": "Appendix A: Useful Information Further reading Systematic Trading, Robert Carver, 2015, Harriman House My firs",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 339,
+   "kya": "Links to external websites are accurate at the time of writing, but may break without warning. These links do ",
+   "seekh": "Links to external websites are accurate at the time of writing, but may break without warning. These links do",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 340,
+   "kya": "Appendix divider / OceanofPDF marker.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 341,
+   "kya": "Appendix B: Costs This appendix: explains in detail how to calculate costs, including calculations for the exa",
+   "seekh": "Appendix B: Costs This appendix: explains in detail how to calculate costs, including calculations for the exa",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 342,
+   "kya": "TCccy = C + (S × Xfutures) ÷ 2 TCratio = TCccy ÷ (P × Xfutures) Example: Corn futures. Xfutures = $50, C = $1,",
+   "seekh": "TCccy = C + (S × Xfutures) ÷ 2 TCratio = TCccy ÷ (P × Xfutures) Example: Corn futures. Xfutures = $50, C = $1,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 343,
+   "kya": "TCccy = 0 + (2 × €2) ÷ 2 = €2 TCratio = €2 ÷ (3,391 × €2) = 0.0295% CFD (priced per point) As for spread bets.",
+   "seekh": "TCccy = 0 + (2 × €2) ÷ 2 = €2 TCratio = €2 ÷ (3,391 × €2) = 0.0295% CFD (priced per point) As for spread bets.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 344,
+   "kya": "TCccy = 1 + [(0.01 × 10) ÷ 2] + 0 = 1.05 TCratio = 1.05 ÷ (274 × 10) = 0.0383% Percentage basis Cperc = Percen",
+   "seekh": "TCccy = 1 + [(0.01 × 10) ÷ 2] + 0 = 1.05 TCratio = 1.05 ÷ (274 × 10) = 0.0383% Percentage basis Cperc = Percen",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 345,
+   "kya": "Corn futures, V = 11.9%, TCrisk = 0.0060% ÷ 11.9% = 0.000504 AUDUSD FX, V = 6.84%, TCrisk = 0.006% ÷ 6.84% = 0",
+   "seekh": "Corn futures, V = 11.9%, TCrisk = 0.0060% ÷ 11.9% = 0.000504 AUDUSD FX, V = 6.84%, TCrisk = 0.006% ÷ 6.84% = 0",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 346,
+   "kya": "For short positions: You will pay a stock borrowing charge on the entire position size (B). You may also recei",
+   "seekh": "For short positions: You will pay a stock borrowing charge on the entire position size (B). You may also recei",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 347,
+   "kya": "HCratio = average (0.25%, 0.475%) = 0.3625% Other Undated (Daily funded spread bet, Undated CFD) F = Funding c",
+   "seekh": "HCratio = average (0.25%, 0.475%) = 0.3625% Other Undated (Daily funded spread bet, Undated CFD) F = Funding c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 348,
+   "kya": "Total costs The total expected annual cost for a trading system will be the transaction cost, multiplied by th",
+   "seekh": "Total costs The total expected annual cost for a trading system will be the transaction cost, multiplied by th",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 349,
+   "kya": "Suppose an imaginary instrument has a notional exposure at its minimum position size of $1,000 and we’re tryin",
+   "seekh": "Suppose an imaginary instrument has a notional exposure at its minimum position size of $1,000 and we’re tryin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 350,
+   "kya": "Smarter execution to avoid paying the spread.",
+   "seekh": "Execution alpha introduction.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 351,
+   "kya": "capture the spread I could buy corn cheaper than mid-market, at $374.20 (the market’s bid); and sell it higher",
+   "seekh": "capture the spread I could buy corn cheaper than mid-market, at $374.20 (the market’s bid)",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 352,
+   "kya": "The solution to capture the spread is limit orders inside the quote.",
+   "seekh": "Limit-order execution tactic.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 353,
+   "kya": "reaches the front of the queue some bullish news hits the market, and the price jumps to 60 bid and 80 offered",
+   "seekh": "reaches the front of the queue some bullish news hits the market, and the price jumps to 60 bid and 80 offered",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 354,
+   "kya": "If the order doesn’t fill, and there is an adverse price change so that I am no longer the best bid or offer (",
+   "seekh": "If the order doesn’t fill, and there is an adverse price change so that I am no longer the best bid or offer (",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 355,
+   "kya": "Cost includes holding and transaction costs, as a proportion of annual risk target, using data from actual tra",
+   "seekh": "Cost includes holding and transaction costs, as a proportion of annual risk target, using data from actual tra",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 356,
+   "kya": "I’d make a profit from this fall and, when the price reaches $1,185, I will capture the spread again when I cl",
+   "seekh": "I’d make a profit from this fall and, when the price reaches $1,185, I will capture the spread again when I cl",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 357,
+   "kya": "Appendix divider / OceanofPDF marker.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 358,
+   "kya": "Appendix C: Calculations This final appendix explains how to perform various kinds of key calculations used in",
+   "seekh": "Appendix C: Calculations This final appendix explains how to perform various kinds of key calculations used in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 359,
+   "kya": "Now to decide when we would have switched from one expiry to the next. For the switch from A to B we don’t hav",
+   "seekh": "Now to decide when we would have switched from one expiry to the next. For the switch from A to B we don’t hav",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 360,
+   "kya": "A B B adjusted C Back-adjusted price 2 January 2019 100 3 January 2019 100.2 6 January 2019 100.3 7 January 20",
+   "seekh": "A B B adjusted C Back-adjusted price 2 January 2019 100 3 January 2019 100.2 6 January 2019 100.3 7 January 20",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 361,
+   "kya": "We now create adjusted prices for A: on the expiry date of the 7 January the difference between the back-adjus",
+   "seekh": "We now create adjusted prices for A: on the expiry date of the 7 January the difference between the back-adjus",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 362,
+   "kya": "14 January 2019 100.1 We’d continue this process until we had adjusted the oldest contract in our data history",
+   "seekh": "14 January 2019 100.1 We’d continue this process until we had adjusted the oldest contract in our data history",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 363,
+   "kya": "6 January 2019 101.1 7 January 2019 100.7 8 January 2019 100.4 9 January 2019 99.1 99.2 10 January 2019 99.5 9",
+   "seekh": "6 January 2019 101.1 7 January 2019 100.7 8 January 2019 100.4 9 January 2019 99.1 99.2 10 January 2019 99.5 9",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 364,
+   "kya": "We can now discard the original back-adjusted price series, and on subsequent days add additional prices for c",
+   "seekh": "We can now discard the original back-adjusted price series, and on subsequent days add additional prices for c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 365,
+   "kya": "B16 = AVERAGE(A1:A16), B17 = AVERAGE(A2:A17), B18 = AVERAGE(A3:A18), ... Then a 64-day moving average is calcu",
+   "seekh": "B16 = AVERAGE(A1:A16), B17 = AVERAGE(A2:A17), B18 = AVERAGE(A3:A18), ... Then a 64-day moving average is calcu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 366,
+   "kya": "Assuming column A contains a list of trade returns, as a percentage of capital, e.g.: if the first three trade",
+   "seekh": "Assuming column A contains a list of trade returns, as a percentage of capital, e.g.: if the first three trade",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 367,
+   "kya": "Acknowledgements / publishing details.",
+   "seekh": "Context only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 368,
+   "kya": "Acknowledgements / publishing details.",
+   "seekh": "Context only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 369,
+   "kya": "Acknowledgements / publishing details.",
+   "seekh": "Context only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 370,
+   "kya": "Acknowledgements / publishing details.",
+   "seekh": "Context only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/carver_leveraged_fulltext.txt); 11 chapters + epilogue + glossary + appendices A/B/C.",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 13,
+   "NO-BAKE": 357
+  },
+  "torch": {
+   "none": 164,
+   "protect": 69,
+   "direction": 79,
+   "loss-kam": 58
+  }
+ },
+ "zero_miss_check": {
+  "total": 370,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}
