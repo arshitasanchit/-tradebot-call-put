@@ -1,11 +1,11 @@
 {
- "stem": "darvas_2million",
+ "stem": "darvas",
  "artifact": "pagemap_book14_darvas",
  "book": "BOOK#14 How I Made $2,000,000 in the Stock Market - Nicolas Darvas (1960)",
  "created": "2026-12-09",
  "outdir": "harness/data/book14_darvas",
  "pages_total": 106,
- "note": "PDF page = fulltext ===PAGE n=== (books/darvas_2million_fulltext.txt); box-theory narrative + appendix case studies + Q&A.",
+ "note": "PDF page = fulltext ===PAGE n=== (books/darvas_fulltext.txt); box-theory narrative + appendix case studies + Q&A.",
  "chapters": {
   "front": [
    1,

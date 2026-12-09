@@ -1,11 +1,11 @@
 {
- "stem": "candle_bible",
+ "stem": "candle",
  "artifact": "pagemap_book21_candle",
  "book": "BOOK#21 The Candlestick Trading Bible (eBook compilation)",
  "created": "2026-12-09",
  "outdir": "harness/data/book21_candle",
  "pages_total": 168,
- "note": "PDF page = fulltext ===PAGE n=== (books/candle_bible_fulltext.txt); repetitive running header on every page; candle patterns + 3 setups.",
+ "note": "PDF page = fulltext ===PAGE n=== (books/candle_fulltext.txt); repetitive running header on every page; candle patterns + 3 setups.",
  "chapters": {
   "front": [
    1,

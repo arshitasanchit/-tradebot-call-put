@@ -763,7 +763,7 @@
    "torch": "none"
   }
  ],
- "note": "PDF page = fulltext ===PAGE n=== (books/darvas_2million_fulltext.txt); box-theory narrative + appendix case studies + Q&A.",
+ "note": "PDF page = fulltext ===PAGE n=== (books/darvas_fulltext.txt); box-theory narrative + appendix case studies + Q&A.",
  "counters": {
   "bake_status": {
    "NO-BAKE": 106
