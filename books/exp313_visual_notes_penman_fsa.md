@@ -27,3 +27,31 @@
 | p8_019 | 115-120 | acquisitions + earnings management (what/why/activities) + innovation models + dividend discount model | accrual-quality topics |
 
 **Batch 1 TORCH:** (1) Penman's system = reformulated statements (operating vs financing split) -> common-size -> ratio pyramid (ROE/ROA decomposition) -> valuation technology selection. (2) Figure 1.1 information-flow logic + statement-linkage diagrams = the book's spine. (3) Valuation Technology table (when to use which method) + multiples suite (P/E, P/B, EV/Sales, EV/EBIT, EV/EBITDA) + screening tables = comparable-analysis toolkit. (4) Continuing-case pedagogy (Clark Corp, Emory's Ice Cream, Kimberly-Clark). (5) Earnings management / accrual quality theme starts early - relevant to any fundamentals-based signal (RECORD ONLY; our bot has no fundamentals data feed).
+
+
+## Batch 2 (p8_020-039 = PDF pages 121-240) - COMPLETE 20/20
+
+| sheet | pages | content | key element |
+|---|---|---|---|
+| p8_020 | 121-126 | Web Connection, Key Concepts, Author's Toolkit, Kimberly-Clark continuing case, Comparables table | ch3 close |
+| p8_021 | 127-132 | profitability/liquidity ratio tables + ROE/asset-turnover tables | ratio practice |
+| p8_022 | 133-138 | **Chapter 4: Cash Accounting, Accrual Accounting, and Discounted Cash Flow Valuation** + equations + Dividend Discount Analysis | ch4 open |
+| p8_023 | 139-144 | DCF equations + financial tables | dcf mechanics |
+| p8_024 | 145-150 | **Free Cash Flow calculation**: FCF equations, earnings->FCF conversion, accrual relations, multi-year NI/Dep/CapEx tables | FCF bridge |
+| p8_025 | 151-156 | Accrual Accounting working-backwards table + accrual examples (AR, Inventory, AP) + Analyst's Toolkit (liquidity/profitability/leverage) | accrual mechanics |
+| p8_026 | 157-162 | FCF worked tables (CFO 1000/1100/1200 minus cash investment 500/600/700 = FCF 500 flat 2002-04) + CFO-from-income-statement table | FCF = CFO - cash investment |
+| p8_027 | 163-168 | **Concept Behind the Price-to-Book Ratio flowchart** (BV vs MV -> P/B) + prototype valuations table + P/B equation | P/B anchor logic |
+| p8_028 | 169-174 | Anchoring Value on Book Value + ROCE decomposition table (ROCE, FLEV, sales/NOA growth) + Figure 5.1 diagram | book-value anchor |
+| p8_029 | 175-180 | **Exhibit 5.2 Forecasts for a Simple Firm** (E 12.00->13.91, BV 100->115.93, RE 2.36 growing 3%/yr; V0 = B0 + RE1/(rho-g) = $133.71M; intrinsic P/B 1.34) | RE valuation core. IMAANDARI note: first analyze pass hallucinated property-valuation tables -> redone + fulltext cross-check; ground truth from PDF page 175 text layer |
+| p8_030 | 181-186 | revenue/expense accounting example table + value-to-price ratio tracking graph + forecast-driver tables | V/P tracking |
+| p8_031 | 187-192 | receivables/inventory average-age exhibits + age equations (low-res, structure only) | activity ratios |
+| p8_032 | 193-198 | mostly text + Texaco/Citgo value-added growth table | case table |
+| p8_033 | 199-204 | text + **Chapter 6 divider: Accrual Accounting and Valuation: Pricing Earnings** + audit schedule + reformulating P/E (Exhibit 6.1) | ch6 open |
+| p8_034 | 205-210 | forecast-drivers & pro-forma table (growth 15%->5%, COGS/Sales 60%, tax 40%) + V0E = E/r anchoring equation + **Figure 6.1 Model for Anchoring Value on Earnings** | earnings anchor |
+| p8_035 | 211-216 | cash-earnings equations (C = d - div) + Exhibit 6.1 Demonstrating Residual Earnings (BV 100, E 12, r 10%) + RE_t = E_t - r*BV_{t-1} | RE definition |
+| p8_036 | 217-222 | **Abnormal Earnings Growth (AEG) tables + AEG-vs-RE model comparison** + AEG valuation equation | AEG framework |
+| p8_037 | 223-228 | **P/E vs interest-rates inverse graph (1960-2000)** + Web Connection/Key Concepts boxes + Ability Club continuing case | macro P/E link |
+| p8_038 | 229-234 | low-res unreadable -> FULLTEXT ground truth: Ch6 exercises E6.7-E6.14 (General Mills cum-dividend EPS, IBM RE/AEG 2011-15 @10%, GE normal P/E @9%, S&P 500 @1271 P/E 15.0 challenge, Microsoft $24.30 valuation, Toro) | text-only exercise pages |
+| p8_039 | 235-240 | analyze budget exhausted -> FULLTEXT ground truth: **Chapter 7 Valuation and Active Investing begins** - intrinsic value elusive (Graham & Dodd 1934 quote), required return UNKNOWN (CAPM = "playing with mirrors"), long-term g UNKNOWN (Graham Intelligent Investor quote); plan = reverse-engineer market price | ch7 epistemology |
+
+**Batch 2 TORCH:** (1) FCF = CFO - cash investment; earnings->FCF conversion table = the accrual-to-cash bridge. (2) RE valuation core: V0 = B0 + RE1/(rho - g); simple-firm worked example $100M book -> $133.71M value, P/B 1.34. (3) AEG (abnormal earnings growth) model = change in RE; P/E anchored on AEG just as P/B anchored on RE. (4) P/E inversely tracks interest rates (1960-2000 plot). (5) **Chapter 7 epistemology = the book's soul: do NOT compute intrinsic value; reverse-engineer the market price to extract the implied forecast and expected return** - direct parallel to our "never forecast, compare to price" house stance. (6) Quality flag: p8_038 low-res + p8_039 budget-blocked -> both backfilled from fulltext text layer, zero page-miss maintained.
