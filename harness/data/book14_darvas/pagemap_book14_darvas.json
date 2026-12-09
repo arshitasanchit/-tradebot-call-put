@@ -1,0 +1,784 @@
+{
+ "artifact": "pagemap_book14_darvas",
+ "book": "BOOK#14 How I Made $2,000,000 in the Stock Market - Nicolas Darvas (1960)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 106,
+ "chapter_map": {
+  "front": "p1-9",
+  "CH1-canadian": "p10-16",
+  "CH2-wallstreet": "p17-25",
+  "CH3-crisis": "p26-29",
+  "CH4-box-theory": "p30-36",
+  "CH5-cables": "p37-44",
+  "CH6-baby-bear": "p45-49",
+  "CH7-works": "p50-71",
+  "time-interview": "p72-85",
+  "case-studies": "p86-94",
+  "stock-index": "p95-96",
+  "box-rules": "p97-99",
+  "qanda": "p100-106"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Front matter/divider: Nicolas Darvas, author of How I Made $2,000,000 in the Stock Market, concluded that Wall Street was ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/divider: HOW I MADE $2,ooo,ooo in the STOCK MARKET by Nicolas Darvas Lyle Stuart Kensington Publishing Corp. ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/divider: LYLE STUART books are published by Kensington Publishing Corp. 850 Third Avenue New York, NY 10022 C",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: Publisher's Preface J- JL owl Made$2,000,000intheStock Market isan American stock market classic. Mo",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: rhe color of the jacket for his then upcoming book, Wall Street: The Other LasVegas. I am pleased to",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: Thus, for the first time, Charlie’s use of me proved useful to me. For it prompted the reissue of th",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: full-time assistants and applied my system over a two-year period, I could have had a return of 3,00",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: In the morning of September 3, 1958, the following cable arrived ar the Gloucester Hotel in the Crow",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/divider: The Gambler",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "CHAPTER ONE Canadian Period t was November 19S2.1was playing in Manhattan’s \"Latin Quarter” in New York when m",
+   "seekh": "CHAPTER ONE Canadian Period t was November 19S2.1was playing in Manhattan’s \"Latin Quarter” in New York when m",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 11,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET following guarantee: if the stock went below 50 cents, they would ma",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET following guarantee: if the stock went below 50 cents, they would ma",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET the original stock. That is the sort of stock everyone looks for.” A",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET the original stock. That is the sort of stock everyone looks for.” A",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 13,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET well below the price I had paid for it and looked like staying there",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET well below the price I had paid for it and looked like staying there",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "HOT I MADE $2,000,000 IN THE STOCK MARKET scription of four copies of their information-sheets for one dollar.",
+   "seekh": "HOT I MADE $2,000,000 IN THE STOCK MARKET scription of four copies of their information-sheets for one dollar.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET the stock they or the Canadian financial advisory services sug¬ gest",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET the stock they or the Canadian financial advisory services sug¬ gest",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 16,
+   "kya": "The Fundamentalist",
+   "seekh": "The Fundamentalist",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "CHAPTER TWO Entering Wall Street called Lou Keller. I told him who I was and what I wanted. Next day he sent m",
+   "seekh": "CHAPTER TWO Entering Wall Street called Lou Keller. I told him who I was and what I wanted. Next day he sent m",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK. MARKET Canadian market with its quick tipoffs on gold strikes and uranium ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK. MARKET Canadian market with its quick tipoffs on gold strikes and uranium",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK. MARKET cover it. For instance, I no longer considered the broker’s ad¬ vic",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK. MARKET cover it. For instance, I no longer considered the broker’s ad¬ vic",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 20,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET understand. I did not like to show my ignorance, so I decided to rea",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET understand. I did not like to show my ignorance, so I decided to rea",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 21,
+   "kya": "HOT I MADE $2,000,000 IN THE STOCK MARKET service recommended for buying, another recommended for selling. I a",
+   "seekh": "HOT I MADE $2,000,000 IN THE STOCK MARKET service recommended for buying, another recommended for selling. I a",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 22,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET November-December 1954 Bought at 5 3 ($5,340.30) Sold at 58% ($5,779",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET November-December 1954 Bought at 5 3 ($5,340.30) Sold at 58% ($5,779",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET I decided to give it up, and returned my attention to listed securit",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET I decided to give it up, and returned my attention to listed securit",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 24,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK. MARKET 1. I should not follow advisory services. They are not infallible, ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK. MARKET 1. I should not follow advisory services. They are not infallible,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 25,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET Time and again, however, I was confronted with the same problem. Whe",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET Time and again, however, I was confronted with the same problem. Whe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 26,
+   "kya": "CHAPTER THREE Aly First Crisis From my reading I knew that stocks —like herds, indeed—form groups according to",
+   "seekh": "CHAPTER THREE Aly First Crisis From my reading I knew that stocks —like herds, indeed—form groups according to",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 27,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET I decided to have a look at the \"B” range. Here the stocks looked fi",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET I decided to have a look at the \"B” range. Here the stocks looked fi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 28,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET laughlin was worth at least $75 per share. It was just a tempo¬ rary",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET laughlin was worth at least $75 per share. It was just a tempo¬ rary",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 29,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET When I sold Texas gulf producing I felt as if I had just passed the ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET When I sold Texas gulf producing I felt as if I had just passed the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 30,
+   "kya": "CHAPTER FOUR Developing the Box Theory.",
+   "seekh": "BOX THEORY CORE: price boxes; buy only on breakout to new box top.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 31,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET could I expect to succeed in the market without learning how to trad",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET could I expect to succeed in the market without learning how to trad",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 32,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET it also advanced in price I would buy it. I would assume that somewh",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET it also advanced in price I would buy it. I would assume that somewh",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 33,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET And if it were not a lively stock I was not interested in it be¬ cau",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET And if it were not a lively stock I was not interested in it be¬ cau",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 34,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET The major problem still remained; what was the right time to buy int",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET The major problem still remained",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 35,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET 1. There is no sure thing in the market—I was bound to be wrong half",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET 1. There is no sure thing in the market—I was bound to be wrong half",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 36,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET who claims he can consistently do this is lying. If I sold while the",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET who claims he can consistently do this is lying. If I sold while the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "CHAPTER FIVE Cables ^ound the World at the same time that I started to operate with my new principles in mind,",
+   "seekh": "CHAPTER FIVE Cables ^ound the World at the same time that I started to operate with my new principles in mind,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET cables to me, I had to give them a detailed explanation of what they",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET cables to me, I had to give them a detailed explanation of what they",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 39,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET The basic mechanics of my operations were these: Barron’s, published",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET The basic mechanics of my operations were these: Barron’s, published",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 40,
+   "kya": "HOT I MADE $2,000,000 IN THE STOCK MARKET feel more and more confident. Only one particular fact bothered me. ",
+   "seekh": "HOT I MADE $2,000,000 IN THE STOCK MARKET feel more and more confident. Only one particular fact bothered me.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET age of the patient, etc., and only then does he draw his conclu¬ sio",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET age of the patient, etc., and only then does he draw his conclu¬ sio",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 42,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET and found it strong, all I could say was: It is healthy now, today, ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET and found it strong, all I could say was: It is healthy now, today,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 43,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET Finally, on August 26, 1957, I found myself without a single stock. ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET Finally, on August 26, 1957, I found myself without a single stock.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 44,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET make a fortune. The only way I could have escaped would have been by",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET make a fortune. The only way I could have escaped would have been by",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 45,
+   "kya": "CHAPTER SIX During the Baby-Bear Market ^^^kfter a few weeks of being without a single share I decided to take",
+   "seekh": "CHAPTER SIX During the Baby-Bear Market ^^^kfter a few weeks of being without a single share I decided to take",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 46,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET long time. It was like an athlete with a badly injured leg who Would",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET long time. It was like an athlete with a badly injured leg who Would",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 47,
+   "kya": "HOW IMADE $2,000,000 IN THE STOCK MARKET pansion should soon be reflected in the market. From my re¬ search in",
+   "seekh": "HOW IMADE $2,000,000 IN THE STOCK MARKET pansion should soon be reflected in the market. From my re¬ search in",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 48,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET ance sheet can tell you is the past and the present. They cannot tel",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET ance sheet can tell you is the past and the present. They cannot tel",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 49,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET lowed by bull markets. The educated art was to watch for the first s",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET lowed by bull markets. The educated art was to watch for the first s",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 50,
+   "kya": "CHAPTER SEVEN The Theory Starts to Work most Wall Street stocks drifted or dropped, I continued my dancing tou",
+   "seekh": "CHAPTER SEVEN The Theory Starts to Work most Wall Street stocks drifted or dropped, I continued my dancing tou",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 51,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET 200 lorillard at 27%. I was well satisfied with my purchase, and bra",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET 200 lorillard at 27%. I was well satisfied with my purchase, and bra",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 52,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET I was very happy. I felt as if I had become a partner in an immense ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET I was very happy. I felt as if I had become a partner in an immense",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "HOV I MADE $2,000,000 IN THE STOCK MARKET were reassuring. The company was a near-monopoly in an ex¬ panding f",
+   "seekh": "HOV I MADE $2,000,000 IN THE STOCK MARKET were reassuring. The company was a near-monopoly in an ex¬ panding f",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 54,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET What amazed me was the movement of e. l. bruce on Wall Street. It us",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET What amazed me was the movement of e. l. bruce on Wall Street. It us",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 55,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET drawn upwards by a magnet. As I watched it, I became amazed at the w",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET drawn upwards by a magnet. As I watched it, I became amazed at the w",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 56,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET I was offered a big, tempting profit. As I listened to my broker, I ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET I was offered a big, tempting profit. As I listened to my broker, I",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 57,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET I had a go at haveg industries. I bought 500 shares at 31%, paying $",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET I had a go at haveg industries. I bought 500 shares at 31%, paying $",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 58,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET Next day, when I received the advice that 300 shares of universal pr",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET Next day, when I received the advice that 300 shares of universal pr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 59,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET trading before it quieted down into a |39/47 |box. It stayed calmly ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET trading before it quieted down into a |39/47 |box. It stayed calmly",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 60,
+   "kya": "HOT I MADE $2,000,000 IN THE STOCK MARKET But now a curious situation developed. As I tried to make my arrange",
+   "seekh": "HOT I MADE $2,000,000 IN THE STOCK MARKET But now a curious situation developed. As I tried to make my arrange",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 61,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET new market technique and it was anything but easy to do. By the time",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET new market technique and it was anything but easy to do. By the time",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 62,
+   "kya": "HOT I MADE $2,000,000 IN THE STOCK MARKET no question in my mind that I possessed it. This filled me with a tr",
+   "seekh": "HOT I MADE $2,000,000 IN THE STOCK MARKET no question in my mind that I possessed it. This filled me with a tr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 63,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK. MARKET would-be rescuer and perhaps pull him under too. They are unreasona",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK. MARKET would-be rescuer and perhaps pull him under too. They are unreasona",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 64,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET 1,000 GENERAL TIME Bought at Sold at 473/4 443/4 ($ 48,178.80) ($ 44",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET 1,000 GENERAL TIME Bought at Sold at 473/4 443/4 ($ 48,178.80) ($ 44",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 65,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK. MARKET The plain fact was that I was reading too much, trying to do too mu",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK. MARKET The plain fact was that I was reading too much, trying to do too mu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 66,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK. MARKET familiar. As though a veil was being lifted, once again images star",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK. MARKET familiar. As though a veil was being lifted, once again images star",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 67,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET This way my operations would not be followed. To guard my¬ self agai",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET This way my operations would not be followed. To guard my¬ self agai",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET This being the stock market, not all my deals were successful. A num",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET This being the stock market, not all my deals were successful. A num",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 69,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET The average price of this last purchase was 101%. This, as you reali",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET The average price of this last purchase was 101%. This, as you reali",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 70,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK. MARKET choose. There was only one way to do this—to let their strength in ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK. MARKET choose. There was only one way to do this—to let their strength in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 71,
+   "kya": "HOT IMADE $2,000,000 IN THE STOCK MARKET was nothing else for me to do while Texas instruments, zenith radio a",
+   "seekh": "HOT IMADE $2,000,000 IN THE STOCK MARKET was nothing else for me to do while Texas instruments, zenith radio a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 72,
+   "kya": "Interview with Time Magazine",
+   "seekh": "Interview with Time Magazine",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 73,
+   "kya": "j^t was May 1959—six-and-a-half years if ter I had been offered the Canadian stock called brilund by the Smith",
+   "seekh": "j^t was May 1959—six-and-a-half years if ter I had been offered the Canadian stock called brilund by the Smith",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 74,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET my cables. He examined them carefully and left saying that he was ve",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET my cables. He examined them carefully and left saying that he was ve",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 75,
+   "kya": "HOW I MADE $2,000,000 IN THE STOCK MARKET course has a highly influential readership, especially in financial ",
+   "seekh": "HOW I MADE $2,000,000 IN THE STOCK MARKET course has a highly influential readership, especially in financial",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 76,
+   "kya": "His two-year dancing tour of the world forced Darvas to rely exclusively on cablegrams as a means of communica",
+   "seekh": "His two-year dancing tour of the world forced Darvas to rely exclusively on cablegrams as a means of communica",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 77,
+   "kya": "Once Darvas had instructed his broker as to which stocks he wanted quoted, only the initial letters of the nam",
+   "seekh": "Once Darvas had instructed his broker as to which stocks he wanted quoted, only the initial letters of the nam",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 78,
+   "kya": "With his automatic stop-loss accompanying every buy order...",
+   "seekh": "KEY: automatic stop-loss attached to every entry - mechanical, non-negotiable.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 79,
+   "kya": "Darvas was always fearful that a vitally important cable calling for immediate action might miss him in transi",
+   "seekh": "Darvas was always fearful that a vitally important cable calling for immediate action might miss him in transi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 80,
+   "kya": "An on-stop buy order cannot always be executed at one price for the entire number of shares. According to the ",
+   "seekh": "An on-stop buy order cannot always be executed at one price for the entire number of shares. According to the",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 81,
+   "kya": "Darvas first became interested in a particular stock on the basis of its movement as recorded in Barron’s. Sin",
+   "seekh": "Darvas first became interested in a particular stock on the basis of its movement as recorded in Barron’s. Sin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 82,
+   "kya": "Once the daily quotes on a stock showed Darvas the behavior he wanted...",
+   "seekh": "Daily-quote discipline: act only on pre-defined price behaviour.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 83,
+   "kya": "After his pilot buy into a stock, if the price pattern he was looking for continued consistently, Darvas follo",
+   "seekh": "After his pilot buy into a stock, if the price pattern he was looking for continued consistently, Darvas follo",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 84,
+   "kya": "As his capital grew, so did the amount Darvas invested in any one stock once he was sure of it. After a pilot ",
+   "seekh": "As his capital grew, so did the amount Darvas invested in any one stock once he was sure of it. After a pilot",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 85,
+   "kya": "After Darvas had invested in a stock, he was...",
+   "seekh": "Hold only while box structure intact; exit on structure break.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 86,
+   "kya": "In the following pages the American re¬ search council presents a series of specially prepared charts of weekl",
+   "seekh": "In the following pages the American re¬ search council presents a series of specially prepared charts of weekl",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 87,
+   "kya": "LORILLARD Darvas asked for daily quotes on this stock after observing the sudden rise in volume at (A) when it",
+   "seekh": "LORILLARD Darvas asked for daily quotes on this stock after observing the sudden rise in volume at (A) when it",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 88,
+   "kya": "DINERS’ CLUB Although this stock had shown a rising price pattern in the first half of 1957, this rise was not",
+   "seekh": "DINERS’ CLUB Although this stock had shown a rising price pattern in the first half of 1957, this rise was not",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 89,
+   "kya": "E. L. BRUCE At the time that he had all his funds invested in lorillard and diners’ club, Daryas suddenly noti",
+   "seekh": "E. L. BRUCE At the time that he had all his funds invested in lorillard and diners’ club, Daryas suddenly noti",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 90,
+   "kya": "UNIVERSAL CONTROLS - a little, unknown company...",
+   "seekh": "Case study: speculative unknowns can power box moves but demand stops.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 91,
+   "kya": "THIOKOL CHEMICAL In Tokyo early in 1958, Darvas noticed sudden heavy trading in this stock following a 2-for-l",
+   "seekh": "THIOKOL CHEMICAL In Tokyo early in 1958, Darvas noticed sudden heavy trading in this stock following a 2-for-l",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 92,
+   "kya": "TEXAS INSTRUMENTS After his sale of universal controls, Darvas “took a care¬ ful look at the market .. . for a",
+   "seekh": "TEXAS INSTRUMENTS After his sale of universal controls, Darvas “took a care¬ ful look at the market .. . for a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 93,
+   "kya": "FAIRCHILD CAMERA The sale of thiokol left Darvas with an investment capital of over $1,000,000. Having decided",
+   "seekh": "FAIRCHILD CAMERA The sale of thiokol left Darvas with an investment capital of over $1,000,000. Having decided",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 94,
+   "kya": "ZENITH RADIO This is the second of the stocks into which Darvas switched the capital that thiokol had built fo",
+   "seekh": "ZENITH RADIO This is the second of the stocks into which Darvas switched the capital that thiokol had built fo",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 95,
+   "kya": "Index of Stocks The stocks listed below are those in which Mr. Darvas actually invested. Names of stocks which",
+   "seekh": "Index of Stocks The stocks listed below are those in which Mr. Darvas actually invested. Names of stocks which",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 96,
+   "kya": "Dresser Industries, 55, 71, 73 Eastern Gas & Fuel, 68 Eastern Malartic, 10 Emerson Radio, 28 Fairchild Camera ",
+   "seekh": "Dresser Industries, 55, 71, 73 Eastern Gas & Fuel, 68 Eastern Malartic, 10 Emerson Radio, 28 Fairchild Camera",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 97,
+   "kya": "get out of his holding on a moment’s notice, but he prob¬ ably will not have or take the time to call the pers",
+   "seekh": "get out of his holding on a moment’s notice, but he prob¬ ably will not have or take the time to call the pers",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 98,
+   "kya": "shows up in advancing prices. Yet, sometimes the market overlooks all other aspects but the current fad. B. I ",
+   "seekh": "shows up in advancing prices. Yet, sometimes the market overlooks all other aspects but the current fad. B. I",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 99,
+   "kya": "pushes (even a fraction) through the top of its box...",
+   "seekh": "3-day rule nuance on box-top penetration - breakout confirmation discipline.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 100,
+   "kya": "Q&A section begins.",
+   "seekh": "Reader Q&A consolidates box-method edge cases.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 101,
+   "kya": "a stock’s breakthrough in order to make your purchase and, if so, how can you utilize the on-stop buy-order to",
+   "seekh": "a stock’s breakthrough in order to make your purchase and, if so, how can you utilize the on-stop buy-order to",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 102,
+   "kya": "Q: I also failed to grasp two other points from the book and would like a clarification: 1. In regard to stop-",
+   "seekh": "Q: I also failed to grasp two other points from the book and would like a clarification: 1. In regard to stop-",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 103,
+   "kya": "A: My on-stop buy-orders were placed previous to break¬ throughs, and they had been a fraction above their new",
+   "seekh": "A: My on-stop buy-orders were placed previous to break¬ throughs, and they had been a fraction above their new",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 104,
+   "kya": "I would also like to know how you go about selecting stocks on the American Exchange, since no yearly highs or",
+   "seekh": "I would also like to know how you go about selecting stocks on the American Exchange, since no yearly highs or",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 105,
+   "kya": "cient? In other words, do you consider the high set on the first day as the first attempt? 3. In setting the b",
+   "seekh": "cient? In other words, do you consider the high set on the first day as the first attempt? 3. In setting the b",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 106,
+   "kya": "your stocks, what type of chart did you use—a vertical line chart, or a point and figure chart? A: I was what ",
+   "seekh": "your stocks, what type of chart did you use—a vertical line chart, or a point and figure chart? A: I was what",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/darvas_2million_fulltext.txt); box-theory narrative + appendix case studies + Q&A.",
+ "counters": {
+  "bake_status": {
+   "NO-BAKE": 106
+  },
+  "torch": {
+   "none": 83,
+   "direction": 12,
+   "protect": 4,
+   "loss-kam": 7
+  }
+ },
+ "zero_miss_check": {
+  "total": 106,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

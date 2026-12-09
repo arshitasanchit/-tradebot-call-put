@@ -1,0 +1,1232 @@
+{
+ "artifact": "pagemap_book20_subtle",
+ "book": "BOOK#20 The Subtle Art of Intraday Trading - Indrazith Shantharaj (2021)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 170,
+ "chapter_map": {
+  "front": "p1-11",
+  "CH1-losing-game": "p12-27",
+  "CH2-stock-pick": "p28-36",
+  "CH3-levels": "p37-53",
+  "CH4-candles": "p54-72",
+  "CH5-systems": "p73-108",
+  "CH6-money-mgmt": "p109-115",
+  "CH7-psychology": "p116-127",
+  "CH8-fno": "p128-136",
+  "CH9-options-strats": "p137-156",
+  "CH10-tools": "p157-164",
+  "final": "p165-170"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/divider: THE SUBTLE ART OF INTRADAY TRADING First published in 2021 Copy right © Indrazith Shantharaj 2021 Al",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/divider: This book has been published with all reasonable efforts taken to make the material error-free. No p",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: DEDICATION This book is dedicated Mr. Narasimhanna. A Who taught Mathematics and Gave the strength t",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: DISCLAIMER This book is sold with the understanding that the author is not engaged in rendering lega",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: Chapter 1 - Why Intraday Trading is a Losing Game for Many Traders? Why Is Intraday Trading Just a T",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: Initiative Selling System Open Range Breakout System Stochastic Indicator System IB Failure System I",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: Strategy #4 Iron Condor Chapter 10 – 6 FREE Tools for Intraday Trading Gocharting Opstra Define Edge",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/divider: PREFACE I have been an intraday trader for over a decade and have taken it as a full-time career sin",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "Front matter/divider: ACKNOWLEDGEMENT Many helped in the preparation of this book. I would like to thank all my Trading Gu",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 11,
+   "kya": "Front matter/divider: YOUR FREE GIFT As my way of saying thank you for purchasing this book, I’d like to offer you my anot",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "Chapter 1: Why Intraday Trading Is A Losing Game.",
+   "seekh": "Retail intraday base rate is negative - edge must be earned first.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 13,
+   "kya": "But after experiencing such a miserable day, I decided to take up the 10- days intense Vipassana program, whic",
+   "seekh": "But after experiencing such a miserable day, I decided to take up the 10- days intense Vipassana program, whic",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "which gave him the confidence to quit his corporate job and take up full- time trading as a career. I didn't k",
+   "seekh": "which gave him the confidence to quit his corporate job and take up full- time trading as a career. I didn't k",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "Intraday Trading can be as competitive and aggressive as any T-20 game. The stakes are high in both the games,",
+   "seekh": "Intraday Trading can be as competitive and aggressive as any T-20 game. The stakes are high in both the games,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 16,
+   "kya": "that wins or loses the game in the end. If a team takes all 10 wickets of the opponents or scores 50-100+ runs",
+   "seekh": "that wins or loses the game in the end. If a team takes all 10 wickets of the opponents or scores 50-100+ runs",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "Warren Buffett is worth $100+ Billion. But I bet he will be happy to pay $99 Billion to be 40 again. It indica",
+   "seekh": "Warren Buffett is worth $100+ Billion. But I bet he will be happy to pay $99 Billion to be 40 again. It indica",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "But what they had ignored was that they made 2-4% returns on their capital in adverse market conditions, and i",
+   "seekh": "But what they had ignored was that they made 2-4% returns on their capital in adverse market conditions, and i",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 19,
+   "kya": "If you are a beginner, I suggest exploring all types of trading – scalping, day trading, positional trading, a",
+   "seekh": "If you are a beginner, I suggest exploring all types of trading – scalping, day trading, positional trading, a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 20,
+   "kya": "1) He thinks if a person knows how to buy and sell shares within a trading day using an 'MIS' order, that pers",
+   "seekh": "1) He thinks if a person knows how to buy and sell shares within a trading day using an 'MIS' order, that pers",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 21,
+   "kya": "nearby villages) and sells in smaller quantities to many people at a higher price. Do you think he is gambling",
+   "seekh": "nearby villages) and sells in smaller quantities to many people at a higher price. Do you think he is gambling",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 22,
+   "kya": "1 – Commitment to the Game It was December 2006. Virat was 18 years old, and he was playing in a Ranji match, ",
+   "seekh": "1 – Commitment to the Game It was December 2006. Virat was 18 years old, and he was playing in a Ranji match,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "focus on your work, success knocks on your door. Virat is a master in this, and he is always concentrated on c",
+   "seekh": "focus on your work, success knocks on your door. Virat is a master in this, and he is always concentrated on c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 24,
+   "kya": "fails to score 20 runs, you will lose 1000 rupees (assuming you bet 1000 rupees). Statement 2 – Ishant Sharma ",
+   "seekh": "fails to score 20 runs, you will lose 1000 rupees (assuming you bet 1000 rupees). Statement 2 – Ishant Sharma",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 25,
+   "kya": "no doubt, trading workshops provide helpful information, but trying to test everything and take serious bets i",
+   "seekh": "no doubt, trading workshops provide helpful information, but trying to test everything and take serious bets i",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 26,
+   "kya": "3) Best Entry Point A technical trading system should define all the rules for entry, exit, stop- loss, traili",
+   "seekh": "3) Best Entry Point A technical trading system should define all the rules for entry, exit, stop- loss, traili",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 27,
+   "kya": "1) You’re in the business to make money today! And if possible every day! 2) Money doesn’t go to people who ne",
+   "seekh": "1) You’re in the business to make money today! And if possible every day! 2) Money doesn’t go to people who ne",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 28,
+   "kya": "CHAPTER 2 How To Find Stocks For Trading Every Day? When I thought to write this book, I didn't have any thoug",
+   "seekh": "CHAPTER 2 How To Find Stocks For Trading Every Day? When I thought to write this book, I didn't have any thoug",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 29,
+   "kya": "Traders ask this question when they have finalized one trading pattern, and they face difficulty identifying a",
+   "seekh": "Traders ask this question when they have finalized one trading pattern, and they face difficulty identifying a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 30,
+   "kya": "to trade all the patterns, in all the scrips, and all the trading days. Do you know why Usain Bolt runs only i",
+   "seekh": "to trade all the patterns, in all the scrips, and all the trading days. Do you know why Usain Bolt runs only i",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 31,
+   "kya": "Image 2.1 - Volume Spike in HDFC Bank.",
+   "seekh": "Volume-spike screener as stock-universe daily filter.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 32,
+   "kya": "In breakouts, the price moves outside a defined resistance zone with an increase in volume. A breakout trader ",
+   "seekh": "In breakouts, the price moves outside a defined resistance zone with an increase in volume. A breakout trader",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 33,
+   "kya": "Image 2.2 – Open Low and Rally Upside The above image shows 15-min chart of Banknifty on 21-May-2021. The firs",
+   "seekh": "Image 2.2 – Open Low and Rally Upside The above image shows 15-min chart of Banknifty on 21-May-2021. The firs",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 34,
+   "kya": "Image 2.3 – Open High and Rally Downside The above image shows 15-min chart of Nifty on 01-July-2021. The firs",
+   "seekh": "Image 2.3 – Open High and Rally Downside The above image shows 15-min chart of Nifty on 01-July-2021. The firs",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 35,
+   "kya": "Image 2.4 – EOD Close near Day's High In the above chart, the price closed above the resistance line on 5-Jan-",
+   "seekh": "Image 2.4 – EOD Close near Day's High In the above chart, the price closed above the resistance line on 5-Jan-",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 36,
+   "kya": "Image 2.5 – EOD Close near Day's Low In the above chart, in many instances, the price closed near day's low, a",
+   "seekh": "Image 2.5 – EOD Close near Day's Low In the above chart, in many instances, the price closed near day's low, a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "CHAPTER 3 Some Price Levels Play A Crucial Role In Day Trading A few years ago, I traveled to a remote place t",
+   "seekh": "CHAPTER 3 Some Price Levels Play A Crucial Role In Day Trading A few years ago, I traveled to a remote place t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "Image - A single conversation with a wise man is better than years of study! Our loud conversation started tro",
+   "seekh": "Image - A single conversation with a wise man is better than years of study! Our loud conversation started tro",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 39,
+   "kya": "He was using Stochastics indicator for his trading. Whenever it reaches 20, he used to observe it. The moment ",
+   "seekh": "He was using Stochastics indicator for his trading. Whenever it reaches 20, he used to observe it. The moment",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 40,
+   "kya": "As most of you know, the price will not go in a linear way (either up or down). It will halt, bounce, fall at ",
+   "seekh": "As most of you know, the price will not go in a linear way (either up or down). It will halt, bounce, fall at",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "is crucial, you can book the profit for your short trade at this level, or at least you can trail SL near to t",
+   "seekh": "is crucial, you can book the profit for your short trade at this level, or at least you can trail SL near to t",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 42,
+   "kya": "Image 3.3 – Bharti Airtel 15-min Chart The above chart is a 15-min chart of Bharti Airtel, and it shows the pr",
+   "seekh": "Image 3.3 – Bharti Airtel 15-min Chart The above chart is a 15-min chart of Bharti Airtel, and it shows the pr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 43,
+   "kya": "Image 3.4 – Bharti Airtel Daily Chart If you look at the daily chart of Bharti Airtel (image 3.4), there was a",
+   "seekh": "Image 3.4 – Bharti Airtel Daily Chart If you look at the daily chart of Bharti Airtel (image 3.4), there was a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 44,
+   "kya": "Image 3.5 – Day High & Low in Nifty The above image shows 15-min chart of Nifty on 16-June-2021. The second ca",
+   "seekh": "Image 3.5 – Day High & Low in Nifty The above image shows 15-min chart of Nifty on 16-June-2021. The second ca",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 45,
+   "kya": "I hope you got the logic. Similarly, PDL will act as support in balanced market conditions and acts as resista",
+   "seekh": "I hope you got the logic. Similarly, PDL will act as support in balanced market conditions and acts as resista",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 46,
+   "kya": "Image 3.7 – Balanced Open in Bank Nifty The above image 3.7 shows a balanced open scenario in Banknifty. On th",
+   "seekh": "Image 3.7 – Balanced Open in Bank Nifty The above image 3.7 shows a balanced open scenario in Banknifty. On th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 47,
+   "kya": "Importance of Previous Week High and Low.",
+   "seekh": "PDH/PDL + PWH/PWL are the decision levels.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 48,
+   "kya": "Image 3.9 – Importance of Previous Week’s High and Low Above image 3.9 is a 15-min chart of GAIL. Both previou",
+   "seekh": "Image 3.9 – Importance of Previous Week’s High and Low Above image 3.9 is a 15-min chart of GAIL. Both previou",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 49,
+   "kya": "Image 3.10 – Bounce from 500 in Bharti Airtel Image 3.11 – Resistance at 25000 in Bank Nifty",
+   "seekh": "Image 3.10 – Bounce from 500 in Bharti Airtel Image 3.11 – Resistance at 25000 in Bank Nifty",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 50,
+   "kya": "Image 3.12 – Bounce from 200 in ITC If you look at 3.10, 3.11, 3.12 images, round numbers played a critical ro",
+   "seekh": "Image 3.12 – Bounce from 200 in ITC If you look at 3.10, 3.11, 3.12 images, round numbers played a critical ro",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 51,
+   "kya": "This small 1-hour range is highly beneficial...",
+   "seekh": "Initial-balance range: first-hour low/high as breakout frame.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 52,
+   "kya": "Image 3.14 – Tech Mahindra 15-min Chart IB Low acted as strong support throughout the day and the price closed",
+   "seekh": "Image 3.14 – Tech Mahindra 15-min Chart IB Low acted as strong support throughout the day and the price closed",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "Hence this price range becomes a strong resistance. In the second half, the price struggled to break above thi",
+   "seekh": "Hence this price range becomes a strong resistance. In the second half, the price struggled to break above thi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 54,
+   "kya": "Chapter 4: 5 Candlestick Patterns Every Day Trader Should Know.",
+   "seekh": "5-pattern canon: hammer, harami, pin bar, engulfing, acceptance/rejection.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 55,
+   "kya": "Below are the five candlestick patterns which satisfied my criteria: 1) Hammer + Bullish Harami Combo 2) Pin B",
+   "seekh": "Below are the five candlestick patterns which satisfied my criteria: 1) Hammer + Bullish Harami Combo 2) Pin B",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 56,
+   "kya": "Image 4.1 – Bullish Hammer Pattern The above image shows the two types of hammer patterns. The common logic is",
+   "seekh": "Image 4.1 – Bullish Hammer Pattern The above image shows the two types of hammer patterns. The common logic is",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 57,
+   "kya": "Image 4.2 – Bullish Harami Pattern The above image shows how the bullish harami pattern looks. It consists of ",
+   "seekh": "Image 4.2 – Bullish Harami Pattern The above image shows how the bullish harami pattern looks. It consists of",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 58,
+   "kya": "Image 4.4 – Hammer and Bullish Harami Combo Pattern in Bank Nifty The above image shows the Banknifty chart, a",
+   "seekh": "Image 4.4 – Hammer and Bullish Harami Combo Pattern in Bank Nifty The above image shows the Banknifty chart, a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 59,
+   "kya": "The above image shows the TCS 15-min chart on 26-Nov-2020. The 'hammer + bullish harami' combo occurred at the",
+   "seekh": "The above image shows the TCS 15-min chart on 26-Nov-2020. The 'hammer + bullish harami' combo occurred at the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 60,
+   "kya": "indicates the dominance of strong sellers. Image 4.7 – Pin bar Pattern in Banknifty Image 4.7 shows Banknifty ",
+   "seekh": "indicates the dominance of strong sellers. Image 4.7 – Pin bar Pattern in Banknifty Image 4.7 shows Banknifty",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 61,
+   "kya": "Image 4.8 – Pin bar Pattern in Nifty The above image shows a 15-min chart of Nifty on 6-April-2021. The price ",
+   "seekh": "Image 4.8 – Pin bar Pattern in Nifty The above image shows a 15-min chart of Nifty on 6-April-2021. The price",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 62,
+   "kya": "Image 4.9 – Pin bar Pattern in ICICI Bank Image 4.9 shows a 15-min chart of ICICI Bank for a one week period i",
+   "seekh": "Image 4.9 – Pin bar Pattern in ICICI Bank Image 4.9 shows a 15-min chart of ICICI Bank for a one week period i",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 63,
+   "kya": "Image 4.10 – Engulfing Pattern There are two types of Engulfing Patterns – 1) Bullish Engulfing and 2) Bearish",
+   "seekh": "Image 4.10 – Engulfing Pattern There are two types of Engulfing Patterns – 1) Bullish Engulfing and 2) Bearish",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 64,
+   "kya": "Image 4.12 – Bullish Engulfing Pattern in Reliance Image 4.12 shows one more example for Bullish Engulfing. On",
+   "seekh": "Image 4.12 – Bullish Engulfing Pattern in Reliance Image 4.12 shows one more example for Bullish Engulfing. On",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 65,
+   "kya": "Image 4.13 – Bearish Engulfing Pattern in ACC The above image shows an example of a bearish engulfing pattern ",
+   "seekh": "Image 4.13 – Bearish Engulfing Pattern in ACC The above image shows an example of a bearish engulfing pattern",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 66,
+   "kya": "The above image shows another example of a bearish engulfing pattern in the Asian Paints chart. In this case, ",
+   "seekh": "The above image shows another example of a bearish engulfing pattern in the Asian Paints chart. In this case,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 67,
+   "kya": "Image 4.15 – Price Acceptance in TCS The above image is a 15-min chart of TCS in the first week of June in 202",
+   "seekh": "Image 4.15 – Price Acceptance in TCS The above image is a 15-min chart of TCS in the first week of June in 202",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "Image 4.16 – Price Acceptance Result in TCS The above image shows the result of the price action after it show",
+   "seekh": "Image 4.16 – Price Acceptance Result in TCS The above image shows the result of the price action after it show",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 69,
+   "kya": "But on 7th July, it started consolidating at the resistance trend line, which is nothing but price acceptance.",
+   "seekh": "But on 7th July, it started consolidating at the resistance trend line, which is nothing but price acceptance.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 70,
+   "kya": "Image 4.19 – Price Acceptance in IOC The previous two examples showed price acceptance near the resistance tre",
+   "seekh": "Image 4.19 – Price Acceptance in IOC The previous two examples showed price acceptance near the resistance tre",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 71,
+   "kya": "Image 4.21 – Price Rejection in Banknifty The above image shows 3-weeks of Banknifty chart in the 15-min timef",
+   "seekh": "Image 4.21 – Price Rejection in Banknifty The above image shows 3-weeks of Banknifty chart in the 15-min timef",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 72,
+   "kya": "The above image shows a clear price rejection at the resistance trend line aligned with IB low. There is a cle",
+   "seekh": "The above image shows a clear price rejection at the resistance trend line aligned with IB low. There is a cle",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 73,
+   "kya": "CHAPTER 5 10 Powerful Intraday Trading Systems According to many people, Intraday Trading is notorious for ste",
+   "seekh": "CHAPTER 5 10 Powerful Intraday Trading Systems According to many people, Intraday Trading is notorious for ste",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 74,
+   "kya": "Trading based on the NEWS - Covid-19 example.",
+   "seekh": "News systems: trade the reaction, not the headline.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 75,
+   "kya": "them sell their holdings without much drop in the price. When you are one of the public and buying on the news",
+   "seekh": "them sell their holdings without much drop in the price. When you are one of the public and buying on the news",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 76,
+   "kya": "It is always essential to avoid 'A BIG LOSS' in your trading to stay in the game. Keeping a stop-loss for all ",
+   "seekh": "It is always essential to avoid 'A BIG LOSS' in your trading to stay in the game. Keeping a stop-loss for all",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 77,
+   "kya": "the possibility of taking random trades decreases. How to Finalize a Trading Strategy? If you search for 'Intr",
+   "seekh": "the possibility of taking random trades decreases. How to Finalize a Trading Strategy? If you search for 'Intr",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 78,
+   "kya": "In most cases, PF is inversely proportional to account...",
+   "seekh": "Overtrading loop: bigger account -> more trades -> lower profit factor.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 79,
+   "kya": "Maximum Consecutive Losers rule.",
+   "seekh": "Kill-switch: stop after N consecutive losers - data-error or regime break.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 80,
+   "kya": "However, there is a possibility of a data error or a mistake in the coding, which can change the results sligh",
+   "seekh": "However, there is a possibility of a data error or a mistake in the coding, which can change the results sligh",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 81,
+   "kya": "Entry – When the price breaks the high of the crossover candle Stop-loss – 0.5% from the entry price Exit – Ei",
+   "seekh": "Entry – When the price breaks the high of the crossover candle Stop-loss – 0.5% from the entry price Exit – Ei",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 82,
+   "kya": "EOD exit – 3.15 PM (IST – Indian Standard Time) Result Below is the result table when we run the back testing ",
+   "seekh": "EOD exit – 3.15 PM (IST – Indian Standard Time) Result Below is the result table when we run the back testing",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 83,
+   "kya": "Image 5.3 – Short EMA Crossover of Long EMA for Long Trade Above image shows an example of Short EMA & Long EM",
+   "seekh": "Image 5.3 – Short EMA Crossover of Long EMA for Long Trade Above image shows an example of Short EMA & Long EM",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 84,
+   "kya": "Trading Window – 2010 to 2021 Position Sizing – Fixed 2 Lots (No increment with capital) Transaction/Slippage ",
+   "seekh": "Trading Window – 2010 to 2021 Position Sizing – Fixed 2 Lots (No increment with capital) Transaction/Slippage",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 85,
+   "kya": "But during normal market conditions, the price will not show any gap open and displays balanced open (open clo",
+   "seekh": "But during normal market conditions, the price will not show any gap open and displays balanced open (open clo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 86,
+   "kya": "Image 5.6 – Imbalanced Open at PDH On 25th June, the price opened above the previous day high (gap up open), a",
+   "seekh": "Image 5.6 – Imbalanced Open at PDH On 25th June, the price opened above the previous day high (gap up open), a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 87,
+   "kya": "Image 5.7 – Imbalanced Open Result The result of the imbalanced open is evident as the price moved swiftly to ",
+   "seekh": "Image 5.7 – Imbalanced Open Result The result of the imbalanced open is evident as the price moved swiftly to",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 88,
+   "kya": "Image 5.8 – Bullish confirmation patterns for Initiative Buying Image 5.8 shows the bullish confirmation patte",
+   "seekh": "Image 5.8 – Bullish confirmation patterns for Initiative Buying Image 5.8 shows the bullish confirmation patte",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 89,
+   "kya": "Image 5.9 – Imbalanced Open at PDL On 20th July, the price opened precisely at the previous day's low (slight ",
+   "seekh": "Image 5.9 – Imbalanced Open at PDL On 20th July, the price opened precisely at the previous day's low (slight",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 90,
+   "kya": "Image 5.10 – Imbalanced Open Result The result of the imbalanced open to the downside is clear, and the price ",
+   "seekh": "Image 5.10 – Imbalanced Open Result The result of the imbalanced open to the downside is clear, and the price",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 91,
+   "kya": "Image 5.11 – Bearish confirmation patterns for Initiative Selling Image 5.11 shows the bearish confirmation pa",
+   "seekh": "Image 5.11 – Bearish confirmation patterns for Initiative Selling Image 5.11 shows the bearish confirmation pa",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 92,
+   "kya": "Image 5.12 – Open Range Breakout (ORB) Concept As per the ORB strategy, traders take the trade in the directio",
+   "seekh": "Image 5.12 – Open Range Breakout (ORB) Concept As per the ORB strategy, traders take the trade in the directio",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 93,
+   "kya": "Necessary to include a filter that avoids...",
+   "seekh": "ORB needs a failure filter - raw breakouts whipsaw.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 94,
+   "kya": "Hence, it is necessary to include a filter that avoids these kinds of false breakouts/breakdowns. The below fi",
+   "seekh": "Hence, it is necessary to include a filter that avoids these kinds of false breakouts/breakdowns. The below fi",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 95,
+   "kya": "Position Sizing – Fixed 2 Lots (No increment with capital) Initial stop-loss – 1% away from the entry price Tr",
+   "seekh": "Position Sizing – Fixed 2 Lots (No increment with capital) Initial stop-loss – 1% away from the entry price Tr",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 96,
+   "kya": "Stochastics above 80 indicates an 'overbought' situation; hence opt for a short trade. When it is below 20 it ",
+   "seekh": "Stochastics above 80 indicates an 'overbought' situation",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 97,
+   "kya": "Image 5.17 – Failure of oversold condition in Stochastics Image 5.17 shows Stochastics stayed below 20 for a l",
+   "seekh": "Image 5.17 – Failure of oversold condition in Stochastics Image 5.17 shows Stochastics stayed below 20 for a l",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 98,
+   "kya": "Transaction/Slippage Cost – 0.002% EOD exit – 3.15 PM (IST) Entry – When the price breaks the high of the cand",
+   "seekh": "Transaction/Slippage Cost – 0.002% EOD exit – 3.15 PM (IST) Entry – When the price breaks the high of the cand",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 99,
+   "kya": "Image 5.18 – Failure of initiative buy (resulted in downside move) Above image shows an example of the failure",
+   "seekh": "Image 5.18 – Failure of initiative buy (resulted in downside move) Above image shows an example of the failure",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 100,
+   "kya": "Image 5.19 – Failure of initiative buy (resulted in sideways move) Above image shows another example of initia",
+   "seekh": "Image 5.19 – Failure of initiative buy (resulted in sideways move) Above image shows another example of initia",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 101,
+   "kya": "Image 5.20 – Failure of initiative sell (resulted in upside move) Above image shows an example of the failure ",
+   "seekh": "Image 5.20 – Failure of initiative sell (resulted in upside move) Above image shows an example of the failure",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 102,
+   "kya": "Image 5.21 – Failure of initiative sell (resulted in a sideways move) Above image shows another example of ini",
+   "seekh": "Image 5.21 – Failure of initiative sell (resulted in a sideways move) Above image shows another example of ini",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 103,
+   "kya": "This is a simple system, and we look for a long trade if the price breaks the high of the first candle (15-min",
+   "seekh": "This is a simple system, and we look for a long trade if the price breaks the high of the first candle (15-min",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 104,
+   "kya": "Image 5.23 – First Candle Breakout Entry for Short Trade Above image shows an example of the first candle brea",
+   "seekh": "Image 5.23 – First Candle Breakout Entry for Short Trade Above image shows an example of the first candle brea",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 105,
+   "kya": "Entry – When the price breaks the high of the first candle, and RSI is above 60 (for Long Trade) When the pric",
+   "seekh": "Entry – When the price breaks the high of the first candle, and RSI is above 60 (for Long Trade) When the pric",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 106,
+   "kya": "Image 5.24 – ABCD Intraday Trade in Reliance Typically ABCD patterns start with a strong upside move with a sm",
+   "seekh": "Image 5.24 – ABCD Intraday Trade in Reliance Typically ABCD patterns start with a strong upside move with a sm",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 107,
+   "kya": "The chart reveals that the trailing SL has not been hit anywhere, and we can exit at the EOD. Image 5.25 – ABC",
+   "seekh": "The chart reveals that the trailing SL has not been hit anywhere, and we can exit at the EOD. Image 5.25 – ABC",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 108,
+   "kya": "Image 5.26 – ABCD Intraday Short Trade in Banknifty The above image shows an example of the ABCD short trade i",
+   "seekh": "Image 5.26 – ABCD Intraday Short Trade in Banknifty The above image shows an example of the ABCD short trade i",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 109,
+   "kya": "CHAPTER 6 Without These Money Management Rules, You Can't Survive In Day Trading Whenever a trader takes a tra",
+   "seekh": "CHAPTER 6 Without These Money Management Rules, You Can't Survive In Day Trading Whenever a trader takes a tra",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 110,
+   "kya": "Money + Management Matters a Lot! \"It's not whether you're right or wrong that's important, it's how much mone",
+   "seekh": "Money + Management Matters a Lot! \"It's not whether you're right or wrong that's important, it's how much mone",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 111,
+   "kya": "Smart traders learn from everything and everyone. Average traders learn from their experiences; but stupid tra",
+   "seekh": "Smart traders learn from everything and everyone. Average traders learn from their experiences",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "Image 6.1 shows different degrees of loss-to-breakeven in % terms. For example, if a trader loses 10% of his t",
+   "seekh": "Image 6.1 shows different degrees of loss-to-breakeven in % terms. For example, if a trader loses 10% of his t",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 113,
+   "kya": "The above two rules are sufficient to control most of the damage in day trading. But unfortunately, day tradin",
+   "seekh": "The above two rules are sufficient to control most of the damage in day trading. But unfortunately, day tradin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 114,
+   "kya": "It can be calculated statistically using the formula...",
+   "seekh": "Position sizing formula driven by win-rate and payoff ratio.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 115,
+   "kya": "There are a few position sizing techniques out there in the trading world. But a simple % risk position sizing",
+   "seekh": "There are a few position sizing techniques out there in the trading world. But a simple % risk position sizing",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 116,
+   "kya": "CHAPTER 7 Trading Psychology Is The Most Powerful Weapon I started the first chapter with my Vipassana meditat",
+   "seekh": "CHAPTER 7 Trading Psychology Is The Most Powerful Weapon I started the first chapter with my Vipassana meditat",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 117,
+   "kya": "We were in the trade, and the price had not yet started moving to the downside. I warned him regarding his ris",
+   "seekh": "We were in the trade, and the price had not yet started moving to the downside. I warned him regarding his ris",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 118,
+   "kya": "in the WhatsApp group had gone crazy following my posts, and they also congratulated me. But I was not happy. ",
+   "seekh": "in the WhatsApp group had gone crazy following my posts, and they also congratulated me. But I was not happy.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 119,
+   "kya": "What Happens When You Give a Machine Gun to a Mad Person? It is a Sunday, and you wake up at 10 AM after a dee",
+   "seekh": "What Happens When You Give a Machine Gun to a Mad Person? It is a Sunday, and you wake up at 10 AM after a dee",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 120,
+   "kya": "On the way, you spot a mad person holding a machine gun in his hand. It is a modern machine gun, and powered c",
+   "seekh": "On the way, you spot a mad person holding a machine gun in his hand. It is a modern machine gun, and powered c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 121,
+   "kya": "While the digitization of most facets of our work has transformed many aspects of our life, nothing has change",
+   "seekh": "While the digitization of most facets of our work has transformed many aspects of our life, nothing has change",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 122,
+   "kya": "But always remember, a trader can survive in markets without profits but not without capital. Protecting capit",
+   "seekh": "But always remember, a trader can survive in markets without profits but not without capital. Protecting capit",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 123,
+   "kya": "(made during the offline period) and follow the rules diligently in the live market. Regret Regret is nothing ",
+   "seekh": "(made during the offline period) and follow the rules diligently in the live market. Regret Regret is nothing",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 124,
+   "kya": "In many cases, hope is also closely attached to pride. Many traders don't like to admit that they have done a ",
+   "seekh": "In many cases, hope is also closely attached to pride. Many traders don't like to admit that they have done a",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 125,
+   "kya": "life. Earlier, stockbrokers were fighting with each other to make trades with hand gestures and calling out lo",
+   "seekh": "life. Earlier, stockbrokers were fighting with each other to make trades with hand gestures and calling out lo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 126,
+   "kya": "Two things are essential for the algo code to run – 1) Live tick data feed and 2) API connection with the trad",
+   "seekh": "Two things are essential for the algo code to run – 1) Live tick data feed and 2) API connection with the trad",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 127,
+   "kya": "CHAPTER 8 The Subtle Art Of Futures And Options Trading Once upon a time, a master and his disciple started wa",
+   "seekh": "CHAPTER 8 The Subtle Art Of Futures And Options Trading Once upon a time, a master and his disciple started wa",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 128,
+   "kya": "Most traders in the stock market are more of a gardener and a little bit of a warrior. The gardener — looking ",
+   "seekh": "Most traders in the stock market are more of a gardener and a little bit of a warrior. The gardener — looking",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 129,
+   "kya": "With 385,000, one can buy 238 shares. Profit made due to 5% upside movement is Rs.19,278 (238 shares X 81 poin",
+   "seekh": "With 385,000, one can buy 238 shares. Profit made due to 5% upside movement is Rs.19,278 (238 shares X 81 poin",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 130,
+   "kya": "Intraday traders can plan better to trade in futures as they don't have to worry about gaps. There is a slight",
+   "seekh": "Intraday traders can plan better to trade in futures as they don't have to worry about gaps. There is a slight",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 131,
+   "kya": "Image 8.1 – Options Trading If a trader buys CE (anticipating the price will go up) or PE (anticipating the pr",
+   "seekh": "Image 8.1 – Options Trading If a trader buys CE (anticipating the price will go up) or PE (anticipating the pr",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 132,
+   "kya": "Image 8.2 – ITM, ATM, & OTM Options for Call Option (CE) ITM option results in positive cash flow to the holde",
+   "seekh": "Image 8.2 – ITM, ATM, & OTM Options for Call Option (CE) ITM option results in positive cash flow to the holde",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 133,
+   "kya": "change in underlying instruments can be predicted using technical analysis. Apart from Delta and Gamma, the ne",
+   "seekh": "change in underlying instruments can be predicted using technical analysis. Apart from Delta and Gamma, the ne",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 134,
+   "kya": "In theory, option selling comes with unlimited risk.",
+   "seekh": "Option selling = tail-risk asymmetry; size accordingly.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 135,
+   "kya": "Image 8.4 – Importance of Strike Price in Day Trading An option seller develops a bearish view (for whatsoever",
+   "seekh": "Image 8.4 – Importance of Strike Price in Day Trading An option seller develops a bearish view (for whatsoever",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 136,
+   "kya": "Hence, a day trader has to strike a balance between 'ROI' and 'Success Probability' while picking the strike p",
+   "seekh": "Hence, a day trader has to strike a balance between 'ROI' and 'Success Probability' while picking the strike p",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 137,
+   "kya": "CHAPTER 9 4 Killer Options Strategies For Intraday Trading Equity offers less risk and less reward. Futures of",
+   "seekh": "CHAPTER 9 4 Killer Options Strategies For Intraday Trading Equity offers less risk and less reward. Futures of",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 138,
+   "kya": "options, many people struggle to understand its jargon or how it works. But still, traders should understand o",
+   "seekh": "options, many people struggle to understand its jargon or how it works. But still, traders should understand o",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 139,
+   "kya": "both options buying and options selling) and participation increased a lot in the options segment. But it also",
+   "seekh": "both options buying and options selling) and participation increased a lot in the options segment. But it also",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 140,
+   "kya": "Image 9.1 – Nifty Daily Chart The above image shows the Nifty daily chart as of 17-May-2021. It is clearly goi",
+   "seekh": "Image 9.1 – Nifty Daily Chart The above image shows the Nifty daily chart as of 17-May-2021. It is clearly goi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 141,
+   "kya": "Image 9.2 – Nifty 15-mins Chart (18th May 2021) But Nifty Spot and May futures opened with a 130+ points gap. ",
+   "seekh": "Image 9.2 – Nifty 15-mins Chart (18th May 2021) But Nifty Spot and May futures opened with a 130+ points gap.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 142,
+   "kya": "It means that even if Nifty fills the gap and trades on the downside, we will lose only Rs.2,550 per lot (wors",
+   "seekh": "It means that even if Nifty fills the gap and trades on the downside, we will lose only Rs.2,550 per lot (wors",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 143,
+   "kya": "Image 9.4 – Credit Put Spread in Bharti Airtel The above image shows an example of a credit put spread. On 28-",
+   "seekh": "Image 9.4 – Credit Put Spread in Bharti Airtel The above image shows an example of a credit put spread. On 28-",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 144,
+   "kya": "Image 9.5 – Credit Put Spread in Bharti Airtel (result) The above image shows the result of the trade. As expe",
+   "seekh": "Image 9.5 – Credit Put Spread in Bharti Airtel (result) The above image shows the result of the trade. As expe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 145,
+   "kya": "Credit Call Spread works in a similar way but on the opposite side. Therefore, it should be deployed when we e",
+   "seekh": "Credit Call Spread works in a similar way but on the opposite side. Therefore, it should be deployed when we e",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 146,
+   "kya": "Image 9.6 – Put Debit Spread in Nifty The above image shows a 15-minute chart of Nifty, and the price broke th",
+   "seekh": "Image 9.6 – Put Debit Spread in Nifty The above image shows a 15-minute chart of Nifty, and the price broke th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 147,
+   "kya": "Image 9.7 – Put Debit Spread in Nifty (Result) As expected, the price showed an excellent down move after the ",
+   "seekh": "Image 9.7 – Put Debit Spread in Nifty (Result) As expected, the price showed an excellent down move after the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 148,
+   "kya": "Traders deploy this trading strategy when they expect a complete sideways movement. A short strangle consists ",
+   "seekh": "Traders deploy this trading strategy when they expect a complete sideways movement. A short strangle consists",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 149,
+   "kya": "upside. So, it has set the stage for a complete sideways move for the rest of the day (high probability). This",
+   "seekh": "upside. So, it has set the stage for a complete sideways move for the rest of the day (high probability). This",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 150,
+   "kya": "2. Lower strike price minus total premium: In this example: 15750 – 95.75 = 15654.25 Image 9.12 – P&L Chart in",
+   "seekh": "2. Lower strike price minus total premium: In this example: 15750 – 95.75 = 15654.25 Image 9.12 – P&L Chart in",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 151,
+   "kya": "CE will become worthless. But there will be some losses from PE. Total Loss = 15750-15600 = 150 Points. Net Lo",
+   "seekh": "CE will become worthless. But there will be some losses from PE. Total Loss = 15750-15600 = 150 Points. Net Lo",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 152,
+   "kya": "(The market closes at 3.30 PM, but it is better to exit 15 minutes early to avoid fluctuations) Profit in 1590",
+   "seekh": "(The market closes at 3.30 PM, but it is better to exit 15 minutes early to avoid fluctuations) Profit in 1590",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 153,
+   "kya": "The above chart is the Bajaj Finance 5-minutes chart. A trader decides to take the short strangle strategy at ",
+   "seekh": "The above chart is the Bajaj Finance 5-minutes chart. A trader decides to take the short strangle strategy at",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 154,
+   "kya": "So, total profit is (69.5 – 39.65) = 29.85 points. Using the 25% stop-loss rule, we can safeguard our position",
+   "seekh": "So, total profit is (69.5 – 39.65) = 29.85 points. Using the 25% stop-loss rule, we can safeguard our position",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 155,
+   "kya": "All looks good on paper, right? But this strategy has two significant drawbacks: 1. It demands a margin of Rs.",
+   "seekh": "All looks good on paper, right? But this strategy has two significant drawbacks: 1. It demands a margin of Rs.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 156,
+   "kya": "1. Only Rs.50,100 (approx.) is enough to execute the iron condor strategy (compared to Rs. 120,000 in a short ",
+   "seekh": "1. Only Rs.50,100 (approx.) is enough to execute the iron condor strategy (compared to Rs. 120,000 in a short",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 157,
+   "kya": "CHAPTER 10 6 FREE Tools For Intraday Trading Disclaimer – At the time of writing this book, neither my firm no",
+   "seekh": "CHAPTER 10 6 FREE Tools For Intraday Trading Disclaimer – At the time of writing this book, neither my firm no",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 158,
+   "kya": "Image 10.1 – Market Profile Chart in Nifty Market Profile helps day traders locate the footprints of the big p",
+   "seekh": "Image 10.1 – Market Profile Chart in Nifty Market Profile helps day traders locate the footprints of the big p",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 159,
+   "kya": "In addition, some essential features are also available for free users. One such helpful feature for day trade",
+   "seekh": "In addition, some essential features are also available for free users. One such helpful feature for day trade",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 160,
+   "kya": "So, she decides to deploy the iron condor strategy. However, she is not aware of the margin required to execut",
+   "seekh": "So, she decides to deploy the iron condor strategy. However, she is not aware of the margin required to execut",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 161,
+   "kya": "Tradingview is the leading charting site that provides free charting services across all the segments of the m",
+   "seekh": "Tradingview is the leading charting site that provides free charting services across all the segments of the m",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 162,
+   "kya": "Image 10.6 – NSE India Option Chain NSE India provides all these options chain details for all indices and sto",
+   "seekh": "Image 10.6 – NSE India Option Chain NSE India provides all these options chain details for all indices and sto",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 163,
+   "kya": "Image 10.7 – Ninja Trader Tool Ninja Trader is a free software available for download. Anyone can download and",
+   "seekh": "Image 10.7 – Ninja Trader Tool Ninja Trader is a free software available for download. Anyone can download and",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 164,
+   "kya": "enable traders to perform backtesting with optimization features, which is the missing element in other softwa",
+   "seekh": "enable traders to perform backtesting with optimization features, which is the missing element in other softwa",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 165,
+   "kya": "FINAL WORDS I genuinely hope that you have gained some useful knowledge on Intraday Trading. I hope it will al",
+   "seekh": "FINAL WORDS I genuinely hope that you have gained some useful knowledge on Intraday Trading. I hope it will al",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 166,
+   "kya": "I f you want to read more articles, then visit https://www.profiletraders.in/blog",
+   "seekh": "I f you want to read more articles, then visit https://www.profiletraders.in/blog",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 167,
+   "kya": "INTRADAY TRADING COURSE Intraday Trading is the most debated and misunderstood topic in the trading community.",
+   "seekh": "INTRADAY TRADING COURSE Intraday Trading is the most debated and misunderstood topic in the trading community.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 168,
+   "kya": "It is only a type of trading in which you have to close the trade on the same day. If you are right, you make ",
+   "seekh": "It is only a type of trading in which you have to close the trade on the same day. If you are right, you make",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 169,
+   "kya": "TRADE LIKE CRAZY - any trading system shows promising...",
+   "seekh": "Backtest-overfit warning: 10-year Banknifty results promise ≠ forward edge.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 170,
+   "kya": "Backtested Results for 10 years of Banknifty historical data Options Strategy to maximize the returns and to b",
+   "seekh": "Backtested Results for 10 years of Banknifty historical data Options Strategy to maximize the returns and to b",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/subtle_art_intraday_fulltext.txt); Indian intraday systems + options.",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 1,
+   "NO-BAKE": 169
+  },
+  "torch": {
+   "none": 95,
+   "protect": 23,
+   "loss-kam": 15,
+   "direction": 37
+  }
+ },
+ "zero_miss_check": {
+  "total": 170,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

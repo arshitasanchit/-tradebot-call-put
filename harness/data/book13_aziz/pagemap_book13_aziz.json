@@ -1,0 +1,563 @@
+{
+ "artifact": "pagemap_book13_aziz",
+ "book": "BOOK#13 How to Day Trade for a Living - Andrew Aziz (figure-companion pages)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 75,
+ "chapter_map": {
+  "front": "p1-9",
+  "prep-scan-broker": "p10-18",
+  "candles": "p19-27",
+  "strategies": "p28-63",
+  "case-study1": "p64-69",
+  "case-study2": "p70-71",
+  "case-study3": "p72-74",
+  "rules": "p75-75"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Front matter/divider: How to Day Trade for a Living A Beginner’s Guide to Tools and Tactics, Money Management, Discipline ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/divider: 2 DISCLAIMER: The author and www.BearBullTraders.com (“the Company”), including its employees, contr",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/divider: 3 Figure 1.1 - “COVID-19” and “stock market” keyword Google search trends between April 2019 and Apr",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: 4 Figure 1.2 - Comparison between the bull market of 2019 and the bear market of 2020, as shown by t",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: 5 “I will recommend this book to people who ask me how to begin day trading.” Figure 1.3 - Screensho",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: 6 Figure 1.4 - Images of a social distancing guideline related to COVID-19 (to protect your health),",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: 7 Figure 3.1 - Screenshot of my trade on MOH on February 16, 2017 showing my entry, exit and stop lo",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: 8 Figure 3.2 - Screenshot of MOH on February 16, 2017. This is the example of a bad risk/reward. As ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/divider: 9 Figure 4.1 - FB daily chart for winter 2020. Days that FB had a significant relative volume are ma",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "Stock categories: float, price range; my favorite strategy (Ch7).",
+   "seekh": "Scan-prep taxonomy: float + price filters precede strategy choice.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 11,
+   "kya": "11 Figure 4.2 - My Gappers watchlist on June 1, 2020 at 9 a.m. ET. Figure 4.3 - My intraday Volume Radar scann",
+   "seekh": "11 Figure 4.2 - My Gappers watchlist on June 1, 2020 at 9 a.m. ET. Figure 4.3 - My intraday Volume Radar scann",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "12 Figure 4.4 - My intraday real time Bull Flag Momentum scanner.",
+   "seekh": "12 Figure 4.4 - My intraday real time Bull Flag Momentum scanner.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 13,
+   "kya": "13 Figure 4.5: My intraday real time Reversal scanner.",
+   "seekh": "13 Figure 4.5: My intraday real time Reversal scanner.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "14 Some of the well-known direct-access brokers for day trading. Please note that there are many more firms th",
+   "seekh": "14 Some of the well-known direct-access brokers for day trading. Please note that there are many more firms th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "15 Figure 5.1 - Example of a Nasdaq Level 2 for UnitedHealth Group Inc. (ticker: UNH) in the middle of the tra",
+   "seekh": "15 Figure 5.1 - Example of a Nasdaq Level 2 for UnitedHealth Group Inc. (ticker: UNH) in the middle of the tra",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 16,
+   "kya": "16 Figure 5.2 - Screenshot of the type of chart I use with my indicators marked on it. Only 200 SMA is not sho",
+   "seekh": "16 Figure 5.2 - Screenshot of the type of chart I use with my indicators marked on it. Only 200 SMA is not sho",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "17 Figure 5.3 - Example of a Nasdaq Level 2 for Teva Pharmaceutical Industries Limited (ticker: TEVA) in the m",
+   "seekh": "17 Figure 5.3 - Example of a Nasdaq Level 2 for Teva Pharmaceutical Industries Limited (ticker: TEVA) in the m",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "18 Figure 5.4 - A chart showing some of my Hotkeys for my DAS Trader platform. A complete detailed Hotkeys scr",
+   "seekh": "18 Figure 5.4 - A chart showing some of my Hotkeys for my DAS Trader platform. A complete detailed Hotkeys scr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "Figure 6.1 - candlestick examples.",
+   "seekh": "Candle anatomy reference set.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 20,
+   "kya": "20 Figure 6.2 - Bullish candles.",
+   "seekh": "20 Figure 6.2 - Bullish candles.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 21,
+   "kya": "21 Figure 6.3 - A series of bullish candles shows that bulls (buyers) are in control of the price.",
+   "seekh": "21 Figure 6.3 - A series of bullish candles shows that bulls (buyers) are in control of the price.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 22,
+   "kya": "22 Figure 6.4 - Bearish candles.",
+   "seekh": "22 Figure 6.4 - Bearish candles.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "23 Figure 6.5 - A series of bearish candles shows that bears (sellers) are in control of the price.",
+   "seekh": "23 Figure 6.5 - A series of bearish candles shows that bears (sellers) are in control of the price.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 24,
+   "kya": "24 Figure 6.6 - Buying and selling pressure definition on spinning top candlestick.",
+   "seekh": "24 Figure 6.6 - Buying and selling pressure definition on spinning top candlestick.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 25,
+   "kya": "25 Figure 6.7 - Formation of spinning top candlesticks for reversal trends.",
+   "seekh": "25 Figure 6.7 - Formation of spinning top candlesticks for reversal trends.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 26,
+   "kya": "26 Figure 6.8 - Examples of Doji candlesticks. Figure 6.9 - Bottom Reversal Strategy with an indecision hammer",
+   "seekh": "26 Figure 6.8 - Examples of Doji candlesticks. Figure 6.9 - Bottom Reversal Strategy with an indecision hammer",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 27,
+   "kya": "27 Figure 6.10 - Top Reversal Strategy with an indecision shooting star candlestick formed as a sign of entry.",
+   "seekh": "27 Figure 6.10 - Top Reversal Strategy with an indecision shooting star candlestick formed as a sign of entry.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 28,
+   "kya": "Figure 7.1 - ABCD pattern example.",
+   "seekh": "ABCD pattern as core intraday setup.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 29,
+   "kya": "29 Figure 7.2 - Example of ABCD Pattern and abcd pattern.",
+   "seekh": "29 Figure 7.2 - Example of ABCD Pattern and abcd pattern.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 30,
+   "kya": "30 Figure 7.3 - Example of an ABCD Pattern trade on PCG on April 8, 2020. What should be the entry price, time",
+   "seekh": "30 Figure 7.3 - Example of an ABCD Pattern trade on PCG on April 8, 2020. What should be the entry price, time",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 31,
+   "kya": "31 Figure 7.4 - Example of ABCD Patterns on AAL on June 15, 2020.",
+   "seekh": "31 Figure 7.4 - Example of ABCD Patterns on AAL on June 15, 2020.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 32,
+   "kya": "Figure 7.5 - Bull Flag formation with volume.",
+   "seekh": "Bull flag: consolidation + volume contraction entry.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 33,
+   "kya": "33 Figure 7.6 - Example of Bull Flag formation with two consolidation periods on RIGL.",
+   "seekh": "33 Figure 7.6 - Example of Bull Flag formation with two consolidation periods on RIGL.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 34,
+   "kya": "34 Figure 7.7 - Example of my intraday Bull Flag Strategy scanner.",
+   "seekh": "34 Figure 7.7 - Example of my intraday Bull Flag Strategy scanner.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 35,
+   "kya": "35 Figure 7.8 - Entry, stop and exit of a Bull Flag Strategy on RIGL.",
+   "seekh": "35 Figure 7.8 - Entry, stop and exit of a Bull Flag Strategy on RIGL.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 36,
+   "kya": "36 Figure 7.9 - Screenshot showing three consolidation periods in OPTT. Note the volume increases after each c",
+   "seekh": "36 Figure 7.9 - Screenshot showing three consolidation periods in OPTT. Note the volume increases after each c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "Figure 7.10 - Reversal Strategy example.",
+   "seekh": "Top/bottom reversal setups defined by failure at level.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 38,
+   "kya": "38 Figure 7.11 - Top Reversal Strategy with an indecision shooting star candlestick formed as a sign of entry.",
+   "seekh": "38 Figure 7.11 - Top Reversal Strategy with an indecision shooting star candlestick formed as a sign of entry.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 39,
+   "kya": "39 Figure 7.13 - Example of a Bottom Reversal Strategy on EBS.",
+   "seekh": "39 Figure 7.13 - Example of a Bottom Reversal Strategy on EBS.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 40,
+   "kya": "40 Figure 7.14 - Example of a Bottom Reversal Strategy on ALR.",
+   "seekh": "40 Figure 7.14 - Example of a Bottom Reversal Strategy on ALR.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 41,
+   "kya": "41 Figure 7.15 - Example of my Trade Ideas real time Bottom Reversal scanner showing ALR with seven consecutiv",
+   "seekh": "41 Figure 7.15 - Example of my Trade Ideas real time Bottom Reversal scanner showing ALR with seven consecutiv",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 42,
+   "kya": "42 Figure 7.16 - Example of my real time Top Reversal scanner alerting me to BBBY.",
+   "seekh": "42 Figure 7.16 - Example of my real time Top Reversal scanner alerting me to BBBY.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 43,
+   "kya": "43 Figure 7.17 - Example of a Top Reversal Strategy on BBBY.",
+   "seekh": "43 Figure 7.17 - Example of a Top Reversal Strategy on BBBY.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 44,
+   "kya": "Figure 7.18 - long Moving Average Trend strategy.",
+   "seekh": "MA-trend strategy: pullback-to-MA entries.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 45,
+   "kya": "45 Figure 7.19 - Example of a short Moving Average Trend Strategy on NUGT on a 5-minute chart.",
+   "seekh": "45 Figure 7.19 - Example of a short Moving Average Trend Strategy on NUGT on a 5-minute chart.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 46,
+   "kya": "46 Figure 7.20 - Example of a Moving Average Trend Strategy on CELG.",
+   "seekh": "46 Figure 7.20 - Example of a Moving Average Trend Strategy on CELG.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 47,
+   "kya": "47 Figure 7.21 - Example of a Moving Average Trend Strategy on EXAS.",
+   "seekh": "47 Figure 7.21 - Example of a Moving Average Trend Strategy on EXAS.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 48,
+   "kya": "48 Figure 7.22 - Example of a Moving Average Trend Strategy on AMAG.",
+   "seekh": "48 Figure 7.22 - Example of a Moving Average Trend Strategy on AMAG.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 49,
+   "kya": "49 Figure 7.23 - Example of a Moving Average Trend Strategy on UBER on April 6, 2020.",
+   "seekh": "49 Figure 7.23 - Example of a Moving Average Trend Strategy on UBER on April 6, 2020.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 50,
+   "kya": "Figure 7.24 - long VWAP strategy.",
+   "seekh": "VWAP as intraday trend filter/entry line.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 51,
+   "kya": "51 Figure 7.25 - Example of a short VWAP Strategy on SCTY.",
+   "seekh": "51 Figure 7.25 - Example of a short VWAP Strategy on SCTY.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 52,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "Figure 7.26 - Support or Resistance strategy.",
+   "seekh": "S&R bounce/break strategy with defined stop.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 54,
+   "kya": "54 Figure 7.27 - My Gappers watchlist on June 21, 2016 at 9:20 a.m. showing KMX may be a Stock in Play for tha",
+   "seekh": "54 Figure 7.27 - My Gappers watchlist on June 21, 2016 at 9:20 a.m. showing KMX may be a Stock in Play for tha",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 55,
+   "kya": "55 Figure 7.28 - KMX support or resistance lines on a daily chart up to June 20, 2016.",
+   "seekh": "55 Figure 7.28 - KMX support or resistance lines on a daily chart up to June 20, 2016.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 56,
+   "kya": "56 Figure 7.29 - Example of a Support or Resistance Strategy on KMX on a 5-minute chart with my trades for tha",
+   "seekh": "56 Figure 7.29 - Example of a Support or Resistance Strategy on KMX on a 5-minute chart with my trades for tha",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 57,
+   "kya": "Figure 7.30 - short Red-to-Green strategy.",
+   "seekh": "Red-to-Green fade short setup.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 58,
+   "kya": "58 Figure 7.31 - Example of a short Red-to-Green Strategy on CUDA. Figure 7.32 - My Gappers watchlist on March",
+   "seekh": "58 Figure 7.31 - Example of a short Red-to-Green Strategy on CUDA. Figure 7.32 - My Gappers watchlist on March",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 59,
+   "kya": "Figure 7.33 - ORB strategy on 5-min.",
+   "seekh": "Opening Range Breakout: range + breakout entry.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 60,
+   "kya": "60 Figure 7.35 - Example of the ORB Strategy on PG 5- minute chart.",
+   "seekh": "60 Figure 7.35 - Example of the ORB Strategy on PG 5- minute chart.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 61,
+   "kya": "61 Figure 7.36 - Example of the 1-minute ORB Strategy on the 1-minute chart of CCL for June 9, 2020.",
+   "seekh": "61 Figure 7.36 - Example of the 1-minute ORB Strategy on the 1-minute chart of CCL for June 9, 2020.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 62,
+   "kya": "62 Figure 7.37 - Example of the 1-minute ORB Strategy on the 1-minute chart of AMD for June 9, 2020.",
+   "seekh": "62 Figure 7.37 - Example of the 1-minute ORB Strategy on the 1-minute chart of AMD for June 9, 2020.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 63,
+   "kya": "63 Figure 7.38 - Example of the 5-minute ORB Strategy on the 5-minute chart of AMD for June 9, 2020.",
+   "seekh": "63 Figure 7.38 - Example of the 5-minute ORB Strategy on the 5-minute chart of AMD for June 9, 2020.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 64,
+   "kya": "Figure 8.1 - watchlist at 6:15am; full case study with profits.",
+   "seekh": "Pre-market routine: watchlist -> execution case study.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 65,
+   "kya": "65 Figure 8.3 - My profit on June 2, 2016 (only twelve minutes into my trading day). Figure 8.4 - My watchlist",
+   "seekh": "65 Figure 8.3 - My profit on June 2, 2016 (only twelve minutes into my trading day). Figure 8.4 - My watchlist",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 66,
+   "kya": "66 Figure 8.5 - OXY price action in the pre-market before market Open at 9:30 a.m. (New York time).",
+   "seekh": "66 Figure 8.5 - OXY price action in the pre-market before market Open at 9:30 a.m. (New York time).",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 67,
+   "kya": "67 Figure 8.6 - OXY price action at the market Open at 9:30 a.m. (New York time).",
+   "seekh": "67 Figure 8.6 - OXY price action at the market Open at 9:30 a.m. (New York time).",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "68 Figure 8.7 - (A) 5-minute and (B) 1-minute charts plotting my ORB trades on OXY on June 12, 2020.",
+   "seekh": "68 Figure 8.7 - (A) 5-minute and (B) 1-minute charts plotting my ORB trades on OXY on June 12, 2020.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 69,
+   "kya": "69 Figure 8.8 - My profit on June 12, 2020 (only nine minutes into my trading day).",
+   "seekh": "69 Figure 8.8 - My profit on June 12, 2020 (only nine minutes into my trading day).",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 70,
+   "kya": "70 Figure 9.1 - John’s monthly returns from November 2019 to May 2020. “R” stands for risk per trade. Statisti",
+   "seekh": "70 Figure 9.1 - John’s monthly returns from November 2019 to May 2020. “R” stands for risk per trade. Statisti",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 71,
+   "kya": "71 Figure 9.2 - Example of one of John’s Break of High of Day trades.",
+   "seekh": "71 Figure 9.2 - Example of one of John’s Break of High of Day trades.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 72,
+   "kya": "72 Figure 10.1 - My watchlist at 6 a.m. (9 a.m. New York time) on March 7, 2017 - DKS is on my watchlist.",
+   "seekh": "72 Figure 10.1 - My watchlist at 6 a.m. (9 a.m. New York time) on March 7, 2017 - DKS is on my watchlist.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 73,
+   "kya": "73 Figure 10.2 - Pre-market 5-minute chart of DKS on March 7, 2017 with my if-then statements noted. Market wi",
+   "seekh": "73 Figure 10.2 - Pre-market 5-minute chart of DKS on March 7, 2017 with my if-then statements noted. Market wi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 74,
+   "kya": "74 Figure 10.3 - 5-minute chart of DKS on March 7, 2017 and my profit for that day (I also traded MEET, MOMO a",
+   "seekh": "74 Figure 10.3 - 5-minute chart of DKS on March 7, 2017 and my profit for that day (I also traded MEET, MOMO a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 75,
+   "kya": "Andrew's 10 Rules of Day Trading - Rule 1: day trading is a job.",
+   "seekh": "DISTILLED DOCTRINE: 10-rule personal constitution; discipline over setups.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/aziz_day_trade_fulltext.txt); figure/screenshot-heavy companion extract of Aziz's day trading book (75p).",
+ "counters": {
+  "bake_status": {
+   "NO-BAKE": 74,
+   "DATA-NA": 1
+  },
+  "torch": {
+   "none": 35,
+   "direction": 34,
+   "protect": 5,
+   "loss-kam": 1
+  }
+ },
+ "zero_miss_check": {
+  "total": 75,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

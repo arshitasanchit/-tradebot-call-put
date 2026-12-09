@@ -1,0 +1,113 @@
+{
+ "stem": "oneil",
+ "artifact": "pagemap_book16_oneil",
+ "book": "BOOK#16 How to Make Money in Stocks - William J. O'Neil (CANSLIM)",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book16_oneil",
+ "pages_total": 143,
+ "note": "PDF page = fulltext ===PAGE n=== (books/oneil_how_to_make_money_fulltext.txt); CANSLIM system (partial PDF ~p250 of print).",
+ "chapters": {
+  "front": [
+   1,
+   9
+  ],
+  "part1-canslim": [
+   10,
+   49
+  ],
+  "CH8-broker": [
+   50,
+   79
+  ],
+  "CH14-15-models": [
+   80,
+   89
+  ],
+  "CH16-charts": [
+   90,
+   99
+  ],
+  "CH17-news": [
+   100,
+   118
+  ],
+  "CH18-industry": [
+   119,
+   124
+  ],
+  "CH19-pension": [
+   125,
+   136
+  ],
+  "CH20-mistakes": [
+   137,
+   138
+  ],
+  "index": [
+   139,
+   143
+  ]
+ },
+ "cur": {
+  "11": [
+   "Introduction: learning from the greatest winners.",
+   "METHOD DOCTRINE: study greatest winners' common traits before building rules.",
+   "direction"
+  ],
+  "12": [
+   "C = Current quarterly earnings: Syntex led with big EPS acceleration.",
+   "C: current quarterly EPS acceleration is the trigger variable.",
+   "direction"
+  ],
+  "20": [
+   "faulty method... selling rules discussion.",
+   "Selling discipline matters more than selection for most traders.",
+   "protect"
+  ],
+  "30": [
+   "I = Institutional Sponsorship: a little goes a long way.",
+   "I: institutional sponsorship quality = demand confirmation.",
+   "direction"
+  ],
+  "32": [
+   "M = Market Direction 45 - market tops.",
+   "M: market direction dominates; three-of-four distribution-day clusters = top.",
+   "protect"
+  ],
+  "44": [
+   "The Big Money is made in the first years of a bull...",
+   "Big money window: early bull-cycle leadership.",
+   "direction"
+  ],
+  "56": [
+   "Cutting losses is like... Be Smart from the Start.",
+   "KEY DOCTRINE: cut every loss at 7-8%, no exceptions.",
+   "protect"
+  ],
+  "63": [
+   "27. Sell quickly before you lose profits...",
+   "Sell rules list: act before round-tripping gains.",
+   "protect"
+  ],
+  "80": [
+   "Models of the Greatest Stock Market Winners 1953-93.",
+   "Historical winner models ground every CANSLIM letter.",
+   "direction"
+  ],
+  "91": [
+   "Search for cup-with-handle bases.",
+   "Chart craft: cup-with-handle base mechanics.",
+   "direction"
+  ],
+  "98": [
+   "Overhead supply - price resistance from trapped buyers.",
+   "Overhead supply blocks advances - avoid stocks under supply.",
+   "protect"
+  ],
+  "137": [
+   "20: 18 Common Mistakes Most Investors Make.",
+   "Mistake list = anti-pattern catalogue.",
+   "protect"
+  ]
+ }
+}

@@ -1,0 +1,1220 @@
+{
+ "artifact": "pagemap_book18_tgr",
+ "book": "BOOK#18 Trade and Grow Rich - Indrazith Shantharaj & Kiran Kumar (2021)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 168,
+ "chapter_map": {
+  "front": "p1-11",
+  "CH1-fail": "p12-17",
+  "CH2-basics": "p18-34",
+  "CH3-mastery": "p35-44",
+  "CH4-indicators": "p45-68",
+  "CH5-exit": "p69-83",
+  "CH6-risk": "p84-90",
+  "CH7-holding": "p91-100",
+  "CH8-journal": "p101-110",
+  "CH9-mindshift": "p111-118",
+  "CH10-mentor": "p119-123",
+  "interviews": "p124-151",
+  "quotes": "p152-167",
+  "about": "p168-168"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/divider: Notion Press Old No. 38, New No. 6 McNichols Road, Chetpet Chennai - 600 031 First Published by Noti",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: arising out of use, inability to use, or about the reliability, accuracy or sufficiency of the infor",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: Disclaimer This book is sold with the understanding that the Authors not engaged in rendering legal,",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: This book is Dedicated to Traders With blessings of our Family and Gurus!",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: Contents Foreword Preface Acknowledgements Chapter 1 Do You Fail in Trading? Chapter 2 Seek the Basi",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: Foreword In this book, Indrazith Shantharaj and Kiran Nayak have explained everything from pin to pu",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/divider: Preface Trading can be simple, but don’t make the mistake of thinking that it’s easy. Quite late in ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "Front matter/divider: money and time with respect to your trading goals. We are convinced that it will help you become the",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 11,
+   "kya": "Front matter/divider: Acknowledgements There are many that have made this book, and its work, possible. We have been bless",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "Chapter 1 Do You Fail in Trading? Mind Your Game We hear so many get-rich-quick schemes surfacing around us. D",
+   "seekh": "Chapter 1 Do You Fail in Trading? Mind Your Game We hear so many get-rich-quick schemes surfacing around us. D",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 13,
+   "kya": "A person should finish at least 16 years of education before becoming a surgeon. If that profession calls for ",
+   "seekh": "A person should finish at least 16 years of education before becoming a surgeon. If that profession calls for",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "review these qualities to align with your Bigger Whys. Do you want to be a loser or a winner? We suggest that ",
+   "seekh": "review these qualities to align with your Bigger Whys. Do you want to be a loser or a winner? We suggest that",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "Larry Hite Let us narrate the story of Mr Pramod and what happened with his portfolio when he traded based on ",
+   "seekh": "Larry Hite Let us narrate the story of Mr Pramod and what happened with his portfolio when he traded based on",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 16,
+   "kya": "The entire process, without proper knowledge and with greed for quick money, dug a hole of more than 50% in Pr",
+   "seekh": "The entire process, without proper knowledge and with greed for quick money, dug a hole of more than 50% in Pr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "update your trading journal. Writing, reviewing...",
+   "seekh": "Journal loop: write -> review -> adapt is the compounding mechanism.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 18,
+   "kya": "Chapter 2 Seek the Basics Fun-da-mental or Tech-niche-uncle One of our friends is crazy about cars. He keeps c",
+   "seekh": "Chapter 2 Seek the Basics Fun-da-mental or Tech-niche-uncle One of our friends is crazy about cars. He keeps c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "Price analysis is applicable to any tradable instrument and is almost similar across various asset classes. In",
+   "seekh": "Price analysis is applicable to any tradable instrument and is almost similar across various asset classes. In",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 20,
+   "kya": "period over the selected time frame. This chart will not contain open, high or low values of the period. This ",
+   "seekh": "period over the selected time frame. This chart will not contain open, high or low values of the period. This",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 21,
+   "kya": "Image 2.2—Bar chart formation The opening price is the horizontal dash on the left, and the closing price is r",
+   "seekh": "Image 2.2—Bar chart formation The opening price is the horizontal dash on the left, and the closing price is r",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 22,
+   "kya": "Candlestick Chart The candlestick chart was invented in Japan over 300 years ago. This is the most popular cha",
+   "seekh": "Candlestick Chart The candlestick chart was invented in Japan over 300 years ago. This is the most popular cha",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "Image 2.4 (b)—NIFTY candlestick chart (TradingView) In a daily candlestick chart, a candle represents a day. S",
+   "seekh": "Image 2.4 (b)—NIFTY candlestick chart (TradingView) In a daily candlestick chart, a candle represents a day. S",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 24,
+   "kya": "Image 2.5—Uptrend according to Dow theory An uptrend consists of a series of Higher Lows (HL) and Higher Highs",
+   "seekh": "Image 2.5—Uptrend according to Dow theory An uptrend consists of a series of Higher Lows (HL) and Higher Highs",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 25,
+   "kya": "Image 2.7—Downtrend according to Dow theory A downtrend consists of series of Lower Lows (LL) and Lower Highs ",
+   "seekh": "Image 2.7—Downtrend according to Dow theory A downtrend consists of series of Lower Lows (LL) and Lower Highs",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 26,
+   "kya": "Image 2.9—Sideways trend according to Dow theory When the price starts making the same Lows and the same Highs",
+   "seekh": "Image 2.9—Sideways trend according to Dow theory When the price starts making the same Lows and the same Highs",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 27,
+   "kya": "challenging task to identify the beginning of the uptrend and the beginning of the downtrend. Dow theory helps",
+   "seekh": "challenging task to identify the beginning of the uptrend and the beginning of the downtrend. Dow theory helps",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 28,
+   "kya": "Image 2.12—End of a downtrend in BANKNIFTY (TradingView) Image 2.13—End of a downtrend in TATA MOTORS (Trading",
+   "seekh": "Image 2.12—End of a downtrend in BANKNIFTY (TradingView) Image 2.13—End of a downtrend in TATA MOTORS (Trading",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 29,
+   "kya": "Image 2.14—End of a downtrend in IGL (TradingView) Image 2.15—End of a downtrend in BAJAJ AUTO (TradingView) E",
+   "seekh": "Image 2.14—End of a downtrend in IGL (TradingView) Image 2.15—End of a downtrend in BAJAJ AUTO (TradingView) E",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 30,
+   "kya": "Image 2.16—End of an uptrend As shown in the above image, the first price stops forming higher lows (HL) and h",
+   "seekh": "Image 2.16—End of an uptrend As shown in the above image, the first price stops forming higher lows (HL) and h",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 31,
+   "kya": "Image 2.18—End of an uptrend in BANK NIFTY (TradingView) Image 2.19—End of an uptrend in PNB (TradingView)",
+   "seekh": "Image 2.18—End of an uptrend in BANK NIFTY (TradingView) Image 2.19—End of an uptrend in PNB (TradingView)",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 32,
+   "kya": "Image 2.20—End of an uptrend in VIJAYA BANK (TradingView) So, if you are a part-time investor in the market or",
+   "seekh": "Image 2.20—End of an uptrend in VIJAYA BANK (TradingView) So, if you are a part-time investor in the market or",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 33,
+   "kya": "correct time frame: holding period vs suitable chart TF.",
+   "seekh": "Timeframe must match holding period - mismatch = noise trades.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 34,
+   "kya": "stop loss (SL) at 1,218. So the total risk is...",
+   "seekh": "Position risk = (entry-SL) x qty, computed before entry.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 35,
+   "kya": "Chapter 3 Mastery No Longer a Mystery! As said by Albert Einstein: “Only one who devotes himself to a cause wi",
+   "seekh": "Chapter 3 Mastery No Longer a Mystery! As said by Albert Einstein: “Only one who devotes himself to a cause wi",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 36,
+   "kya": "prevent the price from rising. At this level, sellers are more inclined towards selling and buyers are less in",
+   "seekh": "prevent the price from rising. At this level, sellers are more inclined towards selling and buyers are less in",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 37,
+   "kya": "Image 3.1—Support (TradingView) Image 3.2—Resistance (TradingView) Support Turning into Resistance Another imp",
+   "seekh": "Image 3.1—Support (TradingView) Image 3.2—Resistance (TradingView) Support Turning into Resistance Another imp",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "this level, the chance of more supply is high, hence causing resistance. Image 3.3—Support acting as resistanc",
+   "seekh": "this level, the chance of more supply is high, hence causing resistance. Image 3.3—Support acting as resistanc",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 39,
+   "kya": "Image 3.4—Resistance acting as support (TradingView) Trend Line Support or Resistance Trend lines are very imp",
+   "seekh": "Image 3.4—Resistance acting as support (TradingView) Trend Line Support or Resistance Trend lines are very imp",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 40,
+   "kya": "Image 3.6—Downtrend resistance line (TradingView) Volume Volume is one of the most critical factors that give ",
+   "seekh": "Image 3.6—Downtrend resistance line (TradingView) Volume Volume is one of the most critical factors that give",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 41,
+   "kya": "Rather than getting confused between different types of trading with different time frames of trading, it’s wi",
+   "seekh": "Rather than getting confused between different types of trading with different time frames of trading, it’s wi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 42,
+   "kya": "trend following. In a test match, you may lose your wicket quite a few times for lower scores, but you get you",
+   "seekh": "trend following. In a test match, you may lose your wicket quite a few times for lower scores, but you get you",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 43,
+   "kya": "price moving in a range causes you to wait for the right opportunity and can test your patience. Swing trading",
+   "seekh": "price moving in a range causes you to wait for the right opportunity and can test your patience. Swing trading",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 44,
+   "kya": "more than 1:3 risk-rewards. But traders f...",
+   "seekh": "Demand >=1:3 RR or skip - expectancy arithmetic.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 45,
+   "kya": "Chapter 4 Follow One or Follow None—Indicators Demystified Indicators Indeed All technical indicators availabl",
+   "seekh": "Chapter 4 Follow One or Follow None—Indicators Demystified Indicators Indeed All technical indicators availabl",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 46,
+   "kya": "Momentum Indicators These indicators are used to measure the speed of a script in a given period. Short-term t",
+   "seekh": "Momentum Indicators These indicators are used to measure the speed of a script in a given period. Short-term t",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 47,
+   "kya": "But what happens when a corporate person wears sports shoes to his office? Similarly, think of the consequence",
+   "seekh": "But what happens when a corporate person wears sports shoes to his office? Similarly, think of the consequence",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 48,
+   "kya": "control. Similarly, if the –DMI is above the +DMI, the bears are in control of the bulls. Hence, a trader can ",
+   "seekh": "control. Similarly, if the –DMI is above the +DMI, the bears are in control of the bulls. Hence, a trader can",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 49,
+   "kya": "Trend Reversal System The ADX indicator can also be used to identify trend reversals. So a trader can plan a l",
+   "seekh": "Trend Reversal System The ADX indicator can also be used to identify trend reversals. So a trader can plan a l",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 50,
+   "kya": "Image 4.5—Daily chart of ESCORTS with an ADX indicator (TradingView) Many traders use oscillators like RSI or ",
+   "seekh": "Image 4.5—Daily chart of ESCORTS with an ADX indicator (TradingView) Many traders use oscillators like RSI or",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 51,
+   "kya": "current trend and the beginning of a new one. Image 4.7—Daily chart of DLF showing RSI bullish divergence (Tra",
+   "seekh": "current trend and the beginning of a new one. Image 4.7—Daily chart of DLF showing RSI bullish divergence (Tra",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 52,
+   "kya": "Image 4.8—Daily chart of BHARATFIN showing a BB Squeeze (TradingView) Image 4.9—Hourly chart of BHARATFINANCE ",
+   "seekh": "Image 4.8—Daily chart of BHARATFIN showing a BB Squeeze (TradingView) Image 4.9—Hourly chart of BHARATFINANCE",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "in a professional manner. If you are intelligent, you will have diplomatic views in all your discussions and c",
+   "seekh": "in a professional manner. If you are intelligent, you will have diplomatic views in all your discussions and c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 54,
+   "kya": "Image 4.11—Daily chart of NIFTY showing RSI levels between 40 and 60 during a sideways market (TradingView) Im",
+   "seekh": "Image 4.11—Daily chart of NIFTY showing RSI levels between 40 and 60 during a sideways market (TradingView) Im",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 55,
+   "kya": "Uptrend RSI above 60; sideways RSI 40-60.",
+   "seekh": "RSI regime map: >60 uptrend, 40-60 range - regime before signal.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 56,
+   "kya": "Image 4.13—NIFTY showing overbought and oversold conditions (TradingView) If you use the above concept for you",
+   "seekh": "Image 4.13—NIFTY showing overbought and oversold conditions (TradingView) If you use the above concept for you",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 57,
+   "kya": "Image 4.14—Failure of ‘overbought’ condition in an uptrend in HDFC BANK (TradingView) Image 4.15—Failure of ‘o",
+   "seekh": "Image 4.14—Failure of ‘overbought’ condition in an uptrend in HDFC BANK (TradingView) Image 4.15—Failure of ‘o",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 58,
+   "kya": "Image 4.16—Failure of ‘oversold’ condition in a downtrend in RELIANCE INFRA (example 1) (TradingView) Image 4.",
+   "seekh": "Image 4.16—Failure of ‘oversold’ condition in a downtrend in RELIANCE INFRA (example 1) (TradingView) Image 4.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 59,
+   "kya": "Image 4.18—RSI zone that explains the trend The above image explains the right way to use RSI. When the RSI va",
+   "seekh": "Image 4.18—RSI zone that explains the trend The above image explains the right way to use RSI. When the RSI va",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 60,
+   "kya": "Image 4.20—RELIANCE chart showing uptrend when the RSI is above 60 (TradingView) Image 4.21—APOLLO TYRE chart ",
+   "seekh": "Image 4.20—RELIANCE chart showing uptrend when the RSI is above 60 (TradingView) Image 4.21—APOLLO TYRE chart",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 61,
+   "kya": "make short trades (or exit if you are holding long positions) at this point. This is shown in the image below.",
+   "seekh": "make short trades (or exit if you are holding long positions) at this point. This is shown in the image below.",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 62,
+   "kya": "Image 4.23—BANKNIFTY chart showing RSI bullish divergence (TradingView) Why Is It A Bad Idea to Use These Conc",
+   "seekh": "Image 4.23—BANKNIFTY chart showing RSI bullish divergence (TradingView) Why Is It A Bad Idea to Use These Conc",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 63,
+   "kya": "Image 4.25—ESCORTS chart showing the failure of bearish divergence (TradingView) Image 4.26—Failure of bearish",
+   "seekh": "Image 4.25—ESCORTS chart showing the failure of bearish divergence (TradingView) Image 4.26—Failure of bearish",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 64,
+   "kya": "Image 4.27—Failure of bearish divergence 3 times in the NIFTY chart (TradingView) From the above images, it is",
+   "seekh": "Image 4.27—Failure of bearish divergence 3 times in the NIFTY chart (TradingView) From the above images, it is",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 65,
+   "kya": "Image 4.28—RSI hidden bullish and bearish divergences The above image shows the formation of both hidden bulli",
+   "seekh": "Image 4.28—RSI hidden bullish and bearish divergences The above image shows the formation of both hidden bulli",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 66,
+   "kya": "Image 4.30—CEAT LTD charts showing hidden bullish divergence (TradingView) Image 4.31—HDFC BANK charts showing",
+   "seekh": "Image 4.30—CEAT LTD charts showing hidden bullish divergence (TradingView) Image 4.31—HDFC BANK charts showing",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 67,
+   "kya": "Image 4.32—NIFTY chart showing hidden bearish divergence (TradingView) Image 4.33—YES BANK chart showing hidde",
+   "seekh": "Image 4.32—NIFTY chart showing hidden bearish divergence (TradingView) Image 4.33—YES BANK chart showing hidde",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "Image 4.34—SAIL chart showing hidden bearish divergence (TradingView) If you look at all the above charts, hid",
+   "seekh": "Image 4.34—SAIL chart showing hidden bearish divergence (TradingView) If you look at all the above charts, hid",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 69,
+   "kya": "Abhimanyu knew entry, not exit.",
+   "seekh": "ENTRY-WITHOUT-EXIT = Abhimanyu trap: plan exit before entry.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 70,
+   "kya": "Despite his incomplete knowledge of the technique, Abhimanyu entered the formation and overcame one circle aft",
+   "seekh": "Despite his incomplete knowledge of the technique, Abhimanyu entered the formation and overcame one circle aft",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 71,
+   "kya": "3) Where is your anticipated exit to book profits based on your exit mechanism? 4) What is the amount you are ",
+   "seekh": "3) Where is your anticipated exit to book profits based on your exit mechanism? 4) What is the amount you are",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 72,
+   "kya": "Image 5.1—Daily chart of MOTHERSON SUMI showing ideal entry point (TradingView) If you look at the above chart",
+   "seekh": "Image 5.1—Daily chart of MOTHERSON SUMI showing ideal entry point (TradingView) If you look at the above chart",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 73,
+   "kya": "Similarly, in the Reliance script above, the trend is clearly down, the price is near the resistance trend lin",
+   "seekh": "Similarly, in the Reliance script above, the trend is clearly down, the price is near the resistance trend lin",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 74,
+   "kya": "candle, keeping the SL below the swing low. You can see the trade result in the below image. Image 5.4—Daily c",
+   "seekh": "candle, keeping the SL below the swing low. You can see the trade result in the below image. Image 5.4—Daily c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 75,
+   "kya": "provides the rest of the confirmation. So the ideal entry for a short trade is below the low of the breakout c",
+   "seekh": "provides the rest of the confirmation. So the ideal entry for a short trade is below the low of the breakout c",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 76,
+   "kya": "Image 5.7—Daily chart of GLENMARK showing the breakdown (TradingView) If you look at the chart of Glenmark giv",
+   "seekh": "Image 5.7—Daily chart of GLENMARK showing the breakdown (TradingView) If you look at the chart of Glenmark giv",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 77,
+   "kya": "the trend line, and hence breakout traders can place the entry for their long trade above the high of the brea",
+   "seekh": "the trend line, and hence breakout traders can place the entry for their long trade above the high of the brea",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 78,
+   "kya": "To avoid such a pathetic situation... SL placement.",
+   "seekh": "Stop placement by structure (swing low), not by pain tolerance.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 79,
+   "kya": "placed at Rs.120 and so on. A risk-reward-based exit can take place in broadly 2 situations. The trader might ",
+   "seekh": "placed at Rs.120 and so on. A risk-reward-based exit can take place in broadly 2 situations. The trader might",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 80,
+   "kya": "The process of modifying your initial stop loss in the direction of your anticipated move of the underlying is",
+   "seekh": "The process of modifying your initial stop loss in the direction of your anticipated move of the underlying is",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 81,
+   "kya": "When the price moves in the expected direction and breaks the previous swing high, our SL can be pushed ahead ",
+   "seekh": "When the price moves in the expected direction and breaks the previous swing high, our SL can be pushed ahead",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 82,
+   "kya": "Image 5.13—15-minute chart of NIFTY showing time-based exit (TradingView) If you look at the above 15-minute c",
+   "seekh": "Image 5.13—15-minute chart of NIFTY showing time-based exit (TradingView) If you look at the above 15-minute c",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 83,
+   "kya": "reducing the profit up to 50%. The critical advantage to the dynamic exit is that the trader will profit in bo",
+   "seekh": "reducing the profit up to 50%. The critical advantage to the dynamic exit is that the trader will profit in bo",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 84,
+   "kya": "Chapter 6 Risks Ahead - in general...",
+   "seekh": "Risk chapter: gap risk, event risk, leverage risk inventory.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 85,
+   "kya": "portfolio diversification, used by long-term investors, which ensures that even if a few picks fail, it will n",
+   "seekh": "portfolio diversification, used by long-term investors, which ensures that even if a few picks fail, it will n",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 86,
+   "kya": "causing the price to open at 22% below your entry price. Due to this unforeseen incident, you decide to exit t",
+   "seekh": "causing the price to open at 22% below your entry price. Due to this unforeseen incident, you decide to exit t",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 87,
+   "kya": "Image 6.1—Daily chart of CEAT LTD (TradingView) If you look at the above CEAT Ltd chart, an entry can be taken",
+   "seekh": "Image 6.1—Daily chart of CEAT LTD (TradingView) If you look at the above CEAT Ltd chart, an entry can be taken",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 88,
+   "kya": "You risk 2% of account - Rs 2,000 - on each trade.",
+   "seekh": "2%-per-trade capital preservation rule.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 89,
+   "kya": "Position sizing will take care of the risk per trade. However, a trader should have an overall money managemen",
+   "seekh": "Position sizing will take care of the risk per trade. However, a trader should have an overall money managemen",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 90,
+   "kya": "your capital, which is a necessity for a trader. In the same example of Reliance, you would have lost only 0.5",
+   "seekh": "your capital, which is a necessity for a trader. In the same example of Reliance, you would have lost only 0.5",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 91,
+   "kya": "Chapter 7 Golden Rule of Holding Whenever we buy a property or gold, we tend to hold it for a longer period of",
+   "seekh": "Chapter 7 Golden Rule of Holding Whenever we buy a property or gold, we tend to hold it for a longer period of",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 92,
+   "kya": "Image 7.1—Daily chart of AURO PHARMA showing the end of an uptrend (TradingView) If you look at the above char",
+   "seekh": "Image 7.1—Daily chart of AURO PHARMA showing the end of an uptrend (TradingView) If you look at the above char",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 93,
+   "kya": "Image 7.2—Daily chart of NIFTY showing the end of an uptrend (TradingView) The above chart shows a reversal us",
+   "seekh": "Image 7.2—Daily chart of NIFTY showing the end of an uptrend (TradingView) The above chart shows a reversal us",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 94,
+   "kya": "Image 7.3—Head and Shoulders Pattern Image 7.4—Inverse Head and Shoulder Pattern",
+   "seekh": "Image 7.3—Head and Shoulders Pattern Image 7.4—Inverse Head and Shoulder Pattern",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 95,
+   "kya": "Image 7.5—Cup-and-Handle Pattern Image 7.6—Symmetrical Triangle Pattern",
+   "seekh": "Image 7.5—Cup-and-Handle Pattern Image 7.6—Symmetrical Triangle Pattern",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 96,
+   "kya": "Image 7.7—Bullish Flag Pattern Flexi-Fixing As we discussed earlier, there are only 3 major trading patterns, ",
+   "seekh": "Image 7.7—Bullish Flag Pattern Flexi-Fixing As we discussed earlier, there are only 3 major trading patterns,",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 97,
+   "kya": "(25%) at the target point, carry the remaining...",
+   "seekh": "Flexi-fixing: partial profit + trail remainder with entry as SL.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 98,
+   "kya": "entry price as the SL until it shows a reversal in the trend. Traders can carry less position (10-25%) if they",
+   "seekh": "entry price as the SL until it shows a reversal in the trend. Traders can carry less position (10-25%) if they",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 99,
+   "kya": "Image 7.10 (a)—News heading on 26/07/2017 from a financial website Image 7.10 (b)—News heading on 26/07/2017 f",
+   "seekh": "Image 7.10 (a)—News heading on 26/07/2017 from a financial website Image 7.10 (b)—News heading on 26/07/2017 f",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 100,
+   "kya": "Image 7.11 (a)—News heading on 27/07/2017 before market open from a leading financial source Image 7.11 (b)—Da",
+   "seekh": "Image 7.11 (a)—News heading on 27/07/2017 before market open from a leading financial source Image 7.11 (b)—Da",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 101,
+   "kya": "Chapter 8 Journey with the Journal - fields.",
+   "seekh": "Journal fields: qty, entry reason, planned SL, target, result.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 102,
+   "kya": "She continued, ‘As I studied, analysed, and reviewed my journal over the years, paying particular attention to",
+   "seekh": "She continued, ‘As I studied, analysed, and reviewed my journal over the years, paying particular attention to",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 103,
+   "kya": "4) Quantity. 5) Entry Reasons. 6) Planned Stop Loss. 7) Planned Target. 8) A screenshot of the script before e",
+   "seekh": "4) Quantity. 5) Entry Reasons. 6) Planned Stop Loss. 7) Planned Target. 8) A screenshot of the script before e",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 104,
+   "kya": "Total Profit/Loss: How much total money you made or lost on the trade. Screenshots: Attach screenshots before ",
+   "seekh": "Total Profit/Loss: How much total money you made or lost on the trade. Screenshots: Attach screenshots before",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 105,
+   "kya": "patterns that you may not have discovered. Traders can ask the following questions if they find it difficult t",
+   "seekh": "patterns that you may not have discovered. Traders can ask the following questions if they find it difficult t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 106,
+   "kya": "If you now understood what was happening in the market and where your analysis had gone wrong, not only will y",
+   "seekh": "If you now understood what was happening in the market and where your analysis had gone wrong, not only will y",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 107,
+   "kya": "15-minute intraday chart of NIFTY. For a moment, assume you will make a long trade after seeing a false breako",
+   "seekh": "15-minute intraday chart of NIFTY. For a moment, assume you will make a long trade after seeing a false breako",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 108,
+   "kya": "Image 8.3—NIFTY 15-minute Chart (adding positions) (TradingView) Do you think the explanation in Case 3 is the",
+   "seekh": "Image 8.3—NIFTY 15-minute Chart (adding positions) (TradingView) Do you think the explanation in Case 3 is the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 109,
+   "kya": "Trade Explanation: First Entry : 10,155 SL : 10,138 So Total Risk = 17 points Second Entry : 10,162 SL : 10,15",
+   "seekh": "Trade Explanation: First Entry : 10,155 SL : 10,138 So Total Risk = 17 points Second Entry : 10,162 SL : 10,15",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 110,
+   "kya": "This means that with a risk of 17 points, we generated 182 points profit. This is whopping 1:10 risk-reward tr",
+   "seekh": "This means that with a risk of 17 points, we generated 182 points profit. This is whopping 1:10 risk-reward tr",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 111,
+   "kya": "Chapter 9 Mind Shift—Average Employee to Successful Entrepreneur Trading vs Small Business Even though the rap",
+   "seekh": "Chapter 9 Mind Shift—Average Employee to Successful Entrepreneur Trading vs Small Business Even though the rap",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "Management Sales and Marketing Different types Not applicable Legal aspects and government policies Affects th",
+   "seekh": "Management Sales and Marketing Different types Not applicable Legal aspects and government policies Affects th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 113,
+   "kya": "costs are way lower, compared to any traditional small business. Even if a trader decides to do it all by hims",
+   "seekh": "costs are way lower, compared to any traditional small business. Even if a trader decides to do it all by hims",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 114,
+   "kya": "with him. 4) My spouse doesn’t understand the importance of money. 5) My parents don’t agree with me. 6) I don",
+   "seekh": "with him. 4) My spouse doesn’t understand the importance of money. 5) My parents don’t agree with me. 6) I don",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 115,
+   "kya": "If you are satisfied, plan the following activities: 1) Make a list of things you want to achieve in your life",
+   "seekh": "If you are satisfied, plan the following activities: 1) Make a list of things you want to achieve in your life",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 116,
+   "kya": "kick 10,000 times.’ Deploy Less Technical Indicators If you recall our earlier explanation, all indicators are",
+   "seekh": "kick 10,000 times.’ Deploy Less Technical Indicators If you recall our earlier explanation, all indicators are",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 117,
+   "kya": "even try to understand it. Because of their partial knowledge of the concept, they can visualise a trading opp",
+   "seekh": "even try to understand it. Because of their partial knowledge of the concept, they can visualise a trading opp",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 118,
+   "kya": "event or initial losses may have slowed down or temporarily halted them on the way to achieving their goals. S",
+   "seekh": "event or initial losses may have slowed down or temporarily halted them on the way to achieving their goals. S",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 119,
+   "kya": "Chapter 10 I Wish I Had a Mentor As defined in the dictionary a mentor is an experienced and trusted adviser. ",
+   "seekh": "Chapter 10 I Wish I Had a Mentor As defined in the dictionary a mentor is an experienced and trusted adviser.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 120,
+   "kya": "to achieve a certain amount of money in trading by your own methodological efforts, it may take a considerable",
+   "seekh": "to achieve a certain amount of money in trading by your own methodological efforts, it may take a considerable",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 121,
+   "kya": "quite comfortable to commit this mistake in all aspects of life. In his book Tipping Point, Malcolm Gladwell n",
+   "seekh": "quite comfortable to commit this mistake in all aspects of life. In his book Tipping Point, Malcolm Gladwell n",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 122,
+   "kya": "Manage Expectations and Build Trust Mentoring takes time and implies sacrifices for both the mentor and the me",
+   "seekh": "Manage Expectations and Build Trust Mentoring takes time and implies sacrifices for both the mentor and the me",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 123,
+   "kya": "Jones started fund management in September 1984 with a total fund of $1.5 million. Within a period of 4 years,",
+   "seekh": "Jones started fund management in September 1984 with a total fund of $1.5 million. Within a period of 4 years,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 124,
+   "kya": "Interviews",
+   "seekh": "Interviews",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 125,
+   "kya": "Surabhi Chauhan Introduction Surabhi Chauhan is one of the youngest female traders and fund managers. She star",
+   "seekh": "Surabhi Chauhan Introduction Surabhi Chauhan is one of the youngest female traders and fund managers. She star",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 126,
+   "kya": "stocks. After gaining strong experience, I resigned from my job and started trading full time. Over time, I ma",
+   "seekh": "stocks. After gaining strong experience, I resigned from my job and started trading full time. Over time, I ma",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 127,
+   "kya": "only commercially available material used in these EAFs. Thus this increased demand for electrodes, which rais",
+   "seekh": "only commercially available material used in these EAFs. Thus this increased demand for electrodes, which rais",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 128,
+   "kya": "Soumya Malani Introduction Soumya Malani is the co-founder of Sharebazaar app. He serves as a faculty member i",
+   "seekh": "Soumya Malani Introduction Soumya Malani is the co-founder of Sharebazaar app. He serves as a faculty member i",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 129,
+   "kya": "Once I get the sector or stock by looking at the charts, I try to study them fundamentally to see what kind of",
+   "seekh": "Once I get the sector or stock by looking at the charts, I try to study them fundamentally to see what kind of",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 130,
+   "kya": "with allocation. However, playing with allocation didn’t actually mean that I kept entering and exiting the st",
+   "seekh": "with allocation. However, playing with allocation didn’t actually mean that I kept entering and exiting the st",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 131,
+   "kya": "to discover myself as a trader. Another strict rule I started to follow in my techno-funda approach was to nev",
+   "seekh": "to discover myself as a trader. Another strict rule I started to follow in my techno-funda approach was to nev",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 132,
+   "kya": "What Books Do You Recommend Traders Read? One up on Wall Street by Peter Lynch This was the first book I read ",
+   "seekh": "What Books Do You Recommend Traders Read? One up on Wall Street by Peter Lynch This was the first book I read",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 133,
+   "kya": "Jaychandran Introduction Jaychandran is one of the top market profile traders in India. He is very active on T",
+   "seekh": "Jaychandran Introduction Jaychandran is one of the top market profile traders in India. He is very active on T",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 134,
+   "kya": "am fortunate to have wonderful parents who agreed with my decision and supported me in my new venture. So the ",
+   "seekh": "am fortunate to have wonderful parents who agreed with my decision and supported me in my new venture. So the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 135,
+   "kya": "a small trader to a big trader. I thought that trading concepts were the same for any capital. Because of my c",
+   "seekh": "a small trader to a big trader. I thought that trading concepts were the same for any capital. Because of my c",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 136,
+   "kya": "Prem Doshi Introduction Prem Doshi is a trader, value investor and stockbroker. He started trading and investi",
+   "seekh": "Prem Doshi Introduction Prem Doshi is a trader, value investor and stockbroker. He started trading and investi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 137,
+   "kya": "analysis, discuss picking one core multi-bagger stock for the portfolio and trade in short-term and intraday, ",
+   "seekh": "analysis, discuss picking one core multi-bagger stock for the portfolio and trade in short-term and intraday,",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 138,
+   "kya": "As you can see in the above chart, the stock was in an early stage of a higher high, higher low pattern. When ",
+   "seekh": "As you can see in the above chart, the stock was in an early stage of a higher high, higher low pattern. When",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 139,
+   "kya": "Nav Bhaiya How Did You Start Trading? In 2006–07, my father’s maternal uncle, Shree Mohan Lal Ji Daga (my ment",
+   "seekh": "Nav Bhaiya How Did You Start Trading? In 2006–07, my father’s maternal uncle, Shree Mohan Lal Ji Daga (my ment",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 140,
+   "kya": "style accordingly. Tough times made me learn money management in a unique way. I have always used that learnin",
+   "seekh": "style accordingly. Tough times made me learn money management in a unique way. I have always used that learnin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 141,
+   "kya": "Sometimes, the target is achieved before the strategy plays out. In that case, I book half the trade and trail",
+   "seekh": "Sometimes, the target is achieved before the strategy plays out. In that case, I book half the trade and trail",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 142,
+   "kya": "of recouping the loss is higher. But this can only happen after booking the loss. Holding on to losing positio",
+   "seekh": "of recouping the loss is higher. But this can only happen after booking the loss. Holding on to losing positio",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 143,
+   "kya": "D Pavan Kumar Introduction Pavan is an intraday trader, trainer and research analyst, popularly known as Wolf ",
+   "seekh": "D Pavan Kumar Introduction Pavan is an intraday trader, trainer and research analyst, popularly known as Wolf",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 144,
+   "kya": "market data, which yielded good results. Due to a lack of capital to trade, I applied for certification in equ",
+   "seekh": "market data, which yielded good results. Due to a lack of capital to trade, I applied for certification in equ",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 145,
+   "kya": "trading is a dangerously addictive skill.",
+   "seekh": "Addiction warning: overtrading is the retail killer.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 146,
+   "kya": "Mohak Pachisia Introduction Mohak Pachisia is a full-time trader and a technical trading trainer. He is a Char",
+   "seekh": "Mohak Pachisia Introduction Mohak Pachisia is a full-time trader and a technical trading trainer. He is a Char",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 147,
+   "kya": "I am a firm believer that one should trade with the trend in most cases and identify the time frame of the tra",
+   "seekh": "I am a firm believer that one should trade with the trend in most cases and identify the time frame of the tra",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 148,
+   "kya": "traded, and began understanding markets and trading in a new light. I think failures are an inevitable part of",
+   "seekh": "traded, and began understanding markets and trading in a new light. I think failures are an inevitable part of",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 149,
+   "kya": "The entry and exit areas have been marked out. Around 40% on a futures trade. There have been many trades on t",
+   "seekh": "The entry and exit areas have been marked out. Around 40% on a futures trade. There have been many trades on t",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 150,
+   "kya": "comfort of zero risk. You need to give up to go up. One must learn to sail through the transitions of the mark",
+   "seekh": "comfort of zero risk. You need to give up to go up. One must learn to sail through the transitions of the mark",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 151,
+   "kya": "The Art Of Thinking Clearly by Rolf Dobelli (not market-related but useful to train your thinking independentl",
+   "seekh": "The Art Of Thinking Clearly by Rolf Dobelli (not market-related but useful to train your thinking independentl",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 152,
+   "kya": "“Money is made by sitting, not trading.” – Jesse Livermore “Throughout my financial career, I have continually",
+   "seekh": "“Money is made by sitting, not trading.” – Jesse Livermore “Throughout my financial career, I have continually",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 153,
+   "kya": "– Marty Schwartz “The goal of a successful trader is to make the best trades. Money is secondary.” – Alexander",
+   "seekh": "– Marty Schwartz “The goal of a successful trader is to make the best trades. Money is secondary.” – Alexander",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 154,
+   "kya": "you.” – Dave Ramsey “Too many people spend money they earned..to buy things they don’t want..to impress people",
+   "seekh": "you.” – Dave Ramsey “Too many people spend money they earned..to buy things they don’t want..to impress people",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 155,
+   "kya": "fortune.” – Jim Rohn “Price is what you pay; value is what you get.” – Warren Buffet “There is a huge differen",
+   "seekh": "fortune.” – Jim Rohn “Price is what you pay",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 156,
+   "kya": "it.” – Thomas Jefferson “All you need is one pattern to make a living.” – Linda Raschke “Your deepest pain is ",
+   "seekh": "it.” – Thomas Jefferson “All you need is one pattern to make a living.” – Linda Raschke “Your deepest pain is",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 157,
+   "kya": "“It’s not how much money you make, but how much money you keep, how hard it works for you, and how many genera",
+   "seekh": "“It’s not how much money you make, but how much money you keep, how hard it works for you, and how many genera",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 158,
+   "kya": "love money.” – Jackie Mason “If you have trouble imagining a 20% loss in the stock market, you shouldn’t be in",
+   "seekh": "love money.” – Jackie Mason “If you have trouble imagining a 20% loss in the stock market, you shouldn’t be in",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 159,
+   "kya": "– Ed Seykota “If you would know the value of money, go and try to borrow some.” – Benjamin Franklin “Money is ",
+   "seekh": "– Ed Seykota “If you would know the value of money, go and try to borrow some.” – Benjamin Franklin “Money is",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 160,
+   "kya": "“There is no single market secret to discover, no single correct way to trade the markets. Those seeking the o",
+   "seekh": "“There is no single market secret to discover, no single correct way to trade the markets. Those seeking the o",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 161,
+   "kya": "– Michael Carr “It’s not whether you’re right or wrong that’s important, it’s how much money you make when you",
+   "seekh": "– Michael Carr “It’s not whether you’re right or wrong that’s important, it’s how much money you make when you",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 162,
+   "kya": "“Money is the best deodorant.” – Elizabeth Taylor “The four most dangerous words in investing are: This time i",
+   "seekh": "“Money is the best deodorant.” – Elizabeth Taylor “The four most dangerous words in investing are: This time i",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 163,
+   "kya": "“In the short run, the market is a voting machine, but in the long run it is a weighing machine.” – Benjamin G",
+   "seekh": "“In the short run, the market is a voting machine, but in the long run it is a weighing machine.” – Benjamin G",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 164,
+   "kya": "people are willing to pay us a lot to make money for them.” – Monroe Trout “Trade What’s Happening…Not What Yo",
+   "seekh": "people are willing to pay us a lot to make money for them.” – Monroe Trout “Trade What’s Happening…Not What Yo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 165,
+   "kya": "“The goal of a successful trader is to make the best trades. Money is secondary.” – Alexander Elder “In invest",
+   "seekh": "“The goal of a successful trader is to make the best trades. Money is secondary.” – Alexander Elder “In invest",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 166,
+   "kya": "– Burt Dohmen “Understand from whom and why you are getting “hot” tips.” “Confidence is not “I will profit on ",
+   "seekh": "– Burt Dohmen “Understand from whom and why you are getting “hot” tips.” “Confidence is not “I will profit on",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 167,
+   "kya": "“A trade is not connected to another, unless you let.” “I’ll keep reducing my trading size as long as I’m losi",
+   "seekh": "“A trade is not connected to another, unless you let.” “I’ll keep reducing my trading size as long as I’m losi",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 168,
+   "kya": "Acknowledgements / about / publishing.",
+   "seekh": "Context only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/trade_and_grow_rich_fulltext.txt); Indian-market retail trading + mentor interviews.",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 3,
+   "NO-BAKE": 165
+  },
+  "torch": {
+   "none": 81,
+   "protect": 28,
+   "direction": 41,
+   "loss-kam": 18
+  }
+ },
+ "zero_miss_check": {
+  "total": 168,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "stem": "titz",
+ "artifact": "pagemap_book17_titz",
+ "book": "BOOK#17 Trading in the Zone - Mark Douglas (2000)",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book17_titz",
+ "pages_total": 143,
+ "note": "PDF page = fulltext ===PAGE n=== (books/trading_in_the_zone_fulltext.txt); trading psychology doctrine.",
+ "chapters": {
+  "front": [
+   1,
+   15
+  ],
+  "CH1-road": [
+   16,
+   25
+  ],
+  "CH2-lure": [
+   26,
+   36
+  ],
+  "CH3-responsibility": [
+   37,
+   70
+  ],
+  "CH6-perspective": [
+   71,
+   100
+  ],
+  "CH9-beliefs": [
+   101,
+   109
+  ],
+  "CH10-impact": [
+   110,
+   120
+  ],
+  "CH11-trader": [
+   121,
+   143
+  ]
+ },
+ "cur": {
+  "24": [
+   "hard, cold reality of trading: every trade has an uncertain outcome.",
+   "FIVE TRUTHS #1: anything can happen on any single trade.",
+   "protect"
+  ],
+  "52": [
+   "stop expecting the market to give you anything or...",
+   "Responsibility shift: market owes you nothing.",
+   "protect"
+  ],
+  "54": [
+   "Our minds are designed to automatically block threatening information.",
+   "PAIN-AVOIDANCE BUG: mind hides threatening market info -> unmanaged losses.",
+   "protect"
+  ],
+  "75": [
+   "MARKETS MOST FUNDAMENTAL CHARACTERISTIC (it can...).",
+   "Anything can happen; edges only exist over sample sizes.",
+   "protect"
+  ],
+  "78": [
+   "participation is already reflected in the current price...",
+   "Present price already reflects all known participation.",
+   "direction"
+  ],
+  "85": [
+   "who have learned to think in probabilities are consistent...",
+   "PROBABILITY THINKING: consistency comes from thinking in distributions, not trades.",
+   "direction"
+  ],
+  "87": [
+   "open-ended - is unrealistic and potentially damaging.",
+   "Open-ended loss exposure is psychologically and financially damaging.",
+   "protect"
+  ],
+  "93": [
+   "a systematic way of taking profits, if you weren't...",
+   "Mechanical profit-taking removes discretion at exits.",
+   "direction"
+  ],
+  "130": [
+   "I AM A CONSISTENT WINNER BECAUSE: 1. I objectively identify...",
+   "Self-inventory creed: objective identification of edges.",
+   "direction"
+  ],
+  "141": [
+   "5. My risk is always defined before I enter a trade.",
+   "FIVE TRUTHS #5: risk pre-defined before entry - the non-negotiable rule.",
+   "protect"
+  ],
+  "142": [
+   "16. A trader's job is to identify patterns in the...",
+   "Job definition: pattern identification + probability-weighted execution.",
+   "direction"
+  ]
+ }
+}

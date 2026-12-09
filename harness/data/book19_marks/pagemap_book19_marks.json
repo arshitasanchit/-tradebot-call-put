@@ -1,0 +1,1284 @@
+{
+ "artifact": "pagemap_book19_marks",
+ "book": "BOOK#19 Mastering the Market Cycle - Howard Marks (2018)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 176,
+ "chapter_map": {
+  "front": "p1-9",
+  "I-study": "p10-16",
+  "II-nature": "p17-24",
+  "III-regularity": "p25-28",
+  "IV-economic": "p29-39",
+  "V-govt": "p40-42",
+  "VI-profits": "p43-46",
+  "VII-psychology": "p47-56",
+  "VIII-risk": "p57-75",
+  "IX-credit": "p76-87",
+  "X-distressed": "p88-91",
+  "XI-realestate": "p92-98",
+  "XII-together": "p99-110",
+  "XIII-cope": "p111-129",
+  "XIV-positioning": "p130-140",
+  "XV-limits": "p141-144",
+  "XVI-success": "p145-151",
+  "XVII-future": "p152-156",
+  "XVIII-essence": "p157-166",
+  "index": "p167-173",
+  "about": "p174-175",
+  "back": "p176-176"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/divider: Contents TitlePage Contents Copyright Dedication MemosfromHowardMarks Introduction WhyStudyCycles? T",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/divider: Thisbookpresentstheideasofitsauthor.Itisnotintendedtobeasubstituteforconsultation withafinancialprof",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: WithAllMyLove toNancy Jane,Justin,RosieandSam AndrewandRachel",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: “WhenIseememosfromHowardMarksinmymail,they’rethefirstthingIopenandread.I alwayslearnsomething.” —War",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: Introduction SevenyearsagoIwroteabookcalled TheMostImportantThing:UncommonSenseforthe ThoughtfulInve",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: It’smyprimarymessagethatweshouldpayattentiontocycles;perhapsIshouldsay“listento them.” Dictionary.co",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: andothers,includingSethKlarman,CharlieMunger,WarrenBuffett,BruceNewberg, MichaelMilken,JacobRothschi",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/divider: noteworthy quotationsfromothersorcitationsfrommybookandmemosthatIcan’t resistusingmorethanonce. Plea",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "Why study cycles: the odds change as our position in the cycle changes.",
+   "seekh": "CORE THESIS: cycle position shifts odds - process is probabilistic timing.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 11,
+   "kya": "produceinthefuture—usually intermsofearningsorcashflow—andwhatthoseprospects maketheassetworthtoday. Whatdoval",
+   "seekh": "produceinthefuture—usually intermsofearningsorcashflow—andwhatthoseprospects maketheassetworthtoday. Whatdoval",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "risk says we don't know what's going to happen.",
+   "seekh": "Risk = unknowability of future events, not volatility per se.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 13,
+   "kya": "Agoodwaytothinkaboutthesuperiorinvestordescribedaboveisassomeonewhoseinsight intotendenciespermitshimtotiltthe",
+   "seekh": "Agoodwaytothinkaboutthesuperiorinvestordescribedaboveisassomeonewhoseinsight intotendenciespermitshimtotiltthe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "cyclesandwherewestandinthem.Specifically: Areweclosetothebeginningofanupswing,orinthelatestages? Ifaparticular",
+   "seekh": "cyclesandwherewestandinthem.Specifically: Areweclosetothebeginningofanupswing,orinthelatestages? Ifaparticular",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 15,
+   "kya": "thattheoutlookforreturnsisnowtiltedinourfavor.Ourfavorablepositioninthecycles makesgainsmorelikelyandlossesles",
+   "seekh": "thattheoutlookforreturnsisnowtiltedinourfavor.Ourfavorablepositioninthecycles makesgainsmorelikelyandlossesles",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 16,
+   "kya": "Theoddschangeasourpositioninthecycleschanges.Ifwedon’tchangeourinvestment stanceasthesethingschange,we’rebeing",
+   "seekh": "Theoddschangeasourpositioninthecycleschanges.Ifwedon’tchangeourinvestment stanceasthesethingschange,we’rebeing",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "II TheNatureofCycles Mostpeoplethinkofcyclesintermsofaseriesofevents.Andmostpeopleunderstandthat theseeventsre",
+   "seekh": "II TheNatureofCycles Mostpeoplethinkofcyclesintermsofaseriesofevents.Andmostpeopleunderstandthat theseeventsre",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "backandforthfromthere.Butifyoutakethehang-pointofthependulum,turnitonitsside anddragitfromlefttorightasitoscil",
+   "seekh": "backandforthfromthere.Butifyoutakethehang-pointofthependulum,turnitonitsside anddragitfromlefttorightasitoscil",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "a)recoveryfromanexcessivelydepressedlowerextremeor“low”towardthemidpoint, b)thecontinuedswingpastthemidpointto",
+   "seekh": "a)recoveryfromanexcessivelydepressedlowerextremeor“low”towardthemidpoint, b)thecontinuedswingpastthemidpointto",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 20,
+   "kya": "tothenext,orfromtroughtotrough.But—intheabsenceofsuchadefinition—cycles donot haveadefinedbeginning,andIbeliev",
+   "seekh": "tothenext,orfromtroughtotrough.But—intheabsenceofsuchadefinition—cycles donot haveadefinedbeginning,andIbeliev",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 21,
+   "kya": "talkaboutconsistsofupsanddownsaroundthelong-termtrend(see pages48–51). Thesamecanbetrueforindustries.Butsincel",
+   "seekh": "talkaboutconsistsofupsanddownsaroundthelong-termtrend(see pages48–51). Thesamecanbetrueforindustries.Butsincel",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 22,
+   "kya": "progressionwillbetoillustratewhatcausedeacheventintheprogression,whatitmeantinthe progression,andhowitcontribu",
+   "seekh": "progressionwillbetoillustratewhatcausedeacheventintheprogression,whatitmeantinthe progression,andhowitcontribu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "Cycles' clout is heightened by the inability of investors to remember.",
+   "seekh": "Memory failure amplifies cycles - recency bias engine.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 24,
+   "kya": "turncautiousthenexttimemortgagefinancingismadereadilyavailabletounqualifiedhome buyers.”ButthataspectoftheCris",
+   "seekh": "turncautiousthenexttimemortgagefinancingismadereadilyavailabletounqualifiedhome buyers.”ButthataspectoftheCris",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 25,
+   "kya": "III TheRegularityofCycles Thisefforttoexplainlifethroughtherecognition ofpatterns—andthustocomeupwith winningf",
+   "seekh": "III TheRegularityofCycles Thisefforttoexplainlifethroughtherecognition ofpatterns—andthustocomeupwith winningf",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 26,
+   "kya": "WhileIdon’tagreewithNickTrain’sobjectionthattheirregularity ofthephenomenaI’m discussingdisqualifiesthemfrombe",
+   "seekh": "WhileIdon’tagreewithNickTrain’sobjectionthattheirregularity ofthephenomenaI’m discussingdisqualifiesthemfrombe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 27,
+   "kya": "thatthosereasonsaresocomplexandthepathfromgreenlighttoopeningweekendso vulnerabletounforeseeableanduncontrolla",
+   "seekh": "thatthosereasonsaresocomplexandthepathfromgreenlighttoopeningweekendso vulnerabletounforeseeableanduncontrolla",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 28,
+   "kya": "(b)whatmakesthesemovementsmoreorlessimminent.ButI’msureI’llneverknowwhen they’regoingtoturnupordown,howfarthey",
+   "seekh": "(b)whatmakesthesemovementsmoreorlessimminent.ButI’msureI’llneverknowwhen they’regoingtoturnupordown,howfarthey",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 29,
+   "kya": "IV TheEconomicCycle Theoutputofaneconomyistheproductofhoursworkedandoutputperhour;thusthelong- termgrowthofane",
+   "seekh": "IV TheEconomicCycle Theoutputofaneconomyistheproductofhoursworkedandoutputperhour",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 30,
+   "kya": "AsImentionedearlyon,mostofthecyclesthatattractinvestors’attentionconsistof oscillationsaroundaseculartrendorce",
+   "seekh": "AsImentionedearlyon,mostofthecyclesthatattractinvestors’attentionconsistof oscillationsaroundaseculartrendorce",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 31,
+   "kya": "Fromtimetotimewesawbettereconomiesandworse—slowdown andprosperity, recession andrecovery.Markets,too,roseandfe",
+   "seekh": "Fromtimetotimewesawbettereconomiesandworse—slowdown andprosperity, recession andrecovery.Markets,too,roseandfe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 32,
+   "kya": "ThemainthingIwanttodiscusshereismyrealizationthattherearecyclesinthelong-term trend,notjustshort-term cyclesar",
+   "seekh": "ThemainthingIwanttodiscusshereismyrealizationthattherearecyclesinthelong-term trend,notjustshort-term cyclesar",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 33,
+   "kya": "Thethirdmajorchangeoccurredinthelatterhalfofthe20thcentury,whencomputersand otherformsofautomatedcontrolbegant",
+   "seekh": "Thethirdmajorchangeoccurredinthelatterhalfofthe20thcentury,whencomputersand otherformsofautomatedcontrolbegant",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 34,
+   "kya": "winners and losers.Newtechnologies overtakehumaneffortaswellasold technologies. Buttheyarenotinanyway“safe,”as",
+   "seekh": "winners and losers.Newtechnologies overtakehumaneffortaswellasold technologies. Buttheyarenotinanyway“safe,”as",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 35,
+   "kya": "incomeinequality,andstandardsoflivingrelativetopeopleinothercountries.Theseissues,of course,playedanobviouspar",
+   "seekh": "incomeinequality,andstandardsoflivingrelativetopeopleinothercountries.Theseissues,of course,playedanobviouspar",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 36,
+   "kya": "expecttheamounttheyspendonconsumption tobesimilarlyconstant.Butitisn’t.Spending fluctuatesmorethanemployment a",
+   "seekh": "expecttheamounttheyspendonconsumption tobesimilarlyconstant.Butitisn’t.Spending fluctuatesmorethanemployment a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "performanceifeveryoneholdsthesameviewandasaresulteveryoneisequallyright. Thussuccessdoesn’tlieinbeingright,but",
+   "seekh": "performanceifeveryoneholdsthesameviewandasaresulteveryoneisequallyright. Thussuccessdoesn’tlieinbeingright,but",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "Theoutputofaneconomyistheproductofhoursworkedandoutputperhour;thusthe long-termgrowthofaneconomyisdetermined p",
+   "seekh": "Theoutputofaneconomyistheproductofhoursworkedandoutputperhour",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 39,
+   "kya": "whole,andashavingcontributed toaredirection ofthelong-termcycle. Certainlythere’sagoodchancetheeconomicenviron",
+   "seekh": "whole,andashavingcontributed toaredirection ofthelong-termcycle. Certainlythere’sagoodchancetheeconomicenviron",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 40,
+   "kya": "V GovernmentInvolvementwiththeEconomicCycle Extremeeconomiccyclicality isconsideredundesirable.Toomuchstrength",
+   "seekh": "V GovernmentInvolvementwiththeEconomicCycle Extremeeconomiccyclicality isconsideredundesirable.Toomuchstrength",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "securitiesfromthecentralbank,moneyistakenoutofcirculation; thistendstoreducethe demandforgoodsandthusdiscourag",
+   "seekh": "securitiesfromthecentralbank,moneyistakenoutofcirculation",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 42,
+   "kya": "morethantheytakein. Iseemtorememberfrommyyouththattherewasactivedebateregardingtheproprietyof countrieshavingn",
+   "seekh": "morethantheytakein. Iseemtorememberfrommyyouththattherewasactivedebateregardingtheproprietyof countrieshavingn",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 43,
+   "kya": "VI TheCycleinProfits Theprocessthatdetermines acompany’sprofitsiscomplexandmultivariate. Theeconomic cyclehasa",
+   "seekh": "VI TheCycleinProfits Theprocessthatdetermines acompany’sprofitsiscomplexandmultivariate. Theeconomic cyclehasa",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 44,
+   "kya": "tochangesintheeconomy.Further,serviceslikethesehavealimitedshelflifeandcan’t bestored.Thustheyhavetobepurchase",
+   "seekh": "tochangesintheeconomy.Further,serviceslikethesehavealimitedshelflifeandcan’t bestored.Thustheyhavetobepurchase",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 45,
+   "kya": "negativeeffectbutnoteliminateit;and(d)theyrarelyworkaswellasprojected. Thesecondformofleverageaffectingmostcom",
+   "seekh": "negativeeffectbutnoteliminateit",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 46,
+   "kya": "Becausethiscombination offactorswasseenasmakingnewspapers’positionlargely impregnable, newspapercompanystocksw",
+   "seekh": "Becausethiscombination offactorswasseenasmakingnewspapers’positionlargely impregnable, newspapercompanystocksw",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 47,
+   "kya": "VII The Pendulum of Investor Psychology.",
+   "seekh": "Psychology pendulum: fear<->greed swings drive overshoot.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 48,
+   "kya": "Ifindparticularly interesting thedegreetowhichthepolaritieslistedaboveareinterrelated. Whenamarkethasbeenrisin",
+   "seekh": "Ifindparticularly interesting thedegreetowhichthepolaritieslistedaboveareinterrelated. Whenamarkethasbeenrisin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 49,
+   "kya": "percentage pointsawayfrom“normal”—either upmorethan30%ordownmorethan 10%—morethanone-quarterofthetime:13outoft",
+   "seekh": "percentage pointsawayfrom“normal”—either upmorethan30%ordownmorethan 10%—morethanone-quarterofthetime:13outoft",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 50,
+   "kya": "Buteventuallysomethingchanges.Eitherastumblingblockmaterializes, oraprominent companyreportsaproblem,oranexoge",
+   "seekh": "Buteventuallysomethingchanges.Eitherastumblingblockmaterializes, oraprominent companyreportsaproblem,oranexoge",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 51,
+   "kya": "mergersandacquisitions, balancesheetrestructurings andprivate-to-public transactions. Inall ofthesewaysandmany",
+   "seekh": "mergersandacquisitions, balancesheetrestructurings andprivate-to-public transactions. Inall ofthesewaysandmany",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 52,
+   "kya": "becomingmorefearfulafternegativeeventshavecausedpricestobecomedepressed. Here’ssomeofwhatIwroteabouttheswingof",
+   "seekh": "becomingmorefearfulafternegativeeventshavecausedpricestobecomedepressed. Here’ssomeofwhatIwroteabouttheswingof",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "Here’showIputitin“OntheCouch”(January2016): Oneofthemostsignificantfactorskeepinginvestorsfromreachingappropri",
+   "seekh": "Here’showIputitin“OntheCouch”(January2016): Oneofthemostsignificantfactorskeepinginvestorsfromreachingappropri",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 54,
+   "kya": "“OnWallStreettoday,newsoflowerinterestratessentthestockmarketup,butthenthe expectationthattheserateswouldbeinf",
+   "seekh": "“OnWallStreettoday,newsoflowerinterestratessentthestockmarketup,butthenthe expectationthattheserateswouldbeinf",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 55,
+   "kya": "alsobad,sincethestrongerbusinessactivitytheyabetcangiverisetoinflationandthussignal thecentralbanksthatratessh",
+   "seekh": "alsobad,sincethestrongerbusinessactivitytheyabetcangiverisetoinflationandthussignal thecentralbanksthatratessh",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 56,
+   "kya": "willnotgovernamarketforever.Eventuallytheywillgivewaytofear,pessimism,prudence, uncertainty, skepticism, cauti",
+   "seekh": "willnotgovernamarketforever.Eventuallytheywillgivewaytofear,pessimism,prudence, uncertainty, skepticism, cauti",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 57,
+   "kya": "VIII The Cycle in Attitudes toward Risk.",
+   "seekh": "Risk appetite cycle: capitulation at lows, euphoria at highs.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 58,
+   "kya": "school,perhapsasthemostefficientroutetosuccess,butwiththeaddedincentiveprovided bytheVietnamWarandaccompanying",
+   "seekh": "school,perhapsasthemostefficientroutetosuccess,butwiththeaddedincentiveprovided bytheVietnamWarandaccompanying",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 59,
+   "kya": "indicatethatriskandpotentialreturncanonlybeestimated,andthattheinvestment world doesn’tworklikeamachine.Thatma",
+   "seekh": "indicatethatriskandpotentialreturncanonlybeestimated,andthattheinvestment world doesn’tworklikeamachine.Thatma",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 60,
+   "kya": "thebottomlineisthatnoteveryonedoesthem,andcertainlynotallinvestorsdothemequally atalltimes. It’soneoftheabsolu",
+   "seekh": "thebottomlineisthatnoteveryonedoesthem,andcertainlynotallinvestorsdothemequally atalltimes. It’soneoftheabsolu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 61,
+   "kya": "Theprocessdescribedaboveresultsintheformationoftherisk/return continuumor“capital marketline.”Theprocessestabl",
+   "seekh": "Theprocessdescribedaboveresultsintheformationoftherisk/return continuumor“capital marketline.”Theprocessestabl",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 62,
+   "kya": "be.Whataretheeffects(followingonfromthelistofthefunctionsinvestorsperformon page 106–107)? Sincetheyfeelbetter",
+   "seekh": "be.Whataretheeffects(followingonfromthelistofthefunctionsinvestorsperformon page 106–107)? Sincetheyfeelbetter",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 63,
+   "kya": "Thelowerslopeofthecapitalmarketlinemeans,bydefinition,thatthethere’slessofareturn increment perunitincreaseinr",
+   "seekh": "Thelowerslopeofthecapitalmarketlinemeans,bydefinition,thatthethere’slessofareturn increment perunitincreaseinr",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 64,
+   "kya": "swingnotonlyindirectionsanddegrees thatmakesense,butalsoinwackywaysandto excess.Forexample,investorsgangupfrom",
+   "seekh": "swingnotonlyindirectionsanddegrees thatmakesense,butalsoinwackywaysandto excess.Forexample,investorsgangupfrom",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 65,
+   "kya": "Inpreciselythereverseofmydescription oftheflatcapitalmarketline,thehigherslopeofthis onemeanstheexpectedreturn",
+   "seekh": "Inpreciselythereverseofmydescription oftheflatcapitalmarketline,thehigherslopeofthis onemeanstheexpectedreturn",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 66,
+   "kya": "heardaprominentbrokeragehousestrategist say,“Stocksareoverpriced, butnotenoughto keepthemfrombeingabuy.”Andwea",
+   "seekh": "heardaprominentbrokeragehousestrategist say,“Stocksareoverpriced, butnotenoughto keepthemfrombeingabuy.”Andwea",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 67,
+   "kya": "Butthen,asIpointedout,it’susuallythecasethatthose“corrections fromextremes”continue pastthefairmidpointinstage",
+   "seekh": "Butthen,asIpointedout,it’susuallythecasethatthose“corrections fromextremes”continue pastthefairmidpointinstage",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "Novelanduntestedmortgagebackedsecuritiesweredevelopedthatpromisedhigh returnswithlowrisk,somethingthathasgreat",
+   "seekh": "Novelanduntestedmortgagebackedsecuritiesweredevelopedthatpromisedhigh returnswithlowrisk,somethingthathasgreat",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 69,
+   "kya": "for—everydramaticdown-phase. Astheperiod2005–07wasrollingalong,itpresentedagreatopportunity toobserveevents th",
+   "seekh": "for—everydramaticdown-phase. Astheperiod2005–07wasrollingalong,itpresentedagreatopportunity toobserveevents th",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 70,
+   "kya": "multi-generation lows.Intheend,buyerstookoutthebiggestmortgagepossiblegiventheir incomesandprevailinginterestr",
+   "seekh": "multi-generation lows.Intheend,buyerstookoutthebiggestmortgagepossiblegiventheir incomesandprevailinginterestr",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 71,
+   "kya": "The less prudence with which others conduct their affairs...",
+   "seekh": "KEY CONTRARIAN SIGNAL: others' recklessness = your danger; others' fear = opportunity.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 72,
+   "kya": "thathadbeenbuiltfromsub-primemortgagesalsodefaultedinstunningnumbers, provingtheirhighratingstohavebeenerroneo",
+   "seekh": "thathadbeenbuiltfromsub-primemortgagesalsodefaultedinstunningnumbers, provingtheirhighratingstohavebeenerroneo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 73,
+   "kya": "andmeltdown—became arealpossibilityforus.Wewereabletogettimetorespondfromour lender,andwesetaboutraisingadditi",
+   "seekh": "andmeltdown—became arealpossibilityforus.Wewereabletogettimetorespondfromour lender,andwesetaboutraisingadditi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 74,
+   "kya": "Pensionfund:Butwhatifit’sworsethanthat? HM:Oneandahalftimestheworstyearinhistorywouldbe19%,andwewouldstillmake",
+   "seekh": "Pensionfund:Butwhatifit’sworsethanthat? HM:Oneandahalftimestheworstyearinhistorywouldbe19%,andwewouldstillmake",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 75,
+   "kya": "Hopefullythiscontemporary accountwillgiveyouasenseforwhatexcessive,unreasonablerisk aversionfeelslike,andalsoa",
+   "seekh": "Hopefullythiscontemporary accountwillgiveyouasenseforwhatexcessive,unreasonablerisk aversionfeelslike,andalsoa",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 76,
+   "kya": "IX The Credit Cycle - superior investing.",
+   "seekh": "Credit cycle: window open -> overbuilding -> window slams shut.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 77,
+   "kya": "ThelongerI’minvolvedininvesting,themoreimpressedIambythepowerofthecreditcycle. Ittakesonlyasmallfluctuation in",
+   "seekh": "ThelongerI’minvolvedininvesting,themoreimpressedIambythepowerofthecreditcycle. Ittakesonlyasmallfluctuation in",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 78,
+   "kya": "tomeetitsdebtmaturities, billsandothercallsoncashastheyarise.) Third,financialinstitutions representaspecial,e",
+   "seekh": "tomeetitsdebtmaturities, billsandothercallsoncashastheyarise.) Third,financialinstitutions representaspecial,e",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 79,
+   "kya": "thosetemptingpotentialreturnsbegintodrawincapital.Inthisway,arecoverybeginstobe fueled. Sometimespeopleareeage",
+   "seekh": "thosetemptingpotentialreturnsbegintodrawincapital.Inthisway,arecoverybeginstobe fueled. Sometimespeopleareeage",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 80,
+   "kya": "Soinanauction,thechancetomakealoanorbuyadebtsecuritygoestotheproviderof capitalwho’swillingtoacceptacombinatio",
+   "seekh": "Soinanauction,thechancetomakealoanorbuyadebtsecuritygoestotheproviderof capitalwho’swillingtoacceptacombinatio",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 81,
+   "kya": "muchcheapmoneyandtheresultwasover-expansionanddramaticlosses.Inthemovie Fields ofDreams KevinCostnerwastold,“I",
+   "seekh": "muchcheapmoneyandtheresultwasover-expansionanddramaticlosses.Inthemovie Fields ofDreams KevinCostnerwastold,“I",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 82,
+   "kya": "livedthroughthem.NowI’vecometotheconclusionthatthecreditcycleisareallybigdeal.In fact,whenaskedaboutthecauseso",
+   "seekh": "livedthroughthem.NowI’vecometotheconclusionthatthecreditcycleisareallybigdeal.In fact,whenaskedaboutthecauseso",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 83,
+   "kya": "theequitylayeratthebottomofthetranchedstructure inordertofacilitateahigh volumeofissuanceorsimplyoutofadesiret",
+   "seekh": "theequitylayeratthebottomofthetranchedstructure inordertofacilitateahigh volumeofissuanceorsimplyoutofadesiret",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 84,
+   "kya": "lendersandinvestorshadignoredthechancethatsuchreliancewouldgiveriseto lendingbehaviorsocarelessthatitinitselfw",
+   "seekh": "lendersandinvestorshadignoredthechancethatsuchreliancewouldgiveriseto lendingbehaviorsocarelessthatitinitselfw",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 85,
+   "kya": "The bottom line is the willingness of potential providers of capital.",
+   "seekh": "Capital-provider willingness is the single best cycle gauge.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 86,
+   "kya": "borrowingtofundoverbuilding inthetelecomindustry,whichledtoprominentdowngrades thatcoincidedwithseveralhigh-pr",
+   "seekh": "borrowingtofundoverbuilding inthetelecomindustry,whichledtoprominentdowngrades thatcoincidedwithseveralhigh-pr",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 87,
+   "kya": "Theultimatepurposeofthisbookisn’ttohelpyouunderstandcycles after they’vetaken place,liketheGlobalFinancialCris",
+   "seekh": "Theultimatepurposeofthisbookisn’ttohelpyouunderstandcycles after they’vetaken place,liketheGlobalFinancialCris",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 88,
+   "kya": "X TheDistressedDebtCycle Fewlendersandbondbuyersareimprudentenoughtoadvancemoneythatwon’tberepaidif conditions",
+   "seekh": "X TheDistressedDebtCycle Fewlendersandbondbuyersareimprudentenoughtoadvancemoneythatwon’tberepaidif conditions",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 89,
+   "kya": "themarketforsub-investment gradedebtcollapsedinthefirstofthethreemajorcrisesBruce andIhaveworkedthroughtogethe",
+   "seekh": "themarketforsub-investment gradedebtcollapsedinthefirstofthethreemajorcrisesBruce andIhaveworkedthroughtogethe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 90,
+   "kya": "justashorttimeearlier—nowgoesoutoffavor. Potentialdebtbuyersbackaway,refusingto“catchafallingknife”andsayingth",
+   "seekh": "justashorttimeearlier—nowgoesoutoffavor. Potentialdebtbuyersbackaway,refusingto“catchafallingknife”andsayingth",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 91,
+   "kya": "thatarefarfromdiscreteandisolated.AsIwroteearlier,eachofthesecyclesrisesandfalls; eachcausestheotherstoriseand",
+   "seekh": "thatarefarfromdiscreteandisolated.AsIwroteearlier,eachofthesecyclesrisesandfalls",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 92,
+   "kya": "XI TheRealEstateCycle Muchofinvestingissubjecttogrossgeneralizations andsweepingstatements—usually stressingth",
+   "seekh": "XI TheRealEstateCycle Muchofinvestingissubjecttogrossgeneralizations andsweepingstatements—usually stressingth",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 93,
+   "kya": "Withfewbuildingshavingbeenstartedduringthesoftperiodandnowcomingon stream,thisadditionaldemandforspacecausesth",
+   "seekh": "Withfewbuildingshavingbeenstartedduringthesoftperiodandnowcomingon stream,thisadditionaldemandforspacecausesth",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 94,
+   "kya": "forthoseprojects).Thatillustratesthedownsideoftherealestatecycleandtheeffectofthe extensivetimelags. Butinvest",
+   "seekh": "forthoseprojects).Thatillustratesthedownsideoftherealestatecycleandtheeffectofthe extensivetimelags. Butinvest",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 95,
+   "kya": "growthsincethe’40sintheU.S.population,thesourcefromwhichlong-runincreasesin demandforhousingarise. Thus,whilet",
+   "seekh": "growthsincethe’40sintheU.S.population,thesourcefromwhichlong-runincreasesin demandforhousingarise. Thus,whilet",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 96,
+   "kya": "extreme—this timehousingstartsatadeeptrough—sent asignalcallingforahighlyprofitable action. Thepropercoursesee",
+   "seekh": "extreme—this timehousingstartsatadeeptrough—sent asignalcallingforahighlyprofitable action. Thepropercoursesee",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 97,
+   "kya": "somuch,andcertainlytheycan’tbestrongenoughtoalwayscarrytheday.Humanemotion inevitablycausesthe pricesofassets—",
+   "seekh": "somuch,andcertainlytheycan’tbestrongenoughtoalwayscarrytheday.Humanemotion inevitablycausesthe pricesofassets—",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 98,
+   "kya": "There is a myth that real-estate values only go up.",
+   "seekh": "Real-estate 'always up' myth debunked - supply cycles dominate.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 99,
+   "kya": "XII PuttingItAllTogether—TheMarketCycle Thefirsttimeaninexperienced investorlivesthroughanupwardmarketcycle,th",
+   "seekh": "XII PuttingItAllTogether—TheMarketCycle Thefirsttimeaninexperienced investorlivesthroughanupwardmarketcycle,th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 100,
+   "kya": "ithappenssimplybecausepriceshavereachedlevelsthatareunstainable,orbecauseof negativedevelopments intheenvironm",
+   "seekh": "ithappenssimplybecausepriceshavereachedlevelsthatareunstainable,orbecauseof negativedevelopments intheenvironm",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 101,
+   "kya": "Thepartofinvestingthatfascinatesme—thatIfindmyselfthinking ofmost,andwheremy OaktreecolleaguesandIhavemadesome",
+   "seekh": "Thepartofinvestingthatfascinatesme—thatIfindmyselfthinking ofmost,andwheremy OaktreecolleaguesandIhavemadesome",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 102,
+   "kya": "aboutthechangeability ofattitudes,thepatterntheyfollowoverthecourseofacycle,and howtheycontribute toerror. Int",
+   "seekh": "aboutthechangeability ofattitudes,thepatterntheyfollowoverthecourseofacycle,and howtheycontribute toerror. Int",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 103,
+   "kya": "Butmostinvestorsdocapitulateeventually. Theysimplyrunoutoftheresolveneededtohold out.Oncetheassethasdoubledort",
+   "seekh": "Butmostinvestorsdocapitulateeventually. Theysimplyrunoutoftheresolveneededtohold out.Oncetheassethasdoubledort",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 104,
+   "kya": "inanewbubbleofonekindoranother,perhapsimplyingacrashisimminent.That’swhyI wanttospendsometimeonmyconviction th",
+   "seekh": "inanewbubbleofonekindoranother,perhapsimplyingacrashisimminent.That’swhyI wanttospendsometimeonmyconviction th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 105,
+   "kya": "anddisciplinewhentheyconcludedthatpricedidn’tmatter.Theywereright;theInternet certainlydidchangetheworld,which",
+   "seekh": "anddisciplinewhentheyconcludedthatpricedidn’tmatter.Theywereright",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 106,
+   "kya": "Investors should forget about missing opportunity...",
+   "seekh": "FOHO warning: fear of hinting opportunity causes the worst buys.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 107,
+   "kya": "everymarketcycle.Butthesebehaviorsarereal,andtheycertainlyareelementsthatrhymein themarketsfromdecadetodecade.",
+   "seekh": "everymarketcycle.Butthesebehaviorsarereal,andtheycertainlyareelementsthatrhymein themarketsfromdecadetodecade.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 108,
+   "kya": "Butwhathappensifthemarketis,instead,atacyclicalhigh?Regardlessofwhat’sgoingonin termsoffundamentals,thatmeansv",
+   "seekh": "Butwhathappensifthemarketis,instead,atacyclicalhigh?Regardlessofwhat’sgoingonin termsoffundamentals,thatmeansv",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 109,
+   "kya": "Andhowaboutatacyclicallow?Now,thankstodepressedinvestorpsychology,valuation metricsareathistorically lowlevels",
+   "seekh": "Andhowaboutatacyclicallow?Now,thankstodepressedinvestorpsychology,valuation metricsareathistorically lowlevels",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 110,
+   "kya": "Thisconceptualdepictionindicatestherelationshipbetweencyclelevelandpotentialfor return.It’sfarfromscientific, ",
+   "seekh": "Thisconceptualdepictionindicatestherelationshipbetweencyclelevelandpotentialfor return.It’sfarfromscientific,",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 111,
+   "kya": "XIII HowtoCopewithMarketCycles What’sthekeyinallofthis?Toknowwherethependulumofpsychologyandthecyclein valuati",
+   "seekh": "XIII HowtoCopewithMarketCycles What’sthekeyinallofthis?Toknowwherethependulumofpsychologyandthecyclein valuati",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "Equippedwithadeepunderstanding oftheabove,weturntothetaskoffiguringoutwherewe standinthecycle. What’sthekeyina",
+   "seekh": "Equippedwithadeepunderstanding oftheabove,weturntothetaskoffiguringoutwherewe standinthecycle. What’sthekeyina",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 113,
+   "kya": "It's not what you buy that determines your results, it's when you buy.",
+   "seekh": "Timing-of-entry dominates selection in cycle returns.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 114,
+   "kya": "forthefuture.ThustheyhelpinwhatIcall“takingthetemperature ofthemarket.”Here’show Idescribedtheprocessin TheMos",
+   "seekh": "forthefuture.ThustheyhelpinwhatIcall“takingthetemperature ofthemarket.”Here’show Idescribedtheprocessin TheMos",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 115,
+   "kya": "forifvaluationsaren’toutoflinewithhistory,themarketcycleisunlikelytobehighly extendedineitherdirection. Andthe",
+   "seekh": "forifvaluationsaren’toutoflinewithhistory,themarketcycleisunlikelytobehighly extendedineitherdirection. Andthe",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 116,
+   "kya": "formationoftheInternetbubble.Whatshouldthealertinvestorhavenotedduringthattime? Inthedecadeofthe1990s,theU.S.e",
+   "seekh": "formationoftheInternetbubble.Whatshouldthealertinvestorhavenotedduringthattime? Inthedecadeofthe1990s,theU.S.e",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 117,
+   "kya": "issuspended;anditiswidelyacceptedthatthegainscanrollonforever. Certainlyanobjectivetemperature-taker couldhave",
+   "seekh": "issuspended - anditiswidelyacceptedthatthegainscanrollonforever. Certainlyanobjectivetemperature-taker couldhave",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 118,
+   "kya": "theyrespondedtothereturnstheyhadenjoyedbyratcheting uptheirexpectations forfuture returns.(AsCharlieMungerquot",
+   "seekh": "theyrespondedtothereturnstheyhadenjoyedbyratcheting uptheirexpectations forfuture returns.(AsCharlieMungerquot",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 119,
+   "kya": "ThemeteoricgrowthofMBSpackagingcreatedrapidlyincreasingdemandforthe essentialrawmaterialintheprocess:newlyissu",
+   "seekh": "ThemeteoricgrowthofMBSpackagingcreatedrapidlyincreasingdemandforthe essentialrawmaterialintheprocess:newlyissu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 120,
+   "kya": "ahugedecreaseinriskaversion,andthusthedisappearanceofskepticism, theacceptanceofsweepingpositivegeneralization",
+   "seekh": "ahugedecreaseinriskaversion,andthusthedisappearanceofskepticism, theacceptanceofsweepingpositivegeneralization",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 121,
+   "kya": "andbehaviorchange,themarketwillchange. Inthecaseathand: marketforceschangedtheparticipants’ motivations, asjus",
+   "seekh": "andbehaviorchange,themarketwillchange. Inthecaseathand: marketforceschangedtheparticipants’ motivations, asjus",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 122,
+   "kya": "WeatOaktreewerefortunateintheyearsinwhichthemortgagebubblearose—leadingupto theGlobalFinancialCrisis—tounderst",
+   "seekh": "WeatOaktreewerefortunateintheyearsinwhichthemortgagebubblearose—leadingupto theGlobalFinancialCrisis—tounderst",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 123,
+   "kya": "∾ Finallyindiscussinghowtodetectandrespondtomarketcycleextremes,Iwanttoreturnonce moretothewidespreadpanicthat",
+   "seekh": "∾ Finallyindiscussinghowtodetectandrespondtomarketcycleextremes,Iwanttoreturnonce moretothewidespreadpanicthat",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 124,
+   "kya": "suicidal thinking - the key to profiting lay in recognizing...",
+   "seekh": "Cycle extremes = recognizing others' suicidal euphoria/despair.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 125,
+   "kya": "catchersarehuggingthesidelines.Butoncetheslidehasculminatedinabottom,by definitiontherearefewsellerslefttosell",
+   "seekh": "catchersarehuggingthesidelines.Butoncetheslidehasculminatedinabottom,by definitiontherearefewsellerslefttosell",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 126,
+   "kya": "to-marketlossinthedownwardphaseofacycleisn’tfatalinandofitself,aslongasyouhold throughthebeneficialupwardparta",
+   "seekh": "to-marketlossinthedownwardphaseofacycleisn’tfatalinandofitself,aslongasyouhold throughthebeneficialupwardparta",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 127,
+   "kya": "∾ Tocloseonthesubjectofdealingwithcyclicalevents,Iwanttoprovideonemoreexample, from1991.Leveragedbuyoutshadboo",
+   "seekh": "∾ Tocloseonthesubjectofdealingwithcyclicalevents,Iwanttoprovideonemoreexample, from1991.Leveragedbuyoutshadboo",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 128,
+   "kya": "favoringoneortheother?Theanswerdependsmostlyonone’sgoals,circumstances, personalityandabilitytowithstandrisk(a",
+   "seekh": "favoringoneortheother?Theanswerdependsmostlyonone’sgoals,circumstances, personalityandabilitytowithstandrisk(a",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 129,
+   "kya": "availabilitybegintotighten? Iconsiderthesequestionsinthelightofmysenseforhowfarthingshavegone,andIanswerin the",
+   "seekh": "availabilitybegintotighten? Iconsiderthesequestionsinthelightofmysenseforhowfarthingshavegone,andIanswerin the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 130,
+   "kya": "XIV CyclePositioning Successfully positioningaportfolioforthemarketmovementsthatlieaheadisdependenton whatyoud",
+   "seekh": "XIV CyclePositioning Successfully positioningaportfolioforthemarketmovementsthatlieaheadisdependenton whatyoud",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 131,
+   "kya": "securitiesorassetstooverweight andunderweight Positioningandselectionarethetwomaintoolsinportfoliomanagement. ",
+   "seekh": "securitiesorassetstooverweight andunderweight Positioningandselectionarethetwomaintoolsinportfoliomanagement.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 132,
+   "kya": "Thisisthestartingpointorbaseline—thecanvas,ifyouwill—foraninvestor’sactions.The questioniswhetherhehastheskill",
+   "seekh": "Thisisthestartingpointorbaseline—thecanvas,ifyouwill—foraninvestor’sactions.The questioniswhetherhehastheskill",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 133,
+   "kya": "Ifyourjudgmentsarevalidatedbyamarketrise,youraggressively positionedportfolio,withits enhancedmarketsensitivit",
+   "seekh": "Ifyourjudgmentsarevalidatedbyamarketrise,youraggressively positionedportfolio,withits enhancedmarketsensitivit",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 134,
+   "kya": "reasonthingsoutwell. Ontheotherhand,youranalysismighttellyouthecyclepositioningispoor—theeconomyis tiring,psyc",
+   "seekh": "reasonthingsoutwell. Ontheotherhand,youranalysismighttellyouthecyclepositioningispoor—theeconomyis tiring,psyc",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 135,
+   "kya": "Ofcoursenoteveryonehasasuperiorunderstanding ofcycles;thusnotalleffortsat positioningaresuccessful.Supposeanin",
+   "seekh": "Ofcoursenoteveryonehasasuperiorunderstanding ofcycles",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 136,
+   "kya": "InthefirstchapterIintroducedthesubjectof“tendencies.” Theoutlookforthemarketshould beconsideredviaaprobability",
+   "seekh": "InthefirstchapterIintroducedthesubjectof“tendencies.” Theoutlookforthemarketshould beconsideredviaaprobability",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 137,
+   "kya": "weknowforsureisthat,onaverage,allinvestorsareaverage.Thuslogictellsusthey can’tallmakeabove-averagejudgments. ",
+   "seekh": "weknowforsureisthat,onaverage,allinvestorsareaverage.Thuslogictellsusthey can’tallmakeabove-averagejudgments.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 138,
+   "kya": "Buttheskillfulselectorhasabetterratioofwinnerstolosersthanthemarket;heisableto investmoreinhiswinnersthanhislo",
+   "seekh": "Buttheskillfulselectorhasabetterratioofwinnerstolosersthanthemarket",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 139,
+   "kya": "participation thatisdisproportionate totheirdownsiderisk.Itgiveshiman asymmetrical distribution aswell: Bothof",
+   "seekh": "participation thatisdisproportionate totheirdownsiderisk.Itgiveshiman asymmetrical distribution aswell: Bothof",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 140,
+   "kya": "Almostanyonecanmakemoneywhenthemarketrisesandlosemoneywhenitfalls,and almostanyonecanhavethesameratioofwinners",
+   "seekh": "Almostanyonecanmakemoneywhenthemarketrisesandlosemoneywhenitfalls,and almostanyonecanhavethesameratioofwinners",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 141,
+   "kya": "XV LimitsonCoping Inmyopinionit’sentirelyreasonabletotrytoimprovelong-terminvestment resultsbyaltering positio",
+   "seekh": "XV LimitsonCoping Inmyopinionit’sentirelyreasonabletotrytoimprovelong-terminvestment resultsbyaltering positio",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 142,
+   "kya": "wrong.”Thefactthattheirconclusionswerewell-foundedwouldhavedonetheinvestorsonly limitedgood;beforethecorrectio",
+   "seekh": "wrong.”Thefactthattheirconclusionswerewell-foundedwouldhavedonetheinvestorsonly limitedgood",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 143,
+   "kya": "Betweentheextremesof“rich”and“cheap”—when thecycleisinthemiddlegroundof “fair”—thestateoftherelationshipbetwee",
+   "seekh": "Betweentheextremesof“rich”and“cheap”—when thecycleisinthemiddlegroundof “fair”—thestateoftherelationshipbetwee",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 144,
+   "kya": "theimpressionthatreadersshouldexpecttofinditeasyorbedisappointedwhentheydon’t. AsIsaidin“OntheCouch”(January20",
+   "seekh": "theimpressionthatreadersshouldexpecttofinditeasyorbedisappointedwhentheydon’t. AsIsaidin“OntheCouch”(January20",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 145,
+   "kya": "XVI TheCycleinSuccess Theimportantlessonisthat—especially inaninterconnected, informedworld—everything that pr",
+   "seekh": "XVI TheCycleinSuccess Theimportantlessonisthat—especially inaninterconnected, informedworld—everything that pr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 146,
+   "kya": "hemustn’talwaysassumethathe’srightandthemarket’swrong—andthusholdoradd withoutlimitation andwithoutrechecking ",
+   "seekh": "hemustn’talwaysassumethathe’srightandthemarket’swrong—andthusholdoradd withoutlimitation andwithoutrechecking",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 147,
+   "kya": "Likewise,growthandtechstocksdidfarbetterthanmore-mundane valuestocksinthelate 1990s.Thisdivergence reachedamax",
+   "seekh": "Likewise,growthandtechstocksdidfarbetterthanmore-mundane valuestocksinthelate 1990s.Thisdivergence reachedamax",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 148,
+   "kya": "publishedacoverstoryentitled“TheDeathofEquities.”Itsconclusion—that stocksweredone for—wasbasedontheoppositeof",
+   "seekh": "publishedacoverstoryentitled“TheDeathofEquities.”Itsconclusion—that stocksweredone for—wasbasedontheoppositeof",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 149,
+   "kya": "cometrue.Itcouldchargemonopolistic prices thatenabledittofine-tunethesizeofitsrental fleetandthatgaveitveryhig",
+   "seekh": "cometrue.Itcouldchargemonopolistic prices thatenabledittofine-tunethesizeofitsrental fleetandthatgaveitveryhig",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 150,
+   "kya": "Duetothesuccessoftheseefforts,Xeroxreturnedtoprofitability soonerthanexpected. . . . Givensignificantoperation",
+   "seekh": "Duetothesuccessoftheseefforts,Xeroxreturnedtoprofitability soonerthanexpected. . . . Givensignificantoperation",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 151,
+   "kya": "Aswithpeople—whosesuccessesmayconstitute isolatedinstancesratherthanindicatorsof greatthingstocomeastheymightb",
+   "seekh": "Aswithpeople—whosesuccessesmayconstitute isolatedinstancesratherthanindicatorsof greatthingstocomeastheymightb",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 152,
+   "kya": "XVII TheFutureofCycles Thetendencyofpeopletogotoexcesswillneverend.Andthus,sincethoseexcesses eventuallyhaveto",
+   "seekh": "XVII TheFutureofCycles Thetendencyofpeopletogotoexcesswillneverend.Andthus,sincethoseexcesses eventuallyhaveto",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 153,
+   "kya": "Inassessingthereasonablenessofthesestatements, it’simportanttonotethattheywere made,respectively, bythepreside",
+   "seekh": "Inassessingthereasonablenessofthesestatements, it’simportanttonotethattheywere made,respectively, bythepreside",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 154,
+   "kya": "Whenpeoplesay“it’sdifferent”inthiscase,whattheyoftenmeanisthattherulesand processesthatproducedcyclesinthepast",
+   "seekh": "Whenpeoplesay“it’sdifferent”inthiscase,whattheyoftenmeanisthattherulesand processesthatproducedcyclesinthepast",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 155,
+   "kya": "Cycles will never stop occurring.",
+   "seekh": "Permanence: cycle rule set never expires; only participants change.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 156,
+   "kya": "indispensablepartofeveryinvestor’seducation. ∾ Thetendencyofpeopletogotoexcesswillneverend.Andthus,sincethosee",
+   "seekh": "indispensablepartofeveryinvestor’seducation. ∾ Thetendencyofpeopletogotoexcesswillneverend.Andthus,sincethosee",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 157,
+   "kya": "XVIII TheEssenceofCycles I’mgoingtoconcludebypullingtogethersomeofthebook’sparagraphsthatIthinkholdthe keystou",
+   "seekh": "XVIII TheEssenceofCycles I’mgoingtoconcludebypullingtogethersomeofthebook’sparagraphsthatIthinkholdthe keystou",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 158,
+   "kya": "Thecycleoscillatesaroundthemidpoint.Themidpointofacycleisgenerallythoughtofasthe seculartrend,norm,mean,averag",
+   "seekh": "Thecycleoscillatesaroundthemidpoint.Themidpointofacycleisgenerallythoughtofasthe seculartrend,norm,mean,averag",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 159,
+   "kya": "andpsychology-induced tendenciestoinfluencecyclicalphenomena.Chanceorrandomness alsoplaysabigpartinsomecycles,",
+   "seekh": "andpsychology-induced tendenciestoinfluencecyclicalphenomena.Chanceorrandomness alsoplaysabigpartinsomecycles,",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 160,
+   "kya": "mostinvestorstoviewthingsmorepositivelythaniswarranted,andsometimesdepressionand pessimismmakethemseeonlybadan",
+   "seekh": "mostinvestorstoviewthingsmorepositivelythaniswarranted,andsometimesdepressionand pessimismmakethemseeonlybadan",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 161,
+   "kya": "∾ Asriskattitudesswingfromhightolow,sodoopportunities forprofitorloss.When everything’s goingwellandassetprice",
+   "seekh": "∾ Asriskattitudesswingfromhightolow,sodoopportunities forprofitorloss.When everything’s goingwellandassetprice",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 162,
+   "kya": "eager.Thatmakesiteasyforborrowerstoraisemoneyandcausesbuyersandinvestorsto competefortheopportunity toprovidei",
+   "seekh": "eager.Thatmakesiteasyforborrowerstoraisemoneyandcausesbuyersandinvestorsto competefortheopportunity toprovidei",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 163,
+   "kya": "don’tgrowtothesky,butinthisstageinvestorsactasiftheywill . . .andpayupforthe limitlesspotentialtheyperceive.Fe",
+   "seekh": "don’tgrowtothesky,butinthisstageinvestorsactasiftheywill . . .andpayupforthe limitlesspotentialtheyperceive.Fe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 164,
+   "kya": "Ifthemarketwereadisciplinedcalculatorofvaluebasedexclusivelyoncompany fundamentals,thepriceofasecuritywouldn’t",
+   "seekh": "Ifthemarketwereadisciplinedcalculatorofvaluebasedexclusivelyoncompany fundamentals,thepriceofasecuritywouldn’t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 165,
+   "kya": "priortimeswouldhavebeencalledanextreme. Whenpeoplesay“it’sdifferent”inthiscase,whattheymeanisthatthe rulesandp",
+   "seekh": "priortimeswouldhavebeencalledanextreme. Whenpeoplesay“it’sdifferent”inthiscase,whattheymeanisthatthe rulesandp",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 166,
+   "kya": "Betweentheextremesof“rich”and“cheap”—when thecycleisinthemiddlegroundof “fair”—thestateoftherelationshipbetwee",
+   "seekh": "Betweentheextremesof“rich”and“cheap”—when thecycleisinthemiddlegroundof “fair”—thestateoftherelationshipbetwee",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 167,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 168,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 169,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 170,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 171,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 172,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 173,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 174,
+   "kya": "Acknowledgements / about / publishing.",
+   "seekh": "Context only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 175,
+   "kya": "Acknowledgements / about / publishing.",
+   "seekh": "Context only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 176,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/market_cycle_fulltext.txt); text extraction is space-light but readable.",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 4,
+   "NO-BAKE": 172
+  },
+  "torch": {
+   "none": 105,
+   "direction": 35,
+   "protect": 25,
+   "loss-kam": 11
+  }
+ },
+ "zero_miss_check": {
+  "total": 176,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

@@ -1,0 +1,985 @@
+{
+ "artifact": "pagemap_book15_logical",
+ "book": "BOOK#15 The Logical Trader - Mark Fisher (2002), ACD system",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 135,
+ "chapter_map": {
+  "front": "p1-9",
+  "CH1-2-acd": "p10-21",
+  "CH3-pivot-ranges": "p22-47",
+  "CH4-macroacd": "p48-60",
+  "CH5-midterm": "p61-64",
+  "CH6-pivot-ma": "p65-87",
+  "CH7-ripley": "p88-109",
+  "appendix": "p110-126",
+  "glossary": "p127-131",
+  "index": "p132-135"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/divider: .. - I I I I I I I I I I I I I ~ --------- Founded in 1807, John Wiley & Sons is the oldest independ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/divider: .. - - I I I I I I I I I I I I I I - - - - - - - Copyright © 2002 by Mark Fisher. All rights reserve",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: ~ - - - - - - - - - - - - - - - - - - - 1 I I TABLE OF CONTENTS I I Foreword by Paul Tudor Jones ix ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: .. - - - - - I I I I I I I I I I I I I I - - - - - --------- FOREWORD My first face-to-face encounte",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: --------------------1 X Foreword frame, from day trading to long-term positioning. Creating these fa",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: .. - - - - - I I I I I I I I I I I I I I - - - - - --------- ACKNOWLEDGMENTS When I first decided to",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: --------------------1 INTRODUCTION A Trader's Plan In trading, as in life, you need a plan. This pla",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/divider: .. I I I I I I I I I I I I I I - - --------2 The I.oglcal Trader Based on what I've seen from the su",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "ACD core: opening range A-up/A-down points define the day.",
+   "seekh": "ACD CORE: pivot-range + opening-range define A (breakout) and C (failure) points.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 11,
+   "kya": ".. I I I I I I I I I I I I I I - - --------6 The Logical Trader immersed in the markets. For years, I had stud",
+   "seekh": ".. I I I I I I I I I I I I I I - - --------6 The Logical Trader immersed in the markets. For years, I had stud",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "- -------- 8 The Logical Trader who sold hardware-nuts and bolts-door to door. He told me his wife was expecti",
+   "seekh": "- -------- 8 The Logical Trader who sold hardware-nuts and bolts-door to door. He told me his wife was expecti",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 13,
+   "kya": "~----------- I I I I I I I I I I I I I I 10 The Logical Trader trading system to help you plot out and execute",
+   "seekh": "~----------- I I I I I I I I I I I I I I 10 The Logical Trader trading system to help you plot out and execute",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 14,
+   "kya": "---------12 The Logical Trader high 1/32 of the time, or it would be the low 1/32 of the time. Therefore, rand",
+   "seekh": "---------12 The Logical Trader high 1/32 of the time, or it would be the low 1/32 of the time. Therefore, rand",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": ".. - - I I I I I I I I I I I I I I --------14 The Logical Trader Based on this opening range, the A point to e",
+   "seekh": ".. - - I I I I I I I I I I I I I I --------14 The Logical Trader Based on this opening range, the A point to e",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 16,
+   "kya": "--- - - - - - -16 The Logical Trader to exit the trade would be the highest end of the opening range, or 25.70",
+   "seekh": "--- - - - - - -16 The Logical Trader to exit the trade would be the highest end of the opening range, or 25.70",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 17,
+   "kya": "I I I I I I I I I I I I I I I 18 2600 2595 2590 2585 The Logical Trader 2580 ~----~nt~~~~~~~~p----------------",
+   "seekh": "I I I I I I I I I I I I I I I 18 2600 2595 2590 2585 The Logical Trader 2580 ~----~nt~~~~~~~~p----------------",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "20 The Logical Trader Now, let's say you're a short-term trader, holding positions for a day or sometimes a co",
+   "seekh": "20 The Logical Trader Now, let's say you're a short-term trader, holding positions for a day or sometimes a co",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 19,
+   "kya": "I I I I I I I I I I I I I I 22 The Logical Trader until the close of trading, the market never traded in or ab",
+   "seekh": "I I I I I I I I I I I I I I 22 The Logical Trader until the close of trading, the market never traded in or ab",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 20,
+   "kya": "I I I I I I I I I I I I I I I 26 The Logical Trader 20. 78, you're stopped out and you lose 5 ticks. And, if t",
+   "seekh": "I I I I I I I I I I I I I I I 26 The Logical Trader 20. 78, you're stopped out and you lose 5 ticks. And, if t",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 21,
+   "kya": "28 The Logical Trader myself and those who work for me-will disregard the system and trade their own insane wa",
+   "seekh": "28 The Logical Trader myself and those who work for me-will disregard the system and trade their own insane wa",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 22,
+   "kya": "I I I I I I I I I I I I I I I 30 The IA>gical Tr.tder According to the ACD system, once an A is established, y",
+   "seekh": "I I I I I I I I I I I I I I I 30 The IA>gical Tr.tder According to the ACD system, once an A is established, y",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 23,
+   "kya": "32 The Logical Trader A Value: 2.00 C Value: 1.50 A Up: 1353.50 (10:07) C Down: 1344.50 (1:42) Opening Range: ",
+   "seekh": "32 The Logical Trader A Value: 2.00 C Value: 1.50 A Up: 1353.50 (10:07) C Down: 1344.50 (1:42) Opening Range:",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 24,
+   "kya": "I I I I I I I I I I I I I I I 34 The IA>glcal Trader gives you the proverbial finger. Even though you followed",
+   "seekh": "I I I I I I I I I I I I I I I 34 The IA>glcal Trader gives you the proverbial finger. Even though you followed",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 25,
+   "kya": "36 The Logical Trader this chapter), using the high, low, and close of a trading period. In other words, you c",
+   "seekh": "36 The Logical Trader this chapter), using the high, low, and close of a trading period. In other words, you c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 26,
+   "kya": "I I I I I I I I I I I I I I I 38 The Logical Trader Difference between Daily Pivot Price and Second Number = D",
+   "seekh": "I I I I I I I I I I I I I I I 38 The Logical Trader Difference between Daily Pivot Price and Second Number = D",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 27,
+   "kya": "Pivot Range Strategies - let's take a look.",
+   "seekh": "Pivot range as support/resistance framework for entries.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 28,
+   "kya": "I I I I I I I I I I I I I I I 42 The Logical Trader 44.82 44.77 44.62 44.57 44.52 J-----------------------1 Fi",
+   "seekh": "I I I I I I I I I I I I I I I 42 The Logical Trader 44.82 44.77 44.62 44.57 44.52 J-----------------------1 Fi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 29,
+   "kya": "44 The Logical Trader Trading with Pivot Ranges Moving away from our hypothetical examples, let's take a look ",
+   "seekh": "44 The Logical Trader Trading with Pivot Ranges Moving away from our hypothetical examples, let's take a look",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 30,
+   "kya": "I I I I I I I I I I I I I I I 46 The Logical Trader future trading. Thus, in subsequent days or weeks should t",
+   "seekh": "I I I I I I I I I I I I I I I 46 The Logical Trader future trading. Thus, in subsequent days or weeks should t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 31,
+   "kya": "48 The Logical Trader pos1t10n, a stop is placed just above the top end of the pivot range. With a long positi",
+   "seekh": "48 The Logical Trader pos1t10n, a stop is placed just above the top end of the pivot range. With a long positi",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 32,
+   "kya": "I I I I I I I I I I I I I I I 50 The Logical Trader • If the market opens above the pivot, but closes below it",
+   "seekh": "I I I I I I I I I I I I I I I 50 The Logical Trader • If the market opens above the pivot, but closes below it",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 33,
+   "kya": "Longer-Term Pivots - multi-day pivot ranges.",
+   "seekh": "Multi-day pivot ranges extend the same logic to swing horizons.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 34,
+   "kya": "I I I I I I I I I I I I I I I 54 The Logical Trader While this chart shows a dramatic example of how a pivot r",
+   "seekh": "I I I I I I I I I I I I I I I 54 The Logical Trader While this chart shows a dramatic example of how a pivot r",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 35,
+   "kya": "56 The Logical Trader through that reference area, the signal is twice as strong. That is what we call a good ",
+   "seekh": "56 The Logical Trader through that reference area, the signal is twice as strong. That is what we call a good",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 36,
+   "kya": "I I I I I I I I I I I I I I I 58 The Logical Trader A Value: 2.00 A Up: 1210.8 (10:41) Pivot Range: 1212.14-12",
+   "seekh": "I I I I I I I I I I I I I I I 58 The Logical Trader A Value: 2.00 A Up: 1210.8 (10:41) Pivot Range: 1212.14-12",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "60 The Logical Trader career. Nobody ever went broke risking 5 or 10 ticks! At the same time, if you can risk ",
+   "seekh": "60 The Logical Trader career. Nobody ever went broke risking 5 or 10 ticks! At the same time, if you can risk",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 38,
+   "kya": "I I I I I I I I I I I I I I I 62 The Logical Trader If the market stays too long in the pivot range, that con­",
+   "seekh": "I I I I I I I I I I I I I I I 62 The Logical Trader If the market stays too long in the pivot range, that con­",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 39,
+   "kya": "64 20.70 20.60 20.50 20.40 20.30 The Logical Trader _________________________________ ~_up_ <>.t_ ~~~e __ _ __",
+   "seekh": "64 20.70 20.60 20.50 20.40 20.30 The Logical Trader _________________________________ ~_up_ <>.t_ ~~~e __ _ __",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 40,
+   "kya": "I I I I I I I I I I I I I I I 66 The Logical Trader since this system is symmetrical, if the market makes an A",
+   "seekh": "I I I I I I I I I I I I I I I 66 The Logical Trader since this system is symmetrical, if the market makes an A",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 41,
+   "kya": "68 The Logical Trader on the prior day's activity, of 55.40 to 55.45. Early in the day, the market trades lowe",
+   "seekh": "68 The Logical Trader on the prior day's activity, of 55.40 to 55.45. Early in the day, the market trades lowe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 42,
+   "kya": "I I I I I I I I I I I I I I I 70 The Logical Trader Now what if the Point C pivot occurs late in the trading d",
+   "seekh": "I I I I I I I I I I I I I I I 70 The Logical Trader Now what if the Point C pivot occurs late in the trading d",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 43,
+   "kya": "72 The Logical Trader • Further at the end of the first hour, the market must be ' within 15 percent of one of",
+   "seekh": "72 The Logical Trader • Further at the end of the first hour, the market must be ' within 15 percent of one of",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 44,
+   "kya": "I I I I I I I I I I I I I I I 74 The Logical Trader Scenario 3 • Crude oil futures have a first-hour range of ",
+   "seekh": "I I I I I I I I I I I I I I I 74 The Logical Trader Scenario 3 • Crude oil futures have a first-hour range of",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 45,
+   "kya": "76 The Logical Trader ranges, the pivot first hour high/low, and so forth-you can check the market's activity ",
+   "seekh": "76 The Logical Trader ranges, the pivot first hour high/low, and so forth-you can check the market's activity",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 46,
+   "kya": "I I I I I I I I I I I I I I I 78 The Logical Trader Okay, fine, I said to myself. He had his chance. I'll carr",
+   "seekh": "I I I I I I I I I I I I I I I 78 The Logical Trader Okay, fine, I said to myself. He had his chance. I'll carr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 47,
+   "kya": "80 The Logical Trader This is when a broker in the heating oil pit started asking, \"Where's january heating oi",
+   "seekh": "80 The Logical Trader This is when a broker in the heating oil pit started asking, \"Where's january heating oi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 48,
+   "kya": "Chapter 4 MACROACD - applying ACD to longer timeframes.",
+   "seekh": "MacroACD: same A/C mechanics scaled to positional timeframes.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 49,
+   "kya": "The market confirmed an A UP on the 4th 20-minute bar of the day, from that point until the close, the market ",
+   "seekh": "The market confirmed an A UP on the 4th 20-minute bar of the day, from that point until the close, the market",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 50,
+   "kya": "I I I I I I I I I I I I I I I The market trades on either side of the opening range never making an A UP or DO",
+   "seekh": "I I I I I I I I I I I I I I I The market trades on either side of the opening range never making an A UP or DO",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 51,
+   "kya": "The market made an A DOWN on the 2nd 20-minute bar of the day, then at the 3:30pm bar it made a CUP, it then c",
+   "seekh": "The market made an A DOWN on the 2nd 20-minute bar of the day, then at the 3:30pm bar it made a CUP, it then c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 52,
+   "kya": "I I I I I I I I I I I I I I I The market made an A UP on the 2nd S·minute bar of the day, at the 1_1 :so a~ ba",
+   "seekh": "I I I I I I I I I I I I I I I The market made an A UP on the 2nd S·minute bar of the day, at the 1_1 :so a~ ba",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "The market attempts to make an A UP on the 6th 20·minute bar of the day, however it FAILS due to the inability",
+   "seekh": "The market attempts to make an A UP on the 6th 20·minute bar of the day, however it FAILS due to the inability",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 54,
+   "kya": "I I I I I I I I I I I I I I I The market attempts to make an A UP on the 4th 20-minute bar of the day, however",
+   "seekh": "I I I I I I I I I I I I I I I The market attempts to make an A UP on the 4th 20-minute bar of the day, however",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 55,
+   "kya": "11·30 b tthe 12·10 pm bar it trades below the The market made an A UP at thek 'c oo\"w'' ~ but th~ attempt fail",
+   "seekh": "11·30 b tthe 12·10 pm bar it trades below the The market made an A UP at thek 'c oo\"w'' ~ but th~ attempt fail",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 56,
+   "kya": "I I I I I I I I I I I I I I I 98 The Logical Trader 30-trading-day value on the number line is +9. On the subs",
+   "seekh": "I I I I I I I I I I I I I I I 98 The Logical Trader 30-trading-day value on the number line is +9. On the subs",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 57,
+   "kya": "100 The Logical Trader invalid. Here too, with the macro ACD number line, if after the + 1- 9 threshold is rea",
+   "seekh": "100 The Logical Trader invalid. Here too, with the macro ACD number line, if after the + 1- 9 threshold is rea",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 58,
+   "kya": "I I I I I I I I I I I I I I I 102 The Logical Trader the most important opportunities for a trend to develop a",
+   "seekh": "I I I I I I I I I I I I I I I 102 The Logical Trader the most important opportunities for a trend to develop a",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 59,
+   "kya": "104 The Logical Trader MacroACD 105 I TABLE 4.1 TABLE 4.1 (Continued) Coffee number line Coffee number line I ",
+   "seekh": "104 The Logical Trader MacroACD 105 I TABLE 4.1 TABLE 4.1 (Continued) Coffee number line Coffee number line I",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 60,
+   "kya": "I I I I I I I I I I I I I I I 106 The Logical Trader eliminated from the 30-trading-day tally was a +3. That w",
+   "seekh": "I I I I I I I I I I I I I I I 106 The Logical Trader eliminated from the 30-trading-day tally was a +3. That w",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 61,
+   "kya": "Midterm - logical trader midterm application.",
+   "seekh": "Midterm chapter: swing-scale ACD variants.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 62,
+   "kya": "I I I I I I I I I I I I I I I 110 The Logical Trader 15. Half the duration of the opening range time frame is ",
+   "seekh": "I I I I I I I I I I I I I I I 110 The Logical Trader 15. Half the duration of the opening range time frame is",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 63,
+   "kya": "112 The Logical Trader 10. For stocks, A and C values are the same. In commodities, the A and C values are dif",
+   "seekh": "112 The Logical Trader 10. For stocks, A and C values are the same. In commodities, the A and C values are dif",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 64,
+   "kya": "I I I I I I I I I I I I I I I 114 The Logical Trader The pivot moving average is calculated using the pivots, ",
+   "seekh": "I I I I I I I I I I I I I I I 114 The Logical Trader The pivot moving average is calculated using the pivots,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 65,
+   "kya": "Pivot moving averages - pivot MA construction.",
+   "seekh": "Pivot moving averages: MA hybrid of pivot range.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 66,
+   "kya": "I I I I I I I I I I I I I I I 118 The Logical Trader mentioned, in a confused market the moving average lines ",
+   "seekh": "I I I I I I I I I I I I I I I 118 The Logical Trader mentioned, in a confused market the moving average lines",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 67,
+   "kya": "120 The Logical Trader Pivot Moving Averages 121 I 19.25 19.25 19.00 _j_ ------------~- I 19.00 14-day pivot m",
+   "seekh": "120 The Logical Trader Pivot Moving Averages 121 I 19.25 19.25 19.00 _j_ ------------~- I 19.00 14-day pivot m",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "I I I I I I I I I I I I I I I 122 The Logical Trader 19.25 50-day pivot moving avg 19.00 30-day pivot moving a",
+   "seekh": "I I I I I I I I I I I I I I I 122 The Logical Trader 19.25 50-day pivot moving avg 19.00 30-day pivot moving a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 69,
+   "kya": "124 The Logical Trader As always, you must ask yourself where you'd get out if you were wrong. In this instanc",
+   "seekh": "124 The Logical Trader As always, you must ask yourself where you'd get out if you were wrong. In this instanc",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 70,
+   "kya": "I I I I I I I I I I I I I I I 126 49.50 48.50 47.50 46.50 45.50 44.50 43.50 42.50 41.50 40.50 39.50 The Logica",
+   "seekh": "I I I I I I I I I I I I I I I 126 49.50 48.50 47.50 46.50 45.50 44.50 43.50 42.50 41.50 40.50 39.50 The Logica",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 71,
+   "kya": "128 The Logical Trader 17.00 16.75 Day 2 16.50 16.25 16.00 ~ 15.75 15.50 15.25 15.00 14.75 ~ 14.50 14.25 14.00",
+   "seekh": "128 The Logical Trader 17.00 16.75 Day 2 16.50 16.25 16.00 ~ 15.75 15.50 15.25 15.00 14.75 ~ 14.50 14.25 14.00",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 72,
+   "kya": "I I I I I I I I I I I I I I I 130 The Logical Trader Data: QLGC - Q Logic Corp. 65.50 60.50 55.50 50.50 45.50 ",
+   "seekh": "I I I I I I I I I I I I I I I 130 The Logical Trader Data: QLGC - Q Logic Corp. 65.50 60.50 55.50 50.50 45.50",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 73,
+   "kya": "132 95200 95100 95000 94900 94800 94700 94600 94500 94400 94300 94200 94100 94000 93900 The Logical Trader s3a",
+   "seekh": "132 95200 95100 95000 94900 94800 94700 94600 94500 94400 94300 94200 94100 94000 93900 The Logical Trader s3a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 74,
+   "kya": "I I I I I I I I I I I I I I I 134 The Logical Trader welcome and get them out before they give back a signific",
+   "seekh": "I I I I I I I I I I I I I I I 134 The Logical Trader welcome and get them out before they give back a signific",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 75,
+   "kya": "136 The Logical Trader had started out below the market and now gets to the market level or above it, it's tim",
+   "seekh": "136 The Logical Trader had started out below the market and now gets to the market level or above it, it's tim",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 76,
+   "kya": "I I I I I I I I I I I I I I I 138 Close 7 days ago Close 8 days ago The Logical Trader 25.55 26.00 Comparing t",
+   "seekh": "I I I I I I I I I I I I I I I 138 Close 7 days ago Close 8 days ago The Logical Trader 25.55 26.00 Comparing t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 77,
+   "kya": "140 The Logical Trader reversal signals get you into the market before the majority of traders have been able ",
+   "seekh": "140 The Logical Trader reversal signals get you into the market before the majority of traders have been able",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 78,
+   "kya": "• I 142 The Logical Trader The Advanced Trader 143 87.00 87.00 I C u~$86 86.00 A up $86 86.00 No signal No sig",
+   "seekh": "• I 142 The Logical Trader The Advanced Trader 143 87.00 87.00 I C u~$86 86.00 A up $86 86.00 No signal No sig",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 79,
+   "kya": "144 The Logical Trader 87.00 A up $86 86.00 No signal 85.00 84.00 83.00 82.00 A up $82 No signal 81.00 A down ",
+   "seekh": "144 The Logical Trader 87.00 A up $86 86.00 No signal 85.00 84.00 83.00 82.00 A up $82 No signal 81.00 A down",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 80,
+   "kya": "r-:=-------,--------------------------- 1 I I I I I I I I I I I I I I 146 11te Logical Trader traded to lower ",
+   "seekh": "r-:=-------,--------------------------- 1 I I I I I I I I I I I I I I 146 11te Logical Trader traded to lower",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 81,
+   "kya": "148 The Logical Trader the market had gone my way, I would keep the trade on and probably press it. If I was l",
+   "seekh": "148 The Logical Trader the market had gone my way, I would keep the trade on and probably press it. If I was l",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 82,
+   "kya": "I I I I I I I I I I I I I I I 150 The Logical Trader Once again, the hardest trades to make are always the bes",
+   "seekh": "I I I I I I I I I I I I I I I 150 The Logical Trader Once again, the hardest trades to make are always the bes",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 83,
+   "kya": "152 The Logical Trader stocks and analyze them to determine the average duration of time that a specific trend",
+   "seekh": "152 The Logical Trader stocks and analyze them to determine the average duration of time that a specific trend",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 84,
+   "kya": "I I I I I I I I I I I I I I I 154 The Logical Trader Data: December S&P Futures as of November 6th, 2001 1140 ",
+   "seekh": "I I I I I I I I I I I I I I I 154 The Logical Trader Data: December S&P Futures as of November 6th, 2001 1140",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 85,
+   "kya": "156 The Logical Trader Data: ENE as of 200~ 75 70 65 60 55 50 45 40 35 30 25 20 15 10 Figure 6.12 Enron (ENE)-",
+   "seekh": "156 The Logical Trader Data: ENE as of 200~ 75 70 65 60 55 50 45 40 35 30 25 20 15 10 Figure 6.12 Enron (ENE)-",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 86,
+   "kya": "I I I I I I I I I I I I I I I 158 The Logical Trader As you can see the high of the last week of August 1929 w",
+   "seekh": "I I I I I I I I I I I I I I I 158 The Logical Trader As you can see the high of the last week of August 1929 w",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 87,
+   "kya": "160 The Logical Trader at 45.98 (5) on July 15, which was well above the prior week's high of 44.50 (1). The m",
+   "seekh": "160 The Logical Trader at 45.98 (5) on July 15, which was well above the prior week's high of 44.50 (1). The m",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 88,
+   "kya": "Chapter 7 THE ACD VERSION OF RIPLEY.",
+   "seekh": "Ripley: believe-it-or-not edge cases of ACD behaviour.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 89,
+   "kya": "164 The Logical Trader Take the example of a trader I'll call LIZA, a close personal friend of mine. Before tr",
+   "seekh": "164 The Logical Trader Take the example of a trader I'll call LIZA, a close personal friend of mine. Before tr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 90,
+   "kya": "I I I I I I I I I I I I I I I 166 The Logical Trader Markets That Don't Meet the Call Astute traders often mon",
+   "seekh": "I I I I I I I I I I I I I I I 166 The Logical Trader Markets That Don't Meet the Call Astute traders often mon",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 91,
+   "kya": "168 The Logical Trader How do you deal with a psycho like this? Since MVP w~rks with me at my trading firm, I ",
+   "seekh": "168 The Logical Trader How do you deal with a psycho like this? Since MVP w~rks with me at my trading firm, I",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 92,
+   "kya": "I I I I I I I I I I I I I I I 170 The Logical Trader lose our perspective on life. We fail to appreciate just ",
+   "seekh": "I I I I I I I I I I I I I I I 170 The Logical Trader lose our perspective on life. We fail to appreciate just",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 93,
+   "kya": "172 The Logical Trader The phone was still ringing when I got back to the booth. An imposing voice asked me wh",
+   "seekh": "172 The Logical Trader The phone was still ringing when I got back to the booth. An imposing voice asked me wh",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 94,
+   "kya": "I I I I I I I I I I I I I I I 174 The Logical Trader It's a unique situation when you can pair up a finance ma",
+   "seekh": "I I I I I I I I I I I I I I I 174 The Logical Trader It's a unique situation when you can pair up a finance ma",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 95,
+   "kya": "176 The Logical Trader you are trying to capitalize on is the market making a sub­ stantial move in one direct",
+   "seekh": "176 The Logical Trader you are trying to capitalize on is the market making a sub­ stantial move in one direct",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 96,
+   "kya": "I I I I I I I I I I I I I I I 178 The Logical Trader involved. One afternoon, crude oil was slow and I noticed",
+   "seekh": "I I I I I I I I I I I I I I I 178 The Logical Trader involved. One afternoon, crude oil was slow and I noticed",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 97,
+   "kya": "180 The Logical Trader The next day, I called his son back into my office. I decided I'd back him myself becau",
+   "seekh": "180 The Logical Trader The next day, I called his son back into my office. I decided I'd back him myself becau",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 98,
+   "kya": "I I I I I I I I I I I I I I I 182 The Logical Trader were two large futures brokers who stood on the top step,",
+   "seekh": "I I I I I I I I I I I I I I I 182 The Logical Trader were two large futures brokers who stood on the top step,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 99,
+   "kya": "184 The Logical Trader The casino would rather not have someone make a single large wager for $100,000 and, wi",
+   "seekh": "184 The Logical Trader The casino would rather not have someone make a single large wager for $100,000 and, wi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 100,
+   "kya": "I I I I I I I I I I I I I I I 186 The Logical Trader way of letting a trader who is on a hot streak step on th",
+   "seekh": "I I I I I I I I I I I I I I I 186 The Logical Trader way of letting a trader who is on a hot streak step on th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 101,
+   "kya": "188 The Logical Trader a market that has sufficient volatility and liquidity. MG's size was three times as lar",
+   "seekh": "188 The Logical Trader a market that has sufficient volatility and liquidity. MG's size was three times as lar",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 102,
+   "kya": "I I I I I I I I I I I I I I I 190 The Logical Trader as failures in life. No matter how much I try to impress ",
+   "seekh": "I I I I I I I I I I I I I I I 190 The Logical Trader as failures in life. No matter how much I try to impress",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 103,
+   "kya": "192 The Logical Trader tions. While he possessed strong market intuition, he had entered an entirely different",
+   "seekh": "192 The Logical Trader tions. While he possessed strong market intuition, he had entered an entirely different",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 104,
+   "kya": "I I I I I I I I I I I I I I I 194 The Logical Trader $600,000. Then the market reversed and exploded! The Nasd",
+   "seekh": "I I I I I I I I I I I I I I I 194 The Logical Trader $600,000. Then the market reversed and exploded! The Nasd",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 105,
+   "kya": "196 The Logical Trader down to 25.60, I would probably cover my short position and get a little long in antici",
+   "seekh": "196 The Logical Trader down to 25.60, I would probably cover my short position and get a little long in antici",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 106,
+   "kya": "I I I I I I I I ,I I I I •• 198 The Logical Trader the same direction. It's easy to use ACD when it's con­ fir",
+   "seekh": "I I I I I I I I ,I I I I •• 198 The Logical Trader the same direction. It's easy to use ACD when it's con­ fir",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 107,
+   "kya": "200 The Logical Trader goes up this one time. Then you question your system. But if you stick with the system,",
+   "seekh": "200 The Logical Trader goes up this one time. Then you question your system. But if you stick with the system,",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 108,
+   "kya": "I I I I I I I I 'I I I I I I I 202 The Logical Trader For example, let's say the high of the opening range was",
+   "seekh": "I I I I I I I I 'I I I I I I I 202 The Logical Trader For example, let's say the high of the opening range was",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 109,
+   "kya": "204 The Logical Trader these traders look to ACD as a confirmation tool or a barom­ eter of market activity an",
+   "seekh": "204 The Logical Trader these traders look to ACD as a confirmation tool or a barom­ eter of market activity an",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 110,
+   "kya": "Appendix tables: I I I I I I I I I I I I I I I 206 Symbol Aussie Bond Matdl ComMan:b Cocoa March CRBindex Cotton Man:",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 111,
+   "kya": "Appendix tables: - US Bonds 8:20. 3:00 \"\" RIAS Sentiment plus· ABCD IZdtyCum +/- 12 thy Cum ABCD JOdtyCum +/- 30 day ",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "Appendix tables: - N .... 0 - - ,..,., ll:30AM- 1:00PM n« BIAS Sentiment plus- ABeD lldayCum +/- 12 day Cum ABCD 30 d",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 113,
+   "kya": "Appendix tables: - jap<~ncse Yen 9:00PM -3:00PM no< BIAS Sentiment plus- ABeD 12dayCum +/- 12. day Cum ABCD JOday Cum",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 114,
+   "kya": "Appendix tables: - N .... \"' - Crude Oil 10:00.2:30 \"\" BtAS Sentiment plus­ ABeD - 12 day Cum+/- 12 day Cum ABCD 30 d",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 115,
+   "kya": "Appendix tables: - HUCrack lO:OS- 2:30 \"\" BIAS Sentiment plus- ABeD l2dayCum +/- 12 day Cum ABCD 30dayCum +/- 30 day ",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 116,
+   "kya": "Appendix tables: - - - Wh~• 10:30-2:15 \"\" BIAS Sentiment plu~>- ABCD 12dayCum +/- 12 day Cum ABCD 30 day Cum+/- 30 da",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 117,
+   "kya": "Appendix tables: Symbol SPZI RSPZI CRY NQZI RNQZI USH2 USDH2 EDH2 EDZ2 COH2 KCH2 CTH2 OJF2 SBH2 DXY DXH2 FXE.UUS.CSV ",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 118,
+   "kya": "Appendix tables A.8-A.9 commodity number line values.",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 119,
+   "kya": "Appendix tables: I Appendix 225 I TABLEA.9 >-• \" \"' ~ \"' ~ Logical trader daily energy market commentary-for 12/12/01",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 120,
+   "kya": "Appendix tables: I TABLEA.lO TABLEA.lO I Stock pivot sheet for 12/12/01 use Stock pivot sheet-for 1'2./12./01 use (Co",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 121,
+   "kya": "Appendix tables: I 228 Appendix Appendix 229 TABLEA.ll TABLEA.l2 I Equities-first two weeks of July 2001 ACD system-c",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 122,
+   "kya": "Appendix tables: - - \"\"\" AA N« plus­ AOCD - 12 D~y Cum +/- 12DayCumABCD JOD~yCum +/- 30 lliy Cum ABCD we No ,,~ AOCD ",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 123,
+   "kya": "Appendix tables: .,., ..., 0 0- ... \"'0 I I ' NM0-0.,._\"'- \"' 0 I I , ' ;;;~o 1 oo-:::;! -'0 \" ' oo\"'oo-oo- ~ ;:'; - ",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 124,
+   "kya": "Appendix tables: I I I I I I I I I I I I I I I 234 Appendix TABLEA.14 Gartman's 20 ridiculously simple rules of tradi",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 125,
+   "kya": "Appendix tables: - TABLEA.l5 ACD Methodology (Continued) Thursday, Aprill8, 2001 Pivot Range Commodity Natural Gas Mo",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 126,
+   "kya": "Appendix tables: I I I I I I I I I I I I I I I 1 = ·il ,g '\"''-' <~ el~ ='l\"g ESi =-Q '-' < ~ ~ 0 ~ q H u - ~ ~ 8: 23",
+   "seekh": "Reference tables only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 127,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 128,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 129,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 130,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 131,
+   "kya": "Glossary of terms.",
+   "seekh": "Definitions only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 132,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 133,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 134,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 135,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/logical_trader_fulltext.txt); ACD methodology + pivot ranges + MacroACD + appendix tables.",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 6,
+   "NO-BAKE": 129
+  },
+  "torch": {
+   "none": 99,
+   "direction": 22,
+   "loss-kam": 5,
+   "protect": 9
+  }
+ },
+ "zero_miss_check": {
+  "total": 135,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

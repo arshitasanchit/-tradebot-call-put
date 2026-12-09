@@ -1,0 +1,93 @@
+{
+ "stem": "logical",
+ "artifact": "pagemap_book15_logical",
+ "book": "BOOK#15 The Logical Trader - Mark Fisher (2002), ACD system",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book15_logical",
+ "pages_total": 135,
+ "note": "PDF page = fulltext ===PAGE n=== (books/logical_trader_fulltext.txt); ACD methodology + pivot ranges + MacroACD + appendix tables.",
+ "chapters": {
+  "front": [
+   1,
+   9
+  ],
+  "CH1-2-acd": [
+   10,
+   21
+  ],
+  "CH3-pivot-ranges": [
+   22,
+   47
+  ],
+  "CH4-macroacd": [
+   48,
+   60
+  ],
+  "CH5-midterm": [
+   61,
+   64
+  ],
+  "CH6-pivot-ma": [
+   65,
+   87
+  ],
+  "CH7-ripley": [
+   88,
+   109
+  ],
+  "appendix": [
+   110,
+   126
+  ],
+  "glossary": [
+   127,
+   131
+  ],
+  "index": [
+   132,
+   135
+  ]
+ },
+ "cur": {
+  "10": [
+   "ACD core: opening range A-up/A-down points define the day.",
+   "ACD CORE: pivot-range + opening-range define A (breakout) and C (failure) points.",
+   "direction"
+  ],
+  "27": [
+   "Pivot Range Strategies - let's take a look.",
+   "Pivot range as support/resistance framework for entries.",
+   "direction"
+  ],
+  "33": [
+   "Longer-Term Pivots - multi-day pivot ranges.",
+   "Multi-day pivot ranges extend the same logic to swing horizons.",
+   "direction"
+  ],
+  "48": [
+   "Chapter 4 MACROACD - applying ACD to longer timeframes.",
+   "MacroACD: same A/C mechanics scaled to positional timeframes.",
+   "direction"
+  ],
+  "61": [
+   "Midterm - logical trader midterm application.",
+   "Midterm chapter: swing-scale ACD variants.",
+   "direction"
+  ],
+  "65": [
+   "Pivot moving averages - pivot MA construction.",
+   "Pivot moving averages: MA hybrid of pivot range.",
+   "direction"
+  ],
+  "88": [
+   "Chapter 7 THE ACD VERSION OF RIPLEY.",
+   "Ripley: believe-it-or-not edge cases of ACD behaviour.",
+   "direction"
+  ],
+  "118": [
+   "Appendix tables A.8-A.9 commodity number line values.",
+   "Reference tables only.",
+   "none"
+  ]
+ }
+}

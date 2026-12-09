@@ -1,0 +1,1041 @@
+{
+ "artifact": "pagemap_book16_oneil",
+ "book": "BOOK#16 How to Make Money in Stocks - William J. O'Neil (CANSLIM)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 143,
+ "chapter_map": {
+  "front": "p1-9",
+  "part1-canslim": "p10-49",
+  "CH8-broker": "p50-79",
+  "CH14-15-models": "p80-89",
+  "CH16-charts": "p90-99",
+  "CH17-news": "p100-118",
+  "CH18-industry": "p119-124",
+  "CH19-pension": "p125-136",
+  "CH20-mistakes": "p137-138",
+  "index": "p139-143"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/divider: How to Make Money in Stocks 19A3265",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: How to Make Money in Stocks A Winning System in Good Times or Bad William J. O'Neil Second Edition M",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: Library of Congress Cataloging-in-Publication Data O'Neil, William J. How to inake money in Stocks :",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: Contents Preface ix Part l A Winning System: C-A-N S-L-I-M Introduction: Learning from the Greatest ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: vj|j Contents 9. When to Seil if Your Selection or Timing Might Be Wrong 85 10. When to Seil and Tak",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: Preface investment opportunities? It's that they don't understand the market, and when you don't und",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/divider: How to Make Money in Stocks",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "Front matter/divider: PART l A Winning System: C-A-N S-L-I-M",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 11,
+   "kya": "Introduction: learning from the greatest winners.",
+   "seekh": "METHOD DOCTRINE: study greatest winners' common traits before building rules.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 12,
+   "kya": "C = Current quarterly earnings: Syntex led with big EPS acceleration.",
+   "seekh": "C: current quarterly EPS acceleration is the trigger variable.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 13,
+   "kya": "Front matter/divider: 6 A Winning System: C-A-N S-L-I-M aren't misled by comparing current earnings to nearly nonexistent ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "Front matter/divider: 8 A Winning System: C-A-N S-L-I-M earlier (+ 25%). Your \"pet\" stock inust be in great shape. You cou",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "Front matter/divider: 10 A Winning System: C-A-N S-L-l-M Requiring that current quarterly earnings be up a hefty amount is",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 16,
+   "kya": "Front matter/divider: 12 A Winning System: C-A-N S-L-I-M To say the security is undervalued just because it is selling at ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "Front matter/divider: 2 A = Annual Earnings Increases; Look for Meaningful Growth If you want to own part of a business in",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "Front matter/divider: 16 A Winning System: C-A-N S-L-I-M Requiring a company to show two consecutive quarters of sharp ear",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "Front matter/divider: 18 A Winning System: C-A-N S-L-I-M sound growth record during recent years but also needs a strong c",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 20,
+   "kya": "faulty method... selling rules discussion.",
+   "seekh": "Selling discipline matters more than selection for most traders.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 21,
+   "kya": "Front matter/divider: 3 N = New Products, New Management, New Highs: Buying at the Right Time It takes something new to pr",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 22,
+   "kya": "Front matter/divider: Stock A Stock B Stock C Which stock looks like the best buy? 25 I have provided extensive research f",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "Front matter/divider: 26 A Winmng System: C-A-N S-L-I-M Stock B - 42% in six months from August Stock C u. - 21% in five m",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 24,
+   "kya": "Front matter/divider: 28 A Winning System: C-A-N S-L-I-M In conclusion: Search for corporations that have a key new produc",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 25,
+   "kya": "Front matter/divider: 30 A Winning System: C-A-N S-L-I-M The total number of shares of common stock outstanding in a com- ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 26,
+   "kya": "Front matter/divider: 32 A Winning System: C-A-N S-L-l-M company wants, particularly if it's the second split in the last ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 27,
+   "kya": "Front matter/divider: 5 L = Leader or Laggard: Which Is Your Stock? Most of the time, people buy stocks they like, stocks ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 28,
+   "kya": "Front matter/divider: 36 A Winning System: C-A-N S-L-l-M stocks in the comparison group during a given period, say, the la",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 29,
+   "kya": "Front matter/divider: 38 A Winning System: C-A-N S-L-I-M June 1972, a normally capable, leading institutional investor in ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 30,
+   "kya": "I = Institutional Sponsorship: a little goes a long way.",
+   "seekh": "I: institutional sponsorship quality = demand confirmation.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 31,
+   "kya": "Front matter/divider: 42 A Winning System: C-A-N S-L-l-M An Unassailable Institutional Growth Stock Tops In June 1974, we ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 32,
+   "kya": "M = Market Direction 45 - market tops.",
+   "seekh": "M: market direction dominates; three-of-four distribution-day clusters = top.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 33,
+   "kya": "Front matter/divider: 46 A Winning System: C-A-N S-L-I-M M = Market Direction 47 stock account is on margin. If your portf",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 34,
+   "kya": "Front matter/divider: 48 A Winning System: C-A-N S-L-I-M Market tops, whether intermediate (usually 8% to 12% declines) or",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 35,
+   "kya": "Front matter/divider: 50 A Winning System: C-A-N S-L-I-M Watch for Heavy Volume without Further Price Progress Up What sig",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 36,
+   "kya": "Front matter/divider: 52 A Winning System: C-A-N S-L-I-M HOURLY : NEW YORK TIME : 9:30 TO 10:00 : 1 0 : 00 TO 1 1 : 00 : 1",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "Front matter/divider: 54 A Winning System: C-A-N S-L-I-M in succession, and it usually signaled the end of a bear market w",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "Front matter/divider: M = Market Direction 57 the experienced market operator that the upward market move may be near its ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 39,
+   "kya": "Front matter/divider: 58 A Winning System: C-A-N S-L-I-M (a popular but overrated index) or, as is most often the case, on",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 40,
+   "kya": "Front matter/divider: 60 A Winning System: C-A-N S-L-I-M Occasionally, you may have a follow-through as early as the third",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "Front matter/divider: 62 A Winning System: C-A-N S-L-I-M The rail average was changed several years ago to include airline",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 42,
+   "kya": "Front matter/divider: 64 A Winning System: C-A-N S-L-I-M should be noted that when negotiated commissions were finally ado",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 43,
+   "kya": "Front matter/divider: 66 A Winning System: C-A-N S-L-I-M investment advisors were bearish that the next time the advisors'",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 44,
+   "kya": "The Big Money is made in the first years of a bull...",
+   "seekh": "Big money window: early bull-cycle leadership.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 45,
+   "kya": "Front matter/divider: M = Market Direction 71 Historically, you will see two or three major peaks (measuring greatly incre",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 46,
+   "kya": "Front matter/divider: 72 A Winning System: C-A-N S-L-I-M lios for year-end tax benefits. Odd-lot figures also have seemed ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 47,
+   "kya": "Front matter/divider: 74 A Winning System: C-A-N S-L-I-M When you are wrong in the market, sooner or later you are forced ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 48,
+   "kya": "Front matter/divider: 76 A Winning System: C-A-N S-L-l-M Another possible indicator you should be aware of in evaluating t",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 49,
+   "kya": "Front matter/divider: 78 A Winning System: C-A-N S-L-I-M Most people seem to have as much trouble controlling weight as th",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 50,
+   "kya": "8 Finding a Broker, Opening an Account, and What It Costs to Buy Stocks Branch offices of most New York Stock ",
+   "seekh": "8 Finding a Broker, Opening an Account, and What It Costs to Buy Stocks Branch offices of most New York Stock",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 51,
+   "kya": "82 Be Smart from the Start If you don't know the name or location of a stock brokerage firm that is a member o",
+   "seekh": "82 Be Smart from the Start If you don't know the name or location of a stock brokerage firm that is a member o",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 52,
+   "kya": "84 Be Smart from the Start efit. You should, though, view your IRA as a long-term plan for deferring taxes and",
+   "seekh": "84 Be Smart from the Start efit. You should, though, view your IRA as a long-term plan for deferring taxes and",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 53,
+   "kya": "86 Be Smart from the Start This point of Baruch's was proven to my satisfaction in the case of an account I ma",
+   "seekh": "86 Be Smart from the Start This point of Baruch's was proven to my satisfaction in the case of an account I ma",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 54,
+   "kya": "88 Be Smart from the Start Buys 100 Navistar 100 Luby's Cafeterias 50 SmithKline Beckman 1 00 Toys R Us 100 St",
+   "seekh": "88 Be Smart from the Start Buys 100 Navistar 100 Luby's Cafeterias 50 SmithKline Beckman 1 00 Toys R Us 100 St",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 55,
+   "kya": "90 Be Smart from the Start dent selection and lost money, you are making decisions exactly the oppo- site of t",
+   "seekh": "90 Be Smart from the Start dent selection and lost money, you are making decisions exactly the oppo- site of t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 56,
+   "kya": "Cutting losses is like... Be Smart from the Start.",
+   "seekh": "KEY DOCTRINE: cut every loss at 7-8%, no exceptions.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 57,
+   "kya": "94 Be Smart from the Start might not be good stocks in the first place. It may be just your personal opinion t",
+   "seekh": "94 Be Smart from the Start might not be good stocks in the first place. It may be just your personal opinion t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 58,
+   "kya": "96 Be Smart from the Start And human nature being what it is, 90% of the people in the stock mar- ket, profess",
+   "seekh": "96 Be Smart from the Start And human nature being what it is, 90% of the people in the stock mar- ket, profess",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 59,
+   "kya": "go Be Smart from the Start Joe Kennedy's Stock Market Secret \"Only a fool holds out for die top dollar,\" said ",
+   "seekh": "go Be Smart from the Start Joe Kennedy's Stock Market Secret \"Only a fool holds out for die top dollar,\" said",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 60,
+   "kya": "100 Be Smart from the Start About this time, I was accepted to the Harvard Business School via the first Progr",
+   "seekh": "100 Be Smart from the Start About this time, I was accepted to the Harvard Business School via the first Progr",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 61,
+   "kya": "102 Be Smart from the Start points higher, you were frequently forced into a decision to sell one of your weak",
+   "seekh": "102 Be Smart from the Start points higher, you were frequently forced into a decision to sell one of your weak",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 62,
+   "kya": "104 Be Smart from the Start overall perspective to avoid getting scared or shaken out in what may just be a no",
+   "seekh": "104 Be Smart from the Start overall perspective to avoid getting scared or shaken out in what may just be a no",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 63,
+   "kya": "27. Sell quickly before you lose profits...",
+   "seekh": "Sell rules list: act before round-tripping gains.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 64,
+   "kya": "108 Be Smart from the Start weeks are the most powerful stocks of all, capable of increases of 100%, 200%, or ",
+   "seekh": "108 Be Smart from the Start weeks are the most powerful stocks of all, capable of increases of 100%, 200%, or",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 65,
+   "kya": "110 Be Smart from the Start How Many Stocks Should You Own? An individual investor with even a large portfolio",
+   "seekh": "110 Be Smart from the Start How Many Stocks Should You Own? An individual investor with even a large portfolio",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 66,
+   "kya": "112 Be Smart from the Start It is absolutely essential that you understand that when the general market declin",
+   "seekh": "112 Be Smart from the Start It is absolutely essential that you understand that when the general market declin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 67,
+   "kya": "Be Smart from the Start 114 rate of increase or have turned down. Furthermore, the stock's rela- tive strength",
+   "seekh": "Be Smart from the Start 114 rate of increase or have turned down. Furthermore, the stock's rela- tive strength",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 68,
+   "kya": "116 Be Smart from the Start will run out of time before your stock has had a chance to perform. Now that I've ",
+   "seekh": "116 Be Smart from the Start will run out of time before your stock has had a chance to perform. Now that I've",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 69,
+   "kya": "118 Be Smart from the Start A person that writes a call option receives a small fee in return for giv- ing som",
+   "seekh": "118 Be Smart from the Start A person that writes a call option receives a small fee in return for giv- ing som",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 70,
+   "kya": "120 \\ Be Smart from the Start Community Psychiatric—March 1977 to April 1987, $11 to $590 Crown Crafts—June 19",
+   "seekh": "120 \\ Be Smart from the Start Community Psychiatric—March 1977 to April 1987, $11 to $590 Crown Crafts—June 19",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 71,
+   "kya": "122 Be Smart from the Start just like everybody else. The United States' system of freedom and opportunity is ",
+   "seekh": "122 Be Smart from the Start just like everybody else. The United States' system of freedom and opportunity is",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 72,
+   "kya": "124 Be Smart from the Start deal falls through or other unforeseen circumstances occur. In other words, it can",
+   "seekh": "124 Be Smart from the Start deal falls through or other unforeseen circumstances occur. In other words, it can",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 73,
+   "kya": "126 Be Smart from the Start dieting gold would bolt to several thousand dollars and our country would go down ",
+   "seekh": "126 Be Smart from the Start dieting gold would bolt to several thousand dollars and our country would go down",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 74,
+   "kya": "128 Be Smart from the Start 4. They make a poor initial selection, the area deteriorates, or they're hit by fi",
+   "seekh": "128 Be Smart from the Start 4. They make a poor initial selection, the area deteriorates, or they're hit by fi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 75,
+   "kya": "130 Be Smart from the Start You should, furthermore, be careful of putting too large a down pay- ment on prope",
+   "seekh": "130 Be Smart from the Start You should, furthermore, be careful of putting too large a down pay- ment on prope",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 76,
+   "kya": "132 Be Smart from the Start ing bear markets. Have the vision to build yourself a great long-term growth progr",
+   "seekh": "132 Be Smart from the Start ing bear markets. Have the vision to build yourself a great long-term growth progr",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 77,
+   "kya": "134 Be Smart from the Start received and part from your capital, but the fund should generate enough growth ov",
+   "seekh": "134 Be Smart from the Start received and part from your capital, but the fund should generate enough growth ov",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 78,
+   "kya": "136 Be Smart from the Start If you can, it is best to evaluate your choices very carefully, then try to make a",
+   "seekh": "136 Be Smart from the Start If you can, it is best to evaluate your choices very carefully, then try to make a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 79,
+   "kya": "138 Be Smart from the Start growth. Their policy of remaining heavily invested at all times does, however, cre",
+   "seekh": "138 Be Smart from the Start growth. Their policy of remaining heavily invested at all times does, however, cre",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 80,
+   "kya": "Models of the Greatest Stock Market Winners 1953-93.",
+   "seekh": "Historical winner models ground every CANSLIM letter.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 81,
+   "kya": "Notice that while there were about 20 successful transactions through 1964, there were also 20 losing transact",
+   "seekh": "Notice that while there were about 20 successful transactions through 1964, there were also 20 losing transact",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 82,
+   "kya": "144 Investing like a Professional 3. Average P/E, 15. 4. Average Relative Strength, 85. 5. Relative Strength l",
+   "seekh": "144 Investing like a Professional 3. Average P/E, 15. 4. Average Relative Strength, 85. 5. Relative Strength l",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 83,
+   "kya": "146 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 147",
+   "seekh": "146 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 147",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 84,
+   "kya": "148 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 149",
+   "seekh": "148 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 149",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 85,
+   "kya": "150 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 151",
+   "seekh": "150 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 151",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 86,
+   "kya": "152 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 153",
+   "seekh": "152 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 153",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 87,
+   "kya": "134 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 155",
+   "seekh": "134 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 155",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 88,
+   "kya": "156 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 157",
+   "seekh": "156 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 157",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 89,
+   "kya": "158 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 159 Study these patter",
+   "seekh": "158 Investing like a Professional Models of the Greatest Stock Market Winners—1953-1993 159 Study these patter",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 90,
+   "kya": "15 How to Read Charts like an Expert And Improve Your Stock Selection and Timing X-rays and brain scans are \"p",
+   "seekh": "15 How to Read Charts like an Expert And Improve Your Stock Selection and Timing X-rays and brain scans are \"p",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 91,
+   "kya": "Search for cup-with-handle bases.",
+   "seekh": "Chart craft: cup-with-handle base mechanics.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 92,
+   "kya": "164 Investing like a Professional Cups without handles have a somewhat higher failure rate, although some stoc",
+   "seekh": "164 Investing like a Professional Cups without handles have a somewhat higher failure rate, although some stoc",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 93,
+   "kya": "166 Investing like a Professional The General Electric chart on the previous page shows an example of a saucer",
+   "seekh": "166 Investing like a Professional The General Electric chart on the previous page shows an example of a saucer",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 94,
+   "kya": "168 Investing like a Professional High, tight flag price pattern Deciphering a Shakeout-Plus- Three-Points Sit",
+   "seekh": "168 Investing like a Professional High, tight flag price pattern Deciphering a Shakeout-Plus- Three-Points Sit",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 95,
+   "kya": "170 Investing like a Professional Wide-and-Loosc Price Structures are \"Failure Prone\" Another interesting pric",
+   "seekh": "170 Investing like a Professional Wide-and-Loosc Price Structures are \"Failure Prone\" Another interesting pric",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 96,
+   "kya": "172 Investing like a Professional Houston Oil & Minerals Pattern Tightens Up Houston Oil is an even more drama",
+   "seekh": "172 Investing like a Professional Houston Oil & Minerals Pattern Tightens Up Houston Oil is an even more drama",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 97,
+   "kya": "174 Investing like a Professional ued the display and discussion of certain of these predepression era, failur",
+   "seekh": "174 Investing like a Professional ued the display and discussion of certain of these predepression era, failur",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 98,
+   "kya": "Overhead supply - price resistance from trapped buyers.",
+   "seekh": "Overhead supply blocks advances - avoid stocks under supply.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 99,
+   "kya": "178 Investing like a Professional Volume is your best measure of supply and demand and institutional sponsorsh",
+   "seekh": "178 Investing like a Professional Volume is your best measure of supply and demand and institutional sponsorsh",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 100,
+   "kya": "16 How to Make Money Reading the Daily Financial News Pages For years, institutional investors garnered all th",
+   "seekh": "16 How to Make Money Reading the Daily Financial News Pages For years, institutional investors garnered all th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 101,
+   "kya": "182 Investing like a Professional This, of course, could be crucial intelligence because it gives an objective",
+   "seekh": "182 Investing like a Professional This, of course, could be crucial intelligence because it gives an objective",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 102,
+   "kya": "184 Investing like a Professional Why should you invest your hard-earned dollars in a sluggish stock that trum",
+   "seekh": "184 Investing like a Professional Why should you invest your hard-earned dollars in a sluggish stock that trum",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 103,
+   "kya": "186 Investing like a Professional Additionally, each Tuesday the stock tables show every company's P.E. ratio ",
+   "seekh": "186 Investing like a Professional Additionally, each Tuesday the stock tables show every company's P.E. ratio",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 104,
+   "kya": "188 Investing like a Professional NASDAQ Stocks In The News Each of these minigraphs of \"Stocks in the News\" a",
+   "seekh": "188 Investing like a Professional NASDAQ Stocks In The News Each of these minigraphs of \"Stocks in the News\" a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 105,
+   "kya": "190 Investing like a Professional How to Make Money Reading the Daily Financial News Pages 191 At other strate",
+   "seekh": "190 Investing like a Professional How to Make Money Reading the Daily Financial News Pages 191 At other strate",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 106,
+   "kya": "192 Investing like a Professional How to Make Money Reading the Daily Financial News Pages 193 During early 19",
+   "seekh": "192 Investing like a Professional How to Make Money Reading the Daily Financial News Pages 193 During early 19",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 107,
+   "kya": "194 Investing like a Professional Review Companies in a Leading Industry Each day beneath the industry price t",
+   "seekh": "194 Investing like a Professional Review Companies in a Leading Industry Each day beneath the industry price t",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 108,
+   "kya": "196 Investing like a Professional Futures charts with stochastic lines Check Up Versus Down Corporate Earnings",
+   "seekh": "196 Investing like a Professional Futures charts with stochastic lines Check Up Versus Down Corporate Earnings",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 109,
+   "kya": "198 Investing like a Professional Smart mutual fund price tables Last, a growth-fund index is graphically pres",
+   "seekh": "198 Investing like a Professional Smart mutual fund price tables Last, a growth-fund index is graphically pres",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 110,
+   "kya": "200 Investing like a Professional World stock market charts of U.S. Treasury issues is also available daily. T",
+   "seekh": "200 Investing like a Professional World stock market charts of U.S. Treasury issues is also available daily. T",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 111,
+   "kya": "202 Investing like a Professional Separate Convertible Bond Tables with Key Data Convertibles are shown in the",
+   "seekh": "202 Investing like a Professional Separate Convertible Bond Tables with Key Data Convertibles are shown in the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "204 Investing like a Professional you weren't reading the paper on February 11, 1988. L. A. Gear jumped from $",
+   "seekh": "204 Investing like a Professional you weren't reading the paper on February 11, 1988. L. A. Gear jumped from $",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 113,
+   "kya": "206 Investing like a Professional How to Utilize the News Pages in a Bear Market Below is a list of ideas that",
+   "seekh": "206 Investing like a Professional How to Utilize the News Pages in a Bear Market Below is a list of ideas that",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 114,
+   "kya": "208 Investing like a Professional tapes put in every office in his accounting department. If he happened to le",
+   "seekh": "208 Investing like a Professional tapes put in every office in his accounting department. If he happened to le",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 115,
+   "kya": "210 investing like a Professional refer to the stock's chart to see if the stock is in a base-building period ",
+   "seekh": "210 investing like a Professional refer to the stock's chart to see if the stock is in a base-building period",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 116,
+   "kya": "212 Investing like a Professional the prices were unchanged and the price was not making any real progress ove",
+   "seekh": "212 Investing like a Professional the prices were unchanged and the price was not making any real progress ove",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 117,
+   "kya": "Investing like a Professional214 Don't Buy into Overhead Supply Last, a professional tape reader always avoids",
+   "seekh": "Investing like a Professional214 Don't Buy into Overhead Supply Last, a professional tape reader always avoids",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 118,
+   "kya": "216 Investing like a Professional Interpret and React to Major News When news of consequence hits the street a",
+   "seekh": "216 Investing like a Professional Interpret and React to Major News When news of consequence hits the street a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 119,
+   "kya": "18 How to Pick the Best Industry Groups, Subgroups, and Market Sectors Common stocks, like people, tend to mov",
+   "seekh": "18 How to Pick the Best Industry Groups, Subgroups, and Market Sectors Common stocks, like people, tend to mov",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 120,
+   "kya": "Investing like a Professional220 Industries of the Future or Past? There will be many new subgroups in the fut",
+   "seekh": "Investing like a Professional220 Industries of the Future or Past? There will be many new subgroups in the fut",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 121,
+   "kya": "222 Investing like a Professional ing criteria caused us to put stocks like Standard Oil of Indiana, Schlumber",
+   "seekh": "222 Investing like a Professional ing criteria caused us to put stocks like Standard Oil of Indiana, Schlumber",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 122,
+   "kya": "224 Investing like a Professional The \"Follow-On Group Effect\" When efficient new jet aircraft took to the ski",
+   "seekh": "224 Investing like a Professional The \"Follow-On Group Effect\" When efficient new jet aircraft took to the ski",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 123,
+   "kya": "226 1982 1984-1987 1988-1990 1990-1994 Investing like a Professional Apparel, autos, building, discount superm",
+   "seekh": "226 1982 1984-1987 1988-1990 1990-1994 Investing like a Professional Apparel, autos, building, discount superm",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 124,
+   "kya": "228 Investing like a Professional next bull market. Numerous OTC stocks such as Electrospace Systems and Atlan",
+   "seekh": "228 Investing like a Professional next bull market. Numerous OTC stocks such as Electrospace Systems and Atlan",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 125,
+   "kya": "19 Improving Management of Pension and Institutional Portfolios If you own a mutual fund or your employer has ",
+   "seekh": "19 Improving Management of Pension and Institutional Portfolios If you own a mutual fund or your employer has",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 126,
+   "kya": "232 Investing like a Professional At the time, this costly computer machinery was so new no one knew how to ge",
+   "seekh": "232 Investing like a Professional At the time, this costly computer machinery was so new no one knew how to ge",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 127,
+   "kya": "234 Investing like a Professional This little, unknown company headquartered in Carson, California, turned in ",
+   "seekh": "234 Investing like a Professional This little, unknown company headquartered in Carson, California, turned in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 128,
+   "kya": "236 investing like a Professional Investment committees even had members who were not experienced money manage",
+   "seekh": "236 investing like a Professional Investment committees even had members who were not experienced money manage",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 129,
+   "kya": "^ 238 Investing like a Professional Overweighting and Underweighting to the S&P Many institutions invest prima",
+   "seekh": "^ 238 Investing like a Professional Overweighting and Underweighting to the S&P Many institutions invest prima",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 130,
+   "kya": "240 Investing like a Professional the defense area, whereas the typical institution might look at the stan- da",
+   "seekh": "240 Investing like a Professional the defense area, whereas the typical institution might look at the stan- da",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 131,
+   "kya": "Investing like a Professional242 Is In-House Pension Fund Management the Answer? A few corporations that becom",
+   "seekh": "Investing like a Professional242 Is In-House Pension Fund Management the Answer? A few corporations that becom",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 132,
+   "kya": "244 Investing like a Professional Improving Management of Pension and Institutional Portfolios 245",
+   "seekh": "244 Investing like a Professional Improving Management of Pension and Institutional Portfolios 245",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 133,
+   "kya": "246 Investing like a Professional The savvy individual investor has a gigantic advantage in not having to list",
+   "seekh": "246 Investing like a Professional The savvy individual investor has a gigantic advantage in not having to list",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 134,
+   "kya": "248 Investing like a Professional ping and expect the next three months and much of 1994 to be a some- what mo",
+   "seekh": "248 Investing like a Professional ping and expect the next three months and much of 1994 to be a some- what mo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 135,
+   "kya": "250 Investing like a Professional This effort has proven to be almost a complete waste of time, since its theo",
+   "seekh": "250 Investing like a Professional This effort has proven to be almost a complete waste of time, since its theo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 136,
+   "kya": "252 Investing like a Professional Taxpayers normally have to ante up when these funds have mediocre performanc",
+   "seekh": "252 Investing like a Professional Taxpayers normally have to ante up when these funds have mediocre performanc",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 137,
+   "kya": "20: 18 Common Mistakes Most Investors Make.",
+   "seekh": "Mistake list = anti-pattern catalogue.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 138,
+   "kya": "256 Investing like a Professional General Motors necessarily a good stock to buy. Many of the best invest- men",
+   "seekh": "256 Investing like a Professional General Motors necessarily a good stock to buy. Many of the best invest- men",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 139,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 140,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 141,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 142,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 143,
+   "kya": "Back-of-book index.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/oneil_how_to_make_money_fulltext.txt); CANSLIM system (partial PDF ~p250 of print).",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 2,
+   "NO-BAKE": 141
+  },
+  "torch": {
+   "none": 102,
+   "direction": 26,
+   "protect": 13,
+   "loss-kam": 2
+  }
+ },
+ "zero_miss_check": {
+  "total": 143,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "stem": "trade_and_grow_rich",
+ "artifact": "pagemap_book18_tgr",
+ "book": "BOOK#18 Trade and Grow Rich - Indrazith Shantharaj & Kiran Kumar (2021)",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book18_tgr",
+ "pages_total": 168,
+ "note": "PDF page = fulltext ===PAGE n=== (books/trade_and_grow_rich_fulltext.txt); Indian-market retail trading + mentor interviews.",
+ "chapters": {
+  "front": [
+   1,
+   11
+  ],
+  "CH1-fail": [
+   12,
+   17
+  ],
+  "CH2-basics": [
+   18,
+   34
+  ],
+  "CH3-mastery": [
+   35,
+   44
+  ],
+  "CH4-indicators": [
+   45,
+   68
+  ],
+  "CH5-exit": [
+   69,
+   83
+  ],
+  "CH6-risk": [
+   84,
+   90
+  ],
+  "CH7-holding": [
+   91,
+   100
+  ],
+  "CH8-journal": [
+   101,
+   110
+  ],
+  "CH9-mindshift": [
+   111,
+   118
+  ],
+  "CH10-mentor": [
+   119,
+   123
+  ],
+  "interviews": [
+   124,
+   151
+  ],
+  "quotes": [
+   152,
+   167
+  ],
+  "about": [
+   168,
+   168
+  ]
+ },
+ "cur": {
+  "17": [
+   "update your trading journal. Writing, reviewing...",
+   "Journal loop: write -> review -> adapt is the compounding mechanism.",
+   "direction"
+  ],
+  "33": [
+   "correct time frame: holding period vs suitable chart TF.",
+   "Timeframe must match holding period - mismatch = noise trades.",
+   "direction"
+  ],
+  "34": [
+   "stop loss (SL) at 1,218. So the total risk is...",
+   "Position risk = (entry-SL) x qty, computed before entry.",
+   "protect"
+  ],
+  "44": [
+   "more than 1:3 risk-rewards. But traders f...",
+   "Demand >=1:3 RR or skip - expectancy arithmetic.",
+   "protect"
+  ],
+  "55": [
+   "Uptrend RSI above 60; sideways RSI 40-60.",
+   "RSI regime map: >60 uptrend, 40-60 range - regime before signal.",
+   "direction"
+  ],
+  "69": [
+   "Abhimanyu knew entry, not exit.",
+   "ENTRY-WITHOUT-EXIT = Abhimanyu trap: plan exit before entry.",
+   "protect"
+  ],
+  "78": [
+   "To avoid such a pathetic situation... SL placement.",
+   "Stop placement by structure (swing low), not by pain tolerance.",
+   "protect"
+  ],
+  "84": [
+   "Chapter 6 Risks Ahead - in general...",
+   "Risk chapter: gap risk, event risk, leverage risk inventory.",
+   "protect"
+  ],
+  "88": [
+   "You risk 2% of account - Rs 2,000 - on each trade.",
+   "2%-per-trade capital preservation rule.",
+   "protect"
+  ],
+  "97": [
+   "(25%) at the target point, carry the remaining...",
+   "Flexi-fixing: partial profit + trail remainder with entry as SL.",
+   "direction"
+  ],
+  "101": [
+   "Chapter 8 Journey with the Journal - fields.",
+   "Journal fields: qty, entry reason, planned SL, target, result.",
+   "direction"
+  ],
+  "145": [
+   "trading is a dangerously addictive skill.",
+   "Addiction warning: overtrading is the retail killer.",
+   "protect"
+  ]
+ }
+}
