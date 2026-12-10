@@ -340,3 +340,76 @@
 #32-339 p504-507: Ch16 START — full-information forecasting = financial statement analysis of the future; 4 points of focus; ReOI drivers = sales × (core sales PM − required/ATO) + core other OI/NOA + UI/NOA (eq 16.1) — five drivers: sales, core sales PM, ATO, core other OI, unusual items; sales primary driver; economic factors (market power, competition) translate into drivers.
 #32-340 p507-509: Focus on change; fade diagrams (Figures 16.1/16.2, 1964-1999 data): all drivers mean revert; top 10% core RNOA ~29% fades to 18% in 5 years; unusual items fade fast; sales growth strongly mean-reverting; ΔPM and ΔATO temporary; competitive advantage period = fade duration; industry-level patterns (SIC codes).
 #32-341 p529: Box 16.1 fallacy — "RNOA must decline to required return in long run" is WRONG: accounting leaves assets off balance sheet (R&D, brands) so firms can have RNOA > required return forever (pharma, Coke, Microsoft, Cisco); residual earnings methods accommodate the accounting — low book value + higher ReOI compensates; don't adjust RNOA to required return — you will misvalue.
+#32-342 p509-512 Ch16 fade figures 16.1/16.2 (Nissim-Penman 1964-1999): RNOA fades toward ~cost of capital; PM fades, ATO persistent — fade diagrams guide driver forecasts
+#32-343 p512-513 competition forces erode RNOA; counterforces (barriers, licenses, brands, network effects) sustain it — Box 16.1 fallacy: RNOA>required does not mean invest more
+#32-344 p513-514 Box 16.2 Nike/Coke driver history — PM and ATO mean reversion documented; forecast drivers first, then sales growth
+#32-345 p514-516 Box 16.3 key drivers by industry: airlines ASM/RMS/load factor/yield; hotels REVPAR; retail sales/sq ft; banks loan growth/NIM
+#32-346 p517-522 full-information pro forma: 5 drivers (sales growth, PM, ATO, NOA growth/financing) eq 16.1; PPE Inc. Exhibits 16.1/16.2 → V=$123.78M
+#32-347 p522-525 Box 16.4 Nike detailed pro forma: sales growth 9% fading to 5%, PM ~11.7%, ATO ~3.0 → V=$76.20/sh; revised PM → $82
+#32-348 p525-527 15-step full-information template; only steps 1-7 (drivers to ReOI to horizon) needed for valuation; steps 8-15 sensitivity/scenarios
+#32-349 p527-529 accounting-based valuation 8 features: dividends/financing irrelevant, zero-ReOI investments ignored, single discount rate, free cash flow hypothesis
+#32-350 p530-532 share transactions don't create value by themselves; Box 16.6 PPE acquisition $1.24→$1.736/sh — 3 ways acquirers add value: cheaper capital? no—synergies, better management, underpriced target; acquirees extract most value
+#32-351 p532-534 repurchases/buyouts/LBO analysis — leverage doesn't add operating value; LBO value from tax shields + improved management
+#32-352 p534-535 Box 16.7 red-flag indicators of earnings at risk; strategy analysis: unarticulated strategy warning — if you can't see the strategy in the numbers, suspect the price
+#32-353 p535-537 scenario analysis for uncertainty; C16 concept questions; E16.1-E16.12
+#32-354 p560-561 E16.13 Nike AOG valuation from Box 16.4 modification; E16.14 PPE acquisition pro forma with goodwill amortization (FAS 142 no-amortization equivalence)
+#32-355 p541-543 M16.1 P&G VI: justify $62 price @ req 8% (unlevered conversion); sensitivity analysis — how much must future differ from past?
+#32-356 p543-549 M16.2 Dell: $1,000 (1988)→$351,356 (1998) = 79.7%/yr; $58 P/E 88 bubble; 2011 $16 — turnaround analysis; reformulated statements 2007-2011; analysts 2012E EPS $1.91, 2013E $1.93 (no growth), PEG 1.53
+#32-357 p547-548 Dell NOA 2011 $23,570M vs CSE $9,032M; NFA +$1,266M float (negative net debt) — negative enterprise book
+#32-358 p549-550 M16.3 Maytag takeover: Ripplewood $14 vs Haier $16 vs Whirlpool $21; gross margin 25.3%→14.0% (2000-2004); postscript: Whirlpool won Aug 2005, $40M breakup fee
+#32-359 p555-557 Ch17 paradox resolved: accounting methods affect measured earnings but NOT value — value conservation principle
+#32-360 p556 Table 17.1: Treatment 1 (neutral, straight-line $200) → RNOA 10% = required, ReOI 0, V=$400; Treatment 2 (conservative, $40 immediate write-off) → RNOA 16.7%/22.2%, ReOI $24/$22, PV(ReOI)=$40 — but V still $400
+#32-361 p557 accounting effects: lower book value → lower future depreciation → higher future earnings/RNOA/ReOI; valuation effects: exactly offset — PV(ReOI) shift = book value shift
+#32-362 p557 conservative accounting = understate assets/overstate liabilities; liberal = opposite; neutral (normal) accounting = zero-ReOI investments show zero ReOI
+#32-363 p557 R&D expensing, advertising expensing, accelerated depreciation, high bad-debt estimates → high RNOA later (drug cos RNOA>30%, Coke RNOA ~28% on unbooked brands)
+#32-364 p557-558 EVA products are accounting measures — beware; capitalizing R&D introduces speculative amortization rates
+#32-365 p558-560 Table 17.2 (neutral, constant $400/yr investment): RNOA 10%, ReOI 0, P/B 1.0, trailing P/E 11, forward P/E 10
+#32-366 p559-561 Table 17.3 (conservative, 10% expensed): ReOI $6 perpetuity (Case 2 valuation), P/B 1.11 permanent, P/E normal after steady state; Box 17.2 — conservative accounting permanently raises RNOA/ReOI/P-B, NOT earnings or P/E (constant investment)
+#32-367 p561 Case 2 valuation consequence: R&D firms' ReOI never falls to zero — competition dissipates economic profits but not accounting ReOI under conservative accounting
+#32-368 p561-563 Tables 17.4/17.5 (investment growing 5%): neutral → all normal; conservative → growing ReOI at 5%, growing AOIG (Case 3 valuation), higher P/E (10.5 vs 10.0), P/B unchanged 1.11
+#32-369 p564 Box 17.3 summary: conservative accounting + growing investment creates income growth, ReOI growth, AOIG — none adds value
+#32-370 p564-565 Table 17.6 nine-cell summary (method × investment pattern): P/B and P/E by neutral/conservative/liberal × constant/growing/declining investment
+#32-371 p565 P/B and P/E above normal in market data: conservative accounting widely practiced + asset growth explains
+#32-372 p565-566 LIFO exception: LIFO for book = LIFO for tax (US) → lower taxes = real value; level inventories → same COGS under LIFO/FIFO; growing inventories + rising costs → LIFO lower earnings, higher P/B and P/E
+#32-373 p566-568 Table 17.7 hidden reserves: investment growth slows → RNOA rises 10.6%→11.1%, PM rises, ReOI jumps — liquidation of hidden reserves; profits from REDUCING investment
+#32-374 p566 LIFO reserve identity: LIFO inventory = FIFO inventory − LIFO reserve; LIFO COGS = FIFO COGS + ΔLIFO reserve; after-tax income diff = Δreserve × tax rate
+#32-375 p568 Table 17.8 LIFO reserves NYSE/AMEX 1976-2004: median reserve 13.5% of equity (1980) → 3.0% (2004); Δreserve/revenue median 1.06% (1979) → −0.1%
+#32-376 p569 LIFO liquidation profits: declining inventories release reserves; >25% of LIFO firms did this 1982-2003; can be precursor of demand decline
+#32-377 p569 Box 17.4 valuation fallacies: high ROCE/high growth/increasing residual earnings do NOT mean more value; low PM doesn't mean low value; conservative accounting doesn't always raise P/E
+#32-378 p570 Box 17.5 conservative vs liberal practices list: expensing R&D/advertising/intellectual capital = conservative; revaluing assets upward, booking brands, no depreciation, low valuation allowances = liberal
+#32-379 p570 conservative accounting always raises accounting rates of return — not a conservative picture of profitability
+#32-380 p571-572 Table 17.9 Nike vs Reebok LIFO/FIFO: Nike RNOA 25.7% vs Reebok 16.0% (1997); LIFO reserve adjustment → Nike RNOA 25.6% (immaterial); Nike had 43.8% inventory growth
+#32-381 p572-573 Table 17.10 Healy-Myers-Howe pharma R&D simulation: expensing (most conservative) → highest steady-state ROCE and P/B; full costing lowest; E/P normal at steady state
+#32-382 p573-574 Table 17.11 Glaxo Wellcome: UK goodwill write-off → 96.4% ROCE (1996); capitalizing goodwill → 38.6%; goodwill+R&D capitalized → 31.5%
+#32-383 p574 Table 17.12 Forte (liberal, revalued hotels) vs Hilton (conservative): Forte ROCE 1.2-4.1%, P/B ~0.6; Hilton ROCE 9.0-14.5%, P/B 2.0-2.9
+#32-384 p574-575 Table 17.13 GM: early-1990s restructurings/liability recognition → NOA $125B→$63B; RNOA recovery to 11% (1994) partly accounting; P/B 0.7→1.2
+#32-385 p575-576 accounting methods and forecast horizon: two provisos — earnings must be comprehensive; valuation insensitive to accounting ONLY if steady state predicted
+#32-386 p576 conservative accounting = longer horizon (speculation deferred to analyst); neutral accounting shortens horizon but only if reliable — don't put speculation in the anchor
+#32-387 p576-577 Table 17.14 Starbucks 1994-1997: FCF negative every year (−$82.8M to −$112.0M) during growth — FCF perverse for growing firms; accrual drivers (PM ~5%, ATO ~1.9, RNOA ~10%) are the anchor
+#32-388 p577-578 growth-risk link: conservative accounting defers income → creates growth measure; growth is risky — require higher return for high-growth valuations; historical cost = conservative relative to fair value
+#32-389 p578-579 Ch17 summary: view accounting methods via book-value effects; earnings and P/E unaffected at constant investment; only with growing investment does accounting create earnings growth (without value)
+#32-390 p581-585 Ch17 exercises E17.1-E17.9: DCF vs RE equivalence; LIFO/FIFO Ford (reserve $1.1B); R&D capitalization value-neutral; depreciation methods and IPO window dressing; Coke economic profit vs FCF similarity
+#32-391 p585-588 M17.1 E*Trade: P/S multiples, $400-500 customer acquisition cost, 1.55M accounts, $657M revenues; customers valued ~$3,000/account in M&A talk; low-quality start-up earnings analysis
+#32-392 p591-593 Ch18: quality = does current earnings predict future earnings; reversal property — induced earnings always reverse; borrowing income from future vs banking/saving income; big bath
+#32-393 p592 aggressive accounting = temporary income inflation (not liberal); five questions: GAAP quality, audit quality, GAAP application quality, transaction quality (timing/structuring), disclosure quality
+#32-394 p593-594 channel stuffing = revenue timing; expenditure timing (defer R&D/advertising); transaction structuring = form over substance
+#32-395 p594 disclosure quality 4 needs: operating vs financial split, core vs unusual, driver detail, accounting-method explanation
+#32-396 p594-597 Figure 18.1 four scenarios: income shifting leaves trail in ΔNOA; OI = FCF + ΔNOA (18.1); growth (5%) mutes reversal but trail remains — RNOA 21.52% → 2.69%
+#32-397 p597-598 ΔNOA = cash investment + operating accruals (18.2); two avenues: capitalization appropriateness and accrual appropriateness
+#32-398 p599-600 Table 18.1 balance-sheet manipulation map: receivables (book early revenue), allowances, lease residuals, inventory costs, prepaid, PPE (repairs capitalization, lives/salvage), intangibles, deferred charges, deferred revenue, warranties, accruals, pensions, claim reserves — with flash points per industry
+#32-399 p600 Box 18.2 manipulation-temptation conditions: capital raising, covenant pressure, management/auditor change, bonus ties, inside trading, option repricing, weak governance, barely-met expectations, off-BS entities
+#32-400 p601 IPO caveat: IPO-year abnormal accruals 5.5% of book value reverse to −2.7% by year 6; implied manipulation predicts post-IPO returns (Teoh-Welch-Wong)
+#32-401 p602-604 sales diagnostics: Net sales/Cash from sales; Net sales/Net AR; Net sales/Unearned revenue; bad-debt expense/actual losses; watch rising receivables vs sales — Gateway (finance receivables 3.3%→7.3% of sales), Bank of America, Xerox residual values 4.33%→5.13%, MicroStrategy $227→$87
+#32-402 p604-606 normalized OI = FCF + ΔSales/normal ATO; diagnostic Normalized OI/OI; Gateway: ATO 13.2, ΔNOA $1,086M > ΔSales $636M → normalized OI −$807M vs reported +$231M → 2001 write-off $876M
+#32-403 p605-606 Table 18.2 ΔATO predicts ΔRNOA: low-ΔATO firms see bigger RNOA declines next year, esp. high current RNOA (Fairfield-Yohn)
+#32-404 p606-608 Cisco inventory/sales 16.9%→37.5% → $2.2B write-down; Sunbeam AR 21.7%→25.3%, inventory 16.5%→21.9%; depreciation diagnostics: adjusted EBITDA/EBIT, Dep/Capex<1.0 flags underdepreciation — GM 1988 lives 35→45 yrs (+$790M), AMR lives 20→25 yrs
+#32-405 p608-609 EBITDA is low-quality value measure (depreciation is a real cost); CFO/OI and CFO/NOA diagnostics; Sunbeam 1997 earnings $109M vs CFO −$8.2M (bill-and-hold)
+#32-406 p609-610 individual accruals/ΔSales; Shared Medical Systems (level earnings on declining sales + declining accruals); Microsoft deferred revenue $9.17B (23% of sales) — watch bleed-back; Vista 2008 acceleration +65% earnings
+#32-407 p610-611 pension/other employment expense ratios; tax diagnostics: effective rate on OI, deferred tax components (depreciation DTL, bad debts, leases, valuation allowances)
+#32-408 p611-612 balance-sheet items: above-market carrying values, nontypical capitalization (AOL $385M marketing write-off), intangibles, fair-value assets (Enron >half of pretax income from mark-to-model); liabilities: warranties, off-BS guarantees, environmental
+#32-409 p612 Box 18.6 fair value critique: Level 1 puts price inside the anchor (circularity); mark-to-market promotes bubbles (2005-07 mortgages); Level 3 = marking to model; exit value = liquidation value, not value-in-use
+#32-410 p612-614 unusual items: Borden $642M restructuring → SEC reversal $119.3M + reclassification $145.5M core expense; merger-cost overestimates bleed back; AT&T $14.2B charges vs $10.3B total income 1986-95 — was pre-charge profit low quality?; repetitive restructurings (Citicorp 6 yrs, Kodak 5/6 yrs)
+#32-411 p614-616 transaction manipulation: channel stuffing; revenue structuring (related-party, consignment, sales-type leases, gross-ups, barter swaps) — Krispy Kreme equipment-in-trailers, Global Crossing/Qwest $100M capacity round-trip; expense timing R&D/advertising ratios; cookie-jar = releasing hidden reserves; LIFO dipping (GM 2003 $200M)
+#32-412 p616 other core income timing: Coke gains on subsidiary share issues ($621M 2004, rising) — low quality; unusual income timing via asset sales; organizational shells: R&D partnerships, pension overfunding use, SPEs
+#32-413 p617 justifiable manipulation? smoothing OK only if real profitability sustains it; News Corp 1998 Fox spinoff +12% — disclosure quality priced; poor disclosure raises required return
+#32-414 p618-620 S-score (Penman-Zhang): composite quality score >0.5 → future RNOA above current; Figure 18.4 hedge returns positive in all but 4 years 1979-2002, often ≥10%; accrual anomaly (Sloan 1996) related
