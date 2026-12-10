@@ -80,7 +80,8 @@
       "BOOK 60 | essentials_portfolio_mgmt | Guidolin & Pedio Essentials of Applied Portfolio Management (Egea) | READ_COMPLETE | zero-miss stride read 10726 lines 7ch | notes=books/exp313_read_notes_60_essentials_portfolio.md | TORCH #60-1..#60-22b",
       "BOOK 61 | donnelly_currency | Brent Donnelly The Art of Currency Trading (Wiley 2019) | READ_COMPLETE | zero-miss stride read 12758 lines 16ch+25rules | notes=books/exp313_read_notes_61_donnelly_currency.md | TORCH #61-1..#61-29",
       "BOOK 62 | learn_algotrading_python | Donadio & Ghosh Learn Algorithmic Trading (Packt 2019) | READ_COMPLETE | zero-miss stride read 12092 lines 10ch | notes=books/exp313_read_notes_62_learn_algotrading.md | TORCH #62-1..#62-17",
-      "BOOK 63 | ghosh_low_latency_cpp | Sourav Ghosh Building Low Latency Applications with C++ (Packt 2023) | READ_COMPLETE | zero-miss stride read 17337 lines 12ch | notes=books/exp313_read_notes_63_ghosh_low_latency.md | TORCH #63-1..#63-15"
+      "BOOK 63 | ghosh_low_latency_cpp | Sourav Ghosh Building Low Latency Applications with C++ (Packt 2023) | READ_COMPLETE | zero-miss stride read 17337 lines 12ch | notes=books/exp313_read_notes_63_ghosh_low_latency.md | TORCH #63-1..#63-15",
+      "BOOK 64 | natenberg_entry (zip mislabel) IDENTITY_RESOLVED = Jay Kaeppel The Option Trader's Guide to Probability Volatility and Timing (Wiley 2002) | READ_COMPLETE | zero-miss stride read 15362 lines 288pp 20ch | notes=books/exp313_read_notes_64_kaeppel_options.md | TORCH #64-1..#64-14"
     ],
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
