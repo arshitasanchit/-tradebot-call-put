@@ -798,4 +798,129 @@ ch21 open (pages 905-960): expectations, parameters, test-data series types, syn
 605. Robustness definition + Futures Truth finding: robust = consistent across wide variety of situations = FEWEST parameters over MOST data; Futures Truth (Hill/Pruitt): best-performing systems commonly have FOUR OR FEWER variables; 3 traits of forecasting systems: (1) SOUND PREMISE - every rule exploits a real fundamental/price phenomenon, optimization-discovered patterns without a reason = illusion; (2) ADAPTS to changing conditions - volatility-adjusted stops, seasonal/nonseasonal rule shifts, risk-based position sizing, NEVER absolute price levels or fixed dollars; (3) PROPER TESTING - most data (bull/bear/sideways/shocks/doldrums), in/OOS procedure, or paper-trade until live profile matches test expectations
 606. Benchmarks: measure against documented standards - S&P, Lehman Treasury index, fund class, CTA index (BarclayHedge); S&P 500 return-to-risk ratio ranges ~1.0 -> 0 (at 1.0, 16% chance any year's risk exceeds annualized return); newspaper spotlight managers = rare events, NOT a measure; focus = CONSISTENCY (very good gains each year); highest-monthly-return funds = typically erratic (up 20% June, still down 5% for the year)
 
-PROGRESS: 960/1232 pages (~78pct). kaufman TORCH total: 606. NEXT: Batch 9 pages 961-1080 (fulltext from line 39526).
+## BATCH 9: PAGES 961-1080 (ch21 System Testing COMPLETE p981 + ch22 Practical Considerations COMPLETE p1027 + ch23 Risk Control open to p1080)
+
+READ METHOD: fulltext ground truth — marker-anchored chunks (39526..44584, PAGE 1000=41256, PAGE 1080=44541, PAGE 1081=44584), 11 read-passes, zero page-miss (p982 publisher blank confirmed). 0 analyze calls this batch.
+
+SHEETS: k9_085+ in batch range (visual-sheet pass pending; content below from fulltext ground truth).
+
+### CONTENT COVERAGE
+ch21 tail COMPLETE (pages 961-981): 10 performance criteria, slippage/costs, capitalization 3x maxDD, average-of-all-tests expectation, sensitivity testing (concentric n-space), MA-vs-regression Table 21.2, transaction-cost Fig 21.14, fade-the-fast-trend, Hochheimer/Maxwell studies, 17-market 5-method Tables 21.3-21.9, crossover Tables 21.10-21.11, Lukac 12x12 Tables 21.12-21.13, price shocks + Kuwait anatomy, 5-part master checklist, ch21 ends p981 (p982 blank).
+ch22 COMPLETE (pages 983-1027): computer use/abuse, data vendors/cleaning, vertical vs integrated, LTCM, extreme events + 4 shocks + 3 lessons, OJ 2012, system disconnect 1987/2008, Theory of Runs, Martingales/Anti-Martingales Tables 22.2-22.5, Gustafson persistency, selective trading, system trade-offs, Commodex, limits (soybean/cotton history, locked/partial), silver 1974 long-only, NASDAQ too-good, similarity of signals (Lukac Tables 22.6-22.9), ISAM convergence.
+ch23 open (pages 1028-1080): price-shock defense 2 rules, Bernoulli utility, risk preference, efficient frontier, 9 common-sense rules, liquidity (Ginter-Richie formula), Sharpe/IR/Treynor, Schwager AMR, Sweeney MAE, Calmar, Sortino, Ulcer Index, DP/SV + drawdown ratio, VaR (variance-covariance Bank Two, generalized, Kritzman-Rich lognormal, historical), kurtosis/fat tails, Hindenburg Omen, risk characteristics, risk-adjusted returns, stability of returns, money-moves-markets, leverage (margin rules, Table 23.1 target volatility, exposure/European rules), position sizing 3 methods (Tables 23.2-23.3, BAC test), initial position risk, stop-losses (adaptive, trailing, Kase dev-stop), profit targets (Table 23.4 euro 60-min), scaling out, Kaufman stops verdict (Table 23.5 heat map).
+
+607. 10 performance criteria: information ratio #1; slippage reality: S&P ~50bps, fixed income ~$45/contract, energy ~$100, currency ~$100 round-turn; capitalization = 3x maxDD; time-to-recovery; time-in-market = the only defense against price shocks
+608. Realistic expectation = average of ALL tests (not the best); adjusted return = average − 1 SD gives 84% chance of at least that; outliers/shock windfalls inflate small samples
+609. Sensitivity testing: n-space radius, 10 concentric layers, measure performance decay from the chosen point = robustness map
+610. "Significant" needs cumulative test count (multiplicity); one-market systems (S&P profit + NASDAQ loss = overfit artifact)
+611. Table 21.2 MA vs regression slope (NASDAQ 1997-2003): MA avg PF 2.62 over 10-180d vs slope 2.30 over 10-130d = MA more robust; MA best 150d/32 trades; slope best 200d only 2 trades
+612. Transaction costs Fig 21.14: no costs → >15d profitable; $150 round-turn → only 45-75d profitable
+613. Fade-the-fast-trend: MA(64,385) PF 1.51 → with fast-trend fade $53,380 PF 2.26, 47% profitable, $741/trade
+614. Retest after adding 5-10% new data; model-broken test = system stops matching its own historic profile → retire it
+615. Drawdown probability (Wolberg): chance of a DD ≥ x scales with trading length
+616. Maxwell pork-bellies (324 systems, 49% profitable): best = slow-trend turns FIRST (one trend twice the other), no stops; worst = 2-day confirmation on fast trends
+617. Hochheimer 1970-76: slow 40-70d beat fast = first evidence for longer calculation periods
+618. 17-market test 1990-2011, $40 cost, 5 methods 2-80d step 2: MA avg 55d PF 1.52, 55% robust (S&P 5%, CAD 3%, gold 3%); EXP 57%; LWA 54% weakest; LRS 65% fewer trades; N-day breakout PF 2.59, 54 trades (2.7/yr), initial risk = HH−LL
+619. Table 21.8: all five methods profitable = trend-following works; MARKET > METHOD
+620. Robustness by market Table 21.9: EURUSD 87%, crude 85%, cotton 84%, copper 83%, DAX 82%; >70% = acceptance threshold; S&P 19%, gold 8% = hardest to trend
+621. Crossover Tables 21.10/21.11: worst method PF 1.34, 46%, $222/contract = 62% of MA, 17% of LRS; fast leg capped at 21d forces suboptimal
+622. Lukac-Brorsen-Irwin 12x12 Tables 21.12/21.13: T-bills best 109.6%; cattle lost in ALL 12; RNQ/REF/MAB consistently bad; CHL/PAR/MII/DMC most consistent (8/12); never trade a system failing ≥50% of markets
+623. Price shocks always ADD profits to backtests (Fig 21.21 S&P 1991-2009); remedy: average returns but LARGEST drawdown; shock detection = 1-day range ≥ 3.5x recent average; if >50% of shocks profitable, reverse the shock-day P/L
+624. Kuwait invasion anatomy (crude MA, 3 tests): Test1 15d short on invasion; Test2 20d long on attack; Test3 35d = peak between losses = instability; realistic = 60d; non-shock profits only $2,495-3,225
+625. Master checklist 1 - what to test: premise, rules, guess results IN ADVANCE, be critical of GOOD results
+626. Checklist 2 - how: platform must prevent look-ahead; in/OOS split; unequal increments; trend-first-stop-later test order
+627. Checklist 3 - evaluate (Carpenter's Rule): most-combos-profitable; a rule change must improve the AVERAGE with same SD, or cut SD with same average
+628. Checklist 4 - choose params: all data OK at the end; broad area not peak; even profit distribution; shock check; risk scaling 50%/20% → 2.5% chance of −40%; less time in market; OOS or similar-market validation
+629. Checklist 5 - monitor: same rules, same data, same slippage
+630. Data cleaning: outliers >4%, missing >4 days, O/C outside H/L; dirty-data dilemma = develop on the dirty data you must trade
+631. Vertical vs integrated; transparent vs complex; tiebreak = % profitable tests; isolate problems (volume rule → 10d average; medium-trend variable holding → combine long+medium)
+632. LTCM lesson: "history does not show enough risk"; NASDAQ 600→4000 = 6x volatility
+633. Extreme events: money moves markets; correlations → 1 under stress; hindsight trap = the selection is always the greatest beneficiary of shocks
+634. Four shocks detailed: Gorbachev Aug 16 1991 (double shock), UK election Jan 1992 (6% gap + 90% retrace), Gulf War oil Jan 17 1991 ($30.80→$20.50), 9/11 (trades canceled 1101.4, low 939)
+635. Crisis management lessons: shocks don't always hurt trend traders; prices reverse after absorption (windfall→exit, large loss→hold, reserves→add at peak vol); volatility always increases
+636. OJ Jan 9 2012 USDA report: +16% then −15% within 4 days
+637. System disconnect: 1987 crash day — 50/100/200d MAs all turned down together = sell at the low, out-of-phase for months; 2008 = trend followers' best year (MAs caught up)
+638. Theory of Runs: P(run of n) = (1/2)^(n+2); average run length > n; each doubling adds +1 to the longest expected run
+639. Martingale: $7 initial on $1,000 bankroll → +$455 (45.5%) vs flat −$140; casino table cap kills the progression
+640. Anti-Martingale: breakeven if the run ends mid-progression; Table 22.5 Eurodollars: no-cap = −16,443 LOSS, cap2 = +916,037 IR 10.95 BEST
+641. Table 22.2 run study (15 markets): DAX +98 one-day reversals = noise → wait for the reversal before entering; Eurodollars fat tail = trending → enter immediately
+642. Martingale-with-trend Tables 22.3/22.4: ED capped IR 8.28 best; S&P all poor (cap8 IR 1.04 worst)
+643. Fractional martingale: 1.5x increase (Furguson) = gentler progression
+644. Gustafson price persistency: buy after 4 lower closes, exit up-run 5 or 8 days; 78% / $35,030; OOS 76% / $348,460
+645. Selective trading: judgment favors holding longer; make business decisions, not emotional ones
+646. Filter-losers futility + black-box warning (no one sells a working money machine)
+647. System trade-offs: trend = many small losses/few large profits, lower risk per trade, longer = more lag; MR = many small profits/few large losses, farther threshold = fewer opportunities; S/M/E zones; no best combination exists
+648. Commodex method: MA 10/20 + momentum + open-interest ranking; long-term trend the most important factor; strongest up = price above both MAs with faster below slower; 50% profit → partial protective stop, 100% → liquidate half
+649. Combining trends + trading ranges: 5 short rules; never short at support
+650. Trading limits: SEC limit-up/down Feb 2011; soybean limit history → 2008: 70¢ soybeans, 30¢ corn; locked limit = OHLC all the same; partial limit = H=C or L=C with even change; test for limit moves or results are wrong
+651. Cotton Feb 2011 limit-move frequency ($4/$5/$6/$7 even changes); limits vary by market/exchange; front month sometimes exempt; cash-market hedge = doubles risk
+652. Silver 1974 long-only 9-rule system: buy only, 3-7 month contract, close on profit not before, meet margin calls, $5,000/contract; worked 1979-Feb 1980 then lost 6 YEARS; 10:1 likelihood of losing; NASDAQ 1990s same shape; "only true test = make money in different types of markets"; such systems reappear near tops
+653. Similarity of signals (Lukac Tables 22.6-22.8): correlations 0.37-0.81 all significant; PAR-DRP 0.81 most similar; same-day trades low but > random; same-position days 53-83%
+654. MA period correlation Table 22.9 (bonds 10-60d): always positive = same trends; declines with period difference, faster with larger % difference → supports unequal increments
+655. ISAM convergence: all trend systems converge over time; high correlation at best AND worst times (a price shock drops everything together)
+656. ch23 opens: systematic risk controllable; market/price-shock risk never; LTCM engineered risk out of each trade, died on the next shock; without infrequent large losses in the profile, accounts are undercapitalized; Taleb "mistaking luck for skill"
+657. Price-shock defense = 2 rules: (1) do not hold longer than necessary (40% time-in-market = 60% chance of avoiding a shock); (2) invest as little as possible (deleveraged 20% return = 10x more likely to survive than leveraged 200%)
+658. Bernoulli 1738 utility: diminishing marginal utility; quarter-circle curve = risk-averse; exceptions: lotteries (small stake for tiny chance of a large win)
+659. Risk preference P = Σ w_i·p_i; gold example 0.60×4 + 0.40×(−1.5) = 1.8 linear in utility; but investor preference nonlinear (utility 4.2 moves ranking only 65→80)
+660. Utility curves (Teweles/Harlow/Stone): extreme risk-averse → neutral → risk-seeking across risk levels
+661. Efficient frontier: rational = highest return for lowest risk (up and left); optimal point = tangent line from risk-free return R; investors sit left/right of optimum by personal risk tolerance
+662. 9 common-sense rules: ≤5% of capital per trade; exits known in advance; large profits = large risk → smaller size; exit fast ("smartest trader is the first one out"); never meet margin calls (review instead); liquidate the worst position first; stay consistent with philosophy; profile must fit risk preference; plan contingencies, never undercapitalized
+663. Liquidity: fast markets (one-sided) vs inactive markets (small caps, deferred futures, ETFs); illiquidity = poor fills = the largest part of transaction costs
+664. Ginter-Richie execution cost: Co = K × Q × V × Lc × Lo (order size, volatility, total contract volume, delivery-month volume); K depends on order type vs price direction (buy into a rising market = large K)
+665. Costs hurt most: frequent traders, small average profits, trading in the trend direction; prefer fewest trades in the most liquid markets
+666. Use real trading results (hypothetical always optimistic, smaller equity swings); 4 better traits: larger profits, upward surges over downward, shorter time-to-recovery, less time in the market
+667. Benchmark: 60% S&P / 40% Lehman Treasury theoretical portfolio; B&H 8%/11% vs MA S&P 12%/13% = MA better but no money machine
+668. Sharpe SR = (E − I)/σ; omit I = information ratio (most common statistic); keep I when interest income is embedded (futures mark-to-market earns daily); CTA incentive hurdle = 3-month T-bill
+669. Sharpe fails 2 tests: consecutive vs alternating losses (same SR, different risk); profit surges vs evenly distributed losses; monthly returns always better than daily (smoothed; month-end NAV rarely the extreme)
+670. Treynor ratio TR = (AROR − I)/β (relative volatility vs a benchmark, usually the S&P)
+671. Schwager AMR (Average Maximum Retracement): average equity drawdown from the highest past value, ignoring all new-high days; monthly-low approximation = rough but good; drawdowns-only = semivariance logic (SD biased toward profitable days, understates risk)
+672. Sweeney Maximum Adverse Excursion: minimize the size of your largest loss
+673. Probability math: mean 5%, SD 10% monthly → 2.5% chance of a >15% loss month → 50% chance within the first 20 months; keep trading = the larger loss arrives eventually
+674. Calmar ratio = AROR / max historic drawdown (peak-to-valley to date); caveats: overfitting may have dodged a shock (understated maxDD), and the future always brings larger drawdowns
+675. Sortino ratio: (AROR − MAR) / SD of negative excursions only (peak equity − current equity, ≠ 0); MAR = risk-free rate or personal threshold
+676. Ulcer Index (Martin 1987): UI = sqrt(mean(Di²)) over all days, Di = highest equity − today's equity, 0 on new highs; higher UI = more investor anxiety
+677. Potential risk (2 measures): DP = stdev of daily drawdowns Di (new-high days omitted = more conservative); SV = stdev of drawdowns below the regression line (smaller); both = 1 SD → 16% chance of exceeding over the next n days, 2.5% chance of double
+678. Drawdown ratio DR = AROR/DP or AROR/SV; satisfies all 3 criteria (reward in numerator, loss order matters, large gains not penalized)
+679. Systems riskier when: tested on smaller samples, few historic equity drops, concentrated in fewer product groups, compounding positions
+680. Annualized volatility = stdev of returns × sqrt(252); still the most common risk measure despite asymmetric returns
+681. VaR: Bank Two example — allowed loss < 0.5% of cash commitments per day, reduce futures immediately if exceeded; variance-covariance VaR = sqrt(σ_IR² + σ_FX² + 2ρσσ); EURUSD 0.565% × 1.65 = 0.932%/day, Eurobund 0.605% × 1.65; with ρ = −0.27 combined VaR = $17,068 << $24,125 sum
+682. Generalized VaR: confidence interval (1.65σ for 5%), projection period P, weights w, prices x, annualized vol, cross-correlations; calculate before the close and reduce exposure the same day if the threshold is breached
+683. Kritzman-Rich probability of loss: lognormal compounding vs normal continuous returns; VaR = W(e^(Zσ√T − μT) − 1); end-of-period only — mid-period losses are always at least as large
+684. Historical VaR (easiest): apply today's positions to the past 252 days of returns; total daily return R_i = Σ w_j·r_ji (include FX/conversion); VaR = R̄ − 2.33s (99%); always expressed negative
+685. VaR fails in extremes ("works except when you need it most"); stress test = 2-3 SD correlated reversal (2008 subprime); Mandelbrot: normal SD underestimates real risk; kurtosis = Σ(r/σ)⁴/n; normal = 3, real markets up to 25; no simple substitute distribution → treat stress tests as exceptions (crisis management)
+686. Hindenburg Omen (Miekka; Fosback HLLI base): new highs AND new lows each ≥ 2.8% of issues traded, NYSE above its 50-day, McClellan negative, highs ≤ 2x lows, 3 consecutive days → crash expected within 30 trading days; ~25% success (5%-drop definition); signals Aug 12-31 2010
+687. Risk characteristics: trend = many small losses/few large profits; MR the opposite; MA systems: a series of small losses adds to one large loss + sideways whipsaw; trend trade count cannot be reduced below a threshold even with very long periods
+688. Breakout trade risk = max(High,n) − min(Low,n) = the full range = much larger risk exchanged for much greater reliability
+689. Risk-adjusted comparison: A 15%/10% vs B 25%/16% → A × 1.6 = 24% < 25% = B slightly better; or IR 1.5 vs 1.56
+690. Time to recovery: fast recovery does not change maxDD but improves annualized volatility and negative-excursion averages
+691. Stability of returns: average of annual returns 19.2% vs slope of the cumulative curve 17.9% (reflects decline); a noticeably declining slope through annualized returns = system decay, not adapting to markets
+692. "How much bigger could risk be": 1%/month chance of a 50% loss → 50% chance by month 50; 100 samples = 10% error; excluding Gulf War/2007 crude from data = wrong future risk
+693. It's the money, not markets: panic moves everything together, correlations → 1; 2011-12 negative short rates = paying for safety; no diversification protects against a flight-to-safety shock
+694. Leverage basics: gold 10% margin = 10x magnification; a $25 move = $2,500 = 15%+ of the deposit; futures without leverage show less risk than stocks; stock leverage = borrow max 50%
+695. Margin rules: brokers set margin above the exchange minimum for small customers; commercials 5% or letters of credit, sweep accounts nightly; CFTC COT "hedge" label may hide speculation
+696. Margin-call mechanics: replenish at 25% loss of initial margin; $16,000 gold margin, $40 drop = $4,000 call; a $50,000 account = real leverage 3:1, not 10:1
+697. Margin vs volatility: exchanges change margins slowly; volatility must move substantially AND persist before review
+698. Target-volatility method (Table 23.1): 1) record daily P/L, 2) stdev, 3) target vol (typical 15%), 4) investment = annualized stdev / 0.15; example: $1,968 average daily P/L needs $266,592 (135x) because 1 SD ≈ $40,000 and 2-2.5 SD = $100k = 37% of investment; a 15% target is aggressive
+699. Max risk level usually 50% (sometimes 10%); a 10% max ≈ 3% target vol = −80% expected returns; lowest practical target 6%, more often 8%
+700. Exposure leverage: gold margin $9,450 (Aug 24 2011) at ~$1,800 = 5.25% = 19:1; brokers realistically require ~$50,000 = 3.6:1; European registered funds capped at 2.5x account value
+701. European face-value assessment kills interest-rate futures: ED at 99.50 requires $995,000 per contract despite 0.5% yield risk → funds use VaR instead (permitted by European regulators)
+702. Position sizing, 3 methods ($10,000; AAPL/AMZN/BAC/MSFT): (1) equal dollars / price (BAC 1695 shares vs AAPL 27 = 62x), (2) $ / (100 × annualized vol) (BAC smallest — low price + high % vol), (3) $ / (avgTR × 252) (MSFT lowest risk); the three methods give astonishingly different sizes
+703. Redistribution: pool the money and scale by factor (AnnVol 0.180, AvgTR 0.389) to the same $40,000 total; true-range = the better risk measure, but test across a wide universe and compare average IRs
+704. BAC 200d MA 20-year test: true-range sizing = 27% lower volatility than fixed 2,201 shares; vol-based size fell 6,000→1,000 shares in the 1994-96 rally and 1,500→500 in 2008; a rigorous test must define investment as the largest amount needed over time
+705. Equal risk per trade = the most conservative approach when you cannot rank trades; vol-sizing also stabilizes portfolio volatility (it would have ranged 6%→25% through 2008-11 without it)
+706. Initial position risk: entry = greatest uncertainty (trend lag at direction change, MA flops back and forth in ranges); MR must buy falling prices and count on moves not sustaining; trend tenacity = small loss + reenter; breakout risk = the current range, reducing it conflicts with the method; MR stops cut the win% and upset the P/L balance
+707. Stop-losses: a sell stop = market order when touched; gaps/fast markets/low volume = large slippage; closer stops hit more often (normal-distribution pattern); random-touch count × stop size is constant → a stop must beat random to be a good rule
+708. Adaptive stop placement: (1) advance by % of change (Wilder parabolic), (2) swing high/low with a % minimum swing, (3) highest high/lowest low of n periods, (4) KAMA as a stop, (5) volatility = 3 × 10-day ATR (Chande/Kroll)
+709. Initial stop: trend systems already cut losses fast; MR needs to hold through the initial adverse move — stops may not improve those profiles; test per strategy, benefit is rare
+710. Trailing stops: (1) fixed % of the highest close or % of the trendline (smooth band); (2) volatility-based (ATR/annual vol below the highest high of the move), more adaptable but the stop can move FARTHER when vol rises; ISAM generic = 12 × ATR(252), though the multiplier should scale with the trend period
+711. % of profits trailing: a stop at 50% of accumulated profit needs a trigger value first (too close at the start); before the trigger use a vol-based initial stop; after the trigger use the closer of the two
+712. Kase Dev-stop: 2-day true range → ATR (30 intraday/20 daily) → STDEV of the same; DDEV = ATR + f × STDEV, f = 1, 2.06-2.25, 3.20-3.50 (larger corrects skew); long stop = trade high − DDEV, short = trade low + DDEV; 80d MA + 8x stdev band stopped bonds ~15 days earlier than the MA flip; intraday penetration activates only on a close
+713. Profit targets: capture windfalls (favorable shocks); essential in short-term trading (noise reverses moves), dangerous in trend-following (risks missing the fat tail); once out of an intact trend you must reenter or miss the rare large move
+714. Profit-taking formulas: longs = entry + f × V (ATR or annual vol); or a favorable move of f × V in one day/combination; method 2 may still net a loss on the trade; factors usually data-mined
+715. Euro 60-min Table 23.4 (80-bar vs 5-bar MA, PT factor × ATR20): 80-bar best with NO profit-taking ($121,655, 45%); 5-bar losing (−$3,278) turned profitable by factors 5.5-9.0 (peak 7.5 = $19,098) = noise exploitation on fast bars; slow trends = profit-taking prevents realizing the full trend
+716. Floor-trader scaling out: 3 targets (1130/1133/1135 vs a single 1133) = reduce risk early, never turn a profit into a loss after target 2, same average = same total profit with less risk
+717. Kaufman on stops vs profit-taking: both duel price noise; stop-loss exits on the close (capture the pullback), profit-taking exits on the intraday spike; stops work "except when you need them most" (a shock jumps through = worst fill); the stops that work adapt to volatility; trailing beats initial
+718. Bond stop heat map Table 23.5 (MA 10-100 × stdev factor 2-10, 2000-2011): every stop column average except one beat no-stop ($16,043 avg vs $2,316); every factor beat the no-stop row average = robust improvement — but one market, one period, trending rates; equity indexes (noisy) likely differ
+719. Risk protection or false hope: stops = resting orders, filled at the worst price of a fast move; like correlation/diversification, they work normally and fail under extreme stress
+
+PROGRESS: 1080/1232 pages (~88pct). kaufman TORCH total: 719. NEXT: Batch 10 pages 1081-1200 (fulltext from line 44584).
