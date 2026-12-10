@@ -82,12 +82,13 @@
       "BOOK 62 | learn_algotrading_python | Donadio & Ghosh Learn Algorithmic Trading (Packt 2019) | READ_COMPLETE | zero-miss stride read 12092 lines 10ch | notes=books/exp313_read_notes_62_learn_algotrading.md | TORCH #62-1..#62-17",
       "BOOK 63 | ghosh_low_latency_cpp | Sourav Ghosh Building Low Latency Applications with C++ (Packt 2023) | READ_COMPLETE | zero-miss stride read 17337 lines 12ch | notes=books/exp313_read_notes_63_ghosh_low_latency.md | TORCH #63-1..#63-15",
       "BOOK 64 | natenberg_entry (zip mislabel) IDENTITY_RESOLVED = Jay Kaeppel The Option Trader's Guide to Probability Volatility and Timing (Wiley 2002) | READ_COMPLETE | zero-miss stride read 15362 lines 288pp 20ch | notes=books/exp313_read_notes_64_kaeppel_options.md | TORCH #64-1..#64-14",
-      "BOOK 65 | pompian | Michael Pompian Behavioral Finance and Wealth Management (Wiley 2nd ed) | READ_COMPLETE | zero-miss stride read 13801 lines 354pp 27ch | notes=books/exp313_read_notes_65_pompian_behavioral.md | TORCH #65-1..#65-13"
+      "BOOK 65 | pompian | Michael Pompian Behavioral Finance and Wealth Management (Wiley 2nd ed) | READ_COMPLETE | zero-miss stride read 13801 lines 354pp 27ch | notes=books/exp313_read_notes_65_pompian_behavioral.md | TORCH #65-1..#65-13",
+      "BOOK 66 steenbarger — Trading Psychology 2.0 (Brett Steenbarger, Wiley 2015, 18,624 lines fulltext zip-extracted) READ_COMPLETE_EXP313 zero-miss stride read; TORCH #66-1..#66-42; notes books/exp313_read_notes_66_steenbarger.md"
     ],
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
     },
-    "exp313_progress": "30/36 done | POST-CAMPAIGN ADDENDUM: 3 short items done (lec4, ssrn x2)"
+    "exp313_progress": "POST-CAMPAIGN ADDENDUM: 3 short items done (lec4, ssrn x2) + zip pipeline books 59-66 done; ledger 60 books read"
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
 }
