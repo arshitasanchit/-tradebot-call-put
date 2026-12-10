@@ -160,3 +160,61 @@
 #31-139 p282 strip = 1 call + 2 puts (bet down more likely); strap = 2 calls + 1 put (bet up more likely); strangle: call K2 > put K1, less premium, bigger required move, limited downside; wider strikes → less risk, bigger move needed; top vertical combination = strangle sale, unlimited loss
 #31-140 p284 any payoff function ≈ sum of small butterfly spikes; Ch12 summary tables
 #31-141 p288-289 Ch13 binomial trees: one-step example — stock $20 → $22 or $18 in 3m, call K=21; riskless portfolio Δ shares short 1 call: 22Δ−1 = 18Δ → Δ=0.25; portfolio worth 4.5 either way; discount at 4% → 4.455; f = 5 − 4.455 = 0.545; no-arbitrage + riskless portfolio = risk-neutral valuation foundation; Cox-Ross-Rubinstein 1979; converges to BSM as Δt→0
+
+#31-142 p289-291 generalized one-step binomial: delta = (fu−fd)/(S0u−S0d) eq 13.1; f = e^−rT[p·fu+(1−p)·fd] eq 13.2; p = (e^rT−d)/(u−d) eq 13.3 — no-arb and risk-neutral identical answers
+#31-143 p290-291 real vs risk-neutral world: two features — expected return = r, discount rate = r; E(ST) = S0·e^rT eq 13.4 proves p interpretation; real-world p* = 0.6266, real-world discount rate 55.96% unknowable directly → risk-neutral world needed
+#31-144 p292-293 two-step tree: f = e^−2rΔt[p²fuu + 2p(1−p)fud + (1−p)²fdd] eq 13.10; European put example 4.1923; American put 5.0894 (exercise at node C where early 12 > 9.4636)
+#31-145 p293-294 delta changes over time (0.4358 → 0.7273/0) hence periodic rehedging required
+#31-146 p295-296 matching volatility: u = e^(σ√Δt), d = e^(−σ√Δt) CRR; same u/d in real and risk-neutral worlds = Girsanov's theorem (expected returns change, volatility unchanged; change of measure P→Q)
+#31-147 p297 a = e^(rΔt) eq 13.18; p = (a−d)/(u−d) eq 13.17; 30% vol example u=1.3499 d=0.7408 p=0.5097 → American put 7.43; 500 steps → 7.47 accurate vs 6.76 European = BSM
+#31-148 p304-305 options on stock indices: dividend yield q → a = e^((r−q)Δt); index 810, vol 20%, q 2%, r 5%: u=1.1052 d=0.9048 a=1.0075 p=0.5126 → European 6-mo call K800 = 53.39
+#31-149 p306-307 options on currencies: foreign currency = asset with yield rf → a = e^((r−rf)Δt); FX 0.6100 vol 12% r=5% rf=7%: 3-mo American call K0.60 = 0.019
+#31-150 p307-308 options on futures: futures costs nothing → risk-neutral expected growth rate zero → p = (1−d)/(u−d), a = 1; F=31 vol 30% r 5%: 9-mo American put K30 = 2.84
+#31-151 p308 Ch13 summary: multistep trees work back from end; risk-neutral valuation = no-arbitrage; delta changes so periodic rehedging; trees for indices/currencies/futures same structure
+#31-152 p312-315 BSM derivation from binomial tree appendix: n-step tree, j up-moves condition j > n/2 − ln(S0/K)/(2σ²T/n); U2 → N(d2), U1 → e^rT·N(d1) as n→∞; c = S0N(d1) − Ke^−rT·N(d2) emerges; p(1−p)→1/4 limit
+#31-153 p316-317 Ch14 Markov property: only current value relevant for predicting future; consistent with weak-form market efficiency; competition ensures it (patterns arbitraged away)
+#31-154 p317-318 variance additive not std dev: change over T is f(0,T), std dev √T — "uncertainty proportional to square root of time"
+#31-155 p318-319 Wiener process: Δz = ε√Δt eq 14.1; mean 0, variance Δt; independent intervals; path jagged — expected path length infinite, visits any value infinite times
+#31-156 p319-321 generalized Wiener process: dx = a·dt + b·dz eq 14.3; drift rate a, variance rate b²; Example 14.2 cash position drift 20/yr var 900/yr
+#31-157 p322 Itô process: dx = a(x,t)dt + b(x,t)dz eq 14.4 — drift and variance functions of x and t; still Markov
+#31-158 p322-323 stock price process: expected % return independent of price level → dS/S = μdt + σdz eq 14.6 (GBM); μ = expected return, σ = volatility
+#31-159 p323-325 discrete GBM: ΔS/S = μΔt + σε√Δt eq 14.7-14.9; Monte Carlo sim: sample ε, build path; sample ln S more efficient than S
+#31-160 p325-327 μ depends on risk (only non-diversifiable part) and interest rates — but derivative value independent of μ; σ critically important; typical stock σ 15-60%
+#31-161 p326-327 correlated processes: dx1 = a1dt + b1dz1, dx2 = a2dt + b2dz2; correlation ρ → P2 = ρu + √(1−ρ²)v; n variables → multivariate normal sampling
+#31-162 p327-328 Itô's lemma: dG = (∂G/∂x·a + ∂G/∂t + ½∂²G/∂x²·b²)dt + ∂G/∂x·b·dz eq 14.12 — G follows Itô process, same dz source of uncertainty
+#31-163 p328 application: forward F = S·e^(r(T−t)) → dF = (μ−r)F·dt + σF·dz — same vol as S, growth μ−r
+#31-164 p328-329 lognormal property: G = ln S → dG = (μ−σ²/2)dt + σdz eq 14.17; ln ST normal → ST lognormal; std of ln ST = σ√T
+#31-165 p329-330 fractional Brownian motion NEW 11e: E[(X(t)−X(s))²] = σ²|t−s|^(2H) Hurst exponent; H=0.5 regular Brownian; H>0.5 positive autocorrelation (trending), H<0.5 negative (mean-reverting); non-Markov; correlation eq 14.20; used in rough volatility models; simulated via Cholesky decomposition
+#31-166 p336-337 Itô's lemma derivation appendix: key insight Δx² = b²ε²Δt + higher order — ε²Δt → Δt nonstochastic as Δt→0 (variance 2Δt² too small); leads to extra ½∂²G/∂x² term
+#31-167 p337 multi-variable Itô: dG with n variables incl. ∑∂²G/∂xi∂xj·bi·bj·ρij terms eq 14A.10-14A.11
+#31-168 p338 BSM history: Black-Scholes used CAPM for discount rate; Merton used riskless portfolio — more general, no CAPM; Nobel 1997 (Merton+Scholes; Black died 1995)
+#31-169 p339-340 lognormal property: ln ST ~ f[ln S0 + (μ−σ²/2)T, σ²T]; Example 15.1: S0=40 μ=16% σ=20% 6-mo: 95% CI [32.55, 56.56]
+#31-170 p340 E(ST) = S0·e^μT eq 15.4; var(ST) = S0²·e^(2μT)(e^(σ²T)−1) eq 15.5
+#31-171 p340-341 distribution of return: x = (1/T)ln(ST/S0) ~ f[μ−σ²/2, σ/√T] eq 15.7 — std declines as T grows (more certain about average over 20y than 1y)
+#31-172 p341-342 expected return ambiguity: E(x) = μ−σ²/2 not μ — arithmetic mean of returns μ, geometric mean μ−σ²/2; ln(E[ST]) > E[ln(ST)] (Jensen); mutual fund reporting must use geometric 12.4% not arithmetic 14%
+#31-173 p342-343 volatility = std dev of continuously compounded return in 1 year; σ=30% stock at $50: 1-week 1-SD move ≈ $2.08; uncertainty grows as √time
+#31-174 p343-344 historical vol estimation: ui = ln(Si/Si−1); s = std of ui; σ̂ = s/√τ; standard error ≈ σ̂/√(2n); use 90-180 days compromise (vol changes through time); GARCH gives recent-data weighting
+#31-175 p344-345 ex-dividend days: ui = ln((Si+D)/Si−1); best to discard intervals containing ex-div dates (tax factors); Example 15.4: 21 days data → daily 1.216% → annual 19.3% (252 days), SE 3.1%
+#31-176 p345-346 trading vs calendar days: volatility much higher when exchange open → use 252 trading days/yr for stocks; T = trading days to maturity/252
+#31-177 p346 Business Snapshot 15.2: volatility caused by trading itself, not new information — Fama 22%, French 19%, French-Roll 10.7% higher Fri-Mon variance vs 1-day; Roll orange juice futures (weather news anytime) only 1.54×
+#31-178 p347 BSM idea: stock and derivative perfectly correlated in short time → riskless portfolio possible; but only instantaneously riskless — must rebalance constantly (Δc = 0.4ΔS → 0.5ΔS)
+#31-179 p348 BSM assumptions (7): GBM with constant μ,σ; short selling OK; no transaction costs/taxes; no dividends; no arbitrage; continuous trading; constant r — some relaxable
+#31-180 p348-349 BSM differential equation derivation: portfolio Π = −f + (∂f/∂S)S; ΔΠ = (−∂f/∂t − ½∂²f/∂S²·σ²S²)Δt — no Δz term; ∂f/∂t + rS∂f/∂S + ½σ²S²∂²f/∂S² = rf eq 15.16
+#31-181 p349-350 boundary conditions: European call f = max(S−K,0) at t=T; put f = max(K−S,0); forward contract f = S − Ke^(−r(T−t)) verifies eq 15.16
+#31-182 p350-351 perpetual derivative: pays Q when S=H first time → f = Q(S/H)^(−2r/σ²) eq 15.17 (S<H); S>H case f = Q(S/H)^a with a = 2r/σ²... actually α solved from −rα + ½σ²α(α+1) − r = 0; extends to perpetual American puts
+#31-183 p351 tradeable derivatives: any solution f(S,t) of eq 15.16 is price of a tradeable derivative; e^S not a solution → not tradeable; e^((σ²−2r)(T−t)/σ²)/S is (pays 1/ST)
+#31-184 p351-352 risk-neutral valuation: BSM PDE contains no risk-preference variables (μ drops out) → any risk preferences give same price; assume risk-neutral: μ=r, discount at r; two changes (payoff & discount rate) offset exactly when moving to risk-averse world
+#31-185 p352-353 BSM formulas: c = S0N(d1) − Ke^−rT·N(d2) eq 15.20; p = Ke^−rT·N(−d2) − S0N(−d1) eq 15.21; d1 = [ln(S0/K) + (r+σ²/2)T]/(σ√T); d2 = d1 − σ√T
+#31-186 p354 N(d2) = probability of exercise in risk-neutral world; S0N(d1)e^rT = expected stock price when strikes counted as zero; c = e^−rT·N(d2)·[S0e^rT·N(d1)/N(d2) − K] — PV factor × prob exercise × (expected price if exercised − strike)
+#31-187 p354-355 properties: S0→∞ → c→S0−Ke^−rT (like forward); σ→0 → c = max(S0−Ke^−rT, 0), p = max(Ke^−rT−S0, 0) — consistent limits
+#31-188 p355-356 Example 15.6: S0=42 K=40 r=10% σ=20% T=0.5: d1=0.7693 d2=0.6278 → c=4.76, p=0.81; call needs +$2.76, put −$2.81 to break even
+#31-189 p356-357 warrants/ESOs: dilution already in stock price if markets efficient — no adjustment needed for outstanding options; new issue cost: value = N/(N+M) × regular call value (M options, N shares); announcement drops stock by M/(N+M) × call value
+#31-190 p357-358 Example 15.7: 1M shares $40, 200k warrants K=60 5y r=3% σ=30%: call = 7.04 → warrant = 5.87, total cost $1.17M, stock drops to 38.83
+#31-191 p358-359 implied volatility: iterate σ until BSM price = market price (bisection/Newton-Raphson); implied = forward-looking, historical = backward-looking; traders quote vol not price (less variable); Example: c=1.875 S0=21 K=20 r=10% T=0.25 → implied σ = 23.5%
+#31-192 p359-360 VIX: CBOE 30-day SPX implied vol index "fear factor"; futures since 2004, options since 2006, 1 contract = 1000× index; VIX bet on vol only; record 80 Oct-Nov 2008 post-Lehman, COVID spike 2020; VVIX = vol of VIX
+#31-193 p360-361 European options on dividend-paying stocks: split stock price into riskless component (PV of dividends) + risky component; use BSM with S0 reduced by PV of dividends (discounted from ex-div dates); div counted only if ex-div date within option life
+#31-194 p361 Example 15.9: 2 ex-div dates $0.50 each at 2mo/5mo, S0=40 K=40 σ=30% r=9% T=0.5: PV divs = 0.9742 → S0 = 39.0258 → c = 3.67
+#31-195 p361-362 criticism of PV-dividend approach: vol should apply to full stock price; in practice implied vols + forward prices used instead (Ch18) — forward vol = vol of stock minus PV divs
+#31-196 p362-363 American call early exercise: only optimal immediately before ex-div date; if Di ≤ K(1−e^(−r(ti+1−ti))) eq 15.25 ≈ K·r·(ti+1−ti) → no exercise before ti; satisfied when div yield < risk-free rate — often NOT true in low-rate environments; most likely exercise just before final ex-div tn
+#31-197 p363 Black's approximation: American call price = max(BSM price with T, BSM price with tn) — assumes holder decides at time 0 whether to exercise at tn or T; exact = Roll-Geske-Whaley (bivariate normal)
+#31-198 p363-364 Ch15 summary: lognormal prices, vol = std of 1-year continuously compounded return, BSM PDE from riskless portfolio, μ drops out → risk-neutral valuation, implied vols, dividends reduce S0 by PV
