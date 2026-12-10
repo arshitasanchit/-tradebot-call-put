@@ -85,12 +85,13 @@
       "BOOK 65 | pompian | Michael Pompian Behavioral Finance and Wealth Management (Wiley 2nd ed) | READ_COMPLETE | zero-miss stride read 13801 lines 354pp 27ch | notes=books/exp313_read_notes_65_pompian_behavioral.md | TORCH #65-1..#65-13",
       "BOOK 66 steenbarger — Trading Psychology 2.0 (Brett Steenbarger, Wiley 2015, 18,624 lines fulltext zip-extracted) READ_COMPLETE_EXP313 zero-miss stride read; TORCH #66-1..#66-42; notes books/exp313_read_notes_66_steenbarger.md",
       "BOOK 67 harris — Trading and Exchanges: Market Microstructure for Practitioners (Larry Harris, OUP draft 2002, 5,520 lines fulltext zip-extracted) READ_COMPLETE_EXP313 zero-miss stride read; TORCH #67-1..#67-23; notes books/exp313_read_notes_67_harris.md",
-      "BOOK 68 aronson_evidence_based — READ_COMPLETE_EXP313: fulltext 544pp/19491 lines zero-miss 22x900-line stride; notes books/exp313_read_notes_68_aronson.md (TORCH #68-N + 10 takeaways)"
+      "BOOK 68 aronson_evidence_based — READ_COMPLETE_EXP313: fulltext 544pp/19491 lines zero-miss 22x900-line stride; notes books/exp313_read_notes_68_aronson.md (TORCH #68-N + 10 takeaways)",
+      "BOOK 69 cartea_hft READ_COMPLETE_EXP313 (360pp OCR fulltext books/cartea_hft_fulltext.txt, 15/15 zero-miss chunks, notes books/exp313_read_notes_69_cartea.md)"
     ],
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
     },
-    "exp313_progress": "67 books ledger + BOOK 68 aronson read complete (addendum batch); cartea extraction 111/205 in progress; tsay pending"
+    "exp313_progress": "BOOK 68 aronson + BOOK 69 cartea COMPLETE; BOOK 70 tsay download in progress (parts 40/174); next: tsay assembly->OCR->read->notes->ledger"
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
 }
