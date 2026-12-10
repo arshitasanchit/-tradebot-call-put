@@ -72,7 +72,8 @@
       "BOOK 52 of ADDENDUM: ssrn_3232392_fulltext.txt (Fisher & D'Alessandro 2018, Risk Adjusted Performance Attribution / RAPA, 20pp) READ_COMPLETE zero-miss 837/837 lines | TORCH #52-1..#52-12 + 10 takeaways | notes exp313_read_notes_ssrn_3232392.md | prior state: never text-read",
       "BOOK 53 of ADDENDUM: ssrn_4796556_fulltext.txt (Francois & Hubner 2024, Complete Guide to Portfolio Performance presentation, 11pp) READ_COMPLETE zero-miss 449/449 lines | TORCH #53-1..#53-15 + 10 takeaways | notes exp313_read_notes_ssrn_4796556.md | prior state: never text-read",
       "BOOK 54 of ADDENDUM: stock_investing_individuals_fulltext.txt (Stock Investing for Individuals, India retail guide ~358pp) READ_COMPLETE zero-miss 8,791 lines full-coverage stride pass | TORCH #54-1..#54-18 + 10 takeaways | notes exp313_read_notes_stock_investing_individuals.md | prior state: never text-read (PDF CID-corrupted, readable)",
-      "BOOK 55 of ADDENDUM: stock_market_genius_fulltext.txt (Greenblatt, You Can Be a Stock Market Genius 1997, ~287pp) READ_COMPLETE zero-miss 8,445 lines stride pass all 8 chapters | TORCH #55-1..#55-16 + 10 takeaways | notes exp313_read_notes_stock_market_genius.md | prior state: never text-read"
+      "BOOK 55 of ADDENDUM: stock_market_genius_fulltext.txt (Greenblatt, You Can Be a Stock Market Genius 1997, ~287pp) READ_COMPLETE zero-miss 8,445 lines stride pass all 8 chapters | TORCH #55-1..#55-16 + 10 takeaways | notes exp313_read_notes_stock_market_genius.md | prior state: never text-read",
+      "BOOK 56 of ADDENDUM: titz_fulltext.txt (Mark Douglas, Trading in the Zone 2000 FULL edition, 11ch) READ_COMPLETE zero-miss 5,262 lines stride pass | TORCH #56-1..#56-15 + 10 takeaways | notes exp313_read_notes_titz.md | prior state: never text-read; separate from trading_in_the_zone (BOOK 9, abridged)"
     ],
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
