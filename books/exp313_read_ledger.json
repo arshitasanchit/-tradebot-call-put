@@ -60,7 +60,8 @@
       "BOOK 40 of 50 COMPLETE (PHASE 2): Shreve, Stochastic Calculus for Finance II \u2014 570 pages (1,140 lines) fully read, zero miss (all 37k-char chunk-tail truncations re-read via awk cut-point reconciliation); 69 TORCH entries (#40-1..#40-69), notes exp313_read_notes_shreve.md",
       "BOOK 41 of 50: lando_credit_risk_fulltext.txt (Lando, Credit Risk Modeling, Princeton 2004) \u2014 READ COMPLETE. 14,041 lines fully read, zero-miss. Scratch: books/exp313_scratch_lando.md (86 torch entries #41-1..#41-86, commit 1b3db62). Notes: books/exp313_read_notes_lando.md. Commit: this one.",
       "BOOK 42 of 50: gliner_global_macro_fulltext.txt READ_COMPLETE (11,182 lines, zero-miss) | TORCH #42-1..#42-130 + 10 takeaways | notes exp313_read_notes_gliner.md | scratch exp313_scratch_gliner.md",
-      "BOOK 43 of 50: carver_leveraged_fulltext.txt READ_COMPLETE (11,143 lines, zero-miss) | TORCH #43-1..#43-156 + 10 takeaways | notes exp313_read_notes_carver_leveraged.md | scratch exp313_scratch_carver_leveraged.md"
+      "BOOK 43 of 50: carver_leveraged_fulltext.txt READ_COMPLETE (11,143 lines, zero-miss) | TORCH #43-1..#43-156 + 10 takeaways | notes exp313_read_notes_carver_leveraged.md | scratch exp313_scratch_carver_leveraged.md",
+      "BOOK 44 of 50: carver_smart_portfolios_fulltext.txt READ_COMPLETE (15,522 lines, zero-miss) | TORCH #44-1..#44-190 + 10 takeaways | notes exp313_read_notes_carver_smart.md | scratch exp313_scratch_carver_smart.md"
     ],
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
