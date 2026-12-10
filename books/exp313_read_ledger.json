@@ -65,7 +65,8 @@
       "BOOK 45 of 50: hilpisch_python_algotrading_fulltext.txt READ_COMPLETE (15,038 lines, zero-miss) | TORCH #45-1..#45-197 + 10 takeaways | notes exp313_read_notes_hilpisch_py4at.md | scratch exp313_scratch_hilpisch_py4at.md",
       "BOOK 46 of 50: kissell_science_algotrading_fulltext.txt READ_COMPLETE (22,134 lines, zero-miss) | TORCH #46-1..#46-230 + 10 takeaways | notes exp313_read_notes_kissell_sci.md | scratch exp313_scratch_kissell_sci.md",
       "BOOK 47 of 50: random_walk_fulltext.txt READ_COMPLETE (13,398 lines, zero-miss) | TORCH #47-1..#47-270 + 10 takeaways | notes exp313_read_notes_random_walk.md | scratch exp313_scratch_random_walk.md",
-      "BOOK 48 of 50: melka_merger_arb_fulltext.txt READ_COMPLETE (12,714 lines, zero-miss; 2 gaps recovered) | TORCH #48-1..#48-461 + 10 takeaways | notes exp313_read_notes_melka_merger_arb.md | scratch exp313_scratch_melka_merger_arb.md"
+      "BOOK 48 of 50: melka_merger_arb_fulltext.txt READ_COMPLETE (12,714 lines, zero-miss; 2 gaps recovered) | TORCH #48-1..#48-461 + 10 takeaways | notes exp313_read_notes_melka_merger_arb.md | scratch exp313_scratch_melka_merger_arb.md",
+      "BOOK 49 of 50: antonopoulos_bitcoin_fulltext.txt READ_COMPLETE (13,857 lines, zero-miss, 18 chunks) | TORCH #49-1..#49-473 + 10 takeaways | notes exp313_read_notes_antonopoulos_bitcoin.md | scratch exp313_scratch_antonopoulos_bitcoin.md"
     ],
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
