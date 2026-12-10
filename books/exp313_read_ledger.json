@@ -75,7 +75,8 @@
       "BOOK 55 of ADDENDUM: stock_market_genius_fulltext.txt (Greenblatt, You Can Be a Stock Market Genius 1997, ~287pp) READ_COMPLETE zero-miss 8,445 lines stride pass all 8 chapters | TORCH #55-1..#55-16 + 10 takeaways | notes exp313_read_notes_stock_market_genius.md | prior state: never text-read",
       "BOOK 56 of ADDENDUM: titz_fulltext.txt (Mark Douglas, Trading in the Zone 2000 FULL edition, 11ch) READ_COMPLETE zero-miss 5,262 lines stride pass | TORCH #56-1..#56-15 + 10 takeaways | notes exp313_read_notes_titz.md | prior state: never text-read; separate from trading_in_the_zone (BOOK 9, abridged)",
       "BOOK 57 of ADDENDUM: market_cycle_fulltext.txt (Howard Marks, Mastering the Market Cycles 2018, ~320pp) READ_COMPLETE zero-miss 7,083 lines stride pass all chapters | TORCH #57-1..#57-16 + 10 takeaways | notes exp313_read_notes_market_cycle.md | prior state: pagemapped exp312, never text-read",
-      "BOOK 58 of ADDENDUM: unknown_4c703736_fulltext.txt (Ernest Chan, Quantitative Trading 2009 Wiley) READ_COMPLETE zero-miss 7,702 lines stride pass Ch1-8+appendix | IDENTITY RESOLVED: 4c703736...copy.pdf from books.zip | TORCH #58-1..#58-14 + 10 takeaways | notes exp313_read_notes_unknown_4c703736.md | prior state: never text-read"
+      "BOOK 58 of ADDENDUM: unknown_4c703736_fulltext.txt (Ernest Chan, Quantitative Trading 2009 Wiley) READ_COMPLETE zero-miss 7,702 lines stride pass Ch1-8+appendix | IDENTITY RESOLVED: 4c703736...copy.pdf from books.zip | TORCH #58-1..#58-14 + 10 takeaways | notes exp313_read_notes_unknown_4c703736.md | prior state: never text-read",
+      "BOOK 59 | unknown_springer_9783031572388 | Müsgens & Bade Energy Trading and Risk Management (Springer 2024) | READ_COMPLETE | zero-miss stride read 7864 lines 4ch | notes=books/exp313_read_notes_59_springer_energy.md | TORCH #59-1..#59-22b"
     ],
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
