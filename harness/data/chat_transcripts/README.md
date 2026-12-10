@@ -11,5 +11,7 @@ end par upload area wipe ho jata hai — ye copies GitHub-durable hain.
 | chat4_2026-12-05_to_08_exp267-297j_bakes46-50.txt | Chat 4 (Dec 5-8) | PO3/AMD, SETU/GURU CHAKRA, ILAAJ TWO WHEELS, BOOK#4 Carver, bakes #46-50 |
 | chat5_2026-12-08_to_09_exp298-313_k5h8-universal-mantra-books-visual.txt | Chat 5 (Dec 8-9) | K5-H8 NO BAKE, b10-b13 cells, MASTER BAKE GAUNTLET, UNIVERSAL MANTRA #9, AFML/Pardo/59-books read, visual sweep books 1-4, Book 5 ghosh start |
 
-Total 65,166 lines. Sirf user+agent transcript (attachment binaries nahi).
+| chat6_2026-12-09_to_10_exp313-visual-sweep-read-campaign-kaufman-batches.txt | Chat 6 (Dec 9-10) | 2nd deep-pass import ZERO-MISS, Book 5 ghosh sweep, books 6-9 recovery, READ campaign complete (9 books), oneil 828c09a, kaufman batches 4-6 (1cf458b/b60e841/dfa6423), batch 7 read-complete (commit cut) |
+
+Total 67,140 lines. Sirf user+agent transcript (attachment binaries nahi).
 Yaadash ka PRIMARY source ab ye files + CHECKPOINT/STATE/JOURNEY hain.

@@ -119,6 +119,8 @@ close hogi jab item import ho jaye ya user explicitly close kare.
 
 | 8 | Chat backup 5 (1 txt, 4,091 lines — exp298→313: K5-H8 NO BAKE, b10-b13, MASTER BAKE GAUNTLET, UNIVERSAL MANTRA #9, 59-books read, visual sweep books 1-4 + Book 5 start) | 2026-12-09 session me aaya; chats 1-4 pehle se durable the, chat5 raw repo-copy missing thi | **IMPORTED-COMPLETE:** `harness/data/chat_transcripts/chat5_2026-12-08_to_09_exp298-313_k5h8-universal-mantra-books-visual.txt` (secret-scan 0 matches pre-commit) | agent | IMPORTED-COMPLETE (2026-12-09) |
 
+| 9 | Chat backup 6 (1 txt, 1,974 lines — exp313 visual sweep books 5-9, READ campaign complete, kaufman batches 4-6, batch 7 read-complete where commit cut) | 2026-12-10 session me aaya; chats 1-5 pehle se durable the, chat6 raw repo-copy missing thi | **IMPORTED-COMPLETE:** `harness/data/chat_transcripts/chat6_2026-12-09_to_10_exp313-visual-sweep-read-campaign-kaufman-batches.txt` (secret-scan 0 matches pre-commit) | agent | IMPORTED-COMPLETE (2026-12-10) |
+
 **Sweep-status (har session/round ke end me update):** is ledger ke alawa
 koi un-imported item NAHI hai (13-area crosscheck: 4 chat backups (ab repo
 ke `harness/data/chat_transcripts/` me durable), AGENTS,
