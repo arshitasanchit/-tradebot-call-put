@@ -6869,3 +6869,20 @@ fulltext stems replaced with OCR text, `books/exp313_ocr_recovery_report.json` c
 Baking procedure still DEFERRED per user order (id 1a667869) - awaiting explicit go.
 
 **Verify**: read-only for engine; mid-round artifacts commit only.
+
+## [exp313] 50-BOOK READING CAMPAIGN COMPLETE — 50/50 (baking DEFERRED)
+
+**Round**: exp313 user order — Drive books 13-50 tak, beech me chalte raho, no permission asks. Chat-6-mar-jaye rule follow: har stage mid-round commit.
+
+**Result**: `books/exp313_read_ledger.json` READ_COMPLETE_EXP313 = **44 entries** (books 13-50 is leg; earlier legs chats 1-6 sweep + books 1-12 exp309-312). Har book: zero-miss chunked read, TORCH entries (#N-1..#N-M), 10 takeaways, scratch + notes files:
+
+| Book | Stem | Size | TORCH |
+|---|---|---|---|
+| 49 | antonopoulos_bitcoin_fulltext.txt (Mastering Bitcoin 2nd ed) | 13,857 lines, 18 chunks | #49-1..#49-473 |
+| 50 | oneil_fulltext.txt (O'Neil, How to Make Money in Stocks 2nd ed 1995) | 9,088 lines, 13 chunks | #50-1..#50-544 |
+
+Books 13-48 similarly complete (notes: `books/exp313_read_notes_*.md`, scratch: `books/exp313_scratch_*.md`). Notable TORCH themes in final leg: UTXO state transitions + probabilistic finality (B49); 7-8% absolute loss law, sell-plan-at-entry, regime gating, follow-through confirmation, leadership concentration, volume validation, price-paid bias (B50).
+
+**State**: CAMPAIGN 50/50 COMPLETE. Baking still DEFERRED per user order — TORCH notes se engine rules ka conversion (exp314+) sirf explicit go par. NO engine changes; baseline LOCKED (exp189 verifier: 101t +6203.68 / 59.4% / -217.42, bakes 49 active 48). STATE.json resume-point updated (last_exp 313, next_exp 314, next_action = await baking go).
+
+**Verify**: read-only for engine; notes/ledger/STATE commits only.
