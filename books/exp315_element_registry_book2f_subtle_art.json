@@ -7,7 +7,7 @@
   "total_pages": 170,
   "fig_pages": 106,
   "structures": 5,
-  "ocr_covered": 41
+  "ocr_covered": 106
  },
  "pages": [
   {
@@ -492,9 +492,11 @@
    "p": 74,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trading NEWS | 2 | No Preparation | 3 | No Stop-loss | 4 | FOMO Trading | 1 - Trading Based on the NEwS | During the Covid-19 pandemic situation, it is dangerous to go out without a | facemask. But do you want to know what is even more dangerous? It is | tradingbased onNEwS! | Let's say a person holds a key position in a reputed company. He comes to | know that his company is planning a good product and will eventually | make good profits in the running quarter. | He is not allowed to buy the shares directly, due to terms & conditions with | the company. What would you do if you were in his position? You may be | an honest person and may not take any advantage of the above knowledge. | But how many people will follow the same route? | The majority of the people will share the information secretly with their | friends or relatives. Hence, they accumulate a good quantity of shares | before",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -516,18 +518,22 @@
    "p": 80,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "However, there is a possibility of a data error or a mistake in the coding, | which can change the results slightly. | Besides, I have assumed that if the trading strategy showed profits with the | last 10 years of historical data, then there is a high probability of giving | earnings in the future. | I advise readers to verify everything on their end before implementing any | system. | System 1 - Moving Average & Price Crossover | Moving Average (MA) is the simplest and most popular indicator in the | trading community. It can be used in different ways to generate many | trading ideas. | MA can be used as both trend-following indicator and a trend-reversal | indicator. In this system, we aim to capture contra big moves which often | occur at the intraday level. | 12:30 PM | 02:30 PM | Banknifty | (15-Min chart) | Vol: 115.25K | EOD Exit | PricecrossaboveEMAto | takeaLONGtrade | EMA | En",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 81,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Entry - When the price breaks the high of the crossover candle | Stop-loss - 0.5% from the entry price | Exit - Either the price should hit stop-loss or EOD exit. | 12 PI | 12:30 PI | 01:30 PM | 11,AM11:30 AM | Banknifty | PricecrossbelowEMAto | (15-Min chart) | takea SHORT trade | EMA | 0.5%SL | Entry | Entry comesin this candle | (low of the crossover candle) | EODExit | (Either SL or EOD Exit) | Image 5.2 - EMA & Price Crossover Short Trade | It shows an example for EMA & Price crossover for a Short trade (the | price should cross the EMA from the upside). | Entry - When the price breaks the low of the crossover candle | Stop-loss - 0.5% from the entry price | Exit - Either the price should hit stop-loss or EOD exit. | Back Testing Settings | Initial Capital - Rs.350,000 | Trading Instrument - Banknifty Futures | Timeframe - 15 Min chart | Trading Window - 2010 to 2021 | Position Sizi",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -545,18 +551,21 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EMAs (63, 82, and 100). | EM | Initial | Ending | Accuracy | Profit | Maximum | Losing | Total | A | Capital | Capital | Factor | Drawdown | Trades | Trades | (continuous) | (10 yrs) | 100 | 350,00 | 1,200,190 | 41.4% | 1.33 | 14% | 14 | 1223 | 0 | 82 | 350,00 | 1,434,289 | 41% | 1.4 | 15% | 10 | 1352 | 0 | 63 | 350,00 | 1,191,694 | 40% | 1.25 | 12% | 10 | 1573 | 0",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 83,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Image 5.3 - Short EMA Crossover of Long EMA for Long Trade | Above image shows an example of Short EMA & Long EMA crossover for | a Long trade (the Short EMA should cross the Long EMA from the | downside). | Entry - When the price breaks the high of the crossover candle | Stop-loss - 0.5% from the entry price | Exit - Either the price should hit stop-loss or EOD exit. | 2 PM | 12pM | Banknifty | (15-Min chart) | Long EMA crossover of | ShortEMA (to take a | SHORT trade) | ShortEMA | 0.5%SL | Long EMA | Entry comes in this candle | (low of the crossover candle) | (EitherSLor EOD Exit) | EOD | Image 5.4 - Long EMA Crossover of Short EMA for Short Trade | It shows an example for Long EMA & Short EMA crossover for a Short | trade (the Long EMA should cross the Short EMA from the downside). | Entry - When the price breaks the low of the crossover candle | Stop-loss - 0.5% from the entry price",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -574,99 +583,105 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sho | Lon | Initial | Ending | Accuracy | Profi | Maximum | Losing | Total | rt | b | Capital | Capital | t | Drawdown | Trades | Trades | EM | EM | Facto | (continuous) | (10 | A | A | r | yrs) | 4 | 54 | 350,00 | 932,050 | 41% | 1.25 | 14% | 10 | 985 | 0 | 5 | 30 | 350,00 | 1,057,19 | 40% | 1.24 | 19% | 17 | 1261 | 0 | 0 | 6 | 60 | 350,00 | 931,860 | 43% | 1.34 | 14% | 8 | 777 | 0",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 85,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "But during normal market conditions, the price will not show any gap open | and displays balanced open (open close to the middle of the previous day | range), and it moves up and down within the previous day price range | levels. | 10 AM | 11,AM | 12 PM | Banknifty | pinbar | (15-Min chart) | Thepricemovedwithin | thepreviousdayrange | Previous | Day Range | Balanced | Open | Image 5.5 - Balanced Open Scenario in Banknifty | The above shows an example of a balanced open scenario in Banknifty. On | 16th June, it opened at the middle of the previous day range, indicating that | no fundamental change happened overnight. | Besides, it failed to break the previous day high and displayed a 'Pinbar' | pattern. It indicates there is a high probability of a sideways move inside the | previous day range.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 86,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thu 24 | 10,AB | 11,AM | 12 PM | Banknifty | (15-Minchart) | Thepriceopenedabove | PDH &t sustains abovePDH. | Whatitindicates? | PreviousDayHigh | Image 5.6 - Imbalanced Open at PDH | and it sustains above PDH even after 15-minutes from the open. | Do you know what it indicates? | It indicates that some people have substantial information, which is positive | for Banknifty, and their participation resulted in an imbalanced open above | PDH. | But whenever the price opens at a higher level, some selling will occur (due | to profit booking). But in the above case, even after 15-minutes, the price | stayed above PDH. It indicates that these strong buyers are absorbing all the | selling (or at least most of it), and hence there is a higher probability of | price trading upwards for the rest of the day.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 87,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thu 24 | 10,AB | 11.AM | 12 PM | Banknifty | (15-Minchart) | Result | PreviousDayHigh | Image 5.7 - Imbalanced Open Result | The result of the imbalanced open is evident as the price moved swiftly to | the upside, and it also closed near day's high. | Suppose a trader takes a trade after seeing the imbalanced open and the | price acceptance above PDH. In this case, there is a high probability that he | makes good profits most of the time (entry above the high of the candle, | keeping a stop-loss below the low of the candle). | Hence, this system aims to capture only long trades above PDH that have a | high probability of a swift move to the upside.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 88,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thu 24 | 10,AB | 11 AM | 12 PM | Banknifty | Bullish (IB) Confirmation patterns | (15-Minchart) | Bullish | Harami | open test | Bullish | openlow | drivedown | Engulfing | Hammer | Hammer | PreviousDayHigh | Image 5.8 - Bullish confirmation patterns for Initiative Buying | Image 5.8 shows the bullish confirmation patterns for Initiative buying. | It can come through bullish candlestick patterns like bullish engulfing, | bullish harami + hammer, hammer patterns (as discussed in chapter-4) or | price acceptance pattern, or through'open-test-drive-up', (opens, moves | down, fails lower price test and then prices move up) which is a price | rejection pattern (rejection of selling below PDH in this case). | Traders can observe these patterns in either 5-min, or 10-min, or 15-min | timeframes. Please note that in a 5-min timeframe, you get very early entry, | but there is also a high probabil",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 89,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "19 Jul | 10 AM | 11AM | 12 PM | Banknifty | (15-Min chart) | Thepriceopenedbelow | PDL & sustains belowPDL. | PreviousDayLow | Whatitindicates? | Image 5.9 - Imbalanced Open at PDL | On 20\"h July, the price opened precisely at the previous day's low (slight gap | down from the close), and it sustained below PDL even after 15-minutes | from the open. | It indicates some people have vital information, which is not good news for | Banknifty, and their participation resulted in an imbalanced open at PDL. | These strong sellers are absorbing all the buying coming at PDL, and hence | the price stayed below, even after 15-minutes. Therefore there is a higher | probability of price trading downwards for the rest of the day.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 90,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " PM | 19,Jul | 10 AM | 12,PM | Banknifty | (15-Minchart) | PreviousDayLow | Result | Image 5.10 - Imbalanced Open Result | The result of the imbalanced open to the downside is clear, and the price | also closed near day's low. | Suppose a trader takes a trade after seeing the imbalanced open and the | price acceptance below PDL. In that case, there is a high probability that he | makes good profits most of the time (entry below the low of the candle, | keeping a stop-loss above the high of the candle). | Hence, this system aims to capture only short trades below PDL that have a | high probability of a swift move to the downside.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 91,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " PM | 19,Jul | 10 AM | 12 PM | Banknifty | Bearish(IS)Confirmationpatterns | (15-Min chart) | 宁 | opentest | bearish | drivedown | harami | PreviousDayLow | bearish | pinbar | open high | engulfing | Image 5.11 - Bearish confirmation patterns for Initiative Selling | Image 5.11 shows the bearish confirmation patterns for Initiative Selling. It | can come through bearish candlestick patterns like bearish engulfing, | bearish harami, pinbar patterns (as discussed in chapter-4) or through 'open- | high' (when open is equal to high of the candle), which is a price acceptance | pattern, or through 'open-test-drive-down', (opens, moves up, fails higher | price test and then prices move down) which is a price rejection pattern | (rejection of buying above PDL in this case). | Traders can observe these patterns in either 5-min, or 10-min, or 15-min | timeframes. Please note that in a 5-min timef",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 92,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " PM | 19,JM | 10,AM | 11,AM | 12,pM | OpenRangeBreakout | (ORBsystem) | Breakout | predefinedrange | (1-houror30-mins) | Image 5.12 - Open Range Breakout (ORB) Concept | As per the ORB strategy, traders take the trade in the direction of the | breakout of the predefined range (1-hour or 30-minutes). | If the price breaks the range high, they go for a long trade, and if the price | breaks the range low, they go for a short trade. | Earlier, this system was giving good results. But, it doesn't show good | results in the current market conditions and now gives many false breakouts | and false breakdowns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 93,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thuy22 | 10,AM | 10:30 AM | Banknifty | failureofORBonthe | (15-min chart) | upsidebreakout | 1-hour | range | Image 5.13 - Failure of ORB on the upside breakout | Wed 23 | 10:30 AM | 12:30 Ps | d Ot·2o | Banknifty | (15-min chart) | 1-hour | range | failure of ORB on the | downside | Image 5.14 - Failure of ORB on the downside breakdown | Looking at images 5.13 and 5.14, it is clear that ORB failed a few times, | and the price displayed a counter move. | In image-5.13, the price traded above the 1-hour range for some time. If a | trader had opted for a long trade, then the price would have hit his stop-loss | Similarly, in image 5.14, the price traded below the 1-hour range two times, | and both times it bounced back.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 94,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Hence, it is necessary to include a filter that avoids these kinds of false | breakouts/breakdowns. | The below filter is helpful to pick only the successful trades (higher | probability) and avoid false moves. | 19 Ju | 10 AM | 11,A | 12,PM | Fue 20 | 10 AM | 11,AM | 12 PM | Open Range Breakout | (ORB system) | Avoid trade if | Take tradeif | thewick is high | the wick is small | predefined range | (1-hour or 30-mins) | Image 5.15 - Filter to avoid false moves in ORB | When the 'wick' of the breakout candle (which breaks the 1-hour range) is | more than 10-20% of the entire body (of the breakout candle), then it is | better to avoid the long trade as there is a high probability of false breakout. | If the wick is less than 10-20%, then we can plan a long trade above the | high of the breakout candle, keeping a stop-loss below the low of the | breakout candle (or 1% from the entry price)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -684,27 +699,31 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "WicK%. | Rang | Wi | Initial | Ending | Accuracy | Profi | Maximum | Losing | Total | ck | Capital | Capital | t | Drawdown | Trades | e | Trades | % | Facto | (continuous) | (10 | r | yrs) | 1- | 20 | 350,00 | 1,007,84 | 48% | 1.12 | 18% | 8 | 1991 | hour | % | 0 | 2 | 1- | 10 | 350,00 | 1,129,38 | 51% | 1.24 | 20% | 8 | 1362 | hour | % | 6 | 1- | 15 | 350,00 | 1,212,84 | 50% | 1.2 | 15% | 7 | 1759 | hour | % | 0 | 一",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 96,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Stochastics above 80 indicates an 'overbought' situation; hence | opt for a short trade. | When it is below 20 it indicates an 'oversold' situation; hence opt | for a long trade. | But that's not the best way to use the Stochastics Indicator. I suggest doing | the opposite of it. | 9 May | 16 8 | 23 May | 13 Jun | 20 Jun | 27 Jun | Jul 2016 | 11,Jul | 18 Ju | Banknifty | (Daily chart) | Any'short'trade has | takenthe stop-loss! | Stochasticsstayed | above80forlongtime! | Image 5.16 - Failure of overbought condition in Stochastics | Image 5.16 shows Stochastics stayed above 80 for a long time after the | breakout. Any short trades at these levels only resulted in a series of | failures.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 97,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "6 Feb | 13 Feb | 20 Feb | VodafoneIdea | (Daily chart) | Any'long' trade has | taken the stop-loss! | Stochasticsstayed | below20forlongtime! | Image 5.17 - Failure of oversold condition in Stochastics | Image 5.17 shows Stochastics stayed below 20 for a long time during the | downtrend. | All the long trades at these levels only resulted in a series of failed trades. | Then what is the right way of using the Stochastics indicator? | The answer is simple. Always look for a ^Long’ trade above 80 and look for | a‘Short’ trade below 20. | In the below case, I only backtested this system for 'Long' trades (with | different levels near 80), and I will leave the back testing work for 'Short' | trades for the readers. | Back Testing Settings | Initial Capital -Rs.350,000 | Trading Instrument - Banknifty Futures | Timeframe - 15 Min chart | Trading Window - 2010 to 2021 | Position Sizing - Fixed",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -722,63 +741,75 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stochasti | Initi | Initial | Ending | Accurac | Profi | Maximum | Losing | Total | C | al | Capita | Capital | y | t | Drawdown | Trades | Trade | Reading | SL | 1 | Fact | (continuous) | S | or | (10 | yrs) | 75 | 0.5 | 350,00 | 1,154,44 | 41% | 1.22 | 28% | 10 | 1489 | % | 0 | 2 | 80 | 0.5 | 350,00 | 1,082,79 | 42% | 1.24 | 23% | 9 | 1256 | % | 0 | 1 | 84 | 0.5 | 350,00 | 1,201,91 | 44% | 1.35 | 12% | ６ | 1030 | %  | 0 | 4 | 75 | 0.2 | 350,00 | 1,235,43 | 26% | 1.36 | 17% | 28 | 1490 | % | 0 | 5 | 84 | 0.4 | 350,00 | 1,180,56 | 40% | 1.37 | 16% | 9 | 1030 | % | 0 | 0",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 99,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Tue 17 | 10,AM | 11,A | 2 PM | Banknifty | Failureofinitiative | (15-min chart) | buy at the open | previousdayhigh | Down move for the | rest of the day! | Image 5.18 - Failure of initiative buy (resulted in downside move) | Above image shows an example of the failure of initiative buying during | the open action. The price opened with a small gap above PDH, and it | appeared like big buyers were involved. | But buyers failed to sustain the momentum in the first candle. Besides, in | the second candle, the price closed below PDH, which confirms the failure | of an initiative buy. Hence, traders can plan a short trade below this candle | low, keeping a stop-loss above the high. | Many traders think that just because of the gap-up open, the price may go | up once again (even after seeing the failure of IB at open). | My logic is elementary. On most trading days, either strong buyers or | ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
    "p": 100,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "3 PM | Fri 20 | 10,AM | 11,AM | 2 PM | Banknifty | (15-min chart) | Failureof initiative | buy at the open | previous day high | Resultedin | sidewaysmove | Image 5.19 - Failure of initiative buy (resulted in sideways move) | Above image shows another example of initiative buy failure. The price | opened with a gap above PDH. | But the buyers clearly failed to carry the momentum on the first candle | itself as it closed below the PDH. So, traders can plan a short trade below | the low of the candle, keeping a stop-loss above the high of the candle. | Please note initiative buying gives good upmove, whereas failure of | initiative buy gives sideways to downside move at a slower pace. Hence | this system doesn't suit naked option buyers, and it works best for option | sellers. | Traders can also use the bearish patterns (as shown in image 5.11) | associated with PDH to confirm the failure ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 101,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Fi 28 | 10 AM | Banknifty | (15-minchart) | price displayed | completeupsidemove | previous day low | Failureofinitiative | sell at the open | Image 5.20 - Failure of initiative sell (resulted in upside move) | Above image shows an example of the failure of initiative selling during the | open action. The price opened close to PDL, and it appeared like big sellers | wereinvolved. | But sellers failed to sustain the momentum in the second candle. Strong | buyers entered in the second candle, and the price bounced back above | PDL. Hence, traders can plan a long trade above this candle high, keeping a | stop-lossbelow the low.",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
    "p": 102,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Banknifty | (15-min chart) | resulted in | sideways move | previousdaylow | Failureofinitiative | SLhithere | sellattheopen | Image 5.21 - Failure of initiative sell (resulted in a sideways move) | Above image shows another example of initiative sell failure. The price | opened with a gap near PDL. | But the buyers entered in the second candle, and they prevented the further | fall. So, traders can plan a long trade above the high of the candle, keeping | a stop-loss below the low of the candle. | However, the price has hit the stop-loss in the 4th candle itself. Hence, we | should always note that the failure of IS will give slower sideways to the | upside move. Therefore this system isn't suited for naked option buyers, | and it works best for option sellers. | Traders can also use the bullish patterns (as shown in image 5.8) associated | with PDL to confirm the failure of initiative s",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 103,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "This is a simple system, and we look for a long trade if the price breaks the | high of the first candle (15-min timeframe) and for a short trade if the price | breaks the low of the first candle. | I have included the RSI indicator as a filter to catch only the good | momentum trades and to reduce the noise. Bulls are active if the RSIis | above 60, and bears are in control if the RSI is below 40. | 3 PM | 30 Aug | 10,AM | 11 AM | 11:30 AM | 12:30 PM | 01:30 PM | fue 31 | 0 AI | Nifty | 15-min chart | EOD exit | Entry in this | candle | First | candlehigh | First | candlelow | 0.5%stoploss | 73.83 | RSI is above 60 | 5D15D | ASATW9 WEWT | Image 5.22 - First Candle Breakout Entry for Long Trade | Above image shows an example of the first candle breakout for a Long | trade. | Entry - When the price breaks the high of the first candle and RSI > 60 | Stop-loss - 0.5% from the entry price | ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 104,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "02:30 PM | 3PM | Tue 20 | Nifty | 15-min chart | 0.5% stop loss | First candle. | high | First | candlelow | Entry in this | EODexit | candle | RSI is below 40 | Image 5.23 - First Candle Breakout Entry for Short Trade | Above image shows an example of the first candle breakout for a Short | trade. | Entry - When the price breaks the low of the first candle and RSI < 40 | Stop-loss - 0.5% from the entry price | Exit - Either the price should hit stop-loss or EOD exit. | Back Testing Settings | Initial Capital - Rs.350,000 | Trading Instrument - Banknifty Futures | Timeframe - 15 Min chart | Trading Window - 2010 to 2021 | Position Sizing - Fixed 2 Lots (No increment with capital) | Initial stop-loss - 0.5% away from the entry price | Transaction/Slippage Cost - 0.002% | EOD exit - 3.15 PM (IST)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -796,36 +827,43 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "RSI | Initi | Initial | Ending | Accuracy | Profi | Maximum | Losing | Total | Readin | al | Capital | Capital | t | Drawdown | Trades | Trade | g | SL | Fact | (continuous) | S | or | (10 | yrs) | 60 and | 0.5 | 350,00 | 1,081,05 | 41% | 1.32 | 14% | 8 | 882 | 40 | % | 0 | 5 | 60 and | 1% | 350,00 | 904,095 | 51% | 1.16 | 24% | 6 | 882 | 40 | 0 | 50 and | 0.5 | 350,00 | 1,126,43 | 40% | 1.23 | 17% | 11 | 1276 | 50 | % | 0 | 3 | 55 and | 0.5 | 350,00 | 1,247,32 | 42% | 1.4 | 10% | 9 | 858 | 35 | % | 0 | 0 | 60 and | 0.2 | 350,00 | 1,150,10 | 28% | 1.55 | 10% | 16 | 882 | 40 | % | 0 | 4",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 106,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Wd 0E:20 |  PA | Frl 3 09:30 AM | 10:30 AM | 12 PM | Reliance | 5-minchart | BullishHarami | Pattern | B | TSLbeloweach | A | swinglow | C | High | High | Volume | Volume | again | Lluuml | Image 5.24 - ABCD Intraday Trade in Reliance | Typically ABCD patterns start with a strong upside move with a small gap | up opening. | When the market opened, Reliance stock rallied upside as buyers bought | aggressively from point A and made new highs of the day (point B). | Sometimes it is tough to take an open action trade as it has already rallied | on the upside, and we can wait for some correction due to profit booking. | After B, traders started booking profits, and also some sellers entered the | market. | At point C, the price has found some support. Besides, the price also | displayed a 'Bullish Harami' pattern. Hence, a trader can plan a long trade | above the bullish harami high, keeping ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 107,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "The chart reveals that the trailing SL has not been hit anywhere, and we can | exit at the EOD. | 02:30 PsA | 02:30 PM | Banknifty | 5-min chart | Entry | TSLbeloweach | SL | swinglow | C | High | High | Volume | Volume | again | 1501M3M6M1Y5YAI | Image 5.25 - ABCD Intraday Trade in Banknifty | The above image shows another example for ABCD pattern trade in | Banknifty. | The price opened with a small gap and witnessed good volume for the first | two candles (A). It rallied upwards (B) and displayed a pullback (C) due to | profit booking. | This is the best time to opt for a long trade. Later the price broke the B | level, and immediately it showed volume spikes once again. It confirms | bulls are in control for the day. | Hence, we can trail SL below every swing low. In the above case, the price | has not hit our stop-loss and showed an EOD close. | In the same manner, we can also look ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 108,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "01:30 PM | 2PM | 02:30 PH | 3 Pu | Tue 2009:30 A | 12:30 PM | 01:30 PM | 2 PM | 02:30 PM | 3 PM | 03:30PM | Banknifty | 5-min chart | A | TSL hit here! | High | Volume | ll | Image 5.26 - ABCD Intraday Short Trade in Banknifty | The above image shows an example of the ABCD short trade in Banknifty. | The price displayed a gap down from the previous day range (A) with a | significant volume spike and swiftly crashed to the downside (B). Later it | showed a slight bounce (C) and then displayed a pin bar pattern. | We can opt for a short trade here and trail SL above each swing high. In the | above case, our TSL was hit around 1:0o PM.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -835,18 +873,20 @@
    "p": 110,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Talk to the | HAND! | Hey Market! | Weareusingagood | trading system.Butwhy | youaretakingmoney | m | fromus? | a | Money + Management Matters a Lot! | \"It's not whether you're right or wrong that's important, it's how | much money you make when you're right and how much you lose | when you're wrong\" - George Soros | The above quote alone explains the importance of money management in | trading. It is the one make-or-break skill that has a direct impact on a | trading account. Even a fantastic technical system, but with poor money |  management, can cause all kinds of unforced mistakes resulting in account | blow-up. | Day traders enjoy the luxury of leverage (in most countries), and it is a | double-edged sword. One small mistake, and it can make a deep wound on | your trading capital. Even if a day trader has a 90% winning rate (which is | close to impossible), bad money management on ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 111,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Smart traders learn from everything and everyone. Average traders learn | from their experiences; but stupid traders already have all the answers! | So don't wait to pick up money management lessons until you blow up your | trading capital. You might have picked a solid trading system that can | appear to show a 100% success rate, you may have identified the same | trade setup in the live market, but one tweet from an influential person can | change the fate of your trade. Also, any natural calamities like an | earthquake or war announcements between two countries can create an | adverse impact on your trade. | So, what would happen if you had taken a risk of 25% (of your capital) in | one trade? It will wipe out 25% of the money, and only four such trades are | enough to wipe out your entire capital. | \"I have twobasic rules about winning in trading as well as in life: 1) If you | don't",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -859,9 +899,10 @@
    "p": 114,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "It can be calculated statistically using the formula below: | [In(n)/In(P)) | n = total number of bets | In = natural logarithm1 | P = Probability2 | |..| = absolute value or‘modulus' | To make our analysis easy, I will provide the details. For 100 bets, with a | 50% win rate, there is a possibility of a 9 times expected losing streak. | Coming back to our John and Tom example, either one can get 9 successive | losing trades at any point in time. | John decides to risk 2% of his capital for every trade, and Tom risks 5% of | his capital for every trade. | Let's see their account size after facing the 9 successive failed trades | (assuming both don't deviate from the plan). | Trade | John's Risk | John's | Tom's Risk | Tom's | # | Sequence | (per trade) | Capital Value | (per trade) | Capital Value | 1 | Loss | 2% | 98000 | 5% | 95000 | 2 | Loss | 2% | 96000 | 5% | 90000 | 3 | Loss | 2% |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -880,27 +921,28 @@
    "p": 119,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Nope,Trading | Psychologyisnot | I thought real | tested in DEMO | Trading! | tradingissimilar | to demo trading | What Happens When You Give a Machine Gun to a Mad | Person? | It is a Sunday, and you wake up at 10 AM after a deep sleep. You are happy | because of the complete rest you got. You take a hot shower and decide to | have breakfast at a nearby restaurant. | You step out from the house, walk a few meters and eat a good breakfast. | To extend this happiness, you also order a big cup of coffee. After sipping | the hot coffee, you are in bliss and slowly walk towards your house.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 120,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "M | IamGOD | A | God is great! | D | P | E | R | run! | s | 0 | run!run! | N | On the way, you spot a mad person holding a machine gun in his hand. It is | a modern machine gun, and powered cartridges are also attached to the gun. | How do you feel now? | Do you still feel the state of bliss in your mind, or do you feel the worst fear | ever and run for cover? | It is even scary to imagine the situation. Do you agree? | The same logic applies to trading. A trader might have advanced trading | software and an excellent day trading system. But if he fails to control his | emotions, it will only create extensive damage to his trading account. There | is a high probability of losing all the capital (at least most of the capital) in | one day! | This is why highly successful people with good education or even with | profitable business start-ups fail terribly when it comes to intraday trading",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 121,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "While the digitization of most facets of our work has transformed many | aspects of our life, nothing has changed related to trading psychology. | Only four powerful emotions revolve around every trader and result in a | different impact on their trading psychology. | Fear | Regret | Greed | Hope | These four emotions are | 1） Greed, | 2) Fear, | 3) Regret, and | 4) Hope | Greed | When a trader's mind is filled with greed, he will see all financial and | political news as extremely optimistic and ignore negative information. It | creates the illusion of rising security prices and a positive outlook in his | mind. So, he will take more risk or hold on to his trade, hoping his analysis | cannot go wrong.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -916,9 +958,10 @@
    "p": 125,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "life. | Earlier, stockbrokers were fighting with each other to make trades with | hand gestures and calling out loudly. During those days, noise in the trading | pit was not any less than a vegetable market. | In the 1990s, NASDAQ introduced complete electronic trading, and slowly | all the exchanges in the world implemented electronic trading. Algo trading | picked up its pace from the last decade. | Algo trading is the short form for algorithmic trading or automated trading | where system-generated algorithms are used to execute trades. A trader will | pre-design the computer program (Amibroker AFLs, Python, or Java) with | proper rules on entry, exit, trailing SL, position size, timing, and any related | mathematical model. | NORMALTRADING | BUY | SELL | profit/loss | Trading | Decisions | Trader | Trading Account | ALGOTRADING | profit/loss | can punch the orders | incaseof algoerror",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -928,9 +971,10 @@
    "p": 127,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER8 | The Subtle Art Of Futures And Options Trading | Once upon a time, a master and his disciple started walking side by side | through a beautiful garden. | The disciple suddenly stops walking and asks: \"Hello master, you talk about | peace and manywaysto achievepeace.ButIhave alsolearnedfromyou | deadly techniques of fighting and the tactics of battle. How do you reconcile | thetwo?\" | The master gracefully smiles and says, \"My dear, it is better to be a warrior | in a garden than a gardenerin a war.\" | It is better to be A Warrior in a Garden | Than to be a Gardener in a war! | This world-famous Chinese martial story inspired many people to take | action. This story gives a clear message - it was never about wanting to | fight, but it is all about being ready to fight.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -946,27 +990,27 @@
    "p": 131,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Options Trading | Call Options | PutOptions | (Buying) | (Buying) | Options | CallOptions | PutOptions | (Selling) | (Selling) | A trader can buy CE or sell PE when he has a bullish view. | Similarly, he can buy PE or sell CE when he has a bearish view. | Image 8.1 - Options Trading | If a trader buys CE (anticipating the price will go up) or PE (anticipating | the price will go down), it is recognized as a 'Long' position in options | trading (option buyer). | Suppose if a trader sells CE (anticipating the price will go down), or PE | (anticipating the price will go up), it is recognized as a 'Short' position in | options (option seller or option writer). | ITM, ATM, and OTM Options | A trader should know how picking a strike price will change the success | probability and ROI of the trade. Hence, a basic understanding of In-the- | money (ITM), At-the-money (ATM), and Out-of-the-money (",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 132,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "ITM, ATM, and OTM in | Price | Options | E | ATM | ITM | X | P | Strike | 一 | OTM | R | Y | Time | Image 8.2 - ITM, ATM, & OTM Options for Call Option (CE) | ITM option results in positive cash flow to the holder if it is exercised | immediately. For Call Options (CE) - when the spot price is higher than the | strike price. | ATM option results in zero cash flow to the holder if it is exercised | strike price. | OTM option results in negative cash flow to the holder if it is exercised | immediately. For Call Options (CE) - when the spot price is lower than the | strike price. | Importanceof TimeDecayinOptions | We will explore some powerful options trading strategies in the next | chapter. But it is essential to understand how some parameters have a direct | co-relation with options premium. | As you know, underlying changes in instrument prices (Delta and Gamma) | majorly impact the opt",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 133,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "change in underlying instruments can be predicted using technical analysis. | options premium is Time Decay (Theta). | Time Decay in Options | Price | ＥXＰＩＲ | Time | Decay | Y | Time Decay is fast close to | the expiry and it works in | favorofoptionsellers | Time | Image 8.3 - Time Decay in Options | As shown in the above image, time decay works in favor of option sellers. | It will be aggressive when the option contract is close to the expiry. All | OTM options quickly run towards zero at the time of expiry, and many | option sellers attempt to make some profits from this move. | Because of this reason, option selling provides the highest winning | probability as compared to option buying. | For example, a trader analyzes that a stock will go up in the next few days. | So he decides to sell put options to get the premium to his pockets. | He will lose money only if the price starts to ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -976,9 +1020,9 @@
    "p": 135,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "z a | 10 AM | 11,AM | Nifty | (5-min Chart) | Success | Probability | ROI | 15900CE at2.9 | 15850CEat7.3 | 15800 CE at 19.85 | A traderdevelopsabearish | viewafter5-minsfromthe | open and decidesto sell CE | Image 8.4 - Importance of Strike Price in Day Trading | An option seller develops a bearish view (for whatsoever reason), and he | decides tosell the call option. | In the above example, 29th July itself is the expiry day. So he has to pick | the right strike price. | After 5 mins, the CMP of Nifty is 15772. So we look at the immediate 3 | call options and how ROI and success probability work out. Please note that | he needs almost the same margin to sell all these strike price call options | (appr0x. Rs.120,000) | If he sells 15800 CE, he will get a premium of 19.85, and if the price closes | below 15800, he will pocket the entire premium. ROI on the capital is | 0.83%. | But if he ",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -997,45 +1041,48 @@
    "p": 140,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Dec | Nifty | (Daily Chart) | High Probability | MadeHigher | Took Support | Lows | Image 9.1 - Nifty Daily Chart | The above image shows the Nifty daily chart as of 17-May-2021. | It is clearly going ahead in a channel. However, it made a last lower low on | 22-Apr-2021, and after that, it made only Higher Lows (HL). | On 17-May-2021, it displayed the strength of bulls, and the price closed | very close to the resistance trend line. |   n    s     i   | Assume after seeing this setup; you are ready to take a long trade when the | market opens tomorrow, in the futures segment.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 141,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Fri7 | 12 PM | Ned 19 | Nifty | (15-min Chart) | 130 points | gapupopen! | L | Image 9.2 - Nifty 15-mins Chart (18th May 2021) | Now, if you are planning a long trade in futures, where do you keep the | stop-loss? | The low of the 15-min candle is aggressive, and a small volatile move can | take the stop-loss. | The previous day high (PDH) is the safest point to place the stop-loss. But it | is too deep (130 points) and spoils the risk-reward. | Buying the call option (CE) is also risky because the premium will be | higher due to increased volatility, and there is no guarantee that the price | will give a big move from here. | One can think of selling put options (PE). But it demands more capital, and | there are high chances of loss (due to gap-filling). | In this situation, Credit spreads play a crucial role. | Let me explain how a credit put spread works in these conditions. | Sell Ni",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
    "p": 142,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "It means that even if Nifty fills the gap and trades on the downside, we will | lose only Rs.2,550 per lot (worst scenario). | But If it moves on the upside, we can make up to Rs.4,950 per lot | (maximum potential). | Hence, we can hold the trade even if it trades downside for some time, isn't | it? | 12 PM | Ned 12 | f 14 | widZI | 17 Ma | 12 PM | Nifty | (15-min Chart) | Niftydidn't give abigmove | on the upside | (in fact it fell by some points) | Image 9.3 - Nifty at EOD close | The market throws unexpected results most of the time. | Even after such a solid bullish setup, Nifty failed to give any significant | move on the upside. | Options Position at EOD close | Nifty 15200 PE at 119 | Nifty15100PE at38 | But we still end up making 15 points (Rs.1,125 per lot) profit primarily due | to time decay. | This is the advantage of the Credit spread strategy. | Example 2 - Bharti Airtel on",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 143,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "hy 22 | 12 PM | Fr 23 | Bharti Airtel | (15-min Chart) | PriceRejectionatIBLow | (alsobullish harami+Hammer | formation) | Sell 545 PE at 5.5 | Buy 535PEat 0.8 | 28-July-2021 | Image 9.4 - Credit Put Spread in Bharti Airtel | The above image shows an example of a credit put spread. | On 28-July-2021, the price displayed a clear rejection at IB low. Besides, it | also showed a \"bullish harami + hammer\" pattern. Hence, there is a higher | probability that the price will witness a positive close for the day. | Hence, a trader can plan credit put spread to make some profits. | Bharti Airtel (spot) price at 11.00 AM is 541 | Sell 545 PE at 11.00 AM at 5.5 (main position) | Buy 535 PE at 11.00 AM at 0.8 (hedge position) | Approx 50,000-60,000 is the required margin to execute this strategy, and | this strategy gives the margin benefit of 200,000 (as compared to naked | option selling of 545 PE",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
    "p": 144,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "12 PM | Ff23 | Bharti Airtel | Price closed on the upside | (15-min Chart) | 545PEclosedat0.20 | 535PEclosed at0.15 | 28-July-2021 | Image 9.5 - Credit Put Spread in Bharti Airtel (result) | The above image shows the result of the trade. | As expected, the price closed on the upside. As a result, 545 PE closed at | 0.20, and 535 PE closed at 0.15. | Hence, the profit made is around 8,607 (1851 qty/lot), which is more than | 14% returns on the capital deployed in 1 day. | This credit put spread strategy has one common feature, which acts as both | advantage and disadvantage. | It puts a cap on both the profits and losses. | In the above case, the maximum profit would have been 8,700 [(5.5-0.8) * | 1851] | [(The price of545PE at entry-price of 535PEat entry)*Lot Size] | Similarly, the maximum loss (in the worst-case scenario) would have been | 9,810 [(10-4.7) * 1851] | [(The difference bet",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1045,27 +1092,29 @@
    "p": 146,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "12 PM | Fri 23 | 2 Ps | Nifty | 27-July-2021 | (15-min Chart) | Thepricebroke the lower channel, | henceatraderdecidestotakea | shorttradethroughdebitspread | Image 9.6 - Put Debit Spread in Nifty | The above image shows a 15-minute chart of Nifty, and the price broke the | lower channel, and hence a trader decides to take a short trade through put | debit spread. | So, he can buy 15800 PE (nearest strike price) and sell 15700 PE (far strike | price). | 15800 PE price at the time of breakout is 49.65 (Premium Paid) | 15700 PE price at the time of breakout is 21.85 (Premium Received) | So, total premium paid is (49.65 - 21.85) = 27.8 points",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 147,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Fn 23 | Nifty | (15-min Chart) | The price displayed | a good down move! | Image 9.7 - Put Debit Spread in Nifty (Result) | As expected, the price showed an excellent down move after the breakdown | of the lower channel (image 9.7). | At 3.15 PM, the price of the options are as below: | 15800 PE price is 95.9 | 15700 PE price is 43.7 | So profit from 15800 PE position is (95.9 - 49.65) = 46.25 points | Loss from 15700 PE position is (43.7 - 21.8) = 21.9 points | Total Profit (46.25 - 21.9) = 24.35 points. | Only Rs. 25,000 (approx.) is enough to execute this strategy (1 lot = 50 | qty). In the above case, the profit will be Rs.1220 on the capital of | Rs.25,000, which results in nearly 5% ROI in one trading day! | Strategy #3 Short Strangle",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 148,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Traders deploy this trading strategy when they expect a complete sideways | movement. | A short strangle consists of one short call (CE) and one short put (PE). | Both the options should be from the same underlying instrument but with | different strike prices. | The profit potential is limited to the total premiums received. | The potential loss in this strategy is unlimited if the stock price rises and | marginal if the stock price falls. | Example 1 - Nifty on 26-July-2021 (Weekly Expiry) | 2 PII | Frl,23 | 10 AM | 26 Jul | O,AM | NIFTY | Short Strangle Strategy | (5-min Chart) | Short 15900 CE at 37.75 | Short 15750 PE at 58.00 | Sell15900CE | Balancedopen | today | Previous Day | Sell15750PE | Range | Image 9.11 - Short Strangle Strategy in Nifty | The above image shows a Nifty 5-min chart. |               | Profile methodology), and it didn't break either the previous day's high or",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1075,45 +1124,55 @@
    "p": 150,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "2. Lower strike price minus total premium: In this example: 15750 | -95.75 =15654.25 | Short Strangle | Profit | Strategy | 150 | MaxProfit95.75 | 100 | Breakeven | Breakeven | 50 | point | point | 0 | 15600 | 15700 | 15800 | 15900 | 16000 | 16100 | 16200 | Short PE | Short CE | Limited | Unlimited | loss | loss | Loss | Image 9.12 - P&L Chart in Short Strangle Strategy | Scenario-1 | If Nifty closes at 15800 (or anywhere between 15750-15900). | It is within the range of the strike prices (15750 PE and 15900 CE). | Hence, both CE and PE options will expire without worth, and therefore the | entire premium is the profit. | So, the net profit = Rs. 95.75 (37.75 + 58) | Scenario-2 | If Nifty closes at 15600.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 151,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "CE will become worthless. But there will be some losses from PE. | Total Loss = 15750-15600 = 150 Points. | Net Loss = 150 - 58 (premium received from 15750 PE) = Rs.92 | So, the net loss = Rs. 92 | Scenario-3 | If Nifty closes at 16000. | PE will become worthless. But there will be some losses from CE. | Total Loss = 16000-15900 = 100 Points. | Net Loss = 100 - 37.75 (premium received from 15900 CE) = Rs.62.25 | So, the net loss = Rs. 62.25 | Now let us see what happened to the result on the intraday level: | 10 AML | 11A | NIFTY | (5-min Chart) | PreviousDay | AsexpectedNifty closed | Range | withinpreviousdayrange | Image 9.13 -Nifty at EOD close | At 3.15 PM,15900 CE is at 35.05, and 15750 PE is at 41.65.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 152,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "(The market closes at 3.30 PM, but it is better to exit 15 minutes early to | avoid fluctuations) | Profit in 15900 CE (Entry - Exit) = 37.75 - 35.05 = 2.7 | Profit in 15750 PE (Entry - Exit) = 58 - 41.65 = 16.35 | So, total profit at intraday level is 2.7 + 16.35 = 19.05 points. | Many traders have different exit strategies for short strangle trades. Some | traders hold the position with a 25% stop-loss on the premium collected (to | avoid unlimited loss). A few traders may hold the trades with 50% stop- | loss. | The best idea is to carry both positions with a 25% stop-loss on the | premium. In this way, you are safeguarding your trades from the unlimited | loss scenario, and also, you will make profits if the price shows a decisive | move in one direction (instead of a sideways movement). | Let us look at an example in which price moves out of the range and how a | [25% stop-loss work",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 153,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "The above chart is the Bajaj Finance 5-minutes chart. A trader decides to | take the short strangle strategy at this instant. | Main orders | Short 6400 CE at 194.5 | Short 6300PE at158.6 | (These are the price levels at 9.20 AM) | It is better to safeguard these positions by keeping a 25% stop-loss for both | the trades. | For 6400 CE - 25% of 194.5 is 48.6, so we need to keep a buy order for | 6400 CE at 243 (194.5 + 48.6) | For 6300 PE - 25% of 158.6 is 39.65, s0 we need to keep a buy order for | 6300 CE at 198.25 (158.6 + 39.65). | Let us see what happened at EOD close. | 12 PM | FM | BAJFINANCE | (5-min Chart) | 6400CE premium reduced | a lot and SL not hit | 6300 PE will hit the SL | Previous Day.. | Range | Image 9.15 - Bajfinance 5-min chart at 3.15 PM | The above chart indicates that the price broke below 6300. Hence it hit the | stop-loss for 6300 PE at 198.25. But there is no ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 154,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "So, total profit is (69.5 - 39.65) = 29.85 points. | Using the 25% stop-loss rule, we can safeguard our position and also make | profits if the price moves decisively in one direction. | Strategy #4 Iron Condor | advantage of the margin benefits and to hedge their position. | It is an extended version of a short strangle trading strategy with two more | legs to manage the risk. | We will take the same example of Nifty in a short strangle. | NIFTY | Buy 16100 CE | (5-min Chart) | (hedging of 15900 CE) |  Previous Day | Range | Sell 15900 CE | Balancedopentoday | Iron Condor Strategy | Main Position | Sell15750PE | Short 15900 CE at 37.75 | Short 15750 PE at 58.00 | Hedge Position | Bought 16100 CE at 5.1 | Bought 15500PEat 10.95 | Buy 15500 PE | (hedging of 15750 PE) | Image 9.16 - Iron Condor Strategy in Nifty | A trader will have the same sideways view in Nifty and decides to sell both ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1129,63 +1188,63 @@
    "p": 158,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "12,pH | MarketProfile | Chart in Nifty | Image 10.1 - Market Profile Chart in Nifty | Market Profile helps day traders locate the footprints of the big players | (OTF - Other Time Frame participants in Market Profile) so that they can | opt for the trades in the direction of the big players. | Currently, any free user can access the market profile and the volume | profile for all the Indian indices and stocks on the Gocharting platform. | 12,PH | F16 | 12,PM | 2 PM | 12 PH | I2 JU | 12 PM | 4 charts in | 1 window! | Image 10.2 - 4 Charts in 1 Window Feature",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 159,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "In addition, some essential features are also available for free users. One | such helpful feature for day traders is 'Multiple Charts in One Window' | Traders can access up to 4 charts in one window. It is highly beneficial | when a trader has to monitor multiple charts for his trading setup. | If a trader is looking for a paid market profile software, he/she can buy it | from BellTPO, as they are the leading market profile software providers. | Tool #2 Opstra Define Edge | After the implementation of strict margin rules (in futures segment in India) | for day traders, many people started deploying different options trading | strategies in their trading. However, many traders face difficulty in | understanding the P&L and the probabilities of their options trading | strategies. In Opstra Define Edge, traders can see all the parameters (along | with margin details) related to their tradi",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 160,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "So, she decides to deploy the iron condor strategy. However, she is not | aware of the margin required to execute the plan, P&L details, and is unable | to decide whether to opt for the trade. | Opstra OptionsAnalytics | 田PORTFOLIO | OPTIONS | OPEN INTEREST | FIVDII | EDUCATION | 9 | + | PAYOFF CHART | 国 | 田 P&L | RESET | APOLLOTYRE | 223.5 | 29,000 | 10.00 | Prob. of Profit | 69.41% | Max. Profit | Max Loss |  -40,750 (-58.67%) | 000'0t | Max. RR Ratio | :0.23 | Breakevens | 196.5-243.5 | Total PNL | ?0 | Net Credit | +69,462 | Image 10.4 - P&L Chart in Iron Condor Strategy | The above chart from Opstra Define Edge shows the P&L chart, margin | required, success probability, and many more details related to this strategy. | After seeing all these details, a trader can decide to execute the strategy or | make alterations before implementing the plan. | Zerodha Sensibull also provides a s",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 161,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Tradingview is the leading charting site that provides free charting services | across all the segments of the market. It offers clean, elegant charts for the | Indian markets, even for free users. | SPCNXNIFTYINDEXFUTURES(CONTINUOUS:CURRENTCONTRACTINFRONT）15NSE15765.0H15787.8515762.00C15785.0+19.950.13 | 108- | Tradingview Charts | 15975.00 | 1595.0 | 00'S61 | 15900.0 | 00'S/951 | 15850.00 | 5825.00 | 00'SZ5I | 15700.00 | 15675.0 | 15650.00 | 00'S2951 | 15600.00 | 1555.00 | 15550.00 | 15525.00 | 5500.00 | 15475.00 | 15450.00 | 15425.00 | Image 10.5 - Free Future Charts in Tradingview | Tradingview also provides many other valuable features such as - screening | facility to shortlist the stocks based on both fundamental and technical | criteria, backtesting (both manual and bar replay), strategy tester using pine | editor, alerts facility, etc. | Tool #4 NSE Option Chain | Options tradin",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 162,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "NSE | NSEI | y Market is Closed | REGULATIOI | 口 | Thissection | Thissection | is for Call | 278 | is for Put | Options(CE | Qptions(PE) | QUICK LINKS< | FOR INVESTORS | FOR CORPORATES | FOR MEMBERS | Image 10.6 - NSE India Option Chain | NSE India provides all these options chain details for all indices and stocks | listed in India. | The left side lists all the details for Call options (CE), and on the right side, | it lists the exact same information for Put options (PE). The highlighted | Tool #5Ninja Trader | Ninja Trader is a powerful trading platform for intraday traders. It has many | charting, analysis, and backtesting tools, which offer immense help for day | traders. | It provides an efficient backtesting engine that allows day traders to | evaluate the outcome of their trading strategies. A wide range of | educational materials is also available if a trader is unfamiliar with",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 163,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "BANKNIFTY_1(15Min)10-Mar-21 | K | Ninja Trader | Chart | 00.00 | Image 10.7 - Ninja Trader Tool | Ninja Trader is a free software available for download. Anyone can | download and install it on one's system. The only additional requirement is | that a trader needs static or local data to use the charting platform (helpful | for strategy development or backtesting). Otherwise, he can also subscribe | to data feeds to get the live chart. | One small tip is to always use NSE-approved data vendors (for Indian | markets), if you take a live data feed to take trades in the live market, | because the accuracy of the data is the most crucial aspect in intraday | trading. | Tool #6Amibroker | Amibroker is a very well-known software in the trading community which | is extensively used for backtesting, fine-tuning trading strategies, and algo | execution. | This software tool comes with inbuilt use",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 164,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "enable traders to perform backtesting with optimization features, which is | the missing element in other software. | Image 10.8-Amibroker Tool | Amibroker is not entirely free for traders. Anyone can backtest the trading | strategies with local data, but we need to buy the license if we want to use | some unique features of Amibroker. Besides, for live trading through | Amibroker, we need to opt for live intraday data feeds from the exchange | recognized vendors.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1195,18 +1254,18 @@
    "p": 166,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "I | f | want | to | read | more | articles, | you | then | visit | https://www.profiletraders.in/blog",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 167,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "INTRADAY TRADING COURSE | IntradayTradingis themost debated andmisunderstoodtopicin | the trading community. | Manypeopleclaim intraday tradingdoesn'twork. | Let us say you have got an opportunity to drive a Formula-1 car. | What do you say? | 'Formula-1 car does not work!'or | I donot know how to drive aFormula-1 car.' | Ifyou aresensible,you pickthesecond statement.Isn't it? | The same explanation goes with intraday trading. | There is no point in debating whether intraday trading is profitable | ornot.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1216,9 +1275,9 @@
    "p": 169,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "TRADE LIKE CRAZY | Any trading system shows promising results in some market | conditions.But to become a profitable intraday trader, one has to | pick the right day trading system that worksin all the market | conditions. | TRADE | LIKE | CRAZY | 10 DAY TRADING SYSTEMS | BACKTESTING RESULTS FOR 10 YEARS | Register | Trade Like Crazy is a course that provides 10ProfitableIntraday | Trading Systems along with code and backtesting results, which | arebacktestedagainst10-yearsofBankniftyHistoricalData. | COURSEHIGHLIGHT | 10MoneyMakingIntradayTradingSystems | ABriefIntroductionofthelogicofthesystems | AmibrokerAFLofallthesystems",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

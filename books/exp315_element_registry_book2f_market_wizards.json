@@ -7,7 +7,7 @@
   "total_pages": 230,
   "fig_pages": 230,
   "structures": 19,
-  "ocr_covered": 34
+  "ocr_covered": 100
  },
  "pages": [
   {
@@ -460,27 +460,32 @@
    "p": 35,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 7 Summary : The Worst of | Times, the Best of Times | Chapter Seven: When Everything Is Going Wrong | Dealing With Struggles in Trading | Good trading should feel effortless, but prolonged periods of | struggle can challenge even the best traders. During these | times of deepening drawdown, it's important to adopt | strategies for coping with losses, as highlighted by various | Market Wizards. | Recommendations for Coping With Losses | 1. | Reduce Trading Size | - Paul Tudor Jones advises decreasing position sizes during | poor trading periods to minimize losses. | - Ed Seykota emphasizes reducing risks during equity | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 36,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "drawdowns, allowing traders to approach safer financial | ground gently. | - Marty Schwartz suggests significantly cutting trading size | after devastating losses, focusing on small gains to regain | confidence. | - Randy McKay believes in continually reducing position | sizes during losing streaks, using extreme variations as a key | element of his success. | 2. | Stop Trading | - Michael Marcus states that losing can lead to a negative | psychological spiral, and stopping trading can help break this | cycle. | - Richard Dennis encourages traders to take a break when | experiencing heavy losses, as it can prevent poor judgment | from affecting trading decisions. | - It's advised to liquidate positions or protect them with | stops and resume trading gradually after a break. | Recognizing Losing Streaks | Traders often remain unaware of the extent of their losses | until it's too late. Re",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 37,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "persistent losing periods early, allowing corrective actions to | be taken promptly. | Handling Winning Streaks | Conversely, periods of consistent success can lead to | complacency. Marty Schwartz reduces his trading size after | profits because his worst losses have often followed his best | performances. The takeaway is that complacency during | winning streaks can lead to significant losses, hence caution | is essential during these times. | Listen | MoreBook Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -498,36 +503,41 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Critical Thinking | Key Point:Perception of Trading Difficulties | Critical Interpretation:The chapter emphasizes the | notion that struggle is a common aspect of trading, but | the author's perspective that it should feel effortless can | be debated. It suggests a simplistic view of trading | success that might overlook the complex interplay of | market conditions and psychological factors involved. | While strategies like reducing position sizes and taking | breaks are practical approaches, they don't guarantee | success for every trader. Sources like \"The Disciplined | Trader\" by Mark Douglas highlight the importance of a | trader's mindset, suggesting that emotional resilience | and adaptability are key, indicating that the author's | viewpoint might simplify a more intricate reality.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 39,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 8 Summary : Risk Management | Chapter Eight: Risk Management | Focus on Protection | Paul Tudor Jones emphasizes that traders should prioritize | protecting their capital over merely seeking profits. | Successful traders understand that effective money | management outweighs having a superior trading | methodology. | Understanding Risk Control | Marty Schwartz advocates knowing one's \"uncle point\"—the | level at which a trader will surrender to the market's | movements due to unbearable pain. Bruce Kovner illustrates | the importance of determining exit points before entering | trades to maintain objectivity and discipline. | Effective StopPlacement | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 40,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Colm O'Shea points out that many traders improperly place | stops based on emotional pain rather than solid risk | management principles, leading to unnecessary losses. He | suggests determining the point of being wrong first, then | assessing the risk and position size. | Using Options as an Alternative | Options can serve as an alternative to stops, providing risk | management at a fixed cost while allowing for potential gains | even after a stock's price fluctuates. Traders should evaluate | which method——stops or options—works best for their | strategy. | Portfolio-Level Risk Management | BlueCrest's success lies in its rigorous risk management | tactics, allowing limited losses while enabling managers to | take calculated risks as they grow their profits. The clear | rules set up a balance between capital preservation and profit | opportunities. | Quick Exits and Taking Losses | Lis",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 41,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Traders need to exit trades quickly when they are wrong. | Steve Cohen encourages partial liquidation to minimize | damages while maintaining the potential for profit. Michael | Marcus advocates getting out of positions when confused to | regain clarity. | Consequences of LargeLosses | Large losses can impair a trader's mindset, leading to missed | opportunities. Keeping losses in check is essential to remain | mentally agile and ready for the next profitable trade. | Simplifying Money Management | Larry Hite's fundamental rule of not risking more than 1 | percent of total equity on any trade encapsulates effective | Ss | traders from severe losses and ensures longevity in trading. | Discipline Over Complexity | The essence of effective risk management is not in complex | strategies but rather in disciplined adherence to simple rules. | A strict loss limit per trade enables traders to su",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -545,54 +555,57 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Critical Thinking | Key Point:Prioritizing Capital Protection Over | Profit Seeking | Critical Interpretation:One key point from Chapter Eight | emphasizes that traders must prioritize protecting their | capital rather than solely focusing on profit | maximization. This perspective, championed by Paul | Tudor Jones, suggests that effective risk management | strategies are the foundation of sustainable trading | success. However, this view is not universally accepted, | as some traders believe that calculated risks are crucial | for substantial profits. Critics argue that an excessive | focus on capital preservation can inhibit growth and | innovation in trading strategies. Various trading | literature, including Nassim Nicholas Taleb's works on | risk and uncertainty, supports ideologies that advocate | for embracing calculated risk over conservative | practices. Thus, while capital prot",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 43,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 9 Summary : Discipline | Chapter Nine: Discipline | Introduction to Discipline in Trading | Discipline is a recurring theme among successful traders, | often cited as a key differentiator from less successful | counterparts. Instead of simply repeating the rule, the | narrative of Randy McKay offers a compelling illustration of | how crucial discipline is in trading. | Randy McKay's Early Career | - Flunked out of college in 1968 and was drafted into the | Marines. | - Returned in 1970 and began working at the Chicago | Mercantile Exchange (CME) as a runner. | - Became a trader when the CME introduced currency | futures, finding immediate success and honing his skills. | A Lesson in Discipline: The Carter Dollar Rescue | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 44,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Plan | - In November 1978, McKay was long on British pound | futures when a critical announcement caused the market to | lock limit down. | - He quickly liquidated his long position on the interbank | market, acknowledging the psychological toll of holding a | position in a catastrophic scenario. | - McKay emphasized that emotional objectivity is lost when | one holds losing positions, reinforcing his disciplined | approach that prioritizes immediate action. | McKay's Significant Loss and Its Aftermath | - Despite the loss of $1.5 million, McKay maintained a | disciplined mindset, noting that once out of the position, | anxiety dissipates and allows better focus on future trading. | Install Bookey App to Unlock Full Text and | Audio | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 45,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "sienge | Scan toDownload | Read,share,Empower | Finish Your Reading Challenge,Donate Booksto African Children. | The Concept | BOOKS | FOR | AFRICA | Thisbookdonation activity isrollingout togetherwith BooksFor Africa. | We release thisprojectbecause we share the same belief asBFA:For many | children inAfrica,thegiftof bookstruly isa giftof hope. | The Rule | Earn 100 points | Redeemabook | DonatetoAfrica | Your learningnotonlybringsknowledgebutalso allowsyou to earn pointsfor | charitablecauses!Forevery100pointsyouearn,abookwillbedonatedtoAfrica. | Free Trial with Bookey",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 46,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 1o Summary : Independence | Chapter Ten:Independence | Importance of Independence in Trading | Successful traders exhibit a high level of independence. | Michael Marcus emphasizes the necessity of following one's | own style, stating that while it comes with both advantages | and disadvantages, trying to adopt someone else's approach | often leads to unfavorable outcomes. | A Personal Experience | Listening to the opinions of others in trading can be | detrimental. The author shares a personal anecdote | illustrating this point. After writing \"Market Wizards,\" a | successful trader frequently sought his technical analysis | despite being more experienced. During one conversation, | the author expressed a bearish view on the Japanese yen, but | the trader disagreed, citing multiple reasons for a bullish | outlook. | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 47,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "TheDecision to Liquidate | Due to a lack of market monitoring time and a recent poor | trading streak, the author decided to liquidate his position in | the yen, influenced by the trader's opinion rather than | sticking to his analysis. This choice was ultimately a | rationalization, as a protective stop could have sufficed. | Consequences of External Opinions | Upon returning from a trip, the yen had dropped | significantly, while the trader, initially bullish, had changed | his position to short after the market's movement. This | outcome underscores the risks of relying on others’ opinions; | S n s  e u  s   | Conclusion | The chapter concludes with a powerful reminder from | Marcus: traders must trust their judgment and follow their | own insights to succeed in the markets. Listening to others, | regardless of their expertise, can impede personal trading | success. | Listen | More Bo",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -610,27 +623,28 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "inspiration | Key Point:Cultivating Independence in | Decision-Making | Life inspiration:In life, just as in trading, embracing | your independence is key to forging your unique path. | Imagine a time when you felt compelled to seek others' | opinions before making a choice—-whether it was a | major career move, a relationship decision, or even a | personal project. This chapter reminds you that while | advice can be valuable, the most successful outcomes | often emerge from your instincts. By trusting your | judgment and maintaining your unique perspective, you | tap into a deeper reservoir of confidence and creativity. | Just as Michael Marcus warns against the pitfalls of | following others blindly, you too can thrive when you | stand by your convictions, ensure that your voice is the | one leading your choices, and ultimately craft a life | distinctly your own.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 49,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 11 Summary : Confidence | Chapter Eleven: Confidence | Investmentin OwnFunds | Paul Tudor Jones reveals that he invests 85% of his net worth | in his own funds, viewing it as the safest investment. His | confidence in money management is echoed by Monroe | Trout, who invests 95%, and Gil Blake, who went beyond | 100% by taking out second mortgages to boost his trading | capital. For these traders, this approach reflects confidence | rather than high risk. | Confidence as Key Trait | The traders' willingness to invest significant portions of their | net worth in their own strategies demonstrates their strong | belief in their ability to manage money. This high level of | confidence is a consistent characteristic among successful | traders interviewed. | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 50,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Confidence and Success | A crucial question arises: Are traders successful because they | are confident, or are they confident due to their success? | While it's challenging to determine the cause-and-effect | relationship, it appears that both statements hold true. Their | achievements boost their confidence, which, in turn, | contributes to further success. | Self-Assessment of Confidence | A trader's potential for success can often be gauged by their | self-confidence. It's vital for individuals to assess their level | of assurance in their trading capabilities. A lack of absolute | confidence signals the need for caution in risk-taking, | especially if one finds themselves frequently seeking advice | from others. | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -648,90 +662,92 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "inspiration | Key Point:Confidence breeds success, and success | breeds confidence. | Life inspiration:As you navigate the uncertainties of | life, remember that believing in your own abilities is a | powerful catalyst for achievement. Just as traders like | Paul Tudor Jones invest a significant portion of their | wealth in their own strategies, you too can foster an | unwavering belief in your capabilities. Embrace the idea | that your confidencerooted in self-assessment and | understanding—can propel you toward your goals. The | more you invest in yourself, whether through learning, | taking calculated risks, or stepping outside your comfort | zone, the more you will ignite your potential for | success. This symbiotic relationship between confidence | and achievement can transform not just your | professional endeavors but also enrich your personal | growth and fulfillment.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 52,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 12 Summary : Losing Is Part of | the Game | Chapter 12: The Link between Confidence and | Taking Losses | Losing Is Part of the Game | The concept of losing in trading is inherent to the process, as | exemplified by trader Linda Raschke. After transitioning | from floor trading due to an injury, Raschke reiterated her | confidence in her trading methodology, stating that losses do | not deter her since she believes she will recoup them in the | long run. This mindset reflects a deeper understanding that | losses are part of a larger success strategy. | The Rationalization of a Losing Trader | Marty Schwartz illustrates the psychological shift needed to | become a successful trader. He emphasizes that many traders | rationalize their losing positions by aiming to \"get out even\" | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 53,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "to protect their egos. Acknowledging that losses are | acceptable is crucial for professional traders, who recognize | that enduring losses is essential for eventual gains. | The Four Types of Trades | Traders often categorize trades simply as winning or losing. | However, there are actually four categories: | - Winning trades | - Losing trades | - Good trades | - Bad trades | A good trade follows a disciplined process that promises | long-term profitability, while a bad trade may yield gains | under random circumstances. The distinction lies in the | adherence to a trading strategy focused on probabilities, | rather than immediate outcomes. | Install Bookey App to Unlock Full Text and | Audio | Listen | MoreBookSummary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 54,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "17:27 | FreePicks | ATOMIC HABITS | Chapter1of5 | X | Overview | Today's Bookey | Hi,welcome to Bookey.Today we | unlock thebook Atomic Habits:An Easy | MATYOUDe | &Proven Way to Build Good Habits& | Break Bad Ones. | 12 | /100> | Imaiyouiingnane | AtomicHabits | from Los Angeles to NewYorkCiry.Due | Foustepstobuldgdhbitsnbk | toamysterious andundetectable | badones | turbulence.youraireraft'snoseshifts | JamouClear | more than7fet3.5degreesto the | NeverG | rYou | GetPoints | 36mn3keyig | Finished | southfivousflyingfore | Finisha Bookeytoday | you know it.the plane is landing. | fundsforBlackstonesfi | Anticancer | Description | asnunun | 0-2 | themporancofpist | Whydo somanyofus fltoloseweight?Whycant | wegoto ederlyandwakeupealy?lsitbecause | succestulyraised$850m | Achieve today's dally goal | falackofdeinio?NottalThethingis | wearedongingwyMeiclys | because w haventbultaneffective ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 55,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 13 Summary : Patience | Chapter Thirteen:Patience | Overview of Trading Mistakes | Tom Baldwin emphasizes that average traders often trade | excessively due to impatience, missing selective trading | opportunities. | Lessons from Reminiscences of a Stock Operator | Edwin Lefevre's classic trading book illustrates the | detrimental mindset of frequent trading, highlighting that | many professionals suffer losses due to a compulsion to act | daily. | TheImportance ofPatience | Michael Marcus learned from Ed Seykota that patience is key | in trading, as evidenced by Seykota's long-term short | position on silver amidst bullish sentiment. | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 56,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Resisting the Urge to Trade | Jim Rogers advises to only trade when strong convictions | arise, advocating for a patient approach to identify clear | opportunities. | AvoidingPoor Trade Decisions | Joel Greenblatt echoes this advice, suggesting traders skip | uncertain opportunities and wait for favorable conditions, | referencing Warren Buffett's principle of avoiding | unnecessary trades. | The Concept of \"Doing Nothing' | Successful trading involves waiting for optimal moments to | act, emphasizing that the right trades not taken are as crucial | to success as those executed. | Discipline Over Frequent Trading | Kevin Daly's successful strategy during flat markets is | attributed to his discipline in avoiding large losses by staying | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 57,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "in cash when conditions were unfavorable. | PatienceinExecution | Mark Weinstein illustrates that waiting for the perfect | moment to enter a trade mirrors the instinct of a predator in | nature, reinforcing that strategic pauses can lead to success. | The Addictive Nature of Trading | William Eckhardt explains the psychological addiction to | trading, emphasizing the need for discipline to avoid | impulsive actions driven by a desire for frequent trading. | Strategic Trade Management | Patience is also essential in managing exits from trades. | Eckhardt argues against the notion of \"taking profits,” which | can lead traders to prematurely close promising positions, | jeopardizing overall gains. | Conclusion | In conclusion, patience is an indispensable trait for traders, | crucial for both entering and exiting trades effectively. | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 58,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 14 Summary : No Loyalty | Chapter Fourteen: No Loyalty | Loyalty in Trading | Loyalty is valued in personal relationships but detrimental | for traders. A successful trader must be flexible and willing | to change opinions based on market conditions, as | emphasized by Michael Marcus's adaptability. | Market Signals of Error | Colm O'Shea illustrates this by recognizing a shift in market | signals in April 2009, which led him to abandon his | pessimistic outlook and achieve profits instead of losses | during a market rally. | Flexibility as a Key Trait | George Soros exemplifies the ideal of emotional detachment | in trading, quickly cutting losses without attachment to past | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 59,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "positions. Paul Tudor Jones demonstrates similar flexibility | by reversing his bearish stance on the S&P 500 when market | conditions changed. | Quick Reaction to Losses | Michael Platt showcases the importance of immediate action | following unexpected losses. Upon facing a significant | monetary loss due to unforeseen ECB rate hikes, he promptly | instructed to liquidate his position. | The Greatest Trading Blunder | Stanley Druckenmiller's experience during the October 1987 | crash highlights the necessity of reassessment. After initially | going long, he quickly reversed his stance on the following | trading day when he recognized his error, illustrating extreme | flexibility and absence of loyalty to his positions. | Transforming Trade Ideas | Jamie Mai's process emphasizes the importance of thorough | research before executing trades. Although he initially | considered going long ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 60,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "oversupply and ended up taking a short position, showcasing | the adaptability required in trading. | Caution Against Public Predictions | Traders should refrain from announcing market predictions, | as it may hinder objective evaluation of subsequent market | movements. Both Paul Tudor Jones and Ed Seykota | emphasize the risk of bias when aligned with previous | statements, illustrating the need for detachment to succeed. | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -749,171 +765,180 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Section | Summary | The Importance of | Edward Thorp showcases the importance of bet size in trading, achieving a 19.1% and 21% | Bet Size | annualized return in his funds. His strategy involves betting more on high-probability trades to | improveperformance. | The Dangers of | Traders like Paul Tudor Jones and Bruce Kovner have faced losses due to excessive position sizes, | Trading Size | emphasizing the need to protect capital and avoid fear-driven decisions. | The Need for | Discipline in managing position sizes is crucial. Traders should operate within their emotional | Discipline | capacity to avoid impulsive reactions to market fluctuations. | When Larger Trades | Larger trades are justifiable only when there is strong conviction. Stanley Druckenmiller's lessons | Are Justified | from George Soros highlight the importance of maximizing profits in favorable conditions. | AdjustingP",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 62,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "volatility. Thorp's unconventional methods of betting more | on high-probability trades, akin to blackjack strategies, | highlight that varying position sizes can enhance trading | performance. | The Dangers of Trading Size | Both Paul Tudor Jones and Bruce Kovner faced significant | losses due to excessive position sizes. Jones's disastrous | cotton trade underscored the risks of overexposure, leading | him to shift his focus towards capital preservation. Similarly, | Kovner noted that novice traders often trade too large, | advising them to significantly reduce their position sizes to | minimize risk. The psychological impact of large bets can | lead to fear-driven decisions, which often result in missed | opportunities. | The Need for Discipline | Install Bookey App to Unlock Full Text and | Audio | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 63,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Ad | BOUN | HEIF | Don Quixote | HISTORY | WORK RULES | JERUSALEM | ScantoDownload | VIVR | Try Bookey App to read 1oo0+ | summary of world best books | Unlock 1000+Titles,80+Topics | Newtitlesadded everyweek | Brand | Leadership&Collaboration | TimeManagement | Relationship&Communication | 只 | hessStrategy | ? | Creativity | Public | Money&Investing | KnowYourself | Positive | Entrepreneurship | ? | WorldHistory | CQParent-ChildCommunication | Self-care | Mind&Spi | Insights ofworld best books | THINKING, | THE 48 LAWS OF POWER | ramo | ATOMIC HABITS | THEHABITSOF | HOWTOTALK | FASTANDSLOW | Masteringtheartof power, | Don | neyinto | havethe strengthtoconfront | habits andbreak hnd one | HIGHLY | TO ANYONE | Howwemakedecisions | complicated situations | Satireof | EFFECTTVE | Unlocking the Secrets of | Chiva | Effective Communication | PEOPLE | Max | Free Trial with Bookey",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 64,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 16 Summary : Doing the | Uncomfortable Thing | Chapter 16: The Outperforming Monkey | The Outperforming Monkey Concept | William Eckhardt posits that humans, in seeking comfort, | often make trading decisions that perform worse than | random. Contrary to the saying that a blindfolded monkey | could match expert stock selection, Eckhardt argues that a | monkey would outperform human traders. | The Psychological Biases in Trading | Eckhardt attributes poor trading decisions to emotional | satisfaction, emphasizing that “what feels good is often the | wrong thing to do.\" For example, buying stocks at a low | price feels rewarding, but often leads to losses. Cashing small | profits immediately and holding onto losing trades also | illustrates how comfort-seeking affects decision-making | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 65,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "negatively. | Empirical Evidence of Misguided Choices | Eckhardt recounts an instance where a participant in a price | prediction contest simply used current prices and ranked high | among competitors. Most human choices based on comfort | lead to performance well below random selection. | The Inadvertent Experiment of Stock Selection | Joel Greenblatt's “Magic Formula\" facilitated a comparison | between self-managed and managed portfolios. Research | showed managed portfolios significantly outperformed | self-managed ones, emphasizing how human biases hinder | performance by avoiding uncomfortable choices. | Behavioral Economics: The Impact on Trading | Eckhardt aligns his observations with behavioral economics, | illustrating that people often make irrational decisions | influenced by risk aversion and the desire to avoid losses. | This tendency explains why traders frequently let loss",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 66,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Emotional Influences on Systematic Trading | Even systematic (computerized) trading is not exempt from | emotional decision-making. Traders often optimize rules | based on past performance, leading to an illusion of comfort | and higher risks of future underperformance. | Conclusion | Most traders falter not solely due to lack of skill but also | from the propensity to make comfort-driven decisions, | resulting in outcomes that often outperform random choices. | Recognizing and resisting this bias is crucial for improving | trading decisions. | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 67,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 17 Summary : Emotions and | Trading | Chapter Seventeen: Emotions and Trading | Free Solo Climbing Analogy | Free solo climbing, exemplified by Alex Honnold, showcases | how successful endeavors require calm and control rather | than adrenaline. Honnold's approach parallels expert traders, | debunking the myth that trading must be excitement-driven. | Trading for Victory, Not Excitement | Larry Hite emphasizes the importance of trading with a focus | on winning rather than seeking thrills. Emotional detachment | is necessary for successful trading, as exemplified by a client | of Charles Faulkner, who initially succeeded when detached | but failed when seeking excitement. | The Dangers of Emotional Trading | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 68,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Stanley Druckenmiller's experience illustrates how | desperation can lead to disastrous decisions, as he lost | everything by making a highly leveraged trade without | proper planning. An emotional mindset can prevent rational | decision-making, often resulting in loss. | Risks of Impulsive Trading | Many experienced traders, including Bruce Kovner, reflect | on the dangers of impulsive trades. Kovner's decision to | cover a short position based on emotional impulses led to | significant losses, highlighting the need for maintaining | rationality. | Distinction Between Intuition and Impulse | It's crucial to differentiate intuition, which is based on | subconscious experience and historical patterns, from | impulsiveness, which typically leads to poor | decision-making. Emotional influences can cloud judgment, | making it vital for traders to recognize the difference | between desires an",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 69,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Emotional Constraints in Decision-Making | Traders often struggle with emotional biases that distort their | analysis, leading to poor recognition of market signals. | Awareness of these biases can help in leveraging intuition | effectively, while emotional blindness may hinder trading | success. | Listen | MoreBookSummary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 70,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 18 Summary : Dynamic versus | Static Trading | Chapter Eighteen: The Need to Adapt | Dynamic versus Static Trading | Successful trading requires continuous adaptation of | strategies and methodologies, as market conditions change | over time. Colm O'Shea emphasizes the importance of | adapting rather than rigidly adhering to rules, as outdated | rules may hinder traders who fail to recognize evolving | market dynamics. | The Example of Edward Thorp | Edward Thorp serves as an exemplary figure in adaptive | trading. As a pioneer of statistical arbitrage, Thorp | continually adjusted his strategies, such as moving from a | basic risk-controlled approach to more complex models that | neutralize market and sector risks. His ability to evolve his | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 71,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "initial methods became ineffective. | Scaling versus Single-Price Entry and Exit | Traders are encouraged to scale into and out of positions | instead of committing to a single entry or exit point. This | approach mitigates risk, allowing for partial involvement in a | trade while reducing the likelihood of significant losses if the | market moves unfavorably. Bill Lipschutz highlights how | scaling-out orders have enabled him to hold onto profitable | trades longer. | Avoiding All-or-Nothing Decisions | Trading should be viewed as a dynamic process. Jimmy | Balodimas exemplifies this by actively managing his | positions. even when on the wrong side of the market. His | Install Bookey App to Unlock Full Text and | Audio | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 72,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "'Ad | Chapter1ot5 | Preface | Siceacilbey | ScantoDownload | foreFw | Eurpea noblewomenmakrupand kings | and cardialsrobesThepopularityofred | wase | notheonyontrythatmobledstate | poertoprotethrsecrercolors | FIPTH | Thetnabriheded | Quiz | DISCIPLINE | ereddedesthatcaneadenn | olthaslngbefethei | pintboutwredsthisedome | from? | AerthpniCnquisdetheft | nelSu | cochneliepaasitelingon | Quotes | Chapter1of5:Overview | cactuses | US Mathew | Theyusedmchne similarvam | 三 | ® | Mind Map | UKBrian | UKEmma | 1.5x | Why Bookey is must have App | forBook Lovers | 30min Content | The deeperandclearerinterpretationweprovide,thebetter | grasp of each titleyou have. | TextandAudioformat | Absorbknowledgeeveninfragmentedtime. | Quiz | Checkwhetheryouhavemastered whatyoujustlearned. | 品 | Andmore | Multipleoices&fonts,MindMap,Quotes,IdeaClips... | Free Trial with Bookey",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 73,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 19 Summary : Market Response | Chapter Nineteen: Market Response | Key Concept of Market Response | - Market reactions can provide more insight than the news | itself. | - Marty Schwartz emphasizes that a market decline after | good news signals weakness, while a rise after bad news | indicates health. | Gold Market Example | - Randy McKay illustrates this with the gold market during | the Gulf War in 1991. Gold initially rose but then fell, | suggesting a bearish tone. | Stock Market Insights | - McKay became bullish on stocks despite negative | economic news, noting that the market's rise without good | Listen | MoreBookSummary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 74,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "news was a key indicator. | Ray Dalio's Surprises | - Dalio recounts two instances where he misjudged market | reactions to crises, learning that central bank interventions | often overwhelm negative news. | Counterintuitive Market Behavior | - Investors often misunderstand market movements due to | events being anticipated and already priced in. Negative | events can lead to positive market actions if they provoke | supportive central bank measures. | Reading Market Tone | - Michael Marcus stresses the importance of assessing how | many investors are left to act on a particular piece of | information, indicating whether the market has already | priced it in. | Trade Example: Soybeans | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 75,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "- Marcus recounts a bullish soybean report that failed to | maintain upward momentum, indicating a market top. | Druckenmiller's QuickExit | - Stanley Druckenmiller discusses his sudden decision to sell | his long deutsche mark position when market reactions failed | to align with expectations. | ResilientMarketBehavior | - Michael Platt describes his experience with a trade that | continued to perform despite negative news, leading him to | increase his position significantly. | Market Strength During Crises | - Scott Ramsey draws parallels between market reactions and | a submerged volleyball, indicating how markets rebound | from crises. | Relative Strength as a Trading Indicator | - Ramsey and Marcus both advocate for buying strong | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 76,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "markets and selling weak ones, particularly during significant | market events. | Correlation Insights | - Ramsey notes that the breakdown in correlations between | commodities and equities can signal market vulnerability, as | seen in September 2011. | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 77,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 20 Summary : The Value of | Mistakes | Chapter 20: The Value of Mistakes | Introduction to Mistakes in Improvement | Ray Dalio emphasizes the importance of learning from | mistakes as a crucial element of progress and improvement. | He often highlights the beauty of mistakes, viewing them as | opportunities for discovery and enhanced effectiveness. | Dalio's Management Philosophy | Dalio has documented his approach in \"Principles,\" which | includes 277 management rules stressing that: | - Mistakes are beneficial if they lead to learning. | - A culture should be cultivated where failure is acceptable, | as long as mistakes are analyzed and learned from. | - Acknowledgment of mistakes and flaws in oneself and | others is important for improvement. | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 78,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "- Embracing the potential to be wrong is essential for | learning. | Contrasting Mindsets in Trading and Other Careers | Marty Schwartz points out that unlike many professions | where mistakes are often hidden, traders confront mistakes | directly due to the transparency of trading results. | Analyzing Trades for Improvement | Steve Clark advises traders to rigorously analyze their profit | and loss (P&L) to identify successful strategies. He | advocates doing more of what works and less of what | doesn't, a straightforward but often overlooked principle. | The Importance of a Trader's Log | Several Market Wizards attest that maintaining a trading log | is vital for success. | - Ray Dalio developed a practice of documenting trade | reasons and comparing outcomes to expectations. | - Randy McKay noted that analyzing trades led to early | success, stressing the need to understand winning a",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 79,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "trades thoroughly. | Conclusion | Each trading mistake is an opportunity for refinement. | Keeping a record of mistakes and lessons learned can prevent | repetition, serving as a foundation for success. | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -931,9 +956,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Critical Thinking | Key Point:Learning from Mistakes in Trading | Critical Interpretation:The emphasis on mistakes as | critical learning opportunities in trading, particularly by | Ray Dalio, encourages a mindset where errors are | considered valuable. This perspective challenges | traditional views where mistakes are stigmatized and | suggests that acknowledging and analyzing failures can | lead to long-term improvement. However, readers | should consider that while this approach works for | some, it may not universally apply across different | professions or individual temperament. Dunning-Kruger | effect studies indicate that people may not accurately | assess their capabilities (Kruger & Dunning, 1999), and | this may lead to excessive pride in one's learning | process, complicating the acceptance of mistakes.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -951,180 +976,190 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "inspiration | Key Point:Embrace Mistakes as Learning | Opportunities | Life inspiration:Imagine standing at the crossroads of | your personal and professional life, where each choice | leads you towards your goals. In this moment, Ray | Dalio's insight illuminates your path—mistakes are not | navigate through challenges, rather than fearing the | missteps you take, envision each error as a stepping | stone towards mastery and self-improvement. By | embracing the notion that mistakes are valuable lessons, | you cultivate resilience, encourage a growth mindset, | and foster an environment where creativity can flourish. | In acknowledging your flaws, you not only pave the | way for your own development but also inspire others to | learn from their experiences. As you embrace the beauty | of mistakes, you step into a transformative journey, | where every failure fuels your passion, refines y",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 82,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 21 Summary : Implementation | versus Idea | Chapter Twenty-One: A Post-Bubble Trade | Implementation versus Idea | - The implementation of a trade can significantly outweigh | the original idea behind it. | - Colm O'Shea identified the NASDAQ run in 1999-2000 as | a bubble. Following the market crash in March 2000, he | anticipated a significant decline in equities but opted against | shorting stocks. | - O'Shea believed that bear market rallies would complicate | shorting equities, while betting on a slow economy would | lead to reduced interest rates. | - Instead of a short position, he went long on bonds, which | resulted in a smoother profit trajectory despite the erratic | stock declines. | The Outcome | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 83,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "- O'Shea's long bond strategy proved successful, as he was | able to avoid being stopped out during market volatility. | - The NASDAQ experienced a major price drop following | the March peak, but O'Shea's bond position benefited from a | consistent uptrend. | A Better Option | - Options can offer superior risk/reward profiles compared to | direct stock positions. | - Joel Greenblatt's investment in Wells Fargo serves as an | example. He assessed the stock under severe market pressure | due to its commercial real estate exposure. | - Greenblatt viewed it as a binary scenario: losing all | investment if Wells Fargo failed, or doubling if the bank | survived. | Install Bookey App to Unlock Full Text and | Audio | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 84,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Ad | App Store | ScantoDownload | Editors'Choice | ★★★★★ | 22k 5 star review | Positivefeedback | Sara Scholz | Fantastic!!! | Masood El Toure | Fi | ★食食食食 | tesaftereachbooksummary | I'mamazedbythevarietyofbooksandlanguages | Ab | erstandingbutalsomakethe | Bookey supports.It'snot just an app,it'sa gateway | bo | and engaging.Bookey has | toglobalknowledge.Plus,earning pointsforcharity | to | dingforme. | isa big plus! | m | Love it! | JoseBotin | Wonnie Tappkx | Time saver! | ★★★★★ | dinghabit | Bookeyoffersmetimetogothroughthe | Bookey ismygo-to app for | o'sdesign | importantpartsofabook.It alsogivesmeenough | summariesare concise,ins | lalgrowth | ideawhetherornotIshouldpurchasethewhole | curated.It'slikehaving ac | bookversion ornot!Itiseasytouse! | rightatmyfingertips! | Awesome app! | Beautiful App | Rahul Malviya | AlexWall | ★★★★贵 | I loveaudiobooksbutdon'talwayshavetime tolist",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 85,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 22 Summary : Off the Hook | Chapter 22: A Unique Observation | Key Trading Insights | In Chapter 22, Jack D. Schwager discusses critical trading | advice derived from interviews with successful traders, | emphasizing the importance of risk management and | discipline. Among the shared insights, unique observations | stand out, particularly Marty Schwartz's principle that when | a trader feels anxious about a position and is offered a chance | to exit at a better price than expected, it is often wiser to | remain in the position. | Marty Schwartz's Principle | Schwartz articulates: \"If you're ever very nervous about a | position overnight, and especially over a weekend, and | you're able to get out at a much better price than you thought | possible when the market trades, you're usually better off | staying with the position.\" | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 86,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Bill Lipschutz'sExperience | Bill Lipschutz illustrates this principle with a personal | account. In 1988, while trading a significant FX position, he | found himself in a precarious situation after a market | announcement favored the dollar against the deutsche mark. | Despite the odds, and after a stressful weekend, he decided to | hold onto his position when the market unexpectedly moved | in his favor, allowing him to cover at a much lower loss than | anticipated. | Personal TradingLesson | Schwager recounts his own experience in 2011 when he | faced a challenging market shift after a bearish | unemployment report. Remembering Schwartz's advice, he | chose not to liquidate a large portion of his short position at | market continued to decline further. | Conclusion | The chapter concludes with a reinforcement of Schwartz's | Listen | More Book Summary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 87,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "dictum: if the market lets you off the hook easily, do not exit | your position. This mindset helps traders recognize the | market dynamics and act in their best interest, especially | when external factors imply a trend reversal. | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 88,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 23 Summary : Love of the | Endeavor | Chapter 23 Summary: Love of the Endeavor | Introduction to Trading as a Game | The Market Wizards express their views on trading through | gamelike analogies, illustrating that for them, trading is not | just work or a means to wealth, but a pursuit they genuinely | enjoy. They see trading as a complex game that challenges | their intellect and skills. | Examples from Market Wizards | Bruce Kovner | describes market analysis as a multidimensional chess game, | highlighting the intellectual pleasure it provides. | Jim Rogers | Listen | MoreBookSummary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 89,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "views the markets as a constantly changing puzzle that can't | be easily pieced together. | David Ryan | likens trading to a treasure hunt, searching for big winners. | Steve Clark | sees trading as a fun video game, expressing that he would | do it for free. | Monroe Trout | enjoys trading so much that he states he would quit if it ever | stopped being fun. | Integration of Trading in Life | Bill Lipschutz exemplifies how trading is deeply integrated | into daily life, with monitors set up throughout his home. He | emphasizes that trading is immensely enjoyable and feels | more like playing a game than working. | Passion over Profit | Colm O'Shea asserts that love for trading is essential for | Listen | MoreBookSummary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 90,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "success, arguing that those motivated solely by money are | unlikely to excel. This sentiment aligns with the experiences | of successful individuals in various fields, suggesting that | passion is a key component of true achievement. | Conclusion | While love for trading may not guarantee success, a lack of | passion is likely to lead to failure. This chapter reinforces | that finding joy and challenge in trading is crucial for | sustained success. | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 91,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "sienge | Scan toDownload | Read,share,Empower | Finish Your Reading Challenge,Donate Booksto African Children. | The Concept | BOOKS | FOR | AFRICA | Thisbookdonation activity isrollingout togetherwith BooksFor Africa. | We release thisprojectbecause we share the same belief asBFA:For many | children inAfrica,thegiftof bookstruly isa giftof hope. | The Rule | Earn 100 points | Redeemabook | DonatetoAfrica | Your learningnotonlybringsknowledgebutalso allowsyou to earn pointsfor | charitablecauses!Forevery100pointsyouearn,abookwillbedonatedtoAfrica. | Free Trial with Bookey",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 92,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Best Quotes from Market Wizards by | Jack D. Schwager with Page Numbers | View on Bookey Website and Generate Beautiful Quote Images | Chapter 1| Quotes From Pages 10-25 | 1.I would look up and say, 'Am I really that stupid?' | And I seemed to hear a clear answer saying, 'No, | you are not stupid. You just have to keep at it.' So | I did. | 2.First, failure is not predictive. Even great traders often | encounter failure—and even repeated failuresearly in | their careers. | 3....persistence is instrumental to success. | 4.Were it not for their relentless persistence, many of the | MarketWizardswould never have discovered their | ultimate potential. | Chapter 2 | Quotes From Pages 26-37 | 1. The idea that trading success is tied to finding | some specific ideal approach is misguided. There is | no single correct methodology. | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 93,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "2.Generals always fight the last war; portfolio managers | always invest in the last bull market. | 3.1 haven't met a rich technician. | 4.Absolutely. I always laugh at people who say, *I've never | met a rich technician.' | 5.There is no single market secret to discover, no single | correct way to trade the markets. | 6.Market success is a matter of finding the methodology that | is right for you—-and it will be different for everyone. | Chapter 3|Quotes From Pages 38-53 | 1. Successful traders find a methodology that fits | their personality. | 2.Although I steadily earned good salaries, I was still almost | broke because I consistently lost money in the market. | 3.By living the philosophy that my winners are always in | front of me, it was not so painful to take a loss. If I make a | mistake, so what? | 4.If I try to teach you what I do, you will fail because you are | not me. | List",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 94,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "5....most people lose money using trading systems they | bought. | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 95,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "ScantoDownload | Download Bookey App to enjoy | 1 Million+ Quotes | Downloadonthe | 100o+ Book Summaries | AppStore | Free Trial Available! | GETITON | Google Play | 10:17 | 10:17 | 10:17 | Theme | Categories | Nature | All | 司 | Saved | 口 | Goals are good for | Bookey | Seeall | setting a direction, | Personal | Management | but systems are best | Development | &Business | Sky | for making progress. | Psychology | Fiction | -Atomic Habits | &Happiness | Classics | Personal Development | Seeall | Life | Success | Abstract | Relationship | Friendship | 品 | Categories | Psychology&Happiness | Seeall",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 96,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 4 | Quotes From Pages 54-61 | 1.Good money management can salvage a poor | system or methodology... | 2.You need to have an edge. | 3.Make sure you have the edge. Know what your edge is. | Have rigid risk control rules. | 4.Good money management alone isn't going to increase | your edge at all. | Chapter 5|Quotes From Pages 62-73 | 1.My attitude is that I always want to be better | prepared than someone I'm competing against. | The way I prepare myself is by doing my work | each night. | 2.But the fact is: The people who are really successful in | trading are tremendously hard workers. | 3.It is just a quirk of trading that you could be successful for | the short term without knowing anything, and that | possibility fools people. | Chapter 6 | Quotes From Pages 74-80 | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 97,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "1.The actual process of trading, however, should be | effortless. | 2.If trading is going well, it will seem effortless. | 3.The perfect trade is one that requires no effort. | Listen | MoreBookSummary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 98,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "ScantoDownload | Download Bookey App to enjoy | 1 Million+ Quotes | Downloadonthe | 100o+ Book Summaries | AppStore | Free Trial Available! | GETITON | Google Play | 10:17 | 10:17 | 10:17 | Theme | Categories | Nature | All | 司 | Saved | 口 | Goals are good for | Bookey | Seeall | setting a direction, | Personal | Management | but systems are best | Development | &Business | Sky | for making progress. | Psychology | Fiction | -Atomic Habits | &Happiness | Classics | Personal Development | Seeall | Life | Success | Abstract | Relationship | Friendship | 品 | Categories | Psychology&Happiness | Seeall",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 99,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 7| Quotes From Pages 81-89 | 1. When I am trading poorly, I keep reducing my | position size. That way, I will be trading my | smallest position size when my trading is worst.\"- | Paul Tudor Jones | 2.Keep reducing risks during equity drawdowns. That way | you will approach your safe money asymptotically and | have a gentle financial and emotional touchdown.\" - Ed | Seykota | 3.After a devastating loss, I always play very small and try to | get black ink, black ink . . . . And it works.\" - Marty | Schwartz | 4.When you are getting beat to death, get your head out of | the mixer.\" - Richard Dennis | 5.The best solution is not trying harder, but rather the exact | opposite: Stop trading. | 6.My biggest losses have always followed my largest | profits.\" - Marty Schwartz | 7.If the trend in your equity is down, that is a sign to cut back | Listen | MoreBookSummary | summary | ScantoD",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 100,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "and reevaluate.\" - Michael Marcus | Chapter 8 | Quotes From Pages 90-119 | 1. Don't focus on making money; focus on protecting | what you have. | 2.I know where I'm getting out before I get in. | 3.First, you need to decide where you are wrong. That | determines where the stop level should be. | 4.If the market is moving against you, and you don't know | why, take in half. | 5.When in doubt, get out and get a good night's sleep. | 6.Never risk more than 1 percent of total equity on any trade. | Chapter 9| Quotes From Pages 120-129 | 1. When I get hurt in the market, I get the hell out. It | doesn't matter at all where the market is trading. I | just get out... if you stick around when the market | is severely against you, sooner or later they're | going to carry you out. | 2.As long as you're in the position, there's tremendous | anxiety. Once you get out, you begin to forget about it. I",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
