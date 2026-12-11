@@ -6922,3 +6922,27 @@ Notable TORCH: aronson data-mining bias / out-of-sample doctrine; cartea optimal
 **State**: NO engine changes; baseline LOCKED (101t +6203.68 / 59.4% / -217.42, bakes 49 active 48). Ledger READ_COMPLETE_EXP314 added (kaufman_tsm6 full). STATE.json resume-point: exp315, next_action = baking go wait + pending items (key rotation, Kaggle parquet).
 
 **Verify**: read-only for engine; pagemaps/cells/audit/ledger/STATE/CHECKPOINT commits only.
+
+## [exp314] VISUAL SWEEP PHASE-2 COMPLETE — 17 figure-registries, 1,729 figure-contents captured (baking ab bhi DEFERRED)
+
+**Round**: user order — jo figures pending the wo pehle complete karo. analyze_image service is session me 403-blocked tha (test image par bhi) → Plan B fully local: embedded-image extraction + RapidOCR (in-chart text: titles/axes/legends/values) + caption registry + vector-drawing registry.
+
+**Result** (files: `books/exp314_visual_registry_<stem>.json`, 17 registries):
+
+| Book | Figure contents captured |
+|---|---|
+| carver_advanced_futures | 372 |
+| carver_smart_portfolios | 195 |
+| lopez_de_prado_afml | 183 |
+| pivot_boss | 156 |
+| clenow_following_trend | 155 |
+| learn_algotrading_python | 156 |
+| subtle_art_intraday | 116 |
+| candle_bible | 107 |
+| schofield_commodity | 133 |
+| tuckman_fixed_income | 118 vector fig-pages (charts vector; labels text-layer me) |
+| darvas, logical_trader, shreve, grinold&kahn, steenbarger, market_wizards, stock_market_wizard | 1:1 full-page scans — fulltext OCR me chart-labels pehle se captured |
+
+**Coverage verdict**: har book ka figure-inventory ab durable hai — embedded figures ka in-chart text OCR'd, captions mapped, vector-chart pages listed, scanned books ke labels fulltext me. Ye vision-level "chart dekhna" nahi hai (service blocked), par figure-content ka text-record ab har book ke liye repo me hai.
+
+**State**: NO engine changes; baseline LOCKED. Queue `exp313_visual_sweep_queue.json` phase2 block updated. Baking decision ab user ke paas — 10 candidates queued.
