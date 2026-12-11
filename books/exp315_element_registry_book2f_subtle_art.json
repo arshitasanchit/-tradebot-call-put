@@ -7,7 +7,7 @@
   "total_pages": 170,
   "fig_pages": 106,
   "structures": 5,
-  "ocr_covered": 29
+  "ocr_covered": 41
  },
  "pages": [
   {
@@ -374,54 +374,56 @@
    "p": 60,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "indicates the dominance of strong sellers. | Banknifty | 2pinbarsatPDH | 15-min chart | PDH | Price fell later! | 04-June-2021 | 03-June-2021 | Image 4.7 - Pin bar Pattern in Banknifty | Image 4.7 shows Banknifty 15-min chart of 3rd and 4th June 2021. | On 4th June, the second and fourth candles displayed pin bars at the | previous day high (PDH), and price action at PDH indicates there is a high | probability of PDH acting as resistance. Later price fell to the downside.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 61,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Nifty | 15-min chart | pinbar at IB High | 14850 | (6-Apr-2021) | 14800 | IB High | Pricefelllater! | 14750 | 14699.55 | 14650 | 14600 | IB Low | R | 14550 | Image 4.8 - Pin bar Pattern in Nifty | The above image shows a 15-min chart of Nifty on 6-April-2021. | The price displayed a pin bar exactly at the IB high and then corrected till | EOD. | ICICI Bank | 15-min chart | pinbaratprevious | swing high | PreviousSwingHigh | 21-Jan-2021",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 62,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Image 4.9 - Pin bar Pattern in ICICI Bank | Image 4.9 shows a 15-min chart of ICICI Bank for a one week period in Jan | 2021. | On 21st Jan, the price displayed a pin bar pattern at the previous swing high, | and later sellers took control till EOD. | I hope these three different examples are sufficient to understand the pin bar | pattern. | As I said earlier, try to locate this pattern with some historical intraday | charts. Then it will be easy to spot it in the live market. | This is the best pattern to identify price rejection at major resistance zones | (IBH, PDH, and Swing High). Again, this pattern doesn't give 100% | accuracy, so a strict stop loss above the pin bar is mandatory. | Engulfing Pattern | Engulfing is the most powerful candlestick pattern in all types of trading. It | resistance when it appears. | ENGULFINGPATTERN | BULLISHENGULFING | BEARISHENGULFING | High | High |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 63,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Image 4.10 - Engulfing Pattern | There are two types of Engulfing Patterns - 1) Bullish Engulfing and 2) | Bearish Engulfing. | Image 4.10 shows both bullish and bearish engulfing patterns. In bullish | engulfing, the first candle will be a small bearish candle and the second | candle is a big bullish candle that engulfs the first bearish candle. When | bullish engulfing patterns occur near a significant support zone, it indicates | probability of price going in the north direction. | Fri 28 | Banknifty | 15-min chart | PDH | PDL | Bullish Engulfing | atpreviousdaylow | Image 4.11 - Bullish Engulfing Pattern in Banknifty | The above image shows a 15-min Banknifty chart. On 31st May, the price | opened near PDL and displayed a bullish engulfing pattern at PDL. This is | a clear sign that price is taking the support and buyers are strong. Later, the | price rallied to the upside for the re",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 64,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "12 PM | Reliance | 15-min chart | Previous Swing High | Previous Day Low | 07-June | Bullish Engulfing | atcrucial support | (previousswinghigh+PDL) | uulll | .... | ... | .ullluul | Image 4.12 - Bullish Engulfing Pattern in Reliance | Image 4.12 shows one more example for Bullish Engulfing. On 7th June, the | price opened near PDL, which is also the earlier swing high. So, | automatically, importance of this level increases. | The price displayed a bullish engulfing at this level, which clearly shows | that price is taking the support and buyers are strong. Later, the price rallied | to the upside for the rest of the day. | Bearish Engulfing is also similar to bullish engulfing but in the reverse | order. In bearish engulfing, the first candle will be a small bullish candle | and the second candle is a big bearish candle that engulfs the first bullish | candle. When bearish engulfing pa",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 65,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "ACC | Bearish Engulfing | 15-minchart | atcrucialresistance | (previous swinghigh+PDH) | PreviousSwing High | PDH | Image 4.13 - Bearish Engulfing Pattern in ACC | The above image shows an example of a bearish engulfing pattern in the | ACC chart. The previous day high (PDH) is also aligned with the previous | swing high, and hence it is very crucial for bulls to break this price level. | But the price displayed a big bearish engulfing pattern at this level, | indicating that bulls failed to break above this level. Later sellers took | control for the rest of the day. | Asian Paints | Bearish Engulfing | 15-min chart | PreviousDayHigh | atPDH | Price fell later! | reviousDayLow | □日四目田口sve | Image 4.14 - Bearish Engulfing Pattern in Asian Paints",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -431,54 +433,56 @@
    "p": 67,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "2 PI | 31 18 | 12 PM | TCS | 15-min chart | ResistanceTrendline | Acceptancebelow | Resistanceline | luul | Image 4.15 - Price Acceptance in TCS | The above image is a 15-min chart of TCS in the first week of June in 2021. | There is a clear resistance trend line, and price took resistance many times | at this trend line. | But on 7th June, suddenly the price started consolidating just below the | resistance trend line and spent more time here. It indicates the absence of | sellers or the absence of significant selling quantity to push the price | downside (short buildup). The higher the time it consolidates in this area, | there is a higher probability of breakout of the resistance line. This concept | is recognized as 'Price Acceptance.'",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 68,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "31 May | 12 PM | TCS | 3225.50 | 15-min chart | ResistanceTrendline | RESULT | Acceptance | Image 4.16 - Price Acceptance Result in TCS | The above image shows the result of the price action after it showed price | acceptance below the resistance trend line. | 12 PM | Toe 29 | wed 30 | 12 PM | Jul 2021 | 12 PM | 12 PM | 12 PR | TataSteel | 15-min chart | Acceptancebelow | ResistanceTrendline | Resistanceline | sharp | orrection | sharp | correction | correction | Image 4.17 - Price Acceptance in Tata Steel | The above image is a 15-min chart of Tata Steel, and it is similar to the | previous example. There is a clear resistance trend line, and the price took | resistance a few times at this trend line. Whenever it took the resistance, the | price fell rapidly.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 69,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "But on 7h July, it started consolidating at the resistance trend line, which is | nothing but price acceptance. It indicates the absence of sellers (as the sharp | selling is missing), and there is a higher probability of price breaking the | resistance trend line. | 2 PI | Jul 2021 | Wd ZI | TataSteel | RESULT | 15-min chart | 1225.00 | ResistanceTrendline | Acceptance | lillalublulll | Image 4.18-Price Acceptance Result in Tata Steel | Image 4.18 shows the result of the price action after it showed price | acceptance below the resistance trend line. | Fri 18 | 12 PM | 21 Jun | 12 PIM | ue 22 | 12 PM | Frf 25 | 12 PM | nr g | IOC | 15-min chart | Support Trend line | Acceptance below | Support line",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 70,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Image 4.19 - Price Acceptance in I0C | The previous two examples showed price acceptance near the resistance | trend line. But image 4.19 shows price acceptance below the support trend | line. It is a 15-min chart of IOC, and there is a clear support line. | Do you agree that the support line belongs to buyers? Besides, if they are | powerful, they should defend their price levels. | But in this case, the price broke the support trend line and started trading | there for some time. But the buyers are absent, and it is nothing but price | acceptancebelow the support line. | e 22 | Ned 23 | 12 PM | 47 | Fri 25 | 28 Jun | 12 Pat | Tue 29 | 12 PM | ied 30 | I0C | 15-min chart | Acceptance | Support Trend line | Result! | alll | Image 4.20 - Price Acceptance Result in IOC | Image 4.20 shows the result of the price action after it showed price | acceptance below the support trend line. | Price",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 71,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Banknifty | 15-min chart | Clear rejection at resistance | trend line +PDH | ResistanceTrendline | Previous | day range | Image 4.21 - Price Rejection in Banknifty | The above image shows 3-weeks of Banknifty chart in the 15-min | timeframe. It looks a little compressed as I wanted to indicate the swing | timeframe) itself showed price rejection through a big selling wick. It | indicates the sharp reaction of sellers above the resistance trend line. Hence, | there is a higher probability of price to display sideways or down move. | un | 12,P | 12 PH | Nifty | 15-min chart | 03-J.une-2021<. | ResistanceTrendline | Rejection at | resistancetrendline+ | IB Low | luun | Image 4.22 - Price Rejection in Nifty",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 72,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "The above image shows a clear price rejection at the resistance trend line | aligned with IB low. There is a clear buying wick which is sharp, and the | price bounced back immediately. Once it shows such a clear rejection, we | can maintain a 'not bearish' view, and you can see that the price displayed | sideways to a slightly bullish outlook for the rest of the day. |  Ma | 2 FR | Reliance | 15-min chart | 08-Mar-2021 | 09-Mar-2021 | 10-Mar-2021 | 12-Mar-2021 | RejectionatPDHand | fallforrestoftheday | luluu | luuululul | Image 4.23 - Price Rejection in Reliance | Image 4.23 presents an interesting and rare chart. On three successive days, | Reliance displayed rejection in the first candle (15-min chart) at PDH and | fell for the rest of the day. | Whether you trade price acceptance or price rejection, a stop-loss on the | opposite side is mandatory.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {

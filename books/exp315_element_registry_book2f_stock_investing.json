@@ -7,7 +7,7 @@
   "total_pages": 361,
   "fig_pages": 293,
   "structures": 188,
-  "ocr_covered": 42
+  "ocr_covered": 108
  },
  "pages": [
   {
@@ -804,9 +804,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "RelationbetweenMarketValueand TrueValue. | Price quoted in market. | Stock Investing for Individuals | Market Value | TrueValue | Sentimental Value | Actual value of stock. | value derived from emotions | Not volatile. | around that stock. Positive | emotionsmeaning hiqh | sentimentvalueofstock. | This is extremely volatile in | nature and solely depends on | market sentiments. | Do not invest in based | on sentimental value, it is | temporary. | Say for a company, the true value estimated is Rs. 100, So we can say that Rs. 50 is sentiment value | 50",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -824,9 +825,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MarketPrice | Share Price | IntrinsicValue | Stock Investing for Individuals | MarketPrice | MarketPrice | Positive SentimentalValue | Negative | SentimentalValue | Intrinsic | Intrinsic | Value | Value | Time",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -844,9 +845,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvestii | MarketPrice | IntrinsicValue | SharePrice | 2 | 3 | MarketPrice | SentimentalValue | SentimentalValue | MarketPrice | Intrinsic | Intrinsic | Value | Value | Time | Point1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -864,9 +865,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Bull Marketv/sBear Market | SharePrice | 3 | BearMarket | BullMarket | Time",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -902,9 +903,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Opportunities Created | U) | er | JQI | A | Bullmarketvsbearmarket- | Wheneverstockpricesfall,themarket | all affect the market prices. | valuegoesbelowthetruevalue.Thisis | good news-Buying Opportunity | Howevergenerallywedothereverse.We | Identifying these opportunities ishard | buywhenthestockincreasesinthebull | butveryrewarding. | markets | BothBullandBearMarketaffectthesentiments andpricesof themarketsingeneral.However,these | sentiments do not affect the true or the intrinsic value of the companies.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -922,9 +923,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SellHere | SharePrice | Market price reaches | BuyHere | Rs. 200 | SellHere | Market price exceeds | OverpricedShare | Rs. 100 | Market Price Rs. 100 | BuyHere | Intrinsic Value Rs. 60 | Intrinsic value Rs.100 | Market price Rs. 60 | Underpriced Share | Time | The purpose is to buy a share | thatisunderpricedandsell it once | the price exceeds the estimated | value. | Buy a share whose true value is bound to increase",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -952,9 +953,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "investors,howdowegenerallybehaveintheBullMarket? | SharePrice | weendupbuyinghere | BullMarket | Time | ingbullishtimeswehavealotofenthusiasmandbelievethattheuptrendwillconti /// reaswell. | Market Price | SharePrice | IntrinsicValue | BullMarket | BearMarket | Market Price | Sentimental Value | Sentimental Value | Market Price | Intrinsic | Intrinsic | Value | Value | Time | ally,we should buy stocks when there is negative sentimental value iunbuilt in | isthighvaluationsofthebullmarket.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -972,9 +973,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Whathappenswhenwebuy | Whatwouldhappenifwesell |  s | stockslowvaluation? | ourstocksatlowvaluation? | Wepurchaseshares atalowerpricethantheir | Wesellourshares ataprice thatislower than | trueorintrinsicvalue. | theirtrueorintrinsicvalue | So,for example,the true or intrinsic value of | If we focus ontheintrinsic valueof stocks, | thestockisaround1o0Rs.However,inthis | wewillnoticethatthefundamentalsofthe | situation,the market price is Rs.60.So the(-40) | businesshaveimprovedirrespectiveofthe | isthenegativesentimentalvalueinbuilt inprice. | marketpriceof thestock.However,ourreturns | Buyingatthesepriceswheneveryonearound | arenegativesinceweareselling thestocksat | usisfearfulimprovesourchancesforprofits. | thewrong time.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -992,9 +993,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "growthandbusinessactivities. | Do's | Dont's | Ourfocusshouldbemainlyondetermining | Avoidbuyingwhenthereistoohigh | oridentifyingtheintrinsicvalueorreal | positivesentimentalvalueinbuiltintothe | value. | price. | Avoidsellingwhenthereistoohigh | negativesentimentsinprice. | How to do these and identify opportunities is what we will learn in",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1061,9 +1062,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "What is Value Destruction? | Value | O | Due to unforeseen events and risk, the quality and quantity of | earningsofanybusiness candecline.It eventuallyweakens | Destruction | the fundamentals of the business. | O | In such scenarios, value destruction happens when the real | value starts declining instead of an upward trend.With time, | the market price of stocks will also follow a similar pattern. | O | Insuch circumstances,wewilllosemoney andwewould,be | penalized for making bad investment decisions. | Reason | Ourthesiswhile selectinga company | went wrong duetomultiple possible | externalorinternalfactors. | Value Destruction | Poorinvestmentoutcome. | Wemustbeawareof therisksinvolvedintheprocessofpickingcompanieswith",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1090,9 +1093,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "thecompany. | Stock | Thisisjustouropinion. | Theriskhereisthatwemaybemistaken. | weestimatethatthecompany'ssales | willincreaseto3Xinnext4years. | Basedonthis,weassumethatthetruevalueis | Stock | around Rs.1500,and proceed withpurchasing | thatstockavailableatRs1200inthemarket. | 4yearslater,saleshasonlyincreasedto1.5Xandnot | 3X.Hereourassumptionwentwrongandtherefore, | wewillhaveapoorreturn. | Lwith | ourestimatesand | assumptionsinthe",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1110,9 +1113,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "charginginfrastructure. | Letssay, | Maruti,Honda,Kia,Tata | Ola,Tata,Ather,Hero | Automotive | 2o%E.v.Market | Market | 5 years later | 100%MarketShare | 80%MarketShare | PetrolPowered | PetrolPowered | 5yearslater,electricvehiclesoccupyabout20%oftheautomobilesectorwhereaspetrolvehicles",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1309,9 +1312,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvesting f | Those who work for larger Companies/ | Those who take investment decisions on | Institutions and takeinvestment decisions | theirown money and do not professionally | onbehalfof theInstitution. | workinmoneymanagementindustry | Institutional Analyst | Retail Investor | (Full time job in the field of | (Full time job in a field other | equity research) | than equity research)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1347,9 +1350,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "First Method | Second Method | Concentration | Diversification | Aportfoliowherewehold | A portfolio where we hold a | smallnumberofstocksbut | large number of stocks but | eachforarelativelylarger | eachfor asmaller amount. | amount. | 10 Stocks | 25 Stocks | 10 stocks of equal amount | 25 stocks worth Rs.100 | worth Rs. 100 | We can build our portfolio by purchasing 10 | Rather than purchasing 10 stocks for Rs 10 | stocks at Rs 10 each.The portfolio size and | each, we will purchase 25 stocks for Rs 4 | total investment in thissituation are Rs100. | each. The portfolio size and total investment | in this situation again are Rs 100. | Note",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1367,9 +1370,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Features of Diversification | Stock Investing for Indivi | Impactofeach | stockislow | O | Lowdependence | onindividual | Lowvolatilitydueto | stock | stockspecificfactors | Impactofeachstockislow",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1419,9 +1422,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "How Diversification Works? | for Individu | Diversified | Concentrated | Portfolio | Portfolio | Companies | Companies | Consider individual stocks as pillars. The | When we have a concentrated portfolio, the | overallstructure's reliance on each pillar | overall structure relies on a single pillar. Now, | is low and is evenly distributed. Now, what | what would happen if something wrong | if one of the pillars develops cracks or | happened with this pillar?The entire structure | collapses? | will collapse. | Although there will be significant damage | Similarly, in a concentrated portfolio, we have | in and around the location, the building's | a high reliance on a few stocks. One news | dependency on the individual pillar is not | not in our favour, the entire portfolio suffers | muchandthusthewholestructureisunlikely | a significant loss. There is little room for a | to collapse. | co",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1458,9 +1461,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "DiverslficationRule | Toensurethatourportfolioiswell-diversifie /// To ensure thatourportfoliois well-diversified,wewill follow3basicrules: | Make a rule which | O | Maximum weight of a particular stock canrange from 8%- | specifies the | 10%. No stocks in the portfolio will be higher than 10%. | maximum weight | O | Let us assume that 10% as a thumb rule to follow. Now even | a stockcanhave: | be able to invest more than 10% of your total amount. | Rs.10 | Say totalportfolio is Rs100, | thentheinvestmentinone | Rs.100 | stockshouldnotbemorethan | Portfolio | Rs 10. | What is your | Samerule applieswhenitcomestoindustryselection | O | Individualindustriesmustnot accountformorethan20-25% | maximum level | of the portfolio. We should never put all of our eggs in one | of exposure to a | basket or in a single industry/company. | certain industry? | Select a number | O | As we discussed earl",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1639,9 +1643,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "for Individual | Draft Red Herring Prospectus (DRHP) | Every company, in the process of IPO, has to publish a DRHP. It is a very | detailed document about 400-500 pages about the company.DRHP | contains data about the company's business,its past financials, its | StockInvestingf | industry, risk factors, utilization of funds, management, and so much | IPOs in the same industry and see the health of the industry. DRHP is the | most detailed document submitted by the company ever. | CMYK | RED HERRING PROSPECTUS | Please read section 60B of the Companies Act, 1956 | Dated September 5, 2011 | ago lupng yoog | oNGc | OILANDNATURALGASCORPORATIONLIMITED | peny was inpeated in Nev Dehi o Jne 23, 1993 uder te Comes Act, 1956 the Cempaies Ae'\") as Oil and Natural Gas Corpration Lmited | Registered Offce: Tower II, Jeevan Bharati Building. 124, Indira Chowk, New Delhi 110 001, India; Telephene: +9",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {

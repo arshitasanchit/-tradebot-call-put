@@ -7,7 +7,7 @@
   "total_pages": 75,
   "fig_pages": 71,
   "structures": 5,
-  "ocr_covered": 10
+  "ocr_covered": 23
  },
  "pages": [
   {
@@ -148,36 +148,38 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Broker | Trading | PDT | Based In | Platform | Restriction | Interactive | TWS | or | DAS | Yes | USA | Brokers | Pro | Lightspeed | Lightspeed | Yes | USA /// Lightspeed | Lightspeed | Yes | USA | Trader | TD | thinkorswim | Yes | USA | Ameritrade | (TOS) | Alliance | DAS Pro | No | Jamaica /// Alliance | DASPro | No | Jamaica | Trader | CMEG | DAS Pro | No | Trinidad and | Tobago",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 15,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "UNH | 157.38 -- 157.43 | UnitedHealth Group Incorporated Comm.. | 口 | 回 | X | UNH | 160.67 - 156.23 | PCL160.73 | N | Last 157.4145 | 3.315 (-2.1%) | Vol2,424,371 | Lv1157.38 | 157.43 | VWAP: 157.45 | S | MMID | BID | SIZE | MMID | ASK | SIZE | NYSE | 157.38 | 2 | NYSE | 157.43 | 2 | NASD | 157.38 | 2 | ACB | 157.45 | BATS | 157.38 | 2 | ARCA | 157.45 | NSDQ | 157.38 | 2 | BYX | 157.46 | ACB | 157.38 | 1 | NSDQ | 157.47 | EDGX | 157.38 | 1 | NASD | 157.47 | ARCA | 157.38 | 1 | EDGX | 157.48 | 2 | IEX | 157.37 | NSDQ | 157.48 | 0 | NSDQ | 157.36 | 2 | ACB | 157.49 | NSDQ | 157.35 | NSDQ | 157.49 | 0 | ACB | 157.35 | ACB | 157.50 | 1 | ACB | 157.34 | 2 | NSDQ | 157.51 | 1 | NSDQ | 157.34 | NSDQ | 157.52 | 2 | ACB | 157.33 | ACB | 157.53 | NSDQ | 157.32 | BATS | 157.53 | MontageAINETAARCA | Figure | 5.1 | Example | of | a | Nasdaq | Level2for | UnitedHealth Group Inc.(ticker:UNH) in the mid",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 16,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "bcsx-5Minute | -45.60 | 45.49 | 45.40 | Adailylevelidentifiedbyme | 45.20 | 45.00 | Previousdayclose | 9EMA | 44.80 | 20EMA | -44.60 | -44.40 | 50SMA | 44.22 | -44.00 | VWAP | -43.80 | -43.60 | -43.40 | 1/19 | 12:30 | 13:00 | 13:30 | 14:00 | 14:30 | 15:00 | 15:30 | 1.9M | Volume | 1.5M | 1.0M | 501.0K | 1/19/2017 | Figure 5.2- Screenshot of the type of chart I use | with myindicators marked on it.Only 2ooSMA is | notshownbecauseit wasmovingoutsideof the | zoomed price range. | 16",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 17,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " TEVA  34.76 -- 34.77  Teva Pharmaceutical Industries Limited American Deposita.. | 口 | X | TEVA | 35.95 - 34.75 |  PCL 37.04 | N | Last 34.765 | 2.275 (-6.1%) | Vol 11,264,049 | Lv134.76 | 34.77 | VWAP: 35.248 | S | MMID | BID | SIZE | MMID | ASK | SIZE | ACB | 34.76 | 2 | ARCA | 34.77 | 4 | ARCA | 34.76 | 2 | ACB | 34.77 | 4 | EDGX | 34.76 | 2 | BATS | 34.77 | 3 | NYSE | 34.76 | 1 | ACB | 34.78 | 5 | BATS | 34.76 | 1 | NASD | 34.78 | 1 | NSDQ | 34.76 | 0 | NYSE | 34.78 | 1 | ACB | 34.75 | 79 | NSDQ | 34.78 | 1 | NSDQ | 34.75 | 10 | NSDQ | 34.79 | 5 | NASD | 34.75 | 10 | BYX | 34.79 | 3 | NQBX | 34.75 | 1 | PSX | 34.79 | 3 | SMRT | 34.75 | EDGX | 34.79 | 2 | ACB | 34.74 | 2 | EDGA | 34.79 | 2 | SMRT | 34.74 | NQBX | 34.79 | 1 | 1 | Montage<INETAARCA/ | Accept Buy 10 TEVA 34.75 -SMRT--10: 49:45- | □ NR  | 100 | 会 | P | 34.75 | 会 | TMP | 口 | PO | SMRTLPref | DAY+ | ANY | CAP | SHRT | CXL ",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -195,81 +197,81 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "platform | can | be | found | on | our | W | www.BearBullTraders.com | Chart View | Hotkey | 1 MIN CHART | F1 | 5 MIN CHART | F2 | DAILY | CHART | F4 | WEEKLYCHART | F5 | MONTHLYCHART | F6 | Buying Long | Buy 400 shares at limit Ask+0.05 | Alt+1 | Buy 200 shares at limit Ask+0.05 | Alt+Q | Buy 100 shares at limit Ask+0.05 | Alt+A | Sell 1/2 position at limit Bid-0.05 | Alt+2 | Sell full position at limit Bid-0.05 | Alt+3 | Selling Short | Short 400 shares at limit Bid-0.05 | Alt+4 | Short SSR 400 shares at limit Ask | Alt+5 | Short 200 shares at limit Bid-0.05 | Alt+R | Short SSR 200 shares at limit Ask | Alt+T | Short 100 shares at limit Bid-0.05 | Alt+F | Short SSR 100 shares at limit Ask | Alt+G | Buy to cover 1/2 position at limit | Alt+6 | Ask+0.05 | Buy to cover full position at limit | Alt+7 | Ask+0.05",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
    "p": 19,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "JbiH | High | Close | Open | Open | Close | Low | Low | 中口 | Figure 6.1 - Candlestick examples. | 19",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 20,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "中口 | Figure 6.2 - Bullish candles. | 20",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 21,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "GUST--5Minute | Averybullishcandlestick.Itmeans | .20 | thatbuyersaremorepowerful | &.10 | &.00 | thansellersandareincontrolof | 7.00 | thepriceaction | 7.40 | 7.30 | 0E:60 | 5250 | 4 | 11:15 | 6/24/2016 | Figure 6.3-A series of bullish candles shows that | bulls (buyers) are in control of the price. | 21",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 22,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Figure 6.4 - Bearish candles. | 22",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 23,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "MLDUS | 10.90 | 10.92 | 10.88 | 10.84 | 10.86 | 10.82 | 10.80 | 10.78 | 10.76 | 10.74 | 10.72 | 10.70 | 10.86 | 10.86 | 105 | 10.62 | 10.60 | 10.58 | 10.56 | 10.54 | 10.52 | 10.50 | 10.48 | 1046 | 10.44 | 10.42 | 10.40 | 10.38 | 10.36 | 01- | 10.32 | 15:50 | 15:55 | 733.6K | 550.2K | 366.8K | -183.4K | /22/2016 | Figure 6.5 -A series of bearish candles shows that | bears (sellers)are in control of the price. | 23",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 24,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "The bulls tried to push | the priceup but they | didn't manage to hold | a significant high. | Thebearstriedtopush | thepricedownbutthey | didn'tmanagetoholda | significantlow. | Figure 6.6 - Buying and selling pressure definition | onspinningtop candlestick. | 24",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 25,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Bullish | Bearish | spinning | spinning | top | top | Bearishreversal | Bullishreversal | Figure 6.7- Formation of spinning top candlesticks | for reversaltrends. | 25",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 26,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Doji | indecision | Buyers tried to push the price up, | Sellerstriedtopushthepricedown, | but did not managetohold it | but did not manage tohold it | Shooting Star Doji | Hammer Doji | Indecision,Sellersmaytakecontrol | Indecision,Buyersmaytakecontrol | Figure 6.8- Examples of Doji candlesticks. | BearsinControl! | BullsinControl! | Sellerspushthepricelower. | Buyerspushthepricehigher. | Hammer Doji | Indecisivebattle | Figure 6.9 | BottomReversalStrategywith | an | indecision hammer candlestick formed as asign of | entry. | 26",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
