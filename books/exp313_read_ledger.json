@@ -21,7 +21,10 @@
   "read_status": {
     "READ_COMPLETE_CHATS_1_5": "remaining 55 books with fulltext (read during chats 1-5 per BOOK CHAKRA protocol; notes in respective round docs)",
     "DUPLICATE": [
-      "tsam_unknown == kaufman_systems_methods"
+      "tsam_unknown == kaufman_systems_methods",
+      "bacon_portfolio_attrib_vdoc == bacon portfolio attribution (OLDER EDITION of BOOK 35 bacon fulltext)",
+      "supertrader == super_trader (same content, different filename)",
+      "mw == market_wizards (same content, different filename)"
     ],
     "READ_COMPLETE_EXP313": [
       "aziz_day_trade (notes: books/exp313_read_notes_aziz_day_trade.md)",
@@ -92,7 +95,7 @@
     "READ_IN_PROGRESS": {
       "stock_market_wizard": "DONE - moved to READ_COMPLETE_EXP313 (BOOK 18/36)"
     },
-    "exp313_progress": "exp313 addendum: 64 books READ_COMPLETE (through BOOK 70 tsay); remaining: unread/JUNK books per zero-miss sweep"
+    "exp313_progress": "exp313 addendum: 64 books READ_COMPLETE (through BOOK 70 tsay); 4 dups in DUPLICATE bucket; unread/JUNK books tracked per zero-miss sweep"
   },
   "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein"
 }

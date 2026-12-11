@@ -6886,3 +6886,23 @@ Books 13-48 similarly complete (notes: `books/exp313_read_notes_*.md`, scratch: 
 **State**: CAMPAIGN 50/50 COMPLETE. Baking still DEFERRED per user order — TORCH notes se engine rules ka conversion (exp314+) sirf explicit go par. NO engine changes; baseline LOCKED (exp189 verifier: 101t +6203.68 / 59.4% / -217.42, bakes 49 active 48). STATE.json resume-point updated (last_exp 313, next_exp 314, next_action = await baking go).
 
 **Verify**: read-only for engine; notes/ledger/STATE commits only.
+
+## [exp313] ADDENDUM SWEEP — books 68-70 + dup-checks COMPLETE (baking DEFERRED)
+
+**Round**: exp313 continuation — Drive se bachi books ek saath (READ-ONLY SWEEP / BOOK CHAKRA), no permission asks, mid-round commits.
+
+**Result**: 3 books zero-miss complete:
+
+| Book | Stem | Size | Commits |
+|---|---|---|---|
+| 68 | aronson (Evidence-Based Technical Analysis) | fulltext OCR | 4f2bc5d |
+| 69 | cartea (Algorithmic & High-Frequency Trading) | 360pp, 15 chunks | 40ad3e2, ba58d35 |
+| 70 | tsay (Analysis of Financial Time Series 2nd ed) | 636pp, 27 chunks, 23,684 lines | 0827331 (fulltext), 5240795 (notes/ledger) |
+
+Ledger `books/exp313_read_ledger.json` READ_COMPLETE_EXP313 = **64 books**. Dup-checks finalized: DUPLICATE bucket = 4 — bacon_portfolio_attrib_vdoc (older Bacon edition), supertrader (== super_trader), mw (== market_wizards), tsam_unknown (== kaufman_systems_methods).
+
+Notable TORCH: aronson data-mining bias / out-of-sample doctrine; cartea optimal execution (AC skeleton + correction terms, LO depth 1/κ, order-imbalance regimes); tsay Kalman/state-space (ARIMA equivalence, prediction-error likelihood), MCMC (Gibbs conjugate posteriors, FFBS + 7-normal mixture SV, leverage ρ≈−0.39, parameter uncertainty inflates vol forecasts vs GARCH).
+
+**State**: ADDENDUM COMPLETE. Baking still DEFERRED per user order — exp314+ baking only on explicit go. NO engine changes; baseline LOCKED (exp189 verifier: 101t +6203.68 / 59.4% / -217.42, bakes 49 active 48). STATE.json resume-point updated.
+
+**Verify**: read-only for engine; notes/ledger/STATE/CHECKPOINT commits only.
