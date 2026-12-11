@@ -2,7 +2,7 @@
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
  "last_exp": 315,
  "next_exp": 314,
- "last_round_name": "exp315 ELEMENT-LEVEL FULL SWEEP START (user go: har page har element - text/diagram/formula/image/graph/bars/structure; autopilot max)",
+ "last_round_name": "exp315 ELEMENT-LEVEL FULL SWEEP COMPLETE (user go: BOOK#1-first restart, sab 59 books)",
  "last_round_commit": "(this commit)",
  "last_housekeeping": "import sweep 3 (2026-12-09 session): chat5 raw transcript IMPORTED (harness/data/chat_transcripts/, 4091 lines, 0 secrets); GitHub App installation/allow COMPLETE (repo access verified, gh list OK); baseline EXACT + 130 tests verified fresh clone",
  "official_baseline": {
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "exp315 RUNNING: element-level sweep - per-page census (raster imgs + vector-drawing clusters + tables) for 53 text books + full-page OCR for 6 scan books + universal-mantra/TORCH disposition per element; bake-koshish jo nikle bake-bar 5/5 + MASTER BAKE GAUNTLET dwar se hi; figure-density descending order",
+ "next_action": "exp315 DONE: sab books ke har page ke elements (raster+vector structures) censused+OCR+torch-tagged, registries repo me. Next: baking DEFERRED till explicit user go - 10 bake-candidates queued (vol-stabilization VF 20% deadband p1471; dd-ladder add-backs p1474; favorable-shock <=30% cap p1288; dd neighbor-MAX grid p1258; fade-side p1278; filter-robustness p1306; RSI-timed entry p1388-89; binomial/chi-square p1428-31; multi-target scaling p1378; VaR pre-close gate p1361-63) + exp315 seekh/warning tags bake-koshish queue me.",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",
@@ -587,7 +587,19 @@
  "note_exp314_visual_phase2": "Visual sweep phase-2 COMPLETE (2026-12-11): 17 figure registries, 1,729 figure-contents captured via local OCR (analyze_image 403-blocked). Files: books/exp314_visual_registry_*.json. Books reading + figures ab FULLY durable. Baking still DEFERRED - user go pending.",
  "round_start_commit": "c55026b",
  "exp315": {
-  "status": "RUNNING",
-  "order": "carver_advanced_futures -> afml -> pivot_boss -> clenow -> ... (fig-density desc) + scan books full-page"
+  "status": "COMPLETE",
+  "order": "RESTART BOOK#1-first (user order: purani sampling coverage bhi is go ke full-standard se dobara): book1_sinclair -> book2_kaeppel -> book3_gatheral -> book4_carver_systematic -> book5_kaufman_tsm6 (figures) -> book6_afml -> book7_pardo -> baaki 52 books fig-density desc + 6 scan books full-page",
+  "restart_note": "exp314 sampling-based registries (20-30p interval samples) ab DEPRECATED for coverage claim; exp315 = full-page full-element",
+  "totals": {
+   "pages_censused": 25226,
+   "fig_pages_ocr": 10277,
+   "vector_structures": 4322,
+   "torch_tags": {
+    "loss_kam": 861,
+    "protect": 452,
+    "direction": 1143,
+    "seekh_formula": 1334
+   }
+  }
  }
 }

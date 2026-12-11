@@ -7,7 +7,7 @@
   "total_pages": 361,
   "fig_pages": 293,
   "structures": 188,
-  "ocr_covered": 275
+  "ocr_covered": 293
  },
  "pages": [
   {
@@ -4630,9 +4630,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "O | O /// We | will | refrain | from | beavil",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4650,9 +4650,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "40% | 60% | SpecificIndustry | Others | gh | acompanyand its | fwestilwanttoaddthatparticular | anceisexcellent,wewillnotaddit | company | wemustessentiallysellsome | rtfolioifuo%ofourinvestments | companies from the same industry | du | allocatedinthatsector. | returnsfromtheportfoliomattersratherthanindividualstockreturns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4670,9 +4670,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvesting for Individuals | Profit Making | 25-30%ofPortfolio | Return Capital as it is | 30-35%ofPortfolio | Loss Making | 30-35%ofPortfolio | Outof2ocompanies | portfolio.thetop4-5willbeprofitgenerators.Allowthe",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -4690,9 +4690,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "heneveryouare | eadaingastock | ThinkPortfolio | Factors to look for | Diversification | Relationtoother | Hedging | portfolio companies | At the time of buying/selling | Make sure that you avoid | We willhedge our risks by | stocksthinkabouttheother | related | companies | that | buying | small | quantities | stocksinyourportfoliotoo | areoperatinginthesame | of both private and public | industry.If the company in | banks as we are unsure | ZEBRALEARN | question is related to others, | about them. In such | suchasHDFCBankand | waywecanhedgeEVand | Kotak Bank,avoid including | traditional | automobile | both them in the portfolio. | makers:traditionalbrokers | like | MotilalOswal | and | discountbrokers. | N | Dependingonhoweachstockperforms,wewillbalanceourportfolioinfuture. | Butitsveryimportanttothinkoftheentireportfolioandnotonestock. | 353",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -4761,9 +4761,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "duetomarketfluctuations | 20%Margin | Rs.100 Cr. Sales | Rs. 20 Cr. Pro /// Sales | Mlatgi | Protit | Existing | (Rs. 100 Cr.) | (20%) | (Rs. 20 Cr) | Case 1 | Rs. 500 Cr. | 20% | Rs.100 Cr. | (Sales go up) | Salesincreasesby5x | WZEBRALEARN | Case 2 | Rs.100 Cr. | 25% | Rs. 25 Cr. | (Margin go up) | Marginincreasesby5% | Case 3 | Rs. 500 Cr. | 25% | Rs. 125 Cr. | (Sales& | 360 | Margingoup) | Marginincreasesby5%.Salesincreasesby4X",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4790,9 +4790,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "一 | 10x20x | 100x | We will be looking for 1ox investments | continuously over the next 7 to 8 years. | Because a 15-year ideal time frame is | too long to make any predictions. We | will focus on identifying 1ox companies | and then see in a few years, if it has | room to grow further.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -4819,9 +4819,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "s | IN PROCESS | Sources | WeightageRemarks | The Equity Research Checklist for Retail Investors | Sentiment | Positive | Answer | ZEBRALEARN | What are the Competitive Advatages and Disadvantages that the company has? | Willthe product/ service stayrelevant10 years from today according to you? | How do they make their money? (Subscriptions/ ads/ selling products etc.) | What are the subsitutes? Why are they better?Are customers switching? | What unique assets does the company have that competitors don't? | What is the rank of Company in the Industry? (In competitive sense) | Is there anything that keeps others from entering the industry? | Are most companies in the industry, doing well or struggling? | What are the major costs associated with selling the product? | Is the product/ service Unique? Can it stay that way? | Is the core business expected to grow in next decade? | Title | Is ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -4839,9 +4841,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PENDING | Stock Investing for Individuals | Negative | How has the company performed under same management in the past? | What were the matters for which Special Resoltuions have been passed? | What are the largest expenses on a common-size Income Statement? | Are the promoters shares pledged? If yes, then what percentage? | Check the breakup of major line items from Notes to accounts. | What are the Future Goals? Do they seem realistic to you? | What is contributing to margin change as per common size? | What promises they have made and fulfilled in the past? | What are the goals in Chairman's Letter and Ceo's letter? | What % of management's net worth is this company? | What is the working capital turnover for the comapny? | What are the biggest line items on the Balance Sheet? | How are the bigger line items changing over the years? | What is the growth trend of revenue in the past? |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {

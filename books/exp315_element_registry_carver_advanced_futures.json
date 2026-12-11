@@ -7,7 +7,7 @@
   "total_pages": 703,
   "fig_pages": 427,
   "structures": 279,
-  "ocr_covered": 281
+  "ocr_covered": 427
  },
  "pages": [
   {
@@ -5033,9 +5033,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1stincrementalsolution | 0.22 | 0.24 | 0.08 | 2.26% | Unchanged proposed | 0 | 0.24 | 0.08 | 1.504% | solution | 2nd incremental solution | 0 | 0.48 | 0.08 | 2.58% | Unchanged proposed | 0 | 0.24 | 0.08 | 1.504% | solution | 3rdincrementalsolution | 0 | 0.24 | 0.12 | 1.53% | Unchanged&final proposed | 0 | 0.24 | 0.08 | 1.504% | solution | After the final pass is completed the proposed solution is unchanged. Since /// Table 123: Final positions for dynamic optimisation example | US 5-year bond | US 10-year bond | S&P 500 (micro) | Optimal unrounded position (a) | 0.4 | 0.9 | 3.1 | Weight per contract (b) | 0.22 | 0.24 | 0.04 | Optimal weight = a x b | 0.088 | 0.216 | 0.124 | Optimised weight (d) | 0 | 0.24 | 0.08",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -5104,9 +5104,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ptimisation | No optimisation | Static optimisation | Dynamic optimisation | 100 instruments | 27 instruments | 100 instruments | $50 million | $500,000 | $500,000 | Mean annual return | 26.5% | 25.8% | 25.7% | Costs | -1.1% | -1.0% | -1.0% | Average drawdown | -8.9% | -9.5% | -9.4% | Standard deviation | 20.9% | 21.8% | 21.1% | Sharpe ratio | 1.27 | 1.18 | 1.22 | Turnover | 46.5 | 32.1 | 48.8 | Skew | 0.76 | 0.19 | 0.79 | Lower tail | 1.86 | 1.69 | 1.86 | Upper tail | 1.75 | 1.54 | 1.73 | Alpha | 22.3% | 21.6% | 22.9% | Beta | 0.30 | 0.25 | 0.29 | As we would expect, the full Jumbo portfolio with $50 million in the firs",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -5124,9 +5124,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ortfolios | Median instrument | Median instrument |  Jumbo portfolio | $500k static portfolio | 100 instruments | 27 instruments | Mean annual return | 5.7% | 8.2% | Costs | -0.4% | -0.34% | Average drawdown | -24.9% | -30.1% | Standard deviation | 21.7% | 22.5% | Sharpe ratio | 0.27 | 0.34 | Turnover | 11.8 | 11.7",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -5154,9 +5154,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Skew | 0.63 | 0.70 | Lower tail | 3.11 | 2.71 | Upper tail | 2.67 | 2.39 | sible | to | op | a | crude | adjustment | for | this | outperforma /// optimisation, with adjustments made to static portfolio | Jumbo portfolio | Adjustedstaticportfolio | Dynamic optimisation | 100instruments | 27 instruments | 100 instruments | $50 million | $500,000 | $500,000 | Meanannualreturn | 26.5% | 20.5% | 25.7% | Average drawdown | -8.9% | -14.8% | -9.4% | Standarddeviation | 20.9% | 21.8% | 21.1% | Sharpe ratio | 1.27 | 0.94 | 1.22 | Alpha | 22.3% | 16.2% | 22.9% | To summarise, if we can only trade 27 instruments we can expect an SR of",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -5174,9 +5174,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "optimisation, with and without adjustments made to static portfolio | Jumbo | Static | Adjustedstatic | Dynamic | portfolio | portfolio | portfolio | optimisation | 100 | 16 | 16 instruments | 100instruments | instruments | instruments | $100,000 | $100,000 | $50 million | $100,000 | Mean annual | 26.5% | 23.6% | 15.5% | 20.0% | return | Costs | -1.1% | -0.9% | -0.9% | -0.5% | Average | -8.9% | -7.9% | -12.0% | -9.6% | drawdown | Standard | 20.9% | 21.3% | 21.3% | 18.8% | deviation",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -5204,9 +5204,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sharpe ratio | 1.27 | 1.11 | 0.73 | 1.06 | Alpha | 22.3% | 20.2% | 13.3% | 17.8% | Once | adjusted | for | dumb | luck in | instrument | selection, | the | performance | of /// otimisation with varying capital levels",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5224,9 +5224,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "$100,000$500,000 | $50 million | Sharpe ratio: | Static (adjusted) | 0.73 | 0.94 | 1.27 | Dynamic | 1.06 | 1.22 | Not required | Correlation with $50 million static strategy: | Static | 0.50 | 0.78 | 1.0 | Dynamic | 0.91 | 0.99 | Not required",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5280,9 +5280,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Multi-year | Mean reversion works (although because of the slow timescale the results | horizons | are not statistically significant, as the value strategy in Part Three attests). | Several months to | Trend following works, but is not at its best (consider the slightly poorer | one year horizon | results we get for EWMAC64 versus faster trend variations). | Several weeks to | Trend works extremely well (consider the excellent performance of | several months | EWMAC8,EWMAC16 and EWMAC32). | horizon | Several days to one | Trend is starting to work less well (EWMAC4 and especially EWMAC2 | week | perform somewhat worse than slower variations, even before costs are | deducted). | A few days | We might expect mean reversion to work? | A few hours | We might expect trend to work? | Less than a second | Mean reversion works well (high frequency trading is very profitable)",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -5358,9 +5358,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1 those orders we have the following setup: | Selllimit order | 133.046875 (Sell1,t0 g0 short 13 contracts) | Currentprice andposition | 133.00(Short12contracts) | Buy | limit order | 132.96875 | 5(Buy 1,to go short 11 contracts) | happens | the | price rises to 133.078125 in the following | hour, sc /// Newselllimitorder | 133.09375 (Sell 1,to g0 short 14 contracts) | Current price and position | 133.078125(Short13contracts) | Modified buy limit order | 133.015625 | (Buy 1,to go short 12 contracts) | vould continue executing the strategy in this manner as p | prices cha",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -5378,9 +5378,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Selllimitorder | 133.046875 (Sell 1, to go short 13 contracts) | Current price and position | 133.00 (Short 12 contracts) | Buy limit order | 132.96875 (Buy 1, to go short 11 contracts)",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -5423,9 +5423,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": " for fast mean reversion | Equity | Vol | FX | Bond | Mean annual return | 15.0% | 23.5% | 17.1% | 11.4% | Costs (commission) | -1.0% | -2.3% | 一 | -1.2% | -1.3% | Average drawdown | -9.9% | -16.0% | 一 | -7.6% | 8.9% | Standard deviation | 27.4% | 31.3% | 23.5% | 26.1% | Sharpe ratio | 0.54 | 0.75 | 0.73 | 0.44 | Turnover | 57.4 | 49.1 | 63.9 | 53.0 | Skew | -0.96 | 2.31 | -0.34 | -0.65 | Lower tail | 3.35 | 4.20 | 2.95 | 3.38 | Upper tail | 1.78 | 2.17 | 1.79 | 1.86 | ce January 2013. /// asset classes for fast mean reversion | Metals | Energy | Ags | Median | Mean annual return | 6.1% | 0.6% | -1.6% | 10.7% | Costs (commission) | -1.0% | -0.3% | -1.8% | -1.0% | Average drawdown | -13.6% | -15.8% | -36.1% | -11.0% | Standarddeviation | 26.2% | 28.1% | 26.1% | 26.4%",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -5453,9 +5454,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sharpe ratio | 0.19 | 0.04 | -0.06 | 0.41 | Turnover | 59.4 | 57.1 | 59.4 | 57.4 | Skew | -0.74 | -1.00 | -0.92 | -0.82 | Lower tail | 4.30 | 3.29 | 3.21 | 3.35 | Upper tail | 1.68 | 1.93 | 1.99 | 1.86 | inceJanuary 2013. /// l, carry and mean reversion | Strategy nine | Strategy ten | Strategy twenty-six | Multiple trend | Carry | Fast mean reversion | Mean annual return | 13.8% | 8.7% | 17.6% | Costs | -1.1% | -0.7% | -3.1% | Averagedrawdown | -15.0% | -10.2% | -7.3% | Standard deviation | 17.5% | 15.3% | 22.0%",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -5473,9 +5474,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sharperatio | 0.79 | 0.56 | 0.80 | Turnover | 40.6 | 10.5 | 39.2 | Skew | 0.20 | -0.31 | -1.46 | Lowertail | 2.96 | 2.06 | 2.74 | Upper tail | 2.01 | 1.33 | 1.98 | for fast mean reversion are commissions only. For trend and carry they include bot! | costsandcommissions.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -5563,9 +5564,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "safer fast mean reversion | Equity | Vol | FX | Bond | Mean annual return | 9.8% | 16.3% | 10.0% | 18.3% | Costs (commission) | -0.6% | 1 | 1.2% | -0.7% | -0.7% | Average drawdown | -8.4% | -11. | 1.4% | -7.8% | -3.9% | Standard deviation | 21.5% | 27.1% | 18.3% | 18.4% | Sharpe ratio | 0.43 | 0.60 | 0.54 | 1.00 | Turnover | 81.3 | 68.4 | 92.1 | 77.6 | Skew | -0.77 | .41 | -0. | .27 | -0.11 | Lower tail | 5.77 | 10. | 0.85 | 4.52 | 4.10 | Upper tail | 1.92 | 2.83 | 2.22 | 2.32 | nce January 2013. /// safer fast mean reversion | Metals | Energy | Ags | Median | Mean annual return | 8.7% | 9.2% | 8.5% | 10.2% | Costs (commission) | -0.6% | -0.2% | -1.0% | -0.6%",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -5593,9 +5595,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Average drawdown | -11.5% | -9.1% | -12.5% | -8.1% | Standard deviation | 18.7% | 19.7% | 18.7% | 19.5% | Sharpe ratio | 0.43 | 0.47 | 0.46 | 0.54 | Turnover | 83.0 | 83.6 | 83.9 | 81.9 | Skew | -0.74 | -0.65 | -0.94 | -0.57 | Lower tail | 5.42 | 4.91 | 5.12 | 5.08 | Upper tail | 1.98 | 2.64 | 2.35 | 2.12 | sinceJanuary2013. /// original and safer fast mean reversion | Strategy nine | Strategy | Strategy twenty-six | Strategy twenty-seven | Multiple | ten | Fast mean | Safer, fast mean | trend | Carry | reversion | reversion | Mean annual | 13.8% | 8.7% | 17.6% | 31.6% | return | Costs | -1.1% | -0.7% | -3.1%* | -1.9%* | Average | -15.0% | -10.2% | -7.3% | -2.0% | drawdown",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -5613,9 +5616,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Standarddeviation | 17.5% | 15.3% | 22.0% | 14.8% | Sharperatio | 0.79 | 0.56 | 0.80 | 2.14 | Turnover | 40.6 | 10.5 | 39.2 | 65.7 | Skew | 0.20 | -0.31 | -1.46 | 1.36 | Lower tail | 2.96 | 2.06 | 2.74 | 2.29 | Upper tail | 2.01 | 1.33 | 1.98 | 2.13 | 米 | Costs for fast strategies are commission only and do not include spread costs on market | orders.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -5636,9 +5639,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2013 | Trend | Carry | Trend and | Mean | Safer mean | Carry | reversion | reversion | Trend (Strategy 9) | 1 | 0.15 | 0.88 | -0.24 | 0.34 | Carry (Strategy 10) | 1 | 0.50 | 0.08 | 0.01 | Trend and carry (Strategy 11) | 1 | -0.15 | 0.33 | Mean reversion (Strategy 26) | 1 | 0.43",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -5656,9 +5659,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Safermeanreversion | 1 | (Strategy 27) | Sadly, | putting | lessmoney | into the strategy v | would further reduce the | number",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5865,9 +5868,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 142: Selected US bond futures | Market | Annual standard | Multiplier | Minimum capital (t = | Risk adjusted | code | deviation, 0% | 20%, 4 contracts) | cost per trade | US 2- | ZT | 1.8% | 2000 | $74,000 | 0.0031 | year | US 5- | ZF | 4.7% | 1000 | $108,000 | 0.00091 | year | US 10- | ZN | 6.8% | 1000 | $160,000 | 0.0010 | year | US 20- | ZB | 13.1% | 1000 | $370,000 | 0.0017 | year",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -5885,9 +5889,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Correlation matrix of returns for US bond futur | 2-year | 5-year | 10-year | 20-year | 30-year | 2-year | 1 | 0.92 | 0.82 | 0.62 | 0.50 | 5-year | 1 | 0.96 | 0.81 | 0.70 | 10-year | 1 | 0.92 | 0.83 | 20-year | 1 | 0.96 | 30-year | 1 | rows,instrumentbin columns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5915,9 +5919,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "5-year | 10-year | 20-year | 30-year | 2-year | 2.5 | 4 | 7 | 10 | 5-year | 1.5 | 3 | 4 | 10-year | 2 | 3 | 20-year | 1.5 | s,instrument b in columns. ///  four contracts | 5-year | 10-year | 20-year | 30-year | 2-year | $83,000 | $200,000 | $600,000 | $1,000,000 | 5-year | $100,000 | $470,000 | $900,000 | 10-year | $600,000 | $1,500,000 | 20-year | $470,000 | ows, instrument b in columns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5935,9 +5939,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": " adjusted cost for different US bond futul | 5-year | 10-year | 20-year | 30-year | 2-year | 0.0063 | 0.0044 | 0.0022 | 0.0012 | 5-year | 0.0078 | 0.0024 | 0.0012 | 10-year | 0.0043 | 0.0015 | 20-year | 0.0030 | s,instrument b in columns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5984,9 +5988,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "rule | 2-year | 5-year | 10-year | 20-year | 30-year | 2-year | 0.17 | 0.18 | 0.40 | 0.20 | 5-year | -0.12 | 0.14 | 0.11 | 10-year | 0.20 | 0.10 | 20-year | 0.06 | Outright | 0.64 | 0.54 | 0.43 | 0.30 | 0.43 | rows, instrument b in columns. Final row is outright directional | formance. /// rule | 2-year | 5-year | 10-year | 20-year | 30-year | 2-year | 1.0 | 0.90 | 1.31 | 2.52 | 5-year | 1.18 | 1.36 | 3.47 | 10-year | 1.39 | 3.67 | 20-year | 6.40 | Outright | 1.32 | 0.95 | 1.03 | 1.25 | 1.74 | rows, instrument b in columns. Final row is outright directional | formance. /// er | MAC16 rule",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6014,9 +6018,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2-year|5-year | 10-year | 20-year | 30-year | 2-year | 3.42 | 3.19 | 3.01 | 3.02 | 5-year | 3.75 | 3.67 | 3.02 | 10-year | 3.38 | 3.12 | 20-year | 3.31 | Outright | 3.38 | 2.94 | 2.98 | 2.93 | 2.84 | rows, instrument b in columns. Final row is outright directional | formance. /// 6 bond future spreads trading EWMAC16 rule | 2-year | 5-year | 10-year | 20-year | 30-year | 2-year | 0.37 | 0.39 | 0.36 | 0.27 | 5-year | 0.14 | 0.23 | 0.20 | 10-year | 0.28 | 0.21 | 20-year | 0.18 | Outright | 0.71 | 0.94 | 1.0 | 0.90 | 0.40 | rows, instrument b in columns. Final row is correlation against | onal instrumenttradingrule.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6046,9 +6050,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2-year | 5-year | 10-year | 20-year | 30-year | 2-year | -0.07 | -0.06 | 0.06 | -0.13 | 5-year | -0.07 | 0.00 | -0.11 | 10-year | 0.25 | -0.08 | 20-year | -0.05 | Outright | 0.25 | 0.47 | 0.48 | 0.57 | 0.20",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6086,9 +6090,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2-year | 5-year | 10-year | 20-year | 30-year | 2-year | 0.37 | 0.57 | 0.68 | -0.53 | 5-year | -0.03 | 0.25 | -0.85 | 10-year | -0.09 | -0.93 | 20-year | 1.04 | Outright | -0.09 | 0.04 | -0.07 | 0.25 | 0.11 | rows, instrument b in columns. Final row is correlation against | onal instrumenttradingrule. /// ry60rule | 2-year | 5-year | 10-year | 20-year | 30-year | 2-year | 1.41 | 1.53 | 1.90 | 2.67 | 5-year | 1.45 | 1.84 | 3.20 | 10-year | 1.56 | 2.81 | 20-year | 2.14 | Outright | 1.85 | 2.31 | 2.19 | 2.03 | 2.70 | rows, instrument b in columns. Final row is correlation against | onal instrumenttradingrule. /// 6 bond future spreads trading carry60 rule | 2-year | 5-year | 10-year | 20-year | 30-year | 2-year | -0.47 | -0.5 | -0.41 | -0.16 | 5-year | -0.22 | -0.3 | -0.01 | 10-year | 0.01 | -0.02 | 20-year | 0.07 | Outright | 0.72 | 0.93 | 1.0 | 0.8 | 0.22",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6163,9 +6167,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 155: Position sizes for outright, spread and triple instruments | Contracts 2- | Contracts 5- | Contracts10- | Total notional | year | year | year | exposure | US 2-year | 11.6 | $2,300,000 | US 5-year | 8.2 | $920,000 | US 10-year | 5.5 | $650,000 | 1.5US5/US10 | +39.3 | -19.7 | $6,700,000 | 1.5US2/US5/0.25US10 | +26.3 | -35.1 | +8.8 | $10,400,000",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6192,9 +6196,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 156: Some examples of fixed income | triplets | Instrument a | Instrument b | Instrumentc | p (a,b) | p(b,c)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6232,9 +6236,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "US 2-year | US 5-year | US 10-year | 0.92 | 0.96 | US 10-year | US20-year | US30-year | 0.92 | 0.96 | German Schatz (2-year) | German Bund (10-year) | German Buxl (30-year) | 0.81 | 0.88 | JapaneseJGB(10-year) | US10-year | German Bund (10 year) | 0.59 | 0.79 | Italian BTP (10-year) | German Bund (10 year) | French OAT (10-year) | 0.79 | 0.83 | Table 157: Some examples of equity triplets /// able 157: Some examples of equity triplets | Instrument a | Instrument b | Instrument c | p (a,b)p (b,c) | S&P 400 (mid cap) | S&P 500 (large cap) | Russell2000(smallcap) | 0.89 | 0.84 | EUAuto | Eurostoxx50 | EU Utilities | 0.73 | 0.54 | DAX 30 | Eurostoxx 50 | CAC 40 | 0.97 | 0.97 | able 158: Some examples of triplets in the commodity futures market /// : Some examples of triplets in the commodity futures | Instrument a | Instrumentb | Instrument co (a,b) | p (b,c) | Soy Oil | Soybeans | Soy Meal |",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6262,9 +6266,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "acteristics of example triplets (a) | X | 人 | Na + Nb | Nc + Nb | US yield | 1.5 | 0.25 | 0.75 | 0.25 | Soy crush | 0.5 | 3.0 | 0.25 | 0.25 | Oil crack | 6 | 6 | 0.142857 | 0.142857 | acteristics of example triplets (b) /// haracteristics of example triplets (b) | Risk adjusted cost | Minimum capital | US yield | 0.0118 | $172,000 | Soy crush | 0.00169 | $1,900,000 | Oil crack | 0.000856 | $850,000 | crush triplet, synthetic price",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -6291,9 +6295,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1: Performance for EWMAC16 with different triplets | US yield | Soy crush | Oil crack | Mean annual return | -0.7% | 1.6% | 5.8% | Costs | -1.13% | -0.3% | -0.1% | Average drawdown | -30.5% | -32.8% | -12.6% | Standard deviation | 9.6% | 11.6% | 12.7% | Sharpe ratio | -0.07 | 0.14 | 0.46 | Turnover | 13.0 | 14.5 | 14.7 | Skew | 1.20 | 1.26 | 1.14 | Lower tail | 4.16 | 3.97 | 3.72 | Upper tail | 4.25 | 4.01 | 3.65 | Correlationwithinstrumentb | 0.36 | 0.96 | 0.92",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6314,9 +6318,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2: Performance for carry60 with different triplets | US yield | Soy crush | Oil crack | Mean annual return | 2.8% | 1.3% | 7.9% | Costs | -0.8% | -0.1% | -0.1% | Average drawdown | 15.3% | -28.9% | -9.4% | Standard deviation | 14.5% | 15.2% | 12.8% | Sharpe ratio | 0.19 | 0.09 | 0.62 | Turnover | 10.0 | 7.3 | 7.1 | Skew | -0.07 | 0.07 | 0.85 | Lower tail | 2.35 | 2.55 | 2.61 | Upper tail | 2.63 | 2.50 | 2.92 | Correlation with instrument b | 0.23 | 0.96 | 0.75 | Conclusion",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6373,9 +6377,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ntracts | Expiry a | Expiry b | Expiry c | Roll cycle | Eurodollar spread | 8th quarterly | 10th quarterly | Quarterly | (June 2024) | (December2024) | Eurodollar triplet | 8th quarterly| 1 | 10th quarterly | 12th quarterly| Quarterly",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6393,9 +6397,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(June 2024) | (December2024) | (June 2025) | WTI Crude spread | 2nd monthly | 8thmonthly | Monthly | (June 2022) | (December2022) | WTI Crudetriplet | 2nd monthly | 8thmonthly | 14th monthly | Monthly | (June 2022) | (December2022) | (June 2023) | VIX spread | 3rd monthly | 4th monthly | Monthly | (July 2022) | (August2022) | VIX triplet | 2nd monthly | 3rd monthly | 4thmonthly | Monthly | (June 2022) | (July 2022) | (August2022) | mple dates correct as of 1st May 2022.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6431,9 +6435,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "calendars | Expiry a|Expiry b | Expiry c | Total absolute notional exposure | Eurodollar outright | 13 | $3.2m | Eurodollar spread | +70 | -70 | $17.3m | Eurodollar triple | +120 | -240 | +120 | $118m | VIX outright | 3.63 | $104,000 | VIX spread | +11.2 | -11.2 | $640,000 | VIX triple | +18.9 | -37.7 | +18.9 | $2.15m | WTI Crude outright | 1 | $100,000",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6451,9 +6455,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "WTICrudeoutright | +2.23 | -2.23 | $446,000 | WTICrudeoutright | +2.16 | -4.33 | +2.16 | $866,000 | With $500,000 in capital and a risk target of 10%.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -6519,9 +6523,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "VIX | WTI Crude | Eurodollar | Meanannualreturn | -1.0% | 1.1% | 1.2%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6539,9 +6543,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Costs | -1.6% | -0.1% | -2.2% | Average drawdown | -12.9% | -4.6% | -14.7% | Standard deviation | 7.2% | 7.1% | 9.1% | Sharpe ratio | -0.14 | 0.15 | 0.13 | Turnover | 9.9 | 9.6 | 11.7 | Skew | 4.29 | 2.32 | 2.59 | Lower tail | 5.8 | 6.7 | 3.60 | Upper tail | 5.1 | 9.5 | 4.79 | Correlation with expiry b | 0.24 | 0.26 | 0.27 | lows correlation of returns for EWMAC16 spread strategy versus outrig | strategyonexpiryb.",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6559,9 +6563,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "6: Performance for carry60 with different calendar spi | VIX | WTI Crude | Eurodollar | Mean annual return | -2.4% | 4.0% | -1.2% | Costs | -4.3% | -0.1% | -2.4% | Average drawdown | -34.3% | -7.4% | -38.4% | Standard deviation | 20.8% | 14.9% | 18.6% | Sharpe ratio | -0.12 | 0.27 | -0.06 | Turnover | 12.4 | 7.82 | 9.3 | Skew | 0 | 0.84 | 0.73 | Lower tail | 1.93 | 3.68 | 1.28 | Upper tail | 1.81 | 5.52 | 1.43 | Correlationwith expiryb | 0.21 | 0.13 | -0.39 | lows correlation of returns for carry60 spread strategy versus outright c | expiryb.",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6579,9 +6583,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ": Performance for EWMAC16 with different calenda | VIX | WTI Crude | Eurodollar | Mean annual return | 1.0% | -1.6% | -4.2% | Costs | -2.9% | -0.1% | -3.9% | Average drawdown | 9.3% | -5.5% | -37.0% | Standard deviation | 8.4% | 4.3% | 4.8% | Sharpe ratio | 0.12 | -0.37 | -0.87 | Turnover | 8.6 | 7.9 | 8.1 | Skew | 1.49 | -2.53 | 0.47 | Lower tail | 5.89 | 7.80 | 5.67 | Upper tail | 6.94 | 4.79 | 4.67 | Correlation with expiry b | 0.06 | 0.12 | 0.18 | ows correlation of returns for EWMAC16 triplet strategy versus outrig",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6599,9 +6603,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3: Performance for carry60 with different calendar tri | VIX | WTI Crude | Eurodollar | Mean annual return | -2.4% | -0.2% | -0.7% | Costs | -7.0% | 0.1% | -4.6% | Average drawdown | -23.4% | -3.4% | -22.3% | Standard deviation | 14.8% | 8.3% | 14.5% | Sharpe ratio | -0.16 | -0.02 | -0.04 | Turnover | 15.1 | 8.1 | 7.4 | Skew | -0.54 | -0.15 | 5.28 | Lower tail | 2.95 | 3.76 | 3.66 | Upper tail | 3.08 | 3.40 | 4.63 | Correlationwith expiryb | 0.01 | 0.19 | 0.12 | lows correlation of returns for carry60 triplet strategy versus outright c | expiryb.",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6661,9 +6665,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ey characteristics of VIX expiries as of May 2 | Price | Volume | Open interest | Spot price | 28.48 | June 2022 | 29.45 | 67,000 | 123,000 | July 2022 | 30.13 | 33,200 | 59,000 | August 2022 | 30.11 | 10,400 | 48,000 | September 2022 | 30.15 | 7,000 | 21,000 | October 2022 | 30.10 | 5,500 | 13,400 | November 2022 | 29.55 | 3,000 | 9,500 | December 2022 | 28.60 | 1,100 | 4,900 | January 2023 | 28.95 | 30 | 217 | February 2023 | 29.125 | 0 | 0 | Liauidity",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -6681,9 +6685,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ble 170: Current volume for VIX expiries | Price | 0%  | Daily volume in contracts | USDriskvolume | June 2022 | 29.45 | 66.8% | 67,000 | $1,320 million | July 2022 | 30.13 | 51.5% | 33,200 | $510 million | August 2022 | 30.11 | 43.9% | 10,400 | $140 million | September 2022 | 30.15 | 36.1% | 7,000 | $75 million | October 2022 | 30.10 | 31.7% | 5,500 | $52 million | November 2022 | 29.55 | 30.5% | 3,000 | $27.1 million | December 2022 | 28.60 | 30.0% | 1,100 | $9.4 million | January 2023 | 28.95 | 29.6% | 30 | $270,000 | February 2023 | 29.125 | 29.3% | 0 | $0 | cidentally, it isn't always the case that liquidity falls away  | gradually as",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -6770,9 +6774,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "can be used for trading, and their advantages and disadvantages: | Market|Advantages: Cost is known (half the bid-ask spread for small orders). Will almost always | order | execute. | Disadvantage: Will always pay half the bid-ask spread. | Limit | Advantage: Can be cheaper than a market order. If we get filled at the best bid for a buy, | order | or best offer for a sell,weeffectivelygetpaid totradewith a negativespread cost. | Disadvantages: Cost is unknown, as is time to execution. Could end up being | significantly more expensive than a market order, if the market moves away from its | initiallevelbeforewegetfilled. | In its most basic form an execution algo works by switching between (a)",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -6796,9 +6801,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "co. | vhen I was explaining | how we set limit orders: | Sell limit order | 133.046875 (Sell1,t0 g0 short 13 contracts) | Current price and position | 133.00(Short12contracts) | Buy limit order | 132.96875 | (Buy1,togoshort 11 contracts) | remember, the price rose to 133.078125 in the following | no | may",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6836,9 +6841,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Newselllimit order | 133.09375 (Sell 1, to go short 14 contracts) | Current price and position | 133.078125(Short 13 contracts) | Modified buy limit order | 133.015625 (Buy 1, to go short 12 contracts) | let's consider | an | alternative |  method. Rather than  | 1 modifying | the /// e original price and create a new buy order. This leaves us with a | dder282 | 2 of limit orders, covering a wider range in the market: | Newselllimitorder | 133.09375 (Sell 1, t0 g0 short 14 contracts) | Currentprice and position | 133.078125(Short13contracts) | New buy limit order | 133.015625 (Buy 1, to g0 short 12 contracts) | Existing buy limit order | 132.96875 (Buy 1, to go short 11 contracts) | nen if the market trades down to 133 again, |  resulting in the | epos /// Existing sell limit order | 133.09375 (Sell 1,to g0 short 14 contracts) | Newselllimitorder | 133.046875 (Sell 1, to go short 13 cont",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6862,9 +6867,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Free cash | $498,850 | Initial margin | $1,150 | Total | $500,000 | outs anabsolute | limit on the",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -6892,9 +6897,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "in |  comes out of our free cash: | Free cash | $498,850 -$200 =$498,650 | Initial margin | $1,150 | Total | $499,800 | newe | go completely | crazy at this point, | driv /// get away with: another 433 contracts. | Free cash | $700 | Initial margin | $1,150 * 434 = $499,100 | Total | $499,800 | wasabad | move, as the S&P 500 drops",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -6912,9 +6917,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sparecash(elsewhere) | $250,000 | Freecash(account) | $248,850 | Initial margin | $1,150 | Total | $500,000 | tial advantages to doing this:",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6935,9 +6940,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "this: | Free cash | $250,000 | Initial margin | 235,000[worth $250,000] | Total | $500,000",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6985,9 +6990,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "payment: | $Freecash | $500,000 | Loan | (235,000) | Initial margin | 235,000 | Total | $500,000 | nless you do the explicit FX t /// ver | this loss: | Free cash | $228,730 | Initial margin | 235,000[worth $250,000] | Total | $478,730 | you | arean | FX | borrower, | then | you | wou /// ne loss: | $ Free cash | $500,000 | Loan | (255,000)[worth$271,270] | Initial margin | 235,000[w0rth$250,000] | Total | $478,730 | lat we get lucky and the market moves in ou /// surplus |  euros in our account: | Free cash | $228,730 | Free cash | 255,000[worth $271,270] | Total | $500,000",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -7161,9 +7166,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ore and after risk multiplier | No risk multiplier | After risk multiplier | Mean annual return | 27.3% | 27.2% | Costs | -0.9% | -0.9% | Average drawdown | -8.7% | -8.6% | Standard deviation | 20.7% | 20.5% | Sharpe ratio | 1.32 | 1.33 | Turnover | 50.3 | 50.0 | Skew | 0.59 | 0.55 | Lower tail | 1.88 | 1.84 | Upper tail | 1.75 | 1.71 | Alpha | 22.7% | 22.6% | Beta | 0.33 | 0.33",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -7280,9 +7286,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "he history of prices so far: | A | B | C | 2nd January 2022 | 100 | 3rd January 2022 | 100.2 | 6th January 2022 | 100.3 | 7th January 2022 | 99.9 | 100.2 | 8th January 2022 | 99.9 | 9th January 2022 | 98.7 | 99.1 | 10th January 2022 | 99.0 | 99.5 | 13th January 2022 | 99.9 | 14th January 2022 | 100.1 | hen we would have switched from one",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -7320,9 +7326,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "q  os a sn Adxa) p xa i  on n | A | B | C | Back-adjusted price | 2nd January 2022 | 100 | 3rd January 2022 | 100.2 | 6th January 2022 | 100.3 | 7th January 2022 | 99.9 | 100.2 | 8th January 2022 | 99.9 | 9th January 2022 | 98.7 | 99.1 | 10th January 2022 | 99.0 | 99.5 | -> | 99.5 | 13th January 2022 | 99.9 | -V | 99.9 | 14th January 2022 | 100.1 -> | 100.1 | take the difference in closing price between the current co /// on the roll date: | A | B | B adjusted | C | Back-adjustedprice | 2nd January 2022 | 100.0 | 3rd January 2022 | 100.2 | 6th January 2022 | 100.3 | 7th January 2022 | 99.9 | 100.2 | 100.2 + 0.5 =100.7 | 8th January 2022 | 99.9 | 99.9 + 0.5 =100.4 | 9th January 2022 | 98.7 | 98.7 + 0.5 = 99.2 | 99.1 | 10th January 2022 | 99.0 | 99.0 + 0.5 =99.5 | 99.5 | 99.5 | 13th January 2022 | 99.9 | 99.9 | 14th January 2022 | 100.1 | 100.1 | he B adjusted prices are then copied across",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -7360,9 +7366,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2nd January 2022 | 100.0 | 3rdJanuary2022 | 100.2 | 6th January 2022 | 100.3 | 7th January 2022 | 99.9 | 100.2 | 100.7-> | 100.7 | 8th January 2022 | 99.9 | 100.4-> | 100.4 | 9th January 2022 | 98.7 | 99.2-> | 99.1 | 99.2 | 10th January 2022 | 99.0 | 99.5 | 99.5 | 99.5 | 13th January 2022 | 99.9 | 99.9 | 14th January 2022 | 100.1 | 100.1 | now create adjusted prices for A: on the expiry date of 7th Januar /// 99.9 = 0.8; this is added to the prices for A: | A | A adjusted | B | B adjusted | 1Back-adjustedprice | 2nd January 2022 | 100.0 | 100 + 0.8 = 100.8 | 3rd January 2022 | 100.2 | 100.2 + 0.8 = 101.0 | 6th January 2022 | 100.3 | 100.3 + 0.8 = 101.1 | 7th January 2022 | 99.9 | 99.9 + 0.8 = 100.7 | 100.2 | 100.7 | 100.7 | 8th January 2022 | 99.9 | 100.4 | 100.4 | 9th January 2022 | 98.7 | 99.2 | 99.2 | 10th January 2022 | 99.0 | 99.5 | 99.5 | 13th January 2022 | 99.9 | 14th January 202",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -7400,9 +7406,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "7th January 2022 | 99.9 | 100.7 | 100.2 | 100.7 | 100.7 | 8thJanuary2022 | 99.9 | 100.4 | 100.4 | 9th January 2022 | 98.7 | 99.2 | 99.2 | 10thJanuary2022 | 99.0 | 99.5 | 99.5 | 13thJanuary2022 | 99.9 | 14thJanuary2022 | 100.1 | e'd continue this process until we had adjusted the oldest contract in c /// can just add new rows as follows: | C | Back-adjusted price | 2nd January 2022 | 100.8 | 3rd January 2022 | 101.0 | 6th January 2022 | 101.1 | 7th January 2022 | 100.7 | 8th January 2022 | 100.4 | 9th January 2022 | 99.1 | 99.2 | 10th January 2022 | 99.5 | 99.5 | 13thJanuary 2022 | 99.9 | 99.9 | 14th January 2022 | 100.1 | 100.1 | 15th January 2022 | 101.6 | 101.6 | ntinue until we were ready to roll on to a nev /// Hate (16th January) we get a price for both contracts: | C | D | Back-adjustedprice | 2nd January 2022 | 100.8 | 3rd January 2022 | 101.0",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -7430,9 +7436,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "6th January 2022 | 101.1 | 7th January 2022 | 100.7 | 8th January 2022 | 100.4 | 9th January 2022 | 99.1 | 99.2 | 10th January 2022 | 99.5 | 99.5 | 13th January 2022 | 99.9 | 99.9 | 14thJanuary 2022 | 100.1 | 100.1 | 15th January 2022 | 101.6 | 101.6 | 16th January 2022 | 101.0 | 101.5 | 101.0 | difference in price between the new contract D and /// difference to the entire back-adjusted price series: | C | D | Old back-adjusted price | New back-adjusted price | 2nd January 2022 | 100.8 | 100.8 + 0.5 = 101.3 | 3rd January 2022 | 101.0 | 101 + 0.5 = 101.5 | 6th January 2022 | 101.1 | 100.1 + 0.5 = | 101.6 | 7th January 2022 | 100.7 | 100.7 + 0.5 = 101.2 | 8th January 2022 | 100.4 | 100.4 + 0.5 = 100.9 | 9th January 2022 | 99.1 | 99.2 | 99.2 + 0.5 = 99.7 | 10th January 2022 | 99.5 | 99.5 | 99.5 + 0.5 = 100.0 | 13th January 2022 | 99.9 | 99.9 | 99.9 + 0.5 = 100.4 | 14th January 2022 | 100.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -7477,9 +7483,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "different times. | Instrument | Use weekly returnsfor the instrument sub-strategy,assuming that the given | weights and | instrument has all the capital available, i.e. an instrument weight and IDM of 1. | IDM calculation | Use all the available data for the correlation estimate.Floor negative correlations | (fixed) | at zero. | Instrument | Use weekly returns for the instrument sub-strategy, assuming that the given | weights and | instrument has all the capital available, i.e. an instrument weight and IDM of 1. | IDM calculation | (variable in | up to that point. Floor negative correlations at zero. | back-test) | Forecast | Use forecast values for each trading rule variation (not the returns). Use all | weights and | available historical data for the correlation estimate. Floor negative correlations | forecast | at zero. | diversification | Pooling: You can estimate a different correla",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -7512,9 +7518,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 172: US | bond | and interest rate | futures | in the Jumbo | portfolio",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -7552,9 +7558,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MarketcodeExchange | Currency | MultiplierFirst year with data | 2-year US | ZT | ECBOT | USD | 2000 | 2000 | 3-year US | Z3N | ECBOT | USD | 2000 | 2020 | 5-year US | ZF | ECBOT | USD | 1000 | 1989 | 10-year US | NZ | ECBOT | USD | 1000 | 1982 | 10-year Ultra US | TN | ECBOT | USD | 1000 | 2016 | 20-year US | ZB | ECBOT | USD | 1000 | 1978 | 30-year US | UB | ECBOT | USD | 1000 | 2010 | 5-yearUSERISSwap | LIW | ECBOT | USD | 1000 | 2020 | 10-year US Swap | N1U | ECBOT | USD | 1000 | 2013 | Eurodollar | GE | GLOBEX | USD | 2500 | 1984 | Table 173: Other bond and interest rate futures in the Jumbo portfolio /// Table 173: Other bond and interest rate futures in the Jumbo portfolio | Market code | Exchange | Currency | Multiplier | First year with data | 10-year French (OAT) | OAT | DTB | EUR | 1000 | 2012 | 2-year German (Schatz) | GBS | DTB | EUR | 1000 | 2007 | 5-year German (Bobl) | GB",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -7592,9 +7598,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "DowJonesindustrial | MYM | ECBOT | USD | 0.5 | 2002 | (micro) | Nasdaq (micro) | MNQ | GLOBEX | USD | 2 | 1999 | Russell1000Value | RSV | GLOBEX | USD | 50 | 2015 | Russell 2000 smallcap | M2K | GLOBEX | USD | 5 | 2015 | (micro) | S&P 400 midcap (e-mini) | EMD | GLOBEX | USD | 100 | 2002 | S&P 500 (micro) | MES | GLOBEX | USD | 5 | 1982 | Table 175: European equity index futures in the Jumbo portfolio /// Table 175: European equity index futures in the Jumbo portfolio | Market | Exchange | Currency | Multiplier | First year with | code | data | Dutch AEX | EOE | Euronext | EUR | 200 | 2009 | French CAC 40 | CAC40 | MONEP | EUR | 10 | 2009 | German DAX 30 | DAX | DTB | EUR | 1 | 2000 | Swiss SMI | SMI | SOFFEX | EUR | 10 | 2014 | EUDJ Small cap 200 | DJ200S | DTB | EUR | 50 | 2013 | EUSTOXXselectdividend | DJSD | DTB | EUR | 10 | 2009 | 30 | EU STOXX 600 | DJ600 | DTB | EUR | 50 | 2005 | ",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -7632,9 +7638,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 177: Asian equity index futures in the Jumbo portfolio | Market code | Exchange | Currency | Multiplier | First year with data | MSCI Asia | M1MS | DTB | USD | 100 | 2021 | FTSE China A | XINA50 | SGX | USD | 1 | 2011 | FTSE China H | XIN01 | SGX | USD | 2 | 2020 | Indian NIFTY | NIFTY | SGX | USD | 2 | 2002 | Japan NIKKEI | N225M | Osaka | JPY | 100 | 2011 | Japan NIKKEI 400 | JPNK400 | Osaka | JPY | 100 | 2015 | Japan Mothers index | TSEMOTHR | Osaka | JPY | 1000 | 2018 | Japan TOPIX | MNTPX | Osaka | JPY | 1000 | 2010 | Korea KOSDAQ | KOSDQ150 | Korea | KRW | 10000 | 2020 | Korea KOSPI | K200 | Korea | KRW | 250000 | 2014 | MSCI Singapore | SSG | SGX | SGD | 100 | 2001 | FTSE Taiwan | TWN | SGX | USD | 40 | 2020 | Volatility /// able 178: Volatility futures in the Jumbo portfolio | Marketcode | Exchange | Currency | Multiplier | First year with data | VIX | VIX | CFE | USD | 100",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -7672,9 +7678,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "GBP/USD | GBP | GLOBEX | USD | 62500 | 1975 | JPY/USD | JPY | GLOBEX | USD | 12500000 | 1977 | NOK/USD | NOK | GLOBEX | USD | 2000000 | 2002 | NZD/USD | NZD | GLOBEX | USD | 100000 | 2003 | SEK/USD | SEK | GLOBEX | USD | 2000000 | 2002 | Cable 180: Cross and EM FX futures in the Jumbo portfolio /// Table 180: Cross and EM FX futures in the Jumbo portfolio | Market code | Exchange | Currency | Multiplier | First year with data | EUR/GBP | RP | GLOBEX | GBP | 125000 | 1999 | EUR/JPY | RY | GLOBEX | JPY | 125000 | 1999 | BRE/USD | BRE | GLOBEX | USD | 100000 | 1995 | USD/Offshore CNH | UC | SGX | CNH | 100000 | 2013 | INR/USD | SIR | GLOBEX | USD | 5000000 | 2015 | MXP/USD | MXP | GLOBEX | USD | 500000 | 1995 | RUR/USD | RUR | GLOBEX | USD | 2500000 | 2003 | USD/SGD | SND | SGX | SGD | 100000 | 2020 | Metals and /// Table 181: Metal and crypto futures in the Jumbo portfolio | Marketcode | E",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -7702,9 +7708,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 182: Energy futures in the Jumbo portfolio | Market code | Exchange | Currency | Multiplier | First year with data | Brent Crude last day | BZ | NYMEX | USD | 1000 | 2020 | WTI Crude (mini) | QM | NYMEX | USD | 500 | 1988 | Gas last day | HH | NYMEX | USD | 10000 | 2006 | Gasoline | RB | NYMEX | USD | 42000 | 1985 | Henry Hub Gas (mini) | QG | NYMEX | USD | 2500 | 1990 | Heating Oil | HO | NYMEX | USD | 42000 | 1980 | Agricultural /// Table 183: Agricultural futures in the Jumbo portfolio | Market code | Exchange | Currency | Multiplier | First year with data | Bloomberg Commodity | AIGCI | ECBOT | USD | 100 | 2006 | Cheese | CSC | GLOBEX | USD | 20000 | 2010 | Corn | ZC | ECBOT | USD | 5000 | 1972 | Feeder Cattle | GF | GLOBEX | USD | 50000 | 1977 | Lean Hogs | HE | GLOBEX | USD | 40000 | 1974 | Live Cattle | LE | GLOBEX | USD | 40000 | 1971 | ZO | ECBOT | USD | 5000 | 1970 | Red ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

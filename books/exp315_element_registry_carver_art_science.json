@@ -7,7 +7,7 @@
   "total_pages": 437,
   "fig_pages": 75,
   "structures": 135,
-  "ocr_covered": 4
+  "ocr_covered": 75
  },
  "pages": [
   {
@@ -133,9 +133,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "We can visualise the data like this: | 01 | 02 | 03 | 04 | 05 | 06 | 07 | 80 | 60 | 10 | 11 | 12 | 13 | A | A | A | A | A | A | A | A | A | A | A | A | A | A | B | c | C | C | C | C | C | D | D | D | D | D | D | D | D | D | D",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -183,9 +183,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | A | A | A | A | A | A | A | A | A | A | A | A | A | A | B | B | B | B | B | B | B | B | B | B | D | D | D | D | D | D | D | D | D | D | D | D | Each column is a year of performance,where‘01'is 2001,‘02'is 2002,‘10'is 2010 and s0 /// up with a series like this: | L | 2 | 3 | 4 | 5 | 9 | 7 | 8 | 9 | 10 | 12 D | 16 A | 03A | 24 A | 10 D | 25 A | 06 C | 26 A | 18 A | 07C | 1.1 | 12 | 12 | 14 | 15 | 16 | 1.7 | 18 | 10 | 20 /// 12D | 16A | 03A | LOD | 25A | 06C | 26A | 1oA | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 18 B | 22 B | 18 A | 18 B | 23 B | 10 C | 07 A | 22 B | 07 D | 16 A | Eachboxincludes the stock and the year ofperformance.For example,12Din the firstbox /// calculating a CAGR for each new artificial 20-year history: | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -431,9 +431,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Category | Sub-category | Stocks | ETFS | Crypto | Trading cost | Slippage",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -525,9 +525,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "deviation | % | 10% | 0.5% | 1.0% | 1.5% | 2.0% | 2.5% | 3.5% | 4.5% | 5.5% /// 10% | 0.5% | 1.0% | 1.5% | 2.0% | 2.5% | 3.5% | 4.5% | 5.5% | 15% | 0.4% | 1.1% | 1.9% | 2.6% | 3.4% | 4.9% | 6.4% | 7.9% /// 15% | 0.4% | 1.1% | 1.9% | 2.6% | 3.4% | 4.9% | 6.4% | 7.9% | 20% | 0.0% | 1.0% | 2.0% | 3.0% | 4.0% | 6.0% | 8.0% | 10.0% /// 20% | 0.0% | 1.0% | 2.0% | 3.0% | 4.0% | 6.0% | 8.0% | 10.0% | 25% | -0.6% | 0.6% | 1.9% | 3.1% | 4.4% | 6.9% | 9.4% | 11.9% /// 25% | -0.6% | 0.6% | 1.9% | 3.1% | 4.4% | 6.9% | 9.4% | 11.9% | 30% | -1.5% | 0.0% | 1.5% | 3.0% | 4.5% | 7.5% | 10.5% | 13.5% /// 30% | -1.5% | 0.0% | 1.5% | 3.0% | 4.5% | 7.5% | 10.5% | 13.5% | 40% | -4.0% | -2.0% | 0.0% | 2.0% | 4.0% | 8.0% | 12.0% | 16.0%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -560,9 +560,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "standard | usingmedian | uslingcautious | deviation% | SR | SR | Volatility (e.g., VXX) | 75.0% | 30.0% | 18.8%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -580,9 +580,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "standard | usingmedian | uslingcautious | deviation% | SR | SR | S&P500 | 2 × Long | 36.0% | 14.4% | 9.0%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -600,9 +600,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "standard | returnusing | returnusing | deviation% | medianSR | cautiousSR | US government | 2×Short | 8.6% | -3.4% | -4.3%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -644,9 +644,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MedlanSR, | MedianSR, | MedlanSR, | Average | crypto | ETFs | stocks | medianSR | N=60 | 0.24 | 0.13 | 0.19 | 0.18",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -691,9 +691,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In this part of the book, I will explain the rules required to get to the | point where you can trade a single instrument, using a basic trading | strategy. The strategy will consist of: |  your opening methods: how you decide when to open a position | (chapterfive) | the scientific rules of position sizing (chapter six) | further rules for determining when a position should be closed | (chapterseven) | · how to combine methods and rules into a strategy (chapter eight). | OceanofpDF.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -830,9 +830,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "devlatlon | % | 10% | 5.5% | <1% | <1% | 4.2% | <1% | <1% | <1% | <1% /// 10% | 5.5% | <1% | <1% | 4.2% | <1% | <1% | <1% | <1% | 15% | 14.3% | <1% | <1% | 12.4% | 1.0% | <1% | 4.7% | <1% /// 15% | 14.3% | <1% | <1% | 12.4% | 1.0% | <1% | 4.7% | <1% | 20% | 21.9% | <1% | <1% | 19.3% | 4.2% | <1% | 10.6% | <1% /// 20% | 21.9% | <1% | <1% | 19.3% | 4.2% | <1% | 10.6% | <1% | 25% | 26.1% | <1% | <1% | 24.4% | 8.3% | <1% | 15.9% | 2.2% /// 25% | 26.1% | <1% | <1% | 24.4% | 8.3% | <1% | 15.9% | 2.2% | 50% | 37.4% | 5.5% | <1% | 36.4% | 24.4% | 4.2% | 30.8% | 15.9% /// 50% | 37.4% | 5.5% | <1% | 36.4% | 24.4% | 4.2% | 30.8% | 15.9% | 100% | 43.6% | 21.2% | 5.5% | 43.1% | 36.5% | 19.3% | 40.1% | 30.8%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -984,9 +984,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(D) | (F) | COTTTS | (E ÷F) | AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18.2 | (fractional) /// AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18.2 | (fractional) | AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18 /// AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18 | SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8.33 | (fractional) /// SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8.33 | (fractional) | SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8 /// SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8 | BTC | 20% | $5,000 | 38% | 53% | 53% | $2,650 | $100K | 0.0265 | (fractional) /// BTC | 20% | $5,000 | 38% | 53% | 53% | $2,650 | $100K | 0.0265 | (fractional) | Note:For AAPL and SPY, two rows are shown,depending on whether we can take fractional positions.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1040,9 +1040,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "target risk, this will be impossible if the instrument has an annual percentage standard | deviation which is substantially below that target. Assuming our risk target is correct, | we'd ultimately end up with a lower CAGR, and hence less money. | One way out of this conundrum is to use leveraged ETFs. Roughly speaking, if we have | double leverage on an ETF, we expect to double our risk, and also our return. There are | a couple of problems with leveraged ETFs, though, as I discussed in chapter one. Firstly, | the daily reset of leveraged ETFs can damage returns if they are held for long periods. | Secondly, leveraged ETFs have higher costs. With those warnings in mind, let's see | what happens to performance when we trade with leveraged ETFs. | Consider the performance data in Table 24. This shows what happens if we trade the | simple trend method with the strategy outlined in this cha",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1069,9 +1070,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The trading plan outlined in chapter eight is perfectly adequate, but it | instrument, and with just a single opening method: either the simple | In this part of the book, I explain how to improve this strategy by | diversifying. | Chapter nine explains how to trade multiple instruments from a pool, |     ns o   s no | Chapter ten covers trading with a portfolio of different instruments, | holding multiple positions at any one time. | Chapter eleven details the process of diversifying by adding | additional methods for opening trades. | The grid below shows how these improvements can be combined in | different ways. Each row is a valid strategy. Numbers in brackets show | the relevant chapters. | Single | Pool of | Portfolio of | Single | Additional | instrument | instruments | instruments | method | methods | (8) | (6) | (10) | (8) | (11) | OceanofPDF.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1140,9 +1141,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "S&P5u0anu.. | ETFS | CAGR | Annuarstandara | SR | deviation | 2xleveragedlong- | SPY& | 10.0% | 17.5% | 0.63 | durationLSbonds | LIRT",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1352,9 +1353,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "This part of the book explains how to improve the rules that part two used to manage trade | sizing and position closing. There are three alternatives to choose from, and they are mutually | exclusive: you can only use one at a time. You should, however, read them in order, as each | one builds on concepts introduced in earlier chapters. | ·Chapter twelve explains when and how to adjust position sizing and stop losses when risk | changes. |  Chapter thirteen covers an alternative method for closing trades which does not use stop | losses, and instead uses forecast-based stops. | Chapter fourteen combines these two ideas in a continuous portfolio trading strategy | which adjusts positions as forecast levels and risk change. | As I will explain in each chapter, not all of these improvements are suitable for every trader. | The grid below shows how these modifications can be combined with t",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1482,9 +1485,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NO | 5%0 | 10% | ZU%0 | 30% | 40% | %nC | method | buffer | 52 | 7 | 1.14 | 1.12 | 1.10 | 1.08 | 1.06 | 1.05 | 1.04 /// 52 | 7 | 1.14 | 1.12 | 1.10 | 1.08 | 1.06 | 1.05 | 1.04 | 36 | 14 | 1.19 | 1.15 | 1.13 | 1.10 | 1.08 | 1.06 | 1.05 /// 36 | 14 | 1.19 | 1.15 | 1.13 | 1.10 | 1.08 | 1.06 | 1.05 | 17 | 30 | 1.32 | 1.26 | 1.21 | 1.15 | 1.12 | 1.10 | 1.08 /// 17 | 30 | 1.32 | 1.26 | 1.21 | 1.15 | 1.12 | 1.10 | 1.08 | 12 | 60 | 1.42 | 1.35 | 1.28 | 1.19 | 1.15 | 1.12 | 1.09 /// 12 | 60 | 1.42 | 1.35 | 1.28 | 1.19 | 1.15 | 1.12 | 1.09 | 10 | 90 | 1.50 | 1.40 | 1.31 | 1.25 | 1.19 | 1.18 | 1.13 /// 10 | 90 | 1.50 | 1.40 | 1.31 | 1.25 | 1.19 | 1.18 | 1.13 | 5 | 180 | 2.06 | 1.84 | 1.67 | 1.54 | 1.40 | 1.26 | 1.21",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1586,9 +1589,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Scenario | Forecast | ACcoumt | mstrumemt | Price | PosTtTon | value | risk | 8 | 5 | $5,000 | 20% | $100 | 12.5",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1662,9 +1665,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "5%0 | 10% | ZU%0 | 30%0 | 40% | 50%0 | method | buffer | 52 | 7 | 1.40 | 1.39 | 1.32 | 1.30 | 1.28 | 1.25 | 1.20 /// 52 | 7 | 1.40 | 1.39 | 1.32 | 1.30 | 1.28 | 1.25 | 1.20 | 36 | 14 | 1.42 | 1.42 | 1.41 | 1.39 | 1.34 | 1.29 | 1.23 /// 36 | 14 | 1.42 | 1.42 | 1.41 | 1.39 | 1.34 | 1.29 | 1.23 | 17 | 30 | 2.65 | 2.62 | 2.59 | 2.49 | 2.39 | 2.28 | 2.16 /// 17 | 30 | 2.65 | 2.62 | 2.59 | 2.49 | 2.39 | 2.28 | 2.16 | 12 | 60 | 2.83 | 2.79 | 2.73 | 2.62 | 2.48 | 2.31 | 2.13 /// 12 | 60 | 2.83 | 2.79 | 2.73 | 2.62 | 2.48 | 2.31 | 2.13 | 10 | 90 | 2.95 | 2.91 | 2.82 | 2.64 | 2.46 | 2.22 | 2.04 /// 10 | 90 | 2.95 | 2.91 | 2.82 | 2.64 | 2.46 | 2.22 | 2.04 | 5 | 180 | 3.06 | 2.98 | 2.84 | 2.65 | 2.46 | 2.25 | 2.08",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1721,9 +1724,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MSFT | JPM | WMT | Instrumentrisk | 60% | 30% | 30%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1926,9 +1929,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Hit | one | Two | One | Two | Three | SIX | One | rate | week | weeks | month | months | months | months | year | 20% | -2.5 | -1.7 | -1.2 | -0.87 | -0.71 | -0.50 | -0.35 /// 20% | -2.5 | -1.7 | -1.2 | -0.87 | -0.71 | -0.50 | -0.35 | 30% | -1.7 | -1.1 | -0.85 | -0.57 | -0.45 | -0.34 | -0.21 /// 30% | -1.7 | -1.1 | -0.85 | -0.57 | -0.45 | -0.34 | -0.21 | 40% | -0.86 | -0.55 | -0.42 | -0.30 | -0.23 | -0.17 | -0.13 /// 40% | -0.86 | -0.55 | -0.42 | -0.30 | -0.23 | -0.17 | -0.13 | 45% | -0.39 | -0.32 | -0.24 | -0.13 | -0.12 | -0.06 | -0.05 /// 45% | -0.39 | -0.32 | -0.24 | -0.13 | -0.12 | -0.06 | -0.05 | 50% | 0 | 0 | 0 | 0 | 0 | 0 | 0 /// 50% | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 55% | 0.43 | 0.27 | 0.16 | 0.18 | 0.15 | 0.08 | 0.04",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1996,9 +1999,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Hit | one | Two | One | Two | Three | SIX | One | rate | week | weeks | month | months | months | months | year | 30% | -0.15 | -0.16 | -0.11 | -0.09 | -0.07 | -0.06 | -0.04 /// 30% | -0.15 | -0.16 | -0.11 | -0.09 | -0.07 | -0.06 | -0.04 | 40% | 0.82 | 0.47 | 0.31 | 0.20 | 0.19 | 0.14 | 0.11 /// 40% | 0.82 | 0.47 | 0.31 | 0.20 | 0.19 | 0.14 | 0.11 | 45% | 1.2 | 0.74 | 0.48 | 0.36 | 0.30 | 0.20 | 0.15 /// 45% | 1.2 | 0.74 | 0.48 | 0.36 | 0.30 | 0.20 | 0.15 | 50% | 1.5 | 0.95 | 0.64 | 0.43 | 0.39 | 0.26 | 0.19 /// 50% | 1.5 | 0.95 | 0.64 | 0.43 | 0.39 | 0.26 | 0.19 | 55% | 1.8 | 1.2 | 0.81 | 0.58 | 0.46 | 0.31 | 0.22 /// 55% | 1.8 | 1.2 | 0.81 | 0.58 | 0.46 | 0.31 | 0.22 | 60% | 2.1 | 1.4 | 0.97 | 0.65 | 0.51 | 0.36 | 0.25",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2040,9 +2043,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "calculation | instrument | fromapool | instruments | (chapternine) | chapterten) | Trades (SR for each | 1 | 1 | 1 | instrument)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2110,9 +2113,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Length of history | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | SR | months | months | vear | vears | vears | vears | vears | vears | vears /// 10 | 20 | SR | months | months | year | years | years | years | years | years | years | ess | 2.0 | 1.41 | 1.00 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | han /// than | 2.0 | 2.0 | 2.08 | 1.47 | 1.04 | 0.74 | 0.60 | 0.52 | 0.47 | 0.33 | 0.23 | or /// or | more | TADLLE | 4o. /// Length of history | SR | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | months | months | vear | vears | vears | vears | vears | vears | vears /// SR | 10 | 20 | months | months | year | years | years | years | years | years | years | ess | 2.01 | 1.42 | 1.01 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | han",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2180,9 +2183,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Length of history | SR | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | months | months | vear | vears | vears | vears | vears | vears | vears /// SR | 10 | 20 | months | months | year | years | years | years | years | years | years | ess | 2.02 | 1.43 | 1.01 | 0.71 | 0.58 | 0.51 | 0.45 | 0.32 | 0.23 | han /// tnan | 1.0 | 1.0 | 2.08 | 1.47 | 1.04 | 0.74 | 0.60 | 0.52 | 0.47 | 0.33 | 0.23 | to /// to | 2.0 | 2.0 | 2.31 | 1.63 | 1.15 | 0.82 | 0.67 | 0.58 | 0.52 | 0.37 | 0.26 | or /// or | more | TABLE50: | TODV /// Length of history | SR | 3 | 6 | 1 | 2 | 3 | 5 | 10 | 20 | months | months | ear | vears | vears | vears | vears | vears | vears",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2246,9 +2249,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Length ofhistory | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | months | months | vear | vears | vears | vears | vears | vears | vears /// 10 | 20 | months | months | year | years | years | years | years | years | years | 2.0 | 1.41 | 1.00 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | unty /// SR | 2.0 | 1.41 | 1.00 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | uncertainty | SRlower | -1.3 | -0.62 | -0.15 | 0.19 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 | hound /// SRTower | -1.3 | -0.62 | -0.15 | 0.19 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 | bound | SRtouse | 0.20 | 0.20 | 0.20 | 0.20 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 /// SRtouse | 0.20 | 0.20 | 0.20 | 0.20 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 | You can see thatit isn't until wehavebeentrading for three vears that weget",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2350,9 +2353,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "cnanges | uevtatronrol | price changes | 23 | 112.3 | =(A23- | =(B23/ | =STDEV(B3:B23) | =16*D23/A23 | 12_00%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2370,9 +2373,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "cmanges | price changes | 33 | 1790 | =(A33- | =(B33/ | =STDEV(B4:B33) | =19*D33/A33 | 270_4 | 15-60/",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2436,9 +2439,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "A | B | C | D | E | F | G | 1 | Date | Forecast | Price | Daily | Price | Future | Future | ctandard | riek /// orprice | ameau | price | changes | change | 2 | 5/1/2026 | 14.2 | 102.1 | 1.5 | =C9 | =E2-C2 | =F2/D2 | 072 /// 5/172026 | 14.Z | 1UZ.1 | 1.5 | -FZ/DZ | 97.2 | -4.9 | -3.3 | 3 | 6/1/2026 | 12.3 | 99.6 | 1.4 | =C10 | =E3-C3 | =F3/D3 /// 07172026 | 1Z.3 | 99.0 | 1.4 | OT | FE3-C3 | FF3/D3 | 99.3 | -0.3 | -0.2 | 4 | 7/1/2026 | 9.7 | 95.4 | 1.5 | =C11 | =E4-C4 | =F4/D4 | 100 | Q /// 7717Z026 | 'C6 | 1.5 | -E4-C4 | -F47D4 | 100.2 | 4.8 | 3.2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2506,9 +2509,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "5 | 8/1/2026 | 8.4 | 92.1 | 1.6 | =C12 | =E5-C5 | =F5/D5 | 101 | Q | 6_1 /// 8.4 | 9Z.1 | 1.o | 12 | FEO-C5 | F/D | 101.9 | 9.8 | 6.1 | 6 | 9/1/2026 | 3.2 | 94.3 | 1.4 | =C13 | =E6-C6 | =F6/D6 | 102 | Q | Q /// 97172026 | .2 | 94.3 | 1.4 | FE0-C6 | FFO/Do | 103.1 | 8.8 | 6.3 | 7 | 10/1/2026 | 3.2 | 94.3 | 1.4 | =C14 | =E7-C7 | =F7/D7 | 08_6 /// 10717Z026 | .2 | 94.3 | AIO= | 一二 | -F/U | 98.6 | 4.3 | 3.1 | 8 | 11/1/2026 | 3.2 | 94.3 | 1.4 | =C15 | =E8-C8 | =F8/D8 | 5 /// 9Z0ZITITT | 3.2 | 94.3 | 1.4 | CTO | FEO-LO | -FO/DO | 93.5 | -0.8 | -0.6 | 9 | 12/1/2026 | -1.2 | 97.2 | 1.5 | =C16 | =E9-C9 | =F9/D9 /// 127172026 | 97.2 | -C10 | -E9-C9 | -F9/D9 | 92.9 | -4.3 | -2.9 | 10 | 13/1/2026 | -2.5 | 99.3 | 1.4 | =C17 | =E10- | =F10/D10 | C1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2588,9 +2591,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "A | B | D | E | F | G | 1 | Price | Index | Daily | Daily | Risk-normalised | Risk-normalised | Forecast | price | standard | standard | return | returnforindex /// changes | changes | forindex | 2 | 100 | 500.0 /// 2 | 100 | 500.0 | 3 | 99.9 | 508.8 /// 3 | 99.9 | 508.8 | 4 | 98.6 | 504.5 /// 4 | 98.6 | 504.5 | 5 | 98.6 | 509.5 /// 5 | 98.6 | 509.5 | 9 | 98.6 | 511.9",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -2713,9 +2716,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "price.See offer | t class definition,ref1 | R.SeeAverage True Range | tralia, ref1n, ref2, | ref3 | ref4 | rage | True Range, ref1n, ref2, ref3, | ref4 /// n,ref1 | eme volatility, ref1, ref2, ref3, ref4, ref5 | ative growth rate paradox, ref1, ref2 | ition sizing, ref1, ref2 | 2(seealso | position sizing: maximum | 1 shareprice checks | .See | United Kingdom | rage commissions, ref1, ref2, ref3 | S | ket shops, ref1 /// OSID | continuous trading: buffer width cost mitigation | ngE |  position adjustments, ref1, ref2, | ref3,1 | ref4 | 4.1 | ref5 | ffects, ref1, ref2 | ref1 | ref2 | ref3 | ref4 /// GR.See | compoundannual | growthrate | rting, ref1, ref2 | rry-picking, ref1, ref2, ref3, ref4, ref5, ref6",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2763,9 +2766,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "growthrate | mula, ref1, ref2, | ref3,ref4, ref5 | outcomes, | ref1, ref2, ref3, ref4 | effects,ref1,ref2,ref3,ref4,re5, | ref6 | omparison, ref1, ref2, ref3, ref4, ref5 | evaluation, ref1, ref2, | ,ref3 | 3,ref4,ref5 | al | inds, ref1 /// unds, ref1 | significancetesting, | ref1n, ref2, ref3 | ng. See adjustment trades: continuous trading execution | ost mitigation, ref1, ref2, ref3, ref4 | gthposition sizing,ref1,ref2 | ratio updates,ref1,ref2,ref3,ref4 | lods. See opening method: convergent methods | 6.See | equities:corporateactions | rmula, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9 /// lget | lation formula, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9 | mum trading frequency derivation, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10 | nagement, ref1,ref2 | eting, ref1, ref2 | lation and tracking, ref1, ref2, ref3, ref4, ref5, ref6, ref7 | and exit fe",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -2833,9 +2837,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ntralised finance, | ref1n, | ,ref2n,ref3,ref4,ref5,ref6 | nsive stocks, ref1, ref2,ref3 | decentralised finance | al | currency.Seecryptocurrency | ct Market Access, ref1, ref2. See also limit order: market maker strategies | retetrader | ntinuoustradingl | limitations, ref1, ref2, | ref3 /// 1.See | expert advisor | ectivedatapoints.See | 2confidenceinterval:calculationbounds | ghty percent limit rule, ref1 | portfolio exemptions,ref1,ref2,ref3,ref4,ref5,r | ref6n, ref7 | (seealso | uities | corporateactions,ref1, | ref2n,ref3 | ref4n, ref5 /// f2t, ref3, ref4, ref5, ref6, ref7,ref8,ref9(see also commissions and taxes | ariations, ref1, ref2 | arkets,ref1,ref2t | thods,ref1 | n limitations,ref1, ref2,ref3 | rkets,ref1,ref2t, ref3 | applications,ref1 | nership,ref1,ref2n,ref3,ref4 | formance, ref1, ref2, ref3n, ref4, ref5, ref6t, ref7, ref8, ref9, ref10, ref11, ref12, ref13, | 5,ref16,r",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2893,9 +2897,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1.SeeUnitedKingdom | ncial transactions tax, ref1 | d costs.Seealsocostbudget;costmanagement | alculation and budgeting, ref1, ref2, ref3 | acking and verification, ref1, ref2 | 1crash protection,ref1 | ndex | cast /// aling, ref1, ref2n, ref3, ref4, ref5, ref6, ref7, ref8n, ref9 | iding applications, ref1, ref2 | od aggregation, ref1, ref2n, ref3, ref4, ref5n, ref6n, ref7, ref8, ref9n, ref10, ref11 | es as exit signals,ref1,ref2,ref3,ref4, ref5,ref6,ref7,ref8,ref9,ref10,ref11 | ation process,ref1,ref2 | toploss | erequisites,ref1, ref2, | ref3 /// implementation, ref1, | ,ref2 | rizon, ref1,ref2,ref3,ref4 | look-back periods, ref1, ref2, 1 | ref3, ref4, ref5 | ction mapping, ref1, ref2, ref3 | lency relationship,ref1, ref2, r | ref3,ref4, ref5,ref6,ref7,ref8, ref9, ref10,ref11, ref12n, | rizonrelationships,ref1 /// recasting horizon relationships, ref1 | recast scalar,ref1,ref2,ref3 | r",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2943,9 +2947,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "rison, ref1 | ref2 | ref3 | ref4 | ref5 | ref6n, ref7 | ref8 | ulations, ref1, | ref2 | ref3 | ref4 | ref5 | ref6 | (seealso | stop losses: calculating stop /// raged ETFs, ref1. See also exchange traded fund: le | order, ref1, ref2, | ref3 | arket maker strategies, ref1, ref2, ref3, | 3,ref4 | gative slippage benefits, ref1, ref2 | op-loss order execution, ref1n, ref2, ref3, ref4 | r regression, ref1 | E.SeeLondonMetalExchange | HonMetalExchange | nysical trading ring, ref1 /// 1.See | moving | average | C.See | moving | average | crossover | rketorder,ref1, | ref2 | ref3n,ref4 | ref5. | ref6,ref7 | crosoft | ack-testingperformance, | ref1, | ref2, | ref3 | ref4 /// ance, | ref1, ref2, ref3, ref4 | trading example, ref1, ref2, ref3 | liosizinge | example, ref1, ref2 | oss testing, ref1 | (see also stop losses: forecast-based stops | titution example, ref1 | ef2, ref3 | ver, | ref1, | re",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -2993,9 +2998,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "is relative premia, | ref1 | ethods,ref1,ref2, | ref3 | 1 | ref4 | hods,ref1,ref2, 1 | ref3, ref4, ref5 | orizon calibration, ref1, ref2, | ref3, ref4 | lod combinations,ref1,r | ref2, | ref3 | ref4, ref5, ref6, ref7, | ref8n, ref9 | s | ethod aggregation | evaluation,ref1 | ref2 | ref3 | ref4, | ref5 | ref6 | ref7 | ref8 | ref9 /// multiple method combinations,ref1, | ,ref2, | ,ref3,ref4,ref5, | ,ref6,ref7 | ref8n, ref9 | (see also forecast: | multiple method aggregation | performance evaluation,ref1 | 1,ref2,ref3,ref4,ref5, | ,ref6,re7,ref8,ref9 | quantifyingforecasts,ref1,ref2,ref3 | 3,ref4,ref5,ref6 | (seealsoforecastscalar) | role in trading strategy, ref1 | subjective versus systematic approaches, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, | 3,ref9 | 9,ref10 | ref11, ref12 (see also scientific rules for trade management: versus artistic discretion | overfitting | historicaldat",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3053,9 +3058,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "calibration, ref1. | ref2 | ref3 | ref4 | ref5 | ref6 | ref7 | ref8 | ref9 | ref10 | ref11 | rison,！ | ref1, | ref2 | ref3 | ref4 | ref5 | ref6 | ref7 | ref8 | ref9 | ref10 | ref11 | ref12 | levels, ref1 /// ref13 | optimal Kelly criterion levels, ref1 | leeping point adjustments, ref1. | ref2n,ref3, | ref4n,ref5 | ref6 | 1. See relative strength index /// 三-2 | mula,ref1,ref2, | ref3,ref4,ref5,ref6,ref7 | ual | growth rate conversion,ref1,ref2,ref3 | ervals,ref1 | calibration, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10, ref11, ref12 | relationship, ref1 /// thod, | ref1n | ilation, ref1, ref2, | ref3, ref4, ref5 | formancetesting, | ref1, ref2, | ref3, | 5.1 | ref4, ref5, ref6, ref7, ref8, ref9 | rizon calibration, ref1, ref2, | ref3 | ref4, ref5, ref6, ref7, r | ref8, | ref9, | ref10, ref11, ref12 | 4 | tionmapping, | ref1 | ref2 | ref3 | ref4 | ref5 /// 611 | f14 | ra",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -3093,9 +3098,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ppage, ref1, ref2, ref3n, ref4, ref5, ref6 | bid-ask spread relationship, | ,ref1 | limit order mitigation strategies, ref1, ref2, ref3, ref4 | R.SeeSharpeRatio | blecoins,ref1, ref2n, ref3, ref4 | king yield, ref1. See also yield carry method. | mp duty. See United Kingdom: stamp duty | ndard deviation, ref1, ref2. See also instrument risk. | indard score.See forecast | itistical significance. See confidence interval: Sharpe Ratio significance testing | ocks.See equities | op gap, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10, ref11, ref12, ref13 | op-loss drag, ref1, ref2, ref3 | oplosses | adjusting for risk changes,ref1, ref2,ref3 /// for risk changes, ref1, ref2, ref3 | ng stop gaps, ref1, ref2, ref3, ref4, ref5 | g stop-loss fractions, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10 | ersus virtual orders,ref1,ref2,ref3,ref4,ref5,ref6,ref7,ref8,ref9,ref10 ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3133,9 +3139,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "e balance, ref1 | ref2, | ref3, | ref4 | ref5 | mponents,ref1 | ref2 | ref3 | ref4 | ref5 | ref6,1 | ref7 | ref8 | ref9n, ref10 | Bgers, ref1, ref2, ref3, ref4 | n, | ref1 | ref2 | ref3 /// 1188e15 | SS | cution,ref1,ref2,ref3 | mark updates, ref1, ref2 | op price calculations, ref1, 1 | ref2n | ivation, ref1, ref2 | thod,ref1,ref2,ref3, | 3,ref4 | 1n, ref2, ref3, ref4 | crisis /// ates | ige commissions, ref1, ref2, ref3, ref4, ref5 | market data, ref1, | ref2 | arket,ref1,ref2n,ref3 | quency, ref1, ref2, | ref3, ref4, ref5, ref6, ref7, ref8, | ref9n,ref10.See | ; high-water mark | UnitedStates",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3153,9 +3159,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ref1,1 | ref2 | ref3 | ref4 | ref5.Seealso | preference | premia: carry. |  opening method: subjective versus systematic approaches. | formanceskepticism, | ref1, | ref2n, | ref3 | ref4 | ref5 | ref6 | (seealso | day_trading",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

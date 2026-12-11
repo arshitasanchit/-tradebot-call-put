@@ -7,7 +7,7 @@
   "total_pages": 1010,
   "fig_pages": 107,
   "structures": 1,
-  "ocr_covered": 8
+  "ocr_covered": 107
  },
  "pages": [
   {
@@ -3337,9 +3337,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "B.6MISCELLANEOUSOTHER | The illiquidity estimates in Table 2.1, Figure 2.2, and Figure 18.4 are based | on subjective assessments for each asset class on a scale from 1 to 5. When | making these assessments I got some help from multi-asset-class experts at | the giant Dutch pension fund asset manager APG. | Consumer price inflation (CPI) histories are from Bloomberg and Haver | Analytics. Longer histories are from Robert Shiller's website and Arnott- | Bernstein (2002). In Figure 3.10, Table 3.6, and Table 3.7 all asset returns | are deflated using the CPI, except for ex ante 10-year real Treasury yield, | which is based on expected long-term inflation. |      e    | Bloomberg and Haver Analytics. Longest histories—U.S. data going back | to 1802—are from Arnott-Bernstein (2002). | Analytics, Amit Goyal, and Robert Shiller websites, as well as from Mungo | Wilson. Bond market predictors i",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {

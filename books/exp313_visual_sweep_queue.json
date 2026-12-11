@@ -48,6 +48,8 @@
    "stock_market_wizard": "scan fulltext"
   },
   "total_figure_contents_captured": 1729,
-  "files": "books/exp314_visual_registry_<stem>.json (16 registries)"
- }
+  "files": "books/exp314_visual_registry_<stem>.json (16 registries)",
+  "superseded_by": "exp315 full-element sweep (COMPLETE)"
+ },
+ "status": "CLOSED exp315"
 }

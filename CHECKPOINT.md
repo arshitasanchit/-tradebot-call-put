@@ -6973,3 +6973,22 @@ afml 177 -> pivot_boss 156 -> clenow 105 -> ...) + scan books full-page.
 
 **Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42); audit+read-only round,
 koi engine change nahi bina bake-bar pass.
+
+## [exp315] ELEMENT-LEVEL FULL SWEEP COMPLETE (USER GO - BOOK#1-first restart, autopilot)
+
+**Verdict**: 59 books / 61 PDF stems - HAR page ka HAR element censused + OCR'd + TORCH-tagged.
+**Totals**: 25,226 pages censused | 10,277 fig-pages OCR'd | 4,322 vector structures
+(bars/table_grid/diagram_lines/chart_axes/figure_small) | TORCH tags: seekh/formula 1,334,
+loss-kam 861, direction 1,143, protect 452.
+**Method**: census (pymupdf raster+vector clusters, >90%-page frame-decoration excluded)
+-> cluster-crop OCR 170dpi (structures) / 130dpi full-page (scan pages) -> TORCH 4-sawaal tags
+-> registry per book. Raster-only pages with durable fulltext = COVERED_BY_FULLTEXT (page-text
+pehle se books/*_fulltext.txt me). Kaufman TSM6: 662/662 fig-pages fully OCR'd.
+**Parallel execution**: 5-way parallel waves, OMP=1 thread-pin, resume-safe state /tmp/viz315
+(mid-round commits har wave pe - session kabhi mare to wahi se resume).
+**Registries**: books/exp315_element_registry_<stem>.json x61 + exp315_element_sweep_summary.json.
+**Rules live**: UNIVERSAL MANTRA har element pe (seekh->apply->bake-koshish queue; fail->cause
+till core; ILAAJ alternatives); TORCH 4-sawaal har fig-page pe. Bake-bar 5/5 + MASTER BAKE
+GAUNTLET dwar: is sweep se DIRECT engine change nahi - bake-koshish queue STATE.next_action me.
+**Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42); read/audit-only round.
+**Next**: baking DEFERRED till user go (10 candidates + exp315 tags queue).

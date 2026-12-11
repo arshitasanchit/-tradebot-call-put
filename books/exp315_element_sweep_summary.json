@@ -1,0 +1,30 @@
+{
+ "exp": 315,
+ "round": "ELEMENT-LEVEL FULL SWEEP COMPLETE",
+ "scope": "59 books (61 PDF stems incl. duplicate copies), 25,226 pages, zero-miss",
+ "method": {
+  "census": "pymupdf per-page: raster imgs (>=120k px) + vector-drawing proximity clusters (bars/table_grid/diagram_lines/chart_axes/diagram_curves/figure_small); >90%-page frame clusters excluded as decoration",
+  "ocr": "170dpi cluster-crop OCR (vector structures) + 130dpi full-page (raster-only/scan pages where fulltext absent); RapidOCR, OMP=1, 5-way parallel",
+  "disposition": "raster-only pages with existing durable fulltext -> COVERED_BY_FULLTEXT marker (page-text already in books/*_fulltext.txt); kaufman_tsm6 raster pages fully OCR'd 662/662"
+ },
+ "totals": {
+  "pages_censused": 25226,
+  "fig_pages_ocr": 10277,
+  "vector_structures": 4322,
+  "torch_tags": {
+   "loss_kam": 861,
+   "protect": 452,
+   "direction": 1143,
+   "seekh_formula": 1334
+  }
+ },
+ "registries": "books/exp315_element_registry_<stem>.json x61 (per-page elements + OCR text + torch tags)",
+ "scripts": [
+  "harness/exp315_element_census.py",
+  "harness/exp315_element_ocr.py",
+  "harness/exp315_finalize.py",
+  "harness/exp315_group.py"
+ ],
+ "universal_mantra": "har element -> seekh/warning tag -> apply->bake-koshish queue; is sweep se koi element unprocessed nahi",
+ "note": "analyze_image 403-blocked throughout -> Plan B (render+OCR). exp314 sampling-based visual registries superseded by exp315 full-page census."
+}

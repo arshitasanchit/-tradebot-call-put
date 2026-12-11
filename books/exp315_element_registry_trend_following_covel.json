@@ -7,7 +7,7 @@
   "total_pages": 161,
   "fig_pages": 93,
   "structures": 33,
-  "ocr_covered": 65
+  "ocr_covered": 93
  },
  "pages": [
   {
@@ -1038,18 +1038,18 @@
    "p": 113,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 467 | ReturnsDuringSP5004WorstDrawdowns | MA10×100 | 166% | CB50 | 142% | BTOP50 | 73% | -130% | SP500 | -180% | -140% | -100% | -60% | -20% | 20% | %09 | 100% | 140% | 180% | ReturnsDuringSP5004WorstDrawdowns | 100% | 96.33% | MA10×100 | CB50 | 80% | BTOP50 | 70.28% | SP500 | 60% | 40% | 20% | 14.47% | 0% | -20% | 6/90→10/90 | SP500:-15.84% | 7/98-→8/98 | -40% | SP500:-15.57% | 52.56% | 9/00→9/02 | 11/07→2/09 | SP500 :-46.28% | SP500:-52.56% | -60% | c23467 | 15 March 2017 7:25 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 114,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "468 | Black Box Trend Following—Lifting the Veil | ReturnsDuringSP5o010WorstQuarters | MA10×100 | 146% | CB50 | 130% | BTOP50 | 62% | -139% | SP500 | -180% | -140% | -100% | -60% | -20% | 20% | 60% | 100% | 140% | 180% | ReturnsDuringSP50020WorstMonths | MA10×100 | 108% | CB50 | 96% | BTOP50 | 49% | -177% | SP500 | -180% | -140% | -100% | -60% | -20% | 20% | 60% | 100% | 140% | 180% | c23468 | 15 March 2017 7:25 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1073,18 +1073,20 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "476 | RiskManagement | %Bet | Start | Heads | Tails | Heads | Tails | Heads | Tails | Heads | Tails | Heads | Tails | 01000.00 | 1000.00 | 1000.00 | 1000.00 | 1000.00 | 1000.00 | 1000.00 | 1000.00 | 1000.00 | 1000.00 | 1000.00 | 5 | 1000.00 | 1100.00 | 1045.00 | 1149.50 | 1092.03 | 1201.23 | 1141.17 | 1255.28 | 1192.52 | 1311.77 | 1246.18 | 10 | 1000.00 | 1200.00 | 1080.00 | 1296.00 | 1166.40 | 1399.68 | 1259.71 | 1511.65 | 1360.49 | 1632.59 | 1469.33 | 15 | 1000.00 | 1300.00 | 1105.00 | 1436.50 | 1221.03 | 1587.33 | 1349.23 | 1754.00 | 1490.90 | 1938.17 | 1647.45 | 20 | 1000.00 | 1400.00 | 1120.00 | 1568.00 | 1254.40 | 1756.16 | 1404.93 | 1966.90 | 1573.52 | 2202.93 | 1762.34 | 25 | 1000.00 | 1500.00 | 1125.00 | 1687.50 | 1265.63 | 1898.44 | 1423.83 | 2135.74 | 1601.81 | 2402.71 | 1802.03 | 30 | 1000.00 | 1600.00 | 1120.00 | 1792.00 | 1254.40 | 2007.04 | 1404.93 | 2247.88 | 1573.52 | 25",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 118,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "478 | Risk Management | Note how for small values of b,R increases with b(P - 1) and how | for large values of b,R decreases with b²P. These are the mathematical | formulations of the Timid and Bold Trader Rules. | We can plot R versus b to get a graph that looks similar to the one | we get by simulation, above,and just pick out the maximum point by | inspection. We can also notice that at the maximum, the slope is zero, | so we can also solve for the maximum by taking the slope and setting it | equal to zero. | Slope = dR / db = (P -1)-2bP = 0,therefore: | b =(P -1)/2P, and, for P = 2:1, | b=(2-1)/(2×2)=.25 | So the optimal bet, as before, is 25% of equity. | TheKellyFormula | K=W-(1-W)/R | K=Fraction of Capital for Next Trade | W=Historical Win Ratio (Wins/Total Trials) | R =Winning Payoff Rate | For example, say a coin pays 2:1 with 50-50 chance of heads or tails. Then | K=.5-(1-.5)/2",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1102,9 +1104,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 479 | Some Graphic Relationships Between Luck, Payoff | and Optimal Bet Fraction | OptimalBetvsY=LuckandX=Payoff | 0.70 | 0.60 | 0.50 | 0.40 | 0.30 | 0.20 | 5.00 | 4.00 | 3.00 | 2.00 | 1.00 | FIGURE 24.6: Optimal bet fraction increases linearly with luck, asymptotically to | payoff. | The Optimal Bet Fraction Increaseswith Luck andPayoff | This graph shows the optimal bet fraction for various values of luck (Y) and payoff(X). Optimal bet | fraction increases with increasing payoff.For very high payoffs, optimal bet size equals luck.For | example, for a 5:1 payoff on a 50-50 coin, the optimal bet approaches about 50% of your stake. | c24479 | 28 February 2017 5:20 PM",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1123,72 +1126,74 @@
    "p": 124,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 491 | -2,200.00 | 2,150.00 | 2,100.00 | 2,050.00 | 2,000.00 | 1,950.00 | 1,900.00 | 1,850.00 | 1,800.00 | -2016 | -2016 | feb' | nar | AOT | 03 | -Sep-2 | 05 | 04 | 012 | onal Edition | FIGURE 25.1:Trend Following System,E-Mini S&P 5OO (Back-Adjusted) | c25491 | 15 March 2017 7:32 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 125,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "492 | How to GRABa Bargain Trading Futures ... Maybe | 1,950.00 | 1,900.00 | -1,850.00 | 1,800.00 | 1,750.00 | 1,700.00 | 1,650.00 | 02-Dec-2013 | 02-Jan-201403-Feb-2014 05-Mar-2014 03-Apr-201405-May-2014 04-Jun-2014 03-Jul-201404-Aug-2014 03-Sep-2014 02-0ct-2014 | Powered by Mechanica rofesional Edii | FIGURE25.2:E-MiniS&P5OO (Back-Adjusted) | c25492 | 15 March 2017 7:32 PM",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 126,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 493 | Equity - Linear Scale | Equity  | Drawdown % | 5000000 | 4500000 | 4000000 | 3500000 | Equity | 3000000 | Total I | 2500000 | 2000000 | 1500000 | 1000000 | 500000 | 2030450007000 | Drawdown % | 87888990919293949596979899000102030405 | FIGURE 25.3:GRABSystem;ParameterValues 4O,80 | c25493 | 15 March 2017 7:32 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 127,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "494 | How to GRABa Bargain Trading Futures ...Maybe | 38.00 | 37.00 | 36.00 | S | 35.00 | 34.00 | 33.00 | 32.00 | 31.00 | 30.00 | 29.00 | 28.00 | 27.00 | Powered by Mechanica - Professional Ediio | FIGURE 25.4:GRABSystem;Parameter Values 40,80Soybean Oil(Back-Adjusted) | \"L\": Long Trades, “S\": Short Trades | c25494 | 15 March 2017 7:32 PM",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 128,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 495 | 155.00 | 150.00 | 145.00 | 140.00 | 135.00 | Powered by Mechanica  Prolessional Edion | FIGURE25.5:GRABSystem;ParameterValues 40,80EuroGermanBund | (Back-Adjusted) | \"L\": Long Trades, \"S\": Short Trades | c25495 | 15 March 2017 7:32 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 129,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 497 | NBR | 750.00 | 700.00 | S | 650.00 | 600.00 | NBS | 550.00 | 500.00 | FBS | 450.00 | 400.00 | 350.00 | 12-Nov-201020-Dec-201026-Jan-201103-Mar-201107-Apr-2011 | 13-May-201120-Jan-2011 | 26-Jul-2011 | 30-Aug-201105-0ct-201103-Nov-2011 | 300.00 | ca - PY0l | FIGURE 25.6: Near-Box Look-Back: 20 Days. Far-Box Look-Back: 100 Days, Corn | (Back-Adjusted) | \"L\": Long Trades, \"S\": Short Trades, \"NBR\": Near Box Resistance, *NBS\": Near Box Support, “FBS\": Far | Box Support | c25497 | 15 March 2017 7:32 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 130,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 499 | NBR | 260.00 | 250.00 | 240.00 | 230.00 | 220.00 | 210.00 | 200.00 | NBS | 190.00 | 180.00 | 170.00 | 160.00 | FBS | 150.00 | 13-Aug-2014 | 11-Sep-201409-0ct-201406-Nov-2014 05-Dec-2014 06-Jan-2015 | Powered by Mechanica  Protess | FIGURE 25.7: Parameters Far Apart:Near-Box Look-Back: 20 Days.Far-Box Look- | Back: 200 Days, New York Coffee (Back-Adjusted) | \"L\": Long Trades, \"S\": Short Trades, “NBR\": Near Box Resistance, “NBS\": Near Box Support, \"FBS\": Far | Box Support | c25499 | 15 March 2017 7:32 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 131,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "500 | How to GRAB a Bargain Trading Futures ... Maybe | 5,600 | NBR | 5,400 | 5,200 | 5,000 | 4,800 | 4,600 | NBS | NBS | 4,400 | FBS | 4,200 | 4,000 | 18-Jul-2012 | 24-Aug-2012 | 03-0ct-2012 | 09-Nov-2012 | 19-Dec-2012 | 30-Jan-2013 | 11-Mar-2013 | 18-Apr-201328-May-201305-Jul-201313-Aug-2013 | FIGURE 25.8:Parameters Close Together: Near-Box Look-Back:110 Days.Far-Box | Look-Back: 140 Days Natural Gas (Back-Adjusted) | “\": Long Trades, \"S\": Short Trades, “NBR\": Near Box Resistance, “NBS\": Near Box Support, “FBS\": Far | Box Support | GRAB Trading System Code | Indicator Setup | 'GRAB System. | 'Two-box system.Far box defines major trend; system | trades only in same direction as major trend, | 'meanwhile fading the signals of near box. | 'Last trade in each trend exits at break of far box-at | the same time as the trend reverses. | 'All trades, except the last in the trend, use a limit |",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1210,36 +1215,39 @@
    "p": 137,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "514 | WhyTactical Macro Investing Still MakesSense | 0.47% | 0.45%-0.47% | 0.45% | 0.43%-0.45% | 0.43% | 0.41%-0.43% | 0.41% | 0.39%-0.41% | 0.39% | 0.37%-0.39% | 0.37% | 0.35% | 0.35%-0.37% | 0.33% | ■0.33%-0.35% | 000 | %inAlternatives | %inManagedFutures | FIGURE 26.1: Mean return of varying allocation between traditional and alternative | portfolios,while changing the alternative portfolio's Managed Futures/Hedge | Fund composition,for theperiodJanuary 2001-December2015 | c26514 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
    "p": 138,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 515 | 2.3% | 2.2%-2.3% | 2.2% | ■2.1%-2.2% | 2.1% | 2.0%-2.1% | 2.0% | 1.9%-2.0% | 1.9% | 1.8%-1.9% | 1.8% | 1.7%-1.8% | 1.7% | 1.6%-1.7% | 1.6% | 1.5% | 1.5%-1.6% | 1.4% | 1.4%-1.5% | 5 | 8 | 一 | % in Managed Futures%inAlternatives | FIGURE 26.2:Standard deviationof varying allocationbetween traditional and | alternativeporfolios,whilechangingthealternativeorfoliosManagedFutures/ | Hedge Fund composition for the period January 2001-December 2015 | c26515 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 139,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "516 | Why Tactical Macro Investing Still Makes Sense | 0.30 | 0.28-0.30 | 0.28 | 0.26-0.28 | 0.24-0.26 | 0.26 | 0.22-0.24 | 0.24 | 0.20-0.22 | 0.22 | 0.18-0.20 | 0.20 | 0.16-0.18 | 0.18 | 0.14-0.16 | 0.16 | 0.14 | 5 | 9! | 5 | %inManaged Futures | %inAlternatives | FIGURE 26.3:Risk-adjustedreturn of50/50portfolios of stocks,bonds,hedge | funds,and managed futures for the period ofJanuary 2001-December 2015 | 0.2-0.3 | 0.2 | 0.0-0.2 | 0.0 | -0.2-0.0 | -0.2 | -0.4--0.2 | -0.4 | -0.6--0.4 | -0.6 | -0.8--0.6 | 90 | -0.8 | 60 | 30 | 30 | 0 | %inAlternatives | %inManaged Futures | FIGURE 26.4: Skewness of 50/50 portfolios of stocks, bonds,hedge funds, and | managed futuresfor theperiodJune2001-December2015 | c26516 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 140,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 517 | 1.8-2.275 | 1.3-1.8 | 1.8 | 0.8-1.3 | 1.3 | 0.3-0.8 | -0.2-0.3 | 0.8 | 0.3 | -0.2 | 25 | 50 | 907560 | 75 | 45 | 30 | 15 | %inManagedFutures | %inAlternatives | FIGURE 26.5: Kurtosis of 50/50 portfolios of stocks, bonds, hedge funds, and | managed futures for theperiod June 2001-December 2015 | c26517 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1249,9 +1257,9 @@
    "p": 142,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 519 | 5.6% | 5.5% | 0%Alternatives | 5.4% | 20%Alternatives | 5.3% | 5.2% | 40%Alternatives | 5.1% | 5.0% | 60%Alternatives****** | 4.9% | 80%Alternatives | 4.8% | 4.7% | 100%Alternatives | 4.6% | 0.12% | 0.17% | 0.22% | 0.27% | FIGURE 26.6:Efficient frontierforporfoliosranging from100%Traditionalporfolio | to 100% Alternatives porfolio in 10% increments for the period June 2001- | December 2015 | c26519 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1264,18 +1272,19 @@
    "p": 145,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "522 | Why Tactical Macro Investing Still Makes Sense | 1.15% | 1.10% | 1.10%-1.15% | 1.05% | 1.05%-1.10% | 1.00% | 1.00%-1.05% | 0.95% | ■0.95%-1.00% | 0.90% | 0.85% | 0.90%-0.95% | 0.80% | ■0.85%-0.90% | 0.75%0 | 0.80%-0.85% | 30 | ■0.75%-0.80% | 60 | 90 | 0 | %inManagedFutures | %inAlternatives | FIGUREA-1:Mean return of 50/50 porfolios of stocks,bonds,hedge funds,and | managed futuresfor theperiodJanuary1990-December 2015 | 3.6% | 3.1%-3.6% | ■2.6%-3.1% | 3.1% | ■2.1%-2.6% | 1.6%-2.1% | 2.6% | 2.1% | 1.6% | 30 | 90 | 5 | 0 | %inManaged Futures%inAlternatives | FIGURE A-2:Standard deviation of 50/50 porfolios of stocks,bonds,hedge funds, | and managed futuresfor the period January1990-December 2015 | c26522 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
    "p": 146,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 523 | 0.77 | 0.77-0.78 | 0.57 | 0.57-0.77 | 0.37-0.57 | 0.37 | 0.17-0.37 | 0.17 | -0.03-0.17 | -0.03 | -0.23--0.03 | -0.23 | -0.43--0.23 | -0.43 | 90 | -0.63--0.43 | -0.63 | 60 | 90 756045 | 30 | 3015 | 0 | %inAlternatives | %in Managed Futures | FIGURE A-3: Skewness of 50/50 portfolios of stocks, bonds,hedge funds, and | managed futuresfor theperiodJanuary1990-December 2015 | 2.72 | 2.72-2.90 | 2.22 | 2.22-2.72 | 1.72 | 1.72-2.22 | 1.22-1.72 | 1.22 | 0.72-1.22 | 0.72 | 00.22 | 0.22-0.72 | 30 | %inAlternatives | %inManagedFutures | FIGURE A-4:Kurtosis of 50/50 portfolios of stocks,bonds,hedge funds, and | managedfuturesfortheperiod January1990-December2015 | c26523 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1299,9 +1308,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "526 | WhyTacticalMacro Investing Still MakesSense | 1.00 | 0.95 | 0.90 | 0.85 | 0.80 | 0.75 | 0.70 | 100 | 0 | 80 | 20 | 60 | 40 | 40 | 60 | 20 | 80 | 100 | % in Alternatives | % in Managed Futures | 1.2 | 1.1-1.2 | 1.1 | 1.0-1.1 | 1.0 |  0.9-1.0 | 0.9 | 0.8-0.9 | 0.8 | 0.7-0.8 | 0.7 | 0.6-0.7 | 0.6 | 100 | 80 | 40 | 20 | 60 | 40 | 60 | 20 | 80 | 100 | % in Alternatives | % in Managed Futures | FIGURE B-1:Meanreturn of 50/50 portfolios of stocks,bonds,hedge funds, and | managed futures forKat's study period of June 1994-May 2001(top, Kat's | original graphic;1l ours is on bottom).Note: Our image looks different than Kat's, | primarily because he constrained the equity returns for the period and we did not. | c26526 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1319,9 +1329,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 527 | 2.90 | 2.70 | 2.50 | 2.30 | 2.10 | 1.90 | 1.70 | 1.50 | Q | 20 | 80 | 100 | 40 | 60 | 60 | 80 | 40 | 100 | 20 | %inAlternatives | %inManagedFutures | 3.00 | 2.75 | 2.75-3.00 | 2.50 | 2.50-2.75 | ■2.25-2.50 | 2.25 | 2.00-2.25 | 2.00 | ■ | 11.75-2.00 | 1.75 | ■ | 1 1.50-1.75 | 1.50 | 0 | 100 | 20 | 60 | 80 | 40 | 60 | 40 | 80 | 100 | 20 | %inAlternatives | %inManaged Futures | FIGURE B-2:Standard deviation of 50/50 porfolios of stocks,bonds,hedge funds, | and managed futures for Kat's study period of June 1994-May 2001 (top, Kat's | original graphic;11 ours is on bottom) | c26527 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1339,9 +1350,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "528 | Why TacticalMacro Investing Still Makes Sense | 0.60 | 0.40 | 0.20 | 0.00 | 0.20 | -0.40 | -0.60 | -0.80 | 1.00 | 100 | 100 | 80 | 80 | 60 | 60 | 40 | 40 | 20 | 20 | 0 | %inManagedFutures | %inAlternatives | 0.6 | 0.3 | 0.3-0.6 | 0.0 | 0.0-0.3 | 1-0.3-0.0 | -0.3 | 1-0.6--0.3 | -0.6 | 1-0.9--0.6 | -0.9 | -1.2--0.9 | 1.2 | 100 | 100 | 80 | 80 | 60 | 60 | 40 | 40 | 20 | 20 | Q | %inManaged Futures | % in Alternatives | FIGURE B-3:Skewness of 50/50 portfolios of stocks,bonds,hedge funds, and | managed futures for Kat's study period of June 1994-May 2001 (top, Kat's | original graphic;11 ours is on bottom) | c26528 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1359,9 +1370,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 529 | 3.00 | 2.50 | 2.00 | 1.50 | 1.00 | 0.50 | 0.00 | 0.50 | 1.00 | 100 | 20 | 0 | 80 | 60 | 40 | 40 | 60 | 20 | 80 | 100 | % in Alternatives | %inManagedFutures | 3.50 | 2.75-3.50 | 2.75 | 2.00-2.75 | 2.00 | 11.25-2.00 | 1.25 | 0.50-1.25 | 0.50 | -0.25-0.50 | 0.25 | -1.00--0.25 | -1.00 | 100 | 80 | 20 | 60 | 40 | 40 | 60 | 20 | 80 | 100 | % in Alternatives | %inManagedFutures | FIGURE B-4:Kurtosis of 50/50 portfolios of stocks,bonds,hedge funds, and | managed futures for Kat's study period of June 1994-May 2001 (top, Kat's | original graphic below;11 ours is on bottom) | c26529 | 16 March 2017 7:21 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1371,18 +1383,20 @@
    "p": 154,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 539 | 3.5 | 10.0% | Estimated Ex-Ante Carry (Right axis) | 3 | 8.0% | Rolling US 10YBond FutureExcessReturnIndex | 2.5 | 6.0% | 2 | 4.0% | 1.5 | 2.0% | 0.0% | 0.5 | 2.0% | 0 | 4.0% | 1972 | 1977 | 1982 | 1987 | 1992 | 1997 | 2002 | 2007 | 2012 | FIGURE 27.1: Excess Return Index and Estimated Carry for Rolling U.S.1O-Year | Note Futures Source: Bloomberg, PIMCO. | e27539 | 15 March 2017 7:34 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 155,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "540 | Carry and Trend in Lots of Places | Positive carry, positive trend | Positive carry,negative trend | %Negative carry,positive trend | 《Negative carry,negative trend | 1972 | 1977 | 1982 | 1987 | 1992 | 1997 | 2002 | 2007 | 2012 | FIGURE 27.2:Decomposing History of U.S. 1O-Year Note Futures by Carry | andTrendSource:Bloomberg,PIMCO. | TABLE 27.2: Average Returns and Risk-Adjusted Returns by Category, U.S. 10-Year Note Futures, 1972-2014 | Annualized Return/Volatility | Annualized Returns by Category | by Category | Carry>0 | Carry<0 | Carry>0 | Carry>0 | Full Sample | Market | Begins | AvgReturn | Trend>0 | Trend<0 | Trend>0 | Trend<o | Trend>0 | Trend<0 | Trend>o | Trend<o | US 10Y | Aug-72 | 2.9% | 5.2% | 1.6% | 3.0% | 4.2% | 0.8 | 0.2 | 0.5 | 0.5 | Note | c27540 | 15 March 2017 7:34 PM",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1403,9 +1417,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "542 | Carry and Trend in Lots of Places | Frequency by Category | Carry>0 | Carry<0 | Market | Begins | Trend>0 | Trend<0 | Trend>0 | Trend<0 | EuroStoxx | Jun-99 | 44.9% | 18.8% | 18.0% | 18.3% | S&P ASX | Apr-01 | 21.5% | 12.6% | 44.2% | 21.7% | FTSE 100 | May-93 | 21.9% | 7.7% | 44.6% | 25.9% | Sector Average | 29.5% | 16.3% | 33.1% | 21.0% | Currencies | AUD | Dec-77 | 51.9% | 31.7% | 6.0% | 10.5% | GBP | Dec-72 | 54.0% | 35.8% | 3.2% | 7.1% | EUR | Dec-72 | 19.8% | 10.7% | 33.3% | 36.1% | JPY | Dec-72 | 8.1% | 3.4% | 43.3% | 45.2% | CHF | Dec-72 | 6.1% | 4.1% | 44.9% | 44.9% | SectorAverage | 28.0% | 17.1% | 26.1% | 28.8% | Bond Futures | UK Gilt | Nov-83 | 38.1% | 15.5% | 25.8% | 20.6% | JGB | Aug-75 | 68.0% | 16.1% | 6.7% | 9.1% | Bund | Jul-92 | 65.5% | 22.4% | 9.5% | 2.6% | US 10Y Note | Aug-72 | 52.9% | 23.6% | 10.0% | 13.5% | Australia 10Y | Jun-02 | 34.9% | 27.4% | 17.5% | 20",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1432,9 +1447,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 553 | SP500inOuncesofGold2000-2014 | 6.00 | 5.50 | 5.00 | 4.50 | 4.00 | 3.50 | 3.00 | 2.50 | 2.00 | 1.50 | 1.00 | 0.50 | 0.00 | Jan-00 | Apr-00 | 7 | 8 | V | 0 | Apr | -15 | SP500/Gold | S&P500inOuncesofGold2000-2014 | c28553 | 15 March 2017 7:39 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   }
  ],

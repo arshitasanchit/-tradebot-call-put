@@ -7,7 +7,7 @@
   "total_pages": 370,
   "fig_pages": 176,
   "structures": 195,
-  "ocr_covered": 143
+  "ocr_covered": 176
  },
  "pages": [
   {
@@ -3542,9 +3542,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CFD contracts to bet = (Exposure home | currency × FX Rate) ÷ (price × contract | Euro Stoxx: | size) | CFD per | For Euro Stoxx the FX rate to convert dollars into euros is currently 0.86, the | contract | contract size is 2, and the price is 3,391. | ($5,525 × 0.86) ÷ (3,391 × 2) = 0.7 contracts | I round this to long one contract of Euro Stoxx. | CFD bet per point = (Exposure home | currency × FX Rate × point size) ÷ price | Euro Stoxx: | For Euro Stoxx the FX rate to convert dollars into euros is currently 0.86, the | CFD per point | point size is 1, and the price is 3,391. | The minimum bet is 2 per point, so if I round I get a required position which | is long f2 per point of Euro Stoxx. | FX exposure = Exposure home currency x | FX Rate | AUDUSD: Spot | The AUDGBP rate on 18 June was 1.781 (note, we're using this not the | FX | AUDUSD rate as our home currency is GBP). | For AUDUS",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3562,9 +3563,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 69: Ideal notional and average exposure on 4 July 2018 | Instrument | Notionalexposure | Average | Capital | Forecast | Instrument | risk | [(C ÷10)×B× 12%] | exposure | (B) | (C) | (A) | ÷A | (B×12%)÷A | Gold | 9.3% | 1,070 | -17.9 | Short 2,471 | 1,380 | Corn | 23.9% | $40,300 | -13.8 | Short $27,923 | $20,234 | Euro Stoxx | 12.7% | $12,940 | -3.4 | Short $4,157 | $12,227 | 50 | AUDUSD | 8.6% | 1,007 | -4.7 | Short f722 | 1,535 | S&P500 | 16.0% | $7,002 | -2.4 | Short $745 | $5,252",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -3582,9 +3583,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ")  ( x   )   | Gold: Spread bet on | Rate × point size) = (f1.88 × 1,267) ÷ (1 | future | × 1) = 2,382 (short) | Exposure = (futures contracts × price × | Corn: Future | multiplier) ÷ FX Rate = (4 × 398 × 50) ÷ | 1 = $79,600 (short) | Exposure = (CFD contracts × price x | Euro Stoxx 50:CFD | on future (bet per | contract size) ÷ FX Rate = (1 × 3,385 x | contract) | 2) ÷ 0.87 = $7,782 (long) |   ( x d  )   | EuroStoxx50:CFD | on future (bet per | Rate × point size) = (E2 × 3,385) ÷ (0.87 | point) | × 1) = $7,782 (long) | Exposure = AUD exposure × FX Rate | AUDUSD: Spot FX | (GBP/AUD) = A$4,000 ÷ 1.791 = 2,233 | (short) | S&P 500: Margin | Exposure = Number of shares × price ÷ | account | FX Rate = 0 × 271 × 1 = $0 (flat)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3602,9 +3603,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 70: Comparing ideal and current exposure on 4 July 2018 | Ideal | Current | Average | Deviation, | Adjusting | exposure | exposure | exposure | D= | trade? | (A) | (B) | (C) | (A-B) ÷C | ABS(D)>10% | Gold | -2,471 | -2,382 | 1,381 | -6.5% | No | Corn | -$27,923 | $79,600 | $20,234 | -255.4% | Yes | EuroStoxx50 | -$4,157 | +$7,782 | $12,227 | -97.6% | Yes | (per point) | EuroStoxx50 | -$4,157 | +$7,782 | $12,227 | -97.6% | Yes | (percontract) | AUDUSD | -722 | -2,233 | 1,535 | +98.4% | Yes | S&P500 | -$745 | +$O | $5,252 | -14.2% | Yes",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3622,9 +3623,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "No adjusting trade is necessary. | Futures contracts = (Exposure home | currency × FX Rate) ÷ (price × contract | = ( × 869) ÷ ( × 9647) = (1 | Corn Futures | short 1.4 contracts | After rounding into whole contracts I'd want to hold one contract - I | currently hold four. | Buy three contracts to partially close short position. | CFD contracts to bet = (Exposure home | currency × FX Rate) ÷ (price × contract | size) = (4,157 × 0.87) ÷ (3,385 × 2) = short | Euro Stoxx: CFD | 0.53 contracts | per contract | I'm currently long one contract of Euro Stoxx, and the forecast wants to be | short one contract. | Adjusting trade: Sell one contract Euro Stoxx to close. | Open new trade in Euro Stoxx, short one contract. | CFD bet per point = (Exposure home | currency × FX Rate × point size) ÷ price = | (4,157 x 0.87 x 1) ÷ 3,385 = short 1.07 per | Euro Stoxx: CFD | point | per point | My current p",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3642,9 +3643,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 71: Summary of adjusting trades required | Ideal position | Current exposure | Adjusting trade? | (A) | (B) | Gold | -1.95 / point | -f1.88 / point | No: Deviation<10% | Corn | -1.4 contracts | -4 contracts | +3 contracts (part close) | -2 per point (close) | Euro Stoxx 50 (per point) | -1.07 per point | +2 per point | -2 per point (new) | -1 contract (close) | Euro Stoxx 50 (per contract) | -0.53 contracts | +1 contract | -1 contract (new) | AUDUSD | -$1,300 | -$4,000 | +$2,700 (part close) | S&P500 | -3 shares | 0 shares | No: Trade<minimum size",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3680,9 +3681,12 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "trade certain instruments - ones you have a gut feel for. But the same | Whichinstruments and | criteria still apply as we used in the Starter System: make sure the costs | productsto trade | of the instrument are reasonable (less than the speed limit of 0.08 SR), | and that you have the correct level of minimum capital. | Initially you should use the same risk target for the Starter System | What risk target should | better to be conservative. | we use? | Later in this chapter I discuss how you can use your live trading record | target. | To begin with you should use the same fraction as the Starter System, 0.5 | of instrument risk. This will keep your trading costs under control. It also | Whatstoplossvolatility | means you should be predicting price movements over a horizon of | fraction should we use | about 2 months, to match the trading frequency of the Starter System | to calculat",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3700,9 +3704,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "have decided how to trade something, stick to the plan. | No, I don't recommend this. Semi-automatic traders must use a stop | loss. | Can semi-automatic | discretion. It would be all too easy to fall into the trap of trading too | tradersdropthestop | quickly, or making trading decisions based on emotion (\"This has gone | loss? (chapter nine) | up a bit, I'm going to bank this profit quickly.\" or “Wow this has | dropped a lot! But I'm going to hang on - I'm right, and it will come | back.\"). | Yes. Instead of producing a subjective buy or sell decision, you can come | up with a finely graduated subjective forecast; from -20 for an | instrument you think will plummet in value, up to +20 for something that | is going to the moon. | Is there an equivalent of | You can also weight multiple non-binary subjective forecasts together, or | non-binary trading for | weight subjective forecasts wi",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -3723,9 +3729,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "lable | Conservative expected | Sharperatio |  for a_given_performance | ratio | Number of trades | Performance | 5 | 10 | 15 | 20 | 25 | 50 | 100 | 150 | 250 | 500 | 1K | 2K | 10K | ratio | 0.18 or less | 0.24 | 0.24 | 0.24 | 0.24 | 0 | 0.24 | 0.24 | 24 | 0.24 | 0.24 | 0.24 | 0.24 | 0.24 | 0.24 | 0.20 | 0.24 | C | 0.24 | 0.24 | 0.24 | 0 | 0.24 | 0.24 | 0.24 | 0.24 | 0.24 | 0.24 | 0.25 | 0.26 | 0.28 | 0.22 | 0.24 | .24 | .24 | 0.24 | .24 | 0.24 | .24 | .24 | 29 | 31 | 0.33 | 0.24 | 0.24 | 0.24 | 0.24 | 0.24 | 0.24 | 0.24 | 0 | .24 | .26 | .29 | 0 | .35 | 0.37 | 0.26 | 0.24 | .24 | 0 | 0.24 | 0.24 | 0 | .24 | .27 | 0.30 | .33 | .39 | 40 | 0.42 | 0.28 | 24 | 0.24 | 0.25 | 32 | 41 | .45 | 0.47 | 0.30 | 24 | 29 | 39 | .49 | 0.51 | 0.35 | 0.24 | 24 | .26 | .61 | 0.62 | 0.40 | .30 | 8 | 0.75 | 0.50 | 39 | .50 | 0.98 | 0.60 | .69 | .00 | 00 | 00 | 1.00 | 0.70 | 0.45 | 00 | .00 | 1.00 | 0.80 + |",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3746,9 +3752,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stop | I0ss | uise | fora | given | number of annual trades | Average trades per | Fraction of volatility used for | Approximate forecast horizon | year | stop loss | (calendar days) | 97.5 | 0.025 | 4 days | 76.5 | 0.05 | 5 days | 46.9 | 0.1 | 8 days | 21.4 | 0.2 | 18 days | 11.9 | 0.3 | 1 month | 7.8 | 0.4 | 7 weeks | 5.4 | 0.5 | 10 weeks",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -3781,9 +3789,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Words in bold refer to other entries in the glossary. | A group of instruments that have similar characteristics, and correlated | Asset class | returns. Asset classes include equities, bonds, FX and so on. See page 37. | What happens if you get a margin call and you cannot meet it: your | Auto-liquidation | positions are automatically closed. See page 12. | Average True | A measure of risk commonly used by many traders. I prefer the standard | Range (ATR) | deviation measure. See page 129. | Joining together the prices of dated products with different expiry dates to | Back-adjustment | make a single price series. See pages 124 and 307. | Simulating the performance of a trading strategy using historic data to check | Back-testing | its performance, and other characteristics. | How much the market, or your broker, is prepared to pay when you are | Bid | selling to them. See pages 18 and ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -3801,9 +3810,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Using leverage to trade an asset; you put up margin and borrow the rest. | Buying on margin | See page 18. | Capital | Carry, cost of | The return we get from a position even if prices remain unchanged. See page | carry | 10. | A type of opening rule which calculates the likely return if market | Carry (trading | conditions remain stable; for example, in FX we measure carry by looking at | rule) | the difference between two interest rates. See page 201. | Cash price | The price of an undated product. Also called the spot price. | When you trade on an exchange the clearing house is responsible for | Clearing house | making sure that the trade is successfully completed. This is why trading on | exchanges is relatively safe. See page 41. | A rule used to close an open position. The basic Starter System uses trailing | Closing rule | use the opening rule to close positions. | A fee paid to a",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -3821,9 +3830,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Curve-fitting | An informal name for over-fitting. | Daily funded bet | date, but which is automatically rolled over to the next day. | A variation of a leveraged product which expires on a specific date. Dated | products include futures, forward FX, quarterly spread bets; as well as | Dated product | spread bets and CFDs based on futures. Opposite of undated products. See | page 16. | A style of trading where positions are always closed before the end of the | Day trading | day. Not recommended - see page 116 to understand why. | A trader who relies on gut feel rather than a system to decide when to trade. | Discretionary | I'd strongly advise discretionary traders to become semi-automatic traders. | trader | See page 269. | Dividends | Payments made by companies to traders who have bought equities | Equities | Also called stocks and shares. You can buy collections of equities in indice",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3841,9 +3850,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Futures | A type of dated product which trades on an exchange. See page 31. | Guaranteed stop | Variant of a stop loss which limits your maximum possible loss. Not | loss | recommended. See page 108. | Hedge fund | An investment fund that can use leverage and go both long and short. | High watermark | you're long it will be the highest price, if short the lowest price. Used to | calculate the stop loss level. See page 111. | n Ae no ssn uoso e pro no um Aed on aau no sso | Holding costs | you do. See page 69. | Home currency | The currency your trading capital is denominated in. See page 56. | Incremental trade | See minimum trade size. | size | The underlying asset whose price you are trying to predict when you trade a | Instrument | product. See page 55. | Instrument | The currency that the price of a particular instrument is denominated in. | currency | See page 56. | How risky an ins",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3861,9 +3871,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The minimum cash down payment you have to make to your broker when | Margin | making a leveraged trade. See page 18. | Margin account | The account you need for margin trading | What happens when a leveraged trade goes wrong; the broker will ask you | Margin call | for more margin to keep the leverage ratio below their limits. If you don't | meet a margin call you will face auto-liquidation. See page 12. | A type of leveraged product that allows you to borrow money to trade | Margin trading | shares by buying or short selling. See page 18. | Brokers monitor open positions by revaluing them regularly at current | Mark to market | market prices. If there is an adverse price move, then you may face a | margin call. See page 14. | Mean reversion | A style of trading where you expect prices to return to some fair or | trading | equilibrium value. Opposite of trend following. | The smallest po",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -3881,9 +3892,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(OTC) | Performance | Measure of risk-adjusted trading profits, used to recalibrate your | ratio | expectations of Sharpe ratio. See page 272. | Pips | Smallest amount that an FX price can change. | The increment of a price unit that you bet on when placing spread bets or | Point | certain types of CFD. See page 29. | When you place an opening trade you create an open position; you are then | Position | exposed to changes in the price of an instrument. A subsequent closing | trade which reverses the original trade will close your position. | Price unit | Calculation of standard deviation in units of price. Equal to the | volatility | instrument risk multiplied by the current price. See page 111. | One of several ways to trade a particular instrument using leverage. | Product | Products discussed in this book include spot FX, margin trading, CFDs, | spread bets and futures. See page 17. |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -3901,9 +3913,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Spot FX | A type of undated product, an FX trade without a specific expiry date. | Spot price | Synonym for cash price. | Part of the transaction cost that arises because you have to buy at the offer | Spread cost | and sell at the bid. See pages 18 and 301. | Spread bet | A type of leveraged product where you gamble on the price changes for a | Spread betting | given instrument. See page 27. | A measure of risk. The standard deviation is the typical variation in | Standard | performance around the average for a given time period; usually one year. | deviation | Used to calculate instrument risk. See page 56. | The basic trading system introduced in part two of this book, which is | Starter System | designed for beginner traders with limited capital. See page 72. | We can quantify the uncertainty of an estimate, like the expected Sharpe | Statistical | ratio from a trading strategy, usin",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -3921,9 +3935,12 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "the price is above the high watermark plus the stop loss gap. See page 108. | Costs of doing a trade. Consists of taxes, commission and spread cost. You | Transactioncosts | need to add together transaction costs and holding costs to get the total cost | of trading.Seepage70. | A style of trading which assumes that trends in prices will continue; can be | Trend following | implemented using trading rules like the moving average crossover. See | page 87. | A type of product which doesn't expire on a specific date, such as spot FX | Undated product | or a daily funded spread bet. Opposite of dated product. | Volatility | Another word for risk. I measure volatility using standard deviation. | OceanofPDF.com",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3950,9 +3967,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "fxcm.com | interactivebrokers.com | Brokers | ig.com | cmcmarkets.com | tradestation.com | barchart.com | quandl.com | Free or cheap | eoddata.com | financial data | oanda.com/fx-for-business/historical-rates | finance.yahoo.com | systematicmoney.org/leveraged-trading | Website for this book; contains many useful resources including links | My websites | to spreadsheets. | qoppac.blogspot.com | My blog, with many articles on trading systematically. | OceanofPDF.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3976,9 +3993,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "= $1.25 ÷ (379 × $50) = 0.0060% | ratio | Xfx,value = Value of a pip for minimum trade size (in same currency as commission) | Spip = Trading spread in pips | Xfx,size = Pip size | TCcy = C + (Spipn× Xtxvalue) ÷ 2 | TCratio = TCcy ÷ (Xb,value ÷ Xtxsze) | FX | Example: AUDUSD. C = $0, Xfx,value = $0.10, Spip = 1.2 (average), Xfx,size = | 0.0001 | TCcy = $0 + (1.2 × 0.1) ÷ 2 = $0.06 | TCratio = $0.06 ÷ (0.10 ÷ 0.0001) = 0.006% | Bsize = Value of bet per point at minimum trade size, instrument currency | Xpoint = Point size in price units | Spoints = Trading spread in points | TCcy = C+ (Spoins x Bsz) ÷ 2 | ccy | TCratio = TCcey ÷ (Bsize × P) ÷ Xpoin) | Spread bet | = d'03 =  '9'0 = suods 'os'03 = azsg ' = uodx (amny uo paseq) plo5 :aduexg | 1,268 | TCccy = 0 + (0.6 × 0.5) ÷ 2 = 0.15 | ccy | TCratio = f0.15 ÷ (f0.50 × 1,268) ÷ 1) = 0.023% | CFD | (priced per | Example: Euro Stoxx (based on ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3996,9 +4013,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ratio | 1 | As for spread bets. | Example: Euro Stoxx. Xpoint = 1, Bsize = E2, Spoints = 2, C = E2, P = 3,391 | CFD | (priced per | TCcy = 0 + (2 × 2) ÷ 2 = 2 | point) | TCratio = 2 ÷ ((E2 × 3,391) ÷ 1) = 0.0295% | Margin | N = Number of shares | trading | D = Stamp duty (0.5% in the UK on ordinary shares, zero on UK traded ETFs, zero | in the US) | Commission: Brokers charge commission on a per share, percentage, or fixed value | basis; or using a mixture of these. For example, my broker charges $o.o05 per | share, with a minimum of $1 per order, and a maximum of 1% of trade value. | Per share basis: | TCcy = (Cpershare  | × N) + [(S × N) ÷ 2] +(D × P × | N) | TCratio = TCcy ÷ (P × N) | Example: 200 shares of SPY ETF. N = 100, Cpershare = $0.005, S = $0.01, P = | $274, D = 0 | = 0 +[7 ÷(007× 100)] + (007× S000) = \"\"5.L | $2 | TCratio = 2 ÷ (274 × 200) = 0.00365% | Minimum commission bas",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -4016,9 +4033,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "=1C | P | ratio | ccy | Example: 10 shares of SPY ETF. N = 100, Cperc = 1%, S = $0.01, P = $274, D = 0 | TCccy = (1% × 10 × 274) + [(0.01 × 10) ÷ 2] + 0 = | 27.45 | TCratio = 27.45 ÷ (274 × 10) = 1.001825% | Summary. | Margin | For all but the largest trades the $1 minimum commission will usually apply. The | trading | ratio of transaction cost to trade size will depend on the size of the trade. For | example, for SPY ETF at the current price level the transaction cost will vary from | 0.367% (for one share, paying minimum commission) up to 0.00365% (for 200 | shares upwards, on a per share basis). | As this is a book for smaller traders, I decided to perform my calculations | assuming a trade of ten shares in the SPY ETF, which has a minimum account size | in the Starter System of $3,700; this gives a transaction cost of 0.0383% | (calculated above). Some brokers will not let you open a",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -4036,9 +4053,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "regardless of how often it is traded. These are expressed as an annual figure. | R = Number of rolls per year | M = Multiplier to apply to roll trade costs. If you have to do two separate | trades to roll, then M = 2. | HCratio = TCrati x R x M | Dated | Example: Corn futures. R = 1, M = 2, TCratio = 0.00602% | (Futures, quarterly | spread bet, spread | bet based on futures, | Example: Dated gold spread bet. R = 4, M = 2, TCratio = 0.0243% | CFD based on | futures) | HCratio = 0.0232% × 4 × 2 = 0.19% | Example: Euro Stoxx CFD based on future. R = 4, M = 2, TCratio = | 0.0295% | Margin trading | We need to calculate the holding cost for long and short positions | separately, and then take an average. | HCraio= (HCiong + HCshor) ÷ 2 | For long positions: The funding cost to borrow money (Flong) should be | multiplied by the amount you are borrowing, which will be the maximum | of O and 1 -",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -4056,9 +4074,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "reduces the costs of the dividends we have to pay). | Example: SPY ETF | For long positions. Margin is charged by my broker at Flong = 3.7%. With | the risk target in the Starter System (12%), and instrument risk of 16%, | the leverage factor will be: | L = 12% ÷ 16% = 0.75 | HCiong = 3.7% × max (0,[0.75 - 11) = 3.7% | x 0 = 0% | Note - these costs will be higher if you invest in a less volatile stock or | Margin trading | have a higher risk target than the Starter System. | For short positions: The borrowing fee charged by my broker for most | stocks is currently B = 0.25%; they do not pay interest on balances less | than $100,000 s0 i = 0%. | HCshor = 0.25% - (0% × [1 + 0.75]) = | 0.25% | To find the average: | HCratio = (HCiong + HCshor) ÷ 2 = (0% + | 0.25%) ÷ 2 = 0.125% | Spot FX | F = Funding cost. Equal to the average of the interest rate funding | spreads on long and short positio",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -4082,9 +4102,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Minimum capital and costs for a hypothetical instrument at different levels of instrt | Instrument risk | Minimum capital $ | Risk-adjusted transaction cost | 6% | $500 | 0.3333 | 12% | $1,000 | 0.1667 | 24% | $2,000 | 0.0833",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -4105,9 +4125,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Risk-adjusted trading costs with different execution assumptions | S&P500 | Corn | Euro Stoxx | Gold quarterly | AUDUSD | ETF margin | future | CFDonfuture | spread bet | spot FX | trade | Pay the | 0.0037 | 0.040 | 0.028 | 0.045 | 0.0207 | spread | Mid-market | 0.0030 | 0.024 | 0.017 | 0.042 | 0.0201 | Capture the | 0.0022 | 0.008 | 0.006 | 0.038 | 0.0195 | spread",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -4131,9 +4151,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Actualrisk-adjusted tradingcostsfrommy ownsystem | Total cost | If I had always paid the spread | 0.071 | Actual, using trading tactics | 0.053 | If I could always trade at mid-market | 0.030 | If could always capture the spread | -0.011",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4160,9 +4180,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "prices so far: | A | B | C | 2 January 2019 | 100 | 3 January 2019 | 100.2 | 6 January 2019 | 100.3 | 7 January 2019 | 99.9 | 100.2 | 8 January 2019 | 99.9 | 9 January 2019 | 98.7 | 99.1 | 10 January 2019 | 99.0 | 99.5 | 13 January 2019 | 99.9 | 14 January 2019 | 100.1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4180,9 +4200,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "until we get to the first expiry date (expiry dates are showl | A | B | C | Back-adjusted price | 2 January 2019 | 100 | 3 January 2019 | 100.2 | 6 January 2019 | 100.3 | 7 January 2019 | 99.9 | 100.2 | 8 January 2019 | 99.9 | 9 January 2019 | 98.7 | 99.1 | 10 January 2019 | 99.0 | 99.5 | -> | 99.5 | 13 January 2019 | 99.9 | -> | 99.9 | 14 January 2019 | 100.1 -> | 100.1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4210,9 +4230,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "A | B | B adjusted | C | Back-adjusted price | 2 January 2019 | 100 | 3 January 2019 | 100.2 | 6 January 2019 | 100.3 | 7 January 2019 | 99.9 | 100.2 | 100.2 + 0.5 =100.7 | 8 January 2019 | 99.9 | 99.9 + 0.5 = 100.4 | 9 January 2019 | 98.7 | 98.7 + 0.5 = 99.2 | 99.1 | 10 January 2019 | 99.0 | 99.0 + 0.5 = 99.5 | 99.5 | 99.5 | 13 January 2019 | 99.9 | 99.9 | 14 January 2019 | 100.1 | 100.1 /// prices for the relevant dates: | A | B | B adjusted | C | Back-adjusted price | 2 January 2019 | 100 | 3 January 2019 | 100.2 | 6 January 2019 | 100.3 | 7 January 2019 | 99.9 | 100.2 | 100.7-> | 100.7 | 8 January 2019 | 99.9 | 100.4-> | 100.4 | 9 January 2019 | 98.7 | 99.2-> | 99.1 | 99.2 | 10 January 2019 | 99.0 | 99.5 | 99.5 | 99.5 | 13 January 2019 | 99.9 | 99.9 | 14 January 2019 | 100.1 | 100.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -4240,9 +4260,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "99.9 = 0.8; this is added to the prices for A: | A | A adjusted | B | B adjusted | Back-adjusted price | 2 January 2019 | 100 | 100 + 0.8 = 100.8 | 3 January 2019 | 100.2 | 100.2 + 0.8 = 101.0 | 6 January 2019 | 100.3 | 100.3 + 0.8 = 101.1 | 7 January 2019 | 99.9 | 99.9 + 0.8 = 100.7 | 100.2 | 100.7 | 100.7 | 8 January 2019 | 99.9 | 100.4 | 100.4 | 9 January 2019 | 98.7 | 99.2 | 99.2 | 10 January 2019 | 99.0 | 99.5 | 99.5 | 13 January 2019 | 99.9 | 14 January 2019 | 100.1 /// adjusted price: | A | A adjusted | B | B adjusted | Back-adjusted price | 2 January 2019 | 100 | 100.8 -> | 100.8 | 3 January 2019 | 100.2 | 101.0 -> | 101.0 | 6 January 2019 | 100.3 | 101.1 | [-> | 101.1 | 7 January 2019 | 99.9 | 100.7 | 100.2 | 100.7 | 100.7 | 8 January 2019 | 99.9 | 100.4 | 100.4 | 9 January 2019 | 98.7 | 99.2 | 99.2 | 10 January 2019 | 99.0 | 99.5 | 99.5 | 13 January 2019 | 99.9",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -4280,9 +4300,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "14 January 2019 | 100.1 | TAl.”d /// ordinarily we can just add new rows as follc | C | Back-adjusted price | 2 January 2019 | 100.8 | 3 January 2019 | 101.0 | 6 January 2019 | 101.1 | 7 January 2019 | 100.7 | 8 January 2019 | 100.4 | 9 January 2019 | 99.1 | 99.2 | 10 January 2019 | 99.5 | 99.5 | 13 January 2019 | 99.9 | 99.9 | 14 January 2019 | 100.1 | 100.1 | 15 January 2019 | 101.6 | 101.6 /// On the roll date (16 January) | we get a price for bo | C | D | Back-adjustedprice | 2 January 2019 | 100.8 | 3 January 2019 | 101.0",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4310,9 +4330,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "6 January 2019 | 101.1 | 7 January 2019 | 100.7 | 8 January 2019 | 100.4 | 9 January 2019 | 99.1 | 99.2 | 10 January 2019 | 99.5 | 99.5 | 13 January 2019 | 99.9 | 99.9 | 14 January 2019 | 100.1 | 100.1 | 15 January 2019 | 101.6 | 101.6 | 16 January 2019 | 101.0 | 101.5 | 101.0 /// difference to the entire back-adjusted price series: | C | D | Old back-adjusted price | New back-adjusted price | 2 January 2019 | 100.8 | 100.8 + 0.5 = 101.3 | 3 January 2019 | 101.0 | 101 + 0.5 = 101.5 | 6 January 2019 | 101.1 | 100.1 + 0.5： | 二 | 101.6 | 7 January 2019 | 100.7 | 100.7 + 0.5: | 二 | 101.2 | 8 January 2019 | 100.4 | 100.4 + 0.5 | = | 100.9 | 9 January | 2019 | 99.1 | 99.2 | 99.2 + 0.5 | = | 99.7 | 10 January | 2019 | 99.5 | 99.5 | 99.5 + 0.5 | = | 100.0 | 13 January | 2019 | 99.9 | 99.9 | 99.9 + 0.5 = | 100.4 | 14 January | 2019 | 100.1 | 100.1 | 100.1 + 0.5 = | 100.5 | 15 January | 2019 | 101",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 492,
   "fig_pages": 83,
   "structures": 100,
-  "ocr_covered": 76
+  "ocr_covered": 83
  },
  "pages": [
   {
@@ -2822,9 +2822,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "alpha model is the edge sought by quant traders,being the focus | RiskModel | AlphaModel | TransactionCostModel | PortfolioConstructionModel | ExecutionModel | Research",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2870,9 +2871,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table13.1PairsTrading:ADFTests | ADFt-stat | 5%critical | GBL | -2.692 | -3.458 | GBM | 1.477 | -3.458 | Spread(et) | -3.128 | -2.871 | Source:Kakoullis,2010 | Determined by their respective t-statistic.Finalparameters are given inTable13.2 /// Table13.2PairsTrading:VECMSpreadModel | GBLreb | GBM reb | Coefficients | t-stat | Coefficients | t-stat | 1 | -0.027 | -3.63 | 2 | 0.014 | -3.06 | △GBLreb(- 1) | -0.096 | -1.76 | △GBMreb(- 1) | 0.159 | 1.90 | Source:Kakoullis,2010",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2893,9 +2894,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1,107,497.14 | 1,000,000 | End | Start | Buy  Spend ￥ | Buy $ Spend  | Sbid ￥/f = 0.00761 | Sbid /$ = 1.60085 | ￥ | $ | Buy￥ Spend $ | ￥145,531,818.20 | Sask ¥/$ = 0.01100 | $1,600,850",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2934,9 +2935,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table13.3StatisticalPerformanceMeasures | Performance Measure | Description | MeanAbsoluteError | MAE： | lt-ytl | (13.32) | T | t=1 | MeanAbsolutePercentageError | 100 | y | MAPE= | (13.33) | T | yt | Root MeanSquare Error | RMSE | (-yt)² | (13.34) | Theil'sInequalityCoefficient | (-y)² | (13.35) | （yt) | CorrectDirectional Change | 100 | N | CDC= | Dt | (13.36) | N | t=1 | where Dt= 1 if yt · t>0 else D= 0 | Source: Dunis et al. (2004) | yr is the actual change at time t. | ytis the forecast change. | t =1 to t = T for the forecast period.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2954,9 +2955,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table13.4TradingSimulationPerformanceMeasures | Performance Measure | Description | Annualized Return | RA= | 252 | (13.37) | Cumulative Return | (13.38) | AnnualizedVolatility | (13.39) | Sharpe Ratio | SR = RA /αA | Maximum Daily Profit | Maximum value of Rt over the period | (13.40) | Maximum Daily Loss | Minimum value of Rt over the period | (13.41) | Maximum DrawDown | Maximum negative value of (Rt) over the period | (13.42) | MD= | min | R | max (RC) | (13.43) | t=1.,N | =1....,t | % Winning Trades | N | CF | WT=100. | (13.44) | NT | where F=1 if Transaction Profit≥0 | Source: Dunis et al. (2004)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -2984,9 +2987,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table13.5Trading SimulationPerformance Measures | Performance Measure | Description | % Losing Trades | N | ∑Gt | LT=100. | (13.45) | NT | where Gt= 1 if TransactionProfit≤0 | Number of Up Periods | Nup = Number of Rt>0 | (13.46) | Ndown = Number of Rt<0 | (13.47) | Number of Down Periods | N | NumberofTransactions | NT= | (13.48) | where L=1 if Trading Signal, ≠Trading | Signalt-1 | Total Trading Days | ∑(Rt) | (13.49) | Avg.Gain in Up Periods | AG= (≥(Rt>0)) /Nup | (13.50) | AL= | ((Rt<0) /Ndown | Avg.Loss in Down Periods | (13.51) | Avg. Gain/Loss Ratio | GL = AG/AL | (13.52) | Source: Dunis et al. (2004) /// Table13.6TradingSimulationPerformanceMeasures | PerformanceMeasure | Description | [(1- P)(Mc) | PoL= | (13.53) | P | Probabilityof10%Loss | ((WT·AG)+(LT·AL)) | where P=0.5. | (13.54) | [(WT·AG2)+(LT·AL2)] | and A =[(WT · AG2) + (LT · AL2)] | (13.55) | MaxRiskis the risklevel def",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3004,9 +3009,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table13.7Trading SimulationPerformance Measures | Performance Measure | Description | Number ofPeriodsDaily Returns Rise | N | NPR= | > | Qt | (13.57) | t=1 | where Qt= 1 if yt >0 else Qt= 0 | Number of PeriodsDailyReturnsFall | N | NPF： | (13.58) | t=1 | where St= 1 of yt >0 else St = 0 | Number of Winning Up Periods | N | NWU= | (13.59) | t=1 | where B=1 if R, >0 and yt >0 else Bt= 0 | Number of Winning Down Periods | NWD | (13.60) | t=1 | where Et=1 if Rr >0 and y<0 else Et= 0 | Winning Up Periods (%) | WUP =100 .(NWU/NPR) | (13.61) | Winning down Periods (%) | WDP= 100 .(NWD/NPF) | (13.62) | Source: Dunis et al. (2004)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
