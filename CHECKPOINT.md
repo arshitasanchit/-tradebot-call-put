@@ -6946,3 +6946,30 @@ Notable TORCH: aronson data-mining bias / out-of-sample doctrine; cartea optimal
 **Coverage verdict**: har book ka figure-inventory ab durable hai — embedded figures ka in-chart text OCR'd, captions mapped, vector-chart pages listed, scanned books ke labels fulltext me. Ye vision-level "chart dekhna" nahi hai (service blocked), par figure-content ka text-record ab har book ke liye repo me hai.
 
 **State**: NO engine changes; baseline LOCKED. Queue `exp313_visual_sweep_queue.json` phase2 block updated. Baking decision ab user ke paas — 10 candidates queued.
+
+## [exp315] ELEMENT-LEVEL FULL SWEEP START (USER GO - AUTOPILOT MAX)
+
+**User order**: har ek book, har ek page, har ek ELEMENT (text/diagram/formula/image/graph/
+figure/bars/koi bhi structure - jahan kuch bana/likha/printed hai) - ek bhi page na chhorna.
+UNIVERSAL MANTRA + TORCH dono rules har element pe lagenge; bake-koshish jo nikle wo
+bake-bar 5/5 + MASTER BAKE GAUNTLET dwar se hi BAKE hoga.
+
+**Rules live (AGENTS #9 + exp308b TORCH)**: (1) element -> seekh/warning -> TURANT apply
+-> bake-koshish; (2) fail -> cause-ka-cause till CORE -> beech ki nayi learning -> same
+recursion; (3) ILAAJ: saare alternatives exhaust; (4) sab exhaust + fail = documented
+FINAL FAIL -> SETU NO-EXIT BRIDGE-PENDING. TORCH 4-sawaal: seekh / loss-kam / protect /
+right-direction - har element registry me tag mandatory.
+
+**Method** (analyze_image 403-blocked -> Plan B deepened):
+- Per-page ELEMENT CENSUS: raster images (area>=120k px) + vector-drawing clusters
+  (get_drawings -> bounding-box clustering -> chart/diagram/table/bars classifier)
+  + per-vector-fig-page render+OCR (in-chart text: titles/axes/legends/numbers)
+- 6 image-only scan books: FULL-PAGE OCR har page (figure zones included)
+- Resume-safe state files; [mid-round] commit har book/batch milestone pe
+- Output: books/exp315_element_registry_<stem>.json (census + ocr + torch tags)
+
+**Scope**: 59 books ~20k pages; fig-density descending (carver_af 267 fig-pages ->
+afml 177 -> pivot_boss 156 -> clenow 105 -> ...) + scan books full-page.
+
+**Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42); audit+read-only round,
+koi engine change nahi bina bake-bar pass.
