@@ -1,0 +1,63 @@
+{
+ "exp": "exp316",
+ "round": "BAKE #51 PHASE-1 FINAL (all 10 Kaufman candidates, waves 1+2+10y, one batch autopilot)",
+ "fuel": "96/96 books TORCH tags; head wave = 10 Kaufman exp314 candidates",
+ "baseline": {
+  "official": "101t +6203.68 / 59.4% / -217.42 (EXACT verified twice incl. post-hooks)",
+  "official_10y_120chunks": "+25538.47 / 4322t (exp316_base10y)"
+ },
+ "candidates_final": [
+  {
+   "id": "K1",
+   "seekh": "VF vol-stabilization sizing (p1471)",
+   "verdict": "KILL official: -504/-964 (dd better par net bar fail)"
+  },
+  {
+   "id": "K2",
+   "seekh": "dd-ladder add-backs (p1474)",
+   "verdict": "KILL official: -315.18"
+  },
+  {
+   "id": "K3",
+   "seekh": "favorable-shock <=30% cap (p1288)",
+   "verdict": "ADOPTED-DOCTRINE (bake-bar step 3)"
+  },
+  {
+   "id": "K4",
+   "seekh": "dd neighbor-MAX grid (p1258)",
+   "verdict": "ADOPTED-DOCTRINE (step 3, exp311 plateau formalized)"
+  },
+  {
+   "id": "K5",
+   "seekh": "fade-side rules (p1278)",
+   "verdict": "KILL official: -194.15 (K5a=K5b)"
+  },
+  {
+   "id": "K6",
+   "seekh": "filter-robustness count (p1306)",
+   "verdict": "ADOPTED-DOCTRINE (step 1, count>=2)"
+  },
+  {
+   "id": "K7",
+   "seekh": "RSI-timed entry (p1388-89)",
+   "verdict": "KILL official: -156/-239/-395 (3 variants)"
+  },
+  {
+   "id": "K8",
+   "seekh": "binomial/chi-square envelope (p1428-31)",
+   "verdict": "ADOPTED-DOCTRINE monitor (z 1.89, 6+ loss-streak alarm)"
+  },
+  {
+   "id": "K9",
+   "seekh": "multi-target scaling-out (p1378)",
+   "verdict": "KILL official: -2934.44 (winners kaat diye)"
+  },
+  {
+   "id": "K10",
+   "seekh": "VaR pre-close gate (p1361-63)",
+   "verdict": "KILL 10y: 60d EXACT-neutral par 10y 120 chunks -2230.25 (8 blocked trades winners the)"
+  }
+ ],
+ "verdict": "BAKE #51 = ZERO NEW ENGINE BAKE; 4 DOCTRINE ADOPTIONS (K3/K4/K6/K8). Engine 49 bakes se saturated; book seekh = confirmation doctrine. Pattern exp303-311 jaisa hi.",
+ "gauntlet": "bake-bar 5/5 + MASTER BAKE GAUNTLET; baseline UNTOUCHED (bakes 49 active 48)"
+}

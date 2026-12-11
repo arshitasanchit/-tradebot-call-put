@@ -7064,3 +7064,18 @@ scaling-out, K10 VaR pre-close gate.
 **Data rebuild (resume-safe)**: /tmp era163 120 chunks + breadth_10y (repo gz se) — 358s.
 **Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42, bakes 49 active 48).
 **Next**: BAKE #51 wave-2 (hooks) + baaki 95 books ka tag-screen waves.
+
+## [exp316] BAKE #51 PHASE-1 FINAL — 10/10 Kaufman candidates processed (waves 1+2+10y)
+
+**Wave-2 (custom hooks, default-off EXACT-safe — exp189_batch.py me K2/K9/K10 knobs)**:
+K2 dd-ladder +5888.50 KILL(-315); K5 fade-side +6009.53 KILL(-194, blocked 1 PUT=winner);
+K9 scaling-out tp5 +3269.24 KILL(-2934, winners kaate — Kaufman ki khud ki warning);
+K10 VaR gate 60d EXACT-neutral -> 10y test.
+**10y (120 chunks, dono configs)**: baseline +25538.47/4322t vs K10 +23308.22/4314t
+-> K10 KILL (-2230.25, 8 blocked trades winners the).
+**VERDICT: BAKE #51 = ZERO NEW ENGINE BAKE; 4 DOCTRINE ADOPTED (K3 fav-shock cap,
+K4 neighbor-MAX, K6 filter-robustness>=2, K8 loss-envelope monitor 6+-streak alarm).**
+**Infra**: /tmp era163 120 chunks + breadth_10y rebuild; 10y staged results resume-safe.
+**Verify**: baseline UNTOUCHED (101t +6203.68 / 59.4% / -217.42, bakes 49 active 48).
+**Next**: BAKE #51 PHASE-2 = baaki 95 books ka tag-screen waves (seekh/loss_kam/protect
+tags -> engine-testable forms), same bake-bar + gauntlet dwar.
