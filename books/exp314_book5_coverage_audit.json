@@ -1,0 +1,42 @@
+{
+ "exp": "exp314",
+ "verified_on": "2026-12-09 session (post-b16)",
+ "method": "parse pagemap_b1..b16 (dict pages/pages_covered strings b1-b10 = PRINT pages +20 offset -> PDF; list page-entries b11-b16 = PDF pages) vs fulltext kaufman_tsm6_fulltext.txt 1561 PDF pages",
+ "result": {
+  "covered_pdf_pages": 1270,
+  "fulltext_pdf_pages": 1561,
+  "gaps": [
+   {
+    "pages": "PDF 1-20 (20p)",
+    "what": "Table of Contents + copyright + front-matter (verified page heads: p2 TOC, p3-20 TOC section listings)",
+    "verdict": "NAVIGATIONAL - non-content, no read needed (recorded for zero-miss ledger)"
+   },
+   {
+    "pages": "PDF 1167-1437 (271p, print 1147-1417)",
+    "what": "CH20 tail (PDF 1167-1220) + CH21 System Testing (PDF 1221-1301) + CH22 Adding Reality (PDF 1302-1334) + CH23 Risk Control (PDF 1335-1437)",
+    "verdict": "REAL HOLE - was NEVER covered by b1-b16 pagemaps (b14 ended PDF 1166, b16 started PDF 1438). ZERO-MISS FAIL. Recovery: read as b17 (PDF 1167-1300) + b18 (PDF 1301-1437) gap batches before Book#5 READ_COMPLETE can be declared."
+   }
+  ],
+  "note": "b15 (PDF 637-811) was an intentional RE-READ/hole-fill of CH14-17 already covered by b7/b8 - overlap is by design, not an error"
+ },
+ "batch_map_pdf": [
+  "b1 21-113",
+  "b2 114-186",
+  "b3 187-286",
+  "b4 287-386",
+  "b5 387-452",
+  "b6 453-510",
+  "b7 511-641",
+  "b8 642-757",
+  "b9 758-831",
+  "b10 812-925",
+  "b11 925-1002",
+  "b12 1003-1046",
+  "b13 1047-1118",
+  "b14 1119-1166",
+  "b15 637-811 (re-read hole-fill)",
+  "b16 1438-1561",
+  "GAP: 1167-1437 (b17/b18 pending)",
+  "+ TOC 1-20 navigational"
+ ]
+}

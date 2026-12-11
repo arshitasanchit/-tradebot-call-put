@@ -1,0 +1,746 @@
+[
+ {
+  "page": 1438,
+  "kya": "CH24 Diversification & Portfolio Allocation opens: diversification + leverage reduce risk; goal = offsetting moves cut risk more than returns; multi-asset (similar vol) always cuts total risk; best portfolio = highest return-to-risk ratio",
+  "seekh": "diversification is risk-first, not return-first; relevant only if engine ever goes multi-asset",
+  "bake_status": "NO-BAKE (N/A single-instrument SPY 0DTE)"
+ },
+ {
+  "page": 1439,
+  "kya": "2008 subprime: diversification disappears under stress; two independent markets move same direction 50% of time; 3 steps to diversification: (1) assets from unrelated groups",
+  "seekh": "stress-correlation kills naive diversification; supports dd-cap over diversification hopes",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1440,
+  "kya": "Fig 24.1: risk falls fast 1->4 assets, flattens after; perfect diversification: 2 assets=50% risk, 3=33%, 4=25%; real-world full diversification ~50% risk cut; (2) multiple strategies for better stress-diversification",
+  "seekh": "diminishing returns past ~4 assets; look-alike systems (MA/ARIMA/P&F) are all trend and correlate",
+  "bake_status": "NO-BAKE (N/A single-instrument)"
+ },
+ {
+  "page": 1441,
+  "kya": "6 conceptually different technique families (trend, mean-revert, spreads, fundamentals, carry/yield, patterns) can hold conflicting positions in same market; (3) balanced risk: equal-$ is wrong, equal-vol-adjusted risk needed",
+  "seekh": "equal-risk (vol-adjusted) weighting > equal-dollar; engine already vol-targets sizing",
+  "bake_status": "NO-BAKE (already in engine sizing)"
+ },
+ {
+  "page": 1442,
+  "kya": "Fig 24.2 negatively correlated systems improve ratio; Fig 24.3 rolling corr S&P vs bonds/euro/gold: Aug 2008 all hit -0.6 vs S&P; shorter calc period = more extreme correlations",
+  "seekh": "in shocks correlations go extreme; rolling-corr readings unstable by lookback",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1443,
+  "kya": "Only 3 ways to avoid shock risk: be out of market as much as possible, cap portfolio leverage, use uncorrelated strategies; 5 portfolio models (Narang): equal-$ first",
+  "seekh": "out-of-market + leverage cap = engine's flat-regime + dd rules; validates existing design",
+  "bake_status": "NO-BAKE (confirms exp297g al_hot dd0.5 direction)"
+ },
+ {
+  "page": 1444,
+  "kya": "equal-risk weighting discussed; large funds forced into worse assets = worse perf; equal-weight sector ETFs (Guggenheim RYH vs XLV) slightly beat cap-weighted",
+  "seekh": "cap-weighting concentrates in big names that underperform; equal-weight small edge",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1445,
+  "kya": "Fig 24.4-24.6: XLV 19.4% vs cap-weighted-9 15.2% vs equal-weight-9 28.5%; classic MPT allocation intro: E(R)=weighted avg, covariance = key",
+  "seekh": "MPT mean-variance framework begins; covariance matters as much as return",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1446,
+  "kya": "MPT: minimize risk via diversification while maximizing return; portfolio variance from covariance matrix; same-return portfolios -> pick lower variance",
+  "seekh": "mean-variance tradeoff formalized",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1447,
+  "kya": "two-asset portfolio formulas; warning: long-interval stats can hide ONE fatal correlation event under many normal cases; must stress-test extremes",
+  "seekh": "one shock can be drowned in averages -> always stress-check, echoes C7 shock census",
+  "bake_status": "NO-BAKE (doctrine; supports C7)"
+ },
+ {
+  "page": 1448,
+  "kya": "Fig 24.7 SPY+BND 60/40 vs legs; Table 24.1 full spreadsheet portfolio eval; Excel Solver intro for optimal allocation",
+  "seekh": "60/40 stock/bond as canonical diversification demo",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1449,
+  "kya": "Solver recipe steps 1-4: align data, returns, allocations sum=1.0, SUMPRODUCT weighted returns",
+  "seekh": "solver method = practical optimizer; not engine-relevant",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1450,
+  "kya": "Solver constraints: weights >=0 (or [-1,1] for shorts), sum=1.0; defaults fine",
+  "seekh": "constraint hygiene matters more than solver settings",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1451,
+  "kya": "Solver result: 9.1% SP, 55% gold, 35.9% AAPL, 0% MSFT, IR 1.97; GASP (Kaufman's GA portfolio solver) intro: Solver misses cross-correlations, liquidity, subtleties",
+  "seekh": "optimizer can zero-out assets entirely; GA needed for trading-return portfolios",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1452,
+  "kya": "trading returns (P&L series) vs price returns: mean-variance assumes continuous prices, breaks for trade-based returns; GASP solves it; special case for active trading: portfolio on strategy P&L not market prices",
+  "seekh": "allocate on strategy equity curves, not underlying prices - key doctrine",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1453,
+  "kya": "risk measures: regression-residual std dev (penalizes prolonged gains too), semivariance of daily drawdowns (no restrictive qualities)",
+  "seekh": "semivariance-of-dd = preferred risk measure; engine's dd-based rules align",
+  "bake_status": "NO-BAKE (supports dd-based regime rules)"
+ },
+ {
+  "page": 1454,
+  "kya": "GA gives one best + suboptimal good solutions; portfolio constraints: liquidity cap 3% of avg daily volume max, prefer absolute not %-limits",
+  "seekh": "liquidity constraint = hard rule; slippage > modeled costs kills optimizations",
+  "bake_status": "NO-BAKE (SPY 0DTE liquidity ample but slippage rule echoes)"
+ },
+ {
+  "page": 1455,
+  "kya": "GASP prep: inputs = daily P&L returns or NAVs converted to returns; Table 24.3 5-asset example",
+  "seekh": "strategy-level allocation input format",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1456,
+  "kya": "pool init: random portfolios ('strings'); <25 assets -> pool 5000; 5 assets in 1% steps = 10 billion combos",
+  "seekh": "search space huge -> GA necessary",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1457,
+  "kya": "Table 24.5 normalized random weights; constraint rejection of overweight portfolios",
+  "seekh": "normalize+reject is the pipeline",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1458,
+  "kya": "objective function = information ratio; portfolio return = sumproduct(weights, returns); example AROR 29.33%, vol 19.15%",
+  "seekh": "IR as GA objective",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1459,
+  "kya": "Table 24.6 full worked eval of portfolio 1",
+  "seekh": "mechanics of portfolio NAV construction",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1460,
+  "kya": "rank portfolios, index-sort for speed; propagation via gap-sizes between sorted objective functions",
+  "seekh": "fitness-proportional reproduction from objective gaps",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1461,
+  "kya": "worked propagation: fittest portfolio gets most copies, worst 3 die; remove ~10% worst per cycle; pool move 1->2",
+  "seekh": "elitism + culling cadence",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1462,
+  "kya": "mating: random crossover point, switch weight vectors, normalize offspring; liquidity constraints preserved by position swap (group liquidity can break)",
+  "seekh": "crossover mechanics + constraint repair",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1463,
+  "kya": "mutation 5-15%: perturb weights, re-satisfy constraints, re-normalize; too much mutation loses best, too little converges early",
+  "seekh": "mutation-rate balance = generic GA lesson",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1464,
+  "kya": "is it optimal? few assets -> yes; 20-50 assets likely optimal; huge asset counts -> limit allocation increments for tractability; worked example setup (items 1-7): subset 12 of 19 assets, $10M, pool 5000, 10% mutation, semivariance-of-dd risk (D)",
+  "seekh": "GA near-optimality claims + concrete GASP config",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1465,
+  "kya": "config items 8-10: target risk 16.7% (99.74 conf), 100 cycles/pass, 3 passes; Fig 24.10 pass-1 results: ObjF 12.955 start, allocations in contracts via margin/margin-to-equity",
+  "seekh": "GASP run parameters + contract-count allocation",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1466,
+  "kya": "Pass1 table: ObjF climbs 12.955->16.293 over cases; StdD held within 5% of 2.85 target; best-ratio solution tables (stdev/sdres/maxdd risk bases compared)",
+  "seekh": "risk-targeting holds allocations near target band",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1467,
+  "kya": "Pass1 best: exponential-distribution confidence rows (95.4/99.74/99.9) with AROR up to 95%; best case uses 11 of 19 assets; Pass2 begins ObjF 13.651",
+  "seekh": "confidence-level allocation scaling; zero-weighting 8 of 19 assets",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1468,
+  "kya": "Pass2 best-ratio tables; sdres (residual) base gives tiny AROR 0.55% vs stdev 16.60% - residual-risk objective crushes returns",
+  "seekh": "choice of risk measure radically changes allocation outcome",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1469,
+  "kya": "Pass3 cases ObjF 17.6->17.894; allocations converge (LTMB ~115-117 contracts across passes)",
+  "seekh": "GA convergence behavior visible",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1470,
+  "kya": "3 passes: ObjF 17.315->17.801->17.894 but AROR only 49.46%->50.95%; same strategies keep allocations (LMMB 107->121, SBBB 69->57); 10-12 assets used; 85 min on Pentium 4",
+  "seekh": "ObjF up 3.4% for ~3% return change: many near-equivalent portfolios; robust not unique optimum",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1471,
+  "kya": "Volatility Stabilization: VF = target_vol/actual_vol; adjust returns by VF to hold target vol; anti-flip rule: only change VF when it deviates >=20% from current adjusted factor; all positions scale by ratio",
+  "seekh": "vol-targeting with 20% deadband = directly engine-relevant sizing idea",
+  "bake_status": "BAKE-CANDIDATE (deferred per exp314 rule)"
+ },
+ {
+  "page": 1472,
+  "kya": "Figs 24.11-24.12 macrotrend NAV with/without vol stabilization: stabilization smooths equity; stabilization always lags: rising-vol regime avg ~13% vs 12% target, falling ~10-11%",
+  "seekh": "vol-targeting lags regime shifts; expect overshoot/undershoot",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1473,
+  "kya": "switching costs: use longer vol lookback and/or 20% change threshold; capping exposure (UCITS): total exposure <=2.5x equity, commodities <=20%; capping applied LAST after all adjustments",
+  "seekh": "deadband+lookback = cost control; cap = final safety layer",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1474,
+  "kya": "business-risk de-risk plan: track shadow portfolio at target vol, cut 25% on loss, add back 25% per 3% recovery (25% of loss recovered); Turtles: -10% dd from peak = cut 20%, +6.67% recovery = add 10%",
+  "seekh": "staged dd-based position cuts with staged add-backs = same shape as engine dd-ladder",
+  "bake_status": "BAKE-CANDIDATE (deferred; engine dd0.5 already family)"
+ },
+ {
+  "page": 1475,
+  "kya": "About companion website: appendices 1-4, bibliography, programs (wiley.com/go/tradingsystems6e). BOOK CONTENT ENDS HERE",
+  "seekh": "end of TSM6 readable content; pages 1476+ are index",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1476,
+  "kya": "INDEX page (INDEX)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1477,
+  "kya": "INDEX page (Adaptive techniques, 777\u2013797)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1478,
+  "kya": "INDEX page (Advanced techniques, 849\u2013918)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1479,
+  "kya": "INDEX page (Arbitrage, 541\u2013605)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1480,
+  "kya": "INDEX page (single stock futures, 558)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1481,
+  "kya": "INDEX page (Astrology, financial, 668\u2013681)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1482,
+  "kya": "INDEX page (Average volume, 506)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1483,
+  "kya": "INDEX page (Behavioral techniques, 607\u2013681)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1484,
+  "kya": "INDEX page (Blau, William, 261\u2013265)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1485,
+  "kya": "INDEX page (Breadth, 518\u2013526)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1486,
+  "kya": "INDEX page (Breakout systems)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1487,
+  "kya": "INDEX page (C)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1488,
+  "kya": "INDEX page (Channels, 280\u2013291)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1489,
+  "kya": "INDEX page (Charting and chart patterns, 67\u2013136)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1490,
+  "kya": "INDEX page (pivot points, 96\u201397, 145)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1491,
+  "kya": "INDEX page (Charting systems and techniques, 137\u2013166)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1492,
+  "kya": "INDEX page (Cointegration, 563)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1493,
+  "kya": "INDEX page (Convertible arbitrage, 556)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1494,
+  "kya": "INDEX page (Countertrend,)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1495,
+  "kya": "INDEX page (Cycle analysis, 451\u2013493)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1496,
+  "kya": "INDEX page (triangular weighting, 466\u2013467)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1497,
+  "kya": "INDEX page (Day trading, 735\u2013775)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1498,
+  "kya": "INDEX page (time zones, 745)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1499,
+  "kya": "INDEX page (Directional Movement (DM), 1065\u20131067)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1500,
+  "kya": "INDEX page (Diversification, 18, 1089\u20131133)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1501,
+  "kya": "INDEX page (E)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1502,
+  "kya": "INDEX page (Entropy, 481\u2013489, 894\u2013897)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1503,
+  "kya": "INDEX page (Exhaustion gap, 91\u201395)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1504,
+  "kya": "INDEX page (Fibonacci ratio, 147, 642\u2013646)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1505,
+  "kya": "INDEX page (Forward rate parity, 551\u2013556)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1506,
+  "kya": "INDEX page (Gaps, 84\u201395, 699\u2013707)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1507,
+  "kya": "INDEX page (Golden Section Compass System, 657\u2013662)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1508,
+  "kya": "INDEX page (Hilbert Transform, 483\u2013485)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1509,
+  "kya": "INDEX page (Inflation, adjusting for,)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1510,
+  "kya": "INDEX page (K)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1511,
+  "kya": "INDEX page (Kurtosis, 35\u201337)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1512,
+  "kya": "INDEX page (Liquidity, 869\u2013870, 1027\u20131028)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1513,
+  "kya": "INDEX page (Markov chains, 52\u201355)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1514,
+  "kya": "INDEX page (Mode, 30)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1515,
+  "kya": "INDEX page (Momentum, 325\u2013386)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1516,
+  "kya": "INDEX page (Momentum-Volume Indicator, 339\u2013342)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1517,
+  "kya": "INDEX page (Moving averages, 248\u2013254)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1518,
+  "kya": "INDEX page (signal similarity, 1014\u20131019)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1519,
+  "kya": "INDEX page (Neural networks, 905\u2013915)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1520,
+  "kya": "INDEX page (Open interest, 496)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1521,
+  "kya": "INDEX page (Oscillators, 344\u2013386)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1522,
+  "kya": "INDEX page (Overfitting,)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1523,
+  "kya": "INDEX page (Patterns and pattern recognition, 681\u2013733)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1524,
+  "kya": "INDEX page (Performance)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1525,
+  "kya": "INDEX page (Point-and-figure charts, 157, 176\u2013194)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1526,
+  "kya": "INDEX page (Position sizing, 568, 1041\u20131046)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1527,
+  "kya": "INDEX page (Price shocks, 614\u2013627, 992\u20131000)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1528,
+  "kya": "INDEX page (Producer Selling Model, 823\u2013824)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1529,
+  "kya": "INDEX page (Q)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1530,
+  "kya": "INDEX page (Rectangular formations, 113\u2013114)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1531,
+  "kya": "INDEX page (Retracements, 146\u2013152)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1532,
+  "kya": "INDEX page (Risk calculations.)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1533,
+  "kya": "INDEX page (Risk control, 19, 1021\u20131088)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1534,
+  "kya": "INDEX page (profit targets, 1049\u20131050)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1535,
+  "kya": "INDEX page (Risk measurements, 1028\u20131041)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1536,
+  "kya": "INDEX page (Risk preference, 1024)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1537,
+  "kya": "INDEX page (S)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1538,
+  "kya": "INDEX page (Seasonality, 387\u2013450)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1539,
+  "kya": "INDEX page (key dates, 435\u2013438)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1540,
+  "kya": "INDEX page (Selling Model, Producer, 823\u2013824)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1541,
+  "kya": "INDEX page (Smoothing.)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1542,
+  "kya": "INDEX page (Spreads, 541\u2013605)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1543,
+  "kya": "INDEX page (risk, 593)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1544,
+  "kya": "INDEX page (Stop-loss, 1046\u20131051)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1545,
+  "kya": "INDEX page (Swing trading, 170\u2013172)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1546,
+  "kya": "INDEX page (Testing, 19, 919\u2013981)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1547,
+  "kya": "INDEX page (retesting, 962\u2013963)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1548,
+  "kya": "INDEX page (Trading styles)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1549,
+  "kya": "INDEX page (Trend calculations, 243\u2013267)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1550,
+  "kya": "INDEX page (Trend systems, time-based, 269\u2013324)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1551,
+  "kya": "INDEX page (momentum system, 291)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1552,
+  "kya": "INDEX page (Trends,)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1553,
+  "kya": "INDEX page (t-Statistic, 38\u201340)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1554,
+  "kya": "INDEX page (Variance, 32)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1555,
+  "kya": "INDEX page (Volatility, 43\u201345, 849\u2013867)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1556,
+  "kya": "INDEX page (volume is a predictor of, 505)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1557,
+  "kya": "INDEX page (Volume indicators, 506\u2013516)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1558,
+  "kya": "INDEX page (VWAP, 516)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1559,
+  "kya": "INDEX page (Wilder, J. Welles, Jr.)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1560,
+  "kya": "watermark page (OceanofPDF.com)",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1561,
+  "kya": "Wiley EULA page",
+  "seekh": "navigational only - no engine content",
+  "bake_status": "NO-BAKE (navigational)"
+ }
+]
