@@ -7,7 +7,7 @@
   "total_pages": 168,
   "fig_pages": 168,
   "structures": 168,
-  "ocr_covered": 30
+  "ocr_covered": 39
  },
  "pages": [
   {
@@ -631,9 +631,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | The evening star pattern | The evening star pattern is considered as a bearish reversal pattern | that usually occurs at the top of an uptrend. | The pattern consists of three candlesticks: | -The first candle is a bullish candle | -The second candle is a small candlestick, it can be bullish or bearish or | it can be a Doji or any other candlestick. | -The third candle is a large bearish candle. In general, the evening star | pattern is the bearish version of the morning star pattern. See the | example below: | Theeveningstarcandlestickpattern | small candle | bullishcandle | bearishcandle | 31 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -651,9 +651,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | The first part of an evening star is a bullish candle; this means that bulls | are still pushing the market higher. | Right now, everything is going all right. The formation of the smaller | body shows that buyers are still in control but they are not as powerful | as they were. | The third bearish candle indicates that the buyer's domination is over, | and a possible bearish trend reversal is likely to happen. | Seeanotherchartthatillustrateshowtheeveningstarcouldrepresent | a significant trend reversal signal. | evening star | pattern | As you can see the market was trending up, the first candle in the | pattern indicates a long move up. | The second one is a short candle indicating price consolidation and | indecision. | 32 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -671,9 +671,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | In other words, the trend that created the first long bullish | candlestick is losing momentum. The final candlestick gaping lower | than the previous candlestick indicating a confirmation of the | reversal and the beginning of a new trend down. | 33 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -691,9 +692,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | The Hammer (pin bar) | The Hammer candlestick is created when the open high and close are | roughly the same price; it is also characterized by a long lower shadow | that indicates a bullish rejection from buyers and their intention to | push the market higher. | See the illustration below to see how it looks like: | Hammer (pinbar) | litteltono | upper shadow | closingprice | openingprice | longlowershadow | The hammer is a reversal candlestick pattern when it occurs at the | bottom of a downtrend. | 34 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -711,9 +712,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | This candle forms when sellers push the market lower after the open, | but they get rejected by buyers so the market closes higher than the | lowest price. | See another examplebelow: | longshadow | small body | As you can see the market was trending down, the formation of the | hammer (pin bar) was a significant reversal pattern. | The long shadow represents the high buying pressure from this point. | Sellers was trying to push the market lower, but in that level the buying | power was more powerful than the selling pressure which results in a | trend reversal. | The most important to understand is the psychology behind the | formation of this pattern, if you can understand how and why it was | 35 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -731,9 +732,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | created, you will be able to predict the market direction with high | accuracy. | We will talk about how to trade this pattern and how to filter this signal | in the next chapters. | 36 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -751,9 +752,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | The shooting star (bearish pin bar) | The shooting formation is formed when the open low, and close are | roughly the same price, this candle is characterized by a small body | and a long upper shadow. It is the bearish version of the hammer. | Professional technicians say that the shadow should be twice the | length of the real body. | See the example below: | 75344 0.75351 0.75319 0.75333 | Theshootingstar(bearishpinbar) | longshadow | opening price | closingprice | The illustration above shows us a perfect shooting star with a real small | body and an upper long shadow, when this pattern occurs in an | uptrend; it indicates a bearish reversal signal. | The psychology behind the formation of this pattern is that buyers try | 37 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -771,9 +772,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | When this candlestick forms near a resistance level. It should be taken | as a high probability setup. | Seeanotherexamplebelow: | shootingstar | (bearishpinbar) | The chart above shows a nice shooting star at the end of an uptrend. | The formation of this pattern indicates the end of the uptrend move, | and the beginning of a new downtrend. | This candlestick pattern can be used with support and resistance, | supply and demand areas, and with technical indicators. | The shooting star is very easy to identify, and it is very profitable, it is | one of the most powerful signals thati use to enter the market. | 38 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -791,9 +792,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | In the next chapters, i will talk about it in details, and i will show you | step by step how to make money trading this price action pattern. | 39 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

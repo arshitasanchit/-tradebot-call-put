@@ -7,7 +7,7 @@
   "total_pages": 20,
   "fig_pages": 11,
   "structures": 17,
-  "ocr_covered": 9
+  "ocr_covered": 11
  },
  "pages": [
   {
@@ -273,9 +273,10 @@
    "p": 19,
    "raster": 3,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Risk Adjusted Performance Attribution | APPENDIXIMathProof | 1.CalculateRiskAdjustedPortfolioReturn | RpAistheRiskAdjustedportfolio(orfund)return | RpA-Riskadjustedportfolioreturnforsector | Rs-Benchmarkreturnforsector | RPA=R+α | R-Portfolioreturnfor sector | α=R,-Expected R | R-Riskfreerate | ExpectedR=R+(B-R)xβp | B,-Betaforthesectorrelativetooverallbenchmark | RpA=R+R-(R+(B-R)xβ) | Wp-Portfolioweightforsector | RpA=R+(B-R)-(B-R）xβ) | W-Benchmarkweightforsector | B-Overall Benchmarkweight(wtd.ave.of sectors) | RPA=(B-R)(1-β。)+R。 | α-Jensen's alpha | RpA=R-(B-R)(B-1) | 2.Brinson-Fachler attribution analysis usingRiskAdjusted PortfolioReturns | RpA-R=∑（RpA-R）W+∑（W-W)(R-B)+Interaction | Substitute RpA=R。-(B-R)(β。-1)in above equation | RpA-R=∑（R-(B-R)(β-1)-Rg）W+∑(W-W)(R-B)+Interaction | RpA-Re=∑（R-(B-R)xβ+R-R-R）WB+∑(W-W)(RB-B)+Interaction | RpA-R=∑(R-R-(B-R)β。）)W+∑(W。-W)(R-B)+Interaction ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -313,9 +314,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "APPENDIX II Sample Summary Report | Risk Analysis | Actual Return | Benchmark | Difference | Comments | Actual Portfolio Return vs. | Benchmark | 11.70% | 10.65% | 1.05%Nominal Alpha | Less Additional Market Risk | Premium | -7.62% | 0.00% | -7.62%Market(Systematic)Risk | Portfolio BetaRisk | AdjustedReturn | 4.08% | 10.65% | -6.57%Jensen'sAlpha | LessNon-Diversification | Non-Diversification | Risk Premium | -9.36% | 0.00% | -9.36% | (Unsystematic) Risk | PortfolioTotalRisk | Adjusted Return | -5.28% | 10.65% | -15.93% | Fama Beta Alpha | Adjust for Risk | ★1 | 16.98% | 7.62% | 9.36% | Actual PortfolioReturnvs. | ReconciliationtoCAPM | Expected Return | 11.70% | 18.27% | -6.57%Jensen'sAlpha | RiskAdjustedAttribution /// ExpectedReturn | 11.70% | 18.27% | -6.57%Jensen'sAlpha | RiskAdjustedAttribution | Analysis | Total | Allocation | Selection | Interaction | Nominal Alpha | 1.1% | -0.8%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   }
  ],

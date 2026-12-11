@@ -7,7 +7,7 @@
   "total_pages": 370,
   "fig_pages": 176,
   "structures": 195,
-  "ocr_covered": 49
+  "ocr_covered": 70
  },
  "pages": [
   {
@@ -1364,9 +1364,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trade Plan | Trade a single instrument. Choose the cheapest instrument and product you can, | Instrument | given the capital you have available. | Opening | s o :e o A-a >   A-1  o | rule | Do not open a new trade in the same direction as a recently closed trade. Wait until | the opening rule has changed direction. | Use formula 14: | Notional exposure = (target risk % x capital) ÷ | Position | sizing | instrument risk % | Where target risk = 12% and instrument risk is measured as annual standard | deviation of returns. | Closing rule | Trailing stop loss, with a stop loss gap set at 0.5 multiplied by the risk of the | instrument, measured in annual standard deviation of returns (price units). See | formulas 23 and 24.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1384,9 +1386,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "alde | Costs | mstrinnents | and | products as of June 2018 | Recommended | Minimum | Minimum | Risk-adjusted | instrument | capital $ | capital  | trading cost | Futures | Gold | 773 | 581 | 0.029 | spread bet | Future | Corn | 18,792 | 13,906 | 0.0037 | CFD on | Euro Stoxx 50 | 6,452 | 4,475 | 0.041 | future | Spot FX | AUDUSD | 725 | 540 | 0.045 | Margin | S&P500SPYETF | 3,653 | 2,747 | 0.021 | trading",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1404,9 +1406,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "the instrument you're trading: | ·Currency the exchange rate is normally specified in (so, for | FX | example, is it AUDUSD or USDAUD?) | · Minimum exposure | ·Currency future is traded in | Futures | · Futures multiplier (value of a 1 point move in price) | · Currency contract is priced in | CFD (contracts) | · Size of contract (value of a 1 point move in price) | · Minimum number of contracts | CFD (per point) | · Currency contract is priced in | ·Point size (fraction of a price unit that we bet on) | · Minimum bet per point",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1434,9 +1436,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Currency contract is priced in | Spread bet (per | Point size (fraction of a price unit that we bet on) | point) | Minimum bet per point | Currency share is priced in | Margin trade | Minimum viable trade size /// Table 14: Trading.parameters for example products | CFD or | CFD | Minimum | Recommended | Futures | spread | Currency | contract | position | instrument | multiplier | bet point | size | size | size | Futures | 0.50 per | Gold | GBP | 1 | spread bet | point | Future | Corn | USD | $50 | 1 contract | CFD on | future | EuroStoxx50 | EUR | 2 | 1 contract | (per | contract) | CFD on | future | EuroStoxx50 | EUR | 1 | 2 per point | (per | point) | Spot FX | AUDUSD | USD | $1,000 | Margin | S&P500 | USD | 10 shares * | trading",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1478,9 +1480,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TableI5:Pricesofexampleinstruments on day | 2018). | Recommendedinstrument | Price",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1508,9 +1510,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Futures spread bet | Gold | 1,268 | Future | Corn | 379 | CFD on future | EuroStoxx50 | 3,391 | (per contract) | Spot FX | AUDUSD | 0.744 | Margin trading ETF | S&P500 | 276 /// order of my personal preference: | Calculate your | own standard | described in appendix C, on page 313. | deviation (My | Important: If you are using back-adjusted prices then you need to make sure | favourite method) | the calculation corrects for this. Appendix C explains how. | Some websites provide a calculation of standard deviation for a given | Use a provided | provides you with a daily risk figure, then multiply it by 16 to get the | standarddeviation | annualised equivalent.2 Also ensure you are dealing with a percentage | standard deviation, rather than one expressed in price units. If it is in price | units, you need to divide it by the current price to get a percentage. | Use a provided | Average Tru",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1528,9 +1532,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 16: Volatility for example instruments on 19 June 2018 | Recommended | Annual standard deviation | Daily standard | ATR | instrument | (instrument risk) | deviation | Futures | Gold | 11.0% | 0.69% | 0.79% | spread bet | Future | Corn | 11.9% | 0.74% | 0.85% | CFD on | future | Euro Stoxx 50 | 9.6% | 0.60% | 0.69% | (per | contract) | Spot FX | AUDUSD | 8.7% | 0.54% | 0.62% | Margin | S&P500 | 16.0% | 1.0% | 1.14% | trading",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1575,9 +1580,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 17: Notional exposure for initial trades in June 2018 | Instrument | Notional | Recommended | Capital | risk | exposure | instrument | (B) | (A) | (B×12%)÷A",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1595,9 +1600,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Futures spread | Gold | 11.0% | 1,200 | 1,309 | bet | Future | Corn | 11.9% | $40,000 | $40,336 | CFD on future | Euro Stoxx50 | 9.6% | $13,000 | $16,250 | Spot FX | AUDUSD | 8.7% | 1,100 | 1,517 | Margin trading | S&P500 | 16.0% | $7,100 | $5,325",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1615,9 +1620,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Futures contracts = (Exposure home | currency × FX Rate) ÷ (price × contract | multiplier) | Corn:Futures | For corn, the FX rate is 1 (since the example capital is in dollars), the price is | 379 and the multiplier is $50. | Futures contracts = ($40,336 × 1) ÷ (379 x | $50) = 2.13 | This needs to be rounded: go short 2 contracts of corn futures. | CFD contracts to bet = (Exposure home | currency × FX Rate) ÷ (price × contract | (zs) | Euro Stoxx50: | For Euro Stoxx, the FX rate to convert dollars into euros is currently 0.86 | CFD per contract | the contract size is 2 and the price is 3,391. | CFD contracts = ($16,250 × 0.86) ÷ (3,391 x | 2) = 2.06 contracts | I have to round this to long 2 contracts of Euro Stoxx. | CFD bet per point = (Exposure home | currency × FX Rate × point size) ÷ price | For Euro Stoxx, the FX rate to convert dollars into euros is currently 0.86, | Euro Stoxx 50",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1638,9 +1644,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Equity index | For these instruments only the nearest contract is usually liquid enough to | Government bonds | trade. | FX Metals | Volatility indices usually have good liquidity for six months or so ahead. | Volatility (VIX, | market crash. To avoid this, I usually hold the second monthly contract. | VSTOXX) | For example, if it's currently June 2018, then I avoid the July 2018 contract | and instead trade the contract expiring in August 2018. | Interest rate futures have plenty of liquidity for several years ahead. But the | nearest contracts currently have relatively low risk; this is potentially | Short-term interest | dangerous, makes them more expensive to trade and increases the | rate futures (e.g | minimum capital required. It's also expensive to roll interest rate futures, | Eurodollar, Short | and holding a position further out reduces the frequency of rolls that are | Sterli",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1661,9 +1669,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 18: Initial stop losses for example instruments | Initial stop | Annual standard | Stop | loss level | Instrument | Initial | deviation, price | loss gap | B+D | Position | risk | price | points | (D = 0.5 | (short) | (A) | (B) | (C =Ax B) | ×C) | B-D | (long) | Gold | Short | 11.0% | 1,268 | 139.48 | 69.74 | 1,337.74 | Corn | Short | 11.9% | 379 | 45.10 | 22.55 | 401.55 | Euro | Long | 9.60% | 3,391 | 325.54 | 162.77 | 3,228.23 | Stoxx50 | AUDUSD | Short | 8.7% | 0.744 | 0.0647 | 0.0324 | 0.7764 | S&P500 | Long | 16% | 276 | 44.16 | 22.08 | 253.92",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1681,9 +1691,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 19: Trade log after initial trading | Trade date in | Dated | Trade | Size | Price | Commission | 2018 | expiry | Gold | 19 June | Aug 2018 | Short | f1.03 per point | 1,268 | 0 | spread bet | Corn | 19 June | Dec 2018 | Short | 2 contracts | 379 | $2 | future | Euro Stoxx 50 | 2 contracts 2 | CFD (per | 19 June | Sep 2018 | Long | 3,391 | 0 | each | contract) | Euro Stoxx 50 | CFD (per | 19 June | Sep 2018 | Long | 4.12 per point | 3,391 | 0 | point) | AUDUSD | 19 June | N/A | Short | A$2,700 | 0.744 | 0 | spot FX | S&P500 | ETF margin | 19 June | N/A | Long | 19 shares | 276 | $1 | trade",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1704,9 +1714,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "lable | stop | Tosses |  September | 2018). | New stop loss | High-water | Stop loss | level | Current | Position | mark | gap | B + D (short) | price | (B) | (D) | B - D (long) | Gold | Short | 1,174 | 69.74 | 1,243.74 | 1,203 | Corn | Short | 343 | 22.55 | 365.55 | 343 | Euro Stoxx | Long | 3,528 | 162.77 | 3,365.23 | 3,367 | 50 | AUDUSD | Short | 0.71 | 0.0324 | 0.7424 | 0.7214 | S&P500 | Long | 291.5 | 22.08 | 269.42 | 290.91",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1724,9 +1735,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "of 2018: | I was originally short December 2018 futures. Corn is a seasonal commodity | and I want to keep the exposure in the winter month of December. | Corn:Future | I decided to roll this nice and early into December 2019, on 26 September, | using a spread order. | I started out short August 2018 gold. On 26 July 2018 I closed this position as | Gold: Spread | the underlying futures contract was nearing expiry, and rolled into December | betonfuture | 2018, which was the next liquid contract. | Initially I was long September 2018 Euro Stoxx. I had to roll out of this on 19 | Euro Stoxx 50: | September as it was about to expire. The next liquid contract was December | CFD | 2018. I closed the long position by selling September 2018 and opening a new | long in December 2018.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1754,9 +1765,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "AUDUSD: | As an undated trade no rolling is required. | SpotFX | S&P500ETF： | As an undated trade no rolling is required. | Margintrade /// Table 21: Trade log after rolls | Trade date | Dated | Trade | Size | Price | P&L | Comm. | in 2018 | expiry | 19 June | Aug 2018 | Short | 1.03 per point | 1268 | 0 | Gold | 26 July | Aug | 2018 | Close | 1.03 per point | 1228.1 | 39.9 | 0 | spread bet | 26 July | Dec | 2018 | Short | 1.03 per point | 1237.4 | 0 | 19 June | Dec | 2018 | Short | 2 contracts | 379 | $2 | Corn | 26 Sep | Dec | 2018 | Close | 2 contracts | 362.75 | 16.25 | $2 | future | 26 Sep | Dec | 2019 | Short | 2 contracts | 397 | $2 | 2 contracts at | 19 June | Sep 2018 | Long | 3391 | 0 | 2 each | Euro Stoxx 50 | CFD (per | 19 Sep | Sep 2018 | Close | 2 contracts | 3365 | -26 | 0 | contract) | 19 Sep | Dec | 2018 | Long | 2 contracts | 3346 | 0 | 19 June | Sep | 2018 | Long | 4.1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

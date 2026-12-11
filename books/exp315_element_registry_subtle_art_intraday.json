@@ -7,7 +7,7 @@
   "total_pages": 170,
   "fig_pages": 106,
   "structures": 5,
-  "ocr_covered": 23
+  "ocr_covered": 32
  },
  "pages": [
   {
@@ -312,9 +312,9 @@
    "p": 52,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "01:30 PM | 2 PM | 02:30 PM | M 0E:10 | TechMahindra | 15-min chart | 8-July-2021 | IB | Range | IBLowactedasstrong | uoddns | Image 3.14 - Tech Mahindra 15-min Chart | IB Low acted as strong support throughout the day and the price closed near | the day's high in the above image. | 12 PM | Nifty | IB | IBH+PDH=Strong Resistance | 15-min chart | Range | PDH | Price took | resistance atIBH+ | PDHandfelllater | 8-June-2021 | 9-June-2021 | Image 3.15 - Nifty taking resistance at IBH + PDH | The above chart of Nifty tells a different story about the combination of | these levels. On 9th June, IB high is also close to the previous day's high.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -327,72 +327,76 @@
    "p": 55,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "How to remember all | I know all the | the candlestick patterns?and | Candlestickpatterns | Which patterns to trade in | Ask me any | live market? | question! | Below are the five candlestick patterns which satisfied my criteria: | 11 | Hammer + Bullish Harami Combo | 2) | Pin Bar | 3) | Engulfing | 4 | Price Acceptance | 5) | Price Rejection | Hammer + Bullish Harami Combo | It is a combination of two patterns -'Hammer' and 'Bullish Harami.' I have | seen this pattern almost every day in intraday trading. It occurs when the | price takes support at crucial levels like IB (Initial Balance, from Market | Profile methodologies) Low, PDL (Previous Day Low), Swing low, etc. | It is helpful when you are planning 'Long' trades.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 56,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "BULLISHHAMMERPATTERN | Smallornoupper | shadow | Closing Price | High | Opening Price | OpeningPrice | Closing Price | LongBottom | Shadow | Low | Image 4.1 - Bullish Hammer Pattern | The above image shows the two types of hammer patterns. The common | logic is that it will have a small body and a big wick. The body can be | either bullish (if the close is above the open) or bearish (if the close is a | little below open), but what matters the most is the big buying wick in both | cases. It indicates the presence of strong buyers in the candle. | BULLISH HARAMIPATTERN | The price is in | downswing | BearishCandle | Bullish Candle | (mothercandle) | (child candle)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 57,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Image 4.2 - Bullish Harami Pattern | The above image shows how the bullish harami pattern looks. It consists of | two candles - a mother candle (bearish candle) and a child candle (bullish | candle). | Bullish Harami occurs in the downswing, indicating the action of serious | buyers in the second candle. So, we can expect some bounce from here. | I have noticed that the combination of the above two patterns frequently | occurs in intraday trading near IB low, previous day low, and swing low (in | 15-min chart). Most of the time, the price took strong support and bounced | back. | Nifty 15-min chart | 15740 | (3-June-2021) | IB High | 15718.00 | 15700 | 15680 | IB Low | 15660 | 15640 | Hammer+BullishHarami | comboatIBlow | 15620 | Image 4.3 - Hammer and Bullish Harami Combo Pattern in Nifty | The above chart is a 15-min chart of Nifty on 3-June-2021. The price | displayed a combination of",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 58,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "BankNifty15-minchart | 35850 | (3-June-2021) | 35800 | IB High | 35775.00 | 35750 | 35700 | 35650 | 35600 | PDH | IB Low | 35550 | 35500 | Hammer+BullishHarami | 35450 | combo at IB low +PDH | 35400 | 35350 | 35300 | 35275.00 | 35250 | Image 4.4 - Hammer and Bullish Harami Combo Pattern in Bank Nifty | The above image shows the Banknifty chart, and once again 'hammer + | bullish harami' combo occurred at the IB low and PDH (Previous Day | High) levels. Later price bounced back on the upside. | TCS 15-min chart | 2760 | (26-Nov-2020) | 2750 | 2740 | 2731.95 | Priceralliedlater! | 2720 | IB High | 2710 | 2700 | 2690 | Hammer+BullishHarami | IB Low | 2680 | comboatIBlow | 2670 | Image 4.5 - Hammer and Bullish Harami Combo Pattern in TCS",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 59,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "The above image shows the TCS 15-min chart on 26-Nov-2020. The | 'hammer + bullish harami' combo occurred at the IB low. Later, the price | rallied to the upside. | I believe these three examples are sufficient to understand this pattern. | Before using this pattern, please try to identify this pattern in the historical | intraday chart (preferably 15-min chart) of any stock or index. Then it will | be easy to identify this pattern in the live market. | Please note that this pattern doesn't give 100% accuracy (in fact, none of the | concepts have 100% accuracy in the market). So, a strict stop loss below | this pattern is mandatory. | Pinbar Pattern | Many traders use different varieties of pin bars. However, I have seen that | one type of pin bar frequently occurs near IB high, PDH, and swing high on | most of the days. | PINBARPATTERN | Long upper | Shadow | High | High | Closing Price",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 60,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "indicates the dominance of strong sellers. | Banknifty | 2pinbarsatPDH | 15-min chart | PDH | Price fell later! | 04-June-2021 | 03-June-2021 | Image 4.7 - Pin bar Pattern in Banknifty | Image 4.7 shows Banknifty 15-min chart of 3rd and 4th June 2021. | On 4th June, the second and fourth candles displayed pin bars at the | previous day high (PDH), and price action at PDH indicates there is a high | probability of PDH acting as resistance. Later price fell to the downside.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 61,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Nifty | 15-min chart | pinbar at IB High | 14850 | (6-Apr-2021) | 14800 | IB High | Pricefelllater! | 14750 | 14699.55 | 14650 | 14600 | IB Low | R | 14550 | Image 4.8 - Pin bar Pattern in Nifty | The above image shows a 15-min chart of Nifty on 6-April-2021. | The price displayed a pin bar exactly at the IB high and then corrected till | EOD. | ICICI Bank | 15-min chart | pinbaratprevious | swing high | PreviousSwingHigh | 21-Jan-2021",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 62,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Image 4.9 - Pin bar Pattern in ICICI Bank | Image 4.9 shows a 15-min chart of ICICI Bank for a one week period in Jan | 2021. | On 21st Jan, the price displayed a pin bar pattern at the previous swing high, | and later sellers took control till EOD. | I hope these three different examples are sufficient to understand the pin bar | pattern. | As I said earlier, try to locate this pattern with some historical intraday | charts. Then it will be easy to spot it in the live market. | This is the best pattern to identify price rejection at major resistance zones | (IBH, PDH, and Swing High). Again, this pattern doesn't give 100% | accuracy, so a strict stop loss above the pin bar is mandatory. | Engulfing Pattern | Engulfing is the most powerful candlestick pattern in all types of trading. It | resistance when it appears. | ENGULFINGPATTERN | BULLISHENGULFING | BEARISHENGULFING | High | High |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {

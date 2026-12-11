@@ -7,7 +7,7 @@
   "total_pages": 222,
   "fig_pages": 124,
   "structures": 50,
-  "ocr_covered": 10
+  "ocr_covered": 38
  },
  "pages": [
   {
@@ -241,9 +241,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Oac | Germany | Toggle Prod (all) | Germany BSLD | Germany PEAK | Germany O/PEAK | Germany 0-6 | Germany 20-24 | QtyBid | Ask | QtyLast | Bid | Ask | Last | Bid Ask | Last | P!8 | Ask | Last | Bid | Ask | Last | A/0t/80nu | 25127.45 128.00 25 127.45 | 168.05 168.35 168.05 | # | 86.90 89.50 87.95 | 54.65 | 55.35 | 55.35 | 112.40112.90 112.90 | 25 127.451 | 129.052 | 25 | 126.75 | 1775 | 167.55 168.55 | 1.64.95 | 5576 06°98 | 87.41 | 425 | 54.65 | 55.65 | 1.75 | 112.40 113.40 | 112.35 | 25 126.95 | 129.05 | 25 | 1.28.50 | 117.60 | 167.55 | 169.60 | 1.70. | 163.40 | 86.35 | 00 | 81.15 | 54.10 | 55.65 | 112.40 118.65 | 09/10/y | 25 122.80 | 25 122.80 | 113.10 | Fri | 124.85 | 161.30 | 163.35 | 162.35 | # | 74.90 | 89.50 | 49.95 | 62.45 | 93.65 | A/ot/0te5 | 25 77.50 | 81.15 | 25 | 60.35 | A/ot/tuns | 25 50.45 | 52.05 | 25 50.45 | # | 52.05 | Mon 12/10/y | 25 89.50 | 20.80 | 129.05 25 | 106.1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -417,9 +417,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.1Detailof thestructuredprocurementstrategy | Date | Schedule | Pmax (MW) | Energy (GWh) | QuarterIV | 1 | 35.25 | 133.50 | 01/10/y-2—31/12/y-2 | QuarterI | 2 | 35.25 | 133.50 | 01/01/y-1—31/03/y-1 | QuarterII | 3 | 35.25 | 133.50 | 01/04/y-1—30/06/y-1 | QuarterIII | 4 | 35.25 | 133.50 | 01/07/y-1—30/09/y-1 | Total | 141.00 | 534.00",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -464,9 +464,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.2Procurementresult | Date | Baseprice | Peakprice | Scheduleprice | Mixedprice | Totalprice[∈] | [E/MWh] | [E/MWh] | [E/MWh] | [E/MWh] | 29/10/y-2 | 33.51 | 42.13 | 35.32 | 34.08 | 18,196,370.00 | 14/01/y1 | 32.14 | 40.81 | 33.96 | 03/06/y-1 | 31.62 | 39.73 | 33.32 | 14/07/y-1 | 32.01 | 40.05 | 33.70 | 36.0",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -506,9 +506,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "60 | PortfolioManagement | Peak:8:00-20:00 | Base:0:00-24:00 | Fig.3.13Structuring theloadforecast into tradable standard products and remaining load /// Fig.3.13 | Structuringtheloadforecastintotradablestandardproducts andremainingload | Peak:8:00-20:00 | Base:0:00-24:00 | Base20MW | Peak28MW | 270.62GWh | Base4MW | Peak6MW | Base4MW | Peak6MW | 135.31 GWh | Base 4 MW | Peak6MW | Base4MW | Peak6MW | Base4MW | Peak4MW | 135.31GWh | Fig.3.14 | 4Blocksofelectricitytobeprocured",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -553,9 +553,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.3 Procurement results using the second strategy | Date | Base price | Peakprice[E/MWh] | Schedule | Quantities | Individual | [E/MWh] | price | [MWh] | prices [∈] | [E/MWh] | 29/10/y-2 | 33.51 | 35,136 | 1,177,407 | 07/11/y-2 | 42.58 | 18,792 | 800,163 | 14/01/y-1 | 32.14 | 35,136 | 1,129,271 | 04/02/y-1 | 40.77 | 18,792 | 766,150 | 03/06/y-1 | 31.62 | 35,136 | 1,111,000 | 22/06/y-1 | 40.10 | 18,792 | 753,559 | 14/07/y-1 | 32.01 | 35,136 | 1,124,703 | 28/07/y-1 | 33.46 | 135,312 | 4,527,742 | 28/08/y-1 | 32.10 | 135,312 | 4,343,921 | 30/09/y-1 | 36.80 | 18,792 | 691,546 | 01/01/y-31/12/y spot market 4 MW Base | 28.98 | 35,136 | 1,018,329 | 01/01/y-31/12/y spot market4MWPeak | 35.24 | 12,528 | 441,521 | Totals | 534,000 | 17,885,313 | Ototalprice | 33.49 | /MWh",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -573,9 +573,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.4Comparison of the results of each strategy | Pricesachieved[∈] | Benchmark[OOTC:Base32.18;Peak40.71] | 33.97 | Strategy1 | 34.08 | Strategy2 | 33.49 | Oneissligbtly | sivethanthe",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -609,9 +609,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "68 | 3PortfolioManagement | Cleansparkspread(negative) | CO2 costs | Sparkspread | Electricity | price | Gas costs | Fig.3.22Spark spread and clean spark spread compared to electricity price /// Base | Clean spark spread (E/MWh) | Peak | Y-12 | Y-11Y-10 | Y-9 | Y-8Y-7Y-6Y-5 | Y-4 | Y-3 | Y-2 | Y-1 | Year | Fig.3.23Historical development of the clean spark spread in Germany",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -651,9 +651,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "rgyUtilitywith a GenerationFocus | Fixedprice | Dealer/ | CCGT | marketer | Power | 1MWhel | index | Physical | Power | power | index | Power | 1MWhel | market | Swappart to securepowerpriceforaCCGT /// SwapparttosecurepowerpriceforaCCGT | Gas market | 1 MWhe / n | Gas | Naturalgas | index | 1MWhe/n | Fixedprice | Dealer/ | CCGT | marketer | Gasindex | Swap part to secure gas pricefor a CCGT",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

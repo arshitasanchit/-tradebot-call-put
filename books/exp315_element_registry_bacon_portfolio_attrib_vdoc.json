@@ -7,7 +7,7 @@
   "total_pages": 242,
   "fig_pages": 86,
   "structures": 112,
-  "ocr_covered": 50
+  "ocr_covered": 64
  },
  "pages": [
   {
@@ -1295,9 +1295,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PerformanceAttribution | 101 | Individual country asset allocation effects are: | 1.10 | UK equities | (40% - 40%) x | = 0.0% | 1.064 | 0.96 | Japanese equities | (30% - 20%) x | -0.98% | 1.064 | 1.08 | US equities | (30% - 40%) x | -0.15% | 1.064 | Total 0.0% - 0.98% - 0.15% = -1.13% | Given that the benchmark return is positive the geometric excess return is less than the /// contributiontogeometric excess returnfromstockselection is calculated inExhibit5.8: | Exhibit 5.8 Geometric stock selection | Geometric stock selection including interaction for data in Table 5.1 is: | (1+r) | 1.083 | 1 = 2.95% | ($q + I) | 1.052 | Individual country stock selection effects are: | 1.20 | 1.10 | UK equities 40% x |  3.80% | 1.10 | 1.052 | 0.94 | 0.95 | Japanese equities 30% x | -0.29% | 0.95 | 1.052 | 1.06 | 1.08 | US equities 30% x | -0.57% | 1.08 | 1.052 | Total3.80% - 0.28% - 0.57% = 2.95% | Aga",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1340,9 +1340,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Performance Attribution | 107 | Exhibit 5.9  Carino factors | In(1 +r,) - ln(1 + b) | k= | r-bt | (ln 1.083 - In 1.064) | 1st quarter k  | 0.931 56 | (8.3% - 6.4%) | (ln 0.966 - 1n 0.954) | 2nd quarter k2 | 1.041 68 | (-3.4% + 4.6%) | (ln 0.95 - In 0.875) | 3rd quarter k3 |  1.096 51 | (-5.0% + 12.5%) | (ln 1.045 - In 1.02) | 4th quarter k4  | 0.96857 | (4.5% - 2.0%) | (ln 1.0386 - In 0.9059) | Year k = | 1.030 13 | (3.86% + 9.41%) | Using the Carino | calculated | Exhibit5.9 | 1attributioneffectscanbe /// calculated for the 1st quarter as shown in Exhibit 5.10: | Exhibit 5.10Carino revised 1st-quarter attribution factors | k1 | 0.93156 | UK asset allocation 0% x | 0%x | = 0% | k | 1.03013 | 0.93156 | Japanese asset allocation = -1.04% x | = -0.94% | 1.03013 | 0.93156 | US asset allocation = -0.16% x |  -0.14% | 1.03013 | 0.93156 | UK stock selection = 4.0% x  | 3.62% | 1.03013 | 0.93156",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1376,9 +1376,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "110 | Practical PortfolioPerformance Measurement and Attribution | Exhibit 5.11 Menchero factors | t=T | t=1 | × (r, - b) | t=T | (r -b,)² | t=1 | (+3.86% + 9.41%)/4 | M= | = 0.978 13 | [(1.0386)1/4 - (0.9059)1/4] | (rt - bt) = (8.3% - 6.4% - 3.4% - 4.6% - 5.0% - 12.5% | 1=1 | + 4.5% + 2%) = 13.1% | rt - b,)² = (1.9%)² + (1.2%)² + (7.5%)² + (2.5%)² = 0.6755% | 1=1 | Therefore, for the data in Table in 5.8: | (3.86% + 9.41% - 0.97813 × 13.1%) | × (r, - b,) = 0.675 79 × (r - b,) | 0.6755% | 1st quarter Q1 = 0.675 79 × (8.3% - 6.4%) = 0.012 84 | 2nd quarter Q2 = 0.675 79 × (-3.2% + 4.6%) = 0.009 46 | 3rd quarter α3 = 0.675 79 × (-5.0% + 12.5%) = 0.050 68 | 4th quarter Q4 = 0.675 79 × (4.5% - 2%) = 0.016 89 /// Exhibit5.12Mencherorevisedattributionfactors | UK asset allocation = 0% × (M + α1) = 0% x (0.978 13 + 0.012 84) = 0% | Japanese asset allocation = -1.04% x (0.978 13 + 0.012 84) = -1.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1399,9 +1399,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "GRAP-revised 1st-quarter attribution effects are calculated in Exhibit 5.13: | Exhibit 5.13GRAP-revised1st-quarter attributionfactors | UK asset allocation = 0% × (1 + b2) × (1 + b3) × (1 + b4) = 0% x 0.954 | x 0.875 x 1.02 = 0% | Japanese asset allocation = -1.04% x 0.954 x 0.875 x 1.02 = -0.89% | US asset allocation = -0.16% x 0.954 x 0.875 × 1.02 = -0.14% | UK stock selection = 4.0% x 0.954 x 0.875 x 1.02 = 3.41% | Japanese stock selection = -0.3% x 0.954 x 0.875 × 1.02 = -0.26% | US stock selection = -0.6% x 0.954 x 0.875 × 1.02 = -0.51%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1419,9 +1419,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 5.14GRAP-revised 2nd-quarter attribution factors | UK asset allocation = -0.72% × (1 + r1) × (1 + b3) × (1 + b4) | = -0.72% x 1.083 x 0.875 x 1.02 = -0.7% | Japanese asset allocation = -0.86% x 1.083 x 0.875 x 1.02 = -0.83% | US asset allocation = 1.08% x 1.083 x 0.875 x 1.02 = 1.04% | UK stock selection = 1.4% x 1.083 x 0.875 x 1.02 = 1.35% | Japanese stock selection = -0.2% x 1.083 × 0.875 x 1.02 = -0.19% | US stock selection =0.5%x1.083×0.875x1.02=0.48%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1439,9 +1439,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 5.15 Frongello-revised 2nd-quarter attribution factors | NoteFrongelloIst-periodattributioneffectsareneveradjusted: | UK asset allocation = -0.72% × (1 + r1) + b2 × fi = -0.72% | x 1.083 -0.046x 0.0% = -0.78%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1459,9 +1459,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Frongello-revised 3rd-quarter attribution effects are calculated in Exhibit 5.16: | UK asset allocation = 2.5% × (1 + r1) × (1 + r2) + b3 × (f2 +fi) = 2.5% | x 1.083 × 0.966 - 0.125 x (-0.78 + 0.0%) = 2.71% | Japanese asset allocation = 1.75% x 1.083 x 0.966 - 0.125 x (-0.88% - 1.04%) | = 2.07% | US asset allocation = -0.75% × 1.083 x 0.966 - 0.125 × (1.18% - 0.16%) | -0.91% | UK stock selection = 1.5% x 1.083 x 0.966 - 0.125 × (1.33% + 4.0%) | = 0.9% | Japanese stock selection = 1.5% × 1.083 x 0.966 - 0.125 x (-0.2% - 0.3%) | =1.63% | US stock selection = 1.0% x 1.083 x 0.966 - 0.125 × (0.57% - 0.6%) | = 1.05% | Extending theprocessinExhibits5.15and5.16toallfour | quarterswecancalculate",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1482,9 +1482,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 5.17  Brinson notional funds | Quarter 1 | The allocation notional return bs.1 | w; × b; for quarter 1 is: | i=1 | bs.1 = 40% × 10% + 30% × -4% + 30% × 8% = 5.2% | i=n | The selection notional return rs.1 | W; x r; for quarter 1 is: | i=1 | rs,1 = 40% × 20% + 20% × -5% + 40% × 6% = 9.4% | Quarter 2 | bs,2 = 70% × -7.0% + 20% × 4.0% + 10% × -10.0% = -5.1% | rs,2 = 40% × -5.0% + 30% x 3.0% + 30% × -5.0% = -2.6% | Quarter 3 | bs.3 = 30% × -25% + 50% × 5.0% + 20% × -20.0% = -9.0% | rs,3 = 50% × -20.0% + 40% x 8.0% + 10% × -15% = -8.3%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1512,9 +1512,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "118 | PracticalPortfolioPerformanceMeasurementandAttribution | Quarter4 | bs.4 = 30% x 5.0% + 50% x -5.0% + 20% x 10.0% = 1.0% | r's,4 = 40% x 10.0% + 40% x -7.0% + 20% × 25.0% = 6.2% | Compoundednotionalfunds | II(1 + bs,) = 1.052 × 0.949 × 0.91 × 1.01 = 0.9176 | 1= | [(1 + rs.t) = 1.094 × 0.974 × 0.917 × 1.062 = 1.0377 | 1=1 | Total or“exact\"attribution effects are calculated for the entire period inExhibit 5.18: /// Total or “exact” attribution effects are calculated for the entire period in Exhibit 5.18: | Exhibit 5.18Exact attribution effects | =n | [(1 + r) - 1 = 3.86% | t=1 | 1=n | I[(1 + b) - 1 = -9.41% | t=1 | [(1 + rs,) - 1 = 3.77% | =1 | [(1 + bs.t) - 1 = -8.24% | Excess return 3.86% + 9.41% = 13.27% | Stock selection | 3.77% + 9.41% = 13.18% | Asset allocation | - 8.24 + 9.41% = 1.16% | Interaction 3.86% - 3.77% + 8.24% - 9.41% = -1.07% | 13.27% | 13.18% | 1.17% | -1.07% | 十 ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1532,9 +1532,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "compoundasdemonstratedinExhibit5.19: | Exhibit5.19 | Multi-periodgeometric attribution effects | Stock selection | 1.0295 x 1.0179 x 1.044 x 1.0347 -1 = 13.19% | Asset allocation | 0.9887 x 0.9948 x 1.04 x 0.9902 -1 = 1.29% | 1.0386 | Geometricexcessreturn | 1 = 1.1319 x 1.0129 -1 =14.64% | 0.9059 | Infact,thegeometrictotaleffects arethegeometricequivalentof theDavies andLaker",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1552,9 +1552,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "120 | PracticalPortfolioPerformanceMeasurementandAttribution | I=n | bs = I[(1 + bs.t) - 1 = -8.24% | [=1 | 1+r | 1.0386 | Excess return | 1 | -1 = 14.64% | 1+b | 0.9059 | 1+r | 1.0386 | Stock selection | 1 = 13.19% | 1+ bs | 0.9176 | 1 +bs | 0.9176 | Assetallocation | 1 = 1.29% | 1+b | 0.9059 | 14.64% | 1.1319 | 1.0129 | -1 | Geometric excessreturn | Stock selection | Asset allocation | Table 5.13 | Geometricattributioneffectsfor allfour quarters",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1572,9 +1572,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "of measurement is extended: | Exhibit 5.21Adjusted stock selection for 1st quarter | i=n | [(1 + Si) = 1.038 × 0.9971 × 0.9943 = 1.0291 | i=1 | ∑ IS;l = 3.8% + 0.29% + 0.57% = 4.66% | (1.0295} 3.8%/4.66% | UK equities 1.038 x | -1 = 3.83% | 1.0291 | 1.0295 | 0.29%/4.66% | Japanese equities  0.9971 x | -1 = -0.28% | 1.0291 | 1.0295 ) 0.57%/4.66% | US equities0.9943 x | -1 = -0.57% | 1.0291 | (1 + S;) = 1.0383 × 0.9972 × 0.9943 = 1.0295 | i=1 | For most scenarios the choice of linking method will not normally change the inter-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1595,9 +1595,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 5.22 Return adjusted for systematic risk | Revised benchmark returns adjusted for systematic risk: | UK equities x; + β; × (b; - x;) = 1.0% + 1.3 × (10.0% - 1.0%) = 12.7% | Japanese equities 0.1% + 1.0 x (-4.0% - 0.1%) = -4.0% | US equities 0.2% + 0.8 x (8.0% - 0.2%) = 6.44% | Systematic risk notional fund: | b's = 40% × 12.7% + 30% × -4% + 30% x 6.44% = 5.81%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1625,9 +1626,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "124 | PracticalPortfolioPerformanceMeasurement andAttribution | Exhibit 5.23Selectivity | (1+r) | 1.083 | - 1 = 2.35% | (Sq + 1) | 1.0581 | Individual country selectivity effects are: | 1.20 | 1.127 | UK equities 40% x | = 2.76% | 1.127 | 1.0581 | / 0.94 | 0.95 | Japanese equities | 30% x | -0.28% | 0.95 | 1.0581 | 1.06 | 1.0644 | US equities 30% | = -0.12% | 1.0644 | 1.0581 | Total 2.76% - 0.28% - 0.12% = 2.35% /// Exhibit 5.24Systematic risk | (1 + b's) | 1.0581 | - 1 = 0.58% | ($q + 1) | 1.052 | Individual country selectivity effects are: | / 1.127 | 1.10 | UK equities 40% x | 1.03% | 1.10 | 1.0581 | /0.96 | 0.96 | Japanese equities 3 | 30%x | = 0.0% | 0.96 | 1.0581 | 1.0644 | 1.06 | US equities 30% x | = -0.44% | 1.06 | 1.0581 | Total 1.03% + 0.0% - 0.44% = 0.58%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {

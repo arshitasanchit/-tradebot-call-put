@@ -7,7 +7,7 @@
   "total_pages": 1413,
   "fig_pages": 677,
   "structures": 649,
-  "ocr_covered": 163
+  "ocr_covered": 677
  },
  "pages": [
   {
@@ -3653,9 +3653,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The large cash flow rule applies at the composite level | as well as at the composite level. However, it is | possible for the large cash flow rule to apply to | multiple portfolios in the composite without triggering | the rule at the composite level. | NOTES | 1 Dietz,Pension Funds: Measuring Investment | Performance (1966). | 2 BAI, “Measuring the Investment Performance of | Pension Funds for the Purpose of Inter-Fund | Comparison\" (1968). | 3 SIA,“The Measurement of Portfolio Performance for | Pension Funds\" (1972). | 4 Euler's number discovered in 1683 by Bernoulli while | studying compound interest. | 5 An expert in the use of mathematical models and | statistics. | 6 Hudert, Schmitt and von Thanden, “Portfolio | Performance Evaluation: What Difference Do | Logarithmic Returns Make?\" (2018/2019). | 7 Keynes, The General Theory of Employment, Interest and | Money (1936).",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3673,9 +3673,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "8 Magni, “Average Internal Rate of Return and Investment | Decisions: A New Perspective\" (2010). | 9 Chambers and Dimson, \"John Maynard Keynes, | Investment Innovator\" (2013). | 10 Named after the famous physicist Sir Isaac Newton. | Newton may have been a great physicist and Master of | the Royal Mint, but he was not such a great investor. In | 1720, Newton, carried away with profits made by col- | leagues, invested much of his personal fortune in the | perhaps the world's first financial crash, in the Autumn | of 1720. Newton lost close to f40 million in today's | money. Newton forbade anyone to ever utter the words | \"South Sea\" in his presence and famously complained | he “could calculate the motions of the heavenly bodies, | but not the madness of people\". | 11 Kollerstrom, \"Thomas Simpson and Newton's Method | of Approximation: An Enduring Myth\" (1992). | 12 Fischer and Wermers, Pe",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -3693,9 +3693,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "15 Dietz,Pension Funds: Measuring Investment | Performance (1966). | 16 Investment Counsel Association of America, “The | Standardsof Measurement andUseforInvestment | Performance Data\" (1971). | 17 Fischer and Wermers,“Performance Evaluation and | Attribution of Security Portfolios\" (2013). | 18 SIA, “The Measurement of Portfolio Performance for | Pension Funds: A Report Prepared by the Working | Group Set Up by the Society of Investment Analysts\" | (1972). | 19 Bank Administration Institute, “Measuring the | Investment Performance of Pension Funds for the | Purpose of Inter Fund Comparison\" (1968). | 20 First proposed by Fisher, “An Algorithm for Finding | Exact Rates of Return\" (1966). | 21 Braceras, “Late Trading and Market Timing\" (2004). | 22 See Chapter 7, Provision 2.A.23.c. | 23 See Equation 5.5. | 24 Davanzo and Nesbitt, “Performance Fees for | Investment Managers\" (1987). | 25",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -3713,9 +3715,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "benchmark that has to be reached before a perfor- | mance fee is earned. | 27 The highest peak in value. In subsequent periods asset | managers must exceed the high-water mark before re- | ceiving performance incentives. | 28 In the US, under the Investment Advisers Act (1940) | any performance fee charged to a mutual fund can | only utilise symmetrical performance fee structures. | Consequently, performance fees are rare in US mutual | funds; asset managers do not like rebating fees to | clients. In the US symmetrical fee structures are often | called fulcrum fees. | 29 Starks, *Performance Incentive Fees: An Agency | Theoretic Approach\" (1987). | 30 See Equation 5.136. | 31 See Equation 5.142. | 32 Muralidhar, “Risk and Skill-adjusted Investment | Compensation\" (2009). | 33 Schliemann and Stanzel,\"Performance-based | Compensation Contracts in the Asset Management | Industry\" (2008). | ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -3733,9 +3736,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Pension Funds\" (2019). | 36 The periodic resetting of a contractually defined high- | water mark. If high-water marks are not reset asset | managers may find they are unable to generate perfor- | mance fees and are thus disincentivised; alternatively, | if high-water marks are reset too early asset managers | may be rewarded for partially recovered performance | below the previous high-water mark. | 37 Peterson, “Performance Measurement for Alternative | Investments\"(2015). | rencies, with the value of one currency being quoted | against the other. | 39 The carry trade involves borrowing at a low rate of in- | terest and reinvesting at a high rate of interest. | 40 Negative denominators are caused by the sale transac- | tion during the day being greater in value than the | start of period value. | 41 Assets that are so liquid that they can be converted | into cash easily and readily and ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3753,9 +3756,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "43 Menchero, “Performance Attribution with Short | Positions\"(2002/2003). | 44 Laker, “Performance Measurement for Short Positions\" | (2000/2001). | 45 Bacon, Thompson and van der Westhuzien, “Abnormal | Returns Part 2. Returns for Short Positions and | Portfolios\"(2018). | 46 Assets is a generic term that includes positive assets | and negative assets. Long positions and assets might be | used to describe positive assets. Liabilities and short | positions might also (confusingly) be used to describe | negative assets. | 47 This is an adaptation of the GRAP method, Equation | 6.167, explained in Chapter 6.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

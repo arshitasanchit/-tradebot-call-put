@@ -7,7 +7,7 @@
   "total_pages": 616,
   "fig_pages": 115,
   "structures": 30,
-  "ocr_covered": 49
+  "ocr_covered": 88
  },
  "pages": [
   {
@@ -1282,9 +1282,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [152]: import tensorflow as tf | from keras.models import Sequential | from keras.layers import Dense | 3 | from keras.optimizers import Adam, RMSprop | In [153]: optimizer = Adam(learning_rate=0.0001) | In [154]: def set_seeds(seed=100): | random.seed(seed) | np.random.seed(seed) | tf.random.set_seed(100) | In [155]: set_seeds() | model = Sequential() | 4 | model.add(Dense(64, activation='relu', | input_shape=(lags,))) | 5 | model.add(Dense(64, activation='relu')) | 5 | model.add(Dense(1,activation='sigmoid')) @ | model.compile(optimizer=optimizer, | loss='binary_crossentropy', | metrics=['accuracy'］) | ? | In [156]: cutoff ='2017-12-31' | 7 | In [157]: training_data = data[data.index < cutoff].copy() | 8 | In [158]: mu,std = training_data.mean(),training_data.std() | In [159]:training_data_=(training_data - mu）/ std | 9 | In [16o]: test_data = data[data.index >= cutoff].copy() | 8 |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1419,9 +1420,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "def __init__(self, symbol, start, end, amount, | ftc=0.0，ptc=0.0,verbose=True): | self.symbol = symbol | self.start = start | self.end = end | self.initial_amount = amount | self.amount = amount | self.ftc = ftc | 3 | self.ptc = ptc | 4 | self.units = 0 | self.position = | 0 | 6 | self.trades = 0 | self.verbose = verbose | self.get_data()",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1466,9 +1467,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "def run_mean_reversion_strategy(self, SMA, threshold): | Backtesting a mean reversion-based strategy. | Parameters | SMA: int | simple moving average in days | threshold:float | absolute value for deviation-based signal relative to SMA | msg = f'\\n\\nRunning mean reversion strategy | | msg | += | f'SMA={SMA} & thr={threshold}' | msg += f'\\nfixed costs {self.ftc} l ' | msg += f'proportional costs {self.ptc}' | print(msg) | ① | print('='* 55) | self.position | 2 | self.trades = 0 | 2 | self.amount = self.initial_amount | 3 | self.data['SMA'] = self.data['price'].rolling(SMA).mean() | 4 | for bar in range(SMA, len(self.data)): | 5 | if self.position == 0: | ? | if （self.data['price'］.iloc[bar]< | self.data['SMA'].iloc[bar] - threshold): | self.place_buy_order(bar, amount=self.amount) | 8 | self.position = 1 | 9 | elif self.position == 1: | 10 | if self.data['price'］.iloc[bar] >= | self.data[",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1495,9 +1497,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "def go_long(self, bar,units=None, amount=None): | if self.position == -1: | ② | self.place_buy_order(bar, units=-self.units) | if units:  | 4 | self.place_buy_order(bar, units=units) | 5 | elif amount: | ? | if amount == 'all': | amount = self.amount | 8 | self.place_buy_order(bar，amount=amount) | 6 | def go_short(self, bar, units=None, amount=None): | if self.position == 1: | self.place_sell_order(bar, units=self.units) | if units: | self.place_sell_order(bar, units=units) | elif amount: | if amount == 'all': | amount = self.amount | self.place_sell_order(bar, amount=amount)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1515,9 +1517,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "for bar in range(SMA, len(self.data)): | if self.position == 0: | ① | if （self.data['price'].iloc[bar]< | self.data['SMA'].iloc[bar] - threshold): | self.go_long(bar, amount=self.initial_amount) | self.position = 1 | elif (self.data['price'].iloc[bar]> | self.data['SMA'].iloc[bar] + threshold): | self.go_short(bar, amount=self.initial_amount) | self.position = -1 | ? | elif self.position == 1: | ?",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1535,9 +1537,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "if self.data['price'].iloc[bar] >= | self.data['SMA'].iloc[bar]: | 8 | self.place_sell_order(bar, units=self.units) | self.position = 0 | elif self.position == -1: | ? | if self.data['price'].iloc[bar] <= | self.data['SMA'].iloc[bar]: | 2 | self.place_buy_order(bar, units=-self.units) | self.position = 0 | 14 | self.close_out(bar)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1630,9 +1632,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "df=pd.DataFrame() | mom= 3 | 2 | min_length | =mom+1 | while True: | data=socket.recv_string() | t=datetime.datetime.now() | sym, value = data.split() | df = df.append(pd.DataFrame({sym: float(value)}，index=[t]))",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1812,9 +1814,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "pandas DataFrame object with data | In [5]: instrument = 'EUR_USD' | 2 | start ='2020-08-10' | ② | end = '2020-08-12' | ② | granularity = 'M1' | ② | price = 'm' | ② | In [6]: data = api.get_history(instrument,start,end, | granularity, price) | 3 | In [7]: data.info() | 4 | <class'pandas.core.frame.DataFrame'> | DatetimeIndex: 2814 entries,2020-08-10 00:00:00 to 2020-08-11 | 23:59:00 | Data columns (total 6 columns): | # | Column | Non-Null Count | Dtype | 0 | o | 2814 non-null | float64 | 1 | h | 2814 non-null | float64 | 2 | l | 2814 non-null | float64 | 3 | C | 2814 non-null | float64 | 4 | volume | 2814 non-null | int64 | 5 | complete | 2814 non-null | bool | dtypes:bool(1)，float64(4)，int64(1) | memory usage: 134.7 KB | In [8]: data[['c'，'volume']].head() | 5 | Out[8]: | C | volume | time | 2020-08-10 00:00:00 | 1.17822 | 18 | 2020-08-10 00:01:00 | 1.17836 | 32 | 2020-08-10 00:02:00 |",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1893,9 +1895,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "super(MomentumTrader,self).__init__(conf_file) | self.position=0 | self.instrument=instrument | self.momentum = momentum | 3 | self.bar_length = bar_length | self.units =units | self.raw_data= pd.DataFrame() | self.min_length= self.momentum + 1 /// def on_success(self, time,bid,ask): | Takes actionswhennewtickdataarrives. | print(self.ticks，end=''） | self.raw_data = self.raw_data.append(pd.DataFrame( | {'bid': bid,'ask': ask},index=[pd.Timestamp(time)])) | 3 | self.data = self.raw_data.resample( | self.bar_length, label='right').last().ffill().iloc[:-1] | 4 | self.data['mid'] = self.data.mean(axis=1)  | self.data['returns'] = np.log(self.data['mid'] / | self.data['mid'].shift(1)) | ? | self.data['position'] = np.sign( | self.data['returns'].rolling(self.momentum).mean())",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1913,9 +1915,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "if len(self.data) > self.min_length: | 8 | self.min_length += 1  | 8 | if self.data['position'].iloc[-1] == | if self.position == 0: | 10 | self.create_order(self.instrument, self.units) | elif self.position == -1: | 2 | self.create_order(self.instrument, self.units * 2) | 13 | self.position = 1 | elif self.data['position'].iloc[-1] == -1: | 15 | if self.position == 0: | 16 | self.create_order(self.instrument, -self.units) | 17 | elif self.position == 1: | 18 | self.create_order(self.instrument, -self.units * 2) | self.position = -1 | 20",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2077,9 +2079,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [8]: def run_simulation(f): | c = np.zeros((n，I)) | c[0] = 100 | ② | for i in range(I): | 3 | for t in range(1，n): | o = np.random.binomial(1，p) | 5 | if o >0:( | 6 | c[t，i] =(1 + f) * c[t- 1，i] | else: | 8 | c[t,i] =(1- f) ＊ c[t- 1，i] | 9 | return c | In [9]: c_1 = run_simulation(f) | 10 | In [10]:c_1.round(2) | Out[10]: array([[100. | ，100. | ，100. | 100. | ，100．，100. | ], | '06］ | 110. | 90. | 110. | 90. | ，110. | ], | ‘66］ | 121. | 99. | 121. | 81.，121. | ], | [226.35, 338.13，413.27, | 123.97，123.97，123.97], | [248.99， 371.94, 454.6 | 136.37，136.37，136.37], | [273.89,409.14，409.14，...，122.73，150.01，122.73]]) | In [11]: plt.figure(figsize=(10,6)) | plt.plot(c_1，'b'，lw=0.5) | ? | plt.plot(c_1.mean(axis=1)，''，lw=2.5); | 12",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2130,9 +2132,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [22]:mu = data['return'].mean(） * 252 | In [23]:mu | 0ut[23]:0.09992181916534204 | In [24]: sigma = data['return'].std(） * 252 ** 0.5 | In[25]:sigma | 0ut[25]:0.14761569775486563 | In [26]:r = 0.0 | In[27]:f =（mu -r） / sigma ** 2 | In[28]:f | 4 | Out[28]：4.585590244019818",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2150,9 +2152,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [29]: equs = [] | In [30]: def kelly_strategy(f): | global equs | equ = 'equity_{:.2f}'.format(f) | equs.append(equ) | cap ='capital_{:.2f}'.format(f) | data[equ] = 1 | data[cap] = data[equ] * f ② | for i,t in enumerate(data.index[1:]): | t_1 = data.index[i] ③ | data.loc[t，cap] = data[cap].loc[t_1] *\\ | math.exp(data['return'].loc[t]) | 4 | data.loc[t，equ]= data[cap].loc[t]-\\ | data[cap].loc[t_1]+\\ | data[equ].loc[t_1] | 5 | data.loc[t，cap] = data[equ].loc[t] * f | In [31]: kelly_strategy(f * 0.5) | 7 | In [32]: kelly_strategy(f * 0.66) | 8 | In [33]: kelly_strategy(f) | 9 | In [34]: print(data[equs].tail()) | equity_2.29 | equity_3.03 | equity_4.59 | Date | 2019-12-23 | 6.628865 | 9.585294 | 14.205748 | 2019-12-24 | 6.625895 | 9.579626 | 14.193019 | 2019-12-27 | 6.626410 | 9.580610 | 14.195229 | 2019-12-30 | 6.538582 | 9.412991 | 13.818934 | 2019-12-31 | 6.582748 | 9.496919 | 14.0056",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -2200,9 +2203,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [46]: data = pd.DataFrame(raw['c']) | In [47]: data.columns = [instrument,] | In[48]:window = 20 | data['return'］ = np.log(data / data.shift(1)) | 2 | data['vol'] = data['return'］.rolling(window).std() | 3 | data['mom'] = np.sign(data['return'］.rolling(window).mean()) | data['sma'] = data[instrument].rolling(window).mean() | ? | data['min'] = data[instrument].rolling(window).min() | ? | data['max'] = data[instrument].rolling(window).max() | ? | In [49]: data.dropna(inplace=True) | In [50]: lags = 6 | 8 | In [51]: features = ['return'，'vol'，'mom'，'sma'，'min'，'max'］ | 8 | In [52]:cols =[] | for f in features: | for lag in range(1, lags + 1): | col = f'{f}_lag_{lag}' | data[col] = data[f].shift(lag) | 8 | cols.append(col) | In [53]: data.dropna(inplace=True) | In [54]:data['direction'] = np.where(data['return'］ > 0，1，-1) | 6 | In [55]:data[cols].iloc[:lags,:lags] | 10 | Out[55]: | return",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

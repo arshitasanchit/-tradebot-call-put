@@ -7,7 +7,7 @@
   "total_pages": 703,
   "fig_pages": 427,
   "structures": 279,
-  "ocr_covered": 158
+  "ocr_covered": 186
  },
  "pages": [
   {
@@ -2698,9 +2698,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "in financial asset classes | Equity | Vol | FX | Bond | Mean annual return | 2.4% | 18.5% | 6.8% | 13.3% | Costs | -0.3% | -1.3% | -0.4% | -0.4% | Average drawdown | -21.9% | -30.7% | -40.2% | -20.2% | Standard deviation | 18.6% | 32.2% | 21.6% | 23.3% | Sharpe ratio | 0.13 | 0.58 | 0.30 | 0.54 | Turnover | 12.1 | 11.4 | 11.8 | 11.5 | Skew | 0.51 | -0.50 | 0.53 | 0.64 | Left tail | 3.56 | 2.98 | 3.42 | 2.52 | Right tail | 2.46 | 1.79 | 2.96 | 2.52 | Median instrument performance for combined tren /// in commodity asset classes | Metals | Energy | Ags | Median | Mean annual return | 6.8% | 10.2% | 5.4% | 5.7% | Costs | -0. | 0.3% | 0.5% | -0.4% | -0.4% | Average drawdown | -29.7% | -34.8 | .8% | -40.0% | -24.9% | Standard deviation | 19.6% | 25.6 | .6% | 23.8% | 21.7% | Sharpe ratio | 0.36 | 0.41 | 0.23 | 0.27 | Turnover | 13.4 | 12.4 | 11.4 | 11.8",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -2728,9 +2729,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Skew | 2.2 | 0.66 | 0.70 | 0.63 | Left tail | 3.27 | 2.85 | 2.74 | 3.11 | Right tail | 4.07 | 2.44 | 2.56 | 2.67 | classes | perform | similarly | across | carry | and | trend /// rend, carry and combined | Strategy four | Strategy nine | Strategy ten | Strategy eleven | Long only | Multiple trend | Carry | Carry and trend | Mean annual return | 15.4% | 25.2% | 19.7% | 26.5% | Costs | -0.8% | -1.2% | -0.8% | -1.1% | Average drawdown | -24.7% | -11.2% | -18.6% | -8.9% | Standard deviation | 18.2% | 22.2% | 20.8% | 20.9% | Sharpe ratio | 0.85 | 1.14 | 0.94 | 1.27 | Turnover | 20.7 | 62.9 | 19.2 | 46.5 | Skew | -0.04 | 0.98 | 0.41 | 0.76 | Lower tail | 1.44 | 1.99 | 1.57 | 1.86 | Upper tail | 1.24 | 1.81 | 1.49 | 1.75 | Alpha | 0 | 18.8% | 19.1% | 22.3% | Beta | 1.0 | 0.43 | 0.06 | 0.30",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -2748,9 +2750,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Strategy | Strategy | Strategy | Strategy | four | nine | ten | eleven | Long only | Multiple | Carry | Carry and | trend | trend | A: Median Sharpe ratio across instruments | 0.32 | 0.23 | 0.28 | 0.27 | B: Aggregate Sharpe ratio for Jumbo | 0.85 | 1.14 | 0.94 | 1.27 | portfolio | SRRB÷A | 2.66 | 4.96 | 4.1 | 4.70 | C:Medianskew acrossinstruments | -0.09 | 0.84 | -0.17 | 0.63 | D: Aggregate skew for Jumbo portfolio | -0.04 | 0.98 | 0.41 | 0.76 | Skew Improvement D - C | 0.05 | 0.14 | 0.58 | 0.13",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -2768,9 +2770,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "E:Medianlowertailratioacrossinstruments | 1.56 | 3.47 | 2.62 | 3.11 | F: Aggregate median lower tail ratio for | 1.44 | 1.99 | 1.57 | 1.86 | Jumboportfolio | Tail improvement E -F | 0.12 | 1.48 | 1.05 | 1.25 | I noted earlier, in strategy six, that it is a little weird that the SR for an",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2803,9 +2805,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "You must read all of Part One before reading Part Two. | All the strategies in Part Two are standalone: you can use them in any | combination with strategies nine, ten or eleven, or with each other. | Strategies twelve to sixteen modify the carry or trend strategies from Part | One. Strategies seventeen to twenty are new standalone strategies. | The following strategies modify the multiple trend strategy (strategy nine): | · Strategy twelve: Adjusted trend. | · Strategy thirteen: Trend and carry in different risk regimes. | · Strategy fourteen: Spot trend. | · Strategy sixteen: Trend and carry allocation. | The following strategies modify the carry strategy (strategy ten): | · Strategy thirteen: Trend and carry in different risk regimes. | · Strategy fifteen: Accurate carry. | · Strategy sixteen: Trend and carry allocation. | The following standalone strategies can be used in addition to",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -2901,9 +2904,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "aggregate Jumbo portfolio | EWMAC2 | EWMAC2 | Unadjusted | Adjusted | Mean annual return (gross) | 13.0% | 12.6% | Mean annual return (net) | 3.5% | -4.5% | Costs | -9.3% | -16.7% | Average drawdown | -161.7% | -171.4% | Standard deviation | 22.9% | 20.5% | Sharpe ratio | 0.15 | -0.22 | Turnover | 381 | 704 | Skew | 1.32 | 0.07 | Lower tail | 1.94 | 1.43 | Upper tail | 2.28 | 1.61",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2931,9 +2934,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Annualised alpha (gross) | 10.2% | 10.9% | Annualised alpha (net) | 0.9% | -5.8% | Beta | 0.17 | 0.08 | fect of applying | ‘scale and cap’ forecast adjustn /// WMAC4 and EMWAC64, aggregate Jumbo portfolio | EWMAC4 | EWMAC4 | EWMAC64 | EWMAC64 | Unadjusted | Adjusted | Unadjusted | Adjusted | Mean annual return (gross) | 19.6% | 21.5% | 22.5% | 25.3% | Mean annual return (net) | 14.8% | 16.2% | 21.5% | 24.2% | Costs | -4.7% | -5.3% | -1.0% | -1.1% | Average drawdown | -23.1% | -23.7% | -16.0% | -17.2% | Standard deviation | 23.1% | 24.9% | 22.3% | 24.4% | Sharpe ratio | 0.64 | 0.65 | 0.96 | 0.95 | Turnover | 195 | 220 | 27.5 | 28.5 | Skew | 0.75 | 1.38 | 0.61 | 0.47 | Lower tail | 1.98 | 1.85 | 1.90 | 1.77 | Upper tail | 2.15 | 1.99 | 1.63 | 1.63 | Annualised alpha (gross) | 15.9% | 17.5% | 14.6% | 15.9% | Annualised alpha (net) | 11.2% | 12.3% | 13.6% | 14.8% | Beta | 0.25 | 0.27 | 0.53 ",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2951,9 +2954,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "strategy eleven | Strategy | Strategy | Strategy twelve | Strategy twelve | eleven | twelve | Adjust:EWMAC4, | Adjust: EWMAC2, | Carry and | Adjust: | EWMAC64 | EWMAC4,EWMAC64 | trend | EWMAC2 | Unadjusted | Mean annual | 26.5% | 26.5% | 27.1% | 27.3% | return | Costs | -1.1% | -1.1% | -1.1% | -1.1% | Average | -8.9% | -8.9% | -9.0% | -9.1% | drawdown | Standard | 20.9% | 20.9% | 21.2% | 21.2% | deviation | Sharpe ratio | 1.27 | 1.27 | 1.27 | 1.29 | Turnover | 46.5 | 46.5 | 47.3 | 45.6 | Skew | 0.76 | 0.76 | 0.70 | 0.70 | Lower tail | 1.86 | 1.86 | 1.82 | 1.84 | Upper tail | 1.75 | 1.75 | 1.71 | 1.70 | Alpha | 22.3% | 22.3% | 22.5% | 22.6% | Beta | 0.30 | 0.30 | 0.32 | 0.33 | If instead we only apply the ‘scale and cap' adjustment to EWMAC4 and",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -3028,9 +3032,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "and EWMAC trend | Strategy eleven | Strategy thirteen | Strategy thirteen | Strategy thirteen | EWMAC&carry | Adjust carry | AdjustEWMAC | Adjust both | Unadjusted | Mean annual return | 26.5% | 25.5% | 30.0% | 28.9% | Costs | -1.1% | -1.1% | -1.2% | -1.2% | Average drawdown | -8.9% | -9.2% | -8.7% | -9.3% | Standard deviation | 20.9% | 20.5% | 21.5% | 21.6%",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -3048,9 +3053,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sharpe ratio | 1.27 | 1.25 | 1.39 | 1.34 | Turnover | 46.5 | 47.7 | 53.1 | 53.8 | Skew | 0.76 | 0.74 | 0.59 | 0.43 | Lower tail | 1.86 | 1.82 | 1.76 | 1.73 | Upper tail | 1.75 | 1.73 | 1.66 | 1.61 | Alpha | 22.3% | 21.1% | 24.8% | 24.4% | Beta | 0.30 | 0.31 | 0.36 | 0.34 | Adjusting | carry | in the | second | column | doesn't | tresult | in | 一 | any",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3120,9 +3125,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "e using back-adjusted and synthetic spot | Equity | Vol | FX | Bond | Medianabsolutecarry | 0.12 | 0.67 | 0.21 | 0.41 | Sharpe ratio of carry | 0.40 | 0.59 | 0.30 | 0.48 | Back-adjusted trend: | Mean annual return | 0.7% | 13.3% | 5.2% | 9.5% | Standard deviation | 22.1% | 25.9% | 22.8% | 23.1% | Sharpe ratio | 0.03 | 0.51 | 0.19 | 0.43 | Synthetic spot trend: | Mean annual return | 1.1% | 2.4% | 0.0% | 5.4% | Standard deviation | 15.8% | 15.7% | 17.6% | 19.5% | Sharpe ratio | 0.07 | 0.15 | 0.0 | 0.28 | arry characteristics and performance for media1 /// iceusing | g back-adjusted and synthetic spot | Metals | Energy | Ags | Median | Median absolutecarry | 0.15 | 0.42 | 0.45 | 0.24",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {

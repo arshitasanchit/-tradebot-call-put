@@ -7,7 +7,7 @@
   "total_pages": 582,
   "fig_pages": 235,
   "structures": 93,
-  "ocr_covered": 201
+  "ocr_covered": 222
  },
  "pages": [
   {
@@ -3300,9 +3300,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE88:COSTTABLEFOR | Direct | ETF | 100 | 9.3 | 9.1 | 500 | 11.25 | 9.2 | 1,000 | 12 | 9.5 | 5,000 | 24 | 11.5 | Total cost for a given trade size",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3329,9 +3329,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE89:FEESONMYMOTHER'SETFS | Ticker | TER % | TER f | ETF: Global high yield bonds | IGHY | 0.5% | 78 | ETF: Developed corporate bonds | SLXX | 0.2% | 18 | ETF: Asia Pacific equity dividend | IAPD | 0.59% | 21 | ETF: European equity | XMEU | 0.3% | 52 | ETF:S&P500 | IUS | 0.4% | 26 | ETF: Korean equity | IKOR | 0.74% | 29 | ETF: Global equity | VWRL | 0.25% | 40 | ETF: Developed property | IWDP | 0.59% | 38 | Total | 302 | IUS is an obviously expensive option; you can get a n",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3349,9 +3349,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "IFOLIOO9:MYMOIHERSPORIFOLIOEAPOSURE-AFIERSI | BUYINGSGLN | Cash weight | Riskweight | Optimal riskweight | Equities | 69% | 80.9% | 80% | Bonds | 24.5% | 11.5% | 10% | Genuinealternatives | 6.5% | 7.6% | 10% | Optimalriskweightsassume ahighriskportfoliowith10%inalternatives.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3506,9 +3506,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exchange Traded Funds | FT GuidetoExchangeTraded | David Stevenson, 2012, | ETFreferencebookforUKinvestors. | FundsandIndexFunds | Financial Times | Richard Ferri,2009, | ETF reference book for US investors. | TheETFBook | Wiley | Suitable for beginners. | Dave Abner, 2010, | ETF reference book for US investors. | TheETFHandbook | Wiley | Moretechnical thanTheETFBook. /// Uncertainty | Philosopher-trader Taleb is the unquestioned guru when it | Nassim Taleb, | Fooled by | comes to uncertainty in financial returns, and the pitfalls of | 2001,Random | Randomness | using statistical models. A non-technical but in places rather | House | esoteric book. | Nassim Taleb, | TheBlack | 2007,Random | Moreofthesame. | Swan | House | Dislzfn /// Riskfactors | A peek inside the world of hedge fund investing. Interesting | Efficiently | Lasse Pedersen, | blend of relatively technical material complete",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -3546,9 +3548,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Most people shouldn't bother with formal | RobustPortfolio | portfolio optimisation. If you insist, read | Optimizationand | Frank Fabozzi, 2007,Wiley | this first (and page 535 onwards in | Management | Appendix C). | Portfolio | Jon Christopherson, David | Must read if you want to formally | Performanceand | CarinoandWayneFerson; | Benchmarking | measure your degree of embarrassment. | 2009,McGraw-Hill /// Miscellaneous | Peter Bernstein,1991, | Excellent and accessible history of the development | Capital Ideas | Wiley | of portfolio theory. | A book which closely reflects my own principles of | Simple But | Richard Oldfield, 2007, | investment, but is considerably shorter and simpler | Not Easy | Doddington Publishing | than this one. | If you think investing is too hard, then read this book | Beat the | Ed Thorp,1966,Random | to learn how to become a professional blackjack | Dealer ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3566,9 +3568,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "calculators/volatilitycalc | orETF. | How to useYahoo to get the price for funds or | uk.finance.yahoo.com/q?s=CLLN.L | equities. This example is for London (.L') listed | firm Carillion CLLN. | www.bloomberg.com/quote/CLLN:LN | How to use Bloomberg to get prices. | msci.com/end-of-day-data-search | Data for MSCI equity indices. | The broker I used whilst writing this book. Their | chief virtue is they are extremely cheap and allow | interactivebrokers.com | you to trade a wide variety of markets. This is not a | recommendation:please do your own researchinto | alternative brokers.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3586,9 +3588,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2017. | f6 per trade under f50,000. 0.05% of value over 50,000 up to a maximum of | UK retail | 29. | $0.005 per share, with a minimum of $1 per order and a maximum of 0.5% of | US retail | trade value. In the US I assume large cap shares cost $100, mid cap $50 and | smallcap$5. | US | $0.0035pershare. | institutional | UK | 0.015%pertrade. | institutional",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -3606,9 +3608,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EINIINEQOIIIES.SFREHDS, | ANDTURNOVERIMPACT | Spread | Initial impact | Turnover impact | Developedlargecap | 0.1% | 0.3% | 0.15% | Developed mid cap | 0.5% | 0.75% | 0.4% | Developed small cap | 1% | 1.5% | 0.8% | Emerging markets | 5% | 3% | 1.5% | Spread is bid-offer (averages from author's own price sampling). There are s1",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -3658,9 +3660,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Turnover | Passive | Turnover | Active | CPT | (passive) | Cost | (active) | cost | USlargecap | 0.4% | 10% | 0.04% | 100% | 0.4% | US mid cap | 0.9% | 10% | 0.09% | 100% | 0.9% | USsmallcap | 1.5% | 10% | 0.15% | 100% | 1.5% | Otherdevelopedmarket | 1.0% | 10% | 0.10% | 100% | 1.0% | large cap | Emergingmarkets | 8.0% | 10% | 0.80% | 100% | 8.0% | Internal turnover cost is cost per turnover (CPT) multiplied by turnover. Turnover is the number of /// ESIIIMAIESOFINIERINALIORNOVERCOSISFORBOINDSAIND | ALTERNATIVES | CPT | Turnover (passive) | Passive Cost | Turnover (active) | Activecost | Globalbonds | 0.5% | 20% | 0.1% | 100% | 0.5% | Alternatives | 2.0% | 10% | 0.2% | 100% | 2.0% | Internalturnovercostiscostperturnover(CPT)multipliedbyturnover. /// TABLE95:TURNOVERCOSTSINSIDEFUNDFORSMARTBETA | Single | Single | Market | Equal | Multiple | Value plus | Size | value | momentum | cap | wei",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -3698,9 +3700,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Single | Single | Market | Equal | Multiple | Valueplus | Size | value | momentum | cap | weight | valuefactors | momentum | factor | factor | cap | Figures are for US equities, but relative values would be similar elsewhere /// TABLE96:MYESTIMATESOFANNUA | Std.Dev | Traditional bonds | 6.1% | Traditional equities | 15.2% | Bond-like alternatives | 6.1% | Equity-like alternatives | 15.2% | Genuine alternatives | 15.2% | Figures are for market capitalisation weight /// TABLE97:MYESTIMATESOFANNUALSTANDARDDEVIA | Developed | Emerging | Individual equities - large cap | 27.0% | 43.0% | Individual equities - mid cap | 32.0% | Individual equities - small cap | 40.0% | Industry | 25.0% | 40.0% | Country | 22.2% | 35.3% | Geographic region | 17.5% | 26.7%",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
