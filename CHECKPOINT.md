@@ -6906,3 +6906,19 @@ Notable TORCH: aronson data-mining bias / out-of-sample doctrine; cartea optimal
 **State**: ADDENDUM COMPLETE. Baking still DEFERRED per user order — exp314+ baking only on explicit go. NO engine changes; baseline LOCKED (exp189 verifier: 101t +6203.68 / 59.4% / -217.42, bakes 49 active 48). STATE.json resume-point updated.
 
 **Verify**: read-only for engine; notes/ledger/STATE/CHECKPOINT commits only.
+
+## [exp314] BOOK#5 KAUFMAN TSM6 READ_COMPLETE — b16 + coverage audit + 271p GAP-FILL (b17/b18) (baking DEFERRED)
+
+**Round**: exp314 — b16 (CH24 p1438-1561) padha, phir zero-miss coverage audit b1-b16 vs 1561-page fulltext.
+
+**Audit finding (ZERO-LOSS catch)**: pagemap formats inconsistent (b1-b10 print pages +20 offset, b11-b18 PDF pages). Corrected audit: REAL HOLE PDF 1167-1437 (271 pages) — CH20 tail + CH21 System Testing + CH22 Adding Reality + CH23 Risk Control — kisi b1-b16 batch me cover NAHI tha. PDF 1-20 = TOC (navigational).
+
+**Result**: b16 (124p), b17 (134p GAP-FILL 1), b18 (137p GAP-FILL 2) — pagemap + cells har batch me (b15/b16 format, C9 sanity real numbers, 10 cells each). Final coverage 1541/1561 content pages, zero content gaps.
+
+**Key seeks**: CH21 = testing-methodology core, bake protocol ko end-to-end validate karta hai (OOS one-shot, plateau>peak, avg-of-tests as expectation, <=4 params, shock-biased selection, favorable-shock <=30% cap rule p1288). CH22/23 = risk doctrine (stops=noise-duels, size-cuts>stops, never-average-down both regimes, long-bias empirical via runs, VIX-raw sizing jumpy -> smoothed OK, ruin math, binomial/chi-square loss-envelope).
+
+**Bake-candidates QUEUED (deferred, explicit go needed)**: VF vol-stabilization 20% deadband (p1471); dd-ladder add-backs (p1474); favorable-shock 30% cap (p1288, C7-compatible); dd neighbor-MAX grid rule (p1258); fade-side rules (p1278); filter-robustness count (p1306); RSI-timed entry (p1388-89); binomial/chi-square monitoring envelope (p1428-31); multi-target scaling-out (p1378); VaR pre-close gate (p1361-63).
+
+**State**: NO engine changes; baseline LOCKED (101t +6203.68 / 59.4% / -217.42, bakes 49 active 48). Ledger READ_COMPLETE_EXP314 added (kaufman_tsm6 full). STATE.json resume-point: exp315, next_action = baking go wait + pending items (key rotation, Kaggle parquet).
+
+**Verify**: read-only for engine; pagemaps/cells/audit/ledger/STATE/CHECKPOINT commits only.

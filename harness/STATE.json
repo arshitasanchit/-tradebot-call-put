@@ -2,7 +2,7 @@
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
  "last_exp": 314,
  "next_exp": 314,
- "last_round_name": "exp314 BOOK#5 b16 READ_COMPLETE (CH24 p1438-1561) + coverage audit: REAL GAP FOUND 1167-1437 (CH20 tail+CH21+22+23) -> b17/b18 pending",
+ "last_round_name": "exp314 BOOK#5 (Kaufman TSM6 1561p) READ_COMPLETE via b16+b17+b18 incl. 271p gap-fill (audit-discovered); baking DEFERRED",
  "last_round_commit": "(this commit)",
  "last_housekeeping": "import sweep 3 (2026-12-09 session): chat5 raw transcript IMPORTED (harness/data/chat_transcripts/, 4091 lines, 0 secrets); GitHub App installation/allow COMPLETE (repo access verified, gh list OK); baseline EXACT + 130 tests verified fresh clone",
  "official_baseline": {
@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) \u2014 fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) \u2014 naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar \u2014 refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) \u2014 DBN historical data unlock pending",
- "next_action": "exp314 cont: read GAP zone PDF 1167-1437 as b17 (1167-1300: CH20 tail + CH21 System Testing) + b18 (1301-1437: CH22 Adding Reality + CH23 Risk Control), pagemap+cells per b15/b16 format; THEN Book#5 READ_COMPLETE + UPDATE read ledger; baking still DEFERRED (P6/P7 b16 bake-candidates queued)",
+ "next_action": "exp315: Book#5 coverage zero-miss DONE. Next per queue: (a) baking decision STILL DEFERRED - explicit go needed; queued bake-candidates from b16-b18: vol-stabilization VF deadband (p1471), staged dd-ladder add-backs (p1474), favorable-shock 30% cap (p1288), dd neighbor-MAX grid rule (p1258), fade-side rules (p1278), RSI-timed entry (p1388-1389), binomial/chi-square loss-envelope monitoring (p1428-1431); (b) pending user items: key rotation (81e1792), Kaggle parquet re-download (ledger #7, needs kaggle.json)",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",
@@ -582,5 +582,6 @@
   }
  },
  "note_exp313_tsm6_recovery": "2026-12-11 session: books.zip Drive se gdown re-download (994MB), TSM6 (BOOK#5 Kaufman 6th ed, 1561 PDF pages EXACT) extract hua; fulltext books/kaufman_tsm6_fulltext.txt COMMITTED (2.38MB, 1561 pages, 0 empty) \u2014 b16 (p1438-1561 CH24 Diversification + index) ab readable; raw PDF 113.3MB > GitHub 100MB limit = UNIMPORTABLE (recovery: Drive id 1WfG8rs-txUriZaRXQz9zvL2G91IN-y2n, gdown path); repo ka purana kaufman_systems_methods_fulltext.txt (1232p) alag/chhota copy hai \u2014 Book#5 batches TSM6 (1561p) ke against hain",
- "note_exp314_tsm6_b16": "b16: 124 entries (38 CH24 content pages + 86 index/watermark/EULA). CH24 verdict: portfolio-level doctrine, single-instrument engine -> NO-BAKE mostly; BAKE-CANDIDATES deferred: P6 vol-stabilization VF 20% deadband (p1471-1473), P7 staged dd-ladder add-backs (p1474). Audit: books/exp314_book5_coverage_audit.json - 271-page hole 1167-1437 found; TOC 1-20 navigational."
+ "note_exp314_tsm6_b16": "b16: 124 entries (38 CH24 content pages + 86 index/watermark/EULA). CH24 verdict: portfolio-level doctrine, single-instrument engine -> NO-BAKE mostly; BAKE-CANDIDATES deferred: P6 vol-stabilization VF 20% deadband (p1471-1473), P7 staged dd-ladder add-backs (p1474). Audit: books/exp314_book5_coverage_audit.json - 271-page hole 1167-1437 found; TOC 1-20 navigational.",
+ "note_exp314_complete": "b17+b18 gap-fill: CH21 System Testing validates bake protocol (OOS one-shot, plateau>peak, avg-of-tests, <=4 params, shock-adjustment); CH22/23 risk doctrine confirms engine (no-tight-stops, never-average-down, long-bias, size-cuts>stops, smoothed-VIX sizing, reserves>predictions). Cell files: harness/data/book5_kaufman/cells_b16..b18_results.json"
 }
