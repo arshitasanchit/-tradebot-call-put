@@ -7,7 +7,7 @@
   "total_pages": 703,
   "fig_pages": 427,
   "structures": 279,
-  "ocr_covered": 6
+  "ocr_covered": 88
  },
  "pages": [
   {
@@ -289,9 +289,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Here's a summary of the statistics I've calculated for the S | Yearsof data | 41 | Meanannualreturn | 6.0% | Average drawdown | -23.2% | Annualisedstandarddeviation | 19.2%",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -319,9 +319,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sharpe ratio | 0.31 | Skew | -1.37 | Lower tail | 2.16 | Upper tail | 1.60 | Ploypue | th US 10-vear /// The relevant information about the contract is shown below: | Instrument | US 10-year bond future (“T-note') | Symbol and Exchange | TN, CBOT | Futures multiplier | $1,000 | Tick size | 0.015625 (1/64) | Commission | $0.85 | Current cost of trading, per contract | $8.6625 | Delivery | Physical | Expiry months | Quarterly: March, June, September, December | Roll pattern | Hold first contract until around 25 days before expiry | The raw futures contract prices, and back-adjusted prices, are shown in",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -370,9 +370,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Strategy: Buy and hold, single contract | US 10-year bond future | Years of data | 41 | Mean annual return | 3.75% | Average drawdown | -3.90% | Annualisedstandarddeviation | 6.39% | Sharpe ratio | 0.59 | Skew | 0.15 | Lower tail | 1.49 | Upper tail | 1.36 | ong |  US bonds has been | an | extraordinarily profitable /// Intermediate) crude oil futures. | Instrument | WTI Crude Oil futures (full size) | Symbol and Exchange | CL, NYMEX | Futures multiplier | $1,000 | Tick size | 0.01 | Commission | $0.85 | Current cost of trading, per contract | $10.425 | Delivery | Physical",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -400,9 +400,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Expiry months | Monthly | Roll pattern | Hold next December contract until 40 days before expiry | Thats | should all | Ibe | unsurprising. | with | the | possible | exception of t | the roll /// it in chapter ten. | Strategy: Buy and hold, single contract | WTI Crude Oil futures | Years of data | 33 | Mean annual return | 4.03% | Average drawdown | -66.9% | Annualised standard deviation | 27.7% | Sharpe ratio | 0.15 | Monthly skew | -0.49 | Lower tail | 1.81 | Upper tail | 1.33 | oil is risky, with a high standard deviation, and also su",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -420,9 +421,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ore relaxed. | Instrument | Volatility index futures (VIX) | Symbol and Exchange | VX, CBOE | Futures multiplier | $1,000 | Tick size | 0.05 | Commission | $0.85 | Current cost of trading, per contract | $25.85 | Delivery | Cash | Expiry months | Weekly and then monthly | Roll pattern | Hold second monthly contract |  on holding the second monthly contract for VIX. So, for exan",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -440,9 +441,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "index | Strategy: Buy and hold, single contract | Volatility index futures (VIX) | Years of data | 17 | Mean annual return | -40.6% | Average drawdown | More than 100% | Annualisedstandarddeviation | 45.9% | Sharpe ratio | -0.88 | Monthly skew | 0.96 | Lower tail | 1.34 | Upper tail | 1.96 |  the other instruments in this chapter, we're | enotearning",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -460,9 +462,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Equity | Vol | FX | Bond | Mean annual return | 7.6% | -51.6% | -0.39% | 3.2% | Standard deviation | 28.9% | 64.6% | 15.0% | 6.3% | Sharpe ratio | 0.30 | -0.80 | -0.03 | 0.57 | Skew | -0.78 | 0.73 | -0.18 | 0.11 | Lower tail | 1.98 | 1.29 | 1.65 | 1.62 | Upper tail | 1.39 | 1.92 | 1.42 | 1.47",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -480,9 +482,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "S | Metals | Energy | Ags | Median | Meanannualreturn | -0.94% | 0.17% | -1.5% | 1.35% | Standarddeviation | 38.3% | 43.1% | 28.8% | 23.2% | Sharperatio | -0.03 | 0.00 | -0.04 | 0.13 | Skew | -0.50 | -0.38 | 0.21 | -0.38 | Lowertail | 1.86 | 1.72 | 1.54 | 1.74 | Upper tail | 1.41 | 1.32 | 1.45 | 1.40 | sitive adjusted returns in only two asset classes:",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -521,9 +523,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "d for strategy one: | Instrument | S&P5o0microfuture | Futures multiplier | $5 | Current price | 4500 | Currentnotionalvalue | 4500× $5=$22,500 | se figures to calculate our risk in currency ter",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -655,9 +658,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "k at some performance characteristics: | Strategy: Buy and hold, single contract | S&P500microfuture | Years of data | 41 | Mean annual return | 12.1% | Average drawdown | -16.9% | Annualised standard deviation | 25.0% | Annualised Sharpe ratio | 0.48 | Skew | -0.47 | Left tail | 2.21 | Right tail | 1.79 | these figures are better than for strategy one, although i",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -693,9 +697,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 5: Very large and very small minimum capital requirements | Minimum capital | Minimum capital | Schatz (Bond) | $7,600 | Palladium (Metal) | $1,880,000 | US 2-year (Bond) | $15,600 | S&P 400 (Equity) | $860,000 | BTP 3-year (Bond) | $19,600 | Gas - Last (Energy) | $844,000 | Korean 3-year (Bond) | $24,400 | US 30-year (Bond) | $552,000 | VSTOXX(Volatility) | $26,400 | Copper (Metal) | $548,000 | Eurodollar (Interestrate) | $29,200 | AEX (Equity) | $533,000 | MXPUSD (FX rate) | $34,000 | NOKUSD (FXrate) | $520,000 | US 3-year (Bond) | $40,000 | Gasoline (Energy) | $468,000 | Current capital required to hold a single contract using a 20% annualised risk target.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -723,9 +728,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Equity | Vol | FX | Bond | Meanannualreturn | 11.5% | -8.3% | 1.5% | 12.3% | Averagedrawdown | -8.7% | -76.9% | -29.2% | -12.5% | Annualisedstandard deviation | 22.2% | 21.8% | 21.2% | 21.4% | Sharpe ratio | 0.48 | -0.39 | 0.07 | 0.60 | Skew | -0.40 | 2.27 | -0.24 | 0.15 | Lower tail | 1.98 | 1.30 | 1.74 | 1.81 | Upper tail | 1.54 | 2.68 | 1.65 | 1.53 | : Performance for fixed risk targeting across commodity /// Metals | Energy | Ags | Median | Mean annualreturn | 6.7% | 6.5% | 4.5% | 6.3% | Average drawdown | -38.3% | -33.4% | -45.5% | -15.0% | Annualised standard deviation | 21.9% | 22.5% | 21.4% | 21.5% | Sharpe ratio | 0.31 | 0.29 | 0.20 | 0.34 | Skew | -0.13 | -0.20 | 0.45 | -0.17 | Lower tail | 1.80 | 1.65 | 1.64 | 1.82 | Upper tail | 1.64 | 1.58 | 1.71 | 1.62 | lative picture is similar to strategy | one. Equities have | unp",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -827,9 +834,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 8: Very expensive and very cheap instruments | Cost, SR units | Cost, SRunits | Milk (Commodity) | 0.083 | S&P 500 micro/mini (Equity) | 0.00024 | Cheese (Commodity) | 0.028 | NASDAQ micro/mini (Equity) | 0.00038 | US 2-year (Bond) | 0.024 | Dow Jones (Equity) | 0.00045 | German 2-year (Bond) | 0.023 | Russell 2000 (Equity) | 0.00078",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -847,9 +854,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Rice (Commodity) | 0.022 | Gas-Last (Energy) | 0.00081 | VSTOXX(Volatility) | 0.020 | HenryHubGas(Energy) | 0.00081 | Iron (Metal) | 0.019 | Goldmicro(Metal) | 0.00083 | Italian3-year(Bond) | 0.015 | Nikkei (Equity) | 0.00092 | Costs per trade in SR units based on prices, spreads and standard deviation estimates at the | timeofwriting.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -876,9 +883,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": " Performance for S&P 5o0 micro futures | Strategy two | Strategy three | Fixed risk estimate | Variableriskestimate | Mean annual return | 12.1% | 12.2% | Annual costs | -0.04% | -0.06% | Average drawdown | -16.9% | -18.8% | Standarddeviation | 25.0% | 22.8% | Sharpe ratio | 0.48 | 0.54 | Skew | -0.47 | -0.68 | Lower tail | 2.21 | 1.76 | Upper tail | 1.79 | 1.21 | juite a slam dunk for the variable risk estimate. We do have",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -896,9 +904,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "sset classes | Equity | Vol | FX | Bond | Mean annual return | 9.6% | -8.7% | 1.7% | 12.1% | Costs | -0.2% | -1.1% | -0.3% | -0.3% | Turnover | 3.3 | 3.4 | 2.4 | 2.9 | Average drawdown | 12.9% | -87.5% | -41.2% | -14.5% | Standard deviation | 21.1% | 21.9% | 20.5% | 20.7% | Sharpe ratio | 0.46 | -0.40 | 0.09 | 0.59 | Skew | -0.33 | 1.43 | -0.10 | -0.08 | Lower tail | 1.76 | 1.20 | 1.55 | 1.52 | Upper tail | 1.17 | 2.58 | 1.38 | 1.27 | Median performance for variable risk targeting acr",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -916,9 +926,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Metals | Energy | Ags | Median | Mean annual return | 6.9% | 5.9% | 1.3% | 6.9% | Costs | -0.3% | -0.3% | -0.3% | -0.3% | Turnover | 2.6 | 2.3 | 2.1 | 2.7 | Average drawdown | -52.0% | 36.7% | -52.7% | -18.7% | Standard deviation | 22.1% | 21.7% | 20.7% | 20.9% | Sharpe ratio | 0.32 | 0.27 | 0.07 | 0.32 | Skew | 0.46 | 0.07 | 0.43 | -0.09 | Lower tail | 1.66 | 1.42 | 1.36 | 1.56 | Upper tail | 1.55 | 1.29 | 1.46 | 1.29 | moving from strategy two to strategy three results in:",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -996,9 +1006,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ndividual and aggregate performance in risk parit | S&P500 | US 10-year | Aggregated | Mean annual return | 6.2% | 5.6% | 11.8% | Mean annual costs | -0.03% | -0.17% | -0.20% | Averagedrawdown | -9.4% | -7.5% | -6.9% | Standarddeviation | 11.5% | 10.0% | 15.1%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1016,9 +1026,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sharpe ratio | 0.54 | 0.56 | 0.79 | Turnover | 2.3 | 5.0 | 5.1 | Skew | -0.68 | -0.07 | -0.20 | Lowertail | 1.76 | 1.28 | 1.60 | Upper tail | 1.21 | 1.19 | 1.31 | ome very interesting figures in this table. Firstly, the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1036,9 +1046,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ving IDM of 1.32 | S&P500 | US 10-year | Aggregated | Mean annualreturn | 8.3% | 7.5% | 15.7% | Costs | -0.04% | -0.23% | -0.26% | Averagedrawdown | -12.4% | -9.7% | -9.0%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1056,9 +1066,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Standarddeviation | 15.2% | 13.2% | 19.9% | Sharpe ratio | 0.54 | 0.57 | 0.79 | Turnover | 5.1 | 5.0 | 6.8 | are | the two tables, table 12 without the IDM, and tal",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1092,9 +1102,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "S&P500 | US 10-year | US 5-year | Mean annual net return | 5.2% | 2.8% | 2.8% | Mean annual costs | -0.03% | -0.09% | -0.07% | Average drawdown | -9.2% | -3.2% | -3.3% | Standard deviation | 10.1% | 4.6% | 4.6% | Sharpe ratio | 0.52 | 0.60 | 0.61 | Turnover | 5.2 | 5.1 | 5.1 | Skew | -0.48 | -0.04 | -0.01 | Lower tail | 1.83 | 1.39 | 1.42 | Upper tail | 1.21 | 1.27 | 1.34 | Individual and aggregate performance in All Weath /// , final IDM 1.81 | Crude oil | Corn | Gold | Aggregate | Mean annual net return | 1.8% | 0.0% | 2.00% | 14.7% | Mean annual costs | -0.09% | -0.03% | -0.04% | -0.34% | Average drawdown | -7.2% | -14.3% | -23.8% | -10.2% | Standard deviation | 5.0% | 4.8% | 10.1% | 19.1% | Sharpe ratio | 0.36 | 0.00 | 0.19 | 0.77 | Turnover | 5.1 | 5.0 | 5.3 | 9.3 | Skew | -0.22 | 0.11 | 0.47 | -0.26 | Lower tail | 1.57 | 1.40 | 1.72 | 1.50 | Upper tail | 1.28 | 1.55 | 1.52 | 1.21 |",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1133,9 +1143,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "but here is a suggested grouping: | Agricultural | Grain: e.g. Corn, Wheat, Soy | Index: e.g. GICS | Meats: e.g. Feeder cattle, Lean hogs | Softs: e.g. Coffee, Milk, Sugar | Bonds and interest rates | Government bonds: e.g. US 10-year, German Bund | Short term interest rates: e.g. Eurodollar | Swaps: e.g. US 5-year swaps | Equity | US: e.g. S&P 500, NASDAQ, US tech sector | European: e.g. EUROSTOXX, DAX, European utilities sector | Asian: e.g. NIKKEI, TOPIX | FX | Developed: e.g. JPYUSD, EURUSD | Emerging: e.g. MXPUSD, KRWUSD | Cross:e.g.YENEUR | Metals | Crypto: e.g. Bitcoin, Ethereum | Industrial: e.g. Copper, Aluminium | Precious: e.g. Gold, Silver | Energies | Gas: e.g. Henry Hub Natural Gas | Crude Oil: e.g. WTI Crude, Brent Crude | Products: e.g. Heating Oil, Ethanol | Volatility | US: VIX | European:VSTOXX | Asian: Nikkei 225 Volatility Index | You could argue that crypto should h",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1159,9 +1170,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ts | IDM | One instrument | 1.00 | Two instruments | 1.20 | Three instruments | 1.48 | Four instrument | 1.56 | Five instruments | 1.70 | Six instruments | 1.90 | Seveninstruments | 2.10 | 8to14instruments | 2.20 | 15to24instruments | 2.30 | 25 to29instruments | 2.40 | 30+instruments | 2.50 | ourinstrumentsetisrelativelydiversi | hichareequityfuturesmarkets.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1200,9 +1211,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "4. Iterate over all instruments not in the current portfolio | Construct a trial | This will consist of the instruments in the current portfolio and the potential | portfolio | new instrument. | Allocate | Ideally you should use an automated method of the handcrafting method | instrument | described above. However, you can get good results from just using equal | weights for the | instrument weights as an approximation. | trial portfolio | You will also need to estimate the instrument diversification multiplier; see | Appendix B or use table 16. | Check the | Given the instrument weights and IDM, you can check to see that all | minimum capital | instruments in the proposed portfolio meet their minimum capital threshold | requirement for | using the usual formula. | all instruments | If any instruments fail the minimum capital requirement, then this proposed | new instrument is not suitab",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1226,9 +1239,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Mean annualreturn | 6.9% | 15.4% | Mean annualcosts | -0.3% | -0.8% | Average drawdown | -18.7% | -24.7% | Standarddeviation | 20.9% | 18.2% | Sharpe ratio | 0.32 | 0.85 | Turnover | 2.7 | 20.7 | Skew | -0.09 | -0.04 | Lower tail | 1.56 | 1.44 | Upper tail | 1.29 | 1.24 | 22 shows, the performance of this strategy performs",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1309,9 +1322,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Strategy four | Strategy five | (No trend filter) | (trend filter) | Mean annual return | 12.1% | 9.6% | Costs | -0.06% | -0.06% | Average drawdown | -18.8% | -12.8% | Standard deviation | 22.8% | 19.5% | Sharpe ratio | 0.54 | 0.49 | Turnover | 2.34 | 6.4 | Skew | -0.68 | -0.57 | Lower tail | 1.76 | 1.85 | Upper tail | 1.21 | 1.18 | nclusion is that it's difficult to compare strategies",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1338,9 +1352,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "d filter | Strategy four | Strategy five | (No trend filter) | (Trend filter) | Mean annual return | 6.9% | 5.6% | Costs | -0.3% | -0.23%",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1368,9 +1382,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Averagedrawdown | -18.7% | -20.2% | Standarddeviation | 20.9% | 17.2% | Sharperatio | 0.32 | 0.32 | Turnover | 2.7 | 5.8 | Skew | -0.09 | -0.07 | Lower tail | 1.56 | 1.60 | Upper tail | 1.29 | 1.26 | cross multiple instruments the results aren't quite a /// Strategy four | Strategy five | (No trend filter | (Trend filter) | Mean annual return | 15.4% | 16.4% | Costs | -0.8% | -0.7% | Average drawdown | -24.7% | -10.4% | Standard deviation | 18.2% | 14.8% | Sharpe ratio | 0.85 | 1.11 | Turnover | 20.7 | 24.1 | Skew | -0.04 | 0.22 | Lower tail | 1.44 | 1.64",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1388,9 +1403,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Upper tail | 1.24 | 1.39 | early | illustrates | how | the | trend | filter | manages toa",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1408,9 +1423,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Turnover | Obviously the static method results in lower turnover and costs, since we don't trade | and costs | once a position is established. But the improvements in average returns from using | dynamic position sizing are usually many multiples what we pay in extra costs. | Average | Looking at the results for both average instruments, and aggregated Jumbo portfolios, | return | the dynamic versions are almost always clear winners in all of these metrics. Indeed, | Standard | deviation | Sharpe | ratio | Leverage | Because the dynamic variants often have lower realised standard deviation, it's | required | doing so we could convert the higher SR of the dynamic strategies into higher returns. | But it's worth bearing in mind that at the inception of each static trade (when the trend | filter changes sign) the leverage on both variations will be identical, since the | Of course we could ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1486,9 +1503,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "different trend filters | Strategy four | Strategy five | Strategy six | (No trend filter: Long | (Trend filter: Long | (Trend filter: Long | only) | only) | short) | Mean annual | 6.9% | 5.6% | 4.8% | return | Costs | -0.3% | -0.23% | -0.34% | Average | -18.7% | -20.2% | -25.4% | drawdown | Standard | 20.9% | 17.2% | 20.9% | deviation | Sharpe ratio | 0.32 | 0.32 | 0.21 | Turnover | 2.7 | 5.8 | 7.0 | Skew | -0.09 | -0.07 | -0.01 | Lower tail | 1.56 | 1.60 | 1.53 | Upper tail | 1.29 | 1.26 | 1.31 | We haven't looked at the average performance within each asset class for a /// es | Equity | Vol | FX | Bond | Mean annual return | 3.0% | -0.5% | 3.4% | 5.6% | Costs | -0.3% | -1.3% | -0.4% | -0.4% | Average drawdown | -20.1% | -31.7% | -37.9% | -20.5% | Standarddeviation | 21.1% | 21.8% | 20.5% | 20.7% | Sharpe ratio | 0.15 | -0.02 | 0.17 | 0.27",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {

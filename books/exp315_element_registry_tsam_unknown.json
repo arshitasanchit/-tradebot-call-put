@@ -7,7 +7,7 @@
   "total_pages": 1232,
   "fig_pages": 274,
   "structures": 151,
-  "ocr_covered": 54
+  "ocr_covered": 78
  },
  "pages": [
   {
@@ -1290,9 +1290,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CalculateRaccordingtothecorrespondingformula,using | was (a), or using (b) or (c), depending on which one of thos | a. R =|H, - Ct-1|- .5 ×|L, - C-1 + .25 ×|Ct- - Ot-1l | b. R=|L, - C,-1|- .5 x |H, -C-1| + .25 ×|Ct- - O-1 | c. R =H, - L,|+ .25 x|C-1 - O-1 | TheSIcalculationusesthreepricerelationships:thenet",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1355,9 +1355,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "spnpoIa. | 80 | 70 | Price | 60 | Share | 50 | 40 | Average | 30 | 20 | 10 | ? | 0 | 0 | 50 | 100 | 150 | 200 | BoxSize (points)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1414,9 +1414,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "25x3) | NASDAG | L=20.58 | -0.05 | -0.24% | 20.53 | C=20.57 | V=63360973 | 3 | YY | CXI | 8 | R | 0000: | 800680038001 | 100030C0 | X | XLXC | X",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1437,9 +1437,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0 | 19,538 | 13,770 | 0 | 30,650 | 51,160 | 0 | -28,875 | 41,260 | 0 | -29,038 | 11,4440 | 0 | 7,150 | 6,100 | 0 | 11,625 | 55,120 | 0 | -14,300 | 89,540 | 54,900 | 56,050 | -52,000 | 57,988 | 85,450 | 9,180 | 49,250 | 54,800 | -33,800 | 71,013 | 58,875 | 45,520 | 15,575 | 81,525 | -57,740 | -100,200 | 100,200 | -54,120 | -73,000 | 85,400 | -46,240 | -30,288 | 111,500 | -61,520 | 110,863 | 93,275 | -87,640 | -47,438 | 115,800 | -13,8550 | -55,750 | 89,075 | -13,4300 | 46,475 | 106,650 | -13,5380 | 46,225 | 111,100 | -12,9900",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1457,9 +1457,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NetProfits orLosses | NumberofTrades | Factor | EUR | S&P | Gold | EUR | S&P | Gold | 3.0 | 42,900 | -1,800 | 85,590 | 5 | 9 | 8 | 2.8 | 24,913 | -2,925 | 73,070 | 7 | 9 | 10 | 2.6 | 38,888 | -9,563 | 76,410 | 7 | 11 | 12 | 2.4 | 38,788 | 3,625 | 71,030 | 7 | 9 | 8 | 2.2 | -9,313 | 1,088 | 23,350 | 11 | 11 | 13 | 2.0 | -77,363 | -88 | 18,740 | 11 | 13 | 14 | 1.8 | -17,538 | -5,013 | 58,440 | 13 | 15 | 18 | 1.6 | -23,688 | 4,763 | 33,980 | 13 | 15 | 22 | 1.4 | 12,538 | 5,713 | 24,070 | 21 | 17 | 24 | 1.2 | 31,088 | 21,150 | 19,30 | 31 | 21 | 26 | 1.0 | 16,963 | 39,538 | -490 | 33 | 27 | 44 | 0.8 | 46,463 | 25,463 | 31,940 | 39 | 41 | 50 | 0.6 | 30,838 | 14,113 | 53,170 | 75 | 61 | 68",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1477,9 +1477,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Volatility.csv | 80 | 品 | 70 | 8。 | 。。。. | 60 | ) | 50 | Vol | 40 | 30 | Q | 20 | 10 | 0 | 20 | 40 | 60 | 80 | 100 | 120 | 140 | Cash",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1535,9 +1535,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "60000 | 50000 | 40000 | 30000 | 20000 | 10000 | CalculationPeriod /// 40000 | 20000 | 00000 | 80000 | 60000 | 40000 | 20000 | 0 | 20000 | 101520253035404550556065707580859095100 | CalculationPeriod /// 80000 | 160000 | 140000 | 120000 | 00000 | 80000 | 60000 | 40000 | 20000 | CalculationPeriod",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1555,9 +1555,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 5.7 | BestResultsUsingN-DayBreakoutOptimization2001-2010 | No. of | % Profitable | %Profitable | Best Period | Net PL | Trades | Tests | Trades | Futures | Crude oil | 15 | $123,890 | 86 | 95% | 38% | Euro currency | 20 | $90,662 | 59 | 100% | 48% | Gold | 90 | $15,370 | 10 | 21% | 31% | S&PIndex | 65 | $44,225 | 20 | 79% | 39% | Us30-yearbonds | 20 | $27,968 | 67 | 63% | 40% | Stocks | Amazon | 70 | $31.28 | 20 | 26% | 33% | BankofAmerica | 65 | $85.27 | 16 | 100% | 38% | Caterpillar | 65 | $104.40 | 20 | 79% | 42% | GeneralElectric | 10 | $116.69 | 146 | 47% | 35% | Hewlett-Packard | 95 | $39.30 | 9 | 95% | 39% | Merck | 95 | $71.52 | 10 | 89% | 45% | Microsoft | 15 | $39.11 | 86 | 47% | 41%",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1590,9 +1590,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "20000 | 00000 | 80000 | 60000 | 40000 | 20000 | 0 | -20000 | -40000 | -60000 | 101520253035404550556065707580859095100 | CalculationPeriod",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1613,9 +1613,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER | Regression | Analysis",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1636,9 +1636,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1.5 SD (Clo5e | 81 | ‘83 | B品4 | 85 | 87 | ‘88 | 80 | 90 | 26. | ‘95 | ‘96 | 27 | 86 | Q0. | 01 | 02 | Created with TradeStation. CTradeStation Technologies, Inc. All rights reserved. | 03 | 04 | 05 | 06 | ‘07 | 80. | '10 | FIGURE6.1 | Abasicregression analysisresultsina straightline throughthecenter ofprices.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1662,9 +1662,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "htline,Y=a+bX,expressed | N∑xy-∑x∑y | b= | N∑x²-(∑x)² | (x9-n)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1685,9 +1685,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "9.00 | 8.00 | 7.00 | (ng | 6.00 | /$ | 5.00 | 4.00 | 3.00 | 2.00 | 1.00 | 0.00 | 0.00 | 0.50 | 1.00 | 1.50 | 2.00 | 2.50 | 3.00 | 3.50 | Corn Price ($/bu)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1720,9 +1720,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Price series 2 | 2 | Price series2 | Price series 1 | Price series 1 | (a) | (b) | 2 | 2 | Price series2 | Price series2 | 2 | Price series | Price series 1 | Price series 1 | Price series 1 | (c) | (d) | (e)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1740,9 +1740,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "oduct-Momentum | Correlation | 1 | X-x | yi-y | r= | N | S | S | i=t-n+1 | on.s..ands..arethestandarddeviations",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1809,9 +1809,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1974 | 11 | 6.12 | 1.21 5 | 1.435 | 1.476 | 2.059 | 1.744 | 7.436 | 8.782 | 1975 | 12 | 6.33 | 1.521 | 1.200 | 2.313 | 1.440 | 1.825 | 9.628 | 7.596 | M | 44.40 | 13.546 | 12.582 | 15.977 | 13.862 | 14.745 | 53.276 | 49.265 /// 1975 | 6.33 | 1.521 | 1.200 | 2.313 | 1.825 | 9.628 | 7.596 | M | 44.40 | 13.546 | 12.582 | 15.977 | 13.862 | 14.745 | 53.276 | 49.265",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1865,9 +1865,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Confidencebands | sellsi | Regression at | time2 | sellsig | Movingaverage | Regression at | time 1 | FIGURE6.15 | Linearregressionmodel.Penetrationof the confidenceband turns the tr",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1907,9 +1907,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "70 | 60 | ActualPrices | 50 | 4 | AMGN | 30 | JNJ | 20 | MRK | 10 | PFE | 1/2009 | /2010 | 8/2010 | 1/2010 | 0/2010 | 1/2010 | 0/2010 | 1/2010 | /2010 | 0/2010 | 1/2010 | 0/2010 | /2010 | /2011 /// 115 | 00 | 110 | 105 | 100 | N | 95 | AMGN | Price, | 90 | JNJ | 85 | MRK | Index | 80 | PFE | 75 | 1/2009 | 1/2010 | 8/2010 | 1/2010 | 0/2010 | 1/2010 | 0/2010 | 1/2010 | 1/2010 | 0/2010 | 1/2010 | 0/2010 | /2010 | 1/2011",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

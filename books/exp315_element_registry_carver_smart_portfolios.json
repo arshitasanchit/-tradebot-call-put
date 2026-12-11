@@ -7,7 +7,7 @@
   "total_pages": 582,
   "fig_pages": 235,
   "structures": 93,
-  "ocr_covered": 45
+  "ocr_covered": 173
  },
  "pages": [
   {
@@ -955,9 +955,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "LARGECAPSHARESORETFS | Investment amount | Direct | Direct% | ETF | ETF % | $100 | $1 | 1.00% | $1 | 1.00% | $500 | $1 | 0.20% | $1 | 0.20% | $1,000 | $1 | 0.10% | $1 | 0.10% | $2,000 | $1 | 0.05% | $1 | 0.05% | $5,000 | $1 | 0.02% | $1 | 0.02% | $10,000 | $1 | 0.01% | $1 | 0.01% | $100,000 | $10 | 0.01% | $10 | 0.01% | Total initial cost for type of investment (columns) for an amount /// INVESTORSINLARGECAPSHARESANDETFS | Investment amount | Direct | Direct % | ETF | ETF % | 100 | 6.50 | 6.5% | 6 | 6% | 500 | 8.50 | 1.7% | 6 | 1.2% | 1,000 | f11 | 1.1% | 6 | 0.6% | 2,000 | 16 | 0.8% | 6 | 0.3% | 5,000 | 31 | 0.62% | 6 | 0.12% | 10,000 | 56 | 0.56% | 6 | 0.06% | 100,000 | 530 | 0.53% | 29 | 0.03% | Total initial cost for type of investment (columns) for an amount",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -975,9 +975,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE22:ANIMAGINARYEQUITYORDEH | Bid price | Size | Offerprice | Size | $1.50 | 50 | $1.51 | 25 | $1.49 | 100 | $1.52 | 50 | $1.48 | 75 | $1.53 | 200 | The mid-price is the average of the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1049,9 +1049,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "JOINEDTHEBID | Bid price | Size | Offer price | Size | $1.50 | 10,050 | $1.51 | 25 | $1.49 | 100 | $1.52 | 50 | $1.48 | 75 | $1.53 | 200 | Clearl",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1147,9 +1147,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE29:AHYPOTHETICALEXAMPLEOFSOMECLOSEALTERNATIVES | Pre-cost | Pre-cost | After-cost | After-cost | arithmetic | Volatility | geometric | Cost | geometric | Sharpe | mean | mean | mean | Ratio | Benchmark | 8% | 20% | 6% | 1% | 5% | 0.25 | More | 8% | 15% | 6.9% | 3% | 3.9% | 0.26 | diversifying | The diversifying option, shown in the second row of the table, has the same",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1215,9 +1215,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PORTFOLIOWEIGHTINGSCHEMESFORTHECANADIAN | Geometricmean | SharpeRatio | Marketcapweighted | 2.17% | 0.0911 | Equalweighted | 2.20% | 0.0932 | Handcrafted | 2.21% | 0.0936 | Marketcapitalisationweightscorrectasofearly2017.Handcrai",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1235,9 +1235,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EQUITY INDEX? | Best option | 2nd best | 3rd best | 4th best | Worst option | $7,500 | ETF mkt cap | Direct H/C | Direct E/W | Direct mkt cap | ETFE/W | $10,000 | ETF mkt cap | Direct H/C | Direct E/W | Direct mkt cap | ETFE/W | $15,000 | Direct H/C | Direct E/w | Direct mkt cap | ETF mkt cap | ETFE/W | $100,000 | Direct H/C | Direct E/w | Direct mkt cap | ETF mkt cap | ETFE/W | Institution | Direct H/C | Direct E/W | Direct mkt cap | ETF mkt cap | ETFE/W | E/W is equal weighting. H/C is handcrafting. mkt cap is market capitalisation weighting. Direct",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1267,9 +1268,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "WEIGHTING,FORDIRECTINVESTMENTINTHES&P500? | Geometric mean | Sharpe Ratio | Fullhandcrafted500stocks | 2.23% | 0.0949 | Handcrafted3stocksperindustry | 2.22% | 0.0939 | Handcrafted2stocksperindustry | 2.21% | 0.0934 | Handcrafted 1 stock per industry | 2.18% | 0.0920 | Handcrafted weights: Weight 11 industries equally, then equal weight with",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1287,9 +1288,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Best option | 2nd best | 3rd best | 4thbest | $22,000 | 1 share | 2 shares | 3 shares | All | $44,000 | 2 shares | 1 share | 3 shares | All | $66,000 | 3 shares | 2 shares | 1 share | All | Institution | All | 3 shares | 2 shares | 1 share | Ranking done on geometric mean after costs, for a given investmer",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1316,9 +1317,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "WORTHWHILEFORUSANDUKINVESTORS? | Minimumbrokeragefee,$ | $1 | $2 | $5 | $10 | USinvestors | $2,000 | $4,000 | $10,000 | $20,000 | Minimumbrokeragefee,f | 6 | 10 | 15 | 20 | UKinvestors | 10,000 | 18,000 | 27,000 | 35,000 | Minimum investment per share when deciding whether to buy additional sha",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1342,9 +1343,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EXCESSIVECOSTSGIVENTHEMINIMUMBROK | Minimumfee | UKinvestors | USinvestors | Free | $300 | 1 | 300 | $300 | 2 | 600 | $600 | 5 | 1,500 | $1,500 | 6 | 1,800 | $1,800 | 10 | 3,000 | $3,000 | 15 | 4,500 | $4,500",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1362,9 +1363,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Minimum fee | UKinvestors | USinvestors | 20 | 6,000 | $6,000 | Lowest investment per fund when deciding whether to",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1901,9 +1902,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "FROMAPORTFOLIO? | Geometric mean | Sharpe Ratio | 11 sectors | 2.59% | 0.117 | 10 sectors | 2.58% | 0.117 | 9 sectors | 2.57% | 0.117 | 8 sectors | 2.56% | 0.116",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1921,9 +1922,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Geometric mean | SharpeRatio | 6 sectors | 2.53% | 0.113 | 5 sectors | 2.50% | 0.112 | 2 sectors | 2.27% | 0.097 | 1 sector | 1.88% | 0.075 | Table shows the effect of eliminating industry secti",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2340,9 +2341,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "RETURNS | Trailing SR | Adjustment factor | -1.0 orless | 0.60 | -0.80 | 0.66 | -0.60 | 0.77",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2360,9 +2361,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trailing SR | Adjustment factor | -0.40 | 0.85 | -0.20 | 0.94 | 0 | 1.00 | 0.20 | 1.11 | 0.40 | 1.19 | 0.60 | 1.30 | 0.80 | 1.37 | 1.0 or more | 1.48 | The table shows the adjustment factor to u",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2389,9 +2390,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "INYIELDSHARPERATIOS | SR yield difference | Adjustment factor | -0.10 or less | 0.60 | -0.08 | 0.66 | -0.06 | 0.77 | -0.04 | 0.85 | -0.02 | 0.94 | 0 | 1.00 | 0.02 | 1.11 | 0.04 | 1.19 | 0.06 | 1.30 | 0.08 | 1.37 | 0.10 | 1.48",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2427,9 +2428,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Geometric mean | Volatility | Geometric Sharpe Ratio | Fixed weight | 6.67% | 6.17% | 1.081 | Relativemomentum | 7.68% | 6.70% | 1.146 | Absolutemomentum | 7.25% | 6.28% | 1.154 | Normalisedabsolutemomentum | 7.75% | 6.70% | 1.156 | Fixed weight is 50:50 risk weightings. Normalised absolute momentum is absolute momentum,",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2484,9 +2486,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SOMEILLUSTRATIVESHARPERATIOS | MomentumSR | Yield SR | US equities | 1.2 | 0.2 | UKequities | 0.9 | 0.24 | US bonds | 0.5 | 0.3 | UK bonds | -0.3 | 0.36 | These figures are arbitrary. /// AGGREGATEDANDMEDIANSHARPE | Aggregate: momentum | SR | Equities | 1.08 | Bonds | 0.26 | Aggregated Sharpe Ratios (weighted mean,",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2504,9 +2506,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "COMBININGMULTIPLIERS | Momentum | Yield | Combined | Equities | 1.48 | 1.48 | Bonds | 1.13 | 1.13 | US equities | 1.48 | 0.94 | 1.18 | UK equities | 1.42 | 1.11 | 1.26 | US bonds | 1.25 | 0.9 | 1.06 | UK bonds | 0.9 | 1.15 | 1.02 | Combined multiplier is the geometric mean of the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2629,9 +2631,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "APREDICTIONFORASSETSHARPERATIOSWHICHISNOTBASE | SRdifferencetoaverage | Relativescore | Adjustment factor | -0.50 | -20 | 0.65 | -0.40 | -16 | 0.75 | -0.30 | -12 | 0.83 | -0.25 | -10 | 0.85 | -0.20 | -8 | 0.88",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2649,9 +2651,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SRdifferencetoaverage | Relativescore | Adjustmentfactor | -0.15 | -6 | 0.92 | -0.10 | -4 | 0.95 | -0.05 | -2 | 0.98 | 0 | 0 | 1.00 | 0.05 | +2 | 1.03 | 0.10 | +4 | 1.06 | 0.15 | +6 | 1.09 | 0.20 | +8 | 1.13 | 0.25 | +10 | 1.15 | 0.30 | +12 | 1.17 | 0.40 | +16 | 1.25 | 0.50 | +20 | 1.35 | The table shows the adjustment factor (third column) to use for handcra",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

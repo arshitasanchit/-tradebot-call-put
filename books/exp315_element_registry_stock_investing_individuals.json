@@ -7,7 +7,7 @@
   "total_pages": 361,
   "fig_pages": 293,
   "structures": 188,
-  "ocr_covered": 32
+  "ocr_covered": 137
  },
  "pages": [
   {
@@ -560,9 +560,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvestir | butlessthan10,0o0crores. | ressLtd. | 1,819.00 | INR | Summary | -16.00(0.87%)today | 24 Aug, 3:30 pm IST ·Disclaimer | 1D | 5D | 1M | 6M | YTD | 1Y | 5Y | Max | 1,860 | 1.819.00 INR15:29 | 1,850 | 1,840 | Previous | close | 1,830 | 1,835.00 | 1,820 | 1,810 | 11:00 am | 1:00 pm | 3:00 pm | Open | 1,845.00 | Mkt cap | 7.11TCr | 52-wk high | 2,572.00 | High | 1,899.80 | P/E ratlo | 51.53 | 52-wk low | 1,370.25 | ap of TCi | Low | 1,803.20 | Div yield | 0.44% | 7,110Cr. /// LOW | .803.20 | Div yield | 0.44% | ,110Cr. | gistics | 494.50 | INR | mmary | -0.25(0.051%)today | 24 Aug, 3:30 pm IST·Discaimer | 1D | 5D | 1M | 6M | YTD | 1Y | 5Y | Max | 495 | Previous | close | 494 | 494.75 | 493 | 492 | ZEBRALEARN | 494.80 INR 09:15 | 491- | 11:00 am | 1:00 pm | 3:00 pm | Open | 494.80 | Mkt cap | 3.58TCr | 52-wk high | 820.00 | capof | High | 500.00 | P/E ratio | 86.49 | 52-wk low ",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -590,9 +590,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Small-capcompanies aredefined ascompanieswitha marketcapitalizationof | fewerthan1000 crores. | eeMedia | 16.10 | INR | ationLtd. | Summary | +0.75 (4.89%) ↑ today | 24 Aug, 3:30 pm IST · Disclaimer | 1D | 5D | 1M | 6M | YTD | 1Y | 5Y | Max | 16.5 | 16.10 INR 15:30 | 16.0 | 15.5 | Previous | close | 15.0- | 15.35 | 11:00 am | 1:00 pm | 3:00 pm | Open | 15.50 | Mkt cap | 1.01TCr | 52-wk high | 25.30 | High | 16.50 | P/E ratio | 52-wk low | 8.50 | apofZee | Low | 15.35 | Div yield | 1,010Cr. /// Low | 15.35 | Div yield | ,010Cr. | chLtd. | 230.00 | INR | mmary | +4.95 (2.20%) ↑ today | 24 Aug.3:30 pm IST · Disclaimer | 1D | 5D | 1M | 6M | YTD | 1Y | 5Y | Max | 232 | 230.00 INR 15:30 | 230 | 228 | 226 | Previous | close | 224 | 225.05 | 11:00 am | 1:00 pm | 3:00 pm | Open | 227.90 | Mkt cap | 951.56Cr | 52-wk high | 448.00 | cap of | High | 231.00 | P/E ratio | 17.95 | 52-wk low | 196.00 | ",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -610,9 +610,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "LargeCapCompanies | Small Cap Companies | 1 lakh Cr. | 50kCr. | 100 Cr. | 50 Cr. | Limited Opportunities | Mutliple Opportunities",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -633,9 +633,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2 | How Stock | Prices Move? | 2.1 Understanding Earnings | 2.2 True Value and Market Value | 2.3 How Fluctuations in Market Create | Opportunities | 2.4 Value creation",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -671,9 +671,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Understanding Earnings | 2.1 | When we analyze any given company, we need to understand the quality of its earnings | in detail. | 5 | ? | Earnings | SizeofEarnings | QualityofEarnings | Price Increase | VolumeIncrease | Fundamental | S | 小 | StrengthofIndustry | and Business | Inflation | Pricing Power",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -691,9 +691,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ".. | X | P | Increasing | Price",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -721,9 +721,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "rawmaterialsandwages.Theincreasedcostofproductionispassedontotheconsumersintheform | StockInves | ofhigherpricesofthefinalproductsorservices. | 个 | RawMaterials | Production | Final | Wages | Cost | Product | Transportation | Consumershave | topaymore! | Pricing Power /// doifacompanyincreasesitsprices!Ifyouwillstill | consume,thencompanyhaspricingpowerand if | not thenthecompany doesnothavepricingpower. | Rare/ Unique | WidelyAvailable | Product | Product | Fewrivalsinthemarket | Lotofcompetitors | Nocheaperalternativesavailable | Cheaperalternativesavailable | Scarcityofresourcesorrawmaterial | No scarcity ofresources | Strong Brand | NoBrandStrenght | High Pricing | Low Pricing | Power (Monopoly) | Power",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -751,9 +751,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Parle-G | PARLE | Parle-Gbiscuits havebecome a household | name in India. | Primarily eaten as a tea-time snack, Parle-G is one of the oldest brand names in India.Initially Parle | G was sold at Rs.2. The same quantity is now available for Rs 5, which indiciates a 2.5x rise in the | price of the product in, say, 10 years. | Has there been so much inflation? Actually No! | However,ParleGhasbeenabletoincreaseitspricesfasterthaninflation, | whichdemonstratesitspricingpower. /// McAloo Tikki | McDonald's burger, which was once available | McDonald's | forRs.20 is now sold for Rs.40.It has been | ? | abletoboostthepricesofitsproducts,and | stillmaintainahighvolumeofsales. | Theirsaleshavenotdwindledduetoriseinpriceswhichmeanstheyhavestrong | pricingpower.Asaresult,thesizeofprofitgrows. | EARN",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -804,9 +804,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "RelationbetweenMarketValueand TrueValue. | Price quoted in market. | Stock Investing for Individuals | Market Value | TrueValue | Sentimental Value | Actual value of stock. | value derived from emotions | Not volatile. | around that stock. Positive | emotionsmeaning hiqh | sentimentvalueofstock. | This is extremely volatile in | nature and solely depends on | market sentiments. | Do not invest in based | on sentimental value, it is | temporary. | Say for a company, the true value estimated is Rs. 100, So we can say that Rs. 50 is sentiment value | 50",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -824,9 +825,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MarketPrice | Share Price | IntrinsicValue | Stock Investing for Individuals | MarketPrice | MarketPrice | Positive SentimentalValue | Negative | SentimentalValue | Intrinsic | Intrinsic | Value | Value | Time",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -844,9 +845,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvestii | MarketPrice | IntrinsicValue | SharePrice | 2 | 3 | MarketPrice | SentimentalValue | SentimentalValue | MarketPrice | Intrinsic | Intrinsic | Value | Value | Time | Point1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -864,9 +865,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Bull Marketv/sBear Market | SharePrice | 3 | BearMarket | BullMarket | Time",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -902,9 +903,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Opportunities Created | U) | er | JQI | A | Bullmarketvsbearmarket- | Wheneverstockpricesfall,themarket | all affect the market prices. | valuegoesbelowthetruevalue.Thisis | good news-Buying Opportunity | Howevergenerallywedothereverse.We | Identifying these opportunities ishard | buywhenthestockincreasesinthebull | butveryrewarding. | markets | BothBullandBearMarketaffectthesentiments andpricesof themarketsingeneral.However,these | sentiments do not affect the true or the intrinsic value of the companies.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -922,9 +923,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SellHere | SharePrice | Market price reaches | BuyHere | Rs. 200 | SellHere | Market price exceeds | OverpricedShare | Rs. 100 | Market Price Rs. 100 | BuyHere | Intrinsic Value Rs. 60 | Intrinsic value Rs.100 | Market price Rs. 60 | Underpriced Share | Time | The purpose is to buy a share | thatisunderpricedandsell it once | the price exceeds the estimated | value. | Buy a share whose true value is bound to increase",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -952,9 +953,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "investors,howdowegenerallybehaveintheBullMarket? | SharePrice | weendupbuyinghere | BullMarket | Time | ingbullishtimeswehavealotofenthusiasmandbelievethattheuptrendwillconti /// reaswell. | Market Price | SharePrice | IntrinsicValue | BullMarket | BearMarket | Market Price | Sentimental Value | Sentimental Value | Market Price | Intrinsic | Intrinsic | Value | Value | Time | ally,we should buy stocks when there is negative sentimental value iunbuilt in | isthighvaluationsofthebullmarket.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -972,9 +973,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Whathappenswhenwebuy | Whatwouldhappenifwesell |  s | stockslowvaluation? | ourstocksatlowvaluation? | Wepurchaseshares atalowerpricethantheir | Wesellourshares ataprice thatislower than | trueorintrinsicvalue. | theirtrueorintrinsicvalue | So,for example,the true or intrinsic value of | If we focus ontheintrinsic valueof stocks, | thestockisaround1o0Rs.However,inthis | wewillnoticethatthefundamentalsofthe | situation,the market price is Rs.60.So the(-40) | businesshaveimprovedirrespectiveofthe | isthenegativesentimentalvalueinbuilt inprice. | marketpriceof thestock.However,ourreturns | Buyingatthesepriceswheneveryonearound | arenegativesinceweareselling thestocksat | usisfearfulimprovesourchancesforprofits. | thewrong time.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -992,9 +993,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "growthandbusinessactivities. | Do's | Dont's | Ourfocusshouldbemainlyondetermining | Avoidbuyingwhenthereistoohigh | oridentifyingtheintrinsicvalueorreal | positivesentimentalvalueinbuiltintothe | value. | price. | Avoidsellingwhenthereistoohigh | negativesentimentsinprice. | How to do these and identify opportunities is what we will learn in",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1012,9 +1013,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The best time to buy stocks is | when its valuation is low. | There is always a chance | that they will drop even further, | but that is not what we are | concerned about. If we buy at | attractive valuations, irrespective | where stock goes in short term, | ultimately we will make money.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1041,9 +1042,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Understanding | Value Creation | Process | Market Price | IntrinsicValue | Share Price | MarketPrice | Sentimental Value | Sentimental Value | MarketPrice | Intrinsic | Intrinsic | !Value | Value | Time | Value | Value creation process requires time and patience. | As quality and quantity of earnings will improve, the real value | Creation | will increase and this will lead to value creation. | The market value will eventually follow the entire real value. | This is how the value creation process works, the quality and | quantity of profits increase and creates value for us. It generates intrinsic worth, which is | often followed by market price, which results in good investment returns for us. | Value Destruction | Value Creation | When size and quality of | When size and quality of |  earnings go down. | earnings go up.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1061,9 +1062,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "What is Value Destruction? | Value | O | Due to unforeseen events and risk, the quality and quantity of | earningsofanybusiness candecline.It eventuallyweakens | Destruction | the fundamentals of the business. | O | In such scenarios, value destruction happens when the real | value starts declining instead of an upward trend.With time, | the market price of stocks will also follow a similar pattern. | O | Insuch circumstances,wewilllosemoney andwewould,be | penalized for making bad investment decisions. | Reason | Ourthesiswhile selectinga company | went wrong duetomultiple possible | externalorinternalfactors. | Value Destruction | Poorinvestmentoutcome. | Wemustbeawareof therisksinvolvedintheprocessofpickingcompanieswith",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1090,9 +1093,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "thecompany. | Stock | Thisisjustouropinion. | Theriskhereisthatwemaybemistaken. | weestimatethatthecompany'ssales | willincreaseto3Xinnext4years. | Basedonthis,weassumethatthetruevalueis | Stock | around Rs.1500,and proceed withpurchasing | thatstockavailableatRs1200inthemarket. | 4yearslater,saleshasonlyincreasedto1.5Xandnot | 3X.Hereourassumptionwentwrongandtherefore, | wewillhaveapoorreturn. | Lwith | ourestimatesand | assumptionsinthe",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1110,9 +1113,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "charginginfrastructure. | Letssay, | Maruti,Honda,Kia,Tata | Ola,Tata,Ather,Hero | Automotive | 2o%E.v.Market | Market | 5 years later | 100%MarketShare | 80%MarketShare | PetrolPowered | PetrolPowered | 5yearslater,electricvehiclesoccupyabout20%oftheautomobilesectorwhereaspetrolvehicles",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1286,9 +1289,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ".1 | Institutional v/s | Retail Investors | 1.1 Difference between Institutional & | Retail Investors | 1.2 Advantages to Institutional | Investors over Retail Investors | 1.3 How Diversification Works?",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1309,9 +1312,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvesting f | Those who work for larger Companies/ | Those who take investment decisions on | Institutions and takeinvestment decisions | theirown money and do not professionally | onbehalfof theInstitution. | workinmoneymanagementindustry | Institutional Analyst | Retail Investor | (Full time job in the field of | (Full time job in a field other | equity research) | than equity research)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1347,9 +1350,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "First Method | Second Method | Concentration | Diversification | Aportfoliowherewehold | A portfolio where we hold a | smallnumberofstocksbut | large number of stocks but | eachforarelativelylarger | eachfor asmaller amount. | amount. | 10 Stocks | 25 Stocks | 10 stocks of equal amount | 25 stocks worth Rs.100 | worth Rs. 100 | We can build our portfolio by purchasing 10 | Rather than purchasing 10 stocks for Rs 10 | stocks at Rs 10 each.The portfolio size and | each, we will purchase 25 stocks for Rs 4 | total investment in thissituation are Rs100. | each. The portfolio size and total investment | in this situation again are Rs 100. | Note",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1367,9 +1370,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Features of Diversification | Stock Investing for Indivi | Impactofeach | stockislow | O | Lowdependence | onindividual | Lowvolatilitydueto | stock | stockspecificfactors | Impactofeachstockislow",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1399,9 +1402,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Conclusion | As retail investors, we will try to create a diversified | portfolio, so that we are less dependent on stock-specific | factors.How? | The impact of each stock will be very limited. Even if the | stock experiences large fluctuations, the net movement | in our portfolio will be less, which means less volatility. | The impact of stock-specific and industry-specificfactors | will be limited. As a result, our portfolio will never face | survival risk, still generating attractive returns.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1419,9 +1423,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "How Diversification Works? | for Individu | Diversified | Concentrated | Portfolio | Portfolio | Companies | Companies | Consider individual stocks as pillars. The | When we have a concentrated portfolio, the | overallstructure's reliance on each pillar | overall structure relies on a single pillar. Now, | is low and is evenly distributed. Now, what | what would happen if something wrong | if one of the pillars develops cracks or | happened with this pillar?The entire structure | collapses? | will collapse. | Although there will be significant damage | Similarly, in a concentrated portfolio, we have | in and around the location, the building's | a high reliance on a few stocks. One news | dependency on the individual pillar is not | not in our favour, the entire portfolio suffers | muchandthusthewholestructureisunlikely | a significant loss. There is little room for a | to collapse. | co",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1458,9 +1462,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "DiverslficationRule | Toensurethatourportfolioiswell-diversifie /// To ensure thatourportfoliois well-diversified,wewill follow3basicrules: | Make a rule which | O | Maximum weight of a particular stock canrange from 8%- | specifies the | 10%. No stocks in the portfolio will be higher than 10%. | maximum weight | O | Let us assume that 10% as a thumb rule to follow. Now even | a stockcanhave: | be able to invest more than 10% of your total amount. | Rs.10 | Say totalportfolio is Rs100, | thentheinvestmentinone | Rs.100 | stockshouldnotbemorethan | Portfolio | Rs 10. | What is your | Samerule applieswhenitcomestoindustryselection | O | Individualindustriesmustnot accountformorethan20-25% | maximum level | of the portfolio. We should never put all of our eggs in one | of exposure to a | basket or in a single industry/company. | certain industry? | Select a number | O | As we discussed earl",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1613,9 +1618,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2 | company | Reports | Where to Find | Information | 2.1 Primary Sources of Information | 2.2 Secondary Sources of Information | 2.3 Sources Which Shouldn't be Used | 2.4 How to Research Within 4-5 Hours a | Week",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1639,9 +1644,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "for Individual | Draft Red Herring Prospectus (DRHP) | Every company, in the process of IPO, has to publish a DRHP. It is a very | detailed document about 400-500 pages about the company.DRHP | contains data about the company's business,its past financials, its | StockInvestingf | industry, risk factors, utilization of funds, management, and so much | IPOs in the same industry and see the health of the industry. DRHP is the | most detailed document submitted by the company ever. | CMYK | RED HERRING PROSPECTUS | Please read section 60B of the Companies Act, 1956 | Dated September 5, 2011 | ago lupng yoog | oNGc | OILANDNATURALGASCORPORATIONLIMITED | peny was inpeated in Nev Dehi o Jne 23, 1993 uder te Comes Act, 1956 the Cempaies Ae'\") as Oil and Natural Gas Corpration Lmited | Registered Offce: Tower II, Jeevan Bharati Building. 124, Indira Chowk, New Delhi 110 001, India; Telephene: +9",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1659,9 +1664,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ement is changing. | Reliance | IndustriesLimited | Entered | mau | Market | Jio | Acquired | MONSTER | ENERGY | 21-9fcc-4195-aa9e-2394f1dec2d3.pdf",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1679,9 +1684,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stock Investing for Individuals | Industry Reports | ： | industries. It includes the current trends, risks, market size and so much | more. in the industry and various modifications.As a result, these reports | are incrediblyuseful sources of information tounderstand more about the | industry. | GovernmentReports | Several ministries such as the Ministry of Road transportation and Highway | produce annual reports of government and circulars which can be a source | of valuable information.These canbe counted asreliable numbers and a lot | of analysis and insights can be drawn from the same. | Industry Association | Each industry has its association to voice their collective concerns. Listed | companies are generally part of these associations. So, these associations | produce a lot of very valuable reports to explain the on ground status of | industry. | Brokerage Report | Brokers deliver",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1708,9 +1713,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvestingforIndividuals | Compulsory | Intll | to go Through | Annual | Investor | DRHP | Reports | Presentation |  Draft Red Herring  | Prospectus | Encouraged | togo through | Industry | Conference | Interviews | Reports | Calls | You Can | Skip | Brokerage | Industry | Government | Reports | Association | Reports | BRALEARN | Thesecharacteristicsareuniquetoretailinvestors.Ifyouwishtopursueacareerinthis",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1734,9 +1739,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ".3 | How to Read | Annual Reports | 3.1 Sections of Annual Report | 3.2 What to look for in each Section?",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1757,9 +1762,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sections of | 3.1 | Annual Report | 01 | Introduction and Highlights | 02 | Chairman's Letter and CEo's Letter | 03 | Responsibility Reports | 04 | Management Discussion & Analysis | 05 | Director's Report | 06 | Corporate Governance Report | 07 | Board of Directors and Management Team | 08 | Financials - Consolidated and Standalone | 09 | Notes to Financials | 10 | Notice to AGM | The example of Annual report used in the following pages is just for educational purpose. | Source : Godawari Power & Ispat Ltd Annual Report - FY 21",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1912,9 +1917,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvestin | andCFOwho takechargeofrunning thecompany. | Appoints | Appoints | Investors | Directors | Management | runstheBusiness",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1950,9 +1955,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "O | Stock | remuneration. | Audit | (4-5 Members) | Committee | Compensation | ( 3-4 Members ) | BoardofDirectors | Nomination & | Remuneration | (3-4 Members ) | Committee | CSR | ( 3-4 Members ) | Committee | ZEBRALEARN | It ispossible that a single director serves in 3-4 committees.The idea here is that major decisions",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1979,9 +1984,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ther | report | now | last | f)Performanceincomparison toBroadBased Indices: | Acomparative study ofperformance ofEquity Shares of the Company with BSESenses and NiFTYfor theFinancial Year | 2020-2021isasfollovs | 60000.00 | 800.00 | 700.00 | 50000.00 | 600.00 | 40000.00 | 500.00 | BSE | 30000.00 | 400.00 | GPIL | 20000.00 | 300.00 | 200.00 | 10000.00 | 100.00 | 0.00 | 0:00 | GIPLVSBSESENSEX | D | Distribution of Shareholding: | TheDistribution of shareholding of Equity Shares of theCompanyason31st March,2021isasunder. | No.of Shares | Shareholders | Shares Held | Number | %to Total | Number | %toTotal | How are | Upto500 | 18897 | 90.30 | 17366874.93 | 501-1000 | 837 | 3.30 | 664326 | 1.89 | the shares | 1001-2000 | 520 | 249 | 785445 | 223 | 2001-3000 | 185 | 0.88 | 480418 | 1.36 | distributed | 3001-4000 | 85 | 0.41 | 3039920.86 | between smal | 4001-5000 | 74 | 0.35 | 343558 | 0.97 |",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2008,9 +2013,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Example: (All values are hypothetical) | Reliance Industries | OilandGasIndustry | Revenue=Rs.30,000 Cr. | RelianceRetail | Jio | Revenue=Rs.20,000Cr. | Revenue=Rs.20,000 Cr",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

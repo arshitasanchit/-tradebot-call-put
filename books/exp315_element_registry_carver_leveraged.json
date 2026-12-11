@@ -7,7 +7,7 @@
   "total_pages": 370,
   "fig_pages": 176,
   "structures": 195,
-  "ocr_covered": 7
+  "ocr_covered": 33
  },
  "pages": [
   {
@@ -248,9 +248,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "selnng | (at least in theory -many brokers don't pay this). | We reimburse the owner of the stock for any dividends | Wereceivedividendsonthestock. | theywould havereceived. | If stock prices fall, we pay margin | If stock prices rise, we pay margin calls. | calls. | Attheendofthetradewesellthe | At the end of the trade we buy back the stock we shorted | stock we bought and repay the | andreturntheborrowedstock. | borrowedmoney.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -268,9 +268,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Example: short stock sale | We start with $3,000 | The market currently has a trading spread of $71.25 to $71.30 with | We borrow and sell 84 | a $1 commission. We sell 84 shares at $71.25 per share realising | shares of Citigroup, leaving | 71.25 × 84 = $5,985 leaving us with $3,000 + $5,985 - $1 = | us with $8,984 in cash | $8,984 in cash. | The borrowing cost is 4.8% a year on $6,000, which over a month | is 0.4%: $24. | We have to reimburse the owner of the stock for any dividends, | Wewait onemonth | but none are due. | We may also earn interest on the $8,984 we have in our account. | In this example I assume the broker will not pay interest. | The broker makes a spread of $69.95 to $70.00 with $1 | We buy back the Citigroup |            | shares | 84 = $5,880 plus the $1 commission: $5,881. | We had $8,984 less borrowing costs of $24; once we've paid for | We have made in $91.50 | ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -291,9 +291,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Example: winning FX trade | Westartwithf75 | Weborrow675, | Leverage factor is f750 ÷ f75 = 10. | giving us a total of | Interest rate charged is 1.8% per year. | 750 | The broker makes a trading spread of 1.3332 to 1.3334 with zero | commission.We go short GBPUSD: buy $ and sell f at an FX rate of | We exchange f750 | 1.3332, which gives us 750 × 1.3332 = $999.90. | into $999.90 | We now have a short open position in GBPUSD: we want the GBPUSD | rate to fall (GBP to weaken, USD to strengthen). | Interest paid is 1.8% a year on f675, which over a month is around 1.8% | ÷12 =0.15%:675 x 0.15% =1.01. | We wait a month | Interest received is 0.2% a year on $990.90, or 0.0167% a month, which | is: $0.17. | We now have | This is the initial amount we converted, $999.90, plus the deposit | $1,000.07 | interest ($0.17). | The broker makes a trading spread of 1.2499 to 1.2501 with zero | We conv",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -314,9 +314,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "We start with | 1,000 | The CFD provider is making a spread of 1.3332 to 1.3334 with zero | commission. We'd get 1.3332 as our price for a short position. The value | We bet 10,000 on | of our contract is 10,000 × 1.3332 = $13,332.0 | GBPUSD falling | We've effectively borrowed 10,000 - 1,000 = f9,000. Our leverage factor | is 10,000 ÷ 1,000 = 10; the same as in the earlier FX example. | Unless you open and close an undated CFD trade on the same day you | have to pay a daily financing cost. Financing costs are usually charged on | the entire position value, not just on the f9,ooo that we've effectively | borrowed. | Let's assume this cost is identical to the earlier example, where we paid | Wewaitonemonth | interest on our GBP at 1.8% a year and received it on our USD at 0.2%. | For CFDs these two rates are netted off to calculate the financing cost: 1.8 | -0.2 = 1.6%. | 1.6% a year over",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -343,9 +343,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Here's how it works in detail: | We start with | 1,333.20 | Just like other products spread bets are traded with a spread (and | sometimes commission). The broker's current spread is 13,332 to 13,334 | We bet on | with zero commission. We receive 13,332 as our price for a short position | GBPUSD falling at | in GBPUSD. | f1 per point | Our exposure is 13,332. The leverage factor is 13,332 ÷ 13,33.20 = | 10.0, the same leverage as in earlier examples. | Unless you open and close a daily funded spread bet on the same day you | have to pay a financing charge. | We wait one month | We assume it is identical to the earlier CFD example, 1.6% a year or 0.13% | for one month. On 13,332 this is 17.33. | Weclosethetrade | The broker makes a spread of 12,499 to 12,501 with zero commission. | and make a profit | We'd get 12,501 as we are closing our short position and buying back | of 488 | GBPUSD. ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -369,9 +369,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "we opted to use in earlier examples. | We start with 6,250 | Futures typically have narrower spreads than CFDs or spread bets, but | n ya uo uonsst e d on a Ansn no api-mo a uo | We go short one | The spread is 1.3333 to 1.3334 with f1 commission per contract. We'd | GBPUSDfutures | get 1.3333 as our price for a short position. | contract | We effectively borrow 62,500 - 6,250 = 56,250. Our leverage factor is | f62,500 ÷ f6,250 = 10, the same level of leverage as in earlier | examples. | There is no financing charge with futures, and so no ongoing costs | Wewait onemonth | (unless we traded just before the contract expiry date, in which case | we'll need to pay the costs of rolling the position). | The spread is 1.2500 to 1.2501. We'd get 1.2501 as we are buying to | close our short position. | In futures there is a set value to each fractional movement in price. For | Weclosethetrade | ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -392,9 +392,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Summary of product characteristics | Stock margin trading* | Physical | Undated | Exchange | ETF margin trading* | Physical | Undated | Exchange | Spot FX | Physical | Undated | OTC | Spot CFD | Derivative | Undated | OTC | Daily funded spread bet | Derivative | Undated | OTC | Future | Derivative | Dated | Exchange | Quarterly spread bet and CFD | Derivative | Dated | OTC",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -422,9 +422,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Futures based spread bet | Derivative | Dated | OTC | Futuresbased CFD | Derivative | Dated | OTC /// Table 1a: Leveraged products and underlying instruments | FX | Shares |  Share indices | Bonds and indices | Undatedproducts | Spot FX | Cash CFD | DFB spread-bets | Shares on margin | ETF on margin | Dated products | CFD on future",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -462,9 +462,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Quarterlyspread-bet/CFD | Spread-bet onfuture | Futures | able1b | aed | Iin /// Table 1b: Leveraged products and underlying instruments | Interest rates | Volatility | Commodities | Crypto | Undated products | Spot FX | Cash CFD | DFBspread-bets | Shares on margin | ETF on margin | Dated products | CFD on future | Quarterly spread-bet / CFD | Spread-bet on future | Futures /// arenew: | FX | Buying one currency, like USD, whilst selling another, such as GBP. | A share in the ownership of an individual company like Citigroup. | Shares | Shareholders are entitled to a share in the profits, paid via dividends. | A group of shares which form an index,like theUS S&P 5o0 or UK FTSE | Shareindices | 100. | Bonds and bond | Bonds are issued by both governments and companies and entitle their",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -482,9 +482,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "precise bond used changes over time. | Common interest rates that traders bet on include LIBOR and EURIBOR. | These are the London and European interbank offered rates respectively, the | Interest rates | interest rates which banks lend to each other at in the London and European | markets. The US equivalent is the ‘Eurodollar' rate. | Volatility is a technical term for how much prices move up and down. It is | possible to bet that share prices will get riskier, or less risky. The flagship | Volatility | volatility product is the VIX index,which measures the riskiness of the S&P | 500 US equity index. | Commodities are real and tangible, unlike the purely financial assets we've | Commodities | (e.g., corn), and metals (like gold). | A relative newcomer to the investment space, cryptocurrencies are a form of | electronic money. They are based on a new fangled technology called the | Crypt",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -530,9 +530,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "This can reduce your trading costs considerably. I explain how in appendix B. | If you are trading OTC and not dealing with an exchange, then your legal | relationship is with the broker, not the exchange. Remember FX, spread bets | and CFDs are all OTC products. | With OTC products some brokers will deal with you directly, then | Full hedging | immediately hedge the risk by doing exactly the same trade on an exchange (if | you're familiar with how bookmakers work this is like “laying off' bets). This | approach is sometimes described as no dealing desk. Spread bets and CFDs are | often hedged with futures, whilst FX trades are usually hedged in the interbank | market. | This type of broker may also offer Direct Market Access. | Other OTC brokers will not hedge your risk immediately, but gradually build | up a backlog of un-hedged trades. Some of these will partly offset your order, | Pa",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -550,9 +551,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "A stop loss is an instruction to close a losing trade if the price reaches a | particular level. When the market is fast moving, the quoted price may ‘gap' | Missedstop | will also happen when you are trading directly with the market, but some | loss | brokers create artificial gaps by deliberately or ‘accidentally’ delaying their | prices. | To avoid this, many brokers offer guaranteed stop losses, but using these will | increase your trading costs. | Stop loss | You enter a stop loss order, but when the market gets close to it the broker | triggeredby | spread | widening | You enter a stop loss order, and the broker's quoted price moves down to that | Fakestoploss | level, resulting in your trade being prematurely closed, even though the real | triggers | marketnever actuallyreached thatlevel.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -591,9 +593,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "cara, | and my responses: | True. But does being smarter automatically make you a better trader? Is | the smartest person on the planet also the best trader? No: the best trader | People are smarter | on the planet is pretty smart, but there are thousands, if not millions, of | than computers | people smarter than them. | Also, as I have already pointed out, even smart people behave | irrationally. | The system doesn't | So what? Can you predict the outcome of the event, better than other | know about this | traders can? Can you predict how the market will react to the event, | particular event, but | better than the rest of the market can? No? Then knowing about the | I do | event isn't helpful. | This is a valid point, and there are two possible solutions: | (i) keep updating the system as the market evolves, so it adapts to new | conditions. This approach is suitable for sophisticated",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -638,9 +641,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "of 1 GBP = 1.33 USD. Our exposure is $10,000. | A futures contract is equivalent to a specific number of units in the underlying | instrument. For example, a GBPUSD futures contract is f62,500 worth of GBP. | A WTI crude oil contract is 1,0oo barrels of oil. The value of a S&P 500 E- | mini4l futures contract is equal to $50 multiplied by the index price. These | magic numbers (62,500, 1,000 and 50), are known as futures multipliers. | of contracts you hold by the price, and the futures multiplier. So, for example, if | Futures | you have 2 GBPUSD contracts, with a multiplier of 62,500 and the price is 1.33, | then your exposure is: | Exposure = Number of contracts × multiplier | x FX rate | = 2 × 62,500 × $1.33 = $166,250 | A CFD contract has a given size, which reflects your exposure to the price | changing by one unit. This is equivalent to the futures multiplier. | Your exposure is t",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -680,9 +683,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Effect of increasing leverage factor on a hypotl | Leverage | Leverage | Leverage | factor 1 | factor 2 | factor 3 | Start with | $1,000 | $1,000 | $1,000 | Year one +5% | $1,050 | $1,080 | $1,110 | Year two -10% | $945 | $842.40 | $732.60 | Year three +20% | $1,134 | $1,162.51 | $1,142.86 | Total profit | $134 | $162.51 | $142.86 | Total return | 13.4% | 16.25% | 14.29% | Table2h: /// Effect of increasing leverage factor on | Leverage | Leverage | factor5 | factor8.5 | Start with | $1,000 | $1,000 | Yearone+5% | $1,170 | $1,275",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -700,9 +703,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Year two -10% | $491.4 | $O | Year three+20% | $943.49 | $O | Total profit | -$56.51 | -$1,000 | Total return | -5.65% | -100%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -747,9 +750,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "the main elements that it contains: | Instrument and | The system is designed to trade a single instrument (e.g., GBPUSD), via | productchoice | a single type of leveraged product (e.g., spot FX). | Openingpositions | The system uses a single rule for opening new positions. | Position sizing | A second ruledecides onthesizeofpositionthatshouldbe opened. | Closingpositions | Finally, a third rule determines when positions should be closed.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -797,9 +800,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Average | System | cost,for each | leveraged product type averaged across instruments. | Average minimum | Average minimum | Average risk-adjusted | capital ($) | capital (f) | trading cost | Futures | 53,000 | 39,700 | 0.01 | Margin trading | 3,650 | 2,060 | 0.02 | Quarterly | spread bet | * | 2,000 | 0.06 | / spread bet on | future | Spot FX | 760 | 560 | 0.07 | CFD onfuture | ￥ | 8,300 | 0.09 | Cash CFD | * | 8,400 | 0.10 | DFB spread bets | * | 2,600 | 0.11",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -820,9 +823,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "lable4 | upto | 10,000 | Minimum capital | Risk-adjusted trading | () | cost | Nasdaq equity index, Futures spread bet | 5,500 | 0.015 | S&P 500 equity index, Futures spread bet | 1,800 | 0.015 | FTSE 100 equity index, Futures spread bet | 5,100 | 0.022 | EURGBP FX, Forward spread bet | 3,400 | 0.023 | GBPUSD FX, Forward spread bet | 3,900 | 0.026 | NZDUSD FX, Forward spread bet | 2,400 | 0.028 | Gold, Futures spread bet | 600 | 0.029 | USDJPY FX, Forward spread bet | 3,000 | 0.034 | EURUSD FX,Forward spread bet | 3,300 | 0.035 | UK 10-year bond (Gilt), Futures spread bet | 2,400 | 0.035 | German 10-year bond (Bund), Futures | 2,200 | 0.038 | spread bet | Euro Stoxx 50 equity index, Futures spread | 1,400 | 0.040 | bet",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -850,9 +853,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "AUDUSD Spot FX | 550 | 0.045 | EURGBP Spot FX | 800 | 0.048 | JPYUSD Spot FX | 450 | 0.048 | GBPUSD Spot FX | 450 | 0.054 | EURUSD Spot FX | 450 | 0.058 /// lable | 5: | tor | capitalup_to | $20,000 | Minimum capital | Risk-adjusted trading | ($) | cost | Corn, future | 19,000 | 0.0037 | Apple, Margin trade | 4,400 | 0.016 | Facebook, Margin trade | 3,600 | 0.018 | S&P 500 (SPY ETF), Margin trade | 3,700 | 0.021 | UK 10-year bond (Gilt), CFD on future | 13,000 | 0.035 | German 10-year bond (Bund), CFD on | 10,500 | 0.038 | future | Euro Stoxx 50 equity index, CFD on future | 6,500 | 0.041 | AUDUSD Spot FX | 800 | 0.045 | EURGBP Spot FX | 1,100 | 0.048",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -870,9 +873,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "JPYUSD Spot FX | 550 | 0.048 | GBPUSD Spot FX | 600 | 0.054 | EURUSD Spot FX | 550 | 0.058 | European Volatility index, Future | 5,300 | 0.064 | WTI Crude oil,CFD on future | 15,000 | 0.067 | US 10-year bond, CFD on future | 6,000 | 0.074 | Eurodollar, future | 11,000 | 0.074",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -890,9 +893,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Risk-adjusted trading cost at different trading frequency for gold. | Future | Dated CFDbased on future | UndatedCashCFD | Day trading ** | 0.21* | 1.06* | 0.53* | 200tradesper year | 0.088* | 0.43* | 0.28* | 100 tradesper year | 0.046 | 0.23* | 0.18* | 50 trades per year | 0.024 | 0.13* | 0.13* | 25 trades per year | 0.014 | 0.069 | 0.099* | 10 trades per year | 0.008 | 0.038 | 0.083* | 5.4 trades per year*** | 0.006 | 0.028 | 0.078 | Holding costs | 0.003 | 0.017 | 0.073",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -910,9 +913,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Expected costs for UK / US traders with large amounts of capital. | Minimum capital | Minimum capital | Risk-adjusted trading | ($) | () | cost | Nasdaq equity index, | 216,000 | 162,000 | 0.0018 | future | WTI Crude oil, future | 109,000 | 82,000 | 0.0034 | Corn, future | 19,000 | 14,000 | 0.0037 | FTSE 100 equity index, | 137,000 | 103,000 | 0.0038 | future | S&P500 equity index, | 178,000 | 133,000 | 0.0045 | future | EURGBPFX,future | 113,000 | 85,000 | 0.0055",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -936,9 +939,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Let's take a look at the some of the characteristics of good opening rules. | When trading systematically, rules must be purely objective so they can be coded | into a formal algorithm. I am not a fan of subjective trading ‘rules', where you | Objective |  s s d pm e d  no   p  e e    | Morning star, Abandoned Baby, Descending Inverted Scallop, Shaved Bottom53, | or Vomiting Camel.54 | Simpler rules have a better chance of working. They are less likely to be over- | Simple | fitted and are easier to trade. | Explainable | There should be a reason why the trading rule worked in the past, not just an | profits | arbitrary pattern that just happened to be profitable in the back-test. | The pattern of buying and selling by a trading rule should make intuitive sense. If | Intuitive | you ever think, \"Why the heck does it want to buy now?\", then you have the | behaviour | wrong rule. | Profita",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {

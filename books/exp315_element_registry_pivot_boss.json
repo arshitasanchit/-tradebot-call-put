@@ -7,7 +7,7 @@
   "total_pages": 314,
   "fig_pages": 197,
   "structures": 50,
-  "ocr_covered": 3
+  "ocr_covered": 197
  },
  "pages": [
   {
@@ -158,9 +158,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "between the low and the high of the candle is called the range. | Anatomy of a Candlestick | High | High | Close — | Open | Body | Range | Body | Open一 | Close | Low | Low | FIGURE2.1:Anatomyofacandlestick",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -178,9 +178,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "relationtotherangeofthecandle.Figure2.2illustratesthesecomponents. | Anatomy of a Wick Reversal | Close % | Body→ | Wick | ←—Body | Close % - | FIGURE2.2:Anatomyofawickreversalcandlestick",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -198,9 +198,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "scenario,butnot asbullishasthe5percentscenario. | Close Percentage Concept Illustrated | Top | Top | Bottom | Bottom | 35% | 5% | 35% | 5% | More | More | Bullish | Bearish | Bullish | Bearish | FIGURE 2.3:The close percentage concept illustrated",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -218,9 +218,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "tellingyou? | Types of Candlestick Reversal Wicks | FIGURE2.4:Typesof candlestickreversalwicks",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -238,9 +238,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "case during the bearish trend (see Figure 2.5). | The Stages of a Reversal Wick | Stage 1 | Stage2 | Stage3 | FIGURE 2.5:The developmental stages of a bullish reversal wick",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -279,9 +279,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "adjust the size of the extreme bar. | Extreme Reversal Setup | FIGURE 2.8:Diagram of the extreme reversal setup",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -332,9 +332,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "reversalsetup. | Outside Reversal Setup | FIGURE 2.12:Diagram of the outside reversal setup",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -355,9 +355,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "analysis that reinforces my belief in the outside reversal setup. | OutsideReversal CandlestickReduction | FIGURE2.13:Diagram oftheoutsidereversalsetup's candlestickreduction",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -393,9 +393,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "illustrated by the second and third doji in Figure 2.16. | Types of Doji Candlesticks | FIGURE 2.16:Different types of doji candlesticks",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -416,9 +416,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ENGAGINGTHESETUP | Doji Reversal Setup | FIGURE 2.17:Diagram of the doji reversal setup",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -472,9 +472,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The Money Zone Levels | 1100.00 | B | 1099.75 | B | 1099.50 | ABM | 1099.25 | ABCM | 1099.00 | ABCLMN | VAH | 1098.75 | ABCDLMN | 1098.50 | ABCDJKLMN | 1098.25 | ABCDEJKLMN | 1098.00 | ABCDEFJKLMN | POC | 1097.75 | ABCDEFJK | 1097.50 | ABCDEFGHIJ | 1097.50 | ADEFGHI | 1097.25 | DEFGHI | 1097.00 | DEFGHI | VAL | 1096.75 | DEFGHI | 1096.50 | EFGH | 1096.25 | EH | 1096.00 | H | FIGURE 3.2:Diagram of theMoney Zone levels",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -552,9 +552,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "jour will allow you to identify early r | market conviction effectively. | TheThree | Opening | Relationships | In Range and In Value | Acceptance/Rejection | In | Ra | ndo.t | ofValue | ACC | o/Roioctio",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -602,9 +602,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SECRETSOFAPIVOTBOSS | Two-Day | ValueArea | Relationships | HigherValue | Bullish | KD | Val | Modo | stoy | Rir",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -661,9 +661,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Entry | Options | in a Bullish Trend | OpenAboveValue | Buy at VAH and POC | Buvat | POC | vpae",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -747,9 +747,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ADVANCEDMONEYZONECONCEPTS | Two-Day Value Area Relationships | Unchanged | Outside | Inside | Value | Value | Value | Higher | Overlapping | Lower | Overlapping | Value | HigherValue | Value | LowerValue | FIGURE 4.15:Diagram of the sevenvalue area relationships",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -905,9 +905,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "follows: | Standard Floor | PivotsFormula | R3 = R1 + | (High - Low) | R2 | Divot",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -925,9 +925,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "follows: | Expanded Floor P | Pivots Formula | R4 = R3 + ( | (R2 - R1) | R3=R1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -999,9 +999,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "end atthecloseofthefollowingsession. | StandardSession | Equities | 9:30A.M.t04:00P.M.ET | E-Mini's | 9:30 A.M. to 4:15 P.M. ET | Energy | 9:00A.M.to2:30P.M.ET | Metals | 8:20A.M.t01:30P.M.ET | Extended Session | E-Mini's | 4:15 P.M.t04:15 P.M.ET | Energy | 2:30 P.M. to 2:30 P.M. ET | Metals | 1:30 P.M. tO 1:30 P.M.ET | TABLE 5.3:Using the right data for your pivot calculations | 123",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1097,9 +1097,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "bottomcentral | pivot, and pivot is the central pivot point: | The Central Pivot Range | Formula | TC = | (Pivot - BC) | + Pivot",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1129,9 +1129,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "oftrading |  scenarios in the upcoming | session | (see Table 4.2). | Two-Day | Pivot Relationships | HigherValue | Bullish | Overlapping | HigherValue | Moderately | Bullish",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1260,9 +1260,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "obvious opportunity. | Two-Day Pivot Relationships | Unchanged | Outside | Inside | Value | Value | Value | Higher | Overlapping | Lower | Overlapping | Value | HigherValue | Value | LowerValue | FIGURE 6.15:Diagram of the seven two-day relationships",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1487,9 +1487,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SECRETSOFAPIVOTBOSS | Standard Camarilla Pivot Formula | H4=Close+ | RANGE × 1.1/2 | H3 | 一 | Ciose | RANGE | ×11/4",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1510,9 +1510,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "formula for the expanded Camarilla Equation is as follows: | Expanded Camarilla Pivot Formula | H5 = (High/Low) | × Close | H4 | -cose | RANGE | 11/2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1542,9 +1542,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "INTRODUCINGTHECAMARILLAEQUATION | H3 Reversal Trade | Stop @ | H4 | Entry @ | H3 | Target@ | L3 | L4 | FIGURE 7.4:H3reversal trade",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1571,9 +1572,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "2 are great triggers for the L3 reversal trade as well. | L3 Reversal Trade | H4 | Target @ | H3 | Entry @L3 | Stop @ | L4 | FIGURE7.6:L3reversaltrade",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1609,9 +1610,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "reaching the H5 target in a matter of minutes. | H4 BreakoutTrade | Target @ | H5 | Entry @H4 | Stop @ | H3 | L3 | FIGURE7.9:H4breakouttrade",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1641,9 +1642,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "INTRODUCINGTHECAMARILLAEQUATION | L4 Breakout Trade | H3 | Stop @L3 | Entry @ | L4 | Target @L5 | FIGURE7.11:L4breakouttrade",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1731,9 +1733,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SECRETSOFAPIVOTBOSS | Two-Day | Pivot Relationships | HigherValue | Bullish | KD | Modo | sto | R. /// TABLE8.1:Two-dayrelationships | Two-Day Pivot Relationships | Unchanged | Outside | Inside | Value | Value | Value | Higher | Overlapping | Lower | Overlapping | Value | HigherValue | Value | LowerValue | FIGURE8.4:Diagram of the seven two-day relationships",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1782,9 +1784,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "illustrated in Figures 8.7 and 8.8. | Entry Options in a Bullish Trend | Open | H3 | Buy | Open | L3 | Buy | L4 | Sell | Open | FIGURE 8.7: Three types of entry options in a bullish trend /// FIGURE 8.7: Three types of entry options in a bullish trend | Entry Options in a Bearish Trend | Open | H4 | Buy | H3 | Sell | Open | L3 | Sell | Open | FIGURE 8.8: Three types of entry options in a bearish trend | 211",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -2168,9 +2170,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "aswell. | Double Pivot Hot Zones | AnyTwoPivots | AnyTwoPivots | FIGURE 10.1:DPZ support and resistance",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2218,9 +2220,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "generally S1 or L3. | Bearish Golden Pivot Zone | TC | H3 or MZ Level | PIVOT | BC | Target at NextPivot | FIGURE10.5:BearishGoldenPivotZone",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2238,9 +2240,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "area of pivot resistance, which is usually R1 or H3. | Bullish Golden Pivot Zone | Target at NextPivot | TC | PIVOT | L3 or MZ Level | BC | △ | FIGURE10.6:BullishGoldenPivotZone",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2303,9 +2305,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "in t | the market. | TheFour | Types of Market Participants | Investors | YearlyPivots | Rocitio | Tradei | Monthly | Divots",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2323,9 +2325,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MTz Market Participation | IntradayPivot(Day) | WeeklyPivot(Swing) | MonthlyPivot(Position) | YearlyPivot(Investor) | FIGURE10.12:Illustrates the market participation at multiple timeframe pivots",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2440,9 +2442,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "means | bothS1 | andRl.Thus,thefirstlayerreferstoSl/R1,thesecondlayer | referstoS2/R2,andsoon(seethetable). | BasicTouchesatPivots | CP | L1 | L2 | L3 | L4 | 63.0% | 73.3% | 38.2% | 17.6% | 5.5% /// Ihe | nextchunkofdataI | gathered | werecloses | beyond | pivots.That is, | once a pivot was reached, where did price close. See the table below. | Closes | Beyond Pivots | WithinL1 | L1 | L2 | L3 | L4 | 53.4% | 24.8% | 12.1% | 6.7% | 3.0% | 291",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2460,9 +2462,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "bearishbias.See theresultsbelow. | Central Pivot Forecast | Open>CP=CloseAbove | Open<CP=CloseBelow | 53.4% | 48.8% | It turns out that 53.4 percent of the time that price opened above the",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2510,9 +2512,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "clip. See the table below. | Days When Central Pivot is Not Touched | BasicTouchesatPivots | CP | L1 | L2 | L3 | L4 | 0% | 67.2% | 63.9% | 34.4% | 11.5% /// CP | L2 | L3 | 0% | 67.2% | 63.9% | 34.4% | 11.5% | Compare | to OriginalF | Percentages | 63% | 73.3% | 38.2% | 17.6% | 5.5% | Oses | Pivots /// ComparetoOriginalPercentages | 63% | 73.3% | 38.2% | 17.6% | 5.5% | Closes | Beyond | Pivots | CP | L1 | L2 | L3 | L4 | 0% | 27.9% | 23.0% | 16.4% | 6.6% /// CP | L1 | L2 | L3 | L4 | 0% | 27.9% | 23.0% | 16.4% | 6.6% | Compare | etoOriginal P | Percentages | 63% | 24.8% | 12.1% | 6.7% | 3.0%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2560,9 +2562,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "beyondpivots. | Percentage of Original Touches & Closures | that Occurred when the | Central Pivot was Not Touched | BasicTouchesatPivots | CP | L1 | L2 | L3 | L4 | 0% | 33.9% | 61.9% | 72.4% | 77.8% /// CP | L1 | L2 | L3 | L4 | 0% | 33.9% | 61.9% | 72.4% | 77.8% | Original  | Percentages | 63% | 73.3% | 38.2% | 17.6% | 5.5% | oses | Bevond | Pivots /// OriginalPercentages | 63% | 73.3% | 38.2% | 17.6% | 5.5% | Closes | Beyond |  Pivots | CP | L1 | L2 | L3 | L4 | 0% | 41.5% | 70.0% | 90.9% | 80.0% /// CP | L1 | L2 | L3 | L4 | 0% | 41.5% | 70.0% | 90.9% | 80.0% | Original F | Percentages | 63% | 24.8% | 12.1% | 6.7% | 3.0%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2589,9 +2591,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "SYSTEMS | Wick Reversal s | System | FileName: sysWickRev | #System",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2618,9 +2620,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "INDICATORS | Central Pivot Range Indicator | File Name:iCentralPivotRange | #Indicator",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2656,9 +2658,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "STOPS | Trailing | CentralsStop | File Name: stoTrailingCentralsStop | #Stop",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
