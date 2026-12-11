@@ -7006,3 +7006,18 @@ koi bhi structure jo bana/likha/printed hai - sab padha, sab tagged, ZERO-MISS.
 
 **Status**: exp315 = pehla complete STR sweep (25,226 pages, 4,322 structures, 3,790 torch
 tags). Aage har nayi book isi STR standard se padhi jayegi (Universal Mantra + TORCH ke saath).
+
+## [book2.zip STR] ALL 25 FILES COMPLETE (user order: sab pe STR, ek batch multi-parallel)
+
+**Verification sweep**: 25/25 stems - census+OCR COMPLETE, zero incomplete. 6,980 pages total.
+**Composition**: 22 duplicates (same editions, page-count verified; per-file STR still run -
+book2f_* stems) + 2 NEW books + 1 PDF-fill:
+- BOOK#60 Bogle Little Book of Common Sense Investing (305p, text-layer 336k chars, 17 fig-OCR)
+- BOOK#61 Minervini Trade Like a Stock Market Wizard (353p, all-raster DEMO copy, 353/353 full-page
+  OCR; DEMO watermark = partial preview; full edition queued when user provides)
+- Shantharaj Price Action Trading PDF fill (115p, 114 fig-OCR, 113 structures)
+**Method**: parallel waves (5-way, OMP=1), fulltext-extract first (21/22 dups had text layers ->
+raster pages auto-covered), structure-crop OCR for vector elements, full-page 130dpi OCR for scans.
+**Ledger**: books/exp313_read_ledger.json book2_zip section + book2f_* registries x25 committed.
+**Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42); read-only round.
+**Next**: BAKE DEFERRED till user go (10 candidates + exp315/book2 tags queue).

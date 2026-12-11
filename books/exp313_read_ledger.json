@@ -101,5 +101,16 @@
   ]
  },
  "rule": "READ_PENDING list chhoti se badi padhi jayegi alongside visual sweep; har book ke notes books/exp313_read_notes_<stem>.md mein",
- "exp315_element_sweep": "COMPLETE: 61/61 registries, 25226 pages censused, 10277 fig-pages OCR, 4322 structures, torch-tagged"
+ "exp315_element_sweep": "COMPLETE: 61/61 registries, 25226 pages censused, 10277 fig-pages OCR, 4322 structures, torch-tagged",
+ "book2_zip": {
+  "source": "Drive book2 .zip (328MB, id 1ndWQjo0EeqxzRfiRUPFfvRqlIacsFAqI, 2026-12-11, link-share ON by user)",
+  "files": 25,
+  "verdict": "22 dups of existing library + 2 new books + 1 missing-PDF fill (shantharaj-PA)",
+  "str_status": "ALL 25 FILES STR-COMPLETE (user order: sab pe STR, koi skip nahi): 6,980 pages censused, every fig-page OCR, torch-tagged",
+  "new_books": {
+   "bogle_little_book_common_sense": "BOOK#60 (305p, read STR complete)",
+   "minervini_trade_like_wizard_demo": "BOOK#61 (353p DEMO VERSION watermark, STR complete - OCR text in registry; full edition queued when available)"
+  },
+  "dup_note": "22 dups = same editions (page-count match verified); per-file STR run anyway (book2f_* stems), registries committed"
+ }
 }
