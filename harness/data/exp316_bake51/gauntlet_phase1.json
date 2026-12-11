@@ -1,0 +1,92 @@
+{
+ "exp": "exp316",
+ "round": "BAKE #51 PHASE-1 (user go: sab books ke elements bake, one batch autopilot)",
+ "source": "ALL 96 books STR registries -> TORCH tags (seekh 2411/loss_kam 1479/protect 705/direction 2096); head wave = 10 Kaufman exp314 candidates",
+ "baseline_EXACT": {
+  "trades": 101,
+  "net": 6203.68,
+  "win": 59.4,
+  "dd": -217.42,
+  "boosted": 0,
+  "verified_this_round": true
+ },
+ "phase1_official_screen": {
+  "bar": "beat baseline net AND dd in official 60d window (bake-bar step A)",
+  "results": [
+   {
+    "cand": "K7a RSI-timed lo20 (fx rsi_block_lo=20, Kaufman p1388-89)",
+    "trades": 104,
+    "net": 6047.36,
+    "dd": -206.1,
+    "win": 57.7,
+    "verdict": "KILL: net -156.32 vs base (dd better but net bar fail)"
+   },
+   {
+    "cand": "K7b RSI-timed hi80 (fx rsi_block_hi=80)",
+    "trades": 103,
+    "net": 5965.14,
+    "dd": -219.63,
+    "win": 58.3,
+    "verdict": "KILL: net -238.54, dd worse"
+   },
+   {
+    "cand": "K7c RSI-timed both",
+    "trades": 106,
+    "net": 5808.61,
+    "dd": -208.11,
+    "win": 56.6,
+    "verdict": "KILL: net -395.07, WR drop"
+   },
+   {
+    "cand": "K1 VF vol-stab sizing mild (vts 16/0.25/1.5, p1471 family)",
+    "trades": 100,
+    "net": 5699.63,
+    "dd": -188.67,
+    "win": 59.0,
+    "verdict": "KILL: net -504.05 (dd -28.75 better; not net+dd positive)"
+   },
+   {
+    "cand": "K1 VF vol-stab sizing strong (vts 16/0.5/2.0)",
+    "trades": 99,
+    "net": 5239.26,
+    "dd": -166.26,
+    "win": 58.6,
+    "verdict": "KILL: net -964.42"
+   }
+  ],
+  "survivors_10y": 0,
+  "verdict": "ZERO BAKE wave-1: all 5 killed at scan stage (official net bar)"
+ },
+ "C8_binomial_chisquare_envelope": {
+  "source": "Kaufman p1428-31 loss-envelope monitoring, computed on baseline 101t",
+  "win_rate": "60W/41L = 59.4%",
+  "z_vs_coinflip": 1.89,
+  "chi2_df1": 3.57,
+  "chi2_crit_95": 3.84,
+  "verdict": "ADOPTED-DOCTRINE (monitor, not engine): win-rate edge borderline (z 1.89, p~0.059); loss-streak envelope expected/200-trades: k4=3.23 k5=1.31 k6=0.53 k7=0.22 k8=0.09 -> 6+ loss-streak = regime-alarm, pause size"
+ },
+ "doctrine_adoptions": [
+  {
+   "cand": "K3 favorable-shock <=30% cap (p1288)",
+   "status": "ADOPTED-DOCTRINE (C7-compatible per exp314): grid pick jo apne family se >30% upar ho = favorable-shock suspect, avg-of-tests as expectation",
+   "where": "bake-bar step 3 Kaufman adjusted bar"
+  },
+  {
+   "cand": "K4 dd neighbor-MAX grid (p1258)",
+   "status": "ADOPTED-DOCTRINE: param point select karo jiska grid-neighborhood MAX robust ho, peak nahi (exp311 plateau monitor ko formalize)",
+   "where": "bake-bar step 3 + exp311 monitors"
+  },
+  {
+   "cand": "K6 filter-robustness count (p1306)",
+   "status": "ADOPTED-DOCTRINE: candidate filters count>=2 independent confirmations before scan-advance",
+   "where": "bake-bar step 1"
+  }
+ ],
+ "wave2_queue_engine_hooks_needed": [
+  "K2 dd-ladder add-backs (p1474) - AdaptiveRiskManager dd-size ladder hook",
+  "K5 fade-side rules (p1278) - fade-side conditional hook",
+  "K9 multi-target scaling-out (p1378) - partial-exit hook",
+  "K10 VaR pre-close gate (p1361-63) - day-Var pre-close block hook"
+ ],
+ "gauntlet": "bake-bar 5/5 + MASTER BAKE GAUNTLET (exp303) - baseline untouched"
+}

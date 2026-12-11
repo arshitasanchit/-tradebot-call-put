@@ -7048,3 +7048,19 @@ shreve 570p FULL (scan -> 570 OCR), stock_market_wizard 353p FULL (scan -> 353 O
 36,708 pages STR'd, 16,688 fig-pages OCR'd, 5,400 structures catalogued.
 **Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42).
 **Next**: BAKE DEFERRED till user go (10 Kaufman candidates + seekh-warning tags queue).
+
+## [exp316] BAKE #51 PHASE-1 (user go: sab books ke elements bake, one batch autopilot)
+
+**Fuel**: 96/96 books ke TORCH tags (seekh 2411 / loss_kam 1479 / protect 705 / direction 2096).
+**Wave-1 screens (5-parallel, official 60d, baseline EXACT verified 101t +6203.68 / 59.4% / -217.42)**:
+K7a RSI-lo20 +6047.36 KILL(-156); K7b RSI-hi80 +5965.14 KILL; K7c both +5808.61 KILL;
+K1 vts-mild +5699.63 KILL (dd better -188.67 par net bar fail); K1 vts-strong +5239.26 KILL.
+**VERDICT: ZERO BAKE wave-1 — sab 5 scan-stage par killed (official net bar).**
+**ADOPTED-DOCTRINE**: C8 chi-square envelope (z 1.89 borderline; 6+ loss-streak = regime-alarm
+pause-size); K3 favorable-shock <=30% cap (bake-bar step 3); K4 dd neighbor-MAX (step 3);
+K6 filter-robustness count>=2 (step 1).
+**Wave-2 queue (custom hooks chahiye)**: K2 dd-ladder add-backs, K5 fade-side, K9 multi-target
+scaling-out, K10 VaR pre-close gate.
+**Data rebuild (resume-safe)**: /tmp era163 120 chunks + breadth_10y (repo gz se) — 358s.
+**Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42, bakes 49 active 48).
+**Next**: BAKE #51 wave-2 (hooks) + baaki 95 books ka tag-screen waves.
