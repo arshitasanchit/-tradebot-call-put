@@ -1,0 +1,1158 @@
+{
+ "stem": "harris_trading_exchanges",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 113,
+  "fig_pages": 41,
+  "structures": 50,
+  "ocr_covered": 41
+ },
+ "pages": [
+  {
+   "p": 1
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      174.6,
+      558.1,
+      299.1
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "wordplays, lighthearted jabs, and unsolicited opinions that appear in them. | BullsandBears | Traders call rising markets bull markets and falling markets bear markets. According to legend, | these terms originated from morbid contests that promoters once staged between bulls and bears. | Bulls fight by thrusting upward with their horns. In contrast, bears fight by striking downward | with their claws. This image has generated a small cottage industry of artisans who create bull- | fighting-bear sculptures that traders buy to adorn their offices and living rooms. | I took the examples that appear throughout the book from all types of markets and from many",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      54.2,
+      60.0,
+      557.9,
+      347.5
+     ],
+     "n_prims": 48,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "us;T | ATandTCorp | *# | CommonStock | + | 19.84DN | 0.10 | (N) | 14.06 | H | 20 | L | 19.51 V 8,341,400 | E/MM | TIME | -BID- | SIZE (H) | E/MM | TIME | -ASK- | SIZE(H) | (N) | 14.06 | + | 19.83 | 6 dq | MADF | 14.06 | 19.85 | 50 | CAES | 14.06 | 19.83 | 1 | CAES | 14.06 | 19.85 | 50 | (T) | 14.06 | 19.83 | 1 | (T) | 14.06 | 19.85 | 50 | TRIM | 14.06 | 19.83 | 1 | (C) | 14.06 | 19.85 | 1 | (B) | 14.04 | + | 19.80 | 30 | (N) | 14.06 | 19.86 | 33 | dq | (M) | 14.06 | 19.73 | 1 | ARCA | 14.06 | 19.89 | 5 | (P) | 14.01 + | 19.72 | 20 | (B) | 14 .04 | 19.94 | 30 | MADF | 14.06 | 19.70 | 5 | (M) | 14.06 | 19.96 | 1 | (C) | 14.06 | 19.70 | 1 | (P) | 14 .01 | 19.98 | 20 | SBSH | 14.00 | 19.69 | 1 | TRIM | 14.06 | 19.99 | 2 | (X) | 14.06 + | 19.58 | 1 | NYD | 12.24 | 20 | 500 | NYD | 12.24 | 19.50 | 500 | (X) | 14.06 | 20.11 | 1 | SWST | 9.42 | 9 | 1 | SBSH | 14.00 | 20.14 | 1 | ARCA | 14.06 | 0",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      133.2,
+      558.1,
+      257.7
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "knownasbroker-dealersordualtraders. | TheWireinWirehouse | Traders often call large broker-dealers wirehouses. The word “wire”in wirehouse once referred | to the telegraph. Following its invention, broker-dealers used the telegraph to collect orders from | branch offices in distant cities. Those who quickly adopted it were able to expand their | businesses substantially and thereby greatly increase their profits. The ability to communicate | The sell side exists only because the buy side will pay for its services. We therefore must",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      60.0,
+      558.1,
+      170.7
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "tOoP | AnOrderExample | Harry wants to sell 7,600 shares of Exxon Mobil (XOM) at no less than 41.05 dollars per share, | but only if he can trade during the current trading session and only if he can trade the entire | quantity at once. He would issue an all-or-nothing, day order to sell 7,600 shares of XON, limit | 41.05dollars. | Orders are necessary because most traders do not personally arrange their trades. Traders who",
+   "torch_tags": [
+    "loss_kam",
+    "protect"
+   ]
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      99.6,
+      558.1,
+      271.5
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      559.5,
+      558.1,
+      707.7
+     ],
+     "n_prims": 21,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "fromtheiroffices. | Physically ConvenedScreen-based Markets | Although screen-based trading systems are ideally suited for distributed access markets, many | Asian exchanges with screen-based trading systems once required their traders to be on their | trading floors to use their electronic systems. This arrangement made it easier for exchanges to | regulate their traders. It also allowed them to construct reliable communications networks, | which was once an important issue in countries with poor telecommunications infrastructures. | Many traders like to trade in physically convened markets because they enjoy the society of | other traders. Now that exchange regulations no longer require them to be there, many traders | havestayedonthe exchangefloor. | Some countries require that traders arrange all trades in a given instrument at a particular /// important determinant of market quality",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      521.7,
+      558.1,
+      707.6
+     ],
+     "n_prims": 32,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "examplesofsuchmarkets. | CallMarketBettingattheHorseRaces | US horse racetracks offer pari-mutuel betting to their betting clients. In pari-mutuel betting, | bettors receive a share of the total money bet on all horses—-less a fixed percentage for the track | and the state—if their horse wins. Bettors can place their bets anytime until betting closes a few | moments after the start of the race. The track totalizator system displays the projected winnings | for eachbetwhile thebetters place their bets. | Pari-mutuel betting is a call market auction in which the totalizator simultaneously prices all bets | on a race. (The price of each bet is the amount bettors must bet to receive a dollar if their horse | wins.) The call occurs when betting closes. Since the system only allows market orders, many | traders wait until the last moment to bet so that they can see what the prices will be.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      160.8,
+      558.1,
+      415.5
+     ],
+     "n_prims": 42,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      539.7,
+      558.1,
+      707.7
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "The time precedence rule thus encourages price competition among traders. | Leapfrog | The orange juice concentrate futures market is currently 103.10 cents bid, offered at 103.25 | cents. (Traders quote prices per pound for 15,000 pound contracts.) Guy is the bidder at 103.10. | He has time precedence at that price, and he is defending it. If you want to buy at 103.10, you | must wait until Guy trades. If you want precedence, you must improve the bid to 103.15. You | then would have price priority over his bid and time precedence over all subsequent bids at | 103.15. If Guy then wants to reclaim his precedence, he would have to improve the market again | by bidding 103.20. Time precedence encourages traders to play leapfrog by jumping over each | other's prices with improved prices. | Good traders carefully consider their leapfrog strategies. For example, if you are willing to bid | 103",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      396.6,
+      558.1,
+      685.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "total strangers. | MultiplyingCreditChecks | When traders arrange trades that they intend to settle in the future, they must be confident that | whether their counterparts are creditworthy. | In a market with no brokers, each trader must be prepared to check the credit of every other | trader. If exactly one million traders trade in such a market, the total number of potential credit | relationships is 999,999,000,000, or slightly less than one quad-trillion. In such markets, traders | will only check the credit of traders with whom they intend to trade. They will naturally prefer | to arrange trades only with traders whose credit they have already checked. | Now suppose that this market has brokers who guarantee their clients’ trades. Three types of | credit relationships are present in this economy: | 1.Brokers must check the credit of their clients toprotect themselves. | 2. The clien",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      243.6,
+      558.1,
+      401.7
+     ],
+     "n_prims": 28,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "trade. | MultipleIdentities | Many traders simultaneously invest, speculate, and gamble. They invest when they need to | move money from the present to the future. They speculate when they try to use information | about future security prospects to obtain a better return on their investments. They gamble when | they focus more attention on favorable outcomes than on losing outcomes. | Their multiplicity of interests often compromises their judgment. Investors often speculate | without thinking about whether they would be good speculators, and speculators often gamble | without considering whether their emotional needs have influenced their judgment. | Our stylized traders are profit-motivated traders, utilitarian traders, or futile traders. Profit-",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      275.4,
+      558.1,
+      630.9
+     ],
+     "n_prims": 54,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "means to the objective, poor results often follow. | DoEconomists Disagree Much? | The public widely believes that economists rarely agree with each other. Consider the popular | joke, \"Put two economists in a room, and you get three opinions.\" | Economists actually agree more than they disagree. They appear to disagree a lot because people | remember controversies more than agreements. Since economic controversies interest us, | When economists disagree about positive analyses, they usually have based their analyses on | different assumptions or different data. Since analysts must make many decisions about which | assumptions and which data to incorporate into their studies, policymakers must be careful when | interpreting economic analyses. They must ensure that the subjective biases of the analysts do | not influence their results. | When economists disagree about assumptions and rele",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      174.6,
+      558.1,
+      391.6
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "whetherprices areinformative ornoisy. | FischerBlackonNoise | Fischer Black was a mathematician who made many seminal contributions to the development of | financial theory. Perhaps most notably, he helped develop option-pricing theory, for which | Myron Scholes and Robert Merton received the 1997 Nobel Prize in Economic Science.Had | Fischer not died two years before the Prize was awarded, he undoubtedly also would have been a | Nobellaureate. | In his 1985 presidential address to the American Finance Association, Black offered a now | famous opinion about noise. He believed that we should consider stock prices to be informative | if they are between one-half and twice their fundamental values!Most economists believe that | the prices of actively traded securities are well within these extreme bounds, but no one can | knowforsure. | Source: Fischer Black, 1986,“Noise,” Journal of Financ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 48,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      483.6,
+      558.1,
+      714.3
+     ],
+     "n_prims": 31,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "prices that typically estimate fundamental values more accurately than can any individual trader. | AnAlgebraicmlustration | This box presents an algebraic illustration of how markets aggregate information. If you are not | comfortable with algebra and symbolic notation, skip it. The exercise only illustrates points | madeinthetext. | Suppose that N traders each produce a different forecast of the true value of a security. Let fi be | the forecast of the ith trader and assume that it is an unbiased estimate of V, the true fundamental | value. We can represent the forecast as f = V +e; where e, is the error in the i'h trader's | forecast. The expected forecast error is zero because the forecasts are unbiased. The individual | forecast errors might be quite large in absolute value, however. | Let each trader's desired position in the security, D, be proportional to the difference between |",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      264.6,
+      558.1,
+      667.5
+     ],
+     "n_prims": 60,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "its final execution. | An llegal Front-running Scheme Involving a Violation of Confidentiality | Rob is a runner who works for a large brokerage house on the floor of a futures exchange. Rob's | job is to carry orders from his firm's telephone booth on the perimeter of the exchange floor to | his firm's brokers in various trading pits. | Nate trades commodity futures for his own account in one of those pits. He and Rob have | arranged a set of signals by which Rob can surreptitiously tell Nate that he is carrying a large buy | or sell order. They may convey their signal by a glance at a clock, by the hand in which Rob | carries the order, by the placement of a pen in a pocket or behind an ear, or by some other means. | Rob and Nate employ a variety of signals to make it difficult for anyone to detect what they are | doing. | When Nate sees the signal for a large buy order, he immediately",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 51,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      60.0,
+      558.1,
+      360.3
+     ],
+     "n_prims": 46,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      450.9,
+      558.1,
+      547.9
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "urtoopy | Legal Front Running by an Observant Trader | Rifka and Jon have both traded on the same options floor for years. Although they are not | friends, their close proximity to each other has allowed them to become very well acquainted. | Rifka trades for her own account. Jon is a floor broker for a large firm. | Rifka has noticed that Jon behaves slightly differently when he receives a large order than a | small order. The differences are very subtle; Rifka cannot even articulate what she sees. She | just knows from experience when Jon has a large order. | Jon's behavior does not reveal whether the order is a buy or sell order. Rifka often guesses | correctly since she has noticed that Jon tends to buy after he has bought and sell after he has | sold: At least one of Jon's clients probably splits his or her large orders. | When Rifka suspects that Jon has received a large order, she",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 52,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      315.6,
+      558.1,
+      487.5
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "informedtraders. | PaintingtheMarkets | Traders say that price manipulators paint the tape when they trade to influence other traders. | These printers—-called tickers because of the sounds that they made—produced long paper | ribbons called ticker tapes. Traders who paint the tape cause the price record to appear | differently than it otherwise would appear. | Traders also say that price manipulators paint a picture when they produce information that does | not reflect true market conditions. Manipulators hope that other traders will mistake their | pictures for reality. | Market manipulation occurs when bluffers or their victims cause prices to change from what",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      448.2,
+      558.1,
+      627.1
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "prices than they quote and because dealers often adjust their bid and ask prices between trades. | Example of aSmallRealizedSpread | Dell is a dealer who is bidding 35.0 and offering 35.3 for a security. A client arrives and sells at | Dell's bid of 35.0. Dell now needs to sell the security to restore her former position. | Bad news about the fundamental value of the security subsequently arrives. To avoid buying | from well-informed traders, Dell must lower her bid to 34.6. To encourage traders to buy from | her so that she can sell the security, she must lower her ask to 34.9. | A buyer arrives and buys from Dell at 34.9. Although Dell's quoted bid/ask spread before both | trades was 0.3, the realized spread for her roundtrip buy and sell was -0.1 = 34.9 - 35.0. Dell | lost money because she was holding the stock when its value dropped. | Dealers who quote both bid and ask prices quote",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      338.4,
+      558.1,
+      449.1
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "large effective spreads because the limit order traders will undercut their quotes. | OneDealerDoesNotNecessarilyaMonopolistMake | The specialists at theNewYorkStock Exchange are the unique dealers in their specialty stocks. | Although their unique positions may give them some market power on the floor of the Exchange, | they are hardly monopolists. They face competition from public limit order traders and from | dealers at otherexchanges that trade thesame securities. | 1±12 | rNarkefs",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      99.6,
+      558.1,
+      196.5
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "than 10,oo0 shares often cannot easily be arranged on the floor of the Exchange. | AHumbleSuggestion | Block trading statistics would be more useful if block trades were classified by whether they | exceed some fraction of average daily volume rather than by whether they exceed some fixed | Size. | 152Block | T?",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 64,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      188.4,
+      558.1,
+      332.7
+     ],
+     "n_prims": 26,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      401.7,
+      558.1,
+      559.9
+     ],
+     "n_prims": 28,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "predict who will be most willing to trade when presented with attractive trading opportunities. | HardWorkPays | Suppose that brokers can develop and maintain one buy side trader client for each hour per week | that he works. A broker who works only 20 hours per week has 190 ways to arrange trades | among pairs of his 20 clients. If the broker works an additional 20 hours a week, he has 780 | ways to arrange trades. If he works 60 hours a week, he can arrange trades 1,770 ways. | This illustration shows that well organized brokers become more productive the harder they | work. Hard working brokers benefit from the network externality. | Most large traders do not know as much about latent demands as do professional block traders /// broker block trades by identifying latent trading demands on both sides of the trade. | Block TradersPlay ConcentrationWell | Block traders play a game simila",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      333.6,
+      558.1,
+      566.7
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Arbitrageursprofitfrompriceconvergence. | Barter,Arbitrage,andRelativeValues | Modern economies use money as a medium of exchange. Almost all trades involve money. The | buyer pays it, and the seller receives it. When a trader wants to dispose of one item and acquire | another, the trader usually sells the first and buys the second. The nice thing about money is that | it allows us to buy and sell from different people. | Barter involves the exchange of two (or more) items without the use of money.Barter is not | common because both traders must be interested in both items. Traders who want to exchange | apples for oranges often cannot easily find traders willing to exchange oranges for apples. | Trades involving money can be considered special cases of barter in which one of the traded | items is money. This characterization of trading reminds us that all trades are relative value | tra",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      408.6,
+      558.1,
+      712.6
+     ],
+     "n_prims": 41,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Chapter 14 (Bid/Ask Spreads). | A Problem withRules | The rule to take liquidity when the spread is small and offer it when the spread is large is valid | only when you do not know anything about value. For example, suppose that the market is 48 | bid, offered at 50. If the spread normally is 10, market orders would appear to be extremely | attractiverelativetolimit orders. | Now suppose that you knew that the true value of the instrument is 45. A market order sell order | would execute at a great price relative to value, but a market buy order would execute at a poor | price. | This situation often arises when an impatient limit order trader places an aggressively priced | order in the market. For example, suppose that the market was 40 bid, offered at 50, before an | aggressive buyer placed a limit buy order at 48. The limit order buyer improves the market | substantially for market or",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      205.2,
+      558.1,
+      363.3
+     ],
+     "n_prims": 28,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Regulators like liquidity because liquid markets are often less volatile than illiquid markets. | MarketFrictions | Economists like liquid markets—security markets, contract markets, product markets,and labor | markets-because their modelsworkbetter when theydonothave to consider how transaction | costs affect economic decisions. When confronted with transaction costs, people trade less often. | If the costs are high enough, they do not trade at all. | Transaction costs in an economic system therefore are like frictions in a mechanical system. | They both slow things down and can ultimately stop all activity. Economists therefore call | transactioncostsmarketfrictions. | Everyone in the markets has some affect on liquidity. Impatient traders take liquidity. Dealers,",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 76,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      300.0,
+      558.1,
+      424.5
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      618.9,
+      558.1,
+      725.7
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "understand the strategies traders use to conduct these bilateral searches. | The Most Important Bilateral Search | For many people, finding a life partner is the most important bilateral search problem that they | encounter. For others, it is finding a job. Although this book is not about how people form life | relationships and obtain jobs, all bilateral search problems have similar structures. What you | learn about how people trade securities and contracts may help you understand how people find | partnersandjobs. | Bilateral searches are similar to-but more complicated than—unilateral searches. You will find /// stop the search andpickthebest match thatyoufound. | A Unilateral Searchfor a 35mm Camera | Fred wants to buy a specific camera model at a low price. His time is worth 30 dollars an hour. | Fred goes onto the Internet to search for the best price among mail order photography ",
+   "torch_tags": [
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 77,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      288.1,
+      558.1,
+      521.2
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      556.6,
+      558.1,
+      710.8
+     ],
+     "n_prims": 21,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "enoughtofind it. | TheEconomicsofDivorce | Some people divorce because they learn that they have arranged poor matches. They either learn | that their relationships did not develop as they expected, or that their opportunities to form other | relationshipswerebetter than they expected. | Other people divorce because they are not mature enough to accept that even when they search | optimally, they generally will not arrange perfect matches. When they later see other matches | that they believe would have been better for them, they forget that they stopped searching | because it was too costly. They also forget that the search for a spouse is a bilateral search. In | particular, they forget that they cannot arrange every match that they might want to arrange. | In either event, people who initiate divorces presumably believe that the benefits from searching | again, or from being single, a",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      456.0,
+      558.1,
+      623.3
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "develop. | Gasoline,DieselFuel andHeatingOilVolatility | Gasoline, diesel fuel, and heating oil are expensive to store because they require very large tanks. | The available producer storage in the United States amounts to only 9 days of consumption of | gasoline and 18 days of distillate fuels (heating oil and diesel fuel). Since the demands for these | fuels are highly inelastic, unexpected fluctuations in demand caused by weather, refinery | accidents, or changes in the economy often cause substantial variation in the prices of these | commodities. | Source:Year 2oo0 consumption and refinery working storage capacity data obtained from the Energy Information | Administration,USDepartment ofEnergy at www.eia.doe.gov. | Perishable goods are goods that become worthless if they are not used before they expire.The",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      403.2,
+      558.1,
+      636.3
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "tend to pay transaction costs while those who offer liquidity have negative transaction costs. | TheFlipSide | Transaction costs concern everyone in the trading industry. Sell side institutions—brokers, | obtain transaction services at low cost. To a casual observer, it would appear that everyone | wantslowtransactioncosts. | Not so. Transaction costs to the buy side are revenues to the sell side. Sell side institutions | would like their revenues to be as high as possible. They only market low cost transaction | These comments suggest that sell side institutions benefit from high transaction costs. While this | might be true in the short run, it has not been true in the long run. Decreases in transaction costs | have caused buy side traders to greatly increase the volume of their trading. The increased | volume, coupled with substantial decreases in the costs of providing transaction se",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      592.2,
+      558.1,
+      706.6
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "managed by unskilled managers or by unlucky managers. | SizzlerSickwithE.Coli | Sizzler International is an operator/franchiser of family restaurants that specialize in grilled | meats. Sizzler operates 65 company stores in the United States, and it franchises another 200 | stores. In 1998, the company reorganized in a voluntary Chapter 11 bankruptcy. By the middle | of 20oo, its earnings were accelerating and many analysts, who had carefully studied the | company and its future prospects, believed that it had a winning strategy for revitalizing the",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      174.6,
+      558.1,
+      476.7
+     ],
+     "n_prims": 48,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "best-known price-weighted indexes. | TheMajorMarketIndex andTheMajorMarketIndex | Dow Jones and Co. owns the Dow Jones Industrial Average (DJIA), which is a price-weighted | index of 30 large US stocks. The list originally included only industrial stocks. It now includes | some stocks in the finance and services sectors of the economy.The Dow 30 is the best-known | US market index.It is the major market index. | For many years, Dow Jones refused to license the DJIA to options and futures exchanges that | wanted to create contracts based upon it. The American Stock Exchange therefore created an | index called the Major Market Index (MMI). The MMI is a price-weighted index of 20 blue chip | stocks. Not coincidentally, most of the stock MMI stocks are also Dow 30 stocks. Changes in | the MMI therefore are very closely correlated with changes in the DJIA. The American Stock | to the Chicago ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 92,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      347.4,
+      558.1,
+      548.4
+     ],
+     "n_prims": 34,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "increasingly popular. | They Each Manage about 3 Percent of All World Equity | Barclays Global Investors is the world's largest index fund manager. As of December 2ooo, the | firm had 571 billion dollars under management in various US and international equity index | funds. (The firm had 802 billion dollars of assets under management counting all asset classes.) | By comparison, total world traded equity market capitalization was then approximately 31 | trillion dollars. Counting only index funds, Barclays Global Investors manages a bit less than 2 | percent of all traded equity in the world. | The world's largest equity manager is Deutsche Asset Management which manages about 1 | trillion dollars worldwide in many subsidiaries. | Sources: http://www.barclaysglobal.com/about/who_we_are/assets_rankings.jhtml; | http://www.fibv.com/publications/Ta1300.pdf | Replicating a value-weighted equ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      427.2,
+      558.1,
+      589.0
+     ],
+     "n_prims": 28,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "orderatthatprice. | ThePrimexAuctionSystem | The Primex Auction System allows participants to expose their marketable orders to an | electronic crowd of traders who may offer improved prices.The Nasdaq Stock Market operates | the system as a facility under an agreement between Nasdaq and Primex Trading. | Several large financial services firms, which have very large dealing operations, own Primex | Trading. They include Bernard L. Madoff Investment Securities, Goldman Sachs, Merrill | Lynch, Morgan Stanley Dean Witter and Co., and Salomon Smith Barney. | Source:www.primextrading.com | Best execution standards for standing limit orders are also difficult to define. Since standing",
+   "torch_tags": [
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 98,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      99.6,
+      558.1,
+      468.9
+     ],
+     "n_prims": 56,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "orders have limit order price protection procedures to provide this standard of best execution. | Best Execution of Limit Orders by Third Market Dealers in NYSE-listed Stocks | Many third market dealers who accept agency limit orders for NYSE-listed stocks use some | version of the following algorithm to provide best execution for limit buy orders. They use | similar procedures for limit sell orders. | If the limit order bids a better price than the dealer is bidding, the dealer will adjust his bid to | reflect the limit order price and size. If the two prices are the same, but the limit order bids for | more size than does the dealer, the dealer will increase his bid size to the order size. | While the limit price matches the best bid in the market, the dealer will match any marketable | sell orders that he receives with the limit buy order. If a trade occurs anywhere at a price below |",
+   "torch_tags": [
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 99,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      274.2,
+      558.1,
+      603.9
+     ],
+     "n_prims": 50,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "who are searching for the best price. | WhereIstheMarketforAOL? | AOL Time Warner common stock trades in each of the following market centers: | The New York Stock Exchange, its primary listing market. | All US regional exchanges: The Boston, Chicago, Cincinnati, Pacific, and Philadelphia | Exchanges. | Most ECNs and alternative trading systems (ATSs). The most important of these are Island, | Instinet, REDIBook, Archipelago, Bloomberg Tradebook, BRUT, and POSIT. | The third market and Nasdaq. Bernard Madoff Investment Securities and Knight Capital | Markets are the largest dealers in these markets. | The upstairs block trading market. | Some large foreign stock exchanges. | The risk in AOL common stock also trades in the following derivative contract markets: | US options exchanges all trade AOL stock options contracts cleared by the Options Clearing | Corporation. These include the Chi",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 100,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      154.8,
+      558.1,
+      306.9
+     ],
+     "n_prims": 28,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      501.3,
+      558.1,
+      673.3
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "diversity. | SlogansDon'tHelp | All languages promote wisdom with slogans. Slogans, however, will not resolve debates on | market structure. For example, “United We Stand, Divided We Fall suggests that consolidated | markets are good, but \"Strength through Diversity’ suggests that fragmented markets are good. | When applied to market structure, these two slogans promote the two different competitions that | take place in the trading industry. The first slogan promotes the competition of traders to find | the best price while the second promotes the competition among market centers to provide the | bestservices. | In this chapter, we consider the economic forces that cause markets to consolidate and to /// and act upon opportunities wherever they occur. | FromDispatchMessenger toECN | In the beginning, markets reported some trade prices——and almost no quotations——-by dispatch | messengers",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 101,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      253.9,
+      558.1,
+      396.0
+     ],
+     "n_prims": 26,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "applications thatformerlywould havebeen economicallyinfeasible. | TheOMSAXESSTradingSystem | OM Gruppen of Stockholm sells and operates exchange trading systems. Their SAXESS system | allows traders to submit various types of contingency orders: combination orders, linked orders, | stop loss orders, block orders, and balance orders. The algorithms necessary to provide these | services are quite complex because the execution of some orders is contingent on the execution | ofotherorders. | Source:http://www.omgroup.com/ | Even when clerks can effectively operate a trading system by hand, they are not as cost effective",
+   "torch_tags": [
+    "loss_kam",
+    "protect"
+   ]
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      147.0,
+      558.1,
+      318.9
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "weaknesses. | The Bangladeshi Stock Exchange and the New York Stock Exchange | In 1999, the Bangladeshi Stock Exchange replaced its trading floor with an automated trading | system. At the same time, the New York Stock Exchange considered where to build a new | tradingfloor. | The continued commitment of the New York Stock Exchange to its trading floor may be its most | important decision at the turn of the millennium. The members and officers of the Exchange are | fully aware of its significance. They believe that the tremendous success of the NYSE is due in | large part to its floor-based market structure. They also know that they may lose much, if not all, | of their franchise if they are wrong. | In this chapter, we consider the arguments for and against these two trading structures. Our",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 104,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      235.8,
+      558.1,
+      721.6
+     ],
+     "n_prims": 63,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "this reason. | WhatWouldYouThink? | Eli needed to roll a 10-contract short futures position in the Dow Jones Industrial Average Index | futures from the June to September contracts. Via the Internet, he submitted a spread order to | buy 10 June contracts and sell 10 September contracts with a limit of 75, premium to the sell | side. The DJIA index futures contracts trade in a pit on the floor of the Chicago Board of Trade. | About a half hour later, Eli queried his broker's Internet site and discovered that he bought the | June contracts for 11,060 and sold the September contracts at 11,130. The 70-point difference | was less than the 75 points that Eli specified. | Since the nominal size of the DJIA contract is 10 times the Dow index, each point is worth 10 | dollars per contract. For ten contracts, the five-point difference between the reported spread and | the limit represents 500 dol",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      540.0,
+      558.1,
+      700.0
+     ],
+     "n_prims": 21,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "when early sellers repurchase their positions to stop their losses. | ThePriceAccelerator | Increases in prices transfer wealth from pessimistic traders who have short positions to optimistic | traders who have long positions. These transfers can cause accelerate price changes. | When prices rise, optimistic traders get wealthier. The most optimistic traders may buy more. If | they do, they may cause prices to rise further. | When prices rise, pessimistic traders lose. The losses of the most pessimistic traders may force | them to buy back short positions to cover margin calls. Their buying may cause prices to rise | further.",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 107,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      229.7,
+      558.1,
+      443.1
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      561.3,
+      558.1,
+      735.2
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "or if they lack confidence in their abilities to estimate values well. | You BelieveYou Are Right,But ... | (Confidence Is Everything) | Even when value traders believe that prices greatly differ from fundamental values, they may | lack the confidence to trade on their opinions. To trade against the majority opinion requires | great courage. Since markets generally aggregate information from diverse sources extremely | well, value traders must always wonder why they believe that they understand values better than | everyone else does. Value traders will not trade unless they are confident that they are right, | even after considering that the majority of traders think otherwise. | to estimate values well. In which case, value traders will not trade until price is far from their | estimates of value. This observation explains why bubbles often form in the stock prices of | companies that ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 108,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      506.4,
+      558.1,
+      723.4
+     ],
+     "n_prims": 31,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "insider trading, you should consult a competent attorney. | An SEC Definition of Insider Trading | Statuary laws, the government regulations that implement them, and the case law created by | successful and unsuccessful attempts to prosecute inside traders define insider trading. As a | public service, the Us Securities and Exchange Commission provides a one paragraph summary | definition ofinsider trading onitswebpages: | \"Insider trading\" refers generally to buying or selling a security, in breach of a fiduciary | duty or other relationship of trust and confidence, while in possession of material, | nonpublic information about the security. Insider trading violations may also include | \"tipping” such information, securities trading by the person “tipped\" and securities | trading by those who misappropriate such information. Examples of insider trading cases | that have been brought by ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 109,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      407.2,
+      558.1,
+      669.4
+     ],
+     "n_prims": 42,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "is publicly available. | Texas Gulf Sulfur | In late 1963, Texas Gulf Sulfur discovered very valuable deposits on copper, zinc, and silver in | Ontario. Between November 12, 1962 and April 16, 1964, officers, directors, employees, and | their friends bought Texas Gulf Sulfur stock and call options. During this period, the stock price | rose from 172/g to 293/s dollars. | The company, however, did not disclose information about the find until April 12, 1964. On that | date, it merely revealed that its drilling had “not been conclusive' and that “the rumors about the | discovery were unreliable ... premature and possibly misleading.\" Four days later, on April 16, | the company announced a major ore discovery. Following the announcement, the stock price | rose to 71 dollars. | The Securities and Exchange Commission sued various directors, managers, and employees of | Texas Gulf Sulfur alleg",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.9,
+      60.0,
+      558.1,
+      436.3
+     ],
+     "n_prims": 58,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.9,
+      485.5,
+      558.1,
+      728.3
+     ],
+     "n_prims": 33,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "aitoopy | Vincent Chiarella,thePrinter | In 1975 and 1976, Vincent Chiarella worked as a \"markup man\" in the New York composing | room of Pandick Press, a financial printer. Among the documents that he handled were five | announcements of corporate takeover bids. When these documents were delivered to the printer, | the identities of the acquiring and target corporations were concealed by blank spaces or false | names. The true names were sent to the printer on the night of the final printing. | Chiarella, however, was able to deduce the names of the target companies before the final | printing from other information contained in the documents. Without disclosing his knowledge, | he purchased stock in the target companies and sold the shares immediately after the takeover | attempts were made public. By this method, Chiarella realized a gain of slightly more than | 30,000 dollars in the ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}
