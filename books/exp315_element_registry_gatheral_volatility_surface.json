@@ -1,0 +1,1015 @@
+{
+ "stem": "gatheral_volatility_surface",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 210,
+  "fig_pages": 19,
+  "structures": 23,
+  "ocr_covered": 19
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "WILEY | FINANCE | BS(K,T)²=o（0)² | EG(o²]d | = | OBs(K, T)² = (O)² = | EG[02]dt | THE | Eloldt | （0) | Eooldi | VOLATILITY | SURFACE | A Practitioner's Guide | OB5(K.T)²=a(0)² | EGlo1d1 | JIMGATHERAL | Foreword by Nassim Nicholas Taleb",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 2,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "The Volatility | Surface | A Practitioner's Guide | JIM GATHERAL | Foreword by Nassim Nicholas Taleb | WILEY | John Wiley & Sons, Inc.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "The Volatility | Surface | A Practitioner's Guide | JIM GATHERAL | Foreword by Nassim Nicholas Taleb | WILEY | John Wiley & Sons, Inc.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      58.9,
+      64.9,
+      389.3,
+      242.7
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "2 | THEVOLATILITYSURFACE | 00 | 0.1 | 2 | FIGURE 1.1 SPX daily log returns from December 31, 1984, to December 31, | 2004.Note the -22.9% return on October 19,1987! | From a hedging perspective, traders who use the Black-Scholes model | must continuously change the volatility assumption in order to match | market prices. Their hedge ratios change accordingly in an uncontrolled | way: SV models bring some order into this chaos. | A practical point that is more pertinent to a recurring theme of this | book is that the prices of exotic options given by models based on Black- | Scholes assumptions can be wildly wrong and dealers in such options are | motivated to find modelsthat can take the volatility smile into account | when pricing these. | In Figure 1.1, we plot the log returns of SPX over a 15-year period; | we see that large moves follow large moves and small moves follow small | move",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 34,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      57.5,
+      66.9,
+      388.0,
+      225.5
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "StochasticVolatilityandLocalVolatility | 70 | 60 | 5 | 4 | 3 | 10 | -0.20 | -0.15 | -0.10 | -0.05 | 0.00 | 0.05 | 0.10 | FIGURE1.2 | Frequency distribution of (77 years of) SPX daily log returns compared | with the normal distribution.Although the -22.9% return on October 19,1987,is | not directly visible,the x-axis has been extended to the left to accommodate it! | SampleQuantile | 2 | 0 | 2 | N(o,1)Quantiles | FIGURE 1.3 Q-Q plot of SPX daily log returns compared with the normal | distribution.Note the extreme tails.",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      145.3,
+      65.4,
+      287.2,
+      131.2
+     ],
+     "n_prims": 276,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      71.4,
+      203.9,
+      275.0,
+      325.4
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "TheImpliedVolatilitySurface | 31 | 0.75 | -0.4 | 0.5 | -0.2 | 0 | 0.25 | X | 0.2 | 0.4 | 0 | FIGURE 3.1 Graph of the pdf of xt conditional on xT = log(K) for a 1-year | European option, strike 1.3 with current stock price = 1 and 20% volatility. | In words, equation (3.11) says that the Black-Scholes implied variance of an | option with strike K is given approximately by the integral from valuation | date(t =O) to the expiration date(t =T)of the local variances along the | path xt that maximizes the Brownian Bridge density q (xt, t; xT, T). | Of course in practice, it's not easy to compute the path x. Nevertheless, | we now have a very simple and intuitive picture for the meaning of Black- | Scholes implied variance of a European option with a given strike and | expiration: It is approximately the integral from today to expiration of local | variances along the most probable path for the",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 63
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      151.1,
+      195.1,
+      382.7,
+      295.8
+     ],
+     "n_prims": 45,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "36 | THEVOLATILITYSURFACE | -0.5 | Log-strikek | = | 1.5 | 0.5 | Time to expiry | 0.5 | FIGURE 3.2Graph of the SPX-implied volatility surface as of the close on | September 15, 2005, the day before triple witching. | Finally, increasing n causes the curvature of the implied volatility skew | (related to the kurtosis of the risk-neutral density） to increase,but we | haven't shown that here. | THESPXIMPLIEDVOLATILITYSURFACE | Up to this point, we have concentrated on understanding the shape of | the implied volatility surface as implied by a stochastic volatility model—in | particular the Heston model. However, we still have no idea whether implied | volatilities produced by the Heston model look like implied volatilities in | the market. | To get a sense of what an actual implied volatility surface looks like, | Figure 3.2 shows the surface resulting from a nonlinear (SVI) fit to observed",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.8,
+      74.0,
+      389.4,
+      496.3
+     ],
+     "n_prims": 648,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "38 | THEVOLATILITYSURFACE | Sep-05 | Oct-05 | 0.60 | 0.24 | 0.50 | 0.22 | 0.20 | 0.40 | 0.18 | 0.30 | 0.16 | 0.14 | 0.20 | 0.12 | 0.10 | 0.10 | 0.08 | 0.00 | 0.06 | 1120 | 1140 | 1160 | 1180 | 1200 | 1220 | 1240 | 1260 | 1280 | 1050 | 1100 | 1150 | 1200 | 1250 | 1300 | 1350 | 1400 | Nov-05 | Dec-05 | 0.22 | 0.22 | 0.20 | 0.20 | 0.18 | 0.18 | 0.16 | 0.16 | 0.14 | 0.14 | 0.12 | 0.12 | 0.10 | 0.10 | 0.08 | 0.08 | 1050 | 1100 | 1150 | 1200 | 1250 | 1300 | 1350 | 1400 | 1050 | 1100 | 1150 | 1200 | 1250 | 1300 | 1350 | 1400 | Ma r-06 | Jun-06 | 0.19 | 0. 19 | 0.18 | 0.18 | 0.17 | 0.17 | 0.16 | 0.16 | 51'0 | 0.15 | 0.14 | 0.14 | 0.13 | C1'0 | 0.12 | 0.12 | 0.11 | 0.11 | 0.10 | 0.10 | 1050 | 1100 | 1150 | 1200 | 1250 | 0001 | 1350 | 1400 | 1050 | 1100 | 1150 | 1200 | 1250 | 1300 | 1350 | 1400 | 1450 | Dec-06 | Jun-07 | 0.19 | 0.19 | 0.18 | 0.18 | 0.17 | 0.17 | 0.16 | 0.16 | 0.15 | 0.15 | 0.14 | ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      236.7,
+      218.2,
+      377.6,
+      318.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      224.0,
+      328.9,
+      318.5,
+      395.6
+     ],
+     "n_prims": 93,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      95.6,
+      398.3,
+      313.4,
+      439.5
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      109.9,
+      399.8,
+      295.7,
+      437.1
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "TheImpliedVolatilitySurface | 41 | A good way to judge how well the Heston model fits the empirical | implied volatility surface is to compare the two volatility surfaces graphi- | cally.We seefrom Figure 3.6 that the smile generated by the Heston model | is far too flat relative to the empirical implied volatility surface. For longer | expirations, however, the fit isn't bad. | 0.5 | 0.25 | 0.5 | Time to expiry | Logstrike k | 0.25 | 0.5 | 0.5 | Time to expiry | FIGURE 3.6Comparison of the empirical SPX implied volatility surface with the | Heston fit as of September 15, 2005. From the two views presented here, we can | see that the Heston fit is pretty good for longer expirations but really not close for | short expirations. The paler upper surface is the empirical SPX volatility surface | and the darker lower one the Heston fit. The Heston fit surface has been shifted | down by five v",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      59.2,
+      64.7,
+      359.6,
+      258.1
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "52 | THEVOLATILITYSURFACE | 0.5 | 0.4 | 0.3 | 0.2 | 0.1 | Strike | 1180 | 1200 | 1220 | 1240 | FIGURE 5.1 Graph of the September 16, 2005, expiration volatility smile as of the | close on September 15, 2005. SPX is trading at 1227.73. Triangles represent bids | and offers. The solid line is a nonlinear (SVI) fit to the data. The dashed line | represents the Heston skew with Sep05 SPX parameters. | very short timescale. Then returns should be roughly normally distributed | and the skew should be quite flat. | JUMP DIFFUSION | Derivation of the Valuation Equation | As in Wilmott (2000), we assume the stock price follows the SDE | dS =μS dt+ oSdZ+(J-1)S dq | (5.1) | where thePoisson process | with probability 1 -X(t) dt | with probability 入(t) dt | When dq = 1, the process jumps from S to JS. We assume that the Poisson | process dq and the Brownian motion dZ are independent. | As in the sto",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      354.8,
+      372.7,
+      536.6
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "70 | THEVOLATILITYSURFACE | and | (β-pnui±d) | In the limit y → 0, we have I(u, T) → 1 and by inspection, we retrieve | the SVJ model. Also, in the limit T → O, I(u, T)→ 1 and in that limit, | theSVJJcharacteristicfunctionisidentical totheSVJcharacteristicfunc- | tion. Alternatively, following our earlier heuristic argument, the short-dated | volatility skew is a function of the jump compensator only and this com- | pensator is identical in the SVJ and SVJJ cases. Intuitively, when the stock | price jumps, the volatility jumps but this has no effect in the T → O limit | because by assumption, an at-the-money option is always out-of-the-money | after the jump and its time value is zero no matter what the volatility is. | On the other hand,in the T → oo limit, the skew should increase | because the effective volatility of volatility increases due to (random) jumps | in volatility. | By sub",
+   "torch_tags": [
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      217.2,
+      145.9,
+      383.5,
+      253.5
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      225.2,
+      288.0,
+      319.7,
+      360.4
+     ],
+     "n_prims": 132,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      96.8,
+      357.4,
+      388.5,
+      478.2
+     ],
+     "n_prims": 4936,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "72 | THEVOLATILITYSURFACE | -0.5 | 0.25 | 0.5 | Time to expiry | Log-strike k | 0.25 | 0.5 | 0.5 | Time to expiry | 5 | FIGURE 5.9Comparison of the empirical SPX implied volatility surface with the | SVJ fit as of September 15,2005.From the two views presented here,we can see | that in contrast to the Heston case, the major features of the empirical surface are | replicated by the SVJ model. The paler upper surface is the empirical SPX volatility | surface and the darker lower one theSVJfit.TheSVJ fit surfacehas againbeen | shifted down by five volatility points for ease of visual comparison.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      139.5,
+      325.4,
+      307.1,
+      447.9
+     ],
+     "n_prims": 1267,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      75.0,
+      470.3,
+      275.9,
+      563.6
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ModelingDefaultRisk | 81 | For very low strikes K/S < 1, we have d2  0 and | N(d2) ≈ 1 | N'(d2)= | 1 | e-d2/2 | √2π | Then, for very low strikes, | oc(K, T,S) ≈ α2 + 2 入 α √T √2π e+d2/2 | Figure 6.3 shows a typical jump-to-ruin local variance surface. From | Chapter 3, we know that implied variance (volatility squared) is a gamma- | weighted average of local variances. It follows that implied volatility in | the jump-to-ruin model increases very fast as the strike decreases from | at-the-money and tends to the constant o for high strikes—exactly con- | sistent with Figure 6.1 and quite different from the stochastic volatility | case. | 0.6 | 0.3 | 0. | 0.5 | Expiration | -0.4 | 0 | Log-strike | 0.4 | FIGURE 6.3 Local variance plot with 入 = 0.05 and o = 0.2.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.4,
+      83.6,
+      338.4,
+      270.3
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ModelingDefaultRisk | 83 | Implied  Vol | 1.4 | 1.2 | 1 | 0.8 | 0.6 | 0.4 | 0.2 | Log strike | -1 | -0.5 | 0.5 | FIGURE 6.4The triangles represent bid and offer volatilities and the solid line is | the Merton model fit. | However, the Merton model produces a skew that is a little too steep fon | low strikes and as predicted generates no right wing (high strike structure) | at all and that's just not consistent with the data. As we are by now well | wing in the empirically observed volatility surface reflects uncertainty in the | future level of volatility; the flat right wing in the Merton model reflects its | deterministicvolatility assumption. | Finally, we might ask whether or not the fitted parameters are realistic. | The volatility estimate o = 39.46% is clearly realistic from inspection of | the implied volatilities. To see that the hazard rate estimate of X = 0.01934 | is also rea",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      119.0,
+      65.9,
+      387.4,
+      287.9
+     ],
+     "n_prims": 835,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "VolatilitySurfaceAsymptotics | 89 | k | k+△k | Localvariance | X | FIGURE 7.1 For short expirations, the most probable path is approximately a | straight line from spot on the valuation date to the strike at expiration. It follows | that os (k, T) ≈ [vloc(0, 0) + vloc(k, T)] /2 and the implied variance skew is roughly | one half of the local variance skew. | where x represents the“most probable”path from the stock price at time | zero to the strike price at expiration. | 口 | We conclude that for short times to expiration, the BS implied variance | skew is given by | a | pn | OBS(x,t)² | β(vo) | (7.3) | ax | 2 | Recall that in the Heston model, β(v) = 1 we see that equation (7.3) | is consistent with the short-dated volatility skew behavior that we derived | earlier in Chapter 7 for the Heston model. | THE MEDVEDEV-SCAILLET RESULT | It turns out that we can do much better than the heurist",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      57.8,
+      100.1,
+      388.2,
+      296.7
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "DynamicsoftheVolatilitySurface | 105 | SPX Index | 1500 | 1400 | 1300 | 1200 | 1100 | 1000 | 900 | 800 | 2001 | 2002 | 2003 | 2004 | 2005 | FIGURE 8.1  Illustration of a cliquet payoff. This hypothetical SPX cliquet resets | at-the-money every year on October 31. The thick solid lines represent nonzero | cliquet payoffs. The payoff of a 5-year European option struck at the October 31, | 2000, SPX level of 1429.40 would have been zero. | TheFrenchlike the sound of“cliquet”and seem prepared to | applythetermtoanyremotelyappropriateoptionstructure. | (1)Originallyaperiodicresetoptionwithmultiplepayoutsor | a ratchet option(fromvilbrequinacliquet—ratchet brace).Also | called Ratchet Option... | Since the word is originally French, here is an elegant definition | of the“Effet-cliquet’ from the French Web site http://lexique-financier. | actufinance.fr: | Mecanismequipermetdefigeruneperformanc",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      62.1,
+      82.5,
+      378.8,
+      287.5
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ExoticCliquets | 125 | STOXX50Index | 3500 | 3250 | 3000 | 2750 | 2500 | 2250 | 2000 | 12/03 Coupon | 12/04 Coupon | 12/05 Coupon | FIGURE 10.2 Historical performance of the“Mediobanca Bond Protection | 2002-2005\" locally capped and globally floored cliquet. The dashed vertical lines | represent reset dates, the solid lines coupon setting dates and the solid horizontal | lines represent fixings. | TABLE10.1Estimated“Mediobanca Bond | Protection2002-2005\"coupons. | Fixing Date | Coupon | 11/25/2003 | 3.91% | 11/25/2004 | 3.55% | 11/25/2005 | 4.14% | fact,the 3-year euro annual swap rate on the issue date (December 2,2002) | was 3.59%. It is pretty hard for an investor to make or lose much money in | a structure like this. | REVERSE CLIQUET | The “Mediobanca 2000-2005 Reverse Cliquet Telecommunicazioni” (ISIN | IT0001458600) has a basket of telecommunication stocks as underlying and",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      64.8,
+      83.5,
+      389.0,
+      297.6
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "128 | THEVOLATILITYSURFACE | Basketindex | 1.6 | 1.4 | 1.2 | 0.8 | 0.6 | 0.4 | 0.2 | 5/00 11/00 5/0111/01 5/02 11/025/0311/03 5/0411/045/05 | FIGURE10.4 Historical performance of the“Mediobanca 2000-2005 Reverse | Cliquet Telecommunicazioni' reverse cliquet. The vertical lines represent reset | dates, the solid horizontal lines represent fixings and the vertical grey bars represent | negative contributions to the cliquet payoff. | where r; is the average of the worst (most negative) monthly returns of | three global stock indices—SPX,EURO STOXX 50,and NIKKEI225 and | MaxCoupon = 10%. Specifically, | ri:= | inf | ri. | ti-1<tj<ti | Each cliquette has extreme dependence on the skew at the time the | strike is set so the whole structure is extremely dependent on forward skew. | The more negative the volatility skew, the greater the value of downside | puts reflecting in turn the greater exp",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      69.7,
+      313.3,
+      377.7,
+      516.9
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "130 | THEVOLATILITYSURFACE | Performance | The historical performance of the EURO STOXX 50 component of this | Napoleon bond is shown schematically in Figure 10.6. | Referring to Table 10.2, we see that the estimated bond coupons are | actually rather close to the risk-free rate, 3-year euro annual swap rate of | 3.26% as of the issue date (December 20, 2002).Although the Napoleon | structure appears to offer the investor the possibility of a very high coupon, | theinvestor would havetobeverylucky not tohave one largenegative | monthly return out of twelve during a given coupon period. On the other | hand, we shouldn't forget that principal is guaranteed; all of these complex | cliquet structures are basically conservative for the investor. | Investor Motivation | The reader might wonder what it is that motivates an investor to consider | one of these exotic cliquet structures. Cliquet d",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186
+  },
+  {
+   "p": 187
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191
+  },
+  {
+   "p": 192
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

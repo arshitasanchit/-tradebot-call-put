@@ -1,0 +1,1410 @@
+{
+ "stem": "kaeppel_option_traders_guide",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 288,
+  "fig_pages": 76,
+  "structures": 2,
+  "ocr_covered": 76
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Wiley Trading | THEOPTION | TRADER'S | GUIDETO | PROBABILITY | VOLATILITY | ANDTIMING | JAYKAEPPEL | AMARKETPLACEBOOK",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Introduction | 1325 | Date: | 2/16/01 | 883 | Profit/Loss: | -10 | Underlying: | 98.22 | Above: | 442 | 39% | Below: | 61% | % Move Required: | +4.2% | 0 | 442 | -883 | -1325 | 79.00 | 84.00 | 89.00 | 94.00 | 99.00 | 104.00 | 109.00 | Figure 1.1  Risk curves for IBM February 85 call option (from 79 to 109). | to depict the profit and loss characteristics of various trades. Let's | look at an example to help you understand what these graphs | show and why the information they contain is so important. | Figure 1.1 shows risk curves for a position that involves buy- | ing the IBM February 85 call option on January 5 at a price of | 13.25 ($1325). A range of prices for the stock is listed along the | bottom of the graph, with the current price of 94 in the middle. | The graph shows the profitability of this trade based on an un- | derlying stock price ranging. | from 79 to104.The actual expe",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Introduction | 3620 | 2715 | Date: | 2/16/01 | Profit/Loss: | 10 | 1810 | Underlying: | 98.33 | Above: | 39% | Below: | 61% | 905 | % Move Required: | +4.3% | 0 | -905 | -1811 | 54.00 | 67.31 | 80.69 | 94.00 | 107.31 | 120.69 | 134.00 | Figure 1.2 Risk curves for IBM February 85 call option (from 54 to 134). | in Fugure 1.1. The only difference is that the price range along | the bottom of the graph has been expanded from 15 points above | and below the current price of the stock to 40 points above and | below the current price of the stock. This range is expanded to il- | lustrate the profit potential available if IBM makes a substantial | move in price. | As you can see, if IBM were to rally 40 points by option ex- | piration, the buyer of this option could earn a profit of $3620 on | a $1325 investment. Although the probability of this happening | may be low, it represents a return of",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Introduction | 13 | 2092 | 558 | Date: | 5/07/01 | -976 | Profit/Loss: | -6 | Underlying: | 8098 | Above: | %6 | Below: | %16 |  % Move Required: | %661+ | -2511 | 4765 | 5432 | 6098 | 6765 | 7432 | 8098 | 8765 | Figure 1.3  Risk curve for Coffe call ratio spread at expiration. | option expiration. The expected dollar profit or loss is listed | down the left side of the graph, and a range of underlying prices | are listed across the bottom of the graph. | If the trade is held until option expiration, there is | · A 91% probability of profit. In other words, with Coffee trad- | ing at 6765 when the trade is entered, there is a 91% proba- | bility that Coffee will be trading below the break-even price | of 8098 at the time of option expiration. | ·Unlimited risk if Coffee is above 8098. However, when the | trade is entered, there is only a 9% probability of Coffee | rising from 6765 to 809",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "14 | The Option Trader's Guide | 2243 | 374 | Date: | 10/60/ | Profit/Loss: | -1729 | -1495 | Underlying: | 8608 | Above: | 1% | Below: | %66 | % Move Required: | +19.9% | -3365 | 4765 | 5432 | 6098 | 6765 | 7432 | 8098 | 8765 | Figure 1.4 Risk curves for Coffee call ratio spread leading up to expiration. | As you will see in Figure 1.4, to answer these questions | you have to look at what could happen to this trade before | expiration. | Call ratio spread: | · Long 1 June 700 call at 350. | · Short 2 June 750 calls at 230. | · 67 days to expiration. | · Initial credit = $413. | · As long as Coffee is below 8098 at option expiration, this | trade is profitable. | · A 91% probability of profit. | ·Profit potential of $2092. | · Complete downside protection. | Sounds great! But the risk curves in Figure 1.4 paint a much | more illuminating picture of the risks involved with this trade | th",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "16 | The Option Trader's Guide | · If Coffee rallies sharply before expiration, large unlimited | losses can occur! | · Maximum profit potential of $2092 occurs only if Coffee | closes exactly at 7500 at expiration! | Case 2: Synthetic Long Futures Position | The trade presented in Figure 1.5 appears to be close to a sure | thing. The strategy used in this example is referred to as a syn- | thetic long futures position. The trade is established by buying | an out-of-the-money call and simultaneously writing an out-of- | the-money put. The risk curve depicts the profit or loss for a | trader holding this position if the trade is held until option expi- | ration. The expected dollar profit or loss is listed down the left | side of the graph, and a range of underlying futures prices are | listed across the bottom of the graph. | If this trade is held until expiration, | · There is an 80% pr",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 34,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Introduction | 17 | · There is unlimited risk if the S&P 500 falls below 1170. | However, when this trade is entered there is only a 20% | probability of the S&P 500 declining from 1239 to 1170 or | lower by the time of option expiration. | · This trade has unlimited upside potential. | Unfortunately, just as in Case 1, looking at this trade only at | expiration fails to answer the most important question about | risk. Remember, the questions you need to answer are \"How | - o n anoqe op on ued iop aeum, pue io su uo peq | swer these questions, you must again look at what could happen | to this trade before expiration (see Figure 1.6). | Synthetic futures: long a call, short a put | ·Long 1 Apr 1320 call at 1730. | · Short 1 Apr 1175 put at 1830. | · As long as S&P is above 1170 at option expiration, this trade | is profitable. | · An 80% probability of profit. | · Unlimited profit potent",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "TheBasicsofOptions | 27 | Call Options | Table 2.1 and Figures 2.1 through 2.3 depict the risk curves at | expiration for 3 separate IBM call options: the deep-in-the- | money 80 call, the at-the-money 95 call, and the far-out-of- | the-money 115 call. | 2750 | 1986 | Date: | 2/16/01 | Profit/Loss: | -7 | Underlying: | 96.42 | 1222 | Above: | 45% | Below: | 55% | % Move Required: | -1.9% | 458 | 1 | -306 | -1070 | -1834 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 2.1 Risk curve for buying 1 February IBM 80 call for $1650. | 4426 | 3442 | Date: | 2/16/01 | Profit/Loss: | -7 | 2459 | Underlying: | 101.98 | Above: | 29% | Below: | 71% | 1475 | % Move Required: | +8.4% | 492 | 1 | 492 | -1476 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 2.2 Risk curve for buying 2 February IBM 95 calls for $1375.",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 45,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "28 | The Option Trader's Guide | 10075 | 8116 | Date: | 2/16/01 | Profit/Loss: | 6157 | 7 | Underlying: | 116.17 | Above: | 7% | 4198 | Below: | %6 | % Move Required: | +24.0% | 2239 | 280 | -1680 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 2.3Risk curve for buying 13 February IBM 115 calls for $1625. | Take a close look at the differences in the risk curves for the | deep-in-the-money February 80 call option and the far-out-of- | the-money February 115 call option. Many traders are lured into | buying the inexpensive out-of-the-money option because of its | low price (a trader can buy thirteen 115 calls for about the same | cost as one 80 call, which to some traders represents a deal they | just can't pass up). In fact, if IBM makes a big jump in price, the | buyer of the 115 calls stands to make almost four times as much | money on the same investment as the buy",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 46,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "TheBasicsofOptions | 29 | 12267 | Date: | 2/16/01 | Profit/Loss: | 25 | Underlying: | 77.54 | Above: | 6815 | %16 | Below: | 9% |  % Move Required: | -17.5% | 1363 | -4089 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 2.4Buy 9 February IBM 80 puts for $2138. | 7014 | Date: | 2/16/01 | Profit/Loss: | 14 | 3897 | Underlying: | 87.35 | Above: | 69% | Below: | 31% |  % Move Required: | 7.1% | 779 | - = | -2338 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 2.5Buy 3 February IBM 95 puts for $2288. | Take a close look at the differences in the risk curves for the | far-out-of-the-money February 80 put option and the deep-in- | the-money February 115 put option. Many traders are lured into | buying the inexpensive out-of-the-money option because of its | low price (a trader can buy nine 80 puts for the about the same | cost as one 115 put, which to som",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 47,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "30 | The Option Trader's Guide | 2888 | Date: | 2/16/01 | Profit/Loss: | 3 | Underlying: | 92.66 | Above: | 55% | 1123 | Below: | 45% | % Move Required: | -1.9% | -642 | -2407 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 2.6Buy 1 February IBM 115 put for $2138. | just can't pass up). In fact, if IBM stock declines dramatically, the | buyer of the 80 put stands to make more than four times as | much money on the same investment as the buyer of one 115 | put. However, the tradeoff here is that the stock must decline | -17.5% by option expiration for the 80 put to reach its break- | even point. The stock need only decline -1.9% or more by option | expiration for the 115 put to exceed its break-even point. | In sum, for the trader who truly expects IBM stock to fall | sharply in price, the 80 put offers the greater opportunity for | making lots of money, whereas the 11",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "32 | The Option Trader's Guide | order to compensate for this risk. This is discussed in more detail | in Chapters 4 through 6. | In-the-Money versus Out-of-the-Money Options | Which option a trader chooses to purchase has a significant im- | pact on the cost of entry, the profit potential, and the probability | of profit. Consider the following example. On January 5, a trader | with $3000 to invest expects IBM to rise before the February op- | tion expiration. She considers the following choices: | · Buy 3 February 90 calls at 9.88 for $2962. | · Buy 4 February 95 calls at 7.12 for $2850. | · Buy 6 February 100 calls at 4.88 for $2925. | What are the implications for each choice? The best way to | assess the relative advantages and disadvantages is to examine | the risk curves for each potential trade. | Figures 2.7 through 2.9 depict the risk curves for the three op- | tions closest to",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 50,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "The Basics of Options | 33 | 7152 | 5364 | Date: | 2/16/01 | Profit/Loss: | -26 | 3576 | Underlying: | 102.04 | Above: | 21% | Below: | 79% | 1788 | % Move Required: | +8.4% | 0 | -1788 | -3576 | 68.00 | 76.69 | 85.31 | 94.00 | 102.69 | 111.31 | 120.00 | Figure 2.8  Risk curve for buying 4 February 95 calls at 7.12. | 9078 | Date: | 2/16/01 | 5043 | Profit/Loss: | 19 | Underlying: | 104.93 | Above: | 13% | Below: | 87% | % Move Required: | +11.8% | 1009 | ！ | 1 | -3026 | 68.00 | 76.69 | 85.31 | 94.00 | 102.69 | 111.31 | 120.00 | Figure 2.9 Risk curve for buying 6 February 100 calls at 4.88. | Table 2.3 displays the break-even price for each trade, the | percentage move required to reach the break-even point, and the | probability of that price level being reached at the time of option | expiration. The obvious trend to note is that the further out-of- | the-money the strike price of the ",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "40 | The Option Trader's Guide | Table 3.1 Expected Returns at Different Price Levels | Buy 100 Shares | Buy Two 95 Call Options | Change in Stock Price | Cost: $9400 | Cost:$1425 | Stock up 20% | +$1880 (+20%) | +$2135 (+149%) | Stock up 10% | +$940 (+10%) | +$128 (+9%) | Stock unchanged | 0% | -$1425 (-100%) | Stock down 10% | -$940 (-10%) | -$1425 (-100%) | Stock down 20% | -$1880 (-20%) | -$1425 (-100%) | 2000 | Date: | 2/16/01 | Profit/Loss: | 3 | Underlying: | 94.09 | Above: | 47% | 667 | Below: | 53% | % Move Required: | +0.4% | -667 | ！ | -2000 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 107.31 | 114.00 | Figure 3.1 Risk curve for buying 100 shares of IBM stock at 94. | 2350 | Date: | 2/16/01 | Profit/Loss: | -6 | Underlying: | 102.28 | 1045 | Above: | 27% | Below: | 73% |  % Move Required: | +9.1% |  = | -261 | 1 | -1567 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 107.31 | 114.00 ",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Reasons toTrade Options | 43 | 2000 | Date: | 2/16/01 | Profit/Loss: | 3 | Underlying: | 94.09 | Above: | 47% | 667 | Below: | 53% | % Move Required: | +0.4% | -667 | -2000 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 107.31 | 114.00 | Figure 3.3 Risk curve for buying 100 shares of IBM stock at 94. | having received the option premium of $450. Nevertheless, if | the stock falls too far, both traders will face the prospect of a | large loss and may need to act in order to cut the loss. The bot- | tom line is that as a hedging strategy, covered call writing offers | only limited downside protection (see Figures 3.3 and 3.4). | 1292 | Date: | 2/16/01 | Profit/Loss: | 29 | Underlying: | 89.73 | Above: | %9 | Below: | 345 | 37% |  % Move Required: | -4.7% | -603 | -1550 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 107.31 | 114.00 | Figure 3.4  Risk curve for buying 100 shares of IBM stock at 94 a",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Reasons to Trade Options | 45 | Notice the stark contrast in returns for these two positions at | each price level. Whereas the long stock position makes money | if the stock rises and loses money if the stock falls, the option | position | ·Makes money if the stock remains relatively unchanged | · Incurs losses if the stock makes a significant move in either | direction (see Figures 3.5 and 3.6) | 2000 | Date: | 2/16/01 | Profit/Loss: | 3 | Underlying: | 94.09 | Above: | 47% | 667 | Below: | 53% | % Move Required: | +0.4% | -667 | -2000 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 107.31 | 114.00 | Figure 3.5 Risk curve for buying 100 shares of IBM stock at 94. | 4550 | 3290 | 2020 | 760 | Date: | 2/16/01 | -510 | Profit/Loss: | 4080 | Underlying: | 94.04 | Above: | 47% | -1770 | Below: | 53% | % Move Required: | +0.4% | -3040 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 117.31 | 114.00 | F",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 63
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.5,
+      204.5,
+      399.5,
+      358.5
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      46.5,
+      367.4,
+      394.5,
+      587.1
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Time Decay | 57 | Table 5.1 | Option Price and Percentage Change Week by Week | Date | Option Price | %LosttoTimeDecay | 8/18 | 8.44 | 8/25 | 7.94 | -5.9% | 9/1 | 7.38 | -7.1% | 9/8 | 6.82 | -7.6% | 9/15 | 6.19 | -9.2% | 9/22 | 5.50 | -11.1% | 9/29 | 4.75 | -13.6% | 10/6 | 3.88 | -18.4% | 10/13 | 2.75 | -29.0% | 10/20 | 0.00 | -100.0% | 120.0 | 100.0 | 100.0 | 80.0 | 60.0 | 40.0 | 29.0 | 20.0 | 11.1 | 13.6 | 18.4 | 5.9 | 7.1 | 7.6 | 9.2 | 0.0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Figure 5.1 Percentage of option price lost to time decay week by week. | Priceof October 120 Call Week-by-Week | (Assumes Stock Price of 120 and Volatility of 40) | 9.00 | 8.00 | 7.00 | 6.00 | 5.00 | 4.00 | 3.00 | 2.00 | 1.00 | 0.00 | 8/18/00 | 8/25/00 | 00/6 | 00/8/6 | 9/15/00 | 9/22/00 | 9/29/00 | 10/6/00 | 10/13/00 | 10/20/00 | Figure 5.2  Changes in option price week by week.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Time Decay | 59 | 1406 | Date: | 8/25/00 | 1015 | Profit/Loss: | -4 | Underlying: | 121.06 | Above: | 43% | 625 | Below: | 57% | % Move Required: | +1.0% | 234 | -156 | -547 | -938 | 100.00 | 106.69 | 113.31 | 120.00 | 126.69 | 133.31 | 140.00 | Figure 5.3 IBM October 120 call as of 8/25/00. | 1328 | 959 | Date: | 9/08/00 | Profit/Loss: | -4 | 590 | Underlying: | 122.88 | Above: | 40% | Below: | 60% | 221 | %MoveRequired: | +2.3% | -147 | -516 | -886 | 100.00 | 106.69 | 113.31 | 120.00 | 126.69 | 133.31 | 140.00 | Figure 5.4  IBM October 120 call as of 9/8/00. | means that for each week that passes, the probability of reaching | the break-even price declines slightly. | A key point to note (see Figure 5.8) is that if you buy an op- | tion, you will make more money if the underlying security's | price rises sooner rather than later. In this example, if IBM shot",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 77,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "60 | The OptionTrader's Guide | 1252 | 904 | Date: | 9/22/00 | Profit/Loss: | -3 | 556 | Underlying: | 124.76 | Above: | 38% | Below: | 62% | 209 | % Move Required: | +3.7% | -139 | -487 | -835 | 100.00 | 106.69 | 113.31 | 120.00 | 126.69 | 133.31 | 140.00 | Figure 5.5 IBM October 120 call as of 9/22/00. | 1188 | 825 | Date: | 10/06/00 | Profit/Loss: | 0 | Underlying: | 127.05 | 462 | Above: | 35% | Below: | 65% | % Move Required: | +5.7% | 99 | -264 | -627 | I | -990 | 100.00 | 106.69 | 113.31 | 120.00 | 126.69 | 133.31 | 140.00 | Figure 5.6IBM October 120 call as of 10/6/00. | up from 120 to 140 in one week, the buyer of this option would | expect to have a profit of $1406. Conversely, if the stock rises to | 140 by expiration on October 20, the profit would be only $1156. | Table 5.2 illustrates numerically the negative effect of time | decay. Assuming that as of each date, the price ",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 78,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "TimeDecay | 61 | 1156 | 803 | Date: | 10/20/00 | Profit/Loss: | 0 | Underlying: | 128.55 | 449 | Above: | 34% | Below: | 66% | %Move Required: | +7.1% | 96 | 257 | -610 | -964 | 100.00 | 106.69 | 113.31 | 120.00 | 126.69 | 133.31 | 140.00 | Figure 5.7IBM October 120 call as of 10/20/00. | 1406 | Date: | 10/20/00 | Profit/Loss: | 5 | 1015 | Underlying: | 128.47 | Above: | 34% | Below: | 66% | 625 | %MoveRequired: | +7.1% | 234 | 1 | -156 | -547 | -938 | 100.00 | 106.69 | 113.31 | 120.00 | 126.69 | 133.31 | 140.00 | Figure 5.8 IBM October 120 call (the effect of time decay). | 120, notice how time decay in the price of the option causes the | break-even price to move farther away. Thus, with each passing | week, the percentage move required for the stock to reach the | break-even price increases and the probability of reaching the price | declines.",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "64 | The Option Trader's Guide | deviation of theS&P500over thelast 20days to determine the | 20-day historical volatility. Some traders then plug this histori- | cal volatility value into an option model to calculate theoretical | prices for the options on that security. If historical volatility is | 30%, the implication is that the underlying security is likely to | rise or fall within a range of plus or minus 30% from the current | price within the following 12 months. | Figure 6.1A displays the 20-day historical volatility for IBM | from 1994 through 2000. Note that because the method is al- | ways looking at the last 20 days of data, the values can swing | widely from high to low. | To get a more useful picture it can be helpful to look at the | same data with a moving average and one or more standard de- | viation bands drawn above and below the moving average. A | moving average h",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 82,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Volatility | 65 | 79.88 | 73.08 | 66.28 | 59.48 | 52.68 | 45.88 | 39.08 | 32.28 | 25.48 | 18.68 | 11.88 | 940103 | 950302 | 960501 | 970702 | 980904 | 991109 | 10119 | Figure 6.1B  IBM 20-day historical (or statistical) volatility with average. | Implied Volatility Explained | Although historical volatility can be of some value, the more im- | portant type of volatility for option trading is implied volatility. | The primary difference between historical and implied volatility | is that historical volatility is based on the past price movements | of the underlying security, whereas implied volatility is based on | the current market prices for the options for that underlying se- | curity. Historical volatility looks backward at what has already | happened, but implied volatility reflects the marketplace's cur- | rent expectations for future volatility. | The implied volatility value for ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "70 | The Option Trader's Guide | highest to lowest. This sorted list is then cut into 10 equal in- | crements, or deciles. If the current implied volatility is in the | lowest decile, relative volatility rank is 1, indicating that the op- | tions on this security are cheap. If the current implied volatility | is in the highest decile, relative volatility rank is 10, indicating | that the options on this security are expensive. To put it another | way: | · If 90% or more of the daily readings in the last two years were | greater than the current day's reading, the current relative | volatility rank would be 1. | · If 90% or more of the daily readings in the last two years | were less than the current day's reading, the current relative | volatility rank would be 10. | This technique allows traders to make an objective determina- | tion as to whether implied option volatility is currently ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 88,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Volatility | 71 | ity ranged from a high of almost 55 to a low just under 30. The | current reading of approximately 50 is clearly at the high end of | all readings during the period. As a result, on January 5, IBM op- | tions would be assigned a relative volatility rank of 10. As we | will soon discuss, the knowledge that option premium is high | should have an effect on traders' decisions about which trading | strategies to consider, as well as the specific trades they enter. | Note that as of the last date on the graphs in Figures 6.2 and | 6.3, the raw levels of implied option volatility for IBM and Mer- | rill Lynch are very close. IBM volatility is about 50 and Merrill | Lynch volatility is about 45. Yet clearly, based on the historic | range of implied volatility for each stock, volatility is high for | IBM options and low for Merrill Lynch options. | Making this critical determin",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "74 | The Option Trader's Guide | 19.8 | 16.5 | 13.2 | 9.9 | 6.6 | 3.3 | 0.0 | 85 | 90 | 95 | 105 | -3.3 | -6.6 | Figure 6.5Volatility skew for IBM options. | example of how this information can be used, a trader might | consider buying an at-the-money put option (the 95 strike) and | simultaneously writing an out-of-the-money put option (the 85 | strike, for example), which is trading at a higher volatility. | Why Does Volatility Matter? | Rather than just stating that high volatility has negative impli- | cations for option buyers, let's look at an example. | As you saw in Table 6.1, implied volatility for IBM options has | ranged from 30 to 55. What implications does this information | have for a trader considering buying a particular call option? Con- | sider the following scenario: On January 8, with IBM trading at a | price of 94, a trader wants to purchase the April 90 call option.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "76 | The Option Trader's Guide | 1511 | 1091 | Date: | 4/20/01 | Profit/Loss: | 5 | 671 | Underlying: | 98.84 | Above: | 41% | Below: | 59% | 252 | %Move Required: | +4.7% | -168 | -588 | -1008 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 107.31 | 114.00 | Figure 6.6Profit/loss curve for April 90 call bought at 8.80. | 1127 | Date: | 4/20/01 | Profit/Loss: | 4 | Underlying: | 103.58 | Above: | 32% | Below: | 68% | 300 | %MoveRequired: | +9.9% | -526 | -1353 | 74.00 | 80.69 | 87.31 | 94.00 | 100.69 | 107.31 | 114.00 | Figure 6.7Profit/loss curve for April 90 call bought at 13.44. | Based on IBM's historic volatility at the time, there is an esti- | mated 41% probability of this occurring. | Conversely, if the trader had paid 13.44 for the option, the | break-even price would be 103.58, thus requiring a 9.9% rise in | the stock by the time of option expiration. Based on IBM's his- | toric vo",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Probability | 83 | 3000 | 2000 | 1000 | 0 | -1000 | Date: | 4/20/01 | Profit/Loss: | -1 | Underlying: | 94.07 | -2000 | Above: | 49% | Below: | 51% |  % Move Required: | +0.6% | -3000 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 7.1  Risk curve for buying long 100 shares of IBM at 94. | 2403 | 1802 | Date: | 2/16/01 | Profit/Loss: | 6- | 1202 | Underlying: | 99.85 | Above: | 35% | 601 | Below: | 65% |  % Move Required: | +5.8% | 0 | -601 | -1202 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 7.2Risk curve for buying 1 February 90 call at 9.88. | Buying100Shares of Stock at 94 | To purchase these shares traders must put up $9400 ($94 x 100 | shares). One advantage of this position is that the traders actually | own a piece of the company. They can hold the stock for as short | Or as long a time as they want. If they believe that the company",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 101,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "84 | The Option Trader's Guide | 1605 | -268 | -2140 | Date: | 2/16/01 | Profit/Loss: | -11 | -4012 | Underlying: | 73.71 | Above: | 95% | Below: | 5% | -5885 | %MoveRequired: | 21.4% | -7758 | -9630 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 7.3 Risk curve for writing 10 February 75 puts at 1.375. | has brilliant long-term prospects, they can simply hold the stock | and wait to enjoy the hoped-for benefits. Compared to the other | choices in this example, the biggest advantage of this position is | that traders are guaranteed point-for-point movement if the stock | price goes up. The primary disadvantage of this position is the risk | of suffering a point-for-point loss if the stock declines in price. | Buying 1 February 90 Call Option at 9.88 | To purchase one February 90 call option traders must invest only | $988, compared to the stock buyers, who must invest",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Probability | 87 | 3000 | 2000 | 1000 | 0 | -1000 | Date: | 4/20/01 | Profit/Loss: | -1 | Underlying: | 94.07 | -2000 | Above: | 49% | Below: | 51% | %MoveRequired: | +0.6% | -3000 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 7.1 | Risk curve for long buying 100 shares of IBM at 94. | 2403 | 1802 | Date: | 2/16/01 | Profit/Loss: | -9 | 1202 | Underlying: | 99.85 | Above: | 35% | Below: | 601 | 65% | %MoveRequired: | +5.8% | 0 | -601 | -1202 | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 7.2F | Risk curve for buying 1 February 90 call at 9.88. | Tables 7.1 and 7.2 depict the various entry considerations | and expected returns over a range of stock prices for these three | positions. If you were to ask 100 traders which of these three op- | portunities qualifies as the best trade, you would get a number of | traders in each camp. The problem in t",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 105,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "88 | The Option Trader's Guide | 1605 | ！ | 1 | = = | ！ | -268 | I | -2140 | Date: | 2/16/01 | Profit/Loss: | -11 | -4012 | Underlying: | 73.71 | Above: | 95% | Below: | 5% | -5885 | % Move Required: | 21.4% | -7758 | = =  | = =  | -9630 | ！ | 64.00 | 74.00 | 84.00 | 94.00 | 104.00 | 114.00 | 124.00 | Figure 7.3 Risk curve for writing 10 February 75 puts at 1.37. | Table 7.1 | Break-Even Analysis (Current Stock Price = 94) | Probability of | Initial | Stock Break-Even | Percentage Move | Reaching | Trade Entered | Cost | Price | Required | Break-Even | Buy 100 shares | $9400 | 94 | 0% | 50% | at $94 | Buy 1 February 90 | $988 | 98.88 | +5.8% | 35% | call at 9.88 | Write10February | $9400* | 73.62 | Anything better | 95% | 75 puts at 1.375 | than a decline of | -21.4% or more | *Required margin may vary as stock price changes. | Table 7.2 | Expected Returns Depending on Stock Price Moveme",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "92 | The Option Trader's Guide | 2.February55/45straddle | Buy 7 February 55 calls at 2.31 | Buy 7 February 45 puts at 2.62 | The risk curves for these two trades are shown in Figures 7.4 and | 7.5. The key question for a trader is \"Which trade should I | make?\" There are several factors to assess before an informed de- | 7661 | 5746 | 3831 | 1915 | -1915 | -3831 | 29.13 | 35.81 | 42.44 | 49.13 | 55.81 | 62.44 | 69.13 | Figure 7.5  Risk curves for Microsoft 55 call/45 put straddle. | 4850 | 1886 | -1078 | -4042 | 29.13 | 35.81 | 42.44 | 49.13 | 55.81 | 62.44 | 69.13 | Figure 7.4  Risk curves for Microsoft 50 call/50 put straddle.",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "102 | The Option Trader's Guide | 83132 | 81332 | 79532 | 77732 | 75932 | Calls were purchased. | 74132 | Callsweresold. | 72332 | 330 | 424 | 516 | 609 | 705 | 727 | 821 | Buy calls | Buy puts | Dr | Exit trade | ▼ | Figure 8.1  Example of short-term trading signals on the S&P 100 (OEX). | an oversold reading (if holding puts) from another momentum | oscillator. | The Underlying Is Expected to Move in a Particular | Direction but Not in a Specific Time Frame | Traders often decide that they expect a security to rise or fall, but | they have no specific time frame in mind. Here, too, options can | be used to maximize profitability, but other concerns specific to | option trading must be taken into consideration. | Figure 8.2 depicts trading signals for Intel from a trend- | following system. The system generates a buy-calls or buy-puts | signal and holds that position indefinitely, depen",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 120,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Market Timing | 103 | 7577 | 6811 | 6045 | 5279 | 4513 | 3747 | 2981 | 612 | 718 | 822 | 929 | 1106 | 1212 | 10119 | 厂 | Buycalls | Buyputs | Profit-takingopportunity | Exit trade | Figure 8.2  Trend-folowing trading signals on Intel. | decay their trades are exposed to. A trader trading without a | specific time frame, who routinely buys expensive (i.e., high- | volatility) options, will invariably lose money in the long run | because time decay or declines in volatility, or both, will even- | tually eat away too much of the profit potential. | The Underlying Is Expected to Move Significantly but | the Direction Is Unknown | One opportunity that is unique to option trading is the ability to | enter a position that will create a profit whether the price of the | underlying security rises or falls. The most common approach is | to buy a straddle (see Chapter 15), which involves buying a c",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 121,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "104 | The Option Trader's Guide | on. If you can identify a security that has been consolidating for | a long time, you may surmise that it is likely to begin a new | trend soon. If the only vehicle you have at your disposal is buy- | choose the direction you expect the anticipated trend to go. If | you choose the right direction, you stand to make money; if you | choose the wrong direction, you stand to lose money. In essence, | you have a 50:50 chance of being right. Alternatively, instead of | picking a direction, you can buy a call and a put simultaneously | and wait for the underlying security to show a trend. | Figure 8.3 shows a proprietary oscillator that attempts to dis- | cern when a security is likely to trend, without giving any indi- | cation as to the direction of that trend.Whenever this oscillator | exceeds 90 on the upside or 10 on the downside, it is suggesting | that a",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "106 | The OptionTrader's Guide | 1172 | Overbought stock. | ADXDMI<50. | 1060 | 948 | 836 | 724 | 612 | 500 | 613 | 713 | 811 | 913 | 1016 | 1115 | 1218 | Figure 8.4  Covered call-writing opportunities for Conseco. | Summary | Market timing is essentially a quest for the holy grail. Some- | times a trader's timing is good, and sometimes it is not. Accurate | timing when entering and exiting option trades can greatly in- | crease your trading profits, and poor timing can generate large | losses over time. The purpose of this chapter is not to reveal any | mystical secrets of market timing but to start option traders | thinking in terms of time frame and situation. Entirely different | timing methods may be appropriate for a trader who is attempt- | ing to take advantage of a short-term move than for one who is | trying to capture a long-term trend.",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "124 | The Option Trader's Guide | or futures contract may move in the wrong direction—and it is | an attractive feature. Nevertheless, several sobering realities | must also be considered. First, if you buy an option, you do have | unlimited profit potential if the underlying security makes a big | move. However, in most cases, within a certain range of prices | above and below the current underlying price, you likely have | greater downside risk than you do upside potential. This is be- | cause you are paying time premium on top of intrinsic value to | buy a given option. Consider the following example. | On January 5, with IBM trading at 94, you buy one IBM Feb- | ruary 95 call for 7.12 ($712.50). As illustrated in Figure 10.1, if | the stock rises 6 points in two weeks, this trade will show an | open profit of approximately $183. If, however, the stock falls 6 | points in two weeks, t",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "134 | The Option Trader's Guide | Table 11.1. Each trading strategy chapter contains a discussion of | the strategy's primary purpose and the key factors involved in | making the strategy work on a regular basis. Each chapter also | includes an example trade. For each example trade you will find | one or more of the following features: | · Graph of underlying price action. A bar chart depicting the | type of market action to look for when considering a given | strategy is included to help you visualize the type of situa- | tion in which a given strategy should be used (Figure 11.1). | · Graph of option volatility. A graph of the implied option | volatility for the highlighted security is included to help you | visualize whether volatility should be high or low for you to | consider using a given trading strategy (Figure 11.2). | · Option price grid. A grid of option prices for the underl",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 152,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Overview of Trading Strategy Guides | 135 | 24-Month Relative Volatility Rank = 3 | 87.00 | 82.40 | 77.80 | 73.20 | 68.60 | 64.00 | 59.40 | 54.80 | 50.20 | 45.60 | 41.00 | 990303 | 990621 | 991008 | 126 | 516 | 06 | 1222 | Figure 11.2 | Toys “R\" Us Implied Volatility. | Table 11.2 | America Online Option Price Grid | Puts | FEB | MAR | APR | JUL | 25 | 54 | 89 | 180 | Delta | -16 | -22 | -25 | -27 | Bid | 1.15 | 1.95 | 2.75 | 4.10. | 47.5 | Asked | 1.30 | 2.15 | 3.00 | 4.40 | Imp. V. | 67.75 | 59.21 | 57.34 | 53.09 | Delta | -27 | -30 | -32 | -32 | Bid | 1.65 | 2.50 | 3.30 | 4.90 | 50 | Asked | 1.80 | 2.75 | 3.60 | 5.20 | Imp. V. | 62.02 | 55.65 | 53.06 | 51.00 | Delta | -52 | -48 | -46 | -42 | Bid | 3.60 | 4.70 | 5.60 | 7.00 | 55 | Asked | 3.90 | 5.00 | 5.90 | 7.30 | Imp. V. | 57.15 | 53.68 | 51.70 | 48.24 | Delta | -74 | -65 | -59 | -52 | Bid | 6.90 | 7.80 | 8.50 | 9.90 | 60 | Asked | ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 153,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "136 | The Option Trader's Guide | 3337 | Date: | 4/20/01 | Profit/Loss: | 5 | Underlying: | 34.24 | Above: | 74% | Below: | 26% | 1112 | % Move Required: | -12.0% | -1112 | -3337 | 28.87 | 32.19 | 32.50 | 38.88 | 42.19 | 45.50 | 48.88 | Figure 11.3  Reader's Digest buy straddle risk curves. | to make money. It also helps you visualize the worst-case | scenario for the trade in question (Figure 11.3). | · Position-management considerations. Getting into a trade is | often the easy part. It can be more difficult to decide under | what circumstances you should exit the trade. Each strategy | chapter contains a discussion of the most important position- |  management considerations for the selected trading strategy | in general, and the example trade specifically. | As discussed in each strategy chapter, the key elements in- | volved in using any strategy successfully are | · When to conside",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "142 | The Option Trader's Guide | Buying naked options when volatility is low gives you | greater upside potential, as well as the opportunity to profit | should option volatility increase in the near future because | higher implied volatility translates into higher option prices. If | volatility is high, you must take steps to minimize the amount | of time premium you pay. | One use of options is to pick tops and bottoms while limiting | your risk to a predetermined amount. Because of the limited-risk | aspect of buying options, you can make a bet on a market top or | bottom and simultaneously limit your risk to the amount you | pay for the option if your timing turns out to be wrong. | Near the far right of the graph in Figure 12.1 is a solid down | arrow on February 6, which indicates that a mechanical trading | system has generated a signal to buy puts on JDs Uniphase (sym- | bol: JD",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 160,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy aNaked Option | 143 | 24-MonthRelativeVolatility Rank=6 | 113.00 | 106.70 | 100.40 | 94.10 | 87.80 | 81.50 | 75.20 | 68.90 | 62.60 | 56.30 | 50.00 | 990706 | 991008 | 114 | 420 | 726 | 1101 | 10206 | Figure 12.2  JDS Uniphase implied volatility (not exorbitantly high, but not low). | However, the time premium in the longer-dated options could | collapse if volatility levels fall. With the relative volatility rank | at 6, there is definitely room for volatility to fall. A sharp decline | in volatility would cause the June and September options to lose | a great deal of time premium. This combination of factors | suggests that buying an in-the-money March option and selling | it ahead of the last two weeks before option expiration is the | best play. This limits the amount of time premium paid up front | and thus limits the amount by which time decay can hurt this | position. | With cu",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy aNaked Option | 145 | Many traders are reluctant to buy high-priced, deep-in-the- | money options (this is not surprising because deep-in-the-money | options cost more and offer less leverage). However, even if | volatility falls sharply, only a small part of this option price will | be affected because this option has only 1.69 points of time pre- | mium built into its price to begin with. Because volatility has | room to fall, buying this particular option allows us to insulate | ourselves from the potentially negative effect of a decline in | volatility. In other words, no matter how far volatility levels | might fall, this option can lose no more than 1.69 points as a re- | sult of that decline. | Figure 12.3 depicts risk curves for four dates leading up to | March 2, which is two weeks before March option expiration. | With JDs Uniphase trading at a price of 51.81, we purchased ",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy a Naked Option | 149 | 10880 | 9476 | 8072 | 6668 | 5264 | 3860 | 2456 | 1106 | 1122 | 1213 | 10103 | 10123 | 10212 | Figure 12.4 JDsU Price Falls, Generating a Profit for March 65 Puts. | After a brief one-day rally four days later, the stock then | plummeted to 26.40 by March 2, allowing us to sell the second | March 65 put at a price of 38.25, for a profit of $2338. In sum, | this trade garnered a profit of $3088 on an initial investment of | $2975, or a return of 104% (Table 12.2). Before you get stars in | your eyes, you should realize that only a small percentage of | trades work out as well as this one did. The purpose here is not | to say, \"Wow, look at this great trade!\" but to illustrate the crit- | ical steps involved in trade selection and planning. | It should be noted that the return on this trade could have | been much higher if we had bought lower-priced out-of-the-mo",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy aBackspread | 153 | have little dollar risk for a lengthy period, even if the underlying | fails to make a substantial move in either direction. | Whatever the situation, it often pays to use longer-dated op- | tions when trading a backspread. This gives you more time for a | move to play out. Additionally, longer-dated options react more | to changes in volatility. Thus, if you enter a backspread when | volatility is very low, you have the potential to achieve windfall | profits if volatility subsequently rises. | As with all option strategies, there is no free lunch. If the un- | derlying security remains relatively unchanged or implied | volatility declines sharply, this trade can generate losses. | The majority of the risk associated with a backspread oc- | curs if this trade is held until expiration. | That is why it is recommended that backspreads not be held | until expiration",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy a Backspread | 155 | plied volatility than the option you buy. This gives you your | greatest potential edge. At a minimum, you should look for an | opportunity to write an option trading at a higher implied vola- | tility than the option you plan to buy. The preceding example | meets this minimum criteria (the 12.5 call is trading at an im- | plied volatility of 51.88, and the 17.5 call is trading at an implied | volatility of 47.83). | In sum, the backspread strategy can give a trader | · The courage to pick a top or bottom in the face of a strongly | trending market | · The time to allow a market-timing call to work out without | buying a naked call or put option | · The potential to profit from a significant increase in volatility | The trade shown in Figure 13.2 is entered on December 22 | using June options. We will hold this trade for up to three months | and hope for a large ",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 173,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "156 | The OptionTrader's Guide | back within the 40 to 50 range and stay there for an extended pe- | riod. Nevertheless, there is clearly room for volatility to rise if the | stock starts to move. As we will illustrate, a rise in volatility can | have an extremely beneficial effect on a backspread. | The graph in Figure 13.3 shows risk curves for three dates |   ,        | ing at 15.69, we purchased 11 June 17.5 call options each at a | price of 1.62 and simultaneously wrote 5 June 12.5 call options | at a price of 4.00. | This trade nets an initial credit of $212, which represents the | maximum profit potential if we were to hold this trade until | June expiration and Toys \"R\" Us was trading below 12.5. If Toys | \"R\" Us rallies sharply, we have unlimited profit potential by | virtue of being long more call options than we are short. In con- | trast, if Toys \"R\" Us resumes its recent dow",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "158 | The Option Trader's Guide | 2604 | Date: | 3/16/01 | Profit/Loss: | -2 | Underlying: | 17.16 | 1447 | Above: | 35% | Below: | 65% | % Move Required: | +9.1% | 289 | -868 | 5.68 | 9.00 | 12.31 | 15.69 | 19.00 | 22.31 | 25.69 | Figure 13.4 Toys “R\" Us buy 3 March 15 calls at 2.06. | curves for a trader buying 3 March 15 calls at 2.06. At any price | below 17.06 this trade will show a loss and at any price below 15 | it will lose 100%. Conversely, the backspread shown in Figure | 13.5 will lose less money as the stock falls and could eventually | earn a profit if the stock falls far enough. | 3070 | Date: | 3/16/01 | Profit/Loss: | -4 | Underlying: | 19.38 | 1876 | Above: | 1% | Below: | %66 | % Move Required: | +24.7% | 682 | -512 | 5.68 | 9.00 | 12.31 | 15.69 | 19.00 | 22.31 | 25.69 | Figure 13.5 Toys “R\" Us backspread risk curves.",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 176,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy aBackspread | 159 | Volatility and Backspreads | The advantage to entering a backspread when volatility is low is | that you can gain additional profit if volatility rises after you | enter the trade. This trade was entered on December 22. Figure | 13.6 shows the expected return as of March 16 if volatility is un- | changed from its level when the trade was entered. Figure 13.7 | depicts the expected returns based on three volatility levels as of | March 16. The lowest curve represents expected return if volatil- | ity falls to 40, the middle curve represents a volatility of 60, and | the uppermost curve represents volatility rising to 80 three | months from now. To fully appreciate the impact of volatility, | let's assume that the stock is trading at 19 on March 16. At a | volatility of 40, the trade would show a loss of $490. At a volatil- | ity of 60 the trade would show a profit ",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 177,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "160 | The Option Trader's Guide | 3409 | Date: | 3/16/01 | Profit/Loss: | 1917 | Underlying: | 22.34 | Above: | 5% | 1894 | Below: | 95% | % Move Required: | +42.9% | 379 | 1137 | 5.68 | 9.00 | 12.31 | 15.69 | 19.00 | 22.31 | 25.69 | Figure 13.7  Toys “R\" Us backspread (3 months later if volatility is at 80, 60, or 40). | Managing a backspread position can be extremely subjective. | First, you have unlimited profit potential on one side and a de- | fined profit potential on the other side. Also, you must be con- | cerned about time decay, particularly, the longer the trade goes | on with the underlying drifting in a narrow range. The other con- | cernistheprospectofg | getting assigned on the option you write. | If the underlying moves | far enough in the expected direction, the | option you wrote will eventually trade deep in the money. As | the amount of time premium narrows, the likel",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 178,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy aBackspread | 161 | 3004 | Date: | 6/15/01 | Profit/Loss: | -2268 | Underlying: | 17.51 | Above: | 37% | 1168 | Below: | %9 | % Move Required: | +11.7% | -668 | -2504 | 5.68 | 9.00 | 12.31 | 15.69 | 19.00 | 22.31 | 25.69 | Figure 13.8 Toys “R\" Us as of 2/15, 4/15, and 6/15 (expiration). | Our first step is simply to decide that we will not hold this | trade until expiration. This relieves any worry about experienc- | ing the maximum potential loss. The good news regarding this | trade is that unless volatility plunges to new lows, there is al- | most no way to lose a lot of money for at least the next three | months because volatility is already low and there is a great deal | of time left until expiration. We will hold this trade for a maxi- | mum of three months. | Looking at the historical volatility for Toys \"R\" Us, we cal- | culate that a two-standard-deviation move for Toys \"R\"",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy a Backspread | 163 | 2668 | 2465 | 2262 | 2059 | 1856 | 1653 | 1450 | 106 | 926 | 1018 | 1110 | 1206 | 1229 | 10129 | Figure 13.9 Toys “R\" Us rallies to upper price target. | simply buying a naked call. We also recognized that the worst |   ou     , so  oo o  | limit our dollar risk under such circumstances, we bought op- | tions with six months left until expiration and planned to exit | them after only three months. | The purpose of this example is not to show you how easy it | is to make money trading options. The purpose is to emphasize | the benefits of intelligent position management. Too many | traders put on a trade like this and simply wait to see what hap- | pens. This is usually a mistake. It will be very beneficial to your | long-term results if you always have a plan when you enter any | trade. This includes setting criteria for deciding when to take a | loss. It is no f",
+   "torch_tags": [
+    "loss_kam",
+    "protect"
+   ]
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy a Calendar Spread | 169 | 24-Month Relative Volatility Rank=1 | 90.00 | 85.30 | 80.60 | 75.90 | 71.20 | 66.50 | 61.80 | 57.10 | 52.40 | 47.70 | 43.00 | 990412 | 990728 | 991112 | 301 | 619 | 1004 | 10122 | Figure 14.1  America Online implied volatility. | · There are only 25 days left until the February option expires. | This means that the effect of time decay will begin to work | in our favor quickly, which is ideal when writing options. | · The deltas for these options (-32 and -27) are outside the pre- | ferred -35 to -65 range, but the options are within one strike | price of the underlying price, so this trade still qualifies as a | neutral trade. | One other favorable factor to look for when considering a | calendar spread is an underlying security in a trading range. For | an example of a trading range market, look at the graph of AOL | in Figure 14.2. In this graph you can s",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 187,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "170 | The OptionTrader's Guide | 6226 | 5716 | 5206 | 4696 | 4186 | 3676 | 3166 | 927 | 1013 | 1102 | 1121 | 1211 | 10102 | 10122 | Figure 14.2 America Online in a trading range. | of any meaningful size. Nevertheless, although support and | resistance levels are important, the difference between the | volatility of the option you buy and the option you write re- | mains the key element in selecting calendar spreads to trade. A | trading range is simply another favorable factor to look for. | As shown in Figure 14.3, using this strategy establishes a po- | sition that will generate a profit only if the underlying security | stays within a particular range of prices. If the underlying secu- | 2230 | Date: | 2/16/01 | Profit/Loss: | 7 | Underlying: | 45.4 | Above: | 85% | 743 | Below: | 15% | %MoveRequired: | -16.1% | -743 | -2230 | 36.84 | 42.50 | 48.19 | 53.81 | 59.50 | 65.19 | 70.81 | F",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "174 | The Option Trader's Guide | 5710 | 5286 | 4862 | 4438 | 4014 | 3890 | 3166 | 1113 | 1130 | 1220 | 10110 | 10130 | 10220 | 10309 | Figure 14.4 America Online stays in profitable range. | As you can see in Figure 14.4, AOL stock rallied for a couple | of days after this trade was entered and then fell back below 50. | Fortunately, it did not fall far enough to cause our short option | to trade deep in the money, so we were able to let the trade ride. | At the close of the day before February expiration, the April put | could be sold at a price of 4.00, generating a profit of $400 on a | 10-lot. The February 50 put could be bought back at a price of | 0.75, generating a profit of $900 on a 10-lot. As a result, this | trade netted a profit of $1300 (Table 14.2). | Trade Result | Table 14.2 | 2AOLCalendarSpreadResult | Long/Short | Quantity | Type | Price In | Last Price | $+/- | Long |",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 192,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "BuyaCalendarSpread | 175 | A Decline in Volatility Is Deadly to Calendar Spreads | To understand why low volatility is one of the suggested guide- | lines in selecting calendar spreads, you must understand the im- | pact that changes in volatility can have on this type of spread. In | a calendar spread you are long an option that has more time left | until expiration than the option you are short. As discussed in | Chapter 6, the more time left until expiration, the more sensitive | an option will be to changes in volatility. As a result, if volatility | rises after you enter a calendar spread, you stand to gain a wind- | fall profit because that increase in volatility will serve to inflate | the price of the option you are long far more than it will the price | of the option you have written. Conversely, if volatility falls dra- | matically after you enter a calendar spread, you stand t",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "182 | The Option Trader's Guide | enough to generate a profit on a long straddle. Be aware that just | because implied volatility happens to be low does not necessar- | ily mean that it will increase significantly any time soon, nor | that it cannot go even lower. | The goal in option trading is to put the odds as far in your | favor as possible each time you enter a trade. Paying a lot | of time premium on both a call option and a put option is | not consistent with this goal and should generally be | avoided. | Ideally, you should buy a straddle when the relative volatil- | ity rank for the underlying security is 1, 2, or 3 (on a scale of 1 to | 10). As you can see in the graph in Figure 15.1, the relative | volatility rank for Reader's Digest is 1. This objective measure | indicates that the options for this stock are currently cheap. | Additionally, there is no reason to ever buy a s",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 200,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy a Straddle | 183 | 4186 | 4029 | 3872 | 3715 | 3558 | 3401 | 3244 | 703 | 802 | 831 | 1003 | 1102 | 1204 | 10105 | Figure 15.2  Reader's Digest daily price in a trading range. | stock has been trading in a fairly narrow 3-point range for three | months. A further inspection of this bar chart reveals that | Reader's Digest has a history of trading in a narrow range and | then breaking out. Since Reader's Digest has already spent a con- | siderable amount of time chopping back and forth within a trad- | ing range, it is not unreasonable to expect a meaningful breakout | at some point soon. | This combination of factors—low option volatility and an | extended trading range—suggest that the time may be right to | buy a straddle on Reader's Digest. | With Reader's Digest trading at a price of 38.88, we purchase | 6 April 40 calls at a price of 2.50 and 6 April 40 puts at a price of | 3.12",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 201,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "184 | The Option Trader's Guide | 3337 | Date: | 4/20/01 | Profit/Loss: | 5 | Underlying: | 34.24 | Above: | 74% | 1112 | Below: | 26% | %MoveRequired: | 12.0% | -1112 | 3337 | 28.87 | 32.19 | 35.50 | 38.88 | 42.19 | 45.50 | 48.88 | Figure 15.3  Reader's Digest Buy-Straddle Risk Curves. | price movement in one direction, either up or down, our loss be- | comes bigger and our break-even prices move out further as time | goes by. | To give ourselves as much chance as possible of a profit on | thistrade, | ·We bought options with 106 days (more than three full | months) left until expiration. Giving the underlying security | time to move is crucial to trading long straddles profitably. | · We made the trade delta neutral (our net delta is -6). This | gives us an equal chance of making money whether the stock | goes up or down. | If we were to hold this position until option expiration, our ",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Buy aStraddle | 189 | 4050 | 3875 | 3700 | 3525 | 3350 | 3175 | 3000 | 825 | 926 | 1025 | 1127 | 1228 | 10130 | 10302 | Figure 15.4  Reader's Digest daily prices. | make it up as they go along, taking an early profit one time, | missing a huge move, and then vowing to ride the next trade | only to see a quick profit vanish completely. | One of the biggest dangers involved in managing a long strad- | dle position is overstaying your welcome. Often, profits are | available for only a very short time. Many traders have a ten- | dency to hold on, hoping for a huge price move, only to see their | profits disappear when the market goes back into the original | trading range. | What is important to note in this example is how setting ob- | jective exit criteria when you enter the trade allowed us to take | a profit of $1050 dollars while risking $1700. | Trade Result | Stock close on January 26",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "194 | The Option Trader's Guide | 13490 | 12576 | 11662 | 10748 | 9834 | 8920 | 8006 | 804 | 828 | 920 | 1016 | 1108 | 1201 | 1228 | Figure 16.1 IBM - A support level forms at 80.06. | 24-Month Relative Volatility Rank = 10 | 54.98 | 52.48 | 49.98 | 47.48 | 44.98 | 42.48 | 39.98 | 37.48 | 34.98 | 32.48 | 29.98 | 981229 | 990428 | 990827 | 991229 | 428 | 829 | 1228 | Figure 16.2IBM Relative Volatility Rank is 10. | · In Figure 16.2 the relative volatility rank for IBM options is | 10, the highest decile. This is an objective measure indicating | that the options for this stock are currently expensive and | that this may be a good time to write options on the stock. | · In Table 16.1 the option we are looking to write (the Febru-",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "196 | The Option Trader's Guide | 1125 | 562 | -563 | Date: | 2/16/01 | Profit/Loss: | 5 | -1125 | Underlying: | 78.82 | Above: | 68% | Below: | 32% | -1688 | % Move Required: | -7.1% | -2251 | 62.25 | 71.94 | 78.56 | 85.25 | 91.94 | 98.56 | 105.225 | Figure 16.3  Risk curves for IBM short vertical spread. | a price of 3.37 ($337.50 per option). Our maximum profit poten- | tial is equal to the amount of the credit we receive when we | enter the trade, which is $725 (1.25 points × $100 x 6 contracts). | Our maximum risk of $1875 would occur if we were still hold- | ing this position at option expiration and IBM was then trading | at 75 (i.e., the lower strike price) or lower. | Following the guidelines set out earlier for this strategy: | · We identified a market with high option volatility. | · We sold a put option with a delta between O and -40 (the Feb- | ruary 80 put had a delta of -3",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216
+  },
+  {
+   "p": 217,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "200 | The Option Trader's Guide | 12218 | 11516 | 10814 | 10112 | 9410 | 8708 | 8006 | 928 | 1023 | 1114 | 1211 | 10105 | 10201 | 10227 | Figure 16.4  IBM rallies, profit taken on January 18. | Table 16.2 IBM Bull Put Spread Result | Long/Short | Quantity | Type | Price In | Last Price | $ + /- | Short | 6 | February 80 puts | 4.62 | 0.50 | +$2475 | Long | 6 | February 75 puts | 3.37 | 0.25 | -$1875 | versus $2375 potential risk. In other words, if we continued to | hold this trade, we would be risking $2375 to make another | $125. At this point the potential reward no longer justifies as- | suming the potential risk. | Trade Result | Profit target was reached on January 18. | Profit = $600 | KEY POINT | When writing options, do not hold out for the last dollar.",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219
+  },
+  {
+   "p": 220,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Sell aNakedPut | 203 | · Use this strategy only when implied option volatility is high | (to maximize the amount of premium you receive for the op- | tionyouwrite). | · Look for a key level of support for the underlying security | and then sell an option whose strike price is close to or below | that price level. | · Sell put options with a delta between 0 and -50 (in other | words, write out-of-the-money options to put time decay to | your advantage). | · Sell options with no more than 60 days (and preferably fewer) | until expiration (also to maximize the beneficial effect of | time decay). | The key to employing the \"sell a naked put\" strategy cor- | rectly is to find a stock that you are willing to buy and | whose options are presently trading at extremely high | volatility levels. | In Figure 17.1 you can see that after a rally, IBM has pulled | back toward its recent support level ",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 221,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "204 | The Option Trader's Guide | 24-Month Relative VolatilityRank=10 | 54.98 | 52.48 | 49.98 | 47.48 | 44.98 | 42.48 | 39.98 | 37.48 | 34.98 | 32.48 | 29.98 | 990405 | 990730 | 991126 | 327 | 724 | 1120 | 10319 | Figure 17.2 IBM volatility rank is a 10. | that implied volatility for IBM options is extremely high. For an | investor who is willing to buy IBM stock, this represents a good | setup for writing a naked put option. In Table 17.l, you can see | that the April 85 put can be written for a premium of 3.60 points, | or $360 per contract. | To write one IBM April 85 put with IBM stock trading at | 92.56, a trader must meet an initial margin requirement of | $1095, as shown below. However, it is important to understand | that this margin requirement can rise if the price of the stock de- | clines, and that ultimately the writer of the 85 put option may be | required to buy 100 shares",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 222,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Sell a Naked Put | 205 | Table 17.1 | IBM Put Delta Not Less Than -50 | Puts | APR | MAY | JUL | OCT | 32 | 60 | 123 | 214 | Delta | -4 | -7 | -12 | -14 | Bid | 70 | 1.10 | 1.70 | 3.00 | 4.00 | Asked | 1.35 | 1.95 | 3.30 | 4.40 | Imp. V. | 83.04 | 69.73 | 60.84 | 53.50 | Delta | -9 | -12 | -17 | -19 | Bid | 1.60 | 2.45 | 75 | 4.00 | 5.20 | Asked | 1.85 | 2.75 | 4.30 | 5.60 | Imp. V. | 76.44 | 66.19 | 58.16 | 51.74 | Delta | -17 | -20 | -24 | -24 | Bid | 2.40 | 3.40 | 80 | 5.30 | 6.60 | Asked | 2.70 | 3.70 | 5.70 | 7.10 | Imp. V. | 71.52 | 62.02 | 56.29 | 50.18 | Delta | -27 | -29 | -30 | -30 | Bid | 85 | 3.60 | 4.70 | 6.80 | 8.40 | Asked | 3.90 | 5.00 | 7.30 | 8.90 | Imp. V. | 67.20 | 58.45 | 54.00 | 49.13 | Delta | -39 | -39 | -38 | -36 | Bid | 5.30 | 6.60 | 8.60 | 10.50 | 90 | Asked | 5.70 | 7.00 | 9.10 | 11.00 | Imp. V. | 64.09 | 56.93 | 51.54 | 48.20 | 512 | 0 | Date: | 4/20/01 | Pro",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Sell a Naked Put | 209 | Position Management | · Hold the position until the option expires or the stock is put | to us at$85a share. | · If the stock is put to us at effective price of 81.40 (85 - 3.60), | we will have saved 11.16 a share (92.56 - 81.40). We will risk | this amount on the trade and place a stop at 70.24. | Trade Result | Between the time this trade was entered and April option expi- | ration, the price of IBM rallied sharply. As a result, the April 85 | put option expired worthless (Figure 17.4). | Profit = $360 | 11864 | 11221 | 10578 | 9935 | 9292 | 8649 | 8006 | 1116 | 1212 | 10105 | 10202 | 10305 | 10327 | 10420 | Figure 17.4 IBM rallies, put option expires worthless.",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Write a Covered Call | 213 | 3462 | 3187 | 2912 | 2637 | 2362 | 2087 | 1817 | 717 | 815 | 914 | 1016 | 1115 | 1215 | 10119 | Figure 18.1Computer Associates rallies sharply. | Given these two key elements, investors holding CA stock may | consider writing a covered call if they expect the stock's price ad- | vance to pause. In selecting an expiration month and strike price | to write, look for an option with a delta of 50 or less (i.e., at least | slightly out of the money) and less than 60 days left until | expiration. | 24-Month Relative Volatility Rank = 10 | 74.00 | 71.00 | 68.00 | 65.00 | 62.00 | 59.00 | 56.00 | 53.00 | 50.00 | 47.00 | 44.00 | 990308 | 990629 | 991020 | 211 | 606 | 927 | 10119 | Figure 18.2Computer Associates' implied volatility soars.",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 231
+  },
+  {
+   "p": 232,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Write a Covered Call | 215 | · Sell call options with a delta no greater than 50 (i.e., sell an | out-of-the-money call to maximize the beneficial effects of | time decay) | · Sell options with no more than 60 (and preferably fewer) days | until expiration | · Use this strategy after a security you are holding has experi- | enced a significant rally and you expect it to consolidate or | decline in the near term | In sum, if a security you are holding has experienced a sharp ad- | vance in price and implied volatility rises to a very high level, | thus inflating the amount of premium available to option writ- | ers, you may benefit from writing a covered call. | The graph in Figure 18.3 depicts risk curves for three dates | leading up to option expiration. While holding long 100 shares of | CA, and with CA trading at 33.69, we sold one February 35 call | option at a price of 2.50 (thus co",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 233
+  },
+  {
+   "p": 234
+  },
+  {
+   "p": 235,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "218 | The Option Trader's Guide | the stock rallied above 35 and the option was exercised against | us. On the downside, we entered a stop-loss to sell the stock at | 29. A drop in this price would require a drop back into the previ- | ous trading range and would be a signal to us that the recent | breakout had failed. If our stop-loss price for the stock is hit, we | will simultaneously buy back the call option to avoid holding a | short naked call position. Remember that holding a naked short | call exposes you to unlimited risk. | Position Management | Stop-loss: Sell the stock and buy back the call option if the stock | drops below 29. | Profit-taking: If the stock rises, hold until option expiration or | until the stock is called away. | As shown in Figure 18.4, CA stock failed to follow through to | the upside and drifted sideways to slightly higher through Febru- | ary option expi",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "220 | The Option Trader's Guide | Writing Covered Calls without Limiting Upside | Potential | As you can see in Figure 18.5, the primary negative associated | with writing covered calls against your entire underlying posi- | tion is that you put yourself into a trade that has unlimited | downside risk and only limited profit potential. If the stock you | are holding collapses, you stand to take a large loss, reduced | somewhatby | the option premium you collected. If, however, | the underlying security surprises you by advancing far more than | you expected, you will not participate in any profit above the | strike price of the option you wrote. Once the stock price ex- | ceeds the strike price for the option you wrote, for every point | you make on the underlying you lose a point on the short call. | Figure 18.5 shows the same CA trade highlighted earlier in this | chapter using 1000 sh",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 238,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Write a Covered Call | 221 | lowing you to participate in favorable movement by the under- | lying: Simply avoid writing covered calls in a l:1 ratio. In other | words, if you are holding 10o0 shares of stock, you might con- | sider writing 8 call options (or any number less than 10) instead | of 10. By doing so, you still take in option premium, which offers | you some downside protection and the opportunity to earn extra | income. In addition, if the underlying security rallies sharply, al- | though some of your position will likely be called away, you still | retain a position in the underlying security. | Figure 18.6 shows the same CA trade highlighted earlier in | this chapter using 1000 shares of stock, but only 8 covered-call | options. Note that the profit on this trade continues to rise as the | stock price advances.If the stock were to rally to 43.69, the | writer of 8 covered ",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241
+  },
+  {
+   "p": 242
+  },
+  {
+   "p": 243,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "226 | The OptionTrader's Guide | In Figure 19.l you can see that as of January 5, implied | volatility on Intel options was extremely high. In Figure 19.2 | you can identify support and resistance levels for the price of | Intel stock at 29.81 and 47.15, respectively. This suggests that | Intel may be a good candidate for a butterfly spread. With Intel | trading at 32.06, we see in Table 19.1 that we can sell the at-the- | money 32.5 February option as the middle option in a butterfly | spread. We want to buy 1 February 27.5 call and 1 February 37.5 | call for every 2 February 32.5 calls we write. If we can enter this | spread at current market prices, we will enter the trade at a net | delta of O, indicating a trade that is almost exactly neutral. The | market prices for the 27.5 call, the 32.5 call, and the 37.5 call are | 5.75, 3.06, and 1.19, respectively. On a 1:2:1 spread, the net ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 244,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Enter aButterflySpread | 227 | 6449 | 5871 | 5293 | 4715 | 4137 | 3559 | 2981 | 929 | 1013 | 1031 | 1115 | 1201 | 1219 | 10105 | Figure 19.2  Intel has identifiable support (29.81) and resistance (47.15) levels. | Table 19.1Establish a Butterfly Spread Using Intel Calls | Calls | JAN | FEB | APR | JUL | 14 | 42 | 106 | 197 | Price | 7.38 | 8.00 | 9.12 | 10.38 | 25 | Delta | 95 | 88 | 81 | 79 | Imp. V. | 100.05 | 78.05 | 70.12 | 67.31 | Price | 5.25 | 5.75 | 7.12 | 8.75 | 27.5 | Delta | 85 | 78 | 74 | 73 | Imp. V. | 87.81 | 73.15 | 69.62 | 64.66 | Price | 3.25 | 4.38 | 5.88 | 7.38 | 30 | Delta | 69 | 66 | 65 | 66 | Imp. V. | 83.26 | 73.40 | 68.58 | 63.40 | Price | 1.88 | 3.06 | 4.75 | 6.12 | 32.5 | Delta | 50 | 53 | 57 | 60 | Imp. V. | 80.37 | 71.80 | 67.20 | 62.45 | Price | 1.00 | 2.00 | 3.50 | 35 | 5.00 | Delta | 32 | 41 | 49 | 53 | Imp. V. | 78.83 | 71.23 | 66.59 | 61.88 | Price | .44 ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 245,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "228 | The OptionTrader's Guide | in the money or out of the money tomorrow, leaving | you in a very unfavorable trade.] Buy 1 February 27.5 call. | Buy 1 February 37.5 call. Sell 2 February 32.5 calls. Buy | this spread five times at a limit price of 0.8125 per | spread. | Once this order is placed, it will either be filled at a net debit of | $406 ($81.25 × 5) or less 0r you will enter no position at all (see | Chapter 20 for more information on placing option-trading | orders). | If you are planning to trade butterfly spreads it is a good idea | to get in touch with your broker beforehand to verify the appro- | priate procedure for entering this type of spread order and the | commissions involved. If your broker does not know what a but- | terfly spread is, get another broker for your option trading. | The graph in Figure 19.3 depicts risk curves for five dates | leading up to option e",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 246
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248
+  },
+  {
+   "p": 249,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "232 | The OptionTrader's Guide | volatility for Intel has ranged from a high of 73 to a low of 39. | Figure 19.4 shows the expected return for this trade a week be- | fore expiration, depending on the level of volatility at that time. | If the price of Intel is between the upper and lower strikes (27.5 | and 37.5), the lower the volatility, the higher the maximum | profitpotential. | If Intel is unchanged a week before expiration and volatility | falls to its previous low of 39, we would expect this trade to | show an open profit of approximately $1386. This possibility is | shown by the uppermost line, which peaks in the middle of the | graph in Figure 19.4. Conversely, if Intel is unchanged a week be- | fore expiration and volatility rises to its previous high of 73, we | would expect this trade to show an open profit of approximately | $868. This possibility is shown by the bottom lin",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 250
+  },
+  {
+   "p": 251,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "234 | The Option Trader's Guide | on the February 32.5 calls to begin working in our favor. Also | helping out was the fact that Intel option volatility dropped from | 60 to 50 during this time, as you can see in Figure 19.6. This, to0, | helped eat away at the amount of time premium in the at-the- | money options that we wrote. | 6215 | 5676 | 5137 | 4598 | 4059 | 3520 | 2981 | 1017 | 1102 | 1122 | 1212 | 10102 | 10123 | 10209 | Figure 19.5 Intel stock price stays in a range. | 24-Month Relative Volatility Rank = 10 | 73.32 | 69.92 | 66.52 | 63.12 | 59.72 | 56.32 | 52.92 | 49.52 | 46.12 | 42.72 | 39.32 | 990209 | 990609 | 110166 | 209 | 609 | 1011 | 10209 | Figure 19.6 Intel option volatility falls",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 252
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254
+  },
+  {
+   "p": 255
+  },
+  {
+   "p": 256
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265
+  },
+  {
+   "p": 266
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275
+  },
+  {
+   "p": 276
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278
+  },
+  {
+   "p": 279
+  },
+  {
+   "p": 280
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282
+  },
+  {
+   "p": 283
+  },
+  {
+   "p": 284
+  },
+  {
+   "p": 285
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}
