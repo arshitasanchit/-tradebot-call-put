@@ -7,7 +7,7 @@
   "total_pages": 370,
   "fig_pages": 176,
   "structures": 195,
-  "ocr_covered": 108
+  "ocr_covered": 143
  },
  "pages": [
   {
@@ -2735,9 +2735,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 49: Estimated risk-adjusted trading costs for carry strategy. | Trading costs | 1/3 of pre- | Euro | Average | Gold | S&P500 | cost | Corn | Stoxx | AUDUSD | trades per | quarterly | margin | Sharpe | future | CFD on | spot FX | year | spreadbet | trade | ratio | future | Carry | 5.4 | 0.080 | 0.004 | 0.04 | 0.028 | 0.054 | 0.021",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -2755,9 +2755,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "There are a few possible solutions here, but only one which I recommend: | in the 1980s. In that system there were two methods for deciding opening | positions, and traders were encouraged to trade using both criteria. | Trade separately |      o s n o     | AVOID THIS | three or more trading rules. |      s nn n sn  s    | have spare cash you are better off using it to trade more instruments. It's | also a lot of work. | Consider the absurdly complex S&P 5o0 trading rule I quoted at the start | of this chapter. With some thought we could come up with something | almost as complicated. How about this: if carry is long and the breakout | rule is short, but moving average crossover is long, then go short. If carry | is short, and the breakout rule is long, but moving average is long, then go | Weirdinteractions | long. And so on. | AVOIDTHIS | I'm not a fan of weird rules like this. When I",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -2775,9 +2776,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table50:Accountlevelrisktargetwhentradingrulesareaddedtothe | Simple System | Expected Sharpe | Theoretical risk target DO | Recommended accountlevel | ratio | NOTUSE | risk target | (A) | (B=A÷2) | 1 trading | 0.24 | 12.0% | 12% | rule | 2 rules | 0.27 | 13.5% | 13%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2805,9 +2807,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3 rules | 0.30 | 15.0% | 14% | 4 to 9 | 0.34 | 17.0% | 15% | rules | 10+ rules | 0.35 | 17.5% | 16% /// andtrading | rules | are added tothe Simple System, wher | come | from multiple | assetclasses | 1 rule | 2rules | 3rules | 4-9rules | 10+rules",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2835,9 +2837,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1 instrument | 12% | 13% | 14% | 15% | 16% | 2 instruments | 13% | 14% | 15% | 16% | 17% | 3 instruments | 14% | 15% | 16% | 18% | 19% | 4 instruments | 17% | 18% | 20% | 21% | 23% | 5 instruments | 19% | 21% | 22% | 24% | 25% | 6 instruments | 20% | 22% | 23% | 25% | 27% | 7 instruments | 23% | 25% | 27% | 29% | 30% | 8 to 14 instruments | 24% | 26% | 28% | 30% | 30% | 15 - 25 instruments | 25% | 27% | 29% | 31% | 30% | 25+ instruments | 25% | 27% | 29% | 31% | 30% /// andtrading | ystem, | come from the same asset class | 1 rule | 2 rules | 3 rules | 4 - 9 rules | 10+ rules | 1 instrument | 12% | 13% | 14% | 15% | 16% | 2 instruments | 13% | 14% | 15% | 16% | 17% | 3 instruments | 13% | 14% | 15% | 16% | 17% | 4 instruments | 14% | 15% | 16% | 17% | 18% | 5 instruments | 14% | 15% | 16% | 18% | 19% | 6 instruments | 14% | 15% | 16% | 18% | 19% | 7 instruments | 15% | 16% | 17% | 18% | ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2855,9 +2857,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "8to14instruments | 15% | 16% | 17% | 18% | 19% | 15+instruments | 15% | 16% | 18% | 19% | 20%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2875,9 +2877,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "expensive to trade: | Moving average crossovers | From table8: | EuroStoxxCFD:MAC 2,8.MAC 4,16 | Gold spread bet: MAC 2,8. MAC 4,16 | AUDUSD spot FX: MAC 2,8.MAC 4,16",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2895,9 +2897,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "From table 48: | ：EuroStoxx CFD:Breakout 10.Breakout 20. | Breakout | Gold spread bet: Breakout 10. | AUDUSD spot FX: Breakout 10. | S&P 500 margin trade: Breakout 10. | Carry | From table 49: All instruments can be traded.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2915,9 +2917,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "lalple | fordifferent | instruments | Euro Stoxx | S&P500 | Corn | Gold quarterly | AUDUSD | CFD on | margin | future | spread bet | spot FX | future | account | Moving | 4.17% | 0% | 0% | 0% | 0% | average 2,8 | Moving | 4.17% | 0% | 0% | 0% | 0% | average 4,16 | Moving | 4.17% | 6.25% | 6.25% | 6.25% | 6.25% | average 8,32 | Moving | 4.17% | 6.25% | 6.25% | 6.25% | 6.25% | average 16,64 | Moving | average | 4.17% | 6.25% | 6.25% | 6.25% | 6.25% | 32,128",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2935,9 +2937,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Moving | average | 4.17% | 6.25% | 6.25% | 6.25% | 6.25% | 64,256 | Breakout 10 | 4.17% | 0% | 0% | 0% | 0% | Breakout 20 | 4.17% | 0% | 5% | 5% | 5% | Breakout 40 | 4.17% | 6.25% | 5%  | 5% | 5% | Breakout 80 | 4.17% | 6.25% | 5% | 5% | 5% | Breakout 160 | 4.17% | 6.25% | 5% | 5% | 5% | Breakout 320 | 4.17% | 6.25% | 5% | 5% | 5% | Carry | 50% | 50% | 50% | 50% | 50%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2955,9 +2957,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 54: Faster trading needs tighter stop losses | Average trades per year | Fraction of volatility | 97.5 | 0.025 | 76.5 | 0.05 | 46.9 | 0.1 | 21.4 | 0.2 | 11.9 | 0.3 | 7.8 | 0.4 | 5.4 | 0.5 | 4.0 | 0.6 | 3.1 | 0.7 | 2.4 | 0.8 | 2.1 | 0.9 | 1.7 | 1.0 | 1.3 | 1.2",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -2985,9 +2988,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1.1 | 1.4 | 1.0 | 1.5 /// if using suggested trading rules and weights from table 53 | EuroStoxx | S&P500 | Corn | Goldquarterly | AUDUSD | CFD on | margin | future | spread bet | spot FX | future | account | Number of | 9.91 | 7.20 | 8.05 | 8.05 | 8.05 | tradesperyear | Suggested | volatility | 0.35 | 0.43 | 0.39 | 0.39 | 0.39 | fraction",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3015,9 +3018,12 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "trading rules. | Select your extra trading rules | See page 214. | Choose weights for averaging rules | See page 215. | Calculate the appropriate volatility fraction for | See page 217. | the closing rule | See page 211. | Trading a single instrument: from table 50 | Calculate the new account level risk target | Multiple instruments, different asset classes: | Use table 51 | Multiple instruments, same asset class: Use | table 52 /// Here is the updated trade plan for multiple rules: | Multiple opening rules. Use a weighted average of your rules to work out what | Opening rule | position should be opened (page 210). | If necessary, use a recalibrated volatility fraction on the stop loss rule (See page | Closingrule | 217). | Position | Use an account level risk target which reflects the diversification benefit of | sizing rule | multiple rules (and possibly multiple instruments). See page",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3062,9 +3068,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Here is the updated trading plan for trading without a stop loss: | Closingrule | Close a trade when the opening rule(s) have reversed from their original direction. | Opening | Immediately open a new trade in the opposite direction once the previous trade is | rule | closed.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3082,9 +3089,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 56: Corn future trade log with stop loss | Date in 2018 |  Dated expiry | Trade | Size | Price | P&L | Comm. | 19 June | Dec 2018 | Short | 2 contracts | 379 | $2 | 26 Sep | Dec 2018 | Close | 2 contracts | 362.75 | 16.25 | $2 | 26 Sep | Dec 2019 | Short | 2 contracts | 397 | $2 | Corn | future | 10 Oct | Dec 2019 | Close | 2 contracts | 401 | -4 | $2 | 26 Oct | Dec2019 | Long | 1 contract | 403 | $2 | 8 Nov | Dec 2019 | Close | 1 contract | 402 | -1 | $2",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3102,9 +3110,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 57: Corn future trade log without stop loss | Date in 2018 |  Dated expiry | Trade | Size | Price | P&L | Comm. | 19 June | Dec 2018 | Short | 2 contracts | 379 | $2 | 26 Sep | Dec 2018 | Close | 2 contracts | 362.75 | 16.25 | $2 | 26 Sep | Dec 2019 | Short | 2 contracts | 397 | $2 | Corn | future | 26 0ct | Dec 2019 | Close | 2 contracts | 403.2 | -6.2 | $2 | 26 Oct | Dec2019 | Long | 1 contract | 403 | $2 | 8 Nov | Dec 2019 | Close | 1 contract | 402 | -1 | $2",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3132,9 +3141,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 58: Gold trade log with stop loss | Date in 2018 | Dated expiry | Trade | Size | Price | P&L | 19 June | Aug 2018 | Short | 1.03 per point | 1,268.0 | 26 July | Aug 2018 | Close | 1.03 per point | 1,228.1 | 39.9 | Gold | spread bet | 26 July | Dec 2018 | Short | 1.03 per point | 1,237.4 | 8 Nov | Dec2018 | Close | 1.03 per point | 1,224.2 | 13.2 /// Table 59: Gold trade log without stop loss | Datein 2018 | Dated expiry | Trade | Size | Price | P&L",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3152,9 +3162,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "19 June | Aug 2018 | Short | 1.03 per point | 1,268 | 26 July | Aug 2018 | Close | 1.03 per point | 1,228.1 | 39.9 | 26 July | Dec 2018 | Short | 1.03 per point | 1,237.4 | Gold | spread bet | 10 Oct | Dec2018 | Close | 1.03 per point | 1,227.6 | 9.8 | 10 0ct | Dec 2018 | Long | f1 per point | 1,227 | 8 Nov | Dec 2018 | Close | 1 per point | 1,224.2 | -2.8",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3181,9 +3191,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 60: Final trade log for Euro Stoxx CFD, with stop loss | Date in | Dated | Trade | Size | Price | P&L | 2018 | expiry | 2contractsat2 | 19 June | Sep 2018 | Long | 3,391 | each | 19 Sep | Sep 2018 | Close | 2 contracts | 3,365 | -26 | Euro Stoxx 50 | 19 Sep | Dec 2018 | Long | 2 contracts | 3,346 | CFD (per | contract) | 10 Oct | Dec 2018 | Close | 2 contracts | 3,330 | -16 | 10 0ct | Dec 2018 | Short | 1contractat2 | 3,329 | 8 Nov | Dec 2018 | Close | 1contract at2 | 3,202.5 | 26.5",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3201,9 +3212,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 61: Final trade log for Euro Stoxx CFD, without stop loss | Date in | Dated | Trade | Size | Price | P&L | 2018 | expiry | 2contractsat2 | 19 June | Sep 2018 | Long | 3,391 | each | 22 June | Sep 2018 | Close | 2 contracts | 3,360 | -31 | 22 June | Sep 2018 | Short | 2 contracts | 3,358 | 19 July | Sep 2018 | Close | 2 contracts | 3,491 | -133 | EuroStoxx50 | 19 July | Sep 2018 | Long | 2 contracts | 3,493 | CFD (per | contract) | 16 Aug | Sep 2018 | Close | 2 contracts | 3,421 | -72 | 16 Aug | Sep 2018 | Short | 2 contracts | 3,419 | 19 Sep | Sep 2018 | Close | 2 contracts | 3,365 | 54 | 19 Sep | Dec | 2018 | Long | 2 contracts | 3,346 | 8 Nov | Dec 2018 | Close | 2 contracts | 3,202.5 | 143.5",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3221,9 +3233,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 62: Trade log for S&P 500 | margin trading, with stop loss | Datein2018 | Dated expiry | Trade | Size | Price | P&L | Comm.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3251,9 +3264,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "19 June | N/A | Long | 19 shares | 276 | $1 | S&P500 | 24Oct | N/A | Close | 19 shares | 265 | -11 | $1 | ETF | 24Oct | N/A | Short | 17 shares | 265 | $1 | margin trade | 8Nov | N/A | Close | 17 shares | 280 | -15 | $1 /// Table 63: Trade log for S&P 500 margin trading, without stop loss | Date in | Dated | Trade | Size | Price | P&L | Comm. | 2018 | expiry | 19 | 19 June | N/A | Long | 276.0 | $1 | shares | 19 | 16 Oct | N/A | Close | 282.2 | 12.2 | $1 | S&P500 | shares | ETF margin | trade | 17 | 16 0ct | N/A | Short | 282.19 | $1 | shares | 17 | 8 Nov | N/A | Close | 280.0 | 2.19 | $1 | shares",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3271,9 +3285,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "trading_profitandloss, | withandwithoutsto | loss | With stop loss | Without stop loss | Capital | P&L | % P&L | P&L | % P&L | Gold spread bet | 1,200 | 54.69 | 4.60% | 48.39 | +4.0% | Corn future | $40,000 | +$1,165 | +2.9% | +$945 | +2.4% | Euro Stoxx 50 CFD (per contract) | $13,000 | -$131 | -1.0% | -$174 | -1.3% | AUDUSD spot FX | 1,100 | 39.93 | +3.6% | 39.93 | +3.6% | S&P 500 ETF margin trade | $7,100 | -$468.47 | -6.6% | $264.54 | +3.7%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -3342,9 +3357,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 65: Scaling factors for different MAV pairs | MAV pair | Scaling factor | 2,8 | 180.8 | 4,16 | 124.32",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3362,9 +3377,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "8,32 | 83.84 | 16,64 | 57.12 | 32,128 | 38.24 | 64,256 | 25.28",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3382,9 +3397,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 66: Scaling factors for different breakout look backs | BreakoutN | Scalingfactor | 10 | 28.6 | 20 | 31.6 | 40 | 32.7 | 80 | 33.5 | 160 | 33.5 | 320 | 33.5",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3402,9 +3417,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 67: Example of carry forecast calculation as of June 2018 | Expected | Risk- | Scaled | Capped | annual | Instrument | adjusted | Scaling | carry | forecast | percentage | risk | forecast | factor | forecast | Min(E,+20) | return | (B) | C | (D) | E=CxD | Max(E,-20) | (A) | =A÷B | Gold | -12.40% | 11.00% | -1.13 | 30 | -33.8 | -20.0 | Corn | -7.40% | 11.90% | -0.62 | 30 | -18.7 | -18.7 | Euro | 2.10% | 9.60% | +0.22 | 30 | +6.6 | +6.6 | Stoxx50 | AUDUSD | -0.98% | 8.70% | -0.11 | 30 | -3.4 | -3.4 | S&P500 | 0.05% | 16.00% | +0.03 | 30 | +0.09 | +0.09",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -3443,9 +3459,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Here are the required updates to our trade plan for non-binary trading: | One or more rules that calculate a scaled forecast between -20 and +20. A | Opening rule | negative forecast is a short position, and a positive forecast is a long | position. | If you are using multiple rules, then you should use the same weights as in | Weightingmultiple | chapter eight to weight the forecasts from each rule. You do not need to | rules | round theweightedforecast. | Notional exposure = (forecast ÷ 10) x | (target risk % × capital) ÷ instrument risk | Initial position | sizing rule | % | Where target risk is normally 12% and instrument risk is measured as | annual standard deviationof returns.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3473,9 +3491,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Ideal exposure = (forecast ÷ 10) × (target | risk % × capital) ÷ instrument risk % | Average exposure = [target risk % x | Position | management (new | capital] ÷ instrument risk % | rule) | Deviation % = (Ideal exposure - current | Adjusting trade if (i) Deviation is 10% or more, and (ii) adjusting trade is | above broker's minimum size. | No explicit closing rule. Trades will be closed when an adjusting trade | Closing rule | requires it. | Hyam /// Iable 68: Notional exposure for initial trades in June 20l8,_incl | forecasts | Instrument risk | Capital | Forecast | Notional exposure | Instrument | (A) | (B) | (C) | [(C÷10)×B×12%]÷A | Gold | 11.0% | 1,200 | -18.2 | Short2,383 | Corn | 11.9% | $40,000 | -20.0 | Short $80,672 | Euro Stoxx50 | 9.6% | $13,000 | +3.4 | Long $5,525",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -3503,9 +3522,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "AUDUSD | 8.7% | 1,100 | -14.9 | Short 2,261 | S&P500 | 16.0% | $7,100 | +1.42 | Long $765 /// exposures in chapter six, on page 135. | Spread bet per point = (Exposure home | currency × FX Rate × point size) ÷ price | o pue nod sd spod un aq u no ans 1 si an Xh a Po  | Gold: spread | bet on future | capital is in f), the point size is 1, and the price is 1,268. | 0 0 8813 = (97) ÷ ( × 1 × 38073) | The minimum bet per point is f0.50 and I can bet in one penny increments | beyond this: the bet is short gold at f1.88 per point. | Futures contracts = (Exposure home | currency × FX Rate) ÷ (price × contract | multiplier) | Corn: futures | For corn, the FX rate is 1 (since the example capital is in dollars), the price is | 379, and the multiplier is $50. | ($80,672 × 1) ÷ (379 × $50) = 4.26 | This needs to be rounded: go short four contracts of corn futures.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

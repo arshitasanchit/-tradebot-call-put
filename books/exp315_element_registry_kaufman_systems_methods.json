@@ -7,7 +7,7 @@
   "total_pages": 1232,
   "fig_pages": 274,
   "structures": 151,
-  "ocr_covered": 207
+  "ocr_covered": 274
  },
  "pages": [
   {
@@ -5019,9 +5019,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "BUY | SELL | c/o | 2 | 3 | 4 | 5 | 6 | OR | 2OR | 2OR | ORF | ORL | FIGURE16.4Fisher'sbuy-and-reversescenario. /// ORH | ORL | FIGURE16.4Fisher'sbuy-and-reversescenario.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5177,9 +5177,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER 18 | Price Distribution | Systems",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5197,9 +5197,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "200% | 160 | 180% | 140 | 160% | 120 | 140% | CrudeOil($/bbl) | 100 | 120% | 100% | 80% | 60 | 60% | 40 | 40% | 20% | 20 | 0% | 0 | 0/1983 | 0/1984 | 0/1985 | 0/1986 | 0/1987 | 0/1988 | 0/1989 | 0/1990 | /1991 | 0/1992 | 0/1993 | 0/1994 | 0/1995 | 0/1996 | 0/1997 | 0/1998 | 6661/0 | 0/2000 | 0/2001 | 0/2002 | 0/2003 | 0/2004 | 0/2005 | 0/2006 | 0/2007 | 0/2008 | 0/2009 | 0/2010",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5266,9 +5266,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "250 | 200 | 150 | Wheat | 100 | W/PPI | W/DX | 50 | 0 | 1/1985 | 1/1987 | 1/1988 | 1/1989 | 1/1990 | 1/1991 | 1/1992 | 1/1994 | 1/1995 | 1/1996 | 1/1997 | 1/1998 | 1/1999 | 1/2001 | 1/2002 | 1/2003 | 1/2004 | 1/2005 | 1/2006 | 1/2008 | 1/2009 | /2010 /// CashWheatFrequencyofReturns | 70 | 60 | 50 | Frequency | 40 | 30 | 20 | 10 | O | 4. | 3. | 28. | 忆 | 2. | 16. | 2. | 8. | .08 | 2 | 9 | 2 | 忆 | 28. | 1. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5298,9 +5298,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1000 | 900 | 800 | 700 | 600 | 500 | 400 | Cashw | 300 | Adjuste | 200 | 100 | 0 | 1/1985 | 1/1987 | 1/1988 | 0661/ | 1/1991 | 1/1993 | 1/1994 | 1/1995 | /1997 | 1998 | /2000 | /2001 | /2002 | /2004 | /2005 | /2007 | /2008 | /2010",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5399,9 +5399,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER | 19 | Multiple Time | Frames",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5482,9 +5482,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER 20 | Advanced | Techniques",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5521,9 +5521,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "500 | 450 | 400 | Price | 350 | 300 | pper | 250 | 200 | Co | 150 | 100 | 50 | 0 | 0 | 0.05 | 0.1 | 0.15 | 0.2 | 0.25 | 0.3 | 0.35 | 0.4 | 0.45 | MonthlyReturns /// MonthlyReturns | 700 | 600 | 500 | e | P | 400 | oper | 300 | ldo | 200 | 100 | 0 | 20 | 40 | 60 | 80 | 100 | 120 | MonthlyPriceRange",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5574,9 +5574,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "lated | 1 | t | VTt= | Pi | ln | -P | n-1 | Pi-1 | i=t-n+1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -5663,9 +5663,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Long-termexpectations | Expectations | Avg | 10 | Short-term | of | expectations | iance | 20 | 3o | 100 | 200 | 300 | 400 | 500 | 600 | 700 | ProfitExpectations",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5882,9 +5882,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1.5 | 1.3B | Pr | 1.1 | 0.9 | 1.0 | 0.7 | 1.5 | 50 | 2.0 | 45 | 40 | 2.5 | 35 | 3.0 | 30 | Stop-Loss % | 25 | 3.5 | 20 | MAPeriod | 15 | 4.0 | 10 | FIGURE21.7 | 3-Dimensionalsurfaceplotofmovingaverage-stop-lo",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -5978,9 +5979,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ASDAQ,1997-2003. | 250 | 200 | 150 | 100 | 50 | 0 | 0 | 2 | 4 | 6 | 8 | 10 | ProfitFactor /// tor, | novingaverage. | 200 | 180 | 160 | des | Trad | 140 | 120 | of | 100 | ber | 80 | wnN | 60 | 40 | 20 | 0 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | ProfitFactor",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6058,9 +6059,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ow which the return is unrealistic.InTable 21.11,theper contract rett | 91258 | 41258 | -8742 | 10 | 58742 | 20 | 30 | 18 | 40 | 50 | 13 | Slow period | 60 | 8 | Fast period | 70 | 80 | FIGURE21.20 | SurfaceplotoftheDAxindexoptimizationresults.(Pl",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6129,9 +6130,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER 22 | Practical | Considerations",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6218,9 +6219,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Runof | Probability | ExpectedNumber | Total | Length | ofOccurrence | ofOccurrences | AppearancesofRed | 1 | V8 | 32 | 32 | 2 | V18 | 16 | 32 | 3 | V32 | 8 | 24 | 4 | V64 | 4 | 16 | 5 | V128 | 2 | 10 | 6 | /256 | 1 | 6 | Total appearances: 120",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6259,9 +6260,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "800000 | 600000 | 400000 | 200000 | 000000 | MAX8 | 800000 | A-Mnc | 600000 | 400000 | A-Mca | 200000 | A-Mca | 0 | 200000 | A-Mca | 00000 | 200 | 9 | 00 | 0 | 20 | 2 | 20",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6306,9 +6307,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "200 | 180 | 160 | ($/bushel) | 140 | 120 | 100 | Price | 80 | 60 | 40 | 20 | 0 | 8/2010 | 2/2010 | 6/2010 | 9/2010 | 3/2010 | 7/2010 | 1/2010 | 4/2011 | 8/2011 | 1/2011 | 5/2011 | 1/2011 | 5/2011 | 9/2011 | /2011 | 6/2011 | 0/2011 | 4/2011 | 7/2011 | 1/2011 | 5/2011 | 9/2011 | 2/2011 | 6/2011 | 0/2011 | 3/2011",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6476,9 +6477,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "riod | 10 | 8 | 6 | 4 | 2 | Avera | -11594 | -6969 | 8625 | 11594 | -6313 | -9 | 10063 | 12250 | 35781 | 47594 | 35438 | 282 | 11625 | 13063 | 33594 | 44688 | 21688 | 249 | 26063 | 32219 | 42406 | 41406 | 34063 | 352 | 1688 | 7844 | 13813 | 14250 | 16906 | 109 | -10281 | -1156 | 12750 | 22313 | -344 | 46 | 5906 | 13375 | 21375 | 30906 | 20156 | 183 | -19000 | -13531 | -3344 | 6781 | 7125 | -43 | 33938 | 36156 | 34125 | 52500 | 44688 | 402 | -1594 | -813 | 1094 | -188 | 17438 | 31 | e | 4681 | 9244 | 20022 | 27184 | 19084 | 160",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -6634,9 +6635,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER 24 | Diversification and | PortfolioAllocation",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

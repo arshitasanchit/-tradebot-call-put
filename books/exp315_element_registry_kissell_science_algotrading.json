@@ -7,7 +7,7 @@
   "total_pages": 492,
   "fig_pages": 83,
   "structures": 100,
-  "ocr_covered": 63
+  "ocr_covered": 76
  },
  "pages": [
   {
@@ -2387,9 +2387,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table11.3EstimatedCosts | Broker | Est.Cost | 24.4 | 29.1 | 川I | 19.9 | Avg: | 24.5 | I-StarModel: | 26.3",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2413,9 +2413,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table11.4ComparisonofTradingCharacteristics:June2012 | Index | Avg Dollar | Avg Daily | Avg | Avg | Avg | Median | Median | Turnover* | Volume* | Price | Volatility | Rho | Spread (cps) | Spread (bp) | SP500 | 202,511,240 | 5,666,180 | $54.28 | 30% | 0.57 | 1.80 | 3.32 | R2000 | 6,674,599 | 503,553 | $20.34 | 43% | 0.39 | 10.01 | 49.16 | Net | 195,836,641 | 5,162,627 | $33.93 | -13% | 0.18 | -8.21 | 45.84 | Diff | Ratio | 30.34 | 11.25 | 2.67 | 0.70 | 1.45 | 0.18 | 0.07 | *=Stock level averages, e.g., the avg ADV for an SP500 stock was 5,666,180 shares per day in June 2012.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2446,9 +2446,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MarketImpactCost(POV=20%) | SingleStockDollarInvestment | 400 | 350 | SP500 | 300 | R2000 | 250 | 200 | 150 | 100 | 50 | 0 | $O | $2 | $4 | $6 | $8 | $10 | MillionDollars /// MarketImpactCost(POV=20%) | Full IndexReplication | 140 | 120 | SP500 | 100 | R2000 | Points | 80 | S | 60 | B | 40 | 20 | Q | $O | $1 | $2 | $3 | $4 | $5 | BillionDollars",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2466,9 +2466,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table11.5EstimatedMarketImpactParameters | Scenario | a1 | a2 | a3 | a4 | b1 | AllData | 708 | 0.55 | 0.71 | 0.50 | 0.98 | SP500 | 687 | 0.70 | 0.72 | 0.45 | 0.98 | R2000 | 702 | 0.47 | 0.69 | 0.55 | 0.97 | *=EstimationPeriod:1H2011. | pressure from other investors. Quite often,however, market participants",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2520,9 +2520,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.0030 | Inexpensive | Average | Expensive | 0.0025 | 0.0020 | 0.0015 | 0.0010 | 0.0005 | 0.0000 | 0 | 50 | 100 | 150 | 200 | 250 | 300 | 350 | 400 | 450 | 500 /// R20o0-MIFactorScore(Dollars) | 2.0 | 1.8 | Inexpensive | Average | 1.6 | Expensive | core | 1.4 | S | 1.2 | actor | 1.0 | 0.8 | M | 0.6 | 0.4 | 0.2 | 0.0 | 0 | 200 | 400 | 600 | 800 | 1000 | 1200 | 1400 | 1600 | 1800 | 2000 | cores",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2552,9 +2552,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "R20o0-MinimizingTotalCost | 200 | (Size=10%ADV) | 150 | 100 | 50 | Q | 0.0 | 2 | 0 | 9 | 8 | 0. | 2. | 4. | 8. | 2 | 2 | 8 | 0. | .0 | 0 | 0 | 2 | 2 | 3 | Time(Days)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2572,9 +2572,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "mine the size or dollar value that canbeinvested intoa stock. | Table11.6AlphaCaptureCurves | PortfolioManagerProfitCurves | MaximumTradingProfit | Alphaover3days | %ADV | 1% | 2% | 3% | 4% | 1% | 87 | 184 | 282 | 380 | 5% | 65 | 156 | 250 | 346 | 10% | 45 | 132 | 223 | 317 | 15% | 29 | 112 | 201 | 293 | 20% | 15 | 95 | 182 | 272 | 25% | 2 | 79 | 164 | 253 | 30% | -10 | 64 | 148 | 236 | 35% | -22 | 51 | 133 | 219 | 40% | -32 | 38 | 118 | 204 | 45% | -43 | 25 | 105 | 190 | 50% | -52 | 14 | 92 | 176",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2614,9 +2614,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Size = 10% ADV, Strategy = VWAP | 60 | 50 | 40 | 30 /// 40 | 30 | 20 | 10",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2652,9 +2652,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "25 | RealTimeCostIndex | AAPL:04-04-2012 | 15 | Points | 5 | Basis | -5 | -15 | -25",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2675,9 +2675,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "200 | DailyCost Index | AAPL:April2012 | 150 | 100 | 50 | -50 | -100",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2716,9 +2716,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "R2=0.1339 | 200 | 100 | 0 | -100Q% | 5% | 10% | 15% | 20% | 25% | -200 | -300",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2748,9 +2748,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table12.1AllocationSchedule | InvestmentValue | Allocation | DollarValue<$167M | AllDollarsinEquities | $167M≤DollarValue≤$500M | $167MinStock,(DollarValue-$167M) | in ETF | Dollars>$50oM | $167MinStock,$333MinETF， | (Dollar-$5oo)inFutures",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2784,9 +2784,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 12.2a Equity Market Trading Cost Analysis(2011 | Parameter | US-LC | US-SC | Canada | Developed | Europe | a1: | 1507.5 | 1831.7 | 1525.6 | 1772.7 | a2: | 0.38 | 0.45 | 0.41 | 0.60 | a3: | 0.94 | 0.91 | 0.95 | 0.81 | a4: | 1.05 | 1.04 | 0.94 | 1.05 | b1: | 0.97 | 0.93 | 0.97 | 0.90 | Size (% | 10% | 10% | 10% | 10% | ADV) | Volatility | 25% | 25% | 25% | 25% | POVRate | %6 | 9% | 9% | 9% | I-Star (bp) | 169.6 | 183.1 | 159.0 | 144.1 | MI (bp) | 18.4 | 27.0 | 21.0 | 24.8 | Table 12.2b Multi-Asset Trading Cost Analysis(2011):( | Parameter | US-LC | US-SC | Liquid ETF | a1: | 0.97 | 1.13 | 0.24 | a2: | 0.38 | 0.45 | 0.38 | a3: | 1.00 | 1.00 | 1.00 | a4: | 1.00 | 1.00 | 1.00 | b1: | 0.97 | 0.93 | 0.99 | Dollars | $10,000,000 | $10,000,000 | $10,000,000 | Volatility | 25% | 25% | 25% | POVRate | 10% | 10% | 10% | I-Star (bp) | 110.9 | 399.6 | 27.7 | MI (bp) | 14.1 | 65.1 | 3.0 /// 1):Qu",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

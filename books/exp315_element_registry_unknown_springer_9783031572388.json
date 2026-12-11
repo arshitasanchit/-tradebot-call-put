@@ -7,7 +7,7 @@
   "total_pages": 222,
   "fig_pages": 124,
   "structures": 50,
-  "ocr_covered": 98
+  "ocr_covered": 124
  },
  "pages": [
   {
@@ -1604,9 +1604,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "4.2Price RiskManagement | 177 |  Portfolio value | VaR | today | future | time | Fig.4.2Determination of Value-at-Risk",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1663,9 +1663,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "4.2PriceRiskManagement | 183 | 4 | normal | t with df=5 | t with df=10 | t with df=100 | probability density | 4 | -2 | 0 | 2 | Fig. 4.9 Comparison of a normal distribution with a t-distribution with 5, 10 and 100 degrees of",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1743,9 +1743,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 4.1Allocation of the creditrisklimitsper tradingpartner depending on the credit rating | Credit rating | Counterpartydefaultrisk | Credit rating number | Credit limit | 1— | -Extremelyhigh | Almostzero | 6.0 to 4.5 | 50million | 2—Very high | Verylow | 4.5 to 3.5 | 30million | 3- | -High | Low | 3.5 to 1.0 | 15million | 4— | -High tomedium | Low tomedium | 1.0 to 0.0 | 7million | 5- | Medium | Medium | 0.0 to - 1.0 | 3million | 6—Low | Medium tohigh | -1.0 to-2.0 | 0.25million | 7- | Verylow | High | 一 | -2.0 to-4.5 | 0 | 8— | -Extremelylow | Very high | 4.5 to - 6.0 | 0",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1763,9 +1763,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "4.4Product Liquidity Risk Management | 195 | quantity | bids | asks | mid quote | price | bid-ask spread | Fig. 4.16 Typical shape of an order book",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1795,9 +1795,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "4RiskManagement | me | Deliveryyear | Volume | Y +1 | 1,264,896 | Y +2 | 341,640 | Y+3 | 96,360 | Y +4 | 0 | Y+5 | 0 | Y+6 | ntities ofshares are ownedbyaninstitution.Tradinginsuch",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1857,9 +1857,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 4.3 Risk management activities and their frequency of execution | Task/activity | Possible frequency | Monitoring of compliance with price risk | At least weekly, depending on the risk attitude or | limits and related reporting including | the type and size of the possible open position | recommendationsfor corrective measures | (for trading companies atleast daily) | Credit rating of business partners | At least once a year | Monitoring of compliance with credit limits | Weekly | and related reporting including | recommendations for corrective measures | Conducting and participating in risk | Once a quarter | committeemeetings | Monitoring, maintenance, quality assurance | Continuously | andfurther development of therisk | management system | Worst-case assessments and determination | Once a quarter | of risk capital requirements for generation, | transport and storage risk | Appr",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1877,9 +1878,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Term | Page | Short explanation | ACER | 117 | European Union Agency for the Cooperation of Energy | Regulators | Administrative risk | 173 | The risk of incorrect information or making incorrect | decisions or performing incorrect activities because of | human error or non-compliance with processes and rules | aFRR | 116 | Automatic frequency restoration reserve | American option | 78 | An option that can be exercised at any time before or at | the expiration date | Arbitrage | 6,33, | Risk-free profits from price differences of the same | 158 | product at thesame time on different marketplaces | Balancing groups | 37 | A virtual energy account that is managed by the | balancing group manager. It can consist of a single or a | collective of market participants | Base load | 13,16, | Electricity delivery is 24 h on each day of the contract's | 31 | delivery period | Bid-ask spread | 20,2",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1897,9 +1899,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(continued) | Term | Page | Short explanation | CHP | 85,101 | Combinedheat andpower | Clean Brown spread | 67 | A product on the energy markets whose payout results | from the difference between the electricity price and the | cost of lignite and CO2 emission certificates | Clean Dark spread | 67 | A product on the energy markets whose payout results | from the difference between the electricity price and the | cost of hard coal and CO2 emission certificates | Clean Spark Spread | 67 | A product on the energy markets whose payout results | from thedifferencebetween theelectricityprice and the | cost of natural gas and CO2 emission certificates | CMOL | 121 | CommonEuropeanmerit orderlist | Combined cycle gas | 84 | A power generation technology that produces electricity | turbine (CCGT) | by using both gas and steam turbines in a sequential | process | Credit exposure | 186 | The total ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1917,9 +1920,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(continued) | Term | Page | Short explanation | Forwards | 25, 44, | An OTC-traded contract specifying the delivery of an | 70 | underlying (for instance electrical energy) at a future | time or in a future period | Free delivery exposure | 186 | The value of the energy quantities already delivered but | not yet paid for | Front year | 156 | The calendar year following the current year | Future | 23, 24, | An exchange-traded contract specifying the delivery of | 25,133, | an underlying (for instance electrical energy) at a future | 194 | time or in a future period | Heavy-tailed | 182 | A probability distribution is heavy-tailed if it has a higher | probability of extreme or rare events, indicating a higher | likelihood of observing values that are far from the | average | Hedging | 33,145 | reducing the risk of an open position by entering a | counter position | Historical simulation | ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1937,9 +1941,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(continued) | Term | Page | Short explanation | mFRR | 94, 114, | Manual frequency restoration reserve | 116 | Monte Carlosimulation | 145,177, | A computational technique that uses random sampling to | 179 | model and analyse complex systems or processes, | providing a range of possible outcomes and their | probabilities | Normal distribution | 179 | A continuous probability distribution | Open cycle gas turbine | 99 | A type of gas turbine power plant that generates | (OCGT) | electricity by burning natural gas in an open cycle process | Open position | 36,156, | The difference between what has been bought and what | 199 | has been sold for a certain delivery period h | Option | 77 | gives someone the right, but not the obligation, to buy or | sell something at a predetermined price at a specific time | (or time points) in the future | Order book | 21 | This contains all bids and asks ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1957,9 +1962,12 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(continued) | Term | Page | Short explanation | Risk management | 198 | The process of managing risk properly | process | Risk-free interest rate | 141 | The theoretical rate of return on an investment with no | risk of financial loss | RR | 119, 124 | RR is the abbreviation for replacement reserve.This is | also known as quaternary reserve and is a reserve in the | Schedule | 27,54 | An important class of non-standardised products, defined | as an energy time series | Short | 26, 32, | Being short on a product means having sold or borrowed | 34 | that product with the expectation that its price will rise | overtime | Spark spread | 66 | Non-standardised,cross-commodity product on the | energy markets. Its payout is the difference between the | electricity price and a fuel price | Speculation | 33 | Strategy where a position was opened in anticipation of a | certainmarketpricedevelopment",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   }
  ],

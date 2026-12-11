@@ -7,7 +7,7 @@
   "total_pages": 242,
   "fig_pages": 86,
   "structures": 112,
-  "ocr_covered": 80
+  "ocr_covered": 86
  },
  "pages": [
   {
@@ -2142,9 +2142,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Performance Attribution | 155 | Exhibit 5.51  Implied portfolio yield changes | 5.6% - 1.0% | -0.59% | Di | 7.8 | 0.5% - 0.1% | Japanese bonds |  -0.4% | 1.0 | 3.2% - 0.2% | US bonds | -0.75% | 4.0 | 3.86% - 0.58% | Total portfolio | -0.62% | 5.3 | Exhibit 5.52  Implied benchmark yield changes | 3.5% - 1.0% | UK bonds | -0.5% | 5.0 | 0.5% - 0.1% | Japanese bonds | = -0.2% | 2.0 | 3.0% - 0.2% | US bonds | -0.93% | 3.0 | 3.00% - 0.59% | Totalbenchmark | -0.62% | 3.9 | In this particular example the overall duration is part of the decision process. The /// lated in Exhibit 5.53: | Exhibit 5.53Notional funds | Overall duration notional fund: | i=n | Dβ × Dbi × W; × -△ybi + c' | i=1 | 5.3 | × (5.0 × 50% × 0.5% + 2.0 × 10% × 0.2% + 3.0 × 40% x 0.93) + 0.59% | 3.9 | =3.87% | Duration-adjustedsemi-notionalfund: | i=n |  D; × w; × -△ybi + c' = 7.8 × 50% x 0.5% + 1.0 × 20% | x 0.2% + 4.0 x 30% x 0",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2172,9 +2172,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "isapositiveeffect,adding0.87%ofvalue. | Exhibit5.54 | Overalldurationallocation | bD -b = 3.87% -3.0% = 0.87% | Exhibit 5.55 calculates the market allocation effects for each category. Since we have /// bondswhich lost 0.14%of value. | Exhibit 5.55Market allocation | i=n | rs - bD = (D; × W; - Dβ× Dbi × Wi) × (-△ybi + △yb) | i=1 | = 3.70% - 3.87% = -0.17% | UK bonds = (D; × W; - Dg × Dbi × W;) × (-△ybi + △yb) | 5.3 | 7.8 x 50% - | × 5.0 × 50% | × (0.5 - 0.62) | 3.9 | = -0.06% | 5.3 | Japanese bonds : | 1.0 x 20% | × 2.0 × 10% | × (0.2 - 0.62) | 3.9 | = 0.03% | 5.3 | US bonds  | 4.0 × 30%  | × 3.0 × 40% | × (0.93 - 0.62) | 3.9 | = -0.14% | Total market allocation = -0.06% + 0.03% - 0.14% = -0.17% | Exhibit 5.56 calculates the security or issue selection effects. The portfolio outper-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2202,9 +2202,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "exposure to low Us interest rates. | Exhibit 5.56 Security (or issue) selection | i=n | D; × w; × (-△yri)- | >D; × w; × (-△ybi) -c+ c' | i=1 | i=1 | = 3.86% - 3.70% - 0.58% + 0.59% = 0.17% | UK bonds = D; × w; x(-△yri + △ybi) = 7.8 × 50% × (0.59% - 0.5%) | = 0.35% | Japanese bonds = 1.0 × 20% x (0.4% - 0.2%) | = 0.04% | US bonds = 4.0 × 30% x (0.75% - 0.93%) | =-0.22% | Total security selection = 0.35% + 0.04% - 0.22% | = 0.17% /// Exhibit 5.57Currency allocation | i=n | W;x (c;+ xi) | W; × (c; + x;) = 0.58% - 0.59% | i=1 | UK bonds = (w; - W;) × (c; + x; - c') | = (50% - 50%) × (0.0% + 1.0% - 0.59%) | = 0.0% | Japanese bonds = (20% - 10%) x (0.0% + 0.1% - 0.59) | = -0.05% | US bonds = (30% - 40%) × (0.0% + 0.2% - 0.59) | = 0.04% | Total currency allocation = 0.0% - 0.05% + 0.04% | = -0.01% | The fixed income attribution effects are summarized in Table 5.29. This type of attribu-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2225,9 +2225,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "and Singer | Burnie,Teder | Geometric | Bain | andKnowles | Multi-currency | geometric | fperformanceattributionmethodologies.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2254,9 +2254,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "There are three ways of losing money - horses, women and taking the advice of | experts: | Horses-thatisthequickest; | women-thatisthemostpleasant;but | takingtheadviceofexperts-thatisthemostcertain. | Apocryphally attributed to M. Pompidou (Hymans and Mulligan, 1980)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -2382,9 +2382,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "200 | Appendix D | Investment Manager ABC | Return Attribution and Risk Attribution Report for Equity Portfolio | XYZ as of 31.03.2001 | Return and Risk Attribution Report for: | PORTFOLIOXYZ | Period: | 1.1.2000 -30.03.2001 | Reference Currency: | EUR | Benchmark: | Customised (refer to Disclosures) | Sector Overweights | Return | Portfolio | -4.45% | Benchmark | -2.89% | Active (Relative) Return | -1.56% | Return Attribution Analys | Non Cyelical Services | by Industry Seetor | Asset Alloction | -0.79% | Stock Selection | -0.52% | tion Tech | Other Effet | -0.25% | eral Industries | Total | -1.56% | Return Attribution Analysis | by Region | Asset Allocation | 0.09% | Basic ladustries | Stock Selection | -2.74% | -4.0% 3.0% -2.0% -1.0% 0.0% 1.0%2.0% 3.0% 4.0%5.0% | Other Effet | 1.09% | Total | -1.56% | Risk Analysis | AttributionAnalysisbyIndustrySector | (end of period) | Portfolio | ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {

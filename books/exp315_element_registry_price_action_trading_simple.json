@@ -7,7 +7,7 @@
   "total_pages": 115,
   "fig_pages": 114,
   "structures": 113,
-  "ocr_covered": 32
+  "ocr_covered": 43
  },
  "pages": [
   {
@@ -669,9 +669,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 4 | 10 Candlestick Patterns to Step-up Your Trading | I will repeat once again. Two things are crucial in price action trading - | 1) Identifying key price levels, and 2) Confirmation or Rejection of the | price, to look for any profitable trade opportunities. | In the last chapter, we have covered different aspects of identifying key |       s     | candlestick patterns used for confirmation/rejection of the price at key price | levels. | Please note, we are not supposed to use these patterns independently. We | need to check for these patterns only at the key price levels. | There are 1ooos of candlestick patterns present in the world of technical | analysis. Do you think studying and memorizing all of them is practically | possible? | Heck, No! isn't it? | Then what is a better way to shortlist them? | It's better to shortlist the candlestick patterns based on two parameters: ",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -689,9 +689,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Engulfing candles tend to signal a reversal of the current trend/swing in | the market. It involves two candles, with the latter candle 'engulfing' the | previous candle's entire body. | Bullish | HighestPrice | Enguifing | ClosingPrice | Smaller | Bearish | Body | Opening Price | LowestPrice | Profiletraders.in | Image 4.1 - Bullish Engulfing Pattern | In the bullish engulfing pattern, the first candle will be a small bearish | candle. The second candle opens below the first bearish candle, trades lower | than the bearish candle, but due to the entry of powerful bulls, it will witness | a close above the bearish candle. Hence, it engulfs the first bearish candle. | It is 'bullish' in nature.",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -709,9 +710,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CEATLTD1D-NSE | Bullish Engulfing | Pattern | 10-1 | Image 4.2 - Bullish Engulfing Pattern in CEAT LTD | 90T | Bullish Engulfing | Pattern | 41:1517-5：301 | Image 4.3 - Bullish Engulfing Pattern in Jacobs Engineering | Image 4.2 and 4.3 are examples of Bullish Engulfing. The price is in | downtrend/swing, and the bullish engulfing pattern appeared at the support",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -729,9 +730,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "trend line. The price rallied on the upside after displaying the bullish | engulfing pattern. | Bearish Engulfing | Engulfing candles tend to signal a reversal of the current trend/swing in | the market. It involves two candles, with the latter candle 'engulfing' the | previous candle's entire body. | Bearish | Engulfing | Highest Price | OpeningPrice | Smaller | Bullish | Body | ClosingPrice | LowestPrice | Profiletraders.in | Image 4.4- Bearish Engulfing Pattern | In the bearish engulfing pattern, the first candle will be a small bullish | candle. The second candle opens above the first bullish candle, trades higher | than the bullish candle. Still, due to the entry of powerful sellers, it will | witness a close below the bullish candle. Hence, it engulfs the first bullish | candle. | It is 'bearish' in nature.",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -749,9 +751,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "STATEOFDANSE | 0257.3g n245.23 L.2x3.0 296.01.60 (-0.808) | BearishEngulfing | Pattern | 11-45:16UT0-5:301 | Image 4.5- Bearish Engulfing Pattern in SBIN | FTYBAIK | 33251333618 | Bearish Engulfing | Pattern | Image 4.6- Bearish Engulfing Pattern in Bank Nifty | Images 4.5 and 4.6 are examples of Bearish Engulfing. The price was in |   de d     n  | resistance trend line. The price fell after forming the bearish engulfing | pattern.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -769,9 +771,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Hammer Pattern | When a stock price trades significantly lower than the open price, it bounces | back due to the sudden entry of bulls. It closes a little below or above the | open price, which results in the Hammer pattern. | If it occurs at a critical support level, then there is a high probability of | reversal in the price chart. | BAJAJ-INANCELTD ID NSE | 15250,H3(3150.2.65.(-1.27) | Hammer | Pattern | 105D13YD1Y | Image 4.7 - Hammer Pattern in Bajaj Finance",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -789,9 +791,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "y515 | . | Hammer | Pattern | Image 4.8 - Hammer Pattern in Nifty | Images 4.7 and 4.8 are examples of a hammer pattern. It derived its name | as the shape looks like a hammer. In this pattern, the lower shadow is at least | twice the size of the real body. | Hanging Man Pattern | It looks similar to the Hammer pattern. However, it occurs at the end of the | uptrend and resembles a hanging man from the top. Hence, it's gets its name. | It indicates the potential reversal of the price from the uptrend. | If it occurs at a critical resistance level, then there is a high probability of | reversal in the price.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -809,9 +811,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EOGGCOMRANYDCbX | Hanging man | Pattern | 1D011Y | 13:08山TC-5-30 | Image 4.9 - Hanging Man Pattern in KELLOGG | TTAPOWERCOUTD1DSE | Hanging | man pattern | Image 4.10 - Hanging Man Pattern in TATA Power | Images 4.9 and 4.10 display a hanging man pattern. In image 4.9, the | price was in an uptrend, and the price displayed the hanging man precisely at | the resistance line. In image 4.10, the trend was down, but the hanging man | appeared at the upswing within the downtrend.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -829,9 +831,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "It indicates that the buyers have lost their strength to push the price to the | upside. Hence, there is a higher probability of price reversing from that | level. | Harami Pattern | Like Engulfing, we have two 'Harami’ patterns - 1) Bullish Harami and | 2) Bearish Harami. | The word ‘Harami’ means a pregnant lady in the Japanese language. | This pattern appears like a pregnant lady, and hence it got this name. | Bullish Harami | BearishHarami | www.profiletradens.in | Image 4.11 - Bullish Harami and Bearish Harami | Bullish Harami includes a big bearish candle first, followed by a small | bullish candle in the middle. It indicates that the selling is over, and there is a | high probability of the price going upward. | Bearish Harami includes a big bullish candle first, followed by a small | bearish candle in the middle. It indicates that the buying is over, and there is | a high probabi",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -849,9 +851,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MARUTI SUZUKI | - | Bullish Haramiat | uoddns | Image 4.12 - Bullish Harami in Maruti | DLFLTD-1D-NSE | 0148.70H151.95L146.00C147.45-0.30(-0.20% | Bearish Harami at | 155.00 | 010 | 155.10 | Resistance | Vol14.303M | Image 4.13 - Bearish Harami in DLF | The images-4.12 and 4.13 show examples for Bullish Harami and | Bearish Harami pattern respectively.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -869,9 +871,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Morning Star Pattern | A morning star pattern consists of three candlesticks, which occur in a | downtrend and often indicate the beginning of the uptrend. | Morning | Star | Pattern | Image 4.14 - Morning Star Pattern",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

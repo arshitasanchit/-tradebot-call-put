@@ -7,7 +7,7 @@
   "total_pages": 170,
   "fig_pages": 106,
   "structures": 5,
-  "ocr_covered": 54
+  "ocr_covered": 65
  },
  "pages": [
   {
@@ -658,27 +658,30 @@
    "p": 92,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " PM | 19,JM | 10,AM | 11,AM | 12,pM | OpenRangeBreakout | (ORBsystem) | Breakout | predefinedrange | (1-houror30-mins) | Image 5.12 - Open Range Breakout (ORB) Concept | As per the ORB strategy, traders take the trade in the direction of the | breakout of the predefined range (1-hour or 30-minutes). | If the price breaks the range high, they go for a long trade, and if the price | breaks the range low, they go for a short trade. | Earlier, this system was giving good results. But, it doesn't show good | results in the current market conditions and now gives many false breakouts | and false breakdowns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 93,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thuy22 | 10,AM | 10:30 AM | Banknifty | failureofORBonthe | (15-min chart) | upsidebreakout | 1-hour | range | Image 5.13 - Failure of ORB on the upside breakout | Wed 23 | 10:30 AM | 12:30 Ps | d Ot·2o | Banknifty | (15-min chart) | 1-hour | range | failure of ORB on the | downside | Image 5.14 - Failure of ORB on the downside breakdown | Looking at images 5.13 and 5.14, it is clear that ORB failed a few times, | and the price displayed a counter move. | In image-5.13, the price traded above the 1-hour range for some time. If a | trader had opted for a long trade, then the price would have hit his stop-loss | Similarly, in image 5.14, the price traded below the 1-hour range two times, | and both times it bounced back.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 94,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Hence, it is necessary to include a filter that avoids these kinds of false | breakouts/breakdowns. | The below filter is helpful to pick only the successful trades (higher | probability) and avoid false moves. | 19 Ju | 10 AM | 11,A | 12,PM | Fue 20 | 10 AM | 11,AM | 12 PM | Open Range Breakout | (ORB system) | Avoid trade if | Take tradeif | thewick is high | the wick is small | predefined range | (1-hour or 30-mins) | Image 5.15 - Filter to avoid false moves in ORB | When the 'wick' of the breakout candle (which breaks the 1-hour range) is | more than 10-20% of the entire body (of the breakout candle), then it is | better to avoid the long trade as there is a high probability of false breakout. | If the wick is less than 10-20%, then we can plan a long trade above the | high of the breakout candle, keeping a stop-loss below the low of the | breakout candle (or 1% from the entry price)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -696,27 +699,31 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "WicK%. | Rang | Wi | Initial | Ending | Accuracy | Profi | Maximum | Losing | Total | ck | Capital | Capital | t | Drawdown | Trades | e | Trades | % | Facto | (continuous) | (10 | r | yrs) | 1- | 20 | 350,00 | 1,007,84 | 48% | 1.12 | 18% | 8 | 1991 | hour | % | 0 | 2 | 1- | 10 | 350,00 | 1,129,38 | 51% | 1.24 | 20% | 8 | 1362 | hour | % | 6 | 1- | 15 | 350,00 | 1,212,84 | 50% | 1.2 | 15% | 7 | 1759 | hour | % | 0 | 一",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 96,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Stochastics above 80 indicates an 'overbought' situation; hence | opt for a short trade. | When it is below 20 it indicates an 'oversold' situation; hence opt | for a long trade. | But that's not the best way to use the Stochastics Indicator. I suggest doing | the opposite of it. | 9 May | 16 8 | 23 May | 13 Jun | 20 Jun | 27 Jun | Jul 2016 | 11,Jul | 18 Ju | Banknifty | (Daily chart) | Any'short'trade has | takenthe stop-loss! | Stochasticsstayed | above80forlongtime! | Image 5.16 - Failure of overbought condition in Stochastics | Image 5.16 shows Stochastics stayed above 80 for a long time after the | breakout. Any short trades at these levels only resulted in a series of | failures.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 97,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "6 Feb | 13 Feb | 20 Feb | VodafoneIdea | (Daily chart) | Any'long' trade has | taken the stop-loss! | Stochasticsstayed | below20forlongtime! | Image 5.17 - Failure of oversold condition in Stochastics | Image 5.17 shows Stochastics stayed below 20 for a long time during the | downtrend. | All the long trades at these levels only resulted in a series of failed trades. | Then what is the right way of using the Stochastics indicator? | The answer is simple. Always look for a ^Long’ trade above 80 and look for | a‘Short’ trade below 20. | In the below case, I only backtested this system for 'Long' trades (with | different levels near 80), and I will leave the back testing work for 'Short' | trades for the readers. | Back Testing Settings | Initial Capital -Rs.350,000 | Trading Instrument - Banknifty Futures | Timeframe - 15 Min chart | Trading Window - 2010 to 2021 | Position Sizing - Fixed",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -734,45 +741,53 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stochasti | Initi | Initial | Ending | Accurac | Profi | Maximum | Losing | Total | C | al | Capita | Capital | y | t | Drawdown | Trades | Trade | Reading | SL | 1 | Fact | (continuous) | S | or | (10 | yrs) | 75 | 0.5 | 350,00 | 1,154,44 | 41% | 1.22 | 28% | 10 | 1489 | % | 0 | 2 | 80 | 0.5 | 350,00 | 1,082,79 | 42% | 1.24 | 23% | 9 | 1256 | % | 0 | 1 | 84 | 0.5 | 350,00 | 1,201,91 | 44% | 1.35 | 12% | ６ | 1030 | %  | 0 | 4 | 75 | 0.2 | 350,00 | 1,235,43 | 26% | 1.36 | 17% | 28 | 1490 | % | 0 | 5 | 84 | 0.4 | 350,00 | 1,180,56 | 40% | 1.37 | 16% | 9 | 1030 | % | 0 | 0",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 99,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Tue 17 | 10,AM | 11,A | 2 PM | Banknifty | Failureofinitiative | (15-min chart) | buy at the open | previousdayhigh | Down move for the | rest of the day! | Image 5.18 - Failure of initiative buy (resulted in downside move) | Above image shows an example of the failure of initiative buying during | the open action. The price opened with a small gap above PDH, and it | appeared like big buyers were involved. | But buyers failed to sustain the momentum in the first candle. Besides, in | the second candle, the price closed below PDH, which confirms the failure | of an initiative buy. Hence, traders can plan a short trade below this candle | low, keeping a stop-loss above the high. | Many traders think that just because of the gap-up open, the price may go | up once again (even after seeing the failure of IB at open). | My logic is elementary. On most trading days, either strong buyers or | ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
    "p": 100,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "3 PM | Fri 20 | 10,AM | 11,AM | 2 PM | Banknifty | (15-min chart) | Failureof initiative | buy at the open | previous day high | Resultedin | sidewaysmove | Image 5.19 - Failure of initiative buy (resulted in sideways move) | Above image shows another example of initiative buy failure. The price | opened with a gap above PDH. | But the buyers clearly failed to carry the momentum on the first candle | itself as it closed below the PDH. So, traders can plan a short trade below | the low of the candle, keeping a stop-loss above the high of the candle. | Please note initiative buying gives good upmove, whereas failure of | initiative buy gives sideways to downside move at a slower pace. Hence | this system doesn't suit naked option buyers, and it works best for option | sellers. | Traders can also use the bearish patterns (as shown in image 5.11) | associated with PDH to confirm the failure ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 101,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Fi 28 | 10 AM | Banknifty | (15-minchart) | price displayed | completeupsidemove | previous day low | Failureofinitiative | sell at the open | Image 5.20 - Failure of initiative sell (resulted in upside move) | Above image shows an example of the failure of initiative selling during the | open action. The price opened close to PDL, and it appeared like big sellers | wereinvolved. | But sellers failed to sustain the momentum in the second candle. Strong | buyers entered in the second candle, and the price bounced back above | PDL. Hence, traders can plan a long trade above this candle high, keeping a | stop-lossbelow the low.",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
    "p": 102,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Banknifty | (15-min chart) | resulted in | sideways move | previousdaylow | Failureofinitiative | SLhithere | sellattheopen | Image 5.21 - Failure of initiative sell (resulted in a sideways move) | Above image shows another example of initiative sell failure. The price | opened with a gap near PDL. | But the buyers entered in the second candle, and they prevented the further | fall. So, traders can plan a long trade above the high of the candle, keeping | a stop-loss below the low of the candle. | However, the price has hit the stop-loss in the 4th candle itself. Hence, we | should always note that the failure of IS will give slower sideways to the | upside move. Therefore this system isn't suited for naked option buyers, | and it works best for option sellers. | Traders can also use the bullish patterns (as shown in image 5.8) associated | with PDL to confirm the failure of initiative s",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 161,
   "fig_pages": 93,
   "structures": 33,
-  "ocr_covered": 52
+  "ocr_covered": 65
  },
  "pages": [
   {
@@ -851,9 +851,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 431 | 400% | 350% | Return | 300% | GrossUncompounded | 250% | 200% | 150% | 100% | 50% | 0% | -50% | 1998 | 1999 | 2000 | 2001 | 2002 | 00 | 700 | 900 | 00 | 800 | 600 | 2010 | 2011 | 2012 | 2013 | 2014 | 15 | 201 | Base Trend Following | +DataProcessingEnhancements | +Trend MeasurementEnhancements | +PositionMappingEnhancements | +PortfolioConstruction | FIGURE 21.6:Aspect's Trend Following Model Simulated Performance | Improvements: January 1999 toJune 2016 | c21431 | 15 March 2017 7:20 PM",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -881,9 +882,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -901,27 +902,28 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 433 | Impact on IR vs 100% Aspect's Model | 100% | %06 | 80% | 70% | 60% | 50% | 40% | %0 | 20% | 80% | %06 | 100% | WeighttoOtherTrendFollowingModel | MOP | HOB | LDSPB | DMI | ..RSI | Turtle-ATR | Turtle-Boll.BO | --Turtle-Donchian | Turtle-3x MA | Z-Score | TrendDeviation | MACrossover | Percentile | FIGURE 21.9: Simulated Impact on Aspect's Model Information Ratio from Adding | OtherTrend Following Models: Jan1999 toJun2016 | c21 433 | 15 March 2017 7:20 PM",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 98,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "436 | EvaluatingTradingStrategies | 1.6 | 1.4 | 1.2 | 1.0 | 0.8 | 0.6 | 0.4 | Vn | 0.2 | 0.0 | -0.2 | 2005200620072008200920102011 | 201220132014 | FIGURE 22.1:A CandidateTrading Strategy | e22436 | 25 February 2017 9:15 PM",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 99,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "438 | Evaluating Trading Strategies | 1.5 | 1.0 | 0.5 | 0.0 | 0.5 | -1.0 | -1.5 | 2005200620072008200920102011201220132014 | FIGURE 22.2:TwoHundred Randomly Generated Trading Strategies | c22438 | 25 February 2017 9:15 PM",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -939,9 +941,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 443 | 0.40 | 0.35 | 0.30 | False Trading Strategies | 0.25 | 0.20 | True Trading Strategies | 0.15 | 0.10MissedDiscoveries | FalseDiscoveries | 0.05 | 0 | 0 | 2% | 4% | 6% | 8% | 10% | 12% | 14% | Annualexcessreturns | 0.40 | 0.35 | 0.30 | False Trading Strategies | 0.25 | 0.20 | True Trading Strategies | 0.15 | 0.10 | Missed Discoveries | False Discoveries | 0.05 | 0 | 0 | 2% | 4% | 6% | 8% | 10% | 12% | 14% | Annualexcessreturns | FIGURE 22.3:Panel A:False Trading Strategies, True Trading Strategies. | Panel B: False Trading Strategies, True Trading Strategies. | c22 443 | 25 February 2017 9:15 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -951,9 +953,11 @@
    "p": 102,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "456 | Black Box Trend Following-Lifting theVeil | 100,000 | MA10×100 | StrategyPerformance | CB50 | S&P500 | BTOP50 | 10,000 | 1,000 | Jan-90 | Jan-92 | Jan-96 | e | Jan-1 | n-94 | n-98 | n-06 | 8 | 0 | The above logarithmic scale chart shows cumulative NAV curves for the two trend following strategies,the SP500 | and theBTOP50. | MA10x100 | CB50 | MA10x100 | (with fees) | CB50 | (with fees) | SP500 | BTOP50 | Annual Compounded | 15.1% | 11.2% | 12.8% | 9.5% | 5.4% | 7.7% | Return | WorstPeak-to-Trough | 28.2% | 24.3% | 33.7% | -29.9% | -52.6% | 13.3% | Drawdown | Annual Standard | 15.8% | 12.6% | 15.3% | 12.2% | 15.0% | 9.5% | Deviation | Annual Return/Max | 0.53 | 0.46 | 0.38 | 0.32 | 0.10 | 0.58 | P/T Drawdown | Sharpe Ratio | 0.68 | 0.55 | 0.56 | 0.43 | 0.07 | 0.37 | (Avg RFR = 4.26%) | c23456 | 15 March 2017 7:25 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -963,18 +967,20 @@
    "p": 104,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "458 | Black Box Trend Following——Lifting the Veil | 4,000 | FIXEDINCOME | SectorPerformanceMA10x100 | FX | EQUITY | COMMODITY | 3,000 | 2,000 | 1,000 | Jan-90 | Jan-92 | Jan-94 | Jan-08 | Jan-10 | c23458 | 15 March 2017 7:25 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 105,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 459 | 4,000 | FIXEDINCOME | Sector Performance CB50 | FX | EQUITY | COMMODITY | 3,000 | 2,000 | 1,000 | Jan-90 | Jan-92 | Jan-94 | Jan-96 | Jan-98 | Jan-00 | Jar | Jar | Jan-06 | Jan-08 | Jan-10 | n-02 | n-04 | MA10x100 | CB50 | MA10x100 | Fixed | Fixed | MA10x100 | CB50 | MA10x100 | CB50 | FX | CB50FX | Income | Income | Equity | Equity | Commodity | Commodity | Annual | 3.0% | 3.1% | 6.3% | 5.7% | 2.9% | 1.9% | 2.5% | 1.9% | Compounded | Return | Worst Peak- | -19.2% | 24.0% | -8.8% | 7.9% | 9.9% | -13.2% | -22.7% | -24.8% | to-Trough | Drawdown | Annual | 6.5% | 6.2% | 6.6% | 6.6% | 6.0% | 6.1% | 7.4% | 7.0% | Standard | Deviation | Annual | 0.15 | 0.13 | 0.72 | 0.73 | 0.29 | 0.15 | 0.11 | 0.08 | Return/Max | P/T Drawdown | Sharpe Ratio | 0.29 | 0.33 | 0.80 | 0.71 | 0.31 | 0.14 | 0.20 | 0.12 | (Avg RFR = | 4.26%) | (Continued) | c23459 | 15 March 2017 7:25 P",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -984,9 +990,11 @@
    "p": 107,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 461 | 13,000 | MA10×100L | Performance of Long vs.Short Trades | CB50L | 11,000 | MA10×100S | CB50S | 9,000 | 7,000 | 5,000 | 3,000 | 1,000 | Jan-90 | Jan-92 | Jan-94 | Jan-96 | Jan-98 | Jan-00 | Jan-02 | Jan-04 | Jan-06 | Jan-08 | Jan-10 | MA10x100 | MA10x100 | CB50 | CB50 | MA10x100 | Long | Short | CB50 | Long | Short | Annual Compounded Return | 15.1% | 12.7% | 2.3% | 12.8% | 11.6% | 1.2% | Worst Peak-to-Trough | 28.2% | 13.7% | 39.9% | 33.7% | 13.6% | 46.1% | Drawdown | Annual Standard Deviation | 15.8% | 12.2% | 8.9% | 15.3% | 12.0% | 8.7% | Annual Return/Max P/T | 0.53 | 0.92 | 0.06 | 0.38 | 0.85 | 0.03 | Drawdown | Sharpe Ratio (Avg | 0.68 | 0.87 | 0.02 | 0.56 | 0.79 | 0.11 | RFR = 4.26%) | (Continued) | c23461 | 15 March 2017 7:25 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -996,18 +1004,22 @@
    "p": 109,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 463 | 100,000 | StabilityofParametersforMovingAverageModels | MA10×75 | MA10×100 | MA10×125 | MA10×150 | MA10×175 | MA10×200 | 10,000 | 1,000 | Jan-90 | Jan-92 | Jan-94 | Jan-96 | Jan-98 | Jan-02 | Jan-06 | Jan-08 | Jan-10 | MA10x75 | MA10x100 | MA10x125MA10x150MA10x175 | MA10x200 | Annual Compounded | 13.0% | 15.1% | 16.3% | 16.2% | 15.6% | 16.2% | Return | Worst Peak-to-Trough | -35.4% | 28.2% | 27.8% | 30.1% | 26.8% | -23.4% | Drawdown | AnnualStandardDeviation | 15.1% | 15.8% | 16.1% | 15.9% | 15.7% | 16.1% | Annual Return/Max P/T | 0.37 | 0.53 | 0.59 | 0.54 | 0.58 | 0.69 | Drawdown | Sharpe Ratio (Avg RFR = | 0.58 | 0.68 | 0.75 | 0.75 | 0.72 | 0.74 | 4.26%) | (Continued) | c23463 | 15 March 2017 7:25 PM",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 110,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "464 | Black Box Trend Following —— Lifting the Veil | MA10x75 | MA10x100 | MA10x125 | MA10x150 | MA10x175 | MA10x200 | Skew | 0.27 | 0.25 | 0.25 | 0.10 | 0.19 | 0.07 | Correlation toSP500 | -14.8% | -14.3% | -14.6% | -13.3% | -13.4% | -12.9% | Alpha to SP500 | 8.9% | 11.0% | 12.2% | 12.1% | 11.5% | 12.1% | Correlation to BTOP50 | 68.8% | 70.2% | 68.8% | 68.3% | 65.2% | 63.2% | Alpha to BTOP50 | 4.9% | 6.7% | 8.0% | 8.0% | 7.6% | 8.2% | Beta to BTOP50 | 1.09 | 1.16 | 1.17 | 1.14 | 1.08 | 1.07 | Avg # of Trades Per Year Per | 4.7 | 4.0 | 3.5 | 3.1 | 2.8 | 2.5 | Market | Avg # of Days Per Trade | 51 | 60 | 68 | 78 | 86 | 95 | 100,000 | StabilityofParametersfor Channel BreakoutModels | CB25 | CB50 | CB75 | CB100 | CB125 | CB150 | 10,000 | 1,000 | Jan-90 | Jan-92 | Jan-94 | Jan-96 | Jan-98 | Jan-00 | Jan-02 | Jar | Jan-06 | Jan-08 | Jan-10 | CB25 | CB50 | CB75 | CB100 | CB125 | CB150 | Annual",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1017,9 +1029,9 @@
    "p": 112,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "466 | Black Box Trend Following—Lifting the Veil | CorrelationofCTAStrategiestoSP500 | MA10×100 | ■CB50 | -14% | 1BTOP50 | -12% | Overall | -12% | SP500>-3% | 6% | 3% | -56% | -55% | SP500<-3% | 45% | -60% | -50% | -40% | -30% | %02 | -10% | -0% | 10% | 20% | Next we consider the absolute returns of the CTA strategies during | the worstfour drawdowns of the SP500.Infourperiodswhen theSP500 | lost a total of over -130%, the CTA strategies made +142% and +166% | c23466 | 15 March 2017 7:25 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
