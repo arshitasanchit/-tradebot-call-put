@@ -1,11 +1,12 @@
 {
  "exp": "exp316",
- "round": "BAKE #51 PHASE-2 book-doctrine coverage ledger (96/96 books)",
+ "round": "BAKE #51 book-doctrine coverage ledger v2 (96/96, gap-fix)",
+ "gap_fix": "8 fulltext-backed books (aronson/cartea/lebeau/pompian/shreve/stock_market_wizard/zone_douglas/trading_in_the_zone) ke page-level TORCH tags missing the (tags sirf fig-OCR se bante the) -> fulltext keyword-scan se sab pages tagged (+4,576 tag instances)",
  "families": {
-  "seekh_formula": "screened: W1 K1/K7 sizing+timing, W2 K2/K9/K10, W3 exits, W4 risk-mults, W5 filters",
-  "direction": "screened: W3/W5 entry+exit timing families (all saturated/KILL)",
-  "protect": "ADOPTED-DOCTRINE: K8 loss-envelope monitor (6+ loss-streak alarm) + K3 fav-shock cap + K4 neighbor-MAX",
-  "loss_kam": "ADOPTED-DOCTRINE: K6 filter-robustness>=2 + K8 envelope; engine blocks already baked (49 active)"
+  "seekh_formula": "screened: W1 K1/K7, W2 K2/K9/K10, W3 exits, W4 risk-mults, W5 filters",
+  "direction": "screened: W3/W5 entry+exit timing (saturated/KILL)",
+  "protect": "ADOPTED-DOCTRINE: K8 envelope + K3 cap + K4 neighbor-MAX",
+  "loss_kam": "ADOPTED-DOCTRINE: K6 robustness>=2 + K8; engine blocks baked (49 active)"
  },
  "books": [
   {
@@ -15,13 +16,18 @@
     "seekh_formula": 2,
     "direction": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "aronson_evidence_based_ta",
    "pages": 544,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 271,
+    "loss_kam": 17,
+    "protect": 2,
+    "direction": 51
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "aziz_day_trade",
@@ -32,7 +38,7 @@
     "protect": 8,
     "direction": 11
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "bacon_portfolio_attrib3",
@@ -43,7 +49,7 @@
     "protect": 8,
     "direction": 30
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "bacon_portfolio_attrib_vdoc",
@@ -53,7 +59,7 @@
     "loss_kam": 9,
     "direction": 6
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "bogle_little_book_common_sense",
@@ -61,7 +67,7 @@
    "tags": {
     "direction": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_aziz",
@@ -72,7 +78,7 @@
     "protect": 8,
     "direction": 12
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_candle_bible",
@@ -83,7 +89,7 @@
     "protect": 20,
     "direction": 127
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_charts",
@@ -93,7 +99,7 @@
     "loss_kam": 2,
     "direction": 4
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_covel",
@@ -104,7 +110,7 @@
     "protect": 22,
     "direction": 75
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_covel_copy",
@@ -115,7 +121,7 @@
     "protect": 22,
     "direction": 75
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_darvas",
@@ -125,7 +131,7 @@
     "loss_kam": 1,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_greenblatt_genius",
@@ -135,7 +141,7 @@
     "loss_kam": 4,
     "direction": 4
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_grimes",
@@ -144,7 +150,7 @@
     "protect": 1,
     "direction": 4
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_kaufman_tsm",
@@ -155,7 +161,7 @@
     "protect": 1,
     "direction": 7
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_logical_trader",
@@ -164,7 +170,7 @@
     "loss_kam": 3,
     "direction": 5
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_market_cycle",
@@ -173,7 +179,7 @@
     "loss_kam": 2,
     "direction": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_market_wizards",
@@ -184,7 +190,7 @@
     "protect": 18,
     "direction": 141
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_minervini_champ",
@@ -195,7 +201,7 @@
     "protect": 5,
     "direction": 8
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_oneil",
@@ -206,7 +212,7 @@
     "protect": 1,
     "direction": 3
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_pivot_boss",
@@ -217,7 +223,7 @@
     "protect": 5,
     "direction": 6
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_random_walk",
@@ -228,7 +234,7 @@
     "protect": 7,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_stock_investing",
@@ -239,7 +245,7 @@
     "protect": 10,
     "direction": 19
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_subtle_art",
@@ -250,7 +256,7 @@
     "protect": 33,
     "direction": 41
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_supertrader_tharp",
@@ -261,7 +267,7 @@
     "protect": 1,
     "direction": 7
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_trade_grow_rich",
@@ -269,7 +275,7 @@
    "tags": {
     "seekh_formula": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_zone2",
@@ -280,13 +286,18 @@
     "protect": 31,
     "direction": 95
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "book2f_zone_douglas",
    "pages": 143,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 24,
+    "loss_kam": 122,
+    "protect": 31,
+    "direction": 95
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "candle_bible",
@@ -297,13 +308,18 @@
     "protect": 20,
     "direction": 127
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "cartea_algotrading_hft",
    "pages": 360,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 319,
+    "loss_kam": 108,
+    "protect": 107,
+    "direction": 186
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "carver_advanced_futures",
@@ -314,7 +330,7 @@
     "protect": 78,
     "direction": 63
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "carver_art_science",
@@ -325,7 +341,7 @@
     "protect": 6,
     "direction": 6
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "carver_leveraged",
@@ -336,7 +352,7 @@
     "protect": 33,
     "direction": 20
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "carver_smart_portfolios",
@@ -347,7 +363,7 @@
     "protect": 11,
     "direction": 5
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "chan_algotrading_winning",
@@ -358,7 +374,7 @@
     "protect": 3,
     "direction": 5
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "charts_book",
@@ -368,7 +384,7 @@
     "loss_kam": 2,
     "direction": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "clenow_following_trend",
@@ -378,7 +394,7 @@
     "loss_kam": 2,
     "direction": 5
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "darvas_2million",
@@ -389,7 +405,7 @@
     "protect": 1,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "davey_building_winning",
@@ -397,7 +413,7 @@
    "tags": {
     "seekh_formula": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "donnelly_currency",
@@ -408,7 +424,7 @@
     "protect": 4,
     "direction": 7
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "encyclopedia_trading_strategies",
@@ -418,7 +434,7 @@
     "loss_kam": 1,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "essentials_portfolio_mgmt",
@@ -428,7 +444,7 @@
     "loss_kam": 7,
     "direction": 3
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "gatheral_volatility_surface",
@@ -439,7 +455,7 @@
     "protect": 2,
     "direction": 5
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "ghosh_low_latency_cpp",
@@ -448,7 +464,7 @@
     "seekh_formula": 5,
     "loss_kam": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "gliner_global_macro",
@@ -459,7 +475,7 @@
     "protect": 2,
     "direction": 10
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "grimes_technical_analysis",
@@ -468,7 +484,7 @@
     "protect": 1,
     "direction": 4
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "harris_trading_exchanges",
@@ -479,7 +495,7 @@
     "protect": 10,
     "direction": 19
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "hilpisch_python_algotrading",
@@ -490,7 +506,7 @@
     "protect": 2,
     "direction": 3
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "hull_derivatives11",
@@ -501,7 +517,7 @@
     "protect": 14,
     "direction": 19
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "ilmanen_expected_returns",
@@ -511,7 +527,7 @@
     "loss_kam": 4,
     "protect": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "kaeppel_option_traders_guide",
@@ -522,7 +538,7 @@
     "protect": 6,
     "direction": 29
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "kaufman_systems_methods",
@@ -533,7 +549,7 @@
     "protect": 1,
     "direction": 10
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "kaufman_tsm6",
@@ -544,7 +560,7 @@
     "protect": 30,
     "direction": 233
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "kissell_science_algotrading",
@@ -555,7 +571,7 @@
     "protect": 10,
     "direction": 4
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "lando_credit_risk",
@@ -564,7 +580,7 @@
     "seekh_formula": 8,
     "loss_kam": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "learn_algotrading_python",
@@ -572,13 +588,18 @@
    "tags": {
     "seekh_formula": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "lebeau_computer_analysis",
    "pages": 251,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 100,
+    "loss_kam": 160,
+    "protect": 77,
+    "direction": 203
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "lec4_perf_attrib",
@@ -589,7 +610,7 @@
     "protect": 3,
     "direction": 11
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "logical_trader",
@@ -598,7 +619,7 @@
     "loss_kam": 1,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "lopez_de_prado_afml",
@@ -609,7 +630,7 @@
     "protect": 42,
     "direction": 38
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "market_cycle",
@@ -618,7 +639,7 @@
     "loss_kam": 2,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "market_wizards",
@@ -629,7 +650,7 @@
     "protect": 18,
     "direction": 141
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "mcneil_qrm",
@@ -639,7 +660,7 @@
     "loss_kam": 2,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "melka_merger_arb",
@@ -649,7 +670,7 @@
     "protect": 1,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "minervini_champion",
@@ -660,7 +681,7 @@
     "protect": 1,
     "direction": 4
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "minervini_trade_like_wizard_demo",
@@ -671,7 +692,7 @@
     "protect": 29,
     "direction": 104
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "oneil_how_to_make_money",
@@ -682,7 +703,7 @@
     "protect": 1,
     "direction": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "pardo_evaluation",
@@ -692,7 +713,7 @@
     "loss_kam": 1,
     "protect": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "penman_fsa",
@@ -703,7 +724,7 @@
     "protect": 1,
     "direction": 11
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "pivot_boss",
@@ -714,7 +735,7 @@
     "protect": 5,
     "direction": 5
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "pole_stat_arb",
@@ -725,13 +746,18 @@
     "protect": 1,
     "direction": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "pompian_behavioral_finance",
    "pages": 354,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 106,
+    "loss_kam": 196,
+    "protect": 34,
+    "direction": 228
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "price_action_trading_shantharaj",
@@ -742,7 +768,7 @@
     "protect": 18,
     "direction": 71
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "price_action_trading_simple",
@@ -753,7 +779,7 @@
     "protect": 18,
     "direction": 71
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "random_walk",
@@ -763,7 +789,7 @@
     "loss_kam": 5,
     "protect": 7
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "schofield_commodity",
@@ -774,13 +800,18 @@
     "protect": 5,
     "direction": 17
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "shreve_stoch_calc2",
    "pages": 570,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 555,
+    "loss_kam": 213,
+    "protect": 96,
+    "direction": 117
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "sinclair_volatility_trading",
@@ -791,7 +822,7 @@
     "protect": 8,
     "direction": 11
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "ssrn_3232392",
@@ -800,7 +831,7 @@
     "seekh_formula": 4,
     "loss_kam": 9
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "ssrn_4796556",
@@ -809,7 +840,7 @@
     "seekh_formula": 1,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "steenbarger_psychology",
@@ -818,7 +849,7 @@
     "seekh_formula": 1,
     "direction": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "stock_investing_individuals",
@@ -829,7 +860,7 @@
     "protect": 10,
     "direction": 21
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "stock_market_genius",
@@ -837,13 +868,18 @@
    "tags": {
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "stock_market_wizard",
    "pages": 353,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 172,
+    "loss_kam": 144,
+    "protect": 39,
+    "direction": 168
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "subtle_art_intraday",
@@ -854,7 +890,7 @@
     "protect": 33,
     "direction": 41
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "super_trader",
@@ -865,7 +901,7 @@
     "protect": 1,
     "direction": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "systematic_trading",
@@ -876,7 +912,7 @@
     "protect": 28,
     "direction": 77
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "trade_and_grow_rich",
@@ -884,13 +920,18 @@
    "tags": {
     "loss_kam": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "trading_in_the_zone",
    "pages": 143,
-   "tags": {},
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "tags": {
+    "seekh_formula": 24,
+    "loss_kam": 122,
+    "protect": 31,
+    "direction": 95
+   },
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "trend_following_covel",
@@ -901,7 +942,7 @@
     "protect": 22,
     "direction": 75
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "tsam_unknown",
@@ -912,7 +953,7 @@
     "protect": 1,
     "direction": 10
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "tsay_fin_time_series",
@@ -923,7 +964,7 @@
     "protect": 6,
     "direction": 103
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "tuckman_fixed_income",
@@ -932,7 +973,7 @@
     "seekh_formula": 5,
     "protect": 1
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "unknown_4c703736",
@@ -941,7 +982,7 @@
     "loss_kam": 1,
     "protect": 2
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "unknown_ilide_pr0d3c",
@@ -950,7 +991,7 @@
     "seekh_formula": 8,
     "loss_kam": 3
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   },
   {
    "book": "unknown_springer_9783031572388",
@@ -961,8 +1002,8 @@
     "protect": 4,
     "direction": 3
    },
-   "bake_status": "DOCTRINE-TESTED phase-1+2 (families above)"
+   "bake_status": "DOCTRINE-TESTED phase-1+2"
   }
  ],
- "summary": "96/96 books tag-backed, 0 structure-only"
+ "summary": "96/96 books bake-able-tag-backed"
 }

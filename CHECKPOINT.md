@@ -7105,3 +7105,14 @@ DOC-VR25 vol_rising 2.5 monitor (no-bake, dono-era positive-par-thin).
 **Verify**: baseline UNTOUCHED (101t +6203.68 / 59.4% / -217.42; 10y +25538.47/4322t).
 **Next**: idle — naya bake = naya data/seekh ya user-directed. Pending user-side:
 kaggle.json (parquet re-download), key rotation decision, Minervini full edition.
+
+## [exp316] BAKE-LAYER GAP-FIX — 8 fulltext-backed books ke page-level TORCH tags (user audit se pakda)
+
+**Gap**: aronson/cartea/lebeau/pompian/shreve/stock_market_wizard/zone_douglas/trading_in_the_zone
+ke registries me bake-able tags ZERO the (tags fig-page OCR se bante the; fulltext-backed books
+ke text-pages tag nahi hue the). Reading 100% thi, bake-TAG layer me gap tha.
+**Fix**: fulltext keyword-scan (same TORCH_KW) se sab pages tagged: +4,576 tag instances
+(shreve 555 seekh_formula, cartea 319, aronson 271...). titz ke liye --- PAGE --- marker handle.
+**Verify sweep**: 96/96 books bake-able-tag-backed, zero=[] | TOTAL tags ab 21,592
+(seekh 3,982 / loss_kam 2,561 / direction 3,239 / protect 1,122 / structure+no_kw 10,688).
+**Verify**: baseline UNTOUCHED (101t +6203.68 / 59.4% / -217.42).
