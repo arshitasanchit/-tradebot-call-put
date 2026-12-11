@@ -6992,3 +6992,17 @@ till core; ILAAJ alternatives); TORCH 4-sawaal har fig-page pe. Bake-bar 5/5 + M
 GAUNTLET dwar: is sweep se DIRECT engine change nahi - bake-koshish queue STATE.next_action me.
 **Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42); read/audit-only round.
 **Next**: baking DEFERRED till user go (10 candidates + exp315 tags queue).
+
+## [NAMING] exp315 read-ka-official-naam (user-ratified): SAMPURN TINKA READ (STR)
+
+**Definition**: Har book, har page, har tinka - text, diagram, formula, image, graph, bar,
+koi bhi structure jo bana/likha/printed hai - sab padha, sab tagged, ZERO-MISS.
+
+**3-level standard**:
+- T-1 TEXT: har page ka text zero-miss (fulltexts/b-batches)
+- T-2 STRUCTURE: har element ka census (raster imgs + vector clusters: bars/table_grid/
+  diagram/chart_axes/curves) - exp315_element_registry_<stem>.json x61
+- T-3 ANDAR: har figure ke andar ka content OCR (axes/legends/numbers) - 10,277 fig-pages
+
+**Status**: exp315 = pehla complete STR sweep (25,226 pages, 4,322 structures, 3,790 torch
+tags). Aage har nayi book isi STR standard se padhi jayegi (Universal Mantra + TORCH ke saath).
