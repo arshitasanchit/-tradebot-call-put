@@ -7,7 +7,7 @@
   "total_pages": 161,
   "fig_pages": 93,
   "structures": 33,
-  "ocr_covered": 31
+  "ocr_covered": 44
  },
  "pages": [
   {
@@ -532,9 +532,9 @@
    "p": 56,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "226 | Holy Grails | Another psychological | aspectthat drivesmeto use | timingtechniquesonmy | portfolio is understanding | myselfvellenoughtoknote | thatIcould neversitina | buy and hold strategyfor | teoyears during 1973 and | 1974, swatch my portfolio | go doren48percent and do | nothing,hoping it swould | come back someday. | Tom Basso | Al Capone (lef) and Frank Mast | Whenever sve see evidence | that ourrulesare even | remotely correct,our sense | of security is boosted.When | vearefacedveithevidence | contrary to our rules, | wequicklyrationalizeit | areay.3 | With the titlealone[Dow | 36,000] causing hysterics, | placingthis onyourcoffee | tableeillelicit yourguests | to share theirbestDot-com | horror story.Hove they | invested their S100,000 | second mortgage in Cisco | Systems atS80after | reading about it,waiting | for it to become S500(as | predicted in this very book) | onl",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -550,36 +550,37 @@
    "p": 60,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Principles | 271 | LynxAsset Management, | ehichusesmathematical | modelsto decidewhen | and swhich securities to | buy and sell, posted a 5.1 | percentgain on[Brexit] | Friday in one of itsfunds. | CapitalFund Management, | aS7billionfirm inParis, | gained4.2percentthatday | in its Discusfund,hile | SystematicaInvestments, | theS10.2billionfundrun | by Leda Braga,gained | 1.35percent in its main | BlueTrendfund. | Bloomberg | The computermodel tells | usehentogetinandwhen | to get out.The computer | understandshatthe | price is telling us about the | trendofthemarket.All of | the systems are designed | torisk modest amounts | of capital and to stay | eith swinners as long as | possible. | Ken Tropin | c10271 | 20 March 2017 10:07 PM",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 61,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend FollowingResearch | 385 | TulipPrices:1636-1637 | 250 | 200 | 150 | 100 | 50 | Nov 1636 | Dec1636 | Jan 1637 | Mar 1637 | Apr 1637 | FIGURE 19.1: A standard price index for tulip bulb prices Source: Thompson (2007). | c19385 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 62,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 387 | 100,000,000 | 10,000,000 | 1,000,000 | 100,000 | 10,000 | 1,000 | 100 | 10 | 0.1 | 1800 | 1850 | 1900 | 1950 | 2000 | S&PIndexS&PTotalRetumIndex | FIGURE19.2:Ahistoricalplotof theS&P500IndexandS&P500Total Return | Indexfrom1800to2013inlogscale | 90 | 80 | 70 | 60 | 50 | 40 | 30 | 20 | 10 | 0 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 | 1900 | 2000 | FIGURE19.3:The number of included markets in therepresentative trend following | programfrom1300to2013 | c19387 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 63,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "388 | A Multicentennial View of Trend Following | 1036 | 1030 | 1024 | 1018 | 1012 | 106 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 | 1900 | 2000 | FIGURE 19.4:Cumulative (log)performance of the representative trend following | porfolio from 1300 to 2013 | e19388 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -589,72 +590,73 @@
    "p": 65,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "390 | A Multicentennial View of Trend Following | 25 | 20 | 15 | Yield | % | 10 | 1300 | 1400 | 1500 | 1600 | 1700 | 1800 | 1900 | 2000 | FIGURE 19.5:The GFD Long-Term Government Bond Yield Index from 1300 to 2013 | Source: Global Financial Data. | TABLE19.2:Performance of TrendFollowing over Different Interest RateRegimes | from1300to2013 | High IR | Low IR | Rising IR | Falling IR | AverageReturn (annual) | 15.5% | 10.6% | 11.9% | 14.4% | Standard Deviation | 9.9% | 12.2% | 11.2% | 11.1% | (annual) | Sharpe Ratio | 1.56 | 0.86 | 1.06 | 1.30 | e19390 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 66,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend FollowingResearch | 391 | 40% | Rate | 30% | AnnualInflation | 20% | 10% | 0% | -10% | -20% | 1720 | 1760 | 1800 | 1840 | 1880 | 1920 | 1960 | 2000 | FIGURE 19.6:A composite annual inflation rate for the United States and the United | Kingdom from 1720 to 2013 Source: Global Financial Data. | e19391 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 67,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "392 | A Multicentennial View of Trend Following | TABLE19.3:PerformanceforTrend Following in DifferentInflationaryEnvironments | during the Period from 1720 to 2013 | Inflation<5% | 5%<Inflation<10% | Inflation>10% | Average Return | (annual) | 10.4% | 10.1% | 14.9% | Standard Deviation | (annual) | 12.0% | 9.90% | 14.6% | Sharpe Ratio | 0.87 | 1.02 | 1.02 | 400 | 300 | 200 | 100 | 1928 | 1929 | 1930 | FIGURE 19.7: The Dow Jones Industrial index during the 1929 Wall Street Crash | (Black Monday)Source: Global Financial Data. | e19392 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 68,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 393 | 200 | Performance | 180 | 160 | mulative | 140 | 120 | 100 | 80 | FIGURE19.8:Cumulativeperformance for therepresentative trend following system | pre and post the 1929Wall Street Crash (Black Monday).The data period is | October1928toOctober1930. | e19393 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 69,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "394 | A Multicentennial Viewof Trend Following | 4% | Return | 2% | %0 | Monthly | -2% | 4% | -6% | -8% | -10% | -12% | -14% | 0 to-2%-2to-4%-4to-6%-6to-8%-8 to-10%<-10% | =Equities ·Trend Following | 3% | 2% | Return | 1% | 0% | Monthly | -1% | -2% | 3% | -4% | -5% | -6% | 0 to-1% | -1to-2%-2to-3%-3 to-4%-4to-5%<-5% | =Bonds·Trend Following | FIGURE19.9:Average monthly returns for therepresentative trend following system | during downperiods in equity and bond porfolios | e19394 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 70,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend FollowingResearch | 395 | 4% | 0% | Return | 4% | Monthly | -8% | 12% | 16% | -20% | 0 to 2% | 2 to 4% | 4 to 6% | 6 to 8% | -8to-10% | <-10% |  Equities  Trend Following TF (Equity Long Bias) | FIGURE 19.10:Average monthly returns for trend following when the equity index is | down.Conditional performance is plotted for both with and without along bias to | the equity sector. | e19395 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 71,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "396 | AMulticentennial View of Trend Following | 0.025 | 0.02 | 0.015 | 0.01 | 0.005 | 3 | 1913196219632013 | FIGURE 19.11:The\"CTA Smile\": Quintile analysis of trend following for 1913- | 1962 and 1963-2013.Returns are sorted by quintiles of equity performance | from 1 (worst) to 5 (best). | e19396 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 72,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trend Following Research | 397 | 0.035 | 0.03 | 0.025 | 0.02 | 0.015 | 0.01 | 0.005 | 2 | 3 | 5 | 1913-1937 | ■1938-1962 | 0.018 | 0.016 | 0.014 | 0.012 | 0.01 | 0.008 | 0.006 | 0.004 | 0.002 | 2 | 3 | 5 | 1963-1987 | ■1988-2013 | FIGURE 19.12: The \"CTA Smile\": Quintile analysis of trend following for 1913-1937 | 1938-1962, 1963-1987, and 1988-2013.Returns are sorted by quintiles of | equity performance from 1 (worst) to5 (best). | c19397 | 15 March 2017 6:43 PM",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {

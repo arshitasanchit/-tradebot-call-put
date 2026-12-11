@@ -7,7 +7,7 @@
   "total_pages": 1232,
   "fig_pages": 274,
   "structures": 151,
-  "ocr_covered": 108
+  "ocr_covered": 143
  },
  "pages": [
   {
@@ -2714,9 +2714,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "theresultingDRFvalue.Considerthefollowingexample: | Open | High | Low | Close | DRF | △RFS | ZADRF | Monday | 43.00 | 44.00 | 40.00 | 41.00 | 0.25 | Tuesday | 42.00 | 42.00 | 39.00 | 40.00 | 0.17 | -0.17 | -0.17 | Wednesday | 38.50 | 38.50 | 38.00 | 38.00 | 0.00 | +0.17 | 0.00 | Thursday | 42.00 | 42.00 | 39.00 | 40.00 | 0.17 | -0.33 | -0.33 | Friday | 40.00 | 43.00 | 40.00 | 42.00 | 0.83 | +0.50 | +0.17 | NotethatonWednesday,theDRFindicatesthatthemomentumhasreversed,butin",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2734,9 +2734,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Open | High | Low | Close | DRF | △DRF | Z△DRF | Monday | 43.00 | 44.00 | 40.00 | 41.00 | .25 | Tuesday | 42.00 | 42.00 | 39.00 | 40.00 | .17 | -.17 | -.1 7 | Wednesday | 38.50 | (40.00) | 38.00 | 38.00 | .37 | +.04 | .13 | Thursday | 42.00 | 42.00 | (38.00) | 40.00 | .25 | -.12 | -.25 | Friday | 40.00 | 43.00 | 40.00 | 42.00 | .83 | +.58 | +.33 | Linking the Current Day with the Prior Day",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2808,9 +2808,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ABLE9.4 | EquatlonsforVelocityandAcceleratlon | BasicEquation | Velocityatx | Accelerationatx, | Straightline | yt=a+bxt | Vt=b | at=0 | Curvilinear | y.=a+bx+cx² | Vt=b+2cxt | at=2c | Logarithmic | Yt=logaxt | Vt= (logae)/xt or Vt= 1/(xt In a) a=-1 / (x²Ina) | (basea) | Logarithmic | Yt= In xt | Vt=1/xt | a,=-1/x²",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2838,9 +2838,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ollowingarethepossiblecombinationsthatcanoccur: | Velocity | Acceleration | PriceMovement | + | + | Priceismovingupatanincreasingrate | + | 0 | Priceismovingupataconstantrate | + | Priceismovingupatadecreasingrate | 0 | 0 | Priceisstatic | + | Priceismovingdownatadecreasingrate | 0 | Priceismovingdownataconstantrate | Priceismovingdownatanincreasingrate | Jsing acceleration,achange of velocity(or momentum)canbe detected o) /// 2. Another price series is shown with its first and second differences as | Time | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Series | 10 | 15 | 20 | 30 | 45 | 50 | 45 | 35 | 25 | 20 | 25 | 40 | Velocity | +5 | +5 | 01+ | +15 | +5 | -5 | -10 | -10 | -5 | +5 | +1 5 | Acceleration | 0 | +5 | +5 | -10 | -10 | -5 | 0 | +5 | +10 | +10",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2909,9 +2909,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAP TER | 10 | Seasonality and | Calendar Patterns",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2968,9 +2968,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "50% | Jan | 40% | Feb | 30% | Mar | Apr | 20% | May | 10% | Jun | inr | 0% | Aug | -10% | Sep | -20% | Oct | Nov | -30% | 135791113151719212325272931333537 | Dec | FIGURE1O.9 | Cottonpercentagemonthlychanges,sorthighesttolowest.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2991,9 +2991,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.04 | 0.03 | 0.02 | 0.01 | Averag | Averag | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 9 | 10 | 11 | 12 | -0.01 | -0.02 | -0.03 | FIGURE1O.10 | Seasonpatternofwheatusingthemethodofyearlyavera",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3020,9 +3020,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MethodofLinkRelatives | 1.130 | 1.080 | 1.030 | (4) Inde | (3)Cor | 1.0 | (2)Cha | 0.930 | (1) Link | 0.880 | Lo",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3052,9 +3052,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "15.0% | 10.0% | 5.0% | Origina | 0.0% | 1966- | 2001- | -5.0% | -10.0% | -15.0% | JanFebMarAprMayJunJulAugSepOctNovDec | 10.14 | Changesin | patternsforwheat.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3078,9 +3078,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "U.S. pod | development | U.S. | pollination | (Very high) | S.African, | U.S. | Argentine | U.S. | harvest | pollination | S.Hem.pod | freeze | season | development | U.S. | Sensitivity | planting | (Verylow) | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec | Jan | FIGURE10.16 | Weathersensitivityforsoybeansandcorn.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3119,9 +3119,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1400 | 1200 | 1000 | 800 | Seasor | 600 | Seasor | 400 | Total 1 | 200 | Bear | AlI | 0 | -200 | -400 | 2006",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3139,9 +3139,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "150 | 100 | 50 | Mar | 0 | Jun | Sep | -50 | Dec | -100 | -150 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3159,9 +3159,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "500.00 | 400.00 | 300.00 | 200.00 | Seasor | 100.00 | Seasor | 0.00 | Total 1 | 100.00 | 200.00 | 300.00 | 1992 | 1994 | 6 | 8 | 000 | 2002 | 2004 | 900 | 2008 | 9 | 9 | 201 | 0 | 6 | 6 | 2 | 2 | 2 | 2",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3188,9 +3188,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ".7 | .00 | 0.50 | 999 | -1.07 | -5.63 | 5.62 | 19.24 | -6.80 | 4.90 | -4.95 | -9.65 | -7.05 | 16.51 | 4.13 | 10.09 | 000 | 19.70 | 1.71 | 42.38 | 6.84 | -16.32 | -7.23 | 25.04 | -0.76 | -0.18 | 0.00 | 2.11 | 17.19 | 001 | -0.26 | -14.94 | 5.62 | 8.51 | 2.31 | -7.34 | -2.71 | -8.99 | -40.17 | -4.91 | 17.36 | 4.40 | 002 | 11.84 | 4.65 | 1.19 | 18.71 | -2.42 | -19.52 | 2-33.69 | -8.86 | 5-58.98 | 12.92 | 64.19 | -14.84 | 003 | -56.06 | -19.31 | -10.26 | 113.33 | 41.52 | 73.50-15.00 | 17.65 | 4.09 | 15.98 | -3.39 | 0.94 | 004 | 26.64 | -7.32 | -16.25 | 5-10.84 | 1.50 | 5.12-30.39 | 6.05 | -18.01 | 5.32 | 16.97 | 21.26 | 005 | -21.46 | -1.28 | 26.03 | 2.15 | 23.21 | -6.12 | 16.02 | -10.39 | 9-11.20 | 20.84 | 25.02 | 31.62 | 006 | 2.11 | 10.57 | 7.77 | -8.91 | 0.08 | 3.08 | 13.45 | -6.14 | 12.06 | 22.47 | 12.77 | -5.41 | 007 | 22.56 | -8.02 | -10.65 | -14.32 | 8.66 | -7.05 | -6.34 | -0.69 | -9",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3230,9 +3230,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.13 | Seasonal Calendar | Jan Soybeans | Soybeans | /Soybeans | Wheat | May Wheat | Jul Wheat | Sep Wheat | Wheat | Mar Corn | May Corn | SepCorn | Dec Corn | Mar Oats | May Oats | Jul Corn | Sep Oats | Jul Oats | Dec Oats | Mar | Dec | Mar | May | 1 Jan | 76 | 29 | 66 | 66 | 29 | 2 | 66 | 66 | 3 | 66 | 22 | 23 | 37 | 66 | 4 | 27 | 33 | 37 | 37 | 5Feb | 31 | 35 | 37 | 31 | 66 | 6 | 27 | 64 | 75 | 66 | 7 | 35 | 31 | 37 | 33 | 8 | 35 | 29 | 22 | 27 | 27 | 70 | 9Mar | 66 | 35 | 31 | 25 | 23 | 37 | 37 | 35 | 10 | 27 | 37 | 31 | 11 | 72 | 35 | 35 | 23 | 29 | 12 | 37 | 13Apr | 66 | 66 | 72 | 79 | 76 | 64 | 81 | 78 | 14 | 77 | 66 | 64 | 70 | 15 | 37 | 33 | 35 | 16 | 33 | 25 | 37 | 26 | 17 | 27 | 22 | 22 | 18May | 37 | 29 | 18 | 83 | 76 | 19 | 35 | 82 | 76 | 20 | 70 | 66 | 33 | 21 | 37 | 33 | 66 | 22 Jun | 37 | 31 | 29 | 37 | 64 | 35 | 23 | 33 | 33 | 35 | 76 | 35 | 28 | 37 | 37 | 24 | 76",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3260,9 +3260,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.13 | (continued) | Meal | Mar Soybean Meal | May Soybean Meal | Meal | Meal | Meal | I!O | May Soybean Oil | I!O | Dec Soybean Oil | 1!O | Feb Live Cattle | Cattle | JunLive Cattle | Aug Live Cattle | Aug Soybeans | Nov Soybeans | Oct Live Cattle | Jul Soybeans | Sep Soybeans | JanSoybean | Jul Soybean | SepSoybean | DecSoybean | Soybean | JulSoybean | Sep Soybean | Apr Live | Mar | 37 | 33 | 35 | 64 | 64 | 66 | 64 | 29 | 77 | 66 | 64 | 37 | 33 | 66 | 66 | 66 | 66 | 64 | 70 | 28 | 37 | 37 | 70 | 64 | 62 | 64 | 76 | 37 | 66 | 75 | 64 | 64 | 66 | 76 | 64 | 35 | 33 | 37 | 35 | 66 | 35 | 23 | 23 | 35 | 77 | 76 | 66 | 66 | 64 | 70 | 70 | 66 | 66 | 66 | 37 | 35 | 66 | 70 | 37 | 33 | 37 | 64 | 70 | 70 | 72 | 72 | 76 | 71 | 64 | 63 | 70 | 66 | 64 | 66 | 76 | 25 | 37 | 64 | 75 | 66 | 23 | 29 | 17 | 33 | 66 | 36 | 29 | 29 | 70 | 64 | 66 | 75 | 27 | 64 | 33 | 70 | 64 | 66 | 64 | 70 | 70 | ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3290,9 +3290,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.13 | (continued) | MarFeeder Cattle | AprFeeder Cattle | Sep Feeder Cattle | OctFeeder Cattle | NovFeeder Cattle | Feb Pork Bellies | Mar Pork Bellies | May Pork Bellies | Aug Pork Bellies | Dec Live Cattle | Feb Live Hogs | Apr Live Hogs | Aug Live Hogs | Dec Live Hogs | Jul Pork Bellies | Jun Live Hogs | Jul Live Hogs | Oct Live Hogs | MarCocoa | May Cocoa | Jul Cocoa | DecCocoa | 1lan | 66 | 64 | 37 | 2 | 70 | 77 | 76 | 70 | 66 | 3 | 66 | 66 | 80 | 76 | 66 | 64 | 64 | 35 | 33 | 4 | 73 | 64 | 66 | 62 | 5Feb | 70 | 64 | 66 | 64 | 81 | 6 | 66 | 64 | 37 | 64 | 7 | 35 | 35 | 33 | 8 | 20 | 36 | 35 | 66 | 66 | 66 | 9 Mar | 80 | 80 | 70 | 63 | 66 | 70 | 75 | 66 | 10 | 63 | 70 | 11 | 35 | 33 | 64 | 35 | 27 | 27 | 12 | 37 | 63 | 73 | 66 | 68 | 13Apr | 66 | 70 | 64 | 79 | 14 | 72 | 90 | 80 | 63 | 90 | 77 | 78 | 87 | 71 | 33 | 31 | 38 | 15 | 80 | 81 | 72 | 66 | 33 | 66 | 78 | 66 | 16 | 8",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3320,9 +3320,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.13 | (continued) | Jan Orange Juice | Sep Orange Juice | Nov Orange Juice | Jan Lumber | MarLumber | May Lumber | May Coffee | Mar Cotton | MayCotton | Jul Lumber | SepLumber | Nov Lumber | MarSugar | May Sugar | Mar Coffee | Sep Coffee | Dec Coffee | JulCotton | OctCotton | DecCotton | Jul Sugar | OctSugar | 31 | 75 | 87 | 86 | 66 | 35 | 77 | 70 | 63 | 75 | 66 | 28 | 37 | 27 | 18 | 2715 | 64 | 30 | 69 | 35 | 35 | 66 | 35 | 33 | 69 | 64 | 35 | 63 | 63 | 72 | 81 | 71 | 69 | 69 | 66 | 70 | 66 | 91 | 75 | 63 | 15 | 64 | 63 | 35 | 72 | 33 | 70 | 35 | 37 | 18 | 37 | 92 | 35 | 29 | 33 | 62 | 72 | 35 | 36 | 25 | 66 | 64 | 64 | 70 | 68 | 21 | 7 | 28 | 72 | 28 | 70 | 66 | 72 | 30 | 35 | 16 | 25 | 31 | 64 | 29 | 37 | 36 | 36 | 33 | 33 | 37 | 35 | 31 | 33 | 26 | 29 | 12 | 16 | 27 | 37 | 36 | 80 | 75 | 83 | 72 | 35 | 35 | 69 | 30 | 22 | 66 | 33 | 70 | 75 | 15 | 25 | 35 | 31 | 64 | 70 | 75 |",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

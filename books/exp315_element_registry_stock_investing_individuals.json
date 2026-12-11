@@ -7,7 +7,7 @@
   "total_pages": 361,
   "fig_pages": 293,
   "structures": 188,
-  "ocr_covered": 214
+  "ocr_covered": 224
  },
  "pages": [
   {
@@ -3370,9 +3370,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Indiv | Two kinds of Valuation | P/E,P/B,EV/EBITDA and other ratios | Discountedcashflowmethod isused | are used | RelativeValuation | Absolute Valuation | ValuationmethodwhichusesratiosValuationisdonebyestimatingthe | andcompareswithitsownpastor | currentvalueofallprofitsandcash | with direct competitions. | the company will generate in the | future. | Here the analyst does not try to estimateComparison is not done by the analyst.An | the exact value of the asset. Just analyses,exact value of the company is estimated by | whether they are comfortable buying or not. | the analyst. | Let'slookatanexampleofhow,inrelativevaluation,wedon'tneedanabsolute /// number,butbycomparisionwewdecideifashareiscorrectlypriced. | 2021 | 2022 | WZEBRALEARN | TATA | share is | beingtradedat | Rs2 | Rs 2.5 | EPS=Rs.1O | EPS=Rs.16 | TATAmotorswastrading atapricetoearningsof 10in2021and in2022at16.Sowecansay ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3400,9 +3400,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NowletuscompareTATAwithitscompetitorsinthecurrentscenario.Letuscomparetheirprices | StockInvestingforIr | toearnings. | Rs 19 | Rs 16 | Rs 22 | TATAShare | v/s its | Competitors | Rs 21 | Rs26 | Rs 24 | ThisimpliesthatfirmsfromasimilarindustryaretradingataPEof19-26. /// thepurchaseofshares. | patience and avoid purchasing the stock at that very moment. | If thecompanyisrelativelycheaperitcanbeduetochangesin | thecompanyorsentimentalfluctuationsinmarketvalue. | Historically | Historically | No Change | WZEBRALEARN | Expensive | Cheaper | Wait&Avoid | Find Reasons | BUY | Purchasing | 259",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -3420,9 +3420,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stock Investi | performancevalue for the company. | If the current market price | Market Price | is Rs 70, we can conclude | is Rs.70 | that the market value is | lower than the real value. | Company A's | Worth Rs.100 | If | If the current market price | Market Price | is Rs 140, then the firm is | trading at an expensive | is Rs.140 | price. The price has an | inbuilt sentimental value | of Rs 40 in this case | Our | Market | Conclusion | Assumption | Scenario",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3472,9 +3472,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Across Time | Across Geography | Across Industry",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3505,9 +3505,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockInvesting | Nifty 50 companies. It essentially tells us what price-to-earnings ratio is the market index trading for? | P/e? | What is | P/E Formula:Market cap of any company/Total earnings of the company in years | NIFTYP/EFormula:Niftyvalue/Weighted earnings ofall NIFTYcompanies | P/E | Price / | Earnings | -standsforPricewhich basically | -standsforEarningpershare | meanstheCurrentMarketPrice | In other words, how much money does each share earn? | InCaseofReliance. /// narket.So,thismeansthattheP/Eratioofrelianceis2200/100=22x.Thereforethisessentially | neansthatapersonmustinvestRs22inReliancetoearnaprofitofRs1fortheirshare. | InCaseof | Whilemarketshareisameasureofthecompany'ssentimental | Reliance | value,earningsshowhowwellabusinessanditsproducts/services | areperforming. | Wemustcompareonefundamentalitemandonemarketrelated | item.So,intheinstanceofReliance,wecouldarguethatth",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -3525,9 +3526,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stock Investing for Individuals | Conclusion Higher-quality of earnings with less risk and more predictability | are valued higher and givenhigher multiples.On the other | hand,a higher multiple also suggests that the stock is more | expensive. So, higher multiple can mean both expensive as well | as quality,weneed toevaluate. | Let's examine a mediocre business. | TheP/Eof a company with earnings per share of 100 rupees and a market price of 700 rupees | is 700/100 =7x. | P/E ofcompany A = 700 /100 = 7x | Now here,there are two possibilities.We can either conclude that the companyis orthat the share | has alow-quality of earnings due to some risk.This requires analysis.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -3545,9 +3547,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "stance,themarketvalueofNiftyis17ooo. | Nifty | P/E | 17000 | 1000 | 17x | 二 | may be obtained from NSE INDlA website for various indexes such as small-cap,",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -3565,9 +3567,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Should we buy HDFC Ltd. shares | at current levels? | Is Reliance an over-priced stock | in the market? | Valuation ratios tell you about | the market value a company's stock | in comparison to its earnings, assets, | or other fundamental measures. This | canhelpyoudetermineifastockis | overvalued, undervalued, or at a fair | price. | Price / Eari",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {

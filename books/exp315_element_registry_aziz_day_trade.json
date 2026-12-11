@@ -7,7 +7,7 @@
   "total_pages": 75,
   "fig_pages": 71,
   "structures": 5,
-  "ocr_covered": 25
+  "ocr_covered": 37
  },
  "pages": [
   {
@@ -297,108 +297,112 @@
    "p": 29,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "odsPU-5Minute | 9.79 | -9.5 | 1-9.25 | -9 | - 8.75 | -8.5 | Cte | - 8.25 | -8 | - 7.75 | - 7.5 | - 7.25 | -7 | - 6.75 | -6.5 | A | - 6.25 | Volume! | -6 | 8/29 | 10:15 | 11:00 | 12:00 | 13:00 | 14:00 | -436.6K | 218.3K | 74.1K | 8/29/2016 | Figure 7.2- Example of ABCD Pattern and abcd | pattern. | 29",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 30,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "tinlPCG-1Minute | 9.45 | 9.4 | 9.35 | 9.25 | PCG--1 Nhute | 9.2 | 9.15 | 9.1 | 9.05 | -9 | 8.95 | -8.9 | VWAP | 8.85 | 8.8 | -8.75 | -8.7 | 4/8 | 09:35 | 09:45 | 10:00 | 10:15 | 10:30 | 141.6K | 106.2K | 70.8K | Figure 7.3 - Example of an ABCD Pattern trade on | PCG on April 8, 2020. What should be the entry | price, time of entry, and stop loss price? Email | youranswertoandrew@bearbulltraders.comorto | Aimanataiman@bearbulltraders.com | 30",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
    "p": 31,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " AL--5 Minute | 17.4 | 217.17 | 17. | 16.8 | AAL--5Minute | 16.6 | 16.4 | 16.2 | 16. | 15.8 | 15.6 | VWAP | 15.4 | 15.2 | 15 | 14.8 | 6/15 | 09:0509:30 | 10:00 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:25 | 5.0M | 3.7M | 2.5M | 1.4M | Figure7.4-Exampleof ABCDPatterns onAALon | June15，2020. | 31",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 32,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "06 | LST--5Minute | Consolidationperiod(flag) | Abullishcandlestick(pole) | 09:45 | 0:45 | 6/24/2016 | Figure 7.5- Example of Bull Flag formation with | oneconsolidationperiod. | 32",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 33,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "- 4.08 | - 4.06 | - 4.04 | pole | - 4.02 | - 4 | -3.98 | -3.96 | 2ndflag | 3.92 | -3.90 | pole | -3.88 | -3.86 | 1stconsolidation (flag) | 3.84 | -3.82 | -3.80 | -3.78 | -3.76 | -3.74 | 8/30 | 12:30 | 12:35 | 12:40 | 12:45 | 12:50 | 12:55 | 13:00 | 13:05 | -615.6K | -307.8K | 70.3K | 8/30/2016 | Figure 7.6- Example of Bull Flag formation with | twoconsolidation periodson RIGL. | 33",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 34,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "MHistory: Intraday BullFlag Momentum Scalping Strategy | 口 | × | Time | Symbol | Price | Vol | Rel | Flt | Vol5 |  Strategy Name | (均) | Today | Vol | (Shr) | Min | 12:45:00 PM | CELP | 8.68 | 53.491 | 2.70 | 4.26M | 4,059 | Strong Low-Float Bull Flag Momentum | 12:38:51 PM | RESN | 5.66 | 88.841 | 3.78 | 5.63M | 2,168 | Strong Low-Float Bull Flag Momentum | 12:36:15 PM | RIGL | 3.94 | 42.49M | 120.83 | 89.1M | 4.111 | Medium-Foat Bull Flag Momentum  | 12:34:59 PM | ITEK | 7.16 | 659.979 | 7.18 | 13.2M | 19.3K | Medium-Float Bull Flag Momentum | 12:31:52 PM | RIGL | 3.91 | 41.87M | 120.97 | 89.1M | 3.994 | Medium-Float Bull Flag Momentum | 12:29:30 PM | KPTI | 9.42 | 1.47M | 3.93M | 1.450 | Low-Foat Bull Flag Momentum | 12:29:30 PM | KPTI | 9.39 | 1.47M | 22.72 | 3.93M | 1.445 | Low-Foat Bull Flag Momentum | 12:12:37 PM | AMID | 12.08 | 2.62M | 28.09 | 20.7M | 55.5K | +$10 Strong Bul Hla",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 35,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "-4.08 | Exit | - 4.06 | -4.04 | - 4.02 | -4 | -3.98 | -3.96 | Buy | -3.92 | -3.90 | Stoploss | -3.88 | -3.86 | 3.84 | -3.82 | -3.80 | Volume! | -3.78 | - 3.76 | -3.74 | 8/30 | 12:30 | 12:35 | 12:40 | 12:45 | 12:50 | 12:55 | 13:00 | 13:05 | -615.6K | -307.8K | 70.3K | 8/30/2016 | Figure 7.8 - Entry， stop and exit of a Bull Flag | Strategy on RIGL. | 35",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
    "p": 36,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " OPTT-2Minute | 2ndconsolidationperiod | 6.5 | -5.5 | 3rdbullishcandlestick | -5 | 2ndbullishcandlestick | - 4.5 | 1stconsolidationperiod (flag) | - 4 | -3.5 | 1stbullishcandlestick(pole) | -3 | - 2.5 | -2 | Volume! | Volume! | -1.5 | 6/1 | 09:40 | 09:50 | 10:00 | 10:10 | 10:20 | 399.1K | 175.6K | 0 | 6/01/2016 | Figure 7.9-Screenshot showing three consolidation | periods in OPTT.Note the volume increases after | eachconsolidationperiod. | 36",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 37,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "OO EBS-5 Minute | - 28.70 | -28.60 | -28.50 | -28.40 | -28.30 | EBS--5Minute | -28.20 | -28.10 | -28.00 | -27.90 | -27.80 | Anindecisioncandle | -27.70 | ata support level | -27.60 | showsthatthetrend | -27.50 | might soon change | -27.40 | -27.30 | -27.20 | 6/27 | 10:45 | 11:00 | 11:15 | 11:30 | 11:45 | 12:00 | 42.3K | -21.2K | -8.8K | 0 | 6/27/2016 | Figure | 7.10-ExampleofaReversal | Strategy | on | EBS.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 38,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "ShootingStarDoji | Indecisivebattle | BullsinControl! | BearsinControl! | Buyerspush thepricehigher. | Sellerspushthepricelower. | Figure7.11 | -TopReversalStrategywithan | indecision shooting star candlestick formed as a | sign of entry. | BearsinControl! | BullsinControl! | Sellers push the price lower. | Buyerspushthepricehigher. | HammerDoji | Indecisivebattle | Figure | 7.12 | BottomReversalStrategywith | an | indecision hammer candlestick formed as a sign of | entry. | 38",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 39,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "G EBS--5 Minute | 28.70 | 28.60 | Resistancelevelof$28.00 | 28.50 | can be profit target. | 28.40 | 28.30 | EBS--5 Minute | 28.20 | 28.10 | 28.00 | 27.90 | An indecision candle | -27.80 | ata support level | Daily support | 27.70 | shows that the trend | 27.60 | level of $27.36 | might soon change. | 27.50 | 27.36 | 27.20 | 6/27 | 10:45 | 11:00 | 11:15 | 11:30 | 11:45 | 12:00 | 42.3K | 21.2K | 8.8K | 6/27/2016 10:50 Hi: 27 15/16 Lo: 27.76 O: 27.91 C: 27.8179 V: 9,849 | Figure 7.13 - Example of a Bottom Reversal Strategy | on EBS. | 39",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 40,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " ALR--5 Minute | 口 | -41.40 | VwAPcanbetheprofit | 41.35 | 41.30 | target | -41.25 | 41.20 | 41.15 | 41.10 | 41.05 | 41.00 | 40.95 | Daily level | 40.90 | of$40.67 | 40.85 | 40.80 | 40.75 | 40.67 | Abullishcandlestick | 40.60 | 6/27 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:00 | 13:30 | 29.8K | Volumeisthehighest | athereversalpoint | 22.4K | 14.9K | 7.5K | 1.3K | 6/27/2016 | Figure 7.14 - Example of a Bottom Reversal Strategy | onALR. | 40",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

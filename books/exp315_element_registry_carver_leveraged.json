@@ -7,7 +7,7 @@
   "total_pages": 370,
   "fig_pages": 176,
   "structures": 195,
-  "ocr_covered": 70
+  "ocr_covered": 89
  },
  "pages": [
   {
@@ -1785,9 +1785,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "lable | Updatedstop | Iosses | lor | exan | imstruments | October | 2018). | New stop loss | High-water | Stop loss | level | Current | Position | mark | gap | B + D (short) | price | (B) | (D) | B - D (long) | Gold | Short | 1,174 | 69.74 | 1,243.74 | 1,220 | Corn | Short | 343 | 22.55 | 365.55 | 401 * | Euro Stoxx | Long | 3,528 | 162.77 | 3,365.23 | 3,330 * | 50 | AUDUSD | Short | 0.704 | 0.0324 | 0.7364 | 0.7056 | S&P500 | Long | 294 | 22.08 | 271.92 | 277",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1814,9 +1815,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "able | after | Ciosiis | corn | ana | Euro | XX0IS | positions,and | opening new Euro Stoxx trade | Trade Date | Dated | Trade | Size | Price | P&L | Comm. | in 2018 | expiry | 19 June | Dec 2018 | Short | 2 contracts | 379 | $2 | 26 Sep | Dec | 2018 | Close | 2 contracts | 362.75 | 16.25 | $2 | Corn | future | 26 Sep | Dec | 2019 | Short | 2 contracts | 397 | $2 | 10 Oct | Dec | 2019 | Close | 2 contracts | 401 | -4 | $2 | 2 contracts at | 19 June | Sep 2018 | Long | 3,391 | 0 | 2 each | 19 Sep | Sep 2018 | Close | 2 contracts | 3,365 | -26 | Euro Stoxx 50 | 0 | CFD (per | 19 Sep | Dec | 2018 | Long | 2 contracts | 3,346 | 0 | contract) | 10 | Oct | Dec | 2018 | Close | 2 contracts | 3,330 | -16 | 0 | 10 Oct | Dec 2018 | Short | 1 contract at 2 | 3,329 | 0",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1844,9 +1845,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "19 June | Sep 2018 | Long | 4.12 per point | 3,391 | 0 | 19 Sep | Sep 2018 | Close | 4.12 per point | 3,365 | -26 | 0 | Euro Stoxx 50 | CFD (per | 19 Sep | Dec2018 | Long | 4.12 per point | 3,346 | 0 | point) | 10 Oct | Dec2018 | Close | 4.12 per point | 3,330 | -16 | 0 | 10 Oct | Dec2018 | Short | 2 per point | 3,329 | 0 /// Table 24: Exposure sizing for October 10 Euro Stoxx trade | Instrument risk | Capital | Notionalexposure | (A) | (B) | (B×12%)÷A",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1884,9 +1885,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CFD on future (per contract) | 20.4% | $12,809 | $7,534 | CFD on future (per point) | 20.4% | $12,803 | $7,531 /// 14 and risk target of 12%. | CFD contracts to bet = (Exposure home | currency × FX Rate) ÷ (price × contract | size) | EuroStoxx50: | The FX rate to convert dollars into euros is currently 0.88, the contract size | CFD per contract | is 2, and the price is 3,330. | ($7,534 × 0.88) ÷ (3,330 × 2) = 0.995 | contracts | I have to round this to long 1 contract. | CFD bet per point = (Exposure home | currency × FX Rate × point size) ÷ price | The FX rate to convert dollars into euros is currently 0.88, the point size is | Euro Stoxx 50: | 1 and the price is 3,330. | CFD per point | ($7,531 × 0.88 × 1) ÷ 3,330 = 1.99 per | point | The minimum bet is E2 per point, so the required position is long 2 per | point. /// Table 25: Initial stop loss for October 10 Euro Stoxx trade | Annual",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1904,9 +1907,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 26: Trade log for S&P 500; old trade hits stop, new trade put on | Tradedatein2018 | Datedexpiry | Trade | Size | Price | P&L | Comm. | 19 June | N/A | Long | 19 shares | 276 | $1 | S&P500 | ETFmargin | 24 Oct | N/A | Close | 19shares | 265 | -11 | $1 | trade | 24 Oct | N/A | Short | 17shares | 265 | $1",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1934,9 +1937,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 27: Notional exposure for new S&P 500 trade | Instrumentrisk | Capital | Notional exposure | Recommendedinstrument | (A) | (B) | (B × 12%)÷A | Margintrading | S&P500 | 18.5% | $6,889 | $4,469 /// Table 28: Initial stop loss for new S&P 500 trade | Position | Instrument | Initial | Annualstandard | Stop | Initial stop | risk | price | deviation, price points | loss gap | loss level | (A) | (B) | (C =A×B) | (D = | (Short so:B | + D)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1964,9 +1969,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.5 × C) | S&P | Short | 18.5% | 265 | 49.03 | 24.51 | 289.51 | 500 /// Table 29: Trade log for corn, | including. | newtrade | Datein2018 | Dated expiry | Trade | Size | Price | P&L | Comm.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1994,9 +1999,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "19 June | Dec 2018 | Short | 2 contracts | 379 | $2 | 26 Sep | Dec 2018 | Close | 2 contracts | 362.75 | 16.25 | $2 | Corn | 26 Sep | Dec2019 | Short | 2 contracts | 397 | $2 | future | 10 Oct | Dec 2019 | Close | 2 contracts | 401 | -4 | $2 | 26 Oct | Dec2019 | Long | 1 contract | 403 | $1 /// Table 30: Exposure sizing for 26 October corn trade | Instrument risk | Capital | Notional exposure | Recommendedinstrument | (A) | (B) | (B×12%)÷A | Future | Corn | 16.5% | $41,217 | $29,976",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -2024,9 +2029,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 31: Initial stop loss for 26 October corn trade | Stop | Initial stop | Instrument | Initial | Annual standard | loss gap | loss level | Position | risk | price | deviation, pricepoints | (D = | (Long, so: | (A) | (B) | (C =A×B) | 0.5 ×C) | B-D) | Corn | Long | 16.5% | 403 | 66.5 | 33.25 | 369.75 /// Table 32: Final gold trade log | Trade date in 2018 | Dated expiry | Trade | Size | Price | P&L | 19 June | Aug 2018 | Short | 1.03 per point | 1,268.0 | 26 July | Aug 2018 | Close | 1.03 per point | 1,228.1 | 39.9 | Gold | spread bet | 26 July | Dec 2018 | Short | 1.03 per point | 1,237.4 | 8 Nov | Dec 2018 | Close | 1.03 per point | 1,224.2 | 13.2",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -2044,9 +2051,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 33: Final corn future trade log | Trade date in 2018 | Dated expiry | Trade | Size | Price | P&L | Comm. | 19 June | Dec 2018 | Short | 2 contracts | 379 | $2 | 26 Sep | Dec 2018 | Close | 2 contracts | 362.75 | 16.25 | $2 | 26 Sep | Dec 2019 | Short | 2 contracts | 397 | $2 | Corn | future | 10 Oct | Dec 2019 | Close | 2 contracts | 401 | -4 | $2 | 26 Oct | Dec 2019 | Long | 1 contract | 403 | $1 | 8 Nov | Dec 2019 | Close | 1 contract | 402 | -1 | $1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2064,9 +2071,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trade date in | Dated | Trade | Size | Price | P&L | 2018 | expiry | 2 contracts at 2 | 19 June | Sep 2018 | Long | 3,391 | each | 19 Sep | Sep 2018 | Close | 2 contracts | 3,365 | -26 | Euro Stoxx 50 | 19 Sep | Dec | 2018 | Long | 2 contracts | 3,346 | CFD (per | contract) | 10 Oct | Dec | 2018 | Close | 2 contracts | 3,330 | -16 | 10 Oct | Dec | 2018 | Short | 1 contract at 2 | 3,329 | 8 Nov | Dec | 2018 | Close | 1 contract at 2 | 3,202.5 | 26.5 | 19 June | Sep | 2018 | Long | 4.12 per point | 3,391 | 19 Sep | Sep | 2018 | Close | 4.12 per point | 3,365 | -26 | 19 Sep | Dec | 2018 | Long | 4.12 per point | 3,346 | Euro Stoxx 50 | CFD (per point) | 10 Oct | Dec | 2018 | Close | 4.12 per point | 3,330 | -16 | 10 Oct | Dec | 2018 | Short | 2 per point | 3,329 | 8 Nov | Dec 2018 | Close | 2 per point | 3,202.5 | 26.5",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2084,9 +2091,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 35: Final trade log for AUDUSD spot FX trade | Tradedatein2018 | Dated expiry | Trade | Size | Price | P&L | 19June | N/A | Short | A$2,700 | 0.744 | AUDUSD | spotFX | 8 Nov | N/A | Close | A$2,700 | 0.7254 | 0.02",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2114,9 +2121,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 36: Final trade log for S&P 500 margin trading | Trade date in | Dated | Trade | Size | Price | P&L | Comm. | 2018 | expiry | 19 | 19 June | N/A | Long | 276 | $1 | shares | 19 | 24 Oct | N/A | Close | 265 | -11 | $1 | S&P500 | shares | ETF margin | trade | 17 | 24 Oct | N/A | Short | 265 | $1 | shares | 17 | 8 Nov | N/A | Close | 280 | -15 | $1 | shares /// Table 37: Summary of trading.profit and loss | Capital | P&L | %P&L",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -2134,9 +2141,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Gold spread bet | 1,200 | +54.69 | +4.6% | Corn future | $40,000 | +$1,165 | +2.9% | Euro Stoxx 50 CFD (per contract) | $13,000 | -$131 | -1.0% | Euro Stoxx 50 CFD (per point) | $13,000 | -$137 | -1.0% | AUDUSDspotFX | 1,100 | 39.93 | +3.6% | S&P500 ETF margin trade | $7,100 | -$468.47 | -6.6%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2199,9 +2206,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Bonds | STIR | Equities | Vol. | FX | Comm. | Crypto. | Bonds | 1 | 0.4 | 0.1 | 0.1 | 0.1 | 0 | 0 | STIR | 0.4 | 1 | 0.1 | 0.1 | 0.1 | 0 | 0 | Equities | 0.1 | 0.1 | 1 | 0.5 | 0.1 | 0 | 0.1 | Volatility | 0.1 | 0.1 | 0.5 | I | 0.2 | 0 | 0.1 | FX | 0.1 | 0.1 | 0.1 | 0.2 | 1 | 0.2 | 0.1 | Commodities | 0 | 0 | 0 | 0 | 0.2 | 1 | 0 | Crypto. | 0 | 0 | 0.1 | 0.1 | 0.1 | 0 | 1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2219,9 +2226,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 39: Indicative costs and minimum capital for CFD traders | Minimum | Minimum | Risk-adjusted | Product | Asset class | capital f | capital $ | tradingcost | CFD on | Gilt | Bonds | 7,800 | $13,000 | 0.038 | future | US 10- | CFD on | Bonds | 4,500 | $6,000 | 0.074 | year | future | CFD on | Nasdaq | Equities | 162,000 | $220,000 | 0.015 | future | Euro | CFD on | Equities | 4,800 | $6,500 | 0.040 | Stoxx | future | CFD on | USDMXP | FX | 171,000 | $230,000 | 0.065 | spot FX | CFD on | Gold | Commodities | 30,000 | $40,000 | 0.028 | future | CFD on | Crude oil | Commodities | 11,000 | $15,000 | 0.067 | future",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -2242,9 +2249,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 40: Indicative costs and minimum capital for spread betters | Minimum | Minimum | Risk-adjusted | Product | Asset class | capital f | capital $ | trading cost | Spread bet on | Gilt | Bonds | 2,400 | $3,300 | 0.035 | future | US 10- | Spreadbeton | Bonds | 1,500 | $2,100 | 0.074 | year | future | Spread bet on | Nasdaq | Equities | 5,500 | $7,400 | 0.015 | future | Euro | Spreadbeton | Equities | 1,400 | $2,000 | 0.040 | Stoxx | future | Spreadbeton | EURGBP | FX | 3,400 | $4,600 | 0.023 | forward | Spread bet on | NZDUSD | FX | 2,400 | $3,300 | 0.028 | forward | Spread bet on | Gold | Commodities | 600 | $800 | 0.028 | future",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {

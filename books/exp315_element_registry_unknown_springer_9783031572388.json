@@ -7,7 +7,7 @@
   "total_pages": 222,
   "fig_pages": 124,
   "structures": 50,
-  "ocr_covered": 38
+  "ocr_covered": 62
  },
  "pages": [
   {
@@ -681,9 +681,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "74 | 3PortfolioManagement | 1MWhe/n | Gas market | Gasindex | Natural gas | Fixed price | Fixed price | Dealer/ | Dealer/ | CCGT | marketer | marketer | Powerindex | Gas index | 1 MWhel | 1MWhe/n | Physical power! | Powerindex | 1MWhel | Powermarket | Fig. 3.28 Swap part to secure both power and gas price for a CCGT /// Fig.3.28Swappart tosecurebothpowerandgaspricefor aCCGT | Dealer/ | Eco2:(1 MWhel / n) | marketer | Fixedprice | CO2 index | CO2 index | CCGT | CO2 market | Eco2:(1MWhel /n) | CO2 | certificates | Fig.3.29 Swap part to secure CO2 prices for a CCGT",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -701,9 +701,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3.3Energy Utility with a GenerationFocus | 75 | 1MWh。/n | Gas market | Gas | Natural | 1MWhe/n | Clean spark | index | gas | Eco2·(1 MWhel / n) | Eco2·(1MWhel/n) | spread | CO2index | Dealer/ | Gasindex | CCGT | CO2 market | marketer | CO2index | CO2certificates | 1MWhel | Powerindex | Physical poweri | Powerindex | 1 MwhePowermarket | Fig. 3.30 Clean spark spread swap",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -731,9 +731,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.5Indexprice assumptions | January | February | PowerindexpricePh | 100/MWhel | 103/MWhel | GasindexpriceGh | 50E/MWhth | 52/MWhth | CO2indexpriceCh | 100∈/t | 102/t /// Table 3.6Revenues and pay costs for the clean spark spread inJanuary | Clean sparkspread | Powerindexprice | Gasindexprice | 50∈/MWhth*30.000MWhel/50%=+3,000.000 | CO2indexprice | 100∈/t*0.2011tMWhth*30,000MWhel/50%=+1,206.600 | Sum | +1,446,600",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -771,9 +771,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.7 | Revenues and costs onthewholesalemarketsinJanuary | Powerindexprice | 100∈/MWhe1*30.000MWhel=3,000,000 | Gasindexprice | -50/MWhth*30.000MWhe1/50%=-3,000.000 | CO2indexprice | Sum | -1,206,600 /// Table3.8Revenues and costs for the clean sparkspread inFebruary | Clean spark spread | Powerindexprice | Gasindexprice | 52∈/MWhth*30,000MWhel/50%=+3,120.000 | CO2indexprice | Sum | +1,500,732 /// Table3.9 | Revenues andcostsonthewholesalemarketsinFebruary | Powerindexprice | 103/MWhe1*30.000MWhe1=3,090.000 | Gasindexprice | -52/MWhth*30.000MWhe1/50%=-3,120.000 | CO2indexprice | Sum | -1,260,732",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -833,9 +833,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.10Summary of basicproperties of a call and put option | Call option | Put option | Long position: buying of an | Long call: buying a call option | Long put: buying a put option | option | Shortpositionselling of an | Short call selling a call option | Short put: selling a put option | option | Sr>K | In-the-money | Out-of-the-money | Sr<K | Out-of-the-money | In-the-money | SJ=K | At-the-money",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -898,9 +898,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ".3.42Exampleofthetradingstrategyofaflexiblepowerplantontheintradaymarket | Tradingvolumesonday-aheadmarkets | Tradingvolumeonintradaymarkets | 600 | 120 | 123 | 550 | 507 | 502 | 504 | 110 | 111 | 485 | 498 | 500 | 468 | 464 | 100 | 450 | 90 | 92 | 400 | 80 | 82 | 350 | 70 | 71 | 300 | 60 | 59 | 62 | 250 | 50 | 200 | 40 | 150 | 30 | 100 | 20 | 50 | 0 | 10 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Germany/Lux | France | Great Britain | Nordics | Germony/Lux | Fronce | Greot Britoin | Nordics | TheNetherlands | Belgium | Switzerlond | Austrio | The Netherlands | Belgium | Switzerlond | Austria",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1014,9 +1014,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.11 | Market | FCR—capacity | aFRR—capacity | aFRR—energy | mFRR—capacity | mFRR—energy | market | market | arket | market | market | Tender | Daily | Daily | Daily | Daily | Daily | issue | Gate | d-14,08:00 | d-7,10:00 | d-1,12:00 | d-7,10:00 | d-1,12:00 | opening | time | Gate | d-1,08:00 | d-1,09:00 | d-0,h-25min | d-1,10:00 | d-0,h-25min | closure | time | Market | 6 blocks a 4 h | 6 blocks a4h | 96 blocks a | 6 blocks a | 96 blocks a 15 | time unit | 15 min | 4h | min | Publication | d-1, 09:30 | d-1,09:30 | Depending on | d-1,10:30 | Depending on | of Results | PICASSO52 | MAR152 | market, there is also an energy market in which auctions take place and bids can be",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

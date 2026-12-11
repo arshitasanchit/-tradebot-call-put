@@ -7,7 +7,7 @@
   "total_pages": 462,
   "fig_pages": 199,
   "structures": 84,
-  "ocr_covered": 124
+  "ocr_covered": 140
  },
  "pages": [
   {
@@ -2208,9 +2208,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sources: EIA and BP Statistical Review of World Energy, June 2013. | Natural Gas (billion cubic | 2008 | 2009 | 2010 | 2011 | 2012 | meters) | Production | United States | 571 | 584 | 604 | 649 | 681 | 20.3% | Russia | 602 | 528 | 589 | 607 | 592 | 17.6% | Iran | 116 | 131 | 146 | 152 | 161 | 4.8% | Qatar | 77 | 89 | 117 | 145 | 157 | 4.7% | Canada | 177 | 164 | 160 | 160 | 157 | 4.7% | Norway | 99 | 105 | 108 | 102 | 115 | 3.4% | China | 80 | 85 | 95 | 103 | 107 | 3.2% | Saudi Arabia | 80 | 79 | 88 | 92 | 103 | 3.1% | Algeria | 86 | 80 | 80 | 83 | 82 | 2.4% | Indonesia | 70 | 72 | 82 | 76 | 71 | 2.1% | Other | 1,096 | 1,053 | 1,124 | 1,124 | 1,139 | 33.9% | Total Supply | 3,054 | 2,969 | 3,192 | 3,291 | 3,364 | Consumption | United States | 659 | 649 | 682 | 691 | 722 | 21.8% | Russia | 416 | 390 | 414 | 425 | 416 | 13.2% | Iran | 119 | 131 | 145 | 154 | 156 | 4.8% | China | 81 | 90 | 1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2228,9 +2228,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Japan | 94 | 87 | 95 | 106 | 117 | 3.3% | Saudi Arabia | 80 | 79 | 88 | 92 | 103 | 3.3% | Canada | 96 | 95 | 95 | 101 | 101 | 3.1% | UK | 99 | 91 | 99 | 83 | 78 | 2.5% | Germany | 81 | 78 | 83 | 75 | 75 | 2.2% | Italy | 78 | 72 | 76 | 71 | 69 | 2.2% | Other | 1,207 | 1,183 | 1,293 | 1,306 | 1,334 | 40.0% | Total Demand | 3,012 | 2,944 | 3,176 | 3,232 | 3,314 | (Supply - Demand) | 43 | 25 | 16 | 59 | 50 | Conventions",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2257,9 +2257,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE10.6 | CentralBanksGoldasaPercentofRese | Source:WorldGoldCouncil,asofOctober2013. | Tons | %ofReserves | 1. | UnitedStates | 8,133.5 | 73.0% | 2. | Germany | 3,390.6 | 69.8% | 3. | Italy | 2,451.8 | 68.4% | 4. | France | 2,435.4 | 67.6%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2287,9 +2287,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "5. | China | 1,054.1 | 1.3% | 6. | Switzerland | 1,040.1 | 9.0% | 7. | Russia | 1,015.5 | 8.9% | '8 | Japan | 765.2 | 2.7% | 9. | Netherlands | 612.5 | 55.8% | 10. | India | 557.7 | 8.8% | Formost of the twentieth century,South Africa was tl | Cbinahas | astheeading /// TABLE 10.7 Global Gold Supply and Demand Table | Sources:World Gold Council.Gold Demand Trends Full YearReport,Thomson GFMS, | Gold (tons) | 2010 | 2011 | 2012 | Supply | Mine Supply | 2,523.2 | 2,846.9 | 2,827.7 | Recycled Gold | 1,640.7 | 1,668.5 | 1,625.6 | Total Supply | 4,163.9 | 4,515.4 | 4,453.3 | Demand | Jewelry | 2,016.8 | 1,972.1 | 1,908.1 | Technology | 466.4 | 452.9 | 428.2 | Bar and Coin Demand | 1,199.8 | 1,515.4 | 1,255.6 | CentralBank NetPurchases | 一 | 456.8 | 534.6 | ETFs | 367.7 | 185.1 | 279.0 | OTC Flow | 113.2 | -66.9 | 47.8 | TotalDemand | 4,163.9 | 4,515.4 | 4,453.3 | 1Excludes Delta Hedging of Ce",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2307,9 +2307,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.8 Global Silver Supply and Demand Table | Source: World Silver Survey 2013 and GFMS. | Silver | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | (millions of | ounces) | Supply | Mine | 594.5 | 597.2 | 613.6 | 636.6 | 641.1 | 665.9 | 683.6 | 716.1 | 751.4 | 757.0 | 787.0 | Production | Government | 59.2 | 88.7 | 61.9 | 65.9 | 78.5 | 42.5 | 30.5 | 15.6 | 44.2 | 12.0 | 7.4 | Sales | Old Silver | 197.3 | 196.0 | 197.4 | 201.6 | 206.0 | 203.0 | 200.9 | 200.0 | 228.7 | 258.1 | 253.9 | Scrap | Producer | 0.0 | 0.0 | 9.6 | 27.6 | 0.0 | 0.0 | 0.0 | 0.0 | 50.4 | 12.2 | 0.0 | Hedging | Net | 17.4 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | Investment | Total | 868.3 | 881.9 | 882.4 | 931.7 | 925.6 | 911.4 | 915.0 | 931.7 | 1,074.7 | 1,039.4 | 1,048.3 | Supply | Demand | Fabrication",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2337,9 +2337,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Industrial | 355.3 | 368.4 | 387.4 | 431.8 | 454.2 | 491.1 | 492.7 | 405.1 | 500.0 | 487.8 | 465.9 | 44.4% | Applications | Photography | 204.3 | 192.9 | 178.8 | 160.3 | 142.2 | 117.6 | 101.3 | 79.3 | 72.1 | 66.1 | 57.8 | 5.5% | Jewelry | 168.9 | 179.2 | 174.8 | 173.8 | 166.3 | 163.5 | 158.7 | 159.8 | 167.4 | 186.5 | 185.6 | 17.7% | Silverware | 83.5 | 83.9 | 67.2 | 67.6 | 61.2 | 58.6 | 57.4 | 59.1 | 51.2 | 48.3 | 44.9 | 4.3% | Coins and | 31.6 | 35.7 | 42.4 | 40.0 | 39.8 | 39.7 | 65.3 | 78.8 | 99.4 | 118.3 | 92.7 | 8.8% | Medals | Fabrication | 843.5 | 860.1 | 850.6 | 873.6 | 863.7 | 870.5 | 875.3 | 782.0 | 890.1 | 907.1 | 846.8 | (Total) | Producer | 24.8 | 20.9 | 0.0 | 0.0 | 6.8 | 24.2 | 8.5 | 17.4 | 0.0 | 0.0 | 41.5 | Dehedging | Net | 0.0 | 0.9 | 31.8 | 58.1 | 55.1 | 16.6 | 31.2 | 132.2 | 184.6 | 132.3 | 160.0 | Investment | Total | 868.3 | 881.9 | 882.4 | 931.7 | 925.6 | 911.4 | 91",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2357,9 +2357,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE10.10 | Q GlobalPlatinumSupply and Demand Table | Source:JohnsonMatthey,Platinum 2012. | Platinum (thousands of ounces) | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | SouthAfrica | 5,295 | 5,070 | 4,515 | 4,635 | 4,635 | 4,855 | 74.9% | Russia | 920 | 915 | 805 | 785 | 825 | 835 | 12.9%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2377,9 +2377,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NorthAmerica | 345 | 325 | 325 | 260 | 200 | 350 | 5.4% | Zimbabwe | 165 | 170 | 180 | 230 | 280 | 340 | 5.2% | Others | 105 | 120 | 115 | 115 | 110 | 100 | 1.5% | Total Supply | 6,830 | 6,600 | 5,940 | 6,025 | 6,050 | 6,480 | Autocatalyst | 3,905 | 4,145 | 3,655 | 2,185 | 3,075 | 3,105 | 38.4% | Jewelry | 2,195 | 2,110 | 2,060 | 2,810 | 2,420 | 2,480 | 30.6% | Investment | -40 | 170 | 555 | 660 | 655 | 460 | 5.7% | Other | 1,830 | 1,845 | 1,720 | 1,140 | 1,755 | 2,050 | 25.3% | Total Recycling | -1,415 | -1,590 | -1,830 | -1,405 | -1,830 | -2,045 | Total Demand | 6,475 | 6,680 | 6,160 | 5,390 | 6,075 | 6,050 | Balance (Supply - Demand) | 355 | -80 | -220 | 635 | -25 | 430 | Additionally, 31 percent of global demand comes from jewelry. For example, watches account for roug | DercentofSwissexportsanddemandiscontinuingtorise10percentormoreannually,largelyfromChir",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

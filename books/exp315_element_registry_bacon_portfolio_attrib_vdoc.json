@@ -7,7 +7,7 @@
   "total_pages": 242,
   "fig_pages": 86,
   "structures": 112,
-  "ocr_covered": 64
+  "ocr_covered": 71
  },
  "pages": [
   {
@@ -1666,9 +1666,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "128 | PracticalPortfolioPerformanceMeasurement andAttribution | Exhibit 5.25 Return calculations for Ankrim and Hensel | Using Table 5.16 the portfolio return is: | r = 40% × 20% + 30% x 4.5% + 30% × 27.2% -15% | x 8.91% - 5% x 17.65 = 15.29% | The benchmark return is: | b = 40% × 10% + 20% × 5.6% + 40% × 29.6% - 10% × 8.91 - 20% | x 17.65 = 12.54% | The weighted average benchmark currency surprise is: | e = 40% x 0.0% + 20% x 9.0% + 40% x 18% = 9.0% | The weighted average benchmark forward premium is: | d = 40% x 0.0% + 20% x 1.0% + 40% x 2.0% = 1.0% | The revised weighted average benchmark return premium is: | I = 40% x (10.0% - 0.0%) + 20% × (5.6% - 10.0%) + 40% | x (29.6% - 20.0%) = 6.96% /// changedthetotal asset allocationeffect inExhibit5.5from-1.2%to-1.4%. | Exhibit 5.26 Asset allocation (Ankrim and Hensel) | (wi - Wi) x (li - l) | UKequities | (40% - 40%) x [(10.0% - 0.0%) - 6.9",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1706,9 +1706,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PerformanceAttribution | 129 | Exhibit 5.27 Stock selection (Ankrim and Hensel) | W;× (k; - li) | UK equities | 40% x [(20.0% - 0.0%) - (10.0% - 0.0%)] = 4.0% | Japanese equities | %7'0- = [(%0'01 - %9's) -(%0'01 - %'+)] × %07 | US equities | %960- =[(%00 -%967)-(%0:07-%L)] × %0 | Total 4.0% - 0.22% - 0.96% = 2.82% /// Exhibit 5.28 Interaction (Ankrim and Hensel) | (wi - Wi) x (ki - li) | UKequities | (40% - 40%) × [(20% - 0.0%) - (10.0% - 0.0%)] = 0.0% | Japaneseequities | (30% - 20%) × [(4.5% - 10%) - (5.6% - 10.0%)] = -0.11% | USequities | %z'0 = [(%0 - %9'6) - (%0 - %L)] × (%0 - %0) | Total 0.0% - 0.11% + 0.24% = 0.13% /// underlyingassetspositionandcontributes+1.3%. | Exhibit5.29 | Currency management (Ankrim and Hensel) | Underlying assets | (w; -Wi) x (ei -e) | Sterling (40% - 40%) x (0.0% - 9.0%) = 0.0% | Yen | (30% - 20%) x (9.0% - 9.0%) = 0.0% | US dollar (30% - 40%) × (18.0% -",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1736,9 +1736,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "130 | PracticalPortfolioPerformanceMeasurementandAttribution | Currency forwards (w; - W;) × (fi - e) | Sterling | (20% - 30%) x (0.0% -9.0%) =0.9% | Yen | (-15% - 10%) × (8.91% - 9.0%) = 0.0% | USdollar | (-5% - 20%) x (17.65% - 9.0%) = 1.3% | Total 0.0% + 0.0% - 0.9% + 0.9% + 0.0% + 1.3% = 1.3% | Forwardpremium effects tend tobe small,particularly over shortperiods.InExhibit /// allocationscontributes-0.1%. | Exhibit 5.30 Forward premium (Ankrim and Hensel) | (wi - Wi) x (d; - d) | Sterling | (40% - 40%) × (0.0% - 1.0%) = 0.0% | Yen | (30% - 20%) x (1.0% -1.0%) = 0.0% | US dollar( | (30% - 40%) x (2.0% -1.0%) = -0.1% | Total 0.0% + 0.0% - 0.1% = -0.1% | Total attribution effects are summarized inTable5.17.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1759,9 +1759,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "premium and currency benchmark calculated in Exhibit 5.31: | Exhibit 5.31 Total portfolio and benchmark returns for Karnosky and Singer | Using Table5.18 the portfolioreturn is: | r = 40% × (20.0% +0.0%)+ 30% x (-5.0% + 10.0) + 30% x (6.0% + 20.0%) | + 20% x (4.0% + 0.0%) - 15% x (3.0% + 10.0%) - 5% | × (2.0% + 20.0%) =15.0%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1779,9 +1779,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Performance Attribution | 133 | Note that these are continuously compounded returns and hence we use slightly | different data from the standard example. Local market and currency returns are | added, not compounded. The benchmark return is: | b = 40% x (10.0% + 0.0%) + 20% × (-4.0% + 10.0%) + 40% | x (8.0% + 20.0%) | + 40.0% x (4.0% + 0.0%) - 10% × (3.0% + 10.0%) - 20% | x (2.0% + 20.0%) = 11.09% | The average local benchmark return premium is: | 1' = 40% × (10.0% - 4.0%) + 20% x (-4.0% - 3.0%) + 40% | x (8.0% - 2.0%) = 3.4% | The currency plus interest benchmark return is: | c' = 40% × (4.0% + 0.0%) + 20% × (3.0% + 10.0%) | + 40% x (2.0% + 20%) + 30% x (4.0% - 0.0%) | - 10% × (3.0% + 10.0%) - 20% x (2.0% + 20%) | = 8.5%",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1819,9 +1820,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "134 | PracticalPortfolioPerformanceMeasurementandAttribution | Exhibit 5.32 Asset allocation (Karnosky and Singer) | (wi - Wi) × (l' - 1') | UK equities | (40% - 40%) × [(10.0% - 4.0%) - 3.4%] = 0.0% | Japanese equities | (30% - 20%) × [(-4.0% - 3.0%) - 3.4%] = -1.04% | US equities | (30% - 40%) × [(8.0% - 2.0%) - 3.4%] = -0.26% | Total 0.0% - 1.04% - 0.26% = -1.3% /// Exhibit 5.33 Stock selection including interaction (Karnosky and Singer) | Wix (ki-1') | UKequities | 40% × [(20.0% - 0.0%) - (10.0% - 0.0%)] = 4.0% | Japanese equities  30% × [(-5.0% - 3.0%) - (-4.0% - 3.0%)] = -0.3% | US equities 30% x [(6.0% - 2.0%) - (8.0% - 2.0%)] = -0.6% | Total 4.0% - 0.3% - 0.6% = 3.1% /// entiany currency prus casn): | Exhibit 5.34 Currency management (Karnosky and Singer) | Underlying assets  (w; - W;) x (c; +x; - c') | Sterling (40% - 40%) × [(4.0% + 0.0%) - 8.5%] = 0.0% | Yen | (30% - 20%) × [(",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1845,9 +1846,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1010I | 100 | 100 | 8.3 | 6.4 | 17.5 | 17.0 | Exhibit 5.35 Multi-currency attribution returns | Using Table 5.20 the local portfolio return is: | %'8 = %9 × %0 + %s- × %0 + %07 × %0t = T4 | The weighted average local benchmark return is: | bL = 40% x 10% + 20% × -4% + 40% × 8% = 6.4% | The local semi-notional return is: | bsL = 40% x 10% + 30% × -4% + 30% × 8% = 5.2% | The base currency (f) return of the portfolio: | r = 40% × 20% + 30% × 4.5% + 30% × 27.2% = 17.51% | The base currency (f) return of the benchmark: | b = 40% x 10% + 20% × 4.6% + 40% x 29.6% = 16.96% | Exhibit 5.36 | Naive currency attribution | The currency return in the portfolio is: | 1+r | 1.1751 | 1 = 8.50% | 1+rL | 1.083 | The currency return in the benchmark is: | 1+b | 1.1696 | -1 = 9.92% | Tq + I | 1.064 | The naive currency allocation is therefore: | 1+r | 1+r'c | 1+rL | 1.0850 | 2q+ 1 | 1 = -1.29% | 1+b | 1.0992",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 582,
   "fig_pages": 235,
   "structures": 93,
-  "ocr_covered": 222
+  "ocr_covered": 235
  },
  "pages": [
   {
@@ -3740,9 +3740,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Developed | Emerging | AllDevelopedorAllEmerging | 14.8% | 23.2% | All global equities | 15.2% (all) | Except for individual equities, figures are for market capitalisation /// INDUSTRIES | Developed | Emerging | Consumer discretionary | 26.4% | 42.2% | Consumer staples | 16.0% | 25.7% | Energy | 19.5% | 31.2% | Financials | 28.6% | 45.8% | Real estate | 26.4% | 42.2% | Health care | 25.2% | 40.3% | Industrials | 21.8% | 34.8% | Information technology | 39% | 62.3% | Materials | 21.8% | 34.8% | Telecom | 26.4% | 42.2% | Utilities | 24.1% | 38.5% | Figures are for market capitalisation weighted indices. /// TABLE99:MYESTIMATESOFANNUALSTANDARDDEV | Developed | Emerging | Government | 5.5% | 7.3% | Corporate | 6.0% | 8.0%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3780,9 +3780,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Developed | Emerging | High yield | 7.3% | 9.7% | All developed or all emerging | 6.0% | 8.0% | All globalbonds | 6.1% (all) | Figures are for market capitalisation weighted indices. Assumes /// TABLE100:CORRELATIONOFRETURNSFORASSETCLASSES | Tr. | Bond-like | Equity-like | Genuine | bonds | equities | alt. | alt. | alt. | Traditional bonds | 1 | Traditional equities | 0.1 | 1 | Bond-likealternatives | 0.5 | 0.1 | 1 | Equity-like | 0.1 | 0.5 | 0.1 | alternatives | Genuine alternatives | 0 | 0 | 0 | 0 | 1 | Key: Tr.: Traditional, Alt. Alternatives. /// TABLE101:MYESTIMATESOFCORRELATIONSFOREQUITIES | Developed | Emerging | Individualequities,samecountry&industry | 0.85 | 0.85 | Industries,samecountry | 0.75 | 0.75",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -3810,9 +3810,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Developed | Emerging | Equities, same country, different industries | 0.80 | 0.80 | Countries, same region | 0.56 | 0.44 | Regions | 0.6 | 0.75 | All emerging and all developed | 0.7 | TABLE102:MY | FORBONDS /// TABLE102:MYESTIMATESOFCORRELATIONSFORBONDS | Developed and emerging | Same type and credit, different maturity | 0.90* | Same type, different credit | 0.8 | Same credit, different type | 0.7 | Countries, same region | 0.56 | Regions | 0.6 | All emerging and all developed | 0.7 | Bond type: inflation, normal or foreign denominated. Bond credit: govern",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3839,9 +3839,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TWENTYYEARRETURNS | Mean | Median | Probability<100% | All equities | 265% | 184% | 24.6% | Maximum GM | 232% | 184% | 19.5% | Compromise | 204% | 177% | 14.8% | Maximum SR | 170% | 158% | 14.3% | Based on bootstrapping annual returns of US stocks and bonds",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3880,9 +3880,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "LE1O4:HOWMOCHSHOOLDYOOADJC | FORECAST? | Multiples of magic number | Adjustmentfactor | -2 or less | 0.60 | -1.6 | 0.66 | -1.2 | 0.77",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3910,9 +3910,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Multiples of magic number | Adjustment factor | -0.8 | 0.85 | -0.4 | 0.94 | 0 | 1.00 | 0.4 | 1.11 | 0.8 | 1.19 | 1.2 | 1.30 | 1.6 | 1.37 | 2 or more | 1.48 | The table shows the adjustment factor to use for handc /// TRAILINGRETURNS? | Trailing SR | Adjustment factor | -1.0 or less | 0.60 | -0.80 | 0.66 | -0.60 | 0.77 | -0.40 | 0.85 | -0.20 | 0.94 | 0 | 1.00",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3930,9 +3930,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trailing SR | Adjustment factor | 0.20 | 1.11 | 0.40 | 1.19 | 0.60 | 1.30 | 0.80 | 1.37 | 1.0 or more | 1.48 | The table shows the adjustment factor to u",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3980,9 +3980,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EXCESSIVECOSTSGIVENTHEMINIMUMBROK | 189) | Minimumfee | UKinvestors | USinvestors | Free | $300 | 1 | 300 | $300 | 2 | 600 | $600 | 5 | 1,500 | $1,500 | 6 | 1,800 | $1,800 | 10 | 3,000 | $3,000 | 15 | 4,500 | $4,500 | 20 | 6,000 | $6,000 | Minimum investment per fund when deciding whether",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4009,9 +4009,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MINIMUMTRADESIZEANDNOTRADEZONEWHENREBALANCING | Fund size | Minimum trade size | No trade zone | UK investors | Lessthan250,000 | 250 | 250,000tof25million | 0.1% of portfolio value | Half average portfolio cash weight | More thanf25million | 25,000 | US investors",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4039,9 +4039,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Fund size | Minimum trade size | Notradezone | Less than $150,000 | $150 | $150,000to$50million | 0.1%ofportfoliovalue | Half average portfolio cash weight | Morethan$50million | $50,000 | Assumes you are paying $1 or f6 in minimum brokerage commissions. If necessary multip /// MINIMUMPORTFOLIOSIZEWHENUSINGFORECA | Momentummodel | Yield model | UKinvestors | 10,000 | 7,500 | USinvestors | $2,000 | $1,500 | Assumes you are paying $1 or f6 in minimum brokerag",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -4085,9 +4085,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Categories of alternative assets | Standalone | Managed futures, and global macro hedge funds. | Genuine | Long volatility, tail protect hedge funds, short biased hedge | alternatives | Insurance- | funds, insurance / safe haven currencies, gold and precious | like | metals. | Equity-like | Private equity, venture capital, real estate, commodities (excluding precious | alternatives | metals), and most hedge fund strategies. | Bond-like | Private debt, peer-to-peer lending, infrastructure, real assets, asset-backed | alternatives | securities, long biased fixed income hedge funds. | Current MSCI Country classification /// Current MSCI Country classification | North | US, Canada | America | Developed | UK, Ireland, Germany, Austria, Switzerland, Netherlands, Belgium, | EMEA | Sweden, Finland, Norway, France, Italy, Spain, Portugal, Israel | Asia | Japan, Australia, New Zealand, Hong Kong, ",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {

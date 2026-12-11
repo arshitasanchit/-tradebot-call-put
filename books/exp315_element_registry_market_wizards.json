@@ -7,7 +7,7 @@
   "total_pages": 230,
   "fig_pages": 230,
   "structures": 19,
-  "ocr_covered": 74
+  "ocr_covered": 83
  },
  "pages": [
   {
@@ -900,45 +900,45 @@
    "p": 75,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "- Marcus recounts a bullish soybean report that failed to | maintain upward momentum, indicating a market top. | Druckenmiller's QuickExit | - Stanley Druckenmiller discusses his sudden decision to sell | his long deutsche mark position when market reactions failed | to align with expectations. | ResilientMarketBehavior | - Michael Platt describes his experience with a trade that | continued to perform despite negative news, leading him to | increase his position significantly. | Market Strength During Crises | - Scott Ramsey draws parallels between market reactions and | a submerged volleyball, indicating how markets rebound | from crises. | Relative Strength as a Trading Indicator | - Ramsey and Marcus both advocate for buying strong | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 76,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "markets and selling weak ones, particularly during significant | market events. | Correlation Insights | - Ramsey notes that the breakdown in correlations between | commodities and equities can signal market vulnerability, as | seen in September 2011. | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 77,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 20 Summary : The Value of | Mistakes | Chapter 20: The Value of Mistakes | Introduction to Mistakes in Improvement | Ray Dalio emphasizes the importance of learning from | mistakes as a crucial element of progress and improvement. | He often highlights the beauty of mistakes, viewing them as | opportunities for discovery and enhanced effectiveness. | Dalio's Management Philosophy | Dalio has documented his approach in \"Principles,\" which | includes 277 management rules stressing that: | - Mistakes are beneficial if they lead to learning. | - A culture should be cultivated where failure is acceptable, | as long as mistakes are analyzed and learned from. | - Acknowledgment of mistakes and flaws in oneself and | others is important for improvement. | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 78,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "- Embracing the potential to be wrong is essential for | learning. | Contrasting Mindsets in Trading and Other Careers | Marty Schwartz points out that unlike many professions | where mistakes are often hidden, traders confront mistakes | directly due to the transparency of trading results. | Analyzing Trades for Improvement | Steve Clark advises traders to rigorously analyze their profit | and loss (P&L) to identify successful strategies. He | advocates doing more of what works and less of what | doesn't, a straightforward but often overlooked principle. | The Importance of a Trader's Log | Several Market Wizards attest that maintaining a trading log | is vital for success. | - Ray Dalio developed a practice of documenting trade | reasons and comparing outcomes to expectations. | - Randy McKay noted that analyzing trades led to early | success, stressing the need to understand winning a",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 79,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "trades thoroughly. | Conclusion | Each trading mistake is an opportunity for refinement. | Keeping a record of mistakes and lessons learned can prevent | repetition, serving as a foundation for success. | Listen | More Book Summary | summary. | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -956,9 +956,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Critical Thinking | Key Point:Learning from Mistakes in Trading | Critical Interpretation:The emphasis on mistakes as | critical learning opportunities in trading, particularly by | Ray Dalio, encourages a mindset where errors are | considered valuable. This perspective challenges | traditional views where mistakes are stigmatized and | suggests that acknowledging and analyzing failures can | lead to long-term improvement. However, readers | should consider that while this approach works for | some, it may not universally apply across different | professions or individual temperament. Dunning-Kruger | effect studies indicate that people may not accurately | assess their capabilities (Kruger & Dunning, 1999), and | this may lead to excessive pride in one's learning | process, complicating the acceptance of mistakes.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -976,27 +976,29 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "inspiration | Key Point:Embrace Mistakes as Learning | Opportunities | Life inspiration:Imagine standing at the crossroads of | your personal and professional life, where each choice | leads you towards your goals. In this moment, Ray | Dalio's insight illuminates your path—mistakes are not | navigate through challenges, rather than fearing the | missteps you take, envision each error as a stepping | stone towards mastery and self-improvement. By | embracing the notion that mistakes are valuable lessons, | you cultivate resilience, encourage a growth mindset, | and foster an environment where creativity can flourish. | In acknowledging your flaws, you not only pave the | way for your own development but also inspire others to | learn from their experiences. As you embrace the beauty | of mistakes, you step into a transformative journey, | where every failure fuels your passion, refines y",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 82,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 21 Summary : Implementation | versus Idea | Chapter Twenty-One: A Post-Bubble Trade | Implementation versus Idea | - The implementation of a trade can significantly outweigh | the original idea behind it. | - Colm O'Shea identified the NASDAQ run in 1999-2000 as | a bubble. Following the market crash in March 2000, he | anticipated a significant decline in equities but opted against | shorting stocks. | - O'Shea believed that bear market rallies would complicate | shorting equities, while betting on a slow economy would | lead to reduced interest rates. | - Instead of a short position, he went long on bonds, which | resulted in a smoother profit trajectory despite the erratic | stock declines. | The Outcome | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 83,
    "raster": 11,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "- O'Shea's long bond strategy proved successful, as he was | able to avoid being stopped out during market volatility. | - The NASDAQ experienced a major price drop following | the March peak, but O'Shea's bond position benefited from a | consistent uptrend. | A Better Option | - Options can offer superior risk/reward profiles compared to | direct stock positions. | - Joel Greenblatt's investment in Wells Fargo serves as an | example. He assessed the stock under severe market pressure | due to its commercial real estate exposure. | - Greenblatt viewed it as a binary scenario: losing all | investment if Wells Fargo failed, or doubling if the bank | survived. | Install Bookey App to Unlock Full Text and | Audio | Listen | MoreBookSummary | summary | ScantoDownload",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {

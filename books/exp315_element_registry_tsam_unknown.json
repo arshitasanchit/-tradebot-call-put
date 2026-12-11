@@ -7,7 +7,7 @@
   "total_pages": 1232,
   "fig_pages": 274,
   "structures": 151,
-  "ocr_covered": 140
+  "ocr_covered": 195
  },
  "pages": [
   {
@@ -3260,9 +3260,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.13 | (continued) | Meal | Mar Soybean Meal | May Soybean Meal | Meal | Meal | Meal | I!O | May Soybean Oil | I!O | Dec Soybean Oil | 1!O | Feb Live Cattle | Cattle | JunLive Cattle | Aug Live Cattle | Aug Soybeans | Nov Soybeans | Oct Live Cattle | Jul Soybeans | Sep Soybeans | JanSoybean | Jul Soybean | SepSoybean | DecSoybean | Soybean | JulSoybean | Sep Soybean | Apr Live | Mar | 37 | 33 | 35 | 64 | 64 | 66 | 64 | 29 | 77 | 66 | 64 | 37 | 33 | 66 | 66 | 66 | 66 | 64 | 70 | 28 | 37 | 37 | 70 | 64 | 62 | 64 | 76 | 37 | 66 | 75 | 64 | 64 | 66 | 76 | 64 | 35 | 33 | 37 | 35 | 66 | 35 | 23 | 23 | 35 | 77 | 76 | 66 | 66 | 64 | 70 | 70 | 66 | 66 | 66 | 37 | 35 | 66 | 70 | 37 | 33 | 37 | 64 | 70 | 70 | 72 | 72 | 76 | 71 | 64 | 63 | 70 | 66 | 64 | 66 | 76 | 25 | 37 | 64 | 75 | 66 | 23 | 29 | 17 | 33 | 66 | 36 | 29 | 29 | 70 | 64 | 66 | 75 | 27 | 64 | 33 | 70 | 64 | 66 | 64 | 70 | 70 | ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3290,9 +3290,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.13 | (continued) | MarFeeder Cattle | AprFeeder Cattle | Sep Feeder Cattle | OctFeeder Cattle | NovFeeder Cattle | Feb Pork Bellies | Mar Pork Bellies | May Pork Bellies | Aug Pork Bellies | Dec Live Cattle | Feb Live Hogs | Apr Live Hogs | Aug Live Hogs | Dec Live Hogs | Jul Pork Bellies | Jun Live Hogs | Jul Live Hogs | Oct Live Hogs | MarCocoa | May Cocoa | Jul Cocoa | DecCocoa | 1lan | 66 | 64 | 37 | 2 | 70 | 77 | 76 | 70 | 66 | 3 | 66 | 66 | 80 | 76 | 66 | 64 | 64 | 35 | 33 | 4 | 73 | 64 | 66 | 62 | 5Feb | 70 | 64 | 66 | 64 | 81 | 6 | 66 | 64 | 37 | 64 | 7 | 35 | 35 | 33 | 8 | 20 | 36 | 35 | 66 | 66 | 66 | 9 Mar | 80 | 80 | 70 | 63 | 66 | 70 | 75 | 66 | 10 | 63 | 70 | 11 | 35 | 33 | 64 | 35 | 27 | 27 | 12 | 37 | 63 | 73 | 66 | 68 | 13Apr | 66 | 70 | 64 | 79 | 14 | 72 | 90 | 80 | 63 | 90 | 77 | 78 | 87 | 71 | 33 | 31 | 38 | 15 | 80 | 81 | 72 | 66 | 33 | 66 | 78 | 66 | 16 | 8",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3320,9 +3320,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 10.13 | (continued) | Jan Orange Juice | Sep Orange Juice | Nov Orange Juice | Jan Lumber | MarLumber | May Lumber | May Coffee | Mar Cotton | MayCotton | Jul Lumber | SepLumber | Nov Lumber | MarSugar | May Sugar | Mar Coffee | Sep Coffee | Dec Coffee | JulCotton | OctCotton | DecCotton | Jul Sugar | OctSugar | 31 | 75 | 87 | 86 | 66 | 35 | 77 | 70 | 63 | 75 | 66 | 28 | 37 | 27 | 18 | 2715 | 64 | 30 | 69 | 35 | 35 | 66 | 35 | 33 | 69 | 64 | 35 | 63 | 63 | 72 | 81 | 71 | 69 | 69 | 66 | 70 | 66 | 91 | 75 | 63 | 15 | 64 | 63 | 35 | 72 | 33 | 70 | 35 | 37 | 18 | 37 | 92 | 35 | 29 | 33 | 62 | 72 | 35 | 36 | 25 | 66 | 64 | 64 | 70 | 68 | 21 | 7 | 28 | 72 | 28 | 70 | 66 | 72 | 30 | 35 | 16 | 25 | 31 | 64 | 29 | 37 | 36 | 36 | 33 | 33 | 37 | 35 | 31 | 33 | 26 | 29 | 12 | 16 | 27 | 37 | 36 | 80 | 75 | 83 | 72 | 35 | 35 | 69 | 30 | 22 | 66 | 33 | 70 | 75 | 15 | 25 | 35 | 31 | 64 | 70 | 75 |",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3370,9 +3370,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "50.00 | ow6 | 10mo | 12 mo | 12 mo | 12mo | 10mo | FIGURE 11.1(a)9-to11-Monthcycleinlivecattle,1980-1985futuresprices. | （b)Thecattlecycle,1997-2002.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3453,9 +3453,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "or α1 and Q2 using: | ∑dp∑c²-∑cp∑cd | α2 | ∑d²∑c²-(∑cd) | ∑cp-α,∑cd | α= | ∑c2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3518,9 +3518,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Cycle | Phasor | Phasor | Quadrature | nase | FIGURE11.19 | Acyclewith thephasor andphaseangle.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3586,9 +3586,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER_12 | Volume, Open | Interest, and Breadth",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3669,9 +3669,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3xCt | K= | /10 | 6-1=?",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3735,9 +3735,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "umeoftheadvancinganddecliningstocks. | Advancingstocks,/Decliningstockst | 2IN= | Advancingvolumet/Decliningvolumet /// AdvstocksxVolofadvstockst-DeclstockstxVolofdeclstockst | TO=100x | AdvstockstxVolofadvstocks+DeclstockstxVolofdeclstockst | TheThrustOscillatorisusedasanoyerbought/oversoldindicatortocomplementan-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3809,9 +3809,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER_13 | Spreads and | Arbitrage",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3908,9 +3908,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "C1t-.1 | min (Ll) | iclt= | i=t-n,t-1 | max | (H1)-min(L1) | i=t-n,t-l | i=t-n,t-1 | C2 | min(L2) | ic2t | i=t-n,t-1 | max（H2）-1 | min(L2) | i=t-n,t-1 | i=t-n,t-1 | cebetweentoday'scloseandthelowofthe /// numrangeofthepreviousndays.Thest | Dt- | min | (D) | esst | i=t-n,t-1 | max | (D)- | min | (D) | i=t-n,t-1 | i=t-n,t-1 | stochastic2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3979,9 +3979,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "10% | 8% | 6% | 4% | 2% | 0% | -2% | -4% | -6% | -2 | -1 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | InterestRateDifferential",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4098,9 +4098,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER_14 | Behavioral | Techniques",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4139,9 +4139,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(a) | b | FIGURE14.1 | Pricereactiontounexpectednews, | includingdelayedresponse.Theupwardspricejumpon",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4195,9 +4195,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "WHEAT-CHICAGOBOARDOFTRADE | FUTURES-ONLYPOSITIONSASOF12/12/06 | NONREPORTABLE | NONCOMMERCIAL | COMMERCIAL | TOTAL | POSITIONS | LONG | SHORT | SPREADS | LONG | SHORT | LONG | SHORT | LONG | SHORT | (CONTRACTSOF5.000BUSHELS) | OPENINTEREST:417,081 | COMMITMENTS | 73,598 | 56,045 | 69,448 | 237,539 | 232,901 | 380,585 | 358,394 | 36,496 | 58,687 | CHANGESFROM05/25/2004 | CHANGEINOPENINTEREST:-7,043 | -10,463 | -1,186 | 126 | 3,462 | -6,610 | -6,875 | -7,670 | -168 | 627 | PERCENTOFOPENINTERESTFOREACHCATEGORYOFTRADERS | 17.6 | 13.4 | 16.7 | 57.0 | 55.8 | 91.2 | 85.9 | 8.8 | 14.1 | NUMBEROFTRADERSINEACHCATEGORY(TOTALTRADERS:317) | 102 | 89 | 92 | 67 | 96 | 233 | 256 | FIGURE14.7 | CommitmentofTradersReport(shortform)fromtheCFTC.govwebsite",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4221,9 +4221,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Cents | per Ib. | 10 | 8 | A | SUGAD | 6 | Monthlyclosingprices | +20 | Small speculators | A | +10 | 0 | R | Large speculators | -10 | A | -20 | Commercials | 9 | 10 | 11 | 12 | 1 | 2 | 3 | 4 | 5 | 6 | 1983 | 1984 | FIGURE14.10 | Arnold's traderposition study.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4271,9 +4271,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "A | D",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4411,9 +4411,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER | 15 | Pattern | Recognition",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4474,9 +4474,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(at4P.M.1ocartime).1neO.S.trades1oranother5nours,witnonysmarvolumecoming | from Europe. | Europeisopenat200 | U.S.is open | Europeisclosed | Time | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1000 | 1100 | 1200 | 1300 | 1400 | 1500 | 2000 | 十 | 十 | + | + | + | + | + | 十 | 2008 | 十 | 十 | 十 | + | 十 | + | 十 | + | Thetable shows that,from2000 throughMay2011,despitethe netgainin the | EUIRIUSD | that | Dai1 | SI | ast21% /// 2000 | 十 | 2008 | The table shows that, from 2000 through May 2011, despite the net gain in the | EURUSD.that_gain | came_mostlywhen_the_ULS. | session | was | open | Duringthe_nast_2l/2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -4497,9 +4497,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "500 | 450 | 400 | 350 | 300 | (UP) F | 250 | (UP) F | 200 | (DN) F | 150 | 100 | (DN) F | 50 | 0 | 930 | 000 | 030 | 00 | 3 | 0 | 3 | 8 | 3 | 400 | 430 | 1500 | 15 | 5",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4527,9 +4527,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "16 | 14 | 12 | Frequency | 10 | (UP) F | 8 | (UP) F | 9 | (DN) F | 4 | (DN) F | 2 | 0 | 400 | 430 | 1500 | 1515 /// 350 | 300 | 250 | Frequency | (UP) F | 200 | (UP) F | 150 | (DN) F | 100 | (DN) F | 50 | 0 | 300 | 000000000000000 | 10 | 400 | 0 | 3 | 5",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4553,9 +4553,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE15.2(a) | ABXGapsinIncrementsof25bps | ClosingPrices | TradingRange | Below | Cross | Adjfrom | Cont | Cont",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

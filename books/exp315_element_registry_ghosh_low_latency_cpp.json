@@ -7,7 +7,7 @@
   "total_pages": 507,
   "fig_pages": 66,
   "structures": 24,
-  "ocr_covered": 22
+  "ocr_covered": 66
  },
  "pages": [
   {
@@ -878,9 +878,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "269 | MDEntryType | 0 (Bid) | Typeofmarketdataentry | 48 | SecurityID | 68475 (AAPL) | Integer identifier for the trading product | 270 | MDEntryPx | 175.16 | Priceof thismarketdataupdate | 271 | MDEntrySize | 1000 | Quantity of this market data update | Table5.8-Anexampleof a FlXmessage corresponding to ahypothetical market data update",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1420,9 +1420,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "side, and the new position, as shown here. No changes need to be made to the unreal PnL yet: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | 0 | 10 | 1000.0 | 0.0 | 100.0 | 0.0 | 0.0 | 0.0 | Assuming we get another execution for buying 10 at 90.0, our old position was 10 and the new",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1460,9 +1460,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "current market prices (represented by the latest execution price): | position | open_vwap | VWAP | PnL | PIo | new | BUY | SELL | BUY | SELL | real | unreal | 10 | 20 | 1900.0 | 0.0 | 95.0 | 0.0 | 0.0 | -100.0 | Now,let's assume we get a sell execution for selling 10 at 92. Our old position of 20 will be reduced /// 95)*1o--3o.1ntlscase,thetnrealfzedPhLlsalsothesalneslnceueleisalong/posltve1o | positionleft: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | 20 | 10 | 1900.0 | 0.0 | 95.0 | 0.0 | -30.0 | -30.0 | Now,let's assume wereceive another sell execution for selling 20 at 97.This will cause our position /// PnL here is 0 since a vwAp of 97 is the same as the current execution price of 97: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1510,9 +1510,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "10 | -10 | 0.0 | 970.0 | 0.0 | 97.0 | -10.0 | 0.0 | Let's assume that we get another sell execution of selling 20 and 94. Here, the short/negative position /// ecutiorpriceor94ortsHewexecutlon,colnpalesittotlevwapplopeltyor95,alldusestleHew | position of-30 toyield(95-94) *30=30: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | -10 | -30 | 0.0 | 2850.0 | 0.0 | 95.0 | -10.0 | 30.0 | Let's assume that there is yet another sell execution of selling 10 at 90.The short/negativeposition /// leTeallzedPhiLdoeshotchangeslncetheposltowasmcTeased,buttheunleailzedPhLIsupdated | using(93.75-90) *40=150: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | -30 | -40 | 0.0 | 3750.0 | 0.0 | 93.75 | -10.0 | 150.0 | Finally, let's assume that we receive a buy execution for buying 40 at 88. This execution will flatten /// S0",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1530,9 +1530,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PIO | new | BUY | SELL | BUY | SELL | real | unreal | -40 | 0 | 0.0 | 0.0 | 0.0 | 0.0 | 220.0 | 0.0 | Now, we can move on and discuss the implementation details of this algorithm.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

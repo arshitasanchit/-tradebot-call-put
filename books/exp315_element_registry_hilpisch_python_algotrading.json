@@ -7,7 +7,7 @@
   "total_pages": 616,
   "fig_pages": 115,
   "structures": 30,
-  "ocr_covered": 88
+  "ocr_covered": 115
  },
  "pages": [
   {
@@ -2229,9 +2229,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [59]: model = AdaBoostClassifier(base_estimator=dtc, | n_estimators=n_estimators, | random_state=random_state) | 3 | In [60]: split = int(len(data） * 0.7) | In [61]: train = data.iloc[:split].copy() | In [62]: mu, std = train.mean()，train.std() | In [63]:train_=（train - mu） / std | 4 | In [64]: model.fit(train_[cols],train['direction']) | 5 | Out[64]: AdaBoostClassifier(algorithm='SAMME.R', | base_estimator=DecisionTreeClassifier(ccp_alpha=0.0, | class_weight=None, | criterion='gini', | max_depth=2, | max_features=None, | max_leaf_nodes=None, | min_impurity_decrease=0.0, | min_impurity_split=None, | min_samples_leaf=15, | min_samples_split=2, | min_weight_fraction_leaf=0.0, | presort='deprecated', | random_state=100, | splitter='best'), | learning_rate=1.0,n_estimators=15,random_state=100) | In [65]: accuracy_score(train['direction']， model.predict(train_[cols])) | 6 | Out[65]：0.80508",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2483,9 +2484,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [73]: def f(x): | return math.exp(x) | In [74]: f(5) | Out[74]： 148.4131591025766 | In [75]: def f(*args): | for arg in args: | print(arg) | return None | 6 | In [76]:f(l) | ['a', 'b', 'c', 'd', 'e']",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2503,9 +2504,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [77]:import random | In [78]: a = random.randint(0,1000) | 2 | In [79]: print(f'Random number is {a}') | 3 | Random numberis 188 | In [8o]: def number_decide(number): | if a < 10: | return \"Number is single digit.\" | elif 10 <= a < 100: | 5 | return \"Number is double digit.\" | else: | 6 | return \"Number is triple digit.\" | In [81]: number_decide(a) | Out[81]: 'Number is triple digit.'",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2550,9 +2551,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [122]: np.random.standard_normal(10) | Out[122]: array([-1.06384884，-0.22662171， 1.2615483 ，-0.45626608, | -1.23231112, | -1.51309987， 1.23938439， 0.22411366，-0.84616512, | -1.09923136]) | In [123]: np.random.poisson(0.5，10) | ② | Out[123]:array([0,1，1，0,0，1，0,0,2，0]) | In [124]: np.random.seed(1000) | ③ | In [125]: data = np.random.standard_normal((5,1o0)) | In[126]:data[:，:3]  | 5 | Out[126]: array([[-0.8044583 ， 0.32093155，-0.02548288］, | [-0.39031935，-0.58069634, | 1.94898697], | [-1.11573322,-1.34477121, | 0.75334374], | [0.42400699，-1.56680276, | 0.76499895], | [-1.74866738，-0.06913021， 1.52621653]]) | In [127]: data.mean() | 6 | Out[127]:-0.02714981205311327 | In [128]: data.std() | Out[128]:1.0016799134894265 | In [129]: data = data - data.mean() | 8 | In [130]: data.mean() | 6 | Out[130]：3.552713678800501e-18 | In [131]: data = data / data.std() | 10 | In [132]: data.std() | ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2621,9 +2622,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [142]: x = np.arange(len(data.cumsum())) | In [143]: y = 0.2 * data.cumsum() ** 2 ② | In [144]: rg1 = np.polyfit(x,y，1) | ③ | In [145]: rg3 = np.polyfit(x,y，3) | 4 | In [146]:rg9 = np.polyfit(x,y，9) | In [147]: plt.figure(figsize=(10, 6)） @ | plt.plot(x，y，''，label='data') | plt.plot(x, np.polyval(rg1,x)，'b--'，label='linear') | 8 | plt.plot(x,np.polyval(rg3,x)，'b-.'，label='cubic') | 8 | plt.plot(x,np.polyval(rg9,x)，'b:'，label='9th degree') | 8 | plt.legend(loc=0); | 9",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2875,9 +2876,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "About theAuthor | Dr. Yves J. Hilpisch is founder and CEO of The Python Quants, a | group focusing on the use of open source technologies for financial | data science, artificial intelligence, algorithmic trading, and | computational finance. He is also founder and CEO of The AI | a proprietary strategy execution platform. | In addition to this book, he is the author of the following books: | · Artificial Intelligence in Finance (O'Reilly, 2020) | · Python for Finance (2nd ed., O'Reilly, 2018) | ·Derivatives Analytics with Python (Wiley, 2015) | ·Listed Volatility and Variance Derivatives (Wiley, 2017) | Yves is an adjunct professor of computational finance and lectures on | algorithmic trading at the CQF Program. He is also the director of the | first online training programs leading to university certificates in | Python for Algorithmic Trading and Python for Computational | Finance. |",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
