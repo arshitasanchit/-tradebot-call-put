@@ -1,0 +1,1967 @@
+{
+ "stem": "unknown_springer_9783031572388",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 222,
+  "fig_pages": 124,
+  "structures": 50,
+  "ocr_covered": 7
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 7,
+   "structures": [],
+   "fig_ocr": "Felix Musgens | Alexander Bade | Energy | Trading | Risk | and | Management | Springer",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "2 | 1 Introduction | 1.1Overview of Portfolio Management | Portfolio management is at the heart of energy trading on liberalised energy markets. | Figure 1.1 provides an overview of where portfolio management is embedded in | an energy company and also shows the topics we will discuss in Chap. 3, of this | book. Right in the centre, we find the portfolio management, which is an operative | service in a company that interacts with the rest of the organisation. Sometimes | portfolio management is organised as a unit or division within a company. Sometimes, | the service is provided by a third company specialised in consulting on portfolio | managementintheenergysector. | The tasks of the portfolio management process can be summarised as follows: | If the company owns generation assets—this includes conventional power plants, | renewable energy plants and gas production facilities—the portf",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 16,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "1.1Overview of Portfolio Management | Portfolio | Retail Market | Generation | Management | (household/business) | industrial customers) | Wholesale | Markets | Fig. 1.2 Portfolio management solely with a wholesale market | Portfolio | RetailMarket | Generation | Management | (household/business/ | industrialcustomers) | Wholesale | Markets | Fig. 1.3 Portfolio management with wholesale market and retail market | on the wholesale market at their own risk and benefit financially. In that case, the | selling energy contracts on the wholesale market. As such companies neither own | any generation asset nor deliver energy to retail customers, they just trade contracts | and close their positions before the delivery date. This is illustrated in Fig. 1.2. | Section 3.2 focuses on an energy utility with a retail focus and final consumers. | This is illustrated in Fig. 1.3. We assume that the po",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 17,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "1Introduction | Portfolio | Retail Market | Generation | Management | household/business | industrialcustomers) | Wholesale | Markets | Fig.1.4Portfoliomanagementwithwholesalemarketandgeneration asset | In addition, similar portfolio management activities appear in companies | consuming large amounts of energy, e.g. railway companies. Although they consume | large amounts of energy, their main business model is to operate their trains, for | example, and not to trade energy contracts on the wholesale market to generate | revenue. Nonetheless, given the large sums of money involved, they often have a | portfolio management team that is responsible for efficiently procuring the energy | they need on the wholesale market. The same applies to large industrial and chemical | companies that consume gigawatt-hours of energy per year. | Section 3.3 focuses on an energy utility with a generation ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "6 | Introduction | ·Electricity (or natural gas) today is a different product compared to elec- | tricity (or natural gas) tomorrow: The electricity that is consumed today is not | the same product as the electricity that will be consumed tomorrow, next week | or next month. Prices vary greatly, mostly due to seasonality and uncertainty. If | electricity demand is low during the night, prices will also be low. In the case | of natural gas, delivery in winter is a different product than delivery in summer. | Typically——apart from the generation of electricity—, in summer natural gas is | buildings and houses. This is a crucial finding, especially for readers with a back- | ground in finance, because most of the finance literature derives prices based on | cost-of-carry arbitrage assumptions. Hence, the value of that literature is limited | fornon-storablecommodities. | 1.3Merit Order and ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.4,
+      487.3,
+      394.4,
+      584.3
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "10 | 2 Products and Markets | 2.1Time Horizon of Energy Trading | When trading energy commodities, not one but two-time dimensions need to be | differentiated: the trading period and the delivery period. The necessity to differen- | tiate the two stems from the non-storability characteristic of energy as a commodity. | This is one of the aspects setting energy commodities apart from most other traded | commodities. The difference between trading period and delivery period is illustrated | in Fig. 2.1. | It is important to distinguish between these two dimensions as they both lead | to price fluctuations, but for different reasons. In the following, we will first take a | closer look at the trading period and then discuss the delivery period, also known as | the fulfilment period of a future product. | 2.1.1TheTradingPeriod | The first-time dimension is the trading period, which is relate",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 23,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "2.1Time Horizon of Energy Trading | 11 | BaseContractFrontYear(E/MWh) | -SettlementLowPrice——HighPrice--200daysMA--100daysMA---38daysMA | Price | Fig. 2.2 Price development of a base contract traded in the year before delivery | The products (e.g. a base year contract in the future) may be traded over a long time. | Just to give an example, the front-year contract on the European Energy Exchange is | quoted for up to ten years in the past. Obviously, the price can fluctuate significantly | over such a long trading period. Historically, price fluctuations of more than 100% | have been observed.The same year/product can be traded,forexample,at 50 /MWh | and then a few months later at 100 E/MWh.The price always depends on the change | in expectations for the delivery period. Again, this is comparable to a company's | stock price which depends on the forecasts of the economic value of the co",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      42.9,
+      44.8,
+      394.9,
+      226.8
+     ],
+     "n_prims": 29,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 27,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      524.4,
+      397.2,
+      602.9
+     ],
+     "n_prims": 102,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 28,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      515.8,
+      397.2,
+      594.3
+     ],
+     "n_prims": 102,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 29,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 30,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 32,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.4,
+      268.1,
+      394.4,
+      565.1
+     ],
+     "n_prims": 558,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 33,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 61,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 62,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      204.2
+     ],
+     "n_prims": 45,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 68,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      160.9
+     ],
+     "n_prims": 53,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 70,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.9,
+      44.8,
+      394.9,
+      159.8
+     ],
+     "n_prims": 194,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.4,
+      173.2,
+      373.4,
+      346.5
+     ],
+     "n_prims": 806,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 73,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 74,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 75,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 76,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      271.5,
+      397.2,
+      527.9
+     ],
+     "n_prims": 156,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 77,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      210.6,
+      397.2,
+      290.1
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      43.4,
+      44.8,
+      395.4,
+      182.8
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      44.4,
+      198.2,
+      394.4,
+      393.2
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      100.4,
+      44.8,
+      338.4,
+      195.8
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      100.4,
+      211.2,
+      338.4,
+      367.2
+     ],
+     "n_prims": 28,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 86,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      48.9,
+      44.8,
+      389.9,
+      271.8
+     ],
+     "n_prims": 46,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      44.4,
+      287.2,
+      394.4,
+      454.2
+     ],
+     "n_prims": 47,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 87,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.4,
+      44.8,
+      394.4,
+      267.8
+     ],
+     "n_prims": 83,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 88,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      416.7,
+      397.2,
+      496.2
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      41.6,
+      507.6,
+      397.2,
+      599.4
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 89,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      60.2,
+      397.2,
+      138.7
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      41.6,
+      150.1,
+      397.2,
+      241.9
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      41.6,
+      253.3,
+      397.2,
+      331.8
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 93,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 94,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 95,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      184.2
+     ],
+     "n_prims": 31,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 99,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 103,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 104,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      44.4,
+      232.2,
+      394.4,
+      440.2
+     ],
+     "n_prims": 19,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 105,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 106,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 107,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 108,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 113,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 116,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 119,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      236.4
+     ],
+     "n_prims": 69,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      423.2
+     ],
+     "n_prims": 124,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 122,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 123,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 124,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 125,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      170.9
+     ],
+     "n_prims": 68,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 131,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 132,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 133,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      204.2
+     ],
+     "n_prims": 57,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 134,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      363.1
+     ],
+     "n_prims": 93,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 135,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 136,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 141,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 142,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      79.4,
+      44.8,
+      359.4,
+      215.8
+     ],
+     "n_prims": 112,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 147,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 148,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 149,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 150,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      147.5
+     ],
+     "n_prims": 39,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 155,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 156,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 157,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      64.9,
+      459.4,
+      373.9,
+      520.4
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 162,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      152.1,
+      272.7,
+      397.2,
+      378.9
+     ],
+     "n_prims": 21,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      152.1,
+      378.3,
+      397.2,
+      511.3
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 173,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      152.1,
+      49.8,
+      397.2,
+      115.9
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 174,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 175,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      110.8
+     ],
+     "n_prims": 29,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 176,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      418.3
+     ],
+     "n_prims": 378,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      159.2,
+      407.0,
+      397.1,
+      576.3
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186
+  },
+  {
+   "p": 187
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.4,
+      44.8,
+      394.4,
+      256.8
+     ],
+     "n_prims": 92,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 190,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 191,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 192,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 193,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.4,
+      44.8,
+      373.4,
+      312.8
+     ],
+     "n_prims": 32,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 196,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 197,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 206,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      204.4
+     ],
+     "n_prims": 66,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 207,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.4,
+      44.8,
+      394.4,
+      232.8
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 208,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      152.1,
+      49.8,
+      397.2,
+      169.4
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 215,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 216,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 217,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      41.6,
+      58.1,
+      397.2,
+      340.7
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 218,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.0,
+      216.2,
+      395.8,
+      578.3
+     ],
+     "n_prims": 72,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 219,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.0,
+      58.2,
+      395.8,
+      587.0
+     ],
+     "n_prims": 112,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 220,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.0,
+      58.2,
+      395.8,
+      576.8
+     ],
+     "n_prims": 97,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 221,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.0,
+      58.2,
+      395.8,
+      576.8
+     ],
+     "n_prims": 97,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 222,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.0,
+      58.2,
+      395.8,
+      536.9
+     ],
+     "n_prims": 100,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

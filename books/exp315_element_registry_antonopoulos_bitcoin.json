@@ -1,0 +1,1691 @@
+{
+ "stem": "antonopoulos_bitcoin",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 405,
+  "fig_pages": 75,
+  "structures": 1,
+  "ocr_covered": 9
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 5,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      516.0,
+      673.5
+     ],
+     "n_prims": 25,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "2nd Edition | O'REILLY | Mastering | Bitcoin | PROGRAMMING THE OPEN BLOCKCHAIN | Andreas M.Antonopoulos | www.EBooksWorld.ir",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "O'REILLY | Mastering Bitcoin | Jointhetechnologicalrevolutionthat'stakingthefinancialworldbystorm. | \" In my tenure at Rubix | MasteringBitcoinisyourguidethroughtheseeminglycomplexworldof | by Deloitte, Mastering | bitcoin,providingtheknowledgeyouneedtoparticipateintheinternetof | Bitcoinwasfeatured on | money.Whetheryou'rebuildingthenextkillerapp.investinginastartup. | orsimplycurious aboutthetechnology.thisrevisedandexpandedsecond | therequired readinglist | editionprovidesessentialdetailtogetyoustarted. | for new technicalhires | Bitcoin,thefirstsuccessfuldecentralizeddigitalcurrency,isstillinitsearly | who were approaching | stagesandyetit'salreadyspawnedamultibilliondollarglobaleconomy | this topic for the first | open to anyonewith theknowledge andpassion toparticipate.Mastering | time.\" | Bitcoinprovidestheknowledge.Yousimplysupplythepassion. | -llianaOrisValiente | Former Cofound",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "12:12 | ACCOUNTS | BALANCE | TRANSACTIONS | AD | Alice | 1Cdid9KFAaat | wczBwBttQcwX | YCpvK8h7FK | 0mBTC | 0.00USD | Receive | 1BTC~USD449.08(BitcoinAverage) | Buy/SellBitcoin | 2.5 | Figure1-1.TheMyceliumMobileWallet | The most important part of this screen is Alice's bitcoin address. On the screen it | appears as a long string of letters and numbers: 1cdid9KFAaatwczBwBttQcw | XYCpvK8h7FK. Next to the wallet's bitcoin address is a QR code, a form of barcode that | contains the same information in a format that can be scanned by a smartphone cam- | era. The QR code is the square with a pattern of black and white dots. Alice can copy | the bitcoin address or the QR code onto her clipboard by tapping the QR code, or the | Receive button. In most wallets, tapping the QR code will also magnify it, so that it | can be more easily scanned by a smartphone camera. | Getting Started | 9 | www.EB",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Joe now has Alice's bitcoin address set as the recipient. Joe enters the amount as $10 | US dollars and his wallet converts it by accessing the most recent exchange rate from | an online service. The exchange rate at the time is $1oo US dollars per bitcoin, so $10 | US dollars is worth 0.10 bitcoin (BTC), or 100 millibitcoin (mBTC) as shown in the | screenshot from Joe's wallet (see Figure 1-2). | My Wallet | HELP | Send | To:1Cdid...8h7FK | 1mBTC=$0.1 | USD | Max | mB | 100 | mBTC | S | 10 | USD | Slide to Confirm | Figure 1-2.Airbitz mobile bitcoin wallet send screen | Joe then carefully checks to make sure he has entered the correct amount, because he | is about to transmit money and mistakes are irreversible. After double-checking the | address and amount, he presses Send to transmit the transaction. Joe's mobile bitcoin | wallet constructs a transaction that assigns 0.1o BTC to the ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "心 | NetworkNodes | R | Figure 2-1.Bitcoin overview | Popular blockchain explorers include: | ·Bitcoin Block Explorer | · BlockCypher Explorer | · blockchain.info | ·BitPay Insight | Each of these has a search function that can take a bitcoin address, transaction hash, | block number, or block hash and retrieve corresponding information from the bit- | coin network. With each transaction or block example, we will provide a URL so you | can look it up yourself and study it in detail. | Buying a Cup of Coffe | Alice, introduced in the previous chapter, is a new user who has just acquired her first | bitcoin. In “Getting Your First Bitcoin\" on page 10, Alice met with her friend Joe to | exchange some cash for bitcoin. The transaction created by Joe funded Alice's wallet | with 0.10 BTC. Now Alice will make her first retail transaction, buying a cup of coffee | at Bob's coffee shop in Palo Al",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "can be independently validated by anyone. In bitcoin terms, “spending” is signing a | transaction that transfers value from a previous transaction over to a new owner | identified by a bitcoin address. | Transaction as Double-EntryBookkeeping | Inputs | Value | sndino : | Value | Input1 | 0.10BTC | :Output1 | 0.10BTC | Input2 | 0.20BTC | Output2 | 0.20BTC | Input3 | 0.10BTC | Output3 | 0.20BTC | Input4 | 0.15BTC | TotalInputs: | 0.55BTC | :Total Outputs: | 0.50BTC | Inputs | 0.55BTC | Outputs | 0.50BTC | Difference | 0.05BTC(impliedtransactionfee) | Figure 2-3. Transaction as double-entry bookkeeping | Transaction Chains | Alice's payment to Bob's Cafe uses a previous transaction's output as its input. In the | previous chapter, Alice received bitcoin from her friend Joe in return for cash. That | transaction created a bitcoin value locked by Alice's key. Her new transaction to Bob's | C",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 54,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Transaction7957a35fe64f80d234d76d83a2a8f1a0d8149a41d81de548f0a65a8a999f6f18 | INPUTSFrom | OUTPUTSTo | From(previoustransactionsJoehasreceived): | Output #0Alice'sAddress | 0.1000BTC(spent）): | Joe | 0.1005BTC | TransactionFees: | 0.0005BTC | Transaction0627052b6f28912f2703066a912ea577f2ce4da4eaa5a5fbd8a57286c345c2f2 | INPUTSFrom | OUTPUTSTo | 7957a35fe64f80d234d76d83a2a8f1a0d8149a41d81de548f0a65a8a999f6f18:01 | Output#0Bob'sAddress | 0.0150BTC(spent) | Alice | 0.1000BTC | Output#1AlicesAddresS(change) 0.0845BTC(unspent) | TransactionFees | 0.0005BTC | Transaction2bbac8bb3a57a2363407ac8c16a67015ed2e88a4388af58cf90299e0744d3de4 | INPUTSFrom | OUTPUTSTo | 0627052b6f28912f2703066a912ea577f2ce4da4caa5a5fbd8a57286c345c2f2:01 | Output#0Gopesh'sAddress | 0.0100 BTC (unspent) | Bob | 0.0150BTC | Output#1Bob'sAddress(change)0.0045BTC（unspent) | TransactionFees: | 0.0005BTC | Figure 2-4.A chain of",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 55,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "In summary, transactions move value from transaction inputs to transaction outputs. | An input is a reference to a previous transaction's output, showing where the value is | coming from.A transaction output directs a specific value to a new owner's bitcoin | address and can include a change output back to the original owner. Outputs from | one transaction can be used as inputs in a new transaction, thus creating a chain of | ownership as the value is moved from owner to owner (see Figure 2-4). | CommonTransactionForms | The most common form of transaction is a simple payment from one address to | another, which often includes some “change” returned to the original owner. This | type of transaction has one input and two outputs and is shown in Figure 2-5. | Common Transaction | OutputO | \"To Bob\" | Input0 | \"From Alice, | signed by | Alice\"\" | Output1 | \"To Alice\" | (change) | Figure2-5.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 56,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Finally, another transaction form that is seen often on the bitcoin ledger is a transac- | tion that distributes one input to multiple outputs representing multiple recipients | (see Figure 2-7). This type of transaction is sometimes used by commercial entities to | distribute funds, such as when processing payroll payments to multiple employees. | Distributing Transaction | Outputo | Output 1 | Input0 | Output2 | OutputN | Figure 2-7. Transaction distributing funds | Constructing a Transaction | Alice's wallet application contains all the logic for selecting appropriate inputs and | outputs to build a transaction to Alice's specification. Alice only needs to specify a | destination and an amount, and the rest happens in the wallet application without her | seeing the details. Importantly, a wallet application can construct transactions even if | it is completely offline. Like writing a ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 124,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 125,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 130,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 136,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 141,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 145,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 146,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 172,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 181,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186
+  },
+  {
+   "p": 187
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191
+  },
+  {
+   "p": 192
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 209,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 213,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 220,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 221,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 222,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 223,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230
+  },
+  {
+   "p": 231
+  },
+  {
+   "p": 232
+  },
+  {
+   "p": 233
+  },
+  {
+   "p": 234
+  },
+  {
+   "p": 235,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 236,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 237,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 238,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241
+  },
+  {
+   "p": 242
+  },
+  {
+   "p": 243
+  },
+  {
+   "p": 244
+  },
+  {
+   "p": 245
+  },
+  {
+   "p": 246
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248
+  },
+  {
+   "p": 249,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 250
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254
+  },
+  {
+   "p": 255
+  },
+  {
+   "p": 256
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265
+  },
+  {
+   "p": 266
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 276,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 277,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 278
+  },
+  {
+   "p": 279,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 280,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 283
+  },
+  {
+   "p": 284
+  },
+  {
+   "p": 285
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  },
+  {
+   "p": 289
+  },
+  {
+   "p": 290
+  },
+  {
+   "p": 291
+  },
+  {
+   "p": 292
+  },
+  {
+   "p": 293
+  },
+  {
+   "p": 294
+  },
+  {
+   "p": 295
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298
+  },
+  {
+   "p": 299
+  },
+  {
+   "p": 300,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 301
+  },
+  {
+   "p": 302
+  },
+  {
+   "p": 303
+  },
+  {
+   "p": 304
+  },
+  {
+   "p": 305
+  },
+  {
+   "p": 306
+  },
+  {
+   "p": 307
+  },
+  {
+   "p": 308
+  },
+  {
+   "p": 309
+  },
+  {
+   "p": 310
+  },
+  {
+   "p": 311
+  },
+  {
+   "p": 312
+  },
+  {
+   "p": 313
+  },
+  {
+   "p": 314
+  },
+  {
+   "p": 315,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 316
+  },
+  {
+   "p": 317
+  },
+  {
+   "p": 318
+  },
+  {
+   "p": 319
+  },
+  {
+   "p": 320,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 321,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 322
+  },
+  {
+   "p": 323,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 324
+  },
+  {
+   "p": 325,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 326
+  },
+  {
+   "p": 327
+  },
+  {
+   "p": 328,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 329
+  },
+  {
+   "p": 330
+  },
+  {
+   "p": 331
+  },
+  {
+   "p": 332,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 333,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 334
+  },
+  {
+   "p": 335
+  },
+  {
+   "p": 336
+  },
+  {
+   "p": 337
+  },
+  {
+   "p": 338
+  },
+  {
+   "p": 339
+  },
+  {
+   "p": 340
+  },
+  {
+   "p": 341,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 342
+  },
+  {
+   "p": 343
+  },
+  {
+   "p": 344,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 345,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 346,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 347
+  },
+  {
+   "p": 348
+  },
+  {
+   "p": 349
+  },
+  {
+   "p": 350
+  },
+  {
+   "p": 351
+  },
+  {
+   "p": 352
+  },
+  {
+   "p": 353
+  },
+  {
+   "p": 354
+  },
+  {
+   "p": 355
+  },
+  {
+   "p": 356
+  },
+  {
+   "p": 357
+  },
+  {
+   "p": 358
+  },
+  {
+   "p": 359
+  },
+  {
+   "p": 360
+  },
+  {
+   "p": 361
+  },
+  {
+   "p": 362
+  },
+  {
+   "p": 363
+  },
+  {
+   "p": 364
+  },
+  {
+   "p": 365
+  },
+  {
+   "p": 366
+  },
+  {
+   "p": 367
+  },
+  {
+   "p": 368
+  },
+  {
+   "p": 369
+  },
+  {
+   "p": 370
+  },
+  {
+   "p": 371
+  },
+  {
+   "p": 372
+  },
+  {
+   "p": 373
+  },
+  {
+   "p": 374
+  },
+  {
+   "p": 375
+  },
+  {
+   "p": 376
+  },
+  {
+   "p": 377
+  },
+  {
+   "p": 378
+  },
+  {
+   "p": 379
+  },
+  {
+   "p": 380
+  },
+  {
+   "p": 381
+  },
+  {
+   "p": 382
+  },
+  {
+   "p": 383
+  },
+  {
+   "p": 384
+  },
+  {
+   "p": 385
+  },
+  {
+   "p": 386
+  },
+  {
+   "p": 387
+  },
+  {
+   "p": 388
+  },
+  {
+   "p": 389
+  },
+  {
+   "p": 390
+  },
+  {
+   "p": 391
+  },
+  {
+   "p": 392
+  },
+  {
+   "p": 393
+  },
+  {
+   "p": 394
+  },
+  {
+   "p": 395
+  },
+  {
+   "p": 396
+  },
+  {
+   "p": 397
+  },
+  {
+   "p": 398
+  },
+  {
+   "p": 399
+  },
+  {
+   "p": 400
+  },
+  {
+   "p": 401
+  },
+  {
+   "p": 402
+  },
+  {
+   "p": 403
+  },
+  {
+   "p": 404
+  },
+  {
+   "p": 405
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

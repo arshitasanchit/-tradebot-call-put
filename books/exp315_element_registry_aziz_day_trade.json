@@ -1,0 +1,721 @@
+{
+ "stem": "aziz_day_trade",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 75,
+  "fig_pages": 71,
+  "structures": 5,
+  "ocr_covered": 6
+ },
+ "pages": [
+  {
+   "p": 1
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "StockMarket | --COVID-19 | InterestOverTime | Search term | Search term | RelativeSearch | April2019 | August2019 | December2019 | March2020 | Figure 1.l - \"CovID-l9\" and \"stock market\" keyword | Google search trends between April 2019 and April | 2020. As you can see, there is a clear correlation. | As the stock market drop hit the news cycles, people | started searching more and more about the stock | market in Google! | 3",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 4,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "[a SPY--1 Da | 口 | 340 | COVID-19 | 330 | Bear Market | 320 | 2019BullMarket | 310 | 300 | 290 | SPY--1 Du | 280 | 270 | 260 | 2020recession | 250 | due to pandemic | 240 | 230 | 220 | 19 | 20 | FEB | MAR | APR | Figure 1.2 - Comparison between the bull market of | 2019 and the bear market of 2020, as shown by the | change in share value of 5o0 of the largest American | companies. These companies are tracked by the S&P | 500 and are traded in an Exchange-traded fund known | aS the SPDR S&P 50o ETF Trust (ticker: SPY). For | Your information, S&P refers to Standard & Poor's, | one of the companies which used to track this | information.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 5,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "\"I will recommend this book to people who ask me how to begin | day trading.\" | kem60 | ★★★★★Solidinformationfortraders | Reviewed in the United States on November 28, 2016 | Verified Purchase | I'm a very experienced day trader of over 20 years. With the coming of HFT and other changes, it has been | necessary to adjust my methodology. Scanning for stocks in play and trading unknown stocks is an approach 1 | have resisted for my entire career but I think I have to go there now.I won't do it without a solid method/plan | and a hard set of rules. I'm not too proud to look at a \"beginner\" book to figure out how to do this. This book is | exceptional. It gave me what I wanted and I will build on the information using what I already know. The author | is an engineer and being of a methodical/mechanical mindset myself, I was happy with the way he laid it all out. | There is also good informat",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 6,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Social Distancing Guidelines | COVID-19 | 6ft | Peoplewhothinkthestockmarket | istheretomakeyourichovernight | 3,000 ft | Figure 1.4- | Images  of a social distancing | guidelinerelated to CovID-19( | (to protect your | health), and a social distancing guideline related | to those who want to make you rich overnight via | the stock market (to protect your wealth). (For my | non-American friends, 6 feet is about 1.8 meters, | and 3,000 feet is about 900 meters.)",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 7,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " MOH--5 Minute  | Signal:MoHsoldoffheavilybelowVwAP | -51.60 | 51.40 | -51.20 | Stoploss at$50.40 | -51.00 | Entry:sell short at$50.00 | -50.80 | -50.60 | Minute | VWAP | 50.40 | Risk: $0.40 | 50.20 | -50.00 | -49.80 | -49.60 | Reward:$1.20 | 49.40 | 49.20 | 49.00 | 48.80 | -48.60 | Profit target: daily level at $48.82 | -48.40 | 2/16 | 09:30 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | 2/16/2017 09:20 Hi: 49.48 Lo: 48.69 O: 48.85 C: 49.02 V: 177,451 VWAP:49.454 | Figure | Screenshot of my | trade on MOH on | February 16, 2017 showing my entry, exit and stop | loss. As you can see, the profit-to-loss ratio is | 3 to 1.",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 8,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " MOH--5 Minute  | -51.60 | -51.40 | Entry:sellshortat$49.60 | -51.20 | -51.00 | Stoplossat$50.20 | -50.80 | 5 Minute | -50.60 | VWAP | -50.40 | -50.20 | Risk:$0.60 | -50.00 | -49.80 | -49.60 | -49.40 | 49.20 | Reward:$0.80 | 49.00 | 48.80 | -48.60 | Profittarget:dailylevelat$48.82 | 48.40 | 2/16 | 09:30 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | 2/16/2017 09:20 Hi: 49.48 Lo: 48.69 O: 48.85 C: 49.02 V: 177,451 VWAP:49.454 | Figure 3.2 - Screenshot of MoH on February 16,2017. | This is the example of a bad risk/reward. As you | can see, the profit-to-loss ratio is less than 2 to | 1and  is not tradeable. You have missed the | opportunity. | 8",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 9,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 12,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 13,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 14,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      24.0,
+      121.0,
+      392.9,
+      199.8
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      24.0,
+      210.0,
+      392.7,
+      268.1
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      24.0,
+      278.3,
+      392.7,
+      342.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 16,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 17,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 18,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      24.0,
+      78.6,
+      311.7,
+      564.9
+     ],
+     "n_prims": 108,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 19,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 21,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 22,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 23,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 24,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 25,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 26,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 27,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 28,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 29,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 30,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 32,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 33,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 34,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 35,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 36,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 37,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 38,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 39,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 40,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 41,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 42,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 43,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 44,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 45,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 46,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 47,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 48,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 49,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 50,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 51,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 52,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 53,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 54,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 55,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 56,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 57,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 60,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 61,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 62,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 65,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 68,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 70,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      24.0,
+      372.9,
+      408.1,
+      493.9
+     ],
+     "n_prims": 49,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 72,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 73,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 74,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 75
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

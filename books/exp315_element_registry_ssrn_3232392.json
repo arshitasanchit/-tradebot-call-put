@@ -1,0 +1,322 @@
+{
+ "stem": "ssrn_3232392",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 20,
+  "fig_pages": 11,
+  "structures": 17,
+  "ocr_covered": 2
+ },
+ "pages": [
+  {
+   "p": 1
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Risk Adjusted Performance Attribution | Exhibit I illustrates how the return is risk adjusted. The far-right vertical line that crosses the x-axis at the | portfolio's beta represents the expected return formula. The top dot is the actual portfolio return (Rp). The | portfolio'sbeta.The differencebetweenthe actual portfolio return and the expected portfolioreturn is | Jensen's alpha. The additional market risk premium resulting from the portfolio's beta greater than or less | than the benchmarkbeta of 1 is the difference between the nominal alpha and Jensen's alpha. | The leftvertical line that crosses the x-axis at the beta of 1,represents the portfolio risk adjusted return | less thebenchmark return that is used in theBrinsonmodel. | Exhibit I | Risk Adjusted Portfolio Return | Return | Portfolio Return Rp | (R - R)(β -1) | RiskAdjusted PortfolioReturn | Jensen's Alpha | Jensen'sAlpha ",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 6,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      450.7,
+      512.9,
+      593.9
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Risk Adjusted Performance Attribution | The two Brinson models used in the industry are BHB and BF,Brinson-Hood-Beebower and Brinson- | Fachler,respectively.BHB and BF areidentical,exceptfortheindividual sector allocation scores.The | followingprovidesasummaryofthemathforeach. | Sector Selection is calculated as the difference in sector returns multiplied by the benchmark sector | Interactioniscalculatedasthedifferenceinsectorreturnsmultipliedbythedifferenceinsectorweights | (PortfolioSectorWeight-BenchmarkSectorWeight) *(PortfolioSector Return-Benchmark Sector | Return). | BHBSectorAllocation is calculated asthe difference in sector weights multiplied by thebenchmark sector | return(PortfolioSectorWeight-BenchmarkSectorWeight)*BenchmarkSectorReturn. | BFSectorAllocationiscalculated asthedifferenceinsectorweightsmultipliedbythedifferenceinthe | benchmarksectorreturnless the overallbenchm",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 7,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      207.8,
+      520.9,
+      434.0
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      464.3,
+      460.3,
+      632.9
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      67.9,
+      560.9,
+      250.0
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      397.7,
+      472.1,
+      580.7
+     ],
+     "n_prims": 64,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 10,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.6,
+      90.4,
+      460.3,
+      244.5
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      289.4,
+      397.1,
+      472.4
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.4,
+      468.4,
+      560.9,
+      651.1
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 13,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.6,
+      90.4,
+      484.2,
+      287.7
+     ],
+     "n_prims": 52,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.6,
+      318.4,
+      484.2,
+      472.6
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.6,
+      546.4,
+      556.9,
+      729.4
+     ],
+     "n_prims": 53,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 14,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      127.3,
+      234.2,
+      351.2
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      519.8,
+      546.1,
+      645.2
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      222.2,
+      432.7,
+      515.2
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      96.9,
+      546.1,
+      323.2
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      313.0,
+      546.1,
+      438.4
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      428.2,
+      279.0,
+      684.4
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

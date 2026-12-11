@@ -1,0 +1,245 @@
+{
+ "stem": "lec4_perf_attrib",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 30,
+  "fig_pages": 22,
+  "structures": 0,
+  "ocr_covered": 6
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "UniversitaCommerciale | Luigi Bocconi | Performance |  Measurement and | Attribution in Asset Management | Prof. Massimo Guidolin | Portfolio Management | Second Term 2019",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "Key Concepts | The goal of performance analysis is to distinguish skilled from | The mere existence of positive returns does not prove skill because | important issues remain: how much risk was taken on in | generating that return? | Two kinds of skill matter: | 1 | Superior risk-adjusted returns can be | selection; | The ability to diversify the portfolio completely to | 2 | eliminate all unsystematic risk, relative to some benchmark | The first, key step is to adjust for the risk taken any reported time- | weighted average performance | Total risk is sensible for large, already well-diversified portfolios | Systematic risk is instead sensible when the portfolio is smaller | either in size or in breadth, or because constraints have been | imposed on its overall diversification | 3 | Lecture 4: Performance Measurement and Attribution",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 4,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Key Concepts | 2 | Peer-group comparison performs a benchmarking with randomly | drawn managers that select from identical asset menu and are | subject to identical constraints | Risk-adjustment is applied by selecting peers that have similar risk | exposures, total and/or svstematic | (T-1 Zt=1 RFMv,t) - Rf | The Sharpe ratio is |  SRFMV | 川 | ∑t=1[RFMv,t - (T-1 ∑T=1 RFMv,t)] | T-1> | and it is appropriate | for well-diversified, large ptfs. E[RI↑ | The Capital Market Line Alpha | is the plus/minus of a manager | vs. a naive (leveraged) | M | investment in the market ptf. | A' | Market portfolio | say an index mutual fund | R | CML alpha | In the plot, manager A has | generated a plus | Lecture 4: Performance Measurement and Attribution",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 5,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Key Concepts | Treynor ratio is the analog of Sharpe | (T-1 Zt=1 RFMv,t) - Rf | TRFMV | scaling by systematic risk: | 川 | βFMV | Unfortunately, Treynor relies rather heavily on the CAPM | Jensen's alpha extends CML alphas to a CAPM world: the return | difference between the actual mean realized return of a given ptf. | and the return that would be expected if the ptf. were on the SML: | T | JENSEN | (RFMV,t - Rf) -βFMv | (Rm  | 三 T-1 | T-1 | -Rf) | FMV | t=1 | t=1 | Fama's performance decomposition is based on the identities: | Overall Performance = Mean Excess Return = (Portfolio Risk) + (Selectivity) | Overall Performance = [(lnvestor's Risk) + (Manager's Risk)] + (Selectivity | A net selectivity component reveals what part, if any, of a ptf. return | comes from selecting securities in % different from the market | The diversification contribution comes from the fact that in order | to",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Two types of rewarded skills | Two kinds of skill: | timing or superior security selection | The ability to diversify the portfolio completely to eliminate all | unsystematic risk, relative to the portfolio's benchmark | When restrictions have been imposed on the operations pursued by | delegated ptf. management (e.g., social responsibility limits to the asset | menu, or specialization constraints in terms of asset classes, sectors, | understand the realized, ex-post costs deriving from such restrictions |  The evaluation of portfolio performance is essentially concerned with | comparing the return earned by some portfolio with the return earned | on one or more benchmarks | It is important that ptfs chosen for comparison are truly comparable, | by carrying similar risk and being bound by similar constraints | A first important choice consists of whether total or systematic risk | should",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 8,
+   "raster": 4,
+   "structures": [],
+   "fig_ocr": "Two types of rewarded skills | Even if the money manager herself may be risk-neutral, it seems | appropriate that risk discounting be applied | Total risk is sensible for large, already well-diversified portfolios | For instance, sovereign and endowment funds may easily be ranked in |              | that part of the risk could be diversified away if they held other assets | when the portfolio under consideration contains their total asset | Total risk means that indicators based on (say) portfolio variance or | standard deviation, for instance, the Sharpe ratio, should be used | Systematic risk is instead sensible when the portfolio is smaller either | in size or in breadth, or because constraints have been imposed on its | overall diversification | For instance, a specialized domestic small cap equity fund faces limits to | diversification; risk-adjusting on the basis of its market beta",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 11,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 12,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 13,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 14,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 16,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 23,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 27,
+   "raster": 5,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 28,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 29,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 30,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}
