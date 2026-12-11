@@ -7,7 +7,7 @@
   "total_pages": 242,
   "fig_pages": 86,
   "structures": 112,
-  "ocr_covered": 71
+  "ocr_covered": 80
  },
  "pages": [
   {
@@ -1876,9 +1876,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "currency return with the benchmark currency return: -1.29%. | Exhibit 5.37Multi-currency stock selection | From before (Exhibit 5.8) total stock selection in local currency is: | 1+rL -1= | 1.083 | 1 = 2.95% | 1+ bsL | 1.052 | Individual country stock selection effects are: | (1+rLi | 1 +bLi | =30%x | 1.1 | UKequities | W;X | = 3.8% | 1+bLi | 1+ bs | 1.052 | 0.95 | 0.96 | Japanese equities 30% x | -0.29% | 0.96 | 1.052 | 1.06 | 1.08 | USequities | 40%x | -0.57% | 1.08 | 1.052 | Total 3.8% - 0.29% - 0.57% = 2.95% | The asset allocation shown in Exhibit 5.38 is unchanged from Exhibit 5.7. It is labelled /// and Hensel and Karnosky and Singer. | Exhibit 5.38 Multi-currency asset allocation (naive) | From Exhibit 5.7 asset allocation is: | (1 +bs) | 1.052 | - 1 = -1.13% | (q+ 1) | 1.064 | Individual country asset allocation effects are: | /1+bLi | UK equities (w; - W;) × | (40% - 40%) | 1+bL",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1896,9 +1896,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "returnsinourbenchmark. | Exhibit5.39 | Currencyreturns | The currency returns of the data in Table 5.20 are therefore: | 1.1 | Sterling | 1 = 0% | (clearly,sincethisis asterling-based account) | 1.1 | 1.056 | Japanese yen | -1 = 10% | 0.96 | 1.296 | US dollar | -1 = 20% | 1.08 | *WMReuters4o'clockLondonclose.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1926,9 +1926,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "bc= | !5×!M | (5.111) | Exhibit5.40 | Currencybenchmark | bc = 40% x 0% + 20% × 10.0% + 40% × 20.0% = 10.0% | ThecurrencybenchmarkcalculatedinExhibit5.40differsfromthedefinedbenchmark /// rc= | WiXCi | (5.112) | Exhibit5.41 | Calculatedportfoliocurrency | rc = 40% x 0% + 30% x 10.0% + 30% × 20.0% = 9.0% | ThecalculatedportfoliocurrencyinExhibit5.41alsodiffersfromthedefinedportfolio",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1962,9 +1962,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 5.42Revised currency returns | The revised benchmark currency return including forward contracts from Table | 5.22is: | bc = 40% x 0% + 20% × 10.0% + 40% × 20.0% | + 30% x 0% - 10% x 8.9% - 20% x 17.8% = 5.55% | Currency semi-notional hedged to neutral: | CsH = 40% x 0% + 20% x 10.0% + 40% × 20.0% + (40% - 40% + 20%) | x 0.0% + (30% - 20% - 15%) × 8.9% + (30% - 40% - 5%) | x 17.9% = 6.88% /// Exhibit 5.43 | Currency allocation | 1+CsH-1= | 1.0688 | 1.26% | 1+bc | 1.0555",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1992,9 +1992,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "144 | PracticalPortfolioPerformanceMeasurementandAttribution | Calculatingfor individual currencies: | 1.0 | Sterling (60% - 70%) x | = 0.53% | 1.0555 | 1.089 | Yen | (15% -10%) x | = 0.16% | 1.0555 | 1.178 | US dollar | (25% -20%) x | = 0.58% | 1.0555 | Total 0.53% + 0.16% + 0.58% = 1.26% | In Exhibit 5.43 we have assumed all currency positions are created by forward currency /// country allocator in the revised semi-notional return“hedged to neutral\". | Exhibit 5.44 Semi-notional “hedged to neutral\" | bsH = 40% x 10.0% + 20% x -4.0% + 40% x 8.0% | +(40% - 40%) × 10% +(30% -20%)× -3.0% + (30% - 40%) | ×10.0%=5.1%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2022,9 +2022,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PerformanceAttribution | 145 | Exhibit 5.45 Revised country allocation | 1 +bsH -1 = | 1.051 | 1 = -1.22% | 1+bL | 1.064 | 1.1 | UK allocation( | (40% - 40%) x | 0.0% | 1.064 | 0.97 | Japanese allocation | (30% -40%) x | -0.88% | 1.064 | 1.1 | US allocation | (30% -40%) | -0.34% | 1.064 | Total 0.0% - 0.88% - 0.34% = -1.22% | Forward currency contracts will impact the portfolio and benchmark market values, /// and therefore change the impact of compounding as shown in Exhibit 5.46: | Exhibit 5.46 Revised compounding effects | The implied portfolio currency return in Table 5.22 is: | 1+r | 1.153 | -1 = 6.45% | 1+rL | 1.083 | The measured currency return (not adjusting for notional currency bets): | rc = 40% × 0% + 30% × 10.0% + 30% × 20.0% | + 20% x 0% - 15% x 8.9% + -5% x 17.8% = 6.78% | The compounding impact within the portfolio is therefore: | 1+r'c | 1.0645 | 1 = -0.30% | 1+rc  | 1.0",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2045,9 +2045,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "thebenchmarkdollarreturn,adding | was also better than the benchmark yen, add a further 0.06%. | Exhibit 5.47Portfolio currency returns | Note that in Table 5.24 the portfolio currency return in Japanese equities is now: | 1.056 | C= | -1 = 10.2% | 1.047 | differing from the benchmark currency of 10.0%. | Likewise the portfolio currency in US dollars is: | 1.28 | - 1 = 20.8% | 1.06 | differing from the benchmark currency of 20.0%. | The measured portfolio currency return is now: | %8'07 × %0 + %7'01 × %0 + %0 × %0 = 2. | + 20% x 0% - 15% x 9.5% + -5% x 17.0% = 7.01%",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2075,9 +2076,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "148 | Practical PortfolioPerformanceMeasurement and Attribution | Exhibit 5.48 Currency timing | Therefore, the total currency timing effect is: | 1+rc -1 | 1.0701 | - 1 = 0.22% | 1+cs | 1.0678 | Calculating the impact per currency: | Sterling  w; X |  30% x | 1.0 | ×1.0678 | = 0% | 1.102 | 1.10 | Yen 30% x | 0.06% | 1.10 | 1.0678 | 1.208 | 1.20 | US dollar 40% x | 0.21% | 1.20 | 1.0678 | Sterling forwardsw; x |  20% x | 1.0 | 0% | 1.0678 | 1.095 | 1.089 | Yen forwards | s - 15% x | -0.99% | 1.089 | 1.0678 | 1.17 | 1.17 | US dollar forwards | - 5% x |  0.04% | 1.178 | 1.0678 | Total 0% + 0.06% + 0.21% + 0% - 0.09% + 0.04% = 0.22% | Compounding effects need to be recalculated yet again, as shown in Exhibit 5.49: /// Compounding effects need to be recalculated yet again, as shown in Exhibit 5.49: | Exhibit 5.49 Revised compounding effects | New implied portfolio currency: | 1.155 | - 1 = 6",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2110,9 +2111,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "154 | Practical PortfolioPerformance Measurement and Attribution | Exhibit 5.50Total returns and duration | i=n | Portfolio-modified duration | D | W;x D | i=1 | = 50% x 7.8 + 20% × 1.0 + 30% x 4.0 = 5.3 | Benchmark-modified duration | W; × Dbi | i=1 | = 50% × 5.0 + 10% × 2.0 + 40% × 3.0 = 3.9 | 5.3 | Duration beta D3 - | 3.9 | i=n | Portfolio return | W;X ri | i=1 | = 50% × 5.6% + 20% x 0.5% + 30% x 3.2% | = 3.86% | Benchmark return | Wi x bi | =50% x 3.5% + 10% x 0.5% + 40% x 3.0% | = 3.0% | Portfolio risk-free rate | Wi X Xi | i=1 | = 50% x 1.0% + 20% x 0.1% + 30% x 0.2% | = 0.58% | Or c if currency returns are 0 | Benchmark risk-free rate | W;× xi | i=1 | %70 × %0 + %I'0 × %01 + %0 I × %0s = | = 0.59% | Or c' if currency returns are 0.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {

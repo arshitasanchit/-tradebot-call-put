@@ -7,7 +7,7 @@
   "total_pages": 1232,
   "fig_pages": 274,
   "structures": 151,
-  "ocr_covered": 195
+  "ocr_covered": 242
  },
  "pages": [
   {
@@ -4573,9 +4573,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "15.11. The data was from January 2000 through May 2011, continuous | 1000 | 900 | 800 | 700 | 600 | U.S. | 500 | DAX | 400 | EURUS | 300 | Gold | 200 | Wheat | 100 | 0 | 10 00 00 00 00 55040 00 20 1000020 0040 5000 0000 00 | 0 | GapOpening | BasisPoints",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4593,9 +4593,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 15.3(a) | U.S.30-YearBonds | Closing Prices vs.Open | TradingRange | Cont | Below | Rev | Crossed | Pullback | No | Cont",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4619,9 +4619,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Continued | 100 | Prices | 80 | 60 | U.S. | Times | DAX | 40 | EURUS | Percentageof | 20 | Gold | 0 | Wheat | 001 | 0807005040302010 | 230450 | 6 | 8 | 0 | OpeningGapinBasisPoints",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4657,9 +4657,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "eminiS&P,January2000-May2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XXXOX | 49 | XXOX | 51 | XOXXO | 51 | XOX | 52 | XOXOX | 46 | XOXO | 49 | XOXOO | 54 | XO | 54 | XOOXX | 44 | XOOX | 48 | XOOXO | 56 | XO0 | 48 | XOOOX | 57 | XO00 | 52 | XO000 | 43 | X | 100 | XXXXX | 54 | XXXX | 47 | OXXXX | 46 | XXX | 49 | XXXOX | 52 | XXXO | 53 | OOXXX | 48 | XX | 46 | XXOXX | 53 | XOXX | 46 | XXOXO | 47 | XXO | 51 | XOOXX | 52 | XX0054 | XXO00 | 48 | FIGURE 15.14 | eminiS&Pweekdaypatterns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4687,9 +4687,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "BankofAmerica(BAC),January2000-May2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XOXXX | 44 | XXOX | 51 | XOXXO | 56 | XOX | 60 | XOXOX | 45 | XOXO | 49 | XOXOO | 55 | XO | 52 | XOOXX | 52 | XOOX | 51 | XOOXO | 48 | XOO | 40 | XO0OX | 43 | XO00 | 49 | XOOOO | 57 | X | 100 | XXXXX | 52 | XXXX | 48 | OXXXX | 48 | XXX | 54 | XOXXX | 52 | OXXX | 52 | OOXXX | 48 | XX | 48 | XXOXX | 34 | XOXX | 45 | XXOXO | 66 | XXO | 46 | XOOXX | 56 | XX0055 | XXO00 | 44 /// XXOX45 | XXOXO66 | XXO0X56 | XXO055 | XX00044 | ns.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4717,9 +4717,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "IntelCorporation(INTL),January2000-May2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XXXOX | 54 | XOXX | 49 | OXXOX | 46 | XOX | 51 | XOXOX | 44 | XOXO | 51 | XOXOO | 56 | XO | 56 | XXOOX | 42 | XOOX | 49 | XOOXO | 58 | XOO | 49 | XO0OX | 64 | XO00 | 51 | XO000 | 36 | X | 100 | XXXXX | 48 | XXXX | 49 | OXXXX | 53 | XXX | 48 | XXXOX | 48 | XXXO | 51 | OOXXX | 52 | XX | 44 | XXOXX | 51 | XXOX | 56 | XXOXO | 49 | XXO | 52 | XOOXX | 59 | XX0044 | XXO00 | 41 | FIGURE 15.16 | Intelweekdaypatterns. /// U.S.30-yearbonds,January2000-May2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XOXXX | 48 | XOXX | 43 | XOXXO | 52 | XOX | 45 | XOXOX | 50 | XOXO | 57 | XOXOO | 50 | XO | 49 | XXOOX | 45 | XOOX | 53 | XOOXO | 55 | XOO | 55 | XOOOX | 43 | XO00 | 47 | XO000 | 57 | X | 100 | XXXXX | 40 | XXXX | 50 | OXXXX | 60 | XXX | 48 | XOXXX | 37 | XXXO | 50 | OOXXX | 63 | XX | 51 | XXOXX |",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4747,9 +4747,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Euro currency(EURUSD),January2000-May 2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XXXOX | 55 | XOXX | 43 | OXXOX | 45 | XOX | 50 | XOXOX | 56 | XOXO | 57 | XOXOO | 44 | XO | 52 | XXOOX | 40 | XOOX | 47 | XOOXO | 60 | XOO | 50 | XOOOX | 56 | XO00 | 53 | XO000 | 44 | X | 100 | XXXXX | 56 | XXXX | 58 | OXXXX | 44 | XXX | 46 | XOXXX | 57 | XXXO | 42 | 0OXXX | 43 | XX | 48 | XXOXX | 49 | XXOX | 51 | XXOXO | 51 | XXO | 54 | XOOXX | 44 | XX00 49 | XXO00 | 56 | FIGURE15.18 | EURUSDweekdaypatterns. /// Gold,January2000-May2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XXXOX | 50 | XXOX | 43 | OXXOX | 50 | XOX | 49 | XOXOX | 59 | XOXO | 57 | XOXOO | 41 | XO | 51 | XXOOX | 33 | XOOX | 55 | XOOXO | 67 | XOO | 51 | XOOOX | 59 | XO00 | 45 | XO000 | 41 | X | 100 | XXXXX | 58 | XXXX | 52 | OXXXX | 42 | XXX | 45 | XOXXX | 60 | OXXX | 48 | 00XXX | 40 | XX | 49 | XXOXX | 52 | XXOX ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4777,9 +4777,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "HeatingOil,January2000-May2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XOXXX | 43 | XOXX | 51 | XOXXO | 57 | XOX | 50 | XOXOX | 48 | XOXO | 49 | XOXOO | 52 | XO | 53 | XXOOX | 40 | XOOX | 54 | XOOXO | 60 | XOO | 50 | XOOOX | 53 | XO00 | 46 | XO000 | 47 | X | 100 | XXXXX | 59 | XXXX | 48 | XXXXO | 41 | XXX | 53 | XOXXX | 56 | XXXO | 52 | OOXXX | 44 | XX | 47 | XXOXX | 43 | XOXX | 55 | OXOXX | 57 | XXO | 47 | XOOXX | 51 | XX0045 | XXO00 | 49 /// XXOX55 | XXOXO57 | XXO0X51 | XX0045 | XX00049",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4807,9 +4807,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Wheat,January2000-May2011 | Monday | Tuesday | Wednesday | Thursday | Friday | XXXOX | 45 | XOXX | 47 | OXXOX | 55 | XOX | 52 | XOXOX | 43 | XOXO | 53 | XOXOO | 57 | XO | 56 | XXOOX | 47 | XOOX | 46 | XOOXO | 53 | XOO | 48 | XO0OX | 45 | XO00 | 54 | XO000 | 55 | X | 100 | XXXXX | 50 | XXXX | 41 | OXXXX | 50 | XXX | 45 | XOXXX | 53 | XXXO | 59 | 00XXX | 47 | XX | 44 | XXOXX | 56 | XOXX | 48 | OXOXX | 44 | XXO | 55 | XXOOX | 54 | XX0052 | 000XX | 46 /// XXOX48 | XXOXO | 044 | XXO0X54 | XX0052 | XXO00 | 046",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4953,9 +4953,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "M | 31 | 592 | /603% | 589 | 595%2 | 24% | April | T | 1 | 599 | x599 | 584 | 591% | W | 2 | 589 | 591% | 575 | 5753% | 24 | 0 | H | 3 | 570 | √573 | 565 | 566% | 0 | F | 4 | 570 | 578 | 567 | 576% | -12 | M | 7 | 577 | 577 | 562 | 5653% | 16 | 0 | 5 | T | 8 | 566 | √579/ | 563 | 568%4 | 17% | W | 9 | 565 | 574 | 561% | 573% | H | 10 | 571 | 575 | 556 | 5613% | 18 | 一 | 5%2 | F | 11 | 560 | x564/2 | 558 | 563% | 8%2 | -9 | M | 14 | 561 | x568 | 555% | 561% | T | 15 | 565 | 569% | √560% | 563% | 7% | 1% | 0 | W | 16 | 562 | x566 | 553 | 559% | 5%2 | H | 17 | 560 | √565 | 558 | 563% | F | 18 | 563 | 563 | 557 | 559 | 8 | 0 | 1 | -1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5019,9 +5019,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "BUY | SELL | c/o | 2 | 3 | 4 | 5 | 6 | OR | 2OR | 2OR | ORF | ORL | FIGURE16.4Fisher'sbuy-and-reversescenario. /// ORH | ORL | FIGURE16.4Fisher'sbuy-and-reversescenario.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5177,9 +5177,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER 18 | Price Distribution | Systems",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5197,9 +5197,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "200% | 160 | 180% | 140 | 160% | 120 | 140% | CrudeOil($/bbl) | 100 | 120% | 100% | 80% | 60 | 60% | 40 | 40% | 20% | 20 | 0% | 0 | 0/1983 | 0/1984 | 0/1985 | 0/1986 | 0/1987 | 0/1988 | 0/1989 | 0/1990 | /1991 | 0/1992 | 0/1993 | 0/1994 | 0/1995 | 0/1996 | 0/1997 | 0/1998 | 6661/0 | 0/2000 | 0/2001 | 0/2002 | 0/2003 | 0/2004 | 0/2005 | 0/2006 | 0/2007 | 0/2008 | 0/2009 | 0/2010",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5266,9 +5266,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "250 | 200 | 150 | Wheat | 100 | W/PPI | W/DX | 50 | 0 | 1/1985 | 1/1987 | 1/1988 | 1/1989 | 1/1990 | 1/1991 | 1/1992 | 1/1994 | 1/1995 | 1/1996 | 1/1997 | 1/1998 | 1/1999 | 1/2001 | 1/2002 | 1/2003 | 1/2004 | 1/2005 | 1/2006 | 1/2008 | 1/2009 | /2010 /// CashWheatFrequencyofReturns | 70 | 60 | 50 | Frequency | 40 | 30 | 20 | 10 | O | 4. | 3. | 28. | 忆 | 2. | 16. | 2. | 8. | .08 | 2 | 9 | 2 | 忆 | 28. | 1. | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5298,9 +5298,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1000 | 900 | 800 | 700 | 600 | 500 | 400 | Cashw | 300 | Adjuste | 200 | 100 | 0 | 1/1985 | 1/1987 | 1/1988 | 0661/ | 1/1991 | 1/1993 | 1/1994 | 1/1995 | /1997 | 1998 | /2000 | /2001 | /2002 | /2004 | /2005 | /2007 | /2008 | /2010",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5399,9 +5399,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER | 19 | Multiple Time | Frames",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5482,9 +5482,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CHAPTER 20 | Advanced | Techniques",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5521,9 +5521,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "500 | 450 | 400 | Price | 350 | 300 | pper | 250 | 200 | Co | 150 | 100 | 50 | 0 | 0 | 0.05 | 0.1 | 0.15 | 0.2 | 0.25 | 0.3 | 0.35 | 0.4 | 0.45 | MonthlyReturns /// MonthlyReturns | 700 | 600 | 500 | e | P | 400 | oper | 300 | ldo | 200 | 100 | 0 | 20 | 40 | 60 | 80 | 100 | 120 | MonthlyPriceRange",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -5574,9 +5574,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "lated | 1 | t | VTt= | Pi | ln | -P | n-1 | Pi-1 | i=t-n+1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -5663,9 +5663,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Long-termexpectations | Expectations | Avg | 10 | Short-term | of | expectations | iance | 20 | 3o | 100 | 200 | 300 | 400 | 500 | 600 | 700 | ProfitExpectations",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

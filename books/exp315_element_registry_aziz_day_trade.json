@@ -7,7 +7,7 @@
   "total_pages": 75,
   "fig_pages": 71,
   "structures": 5,
-  "ocr_covered": 37
+  "ocr_covered": 51
  },
  "pages": [
   {
@@ -409,126 +409,126 @@
    "p": 41,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "History: Bottom Reversal (m.. | 口 | × | :onsec | Price | Avg | Symbol | Time | Flt (Shr) | Vol10 | Rel | Cndls | (s) | True | Min | Vol | GWRE | 10:57 | 57.49 | 72.45M | 1.50 | 48.7 | 2.35 | PHG | 10:57 | 23.04 | 912.49M | 0.66 | 163.9 | 3.18 | BXP | 10:57 | 10 | 125.53 | 152.55M | 1.91 | 82.6 | 1.68 | ALR | 10:57 | 40.70 | 82.21M | 0.77 | 142.9 | 1.21 | BOFI | 10:57 | 15.51 | 57.57M | 0.65 | 105.6 | 1.63 | IMAX | 10:57 | 27.62 | 58.75M | 0.90 | 77.6 | 1.02 | DIS | 10:57 | 94.19 | 1.49B | 1.41 | 141.8 | 1.45 | COP | 10:57 | 10 | 41.29 | 1.24B | 1.47 | 84.4 | 1.65 | YELP | 10:57 | 26.57 | 54.92M | 1.09 | 138.0 | 1.61 | P | 10:57 | 4 | 11.25 | 188.46M | 0.48 | 245.0 | 1.23 | UHS | 10:57 | -11 | 129.57 | 87.99M | 2.75 | 99.0 | 1.29 | AYI | 10:57 | 234.47 | 43.02M | 5.03 | 172.2 | 1.73 | RNG | 10:57 | 19.04 | 56.45M | 0.60 | 60.7 | 1.98 | YNDX | 10:57 | 10 | 19.78 | 264.00M | 0.81 | 496.1 | ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 42,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "History: V5 Top Reversal | 口 | Symbol  | Time | Consec | Price | Flt | Avg | Vol | Vol | Rel | Cnds | ($) | (Shr) | True | 15 | Today | Vol | KEX | 10:18 | 68.52 | 52.5M | 1.66 | 94.15 | 58.955 | 1.11 | KEX | 10:18 | 68.51 | 52.5M | 1.66 | 93.65 | 58,855 | 1.11 | BBBY | 10:18 | 44.60 | 149M | 1.18 | 1.1K | 5.28M | 21.60 | BBBY | 10:18 | 44.58 | 149M | 1.18 | 1.1K | 5.28M | 21.59 | 10:18 | 44.57 | 149M | 1.18 | 1.1K | 5.28M | 21.59 | BBBY | 10:18 | 44.56 | 149M | 1.18 | 1.1K | 5.28M | 21.59 | BBBY | 10:18 | 44.55 | 149M | 1.18 | 1.1K | 5.27M | 21.59 | BBBY | 10:18 | 44.55 | 149M | 1.18 | 1.1K | 5.27M | 21.59 | BBBY | 10:18 | 44.53 | 149M | 1.18 | 1.1K | 5.27M | 21.58 | BBBY | 10:18 | 44.51 | 149M | 1.18 | 1.1K | 5.27M | 21.58 | BBBY | 10:18 | 44.50 | 149M | 1.18 | 1.1K | 5.27M | 21.57 | BBBY | 10:18 | 44.49 | 149M | 1.18 | 1.1K | 5.27M | 21.57 | THC | 10:17 | 29.04 | 79.8M | 0.95 | 139 | ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 43,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " BB--5 Minute | ADojicandlesticknearasupportlevel | Stoplosslevel | -44.75 | 44.40 | Shortsellat$44.10 | 44 | -43.75 | 43.5 | -43.25 | 43 | -42.75 | 42.5 | Profittarget:VwAP | -42.25 | 42 | -41.75 | 41.5 | -41.25 | -41 | 6/23 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | 11:00 | 806.6K | 403.3K | 103.2K | 6/23/2016 | Figure 7.17-Example of a TopReversal Strategy on | BBBY. | 43",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 44,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " NUGT--1 Minute | -101 | 100.5 | NUGTI | 100 | Myexit:When9EMA-99.5 | supportbreaks. | -99 | 98.5 | Myentry:Confirmationof | 9EMAasasupportline. | 86 | 6/14 | 15:05 | 15:10 | 15:15 | 15:20 | 15:25 | 21.8K | 10.9K | 6.8K | 0 | 6/14/2016 14:57Hi:99.1384Lo:98.8401O: 98.89 C: 99V:12,020 AVG:98.529 | Figure7.18-ExampleofalongMovingAverageTrend | Strategy on NUGT on a 1-minute chart.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 45,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "NUGT-5Minute | Myentry:Theconfirmationof | -118 | 9EMAasaresistanceline. | - 116 | - 114 | - 112 | -110 | -108 | -106 | 104 | My exit:Whenmoving | 102 | averagesupportbreaks | -100 | 86- | 6/16 | 11:25 | 12:00 | 13:00 | 14:00 | 212.1K | 106.0K | 71.0K | 6/16/2016 | Figure 7.19 - Example of a short Moving Average | Trend Strategy on NUGT on a 5-minute chart. | 45",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 46,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "QG CELG--5 Minute  | 100.60 | 100.50 | 100.40 | 100.30 | Minute | 100.20 | 100.10 | My Exit:whenmoving | 100.00 | averagesupportbreaks. | -99.90 | 99.80 | 99.70 | MyEntry:theconfirmationof | 99.60 | 9EMA asa supportline. | -99.5 | 6/23 | 11:15 | 11:30 | 11:45 | 12:00 | 12:15 | 12:30 | 12:45 | 132.6K | 99.5K | 66.3K | 28.2K | 6/23/2016 10:50 Hi: 100.03 Lo: 99.51 O: 99.51 C: 100.02 V: 132,644 AVG:99.778 | Figure 7.20 - Example of a Moving Average Trend | Strategy on CELG. | 46",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 47,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "17.60 | 17.50 | 17.40 | 17.30 | -17.20 | EXASMinute | 17.10 | 17.00 | 16.90 | 16.80 | Exit:breakof9EMA | 16.70 | 16.60 | 16.50 | 16.40 | 16.30 | 9ExponentialMovingAverage(9EMA) | 16.20 | 16.10 | 16.00 | 15.90 | Entry:supportof9EMA | 15.80 | 15.70 | 15.60 | 7/28 | 09:35 | 10:00 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:00 | 1.4M | 683.8K | 110.5K | 7/28/2016 | Figure 7.21 - Example of a Moving Average Trend | Strategyon ExAs.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 48,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "D0 AMAG--5Minute | Myentry:theconfirmationof | -32 | 9EMAasaresistanceline | -31 | -30 | Pricedidbreakabove9EMA,but | -29 | candlestickdidnotcloseabove9EMA | -28 | inute | - 27 | -26 | -25 | -24 | 22 | 1/9 | 10:15 | 11:00 | 12:00 | 13:00 | 13:35 | -481.3K | 104.6K | 0 | 1/09/2017 | Figure 7.22 -Exampleof a Moving Average Trend | Strategy on AMAG. | 48",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 49,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "lo UBER--1 Minute | Pricedidbreakbelow20EMA | andtrendreversed.Exit! | 26.10 | 26 | 25.9 | -25.8 | 25.7 | 25.6 | UBER-1 Mi.ute | 25.5 | 25.43 | 25.3 | 25.2 | -25.1 | 20EMA | 25 | 24.9 | 24.8 | 24.7 | VWAP | 24.6 | 24.5 | Priceheld | 24.4 | 24.3 | theVWAPand20EMA | 24.2 | 24.1 | 11:05 | 11:15 | 11:22 | 11:30 | 11:45 | 12:00 | 12:15 | 12:30 | 12:40 | 256.7K | -192.5K | 128.3K | 61.5K | Figure 7.23- Example of a Moving | gAverageTrend | Strategy on UBER on April 6， 2020. | 49",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 50,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "QO sCTY--5 Minute | 22.25 | 22.125 | $22resistancelevelformyexit | -22 | 21.875 | 21.75 | 21.625 | 21.5 | -21.375 | 21.25 | 21.125 | 21 | 20.875 | 20.75 | ConfirmationofVwAPasasupportlevel | 20.625 | $21 - good entry to buy | 20.5 | 20.375 | 6/24 | 11:00 | 12:00 | 13:00 | 14:00 | 15:00 | 16:00 | 470.4K | 352.8K | 235.2K | 117.6K | 500 | 6/24/2016 09:30 Hi: 20.8 Lo: 20.5 O: 20.6 C: 20.59 V: 432,052 VWAP:20.574 | Figure 7.24 - Example of a long VWAP Strategy on | SCTY. | 50",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 51,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " SCTY--5 Minute | ConfirmationofVwAPasaresistancelevel, | -23.75 | 23.625 | goodentrytoshortSCTYaround$23.25 | -23.5 | 23.375 | 23.25 | 23.125 | Munute | 23 | 22.875 | 22.75 | 22.625 | 22.5 | 22.375 | 22.25 | 22.125 | $22levelprofittaking | -22 | 21.875 | 21.75 | 6/22 | 11:00 | 12:00 | 13:00 | 14:00 | 15:00 | -893.2K | 446.6K | 291.0K | 6/22/2016 10:25 Hi: 23.2 Lo: 23.05 O: 23.1799 C: 23.1725 V: 438,444 VWAP:23.247 | Figure 7.25 - Example of a short VWAP Strategy on | SCTY. | 51",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 52,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " SCTY--1 Day | Price (Candle) | 1Day | Io.o .o .......!. | 3/02/2016 | 52",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 53,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "b sCTY-1 Day | Price(Candle) | Resistance | Resistance | Resistance | Support | Resistance | Support | Support | Support | Support | 13.5M | 3/02/2016 | Figure 7.26 - Example of a Support or Resistance | Strategy on SCTY daily chart. | 53",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 54,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trade-ldeasPro | File | New | Tools | Windows | Help | Account | 17ms | TUpGappers:9:20:00-9:24:596/21/2016 | 口 | × | Price | Symbol | Gap | Gap | VolToday | Flt | Avg | (S) | True | Company | (S) | (96) | (Shr) | (Shr) | UAL | 45.00 | 1.60 | 3.7 | 63.191 | 336M | 1.53 | UNITEDCONTINE | LEN | 48.30 | 1.64 | 3.5 | 59.372 | 189M | 0.94 | LENNAR | TM | 107.60 | 1.80 | 1.7 | 51.698 | 1.36B | 1.62 | TOYOTAMOTOR | BUD | 128.53 | 2.08 | 1.6 | 99.945 | 784M | 2.52 | ANHEUSER-BUSO | BTI | 124.60 | 1.39 | 1.1 | 120.962 | 894M | 2.24 | BRITISHAMERICA | KMX | 49.05 | -1.58 | -3.1 | 265.779 | 193M | 1.53 | CARMAX | CSAL | 26.85 | -1.31 | -4.7 | 1.984.509 | 136M | 0.64 | COMMUNICAT | LEASING | WERN | 22.12 | -2.56 | -10.4 | 315.191 | 44.6M | 0.70 | WERNERENTERI | < | Figure 7.27 - My Gappers watchlist on June 21，2016 | at 9:20 a.m.showing KMX maybea Stock in Play for | that day. | 54",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

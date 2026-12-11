@@ -7,7 +7,7 @@
   "total_pages": 222,
   "fig_pages": 124,
   "structures": 50,
-  "ocr_covered": 62
+  "ocr_covered": 98
  },
  "pages": [
   {
@@ -1037,9 +1037,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Market | FCR—capacity | aFRR—capacity | aFRR—energy | mFRR—capacity | mFRR—energy | market | market | market | market | market | Minimum | 1 | 1or 5* | 1or 5* | 1 | size [MW; | MWh] | Maximum | 9999 or 25** | 9999 | 9999 | 9999 or25** | 9999 or 25** | size [MW; | MWh] | Size | 1 | increment | [MW; | MWh] | Divisibility | Fully divisible, | ,Fully divisible | Fully divisible | Fully divisible, | Fully divisible, | divisible, or | divisible, or | divisible, or | indivisible | indivisible | indivisible | Minimum | 0.01 | 0.01 | 0.01 | 0.01 | 0.01 | bid price | [E/MW(h)] | Maximum | 9999 | 9999 | 9999 | 9999 | 9999 | bid price | [E/MW(h)] | Bid price | 0.01 | 0.01 | 0.01 | 0.01 | 0.01 | increment | [E/MW(h)] | Type of | Automatic | Automatic | Automatic | Manual | Manual | activation | Full | 0.5 (30s) | 5 | 5 | 12.5 | 12.5 | activation | time [min] | Minimum | No minimum | No minimum | No m",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1096,9 +1096,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.13 | Shares of the balancing products between the Nordic TSOs for 202264 | TSO | FCR share | FCR share | FFR share | FFR share | aFRR share | aFRRshare | (%) | (MW) | (%) | (MW) | (%) | (MW) | Energinet | 2.74 | NA | 8 | 24 | 10 | 30 | Fingrid | 19.88 | NA | 18 | 54 | 20 | 60 | Statnett | 39.05 | NA | 39 | 117 | 35 | 105 | Svenska | 38.33 | NA | 35 | 105 | 35 | 105 | Kraftnat",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1149,9 +1149,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.14Auctioncharacteristicsof harmonisedbalancingmarketsinEurope | FCR | aFRR(PICASSO) | mFRR (MARI) | RR (TERRE) | Tender issue | Daily (d-1) | Daily (d-1) | Daily (d-1) | Daily (d-1) | Market | Capacity market | Energy market | Energy market | Energy market | Gate opening | Depending on | Depending on | Depending on | Depending on | time | nationalrulesby | national rules by | national rules by | nationalrulesby | TSOs | TSOs | TSOs | TSOs | Gate closure | d-1 (08:00) | h-25min | h-25min | h-55min | time | Markettime | 6 blocks a4h | 96 blocks a | 96 blocks a | 96 blocks a | unit | 15 min | 15min | 15min | D-108:00 | D-112:00 | D-120:00 | 00:00 | D-116:00 | H-60m | H-30m | H",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1169,9 +1169,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.15Product definitions of harmonised balancing markets in Europe | FCR | PICASSO (aFRR) | MARI (mFRR) | TERRE (RR) | Bid time | 240 | 15 | Scheduled activation | Defined by | resolution/validity | (SA)—at the time of | balance service | period [min] | scheduling | provider (BSP) | Direct activation | Min.:15 min | (DA)—at any time | Max.: 60 min | during the 15 min | interval after the | scheduled activation | time | Minimum size | 1 or 25 | 0 (fully divisible | 0 (fully divisible | 0 (fully divisible | [MW] | (indivisible bids)|bids) or 1 | bids) or 1 | bids) or 1 | Maximum size | NA | 9999 | 9999 | 9999 | [MW] | Increment size | 1 | 1 | 1 | 1 | [MW] | Minimum price | NA | -99,999 | -99,999 | -99,999 | [EUR/MWh] | Maximum price | NA | 99,999 | 99,999 | 99,999 | [EUR/MWh] | Price granularity | 0.01 | 0.01 | 0.01 | 0.01 | [EUR] | Direction | Symmetric | Pos./Neg | Pos./Neg | Pos./Ne",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1264,9 +1264,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3PortfolioManagem | Payout | T=Fsale-Fpurchase | Price of the | forwardsale | Fpurchase | Fsale | 55.75/MWh | 55.80/MWh | Priceof the | forwardpurchase | .3.73Instant coverage at thefutures markets",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1311,9 +1311,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.16Zero-costcollarresults | No. | Spotprice | Strikepricecall | Strikepriceput | Profit/loss(E/MWh) | ST(E/MWh) | (E/MWh) | (/MWh) | 1 | 60 | 65 | 50 | 0 | 2 | 70 | 65 | 50 | 5 | 3 | 45 | 65 | 50 | -5",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1367,9 +1367,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "maybehardespeciallyduringaforcemajeureevent. | Fixedprice | Indexprice | Municipal | Naturalgas | Swapdealer | utility | supplier | Indexprice | Naturalgas | Fig.3.84Example of a swapfor priceriskprotection ofgasdelivery",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1463,9 +1463,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "for | Period | Pricein/MWh | s) | Cal-y | 133.29 | Q1/y | 137.65 | Q2/y | 121.07 | Q3/y | 129.06 | Q4/y | 145.28 /// orice | Period | PriceinE/MWh | sand | August | 76.19 | September | 84.07 | Week 31 | 66.54 | Week32 | 70.75 | Week33 | 76.34 | Week34 | 82.26 | Week35 | 83.75",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1483,9 +1483,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "irement | 161 | ak | Period | Pricein/MWh | 2023 | BaseSeptember | 93.27 | PeakSeptember | 101.00",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1512,9 +1512,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.20 | Weightingmatrix of daily pricesfor anHPFC | Mon | Tue | Wed | Thu | Fri | Sat | Sun | 108% | 110% | 111% | 110% | 109% | 81% | 71%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1542,9 +1542,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.21 Weighting matrix of hourly prices for an HPFC | Hour | Mon(%) | Tue (%) | Wed(%) | Thu (%) | Fri (%) | Sat (%) | Sun (%) | 1 | 76 | 82 | 85 | 87 | 88 | 107 | 108 | 2 | 70 | 78 | 80 | 82 | 82 | 99 | 98 | 3 | 68 | 75 | 77 | 78 | 79 | 95 | 93 | 4 | 66 | 73 | 75 | 77 | 78 | 91 | 88 | 5 | 67 | 75 | 78 | 78 | 80 | 90 | 87 | 6 | 78 | 82 | 84 | 85 | 87 | 91 | 86 | 7 | 103 | 104 | 104 | 105 | 107 | 95 | 86 | 8 | 122 | 121 | 122 | 121 | 124 | 104 | 89 | 9 | 127 | 126 | 126 | 125 | 128 | 109 | 93 | 10 | 117 | 115 | 115 | 114 | 117 | 107 | 91 | 11 | 107 | 105 | 105 | 105 | 107 | 98 | 85 | 12 | 100 | 100 | 99 | 99 | 101 | 92 | 83 | 13 | 94 | 93 | 93 | 94 | 94 | 84 | 75 | 14 | 91 | 91 | 90 | 90 | 88 | 75 | 62 | 15 | 90 | 91 | 90 | 90 | 86 | 73 | 58 | 16 | 95 | 95 | 94 | 94 | 06 | 79 | 68 | 17 | 102 | 100 | 100 | 100 | 96 | 91 | 85 | 18 | 119 | 116 | 114 | 113 | 111 | 111 | 116 | 19 | 130 | ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

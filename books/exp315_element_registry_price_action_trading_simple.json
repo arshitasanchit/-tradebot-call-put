@@ -7,7 +7,7 @@
   "total_pages": 115,
   "fig_pages": 114,
   "structures": 113,
-  "ocr_covered": 22
+  "ocr_covered": 32
  },
  "pages": [
   {
@@ -468,9 +468,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Try to connect more number of Peaks (a minimum of 2 peaks | is mandatory) | 2. | The Slope of the Trend Line should be less than 45 degrees (it | is the sign of a healthy trend) | 3. | The price should respect the Trend Line | ttCOCt- |   | Avalid trendline | 1.Connected8peaks | 2.Slopeislessthan45Degree | 3.Thepricehasrespected the | trendline | 1742:19（U-5:38 | Image 3.1 - A Valid Trend Line Example in TCS | The above image shows an example of a valid trend line. It has | connected around 8 price peaks. The slope of the trend line (w.r.t imaginary | horizontal line) is less than 45 degrees, and the price has respected the trend | line from the beginning to the end.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -488,9 +488,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "U.3.Doar apanse VentGa | Thisis nota | validtrendline | Thepricehasnot | respected thetrendline | L | :55:14(0-30） | Image 3.2 - An Invalid Trend Line Example in USD-JPY | The trend line which is drawn in image 3.2 is invalid. Because, it has not | respected the trend line. | The power of a trend line decreases when the price doesn't respect it in | between. Always look to draw a clear trend line connecting many price | peaks. | Dllr/Rt- | 1.71B7578.42EC75.536-8.24f1-6.3W0 | Thisisnota | validtrendline |   | (Slopeisveryhigh-morethan45 | degrees) | 1::440-:30 | Image 3.3 - An Invalid Trend Line Example in USD-INR",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -508,9 +508,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Once again, the trend line which is drawn in image 3.3 is invalid. | Because the slope of the trend line is more than 45 degrees (compared to the | imaginary horizontal line), it is not a sign of a healthy trend. So, it's better to | ignore such a trend line. | What is Support? | A support is the price level at which demand is strong enough to prevent | any further fall in the price. | TSANCO-C | 00:39B66.8541（861.方(37(2 | ASupporttrendline | W | 6 | Image 3.4 - A Support Trend line example in Tesla INC | The above image shows an example of a support trend line. The logic is | straightforward. People do remember their entry or exit levels either because | of pleasure or pain. It would have been pleasure to have made profits or pain | if they had lost money. | Hence, whenever the price falls towards support and gets cheaper, buyers | become more inclined to accumulate the stock. By the ti",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -528,9 +528,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In image 3.4, whenever the price corrected to 58-59 levels, buyers | accumulated the stock, and hence it bounced from this level. | CAHARABANK.TW SE | 114142 | ASupportBox | D | Image 3.5 - A Support Box example in Canara Bank | The market is dynamic, and we can't expect that a single price level acts | as support every time. Sometimes, a small range of price levels will serve as | support, which can be called a 'Support Box.' | In image 3.5, the price range between 130-160 acted as a support box. | What is Resistance? | A resistance is a price level at which selling is strong enough to prevent | the price from rising further.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -548,9 +548,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ITELCCRF | AResistancetrendline | 426 | Image 3.6 - A Resistance Trend line example in Intel Corp | The above image shows an example of a resistance trend line. The price | level 53 acted as resistance. | As the price moves towards resistance, sellers will be more active, and | buyers will be less inclined to buy. By the time price reaches the resistance | level, the supply will overcome the demand and stops the price from rising | aboveresistance.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -568,9 +568,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CAMARABAKSNG | AResistanceBox | 9:29:16(1F25:301 | Image 3.7 - A Resistance Box example in Canara Bank | Like a support box, many times, a range of price levels acts as resistance, | which can be recognized as a 'Resistance Box.' | In image 3.7, the price range between 290-300 served as resistance. | Variations of Support and Resistance | There is no rule in the market that support and resistance lines are perfect | horizontal lines. These support and resistance trend lines often come with a | small angle, which is also acceptable.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -588,9 +588,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "HNPIACORS | AngledResistance | trendline | 9:44:05（F-5:30) | Image 3.8 - Angled Resistance Trend line example in NVIDIA Corp | The above image shows an example of an angled resistance trend line. | Whenever the price bounced towards the angled resistance trend line, sellers | entered, and their force pushed the price to the downside. | 10C | 国 | wi: 1IEIH | Angled Support | trend line | 19:30:271UT-5:381 | Image 3.9 - Angled Support Trend line example in IMPINJ INC",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -608,9 +608,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The above image shows an example of an angled support trend line. | Whenever the price corrected towards the angled support trend line, buyers | entered with buying, and their force pushed the price to the upside. | I am not in a position to give a valid explanation of why and how these | angled trend lines work. However, I have seen it works very well with the | market. Hence, I have deployed them in my trading. | Fatal Mistakes Every Trader should Avoid | Do you know why many traders don't get good results with support and | resistance trading concepts? or can you think of any reason why many | traders don't believe in, or use support & resistance trading concepts in their | trading? | It points to one simple reason. | They assume that a support trend line always prevents the fall and a | resistance trend line always resists the bounce. | Besides, they fail to understand when the price",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -628,9 +629,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ARSEI | Support | trend line | BreakofSupportLine | resultedinabig move | downside | Image 3.10 - Break of Support Line resulted in a big move downside in L.T. | The above image shows an example of the failure of the support line. | There is a good support trend line on the chart. But when the price reached | the support trend line on 25th and 26th Feb, it failed to take support due to | the absence of buyers. Hence, it resulted in a big move to the downside. | What if you could foresee this and opted for a 'short' trade after the | breakdown of the support trend line instead of waiting to take a long trade? | You would have made damn good profits, isn't it? It is the reason we need | support and resistance trend lines for price action trading.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -648,9 +649,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Break of Resistance Line | resulted ina big move | Resistance | upside | trendline | 21:24:2175:301 | Image 3.11 - Break of Resistance Line resulted in a big move upside in CEAT LTD | The above image shows an example of a failure of the resistance line. | There is a good resistance trend line on the chart. But when price breached | the resistance trend line on 14th March, it resulted in a big move to the | upside. | Again, what if you knew early on that the price will not take resistance | this time? One can take a better entry in the right direction, isn't it? | Welcome to the exciting world of PRICE ACTION TRADING! | The real essence of price action trading starts in the next chapter. But I | request you to read and understand this chapter thoroughly as this is the core | foundation for it.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {

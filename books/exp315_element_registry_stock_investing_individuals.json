@@ -7,7 +7,7 @@
   "total_pages": 361,
   "fig_pages": 293,
   "structures": 188,
-  "ocr_covered": 224
+  "ocr_covered": 247
  },
  "pages": [
   {
@@ -3587,9 +3587,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "If we look for the Apple's financials in November of 2019 and want to calculate TTM revenue then | wemust add therevenuesfromQ42018 andQ1-Q32019. | Apple's | Q42018: $84.3 Billion | Q2 2019: $53.8 Billion | Q1 2019: $58 Billion | Q3 2019: $64 Billion | TTM = $84.3 B + $58 B + $53.8B + $64B : | $260.1B | *Assuming Financial year ends in December. | Let'slookatagraphtoseehowthePERatioWorks:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3610,9 +3610,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Fromchart1wecangettheBookvalue | BookValue | Share Capital | Reserves and Surplus | 64+1694 | (Mar21)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3630,9 +3630,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Source:screener.in | EV | 4799 | 896 | 277 | 60 | (Market Cap) | (Borrowings) | (Investments) | (Cash) | EV | =1456 - 470/ | EBITDA | 1686 |  = 2.6x | EBITDA | 1456 | 121 | 109 | (ProfitbeforeTax) | (Depreciation) | (Interest) | RN",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -3679,9 +3680,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Facebook:$800B | Total Value | Twitter:$60B | TotalValue | 3B | Users | 300M | Users | Itisvaluedat277$perUser | Itisvaluedat2oo$perUser | ConclusionAsa result,we use KPl valuation ratios to compare various firms. | ThevalueofFacebookis800billion/150billion=5.5USdollars | perminutespentontheplatform,assumingthatFacebookhas | 3billionmembersandthateachofthemspends50minutes | everydayontheapplication.Wecanuseanysuchmetricsto | valuethecompany,onethatmakessensetous. | AssetManagementCompanies",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3699,9 +3700,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "that the company's P/E has fluctuated between 20 to 32 over the past 5 years including the COVID | years as well. | \"The Valuation Band is used for this. A company is said to | berelativelyexpensivewhenitisonthehighersideoftheband, | andcomparitivelycheaperwhenitisonthelowersideofthe | band.Valuationbandshelpus avoidoverpaying for stocks and | stay disciplined when the market is in bull run.\" | When does | a Valuation | when Reliance expanded from an oil and gas company to a | consumer-facing, technology-oriented company (Jio) company, | WZEBRALEARN | Band not | leaving previous bands obsolete. | Work? | The company might undergo P/E re-rating where valuation band | itself due to change in quality of business. | A major headwind or tailwind affecting the business: Any good | news or bad news related to the company impacts the real value. | Major Corporate Event: Divestitures/Acquisitions",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3764,9 +3765,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Formula | Vo= | CF1 + CF2 + CF3 | CF4 |  Cost of Capital - Growth | Discounted | Discounted /// cashFlows | Perpetual | Where, | CF1 | PAT | (1 + r)n",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3804,9 +3805,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Vo | 150 | 170 | 200 | 250 | CF4 | nvestingforIndividuals | (1.12) | (1.12)2 | (1.12)3 | (1.12)* | (R-G) | Inyear5ie.weexpectCF4togrowby5%soRs250in4thYearwill /// become262.5 | Stock | So we get, | 262.5 | 3750 | 0.12- 0.05 | V0 = 141.51 + 151.98 + 161.92 + 198.03 + 3750 | V0=4403 | So,letus assume that3.83crore sharesareoutstandinginthecompany. | /.Nowwhenwedividethe /// This means that the company's stock should be trading at around Rs. 1149. So we can assume that | the sharevalue should be approx.Rs800-Rs900. | Market Price | Overpriced | is Rs.1500 | Investmentis | Market | True | Notprofitable | Value | Value | 816 Rs. | ++*+ | TrueShareValue | ZEBRALEARN | Market Price | Underpriced | is Rs.700 | Likely to be | Market | True | profitable | Value | Value | N | 283",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3931,9 +3933,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Patience | Patience will | if it is trading at a high price, and if the exit multiple metrics show | Stock | be tested at | negativeexpectedreturns thenit isabad investment.Asaresult,a | the core | good company does not always imply a good investment. | If it is truly a good company, we will wait a few months or even years | until the market provides us with an opportunity or the price falls into | thelower quarter of thevaluationband. | This reduces our chances of overpaying for positive sentiments, | protects our downside,and creates room forupside. | If we pay a high price for stocks, we are already paying most of the | value to the markets. This leaves little upside for us. | With patience, we experience fear of missing out. | Once we have identified good companies, we don't want to miss out on them. We start believing that | other investorsaremakingaprofitfromthesecompanies.However,",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -3951,9 +3954,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stock Investing for Individuals | Reason | Knowyourreasonbehind thepurchase of anystock? | Before we buy a stock, we need to put together our investment thesis. | O | Is the product new to the market and expected to perform well? | O | facility? | What is the reason behind it? Even if it is mature, one reason could be that the | company is doing well and will continue to do so in the future. | As a result, it requires patience, discipline, consistency, to find good companies at attractive | valuations, and develop an investment thesis. We will sellthe stock the moment we believe that the | investment thesishasbeenproven wrong. | \"There has to be a proper logical reason behind each of our | investments.\" | FavourableValuations& Long Term Outlook | You might expect that the | company'sproduct and services | might be relevant 10 years from | now. | 3 | WZEBRALEARN | Current changes and tren",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -3994,9 +3997,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Nev | With | 10:14 | time | such | poo6 | Mal | A | CO | mana | comp | Nex | Itca | prom | chan | Mel | Merg | joinf | but it | poob | Ent | Wher | I-μ | comp | State | mark",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4014,9 +4017,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ey role in our decision of what to buy and when to buy\". | ent | ent | ies | 天 | Value Investing | Growth Investing | GARP | IncomeBased",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -4046,9 +4049,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "GARP | (GrowthatReasonablePrice) | Herewe try to achieve abalance between grov | 天 | value. | InthisCase | TheinvestorlookstoinvestinmoderateEPSgrowth",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 170,
   "fig_pages": 106,
   "structures": 5,
-  "ocr_covered": 39
+  "ocr_covered": 54
  },
  "pages": [
   {
@@ -469,18 +469,20 @@
    "p": 71,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Banknifty | 15-min chart | Clear rejection at resistance | trend line +PDH | ResistanceTrendline | Previous | day range | Image 4.21 - Price Rejection in Banknifty | The above image shows 3-weeks of Banknifty chart in the 15-min | timeframe. It looks a little compressed as I wanted to indicate the swing | timeframe) itself showed price rejection through a big selling wick. It | indicates the sharp reaction of sellers above the resistance trend line. Hence, | there is a higher probability of price to display sideways or down move. | un | 12,P | 12 PH | Nifty | 15-min chart | 03-J.une-2021<. | ResistanceTrendline | Rejection at | resistancetrendline+ | IB Low | luun | Image 4.22 - Price Rejection in Nifty",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 72,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "The above image shows a clear price rejection at the resistance trend line | aligned with IB low. There is a clear buying wick which is sharp, and the | price bounced back immediately. Once it shows such a clear rejection, we | can maintain a 'not bearish' view, and you can see that the price displayed | sideways to a slightly bullish outlook for the rest of the day. |  Ma | 2 FR | Reliance | 15-min chart | 08-Mar-2021 | 09-Mar-2021 | 10-Mar-2021 | 12-Mar-2021 | RejectionatPDHand | fallforrestoftheday | luluu | luuululul | Image 4.23 - Price Rejection in Reliance | Image 4.23 presents an interesting and rare chart. On three successive days, | Reliance displayed rejection in the first candle (15-min chart) at PDH and | fell for the rest of the day. | Whether you trade price acceptance or price rejection, a stop-loss on the | opposite side is mandatory.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -490,9 +492,11 @@
    "p": 74,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Trading NEWS | 2 | No Preparation | 3 | No Stop-loss | 4 | FOMO Trading | 1 - Trading Based on the NEwS | During the Covid-19 pandemic situation, it is dangerous to go out without a | facemask. But do you want to know what is even more dangerous? It is | tradingbased onNEwS! | Let's say a person holds a key position in a reputed company. He comes to | know that his company is planning a good product and will eventually | make good profits in the running quarter. | He is not allowed to buy the shares directly, due to terms & conditions with | the company. What would you do if you were in his position? You may be | an honest person and may not take any advantage of the above knowledge. | But how many people will follow the same route? | The majority of the people will share the information secretly with their | friends or relatives. Hence, they accumulate a good quantity of shares | before",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -514,18 +518,22 @@
    "p": 80,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "However, there is a possibility of a data error or a mistake in the coding, | which can change the results slightly. | Besides, I have assumed that if the trading strategy showed profits with the | last 10 years of historical data, then there is a high probability of giving | earnings in the future. | I advise readers to verify everything on their end before implementing any | system. | System 1 - Moving Average & Price Crossover | Moving Average (MA) is the simplest and most popular indicator in the | trading community. It can be used in different ways to generate many | trading ideas. | MA can be used as both trend-following indicator and a trend-reversal | indicator. In this system, we aim to capture contra big moves which often | occur at the intraday level. | 12:30 PM | 02:30 PM | Banknifty | (15-Min chart) | Vol: 115.25K | EOD Exit | PricecrossaboveEMAto | takeaLONGtrade | EMA | En",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 81,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Entry - When the price breaks the high of the crossover candle | Stop-loss - 0.5% from the entry price | Exit - Either the price should hit stop-loss or EOD exit. | 12 PI | 12:30 PI | 01:30 PM | 11,AM11:30 AM | Banknifty | PricecrossbelowEMAto | (15-Min chart) | takea SHORT trade | EMA | 0.5%SL | Entry | Entry comesin this candle | (low of the crossover candle) | EODExit | (Either SL or EOD Exit) | Image 5.2 - EMA & Price Crossover Short Trade | It shows an example for EMA & Price crossover for a Short trade (the | price should cross the EMA from the upside). | Entry - When the price breaks the low of the crossover candle | Stop-loss - 0.5% from the entry price | Exit - Either the price should hit stop-loss or EOD exit. | Back Testing Settings | Initial Capital - Rs.350,000 | Trading Instrument - Banknifty Futures | Timeframe - 15 Min chart | Trading Window - 2010 to 2021 | Position Sizi",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -543,18 +551,21 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EMAs (63, 82, and 100). | EM | Initial | Ending | Accuracy | Profit | Maximum | Losing | Total | A | Capital | Capital | Factor | Drawdown | Trades | Trades | (continuous) | (10 yrs) | 100 | 350,00 | 1,200,190 | 41.4% | 1.33 | 14% | 14 | 1223 | 0 | 82 | 350,00 | 1,434,289 | 41% | 1.4 | 15% | 10 | 1352 | 0 | 63 | 350,00 | 1,191,694 | 40% | 1.25 | 12% | 10 | 1573 | 0",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 83,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Image 5.3 - Short EMA Crossover of Long EMA for Long Trade | Above image shows an example of Short EMA & Long EMA crossover for | a Long trade (the Short EMA should cross the Long EMA from the | downside). | Entry - When the price breaks the high of the crossover candle | Stop-loss - 0.5% from the entry price | Exit - Either the price should hit stop-loss or EOD exit. | 2 PM | 12pM | Banknifty | (15-Min chart) | Long EMA crossover of | ShortEMA (to take a | SHORT trade) | ShortEMA | 0.5%SL | Long EMA | Entry comes in this candle | (low of the crossover candle) | (EitherSLor EOD Exit) | EOD | Image 5.4 - Long EMA Crossover of Short EMA for Short Trade | It shows an example for Long EMA & Short EMA crossover for a Short | trade (the Long EMA should cross the Short EMA from the downside). | Entry - When the price breaks the low of the crossover candle | Stop-loss - 0.5% from the entry price",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -572,72 +583,75 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sho | Lon | Initial | Ending | Accuracy | Profi | Maximum | Losing | Total | rt | b | Capital | Capital | t | Drawdown | Trades | Trades | EM | EM | Facto | (continuous) | (10 | A | A | r | yrs) | 4 | 54 | 350,00 | 932,050 | 41% | 1.25 | 14% | 10 | 985 | 0 | 5 | 30 | 350,00 | 1,057,19 | 40% | 1.24 | 19% | 17 | 1261 | 0 | 0 | 6 | 60 | 350,00 | 931,860 | 43% | 1.34 | 14% | 8 | 777 | 0",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 85,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "But during normal market conditions, the price will not show any gap open | and displays balanced open (open close to the middle of the previous day | range), and it moves up and down within the previous day price range | levels. | 10 AM | 11,AM | 12 PM | Banknifty | pinbar | (15-Min chart) | Thepricemovedwithin | thepreviousdayrange | Previous | Day Range | Balanced | Open | Image 5.5 - Balanced Open Scenario in Banknifty | The above shows an example of a balanced open scenario in Banknifty. On | 16th June, it opened at the middle of the previous day range, indicating that | no fundamental change happened overnight. | Besides, it failed to break the previous day high and displayed a 'Pinbar' | pattern. It indicates there is a high probability of a sideways move inside the | previous day range.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 86,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thu 24 | 10,AB | 11,AM | 12 PM | Banknifty | (15-Minchart) | Thepriceopenedabove | PDH &t sustains abovePDH. | Whatitindicates? | PreviousDayHigh | Image 5.6 - Imbalanced Open at PDH | and it sustains above PDH even after 15-minutes from the open. | Do you know what it indicates? | It indicates that some people have substantial information, which is positive | for Banknifty, and their participation resulted in an imbalanced open above | PDH. | But whenever the price opens at a higher level, some selling will occur (due | to profit booking). But in the above case, even after 15-minutes, the price | stayed above PDH. It indicates that these strong buyers are absorbing all the | selling (or at least most of it), and hence there is a higher probability of | price trading upwards for the rest of the day.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 87,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thu 24 | 10,AB | 11.AM | 12 PM | Banknifty | (15-Minchart) | Result | PreviousDayHigh | Image 5.7 - Imbalanced Open Result | The result of the imbalanced open is evident as the price moved swiftly to | the upside, and it also closed near day's high. | Suppose a trader takes a trade after seeing the imbalanced open and the | price acceptance above PDH. In this case, there is a high probability that he | makes good profits most of the time (entry above the high of the candle, | keeping a stop-loss below the low of the candle). | Hence, this system aims to capture only long trades above PDH that have a | high probability of a swift move to the upside.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 88,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Thu 24 | 10,AB | 11 AM | 12 PM | Banknifty | Bullish (IB) Confirmation patterns | (15-Minchart) | Bullish | Harami | open test | Bullish | openlow | drivedown | Engulfing | Hammer | Hammer | PreviousDayHigh | Image 5.8 - Bullish confirmation patterns for Initiative Buying | Image 5.8 shows the bullish confirmation patterns for Initiative buying. | It can come through bullish candlestick patterns like bullish engulfing, | bullish harami + hammer, hammer patterns (as discussed in chapter-4) or | price acceptance pattern, or through'open-test-drive-up', (opens, moves | down, fails lower price test and then prices move up) which is a price | rejection pattern (rejection of selling below PDH in this case). | Traders can observe these patterns in either 5-min, or 10-min, or 15-min | timeframes. Please note that in a 5-min timeframe, you get very early entry, | but there is also a high probabil",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 89,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "19 Jul | 10 AM | 11AM | 12 PM | Banknifty | (15-Min chart) | Thepriceopenedbelow | PDL & sustains belowPDL. | PreviousDayLow | Whatitindicates? | Image 5.9 - Imbalanced Open at PDL | On 20\"h July, the price opened precisely at the previous day's low (slight gap | down from the close), and it sustained below PDL even after 15-minutes | from the open. | It indicates some people have vital information, which is not good news for | Banknifty, and their participation resulted in an imbalanced open at PDL. | These strong sellers are absorbing all the buying coming at PDL, and hence | the price stayed below, even after 15-minutes. Therefore there is a higher | probability of price trading downwards for the rest of the day.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 90,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " PM | 19,Jul | 10 AM | 12,PM | Banknifty | (15-Minchart) | PreviousDayLow | Result | Image 5.10 - Imbalanced Open Result | The result of the imbalanced open to the downside is clear, and the price | also closed near day's low. | Suppose a trader takes a trade after seeing the imbalanced open and the | price acceptance below PDL. In that case, there is a high probability that he | makes good profits most of the time (entry below the low of the candle, | keeping a stop-loss above the high of the candle). | Hence, this system aims to capture only short trades below PDL that have a | high probability of a swift move to the downside.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
    "p": 91,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": " PM | 19,Jul | 10 AM | 12 PM | Banknifty | Bearish(IS)Confirmationpatterns | (15-Min chart) | 宁 | opentest | bearish | drivedown | harami | PreviousDayLow | bearish | pinbar | open high | engulfing | Image 5.11 - Bearish confirmation patterns for Initiative Selling | Image 5.11 shows the bearish confirmation patterns for Initiative Selling. It | can come through bearish candlestick patterns like bearish engulfing, | bearish harami, pinbar patterns (as discussed in chapter-4) or through 'open- | high' (when open is equal to high of the candle), which is a price acceptance | pattern, or through 'open-test-drive-down', (opens, moves up, fails higher | price test and then prices move down) which is a price rejection pattern | (rejection of buying above PDL in this case). | Traders can observe these patterns in either 5-min, or 10-min, or 15-min | timeframes. Please note that in a 5-min timef",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
