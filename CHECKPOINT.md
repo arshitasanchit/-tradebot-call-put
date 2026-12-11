@@ -7094,3 +7094,14 @@ koi dominate nahi. **Wave-5 filters**: cross/truth inert; dzvap noise; hvr013 KI
 bakes 49 active 48).
 **Next**: library-bake campaign COMPLETE — naya bake sirf naye candidates par (naya data,
 naya seekh) ya user-directed. Baseline LOCKED.
+
+## [exp316] BAKE #51 CLOSE — official doctrine registry + post-hook test verify (user go)
+
+**pytest tests/: 130/130 PASS** (K2/K9/K10 hooks ke baad engine intact).
+**Doctrine registry (5 entries)**: DOC-K3 fav-shock cap, DOC-K4 neighbor-MAX (pehla
+use: ts15 kill), DOC-K6 filter-robustness>=2, DOC-K8 loss-envelope monitor,
+DOC-VR25 vol_rising 2.5 monitor (no-bake, dono-era positive-par-thin).
+**Engine bakes: 51 total / 50 engine-baked / 48 active — is campaign se +0.**
+**Verify**: baseline UNTOUCHED (101t +6203.68 / 59.4% / -217.42; 10y +25538.47/4322t).
+**Next**: idle — naya bake = naya data/seekh ya user-directed. Pending user-side:
+kaggle.json (parquet re-download), key rotation decision, Minervini full edition.
