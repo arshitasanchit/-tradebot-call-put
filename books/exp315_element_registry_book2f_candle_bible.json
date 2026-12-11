@@ -1,0 +1,3382 @@
+{
+ "stem": "book2f_candle_bible",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 168,
+  "fig_pages": 168,
+  "structures": 168,
+  "ocr_covered": 25
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | THE | CANDLESTICK | TRADING | BIBLE | INVENTED BY MUNEHISAHOMMA | The most successful trader in history | KFX | KohanFx.com",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | Content | Introduction | 4 | Overview | 6 | History of Candlesticks | 8 | What is a Candlestick | 11 | Candlestick Patterns | 14 | The Engulfing Bar Candlestick | 16 | The Doji Candlestick Pattern | 20 | The Dragon Fly Doji Pattern | 22 | The Gravestone Doji Pattern | 25 | The Morning Star | 28 | The Evening Star CandlestickPattern | 31 | The Hammer Candlestick Pattern | 34 | The Shooting Star Candlestick Pattern | 37 | The Harami Pattern | 40 | The Tweezers Tops and Bottoms | 43 | Candlestick Patterns Exercise | 47 | The Market Structure | 51 | How to Trade Trending Markets | 54 | Support and Resistance Levels | 58 | Howto Draw Trendlines | 61 | The Ranging Market | 63 | Time Frames and Top Down Analysis | 70 | Trading Strategies and Tactics | 79 | The Pin Bar Candlestick Pattern Strategies | 81 | 2 | KFX | KohanFx.com",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 3,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | Trading the Pin Bar CandleWith The Trend | 88 | Trading Tactics | 92 | Trading Pin Bars with Confluence | 96 | Pin Bar Trades Examples | 100 | Trading Pin Bars in Range Bounds Markets | 103 | The Engulfing Bar Candlestick Pattern | 109 | How to Trade the Engulfing Bar Price Action Signal | 112 | Trading the Engulfing Bar with Moving Averages | 117 | How to Trade the Engulfing Bar with Fibonacci Retracements | 120 | Trading the Engulfing Bar with Trendlines | 122 | Trading the Engulfing Bar in Sideways Markets | 125 | The Engulfing Pattern with Supply and Demand Zones | 130 | Money Management Trading Rules | 133 | The Inside Bar Candlestick Pattern | 137 | The Psychology Behind the Inside Bar Pattern Formation | 140 | How to Trade Inside Bars with Support and Resistance | 143 | Tips on Trading the Inside Bar Price Action Setup | 146 | Trading theFalseBreakou",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 4,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | Introduction | The Candlestick trading bible is one of the most powerful trading | systems in history. It was invented by Homma Munehisa.The father of | candlestick chart patterns. | This trader is considered to be the most successful trader in history, he | was known as the God of markets in his days, his discovery made him | more than $10 billion in today's dollar. | I have spent 10 years compiling, testing, organizing, and consistently | updating this method to create my own new version, which is | considered to be the easiest and most profitable trading system. | The Candlestick trading bible is the trading method that is going to | finally take your trading to where it should be, consistent, profitable, | easy and requiring very little time and effort. | This trading system is based on Japanese candlestick patterns in | combination with technical analys",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 5,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | The easy to follow strategies detailed in this work will provide you with | profit making techniques that can be quickly learned. | More importantly, learning the principals of market psychology | underlying the candlestick methodology will change your overall | trading psych forever. | The Candlestick trading bible has already proven itself. Fortunes have | been made using the Japanese candlestick strategies. | I congratulate you on taking the first step in your trading education, | you are on the right path to become a better trader. | However, this is actually just the beginning of your trading career, after | finishing this eBook, the real work begins. | Don't read this eBook very fast, this is not a novel, you should take | your time to understand all the concepts i discussed, take your notes, | and go back from time to time to review the strategies i ",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 6,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | Overview | The eBook is divided into the following sections: | 1-Candlesticks Anatomy | Just as humans, candlesticks have different body sizes, and when it | comes to trading, it's important to check out the bodies of candlesticks | and understand the psychology behind it. that's what you will learn in | this section. | 2-Candlestick patterns | Candlestick patterns are an integral part of technical analysis, | candlestick patterns emerge because human actions and reactions are | patterned and constantly repeated. | In this section you will learn how to recognize the most important | candlestick patterns, the psychology behind it's formation, and what | do they indicate when they form in the market. | 3-The Market structure | In this section, you will learn how to identify trending markets, ranging | markets, and choppy markets. You will learn how these mar",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 7,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | -The engulfing bar strategy | -The inside bar strategy | -The inside bar false breakout strategy | -Trades examples | I highly recommend you to master the previous sections before | jumping to this section, because if you don't master the basics, you will | not be able to use these strategies as effective as it would be. | In this section you will learn how to identify high probability setups in | the market, and how to use these candlestick patterns in trending | markets and ranging markets to maximize your profits. | 6-Money management | risk control plan that will allow you to protect your trading capital and | become consistently profitable. | 7 | KFX | KohanFx.com",
+   "torch_tags": [
+    "loss_kam",
+    "protect"
+   ]
+  },
+  {
+   "p": 8,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | History of candlesticks | Candlesticks have been around a lot longer than anything similar in the | Western world. | The Japanese were looking at charts as far back as the 17th century, | whereas the earliest known charts in the US appeared in the late 19th | century. | Rice trading had been established in Japan in 1654, with gold, silver | and rape seed oil following soon after. | Rice markets dominated Japan at this time and the commodity | became, it seems, more important than hard currency. | u uoq sape a asaueder e (ewuoh nsyos exe) ewwoh essyaun | the early 17o0s, is widely credited as being one of the early exponents | of tracking price action. | He understood basic supply and demand dynamics, but also identified | the fact that emotion played a part in the setting of price. | He wanted to track the emotion of the market players, and this work | bec",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 9,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | London for Sumitomo, began using candlesticks in his daily work, and | started introducing the ideas to London professionals. | In the December 1989 edition of Futures magazine Steve Nison, who | was a technical analyst at Merrill Lynch in New York, produced a paper | that showed a series of candlestick reversal patterns and explained | their predictive powers. | He went on to write a book on the subject, and a fine book it is too. | Thank you Messrs Feeny and Nison. | Since then candlesticks have gained in popularity by the year, and | these days they seem to be the standard template that most analysts | work from. | Why candlesticks are important to your trading analysis? | -Candlesticks are important to you trading analysis because, it is | considered as a visual representation of what is going on in the market. | By looking at a candlestick, we can get v",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 10,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | that bar chart generate with the added clarity and additional signals | generated by candlesticks. | -Candlesticks are used by most professional traders, banks, and hedge | funds, these guys trade millions of dollars every day, they can move | the market whenever they want. | They can take your money easily if you don't understand the game. | Even if you can trade one hundred thousand dollars trading account, | you can't move the market; you can't control what is going in the | market. | Using candlestick patterns will help you understand what the big boys | are doing, and will show you when to enter, when to exit, and when to | stay away from the market. | 10 | KFX | KohanFx.com",
+   "torch_tags": [
+    "loss_kam",
+    "protect"
+   ]
+  },
+  {
+   "p": 11,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THECANDLESTICK TRADINGBIBLE | Whatisacandlestick? | Japanese candlesticks are formed using the open, high, low and close | of the chosen timeframe. | UpperShadow | UpperShadow | HIGH | HIGH | CLOSE | OPEN | Real | Real | Body | Body | OPEN | CLOSE | LOW | LOW | LowerShadow | LowerShadow | -lf the close is above the open, we can say that the candlestick is bullish | which means that the market is rising in this period of time. Bullish | candlesticks are always displayed as white candlestick. | The most trading platform use white color to refer to bullish | candlesticks. But the color doesn't matter, you can use whatever color | you want. | The most important is the open price and the close price. | -lf the close is below the open, we can say that the candlestick is | bearish which indicates that the market is falling in this session. | Bearish candles are always displayed as black candles",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 12,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | You can find different colors used to differentiate between bullish | and bearish candlesticks. | -The filled part of the candlestick is called the real body. | -The thin lines poking above and below the body are called shadows. | -The top of the upper shadow is the high | -The bottom of the lower shadow is the low. | Candlestick body sizes: | Candlesticks have different body sizes: | Long vs. Short | Long bodies refer to strong buying or selling pressure, if there is a | candlestick in which the close is above the open with a long body, this | indicates that buyers are stronger and they are taking control of the | market during this period of time. | Conversely, if there is a bearish candlestick in which the open is above | the close with a long body, this means that the selling pressure | controls the market during this chosen time frame. | -Short and sma",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 13,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | Candlestick shadows (tails) | The upper and lower shadows give us important information about the | trading session. | -Upper shadows signify the session high | -Lower shadows signify the session low | Candlesticks with long shadows show that trading action occurred well | past the open and close. | Long Shadows | Long | Upper | Long | Shadow | Lower | Shadow | Japanese candlesticks with short shadows indicate that most of the | trading action was confined near the open and close. | -lf a candlestick has a longer upper shadow, and short lower shadow, | this means that buyers flexed their muscles and bid price higher. | But for one reason or another, sellers came in and drove price back | down to end the session back near its open price. | -lf a Japanese candlestick has a long lower shadow and short upper | drove prices back up to end the session back near ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 14,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | Candlestick patterns | Candlestick patterns are one of the most powerful trading concepts, | they are simple, easy to identify, and very profitable setups, a research | has confirmed that candlestick patterns have a high predictive value | and can produce positive results. | I personally trade candlestick pattern for more than 20 years; i can't | really switch to another method, because i tried thousands of | strategies and trading methods with no results. | ss u sn ' ou e on no ano on uio nou  | works, but be prepared to lose some trades, losing is a part of this | game, if you are looking for a 100% wining system, i highly recommend | 'ssauisnq sauoue so yool o pue suipe dois on no | Candlestick patterns are the language of the market, imagine you are | living in a foreign country, and you don't speak the language. | uiiitugu ynot stl ipuom e Aes uaa tueo ",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | skill of identifying easily any pattern you find in the market and | understand what it tells you to do next. | If you can get this skill, you will be ready to understand and master the | trading strategies and tactics that i'm going to teach you in the next | chapters. | 15 | KFX | KohanFx.com",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 16,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | The engulfing bar candlestick pattern | the previous candle. The engulfing bar can engulf more than one | previous candle, but to be considered an engulfing bar, at least one | candle must be fully consumed. | The bearish engulfing is one of the most important candlestick | patterns. | This candlestick pattern consists of two bodies: | The first body is smaller than the second one, in other words, the | second body engulfs the previous one. See the illustration below: | bearish engulfing bar | opening price | smaller body | Closing price | This is how a bearish engulfing bar pattern looks like on your charts, | this candlestick pattern gives us valuable information about bulls and | bearsin the market. | 16 | KFX | KohanFx.com",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 17,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | In case of a bearish engulfing bar, this pattern tells us that sellers are | in control of the market. | When this pattern occurs at the end of an uptrend, this indicates that | buyers are engulfed by sellers which signals a trend reversal. | See the examplebelow: | bearish engulfing bar | Mar 00:001Mar 08:001Mar 16:002 Mar 00:00 | 2Mar 08:002 Mar 16:005 Mar 00:005 Mar 08: | As you can see when this price action pattern occurs in an uptrend, we | can anticipate a trend reversal because buyers are not still in control | of the market, and sellers are trying to push the market to go down. | You can't trade any bearish candlestick pattern you find on your chart; | you will need other technical tools to confirm your entries. | 17 | KFX | KohanFx.com",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 18,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 41,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | We will talk about this in details in the next chapters. Right now, i just | want you to open your charts and try to identify all bearish candlestick | patterns that you find. | Thebullish engulfingbarpattern | The bullish engulfing bar consists of two candlesticks, the first one is | the small body, and the second is the engulfing candle, | see the illustration: | bullish engulfing bar | closing price | smaller body. | (opening price | The bullish engulfing bar pattern tells us that the market is no longer | under control of sellers, and buyers will take control of the market. | When a bullish engulfing candle forms in the context of an uptrend, it | indicates a continuation signal. | When a bullish engulfing candle forms at the end of a downtrend, the | reversal is much more powerful as it represents a capitulation bottom. | Seetheexamplebelow: | 18 | KFX",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 19,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | Bullish engulfing bar | The example above shows us clearly howthe marketchanges direction | after the formation of a bullish engulfing bar pattern. | The smaller body that represents the selling power was covered by the | second body that represents the buying power. | The color of the bodies is not important. What's important is that the | smaller one is totally engulfed by the second candlestick. | Don't try to trade the market using this price action setup alone, | because you will need other factors of confluence to decide whether | the pattern is worth trading or not, i will talk about this in the next | chapters. | What i want you to do now is to get the skill of identifying bearish and | bullish engulfing bar on your charts. This is the most important step | for the moment. | 19 | KFX | KohanFx.com",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THECANDLESTICK TRADINGBIBLE | TheDoji Candlestickpattern | Doji is one of the most important Japanese candlestick patterns, when | this candlestickforms,ittells us thatthe market opens and closes at | the same price which means that there is equality and indecision | See the example below: | DojiCandlestick | Highest price | closing price | opening price | lowest price | As you can see the opening price is the same as the closing price, this | signal means that the market didn't decide which direction will take. | When this pattern occurs in an uptrend or a downtrend, it indicates | that the market is likely to reverse. | See another example below to learn more: | 20 | KFX | KohanFx.com",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 21,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | Doji Candlestick | The chart above shows how the market changed direction after the | formation of the Doji candlestick. | The market was trending up, that means that buyers were in control | of the market. | The formation of the Doji candlestick indicates that buyers are unable | to keep price higher, and sellers push prices back to the opening price. | This is a clear indication that a trend reversal is likely to happen. | Remember always that a Doji indicates equality and indecision in the | market, you will often find it during periods of resting after big moves | higher or lower. | When it is found at the bottom or at the top of a trend, it is considered | as a sign that a prior trend is losing its strengths. | 21 | KFX | KohanFx.com",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 22,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | So if you are already riding that trend it's time to take profits, it can | also be used as an entry signal if it is combined with other technical | analysis | 22 | KFX | KohanFx.com",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 23,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | The Dragonfly Doji pattern | The Dragonfly Doji is a bullish candlestick pattern which is formed | when the open high and close are the same or about the same price. | What characterizes the dragonfly Doji is the long lower tail that shows | the resistance of buyers and their attempt to push the market up. | See the example below: | Dragonfly Doii | Bullishcandlestick | opening price | closingprice | long tail. | The illustration above shows us a prefect dragonfly Doji. The long | lower tail suggests that the forces of supply and demand are nearing a | balance and that the direction of the trend may be nearing a major | turning point. | See the example below that indicates a bullish reversal signal created | by a dragonfly Doji. | 23 | KFX | KohanFx.com",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 24,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | DragonflyDoji | In the chart above, the market was testing the previous support level | that caused a strong rejection from this area. | The formation of the dragonfly Doji with the long lower tail shows us | that there is a high buying pressure in the area. | If you can identify this candlestick pattern on your chart, it will help | you visually see when support and demand are located. | When it occurs in a downtrend, it is interpreted as a bullish reversal | signal. | But as i always say, you can't trade candlestick pattern alone, you will | need other indicators and tools to determine high probability | dragonfly Doji signals in the market. | 24 | KFX | KohanFx.com",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 25,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "THECANDLESTICK TRADINGBIBLE | TheGravestoneDoji | The Gravestone Doji is the bearish version of the dragonfly Doji, it is | formed when the open and close are the same or about the same | price. | What differentiates the Gravestone Doji from the dragonfly Doji is the | long upper tail. | The formation of the long upper tail is an indication that the market is | testing a powerful supply or resistance area. | See the examplebelow: | Gravestone Doji | Bearishcandlestick | closing price | opening price | 25 | KFX | KohanFx.com",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 26,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 27,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 28,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 29,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 30,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 32,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 33,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 34,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 35,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 36,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 37,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 38,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 39,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 40,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 41,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 42,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 43,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 44,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 45,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 46,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 47,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 48,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 49,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 50,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 51,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 52,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 53,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 54,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 55,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 56,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 57,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 60,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 61,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 62,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 65,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 68,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 70,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 72,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 73,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 74,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 75,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 76,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 77,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 78,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 79,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 80,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 81,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 82,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 83,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 84,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 85,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 86,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 87,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 88,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 41,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 89,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 44,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 90,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 91,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 92,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 93,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 94,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 95,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 97,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 98,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 99,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 100,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 101,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 102,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 103,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 104,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 105,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 106,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 107,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 108,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 109,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 111,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 112,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 113,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 115,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 116,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 117,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 118,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 119,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 120,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 121,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 122,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 123,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 124,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 125,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 126,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 127,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 128,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 129,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 130,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 131,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 132,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 133,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 134,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 135,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 136,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 137,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 138,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 139,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 141,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 142,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 143,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 144,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 145,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 146,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 147,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 148,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 149,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 150,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 151,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 152,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 153,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 154,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 155,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 156,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 157,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 158,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 159,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 160,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 161,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 162,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 163,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 164,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 165,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 166,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 167,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 168,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      12.0,
+      12.0,
+      583.4,
+      830.0
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

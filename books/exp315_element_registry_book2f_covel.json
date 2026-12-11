@@ -1,0 +1,1420 @@
+{
+ "stem": "book2f_covel",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 161,
+  "fig_pages": 93,
+  "structures": 33,
+  "ocr_covered": 21
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "ForewordbyBARRYRITHOLTZ | THE BESTSELLING CLASSIC | TREND | FOLLOWING | REVISED&EXTENDEDFIFTHEDITION | How to Make a Fortune in Bull, Bear, and | Black Swan Markets | MICHAEL W.COVEL",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 21 | Here is Mulvaney's philosophy in performance data format: | Monthly NetReturns(%) | JAN | FEB | MAR | APR | MAY | JUN | JUL | AUG | SEP | OCT | NOV | DEC | YEAR | 2016 | 5.94 | 10.75 | 13.52 | 2.84 | -8.35 | 27.33 | 1.01 | 13.30 | 18.22 | 16.72 | 2015 | 69 | -0.50 | 3.84 | -7.98 | 4.13 | -6.07 | 4.77 | -9.23 | 6.15 | -11.05 | 13.52 | -2.10 | -0.77 | 2014 | 1.46 | 1.36 | 4.65 | 2.67 | 4.47 | 2.37 | 2.25 | 9.33 | 17.69 | 1.67 | 13.05 | 9.05 | 67.36 | 2013 | 10.46 | 7.39 | 9.29 | 9.73 | 0.13 | -3.15 | -4.03 | -10.90 | 2.61 | 7.29 | 11.58 | 1.24 | 43.12 | 2012 | 3.75 | 0.78 | 5.21 | 1.08 | -0.90 | 18.12 | 11.38 | 6.26 | -8.58 | 15.07 | 0.97 | 0.76 | -33.72 | 2011 | 2.07 | 9.78 | -4.62 | 6.07 | -11.82 | -7.41 | 11.15 | 1.59 | -4.20 | 14.14 | 12.05 | 1.64 | -5.26 | 2010 | 3.84 | 7.15 | 5.15 | 2.02 | 8.77 | 0.53 | 12.03 | 14.59 | 16.46 | 22.29 | -5.36 | 25.30 |",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 39 | UnitValue | Log Scale | DUNN CompositePerformance: | 12 DrawdownsGreater Than-25% | $1,000,000 | $1,052,398 | October1974throughSeptember2016 | AverageMajorDrawdown: | 37% | 26% | CompoundAnnual RateofReturn | -28% | $100,000 | DUNN Composite:18.02% | -63% | $118,939 | S&P500(Total return):12.05% | 40% | -27% | -34% | 29% | 34% | 43% | 35% | -45% | -51% | $10,000 | 30% | CorrelationCoefficient | -0.06 | PastPerformance isNot | NecessarilyIndicativeofFutureResults | 28% | IncludesNotionalandProprietaryFunds | $1,000 | AllNetofProFormaFeesandExpenses | 45% | 52% | FIGURE 2.1:Dunn Capital Management: Composite Performance 1974-2016 | e0239 | 20 March 2017 9:16 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 41 | FavorableMarketforDunn | JapaneseYen:December1994-June1996 | 130 | 125 | 120 | JapaneseYenPrice(adjusted) | 115 | 110 | SHORT | 105 | 100 | LONG | 95 | 06 | LONG | SHORT | 85 | 80 | 01-Dec-94 | 28-Feb-95 | 24-May-95 | 18-Aug-95 | 13-Nov-95 | 08-Feb-96 | 03-May-96 | FIGURE 2.2: Dunn Capital's Japanese Yen Trade Source: Dunn Capital Management | c02 | 41 | 20 March 2017 9:16 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 8,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 43 | Unfavorable Market forDunn | BritishPound:December1994-June1996 | 168 | 164 | LONG | LONG | BritishPound Price(adjusted) | 160 | LONG | 156 | LONG | SHORT | SHORT | 152 | SHORT | SHORT | 148 | 144 | 140 | 01-Dec-94 | 28-Feb-95 | 24-May-95 | 18-Aug-95 | 13-Nov-95 | 08-Feb-96 | 03-May-96 | FIGURE 2.3: Dunn Capital's British Pound Trade Source: Dunn Capital Management | c02 | 20 March 2017 9:16 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 9,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "58 | GreatTrend Followers | Ialwaysknoewhat's | happeningonthecourt.I | seeasituationoccur,andI | respond. | Larry Bird | SOUTH AFRICAN RANDNEARESTFUTURES—DailyChart | 0.2200 | 0.2100 | 0.2000 | 0.1900 | 0.1800 | 0.1700 | 0.1600 | 0.1500 | 0.1400 | 0.1300 | 0.1200 | 4 | 18 | 1 | 15 | 29 | 13 | 27 | 10 | 24 | 7 | 21 | 5 | 19 | 2 | 16 | 30 | 14 | 28 | APR-98MAY | JUN | JUL | AUG | SEP | OCT | NOV | DEC JAN-99 | FIGURE 2.4: Henry South African Rand Trade Source: Barchart.com | c0258 | 20 March 2017 9:16 PM",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "70 | Great TrendFollowers | ComparisonofCampbellProgramtotheS&P500Index | January1988-December2016 | $1,0ooStartingValue--Compounded | $30,000 | $25,000 | $20,000 | $15,000 | $10,000 | $5,000 | $0 | S&P500 | Campbell ManagedFutures | 886 | 586 | CampbellFinal Value:$21,819 | S&P500FinalValue:$17,320 | FIGURE 2.6: Hypothetical $1,000 Growth Chart for Campbell& Company | 0 | 20 March 2017 9:16 PM",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "100 | Performance Proof | UnitValue | LogScale | DUNNCompositePerformance: | 12DrawdownsGreaterThan-25% | $1,000,000 | $1,052,398 | October1974throughSeptember2016 | AverageMajorDrawdown: | 37% | 26% | CompoundAnnual RateofReturn | -28% | $100,000 | DUNN Composite:18.02% | -63% | $118,939 | S&P 500 (Total return):12.05% | 40% | -27% | 34% | 29% | 34% | 43% | -45% | -51% | $10,000 | CorrelationCoefficient | 30% | -0.06 | PastPerformance isNot | Necessarily IndicativeofFuture Results | 28% | IncludesNotionalandProprietaryFunds | $1,000 | AllNetofProFormaFeesandExpenses | 45% | 52% | FIGURE 3.1: Drawdown Chart Source: Dunn Capital Management | Dunn Capital | Management's documents | includea summaryof | serious past losses.The | summaryexplainsthatthe | frmhassuffered through | seven difficult periods | of losses of 25 percent | or more.Every potential | the investor is not veilling | toliv",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Trend Following Principles | 113 | EfficientFrontier | 11.4% | 11.3% | 100%Drury | 11.2% | 11.1% | 11.0% | R | 10.9% | 50% Drury 50%BRKA | 10.8% | 10.7% | 10.6% | 10.5% | 10.4% | 100%BRKA | 10.3% | 0% | 5% | 10% | 15% | 20% | 25% | StandardDeviation | There arenofacts about | thefuture,justopinions. | Anyonewhoassertswith | convictionwhathethinks | willhappeninthemacro | futureisoverstatinghis | foresight,whetherout | ofignorance,hubris or | dishonesty. | Howard Marks | TABLE 3.6: May 1997 to February 2015 Drawdown December 2007- | January 2013 | Drury | BRKA | 50% Drury 50% BRKA | Drawdown | 32.5% | 44.5% | 23.9% | Peak to trough (months) | 32 | 14 | 10 | Trough to peak (months) | 23 | 47 | 8 | Total (months) | 55 | 61 | 18 | SOURCE:Yahoo!Finance and Drury Capital | c03113 | 20 March 2017 9:19 PM",
+   "torch_tags": [
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 21,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "122 | Big Events, Crashes, and Panics | 86.000 | 84.000 | US:Dollar Index | 82.000 | 80.000 | 78.000 | 76.000 | 74.000 | 72.000 | Mar 30 | Sep 28 | Dec 31 | Mair 31 | Jun 30 | 2007 | FIGURE 4.1:U.S. Dollar Short Trade | 1000 | Gold | 950 | 900 | 850 | 800 | 750 | 700 | Sep 28 | Oct 31 | Nov30 | Dec31 | Jani 31 | Feb 29 | Mar 31 | Apr30May30Juni30 | Jul' 31Aug 29 | 2007 | FIGURE 4.2:Long Gold Trade | c04 122 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 22,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 123 | Figure 4.3 shows the patience trend following had to endure in the | faceof extremevolatility: | USFiveYear Note | 110 | 109 | Apr 30 | May 30 | Juni 30 | Juf 31 | Aug 29 | Sep 30 | FIGURE4.3:LongFive-YearNotesTrade | c04123 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 23,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "124 | Big Events, Crashes, and Panics | 140 | 120 | 100 | December Crude Oil | 08 | 60 | . . . . | May 30 | Jun 16 | Jun 30 | Jul 15 | Jul 31 | Aug 15 | Aug 29 | Sep 15 | Sep 30 | Oct 15 | Oct 31 | FIGURE 4.4: Crude Oil Short Trade | 16000 | 14000 | 12000 | Nikkei | 225 | 10000 | 8000 | Dec28 | Jan 31 | Feb 29 | Mar 31 | Apr 30 | May 30 | Juni 30 | Jul’31 | Aug 29 | Sep30 | Ocf 31 | Nov 28 | 2007 | FIGURE4.5:Nikkei 225 Short Trade | c04124 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 24,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 125 | It may surprisemany to | knove that inmy methodof | trading,ehenI seebymy | recordsthat anupeard | trend is in progress, I | become a buyer as soon | as a stock makes a nee | high on its movement, | afterhavinghad anormal | reaction.Thesameapplies | wheneverItaketheshort | side.Why?BecauseIam | follorwing the trendat the | time. | Jesse Livermore (1940) | 200 | 1 | 190 | 180 | British Pound | 170 | 60 | May 15 | May 30 | Jun 16 |  Jun 30 | Jul 15 | Jul 31 | Aug 15 | Aug 29 | Sep 15 | Sep30 | Oct 15 | Oct 31 | FIGURE 4.6:BritishPound Short Trade | c04125 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 25,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "126 | Big Events, Crashes, and Panics | DailyChartofDecember2008Euribor | 96.515 | September2008-November2008 | 96.400 | Stillong at 96.515 | 96.200 | 96.000 | 95.800 | 95.600 | 95.400 | 95.200 | Entry on 10/07/2008 | Bought at 95.60 | 95.000 | 94.800 | Price increase of.915%,91.5points | 29 | Oct | 6 | 13 | 20 | 27 | Nov | 10 | 17 | FIGURE 4.7: Long December 2008 Euribor Trade | c04126 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 26,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 127 | DailyChartofDecember2008EuroSwiss | Still long at 99.09 | 99.09 | August 2008-November 2008 | 99.00 | 98.80 | 98.60 | 98.40 | 98.20 | 98.00 | 97.80 | 97.60 | Entry on 08/14/2008 | Bought at 97.29 | 97.40 | 97.20 | Priceincreaseof1.9%,180points | 97.00 | 21 | 28Auq | 11 | 18 | 25 | Sep | 8 | 1522 | Oct6 | 132027NoV101724 | FIGURE4.8: Long December 2008 EuroSwiss Trade | DailyChartofDecember2008LeanHogs | 76.000 | August 2008-November 2008 | 74.000 | Entry on 8/28/2008 | Sold Short at 68.75 | -72.000 | -70.000 | 68.000 | 66.000 | 64.000 | 62.000 | 60.000 | Exit on 11/13/2008 | 57.550 | 58.000 | Covered at 55.80 | 56.000 | Decline of 18.8%,12.95 total points | 1825Sep | 8 | 15 | 22 | 290ct6 | 13 | 20 | 27 | FIGURE 4.9: Short December 2008 Lean Hogs Trade | c04127 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 27,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "128 | Big Events, Crashes, and Panics | Daily Chart of January 2009 Lumber270.00 | Entry on 08/21/2008 | Sold Short at 265.00 | August2008-November2008 | 260.00 | 250.00 | 240.00 | 230.00 | 220.00 | Exit on 11/14/2008 | Covered at 205.11 | 210.00 | 199.00 | Price decline of 22.6%,59.89 points | 18 | 25 | Sep | 8 | 15 | 22 | 290ct6 | 13 | 20 | 27 | Nov | 10 | 17 | FIGURE 4.10: Short January 2009 Lumber Trade | Manyprofessional | speculators,including | inparticularexponents | of the so-calledDore | Theory eidely publicized | by popularfinancial | journals,have adopted | systems basedin themain | on the principle that it is | advantageousto seimeith | thetide. | Alfred Cowles(1937) | c04128 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 28,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trend Following Principles | 129 | DailyChartofJanuary2009RobustaCoffee | August2008-November2008 | 2,300.00 | 2,200.00 | Entry on 09/08/2008 | Sold Short at 2184 | 2,100.00 | 2,000.00 | 1,895.00 | Exit on 11/04/2008 | Covered at 1719 | 1,800.00 | 1,700.00 | Pricedecline of21.33%,465points | 25 | Sen | 8 | 15 | 22 | 29Oct | 13 | 20 | 10 | FIGURE 4.11: Short January 2009 Robusta Coffee Trade | c04129 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 29,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "130 | Big Events,Crashes,and Panics | DailyChartofDecember2008USDollarIndex | 89.000 | September2008-November2008 | 88.000 | 87.000 | Entry #2 on 11/13/2008 | Bought at 87.01 | 86.000 | 85.250 | Exit #2 on 11/24/2008 | Covered at 85.42 | 84.000 | Exit #1 on 10/20/2008 | Covered at 84.27 | 83.000 | 82.000 | 81.000 | 80.000 | Trade #1 | 79.000 | Entry #1 on 10/02/2008 | Price increase of 4.4%, 3.55 points | Bought at 80.72 | 78.000 | Trade #2 | Price decline of 1.8%, (1.59) points | Oct | 6 | 13 | 20 | 27 | Nov | 10 | 17 | 24 | FIGURE 4.12: Long December 2008 U.S.Dollar Trade | Wethinkthatforecasting | should be thoughtof in | thelight of measuring | thedirection oftoday's | trendand then turning | to theLaseofInertia | (momentum)forassurance | thatprobabilitiesfavorthe | continuationofthattrend | for an unknoren period of | time into thefuture.This is | trend folloreing,and it does | not ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 30,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Trend Following Principles | 131 | $1,200 | $1136.90 | $1,100 | Abraham Trading | $1,000 | Vs. | S&P | $900 | ATC | S&P 500 | $800 | Sept.1,2008 to0ct.24,2008 | $700 | Sept.1,2008 to0ct.24,2008 | $683.47 | S&P500 | ATC | $600 | Average | -0.87% | 0.33% | Std. Dev. | 4.08% | 0.87% | 9/26/2008 | Correlation | 9/5/2008 | -0.39 | 8/29/2008 | 9/12/2008 | 10/3/2008 | 0/10/2008 | 0/17/2008 | 10/24/2008 | Daily ROR Comparison | Date | S&P | ATC | Date | S&P | ATC | Date | S&P | ATC | Date | S&P | ATC | 9/1/2008 | 0.00% | 0.32% | 9/15/2008 | -4.71% | 1.95% | 9/29/2008 | -8.81% | 1.56% | 10/13/2008 | 11.58% | -1.16% | 9/2/2008 | 0.41% | 0.26% | 9/16/2008 | 1.75% | 1.62% | 9/30/2008 | 5.27% | 0.24% | 10/14/2008 | -0.53% | -0.03% | 9/3/2008 | -0.20% | 0.50% | 9/17/2008 | 4.71% | -0.33% | 10/1/2008 | 0.32% | 0.33% | 10/15/2008 | -9.03% | 2.06% | 9/4/2008 | -2.99% | 0.33% | 9/18/2008 | 4.33% | -0.25% ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 56,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "TrendFollowingPrinciples | 133 | S&P500INDEXNEARESTFUTURES-DailyChart | 1200 | Hh | 1150 | 1100 | 1050 | 1000 | 950 | 900 | 850 | 800 | 750 | 700 | 3114281125112582262031711529122692372141821630 | DEC-01JAN-02FEBMARAPRMAYJUNJUL | AUGSEP | OCTNOVDECJAN-03 | FIGURE4.14:TrendFollowersand theS&PChart,January2002-December2002 | Source:Barchart.com | U.S.DOLLARINDEXNEARESTFUTURES—DailyChart | 122 | 120 | 118 | 116 | 114 | 112 | 110 | 108 | 106 | 104 | 102 | 3114281125112582262031711529122692372141821630 | DEC-01JAN-02FEBMARAPRMAYJUNJUL | AUGSEP | OCTNOVDECJAN-03 | FIGURE 4.15: Trend Followers and the Dollar Chart, January 2002-December 2002 | Source:Barchart.com | c04133 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 33,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 56,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "134 | Big Events, Crashes, and Panics | JAPANESEYENNEARESTFUTURES-DailyChart | 0.92 | 0.90 | 0.88 | 0.86 | 0.84 | 0.82 | 0.80 | 0.78 | 0.76 | 0.74 | 0.72 | DEC-01JAN-02FEBMARAPRMAYJUNJUL | AUGSEP | OCTNOVDECJAN-03 | FIGURE 4.16: Trend Followers and the Yen Chart, January 2002-December 2002 | Source:Barchart.com | EUROFXNEARESTFUTURES-DailyChart | 1.075 | 1.050 | 1.025 | 0.975 | 0.950 | 0.925 | 0.900 | 0.875 | 0.850 | 0.825 | 3114281125112582262031711529122692372141821630 | DEC-01JAN-02FEBMARAPRMAYJUNJUL | AUGSEP | OCTNOVDEC JAN-03 | FIGURE 4.17:Trend Followers and the Euro Chart,January 2002-December 2002 | Source:Barchart.com | c04134 | 20 March 2017 9:30 PM",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 34,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 56,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 35,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 56,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 36,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 37,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 48,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 43,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 43,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 44,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 40,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 45,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 41,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 29,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 61,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 62,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 68,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 70,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 72,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 73,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 74,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 91,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 18281,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 63,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      435.3,
+      -150.3,
+      598.3,
+      92.4
+     ],
+     "n_prims": 100,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      -12.0,
+      -13.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 14047,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 97,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 98,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 99,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 100,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 105,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 113,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 118,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 119,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 125,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 126,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 127,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 128,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 129,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 130,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 131,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 138,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 139,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 146,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 150,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 151,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 152,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 21,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 155,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      -12.0,
+      -12.0,
+      609.0,
+      744.0
+     ],
+     "n_prims": 73,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}
