@@ -7034,3 +7034,17 @@ Drive-durable (RESTORE row-5), registries+fulltext aliases committed.
 **RESULT: PDF-less list = ZERO. Library 100% PDF-backed, 100% STR (Book 1 -> last).**
 **Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42).
 **Next**: BAKE DEFERRED till user go.
+
+## [missed-5] exp315 gap CLOSE — 5 books jo groups me assign nahi hui thi (user re-verify order)
+
+**Gap pakda**: verify sweep me 5 PDFs bina exp315 registry mile — learn_algotrading_python,
+lebeau_computer_analysis, schofield_commodity, shreve_stoch_calc2, stock_market_wizard.
+(exp315 group-assignment me chhoot gaye the — ledger ne pakda, yahi zero-loss design hai.)
+**STR complete (ek batch, 5-parallel)**: learn_algotrading 378p (116 fig-OCR, 7 structures),
+lebeau 251p FULL (scan -> 251 OCR), schofield 943p (293 fig-OCR, 189 structures),
+shreve 570p FULL (scan -> 570 OCR), stock_market_wizard 353p FULL (scan -> 353 OCR).
+= 2,495 pages, 1,583 fig-OCR, 196 structures. Registries committed [lib5b] 5d86182.
+**Verify sweep**: PDFs=96, registries=96, no_reg=0, missing=[]. GRAND TOTAL:
+36,708 pages STR'd, 16,688 fig-pages OCR'd, 5,400 structures catalogued.
+**Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42).
+**Next**: BAKE DEFERRED till user go (10 Kaufman candidates + seekh-warning tags queue).

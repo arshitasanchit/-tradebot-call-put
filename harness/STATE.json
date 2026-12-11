@@ -4,7 +4,7 @@
  "next_exp": 314,
  "last_round_name": "exp315 ELEMENT-LEVEL FULL SWEEP COMPLETE (user go: BOOK#1-first restart, sab 59 books)",
  "last_round_commit": "(this commit)",
- "last_housekeeping": "import sweep 3 (2026-12-09 session): chat5 raw transcript IMPORTED (harness/data/chat_transcripts/, 4091 lines, 0 secrets); GitHub App installation/allow COMPLETE (repo access verified, gh list OK); baseline EXACT + 130 tests verified fresh clone",
+ "last_housekeeping": "exp315 missed-5 gap close: learn_algotrading/lebeau/schofield/shreve/stock_market_wizard STR complete; verify sweep 96/96 PDFs registry-backed, no_reg=0; library 100% STR (36,708 pages)",
  "official_baseline": {
   "net": 6203.68,
   "win_pct": 59.4,
