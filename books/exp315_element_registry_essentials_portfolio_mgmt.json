@@ -7,7 +7,7 @@
   "total_pages": 262,
   "fig_pages": 57,
   "structures": 80,
-  "ocr_covered": 7
+  "ocr_covered": 12
  },
  "pages": [
   {
@@ -291,9 +291,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Example 1.4. Consider the two stocks A and B described below: | StockA | StockB | MarketCondition | Return | Prob. | Return | Prob. /// Bear | -7.00% | 25% | -1.00% | 25% | Mean | 5.25% | 2.00% | For instance, the expected return of a portfolio composed by 30% of security | and7o%ofsecurity | Bis | scomnuted | as | follows:",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -314,9 +314,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "MarketCondition | StockA | StockB | Return | Prob. | Return | Prob.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -337,9 +337,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "eportfoliogoestozero. | Therefore, the variance of a large portfolio does not depend on the individ- | and 1.2, illustrate this result for the US and the Italian equity markets, re- | spectively. In the plots, the vertical axes indicate the risk of the portfolio as | a percentage of the risk of an individual security. The horizontal axis repre- | sents the number of stocks included in the portfolio.8 | 100% | 90% | %08 | 70% | 60% | % | Risk | 50% | 40% | 30% | 20% | 10% | 0% | 0 | 60 | Number of Stocks-US | Figure 1.1",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -357,9 +357,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "variance of a well-diversified portfolio will be. Indeed, the second term of | equation (1.20), the average covariance, depends on the average correlation | coefficient among stocks. If all the stocks were uncorrelated (the average | correlation coefficient would be equal to zero), a well-diversified portfolio | would show zero risk, as the second term of (1.2o) would be zero as well. | 100% | 90% | 80% | 70% | Risk% | 60% | 50% | 40% | 30% | 20% | 10% | 0% | = | 5101520.25..30..354045505560 | NumberofStocksItaly | Figure 1.2",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -421,9 +422,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "tititi，weiiave. | State | SecurityA | SecurityB | SecurityC | Security D | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. /// tate | SecurityA | SecurityB | SecurityC | SecurityD | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. | i | 20 | 3/15 | 18 | 3/15 | 18 | 3/15 | 5 | 3/15 /// State | Security A | SecurityB | Security C | SecurityD | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. | i | 20 | 3/15 | 18 | 3/15 | 18 | 3/15 | 5 | 3/15 | ii | 18 | 5/15 | 18 | 5/15 | 16 | 5/15 | 14 | 4/15 | iii | 14 | 4/15 | 10 | 4/15 | 12 | 4/15 | 14 | 4/15 | iv | 10 | 2/15 | 5 | 2/15 | 12 | 2/15 | 18 | 2/15 | V | 6 | 1/15 | 5 | 1/15 | 8 | 1/15 | 18 | 1/15 | E[R] | 15.47 | 13.27 | 14.27 | 13.00 | Stdev[Ri] | 4.10 | 5.33 | 2.91 | 4.29 | E[lnRi] | 2.693 | 2.477 | 2.635 | 2.483 | By construction, security B and D have similar means, standard deviations",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

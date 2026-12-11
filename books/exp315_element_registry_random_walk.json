@@ -7,7 +7,7 @@
   "total_pages": 426,
   "fig_pages": 60,
   "structures": 24,
-  "ocr_covered": 7
+  "ocr_covered": 53
  },
  "pages": [
   {
@@ -1090,9 +1090,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THESLEEPINGSCALEOFMAJORINVESTMENTS | SleepingPoint | Type of | 2018 | Length of | Risk Level | Asset | Expected | Time | Rate of | Investment | Return | MustBeHeld | Before |  0 | Expected",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1110,9 +1110,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Income | Rate of | Taxes (%) | Return | Semicomatose | Bank | 0-2 | No specific | No risk of | state | accounts | investment | losing what | period | you put in. | required. | Deposits up to | Many thrift | $100,000 | institutions | guaranteed by | calculate | an agency of | interest from | the federal | day of | government. | deposit to | An almost | day of | sure loser with | withdrawal. | high inflation, | however. | Sound night's | Money- | 1-2 | No specific | Very little risk | sleep | market | investment | because most | funds | period | funds are | required. | invested in | Most funds | government | provide | securities and | check- | bank | writing | certificates. | privileges. | Not usually | guaranteed. | Rates vary | with expected | inflation. | Certificates | 1/2-21/2 | Money must | Early | of Deposit | be left on | withdrawals | (CDs) | deposit for | subject to | the entire ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1130,9 +1130,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "rate. | will vary. | Treasury | 1-1 plus | These are | Prices can | inflation- | inflation | long-term | vary if sold | protected | securities | before | securities | maturing in | maturity. | (TIPS) | five years or | longer. Base | rates vary | with | maturity. | An occasional | High- | 31-5 | Investments | Very little risk | dream or two, | quality | must be held | if held to | some possibly | corporate | until | maturity. | unpleasant | bonds | maturity (5- | Moderate to | (prime- | 30 years) to | substantial | quality | be assured | fluctuations | public | of the stated | can be | utilities) | rate. (The | expected in | bonds also | realized return | need to be | if bonds are | protected | sold before | against | maturity. Rate | redemption.) | geared to | The bonds | expected long- | may be sold | run inflation | at any time, | rate. “Junk | but market | bonds\" | prices vary | promi",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1150,9 +1150,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "conditions. | Real estate | Similar to | Same as for | Same as above | common | common | but REITs are | stock | stocks in | good | general if | diversifiers | purchase is | and can be a | made | good inflation | through | hedge. | REITs. | Nightmares | Diversified | 612-712 | Same as | Substantial | not | portfolios | above. The | risk. In any | uncommon | of | average | one year, the | but, over the | relatively | expected | actual return | long run, well | risky | return | could be | rested | stocks of | assumes a | negative. | smaller | fairly long | Diversified | growth | investment | portfolios of | companies | period and | very risky | can only be | stocks have at | treated as a | times lost 50%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1170,9 +1171,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "conditions. | hedge. | Vivid dreams | Diversified | 8-9 | Plan to hold | Fluctuations | and | portfolios | for at least | up or down of | occasional | of | 10 years. | 50% to 75% | nightmares | emerging- | Projected | in a single | market | returns | year are not | stocks | impossible | uncommon. | to quantify | precisely. | Bouts of | Gold | Impossible | High returns | Substantial | insomnia | to predict | could be | risk. Believed | earned in | to be a hedge | any new | against | speculative | doomsday and | craze as | hyperinflation. | long as there | Can play a | are greater | useful role in | fools to be | balancing a | found. | diversified | portfolio, | however.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1346,9 +1348,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "shares | purchased | Average | $82.67 ($5,000 ÷ 60.48) | $118.34 ($5,000 ÷ 42.25)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1562,9 +1564,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NetAssets | Average | Recent | Year | ($billion) | Maturityin | Expense | Ticker | Organized | 2018 | Days | Ratio (%) | Blackrock Money Market Fund | PINXX | 1989 | $0.42 | 23 | 0.29 | www.blackrock.com 800-441-7762 | Fidelity Money Market Fund | FZDXX | 2015 | $18.92 | 22 | 0.30 | www.fidelity.com 800-544-6666 | TIAA-CREF Money Market Fund | TIRXX | 2006 | $0.97 | 48 | 0.22 | www.tiaa-cref.org 800-223-1200 | Vanguard Prime Money Market Fund | VMMXX | 1975 | $98.60 | 40 | 0.16 | www.vanguard.com800-997-2798 /// 2018) | NetAssets | Average | Recent | Year | ($billion) | Maturity | Expense | Ticker | Organized | 2018 | in Days | Ratio (%) | Fidelity Municipal Money Market Fund | FTEXX | 1980 | $9.24 | 39 | 0.40 | www.fidelity.c0m800-544-6666 | T. Rowe Price Tax-Exempt Money Market | PTEXX | 1981 | $0.35 | 39 | 0.18",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1592,9 +1594,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Fund www.troweprice.com 800-638-7890 | Vanguard Tax-Exempt Money Market Fund | VMSXX | 1980 | $18.02 | 27 | 0.12 | www.vanguard.com 800-997-2798 | SE | NERATE | HX | TS（APR1T.2018） /// DATAONSELECTEDGENERALEQUITYINDEXFUNDSANDETFS(APRIL2018) | Recent | Net Assets | Year | Expense | ($billion) | Funds | Ticker | Index | Organized Ratio (%) | 2018 | FidelityZERO/2018 TotalMarket Index | FZROX | Dow | 2018 | 0.00 | N.A. | Fund www.fidelity.com 800-544-6666 | Jones | U.S. Total | Stock | Market | Schwab Total Stock Market Index | SWTSX | Dow | 1999 | 0.03 | $7.74 | www.schwab.com800-435-4000 | Jones | U.S. Total | Stock | Market | iShares Total U.SStockMarket Index | BKTSX | Russell | 2015 | 0.03 | $0.86 | Fundwww.blackrock.com800-441-7762 | 3000 | Index | Vanguard 500 Index Admiral | VFIAX | S&P500 | 2000 | 0.04 | $314.20 | www.vanguard.com 800-997-2798 | Vanguard Total Stock Market Index | ",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {

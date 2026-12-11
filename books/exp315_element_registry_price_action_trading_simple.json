@@ -4,10 +4,10 @@
  "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
  "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
  "meta": {
-  "total_pages": 75,
-  "fig_pages": 74,
-  "structures": 73,
-  "ocr_covered": 9
+  "total_pages": 115,
+  "fig_pages": 114,
+  "structures": 113,
+  "ocr_covered": 13
  },
  "pages": [
   {
@@ -201,9 +201,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "and shared how much money he had lost. It was a significant amount (at | Till then, I was a happy soul. I used to do some equitable work at my | office, loved my intense sessions in the gym, and enjoyed my trips every | weekend. But this incident haunted me and raised a big question in my heart; | for the first time, I became serious, and at the same time, very curious about | the markets! | Coming back to indicators, I don't hate them or am against them. I do | enjoy studying their behavior in different market conditions. Indicators help | beginners as they bring some discipline in their trading (otherwise, they will | take a lot of trades in 1-2 days only to lose all their money). Besides, it also | helps Algo traders to develop some rules in their trading systems. But I don't | use any of them in my trading as they are not necessary for me. | I have seen a few successful traders who u",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -221,9 +221,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "So it is better to remember, as the name suggests, that 'indicators' give an | indication and don't dictate the price. Any fluctuations in the price will also | bring changes in the indicators. | Let's take a few examples to understand this concept. | 1331上0 | RSlreached30(oversold) | Buyingherewouldhave | beenaterribleidea! | Image 1.1 - Failure of RSI Overbought in Bajaj Finance | If you look at image 1.1, buying straightway when the RSI reaches 30 | levels (which is an oversold zone) is a terrible idea, and this trade would | have ended with a significant loss. As I said earlier, the price doesn't know | or doesn't care about RSI movements.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -241,9 +242,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": ".3DolarCanad | Thepricehasreached200 | DMA,butitbrokethelevel | 41 | Image 1.2 - Failure of 200 DMA Support Concept in USD-CAD | If you look at image 1.2, buying straightway when the price reaches 200 | DMA is a bad idea, and again this trade would have ended with a significant | loss. | I can go on with many indicators, but I don't want to make this a boring | book. I want to keep it simple yet effective to convey essential concepts. The | key take away is, 'Indicators don't dictate the price!' and never take a trade | just because some indicator shows some level. | Indicators Ignore Human Psychology | \"What has happened in the past will happen again. This is because | Markets are driven by humans, and human nature never changes.\" - Jesse | Livermore. | \"Whenever I have had the patience to wait for the market to arrive at | what I call a Pivotal Point before I started to trade; I have a",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -261,9 +263,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "psychology will be reflected at certain key levels in price. One can name | them as pivotal points, support & resistance zones, supply & demand zones, | etc. | Millions of people trade in a stock/index, and their combined actions | result in the up or down movement of the price. Hence, there will be a few | pivotal points in any stock or index, and planning a trade near them will | always provide good risk-reward trades. | BHARATEECTROCSIDSE- | 000011.00 | 75isaKeyLevelhere! | :356-5% | Image 1.3 - Key Level Concept in BEL |               | Whenever the sellers pushed the price to break this level, a strong buyer has | accumulated and prevented the fall. Hence, there is a higher probability that | the same level will also play a crucial role in the future (unless the big buyer | at 75 changes his view). | But all the indicators fail to identify these crucial price levels. It doesn't | ma",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1478,6 +1481,806 @@
       732.2
      ],
      "n_prims": 1071,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 76,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 526,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 77,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 361,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 78,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 146,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 79,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 967,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 80,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 949,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 81,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1092,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 82,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 551,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 83,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 441,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 84,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 522,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 85,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 371,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 86,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1011,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 87,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 464,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 88,
+   "raster": 2,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 333,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 89,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 887,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 90,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 968,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 91,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 672,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 92,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 446,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 93,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1467,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 94,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1122,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 95,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1407,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1243,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 97,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1488,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 98,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1812,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 99,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 88,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 100,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1238,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 101,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1594,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 102,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1398,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 103,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1357,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 104,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1529,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 105,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1308,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 106,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 485,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 107,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1369,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 108,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 865,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 109,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 893,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 1777,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 111,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 402,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 112,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 740,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 113,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 285,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 528,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 115,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.7,
+      732.2
+     ],
+     "n_prims": 504,
      "type": "figure_small"
     }
    ],

@@ -7,7 +7,7 @@
   "total_pages": 361,
   "fig_pages": 293,
   "structures": 188,
-  "ocr_covered": 8
+  "ocr_covered": 32
  },
  "pages": [
   {
@@ -326,9 +326,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PersonA | owns10shares | ofthecompany | PersonB | owns10shares | ofthecompany | n10sharesofthecompanyitrepresentsthesame",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -346,9 +346,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "pricepershare. | Forexample, | Reliancehas | 10 Cr shares | Owns | 1th | 10K | percentofthe | company | Mr.Oberoi,aninvestor, | owns10,000shares | Owns | /儿 | th | 10 Cr] | Raj | percentofthe | owns1share | company | So,even if you own one share you arebecoming a partner of (1/10cr)th percent of the company and",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -369,9 +369,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "suncnangeaihthis | case.Onlythepriceofeachstockisdecreasedbyhalf. | Mr.Oberoiowned | Mr.Oberoinowowns | 10,0o0shares | 20,000shares | SharePrice | Rs.1000each | WZEBRALEARN | Raj owned | Rajnowowns | 1share | 2shares | Share price went down by 5o% just by changing the no. of shares. So, | when | narket",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -408,9 +408,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Sensex | AxisBank-3% | MarketTrend | Individualstockbehaviour | Sothestockmarketcannotbejudgedfromtheperformanceofasingleshare. | That'swhere the term“Index\"comes intoplay. /// indexisametricfordetermininghowthemarketismoving.Itkeepstrackofpricingchangesand | marketperformance. | Company | %Chg | Today's Trend | % Chg | Past 30 Days' | 365Days'Past365Days | Name | Trend | %Chg | Trend | AsianPaints | 0.78 | -12.16 | -8.19 | ZEBRALEARN | HUL | 0.14 | 0.72 | -7.59 | Axis Bank | -0.05 | 0.16 | -11.13 | 39",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -437,9 +437,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "LetuslookatthedifferentstocksinSENSEXand theirweights.Theseweightsarere-evaluatedevery | Stock Investing for | 6 months. | Indusind | Bank | HCI | 1.0% | ■ | HDFC BANK | HDFC | 1.8% | Infosys | Tahindra | 8.9% | 6.3% | 1.6% | 8.8% | IcIcI Bank | B | 1.2% | UltraTech | OSBI | 8.0% | 1.0% | 2.8% | kotak | 2.8% | TATA | otak Mahl | 4.2% | 5.7% | B | BAJAJ | FINSERV | 2.4% | Nestle | Reliance | 1.0% | 0.9% | ITC Limited | IndustriesLimited | 5.4% | TATA STEEL | NTPC | 14.6% | 1.3% | 1.2% | CD | Unilever | asianpaints | mahindra | 2% | 3.2% | 1.6% | 0.9% | 1.4% | QQ | SUN | 2.6% | PHARMA | 0.9% | 1.7% | 1.5% | 3.6%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -478,9 +478,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "\"When Sensex and Nifty rise, it signifies that | themajorityof thelargecompanies traded onBsE | and NsE have had a positive trend in their share | prices. Similarly, when Sensex and Nifty fall, it | means that the stock prices of most of the top BsE | and NsE stocks have fallen.\" | Conclusion | We've learned that indices represent the entire market, such as the | Nifty and Sensex, or specific market segments, such as the Nifty Auto | Index,NiftyBankIndex,BSEsmall-capindex,BSE mid-capindex,and | manyothers. | We also understood how the stock market indexes such as Sensex, | Nifty, and other indices work. | Now, Let's get started by diving deeper into stocks!",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -498,9 +498,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "level of risk and a different level of return potential. | Sa/ | Stock Inv | Companies traded on the stock exchanges canbe categorized into | these three broad categories based on their Market Capitalization.These | classifications areimportant to understand thebehaviourof the stocks. | Market Cap is > 10,0o0 Cr. | Large-Cap | HDFCBANK | O | Suitableforinvestorswithalong-term | investing horizon lookingforlower risk. | Less volatile and highly liquid. | Reliance | O | Industries Limited | Littlerisk,relativelylowerreturns. | O | Goodreputationandhigherchancesof | generating stable returns. | Unilever | 1,000 cr. < Market Cap < 10,000 Cr. | Mid-Cap | Q | Suitable for moderately risk tolerant with | Mahindra | long term investinghorizon. | LOGISTICS | O | Relatively more volatile and quite liquid. | O | Higher risk than large-cap. | Relatively higher return potential. | TCIEXPRESS | O | LE",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -528,9 +530,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "crores. | ustries | 2,778.00 | INR | mmary | +53.70(1.97%)today | 3Jun,3:30pmIST·Disclaimer | 1D | 5D | 1M | 6M | YTD | 1Y | 5Y | Max | 2,820 | 2,800 | 2,780 | 2,760 | 2,740 | Previous | close | 2,810.70INR12:15 | 2,720 | 2,724.3 | 11:00 am | 1:00 pm | 3:00pm | Open | 2,744.00 | Mktcap | 18.82LCr | 52-wk high | cap of | 2,856.15 | tries is | High | 2,817.35 | P/Eratio | 30.58 | 52-wklow | 2,016.25 | Low | 2,742.00 | Div yield | 000Cr. | 20010 /// Low | 000Cr. | 2,742.00 | Div yield | nilever | 2,290.10 | INR | Ltd. | +5.30(0.23%)today | mmary | 3Jun,3:30pmIST·Disclaimer | 1D | 5D | 1M | 6M | YTD | 1Y | 5Y | Max | 2,340 | 2,287.70 INR 09:15 | 2,320 | 2,300 | Previous | 2,280 | close | 2,284.80 | 2,260 | 11:00 am | 1:00pm | 3:00pm | Open | 2,284.00 | Mktcap | 5.39LCr | 52-wkhigh | 2,859.30 | capof | High | 2,324.95 | P/Eratio | 59.86 | 52-wklow | 1,901.55 | Jnilever | Low | 2,265.15 | Div ",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {

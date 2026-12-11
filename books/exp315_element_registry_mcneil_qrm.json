@@ -7,7 +7,7 @@
   "total_pages": 721,
   "fig_pages": 34,
   "structures": 27,
-  "ocr_covered": 5
+  "ocr_covered": 32
  },
  "pages": [
   {
@@ -557,9 +557,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ModelsforChangingVolatility | 6 | 4 | 2 | 0 | -6 | -4 | -2 | 0 | 2 | 4 | 6 | Quantilesoftdistribution",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -847,9 +847,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.352 | 2 | 10 | 8 | 6 | 0.468 | 0.56 | 0.637 0.712 0.786 | 0.848 0.907 | F | F2 | F3 | F5 | F6 | F | Fg",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -911,9 +911,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.2 | 0.2 | u | (e) | 0 | 0.2 | 0.40.6 | 0.8 | 1.0 | 0 | u, /// 0.2 | 0.2 | u, | (f) | 0 | 0.2 | 0.40.6 | 0.8 | 1.0 | , /// 0.2 | 0.2 | u1 | 1.0 | 0.8 | 0.6 | 0.4 | 0.2 | (d) | 0 | (e | 0 | 0.2 | 0.4 | 0.6 | 0.8 | 1.0 | 0 | ,",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1177,9 +1177,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "8.Aggregate | (a) | 1.4 | 1.2 | 1.0 | 20.8 | 0.6 | 0.4 | 0.2 | 0.2 | 0.4 | 0.6 | 0.8 | 1.0 | 1.2 | 1.4 | X1 | (b) | 3.0 | 2.5 | 2.0 | K21.5 | 1.0 | 0.5 | 0.0 | 0.0 | 0.5 | 1.0 | 1.5 | 2.0 | 2.5 | 3.0 | X1 | llustrationof scenariosetsSQwhenX1andX2are twoindependent sta | riates and the risk measure isVaR。.(a)The case α=O.7,whereVaR",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1230,9 +1231,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "8.Aggres | 6 | S | 5 | + | 4 | aR | 3 | > | 2 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 | 1.0 | α",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1328,9 +1329,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ctorsandMapping | 3.5 | 3.0 | 2.5 | 2.0 | 1.5 | 1.0 | Observed | Fitted | 0 | 5 | 10 | 15 | 20 | 25 | 30 | Time to maturity (years)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1426,9 +1427,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "100. | 10 | -10 | 01.07.2008 | 01.09.2008 | 01.11.2008 | 01.01.2009 | Time",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1446,9 +1447,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "sting | 150 | 100 | 50 | 0 | 1 | 2 | 3 | Exponential quantiles",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1589,9 +1590,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ndandCDSPricinginHazardRateModels | 3.5 | 3.0 | 2.5 | 2.0 | 1.5 | 2001 | 2002 | 2003",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1670,9 +1671,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "spreac | 4 | Credits | 3 | RM | 2 | RT | 1 | RF | 0 | 0 | 5 | 10 | 15 | 20 | Time tomaturity /// nesnegativeforlargetimestomaturity. | 2.8 | 。Noaccruedpayments | Accruedpayments | 2.7 | spread | 2.6 | air | 工 | 2.5 | 2.4 | 0 | 5 | 10 | 15 | 20 | Timetomaturity",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1858,9 +1859,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.12 | 30 | 0.10 | Dependence | 25 | ches | Independence | tranc | C | 0.08 | 20 | Equity | f | Mezzanine | 0.06 | 15 | f | Senior | 0.04 | 10 | P | 0.02 | 5 | 0 | 0 | 20 | 40 | 60 | 80 | 100 | Cumulativeloss",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1989,9 +1990,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "13.OperationalRiskandInsuran | 0.025 | 0.020 | 0.015 | 0.010 | 0.005 | 0 | 40 | 60 | 80 | 100 | 120 | 140 | 160",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2162,9 +2163,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "200 | 150 | 100 | 50",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2242,9 +2243,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "tivariateMaxima | 1.0 | 0.9 | 0.8 | (M) | 0.7 | 0.6 | 0.5 | (a) | (b) | 1.0 | 0.9 | 0.8 | (M) | 0.7 | 0.6 | 0.5 | (c) | (d) | 0 | 0.2 0.40.6 0.8 | 1.0 | 0 | 0.2 0.40.6 0.8 | 1.0 | M | M",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2271,9 +2272,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ivariateMaxima | 1.0 | 0.9 | 0.8 | 11 | 0.7 | 0.6 | 0.5 | (a) | (b) | 1.0 | 0.9 | 0.8 | 0.7 | 0.6 | 0.5 | (c) | (d) | 0 | 0.2 0.4 0.6 0.8 | 1.0 | 0 | 0.2 0.40.60.8 | 1.0 | M | W",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2397,9 +2398,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(a) | Highintensity | 15 | Basecase | 10 | 5 | Pure diffusion | 1.0 /// 1.0 | 0.8 | 0.6 | (b) | 0.4 | 8",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

@@ -1,0 +1,2301 @@
+{
+ "stem": "market_wizards",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 230,
+  "fig_pages": 230,
+  "structures": 19,
+  "ocr_covered": 19
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "MarketWizardsPDF | Jack D. Schwager | NATIONALBESTSELLER | MARKET | WIZARDS | INTERVIEWSWITH | TOPTRADERS | Buy Merket Wiardsifyou want inight- into the thought processr and | trading rulesefhighl ueceful stock.option.and commodits traders. | Wall StreerJourna! | JACK | SCHWAGER | BOOKeyT WIZARDS | AUTHOR ON | Listen | More Book Summary | summary | ScantoDownload",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "Market Wizards | Secrets of Success from the World's Leading Traders | Written by Bookey | Check more about Market Wizards Summary | Listen Market Wizards Audiobook | Listen | More Book Summary | summary | ScantoDownload",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 3,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "Aboutthebook | In \"Market Wizards: Interviews with Top Traders,\" Jack D. | Schwager delves into the minds of the industry's most | successful financiers, including luminaries like Bruce Kovner, | Richard Dennis, and Paul Tudor Jones. Through in-depth | interviews, Schwager explores what distinguishes elite traders | from the majority of investors who struggle. This timeless | classic offers a wealth of insights rooted in personal anecdotes | and remarkable trading journeys, such as a tale of transforming | $30,000 into $80 million and a former MIT engineer's | astonishing 250,000 percent return over sixteen years. | Essential reading for both aspiring traders and seasoned | professionals, this book reveals the critical traits that define | trading success and provides a profound understanding of the | financial landscape. Now available in paperback and digital | formats, \"Market Wizards\"",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 4,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "About theauthor | Jack D. Schwager is a prominent authority in the fields of | futures and hedge funds, renowned for his insightful financial | literature. Currently serving as co-portfolio manager for the | ADM Investor Services Diversified Strategies Fund, he has a | rich background that includes being a partner at a | London-based hedge fund advisory firm and over two decades | as Director of Futures Research for leading Wall Street firms. | Schwager is widely celebrated for his best-selling\"Market | Wizards\" series, which features interviews with some of the | greatest hedge fund managers of recent decades, along with | other significant works such as \"A Complete Guide to the | Futures Markets\" and \"Schwager on Futures.\" An engaging | speaker and educator, he frequently presents on various | analytical topics and holds both a BA and MA in Economics | from Brooklyn College and Brown U",
+   "torch_tags": [
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 5,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "Ad | BOUN | HEIF | Don Quixote | HISTORY | WORK RULES | JERUSALEM | ScantoDownload | VIVR | Try Bookey App to read 1oo0+ | summary of world best books | Unlock 1000+Titles,80+Topics | Newtitlesadded everyweek | Brand | Leadership&Collaboration | TimeManagement | Relationship&Communication | 只 | hessStrategy | ? | Creativity | Public | Money&Investing | KnowYourself | Positive | Entrepreneurship | ? | WorldHistory | CQParent-ChildCommunication | Self-care | Mind&Spi | Insights ofworld best books | THINKING, | THE 48 LAWS OF POWER | ramo | ATOMIC HABITS | THEHABITSOF | HOWTOTALK | FASTANDSLOW | Masteringtheartof power, | Don | neyinto | havethe strengthtoconfront | habits andbreak hnd one | HIGHLY | TO ANYONE | Howwemakedecisions | complicated situations | Satireof | EFFECTTVE | Unlocking the Secrets of | Chiva | Effective Communication | PEOPLE | Max | Free Trial with Bookey",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 6,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "Summary Content List | Chapter 1 : Failure Is Not Predictive | Chapter 2 : What Is Not Important | Chapter 3 : Trading Your Own Personality | Chapter 4 : The Need for an Edge | Chapter 5 : The Importance of Hard Work | Chapter 6 : Good Trading Should Be Effortless | Chapter 7 : The Worst of Times, the Best of Times | Chapter 8 : Risk Management | Chapter 9 : Discipline | Chapter 10 : Independence | Chapter 11 : Confidence | Chapter 12 : Losing Is Part of the Game | Chapter 13 : Patience | Chapter 14 : No Loyalty | Chapter 15 : Size Matters | Listen | More Book Summary | summary. | ScantoDownload",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 7,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "Chapter 16 : Doing the Uncomfortable Thing | Chapter 17 : Emotions and Trading | Chapter 18 : Dynamic versus Static Trading | Chapter 19 : Market Response | Chapter 20 : The Value of Mistakes | Chapter 21 : Implementation versus Idea | Chapter 22 : Off the Hook | Chapter 23 : Love of the Endeavor | Listen | More Book Summary | summary. | ScantoDownload",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 8,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      28.0,
+      331.0,
+      567.3,
+      612.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Section | ContentSummary | Introduction to | Bob Gibson began his career poorly, debuting as a relief pitcher and quickly giving up home runs. After | Bob Gibson's | a setback in the minors, he became one of baseball's greatest pitchers, amassing 251 wins, 3,117 | Early Struggles | strikeouts,and a2.91ERA. | The Unexpected | Successful trader Michael Marcus faced early failures and significant losses before learning from his | Begin of | mistakes. Over a decade, he transformed his trading account from losses to $80 million in gains. | Successful | Traders | Tony Saliba's | Tony Saliba's account dropped dramatically from $75,000 to $15,000, leading him to despair. However, | Persistence | he chose to persist, sought help, and adopted a disciplined approach, ultimately achieving 70 consecutive | through Adversity | months of profits over$100,000. | KeyLessonsfrom | the Chapter | Failure Is",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 9,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "Introduction to Bob Gibson's Early Struggles | - Bob Gibson made his major league debut on April 15, | 1959, as a relief pitcher for the Cardinals. He faced a | disheartening start by giving up home runs to the first two | batters. | - After being sent to the minors due to his failures, Gibson | eventually became one of baseball's greatest pitchers, with | achievements including 251 wins, 3,117 strikeouts, and a | 2.91 ERA. | The Unexpected Begin of Successful Traders | - Many successful traders, like Michael Marcus, began their | careers facing significant failures. Marcus initially lost | money trading commodities, despite early lessons from an | unknowledgeable adviser. | - After a series of losses, including a devastating wipeout, | Marcus learned from his mistakes and eventually turned his | fortunes around, significantly increasing his trading account | to $80 million over a decade",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 10,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "- Tony Saliba experienced a drastic drop in trading profits, | reducing his account from $75,000 to $15,000 in a short | period. This led him to a state of despair. | - Despite considering quitting, Saliba chose to keep trying, | sought guidance, and adopted a disciplined trading approach. | His persistence paid off, leading to 70 consecutive months of | profits over $100,000. | Key Lessons from the Chapter | 1. | Failure Is Not Predictive | : Failure early on is common among traders. Many who | ultimately succeed experience significant setbacks. Beginners | should start with small investments to mitigate losses while | learning. | 2. | Persistence Is Crucial | : The traders highlighted in this chapter exemplify the | importance of perseverance. Their dedication in the face of | failure enabled them to unlock their trading potential. | Listen | MoreBookSummary | summary | Scan to Downloa",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 11,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      564.8
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "inspiration | Key Point:Persistence Is Crucial | Life inspiration:Imagine standing at the edge of a vast | ocean, where waves of failure crash relentlessly against | your determination. Like Bob Gibson and Tony Saliba, | who faced seemingly insurmountable setbacks yet rose | from the depths of despair, you too can discover that the | key to success lies not in avoiding failure but in | embracing it. Each misstep becomes a stepping stone, | guiding you to become a more resilient person. Their | stories remind you that the path to mastery is paved with | challenges, and by holding steadfast in your pursuit, you | can transform adversity into triumph. So, whenever you | stumble, remember to gather your resolve and dive back | in—your breakthrough is often just beyond the next | wave.",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 12,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      28.0,
+      331.0,
+      567.3,
+      520.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Section | Description | Introductionto | Many novice traders mistakenlybelieve that success hinges on finding a secretformula or perfect | Trading | system for predicting price movements; no universal methodology guarantees trading success. | Misconceptions | CaseStudy:Jim | Jim Rogers emphasizeslong-term investment over short-term trading,identifies long-term trends, and | Rogers | has critical views on technical analysis, successfully predicting major market movements. | CaseStudy:Marty | Marty Schwartz achieved success through technical analysis and demonstrates that technical analysts | Schwartz | can be wealthy.He transitioned effectively from fundamental to technical analysis while managing risk. | Reconciling | The differing methodologies of Rogers and Schwartzhighlight that multiple strategies canlead to | DivergentViews | success, stressing the importance of finding a personal m",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 13,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "trading hinges on discovering a secret formula or perfect | system for predicting price movements. Contrary to this | belief, there is no universally correct methodology for trading | success. | Case Study: Jim Rogers | Jim Rogers, a prominent trader and co-founder of the | Quantum Fund, emphasizes long-term investment over | short-term trading. He is adept at identifying long-term | trends and has a critical view of technical analysis, believing | it lacks substantive value. Rogers successfully predicted a | prolonged decline in gold and a major collapse of the | Japanese stock market, illustrating his profound market | insight despite his disdain for chart analysis. | CaseStudy:Marty Schwartz | In contrast, Marty Schwartz, who achieved remarkable | trading success through technical analysis, dismisses the | notion that technical analysts cannot be wealthy. Schwartz, a | former securiti",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 14,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "the effectiveness of his chosen method. | Reconciling Divergent Views | The differing methodologies of Rogers and Schwartz | illustrate that there is no single path to market success. Both | approaches—fundamental and technical—can lead to | significant profits, underscoring the truth that multiple | strategies can yield success. The key lies in finding the | methodology that resonates with the individual trader, rather | than seeking a one-size-fits-all solution. | Listen | MoreBookSummary | summary | ScantoDownload",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      593.1
+     ],
+     "n_prims": 19,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Critical Thinking | Key Point:The belief in a universal trading strategy | is misguided. | Critical Interpretation:A critical point in the chapter is | the misconception that traders need a secret formula for | success. Schwager illustrates through the contrasting | strategies of Jim Rogers and Marty Schwartz that | trading success varies significantly based on individual | methodologies. This suggests that while some may | thrive on technical analysis, others find strength in | fundamental trends. Readers should be cognizant that | the belief in a single path to success is flawed and that | traders must determine their approach based on personal | aptitude and market understanding, as supported by | research from Barbara M. Johnson's 'The Secret Lives | of Traders,' which discusses diverse trading | philosophies.",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 16,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      451.4
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "inspiration | Key Point:Embrace Your Unique Approach | Life inspiration:Understanding that there is no single | path to success can liberate you from the pressure of | conformity. Just like Jim Rogers and Marty Schwartz | found their distinct methodologieslong-term | investment and technical analysis, respectively—you | too can explore and embrace the unique strategies that | resonate with your personal strengths and insights. This | realization encourages you to trust in your abilities and | decisions, fostering a deeper confidence in charting your | own course, whether in trading or other life pursuits.",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 17,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "Chapter 3 Summary : Trading Your Own | Personality | Chapter Three: Trading Your Own Personality | Key Principle of Trading Success | - Successful traders align their methodology with their | personality, creating a fit that enhances their trading | effectiveness. | Mismatch of Methodology and Personality | - Many traders fail by adopting methods that contradict their | innate skills or preferences, leading to losses. | Case Study: Schwartz | - Schwartz struggled with fundamental analysis, linking ego | to opinions and facing consistent losses. | - Success emerged when he switched to technical analysis, | Listen | MoreBookSummary | summary. | ScantoDownload",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 18,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "which allowed him to take quick exits from losing trades. | Diverse Trading Styles: Paul Tudor Jones and Gil | Blake | Paul Tudor Jones | : A high-energy futures trader thriving in a chaotic | environment, known for his active and dynamic trading style. | Gil Blake | : Initially skeptical of market timing, he transitioned to a | successful trader using extensive research on price patterns, | operating calmly from home without the desire for | expansion. | - Their contrasting styles highlight the importance of finding | a methodology that fits individual temperament | Install Bookey App to Unlock Full Text and | Audio | Listen | MoreBookSummary | summary. | ScantoDownload",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 19,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "'Ad | Chapter1ot5 | Preface | Siceacilbey | ScantoDownload | foreFw | Eurpea noblewomenmakrupand kings | and cardialsrobesThepopularityofred | wase | notheonyontrythatmobledstate | poertoprotethrsecrercolors | FIPTH | Thetnabriheded | Quiz | DISCIPLINE | ereddedesthatcaneadenn | olthaslngbefethei | pintboutwredsthisedome | from? | AerthpniCnquisdetheft | nelSu | cochneliepaasitelingon | Quotes | Chapter1of5:Overview | cactuses | US Mathew | Theyusedmchne similarvam | 三 | ® | Mind Map | UKBrian | UKEmma | 1.5x | Why Bookey is must have App | forBook Lovers | 30min Content | The deeperandclearerinterpretationweprovide,thebetter | grasp of each titleyou have. | TextandAudioformat | Absorbknowledgeeveninfragmentedtime. | Quiz | Checkwhetheryouhavemastered whatyoujustlearned. | 品 | Andmore | Multipleoices&fonts,MindMap,Quotes,IdeaClips... | Free Trial with Bookey",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      28.0,
+      129.7,
+      567.3,
+      307.2
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 21,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 22,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 23,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      536.4
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 24,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      28.0,
+      129.7,
+      567.3,
+      373.2
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 25,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 26,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 27,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      706.5
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 28,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      678.1
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 29,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 30,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      763.2
+     ],
+     "n_prims": 25,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 32,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 33,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      564.8
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 34,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 35,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 36,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 37,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 38,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      536.4
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 39,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 40,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 41,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 42,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      706.5
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 43,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 44,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 45,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 46,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 47,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 48,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      621.4
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 49,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 50,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 51,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      621.4
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 52,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 53,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 54,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 55,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 56,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 57,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 58,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 60,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 61,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      28.0,
+      90.0,
+      567.3,
+      368.0
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 62,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 65,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 68,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 70,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 72,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 73,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 74,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 75,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 76,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 77,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 78,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 79,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 80,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      564.8
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 81,
+   "raster": 11,
+   "structures": [
+    {
+     "bbox": [
+      39.0,
+      33.4,
+      556.3,
+      678.1
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 82,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 83,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 84,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 85,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 86,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 87,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 88,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 89,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 90,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 91,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 92,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 93,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 94,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 95,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 97,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 98,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 99,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 100,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 101,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 102,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 103,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 104,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 105,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 106,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 107,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 108,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 109,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 111,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 112,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 113,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 115,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 116,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 117,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 118,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 119,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 120,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 121,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 122,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 123,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 124,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 125,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 126,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 127,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 128,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 129,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 130,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 131,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 132,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 133,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 134,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 135,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 136,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 137,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 138,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 139,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 141,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 142,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 143,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 144,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 145,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 146,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 147,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 148,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 149,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 150,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 151,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 152,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 153,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 154,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 155,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 156,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 157,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 158,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 159,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 160,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 161,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 162,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 163,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 164,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 165,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 166,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 167,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 168,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 169,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 170,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 171,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 172,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 173,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 174,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 175,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 176,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 177,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 178,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 179,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 180,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 181,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 182,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 183,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 184,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 185,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 186,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 187,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 188,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 189,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 190,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 191,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 192,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 193,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 194,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 195,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 196,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 197,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 198,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 199,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 200,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 201,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 202,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 203,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 204,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 205,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 206,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 207,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 208,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 209,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 210,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 211,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 212,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 213,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 214,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 215,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 216,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 217,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 218,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 219,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 220,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 221,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 222,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 223,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 224,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 225,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 226,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 227,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 228,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 229,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 230,
+   "raster": 11,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

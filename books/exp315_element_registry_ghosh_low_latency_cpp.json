@@ -7,7 +7,7 @@
   "total_pages": 507,
   "fig_pages": 66,
   "structures": 24,
-  "ocr_covered": 4
+  "ocr_covered": 13
  },
  "pages": [
   {
@@ -459,9 +459,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "parameter is outside the scope of this book. | -fauto-inc-dec | -fshrink-wrap | -fbranch-count-reg | -fshrink-wrap-separate | -fcombine-stack-adjustments | -fsplit-wide-types | -fcompare-elim | -fssa-backprop | -fcprop-registers | -fssa-phiopt | -fdce | -ftree-bit-ccp | -fdefer-pop | -ftree-ccp | -fdelayed-branch | -ftree-ch | -fdse | -ftree-coalesce-vars | -fforward-propagate | -ftree-copy-prop | -fguess-branch-probability | -ftree-dce | -fif-conversion | -ftree-dominator-opts | -fif-conversion2 | -ftree-dse",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -479,9 +479,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "-finline-functions-called-once | -ftree-forwprop | -fipa-modref | -ftree-fre | -fipa-profile | -ftree-phiprop | -fipa-pure-const | -ftree-pta | -fipa-reference | -ftree-scev-cprop | -fipa-reference-addressable | -ftree-sink | -fmerge-constants162 | -ftree-slsr | -fmove-loop-invariants | -ftree-sra | -fmove-loop-stores | -ftree-ter | -fomit-frame-pointer | -funit-at-a-time | -freorder-blocks | Table 3.1- GCC optimization flags enabled when -O1 is enabled",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -499,9 +499,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "opportunities due to previous optimization passes. | -falign-functions -falign-jumps | -foptimize-sibling-calls | -falign-labels -falign-loops | -foptimize-strlen | -fcaller-saves | -fpartial-inlining | -fcode-hoisting | -fpeephole2 | -fcrossjumping | -freorder-blocks-algorithm=stc | -fcse-follow-jumps -fcse-skip-blocks | -freorder-blocks-and-partition -freorder- | functions | -fdelete-null-pointer-checks | -frerun-cse-after-loop | -fdevirtualize -fdevirtualize- | -fschedule-insns -fschedule-insns2 | speculatively | -fexpensive-optimizations | -fsched-interblock -fsched-spec | -ffinite-loops | -fstore-merging | -fgcse -fgcse-1m | -fstrict-aliasing | -fhoist-adjacent-loads | -fthread-jumps | -finline-functions | -ftree-builtin-call-dce | -finline-small-functions | -ftree-loop-vectorize",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -529,9 +529,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "-findirect-inlining | -ftree-pre | -fipa-bit-cp-fipa-cp-fipa-icf | -ftree-slp-vectorize | -fipa-ra -fipa-sra -fipa-vrp | -ftree-switch-conversion-ftree-tail-merge | -fisolate-erroneous-paths-dereference | -ftree-vrp | -flra-remat | -fvect-cost-model=very-cheap | Table 3.2- GCC optimization flags enabled in addition to the ones from -O1 when -O2 is enabled /// -funswitch-loops moves loop invariant branches out of the loop to minimize branching. | -fgcse-after-reload | -fsplit-paths | -fipa-cp-clone -floop-interchange | -ftree-loop-distribution | -floop-unroll-and-jam | -ftree-partial-pre | -fpeel-loops | -funswitch-loops | -fpredictive-commoning | -fvect-cost-model=dynamic | -fsplit-loops | -fversion-loops-for-strides | Table 3.3-GCC optimization flags enabled in addition to the ones from -O2 when -O3 is enabled",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

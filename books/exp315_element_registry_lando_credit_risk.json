@@ -7,7 +7,7 @@
   "total_pages": 329,
   "fig_pages": 15,
   "structures": 16,
-  "ocr_covered": 6
+  "ocr_covered": 15
  },
  "pages": [
   {
@@ -488,9 +488,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "WordofWarningontheMarkovAssumption | 99 | 0.05 | Nopreviousmove | Upgraded intoBaal | 0.04 | DowngradedintoBaal | 0.03 | 0.02 | 0.01 | 0 | 0 | 10 | 20 | 30 | 40 | 50 | Months in rating class Baal /// recordedratingclass. | 0.05 | Nopreviousmove | UpgradedintoBaal | 0.04 | DowngradedintoBaal | 0.03 | 0.02 | 0.01 | 0 | 0 | 10 | 20 | 30 | 40 | 50 | Months in rating class Baal",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -709,9 +709,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "liographicalNotes | (a) | 12 | EDF implied | Actual | 10- | Rating | 8 | 6 | 4 | 2 | (b) | 一 | EDF | 3 | (%) | EDF | 0 | 2000 | 2001 | 2002 | 2003 | Time",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -768,9 +768,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "20 | AApaysfloating | AA pays fixed | 15 | 10 | 5 | pread | 0 | AAA | AA | A | BBB | BB | B | CCC | S | -5 | Category | -10 | -15 | -20",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -788,9 +788,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "20 | AA pays floating | AA pays fixed | 15 | 10 | spread | 5 | wap | 200 | 400 | 600 | 800 | 1000 | S | -5 | Yield spread | -10 | -15 | -20",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -916,9 +916,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.20 | Mixedbinomial | 0.18 | Binomial | 0.16 | 0.14 | 0.12 | 0.10 | 0.08 | 0.06 | 0.04 | 0.02 | 0+ | 0123456789101112131415161718192021222324252627282930 | Numberofdefaults",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -951,9 +951,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ogeneousLoanPortfolios | 0.15 | 0.10 | 0.05 | 0 | 0.1 | 0.2 | 0 | 10 | 20 | b | 0.3 | 30 | 40 | Number of defaults | 0.4 | 50 | Thefigureshows thedistrib | in three differ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1007,9 +1007,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0.20 | μ = 0.1 | μ=0.05 | μ=0 | 0.15 | 0.10 | 0.05 | 0 | 0 | 5 | 10 | 1520 | 250 | 5 | 10 | 15 | 20 | 250 | 5 | 10 | 1520 | 25 | Numberofdefaults | Numberofdefaults | Numberofdefaults",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1027,9 +1027,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3.Asset-ValueCorrelationandIntensityCorrelation | 239 | 0.12 | μ =0.1 | μ=0.05 | μ=0 | 0.08 | 0.04 | 10203040506070 | Numberofdefaults | Numberofdefaults | Numberofdefaults",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1098,9 +1098,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "q,(i,j+ 1|i,j, no default) | i+1 | 1-a,(i,j) | (i,j) | q,(i,j) | i+1 | q,(i,j|i,j, no default) | default | t+△t",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

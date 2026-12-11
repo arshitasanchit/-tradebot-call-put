@@ -7,7 +7,7 @@
   "total_pages": 75,
   "fig_pages": 71,
   "structures": 5,
-  "ocr_covered": 6
+  "ocr_covered": 8
  },
  "pages": [
   {
@@ -76,9 +76,9 @@
    "p": 9,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "nl FB--1 Day | 182 | NOV | DEC | FEB | 48.8M | Volume(BA | 36.6M | 24.4M | 12.2M | Figure 4.1 - FB daily chart for winter 2020. Days | thatFBhadasignificantrelativevolume | are | marked. Those days were suitable for day trading | FB.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -88,9 +88,10 @@
    "p": 11,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Gappers Watch List (Pre-Market Movers): 9:00:00 - 9:04:59 6/01/2020 | 口 | × |  Symbol | Price | Vol | Chg | Chg | Flt | Avg | Close | True | Shrt Flt | ($) | Today | Close | (Shr) | (%) | Sector | SPCE | 18.27 | 1.15M | 1.23 | 7.2 | 175M | 1.30 | 55.79 | Other Services (except Public Administration) | GAN | 23.00 | 171,397 | 1.11 | 5.1 | 57.5M | 1.77 |  0.72Professonal. Scientic, and Technical Services  | CRWD | 90.65 | 118.055 | 2.84 | 3.2 | 113M | 4.45 |  3.19Manufacturing | MT | 121,941 | 0.31 | 3.2 | 1.01B | 0.65 | Manufacturng | GPS | 9.16 | 140,952 | 0.26 | 2.9 | 205M | 0.86 |  21.18Retail Trade | WZ | 183.77 | 172,576 | 4.29 | 2.4 | 155M | 10.07 | 6.22ProfessonalScienticandTechnical Servics | LUV | 32.78 | 437,858 | 0.68 | 2.1 | 507M | 2.07 | 4.25 | Transportation and Warehousing | BYND | 131.00 | 166,490 | 2.71 | 2.1 | 57.3M | 10.31 | 11.64Manufactuing | AAL | 10.72 | 1.23M | 0.2",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 204,
   "fig_pages": 22,
   "structures": 8,
-  "ocr_covered": 6
+  "ocr_covered": 22
  },
  "pages": [
   {
@@ -232,9 +232,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "20 | QUANTITATIVE TRADING | Now that you know what a Sharpe ratio is, you may want to | find out what kind of Sharpe ratio your candidate strategies have. | Often, they are not reported by the authors of that strategy, and you | will have to e-mail them in private for this detail. And often, they | will oblige, especially if the authors are finance professors; but if | they refuse, you have no choice but to perform the backtest yourself. | Sometimes, however, you can still make an educated guess based on | the flimsiest of information: | · If a strategy trades only a few times a year, chances are its | Sharpe ratio won't be high. This does not prevent it from being | part of your multistrategy trading business, but it does disqualify | the strategy from being your main profit center. | · If a strategy has deep (e.g., more than 10 percent) or lengthy | (e.g., four or more months) drawdown",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -833,9 +834,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ERR float division by zero",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   }
  ],

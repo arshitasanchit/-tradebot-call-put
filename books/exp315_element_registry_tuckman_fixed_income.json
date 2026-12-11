@@ -1,0 +1,2503 @@
+{
+ "stem": "tuckman_fixed_income",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 559,
+  "fig_pages": 46,
+  "structures": 49,
+  "ocr_covered": 15
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.1,
+      63.5,
+      389.1,
+      271.8
+     ],
+     "n_prims": 33,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      44.6,
+      298.1,
+      388.6,
+      505.6
+     ],
+     "n_prims": 37,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "FIXED | TES | 50 | 100% | 40 | 80% | TotalGlobalOutstanding:$123.1Trillion | 30 | 60% | Outstanding,$Trillions(left) | 20 | 40% | Cumulative%ofGlobalOutstanding(right) | 10 | 20% | 0 | 0% | China | Japan | Italy* | France* | Canada | Spain* | Eurozone | Australia | Ireland* | Germany* | United States | Netherlands* | Luxembourg | United Kingdom | FIGURE0.1 | Global Debt Securities Outstanding,by Residence of Issuer, as of | March2021. /// Sources:BIS;and Author Calculations. | 50 | 15% | $Trillions | 40 | 33% | 30 | 20 | 8% | 41% | 24% | 6% | 51% | 36% | 21% | 10 | 9% | 51% | 39% | 73% | 42% | 49% | 0 | US | Eurozone | China | Japan | United Kingdom | GeneralGovernment | Financial | Nonfinancial | FIGURE 0.2 | Global Debt Securities Outstanding,by Sector, as of March 2021.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.1,
+      62.7,
+      389.1,
+      270.4
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "FIXEDINCOMESECURIIIES | 3.0 | $Trillions | 2.5 | 2.0 | 1.5 | 1.0 | 0.5 | 0.0 | MultipleSectorsNonfinancial | Financial | Sovereigns | ABS&MBS | IndexSingleName | FIGURE0.3 | Credit Default Swaps,Notional Amounts Outstanding, by Sector and",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 21,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      59.5,
+      62.7,
+      371.2,
+      266.9
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Overview | Agency/GSEDebt,1.8 | CommercialPaper,1.1 | MunicipalSecurities,4.0 | Comsumer | Credit,4.3 | Treasury | Securities, | Loans and | Advances,9.0 | 24.3 | Corporate and | ForiegnBonds, | 14.7 | Mortgages, | 17.3 | $Trillions | FIGURE 0.4 Debt Securities and Loans in the United States, Amounts Outstanding,",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 22,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      66.3,
+      62.5,
+      366.8,
+      260.9
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "FIXEDINCOMESECURIIIES | TotalDebtHeldbyPublic:$22.3 | PublicDebtSecurities:$28.5 | Bills, | Government | 4.3 | Accounts,6.2 | Nonmarketable,0.6 | FRNs,0.6 | TIPS,1.6 | Notes, | Bonds, | 12.1 | 3.2 | $Trillions | FIGURE0.5 | US Treasury Obligations,Amounts Outstanding,as of June 2021.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      52.4,
+      64.2,
+      380.8,
+      272.2
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.3,
+      316.9,
+      367.8,
+      518.8
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "14 | General | Government,4.3 | PublicandPrivatePensions,5.2 | OtherFinancial,5.6 | Banks and | Credit Unions, | 18.5 | Households, | Nonfinancial | Business,5.7 | Restof the | Insurance | World,14.0 | ETFs, | Companies,6.5 | Monetary | MMFs, | Authority, | Mutual | 8.1 | Funds, | 10.2 | $Trillions | FIGURE 0.6 Financial Assets of Various Sectors, as of June 2021. ETF: | Exc /// ReserveSystem;andAuthorCalculations. | Munis, 3.2 | Agencies,GSEs,1.8 | OtherFinancial,3.5 | Banks,B/Ds,Holding | Companies,3.5 | Federal | RestoftheWorld,4.9 | Government, | 24.3 | Households, | 17.3 | Nonfinancial | Business, | 18.0 | $Trillions | FIGURE 0.7 | Financial Liabilities of Various Sectors, as of June 2021. B/D: | Broker-Dealer",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      42.2,
+      353.5,
+      388.5,
+      561.0
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "MBS,whichcanbesoldrelativelyeasilyshouldtheneedarise. | $12.5 Trillion | $6.5 Trillion | 100% | 8.7% | 4.9% | 90% | 8.4% | 12.8% | 80% | 10.7% | 70% | 17.1% | 4.8% | 7.7% | 60% | 8.4% | 50% | 8.5% | 36.7% | 40% | 17.4% | 30% | 20% | 10.0% | 13.3% | 10% | 17.1% | 13.6% | 0% | Largest25Banks | All OtherBanks | ■Cash/Reserves/MM | ■C&lLoans | ■RealEstateLoans | ConsumerLoans | OtherLoans | MBS | Tsy/Agency | Misc | FIGURE0.11 | Assets of Commercial Banks, Largest 25 Banks and All Other Banks, | une2021",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      42.6,
+      328.9,
+      388.1,
+      529.6
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "roll over principal repayments from its holdings. From December 2015 to | 8 | Assets($Trillions) | 9 | ５ | 4 | 3 | 2 | 1 | 0 | Jun-06 | Dec-06 | Lo-unr | Dec-07 | Jun-08 | Dec-08 | 60-unr | Dec-09 | Jun-10 | Dec-10 | Jun-11 | Dec-11 | Jun-12 | Dec-12 | Jun-13 | Dec-13 | Jun-14 | Dec-14 | Jun-15 | Dec-15 | Jun-16 | Dec-16 | Jun-17 | Dec-17 | Jun-18 | Dec-18 | Jun-19 | Dec-19 | Jun-20 | Dec-20 | Jun-21 | Misc | ■TreasuriesAgencyMBSRepoWindowOtherLoansSwapLines | FIGURE 0.13Assets of Federal ReserveBanks,byInstrument.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      42.2,
+      62.5,
+      388.5,
+      272.2
+     ],
+     "n_prims": 26,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Overview | 67 | 8.00 | 7.00 | 16% | Trillions) | 6.00 | 11% | 5.00 | 26% | 4.00 | 8% | ies | 10% | iabilitie | 3.00 | 41% | 2.00 | 43% | 1.00 | 37% | 83% | 0.00 | Q42007 | Q42019 | Q22021 | ■BankReservesCurrencyOutsideBanks | 6DuetoUSTsy | ■Repo | Misc | FIGURE 0.14Liabilities ofFederal Reserve Banks,by Instrument. | Source: | Board | tstem",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      46.2,
+      341.7,
+      387.0,
+      549.7
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "9 | Assets (EUR Trillions) | ５ | 3 | 2 | 1 | 0 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | LoanstoBanksSecurities | Other | FIGURE0.15ConsolidatedBalanceSheetof theEurosystem,Assets.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.1,
+      62.7,
+      389.1,
+      265.5
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "44 | FIXEDINCOMESECURITIES | PTF | Dealer | Buy Side | %0 | 5% | 10%15%20%25%30%35%40%45%50% | ElectronicVoice | FIGURE0.19 | Percentages of Trading Volume in the Interdealer Broker Markets for | 2019",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 61,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      42.2,
+      305.9,
+      388.9,
+      517.2
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "lyingbondmarketliquiditydidevaporate,withevenprimaryissuesofboth | 25% | 20% | ETFAUMaSa%ofMktSize | ETFADVasa%ofUnderlyingADV | 15% | 10% | 5% | 0% | Corp, HY | Corp, IG | Corp FRNs,IG | SeniorLoans | FIGURE0.20 | Exchange-TradedFundAUMandADVas aPercentage ofMarket | AUMandADV",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.4,
+      62.7,
+      387.4,
+      267.0
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Prlces. | DiscountFactors,andArbitrage | 86 | 1.00 | 0.98 | 0.96 | Factor | 0.94 | Discount | 0.92 | 0.90 | 0.88 | 0.86 | 0.84 | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Term | FIGURE1.1 | Discount Factors Derived from Selected US Treasury Bonds, as of | May14.2021",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.6,
+      62.7,
+      388.6,
+      267.9
+     ],
+     "n_prims": 219,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "60 | 100 | 2.0 | 95 | 1.8 | 90 | 1.6 | 85 | 1.4 | Difference | 80 | 1.2 | Price | 75 | 1.0 | 70 | 0.8 | Price | 65 | 0.6 | 60 | 0.4 | 55 | 0.2 | 50 | 0.0 | ·C-STRIPS+P-STRIPS-P-STRIPS-C-STRIPS | 45 | -0.2 | 0 | 5 | 10 | 15 | 20 | 25 | 30 | Term | FIGURE1.2 | Prices of US Treasury C-STRIPS and P-STRIPS,as of May 14,2021.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.6,
+      62.7,
+      388.6,
+      263.2
+     ],
+     "n_prims": 90,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "70 | FIXEDINCOMESECURIIIES | 2.5% | -+--SOFR(USD) | -- | SONIA(GBP) | .... TONAR (JPY) | 2.0% | ESTER(EUR) | ·SARON(CHF) | 1.5% | Rate | 1.0% | Swap | 0.5% | 0.0% | -0.5% | -1.0% | 0 | 5 | 10 | 15 | 20 | 25 | 30 | Term | FIGURE 2.2 Term Structures in Different Currencies, as of May 14, 2021.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.6,
+      62.7,
+      388.6,
+      267.3
+     ],
+     "n_prims": 320,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 105,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      43.4,
+      62.7,
+      387.4,
+      268.9
+     ],
+     "n_prims": 241,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.3,
+      62.7,
+      385.5,
+      262.7
+     ],
+     "n_prims": 33,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.1,
+      62.7,
+      389.1,
+      261.1
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      49.5,
+      380.0,
+      381.1,
+      579.1
+     ],
+     "n_prims": 243,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      49.3,
+      344.1,
+      381.3,
+      545.9
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      48.7,
+      365.2,
+      384.5,
+      567.2
+     ],
+     "n_prims": 45,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      47.5,
+      62.7,
+      383.2,
+      272.8
+     ],
+     "n_prims": 166,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 172
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      48.5,
+      62.7,
+      384.6,
+      267.1
+     ],
+     "n_prims": 395,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186
+  },
+  {
+   "p": 187
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191
+  },
+  {
+   "p": 192
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219
+  },
+  {
+   "p": 220
+  },
+  {
+   "p": 221
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230
+  },
+  {
+   "p": 231,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.8,
+      63.1,
+      384.8,
+      289.0
+     ],
+     "n_prims": 35,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 232
+  },
+  {
+   "p": 233
+  },
+  {
+   "p": 234
+  },
+  {
+   "p": 235
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      42.9,
+      320.4,
+      387.8,
+      542.0
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 238
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241
+  },
+  {
+   "p": 242
+  },
+  {
+   "p": 243,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      116.9,
+      64.2,
+      302.9,
+      222.8
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 244
+  },
+  {
+   "p": 245,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      116.9,
+      410.8,
+      302.9,
+      569.4
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 246
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248
+  },
+  {
+   "p": 249,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      47.6,
+      62.7,
+      383.1,
+      274.6
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 250
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254
+  },
+  {
+   "p": 255,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      52.6,
+      62.7,
+      378.1,
+      271.1
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 256,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.1,
+      62.7,
+      389.0,
+      272.0
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      51.0,
+      62.7,
+      382.2,
+      286.3
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 263
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265
+  },
+  {
+   "p": 266,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.1,
+      62.7,
+      389.1,
+      292.1
+     ],
+     "n_prims": 43,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      77.9,
+      82.0,
+      355.3,
+      135.1
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      72.6,
+      92.3,
+      360.6,
+      146.3
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275
+  },
+  {
+   "p": 276
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278
+  },
+  {
+   "p": 279
+  },
+  {
+   "p": 280
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282
+  },
+  {
+   "p": 283
+  },
+  {
+   "p": 284
+  },
+  {
+   "p": 285,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.9,
+      62.5,
+      384.7,
+      266.3
+     ],
+     "n_prims": 29,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  },
+  {
+   "p": 289
+  },
+  {
+   "p": 290
+  },
+  {
+   "p": 291,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      46.7,
+      62.4,
+      384.1,
+      266.2
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 292
+  },
+  {
+   "p": 293
+  },
+  {
+   "p": 294,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      46.4,
+      62.5,
+      386.6,
+      266.8
+     ],
+     "n_prims": 26,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 295
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      51.2,
+      62.7,
+      381.9,
+      273.0
+     ],
+     "n_prims": 134,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 299,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      49.5,
+      63.5,
+      381.2,
+      270.1
+     ],
+     "n_prims": 89,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      47.1,
+      308.2,
+      383.7,
+      518.6
+     ],
+     "n_prims": 176,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 300,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.1,
+      299.0,
+      388.0,
+      509.5
+     ],
+     "n_prims": 133,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 301
+  },
+  {
+   "p": 302
+  },
+  {
+   "p": 303,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      47.6,
+      62.7,
+      383.1,
+      272.7
+     ],
+     "n_prims": 133,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 304
+  },
+  {
+   "p": 305
+  },
+  {
+   "p": 306
+  },
+  {
+   "p": 307
+  },
+  {
+   "p": 308
+  },
+  {
+   "p": 309
+  },
+  {
+   "p": 310
+  },
+  {
+   "p": 311
+  },
+  {
+   "p": 312
+  },
+  {
+   "p": 313
+  },
+  {
+   "p": 314
+  },
+  {
+   "p": 315
+  },
+  {
+   "p": 316
+  },
+  {
+   "p": 317
+  },
+  {
+   "p": 318
+  },
+  {
+   "p": 319
+  },
+  {
+   "p": 320
+  },
+  {
+   "p": 321
+  },
+  {
+   "p": 322
+  },
+  {
+   "p": 323
+  },
+  {
+   "p": 324
+  },
+  {
+   "p": 325
+  },
+  {
+   "p": 326
+  },
+  {
+   "p": 327
+  },
+  {
+   "p": 328
+  },
+  {
+   "p": 329
+  },
+  {
+   "p": 330
+  },
+  {
+   "p": 331
+  },
+  {
+   "p": 332
+  },
+  {
+   "p": 333
+  },
+  {
+   "p": 334
+  },
+  {
+   "p": 335
+  },
+  {
+   "p": 336
+  },
+  {
+   "p": 337
+  },
+  {
+   "p": 338
+  },
+  {
+   "p": 339,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      73.5,
+      263.1,
+      372.8,
+      361.5
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      71.7,
+      392.4,
+      373.3,
+      491.7
+     ],
+     "n_prims": 133,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 340
+  },
+  {
+   "p": 341
+  },
+  {
+   "p": 342
+  },
+  {
+   "p": 343
+  },
+  {
+   "p": 344
+  },
+  {
+   "p": 345
+  },
+  {
+   "p": 346
+  },
+  {
+   "p": 347
+  },
+  {
+   "p": 348
+  },
+  {
+   "p": 349
+  },
+  {
+   "p": 350
+  },
+  {
+   "p": 351
+  },
+  {
+   "p": 352
+  },
+  {
+   "p": 353
+  },
+  {
+   "p": 354
+  },
+  {
+   "p": 355
+  },
+  {
+   "p": 356
+  },
+  {
+   "p": 357
+  },
+  {
+   "p": 358,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      44.1,
+      62.9,
+      389.1,
+      251.4
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 359
+  },
+  {
+   "p": 360
+  },
+  {
+   "p": 361
+  },
+  {
+   "p": 362
+  },
+  {
+   "p": 363
+  },
+  {
+   "p": 364
+  },
+  {
+   "p": 365
+  },
+  {
+   "p": 366
+  },
+  {
+   "p": 367
+  },
+  {
+   "p": 368
+  },
+  {
+   "p": 369
+  },
+  {
+   "p": 370
+  },
+  {
+   "p": 371
+  },
+  {
+   "p": 372
+  },
+  {
+   "p": 373
+  },
+  {
+   "p": 374
+  },
+  {
+   "p": 375
+  },
+  {
+   "p": 376
+  },
+  {
+   "p": 377
+  },
+  {
+   "p": 378
+  },
+  {
+   "p": 379
+  },
+  {
+   "p": 380
+  },
+  {
+   "p": 381
+  },
+  {
+   "p": 382
+  },
+  {
+   "p": 383
+  },
+  {
+   "p": 384
+  },
+  {
+   "p": 385
+  },
+  {
+   "p": 386
+  },
+  {
+   "p": 387
+  },
+  {
+   "p": 388
+  },
+  {
+   "p": 389
+  },
+  {
+   "p": 390
+  },
+  {
+   "p": 391
+  },
+  {
+   "p": 392
+  },
+  {
+   "p": 393
+  },
+  {
+   "p": 394
+  },
+  {
+   "p": 395
+  },
+  {
+   "p": 396
+  },
+  {
+   "p": 397
+  },
+  {
+   "p": 398
+  },
+  {
+   "p": 399
+  },
+  {
+   "p": 400
+  },
+  {
+   "p": 401
+  },
+  {
+   "p": 402
+  },
+  {
+   "p": 403
+  },
+  {
+   "p": 404
+  },
+  {
+   "p": 405
+  },
+  {
+   "p": 406
+  },
+  {
+   "p": 407
+  },
+  {
+   "p": 408
+  },
+  {
+   "p": 409
+  },
+  {
+   "p": 410
+  },
+  {
+   "p": 411
+  },
+  {
+   "p": 412
+  },
+  {
+   "p": 413
+  },
+  {
+   "p": 414
+  },
+  {
+   "p": 415
+  },
+  {
+   "p": 416
+  },
+  {
+   "p": 417
+  },
+  {
+   "p": 418
+  },
+  {
+   "p": 419
+  },
+  {
+   "p": 420
+  },
+  {
+   "p": 421
+  },
+  {
+   "p": 422
+  },
+  {
+   "p": 423
+  },
+  {
+   "p": 424
+  },
+  {
+   "p": 425
+  },
+  {
+   "p": 426
+  },
+  {
+   "p": 427
+  },
+  {
+   "p": 428
+  },
+  {
+   "p": 429
+  },
+  {
+   "p": 430
+  },
+  {
+   "p": 431
+  },
+  {
+   "p": 432,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      46.9,
+      315.4,
+      386.3,
+      520.8
+     ],
+     "n_prims": 715,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 433
+  },
+  {
+   "p": 434
+  },
+  {
+   "p": 435
+  },
+  {
+   "p": 436
+  },
+  {
+   "p": 437
+  },
+  {
+   "p": 438
+  },
+  {
+   "p": 439
+  },
+  {
+   "p": 440
+  },
+  {
+   "p": 441
+  },
+  {
+   "p": 442
+  },
+  {
+   "p": 443
+  },
+  {
+   "p": 444
+  },
+  {
+   "p": 445
+  },
+  {
+   "p": 446
+  },
+  {
+   "p": 447
+  },
+  {
+   "p": 448
+  },
+  {
+   "p": 449
+  },
+  {
+   "p": 450
+  },
+  {
+   "p": 451
+  },
+  {
+   "p": 452,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      46.5,
+      341.4,
+      386.7,
+      546.2
+     ],
+     "n_prims": 1147,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 453
+  },
+  {
+   "p": 454
+  },
+  {
+   "p": 455
+  },
+  {
+   "p": 456
+  },
+  {
+   "p": 457
+  },
+  {
+   "p": 458
+  },
+  {
+   "p": 459
+  },
+  {
+   "p": 460
+  },
+  {
+   "p": 461
+  },
+  {
+   "p": 462
+  },
+  {
+   "p": 463
+  },
+  {
+   "p": 464
+  },
+  {
+   "p": 465
+  },
+  {
+   "p": 466
+  },
+  {
+   "p": 467
+  },
+  {
+   "p": 468
+  },
+  {
+   "p": 469
+  },
+  {
+   "p": 470
+  },
+  {
+   "p": 471
+  },
+  {
+   "p": 472
+  },
+  {
+   "p": 473
+  },
+  {
+   "p": 474
+  },
+  {
+   "p": 475
+  },
+  {
+   "p": 476
+  },
+  {
+   "p": 477
+  },
+  {
+   "p": 478
+  },
+  {
+   "p": 479
+  },
+  {
+   "p": 480
+  },
+  {
+   "p": 481
+  },
+  {
+   "p": 482
+  },
+  {
+   "p": 483
+  },
+  {
+   "p": 484
+  },
+  {
+   "p": 485
+  },
+  {
+   "p": 486
+  },
+  {
+   "p": 487
+  },
+  {
+   "p": 488
+  },
+  {
+   "p": 489
+  },
+  {
+   "p": 490
+  },
+  {
+   "p": 491
+  },
+  {
+   "p": 492
+  },
+  {
+   "p": 493
+  },
+  {
+   "p": 494
+  },
+  {
+   "p": 495
+  },
+  {
+   "p": 496
+  },
+  {
+   "p": 497
+  },
+  {
+   "p": 498
+  },
+  {
+   "p": 499
+  },
+  {
+   "p": 500
+  },
+  {
+   "p": 501
+  },
+  {
+   "p": 502
+  },
+  {
+   "p": 503
+  },
+  {
+   "p": 504
+  },
+  {
+   "p": 505
+  },
+  {
+   "p": 506
+  },
+  {
+   "p": 507
+  },
+  {
+   "p": 508
+  },
+  {
+   "p": 509
+  },
+  {
+   "p": 510
+  },
+  {
+   "p": 511
+  },
+  {
+   "p": 512
+  },
+  {
+   "p": 513
+  },
+  {
+   "p": 514
+  },
+  {
+   "p": 515
+  },
+  {
+   "p": 516
+  },
+  {
+   "p": 517
+  },
+  {
+   "p": 518
+  },
+  {
+   "p": 519
+  },
+  {
+   "p": 520
+  },
+  {
+   "p": 521
+  },
+  {
+   "p": 522
+  },
+  {
+   "p": 523
+  },
+  {
+   "p": 524
+  },
+  {
+   "p": 525
+  },
+  {
+   "p": 526
+  },
+  {
+   "p": 527
+  },
+  {
+   "p": 528
+  },
+  {
+   "p": 529
+  },
+  {
+   "p": 530
+  },
+  {
+   "p": 531
+  },
+  {
+   "p": 532
+  },
+  {
+   "p": 533
+  },
+  {
+   "p": 534
+  },
+  {
+   "p": 535
+  },
+  {
+   "p": 536
+  },
+  {
+   "p": 537
+  },
+  {
+   "p": 538
+  },
+  {
+   "p": 539
+  },
+  {
+   "p": 540
+  },
+  {
+   "p": 541
+  },
+  {
+   "p": 542
+  },
+  {
+   "p": 543
+  },
+  {
+   "p": 544
+  },
+  {
+   "p": 545
+  },
+  {
+   "p": 546
+  },
+  {
+   "p": 547
+  },
+  {
+   "p": 548
+  },
+  {
+   "p": 549
+  },
+  {
+   "p": 550
+  },
+  {
+   "p": 551
+  },
+  {
+   "p": 552
+  },
+  {
+   "p": 553
+  },
+  {
+   "p": 554
+  },
+  {
+   "p": 555
+  },
+  {
+   "p": 556
+  },
+  {
+   "p": 557
+  },
+  {
+   "p": 558
+  },
+  {
+   "p": 559
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

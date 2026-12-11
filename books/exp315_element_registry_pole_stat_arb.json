@@ -7,7 +7,7 @@
   "total_pages": 267,
   "fig_pages": 81,
   "structures": 3,
-  "ocr_covered": 8
+  "ocr_covered": 81
  },
  "pages": [
   {
@@ -223,9 +223,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 2.1Eventreturn | Summa | Criterion | #Events | ReturnCorrelation | daily | 332 | 0.53",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -243,9 +243,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Criterion | #Events | ReturnCorrelation | 30%move | 22 | 0.75 | 25%move26 | 0.73 | 20%move33 | 0.77 | Events in trading | volumeseri",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1037,9 +1037,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE 9.1 Calendar of events | Date | Event | December2001 | Enron | January2002 | Accountingscandals,CEO/CFOmalfeasance | Wall Street research: lies, damned lies, and millionaire analysts | August2002 | Corporate account sign-off | October2002 | Mutualfund retail investor panic | November2002 | SARS | March 2003 | Iraq war | Dividend taxlaw revision | NYSE/Grassocompensationscandal | October2003 | Mutual fund market timing scandal | December 2003 | Statistical arbitrage investor flight | The first few months of 2002 subjected people to an unp",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

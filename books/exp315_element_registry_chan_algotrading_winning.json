@@ -7,7 +7,7 @@
   "total_pages": 225,
   "fig_pages": 55,
   "structures": 14,
-  "ocr_covered": 5
+  "ocr_covered": 48
  },
  "pages": [
   {
@@ -382,9 +382,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "F | 1-p | p | FIGURE3.4 | TwoPossiblePathsofMean",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -561,9 +561,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ny1,u(t)(t + 1) + n2y2,u (t)(t + 1) | +1)== | [nl y1,u(t) +|n2l y2,u(t)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -827,9 +827,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "entry trades as they occur at today's market open. | BOX7.1 | FunctionforRetrievingEarningsCalendarfromearnings.com | s | thecorrespondingstockhasanearningsannouncementaftertheprevious | day's 4:00 p.m.ET (U.S.market closing time)and before today's 9:30 A.m.ET | yyyymmddformat. | function[earnann]=.. | parseEarningsCalendarFromEarningsDotCom(prevDate,.. | todayDate,allsyms)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -847,9 +847,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "continued | ea | pr | BOX 7.1 | to | xd | to | pr | to | pa | pa | sy | ti | sy | ti | as | is | pa | is | sy | 王] | ea | pa",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -867,9 +867,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "symA=regexp(todayEarningsFile, patternSym ，'tokens'）; | BOX 7.1 (Continued | timeA=regexp(todayEarningsFile, patternTodayDateTime, . | `tokens'）; | symsA=[symA{:}]; | timeA=[timeA{:}]; | symsA=symsA(1:length(timeA)); | assert(length(symsA)==length(timeA)); | isBMO=~cellfun(^isempty'， regexp(timeA, ‘BMO')); | patternAM='[]+\\d:\\d\\d[ ]+AM';% e.g.′8:0o AM' | isBMO2=~cellfun(`isempty'，regexp(timeA, patternAM)）; | SymsA=symsA(isBMO | isBMO2) ; | [foo， idxA， idxALL]=intersect(symsA， allsyms）; | earnann(idxALL)=l; | end | We need to call this | nrogram | 1 for each day in the backtest for the PEAD",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -905,9 +905,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "BestAsk | 1tick | S | >2ticks | B | 1tick | S | BestBid | 7.3 | TickingStrategy.The original spread mustbe greater thar",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -931,9 +931,12 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "KEYPOINTS | ·Intraday momentum strategies do not suffer from many of the | disadvantages of interday momentum strategies, but they retain some key | 8 | advantages. | ·“Breakout”\" momentum strategies involve a price exceeding a trading range. | and currencies. | ·Breakout momentum may be caused by the triggering of stop orders. | ·Many kinds of corporate and macroeconomic news induce short-term price | momentum. | ·Index composition changes induce momentum in stocks that are added to | or deleted from the index. | previous close. | bid and ask sizes, an imbalance that is sometimes artificially created by the | high-frequencytradersthemselves. | stopordersthat typicallypopulateroundnumbers near thecurrent market | price.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {

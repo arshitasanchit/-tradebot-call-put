@@ -7,7 +7,7 @@
   "total_pages": 459,
   "fig_pages": 163,
   "structures": 4,
-  "ocr_covered": 7
+  "ocr_covered": 163
  },
  "pages": [
   {
@@ -1802,9 +1802,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Capitat | ?2%of | LOSS | LOSSITT | tobeDougrnt |  (A) | 600,000 (B) | F(C) | Price | F(D) | (B/D) | D) | 3,00,000 | 12,000 | 500 | 480 | 20 | 600 | 3,00,000 | 3.00.000 | 12.000 | 400 | 370 | 30 | 400 | 160.000 /// Capital? | ?(2%of6 | LOSS | LOSSITT | nubno0a001 | (A) | lakh) (B) | F(C) | Price | F(D) | (B/D) | D) | 2,00,000 | 12,000 | 400 | 380 | 20 | 600 | 2,40,000 | 2.00.000 | 12.000 | 200 | 190 | 20 | 009 | 120.000",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1822,9 +1822,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NameofSecurity | Price per Share () | No.ofShares | Amount () | X | 50 | 4,000 | 200,000 | 100 | 0007 | 200.000",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1851,9 +1851,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Total No.ofSharestobe | SharePrice() | No.of SharesBought | Average Buy price () | 600 | 500 | 300 | 528 | 550 | 150",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

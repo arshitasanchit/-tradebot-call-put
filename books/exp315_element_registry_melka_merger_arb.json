@@ -7,7 +7,7 @@
   "total_pages": 312,
   "fig_pages": 34,
   "structures": 9,
-  "ocr_covered": 7
+  "ocr_covered": 34
  },
  "pages": [
   {
@@ -459,9 +459,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "S&P500 | Barclays US Aggregate | HFRI MergerArbitrage | 000.00 | 000.00 | 000.00 | 000.00 | 000.00 | 000.00 | 000.00 | $0.00 | Dec-89 | Dec-90 | 9",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -485,9 +485,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Three-Month Treasury Bill | HFRI Merger Arbitrage Index | 7.00% | 20.00% | 6.00% | 15.00% | 5.00% | 10.00% | 4.00% | 3.00% | 5.00% | 2.00% | 0.00% | 1.00% | -5.00% | 0.00% | -1.00% | 10.00%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -694,9 +694,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "and no Member State | Member State referral request) | referral request) | Phase 1 | Day N | Notification on | Phase II | Form CO | Day P | Day P+90 | Phase II deadline | Day P+120 | Day N+20 | (beginning of proceedings) | 90 working days | Extended Phase II deadlin | Deadline for offering | Start of Phase I1 | Day P+65 | Deadline for offering | (if no remedies offered in | (if clock \"stopped” for | Phase I remedies | Phase II | 20 working days) | (20 working days) | (65 working days) | Phase II remedies | And no “stop the clock\") | (clock can be “stopped\" in Phase II | 20 working days, regardless of v | remedies offered) | Day P+105 | Extended Phase II deadline | NB: Days are counted in “working days\". Official Commission | (by 15 additional working days) | holidays must be taken into account. | (if remedies offered in Phase II and no *stop the | NB: in certain circumstances the Commiss",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -714,9 +714,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Pre-filing consultation | ← | Submission of filing documents and materials | Submission of supplementary documents and materials | (if requested by the Bureau) | 30-day initial review (from date of acceptance by the | Bureau) | No response | Notification offurtherinvestigation | Deemed | Decision | clearance | 90-dayfurtherreview | No response | Notificationoffurtherinvestigatior | Deemed | Decision | clearance | 60-dayfurtherreview | (in certain specified circumstances) | Noresponse | Deemed | Decision | clearance",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -887,9 +887,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PA | NJ | HO | IL | MD | DE | WV | VA | KY | TN | NC | SC | MS | AL | GA | ■DukeEnergy | ProgressEnergy | FL | ure8.2 | Duke Energy and Progress Energy service territories",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -995,9 +995,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Line representing | buyer'smaximum | withoutsynergies | Exchange Ratio | Synergies | -Win Zone | With | Original Win-Win Zone | (Without Synergies) | Additional Win-Win Zone | Created by Synergies | Linerepresenting | Seller'sMinimum | seller'sminimum | WithSynergies | withoutsynergies | P/E Ratio of\"Newco\" /// Buyer's Maximum | No Synergies | New Maximum | for Buyer | Negotiationwindow | NewMinimum | for Seller | Seller'sMinimum | No Synergies | DCF Value | DCF Value | (No Synergy) | (With Synergy) | DCFValueof\"Newco\"",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

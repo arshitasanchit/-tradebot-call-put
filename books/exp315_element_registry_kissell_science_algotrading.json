@@ -7,7 +7,7 @@
   "total_pages": 492,
   "fig_pages": 83,
   "structures": 100,
-  "ocr_covered": 5
+  "ocr_covered": 13
  },
  "pages": [
   {
@@ -214,9 +214,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "AlgorithmicUsage | 100% | 2 | 3 | 3 | 5 | 5 | 6 | 5 | 15 | 17 | 17 | 15 | 80% | 16 | 14 | 18 | 18 | 15 | 16 | 15 | 14 | 15 | 19 | 60% | 15 | 27 | 22 | 33 | 35 | 37 | 37 | 29 | 36 | 29 | 40% | 27 | 24 | 54 | 18 | 11 | 11 | 10 | 20% | 43 | 34 | 29 | 21 | 20 | 22 | 25 | 18 | 25 | 0% | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | VWAP/TWAP | Arrival/ISmLiquidityVolume | Portfolio■Other | Figure 1.12 Algorithmic Usage (values in the graph may not add to 100 due to rounding).",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -255,9 +255,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table1.1TradingFloorFunction | Desk | Primary Research | Sales | Cash | Equity | InstitutionalSalesTeam | Program | Quant | ProgramSalesTraders | Electronic | TCA | AlgoSalesTeam",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -281,9 +281,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EfficientTradingFrontier | Almgren&Chriss(1997) | MarketImpact | A=HighCost&LowRisk | D=“lrrational\" | B=MediumCost&MediumRisk | C=LowCost&HighRisk | Timing Risk",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -355,9 +356,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table2.1ABriefHistoryofMarketMicrostructureResearchandTCA | Era | GeneralInterest | 1970-1990 | Spreads,Quotes,PriceEvolution,RiskPremium | 1990-2000 | Transaction Costs,Slippage,Cost Measurement,Friction | 2000-2010 | Algorithms,Pre-Trade,BlackBoxModels,Optimal Trading | Strategies | 2010- | MarketFragmentation,HighFrequency,Multi-Assets, | andPortfolioConstruction",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -375,9 +376,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 2.2Spread CostAnalysis | Category | Payment | Study | Order Processing | Order processing fee | Tinic (1972) | Service provided | Demetz (1968) | Inventory Cost | Risk-reward for | Garmen (1976) | holding inventory | Stoll (1978) | Ho and Stoll (1981) | MadhavanandSofianos(1998) | AmidhudandMendelson(1980) | Treynor (1971) | Copeland and Galai (1983) | Gosten and Harris (1988) | Huang and Stoll (1997) | Easley and O'Hara (1982,1987) | Kyle (1985) | Adverse | Payment for | Selection | transacting with | informed investors | Payment for | transacting with | investorwithprivate | information | Some of the more important research papers for various transaction cost",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -395,9 +397,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table2.3CostMeasurementAnalysis | Study | Type | Observation | Perold (1988) | Value Line Fund | 17.5% Annual | Wagner and Edwards (1993) | Total Order Cost | Liquidity Demanders | 5.78% | Neutral Investors | 2.19% | Liquidity Suppliers | 1.31% | Beebower and Priest (1980) | Trades | Buys | -0.12% | Sells | 0.15% | Loeb (1983) | Blocks | Small Sizes | 1.117.3% | Large Sizes | 2.1-25.4% | Holthausen, Leftwich and | Trades | Mayer (1999) | Buys | 0.33% | Sells | 0.40% | Chan and Lakonishok (1993) | Trades | Buys | 0.34% | Sells | -0.04% | Chan and Lakonishok (1995) | Orders | Buys | 0.98% | Sells | 0.35% | Chan and Lakonishok (1997) | Orders | NYSE | 1.01-2.30% | NASDAQ | 0.77-2.45% | Keim and Madhavan (1995) | Block Orders | 3-5% | Keim and Madhavan (1997) | Institutional Orders | 0.20-2.57% | Plexus Group (2000) | Market Impact | 0.33% | Delay | 0.53% | Opportunity Cost | 0.16% | Kraus a",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -425,9 +427,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table2.4CostEstimation | Study | Structure | Factors | Chan and Lakonishok (1997) | Linear | Size,Volatility,Trade Time,Log(Price) | Keim and Madhavan (1997) | Log-Linear | Size,Mkt Cap,Style,Price | Barra (1997) | Non-Linear | Size,Volume,TradingIntensity,Elasticity,etc. | Bertsimasand Lo (1998) | Linear | Size,MarketConditions,PrivateInformation | AlmgrenandChriss(2000) | Non-Linear | Size,Volume，SequenceofTrade | Breen,Hoodrisk,and Korajczyk(2002) | Linear | 14Factors-Size,Volatility,Volume，etc. | Kisselland Glantz(2003) | Non-Linear | Size,Volatility,MktConditions,Seq.ofTrades | Lillo,Farmer,and Mantegna (2004) | Non-Linear | OrderSize,MktCap /// Table2.5TradeCostOptimization | Study | Optimization Technique | Bertsimasand Lo(1998) | PriceImpactandPrivateInformation | Almgrenand Chriss(2000) | RiskAversion,ValueatRisk | Kissell and Glantz(2003) | RiskAversion,ValueatRisk,Price | Impr",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -457,9 +460,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 2.6 TradingVenue Pricing Rules | Priority Trading | Pricing Rules | Rules | Maker- | Taker- | Per | Price- | Price- | Parent | Name | Short | Taker | Maker | Share | Time | Size | NYSE EuroNext | NewYorkStockExchange | NYSE | AmericanStockExchange | AMEX | Archipelago | ARCA | NASDAQ OMX | NASDAQ | NASDAQ | NASDAQ/Philly | PSX | NASDAQ/Boston | BX | Bats | Bats X | BZX | Bats Y | BYX | DirectEdge | Direct Edge A | EDGA | Direct Edge X | EDGX | Regionals | National StockExchange | NSX | Chicago Board Options | CBSX | Exchange | Chicago Exchange | XHD | Finra | Finra TRF | TRF | Source: NYSE, as of 1Q-2012.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

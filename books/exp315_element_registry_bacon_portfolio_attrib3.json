@@ -7,7 +7,7 @@
   "total_pages": 1413,
   "fig_pages": 677,
   "structures": 649,
-  "ocr_covered": 8
+  "ocr_covered": 126
  },
  "pages": [
   {
@@ -213,9 +213,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 2.5 Credit rating | S&P | Moody's | Fitch | Investment grade | AAA | Aaa | AAA | Highest quality | AA | Aa | AA | High quality | A | A | A | Upper quality | BBB | Baa | BBB | Medium upper quality | Non-investment grade | BB | Ba | BB | Low quality | B | B1 | B | Speculative | B- | B3 | B- | Highly speculative | High yield or in default | CCC | Caa | CCC | High risk",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -233,9 +233,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "S&P | Moody's | Fitch | CC | Ca | CC | Extremely speculative | C | C | C | D | DDD | In default | Developed market bonds are issued by governments and | corporates of developed markets; emerging market bonds | are issued by governments or corporates of developing | markets. The emerging market debt market totalled $2.5 | trillion in 2018,5 2.4% of the total global bond markets. | Over 50 countries are classified as emerging markets; | many have liquid markets for bonds denominated in US | dollars or other developed market currencies. Around 30 | emerging markets also have local currency bond markets. | Emerging markets typically offer higher yields to compen- | sate investors for higher risk. | Conventional bond coupon and redemption payments are | fixed, and inflation erodes the real value of these pay- | ments. Inflation risk can be reduced by investing in infla- | tion-linked bonds wh",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -290,9 +290,9 @@
    "p": 36,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Option price | Option value | Intrinsic value | Exercise price | Underlying price | Figure 2.2 Option time value and intrinsic value | The time value reflects the possibility that the option may | be “in the money\" before expiry and is a function of time | and volatility. Time value peaks around the exercise price; | for a low underlying price well below the exercise price | there is no intrinsic value and little time value. If the op- | tion is deeply in the money, it is virtually certain to be ex- | ercised and time value will also be low. | Option price sensitivity (the Greeks) | Options can be valued using the Black-Scholes model, | which requires:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -310,9 +310,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1. The price of the underlying asset | 2. The strike or exercise price of the option | 3. Time to expiry | 4. The variability (or volatility) of the underlying asset | 5. The cost of carry | The price sensitivities of options are measured by the | \"Greeks\": delta, gamma, theta, vega and rho: | · Delta (△ or 8) is the change in value of an option for a | small change in underlying asset price. | · Gamma (T or y) measures the change in delta for a | small change in underlying asset price. | · Theta (0) is the change in value of an option as time | elapses, all other factors remaining constant. | Vega (sometimes called kappa (k)) is the change in | value of an option for a given change in volatility. | Unlike the other Greeks, vega is not a Greek letter. | · Rho (p) is the change in value of an option for a given | change in interest rates. | The impact of the change in price of an option f",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -336,18 +336,18 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 2.6 Impact of positive change in Greek sensitivity | Option | Delta | Gamma | Vega | Rho | Theta | type | Long | Positive | Positive | Positive | Positive | Positive | call | Long | Negative | Positive | Positive | Negative | Positive | put | Short | Negative | Negative | Negative | Negative | Negative | call | Short | Positive | Negative | Negative | Positive | Negative | put",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 41,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Option price | Strike price | Underlying price | Figure2.3 Option convexity | Convertiblebonds | A convertible bond is a type of bond that can be converted | into stock of the issuing company. In effect a convertible is | a bond with an embedded long call option and from the | perspective of performance measurement and attribution | analysis it is appropriate to separate the two types of ex- | posure if consistent with the investment decision process. | Buyers of convertible bonds might be seeking to arbitrage | by selling the underlying security and to take advantage of | pricing anomalies or in a similar way might be seeking to | synthetically create the underlying security by buying the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -363,9 +363,10 @@
    "p": 45,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Strategic asset allocation | Strategic asset allocation is the process in which asset | owners periodically determine the asset allocation of vari- | ous asset classes. These allocations will be based on liabili- | ties, time horizons, risk tolerance, liquidity requirements | and investment objectives. Strategies that include differ- | ent asset classes might be described as balanced.19 | Risk, return and liquidity characteristics are crudely illus- | trated in Figure 2.4. | Infrastructure | Private | equity | Private | debt | Real | Hedge | estate | funds | Public | Return | equities | Non-gov | bonds | Government | bonds | Cash | Risk or liquidity | Figure 2.4 Asset classes (risk, return and liquidity)",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -383,9 +384,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Tactical asset allocation | Tactical asset allocation is the process by which asset man- |    o  e a  n   | from the strategic asset allocation (policy- or liability- | driven benchmark) for periods of time to take advantage | of valuation anomalies across the different asset classes, | within limits defined by the asset owner. | NOTES | 1 PwC, “Asset and Wealth Management Revolution\" | (2020). | 2 Cornelius, International Investments in Private Equity | (2011). | 3 International Monetary Fund (IMF) definition. | 4 Source: World Federation of Exchanges. | 5 Source:Bank ofInternational Settlements (BIS). | 6 Source: Barclays Capital Research. | 7 Source: International Capital Markets Association. | 8 Source: McKinsey Global Private Markets Review 2022. | 9 Source: MSCI Real Estate Market Size Report 2019/2020. | 10 Source: McKinsey Global Private Markets Review 2022. | 11 Fraser-Sampson, ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -403,9 +404,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "12 Multiples such as TVPI, DPI, PICC and RVPI; see | Equations 7.3-7.6. | 13 Source: McKinsey Global Private Markets Review 2022. | 14 Source: McKinsey Global Private Markets Review 2022. | 15 Source: McKinsey Global Private Markets Review 2022. | 16 Source: Prequin Global Infrastructure Report (2022). | 17 Ineichen, Asymmetric Returns (2003). | 18 Source: Barclayhedge. | or more (not counting cash) asset classes. | Previouschapter | Nextchapter | 1 Introduction3 The Mathematics of Portfolio Return>",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -423,9 +424,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "O'REILLY | 3 | The | Mathematics of | Portfolio Return",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -449,9 +450,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "crease in the value of those assets over a specific time pe- | riod; in other words, the change in “wealth\". | This change in wealth can be expressed either as a | \"wealth ratio\" or a “rate of return\". | The wealth ratio describes the ratio of the end value of the | portfolio relative to the start value, mathematically: | VE | (3.1) | Vs | where: | the end value of the portfolio | Vs | the start value of the portfolio | A wealth ratio greater than 1.0 indicates an increase in | value; a wealth ratio less than 1.0 a decrease in value. | Starting with a simple example, take a portfolio valued at | f100 million initially and valued at f112 million at the end | of the period. The wealth ratio is calculated in Exhibit 3.1.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -472,9 +473,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "should remain in the market value until either it is recov- | ered or written off thus capturing return in the appropri- | ate period. | The rate of return, denoted r, describes the gain (or loss) | in value of the portfolio relative to the starting value, | mathematically: | VE-V | (3.2) | Vs | Rewriting Equation 3.2: | Vs | VE | (3.3) | Vs | Vs | Using the previous example, the rate of return is calcu- | lated in Exhibit 3.2. | Exhibit 3.2Rate of return | 112 | -1 =12% | 100 | Equation 3.3 can be conveniently rewritten as:",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -498,9 +501,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.3 Chain linking | Market value | Return | (fm) | (%) | Start value | Vs | 100 | End of | V1 | 112 | 12.0 | period 1 | End of | 95 | -15.18 | period 2 | End of | 99 | 4.21 | period 3 | End of | 107 | 8.08 | period 4 | End value | 115 | 7.48 | 112 | 95 | 99 | 107 | 115 | × | × | × | × | = 1.15 | 100 | 112 | 95 | 99 | 107",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -518,9 +521,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Market value | Return | (fm) | (%) | 1.12×0.8482× 1.0421 × 1.0808 × 1.0748 =1.15 | Therefore r = 15.0% | CONTINUOUSLY COMPOUNDED (OR | LOGARITHMIC)RETURNS | Simple or discrete returns are not symmetrical; positive | simple returns are simply not equivalent in absolute im- | pact to negative simple returns of the same absolute size. | For example, if a positive return of 10% is followed by a | negative return of 1o% the combined return over both pe- | riods is (1.1 x 0.9) -1 = -1.0%, not 0.0%. In other | Words, and somewhat counterintuitively, if a portfolio in- | return, it does not return to its starting value. This is be- | cause the second “equivalent\" return starts from a higher | absolute base and therefore does not result in the same | absolute change.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -541,9 +544,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "pounded return or, in effect, the “force of return\": | (3.8). | 1+ r =lim | n→0o | n | where e is the base of the natural logarithm, a constant ap- | proximately equal to 2.718.± Extending Equation 3.8: | VE | (3.9) | 1 +r=e\" | Vs | Therefore, the end value can be expressed as an exponen- | tial function of return and the start value of the portfolio. | The exponential function has several desirable mathemat- | ical properties that make it a logical choice for quants.5 | Ve = Vs xe' | (3.10) | and | r =ln(1 + r) | (3.11) | The continuously compounded return required to achieve | an effective return of 12% is therefore the natural loga- | rithm of the wealth ratio: ln(1.12) = 11.333%. | Nominal rates at different compounding frequencies that | give the same effective rate of 12.0% are shown in Table | 3.1.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -564,9 +567,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.1 Compounding frequencies | Compounding frequency | Nominal rate (%) | Annual | 12.000 | Semi-annual | 11.660 | Quarterly | 11.495 | Monthly | 11.387 | Weekly | 11.345 | Daily | 11.335 | Continuously compounded | 11.333 | Simple or discrete returns have the advantage of: | 1. Being simple to calculate | 2. Allowing aggregation across the portfolio | 3. Being widely understood and used by both asset own- | ers and asset managers",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -593,9 +596,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CAUTION | If you trawl through published financial literature on | the internal rate of return it will undoubtedly reference | the ex-ante IRR. | There are many criticisms of IRR as a method, including: | 1. It is difficult to calculate, requiring an iterative | approach | 2. Its multiple potential solutions | 3. Its constant rate of return assumption | 4. Its assumption that future cash flows will be reinvested | in the continuing rate of return | 5. The opportunity for the return calculation to be | manipulated | Today, spreadsheets offer easy solutions to IRR calcula- | tions. However, historically solutions were more difficult | to obtain; there were no direct solutions and time-con- | suming iterative methods had to be employed. | Controversy surrounds the authorship of early iterative | methods, in particular the Newton1-Raphson method, | which perhaps should be attributed to Thoma",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -622,9 +626,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.4 Simple IRR | Market start value | $74.2m | Market end value | $104.4m | External cash flow | $37.1m | 104.4 = 74.2 × (1 + r) + 37.1 × (1 + r)0.5 | We can see that r = -7.41% satisfies the above | equation. | 74.2 × (0.9259) + 37.1 × (0.9259)0.5 = 104.4 | Ex-post internal rate of return | Assuming that all cash flows are received midway through | the period of analysis is a fairly crude estimate. The mid- | point assumption can be modified for all cash flows to ad- | just for the fraction of the period of measurement that the | cash flow is available for investment as follows:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -642,9 +646,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "=T | (3.14) | Ve = Vs×(1 + r)+ | m(μ+ 1)x' | t=1 | where: | Ct | the external cash flow on day t | Wt | weighting ratio to be applied on day t | Obviously, there will be no external cash flow for most | days: | TD -D | (3.15) | W= | TD | where: | TD | total number of days within the period of | measurement | Dt | number of days since the beginning of the | period, including weekends and public | holidays | In addition to the information in Exhibit 3.4 to calculate | the ex-post internal rate of return shown in Exhibit 3.5, we",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -665,9 +669,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.5 Ex-post IRR | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Assuming the cash flow is at the end of day 14: | 17 | 104.4 = 74.2 × (1 + r) + 37.1 × (1 + r)3i | We can see that r = -7.27% satisfies the above | equation. | 17 | 74.2× (0.9273)+ 37.1 × (0.9273)3 = 104.4",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -688,9 +692,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.6 Simple IRR - using quadratic formula | Market start value | $74.2m | Market end value | $104.4m | External cash flow | $37.1m | 74.2 × (1 + r) + 37.1 × (1 + r)0.5 - 104.4 = 0 | -37.1 + 179.895 | =0.96223 | 2 × 74.2 | 148.4 | Therefore r = -7.41%, the same as in Exhibit 3.4. | Simple Dietz | Even in its simple form the internal rate of return is not a | particularly practical calculation, especially over longer | periods with multiple cash flows. Peter Dietz15 s | suggested | as an alternative the following simple adaptation of | Equation 3.2 to adjust for external cash flow:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -708,9 +712,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "VE-Vs-C | (3.17) | Vs+C/2 | This is now known as the simple (or original) Dietz | method. | The numerator of Equation 3.17 represents the investment | gain (or loss) in the portfolio. In the denominator, replac- | ing the initial market value we now use the average capi- | tal invested represented by the initial market value plus | half the external cash flow. An assumption has been made | that the external cash flow is invested midway through | the period of analysis and has been weighted accordingly. | CAUTION | The average capital invested is absolutely not the aver- | age of the start and end values which would factor in | an element of portfolio return into the denominator. | To calculate a simple Dietz return, like the simple IRR, | only the start market value, end market value and total | external cash flow are required, as shown in Exhibit 3.7.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -728,9 +733,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.7 Simple Dietz | Using the existing example data: | Market start value | $74.2m | Market end value | $104.4m | External cash flow | $37.1m | The simple Dietz rate of return is: | 104.4 -74.2-37.1 | -6.9 | = -7.44% | 74.2 + 37.1/2 | 92.75 | Dietz originally described his method as assuming that | one half of the net contributions are made at the begin- | ning of the time interval and one half at the end of the | time interval: | VE - C/2 | (3.18) | /+s | This simplifies to the more common description:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -748,9 +753,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "/- | Vs+C/2 | VE-Vs-C | (3.19) | /+A | /5+$A | Vs+ C/2 | The Dietz method is easier to calculate and easier to visu- | alise than the IRR method, and it can also be disaggre- | gated, that is to say, the total return is the sum of the indi- | vidual parts. | ICAA method | The Investment Counsel Association of America (ICAA) | proposed a straightforward extension of the simple Dietz | method16 as follows: | V' - Vs - C' + I | (3.20) | C' | Vs + | 2 | where: | total portfolio income | external cash flow including any | reinvested income",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -768,9 +773,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "market end value including any reinvested | income | The standard example is extended to the ICAA method in | Exhibit 3.8. | Exhibit 3.8ICAA method | Market start value | $74.2m | Market end value | $104.2m | External cash flow | $37.1m | Total income | $0.4m | Income reinvested | $0.2m | 104.2 -74.2 -(37.1 + 0.2) + 0.4 | -6.9 | = -7.43% | 74.2 + (37.1+0.2)/2 | 92.85",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -791,9 +796,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.9 Income unavailable | Market start value | $74.2m | Market end value | $104.0m | External cash flow | $37.1m | Total income | $0.4m | 104.0 -74.2-37.1 + 0.4 | -6.9 | = -7.46% | 74.2 + (37.1-0.4)/2 | 92.55 | In Equation 3.21 any income received by the portfolio is | assumed to be unavailable for investment by the asset | manager and transferred to a separate income account for | later payment or alternatively paid directly to the client. | Obviously, income paid or transferred is no longer in- | cluded in the final value, Ve, of the portfolio. In effect, in | this methodology income is treated as negative cash flow. | Since income is normally always positive, this method has | the effect of reducing the average capital employed, de-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -811,9 +816,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "creasing the size of the denominator, and thus leveraging | (or gearing) the final rate of return. | Consequently, this method should only be used if portfolio | income is genuinely unavailable to the asset manager for | further investment. Typically, this method is used to calcu- | late the return of an asset category (sector or component) | within a portfolio. | Modified Dietz | Assuming that all cash flows are received midway through | the period of analysis is a fairly crude estimate. The sim- | ple Dietz method can be further modified by day-weight- | ing each cash flow by the following formula to establish a | more accurate average capital employed. | Ve -Vs-C | (3.22) | Vs+∑C,xW, | where: | total external cash flow within period | Ct | 冏二 | external cash flow on day t",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -831,9 +837,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Wt= | weighting ratio to be applied to external | cash flow on day t | TD -D | W=- |  (Equation 3.15, from | TD | earlier) | where: | TD | total number of days within the period of | measurement | Dt | number of days since the beginning of the | period, including weekends and public | holidays | In determining Dt the performance analyst must establish | if the cash flow is received at the beginning or end of the | day. If the cash flow is received at the start of the day, then | it is reasonable to assume that the portfolio manager is | aware of the cash flow and is able to respond to it; there- | fore it is reasonable to include this day in the weighting | calculation. On the other hand, if the cash flow is received | at the end of the day the portfolio manager is unable to",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -857,9 +863,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.10ModifiedDietz | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Assuming the cash flow is at the end of day 14: | 104.4 -74.2 -37.1 | -6.9 | =-7.30% | (31 - 14) | 94.55 | 74.2 + | × 37.1 | 31 | Assuming the cash flow is at the beginning of day 14 | with 18 full days in the month left: | 104.4 - 74.2 - 37.1 | -6.9 | =-7.21% | (31 -13) | 95.74 | 74.2 + | x 37.1 | 31 | TIME-WEIGHTED RETURNS (TWR)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -886,9 +892,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "10 | The continuously compounded returns have in effect | been time-weighted. | Using our standard example data, we now need to know | the value of the portfolio immediately after the cash flow | as shown in Exhibits 3.11, 3.12 and 3.13. | The difference in return between Exhibits 3.11, 3.12 and | 3.13 are quite shocking: the timing assumption of start, | end or midday cash flow appears to have made a return | difference of close to 0.5%.The reason for this difference | is quite simple to explain - it depends entirely on the size | of the denominator in each period. Obviously, the loss in | the portfolio is the same for all exhibits; the return differ- | ence results entirely from the allocation of this loss into | each return period, subsequently divided by a denomina. | tor. The end of day assumption in Exhibit 3.11 results in | more of the loss being allocated to the first sub-period.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -906,9 +912,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.11 True time-weighted (end of day cash flow) | End of day cash flow assumption: | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Market value end of | 14 January | $103.1m | 103.1 - 37.1 | 104.4 | × | -1 =0.8895x1.0126-1 =-9.93% | 74.2 | 103.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -926,9 +932,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.12 True time-weighted (start of day cash flow) | Start of day cash flow assumption: | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Market value start of | 14 January | $67.0m | 67.0 | 104.4 | × | -1=0.9030× 1.0029-1 =-9.44% | 74.2 | 67.0 + 37.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -946,9 +952,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.13 Time-weighted (midday cash flow) | Midday cash flow assumption: | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Market value start | 14 January | $67.0m | of | Market value end of | 14 January | $103.1m | 37.1 | 103.1 - | 67.0 | 2 | 104.4 | -1 =0.9030× 0.9883 ×1.0126-1 =-9.63% | 74.2 | 37.1 | 103.1 | 67.0 + | 2 | Unit price method | The “unit price\" or “unitised\" method is a useful variant of | the true time-weighted methodology. Rather than use the | ratio of market values between cash flows, a standardised",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -972,9 +978,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.14 Unit price method | w$ | Market value of portfolio at start | (31/12) | 74.2 | of period | Market value of portfolio at end | (31/01) | 104.4 | of period | Cash flow at end of day 14 | (14/01) | 37.1 | Market value of portfolio | 66.0 | immediately prior to cash flow | (14/01) | Emerging market index return | -7.92% | in January | Index return 31/12 to 14/01 | -10.68% | Index return 14/01 to 31/01 | +3.09% | Valuation | Unit | Units | Total | price | allocated | units",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -992,9 +998,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Start | 74.2 | 1.0000 | 74.20 | 74.2 | value | Valuation | 66.0 | 0.8895 | 74.2 | 14/01 | Cash | 37.1 | 0.8895 | 41.71 | 115.9 | flow | 14/01 | End | 104.4 | 0.9007 | 115.9 | value | 90.07 | -1=-9.93% | 100.00 | Typically, the performance of mutual funds is calculated | using net asset value prices for external presentation and | with a true time-weighted methodology for internal analy- | sis. It can be a challenge to reconcile both sets of returns; | the performance analyst must ensure that the internal val- | uations are aligned with valuations produced by the unit | pricing administrator including the timing of external | cash flows. Unless there are no external cash flows it will",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1015,9 +1021,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.15Pooled fund return with distributions | Cumulative | Adjustment | Adjusted | Unit | Distribution | adjustment | factor | unit | price | factor | Date | price | Di | D; | NAV; | =n | Di | NAV | NAVx1i(1+) | 口 | NAV: | 30/06/2010 | 100.00 | 31/03/2011 | 3.98 | 120.73 | 1.033 | 1.033 | 124.71 | 31/03/2012 | 4.34 | 117.27 | 1.037 | 1.071 | 125.62 | 31/03/2013 | 4.55 | 130.07 | 1.035 | 1.109 | 144.20 | 31/03/2014 | 4.69 | 134.13 | 1.035 | 1.147 | 153.91 | 31/03/2015 | 4.94 | 137.18 | 1.036 | 1.189 | 163.07 | 31/03/2016 | 5.04 | 126.00 | 1.040 | 1.236 | 155.77 | 31/03/2017 | 5.49 | 148.35 | 1.037 | 1.282 | 190.19",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1035,9 +1041,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "31/03/2018 | 5.92 | 144.29 | 1.041 | 1.335 | 192.58 | 31/03/2019 | 6.68 | 148.35 | 1.045 | 1.395 | 206.91 | 31/03/2020 | 4.75 | 115.83 | 1.041 | 1.452 | 168.18 | 31/03/2021 | 4.22 | 136.15 | 1.031 | 1.497 | 203.81 | 31/07/2021 | 142.25 | Cumulative return 30/06/2010 to 31/07/2021: | 142.25×1.497 | 212.95 | 1： | -1 =112.95% | 100 | 100 | Three-year annualised return 31/03/2018 to 31/03/2021: | 136.15 × 1.497)(1/3) | 203.81)(1/3) | -1 = 1.91% | 144.29 × 1.335 | 192.58 | Five-year annualised return 31/03/2013 to 31/03/2018",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1061,9 +1067,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit3.16TWRsversusMWRs | Start period 1 Market value | 100 | End period 1 Market value | 200 | Cash flow | 1,000 | Start period 2 Market value | 1,200 | End period 2 Market value | 700 | Time-weighted return: | 1,200 -1,000 | 700 | - 1 = 16.67% | × | 100 | 1,200 | Money-weighted return: | 700 -100 -1,000 | -66.7% | 1,000 | 100+ | 2 | The time-weighted rate of return adjusts for cash flow and | weights each time period equally, measuring the return",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1090,9 +1096,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.17 Valuation error | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | Externalcashflow | 14 January | $37.1m | Erroneous market | 14 January | $101.1m | value | 101.1 - 37.1 | 104.4 | -1 = 0.8625 × 1.0326 - 1 = -10.93% | × | 74.2 | 101.1 | A significant and permanent difference from the | accurate time-weighted return of -9.93% calculated in | Exhibit 3.11. | Not unreasonably, institutional clients such as large pen- | sion funds paying significant fees might expect that the as- | set manager has sufficient quality information on a daily | managers will also have mutual or other pooled funds in | their stable which in most cases will already require daily | valuations (not just at the date of each external cash flow).",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1116,9 +1122,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit3.18Indexsubstitution | Given an assigned benchmark performance of | -10.68% up to the point of cash flow and using the | data from Exhibit 3.11, the estimated valuation at the | date of the cash flow is: | 74.2 ×(1 -10.68%) =66.28 | Therefore, the approximate time-weighted return is: | 66.28 | 104.4 | -1 =0.8932×1.0099-1 =-9.79% | 74.2 | 66.28 + 37.1 | In Exhibit 3.18 the index is a good estimate of the portfolio | value and therefore the resultant return is a good estimate | of the true time-weighted rate of return. However, if the | index is a poor estimate of the portfolio value (see Exhibit | 3.19), then the resultant return may be inaccurate, al- | though in this case may be a better estimate of underlying | return than, say, the modified Dietz or IRR.",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1136,9 +1143,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.19 Index substitution (poor estimate) | Using an index return of -7.90% to estimate the | portfolio value at the point of cash flow: | 74.2×(1 -7.9%)=68.34 | Therefore, the approximate time-weighted return is: | 68.34 | 104.4 | -1=0.9210×0.9901-1 =-8.81% | 74.2 | 68.34 + 37.1 | Regression method (or β method) | The regression method is an extension of the index substi- | tution method. A theoretically more accurate estimation of | portfolio value can be calculated adjusting for the system- | atic risk (as represented by the portfolio's beta) shown in | Exhibit 3.20.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1156,9 +1164,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.20 Regression method | Assuming a portfolio beta of 1.05 in comparison with | the benchmark, the revised estimated valuation at the | time of cash flow is: | 74.2× (1 -10.68% × 1.05) = 65.88 | Therefore, the approximate time-weighted return is: | 65.88 | 104.4 | + | -1 =0.8879× 1.3789 -1 = -9.99% | 74.2 | 65.88 + 37.1 | The index substitution method is only as good as the resul- | tant estimate of portfolio value; making further assump- | tions about portfolio beta need not improve accuracy. | Analyst's test | A more accurate approximation was proposed by a work- | ing group of the UK's Society of Investment Analysts.18 | They demonstrated that the ratio of the money-weighted | return of the portfolio against the money-weighted return | of the notional fund (portfolio market values and cash | flows invested in the benchmark) approximates to the ra-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1176,9 +1184,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "tio of the time-weighted return of the portfolio with the | time-weighted return of the notional fund, | mathematically: | (1+MWA) | VA -(Cr - Cw) | (1 + TWA) (3.28) | (1+MWN) | Vn -(Cr - Cw) | (1 + TWN) | where: | MWA | 二 | money-weighted return of actual | portfolio | MWN | money-weighted return of notional fund | VA | value of portfolio at end of period | VN | value of notional fund at end of period | CT | total external cash flow in period | Cw | 二 | weighted external cash flow in period | TWA | time-weighted return of actual portfolio | TWN | time-weighted return of notional fund",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1199,9 +1207,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.21 Analyst's test | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Index return in January | -7.92% | Index return 31/12 t0 | -10.68% | 14/01 | Index return 14/01 to | +3.09% | 31/01 | Final value of notional fund: | Vv = (74.2 × (1 - 0.1068) + 37.1)× 1.0309 = 106.57 | Cr = 37.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1217,9 +1225,9 @@
    "p": 118,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "weighting requires the calculation of performance be. | tweeneachcashflow. | The index substitution, regression and analyst's test meth- | ods are approximations to the true time-weighted rate of | return. The simple Dietz, modified Dietz and ICAA meth- | ods are approximations of the internal rate of return and | are therefore money-weighted. Perhaps the best way to il- | lustrate the relationship of these methodologies is the | spectrum shown in Figure 3.1. | Linked | True | Ex-ante | Ex-post | Modified | BAI | Regression | modified | time | IRR | IRR | Dietz | method | method | Dietz | weighted | ——Money-weightedmethods | ←—Hybrid methods→ | Time-weighted methods | Figure 3.1 Spectrum of return methodologies | WHICHMETHODTOUSE? | Determining which methodology to use will ultimately de- | pend on the requirements of the asset owner, the degree | of accuracy required, the type and liqui",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1232,9 +1240,9 @@
    "p": 121,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "money-weighted methodology because the asset manager | has more control of the timing of cash flows; that may | Well be true, but I believe the more likely reason histori- | cally is that accurate valuations at the time of cash flows | are simply not available, and therefore a time-weighted | methodology cannot be applied. | Private | Private | Real | Public | Public | Infrastructure | Cash | equity | debt | estate | equity | debt | Less liquid | Moreliquid | Figure 3.2 Spectrum of liquidity | Money-weighted rates of return are often used for private | clients to avoid the difficulty of explaining why a loss | could possibly lead to a positive time-weighted rate of re- | turn. Perhaps the most significant advantage of money- | weighted returns is that if the portfolio generates a profit, | the rate of return will be positive (and vice versa) regard- | less of the pattern of cash flows. |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1261,9 +1269,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.22Late timing | Start portfolio value | $5,000,000 | Units in issue | 10,000,000 | Start unit price | 0.50 | End portfolio value | $5,250,000 | Units in issue | 10,000,000 | End period unit price | 0.525 | Assume because of administrative error that $500,000 | should have been allocated at the start of the period. | The administrator determines the client should not | suffer and allocates the $500,000 for 1,000,000 units at | 0.50. | The final price is now | $5,750,000 | Units in issue | 11,000,000 | Erroneous unit price | 0.5227",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1287,9 +1295,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.2 Return variations due to methodology | Method | Return | Simple IRR | -7.41% | IRR | -7.27% | Simple Dietz | -7.44% | ICAA | -7.43% | ICAA (income unavailable) | -7.46% | Modified Dietz (end of day) | -7.30% | Modified Dietz (beginning of day) | -7.21% | True time-weighted (end of day) | -9.93% | True time-weighted (beginning of day) | -9.44% | True-time-weighted (midday cash flow) | -9.63% | Index substitution | -9.79%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1307,9 +1315,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Method | Return | Regression | -9.99% | Analyst'stest | -10.14% | Large Cash Flow | Because this effect is often not significant it is not always | worth revaluing the portfolio for each cash flow. Many in- | stitutional asset managers employ a standard modified | Dietz method and only revalue for a large external cash | flow above a set percentage limit (10% is common). Asset | management firms should set a limit and apply it rigor- | ously. This large cash flow limit may be defined to apply to | a single cash flow during the period or the total cash flow | during the period. | NOTE | In effect, large cash flows are cash flows large enough | to distort the calculation of return.",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1336,9 +1345,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.3 Calculation methodologies | Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | Simple | 4 | Dietz | 1. Simple to | 1. Crude estimate | calculate | for timing of | 2. Not sensi- | cash flows | tive to val- | 2. Not suitable | uation | for compari- | errors | son against | 3. Can be | other funds or | disaggre- | published | gated | indexes | 4. Net gain = | positive | return | 5. Net loss = | negative | return",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1356,9 +1366,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | Modified | 8 | Dietz | 1. Simple to | 1. Not suitable | calculate | for compari- | 2. Not sensi- | son against | tive to val- | other funds or | uation | published | errors | indexes | 3. Can be | disaggre- | gated | 4. Net gain = | positive | return | 5. Net loss = | negative | return",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1379,9 +1390,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | Simple IRR | 3 | 1. Reflects | 1. Crude estimate | the value | for timing of | added | cash flows | from the | 2. Cannot be | client's | disaggregated | perspec- | 3. Not suitable | tive | for compari- | 2. Not sensi- | son against | tive to val- | other funds or | uation | published | errors | indexes | 3. Net gain = | positive | return | 4. Net loss = | negative | return",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1399,9 +1411,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | Internal | 5 | rate of | 1. Reflects | 1. Relatively dif- | the value | ficult to | return | added | calculate | from the | 2. Cannot be | client's | disaggregated | perspec- | 3. Not suitable | tive. | for compari- | 2. Not sensi- | son against | tive to val- | other funds or | uation | published | errors | indexes | 3. Common | measure | in finance. | Frequently | used in | private eq-",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1419,9 +1431,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | uity/ ven- | ture | capital | BAI | 6 | 1. Hybrid | 1. Relatively dif- | time- | ficult to | weighted, | calculate | money- | 2. Cannot be | weighted | disaggregated | return | 2. Not sensi- | tive to val- | uation | errors",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1442,9 +1454,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1462,9 +1474,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | True time- | 10 | weighted | 1. Measures | 1. Sensitive to in- | the true | correct | perfor- | valuations | mance of | the portfo- | lio man- | ager ad- | justing for | cash flows | 2. Suitable | for com- | parison | with other | asset man- | agers and | bench- | marks",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1482,9 +1494,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | Analyst's | 2 | test | 1. Good esti- | 1. Change in | mate of | benchmark ap- | true time- | pears to | weighted | change portfo- | rate of | lio return | return | 2. Does not | require ac- | curate | daily | valuations | Index | 1 | 1. Time- | substitution | 1. Approximation | weighted | only as good as | methodol- | index assump- | ogy | tion. Less accu-",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1502,9 +1514,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | 2. Does not | rate than | require ac- | analyst's test | curate | 2. Change in | daily | benchmark ap- | valuations | pears to | change portfo- | lio return | Regression | 0 | 1. Time- | 1. Approximation | weighted | only as good as | methodol- | index and sys- | ogy | tematic risk as- | 2. Does not | sumption. Low | require ac- | R? implies | curate | volatile sys- | daily | tematic risk | valuations",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1517,9 +1530,9 @@
    "p": 146,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Constant force of return | Internal rate of | Requires iterative methods | return | Money-weighted | First-order approximation to IRR | Simple Dietz | Simple to calculate and easy to disaggregate | Assume cash flow midway through period | Day-weighted cash flows | ModifiedDietz | Linked modified | Hybrid money-time-weighted return | Dietz or linked | Time-weighted | Linking process treats each time period | IRR (BAI method) | equally,typically monthly-hence time- | weighted | Approximations to | Index substitution, regression and | true time-weighted | analyst's test methods | return | Portfoliovaluedforlargecashflowsonly | Portfolios revalued | Minimum GIPSrequirementfrom | for large cash flows | 01/01/2010 | True time- | Portfoliovalued at eachcashflow | weighted | Impact of cash flow neutralised - | (daily) | therefore true time-weighted | Figure 3.3 Evolution of performance returns",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1540,9 +1553,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "n | the number of periods under analysis | the number of periods within the year | (monthly f = 12, quarterly f = 4) | The geometric average or annualised return is the return | which, if compounded with itself for the cumulative pe- | riod, will result in the cumulative return. | Average and annualised returns are calculated in Exhibit | 3.23. | CAUTION | It is poor performance practice to annualise returns for | short periods (less than one year). It is inappropriate to | assume the rate of return achieved in the year to date | will continue for the remainder of the year.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1563,9 +1577,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.23 Average and annualised returns | Annualreturns | 2003 | 10.5% | 2002 | -5.6% | 2001 | 23.4% | 2000 | -15.7% | 1999 | 8.9% | Cumulative return: | (1.105×0.944×1.234×0.843× 1.089)-1 =18.2% | Arithmetic average: | 10.5%-5.6%+23.4%-15.7%+8.9% | = 4.3% | 5",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1583,9 +1597,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "If the annual average return is compounded for five | years the cumulative return is considerably greater | than 18.2%: | (1.043 × 1.043 × 1.043 × 1.043 × 1.043)-1 = 23.4% | Geometric average or annualised return: | (1.105 × 0.944 × 1.234 × 0.843 × 1.089) -1 = 3.4% | As expected, if the annualised return is compounded | for five years the cumulative return remains the same: | Investment returns compound. When assessing historic | performance, it is essential to use the constant rate of re- | turn that will compound to the same value as the historic | series of returns, as shown in Exhibit 3.24.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1603,9 +1617,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.24 Positive bias | Assume the rate of return is +20% in the first period | and -20% in the second period | Assuming a start value of f100 | The value at the end of the first period is f120 | The value at the end of the second period is f96 | 20.0% - 20.0% | The arithmetic average is | %0= | 2 | The annualised return is | (1.2 ×0.8) -1 =-2.02% | -2.02% compounded over the two periods will | generate the accurate end value of f96.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1626,9 +1640,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "This is an important relationship; the amount by which | the annualised return is less than the average return de- | pends on variability. The greater the variability of returns, | the greater the difference between the arithmetic average | and the geometric average. | If the average return is 12.0% and the variability of re- | turns is 1o% then the annualised return is approximately | 12.0%-(10.0%)²/2 =11.5%. | Since-inception internal rate of return (SI-IRR) | To calculate the “annual\" internal rate of return rather | than the “cumulative\" rate of return for the entire period | we need to solve for r using the following formula: | t=T | (3.35) | Ve = Vsx(1 +r)y + ∑ | C,x (1 + r)wy | t=1 | where: | Y= |  length of time period to be measured in | years | factor to be applied to external cash flow | on day t",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1649,9 +1664,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "value) divided by the present value of negative cash flows | including the start value: | (3.37) | t=f | ∑ Ve + Ct x(1 + rr)wy | t=1 | MIRR= | t=T | ∑ Vs + C- x(1 + coc)-w | =1 | where: | cost of capital | reinvestment rate | positive cash flow on day t | negative cash flow on day t | Performance analysts, focusing on ex-post analysis, are | unlikely to use an ex-ante statistic using assumed reinvest- | ment rates such as MIRR but for completeness an example | calculation is shown in Exhibit 3.25.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1669,9 +1684,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit3.25ModifiedIRR | Cash | Cash | Cash | Cash | Final | Initial | flow | flow | flow | flow | value | outlay | Year | Year | Year | Year | Year 5 | 1 | 2 | 3 | 4 | f150m | f50m | 22m | 35m | 330m | 45m | Assume a cost of capital of 8% and a reinvestment rate | of 5%. | Final cash equivalent of outflows: | 330 + 45× (1.05) =377.25 | Present value of inflows: | 50 | 22 | 35 | 150+ | + | + | = 242.94 | 1.08 | (1.08)2 | (1.08)3 | 377.25 | MIRR= | -1=9.2% | 242.94",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1689,9 +1704,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NOTE | Excel? offers a modified IRR function, MIRR. | Return hiatus | If there is any hiatus or gap in the performance track | record, however short, it is impossible to bridge the gap | and link performance returns to produce cumulative and | hence annualised returns. | CAUTION | Some performance analysts might argue that it is possi- | ble to substitute an index return for a gap in perfor- | mance and therefore calculate cumulative and annu- | alised return. This is clearly not good practice and | should be avoided.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1718,9 +1734,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Estimating gross- and net-of-fee returns | The most accurate way to calculate the gross and net se- | ries of returns for a portfolio would be to calculate each | set of returns separately, treating the fee as an external | cash flow for the gross return but making no adjustment | for the net return. | Alternatively, if only one series is calculated (either gross | or net) the other can be estimated using the fee rate as | follows: | 1. \"Grossing up\" net returns: | rg =(1 +rn)x(1 +f)-1 | (3.38) | 2. \"Netting down\" gross returns: | (1+rg) | (3.39) | rn= | (1 +f) | where: | return gross of portfolio management fee | return net of portfolio management fee",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1744,9 +1760,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table3.4 Gross-and net-of-fees calculations | Fee 1.2% per annum calculated monthly in arrears (assume | paid at the midpoint of next month) | Net- | Gross- | Estimated | Market | of- | of- | gross-of- | Fee | value | fees | fees | fees | return | return | return | Start | f100m | f0.1m | value | End of | f112m | f0.112m | 112 | -1= 12.0% | 112  100 + 0.1  |  = 12.106% | 100 | 1.12 × 1.001  1 = 12.112% | month | 1 | End of | 95m | 0.095m | 95 | 95  112 + 0.112 |  1 = 15.178% | 112   | 0.8482 × 1.001  1 = 15.094% | month | 2 | End of | 99m | 0.099m | 99 | - 1 = 4.211% | 99  95 + 0.095 | 4.313% | 95 | 1.04211 × 1.001 |  = 4.315% | month | 3",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1764,9 +1780,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "End of | 107m | 0.107m | 107 | 1 = 8.081% | 107  99 + 0.099 | : 8.185% | 99 | 1.08081 × 1.001  1 = 8.189% | month | 4 | End of | f115m | f0.115m | 15 -1 = 7.477% | 107 | 1.07477 × 1.001  1 = 7.584% | month | 5 | End of | 135m | 135 | 1 = 17.391% | 135  115 + 0.115  |  17.500% | 115 | 1.17391 × 1.001  1 = 17.509% | month | 6 | 135 | Six-month return net of fees | 1=35.0% | 100 | Actual gross-of-fees return: | 1.12106×0.84914×1.04313×1.08185×1.0758×1.175-1 =35.795% | Estimated gross-of-fees return: | 1.12112×0.84905×1.04315×1.08189 ×1.07584×1.17508-1=35.812%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1779,9 +1795,9 @@
    "p": 169,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Typically, asset managers will present this type of fee to | clients at a base fee rate considerably lower (perhaps less | than half) than their normal management fee with an in- | centive fee for performance greater than an agreed hurdle | rate.26 This is extremely attractive to asset owners; they | pay a lower fee and will only pay higher fees if the asset | to negotiate the hurdle rate, angle of the participation | rate, time period, excess or absolute return, caps and col- | lars and perhaps a high-water mark,27 but the basic struc- | ture is the same. | Fees | Cap | Participation rate | Base fee (collar) | Hurdle | Excessreturn or | rate | absolute return | Figure 3.4 Asymmetric performance fees | A rare alternative would be a symmetric structure.2 In | this type of structure, the base fee would probably not be",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1832,9 +1848,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.26 Equalisation | Assume a performance fee of 25% | Gross | Net | Performance | assets | assets | fee accrual | Unit price | 100 | 100 | 0 | 31/12/2006 | Unit price | 90 | 90 | 31/03/2007 | Unit price | 120 | 115 | 5 | 30/06/2007 | Unit price | 140 | 130 | 10 | 30/09/2007 | Unit price | 130 | 122.5 | 7.5 | 31/12/2007 | First investor invests 31/12/2006 | Performance return | 130-100=30",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1852,9 +1868,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Assume a performance fee of 25% | Gross | Net | Performance | assets | assets | fee accrual | Performance fee due | 30 x 25% = 7.5 (distributed | from the fund) | Second investor invests 31/03/2007 | Performance return | 130-90=40 | Performance fee due | 40×25%=10 | Distributed from the fund = 7.5 | Depreciation deposit | (100-90)×25%=2.5 | (paid by redeemed units) | Total distribution | 7.5 +2.5=10 | Third investor invests 30/06/2007 | Performance return | 130 -120 =10",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1872,9 +1888,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Assume a performance fee of 25% | Gross | Net | Performance | assets | assets | fee accrual | Performance fee due | 10×25%=2.5 | Distributed from the fund = 7.5 | Equalisation credit | 20 × 25% = 5 (rebated to | client) | Total distribution | 7.5-5=2.5 | Fourth investor invests 30/09/2007 | Performance return | 130-140 =-10 | Performance fee due nil | Distributed from the fund = 7.5 | Equalisation credit | 40 × 25% = 10 (7.5 rebated | to client)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1892,9 +1908,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Assume a performancefee of 25% | Gross | Net | Performance | assets | assets | fee accrual | Total distribution | 7.5 -7.5 =0 | Equalisation credit retained 10 - 7.5 = 2.5 | Reporting hierarchy | Peterson lists the hierarchy of performance returns with | or without fees available for presentation.37 This range is | shown in Figure 3.5. Pure gross return represents the re- | turn before transaction costs and management fees and of | course is not a realistic number to present, but it should | be noted that commercial indexes are typically calculated | and presented pure gross. The gross return represents a | more realistic return after transaction costs but before | management fees. The semi-net return (sometimes erro- | neously described as a net return) represents the return | after transaction fees and base management fees but be- | fore performance fees. The net return (sometimes de- ",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1904,9 +1921,10 @@
    "p": 186,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Pure gross | Gross | Semi-net (or net) | Net (or net-net) | Pure net (or client return) | Figure 3.5 Fee reporting hierarchy | OVERLAYSTRATEGIES | In traditional investment strategies the client will provide | funds to be physically invested across a universe of assets. | In addition, clients may wish to enhance returns or man- | age risk of these core physically invested assets by using | other independent asset managers. | Overlay strategies utilise derivative instruments with ref- | erence to the underlaid or core assets. The overlay man- | ager may have few or no physical assets to invest, result- | ing in small, zero or negative asset values. Traditional | measurement methodologies using negative asset values | are clearly inappropriate. The value of the assets under- | laid or notional value should be introduced into the de-",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1930,9 +1948,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.5 Overlay portfolio plus underlaid assets | Start | End of | End of | End of | market | month | month | month | value | 1 (fm) | 2 (fm) | 3 (fm) | (fm) | Long | 500 | 550 | 480 | 520 | economic | exposure | Short | -500 | -520 | -530 | -480 | economic | exposure | Cash | 10 | 10 | 10 | 10 | Overlay | 10 | 40 | -40 | 50 | total | Underlaid | 990 | 970 | 1,040 | 1,050 | assets | Aggregate | 1,000 | 1,010 | 1,000 | 1,100 | portfolio",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1953,9 +1971,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.6 Portfolio returns | Month | Month | Month | Quarter | 1 | 2 | 3 | Long | 10.0% | -12.7% | 8.3% | 4.0% | economic | exposure | Short | 4.0% | 1.9% | -9.4% | -4.0% | economic | exposure | Cash | 0.0% | 0.0% | 0.0% | 0.0% | Overlay | 300.0% | -200.0% | -225.0% | 400.0% | total | Underlaid | -2.0 | 7.2% | 1.0% | 6.1% | assets | Aggregate | 1.0% | -1.0% | 10.0% | 10.0% | portfolio",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1973,9 +1991,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The total aggregate portfolio return over the quarter and | each month is calculated in Exhibit 3.27. | Exhibit 3.27 Aggregate portfolio return | 1,100-1,000 | Quarter return: | =10.0% | 1,000 | 1,010-1,000 | Month 1: | = 1.0% | 1,000 | Month 2: | 1,000 - 1,010 | = -1.0% | 1,010 | 1,100 -1,000 | Month 3: | =10.0% | 1,000 | The overlay portfolio returns calculated in isolation in | Exhibit 3.28, without introducing notional values into the | denominator, look less meaningful since the capital base | is only f10m million.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1993,9 +2011,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.28 Overlay portfolio return | 50 -10 | Quarter return: | =400.0% | 10 | 40 - 10 | Month 1: | =300.0% | 10 | -40 - 40 | Month 2: | -200.0% | 40 | 50 + 40 | Month 3: | =-225.0% | -40 | The return of -225.0% in month 3 of Exhibit 3.28 looks | strange, as a profit has been made, but don't forget that | the starting position is an unrealised loss of -f40 million. | A profit of f90 million on a capital base of -f40 million | will generate a negative return of -225.0%. | It might seem counterintuitive but these apparently mean- | ingless returns can be geometrically linked to calculate the | quarter return:",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2013,9 +2032,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(1+300%)×(1 -200%)×(1 -225%)-1 =400% | The added value of the overlay portfolio is calculated in | Exhibit 3.29 using the aggregated portfolio size for the de- | nominator. Note that the cash and unrealised gains and | losses of the overlay portfolio are included in this | denominator. | Exhibit 3.29 Added value of overlay portfolio | 40 | Quarter contribution: | = 4.0% | 1,000 | 30 | Month 1: | =3.0% | 1,000 | -80 | Month 2: | = -7.9% | 1,010 | 90 | Month 3: | %06= | 1,000 | The contributions for all the assets are shown in Table 3.7.",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2033,9 +2053,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.7 Portfolio contributions | Month | Month | Month | Quarter | 1 | 2 | 3 | Long | 5.0% | -6.9% | 4.0% | 2.0% | economic | exposure | Short | -2.0% | -1.0% | 5.0% | 2.0% | economic | exposure | Cash | 0.0% | 0.0% | 0.0% | 0.0% | Overlay | 3.0% | -7.9% | 9.0% | 4.0% | total | Underlaid | -2.0 | 6.9% | 1.0% | 6.0% | assets | Aggregate | 1.0% | -1.0% | 10.0% | 10.0% | portfolio",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2059,9 +2079,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.30 Currency returns | Portfolio | Exchange | Portfolio | value in $ | rate /$ | value in f | Start | $100* | 1.0 | $100×1.0=100 | value | End | $110# | 1.1 | $110 x1.1 = 121 | value | * 100 units of stock priced at $1.0 | # 100 units of stock priced at $1.1 | Note that the dollar buys 1.1 euros at the end of the | period compared to 1.0 euro at the start; the dollar has | increased in value. | The return of the portfolios in dollars (or local return) | is: | 110 | = 1.1 or a return of 10% | 100",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2079,9 +2100,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Portfolio | Exchange | Portfolio | value in $ | rate f/$ | value in f | The currency return is: | 1.1 | :1.1 or a return of 10% | 1.0 | The return of the portfolio in euros is: | 110 × 1.1 | 121 | = 1.21 or a return of 21% | 100 × 1.0 | 100 | Note that the portfolio return in Exhibit 3.30 is not the ad- | dition of the local return and currency return but the com- | pound of returns: | (μ+1) = (+1)× (l+ 1) | (3.40) | where: | return in local currency | currency return",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2102,9 +2124,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1$=1.1 | 10 | 1 | 1$=1.0 | Exchange rate | 100 | 10 | $1 | $1.10 | Local price | Figure 3.6 Components of base currency return | The example illustrated in Exhibit 3.30 and Figure 3.6 | shows a positive contribution from the combined effect of | local market returns with currency return. Exhibits 3.31 | and 3.32 and Figures 3.7 and 3.8 illustrate a negative con- | tribution from the combined effect of local market return | with currency return.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2122,9 +2144,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.31 Currency returns (positive local return, negative currency | return) | Portfolio | Exchange | Portfolio | value in $ | rate /$ | value in f | Start | $100* | 1.0 | value | $100×1.0=100 | End | $110# | 0.9 | value | $110×0.9=99 | * 100 units of stock priced at $1.0 | # 100 units of stock priced at $1.1 | Note that the dollar buys 0.9 euros at the end of the | period compared to 1.0 euro at the start; the dollar has | decreased in value. | The return of the portfolios in dollars (or local return) | is: | 110 | = 1.1 or a return of 10% | 100",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2142,9 +2165,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Portfolio | Exchange | Portfolio | value in $ | rate /$ | value in f | The currency return is: | 0.9 | = 0.9 or a return of -10% | 1.0 | The return of the portfolio in euros: | 110 × 0.9 | 99 | = 0.99 or a return of -1.0% | 100 ×1.0 | 100 | The shaded top right-hand area of f1 in Figure 3.7 still | represents the combined impact of market return with | currency return but, in this instance, it overlaps the bot- | tom right-hand area, thus resulting in a negative contribu- | tion of f1. The final value of the portfolio is represented | by the bottom left-hand quadrant of f90 (f100 initial value | minus the overlapping loss from currency return of f10) | plus the bottom right-hand area of 9 (f10 market return | minus the overlapping loss from currency of f1). The total | value is 99 ($90 × 1.1 = 99).",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2162,9 +2186,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1$=1.0f | 10 | 1 | 1$=0.9 | Exchange rate | 100-10 | 10- | 1 | $1 | $1.10 | Local price | Figure 3.7 Components of base currency return (positive local return, nega- | tive currency return) | Exhibit 3.32 Currency returns (negative local return, positive currency | return) | Portfolio | Exchange | Portfolio | value in $ | rate /$ | value in f | Start | $100* | 1.0 | value | $100×1.0=100",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2182,9 +2206,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Portfolio | Exchange | Portfolio | value in $ | rate f/$ | value in f | End | $90# | 1.1 | value | $90 × 1.1 = 99 | * 100 units of stock priced at $1.0 | # 100 units of stock priced at $0.9 | Note that the dollar buys 1.1 euros at the end of the | period compared to 1.0 euro at the start; the dollar has | increased in value. | The return of the portfolios in dollars (or local return) | is: | 90 | = 0.9 or a return of -10% | 100 | The currency return is: | 1.1 | : 1.1 or a return of +10% | 1.0",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2202,9 +2227,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Portfolio | Exchange | Portfolio | value in $ | rate /$ | value in f | The return of the portfolio in euros is: | 90 × 1.1 | 99 | := 0.99 or a return of -1.0% | 100×1.0100 | The shaded top right-hand area of f1 in Figure 3.8 still | represents the combined impact of market return with | currency return but, in this instance, it overlaps the top | left-hand area, thus resulting in a negative contribution of | 1. The final value of the portfolio is represented by the | bottom left-hand quadrant of 90 (f100 initial value minus | the overlapping loss from portfolio return of f10) plus the | top left-hand area of f9 (f10 market return minus the | overlapping loss from currency of 1). The total value is | 99 ($110 x 0.9 = 99). | Exhibit 3.33 and Figure 3.9 illustrate a positive contribu- | tion from the combined effect of a negative local market | return with a negative currency return.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2222,9 +2248,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "1$=1.1f | 10-1 | 1 | 1$=1.0 | 100-10 | 10 | $0.9 | $1 | Local price | Figure 3.8 Components of base currency return (negative local return, posi- | tivecurrencyreturn) | Exhibit 3.33 Currency returns (negative local return, negative currency | return) | Portfolio | Exchange | Portfolio | value in$ | rate /$ | value in f | Start | $100* | 1.0 | value | $100×1.0=100",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2242,9 +2268,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Portfolio | Exchange | Portfolio | value in $ | rate f/$ | value in f | End | $90# | 0.9 | value | $90× 0.9 = 81 | * 100 units of stock priced at $1.0 | # 100 units of stock priced at $0.9 | Note that the dollar buys 0.9 euros at the end of the | period compared to 1.0 euro at the start; the dollar has | decreased in value. | The return of the portfolios in dollars is: | 90 | = 0.9 or a return of -10% | 100 | The currency return is: | 0.9 | = 0.9 or a return of -10% | 1.0 | The return of the portfolio in euros is:",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2262,18 +2289,20 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Portfolio | Exchange | Portfolio | value in $ | rate /$ | value in f | 90 x 0.9 | 81 | = 0.81 or a return of -19.0% | 100×1.0100 | The shaded top right-hand area of f1 in Figure 3.9 still | represents the combined impact of market return with | currency return but, in this instance, it overlaps both the | top left-hand area and bottom right-hand area, resulting | in a positive contribution since the value can't be lost | twice. The final value of the portfolio is represented by the | bottom left-hand quadrant of f81 (f100 initial value minus | the overlapping loss from portfolio return of f10), minus | the overlapping loss from currency return of f10, plus 1 | from the double overlapping combination of local return | and currency return. The total value is f81 | ($90x 0.9 = 81).",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 210,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "1$=1.0 | 10-1 | 1 | 1$=0.9f | Exchange rate | 100-10 | 10- | -10+1 | 1 | $0.9 | $1 | Local price | Figure 3.9 Components of base currency return (negative local return, nega- | tivecurrencyreturn) | NOTE | The interaction of local market returns and currency | returnsis neither currency norlocal market return, | rather a combination of both.",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2291,9 +2320,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NOTE | The interaction of local market returns and currency | returns will be positive if returns are both positive or | both negative and will be negative if either local mar- | ket returns or currency returns is negative and the | other is positive. | Currencyconversions | The base currency returns of the portfolio can be readily | purposes as follows: | (1 +r)x(1 +c)-1=rc | (3.41) | where: | currency return relative to the base | currency | portfolio return expressed in currency c",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2311,9 +2341,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Local currency returns are calculated ignoring the impact | of changes in the currency exchange rate. Although in re- | ality the local currency return of a portfolio consisting of | assets in multiple currencies does not exist, it is useful to | make an intermediate calculation. The local return of a | multi-currency portfolio is defined as the weighted aver- | age local return for assets in each currency as follows: | j=n | (3.42) | W;XrLi | j=1 | where: | weight of sector i | local return of sector i | The ratio of the base currency return with the local return | of the portfolio will calculate the implicit return due to | currency in the portfolio. | Local, base currency (or just base) and currency returns | for the portfolio data in Table 3.8 are calculated in | Exhibits 3.34, 3.35 and 3.36 over a period of six months. | Local returns are calculated in Exhibit 3.34.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2331,9 +2361,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.8 Local, base and currency returns | Local | $/f | Base market | Period | market | spot | value in $m | value in fm | rate | Start | 100 | 1.5 | 150 | End of | 100 | 1.6 | 160 | month 1 | End of | 110 | 1.55 | 170.5 | month 2 | End of | 115 | 1.4 | 161 | month 3 | End of | 105 | 1.3 | 136.5 | month 4 | End of | 95 | 1.4 | 133 | month 5 | End of | 90 | 1.4 | 126 | month 6",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2351,9 +2381,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.34Local returns | Local returns for each month: | 100 | Month 1 local return | -1=0% | 100 | 110 | Month 2 local return | 1=10% | 100 | 115 | Month 3 local return | 1 = 4.55% | 110 | 105 | Month 4local return | 1 =-8.7% | 115 | 95 | Month 5 local return | 1=-9.52% | 105 | 90 | Month 6 local return | 1 =-5.26% | 95 | The total local return over the six-month period is: | (1 + 0.0%)×(1 + 10.0%)×(1 + 4.55%)× (1 -8.7%)×(1 -9.52%)×(1 -5.26%)-1 =-10.0%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2374,9 +2404,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.35 Currency returns | Spot currency return for each month: | Month 1 currency spot return f versus $ | 1.6 | -1 = 6.67% | 1.5 | Month 2 currency spot return f versus $ | 1.55 | -1=-3.13% | 1.6 | Month 3 currency spot return f versus $ | 1.4 | -1 =-9.68% | 1.55 | Month 4 currency spot return f versus $ | 1.3 | -1 = -7.14% | 1.4 | Month 5 currency spot return f versus $ | 1.4 | -1 =7.69% | 1.3 | Month 6 currency spot return f versus $ | 1.4 | -1=0.00% | 1.4",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2394,9 +2424,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The total spot currency return over the six-month | period is: | (1 + 6.67%)× (1 - 3.13%)× (1 -9.68%)×(1 -7.14%)×(1 + 7.69%)×(1 + 0.00%)-1 =-6.67% | Alternatively, the currency return over the six-month | period is: | 1.4 | 1=-6.67% | 1.5 | culated in Exhibit 3.35. Focusing on month 1 the dollar has | fallen against the pound; the pound bought more dollars | at the end of month 1 than at the start.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2414,9 +2444,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NOTE | ments - in the example of Exhibit 3.35, pound against | the dollar or dollar against the pound. These are not | the opposite of each other; for example, in month 1 of | Exhibit 3.35 the dollar depreciated 6.25% but the pound | appreciated 6.67% against the dollar, | 1.6 | -1 =6.67%. | 1.5 | Currency pairs?8 are reciprocal or inverse | relationships: | 1 | 1.5 | 0.62500 | -6.25%=1- | 1： | 1 + 6.67% | 1.6 | 0.66667 | Base currency returns are calculated in Exhibit 3.36. The | base currency for the portfolio in Table 3.8 is pounds. | Local, spot currency and base returns for each month and | the total period are summarised in Table 3.9.",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2434,9 +2465,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit3.36Basecurrencyreturns | Base currency return for each month: | Month 1 base currency return | 100 ×1.6 | 160 | -1 = 6.67% or | 1： | 100 ×1.5 | 150 | (1 + 0%)× (1 + 6.67%)-1 =6.67% | Month 2 base currency return | 110×1.55 | 170.5 | -1= | -1 = 6.56% or | 100 × 1.6 | 160 | (1 + 10%)×(1 -3.13%)-1 =6.56% | Month 3 base currency return | 115 × 1.4 | 161 | -1 =-5.57%or | 110×1.55 | 170.5 | (1 + 4.55%)×(1 -9.68%)-1 = -5.57% | Month 4 base currency return | 105×1.3 | 136.5 | 1= | -1 = -15.22% or | 115 × 1.4 | 161",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2454,9 +2485,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(1 -8.7%)× (1 -7.14%)-1 = -15.22% | Month 5 base currency return | 95 × 1.4 | 133 | 1= | -1 =-2.56%or | 105×1.3 | 136.5 | (1-9.52%)× (1+7.69%)-1 =-2.56% | Month 6 base currency return | 90 × 1.4 | 126 | -1 =-5.26% | 95 × 1.4 | 133 | (1 -5.26%)× (1 + 0.00%)-1 =-5.26% | Base currency return for six months: | The total base currency return over the six-month | period is: | (1 + 6.67%)×(1 + 6.56%)×(1 -5.57%)×(1 -15.22%)× (1 - 2.56%)× (1 -5.26%)-1 =-16.00% | Alternatively, the total base currency return over the | six-month period is: | (1 -10.0%)x (1 -6.67%) -1 = -16.00%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2477,9 +2508,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.9 Local, currency and base currency portfolio returns | Market | $/子 | Currency | Local | Base | Period | value | spot | return f | return | return | in fm | rate | vs. $ | Start | 100 | 1.5 | End of | 100 | 1.6 | 6.67% | month | 0.00% | 6.67% | 1 | End of | 110 | 1.55 | -3.13% | month | 10.0% | 6.56% | 2 | End of | 115 | 1.4 | -9.68% | -5.57% | month | 4.55% | 3 | End of | 105 | 1.3 | -8.70% | -7.14% | -15.22% | month | 4",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2497,9 +2528,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Market | $/子 | Currency | Local | Base | Period | value | spot | returnf | return | return | in fm | rate | Vs. $ | End of | 95 | 1.4 | -9.52% | 7.69% | -2.56% | month | 5 | End of | 90 | 1.4 | -5.26% | 0.00% | -5.26% | month | 6 | -6.67% | -16.00% | -10.0% | HEDGEDRETURNS | Asset owners may decide that although they are content | with the risk of holding the underlying asset, they are not | content with the additional uncertainty of foreign cur- | rency exposure. Consequently, they may decide to hedge | their currency risk. The purpose of currency hedging is to | reduce or eliminate currency exposure. Asset owners can | hedge their currency risk using forward currency con-",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -2520,9 +2552,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.37Forward currency contracts | Assume a current spot rate of $/f1.5 | Assume an annual rate of interest in f of 4% | Assume an annual rate of interest in $ of 2% | 100 |  104 | 4% pa interest | 2% pa interest | -$150 | -$153 | The one-year forward rate of f against the $ is: | At today's spot rate f100 would buy $150. Investing | f100 at an annualised interest rate of 4% for one year | would yield 100 x (1.04) = 104. Investing $150 at | an annualised rate of 2% for one year would yield",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2540,9 +2572,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "150 x (1.02) = 153. The value of f against the $ in | one year's time is therefore: | 104=$153 | 153 | f1= | = $1.47115 | 104 | The one-year forward rate (the currency exchange | rate today for conversion in one year's time) is | therefore f/$ 1.47115. | If the forward rate does not reflect interest rates, then an | other, and cover the future repayment of the loan without | currency risk using a currency forward contract. The po- | tential for this covered interest arbitrage results in a rela- | tionship described as “covered interest rate parity\", which | states that the currency forward rate will be a function of | the currency spot rate and the respective interest rates of | the two currencies as follows: | 1+XL | 8x+1×0S= | (3.43) | where:",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2560,9 +2593,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "forward exchange rate at time t = 0 | spot exchange rate at time t = 0 | interest rate in local currency at time | t=0 | interest rate in base currency at time | t=0 | Exhibit 3.38 applies Equation 3.43 to the forward contract | data in Exhibit 3.37. | Exhibit 3.38 Forward currency exchange rate | 1+xL=1.5× | 1.02 | Fo = Sox | =1.47115 | 1+XB | 1.04 | The one-year forward rate is f/$ 1.47115. | The spot currency return for period t is:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2586,9 +2619,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.39 Spot currency return, forward return and forward premium | St+1 | Spot currency | 1.6 | -1 =6.67% | S | 1.5 | return | Forward | 1.6 | currencyreturn | = 8.76% | F | 1.47115 | Forward | 1.47115 | 1.02 | premium | -1 = -1.92% | 1.5 | 1.04 | Spot currency | +1 | F | 1 = (1 + 8.76%)× (1 -0.192%)-1 = 6.67% | F. | S",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2606,9 +2639,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.40 Pound-Australian dollar forward contract | Assume a current spot rate of f/A$2.0 | Assume an annual rate of interest in f of 4% | Assume an annual rate of interest in A$ of 8% | 100 | 104 | 4% pa interest | 8% pa interest | -A$200 | -A$216 | The one-year forward rate of f against the A$ is: | At today's spot rate f100 would buy A$200. | Investing f100 at an annualised interest rate of 4% for | one year would yield 100 x (1.04) = 104. | Investing A$200 at an annualised rate of 8% for one | year would yield 200 x (1.08) = 216.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2626,9 +2659,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The value of f against the A$ in one year's time is | therefore: | 104=A$216 | 216 | f1= | = $2.077 | 104 | The one-year forward rate (the currency exchange | rate today for conversion in one year's time) is | therefore f/A$ 2.077. | Or using Equation 3.43: | 1+xL=2.0× | 1.08 | =2.077 | 1.04 | Exhibit 3.40 illustrates a forward currency contract in a | high-interest-rate currency: Australian dollars. | Assuming a spot exchange rate of f/A$ of 1.8 in one year's | time, spot currency returns and forward returns are cal- | culated in Exhibit 3.41 for the forward contract in Exhibit | 3.40. From the perspective of the pound as base currency | the forward return in this example is worse that the spot",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2649,9 +2682,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.41 Currency return, forward return - high-interest-rate currency | Pound against Australian dollar | St+1 | Spot currency | 1.8 | -1 =-10.0% | 's | 2.0 | return | St+1 | Forward currency | 1.8 | =-13.33% | F | 2.077 | return | Australian dollar against the pound (the reciprocal or | inverse relationship) | S | 0.55556 | 2.0 | Spot currency | -1 = 11.11% | St+1 | 0.5 | 1.8 | return | F | Forward currency | 0.55556 | 2.077 | 1= | 1 | 15.39% | S+1 | 0.48146 | 1.8 | return | Exhibit 3.42 illustrates a forward currency contract in a | low-interest-rate currency - the Japanese yen.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2669,9 +2702,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.42 Pound-Yen forward contract | Assume a current spot rate of f/Y150 | Assume an annual rate of interest in f of 4% | Assume an annual rate of interest in Y of 1% | 100 | f104 | 4% pa interest | 1% pa interest | -￥15,000 | -￥15,150 | The one-year forward rate of f against the Y is: | At today's spot rate f100 would buy Y15,000. | Investing f100 at an annualised interest rate of 4% for | one year would yield 100 x (1.04) = 104. | Investing Y15,0o0 at an annualised rate of 1% for one | year would yield 15,000 x (1.01) = 15,150.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2689,9 +2722,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The value of f against the Y in one year's time is | therefore: | 104=¥15,150 | 15,150 | f1= | =¥145.67 | 104 | The one-year forward rate (the currency exchange | rate today for conversion in one year's time) is | therefore f/Y 145.67. | Or using Equation 3.43: | 1+xL=150× | 1.01 | Fo = So×- | = 145.67 | 1+XB | 1.04 | Assuming a spot exchange rate of f/Y of 135 in one year's | time, spot currency returns and forward returns are cal- | culated in Exhibit 3.43 for the forward contract in Exhibit | 3.42. The forward return in this example is better than the | spot currency return because interest rates in the pound | are greater than the yen. Notionally to gain exposure to | the pound and hedging yen, cash must be borrowed in yen",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -2709,9 +2743,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "at a lower rate of interest and reinvested in the pound at a | higher rate of interest. | Exhibit 3.43 Currency return, forward return - low-interest-rate currency | Pound against Japanese yen | St+1 | Spot currency return | 135 | -1 =-10.0% | S, | 150 | Forward currency | 135 | =-7.32% | F | 145.67 | return | Japanese yen against the pound (the reciprocal or | inverse relationship) | St | 150 | Spot currency return | -1 = 11.11% | St+1 | 135 | Forward currency | F | 145.67 | =7.90% | Ss+1 | 135 | return",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2729,9 +2763,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Currency overlay returns | The local returns in Table 3.9 are unobtainable to a dollar- | based investor; the only returns that are obtainable are ei- | ther the local returns converted to dollars or returns | hedged back into dollars. Unless interest rates in both cur- | rencies are the same there will be a cost or benefit associ- | ated with hedging. | To hedge the pound exposure in Table 3.8 we can use for- | ward currency contracts, in effect shorting the pound and | gaining exposure to dollars. We can either trade these for- | ward contracts within the existing portfolio or hire a cur- | rency overlay asset manager to trade these forward con- | tracts in a separate currency overlay portfolio. Exhibit | 3.44 demonstrates hedged returns using a separate cur- | rency overlay portfolio. | Using the same spot currency exchange rates in Table 3.9 | and assuming constant interest rates of ",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2752,9 +2786,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(1.02)1/12 | -1 = -0.16% | (1.04)1/12 | Exhibit 3.44 Currency overlay | Hedging pound exposure in month 1 requires the sale | of f100 million at a forward rate of 1.49757. | At the end of month 1, the loss in dollars on this | contract is: | 100 ×1.49757-100× 1.6 =-10.24 | This results in a base currency return of | -10.24 | =-6.83% | 150 | Adding the currency overlay return in month 1 to the | base currency of the portfolio in Table 3.9 provides the | fully hedged return: | 6.67%-6.83%=-0.16%",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2772,9 +2807,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Because there is a 0% underlying local market return, | -0.16% represents the cost of hedging pounds into | dollars. | Hedging pound exposure in month 2 also requires the | sale of f100 million but at a forward rate of 1.59741. | At the end of month 2, the profit in dollars on this | contract is: | 100×1.59741-100×1.55=4.74 | This results in a base currency return of | 4.74 | =2.96%. | 160 | Therefore, the hedged return in month 2 is | 6.56%+2.96%=9.53%. | Hedging pound exposure in month 3 requires the sale | of f110 million at a forward rate of 1.54749. | At the end of month 3, the profit in dollars on this | contract is:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

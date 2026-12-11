@@ -7,7 +7,7 @@
   "total_pages": 663,
   "fig_pages": 244,
   "structures": 2,
-  "ocr_covered": 6
+  "ocr_covered": 244
  },
  "pages": [
   {
@@ -2152,9 +2152,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Mean Terminal Value | 149,259 | Median Terminal Value | 152,000 | Standard Deviation of Terminal Value | 33,760 | Coefficient of Variation | 0.23 | Mean of Maximum Value | 159,070 | Mean of Minimum Value | 89,254 | Highest Terminal Value | 253,200 | Lowest Terminal Value | 50,800 | Percent Terminal Drawdown ≥75% | 0.0% | Percent of Accounts Bankrupt | 0.0% | The exception is that an account canno",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2202,9 +2202,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 9.4 Fixed Fractional and Fixed Position Sizes Compared | Fixed 2,000 | 2% of Equity | Mean Terminal Value | 149,259 | 163,033 | Median Terminal Value | 152,000 | 158,317 | StdDevofTerminalValue | 33,760 | 56,266 | CoefficientofVariation | 0.23 | 0.35 | Mean of Max Value | 159,070 | 179,236 | Mean of Min Value | 89,254 | 89,385 | Highest Terminal Value | 253,200 | 434,738 | Lowest Terminal Value | 50,800 | 57,654 | Percent Terminal DD ≥75% | 0.0% | 0.0% | PercentofAccountsBankrupt | 0.0% | 0.0% | A few things jump out here. First of all, the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

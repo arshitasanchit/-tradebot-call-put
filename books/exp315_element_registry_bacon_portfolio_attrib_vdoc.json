@@ -7,7 +7,7 @@
   "total_pages": 242,
   "fig_pages": 86,
   "structures": 112,
-  "ocr_covered": 4
+  "ocr_covered": 10
  },
  "pages": [
   {
@@ -163,9 +163,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The Mathematics of PortfolioReturn | 7 | Exhibit 2.3 | Chain linking | Market value | Return | (fm) | (%) | Start value | Vs | 100 | End of period 1 | V1 | 112 | 12.0 | End of period 2 | V2 | 95 | -15.18 | End of period 3 | V3 | 99 | 4.21 | End of period 4 | V4 | 107 | 8.08 | End value | VE | 115 | 7.48 | 112 | 95 | 99 | 107 | 115 | 115 | × | 1.15or15.0% | 100 | X | 112 | 95 | 99 | 107 | 100 | 1.12 x 0.8482 × 1.0421 x 1.0808 × 1.0748 = 1.15 | or15.0%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -193,9 +193,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "andendmarketvalues,and the totalexternal cashflowas shown inExhibit2.4: | Exhibit 2.4 Simple IRR | Market startvalue | $74.2m | Market end value | $104.4m | Externalcashflow | $37.1m | 104.4 = 74.2 × (1 + r) + 37.1 × (1 + r)0.5 | We can see r = -7.41% satisfies the above equation: | 74.2 × (0.9259) + 37.1 × (0.9259)0.5 = 104.4 | Modifiedinte | lrateofreturn /// theperiod of analysis: | Exhibit 2.5ModifiedIRR | Marketstartvalue31December | $74.2m | Marketendvalue | 31January | $104.4m | External cash flow | 14January | $37.1m",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -213,9 +213,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TheMathematicsofPortfolioReturn | Assuming the cash flow at the end of day14 is: | We can see r =-7.27% satisfies the above equation: | 74.2 × (0.9273) + 37.1 × (0.9273) 17/31  | =104.4 | The standard internal rate of return method in Equation (2.8) is often described by | 1fed | lifferentiateit",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -233,9 +233,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "endmarketvalueandtotalexternalcashflowarerequired. | Exhibit 2.6Simple Dietz | Using the existing example data: | Market startvalue | $74.2m | Market end value | 104.4m | External cash flow | $37.1m | The simple Dietz rate of return is: | 104.4 -74.2 -37.1 | -6.9 | = -7.44% | 37.1 | 92.75 | 74.2+ | 2 | Dietzoriginallydescribedhismethodas assuming | ne-halfofthenetcontributionsare",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -253,9 +253,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ExtendingourpreviousexampleinExhibit2.7: | Exhibit 2.7ICAA method | Market start value | $74.2m | Market end value | $104.2m | External cash fow | $37.1m | Total income | $0.4m | Income reinvested | $0.2m | 104.2 - 74.2 - (37.1 + 0.2) + 0.4 | -6.9 | = -7.43% | (37.1 + 0.2) | 92.85 | 74.2 + | 2 | his",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -273,9 +273,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Extending our previous example again in Exhibit 2.8: | Exhibit2.8 | Income unavailable | Marketstartvalue | $74.2m | Marketendvalue | $104.0m | Externalcash flow | $37.1m | Total income | $0.4m | 104.0 - 74.2 - 37.1 + 0.4 | -6.9 | = -7.46% | (37.1 - 0.4) | 92.55 | 74.2 + | 2 | In Equation(2.15)any incomereceived bythe portfolio is assumed tobeunavailable",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
