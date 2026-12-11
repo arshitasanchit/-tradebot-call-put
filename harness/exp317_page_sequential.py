@@ -84,9 +84,12 @@ def main():
     sys.path.insert(0, os.path.join(REPO, 'harness'))
     from exp189_batch import run_local
     BASE = {'net': 6203.68, 'dd': -217.42}
-    budget = int(os.environ.get('EXP317_BUDGET', '40'))
+    budget = int(os.environ.get('EXP317_BUDGET', '12'))
     ft_cache = {}
     n = 0
+    stack = res.get('stack', [])          # baked overrides (compounding)
+    baseline = res.get('baseline', {'net': 6203.68, 'dd': -217.42})
+    bakes = res.get('bakes', [])
     for e in q:
         if (e['book'], e['page']) in done: continue
         if n >= budget: break
@@ -106,15 +109,26 @@ def main():
                 cls, name, over = classify_line(ln)
                 item = {'line': ln[:220], 'class': cls}
                 if cls == 'ENGINE-TESTABLE':
-                    r = run_local(f"e317_{e['book'][:10]}_{e['page']}_{name}", over)
-                    beat = r['net'] > BASE['net'] and r['dd'] >= BASE['dd']
+                    merged = {}
+                    for s in stack: merged.update(s)
+                    merged.update(over)
+                    r = run_local(f"e317_{e['book'][:10]}_{e['page']}_{name}", merged)
+                    beat = r['net'] > baseline['net'] and r['dd'] >= baseline['dd']
                     item.update({'knob': name, 'net': r['net'], 'dd': r['dd'], 'win': r['win'],
-                                 'verdict': 'CANDIDATE->10y' if beat else 'NO-BAKE (no beat)'})
+                                 'stack_size': len(stack),
+                                 'verdict': ('BAKED (new baseline)' if beat else 'NO-BAKE')})
+                    if beat:
+                        stack.append(over)
+                        baseline = {'net': r['net'], 'dd': r['dd']}
+                        bakes.append({'book': e['book'], 'page': e['page'], 'knob': name,
+                                      'override': over, 'net': r['net'], 'dd': r['dd']})
                 item['line'] = ln[:220]
                 entry['lines'].append(item)
         res['processed'].append(entry)
+        res['stack'] = stack; res['baseline'] = baseline; res['bakes'] = bakes
         json.dump(res, open(RES_F, 'w'), indent=1)
         n += 1
+    print(f"baseline now: {baseline} | bakes: {len(bakes)} | stack: {len(stack)}")
     return res, n
 
 if __name__ == '__main__':
