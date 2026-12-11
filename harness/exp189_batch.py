@@ -116,6 +116,14 @@ AL_HOT_MULT = float(OV.get("al_hot_mult", 1.75))  # BAKE #50: after-loss size mu
 AL_HOT_VIX = float(OV.get("al_hot_vix", 30.0))
 AL_HOT_DDMAX = float(OV.get("al_hot_ddmax", 0.5))  # boost only when balance within this pct of equity-peak (rebound-regime gate)
 
+# exp316 BAKE #51 wave-2 hooks (Kaufman exp314 candidates, default-off = EXACT-safe):
+# K2 p1474 dd-size ladder (reduce in dd, add-back on recovery); K9 p1378 multi-target
+# scaling-out (sell half at first target); K10 p1361-63 VaR pre-close entry gate.
+K2_LADDER = bool(OV.get("k2_ladder", False))
+K9_TP1 = float(OV.get("k9_tp1", 0.0))
+K10_TH = float(OV.get("k10_var_th", 0.0))
+K10_TIME = float(OV.get("k10_var_time", 15.5))
+
 # BOOK3 B3-C1 candidate (Gatheral VRP seekh B3-B1: variance premium peaks at VIX 16-20): size mult when
 # prev-day VIX sits in the mid band. Causal: FRED prev-day close via _prev_vix. 1.0 = EXACT-safe off.
 AL_MID_MULT = float(OV.get("al_mid_mult", 1.0))
@@ -166,17 +174,17 @@ RISK_KW.update(OV.get("risk", {}))
 BOOST_SET = set(OV.get("boost_days", []))
 BOOST_MULT = float(OV.get("boost_mult", 1.0))
 
-if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0:
+if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0 or K2_LADDER:
     class BoostRisk(AdaptiveRiskManager):
         day_tag = None
 
         def position_size(self, premium, balance=None):
+            _pk = getattr(self, "_al_peak", None)
+            if balance is not None and (_pk is None or balance > _pk):
+                self._al_peak = balance
+                _pk = balance
             _al_hot = False
             if AL_HOT_MULT > 0.0:
-                _pk = getattr(self, "_al_peak", None)
-                if balance is not None and (_pk is None or balance > _pk):
-                    self._al_peak = balance
-                    _pk = balance
                 if self.day_tag and self._last_trade_loss:
                     _dd_ok = True
                     if AL_HOT_DDMAX > 0.0 and _pk:
@@ -209,6 +217,14 @@ if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0:
                             out = max(1, int(out * AL_MID_MULT))
                     elif AL_MID_LO <= _pv_mid < AL_MID_HI:
                         out = max(1, int(out * AL_MID_MULT))
+            if K2_LADDER and balance is not None and _pk:  # exp316 K2: dd-size ladder, add-back on recovery
+                _ddp = (_pk - balance) / _pk * 100.0
+                if _ddp > 10.0:
+                    out = max(1, int(out * 0.25))
+                elif _ddp > 5.0:
+                    out = max(1, int(out * 0.5))
+                elif _ddp > 2.0:
+                    out = max(1, int(out * 0.75))
             return out
     risk = BoostRisk(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
 else:
@@ -942,6 +958,9 @@ _ms_entry_bar = -1
 _ms_lvl = None
 entries_in_fade = 0
 fade_blocked = 0
+entries_k10 = 0
+k9_scaled = 0
+_k9_done = set()
 entries_on_bs = 0
 entries_on_vix = 0
 entries_on_brkdn = 0
@@ -1223,6 +1242,19 @@ for bar in bars:
             reason = "ms_to"
         if not reason:
             reason = s.should_exit(pos, window, q.premium)
+        if not reason and K9_TP1 > 0.0 and pos.qty > 1:  # exp316 K9 multi-target scaling-out
+            _k9key = (pos.contract, str(pos.entry_time))
+            if _k9key not in _k9_done and bar.high >= pos.entry_premium * (1.0 + K9_TP1 / 100.0):
+                _k9r = broker.sell_option(pos.contract, pos.qty // 2, partial=True)
+                if _k9r.filled:
+                    _k9_done.add(_k9key)
+                    _k9pnl = (_k9r.premium - pos.entry_premium) * 100 * _k9r.qty
+                    risk.record_trade_close(_k9pnl)
+                    equity += _k9pnl
+                    peak = max(peak, equity)
+                    max_dd = min(max_dd, (equity - peak) / peak * 100)
+                    trades.append(_k9pnl)
+                    k9_scaled += 1
         if not reason and PUT_NOLOW_EXIT and open_side == "put" and _pos_pre_lo is not None \
                 and bar_i - _pos_open_i >= PUT_NOLOW_BARS and _pos_minlo >= _pos_pre_lo:
             _nl_ok = True
@@ -1629,9 +1661,16 @@ for bar in bars:
             _in_crush = dy in CRUSH_DAYS
             if _in_fade:
                 entries_in_fade += 1
-                if FADE_MODE == "block" or (FADE_MODE == "call_block" and dd.value == "call"):
+                if FADE_MODE == "block" or (FADE_MODE == "call_block" and dd.value == "call") \
+                        or (FADE_MODE == "put_block" and dd.value == "put"):  # exp316 K5 fade-side
                     _rej(ts, "fade")
                     fade_blocked += 1
+                    continue
+            if K10_TH > 0.0 and _hm >= K10_TIME * 60.0:  # exp316 K10 VaR pre-close gate
+                _dhk = day_hilo.get(dy)
+                if _dhk and _dhk[0] > 0 and (_dhk[0] - bar.close) / _dhk[0] * 100.0 >= K10_TH:
+                    _rej(ts, "k10_var")
+                    entries_k10 += 1
                     continue
             _wl = None
             if LOG_META or WL_BOOST != 1.0 or NONCARRIER_SIZE != 1.0 or NONCARRIER_ADAPT:
