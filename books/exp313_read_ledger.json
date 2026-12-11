@@ -112,5 +112,18 @@
    "minervini_trade_like_wizard_demo": "BOOK#61 (353p DEMO VERSION watermark, STR complete - OCR text in registry; full edition queued when available)"
   },
   "dup_note": "22 dups = same editions (page-count match verified); per-file STR run anyway (book2f_* stems), registries committed"
+ },
+ "lib5_pdf_fill": {
+  "date": "2026-12-11",
+  "source": "books.zip re-download (994MB, gdown, link-share ON)",
+  "pdfs_imported": [
+   "pompian_behavioral_finance.pdf (354p, committed)",
+   "harris_trading_exchanges.pdf (113p, committed)",
+   "cartea_algotrading_hft.pdf (360p, >100MB Drive-durable)",
+   "tsay_fin_time_series.pdf (636p, >100MB Drive-durable)",
+   "aronson_evidence_based_ta.pdf (544p, >100MB Drive-durable)"
+  ],
+  "str_status": "ALL 5 STR-COMPLETE: pompian 27fig-OCR, harris 41fig-OCR, cartea 360/360 fulltext-covered, aronson 544/544 fulltext-covered, tsay 635/635 FULL-PAGE OCR (prior fulltext was FAILED-extract, ab element bhi done)",
+  "pdf_less_remaining": "ZERO - library 100% PDF-backed, 100% STR (T-1+T-2+T-3)"
  }
 }

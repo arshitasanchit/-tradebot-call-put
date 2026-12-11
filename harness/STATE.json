@@ -23,7 +23,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "book2.zip STR COMPLETE. BAKE DEFERRED till user go - 10 bake-candidates + exp315/book2 tags queue.",
+ "next_action": "LIBRARY 100% STR DONE (61+2 books + 5 PDF-fills + 25 book2 files). BAKE DEFERRED till user go - 10 candidates + tags queue.",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",
@@ -602,6 +602,7 @@
    }
   },
   "official_name": "SAMPURN TINKA READ (STR) - user-ratified naam: har book, har page, har tinka (text/diagram/formula/image/graph/bar/structure) - T-1 text + T-2 structure census + T-3 andar-ka-content OCR, zero-miss",
-  "book2_zip": "ALL 25 FILES STR COMPLETE (6980 pages); 2 new books read (Bogle #60, Minervini-Wizard-demo #61); 22 dups per-file STR"
+  "book2_zip": "ALL 25 FILES STR COMPLETE (6980 pages); 2 new books read (Bogle #60, Minervini-Wizard-demo #61); 22 dups per-file STR",
+  "lib5": "5 PDF-less books ki PDFs books.zip se import + STR COMPLETE (tsay 635/635 full-page OCR) - library 100% PDF-backed 100% STR"
  }
 }

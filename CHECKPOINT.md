@@ -7021,3 +7021,16 @@ raster pages auto-covered), structure-crop OCR for vector elements, full-page 13
 **Ledger**: books/exp313_read_ledger.json book2_zip section + book2f_* registries x25 committed.
 **Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42); read-only round.
 **Next**: BAKE DEFERRED till user go (10 candidates + exp315/book2 tags queue).
+
+## [lib5] BACHE HUA KAAM COMPLETE - 5 PDF-less books ki PDFs + STR (user: "pehle ye bacha hua kaam pura karo")
+
+**Source**: books.zip re-download (994MB, gdown OK) -> 5 PDFs extracted:
+pompian (354p), harris (113p), tsay (636p), cartea (360p), aronson (544p).
+**STR status**: pompian 27 fig-OCR + harris 41 fig-OCR (structure-crop path) + cartea
+360/360 + aronson 544/544 (durable-fulltext-covered path) + tsay 635/635 FULL-PAGE OCR
+(purana tsay fulltext FAILED-extract tha - ab page-by-page OCR bhi durable).
+**Git**: pompian+harris PDFs committed; cartea/tsay/aronson >100MB GitHub-limit ->
+Drive-durable (RESTORE row-5), registries+fulltext aliases committed.
+**RESULT: PDF-less list = ZERO. Library 100% PDF-backed, 100% STR (Book 1 -> last).**
+**Verify**: baseline UNTOUCHED (101t +6203.68 win 59.4% dd -217.42).
+**Next**: BAKE DEFERRED till user go.
