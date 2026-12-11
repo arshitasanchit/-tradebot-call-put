@@ -1,0 +1,1921 @@
+{
+ "stem": "learn_algotrading_python",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 378,
+  "fig_pages": 116,
+  "structures": 7,
+  "ocr_covered": 116
+ },
+ "pages": [
+  {
+   "p": 1
+  },
+  {
+   "p": 2,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.1,
+      182.5,
+      494.9,
+      282.2
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      45.1,
+      473.3,
+      494.9,
+      573.1
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Zwasentered ataworseprice,12.00: | BIDS | ASKS | Order A: Buy 1 @ 10.00 | OrderX:Sell1@11.00 | Order B: Buy 2 @ 10.00 | OrderY:Sell2@11.00 | Order C: Buy 3 @ 10.00 | OrderZ:Sell2@12.00 | Order D: Buy 1 @ 9.00 | AssumeanincomingsellorderKfor4shares@10.00wouldmatchagainstorderAfor1 /// Oieato | enter larger orders to gain priority instead of entering orders as fast as possible: | BIDS | ASKS | Order A: Buy 100 @ 10.00 | OrderX:Sell100@11.00 | Order B: Buy 200 @ 10.00 | OrderY:Sell200@11.00 | OrderC:Buy700@10.00 | OrderZ:Sell200@12.00 | OrderD:Buy100@9.00",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 56,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 60,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 4,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 70,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 72,
+   "raster": 12,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 73,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 76,
+   "raster": 7,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 79,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 82,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 83,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 88,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 89,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.1,
+      156.9,
+      494.9,
+      317.3
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "samples obtained from a survey. Let's have a look at the dataset: | Height(inches) | Weight(lbs) | Race (Asian/African/Caucasian) | 72 | 180 | Asian | 66 | 150 | Asian | 70 | 190 | African | 75 | 210 | Caucasian | 64 | 150 | Asian | 77 | 220 | African | 70 | 200 | Caucasian | 65 | 150 | African | Let'sexaminetheindividualfields:",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 101,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 102,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 103,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 130,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 131,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 132,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 133,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 134,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 135,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 136,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 139,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 157,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 158,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 165,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 166,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.1,
+      155.7,
+      494.9,
+      246.5
+     ],
+     "n_prims": 35,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Saunbs1311 | calendarslooklikethis: | Calendar | CST | Economicindicator | ActualPrevious | Consensus | Forecast | 2019-05-03 | 07:30AMNonFarmPayrollsApr | 263K | 189K | 185K | 178K | 2019-06-07 | 07:30AMNonFarmPayrollsMay | 75K | 224K | 185K | 190K | 2019-07-05 | 07:30AMNonFarmPayrollsJun | 224K | 72K | 160K | 171K | 2019-08-02 | 07:30AMNonFarmPayrolls Jul | 164K | 193K | 164K | 160K | Aswediscussedearlier,thedateandtimeofreleasesaresetwellinadvance.Most",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 180
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186
+  },
+  {
+   "p": 187
+  },
+  {
+   "p": 188,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 189,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 192,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 195,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 211,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 212,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 215,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 216,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 219,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 220
+  },
+  {
+   "p": 221
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230
+  },
+  {
+   "p": 231,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 232,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 233,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 234,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 235,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237
+  },
+  {
+   "p": 238
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 241,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 242,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 243,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 244,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 245
+  },
+  {
+   "p": 246,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 249
+  },
+  {
+   "p": 250
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254
+  },
+  {
+   "p": 255
+  },
+  {
+   "p": 256
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265
+  },
+  {
+   "p": 266
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275
+  },
+  {
+   "p": 276
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 279,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 280
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282
+  },
+  {
+   "p": 283,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 284,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 285,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  },
+  {
+   "p": 289,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.0,
+      93.4,
+      494.6,
+      585.0
+     ],
+     "n_prims": 33,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "corresponding fields and values have been listed in the following table: | Tag | Field | Value | 8 | BeginString | FIX.4.4 | 9 | BodyLength | 78 | 35 | MsgType | V | 146 | NoRelatedSym | 1 | 55 | Symbol | USD/RUB | 460 | Product | 167 | SecurityType | FOR | 262 | MDReqID | 2 | 263 | SubscriptionRequestType | 264 | MarketDepth",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 290,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.0,
+      59.2,
+      494.6,
+      302.2
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ConnectingtoTradingExchanges | Chapter 8 | 265 | MDUpdateType | 0 | 267 | NoMDEntryTypes | 2 | 269 | MDEntryType | 0 | 269 | MDEntryType | 1 | 10 | CheckSum | 222 | We can see the following in the preceding table:",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 291
+  },
+  {
+   "p": 292
+  },
+  {
+   "p": 293
+  },
+  {
+   "p": 294
+  },
+  {
+   "p": 295
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298
+  },
+  {
+   "p": 299
+  },
+  {
+   "p": 300
+  },
+  {
+   "p": 301
+  },
+  {
+   "p": 302
+  },
+  {
+   "p": 303,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 304,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 305
+  },
+  {
+   "p": 306
+  },
+  {
+   "p": 307
+  },
+  {
+   "p": 308,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      45.1,
+      235.4,
+      494.9,
+      405.8
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "All of these databases have their pros and cons: | Pros | Cons | Price; very difficult to use because of a non- | KDB | High performance | SQL language | Small community; poor performance analysis | InfluxDB | Free, performant, quick start | tool,nosecurity | MongoDB | Faster thanrationaldatabases | No data joins; slow | Cassandra | Fasterthanrationaldatabases | Unpredictableperformance | TimescaleDB | SQL support | Performance | Graphite | Free,widespread support | Performance | OpenTSDB | FasterthanrationaldatabasesSmallnumberoffeatures | Asshowninthetable,itisdifficulttochoose an alternativetoKDB.Wewill code an",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 309
+  },
+  {
+   "p": 310
+  },
+  {
+   "p": 311
+  },
+  {
+   "p": 312
+  },
+  {
+   "p": 313
+  },
+  {
+   "p": 314
+  },
+  {
+   "p": 315
+  },
+  {
+   "p": 316,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 317
+  },
+  {
+   "p": 318
+  },
+  {
+   "p": 319
+  },
+  {
+   "p": 320
+  },
+  {
+   "p": 321
+  },
+  {
+   "p": 322,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 323
+  },
+  {
+   "p": 324
+  },
+  {
+   "p": 325
+  },
+  {
+   "p": 326
+  },
+  {
+   "p": 327
+  },
+  {
+   "p": 328
+  },
+  {
+   "p": 329
+  },
+  {
+   "p": 330
+  },
+  {
+   "p": 331,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 332
+  },
+  {
+   "p": 333
+  },
+  {
+   "p": 334
+  },
+  {
+   "p": 335
+  },
+  {
+   "p": 336,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 337,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 338
+  },
+  {
+   "p": 339
+  },
+  {
+   "p": 340
+  },
+  {
+   "p": 341
+  },
+  {
+   "p": 342
+  },
+  {
+   "p": 343
+  },
+  {
+   "p": 344
+  },
+  {
+   "p": 345
+  },
+  {
+   "p": 346
+  },
+  {
+   "p": 347
+  },
+  {
+   "p": 348
+  },
+  {
+   "p": 349
+  },
+  {
+   "p": 350
+  },
+  {
+   "p": 351
+  },
+  {
+   "p": 352
+  },
+  {
+   "p": 353
+  },
+  {
+   "p": 354
+  },
+  {
+   "p": 355
+  },
+  {
+   "p": 356
+  },
+  {
+   "p": 357
+  },
+  {
+   "p": 358
+  },
+  {
+   "p": 359
+  },
+  {
+   "p": 360
+  },
+  {
+   "p": 361
+  },
+  {
+   "p": 362
+  },
+  {
+   "p": 363
+  },
+  {
+   "p": 364,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 365,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 366
+  },
+  {
+   "p": 367
+  },
+  {
+   "p": 368
+  },
+  {
+   "p": 369,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 370,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 371
+  },
+  {
+   "p": 372
+  },
+  {
+   "p": 373
+  },
+  {
+   "p": 374
+  },
+  {
+   "p": 375
+  },
+  {
+   "p": 376
+  },
+  {
+   "p": 377
+  },
+  {
+   "p": 378
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}
