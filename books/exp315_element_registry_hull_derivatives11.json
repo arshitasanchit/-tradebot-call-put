@@ -7,7 +7,7 @@
   "total_pages": 881,
   "fig_pages": 880,
   "structures": 880,
-  "ocr_covered": 64
+  "ocr_covered": 880
  },
  "pages": [
   {
@@ -1343,9 +1343,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "FuturesMarketsandCentralCounterparties | 65 | Table2.3 | Comparison of forward and futures contracts. | Forward | Futures | Private contractbetween two parties | Traded on an exchange | Not standardized | Standardized contract | Usually one specified delivery date | Range of delivery dates | Settled atend of contract | Settled daily | Delivery or final cash settlement | Contract is usually closed out | usually takes place | prior to maturity | Some credit risk | Virtually no credit risk | a 90-day forward contract and trader B is long f1 million in 90-day futures contracts. | (Because each futures contract is for the purchase or sale of f62,500,trader B must | purchase a total of 16 contracts.) Assume that the spot exchange rate in 90 days | proves to be 1.4000 dollars per pound. Trader A makes a gain of $200,000 on the 90th | day. Trader B makes the same gain—but spread out over the 90-",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1363,9 +1363,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "66 | CHAPTER 2 | The specification of contracts is an important activity for a futures exchange.The two | sides to any contract must know what can be delivered, where delivery can take place, | and when delivery can take place.They also need to know details on the trading hours, | how prices will be quoted, maximum daily price movements, and so on. New contracts | must be approved by the Commodity Futures Trading Commission before trading | starts. | Margin accounts are an important aspect of futures markets.A trader keeps a margin | account with his or her broker. The account is adjusted daily to reflect gains or losses, | and from time to time the broker may require the account to be topped up if adverse | price movements have taken place. The broker either must be a clearing house member | or must maintain a margin account with a clearing house member. Each clearing house | member mai",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -1383,9 +1384,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "FuturesMarketsandCentralCounterparties | 67 | Practice Questions | 2.1. Suppose that you enter into a short futures contract to sel1 July silver for $17.20 per ounce. | The size of the contract is 5,000 ounces. The initial margin is $4,000, and the maintenance | margin is $3,00o. What change in the futures price willlead to a margin call? What happens | if you do not meet the margin call? | 2.2. Suppose that in September 2021 a company takes a long position in a contract on May | 2022 crude oil futures. It closes out its position in March 2022. The futures price (per | barrel) is $48.30 when it enters into the contract, $50.50 when it closes out its position, | and $49.10 at the end of December 2021.One contract is for the delivery of 1,000 barrels. | What is the company's total profit? When is it realized? How is it taxed if it is (a) a hedger | and (b) a speculator? Assume that the com",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -1403,9 +1405,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "68 | CHAPTER2 | 2.14. Suppose you call your broker and issue instructions to sell one July hogs contract. | Describewhat happens. | 2.15. “Speculation in futures markets is pure gambling. It is not in the public interest to allow | speculators to trade on a futures exchange.\" Discuss this viewpoint. | quality of the underlying asset was incompletely specified? | 2.17. “When a futures contract is traded on the floor of the exchange, it may be the case that | the open interest increases by one, stays the same, or decreases by one.\" Explain this | statement. | 2.18. Suppose that, on October 24, 2022, a company sells one April 2023 live cattle futures | contract. It closes out its position on January 21, 2023. The futures price (per pound) is | 121.20 cents when it enters into the contract, 118.30 cents when it closes out its position, | and 118.80 cents at the end of December 2022.One contr",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

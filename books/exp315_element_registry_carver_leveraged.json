@@ -7,7 +7,7 @@
   "total_pages": 370,
   "fig_pages": 176,
   "structures": 195,
-  "ocr_covered": 33
+  "ocr_covered": 49
  },
  "pages": [
   {
@@ -981,9 +981,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "crossovers. | Trading costs | Average trades per | 1/3 of Pre-cost | Corn | Euro Stoxx CFD on | year | Sharpe ratio | future | future | MAC 2,8 | 39.1 | 0.023 | 0.021 | 0.139* | MAC 4,16 | 19.1 | 0.043 | 0.011 | 0.080* | MAC 8,32 | 9.4 | 0.087 | 0.006 | 0.051 | MAC | 5.4 | 0.080 | 0.004 | 0.041 | 16,64 | MAC | 2.3 | 0.082 | 0.002 | 0.030 | 32,128 | MAC | 1.1 | 0.094 | 0.002 | 0.027 | 64,256",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1001,9 +1001,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Trading costs | Average | 1/3 of Pre-cost | Gold quarterly | AUDUSD | S&P500 | trades per |  Sharpe ratio | spread-bet | spot FX | margin trade | year | MAC | 39.1 | 0.023 | 0.099* | 0.069* | 0.078* | 2,8 | MAC | 19.1 | 0.043 | 0.057* | 0.055* | 0.054* | 4,16 | MAC | 9.4 | 0.087 | 0.037 | 0.048 | 0.030 | 8,32 | MAC | 5.4 | 0.080 | 0.029 | 0.045 | 0.021 | 16,64 | MAC | 2.3 | 0.082 | 0.022 | 0.043 | 0.013 | 32,128 | MAC | 1.1 | 0.094 | 0.019 | 0.042 | 0.010 | 64,256",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1033,9 +1033,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 9: Chances of a given daily loss when running the Starter System | Risk target | 1% loss | 2%loss | 5%loss | 10%loss | 20%loss | 6% | 0.07% | * | * | * | * | 9% | 5.3% | 0.07% | * | * | *",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1073,9 +1073,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "12% | 14% | 1.6% | * | * | * | 24% | 26% | 10% | 0.07% | * | * | 48% | 37% | 26% | 5.3% | 0.07% | * | 96% | 43% | 37% | 21% | 5.3% | 0.07% | 192% | 46% | 43% | 34% | 21% | 5.3% /// Loss | when | System | Risk target | 2% loss | 5% loss | 10% loss | 25% loss | 50% loss | 6% | 7.3% | 0.02% | * | * | * | 9% | 22% | 3.6% | 0.02% | * | * | 12% | 30% | 11% | 0.9% | * | * | 24% | 36% | 22% | 7.3% | 0.02% | * | 48% | 42% | 34% | 22% | 3.6% | 0.02% | 96% | 44% | 40% | 34% | 17% | 3.6% | 192% | 46% | 44% | 40% | 31% | 17% /// System | Risktarget | 5%loss | 10%loss | 20%loss | 50% loss | 75%loss | 6% | 11% | 1.3% | * | * | * | 9% | 23% | 11% | 1.3% | * | *",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1093,9 +1093,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "12% | 28% | 18% | 5.8% | 0.02% | * | 24% | 33% | 26% | 15% | 1.3% | 0.06% | 48% | 37% | 33% | 26% | 11% | 4.1% | 96% | 39% | 37% | 33% | 23% | 16% | 192% | 40% | 39% | 37% | 31% | 27%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1119,9 +1119,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Formula 2o: Position sizes from notional exposure | Your notional exposure is equal to the amount of FX that you have purchased. | For example, suppose you are trading AUDUSD; a purchase of AUD 10,0o0 will | require $7,100 USD at a rate of 1 AUD = 0.71 USD. Our exposure is A$10,000 | FX | in the instrument currency. For a US investor that would be in $7,100 in home | currency, and for a UK investor around f5,60o (depending on the AUDGBP | exchange rate). | Futures | To get the notional exposure in a futures trade, you need to multiply the number | of contracts you hold for a given date by the price and the futures multiplier. | So, we'd buy or sell the following number of contracts: | (Exposure home currency × FX Rate) ÷ | (Multiplier × price) | Where the FX rate is the exchange rate between our home currency and the | instrument currency. | Suppose you are a very large trader with a ver",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1139,9 +1139,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "contracts. | A CFD bet is often sized as a certain number of contracts. Your exposure as an | amount per point can be calculated as follows: | (Exposure home currency × FX Rate) ÷ (price | x contract size) | Let's look at an example of the S&P 500 with a contract size of 5. To bet f30,000 | Contract for |              o   s | difference | buy the following number of contracts: | (per contract) | (Exposure home currency × FX Rate) ÷ (price | × contract size) | 191105 967 = ( × 004) ÷ (91 × 00009) = | We round this to 3 contracts unless our broker allowed fractional contracts. | Contract for | Alternatively, a CFD can also be expressed as a certain amount of money per | difference | point. The size of a point varies between instruments and brokers. Your exposure | (per point) | as an amount per point can be calculated as follows: | (Exposure home currency × FX Rate × point | size) ÷ price ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1159,9 +1159,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "If our broker only allows whole dollar bets then we bet $4 per point. | We'd use the same formula as for CFDs to calculate the bet per point: | (Exposure home currency x FX Rate × point | size) ÷ price | Unlike CFDs it's often possible to bet in your home currency even on foreign | instruments. Where we are betting in our home currency the FX rate would be 1. | To bet f7,500 on the S&P 500 priced at 2,700 we'd bet the following number of | Spread bet | pounds per point: | (UK only) | (Exposure home currency × FX Rate × point | size) ÷ price | 0 19 83 = 00 ÷( × 1 × 009) = | My broker has a minimum bet of f1 per point but allows incremental amounts of | point, so this would be rounded to f3 per point. | The notional exposure is just the share price multiplied by the number of shares | held; multiplied by the FX rate if we're dealing in a foreign currency. So, to find | the number of shares",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1182,9 +1182,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "instrument risk: | Your notional exposure is equal to the amount of FX that you have purchased. | Micro lots are the smallest practical FX trade that most brokers will let you do. | A micro lot for AUDUSD will have a value of $1,ooo (equivalent to $0.1 per | AUDUSDFX | pip). With instrument risk of 8.7%: | Minimum exposure = $1,000 | Minimum capital =($1,000 × 8.7%) ÷12% | =$7250r540 | Cornfutures | To get the notional exposure in a futures trade you need to multiply the number",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1202,9 +1203,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "=$18,792 0r 13,906 | price, and divided by the size of a point. | Gold spread | For gold the minimum bet is f0.50, the current price is 1,268, a point is worth 1 | bet | price unit, and the instrument risk is 11%: | Minimum exposure = f0.50 × 1,268 ÷ 1 = f634 | Minimum capital=(f634× 11%)÷12%=581 | Your exposure will be equal to the number of contracts, multiplied by the | contract size and the price. | Euro Stoxx | For Euro Stoxx the minimum trade is one contract, the contract size is f2, the | CFD (per | current price is 3,391, and the standard deviation is 9.6%: | contract) | Minimum exposure =1 × 2 × 3,391 = 6,782 | Minimum capital = (6,782 × 9.6%) ÷ 12% | = 5,426, equal to 4,475 or $6,452 |    d d    n a   a s | price, and divided by the size of a point. For Euro Stoxx the minimum bet per | Euro Stoxx | point is 2, the current price is 3,391, a point is worth 1 price unit, and the |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1225,9 +1227,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "closing positions: | We wait for our opening trading rule to produce the opposite signal of | whatever trade we currently have on (i.e., the rule wants to go short when | we're long, and vice versa). | Using the | This is sometimes called ‘Stop and Reverse', because if the trading rule says | opening trading | we should close a trade ('stop') it will always want us to put the opposite | rule (Used in | trade on immediately ('reverse'). | part four of this | book) | This is a valid method, but I won't use it in this chapter as it is relatively | the book, when I explain how experienced traders can improve upon the | Starter System. | Some traders use a separate trading rule to decide when to close positions. | They might use moving average crossovers to open positions, but then close | Using some other | them using an entirely different kind of rule. | trading rule | I'm very sceptical of",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1254,9 +1258,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Irades | speryear | 101 | stop | Ioss | opening | trade | withdifferent | crossover speeds. | Stop loss closing | Stop loss closing | Momentum | Momentum crossover | rule: Fraction of | rule: Average | crossover opening | opening rule: Average | volatility | trades per year | rule | trades per year | 0.025 | 97.5 | * | 0.05 | 76.5 | * | 0.1 | 46.9 | MAC 2,8 | 39.1 | 0.2 | 21.4 | MAC 4,16 | 19.1 | 0.3 | 11.9 | * | * | 0.4 | 7.8 | MAC 8,32 | 9.4 | 0.5 | 5.4 | MAC 16,64 | 5.4 | 0.6 | 4.0 | * | * | 0.7 | 3.1 | * | 0.8 | 2.4 | MAC 32,128 | 2.3 | 0.9 | 2.1 | * | 1.0 | 1.7 | * | * | 1.2 | 1.3 | * | * | 1.4 | 1.1 | MAC 64,256 | 1.1 | 1.5 | 1.0 | * | *",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1283,9 +1289,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "There are three principal methods for implementing stop loss rules: | Monitor the price yourself and close your position when the price hits | your stop. (This is sometimes called a mental stop loss.) There is no | guarantee that you will close your trade exactly at the stop. | them when required. If you aren't a technology wizard, you can sign | DIY stop loss | up to the free price alert services offered by most brokers and many | RECOMMENDED | financial websites. | Because the Starter System holds positions for many weeks, don't | panic if you can't close your position immediately. In fact, because we | use daily prices for the Starter System, you only close a position when | the closing price for the previous day has passed through a stop | level.70 | Leave order with | Let your broker take the strain and leave a stop order with them. This | broker (without | os  n o  hs     o s | gua",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1313,9 +1321,11 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "avestop | orders with your broker before going on holiday. | You can ask your broker for a guaranteed stop loss. Effectively, you | are buying insurance against your closing trade going badly wrong. | Just like other types of insurance you have to pay for the privilege, as | Guaranteedstoploss | Personally, I wouldn't bother with guaranteed stops. The risk limits on | AVOID | the Starter System are set sufficiently low that you should not worry | about exiting your trades exactly at the stop.Also,guaranteed stops are | not always honoured. Brokers usually have sufficient wiggle room in | want to. | When. | tradeafter | bas /// There are twopossibilities: | We should immediately open a new trade in the new direction required | Our opening rule | by the rule. | wantsto open a | For example, suppose we are long, and hit a stop loss, and now the opening | position in the | rule thinks we sho",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction"
    ]
   },
   {

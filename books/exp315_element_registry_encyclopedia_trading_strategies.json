@@ -7,7 +7,7 @@
   "total_pages": 386,
   "fig_pages": 153,
   "structures": 8,
-  "ocr_covered": 5
+  "ocr_covered": 153
  },
  "pages": [
   {
@@ -895,9 +895,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "BP | + | ++ | ++ | - | ++ | ++ | 二 | ++ | 8 | DM | 二 | 二 | 二 | + | 1+ | 3 | SF | 二 | 二 | 二 | 二 | 二 | + | ++ | 1- | ++ | 3 | JY | ++ | ++ | ++ | ? | ++ | + | ■ | 5 | CD | ++ | I | “ | 亡 | 21 | ED | H | H | H | 二 | ” | 二 | 0 | CL | + | + | ++ | ** | ++ | HO | ■ | + | ++ | ++ | ++ | 一 | 一 | OH | ++ | ++ | + | ++ | ++ | ++ | ++ | 1 | 7 | GC | ++ | ++ | I+ | I- | 4 | + | ++ | ++ | ++ | PL | + | ++ | ++ | + | ++ | ++ | I. | I. | ++ | 8 | PA | + | ++ | ++ | ++ | ++ | ++ | 6 | FC | + | + | ++ | 3 | LC | ++ | ++ | ++ | 二 | ++ | 二 | 4 | LH | ++ | ++ | ++ | ++ | ++ | + | + | 7",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1200,9 +1200,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Performance | Data Broken Down by Market and Test | in-sample | Out-of-sample | SYM | 01 | 02 | 03 | count | 01 | 02 | 03 | count | SP | ++ | ++ | 2 | ++ | YX | ++ | ++ | 2 | n | US | ++ | ++ | 2 | ++ | 1 | TB | ** | ++ | 1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1301,9 +1301,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NN1.NET | 18-4-1 | 78 | 0.093 | NN2.NET | 18-6-1 | 114 | 0.118 | NN3.NET | 18-8-1 | 152 | 0.122 | NN4.NET | 18-10-1 | 190 | 0.124 | NN5.NET | 18-12-1 | 228 | 0.144 | NN6.NET | 18-16-1 | 304 | 0.156 | NN7.NET | 16-20-1 | 380 | 0.172 | NN8.NET | 18-14-4-1 | 312 | 0.169 | NN9.NET | 18-20-6-1 | 486 | 0.201",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1336,9 +1336,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Training | StatisticsforNeuralNetsto | Predict | Bottom Turning | Points | Net Name | Net Size | Connections | Correlation | Corrected | for Shrinkage | ， | NNI .NET | 1841 | 76 | 0.109 | 0.094 | 0.050 | NN2.NET | 18-6-1 | 114 | 0.121 | 0.100 | 0.025 | NN3,NET | 18-8-1 | 152 | 0.146 | 0.122 | -.-0.049 | NN4.NE1 | T | .1p-10.1 | 0.166 | 0.141 | 0.064 | NN5.NET | 18-12-1 | 228 | 0.167 | 0.137 | -0.019 | NNO.NET | 304 | 0.185 | 0.148 | -0.080 | NN7.NET | 18-14-4-1 | [312 | 0.219 | 01188 | NN8.NE | NN9.NET | 18-200-l | 488 | 0.294 | 0.200 | 0.166 | Actual N | 23900 | Assumed | 23900 | 8000",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1366,9 +1366,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Training | Statisticsfor Neural Nets toPredict Top | Turning | Points | Net | Name | Net Size | Connections | CorrelationCorrected | forShrinkage | NN1.NET | 18-4-1 | 70 | 0.103 | 0.068 | 0.035 | NN2..NET | 18-6-1 | 114 | 0.117 | 0.097 | -0.022 | NN3.NET | 18-8-1 | 152 | 0.138 | 0.116 | 0.017 | NN4.NET | 18-10-1 | 190 | 0.158 | 0.133 | 0.037 /// NN8.NET | 18-14-4-1 | 312 | 0.229 | 0.202 | 0.119 | L3N'6NN | 18-20-6-1 | 486 | 10.274 | 0.240 | 0.124 | ActualN | 25919 | Assumed | 25919 | 8000",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2052,9 +2052,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Seasonal | 6- | -7 | 3 | -14 | -14 | -16 | -15 | momentum | -1069 | -757 | 275 | -952 | -785 | -1750 | -517 | -1162 | Crossoverwith | -10 | -7 | 6 | · 1 4 | - 21 | 20 | -4 | -5 | confirmation | -1195 | -832 | 846 |  -1512 | -3408 | 1877 | -394-1081 | Crossover | with | -10 | -9 | 2 | -20 | ·23 | 1 | - 7 | · 1 4",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2102,9 +2102,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "COMPANIONSOFTWAREAVAILABLE | We invite all readers to visit our website at: www.scientific-consultants.com or | to e-mail us at katz@scientific-consultants.com. | Those who wish to replicate and expand on our research may obtain afree | copy of the C-Trader Toolkit (the software. required to run the code presented in | this book) from our website at www.scientific-consultants.com. A CD-ROM is | also available for the nominal cost of $59.00. It contains the following: | Complete code for every method tested in this book | .Commodities data from Pinnacle | . Spreadsheets containing all optimization data, market-by-market analy- | ses,equity curves,figures, and tables |  The C-Trader Toolkit, which includes the C+ + Trading Simulator, | OptEvolve (the genetic optimizer), the Portfolio Simulation Shell, and | related manuals | Name | Company | Address | City | state | Zip | Country | Country",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

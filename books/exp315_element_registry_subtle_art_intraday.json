@@ -7,7 +7,7 @@
   "total_pages": 170,
   "fig_pages": 106,
   "structures": 5,
-  "ocr_covered": 19
+  "ocr_covered": 23
  },
  "pages": [
   {
@@ -273,9 +273,9 @@
    "p": 47,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Nifty 15-min chart | 12 PM | n | Pricetookresistanceat | previous week's High | Previousweek'sHigh | PreviousWeek | CurrentWeek | Previousweek'sLow | Image 3.8 - Importance of Previous Week High and Low | The above image is a 15-min chart of Nifty. Both previous week's high and | previous week's low are marked on the chart. | On 6-July-2021, the price went close to the previous week's high, but twice |               | acted as resistance. | GAIL 15-min chart | Pricetookresistanceat | Previous week's high | previous week'shigh | Previous Week | CurrentWeek | Previous week's low | Price took | support at previous | week'slow",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -285,27 +285,27 @@
    "p": 49,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "18 Jan | 25 Jan | Fq | 8.Feb | 15 Feb | 2 Fel | Bharti Airtel | Daily chart | Bouncefrom500 | (roundnumber) | Image 3.10-Bounce from 500 in Bharti Airtel | Thy 30 | 10 Aug | Thy 1317 Aug  Wed 19 | 24 Ag | Thg 27 | 7 Sep | Thsg 10 14 Sep  Wed 16 | 21 Sep | Bank Nifty | 25000 acted asresistance | Daily chart | (round number) | Image 3.11 - Resistance at 25000 in Bank Nifty",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 50,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "ITC | Daily chart | *Bounce from 200 | (round number) | lullluluullullulu | Image 3.12 - Bounce from 200 in ITC | If you look at 3.10, 3.11, 3.12 images, round numbers played a critical role. | In Bharti Airtel, the price was in a downtrend. But when it comes to 500, it | witnessed a strong bounce, and the price didn't come back to that level for | thenextfewweeks. | Similarly, Banknifty took a strong resistance at 250oo, and the price also | bounces many times whenever the price comes to 200. | But please note, there is no such rule that every round number acts as | support or resistance. My only suggestion is to be careful with your open | positions whenever the price comes close to the round numbers. If it shows | signs of going against your trade, either close the trade or trail the SL. This | action will save a significant portion of the losses in any trade. | Initial Balance (IB) R",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 51,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "This small 1-hour range is highly beneficial for day traders when the price | is trading away from the previous day's range and swing high/low. Very | often, this range acts as support and resistance in normal conditions. | Besides, any decisive breakout from this level will result in a good move. | 01:30 PM | 2 PM | 02:30 PM |  PM | hu | 11:30 AM | 12 Pst | 12:30 PM | 01:30 PM | ITC | 15-minchart | IB | Range | Decisivebreakresultedin | adecentmovedownside | Image 3.13 - ITC 15-min Chart | In the above image, the price showed a decisive break of IB Low, and it | didn't come back to the range and showed a decent move on the downside.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

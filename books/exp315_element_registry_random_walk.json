@@ -7,7 +7,7 @@
   "total_pages": 426,
   "fig_pages": 60,
   "structures": 24,
-  "ocr_covered": 53
+  "ocr_covered": 60
  },
  "pages": [
   {
@@ -1614,9 +1614,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Market | SPDRS&P500ETFTrust | SPY | S&P500 | 1993 | 0.09 | $266.96 | www.spdrs.com 866-787-2257 | Index | SPDR Total Stock Market www.spdrs.com | SPTM | SSGA | 2000 | 0.03 | $1.88 | 866-787-2257",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1654,9 +1654,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Index | Vanguard TotalStockMarketIndex | VTI | CRSPU.S | 2001 | 0.04 | $97.36 | www.vanguard.c0m866-499-8473 | Total | Market | ON | REAI.ES /// DATAONSELECTEDREALESTATEMUTUALFUNDSANDETFS(APRIL2018) | Recent |  Net Assets | Year  | ExpenseRatio | ($billion) | Funds | Ticker | [Organized] | (%) | 2018 | Cohen & Steers Realty Shares Fund | CSRSX | 1991 | 0.96 | $3.98 | www.cohenandsteers.com 212-832-3232 | Fidelity Real Estate Index Fund | FRXIX | 2011 | 0.23 | $1.12 | www.fidelity.com 800-544-6666 | TIAA-CREF Real Estate Securities Fund | TIREX | 2002 | 0.47 | $1.96 | www.tiaa-cref.org 800-233-1200 | Vanguard Real Estate Index Fund | VGSLX | 2001 | 0.12 | $26.64 | www.vanguard.com800-977-2798 | ETFs | Fidelity MSCI Real Estate www.fidelity.com | FREL | 2015 | 0.08 | $0.35 | 800-544-6666 | SchwabU.SREITwww.csimfunds.com800- | SCHH | 2011 | 0.07 | $4.04 | 435-4000 | iShares Cores U.S REIT w",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1674,9 +1674,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "USA | FidelityZERO/2018InternationalIndex | FZILX | MSCI | 2018 | 0.00 | N.A. | Fund www.fidelity.com 800-544-6666 | EAFE | Schwab International Index Fund | SWISX | MSCI | 1997 | 0.19 | $4.52 | www.schwab.com 800-435-4000 | EAFE | Vanguard Developed Markets Index Fund | VTMGX | FTSE | 1999 | 0.07 | $38.13 | www.vanguard.com800-997-2798 | Developed | ex-North | America | Vanguard Total International Stock Index | VTIAX | FTSE | 2010 | 0.11 | $330.48 | Admiral www.vanguard.com 800-977- | 2798 | Global All- | Cap ex-U.S. | ETFs | iShares Core MSCI Intl Developed | IDEV | MSCI | 2017 | 0.07 | $0.92 | Markets www.ishares.com 800-474-2737 | World Ex | USA | SchwabInternational Equity | SCHF | FTSE | 2009 | 0.06 | $15.31 | www.csimfunds.com 800-435-4000 | Developed | ex-U.S. | SPDR Developed World ex-US | SPDW | S&P | 2007 | 0.04 | $2.73 | Developed | www.spdrs.com 866-787-2257 | ex-U.S. | BMI",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1714,9 +1714,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Vanguard EmergingMarkets | VwO | FTSE | 2005 | 0.14 | $66.95 | www.vanguard.com 866-499-8473 | Emerging | CORPORATE | △ND | EOREIGN | （APRT.2018） /// DATA ON CORPORATE AND FOREIGN BOND FUNDS AND ETFS (APRIL 2018) | Recent | Net Assets | Expense | ($billion) | Funds | Ticker | Ratio (%) | 2018 | Fidelity Corporate Bond Fund www.fidelity.com 800-544- | FCBFX | 0.45 | $1.35 | 6666 | Vanguard Emerging Markets Government Bond Index Fund | VGAVX | 0.32 | $0.30 | Admiral www.vanguard.com 800-977-2798 | Vanguard High-Yield Corporate Fund Admiral | VWEAX | 0.13 | $23.86 | www.vanguard.com 800-977-2798 | Vanguard Intermediate Term Corporate Bond Index Fund | VICSX | 0.07 | $1.73 | www.vanguard.com 800-977-2798 | ETFs | PowerShares Emerging Markets Sovereign Debt Portfolio | PCY | 0.50 | $4.72 | www.powershares.com800-983-0903 | SPDR Long Term Corporate Bond | SPLB | 0.07 | $0.33 | www.spdrs.com 86",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1744,9 +1744,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Vanguard Dividend Appreciation Index Fund | VDAIX | 0.19 | $6.84 | www.vanguard.com 800-997-2798 | Vanguard Dividend Growth Fund www.vanguard.com | VDIGX | 0.33 | $32.30 | 800-997-2798 | Vanguard Equity Income Fund www.vanguard.com 800- | VEIRX | 0.17 | $30.78 | 997-2798 | ETFs | iShares Core High Dividend www.ishares.com 800-474- | HDV | 0.08 | $5.88 | 2737 | ProShares S&P 500 Dividend Aristocrats | NOBL | 0.35 | $3.41 | www.proshares.com 240-497-6400 | Schwab US Dividend Equity www.csimfunds.com 800- | SCHD | 0.07 | $7.27 | 435-4000 | Vanguard High Dividend Yield www.vanguard.com 800- | VYM | 0.08 | $20.48 | 997-2798 | WisdomTree U.S. LargeCap Dividend Fund | DLN | 0.28 | $1.90 | www.wisdomtree.com866-909-9473 | 2018) /// Year | Recent Expense | Net Assets | Funds | Ticker | Organized | Ratio (%) | ($billion) 2018 | DFA US Large CapValuePortfolio | DFLVX | 1993 | 0.27 | $24.65 | DFA US",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1784,9 +1785,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "iSharesS&PSmallCap600Value | IJS | 2000 | 0.25 | $5.10 | PowerSharesS&P500PureValue | RPV | 2006 | 0.35 | $0.87 | Portfolio | Principal US Mega-Cap Multi- | USMC | 2017 | 0.12 | $1.65 | FactorIndex | VanguardUSMultifactor | VFMF | 2018 | 0.18 | $0.03 | SELE | -MARKI /// FROMASSETVALUES(MAY2018) | Net Asset Value | Fund Name (Ticker Symbol) | (NAV) | Price | Discount | Description | Templeton Dragon (TDF) | $25.38 | $21.62 | -14.8% | Hong Kong, China, Taiwan | Morgan Stanley Asia Pacific | $20.55 | $17.67 | -14.0% | Asian Markets | (APF) | Latin America Discovery Fund | $12.71 | $11.12 | -12.5% | All Latin American emerging | (LDF) | markets | Korea Fund (KF) | $46.09 | $41.13 | -10.8% | Korean securities | China Fund (CHN) | $23.83 | $21.15 | -11.2% | Equity securities of Greater | China companies | Mexico Fund (MXF) | $17.51 | $15.28 | -12.7% | Mexican securities | Morgan Stanley Emergi",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1804,9 +1805,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Eaton Vance Massachusetts Municipal Fund | $14.61 | $12.79 | -12.5% | Massachusetts | (MAB) | Blackrock PA Municipal Yield (MPA) | $15.27 | $13.75 | -10.0% | Pennsylvania | Nuveen NY Quality Municipal Income Fund | $14.61 | $12.60 | -13.8% | NewYork | (NAN) | Nuveen NJ Quality Municipal Income Fund | $15.33 | $13.02-15.03% | NewJersey | (NXJ)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

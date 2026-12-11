@@ -7,7 +7,7 @@
   "total_pages": 168,
   "fig_pages": 168,
   "structures": 168,
-  "ocr_covered": 11
+  "ocr_covered": 30
  },
  "pages": [
   {
@@ -248,9 +248,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | You can find different colors used to differentiate between bullish | and bearish candlesticks. | -The filled part of the candlestick is called the real body. | -The thin lines poking above and below the body are called shadows. | -The top of the upper shadow is the high | -The bottom of the lower shadow is the low. | Candlestick body sizes: | Candlesticks have different body sizes: | Long vs. Short | Long bodies refer to strong buying or selling pressure, if there is a | candlestick in which the close is above the open with a long body, this | indicates that buyers are stronger and they are taking control of the | market during this period of time. | Conversely, if there is a bearish candlestick in which the open is above | the close with a long body, this means that the selling pressure | controls the market during this chosen time frame. | -Short and sma",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -268,9 +268,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | Candlestick shadows (tails) | The upper and lower shadows give us important information about the | trading session. | -Upper shadows signify the session high | -Lower shadows signify the session low | Candlesticks with long shadows show that trading action occurred well | past the open and close. | Long Shadows | Long | Upper | Long | Shadow | Lower | Shadow | Japanese candlesticks with short shadows indicate that most of the | trading action was confined near the open and close. | -lf a candlestick has a longer upper shadow, and short lower shadow, | this means that buyers flexed their muscles and bid price higher. | But for one reason or another, sellers came in and drove price back | down to end the session back near its open price. | -lf a Japanese candlestick has a long lower shadow and short upper | drove prices back up to end the session back near ",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -288,9 +288,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | Candlestick patterns | Candlestick patterns are one of the most powerful trading concepts, | they are simple, easy to identify, and very profitable setups, a research | has confirmed that candlestick patterns have a high predictive value | and can produce positive results. | I personally trade candlestick pattern for more than 20 years; i can't | really switch to another method, because i tried thousands of | strategies and trading methods with no results. | ss u sn ' ou e on no ano on uio nou  | works, but be prepared to lose some trades, losing is a part of this | game, if you are looking for a 100% wining system, i highly recommend | 'ssauisnq sauoue so yool o pue suipe dois on no | Candlestick patterns are the language of the market, imagine you are | living in a foreign country, and you don't speak the language. | uiiitugu ynot stl ipuom e Aes uaa tueo ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -308,9 +309,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADING BIBLE | skill of identifying easily any pattern you find in the market and | understand what it tells you to do next. | If you can get this skill, you will be ready to understand and master the | trading strategies and tactics that i'm going to teach you in the next | chapters. | 15 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -328,9 +329,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | The engulfing bar candlestick pattern | The Engulfing bar as it states in its title is formed when it fully engulfs | the previous candle. The engulfing bar can engulf more than one | previous candle, but to be considered an engulfing bar, at least one | candle must be fully consumed. | The bearish engulfing is one of the most important candlestick | patterns. | This candlestick pattern consists of two bodies: | The first body is smaller than the second one, in other words, the | second body engulfs the previous one. See the illustration below: | bearish engulfing bar | opening price | smaller body | Closing price | This is how a bearish engulfing bar pattern looks like on your charts, | this candlestick pattern gives us valuable information about bulls and | bears in the market. | 16 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -348,9 +349,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICK TRADINGBIBLE | In case of a bearish engulfing bar, this pattern tells us that sellers are | in control of the market. | When this pattern occurs at the end of an uptrend, this indicates that | buyers are engulfed by sellers which signals a trend reversal. | See the example below: | bearish engulfing bar | Mar00:001Mar08:001Mar16:002Mar00:002Mar08:002Mar16:005Mar00:005Mar08: | As you can see when this price action pattern occurs in an uptrend, we | can anticipate a trend reversal because buyers are not still in control | of the market, and sellers are trying to push the market to go down. | You can't trade any bearish candlestick pattern you find on your chart; | you will need other technical tools to confirm your entries. | 17 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -368,9 +369,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | We will talk about this in details in the next chapters. Right now, i just | want you to open your charts and try to identify all bearish candlestick | patterns that you find. | The bullish engulfing bar pattern | The bullish engulfing bar consists of two candlesticks, the first one is | the small body, and the second is the engulfing candle, | see the illustration: | bullish engulfing bar | (closing price | smaller body. | opening price | The bullish engulfing bar pattern tells us that the market is no longer | under control of sellers, and buyers will take control of the market. | When a bullish engulfing candle forms in the context of an uptrend, it | indicates a continuation signal. | When a bullish engulfing candle forms at the end of a downtrend, the | reversal is much more powerful as it represents a capitulation bottom. | See the example below: | 18 ",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -388,9 +389,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICK TRADINGBIBLE | Bullish engulfing bar | The example above shows us clearly how the market changes direction | after the formation of a bullish engulfing bar pattern. | The smaller body that represents the selling power was covered by the | second body that represents the buying power. | The color of the bodies is not important. What's important is that the | smaller one is totally engulfed by the second candlestick. | because you will need other factors of confluence to decide whether | the pattern is worth trading or not, i will talk about this in the next | chapters. | What i want you to do now is to get the skill of identifying bearish and | bullish engulfing bar on your charts. This is the most important step | for the moment. | 19 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -408,9 +409,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICK TRADINGBIBLE | TheDoji Candlestickpattern | Doji is one of the most important Japanese candlestick patterns, when | this candlestickforms,ittells us thatthe market opens and closes at | the same price which means that there is equality and indecision | See the example below: | DojiCandlestick | Highest price | closing price | opening price | lowest price | As you can see the opening price is the same as the closing price, this | signal means that the market didn't decide which direction will take. | When this pattern occurs in an uptrend or a downtrend, it indicates | that the market is likely to reverse. | See another example below to learn more: | 20 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -428,9 +429,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | Doji Candlestick | The chart above shows how the market changed direction after the | formation of the Doji candlestick. | The market was trending up, that means that buyers were in control | of the market. | The formation of the Doji candlestick indicates that buyers are unable | to keep price higher, and sellers push prices back to the opening price. | This is a clear indication that a trend reversal is likely to happen. | Remember always that a Doji indicates equality and indecision in the | market, you will often find it during periods of resting after big moves | higher or lower. | When it is found at the bottom or at the top of a trend, it is considered | as a sign that a prior trend is losing its strengths. | 21 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -448,9 +450,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | So if you are already riding that trend it's time to take profits, it can | also be used as an entry signal if it is combined with other technical | analysis | 22 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -468,9 +470,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | The Dragonfly Doji pattern | The Dragonfly Doji is a bullish candlestick pattern which is formed | when the open high and close are the same or about the same price. | What characterizes the dragonfly Doji is the long lower tail that shows | the resistance of buyers and their attempt to push the market up. | See the example below: | Dragonfly Doii | Bullishcandlestick | opening price | closingprice | long tail. | The illustration above shows us a prefect dragonfly Doji. The long | lower tail suggests that the forces of supply and demand are nearing a | balance and that the direction of the trend may be nearing a major | turning point. | See the example below that indicates a bullish reversal signal created | by a dragonfly Doji. | 23 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -488,9 +490,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | DragonflyDoji | In the chart above, the market was testing the previous support level | that caused a strong rejection from this area. | The formation of the dragonfly Doji with the long lower tail shows us | that there is a high buying pressure in the area. | If you can identify this candlestick pattern on your chart, it will help | you visually see when support and demand are located. | When it occurs in a downtrend, it is interpreted as a bullish reversal | signal. | But as i always say, you can't trade candlestick pattern alone, you will | need other indicators and tools to determine high probability | dragonfly Doji signals in the market. | 24 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -508,9 +510,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICK TRADINGBIBLE | TheGravestoneDoji | The Gravestone Doji is the bearish version of the dragonfly Doji, it is | formed when the open and close are the same or about the same | price. | What differentiates the Gravestone Doji from the dragonfly Doji is the | long upper tail. | The formation of the long upper tail is an indication that the market is | testing a powerful supply or resistance area. | See the examplebelow: | Gravestone Doji | Bearishcandlestick | closing price | opening price | 25 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -528,9 +530,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICKTRADINGBIBLE | The image above illustrates a perfect gravestone Doji. This pattern | indicates that while buyers were able to push prices well above the | open. | Later in the day sellers overwhelmed the market pushing the price | back down. | This is interpreted as a sign that bulls are losing their momentum and | the market is ready for a reversal. | See anotherillustrationbelow: | Gravestone Doji | long tail | opening price | closing price | The chart above shows a gravestone Doji at the top of an uptrend, | after a period of strong bullish activity. | The formation of this candlestick pattern indicates that buyers are no | longer in control of the market. For this pattern to be reliable, it must | occur near a resistance level. | 26 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -548,9 +550,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | As a trader, you will need additional information about the placement | and context of the gravestone Doji to interpret the signal effectively. | This is what i will teach you in the next chapters. | 27 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -568,9 +570,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | The morning star | morning star | bearishcandle | bullishcandle | bullishorbearishcandle | The morning star pattern is considered as a bullish reversal pattern, it | often occurs at the bottom of a downtrend and it consists of three | candlesticks: | -The first candlestick is bearish which indicates that sellers are still in | charge of the market. | -The second candle is a small one which represents that sellers are in | control, but they don't push the market much lower and this candle | can be bullish or bearish. | -The third candle is a bullish candlestick that gapped up on the open |  p i un o pog ue fo uiop u aoe pas pue | candlestick holds a significant trend reversal signal. | The morning star pattern shows us how buyers took control of the | market from sellers, when this pattern occurs at the bottom of | 28 | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -588,9 +591,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THECANDLESTICKTRADINGBIBLE | downtrend near a support level, it is interpreted as a powerful trend | reversal signal. | Seetheillustrationbelow: | AUDCHF,Daily 0.75373 0.75658 0.75227 0.75501 | bearish candle | bullish candle | smallbullishcandle | The chart above helps us identify the morning star pattern and how it | is significant when it is formed at the bottom of a downtrend. | As you can see the pattern occurred at an obvious bearish trend. | The first candle confirmed the seller's domination, and the second one | produces indecision in the market, the second candle could be a Doji, | oranyothercandle. | 29 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -608,9 +611,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "THE CANDLESTICK TRADINGBIBLE | But here, the Doji candle indicated that sellers are struggling to push | the market lower. The third bullish candle indicates that buyers took | control from sellers, and the market is likely to reverse. | This is how professional traders analyze the market based on | candlestick patterns, and this is how you will analyze financial markets | if you can master the anatomy of candlestick patterns and the | psychology behind their formations. | 30 | KFX | KohanFx.com",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

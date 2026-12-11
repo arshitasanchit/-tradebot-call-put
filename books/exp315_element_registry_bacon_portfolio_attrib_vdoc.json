@@ -7,7 +7,7 @@
   "total_pages": 242,
   "fig_pages": 86,
   "structures": 112,
-  "ocr_covered": 10
+  "ocr_covered": 50
  },
  "pages": [
   {
@@ -293,9 +293,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Extending our standard example in Exhibit 2.9: | Exhibit 2.9Modified Dietz | Market start value31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Assuming the cashflow is at the end of day 14: | 104.4 - 74.2 - 37.1 | -6.9 | = -7.30% | (31 - 14) | 94.55 | 74.2 + | x 37.1 | 31 | Assuming the cashflow is at the beginning of day 14 with 18 full days in the month | left: | 104.4 - 74.2 - 37.1 | -6.9 | = -7.21% | (31 - 13) | 95.74 | 74.2 + | x 37.1 | 31",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -313,9 +313,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 2.10 | True time-weighted end of day cash flow | End of day cash flow assumption: | Marketstartvalue | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Market value end of 14 January | $103.1m | 103.1 - 37.1 | 104.4 | × | 1 = 0.8895 x 1.0126 -1 = -9.93% | 74.2 | 103.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -343,9 +343,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TheMathematicsofPortfolioReturn | 15 | Exhibit 2.11 | True time-weighted start of day cash flow | Start of day cash flow assumption: | Market start value | 31December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Market value start of | 14 January | $67.0m | 67.0 | 104.4 | × | -1 =0.9030× 1.0029 -1 =-9.44% | 74.2 | 67.0 + 37.1 /// Exhibit 2.12 | Time-weighted midday cash flow | Midday cash flow assumption: | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Marketvalue start of | 14 January | $67.0m | Market value end of | 14 January | $103.1m | 37.1 | 67.0 | 103.1 | 2 | 104.4 | × | 1 =0.9030 × 0.9883 × 1.0126 -1 = -9.63% | 74.2 | 37.1 | 103.1 | 67.0+ | 2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -373,9 +373,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "always give the same answer, as can be seen in Exhibit 2.13: | Exhibit 2.13  Unit price method | Market value of portfolio at start of period | 31 December | :$74.2m | Market value of portfolio at end of period | 31 January | $104.4m | Cash flow at end of day 14 | 14 January | $37.1m | Market value of portfolio immediately prior to cash | 114 January | $66.0m | flow | Emerging market index return in January | -7.92% | Index return 31 December to 14 January | -10.68% | Index return 14 January to 31 January | +3.09% | Valuation | Unit price | Units allocated Total units | Start value | 74.2 | 1.0000 | 74.20 | 74.2 | Valuation (14 January) | 66.0 | 0.8895 | 74.2 | Cash fow (14 January) | 37.1 | 0.8895 | 41.71 | 115.9 | End value | 104.4 | 0.9007 | 115.9 | 90.07 | - 1 = -9.93% | 100.00 /// invested. This can generate counter-intuitive results as shown in Exhibit 2.14: | Exhibit 2.14 Time-wei",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -393,9 +393,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TheMathematicsofPortfolioReturn | 17 | Cash flow | 1,000 | Start period 2 | Market value | 1,200 | End period 2 | Marketvalue | 700 | Time-weighted return: | 1,200 - 1,000 | 700 | × | 1 = 16.67% | 100 | 1,200 | Money-weighted return: | 700 - 100 -1,000 | -33.3% | 1,000 | 100+ | 2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -413,9 +413,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "18 | PracticalPortfolioPerformanceMeasurementandAttribution | Exhibit2.15Valuationerror | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Erroneous market value | 14 January | $101.1m | 101.1 - 37.1 | 104.4 | × | 1 = 0.8625x 1.0326 -1 = -10.94% | 74.2 | 101.1 | A significant and permanent difference from the accurate time-weighted return of | -9.93% calculated in Exhibit 2.12.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -453,9 +453,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TheMathematicsofPortfolioReturn | 19 | Exhibit2.16Indexsubstitution | Given an assigned benchmark performance of -10.68% up to the point of cash | fow and using the data from Exhibit 2.10, the estimated valuation at the date of | the cash flow is: | 74.2 × (1 - 10.68%) = 66.28 | Therefore the approximate time-weighted return is: | 66.28 | 104.4 | × | 1 = 0.8932 × 1.0099 -1 = -9.80% | 74.2 | 66.28+37.1 | In Exhibit 2.16 the index is a good estimate of the portfolio value and,therefore,the /// return than,say,the modifiedDietz or IRR. | Exhibit2.17Index substitution | Using an index return of -7.90% to estimate the portfolio value at the point of | cash flow: | 74.2 × (1 - 7.9%) = 68.34 | Therefore the approximate time-weighted return is: | 68.34 | 104.4 | × | 1 = 0.9210 x 0.9901 -1 = -8.81% | 74.2 | 68.34+37.1 | Regressionl | L(orBmethod) /// manager. | Exhibit 2.18 Regression method | Ag",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -476,9 +476,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The Mathematics of Portfolio Return | 21 | Exhibit 2.19 Analyst's test | Market start value | 31 December | $74.2m | Market end value | 31 January | $104.4m | External cash flow | 14 January | $37.1m | Index return in January | -7.92% | Index return (31 December to 14 January) | -10.68% | Index return (14 January to 31 January) | +3.09% | Final value of notional fund: | Vn = (74.2 × (1 - 0.1068) + 37.1) × 1.0309 = 106.57 | CT = 37.1 | /31 -18 | Cw = 37.1 x | 15.56 | 31 | 104.4 - (37.1 - 15.56) | TWA = | × (1 - 0.0792) - 1 | 106.57 - (37.1 - 15.56) | 82.86 | TWA : |  × 0.9288 - 1 = -9.49% | 85.03 | The advantage of these three approximate methods is that a time-weighted return may",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -499,9 +499,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "prices,as illustrated in Exhibit 2.20: | Exhibit 2.20 Late trading | Start portfolio value | $5,000,000 | Units in issue | 10,000,000 | Start unit price | 0.50 | End portfolio value | $5,250,000 | Units in issue | 10,000,000 | End period unit price  | 0.525 | Assume because of administrative error that $500,0o0 should have been allocated | at the start of period. The administrator determines the client should not suffer and | allocates the $500,000 in 1,000,000 units at 0.50: | The final price is now | $5,750,000 | Units in issue | 11,000,000 | Erroneous unit price | 0.5227 | In effect, existing unit holders have been diluted by 0.44%. Units should only be | issued at the current price, 1,000,000 at 0.525 = $525,000. The administrator | should inject $25,000 to correct the error. | This is in effect what happened in the “late trading and market timing’ scandal in US",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -522,9 +523,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Average and annualized returns are calculated in Exhibit 2.21: | Exhibit 2.21Average and annualized returns | Annualreturns: | 2003 | 10.5% | 2002 | -5.6% | 2001 | 23.4% | 2000 | -15.7% | 1999 | 8.6% | Arithmetic average: | 10.5% - 5.6% + 23.4% - 15.7% + 8.6% | 4.24% | 5 | Geometric average or annualized return: | (1.105 × 0.944 × 1.234 × 0.843 × 1.086)1/5 - 1 = 3.3% | It is poor performance measurement practice to annualize returns for periods less than",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -548,9 +549,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 2.22Positive bias | Assume the rate of return is +20% in period 1 and -20% in period 2.Assume also | a start value of f100: | Value at the end of period 1 | 120 | Valueattheendofperiod2 | 96 | 20.0% - 20.0% | The arithmetic average is | = 0% | 2 | The annualized return is | (1.2 × 0.8)1/2 - 1 = -2.02% | -2.02% compounded over the two periods will generate the accurate end value of | f96. | Arithmetic averages are positively biased; if returns are not constant the annualized",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -583,9 +584,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "allof the componentreturns(seeExhibit 2.23): | Exhibit2.23 | Multi-period component returns | Period | Equity | Fixed income | Equity return | Fixedincome | Totalreturn | weight | weight | return | (%) | (%) | (%) | (%) | (%) | Q1 | 20 | 80 | 10.4 | 2.3 | 3.9 | Q2 | 60 | 40 | 3.5 | 1.3 | 2.6 | Q3 | 90 | 10 | -15.7 | 1.4 | -14.0 | Q4 | 30 | 70 | 12.7 | 8.7 | 9.9 | Year | 50 | 50 | 8.6 | 14.2 | 0.8 | In Exhibit 2.23 both the equity and fixed income returns exceed the total return for the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -603,9 +604,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The impact of currency on a single asset portfolio is shown in Exhibit 2.24: | Exhibit 2.24Currency returns | Portfolio value | Exchange rate | Portfolio value | ($) | ($:C) | (C) | Start value | 100* | 1:0 | $100 × 1.0 = C100 | End value | 110** | 1:1 | $110 x 1.1 = C121 | * 100 units of stock priced at $1.0 | ** 100 units of stock priced at $1.1 | Note the dollar buys C1.1 at the end of the period compared with C1.0 at the start; | the dollar has increased in value. | The return of the portfolios in dollars is: | 110 | 1.1 | or a return of 10% | 100 | The currency return is: | 1.1 | 1.1 | or a return of 10% | 1.0 | The return of the portfolio in euros: | 110 x 1.1 | 121 | 1.21 | or a return of 21% | 100 x 1.0 | 100 | Note the portfolio return in Exhibit 2.24 is not the addition of the local return and",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -632,9 +634,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Business isa goodgame-lots ofcompetition and a minimum ofrules.Youkeepscore | withmoney. | AtarifounderNolanBushnell",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -668,9 +670,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The sample index in Table 3.1 is customized to exclude Australia in Exhibit 3.1: | Exhibit 3.1Customized index | Contribution to total return excluding Australia: | 20% x 15.0%+ 4%x-4.21%+ 3%× -3.1% +15%x -10.75%x 35% | x6.7% + 20% × 26.5% =9.04% | Customized index excluding Australia: | 8.77 | =9.04% | 1 - 3% | FromTable3.1currencyreturnsandhedgedifferentialscanbecalculatedforeach /// currencyofanindex: | Exhibit3.2Benchmark currency conversions | Converting the sterling-based customized index in Exhibit 3.1 to an Australian | dollarreturn: | 1.0904 | 1=-5.18% | 1.15 | Fixed weight and dynamizedbenchmarks",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -691,9 +693,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "must be used each quarter. | Exhibit 3.3 Dynamized benchmark | Applying the 50% : 50% weight to the annual returns, the total benchmark return | is: | 50% × 8.56 + 50% x 14.22 = 11.39 | To achieve this return using quarterly data we need to reweight each quarter to | reflect underlying market movements. | 2nd quarter weights: | 50% x 10.4% = 55.2%  50% × 2.3% = 51.15% Total 106.35% | 55.2% | 51.15% | Revised weights | = 51.9% |  48.1% | 106.35% | 106.35% | 3rd quarter weights: | 51.9% x 3.5% = 53.72% 48.1% x 1.3% = 48.72% | Total 102.44% | 53.72% | 48.72% | Revised weights | = 52.44% | = 47.56% | 102.44% | 102.44% | 4th quarter weights: | 52.44% x -15.7% = 44.21% 47.56% x 1.4% = 48.23% Total 92.43% | 44.21% | 48.72% | Revised weights | = 47.83% | = 51.17% | 92.43% | 92.43% | With the revised weights the quarterly benchmark returns compound to 11.39%, | using fixed weights the benchmark r",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -726,9 +728,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Thissimpledifferenceiscrucial,asdemonstratedinExhibit3.4: | Exhibit 3.4 Arithmetic and geometric excess returns | Portfolio start value $1,000,000 | Portfolio end value | $1,070,000 | 1,070,000 - 1,000,000 | = 7% | 1,000,000 | Notional fund start value = $1,0oo,00o (i.e., same as the portfolio start value). For | benchmark performance assume a 5% return. Therefore, notional fund end | value = S1,050,0oo. The portfolio's added value above the benchmark or notional | fund is: | $70,000 - $50,000 = $20,000 | The arithmetic excess return: | $20,000 | = 2% | $1,000,000 | or, alternatively: | 7% - 5% = 2%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -746,9 +748,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Benchmarks | 49 | The geometric excess return or the increase in value of the portfolio compared with | what would have been achieved if invested in the benchmark is: | $1,070,000-$1,050,000 | = 1.9% | $1,050,000 | or | 1.07 | $20,000/$1,050,000 | or | -1 = 1.9% | 1.05 | In other words, the portfolio is 1.9% larger than it would have been had it been | investedinthebenchmark. | Bothversionsof | retilrn | dominatingglobally",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -776,9 +778,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "50 | PracticalPortfolioPerformanceMeasurementandAttribution | Exhibit 3.5Proportionality | Portfolio start value | $1,000,000 | Portfolio end value | $500,000 | Portfolio return | -50% | Notional fund start value | $1,000,000 | Notional fund end value | $250,000 | Notional or benchmark return -75% | Arithmetic excess return = -50% - (-75%) = +25% | 0.5 | Geometricexcessreturn= | -1 =+100% | 0.25 | The geometric excess return correctly demonstrates that the portfolio is double the | size that would have been achieved by investing in the benchmark. | The most convincing argument for using geometric excess returns is their convertibility /// in different currencies: | Exhibit 3.6 Convertibility | In an extension of Exhibit 3.4 let's look at the same portfolio from the perspective | of a client whose base currency is euros (C). Assume a beginning of period | exchange rate of $1 = C1 and an e",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -796,9 +798,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Benchmarks | 51 | or | 1.177 | 22,000/1,155,000 | or | 1.9% | 1.155 | InExhibit3.6we canseethat simplybyexpressing | the same performance in a different",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -816,9 +818,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Compoundability is demonstrated in Exhibit 3.7: | Exhibit 3.7 Compoundability | Assume that the same returns in Exhibit 3.4 are repeated over four quarters. The | portfolio return is: | (1.07) × (1.07) x (1.07) × (1.07) - 1 = 31.1% | The benchmark return is: | %9'17 = I - (s0'1) × (s0'1) × (s0'1) × (s0'1) | The arithmetic excess return over the entire period is: | 31.1% - 21.6% = 9.5% | There is no apparent straightforward link between the individual arithmetic excess | returns for each quarter and the total arithmetic excess return: | 2% + 2% + 2% + 2% ≠ 9.5% | (1.02)× (1.02) × (1.02) × (1.02)-1 ≠9.5% | The geometric excess return over the entire period is: | 1.311 | -1 = 7.8% | 1.216 | The geometric excess return for each finite period can be compounded to calculate | the geometric excess return for the entire period: | %8 = 1 - (610'1) × (610'1) × (610'1) × (610'1)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -836,9 +838,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Moneyislikemuck,notgoodexceptitbespread. | FrancisBacon,1561-1626",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -868,9 +870,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "58 | PracticalPortfolioPerformanceMeasurementandAttribution | Return | B | A | F",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -901,9 +903,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "60 | PracticalPortfolioPerformanceMeasurementandAttribution | MforportfolioB | Return | B | M | Risk (variability) | Figure 4.2M2. /// B | Differer | return | b' | b",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -942,9 +944,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "68 | PracticalPortfolioPerformanceMeasurementandAttribution | M forβ | Return | β=1 | Systematic risk (B) | Figure 4.6M² for β.",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1040,9 +1043,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Never try towalk across a river just becauseit has an average depth of four feet. | MartinFriedman | Definition | Performanceattributionisatechniqueusedtoquantifytheexcessreturnofa",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1079,9 +1082,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PerformanceAttribution | 91 | Selection | Actual | Passive | QuadrantIV | Quadrant II | Actual | Portfolio return | Semi-notional | j=n | i=n | w.xr | Selection | i=1 | Quadrant III | Quadrant I | Passive | Selection notional | Benchmark return | i=n | i=n | W,xr | b： | 二 | W;xb; | i=1 | i=1 | Excess returns due to: | ssetallocati /// Selection | Interaction | W;×(r; -b;) | (w;-W;)x(r;-b;) | b | Benchmark | Allocation | contribution | (w; -W;)xb; | W, xb; | Wi | W | 5.2 | Brinson,HoodandBeebowerattributionmodel.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1109,9 +1112,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Total portfolio, benchmark and notional funds are calculated in Exhibit 5.1: | Exhibit 5.1 Return calculations | i=n | Using the data from Table 5.1 the portfolio return r : | W; X r; is: | i=1 | r=40%× 20%+30%×-5%+30%x 6%=8.3% | i=n | The benchmark return b | W; x b; is: | b = 40% x 10% + 20% × -4% + 40% × 8% = 6.4% | i=n | The allocation notional return bs | W; x b; is: | i=1 | bs = 40% x 10% + 30% x -4% + 30% × 8% = 5.2% | i=n | The selection notional return r's = | W; x r; is: | =1 | rs = 40% × 20% + 20% × -5% + 40% × 6% = 9.4% | The challenge of attribution analysis is to break down and quantify the decisions made /// for the data inTable 5.1: | Exhibit5.2Assetallocation | Total asset (or country) allocation: | bs - b = 5.2% - 6.4% = -1.2% | Individual country asset allocation effects are: | UK equities | (40% - 40%) × 10% =0.0% | Japanese equities (30% - 20%) × -4.0% = -0.4% | US e",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1139,9 +1142,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Using Equation (5.9) stock selection effects are calculated in Exhibit (5.3): | Exhibit5.3Stockselection | Total stock selection: | rs - b = 9.4% - 6.4% = 3.0% | Individual country stock selection effects are: | UK equities | 40% x (20% - 10%) = 4.0% | Japanese equities | 20% x (-5.0% - 4.0%) = -0.2% | US equities | 40% x (6.0% - 8.0%) = -0.8% | Total 4.0% - 0.2% - 0.8% = 3.0% | UK equity performance is very strong, outperforming the benchmark by 10%; the /// demonstratedinExhibit5.4: | Exhibit 5.4Interaction | Total interaction in Table 5.1 is: | r - rs - bs + b = 8.3% - 9.4% - 5.2% + 6.4% = 0.1% | Individual interaction effects are: | UK equities | (40% - 40%) x (20% - 10%) = 0.0% | Japanese equities | % I'0- =(%0'- %0's-) × (%07- %0) | US equities | (30% - 40%) × (6.0% - 8.0%) = 0.2% | Total 0.0% - 0.1% - 0.2% = 0.1%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1162,9 +1165,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Selection | Interaction | (r; -b;)xW; | (r-b;)x(w;-W;) | b | W;x(b; -b) | Allocation | (w;-W;)x(b;-b) | W,xb | (w; -W;)xb | Wi | Wi",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1182,9 +1185,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "RevisedBrinsonandFachlerassetallocationeffectsarecalculatedinExhibit5.5: | Exhibit5.5BrinsonandFachlerassetallocation | bs - b = 5.2% - 6.4% = -1.2% | Individual country asset allocation effects are: | UK equities | (40% - 40%) x (10.0% - 6.4%) = 0.0% | Japanese equities( | (30% - 20%) × (-4.0% - 6.4%) = -1.04% | US equities (30% - 40%) x (8.0% - 6.4%) = -0.16% | Total0.0% - 1.04% - 0.16% = -1.2% | TheimpactinJapaneseequitiesismuchgreater.Inadditiontobeingoverweightin a",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1202,9 +1205,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Selection | w,x(r; -b;) | b | Allocation | W;x(b; -b) | (w;-W;)x(b;-b) | h | W,xb | (w; -W;)xb | W | W;",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1222,9 +1225,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Revised stock selection effects including interaction are calculated in Exhibit 5.6: | Exhibit5.6Stock selectionincludinginteraction | Total stock selection including interaction using the data from Table 5.1 is: | r -bs = 8.3% -5.2% = 3.1% | Individual country stock selection effects are: | UK equities 40% x (20% - 10%) = 4.0% | Japanese equities 30% x (-5.0% - 4.0%) = -0.3% | US equities 30% x (6.0% - 8.0%) = -0.6% | Total 4.0% - 0.3% - 0.6% = 3.1%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1242,9 +1245,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Performance Attribution | 99 | Step III | Portfolio return | i=n | i=1 | Step II | Semi-notional | i=1 | Step I | Benchmark return | i=n | b=∑W,xb; | Figure 5.5 Brinson steps.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1262,9 +1265,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "XIIO1CJ. | Exhibit 5.7 | Geometricassetallocation | Geometric asset allocation for data in Table 5.1 is: | ($q + 1) | 1.052 | 1=-1.13% | (q + 1) | 1.064",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

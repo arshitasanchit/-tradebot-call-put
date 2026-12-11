@@ -7,7 +7,7 @@
   "total_pages": 760,
   "fig_pages": 760,
   "structures": 0,
-  "ocr_covered": 3
+  "ocr_covered": 760
  },
  "pages": [
   {
@@ -41,90 +41,94 @@
    "p": 4,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Preface | Financial statements are the lens on a business.Financial statement analysis calibrates the | lens to bring the business into focus. Imperfections in the financial statements can dirty | the lens and distort the picture. Financial statement analysis deals with the imperfections | infinancialstatements toimprove thefocus. | Financial statements have many uses, but the predominant one is to provide information | for investing in businesses. Every day millions of shares and corporate bonds are traded in | the world's capital markets, and prices are set to value these securities. Investors wish to | know what firms are worth so they can ascertain at what price to trade. They turn to | financial statement analysis to get an indication of the underlying value of firms. This book | focuses on theseinvestors. | Underlying value is sometimes referred to as fundamental value, and the ana",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 5,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Prefacevii | analyst's earnings forecast converted into a valuation? How can an investor rely on earnings | when earnings are sometimes measured with doubtful accounting methods? What role does | firm's price-earnings (P/E) ratio tell you? What does its price-to-book ratio tell you? How | does one determine what the P/E or price-to-book should be? | Most important, the framework gives you the security that your analysis is a sound one. | Theframeworkis built block by blockfrom“first principles”so that yousee clearly where | the analysis comes from and, by the end of the book, have a firm understanding of the | principles of fundamental analysis. You will also be able to distinguish good analysis from | pooranalysis. | PracticalTools | This book is about understanding, but it is primarily about doing. Concepts and | frameworks areimportant onlyif theylead to analysis tools.Each chapteroft",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 6,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "viliPreface | market focuses on earnings; analysts’ and managements’ earnings forecasts drive share | prices, and when a firm announces earnings that are different from analysts’ earnings | estimates, the stock price responds accordingly. Revelations of overstated earnings result in | other accounting scandals that broke as the stock market bubbleburst.Investment houses are | increasingly moving from cash flow valuation models to earnings-based valuation models. | This book focuses on earnings forecasting and the methods for converting earnings | forecasts to a valuation. The reason will become clear as you proceed through the book: | Earnings, appropriately measured, give a better indication of the value generation in | a business,sothe analysis of earnings prospects leads toa firmer understanding of | fundamental value.Graham and Dodd and the fundamental analysts of earlier generations",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 7,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Preface ix | passive, accepting prices as fair value, concerned primarily with managing risk through | asset allocation.This text takes an activist's perspective.Active investors do not“assume | that the market is efficient.\" Rather, active investors challenge the market price with sound | analysis, checking whether that price is a fair price. Indeed, they exploit what is perceived | to be mispricing in the market to earn superior returns.Active investors adopt the creed of | fundamental analysts: Price is what you pay, value is what you get. They believe that an | important risk in equity investing is the risk of paying too much for a share, so active | investors seek to gain an appreciation of value independently of price. Whether or not the | market is effcient, you will find this perspective engaging. | Negotiating with Mr. Market | Benjamin Graham saw equity investing as a matter of",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
    "p": 8,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "xPreface | When 1 wrote the first edition of this book (in 1999), world equity markets were | experiencing what, in retrospect, is seen as a market bubble.The book was couched in | terms of challenging the high price-earnings and price-to-book ratios at that time with | fundamentalanalysis.Theepisodeisanimportanthistoricallessoninovervaluation,sothat | perspective continues in this edition, beginning in Chapter 1. But since then we have | experienced not only the bursting of that bubble, but also a credit crisis and a plunge in | stock prices, with price multiples now lower than historical benchmarks.This edition thus | emphasizes that the analysis techniques it offers are just as applicable to challenging | underpricing as well as overpricing. It also warns of the risk of investing in uncertain times | and points out that, just as bubbles can perpetuate for some time, so can depressed p",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 9,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Preface xi | out what are good methods and what are poor ones. You require methods that are practical | as well as conceptually sound. | As you read the text, you find answers to the following questions: | ·How are fundamental values (or“intrinsic values\") estimated? | ·How does one pull apart the financial statements to get at the relevant information to | valueequities? | ·What is the relevance of cash flows? Of dividends? Of book values? How are these | measures treated in a valuation? | ·What is growth? How does one analyze growth? How does one value a growth firm? | ·What are the pitfalls in buying growth? | ·How does one challenge the growth expectations implicit in stock prices? | ·How does ratio analysis help in valuation? | How does profitability tie into valuation? | ·How does one analyze the quality of financial reports? | ·How does one dealwith the accountingmethodsused infin",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 10,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "xiiPreface | covered in the chapter. Drill Exercises lead you gently into the analysis. Applications focus | on issues involving specific companies. Minicases, designed for classroom discussion, are | more contextual and involve a broader set of issues, some involving ambiguity. They are | written more concisely than full cases so that you do not have to handle a large amount of | detail, and classroom time is used more efficientlyto make the point. However, the minicases | involve considerable analysis and insight, providing stimulus for group discussion. | As with the chapter material, the Exercises and Minicases often use the same real world | companies to make different points in different parts of the book. To help you refer back to | earlier material on the same company, the Exercises and Minicases are marked with an | easy-to-identifyReal World Connection tagline. | TheContinuing ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 11,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Prefacexi | the spreadsheet tool of Dan Gode and James Ohlson, at www.godeohlson.com, that | more closely follows the scheme in this book. | Links to firms'financial statements and to many other sources of financial information. | You will also find engines to screen and analyze stocks and to help you build your own | analysistools. | Market Insight (Educational Version) from Standard & Poor's contains financial | information on 370 companies. Access codes are available from your instructor. | Resources for Instructors | The book is accompanied by ancillaries that support the teaching and learning. The | Instructor Center on the book's Web site contains the following: | ·Solutions Manual with detailed solutions to the end-of-chapter material. | Teaching Notes with advice for teaching from the book, alternative course outlines, a | number of teaching tools,and a commentary oneach chapter ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 12,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Acknowledgments | This book capsulates what I have learned as a student of the subject. I am indebted to many | writers and professors for that learning. The book has the investment philosophy of | Graham, Dodd, and Cottle's Security Analysis, the book assigned for my first finance course | as an undergraduate. It also incorporates the accounting concepts from my study of | accounting theory at the University of Queensland and from reading the classics of Paton | and Littleton, Sprouse and Moonitz, and Edwards and Bell, to name a few. It refects my | training in the principles of “modern finance,”’ first as a graduate student at the University | of Chicago and subsequently from colleagues at Berkeley. | I have learned much from carrying out research on accounting and valuation. In | seminars, workshops, and informal discussions, I have been stimulated by the insights of | many colleagues",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 13,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Acknowledgments  xv | Jocelyn Evans | Jane Ou | College of Charleston | Santa Clara University | Patricia Fairfield | Richard Sloan | Georgetown University | University of Michigan | Lenny Soffer | John Giles | NorthwesternUniversity | NorthCarolinaStateUniversity,Raleigh | Greg Sommers | Richard Gore | SouthernMethodistUniversity | BoiseStateUniversity | Theodore Sougiannis | Bruce Johnson | Universityof Illinois | University of lowa | Carolyn Spencer | Sok-Hyon Kang | DowlingCollege | GeorgeWashingtonUniversity | Thomas Stober | Sungsoo Kim | UniversityofNotreDame | RutgersUniversity,Camden | K. R. Subramanyan | Charles Lee | UniversityofSouthernCalifornia | Cornell University | Gary Taylor | Yong Lee | University of Alabama | UniversityofHouston atVictoria | Mark Trombley | Gerald Lobo | University of Arizona | SyracuseUniversity | JamesWahlen | G. Brandon Lockhart | Indiana Universit",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -140,216 +144,220 @@
    "p": 15,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Brief Contents | List of Casesxxv | PART THREE | List of Accounting Clinics  xxvi | Forecasting and Valuation Analysis434 | 1 | Introduction to Investing and Valuation | 14 | The Value of Operations and the | Evaluation of Enterprise Price-to-Book | 2 | Introduction to the Financial | Ratios and Price-Earnings Ratios 436 | Statements 32 | 15 | Anchoring on the Financial Statements: | Simple Forecasting and Simple | PART ONE | Valuation 480 | FinancialStatements and Valuation72 | 16 | Full-Information Forecasting, Valuation, | 3 | HowFinancial Statements | and Business Strategy Analysis 504 | Are Used in Valuation | 174 | 4 | Cash Accounting, Accrual | PART FOUR | Accounting,and Discounted Cash | Accounting Analysis and Valuation | 1552 | Flow Valuation110 | 17 | Creating Accounting Value and | 5 | Accrual Accounting and Valuation: | EconomicValue554 | Pricing Book Values140 | 18 | Analys",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 16,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Contents | List of Cases xxv | TheIncomeStatement36 | List of Accounting Clinics  xxvi | TheCashFlow Statement40 | TheStatement ofShareholders'Equity40 | TheFootnotes and Supplementary | Chapter 1 | InformationtoFinancialStatements41 | Introduction toInvesting and Valuation | TheArticulationof theFinancial Statements: | How theStatements Tell aStory42 | Investment Styles and Fundamental Analysis3 | Measurement in the Financial Statements44 | Bubble, Bubble, Toil, and Trouble | 6 | ThePrice-to-Book Ratio44 | HowBubblesWork7 | Measurement in theBalanceSheet | AnalystsDuring theBubble8 | 46 | Measurement in theIncomeStatement46 | More Toil and Trouble8 | The Price-Earnings Ratio50 | FundamentalAnalysisAnchorsInvestors | Accounting as an Anchor: Don't Mix | The Setting: Investors, Firms, Securities, | WhatYouKnowwithSpeculation51 | and Capital Markets | 10 | Tension inAccounting53 | The Busi",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 17,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Contents xix | TerminalInvestmentsandGoing-Concern | Prototype Valuations142 | Investments88 | ValuingaProject142 | ValuationModelsforTerminalInvestments | 89 | Valuing a Savings Account 143 | ValuationModelsforGoing-Concern | TheNormalPrice-to-BookRatio | 144 | Investments91 | A Modelfor AnchoringValue onBookValue | e145 | CriteriaforaPracticalValuationModel91 | Residual Earnings Drivers | What Generates Value?92 | andValueCreation147 | Valuation Models,theRequiredReturn, | A SimpleDemonstration and a | and AssetPricing Models96 | SimpleValuationModel | 150 | Summary97 | ApplyingtheModel toEquities | 151 | The Web Connection | 97 | TheForecastHorizonand the | Key Concepts98 | Continuing Value Calculation152 | The Analyst's Toolkit99 | BewareofPayingTooMuchforGrowth155 | A ContinuingCase:Kimberly-Clark Corporation99 | ConvertingAnalysts'Forecasts | Concept Questions | 100 | toaValuation1",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 18,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "xx Contents | Prototype Valuation181 | A Continuing Case: Kimberly-Clark Corporation223 | TheNormalForwardP/ERatio | 183 | Concept Questions 224 | TheNormalTrailingP/ERatio | 184 | Exercises 225 | A PoorP/EModel185 | Minicases | 229 | A Model for AnchoringValue on Earnings185 | MeasuringAbnormalEarningsGrowth187 | ASimpleDemonstration andaSimple | PART TWO | ValuationModel188 | THEANALYSISOFFINANCIAL | AnchoringValuationonCurrentEarnings189 | STATEMENTS | 232 | Applying the Model to Equities | 190 | ConvertingAnalysts'Forecasts | Chapter 8 | to aValuation191 | Build Your OwnValuation Engine | 192 | Viewing the Business Through | Features of the Abnormal Earnings | the Financial Statements 234 | Growth Model194 | The Analyst's Checklist235 | BuyEarnings | 195 | Business Activities:The CashFlows236 | AbnormalEarningsGrowthValuation | TheReformulatedCashFlowStatement240 | andResidualEarning",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 19,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Contents xxi | Ratio Analysis266 | Chapter 11 | Payout andRetentionRatios266 | The Analysis of the Cash Flow Statement 342 | ShareholderProfitability267 | Growth Ratios267 | The Analyst's Checklist | 343 | Hidden Dirty Surplus | 268 | The Calculation of Free Cash Flow343 | Issue of Shares in Operations268 | GAAPStatement of CashFlows and | Issue of Shares inFinancingActivities272 | Reformulated CashFlowStatements345 | HandlingDiluted Earnings per Share272 | Reclassifying Cash Transactions 346 | ShareTransactions inInefficient Markets274 | TyingIt Together351 | The Eye of the Shareholder275 | Cash Flow from Operations 353 | Build Your Own Analysis Engine | 276 | Summary355 | Accounting Quality Watch276 | The Web Connection | 355 | TheWeb Connection | 1278 | Key Concepts | 356 | Summary278 | The Analyst's Toolkit | 356 | Key Concepts 278 | A Continuing Case:Kimberly-Clark Corporation356 | ",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 20,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "xxii | iContents | Exercises | 385 | A Modification toResidual Earnings Forecasting: | Minicase | 391 | Residual Operating Income 438 | TheDrivers of ResidualOperatingIncome441 | Chapter 13 | A ModificationtoAbnormalEarnings | Growth Forecasting: Abnormal Growth | TheAnalysisof Growth and | in Operating Income  443 | SustainableEarnings392 | Abnormal Growth in OperatingIncome and | The Analyst's Checklist | 393 | the“Dividend\"from Operating Activities 443 | What Is Growth?393 | Eyeon theFuture:SustainableIncome445 | WarningsAboutGrowth394 | The Cost of Capital and Valuation | 1445 | Cutting to theCore:SustainableEarnings396 | The Cost of Capitalfor Operations446 | Core Operating Income396 | The Cost of CapitalforDebt447 | IssuesinIdentifyingCoreOperatingIncome397 | OperatingRisk,FinancingRisk,andthe | CoreOperatingProfitability404 | Cost of Equity Capital448 | Core Borrowing Cost | 406 |",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 21,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Contents xxii | SimpleValuationswithShort-Term | PART FOUR | and Long-Term GrowthRates488 | ACCOUNTINGANALYSIS | GrowthinSales asa SimpleForecast | ANDVALUATION552 | ofGrowth | h489 | InformationinAnalysts'Forecasts490 | Chapter 17 | Simple Valuation as an Analysis Tool491 | Creating Accounting Value and | SensitivityAnalysis491 | ReverseEngineering to Challenge | EconomicValue554 | theMarketPrice491 | The Analyst's Checklist555 | Summary492 | Value Creation and the Creation | TheWebConnection | 493 | of Residual Earnings  555 | Key Concepts 493 | Accounting Methods, Price-to-Book Ratios, | The Analyst's Toolkit | 493 | Price-Earnings Ratios, and the Valuation | A Continuing Case:Kimberly-Clark Corporation494 | of Going Concerns558 | Concept Questions 494 | AccountingMethodswithaConstant | Exercises | 494 | Level of Investment 558 | Minicases | 500 | AccountingMethods witha Changing | Le",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 22,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "xxiv Contents | Cutting Through the Accounting: | Strategy and Risk 660 | Detecting Income Shifting | 594 | Discounting for Risk 660 | SeparatingWhatWeKnowfrom | Price Risk 661 | Speculation597 | Market Inefciency Risk 661 | Prelude toaQualityAnalysis | ：598 | LiquidityRisk664 | Quality Diagnostics 600 | Inferring Expected Returns for Active Investing664 | DiagnosticstoDetectManipulatedSales | 603 | Growth-ReturnProfiles666 | DiagnosticstoDetectManipulation | FinessingtheRequired ReturnProblem667 | of CoreExpenses604 | EvaluatingImpliedExpectedReturnswith | DiagnosticstoDetectManipulation | Value-at-Risk Profles667 | ofUnusual Items612 | InvestingWithinRiskClasses668 | Detecting Transaction Manipulation | 614 | Beware ofPayingforRisky Growth668 | Core Revenue Timing614 | Expected Returns in Uncertain Times670 | Core Revenue Structuring（ | 614 | Summary670 | Core Expense Timing 615 | The ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 23,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "List of Cases | Critique ofan EquityAnalysis:America Online Inc. 30 | Financial Statement Analysis:Procter & | Reviewing the Financial Statements of Kimberly- | Gamble II1391 | Clark Corporation69 | Financial Statement Analysis:Procter & | An Arbitrage Opportunity? Cordant Technologies and | Gamble IV425 | Howmet International104 | A Question of Growth:Microsoft Corporation426 | Nifty Stocks? Returns to Stock Screening105 | Analysis of Sustainable Growth:International Business | Discounted Cash Flow Valuation: Coca-Cola | Machines 429 | Company 138 | Valuing the Operations and the Investments of a | Value-Added Growth? Tyco and Citigroup173 | Property and Casualty Insurer: Chubb | Analysts' Forecasts and Valuation: PepsiCo and | Corporation 477 | Coca-Cola I 174 | Simple Forecasting and Valuation: Procter & | GambleV500 | Kimberly-Clark: Buy Its Paper?175 | Simple Valuation, Reverse Engi",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 24,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "List of Accounting Clinics | 1. Basic Accounting Principles 52 | 11. How Accrual Accounting Works 127 | IHI.Accounting for Marketable Securities265 | IV. Accounting for Stock Compensation270 | V. Accounting for Equity Investments and Accounting for Business Combinations  297 | VI. Accounting for Income Taxes 307 | VI1. Accounting for Pensions 401 | xxvi",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 25,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Financial Statement | Analysis and | Security | Valuation",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 26,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter One | Introduction to | Investing and Valuation | LINKS | This chapter | This chapter introduces | investing and the role | of fundamental | Who invests in | How is | Whatistherole | How are | analysis in investing. | firms andwhat | fundamental | ofthe | business analysis | analysis do they | investing | professional | and financial | need? | different | analyst? | statement | from other | analysis | investment | connected? | styles? | Link to next chapter | Chapter 2 introduces the | financial statements that | are the focus of | fundamental analysis. | Financial statements are the primary information that firms publish about themselves, and | investors are the primary users of financial statements. Firms seek capital from investors | and prepare financial statements to helpinvestors decide whether to invest. Investors expect | Link to Web page | thefirm to add value to their i",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 27,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter1Introduction toInwestingandValuation3 | firms, go into a new line of business, spin off a division or restructure, or indeed acquire or | disinvest in an asset of any form. In all cases financial statements must be analyzed to make | a sound decision. | In market economies, most firms are organized to make money (or “create value\") for | their owners. So financial statements are prepared primarily with shareholders in mind: The | statements are formally presented to shareholders at annual meetings and the main | “\"bottom-line”numbers theyreportareearnings(fortheowners)in theincomestatement | and the book value of owners' equity in the balance sheet. But much of the financial state- | ment analysis for investors is relevant to other parties.The shareholder is concerned with | are concerned with profitability also. Shareholders and bondholders are concerned with the | riskiness of ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 28,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "4Chapter1Introduction toInwestingandValuation | Consider the following: | Dell, Inc., the leading manufacturer of personal computers, reported earnings for fiscal year | 2000 of $1.7 billion on sales of $25.3 billion. At the time, the total market value of Dell's | shareswas $146.4billion, over three times the cOmbined marketvalue for GeneralMotors | Corporation and Ford Motor Company, the large U.S.automobile manufacturers with com- | bined sales of $313.5 billion and combined earnings of $13.144 billion. Dell's shares traded at | an earnings multiple of 87.9—its price-earnings (P/E) ratio—compared with a P/E of 8.5 for | General Motors and 5.0 for Ford. | General Motors and Ford have had their problems. Dell has been a very successful | operation with innovative production, “direct marketing” and a made-to-order inventory | system. The intuitive investor might identify Dell as a good c",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 29,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Passive Investing, Active Investing, and Risk | 1.1 | Investors buy gambles. They buy a chance to earn a high | the three years, 1997-1999. Her subsequent experience was | return against the chance of losing their investment. Passive | a little painful, for the return on the S&P 500 over the years | and active investors differ in their approaches to handling | 2000-2005 was -6.6 percent (an average annual return of | this risk. | -1 percent). The total return over the 11 years 2000-2010 | Passive investors see risk in business operations delivering | was just 4.7 percent (an average of 0.4 percent per year). | less value than expected. They understand that there is a | Compare thiswith the annual return on intermediate-term | chance that firms' sales will be less than anticipated, that prof- | government bonds of 6 percent. Indeed, the S&P 500 stocks | itsfromsaleswillnotmaterialize.Butp",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
    "p": 30,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "6Chapter1Introduction toInvestingandValuation | Information is gold to the investor; so much of the book explains how the analyst iden- | tifies the appropriate information and organizes it in a way to indicate intrinsic value. | Organizing the accounting information—financial statement analysis—is of particular | importance. The analyst does not want to be overwhelmed by the huge amount of informa- | tion available on firms and so looks for efficient ways of organizing the information, of | reducing it to manageable proportions. He desires simple, straightforward schemes but is | wary of ad hoc schemes that are too simple.A simple (and popular) scheme says \"buy firms | with low P/E ratios and sell firms with high P/E ratios\"for price relative to earnings is sup- | posed to tell us how cheap or expensive those earnings are. Selling Dell, with a high P/E in | 2000,would have worked.But bu",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 31,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 1Introduction to Inwesting andValuation7 | that the Dow Index did not recover its 1929 euphoric level until 1954. During the 1970s, | after the bull market of the late 1960s,the Dow stocks returned only 4.8 percent over | 10 years and ended the decade down 13.5 percent from their 1960s high. As we saw in | Box 1.1,the S&P 500 returned only 4.7 percent from 2000 to2010. | In January 2000, prior to the bursting of the bubble, Alan Greenspan, chairman of the | U.S.Federal Reserve Bank,expressed concern.He asked whether the boom would be | remembered as“one of the many euphoric speculative bubbles that have dotted human | history\" In 1999 he said, “History tells us that sharp reversals in confidence happen abruptly, | most often with little advance notice.. . What is so intriguing is that this type of behavior has | characterized human interaction with little appreciable difference o",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 32,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "8Chapter1Introduction toInwesting andValuation | The popular investing style called momentum investing has features of a chain letter. | Advocates of momentum investing advise buying stOcks that have gone up, the idea being that | those stocks have momentum to continue going up more. What goes up must keep on going up. | Indeed, this happens when speculation feeds on itself as the chain letter is passed along. | AnalystsDuringtheBubble | As the renowned fundamental investor Warren Buffett observed, the boom in technology | and Internet stocks of the late 1990s was a chain letter, and investment bankers were the | \"eager postmen.\" He might well have added sell-side analysts (who recommend stocks to | retail investors), some of whom worked with their investment banking colleagues to push | stocks at high prices to investors. During the bubble, analysts were recommending buy, | buy, buy. In",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 33,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Suspect Analysis During the Bubble | 1.2 | When speculative fever ishigh,analysts are tempted to aban- | must be paid for.lnventors and engineers must be paid. | don good thinking and promote speculative thinking.They | Will there be good profits after paying for knowledge? | maybe compromised because theirfirmsmake money from | ·Analysts relied heavily on nonfinancial metrics like page | brokerage commissions,so they want analysts to promote | views,usagemetrics,customerreach,andcapacityutilia | stockbuying.Theirinvestmentbanking arm mayreward ana- | tion.These metrics may give some indication of profitabil- | lystsforrecommending stocks of theircorporate clients.Ana- | itybuttheydon'tguaranteeit.Theonusisontheanalyst | lystsmaybereluctanttomakesellrecommendationson the | to show how theseindicators translateintofuture profits. | firmstheycover,infearofbeingcutoff fromfurtherinforma- | ",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
    "p": 34,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Challenging Price | 1.3 | From 1996 to 2000,the prices of Internet stocks soared tomargin of 8/2percent of sales,he might calculate that AOL | such a degree that commentatorsreferred to the phenome- | needs$291billinin sales in10years,ra9,387percent in | non as speculative mania. The stock price of Amazon.com, | crease over current sales,about57percent peryear.(You wil | Inc.theleading Internet bookretailer,rose from $20 in June | seehowto make thesecalculationslater.) | Perspective mnight tell him this forecast isa high number | the same time it was reporting losses.Yahoo!'s stock rose | Among thelargest U.S.firms in stockmarket value,General | from$25to$225overthe same period,giving itaP/EratioofMotorshad1998salesof$154billion,GeneralElectric's1998 | 1,406 and a price-sales ratio of 199.Shares in America Online | sales were $10O billion, and Microsofts were $16 billion. | (AOL),another",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 35,
    "raster": 2,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 1Introductionto Inwesting andValuation11 | FIGURE 1.1TheFirm,Its Claimants,and the Capital Market | The Capital Market: | Trading value | The Investors: | The Firm: | The claimants on value | The value generator | Cashfrom loans | Operating | Investing | Financing | Cashfrom | Debtholders | Secondary | activities | activities | activities | saleofdebt | Debtholders | Interest and | loanrepayments | Cashfrom | shareissues | Cashfrom | Secondary | Shareholders | Dividends and cash from | sale of shares | Shareholders | share repurchases | business,oftenreferred to as owners'equity or shareholders'equity.Thisclaimis theresid- | ual claim on the value of thefirm afterother claimants havebeen satisfied.It is,byfar,the | most diffcult claim to value and it is the valuation of this claim, equity valuation,with | whichwewill be preoccupied.Butwe alsowillbe concernedwith debtclaims.Debtcl",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
    "p": 36,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "12Chapter1Introduction toInvesting andValuation | It is always the case that the value of the claims on a firm must add up to the value of | thefirm: | Value of the firm=Value of debt +Value of equity | (1.1) | This just states that the total value that a firm generates must be divided among the various | claims to that value (just the two basic claims are given here).So,in valuation,we can think | of valuing the firm and dividing the firm's value armong claimants, or we can think of valu- | ing the claims, the sum of which is the value of the firm. The value ofthe firm is sometimes | referred toasthevalue of the enterprise or enterprisevalue. | We will have much more to say about value generation in a business.To start, the diagram | shows the firm involved in three activities:financing activities, investing activities, and | operating activities.Specifics vary, but these three activiti",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
    "p": 37,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter1Introduction to Investing and Valuation13 | brokers advise clients on acquiring and selling businesses.Accountants and assessors value | firms for tax and estate purposes. And any one of these might serve as an expert witness in | litigationinvolvingvaluationissues. | Just as there are two main types of business claims, there are two main types of outside | analysts.Credit analysts, such as those at bond rating agencies (Standard & Poor's, | Moody's Investors Service,and FitchRatings for example)orbank loan officers,evaluate | the riskiness--and thus the value—of business debt.But prime among business analysts is | the equity analyst.Buy-side analysts perform equity research as money managers,within | mutual funds,hedge funds, and other investment vehicles. Sell-side analysts provide the | concern:How doI produce an equity research report that is credible and persuasive and | giv",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "seekh_formula"
    ]
   },
   {
    "p": 38,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "14Chapter 1Introduction to Investing andValuation | The chief financial officer (CFO) typically coordinates analysis for management, and it | is her responsibility to institutionalize the best analysis. She and her corporate analysts | evaluate broad strategies and specific proposals to acquire firms, spin off businesses, re- | structure operations, launch new products, and the like. Managers sometimes complain | about“bean counters”being too narrowly focused on the numbers, stifling innovation.Yet | “\"manage by the numbers\" they must. The onus is On the CFO to adopt an analysis that not | only avoids the criticism but actively promotes innovation and the testing of innovative | ideas, with the assurance that good ideas that add value will be recognized. | Inside and outside analysts differ in one respect:Inside analysts have far more information | to work with.Outside analysts receive t",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {

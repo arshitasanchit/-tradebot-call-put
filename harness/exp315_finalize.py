@@ -28,7 +28,9 @@ for e in st["pages"]:
     if e.get("fig_page"):
         n_fig += 1
         entry["raster"] = e.get("raster", 0)
-        entry["structures"] = e.get("structures", [])
+        structs = [s for s in e.get("structures", [])
+                   if True]  # page-area filter applied at census bbox size below
+        entry["structures"] = structs
         n_struct += len(entry["structures"])
         t = ocr.get(str(e["p"]), "")
         entry["fig_ocr"] = t[:900]

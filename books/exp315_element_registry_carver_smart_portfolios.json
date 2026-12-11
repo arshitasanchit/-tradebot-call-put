@@ -7,7 +7,7 @@
   "total_pages": 582,
   "fig_pages": 235,
   "structures": 93,
-  "ocr_covered": 173
+  "ocr_covered": 201
  },
  "pages": [
   {
@@ -2701,9 +2701,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ALTERNATIVE (%)? | Correlation | 1 year | 2 yrs | 3 yrs | 5 yrs | 7 yrs | 10 yrs | 20 yrs | 50 yrs | 0.25 | 32.0 | 23.0 | 18.4 | 13.7 | 11.6 | 10.0 | 6.9 | 4.3 | 0.50 | 25.0 | 18.0 | 14.9 | 11.2 | 9.8 | 8.0 | 5.6 | 3.6 | 0.75 | 18.0 | 13.0 | 10.6 | 8.2 | 7.3 | 5.6 | 4.1 | 2.6 | 0.80 | 16.0 | 12.0 | 9.2 | 6.2 | 5.0 | 3.6 | 2.3 | 0.85 | 14.0 | 9.9 | 8.2 | 6.4 | 5.4 | 4.3 | 3.0 | 2.0 | 0.90 | 12.0 | 8.2 | 6.6 | 4.9 | 4.4 | 3.6 | 2.5 | 1.6 | 0.95 | 8.2 | 5.5 | 4.7 | 3.6 | 3.0 | 2.5 | 1.8 | 1.1 | Table shows improvement in average arithmetic mean return needed to be 90% sure th",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2724,9 +2724,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Correlation | 1 year | 2 yrs | 3 yrs | 5 yrs | 7 yrs | 10 yrs |  20 yrs | 50 yrs | 0.25 | 9.5 | 9.1 | 8.9 | 8.5 | 8.4 | 8.1 | 7.2 | 5.7 | 0.50 | 9.4 | 9.2 | 8.3 | 8.2 | 8.0 | 7.2 | 6.5 | 4.6 | 0.75 | 9.3 | 8.9 | 7.7 | 7.5 | 7.0 | 6.7 | 5.5 | 4.0 | 0.80 | 9.2 | 8.4 | 8.1 | 8.0 | 6.8 | 5.7 | 5.0 | 3.5 | 0.85 | 9.1 | 8.4 | 6.9 | 6.8 | 6.3 | 6.1 | 4.4 | 2.8 | 0.90 | 8.7 | 7.2 | 6.8 | 6.3 | 5.9 | 5.2 | 3.8 | 2.4 | 0.95 | 7.5 | 6.3 | 6.0 | 5.1 | 4.4 | 3.4 | 2.0 | 0.8 | Table shows the percentage of poor managers who I'd expect to pass the threshold in",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2765,9 +2765,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "FACTORS | High | Average | Low | Low | Average | High | Size | PB | PB | PB | momentum | momentum | momentum | Small | -1.27% | 8.10% | 13.15% | -0.07% | 8.66% | 17.07% | cap | Mid | 2.53% | 5.13% | 7.30% | 0.71% | 5.51% | 8.38% | cap | Large | 2.26% | 4.87% | 4.67% | -0.91% | 3.56% | 5.60% | cap | Low PB: 20% of firms with lowest price:book ratio (cheap). High PB: 20% of firms with highest",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2785,9 +2785,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "VERSUSMARKETCAPWEIGHTED | Equal | Single value | Multiple value | Single momentum | Value plus | Size | weight | factor | factors | factor | momentum | Small | 0.03% | 5.13% | 7.10% | 8.44% | 9.45% | cap | Mid | 0.03% | 2.23% | 3.07% | 2.90% | 3.56% | cap",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2815,9 +2815,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Equal | Single value | Multiplevalue | Single momentum | Valueplus | Size | weight | factor | factors | factor | momentum | Large | 0.03% | -0.17% | 0.05% | 2.07% | 2.50% | cap | Maximum | differenceinannual | management | t fee versus a market cap weighted | ETFtomake /// SMARTBETAFACTORFUND | Equal | Single value | Multiplevalue | Single | Value plus | Size | weight | factor | factors | momentumfactor | momentum | Small | -0.82% | 4.0% | 6.0% | 7.0% | 8.0% | cap | Mid | -0.58% | 1.4% | 2.2% | 1.7% | 2.3% | cap | Large | -0.27% | -0.68% | -0.46% | 1.2% | 1.7% | cap | Maximum difference in annual management fee versus a market cap weighted ETF to make",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2901,9 +2901,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ETFS | Direct or ETF | Buy or sell | $150 | $1.08 | $350 | $1.18 | $500 | $1.25",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2931,9 +2931,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Direct or ETF | Buy or sell | $1,000 | $1.50 | $2,000 | $2 | $5,000 | $3.50 | $10,000 | $5 | $100,000 | $60 | Total cost per year for trade of a gi /// ETFS | ETFs | Directbuy | Direct sell |  buy or sell | 250 | 7.38 | 6.13 | 6.13 | 500 | 8.75 | 6.25 | 6.25 | 1,000 | 11.50 | 6.50 | 6.50 | 2,000 | 17.00 | 7.00 | 7.00 | 5,000 | 33.50 | 8.50 | 8.50 | 10,000 | 62 | 11 | 11 | 100,000 | 580 | 79 | 79 | Total cost per year for trade of a given value (rows) an",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3053,9 +3053,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE74:EXAMPLEOFBREAKEVENCOSTSFORMULTIPLEDIVERSIFICATIONS | Annual benefit | Breakeven cost | MCglobal equitiestoHCweightedDEV/EM (row 6) | 0.24% | 4.8% | MCDEVorEMequitiestoHCweightedregions(row8) | 0.05% | 1% | MC region equities to HC weighted countries (row 10) | 0.06% | 1.2% | Total | 0.35% | 7% | Rownumbersshownrefertotable73.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3160,9 +3160,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE81:FIRSTTRANCHEOFSALES-NOTAXDUE | Status | Tradef | Tradevalue | Canadaequities | Taxfree | -1.6% | 476 | Japanequities | Tax free | -1.4% | 416",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3200,9 +3200,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Status | Trade | Tradevalue | Gold | Tax free | -1.9% | 565 | The best substitution sales that | genera /// TABLE82:SECONDTRANCHEOFSALES-SUBSTITUTIONS | Status | Oldvalue | Newvalue | Taxableprofit | Tradevalue | EMbonds(old:SEML) | Taxable | 1,935 | 2,020 | 85 | 2,020 | Taxable profit equal to difference in old and new values (entire amount sold). /// TABLE83:THIRDTRANCHEOFSALES-TAXABLEREWEIGHTING | Status | Oldvalue | Newvalue | Taxableprofit | Tradevalue | Dev.corp.bonds | Taxable | 2,855 | 2,942 | 42 | 1,428 | Taxable profit based on difference in old and new values, pro-rated by proportion sold (trade",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -3220,9 +3220,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE84:FOURTHTRANCHEOFSALES-TAXABLEREWEIGHTING | Status | Old value | New value | Taxableprofit | Tradevalue | UK equities | Taxable | 851 | 806 | -45 | 806 | Dev.govt.bonds | Taxable | 2,742 | 2,773 | 31 | 2,773 | Dev.corp.bonds | Taxable | 2,855 | 2,942 | 87 | 2,942 | Dev.HYbonds | Taxable | 1,344 | 1,407 | 63 | 1,407 | Taxable profit equal to difference between old and new values (entire amount sold). The Dev",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

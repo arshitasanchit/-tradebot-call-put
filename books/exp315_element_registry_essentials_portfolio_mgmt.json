@@ -7,7 +7,7 @@
   "total_pages": 262,
   "fig_pages": 57,
   "structures": 80,
-  "ocr_covered": 12
+  "ocr_covered": 41
  },
  "pages": [
   {
@@ -462,9 +462,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "State | SecurityA+C | SecurityA+C+B | Security A+C+D | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. /// State | SecurityA+C | SecurityA+C+B | Security A+C+D | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. | i | 38 | 3/15 | 56 | 3/15 | 43 | 3/15 | ii | 34 | 5/15 | 52 | 5/15 | 48 | 5/15 /// Stdev[Ri] | 6.92 | 12.10 | 4.46 | E[lnRi] | 3.360 | 3.713 | 3.749 | Surprisingly, even | though | adding | security | D to thei | initial | (A+C) | portfolio",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -511,9 +511,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "（）1-=（）c | IOABIL2AAL/T. | State | Security A | SecurityB | SecurityC | SecurityD | Payoff | Payoff | Payoff | Payoff | Pro | Pr | Prc | Pro /// ate | SecurityA | Security B | SecurityC | SecurityD | Payoff | Payoff | Prob. | Payoff | Prob. | Payoff | Prob. | Prob. | 20 | 3/15 | 18 | 3/15 | 18 | 3/15 | 5 | 3/15 /// State | SecurityA | SecurityB | SecurityC | SecurityD | Payoff | Prob. | Payoff | Payoff | Prob. | Payoff | Prob. | Prob. | i | 20 | 3/15 | 18 | 3/15 | 18 | 3/15 | 5 | 3/15 | ii | 18 | 5/15 | 18 | 5/15 | 16 | 5/15 | 14 | 4/15 | ili | 14 | 4/15 | 10 | 4/15 | 12 | 4/15 | 14 | 4/15 | iv | 10 | 2/15 | 5 | 2/15 | 12 | 2/15 | 18 | 2/15 | V | 6 | 1/15 | 5 | 1/15 | 8 | 1/15 | 18 | 1/15 | E[R] | 15.47 | 13.27 | 14.27 | 13.00 | Stdev[Ri] | 4.10 | 5.33 | 2.91 | 4.29 | -E[1/(R)] | -0.073 | -0.096 | -0.074 | -0.094 | While under a logarithmic utility function, security A was ranked highest",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -534,9 +534,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ations. | U(Wt+1) | Wt+1 | Figure 2.1 | nple 2.1 we claimed that investors are likely to show a pref",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -554,9 +554,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Whenthisisthecasewesaytheutilityfunctionisstrictly | U(Wt+1) | U(Wt+1+h) | U(E[Wt+1]) | E[U(W+1)] | U(Wt+1-h) | Wt+1-h | E[Wt+1] | Wt+1+h | Figure2.2 | important feature implied by this and similarly shaped felicity",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -577,9 +577,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "e.,arisk-neutralinvestorwillpossessalinearutilityfunction.7 | U(Wt+1) | U(Wt+1+h) | E[U(Wt+1)] | U(E[Wt+1]) | U(Wt+1-h) | Wt+1-h | E[Wt+1] | Wt+1+h | Figure2.3",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -615,9 +615,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "riskpremiumfor anygambleH. | U(Wt+1) | U(E[Wt+1]) | E[U(Wt+1)] | E[Wt+1,H] | CE[Wt+1+H] | E[Wt+1+H] | Figure2.4 | se concepts are illustrated in figure 2.4.Already graphically, the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -659,9 +659,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "DifferenttypesofVNMutilityofwealthfunctions | 0.5 | 0 | -0.5 | 1 | -1.5 | Linear utility | 2 | Log-utility(CRRA=1) | =Power(CRRA=4) | -2.5 | ---Exponential (CARA =1) | Quadratic(trade-off coefficient.Kappa=0.8) | 3 | 0.45 0.55 0.65 0.75 0.85 0.95 1.05 1.151.25 1.35 1.45 1.551.651.75 1.851.95 | Figure 2.5 | gure 2.5 compares these very utility of wealthfunctions under a range",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -679,9 +679,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "er utility). | (Wa)] | (M)n | fwa | [\"M]E | CE(a) | M | Figure2.6 | 2.6shows how risk aversion,here captured",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -723,9 +723,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Stock | μA | StockB | μB | OB | OA | Figure 3.2",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -743,9 +743,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockA | μA | StockB | μB | OB | OA | O | Figure 3.3",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -766,9 +766,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockA | μA | StockB | μB | OB | OA",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -789,9 +789,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "dicatehowanegativecorrelationbetweenstocksmakesitpossib | oit obvious diversification opportunities/payoffs. | 6,00% | 5,00% | 4,00% | Mean | 3,00% | 2,00% | 1,00% | 0,00% | 0,0p% | 5,00% | 10,00% | 15,00% | -1,00% | StandardDeviation | ←rho=0 | ○-rho=0.5 | °rho=-0.5 | re efficient, i.e., the ones with expected return higher than the G",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -809,9 +809,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "StockA | μA | H | StOckB | μB | OB | OA",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -829,9 +829,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "theCAC40,theF'TSEMlB, | respectively).Importantly,we ap- | proach the domestic diversification problem of each of the investors and | do not allow them to diversify outside their national borders, so that each | investorfaces a two-asset menu. | 18% | 16% | 14% | 12% | 10% | DAX | 8% | Ftse Mib | 6% | French 10Y | 4% | Treasury | German10Y | Treasury | 2% | Italian i0Y | Treasury | 0% | 0,0% | 10,0% | 20,0% | 30,0% | 40,0% | France | -'--Germany | Figure 3.6",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -849,9 +849,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "B | E | D",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -935,9 +935,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Average Yearly Returns | 12.0% | 8.0% | 4.0% | 0.0% | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | RecursiveMeanVariance | -4.0% | --Italian Portfolio | ...·US Portfolio | -8.0% | Equally Weighted Portfolio | coefficient ofrisk aversion-K | Cash",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -955,9 +955,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "and 12%peryear that the optimal MV portfolio cannotevenget close to. | AverageYearlyStandardDeviation | 70.0% | RecursiveMeanVariance | 60.0% | --Italian Portfolio | 50.0% | ..USPortfolio | 40.0% | Equally Weighted Portfolio | 30.0% | 20.0% | 10.0% | 0.0% | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 | Coefficient of risk aversion-K | Yet",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1073,9 +1073,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "V1118 | plausible if applied to John. | StockA | StockB | StockC | Cash | Tot. | % | % | % | % | Initialwealth | Total | Total | Total | Total | risky /// StockA | StockB | Stock C | Cash | Tot. | % | % | % | % | ealth | Total | Total | Total | Total | risky | risky | risky | risky | total | 20 | 10 | 20 | 10 | 20 | E0 | 50 | EO /// SCOCRD | cas | Tot. | % | % | % | % | Initial wealth | Total | Total | Total | Total | risky | risky | risky | risky | total | 100 | 30 | 60 | 10 | 20 | 10 | 20 | 50 | 50 | 50 | 50 | 30 | 60 | 10 | 20 | 10 | 20 | 0 | 0 | 50 /// 50 | 30 | 60 | 10 | 20 | 10 | 20 | 0 | 0 | 50 | 150 | 30 | 60 | 10 | 20 | 10 | 20 | 100 | 66.7 | 50 | Of course, these numbers are just made up | anddor |  not reflect any specific /// 111/811 | casecan | plausibly turn | into what follows. | StockA | StockB | StockC | Cash | Tot. | % | % | % | % | Initialwealth | Total | Total | Total",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1129,9 +1129,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "take three possible values: 0, 1/2, and 1 with cumulative probabilities de- | scribedinthetableasfollows: | Z | 0 | 1/2 | 1 | E[z] | Var[z] | FA(z) | 1/4 | 3/4 | 1 | 1/2 | 1/8 | ProbA(z) | 1/4 | 1/2 | 1/4 | FB(z) | 1/2 | 4/5 | 1 | 7/20 | 61/400 | ProbB(z) | 1/2 | 3/10 | 1/5 | Clearly, FA(z) ≤ FB(z) so that A ≥FosD B but ex post, when asset A has a real- | izedrate | alized | Well",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1155,9 +1155,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "F(z) | 1 | FB(z) | FA(z) | y | 1 | Z | Figure4.7 | illustrates the definition of SOSD: A ≥sosD B if and only",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1199,9 +1199,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NegativeExponentialUtilityFunctionSimulationShortselling | Negative Exponential Utility Function -Simulation, No | Allowed | Shortselling | 800% | 100%  | VW CRSP EQUITY INDEX | VW CRSPEQUITY INDEX | %009 | *= 10Y GOVERNMENT BONDS  | = 10Y GOVERNMENT BONDS | 80% | 400%  | 200% | 60% | 0% | 40% |  -200% | 0.1 | 0.2 | 80 | 1.5 | 20 | 400% | 20% | 600% | 0% | -800% | coefficient value | 0.1 | 0.2 | 0.5 | 0.8 | 1.5 | coefficen value | Power UtilityFunction-Simulation, | Power Utility Function-Simulation, | Shortselling Allowed | No Shortselling | 200%  | VW CRSP EQUITY INDEX | 100% | VW CRSP EQUITY INDEX | 150% | = 10Y GOVERNMENT BONDS | *= 10Y GOVERNMENT BONDS | 80% |  100% | 60% | 50% | 40% | 0% | 0.5 | 10 | 15 | 20 | -50% | 20% | -100% | coeficientvalue | 0% | 0.5 | coefcientvale  | 10 | 15 | 20 | Quadratic UtilityFunction-Simulation, | QuadraticUtilityFunction-Simulation, | Shortselling ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1219,9 +1219,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Power Utility Function-ID Bootstrap, | Power Utility Function -IID Bootstrap, | 250% | Shortselling Allowed | No Shortselling | %00 | 200% | VW CRSPEQUITY INDEX | VW CRSP EQUITY INDEX | = 10Y GOVERNMENT BONDS | 150% | 80% | *= 10Y GOVERNMENT BONDS | 100% | 60% | %605 | 0% | 40% | lod | 0.5 | 10 | 15 | 20 | -50%  | 20% | -100% | 0% | -150%  | coefcentvlue | 0.5 | 10 | 15 | 20 | coefficient value | QuadraticUtilityFunction-IIDBootstrap, | QuadraticUtilityFunction-IID Bootstrap, | 500% | Shortselling Allowed | No Shortselling | VW CRSP EQUITY INDEX | 100% | 400% | = 10Y GOVERNMENT BONDS | 300% | 80% | VW CRSP EQUITY INDEX |  200%  | = 10Y GOVERNMENT BONDS | s | 18 | 100% | 60% | 0% | 0.1 | 0.25 | 0.35 | 0.45 | 40% | -100% | 0.5 | 0.8 | -200% | 20% | 300% | 0% | 400% | coefficient value | 0.1 | 0.2 | 0.25  0.35  0.45  0.5 0.8 | 1.5 | 20 | coefficientvalue | Visibly.bothwith | Land | shapeof",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1242,9 +1242,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "fact, these may be parameters to be estimated using statistical methods) is | then N + N + N(N-1)/2 = 0.5N2 + 1.5N. | There are two difficulties with the task of estimating such 0.5N2 + 1.5N in- | puts. The first is purely quantitative: 0.5N2 + 1.5N represents a lot of pa- | rameters for most practically interesting applications of portfolio man- | agement. For instance, with a simple asset menu of 25 different portfolios | or indices (think of some sectorial equity indices, some commodity and re- | al estate indices, and a selection of the most traded maturities in the gov- | ernment bond markets),one faces as a minimum the task to compute | 0.5(25)2+1.5 x 25=350 inputs. | Let's ask how many observations will be needed for such a task. If we fol- | low common practice to consider acceptable saturation ratios(defined as | theratiobetweenthetotalnumber ofobservations acrossallas- | sets/s",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1393,9 +1393,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "five securities and | assume the riskless rate is 0.1% per month: | E[Ri,t+1] | E[Ri,t+1] -Rf | Var[Ei,t+1] | Treynor | Beta | ratio /// E[Ri,t+1] | E[Ri,t+1] -Rf | Beta | Var[i,t+1] | Treynor | ratio | VA | 1.2 | 1.1 | 0.8 | 22 | 1.38 | yB | 0.3 | 0.2 | 0.6 | 8 | 0.33 /// Security D | -0.3 | -0.4 | 0.1 | 11 | -4.00 | SecurityE | 0.8 | 0.7 | 1.1 | 14 | 0.64 | Assuming | that Var[Rm.t+1] | nowt | = 12, we proceed to compute the C; for j = /// 1,2,.,5 | andtherefore | Cj | in the absenceofshortsales. | Treynor | (E[Ri,t+1]-Rf)βi | β² | M | (E[Ri,t+1]-Rf)βi | Cj | 02i | 02 | Var[Eit+1] | 92 /// Treynor | (E[Rit+1]-R')β | 3 | (E[Ri,t+1]-Rf)βi | Cj | Var[Ei,t+1] | i=1 | i=1 | ityA | 1.38 | 0.040 | 0.029 | 0.040 | 0.029 | 0.356 | ityC | 1.15 | 0.230 | 0.200 | 0.270 | 0.229 | 0.864 /// SecurityB | 0.33 | 0.015 | 0.045 | 0.340 | 0.360 | 0.767 | SecurityD | -4.00 | -0.036 | 0.001 | 0.304 | 0.361 ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1416,9 +1416,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "calculations. | Thelastpart of theexample shows that theproceduresused to calculate | the optimal portfolio when short sales are allowed are closely related to | the procedures in the no short sales case.As a first step,all stocks are | ranked by their Treynor ratio, but the cut-off point is still derived from | (5.32)whenthenumeratoranddenominatorofthisequationaresummed | over all assets. Assets that have a Treynor ratio above C* are held long (as | before), but assets with a Treynor ratio C are now sold short. | These techniques can be generalized to the multi-index factor models pre- | sented insection3,seeEltonet al.(2009)and references therein.Howev- | er, the cut-off rate for multi-index models is differentfrom the cut-off rate | for single-index models.For example,assume a multi-index model where | securities are related to a general market index and an industry index. In | thismo",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 30,
   "fig_pages": 22,
   "structures": 0,
-  "ocr_covered": 6
+  "ocr_covered": 13
  },
  "pages": [
   {
@@ -85,63 +85,71 @@
    "p": 10,
    "raster": 3,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Sharpe ratio and CML alpha | The Sharpe ratio is defined as: | (T-1 ∑T=1 RFMv,t) - Rf | SRFMV | 川 | T-1 ∑T=1[RFMV,t -(T-1 ∑T=1 RFMV,t)]² | Sharpe ratio represents the slope of the capital market line and it | measures the most favorable, achievable tradeoff between risk premia | and risk—as measured by total portfolio standard deviation | The Sharpe measure looks at the decision from the point of view of an | investor choosing a ptf. to represent the majority her investments | If an investor desired a risk different from that offered by a given FMV, | she would modify the risk by lending and/or borrowing | The CML alpha is the percentage return difference between the actual | mean realized return of a given ptf. and the expected return that | would be anticipated if the ptf. were efficient and fell on the CML: | s - (uy =-) | AW∞ | CML | 三（T- | RFMV,t - Rf)- | X | t=1 | [(uy-)-u]=- | 2 |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 11,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Treynor ratio | CML alpha measures the plus/minus vs. a naive strategy of investing | in the market ptf. | CML alpha > 0 implies that in mean-standard deviation space, a given | portfolio lies above the CML | E[R,] | Only ptfs. with positive CML | alpha should be bought | In the figure, two pts. receive a | different ranking from the Sharpe | M | ratios and CML alpha criteria | A' | Market portfolio | SR, > SRa, but the CML alpha of A | Rf | exceeds that of B | The Treynor ratio is: | (T-1 ∑T=1 RFMv,t) - Rf | TRFMv = | βFMV | The logic of is that a ptf. should be as close as possible to the Security | Market Line, ideally positioned on it or even above it | The expression measures the portfolio's risk premium per unit of | systematic risk | 11 | Lecture 4:PerformanceMeasurement and Attribution",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 12,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Jensen's alpha | Comparing a portfolio's TR value to a similar measure for the market | portfolio--which equals the market risk premium as the market's beta | equals 1—indicates whether the portfolio would plot above the SML |  The Treynor measure looks at the decision from the point of view of an | investor choosing a ptf. that represents a portion of her financial wealth, | and for which the overall contribution to systematic risk needs to be as | efficient as possible, i.e., rewarded in a way consistent with CAPM | Jensen's alpha extends CML alphas to a CAPM/APT world: the return | difference between the actual mean realized return of a given ptf. and | the return that would be expected if the ptf. were on the SML: | (RFMv,t - Rf) -βFMv | (Rm | = T-1 | -Rf) | FMV | t=1 | t=1 | given portfolio lies above the SML | Jensen's alpha can also be directly estimated and its statistical signif",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 13,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "The information ratio | Another widely used performance measure is Goodwin's (1998) | information ratio (also known as an signal-to-noise ratio) | It measures a portfolio's average return in excess of that of a benchmark | portfolio divided by the standard deviation of this excess return: | IRFMV =  | √T-1 ∑T=1[(RFMv,t - Rf) - βFMv(Rm - Rf)] | Sometimes the numerator is simply stated as the difference between the | appropriate benchmark, the average tracking error | Goodwin (1998) has noted that the Sharpe ratio is a special case of the IR | where the risk-free asset is the benchmark portfolio and should be zero | for passively managed portfolios | Another important tool consists of performance decompositions: | separating skill from luck and different types of skill | The commonly employed performance decomposition is Fama's | (1972): basic premise is that overall performance of a ptf.,",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction",
+    "seekh_formula"
    ]
   },
   {
    "p": 14,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Fama's performance decomposition | Overall Performance = Mean Excess Return = (Portfolio Risk) + (Selectivity) | If there is a difference between the risk level specified by the investor and | the actual risk level adopted by the portfolio manager (in cases where | these are separate individuals), this calculation can be further refined to | Overall Performance = [(lnvestor's Risk) + (Manager's Risk)] + (Selectivity) | E[R] | Skill = selectivity component, | portion of the portfolio's actual | return beyond that available to | E[RA] | Netselectivity | an unmanaged portfolio with | Return from | identical systematic risk | Total | selectivity | Diversification | excess | Return from | E[R'A] | Luck = various forms of risk, | return | manager'srisk | E[RT] | compensated | Returnfrom | investor'srisk | [E[RF] | SML | The Jensen's alpha for some ptf. A is | the height above the SML, A - A' |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 15,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Fama's performance decomposition | E[R] | Is the extra return measured by the | difference A - A' is worth the extra risk? | Compare A with a portfolio with | E[RA] | Netselectivity | a ptf. with the same total | Return from | Total | selectivity | risk, A\" | Diversification | excess | E[R'A] | Return from | Only calculations can isolate | return | manager's risk | E[R] | the coordinates of A\", i.e., you | Returnfrom | investor'srisk | E[RF] | SML | are not supposed to spot it | But A' is efficient and hence on the SML | If A\" has the same risk as A, that has greater | total risk than portfolio A' has, then | Var[RA,t]= β2,Var[Rm] | βT | βA | PA\" | β | This implies that | Var[RA,t] | Var[RA,t] | βA = | = βA | Var[Rm] | Var[Rm] | Hence portfolio A\" is located to the right of the initial ptf. A | This show that | E[RA,t] - E[RA',t] = (E[RA,t] - E[RA\",t]) + (E[RAn,t] - E[RA,t]) | Total sele",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
    "p": 16,
    "raster": 1,
    "structures": [],
-   "fig_ocr": "",
+   "fig_ocr": "Fama's performance decomposition | Net selectivity reveals what part, if any, of the managed ptf. return | comes from selecting securities in % different from the market | The diversification contribution comes from the fact that in order to | increase performance, a manager tends to under-diversify | A ptf. manager that over time tries and gets a large contribution from | net selectivity is said to be an active manager in the cross section | E[R] | The second part of a Fama-style | decomposition occurs to the left | This further decomposition is | E[RA] | Netselectivity | possible only if the customers | Returnfrom | Total | selectivity | Diversification | have specified a desired level | excess | E[R'A] | Return from | manager's risk | E[R] | of pension funds | Return from | investor'srisk | [E[RF] | SML | Assume the manager had been assigned | a systematic target risk level, say, βT |",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {

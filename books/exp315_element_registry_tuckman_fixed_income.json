@@ -7,7 +7,7 @@
   "total_pages": 559,
   "fig_pages": 46,
   "structures": 49,
-  "ocr_covered": 15
+  "ocr_covered": 46
  },
  "pages": [
   {
@@ -598,9 +598,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "88 | FIXEDTNCOMESECURITIES | 2.5% | 2.0% | 1.5% | Yield | 1.0% | 0.5% | 0.0% | -0.5% | May-21 | May-26 | May-31 | May-36 | May-41 | May-46 | May-51 | MaturityDate | FIGURE 3.2 Yields of US Treasury Bonds, as of May 14, 2021.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -618,9 +618,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Returns,Yields，Spreads,andP&LAttribution | 89 | 1.75% | 1.50% | 1.25% | 1.00% | 0.75% | 0.50% | 0.25% | ·Coupon<=5%+Coupon >=5.25% | 0.00% | -0.25% | -0.50% | + | May-21 | May-23 | May-25 | May-27 | May-29 | May-31 | MaturityDate | FIGURE 3.3 Yields of US Treasury Bonds Maturing in Less than 10 Years, as of | May14.2021",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -647,9 +647,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Returns，Yields,Spreads,andP&LAttribution | 93 | 30 | 20 | 10 | Spread (bps) | -10 | -BenchmarkCouponSOFRSpreads | ●-High-CouponSOFRSpreads | -20 | BenchmarkCouponTreasurySpreads | -High-CouponTreasurySpreads | -30 | 0.5 | 1.5 | 2.5 | 3.5 | 4.5 | 5.5 | 6.5 | 7.5 | Term | FIGURE3.4S | Spreads of Selected US TreasuryBonds toBenchmark Treasuries and | SOER | 2021",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -667,9 +667,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "94 | FIXEDINCOMESECURIIIES | 3.0% | 2.5% | BenchmarkTreasuryForwards | 2.0% | SOFRForwards | Rate | 1.5% | R | 1.0% | 0.5% | 0.0%H | -0.5 | 0.5 | 1.5 | 2.5 | 3.5 | 4.5 | 5.5 | 6.5 | 7.5 | Term | FIGURE3.5 | Benchmark Treasury and SOFR Forward Rate Curves,as of May | 14.202.1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -783,9 +783,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "4.0 | 3.5 | ·Liabilities | 。PVLiabilities | 3.0 | ($mm) | 2.5 | Liability | 2.0 | 1.5 | 1.0 | 0.5 | 0.0 | 0 | 10 | 20 | 30 | 40 | 50 | 60 | Term | FIGURE4.10 | Liabilities of aStylizedDefined-BenefitPensionFund.PresentValues",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -818,9 +818,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3.5% | 3.0% | 2.5% | 2.0% | Yield | 1.5% | 1.0% | 0.5% | 0.0% | 0 | 5 | 10 | 15 | 20 | 25 | 30 | Duration | FIGURE4.13 | Yields of theJohnson&JohnsonBonds in Table 4.6Against Their | Durat",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -844,9 +844,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "thetermstructureofon-the-run | IreasuryyieldsonselecteddaysinJune | 15 | 10 | (sdq) | 5 | Yield Change( | 0 | -10 | 6/16/2021 | —0—6/18/2021 | 6/21/2021 | ..6/22/2021 | -15 | 0 | 5 | 10 | 15 | 20 | 25 | 30 | Term | FIGURE 5.1 | Changes in the Term Structure of On-the-Run US Treasury Yields, | Selected | 2021",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -918,9 +918,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CCI | (sdq)0907/10/60 | 15 | 10 | 5 | 2.450sof | 0 | FNP | -10 | Chg | -15 | -20 | -20 | -15 | -10 | -5 | 0 | 5 | 10 | 15 | YldChgTreasury1.625sof11/15/2050(bps) | FIGURE6.1 | Regression of Daily Changes in Yields of the JNJ 2.450s of 09/01/2060",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -962,9 +962,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "164 | 9 | 4 | 2 | Error(bps) | -2 | 4 | -6 | 20-Jan | 19-Feb | 21-Mar | 20-Apr | 20-May | 19-Jun | 19-Jul | FIGURE6.3 | Residuals Using the Regression Coefficients in Table 6.3, in-Sample - | 2021",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1132,9 +1132,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "215 | 1.2 | 0.8 | 0.6 | Coefficient | 0.4 | 0.2 | 0 | -0.2 | 2yr(empirical) | 2yr(model) | -0.4 | 10yr(empirical) | 10yr (model) | -0.6 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 12151720252730 | Term | FIGURE 9.5 | Coefficients of Regressing Zero Coupon Bond Yields of Various Terms",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1167,9 +1167,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "140 | 6% | RiskPremium(left) | 10yrForward(right) | 120 | 5% | 100 | 4% | Basis Points | 80 | 60 | 3% | 40 | 2% | 20 | 1% | -20 | %0 | Jan-14Jan-15Jan-16Jan-17Jan-18Jan-19Jan-20Jan-21Jan-22 | FIGURE9.10 | EstimatedRiskPremium on the10-YearForwardRate.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1202,9 +1202,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Cash | Repo | Mkt | Mkt | Initiation | Bond | Bonds | Trading | Bonds | Repo | Seller | Desk | Buyer | S | $ | Cash | Repo | Mkt | Mkt | Bond | Bonds | Trading | Bonds | Repo | Unwind | Buyer | Desk | Buyer | S | $ | Long Financing.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1225,9 +1225,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Repo | Cash | Mkt | Mkt | Initiation | Bonds | Bonds | B/D | HF | Buyer | $ | S | Repo | Cash | Mkt | Mkt | Bonds | Bonds | Unwind | B/D | HF | Seller | S | ShortFinancing.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1254,9 +1254,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "RepurchaseAgreementsandFinancing | 1,500 | 1,000 | 500 | SBillions | 0 | -500 | ■Assets | -1,000 | Liabilities | -1,500 | -2,000 | /Ds | Foreign | MMFs | Banks | Fed | REITs | Municipal | MFs | B | FIGURE10.7 | US Repo Market as Assets and Liabilities, by Sector, as of March | 2.02.1",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1289,9 +1289,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "RepurchaseAgreementsandFinancing | 687 | 600 | Spread (bps) | 500 | 400 | Specials | 300 | 10-YearS | 200 | 100 | Nov-19 | Feb-20 | May-20 | Aug-20 | Nov-20 | Feb-21 | May-21 | FIGURE10.9 | On-the-Run 10-YearTreasury Special Spread.Sources:Barclays Cap-",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -1309,9 +1309,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0 | IES | 200 | 175 | 1stReopening | 2ndReopening | NewIssue | Series4 | 150 | Series5 | Series6 | SpecialSpread(bps) | Series7 | Series8 | 125 | Series9 | 100 | 75 | 50 | 25 | 0 | 35 | 30 | 25 | 20 | 15 | 10 | 5 | 0 | DaystoNextAuction | FIGURE10.10 | Average 10-Year Treasury Special Spread over the Auction Cycle,",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1344,9 +1344,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "12,000 | 100% | 90% | 10,000 | ? | 80% | ($Millions) | 70% | 8,000 | 60% | Haircut | 6,000 | 50% | Position | 40% | 4,000 | 30% | 20% | 2,000 | ? | 10% | Q | 0% | May-10 Aug-10 Nov-10 Feb-11 Jun-11 Sep-11 Dec-11 Apr-12 | Position | xHaircut-IE | oHaircut-PT | -RosemanFired | -.-Chap.11 | FIGURE10.11 | MF Global Repo-to-Maturity Positions and Margin.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1373,9 +1373,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "250 | TTES | 20% | Average%Dvo1Volume | 15% | 10% | 5% | 0% | 10yrFut | 10yrOTR | 5yrOTR | 30yrFut | 30yrOTR | 5yr Fut | U30yr Fut | 7yr OTR | 3yrOTR | U10yr Fut | 2yr Fut | 30yr Old | 2yr OTR | Dbl Olds | 10yr Old | CTDS | 5yr Old | PO | 3yr Old | 2yr Old | Other Cash | FIGURE11.1 | 1Percent of Total DVO1 Traded in US Treasury Bonds and in US Trea- | 2018",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1396,9 +1396,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "CouponDate | CouponDate | 05/15/21 | 184 days (05/15 to 11/15) | 11/15/21 | TradeDate | 136 days (05/17 to 09/30) | Forward | 05/14/21 | Date | 00/20/21",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1419,9 +1419,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "181days(02/15to08/15) | 184days(08/15/21to02/15/22) | CouponDate | CouponDate | CouponDate | 02/15/21 | 08/15/21 | 02/15/22 | 136days(5/17tp9/30) | 91days | 90days | 46days | (02/15to05/17) | (05/17to08/15)(08/15to | 09/30)",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1481,9 +1481,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NoteandBondFutures | 269 | 170 | 160 | 1.125s of 02/15/31 | Price | 150 | 2.875sof05/15/28 | Price/cf;Futures  | 140 | TYU1 | 130 | 120 | 110 | 100 | 90 | 0.0% | 1.0% | 2.0% | 3.0% | 4.0% | 5.0% | 6.0% | 7.0% | Yieldof2.875sof05/15/28 | FIGURE 11.5 | Quality Option for TYU1 with a Flat Term Structure of Yields, as of | the",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1516,9 +1516,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NoteandBondFutures | 275 | 112 | Price | 110 | 2.875sof05/15/28 | Futures | 108 | 1.125sof02/15/31 | TYU1 | Fwd Price/cf; | 106 | 104 | 102 | 100 | 4.00% | 4.25% | 4.50% | 4.75% | 5.00% | 5.25% | 5.50% | Yieldof2.875sof05/15/2028 | FIGURE11.6 | TYU1Price with Two Deliverable Bonds,as of May 14,2021.Yields | Are",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1542,9 +1542,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "278 | FIXEDINCOMESECURIIIES | 0.15 | DV01 | 2.875s of 05/15/28 | 0.13 | -1.125sof02/15/31 | Futures | TYU1 | 0.11 | DV01/cf;F | 0.09 | Bond | 0.07 | 0.05 | 0.00% | 1.00% | 2.00% | 3.00% | 4.00% | 5.00% | 6.00% | 7.00% | Yieldof2.875sof05/15/2028 | FIGURE11.8 | DV01 of TYU1 and the DV01s of TwoDeliverable Bonds Divided | byT",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1571,9 +1571,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "282 | FIXEDINCOMESECURIIIES | 1.60 | 1.40 | 1.20 | 1.00 | Yield (%) | 0.80 | OTYMOCTD | 0.60 | O-FVMOCTD | ·一TUMOCTD | 0.40 | 0.20 | 0.00 | FIGURE11.9 | Yields of CTDBonds intoTYMO,FVMO,and TUMO,fromFebruary | .2020",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1601,9 +1601,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "283 | 25 | 20 | 15 | 10 | Ticks(32nds) | 5 | 0 | -10 | TYMOCTDNetBasis | -15 | TYMOCTDGrossBasis | -20 | -25 | 2/3 | 2/72/112/152/192/232/273/23/63/103/143/183/223/263/30 | FIGURE 11.10 | Net and Gross Basis of CTD into TYM0, from February 3, 2020, | April1.2020 /// 3.00 | 2.50 | 2.00 | Repo Rate( | 1.50 | 1.00 | TYMoImpliedRepo | OFVMoImpliedRepo | 0.50 | TUMoImpliedRepo | SOFR | 0.00 | -0.50 | FIGURE11.11 | Implied Repo Rates of CTD Bonds into TYMO, FVMO, TUMO, and | SOFRfrom | 2020",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1621,9 +1621,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "18 | 16 | 一·一TUMO | 14 | -·FVMO | 12 | TYMO | 10 | 8 | 9 | 4 | 2 | 0 | 2/3 | 2/72/112/152/192/232/273/23/63/103/143/183/223/263/30 | FIGURE11.12 | Richness of CTDBonds intoTYMO,FVMO,and TUMORelative to | 2020",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1647,9 +1647,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "NoteandBondFutures | 287 | 2.50 | 2.00 | 1.50 | Rate | 1.00 | --99thPercentile | O-SOFR | 0.50 | 1stPercentile | 0.00 | -0.50 | FIGURE11.13 | SOFR and 1st and 99th Percentile Repo Rates, from February 3, | 2020.to | April1.2020",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1782,9 +1782,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "$1,662,778 | $1,662,778 | $1,667,333 | Fixed | loating | SOFR | 2/16/22 | 2/16/23 | 2/16/24 | 2/16/25 | rSOER /// 360,000 | 360,000 | 360,000 | Fixed | -[-231,278] | Floating | 6-month | Euribor | 2/16/22 | 8/16/22 | 2/16/23 | 8/16/23 | 2/16/24 | 8/16/24 | 2/16/25 | IGURE13.2 | ReceivingFixed at 0.36%ona100MillionThree-YearFixedversus",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1856,9 +1856,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "342 | FIXEDTNCOMESECURITTES | Defaulter'sIM | Defaulter'sDefaultFund Contribution | CCP Capital | SurvivingMembers | DefaultFundContributions | (Unfunded) Member Assessments | VM Haircutting | VoluntaryActions | CCP Closes | FIGURE13.7 | ExampleofaCCPDefaultWaterfall.StepsAreNotDrawn toScale.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2095,9 +2095,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "per 100 face amount. Price does not increase further, despite the 4.500% | 113 | 112 | 111 | 110 | 109 | Price | 108 | 107 | 106 | .Post-Pandemic·Pre-Pandemic | 105 | 104 | 103 | 0.00 | 0.50 | 1.00 | 1.50 | 2.00 | 2.50 | 3.00 | 5-Year U.S.Treasury Rate (%) | FIGURE15.5 | Prices of FN CA2797 Versus the Five-Year Treasury Rate,from | Noven",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2172,9 +2172,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "haveprice-yieldr | relationshipsthatareclosetolinear.Thesecurvesare | 130 | Santan (pre) | ·Santan (post) | ·BoA(pre) | ·BoA (post) | 125 | + DZ (post) | 120 | Price | 115 | 110 | 105 | 100 | 0.50 | 0.75 | 1.00 | 1.25 | 1.50 | 1.75 | 2.00 | 2.25 | YieldonSantanBonds | FIGURE16.1Prices of the BancoSantander 2.28s of 02/28/2039,the Bank of | 305",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

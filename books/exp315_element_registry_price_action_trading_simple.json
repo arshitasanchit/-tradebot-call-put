@@ -7,7 +7,7 @@
   "total_pages": 115,
   "fig_pages": 114,
   "structures": 113,
-  "ocr_covered": 13
+  "ocr_covered": 17
  },
  "pages": [
   {
@@ -284,9 +284,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "You can pick any indicator, but none of them generate trading signals | along with the price. There will always be some delay compared to the price | (it is commonsense as most of the indicators are derived from the price). | I will take one simple example to explain the same. | Most of you know that EMA crossover is a primary and popular trading | system in the traders' community. | A simple system is a combination of 10 EMA and 50 EMA. A buy signal | is generated when the 10 EMA crosses 50 EMA from the downside, and a | sell signal is generated when the same 10 EMA crosses 50 EMA from the | upside. | / | 3.3485.371 | MA Crossover Trading | 50 | Entrycomeshere | (at121.53) | CrossoverHappened | 10EMA | onthisday | 50EMA | -0 | Image 1.4 - Entry based on M.A. Crossover | If you look at image 1.4, 10 EMA crossed 50 EMA from downside on | 20-May. Hence, an entry will come at 121.53 on 22-M",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -304,9 +304,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Price Action Trading | Resistance | Trend line | Entrycomes | here(120.7) | Decisive | Breakout\" | 1D12:330-5:30 | Image 1.5 - Entry based on Price Action | If you look at image 1.5, there was a decisive break out of the resistance | trend line on 19-May, and the entry would have been on 20-may at 120.7 | level. We would be in the trade 2 days earlier as compared to the M.A. | crossover trading system. | At this stage, one might argue that if we reduce the duration of the M.A. | (for example, from 10 EMA to 5 EMA) in the M.A. crossover system, it | might generate the entry at an early stage. | I do agree with that. But I have a question - Is it a good idea to keep on | adjusting this for every stock/index you trade? Or is it better to focus on the | price, which is simple, yet powerful and gives fantastic Trading results? | Indicators Overcomplicate Trading | How many indicators are ther",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -324,9 +324,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Price Action Vs.Indicator | Price | PriceAction | Trader | Indicator | Price | Indicators | Trader | The next question is which indicator to choose among the big list of | these indicators? | Even if a trader chooses 2-3 indicators, they can come up with different | readings anytime. Isn't it? | Now, don't get me wrong. I don't want to deprecate indicators. My | concern is that people add 4-5 indicators on the chart, wait for some | crossovers or overbought/oversold scenarios, and then pull the trigger. In the | end, they don't even know what instrument they are buying or selling. | After some time, these traders feel bad when they don't see good results, | and then what do they do? | They start looking to add one more indicator in their trading system, | thinking it will fix the problem. It's a vicious cycle! | From the logical perspective, I don't see much difference between a price | ",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -344,9 +344,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Chapter 2 | A Quick Intro to Price Action Trading | What is Price Action? | 'Price Action' means price fluctuations of a stock or index in the given | market. | On any trading day, from open to close, the price keeps on changing. This | variation is nothing but price action. | FTYBAHIKSE | Banknifty5-minchart | Price | Action | Image 2.1 - A Simple Example for Price Action Trading in Bank Nifty | The above image is a Bank nifty 5-minute chart on 24-Dec-2020, and | price varied from 30007 (low) to 30546 (high). This variation is nothing but | 'Price Action.' | What is Price Action Trading? | 'Price Action Trading' is a trading concept in which a trader reads the | chart, and makes subjective trading decisions based on the price movements, | rather than relying on technical indicators or any other factors.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 1413,
   "fig_pages": 677,
   "structures": 649,
-  "ocr_covered": 126
+  "ocr_covered": 163
  },
  "pages": [
   {
@@ -2827,9 +2827,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "110 × 1.54749 -110 × 1.4 = 16.22 | This results in a base currency return of | 16.22 | =9.52%. | 170.5 | Therefore, the hedged return in month 3 is | -5.57%+9.52%=3.94%. | Hedging pound exposure in month 4 requires the sale | of f115 million at a forward rate of 1.39774. | At the end of month 4, the profit in dollars on this | contract is: | 115 × 1.39774 -115 × 1.3 = 11.24 | This results in a base currency return of | 11.24 | = 6.98%. | 161 | Therefore, the hedged return in month 4 is | -15.22%+6.98%=-8.24%.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2847,9 +2847,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Hedging pound exposure in month 5 requires the sale | of f105 million at a forward rate of 1.29790. | At the end of month 5, the loss in dollars on this | contract is: | 105×1.29790-105×1.4 =-10.72 | This results in a base currency return of | -10.72 | =-7.85%. | 136.5 | Therefore, the hedged return in month 5 is | -2.56%-7.85%=-10.42%. | Hedging pound exposure in month 6 requires the sale | of f95 million at a forward rate of 1.39774. | At the end of month 6, the loss in dollars on this | contract is: | 95×1.39774-95×1.4=-0.22",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -2870,9 +2871,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.10 One-month forward rates | $/f spot | $/f one-month | Period | rate | forward rate | Start | 1.5 | 1.49757 | End of | 1.6 | 1.59741 | month 1 | End of | 1.55 | 1.54749 | month 2 | End of | 1.4 | 1.39774 | month 3 | End of | 1.3 | 1.29790 | month 4 | End of | 1.4 | 1.39744 | month 5 | End of | 1.4 | 1.39744 | month 6",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2890,9 +2891,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.11 Hedged portfolio returns | Currency | Base | Hedged | Period | overlay | return | return | return | Month | 6.67% | -6.83% | -0.16% | 1 | Month | 6.65% | 2.96% | 9.53% | 2 | Month | -5.57% | 9.52% | 3.94% | 3 | Month | -15.22% | 6.98% | -8.24% | 4 | Month | -2.56% | -7.85% | -10.24% | 5 | Month | -5.26% | -0.16% | -5.24 | 6",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2910,9 +2911,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Currency | Base | Hedged | Period | overlay | return | return | return | Six- | -16.00% | n/a | -11.63% | month | ing market movements. Hedges taken out at the start of | the measurement period will not capture changing expo- | of a currency overlay manager, unless informed differ- | ently, they will be unaware of residual currency expo- | sures caused by underlying local market movements. If | these residual positions are perfectly hedged, then the | only difference between the local return and the hedged | return will be due to interest rate differentials between | the respective currencies. | The theoretically perfect hedge returns for the portfolio in | Table 3.8 are calculated in Exhibit 3.45 and compared to | the hedged returns calculated for the currency overlay | portfolio in Table 3.12.",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2930,9 +2931,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.45 Perfectly hedged returns | Month 1 (1 + 0.0%) × (1 - 0.16%) - 1 = -0.16% | Month 2 (1 + 10.0%)× (1 -0.16%) -1 = 9.82% | Month 3 (1 + 4.55%)x (1 -0.16%) - 1 = 4.38% | Month4 | (1 -8.70%)x (1 -0.16%)-1 = -8.84% | Month 5 (1 -9.52%)×(1 -0.16%) - 1 = -9.67% | Month6 | (1 -5.26%)× (1 -0.16%)-1 =-5.42%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2950,9 +2951,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.12 Hedged versus perfectly hedged returns | Hedged | Perfectlyhedged | Period | return | return | Month1 | -0.16% | -0.16% | Month 2 | 9.53% | 9.82% | Month 3 | 3.94% | 4.38% | Month 4 | -8.24% | -8.84% | Month 5 | -10.24% | -9.67% | Month 6 | -5.24% | -5.42% | Six- | -11.63% | -10.87% | month | The hedged return in month 2 of 9.53% is less than the | perfectly hedged return of 9.82% because there is a resid- | ual unhedged exposure to the falling pound from the un- | derlying market return. The hedged return in month 4 of",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2970,9 +2971,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "-8.24% is greater than the perfectly hedged return of | -8.84% because there is less exposure to the falling pound | due to a negative underlying local market return. | CAUTION | It is virtually impossible to perfectly hedge portfolios; | underlying market values are constantly changing. | against the currency exposures they are aware of, | rather than assumptions of currency exposures based | on the impact of market movements. This will cause | problems for multi-currency attribution as described in | Chapter 6. | CAUTION | Illiquid assets with currency exposure also cause prob- | typically revalued at the end of a measurement period; | overlay managers are simply unaware of the residual",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect"
    ]
   },
   {
@@ -2996,9 +2998,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "end value of sector i | start value of sector i | total cash flow in sector i | cash flow in sector i on day t | weighting ratio in sector i on day t | Then the total portfolio return | i=n | (3.49) | > | w;Xr | i=1 | where: w; = weight of the portfolio in the ith asset class | ivs + ∑ic, xiw, | (3.50) | W;= | Vs + ∑C, x W, | i=n | i=n | Note that ∑ | w;= 1 since | M | Vs and | = | i=n | ∑Eic, x'w, = ∑C, x w, | =1",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3037,9 +3040,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.46 Time-weighted (inflow start of day, outflow end of day) | Inflow start of day, outflow end of day | Market start | 31 December | $74.2m | value | Market end | 31 January | $104.4m | value | Externalinflow | 14 January | $39.5m | External outflow | 14 January | $2.4m | Net external | $37.1m | cash flow | Market value | 14 January | $67.0m (before | start of | inflow) | Market value | 14 January | $103.1m (after | end of | outflow) | 67.0 | 103.1+ 2.4 | 104.4 | 1 =0.9030×0.9906×1.0126-1 =-9.42% | 74.2 | 67.0+ 39.5 | 103.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3060,9 +3063,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.47 Time-weighted (inflow end of day, outflow start of day) | Inflow start of day, outflow end of day | Market start | 31 December | $74.2m | value | Market end | 31 January | $104.4m | value | Externalinflow | 14 January | $39.5m | External outflow | 14 January | $2.4m | Net external | $37.1m | cash flow | Market value | 14 January | $67.0m (before | start of | inflow) | Market value | 14 January | $103.1m (after | end of | outflow) | 67.0 | 103.1 - 39.5 | 104.4 | 1 =0.9030× 0.9845×1.0126-1=-9.98% | 74.2 | 67.0-2.4 | 103.1",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3089,9 +3092,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.48 Timing of cash flow - true time-weighted | Day 1 | Day 2 | Beginning | $100 | $111 | market value | Cash flow | +$10 | -$10 | Actual value | $100.50 | $111.50 | End market | $111 | $102 | value | End of day | 101 | 112 | -1 = 1.91% | × | 100 | 111 | Beginning of | 111 | 102 | day | × | 1=1.908% | 110 | 101 | Intra-day | 111 - 100 - 10 | 102 - 111 + 10 | 1.905% | 100 + 10/2 | 111 - 10/2",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3109,9 +3112,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Day 1 | Day 2 | Differentiated | Inflow (beginning | ×2 -1= 1.818% | of day), outflow | (end of day) | 10 × 1% -1= 2.0% | Inflow (end of | 100 | 101 | day), outflow | (beginning of day) | Actual | 100.5111.5 | 102 | ×： | ×： | -1 = 1.909% | 100 | 110.5101.5 | The end of day method assumes the cash inflow is not | available to the asset manager until the end of day so to | calculate the return on day 1 the cash inflow is excluded | from the end of day valuation, $101. The start value is | $100: a profit of $1 ($101 - $100) on a capital base of $100 | generates a day 1 return of 1.0%. To calculate the return | on day 2 we must assume the cash outflow has not yet oc- | curred; therefore, we have a profit of $1 ($112 - $111) ap- | plied to a capital base of $111 = 0.901%.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3138,9 +3141,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.13 Time-weighted timing assumption methodologies | Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | End of day | 6 | 1. Most | 1. Potential | common | zero de- | 2. Simple to | nominator | under- | for inflows | stand | 3. Good eco- | nomic | rationale | Beginning of | 4 | day | 1. Simple to | 1. Potential | calculate | zero,near | 2. Avoids po- | zero or neg- | tential zero | ative de- | denomina- | nominator | for outflows",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3158,9 +3161,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | tor for | 2.Assumes | inflows | advance no- | tice of cash | flows | Intra-day | 3 | weighting | 1. Simple to | 1. Weak eco- | calculate | nomic | 2. Avoids | rationale | zero, near | zero and | negative | denomina- | tors in | most | circum- | stances",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3178,9 +3181,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | Differentiated | 2 | inflow | 1. Avoids | 1. Structural | (beginning of | zero, near | higher capi- | day) | zero and | tal base, po- | Outflow (end | negative | tentially di- | of day) | denomina- | luting | tors for in- | returns | flows and | 2.Less eco- | outflows | nomic ratio- | nale - more | systems | driven | Differentiated | 1 | inflow (end of | 1. Structural | 1. Potential | day) | lower capi- | zero, near | Outflow | tal base po- | zero or neg- | tentially | ative de-",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3198,9 +3201,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | (beginning of | leveraging | nominator | day) | returns. | for outflows | Might be | 2. Potential | described | zero de- | as | nominator | unethical | for inflows | Actual time | 5 | 1. Technically | 1. Not | the most | practicable | accurate | Rule-based | 1. Can com- | 1. Complex | bine pre- | ferred | method in | specific cir-",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3218,9 +3221,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Author's | ranking | Method | Advantages | Disadvantages | (highest | number | preferred) | cum- | stances | based on | ex-ante | rules | Sub-portfolios | Carve-outs with their own dedicated cash and managed | just like a stand-alone portfolio are called sub-portfolios. | Carve-outs and sub-portfolios are discussed in more detail | in Chapter 7. | Cashsectors | Cash and cash equivalents1 in a portfolio should be mea- | sured using the same methodology as any other asset | within the portfolio. Because the cash sector naturally suf-",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -3247,9 +3250,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.49 Individual equity returns | Company A announced a dividend of $2.50 per share | on 6 July 2022 with an ex-dividend date of 13 July and | a pay date of 27 July. | Closing prices for the month of July for company A are | as follows: | 30 June | $100 | 6 July | $101 | 13 July | $99 | 27 July | $98 | 29 July | $99.50 | 29 July is the last business day of the month. | The money-weighted return for the month of July | using modified Dietz, Equation 3.22, is:",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3267,9 +3270,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Ve -Vs -C | 99.5-100 + 2.5 | 2 | =2.01% | Vs + ∑C,x W, | 31-27 | 99.68 | 100-2.5x | 31 | Using an end of day timing assumption there are only | four calendar days left in the month after the 27 July | pay date. | The time-weighted return for the month of July, using | Equation 3.23, is: | 30 June to 6 July | 101 - 100 | = 1.0% | 100 | 99 + 2.5 -101 | 6 July to 13 July | =0.495% | 101 | Note that the dividend entitlement of $2.50 has been | included in the end value of the return calculation for | the security. | 13 July to 27 July | 98-(99 +2.5)+2.5 | -0.99% | 99 + 2.5",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3287,9 +3291,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Note that the accrual of $2.50 has been reversed but | $2.50 of income has also been received. Note also that | the accrual is included in the start of period value. | 99.5-98 | 27 July to 29 July | =1.53% | 98 | Note that the start value excludes the dividend | payment which in effect was a negative cash flow at | the end of 27 July. | Time-weighted return for July is therefore: | 101 | 101.5 | 100.5 | 99.5 | -1 =2.04% | × | × | × | 100 | 101 | 101.5 | 98",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3319,9 +3324,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.50 Multi-period component returns | Fixed | Fixed | Equity | Equity | Total | Period | income | income | weight | return | return | weight | return | Q1 | 20% | 80% | 2.3% | 10.4% | 3.9% | Q2 | 60% | 40% | 1.3% | 3.5% | 2.6% | Q3 | 90% | 10% | -15.7% | 1.4% | -14.0% | Q4 | 30% | 70% | 8.7% | 12.7% | 9.9% | Year | 50% | 50% | 14.2% | 8.6% | 0.8% | In Exhibit 3.50 both the equity and fixed income returns | exceed the total return for the full year by a considerable | margin. The total return is so low because of the high",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3348,9 +3353,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ing market value is positive. Most asset owners and in- | deed analysts are conditioned to expect positive contribu- | tions from positive returns, but that is only because most | of the time we are dealing with positive market values. | Exhibit 3.51 Negative portfolio values? | Using Equation 3.2: | -1,100-(-1,000)_-100 | =+10.0% | -1,000 | -1,000 | The context is vital. If the portfolio in question was really | part of an aggregate portfolio, then the fact that there was | a positive return but a negative weight (due to its negative | value) correctly generates a negative contribution to the | aggregate portfolio - which is clearly what we would ex- | pect. In effect the negative portfolio is a short holding of | the portfolio in the context of the aggregated portfolio. | It seems unlikely that any negative value portfolios would | persist independently in the long term, as the portfol",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -3377,9 +3383,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Contribution toreturnk,=w;Xr; | (3.51) | However, for multiple periods we must make assumptions | about how contributions to return are compounded over | time. For static portfolios we can make the assumption | that each category or security is compounded with itself; | see Exhibit 3.52 for a simple example of an equally | weighted four-security portfolio. | Exhibit 3.52 Contribution to return - static portfolio | Weight | Return | Contribution | Security 1 | 25% | 9.18% | 2.30% | Security 2 | 25% | 2.23% | 0.56% | Security 3 | 25% | -3.24% | -0.81% | Security 4 | 25% | 4.47% | 1.12% | Total | 100% | 3.16% | 3.16% | In Exhibit 3.52 we can see the contributions for each secu- | rity sum to the total return of the portfolio for the single",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3397,9 +3403,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "period. For dynamic portfolios, category weights and indi- | vidual securities will change in response to transactions | and the assumption of securities continuing to compound | with each other is not valid. Instead for dynamic portfo- | lios we must assume the contribution from each invest- | ment category or security in each period is compounded | with the total portfolio as follows: | n | n | (3.52) | k;= | (+DI×ry了 | t=1 | t=1 | Equation 3.5247 ensures that the contributions for each | category or security over multiple periods adds up to the | total multi-period return. Exhibits 3.53 to 3.56 break down | the static portfolio returns in Exhibit 3.52 into four peri- | ods. Exhibit 3.57 demonstrates the adjusted contributions | assuming contributions are reinvested in the total portfo- | lio rather than compounded with itself.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3417,9 +3423,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.53 Contribution to return - static portfolio - period 1 | Weight | Return | Contribution | Security 1 | 25% | -1.3% | -0.33% | Security 2 | 25% | -0.8% | -0.20% | Security3 | 25% | -2.0% | -0.50% | Security 4 | 25% | 1.7% | 0.43% | Total | 100% | -0.6% | -0.6%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3437,9 +3443,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.54 Contribution to return - static portfolio - period 2 | Weight | Return | Contribution | Security 1 | 24.82% | 1.9% | 0.47% | Security2 | 24.95% | 1.4% | 0.35% | Security3 | 24.65% | 2.5% | 0.62% | Security 4 | 25.58% | 0.4% | 0.10% | Total | 100% | 1.54% | 1.54%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3457,9 +3463,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.55 Contribution to return - static portfolio -period 3 | Weight | Return | Contribution | Security 1 | 24.91% | 2.7% | 0.67% | Security2 | 24.92% | 3.6% | 0.90% | Security3 | 24.88% | -1.2% | -0.30% | Security 4 | 25.29% | 0.6% | 0.15% | Total | 100% | 1.42% | 1.42% | The sum of raw uncompounded contributions, contribu- | tions assuming reinvested in each security (static portfo- | lio) and reinvested in total portfolio (adjusted) are sum- | marised in Table 3.14. Although this is limited data for a | short period, there are a few differences. Note that the un- | compounded contributions do not add up. Both the static | portfolio and adjusted contributions add up but with | slightly different results according to reinvesting assump- | tions. Both results are acceptable, it is difficult to argue | that the static portfolio is incorrect - but the assumption is",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "direction"
    ]
   },
   {
@@ -3477,9 +3484,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "invalid for dynamic portfolios which of course is the nor- | mal situation. | Exhibit 3.56 Contribution to return - static portfolio - period 4 | Weight | Return | Contribution | Security 1 | 25.23% | 5.7% | 1.44% | Security 2 | 25.45% | -1.9% | -0.48% | Security 3 | 24.24% | -2.5% | -0.61% | Security 4 | 25.09% | 1.7% | 0.43% | Total | 100% | 0.77% | 0.77%",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3497,9 +3504,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.57 Adjusted contributions | Security 1 | Period 1 | -0.33% × (1.0154)×(1.0142)× (1.0077) =-0.34% | Period 2 | 0.47%x (1.0142)× (1.0077) = 0.48% | Period 3 | 0.67% x (1.0077) = 0.68% | Period 4 | 1.44% (last period of analysis) | Full | 2.26% | period | Security 2 | Period 1 | -0.20%×(1.0154)× (1.0142)×(1.0077) =-0.21% | Period 2 | 0.35%x (1.0142)x(1.0077) =0.36%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3517,9 +3524,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Period 3 | 0.90% × (1.0077) = 0.90% | Period 4 | -0.48% (last period of analysis) | Full | 0.57% | period | Security 3 | Period 1 | -0.50% × (1.0154)×(1.0142) ×(1.0077) =-0.52% | Period 2 | 0.62%× (1.0142)× (1.0077)=0.63% | Period 3 | -0.30% × (1.0077) = -0.30% | Period 4 | -0.61% (last period of analysis)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3537,9 +3544,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Full | -0.8% | period | Security 4 | Period 1 | 0.43% ×(1.0154)× (1.0142)× (1.0077) =0.44% | Period 2 | 0.10%× (1.0142)× (1.0077) =0.10% | Period 3 | 0.15% × (1.0077) =0.15% | Period 4 | 0.43% (last period of analysis) | Full | 1.13% | period",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3557,9 +3564,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.14 Multiple period contribution to return | Security | Security | Security | Security | Contribution | Total | 1 | 2 | 3 | 4 | Uncompounded | 2.26% | 0.56% | -0.79% | 1.11% | 3.14% | Static portfolio | 2.30% | 0.56% | -0.81% | 1.12% | 3.16% | Adjusted | 2.26% | 0.57% | -0.80% | 1.13% | 3.16% | Total | 3.16% | COMPOSITERETURNS | One of the ways asset managers demonstrate their compe- | tency to manage a particular asset class is to group to- | gether the past performance of a number of similar port- | folios and sub-portfolios and calculate an average or com- | posite return. Composite returns are typically calculated | using one of the following three methods: | 1. Beginning weight | 2. Beginning weight plus weighted cash flows | 3. Aggregate",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -3583,9 +3590,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Table 3.15Composite data | Cash | Cash | Cash | Market | Market | flow | flow | flow | value | value | Portfolio | 5 | 9 | 14 | Return | 30 June | 31 July | July | July | July | (fm) | (fm) | (fm) | (fm) | (fm) | A | 15.7 | 17.1 | 8.92% | B | 29.8 | 32.3 | 8.39% | C | 41.7 | 3.8 | 48.7 | 7.13% | D | 57.0 | -5.6 | 57.1 | 10.75% | E | 205.2 | 49.9* | 275.0 | 8.16% | Total | 349.4 | 3.8 | -5.6 | 49.9* | 430.2 | * Note that the cash flow in Portfolio E on 14 July is de- | fined as a large cash flow for both portfolio E and in the | context of the aggregated composite.",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -3606,9 +3613,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Exhibit 3.58 Composite returns | The return for portfolio E, taking into account the | large cash flow greater than 10%, is: | 208.7 | 275 | × | -1 = 8.16% | 205.2 | (208.7 + 49.9) | Using the beginning market value method, the | composite return is: | 15.7 | 29.8 | 41.7 | 57.0 | 205.2 | × 8.92% + | x 8.39% + | × 7.13% + | ×10.75% + | x8.16%=8.51% | 349.4 | 349.4 | 349.4 | 349.4 | 349.4 | Using the beginning market value plus external cash | flow method, the portfolio weight in the composite is: | 15.7 | Portfolio A | 15.7 + 0 = 15.7 | = 4.2% | 375.98 | 29.8 | Portfolio B | 29.8 + 0 = 29.8 | = 7.9% | 375.98 | 26 | 44.89 | Portfolio C | 41.7 + 3.8 × | 44.89 | 11.9% | 31 | 375.98 | 22 | 53.03 | Portfolio D | 57.0-5.6x | ：53.03 | = 14.1% | 31 | 375.98",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -3626,9 +3633,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "17 | 232.56 | Portfolio E | 205.2 + 49.9 x | 232.56 | 61.9% | 31 | 375.98 | Composite | 349.4 + 3.8 × | 26 | 22 | 17 | 5.6× | + 49.9x | =375.98 | 31 | 31 | 31 | Therefore, using the beginning market value plus | external cash flow method the composite return is: | 8.92%x4.2%+8.39%×7.9%+7.13%×11.9% + 10.75%× 14.1% + 8.16%x 61.9% =8.45% | Using the aggregate method, the composite return is: | First 14-day sub-period return using modified Dietz: | 350.2-3.8+5.6-349.4 | = 0.74% | 9 | 5 | 349.4+ 3.8× | -5.6x | 14 | 14 | Second sub-period return: | 430.2 | -1 =7.52% | 350.2+ 49.9 | Aggregate method total return: | (1 + 0.74%)× (1+7.52%)-1 =8.32%",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {

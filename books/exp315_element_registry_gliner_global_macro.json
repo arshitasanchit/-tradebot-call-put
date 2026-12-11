@@ -7,7 +7,7 @@
   "total_pages": 462,
   "fig_pages": 199,
   "structures": 84,
-  "ocr_covered": 18
+  "ocr_covered": 86
  },
  "pages": [
   {
@@ -547,9 +547,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "The Four Product Groups | Currencies | Equities | Fixed | Commodities | Income | USD, EUR, JPY, GBP, | S&P 500 | United | Oil | AUD, CAD, CHF, BRL, | States | MXN, RUB | Nasdaq | Germany | Gold | Euro Stoxx | Italy | Copper | 50 | Nikkei | Japan | Corn | Shanghai | United | Composite | Kingdom | Bovespa",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -990,9 +990,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Source: Author. | Carry | Value | Foreign Exchange | FX Carry | Relative PPP | Absolute PPP | Equities | Dividend Yield | Book/Price | Sales/Price | FCF/Price | Fixed Income | Carry and Rolldown | Real Rates RV | Current Account% | GDP | Debt/GDP % | Commodities | Futures Curve Carry | Mean reversion ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1010,9 +1010,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "(Contango/Backwardation) | ScarcityShocks | aCliff Asness, Tobias Moskowitz, and Lasse Pedersen, “\"Value and Momentum Everywhere, | JournalofFinance68,no.3(2013):929-985. | ofPDEcom",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1033,9 +1033,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Partners, 2012). | Equity | Commodity | Treasury | Returns | Returns | Returns",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1053,9 +1053,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EquityReturns | 1.00 | Commodity | 0.13 | 1.00 | Returns | TreasuryReturns | 0.16 | -0.11 | 1.00 | The traditional 60% S&P 500 and 40% Barclays U.S. Aggregate Bond",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1127,9 +1127,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Source: Hong Kong Monetary Authority. | Date | Exchange Rate Regime | Features | 1863- | Silver Standard | Silver dollars as legal | November 4, | tender | 1935 | December | Link to Pound Sterling | HK$16 = f1 | 1935 | (December 1935- | November 1967) | Link to pound ste1rling | HK$14.55 = 1 | (November 1967- | June 1972) | July 6, 1972 | Link to the U.S. dollar with ± | HK$5.65 = U.S.$1 | 2.25% intervention bands around | (July 1972-February | a central rate | 1973) | Link to the U.S. dollar | HK$5.65 = U.S.$1 | (July 1972-February | 1973) | November 25, | Free-float | Exchange rates on | 1974 | selected days | HK$4.965 = U.S.$1 | (November 25, 1974) | HK$4.6 = U.S.$1 | (March 6, 1978) | HK$9.6 = U.S.$1 | (September 24, 1983) | October 17, | Link to the U.S. dollar | HK$7.80 = U.S.$1 | 1983 | HK$7.75 = U.S.$1 | (September 1998)",
    "torch_tags": [
-    "structure_only"
+    "direction",
+    "seekh_formula"
    ]
   },
   {
@@ -1147,9 +1148,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "HK$7.75toHK$7.85. | Advantages | Disadvantages | Stable currency | Artificially weak HK$ | Monetary anchor | Lack of monetary policy control | Credibility during crisis | Inflation",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1176,9 +1177,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Source: JP Morgan (May 25, 2012), Credit Suisse (June 12, 2013), Bloomberg, and BCB. | Date | Description | USD/BRL | Level | October | Increase in financial transactions tax (IOF) rate | 1.71 | 19, 2009 | on inflows for equities (including ADRs) and | fixed-income investments from 0% to 2%. | November | Reduction in financial transactions tax (IOF) | 1.72 | 18, 2009 | rate on foreign investment in ADRs from 2% to | 1.5%. | October 4, | Increase of IOF on investments in fixed income. | 1.69 | 2010 | from 2% to 4%. Investments in equities remain | subject to the IOF of 2% (imposed in October | 2009). | October | New increase in IOF tax rate on inflows for the | 1.66 | 18, 2010 | purchase of fixed-income securities, from 4% to | 6%. | January 6, | The central bank imposes reserve requirements | 1.69 | 2011 | on banks' short dollar positions. | January 10, | The reserve requirement will be ",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1196,9 +1197,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "July 8, | BCB reduces the exemption threshold to | 1.55 | 2011 | U.S.$1.0 bn (from U.S.$3.0 bn), in which banks | don't need to pay the 60% reserve requirement | on short U.S.$ positions in the FX spot market. | July 27, | The government extends the IOF collection to | 1.54 | 2011 | FX derivatives. (IOF of 1% is charged on | increases in the net long BRL exposures built | through derivatives from the previous day that | exceed $10 m, applied to the adjusted notional | value; all investors are subject to this new IOF.) | December | Exemption of IOF on foreign equities | 1.81 | 1, 2011 | investment (from 2% to 0%); on venture capital | (from 2% to 0%); on ADR cancellations (from | 2% to 0%) and on nonresident applications in | private bonds with maturity longer than 4 years | (from 6% to 0%) | February 6, | BCB to resume FX spot auction | 1.72 | 2012 | March 1, | Extension of the 6% IOF ta",
    "torch_tags": [
-    "structure_only"
+    "loss_kam"
    ]
   },
   {
@@ -1216,9 +1217,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "December | The maximum term for the advance payment of | 2.11 | 4,2012 | export transactions is extended from 1 year to 5 | years. | December | The government reduces the maturity of loans | 2.10 | 5,2012 | subject to the IOF levy from 2 years to 1 year. | January 30, | The government reduces the tax on financial | 1.99 | 2013 | transactions (IOF) levied on foreign investments | in shares of real estate investment funds from | 6% to 0%. | June 4, | The government reduces the tax on financial | 2.15 | 2013 | transactions (IOF) levied on foreign investments | in fixed income from 6% to 0%. | June 12, | The government withdraws the tax on financial | 2.15 | 2013 | transactions (IOF) levy of 1% on increases in | short positions in financial derivatives whose | settlement value has been affected by FX rate | changes. | Additionally, since carry on the Brazilian real has been so attractive, th",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1272,9 +1273,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Source: IMF and Bloomberg. As of September 2013. | Current Account | Three-Year | Country | 2011 | 2012 | 2013E | 2014E | 2015E | Forecasted | Change | United States | -3.0% | -2.7% | -2.5% | -2.5% | -2.5% | 0.2% | United | -1.5% | -3.8% | -3.6% | -2.8% | -2.6% | 1.2% | Kingdom | Japan | 2.0% | 1.0% | 1.3% | 1.9% | 2.0% | 1.0% | France | -1.8% | -2.2% | -2.0% | -1.8% | -1.5% | 0.7% | Germany | 6.2% | 7.0% | 6.6% | 6.0% | 6.0% | -1.0% | Italy | -3.1% | -0.5% | 0.6% | 1.0% | 1.0% | 1.5% | Canada | -3.0% | -3.7% | -3.0% | -2.6% | -2.3% | 1.4% | Eurozone | 0.1% | 1.4% | 2.1% | 2.1% | 2.3% | 1.0% | China | 2.7% | 2.3% | 2.4% | 2.3% | 2.4% | 0.1% | Max 1.5% | Min -1.0% | Note: Eurozone and China included in G7 for illustrative purposes. |              ",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1295,9 +1296,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Source:AustralianBureauofStatistics. | Country | Amount | Percent | China | $64,856 | 40.7% | Japan | 46,967 | 29.5% | Korea | 22,556 | 14.2% | India | 15,761 | 9.9% | Taiwan | 9,109 | 5.7% | $159,249 | To understand the effect China, Jap",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1345,9 +1346,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "GDP per Capita (PPP | GDP per Capita (Annual | Adjusted) | Growth) | Americas | 2012 | 2012 | United States | 49,965 | 1.5% | Canada | 42,533 | 0.6% | Mexico | 16,731 | 2.7% | Brazil | 11,909 | 0.0% | Argentina a | 17,554 | 7.9% | Europe | United | 36,901 | -0.5% | Kingdom | Germany | 40,901 | 0.6% | France | 36,104 | -0.5% | Italy | 33,111 | -2.7% | Spain | 32,682 | -1.5% | Turkey | 18,348 | 0.9% | Asia | Japan | 35,178 | 2.2% | China | 9,233 | 7.3% | South Korea | 30,801 | 1.6% | Singapore | 61,803 | -1.1% | Australia | 44,598 | 1.8% | Hong Kong | 51,946 | 0.3% | aData for Argentina as of 2011. | Valluation",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1383,9 +1384,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "3M Carry (LIBOR) | 30DVolatility | Carry-to-Risk Ratio | AUD/USD | 2.7% | 8.8% | 0.31x | AUD/EUR | 2.8% | 9.2% | 0.31x | AUD/JPY | 2.8% | 14.3% | 0.20x | AUD/GBP | 2.4% | 8.7% | 0.28x | NZD/USD | 2.6% | 11.8% | 0.22x | NZD/EUR | 2.7% | 10.4% | 0.26x | NZD/JPY | 2.7% | 15.6% | 0.17x | NZD/GBP | 2.3% | 10.7% | 0.22x | USD/BRL | 8.5% | 16.5% | 0.51x | EUR/BRL | 8.6% | 20.3% | 0.42x | JPY/BRL | 8.6% | 22.2% | 0.38x | GBP/BRL | 8.2% | 20.3% | 0.40x | USD/ZAR | 4.9% | 14.5% | 0.34x | EUR/ZAR | 5.0% | 13.8% | 0.36x | JPY/ZAR | 5.0% | 18.0% | 0.28x | GBP/ZAR | 4.6% | 15.6% | 0.30x | USD/RUB | 6.1% | 8.6% | 0.71x | EUR/RUB | 6.2% | 6.2% | 1.00x | JPY/RUB | 6.2% | 13.2% | 0.47x | GBP/RUB | 5.8% | 7.0% | 0.83x | For carry trades, finding the carry-to-risk ratio is useful and so is comparing",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "seekh_formula"
    ]
   },
   {
@@ -1415,9 +1417,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Equity Indices by Region | United | Europe | Asia Ex- | Japan | Emerging | States | Japan | Markets | S&P500 | Euro Stoxx | Shanghai | Nikkei | Bovespa | 50 | Comp | Nasdaq | DAX | Hang Seng | Topix | NIFTY | DJIA | CAC 40 | KOSPI | JASDAQ | Micex&RTS | Russell | FTSE 100 | ASX 200 | MexicoIPC | 2000 | Wilshire | FTSE MIB | NZX 50 | TOP 40 & | 5000 | JALSH | IBEX 35 | BIST30&100 | AEX | JakartaComp | These indices can be traded directionally or as a relative value trade where",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1456,9 +1458,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "TABLE8.2 | ETFs by Category | Countries-Developed | Description | SPY | S&P500 | 000 | Nasdaq | DIA | DJIA | IWM | Russell 2000 | EFA | MSCI | EWA | Australia | EWC | Canada | EWQ | France | EWG | Germany",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1476,9 +1478,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EWP | Spain | EWU | United Kingdom | Countries——-Emerging | Description | FXI | China | EWZ | Brazil | EEM | MSCI Emerging Markets | EWW | Mexico | EWS | Singapore | EWM | Malaysia | EWY | South Korea | EWT | Taiwan | EZA | South Africa | RSX | Russia | INDA | India | U.S. Sectors | Description | XLY | Consumer Discretionary | XLP | Consumer Staples | XLE | Energy | XLF | Financial | XLV | Health Care | XLI | Industrials | XLB | Materials | XLK | Technology | XLU | Utilities | XME | Metals and Mining | GDX | Gold Miners | IYR | Real Estate | XHB | Home Builders | XRT | Retail | U.S. Fixed Income | Description | SHY | 1-3-Year Treasuries | IEI | 3-7-Year Treasuries | IEF | 7-10-Year Treasuries",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

@@ -7,7 +7,7 @@
   "total_pages": 225,
   "fig_pages": 55,
   "structures": 14,
-  "ocr_covered": 48
+  "ocr_covered": 55
  },
  "pages": [
   {
@@ -981,9 +981,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ALGOR | completecodeisinmonteCarloOptimLeverage.m.) | BOX8.1 | We assume that the strategy daily returns are contained in the Nx1 array | ret.WewillusethefirstfourmomentsofrettogenerateaPearsonsystem | distribution，fromwhichanynumberofsimulatedreturnsret_simcanbe | generated. | moments={mean(ret），std(ret），skewmess(ret），kurtosis(ret）}; | [ret_sim,type]=pearsrnd(moments{:}，1ooooo，1）; | Inthe code,ret contains the daily returnsfrom thebacktest of the strat-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1011,9 +1011,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "function with leverage f and a return series R as inputs. | BOX8.2 | An inline function for calculating the compounded growthratebased on | leveragefandreturnperbarofR. | g=inline（`sum(log(l+f*R))/length(R)'，`f'，`R'）; | Plotting g(f)for f=0 tof=23reveals that g(f)does in fact have a maxi- /// optimal f of 19, strikingly close to the Kelly's optimal f of 18.4! | BOX8.3 | Finding the minimum of the negative of the growthrate based on leverage | fand the simulatedreturnsret_sim(sameasfindingthemaximumof the | positivegrowthrate). | minusGsim=@(f）-g(f，ret_sim）; | optimalF=fminbnd(minusGsim，0，24）; | Of course,if you run this program with a different random seed and",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1031,9 +1031,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "returns ret instead of the simulated returns ret_sim. | BOX8.4 | Findingtheminimumofthenegativeofthegrowthratebasedonleveragef | andthehistoricalreturnsret. | minusG=@（f）-g（f，ret）; | optimalF=fminbnd(minusG，0，21）; | weobtaintheoptimalfof18.4,whichisagainthesameastheKellyoptimal f.",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1051,9 +1051,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "notexactlyreproducible.) | BOX8.5 | tocomputemaximumdrawdownswithdifferentleveragesonthesame | simulatedreturnsseriesret_sim. | maxDD=calculateMaxDD(cumprod(1+optimalF/7*ret_sim)-1）; | Of course, setting the leverage equal to this upper bound will only pre-",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1074,9 +1074,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "BOX 8.6 | ComputingGrowthRateUsingCPPI | Assumethereturnseriesisret_simandtheoptimal leverageisoptimalF,both | frompreviouscalculations.Alsoassumethemaximumdrawdownallowedis | -D = -0.5. | g_cppi=0; | drawdown=0; | D=0.5; | for t=1:length(ret_sim) | g_cppi=g_cppi+log(1+ ret_sim (t)*D*optimalF*(1+drawdown)）; | drawdown=min(0，(1+drawdown)*(1+ ret_sim (t)）-1); | end | g_cppi=g_cppi/length(ret_sim);",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -1106,9 +1107,12 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "KEY POINTS | ·Maximization of long-term growth rate: | consider using thehalf-Kelly optimal leverage. | simulations to optimize the growth rate instead of relying on Kelly's | formula. | ·Keeping data-snooping bias in mind, sometimes you can just directly | optimize the leverage based on your backtest returns' compounded | 6 | growth rate. | ·Do you want to ensure that your drawdown will not exceed a preset | maximum,yetenjoythehighestpossiblegrowthrate?Useconstant | proportion portfolio insurance. | ·Stop loss: | ·Stoplosswillusually lower thebacktestperformanceof mean-reverting | strategiesbecauseofsurvivorshipbias,butitcanpreventblackswan | events. | ·Stop loss for mean-reverting strategies should be set so that they are | nevertriggeredinbacktests. | · Stop loss for momentum strategies forms a natural and logical part of | such strategies. | ·Risk indicators: | possible leading indic",
    "torch_tags": [
-    "structure_only"
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
    ]
   },
   {

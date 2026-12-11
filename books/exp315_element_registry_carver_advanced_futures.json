@@ -7,7 +7,7 @@
   "total_pages": 703,
   "fig_pages": 427,
   "structures": 279,
-  "ocr_covered": 88
+  "ocr_covered": 158
  },
  "pages": [
   {
@@ -1535,9 +1535,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Turnover | 7.2 | 6.5 | 6.7 | 6.9 | Skew | -0.19 | -2.15 | -0.15 | -0.01 | Lowertail | 1.65 | 2.07 | 1.54 | 1.51 | Upper tail | 1.21 | 1.37 | 1.37 | 1.30 | Median performance for slow trend filter across co /// Metals | Energy | Ags | Mean annual return | 12.3% | 5.1% | 4.3% | Costs | -0.4% | 一 | -0.4% | -0.3% | Average drawdown | -20.8% | -37.5% | -38.1% | Standard deviation | 22.1% | 21.7% | 20.7% | Sharpe ratio | 0.53 | 0.26 | 0.21 | Turnover | 6.8 | 6.9 | 7.1 | Skew | 0.28 | 0.10 | 0.12 | Lower tail | 1.67 | 1.43 | 1.40 | Upper tail | 1.56 | 1.31 | 1.38 | numbers! Let me try to summarise them:",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1555,9 +1556,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "with different trend filters | Strategy four | Strategy five | Strategy six | (No trend filter) | (Trend filter: Long only) | (Trend filter: Long short) | Meanannualreturn | 15.4% | 16.4% | 18.5% | Costs | -0.8% | -0.7% | -1.1% | Averagedrawdown | -24.7% | -10.4% | -10.7%",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -1575,9 +1576,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Standard deviation | 18.2% | 14.8% | 18.4% | Sharpe ratio | 0.85 | 1.11 | 1.01 | Turnover | 20.7 | 24.1 | 31.6 | Skew | -0.04 | 0.22 | 0.16 | Lower tail | 1.44 | 1.64 | 1.48 | Upper tail | 1.24 | 1.39 | 1.30",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1698,9 +1699,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "and with forecasts | Strategy | Strategy six | Strategy seven | four | Slow trend filter long/short | Slow trend filter with forecasts | Long only | Mean annual | 6.9% | 4.8% | 4.1% | return | Costs | -0.3% | -0.3% | -0.3% | Average drawdown | -18.7% | -25.4% | -31.2% | Standard deviation | 20.9% | 20.9% | 22.9% | Sharpe ratio | 0.32 | 0.21 | 0.18 | Turnover | 2.7 | 7.0 | 8.9 | Skew | -0.09 | -0.01 | 0.18 | Lower tail | 1.56 | 1.53 | 3.80 | Upper tail | 1.29 | 1.31 | 3.09 | The | results | sare slightly | disappointing. We'd | expect | a | modest rise in /// and with forecasts | Strategy | Strategy six | Strategyseven | four | Slowtrendfilterlong/short | Slowtrendfilterwithforecasts | Long only | Meanannual | 15.4% | 18.5% | 21.6% | return | Costs | -0.8% | -1.1% | -1.2%",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1718,9 +1720,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Averagedrawdown | -24.7% | -10.7% | -15.9% | Standarddeviation | 18.2% | 18.4% | 22.5% | Sharperatio | 0.85 | 1.01 | 0.96 | Turnover | 20.7 | 31.6 | 40.1 | Skew | -0.04 | 0.16 | -0.33 | Lowertail | 1.44 | 1.48 | 1.90 | Upper tail | 1.24 | 1.30 | 1.62 | However, as I've pointed out before - and will do so again - we need to be",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1792,9 +1794,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ow trend filters | Strategy four | Strategy seven | Strategy eight | Long only | (with buffering) | (with buffering) | Slow trend long/shortFast trend long/short | Mean annualreturn | 6.9% | 4.0% | 6.5% | Costs | -0.3% | -0.3% | -0.5% | Average drawdown | -18.7% | -30.1% | -28.8% | Standard deviation | 20.9% | 22.6% | 23.6% | Sharpe ratio | 0.32 | 0.19 | 0.27 | Turnover | 2.7 | 8.9 | 16.7 | Skew | -0.09 | 0.14 | 1.00 | Lower tail | 1.56 | 3.29 | 3.35 | Upper tail | 1.29 | 2.63 | 2.99 | n average, the faster trend does seem to be more profitable than the slowe",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1812,9 +1815,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "nd slow trend filters | Strategy four | Strategy seven | Strategy eight | Long only | (with buffering) | (with buffering) | Slow trend long/short | tFast trend long/short | Mean annual return | 15.4% | 21.5% | 24.1% | Costs | -0.8% | -1.0% | -1.7% | Average drawdown | -24.7% | -16.0% | -11.4% | Standard deviation | 18.2% | 22.3% | 22.7% | Sharpe ratio | 0.85 | 0.96 | 1.06 | Turnover | 20.7 | 27.5 | 60.5 | Skew | -0.04 | 0.61 | 0.81 | Lower tail | 1.44 | 1.90 | 1.97 | Upper tail | 1.24 | 1.63 | 1.81 | he | pattern | of（ |  outperformance | continues | for the | aggregated | Jumb",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1871,9 +1875,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "calars for different speeds of tre | Forecast scalars | EWMAC2 | 12.1 | EWMAC4 | 8.53 | EWMAC8 | 5.95 | EWMAC16 | 4.10 | EWMAC32 | 2.79 | EWMAC64 | 1.91",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1891,9 +1895,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "0: Performance for different speeds of trend filter (fast fi | EWMAC2 | EWMAC4 | EWMAC8 | Mean annual return (gross) | 13.0% | 19.6% | 24.1% | Mean annual return (net) | 3.5% | 14.8% | 21.5% | Costs | -9.3% | -4.7% | -2.5% | Average drawdown | -161.7% | -23.1% | -13.0% | Standard deviation | 22.9% | 23.1% | 23.3% | Sharpe ratio | 0.15 | 0.64 | 0.92 | Turnover | 381 | 195 | Skew | 1.32 | 0.75 | 1.48 | Lower tail | 1.94 | 1.98 | 1.84 | Upper tail | 2.28 | 2.15 | 2.11 | Annualised alpha (gross) | 10.2% | 15.9% | 19.4% | Annualised alpha (net) | 0.9% | 11.2% | 16.9% | Beta | 0.17 | 0.25 | 0.32 | d Jumbo portfolio results with buffering and forecast scaling.",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1911,9 +1916,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "31: Performance for different speeds of trend filter (slow fi | EWMAC16 | EWMAC32 | EWMAC64 | (Strategy 8) | (Strategy 7) | Mean annual return (gross) | 25.8% | 24.4% | 22.5% | Mean annual return (net) | 24.1% | 23.2% | 21.5% | Costs | -1.7% | -1.2% | -1.0% | Average drawdown | -11.4% | -13.4% | -16.0% | Standard deviation | 22.7% | 22.7% | 22.3% | Sharpe ratio | 1.06 | 1.02 | 0.96 | Turnover | 60.5 | 35.3 | 27.5 | Skew | 0.81 | 0.75 | 0.61 | Lower tail | 1.97 | 1.98 | 1.90 | Upper tail | 1.81 | 1.72 | 1.63 | Annualised alpha (gross) | 19.3% | 17.3% | 14.6% | Annualised alpha (net) | 17.6% | 16.2% | 13.6% | Beta | 0.38 | 0.48 | 0.53 | ted Jumbo portfolio results with buffering and forecast scaling.",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -1931,9 +1937,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "32: Skew measured over different time periods | Daily skew | Weeklyskew | Monthlyskew | Annualskew | EWMAC2 | 0.37 | 0.94 | 1.32 | 1.09 | EWMAC4 | 0.46 | 0.75 | 1.53 | 1.27 | EWMAC8 | 0.26 | 0.60 | 1.48 | 1.10 | EWMAC16 | -0.08 | 0.02 | 0.92 | 1.44 | EWMAC32 | -0.22 | -0.13 | 0.75 | 0.94 | EWMAC64 | -0.34 | -0.18 | 0.61 | 0.66",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -1966,9 +1972,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "average correlations | EWMAC2 | EWMAC4 | EWMAC8 | EWMAC16 | EWMAC32 | EWMAC64 | EWMAC2 | 1 | 0.88 | 0.64 | 0.40 | 0.23 | 0.12 | EWMAC4 | 1 | 0.88 | 0.62 | 0.40 | 0.24 | EWMAC8 | 1 | 0.85 | 0.64 | 0.42 | EWMAC16 | 1 | 0.86 | 0.65 | EWMAC32 | 1 | 0.89 | EWMAC64 | 1 | Averageversus | 0.45 | 0.60 | 0.69 | 0.68 | 0.60 | 0.46 | other filters | There is a clear pattern here:",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2023,9 +2029,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "nover | Number of instruments | Turnover, 1 per year | All: 101 | 10 | 96 | 25 | 9 | 50 | 42 | 75 | 22 | 100 | 11 | 150 | 4 | 300 | 1 | strategy three that the turnover figure | m /// Turnover | EWMAC2 | 98.5",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2043,9 +2049,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "EWMAC4 | 50.2 | EWMAC8 | 25.4 | EWMAC16 | 13.2 | EWMAC32 | 7.6 | EWMAC64 | 5.2 | e.For this I will | usearathe",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2075,9 +2081,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ble 36: Forecast weights and FDM for a given set of trend filters | Forecast weight for each rule variation | FDM | EWMAC2,4,8,16,32and64 | 0.167 | 1.26 | EWMAC4,8,16,32and64 | 0.2 | 1.19 | EWMAC8,16,32and64 | 0.25 | 1.13 | EWMAC16,32and64 | 0.333 | 1.08 | EWMAC32and64 | 0.50 | 1.03 | EWMAC64 | 1.0 | 1.0 | otice that none of these FDM is especially high: the trend filters are",
    "torch_tags": [
-    "structure_only"
+    "direction"
    ]
   },
   {
@@ -2095,9 +2101,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ncial | asset classes",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2125,9 +2131,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Equity | Vol | XI | Bond | Mean annual return | 0.7 | 13.3 | 5.2 | 9.5 | Costs | -0.4% | -1.1% | -0.5% | -0.6% | Average drawdown | -29.5% | -25.2% | 39.4% | -20.3% | Standard deviation | 22.1% | 25.9% | 22.8% | 23.1% | Sharpe ratio | 0.03 | 0.51 | 0.19 | 0.43 | Turnover | 15.3 | 11.5 | 15.0 | 13.2 | Skew | 0.62 | 0.20 | 0.95 | 0.79 | Lower tail | 3.60 | 3.16 | 3.59 | 2.86 | Upper tail | 2.57 | 2.43 | 3.08 | 2.81 | Median instrument performance for multiple mom /// modity asset classes | Metals | Energy | Ags | Median | Mean annual return | 8.9 | 8.9 | 5.4 | 5.2% | Costs | -0.5% | -0.5% | -0.4% | -0.5% | Average drawdown | -28.5% | -30.2% | -36.0% | -30.0% | Standard deviation | 24.3% | 25.5% | 22.8% | 23.0% | Sharpe ratio | 0.37 | 0.39 | 0.24 | 0.23 | Turnover | 18.9 | 16.9 | 14.6 | 15.2 | Skew | 2.0 | 0.87 | 1.49 | 0.84 | Lower tail | 3.82 | 3.56 | 3.12 | 3.47 | Upper tail | 4.00 | 3.1",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "seekh_formula"
    ]
   },
   {
@@ -2145,9 +2152,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "and fast trends, multiple trends | Strategy | Strategy seven | Strategy eight | Strategy nine | four | Slow trend | Fast trend | Multiple trend | Long only | long/short | long/short | Mean annual | 15.4% | 21.5% | 24.1% | 25.2% | return | Costs | -0.8% | -1.0% | -1.7% | -1.2% | Average | -24.7% | -16.0% | -11.4% | -11.2% | drawdown | Standard deviation | 18.2% | 22.3% | 22.7% | 22.2% | Sharpe ratio | 0.85 | 0.96 | 1.06 | 1.14 | Turnover | 20.7 | 27.5 | 60.5 | 62.9 | Skew | -0.04 | 0.61 | 0.81 | 0.98",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -2165,9 +2173,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Lowertail | 1.44 | 1.90 | 1.97 | 1.99 | Upper tail | 1.24 | 1.63 | 1.81 | 1.81 | Alpha | 0 | 13.6% | 17.6% | 18.8% | Beta | 1.0 | 0.53 | 0.38 | 0.43 | All strategies have buffering and forecast sizing applied.",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2360,9 +2368,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Turnover | Carry5 | 5.75 | Carry20 | 3.12 | Carry60 | 1.82 | Carry120 | 1.22 | ame method for carry, but /// Performance for different carry span lengths | Carry5 | Carry20 | Carry60 | Carry120 | Mean annual return | 18.9% | 18.3% | 18.5% | 17.7% | Costs | -1.0% | -0.9% | -0.8% | -0.7% | Average drawdown | 18.9% | -21.8% | -19.3% | -20.3% | Standard deviation | 21.7% | 21.1% | 20.8% | 20.4% | Sharpe ratio | 0.87 | 0.87 | 0.89 | 0.87 | Turnover | 28.5 | 20.7 | 16.2 | 13.2 | Left tail | 1.59 | 1.61 | 1.59 | 1.60 | Right tail | 1.51 | 1.48 | 1.45 | 1.51 | Alpha | 19.4% | 18.4% | 17.4% | 15.7% | Beta | -0.01 | 0.01 | 0.09 | 0.15 | Jumbo portfolio results with buffering and forecast scaling.",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2390,9 +2398,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "span | Daily skew | Weeklyskew | Monthly skew | Annualskew | Carry5 | 0.02 | 0.04 | 0.57 | -0.01 | Carry20 | -0.03 | -0.03 | 0.35 | -0.15 | Carry60 | -0.12 | -0.11 | 0.08 | -0.08 | Carry120 | -0.07 | 0.02 | 0.24 | 0.04 | ted Jumbo portfolio results with buffering and forecast scaling. /// iments, after costs | Carry5 | Carry20 | Carry60 | Carry120 | Allinstruments | 0.27 | 0.28 | 0.27 | 0.27 | AIlFX | 0.31 | 0.29 | 0.28 | 0.26",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2410,9 +2418,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "All Vol | 0.64 | 0.61 | 0.48 | 0.46 | AllMetals | 0.26 | 0.25 | 0.26 | 0.21 | All Bonds | 0.40 | 0.46 | 0.45 | 0.52 | Bund, Bobl, Bono | 0.62 | 0.77 | 0.74 | 0.74 | All equities | 0.22 | 0.34 | 0.30 | 0.29 | Non-US equities | 0.22 | 0.34 | 0.31 | 0.31 | All energies | 0.18 | 0.22 | 0.24 | 0.22 | WTI Crude (December only) | 0.53 | 0.47 | 0.36 | 0.28 | All agricultural | 0.16 | 0.17 | 0.10 | 0.00 | Wheat, Corn (December only) | 0.03 | 0.02 | -0.03 | -0.08 | irst few rows show asset classes where I have no | particular | CO",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2430,9 +2438,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "e correlations | Carry5 | Carry20 | Carry60 | Carry120 | Carry5 | 1 | 0.96 | 0.89 | 0.84 | Carry20 | 1 | 0.94 | 0.89 | Carry60 | 1 | 0.96",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2460,9 +2468,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Carry120 | 1 | Average versus other spans | 0.90 | 0.93 | 0.93 | 0.90 | clusion | then, I | will | stick to | my | preferred | method: | use | equal /// and suggested forecast weights for carry | Forecastweight | FDM | Carry5, 20, 60,120 | 0.25 | 1.04 | Carry20,60,120 | 0.333 | 1.03 | Carry60, 120 | 0.5 | 1.02 | Carry120 | 1.0 | 1.0 | ll very low, reflecting the very high | corre",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2490,9 +2498,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "inancial asset classes | Equity | Vol | FX | Bond | Mean annual return | 3.1% | 21.4% | 5.1% | 13.3% | Standard deviation | 9.9% | 36.0% | 18.3% | 27.5% | Sharpe ratio | 0.40 | 0.59 | 0.30 | 0.48 | Median absolute carry (MAC) | 0.12 | 0.67 | 0.21 | 0.41 | Mean return ÷ 20% (AMR) | 0.15 | 1.07 | 0.25 | 0.67 | % Carry realised = AMR ÷MAC | 170% | 160% | 109% | 142% | Percentage long | 86% | 12% | 60% | 81% | Skew | -0.01 | -0.64 | 0.38 | -0.11 | Lower tail | 2.86 | 2.69 | 3.56 | 2.22 | Upper tail | 2.36 | 1.67 | 2.70 | 2.09 | 7 : Median instrument performance for combined carry /// commodityasset classes | Metals | Energy | Ags | Median | Mean annual return | 3.5% | 5.0% | 3.5% | 4.4% | Standard deviation | 16.7% | 28.2% | 29.3% | 19.8% | Sharpe ratio | 0.25 | 0.20 | 0.14 | 0.28 | Median absolute carry (MAC) | 0.15 | 0.42 | 0.45 | 0.24 | AMR=Mean return÷20% | 0.18 | 0.25 | 0.17 | 0.22 | % ",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -2516,9 +2524,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "ltiple carry | Strategy four | Strategy nine | Strategy ten | Long only | Multiple trend | Carry | Mean annual return | 15.4% | 25.2% | 19.7% | Costs | -0.8% | -1.2% | -0.8% | Average drawdown | -24.7% | -11.2% | -18.6% | Standard deviation | 18.2% | 22.2% | 20.8% | Sharpe ratio | 0.85 | 1.14 | 0.94 | Turnover | 20.7 | 62.9 | 19.2 | Skew | -0.04 | 0.98 | 0.41 | Lower tail | 1.44 | 1.99 | 1.57 | Upper tail | 1.24 | 1.81 | 1.49 | Alpha | 0 | 18.8% | 19.1% | Beta | 1.0 | 0.43 | 0.06 | all notice that we have some | positive skew164 for the ag",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -2578,9 +2587,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "PU | 100% | 90% | 80% | 70% | 60% | 50% | Sharpe ratio | 1.14 | 1.19 | 1.24 | 1.26 | 1.27 | 1.27 | Average drawdown | -11.2% | -10.1% | -9.6% | -9.2% | -8.9% | -9.3% | Weekly skew | 0.05 | 0.08 | 0.12 | 0.16 | 0.18 | 0.20 | Monthly skew | 0.98 | 0.94 | 0.88 | 0.83 | 0.76 | 0.72 | Annual skew | 1.28 | 1.27 | 1.26 | 1.25 | 1.22 | 1.16 | Lower tail | 1.99 | 1.95 | 1.91 | 1.88 | 1.86 | 1.78",
    "torch_tags": [
-    "structure_only"
+    "protect"
    ]
   },
   {
@@ -2608,9 +2617,10 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Upper tail | 1.81 | 1.79 | 1.76 | 1.76 | 1.75 | 1.76 | Alpha | 18.8% | 19.1% | 20.4% | 21.5% | 22.3% | 22.9% | Beta | 0.43 | 0.40 | 0.39 | 0.37 | 0.30 | 0.30 | age shown is proportion allocated to trend. /// 50% | 40% | 30% | 20% | 10% | 0% | Sharpe ratio | 1.27 | 1.25 | 1.20 | 1.12 | 1.03 | 0.94 | Average drawdown | -9.3% | -9.8% | -11.1% | -13.2% | -16.0% | -18.6% | Weekly skew | 0.20 | 0.19 | 0.16 | 0.12 | 0.08 | -0.01 | Monthly skew | 0.72 | 0.68 | 0.63 | 0.57 | 0.50 | 0.41 | Annual skew | 1.16 | 1.04 | 0.85 | 0.62 | 0.38 | 0.16 | Lower tail | 1.78 | 1.74 | 1.67 | 1.62 | 1.60 | 1.57 | Upper tail | 1.76 | 1.67 | 1.59 | 1.55 | 1.54 | 1.49 | Alpha | 22.9% | 22.8 | 87 | 87% | 22.4% | 21.6 | .6% | 20.5% | 19.1% | Beta | 0.30 | 0.25 | 0.20 | 0.15 | 0.10 | 0.06 | ntage shown is proportion allocated to trend.",
    "torch_tags": [
-    "structure_only"
+    "protect",
+    "direction"
    ]
   },
   {
@@ -2628,9 +2638,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "trading rule variations | Forecast weight each EwMAC | Forecast weight each carry | EWMAC2,4,8,16,32,64 | 0.10 | 0.10 | Carry5, 20, 60,120 | EWMAC4,8,16,32,64 | 0.12 | 0.10 | Carry5, 20,60,120 | EWMAC8,16,32,64 | 0.15 | 0.10 | Carry5, 20, 60,120 | EWMAC16,32,64 | 0.20 | 0.10",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {
@@ -2658,9 +2668,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "Carry5,20,60,120 | EWMAC32,64 | 0.30 | 0.10 | Carry5,20,60,120 | EWMAC32,64 | 0.30 | 0.13333 | Carry20, 60, 120 | EWMA64 | 0.6 | 0.13333 | Carry20, 60, 120 | Carry20, 60, 120 | 0 | 0.3333 | Carry60, 120 | 0 | 0.5 | Carry120 | 0 | 1.0 | Eagle eyed readers will spot that I've missed a crucial step, which is the /// y, given an instrument has a given number of trading rule | Number of trading rules | FDM | Number of trading rules | FDM | 13 | 1.39 | 40 or more | 2.00 | 12 | 1.38 | 35 | 1.93 | 11 | 1.36 | 30 | 1.81 | 10 | 1.35 | 25 | 1.69 | 6 | 1.34 | 22 | 1.55 | 8 | 1.32 | 21 | 1.54 | 7 | 1.29 | 20 | 1.53 | 9 | 1.27 | 19 | 1.50 | 5 | 1.25 | 18 | 1.48 | 4 | 1.23 | 17 | 1.46 | 3 | 1.03 | 16 | 1.44 | 2 | 1.02 | 15 | 1.42 | 1 | 1.0 | 14 | 1.41",
    "torch_tags": [
-    "structure_only"
+    "no_kw"
    ]
   },
   {

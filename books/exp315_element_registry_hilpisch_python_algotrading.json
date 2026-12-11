@@ -7,7 +7,7 @@
   "total_pages": 616,
   "fig_pages": 115,
   "structures": 30,
-  "ocr_covered": 15
+  "ocr_covered": 49
  },
  "pages": [
   {
@@ -749,9 +749,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [85]: data.info() | <class 'pandas.core.frame.DataFrame'> | DatetimeIndex: 241 entries,2020-05-05 16:00:00 to 2020-05-05 | 20:00:00 | Data columns (total 6 columns): | # | Column | Non-Null Count | Dtype | 0 | HIGH | 241 | non-null | float64 | 1 | LOW | 241 | non-null | float64 | 2 | OPEN | 241 non-null | float64 | 3 | CLOSE | 241 | 1 non-null | float64 | 4 | COUNT | 241 non-null | float64 | 5 | VOLUME | 241 non-null | float64 | dtypes: float64(6) | memory usage: 13.2 KB | In [86]:data['returns']= np.log(data['CL0SE'］/ | data['CLOSE'］.shift(1)) | In [87]: to_plot = ['returns'] | ③ | In [88]: for m in [1，3，5，7，9］: | data['position_%d' % m] = | np.sign(data['returns'].rolling(m).mean()) | data['strategy_%d' % m] = (data['position_%d' % m].shift(1) | data['returns']) | 5 | to_plot.append('strategy_%d' % m) | ? | In [89]: data[to_plot].dropna().cumsum().apply(np.exp).plot( | title='AAPLin",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -937,9 +937,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [1]:import os | import random | import numpy as np | from pylab import mpl, plt | plt.style.use('seaborn') | mpl.rcParams['savefig.dpi'] = 300 | mpl.rcParams['font.family'] = 'serif' | In [2]:x = np.linspace(0,10) | ③ | In [3]: def set_seeds(seed=100): | random.seed(seed) | np.random.seed(seed) | set_seeds() ④ | In [4]: y = x + np.random.standard_normal(len(x)) | 5 | In [5]: reg = np.polyfit(x,y，deg=1) | ? | In [6]: reg | Out[6]: array([0.94612934，0.22855261]) | In [7]:plt.figure(figsize=(10,6)) | 8 | plt.plot(x,y，'bo'，label='data') | 9 | plt.plot(x,np.polyval(reg, x)，'r'，lw=2.5, | label='linear regression') | 10 | plt.legend(loc=0);",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1152,9 +1152,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [97]: from sklearn.metrics import accuracy_score | In [98]: lm = linear_model.LogisticRegression(C=1e7， solver='lbfgs', | multi_class='auto', | max_iter=1000) | 1 | In [99]: lm.fit(data[cols]，np.sign(data['return'])) | Out[99]: LogisticRegression(C=10000000.0,max_iter=1000) | In [1oo]: data['prediction'] = lm.predict(data[cols]) | ③ | In [101]: data['prediction'].value_counts() | 4 | Out[101]:1.0 | 1983 | -1.0 | 529 | Name: prediction,dtype: int64 | In [102]: hits = np.sign(data['return'].iloc[lags:] * | data['prediction'].iloc[lags:] | ).value_counts() | 5 | In [103]: hits | Out[103]:1.0 | 1338 | -1.0 | 1159 | 0.0 | 12 | dtype: int64 | In [104]: accuracy_score(data['prediction'］, | np.sign(data['return'])) | 6 | Out[104]:0.5338375796178344 | In [1o5]:data['strategy'] = data['prediction'] * data['return'] | In [106]: data[['return'，'strategy']].sum().apply(np.exp)",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
@@ -1259,9 +1259,9 @@
      "type": "figure_small"
     }
    ],
-   "fig_ocr": "",
+   "fig_ocr": "In [144]: Symbol = 'EUR=' | In [145]: data = pd.DataFrame(raw[symbol]) | 2 | In [146]: data.rename(columns={symbol:'price'},inplace=True) | 3 | In[147]:data['return'] = np.log(data['price'］ / | data['price'].shift(1)) | 4 | In [148]: data['direction'] = np.where(data['return'] > 0，1，0) | In [149]: lags = 5 | In [150]: cols = [] | for lag in range(1, lags + 1): @ | col = f'lag_{lag}' | data[col] = data['return'].shift(lag） | cols.append(col) | data.dropna(inplace=True) | In [151]: data.round(4).tail() | 8 | Out[151]: | price return | direction | lag_1 | lag_2 | lag_3 | lag_4lag_5 | Date | 2019-12-24 | 1.1087 | 0.0001 | 0.0007 -0.00380.0008 | -0.00340.0006 | 2019-12-26 | 1.1096 | 0.0008 | 0.00010.0007 -0.0038 | 0.0008 -0.0034",
    "torch_tags": [
-    "structure_only"
+    "seekh_formula"
    ]
   },
   {
