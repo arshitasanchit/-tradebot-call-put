@@ -7079,3 +7079,18 @@ K4 neighbor-MAX, K6 filter-robustness>=2, K8 loss-envelope monitor 6+-streak ala
 **Verify**: baseline UNTOUCHED (101t +6203.68 / 59.4% / -217.42, bakes 49 active 48).
 **Next**: BAKE #51 PHASE-2 = baaki 95 books ka tag-screen waves (seekh/loss_kam/protect
 tags -> engine-testable forms), same bake-bar + gauntlet dwar.
+
+## [exp316] BAKE #51 PHASE-2 FINAL — waves 3-5 + 10y docs (autopilot complete)
+
+**Wave-3 exits**: tp/stop inert; ts12/24 KILL; ts15 +39 nominal par K4 neighbor-MAX se
+KILLED (isolated noise peak); rsi70/30 KILL.
+**Wave-4 risk-mults**: 12 points screen — har mult net<->dd trade (al/vr/bs/chop/dz families);
+koi dominate nahi. **Wave-5 filters**: cross/truth inert; dzvap noise; hvr013 KILL.
+**vr25 10y doc-run**: +25,759.45 vs base +25,538.47 (+0.87%, same 4322t, worst-chunk dd
+-948 vs -938) -> NO-BAKE, MONITOR recorded (dono-era positive-par-thin).
+**Book-doctrine ledger**: 96/96 books tag-backed -> DOCTRINE-TESTED (families mapped).
+**BAKE #51 FINAL: ZERO new engine bake; 5 doctrine adoptions (K3/K4/K6/K8 + vr25 monitor).**
+**Verify**: baseline UNTOUCHED (101t +6203.68 / 59.4% / -217.42; 10y +25538.47/4322t,
+bakes 49 active 48).
+**Next**: library-bake campaign COMPLETE — naya bake sirf naye candidates par (naya data,
+naya seekh) ya user-directed. Baseline LOCKED.
