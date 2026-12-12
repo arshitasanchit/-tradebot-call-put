@@ -75,16 +75,28 @@ def build_queue():
 def ovcache():
     return json.load(open(OVC_F)) if os.path.exists(OVC_F) else {}
 
+def atomic_dump(res):
+    tmp = RES_F + '.tmp'
+    with open(tmp, 'w') as f:
+        json.dump(res, f, indent=1)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, RES_F)
+
 def main():
     q = json.load(open(QUEUE_F)) if os.path.exists(QUEUE_F) else build_queue()
     json.dump(q, open(QUEUE_F, 'w'))
-    res = json.load(open(RES_F)) if os.path.exists(RES_F) else {'processed': []}
+    try:
+        res = json.load(open(RES_F))
+    except Exception:
+        res = {'processed': []}
     done = {(x['book'], x['page']) for x in res['processed']}
     ovc = ovcache()
     sys.path.insert(0, os.path.join(REPO, 'harness'))
     from exp189_batch import run_local
     BASE = {'net': 6203.68, 'dd': -217.42}
     budget = int(os.environ.get('EXP317_BUDGET', '12'))
+    budget = float('inf') if budget <= 0 else budget
     ft_cache = {}
     n = 0
     stack = res.get('stack', [])          # baked overrides (compounding)
@@ -126,7 +138,7 @@ def main():
                 entry['lines'].append(item)
         res['processed'].append(entry)
         res['stack'] = stack; res['baseline'] = baseline; res['bakes'] = bakes
-        json.dump(res, open(RES_F, 'w'), indent=1)
+        atomic_dump(res)
         n += 1
     print(f"baseline now: {baseline} | bakes: {len(bakes)} | stack: {len(stack)}")
     return res, n
