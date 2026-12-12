@@ -585592,6 +585592,4944 @@
      "verdict": "NO-BAKE"
     }
    ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 949,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [
+     {
+      "bbox": [
+       168.2,
+       93.2,
+       323.9,
+       191.0
+      ],
+      "n_prims": 14,
+      "type": "figure_small"
+     },
+     {
+      "bbox": [
+       101.2,
+       160.4,
+       363.8,
+       271.4
+      ],
+      "n_prims": 2040,
+      "type": "figure_small"
+     }
+    ],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "are only two parameters, a moving average and a stop-loss. Each chart will show the",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "PSI-Plot software,5 although a similar result could be achieved with Excel using an XY",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the stop-loss had the value shown along the bottom.",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "the calculation period increases, except for the last two cases, the 40- and 50-day periods.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "perform better than shorter-term. Of course, this is only one market, one time period,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "be eliminated as the worst performer because it has lower highs and lower lows; how-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "gross losses). While the 1% stop has the smallest range of results, the 2% the largest, and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the 3% in between, it is not clear which is best. We can suggest that, if the averages are",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 950,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "When testing a single system, the results of one set of parameters can easily be com-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "pared to other sets because the test period, commissions, and other basic values are",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "(a) Moving average calculation periods. (b) Stop-loss\u00a0% values.",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 951,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "the usefulness of extensive testing. This should include:",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. Annualizing all values. Tests not performed using the exact same test intervals (for",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ly to use data that starts and ends on different dates. Annualizing the results will not",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. Risk adjusting. A profi t of $10,000 with a drawdown of $5,000 is effectively the same",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing the results as profi ts divided by risk, called the information ratio, is a better way",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "one with only two trades is a less reliable result. If both posted 50% profi table trades,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the fi rst case would drop to 33%. Instead, results should be presented at the same",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Because the testing process is computer-dependent, it is desirable to make the selection",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 952,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "value as well as the center value. There are special cases when the ijth result is not fully",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "aging technique used when the ijth box is a top, side, or corner value. The 9-box average",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "shown here is comparable to the 3-point average in the 1-parameter test. If the test has",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "would be better. A generalization of this method can be found later in this chapter under",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "be impossible to use any form of sequential testing to reduce the test time to something",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The use of genetic algorithms for fi nding parameters was discussed in Chapter 20, in the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "6 Readers are encouraged to read Murray A. Ruggiero, Jr., \u201cUsing Genetic Algorithms for Trading",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 953,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 954,
+   "n_seekh_lines": 4,
+   "elements": {
+    "written_lines": 4,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "5. An RSI for entry timing, 5 to 20 days, increments of 1.",
+     "class": "ENGINE-TESTABLE",
+     "knob": "rsi_bands",
+     "net": 5792.36,
+     "dd": -218.94,
+     "win": 58.8,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "sold (only one set is needed if these values are symmetric), increments of 5.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "7. A percentage stop-loss, 0.25% to 3.0%, increments of 0.25%.",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "3. A pool of 1,000 to 5,000 strings is created, the larger, the better.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 955,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "converges. That occurs when, after a number of passes, the objective function",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Saving a set of best results will improve your understanding of its success. If, for",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "bust. If the cells of the top 20 vary considerably, then the integrity of the results are in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "etic algorithm should converge within 100 passes. Repeating the process fi ve times in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "order to seed the cells differently increases the number of passes to 500. It is likely that",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "this short search will be astoundingly good. We will never know how close the results",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "come to fi nding the maximum because no one is going to run a full test. A more detailed",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "example of the use of a genetic algorithm, applied to portfolio allocation, can be found",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 956,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "ture is then superimposed with a fi ne grid, so that there are 100 (or even 1,000 if more",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "process is repeated for 1,000 pairs of random numbers. When completed, the computer",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "or 520,000 square feet. If more accuracy was needed, the grid would be divided into",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "more pixels, and more random pairs would be generated. The process works because",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "strategy. Using the same 8 parameters applied to the genetic algorithm solution, a value",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The fi rst opportunity to end the test is when the distribution of all values within",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a parameter list is normal. For a truly random selection, each value should have ap-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "proximately the same count. Because there were 10 values for parameter 8, after 1,000",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 957,
+   "n_seekh_lines": 4,
+   "elements": {
+    "written_lines": 4,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "As testing progresses, still using the in-sample data, it is inevitable that the analyst will",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "rule, which turns a previous loss into a profi t. Figure 21.11 shows two possible changes",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If the rule change improves the specifi c situation that was intended, but loses",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "turns may remain the same, but the results are more extreme. Because the new rule",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 958,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "fi tting, which affects only one or two cases, is unlikely to work in the future. If it falsely",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "raises expectations of success, it puts the investor at risk.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tently lose money when traded. Creating a system with predictive qualities (rather than",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "There is no \u201cbest\u201d place to say this, and it should be said in more than one place. We",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "have a tendency to accept good test results, but look closely for errors when there are",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "You can always fi nd a particular moving average or indicator that gave a signal to sell the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "when a computer can combine millions of combinations of trend speeds, fi lters, momen-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tum indicators, divergence rules, and so on, using powerful search engines. It is also easy",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 959,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "economic reports, but the very large ones are years apart. If your test does not include",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "data with a signifi cant price shock, then you cannot know if you will survive the next",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "one. If you have tested a strategy using data that is highly skewed in one direction, as",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the equity markets were in the 1990s, then the resulting strategy will be biased. You must",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "will give back its gains. You must question the ability of your strategy to perform under",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "intended to avoid the most basic and costly errors that occur in testing. You may be able",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. It must be based on a sound premise. Each rule and formula must capitalize on a",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "use it. For example, the use of a very long-term trend to trade interest rates is in-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 960,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "large equity swings. Self-adjusting features do not use absolute price levels or",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "fixed dollar amounts. They might include an inflator or deflator, stop-loss values",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "a seasonal or nonseasonal pattern, and a variation in position size based on",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "3. It must be tested properly. The principles of statistics say that the best tests use the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "even when some analysts say that old data is no longer valid. Proper test procedures",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "include using in-sample and out-of-sample data periods, discussed earlier. Alternate-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the long run, they must all be included to create a robust program.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "have done better? It can be a rude awakening to be pleased with your system\u2019s 20% re-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 961,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Considering the last, some hedge funds that lost 50% in 2008 then gained 50% in 2009. Did",
+     "class": "ENGINE-TESTABLE",
+     "knob": "after_loss_mult",
+     "net": 5664.52,
+     "dd": -194.69,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "they recover their investors\u2019 losses? Of course not. A gain of 50% after a loss of 50% still",
+     "class": "ENGINE-TESTABLE",
+     "knob": "after_loss_mult",
+     "net": 5664.52,
+     "dd": -194.69,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "leaves the investor with a loss of 25%. Survivorship bias is a different type of problem.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If a hedge fund has been reporting its performance each month, but has a fatal loss and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "An optimization should represent a broad sampling of tests over a wide but reasonable",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "range of parameter values. This range should be established before testing begins and not",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "changed. For example, if a short-term moving average is being tested from 3 to 15 days,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "RSI from 3 to 50 days because the longer periods do not make sense in the context of the",
+     "class": "ENGINE-TESTABLE",
+     "knob": "rsi_bands",
+     "net": 5792.36,
+     "dd": -218.94,
+     "win": 58.8,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 962,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "on the S&P should be 50 basis points, fi xed income 1 32\u2215  to 2 32\u2215  (about $45), and energy",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "with the liquidity and market volatility. Slippage should be as accurate as possible,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "determined from actual trading. While it is good to be conservative by using a larger",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "risk seen in the future; however, it gives a rough idea of the minimum capital needed",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "7. Annualized rate of return. The rate of return requires that the size of the initial",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "investment be known. The investment can be calculated after the fact from the risk-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "seems to be a better trade-off for most investors.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "9. Time in the market. All else being equal\u2014profi tability and risk\u2014a trading system",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 963,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Use the average of all test results. Specifying reasonable parameter ranges is important",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "when evaluating the test results. Nearly all sets of tests will show losses, but hopefully,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "there will be some areas of attractive profi ts. If you tested 1,000 cases and 30% of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing the next year. It is better to assume that the price patterns change; you cannot tell",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the parameters you choose, your expectations should be the average performance of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "however, that is the correct goal. When comparing systems, the best one has the high-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "est average of all tests as well as the most profi table number of tests. If you accept the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A system satisfying this requirement should have an 84% chance of achieving the ad-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 964,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "amounts. A robust solution should be modestly sensitive to changing values; in some",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "some decay is expected. Overall, small changes in parameter values should not jeopard-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ize the profi tability of the strategy. If the performance declines for all other parameter",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "When using multiple parameters, sensitivity needs to be viewed as an n-dimensional",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Using four parameters in our example, assign w0, x0, y0, and z0 as the chosen, or core,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Because the position of the test is defi ned by the radius, the distinction between",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "smallest to largest. If they are partitioned into, for example, 10 equal sets, they represent",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "sensitivity test. An enterprising analyst might take this a step farther and use random",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 965,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "have been included in the sample. Using a less-than-statistical method, we previously",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "suggested that a trading method was robust if 70% of all tests were profi table. Naturally,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "that would be initial tests using a reasonable range of test values. If we subsequently nar-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "rowed that range to eliminate calculation periods that always lost money, that rule would",
+     "class": "ENGINE-TESTABLE",
+     "knob": "after_loss_mult",
+     "net": 5664.52,
+     "dd": -194.69,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "If 1,000 different parameter values, spread over a wide range, were tested on a 10-year",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "cessful parameter is certainly not signifi cant. In addition, if you continue to try new trad-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "number of tests across all strategies that should be considered? Finding 1 strategy in 100",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If a system is developed for the emini S&P futures, should it work on the NASDAQ 100, or",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 966,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "The easiest way to understand the use of testing is by example. Using daily NASDAQ",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "in Chapter 7. In both cases, the system generates a buy signal or a sell signal when",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tests justifi es the underlying premise\u2014that the market has trends. We should always",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "able if one is profi table because they all benefi t from the same price moves, some more,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The next interesting statistic is the number of trades. This is a 6-year test, so if the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "exaggerated because TradeStation only counts closed-out profi ts, rather than the daily",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "change in profi ts. Using an information ratio based on daily prices would be much more",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "We try to get a better picture of comparative performance by looking only at",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 967,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 968,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [
+     {
+      "bbox": [
+       121.3,
+       274.1,
+       403.9,
+       420.0
+      ],
+      "n_prims": 8,
+      "type": "figure_small"
+     },
+     {
+      "bbox": [
+       120.0,
+       461.6,
+       404.6,
+       606.9
+      ],
+      "n_prims": 28,
+      "type": "figure_small"
+     }
+    ],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 969,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "average ratio for the moving average is 2.62 and for the slope 2.30 when we consider",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the smaller, more realistic ranges. Because we cannot know which trend speed will",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "action costs. There may be times when prices are moving so fast that you miss the trade",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "require good entry timing. Using a simple moving average method, this time for NASDAQ",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "futures from 1991 through 2011, tests were run using no costs, then $50, $100, and $150",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tests that use more than a 15-day calculation period are profi table. As higher costs are",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The lesson in this simple exercise is that transaction costs must be included to be",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "realistic, but costs that are too high will make everything seem to be a loss. Realistic",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 970,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "The worst results of an optimization or test sequence may hold valuable information. If",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the loss was the result of a single drawdown, then it is important to know how that draw-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "down was refl ected in each of the tests. If a 30-day trend lost on a price shock but the",
+     "class": "ENGINE-TESTABLE",
+     "knob": "after_loss_mult",
+     "net": 5664.52,
+     "dd": -194.69,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "for NASDAQ from 1991 to 2011 all using faster calculation periods, shown in Figure 21.15.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "characteristic by using the short-term trend as entry timing for a longer-term trend that",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If we consider this conceptually, we expect noise to cause losses for most trend",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "systems using faster calculation periods. The results of a typical optimization of one vari-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "able can be seen in Figure 21.16a, very similar to Figure 21.15. When two moving aver-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 971,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "though the Net PL is lower, all the other statistics are far better, as seen in the table be-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "and some unexpected risk may be avoided.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "One optimization is never the end of the testing process. If the system development is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "sample verifi cation, then you have proved the concept. One fi nal test must be done on all",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of the data before beginning to trade the program. Using more data always gives a more",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 972,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "ous values but should not change signifi cantly. A large change is a warning of problems,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "As in step-forward testing, some analysts prefer to retest a system periodically using",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a fi xed amount of data, dropping off the oldest. Longer test intervals are always better,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Retesting should be considered after 5% to 10% of new data is available, relative to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the original test interval. Using the 2-variable test as an example, a shift may be expected",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Because only a small amount of data was added, the size of the shift in Figure 21.17",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "should be small. If a large shift actually occurs, then two possibilities should be considered:",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 973,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "When your system fails to perform as expected, often after a price shock, it is natural",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the stop-loss too close? If you have used enough data for your original tests, then it is",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "very likely that retesting won\u2019t change anything. If you make up new rules to fi x this one",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "problem, you are overfi tting and therefore accomplish nothing. While using more data for",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "testing is always safest, markets will continue to offer new patterns, bigger swings, and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "more risk than anything contained in the history.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Some trading systems, when based on an economic scenario, will have a limited life.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A fully technical program, such as a moving average, should adapt to trends of varying",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 974,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "basic to the concept of robustness. When a system performs well in many markets over",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If a technique works in the Swiss franc but not the euro, in 10-year Treasury notes but",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of markets with the same rules and calculations is robust. At the same time, we should",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "markets because fewer parameters and rules will be used. As Ken Tropin, founder of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "terns.13 Viewing the results of a set of indicators gives a much better idea of the success",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of that approach than testing any one of them. For example, if one volume indicator was",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "successful during the past 10 years, but three others were inconsistent, then the use of any",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "volume indicator becomes questionable. While there are always exceptions, robustness is",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 975,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "ing plots (moving the calculation forward), and skips (using every second or third price",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "term trending, and the moving average was state-of-the-art technology. Using a computer",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Traders were using point-and-fi gure charts on the exchange fl oors, and the 10-day mov-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "possible to trade using a 3- to 5-day moving average and post consistent profi ts.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "necessary to increase the calculation period in order to avoid steadily increasing noise.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. Act if the signal condition persists for one additional day (a confi rmation).",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "3. Enter if the signal condition persists for two additional days, but liquidate without a delay.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 976,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "systems. The largest loss was generated by a system with the rules:",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. Enter a new position when the price crosses both the weighted 3-day and weighted",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "if prices are higher, sell short if lower).",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. Liquidate positions when the 3-day average reverses its direction through the longer",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. Enter a new position when both the 5-day average-modifi ed and a 10-day weighted",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. Liquidate the position when the shorter-term average crossed the longer-term aver-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "itable if the slow trend turns fi rst\u2014makes sense even with longer calculation periods in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "When trading using fast signals, a delay will often reduce the net profi ts.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 977,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "4. A trade cannot be executed when the day\u2019s high and low price are the same. This as-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the slower trends were consistently better than faster ones, regardless of which tech-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ent trend-following strategies using calculation periods from 2 to 80 days, in steps of 2",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 978,
+   "n_seekh_lines": 6,
+   "elements": {
+    "written_lines": 6,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "risk measure available on TradeStation and does not always show the relative",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "return and risk correctly. It is based on closed-out trade results; therefore, any",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "large losses held during the trade are ignored if that trade closes out at a better",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ods. This gives us a notion of the robustness of the method. If 30 of the 40 tests",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "First, we do not expect profi ts using a 2-day trend because it is too fast, and generates",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the number of days in the test should not be evenly distributed because the difference",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 979,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "S&P, the Canadian dollar, and gold. Of these, gold may be the most surprising because",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "prices for 15 of the 20 years tested. If a closer look at the results of gold showed that",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ness of 5% means that only 2 of 40 tests were profi table, and those do not necessarily",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "strategy, it is diffi cult to argue why the S&P should be included. Each analyst will need to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "much additional information on risk than the net profi ts.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Smoothing is different from a moving average because it is front-loaded; that is, it puts",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "day. This is discussed in Chapter 7. One important characteristic is that the trend always",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "turns up when prices move above the trendline and turns down when they move below",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 980,
+   "n_seekh_lines": 1,
+   "elements": {
+    "written_lines": 1,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "the trendline. This increases the number of trades and offers no advantage to using the",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 981,
+   "n_seekh_lines": 6,
+   "elements": {
+    "written_lines": 6,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "and soybeans do not perform well. (See Table 21.6.)",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "This last trending method is very different from the others because it does not have a",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ally high risk. The risk cannot be seen in these numbers; however, every trade has an",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "initial risk equal to the highest high minus the lowest low over the calculation period.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "For the longest period of 80 days, that risk can be very large and is the reason why",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "many traders prefer the basic moving average over the breakout. Table 21.7 shows the",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 982,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 983,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "averages are all profi table. That means trend-following works. If prices trend, then any",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "strategy that profi ts from the trend should work to some degree. It is not the method, but",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "they also have far fewer trades and much higher risk. An average of 54 trades over 20",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "have had 5, and in others it held the same trade all year. That translates into high risk.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Then the breakout system should reward you for taking that risk, yet the basic moving",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The next big picture item is robustness. If a market trends, then we can expect any",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "for acceptance. However, a decision cannot always be made on a single criterion. For",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "years. They consistently produce profi ts using long-term trends but fail for faster calcu-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 984,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 985,
+   "n_seekh_lines": 6,
+   "elements": {
+    "written_lines": 6,
+    "figure_ocr_lines": 0,
+    "structures": [
+     {
+      "bbox": [
+       94.0,
+       429.9,
+       369.3,
+       623.0
+      ],
+      "n_prims": 5100,
+      "type": "figure_small"
+     }
+    ],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "term trend was always greater than the period for the short-term trend.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. A buy signal occurred when the short-term average moved above the long-term average;",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a sell short signal occurred when the short-term average moved below the long term.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "4. If the high and low prices of the day were equal, a locked-limit day was assumed, and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "are eliminated because the short period will be greater than the long period (for example,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Results are more diffi cult to display because each test is a 3-dimensional surface, as",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 986,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 987,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "suboptimal combination because, from the robustness measurement, the 2-trend method",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "average results should be the criterion for comparison, and not the best results.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ency. There is no better way to tell if a market has trends than to test it for a variety of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trending methods. A market that performs well using a daily breakout, but fails with a",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "PAR   Wilder\u2019s Parabolic system, in which the stop and reverse point (SAR) gets",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "MII   MII Price Channel, a breakout system using only the oldest and most recent prices.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "LSO   L-S-O Price Channel, using two parameters, including an interval of oldest",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 988,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 989,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "DMC  Dual Moving Average Crossover, holding a trend position when both moving",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "MAB  Moving Average with % Price Band, gives a signal when prices penetrate the band.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ALX   Alexander\u2019s Filter Rule, generates signals when prices reverse from a previous",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "choice because the highest profi t, 239.8%, occurred in one of the least reliable systems,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "REF; DRP, MII, or CHL are likely to be better choices because of their overall consistency.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 990,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "strophic loss\u2014if not now, then sometime in the future. Price shocks are large changes",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "historic tests can change the results from profi ts to losses; it varies the risk from small",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "When it comes to actual trading, the difference between the expected results and ac-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "By its very nature, a price shock must be unexpected. However, not all similar",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing times when good economic news is important to support a continued bull market",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Fed when stating its current policy on interest rates, following an FOMC meeting, is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "always tries to anticipate the results of a scheduled economic report. When it is right,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "prices remain calm; when it is wrong, prices react in proportion to how poorly it was",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 991,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "your profi ts by profi ting from at least 3 shocks that in all probability should have been",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "losses. Even worse, you have underestimated your risk by posting profi table results",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "that should have been losses. It is the erroneously low risk that is fatal to trading",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Consider that a price shock only occurs because traders and investors are liquidating",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "their positions or entering new positions in the direction of the price shock. If the shock",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "only time a price shock is important is when its interpretation is contrary to the direction",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "held by traders. Unless you are a contrarian, a price shock is more likely to cause a loss",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "To better understand the effects of price shocks on performance, a test was run",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 992,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "1-day price ranges that are at least 3.5 times the size of recent average ranges. Then",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "profi ts or losses. If the results profi ted from more than 50% of the shocks, then both",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "profi ts and risk are wrong. Reverse the average of the 1-day profi ts with the equivalent",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "loss. Be sure only one day is changed because the system should adjust after the day",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the size of the price shocks. Not only should there be an even number of profi ts and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "losses from price shocks, but they should be of comparable size. The system may",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Price shocks must be treated as a serious risk; otherwise, any trading account can be",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "overleveraged and undercapitalized. This is the most common cause of catastrophic loss.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 993,
+   "n_seekh_lines": 2,
+   "elements": {
+    "written_lines": 2,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Test 3 looks back at the best results when the data includes both price shocks, Au-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Holding short on August 6, 1990, when Iraq invades Kuwait.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 994,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 995,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 996,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "must be used. The process of testing needed to be done scientifi cally, using in-sample and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If we pass the hurdle of in-sample success, followed by good out-of-sample results,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "we have proved the concept. We can retest with all the data then trade, using a small com-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A strategy can also be robust if the underlying premise has a single set of rules with",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "time period, provided there is a large sample of trades. Ideally, if a long-term moving",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "average system is robust, then someone unfamiliar with the system should be able to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "val, and expect the system to show net profi ts from trading. This would be most likely if",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The highest profi t or the best risk ratio is not important when looking for robustness,",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 997,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "those patterns can be extracted from a varied set of test data. When there are",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "profi ts should be written down before testing begins. Testing then becomes a way",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "misunderstood the risk of the method. It is the best time to rethink the problem",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "before moving forward. While we always try to understand and fi x bad results,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "when programming in BASIC, C, or even using a spreadsheet. Many perfect strat-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "b. Use as much of the right data as possible. More data is best, but if there is less",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "data available it should have a wide variety of price patterns, such as bull and bear",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "mine the parameter values that should be tested. Test only the range that makes",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 998,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "fi rst to see if the basic structure is profi table. These parameters, such as the cal-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "eters, such as a stop-loss, are used to refi ne the risk profi le, and should not turn a",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "only 1%. When testing periods from 1 to 100 days, in steps of 1, the average results",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "cess for individual tests. Risk-adjusted returns, high reliability, frequency of trading,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "and 3-dimensional contour maps and scatter diagrams can give a better view of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "3. Evaluating the results. Careful review of the test results can avoid many hours of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "program is performing correctly. An exceptionally large trading loss, and too many",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trades that ended with a stop-loss and not enough with profi t-taking, will indicate a",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 999,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "d. Did rule changes improve overall test performance? When a special rule is added",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "all tests must improve, while the standard deviation remains unchanged. Or, the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "standard deviation of all tests must decline while the average returns remain un-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "if the fi nal selection of values will perform in the future. The testing process tries to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "for using in-sample and out-of-sample data, but once that has been completed",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "b. Choose values from a broad area of success not biased by the one test that had",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "c. Profi ts must be distributed evenly throughout the test period. The best parameter",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "It is not possible to avoid large price shocks in real trading because you never",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1000,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "f. When there is a choice between two sets of parameter values, choose the one that",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "defense against price shocks. If a strategy holds a position only 60% of the time,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "out of the market most often do not reverse positions. Separating exits and entries",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "g. Out-of-sample performance must validate the results. Before beginning trading,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "an out-of-sample test should confi rm that the system can perform on data never",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "seen before. If there is no recent out-of-sample data available, a test of a similar",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "in the tested markets, a further decay in performance when applied to a similar",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "5. Trading and performance monitoring. The development of a system is never com-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1001,
+   "n_seekh_lines": 6,
+   "elements": {
+    "written_lines": 6,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Testing is the only way you can know if a strategy can be successful, but it provides no",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "interdependent that they must all be tested simultaneously.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "due to their intricacy. Begin simply, increase the complexity slowly, and stop as soon as",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "results. Historic price patterns never repeat themselves in the same way. The best system",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "show lower returns and greater risk than the ideal optimized results, but they are much",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "24, and most of Chapter 23, especially the section \u201cMeasuring Return and Risk.\u201d",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1002,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1003,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [
+     {
+      "bbox": [
+       86.9,
+       80.2,
+       423.0,
+       257.3
+      ],
+      "n_prims": 8,
+      "type": "figure_small"
+     }
+    ],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "and to trading. The fi rst part concerns the use\u2014and the misuse\u2014of the computer.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "catastrophic loss. Price shocks have been discussed in Chapter 21 (\u201cAnatomy of an Optimiza-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "performance returns and minimize risk during strategy testing with serious consequences to",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1004,
+   "n_seekh_lines": 6,
+   "elements": {
+    "written_lines": 6,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "computer has become an essential part of trading, from viewing charts to order entry to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Speed and capacity are no longer a concern when choosing a computer. Even the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "however, advances in technology have reduced that to about 3 years, if you don\u2019t mind",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1 year when you feel obsolete. Each year, computers become faster and more sophis-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Because not everyone knows how to program a computer, software companies have",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "is considered \u201coff-line\u201d and is used by traders who prefer to evaluate the market after it",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1005,
+   "n_seekh_lines": 6,
+   "elements": {
+    "written_lines": 6,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "each price print or based on a bar size defi ned by the user, for example, every 30 minutes.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "markets are always available at an added cost. Specialized data vendors, such as Dial",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If futures data is needed, check to see if the vendor provides a continuous, back-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "strategies and can also generate orders when trading signals occur. One-stop shopping",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If you are using a live charting service, or a trading platform with live data, that data",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "each day by using multiple data sources. Occasionally, there will be a large error in the",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1006,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Tick data is notorious for including bad data with the good, simply because of the mag-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "nitude of the numbers. Errors were pervasive when futures markets were open outcry",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "and prices were recorded by a clerk with a data entry machine, standing above the pit.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Now that nearly everything is electronic, the prices are far more accurate, but not always",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "perfect. When using high frequency data (for example, every tick), it may turn out that",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "cases, when there is a fast market\u2014extremely high volume\u2014you will either receive the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "open outcry, and even computers make mistakes. Simple checks of daily data should",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. Missing dates, more than 4 days in sequence without data should be fl agged as a po-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1007,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "method. Adding an oscillator or momentum indicator for entry timing is also a broad",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of these techniques should be a trading strategy that matches the time frame and risk",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "be learned by using these standard tools.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ple programming tasks, so we have a better idea of what is good and bad. Fortunately,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the data management, the complex bookkeeping, and order entry are already built in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The prevailing philosophy about software development is to try to use as much third-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "charted with all the facilities in the spreadsheet program. If a series of tests are saved,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "to see if these services satisfy your needs before attacking the programming yourself.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1008,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "a good argument for saying that less power means that the solution should be reasoned",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "out in advance to be most effective. But then, it should be reasoned out anyway.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The advantages of using as much data as possible have been discussed thoroughly\u2014it re-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "structural change that makes the old data invalid, longer tests and more data are better. If",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "egy should, at the very least, not post losses for that period. Price patterns never seem to",
+     "class": "ENGINE-TESTABLE",
+     "knob": "after_loss_mult",
+     "net": 5664.52,
+     "dd": -194.69,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "With all good intentions, when a new strategy is developed, the plan is to hold the most",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "parameters. Even if there was no conscious overfi tting, the returns from real trading will",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the performance expectations must be documented. You should know the frequency of",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1009,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "from the fi rst attempt. If you are convinced that the method should work but the results",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "egies should be built slowly; each piece must be proved to be sound before going on to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the next step. You should never have gotten to the end without knowing that the fi nal",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "product was going to be profi table. If the performance deteriorated as new rules and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "features were added, you should have stopped until the problems were resolved.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "There are two philosophies for system development, vertical, using individual building",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "that blocks entering a new trade and forces the liquidation of the current trade when",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trend speed and fi lter threshold, are interdependent and must be tested together.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1010,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "intuitively know that a trade should have occurred on any specifi c price bar.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "be successful, but it is a very diffi cult road to follow, and diffi cult to fi x when it goes wrong.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. The rules were interpreted incorrectly. When the rules were programmed, choices",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "could have been buy only if confi rmed by volume. When that rule was programmed,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "it was interpreted as buy only if today\u2019s volume is greater than yesterday\u2019s volume.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Because volume is erratic, the statement should have been buy only if today\u2019s volume",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "inal concept was to fi nd a medium-length trend to avoid very long holding periods",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "that have high risk, or very short-term trading that is too intense. However, none of",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1011,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Just Because It Doesn\u2019t Work in Practice",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If the more general issues are not the problem, then you need to look deeper.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Did you make assumptions? When the initial idea was verifi ed, was it probably done",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "occur again. If those losses were removed, then the expected risk was much",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "different circumstances resulted in losses just as large. Because of their high",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "leverage and massive positions, they shook the entire fi nancial system when",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "they fell. If anything, history does not show enough risk. The increased cor-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "historic losses should not be ignored, but accepted as a likely but infrequent",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1012,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "positions should have been exited well after the fact, when it is too late. At the very least,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Price shocks are the most likely reason for catastrophic loss. Although very large price",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "from expectations, such as the Fed raising rates by \u00bd% when only \u00bc% was anticipated,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "unemployment rising when it was expected to fall, or a drug company\u2019s latest mira-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "kets, such as soybeans and cocoa, uniformly reversed direction because of large-scale",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1013,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "the same scenario in the subprime crisis of 2008. Correlations went to 1, not because",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "those markets had anything fundamentally similar, but because investors were moving",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trading risk while it presents great opportunities for profi ts after the price shock has",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If an event was expected, then it would not cause a price change, let alone a price shock.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "No one can profi t from a price shock by clever planning, but only by luck. We can never",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "using historic data does not attempt to identify price shocks, but treats them as normal,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "lower risk, least sensitive, or a combination of statistical values\u2014you can be sure that",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "long way toward explaining why out-of-sample and real trading is never as profi table as",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1014,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1015,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "news (Figure 22.3). Because Iraq had been moving troops near the Kuwait border,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "August 7, 1990, when Iraq invaded Kuwait. During the next months, oil prices show",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "they were on 9/11, just as the last generation remembers where they were when",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1016,
+   "n_seekh_lines": 2,
+   "elements": {
+    "written_lines": 2,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "\u2022 Price shocks do not always generate losses for trend traders. The British election and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "is most likely to move in the other direction for a longer period. If a trading account",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1017,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "may be able to recover much of the loss or even net profi ts from the second phase of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "\u2022 Volatility always increases. If the initial shock resulted in a windfall profi t, reducing",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the size of the position, or even exiting the entire position, is a reasonable way to deal",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "occur, the temperature must drop, and below-freezing temperatures must be sustained in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "order to cause damage. This weather change causes processors to protect themselves by",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the following 2 days when the report turned out to be questionable.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If we cannot predict price shocks, and they seriously impact our historic tests, then we",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "must understand their effects. In Chapter 21, it was shown that price shocks always",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1018,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "Holding a position during a price shock seems very risky; however, the trade has",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "already seen most of the risk by the time the fi rst order to exit could be placed. In Chap-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "reaction. In most cases, the reactions were orderly and the increased risk from holding",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "position should have been liquidated, getting the low price, while a long position would",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "profi table. Shorts held on 9/11 should have been liquidated immediately, even though",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1019,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 2
+   },
+   "lines": [
+    {
+     "line": "liquidated and longs are held, would have been a far better strategy.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "long past. Dogmatically holding a short position from mid-October onward because the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trends would still be declining. Because of this fortunate pattern, and their ability to",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1020,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Crisis management must be invoked to correct unusual situations that are not",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "handled by the main strategy. These events can be identifi ed using a technical measure",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "by a team of competent managers. They must recognize that, as in the Crash of 1987, the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ply as an up or down price move, or a trading profi t or loss, each daily change could be",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "active trader must be highly disciplined and conserve capital. This section will look at a",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "gambler\u2019s approach to money management and risk, using the Theory of Runs.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If the assumption is made that the profi t or loss of each trade is unrelated to the pre-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ments: 18 black, 18 red, and 1 white, assuring a loss of 2.7% in the same way that trans-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1021,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [
+     {
+      "bbox": [
+       87.5,
+       137.7,
+       422.5,
+       244.4
+      ],
+      "n_prims": 36,
+      "type": "figure_small"
+     }
+    ],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "a run of 7 or 8. The likelihood of a run greater than 6 is calculated using a geometric pro-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "by 1, so that for 512 spins there should be a run of 7 and for 1024 spins, a run of 8.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ple version of this approach, an initial bet is doubled each time a loss occurs; whenever",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "there is a win, the gambler nets one unit of gain and the betting begins again at the initial",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "size. To demonstrate how this works, it is necessary to use a table of uniform random",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "but should be interpreted from 0.0 to 1.0. If you are using Excel, then select the uniform",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "black, losses will depend on the longest run of red. We must decide the size of the initial",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1022,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "bet in advance, which should be as large as possible and still withstand the longest run of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "red that is likely to occur. By using the results from the analysis of the length of runs, we",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Having decided that capitalization must withstand a run of 8, we calculate that a bet of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the result is the size of the initial bet. If the available stake is $1,000, then when divided by",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "128 gives $7.8125, which must be rounded down to $7; therefore, on the eighth consecutive",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1023,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "nets only the initial bet of $1 because of the accumulated losses during that sequence.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a profi t of $455, a return of 45.5% on capital. Instead of using Martingales, if we had used",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the basic strategy of betting equal amounts on black to win on every coup, we would have",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the maximum bet for the table, which always prevents doubling down after a run of 8.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "winners are doubled until a goal is reached. Because there is an excellent chance of 1 run",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of 6 in 256 coups and a similar chance of a longer run, this method wins if the long run",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of 6, occurs you must immediately stop playing.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "This method would have lost if it had been applied to black in the test sequence; because",
+     "class": "ENGINE-TESTABLE",
+     "knob": "after_loss_mult",
+     "net": 5664.52,
+     "dd": -194.69,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1024,
+   "n_seekh_lines": 1,
+   "elements": {
+    "written_lines": 1,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Before applying either Martingales or anti-Martingales to the markets, it must be deter-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1025,
+   "n_seekh_lines": 0,
+   "elements": {
+    "written_lines": 0,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": []
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1026,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "fewer short-term changes but do not increase the tail by an obvious amount.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "lower frequency of short-term reversals as a way to improve entry prices:",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "\u2022 When there is a new trend signal in the Eurodollars, enter immediately.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the correct side of the longest run are increased, and the size of the price move in the direc-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. If the trend has just turned up, based on a moving average, enter a long position with",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. If the trend is still up and the price closes lower, double the size of the long position.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "3. If the trend is up and the price closes higher, remove all positions in excess of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "4. If the trend turns down, exit all longs and sell short 1 contract.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1027,
+   "n_seekh_lines": 4,
+   "elements": {
+    "written_lines": 4,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "The second row, using 8 contracts, is needed to compare the last row, where the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "contract size varies from 1 to 8. In that case, there must always be enough money in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the account to trade 8 contracts, even when 1 is the current position size. In Table 22.3,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "next column is the annualized standard deviation of the daily profi t/loss changes, and",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1028,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "One would think that a noisy market would benefi t from doubling the position size",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "on a negative move because there would be a high likelihood of a reversal and a fast re-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "calls for adding to the position size when we are profi table and resetting the size to some",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "nominal amount when we have a loss. Unless you trade a very large account, the size of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "profi ts from a normal gain may not be enough to add one more contract. Then, if you have",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a small losing day, you would need to reduce the position size fractionally, but there is no",
+     "class": "ENGINE-TESTABLE",
+     "knob": "dd_size_ladder",
+     "net": 5892.62,
+     "dd": -217.35,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "benchmark size if you have been increasing the position size as the equity grows.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1029,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [
+     {
+      "bbox": [
+       139.2,
+       444.5,
+       372.0,
+       587.7
+      ],
+      "n_prims": 11,
+      "type": "figure_small"
+     }
+    ],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "the run of 6 came in the fi rst 50% of the 100 fl ips. There is no counterpart for stopping if the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "that, when a profi table day occurred, the position size was doubled, and when a losing day",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "occurred the position was reduced to the initial size. The cap limits the size of the position,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "allow better comparison with the cap 8 row. The ratio does not change by scaling all pos-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "itions. The no cap result is most interesting because it posts a net loss. That can be seen",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1030,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "position until there is a loss, which then occurs while holding the largest position. There",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "times where the system takes a huge loss. On the other hand, the frequency of two posi-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tive days in a row is high, so that adding extra risk paid off.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A similar case was run for the emini S&P, but the results were poor. Because of its",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "high level of noise, there were more losses when positions were doubled, resulting in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "worse results than the simple moving average. This method can be tested using TSM",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "plying gambling theory to position management but always double the position size. If",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a large account is being traded, it may be better to use the actual profi ts to decide the",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1031,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "1. If CtC > CtCC \u20131 then up = up + 1 else up = 0",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. If CtC < CtCC \u20131 then down =down + 1 else down = 0",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "4. If up = 5 then exit longs on next open",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "5. If days-in-trade = 8 then exit longs on next open",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "It may be unrealistic to think that you can always follow a technical, fully automatic",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of sound risk management during a crisis when you decide that the system is not pro-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "cause the trader to override the system signals. For example, if the program is geared to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "until it shows a profi t (if ever), rather than applying consistently good risk management.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1032,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "simple solution, even with risk that is larger than we want, is most often the best solu-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "do not disclose their rules are called a black box.a  Trying to incorporate a black-box ap-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trend, a 3-day cycle, or an increase in position size and risk. Although a correlation analy-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "overfi tted and will not show its real risk, or it may have a particular weakness to a market",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "pattern that has not occurred during your testing period. You must understand every",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "istic enough to know that most profi t, loss, and other characteristics of a trading system",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "doing business, transaction costs, prevents such an approach from working. Even \u201crisk-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "free\u201d arbitrage turns out not to be risk free.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1033,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "The risk of a single trade being small or large is an incomplete measure of trading",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "risk. Because there are more losses than profi ts in normal trend-following systems, it is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "important to consider the sequence of losses as part of the ultimate risk of trading. It is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "whether a slow or fast moving average system has the best profi t-to-loss ratio.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "or a fundamental divergence between two markets, selling when prices move higher and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "buying when they move lower. The belief is that prices will return to the mean. The risk-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "approach. Although the size of the profi ts and losses relates to the holding period of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trade in a manner similar to trend following, positions must be set in advance of an expect-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1034,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "therefore, those profi ts must be more frequent. To accomplish results with limited but",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "more frequent profi ts, you cannot also limit the size of the losses.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Lower average risk per trade Higher average risk per trade",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Improve reliability with larger risk Reduce number of trades to lower risk",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "entry threshold further away means lower risk once the trade is entered, but far fewer",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "away from the middle. If high values are treated as overbought and low values as over-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "horizontal lines. Profi ts are taken when prices return to the mean, the center horizontal",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "line. All prices must pass through the area closest to the center before reaching a more",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1035,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "But what about the risk? If trades were entered at the S lines, and theS  M lines wereM",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "used as a stop-loss, then almost one-half the trades would be stopped out, and the size",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "of the losses would equal the size of the profi ts. Because price changes are not normally",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "distributed, there are actually fewer losses than profi ts using this method; however, the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "net returns would not be impressive. If the entry were at the S lines and the exit at theS",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "outermost Stop lines, then most trades would be profi table, but the losing trades would",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "be large. The net of profi ts and losses would be better because relatively few trades reach",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the stop. If trades are entered at the E lines and exited at theE  Stop lines, then profi ts",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1036,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "tended to produce a relative strength value for each trend. Using 10- and 20-day moving",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing average. The highest-ranking upward-moving trend occurs when current prices are",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ponent. Trends are considered neutral if the most important element, the long-term mov-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the trend. Using a concept different from the usual charting techniques, Commodex con-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "siders it a bullish sign if there is increasing growth momentum in open interest combined",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "degrees in between. The system must be given credit for the quantifi cation and balancing",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "position reversal in more extreme situations; stops are placed using the 20-day moving aver-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "accrued from a trade, with a 50% return justifying a protective stop on part of the positions,",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1037,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "to post historically low yields, while the EURUSD moved between 1.23 and 1.45. When-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "will move to those levels then hesitate or reverse direction. Because this is a well-known",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The exact rules for combining the two techniques depend on the size of the trading",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "have survived for some time. If the range is narrow, a moving average buy or sell signal",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "For very wide ranges, there may be ample latitude for a moving average to signal entry",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "combining the two techniques is to use whichever signal is generated, regardless of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "system. The following combinations of short position entry and exit would be used for",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. Enter a new short position when the moving average turns down.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1038,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "4. Close out a short position when prices enter the buy zone above the support level.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "5. Close out a short position when prices break through a resistance level moving up.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "5 minutes in any single stock or ETF if that market moves more than 10% in 5 minutes.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The intention is to control excess volatility; however, it would not stop an event such as",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "manner. Rules require that accounts must have a minimum deposit equal to 75% of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing if not true, and an extreme move that could ruin many investors would be avoided.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "When developing a trading system, especially one that trades on the close, it is necess-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ary to test prices for limit moves. This is particularly diffi cult because those limits have",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1039,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [
+     {
+      "bbox": [
+       125.4,
+       85.2,
+       413.2,
+       230.1
+      ],
+      "n_prims": 254,
+      "type": "figure_small"
+     }
+    ],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "limit then stop, so that the high and close are the same, or the low and close, on a limit-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "down day. On those days you can test the change from the previous day. If that change is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "gain when there may have been a large loss.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1040,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "change, and they have changed from time to time. In some cases, limits do not apply to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Limit moves are always the result of price shocks. If there is a comparable cash market",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "to the extreme, then start the slow, prolonged reversal. If you cannot liquidate a futures",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "position because of a limit move, using the cash market to hedge the risk is not effective.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the traders. Buying in the cash market is more likely to add to your loss. Being long both fu-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tures and cash will simply double your risk. If there were no limits, then the full loss would",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "easing of the problem will occur and losses will be smaller by the time you exit the trade.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "always worked\u2014the sponsor of the system stood behind it with his reputation. The rules",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1041,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "5. Close out the position when there is a profi t, not before.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "9. Do not let anyone or anything interfere with following this system.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "How did the investors do? It depended on when they started. Entering in the fi rst",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing. Any profi t made would have been given back if the investor persisted in following",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "or dart board you use\u2014if you buy and prices go higher, you always make money. If a",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trader continued to buy from 2000 through 2003, he would have faced the same total loss",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "talk about leveraged infl ation funds using futures. We saw the same euphoria on the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "sequences. There is no doubt that, if high infl ation or another major bull market returns,",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1042,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "those profi ts from the same price moves, even though they may enter and exit as some-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the index; therefore, those stocks stop rising at the S&P resistance levels, even though",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If systematic trend-following systems with different calculation periods are not",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "highly correlated, then it is possible to reduce portfolio risk by trading a variety of dif-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Each system was optimized, using 3 years of data, and the best parameter values were",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1043,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "are most similar because one is based on the other. In Table 22.7, the percentage of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "prices. One must be concerned, as the assets under management of macrotrend trading",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Using U.S. 30-year Treasury bonds as an example of a trending market, apply a simple",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1044,
+   "n_seekh_lines": 2,
+   "elements": {
+    "written_lines": 2,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "If we take the daily changes in PL for each of the six systems and fi nd the correla-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "increases. They also drop faster when the percentage difference in the calculation days is",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1045,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "that the calculation periods used for testing should not be in equal increments because",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tion periods will always be positive because they are extracting profi ts from the same",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trends. This was even more pronounced in the Lukac study over a period when the mar-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1046,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "we allocate funds within a portfolio, because it will all come out the same in the end? Or,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "does it mean that, if we traded all combinations of parameters and allocations, that we",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "same trade for varying periods of time. Typically, when they are in the same trade, prices",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "are moving in a profi table direction. That is easy to understand. If a 10-day average was",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Once they are all in the same position, they also pose the greatest risk. The portfolio",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a price shock, all systems drop together. The process of controlling correlated risk, and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "overall risk, is discussed in the next two chapters.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1047,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "at the wrong time or is undercapitalized; therefore, the size of the position, the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "markets to trade, and when to increase or decrease leverage become important for",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "fi nancial survival. Some risks, called systematic risk, can be controlled or reduced while",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "market risk, which can take the form of a price shock, can never be eliminated.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "This chapter covers a broad range of topics related to risk, including individual trade",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "risk, collective risk, leverage, and a continuation of the effects of price shocks and cata-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "strophic risk. It is not possible to say that one is more important than another. In a spe-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "stantial loss. The fi rst part of this chapter discusses capitalization and shows why many",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1048,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "much risk must be absorbed to achieve the expected profi ts. Price shocks are the fl y in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the ointment. They add an unpredictable aspect to risk, coming at unexpected times and",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A price shock represents the greatest risk for traders. In most cases, a price shock",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "causes a loss, but when it is a windfall profi t it can be disarming.1 A price shock, such",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of luck, not skill. Traders must realize that the profi t could have been a loss; they should",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "luck for skill ignores the risk and exposes the trader to future risk for which he or she",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "fi nancial minds, believed they could engineer the risk out of each trade by explaining",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The only way to reduce the possibility of loss from a price shock is to be out of the",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1049,
+   "n_seekh_lines": 6,
+   "elements": {
+    "written_lines": 6,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "take small losses when prices move the wrong way, and hold a trade for much longer",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "when it shows a profi t. By taking small losses, the investor can wait until a sustained",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "for risk and not all of them fi nd conservation of capital appealing. Some are risk seeking.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "where the investor has a small net worth, the likelihood of accepting risk is much higher,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "although the magnitude of the risk is still small. When risk becomes greater, even propor-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "where risk is no longer attractive. This implies that people are risk-averse. Most people",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1050,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "jectives and attitudes toward risk. Some investors would like to keep risks low and re-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "turns steady; more speculative investors would risk a sizable amount of their capital",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "for a chance at the big move. This trait is called the investor\u2019s risk preference. The risk",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "$4,000 and a risk of $1,500. For convenience, adjust the reward values by dividing by",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1,000. If the probability of success is 60%, the total utility of the trade is:",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "If the probability of success were increased, the utility P would increase linearly. But",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "investors do not feel the same about different rewards. Given a scale of 0 to 100 (nega-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "chance of a $1,500 loss both as a 65. If the reward is increased to $8,000 while the risk re-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1051,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "of return and its annualized risk. Risk is most often the standard deviation of the annual",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "reported their annualized rate of return and the annualized risk. These could then be plot-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A rational investor is one who wants the highest return for the lowest risk. Therefore,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "given a choice between investment D and investment C, we would choose C because it had",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the same risk but a substantially higher return. Similarly, if we were given a choice between",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "investment D and investment A, we would choose investment A because it has the same re-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "turn with a much lower risk. Given a choice of any two investments, displayed on a chart of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "risk and return, a rational investor will always choose the one that is higher and to the left.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1052,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "seeking greater returns with a higher tolerance for risk will choose an investment further",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "to the right on the curve; one with a lower risk tolerance must select a program farther to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The optimal point on the effi cient frontier is where the return-to-risk ratio is a maxi-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "mum. This is also the point where a line, drawn from the risk-free return on the left scale",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "point because the absolute level of risk may be too high, or the absolute returns too low.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Investors\u2019 risk preferences are personal and unique. Finding the optimal portfolio selec-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Risk control is as much an issue of common sense as it is complex rules and mathematics.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "can reduce risk for both discretionary and algorithmic trading; however, successful trad-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1053,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "everyone has the same interpretation of the direction that prices should move. In futures",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "run over. The few arbitrageurs, hedgers, and risk-seeking traders willing to take the op-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "in one direction. In the inactive market, a large premium must be paid to attract another",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trader to take the opposite side. This only succeeds when the bid or offered price clearly",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a function of the order size, volume, and the speed of the market, in a single formula that",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1054,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "number of points. The total volume (liquidity) Lc is important because it implies liquidity",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "due to interdelivery spreading in futures. If applied to stocks, added liquidity may come",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "placed and the current direction of the price with regard to that order. If prices are mov-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing higher and a buy order is placed, K will be large; if prices are moving higher and a sell",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trend. Given a choice between systems of equal gross profi ts, the investor should favor",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Risk and return are the two most important criteria for measuring performance and for",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "determining that one trading method is better than another. Looking at only returns is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of a straight line drawn through the daily or monthly returns. Risk has many more varia-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1055,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "4. Less time in the market because it avoids price shocks.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Results are always relative. If your choice is between a buy-and-hold portfolio in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "stocks with a return of 8% and risk of 11%, compared to a simple moving average system",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of S&P futures with 12% returns and 13% risk, then the moving average system is clearly",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "better, although far from being a money machine. To fi nd the best choice always include",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "a benchmark. Most often this is the result of a theoretical portfolio of 60% stocks (using",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the S&P) and 40% Treasury bonds (using the Lehman Brothers Treasury Index).",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "I = the risk-free interest rate (usually the 3-month rate)",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1056,
+   "n_seekh_lines": 3,
+   "elements": {
+    "written_lines": 3,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "An additional measure of return to risk is the Treynor ratio (TR), the annualized return",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "less the risk-free return, all divided by beta, the relative volatility of the current portfolio",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Schwager4 has presented a comprehensive study of risk and return evaluation tech-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1057,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "by ignoring all days when equity was on new highs.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "and    MCE = closed-out equity (realized profi ts) on any trade entry date prior to i",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "When TEi > MCEi, then equity is on a new high and all traders will have a profi t on day",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "i, regardless of when they began. Schwager suggests that a much simpler computation",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "would use only the low equity day of each month; it would give a rough but good ap-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "because the distribution of profi table returns compared to losing returns is not sym-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "results in favor of profi table days, giving you an understated picture of risk.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "lack a certain reality of simply looking at the largest loss seen over the test period. John",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1058,
+   "n_seekh_lines": 7,
+   "elements": {
+    "written_lines": 7,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "you must be prepared for a 15% loss in a single month. The relationship of the drawdown",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Using the historic drawdown is practical but not without problems. In the previous",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "unintentional overfi tting. Even when parameters were chosen from a robust section of",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the test surface, they might all have looked good because the timing avoided a particu-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Even if not overfi tted, then the future always brings larger profi ts and especially larger",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the downside risk in the denominator and replaces the risk-free threshold with a mini-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "MAR may be the risk-free rate of return or any other threshold set by the investor. The",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1059,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "If the equity on day i is a new high equity, then Di = 0. As UI increases, investors are more",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Risk is never a single value; it is a probability, and the standard deviation is the tool",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "most often used for fi nding that relationship. Even if a drawdown has occurred that is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "smaller than the maximum already experienced. This potential for loss can be expressed",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "measured from the most recent equity high to today\u2019s equity value. When today\u2019s",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the straight line fi t, p\u2032i. Semivariance will produce a smaller value than DP because",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "DP is a more conservative version of both Schwager and the Ulcer Index because it",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Either of these measurements can be used to form a ratio of return to risk, called a",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1060,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "larger and smaller net equity drops, and large gains are not penalized because only the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "of potential risk. All else being equal, systems will have greater risk if:",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The annualized volatility is mentioned separately because is it the most common way to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "express risk. It is simply the annualized standard deviation, previously given in Chapter",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "symmetric, this remains the most common measurement of risk. In portfolio analysis,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Value at Risk (VaR) is used in most companies to assess whether the current market posi-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tions are likely to produce a loss that is unacceptably large over the next few days. It is dif-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ferent from volatility given in the previous section because it attempts to anticipate risk,",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1061,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "In this example, the return series refl ects the position size and volatility of the exposure.",
+     "class": "ENGINE-TESTABLE",
+     "knob": "vol_target_sizing",
+     "net": 5703.74,
+     "dd": -188.61,
+     "win": 59.0,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "deviation of 0.565%. If the current EURUSD rate is 1.25, then the market value of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "which show a standard deviation of 0.605% and a market value of USD 1.25 million. Using",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tion that ri/\u03c3I is normally distributed, and the EURUSD exchange rate should not drop",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Eurobunds should drop less than 0.605 \u00d7 1.65 = 0.998% on a single day. We could then",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "expect the approximate risk of the FX position to be USD 1.25 million \u00d7 0.932% = USD",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "11,650 and the risk of the Eurobund position to be $1.25 million \u00d7 0.998% = USD 12,475",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The total risk of the FX and Eurobund positions is not the sum of the two risks,",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1062,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Cross-correlations can be found using the spreadsheet function correl or can be calculat-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ed directly from the formula in Chapter 6. The volatility, \u03c3i, is calculated using the prices,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "In the practical implementation of risk control, VaR would be calculated before the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "close of trading and, if its value exceeds the threshold amount, action can be taken to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The probability of loss at the end of a forecast period, PE, is calculated as the difference",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "between the cumulative percentage loss over that period and the cumulative expected",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "L = the cumulative percentage loss in periodic units",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The result of this calculation gives the probability of loss at the end of the period, T,",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1063,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "than 1 day). Losses during the period will always be at least as large as the loss at the end",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "There are three calculation methods associated with Value at Risk: variance-covariance,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "rex and conversion factors (for futures) if applicable so that the total returns are all",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "for the current day, t, is R \u2212 2.33s. VaR is always expressed as a negative number.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Value at risk is a good indication of risk under most market conditions, but is known to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "sectors. It has been said that VaR works except when you need it the most\u2014when the risk",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "or can use simulated data in which all prices reverse direction and make a 2-to-3 standard",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ing the standard deviation of equity changes underestimates the real risk of the fi nancial",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1064,
+   "n_seekh_lines": 5,
+   "elements": {
+    "written_lines": 5,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "distribution that can be applied to VaR. When extreme distributions exist, the practical",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "solution is to perform stress tests to recognize the potential risk during extreme cases",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "highs or new lows divided by the number of NYSE issues traded, then smoothed using",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "\u2022 The combination of events must occur on 3 consecutive days.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "days, but only when the McClellan Oscillator is negative.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1065,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Every trading method has its unique risk and return pattern. The difference between",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Even among trending systems there are enormous differences in trading risk. A typi-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "that when combined, add up to one very large loss. In addition, trend systems fail when",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "not be reduced below a threshold level, even if the trend calculation period is very long.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "larger risk for much greater reliability than moving average or exponential smoothing.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "When a new long position is entered at a new high price for a specifi c time period, the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "risk is defi ned as the price needed to make a new low for the same period. Therefore, the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "trade risk at the time of entry is the difference between the highest and lowest closing",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1066,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "24%, 42%, 62%, 77%, and 96%. This gives the annualized returns as 17.9% because it refl ects",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A systematic way of determining if your system worked better in the past but has",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "turns (monthly returns if much less data). If the slope is rising or sideways, then the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "system is performing well. If the slope is noticeably declining, then performance is decay-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "How Much Bigger Could the Risk Really Be?",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Many of the risk measurements described in this section attempt to express the prob-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ability of a future loss. Within reason, many of them succeed, with VaR being the most",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "likely. An investor must distinguish between the calculated probability and the effects",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1067,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "times. If gold drops $10/ounce, then you make or lose $10 \u00d7 100 ounces = $1000. In the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "your deposit. That is great when it\u2019s a profi t, and horrible when it\u2019s a loss.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Without leverage, many futures prices show less risk than stocks. In stocks, leverage is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "when interest rates are low. For the most part, the discussion in this chapter applies to",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "futures. Leverage also allows you the fl exibility to balance the risk of a portfolio, a sub-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "A few rules should be understood at the beginning. Trading in futures is highly risky be-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "customers. In addition, they may require a minimum deposit. They need to protect them-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "count and they are left making up the loss.",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1068,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Volatility will vary across markets, and the margin does not always refl ect the dif-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ference in risk. Exchanges do not change the margin requirements often, and volatility",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "must increase or decrease substantially, and remain at that level, before the exchange",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "returns? During the past 10 years, the hedge fund managers and CTAs have gotten much",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "more conscientious about identifying risk and fi guring out the leverage needed to target a",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "particular level of risk. Using the daily profi ts and losses from a simulated trading history,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "3. Decide your target volatility. That is the amount of risk you are willing to take, ex-",
+     "class": "ENGINE-TESTABLE",
+     "knob": "tp_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "ment size needed to achieve that volatility. If the investment is too big by say 25%,",
+     "class": "ENGINE-TESTABLE",
+     "knob": "vol_target_sizing",
+     "net": 5703.74,
+     "dd": -188.61,
+     "win": 59.0,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1069,
+   "n_seekh_lines": 4,
+   "elements": {
+    "written_lines": 4,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "volatility gave a 2.5% chance of a loss greater than 37%, which would be reasonable with",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "gust 24, 2011, when gold was trading at about $1,800. That is 5.25% of the contract value,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "or leverage of 19:1. As mentioned before, a brokerage fi rm would never allow a customer",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1.4%, which happens often, would create a gain or loss of $2,500. If a loss, then the ac-",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1070,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "is very severe. For the gold contract valued at $180,000, the account must set aside",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "face value, although the risk is actually a function of the yield, which goes in the op-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "posite direction. Then when Eurodollar rates are trading at 99.50, yielding only \u00bd% in-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "ment account because, as we will see in the next section on the calculation of position",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "size, the current low volatility of Eurodollars requires a large position compared to",
+     "class": "ENGINE-TESTABLE",
+     "knob": "vol_target_sizing",
+     "net": 5703.74,
+     "dd": -188.61,
+     "win": 59.0,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "other markets in a diversifi ed portfolio. This risk calculation also causes most funds",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "to choose a different method for calculating risk, such as VaR, which is permitted by",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Risk control begins at the moment a position is entered. There are two distinct issues at",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1071,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "ition size 62 times the size of the Apple position. In method 2, the annualized volatility,",
+     "class": "ENGINE-TESTABLE",
+     "knob": "vol_target_sizing",
+     "net": 5703.74,
+     "dd": -188.61,
+     "win": 59.0,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "the results of Bank of America are reversed because the percentage returns of a volatile",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "daily risk, then annualizes the value. This time Amazon has the highest risk and Microsoft",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The problem with calculating size for equities using a method other than (1) is that",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "dividing the funds equally among the stocks does not work. Using method 1, the maxi-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Methods 2 and 3 in part 3 are fully risk-adjusted, but show a signifi cant difference in",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "and less to MSFT, while method 3 is very different. Which is better? The true range meth-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "od is considered a better measure of risk; however, it would be best to test each method",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1072,
+   "n_seekh_lines": 2,
+   "elements": {
+    "written_lines": 2,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "that a single test cannot be conclusive because the best method should work regard-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "for each trade (this test used 2201, which was the average shares traded using the",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1073,
+   "n_seekh_lines": 2,
+   "elements": {
+    "written_lines": 2,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 1
+   },
+   "lines": [
+    {
+     "line": "exceptional volatility in 2008 did not cause as much of a reduction in position size,",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "so that a rigorous test would need to defi ne the investment size as the largest amount",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1074,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "Even with all the qualifi cations and calculations, adjusting the position size to target",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the same risk on each trade gives each trade an equal chance to participate in the results.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Unless you can select which trades are most likely to be better than another, equal risk is",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "the most conservative approach. Reducing the position size when the market gets more",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "6% to as high as 25% if no attention was paid to position size.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "The entry point of a trade is the time of greatest uncertainty. Systematic strategies iden-",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "tify the critical point where the trend should change, but when the calculation uses a",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "rection of prices. They must buy when prices are falling, clearly an uncertain time. They",
+     "class": "DOCTRINE"
+    }
+   ]
+  },
+  {
+   "book": "kaufman_systems_methods",
+   "page": 1075,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "to scale your losses to the amount of money at risk, but stops are more sensible if they",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "1. Advance the stop by a percentage of the price change, as in Wilder\u2019s parabolic system.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "2. Use a swing high or low point, based on a percentage minimum swing.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "3. Use the highest high or lowest low of the recent n periods.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "4. Apply a method such as Kaufman\u2019s Adaptive Moving Average (KAMA) as a stop.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "5. Adjust the stop by the volatility, such as 3 times the current 10-day average true range.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "Because the greatest period of uncertainty is at the point of the trade entry, a stop can",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "be placed at that time and never moved. But trend systems already cut losses quickly,",
+     "class": "DOCTRINE"
+    }
+   ]
   }
  ],
  "stack": [
