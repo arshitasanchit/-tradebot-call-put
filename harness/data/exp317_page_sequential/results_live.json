@@ -760746,6 +760746,75 @@
      "class": "DOCTRINE"
     }
    ]
+  },
+  {
+   "book": "pardo_evaluation",
+   "page": 402,
+   "n_seekh_lines": 8,
+   "elements": {
+    "written_lines": 8,
+    "figure_ocr_lines": 0,
+    "structures": [],
+    "raster_imgs": 0
+   },
+   "lines": [
+    {
+     "line": "illustrated in the previous section. In this case, the trader must once again",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "maximum allowable level of risk for the strategy. The calculation of the",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "strategy stop-loss is the best and ultimate limit that can be imposed on",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "strategy risk. At minimum, if a strategy in drawdown begins to approach",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "this strategy stop-loss level, it should be an alert that things may be going",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "awry. For a trader using the strategy stop-loss purely systematically, the",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    },
+    {
+     "line": "trader should stop all trading of the strategy if this level is hit or exceeded.",
+     "class": "DOCTRINE"
+    },
+    {
+     "line": "It was stated earlier that the best way to calculate a strategy stop-loss is",
+     "class": "ENGINE-TESTABLE",
+     "knob": "stop_loss_pct",
+     "net": 6203.68,
+     "dd": -217.42,
+     "win": 59.4,
+     "stack_size": 1,
+     "verdict": "NO-BAKE"
+    }
+   ]
   }
  ],
  "stack": [

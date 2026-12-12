@@ -88,8 +88,8 @@ def main():
     json.dump(q, open(QUEUE_F, 'w'))
     try:
         res = json.load(open(RES_F))
-    except Exception:
-        res = {'processed': []}
+    except Exception as ex:
+        raise SystemExit(f'ABORT: results file corrupt/unreadable, refusing to restart from empty: {ex}')
     done = {(x['book'], x['page']) for x in res['processed']}
     ovc = ovcache()
     sys.path.insert(0, os.path.join(REPO, 'harness'))
