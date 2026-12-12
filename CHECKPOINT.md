@@ -7133,3 +7133,14 @@ me ZERO data loss.
 **Pending USER decision**: exp317 stack ko engine defaults me promote karna ya nahi
 (bake-bar/gauntlet rule) — baseline LOCKED without user go. Pending user-side: kaggle.json,
 key rotation, Minervini full edition.
+
+## [BAKE #52] exp317 PROMOTE — high_vol_range_pct 0.011 -> 0.009 (user go: "laga do if improves")
+
+**Gauntlet PASS (dono levels improve):**
+- Official EXACT 101t: +6203.68/-217.42 -> **+6207.80/-217.35** (net AND dd better)
+- 10y 120c: +25,538.47/-938.13 -> **+25,553.31/-937.19** (net AND worst-chunk dd better)
+**Source**: exp317 page-sequential campaign (36,708 pages) ka ekla bake — grimes p91
+seekh (high-vol range expansion). Engine default change exp189_batch.py (disable switch:
+OV {'fx': {'high_vol_range_pct': 0.011}}). **pytest 130/130 PASS.**
+**Verify**: run_local('EXACT', {}) -> 101t +6207.80 win 59.4 dd -217.35.
+STATE.json official_baseline updated (bakes 51 total / 50 active).
