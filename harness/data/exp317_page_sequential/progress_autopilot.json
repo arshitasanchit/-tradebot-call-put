@@ -1,5 +1,5 @@
 {
- "pages_done": 15059,
+ "pages_done": 17042,
  "total": 36708,
  "bakes": 1,
  "baseline": {
@@ -12,13 +12,5 @@
     "high_vol_range_pct": 0.009
    }
   }
- ],
- "verdicts": {
-  "DOCTRINE": 50259,
-  "NO-BAKE (no beat)": 11,
-  "NO-BAKE": 1138,
-  "BLANK/NA-TEXT": 1086,
-  "BAKED (new baseline)": 1
- },
- "mega_batch_15000": "COMPLETE"
+ ]
 }
