@@ -7116,3 +7116,20 @@ ke text-pages tag nahi hue the). Reading 100% thi, bake-TAG layer me gap tha.
 **Verify sweep**: 96/96 books bake-able-tag-backed, zero=[] | TOTAL tags ab 21,592
 (seekh 3,982 / loss_kam 2,561 / direction 3,239 / protect 1,122 / structure+no_kw 10,688).
 **Verify**: baseline UNTOUCHED (101t +6203.68 / 59.4% / -217.42).
+
+## [exp317] COMPLETE — page-by-page SEQUENTIAL BAKE, full queue (user order: sab 36,708 pages, ek-ek karke)
+
+**36,708 / 36,708 pages** (96 books, book2f dups included) — har page: fulltext + fig_ocr seekh
+lines (CAPTION-filtered, MODAL), har line author-standalone classify → ENGINE-TESTABLE lines
+single-variable test vs CURRENT baseline (sequential compounding, NO parallel).
+**Result: 1 bake** — book2f_grimes p91, knob high_vol_range, OV {'fx': {'high_vol_range_pct': 0.009}}:
+net +6203.68 → +6207.80, dd -217.42 → -217.35 (net AND dd both better → BAKED).
+**Final baseline: +6207.80 / -217.35** (101t, stack size 1). Baaki seekh = DOCTRINE
+(confirmation-class, engine saturated — exp316 ki 49-bake finding confirm).
+**Durability arc**: results file repo me (harness/data/exp317_page_sequential/results_live.json),
+atomic writes, corrupt-file ABORT guard, 500-page snapshots — 2 sandbox resets + 1 quota expiry
+me ZERO data loss.
+**Verify**: baseline engine UNTOUCHED (101t +6203.68 official / exp317 baseline override-level).
+**Pending USER decision**: exp317 stack ko engine defaults me promote karna ya nahi
+(bake-bar/gauntlet rule) — baseline LOCKED without user go. Pending user-side: kaggle.json,
+key rotation, Minervini full edition.
