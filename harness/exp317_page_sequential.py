@@ -125,6 +125,10 @@ def main():
                     for s in stack: merged.update(s)
                     merged.update(over)
                     r = run_local(f"e317_{e['book'][:10]}_{e['page']}_{name}", merged)
+                    if not r or r.get('net') is None:
+                        item.update({'knob': name, 'verdict': 'ENGINE-FAIL (skipped, no bake)'})
+                        entry['lines'].append(item)
+                        continue
                     beat = r['net'] > baseline['net'] and r['dd'] >= baseline['dd']
                     item.update({'knob': name, 'net': r['net'], 'dd': r['dd'], 'win': r['win'],
                                  'stack_size': len(stack),
