@@ -11,7 +11,7 @@ import os, sys, re, json, glob
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE_F = '/tmp/exp317_queue.json'
-RES_F = '/tmp/exp317_results.json'
+RES_F = os.environ.get('EXP317_RES_F', os.path.join(REPO, 'harness/data/exp317_page_sequential/results_live.json'))
 OVC_F = '/tmp/exp317_ovcache.json'
 
 KEY = {
