@@ -1,10 +1,16 @@
 {
- "pages_done": 3572,
+ "pages_done": 6073,
  "total": 36708,
- "bakes": 0,
+ "bakes": 1,
  "baseline": {
-  "net": 6203.68,
-  "dd": -217.42
+  "net": 6207.8,
+  "dd": -217.35
  },
- "mega_batch": "running"
+ "stack": [
+  {
+   "fx": {
+    "high_vol_range_pct": 0.009
+   }
+  }
+ ]
 }
