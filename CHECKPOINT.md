@@ -7202,3 +7202,9 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - BAKE #54 local optimum confirm — midhold har direction (bars 5/6, th -0.5, vix 15/17/25) worse.
 - Naye default-OFF features (entry_vix_ma_len, call_veto_vix_hi, block_call_before) EXACT-safe verified.
 - Saturation finding ab TEEESRI baar (exp317/318 ke baad): keyword/world mining se edge nahi; sirf engine-specific loss mechanics se (bakes 53/54 ka raasta).
+
+
+## 2026 exp323 - mid-hold forensics (0 bakes, mechanism REFUTED)
+- Log upgrade: exit reason + peak_pct ab trade_log me (EXACT-safe). Forensic: mid-hold losers 440 ema_breach, 423/457 kabhi +1% tak nahi gaye.
+- No-progress cut (bar K, peak<th, premium<entry) 5 variants me REFUTED: net -919 se -5,747. dd improve hota hai par net ka fat-tail kata jata hai.
+- **Doctrine**: mid-hold "dead" trades lottery tickets hain — inka progress late aata hai. exp318 C1 finding ka deep version: us group ko chhua hi nahi jata. Mid-hold ab CLOSED cluster.

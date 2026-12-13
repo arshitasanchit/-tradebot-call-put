@@ -25,6 +25,9 @@ class SmartExitConfig(ConfluenceConfig):
     midhold_cut_bars: int = 4  # exp321 BAKE #54: cut losers-only at bar 4
     midhold_cut_th_pct: float = -1.0  # exp321 BAKE #54: premium below entry*(1+th/100) at bar K -> exit
     midhold_cut_vix_th: float = 20.0  # exp321 BAKE #54: sirf high-VIX regime (prior-day close > 20)
+    midhold_np_bars: int = 0  # exp323: 0=off; no-progress cut — bar K tak peak < peak_th AND premium < entry -> exit
+    midhold_np_peak_pct: float = 1.0  # exp323: peak threshold pct
+    midhold_np_vix_th: float = 0.0  # exp323: VIX gate (0=off, sirf prior-day close > th dinon me fire)
     trend_adx_min: float = 0.0
     trend_require_macd: bool = False
     skip_first_bar: bool = False
@@ -911,6 +914,21 @@ class SmartExitStrategy(ConfluenceStrategy):
             and _mh_vix_ok
         ):
             return "midhold_cut"
+        # exp323: no-progress cut — bar K tak peak < peak_th AND premium < entry = dead trade
+        if self.config.midhold_np_bars and st["bars"] >= self.config.midhold_np_bars:
+            _np_vix_ok = True
+            if self.config.midhold_np_vix_th and bars:
+                _np_ts = getattr(bars[-1], "timestamp", None)
+                if _np_ts is not None:
+                    _np_d = _np_ts.date() if hasattr(_np_ts, "date") else _np_ts
+                    _np_pv = self._prev_vix_close(_np_d)
+                    _np_vix_ok = _np_pv is not None and _np_pv > self.config.midhold_np_vix_th
+            if (
+                _np_vix_ok
+                and (st.get("peak") or 0.0) < position.entry_premium * (1 + self.config.midhold_np_peak_pct / 100.0)
+                and current_premium < position.entry_premium
+            ):
+                return "noprogress_cut"
         _ts_bars, _ts_gain = self.config.time_stop_bars, self.config.time_stop_min_gain_pct
         if self.config.time_stop_bars_post and bars:
             _ts_last = getattr(bars[-1], "timestamp", None)

@@ -1312,9 +1312,12 @@ for bar in bars:
                 if entry_ms:
                     entry_ms = False
                     _ms_lvl = None
+                _es = (s._exit_state.get(pos.contract, {}) or {})
                 trade_log.append(dict(ts=dy, pnl=round(pnl, 2), side=open_side,
-                                      bars=(s._exit_state.get(pos.contract, {}) or {}).get("bars"),
+                                      bars=_es.get("bars"),
                                       qty=pos.qty, prem=round(pos.entry_premium, 2),
+                                      reason=str(reason),
+                                      peak_pct=round(((_es.get("peak") or pos.entry_premium) / pos.entry_premium - 1.0) * 100.0, 1),
                                       **(entry_meta or {})))
                 entry_meta = None
                 if COOLDOWN and pnl < 0:

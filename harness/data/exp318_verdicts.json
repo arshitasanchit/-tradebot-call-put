@@ -489,5 +489,30 @@
   "bakes_this_round": 0,
   "summary": "17/17 external-source rules NO-BAKE. Duniya ke standard seekhs (FOMC/OPEX se bacho, rising-VIX me entry na karo, calls kabhi mat kharido, mid-hold lamba karo) is engine par SAB INVERTED ya pehle-se-covered hain. Engine ka edge\u6070 in dinon me hai jo duniya avoid karti hai \u2014 event_day_mult=1.5 (BAKE #50) already macro days ko size deta hai. Naye features (entry_vix_ma_len, call_veto_vix_hi, block_call_before) default-OFF, EXACT-safe verify ho gaye (W10/W12/W16 exactly baseline). DOCTRINE: world-consensus rules zero edge dete hain kyunki consensus already priced; edge sirf engine-specific loss mechanics me hai (jo bakes 53/54 se aaya).",
   "final_verdicts_complete": true
+ },
+ "exp323": {
+  "name": "exp323 mid-hold residual forensics (bar-level, exit-reason + peak-pct log added)",
+  "baseline": {
+   "official_101t": "+6226.78/-210.36",
+   "ten_y": "+26851.15/-937.19"
+  },
+  "forensics": {
+   "log_upgrade": "trade_log me reason + peak_pct fields (harness-only, EXACT-safe) \u2014 exit_reason forensic ab possible",
+   "midhold_2_9": "702t -10,955 | losers 457t -15,700",
+   "exit_reason": "440 ema_breach (-13,622) + 17 midhold_cut (-2,078) \u2014 sab ema_breach tak latka ke marte",
+   "peak_structure": "423/457 losers KABHI +1% tak nahi gaye (-13,382); winners me peak<1% wale sirf +526, peak>=1% wale +4,218",
+   "hypothesis": "no-progress dead trade cut (bar K, peak<th, premium<entry) \u2014 grimes \"exit if move fails\" ka engine expression"
+  },
+  "tests": {
+   "X1_np3_pk1_v20": "FAIL -918.82 (dd -891.3 better par net fail)",
+   "X2_np3_pk1": "FAIL -2,857.46",
+   "X3_np2_pk1": "FAIL -5,746.83",
+   "X4_np3_pk2": "FAIL -3,395.51",
+   "X5_np4_pk1": "FAIL -1,220.75 (dd -1,005.92 WORSE bhi)"
+  },
+  "bake": null,
+  "bakes_this_round": 0,
+  "cause_ka_cause": "FINAL: no-progress cut REFUTED. Mid-hold losers lottery-ticket structure me winners ke saath paired hain \u2014 unka peak bar 3-4 ke BAAD aata hai (final-peak forensics ne dhokha diya). Fat-tail winners in dead-looking trades se hi nikalte hain; ema_breach exit already optimal risk-manage karta hai (dd improve -891 hota hai par net ka right tail kata jata hai). exp318 C1 ka \"winners bhi cut hote\" finding ka deep mechanism version.",
+  "final_verdicts_complete": true
  }
 }
