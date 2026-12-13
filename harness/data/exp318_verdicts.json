@@ -293,5 +293,88 @@
    }
   },
   "final_verdicts_complete": true
+ },
+ "exp321": {
+  "name": "exp321 Bridge Round 2 (saare fail bakes ka cause-ka-cause + VIX-regime bridge)",
+  "bridge_pattern": "BAKE #53 ka proven universal rule (high-VIX regime separation) har fail bake par lagaya",
+  "phase1_existing_knobs": [
+   {
+    "id": "B1_ts6_deep1",
+    "result": "FAIL (-145.18) \u2014 deep-loss gate se time-stop aur kharab"
+   },
+   {
+    "id": "B2_ts6_deep2",
+    "result": "FAIL (-169.26)"
+   },
+   {
+    "id": "B3_mh3_th2",
+    "result": "FAIL (never fires, 0.00)"
+   },
+   {
+    "id": "B4_mh4_th2",
+    "result": "FAIL (never fires, 0.00)"
+   },
+   {
+    "id": "B5_mh3_th15",
+    "result": "FAIL (-716.85)"
+   }
+  ],
+  "phase2_vix_gated": [
+   {
+    "id": "B6_mh3_th05_vix20",
+    "result": "FAIL (-580.71)"
+   },
+   {
+    "id": "B7_mh3_th1_vix20",
+    "result": "FAIL (-662.19)"
+   },
+   {
+    "id": "B8_mh4_th1_vix25",
+    "result": "10y PASS (+17.26), dd equal"
+   },
+   {
+    "id": "B9_callveto_vix20",
+    "result": "10y PASS (+11.93), dd equal"
+   },
+   {
+    "id": "B10_callveto_vix25",
+    "result": "PASS (+11.93, identical = high-side plateau)"
+   }
+  ],
+  "sanity_101t": {
+   "call_veto_vix20": "FAIL \u2014 official window me 3 profitable call trades cut: +4092.89 (-2115) -> FINAL NO-BAKE",
+   "midhold_vix": "PASS \u2014 official +6226.78/+19 net AND dd -210.36 BETTER (dono windows improve)"
+  },
+  "neighbor_robustness_DOC_K6": {
+   "call_veto": "cv15 -212, cv18 -7, cv20 +11.93, cv22 +11.93, cv30 0 -> thin spike + sanity FAIL = NO-BAKE",
+   "midhold_mh4_th1": "vix20 +120.86, vix22 +17.26, vix25 +17.26, vix30 +13.59, vix35 0 (never fires) -> 4 consecutive positive = PLATEAU PASS"
+  },
+  "bake": {
+   "n": 54,
+   "rule": "midhold_cut: losers (premium < entry-1%) bar-4 pe exit, SIRF high-VIX regime (prior-day FRED close > 20)",
+   "config_defaults": {
+    "midhold_cut_bars": 4,
+    "midhold_cut_th_pct": -1.0,
+    "midhold_cut_vix_th": 20.0
+   },
+   "disable_switch": {
+    "fx": {
+     "midhold_cut_bars": 0
+    }
+   },
+   "verification": {
+    "pytest": "130/130 PASS",
+    "official_101t": "+6207.80/-217.35 -> +6226.78/-210.36 (net +19.02 AND dd better \u2014 dono windows improve)",
+    "ten_y": "+26730.29 -> +26851.15 (+120.86), worstDD -937.19 equal",
+    "gauntlet_bug_caught": "duplicate dataclass field (midhold_cut_vix_th 0.0 re-definition) defaults ko override kar raha tha \u2014 caught by 10y gauntlet (delta -332.04 = unconditional t14 signature), fixed, fresh gauntlet PASS"
+   }
+  },
+  "addressed_fail_bakes": {
+   "t19-post": "ADDRESSED by BAKE #53 (VIX-gated season veto)",
+   "t8-post (time-stop)": "FINAL NO-BAKE \u2014 deep-loss bridge bhi fail (B1/B2)",
+   "C1 midhold churn": "BAKED as BAKE #54 (VIX-regime gated form)",
+   "C2 call-flat": "FINAL NO-BAKE \u2014 call_veto sanity FAIL (-2115 official), thin 10y edge"
+  },
+  "final_verdicts_complete": true
  }
 }

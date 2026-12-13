@@ -1,16 +1,16 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 320,
+ "last_exp": 321,
  "next_exp": 319,
  "last_round_name": "exp319 near-miss conditional mining COMPLETE: 2 candidates 10y-bar PASS (t19-post +395, t8-post +80) par dono official-window sanity FAIL \u2014 ZERO bakes",
  "last_round_commit": "(this commit)",
  "last_housekeeping": "exp319: near-miss conditional tests (era gates); naye default-OFF features time_stop_bars_post + midhold_cut; pytest 130/130; ledger harness/data/exp318_verdicts.json me exp319 section",
  "official_baseline": {
   "trades": 101,
-  "net": 6207.8,
+  "net": 6226.78,
   "win": 59.4,
-  "dd": -217.35,
-  "note": "101t window unchanged by season_veto; 10y baseline now +26730.29"
+  "dd": -210.36,
+  "note": "BAKE #54 se official window improve hua (pehli baar dono metrics better)"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
@@ -598,14 +598,14 @@
   "lib5": "5 PDF-less books ki PDFs books.zip se import + STR COMPLETE (tsay 635/635 full-page OCR) - library 100% PDF-backed 100% STR"
  },
  "ten_y_baseline": {
-  "net": 26730.29,
+  "net": 26851.15,
   "worst_dd": -937.19,
   "trades": 4313,
-  "with_bake53": true
+  "with_bake54": true
  },
  "bakes": {
-  "total": 53,
-  "note": "BAKE #53 season_veto default-ON, disable: fx.season_veto_th=0.0"
+  "total": 54,
+  "note": "BAKE #54 midhold_cut VIX-gated default-ON; disable: fx.midhold_cut_bars=0; BAKE #53 disable: fx.season_veto_th=0.0"
  },
- "last_exp_summary": "exp320 bridge round: BAKE #53 (season_veto Jul/Oct + prior-day VIX>20 + post-2022) - 10y +1177, official unchanged"
+ "last_exp_summary": "exp321 bridge round 2: BAKE #54 (midhold_cut bar-4 losers, high-VIX>20) - 10y +121, official +19/dd better; call_veto NO-BAKE (sanity), time-stop FINAL NO-BAKE"
 }

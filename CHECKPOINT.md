@@ -7187,3 +7187,10 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - **BAKE #53 laga diya**: Jul/Oct veto ONLY jab prior-day FRED VIX close > 20, post-2022 era. Cause-ka-cause: C3 cluster (Jul/Oct weak) sirf high-VIX me dangerous (Oct-2022 VIX 30, Oct-2024 VIX 20; Oct-2026 calm 16.9 - rule official window me fire hi nahi hota).
 - 10y: +25,553.31 -> **+26,730.29** (+1,177, sab post-2022 era me), worstDD -937.19 equal. 101t official +6207.80/-217.35 to-the-cent UNCHANGED. pytest 130/130.
 - Disable switch: `{'fx': {'season_veto_th': 0.0}}`. Ledger: exp320 section in exp318_verdicts.json. Bridge-1 (t19-post VIX gate) NO-BAKE (official sanity fail).
+
+
+## 2026 BAKE #54 - exp321 bridge round 2 (midhold_cut VIX-gated)
+- **BAKE #54 laga diya**: mid-hold losers (premium < entry-1%) bar-4 par exit — SIRF high-VIX regime (prior-day FRED close > 20). C1 cluster ka cause-ka-cause: losers sirf high-VIX me recover NAHI karte, calm-VIX me recover karte the (isliye unconditional form fail tha).
+- 10y: +26,730.29 -> **+26,851.15** (+120.86), worstDD -937.19 equal. **Official 101t bhi improve: +6207.80/-217.35 -> +6226.78/-210.36 (net +19 AND dd better — pehli baar dono windows better).** pytest 130/130.
+- Robustness (DOC-K6): vix 20/22/25/30 sab positive = plateau. Disable switch: `{'fx': {'midhold_cut_bars': 0}}`.
+- Verdicts: call_veto NO-BAKE (official -2115 sanity fail), time-stop deep-loss bridge NO-BAKE, t19-post addressed by BAKE #53. Gauntlet ne duplicate-dataclass-field bug pakda (fresh 10y mismatch -332), fixed + re-verified.

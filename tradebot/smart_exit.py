@@ -22,8 +22,9 @@ class SmartExitConfig(ConfluenceConfig):
     time_stop_min_gain_pct: float = 2.0
     time_stop_bars_post: int = 0  # exp319: 0 = off; era-gated time stop (post-2022 only)
     time_stop_min_gain_pct_post: float = 0.0  # exp319: gain th for era-gated time stop
-    midhold_cut_bars: int = 0  # exp318: 0 = off; cut losers-only at bar K
-    midhold_cut_th_pct: float = 0.0  # exp318: premium below entry*(1+th/100) at bar K -> exit
+    midhold_cut_bars: int = 4  # exp321 BAKE #54: cut losers-only at bar 4
+    midhold_cut_th_pct: float = -1.0  # exp321 BAKE #54: premium below entry*(1+th/100) at bar K -> exit
+    midhold_cut_vix_th: float = 20.0  # exp321 BAKE #54: sirf high-VIX regime (prior-day close > 20)
     trend_adx_min: float = 0.0
     trend_require_macd: bool = False
     skip_first_bar: bool = False
@@ -36,6 +37,7 @@ class SmartExitConfig(ConfluenceConfig):
     season_veto_months: tuple = ()  # exp320: veto months (7, 10)
     season_veto_post_only: bool = False  # exp320: era gate 2022-01-01 se
     season_vix_close: dict = None  # exp320: {date: vix_close} map (worker inject karta hai)
+    call_veto_vix_th: float = 0.0  # exp321: call entry veto jab prior-day VIX close > th (0=off)
     pocket_block: bool = True
     pocket_l3_block: bool = True
     pocket_breadth_block: bool = True
@@ -172,6 +174,16 @@ class SmartExitStrategy(ConfluenceStrategy):
         lo_g, hi_g = self.config.entry_gap_dip_zone
         return lo_g <= gap < hi_g
 
+    def _prev_vix_close(self, d):
+        if not self.config.season_vix_close:
+            return None
+        if self._sv_dates is None:
+            self._sv_dates = sorted(self.config.season_vix_close)
+        _i = bisect.bisect_left(self._sv_dates, d.isoformat())
+        if _i > 0:
+            return self.config.season_vix_close[self._sv_dates[_i - 1]]
+        return None
+
     def entry_signal(self, bars: List) -> Optional[object]:
         self.last_adx = adx(bars) if bars else None
         self.bos = False
@@ -231,6 +243,13 @@ class SmartExitStrategy(ConfluenceStrategy):
         direction = super().entry_signal(bars)
         if direction is None:
             return None
+        # exp321: high-VIX call veto (prior-day VIX close > th -> calls blocked)
+        if self.config.call_veto_vix_th and direction.value == "call" and bars:
+            _cv_ts = bars[-1].timestamp
+            _cv_d = _cv_ts.date() if hasattr(_cv_ts, "date") else _cv_ts
+            _cv_pv = self._prev_vix_close(_cv_d)
+            if _cv_pv is not None and _cv_pv > self.config.call_veto_vix_th:
+                return None
         if self.config.pocket_block and len(bars) >= 5:
             closed = bars[:-1]
             l3 = (closed[-1].close / closed[-4].close - 1.0) * 10000
@@ -853,10 +872,18 @@ class SmartExitStrategy(ConfluenceStrategy):
         if _be_trig is not None and st["peak"] >= position.entry_premium * (1 + _be_trig / 100.0) \
                 and current_premium < position.entry_premium:
             return "be_lock"
+        _mh_vix_ok = True
+        if self.config.midhold_cut_vix_th and bars:
+            _mh_ts = getattr(bars[-1], "timestamp", None)
+            if _mh_ts is not None:
+                _mh_d = _mh_ts.date() if hasattr(_mh_ts, "date") else _mh_ts
+                _mh_pv = self._prev_vix_close(_mh_d)
+                _mh_vix_ok = _mh_pv is not None and _mh_pv > self.config.midhold_cut_vix_th
         if (
             self.config.midhold_cut_bars
             and st["bars"] >= self.config.midhold_cut_bars
             and current_premium < position.entry_premium * (1 + self.config.midhold_cut_th_pct / 100.0)
+            and _mh_vix_ok
         ):
             return "midhold_cut"
         _ts_bars, _ts_gain = self.config.time_stop_bars, self.config.time_stop_min_gain_pct
