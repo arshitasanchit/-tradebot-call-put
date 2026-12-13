@@ -845,5 +845,69 @@
    "match": "EXACT to-the-cent PASS",
    "pytest": "130/130"
   }
+ },
+ "exp330": {
+  "exp": "exp330 gap-fill fade entry \u2014 last pending price-data idea (IG seekh: 'gap always filled magnet' + 'market recovers after gap-down')",
+  "bar": "10y net improve AND worst-chunk-dd not worse = BAKE; official 101t EXACT +6226.78/-210.36 sanity",
+  "hypothesis_bridge": "exp328 gold: gap-down days engine ke EMA/VWAP entries worse (5.16 vs 6.4 per-trade). Sawal: kya fill-cross pe DIRECT entry (bypass EMA/VWAP) kaam karti hai? IG 2 sources kehte hain gap fill = magnet + rally.",
+  "feature": "gf_on/gf_min_gap (pct, 0.3/0.5/1.0)/gf_max (1/2) \u2014 gap-down day pe prev-day-close ke upar cross = CALL entry, default-OFF",
+  "bug_found": "pehla run units-bug (gap fraction vs pct) se 0 fires; debug DBGC/DBGZ se pakda, fix kiya, cache-poisoning (stale chunk JSONs) bhi clear kiya",
+  "tests": [
+   {
+    "id": "gf_0.3_max1",
+    "result_10y": {
+     "net": 25186.37,
+     "delta": -2435.83,
+     "worstDD": -2264.6,
+     "trades": 4463
+    },
+    "sanity_101t": {
+     "net": 4467.84,
+     "dd": -521.3,
+     "trades": 104,
+     "verdict": "FAIL"
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "gf_0.5_max1",
+    "result_10y": {
+     "net": 24554.5,
+     "delta": -3067.7,
+     "worstDD": -2252.13,
+     "trades": 4381
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "gf_1.0_max1",
+    "result_10y": {
+     "net": 25007.81,
+     "delta": -2614.39,
+     "worstDD": -2257.01,
+     "trades": 4320
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "gf_0.3_max2",
+    "result_10y": {
+     "net": 25065.01,
+     "delta": -2557.19,
+     "worstDD": -2257.36,
+     "trades": 4544
+    },
+    "verdict": "REFUTED"
+   }
+  ],
+  "summary": "4/4 REFUTED \u2014 sabse decisive: har variant me net -2.4k..-3.1k AND worstDD 3x kharab (-920 -> -2,265). Gap-down day ka fill-cross = dead-cat bounce, stop utha leta hai. 'Buy the dip' / 'gap fill magnet' long-premium intraday engine ke liye POORI tarah refuted \u2014 sirf EMA/VWAP entries nahi, KOI bhi entry gap-down din pe kaam nahi karti. exp328 gold finding ab deeper level pe confirmed. PRICE-DATA EXHAUST FINAL: exp327+328+329+330 = 41 tests, 0 bakes. Next unlock = options-chain (kaggle.json pending).",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "match": "EXACT to-the-cent PASS",
+   "pytest": "130/130"
+  }
  }
 }

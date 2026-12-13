@@ -129,6 +129,9 @@ VIX_SPIKE_MIN = float(OV.get("vix_spike_min", 0.0))  # exp328: enter only when p
 GAP_MODE = str(OV.get("gap_mode", ""))  # exp328: 'down' | 'down30' — gap-down opens only
 ORB_GATE = str(OV.get("orb_gate", ""))  # exp329: ''|'dir'|'break' — IG seekh: opening range din ka tone set karti hai
 ORB_GATE_BARS = int(OV.get("orb_gate_bars", 3))  # 3 x 5m = 15-min opening range
+GF_ON = bool(OV.get("gf_on", False))  # exp330: gap-fill fade entry — gap-down day pe price prev-day close ke upar cross kare = CALL
+GF_MIN_GAP = float(OV.get("gf_min_gap", 0.3))  # minimum gap-down (pct) qualifying
+GF_MAX = int(OV.get("gf_max", 1))  # max gap-fill entries per day
 DAILY_STOP_SPIKE = float(OV.get("daily_stop_spike", 0.0))  # exp328: 0=off; else daily-stop threshold on VIX-spike days (dd halved there)  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
@@ -902,7 +905,9 @@ orb_hi = orb_lo = None
 orb_up_used = orb_dn_used = False
 _og_hi = _og_lo = None  # exp329 ORB gate window
 _og_dir = 0
+_gf_cnt = 0  # exp330 gap-fill
 entries_on_orb = 0
+entries_gf = 0
 j_in_day = 0
 _bf_day = None
 _bf_daycount = 0
@@ -1043,6 +1048,7 @@ for bar in bars:
         orb_up_used = orb_dn_used = False
         _og_hi = _og_lo = None  # exp329
         _og_dir = 0
+        _gf_cnt = 0  # exp330
         j_in_day = 0
         _fvg_zones = []
         _fvg_signal = None
@@ -1653,6 +1659,31 @@ for bar in bars:
             elif _gc_ok:
                 dd = Direction.CALL
                 _gc_entry = True
+        if GF_ON and _prev_day_close and _today_open and _gf_cnt < GF_MAX \
+                and ((_today_open / _prev_day_close - 1.0) * 100.0) <= -GF_MIN_GAP \
+                and j_in_day >= 3 and len(window) >= 2 \
+                and window[-2].close <= _prev_day_close < bar.close:  # exp330 gap-fill fade
+            _gf_block = (COOLDOWN and bar_i <= lock_until) or not risk.can_enter()
+            if not _gf_block:
+                _gf_c = broker.pick_contract("BT", Direction.CALL)
+                _gf_q = broker.get_option_premium(_gf_c)
+                _gf_qty = int(risk.position_size(_gf_q.premium, balance=broker.balance))
+                if _gf_qty > 0 and broker.buy_option(_gf_c, _gf_qty, _gf_q.premium).filled:
+                    open_side = "call"
+                    entry_upday = False
+                    entry_nc = False
+                    entry_rsilo = False
+                    entry_gc = False
+                    entry_fvgtouch = False
+                    entry_m15 = False
+                    entry_ms = False
+                    _gf_cnt += 1
+                    entries_gf += 1
+                    dd = None
+                    if LOG_META:
+                        entry_meta = dict(pdchg=PDCHG.get(dy), tod=ts.hour * 60 + ts.minute, gf=True)
+                    if dy in BOOST_FTD:
+                        boosted += 1
         if dd and risk.can_enter():
             if blocked_now:
                 _rej(ts, "ddgate")
@@ -2025,7 +2056,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_wm=entries_wm,
            entries_crashfade=entries_crashfade,
            entries_upgap=entries_upgap,
-           entries_andha=entries_andha)
+           entries_andha=entries_andha,
+           entries_gf=entries_gf)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
 if LOG_REJECT:

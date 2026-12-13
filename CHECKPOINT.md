@@ -7242,3 +7242,10 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - ORB GATE 5/5 REFUTED: dir/break x bars 2/3/6 — net -3,271 se -11,249. GOLD: har variant worstDD -920 -> -529 (43% better), per-trade 7.03 vs 6.43 — dd ka source early-morning churn, par wahi profit bhi deta hai.
 - Engine AT LOCAL OPTIMUM on price/volume data (exp327+328+329: 32 tests, 0 bakes). Next unlock = options-chain data (IV/OI/GEX) — user kaggle.json pending.
 - ORB feature default-OFF in exp189_batch (orb_gate=''). Official 101t EXACT +6226.78/-210.36 PASS. pytest 130/130.
+
+## exp330 - Gap-fill fade entry (last price-data idea)
+- IG seekh ("gap always filled" + "recovery after gap-down") ko direct entry banaya: gap-down day pe prev-close cross-up = CALL.
+- 4/4 REFUTED, decisively: net -2,436..-3,068 AND worstDD -920 -> -2,265 (3x kharab). Fill-cross = dead-cat bounce.
+- "Buy the dip" ab POORI tarah mara: gap-down din pe koi bhi entry (EMA/VWAP ya fill-cross) kaam nahi karti. exp328 gold deeper-confirmed.
+- Debug note: units bug (fraction vs pct) + 10y chunk-cache poisoning pakda/gaya — fresh cache se verify.
+- PRICE-DATA EXHAUST FINAL: 41 tests 0 bakes (exp327-330). Next unlock = options-chain data (kaggle.json). Official EXACT +6226.78/-210.36 PASS, pytest 130/130.
