@@ -18,6 +18,8 @@ class SmartExitConfig(ConfluenceConfig):
     tp_ride_band: tuple = ()
     time_stop_bars: int = 15
     time_stop_min_gain_pct: float = 2.0
+    midhold_cut_bars: int = 0  # exp318: 0 = off; cut losers-only at bar K
+    midhold_cut_th_pct: float = 0.0  # exp318: premium below entry*(1+th/100) at bar K -> exit
     trend_adx_min: float = 0.0
     trend_require_macd: bool = False
     skip_first_bar: bool = False
@@ -828,6 +830,12 @@ class SmartExitStrategy(ConfluenceStrategy):
         if _be_trig is not None and st["peak"] >= position.entry_premium * (1 + _be_trig / 100.0) \
                 and current_premium < position.entry_premium:
             return "be_lock"
+        if (
+            self.config.midhold_cut_bars
+            and st["bars"] >= self.config.midhold_cut_bars
+            and current_premium < position.entry_premium * (1 + self.config.midhold_cut_th_pct / 100.0)
+        ):
+            return "midhold_cut"
         if (
             self.config.time_stop_bars
             and st["bars"] >= self.config.time_stop_bars

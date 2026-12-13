@@ -7144,3 +7144,23 @@ seekh (high-vol range expansion). Engine default change exp189_batch.py (disable
 OV {'fx': {'high_vol_range_pct': 0.011}}). **pytest 130/130 PASS.**
 **Verify**: run_local('EXACT', {}) -> 101t +6207.80 win 59.4 dd -217.35.
 STATE.json official_baseline updated (bakes 51 total / 50 active).
+
+## [exp318] REVERSE-MINING round 1 — engine->kitab (user ka naya prompt: losses pehle, phir kitab)
+
+**Phase 1 clusters (10y 4,322t trade-log se):**
+- C1: 2-9 bar holds = -11,856 (708t churn); 10+ bar holds = +35,480 (saara profit, 14 losses)
+- C2: calls 2,756t = +614 flat (avg +0.22); puts = +24,940
+- C3: Jul/Oct months negative/flat
+**Phase 2 evidence**: grimes p437 "exit immediately", p242 "small loss if move fails",
+charts p373 "time stop of five days", darvas "sell immediately at small loss" — C1 ki
+kitab-davai time-stop/quick-exit hai.
+**Phase 3-4**: 13 tests (10y-primary bar: net AND worst-chunk-dd dono better = BAKE):
+time-stop 5/9/12 bars, gain-thresholds, stop_loss 18, block_call 11.5/12, Jul+Oct veto
+(blocked_days), + NAYA FEATURE midhold_cut (losers-only exit, default-OFF, EXACT-safe).
+**Result: ZERO bakes.** C1 churn structural (27% stop ka ya outcome); "quick exit" seekh
+10y me winners bhi cut karti hai (101t me +2.34 tha, 10y me -1,367). C3 post-2022 positive
+par pre-2022 negative — DOCTRINE-MONITOR (era-conditional).
+**Verify**: baseline UNTOUCHED (+6207.80/-217.35; 10y +25,553.31/-937.19), pytest 130/130.
+**Ledger**: harness/data/exp318_verdicts.json — har cluster ka final verdict recorded.
+**Next**: idle — saturation ab dono direction se confirmed (kitab->engine exp317,
+engine->kitab exp318). Naya bake = naya data/seekh ya user-directed.
