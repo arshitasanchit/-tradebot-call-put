@@ -31,10 +31,22 @@ from official_stack import BASE, RX
 
 OV = json.loads(os.environ.get("EXP189_OVERRIDES", "{}"))
 
+# exp320 BAKE #53: FRED VIX prev-day close map (causal — sirf kal ka close aaj use hota)
+import csv as _csv
+_season_vix = {}
+with open(os.path.join(%(repo)r, 'harness', 'data', 'fred_vixcls.csv')) as _f:
+    _f.readline()
+    for _line in _f:
+        _p = _line.strip().split(',')
+        if len(_p) >= 2 and _p[0][:4].isdigit() and _p[1].strip():
+            try: _season_vix[_p[0]] = float(_p[1])
+            except ValueError: pass
+
 d = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
          tp_pct=9.0, time_stop_bars=18, time_stop_min_gain_pct=3.5, rsi_block_hi=75.0, rsi_block_lo=25.0,
          block_sweep_fades=True, event_days=EV_DAYS,
          dead_zone_vap=0.15, high_vol_range_pct=0.009, round_dist_atr=0.5,
+         season_veto_th=20.0, season_veto_months=(7, 10), season_veto_post_only=True,
          stop_loss_pct=27.0, block_call_after=13.5, min_truth_score=3,
          gamma_expiry_weekdays=(), tight_cross_sep=0.092,
          gas_box_th=3.434, ignite_vol_th=1.235, gap_dn_boost_th=-4.567,
@@ -43,6 +55,7 @@ d = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
          entry_vol_dead_zone=(0.8, 1.0), entry_gap_dip_zone=(-0.5, -0.2))
 for k, v in OV.get("fx", {}).items():
     d[k] = v
+d['season_vix_close'] = _season_vix
 cfg = SmartExitConfig(**{**d, **BASE})
 s = SmartExitStrategy(cfg)
 

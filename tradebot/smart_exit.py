@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import bisect
 import datetime
 from dataclasses import dataclass
 from typing import Dict, List, Optional
@@ -31,6 +32,10 @@ class SmartExitConfig(ConfluenceConfig):
     block_sweep_fades: bool = False
     event_days: tuple = ()
     blocked_days: tuple = ()
+    season_veto_th: float = 0.0  # exp320 BAKE #53: 0=off; prior-day FRED VIX close > th -> Jul/Oct veto
+    season_veto_months: tuple = ()  # exp320: veto months (7, 10)
+    season_veto_post_only: bool = False  # exp320: era gate 2022-01-01 se
+    season_vix_close: dict = None  # exp320: {date: vix_close} map (worker inject karta hai)
     pocket_block: bool = True
     pocket_l3_block: bool = True
     pocket_breadth_block: bool = True
@@ -96,6 +101,7 @@ class SmartExitStrategy(ConfluenceStrategy):
         self.last_adx: Optional[float] = None
         self.event_kind: str = "normal"
         self.blocked_today: bool = False
+        self._sv_dates = None
         self.vol_rising: bool = False
         self.vol_dry: bool = False
         self.or_break: bool = False
@@ -201,6 +207,20 @@ class SmartExitStrategy(ConfluenceStrategy):
             self.blocked_today = day_str in self.config.blocked_days
         else:
             self.blocked_today = False
+        # exp320 BAKE #53 season veto: Jul/Oct + prior-day VIX close > th (post-2022 gate)
+        if bars and self.config.season_veto_th and self.config.season_vix_close \
+                and not self.blocked_today:
+            _ts = bars[-1].timestamp
+            _d = _ts.date() if hasattr(_ts, "date") else _ts
+            _gate = (not self.config.season_veto_post_only) or _d >= datetime.date(2022, 1, 1)
+            if _gate and _d.month in self.config.season_veto_months:
+                if self._sv_dates is None:
+                    self._sv_dates = sorted(self.config.season_vix_close)
+                _i = bisect.bisect_left(self._sv_dates, _d.isoformat())
+                if _i > 0:
+                    _pv = self.config.season_vix_close[self._sv_dates[_i - 1]]
+                    if _pv > self.config.season_veto_th:
+                        self.blocked_today = True
         if self.blocked_today:
             return None
         if self.config.skip_first_bar and bars:

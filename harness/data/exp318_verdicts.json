@@ -129,12 +129,12 @@
      "verdict": "NO-BAKE (never fires)"
     }
    ],
-   "verdict": "FINAL: NO-BAKE — mid-hold churn structural hai (27% stop ka ya ye outcome); \"quick exit\" seekh 10y me winners bhi cut karti hai. Feature default-OFF rahega."
+   "verdict": "FINAL: NO-BAKE \u2014 mid-hold churn structural hai (27% stop ka ya ye outcome); \"quick exit\" seekh 10y me winners bhi cut karti hai. Feature default-OFF rahega."
   },
   {
    "cluster": "C2 call-side flat (2,756t calls = +614 avg +0.22; puts 1,566t = +24,940)",
    "book_seekh": [
-    "call_weak regex: koi direct book line nahi mili (sirf generic risk lines) — cluster data-driven"
+    "call_weak regex: koi direct book line nahi mili (sirf generic risk lines) \u2014 cluster data-driven"
    ],
    "tests": [
     {
@@ -154,12 +154,12 @@
      "verdict": "NO-BAKE (same)"
     }
    ],
-   "verdict": "FINAL: NO-BAKE — call flatness timing-based nahi; full call-veto NEEDS-FEATURE par cluster chhota (net contribution +614/10y = +0.14/trade), bar door hai."
+   "verdict": "FINAL: NO-BAKE \u2014 call flatness timing-based nahi; full call-veto NEEDS-FEATURE par cluster chhota (net contribution +614/10y = +0.14/trade), bar door hai."
   },
   {
    "cluster": "C3 month weakness (Jul -57, Oct -305, Nov +173 vs avg +2,100)",
    "book_seekh": [
-    "seasonal regex: koi direct book line nahi mili (matches book publisher-pages the) — cluster data-driven"
+    "seasonal regex: koi direct book line nahi mili (matches book publisher-pages the) \u2014 cluster data-driven"
    ],
    "tests": [
     {
@@ -168,13 +168,13 @@
       "blocked_days": "all Jul+Oct dates 2016-2026"
      },
      "net": 25417.32,
-     "verdict": "NO-BAKE (net -136; post-2022 +413 better par pre -531 worse — era-conditional, dono-era bar fail)"
+     "verdict": "NO-BAKE (net -136; post-2022 +413 better par pre -531 worse \u2014 era-conditional, dono-era bar fail)"
     }
    ],
-   "verdict": "FINAL: NO-BAKE (MONITOR: post-2022 Jul/Oct veto positive, pre-2022 negative — regime-shift wala pattern, DOCTRINE-MONITOR record)."
+   "verdict": "FINAL: NO-BAKE (MONITOR: post-2022 Jul/Oct veto positive, pre-2022 negative \u2014 regime-shift wala pattern, DOCTRINE-MONITOR record)."
   }
  ],
- "summary": "13 tests, 1 naya feature (default-OFF, EXACT-safe, pytest 130/130), ZERO bakes. Reverse-mining verdict: engine 10y par bhi saturated — jo seekh losses ko map hoti hai wo bar cross nahi karti. exp317 ka saturation finding doubly confirmed.",
+ "summary": "13 tests, 1 naya feature (default-OFF, EXACT-safe, pytest 130/130), ZERO bakes. Reverse-mining verdict: engine 10y par bhi saturated \u2014 jo seekh losses ko map hoti hai wo bar cross nahi karti. exp317 ka saturation finding doubly confirmed.",
  "exp319": {
   "exp": "exp319 near-miss conditional mining (user-approved prompt follow)",
   "bar": "gate-ke-andar 10y net AND worst-chunk-dd better = BAKE; 101t official window final sanity",
@@ -195,9 +195,9 @@
     "sanity_101t": {
      "net": 4240.65,
      "dd": -233.46,
-     "verdict": "FAIL — official window ke October trades +1967 profitable the, veto ne 92t/−1967 kiya"
+     "verdict": "FAIL \u2014 official window ke October trades +1967 profitable the, veto ne 92t/\u22121967 kiya"
     },
-    "FINAL": "NO-BAKE (sanity fail) — Oct monthly variance huge (10y avg weak par Oct-2026 best month)"
+    "FINAL": "NO-BAKE (sanity fail) \u2014 Oct monthly variance huge (10y avg weak par Oct-2026 best month)"
    },
    {
     "id": "t3-post",
@@ -209,7 +209,7 @@
      "pre": "untouched"
     },
     "verdict_10y": "FAIL",
-    "FINAL": "NO-BAKE (10y bar fail — post-era me bhi ts12 nuksaan)"
+    "FINAL": "NO-BAKE (10y bar fail \u2014 post-era me bhi ts12 nuksaan)"
    },
    {
     "id": "t8-post",
@@ -224,15 +224,74 @@
     "sanity_101t": {
      "net": 5910.17,
      "dd": -228.15,
-     "verdict": "FAIL — net -297, dd worse; official window ke multi-bar winners cut hue"
+     "verdict": "FAIL \u2014 net -297, dd worse; official window ke multi-bar winners cut hue"
     },
-    "FINAL": "NO-BAKE (sanity fail) — wahi pattern: 10y thin edge, official window variance zabardast"
+    "FINAL": "NO-BAKE (sanity fail) \u2014 wahi pattern: 10y thin edge, official window variance zabardast"
    }
   ],
   "features_added": [
    "time_stop_bars_post (default 0=OFF, EXACT-safe)",
    "time_stop_min_gain_pct_post"
   ],
-  "summary": "Top-2 near-misses conditional form me test kiye. Dono 10y-gate bar pass hue (t19-post +395, t8-post +80) PAR dono official 101t sanity fail — Oct-2026 window ke bade winners conditional rules cut kar dete hain. Verdict: near-miss mining ne 10y bar paar kiya par official window discipline ne dono roke. Baseline +6207.80/-217.35 UNTOUCHED. Saturation finding teesri baar confirm."
+  "summary": "Top-2 near-misses conditional form me test kiye. Dono 10y-gate bar pass hue (t19-post +395, t8-post +80) PAR dono official 101t sanity fail \u2014 Oct-2026 window ke bade winners conditional rules cut kar dete hain. Verdict: near-miss mining ne 10y bar paar kiya par official window discipline ne dono roke. Baseline +6207.80/-217.35 UNTOUCHED. Saturation finding teesri baar confirm."
+ },
+ "exp320": {
+  "name": "exp320 BRIDGE ROUND (cause-ka-cause -> universal rule -> torch)",
+  "prompt_followed": "exact exp320 bridge prompt (loss-cluster first, mechanism not keywords, conditional rules, veto layer, 10y primary bar, every verdict recorded)",
+  "bridges": [
+   {
+    "id": "BRIDGE-1",
+    "rule": "t19-post time-stop + prior-day VIX-change gate",
+    "result": "10y PASS (+949) but official 101t sanity FAIL (+4417) -> NO-BAKE (superseded by BRIDGE-2)"
+   },
+   {
+    "id": "BRIDGE-2",
+    "rule": "season_veto: Jul/Oct veto only when prior-day FRED VIX close > 20, post-2022 era",
+    "result": "BAKED as BAKE #53"
+   }
+  ],
+  "universal_rule": "C3 cluster (Jul/Oct weak) = seasonal weakness only dangerous in HIGH-VIX regime; calm-VIX Jul/Oct are normal. Bridge = month-veto only in high-VIX regime.",
+  "vix_evidence": {
+   "source": "harness/data/fred_vixcls.csv (2778 days 2016-2026, causal prev-day close)",
+   "bad_months": {
+    "Oct-2022": 30.0,
+    "Oct-2024": 20.0
+   },
+   "calm_month": {
+    "Oct-2026": 16.9
+   }
+  },
+  "torch_anchor": "books ka protect/loss-kam seekh: wild/high-volatility conditions me risk kam karo - universal rule C3 high-VIX seasonal weakness is the engine expression; recorded data-driven from exp318 C3 cluster + FRED VIX facts",
+  "bake": {
+   "n": 53,
+   "feature": "season_veto (SmartExitConfig: season_veto_th, season_veto_months, season_veto_post_only, season_vix_close)",
+   "default_on": true,
+   "disable_switch": {
+    "fx": {
+     "season_veto_th": 0.0
+    }
+   },
+   "verification": {
+    "pytest": "130/130 PASS",
+    "official_101t": "+6207.80 / -217.35 UNCHANGED to-the-cent (rule never fires: Oct-2026 VIX ~16.9 < 20)",
+    "disable_equality": "OK (identical)",
+    "ten_y_off": {
+     "tag": "base10_b53_check",
+     "trades": 4322,
+     "net": 25553.31,
+     "worst_dd": -937.19
+    },
+    "ten_y_on": {
+     "tag": "base10_b53",
+     "trades": 4313,
+     "net": 26730.29,
+     "worst_dd": -937.19
+    },
+    "delta_net": 1176.98,
+    "delta_all_in_post2022_era": true,
+    "bar": "net AND worstDD better = PASS"
+   }
+  },
+  "final_verdicts_complete": true
  }
 }

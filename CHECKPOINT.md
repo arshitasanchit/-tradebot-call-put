@@ -7181,3 +7181,9 @@ time_stop_bars_post + time_stop_min_gain_pct_post (exp319).
 **Verify**: baseline UNTOUCHED (+6207.80/-217.35; 10y +25,553.31/-937.19).
 **Next**: naya bake = naya market data (window shift) ya user-directed structural
 change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
+
+
+## 2026 BAKE #53 - exp320 bridge round (season_veto)
+- **BAKE #53 laga diya**: Jul/Oct veto ONLY jab prior-day FRED VIX close > 20, post-2022 era. Cause-ka-cause: C3 cluster (Jul/Oct weak) sirf high-VIX me dangerous (Oct-2022 VIX 30, Oct-2024 VIX 20; Oct-2026 calm 16.9 - rule official window me fire hi nahi hota).
+- 10y: +25,553.31 -> **+26,730.29** (+1,177, sab post-2022 era me), worstDD -937.19 equal. 101t official +6207.80/-217.35 to-the-cent UNCHANGED. pytest 130/130.
+- Disable switch: `{'fx': {'season_veto_th': 0.0}}`. Ledger: exp320 section in exp318_verdicts.json. Bridge-1 (t19-post VIX gate) NO-BAKE (official sanity fail).

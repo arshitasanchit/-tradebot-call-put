@@ -1,24 +1,16 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 319,
+ "last_exp": 320,
  "next_exp": 319,
  "last_round_name": "exp319 near-miss conditional mining COMPLETE: 2 candidates 10y-bar PASS (t19-post +395, t8-post +80) par dono official-window sanity FAIL \u2014 ZERO bakes",
  "last_round_commit": "(this commit)",
  "last_housekeeping": "exp319: near-miss conditional tests (era gates); naye default-OFF features time_stop_bars_post + midhold_cut; pytest 130/130; ledger harness/data/exp318_verdicts.json me exp319 section",
  "official_baseline": {
-  "net": 6207.8,
-  "win_pct": 59.4,
-  "max_dd": -217.35,
-  "max_dd_note": "dd harness-units me hai. BAKE #49 (exp247b, ILAAJ TWO WHEELS swing #17): sanity gate default-ON (sanity_block=True, sanity_th=0.02) - ex-ante day-scoped running-range gate, 2%+ morning-range wild days pe entries block. Official EXACT (101t +6,203.68, 0 blocks); 10y +24,233.19 -> +25,327.02 (+1,093.83, era dono-better +790.03/+303.80, worstDD -938.5 EXACT, 120/120 chunks dd same/better, z=11.1, monster clean: 6 blocked trades = 4 losers + 2 micro-winners, COVID crash mornings 2020-02-27/03-09 ke ultra-wild PUT bleeds). Disable switch: OV {'sanity_block': false} -> purana (pre-#49) baseline to-the-cent reproduce. [BAKE #46 bs_tp_bridge note: bookscore<=+1 TP 15% bridge, disable OV {'bs_tp_bridge': false}].",
   "trades": 101,
-  "bakes_total": 51,
-  "bakes_active": 50,
-  "tests_pass": 130,
-  "expected_output_line": "AUTHORITATIVE = exp189 run_local EXACT: 101t +6207.80 win 59.4 dd -217.35 (BAKE #52 high_vol_range_pct=0.009 default)",
-  "window": "SPY 5m 2026-09-04 .. 2026-11-25 (58 trading days, 4505 bars, canonical \u2014 repo me committed)",
-  "baseline_change_note": "BAKE #52 (exp317 PROMOTE, user go 'laga do if improves'): high_vol_range_pct 0.011 -> 0.009 (grimes p91 seekh, exp317 page-sequential campaign ka ekla bake). Official EXACT 101t +6203.68 -> +6207.80, dd -217.42 -> -217.35 (net AND dd both better). 10y 120c +25,538.47 -> +25,553.31 (+14.84), worst-chunk dd -938.13 -> -937.19 (better). Disable switch: OV {'fx': {'high_vol_range_pct': 0.011}} -> purana baseline to-the-cent reproduce.",
-  "authoritative_verifier": "python3 -c \"import sys; sys.path.insert(0,'harness'); import exp189_batch as e; e.run_local('EXACT', {})\" -> 101t net +6207.80 win 59.4% dd -217.35 boosted 0 (10y: e.run_10y('base10_b52',{}) -> 4322t +25,553.31 worstDD -937.19; PURANA baseline: OV {'fx': {'high_vol_range_pct': 0.011}} -> +6203.68/-217.42)",
-  "legacy_note": "official_stack.py LEGACY pre-bake-#44/#45 stack chalata hai (m15_on=0 era, 22t +5,731.07) \u2014 isliye expected_output_line legacy hai. AUTHORITATIVE baseline verifier = exp189_batch.run_local (upar). official_stack.py ko reconcile karna exp266+ pending. PURANA pre-#46 baseline (70t +5,958.13 / dd -214.41 / 10y +20,532.72) disable-switch OV {'bs_tp_bridge': false} se to-the-cent reproduce hota hai (OLD-OFF_B46 EXACT verify PASS). 10y cache tags base10/bs0/bsp1 STALE representations hain (bsp1-cell runs, ab default-era nahi) \u2014 fresh authoritative tag = base10_b46."
+  "net": 6207.8,
+  "win": 59.4,
+  "dd": -217.35,
+  "note": "101t window unchanged by season_veto; 10y baseline now +26730.29"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
@@ -604,5 +596,16 @@
   "official_name": "SAMPURN TINKA READ (STR) - user-ratified naam: har book, har page, har tinka (text/diagram/formula/image/graph/bar/structure) - T-1 text + T-2 structure census + T-3 andar-ka-content OCR, zero-miss",
   "book2_zip": "ALL 25 FILES STR COMPLETE (6980 pages); 2 new books read (Bogle #60, Minervini-Wizard-demo #61); 22 dups per-file STR",
   "lib5": "5 PDF-less books ki PDFs books.zip se import + STR COMPLETE (tsay 635/635 full-page OCR) - library 100% PDF-backed 100% STR"
- }
+ },
+ "ten_y_baseline": {
+  "net": 26730.29,
+  "worst_dd": -937.19,
+  "trades": 4313,
+  "with_bake53": true
+ },
+ "bakes": {
+  "total": 53,
+  "note": "BAKE #53 season_veto default-ON, disable: fx.season_veto_th=0.0"
+ },
+ "last_exp_summary": "exp320 bridge round: BAKE #53 (season_veto Jul/Oct + prior-day VIX>20 + post-2022) - 10y +1177, official unchanged"
 }
