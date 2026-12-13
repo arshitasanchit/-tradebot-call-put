@@ -7235,3 +7235,10 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - Official 101t UNCHANGED: +6,226.78/-210.36 (stop never fires in window). Gauntlet 4/4 to-the-cent.
 - streak-size REFUTED (4/4 fail -642..-5,664); time-slices ALL positive -> NO-BAKE (afternoon-only engine).
 - Disable: {'daily_stop_pnl': 0.0}
+
+## exp329 - IG spoken-content round (TranscriptFetch device-login, 27 reels)
+- Pehli baar IG reels ka SPOKEN content mila (TranscriptFetch agent device-login, 1 credit/reel). 45 reels, 27 solid, ~29k chars -> books/instagram_traders/SEEKH_SPOKEN_BATCH1.md.
+- WORLD-CONFIRMATIONS (4): VWAP-cross entry (Brian Shannon) = engine core; theta/time-stops = BAKE #54; VIX mean-revert = BAKE #53; 2-loss daily stop = BAKE #56. Engine ki seekh 4 alag sources se confirm.
+- ORB GATE 5/5 REFUTED: dir/break x bars 2/3/6 — net -3,271 se -11,249. GOLD: har variant worstDD -920 -> -529 (43% better), per-trade 7.03 vs 6.43 — dd ka source early-morning churn, par wahi profit bhi deta hai.
+- Engine AT LOCAL OPTIMUM on price/volume data (exp327+328+329: 32 tests, 0 bakes). Next unlock = options-chain data (IV/OI/GEX) — user kaggle.json pending.
+- ORB feature default-OFF in exp189_batch (orb_gate=''). Official 101t EXACT +6226.78/-210.36 PASS. pytest 130/130.

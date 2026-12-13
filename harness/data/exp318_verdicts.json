@@ -756,5 +756,94 @@
   "seekh": "BUY-FEAR CONFIRMED AS QUALITY SIGNAL, REFUTED AS GATE: VIX-spike-day trades are 2.5-3x more efficient per trade (16-19 vs 6.4) and dd drops to -414, but the engine's absolute profit comes from TRADE VOLUME on normal days \u2014 any veto/boost loses net. Gap-down days are slightly WORSE per-trade (5.16 vs 6.4) \u2014 'buy the dip' refuted for this long-premium intraday engine; dips at OPEN carry overnight risk without the close-run capture. Regime/conditioning family now 12/12 refuted across exp327+328: engine is at a genuine local optimum on existing data. Next unlocks REQUIRE new data (options chain: IV/OI/GEX/volume).",
   "bakes_this_round": 0,
   "final_verdicts_complete": true
+ },
+ "exp329": {
+  "exp": "exp329 IG-spoken-seekh round: ORB (opening-range tone) gate \u2014 source: 27 IG reels via TranscriptFetch device-login, distilled in books/instagram_traders/SEEKH_SPOKEN_BATCH1.md",
+  "bar": "10y net improve AND worst-chunk-dd not worse = BAKE; official 101t EXACT +6226.78/-210.36 sanity",
+  "world_confirmation": {
+   "vwap_entry": "Brian Shannon 'chase the gap or wait for VWAP' (DCPs-2nvhUb) = engine core EMA9xVWAP cross \u2014 no bake needed",
+   "theta": "2 reels: theta buyer ka dushman, no-confirmation entry = loss \u2014 confirms BAKE #54 midhold_cut + time stops",
+   "vix_regime": "3 reels: VIX spike 30/50 short-lived, 12-19 mean revert \u2014 confirms BAKE #53 season_veto regime logic",
+   "daily_stop": "4 reels: 2-loss stop / 4x1% / 0.5% prop \u2014 confirms BAKE #56 daily_stop_pnl"
+  },
+  "tests": [
+   {
+    "id": "orb_dir_b3",
+    "rule": "entry only in first-15m candle direction (close vs open)",
+    "result_10y": {
+     "net": 16373.04,
+     "delta": -11249.16,
+     "worstDD": -720.02,
+     "trades": 3350
+    },
+    "sanity_101t": {
+     "net": 2971.45,
+     "dd": -205.16,
+     "trades": 81,
+     "verdict": "FAIL"
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "orb_break_b3",
+    "rule": "entry only after break of first-15m high/low",
+    "result_10y": {
+     "net": 23825.17,
+     "delta": -3797.03,
+     "worstDD": -528.64,
+     "trades": 3387
+    },
+    "sanity_101t": {
+     "net": 3517.88,
+     "dd": -216.81,
+     "trades": 71,
+     "verdict": "FAIL"
+    },
+    "verdict": "REFUTED (net) \u2014 dd -920 -> -529 (43% better), per-trade 7.03 vs 6.43"
+   },
+   {
+    "id": "orb_break_b6",
+    "rule": "break of first-30m high/low",
+    "result_10y": {
+     "net": 22738.7,
+     "delta": -4883.5,
+     "worstDD": -528.64,
+     "trades": 3321
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "orb_dir_b6",
+    "rule": "first-30m candle direction",
+    "result_10y": {
+     "net": 19371.22,
+     "delta": -8250.98,
+     "worstDD": -541.09,
+     "trades": 3407
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "orb_break_b2",
+    "rule": "break of first-10m high/low",
+    "result_10y": {
+     "net": 24351.16,
+     "delta": -3271.04,
+     "worstDD": -528.64,
+     "trades": 3406
+    },
+    "verdict": "REFUTED"
+   }
+  ],
+  "summary": "5/5 REFUTED + official sanity fail dono modes pe. GOLD (descriptive): har ORB gate worst-DD ko -919.99 se -528.64 tak kaat deta hai \u2014 dd ka source = orb-window ke baad ki early trades / late-morning churn, par unme volume ka profit bhi hai. Engine AT LOCAL OPTIMUM on price/volume data \u2014 dd improvement ke liye position-level (options-chain: IV/OI/GEX) data chahiye, entry-filter se nahi milta. 3rd consecutive round (exp327/328/329) me same conclusion = price-data exhaust, next unlock = options-chain data (kaggle.json pending).",
+  "feature": "harness/exp189_batch.py: ORB_GATE (''|'dir'|'break') + ORB_GATE_BARS (default 3), default-OFF. Disable: default (no override).",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "match": "EXACT to-the-cent PASS",
+   "pytest": "130/130"
+  }
  }
 }

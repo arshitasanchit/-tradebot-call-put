@@ -127,6 +127,8 @@ REGIME_BOOST_MULT = float(OV.get("regime_boost_mult", 0.0))  # 0=off; qty mult o
 REGIME_BOOST_ON = str(OV.get("regime_boost_on", "trend"))  # 'trend'|'chop'|'inside': kis flag din pe boost
 VIX_SPIKE_MIN = float(OV.get("vix_spike_min", 0.0))  # exp328: enter only when prior-day VIX pct-change >= X (buy fear)
 GAP_MODE = str(OV.get("gap_mode", ""))  # exp328: 'down' | 'down30' — gap-down opens only
+ORB_GATE = str(OV.get("orb_gate", ""))  # exp329: ''|'dir'|'break' — IG seekh: opening range din ka tone set karti hai
+ORB_GATE_BARS = int(OV.get("orb_gate_bars", 3))  # 3 x 5m = 15-min opening range
 DAILY_STOP_SPIKE = float(OV.get("daily_stop_spike", 0.0))  # exp328: 0=off; else daily-stop threshold on VIX-spike days (dd halved there)  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
@@ -898,6 +900,9 @@ _rsi_a = _rsi_b = 0.0
 _rsi_prev = None
 orb_hi = orb_lo = None
 orb_up_used = orb_dn_used = False
+_og_hi = _og_lo = None  # exp329 ORB gate window
+_og_dir = 0
+entries_on_orb = 0
 j_in_day = 0
 _bf_day = None
 _bf_daycount = 0
@@ -1036,6 +1041,8 @@ for bar in bars:
         risk.reset_day()
         orb_hi = orb_lo = None
         orb_up_used = orb_dn_used = False
+        _og_hi = _og_lo = None  # exp329
+        _og_dir = 0
         j_in_day = 0
         _fvg_zones = []
         _fvg_signal = None
@@ -1103,6 +1110,12 @@ for bar in bars:
     if j_in_day <= 6:
         orb_hi = bar.high if orb_hi is None else max(orb_hi, bar.high)
         orb_lo = bar.low if orb_lo is None else min(orb_lo, bar.low)
+    if ORB_GATE:  # exp329
+        if j_in_day <= ORB_GATE_BARS:
+            _og_hi = bar.high if _og_hi is None else max(_og_hi, bar.high)
+            _og_lo = bar.low if _og_lo is None else min(_og_lo, bar.low)
+        if j_in_day == ORB_GATE_BARS and _today_open is not None:
+            _og_dir = 1 if bar.close > _today_open else (-1 if bar.close < _today_open else 0)
     if FVG_TOUCH_ON:
         _fvt_entered_bar = False
         if _fvg_prev2_h is not None and bar.low > _fvg_prev2_h:
@@ -1665,6 +1678,21 @@ for bar in bars:
                     _rej(ts, "rangefloor")
                     entries_on_rangefloor += 1
                     continue
+            if ORB_GATE:  # exp329: opening-range tone gate
+                if j_in_day <= ORB_GATE_BARS:
+                    _rej(ts, "orb_early")
+                    entries_on_orb += 1
+                    continue
+                if ORB_GATE == 'dir' and _og_dir != (1 if dd.value == "call" else -1):
+                    _rej(ts, "orb_dir")
+                    entries_on_orb += 1
+                    continue
+                if ORB_GATE == 'break':
+                    _og_ok = (bar.close > _og_hi) if dd.value == "call" else (bar.close < _og_lo)
+                    if not _og_ok:
+                        _rej(ts, "orb_break")
+                        entries_on_orb += 1
+                        continue
             _bs_ge2 = False
             _bs_val = None
             if BOOKSCORE_ON:
