@@ -572,5 +572,90 @@
   },
   "bakes_this_round": 1,
   "final_verdicts_complete": true
+ },
+ "exp326": {
+  "name": "exp326 TIME & RISK round",
+  "baseline": {
+   "official_101t": "+6206.78 / -210.36",
+   "ten_y_off": "+27596.15 / -937.19 (4313t)"
+  },
+  "forensics": {
+   "time_slices": "ALL POSITIVE - 13:00-14:30 +4039/698t, 14:30-close +23557/3615t. Engine afternoon-only (13:00-close). Time veto NO target -> NO-BAKE by forensic identity.",
+   "worst_chunks": "2020 COVID era (chunk 041 -917). Only 5 days < -300 of 2115; next-day recovery 6/8 (+1350 after 2020-06-15). Losing-day streaks mostly 1-2 days.",
+   "trade_log_upgrade": "etime field added to exp189_batch trade_log (plus reason/peak_pct from exp323)."
+  },
+  "tests": [
+   {
+    "t": "streak2 half",
+    "v": "-4396",
+    "verdict": "FAIL"
+   },
+   {
+    "t": "streak3 half",
+    "v": "-2888",
+    "verdict": "FAIL"
+   },
+   {
+    "t": "streak4 half",
+    "v": "-642",
+    "verdict": "FAIL"
+   },
+   {
+    "t": "streak3 block",
+    "v": "-5664",
+    "verdict": "FAIL"
+   },
+   {
+    "t": "daily_stop -150",
+    "v": "-204",
+    "verdict": "FAIL (below plateau)"
+   },
+   {
+    "t": "daily_stop -175",
+    "v": "+26.05 dd -919.99",
+    "verdict": "PASS -> BAKE #56"
+   },
+   {
+    "t": "daily_stop -200",
+    "v": "+12.64 dd -933.38",
+    "verdict": "PASS (plateau)"
+   },
+   {
+    "t": "daily_stop -250",
+    "v": "+30.21 dd -933.38",
+    "verdict": "PASS (plateau)"
+   },
+   {
+    "t": "daily_stop -300",
+    "v": "-1.17",
+    "verdict": "FAIL"
+   },
+   {
+    "t": "daily_stop -400",
+    "v": "0.00 never fires",
+    "verdict": "FAIL (no target)"
+   }
+  ],
+  "bake": {
+   "n": 56,
+   "rule": "daily_stop_pnl = -175 (no new entries once day PnL <= -175)",
+   "ten_y": {
+    "off": "+27596.15 / -937.19",
+    "on": "+27622.20 / -919.99 (4299t)",
+    "delta": "+26.05, dd -937.19 -> -919.99 (FIRST DD BREAK)"
+   },
+   "official_sanity": {
+    "before": "+6206.78 / -210.36",
+    "after": "+6226.78 / -210.36",
+    "note": "official window unchanged (stop never fires in 101t)"
+   },
+   "plateau": "[-175, -250], 3 positive neighbors, bounded by -150/-300",
+   "disable_switch": {
+    "daily_stop_pnl": 0.0
+   },
+   "gauntlet": "4/4 PASS to-the-cent: EXACT_b56 +6226.78/-210.36, DISABLE_b56 same, base10_b56_off +27596.15/-937.19, base10_b56 +27622.20/-919.99"
+  },
+  "bakes_this_round": 1,
+  "final_verdicts_complete": true
  }
 }

@@ -1,16 +1,16 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 325,
- "next_exp": 319,
- "last_round_name": "exp319 near-miss conditional mining COMPLETE: 2 candidates 10y-bar PASS (t19-post +395, t8-post +80) par dono official-window sanity FAIL \u2014 ZERO bakes",
+ "last_exp": 326,
+ "next_exp": 327,
+ "last_round_name": "exp326 TIME & RISK COMPLETE: BAKE #56 daily_stop_pnl=-175 (10y +26, dd -937->-920 FIRST DD BREAK, official unchanged); streak-size REFUTED 4/4; time-slices ALL positive (NO-BAKE)",
  "last_round_commit": "(this commit)",
- "last_housekeeping": "exp319: near-miss conditional tests (era gates); naye default-OFF features time_stop_bars_post + midhold_cut; pytest 130/130; ledger harness/data/exp318_verdicts.json me exp319 section",
+ "last_housekeeping": "exp326: daily_stop_pnl default-ON -175 in exp189_batch worker (streak-size knobs default-OFF); trade_log etime field; pytest 130/130; ledger exp326 section; gauntlet 4/4 to-the-cent",
  "official_baseline": {
   "trades": 101,
   "net": 6226.78,
   "win": 59.4,
   "dd": -210.36,
-  "note": "tp8 official unchanged; 10y ab +27596.15"
+  "note": "BAKE #56 official unchanged (stop never fires in window)"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
@@ -598,14 +598,15 @@
   "lib5": "5 PDF-less books ki PDFs books.zip se import + STR COMPLETE (tsay 635/635 full-page OCR) - library 100% PDF-backed 100% STR"
  },
  "ten_y_baseline": {
-  "net": 27596.15,
-  "worst_dd": -937.19,
-  "trades": 4313,
-  "with_bake55": true
+  "net": 27622.2,
+  "worst_dd": -919.99,
+  "trades": 4299,
+  "with_bake56": true,
+  "note": "OFF = +27596.15/-937.19 (4313t)"
  },
  "bakes": {
-  "total": 55,
-  "note": "BAKE #55 tp_pct 8.0 default-ON; disable fx.tp_pct=9.0; #54 disable fx.midhold_cut_bars=0; #53 disable fx.season_veto_th=0.0"
+  "total": 56,
+  "note": "BAKE #56 daily_stop_pnl=-175 default-ON; disable daily_stop_pnl=0.0; #55 fx.tp_pct=9.0; #54 fx.midhold_cut_bars=0; #53 fx.season_veto_th=0.0"
  },
- "last_exp_summary": "exp325: BAKE #55 tp 9->8 (10y +745, official unchanged, plateau pass); sizing-layer REFUTED (vix-band mult sab fail); give-back pool khali"
+ "last_exp_summary": "exp326: BAKE #56 daily_stop -175 (dd first break -937->-920); streak-size REFUTED; time all-positive NO-BAKE"
 }

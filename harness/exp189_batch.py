@@ -109,7 +109,10 @@ UPGAP_BLOCK = bool(OV.get("upgap_block", True))
 UPGAP_SIZE = float(OV.get("upgap_size", 1.0))
 ANDHA_BLOCK = bool(OV.get("andha_block", False))
 ANDHA_SIZE = float(OV.get("andha_size", 1.0))
-VIXBAND_SIZE = OV.get("vix_band_size") or None  # exp325: [[lo,hi,mult],...] prior-day VIX band sizing
+VIXBAND_SIZE = OV.get("vix_band_size") or None  # exp325
+DAILY_STOP_PNL = float(OV.get("daily_stop_pnl", -175.0))  # exp326 BAKE #56 default-ON (-175): 10y +26/dd -920, plateau 175-250, official unchanged: din ka realized pnl <= X -> aaj aur entries band
+STREAK_SIZE_TH = int(OV.get("streak_size_th", 0))  # exp326: lagatar N losses
+STREAK_SIZE_MULT = float(OV.get("streak_size_mult", 0.5))  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
@@ -885,6 +888,8 @@ _bf_day = None
 _bf_daycount = 0
 _bf_break = False
 last_trade_win = False
+_exp_streak = 0  # exp326
+_exp_day_pnl = {}  # exp326
 entries_on_upday = 0
 entries_on_logtail = 0
 entries_on_t67 = 0
@@ -1293,6 +1298,8 @@ for bar in bars:
                 max_dd = min(max_dd, (equity - peak) / peak * 100)
                 trades.append(pnl)
                 last_trade_win = pnl > 0
+                _exp_streak = 0 if pnl > 0 else _exp_streak + 1  # exp326
+                _exp_day_pnl[dy] = _exp_day_pnl.get(dy, 0.0) + pnl  # exp326
                 if entry_upday:
                     upday_trade_pnls.append(pnl)
                     entry_upday = False
@@ -1319,12 +1326,16 @@ for bar in bars:
                                       qty=pos.qty, prem=round(pos.entry_premium, 2),
                                       reason=str(reason),
                                       peak_pct=round(((_es.get("peak") or pos.entry_premium) / pos.entry_premium - 1.0) * 100.0, 1),
+                                      etime=str(pos.entry_time),
                                       **(entry_meta or {})))
                 entry_meta = None
                 if COOLDOWN and pnl < 0:
                     lock_until = max(lock_until, bar_i + COOLDOWN)
     else:
         blocked_now = (DD_GATE and dy in BLOCKED)
+        if DAILY_STOP_PNL and _exp_day_pnl.get(dy, 0.0) <= DAILY_STOP_PNL:  # exp326
+            _rej(ts, "daily_stop")
+            continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
             continue
@@ -1753,6 +1764,8 @@ for bar in bars:
                         if _vb_lo <= _vb_pv < _vb_hi:
                             qty = max(1, int(qty * _vb_m))
                             break
+            if STREAK_SIZE_TH and _exp_streak >= STREAK_SIZE_TH and qty > 0:  # exp326
+                qty = max(1, int(qty * STREAK_SIZE_MULT))
             if ERG_MULT != 1.0 and qty > 0:
                 _erg_p = ERG_PCTL_MAP.get(dy)
                 if _erg_p is not None and _erg_p < ERG_PCTL:

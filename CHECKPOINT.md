@@ -7221,3 +7221,17 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - **Sizing layer REFUTED**: VIX-band size mults (5 variants) sab fail (-1,786 se -11,676) — existing position_size optimal hai; dd sudharta hai par fat-tail kata jata hai (wahi lottery doctrine).
 - **Give-back pool KHALI**: peak>=6% wale trades trail already harvest karta hai (avg +6.1%/+15.6%) — tp/trail me sirf tp-curve ka edge nikla.
 - Disable: `{'fx': {'tp_pct': 9.0}}`. Total bakes: 55.
+
+## BAKE #56 (exp326) - daily_stop_pnl = -175 default-ON
+- Daily stop: no new entries once day PnL <= -175. Plateau [-175,-250]; -150/-300 bounded FAIL.
+- 10y: +27,596.15/-937.19 -> +27,622.20/-919.99 (4,299t). FIRST DD BREAK (-937 -> -920).
+- Official 101t UNCHANGED: +6,226.78/-210.36 (stop never fires in window). Gauntlet 4/4 to-the-cent.
+- streak-size REFUTED (4/4 fail -642..-5,664); time-slices ALL positive -> NO-BAKE (afternoon-only engine).
+- Disable: {'daily_stop_pnl': 0.0}
+
+## BAKE #56 (exp326) - daily_stop_pnl = -175 default-ON
+- Daily stop: no new entries once day PnL <= -175. Plateau [-175,-250]; -150/-300 bounded FAIL.
+- 10y: +27,596.15/-937.19 -> +27,622.20/-919.99 (4,299t). FIRST DD BREAK (-937 -> -920).
+- Official 101t UNCHANGED: +6,226.78/-210.36 (stop never fires in window). Gauntlet 4/4 to-the-cent.
+- streak-size REFUTED (4/4 fail -642..-5,664); time-slices ALL positive -> NO-BAKE (afternoon-only engine).
+- Disable: {'daily_stop_pnl': 0.0}
