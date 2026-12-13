@@ -686,10 +686,31 @@
     "t": "T4 combo",
     "v": "+17116.85 (-10505)",
     "verdict": "REFUTED"
+   },
+   {
+    "t": "T5 chop-boost 1.5x (findings applied: size UP after compression)",
+    "v": "+20858.45 (-6764)",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T6 chop-boost 2.0x",
+    "v": "+20720.60 (-6902)",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T7 trend-veto (skip after big-range day)",
+    "v": "+25695.74 (-1926)",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T8 combo T5+T7",
+    "v": "+18931.99 (-8690)",
+    "verdict": "REFUTED"
    }
   ],
   "seekh": "WORLD ADVICE INVERTED on this engine: compression days (yesterday range < 0.75*avg5) are the ENGINE'S GOLDMINE \u2014 vetoing them costs -7,610. Cause-ka-cause: after a low-range day, premiums are CHEAP (vol crushed) while next-day expansion risk is mispriced -> long-premium entries have max asymmetry. Chop-avoidance wisdom applies to stop-based day traders, NOT to cheap-premium long-option systems. Regime cluster CLOSED.",
   "bakes_this_round": 0,
-  "final_verdicts_complete": true
+  "final_verdicts_complete": true,
+  "seekh_b": "Inverse tests bhi fail: boost on compression days daily_stop (-175) ko zyada fire karta hai (trades 4299->4217) aur dd -920->-620 hoti hai par net -6.7k. Flat sizing + daily stop is regime-conditional sizing family me ALREADY OPTIMAL. Regime/sizing cluster FULLY CLOSED (8 tests, 0 bakes). Goldmine finding descriptive hai (compression-day entries best trades), actionable amplification nahi."
  }
 }

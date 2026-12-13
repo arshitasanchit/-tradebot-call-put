@@ -116,7 +116,8 @@ STREAK_SIZE_MULT = float(OV.get("streak_size_mult", 0.5))
 REGIME_VETO_MODE = str(OV.get("regime_veto_mode", ""))  # exp327: ''|'contract'|'inside' (trend/chop filter)
 REGIME_CT = float(OV.get("regime_ct", 0.75))  # yesterday range < CT*avg5 -> chop flag
 REGIME_ET = float(OV.get("regime_et", 1.25))  # yesterday range > ET*avg5 -> trend flag
-REGIME_BOOST_MULT = float(OV.get("regime_boost_mult", 0.0))  # 0=off; qty mult on trend-flag days  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
+REGIME_BOOST_MULT = float(OV.get("regime_boost_mult", 0.0))  # 0=off; qty mult on regime-flag days
+REGIME_BOOST_ON = str(OV.get("regime_boost_on", "trend"))  # 'trend'|'chop'|'inside': kis flag din pe boost  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
@@ -1367,6 +1368,9 @@ for bar in bars:
         if REGIME_VETO_MODE == 'inside' and _regime_inside:  # exp327
             _rej(ts, "regime_inside")
             continue
+        if REGIME_VETO_MODE == 'trend' and _regime_trend:  # exp327: skip after big-range (expensive premium) day
+            _rej(ts, "regime_trend")
+            continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
             continue
@@ -1797,7 +1801,10 @@ for bar in bars:
                             break
             if STREAK_SIZE_TH and _exp_streak >= STREAK_SIZE_TH and qty > 0:  # exp326
                 qty = max(1, int(qty * STREAK_SIZE_MULT))
-            if REGIME_BOOST_MULT > 0.0 and _regime_trend and qty > 0:  # exp327 trend-day size push
+            _regime_hit = ((REGIME_BOOST_ON == 'trend' and _regime_trend) or
+                           (REGIME_BOOST_ON == 'chop' and _regime_chop) or
+                           (REGIME_BOOST_ON == 'inside' and _regime_inside))
+            if REGIME_BOOST_MULT > 0.0 and _regime_hit and qty > 0:  # exp327 regime-day size push
                 qty = max(1, int(qty * REGIME_BOOST_MULT))
             if ERG_MULT != 1.0 and qty > 0:
                 _erg_p = ERG_PCTL_MAP.get(dy)
