@@ -7164,3 +7164,20 @@ par pre-2022 negative — DOCTRINE-MONITOR (era-conditional).
 **Ledger**: harness/data/exp318_verdicts.json — har cluster ka final verdict recorded.
 **Next**: idle — saturation ab dono direction se confirmed (kitab->engine exp317,
 engine->kitab exp318). Naya bake = naya data/seekh ya user-directed.
+
+## [exp319] NEAR-MISS CONDITIONAL MINING — user-approved prompt follow, round complete
+
+**Near-misses (exp318 ledger se) 4-gate form me test:**
+- t19-post (Jul/Oct veto, post-2022 gate): 10y PASS +395.25 (pre untouched) PAR
+  official sanity FAIL — Oct-2026 ke trades +1967 the, veto ne 92t/+4240 kiya. NO-BAKE.
+- t3-post (ts12, post-2022 gate, naya feature): 10y FAIL (-424). NO-BAKE.
+- t8-post (ts6+gain0, post-2022 gate): 10y PASS +80.30 PAR official sanity FAIL
+  (net -297, dd worse — multi-bar winners cut hue). NO-BAKE.
+**Result: ZERO bakes.** Pattern: 10y-gated edge patla hai, official 3-month window ka
+variance (Oct-2026 best month) dono ko maar deta hai. Saturation 3x confirmed
+(exp317 kitab->engine, exp318 engine->kitab, exp319 near-miss conditional).
+**Naye features (default-OFF, EXACT-safe, pytest 130/130)**: midhold_cut (exp318),
+time_stop_bars_post + time_stop_min_gain_pct_post (exp319).
+**Verify**: baseline UNTOUCHED (+6207.80/-217.35; 10y +25,553.31/-937.19).
+**Next**: naya bake = naya market data (window shift) ya user-directed structural
+change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.

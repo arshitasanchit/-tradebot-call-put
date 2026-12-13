@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import datetime
 from dataclasses import dataclass
 from typing import Dict, List, Optional
 
@@ -18,6 +19,8 @@ class SmartExitConfig(ConfluenceConfig):
     tp_ride_band: tuple = ()
     time_stop_bars: int = 15
     time_stop_min_gain_pct: float = 2.0
+    time_stop_bars_post: int = 0  # exp319: 0 = off; era-gated time stop (post-2022 only)
+    time_stop_min_gain_pct_post: float = 0.0  # exp319: gain th for era-gated time stop
     midhold_cut_bars: int = 0  # exp318: 0 = off; cut losers-only at bar K
     midhold_cut_th_pct: float = 0.0  # exp318: premium below entry*(1+th/100) at bar K -> exit
     trend_adx_min: float = 0.0
@@ -836,10 +839,15 @@ class SmartExitStrategy(ConfluenceStrategy):
             and current_premium < position.entry_premium * (1 + self.config.midhold_cut_th_pct / 100.0)
         ):
             return "midhold_cut"
+        _ts_bars, _ts_gain = self.config.time_stop_bars, self.config.time_stop_min_gain_pct
+        if self.config.time_stop_bars_post and bars:
+            _ts_last = getattr(bars[-1], "timestamp", None)
+            if _ts_last is not None and _ts_last.date() >= datetime.date(2022, 1, 1):
+                _ts_bars, _ts_gain = self.config.time_stop_bars_post, self.config.time_stop_min_gain_pct_post
         if (
-            self.config.time_stop_bars
-            and st["bars"] >= self.config.time_stop_bars
-            and current_premium < position.entry_premium * (1 + self.config.time_stop_min_gain_pct / 100.0)
+            _ts_bars
+            and st["bars"] >= _ts_bars
+            and current_premium < position.entry_premium * (1 + _ts_gain / 100.0)
         ):
             return "time_stop"
         return super().should_exit(position, bars, current_premium)

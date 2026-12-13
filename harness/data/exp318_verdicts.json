@@ -174,5 +174,65 @@
    "verdict": "FINAL: NO-BAKE (MONITOR: post-2022 Jul/Oct veto positive, pre-2022 negative — regime-shift wala pattern, DOCTRINE-MONITOR record)."
   }
  ],
- "summary": "13 tests, 1 naya feature (default-OFF, EXACT-safe, pytest 130/130), ZERO bakes. Reverse-mining verdict: engine 10y par bhi saturated — jo seekh losses ko map hoti hai wo bar cross nahi karti. exp317 ka saturation finding doubly confirmed."
+ "summary": "13 tests, 1 naya feature (default-OFF, EXACT-safe, pytest 130/130), ZERO bakes. Reverse-mining verdict: engine 10y par bhi saturated — jo seekh losses ko map hoti hai wo bar cross nahi karti. exp317 ka saturation finding doubly confirmed.",
+ "exp319": {
+  "exp": "exp319 near-miss conditional mining (user-approved prompt follow)",
+  "bar": "gate-ke-andar 10y net AND worst-chunk-dd better = BAKE; 101t official window final sanity",
+  "tests": [
+   {
+    "id": "t19-post",
+    "rule": "Jul+Oct veto, gate: post-2022 only",
+    "ov": {
+     "blocked_days": "Jul+Oct dates 2022-2026"
+    },
+    "result_10y": {
+     "net": 25948.56,
+     "delta": "+395.25",
+     "worstDD": -937.19,
+     "pre": "untouched +11806.23"
+    },
+    "verdict_10y": "PASS (10y bar clear)",
+    "sanity_101t": {
+     "net": 4240.65,
+     "dd": -233.46,
+     "verdict": "FAIL — official window ke October trades +1967 profitable the, veto ne 92t/−1967 kiya"
+    },
+    "FINAL": "NO-BAKE (sanity fail) — Oct monthly variance huge (10y avg weak par Oct-2026 best month)"
+   },
+   {
+    "id": "t3-post",
+    "rule": "time_stop_bars=12, gate: post-2022 (naya feature time_stop_bars_post, default OFF)",
+    "result_10y": {
+     "net": 25128.79,
+     "delta": "-424",
+     "worstDD": -937.19,
+     "pre": "untouched"
+    },
+    "verdict_10y": "FAIL",
+    "FINAL": "NO-BAKE (10y bar fail — post-era me bhi ts12 nuksaan)"
+   },
+   {
+    "id": "t8-post",
+    "rule": "time_stop_bars=6+gain0, gate: post-2022",
+    "result_10y": {
+     "net": 25633.61,
+     "delta": "+80.30",
+     "worstDD": -937.19,
+     "pre": "untouched +11806.23"
+    },
+    "verdict_10y": "PASS (10y bar clear, post-era +99 contribution)",
+    "sanity_101t": {
+     "net": 5910.17,
+     "dd": -228.15,
+     "verdict": "FAIL — net -297, dd worse; official window ke multi-bar winners cut hue"
+    },
+    "FINAL": "NO-BAKE (sanity fail) — wahi pattern: 10y thin edge, official window variance zabardast"
+   }
+  ],
+  "features_added": [
+   "time_stop_bars_post (default 0=OFF, EXACT-safe)",
+   "time_stop_min_gain_pct_post"
+  ],
+  "summary": "Top-2 near-misses conditional form me test kiye. Dono 10y-gate bar pass hue (t19-post +395, t8-post +80) PAR dono official 101t sanity fail — Oct-2026 window ke bade winners conditional rules cut kar dete hain. Verdict: near-miss mining ne 10y bar paar kiya par official window discipline ne dono roke. Baseline +6207.80/-217.35 UNTOUCHED. Saturation finding teesri baar confirm."
+ }
 }
