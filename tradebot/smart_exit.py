@@ -42,6 +42,7 @@ class SmartExitConfig(ConfluenceConfig):
     season_vix_close: dict = None  # exp320: {date: vix_close} map (worker inject karta hai)
     call_veto_vix_th: float = 0.0  # exp321: call entry veto jab prior-day VIX close > th (0=off)
     call_veto_vix_hi: float = 0.0  # exp322: call veto sirf range me (th < pv < hi); 0 = koi upper bound nahi
+    call_veto_vchg_th: float = 0.0  # exp324: call veto jab prev-day VIX %change > th (rising-VIX din calls dead)
     entry_vix_ma_len: int = 0  # exp322: naya entry veto jab pv > apne last-N FRED closes ka mean (0=off)
     block_call_before: float = 0.0  # exp322: calls us time se pehle block (hours, 0=off)
     pocket_block: bool = True
@@ -257,6 +258,18 @@ class SmartExitStrategy(ConfluenceStrategy):
             _cv_pv = self._prev_vix_close(_cv_d)
             if _cv_pv is not None and _cv_pv > self.config.call_veto_vix_th:
                 if not (self.config.call_veto_vix_hi and _cv_pv >= self.config.call_veto_vix_hi):
+                    return None
+        # exp324: rising-VIX call veto (prev-day VIX %change > th -> IV-expansion din calls dead)
+        if self.config.call_veto_vchg_th and direction.value == "call" and bars:
+            _cg_ts = bars[-1].timestamp
+            _cg_d = _cg_ts.date() if hasattr(_cg_ts, "date") else _cg_ts
+            if self._sv_dates is None:
+                self._sv_dates = sorted(self.config.season_vix_close) if self.config.season_vix_close else []
+            _cg_i = bisect.bisect_left(self._sv_dates, _cg_d.isoformat())
+            if _cg_i >= 2:
+                _cg_pv = self.config.season_vix_close[self._sv_dates[_cg_i - 1]]
+                _cg_ppv = self.config.season_vix_close[self._sv_dates[_cg_i - 2]]
+                if _cg_ppv and (_cg_pv / _cg_ppv - 1.0) * 100.0 > self.config.call_veto_vchg_th:
                     return None
         # exp322: rising-VIX entry gate (pv > last-N FRED closes ka mean -> naya entry blocked)
         if self.config.entry_vix_ma_len and bars and self.config.season_vix_close:

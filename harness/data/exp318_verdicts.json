@@ -514,5 +514,28 @@
   "bakes_this_round": 0,
   "cause_ka_cause": "FINAL: no-progress cut REFUTED. Mid-hold losers lottery-ticket structure me winners ke saath paired hain \u2014 unka peak bar 3-4 ke BAAD aata hai (final-peak forensics ne dhokha diya). Fat-tail winners in dead-looking trades se hi nikalte hain; ema_breach exit already optimal risk-manage karta hai (dd improve -891 hota hai par net ka right tail kata jata hai). exp318 C1 ka \"winners bhi cut hote\" finding ka deep mechanism version.",
   "final_verdicts_complete": true
+ },
+ "exp324": {
+  "name": "exp324 call-side entry-mechanism deep-dive",
+  "baseline": {
+   "official_101t": "+6226.78/-210.36",
+   "ten_y": "+26851.15/-937.19"
+  },
+  "forensics": {
+   "calls": "2756t +804 | 1-bar 2298t -1,574",
+   "vchg_split": "prev-day VIX gira: calls +1,771 (1595t); VIX chadha: -966 (1161t); spike 4%+: -1,191 (403t) \u2014 forensic pool dikha",
+   "exit_reasons": "1-bar call losers: m15_tgt 548t -6,070 + ema_breach 658t -2,783",
+   "m15_tgt_overall": "2151t +4,870 POSITIVE \u2014 losers positive mechanism ka hissa"
+  },
+  "tests": {
+   "Y1_vchg0": "invalid (th=0.0 feature-off)",
+   "Y2_vchg1": "FAIL -397.02",
+   "Y3_vchg2": "FAIL -397.02 (identical \u2014 vchg(1,2] me koi call nahi)",
+   "Y4_vchg4": "FAIL -191.59"
+  },
+  "bake": null,
+  "bakes_this_round": 0,
+  "cause_ka_cause": "FINAL: rising-VIX call veto REFUTED. Forensic 1-bar pool (-1,541) misleading tha \u2014 rising-VIX dinon ke multi-bar call winners (+2,572: call_5-9 +617, call_10+ +1,955) unhi dinon par bante hain. Veto net -397 karta hai. Calls = mid-hold jaisi hi lottery structure: 1-bar decay losses fat-tail winners ko fund karte hain. m15_tgt exit (+4,870 overall) already positive mechanism. CALLS CLUSTER CLOSED \u2014 11 tests cumulative (t17, t18, B9, B10, W12, W13, W16, Y1-Y4).",
+  "final_verdicts_complete": true
  }
 }

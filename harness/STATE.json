@@ -1,6 +1,6 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 323,
+ "last_exp": 324,
  "next_exp": 319,
  "last_round_name": "exp319 near-miss conditional mining COMPLETE: 2 candidates 10y-bar PASS (t19-post +395, t8-post +80) par dono official-window sanity FAIL \u2014 ZERO bakes",
  "last_round_commit": "(this commit)",
@@ -607,5 +607,5 @@
   "total": 54,
   "note": "BAKE #54 midhold_cut VIX-gated default-ON; disable: fx.midhold_cut_bars=0; BAKE #53 disable: fx.season_veto_th=0.0"
  },
- "last_exp_summary": "exp323 mid-hold forensics: no-progress cut REFUTED (5/5 FAIL, -919 se -5,747) \u2014 dead-looking mid-holds fat-tail winners ke tickets hain; log me reason+peak_pct add (EXACT-safe); baseline unchanged"
+ "last_exp_summary": "exp324 calls deep-dive: rising-VIX call veto REFUTED (Y2-Y4 FAIL) \u2014 1-bar call losses multi-bar winners ko fund karte hain; m15_tgt exit +4,870 positive; CALLS CLUSTER CLOSED; baseline unchanged"
 }

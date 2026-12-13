@@ -7208,3 +7208,9 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - Log upgrade: exit reason + peak_pct ab trade_log me (EXACT-safe). Forensic: mid-hold losers 440 ema_breach, 423/457 kabhi +1% tak nahi gaye.
 - No-progress cut (bar K, peak<th, premium<entry) 5 variants me REFUTED: net -919 se -5,747. dd improve hota hai par net ka fat-tail kata jata hai.
 - **Doctrine**: mid-hold "dead" trades lottery tickets hain — inka progress late aata hai. exp318 C1 finding ka deep version: us group ko chhua hi nahi jata. Mid-hold ab CLOSED cluster.
+
+
+## 2026 exp324 - calls deep-dive (0 bakes, CLUSTER CLOSED)
+- Forensic: calls ka nuksaan sirf rising-VIX din ke 1-bar trades me lagta tha (-1,541 pool) — par veto test ne REFUTE kiya (net -397): unhi dinon ke multi-bar call winners +2,572 dete hain.
+- m15_tgt exit overall +4,870 positive — call "losers" iska hissa, bug nahi.
+- **CALLS CLUSTER CLOSED** (11 cumulative tests). Engine ke dono bade "loss clusters" (mid-hold, calls) ab proven lottery-structure hain — chhedna = right-tail nuksaan. Baseline +6,226.78/-210.36 / +26,851.15 UNCHANGED.
