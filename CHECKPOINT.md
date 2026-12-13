@@ -7249,3 +7249,9 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - "Buy the dip" ab POORI tarah mara: gap-down din pe koi bhi entry (EMA/VWAP ya fill-cross) kaam nahi karti. exp328 gold deeper-confirmed.
 - Debug note: units bug (fraction vs pct) + 10y chunk-cache poisoning pakda/gaya — fresh cache se verify.
 - PRICE-DATA EXHAUST FINAL: 41 tests 0 bakes (exp327-330). Next unlock = options-chain data (kaggle.json). Official EXACT +6226.78/-210.36 PASS, pytest 130/130.
+
+## exp331 - OPTIONS-CHAIN DATA UNLOCK (pehli baar IV/Greeks/OI)
+- Data mila keyless: sks-options-dataset-hist (GitHub, MIT) SPY 2008-2025 parquet + marilux HF Nov-2026 sample. 30-DTE ATM IV, IV-percentile, P/C OI, GEX, 0DTE share -> harness/data/spy_opt_feats.json.gz (2,499 din, causal prev-day use).
+- 6/6 REFUTED: ivp>=50/-12,989; ivp>=70 -17,214; ivp<=50 -14,773 (dd -473); GEX<0 -10,708 (dd -611); GEX>0 -18,236; 0DTE-share>=30 -8,034 (dd -451, per-trade 7.61 vs 6.43 best).
+- Universal sach pakka hua: profit VOLUME me hai, quality-gate nahi — ab options-chain regressors pe bhi. Short-gamma move-day theory bhi refuted.
+- Options-data directions bache: strike-level OI walls, premium-level exits. Official EXACT +6226.78/-210.36 PASS, pytest 130/130.

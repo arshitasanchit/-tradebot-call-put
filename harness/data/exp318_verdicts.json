@@ -909,5 +909,87 @@
    "match": "EXACT to-the-cent PASS",
    "pytest": "130/130"
   }
+ },
+ "exp331": {
+  "exp": "exp331 OPTIONS-CHAIN ROUND 1 \u2014 pehli baar IV/Greeks/OI data (sks-options-dataset-hist, MIT, SPY 2008-2025 parquet; 30-DTE ATM IV + IV-percentile + P/C OI + GEX + 0DTE share; 2,499 din; prev-day EOD = causal) -> harness/data/spy_opt_feats.json.gz",
+  "bar": "10y net improve AND worst-chunk-dd not worse = BAKE; official 101t EXACT +6226.78/-210.36 sanity",
+  "tests": [
+   {
+    "id": "ivpmin50",
+    "rule": "enter only ivp>=50 (prev-day)",
+    "result_10y": {
+     "net": 14633.3,
+     "delta": -12988.9,
+     "worstDD": -919.99,
+     "trades": 1267
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "ivpmin70",
+    "rule": "enter only ivp>=70",
+    "result_10y": {
+     "net": 10408.51,
+     "delta": -17213.69,
+     "worstDD": -919.99,
+     "trades": 814
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "ivpmax50",
+    "rule": "enter only ivp<=50 (low IV days)",
+    "result_10y": {
+     "net": 12848.82,
+     "delta": -14773.38,
+     "worstDD": -472.72,
+     "trades": 3100
+    },
+    "verdict": "REFUTED (net) \u2014 dd -920->-473, per-trade 4.14"
+   },
+   {
+    "id": "gexneg",
+    "rule": "enter only prev-day GEX<0 (dealer short gamma = move days)",
+    "result_10y": {
+     "net": 16914.4,
+     "delta": -10707.8,
+     "worstDD": -610.99,
+     "trades": 1968
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "gexpos",
+    "rule": "enter only prev-day GEX>0 (pin days)",
+    "result_10y": {
+     "net": 9385.86,
+     "delta": -18236.34,
+     "worstDD": -750.17,
+     "trades": 2514
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "d0smin30",
+    "rule": "enter only 0DTE-volume-share >= 30 pct (prev-day)",
+    "result_10y": {
+     "net": 19587.87,
+     "delta": -8034.33,
+     "worstDD": -451.28,
+     "trades": 2574
+    },
+    "verdict": "REFUTED (net) \u2014 best per-trade 7.61 vs 6.43, dd -920->-451"
+   }
+  ],
+  "summary": "6/6 REFUTED. Pattern wahi (exp325/327/328/329/330 jaisa): har gate per-trade quality badhata hai par volume ka profit kaat deta hai \u2014 ab options-chain regressors (IV regime, GEX sign, 0DTE share) ke saath bhi. SHORT-GAMMA theory bhi fail: gexneg-only me net -10.7k. OPTIONS-DATA EXHAUST round 1: gate-direction mar chuki. Bache directions: sizing-boost on quality days (exp325 me refuted family), strike-level (OI walls as S/R) ya premium-level (theta-adjusted exits) \u2014 agle rounds. Official EXACT PASS, pytest 130/130.",
+  "feature": "exp189_batch.py: ivp_min/ivp_max/gex_sign/d0s_min knobs, default-OFF (no override)",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "match": "EXACT to-the-cent PASS",
+   "pytest": "130/130"
+  }
  }
 }

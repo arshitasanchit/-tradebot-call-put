@@ -63,6 +63,12 @@ with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'vix_10y_chg.json.gz')
 _vc_dates = sorted(_vix_chg)
 
 d['season_vix_close'] = _season_vix
+
+# exp331: SPY options-chain day features (prev-day EOD use, causal). Source: sks-options-dataset-hist (MIT), 30-DTE ATM IV, P/C OI, GEX, 0DTE volume share
+_optf = {}
+with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_opt_feats.json.gz')) as _f:
+    _optf = json.loads(_f.read().decode())
+_of_dates = sorted(_optf)
 cfg = SmartExitConfig(**{**d, **BASE})
 s = SmartExitStrategy(cfg)
 
@@ -132,6 +138,10 @@ ORB_GATE_BARS = int(OV.get("orb_gate_bars", 3))  # 3 x 5m = 15-min opening range
 GF_ON = bool(OV.get("gf_on", False))  # exp330: gap-fill fade entry — gap-down day pe price prev-day close ke upar cross kare = CALL
 GF_MIN_GAP = float(OV.get("gf_min_gap", 0.3))  # minimum gap-down (pct) qualifying
 GF_MAX = int(OV.get("gf_max", 1))  # max gap-fill entries per day
+IVP_MIN = float(OV.get("ivp_min", 0.0))  # exp331: enter only when prev-day 30-DTE ATM IV percentile >= X
+IVP_MAX = float(OV.get("ivp_max", 0.0))  # exp331: enter only when prev-day IV percentile <= X
+GEX_SIGN = str(OV.get("gex_sign", ""))  # exp331: 'pos'|'neg' — prev-day GEX regime gate (dealer long/short gamma)
+D0S_MIN = float(OV.get("d0s_min", 0.0))  # exp331: min prev-day 0DTE volume share
 DAILY_STOP_SPIKE = float(OV.get("daily_stop_spike", 0.0))  # exp328: 0=off; else daily-stop threshold on VIX-spike days (dd halved there)  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
@@ -1429,6 +1439,28 @@ for bar in bars:
                 continue
             if GAP_MODE == 'down30' and _gap_pct > -0.3:
                 _rej(ts, "gap_not_down30")
+                continue
+        if IVP_MIN or IVP_MAX or GEX_SIGN or D0S_MIN:  # exp331 options-chain day gate (prev-day EOD, causal)
+            _oi = _bisect.bisect_left(_of_dates, dy) - 1
+            _of = _optf[_of_dates[_oi]] if _oi >= 0 else None
+            if _of is None:
+                _rej(ts, "opt_nodata")
+                continue
+            if IVP_MIN and (_of.get('ivp') is None or _of['ivp'] < IVP_MIN):
+                _rej(ts, "ivp_min")
+                continue
+            if IVP_MAX and (_of.get('ivp') is None or _of['ivp'] > IVP_MAX):
+                _rej(ts, "ivp_max")
+                continue
+            if GEX_SIGN and _of.get('gex') is not None:
+                if GEX_SIGN == 'pos' and _of['gex'] <= 0:
+                    _rej(ts, "gex_pos")
+                    continue
+                if GEX_SIGN == 'neg' and _of['gex'] >= 0:
+                    _rej(ts, "gex_neg")
+                    continue
+            if D0S_MIN and (_of.get('d0s') is None or _of['d0s'] < D0S_MIN):
+                _rej(ts, "d0s_min")
                 continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
