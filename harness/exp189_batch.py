@@ -126,7 +126,8 @@ REGIME_ET = float(OV.get("regime_et", 1.25))  # yesterday range > ET*avg5 -> tre
 REGIME_BOOST_MULT = float(OV.get("regime_boost_mult", 0.0))  # 0=off; qty mult on regime-flag days
 REGIME_BOOST_ON = str(OV.get("regime_boost_on", "trend"))  # 'trend'|'chop'|'inside': kis flag din pe boost
 VIX_SPIKE_MIN = float(OV.get("vix_spike_min", 0.0))  # exp328: enter only when prior-day VIX pct-change >= X (buy fear)
-GAP_MODE = str(OV.get("gap_mode", ""))  # exp328: 'down' | 'down30' — gap-down opens only  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
+GAP_MODE = str(OV.get("gap_mode", ""))  # exp328: 'down' | 'down30' — gap-down opens only
+DAILY_STOP_SPIKE = float(OV.get("daily_stop_spike", 0.0))  # exp328: 0=off; else daily-stop threshold on VIX-spike days (dd halved there)  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
@@ -1378,9 +1379,15 @@ for bar in bars:
                     lock_until = max(lock_until, bar_i + COOLDOWN)
     else:
         blocked_now = (DD_GATE and dy in BLOCKED)
-        if DAILY_STOP_PNL and _exp_day_pnl.get(dy, 0.0) <= DAILY_STOP_PNL:  # exp326
-            _rej(ts, "daily_stop")
-            continue
+        if DAILY_STOP_PNL:  # exp326 + exp328 spike-relax
+            _dsl = DAILY_STOP_PNL
+            if DAILY_STOP_SPIKE != 0.0:
+                _vi3 = _bisect.bisect_left(_vc_dates, dy) - 1
+                if _vi3 >= 0 and _vix_chg[_vc_dates[_vi3]] >= 8.0:
+                    _dsl = DAILY_STOP_SPIKE
+            if _exp_day_pnl.get(dy, 0.0) <= _dsl:
+                _rej(ts, "daily_stop")
+                continue
         if REGIME_VETO_MODE == 'contract' and _regime_chop:  # exp327
             _rej(ts, "regime_chop")
             continue
@@ -1840,6 +1847,11 @@ for bar in bars:
             if REGIME_BOOST_ON == 'vixspike':
                 _vi2 = _bisect.bisect_left(_vc_dates, dy) - 1
                 _regime_hit = (_vi2 >= 0 and _vix_chg[_vc_dates[_vi2]] >= 8.0)
+            elif REGIME_BOOST_ON == 'novspike':  # exp328: cut on NORMAL days (quality signal inverse)
+                _vi2 = _bisect.bisect_left(_vc_dates, dy) - 1
+                _regime_hit = (_vi2 < 0 or _vix_chg[_vc_dates[_vi2]] < 8.0)
+            elif REGIME_BOOST_ON == 'gapdown':  # exp328: cut on gap-down days (worse per-trade)
+                _regime_hit = bool(_prev_day_close and _today_open and (_today_open / _prev_day_close - 1.0) < 0.0)
             if REGIME_BOOST_MULT > 0.0 and _regime_hit and qty > 0:  # exp327 regime-day size push
                 qty = max(1, int(qty * REGIME_BOOST_MULT))
             if ERG_MULT != 1.0 and qty > 0:
