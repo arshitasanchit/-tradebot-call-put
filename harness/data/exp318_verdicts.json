@@ -657,5 +657,39 @@
   },
   "bakes_this_round": 1,
   "final_verdicts_complete": true
+ },
+ "exp327": {
+  "name": "exp327 world-regime round: trend/chop filter (YouTube-traders knowledge, 3-source backed) TESTED",
+  "baseline": {
+   "official_101t": "+6226.78 / -210.36 (unchanged, default-OFF)",
+   "ten_y_on": "+27622.20 / -919.99 (4299t)"
+  },
+  "source": "Batches 1-4 of youtube_traders KB: EllyDTrades trend-vs-chop, LuxAlgo 200-EMA filter backtest, ex-Goldman regime talk",
+  "feature": "regime_veto_mode ('contract'|'inside'), regime_ct/et, regime_boost_mult (trend-day qty mult) \u2014 all default-OFF",
+  "tests_10y": [
+   {
+    "t": "T1 contract-veto (yst range < 0.75*avg5 -> skip)",
+    "v": "+20012.42 (-7610)",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T2 inside-veto",
+    "v": "+23962.27 (-3660)",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T3 trend-boost 1.5x qty",
+    "v": "+24726.63 (-2896)",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T4 combo",
+    "v": "+17116.85 (-10505)",
+    "verdict": "REFUTED"
+   }
+  ],
+  "seekh": "WORLD ADVICE INVERTED on this engine: compression days (yesterday range < 0.75*avg5) are the ENGINE'S GOLDMINE \u2014 vetoing them costs -7,610. Cause-ka-cause: after a low-range day, premiums are CHEAP (vol crushed) while next-day expansion risk is mispriced -> long-premium entries have max asymmetry. Chop-avoidance wisdom applies to stop-based day traders, NOT to cheap-premium long-option systems. Regime cluster CLOSED.",
+  "bakes_this_round": 0,
+  "final_verdicts_complete": true
  }
 }

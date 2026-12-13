@@ -112,7 +112,11 @@ ANDHA_SIZE = float(OV.get("andha_size", 1.0))
 VIXBAND_SIZE = OV.get("vix_band_size") or None  # exp325
 DAILY_STOP_PNL = float(OV.get("daily_stop_pnl", -175.0))  # exp326 BAKE #56 default-ON (-175): 10y +26/dd -920, plateau 175-250, official unchanged: din ka realized pnl <= X -> aaj aur entries band
 STREAK_SIZE_TH = int(OV.get("streak_size_th", 0))  # exp326: lagatar N losses
-STREAK_SIZE_MULT = float(OV.get("streak_size_mult", 0.5))  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
+STREAK_SIZE_MULT = float(OV.get("streak_size_mult", 0.5))
+REGIME_VETO_MODE = str(OV.get("regime_veto_mode", ""))  # exp327: ''|'contract'|'inside' (trend/chop filter)
+REGIME_CT = float(OV.get("regime_ct", 0.75))  # yesterday range < CT*avg5 -> chop flag
+REGIME_ET = float(OV.get("regime_et", 1.25))  # yesterday range > ET*avg5 -> trend flag
+REGIME_BOOST_MULT = float(OV.get("regime_boost_mult", 0.0))  # 0=off; qty mult on trend-flag days  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
@@ -889,6 +893,13 @@ _bf_daycount = 0
 _bf_break = False
 last_trade_win = False
 _exp_streak = 0  # exp326
+_day_hi = None  # exp327 regime tracking
+_hi_hist = []
+_lo_hist = []
+_rng_hist = []
+_regime_chop = False
+_regime_inside = False
+_regime_trend = False
 _exp_day_pnl = {}  # exp326
 entries_on_upday = 0
 entries_on_logtail = 0
@@ -1025,9 +1036,23 @@ for bar in bars:
         _ms_day_count = 0
         _rf_hi = None
         _rf_lo = None
+        if _day_hi is not None and _day_lo is not None:  # exp327 regime
+            _rng_hist.append(_day_hi - _day_lo)
+            _hi_hist.append(_day_hi)
+            _lo_hist.append(_day_lo)
+            if len(_rng_hist) > 6:
+                _rng_hist.pop(); _hi_hist.pop(); _lo_hist.pop()
+            if len(_rng_hist) >= 6:
+                _yst = _rng_hist[-1]
+                _avg5 = sum(_rng_hist[-6:-1]) / 5.0
+                _regime_chop = _yst < REGIME_CT * _avg5
+                _regime_trend = _yst > REGIME_ET * _avg5
+                _regime_inside = (_hi_hist[-1] < _hi_hist[-2]) and (_lo_hist[-1] > _lo_hist[-2])
+        _day_hi = None
         _day_lo = None
     _day_lo_prev = _day_lo
     _day_lo = bar.low if _day_lo is None else min(_day_lo, bar.low)
+    _day_hi = bar.high if _day_hi is None else max(_day_hi, bar.high)
     window.append(bar)
     j_in_day += 1
     if H8_VOLSPIKE:
@@ -1335,6 +1360,12 @@ for bar in bars:
         blocked_now = (DD_GATE and dy in BLOCKED)
         if DAILY_STOP_PNL and _exp_day_pnl.get(dy, 0.0) <= DAILY_STOP_PNL:  # exp326
             _rej(ts, "daily_stop")
+            continue
+        if REGIME_VETO_MODE == 'contract' and _regime_chop:  # exp327
+            _rej(ts, "regime_chop")
+            continue
+        if REGIME_VETO_MODE == 'inside' and _regime_inside:  # exp327
+            _rej(ts, "regime_inside")
             continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
@@ -1766,6 +1797,8 @@ for bar in bars:
                             break
             if STREAK_SIZE_TH and _exp_streak >= STREAK_SIZE_TH and qty > 0:  # exp326
                 qty = max(1, int(qty * STREAK_SIZE_MULT))
+            if REGIME_BOOST_MULT > 0.0 and _regime_trend and qty > 0:  # exp327 trend-day size push
+                qty = max(1, int(qty * REGIME_BOOST_MULT))
             if ERG_MULT != 1.0 and qty > 0:
                 _erg_p = ERG_PCTL_MAP.get(dy)
                 if _erg_p is not None and _erg_p < ERG_PCTL:
