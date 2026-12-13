@@ -712,5 +712,49 @@
   "bakes_this_round": 0,
   "final_verdicts_complete": true,
   "seekh_b": "Inverse tests bhi fail: boost on compression days daily_stop (-175) ko zyada fire karta hai (trades 4299->4217) aur dd -920->-620 hoti hai par net -6.7k. Flat sizing + daily stop is regime-conditional sizing family me ALREADY OPTIMAL. Regime/sizing cluster FULLY CLOSED (8 tests, 0 bakes). Goldmine finding descriptive hai (compression-day entries best trades), actionable amplification nahi."
+ },
+ "exp328": {
+  "name": "exp328 IG-fear round: buy-fear (VIX spike) + gap-down filters (YouTube/IG reels knowledge) TESTED",
+  "baseline": {
+   "official_101t": "+6226.78 / -210.36 (EXACT unchanged, default-OFF)",
+   "ten_y_on": "+27622.20 / -919.99 (4299t)"
+  },
+  "source": "IG reels: VIX>40 panic-peak buy signal (p/DITux42CppU, quantifiedstrategies), gap-fill stats (verifiedinvesting/austinsilverfx), buy-the-dip culture",
+  "feature": "vix_spike_min (prior-day VIX pct-change gate, causal bisect), gap_mode ('down'/'down30'), regime_boost_on='vixspike' \u2014 all default-OFF",
+  "tests_10y": [
+   {
+    "t": "T1 enter only after VIX-spike >= +5%",
+    "v": "+14123.64 (-13499) | 872t, per-trade 16.2 vs base 6.4",
+    "verdict": "REFUTED (net)"
+   },
+   {
+    "t": "T2 enter only after VIX-spike >= +8%",
+    "v": "+9306.47 | 493t, per-trade 18.9",
+    "verdict": "REFUTED (net)"
+   },
+   {
+    "t": "T3 gap-down opens only",
+    "v": "+11354.18 (-16268) | 2202t",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T4 gap-down > 0.3% only",
+    "v": "+10135.44 | 1122t",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T5 spike-day size 1.5x",
+    "v": "+17369.69 (-10253)",
+    "verdict": "REFUTED"
+   },
+   {
+    "t": "T6 spike-day size 2.0x",
+    "v": "+17568.06 (-10054)",
+    "verdict": "REFUTED"
+   }
+  ],
+  "seekh": "BUY-FEAR CONFIRMED AS QUALITY SIGNAL, REFUTED AS GATE: VIX-spike-day trades are 2.5-3x more efficient per trade (16-19 vs 6.4) and dd drops to -414, but the engine's absolute profit comes from TRADE VOLUME on normal days \u2014 any veto/boost loses net. Gap-down days are slightly WORSE per-trade (5.16 vs 6.4) \u2014 'buy the dip' refuted for this long-premium intraday engine; dips at OPEN carry overnight risk without the close-run capture. Regime/conditioning family now 12/12 refuted across exp327+328: engine is at a genuine local optimum on existing data. Next unlocks REQUIRE new data (options chain: IV/OI/GEX/volume).",
+  "bakes_this_round": 0,
+  "final_verdicts_complete": true
  }
 }

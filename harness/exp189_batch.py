@@ -55,6 +55,13 @@ d = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
          entry_vol_dead_zone=(0.8, 1.0), entry_gap_dip_zone=(-0.5, -0.2))
 for k, v in OV.get("fx", {}).items():
     d[k] = v
+import gzip as _gzip
+import bisect as _bisect
+_vix_chg = {}
+with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'vix_10y_chg.json.gz')) as _f:
+    _vix_chg = json.loads(_f.read().decode())
+_vc_dates = sorted(_vix_chg)
+
 d['season_vix_close'] = _season_vix
 cfg = SmartExitConfig(**{**d, **BASE})
 s = SmartExitStrategy(cfg)
@@ -117,7 +124,9 @@ REGIME_VETO_MODE = str(OV.get("regime_veto_mode", ""))  # exp327: ''|'contract'|
 REGIME_CT = float(OV.get("regime_ct", 0.75))  # yesterday range < CT*avg5 -> chop flag
 REGIME_ET = float(OV.get("regime_et", 1.25))  # yesterday range > ET*avg5 -> trend flag
 REGIME_BOOST_MULT = float(OV.get("regime_boost_mult", 0.0))  # 0=off; qty mult on regime-flag days
-REGIME_BOOST_ON = str(OV.get("regime_boost_on", "trend"))  # 'trend'|'chop'|'inside': kis flag din pe boost  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
+REGIME_BOOST_ON = str(OV.get("regime_boost_on", "trend"))  # 'trend'|'chop'|'inside': kis flag din pe boost
+VIX_SPIKE_MIN = float(OV.get("vix_spike_min", 0.0))  # exp328: enter only when prior-day VIX pct-change >= X (buy fear)
+GAP_MODE = str(OV.get("gap_mode", ""))  # exp328: 'down' | 'down30' — gap-down opens only  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
@@ -895,6 +904,10 @@ _bf_break = False
 last_trade_win = False
 _exp_streak = 0  # exp326
 _day_hi = None  # exp327 regime tracking
+_prev_day_close = None  # exp328 gap tracking
+_day_last_close = None
+_today_open = None
+_today_open_set = False
 _hi_hist = []
 _lo_hist = []
 _rng_hist = []
@@ -1049,11 +1062,17 @@ for bar in bars:
                 _regime_chop = _yst < REGIME_CT * _avg5
                 _regime_trend = _yst > REGIME_ET * _avg5
                 _regime_inside = (_hi_hist[-1] < _hi_hist[-2]) and (_lo_hist[-1] > _lo_hist[-2])
+        _prev_day_close = _day_last_close  # exp328
+        _today_open_set = False
         _day_hi = None
         _day_lo = None
     _day_lo_prev = _day_lo
     _day_lo = bar.low if _day_lo is None else min(_day_lo, bar.low)
     _day_hi = bar.high if _day_hi is None else max(_day_hi, bar.high)
+    _day_last_close = bar.close  # exp328
+    if not _today_open_set:
+        _today_open = bar.open  # exp328
+        _today_open_set = True
     window.append(bar)
     j_in_day += 1
     if H8_VOLSPIKE:
@@ -1371,6 +1390,20 @@ for bar in bars:
         if REGIME_VETO_MODE == 'trend' and _regime_trend:  # exp327: skip after big-range (expensive premium) day
             _rej(ts, "regime_trend")
             continue
+        if VIX_SPIKE_MIN:  # exp328: buy-fear gate (prior-day VIX change, causal)
+            _vi = _bisect.bisect_left(_vc_dates, dy) - 1
+            _vprev = _vix_chg[_vc_dates[_vi]] if _vi >= 0 else 0.0
+            if _vprev < VIX_SPIKE_MIN:
+                _rej(ts, "vix_spike")
+                continue
+        if GAP_MODE and _prev_day_close:  # exp328: gap-down opens only
+            _gap_pct = (_today_open / _prev_day_close - 1.0) * 100.0
+            if GAP_MODE == 'down' and _gap_pct >= 0.0:
+                _rej(ts, "gap_not_down")
+                continue
+            if GAP_MODE == 'down30' and _gap_pct > -0.3:
+                _rej(ts, "gap_not_down30")
+                continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
             continue
@@ -1804,6 +1837,9 @@ for bar in bars:
             _regime_hit = ((REGIME_BOOST_ON == 'trend' and _regime_trend) or
                            (REGIME_BOOST_ON == 'chop' and _regime_chop) or
                            (REGIME_BOOST_ON == 'inside' and _regime_inside))
+            if REGIME_BOOST_ON == 'vixspike':
+                _vi2 = _bisect.bisect_left(_vc_dates, dy) - 1
+                _regime_hit = (_vi2 >= 0 and _vix_chg[_vc_dates[_vi2]] >= 8.0)
             if REGIME_BOOST_MULT > 0.0 and _regime_hit and qty > 0:  # exp327 regime-day size push
                 qty = max(1, int(qty * REGIME_BOOST_MULT))
             if ERG_MULT != 1.0 and qty > 0:

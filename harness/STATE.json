@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 327,
- "next_exp": 328,
- "last_round_name": "exp327 COMPLETE (8 tests, 0 bakes): regime-conditional veto/size dono direction REFUTED \u2014 flat sizing + daily stop optimal; compression-day goldmine descriptive-only",
+ "last_exp": 328,
+ "next_exp": 329,
+ "last_round_name": "exp328 IG-fear round COMPLETE: 6/6 REFUTED \u2014 buy-fear = quality signal (3x per-trade) not gate; dip-buying refuted; conditioning family 12/12 closed, engine at local optimum on existing data",
  "last_round_commit": "(this commit)",
  "last_housekeeping": "exp326: daily_stop_pnl default-ON -175 in exp189_batch worker (streak-size knobs default-OFF); trade_log etime field; pytest 130/130; ledger exp326 section; gauntlet 4/4 to-the-cent",
  "official_baseline": {
@@ -608,5 +608,5 @@
   "total": 56,
   "note": "BAKE #56 daily_stop_pnl=-175 default-ON; disable daily_stop_pnl=0.0; #55 fx.tp_pct=9.0; #54 fx.midhold_cut_bars=0; #53 fx.season_veto_th=0.0"
  },
- "last_exp_summary": "exp327: 8/8 REFUTED (veto + boost dono); regime/sizing cluster CLOSED"
+ "last_exp_summary": "exp328: 6/6 REFUTED; vix-spike per-trade 3x quality but veto/boost don't pay; needs options-chain data for next unlock"
 }
