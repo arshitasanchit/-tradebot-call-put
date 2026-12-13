@@ -1,6 +1,6 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 324,
+ "last_exp": 325,
  "next_exp": 319,
  "last_round_name": "exp319 near-miss conditional mining COMPLETE: 2 candidates 10y-bar PASS (t19-post +395, t8-post +80) par dono official-window sanity FAIL \u2014 ZERO bakes",
  "last_round_commit": "(this commit)",
@@ -10,7 +10,7 @@
   "net": 6226.78,
   "win": 59.4,
   "dd": -210.36,
-  "note": "BAKE #54 se official window improve hua (pehli baar dono metrics better)"
+  "note": "tp8 official unchanged; 10y ab +27596.15"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
@@ -598,14 +598,14 @@
   "lib5": "5 PDF-less books ki PDFs books.zip se import + STR COMPLETE (tsay 635/635 full-page OCR) - library 100% PDF-backed 100% STR"
  },
  "ten_y_baseline": {
-  "net": 26851.15,
+  "net": 27596.15,
   "worst_dd": -937.19,
   "trades": 4313,
-  "with_bake54": true
+  "with_bake55": true
  },
  "bakes": {
-  "total": 54,
-  "note": "BAKE #54 midhold_cut VIX-gated default-ON; disable: fx.midhold_cut_bars=0; BAKE #53 disable: fx.season_veto_th=0.0"
+  "total": 55,
+  "note": "BAKE #55 tp_pct 8.0 default-ON; disable fx.tp_pct=9.0; #54 disable fx.midhold_cut_bars=0; #53 disable fx.season_veto_th=0.0"
  },
- "last_exp_summary": "exp324 calls deep-dive: rising-VIX call veto REFUTED (Y2-Y4 FAIL) \u2014 1-bar call losses multi-bar winners ko fund karte hain; m15_tgt exit +4,870 positive; CALLS CLUSTER CLOSED; baseline unchanged"
+ "last_exp_summary": "exp325: BAKE #55 tp 9->8 (10y +745, official unchanged, plateau pass); sizing-layer REFUTED (vix-band mult sab fail); give-back pool khali"
 }

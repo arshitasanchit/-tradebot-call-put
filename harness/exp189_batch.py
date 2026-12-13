@@ -43,7 +43,7 @@ with open(os.path.join(%(repo)r, 'harness', 'data', 'fred_vixcls.csv')) as _f:
             except ValueError: pass
 
 d = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
-         tp_pct=9.0, time_stop_bars=18, time_stop_min_gain_pct=3.5, rsi_block_hi=75.0, rsi_block_lo=25.0,
+         tp_pct=8.0, time_stop_bars=18, time_stop_min_gain_pct=3.5, rsi_block_hi=75.0, rsi_block_lo=25.0,
          block_sweep_fades=True, event_days=EV_DAYS,
          dead_zone_vap=0.15, high_vol_range_pct=0.009, round_dist_atr=0.5,
          season_veto_th=20.0, season_veto_months=(7, 10), season_veto_post_only=True,
@@ -109,6 +109,7 @@ UPGAP_BLOCK = bool(OV.get("upgap_block", True))
 UPGAP_SIZE = float(OV.get("upgap_size", 1.0))
 ANDHA_BLOCK = bool(OV.get("andha_block", False))
 ANDHA_SIZE = float(OV.get("andha_size", 1.0))
+VIXBAND_SIZE = OV.get("vix_band_size") or None  # exp325: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
 BSNEG_SIZE = float(OV.get("bsneg_size", 1.0))
@@ -1744,6 +1745,14 @@ for bar in bars:
             if ESS_PUT_MULT != 1.0 and dd.value == "put" and ESS_MAP.get(dy) is not None and ESS_MAP[dy] < ESS_TH and qty > 0:
                 qty = max(1, int(qty * ESS_PUT_MULT))
                 entries_ess += 1
+            # exp325: VIX-band size mult (prior-day VIX band -> qty multiplier; [[lo,hi,mult],...])
+            if VIXBAND_SIZE and qty > 0:
+                _vb_pv = _M15_VIX["fn"](dy) if _M15_VIX.get("fn") else None
+                if _vb_pv is not None:
+                    for _vb_lo, _vb_hi, _vb_m in VIXBAND_SIZE:
+                        if _vb_lo <= _vb_pv < _vb_hi:
+                            qty = max(1, int(qty * _vb_m))
+                            break
             if ERG_MULT != 1.0 and qty > 0:
                 _erg_p = ERG_PCTL_MAP.get(dy)
                 if _erg_p is not None and _erg_p < ERG_PCTL:

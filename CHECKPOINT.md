@@ -7214,3 +7214,10 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - Forensic: calls ka nuksaan sirf rising-VIX din ke 1-bar trades me lagta tha (-1,541 pool) — par veto test ne REFUTE kiya (net -397): unhi dinon ke multi-bar call winners +2,572 dete hain.
 - m15_tgt exit overall +4,870 positive — call "losers" iska hissa, bug nahi.
 - **CALLS CLUSTER CLOSED** (11 cumulative tests). Engine ke dono bade "loss clusters" (mid-hold, calls) ab proven lottery-structure hain — chhedna = right-tail nuksaan. Baseline +6,226.78/-210.36 / +26,851.15 UNCHANGED.
+
+
+## 2026 BAKE #55 - exp325 sizing & give-back round (tp_pct 9 -> 8)
+- **BAKE #55 laga diya**: take-profit 9% se 8%. 10y: +26,851.15 -> **+27,596.15** (+745), worstDD equal, official 101t UNCHANGED (+6226.78/-210.36). Plateau: tp 7.5/7/10 sab positive (DOC-K6). pytest 130/130.
+- **Sizing layer REFUTED**: VIX-band size mults (5 variants) sab fail (-1,786 se -11,676) — existing position_size optimal hai; dd sudharta hai par fat-tail kata jata hai (wahi lottery doctrine).
+- **Give-back pool KHALI**: peak>=6% wale trades trail already harvest karta hai (avg +6.1%/+15.6%) — tp/trail me sirf tp-curve ka edge nikla.
+- Disable: `{'fx': {'tp_pct': 9.0}}`. Total bakes: 55.

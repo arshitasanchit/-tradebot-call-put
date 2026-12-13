@@ -537,5 +537,40 @@
   "bakes_this_round": 0,
   "cause_ka_cause": "FINAL: rising-VIX call veto REFUTED. Forensic 1-bar pool (-1,541) misleading tha \u2014 rising-VIX dinon ke multi-bar call winners (+2,572: call_5-9 +617, call_10+ +1,955) unhi dinon par bante hain. Veto net -397 karta hai. Calls = mid-hold jaisi hi lottery structure: 1-bar decay losses fat-tail winners ko fund karte hain. m15_tgt exit (+4,870 overall) already positive mechanism. CALLS CLUSTER CLOSED \u2014 11 tests cumulative (t17, t18, B9, B10, W12, W13, W16, Y1-Y4).",
   "final_verdicts_complete": true
+ },
+ "exp325": {
+  "name": "exp325 SIZING & GIVE-BACK round (prompt-followed)",
+  "baseline": {
+   "official_101t": "+6226.78/-210.36",
+   "ten_y": "+26851.15/-937.19"
+  },
+  "forensics": {
+   "give_back_pool": "KHALI \u2014 peak>=6% & close<3%: sirf 2 trades (+241!). Trail system already harvest karta hai (peak 6-12 avg +6.1%, 12+ avg +15.6%)",
+   "sizing": "qty 1-133 (vts+bands active); VIX buckets: 20-25 sabse kamzor (+3.1/t), 25-30 GOLD (+31.7/t), 15-20 +6.8/t"
+  },
+  "tests": {
+   "tp_curve": "tp5 -1200 | tp6 -749 | tp7 +262 | tp7.5 +369 | tp8 +745 | tp8.5 +745 | tp9 (base 0) | tp10 +128 \u2014 plateau 7.5-10 positive, peak 8.0/8.5",
+   "sanity_101t": "tp8 official UNCHANGED +6226.78/-210.36 (official window me koi tp-exit 8-9 band me nahi)",
+   "vix_band_sizing": "Z1 half -1786 | Z3 25-30x1.5 -6393 (dd -557 better par net fail) | Z5 combo -8196 | Z6 vts20 -11676 | Z8 15-20x1.25 -8161 \u2014 SIZING LAYER REFUTED (existing position_size already optimal; dd sudharta hai par right-tail kata jata hai \u2014 wahi lottery doctrine)",
+   "give_back": "tp/trail tuning ka pool empty \u2014 Z7/Z12/Z13/Z14 ne dikha ki tp curve hi asli edge tha"
+  },
+  "bake": {
+   "n": 55,
+   "rule": "tp_pct 9.0 -> 8.0 (take-profit 9% se 8%)",
+   "disable_switch": {
+    "fx": {
+     "tp_pct": 9.0
+    }
+   },
+   "verification": {
+    "pytest": "130/130",
+    "official_101t": "UNCHANGED +6226.78/-210.36",
+    "ten_y": "+26851.15 -> +27596.15 (+745.00), worstDD -937.19 equal",
+    "plateau": "tp 7.5 (+369), 7 (+262), 10 (+128) \u2014 3 positive neighbors = DOC-K6 PASS",
+    "gauntlet": "EXACT ON=OFF official (identical), 10y OFF/ON exact match"
+   }
+  },
+  "bakes_this_round": 1,
+  "final_verdicts_complete": true
  }
 }
