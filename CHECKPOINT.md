@@ -7194,3 +7194,11 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - 10y: +26,730.29 -> **+26,851.15** (+120.86), worstDD -937.19 equal. **Official 101t bhi improve: +6207.80/-217.35 -> +6226.78/-210.36 (net +19 AND dd better — pehli baar dono windows better).** pytest 130/130.
 - Robustness (DOC-K6): vix 20/22/25/30 sab positive = plateau. Disable switch: `{'fx': {'midhold_cut_bars': 0}}`.
 - Verdicts: call_veto NO-BAKE (official -2115 sanity fail), time-stop deep-loss bridge NO-BAKE, t19-post addressed by BAKE #53. Gauntlet ne duplicate-dataclass-field bug pakda (fresh 10y mismatch -332), fixed + re-verified.
+
+
+## 2026 exp322 - WORLD-MINING round (0 bakes, 17 NO-BAKE, bahut badi doctrine)
+- Duniya bhar ke sources (SSRN, CBOE, Reddit, Fed official calendar, Wikipedia) se 17 external rules nikalke test kiye — **sab NO-BAKE**. Evidence links ledger me.
+- Sabse badi seekh: **world-consensus rules is engine par ulte hain** — FOMC veto -5,241, witching-week veto -6,777, VIX-MA gate -20k/-24k. Engine ka edge恰 un "danger" dinon me hai jo duniya avoid karti hai (event_day_mult=1.5 already baked).
+- BAKE #54 local optimum confirm — midhold har direction (bars 5/6, th -0.5, vix 15/17/25) worse.
+- Naye default-OFF features (entry_vix_ma_len, call_veto_vix_hi, block_call_before) EXACT-safe verified.
+- Saturation finding ab TEEESRI baar (exp317/318 ke baad): keyword/world mining se edge nahi; sirf engine-specific loss mechanics se (bakes 53/54 ka raasta).

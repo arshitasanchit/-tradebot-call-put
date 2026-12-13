@@ -376,5 +376,118 @@
    "C2 call-flat": "FINAL NO-BAKE \u2014 call_veto sanity FAIL (-2115 official), thin 10y edge"
   },
   "final_verdicts_complete": true
+ },
+ "exp322": {
+  "name": "exp322 WORLD-MINING (duniya ke sources -> engine losses; prompt-followed)",
+  "baseline": {
+   "official_101t": "+6226.78/-210.36",
+   "ten_y": "+26851.15/-937.19 (4313t, bakes 53+54 ON)"
+  },
+  "clusters": [
+   {
+    "id": "M1",
+    "name": "mid-hold residual churn (2-9 bar)",
+    "pool": -11955,
+    "tests": [
+     "W9 vix15",
+     "W10 vix17",
+     "W11 bar6/th-1/vix25",
+     "W14 bar5/vix20",
+     "W15 th-0.5/vix20"
+    ],
+    "coverage": 5
+   },
+   {
+    "id": "M2",
+    "name": "call 1-bar losses (2298t)",
+    "pool": -1574,
+    "tests": [
+     "W12 call veto 20-25",
+     "W13 call veto 15-20",
+     "W16 block_call_before 10:30",
+     "prior: t17/t18/B9/B10"
+    ],
+    "coverage": 7
+   },
+   {
+    "id": "M3",
+    "name": "Oct/Feb ge20 months",
+    "pool": -1272,
+    "tests": [
+     "W2 opex",
+     "W3 post-opex",
+     "W4 witching week"
+    ],
+    "coverage": 3
+   },
+   {
+    "id": "M4",
+    "name": "monster single-days (top-10 -3433)",
+    "pool": -3433,
+    "tests": [
+     "W1 FOMC veto",
+     "W5 NFP veto",
+     "W6 macro-all"
+    ],
+    "coverage": 3
+   },
+   {
+    "id": "M5",
+    "name": "moderate-VIX 20-25 underperformance",
+    "pool": "weak +1838 vs 15-20 +10498",
+    "tests": [
+     "W7 vixma10",
+     "W8 vixma5",
+     "W17 vixma20",
+     "W12",
+     "W13"
+    ],
+    "coverage": 5
+   }
+  ],
+  "evidence_links": {
+   "FOMC_dates": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm + fomchistorical2016..2020.htm (official)",
+   "OPEX_witching": "https://en.wikipedia.org/wiki/Triple_witching_hour + https://chartinglens.com/blog/options-expiration-week-stock-returns",
+   "intraday_momentum": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2440866 (Gao/Han/Li/Zhou JFE) + https://dev.to/firmtape/intraday-momentum-is-dead-in-the-0dte-era-we-measured-it-on-1085-spx-sessions-43g0",
+   "vol_risk_premium_calls": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4167308 (Duarte/Jones/Wang \u2014 delta-hedged ATM calls -23bp)",
+   "vix_term_structure": "https://www.vortexcapitalgroup.com/insights/vix-term-structure-as-a-breakout-vs-fade-filter-the-data-at-09-45 + https://www.thetrading.tools/manuals/vix-term-structure",
+   "0dte_flow": "https://www.cboe.com/insights/posts/volatility-insights-evaluating-the-market-impact-of-spx-0-dte-options/ + https://cdn.cboe.com/resources/education/research_publications/gammasqueezes.pdf",
+   "october_vol": "https://us.plus500.com/en/newsandmarketinsights/october-stock-market-volatility",
+   "reddit": "r/options 0DTE threads (open-to-midday holding loses; 15-30min holds) + r/thetagang VIX 18-21 pocket",
+   "fomc_iv": "https://theintrinsicinvestor.com/research/fomc-iv-study/"
+  },
+  "tests": {
+   "calendar_vetoes": {
+    "W1_fomc": "FAIL -5240.93 (FOMC din engine ke SABSE profitable din \u2014 veto nuksaan)",
+    "W2_opexday": "FAIL -1268.38 (dd -761.84 better par net fail)",
+    "W3_postopex": "FAIL -101.87",
+    "W4_witchweek": "FAIL -6777.24 (witching week = engine ka goldmine)",
+    "W5_nfp": "FAIL -660.63 (dd -628.01 better par net fail)",
+    "W6_macroall": "FAIL -7165.76"
+   },
+   "vix_ma_entry_gate": {
+    "W7_vixma10": "FAIL -20283.28",
+    "W8_vixma5": "FAIL -24162.15",
+    "W17_vixma20": "FAIL -16495.07",
+    "cause": "rising-VIX din = engine ka bread-and-butter (puts); duniya ka backwardation-filter yahan ULTA kaam karta hai"
+   },
+   "midhold_extensions": {
+    "W9_vix15": "FAIL -452.90",
+    "W10_vix17": "FAIL (0.00 \u2014 never fires, VIX 15-17 me midhold losers nahi)",
+    "W11_mh6_th1_v25": "FAIL -120.86",
+    "W14_mh5_th1_v20": "FAIL -29.72",
+    "W15_mh4_th05_v20": "FAIL -707.68",
+    "cause": "BAKE #54 config (bar4, th-1, vix20) local optimum hai \u2014 har direction me worse"
+   },
+   "call_rules": {
+    "W12_call_20_25": "FAIL (0.00 \u2014 range me koi call loss nahi bacha)",
+    "W13_call_15_20": "FAIL -224.34",
+    "W16_call_pre1030": "FAIL (0.00 \u2014 engine already 10:30 se pehle calls block karta hai via pocket/other filters)"
+   }
+  },
+  "bake": null,
+  "bakes_this_round": 0,
+  "summary": "17/17 external-source rules NO-BAKE. Duniya ke standard seekhs (FOMC/OPEX se bacho, rising-VIX me entry na karo, calls kabhi mat kharido, mid-hold lamba karo) is engine par SAB INVERTED ya pehle-se-covered hain. Engine ka edge\u6070 in dinon me hai jo duniya avoid karti hai \u2014 event_day_mult=1.5 (BAKE #50) already macro days ko size deta hai. Naye features (entry_vix_ma_len, call_veto_vix_hi, block_call_before) default-OFF, EXACT-safe verify ho gaye (W10/W12/W16 exactly baseline). DOCTRINE: world-consensus rules zero edge dete hain kyunki consensus already priced; edge sirf engine-specific loss mechanics me hai (jo bakes 53/54 se aaya).",
+  "final_verdicts_complete": true
  }
 }

@@ -38,6 +38,9 @@ class SmartExitConfig(ConfluenceConfig):
     season_veto_post_only: bool = False  # exp320: era gate 2022-01-01 se
     season_vix_close: dict = None  # exp320: {date: vix_close} map (worker inject karta hai)
     call_veto_vix_th: float = 0.0  # exp321: call entry veto jab prior-day VIX close > th (0=off)
+    call_veto_vix_hi: float = 0.0  # exp322: call veto sirf range me (th < pv < hi); 0 = koi upper bound nahi
+    entry_vix_ma_len: int = 0  # exp322: naya entry veto jab pv > apne last-N FRED closes ka mean (0=off)
+    block_call_before: float = 0.0  # exp322: calls us time se pehle block (hours, 0=off)
     pocket_block: bool = True
     pocket_l3_block: bool = True
     pocket_breadth_block: bool = True
@@ -244,11 +247,33 @@ class SmartExitStrategy(ConfluenceStrategy):
         if direction is None:
             return None
         # exp321: high-VIX call veto (prior-day VIX close > th -> calls blocked)
+        # exp322: hi bound add — veto sirf th < pv < hi range me (0 = no upper bound)
         if self.config.call_veto_vix_th and direction.value == "call" and bars:
             _cv_ts = bars[-1].timestamp
             _cv_d = _cv_ts.date() if hasattr(_cv_ts, "date") else _cv_ts
             _cv_pv = self._prev_vix_close(_cv_d)
             if _cv_pv is not None and _cv_pv > self.config.call_veto_vix_th:
+                if not (self.config.call_veto_vix_hi and _cv_pv >= self.config.call_veto_vix_hi):
+                    return None
+        # exp322: rising-VIX entry gate (pv > last-N FRED closes ka mean -> naya entry blocked)
+        if self.config.entry_vix_ma_len and bars and self.config.season_vix_close:
+            _vm_ts = bars[-1].timestamp
+            _vm_d = _vm_ts.date() if hasattr(_vm_ts, "date") else _vm_ts
+            if self._sv_dates is None:
+                self._sv_dates = sorted(self.config.season_vix_close)
+            _vm_i = bisect.bisect_left(self._sv_dates, _vm_d.isoformat())
+            if _vm_i > 0:
+                _vm_pv = self.config.season_vix_close[self._sv_dates[_vm_i - 1]]
+                _vm_lo = max(0, _vm_i - int(self.config.entry_vix_ma_len))
+                if _vm_i - _vm_lo >= int(self.config.entry_vix_ma_len):
+                    _vm_ma = sum(self.config.season_vix_close[self._sv_dates[j]] for j in range(_vm_lo, _vm_i)) / int(self.config.entry_vix_ma_len)
+                    if _vm_pv > _vm_ma:
+                        return None
+        # exp322: early-session call block (theta/IV crush seekh — calls open ke pehle hisse me)
+        if self.config.block_call_before and direction.value == "call" and bars:
+            _bc_ts = bars[-1].timestamp
+            _bc_h = _bc_ts.hour + _bc_ts.minute / 60.0 if hasattr(_bc_ts, "hour") else 0.0
+            if _bc_h < self.config.block_call_before:
                 return None
         if self.config.pocket_block and len(bars) >= 5:
             closed = bars[:-1]
