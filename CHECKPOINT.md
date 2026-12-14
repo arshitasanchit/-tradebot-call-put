@@ -7291,3 +7291,11 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - VERDICT: backtest = relative ranking tool (rules ka order sahi), ABSOLUTE levels real fills me nahi aaenge. PUT close-holds live me sabse khatarnak.
 - NAYA REALISM BUG: sim 0DTE positions OVERNIGHT carry karta hai (real me EOD settle) — exp337 candidate.
 - Official EXACT +6226.78/-210.36 PASS, official-window shadow -2,652, pytest 130/130, knobs default-OFF.
+
+## exp337 - 0DTE EOD-SETTLEMENT / PHANTOM CARRY (0 bakes, realism round)
+- SABSE BADA REALISM SACH: 104/4,297 trades (2.4pct) OVERNIGHT carry karte hain — unka pnl +9,800.86 = **35pct of poore +27,798.94 headline ka**. 0DTE contract agle din exist nahi karta — winners real me day-1 close pe intrinsic pe settle hote, sim me agle din phantom premium drift le rahe the.
+- eod_settle=synth knob (default-OFF): last-bar force-close. 10y +24,828.06/-735.66 (delta -2,971, DD -184 improve), official +5,158.51 (-1,068). NO-BAKE — realism calibration.
+- BAKE #57 settle lens me survive (+161.64). Lens-stacking warning: theta x settle = -124.8k — ATM-proxy overstate (intrinsic-settlement ignore; deep-ITM winner ka intrinsic theta se nahi kat-ta).
+- 3-lens consistency: synthetic / theta / settle — sab promoted bakes (52/54/56/57) ranking me tike. LEVELS: sach synthetic (+27.8k) aur theta-lens (-31.7k) ke beech; exact ke liye per-strike real marks chahiye.
+- Official EXACT (knob off) +6226.78/-210.36 PASS, pytest 130/130.
+- NEXT: exp338 per-strike settlement (strike track karke intrinsic settle) — phantom + intrinsic dono exact.

@@ -155,6 +155,7 @@ TH_MAX = float(OV.get("th_max", 0.0))  # exp333: theta regime <= X
 CUT1530_BARS = int(OV.get("cut1530_bars", 0))  # exp334: 0=off; exit ALL open positions jab din ke remaining bars <= X (6 = 15:30 ET eq; real ATM 0DTE theta-bleed sach: 15:30->close median -8..-49 pct)
 CUT1530_VIX = float(OV.get("cut1530_vix", 0.0))  # exp334: 0=off; cut1530 sirf jab prior-day FRED VIX close > X (BAKE #54 pattern)
 LATE_BLOCK_BARS = int(OV.get("late_block_bars", 0))  # exp334: 0=off; no NEW entries jab remaining bars <= X (late premium has least recovery time)
+EOD_SETTLE = str(OV.get("eod_settle", ""))  # exp337: ''=off; 'synth' = din ke LAST bar pe open 0DTE position force-settle (real 0DTE expiry pe marta hai; sim me overnight carry +9.8k phantom tha = 35pct of profit)
 REAL_R2_MARK = bool(OV.get("real_r2_mark", False))  # exp335: final-bar exits ko REAL ATM 0DTE r2 se mark karo (covered dino pe; synthetic close-run inflation naapne ke liye)
 _r2map = {}
 with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_optmin_r2.json.gz')) as _f2:
@@ -1387,6 +1388,10 @@ for bar in bars:
                 _cok = _pv10 is not None and _pv10 > CUT1530_VIX
             if _cok and _nbt > 0 and (j_in_day >= _nbt - CUT1530_BARS):
                 reason = "cut1530"
+        if not reason and EOD_SETTLE == "synth":  # exp337: 0DTE EOD settlement — din ke last bar pe force-close (overnight carry = phantom)
+            _nbt6 = day_stats.get(dy, {}).get("nbars", 0)
+            if _nbt6 > 0 and j_in_day >= _nbt6:
+                reason = "eod_settle"
         if not reason:
             reason = s.should_exit(pos, window, q.premium)
         if not reason and K9_TP1 > 0.0 and pos.qty > 1:  # exp316 K9 multi-target scaling-out

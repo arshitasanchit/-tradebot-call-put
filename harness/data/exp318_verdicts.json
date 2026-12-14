@@ -1444,5 +1444,62 @@
     4297
    ]
   }
+ },
+ "exp337": {
+  "status": "COMPLETE",
+  "name": "0DTE EOD-SETTLEMENT — overnight phantom-carry quantified + settle rule tested",
+  "measurement": {
+   "overnight_carry_10y": "104/4,297 trades (2.4pct) din-cross karte hain — pnl +9,800.86 = 35pct of poore +27,798.94 headline ka! 0DTE contract agle din exist nahi karta — ye next-day premium drift PHANTOM hai (winner rides jo real me day-1 close pe settle hote)",
+   "method": "120 chunks log_trades run, etime-date != ts-date count"
+  },
+  "tests": [
+   {
+    "id": "settle",
+    "rule": "eod_settle=synth (last-bar force-close, synthetic fill)",
+    "net": 24828.06,
+    "delta": -2970.69,
+    "worstDD": -735.66,
+    "trades": 4304,
+    "official": "+5,158.51 (-1,068 vs +6,226.78)",
+    "verdict": "NO-BAKE (realism calibration, profit rule nahi; DD -184 improve — end-of-day zone hi dd ka ghar)"
+   },
+   {
+    "id": "settle_no57",
+    "rule": "settle + wall_putroom=0",
+    "net": 24666.42,
+    "bake57_delta": "+161.64 (survives settle lens, synthetic +176.55 ke paas)"
+   },
+   {
+    "id": "settle_ta",
+    "rule": "settle + theta_aware shadow",
+    "synth": 24828.06,
+    "shadow": -149649.23,
+    "lens": -124821.17,
+    "note": "settled winners ab worst-theta point pe mark hote — ATM-proxy yahan sabse zyada overstate karta hai (deep-ITM winner close pe INTRINSIC pe settle hota, theta intrinsic pe nahi lagta). Extreme lower bound, absolute nahi"
+   }
+  ],
+  "summary": "SACH: 35pct of headline profit phantom overnight carry tha (0DTE after expiry). eod_settle=synth use karke 10y +24,828/-736 (dd improve), official +5,158 — realism fix, NO-BAKE (profit rule nahi). BAKE #57 settle lens me survive (+161.64). Lens-stacking warning: theta x settle dono on = -124.8k — ye ATM-proxy ki hadh se pare overstate karta hai (intrinsic-settlement ignore); real truth ke liye per-strike real marks chahiye. RANKING ab 3 lenses (synthetic/theta/settle) me consistent. Knob eod_settle default-OFF. Official EXACT (knob off) +6226.78/-210.36 PASS, pytest 130/130.",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "official_with_settle": [
+    5158.51,
+    -218.65
+   ],
+   "match": "EXACT PASS (knob off)",
+   "pytest": "130/130",
+   "synthetic_10y": [
+    27798.75,
+    -919.99,
+    4297
+   ],
+   "settled_10y": [
+    24828.06,
+    -735.66,
+    4304
+   ]
+  }
  }
 }
