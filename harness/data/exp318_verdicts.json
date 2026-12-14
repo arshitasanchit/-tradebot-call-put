@@ -991,5 +991,109 @@
    "match": "EXACT to-the-cent PASS",
    "pytest": "130/130"
   }
+ },
+ "exp332": {
+  "exp": "exp332 options-chain round 2 \u2014 OI walls (strike-level, prev-day EOD causal) + 0DTE implied move",
+  "bar": "10y net improve AND worst-chunk-dd not worse = BAKE; official 101t EXACT +6226.78/-210.36 sanity",
+  "tests": [
+   {
+    "id": "cwroom05",
+    "rule": "block CALL when call-OI wall within 0.5 pct (prev-day)",
+    "result_10y": {
+     "net": 27639.94,
+     "delta": 17.74,
+     "worstDD": -919.99,
+     "trades": 4007
+    },
+    "verdict": "NO-BAKE (noise-level, no plateau: 1.0 pe -589.76)"
+   },
+   {
+    "id": "cwroom10",
+    "rule": "call wall 1.0 pct",
+    "result_10y": {
+     "net": 27032.44,
+     "delta": -589.76,
+     "worstDD": -919.99,
+     "trades": 3734
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "pwroom05",
+    "rule": "block PUT when put-OI wall within 0.5 pct (prev-day)",
+    "result_10y": {
+     "net": 27798.75,
+     "delta": 176.55,
+     "worstDD": -919.99,
+     "trades": 4297
+    },
+    "verdict": "BAKE #57"
+   },
+   {
+    "id": "pin03",
+    "rule": "block all when either wall within 0.3 pct",
+    "result_10y": {
+     "net": 26655.82,
+     "delta": -966.38,
+     "worstDD": -919.99,
+     "trades": 4081
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "pin05",
+    "rule": "pin 0.5 pct",
+    "result_10y": {
+     "net": 26120.05,
+     "delta": -1502.15,
+     "worstDD": -919.99,
+     "trades": 3944
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "em0min05",
+    "rule": "enter only 0DTE straddle implied move >= 0.5 pct",
+    "result_10y": {
+     "net": 27622.2,
+     "delta": 0.0,
+     "trades": 4299
+    },
+    "verdict": "INERT \u2014 EOD 0DTE straddle residual-zero by construct; feature dropped (bug note: day-gate condition me EM0_MIN missing tha)"
+   }
+  ],
+  "plateau_B57": {
+   "0.25": "+0.00 (gate never fires)",
+   "0.5": "+176.55 (2 trades, net -176.55 removed)",
+   "0.75": "+176.55 IDENTICAL to-the-cent (same 2 trades)",
+   "1.0": "+76.69 (5 trades; 3 extra were profitable)",
+   "verdict": "flat plateau 0.5-0.75, robust non-threshold-fit; both trades pre-2022"
+  },
+  "bake57": {
+   "rule": "wall_putroom=0.75 default-ON: PUT entry block jab prev-day put-OI wall (spot ke 10 pct andar ka max-put-OI strike) prev close se 0.75 pct se kam door ho",
+   "logic": "put wall bilkul paas = dealers puts defend kar rahe = downside room nahi = put entries ka expected value kharab",
+   "result_10y": {
+    "net": 27798.75,
+    "delta": 176.55,
+    "worstDD": -919.99,
+    "trades": 4297
+   },
+   "official_101t": "EXACT +6226.78/-210.36 UNCHANGED (rule 101t window me fire nahi hota)",
+   "disable": "{'wall_putroom': 0.0}"
+  },
+  "summary": "PEHLA BAKE options-chain data se (#57, +176.55) \u2014 6 bakes me pehli baar strike-level OI structure se. cwroom/pin refuted; em0 inert (construct galat). NOTE: bade picture me ye chhota bake hai \u2014 2 trades/10y. Volume=profit sach ab bhi standing.",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "match": "EXACT to-the-cent PASS (B57 ON + disable dono)",
+   "pytest": "130/130",
+   "default_10y": [
+    27798.75,
+    -919.99,
+    4297
+   ]
+  }
  }
 }

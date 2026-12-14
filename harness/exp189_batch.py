@@ -142,6 +142,10 @@ IVP_MIN = float(OV.get("ivp_min", 0.0))  # exp331: enter only when prev-day 30-D
 IVP_MAX = float(OV.get("ivp_max", 0.0))  # exp331: enter only when prev-day IV percentile <= X
 GEX_SIGN = str(OV.get("gex_sign", ""))  # exp331: 'pos'|'neg' — prev-day GEX regime gate (dealer long/short gamma)
 D0S_MIN = float(OV.get("d0s_min", 0.0))  # exp331: min prev-day 0DTE volume share
+WALL_CALLROOM = float(OV.get("wall_callroom", 0.0))  # exp332: block CALL when prev-day call-OI wall closer than X pct
+WALL_PUTROOM = float(OV.get("wall_putroom", 0.75))  # exp332 BAKE #57 default-ON (0.75): block PUT when prev-day put-OI wall closer than X pct — 10y +176.55, dd equal, official EXACT unchanged, plateau 0.5-0.75 identical
+WALL_PIN = float(OV.get("wall_pin", 0.0))  # exp332: block all entries when either wall within X pct of prev close (pin risk)
+EM0_MIN = float(OV.get("em0_min", 0.0))  # exp332: enter only when prev-day 0DTE ATM straddle (implied move pct) >= X
 DAILY_STOP_SPIKE = float(OV.get("daily_stop_spike", 0.0))  # exp328: 0=off; else daily-stop threshold on VIX-spike days (dd halved there)  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
@@ -1462,6 +1466,9 @@ for bar in bars:
             if D0S_MIN and (_of.get('d0s') is None or _of['d0s'] < D0S_MIN):
                 _rej(ts, "d0s_min")
                 continue
+            if EM0_MIN and (_of.get('em0') is None or _of['em0'] < EM0_MIN):
+                _rej(ts, "em0_min")
+                continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
             continue
@@ -1754,6 +1761,25 @@ for bar in bars:
                     _og_ok = (bar.close > _og_hi) if dd.value == "call" else (bar.close < _og_lo)
                     if not _og_ok:
                         _rej(ts, "orb_break")
+                        entries_on_orb += 1
+                        continue
+            if WALL_CALLROOM or WALL_PUTROOM or WALL_PIN:  # exp332 OI-wall gates (prev-day EOD, causal)
+                _ow = _bisect.bisect_left(_of_dates, dy) - 1
+                _owf = _optf[_of_dates[_ow]] if _ow >= 0 else None
+                if _owf is not None:
+                    if WALL_PIN:
+                        _pinhit = ((_owf.get('cw_d') is not None and _owf['cw_d'] <= WALL_PIN) or
+                                   (_owf.get('pw_d') is not None and _owf['pw_d'] <= WALL_PIN))
+                        if _pinhit:
+                            _rej(ts, "wall_pin")
+                            entries_on_orb += 1
+                            continue
+                    if WALL_CALLROOM and dd.value == "call" and _owf.get('cw_d') is not None and _owf['cw_d'] < WALL_CALLROOM:
+                        _rej(ts, "wall_callroom")
+                        entries_on_orb += 1
+                        continue
+                    if WALL_PUTROOM and dd.value == "put" and _owf.get('pw_d') is not None and _owf['pw_d'] < WALL_PUTROOM:
+                        _rej(ts, "wall_putroom")
                         entries_on_orb += 1
                         continue
             _bs_ge2 = False

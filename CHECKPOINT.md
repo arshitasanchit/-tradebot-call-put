@@ -7255,3 +7255,10 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - 6/6 REFUTED: ivp>=50/-12,989; ivp>=70 -17,214; ivp<=50 -14,773 (dd -473); GEX<0 -10,708 (dd -611); GEX>0 -18,236; 0DTE-share>=30 -8,034 (dd -451, per-trade 7.61 vs 6.43 best).
 - Universal sach pakka hua: profit VOLUME me hai, quality-gate nahi — ab options-chain regressors pe bhi. Short-gamma move-day theory bhi refuted.
 - Options-data directions bache: strike-level OI walls, premium-level exits. Official EXACT +6226.78/-210.36 PASS, pytest 130/130.
+
+## BAKE #57 (exp332) - wall_putroom=0.75 default-ON (pehla OPTIONS-CHAIN bake)
+- Put-OI wall (prev-day, spot ke 10 pct andar max-put-OI strike) prev close se <0.75 pct door = PUT entries band.
+- 10y: +27,622.20 -> +27,798.75 (+176.55), worstDD UNCHANGED -919.99 (4297t, sirf 2 trades hate, dono pre-2022 losses).
+- Plateau 0.5/0.75 to-the-cent IDENTICAL (+176.55); 1.0 pe +76.69. Official 101t EXACT +6226.78/-210.36 UNCHANGED (rule window me fire nahi hota). pytest 130/130.
+- Refuted: call-wall room (noise/pinch), pin-gate (-966/-1502), em0 (EOD 0DTE straddle construct galat).
+- Disable: {'wall_putroom': 0.0}. Total bakes: 57.
