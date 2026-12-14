@@ -7283,3 +7283,11 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - Combos: r2+cut6 +8,778; r2+cut6+VIX25 +5,356 (insurance bhi real physics me duba).
 - Official EXACT +6226.78/-210.36 PASS (r2 data official window ko touch nahi karta), pytest 130/130.
 - NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated decay) -> bake-book us lens se re-rank.
+
+## exp336 - THETA-AWARE SHADOW BOOK (measurement round, 0 bakes)
+- NAYA METHOD (important): shadow-book — decisions synthetic pe, theta-marked pnl alag (out.shadow_net + trade_log shpnl). Fill-modify karne se path chaosh hota hai (exp335 flaw — uske numbers correction note me).
+- Curve: spy_theta_close_curve.json — real ATM 0DTE / no-theta-synth ratio, minutes-before-session-end (DST-proof), 371-din data. C close pe 0.72-0.85, P 0.50-0.65 (PUT decay DOUBLE).
+- THETA LENS RESULT: synth +27,798.75 -> theta-lens -31,673 (sab in-window exits marked); final-bar-only +5,644. RANKING VALID — bakes survive: #57 +176.55 exact, #52 +112, #54 +1,220 (10x better), #56 flip +291.
+- VERDICT: backtest = relative ranking tool (rules ka order sahi), ABSOLUTE levels real fills me nahi aaenge. PUT close-holds live me sabse khatarnak.
+- NAYA REALISM BUG: sim 0DTE positions OVERNIGHT carry karta hai (real me EOD settle) — exp337 candidate.
+- Official EXACT +6226.78/-210.36 PASS, official-window shadow -2,652, pytest 130/130, knobs default-OFF.

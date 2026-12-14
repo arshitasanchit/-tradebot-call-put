@@ -1359,6 +1359,90 @@
     -4958.97,
     4297
    ]
+  },
+  "correction": "EXP336 CORRECTION: exp335 ke numbers fill-modifying the — exit fill badalne se strategy path hi badal gaya (equity->sizing->cooldown chaotic re-path). +5,650.92 ek doosri TRAJECTORY thi, theta ka clean naap NAHI. Clean shadow-book naap exp336 me hai (same trade population, koi path divergence nahi)."
+ },
+ "exp336": {
+  "status": "COMPLETE",
+  "name": "THETA-AWARE SHADOW BOOK — calibrated close-run decay curve + bake-book re-rank under real-fill lens",
+  "method": {
+   "curve": "harness/data/spy_theta_close_curve.json — real ATM 0DTE premium / no-theta synthetic (lev=8) ratio, keyed by MINUTES-BEFORE-SESSION-END (DST-proof), 371-din LiveOption minute data se, median of 240-245 day-curves, theta=1 anchored 36-39 min before end",
+   "curve_values": "C: 1.00 -> 0.72-0.85 close tak; P: 1.00 -> 0.50-0.65 close tak (PUT decay double!)",
+   "shadow_book": "decisions/sizing synthetic book pe (koi path divergence nahi); har in-window exit ka shadow fill = fill x theta_exit/theta_entry; out.shadow_net = shadow - synth (same trade population)",
+   "bugs_fixed_en_route": [
+    "UTC-minute keying DST cross-block contamination (EST din 19:55 UTC = 14:55 ET ko EDT-block theta mil raha tha) -> minutes-before-end keying",
+    "fill-modify re-path chaosh (exp335 flaw) -> shadow approach",
+    "overnight 0DTE carry sim me zinda mila (entry day-1 15:50 ET, exit day-2!) — cross-day trades theta-mark se exclude (khud ek realism bug, NEXT-round candidate)"
+   ]
+  },
+  "tests_theta_lens": [
+   {
+    "id": "ta",
+    "config": "theta_aware ON (sab default)",
+    "synth": 27798.75,
+    "shadow": -59471.89,
+    "theta_lens": -31673.14
+   },
+   {
+    "id": "no57",
+    "config": "theta + wall_putroom=0",
+    "synth": 27622.2,
+    "shadow": -59471.89,
+    "theta_lens": -31849.69,
+    "bake57_delta": "+176.55 (synthetic lens jaisa EXACT — BAKE #57 survives)"
+   },
+   {
+    "id": "no54",
+    "config": "theta + midhold off",
+    "synth": 27677.89,
+    "shadow": -60570.69,
+    "theta_lens": -32892.8,
+    "bake54_delta": "+1,219.66 (synthetic +120.86 se 10x — theta lens me BAKE #54 AUR keemti)"
+   },
+   {
+    "id": "no52",
+    "config": "theta + high_vol off",
+    "synth": 27686.46,
+    "shadow": -59471.74,
+    "theta_lens": -31785.28,
+    "bake52_delta": "+112.14 (survives)"
+   },
+   {
+    "id": "no56",
+    "config": "theta + daily_stop off",
+    "synth": 27800.15,
+    "shadow": -59764.79,
+    "theta_lens": -31964.64,
+    "bake56_delta": "+291.50 (synthetic -1.40 se flip — theta lens me daily-stop positive)"
+   },
+   {
+    "id": "r2s",
+    "config": "real_r2_mark shadow (exp335 clean re-run)",
+    "synth": 27798.75,
+    "shadow": -22154.82,
+    "theta_lens": 5643.93,
+    "note": "final-bar-only marks: +5,644 = narrower gap"
+   }
+  ],
+  "summary": "VERDICT: (1) Backtest ka RANKING valid hai — sabhi promoted bakes (52/54/56/57) theta lens me survive, kuch aur strong (#54 10x, #56 flip-positive). (2) LEVEL inflated: synthetic +27.8k vs theta-lens -31.7k (sab in-window exits marked) ya +5.6k (sirf final-bar marks) — sach in dono ke beech, kyunki morning theta unmeasured (assumed 1.0) aur ATM-proxy caveat (deep-ITM kam tut-ta). (3) PUT decay double (close pe 0.50 vs CALL 0.72) — put-side close-holds live me sabse kharab. (4) NAYA REALISM BUG: sim 0DTE positions OVERNIGHT carry karta hai (real me expiry pe settle hoti) — exp337 candidate: EOD settlement semantics. Official EXACT +6226.78/-210.36 PASS (official-window shadow -2,652 akela), pytest 130/130, theta_aware/real_r2_mark default-OFF.",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "official_shadow_net": -2652.14,
+   "match": "EXACT PASS",
+   "pytest": "130/130",
+   "synthetic_10y": [
+    27798.75,
+    -919.99,
+    4297
+   ],
+   "theta_lens_10y": [
+    -31673.14,
+    null,
+    4297
+   ]
   }
  }
 }

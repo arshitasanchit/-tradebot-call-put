@@ -159,6 +159,21 @@ REAL_R2_MARK = bool(OV.get("real_r2_mark", False))  # exp335: final-bar exits ko
 _r2map = {}
 with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_optmin_r2.json.gz')) as _f2:
     _r2map = json.loads(_f2.read().decode())
+THETA_AWARE = bool(OV.get("theta_aware", False))  # exp336: exit fills ko real close-run theta curve se multiply (theta_exit/theta_entry; 40-min window se bahar theta=1). Curve keyed by MINUTES-BEFORE-SESSION-END (DST-proof)
+_thcurve = {}
+with open(os.path.join(%(repo)r, 'harness', 'data', 'spy_theta_close_curve.json')) as _f3:
+    _thcurve = json.loads(_f3.read())
+def _theta_at(side, mb):
+    _cv = _thcurve.get(side) or {}
+    if not _cv:
+        return 1.0
+    _ks = sorted(int(k) for k in _cv)
+    if mb > _ks[-1]:
+        return 1.0
+    if str(mb) in _cv:
+        return _cv[str(mb)]
+    _cand = [k for k in _ks if k >= mb]
+    return _cv[str(_cand[0])] if _cand else _cv[str(_ks[-1])]
 _sv10_dates = sorted(_season_vix)
 def _prior_vix(dy):
     _i10 = _bisect.bisect_left(_sv10_dates, dy) - 1
@@ -1055,6 +1070,7 @@ lock_until = -1
 _day_lo = None
 _day_lo_prev = None
 _pos_contract = None
+_sh_net = 0.0
 _pos_p1530 = None
 _pos_pre_lo = None
 _pos_minlo = None
@@ -1327,6 +1343,7 @@ for bar in bars:
             _pos_minlo = bar.low
             _pos_open_i = bar_i
             _pos_p1530 = None
+            _pos_mleft_e = (day_stats.get(dy, {}).get("nbars", 0) - j_in_day) * 5 if THETA_AWARE else None
         else:
             _pos_minlo = bar.low if _pos_minlo is None else min(_pos_minlo, bar.low)
         if REAL_R2_MARK and _pos_p1530 is None:  # exp335: 15:30-zone me pehla synthetic premium = real-1530 anchor
@@ -1401,15 +1418,31 @@ for bar in bars:
                 reason = "rsilo_tp"
         if reason:
             res = broker.sell_option(pos.contract, pos.qty)
-            if res.filled and REAL_R2_MARK and dy in _r2map and open_side in ("call", "put") \
-                    and _pos_p1530 is not None:
-                _nbt4 = day_stats.get(dy, {}).get("nbars", 0)
-                if _nbt4 > 0 and j_in_day >= _nbt4:  # exp335: final-bar exit -> REAL mark = synth-1530 x (1+r2_real)
-                    _r2v = _r2map[dy].get("C" if open_side == "call" else "P")
-                    if _r2v is not None:
-                        res.premium = max(0.01, _pos_p1530 * (1.0 + _r2v))
+            _sh_trade_pnl = None
             if res.filled:
                 pnl = (res.premium - pos.entry_premium) * 100 * res.qty
+                _sh_fill = None
+                if THETA_AWARE and open_side in ("call", "put") and _pos_mleft_e is not None \
+                        and naive(pos.entry_time).date() == ts.date():  # 0DTE: cross-day carries ko theta-mark nahi (alag ginenge)
+                    _ths = "C" if open_side == "call" else "P"
+                    _nbt5 = day_stats.get(dy, {}).get("nbars", 0)
+                    _mleft_x = (_nbt5 - j_in_day) * 5 if _nbt5 > 0 else None
+                    if _mleft_x is not None:
+                        _thx = _theta_at(_ths, _mleft_x)
+                        _the = _theta_at(_ths, _pos_mleft_e)
+                        if _thx > 0 and _the > 0:
+                            _sh_fill = max(0.01, res.premium * (_thx / _the))
+                if REAL_R2_MARK and dy in _r2map and open_side in ("call", "put") \
+                        and _pos_p1530 is not None:
+                    _nbt4 = day_stats.get(dy, {}).get("nbars", 0)
+                    if _nbt4 > 0 and j_in_day >= _nbt4:  # exp335: final-bar exit -> REAL shadow mark = synth-1530 x (1+r2_real)
+                        _r2v = _r2map[dy].get("C" if open_side == "call" else "P")
+                        if _r2v is not None:
+                            _sh_fill = max(0.01, _pos_p1530 * (1.0 + _r2v))
+                if _sh_fill is not None:  # exp336: SHADOW book — decisions synthetic pe, theta-marked pnl alag (koi path-divergence nahi)
+                    _sh_pnl = (_sh_fill - pos.entry_premium) * 100 * res.qty
+                    _sh_net += (_sh_pnl - pnl)
+                    _sh_trade_pnl = _sh_pnl
                 risk.record_trade_close(pnl)
                 equity += pnl
                 peak = max(peak, equity)
@@ -1445,6 +1478,7 @@ for bar in bars:
                                       reason=str(reason),
                                       peak_pct=round(((_es.get("peak") or pos.entry_premium) / pos.entry_premium - 1.0) * 100.0, 1),
                                       etime=str(pos.entry_time),
+                                      **(dict(shpnl=round(_sh_trade_pnl, 2)) if _sh_trade_pnl is not None else {}),
                                       **(entry_meta or {})))
                 entry_meta = None
                 if COOLDOWN and pnl < 0:
@@ -2197,6 +2231,7 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_gf=entries_gf)
 if OV.get("log_trades"):
     out["trade_log"] = trade_log
+out["shadow_net"] = round(_sh_net, 2)  # exp336: theta/real-marked SHADOW pnl delta (same trade population, koi path-divergence nahi)
 if LOG_REJECT:
     out["reject_log"] = REJECT_LOG
 print("EXP189R:" + json.dumps(out))
