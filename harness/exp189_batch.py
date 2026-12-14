@@ -182,7 +182,7 @@ IVP_MAX = float(OV.get("ivp_max", 0.0))  # exp331: enter only when prev-day IV p
 GEX_SIGN = str(OV.get("gex_sign", ""))  # exp331: 'pos'|'neg' — prev-day GEX regime gate (dealer long/short gamma)
 D0S_MIN = float(OV.get("d0s_min", 0.0))  # exp331: min prev-day 0DTE volume share
 WALL_CALLROOM = float(OV.get("wall_callroom", 0.0))  # exp332: block CALL when prev-day call-OI wall closer than X pct
-WALL_PUTROOM = float(OV.get("wall_putroom", 0.75))  # exp332 BAKE #57 default-ON (0.75): block PUT when prev-day put-OI wall closer than X pct — 10y +176.55, dd equal, official EXACT unchanged, plateau 0.5-0.75 identical
+WALL_PUTROOM = float(OV.get("wall_putroom", 0.0))  # exp332 BAKE #57 was 0.75 default-ON; exp341 UN-BAKED: honest lenses me flip — real+intrinsic -287.17, real-marks 0.00, sirf synthetic +176.55 (fiction lens). Re-enable: {"wall_putroom": 0.75}
 WALL_PIN = float(OV.get("wall_pin", 0.0))  # exp332: block all entries when either wall within X pct of prev close (pin risk)
 EM0_MIN = float(OV.get("em0_min", 0.0))  # exp332: enter only when prev-day 0DTE ATM straddle (implied move pct) >= X
 WALLBREAK = str(OV.get("wallbreak", ""))  # exp333: 'withbreak' (open>call-wall -> calls only; open<put-wall -> puts only) | 'againstbreak' (ulta)
@@ -354,7 +354,7 @@ else:
     risk = AdaptiveRiskManager(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
 
 # exp340: universal size-bridge — failed GATE knobs ko size-modulator banao (block nahi, SAB entries pe mult)
-UB = OV.get("ub") or None
+UB = OV.get("ub") or ({"feat": "gex", "th": 0, "mult_hi": 1.25, "mult_lo": 0.75} if OV.get("dd_mode") else None)  # dd_mode: exp341 DD-priority preset (10y +13,820.48/-466.47, DD -49pct)
 _ub_cache = {"dy": None, "m": 1.0}
 MLW = None
 if OV.get("ub_ml"):

@@ -7322,3 +7322,9 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - Torch MLP day-sizer `ub_ml` (11-32-16-1, train 2016-21, OOS 2022-25, weights spy_ml_sizer.json): 2 leak pakde — (1) ret features day-close look-ahead, (2) chunk 21-day lookback impossible. Causal final: OOS flat (+0.3pct), sim 10y +26,629.13/-883.58 (net -4.2pct, DD +4pct) = NO edge.
 - ML gate bhi volume kaata (offline gate test OOS -36pct). Sizer bhi flat. Torch abhi ke lens me NO-BAKE.
 - Official EXACT +6,226.78/-210.36 PASS, pytest 130/130, bakes 57.
+
+## exp341 — #57 UN-BAKE + dd_mode + torch round-2
+- BAKE #57 RETIRED (bakes 57->56): honest-lens flip table synthetic +176.55 / real-marks 0.00 / real+intrinsic -287.17. wall_putroom default 0.75->0.0 (re-enable {"wall_putroom":0.75}). OFFICIAL EXACT +6,226.78/-210.36 UNCHANGED (verified dono modes). 10y default NEW: +27,622.20/-919.99 (4,299t, fresh verified).
+- dd_mode preset (exp341): ub gex-pos alias — official +4,508.96/-163.23, 10y +13,820.48/-466.47 (DD -49pct). DD-priority mode jab chahiye.
+- Torch round-2 trade-level (13 feats, entry-minute+side+prev-day): OOS -3.6pct (+14,757->+14,221), 3/4 saal negative. Torch 2/2 NO-BAKE after leak-fixes. Weights /tmp me (commit nahi — NO-BAKE).
+- Official EXACT +6,226.78/-210.36 PASS, pytest 130/130.

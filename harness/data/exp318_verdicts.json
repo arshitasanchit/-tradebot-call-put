@@ -1556,5 +1556,33 @@
   },
   "finding": "11/11 universal bridges: net DOWN 40-85pct, DD UP 24-49pct \u2014 koi bhi size-modulation failed gates ko profit-wise revive nahi karti (profit=VOLUME fir se). Torch sizer: OOS edge sirf leaked return-features se tha; causal+chunk-safe = flat/negative. ML gate bhi volume katta hai.",
   "official": "OFF EXACT +6,226.78/-210.36 PASS; pytest 130/130; bakes 57 unchanged"
+ },
+ "exp341": {
+  "title": "#57 UN-BAKE + dd_mode preset + torch round-2 (trade-level)",
+  "verdict": "#57 RETIRED (bakes 57->56); dd_mode documented; torch 2/2 NO-BAKE",
+  "unbake_57": {
+   "flip_table": {
+    "synthetic": "+176.55",
+    "real-marks": "0.00",
+    "real+intrinsic": "-287.17"
+   },
+   "official": "UNCHANGED +6,226.78/-210.36 EXACT (dono modes verified identical \u2014 #57 ne official window kabhi chhua nahi)",
+   "y10_default_new": "+27,622.20/-919.99 (4,299t) \u2014 fresh run verified",
+   "rationale": "honest lenses me kabhi positive nahi; synthetic +176.55 fiction-lens value tha",
+   "re_enable": "{\"wall_putroom\": 0.75}"
+  },
+  "dd_mode": {
+   "preset": "dd_mode:true = ub gex-pos (pos-GEX boost 1.25/0.75)",
+   "official": "+4,508.96/-163.23 (DD -22pct)",
+   "y10": "+13,820.48/-466.47 (DD -49pct)",
+   "use": "DD-priority mode, profit nahi"
+  },
+  "torch_round2": {
+   "level": "trade (13 feats: entry-minute, side, 10 prev-day, vix)",
+   "oos": "base +14,757 -> mult +14,221 (-3.6pct)",
+   "per_year": "2022 +112, 2023 -187, 2024 -287, 2025 -61",
+   "verdict": "NO-BAKE; torch 2/2 dead after leak-fixes (day-level flat, trade-level negative)"
+  },
+  "official": "EXACT +6,226.78/-210.36 PASS, pytest 130/130"
  }
 }
