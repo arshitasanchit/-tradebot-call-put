@@ -7267,3 +7267,11 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - 8/8 REFUTED ya marginal: with-break -1,824 (dd -995); against-break +64 (call-side only, removed trades avg +0.40 = break-even) NO-BAKE; tsr/theta gates -8.9k..-20.5k.
 - Dataset sach: near-expiry EOD IVs understated (tsr almost hamesha <1) — term-structure regressor weak.
 - BAKE #57 akela options-chain bake standing. Volume=profit sach aur pakka hua. Sab knobs default-OFF. Official EXACT PASS, pytest 130/130.
+
+## exp334 - REAL INTRADAY OPTIONS UNLOCK + theta-bleed study (0 bakes, 7/7 REFUTED)
+- NAYA DATA (free, keyless): HF haochen111/LiveOption-Sample — 371 din (2025-01-02 -> 2026-06-26): SPY FULL-session 1-min stock bars + REAL 0DTE option minute bars 15:20-15:59 (5 full crash sessions Apr-2025) + EOD chains. Evidence committed: harness/data/spy_optmin_r2.json.gz.
+- REAL SACH: ATM 0DTE premium 15:30->close MEDIAN se girta hai har momentum bucket me (-8..-49pct) — ye theta hai, momentum nahi. PUT worst (mean -17.4pct). r1 signal me continuation power ZERO.
+- CAUSE-KA-CAUSE: PaperBroker synthetic premium me theta decay NAHI hai — harness ka close-run profit real fills me INFLATED hai. Ye synthetic +27.8k headline ka sabse bada realism risk hai.
+- Tests (10y OFF +27,798.75/-919.99): cut6 -3,866 / cut3 -3,584 / late6 -6,833 / late12 -6,361 / cut6+v20 -1,570 / +v15 -4,421 / +v25 -295. SAB me worstDD -735.66 (-184 improve) — dd-fix isi zone me, par profit rule nahi. NO-BAKE.
+- Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. Official EXACT +6226.78/-210.36 PASS, pytest 130/130.
+- NEXT: exp335 real-r2 hybrid marking = baseline ki real-inflation quantification.

@@ -152,6 +152,13 @@ TSR_MIN = float(OV.get("tsr_min", 0.0))  # exp333: prev-day IV term-structure ra
 TSR_MAX = float(OV.get("tsr_max", 0.0))  # exp333: tsr <= X (calm front)
 TH_MIN = float(OV.get("th_min", 0.0))  # exp333: prev-day 30-DTE ATM theta (pct of spot) >= X
 TH_MAX = float(OV.get("th_max", 0.0))  # exp333: theta regime <= X
+CUT1530_BARS = int(OV.get("cut1530_bars", 0))  # exp334: 0=off; exit ALL open positions jab din ke remaining bars <= X (6 = 15:30 ET eq; real ATM 0DTE theta-bleed sach: 15:30->close median -8..-49 pct)
+CUT1530_VIX = float(OV.get("cut1530_vix", 0.0))  # exp334: 0=off; cut1530 sirf jab prior-day FRED VIX close > X (BAKE #54 pattern)
+LATE_BLOCK_BARS = int(OV.get("late_block_bars", 0))  # exp334: 0=off; no NEW entries jab remaining bars <= X (late premium has least recovery time)
+_sv10_dates = sorted(_season_vix)
+def _prior_vix(dy):
+    _i10 = _bisect.bisect_left(_sv10_dates, dy) - 1
+    return _season_vix[_sv10_dates[_i10]] if _i10 >= 0 else None
 DAILY_STOP_SPIKE = float(OV.get("daily_stop_spike", 0.0))  # exp328: 0=off; else daily-stop threshold on VIX-spike days (dd halved there)  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
@@ -300,6 +307,7 @@ for bar in bars:
         days_seq.append(dy)
         day_hilo[dy] = [bar.high, bar.low]
         day_box[dy] = []
+    day_stats[dy]["nbars"] = day_stats[dy].get("nbars", 0) + 1
     day_stats[dy]["close"] = bar.close
     day_stats[dy]["vol"] += bar.volume
     _dh = day_hilo[dy]
@@ -1344,6 +1352,14 @@ for bar in bars:
                     reason = "ms_tgt"
         if not reason and MS_HOLD > 0 and entry_ms and _ms_entry_bar >= 0 and bar_i - _ms_entry_bar >= MS_HOLD:
             reason = "ms_to"
+        if not reason and CUT1530_BARS > 0:  # exp334 real-data bridge: din ke last-X-bars me sab flat (theta-bleed zone)
+            _nbt = day_stats.get(dy, {}).get("nbars", 0)
+            _cok = True
+            if CUT1530_VIX > 0.0:
+                _pv10 = _prior_vix(dy)
+                _cok = _pv10 is not None and _pv10 > CUT1530_VIX
+            if _cok and _nbt > 0 and (j_in_day >= _nbt - CUT1530_BARS):
+                reason = "cut1530"
         if not reason:
             reason = s.should_exit(pos, window, q.premium)
         if not reason and K9_TP1 > 0.0 and pos.qty > 1:  # exp316 K9 multi-target scaling-out
@@ -1931,6 +1947,12 @@ for bar in bars:
                 if _dhk and _dhk[0] > 0 and (_dhk[0] - bar.close) / _dhk[0] * 100.0 >= K10_TH:
                     _rej(ts, "k10_var")
                     entries_k10 += 1
+                    continue
+            if LATE_BLOCK_BARS > 0:  # exp334: din ke last-X-bars me naye entries band (real 0DTE theta-bleed zone)
+                _nbt2 = day_stats.get(dy, {}).get("nbars", 0)
+                if _nbt2 > 0 and (j_in_day >= _nbt2 - LATE_BLOCK_BARS):
+                    _rej(ts, "late_block")
+                    entries_on_orb += 1
                     continue
             _wl = None
             if LOG_META or WL_BOOST != 1.0 or NONCARRIER_SIZE != 1.0 or NONCARRIER_ADAPT:
