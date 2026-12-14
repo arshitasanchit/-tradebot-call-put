@@ -69,6 +69,45 @@ _optf = {}
 with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_opt_feats.json.gz')) as _f:
     _optf = json.loads(_f.read().decode())
 _of_dates = sorted(_optf)
+
+# exp339: real-premium model (default-off). prem_model='real' -> entry premium + position
+# marks from REAL ATM 0DTE premium curve (haochen111/LiveOption-Sample 346 days):
+# ATM prem = g(m_left) * strad30_prev * S ; marks = full BS(S, K=entry-spot, T, sigma_eff)
+PREM_MODEL = str(OV.get("prem_model", ""))
+PREM_CURVE = {}
+if PREM_MODEL == "real":
+    with open(os.path.join(%(repo)r, 'harness', 'data', 'spy_prem_curve.json')) as _pcf:
+        PREM_CURVE = json.loads(_pcf.read())["g"]
+
+def _prem_g(m):
+    _mi = max(1, min(390, int(m)))
+    return PREM_CURVE.get(str(_mi), 0.0604)
+
+def _optf_strad_prev(day):
+    _oi = _bisect.bisect_left(_of_dates, day) - 1
+    _of = _optf[_of_dates[_oi]] if _oi >= 0 else None
+    if _of is None or not _of.get("strad"):
+        return None
+    return _of["strad"] / 100.0
+
+def _prem_atm(S, m, day):
+    if not PREM_CURVE or S <= 0:
+        return 1.0
+    _st = _optf_strad_prev(day)
+    if _st is None:
+        return 1.0
+    return max(0.05, _prem_g(m) * _st * S)
+
+def _bs_prem(S, K, T, sig, is_call):
+    if T <= 0 or sig <= 0:
+        return max(0.0, (S - K) if is_call else (K - S))
+    _sq = sig * T ** 0.5
+    _d1 = (math.log(S / K) + 0.5 * sig * sig * T) / _sq
+    _d2 = _d1 - _sq
+    if is_call:
+        return max(0.0, S * 0.5 * (1.0 + math.erf(_d1 / 1.4142135623730951)) - K * 0.5 * (1.0 + math.erf(_d2 / 1.4142135623730951)))
+    return max(0.0, K * 0.5 * (1.0 + math.erf(-_d2 / 1.4142135623730951)) - S * 0.5 * (1.0 + math.erf(-_d1 / 1.4142135623730951)))
+
 cfg = SmartExitConfig(**{**d, **BASE})
 s = SmartExitStrategy(cfg)
 
@@ -937,6 +976,27 @@ if BE_LOCK_VIX > 0.0:
                 broker.position.be_lock_trigger_pct = BE_LOCK_TRIG
         return res
     broker.buy_option = _buy_be_lock
+if PREM_MODEL == "real":
+    from tradebot.broker.base import Quote as _Quote
+    def _real_gop(contract):
+        _S = broker._bars[-1].close if broker._bars else 0.0
+        _m = max(1, int(_mleft_now))
+        if broker.position and broker.position.contract == contract:
+            _K = getattr(broker, "_real_strike", None) or _S
+            _st = _optf_strad_prev(dy)
+            _T = _m / 98280.0
+            _sig = (_prem_g(_m) * _st / (0.3989 * _T ** 0.5)) if (_st and _T > 0) else 0.0
+            _p = _bs_prem(_S, _K, _T, _sig, "-C-" in contract)
+            return _Quote(premium=round(max(0.01, _p), 4))
+        return _Quote(premium=round(_prem_atm(_S, _m, dy), 4))
+    broker.get_option_premium = _real_gop
+    _orig_buy_real = broker.buy_option
+    def _buy_real_strike(contract, qty, premium, direction=None):
+        res = _orig_buy_real(contract, qty, premium, direction)
+        if res.filled and broker._bars:
+            broker._real_strike = broker._bars[-1].close
+        return res
+    broker.buy_option = _buy_real_strike
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
@@ -957,6 +1017,7 @@ _gf_cnt = 0  # exp330 gap-fill
 entries_on_orb = 0
 entries_gf = 0
 j_in_day = 0
+_mleft_now = 390  # exp339: minutes-left in session (bar close -> end), updated per bar
 _bf_day = None
 _bf_daycount = 0
 _bf_break = False
@@ -1139,6 +1200,7 @@ for bar in bars:
         _today_open_set = True
     window.append(bar)
     j_in_day += 1
+    _mleft_now = (day_stats.get(dy, {}).get("nbars", 0) - j_in_day) * 5  # exp339: per-bar minutes-left
     if H8_VOLSPIKE:
         _h8_base = H8_BASELINE.get(dy, {}).get(str(ts.hour * 60 + ts.minute))
         _h8_spike_dn = bool(_h8_base is not None and _h8_pc is not None and bar.close < _h8_pc and bar.volume >= H8_SPIKE * _h8_base)

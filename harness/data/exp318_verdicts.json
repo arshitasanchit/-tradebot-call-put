@@ -1515,5 +1515,20 @@
   },
   "finding": "EXACT intrinsic lens: settled 0DTE avg worth $0.60 vs $1.00 paid (~-40% = matches exp334 real-data PUT/CALL decay). Synthetic last-bar premium marks = the dominant profit fiction; bigger than theta-proxy (-124.8k) predicted. 3-lens final: synthetic (inflated) / theta / intrinsic (exact).",
   "mechanics": "spot-checked 5/5 settle trades pnl == (intrinsic-entry_prem)*100*qty"
+ },
+ "exp339": {
+  "title": "real-premium model: empirical ATM 0DTE premium curve + BS marks (prem_model='real')",
+  "verdict": "REALISM-CALIBRATION + BAKE-#57-FLIP (un-bake candidate under honest lens)",
+  "knob": "prem_model='real' (default-OFF) + spy_prem_curve.json; compose with eod_settle='intrinsic'",
+  "data": "haochen111/LiveOption-Sample 346 days ATM 0DTE minute bars -> g(m_left)=prem/(strad30*S): 0.056-0.062 empirical m<=35, sqrt-extrap to 0.20 at open; flat-$1 late-day OK (~$0.90 real), morning underpriced 4-5x",
+  "results": {
+   "official_101t": "OFF +6,226.78/-210.36 EXACT; real +158,224.64/-1,858.95 (87t); real+intrinsic +32,022.63/-11,228.84 (92t)",
+   "y10_off": "+27,798.75/-919.99 (4,297t)",
+   "y10_real": "+597,186.01/-8,615.86 (3,811t)",
+   "y10_real_intrinsic": "+282,726.65/-13,669.77 (3,813t)",
+   "y10_real_intrinsic_no57": "+283,013.82 -> BAKE #57 delta -287.17 (FLIP: +60.74 under $1-lens, +176.55 synthetic, +161.64 synth-settle)"
+  },
+  "finding": "exp338 -173k was an artifact of $1-flat entry + 8x-linear marks. Under real premiums + BS gamma marks the SAME entries are long-gamma scalps: 10x-21x bigger net, better DD ratio. Engine entries target convexity the linear mark hid. #57 wall_putroom flips negative under honest lens \u2014 re-rank of all bakes under prem_model='real' is next priority.",
+  "entry_prem_range": "$0.94-$3.46 real vs $1.00 flat"
  }
 }

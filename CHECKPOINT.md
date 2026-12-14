@@ -7307,3 +7307,12 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - SACH: synthetic last-bar premium marks = dominant profit fiction. Theta-proxy ne -124.8k predict kiya tha, exact -173.2k nikla. Settled options avg $0.60 vs $1.00 paid (-40%) = exp334 real-data decay se match.
 - 3-lens FINAL: synthetic (inflated) / theta (proxy) / intrinsic (EXACT). Ranking valid, levels: sach sirf intrinsic me.
 - pytest 130/130 PASS. Bakes total 57 (unchanged).
+
+## exp339 — real-premium model (prem_model='real', default-OFF)
+- Data: HF LiveOption-Sample 346 din ATM 0DTE minute bars -> g(m_left) curve (harness/data/spy_prem_curve.json): prem = g*strad30_prev*S; g=0.056-0.062 empirical (m<=35), sqrt-extrap 0.20 open tak.
+- SACH: flat-$1 late-day realistic (~$0.90), morning 4-5x underpriced. Entry prem real $0.94-$3.46.
+- Position marks = BS(S, K=entry-spot, T, sigma_eff from g) — real gamma. qty ab real prem pe size hota hai.
+- 10y: real +597,186.01/-8,615.86 (3,811t) = 21x OFF; real+intrinsic +282,726.65/-13,669.77 = 10x OFF.
+- exp338 ka -173.2k ARTIFACT tha ($1-flat + 8x-linear marks) — exact intrinsic + $1 entries = wrong lens. Real lens pe engine long-gamma scalper hai; linear-8x mark ne convexity chupayi thi.
+- BAKE #57 FLIP: real+intrinsic lens pe delta -287.17 (un-bake candidate; synthetic +176.55, synth-settle +161.64, $1-intrinsic +60.74). Ranking lens-dependent — exp340 me sab promoted bakes re-rank.
+- Official EXACT +6,226.78/-210.36 PASS (knob off), pytest 130/130. Bakes 57 (unchanged, #57 flagged).
