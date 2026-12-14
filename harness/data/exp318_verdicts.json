@@ -1095,5 +1095,112 @@
     4297
    ]
   }
+ },
+ "exp333": {
+  "exp": "exp333 options-chain round 3 \u2014 OI-wall break regime (open vs prev-day walls), IV term-structure ratio (iv0/iv30), theta regime (30-DTE ATM theta pct)",
+  "bar": "10y net improve AND worst-chunk-dd not worse = BAKE; official 101t EXACT +6226.78/-210.36 sanity",
+  "tests": [
+   {
+    "id": "wbwith",
+    "rule": "trade WITH wall-break: open>call-wall -> calls only; open<put-wall -> puts only",
+    "result_10y": {
+     "net": 25975.1,
+     "delta": -1823.65,
+     "worstDD": -995.05,
+     "trades": 4247
+    },
+    "verdict": "REFUTED (dd bhi kharab)"
+   },
+   {
+    "id": "wbagainst",
+    "rule": "FADE wall-break: open>call-wall -> block CALL; open<put-wall -> block PUT",
+    "result_10y": {
+     "net": 27863.21,
+     "delta": 64.46,
+     "worstDD": -919.99,
+     "trades": 4137
+    },
+    "verdict": "NO-BAKE (marginal 0.23 pct)"
+   },
+   {
+    "id": "wbcallblk2",
+    "rule": "againstbreak sirf CALL side (open>call-wall -> block CALL)",
+    "result_10y": {
+     "net": 27863.21,
+     "delta": 64.46,
+     "worstDD": -919.99,
+     "trades": 4137
+    },
+    "verdict": "NO-BAKE \u2014 poora +64 call-side se; 160 removed trades avg +0.40 = break-even hatana"
+   },
+   {
+    "id": "wbputblk2",
+    "rule": "againstbreak sirf PUT side",
+    "result_10y": {
+     "net": 27798.75,
+     "delta": 0.0,
+     "trades": 4297
+    },
+    "verdict": "INERT (put signals down-break days pe nahi bante)"
+   },
+   {
+    "id": "tsrmin04",
+    "rule": "enter only iv0/iv30 >= 0.4 (front stress)",
+    "result_10y": {
+     "net": 8178.34,
+     "delta": -19620.41,
+     "worstDD": -763.55,
+     "trades": 1502
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "tsrmax03",
+    "rule": "enter only tsr <= 0.3",
+    "result_10y": {
+     "net": 18849.34,
+     "delta": -8949.41,
+     "worstDD": -451.28,
+     "trades": 3037
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "thmin05",
+    "rule": "enter only theta-regime >= 0.05 pct/day",
+    "result_10y": {
+     "net": 7311.06,
+     "delta": -20487.69,
+     "worstDD": -713.77,
+     "trades": 379
+    },
+    "verdict": "REFUTED"
+   },
+   {
+    "id": "thmax04",
+    "rule": "enter only theta-regime <= 0.04",
+    "result_10y": {
+     "net": 13844.71,
+     "delta": -13954.04,
+     "worstDD": -557.41,
+     "trades": 3580
+    },
+    "verdict": "REFUTED"
+   }
+  ],
+  "summary": "8/8 REFUTED ya marginal. Wall-break fade ka +64 sirf call-side, removed trades break-even (avg +0.40) \u2014 edge nahi, rounding. TSR/theta gates family-wahi: volume kaato -> net gire. Dataset note: near-expiry EOD IVs understated hain (tsr<1 almost always) \u2014 tsr regressor weak. OPTIONS-DATA remaining: intraday chain (EOD-only se strike-level dynamics limited), premium-level exits. Official EXACT +6226.78/-210.36 PASS, pytest 130/130, sab knobs default-OFF.",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "match": "EXACT PASS",
+   "pytest": "130/130",
+   "default_10y": [
+    27798.75,
+    -919.99,
+    4297
+   ]
+  }
  }
 }

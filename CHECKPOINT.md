@@ -7262,3 +7262,8 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - Plateau 0.5/0.75 to-the-cent IDENTICAL (+176.55); 1.0 pe +76.69. Official 101t EXACT +6226.78/-210.36 UNCHANGED (rule window me fire nahi hota). pytest 130/130.
 - Refuted: call-wall room (noise/pinch), pin-gate (-966/-1502), em0 (EOD 0DTE straddle construct galat).
 - Disable: {'wall_putroom': 0.0}. Total bakes: 57.
+
+## exp333 - options-chain round 3 (wall-breaks, term-structure, theta)
+- 8/8 REFUTED ya marginal: with-break -1,824 (dd -995); against-break +64 (call-side only, removed trades avg +0.40 = break-even) NO-BAKE; tsr/theta gates -8.9k..-20.5k.
+- Dataset sach: near-expiry EOD IVs understated (tsr almost hamesha <1) — term-structure regressor weak.
+- BAKE #57 akela options-chain bake standing. Volume=profit sach aur pakka hua. Sab knobs default-OFF. Official EXACT PASS, pytest 130/130.

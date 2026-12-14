@@ -146,6 +146,12 @@ WALL_CALLROOM = float(OV.get("wall_callroom", 0.0))  # exp332: block CALL when p
 WALL_PUTROOM = float(OV.get("wall_putroom", 0.75))  # exp332 BAKE #57 default-ON (0.75): block PUT when prev-day put-OI wall closer than X pct — 10y +176.55, dd equal, official EXACT unchanged, plateau 0.5-0.75 identical
 WALL_PIN = float(OV.get("wall_pin", 0.0))  # exp332: block all entries when either wall within X pct of prev close (pin risk)
 EM0_MIN = float(OV.get("em0_min", 0.0))  # exp332: enter only when prev-day 0DTE ATM straddle (implied move pct) >= X
+WALLBREAK = str(OV.get("wallbreak", ""))  # exp333: 'withbreak' (open>call-wall -> calls only; open<put-wall -> puts only) | 'againstbreak' (ulta)
+WB_SIDE = str(OV.get("wb_side", ""))  # exp333: ''|'call'|'put' — againstbreak ko ek side tak seemit karo
+TSR_MIN = float(OV.get("tsr_min", 0.0))  # exp333: prev-day IV term-structure ratio (0DTE/30DTE) >= X (front-end stress)
+TSR_MAX = float(OV.get("tsr_max", 0.0))  # exp333: tsr <= X (calm front)
+TH_MIN = float(OV.get("th_min", 0.0))  # exp333: prev-day 30-DTE ATM theta (pct of spot) >= X
+TH_MAX = float(OV.get("th_max", 0.0))  # exp333: theta regime <= X
 DAILY_STOP_SPIKE = float(OV.get("daily_stop_spike", 0.0))  # exp328: 0=off; else daily-stop threshold on VIX-spike days (dd halved there)  # exp326: streak me size mult: [[lo,hi,mult],...] prior-day VIX band sizing
 ANDHA_BLOCK2 = bool(OV.get("andha_block2", False))
 ANDHA_BOOST = float(OV.get("andha_boost", 1.0))
@@ -1444,7 +1450,7 @@ for bar in bars:
             if GAP_MODE == 'down30' and _gap_pct > -0.3:
                 _rej(ts, "gap_not_down30")
                 continue
-        if IVP_MIN or IVP_MAX or GEX_SIGN or D0S_MIN:  # exp331 options-chain day gate (prev-day EOD, causal)
+        if IVP_MIN or IVP_MAX or GEX_SIGN or D0S_MIN or EM0_MIN or TSR_MIN or TSR_MAX or TH_MIN or TH_MAX:  # exp331/333 options-chain day gate (prev-day EOD, causal)
             _oi = _bisect.bisect_left(_of_dates, dy) - 1
             _of = _optf[_of_dates[_oi]] if _oi >= 0 else None
             if _of is None:
@@ -1468,6 +1474,18 @@ for bar in bars:
                 continue
             if EM0_MIN and (_of.get('em0') is None or _of['em0'] < EM0_MIN):
                 _rej(ts, "em0_min")
+                continue
+            if TSR_MIN and (_of.get('tsr') is None or _of['tsr'] < TSR_MIN):
+                _rej(ts, "tsr_min")
+                continue
+            if TSR_MAX and (_of.get('tsr') is None or _of['tsr'] > TSR_MAX):
+                _rej(ts, "tsr_max")
+                continue
+            if TH_MIN and (_of.get('th30') is None or _of['th30'] < TH_MIN):
+                _rej(ts, "th_min")
+                continue
+            if TH_MAX and (_of.get('th30') is None or _of['th30'] > TH_MAX):
+                _rej(ts, "th_max")
                 continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
@@ -1780,6 +1798,28 @@ for bar in bars:
                         continue
                     if WALL_PUTROOM and dd.value == "put" and _owf.get('pw_d') is not None and _owf['pw_d'] < WALL_PUTROOM:
                         _rej(ts, "wall_putroom")
+                        entries_on_orb += 1
+                        continue
+            if WALLBREAK and _prev_day_close:  # exp333 OI-wall break regime (today open vs prev-day walls)
+                _ow = _bisect.bisect_left(_of_dates, dy) - 1
+                _owf = _optf[_of_dates[_ow]] if _ow >= 0 else None
+                if _owf is not None and _owf.get('cw') is not None and _owf.get('pw') is not None:
+                    _up_break = _today_open is not None and _today_open > _owf['cw']
+                    _dn_break = _today_open is not None and _today_open < _owf['pw']
+                    if WALLBREAK == 'withbreak' and dd.value == "call" and _dn_break:
+                        _rej(ts, "wb_with")
+                        entries_on_orb += 1
+                        continue
+                    if WALLBREAK == 'withbreak' and dd.value == "put" and _up_break:
+                        _rej(ts, "wb_with")
+                        entries_on_orb += 1
+                        continue
+                    if WALLBREAK == 'againstbreak' and dd.value == "call" and (not WB_SIDE or WB_SIDE == 'call') and _up_break:
+                        _rej(ts, "wb_against")
+                        entries_on_orb += 1
+                        continue
+                    if WALLBREAK == 'againstbreak' and dd.value == "put" and (not WB_SIDE or WB_SIDE == 'put') and _dn_break:
+                        _rej(ts, "wb_against")
                         entries_on_orb += 1
                         continue
             _bs_ge2 = False
