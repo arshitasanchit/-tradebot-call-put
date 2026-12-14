@@ -7275,3 +7275,11 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - Tests (10y OFF +27,798.75/-919.99): cut6 -3,866 / cut3 -3,584 / late6 -6,833 / late12 -6,361 / cut6+v20 -1,570 / +v15 -4,421 / +v25 -295. SAB me worstDD -735.66 (-184 improve) — dd-fix isi zone me, par profit rule nahi. NO-BAKE.
 - Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. Official EXACT +6226.78/-210.36 PASS, pytest 130/130.
 - NEXT: exp335 real-r2 hybrid marking = baseline ki real-inflation quantification.
+
+## exp335 - REALITY GAP quantified (0 bakes, measurement round)
+- real_r2_mark knob (default-OFF): covered dino (272) pe final-bar exits REAL ATM 0DTE r2 se mark = synth-1530-anchor x (1+r2).
+- RESULT: 10y +27,798.75 (synthetic) -> +5,650.92 (real-marked). Post-2022 era NEGATIVE -7,125. worstDD -4,959. Delta -22,148 = final-bar theta inflation ka UPPER BOUND (ATM-proxy caveat: deep-ITM winners kam tut-te).
+- SABSE BADA SACH: simulator me theta decay ZERO tha — poora bake-book close-run riders pe tune hua jo real me theta se kha jate. Backtest = RELATIVE RANKING TOOL; absolute profit theta-aware model ke bina galat.
+- Combos: r2+cut6 +8,778; r2+cut6+VIX25 +5,356 (insurance bhi real physics me duba).
+- Official EXACT +6226.78/-210.36 PASS (r2 data official window ko touch nahi karta), pytest 130/130.
+- NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated decay) -> bake-book us lens se re-rank.

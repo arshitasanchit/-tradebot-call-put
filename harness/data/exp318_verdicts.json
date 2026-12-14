@@ -1303,5 +1303,62 @@
     4297
    ]
   }
+ },
+ "exp335": {
+  "status": "COMPLETE",
+  "name": "REAL-R2 HYBRID MARKING — synthetic baseline ki reality-gap quantification",
+  "method": "exp334 ke real ATM 0DTE r2 map (272 din) se: covered dino pe final-bar exits ko real mark karo = synth-1530-anchor x (1+r2_real(side)). Anchor = 15:30-zone ka pehla synthetic premium (real-1530 proxy). Zone ke andar enter hone wale trades synthetic rehte (koi partial r2 nahi). Knob: real_r2_mark (default-OFF).",
+  "tests": [
+   {
+    "id": "r2mark",
+    "rule": "real_r2_mark ON (cut off)",
+    "net": 5650.92,
+    "delta": -22147.83,
+    "worstDD": -4958.97,
+    "era": {
+     "pre2022": 12776,
+     "post2022": -7125
+    },
+    "trades": 4297,
+    "verdict": "REALITY-GAP: synthetic headline ka up-to-80pct final-bar theta inflation (UPPER BOUND — ATM-proxy; deep-ITM winners kam tutenge)"
+   },
+   {
+    "id": "r2mark_cut6",
+    "rule": "real_r2_mark + cut6",
+    "net": 8778.39,
+    "delta": -19020.36,
+    "worstDD": -4874.35,
+    "trades": 4316,
+    "verdict": "cut bhi real-marking ke saamne chhota"
+   },
+   {
+    "id": "r2mark_cutv25",
+    "rule": "real_r2_mark + cut6 + VIX>25",
+    "net": 5356.15,
+    "delta": -22442.6,
+    "worstDD": -4958.97,
+    "trades": 4300,
+    "verdict": "worst combo — insurance bhi real physics me duba"
+   }
+  ],
+  "summary": "SACH (sabse bada ab tak): synthetic no-theta simulator me +27,798.75 ka 10y, real ATM 0DTE theta marks lagane pe sirf +5,651 (post-2022 era NEGATIVE -7,125, worstDD -4,959). Matlab: pichle saare bakes/optimizations ek aise simulator pe tune hue jisme final-30-min theta decay ZERO tha — final-bar exits (close-run riders) real duniya me theta se kha jate. CAVEAT: r2 = ATM-strike proxy (engine positions ATM nahi hote; deep-ITM intrinsic kam decay hota) -> ye gap ka UPPER BOUND hai, exact nahi. Iska matlab backtest = RELATIVE RANKING TOOL (rules aapas me compare sahi), ABSOLUTE profit numbers real fills me nahi aaenge jab tak PaperBroker me theta/IV decay calibrate na ho. NEXT (exp336 candidate): theta-aware premium model (real 0DTE minute data se calibrated decay) -> phir poora bake-book us lens se re-rank. Official EXACT +6226.78/-210.36 PASS (r2 data official window ko touch nahi karta), pytest 130/130.",
+  "baseline_check": {
+   "official_101t_default_ON": [
+    6226.78,
+    -210.36
+   ],
+   "match": "EXACT PASS",
+   "pytest": "130/130",
+   "default_10y": [
+    27798.75,
+    -919.99,
+    4297
+   ],
+   "real_marked_10y_upper_bound": [
+    5650.92,
+    -4958.97,
+    4297
+   ]
+  }
  }
 }

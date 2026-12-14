@@ -1,7 +1,7 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": 334,
- "next_exp": 335,
+ "last_exp": 335,
+ "next_exp": 336,
  "last_round_name": "exp328 COMPLETE (13 tests, 0 bakes): buy-fear/gap findings applied in all 4 directions — veto/boost/cut/stop-relax sab refuted; engine at local optimum on existing data",
  "last_round_commit": "(this commit)",
  "last_housekeeping": "exp326: daily_stop_pnl default-ON -175 in exp189_batch worker (streak-size knobs default-OFF); trade_log etime field; pytest 130/130; ledger exp326 section; gauntlet 4/4 to-the-cent",
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "repo+10y",
  "data_note": "60d canonical + 4y + 10y sab repo me: spy_10y_5m.csv (210,622 bars) + breadth_10y.json.gz (raw 116MB GitHub-limit se bada tha, gzip 13.5MB commit; restore: gunzip). 10y chunk results: harness/data/y10_chunk_results.json (30-chunk exp156) + harness/data/y10_fast120_results.json (120-chunk fast exp157); era sub-audit results: harness/data/era159_results.json (full 15x84d) + era159_fast_results.json (screen) | exp188: vix_10y_chg.json.gz (2515 din VIX chg%) repo me; DXY/OIL/GOLD/TNX 10y /tmp/exp188 me (Yahoo keyless) — fetch: harness/exp188_dataunlock.py | exp190: archived exp-worker scripts gamma_expiry_weekdays=(4,) hardcoded rakhte hain (purane baseline pe) — naye 10y runs ke liye () use karo | exp197: SPY IV history 1325 din (DoltHub no-key API, /tmp/spy_iv_history.csv + /tmp/exp197_iv_crush.json sidecar — refetch script /tmp/fetch_iv4.py pattern, quarterly+retry) | Databento key live (/tmp/databento.env) — DBN historical data unlock pending",
- "next_action": "exp335: real-r2 hybrid exit marking (exp334 data + spy_optmin_r2.json.gz use karke final-segment real-fill calibration); phir intraday-entry dynamics on 1-min stock bars (371 din).",
+ "next_action": "exp336: theta-aware premium model — PaperBroker _simulate_premium me real 0DTE minute-data calibrated decay (IV/theta proxy by time-of-day) daalo, phir 10y + official us lens se; bake-book re-rank.",
  "pending_user": [
   "b11 go",
   "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",
@@ -608,6 +608,7 @@
   "total": 56,
   "note": "BAKE #56 daily_stop_pnl=-175 default-ON; disable daily_stop_pnl=0.0; #55 fx.tp_pct=9.0; #54 fx.midhold_cut_bars=0; #53 fx.season_veto_th=0.0"
  },
- "last_exp_summary": "exp334: REAL intraday options unlock (LiveOption-Sample HF, free-keyless: 371 din SPY 1-min stock + 0DTE option minute bars); close-run theta-bleed study (r2 median NEGATIVE har bucket, PUT worst -17.4pct mean; synthetic model ZERO theta = close-run profit inflated); 7/7 exit/entry-cut tests REFUTED profit-wise, sab me worstDD -919.99 -> -735.66; best insurance cut6+v25 -295 profit for -184 dd (NO-BAKE). Official EXACT PASS, pytest 130/130.",
- "note_exp334": "exp334 REAL-INTRADAY: data = HF haochen111/LiveOption-Sample (371 din 2025-01..2026-06; stock_minute full-session, option_minute 15:20-15:59 + 5 full crash sessions Apr-2025; option_day EOD). Evidence committed: harness/data/spy_optmin_r2.json.gz (272 din ATM r2 map). CAUSE-KA-CAUSE: PaperBroker premium = base*(1+move*lev) — koi theta decay nahi; real ATM 0DTE 15:30->close median -8..-49pct. Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. NEXT exp335: real-r2 hybrid marking — covered dino pe final-exit segment real r2 se scale karke 10y baseline ki REAL inflation naapo (synthetic +27.8k me se kitna close-run synthetic hai)."
+ "last_exp_summary": "exp335: REAL-R2 hybrid marking — synthetic 10y +27,798.75 real ATM-0DTE theta marks pe sirf +5,651 (post-2022 NEGATIVE -7,125) = headline ka up-to-80pct final-bar theta inflation (UPPER BOUND, ATM-proxy caveat). Backtest = relative-ranking tool; absolute numbers theta-aware broker model ke bina galat. Knob real_r2_mark default-OFF. Official EXACT PASS, pytest 130/130.",
+ "note_exp334": "exp334 REAL-INTRADAY: data = HF haochen111/LiveOption-Sample (371 din 2025-01..2026-06; stock_minute full-session, option_minute 15:20-15:59 + 5 full crash sessions Apr-2025; option_day EOD). Evidence committed: harness/data/spy_optmin_r2.json.gz (272 din ATM r2 map). CAUSE-KA-CAUSE: PaperBroker premium = base*(1+move*lev) — koi theta decay nahi; real ATM 0DTE 15:30->close median -8..-49pct. Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. NEXT exp335: real-r2 hybrid marking — covered dino pe final-exit segment real r2 se scale karke 10y baseline ki REAL inflation naapo (synthetic +27.8k me se kitna close-run synthetic hai).",
+ "note_exp335": "exp335 REALITY-GAP: real_r2_mark knob (default-OFF) covered dino pe final-bar exits ko real mark karta hai = synth-1530-anchor x (1+r2_real(side)). Result: 10y +5,650.92 vs synthetic +27,798.75 (delta -22,148, post-2022 -7,125, worstDD -4,959). Sab se bada sach: no-theta simulator ne poora bake-book tune kiya — close-run riders real me theta se kha jate. CAVEAT: ATM-proxy r2 (deep-ITM kam tut-ta) -> upper bound. NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated) -> bake-book re-rank us lens se."
 }

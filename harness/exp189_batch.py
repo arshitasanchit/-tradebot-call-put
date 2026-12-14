@@ -155,6 +155,10 @@ TH_MAX = float(OV.get("th_max", 0.0))  # exp333: theta regime <= X
 CUT1530_BARS = int(OV.get("cut1530_bars", 0))  # exp334: 0=off; exit ALL open positions jab din ke remaining bars <= X (6 = 15:30 ET eq; real ATM 0DTE theta-bleed sach: 15:30->close median -8..-49 pct)
 CUT1530_VIX = float(OV.get("cut1530_vix", 0.0))  # exp334: 0=off; cut1530 sirf jab prior-day FRED VIX close > X (BAKE #54 pattern)
 LATE_BLOCK_BARS = int(OV.get("late_block_bars", 0))  # exp334: 0=off; no NEW entries jab remaining bars <= X (late premium has least recovery time)
+REAL_R2_MARK = bool(OV.get("real_r2_mark", False))  # exp335: final-bar exits ko REAL ATM 0DTE r2 se mark karo (covered dino pe; synthetic close-run inflation naapne ke liye)
+_r2map = {}
+with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_optmin_r2.json.gz')) as _f2:
+    _r2map = json.loads(_f2.read().decode())
 _sv10_dates = sorted(_season_vix)
 def _prior_vix(dy):
     _i10 = _bisect.bisect_left(_sv10_dates, dy) - 1
@@ -1051,6 +1055,7 @@ lock_until = -1
 _day_lo = None
 _day_lo_prev = None
 _pos_contract = None
+_pos_p1530 = None
 _pos_pre_lo = None
 _pos_minlo = None
 _pos_open_i = -1
@@ -1321,8 +1326,13 @@ for bar in bars:
             _pos_pre_lo = _day_lo_prev
             _pos_minlo = bar.low
             _pos_open_i = bar_i
+            _pos_p1530 = None
         else:
             _pos_minlo = bar.low if _pos_minlo is None else min(_pos_minlo, bar.low)
+        if REAL_R2_MARK and _pos_p1530 is None:  # exp335: 15:30-zone me pehla synthetic premium = real-1530 anchor
+            _nbt3 = day_stats.get(dy, {}).get("nbars", 0)
+            if _nbt3 > 0 and j_in_day >= _nbt3 - 6:
+                _pos_p1530 = q.premium
         reason = None
         if entry_m15 and _m15_lvl is not None:
             _m_dir, _m_tgt, _m_sl = _m15_lvl
@@ -1391,6 +1401,13 @@ for bar in bars:
                 reason = "rsilo_tp"
         if reason:
             res = broker.sell_option(pos.contract, pos.qty)
+            if res.filled and REAL_R2_MARK and dy in _r2map and open_side in ("call", "put") \
+                    and _pos_p1530 is not None:
+                _nbt4 = day_stats.get(dy, {}).get("nbars", 0)
+                if _nbt4 > 0 and j_in_day >= _nbt4:  # exp335: final-bar exit -> REAL mark = synth-1530 x (1+r2_real)
+                    _r2v = _r2map[dy].get("C" if open_side == "call" else "P")
+                    if _r2v is not None:
+                        res.premium = max(0.01, _pos_p1530 * (1.0 + _r2v))
             if res.filled:
                 pnl = (res.premium - pos.entry_premium) * 100 * res.qty
                 risk.record_trade_close(pnl)
