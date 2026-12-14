@@ -7337,3 +7337,9 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - NEW BASELINE: official +6,207.80/-217.35 EXACT (fresh; -19.02 #54 se, #56 official-zero), 10y +27,475.29/-937.19 (4,313t). Bakes 54.
 - Pattern: jaise-jaise lens honest ho raha, exit-cut/risk-cut bakes ek-ek karke gir rahe (#57 -> #54 -> #56) — engine ka asli edge entries me hai, exits me nahi. #52 (vol-filter) ekla tika.
 - Official EXACT +6,207.80/-217.35 PASS, pytest 130/130, re-enable switches verified.
+
+## exp343 — entry-side hunt + real-lens LOO re-rank (9 purane bakes)
+- (a) ivp-tilt (real lens): th20/30 + mult 0.98/1.02 = +1,034,078.95/+1,024,189.02 (base +597,186.01), DD -7.4k better, 6-config plateau. PAR real-lens official (2026) -124k → book rule NO-BAKE. Strongest official-conflict candidate ever. Knob ready, user waiver pending.
+- (b) LOO re-rank: 8/9 FLIP — #38 -462,928 / #40 -487,117 / #44 -479,108 / #46 -392,292 / #49 -481,947 / #53 -463,392 / #55 -493,180 / (#41 +122,292 aur #52 +1,246 SURVIVE). Har block/cut rule gamma-winners kaat rahi hai (overlapping ~450k pool).
+- SACH: pura bake-stack fiction-lens (linear-8x) pe tune hua tha. Real lens me engine ka kaam sirf 2 layer + core. Naya era pending: real-lens default + stack rebuild.
+- Baseline UNTOUCHED: official EXACT +6,207.80/-217.35, 10y +27,475.29/-937.19, bakes 54, pytest 130/130.

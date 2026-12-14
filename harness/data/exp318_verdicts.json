@@ -1616,5 +1616,28 @@
    "re_enable": "#54 fx midhold_cut_bars=4; #56 daily_stop_pnl=-175.0"
   },
   "official": "pytest 130/130 PASS; re-enable checks verified (54on = +6,226.78 old baseline, 56on = no change)"
+ },
+ "exp343": {
+  "title": "entry-side hunt + purane bakes real-lens LOO re-rank (9 bakes)",
+  "verdict": "ivp-tilt candidate NO-BAKE (official-conflict); 8/9 purane bakes FLIP \u2014 sirf #41+#52 survive",
+  "a_entry_side": {
+   "ivp-tilt (real lens)": "th sweep: th10 +654,961 / th20 +1,034,078 / th30 +1,024,189 / th40 cliff +666,696 (base +597,186). mult sweep: 0.75/1.25 se 0.98/1.02 tak monotone up (int-floor asymmetry: chhota hi-cut + near-inert lo-boost optimal). Plateau 6 configs +925k..+1,034k, DD sab better (-6.4k..-7.4k vs -8.6k).",
+   "official_conflict": "real-lens official window (2026): base +158,224 -> bake +33,624 (-124k) \u2014 SAB variants me. Book rule (exp321): official sanity FAIL = NO-BAKE. Strongest official-conflict candidate ever; user waiver possible.",
+   "bake_status": "NO-BAKE (default-OFF, knob ready: ub ivp th30 0.98/1.02)"
+  },
+  "b_l oo_rerank_real_lens": {
+   "base": "+597,186.01/-8,615.86",
+   "#52 high_vol_range": "+1,246.89 SURVIVES",
+   "#41 wmorning_block": "+122,292.35 SURVIVES (BIG)",
+   "#38 bookscore_block": "-462,928.10 FLIP",
+   "#40 open20_block": "-487,117.47 FLIP",
+   "#44 time_stop 3.5": "-479,108.18 FLIP",
+   "#46 bs_tp_bridge": "-392,292.45 FLIP",
+   "#49 sanity_block": "-481,947.35 FLIP",
+   "#53 season_veto": "-463,392.36 FLIP",
+   "#55 tp_pct 8.0": "-493,180.03 FLIP"
+  },
+  "finding": "8/9 purane bakes real-lens pe flip \u2014 har exit-cut/entry-block/TP-tighten rule 390-493k ke gamma-winners kaat rahi hai (overlapping pool \u2014 synthetic lens me 'losers' real lens me gamma-winners hain). SACH: pura bake-stack fiction-lens pe bana tha; real-lens me sirf 2 tike (#41 wmorning-block, #52 vol-filter). Naya era = real-lens default + stack rebuild, user ka decision.",
+  "official": "EXACT +6,207.80/-217.35 UNCHANGED (knobs default-OFF), pytest 130/130"
  }
 }
