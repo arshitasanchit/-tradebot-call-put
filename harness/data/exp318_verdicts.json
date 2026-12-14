@@ -1584,5 +1584,37 @@
    "verdict": "NO-BAKE; torch 2/2 dead after leak-fixes (day-level flat, trade-level negative)"
   },
   "official": "EXACT +6,226.78/-210.36 PASS, pytest 130/130"
+ },
+ "exp342": {
+  "title": "promoted bakes real-lens re-rank (#52/54/56) -> #54+#56 UN-BAKED",
+  "verdict": "#52 SURVIVES (stronger), #54 FLIP, #56 MAHA-FLIP \u2014 dono retired (bakes 56->54)",
+  "rerank_table": {
+   "base_real": "+597,186.01/-8,615.86",
+   "base_real_intrinsic": "+283,013.82/-13,669.77",
+   "#52 high_vol_range 0.009": {
+    "synthetic": "+112",
+    "real": "+1,246.89",
+    "real+intrinsic": "+857.63",
+    "verdict": "SURVIVES \u2014 honest lenses me 8-11x STRONGER"
+   },
+   "#54 midhold_cut": {
+    "synthetic": "+1,219.66",
+    "real": "-6,824.38",
+    "real+intrinsic": "-6,552.19",
+    "verdict": "FLIP \u2014 dono honest lenses consistent negative; un-baked (DD intrinsic me -1.5k better tha, par profit pehle)"
+   },
+   "#56 daily_stop -175": {
+    "synthetic": "+26",
+    "real": "-466,980.79",
+    "real+intrinsic": "-77,268.05",
+    "verdict": "MAHA-FLIP \u2014 daily-stop rebound-gamma dinon ko block karta tha; net AND DD dono worse honest lenses me; un-baked"
+   }
+  },
+  "new_baseline": {
+   "official_101t": "+6,207.80/-217.35 EXACT (fresh verified; -19.02 from #54, #56 official-zero)",
+   "y10": "+27,475.29/-937.19 (4,313t) fresh",
+   "re_enable": "#54 fx midhold_cut_bars=4; #56 daily_stop_pnl=-175.0"
+  },
+  "official": "pytest 130/130 PASS; re-enable checks verified (54on = +6,226.78 old baseline, 56on = no change)"
  }
 }

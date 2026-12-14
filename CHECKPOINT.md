@@ -7328,3 +7328,12 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - dd_mode preset (exp341): ub gex-pos alias — official +4,508.96/-163.23, 10y +13,820.48/-466.47 (DD -49pct). DD-priority mode jab chahiye.
 - Torch round-2 trade-level (13 feats, entry-minute+side+prev-day): OOS -3.6pct (+14,757->+14,221), 3/4 saal negative. Torch 2/2 NO-BAKE after leak-fixes. Weights /tmp me (commit nahi — NO-BAKE).
 - Official EXACT +6,226.78/-210.36 PASS, pytest 130/130.
+
+## exp342 — promoted bakes real-lens RE-RANK: #54 + #56 UN-BAKED (bakes 56->54)
+- Re-rank (real lens base +597,186.01; real+intrinsic base +283,013.82):
+  - #52 high_vol_range 0.009: SURVIVES — real +1,246.89, real+intrinsic +857.63 (synthetic +112 se 8-11x STRONGER honest lenses me)
+  - #54 midhold_cut: FLIP — real -6,824.38, real+intrinsic -6,552.19 -> UN-BAKED (midhold_cut_bars 4->0, fx se re-enable)
+  - #56 daily_stop -175: MAHA-FLIP — real -466,980.79, real+intrinsic -77,268.05, DD bhi worse -> UN-BAKED. SACH: daily-stop rebound-gamma dinon ko block karke 4.7 lakh ka gamma khaya.
+- NEW BASELINE: official +6,207.80/-217.35 EXACT (fresh; -19.02 #54 se, #56 official-zero), 10y +27,475.29/-937.19 (4,313t). Bakes 54.
+- Pattern: jaise-jaise lens honest ho raha, exit-cut/risk-cut bakes ek-ek karke gir rahe (#57 -> #54 -> #56) — engine ka asli edge entries me hai, exits me nahi. #52 (vol-filter) ekla tika.
+- Official EXACT +6,207.80/-217.35 PASS, pytest 130/130, re-enable switches verified.

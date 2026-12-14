@@ -162,7 +162,7 @@ UPGAP_SIZE = float(OV.get("upgap_size", 1.0))
 ANDHA_BLOCK = bool(OV.get("andha_block", False))
 ANDHA_SIZE = float(OV.get("andha_size", 1.0))
 VIXBAND_SIZE = OV.get("vix_band_size") or None  # exp325
-DAILY_STOP_PNL = float(OV.get("daily_stop_pnl", -175.0))  # exp326 BAKE #56 default-ON (-175): 10y +26/dd -920, plateau 175-250, official unchanged: din ka realized pnl <= X -> aaj aur entries band
+DAILY_STOP_PNL = float(OV.get("daily_stop_pnl", 0.0))  # exp326 BAKE #56 was -175 default-ON; exp342 UN-BAKED: honest lenses MAHA-flip (real -466,980.79, real+intrinsic -77,268.05 — daily-stop rebound-gamma dinon ko block karta tha, DD bhi worse). Re-enable: {"daily_stop_pnl": -175.0}
 STREAK_SIZE_TH = int(OV.get("streak_size_th", 0))  # exp326: lagatar N losses
 STREAK_SIZE_MULT = float(OV.get("streak_size_mult", 0.5))
 REGIME_VETO_MODE = str(OV.get("regime_veto_mode", ""))  # exp327: ''|'contract'|'inside' (trend/chop filter)

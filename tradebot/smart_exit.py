@@ -22,7 +22,7 @@ class SmartExitConfig(ConfluenceConfig):
     time_stop_min_gain_pct: float = 2.0
     time_stop_bars_post: int = 0  # exp319: 0 = off; era-gated time stop (post-2022 only)
     time_stop_min_gain_pct_post: float = 0.0  # exp319: gain th for era-gated time stop
-    midhold_cut_bars: int = 4  # exp321 BAKE #54: cut losers-only at bar 4
+    midhold_cut_bars: int = 0  # exp321 BAKE #54 was 4; exp342 UN-BAKED: honest lenses flip (real -6,824.38, real+intrinsic -6,552.19). Re-enable: fx midhold_cut_bars=4
     midhold_cut_th_pct: float = -1.0  # exp321 BAKE #54: premium below entry*(1+th/100) at bar K -> exit
     midhold_cut_vix_th: float = 20.0  # exp321 BAKE #54: sirf high-VIX regime (prior-day close > 20)
     midhold_np_bars: int = 0  # exp323: 0=off; no-progress cut — bar K tak peak < peak_th AND premium < entry -> exit
