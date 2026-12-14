@@ -155,7 +155,7 @@ TH_MAX = float(OV.get("th_max", 0.0))  # exp333: theta regime <= X
 CUT1530_BARS = int(OV.get("cut1530_bars", 0))  # exp334: 0=off; exit ALL open positions jab din ke remaining bars <= X (6 = 15:30 ET eq; real ATM 0DTE theta-bleed sach: 15:30->close median -8..-49 pct)
 CUT1530_VIX = float(OV.get("cut1530_vix", 0.0))  # exp334: 0=off; cut1530 sirf jab prior-day FRED VIX close > X (BAKE #54 pattern)
 LATE_BLOCK_BARS = int(OV.get("late_block_bars", 0))  # exp334: 0=off; no NEW entries jab remaining bars <= X (late premium has least recovery time)
-EOD_SETTLE = str(OV.get("eod_settle", ""))  # exp337: ''=off; 'synth' = din ke LAST bar pe open 0DTE position force-settle (real 0DTE expiry pe marta hai; sim me overnight carry +9.8k phantom tha = 35pct of profit)
+EOD_SETTLE = str(OV.get("eod_settle", ""))  # exp337: ''=off; 'synth' = din ke LAST bar pe open 0DTE position force-settle (real 0DTE expiry pe marta hai; sim me overnight carry +9.8k phantom tha = 35pct of profit); exp338: 'intrinsic' = force-settle at EXACT intrinsic (strike = entry-spot rounded to $1 grid, fill = max(0, |spot_close - strike|))
 REAL_R2_MARK = bool(OV.get("real_r2_mark", False))  # exp335: final-bar exits ko REAL ATM 0DTE r2 se mark karo (covered dino pe; synthetic close-run inflation naapne ke liye)
 _r2map = {}
 with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_optmin_r2.json.gz')) as _f2:
@@ -1345,6 +1345,7 @@ for bar in bars:
             _pos_open_i = bar_i
             _pos_p1530 = None
             _pos_mleft_e = (day_stats.get(dy, {}).get("nbars", 0) - j_in_day) * 5 if THETA_AWARE else None
+            _pos_strike = round(bar.close) if EOD_SETTLE == "intrinsic" else None  # exp338: SPY $1 strike grid, entry-spot se
         else:
             _pos_minlo = bar.low if _pos_minlo is None else min(_pos_minlo, bar.low)
         if REAL_R2_MARK and _pos_p1530 is None:  # exp335: 15:30-zone me pehla synthetic premium = real-1530 anchor
@@ -1388,7 +1389,7 @@ for bar in bars:
                 _cok = _pv10 is not None and _pv10 > CUT1530_VIX
             if _cok and _nbt > 0 and (j_in_day >= _nbt - CUT1530_BARS):
                 reason = "cut1530"
-        if not reason and EOD_SETTLE == "synth":  # exp337: 0DTE EOD settlement — din ke last bar pe force-close (overnight carry = phantom)
+        if not reason and EOD_SETTLE in ("synth", "intrinsic"):  # exp337/338: 0DTE EOD settlement — din ke last bar pe force-close (overnight carry = phantom)
             _nbt6 = day_stats.get(dy, {}).get("nbars", 0)
             if _nbt6 > 0 and j_in_day >= _nbt6:
                 reason = "eod_settle"
@@ -1425,9 +1426,13 @@ for bar in bars:
             res = broker.sell_option(pos.contract, pos.qty)
             _sh_trade_pnl = None
             if res.filled:
+                if EOD_SETTLE == "intrinsic" and reason == "eod_settle" and _pos_strike is not None \
+                        and open_side in ("call", "put"):  # exp338: EXACT intrinsic settlement (strike-tracked)
+                    res.premium = max(0.0, (bar.close - _pos_strike) if open_side == "call" else (_pos_strike - bar.close))
                 pnl = (res.premium - pos.entry_premium) * 100 * res.qty
                 _sh_fill = None
-                if THETA_AWARE and open_side in ("call", "put") and _pos_mleft_e is not None \
+                if THETA_AWARE and not (reason == "eod_settle" and EOD_SETTLE == "intrinsic") \
+                        and open_side in ("call", "put") and _pos_mleft_e is not None \
                         and naive(pos.entry_time).date() == ts.date():  # 0DTE: cross-day carries ko theta-mark nahi (alag ginenge)
                     _ths = "C" if open_side == "call" else "P"
                     _nbt5 = day_stats.get(dy, {}).get("nbars", 0)

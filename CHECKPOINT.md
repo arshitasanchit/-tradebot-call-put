@@ -7299,3 +7299,11 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - 3-lens consistency: synthetic / theta / settle — sab promoted bakes (52/54/56/57) ranking me tike. LEVELS: sach synthetic (+27.8k) aur theta-lens (-31.7k) ke beech; exact ke liye per-strike real marks chahiye.
 - Official EXACT (knob off) +6226.78/-210.36 PASS, pytest 130/130.
 - NEXT: exp338 per-strike settlement (strike track karke intrinsic settle) — phantom + intrinsic dono exact.
+
+## exp338 — per-strike EXACT intrinsic EOD settlement (commit pending)
+- eod_settle='intrinsic' (default-OFF): strike = round(entry-spot, $1 grid), settle fill = max(0, |close-strike|) — EXACT intrinsic, phantom carry + ATM-proxy dono khatam.
+- Official 101t: OFF +6,226.78/-210.36 EXACT PASS; intrinsic -14,311.52/-17,962.63 — sirf 5 settle trades (sab loss), formula 5/5 spot-verified.
+- 10y: intrinsic -173,155.67/-12,086.29 (4,304t); +no57 -173,216.41 -> BAKE #57 delta +60.74 (survives).
+- SACH: synthetic last-bar premium marks = dominant profit fiction. Theta-proxy ne -124.8k predict kiya tha, exact -173.2k nikla. Settled options avg $0.60 vs $1.00 paid (-40%) = exp334 real-data decay se match.
+- 3-lens FINAL: synthetic (inflated) / theta (proxy) / intrinsic (EXACT). Ranking valid, levels: sach sirf intrinsic me.
+- pytest 130/130 PASS. Bakes total 57 (unchanged).
