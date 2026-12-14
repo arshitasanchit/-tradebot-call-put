@@ -1530,5 +1530,31 @@
   },
   "finding": "exp338 -173k was an artifact of $1-flat entry + 8x-linear marks. Under real premiums + BS gamma marks the SAME entries are long-gamma scalps: 10x-21x bigger net, better DD ratio. Engine entries target convexity the linear mark hid. #57 wall_putroom flips negative under honest lens \u2014 re-rank of all bakes under prem_model='real' is next priority.",
   "entry_prem_range": "$0.94-$3.46 real vs $1.00 flat"
+ },
+ "exp340": {
+  "title": "failed-bakes revival: universal size-bridge (ub) + torch MLP sizer (ub_ml)",
+  "verdict": "ALL NO-BAKE \u2014 volume-truth reconfirmed twice",
+  "knobs": "ub={feat,th,mult_hi,mult_lo} universal day-size mult; ub_ml=true torch sizer (11-feat causal, default-OFF)",
+  "universal_bridges_10y_off_lens": {
+   "OFF base": "+27,798.75/-919.99",
+   "ivp80 hi-boost": "+16,428.87/-572.49",
+   "ivp20 lo-boost": "+18,033.99/-698.45",
+   "gex pos-boost": "+13,820.48/-466.47",
+   "gex neg-boost": "+9,984.66/-572.52",
+   "d0s": "+8,645.03/-636.68",
+   "th30": "+6,216.51/-506.33",
+   "tsr": "+12,851.53/-515.64",
+   "pw_d": "+3,717.36/-506.33",
+   "gap-up": "+8,820.77/-698.45",
+   "gap-dn": "+15,174.03/-549.56"
+  },
+  "torch": {
+   "setup": "day-pnl 2,115 din (chunk logs, net to-the-cent match); MLP 11-32-16-1, train 2016-21, OOS 2022-25",
+   "leaks_found": "ret1/5/20 day-close look-ahead (fixed by shift) -> phir chunk 21-day lookback impossible -> rets dropped",
+   "final_causal_OOS": "base +14,757 -> mult +14,805 (+0.3% FLAT)",
+   "sim_10y": "+26,629.13/-883.58 (net -4.2pct, DD +4pct) \u2014 NO edge"
+  },
+  "finding": "11/11 universal bridges: net DOWN 40-85pct, DD UP 24-49pct \u2014 koi bhi size-modulation failed gates ko profit-wise revive nahi karti (profit=VOLUME fir se). Torch sizer: OOS edge sirf leaked return-features se tha; causal+chunk-safe = flat/negative. ML gate bhi volume katta hai.",
+  "official": "OFF EXACT +6,226.78/-210.36 PASS; pytest 130/130; bakes 57 unchanged"
  }
 }

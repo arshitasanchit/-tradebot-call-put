@@ -353,6 +353,76 @@ if BOOST_SET or VTS_REF > 0.0 or AL_HOT_MULT > 0.0 or K2_LADDER:
 else:
     risk = AdaptiveRiskManager(RiskConfig(capital=10000.0, daily_loss_cap_pct=5.0), s, **RISK_KW)
 
+# exp340: universal size-bridge — failed GATE knobs ko size-modulator banao (block nahi, SAB entries pe mult)
+UB = OV.get("ub") or None
+_ub_cache = {"dy": None, "m": 1.0}
+MLW = None
+if OV.get("ub_ml"):
+    with open(os.path.join(%(repo)r, 'harness', 'data', 'spy_ml_sizer.json')) as _mlf:
+        MLW = json.loads(_mlf.read())
+def _ub_feat_val(feat):
+    if feat == "gap":
+        _tdo = day_stats.get(dy, {}).get("open")
+        _pdc = day_stats.get(days_seq[-2], {}).get("close") if len(days_seq) >= 2 else None
+        if _tdo and _pdc:
+            return (_tdo / _pdc - 1.0) * 100.0
+        return None
+    _oi = _bisect.bisect_left(_of_dates, dy) - 1
+    _of = _optf[_of_dates[_oi]] if _oi >= 0 else None
+    if _of is None:
+        return None
+    return _of.get(feat)
+def _ml_forward(x):
+    _h1 = [MLW["b1"][j] + sum(x[i] * MLW["w1"][j][i] for i in range(len(x))) for j in range(len(MLW["b1"]))]
+    _h1 = [v if v > 0 else 0.0 for v in _h1]
+    _h2 = [MLW["b2"][j] + sum(_h1[i] * MLW["w2"][j][i] for i in range(len(_h1))) for j in range(len(MLW["b2"]))]
+    _h2 = [v if v > 0 else 0.0 for v in _h2]
+    return MLW["b3"][0] + sum(_h2[i] * MLW["w3"][0][i] for i in range(len(_h2)))
+def _ub_ml_mult():
+    _oi = _bisect.bisect_left(_of_dates, dy) - 1
+    _of = _optf[_of_dates[_oi]] if _oi >= 0 else None
+    if _of is None:
+        return 1.0
+    _vi = _bisect.bisect_left(_sv10_dates, dy) - 1
+    if _vi < 0:
+        return 1.0
+    _v = [_of.get(f) for f in MLW["feats"][:10]]
+    _v.append(_season_vix[_sv10_dates[_vi]])
+    if any(x is None for x in _v):
+        return 1.0
+    _xn = [(_v[i] - MLW["mu"][i]) / MLW["sd"][i] for i in range(len(_v))]
+    _z = (_ml_forward(_xn) - MLW["ymu"]) / MLW["ysd"]
+    _m = 1.0 + MLW.get("k", 0.5) * _z
+    return max(MLW.get("lo", 0.5), min(MLW.get("hi", 1.5), _m))
+def _ub_mult():
+    if MLW is not None:
+        if _ub_cache["dy"] == dy:
+            return _ub_cache["m"]
+        _m = _ub_ml_mult()
+        _ub_cache["dy"] = dy
+        _ub_cache["m"] = _m
+        return _m
+    if not UB:
+        return 1.0
+    if _ub_cache["dy"] == dy:
+        return _ub_cache["m"]
+    _v = _ub_feat_val(UB.get("feat"))
+    if _v is None:
+        _m = 1.0
+    else:
+        _m = float(UB.get("mult_hi", 1.25)) if _v >= float(UB.get("th", 0.0)) else float(UB.get("mult_lo", 0.75))
+    _ub_cache["dy"] = dy
+    _ub_cache["m"] = _m
+    return _m
+_orig_ub_ps = risk.position_size
+def _ub_ps(premium, balance=None):
+    _q = _orig_ub_ps(premium, balance=balance)
+    _um = _ub_mult()
+    if _um != 1.0 and _q > 0:
+        return max(1, int(_q * _um))
+    return _q
+risk.position_size = _ub_ps
+
 # day-level context (causal): daily close/vol from 5m bars, dd_count rolling 25 CLOSED days
 day_stats = {}
 days_seq = []

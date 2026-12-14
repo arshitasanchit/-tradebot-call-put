@@ -7316,3 +7316,9 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - exp338 ka -173.2k ARTIFACT tha ($1-flat + 8x-linear marks) — exact intrinsic + $1 entries = wrong lens. Real lens pe engine long-gamma scalper hai; linear-8x mark ne convexity chupayi thi.
 - BAKE #57 FLIP: real+intrinsic lens pe delta -287.17 (un-bake candidate; synthetic +176.55, synth-settle +161.64, $1-intrinsic +60.74). Ranking lens-dependent — exp340 me sab promoted bakes re-rank.
 - Official EXACT +6,226.78/-210.36 PASS (knob off), pytest 130/130. Bakes 57 (unchanged, #57 flagged).
+
+## exp340 — failed-bakes revival: universal bridge + torch (sab NO-BAKE)
+- Universal size-bridge knob `ub` (feat/th/mult_hi/mult_lo, day-level, SAB entries): 11 runs (ivp 2, gex 2, d0s, th30, tsr, pw_d, gap 2) — SAB net cut 40-85pct, SAB DD improve 24-49pct (best DD: gex-pos -466.47). Volume-truth fir confirm: size-modulation se failed gate revive NAHI hote profit-wise.
+- Torch MLP day-sizer `ub_ml` (11-32-16-1, train 2016-21, OOS 2022-25, weights spy_ml_sizer.json): 2 leak pakde — (1) ret features day-close look-ahead, (2) chunk 21-day lookback impossible. Causal final: OOS flat (+0.3pct), sim 10y +26,629.13/-883.58 (net -4.2pct, DD +4pct) = NO edge.
+- ML gate bhi volume kaata (offline gate test OOS -36pct). Sizer bhi flat. Torch abhi ke lens me NO-BAKE.
+- Official EXACT +6,226.78/-210.36 PASS, pytest 130/130, bakes 57.
