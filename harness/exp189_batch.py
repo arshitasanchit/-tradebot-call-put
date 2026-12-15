@@ -1061,7 +1061,7 @@ if PREM_MODEL == "real":
             _sig *= PREM_SIG_SCALE
             _p = _bs_prem(_S, _K, _T, _sig, "-C-" in contract)
             return _Quote(premium=round(max(0.01, _p - PREM_SLIP * 0.5), 4))
-        return _Quote(premium=round(max(0.01, _prem_atm(_S, _m, dy) + PREM_SLIP * 0.5), 4))
+        return _Quote(premium=round(_prem_atm(_S, _m, dy) + PREM_SLIP * 0.5, 4))
     broker.get_option_premium = _real_gop
     _orig_buy_real = broker.buy_option
     def _buy_real_strike(contract, qty, premium, direction=None):

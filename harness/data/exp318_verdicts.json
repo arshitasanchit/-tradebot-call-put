@@ -1642,7 +1642,7 @@
  },
  "exp344": {
   "title": "real-mark model validation: spread/slippage + sigma sensitivity attack",
-  "verdict": "MODEL FRAGILE - era-1 (8 bakes retire) DEFERRED; ivp-tilt waiver moot",
+  "verdict": "MODEL FRAGILE (FINAL, clean) - era-1 DEFERRED; STRESS-GATE standing rule ACTIVE; bakes 54 unchanged",
   "knobs": {
    "prem_slip": "spread $ per side (entry +s/2 ask, exit -s/2 bid), default 0",
    "prem_sig_scale": "sigma_eff multiplier on position marks, default 1.0"
@@ -1685,6 +1685,10 @@
    }
   },
   "breakeven": "sigma scale ~0.97-0.98; slip tolerance < $0.10/side",
-  "conclusion": "+597k edge 5% sigma error pe -70%, 10% pe flip; $0.10/side spread pe flip; sig+15% pe 5.7x explosive (P&L vol-mark dominated, not skill-dominated). 8-bake flips SUSPECT (not confirmed) - bakes 54 unchanged, sab baked. Next: real intraday minute marks (exp334 data) before any era change."
+  "conclusion": "+597k edge 5% sigma error pe -70%, 10% pe flip; $0.10/side spread pe flip; sig+15% pe 5.7x explosive (P&L vol-mark dominated, not skill-dominated). 8-bake flips SUSPECT (not confirmed) - bakes 54 unchanged, sab baked. Next: real intraday minute marks (exp334 data) before any era change.",
+  "floor_check": "entry max(0.01,...) floor hatake clean rerun: rl_slip005b +452,212.44 / rl_slip010b -127,953.65 / rl_ri_slip005b -171,707.63 \u2014 sab digit-by-digit identical, floor artifact ZERO, numbers CLEAN",
+  "ri_slip_flip": "NEW: real+intrinsic lens bhi slip $0.05/side pe FLIP (+283,013.82 \u2192 -171,707.63, worstDD -14,717) \u2014 settlement lens slip-se aur bhi fragile (threshold-cascade: entry prem +2.5% se pct-exits/stops mass-shift)",
+  "combined": "conservative combo slip0.05+sig0.95: -176,661.42 \u2014 koi real lens conservatism survive nahi karta",
+  "stress_gate": "FUTURE BAKES KA GATE (mandatory): (1) official EXACT +6,207.80/-217.35; (2) 10y synthetic non-flip vs +27,475.29/-937.19; (3) real+intrinsic lens non-flip; (4) prem_slip 0.05 stress non-flip; (5) prem_sig_scale 0.95+1.15 stress non-flip (real-mark lens use ho to). Real-mark BS lens AKELA kabhi bake-adjudicator nahi. Live warning: spread > $0.05/side pe koi lens edge nahi bachta \u2014 live spread guard critical (sim bake nahi)."
  }
 }

@@ -7359,3 +7359,11 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - Break-even sigma scale ≈0.97 — 2-3% calibration error tolerable, 5% −70%, 10% flip.
 - Verdict: +597k edge vol-mark dominated hai, skill-dominated nahi. 8-bake LOO flips SUSPECT (not confirmed) — bakes 54 sab UNCHANGED baked. ivp-tilt waiver moot (+1M same fragile marks pe).
 - Next (exp345): real intraday minute marks (optionsDX 1-min SPY CSVs / ThetaData free tier) → BS sigma_eff marks replace → phir LOO flip re-test honest marks pe.
+
+### exp344 FINAL (clean re-verify + stress-gate apply)
+- Floor-check: entry `max(0.01,...)` floor hatake rerun — teeno numbers digit-by-digit identical → floor artifact ZERO, exp344 numbers CLEAN.
+- NEW finding: real+intrinsic lens slip $0.05/side pe bhi FLIP (+283,013.82 → −171,707.63, worstDD −14,717) — settlement lens slip-se sabse fragile (entry prem +2.5% → pct-exits/stops threshold-cascade).
+- Conservative combo (slip0.05 + sig0.95): −176,661.42 — koi real lens conservatism survive nahi karta.
+- **STRESS-GATE (standing rule, sab future bakes pe mandatory):** (1) official EXACT +6,207.80/−217.35; (2) 10y synthetic non-flip +27,475.29/−937.19; (3) real+intrinsic non-flip; (4) `prem_slip:0.05` stress non-flip; (5) `prem_sig_scale` 0.95/1.15 stress non-flip. Real-mark BS lens akela kabhi adjudicator nahi.
+- Live warning (sim bake nahi): spread > $0.05/side pe koi lens edge nahi bachta — live trading me spread guard existential hai.
+- Profit/loss safety: baseline + bakes 54 UNTOUCHED (profit side safe); koi fragile-lens change nahi (loss side safe). Knobs default no-op.
