@@ -7445,3 +7445,5 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - exp350 (COMPLETE, NO BAKE): yahoo vol-family battery 8/8 SAB REFUTED (ts-calm/stress/invert, vr-calm/spike, skew-low/high; deltas -324..-26,079 vs base +26,264.13) — index vol-family (VIX/VIX3M/VVIX/SKEW) informational, tradable nahi; knobs default-off; results harness/data/exp350_battery_results.json
 
 - exp351 (CLOSED, 1 UN-BAKE): #46 bs_tp_bridge un-baked — user waiver REJECTED, honest-lens authority (5th confirm #40/#55 ke saath). Official 99t +5,836.26/58.6%/-216.12 (dd BETTER), 10y +24,025.34/-937.19. Bakes 55 total / 48 active. pytest 130/130.
+
+- exp352 (BATCH-1 CLOSED, 1 UN-BAKE): honest strad1-lens LOO — wmorning #41 MEGA-PASS (+501,309), barsfriend #48 PASS (+114,969), crashfade/upgap weak PASS; lateup_block FLIP (−204,700 honest) -> UN-BAKED. Official EXACT unchanged; syn 10y +20,402.41/-828.42 (dd IMPROVED); honest base +1,287,196.51. Bakes 47/55. pytest 130/130.
