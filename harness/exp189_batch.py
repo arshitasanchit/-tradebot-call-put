@@ -201,7 +201,7 @@ VIXBAND_SIZE = OV.get("vix_band_size") or None  # exp325
 DAILY_STOP_PNL = float(OV.get("daily_stop_pnl", 0.0))  # exp326 BAKE #56 was -175 default-ON; exp342 UN-BAKED: honest lenses MAHA-flip (real -466,980.79, real+intrinsic -77,268.05 — daily-stop rebound-gamma dinon ko block karta tha, DD bhi worse). Re-enable: {"daily_stop_pnl": -175.0}
 STREAK_SIZE_TH = int(OV.get("streak_size_th", 0))  # exp326: lagatar N losses
 STREAK_SIZE_MULT = float(OV.get("streak_size_mult", 0.5))
-NR7_BOOST = float(OV.get("nr7_boost", 1.5))  # exp346 BAKE #58 (YouTube NR7 seekh): qty mult jab PREV closed day = narrowest range of last 7; 10y +152.09/DD same, saare honest lenses + (RI +92k, slip +6.5k, sig0.95 +7.8k, sig1.15 +35k, RI+slip +4k); official synthetic -138 (naya +6,069.74/-218.10). Revert: {"nr7_boost": 1.0}
+NR7_BOOST = float(OV.get("nr7_boost", 1.0))  # exp346 BAKE #58 was 1.5 default-ON; exp353 UN-BAKED: honest strad1-lens LOO +34,194.10 FLIP (syn +152 was sim-inflation; exp346 RI/slip/sig lenses ne miss kiya, strad1 pakda). Re-enable: {"nr7_boost": 1.5}
 NR7_VIX = float(OV.get("nr7_vix", 0.0))  # exp346: 0=off; nr7 boost sirf jab prior-day FRED VIX close > X (REFUTED: gain calm-VIX me hai, gate ulta karta hai -420)
 NR7_SIDE = str(OV.get("nr7_side", ""))  # exp346: ''|'call'|'put' — boost ek side tak seemit
 INSIDE_BOOST = float(OV.get("inside_boost", 1.0))  # exp346: prev closed day inside-bar (high<prev high, low>prev low)
