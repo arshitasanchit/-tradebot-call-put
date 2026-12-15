@@ -169,6 +169,12 @@ VIXBAND_SIZE = OV.get("vix_band_size") or None  # exp325
 DAILY_STOP_PNL = float(OV.get("daily_stop_pnl", 0.0))  # exp326 BAKE #56 was -175 default-ON; exp342 UN-BAKED: honest lenses MAHA-flip (real -466,980.79, real+intrinsic -77,268.05 — daily-stop rebound-gamma dinon ko block karta tha, DD bhi worse). Re-enable: {"daily_stop_pnl": -175.0}
 STREAK_SIZE_TH = int(OV.get("streak_size_th", 0))  # exp326: lagatar N losses
 STREAK_SIZE_MULT = float(OV.get("streak_size_mult", 0.5))
+NR7_BOOST = float(OV.get("nr7_boost", 1.5))  # exp346 BAKE #58 (YouTube NR7 seekh): qty mult jab PREV closed day = narrowest range of last 7; 10y +152.09/DD same, saare honest lenses + (RI +92k, slip +6.5k, sig0.95 +7.8k, sig1.15 +35k, RI+slip +4k); official synthetic -138 (naya +6,069.74/-218.10). Revert: {"nr7_boost": 1.0}
+NR7_VIX = float(OV.get("nr7_vix", 0.0))  # exp346: 0=off; nr7 boost sirf jab prior-day FRED VIX close > X (REFUTED: gain calm-VIX me hai, gate ulta karta hai -420)
+NR7_SIDE = str(OV.get("nr7_side", ""))  # exp346: ''|'call'|'put' — boost ek side tak seemit
+INSIDE_BOOST = float(OV.get("inside_boost", 1.0))  # exp346: prev closed day inside-bar (high<prev high, low>prev low)
+WINSTREAK_TH = int(OV.get("winstreak_th", 0))  # exp346: lagatar N wins -> size-UP (anti-martingale seekh); 0=off
+WINSTREAK_MULT = float(OV.get("winstreak_mult", 1.0))
 REGIME_VETO_MODE = str(OV.get("regime_veto_mode", ""))  # exp327: ''|'contract'|'inside' (trend/chop filter)
 REGIME_CT = float(OV.get("regime_ct", 0.75))  # yesterday range < CT*avg5 -> chop flag
 REGIME_ET = float(OV.get("regime_et", 1.25))  # yesterday range > ET*avg5 -> trend flag
@@ -455,6 +461,13 @@ for bar in bars:
 prev_close = None
 prev_vol = None
 dd_hist = []
+NR7_MAP, INSIDE_MAP = {}, {}  # exp346: per-day True jab PREV closed day NR7 / inside-bar
+for _i in range(8, len(days_seq)):
+    _pr = day_hilo[days_seq[_i - 1]]
+    _rngs = [day_hilo[days_seq[_j]][0] - day_hilo[days_seq[_j]][1] for _j in range(_i - 7, _i)]
+    NR7_MAP[days_seq[_i]] = (_pr[0] - _pr[1]) <= min(_rngs)
+    _pp = day_hilo[days_seq[_i - 2]]
+    INSIDE_MAP[days_seq[_i]] = _pr[0] < _pp[0] and _pr[1] > _pp[1]
 for dy in days_seq:
     st = day_stats[dy]
     if prev_close:
@@ -1098,6 +1111,7 @@ _bf_daycount = 0
 _bf_break = False
 last_trade_win = False
 _exp_streak = 0  # exp326
+_win_streak = 0  # exp346
 _day_hi = None  # exp327 regime tracking
 _prev_day_close = None  # exp328 gap tracking
 _day_last_close = None
@@ -1128,6 +1142,9 @@ entries_bsneg = 0
 entries_open20 = 0
 entries_dow = 0
 entries_lunch = 0
+entries_nr7 = 0
+entries_inside = 0
+entries_wstreak = 0
 entries_wm = 0
 entries_crashfade = 0
 entries_upgap = 0
@@ -1599,6 +1616,7 @@ for bar in bars:
                 trades.append(pnl)
                 last_trade_win = pnl > 0
                 _exp_streak = 0 if pnl > 0 else _exp_streak + 1  # exp326
+                _win_streak = _win_streak + 1 if pnl > 0 else 0  # exp346
                 _exp_day_pnl[dy] = _exp_day_pnl.get(dy, 0.0) + pnl  # exp326
                 if entry_upday:
                     upday_trade_pnls.append(pnl)
@@ -2220,6 +2238,20 @@ for bar in bars:
                             break
             if STREAK_SIZE_TH and _exp_streak >= STREAK_SIZE_TH and qty > 0:  # exp326
                 qty = max(1, int(qty * STREAK_SIZE_MULT))
+            if NR7_BOOST != 1.0 and NR7_MAP.get(dy) and qty > 0:  # exp346
+                _nr7_ok = True
+                if NR7_VIX > 0.0:
+                    _nr7_vix = _M15_VIX["fn"](dy) if _M15_VIX.get("fn") else None
+                    _nr7_ok = (_nr7_vix is not None and _nr7_vix > NR7_VIX)
+                if _nr7_ok and (not NR7_SIDE or (NR7_SIDE == "call" and dd.value == "call") or (NR7_SIDE == "put" and dd.value == "put")):
+                    qty = max(1, int(qty * NR7_BOOST))
+                    entries_nr7 += 1
+            if INSIDE_BOOST != 1.0 and INSIDE_MAP.get(dy) and qty > 0:  # exp346
+                qty = max(1, int(qty * INSIDE_BOOST))
+                entries_inside += 1
+            if WINSTREAK_TH and _win_streak >= WINSTREAK_TH and qty > 0:  # exp346
+                qty = max(1, int(qty * WINSTREAK_MULT))
+                entries_wstreak += 1
             _regime_hit = ((REGIME_BOOST_ON == 'trend' and _regime_trend) or
                            (REGIME_BOOST_ON == 'chop' and _regime_chop) or
                            (REGIME_BOOST_ON == 'inside' and _regime_inside))
@@ -2383,6 +2415,9 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_open20=entries_open20,
            entries_dow=entries_dow,
            entries_lunch=entries_lunch,
+           entries_nr7=entries_nr7,
+           entries_inside=entries_inside,
+           entries_wstreak=entries_wstreak,
            entries_wm=entries_wm,
            entries_crashfade=entries_crashfade,
            entries_upgap=entries_upgap,

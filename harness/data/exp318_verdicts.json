@@ -1752,5 +1752,66 @@
    }
   },
   "conclusion": "YouTube seekh me bhi wahi universal sach: har block/gate volume kaatta hai, net girta hai. c1530v variant DD improve karta hai (-750 vs -937) par net -1,485 \u2014 dd-bar rule (net rise AND dd same/better) fail. Sab knobs default-OFF, baseline untouched, bakes 54."
+ },
+ "exp346": {
+  "title": "deep-mining round-2: NR7/inside/win-streak boosts \u2014 BAKE #58 nr7_boost 1.5 (pehla YouTube-seekh bake)",
+  "verdict": "BAKE #58 lag gaya: nr7_boost 1.5 default-ON; inside_boost/winstreak NO-BAKE; bakes 55",
+  "results_10y": {
+   "nr7_boost 1.5": {
+    "net": 27627.38,
+    "dd": -937.19,
+    "delta": 152.09,
+    "verdict": "BAKE #58"
+   },
+   "nr7_boost 2.0": {
+    "net": 27523.05,
+    "delta": 47.76,
+    "verdict": "positive (plateau)"
+   },
+   "nr7_boost 1.75": {
+    "net": 27561.05,
+    "delta": 85.76
+   },
+   "nr7_boost 1.25": {
+    "net": 27535.86,
+    "delta": 60.57
+   },
+   "inside_boost 1.5": {
+    "net": 26006.73,
+    "delta": -1468.56,
+    "verdict": "CUT"
+   },
+   "winstreak 2/1.25": {
+    "net": 24701.06,
+    "delta": -2774.23,
+    "verdict": "CUT"
+   },
+   "winstreak 3/1.5": {
+    "net": 27029.55,
+    "delta": -445.74,
+    "verdict": "CUT"
+   },
+   "combo nr7+ins+ws": {
+    "net": 25596.13,
+    "delta": -1879.16,
+    "verdict": "CUT"
+   }
+  },
+  "stress_gate_pass": {
+   "fresh_rerun_cache_check": "y346_nr715 deleted+rerun: +27,627.38 digit-identical CLEAN",
+   "real_intrinsic": "+283,013.82 -> +375,273.31 (+92,259)",
+   "slip005": "+452,212.44 -> +458,772.97 (+6,560)",
+   "sig095": "+177,556.90 -> +185,365.47 (+7,808)",
+   "sig115_10y": "+3,388,315.85 -> +3,423,610.89 (+35,295, DD -3973 -> -3770)",
+   "ri_plus_slip_worst": "-171,707.63 -> -167,711.43 (+3,996)",
+   "official_real": "+149,816.07 -> +150,560.44 (+744)"
+  },
+  "gate_refutations": {
+   "nr7_vix 20/18/22": "10y -420/-461/-210 \u2014 gain CALM-VIX me hai, VIX-gate ulta karta hai",
+   "nr7_side call/put": "official -72/-57 \u2014 koi side official-EXACT preserve nahi karta",
+   "era analysis": "30 pos chunks (+1,056) vs 30 neg (-904), scattered \u2014 era-gate curve-fit hota"
+  },
+  "official_change": "OLD +6,207.80/-217.35 (101t) -> NEW +6,069.74/-218.10 (99t, nr7 6 fires, int-qty rounding cascade); revert nr7_boost:1.0 = EXACT old verified",
+  "bakes": "55 (54 + #58)"
  }
 }

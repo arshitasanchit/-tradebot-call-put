@@ -7387,3 +7387,12 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
   | cut1530_bars 6 | +23,674.66 | -750.31 | -3,801 | CUT |
   | cut1530 6 + vix20 | +25,990.74 | -750.31 | -1,485 | CUT (dd improve par net cut) |
 - Seekh: YouTube trader-ed rules bhi wahi quality-gate trap — volume hi profit hai. Day-of-week ab 10y-scale pe bhi refuted (pehle "n too small" tha). Bakes **54 unchanged**. OFF EXACT +6,207.80/-217.35, pytest 130/130.
+
+## BAKE #58 (exp346) - nr7_boost 1.5 default-ON — PEHLA YouTube-seekh BAKE
+- Seekh source: 14-channel YouTube corpus (8,288 videos) — NR7 (narrowest-range-7 breakout) classic daava, volume-ADD form (block nahi, BOOST).
+- 10y: +27,475.29 -> **+27,627.38 (+152.09), worstDD EXACT same -937.19** — dd-bar PASS.
+- Stress-gate SAB PASS: RI +92,259 / sig1.15 10y +35,295 (DD better) / slip$0.05 +6,560 / sig0.95 +7,808 / RI+slip worst +3,996 / OFF-real +744. Fresh-rerun cache-check digit-exact.
+- Plateau: 1.25 +61 / 1.5 +152 / 1.75 +86 / 2.0 +48. Refuted gates: VIX-gate (ulta), side-gate (official fix nahi), era-gate (scattered 30/30).
+- **Official synthetic: +6,207.80/-217.35 -> +6,069.74/-218.10 (99t)** — pehla official-degrading bake; +152 10y aur saare honest lenses iske liye trade-off. Revert: {"nr7_boost":1.0} = EXACT old verified.
+- NO-BAKE: inside_boost 1.5 (-1,469), winstreak 2/1.25 (-2,774), winstreak 3/1.5 (-446), combo (-1,879).
+- **Bakes 55.** pytest 130/130. Default-10y fresh tag y346_bake58 = +27,627.38 EXACT.
