@@ -29,12 +29,16 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from verify84b import run  # noqa: E402
 
 # SAB baked sizing mults (risk: section, config.example.yaml se 1:1)
-RX = dict(round_near_mult=2.5, secret_mult=2.5, bullseye_mult=5.0,
+# exp355 honest strad1 overlay (10y LOO, harness/data/exp355_honest_overlay.json):
+# secret/tight_cross/bullseye/doji/gap_dn removal se performance IMPROVE hui
+# (deltas -694.67/-297.91/-230.15/-155.13/-81.53) — sim-leverage-8 IV-blind
+# lens me bakes the, honest per-day IV lens me fraud. UN-BAKED.
+RX = dict(round_near_mult=2.5, secret_mult=1.0, bullseye_mult=1.0,
           consec_loss_mult=1.0, consec_loss_th=2, crook_up_mult=2.0,
           operator_mult=2.0, gamma_expiry_mult=2.0, delta_fade_mult=2.0,
-          va_breakout_mult=2.0, tpo_single_mult=1.0, tight_cross_mult=1.5,
-          crowd_rush_mult=1.0, gap_dn_mult=2.0,
-          doji_mult=2.0, no_csd_mult=2.0)
+          va_breakout_mult=2.0, tpo_single_mult=1.0, tight_cross_mult=1.0,
+          crowd_rush_mult=1.0, gap_dn_mult=1.0,
+          doji_mult=1.0, no_csd_mult=2.0)
 
 # Official stack ke strategy-side overrides (strategy: section)
 BASE = dict(min_flags=1, bullseye_th=0.3, min_truth_score=3,

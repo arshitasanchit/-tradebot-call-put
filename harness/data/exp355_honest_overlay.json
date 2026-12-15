@@ -1,0 +1,56 @@
+{
+ "exp": "exp355 honest strad1 overlay 10y LOO (official engine, strad1/median lev-scale, chunk-sum)",
+ "overlay": {
+  "file": "harness/data/strad1_lev_scale.json",
+  "days": 906,
+  "dte1_filter": 1
+ },
+ "baseline": {
+  "trades": 728,
+  "net": 12338.4,
+  "worst_dd": -3396.39,
+  "chunks_ok": 60
+ },
+ "variants": {
+  "no_gap_dn": {
+   "trades": 729,
+   "net": 12419.93,
+   "worst_dd": -3396.39,
+   "chunks_ok": 60,
+   "delta": -81.53,
+   "verdict": "UN-BAKE CONFIRMED (honest overlay)"
+  },
+  "no_doji_boost": {
+   "trades": 728,
+   "net": 12493.53,
+   "worst_dd": -3396.39,
+   "chunks_ok": 60,
+   "delta": -155.13,
+   "verdict": "UN-BAKE CONFIRMED (honest overlay)"
+  },
+  "no_bullseye": {
+   "trades": 728,
+   "net": 12568.55,
+   "worst_dd": -3396.39,
+   "chunks_ok": 60,
+   "delta": -230.15,
+   "verdict": "UN-BAKE CONFIRMED (honest overlay)"
+  },
+  "no_tight_cross": {
+   "trades": 728,
+   "net": 12636.31,
+   "worst_dd": -3387.91,
+   "chunks_ok": 60,
+   "delta": -297.91,
+   "verdict": "UN-BAKE CONFIRMED (honest overlay)"
+  },
+  "no_secret": {
+   "trades": 729,
+   "net": 13033.07,
+   "worst_dd": -3391.09,
+   "chunks_ok": 60,
+   "delta": -694.67,
+   "verdict": "UN-BAKE CONFIRMED (honest overlay)"
+  }
+ }
+}

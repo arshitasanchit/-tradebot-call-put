@@ -1,55 +1,55 @@
 {
- "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp354",
- "next_exp": "exp355",
- "last_round_name": "exp354 RX-12 10y LOO audit phase-1 (synthetic lens, 60 chunks): 7 KEEP / 5 un-bake candidates (secret -415, tight_cross -169, doji -77, bullseye -75, gap_dn -47)",
- "last_round_commit": "8a24bd1",
+ "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
+ "last_exp": "exp355",
+ "next_exp": "exp356",
+ "last_round_name": "exp355 honest strad1 overlay 10y LOO (906d dte1==1 lev-scale): SAB 5 candidates UN-BAKE CONFIRMED (secret -694.67 worst, tight_cross -297.91, bullseye -230.15, doji -155.13, gap_dn -81.53) -> sab un-baked",
+ "last_round_commit": "exp355-close",
  "last_housekeeping": "exp350 battery done: 5 pending runs complete (tsinvert/vrcalm/vrspike/skewlow/skewhigh), results harness/data/exp350_battery_results.json; knobs yfts/yfvr/yfskew remain default-off; baseline UNTOUCHED",
  "official_baseline": {
   "trades": 101,
-  "net": 5979.57,
+  "net": 4293.06,
   "win": 59.4,
-  "dd": -214.04,
-  "note": "post-nr7-un-bake EXACT (+143.31 net, dd -2.08 better vs post-#46)"
+  "dd": -176.9,
+  "note": "post-exp355 un-bake x5 EXACT (net -1686.51 honest cost, dd -37 better vs post-exp353)"
  },
- "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
+ "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
- "data_note": "exp350 yfts/yfvr/yfskew knobs wired default-off in exp189_batch worker; driver ab repo me: harness/exp338_driver.py; 10y syn base +26,264.13/-937.19 (4,305t); honest lens +1,068,616.07/-8,134.53 (4,051t)",
- "next_action": "exp355: phase-2 — official engine me honest strad1 overlay (per-day leverage scaling from optionsDX strad1/strad30) -> 5 un-bake candidates ka honest verdict -> phir un-bake decisions",
+ "data_note": "exp355 overlay infra: PaperBroker day_lev_scale + HARNESS_LEV_SCALE_JSON (default-off EXACT-verified) + harness/data/strad1_lev_scale.json (906d); 10y syn base +19,537.63/-780.98 (4,415t, unba5); honest lens +1,321,390.61/-8,492.76 (4,145t, exp353-run)",
+ "next_action": "exp356: SACH CARD round \u2014 single canonical honest ranking table (sab bakes ek table me honest evidence ke saath) -> phir Alpaca paper keys (user-side) -> forward paper validation",
  "pending_user": [
-  "key rotation (Alpaca x2 + Databento) — Alpaca free paper keys user se",
+  "key rotation (Alpaca x2 + Databento) \u2014 Alpaca free paper keys user se",
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
  "concept_watchlist_10y": {
-  "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga — per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
+  "_batch_rule": "USER ORDER (exp167 round): SAB watchlist items EK SAATH test honge jab 10y re-verify round hoga \u2014 per-item alag rounds nahi. Round me har item ka official-stack tag-scan/screen + era-split hoga, results staged json me.",
   "items": [
    "doji 2x (n=5)",
    "no-CSD 2x (n=10)",
    "Z_sup (n=2, exp110)",
    "displacement PUT (exp108)",
-   "DIV_bull_call (n=2, exp112 — 69% window pe 2/2 +268.24 monster-free)",
-   "OP_below (n=6, exp115 — 83.3% WR avg +244, open-price ke niche entries)",
+   "DIV_bull_call (n=2, exp112 \u2014 69% window pe 2/2 +268.24 monster-free)",
+   "OP_below (n=6, exp115 \u2014 83.3% WR avg +244, open-price ke niche entries)",
    "vairagya (exp67)",
    "ORB (exp106)",
    "LOG_tail (watchlist se)",
    "T6/T7 (watchlist se)",
    "H1 (watchlist se)",
    "sanity (watchlist se)",
-   "cycle-timing gate (Kaufman Ch11, exp143 note — no clean trigger, stat-power insufficient 58d)",
-   "10y re-verify DONE (exp189: 10 gate-bakes LOO — block_call_after/entry_vol_dead/gap_dip massive carriers; tight_cross/gamma_fri removal-candidates exp190 ke liye)",
+   "cycle-timing gate (Kaufman Ch11, exp143 note \u2014 no clean trigger, stat-power insufficient 58d)",
+   "10y re-verify DONE (exp189: 10 gate-bakes LOO \u2014 block_call_after/entry_vol_dead/gap_dip massive carriers; tight_cross/gamma_fri removal-candidates exp190 ke liye)",
    "2022+ era sub-audit: kaunse bakes recent-era carriers hai (era159 results ke saath merge)",
-   "IBD Distribution-Day count gate (exp169 repo-sweep — SPY close -0.2%+ on higher volume count -> top-regime context)",
-   "FTD Follow-Through Day (O'Neil, exp169 repo-sweep — selloff ke baad day 4+ pe +1.25% gain on higher volume -> bottom-confirmation context)",
+   "IBD Distribution-Day count gate (exp169 repo-sweep \u2014 SPY close -0.2%+ on higher volume count -> top-regime context)",
+   "FTD Follow-Through Day (O'Neil, exp169 repo-sweep \u2014 selloff ke baad day 4+ pe +1.25% gain on higher volume -> bottom-confirmation context)",
    "loss-cooldown CLOSED (exp189: 10y -272, no-edge)",
    "POSTLOSS-BOOST CLOSED (exp189: 10y consec1.25 -92 / 1.5 -200, no-edge)",
-   "P12 pockets BAKED #35 (exp189: 10y +5430.90 dono eras up, dd better, official EXACT no-op — pocket_block default ON)",
-   "VIX prev-crash block CLOSED (exp189 root-cause: official-window prev-crash trades WINNERS +684.70 — poison era-dependent, current regime inverted)",
+   "P12 pockets BAKED #35 (exp189: 10y +5430.90 dono eras up, dd better, official EXACT no-op \u2014 pocket_block default ON)",
+   "VIX prev-crash block CLOSED (exp189 root-cause: official-window prev-crash trades WINNERS +684.70 \u2014 poison era-dependent, current regime inverted)",
    "blocked_days mechanism DONE (parked infra, tested)",
-   "bake-removal candidates (exp189 LOO): tight_cross_sep (+634 10y bina), gamma_expiry_weekdays (+222) — exp190 me official+10y removal-bar check",
+   "bake-removal candidates (exp189 LOO): tight_cross_sep (+634 10y bina), gamma_expiry_weekdays (+222) \u2014 exp190 me official+10y removal-bar check",
    "gamma_fri removal BAKE-REMOVED #36 (exp190: official +4.87 no-harm, 10y +222 dono eras better, same trades)",
    "tight_cross removal CLOSED (exp190: official -82.08, bake retained)"
   ],
-  "note_10y_audit": "NOTE exp156+157: 10y audit FAIL (13/30; 120-chunk fast re-run 59/120 — verdict same, era-specific confirmed) — watchlist items ab bhi sirf recent-window verified; batch re-verify hi inka final verdict dega"
+  "note_10y_audit": "NOTE exp156+157: 10y audit FAIL (13/30; 120-chunk fast re-run 59/120 \u2014 verdict same, era-specific confirmed) \u2014 watchlist items ab bhi sirf recent-window verified; batch re-verify hi inka final verdict dega"
  },
  "read_order": [
   "harness/STATE.json (ye file - resume point)",
@@ -63,7 +63,7 @@
  "rules_fixed": [
   {
    "name": "ROOT-CAUSE CHAIN RULE (FIXED, user order exp174 ke baad)",
-   "rule": "Jab bhi koi result (loss/bleed/anomaly/edge) dikhe, cause ka cause ka cause = CORE tak khodo. Har layer pe 'ye KYU ho raha hai?' Continue finding tabhi rukegi jab (a) CORE CAUSE mile jisme hate-able action ho (block/filter/sizing), ya (b) PROOF ho ki aur gehra layer nahi hai. Final decision (pass/fail, bake/no-bake) CORE ke BAAD hi hoga — symptom-layer pe kabhi nahi.",
+   "rule": "Jab bhi koi result (loss/bleed/anomaly/edge) dikhe, cause ka cause ka cause = CORE tak khodo. Har layer pe 'ye KYU ho raha hai?' Continue finding tabhi rukegi jab (a) CORE CAUSE mile jisme hate-able action ho (block/filter/sizing), ya (b) PROOF ho ki aur gehra layer nahi hai. Final decision (pass/fail, bake/no-bake) CORE ke BAAD hi hoga \u2014 symptom-layer pe kabhi nahi.",
    "evidence": "exp172 symptom (ema_breach bleed) -> exp173 exit-side myth-test (fail = cause ENTRY hai) -> exp174 entry forensics (toxic pocket voldead AND gapdip) -> BAKE #33 (10y +2889). Contrast: exp173 TP15 symptom-fix official jeeta, 10y haara.",
    "added_after_exp": 174
   },
@@ -75,19 +75,19 @@
   },
   {
    "name": "MID-ROUND BACKUP RULE (FIXED, exp221-bridge loss ke baad; AGENTS.md #1b)",
-   "rule": "Round ke andar ka kaam bhi GitHub-durable ho — sirf /tmp staged nahi. 4 trigger points par chhota commit + full-URL push master: (1) surgery + EXACT verify pass, (2) har staged results JSON ko harness/data/ me copy karke, (3) har milestone decision (bar pass/fail, bake/no-bake, CORE milna), (4) session end/user-ruko par [mid-round] WIP commit + STATE.json next_action me exact resume-point. Mid-round commits [mid-round] prefix se; round-close final commit poora data-curve wala.",
+   "rule": "Round ke andar ka kaam bhi GitHub-durable ho \u2014 sirf /tmp staged nahi. 4 trigger points par chhota commit + full-URL push master: (1) surgery + EXACT verify pass, (2) har staged results JSON ko harness/data/ me copy karke, (3) har milestone decision (bar pass/fail, bake/no-bake, CORE milna), (4) session end/user-ruko par [mid-round] WIP commit + STATE.json next_action me exact resume-point. Mid-round commits [mid-round] prefix se; round-close final commit poora data-curve wala.",
    "evidence": "exp221-bridge: worker surgery (log_meta/pdchg/upday_block gates) + meta separator-study + honest-path sirf /tmp me thi, session end = sab lost. Ek bhi commit hota to resume zero-cost hota. Look-ahead bug waise bhi redo mangta tha, par evidence loss hua.",
    "added_after_exp": 221
   },
   {
    "name": "ZERO-LOSS IMPORT RULE (FIXED, 4-item ledger ke baad; AGENTS.md #1c + RESTORE.md G)",
-   "rule": "Har session-start + round-close par IMPORT SWEEP: naya aaya = repo-durable ya UNIMPORTABLE LEDGER (RESTORE.md G) me tracked — teesra state nahi. (1) uploads session-ephemeral → dataset RAW aate hi books/ ya harness/data/ me copy; (2) fetch → RAW bytes turant commit (sirf derived nahi); (3) /tmp inventory → reusable commit, discard bhi ledger-line; (4) scripts+results har round commit; (5) non-importable → G-ledger me KYA/KYUN/RECOVERY/OWNER, user-close tak khuli.",
-   "evidence": "exp221-bridge (surgery sirf /tmp) + 4-item ledger (/tmp exp188 copies, Alpaca raw bytes, transcript datasets re-attach, exp1-81 micro-records) — common root: 'baad me commit kar lunga' + ephemeral storage pe raw.",
+   "rule": "Har session-start + round-close par IMPORT SWEEP: naya aaya = repo-durable ya UNIMPORTABLE LEDGER (RESTORE.md G) me tracked \u2014 teesra state nahi. (1) uploads session-ephemeral \u2192 dataset RAW aate hi books/ ya harness/data/ me copy; (2) fetch \u2192 RAW bytes turant commit (sirf derived nahi); (3) /tmp inventory \u2192 reusable commit, discard bhi ledger-line; (4) scripts+results har round commit; (5) non-importable \u2192 G-ledger me KYA/KYUN/RECOVERY/OWNER, user-close tak khuli.",
+   "evidence": "exp221-bridge (surgery sirf /tmp) + 4-item ledger (/tmp exp188 copies, Alpaca raw bytes, transcript datasets re-attach, exp1-81 micro-records) \u2014 common root: 'baad me commit kar lunga' + ephemeral storage pe raw.",
    "added_after_exp": 221
   },
   {
    "name": "UNIVERSAL MANTRA (FIXED, user ratified exp303 ke baad; AGENTS.md #9)",
-   "rule": "SABSE UPAR-WALA MASTER RULE — bake-koshish -> pass = BAKE (bake-bar 5/5 + MASTER BAKE GAUNTLET); fail -> cause -> apply -> fail -> cause-ka-cause -> apply... till CORE; beech me learning = turant apply -> fail -> cause till core -> nested learnings same recursion; ek approach fail = ILAAJ second approach, SAARE alternatives exhaust tak; sab exhaust + causes-till-core + learnings-applied ke baad bhi fail = documented FINAL FAIL par SETU NO-EXIT BRIDGE-PENDING. SCOPE UNIVERSAL: har book page/diagram/formula/tinka + books ke alawa sab kuch (chat ka har element/learning). Existing avatars (BOOK MANTRA 2b, SETU CHAKRA 7, ILAAJ CHAKRA 8, SEEKH-CHAKRA exp278) = iske special cases. Mantra chalana = fishing license nahi, quality dwar bake-bar 5/5 + MASTER BAKE GAUNTLET.",
+   "rule": "SABSE UPAR-WALA MASTER RULE \u2014 bake-koshish -> pass = BAKE (bake-bar 5/5 + MASTER BAKE GAUNTLET); fail -> cause -> apply -> fail -> cause-ka-cause -> apply... till CORE; beech me learning = turant apply -> fail -> cause till core -> nested learnings same recursion; ek approach fail = ILAAJ second approach, SAARE alternatives exhaust tak; sab exhaust + causes-till-core + learnings-applied ke baad bhi fail = documented FINAL FAIL par SETU NO-EXIT BRIDGE-PENDING. SCOPE UNIVERSAL: har book page/diagram/formula/tinka + books ke alawa sab kuch (chat ka har element/learning). Existing avatars (BOOK MANTRA 2b, SETU CHAKRA 7, ILAAJ CHAKRA 8, SEEKH-CHAKRA exp278) = iske special cases. Mantra chalana = fishing license nahi, quality dwar bake-bar 5/5 + MASTER BAKE GAUNTLET.",
    "evidence": "SETU CHAKRA (exp297a bars-friend BAKE #48 no-exit proof), ILAAJ TWO WHEELS (exp301 C1-C5, exp303 C6-C9), BOOK MANTRA FINAL-CAUSE closure (2b-M3, books 1-3 804/804 pages terminal)",
    "added_after_exp": 303
   },
@@ -101,12 +101,12 @@
  "note_exp178": "exp178 RETRO AUDIT: old-chat fail-lines bucketized (457 lines: dd-explosion-thin-edge 30, inverted 21, already-optimal 10, data-NA 9, knife-edge 7, no-edge 5; config 82 REJECT blocks authoritative). 2 un-applied inverted seekhs screened: INV-A Stoch%K>80 FAIL (+4994.22, 12th WR-boost-blows-dd), INV-B Bollinger%B>1 official passer (+5678.58 dd same) par 10y 120-chunk boosted 0 = effect NA -> NO BAKE (11th chhota-delta-noise). Bonus: current baseline 10y +3693.08 (823t, pre2022 -449/post2022 +4142) = exp174 bake re-confirmed.",
  "note_exp179": "exp179 DEEP RE-AUDIT: 265 seekh-lines manually padhi, 4 suspicious candidates CHECKPOINT se verify kiye (swing-far CALL boost dd-explode CLOSED, Shakuni puts-2x dd-explode CLOSED, QQQ-boost family CLOSED, small-n observe-lists exp176-style 10y-covered). 1 genuinely un-reconciled mila: range_middle_mult 0.5 vs exp115 mid-entries-positive seekh -> screen PASS (official +290.82 dd same) -> 10y 120-chunk PASS (+172.42) -> BAKE #34. Baseline 25t +5897.63/72.0/-17.19.",
  "note_exp180": "exp180 FULL-PARTITION AUDIT (ek run, no pause): 4 parts (exp1-45/46-90/91-135/136-179), har part Part A learnings (rule#11) + Part B fail-root-causes (rule#10) 7 families me. OPEN? candidates sab manual-verify se CLOSED (bugfix-narration, robustness-revert, winners-cut, housekeeping). Zero actionable open loops; single watchlist item re-confirmed (pd_break combo-ingredient, 10y-data wait). Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34 (32 active).",
- "note_exp181": "exp181 LEARNING-APPLY: Part A ki har learning apply — fresh screens L1 lo_mult 1.0 FAIL (dd -26.91, 13th dd-explosion), L2 vol_dry 1.0 FAIL (-5.44), L3 both FAIL (dd); Dow Theory DIA-require re-screen DATA-NA (network JS-block, purana +26 knife-edge bina 10y proof ke revert sahi tha); baaki learnings existing-proof se closed (premium-fail bug fixed-in-code, sizing exp109, swing-far/crash-day/pd_break/min_flags/loss-blocks). NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34 (32 active).",
- "note_exp182": "exp182 ROOT-OF-ROOT: 7 families -> 3 ultimate causes quantified. U1 tail-heavy: top-4 trades = 67.2% of profit (16% trades), TP winners avg +1110 vs ema_breach avg +109 — boost/size-up mathematically doomed (TP cap), isliye 13 baar dd-explosion. U2 timeframe mismatch: retail content trend/daily, engine 5m mean-reversion — inversion structural. U3 noise+data: knife-edge sigma + data-NA (Alpaca 10y pending). LOSS-FEVER CURED: total losers -79.38 sirf (7 trades, sab ema_breach, avg -11.3) — 97%-loss-era (exp172) se ab bleed negligible. NO BAKE — koi naya direction passer nahi. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34 (32 active).",
- "note_exp183": "exp183 LINE-DRIVER STUDY: line ka controller hierarchy naapa (4505 bars, next-bar |ret| = jerkiness). #1 rng/ATR-stretch (4.8x separation — volatility clustering), #2 vol_ratio (1.67x), #3 breadth-extremes (agree 0.076 vs mixed 0.049), #4 body_frac NOT a controller (flat 0.058-0.066 — wick/shadow rejects consistent). Reversal-rate 51.5% = halki mean-revert line (upar-niche inherent). Joint: hot+agree jerk 0.100 = 2x mid+mixed 0.051. tod: 9h/15h jerkiest, 13-14h calmest. SAB controllers already baked (high_vol gate, vol_rising 2x, breadth_mult, block_call_after 13.5, dead_zone). NO BAKE — system line ke saath aligned. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED.",
- "note_exp184": "exp184 BUTTON-MAP: controllers ke 3 buttons quantified (4531 bars). Market-order button (PUSH): PUSH-DN ke baad next-bar P(up)=60% (n=40) — taker-exhaustion fade, mean-reversion button-level proof; PUSH-UP no continuation. Limit-wall button (WALL wicks): WALL-UP (buy push absorbed) -> next down lean 47.6%, wall jeeta. Stop-cascade button (STOPRUN 2211 bars): P(up) 48.6/51.2% = near-zero continuation — breakouts fake (inverted lessons button-level confirm). QUIET = coin flip 50.5%. NO BAKE — sab edges existing baked engine/mean-reversion ke andar, tiny-n family. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
- "note_exp185": "exp185 BUTTON-EYE: button-aware engine screens. E1 DIR-GATE: 21/25 entries blocked -> 4t +1139 = OPPORTUNITY DESTROYED (exp106 ALIGN precedent — engine entries QUIET/pullback moments pe hote hain, buttons extreme bars pe; hard gate dono ko alag rakh deta). E2 ALIGN-BOOST 1.25: +4663.55 FAIL (Kelly cascade). E3 BOTH: +200 FAIL. NO BAKE. Seekh: button-map observation tool hai, trade-gate nahi — engine ka apna pullback-cross timing buttons se pehle-sahi hai. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
- "note_exp186": "exp186 CONTROLLER-ALIGN: button kis ke haath me + us par respond test. Stage-A instrument: monsters (top-4=67% paisa) me se 3/4 CALM-state entries se aate hain (hot avg +175.9 vs calm avg +283.1) — real controller (stretch/vol-clustering) ke saath hamara pullback-cross entry-button PEHLE SE ALIGNED hai. C1 HOT-BOOST-125: FAIL (+3492.04, dd -39.62 EXPLODE, trades 25->18) = 14th dd-explosion confirm — hot moments pe size-up disaster. NO BAKE: respond-to-button ka sahi roop already baked (calm me full size, hot me brake: dead_zone/high_vol/vol_dry). Hum=market proven instrument-level. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
+ "note_exp181": "exp181 LEARNING-APPLY: Part A ki har learning apply \u2014 fresh screens L1 lo_mult 1.0 FAIL (dd -26.91, 13th dd-explosion), L2 vol_dry 1.0 FAIL (-5.44), L3 both FAIL (dd); Dow Theory DIA-require re-screen DATA-NA (network JS-block, purana +26 knife-edge bina 10y proof ke revert sahi tha); baaki learnings existing-proof se closed (premium-fail bug fixed-in-code, sizing exp109, swing-far/crash-day/pd_break/min_flags/loss-blocks). NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34 (32 active).",
+ "note_exp182": "exp182 ROOT-OF-ROOT: 7 families -> 3 ultimate causes quantified. U1 tail-heavy: top-4 trades = 67.2% of profit (16% trades), TP winners avg +1110 vs ema_breach avg +109 \u2014 boost/size-up mathematically doomed (TP cap), isliye 13 baar dd-explosion. U2 timeframe mismatch: retail content trend/daily, engine 5m mean-reversion \u2014 inversion structural. U3 noise+data: knife-edge sigma + data-NA (Alpaca 10y pending). LOSS-FEVER CURED: total losers -79.38 sirf (7 trades, sab ema_breach, avg -11.3) \u2014 97%-loss-era (exp172) se ab bleed negligible. NO BAKE \u2014 koi naya direction passer nahi. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34 (32 active).",
+ "note_exp183": "exp183 LINE-DRIVER STUDY: line ka controller hierarchy naapa (4505 bars, next-bar |ret| = jerkiness). #1 rng/ATR-stretch (4.8x separation \u2014 volatility clustering), #2 vol_ratio (1.67x), #3 breadth-extremes (agree 0.076 vs mixed 0.049), #4 body_frac NOT a controller (flat 0.058-0.066 \u2014 wick/shadow rejects consistent). Reversal-rate 51.5% = halki mean-revert line (upar-niche inherent). Joint: hot+agree jerk 0.100 = 2x mid+mixed 0.051. tod: 9h/15h jerkiest, 13-14h calmest. SAB controllers already baked (high_vol gate, vol_rising 2x, breadth_mult, block_call_after 13.5, dead_zone). NO BAKE \u2014 system line ke saath aligned. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED.",
+ "note_exp184": "exp184 BUTTON-MAP: controllers ke 3 buttons quantified (4531 bars). Market-order button (PUSH): PUSH-DN ke baad next-bar P(up)=60% (n=40) \u2014 taker-exhaustion fade, mean-reversion button-level proof; PUSH-UP no continuation. Limit-wall button (WALL wicks): WALL-UP (buy push absorbed) -> next down lean 47.6%, wall jeeta. Stop-cascade button (STOPRUN 2211 bars): P(up) 48.6/51.2% = near-zero continuation \u2014 breakouts fake (inverted lessons button-level confirm). QUIET = coin flip 50.5%. NO BAKE \u2014 sab edges existing baked engine/mean-reversion ke andar, tiny-n family. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
+ "note_exp185": "exp185 BUTTON-EYE: button-aware engine screens. E1 DIR-GATE: 21/25 entries blocked -> 4t +1139 = OPPORTUNITY DESTROYED (exp106 ALIGN precedent \u2014 engine entries QUIET/pullback moments pe hote hain, buttons extreme bars pe; hard gate dono ko alag rakh deta). E2 ALIGN-BOOST 1.25: +4663.55 FAIL (Kelly cascade). E3 BOTH: +200 FAIL. NO BAKE. Seekh: button-map observation tool hai, trade-gate nahi \u2014 engine ka apna pullback-cross timing buttons se pehle-sahi hai. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
+ "note_exp186": "exp186 CONTROLLER-ALIGN: button kis ke haath me + us par respond test. Stage-A instrument: monsters (top-4=67% paisa) me se 3/4 CALM-state entries se aate hain (hot avg +175.9 vs calm avg +283.1) \u2014 real controller (stretch/vol-clustering) ke saath hamara pullback-cross entry-button PEHLE SE ALIGNED hai. C1 HOT-BOOST-125: FAIL (+3492.04, dd -39.62 EXPLODE, trades 25->18) = 14th dd-explosion confirm \u2014 hot moments pe size-up disaster. NO BAKE: respond-to-button ka sahi roop already baked (calm me full size, hot me brake: dead_zone/high_vol/vol_dry). Hum=market proven instrument-level. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp187": "exp187 DOT-MAP: 12 external buttons ka poora chain (START->CONNECT->PROXY->STATUS). 6 BAKED (gap, breadth, event_days, session-tod, HFT-buttons, gamma-friday), 3 data-NA (DXY, commodities, retail-sentiment), 2 tested-reject (VIX-boost dd-explode, multi-day-trend inverted), 1 quantified abhi: OPEX-week boost FAIL (+4406.38, dd -21.77, 15th dd-explosion confirm). Har MEASURABLE button pe baked response hai; baaki 3 data-pipeline (Alpaca 10y/FRED) ke wait me. NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "bakes_note": "exp353: nr7_boost #58 un-baked (strad1-lens FLIP). Active bakes 45/55.",
  "official_baseline_note": "official UNTOUCHED 22t +5,731.07/77.3%/-17.19 (0 wm-triggers, EXACT pre+post bake)",
@@ -121,18 +121,18 @@
  "observe_list": [
   {
    "item": "tp10+g375 exit-combo",
-   "evidence": "10y +892.91 both-eras-better dd-same; official -258.58 RULE-4 VETO; bridge routes QUADRUPLE-closed (plain trail exp238, floor exp239, early-arm gradient, conditional-ride/touch-time exp239c/d-exp240); binary mechanism proof: gain aur hurt same coin ke do pehlu. REVELATION: official-veto trade = 10y-hurt trade SAME n=1 (2026-09-16 PUT) — veto = single-trade sensitivity, regime-veto nahi.",
+   "evidence": "10y +892.91 both-eras-better dd-same; official -258.58 RULE-4 VETO; bridge routes QUADRUPLE-closed (plain trail exp238, floor exp239, early-arm gradient, conditional-ride/touch-time exp239c/d-exp240); binary mechanism proof: gain aur hurt same coin ke do pehlu. REVELATION: official-veto trade = 10y-hurt trade SAME n=1 (2026-09-16 PUT) \u2014 veto = single-trade sensitivity, regime-veto nahi.",
    "added": "exp237-239"
   },
   {
    "item": "barsfriend LATE+max2+s10(+NOFALL) entry-source",
-   "evidence": "17 variants (exp243/243d/244): 10y +739..+2,675 era-both-better, official +56..+1,002, sensitivity monotone — dd floor -804..-885 vs base -793.31 unreachable. exp244 detect-and-act breaker (equity<peak*(1-X) latch) bhi floor cross nahi kar sakta: causality trap (trigger equity<peak, damage equity~peak chunk-41 start) + trade-level 2-point satisfiability (chunk-41 micro-bleeds -4.65 vs chunk-38 tail-gold +147 inseparable). Threshold->0 = friend OFF = degenerate. NO BAKE rule-3.",
+   "evidence": "17 variants (exp243/243d/244): 10y +739..+2,675 era-both-better, official +56..+1,002, sensitivity monotone \u2014 dd floor -804..-885 vs base -793.31 unreachable. exp244 detect-and-act breaker (equity<peak*(1-X) latch) bhi floor cross nahi kar sakta: causality trap (trigger equity<peak, damage equity~peak chunk-41 start) + trade-level 2-point satisfiability (chunk-41 micro-bleeds -4.65 vs chunk-38 tail-gold +147 inseparable). Threshold->0 = friend OFF = degenerate. NO BAKE rule-3.",
    "added": "exp243",
    "re_audit": "base-dd change (naya bake) ya cost-model change"
   },
   {
    "item": "ex-ante sanity gate (day running-range >= 2pct at entry-time, day-open denom)",
-   "evidence": "5/6 rules PASS @th0.02: 10y +1,377.37 (4 blocked SAB losers, chunk-exact), dd/official/post EXACT. FULL LADDER (exp248): .04 EXACT / .03 +334 / .02 +1,377 PEAK / .015 -187 / .01 -4,874 — knife-edge sweet-spot, loosening = anti-selection mirror #11 (crash-ride winners +2,095/+1,298/+981 1-1.5pct band me). rule-6 density FAIL structural (0.4/yr). Re-audit: sirf data-growth (naye 2pct+ triggers), threshold move nahi.",
+   "evidence": "5/6 rules PASS @th0.02: 10y +1,377.37 (4 blocked SAB losers, chunk-exact), dd/official/post EXACT. FULL LADDER (exp248): .04 EXACT / .03 +334 / .02 +1,377 PEAK / .015 -187 / .01 -4,874 \u2014 knife-edge sweet-spot, loosening = anti-selection mirror #11 (crash-ride winners +2,095/+1,298/+981 1-1.5pct band me). rule-6 density FAIL structural (0.4/yr). Re-audit: sirf data-growth (naye 2pct+ triggers), threshold move nahi.",
    "added": "exp247",
    "re_audit": "data growth ya density change (naye triggers accumulate ho to 4y chunk-audit phir se)"
   },
@@ -472,29 +472,29 @@
    ],
    "next": "b10 (p812-925, CH14) on user go; K5-H8 ENGINE-APPLY-CANDIDATE #1 staged (bake-bar surgery, baseline-touching)",
    "k5a1b_verdict": {
-    "bake_bar": "FAIL prong-1 (official no-harm) all 5 variants: m0.5/h20 6173.58, m0.5/h10 5823.74, m0.75/p0.33 6188.24, m0.5/p0.20 6173.58, m0.25/p0.10 6160.92 — all < 6203.68",
+    "bake_bar": "FAIL prong-1 (official no-harm) all 5 variants: m0.5/h20 6173.58, m0.5/h10 5823.74, m0.75/p0.33 6188.24, m0.5/p0.20 6173.58, m0.25/p0.10 6160.92 \u2014 all < 6203.68",
     "ilaj": "Wheel-1: same-day ER = look-ahead; causal ER terciles lo+47.18/mid+4.68/hi+128.35 NON-MONOTONE = trade-level edge ABSENT; n=101 tiny window (T2). Wheel-2: causal-window doctrine 3rd independent re-validation; ER = market-level descriptor only, PROVEN-NO-EDGE as trade gate.",
     "terminal": "T5 EDGE-ABSENT (causal trade-level) + T2 SAMPLE-STRUCTURE; NO BAKE; ERG stays default-off inert OV (EXACT-verified)"
    },
    "retro_bakebar_sweep": {
     "rule": "2b-BAKE-BAR-EVERY-PAGE RETROACTIVE CLAUSE (user order 2026-12-08)",
     "artifact": "harness/data/retro_bakebar_sweep_books1234.json",
-    "result": "books1-4 SATISFIED — 0 NEEDS-RUN, 0 ILAAJ-OPEN, number-bakes 0/0/0/0; live-repo verified (q1..q22, B2-*, B3-A..E, B4 48 cells + ledger + sweep)"
+    "result": "books1-4 SATISFIED \u2014 0 NEEDS-RUN, 0 ILAAJ-OPEN, number-bakes 0/0/0/0; live-repo verified (q1..q22, B2-*, B3-A..E, B4 48 cells + ledger + sweep)"
    },
    "standing_monitors": [
     "Kaufman kurtosis-overfit screen: every official run reports trade-pnl skew + excess kurtosis (official n=101: skew +0.059, excess kurt 40.84; anatomy = few-huge-winners 80%/top5, NOT similar-size signature)"
    ]
   },
   "final_cause_ledgers": {
-   "book1_sinclair": "final_cause_ledger_book1_sinclair.json — 298/298 terminal (T4 261 / NO-ENGINE 35 / T7 2); 5 fail-chains terminal (q1 T5+T1, q5 T5+T1, q7/q8 T5+T4, q13 T2, q2 T2)",
-   "book2_natenberg": "final_cause_ledger_book2_natenberg.json — 288/288 terminal (NO-ENGINE 262 / T4 26); 3 fail-chains terminal (B2-2 T5, B2-4 T2, B2-10 T5)",
-   "book3_gatheral": "final_cause_ledger_book3_gatheral.json — 210/210 terminal (NO-ENGINE 141 / T4 69); 3 fail-chains terminal (B3-C1 T1, B3-D1 T2, B3-E1 T2+T1); 4 PE cells",
+   "book1_sinclair": "final_cause_ledger_book1_sinclair.json \u2014 298/298 terminal (T4 261 / NO-ENGINE 35 / T7 2); 5 fail-chains terminal (q1 T5+T1, q5 T5+T1, q7/q8 T5+T4, q13 T2, q2 T2)",
+   "book2_natenberg": "final_cause_ledger_book2_natenberg.json \u2014 288/288 terminal (NO-ENGINE 262 / T4 26); 3 fail-chains terminal (B2-2 T5, B2-4 T2, B2-10 T5)",
+   "book3_gatheral": "final_cause_ledger_book3_gatheral.json \u2014 210/210 terminal (NO-ENGINE 141 / T4 69); 3 fail-chains terminal (B3-C1 T1, B3-D1 T2, B3-E1 T2+T1); 4 PE cells",
    "book4_carver": "(existing) 348/348 terminal",
-   "derived": "consolidation-only, koi naya verdict invent nahi — per-page dispositions ka documented mapping"
+   "derived": "consolidation-only, koi naya verdict invent nahi \u2014 per-page dispositions ka documented mapping"
   },
   "corner_reverification": {
    "artifact": "reverify_books1234_corner_sweep.json",
-   "result": "ALL CORNERS VERIFIED — 0 open states (artifacts scan), 11/11 positive-proof artifacts EXIST, PE-family ek unlock pe (IV/OI-chain data), baseline live EXACT REVERIFY +6203.68/59.4/-217.42"
+   "result": "ALL CORNERS VERIFIED \u2014 0 open states (artifacts scan), 11/11 positive-proof artifacts EXIST, PE-family ek unlock pe (IV/OI-chain data), baseline live EXACT REVERIFY +6203.68/59.4/-217.42"
   },
   "external_data_unlock_2026_12_08": {
    "user_order": "external data ko leke aao kahi se jaha se hai and test",
@@ -507,7 +507,7 @@
    ],
    "still_external": [
     "VIX futures history (B3-B5)",
-    "options-level IV smile history (PE-SMILE, B3-A2/A3/B2) — ivolatility.com paid enabler",
+    "options-level IV smile history (PE-SMILE, B3-A2/A3/B2) \u2014 ivolatility.com paid enabler",
     "OI-chain history",
     "pre-1990 VIX"
    ],
@@ -572,7 +572,7 @@
    "status": "READ done exp312 (pagemap 582/582 + torch; cells/gauntlet/ILAAJ deferred to baking round)"
   }
  },
- "note_exp313_tsm6_recovery": "2026-12-11 session: books.zip Drive se gdown re-download (994MB), TSM6 (BOOK#5 Kaufman 6th ed, 1561 PDF pages EXACT) extract hua; fulltext books/kaufman_tsm6_fulltext.txt COMMITTED (2.38MB, 1561 pages, 0 empty) — b16 (p1438-1561 CH24 Diversification + index) ab readable; raw PDF 113.3MB > GitHub 100MB limit = UNIMPORTABLE (recovery: Drive id 1WfG8rs-txUriZaRXQz9zvL2G91IN-y2n, gdown path); repo ka purana kaufman_systems_methods_fulltext.txt (1232p) alag/chhota copy hai — Book#5 batches TSM6 (1561p) ke against hain",
+ "note_exp313_tsm6_recovery": "2026-12-11 session: books.zip Drive se gdown re-download (994MB), TSM6 (BOOK#5 Kaufman 6th ed, 1561 PDF pages EXACT) extract hua; fulltext books/kaufman_tsm6_fulltext.txt COMMITTED (2.38MB, 1561 pages, 0 empty) \u2014 b16 (p1438-1561 CH24 Diversification + index) ab readable; raw PDF 113.3MB > GitHub 100MB limit = UNIMPORTABLE (recovery: Drive id 1WfG8rs-txUriZaRXQz9zvL2G91IN-y2n, gdown path); repo ka purana kaufman_systems_methods_fulltext.txt (1232p) alag/chhota copy hai \u2014 Book#5 batches TSM6 (1561p) ke against hain",
  "note_exp314_tsm6_b16": "b16: 124 entries (38 CH24 content pages + 86 index/watermark/EULA). CH24 verdict: portfolio-level doctrine, single-instrument engine -> NO-BAKE mostly; BAKE-CANDIDATES deferred: P6 vol-stabilization VF 20% deadband (p1471-1473), P7 staged dd-ladder add-backs (p1474). Audit: books/exp314_book5_coverage_audit.json - 271-page hole 1167-1437 found; TOC 1-20 navigational.",
  "note_exp314_complete": "b17+b18 gap-fill: CH21 System Testing validates bake protocol (OOS one-shot, plateau>peak, avg-of-tests, <=4 params, shock-adjustment); CH22/23 risk doctrine confirms engine (no-tight-stops, never-average-down, long-bias, size-cuts>stops, smoothed-VIX sizing, reserves>predictions). Cell files: harness/data/book5_kaufman/cells_b16..b18_results.json",
  "note_exp314_visual_phase2": "Visual sweep phase-2 COMPLETE (2026-12-11): 17 figure registries, 1,729 figure-contents captured via local OCR (analyze_image 403-blocked). Files: books/exp314_visual_registry_*.json. Books reading + figures ab FULLY durable. Baking still DEFERRED - user go pending.",
@@ -604,22 +604,22 @@
   "note": "OFF = +27596.15/-937.19 (4313t)"
  },
  "bakes": 53,
- "last_exp_summary": "exp337: 0DTE EOD-settlement — PHANTOM CARRY SACH: 104 trades (2.4pct) overnight cross karte hain, pnl +9,800.86 = 35pct of headline! eod_settle=synth: 10y +24,828/-736 (dd -184 improve), official +5,158 (-1,068 realism cost) — NO-BAKE, realism calibration. BAKE #57 settle lens me survive (+161.64). Lens-stacking (theta x settle) ATM-proxy overstate warning recorded. Official EXACT PASS, pytest 130/130.",
- "note_exp334": "exp334 REAL-INTRADAY: data = HF haochen111/LiveOption-Sample (371 din 2025-01..2026-06; stock_minute full-session, option_minute 15:20-15:59 + 5 full crash sessions Apr-2025; option_day EOD). Evidence committed: harness/data/spy_optmin_r2.json.gz (272 din ATM r2 map). CAUSE-KA-CAUSE: PaperBroker premium = base*(1+move*lev) — koi theta decay nahi; real ATM 0DTE 15:30->close median -8..-49pct. Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. NEXT exp335: real-r2 hybrid marking — covered dino pe final-exit segment real r2 se scale karke 10y baseline ki REAL inflation naapo (synthetic +27.8k me se kitna close-run synthetic hai).",
- "note_exp335": "exp335 REALITY-GAP: real_r2_mark knob (default-OFF) covered dino pe final-bar exits ko real mark karta hai = synth-1530-anchor x (1+r2_real(side)). Result: 10y +5,650.92 vs synthetic +27,798.75 (delta -22,148, post-2022 -7,125, worstDD -4,959). Sab se bada sach: no-theta simulator ne poora bake-book tune kiya — close-run riders real me theta se kha jate. CAVEAT: ATM-proxy r2 (deep-ITM kam tut-ta) -> upper bound. NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated) -> bake-book re-rank us lens se.",
- "note_exp336": "exp336 SHADOW BOOK: spy_theta_close_curve.json (real ATM 0DTE / no-theta-synth ratio, minutes-before-session-end, C 0.72-0.85 / P 0.50-0.65 at close, n=240-245 day-curves). theta_aware/real_r2_mark knobs ab SHADOW mode (out.shadow_net, trade_log shpnl) — zero path divergence. exp335 correction: uske numbers re-path-contaminated the. Overnight carry bug mila — exp337: 0DTE EOD settlement semantics sim me.",
- "note_exp337": "exp337 SETTLEMENT: eod_settle knob (default-OFF, val \"synth\") din ke last bar pe open 0DTE force-close karta hai. Phantom-carry +9.8k = 35pct of headline — winners jo real me day-1 close pe intrinsic pe settle hote, sim me agle din premium drift le rahe the. 3-lens ranking consistency: synthetic/theta/settle me sab promoted bakes survive. NEXT exp338 candidates: (a) per-strike real settlement marks (strike track karke intrinsic settle) — iske bina absolute levels adhoore, (b) entry-time carry audit (kya 104 carries sab same pattern?), (c) live-fill realism roadmap user ke saath.",
+ "last_exp_summary": "exp337: 0DTE EOD-settlement \u2014 PHANTOM CARRY SACH: 104 trades (2.4pct) overnight cross karte hain, pnl +9,800.86 = 35pct of headline! eod_settle=synth: 10y +24,828/-736 (dd -184 improve), official +5,158 (-1,068 realism cost) \u2014 NO-BAKE, realism calibration. BAKE #57 settle lens me survive (+161.64). Lens-stacking (theta x settle) ATM-proxy overstate warning recorded. Official EXACT PASS, pytest 130/130.",
+ "note_exp334": "exp334 REAL-INTRADAY: data = HF haochen111/LiveOption-Sample (371 din 2025-01..2026-06; stock_minute full-session, option_minute 15:20-15:59 + 5 full crash sessions Apr-2025; option_day EOD). Evidence committed: harness/data/spy_optmin_r2.json.gz (272 din ATM r2 map). CAUSE-KA-CAUSE: PaperBroker premium = base*(1+move*lev) \u2014 koi theta decay nahi; real ATM 0DTE 15:30->close median -8..-49pct. Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. NEXT exp335: real-r2 hybrid marking \u2014 covered dino pe final-exit segment real r2 se scale karke 10y baseline ki REAL inflation naapo (synthetic +27.8k me se kitna close-run synthetic hai).",
+ "note_exp335": "exp335 REALITY-GAP: real_r2_mark knob (default-OFF) covered dino pe final-bar exits ko real mark karta hai = synth-1530-anchor x (1+r2_real(side)). Result: 10y +5,650.92 vs synthetic +27,798.75 (delta -22,148, post-2022 -7,125, worstDD -4,959). Sab se bada sach: no-theta simulator ne poora bake-book tune kiya \u2014 close-run riders real me theta se kha jate. CAVEAT: ATM-proxy r2 (deep-ITM kam tut-ta) -> upper bound. NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated) -> bake-book re-rank us lens se.",
+ "note_exp336": "exp336 SHADOW BOOK: spy_theta_close_curve.json (real ATM 0DTE / no-theta-synth ratio, minutes-before-session-end, C 0.72-0.85 / P 0.50-0.65 at close, n=240-245 day-curves). theta_aware/real_r2_mark knobs ab SHADOW mode (out.shadow_net, trade_log shpnl) \u2014 zero path divergence. exp335 correction: uske numbers re-path-contaminated the. Overnight carry bug mila \u2014 exp337: 0DTE EOD settlement semantics sim me.",
+ "note_exp337": "exp337 SETTLEMENT: eod_settle knob (default-OFF, val \"synth\") din ke last bar pe open 0DTE force-close karta hai. Phantom-carry +9.8k = 35pct of headline \u2014 winners jo real me day-1 close pe intrinsic pe settle hote, sim me agle din premium drift le rahe the. 3-lens ranking consistency: synthetic/theta/settle me sab promoted bakes survive. NEXT exp338 candidates: (a) per-strike real settlement marks (strike track karke intrinsic settle) \u2014 iske bina absolute levels adhoore, (b) entry-time carry audit (kya 104 carries sab same pattern?), (c) live-fill realism roadmap user ke saath.",
  "note_exp338": "per-strike EXACT intrinsic EOD settle (eod_settle='intrinsic', default-OFF): 10y -173,155.67/-12,086 (4,304t); official -14,311.52 (5 settle trades spot-verified); BAKE #57 survives +60.74; synthetic last-bar marks = dominant profit fiction (worse than theta-proxy -124.8k predicted); settled avg $0.60 vs $1.00 paid matches exp334 real-data decay",
  "note_exp339": "prem_model='real' (default-OFF): empirical ATM0DTE curve (346d HF data) + BS marks. 10y real +597,186/-8,616 (3,811t); real+intrinsic +282,727/-13,670. exp338 -173k artifact tha. BAKE #57 FLIPS -287 under honest lens (un-bake candidate). Official EXACT +6,226.78 untouched.",
- "note_exp340": "failed-bakes revival: 11 universal size-bridges sab net-cut/DD-improve (volume-truth), torch sizer leak-fixed par OOS flat (sim -4.2pct net) — sab NO-BAKE. Knobs ub/ub_ml default-OFF. Official EXACT +6,226.78.",
+ "note_exp340": "failed-bakes revival: 11 universal size-bridges sab net-cut/DD-improve (volume-truth), torch sizer leak-fixed par OOS flat (sim -4.2pct net) \u2014 sab NO-BAKE. Knobs ub/ub_ml default-OFF. Official EXACT +6,226.78.",
  "note_exp341": "#57 UN-BAKED (honest-lens flip; official EXACT +6,226.78 UNCHANGED; 10y default ab +27,622.20/-919.99). dd_mode preset (10y +13,820/-466). Torch round-2 trade-level OOS -3.6pct NO-BAKE (2/2 dead).",
  "note_exp342": "real-lens re-rank: #52 survives (+1,247/+858), #54 un-baked (flip -6.8k), #56 un-baked (MAHA-flip -467k/-77k). NEW BASELINE: official +6,207.80/-217.35 EXACT, 10y +27,475.29/-937.19 (4,313t), bakes 54.",
  "note_exp343": "real-lens LOO re-rank 9 bakes: 8 FLIP (-392k..-493k), sirf #41 (+122k) + #52 (+1.2k) survive. ivp-tilt NO-BAKE (10y +1,024k plateau par official-conflict -124k). Baseline UNTOUCHED +6,207.80/-217.35, 10y +27,475.29, bakes 54.",
  "note": "BAKE #58 nr7_boost 1.5 default-ON (YouTube NR7 seekh): 10y +27,627.38/-937.19 (delta +152.09, DD same), saare honest lenses positive; NEW official +6,069.74/-218.10; bakes 55",
- "note_exp350_complete": "exp350 battery 8/8: teeno ts_ratio gates + tsinvert + vr calm/spike + skew low/high SAB REFUTED vs base 10y +26,264.13/-937.19 (deltas -324..-26,079). Seekh: stress AUR calm dono side ke block-gates profit kaatte hain — index vol-family informational, tradable nahi. NO BAKE, baseline UNTOUCHED.",
+ "note_exp350_complete": "exp350 battery 8/8: teeno ts_ratio gates + tsinvert + vr calm/spike + skew low/high SAB REFUTED vs base 10y +26,264.13/-937.19 (deltas -324..-26,079). Seekh: stress AUR calm dono side ke block-gates profit kaatte hain \u2014 index vol-family informational, tradable nahi. NO BAKE, baseline UNTOUCHED.",
  "ten_y_base_note": "syn 10y +20,360.91/-828.42 (4,415t); honest strad1 base +1,321,390.61/-8,492.76 (4,145t)",
- "note_exp351": "exp351: #46 bs_tp_bridge UN-BAKED (waiver REJECTED). Surgery commit b17e719. Official 99t +5,836.26/58.6%/-216.12 EXACT; 10y +24,025.34/-937.19 (4,305t). Seekh: honest lens > official lens jab conflict (5th confirm — #40/#55/#46/#52-family). pytest 130/130.",
+ "note_exp351": "exp351: #46 bs_tp_bridge UN-BAKED (waiver REJECTED). Surgery commit b17e719. Official 99t +5,836.26/58.6%/-216.12 EXACT; 10y +24,025.34/-937.19 (4,305t). Seekh: honest lens > official lens jab conflict (5th confirm \u2014 #40/#55/#46/#52-family). pytest 130/130.",
  "note_exp352": "exp352 batch-1: honest lens ne lateup_block ko pakda (syn me chhupa tha, honest me -204,699.65); wmorning #41 MEGA-PASS +501,309 confirm; barsfriend +114,969 strong PASS; crashfade/upgap weak PASS. Honest-lens authority 6th confirm. Results: harness/data/exp352_honest_loo_batch1.json",
- "note_exp353": "exp353 batch-2: nr7 #58 FLIP (+34,194 honest nuksaan; exp346 ke RI/slip/sig lenses ne miss kiya) -> UN-BAKED, official improve +5,979.57. m15 MEGA-PASS (+157,058 — engine ka doosra hero wmorning ke baad). al_hot/streak/be_lock inert. Seekh: har honest-lens naya roop (strad1) purane lens-passed bakes ko bhi re-test mangta hai. Results: harness/data/exp353_honest_loo_batch2.json",
- "note_exp354": "exp354 phase-1: RX mults ka pehla 10y-scale LOO (pehle sirf 60d/4y). BASELINE 715t +7,830.50/dd -1,986.79 (chunk-sum). 7 KEEP (va_breakout +832 best), 5 UN-BAKE CANDIDATES (secret 2.5x worst -415.23; speculative bade mults 10y pe fail pattern = volume-truth confirm). Synthetic lens hi hai — honest overlay phase-2 me, isliye candidates only, koi un-bake NAHI. Results: harness/data/exp354_a10y_loo.json; driver harness/exp354_a10y_loo.py (resume-safe, 780 staged runs)"
+ "note_exp353": "exp353 batch-2: nr7 #58 FLIP (+34,194 honest nuksaan; exp346 ke RI/slip/sig lenses ne miss kiya) -> UN-BAKED, official improve +5,979.57. m15 MEGA-PASS (+157,058 \u2014 engine ka doosra hero wmorning ke baad). al_hot/streak/be_lock inert. Seekh: har honest-lens naya roop (strad1) purane lens-passed bakes ko bhi re-test mangta hai. Results: harness/data/exp353_honest_loo_batch2.json",
+ "note_exp354": "exp354 phase-1: RX mults ka pehla 10y-scale LOO (pehle sirf 60d/4y). BASELINE 715t +7,830.50/dd -1,986.79 (chunk-sum). 7 KEEP (va_breakout +832 best), 5 UN-BAKE CANDIDATES (secret 2.5x worst -415.23; speculative bade mults 10y pe fail pattern = volume-truth confirm). Synthetic lens hi hai \u2014 honest overlay phase-2 me, isliye candidates only, koi un-bake NAHI. Results: harness/data/exp354_a10y_loo.json; driver harness/exp354_a10y_loo.py (resume-safe, 780 staged runs)"
 }
