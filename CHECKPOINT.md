@@ -7407,3 +7407,10 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - STRESS HONEST: slip .05 +430,164 (-59% non-flip) / sig.95 +222,994 (-79% non-flip) / sig1.15 +3,661,692 (3.5x explosive) — sigma-asymmetry wahi exp344 family, break-even ~0.97.
 - VERDICT: NO-BAKE-CHANGE without user go. Un-bake candidates: #40+#55 (official neutral, honest negative, syn mild negative = exp341/342 precedent pattern). #46 CONFLICT (official+syn keep, honest remove) = user waiver pending. #49/#52 inert-keep. #38/#41/#53 honest-lens PROVEN core.
 - vs exp343: purane lens me 8/9 flip; honest lens me sirf 4 flip — system ka core (#38/#41/#53 + nr7) REAL premiums me bhi khada hai.
+
+## exp345c — UN-BAKE #40 open20_block + #55 tp_pct (honest-lens LOO flips, user go "jo tum kartay woh kardo")
+- **#40 open20_block True -> False** (re-enable: {"open20_block": true}); **#55 tp_pct 8.0 -> 9.0** (re-enable: {"fx": {"tp_pct": 8.0}}). #46 bs_tp_bridge KEPT (official -835/syn -2,762 defend karte hain, honest-only flip = conflict waiver pending). #49/#52 inert kept.
+- Evidence (exp345b): honest lens #40 -9,999 / #55 -11,337; syn -618/-745; official window 0 triggers dono ke.
+- **Official EXACT: +6,069.74/-218.10 (99t, 58.6%) TO-THE-CENT UNCHANGED post un-bake.**
+- **Naya 10y ref: +26,264.13/-937.19 (4,305t)** = syn -1,363.25 (fiction-lens cost), honest lens ~+21k better, DD same.
+- pytest 130/130 PASS. Bakes 53 active.

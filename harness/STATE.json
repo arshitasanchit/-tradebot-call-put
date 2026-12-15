@@ -1,16 +1,16 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp345b",
+ "last_exp": "exp345c",
  "next_exp": "exp347",
- "last_round_name": "exp345b honest strad1 lens LOO/stress re-test + optionsDX 13y EOD data secured",
+ "last_round_name": "exp345c un-bake #40 open20_block + #55 tp_pct (honest-lens LOO flips, official neutral)",
  "last_round_commit": "7461b1f",
  "last_housekeeping": "exp326: daily_stop_pnl default-ON -175 in exp189_batch worker (streak-size knobs default-OFF); trade_log etime field; pytest 130/130; ledger exp326 section; gauntlet 4/4 to-the-cent",
  "official_baseline": {
-  "trades": 101,
-  "net": 6226.78,
-  "win": 59.4,
-  "dd": -210.36,
-  "note": "BAKE #56 official unchanged (stop never fires in window)"
+  "trades": 99,
+  "net": 6069.74,
+  "win": 58.6,
+  "dd": -218.1,
+  "note": "exp345c un-bake #40+#55 official EXACT to-the-cent unchanged (+6,069.74/-218.10, 99t)"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "optionsDX SPY EOD 2016-2023 (14x7z) secured+committed as strad1 feats; prem_strad1 knob default-off",
@@ -109,7 +109,7 @@
  "note_exp185": "exp185 BUTTON-EYE: button-aware engine screens. E1 DIR-GATE: 21/25 entries blocked -> 4t +1139 = OPPORTUNITY DESTROYED (exp106 ALIGN precedent \u2014 engine entries QUIET/pullback moments pe hote hain, buttons extreme bars pe; hard gate dono ko alag rakh deta). E2 ALIGN-BOOST 1.25: +4663.55 FAIL (Kelly cascade). E3 BOTH: +200 FAIL. NO BAKE. Seekh: button-map observation tool hai, trade-gate nahi \u2014 engine ka apna pullback-cross timing buttons se pehle-sahi hai. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp186": "exp186 CONTROLLER-ALIGN: button kis ke haath me + us par respond test. Stage-A instrument: monsters (top-4=67% paisa) me se 3/4 CALM-state entries se aate hain (hot avg +175.9 vs calm avg +283.1) \u2014 real controller (stretch/vol-clustering) ke saath hamara pullback-cross entry-button PEHLE SE ALIGNED hai. C1 HOT-BOOST-125: FAIL (+3492.04, dd -39.62 EXPLODE, trades 25->18) = 14th dd-explosion confirm \u2014 hot moments pe size-up disaster. NO BAKE: respond-to-button ka sahi roop already baked (calm me full size, hot me brake: dead_zone/high_vol/vol_dry). Hum=market proven instrument-level. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp187": "exp187 DOT-MAP: 12 external buttons ka poora chain (START->CONNECT->PROXY->STATUS). 6 BAKED (gap, breadth, event_days, session-tod, HFT-buttons, gamma-friday), 3 data-NA (DXY, commodities, retail-sentiment), 2 tested-reject (VIX-boost dd-explode, multi-day-trend inverted), 1 quantified abhi: OPEX-week boost FAIL (+4406.38, dd -21.77, 15th dd-explosion confirm). Har MEASURABLE button pe baked response hai; baaki 3 data-pipeline (Alpaca 10y/FRED) ke wait me. NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
- "bakes_note": "bake #35: pocket_block (P12 pockets: voldead+l3dn / voldead+brdmid) \u2014 official EXACT no-op, 10y +5430.90 dono eras up, dd better",
+ "bakes_note": "exp345c: #40+#55 un-baked (honest lens -21.3k combined, syn -1.4k, official 0). #46 bridge KEPT (official+syn defend, honest-only flip = conflict waiver pending). 10y new ref +26,264.13/-937.19 (4,305t)",
  "official_baseline_note": "official UNTOUCHED 22t +5,731.07/77.3%/-17.19 (0 wm-triggers, EXACT pre+post bake)",
  "ten_year_base": {
   "trades": 4322,
@@ -604,7 +604,7 @@
   "with_bake56": true,
   "note": "OFF = +27596.15/-937.19 (4313t)"
  },
- "bakes": 54,
+ "bakes": 53,
  "last_exp_summary": "exp337: 0DTE EOD-settlement \u2014 PHANTOM CARRY SACH: 104 trades (2.4pct) overnight cross karte hain, pnl +9,800.86 = 35pct of headline! eod_settle=synth: 10y +24,828/-736 (dd -184 improve), official +5,158 (-1,068 realism cost) \u2014 NO-BAKE, realism calibration. BAKE #57 settle lens me survive (+161.64). Lens-stacking (theta x settle) ATM-proxy overstate warning recorded. Official EXACT PASS, pytest 130/130.",
  "note_exp334": "exp334 REAL-INTRADAY: data = HF haochen111/LiveOption-Sample (371 din 2025-01..2026-06; stock_minute full-session, option_minute 15:20-15:59 + 5 full crash sessions Apr-2025; option_day EOD). Evidence committed: harness/data/spy_optmin_r2.json.gz (272 din ATM r2 map). CAUSE-KA-CAUSE: PaperBroker premium = base*(1+move*lev) \u2014 koi theta decay nahi; real ATM 0DTE 15:30->close median -8..-49pct. Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. NEXT exp335: real-r2 hybrid marking \u2014 covered dino pe final-exit segment real r2 se scale karke 10y baseline ki REAL inflation naapo (synthetic +27.8k me se kitna close-run synthetic hai).",
  "note_exp335": "exp335 REALITY-GAP: real_r2_mark knob (default-OFF) covered dino pe final-bar exits ko real mark karta hai = synth-1530-anchor x (1+r2_real(side)). Result: 10y +5,650.92 vs synthetic +27,798.75 (delta -22,148, post-2022 -7,125, worstDD -4,959). Sab se bada sach: no-theta simulator ne poora bake-book tune kiya \u2014 close-run riders real me theta se kha jate. CAVEAT: ATM-proxy r2 (deep-ITM kam tut-ta) -> upper bound. NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated) -> bake-book re-rank us lens se.",

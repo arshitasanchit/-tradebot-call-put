@@ -1810,5 +1810,14 @@
   },
   "official_change": "OLD +6,207.80/-217.35 (101t) -> NEW +6,069.74/-218.10 (99t, nr7 6 fires, int-qty rounding cascade); revert nr7_boost:1.0 = EXACT old verified",
   "bakes": "55 (54 + #58)"
+ },
+ "exp345c": {
+  "action": "UN-BAKE #40 open20_block (default False) + #55 tp_pct 8->9 (BASE revert)",
+  "evidence": "exp345b honest-lens LOO: #40 -9,999, #55 -11,337; syn -618/-745; official window 0 triggers both",
+  "official_verify": "EXACT +6,069.74/-218.10 (99t) to-the-cent UNCHANGED post un-bake",
+  "new_10y_ref": "+26,264.13/-937.19 (4,305t) = syn cost -1,363.25 vs +27,627.38; honest lens ~+21k better",
+  "kept": "#46 bs_tp_bridge KEPT (official -835 if removed, syn -2,762 \u2014 honest-only flip = conflict, waiver pending); #49/#52 inert kept",
+  "pytest": "130/130",
+  "re_enable": "{\"open20_block\": true} / {\"fx\": {\"tp_pct\": 8.0}}"
  }
 }

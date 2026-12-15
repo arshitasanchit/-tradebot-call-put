@@ -43,7 +43,7 @@ with open(os.path.join(%(repo)r, 'harness', 'data', 'fred_vixcls.csv')) as _f:
             except ValueError: pass
 
 d = dict(trend_adx_min=20.0, trend_require_macd=True, skip_first_bar=True,
-         tp_pct=8.0, time_stop_bars=18, time_stop_min_gain_pct=3.5, rsi_block_hi=75.0, rsi_block_lo=25.0,
+         tp_pct=9.0, time_stop_bars=18, time_stop_min_gain_pct=3.5, rsi_block_hi=75.0, rsi_block_lo=25.0,
          block_sweep_fades=True, event_days=EV_DAYS,
          dead_zone_vap=0.15, high_vol_range_pct=0.009, round_dist_atr=0.5,
          season_veto_th=20.0, season_veto_months=(7, 10), season_veto_post_only=True,
@@ -176,7 +176,7 @@ RSILO_ON = RSILO_ADAPT or RSILO_SOFT_ON or bool(RSILO_GATE)
 LATEUP_SIZE = float(OV.get("lateup_size", 1.0))
 LATEUP_BLOCK = bool(OV.get("lateup_block", True))
 LOG_REJECT = bool(OV.get("log_reject", False))
-OPEN20_BLOCK = bool(OV.get("open20_block", True))
+OPEN20_BLOCK = bool(OV.get("open20_block", False))  # BAKE #40 was True default-ON; exp345c UN-BAKED: honest-lens LOO -9,999 (syn -618, official 0 triggers). Re-enable: {"open20_block": true}
 OPEN20_SIZE = float(OV.get("open20_size", 1.0))
 DOW_BLOCK = str(OV.get("dow_block", ""))  # exp345b (YouTube seekh): ''|'mon'|'fri'|'mon_fri' — block NEW entries un weekdays pe
 LUNCH_BLOCK = bool(OV.get("lunch_block", False))  # exp345b: no NEW entries 12:00-13:30 ET (_hm 960-1050) — lunch-chop seekh
