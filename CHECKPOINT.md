@@ -7415,3 +7415,11 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **Naya 10y ref: +26,264.13/-937.19 (4,305t)** = syn -1,363.25 (fiction-lens cost), honest lens ~+21k better, DD same.
 - pytest 130/130 PASS. Bakes 53 active.
 - exp345c COMBINED-VERIFY (fresh run): honest lens naye defaults pe **+1,068,616.07/dd -8,134.53 (4,051t)** vs exp345b honest base +1,048,135.13 = **+20,480.91 honest-lens GAIN** (LOO estimate +21,336 ka 96% materialize). Syn +26,264.13 (predicted exact). UN-BAKE CONFIRMED.
+
+## exp348 — mining r3 (sizing/exit seekh) + honest-lens gate rule
+- MINING r3: corpus 7,580 videos re-scan sizing/exit keywords = 3,316 rule-sentences, 7 themes. Concrete seekhs: (1) ATR-inverse sizing (Zerodha Varsity), (2) partial booking (Vivek Bajaj), (3) implied-move exit (straddle theory).
+- K9 partial-booking SKIP = exp316 me ALREADY REFUTED (K9 tp5 +3,269 KILL −2,934, winners kaate — Kaufman khud ki warning).
+- **exit_implied knob (0=off; k = force-exit winner jab |day move| >= k*strad1_prev real implied move)**: 0.8 → +20,207 / 1.0 → +21,497 (official +3,340.82 = −2,729) / 1.2 → +23,259. **MONOTONE REFUTED 3/3** (implied move winners early kaat-ta hai — volume=profit truth reconfirm). Knob default-off rahega.
+- **atr_size knob (Varsity ATR-inverse sizing, qty mult = clamp(atr252/atr14, 0.6, 1.5), causal)**: 10y +23,821.57/**DD −664.01 (−29% better!)** par net −2,443; official +4,678.19 (−1,391, dd −144.55 better). **NO-BAKE — exp325 lottery-doctrine family** (dd sudharta hai par fat-tail wins kat-te hain; net = king). Milder caps = same trade-off curve, skip.
+- **NEW BAKE-BAR RULE (permanent)**: har future bake-candidate ke liye honest-lens gate MANDATORY — `prem_strad1=1.0` lens me bhi non-flip chahiye (stress-gate me slip/sig ke saath add). Ye exp341-345c ke un-bake pattern ka institutional form hai.
+- exp345c un-bake combined-verify: honest lens +1,068,616.07 (naye defaults) = +20,480.91 gain (96% LOO estimate materialize).

@@ -77,6 +77,8 @@ PREM_MODEL = str(OV.get("prem_model", ""))
 PREM_SLIP = float(OV.get("prem_slip", 0.0))  # exp344: spread/slippage $ per side (entry pays +s/2 ask, exit gets -s/2 bid)
 PREM_SIG_SCALE = float(OV.get("prem_sig_scale", 1.0))  # exp344: sigma_eff sensitivity attack (model fragility check)
 PREM_STRAD1 = float(OV.get("prem_strad1", 0.0))  # exp345b: honest lens - real 1-DTE ATM straddle (optionsDX EOD) replaces strad30 scale; 1.0 = median-anchored
+EXIT_IMPL_K = float(OV.get("exit_implied", 0.0))  # exp348: 0=off; k = force-exit winner jab |day move| >= k * strad1_prev (real implied move, optionsDX)
+ATR_SIZE_ON = float(OV.get("atr_size", 0.0))  # exp348: 0=off; 1 = Varsity ATR-inverse sizing (qty mult = clamp(atr252/atr14, 0.6, 1.5))
 PREM_CURVE = {}
 if PREM_MODEL == "real":
     with open(os.path.join(%(repo)r, 'harness', 'data', 'spy_prem_curve.json')) as _pcf:
@@ -85,7 +87,7 @@ if PREM_MODEL == "real":
 _ODX = {}
 _ODX_DATES = []
 _ODX_MED_RATIO = 0.281  # median(strad1/strad30) over 1995 common days 2016-2023
-if PREM_STRAD1 > 0 and PREM_MODEL == "real":
+if (PREM_STRAD1 > 0 and PREM_MODEL == "real") or EXIT_IMPL_K > 0:
     with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_odx_eod_feats.json.gz')) as _oxf:
         _ODX = json.loads(_oxf.read().decode())
     _ODX_DATES = sorted(_ODX)
@@ -491,6 +493,14 @@ for _i in range(8, len(days_seq)):
     NR7_MAP[days_seq[_i]] = (_pr[0] - _pr[1]) <= min(_rngs)
     _pp = day_hilo[days_seq[_i - 2]]
     INSIDE_MAP[days_seq[_i]] = _pr[0] < _pp[0] and _pr[1] > _pp[1]
+# exp348: causal ATR maps (Varsity ATR-inverse sizing) — ATR14/ATR252 of daily range pct, prev-days only
+_ranges_pct = [(day_hilo[_dd][0] - day_hilo[_dd][1]) / max(day_hilo[_dd][1], 0.01) for _dd in days_seq]
+ATR14_MAP, ATR252_MAP = {}, {}
+for _i2 in range(len(days_seq)):
+    _r14 = _ranges_pct[max(0, _i2 - 14):_i2]
+    _r252 = _ranges_pct[max(0, _i2 - 252):_i2]
+    ATR14_MAP[days_seq[_i2]] = sum(_r14) / len(_r14) if _r14 else None
+    ATR252_MAP[days_seq[_i2]] = sum(_r252) / len(_r252) if _r252 else None
 for dy in days_seq:
     st = day_stats[dy]
     if prev_close:
@@ -1115,6 +1125,17 @@ if PREM_MODEL == "real":
             broker._real_strike = broker._bars[-1].close
         return res
     broker.buy_option = _buy_real_strike
+if ATR_SIZE_ON > 0:  # exp348: Varsity ATR-inverse sizing (Zerodha Varsity seekh, mining r3)
+    _orig_buy_atr = broker.buy_option
+    def _buy_atr(contract, qty, premium, direction=None):
+        _aa14 = ATR14_MAP.get(dy)
+        _aa252 = ATR252_MAP.get(dy)
+        if _aa14 and _aa252:
+            _am = _aa252 / _aa14
+            _am = max(0.6, min(1.5, _am))
+            qty = max(1, int(qty * _am))
+        return _orig_buy_atr(contract, qty, premium, direction)
+    broker.buy_option = _buy_atr
 window, day = [], None
 trades, trade_log, boosted = [], [], 0
 open_side = None
@@ -1579,6 +1600,13 @@ for bar in bars:
             _nbt6 = day_stats.get(dy, {}).get("nbars", 0)
             if _nbt6 > 0 and j_in_day >= _nbt6:
                 reason = "eod_settle"
+        if not reason and EXIT_IMPL_K > 0.0 and _today_open:  # exp348: implied-move exit (real strad1_prev, optionsDX)
+            _s1x = _odx_strad1_prev(dy)
+            if _s1x and _s1x > 0:
+                _mvx = (bar.close / _today_open - 1.0) * 100.0
+                _impx = _s1x * 100.0 * EXIT_IMPL_K
+                if ("-C-" in pos.contract and _mvx >= _impx) or ("-P-" in pos.contract and _mvx <= -_impx):
+                    reason = "exit_implied"
         if not reason:
             reason = s.should_exit(pos, window, q.premium)
         if not reason and K9_TP1 > 0.0 and pos.qty > 1:  # exp316 K9 multi-target scaling-out
