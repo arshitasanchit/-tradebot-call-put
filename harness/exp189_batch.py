@@ -833,8 +833,10 @@ DD_GATE = OV.get("dd_gate")  # truthy = block entries in selloff state
 CRUSH_BLOCK = bool(OV.get("iv_crush_block", False))
 # exp272 BS-TP BRIDGE: bookscore-conditional TP (exp270 tp15ts18 fail-bridge, exp271 forensics:
 # changed trades bs>=+1 -> -1,661.8 / bs<=0 -> +1,061.7). TP15 sirf bs<=th entries pe, baaki TP9.
-# Default-off = EXACT-safe. Causal: bookscore entry-se-pehle compute hota hai (BAKE #38 path).
-BS_TP_BRIDGE = bool(OV.get("bs_tp_bridge", True))
+# BAKE #46; exp351 UN-BAKED (user waiver decision REJECTED): honest-lens flip stand — official+syn
+# defend par realistic-premium lens me lose; house precedent exp345c/#40+#55 (honest lens authority).
+# Re-enable: {"bs_tp_bridge": true}
+BS_TP_BRIDGE = bool(OV.get("bs_tp_bridge", False))
 BS_TP_BRIDGE_TH = float(OV.get("bs_tp_bridge_th", 1.0))
 BS_TP_BRIDGE_TP = float(OV.get("bs_tp_bridge_tp", 15.0))
 # exp197b bridge: TP relax sirf high-IV (prev-day VIX >= th) regime me - winners wahan aage daudte hain
