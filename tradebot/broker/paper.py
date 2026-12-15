@@ -15,9 +15,11 @@ class PaperBroker(Broker):
         leverage_proxy: float = 8.0,
         underlying: str = "SPY",
         contract_delta: float = 0.001,
+        day_lev_scale: Optional[Dict[str, float]] = None,
     ):
         self.balance = starting_balance
         self.leverage_proxy = leverage_proxy
+        self.day_lev_scale = day_lev_scale or None
         self.underlying = underlying
         self.contract_delta = contract_delta
         self.position: Optional[Position] = None
@@ -33,7 +35,13 @@ class PaperBroker(Broker):
     def _simulate_premium(self, direction: Direction, ref_price: float, price: float, base_premium: float) -> float:
         move = price / ref_price - 1.0 if ref_price > 0 else 0.0
         signed = move if direction == Direction.CALL else -move
-        return max(0.01, base_premium * (1.0 + signed * self.leverage_proxy))
+        lev = self.leverage_proxy
+        if self.day_lev_scale and self._bars:
+            ts = self._bars[-1].timestamp
+            scale = self.day_lev_scale.get(str(ts)[:10])
+            if scale is not None:
+                lev = lev * scale
+        return max(0.01, base_premium * (1.0 + signed * lev))
 
     def get_bars(self, symbol: str, timeframe: str, limit: int) -> List:
         return self._bars[-limit:]

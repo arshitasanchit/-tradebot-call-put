@@ -76,6 +76,12 @@ if os.environ.get("HARNESS_MARKETTYPE_JSON"):
     with open(os.environ["HARNESS_MARKETTYPE_JSON"]) as _f:
         REGIME = json.load(_f)
 
+if os.environ.get("HARNESS_LEV_SCALE_JSON"):
+    with open(os.environ["HARNESS_LEV_SCALE_JSON"]) as _f:
+        DAY_LEV_SCALE = json.load(_f)
+else:
+    DAY_LEV_SCALE = None
+
 def fracs_for(ts):
     target = naive(ts)
     pos = neg = tot = 0
@@ -228,7 +234,7 @@ def run(label, box_th, ign_th, mult, fl_th=0.0, fl_mult=1.0, mp_th=0.0, mp_mult=
     hit = 0
     pos_accum = 0.0  # BOOK scale-out: partial profits accumulator
     peak, equity, max_dd = 10000.0, 10000.0, 0.0
-    broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT")
+    broker = PaperBroker(starting_balance=10000.0, leverage_proxy=8.0, underlying="BT", day_lev_scale=DAY_LEV_SCALE)
     for bar in bars:
         ts = naive(bar.timestamp)
         if day != ts.date():
