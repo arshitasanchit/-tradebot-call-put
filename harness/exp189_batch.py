@@ -70,6 +70,13 @@ with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_opt_feats.json.gz
     _optf = json.loads(_f.read().decode())
 _of_dates = sorted(_optf)
 
+# exp350: index vol-family daily closes 10y (keyless Yahoo chart API: VIX, VIX3M, VVIX, SKEW, SPY).
+# Prevl-day causal use. ts_ratio = VIX/VIX3M (term structure, invert means stress); vvol_ratio = VVIX/VIX (vol of vol); skew = CBOE SKEW.
+_yff = {}
+with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'yf_vol_family_10y.json.gz')) as _f:
+    _yff = json.loads(_f.read().decode())
+_yf_dates = sorted(_yff)
+
 # exp339: real-premium model (default-off). prem_model='real' -> entry premium + position
 # marks from REAL ATM 0DTE premium curve (haochen111/LiveOption-Sample 346 days):
 # ATM prem = g(m_left) * strad30_prev * S ; marks = full BS(S, K=entry-spot, T, sigma_eff)
@@ -226,6 +233,12 @@ TSR_MIN = float(OV.get("tsr_min", 0.0))  # exp333: prev-day IV term-structure ra
 TSR_MAX = float(OV.get("tsr_max", 0.0))  # exp333: tsr <= X (calm front)
 TH_MIN = float(OV.get("th_min", 0.0))  # exp333: prev-day 30-DTE ATM theta (pct of spot) >= X
 TH_MAX = float(OV.get("th_max", 0.0))  # exp333: theta regime <= X
+YFTS_MIN = float(OV.get("yfts_min", 0.0))  # exp350: prev-day VIX/VIX3M ts_ratio >= X (front-end stress)
+YFTS_MAX = float(OV.get("yfts_max", 0.0))  # exp350: prev-day ts_ratio <= X (deep contango calm)
+YFVR_MIN = float(OV.get("yfvr_min", 0.0))  # exp350: prev-day VVIX/VIX vol-of-vol ratio >= X
+YFVR_MAX = float(OV.get("yfvr_max", 0.0))  # exp350: prev-day VVIX/VIX <= X
+YFSKEW_MIN = float(OV.get("yfskew_min", 0.0))  # exp350: prev-day CBOE SKEW >= X (tail fear rich)
+YFSKEW_MAX = float(OV.get("yfskew_max", 0.0))  # exp350: prev-day SKEW <= X (tail fear cheap)
 CUT1530_BARS = int(OV.get("cut1530_bars", 0))  # exp334: 0=off; exit ALL open positions jab din ke remaining bars <= X (6 = 15:30 ET eq; real ATM 0DTE theta-bleed sach: 15:30->close median -8..-49 pct)
 CUT1530_VIX = float(OV.get("cut1530_vix", 0.0))  # exp334: 0=off; cut1530 sirf jab prior-day FRED VIX close > X (BAKE #54 pattern)
 LATE_BLOCK_BARS = int(OV.get("late_block_bars", 0))  # exp334: 0=off; no NEW entries jab remaining bars <= X (late premium has least recovery time)
@@ -1779,6 +1792,28 @@ for bar in bars:
             if TH_MAX and (_of.get('th30') is None or _of['th30'] > TH_MAX):
                 _rej(ts, "th_max")
                 continue
+        if YFTS_MIN or YFTS_MAX or YFVR_MIN or YFVR_MAX or YFSKEW_MIN or YFSKEW_MAX:  # exp350 index vol-family gate (prev-day close, causal; nodata passes)
+            _yi = _bisect.bisect_left(_yf_dates, dy) - 1
+            _yf = _yff[_yf_dates[_yi]] if _yi >= 0 else None
+            if _yf is not None:
+                if YFTS_MIN and _yf['ts_ratio'] < YFTS_MIN:
+                    _rej(ts, "yfts_min")
+                    continue
+                if YFTS_MAX and _yf['ts_ratio'] > YFTS_MAX:
+                    _rej(ts, "yfts_max")
+                    continue
+                if YFVR_MIN and _yf['vvol_ratio'] < YFVR_MIN:
+                    _rej(ts, "yfvr_min")
+                    continue
+                if YFVR_MAX and _yf['vvol_ratio'] > YFVR_MAX:
+                    _rej(ts, "yfvr_max")
+                    continue
+                if YFSKEW_MIN and (_yf.get('skew') is None or _yf['skew'] < YFSKEW_MIN):
+                    _rej(ts, "yfskew_min")
+                    continue
+                if YFSKEW_MAX and (_yf.get('skew') is None or _yf['skew'] > YFSKEW_MAX):
+                    _rej(ts, "yfskew_max")
+                    continue
         if COOLDOWN and bar_i <= lock_until:
             _rej(ts, "cooldown")
             continue
