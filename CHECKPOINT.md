@@ -7373,3 +7373,17 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **exp345a (model vs real intraday):** ATM premium model/real median **1.319 (+32% overpriced)** on panic day — g-curve strad30_prev pe scale hota hai, 0DTE IV alag chalta hai. Real ATM spread median **$0.08** (mean $0.09, max $0.29) → exp344 ka $0.05 slip optimistic, $0.10 panic-day ke kareeb. BS mark = model_prem exact (sanity OK).
 - **exp345b (blocked-on-user):** EOD 13y checkout karo (email, $0) → real strad1_prev scale → 8-bake LOO + stress-gate honest re-test.
 - Bakes **54 unchanged**.
+
+## exp345b (YouTube seekh bake round) — 6/6 NO-BAKE, volume-truth reconfirm
+- Corpus: 8,288 videos / 7,580 with text (14 channels, 204MB), 1,182 rule-sentences mined.
+- Naye knobs wired (default-OFF): `dow_block` (''|'mon'|'fri'|'mon_fri'), `lunch_block` (12:00-13:30 ET no-new-entries).
+- 10y (baseline +27,475.29/-937.19):
+  | variant | net | DD | delta | verdict |
+  |---|---|---|---|---|
+  | dow mon | +24,420.61 | -937.19 | -3,055 | CUT |
+  | dow fri | +20,850.89 | -588.47 | -6,624 | CUT (dd better, net cut) |
+  | dow mon_fri | +18,041.33 | -544.50 | -9,434 | CUT |
+  | lunch 12-13:30 | +24,000.06 | -937.19 | -3,475 | CUT |
+  | cut1530_bars 6 | +23,674.66 | -750.31 | -3,801 | CUT |
+  | cut1530 6 + vix20 | +25,990.74 | -750.31 | -1,485 | CUT (dd improve par net cut) |
+- Seekh: YouTube trader-ed rules bhi wahi quality-gate trap — volume hi profit hai. Day-of-week ab 10y-scale pe bhi refuted (pehle "n too small" tha). Bakes **54 unchanged**. OFF EXACT +6,207.80/-217.35, pytest 130/130.

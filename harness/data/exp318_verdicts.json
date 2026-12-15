@@ -1708,5 +1708,49 @@
   },
   "exp345b_plan": "EOD chains se real 1-DTE ATM straddle (strad1_prev) extract \u2192 model scale strad30_prev \u2192 strad1_prev (crash-day bias fix) \u2192 8-bake LOO re-test + stress-gate",
   "bakes": "54 unchanged \u2014 koi bake nahi (sirf validation round)"
+ },
+ "exp345b": {
+  "title": "YouTube seekh bake round: dow_block + lunch_block + cut1530 (14 channels, 8,288 videos mined)",
+  "verdict": "6/6 NO-BAKE (volume-truth phir confirm); knobs dow_block/lunch_block wired default-OFF",
+  "corpus": "8,288 unique videos, 7,580 with text (204MB corpus), 14 channels; 1,182 rule-sentences mined; rel-filter rel>=15",
+  "results_10y": {
+   "dow_block mon": {
+    "net": 24420.61,
+    "dd": -937.19,
+    "delta": -3054.68,
+    "verdict": "CUT"
+   },
+   "dow_block fri": {
+    "net": 20850.89,
+    "dd": -588.47,
+    "delta": -6624.4,
+    "verdict": "CUT (dd better par net cut)"
+   },
+   "dow_block mon_fri": {
+    "net": 18041.33,
+    "dd": -544.5,
+    "delta": -9433.96,
+    "verdict": "CUT"
+   },
+   "lunch_block 12-13:30": {
+    "net": 24000.06,
+    "dd": -937.19,
+    "delta": -3475.23,
+    "verdict": "CUT (engine lunch me trade karta hai 10y pe)"
+   },
+   "cut1530_bars 6": {
+    "net": 23674.66,
+    "dd": -750.31,
+    "delta": -3800.63,
+    "verdict": "CUT"
+   },
+   "cut1530_bars 6 + vix20": {
+    "net": 25990.74,
+    "dd": -750.31,
+    "delta": -1484.55,
+    "verdict": "CUT (sabse kam par still net-cut)"
+   }
+  },
+  "conclusion": "YouTube seekh me bhi wahi universal sach: har block/gate volume kaatta hai, net girta hai. c1530v variant DD improve karta hai (-750 vs -937) par net -1,485 \u2014 dd-bar rule (net rise AND dd same/better) fail. Sab knobs default-OFF, baseline untouched, bakes 54."
  }
 }

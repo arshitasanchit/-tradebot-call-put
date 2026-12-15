@@ -155,6 +155,8 @@ LATEUP_BLOCK = bool(OV.get("lateup_block", True))
 LOG_REJECT = bool(OV.get("log_reject", False))
 OPEN20_BLOCK = bool(OV.get("open20_block", True))
 OPEN20_SIZE = float(OV.get("open20_size", 1.0))
+DOW_BLOCK = str(OV.get("dow_block", ""))  # exp345b (YouTube seekh): ''|'mon'|'fri'|'mon_fri' — block NEW entries un weekdays pe
+LUNCH_BLOCK = bool(OV.get("lunch_block", False))  # exp345b: no NEW entries 12:00-13:30 ET (_hm 960-1050) — lunch-chop seekh
 WM_BLOCK = bool(OV.get("wmorning_block", True))
 WM_SIZE = float(OV.get("wmorning_size", 1.0))
 CRASHFADE_BLOCK = bool(OV.get("crashfade_block", True))
@@ -1124,6 +1126,8 @@ entries_rsilo = 0
 entries_lateup = 0
 entries_bsneg = 0
 entries_open20 = 0
+entries_dow = 0
+entries_lunch = 0
 entries_wm = 0
 entries_crashfade = 0
 entries_upgap = 0
@@ -2243,6 +2247,14 @@ for bar in bars:
             if OPEN20_SIZE != 1.0 and _open20 and qty > 0:
                 qty = max(1, int(qty * OPEN20_SIZE))
                 entries_open20 += 1
+            if DOW_BLOCK and ((DOW_BLOCK == "mon" and ts.weekday() == 0) or (DOW_BLOCK == "fri" and ts.weekday() == 4) or (DOW_BLOCK == "mon_fri" and ts.weekday() in (0, 4))):
+                _rej(ts, "dow")
+                entries_dow += 1
+                continue
+            if LUNCH_BLOCK and 960 <= _hm < 1050:
+                _rej(ts, "lunch")
+                entries_lunch += 1
+                continue
             _wm = bool(ts.month in (11, 12, 1, 2, 3) and 870 <= _hm < 930)
             if _wm and WM_BLOCK:
                 _rej(ts, "wmorning")
@@ -2369,6 +2381,8 @@ out = dict(trades=len(trades), net=round(sum(trades), 2), dd=round(max_dd * 100,
            entries_vix=entries_vix,
            vixr_blocks=vixr_blocks,
            entries_open20=entries_open20,
+           entries_dow=entries_dow,
+           entries_lunch=entries_lunch,
            entries_wm=entries_wm,
            entries_crashfade=entries_crashfade,
            entries_upgap=entries_upgap,
