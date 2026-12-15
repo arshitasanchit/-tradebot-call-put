@@ -1,0 +1,58 @@
+{
+ "exp": "exp353 honest strad1-lens LOO batch-2 (10y worker ke apne active bakes; base honest +1,287,196.51/-8,431.05 4,127t post-lateup)",
+ "note": "RX 12 size-mults (doji/bullseye/secret/...) 60d official-engine ke hain, 10y worker me exist nahi karte \u2014 unka honest audit alag path (official engine 10y extension) mangta hai; is batch ne 10y worker ke saare bakes cover kar liye",
+ "loo": [
+  {
+   "bake": "#58 nr7_boost 1.5",
+   "loo_net": 1321390.61,
+   "trades": 4145,
+   "delta": "+34,194.10",
+   "verdict": "FLIP -> UN-BAKED (commit 1a79fb0; official IMPROVED +5,979.57/59.4%/-214.04)"
+  },
+  {
+   "bake": "m15-combo (exp256c)",
+   "loo_net": 1130138.54,
+   "trades": 1857,
+   "delta": "-157,057.97",
+   "verdict": "MEGA-PASS (aadhe trades ka source; dd -8,431 vs -8,175 thoda worse par net +157k honest)"
+  },
+  {
+   "bake": "#50 al_hot 1.75",
+   "loo_net": 1286706.26,
+   "trades": 4127,
+   "delta": "-490.25",
+   "verdict": "~INERT (marginal +)"
+  },
+  {
+   "bake": "streak_size 0.5",
+   "loo_net": 1287196.51,
+   "trades": 4127,
+   "delta": "0.00",
+   "verdict": "INERT (never triggers)"
+  },
+  {
+   "bake": "be_lock 2.0",
+   "loo_net": 1287196.51,
+   "trades": 4127,
+   "delta": "0.00",
+   "verdict": "INERT (never triggers)"
+  }
+ ],
+ "post_unbake": {
+  "official": "101t +5,979.57/59.4%/-214.04 EXACT (nr7 removal +143.31 net, dd -2.08 BETTER, +2 trades)",
+  "syn_10y": {
+   "net": 20360.91,
+   "worstDD": -828.42,
+   "trades": 4415
+  },
+  "honest_base": {
+   "net": 1321390.61,
+   "worstDD": -8492.76,
+   "trades": 4145,
+   "note": "e353_loo_nr7 run hi naya honest default hai"
+  },
+  "bakes": "55 total / 45 active",
+  "pytest": "130/130"
+ },
+ "verdict": "batch-2 COMPLETE: 1 FLIP (nr7 un-baked) / 1 MEGA-PASS (m15) / 3 INERT; honest-lens authority 7th confirm; 10y worker ke saare active bakes ab honest-lens covered (blocks batch-1 + mults batch-2)"
+}
