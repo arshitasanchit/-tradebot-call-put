@@ -1639,5 +1639,52 @@
   },
   "finding": "8/9 purane bakes real-lens pe flip \u2014 har exit-cut/entry-block/TP-tighten rule 390-493k ke gamma-winners kaat rahi hai (overlapping pool \u2014 synthetic lens me 'losers' real lens me gamma-winners hain). SACH: pura bake-stack fiction-lens pe bana tha; real-lens me sirf 2 tike (#41 wmorning-block, #52 vol-filter). Naya era = real-lens default + stack rebuild, user ka decision.",
   "official": "EXACT +6,207.80/-217.35 UNCHANGED (knobs default-OFF), pytest 130/130"
+ },
+ "exp344": {
+  "title": "real-mark model validation: spread/slippage + sigma sensitivity attack",
+  "verdict": "MODEL FRAGILE - era-1 (8 bakes retire) DEFERRED; ivp-tilt waiver moot",
+  "knobs": {
+   "prem_slip": "spread $ per side (entry +s/2 ask, exit -s/2 bid), default 0",
+   "prem_sig_scale": "sigma_eff multiplier on position marks, default 1.0"
+  },
+  "base": {
+   "real-lens 10y": 597186.01,
+   "real-lens official": 149816.07,
+   "note": "149816 = honest OFF-real after exp342 un-bakes; 158224 was pre-exp342 number"
+  },
+  "results_10y": {
+   "slip 0.05/side": {
+    "net": 452212.44,
+    "delta_pct": -24.3,
+    "worstDD": -9824.54
+   },
+   "slip 0.10/side": {
+    "net": -127953.65,
+    "verdict": "FLIP",
+    "worstDD": -9977.41
+   },
+   "sig x0.85": {
+    "net": -741604.05,
+    "verdict": "FLIP",
+    "worstDD": -9929.68
+   },
+   "sig x0.90": {
+    "net": -353865.57,
+    "verdict": "FLIP",
+    "worstDD": -9762.29
+   },
+   "sig x0.95": {
+    "net": 177556.9,
+    "delta_pct": -70.3,
+    "worstDD": -9266.59
+   },
+   "sig x1.15": {
+    "net": 3388315.85,
+    "mult": 5.7,
+    "worstDD": -3973.03
+   }
+  },
+  "breakeven": "sigma scale ~0.97-0.98; slip tolerance < $0.10/side",
+  "conclusion": "+597k edge 5% sigma error pe -70%, 10% pe flip; $0.10/side spread pe flip; sig+15% pe 5.7x explosive (P&L vol-mark dominated, not skill-dominated). 8-bake flips SUSPECT (not confirmed) - bakes 54 unchanged, sab baked. Next: real intraday minute marks (exp334 data) before any era change."
  }
 }

@@ -74,6 +74,8 @@ _of_dates = sorted(_optf)
 # marks from REAL ATM 0DTE premium curve (haochen111/LiveOption-Sample 346 days):
 # ATM prem = g(m_left) * strad30_prev * S ; marks = full BS(S, K=entry-spot, T, sigma_eff)
 PREM_MODEL = str(OV.get("prem_model", ""))
+PREM_SLIP = float(OV.get("prem_slip", 0.0))  # exp344: spread/slippage $ per side (entry pays +s/2 ask, exit gets -s/2 bid)
+PREM_SIG_SCALE = float(OV.get("prem_sig_scale", 1.0))  # exp344: sigma_eff sensitivity attack (model fragility check)
 PREM_CURVE = {}
 if PREM_MODEL == "real":
     with open(os.path.join(%(repo)r, 'harness', 'data', 'spy_prem_curve.json')) as _pcf:
@@ -1056,9 +1058,10 @@ if PREM_MODEL == "real":
             _st = _optf_strad_prev(dy)
             _T = _m / 98280.0
             _sig = (_prem_g(_m) * _st / (0.3989 * _T ** 0.5)) if (_st and _T > 0) else 0.0
+            _sig *= PREM_SIG_SCALE
             _p = _bs_prem(_S, _K, _T, _sig, "-C-" in contract)
-            return _Quote(premium=round(max(0.01, _p), 4))
-        return _Quote(premium=round(_prem_atm(_S, _m, dy), 4))
+            return _Quote(premium=round(max(0.01, _p - PREM_SLIP * 0.5), 4))
+        return _Quote(premium=round(max(0.01, _prem_atm(_S, _m, dy) + PREM_SLIP * 0.5), 4))
     broker.get_option_premium = _real_gop
     _orig_buy_real = broker.buy_option
     def _buy_real_strike(contract, qty, premium, direction=None):

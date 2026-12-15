@@ -7343,3 +7343,19 @@ change (bar/window redefine). Book-reading rounds se engine me aur kuch nahi.
 - (b) LOO re-rank: 8/9 FLIP — #38 -462,928 / #40 -487,117 / #44 -479,108 / #46 -392,292 / #49 -481,947 / #53 -463,392 / #55 -493,180 / (#41 +122,292 aur #52 +1,246 SURVIVE). Har block/cut rule gamma-winners kaat rahi hai (overlapping ~450k pool).
 - SACH: pura bake-stack fiction-lens (linear-8x) pe tune hua tha. Real lens me engine ka kaam sirf 2 layer + core. Naya era pending: real-lens default + stack rebuild.
 - Baseline UNTOUCHED: official EXACT +6,207.80/-217.35, 10y +27,475.29/-937.19, bakes 54, pytest 130/130.
+
+## exp344 (real-mark model validation) — MODEL FRAGILE, era-1 DEFERRED
+Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-level OV, default no-op.
+- OFF-real official (post-exp342 honest): +149,816.07 (158,224.64 pre-exp342 un-bake number tha)
+- 10y real lens base +597,186.01:
+  | attack | 10y net | verdict |
+  |---|---|---|
+  | slip $0.05/side | +452,212.44 | −24% survives |
+  | slip $0.10/side | −127,953.65 | FLIP |
+  | sig ×0.85 | −741,604.05 | FLIP |
+  | sig ×0.90 | −353,865.57 | FLIP |
+  | sig ×0.95 | +177,556.90 | −70% |
+  | sig ×1.15 | +3,388,315.85 | 5.7× explosive |
+- Break-even sigma scale ≈0.97 — 2-3% calibration error tolerable, 5% −70%, 10% flip.
+- Verdict: +597k edge vol-mark dominated hai, skill-dominated nahi. 8-bake LOO flips SUSPECT (not confirmed) — bakes 54 sab UNCHANGED baked. ivp-tilt waiver moot (+1M same fragile marks pe).
+- Next (exp345): real intraday minute marks (optionsDX 1-min SPY CSVs / ThetaData free tier) → BS sigma_eff marks replace → phir LOO flip re-test honest marks pe.
