@@ -7396,3 +7396,14 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **Official synthetic: +6,207.80/-217.35 -> +6,069.74/-218.10 (99t)** — pehla official-degrading bake; +152 10y aur saare honest lenses iske liye trade-off. Revert: {"nr7_boost":1.0} = EXACT old verified.
 - NO-BAKE: inside_boost 1.5 (-1,469), winstreak 2/1.25 (-2,774), winstreak 3/1.5 (-446), combo (-1,879).
 - **Bakes 55.** pytest 130/130. Default-10y fresh tag y346_bake58 = +27,627.38 EXACT.
+
+## exp345b — optionsDX 13y EOD chains SECURED + honest strad1 lens LOO/stress re-test
+- DATA WON (obscura headless browser, session-bound order flow): 3 SPY EOD 2016-2023 (14 files, 348MB 7z) purchased free, downloaded via in-browser fetch->base64 CDP bridge (harness/odx_download_obscura.py). Guest signed-URLs session-bound: download MUST happen in same connection as order placement. strad1 feats (2009 days, real 1-DTE ATM straddle): harness/build_odx_feats.py + harness/data/spy_odx_eod_feats.json.gz (25KB). Median strad1 0.75%, panic 2020-03-16 8.98%, calm 2023-12-29 0.49%.
+- LENS: prem_strad1=1.0 -> prem = g(m) * strad1_prev/0.281 * S (median-anchored vs old lens; ratio strad1/strad30 med 0.281, range 0.13-1.22). Sigma_eff marks same anchor. Default OFF (old lens).
+- ROUND A: old lens +1,082,534.25/dd -7,666 (4,060t) vs HONEST +1,048,135.13/dd -8,134.53 (4,040t) = net -3.2% only, dd 6% worse. exp344 ke fragility-dar se kam kharab.
+- LOO-9 HONEST (base +1,048,135.13): #38 bookscore +21,102 PASS / #40 open20 -9,999 FLIP / **#41 wmorning +525,268 MEGA-PASS** / #44 timestop 0.00 inert / #46 bs_tp_bridge -26,947 FLIP (biggest honest loss) / #49 sanity -230 ~inert / #52 highvol -895 ~inert / #53 season_veto +16,996 PASS / #55 tp8 -11,337 FLIP.
+- LOO-9 SYNTHETIC (base +27,627.38 EXACT): #40 -618 / #46 -2,762 / #49 -1,083 / #52 -15 / #55 -745 (sab bakes syn me help karte hain ya inert).
+- OFFICIAL 101t: base +6,069.74/-218.10 (99t) EXACT. #40 off: UNCHANGED. #55 off: UNCHANGED. #46 off: -835.59 WORSE (+5,234.15) = bridge official winners kaata.
+- STRESS HONEST: slip .05 +430,164 (-59% non-flip) / sig.95 +222,994 (-79% non-flip) / sig1.15 +3,661,692 (3.5x explosive) — sigma-asymmetry wahi exp344 family, break-even ~0.97.
+- VERDICT: NO-BAKE-CHANGE without user go. Un-bake candidates: #40+#55 (official neutral, honest negative, syn mild negative = exp341/342 precedent pattern). #46 CONFLICT (official+syn keep, honest remove) = user waiver pending. #49/#52 inert-keep. #38/#41/#53 honest-lens PROVEN core.
+- vs exp343: purane lens me 8/9 flip; honest lens me sirf 4 flip — system ka core (#38/#41/#53 + nr7) REAL premiums me bhi khada hai.

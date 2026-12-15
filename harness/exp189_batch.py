@@ -76,10 +76,19 @@ _of_dates = sorted(_optf)
 PREM_MODEL = str(OV.get("prem_model", ""))
 PREM_SLIP = float(OV.get("prem_slip", 0.0))  # exp344: spread/slippage $ per side (entry pays +s/2 ask, exit gets -s/2 bid)
 PREM_SIG_SCALE = float(OV.get("prem_sig_scale", 1.0))  # exp344: sigma_eff sensitivity attack (model fragility check)
+PREM_STRAD1 = float(OV.get("prem_strad1", 0.0))  # exp345b: honest lens - real 1-DTE ATM straddle (optionsDX EOD) replaces strad30 scale; 1.0 = median-anchored
 PREM_CURVE = {}
 if PREM_MODEL == "real":
     with open(os.path.join(%(repo)r, 'harness', 'data', 'spy_prem_curve.json')) as _pcf:
         PREM_CURVE = json.loads(_pcf.read())["g"]
+
+_ODX = {}
+_ODX_DATES = []
+_ODX_MED_RATIO = 0.281  # median(strad1/strad30) over 1995 common days 2016-2023
+if PREM_STRAD1 > 0 and PREM_MODEL == "real":
+    with _gzip.open(os.path.join(%(repo)r, 'harness', 'data', 'spy_odx_eod_feats.json.gz')) as _oxf:
+        _ODX = json.loads(_oxf.read().decode())
+    _ODX_DATES = sorted(_ODX)
 
 def _prem_g(m):
     _mi = max(1, min(390, int(m)))
@@ -92,9 +101,23 @@ def _optf_strad_prev(day):
         return None
     return _of["strad"] / 100.0
 
+def _odx_strad1_prev(day):
+    _xi = _bisect.bisect_left(_ODX_DATES, day) - 1
+    if _xi < 0:
+        return None
+    return _ODX[_ODX_DATES[_xi]].get("strad1")
+
 def _prem_atm(S, m, day):
     if not PREM_CURVE or S <= 0:
         return 1.0
+    if PREM_STRAD1 > 0:
+        _s1 = _odx_strad1_prev(day)
+        if _s1 is None or _s1 <= 0:
+            _s30fb = _optf_strad_prev(day)
+            if _s30fb is None:
+                return 1.0
+            _s1 = _s30fb * _ODX_MED_RATIO
+        return max(0.05, _prem_g(m) * (_s1 / _ODX_MED_RATIO) * S * PREM_STRAD1)
     _st = _optf_strad_prev(day)
     if _st is None:
         return 1.0
@@ -1070,7 +1093,14 @@ if PREM_MODEL == "real":
         _m = max(1, int(_mleft_now))
         if broker.position and broker.position.contract == contract:
             _K = getattr(broker, "_real_strike", None) or _S
-            _st = _optf_strad_prev(dy)
+            if PREM_STRAD1 > 0:
+                _s1m = _odx_strad1_prev(dy)
+                if _s1m is None or _s1m <= 0:
+                    _st = _optf_strad_prev(dy)
+                else:
+                    _st = _s1m / _ODX_MED_RATIO
+            else:
+                _st = _optf_strad_prev(dy)
             _T = _m / 98280.0
             _sig = (_prem_g(_m) * _st / (0.3989 * _T ** 0.5)) if (_st and _T > 0) else 0.0
             _sig *= PREM_SIG_SCALE

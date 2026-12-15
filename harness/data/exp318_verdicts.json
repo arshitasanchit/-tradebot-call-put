@@ -1710,48 +1710,45 @@
   "bakes": "54 unchanged \u2014 koi bake nahi (sirf validation round)"
  },
  "exp345b": {
-  "title": "YouTube seekh bake round: dow_block + lunch_block + cut1530 (14 channels, 8,288 videos mined)",
-  "verdict": "6/6 NO-BAKE (volume-truth phir confirm); knobs dow_block/lunch_block wired default-OFF",
-  "corpus": "8,288 unique videos, 7,580 with text (204MB corpus), 14 channels; 1,182 rule-sentences mined; rel-filter rel>=15",
-  "results_10y": {
-   "dow_block mon": {
-    "net": 24420.61,
-    "dd": -937.19,
-    "delta": -3054.68,
-    "verdict": "CUT"
-   },
-   "dow_block fri": {
-    "net": 20850.89,
-    "dd": -588.47,
-    "delta": -6624.4,
-    "verdict": "CUT (dd better par net cut)"
-   },
-   "dow_block mon_fri": {
-    "net": 18041.33,
-    "dd": -544.5,
-    "delta": -9433.96,
-    "verdict": "CUT"
-   },
-   "lunch_block 12-13:30": {
-    "net": 24000.06,
-    "dd": -937.19,
-    "delta": -3475.23,
-    "verdict": "CUT (engine lunch me trade karta hai 10y pe)"
-   },
-   "cut1530_bars 6": {
-    "net": 23674.66,
-    "dd": -750.31,
-    "delta": -3800.63,
-    "verdict": "CUT"
-   },
-   "cut1530_bars 6 + vix20": {
-    "net": 25990.74,
-    "dd": -750.31,
-    "delta": -1484.55,
-    "verdict": "CUT (sabse kam par still net-cut)"
-   }
+  "name": "optionsDX EOD real strad1 honest-lens LOO + stress re-test",
+  "data": "spy_odx_eod_feats.json.gz: 2009 days 2016-2023, real 1-DTE ATM straddle (strad1), median 0.75%, panic 2020-03-16 8.98%",
+  "lens": "prem_strad1=1.0: prem=g(m)*strad1_prev/0.281*S (median-anchored), sigma_eff same anchor; fallback strad30*0.281 for 2024-25",
+  "round_a": {
+   "old_lens_strad30": "+1,082,534.25/dd -7,666.14 (4,060t)",
+   "honest_strad1": "+1,048,135.13/dd -8,134.53 (4,040t) = -3.2% net, dd 6% worse"
   },
-  "conclusion": "YouTube seekh me bhi wahi universal sach: har block/gate volume kaatta hai, net girta hai. c1530v variant DD improve karta hai (-750 vs -937) par net -1,485 \u2014 dd-bar rule (net rise AND dd same/better) fail. Sab knobs default-OFF, baseline untouched, bakes 54."
+  "loo9_honest_base_1048135": {
+   "38_bookscore_block": "+21,102 PASS",
+   "40_open20_block": "-9,999 FLIP",
+   "41_wmorning_block": "+525,268 MEGA-PASS (single biggest contributor)",
+   "44_time_stop_3.5": "0.00 INERT",
+   "46_bs_tp_bridge": "-26,947 FLIP (biggest honest loss)",
+   "49_sanity_block": "-230 ~inert",
+   "52_high_vol_009": "-895 ~inert",
+   "53_season_veto": "+16,996 PASS",
+   "55_tp8": "-11,337 FLIP"
+  },
+  "loo_synthetic_base_27627.38": {
+   "40": "-618",
+   "46": "-2,762",
+   "49": "-1,083",
+   "52": "-15",
+   "55": "-745"
+  },
+  "official_101t": {
+   "base": "+6,069.74/-218.10 (99t) EXACT",
+   "loo40": "UNCHANGED",
+   "loo55": "UNCHANGED",
+   "loo46": "-835.59 WORSE (+5,234.15)"
+  },
+  "stress_honest": {
+   "slip005": "+430,164 (-59% non-flip)",
+   "sig095": "+222,994 (-79% non-flip)",
+   "sig115": "+3,661,692 (3.5x explosive)"
+  },
+  "vs_exp343": "old-lens LOO 8/9 flip tha; honest lens me sirf 4 flip (40/46/49/55), 2 solid pass (38/53), 1 mega-pass (41)",
+  "verdict": "NO immediate un-bake without user go: #40+#55 un-bake candidates (official neutral, honest negative, syn mild negative); #46 CONFLICT (official+syn keep, honest remove); #49/#52 inert keep",
+  "knob": "prem_strad1 (default 0.0 = old lens; 1.0 = honest lens)"
  },
  "exp346": {
   "title": "deep-mining round-2: NR7/inside/win-streak boosts \u2014 BAKE #58 nr7_boost 1.5 (pehla YouTube-seekh bake)",
