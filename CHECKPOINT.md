@@ -7449,3 +7449,5 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - exp352 (BATCH-1 CLOSED, 1 UN-BAKE): honest strad1-lens LOO — wmorning #41 MEGA-PASS (+501,309), barsfriend #48 PASS (+114,969), crashfade/upgap weak PASS; lateup_block FLIP (−204,700 honest) -> UN-BAKED. Official EXACT unchanged; syn 10y +20,402.41/-828.42 (dd IMPROVED); honest base +1,287,196.51. Bakes 47/55. pytest 130/130.
 
 - exp353 (BATCH-2 CLOSED, 1 UN-BAKE): honest strad1-lens LOO worker-bakes — nr7 #58 FLIP (+34,194) -> UN-BAKED (official improve 101t +5,979.57/59.4%/-214.04); m15 MEGA-PASS (+157,058); al_hot/streak/be_lock inert. 10y worker bakes FULL honest coverage (45/55 active). pytest 130/130.
+
+- exp354 (PHASE-1 CLOSED): RX-12 ka pehla 10y LOO (official engine, 60 chunks, synthetic lens) — 7 KEEP (va_breakout +832 best) / 5 un-bake candidates (secret -415 worst; bullseye/doji/tight_cross/gap_dn bhi negative). Honest overlay (phase-2) ke bina koi un-bake nahi. Results harness/data/exp354_a10y_loo.json.

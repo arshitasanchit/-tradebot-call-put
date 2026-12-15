@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp353",
- "next_exp": "exp354",
- "last_round_name": "exp353 honest strad1-lens LOO batch-2: nr7 FLIP->UN-BAKED, m15 MEGA-PASS, 3 inert — 10y worker bakes ab FULL honest coverage",
- "last_round_commit": "1a79fb0",
+ "last_exp": "exp354",
+ "next_exp": "exp355",
+ "last_round_name": "exp354 RX-12 10y LOO audit phase-1 (synthetic lens, 60 chunks): 7 KEEP / 5 un-bake candidates (secret -415, tight_cross -169, doji -77, bullseye -75, gap_dn -47)",
+ "last_round_commit": "8a24bd1",
  "last_housekeeping": "exp350 battery done: 5 pending runs complete (tsinvert/vrcalm/vrspike/skewlow/skewhigh), results harness/data/exp350_battery_results.json; knobs yfts/yfvr/yfskew remain default-off; baseline UNTOUCHED",
  "official_baseline": {
   "trades": 101,
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "exp350 yfts/yfvr/yfskew knobs wired default-off in exp189_batch worker; driver ab repo me: harness/exp338_driver.py; 10y syn base +26,264.13/-937.19 (4,305t); honest lens +1,068,616.07/-8,134.53 (4,051t)",
- "next_action": "exp354: (a) official-engine 12 RX mults ka honest audit (official engine ko 10y data pe chalana hoga — naya path), ya (b) user direction (keys/Kaggle/books)",
+ "next_action": "exp355: phase-2 — official engine me honest strad1 overlay (per-day leverage scaling from optionsDX strad1/strad30) -> 5 un-bake candidates ka honest verdict -> phir un-bake decisions",
  "pending_user": [
   "key rotation (Alpaca x2 + Databento) — Alpaca free paper keys user se",
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
@@ -620,5 +620,6 @@
  "ten_y_base_note": "syn 10y +20,360.91/-828.42 (4,415t); honest strad1 base +1,321,390.61/-8,492.76 (4,145t)",
  "note_exp351": "exp351: #46 bs_tp_bridge UN-BAKED (waiver REJECTED). Surgery commit b17e719. Official 99t +5,836.26/58.6%/-216.12 EXACT; 10y +24,025.34/-937.19 (4,305t). Seekh: honest lens > official lens jab conflict (5th confirm — #40/#55/#46/#52-family). pytest 130/130.",
  "note_exp352": "exp352 batch-1: honest lens ne lateup_block ko pakda (syn me chhupa tha, honest me -204,699.65); wmorning #41 MEGA-PASS +501,309 confirm; barsfriend +114,969 strong PASS; crashfade/upgap weak PASS. Honest-lens authority 6th confirm. Results: harness/data/exp352_honest_loo_batch1.json",
- "note_exp353": "exp353 batch-2: nr7 #58 FLIP (+34,194 honest nuksaan; exp346 ke RI/slip/sig lenses ne miss kiya) -> UN-BAKED, official improve +5,979.57. m15 MEGA-PASS (+157,058 — engine ka doosra hero wmorning ke baad). al_hot/streak/be_lock inert. Seekh: har honest-lens naya roop (strad1) purane lens-passed bakes ko bhi re-test mangta hai. Results: harness/data/exp353_honest_loo_batch2.json"
+ "note_exp353": "exp353 batch-2: nr7 #58 FLIP (+34,194 honest nuksaan; exp346 ke RI/slip/sig lenses ne miss kiya) -> UN-BAKED, official improve +5,979.57. m15 MEGA-PASS (+157,058 — engine ka doosra hero wmorning ke baad). al_hot/streak/be_lock inert. Seekh: har honest-lens naya roop (strad1) purane lens-passed bakes ko bhi re-test mangta hai. Results: harness/data/exp353_honest_loo_batch2.json",
+ "note_exp354": "exp354 phase-1: RX mults ka pehla 10y-scale LOO (pehle sirf 60d/4y). BASELINE 715t +7,830.50/dd -1,986.79 (chunk-sum). 7 KEEP (va_breakout +832 best), 5 UN-BAKE CANDIDATES (secret 2.5x worst -415.23; speculative bade mults 10y pe fail pattern = volume-truth confirm). Synthetic lens hi hai — honest overlay phase-2 me, isliye candidates only, koi un-bake NAHI. Results: harness/data/exp354_a10y_loo.json; driver harness/exp354_a10y_loo.py (resume-safe, 780 staged runs)"
 }

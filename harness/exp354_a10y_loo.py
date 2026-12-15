@@ -108,7 +108,7 @@ def main():
     print(f"runs done: {done}, errors: {errs}", flush=True)
 
     agg = {}
-    for name, _, _, _, _ in variants:
+    for name, _, _ in variants:
         rows = [json.load(open(f"{STAGE}/{name}__{i:03d}.json"))
                 for i, _, _, _ in chunks if os.path.exists(f"{STAGE}/{name}__{i:03d}.json")
                 and "error" not in json.load(open(f"{STAGE}/{name}__{i:03d}.json"))]
