@@ -132,3 +132,10 @@ session aaye to pehla kaam: ye table refresh + uploads check.
 *Ye file har round ke baad update hoti hai agar koi naya gap khule ya band
 ho. Imaandari rule: "kuch reh gaya?" ka jawab yahan se aata hai.*
 | tsay_fin_timeseries_fulltext.txt (Ruey Tsay, Analysis of Financial Time Series 3rd ed) | OCR/extract FAILED — all 636 pages empty (only ===PAGE N=== markers, 20 stray content lines, 10.9KB file); no PDF in repo | Re-obtain PDF (Drive/books source), re-run extraction, add to EXP313 ledger; book slot skipped: Book 38 taken by Gatheral Volatility Surface (2026 phase-2 reorder) |
+
+## exp350 gaps (current session)
+- /tmp/exp189 cache + era163 chunks + spy CSVs: pehle jaisa (setup_data.py --from-repo + chunk rebuild) — EXP350 battery ke liye ZAROORI (driver chunk files mangta hai).
+- api-anything tool: /tmp/apiany wiped on reset. Restore: `npm install api-anything@0.6.1 --prefix /tmp/apiany` + `export API_ANYTHING_PLAINTEXT=1`. Yahin 1y limit hai — 10y ke liye direct Yahoo chart API use karo (CHECKPOINT.md exp350 section me endpoint).
+- exp338_driver AB REPO ME: harness/exp338_driver.py (koi /tmp restore nahi chahiye).
+- exp350 battery 5 runs PENDING: harness/EXP350_PENDING.md me exact knobs + resume cmd.
+- yf raw pulls (/tmp/yfc_*.json) wiped — zaroorat nahi, combined feats repo me hain.
