@@ -7443,3 +7443,5 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - NAYA SESSION RESUME ORDER: (1) RESTORE.md /tmp restore, (2) harness/EXP350_PENDING.md padho, (3) 5 pending runs, (4) verdict + honest-lens bake-bar, (5) STATE.md bullet + STATE.json update.
 
 - exp350 (COMPLETE, NO BAKE): yahoo vol-family battery 8/8 SAB REFUTED (ts-calm/stress/invert, vr-calm/spike, skew-low/high; deltas -324..-26,079 vs base +26,264.13) — index vol-family (VIX/VIX3M/VVIX/SKEW) informational, tradable nahi; knobs default-off; results harness/data/exp350_battery_results.json
+
+- exp351 (CLOSED, 1 UN-BAKE): #46 bs_tp_bridge un-baked — user waiver REJECTED, honest-lens authority (5th confirm #40/#55 ke saath). Official 99t +5,836.26/58.6%/-216.12 (dd BETTER), 10y +24,025.34/-937.19. Bakes 55 total / 48 active. pytest 130/130.

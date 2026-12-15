@@ -1,24 +1,23 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp350",
- "next_exp": "exp351",
- "last_round_name": "exp350 yahoo vol-family 10y battery COMPLETE (8/8 runs, ALL REFUTED, NO BAKE)",
- "last_round_commit": "5a2bd6e",
+ "last_exp": "exp351",
+ "next_exp": "exp352",
+ "last_round_name": "exp351: BAKE #46 bs_tp_bridge UN-BAKED (user waiver REJECTED — honest-lens authority)",
+ "last_round_commit": "b17e719",
  "last_housekeeping": "exp350 battery done: 5 pending runs complete (tsinvert/vrcalm/vrspike/skewlow/skewhigh), results harness/data/exp350_battery_results.json; knobs yfts/yfvr/yfskew remain default-off; baseline UNTOUCHED",
  "official_baseline": {
   "trades": 99,
-  "net": 6069.74,
+  "net": 5836.26,
   "win": 58.6,
-  "dd": -218.1,
-  "note": "exp345c un-bake #40+#55 official EXACT to-the-cent unchanged (+6,069.74/-218.10, 99t)"
+  "dd": -216.12,
+  "note": "exp351 post-#46-un-bake EXACT (was +6,069.74/-218.10: -233.48 net, dd -1.98 BETTER)"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "exp350 yfts/yfvr/yfskew knobs wired default-off in exp189_batch worker; driver ab repo me: harness/exp338_driver.py; 10y syn base +26,264.13/-937.19 (4,305t); honest lens +1,068,616.07/-8,134.53 (4,051t)",
- "next_action": "exp351: user direction — pending_user list dekho (waiver #46, key rotation, Kaggle parquet) ya naya content/book round",
+ "next_action": "exp351 round-close done; agla = Alpaca keys aane par honest-lens real-premium validation (exp352) ya user direction",
  "pending_user": [
-  "#46 bs_tp_bridge honest-flip waiver decision (pending since exp345c)",
-  "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history)",
+  "key rotation decision (Alpaca x2 + Databento, commit 81e1792 history) — Alpaca free paper keys user se",
   "Kaggle parquet re-download (ledger #7, needs kaggle.json)"
  ],
  "concept_watchlist_10y": {
@@ -109,7 +108,7 @@
  "note_exp185": "exp185 BUTTON-EYE: button-aware engine screens. E1 DIR-GATE: 21/25 entries blocked -> 4t +1139 = OPPORTUNITY DESTROYED (exp106 ALIGN precedent — engine entries QUIET/pullback moments pe hote hain, buttons extreme bars pe; hard gate dono ko alag rakh deta). E2 ALIGN-BOOST 1.25: +4663.55 FAIL (Kelly cascade). E3 BOTH: +200 FAIL. NO BAKE. Seekh: button-map observation tool hai, trade-gate nahi — engine ka apna pullback-cross timing buttons se pehle-sahi hai. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp186": "exp186 CONTROLLER-ALIGN: button kis ke haath me + us par respond test. Stage-A instrument: monsters (top-4=67% paisa) me se 3/4 CALM-state entries se aate hain (hot avg +175.9 vs calm avg +283.1) — real controller (stretch/vol-clustering) ke saath hamara pullback-cross entry-button PEHLE SE ALIGNED hai. C1 HOT-BOOST-125: FAIL (+3492.04, dd -39.62 EXPLODE, trades 25->18) = 14th dd-explosion confirm — hot moments pe size-up disaster. NO BAKE: respond-to-button ka sahi roop already baked (calm me full size, hot me brake: dead_zone/high_vol/vol_dry). Hum=market proven instrument-level. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp187": "exp187 DOT-MAP: 12 external buttons ka poora chain (START->CONNECT->PROXY->STATUS). 6 BAKED (gap, breadth, event_days, session-tod, HFT-buttons, gamma-friday), 3 data-NA (DXY, commodities, retail-sentiment), 2 tested-reject (VIX-boost dd-explode, multi-day-trend inverted), 1 quantified abhi: OPEX-week boost FAIL (+4406.38, dd -21.77, 15th dd-explosion confirm). Har MEASURABLE button pe baked response hai; baaki 3 data-pipeline (Alpaca 10y/FRED) ke wait me. NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
- "bakes_note": "exp345c: #40+#55 un-baked (honest lens -21.3k combined, syn -1.4k, official 0). #46 bridge KEPT (official+syn defend, honest-only flip = conflict waiver pending). 10y new ref +26,264.13/-937.19 (4,305t)",
+ "bakes_note": "exp351: #46 bs_tp_bridge un-baked (user waiver reject, honest lens). Active bakes 48/55.",
  "official_baseline_note": "official UNTOUCHED 22t +5,731.07/77.3%/-17.19 (0 wm-triggers, EXACT pre+post bake)",
  "ten_year_base": {
   "trades": 4322,
@@ -617,5 +616,7 @@
  "note_exp342": "real-lens re-rank: #52 survives (+1,247/+858), #54 un-baked (flip -6.8k), #56 un-baked (MAHA-flip -467k/-77k). NEW BASELINE: official +6,207.80/-217.35 EXACT, 10y +27,475.29/-937.19 (4,313t), bakes 54.",
  "note_exp343": "real-lens LOO re-rank 9 bakes: 8 FLIP (-392k..-493k), sirf #41 (+122k) + #52 (+1.2k) survive. ivp-tilt NO-BAKE (10y +1,024k plateau par official-conflict -124k). Baseline UNTOUCHED +6,207.80/-217.35, 10y +27,475.29, bakes 54.",
  "note": "BAKE #58 nr7_boost 1.5 default-ON (YouTube NR7 seekh): 10y +27,627.38/-937.19 (delta +152.09, DD same), saare honest lenses positive; NEW official +6,069.74/-218.10; bakes 55",
- "note_exp350_complete": "exp350 battery 8/8: teeno ts_ratio gates + tsinvert + vr calm/spike + skew low/high SAB REFUTED vs base 10y +26,264.13/-937.19 (deltas -324..-26,079). Seekh: stress AUR calm dono side ke block-gates profit kaatte hain — index vol-family informational, tradable nahi. NO BAKE, baseline UNTOUCHED."
+ "note_exp350_complete": "exp350 battery 8/8: teeno ts_ratio gates + tsinvert + vr calm/spike + skew low/high SAB REFUTED vs base 10y +26,264.13/-937.19 (deltas -324..-26,079). Seekh: stress AUR calm dono side ke block-gates profit kaatte hain — index vol-family informational, tradable nahi. NO BAKE, baseline UNTOUCHED.",
+ "ten_y_base_note": "post-#46 10y base +24,025.34/-937.19 (4,305t, commit b17e719); exp350 battery base +26,264.13 was with-#46 (directions unchanged, sab REFUTED aur stronger)",
+ "note_exp351": "exp351: #46 bs_tp_bridge UN-BAKED (waiver REJECTED). Surgery commit b17e719. Official 99t +5,836.26/58.6%/-216.12 EXACT; 10y +24,025.34/-937.19 (4,305t). Seekh: honest lens > official lens jab conflict (5th confirm — #40/#55/#46/#52-family). pytest 130/130."
 }
