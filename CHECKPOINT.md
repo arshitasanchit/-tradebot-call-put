@@ -7367,3 +7367,9 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **STRESS-GATE (standing rule, sab future bakes pe mandatory):** (1) official EXACT +6,207.80/−217.35; (2) 10y synthetic non-flip +27,475.29/−937.19; (3) real+intrinsic non-flip; (4) `prem_slip:0.05` stress non-flip; (5) `prem_sig_scale` 0.95/1.15 stress non-flip. Real-mark BS lens akela kabhi adjudicator nahi.
 - Live warning (sim bake nahi): spread > $0.05/side pe koi lens edge nahi bachta — live trading me spread guard existential hai.
 - Profit/loss safety: baseline + bakes 54 UNTOUCHED (profit side safe); koi fragile-lens change nahi (loss side safe). Knobs default no-op.
+
+## exp345 (optionsDX real-quote validation) — exp345a DONE, exp345b blocked-on-user
+- **Free data map (AJAX price sweep):** optionsDX SPY — EOD 2010-2023 SAB $0; intraday paid (30m $3, 15m $5, 5m $20, 1min $50 per year). Free 1-day sample downloaded+committed (2020-03-06, 5-min, 9:30-12:00).
+- **exp345a (model vs real intraday):** ATM premium model/real median **1.319 (+32% overpriced)** on panic day — g-curve strad30_prev pe scale hota hai, 0DTE IV alag chalta hai. Real ATM spread median **$0.08** (mean $0.09, max $0.29) → exp344 ka $0.05 slip optimistic, $0.10 panic-day ke kareeb. BS mark = model_prem exact (sanity OK).
+- **exp345b (blocked-on-user):** EOD 13y checkout karo (email, $0) → real strad1_prev scale → 8-bake LOO + stress-gate honest re-test.
+- Bakes **54 unchanged**.

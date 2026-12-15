@@ -1690,5 +1690,23 @@
   "ri_slip_flip": "NEW: real+intrinsic lens bhi slip $0.05/side pe FLIP (+283,013.82 \u2192 -171,707.63, worstDD -14,717) \u2014 settlement lens slip-se aur bhi fragile (threshold-cascade: entry prem +2.5% se pct-exits/stops mass-shift)",
   "combined": "conservative combo slip0.05+sig0.95: -176,661.42 \u2014 koi real lens conservatism survive nahi karta",
   "stress_gate": "FUTURE BAKES KA GATE (mandatory): (1) official EXACT +6,207.80/-217.35; (2) 10y synthetic non-flip vs +27,475.29/-937.19; (3) real+intrinsic lens non-flip; (4) prem_slip 0.05 stress non-flip; (5) prem_sig_scale 0.95+1.15 stress non-flip (real-mark lens use ho to). Real-mark BS lens AKELA kabhi bake-adjudicator nahi. Live warning: spread > $0.05/side pe koi lens edge nahi bachta \u2014 live spread guard critical (sim bake nahi)."
+ },
+ "exp345": {
+  "title": "optionsDX real intraday validation (exp345a) + free EOD 13y secured for exp345b",
+  "verdict": "exp345a DONE: model +32% overpriced on real panic day, real ATM spread $0.08 >> $0.05 slip; exp345b (strad1 fix + 8-bake LOO) BLOCKED-ON-USER (free EOD checkout needs email)",
+  "exp345a": {
+   "data": "optionsDX free sample 2020-03-06 (COVID panic): 31 snapshots 09:30-12:00, full chain bid/ask/IV, 38 expiries; committed harness/data/odx_sample_20200306.csv.gz (9.2MB)",
+   "model_vs_real": "ATM premium model/real median 1.319 (+32% overpriced) \u2014 g-curve scale = strad30_prev (30-DTE IV), panic day pe 0DTE IV kaafi alag",
+   "spread": "real ATM spread median $0.08, mean $0.09, max $0.29 \u2014 exp344 slip $0.05/side optimistic tha; $0.10 panic-day reality ke kareeb",
+   "bs_consistency": "BS(S,K,T,sigma_eff) mark = model_prem exactly (construction sanity OK)",
+   "file": "harness/exp345_odx_validate.py + harness/data/exp345a_odx_validation.json"
+  },
+  "optionsdx_free_map": {
+   "eod_2010_2023": "SAB $0 (13 saal, full chains)",
+   "intraday": "30m $3/yr, 15m $5/yr, 5m $20/yr, 1min $50/yr \u2014 koi free intraday nahi",
+   "user_action": "checkout karo (email chahiye, $0, no card) \u2014 EOD years 2016-2023 download, phir exp345b"
+  },
+  "exp345b_plan": "EOD chains se real 1-DTE ATM straddle (strad1_prev) extract \u2192 model scale strad30_prev \u2192 strad1_prev (crash-day bias fix) \u2192 8-bake LOO re-test + stress-gate",
+  "bakes": "54 unchanged \u2014 koi bake nahi (sirf validation round)"
  }
 }
