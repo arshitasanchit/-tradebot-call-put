@@ -7441,3 +7441,5 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - exp349 moomoo: FREE KEYLESS live news API (ai-news-search.moomoo.com, r.jina.ai proxy se) — backtest ZERO, LIVE-layer archived (harness/moomoo_news_probe.py).
 - Baselines UNTOUCHED: official +6,069.74/-218.10 (99t), 10y syn +26,264.13/-937.19 (4,305t), honest +1,068,616.07/-8,134.53 (4,051t). Bakes 53. pytest 130/130.
 - NAYA SESSION RESUME ORDER: (1) RESTORE.md /tmp restore, (2) harness/EXP350_PENDING.md padho, (3) 5 pending runs, (4) verdict + honest-lens bake-bar, (5) STATE.md bullet + STATE.json update.
+
+- exp350 (COMPLETE, NO BAKE): yahoo vol-family battery 8/8 SAB REFUTED (ts-calm/stress/invert, vr-calm/spike, skew-low/high; deltas -324..-26,079 vs base +26,264.13) — index vol-family (VIX/VIX3M/VVIX/SKEW) informational, tradable nahi; knobs default-off; results harness/data/exp350_battery_results.json

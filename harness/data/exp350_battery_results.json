@@ -1,0 +1,97 @@
+{
+ "exp": "exp350 index vol-family gates battery (yahoo 10y VIX/VIX3M/VVIX/SKEW)",
+ "base_10y": {
+  "net": 26264.13,
+  "worst_dd": -937.19,
+  "trades": 4305,
+  "note": "syn base, knobs default-off"
+ },
+ "verdict": "ALL 8 REFUTED - NO BAKE; block-gates profit kaatte hain (stress/calm dono side); battery COMPLETE",
+ "runs": {
+  "x350_tscalm90": {
+   "ov": {
+    "yfts_max": 0.9
+   },
+   "net": 8061.62,
+   "dd": -786.96,
+   "src": "EXP350_PENDING.md (pre-pause)",
+   "delta_vs_base": -18202.51,
+   "verdict": "REFUTED"
+  },
+  "x350_tscalm95": {
+   "ov": {
+    "yfts_max": 0.95
+   },
+   "net": 20576.66,
+   "dd": -944.69,
+   "src": "EXP350_PENDING.md (pre-pause)",
+   "delta_vs_base": -5687.47,
+   "verdict": "REFUTED"
+  },
+  "x350_tsstress95": {
+   "ov": {
+    "yfts_min": 0.95
+   },
+   "net": 5137.17,
+   "dd": -664.01,
+   "src": "EXP350_PENDING.md (pre-pause)",
+   "delta_vs_base": -21126.96,
+   "verdict": "REFUTED"
+  },
+  "x350_tsinvert": {
+   "ov": {
+    "yfts_min": 1.0
+   },
+   "net": 2011.7,
+   "dd": -664.01,
+   "trades": 240,
+   "chunks": 120,
+   "delta_vs_base": -24252.43,
+   "verdict": "REFUTED"
+  },
+  "x350_vrcalm": {
+   "ov": {
+    "yfvr_max": 7.5
+   },
+   "net": 25940.17,
+   "dd": -937.19,
+   "trades": 3734,
+   "chunks": 120,
+   "delta_vs_base": -323.96,
+   "verdict": "REFUTED"
+  },
+  "x350_vrspike": {
+   "ov": {
+    "yfvr_min": 7.5
+   },
+   "net": 184.85,
+   "dd": -377.44,
+   "trades": 610,
+   "chunks": 120,
+   "delta_vs_base": -26079.28,
+   "verdict": "REFUTED"
+  },
+  "x350_skewlow": {
+   "ov": {
+    "yfskew_max": 130.0
+   },
+   "net": 7137.39,
+   "dd": -696.32,
+   "trades": 1182,
+   "chunks": 120,
+   "delta_vs_base": -19126.74,
+   "verdict": "REFUTED"
+  },
+  "x350_skewhigh": {
+   "ov": {
+    "yfskew_min": 145.0
+   },
+   "net": 5556.22,
+   "dd": -406.01,
+   "trades": 1171,
+   "chunks": 120,
+   "delta_vs_base": -20707.91,
+   "verdict": "REFUTED"
+  }
+ }
+}
