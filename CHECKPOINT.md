@@ -7423,3 +7423,10 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **atr_size knob (Varsity ATR-inverse sizing, qty mult = clamp(atr252/atr14, 0.6, 1.5), causal)**: 10y +23,821.57/**DD −664.01 (−29% better!)** par net −2,443; official +4,678.19 (−1,391, dd −144.55 better). **NO-BAKE — exp325 lottery-doctrine family** (dd sudharta hai par fat-tail wins kat-te hain; net = king). Milder caps = same trade-off curve, skip.
 - **NEW BAKE-BAR RULE (permanent)**: har future bake-candidate ke liye honest-lens gate MANDATORY — `prem_strad1=1.0` lens me bhi non-flip chahiye (stress-gate me slip/sig ke saath add). Ye exp341-345c ke un-bake pattern ka institutional form hai.
 - exp345c un-bake combined-verify: honest lens +1,068,616.07 (naye defaults) = +20,480.91 gain (96% LOO estimate materialize).
+
+## exp349 — moomoo free news API discovery (user: MoomooOpen/moomoo-agent-hub repo check)
+- **AI-MAAL**: moomoo ka official agent skill-set (MIT) — news/notice/research/community-feed APIs FREE + KEYLESS (no account, no OpenD).
+- Endpoints (GET, ai-news-search.moomoo.com): /news_search (news_type 1=News 2=Notice 3=Research, size<=50, sort by time/reads) + /stock_feed (community posts). Fields: title, publish_time unix, url, source. LIVE-TESTED, code=0, real results.
+- Gotcha: sandbox/datacenter IP se direct 504 geo-block; **r.jina.ai proxy se kaam karta hai** (free, no key). Probe: harness/moomoo_news_probe.py (moomoo_news/moomoo_feed helpers).
+- **VERDICT: BACKTEST VALUE ZERO** (live-only, koi historical archive/date-range query nahi — bake tests ke liye bekaar), **LIVE VALUE REAL** — future live-trading layer ka free news-monitor (SPY/market news, notices, sentiment feed). Abhi bake nahi, ledger me live-layer resource ke roop me ARCHIVED.
+- Moomoo CLI quote/trade skills (live/paper accounts) = user-side account action, abhi zaroori nahi.
