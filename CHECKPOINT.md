@@ -7414,3 +7414,4 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **Official EXACT: +6,069.74/-218.10 (99t, 58.6%) TO-THE-CENT UNCHANGED post un-bake.**
 - **Naya 10y ref: +26,264.13/-937.19 (4,305t)** = syn -1,363.25 (fiction-lens cost), honest lens ~+21k better, DD same.
 - pytest 130/130 PASS. Bakes 53 active.
+- exp345c COMBINED-VERIFY (fresh run): honest lens naye defaults pe **+1,068,616.07/dd -8,134.53 (4,051t)** vs exp345b honest base +1,048,135.13 = **+20,480.91 honest-lens GAIN** (LOO estimate +21,336 ka 96% materialize). Syn +26,264.13 (predicted exact). UN-BAKE CONFIRMED.
