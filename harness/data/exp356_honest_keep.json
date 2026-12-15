@@ -1,0 +1,72 @@
+{
+ "exp": "exp356 honest strad1 overlay 10y LOO \u2014 7 KEEP candidates (official engine, strad1/median lev-scale, chunk-sum)",
+ "overlay": {
+  "file": "harness/data/strad1_lev_scale.json",
+  "days": 906,
+  "dte1_filter": 1
+ },
+ "baseline": {
+  "trades": 730,
+  "net": 13211.51,
+  "worst_dd": -3319.99,
+  "chunks_ok": 60
+ },
+ "variants": {
+  "no_round_near": {
+   "trades": 730,
+   "net": 11049.92,
+   "worst_dd": -3302.71,
+   "chunks_ok": 60,
+   "delta": 2161.59,
+   "verdict": "KEEP"
+  },
+  "no_nocsd_boost": {
+   "trades": 731,
+   "net": 12262.4,
+   "worst_dd": -2871.75,
+   "chunks_ok": 60,
+   "delta": 949.11,
+   "verdict": "KEEP"
+  },
+  "no_delta_fade": {
+   "trades": 730,
+   "net": 12376.08,
+   "worst_dd": -3317.54,
+   "chunks_ok": 60,
+   "delta": 835.43,
+   "verdict": "KEEP"
+  },
+  "no_operator": {
+   "trades": 730,
+   "net": 13004.92,
+   "worst_dd": -3166.67,
+   "chunks_ok": 60,
+   "delta": 206.59,
+   "verdict": "KEEP"
+  },
+  "no_crook_up": {
+   "trades": 730,
+   "net": 13207.87,
+   "worst_dd": -3319.99,
+   "chunks_ok": 60,
+   "delta": 3.64,
+   "verdict": "KEEP"
+  },
+  "no_gamma_expiry": {
+   "trades": 730,
+   "net": 13211.51,
+   "worst_dd": -3319.99,
+   "chunks_ok": 60,
+   "delta": 0.0,
+   "verdict": "UN-BAKE CONFIRMED (honest overlay)"
+  },
+  "no_va_breakout": {
+   "trades": 730,
+   "net": 13308.84,
+   "worst_dd": -3304.36,
+   "chunks_ok": 60,
+   "delta": -97.33,
+   "verdict": "UN-BAKE CONFIRMED (honest overlay)"
+  }
+ }
+}

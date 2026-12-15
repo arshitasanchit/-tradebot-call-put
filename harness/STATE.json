@@ -1,21 +1,21 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp355",
- "next_exp": "exp356",
- "last_round_name": "exp355 honest strad1 overlay 10y LOO (906d dte1==1 lev-scale): SAB 5 candidates UN-BAKE CONFIRMED (secret -694.67 worst, tight_cross -297.91, bullseye -230.15, doji -155.13, gap_dn -81.53) -> sab un-baked",
+ "last_exp": "exp356",
+ "next_exp": "exp357",
+ "last_round_name": "exp356 honest overlay 7-KEEP audit: 5 KEEP (round_near +2161.59 best), gamma_expiry INERT, va_breakout UN-BAKED (-97.33) -> RX-12 honest coverage 12/12 COMPLETE",
  "last_round_commit": "exp355-close",
  "last_housekeeping": "exp350 battery done: 5 pending runs complete (tsinvert/vrcalm/vrspike/skewlow/skewhigh), results harness/data/exp350_battery_results.json; knobs yfts/yfvr/yfskew remain default-off; baseline UNTOUCHED",
  "official_baseline": {
   "trades": 101,
-  "net": 4293.06,
+  "net": 3750.89,
   "win": 59.4,
-  "dd": -176.9,
-  "note": "post-exp355 un-bake x5 EXACT (net -1686.51 honest cost, dd -37 better vs post-exp353)"
+  "dd": -177.84,
+  "note": "post-exp356 va_breakout un-bake EXACT; 22t canonical +3,919.50/77.3%/-17.19"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
- "data_note": "exp355 overlay infra: PaperBroker day_lev_scale + HARNESS_LEV_SCALE_JSON (default-off EXACT-verified) + harness/data/strad1_lev_scale.json (906d); 10y syn base +19,537.63/-780.98 (4,415t, unba5); honest lens +1,321,390.61/-8,492.76 (4,145t, exp353-run)",
- "next_action": "exp356: SACH CARD round \u2014 single canonical honest ranking table (sab bakes ek table me honest evidence ke saath) -> phir Alpaca paper keys (user-side) -> forward paper validation",
+ "data_note": "10y syn base +17,290.63/-679.44 (4,418t, unba6, dd improved again); honest lens +1,321,390.61/-8,492.76 (4,145t)",
+ "next_action": "exp357: SACH CARD round \u2014 single canonical honest ranking table (sab 40 active bakes, honest evidence status ke saath) -> Alpaca paper keys (user-side) -> forward paper validation",
  "pending_user": [
   "key rotation (Alpaca x2 + Databento) \u2014 Alpaca free paper keys user se",
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
