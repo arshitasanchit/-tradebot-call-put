@@ -7581,3 +7581,21 @@ exp371 me sirf stats nikale the; ab jo formulas strategy ban sakte the, sab trad
 | PAIRS SPY-XLK (hedge_ratio_ols+zscore) | **−25.6** | −3.03 | −27.9 | −0.57 | 179 |
 
 **Honest verdict:** Sirf vol-targeting risk-adjusted beat karta hai buy-hold (Sharpe 0.85 vs 0.72, dd aadha) — par ye sizing hai, alpha nahi. Zscore-MR/Hurst weak (SPY Hurst 0.454 — exp371 confirm). Pairs negative (simplified dollar-neutral proxy, sector-data daily-resample se — honest limitation). **Hamara bot 10y Sharpe 1.41–1.67 — SAB formula-strategies se upar.** Formulas ka asli gift = risk overlays (vol-target), alpha sources nahi. DSR caveat (exp371) in sab pe bhi lagu.
+
+## EXP373 — PYNECORE 449 TRADINGVIEW STRATEGIES → SPY 30y SWEEP (user-directed) (Dec 16)
+Repo: theonetrade/pynecore-strategies — 449 TradingView community strategies Pine→Python compiled (384 bit-exact + 65 verified vs TradingView). Pynecore v6.12.1 install (uv, py3.13), hamara SPY daily 30y CSV → .ohlcv convert (data/SPY_1D), 1W/1M aggregate for request.security. Sweep: 449 strategies × 7,791 daily bars (1996–2026), parallel ×6.
+**Normalization (fair compare):** 1 fixed share, $10k initial, 0.02% commission — sab 449 tomls override. Raw sweep me author-set capital/qty se compounding artifacts the (e.g. "+105,449,999%" — invalid).
+**Results (397 ran clean; 52 fail = extra timeframes 2h/6h/earnings-data chahiye):**
+- SPY buy&hold same period: **+1,012%** (11.2x)
+- Median NET: **0.0%** | positive: 215/449 | margin-artifact (DD>100%): discard
+- **VALID (DD<100% + ≥20 trades): 93/449 — aur 0/93 beat B&H.** Top valid:
+  | Strategy | NET% | DD% | PF | Trades |
+  |---|---|---|---|---|
+  | hybrid_rsi_breakout_dashboard | +714 | 51 | 5.63 | 406 |
+  | davin_10_200ma_pullback_SPY_v2 | +614 | 91 | 2.91 | 128 |
+  | crypto_scalper_div_macd_psar_ema200 | +496 | 94 | 2.10 | 99 |
+  | volume_difference_delta_cycle | +495 | 85 | 4.68 | 56 |
+  | kama_strategy (Kaufman) | +485 | 60 | 5.51 | 33 |
+- Raw-compounding top (artifact, ignore): dynamic_swing_anchored_vwap +7,376% (DD 86%, internal qty logic), crsi_waves DD 303% = margin-invalid.
+**MAHA-SEEKH #4:** TradingView community ke top-liked, TV-verified 449 strategies me se EK bhi SPY 30y pe buy&hold nahi beat karta. exp370 (YouTube RZY ~zero) + exp372 (quantdesk formulas < bot) + exp373 (TV community < B&H) = teeno alag sources, ek hi sach. Hamara bot (10y Sharpe 1.41–1.67, DSR-caveated) abhi bhi sabse aage.
+Rig: harness/exp373_pyne_batch.sh; data: harness/data/exp373_pyne_sweep_449_results.json + _valid93.json. Pynecore env /tmp/pyncore (re-setup: uv sync --python 3.13 + SPY_1D convert — CHECKPOINT exp373 steps).
