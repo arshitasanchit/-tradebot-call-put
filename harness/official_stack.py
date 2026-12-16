@@ -52,13 +52,16 @@ BASE = dict(min_flags=1, bullseye_th=0.3, min_truth_score=3,
 POS = (3.434, 1.235, 2.0, 1.986, 2.0)
 
 
-def run_official(label="official_stack", risk_over=None, fx_over=None):
-    """Official stack ek run. risk_over/fx_over dict se kuch bhi override."""
+def run_official(label="official_stack", risk_over=None, fx_over=None, pos_over=None):
+    """Official stack ek run. risk_over/fx_over/pos_over dict se kuch bhi override."""
     riskx = dict(RX)
     riskx.update(risk_over or {})
     fx = dict(BASE)
     fx.update(fx_over or {})
-    run(label, *POS, riskx=riskx, bookscore_block=True, **fx)
+    pos = dict(zip(("box_th", "ign_th", "mult", "fl_th", "fl_mult"), POS))
+    pos.update(pos_over or {})
+    run(label, pos["box_th"], pos["ign_th"], pos["mult"], pos["fl_th"], pos["fl_mult"],
+        riskx=riskx, bookscore_block=True, **fx)
 
 
 if __name__ == "__main__":

@@ -16,4 +16,5 @@ from official_stack import run_official  # noqa: E402
 
 risk_over = json.loads(os.environ.get("RISKX_JSON", "{}"))
 fx_over = json.loads(os.environ.get("FX_JSON", "{}"))
-run_official(os.environ.get("VLABEL", "variant"), risk_over, fx_over)
+pos_over = json.loads(os.environ.get("POS_JSON", "{}"))
+run_official(os.environ.get("VLABEL", "variant"), risk_over, fx_over, pos_over or None)
