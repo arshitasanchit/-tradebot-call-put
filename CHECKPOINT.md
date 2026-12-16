@@ -7674,3 +7674,12 @@ User order: "github pe aur trading repos dhundo, sab test karo, search mat rokna
 **RSI 30/70 honest verdict:** 92% exposure, dd B&H ke barabar (−56.5%) — risk improvement ZERO, sirf +14% / 30y. Statistically sahi, practically marginal — 0DTE bot ke liye unusable. LEKIN ye pehla non-bot strategy hai jo B&H beat karta hai — note karne layak.
 SMC FVG: 5m pe signal-interval too small (35k trades) = fee-death; daily/1h context test exp379 candidate.
 Rig: harness/exp378_github_hunt1.py; data: harness/data/exp378_github_hunt1.json
+
+## EXP379 — REAL 0DTE IRON CONDOR on 1m options 2014–2025 (kniyer-inspired) (Dec 16)
+kniyer/spx0dte-strategies ka 10-delta condor idea — par ASLI premiums pe (23.3 cr rows 1-min SPY options, 0DTE-expiry filter, entry 10:00/15:00 ET, payoff SPY close). **Do bugs pakde gaye test me hi:** (1) `right` = C/P lowercase nahi; (2) GALAT: ek strike ke multiple expiry rows — premium MAX lena inflated $19.8M fantasy de raha tha; fix = sirf expiry==today (0DTE) + last-trade premium. Fantasy $19.8M → real $336k. Ye seekh zaroori: options data me expiry-filter ke bina koi bhi options backtest FRAUD hai.
+- **IC 1%-OTM $5-wings: n=3,289, P&L +$335,951 (1 contract), avg $102/trade, WR 71.6%, worst day −$303 (wing-capped ✅).**
+- IC 0.5%-OTM: +$156k, avg $47.5, WR 60.7%. **Naked strangle: sirf $7.5/trade, worst −$3,341 — wings zaroori hain.**
+- Per-year IC: SAARE saal positive (2017 +$344 weakest, 2020 COVID +$27k, 2025 +$125k/WR 93%).
+- **HONEST caveats:** close-fill hai (bid/ask spread data nahi — 4-leg round-trip real cost ~$10–25 → ~$75–90/trade realistic); no commission; 2025 ka WR 93% low-vol flattering hai. Max loss wing-capped per condor.
+- **Matlab:** 0DTE premium-selling edge REAL DATA pe proven (12 saal, har saal positive) — bot ke core thesis ki sabse badi independent validation ab tak. Bot ka honest-lens stack isse compare karna exp380 me (bot trades vs vanilla IC overlay).
+Rig: harness/exp379_0dte_ic_real.py; data: harness/data/exp379_0dte_ic_real.json

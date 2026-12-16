@@ -1,0 +1,317 @@
+{
+  "started": "2026-12-16 22:38:02",
+  "note": "REAL 1m premiums 0DTE-only, last-trade close (no spread data - honest caveat), payoff at SPY close, entries 10:00+15:00 mixed, 1 contract P&L $",
+  "entry_1000": {
+    "strangle_1pct": {
+      "n": 3289,
+      "pnl": 24529.66,
+      "wins": 1728,
+      "worst": -3341.0,
+      "max_gain": 1060.0
+    },
+    "strangle_half": {
+      "n": 3289,
+      "pnl": 25205.74,
+      "wins": 1800,
+      "worst": -3213.0,
+      "max_gain": 925.0
+    },
+    "ic_1pct_w5": {
+      "n": 3289,
+      "pnl": 335950.89,
+      "wins": 2355,
+      "worst": -303.0,
+      "max_gain": 2621.0
+    },
+    "ic_half_w5": {
+      "n": 3289,
+      "pnl": 156308.3,
+      "wins": 1996,
+      "worst": -384.0,
+      "max_gain": 2624.0
+    }
+  },
+  "per_year": {
+    "strangle_1pct_2016": {
+      "n": 16,
+      "pnl": 47.0,
+      "wins": 9,
+      "worst": -301.0,
+      "max_gain": 191.0
+    },
+    "strangle_half_2016": {
+      "n": 16,
+      "pnl": 167.0,
+      "wins": 10,
+      "worst": -297.0,
+      "max_gain": 188.0
+    },
+    "ic_1pct_w5_2016": {
+      "n": 16,
+      "pnl": 47.0,
+      "wins": 9,
+      "worst": -301.0,
+      "max_gain": 191.0
+    },
+    "ic_half_w5_2016": {
+      "n": 16,
+      "pnl": 167.0,
+      "wins": 10,
+      "worst": -297.0,
+      "max_gain": 188.0
+    },
+    "strangle_1pct_2017": {
+      "n": 207,
+      "pnl": 264.4,
+      "wins": 100,
+      "worst": -110.0,
+      "max_gain": 204.0
+    },
+    "strangle_half_2017": {
+      "n": 207,
+      "pnl": 279.4,
+      "wins": 111,
+      "worst": -108.0,
+      "max_gain": 111.0
+    },
+    "ic_1pct_w5_2017": {
+      "n": 207,
+      "pnl": 344.4,
+      "wins": 100,
+      "worst": -110.0,
+      "max_gain": 204.0
+    },
+    "ic_half_w5_2017": {
+      "n": 207,
+      "pnl": 279.4,
+      "wins": 111,
+      "worst": -108.0,
+      "max_gain": 111.0
+    },
+    "strangle_1pct_2018": {
+      "n": 293,
+      "pnl": 2626.0,
+      "wins": 171,
+      "worst": -827.5,
+      "max_gain": 347.0
+    },
+    "strangle_half_2018": {
+      "n": 293,
+      "pnl": 579.0,
+      "wins": 169,
+      "worst": -801.5,
+      "max_gain": 313.0
+    },
+    "ic_1pct_w5_2018": {
+      "n": 293,
+      "pnl": 5911.0,
+      "wins": 177,
+      "worst": -303.0,
+      "max_gain": 347.0
+    },
+    "ic_half_w5_2018": {
+      "n": 293,
+      "pnl": 2913.0,
+      "wins": 172,
+      "worst": -293.0,
+      "max_gain": 313.0
+    },
+    "strangle_1pct_2019": {
+      "n": 311,
+      "pnl": 1186.02,
+      "wins": 165,
+      "worst": -326.0,
+      "max_gain": 342.0
+    },
+    "strangle_half_2019": {
+      "n": 311,
+      "pnl": 3127.02,
+      "wins": 181,
+      "worst": -262.0,
+      "max_gain": 252.0
+    },
+    "ic_1pct_w5_2019": {
+      "n": 311,
+      "pnl": 2442.02,
+      "wins": 169,
+      "worst": -224.0,
+      "max_gain": 342.0
+    },
+    "ic_half_w5_2019": {
+      "n": 311,
+      "pnl": 3473.02,
+      "wins": 182,
+      "worst": -234.0,
+      "max_gain": 252.0
+    },
+    "strangle_1pct_2020": {
+      "n": 316,
+      "pnl": 10355.68,
+      "wins": 176,
+      "worst": -948.0,
+      "max_gain": 859.0
+    },
+    "strangle_half_2020": {
+      "n": 316,
+      "pnl": 7581.68,
+      "wins": 176,
+      "worst": -877.0,
+      "max_gain": 923.0
+    },
+    "ic_1pct_w5_2020": {
+      "n": 316,
+      "pnl": 27393.01,
+      "wins": 205,
+      "worst": -293.0,
+      "max_gain": 859.0
+    },
+    "ic_half_w5_2020": {
+      "n": 316,
+      "pnl": 17848.68,
+      "wins": 192,
+      "worst": -262.0,
+      "max_gain": 923.0
+    },
+    "strangle_1pct_2021": {
+      "n": 312,
+      "pnl": 4903.48,
+      "wins": 163,
+      "worst": -824.0,
+      "max_gain": 539.0
+    },
+    "strangle_half_2021": {
+      "n": 312,
+      "pnl": 3589.56,
+      "wins": 163,
+      "worst": -754.0,
+      "max_gain": 498.0
+    },
+    "ic_1pct_w5_2021": {
+      "n": 312,
+      "pnl": 25607.01,
+      "wins": 213,
+      "worst": -289.0,
+      "max_gain": 539.0
+    },
+    "ic_half_w5_2021": {
+      "n": 312,
+      "pnl": 10441.56,
+      "wins": 173,
+      "worst": -278.0,
+      "max_gain": 498.0
+    },
+    "strangle_1pct_2022": {
+      "n": 339,
+      "pnl": 1738.06,
+      "wins": 178,
+      "worst": -1138.0,
+      "max_gain": 695.0
+    },
+    "strangle_half_2022": {
+      "n": 339,
+      "pnl": -2447.94,
+      "wins": 174,
+      "worst": -992.0,
+      "max_gain": 606.0
+    },
+    "ic_1pct_w5_2022": {
+      "n": 339,
+      "pnl": 45892.51,
+      "wins": 262,
+      "worst": -248.0,
+      "max_gain": 826.0
+    },
+    "ic_half_w5_2022": {
+      "n": 339,
+      "pnl": 24904.56,
+      "wins": 219,
+      "worst": -249.0,
+      "max_gain": 627.0
+    },
+    "strangle_1pct_2023": {
+      "n": 498,
+      "pnl": 1186.94,
+      "wins": 256,
+      "worst": -717.0,
+      "max_gain": 506.0
+    },
+    "strangle_half_2023": {
+      "n": 498,
+      "pnl": 613.94,
+      "wins": 266,
+      "worst": -621.0,
+      "max_gain": 396.0
+    },
+    "ic_1pct_w5_2023": {
+      "n": 498,
+      "pnl": 39964.94,
+      "wins": 340,
+      "worst": -225.0,
+      "max_gain": 670.0
+    },
+    "ic_half_w5_2023": {
+      "n": 498,
+      "pnl": 12370.44,
+      "wins": 287,
+      "worst": -271.0,
+      "max_gain": 670.0
+    },
+    "strangle_1pct_2024": {
+      "n": 500,
+      "pnl": -1562.92,
+      "wins": 249,
+      "worst": -968.0,
+      "max_gain": 736.0
+    },
+    "strangle_half_2024": {
+      "n": 500,
+      "pnl": 2902.08,
+      "wins": 265,
+      "worst": -1183.0,
+      "max_gain": 770.0
+    },
+    "ic_1pct_w5_2024": {
+      "n": 500,
+      "pnl": 63245.5,
+      "wins": 416,
+      "worst": -267.0,
+      "max_gain": 1257.0
+    },
+    "ic_half_w5_2024": {
+      "n": 500,
+      "pnl": 22366.64,
+      "wins": 300,
+      "worst": -384.0,
+      "max_gain": 770.0
+    },
+    "strangle_1pct_2025": {
+      "n": 497,
+      "pnl": 3785.0,
+      "wins": 261,
+      "worst": -3341.0,
+      "max_gain": 1060.0
+    },
+    "strangle_half_2025": {
+      "n": 497,
+      "pnl": 8814.0,
+      "wins": 285,
+      "worst": -3213.0,
+      "max_gain": 925.0
+    },
+    "ic_1pct_w5_2025": {
+      "n": 497,
+      "pnl": 125103.5,
+      "wins": 464,
+      "worst": -136.0,
+      "max_gain": 2621.0
+    },
+    "ic_half_w5_2025": {
+      "n": 497,
+      "pnl": 61544.0,
+      "wins": 350,
+      "worst": -274.0,
+      "max_gain": 2624.0
+    }
+  },
+  "wall_s": 197.0
+}
