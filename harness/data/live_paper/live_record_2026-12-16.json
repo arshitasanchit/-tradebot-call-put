@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-16",
+ "extracted_at": "2026-12-16T09:34:42.890907+00:00",
+ "log_found": true,
+ "entries": [],
+ "exits": [],
+ "skipped": [],
+ "error_lines": 0,
+ "market_closed_polls": 15,
+ "account": {
+  "account": {
+   "status": "ACTIVE",
+   "cash": "100000",
+   "portfolio_value": "100000",
+   "buying_power": "200000",
+   "trading_blocked": false
+  },
+  "positions": [],
+  "orders_today": [
+   {
+    "symbol": "SPY",
+    "qty": "1",
+    "side": "buy",
+    "type": "limit",
+    "status": "canceled",
+    "filled_avg_price": null,
+    "filled_qty": "0",
+    "created_at": "2026-12-16T07:54:59.635899Z"
+   }
+  ]
+ },
+ "pnl_from_exits": 0,
+ "n_entries": 0,
+ "n_exits": 0
+}
