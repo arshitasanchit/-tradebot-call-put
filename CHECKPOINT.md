@@ -7616,3 +7616,23 @@ exp374 = 30 random cuts (sampling). User bola "pura karo" — ab FULL coverage:
 - Tradebot engine ka blind proof pehle se hai: chunkkit state-carry EXACT gate (exp370) = 10y poori run past-only state se bit-exact.
 **FINAL VERDICT (exp374+375+370): hamara backtest = purana LIVE data, blind replay, har bar proven future-independent. Fantasy = zero (price side). Options-premium approximation exp338–343 me audit ho chuka.**
 Rig: harness/exp375_blind_full.py; data: harness/data/exp375_blind_full.json
+
+## EXP376 — IMPORTED DATA FULL BACKTEST: GEX/flow, 18y (user-directed) (Dec 16)
+Data-hunt (DATA_SOURCES.md) ke do bade datasets ka full-length directional backtest. **OOM seekh pehle milee:** pehli run 4GB pe OOM-killed — kyunki script har din ke per-strike dicts SAARE saal keep kar rahi thi. Fix: har din ki features (walls, net GEX, PCR) turant nikaalo, strike-detail PHENKO. Refactored run: **18 saal + 11.5 saal sirf 113s me, max-RSS safe.**
+- **Data A — SPY EOD chains 2008–2025 (4,514 din):** net GEX (put−call gamma×OI×100×S²×0.01), call/put wall (max OI), PCR_OI. Next-day long/flat, $10k, fee 0.02%/switch.
+- **Data B — SPY 1-min options flow 2014–06–2025 (2,915 din):** daily put/call volume ratio (flow proxy, 513-din server-dead flow ka fallback).
+
+| Strategy | Final | Trades | vs B&H $47,054 |
+|---|---|---|---|
+| S1 GEX>0 long (pin regime) | $29,172 | 866 | ❌ −38% |
+| S2 GEX<0 long (unpin) | $11,412 | 865 | ❌ |
+| S3 call-wall (±0.5%) long | $9,981 | 576 | ❌ fees ne kha gaya |
+| S4 put-wall long | $9,982 | 130 | ❌ |
+| S5 PCR_OI<1 long | $9,857 | 4 | ❌ DEGENERATE (signal lagbhag hamesha true) |
+| S6 GEX>0 & PCR<1 | $9,916 | 2 | ❌ DEGENERATE |
+| S7 1m PCR_vol<0.95 (2014+) | $10,555 | 171 | ❌ |
+
+**VERDICT: 0/7 beat B&H — GEX/flow DIRECTIONAL signal ke roop me bekaar hai.** DSR (exp371) caveat: 8 variants.
+**HONEST NOTE (zaroori):** ye test GEX ko *directional spot signal* ke liye tha. GEX ka asli dawa hamare 0DTE straddle bot ke liye **regime filter** hai (pin-regime me credit spreads / unpin me avoid). Wo alag sawaal hai → exp377 candidate: GEX overlay official stack pe (exp338 driver, HARNESS_LEV_SCALE_JSON lens).
+Seekh: (1) per-day strike-maps kabhi cross-year retain na karo; (2) max-OI-strike fallback spot ~theek hai par underlying file se better; (3) PCR_OI<1 is almost always true — koi edge nahi.
+Rig: harness/exp376_gex_full_backtest.py; data: harness/data/exp376_gex_full_backtest.json
