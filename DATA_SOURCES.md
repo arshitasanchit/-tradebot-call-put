@@ -67,3 +67,19 @@
 
 ### ROUND-3 status fix (honest)
 - emlama flow data server (45.55.51.49) DOWN hai — 12-byte error response. setup_data.sh author ke private "Hermes" repo ko point karta hai. **Blocked — retry baad me.** Fallback: flow-features 1m volume + CBOE chain se proxy, ya user ke Polygon free account se. Baaki sab data (SPY 1m options 12 saal, 18y EOD chains, whale-options engine) LAND ho chuka hai.
+
+## ROUND-4: ANONYMOUS (no-signup) TEST — sab live curl se try kiya (Dec 16)
+
+| Source | Anonymous? | Result |
+|--------|-----------|--------|
+| CBOE delayed chain (GEX/IV/greeks) | ✅ Anonymous WORKS | Pehle se proven (aaj ka GEX demo) |
+| **FINRA dark pool API** (`POST api.finra.org/data/group/otcMarket/name/weeklySummary`) | ✅ **Anonymous WORKS — 200 OK** | SPY + AAPL verified: week-wise ATS breakdown (Virtu Matchit, Liquidnet, BIDS, Level, Alpaca, Blockcross), share volume + notional. SPY ek week me 74.2M shares off-exchange. **LIMIT: anonymous ko 2023-tak ka snapshot dikhta hai (newest weeks auth maangte hain) — backtest ke liye kaafi.** |
+| CBOE live_quotes | ❌ 403 | Sirf delayed anonymous |
+| Yahoo options | ❌ 401 | Crumb-locked (pehle se pata) |
+| stockanalysis.com | ❌ 403 | Bot-wall |
+| chartexchange dark pool pages | ❌ 404/403 | Bot-wall (obscura headless se try kar sakte hain, low priority) |
+| HuggingFace datasets | ✅ Anonymous | Already used (233M rows landed) |
+| options-dataset-hist | ✅ Anonymous | Already cloned |
+| **Real-time options (<15min)** | ❌ IMPOSSIBLE anonymously | OPRA license rule — har vendor account maangta hai. Tradier free account = sabse sasta legal path |
+
+**FINAL:** Missing list ab sirf 2 — (1) flow trades (fallback ready: 1m volume + CBOE), (2) real-time feed (Tradier free signup hi chahiye). Dark pool ab anonymous API se mil gaya. Baaki SAB data anonymous free me land ho chuka.
