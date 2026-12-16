@@ -7563,3 +7563,21 @@ Source repo: DipperPol/quant-formulas-trading (numpy+scipy formula library). Sab
 **DESK-07 REGIME:** SPY Hurst 0.454 (random-walk-ish, trend-continuation weak) — momentum-feeding strategies ko difficult; z-score(SPY−MA20) = +3.9 (extended).
 **DESK-05/08 (MM/Portfolio):** L1/L2 book data nahi (roll spread proxy 0.53bps noise); sector risk-parity compute ho gaya (single-instrument bot ke liye n/a).
 **VERDICT:** Repo ka asli gift = DESK-03 honesty tools (DSR/PSR) — ab forward-validation bar wahi hai. Kelly = sizing headroom dikhaata hai IF edge real. BS-premium lens = PaperBroker upgrade candidate. Baaki desks (execution/MM/stat-arb/portfolio) hamare use-case ke liye n/a.
+
+## EXP372 — FORMULAS → STRATEGIES → 10y BACKTEST (user-directed: "49 formulas ko backtest 10 years pe test karo na") (Dec 16)
+exp371 me sirf stats nikale the; ab jo formulas strategy ban sakte the, sab tradable rules banake 10y SPY daily ($10k, flat=cash 0%) pe chalaya. Rig: harness/exp372_formula_strategies_10y.py → harness/data/exp372_formula_strategies_10y.json.
+
+| Strategy (formula source) | Total% | CAGR% | MaxDD% | Sharpe | Switches |
+|---|---|---|---|---|---|
+| BUY&HOLD (baseline) | +214.8 | 12.13 | −34.1 | 0.72 | 1 |
+| TSMOM-126d (tsmom_signal) | +82.4 | 6.18 | −19.1 | 0.56 | 76 |
+| TSMOM-63d | +131.4 | 8.74 | −22.4 | 0.80 | 90 |
+| ZSCORE-MR(20) (stat_arb zscore) | +60.0 | 4.80 | −28.7 | 0.42 | 87 |
+| HURST-SWITCH (hurst→momentum/MR) | +15.3 | 1.43 | −20.7 | 0.18 | 62 |
+| VOL-TARGET-10% (vol_target_weight) | +129.1 | 8.63 | **−13.3** | **0.85** | 1 |
+| GARCH-VOL-TARGET (garch11) | +102.2 | 7.28 | −13.4 | 0.78 | 1 |
+| KELLY-126d (kelly_continuous) | +84.3 | 6.29 | −19.2 | 0.57 | 76 |
+| VRP-FILTER (VIX vs realized) | +206.4 | 11.83 | −24.1 | 0.80 | 100 |
+| PAIRS SPY-XLK (hedge_ratio_ols+zscore) | **−25.6** | −3.03 | −27.9 | −0.57 | 179 |
+
+**Honest verdict:** Sirf vol-targeting risk-adjusted beat karta hai buy-hold (Sharpe 0.85 vs 0.72, dd aadha) — par ye sizing hai, alpha nahi. Zscore-MR/Hurst weak (SPY Hurst 0.454 — exp371 confirm). Pairs negative (simplified dollar-neutral proxy, sector-data daily-resample se — honest limitation). **Hamara bot 10y Sharpe 1.41–1.67 — SAB formula-strategies se upar.** Formulas ka asli gift = risk overlays (vol-target), alpha sources nahi. DSR caveat (exp371) in sab pe bhi lagu.

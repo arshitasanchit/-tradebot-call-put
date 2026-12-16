@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp371",
- "next_exp": "exp372",
- "last_round_name": "exp371-quantdesk-audit",
+ "last_exp": "exp372",
+ "next_exp": "exp373",
+ "last_round_name": "exp372-formula-strategies-10y",
  "last_round_commit": "b2bd3a5",
  "last_housekeeping": "exp360 live-fix #1: options v1beta1 + OCC ATM picker + spot fallback \u2014 0DTE CALL/PUT live-verified (4.275/3.775); bot restarted on fixed code",
  "official_baseline": {
@@ -604,7 +604,7 @@
   "note": "OFF = +27596.15/-937.19 (4313t)"
  },
  "bakes": 53,
- "last_exp_summary": "exp371: quantdesk 49-formula full audit. BIG: DeflatedSharpe(n=300 trials)=0.000 \u2014 backtest edge luck-se-distinguish nahi (ExpectedMax 1.80 > hamara 1.67) = forward validation hi asli proof. Kelly f*=17-20% (half 8.5-10%) vs current 1% = conservative. RZY Kelly=0. BS 0DTE lens = PaperBroker upgrade candidate. VRP current NEGATIVE -2.1%. Hurst 0.454. Impact 1.2bps negligible.",
+ "last_exp_summary": "exp372: quantdesk formulas ko TRADABLE strategies banake 10y SPY daily backtest. 10 strategies vs BUY&HOLD. Best formula = VOL-TARGET-10% (Sharpe 0.85, dd -13.3%) \u2014 risk-adjusted beat buy-hold (0.72, dd -34%), par total kam (129% vs 215%). TSMOM63 0.80, VRP-filter 0.80 (dd -24%), GARCH-VT 0.78, Kelly 0.57, TSMOM126 0.56, ZSCORE-MR 0.42, HURST-SWITCH 0.18, PAIRS SPY-XLK NEGATIVE (-25.6%). SACH: hamara bot 10y Sharpe 1.41-1.67 \u2014 SAB formulas se upar. Formulas ka asli use = sizing/risk overlay, alpha nahi. DSR caveat sab pe lagu.",
  "note_exp334": "exp334 REAL-INTRADAY: data = HF haochen111/LiveOption-Sample (371 din 2025-01..2026-06; stock_minute full-session, option_minute 15:20-15:59 + 5 full crash sessions Apr-2025; option_day EOD). Evidence committed: harness/data/spy_optmin_r2.json.gz (272 din ATM r2 map). CAUSE-KA-CAUSE: PaperBroker premium = base*(1+move*lev) \u2014 koi theta decay nahi; real ATM 0DTE 15:30->close median -8..-49pct. Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. NEXT exp335: real-r2 hybrid marking \u2014 covered dino pe final-exit segment real r2 se scale karke 10y baseline ki REAL inflation naapo (synthetic +27.8k me se kitna close-run synthetic hai).",
  "note_exp335": "exp335 REALITY-GAP: real_r2_mark knob (default-OFF) covered dino pe final-bar exits ko real mark karta hai = synth-1530-anchor x (1+r2_real(side)). Result: 10y +5,650.92 vs synthetic +27,798.75 (delta -22,148, post-2022 -7,125, worstDD -4,959). Sab se bada sach: no-theta simulator ne poora bake-book tune kiya \u2014 close-run riders real me theta se kha jate. CAVEAT: ATM-proxy r2 (deep-ITM kam tut-ta) -> upper bound. NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated) -> bake-book re-rank us lens se.",
  "note_exp336": "exp336 SHADOW BOOK: spy_theta_close_curve.json (real ATM 0DTE / no-theta-synth ratio, minutes-before-session-end, C 0.72-0.85 / P 0.50-0.65 at close, n=240-245 day-curves). theta_aware/real_r2_mark knobs ab SHADOW mode (out.shadow_net, trade_log shpnl) \u2014 zero path divergence. exp335 correction: uske numbers re-path-contaminated the. Overnight carry bug mila \u2014 exp337: 0DTE EOD settlement semantics sim me.",

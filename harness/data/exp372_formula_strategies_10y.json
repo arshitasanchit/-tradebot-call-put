@@ -1,0 +1,82 @@
+{
+ "buy_hold": {
+  "name": "BUY&HOLD",
+  "total%": 214.8,
+  "cagr%": 12.13,
+  "maxdd%": -34.1,
+  "sharpe": 0.72,
+  "switches": 1
+ },
+ "tsmom_126": {
+  "name": "TSMOM-126d",
+  "total%": 82.4,
+  "cagr%": 6.18,
+  "maxdd%": -19.1,
+  "sharpe": 0.56,
+  "switches": 76
+ },
+ "tsmom_63": {
+  "name": "TSMOM-63d",
+  "total%": 131.4,
+  "cagr%": 8.74,
+  "maxdd%": -22.4,
+  "sharpe": 0.8,
+  "switches": 90
+ },
+ "zscore_mr": {
+  "name": "ZSCORE-MR(20)",
+  "total%": 60.0,
+  "cagr%": 4.8,
+  "maxdd%": -28.7,
+  "sharpe": 0.42,
+  "switches": 87
+ },
+ "hurst_switch": {
+  "name": "HURST-SWITCH",
+  "total%": 15.3,
+  "cagr%": 1.43,
+  "maxdd%": -20.7,
+  "sharpe": 0.18,
+  "switches": 62
+ },
+ "vol_target": {
+  "name": "VOL-TARGET-10%",
+  "total%": 129.1,
+  "cagr%": 8.63,
+  "maxdd%": -13.3,
+  "sharpe": 0.85,
+  "switches": 1
+ },
+ "garch_vol_target": {
+  "name": "GARCH-VOL-TARGET",
+  "total%": 102.2,
+  "cagr%": 7.28,
+  "maxdd%": -13.4,
+  "sharpe": 0.78,
+  "switches": 1
+ },
+ "kelly_size": {
+  "name": "KELLY-126d",
+  "total%": 84.3,
+  "cagr%": 6.29,
+  "maxdd%": -19.2,
+  "sharpe": 0.57,
+  "switches": 76
+ },
+ "vrp_filter": {
+  "name": "VRP-FILTER",
+  "total%": 206.4,
+  "cagr%": 11.83,
+  "maxdd%": -24.1,
+  "sharpe": 0.8,
+  "switches": 100
+ },
+ "pairs_spy_xlk": {
+  "name": "PAIRS SPY-XLK",
+  "total%": -25.6,
+  "cagr%": -3.03,
+  "maxdd%": -27.9,
+  "sharpe": -0.57,
+  "switches": 179
+ }
+}
