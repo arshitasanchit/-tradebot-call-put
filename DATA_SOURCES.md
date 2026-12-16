@@ -45,3 +45,22 @@
 | (unchanged) Dark pool live | FINRA weekly hi free | ❌ Weekly-only |
 
 **Net:** 4 me se 3 gap closed. ITMatrixHQ ka poora stack ab free me possible. Downloads pending (post live-validation): SPY 1m options 2014–2025 (~2.3GB) + emlama 513d flow + options-dataset-hist 18y chains.
+
+## UNDERCOVER ROUND 3 (Dec 16) — DATA LAND KAR GAYA + aur jugad
+
+### Downloaded & VERIFIED (/tmp/data_hunt/)
+- **SPY options 1-MINUTE data 2014–2025: 12 parquet files, 233,258,335 rows total** (Har file integrity-verified pyarrow se; 2020 COVID saal me 25.9M rows). Source: HuggingFace syncster-data/historical-market-data.
+- **SPY/QQQ/IWM EOD chains 2008–2025**: /tmp/data_hunt/spy_eod_chains (2.9GB, parquet, 18 saal) — clone done.
+- **emlama gex-backtesting**: cloned; flow data 2.3GB (513 din SPX 0DTE trades, side-classified) download script chala (URL: http://45.55.51.49/data/gex-spx-0dte-trades.tar.gz).
+- **whale-options**: cloned (sweep/block engine + docs/classification.md + MCP server 16 tools).
+
+### Naye jugad (round 3 finds)
+- **Polygon/Massive free account = 2 saal ka 1-min aggregates free** (reddit r/algotrading confirmed).
+- **QuiverQuant API** — dark pool + congress + insider (free tier limited calls).
+- **whale-options MCP server** — 16 tools, local, MIT — agent ke saath direct integrate ho sakta hai.
+
+### Re-download manifest (sandbox expiry ke baad 1 command each)
+1. `for y in 2014..2025: curl -sL https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/$y.parquet`
+2. `git clone --depth 1 https://github.com/anahatsingh-ui/options-dataset-hist`
+3. `git clone https://github.com/emlama/gex-backtesting && ./download_data.sh`
+4. `git clone https://github.com/LuxAlgo/whale-options`
