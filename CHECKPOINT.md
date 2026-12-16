@@ -7479,3 +7479,12 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **P3 hot/cold: PASS** — hot days (top tercile) |ret| ~2x cold (0.72 vs 0.39; 0.95 vs 0.27) → vol-clustering premise (al_hot VIX-gate, sizing) 2010–15 regimes (2011 flash-crash, 2015 Aug) pe bhi khada.
 - Direction (up_share 0.51–0.57 sab buckets): straddle-price se directional edge NAHI — engine ka dono-side-harvest design fir se confirm (volatility-magnet 5th proof).
 **Verdict:** koi naya bake nahi — 3 premises ka OOS validation + 17y feats unlock. Next: ODX feats ko honest-lens me era-17y ke roop me use karna (jab 2010–15 5m bars kabhi mile), tab tak ye stats priors ke roop me.
+
+## EXP362 — 17y honest daily deep-study (free-data maximum) (Dec 16)
+**Data:** Yahoo chart API se SPY daily OHLCV 2010–2026 (4,263 din) — `harness/data/spy_daily_2010_2026_yahoo.csv.gz`. Stooq PoW-solve kiya par datacenter-IP deny; Yahoo period1/2 se full mila. 2010–15 5m bars free me NAHI milte (Alpaca 2016+ boundary confirmed null-vs-data) — isliye ye daily-level maximum, poora engine backtest nahi.
+**Script:** `harness/exp362_daily17y.py` → `harness/data/exp362_daily17y.json`. Har test 2010-15 vs 2016-25 era-split (accuracy bridge: 2016-25 wala hissa jahan 5m engine results hain wahan premise cross-check hoti hai).
+- **P4 gap_dn: PASS** — deep gap-down (≤−0.5%) ke agle-din |ret| 0.67%/0.82% vs flat 0.43%/0.37% — dono eras me ~2x. Direction coin-flip (recovery 0.50–0.54) → opportunity-days, engine ka both-side harvest sahi.
+- **P5 new-high/low asymmetry: PASS + refinement** — naya-LOW break: |ret| 0.76%/1.10% = **high-break se 2.5–3.5x bada** (0.29%/0.31%). High-break = shaant din (continuation 0.53, reversal-premise daily-level me sirf mild). Seekh refine: LOW-break din = asli opportunity (brkdn-zone 100% PUT +11,120 wale profit-concentration se align), HIGH-break = thakan/shaant.
+- **P6 IV-regime (al_hot): STRONG PASS** — high-iv (top-third) agle-din |ret| 0.86%/0.95% vs low-iv 0.35%/0.31% — ~2.7x, dono eras monotonic, era-stability remarkable (0.864 vs 0.953).
+- **P7 skew (2010–15 descriptive):** ATM put-IV − call-IV median −0.36% (put IV < call IV — 2010s low-rate era signature); high-skew din |ret| 0.50% vs 0.47% — daily-level weak effect, koi action nahi.
+**Verdict:** 17 saal (daily OOS) pe core premises SAB khadi — gap-opportunity, low-break-asymmetry, IV-regime sizing gate. Naya bake nahi (directional edge phir absent — volatility-magnet 6th proof). Full 5m-level 17y backtest sirf paid data (Databento) se khulega — ledger me documented.
