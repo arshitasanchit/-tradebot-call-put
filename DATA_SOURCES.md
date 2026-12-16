@@ -83,3 +83,9 @@
 | **Real-time options (<15min)** | ❌ IMPOSSIBLE anonymously | OPRA license rule — har vendor account maangta hai. Tradier free account = sabse sasta legal path |
 
 **FINAL:** Missing list ab sirf 2 — (1) flow trades (fallback ready: 1m volume + CBOE), (2) real-time feed (Tradier free signup hi chahiye). Dark pool ab anonymous API se mil gaya. Baaki SAB data anonymous free me land ho chuka.
+
+## ROUND-5: OBSCURA (headless browser) TEST (Dec 16)
+- **chartexchange.com**: site restructure hua — purane /ticker/... URLs 404. Anonymous (obscura se, no-login) ab bhi khulta hai: homepage + **dark-pool-rank screener** (off-exchange volume ranking, live). Per-symbol dark pool PRINTS ab unke naye terminal ke peeche hain (login). PARTIAL jugad.
+- **FINRA**: web file-download path purana nikla (403/404 even via browser) — par **anonymous API (round-4) already kaam karta hai**, wahi primary rahega.
+- **stockanalysis/CBOE-live**: skip — CBOE delayed chain already anonymous cover karta hai.
+**Verdict:** obscura tab kaam aayega jab kisi site ka data public-page pe ho par curl bot-block kare. Abhi ke liye sab bade sources already anonymous me mil chuke. Real-time options phir bhi OPRA-locked (account chahiye — Tradier free).
