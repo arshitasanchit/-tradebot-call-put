@@ -1,0 +1,35 @@
+# FREE DATA SOURCES — Deep-search inventory (Dec 2026, exp376-research)
+
+## MIL GAYA (verified free)
+
+| # | Data | Coverage | Source | Status |
+|---|------|----------|--------|--------|
+| 1 | SPY/QQQ/IWM EOD options chains (greeks, IV, OI) | **2008–2025 (18y), 53M rows** | github.com/anahatsingh-ui/options-dataset-hist (orig. philippdubach, MIT, parquet, 1.4GB) | VERIFIED — repo live, spy/options_2008..2025.parquet |
+| 2 | SPX 0DTE options TRADES + side (buy/sell pressure, bid/ask) | 513 din (2024-01 → 2026-02), 2.3GB | github.com/emlama/gex-backtesting (Polygon-derived, enriched) | VERIFIED — README + data download script |
+| 3 | Live GEX/IV/greeks/0DTE chain (15-min delayed) | Current day | cdn-api.cboe.com/api/global/delayed_quotes/options/SPY.json (UA+Referer headers) | VERIFIED — live demo done, 13,958 contracts, gamma/IV fields included |
+| 4 | GEX terminal (local, self-hosted) | — | github.com/simonro/Edge-GEX-Lab (uses same CBOE source) | VERIFIED |
+| 5 | GEX dashboard (self-hosted, Docker) | — | github.com/gammagrid/gammagrid | Found |
+| 6 | Sweep/block/split flow classifier engine | — | github.com/LuxAlgo/whale-options (MIT, bring-your-own-feed, #2 ke real trades ke saath chal sakta hai) | VERIFIED — sample data synthetic, engine real |
+| 7 | Options EOD chains SPY/SPX/VIX/BTC | 2010–2023 (SPY EOD downloaded; 2010–2015 pending) | optionsdx.com | Have |
+| 8 | Intraday options (minutely greeks) SPX/VIX/SPY/BTC | ? | optionsdx.com intraday section | FREE STATUS UNCHECKED — checkout me dekhna hoga |
+| 9 | SPY 5m 10y + daily 30y + VIX 30y + sector breadth | — | hamara repo | Have |
+| 10 | Index quotes SPX/NDX/VIX/RUT/XSP (delayed) | Current | CBOE same endpoint (_SPX.json etc.) | Known |
+| 11 | Fundamentals | — | yfinance | Known |
+| 12 | Dark pool volume by ticker (FINRA ATS/OTC weekly) | Weekly, delayed | FINRA direct free / marketsinvitro.com (rebuilt daily) | Found |
+| 13 | Options API free tier | EOD, no greeks | Polygon/Massive Options Basic (5 calls/min) | Known |
+| 14 | Options API free tier (EOD + trial) | — | thetadata.net free tier | Found |
+| 15 | Options realtime+historical free key | Limits apply | alphavantage.co | Found |
+| 16 | Market-data sources master list (license/commercial-use flags) | — | github.com/allenyan513/awesome-market-data | Found |
+
+## NAHI MILA (free me honest gap)
+
+| # | Data | Kyun nahi | Cheap alternative |
+|---|------|-----------|-------------------|
+| 1 | Minute-level historical options chains (intraday) | Sirf EOD datasets free hain | optionsDX intraday (checkout me price dekhna); Databento paid |
+| 2 | Real-time (<1min) options feed | OPRA feed licensed, sab paid ($199 Polygon Advanced / ThetaData) | 15-min delayed CBOE = 0DTE EOD-style ke liye kaafi |
+| 3 | Real-time dark pool prints | FINRA weekly hi public hai | marketsinvitro weekly rebuild |
+| 4 | Sweep/block pre-tagged historical data | Tags vendor product hain | emlama trades + whale-options classifier = khud tag karo (conditions column proxy) |
+
+## Backend note
+- ITMatrixHQ ~$119/mo terminal ka core (GEX/IV/0DTE/flow/replay) ab free stack se replace: #1+#2+#3+#6.
+- Rule yaad: naya experiment live 10-din validation ke BAAD hi (DSR lens + blind backtest ke saath).
