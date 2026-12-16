@@ -7712,3 +7712,33 @@ Legs: bot = exp366 STRAD1_COMBO trade-event dump (BAKE #56, 397t, +17,057); IC =
 - **HONEST VERDICT:** hybrid ka fayda sirf STACKING hai (dono chalao), selection nahi. IC leg ke close-fill caveats (exp379) yahan bhi lagte hain — real-world haircut ~18% (costs) → H2 ~$290k. Bot ka asli value-abhi: paper-live me fills verify karna (10-din record chal raha hai).
 - DSR: 2 hybrid variants; legs pre-caveated. Correlation note: dono premium-selling — crash-day pe dono saath dukhi honge (H2 dd me already included).
 Rig: harness/exp381_hybrid.py; data: harness/data/exp381_hybrid.json
+
+## EXP382 — 99-YEAR HONEST LADDER: 1927–2026, fantasy ZERO (user-directed) (Dec 16)
+User order: "100 saal pichla data nikalo, fantasy nikaal ke IC / without-IC / dono test karo." **Data jugad:** Yahoo chart API `period1=-1577923200` trick se **^GSPC daily 30-Dec-1927 se** (24,858 bars, keyless, asli) — pehli koshish me `range=max` sirf 1950+ de raha tha. api-anything (goodnight000, 4.5k stars) catalog me sirf yahoo-finance tha; stooq JS-PoW blocked. Shiller Yale xls bhi download (1871 monthly, spare). Committed: harness/data/spx_daily_1927_2026.csv.gz.
+**HONEST LADDER (fantasy = zero at har rung — jahan options premiums nahi milte, wahan IC FROZEN, FAKE NAHI):**
+
+**R1 — 99y SPOT (1927–2026, 24,858 din):**
+| Strategy | Final ($10k) | DD | vs B&H $3,948,293 (dd −86.2%) |
+|---|---|---|---|
+| MACD 12/26 | $1,740,955 | **−47.1%** | ❌ final me haar, PAR dd aadha |
+| AwesomeOsc | $517,124 | −50.8% | ❌ |
+| DualThrust | $151,811 | −70.4% | ❌ |
+| RSI 30/70 | $28,441 | −82.7% | ❌ **exp378 ka 30y win 99y pe TIKTА NAHI** (1927-49 era: $3,439 vs B&H $9,505 = haar) |
+| Bollinger | $15,617 | −38.8% | ❌ |
+**MAHA-SEEKH #5: 99 saal me EK BHI spot strategy B&H nahi harayi. exp378 ka RSI win era-specific tha — 30y se 99y pe extend = wipeout. DSR ka sabse bada live example.** MACD ki dd aadhi hai (−47% vs −86%) — risk-adjusted story alag, final nahi.
+
+**R2 — 18y REAL EOD premiums (2008–2025), short IC delta-10 $5-wings, EOD entry → expiry close (overnight/short-DTE):**
+Final clean run (wing = EXACT ±5 strike, credit>$0.15, same-expiry only — pehli 2 runs me expiry-mix bug + wing-mismatch bug the):
+- **NET −$20,964 / 2,638 trades / WR 85.3% / dd −$31,597 = LOSER.**
+- 2019 akela −$20,944 (Aug-2019 vol spike overnight), 2022 −$4,566, 2025 −$2,789. 8 saal positive, 8 negative.
+- **Asli seekh: IC ka edge sirf INTRADAY 0DTE me hai (10:00→close, gap-risk zero, full-day theta). Overnight/short-DTE same strategy = gap-kha jata hai (85% win rate phir bhi haar — chhote jeet, bade gap-loss).**
+
+**LADDER FINAL (sab fantasy-free):**
+| Period | Kya test hua | Verdict |
+|---|---|---|
+| 1927–2026 (99y) | Spot strategies | Sab B&H se peeche; RSI-30y-win nahi universal |
+| 2008–2025 (18y) | Real-premium IC overnight | ❌ LOSES (−$21k) |
+| 2014–2025 (12y) | 0DTE 1m IC intraday | ✅ +$336k (exp379) |
+| 2016–2026 (10y) | Bot + hybrid H2 | ✅ $353k (exp381) |
+**Ek line: premium-selling edge = sirf INTRADAY 0DTE. Overnight hold, koi bhi era, koi bhi variant = nahi. Exp382 (IC runner) ka thesis aur STRONG ho gaya — sirf 10:00-entry same-day-close structure bechna hai, shaam ko kuch hold nahi.**
+Rig: harness/exp382_99y_honest.py; data: harness/data/exp382_99y_honest.json + spx_daily_1927_2026.csv.gz

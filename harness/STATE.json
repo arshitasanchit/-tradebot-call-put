@@ -1,10 +1,10 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp381",
- "next_exp": "exp382",
- "last_round_name": "exp381-hybrid",
+ "last_exp": "exp382",
+ "next_exp": "exp383",
+ "last_round_name": "exp382-99y-honest-ladder",
  "last_round_commit": "b2bd3a5",
- "last_housekeeping": "exp381: hybrid bot+IC \u2014 H2 stacked best $353k net dd -$2,228 Sharpe 8.97; H1 (bot-days filter) IC se peechhe = bot signal IC ke liye value-add nahi; stacking hi fayda",
+ "last_housekeeping": "exp382: 99y SPX (1927+) fetched (yahoo period1 trick), honest ladder \u2014 99y spot sab B&H se peeche (RSI-30y win era-specific, MAHA-SEEKH #5); 18y real-premium IC overnight LOSES (-$21k) vs 0DTE intraday WINS; edge = sirf intraday 0DTE",
  "official_baseline": {
   "trades": 94,
   "net": 2132.4,
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "exp382 candidates: IC live-paper micro-test (1 condor/day paper) bot ke saath; ya Vault 5,807 classify; ya randomwalkhan; live record continue",
+ "next_action": "exp383: IC paper runner (intraday-only structure, shaam ko flat); live record continue",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
