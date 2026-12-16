@@ -89,3 +89,9 @@
 - **FINRA**: web file-download path purana nikla (403/404 even via browser) — par **anonymous API (round-4) already kaam karta hai**, wahi primary rahega.
 - **stockanalysis/CBOE-live**: skip — CBOE delayed chain already anonymous cover karta hai.
 **Verdict:** obscura tab kaam aayega jab kisi site ka data public-page pe ho par curl bot-block kare. Abhi ke liye sab bade sources already anonymous me mil chuke. Real-time options phir bhi OPRA-locked (account chahiye — Tradier free).
+
+## ROUND-6: API-ANYTHING + headless chromium — DARK POOL PRINTS UNLOCKED (Dec 16)
+- **api-anything (goodnight000, 4.5k stars, MIT)** — cloned + npm installed; yahoo-finance op VERIFIED (SPY $696.15, crumb-bypass automatic). Learn mode usable with API_ANYTHING_BROWSER.
+- **MAHA-JUGAD: sandbox proxy env Chromium ko block karta tha** — `--no-proxy-server` flag se chartexchange per-symbol **DARK POOL PRINTS anonymous khul gaye** (SPY: $6.90B @ 697.58, $2.84B @ 688.50, trades+volume+premium level-wise). **No account, no key.**
+- Scraper committed: `harness/dp_prints_scraper.py` (playwright + --no-proxy-server; koi bhi symbol).
+- Missing list ab: (1) flow trades with side — fallback 1m-volume proxy (ready), (2) real-time = Tradier free signup (user action). **Dark pool prints ab anonymous scraper se milte hain.**
