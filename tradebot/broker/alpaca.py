@@ -58,7 +58,7 @@ class AlpacaBroker(Broker):
         )
         resp.raise_for_status()
         bars = []
-        for b in resp.json().get("bars", []):
+        for b in (resp.json().get("bars") or []):
             bars.append(
                 type(
                     "Bar",

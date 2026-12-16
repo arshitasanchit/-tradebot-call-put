@@ -32,7 +32,8 @@ class Runner:
         self.strategy = strategy
         self.risk = risk
         self.symbol = symbol
-        self.expiry = expiry
+        self.expiry_raw = expiry
+        self.expiry = self._resolve_expiry(expiry)
         self.poll_seconds = poll_seconds
         self.state_path = Path(state_path) if state_path else None
         self.breadth_symbols = tuple(breadth_symbols)
@@ -108,12 +109,28 @@ class Runner:
         elif pos is None and self._position is not None and not hasattr(self.broker, "position"):
             self._position = None
 
+    def _resolve_expiry(self, expiry: str) -> str:
+        if expiry != "auto":
+            return expiry
+        try:
+            from zoneinfo import ZoneInfo
+            now_et = datetime.now(ZoneInfo("America/New_York"))
+        except Exception:
+            from datetime import timedelta as _td
+            now_et = datetime.now(timezone(-_td(hours=5)))
+        return now_et.strftime("%Y-%m-%d")
+
     def _roll_day(self) -> None:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         if self.current_day != today:
             log.info("new day %s, resetting daily risk", today)
             self.risk.reset_day()
             self.current_day = today
+            if self.expiry_raw == "auto":
+                resolved = self._resolve_expiry("auto")
+                if resolved != self.expiry:
+                    log.info("0DTE expiry rolled to %s", resolved)
+                    self.expiry = resolved
             # BOOK3 EDIT-4: aaj ka Tharp market-type regime (precomputed JSON)
             regime_path = getattr(self.strategy, "market_type_regime_path", None)
             if regime_path:
