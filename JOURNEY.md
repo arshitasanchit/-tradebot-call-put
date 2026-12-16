@@ -162,3 +162,11 @@ FVG variants (79/96/100/106) · order blocks/propulsion (96) · sweeps (95/96/10
 2. **10y backtest**: Alpaca keys — chhote-n bakes + 10y-watchlist re-verify (doji n=5, no-CSD n=10, Z_sup n=2, displacement PUT, DIV_bull_call n=2, OP_below n=6, PMA_dn_anti exp134, ORB; 32 bakes full re-verify).
 3. **CLOSED families (10y tak re-test nahi)**: candlestick patterns (exp133), level-formulas floor/CPR/camarilla (exp134/135), sweeps 3x, SMC/structure (exp110).
 4. User decisions parked: real-money SEBI algo approval, Stage-A 1-2% cap vs aggressive sizing (exp109 finding — config.example.yaml documented), APK build (user machine), live paper-mode validation.
+
+## Current Standing (exp359, 2026-12-16)
+- Official 60d: 94t +2,132.40 / 57.4% / -237.35 (run_local) | canonical: 13t +2,073.28 / 76.9% / -17.73
+- 10y syn: +13,315.66 / worstDD -435.73 (4,149t) — dd best-ever | 10y honest: +13,761.13 / -2,996.42 (397t)
+- Bakes: 55 total / 39 active | SACH CARD: harness/SACH_CARD.md (full honest coverage, exp358 se)
+- Honest-campaign (exp351-358): 11 un-bakes/corrections — har honest check ne sim-fraud pakda (9/9 pattern)
+- Live: Alpaca paper PA3GV3QS9 live-validated; bot paper-mode LIVE (config.livepaper.yaml); agla exp360 forward validation
+- Baseline history: 22t +5,731.07/77.3% era -> exp353 101t +5,979.57 -> exp358 94t +2,132.40 (honest cost, dd best)

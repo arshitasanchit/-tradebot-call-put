@@ -3,8 +3,8 @@
  "last_exp": "exp359",
  "next_exp": "exp360",
  "last_round_name": "exp359 live-paper smoke setup: plumbing verified (6 checks), 1 crash-bug FIXED (alpaca null-bars), 0DTE expiry auto added, config.livepaper.yaml committed, bot LIVE (AlpacaBroker paper, 20s poll, market-closed idle)",
- "last_round_commit": "exp355-close",
- "last_housekeeping": "Alpaca PAPER keys live-validated (user-side): account PA3GV3QS9 ACTIVE, $100k cash/$200k bp, 0 blocks; order-path smoke PASS (accept+cancel 204, 0 open orders left); IEX data feed live (SPY 689.42); creds /tmp/alpaca.env ONLY (never repo); market closed, next open 2026-12-16 09:30 ET; sandbox-replaced bootstrap re-run DONE (/tmp data + tests restored)",
+ "last_round_commit": "e0439a1",
+ "last_housekeeping": "backup-system audit (user order): 3 gaps fixed \u2014 exp358b combined-verify script+evidence repo me, JOURNEY.md current standing append, STATE last_round_commit fresh; sab aur layers OK (357 mid-round commits, RESTORE alpaca tracked)",
  "official_baseline": {
   "trades": 94,
   "net": 2132.4,

@@ -1,0 +1,13 @@
+{
+ "exp": "exp358b combined honest 10y verify (post min_truth_score=4 + gap_dn_boost_th=0.0, overlay ON)",
+ "trades": 397,
+ "net": 13761.13,
+ "worst_dd": -2996.42,
+ "chunks_ok": 60,
+ "pre358_baseline": {
+  "trades": 730,
+  "net": 13308.84,
+  "worst_dd": -3304.36
+ },
+ "verdict": "COMBINED CONFIRMED: +452.29 net, dd +308 better, 333 fraud trades gated out"
+}
