@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp359",
- "next_exp": "exp360",
- "last_round_name": "exp359 live-paper smoke setup: plumbing verified (6 checks), 1 crash-bug FIXED (alpaca null-bars), 0DTE expiry auto added, config.livepaper.yaml committed, bot LIVE (AlpacaBroker paper, 20s poll, market-closed idle)",
+ "last_exp": "exp361",
+ "next_exp": "exp362",
+ "last_round_name": "exp361 ODX 2010-2015 unlock (6/6y, 7z committed) + 17y feats (3499 din) + OOS regime validation: P1/P2/P3 sab PASS (lev-scale era-stable 1.053, hot|ret ~2x cold)",
  "last_round_commit": "b2bd3a5",
  "last_housekeeping": "exp360 live-fix #1: options v1beta1 + OCC ATM picker + spot fallback \u2014 0DTE CALL/PUT live-verified (4.275/3.775); bot restarted on fixed code",
  "official_baseline": {
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "exp360: live-paper forward validation \u2014 bot 9:30 ET open pe auto-trade karega; har din ka record (entries/exits/fills/slippage) CHECKPOINT me; 5-10 din till live-money decision",
+ "next_action": "exp362: user direction \u2014 live-paper forward record (exp360 daily), ya ODX 17y priors ka aur deep-use, ya Kaggle/keys unlock",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
