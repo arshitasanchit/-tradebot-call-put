@@ -7511,3 +7511,9 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **P4-B30 deep gap-down: PASS** — 0.95% / 0.67% / 0.80% per era.
 - **Direction: phir coin-flip** (up_share 0.54-0.57 har era, har bucket) — **volatility-magnet 7th proof, ab 30 saal pe.**
 **Verdict:** engine ke saare daily premises 30-year universal — dot-com, GFC, flash-crash, COVID, Volmageddon sab me khadi. Engine ka foundation era-independent. 5m-level 30y backtest paid-data item hi rahega (ledger).
+
+## EXP368 — MISSING-ERA INTRADAY JUGAAD (user-directed deep research) (Dec 16)
+**Research (web search deep):** free 5m/1m SPY 1996-2015 kahin nahi (Kibot free = IBM/OIH/IVE/WDC sirf recent 3mo; FirstRateData paid; HF sp500-pit = 2016+ licensed). **JUGAAD MILA: histdata.com SPXUSD M1 — FREE, no-auth, 2010-2015 COMPLETE (6/6 saal, 1.3M rows 1-min).** SPX index ≠ SPY ETF (closely tracks), aur **volume = 0** — toh ENGINE direct nahi chalega, par price-path intraday tests ho gaye.
+**EXP368 test (5m aggregate, RTH):** BAKE #56 ka INTRADAY mechanism missing era pe pehli baar — 20-bar new-LOW break vs new-HIGH break → 30-min move: **SPX 2010-15 ratio 1.31** (low 0.146% vs high 0.112%, n=9397/10462) vs **SPY 2016-25 ratio 1.43** (0.171% vs 0.120%, n=23040/29294) — **same mechanism, same direction, era-consistent.**
+**Data committed:** harness/data/spx_1min_2010_2015/*.zip (6 zips, ~13MB, raw histdata bytes). Coverage note: histdata index data 2010-11-15 se shuru hota hai.
+**Ab humare paas 5m-level coverage: 2010-11 → 2026 (sirf 1996-2010.11 daily-level pe hai).** Full engine-backtest missing era ab bhi volume-synthesis ke bina nahi (honest: modeled volume = approximation, alag experiment).
