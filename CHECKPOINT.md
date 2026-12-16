@@ -7530,3 +7530,22 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **Debug seekh (2 galtiyan pakdi gayi, dono fix):** (1) ADX growing-window O(n²) — 200k bars ek saath = 2h+ hang; hamesha chunks me chalao. (2) dd regex negative sign miss — parse errors 60/60; `[+-]?[\d.]+` fix. Apples-to-apples validation: 10y 2410-bar slice = 4 trades vs proxy 1 trade — consistent with low-vol sach, data fault nahi.
 - **exp368 CORRECTION:** corrected RTH ET-filter se intraday break-ratio **1.29** hai (1.31 nahi — pehla run galat window me tha). Era-consistency conclusion (1.29 vs 1.43) unchanged.
 - Detail: harness/data/exp369_missingera_engine.json; rig: harness/exp369_missingera_engine.py.
+
+## EXP370 — Marci Silfrain "Little RZY" 10y standalone test + CHUNK-UNIVERSALITY VERIFY (user-directed) (Dec 16)
+**Source:** youtube AVVM-FyewLg (Chart Fanatics) — transcript via lilys.ai (YouTube cloud-IP block ko open_url+search se bypass) + chartfanatics.com official playbook + pickmytrade.trade full PineScript v6. Strategy = measured-move trend: pivot trendline (pivLen=7), pullback-touch within 1 ATR, rejection close, measured-move target (structure distance × mult), stop 0.25 ATR buffer, BE at 0.5R, 50% partial at target, exhaustion block at touch #3, BB(20,2) context.
+**TASK-1 CHUNK UNIVERSALITY (user: "chunks universal rule tabhi jab long-run se EXACT match"):**
+| Run | 5m 10y (210,622 bars) | Daily 10y (2,524 bars) |
+|---|---|---|
+| LONG single | 1170t +20.72 dd −41.29% | 7t −107.57 dd −3.12% |
+| CARRY chunks (state snapshot) | **identical — EXACT=True** | **identical — EXACT=True** |
+| NAIVE chunks (warmup-only) | 1326t +120.24 — **BIASED ❌** | 90t −181.00 — **BIASED ❌** |
+**VERDICT (rule):** (1) **NAIVE chunks BANNED** — stateful strategy me trend/rzy-count memory mahino tak chalti hai, warmup se capture nahi hota (90 vs 7 trades on daily = 13x galat!). (2) **STATE-CARRY chunks = UNIVERSAL RULE** — boundary par poora state snapshot (pivots+bars+index+trades+position+ATR seed+peak), worker restore karke apne bars chalata hai → bit-exact long-run. 3 bugs pakde+fix: shallow-copy trades list (same reference), closes-truncation se absolute bar-index tootta (bar-counter `self.i` fix), snapshot-pass me mark() miss (peak divergence). Ye exp366 ke EXACT-gate ka standalone-strategy version hai — ab harness ka standard chunk pattern.
+**TASK-2 RZY 10y BACKTEST (tradebot engine ke BINA, standalone, SPY):**
+| Config | Trades | Net | Win% | PF | MaxDD |
+|---|---|---|---|---|---|
+| mm=1.0 longs-only (Marci exact) | 1170 | +20.72 (~0%) | 24.2% | 1.00 | −41.3% |
+| mm=2.0 longs-only (blog runner) | 1223 | +4,025.26 | 23.5% | 1.04 | −39.0% |
+| mm=1.0 dono directions | 1967 | −3,995.18 | 22.2% | 0.93 | −64.1% |
+| Daily mm=1.0 longs | 7 | −107.57 | 28.6% | 0.67 | −3.1% |
+**Honest verdict:** SPY 10y par systematic RZY port ka edge ~ZERO (PF 1.00-1.04, fees 0 bhi — fees ke saath negative). 24% win-rate ko breakeven ke liye ~4:1 avg-R chahiye — exactly wahan atka hai. YouTube claims discretionary top/bottom IDENTIFICATION ke hain (1929/2008/COVID calls), mechanical PnL-edge ka nahi — "world #2" ka returns prop-leaderboard + discretionary discretion se, is PineScript port se nahi. Shorts SPY 10y me destroy karte hain (bull market). Simplifications: next-bar-open fill, stop-first ambiguity, fees 0, SPY proxy (original futures/gold), 1% risk.
+- Rig: harness/exp370_rzy_chunk_verify.py; detail: harness/data/exp370_rzy_chunk_verify.json
