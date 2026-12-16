@@ -7599,3 +7599,11 @@ Repo: theonetrade/pynecore-strategies — 449 TradingView community strategies P
 - Raw-compounding top (artifact, ignore): dynamic_swing_anchored_vwap +7,376% (DD 86%, internal qty logic), crsi_waves DD 303% = margin-invalid.
 **MAHA-SEEKH #4:** TradingView community ke top-liked, TV-verified 449 strategies me se EK bhi SPY 30y pe buy&hold nahi beat karta. exp370 (YouTube RZY ~zero) + exp372 (quantdesk formulas < bot) + exp373 (TV community < B&H) = teeno alag sources, ek hi sach. Hamara bot (10y Sharpe 1.41–1.67, DSR-caveated) abhi bhi sabse aage.
 Rig: harness/exp373_pyne_batch.sh; data: harness/data/exp373_pyne_sweep_449_results.json + _valid93.json. Pynecore env /tmp/pyncore (re-setup: uv sync --python 3.13 + SPY_1D convert — CHECKPOINT exp373 steps).
+
+## EXP374 — BLIND-MODE VERIFY: "backtest live jaisa blind hai?" (user-directed) (Dec 16)
+User ka shak: backtest me engine ko aane-wala data dikh gaya toh fantasy (lookahead cheat). Test = FUTURE-PERTURBATION: random cut time chuno → cut ke baad ke SAARE candles garbage noise se replace (asli future jalao) → cut-tak ke decisions original backtest se compare. Same (bit-exact) = blind ✅; alag = LEAK ❌.
+- **RZY 5m sim (10y, 210,622 bars): 30/30 random cuts bit-exact blind — 0 leaks.**
+- **Formula strategies (exp372): 200/200 checks blind — 0 leaks.**
+- **Pynecore 449 sweep:** Pine bar-by-bar semantics + TradingView bit-exact/verified = blind by construction.
+**VERDICT:** Engine ko agle minute ka data NAHI dikhta — backtest wahi purana LIVE data hai, aur replay blind hai (live jaisa). Fantasy-removal proof: harness/data/exp374_blind_verify.json. Baaki fantasy sirf options-premium approximation hai — wo exp338–343 honest-lens me already audit ho chuka.
+Rig: harness/exp374_blind_verify.py
