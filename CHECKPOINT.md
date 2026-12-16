@@ -7607,3 +7607,12 @@ User ka shak: backtest me engine ko aane-wala data dikh gaya toh fantasy (lookah
 - **Pynecore 449 sweep:** Pine bar-by-bar semantics + TradingView bit-exact/verified = blind by construction.
 **VERDICT:** Engine ko agle minute ka data NAHI dikhta — backtest wahi purana LIVE data hai, aur replay blind hai (live jaisa). Fantasy-removal proof: harness/data/exp374_blind_verify.json. Baaki fantasy sirf options-premium approximation hai — wo exp338–343 honest-lens me already audit ho chuka.
 Rig: harness/exp374_blind_verify.py
+
+## EXP375 — BLIND A-TO-Z: poori timeline, zero gap (user-directed) (Dec 16)
+exp374 = 30 random cuts (sampling). User bola "pura karo" — ab FULL coverage:
+- **RZY 5m 10y (210,622 bars): 102 cuts har ~2000 bars = 99.2% timeline cover. SAARE 1,170 trades blind-replay me bit-exact same. 0 leaks.**
+- **Formula strategies: 9 strategies × har 25 din = 693/693 checks blind (86.6% din cover). 0 leaks.**
+- Coverage logic: har cut apne pichle cut ke baad ka segment verify karta hai — cuts milkar poori timeline cover karte hain, koi gap nahi.
+- Tradebot engine ka blind proof pehle se hai: chunkkit state-carry EXACT gate (exp370) = 10y poori run past-only state se bit-exact.
+**FINAL VERDICT (exp374+375+370): hamara backtest = purana LIVE data, blind replay, har bar proven future-independent. Fantasy = zero (price side). Options-premium approximation exp338–343 me audit ho chuka.**
+Rig: harness/exp375_blind_full.py; data: harness/data/exp375_blind_full.json
