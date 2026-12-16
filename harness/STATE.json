@@ -1,10 +1,10 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp379",
- "next_exp": "exp380",
- "last_round_name": "exp379-0dte-ic-real",
+ "last_exp": "exp380",
+ "next_exp": "exp381",
+ "last_round_name": "exp380-bot-vs-ic",
  "last_round_commit": "b2bd3a5",
- "last_housekeeping": "exp379: REAL 0DTE iron condor on 1m options 12y \u2014 IC 1%/w5 +$336k avg $102/trade WR 71.6% har saal positive; expiry-filter fraud bug caught ($19.8M fantasy -> real); wings >> naked",
+ "last_housekeeping": "exp380: bot vs vanilla IC \u2014 IC per-trade 6x ($102 vs $17), profit/DD 12x (43.9x vs 3.6x); IC = har-din floor, bot = selective; exp381 = IC overlay on bot signal-days",
  "official_baseline": {
   "trades": 94,
   "net": 2132.4,

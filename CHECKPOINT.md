@@ -7683,3 +7683,18 @@ kniyer/spx0dte-strategies ka 10-delta condor idea — par ASLI premiums pe (23.3
 - **HONEST caveats:** close-fill hai (bid/ask spread data nahi — 4-leg round-trip real cost ~$10–25 → ~$75–90/trade realistic); no commission; 2025 ka WR 93% low-vol flattering hai. Max loss wing-capped per condor.
 - **Matlab:** 0DTE premium-selling edge REAL DATA pe proven (12 saal, har saal positive) — bot ke core thesis ki sabse badi independent validation ab tak. Bot ka honest-lens stack isse compare karna exp380 me (bot trades vs vanilla IC overlay).
 Rig: harness/exp379_0dte_ic_real.py; data: harness/data/exp379_0dte_ic_real.json
+
+## EXP380 — BOT vs VANILLA 0DTE IRON CONDOR (user: "compare") (Dec 16)
+Same-era (2016–2025), 1-contract basis. IC = exp379 real-premium 1%-OTM $5-wings; Bot = exp355 honest 10y baseline (strad1 lev-scale).
+| Metric | Vanilla IC | Bot honest 10y |
+|---|---|---|
+| Trades | 3,289 (2/day) | 728 (selective) |
+| Net | **+$335,951** (+$278,394 costs ke baad) | +$12,338 |
+| Per-trade | **$102 ($85 honest)** | $17 |
+| Win rate | 71.6% | ~69% (official) |
+| Cum DD | −$7,653 | −$3,396 |
+| Daily Sharpe | **5.36** | ~1.4–1.7 |
+| Profit/DD | **43.9x** | 3.6x |
+- **SACH: IC jeeta — per-trade 6x, profit/DD 12x.** Par dono different animals: IC = har-din selling floor (structure edge proven), Bot = selective signals + 39 bakes (kam dd, kam tail-frequency).
+- **ACTION-ABLE (exp381 candidate):** (a) bot me IC overlay — signal-day pe bot trade, bina-signal-day pe vanilla IC (dono premium-selling, correlated but complementary); (b) IC ki margin-efficiency ~$400/condor = $10k pe 20+ condors/day, par tail-frequency 20x badhta hai — sizing rule pehle.
+Rig: harness/data/exp380_bot_vs_ic.json (source: exp379 + exp355 jsons)
