@@ -42,7 +42,7 @@ strategy:
   # prev); entries scoring below this threshold are skipped as "opaque"
   # (conflicting signals). score>=3 requirement: 31 trades, win% 55.3 ->
   # 61.3, dd unchanged (-17.74); 0 disables the filter
-  min_truth_score: 3
+  min_truth_score: 4
   # gamma-expiry sizing flag (exp70): weekday numbers (Mon=0) jis din index
   # options expire — dealer gamma pinning/unpinning din. BAKE-REMOVED #36
   # (exp189 10y LOO): bina iske 10y +222 (823t same, dono eras better),
@@ -73,7 +73,7 @@ strategy:
   # pichle close se kitna neeche (ATR units) — bada gap-down = heavy
   # supply absorption din, aise din ke entries 75-85% WR aur bot ke
   # sabse bade winners (exp65 se known). gap_dn_mult boost, 0 disable
-  gap_dn_boost_th: -4.567
+  gap_dn_boost_th: 0.0
   # gas+matchstick boost (exp76): compression box (pichle 12 bars ka
   # high-low range ATR me) tight ho = gas accumulated, aur last 10 bars
   # ka volume pichle 30 bars se >= ignite_vol_th x ho = matchstick

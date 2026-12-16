@@ -44,8 +44,12 @@ RX = dict(round_near_mult=2.5, secret_mult=1.0, bullseye_mult=1.0,
           doji_mult=1.0, no_csd_mult=2.0)
 
 # Official stack ke strategy-side overrides (strategy: section)
-BASE = dict(min_flags=1, bullseye_th=0.3, min_truth_score=3,
-            crowd_rush_th=1.386, gap_dn_boost_th=-4.567,
+# exp358 honest 10y LOO (harness/data/exp358_basepos_loo.json): min_truth_score
+# 3->4 (+248.11 honest, dd -3304->-2996, 325 fraud trades gate out) aur
+# gap_dn_boost_th -4.567->0.0 (+297.17) — dono baked values corrected.
+# Baaki 9 knobs KEEP (min_flags=1 sabse strong +3,099).
+BASE = dict(min_flags=1, bullseye_th=0.3, min_truth_score=4,
+            crowd_rush_th=1.386, gap_dn_boost_th=0.0,
             doji_body_frac=0.25, csd_lookback=4)
 
 # positional args (verify84b.run): box_th, ign_th, mult, fl_th, fl_mult

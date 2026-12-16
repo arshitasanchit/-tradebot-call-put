@@ -51,11 +51,11 @@
 | gap_dn_mult 2.0 | +81.53 | exp355 |
 | #46 bs_tp_bridge | (waiver REJECTED, honest-lens authority) | exp351 |
 
-## HONEST GAP (abhi bhi bina honest LOO)
-- `BASE` strategy-side baked knobs (bullseye_th 0.3, min_truth_score 3,
-  crowd_rush_th 1.386, gap_dn_boost_th −4.567, doji_body_frac 0.25,
-  csd_lookback 4) aur `POS` (box_th/ign_th/fl_th/fl_mult) — entry-side
-  thresholds; overlay lens inhe cover nahi karta. Agla audit candidate.
+## HONEST GAP — CLOSED (exp358, 780/780)
+- BASE/POS 11-knob honest LOO COMPLETE: 2 CORRECTIONS (min_truth_score 3->4
+  +248.11; gap_dn_boost_th -4.567->0.0 +297.17; combined +452.29/dd+308),
+  3 INERT (bullseye_th/crowd_rush_th/doji_body_frac), 6 KEEP strong
+  (min_flags=1 +3,099 best; POS mults sab solid). SACH CARD ab full-coverage.
 
 ## Baat ek line me
 39 active bakes me se 14 honest-verified PASS, 4 INERT, 9 FRAUD (un-baked);

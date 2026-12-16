@@ -1,21 +1,21 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp357",
- "next_exp": "exp358",
- "last_round_name": "exp357 SACH CARD: canonical honest ranking table committed (harness/SACH_CARD.md) \u2014 14 PASS / 4 INERT / 9 FRAUD / gap = BASE+POS entry knobs",
+ "last_exp": "exp358",
+ "next_exp": "exp359",
+ "last_round_name": "exp358 BASE/POS 11-knob honest 10y LOO (780/780): 2 CORRECTIONS (min_truth_score 3->4, gap_dn_boost_th -4.567->0.0; combined +452.29/dd+308), 3 INERT, 6 KEEP \u2014 SACH CARD gap CLOSED",
  "last_round_commit": "exp355-close",
  "last_housekeeping": "Alpaca PAPER keys live-validated (user-side): account PA3GV3QS9 ACTIVE, $100k cash/$200k bp, 0 blocks; order-path smoke PASS (accept+cancel 204, 0 open orders left); IEX data feed live (SPY 689.42); creds /tmp/alpaca.env ONLY (never repo); market closed, next open 2026-12-16 09:30 ET; sandbox-replaced bootstrap re-run DONE (/tmp data + tests restored)",
  "official_baseline": {
-  "trades": 101,
-  "net": 3750.89,
-  "win": 59.4,
-  "dd": -177.84,
-  "note": "post-exp356 va_breakout un-bake EXACT; 22t canonical +3,919.50/77.3%/-17.19"
+  "trades": 94,
+  "net": 2132.4,
+  "win": 57.4,
+  "dd": -237.35,
+  "note": "post-exp358 EXACT (run_local); canonical 13t +2,073.28/76.9%/-17.73"
  },
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
- "data_note": "10y syn base +17,290.63/-679.44 (4,418t, unba6, dd improved again); honest lens +1,321,390.61/-8,492.76 (4,145t)",
- "next_action": "exp358: BASE/POS entry-knobs honest LOO (SACH CARD aakhri gap) + market-open live paper smoke (bot paper-mode, 09:30 ET)",
+ "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
+ "next_action": "exp359: market-open live paper smoke (bot paper-mode, Alpaca PA3GV3QS9) \u2014 09:30 ET; phir forward paper validation 5-10 din",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
