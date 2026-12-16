@@ -7549,3 +7549,6 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 | Daily mm=1.0 longs | 7 | −107.57 | 28.6% | 0.67 | −3.1% |
 **Honest verdict:** SPY 10y par systematic RZY port ka edge ~ZERO (PF 1.00-1.04, fees 0 bhi — fees ke saath negative). 24% win-rate ko breakeven ke liye ~4:1 avg-R chahiye — exactly wahan atka hai. YouTube claims discretionary top/bottom IDENTIFICATION ke hain (1929/2008/COVID calls), mechanical PnL-edge ka nahi — "world #2" ka returns prop-leaderboard + discretionary discretion se, is PineScript port se nahi. Shorts SPY 10y me destroy karte hain (bull market). Simplifications: next-bar-open fill, stop-first ambiguity, fees 0, SPY proxy (original futures/gold), 1% risk.
 - Rig: harness/exp370_rzy_chunk_verify.py; detail: harness/data/exp370_rzy_chunk_verify.json
+
+## RULE FIXED — CHUNKKIT universal chunk format (exp370, user-directed) (Dec 16)
+**Ab har parallel backtest = `harness/chunkkit.py` `run_state_carry()`** — boundary state snapshot + 30 parallel workers + **built-in EXACT gate** (long single run se bit-exact compare; fail = ValueError, results invalid). Warmup-only naive chunks BANNED (exp370: daily me 13x galat). Chunkkit khud EXACT-verified: RZY 5m (1170t bit-exact) + daily (7t bit-exact). Gate ne apna pehla bug bhi khud pakda (phase-1 mark() miss) — matlab gate kaam karta hai.
