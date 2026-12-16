@@ -7652,3 +7652,25 @@ User order: "jo jo download kiya sabka backtest, kuch miss na ho." exp376 ke baa
 
 **FINAL VERDICT (exp376+377): data-hunt ka HAR dataset ab backtested — GEX, walls, PCR (OI+volume), intraday flow, whale-proxy — 21+ variants, TEENO tickers (SPY/QQQ/IWM), 2008–2025: EK BHI edge nahi, sab B&H se peeche ya noise-level.** DSR (exp371) caveat: 26 variants is round me. Ye datasets ab bot ke liye LIVE CONTEXT (GEX walls regime-labelling, live chain quotes) me theek hain — standalone alpha source NAHI.
 Rig: harness/exp377_remaining_backtest.py; data: harness/data/exp377_remaining_backtest.json
+
+## EXP378 — GITHUB HUNT ROUND-1: je-suis-tm + SMC + ORB (user-directed) (Dec 16)
+User order: "github pe aur trading repos dhundo, sab test karo, search mat rokna." 7 repos clone (/tmp/hunt378). Vault (brainbrick) = 5,807 TradingView descriptions = exp373 population ka 12x bhai (same families). Pehle je-suis-tm/quant-trading (11.5k stars) ke NEW rule-families test hue:
+- **30y SPY daily (1996–2026, 7,791 bars), $10k long/flat, fee 0.02%:**
+
+| Strategy | Final | Trades | DD | vs B&H $111,217 |
+|---|---|---|---|---|
+| **RSI 30/70 (dip-buy, overbought-exit)** | **$127,105** | 311 | −56.5% | ✅ +14.3% — SAB eras me beat (+4.1%..+8.5%) |
+| MACD 12/26 | $34,977 | 248 | −38.4% | ❌ |
+| Awesome Osc 5/34 | $25,855 | 328 | −31.9% | ❌ |
+| Shooting Star exit-7d | $31,589 | 568 | −48.9% | ❌ |
+| Dual Thrust daily | $111,050 | 1 | −56.5% | degenerate (always-long) |
+| Heikin-Ashi bull | $13,119 | 742 | −44.5% | ❌ |
+| Parabolic SAR | $9,735 | 822 | −62.1% | ❌ |
+| BB Double-Bottom | $9,603 | 160 | −10.0% | ❌ |
+| Bollinger breakout k2 | $8,400 | 390 | −20.7% | ❌ |
+| ORB 30m (5m, 10y) | $5,385 | 3,835 | — | ❌ fees+whipsaw |
+| SMC FVG 3-candle (5m) | $6.54 | 35,803 | — | ❌ pure noise machine |
+
+**RSI 30/70 honest verdict:** 92% exposure, dd B&H ke barabar (−56.5%) — risk improvement ZERO, sirf +14% / 30y. Statistically sahi, practically marginal — 0DTE bot ke liye unusable. LEKIN ye pehla non-bot strategy hai jo B&H beat karta hai — note karne layak.
+SMC FVG: 5m pe signal-interval too small (35k trades) = fee-death; daily/1h context test exp379 candidate.
+Rig: harness/exp378_github_hunt1.py; data: harness/data/exp378_github_hunt1.json

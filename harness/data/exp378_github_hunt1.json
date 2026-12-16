@@ -1,0 +1,75 @@
+{
+  "started": "2026-12-16 22:19:53",
+  "note": "je-suis-tm quant-trading ports + SMC FVG + ORB; $10k long/flat fee 0.02%",
+  "daily_bars": 7791,
+  "daily_range": [
+    "1996-01-02",
+    "2026-12-16"
+  ],
+  "m5_bars": 210622,
+  "m5_range": [
+    "2016-12-05 09:00:00-05:00",
+    "2026-11-25 15:55:00-05:00"
+  ],
+  "strategies": {
+    "S0_buy_hold_30y": {
+      "final": 111217.42,
+      "trades": 1,
+      "dd": -56.5
+    },
+    "MACD_12_26": {
+      "final": 34977.13,
+      "trades": 248,
+      "dd": -38.4
+    },
+    "AwesomeOsc_5_34": {
+      "final": 25854.94,
+      "trades": 328,
+      "dd": -31.9
+    },
+    "ParabolicSAR": {
+      "final": 9734.75,
+      "trades": 822,
+      "dd": -62.1
+    },
+    "RSI_30_70": {
+      "final": 127104.95,
+      "trades": 311,
+      "dd": -56.5
+    },
+    "HeikinAshi_bull": {
+      "final": 13119.07,
+      "trades": 742,
+      "dd": -44.5
+    },
+    "ShootingStar_exit7d": {
+      "final": 31588.9,
+      "trades": 568,
+      "dd": -48.9
+    },
+    "BollingerBreak_k2": {
+      "final": 8399.88,
+      "trades": 390,
+      "dd": -20.7
+    },
+    "DualThrust_daily": {
+      "final": 111049.8,
+      "trades": 1,
+      "dd": -56.5
+    },
+    "BB_DoubleBottom": {
+      "final": 9603.3,
+      "trades": 160,
+      "dd": -10.0
+    },
+    "ORB_30m_breakout": {
+      "final": 5384.85,
+      "trades": 3835
+    },
+    "SMC_FVG_3candle": {
+      "final": 6.54,
+      "trades": 35803
+    }
+  },
+  "wall_s": 2.9
+}
