@@ -95,3 +95,9 @@
 - **MAHA-JUGAD: sandbox proxy env Chromium ko block karta tha** — `--no-proxy-server` flag se chartexchange per-symbol **DARK POOL PRINTS anonymous khul gaye** (SPY: $6.90B @ 697.58, $2.84B @ 688.50, trades+volume+premium level-wise). **No account, no key.**
 - Scraper committed: `harness/dp_prints_scraper.py` (playwright + --no-proxy-server; koi bhi symbol).
 - Missing list ab: (1) flow trades with side — fallback 1m-volume proxy (ready), (2) real-time = Tradier free signup (user action). **Dark pool prints ab anonymous scraper se milte hain.**
+
+## ROUND-7: DEEP "NO-SIGNUP" RESEARCH — final sach (Dec 16)
+Probes (live curl): Nasdaq info API anonymous 200 OK (options endpoint 404 = path badla, CHAIN API key maangta hai); MarketWatch 401; IBKR account-locked; Yahoo crumb-dance 401 (sandbox IP block — obscura se possible par CBOE already better hai, fayda zero).
+Web research (incl. dev.to guide + r/algotrading consensus): free no-key option chains = sirf 2 (Yahoo crumb + CBOE). Dono me CBOE hamare paas already hai (greeks+IV+OI ke saath). Reddit consensus: real-time options ka legal free path = brokerage account (Tradier free, no deposit) — koi no-signup real-time source EXIST nahi karta (OPRA rule).
+skills.sh (agent-skills marketplace): sirf crypto (OKX) skills hain, US-options kuch nahi.
+**CLOSED: no-signup me is se behtar kuch nahi mil sakta. Aage ke liye: Alpaca (already hai) ka delay test kal market-open pe — free.**
