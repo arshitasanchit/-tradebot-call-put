@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp362",
- "next_exp": "exp363",
- "last_round_name": "exp362 17y daily deep-study: yahoo daily 2010-2026 + ODX feats + raw-chain skew; P4/P5/P6 PASS (deep-gap ~2x, low-break 2.5-3.5x high-break, high-iv 2.7x low-iv), P7 descriptive; volatility-magnet 6th proof",
+ "last_exp": "exp364",
+ "next_exp": "exp365",
+ "last_round_name": "exp363/364 lowbreak seekh-apply: overlay rig test (+23% net) + stacked verify (control EXACT +13,761.13 reproduce; STRAD1_COMBO +17,057.39/-2,254.46 = +24% net, -25% dd) - bake-CANDIDATE #56 pending LOO/bake-bars",
  "last_round_commit": "b2bd3a5",
  "last_housekeeping": "exp360 live-fix #1: options v1beta1 + OCC ATM picker + spot fallback \u2014 0DTE CALL/PUT live-verified (4.275/3.775); bot restarted on fixed code",
  "official_baseline": {
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "exp363: user direction \u2014 live-paper forward record (exp360), ya full-17y 5m backtest ke liye Databento/Kaggle key, ya book chakra",
+ "next_action": "exp365: STRAD1_COMBO bake-bar stack (LOO drop-year, full-path dd, min-trades) -> bake decision",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
