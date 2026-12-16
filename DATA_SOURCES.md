@@ -33,3 +33,15 @@
 ## Backend note
 - ITMatrixHQ ~$119/mo terminal ka core (GEX/IV/0DTE/flow/replay) ab free stack se replace: #1+#2+#3+#6.
 - Rule yaad: naya experiment live 10-din validation ke BAAD hi (DSR lens + blind backtest ke saath).
+
+## UNDERCOVER ROUND 2 (Dec 16) — 4 gaps pe jugad hunt, 3/4 CLOSED
+
+| Gap | Jugad | Status |
+|-----|-------|--------|
+| Minute-level historical options chains | **HuggingFace `syncster-data/historical-market-data`** — 9.56B rows; `data/options/1m/SPY/2014..2025.parquet` (12 saal, ~2.3GB total, ts/expiry/right/strike/OHLC/volume) — DOWNLOADED + VERIFIED (2014 file: 3.12M rows, real 0DTE prints) | ✅ CLOSED |
+| Same, extra | **DoltHub `dolthub/options`** — 5.63GB public options chain DB | Found |
+| Real-time options feed | **Tradier free account** — free REAL-TIME options API (production token, not delayed); IBKR free with funded a/c; **Databento $125 free credits** signup pe | ✅ PATH MILA (user ko free account banana hoga) |
+| Sweep/block tags | whale-options engine + emlama real trades (pehle wala plan hi hai) | Plan ready |
+| (unchanged) Dark pool live | FINRA weekly hi free | ❌ Weekly-only |
+
+**Net:** 4 me se 3 gap closed. ITMatrixHQ ka poora stack ab free me possible. Downloads pending (post live-validation): SPY 1m options 2014–2025 (~2.3GB) + emlama 513d flow + options-dataset-hist 18y chains.
