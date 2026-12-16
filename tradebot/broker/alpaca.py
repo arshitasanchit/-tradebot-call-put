@@ -24,6 +24,7 @@ class AlpacaBroker(Broker):
         "paper": "https://data.alpaca.markets/v2",
         "live": "https://data.alpaca.markets/v2",
     }
+    OPT_DATA = "https://data.alpaca.markets/v1beta1"
 
     def __init__(self, mode: str = "paper", underlying: str = "SPY"):
         self.mode = mode
@@ -78,8 +79,8 @@ class AlpacaBroker(Broker):
 
     def get_option_premium(self, contract: str) -> Quote:
         resp = self.session.get(
-            f"{self.DATA[self.mode]}/options/snapshots/{self.underlying}",
-            params={"feed": "indicative"},
+            f"{self.OPT_DATA}/options/snapshots",
+            params={"symbols": contract},
             timeout=10,
         )
         resp.raise_for_status()
@@ -101,35 +102,31 @@ class AlpacaBroker(Broker):
     def pick_atm_contract(self, expiry: str, direction: Direction) -> str:
         spot = self._spot_price()
         cp = "C" if direction == Direction.CALL else "P"
-        resp = self.session.get(
-            f"{self.DATA[self.mode]}/options/contracts",
-            params={
-                "underlying_symbols": self.underlying,
-                "type": "call" if direction == Direction.CALL else "put",
-                "expiration_date": expiry,
-                "status": "active",
-                "limit": 500,
-            },
-            timeout=10,
+        ymd = expiry.replace("-", "")[2:]
+        base = int(round(spot))
+        for off in (0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5):
+            sym = f"{self.underlying}{ymd}{cp}{(base + off) * 1000:08d}"
+            if self.get_option_premium(sym).premium > 0:
+                return sym
+        raise RuntimeError(
+            f"No {cp} contract with quote found near {spot} for {self.underlying} expiring {expiry}"
         )
-        resp.raise_for_status()
-        contracts = resp.json().get("option_contracts", [])
-        near = [
-            c
-            for c in contracts
-            if abs(float(c["strike_price"]) - spot) <= spot * 0.02
-        ]
-        pool = near or contracts
-        best = min(pool, key=lambda c: abs(float(c["strike_price"]) - spot), default=None)
-        if best is None:
-            raise RuntimeError(f"No {cp} contracts found for {self.underlying} expiring {expiry}")
-        return best["symbol"]
 
     def _spot_price(self) -> float:
         bars = self.get_bars(self.underlying, "3Min", 1)
-        if not bars:
-            raise RuntimeError(f"No bars available for {self.underlying}")
-        return bars[-1].close
+        if bars:
+            return bars[-1].close
+        resp = self.session.get(
+            f"{self.DATA[self.mode]}/stocks/{self.underlying}/trades/latest",
+            params={"feed": "iex"},
+            timeout=10,
+        )
+        resp.raise_for_status()
+        trade = (resp.json() or {}).get("trade") or {}
+        price = float(trade.get("p", 0.0))
+        if price <= 0:
+            raise RuntimeError(f"No bars/trades available for {self.underlying}")
+        return price
 
     def _submit_option_order(self, contract: str, qty: int, side: str) -> str:
         resp = self.session.post(
