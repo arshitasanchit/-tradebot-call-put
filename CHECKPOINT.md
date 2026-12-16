@@ -7648,7 +7648,7 @@ User order: "jo jo download kiya sabka backtest, kuch miss na ho." exp376 ke baa
   | AM PCR<1 → long PM | $8,187 | ❌ haar (P2 ka inverse) |
   | AM vol spike → long PM | $9,455 | ❌ |
   | AM PCR<1 → long next day | $10,573 | ❌ |
-- **whale-options PROXY (daily 1m vol):** spike>2x → next-day long $9,903 ❌ | panic-day avoid $12,967 vs $12,976 baseline = ZERO benefit. (Honest: asli whale engine ko tick prints chahiye — sweeps 1m bars me dikhte hi nahi; ye proxy uski极限 hai.)
+- **whale-options PROXY (daily 1m vol):** spike>2x → next-day long $9,903 ❌ | panic-day avoid $12,967 vs $12,976 baseline = ZERO benefit. (Honest: asli whale engine ko tick prints chahiye — sweeps 1m bars me dikhte hi nahi; ye proxy uski limit hai.)
 
 **FINAL VERDICT (exp376+377): data-hunt ka HAR dataset ab backtested — GEX, walls, PCR (OI+volume), intraday flow, whale-proxy — 21+ variants, TEENO tickers (SPY/QQQ/IWM), 2008–2025: EK BHI edge nahi, sab B&H se peeche ya noise-level.** DSR (exp371) caveat: 26 variants is round me. Ye datasets ab bot ke liye LIVE CONTEXT (GEX walls regime-labelling, live chain quotes) me theek hain — standalone alpha source NAHI.
 Rig: harness/exp377_remaining_backtest.py; data: harness/data/exp377_remaining_backtest.json
