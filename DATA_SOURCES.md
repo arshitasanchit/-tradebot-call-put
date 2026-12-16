@@ -64,3 +64,6 @@
 2. `git clone --depth 1 https://github.com/anahatsingh-ui/options-dataset-hist`
 3. `git clone https://github.com/emlama/gex-backtesting && ./download_data.sh`
 4. `git clone https://github.com/LuxAlgo/whale-options`
+
+### ROUND-3 status fix (honest)
+- emlama flow data server (45.55.51.49) DOWN hai — 12-byte error response. setup_data.sh author ke private "Hermes" repo ko point karta hai. **Blocked — retry baad me.** Fallback: flow-features 1m volume + CBOE chain se proxy, ya user ke Polygon free account se. Baaki sab data (SPY 1m options 12 saal, 18y EOD chains, whale-options engine) LAND ho chuka hai.
