@@ -7517,3 +7517,16 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 **EXP368 test (5m aggregate, RTH):** BAKE #56 ka INTRADAY mechanism missing era pe pehli baar — 20-bar new-LOW break vs new-HIGH break → 30-min move: **SPX 2010-15 ratio 1.31** (low 0.146% vs high 0.112%, n=9397/10462) vs **SPY 2016-25 ratio 1.43** (0.171% vs 0.120%, n=23040/29294) — **same mechanism, same direction, era-consistent.**
 **Data committed:** harness/data/spx_1min_2010_2015/*.zip (6 zips, ~13MB, raw histdata bytes). Coverage note: histdata index data 2010-11-15 se shuru hota hai.
 **Ab humare paas 5m-level coverage: 2010-11 → 2026 (sirf 1996-2010.11 daily-level pe hai).** Full engine-backtest missing era ab bhi volume-synthesis ke bina nahi (honest: modeled volume = approximation, alag experiment).
+
+## EXP369 — MISSING-ERA ENGINE RUN (2010-15) (Dec 16)
+**Setup (honest approximation — NEVER bake-able, era-generalization evidence only):** SPX 1-min (histdata, REAL price) → 5m SPY-proxy ×0.1; volume MODELED (84-slot U-shape profile from real 10y SPY × real Yahoo daily vol); breadth NEUTRAL (flat sectors → fracs (0,0), feature-off = conservative). Labels: price REAL, volume MODELED, breadth NEUTRAL, SPX/10 proxy. 72,293 bars, 1,281 din (2010-11-15 → 2015-12-31), 30 chunks × 2 variants = 60 runs, **0 errors**.
+**Results (official stack, chunk-sum):**
+| Variant | Trades | Net | WR | Worst-chunk-dd |
+|---|---|---|---|---|
+| NO_OV | 26 | −391.76 | 15.0% | −392.06 |
+| BREAK_OV (bake#56 LB150+HB075) | 26 | **−341.27** | 15.0% | **−294.04** |
+- **BREAK_OV missing era pe bhi dono axes better**: net +50.49, dd −98 (chhota loss + kam dd) — 10y bake #56 ke direction-consistent. Par n=26 — claim nahi, evidence-sirf.
+- **Trades rare (0.09/day vs 10y 0.16)** = 2010-15 genuinely low-vol era (VIX avg 14-16 vs 10y ~19); engine ke official gates (ADX≥20 + EMA/VWAP cross) us era me entries kam banate hain. Volatility-magnet 8th proof (engine-level): low-vol era = engine quiet.
+- **Debug seekh (2 galtiyan pakdi gayi, dono fix):** (1) ADX growing-window O(n²) — 200k bars ek saath = 2h+ hang; hamesha chunks me chalao. (2) dd regex negative sign miss — parse errors 60/60; `[+-]?[\d.]+` fix. Apples-to-apples validation: 10y 2410-bar slice = 4 trades vs proxy 1 trade — consistent with low-vol sach, data fault nahi.
+- **exp368 CORRECTION:** corrected RTH ET-filter se intraday break-ratio **1.29** hai (1.31 nahi — pehla run galat window me tha). Era-consistency conclusion (1.29 vs 1.43) unchanged.
+- Detail: harness/data/exp369_missingera_engine.json; rig: harness/exp369_missingera_engine.py.
