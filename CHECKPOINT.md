@@ -7698,3 +7698,17 @@ Same-era (2016–2025), 1-contract basis. IC = exp379 real-premium 1%-OTM $5-win
 - **SACH: IC jeeta — per-trade 6x, profit/DD 12x.** Par dono different animals: IC = har-din selling floor (structure edge proven), Bot = selective signals + 39 bakes (kam dd, kam tail-frequency).
 - **ACTION-ABLE (exp381 candidate):** (a) bot me IC overlay — signal-day pe bot trade, bina-signal-day pe vanilla IC (dono premium-selling, correlated but complementary); (b) IC ki margin-efficiency ~$400/condor = $10k pe 20+ condors/day, par tail-frequency 20x badhta hai — sizing rule pehle.
 Rig: harness/data/exp380_bot_vs_ic.json (source: exp379 + exp355 jsons)
+
+## EXP381 — HYBRID: bot signal-days + vanilla IC har din (user-approved) (Dec 16)
+Legs: bot = exp366 STRAD1_COMBO trade-event dump (BAKE #56, 397t, +17,057); IC = exp379 real-premium daily P&L (IC 1% OTM $5 wings). **Ek aur bug pakda:** exp379 ka daily_pnl pehle CHAARON strategies sum kar raha tha ($542k leg) — fix: sirf ic_1pct_w5. Ab IC-only same-window net $335,951 EXACT match exp379 aggregate.
+| Series | Net | Days | DD | Sharpe | Win-days |
+|---|---|---|---|---|---|
+| Bot only (369 signal-days) | $17,057 | 369 | −$2,819 | 1.67 | 39.8% |
+| IC only (har din) | $335,951 | 1,655 | −$1,460 | 10.96 | 75.2% |
+| H1 bot-day:bot, else:IC | $309,578 | 1,788 | −$2,097 | 8.13 | 67.8% |
+| **H2 stacked (IC har din + bot bhi)** | **$353,008** | 1,788 | −$2,228 | **8.97** | 72.4% |
+- **H1 IC-only se PEECHHE hai (−$26,373):** bot-signal days pe IC hi zyada kamata — bot ka signal filter IC ke liye value add NAHI karta.
+- **H2 = best net ($353k) aur bot ka contribution +$17,057 sirf ~$768 extra dd ke liye.** Har saal positive (weakest 2017 +$229).
+- **HONEST VERDICT:** hybrid ka fayda sirf STACKING hai (dono chalao), selection nahi. IC leg ke close-fill caveats (exp379) yahan bhi lagte hain — real-world haircut ~18% (costs) → H2 ~$290k. Bot ka asli value-abhi: paper-live me fills verify karna (10-din record chal raha hai).
+- DSR: 2 hybrid variants; legs pre-caveated. Correlation note: dono premium-selling — crash-day pe dono saath dukhi honge (H2 dd me already included).
+Rig: harness/exp381_hybrid.py; data: harness/data/exp381_hybrid.json

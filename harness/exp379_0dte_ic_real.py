@@ -112,6 +112,7 @@ def main():
     t0 = time.time()
     spot10, spot_close = spot_map_full()
     stats = defaultdict(lambda: {"n": 0, "pnl": 0.0, "wins": 0, "worst": 0.0, "max_gain": 0.0})
+    daily_pnl = defaultdict(float)
     files = sorted(glob.glob(os.path.join(FLOWDIR, "*.parquet")))
     print(f"{len(files)} files", flush=True)
     for f in files:
@@ -157,6 +158,8 @@ def main():
                 st["wins"] += 1 if pnl > 0 else 0
                 st["worst"] = min(st["worst"], pnl * 100)
                 st["max_gain"] = max(st["max_gain"], pnl * 100)
+                if etag == "ic_1pct_w5":
+                    daily_pnl[d] += pnl * 100
         print(f"{os.path.basename(f)} {time.time()-tt:.0f}s days={sum(1 for k in entries if k[1]==10)}", flush=True)
         del entries
         gc.collect()
@@ -174,6 +177,22 @@ def main():
            "entry_1000": {k: {kk: round(vv, 2) for kk, vv in v.items()} for k, v in agg.items()},
            "per_year": {k: {kk: round(vv, 2) for kk, vv in v.items()} for k, v in stats.items()},
            "wall_s": round(time.time() - t0, 1)}
+    ser = {k: round(v, 2) for k, v in sorted(daily_pnl.items())}
+    eq = 0.0
+    peak = 0.0
+    dd = 0.0
+    for v in ser.values():
+        eq += v
+        peak = max(peak, eq)
+        dd = min(dd, eq - peak)
+    pnl_list = list(ser.values())
+    import statistics as _st
+    sharpe = (_st.mean(pnl_list) / _st.pstdev(pnl_list)) * (252 ** 0.5) if _st.pstdev(pnl_list) else 0
+    out["daily_pnl"] = ser
+    out["cum_dd"] = round(dd, 2)
+    out["sharpe_daily"] = round(sharpe, 2)
+    out["days"] = len(ser)
+    print(f"IC 1%w5: cum_dd={dd:,.0f} sharpe={sharpe:.2f} days={len(ser)}", flush=True)
     with open(OUT, "w") as fh:
         json.dump(out, fh, indent=2)
     print("WROTE", OUT, flush=True)
