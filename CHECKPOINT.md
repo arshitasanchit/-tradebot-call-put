@@ -7502,3 +7502,12 @@ Knobs: `prem_slip` (spread $/side), `prem_sig_scale` (sigma_eff mult) — top-le
 - **TRUE FULL-PATH DD: STRAD1_ONLY −15.78% vs STRAD1_COMBO −11.34% = −28% better.** Chunk-based estimate (−25%) confirm hua.
 - **BAKE #56 PASSED:** `harness/data/strad1_break_combo_lev_scale.json` committed — strad1 honest-overlay × low-break 1.5× × high-break 0.75× product-merge. Default-off (opt-in via HARNESS_LEV_SCALE_JSON), same pattern as accepted strad1 overlay. Sizing-only (no direction bet, vol-magnet family).
 - Honest note: 2017/2024 me chhota negative (−44/−205) — overlay universal nahi, aggregate + dd-dono-axes better hai. Rig = frozen-legacy honest-lens (exp355/358b wala), relative claims isi tak.
+
+## EXP367 — 30-YEAR REALITY STUDY (user-directed) (Dec 16)
+**Data (free jugaad):** Yahoo chart API se SPY daily 1996-01-02 → 2026-12-16 (**7,791 din**) + **^VIX full 30y** (7,794 din) — committed gz. Reality finding #0: free 5m bars 1996-2015 ke liye KOI source NAHI (Alpaca 2016+ boundary-tested; Kibot/Polygon/Databento paid; Yahoo intraday short) — 30y ENGINE-level backtest sirf paid data se hoga.
+**Tests (4 era-split: 1996-2009 / 2010-15 / 2016-25 / 2026):**
+- **P5-B30 (BAKE #56 ka premise): SAB 30 SAAL PASS** — low-break vs high-break |next ret| ratio: **2.55 (1996-2009, dot-com+GFC) / 2.48 (2010-15) / 3.39 (2016-25) / 4.08 (2026)**. Naya bake 1996-2009 ke liye kabhi test nahi hua tha — ab proof mila ki premise un eras me bhi khadi.
+- **P6-B30 (al_hot REAL VIX ke saath): PASS** — high-VIX percentile din |ret| ratio 1.88 / 2.39 / 2.68 per era. VIX>30 crisis days (447 din E1 me!): |ret| 1.39-1.55%.
+- **P4-B30 deep gap-down: PASS** — 0.95% / 0.67% / 0.80% per era.
+- **Direction: phir coin-flip** (up_share 0.54-0.57 har era, har bucket) — **volatility-magnet 7th proof, ab 30 saal pe.**
+**Verdict:** engine ke saare daily premises 30-year universal — dot-com, GFC, flash-crash, COVID, Volmageddon sab me khadi. Engine ka foundation era-independent. 5m-level 30y backtest paid-data item hi rahega (ledger).

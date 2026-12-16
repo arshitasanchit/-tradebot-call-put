@@ -1,0 +1,136 @@
+{
+ "n_days": 7791,
+ "eras": {
+  "E1_1996-2009": {
+   "P5_break": {
+    "low_break": {
+     "n": 367,
+     "next_absret_med_pct": 1.015
+    },
+    "high_break": {
+     "n": 618,
+     "next_absret_med_pct": 0.398
+    },
+    "ratio_low_over_high": 2.55,
+    "low_break_continuation": 0.572
+   },
+   "P6_vix": {
+    "low_vix": {
+     "n": 1266,
+     "next_absret_med_pct": 0.494
+    },
+    "high_vix": {
+     "n": 1170,
+     "next_absret_med_pct": 0.931
+    },
+    "ratio_high_over_low": 1.88
+   },
+   "P4_deep_gap_dn": {
+    "n": 467,
+    "next_absret_med_pct": 0.947
+   },
+   "VIX_gt_30": {
+    "n": 447,
+    "next_absret_med_pct": 1.394,
+    "up_share": 0.544
+   }
+  },
+  "E2_2010-2015": {
+   "P5_break": {
+    "low_break": {
+     "n": 135,
+     "next_absret_med_pct": 0.722
+    },
+    "high_break": {
+     "n": 336,
+     "next_absret_med_pct": 0.292
+    },
+    "ratio_low_over_high": 2.48,
+    "low_break_continuation": 0.511
+   },
+   "P6_vix": {
+    "low_vix": {
+     "n": 650,
+     "next_absret_med_pct": 0.366
+    },
+    "high_vix": {
+     "n": 404,
+     "next_absret_med_pct": 0.877
+    },
+    "ratio_high_over_low": 2.39
+   },
+   "P4_deep_gap_dn": {
+    "n": 197,
+    "next_absret_med_pct": 0.67
+   },
+   "VIX_gt_30": {
+    "n": 102,
+    "next_absret_med_pct": 1.384,
+    "up_share": 0.569
+   }
+  },
+  "E3_2016-2025": {
+   "P5_break": {
+    "low_break": {
+     "n": 192,
+     "next_absret_med_pct": 1.042
+    },
+    "high_break": {
+     "n": 621,
+     "next_absret_med_pct": 0.308
+    },
+    "ratio_low_over_high": 3.39,
+    "low_break_continuation": 0.562
+   },
+   "P6_vix": {
+    "low_vix": {
+     "n": 1046,
+     "next_absret_med_pct": 0.33
+    },
+    "high_vix": {
+     "n": 782,
+     "next_absret_med_pct": 0.886
+    },
+    "ratio_high_over_low": 2.68
+   },
+   "P4_deep_gap_dn": {
+    "n": 332,
+    "next_absret_med_pct": 0.796
+   },
+   "VIX_gt_30": {
+    "n": 152,
+    "next_absret_med_pct": 1.546,
+    "up_share": 0.539
+   }
+  },
+  "E4_2026-partial": {
+   "P5_break": {
+    "low_break": {
+     "n": 24,
+     "next_absret_med_pct": 1.018
+    },
+    "high_break": {
+     "n": 35,
+     "next_absret_med_pct": 0.249
+    },
+    "ratio_low_over_high": 4.08,
+    "low_break_continuation": 0.583
+   },
+   "P6_vix": {
+    "low_vix": {
+     "n": 73,
+     "next_absret_med_pct": 0.444
+    },
+    "high_vix": {
+     "n": 91,
+     "next_absret_med_pct": 0.632
+    },
+    "ratio_high_over_low": 1.42
+   },
+   "P4_deep_gap_dn": {
+    "n": 35,
+    "next_absret_med_pct": 0.566
+   }
+  }
+ }
+}
