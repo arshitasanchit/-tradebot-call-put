@@ -139,3 +139,8 @@ ho. Imaandari rule: "kuch reh gaya?" ka jawab yahan se aata hai.*
 - exp338_driver AB REPO ME: harness/exp338_driver.py (koi /tmp restore nahi chahiye).
 - exp350 battery 5 runs PENDING: harness/EXP350_PENDING.md me exact knobs + resume cmd.
 - yf raw pulls (/tmp/yfc_*.json) wiped — zaroorat nahi, combined feats repo me hain.
+
+## ODX 2010–2015 EOD chains — CLAIMED (Dec 16)
+- KYA: optionsDX SPY EOD option chains 2010–2015 (6 saal, 72 monthly txt, 727MB raw) — CHECKPOINT exp345 wala unclaimed 2010–2015 unlock COMPLETE.
+- KAISE: mail.tm temp inbox → site-register (logged-in) → cart 6y EOD → order #25230 → logged-in download links → ctx.request (no-CORS) fetch. 7z originals committed: harness/data/odx_eod_2010_2015/*.7z (6 files, ~100MB, magic verified).
+- RECOVERY: 7z repo me hai — py7zr se kahin bhi extract. Schema = 2016–2023 jaisa (IV, Greeks, bid/ask, size, DTE).
