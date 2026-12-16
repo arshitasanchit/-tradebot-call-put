@@ -7636,3 +7636,19 @@ Data-hunt (DATA_SOURCES.md) ke do bade datasets ka full-length directional backt
 **HONEST NOTE (zaroori):** ye test GEX ko *directional spot signal* ke liye tha. GEX ka asli dawa hamare 0DTE straddle bot ke liye **regime filter** hai (pin-regime me credit spreads / unpin me avoid). Wo alag sawaal hai → exp377 candidate: GEX overlay official stack pe (exp338 driver, HARNESS_LEV_SCALE_JSON lens).
 Seekh: (1) per-day strike-maps kabhi cross-year retain na karo; (2) max-OI-strike fallback spot ~theek hai par underlying file se better; (3) PCR_OI<1 is almost always true — koi edge nahi.
 Rig: harness/exp376_gex_full_backtest.py; data: harness/data/exp376_gex_full_backtest.json
+
+## EXP377 — REMAINING DATASETS FULL BACKTEST: QQQ/IWM chains + 1m intraday + whale-proxy (user-directed) (Dec 16)
+User order: "jo jo download kiya sabka backtest, kuch miss na ho." exp376 ke baad jo bacha tha wo sab test kiya. 126s total, memory-safe (exp376 rules).
+- **QQQ EOD chains 2011–2025 (3,700d):** B&H **$107,657** | best challenger GEX>0 long $38,160 | walls/PCR sab $9–12k. **0/6 beat B&H.**
+- **IWM EOD chains 2008–2025 (4,509d):** B&H **$33,887** | GEX>0 long $32,382 (paas par haar) | baaki $9–10k. **0/6 beat B&H.**
+- **SPY 1-min intraday (2016-12–2025, 2,281d):** morning (09:30–11:00 ET) option volume → afternoon SPY (repo 5m csv se PM return).
+  | Test | Final | Baseline (har din PM long) $12,976 |
+  |---|---|---|
+  | AM PCR>1 → long PM | $13,850 | +6.7% / 9y = NOISE, edge nahi |
+  | AM PCR<1 → long PM | $8,187 | ❌ haar (P2 ka inverse) |
+  | AM vol spike → long PM | $9,455 | ❌ |
+  | AM PCR<1 → long next day | $10,573 | ❌ |
+- **whale-options PROXY (daily 1m vol):** spike>2x → next-day long $9,903 ❌ | panic-day avoid $12,967 vs $12,976 baseline = ZERO benefit. (Honest: asli whale engine ko tick prints chahiye — sweeps 1m bars me dikhte hi nahi; ye proxy uski极限 hai.)
+
+**FINAL VERDICT (exp376+377): data-hunt ka HAR dataset ab backtested — GEX, walls, PCR (OI+volume), intraday flow, whale-proxy — 21+ variants, TEENO tickers (SPY/QQQ/IWM), 2008–2025: EK BHI edge nahi, sab B&H se peeche ya noise-level.** DSR (exp371) caveat: 26 variants is round me. Ye datasets ab bot ke liye LIVE CONTEXT (GEX walls regime-labelling, live chain quotes) me theek hain — standalone alpha source NAHI.
+Rig: harness/exp377_remaining_backtest.py; data: harness/data/exp377_remaining_backtest.json

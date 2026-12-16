@@ -1,10 +1,10 @@
 {
  "_comment": "MACHINE-READABLE STATE \u2014 HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp376",
- "next_exp": "exp377",
- "last_round_name": "exp376-gex-full-backtest",
+ "last_exp": "exp377",
+ "next_exp": "exp378",
+ "last_round_name": "exp377-remaining-backtest",
  "last_round_commit": "b2bd3a5",
- "last_housekeeping": "exp376: imported GEX/flow datasets full 18y/11.5y directional backtest \u2014 0/7 beat B&H; OOM fix (per-day feature extraction, 113s run)",
+ "last_housekeeping": "exp377: QQQ/IWM chains + 1m intraday + whale-proxy backtest \u2014 0 edge kahin; data-hunt datasets AB SAB tested (exp376+377)",
  "official_baseline": {
   "trades": 94,
   "net": 2132.4,
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala \u2014 official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "exp377 (user-directed candidates): GEX regime-filter overlay on official stack (exp338 driver + HARNESS_LEV_SCALE_JSON), ya GEX walls ke saath 0DTE entry gate; live bot 10-din record continue",
+ "next_action": "exp378 candidates: GEX walls ko bot me REGIME-LABEL context ke roop me (alpha nahi), ya live bot 10-din record continue; user direction",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
