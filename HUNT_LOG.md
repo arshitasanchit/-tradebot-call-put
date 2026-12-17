@@ -90,3 +90,28 @@ Rules baked: 1-day lag on close-signals (MAHA-SEEKH #10), costs 1bp/side, stress
 | COMBO half | +6,901 | −3,137 | 0.78 | ❌ |
 
 **SACH-1 final stack = engine (0DTE 15:00) + artificial wings (3x stop, loser buyback) + intraday-only + 200DMA skip gate. Contango/PCR/52w/VIX-dip sab reject.**
+
+## exp391+392: hunt ROUND 2 (17 fresh systems) — 0 beats
+| System | Result |
+|---|---|
+| CNN FNG fear<15 buy | Sharpe 0.11 ❌ (6y) |
+| CNN FNG greed>80 long | ❌ |
+| Bollinger %B<0.05 buy | Sharpe 0.40 ❌ |
+| Bollinger breakout ride | −12.7% ❌ |
+| Keltner trend | −71.2% ❌ |
+| Williams %R(14) buy | Sharpe 0.66 ❌ (best of round) |
+| VIX/VIX3M>1.2 long 5d | ❌ |
+| 3-down-streak buy | ❌ |
+| Short-the-rip RSI2>95 | ❌ (2 trades) |
+| 5-day-low pullback | Sharpe 0.66 ❌ |
+| Tue→Fri day-of-week | ❌ |
+| Regime 1.5x (mom+VIX<20) | ❌ |
+| Pre-FOMC drift (Fed parse) | **−23.2%** ❌ — famous anomaly dead in 30y |
+| Day-before-FOMC | ❌ |
+| OPEX week long | −61.8% ❌ |
+| Halloween (Nov-Apr) | CAGR 5.65 ≈ B&H-lite ❌ |
+| Turn-of-quarter | Sharpe 0.40 ❌ |
+
+### SERIES TOTAL: ~57 systems tested across 6 rounds. ZERO beat bot (Sharpe 1.67).
+Sources harvested (legal only — dark web REFUSED): GitHub awesome-quant/awesome-systematic-trading/pyne/Vibe-Trading, Connors/Raschke/Crabel/Fisher/Turtle/Zweig/Sinclair books, Reddit-claim classics, Fed website (FOMC), CBOE indices, CNN FNG, own options chains.
+Remaining honest avenues: (a) bot-leg daily overlay proof (engine re-run needed), (b) 0DTE 1m micro-variants (2.1GB data re-download needed), (c) 10-day live validation record.

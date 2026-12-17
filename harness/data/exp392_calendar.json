@@ -1,0 +1,49 @@
+{
+ "BnH_30y": {
+  "total_return_pct": 1012.3,
+  "cagr_pct": 8.1,
+  "max_dd_pct": -56.5,
+  "sharpe": 0.5,
+  "trades": 1
+ },
+ "_fomc_days_found": 146,
+ "I1_PRE_FOMC_day_long": {
+  "total_return_pct": -23.2,
+  "cagr_pct": -0.85,
+  "max_dd_pct": -27.9,
+  "sharpe": -0.32,
+  "trades": 292
+ },
+ "I2_DAY_BEFORE_FOMC_long": {
+  "total_return_pct": 11.6,
+  "cagr_pct": 0.36,
+  "max_dd_pct": -7.9,
+  "sharpe": 0.15,
+  "trades": 292
+ },
+ "I3_OPEX_week_long": {
+  "total_return_pct": -61.8,
+  "cagr_pct": -3.06,
+  "max_dd_pct": -73.2,
+  "sharpe": -0.34,
+  "trades": 726
+ },
+ "I4_HALLOWEEN_nov_apr": {
+  "total_return_pct": 447.5,
+  "cagr_pct": 5.65,
+  "max_dd_pct": -34.9,
+  "sharpe": 0.47,
+  "trades": 63
+ },
+ "I5_TURN_OF_QUARTER": {
+  "total_return_pct": 72.6,
+  "cagr_pct": 1.78,
+  "max_dd_pct": -8.9,
+  "sharpe": 0.4,
+  "trades": 249
+ },
+ "_meta": {
+  "beat_bar": "sharpe>1.67 on >=10y",
+  "rig": "1-day lag, 1bp costs"
+ }
+}
