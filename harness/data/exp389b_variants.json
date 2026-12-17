@@ -1,0 +1,34 @@
+{
+ "W0_SHORT_PUT_3pct": {
+  "weeks": 611,
+  "total_return_pct": 54.9,
+  "cagr_pct": 3.79,
+  "sharpe_ann": 1.07,
+  "max_dd_pct": -11.3,
+  "win_pct": 95.9
+ },
+ "W1_PUT_ABOVE_200DMA": {
+  "weeks": 432,
+  "total_return_pct": 37.7,
+  "cagr_pct": 3.93,
+  "sharpe_ann": 4.69,
+  "max_dd_pct": -0.4,
+  "win_pct": 99.3
+ },
+ "W2_PUT_CONTANGO": {
+  "weeks": 472,
+  "total_return_pct": 43.0,
+  "cagr_pct": 4.02,
+  "sharpe_ann": 2.46,
+  "max_dd_pct": -4.2,
+  "win_pct": 98.7
+ },
+ "W3_SHORT_STRANGLE_3pct": {
+  "weeks": 420,
+  "total_return_pct": 80.6,
+  "cagr_pct": 7.59,
+  "sharpe_ann": 1.91,
+  "max_dd_pct": -4.3,
+  "win_pct": 93.3
+ }
+}

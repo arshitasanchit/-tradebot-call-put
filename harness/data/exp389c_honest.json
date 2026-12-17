@@ -1,0 +1,53 @@
+{
+ "H0_PUT_3pct": {
+  "weeks": 811,
+  "total_return_pct": 957.1,
+  "cagr_pct": 16.32,
+  "sharpe_ann": 1.26,
+  "max_dd_pct": -43.4,
+  "win_pct": 94.1,
+  "avg_prem_usd": 51.2
+ },
+ "H1_PUT_ABOVE_200DMA": {
+  "weeks": 660,
+  "total_return_pct": 292.5,
+  "cagr_pct": 11.37,
+  "sharpe_ann": 1.06,
+  "max_dd_pct": -45.5,
+  "win_pct": 95.5,
+  "avg_prem_usd": 44.1
+ },
+ "H2_PUT_CONTANGO": {
+  "weeks": 751,
+  "total_return_pct": 312.1,
+  "cagr_pct": 10.3,
+  "sharpe_ann": 1.02,
+  "max_dd_pct": -44.9,
+  "win_pct": 94.5,
+  "avg_prem_usd": 38.6
+ },
+ "_worst_H1": {
+  "2020-02-28 00:00:00": -2639.0,
+  "2011-09-30 00:00:00": -946.0,
+  "2022-01-21 00:00:00": -1129.0,
+  "2020-10-30 00:00:00": -762.0
+ },
+ "H3_PUT_2pct_ABOVE200": {
+  "weeks": 660,
+  "total_return_pct": 357.8,
+  "cagr_pct": 12.73,
+  "sharpe_ann": 1.07,
+  "max_dd_pct": -49.3,
+  "win_pct": 92.0,
+  "avg_prem_usd": 47.3
+ },
+ "H4_PUT_4pct_ABOVE200": {
+  "weeks": 660,
+  "total_return_pct": 244.3,
+  "cagr_pct": 10.23,
+  "sharpe_ann": 1.04,
+  "max_dd_pct": -41.4,
+  "win_pct": 96.8,
+  "avg_prem_usd": 38.4
+ }
+}

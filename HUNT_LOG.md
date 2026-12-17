@@ -47,3 +47,35 @@ Rules baked: 1-day lag on close-signals (MAHA-SEEKH #10), costs 1bp/side, stress
 3. Reddit r/algotrading / r/quant top strategy threads harvest → test
 4. MA 50/200 + VIX-contango COMBO overlay (dd-stack idea)
 5. Bot ke signals pe 200DMA position-sizer (bot quality × regime filter)
+
+## exp388 battery C+D (round 3) — 14 fresh systems, ZERO beats
+| System | Result |
+|---|---|
+| Dual momentum SPY/IEF (FIXED) | +95.5%, CAGR 2.52 ❌ |
+| Low-vol rotation SPY/QQQ (FIXED) | +394.7%, Sharpe 0.45 ❌ |
+| PCR OI-ratio >1.7 (own chains, 17y) | +460%, CAGR 10.1, dd −25.5, Sharpe 0.8 — best non-B&H so far, still ❌ (Sharpe<1.67) |
+| PCR OI z-score >2 | +13.1% ❌ |
+| MA200 AND VIX contango | +174% ❌ |
+| 52-week-high momentum | +184% ❌ |
+| RSI3 / RSI4 (200DMA + time stop) | +37% / +12.9% ❌ |
+| VIX>30 dip buy 10d | +197.4%, dd −46.1 ❌ |
+| Initial-balance breakout (5m, 10y, 2392t) | −36.9% ❌ |
+| Gap-fill fade (5m, 421t) | −8.6% ❌ |
+
+## exp389 weekly short-premium family (own chains 2008-2025, honest: Friday-expiry only, short@bid, $2.60 RT comm, cash-secured)
+- 3 bugs self-caught (MAHA-SEEKH #12): (a) row-group 0 only = half of 2016+ data missing; (b) non-Friday expirations exited at stale close; (c) regime filter applied on EXPIRY date = lookahead — fake Sharpe 5.5/dd −0.4% destroyed after fix.
+| Variant | Result |
+|---|---|
+| Short 3% put, always | CAGR 16.3, Sharpe 1.26, dd −43.4 ❌ |
+| Short 3% put + above 200DMA | CAGR 11.4, Sharpe 1.06, dd −45.5 ❌ (COVID week −$2,639) |
+| Short 3% put + contango | CAGR 10.3, Sharpe 1.02, dd −44.9 ❌ |
+| Short 2%/4% put + 200DMA | Sharpe 1.07 / 1.04, dd −49/−41 ❌ |
+- SEEKH: weekly short puts = vol-risk-premium chhota hai + tail dd bhaari. Bot ka 0DTE same-day flat hi behtar hai.
+
+### Series total: 40+ systems tested, ZERO beats bot (Sharpe 1.67 honest bar).
+
+### Queue (next rounds)
+1. Bot × 200DMA position-sizer (stack overlay, not standalone)
+2. PCR OI 1.7 as bot regime overlay (corr test pehle)
+3. Reddit r/algotrading/quant harvest round
+4. OptionsDX-style 0DTE 1-min datasets 2014-2025: 0DTE short strangle with 2/3x stop variants (fill-honest)

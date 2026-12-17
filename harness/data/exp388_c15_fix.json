@@ -1,0 +1,16 @@
+{
+ "C1_DUAL_MOM_25y_FIXED": {
+  "total_return_pct": 95.5,
+  "cagr_pct": 2.52,
+  "max_dd_pct": -35.1,
+  "sharpe": 0.29,
+  "trades": 308
+ },
+ "C5_LOWVOL_ROT_25y_FIXED": {
+  "total_return_pct": 394.7,
+  "cagr_pct": 6.12,
+  "max_dd_pct": -43.5,
+  "sharpe": 0.45,
+  "trades": 125
+ }
+}
