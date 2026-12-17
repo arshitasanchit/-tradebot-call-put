@@ -185,3 +185,9 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Full shortfall audit: 121 channels vs YouTube apne declared video-counts → **ZERO shortfall, sab poore**.
 - Transcript retry pass: +6,043 recover → **FINAL corpus 16,317 transcripts (671MB raw, 3 gzip parts)**. Sirf ~2,172 videos caption-less (verified dono routes se) — true floor.
 ### 124-channel sweep: 100% COMPLETE. 18,559 videos listed, 16,317 transcripts, ~2,200 truly unreadable.
+
+## exp401: AUTO-SYNC LIVE (GitHub Actions cron) — "YouTube ka Chuma" ab apne aap chalta hai
+- harness/yt_sync.py: incremental sync (manifest-based: sirf NEW videos, no-caption weekly retry, tarball rebuild >=100 new)
+- .github/workflows/yt_sync.yml: DAILY 04:30 UTC auto-run + manual dispatch + auto-commit
+- Manifest seeded: 123 handles, 121 resolved, 18,817 videos, corpus 16,957 transcripts
+- Naye session me kuch auto nahi hota (sandbox wipe) — lekin ab repo khud roz sync karta hai chahe session na khule
