@@ -115,3 +115,19 @@ Rules baked: 1-day lag on close-signals (MAHA-SEEKH #10), costs 1bp/side, stress
 ### SERIES TOTAL: ~57 systems tested across 6 rounds. ZERO beat bot (Sharpe 1.67).
 Sources harvested (legal only — dark web REFUSED): GitHub awesome-quant/awesome-systematic-trading/pyne/Vibe-Trading, Connors/Raschke/Crabel/Fisher/Turtle/Zweig/Sinclair books, Reddit-claim classics, Fed website (FOMC), CBOE indices, CNN FNG, own options chains.
 Remaining honest avenues: (a) bot-leg daily overlay proof (engine re-run needed), (b) 0DTE 1m micro-variants (2.1GB data re-download needed), (c) 10-day live validation record.
+
+## exp393: hunt ROUND 3 full power (10 systems incl. REAL CBOE option indices) — 0 beats
+| System | Result |
+|---|---|
+| **CBOE PUT index (real put-writing, 1991-2026, 35y)** | **CAGR 17.05%, Sharpe 0.69, dd −37.1%** — world's best CAGR seen, par Sharpe bot se 2.4x kam |
+| CBOE BXM covered call (24y) | CAGR 5.9, Sharpe 0.49 ❌ |
+| PUT + 200DMA gate | dd −18.9 (aadha), Sharpe 0.63 — exp390 pattern confirm |
+| 99y SPX: dip-5%-week | Sharpe 0.10 ❌ |
+| 99y: TSM 12m | ≈B&H ❌ |
+| 99y: golden cross 50/200 | ≈B&H ❌ |
+| 99y: January barometer | ≈B&H ❌ |
+| Intraday: big-down-day follow | +6.3% 10y ❌ |
+| Intraday: last-hour drift | ❌ |
+
+### SERIES TOTAL: ~67 systems, 7 rounds, ZERO beats bot (Sharpe 1.67).
+WORLD BENCHMARK (honest table): B&H 99y CAGR 6.25/dd −86 | CBOE PUT 35y CAGR 17.05/dd −37 | Bot 12y CAGR ~8.7/dd −11.3/Sharpe 1.67 — bot best risk-adjusted.

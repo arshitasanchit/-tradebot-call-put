@@ -1,0 +1,82 @@
+{
+ "J1_CBOE_PUT": {
+  "start": "1991-08-07",
+  "days": 5027,
+  "cagr_pct": 17.05,
+  "sharpe": 0.69,
+  "max_dd_pct": -37.1
+ },
+ "J1_CBOE_BXM": {
+  "start": "2002-03-25",
+  "days": 6221,
+  "cagr_pct": 5.92,
+  "sharpe": 0.49,
+  "max_dd_pct": -40.1
+ },
+ "J2_PUT_200DMA_gated": {
+  "cagr_pct": 12.76,
+  "sharpe": 0.63,
+  "max_dd_pct": -18.9
+ },
+ "J3_BnH_99y": {
+  "total_return_pct": 39386.9,
+  "cagr_pct": 6.25,
+  "max_dd_pct": -86.2,
+  "sharpe": 0.42,
+  "trades": 1
+ },
+ "J4_dip5pct_week_99y": {
+  "total_return_pct": 67.7,
+  "cagr_pct": 0.53,
+  "max_dd_pct": -65.9,
+  "sharpe": 0.1,
+  "trades": 607
+ },
+ "J5_TSM_12m_99y": {
+  "total_return_pct": 19786.9,
+  "cagr_pct": 5.51,
+  "max_dd_pct": -44.5,
+  "sharpe": 0.48,
+  "trades": 405
+ },
+ "J6_golden_cross_99y": {
+  "total_return_pct": 40807.7,
+  "cagr_pct": 6.29,
+  "max_dd_pct": -49.1,
+  "sharpe": 0.52,
+  "trades": 101
+ },
+ "J7_january_barometer_99y": {
+  "total_return_pct": 67273.8,
+  "cagr_pct": 6.83,
+  "max_dd_pct": -89.0,
+  "sharpe": 0.44,
+  "trades": 421
+ },
+ "J8_placeholder_skip": {
+  "total_return_pct": 39386.9,
+  "cagr_pct": 6.25,
+  "max_dd_pct": -86.2,
+  "sharpe": 0.42,
+  "trades": 1,
+  "note": "presidential-cycle dropped (leak-prone)"
+ },
+ "K1_big_down_follow": {
+  "trades": 49,
+  "win_pct": 63.3,
+  "total_return_pct": 6.3,
+  "avg_trade_pct": 0.142,
+  "max_dd_pct": -8.0
+ },
+ "K2_last_hour_drift": {
+  "trades": 2507,
+  "win_pct": 51.7,
+  "total_return_pct": -10.3,
+  "avg_trade_pct": -0.003,
+  "max_dd_pct": -17.7
+ },
+ "_meta": {
+  "beat_bar": "sharpe>1.67",
+  "rig": "1-day lag, 1bp costs"
+ }
+}
