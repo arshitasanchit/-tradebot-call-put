@@ -1,6 +1,8 @@
 name: yt_stt (audio->text for captionless videos)
 
 on:
+  schedule:
+    - cron: "0 16 * * *"   # daily 16:00 UTC (raat 9:30 IST) - auto STT batch
   workflow_dispatch:
     inputs:
       batch:
