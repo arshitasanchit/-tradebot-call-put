@@ -25,6 +25,7 @@ ENTRY_H, ENTRY_M = 15, 0
 FLAT_H, FLAT_M = 15, 55
 STOP_MULT = 3.0
 OTM = 0.995
+REGIME_GATE_200DMA = True
 
 
 def log_event(event, **kw):
@@ -61,8 +62,29 @@ def pick_strike(broker, expiry, right, target, spot):
     return None, None, 0.0
 
 
+def below_200dma(broker):
+    try:
+        bars = broker.get_bars(broker.underlying, timeframe="1Day", limit=300)
+        closes = [b.close for b in bars]
+        if len(closes) < 210:
+            return False
+        dma = sum(closes[-200:]) / 200.0
+        spot = closes[-1]
+        below = spot < dma
+        log_event("regime_gate", spot=round(spot, 2), dma200=round(dma, 2), below=below)
+        return below
+    except Exception as exc:
+        log_event("regime_gate_error", error=str(exc)[:150])
+        return False
+
+
 def enter_strangle(broker, st, today):
     spot = broker._spot_price()
+    if REGIME_GATE_200DMA and below_200dma(broker):
+        log_event("entry_skip", reason="below_200dma_gate", spot=spot)
+        st["last_entry"] = today.isoformat()
+        save_state(st)
+        return False
     target = int(round(spot * OTM))
     ymd_ex = today.isoformat()
     legs = {}

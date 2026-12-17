@@ -79,3 +79,14 @@ Rules baked: 1-day lag on close-signals (MAHA-SEEKH #10), costs 1bp/side, stress
 2. PCR OI 1.7 as bot regime overlay (corr test pehle)
 3. Reddit r/algotrading/quant harvest round
 4. OptionsDX-style 0DTE 1-min datasets 2014-2025: 0DTE short strangle with 2/3x stop variants (fill-honest)
+
+## exp390: SACH-1 COMBO (seekh-combine) — overlays on honest 0DTE 15:00 family (1424d, comm incl, 1-day lag)
+| Overlay | Net | DD | Sharpe | Verdict |
+|---|---|---|---|---|
+| BASE (engine+wings+intraday-only) | +8,426 | −4,683 | 0.77 | — |
+| 200DMA half-size | +8,201 | −3,203 | 0.88 | pass (net−2.7%, dd−32%) |
+| **200DMA SKIP below** | +7,977 | **−2,369** | **0.92** | **ADOPTED → rule12 bake, ic_paper.py gate** |
+| VIX contango half | +6,748 | −4,651 | 0.67 | ❌ net −20% |
+| COMBO half | +6,901 | −3,137 | 0.78 | ❌ |
+
+**SACH-1 final stack = engine (0DTE 15:00) + artificial wings (3x stop, loser buyback) + intraday-only + 200DMA skip gate. Contango/PCR/52w/VIX-dip sab reject.**
