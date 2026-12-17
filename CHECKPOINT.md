@@ -7794,3 +7794,17 @@ Model: base (exp384b corrected) / comm (−$2.60 = 4 legs × $0.65) / stress (sh
 SAB variants stress pe negative (best −$4.1k, worst w10_995_h10 −$27.8k). Comm-level pe bhi 4/10 saal negative (2017/22/23/24).
 **VERDICT (FINAL, IC case CLOSED): IC ka edge fill-quality ke pura bharosa hai — mid pe mile to ~$3/condor, taker-fill pe LOSS. 4 legs ka spread+slippage $5.9 ke thin edge ko kha jaata hai. LIVE ME IC ADD NAHI KARNA. Bot akela ($43/trade, mota edge) hi proven hai; stack ka +$14.8k IC-portion live me negative ban sakta hai. Agar kabhi try kare = paper-only, limit-mid fills, 1 condor/din.** MAHA-SEEKH #9: thin-edge strategies (per-trade < $10) ko stress-fill test ke bina live mat lao; 4-leg spread trades me fill-model = backtest ka sabse bada fantasy lever.
 Rig: harness/exp384c_costs.py; data: harness/data/exp384c_costs.json
+
+## EXP385 — ARTIFICIAL WINGS (USER KA IDEA): REAL IC SE BEHTAR, STRESS-PROOF (Dec 17)
+Idea: wings kharido mat — naked strangle becho, CODE wing bane (premium-stop: short leg 2x/3x hone pe usi 1m bar me buy-back). 12y real 1m data, comm $0.65/leg, stress-fill (buy-back bar ke HIGH pe).
+**p995_h15 (0.5% OTM, 15:00), 12y:**
+| Variant | Net | Avg | Worst |
+|---|---|---|---|
+| Naked (no wings) | +$8,065 | $4.97 | −$1,839 |
+| Real IC (exp384c comm) | +$4,724 | $3.32 | −$634 |
+| **Artificial stop3_loser (comm)** | **+$6,835** | $4.21 | −$1,839 |
+| Real IC (STRESS) | −$6,380 ❌ | −$4.48 | −$634 |
+| **Artificial stop3_loser (STRESS)** | **+$6,120** ✅ | $3.77 | −$1,839 |
+**p995_h10: stop2_loser_comm +$7,570, worst −$3,739→−$983 (tail 3.8x cut).**
+Kyun jeeta: (1) sirf 2 legs = aadha fill-slippage, (2) wing-ka-paisa sirf tab jab zaroorat, (3) stop exits bharosemand fill pe (stop2_both worst — whipsaw). **VERDICT: user ka artificial-wing idea real IC ko har fill-model me hara diya. IC ki jagah ye version test hota to stack ka IC-hissa zinda rehta. Par per-trade ab bhi patla ($3.8-4.2 < $10) — MAHA-SEEKH #9 lagu: sirf paper-test ke baad hi live consideration.** 2 script bugs khud pakde (entries-key collision h10/h15; hh None tag) — final run verified.
+Rig: harness/exp385_artificial_wings.py; data: harness/data/exp385_artificial_wings.json
