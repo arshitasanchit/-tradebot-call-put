@@ -7818,3 +7818,15 @@ Rounds 1-20: GitHub (awesome-systematic-trading 16k⭐, Vibe-Trading 40k⭐, vol
 **99y:** 200DMA 6.92% CAGR vs B&H 6.25% (dd −51.6 vs −86.2) = sirf dd-reducer, alpha nahi. Turn-of-month 99y me 7.6% CAGR par recent25y me 4.03% — era-specific (MAHA-SEEKH pattern #5 wala).
 **VERDICT: 25 rounds me EK bhi strategy bot (Sharpe 1.67) ya stack ko beat nahi kar payi. 200DMA = honorable mention (dd-halver overlay, future research). MAHA-SEEKH #10: naya system aaye to pehle 1-day-lag lookahead check — warna har daily-strategy backtest jhootha hi niklega (200DMA ka 414,000,000% jhooth dekh liya).**
 Rig: harness/exp386_autopilot.py; data: harness/data/exp386_autopilot.json
+
+### EXP386b — ROUND 2: jo pehle test NAHI hue, ab test hue (Dec 17)
+User ne sahi challenge kiya ("sab check kiya? itni jaldi?"). 6 hunted-but-untested ideas ka honest test:
+| Strategy | 25y net | CAGR | DD | Verdict |
+|---|---|---|---|---|
+| Raschke Holy Grail (ADX14>30 + 20EMA pullback) | +13.8% | 0.48% | −2.8% | ❌ dead capital (27 trades) |
+| Fisher ACD | −92.7% | −9.29% | −95.5% | ❌ tabah |
+| VIX/VIX3M contango (CBOE VIX3M fetch fixed) | +240.7% | 7.38% | −34.8% | ⚠️ B&H se CAGR better (+1.4pt), dd kam — candidate #2, par bot se door |
+| Pairs SPY/QQQ z-60 | −58.9% | −3.5% | −60.2% | ❌ |
+| Zweig breadth thrust | SKIPPED | — | — | breadth_10y.json.gz = SECTOR prices (XLK/XLF), adv/decline data nahi — false-nahi-sikhaane ke liye khula chhoda |
+| PCR contrarian | SKIPPED | — | — | data available nahi tha is round me |
+**Total ab tak: 15 systems tested, 0 beats bot. Sirf 200DMA (dd-halver) + VIX-contango (CAGR +1.4pt, dd −35%) honorable.** Rig: harness/exp386b_round2.py; data: harness/data/exp386b_round2.json
