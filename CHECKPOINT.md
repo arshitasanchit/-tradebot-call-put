@@ -7750,3 +7750,14 @@ SPX 1927-2026 daily pe engine ke core daily premises ka era-split:
 - Direction up_share: 0.50–0.54 har era = coin-flip (7th-99y proof).
 - **Danger days (|ret|>1.5%) share: 1927-49 = 22.5%, 2000-15 = 16.0%, 2016-26 = 11.9% — IC sizing ka era-context.**
 **SYNTHESIS (deep-analysis decision): engine ki PREMISE 99y universal hai, par engine ka RESULT chhota (10y rig $17k); IC ka RESULT bada (12y $336k) par edge sirf 0DTE-era me. Jugad: engine ka vol-magnet premise (low-break din = 2-3x bada agla move) IC ka DANGER-FILTER hai — us din IC chhota/avoid. Ye exp383 ka design: IC runner + engine-premise vol-gate.**
+
+## EXP383 — WATCHMAN + IC GATE: HYPOTHESIS REJECTED (user-directed) (Dec 16)
+User asked: "watchman+IC combo 10y backtest kiya?" Nahi tha — ab kiya. Gate: day-t 20-day low-break → day-(t+1) danger → IC skip/half (premise exp382-addendum se, 99y-verified).
+| Variant | Net | DD | Sharpe | Win-days |
+|---|---|---|---|---|
+| IC_full (no gate) | **$335,951** | **−$1,460** | 10.96 | 75.2% |
+| IC_gate_skip | $293,889 | −$2,138 ❌ | 10.26 | 69.0% |
+| IC_gate_half | $314,920 | −$1,799 ❌ | 10.96 | 75.2% |
+**VERDICT: GATE FAILED — har variant IC_full se PEECHHE (skip −$42k, half −$21k) AUR dd bhi bigda.** Kyun: low-break ke agle din IV FAT hota hai — premium bada milta hai, aur 0DTE intraday structure (same-day close, wings) bade move ko bhi survive karta hai. Bade move ≠ IC loss; fat premium > extra move. **MAHA-SEEKH #6: engine ka premise SACH hai (bade moves), par us sach ka IC pe fayda NAHI — premise-truth ≠ trade-edge.**
+**FINAL DECISION (revised): IC PURE rakho — koi gate nahi. Engine = alag research line (apne trades, +$17k). Stacked (exp381 H2, $353k) hi best config hai. exp383 paper-runner = pure IC, no filter.**
+Rig: harness/exp383_watchman_gate.py; data: harness/data/exp383_watchman_gate.json
