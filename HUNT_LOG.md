@@ -191,3 +191,9 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - .github/workflows/yt_sync.yml: DAILY 04:30 UTC auto-run + manual dispatch + auto-commit
 - Manifest seeded: 123 handles, 121 resolved, 18,817 videos, corpus 16,957 transcripts
 - Naye session me kuch auto nahi hota (sandbox wipe) — lekin ab repo khud roz sync karta hai chahe session na khule
+
+## exp402: caption-retry EXHAUSTED (final floor confirmed)
+- 3 full retry passes across sessions: 1,666 no-caption videos retried -> only +1 recovered.
+- Remaining ~1,665 videos have NO captions (verified 3+ passes on Invidious + YouTube HTML watch page has no captionTracks either - YouTube moved captions behind gated innertube player).
+- Audio->text blocked from sandbox: yt-dlp all clients bot-gated, bgutil PO-token provider (Brainicism repo) successfully minted tokens but IP hard-flagged, HF Spaces/Cobalt/Piped all datacenter-gated.
+- FINAL: 18,926 videos listed, 17,006 transcripts (89.9%). Remaining 1,665 need home-PC STT (harness/yt_stt_local.py ready).
