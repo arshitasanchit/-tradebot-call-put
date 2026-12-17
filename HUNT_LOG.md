@@ -140,3 +140,14 @@ WORLD BENCHMARK (honest table): B&H 99y CAGR 6.25/dd −86 | CBOE PUT 35y CAGR 1
 
 ### FINAL SERIES: ~11,550 variants/rules tested. ZERO beat bot (Sharpe 1.67). Indicator-rule space on daily SPY is EMPTY of bot-beaters.
 Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data re-download) + live validation (needs Alpaca key).
+
+## exp396: hunt ROUND 5 - YouTube transcript MINING (reverse-API jugad) — 0 beats
+- NEW TOOL: harness/yt_transcript.py — YouTube transcripts via Invidious (no browser/login; yt.chocolatemoo53.com works, sandbox IP pe direct YouTube blocked)
+- Mined: "world's no.2 futures trader" (Marci) video AVVM-FyewLg — BB(20,2σ) reality gauge + lower-high trendline entries
+| Rule | SPY 30y | SPX 99y |
+|---|---|---|
+| BB long mean-rev (exit mid) | CAGR 5.11, Sharpe 0.45 ❌ | Sharpe 0.15 ❌ |
+| BB short the stretch | ❌ | ❌ |
+| Marci downtrend short (trendline rally) | ❌ | ❌ |
+| Marci mirror long | ❌ | ❌ |
+- SEEKH: discretionary world-class trader ka edge mechanical SPY daily pe translate nahi hota.
