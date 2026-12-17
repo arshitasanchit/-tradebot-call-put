@@ -167,3 +167,11 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 | Shorts (FVG/engulfing/donchian-short) | — | negative | negative | −60..−99% | ❌ |
 - **MAHA-SEEKH #14 (self-caught):** F3 me `c[i+1]` lookahead tha → fake Sharpe 6.65 (1.4e26× return, absurd). Fix ke baad real Sharpe −0.13/−0.08. Fantasy bug mere code me tha, corpus nahi.
 ### SERIES TOTAL: ~11,585 systems/variants. ZERO beat bot (Sharpe 1.67, dd −11.3%).
+
+## exp399: FULL 124-channel sweep COMPLETE (innertube jugad unlock) — corpus 6x
+- BREAKTHROUGH: YouTube innertube browse API (unauthenticated) works from sandbox — full channel pagination in ~90s (Invidious was throttling deep pages for hours). All 123/124 channels FULLY listed: **18,022 unique videos** (union old+full+innertube, no channel skipped, shorts included).
+- Transcript delta: +8,190 new → **corpus 10,295 transcripts (426MB raw, committed as 2 gzip parts ~50MB each at harness/data/yt_corpus/)**. Remaining 7,727 videos verified caption-less on BOTH YouTube direct + Invidious (true floor, STT infeasible at scale).
+- Full-corpus vocabulary (10,295 vids): news_event 3163, S/R 2277, spread 1352, order_block/ICT 1278, breakout 902, smart_money 803, ORB 595, candle_pat 427, expiry 419, pivot 363, prop_firm 358...
+- All major mechanical families ALREADY TESTED (exp398 + earlier): FVG/order-block, donchian, ORB, engulfing/inside-bar, fib, RSI/BB/MACD grid (exp395 11,378 variants), PCR, calendar. ZERO beats.
+- Not yet tested: floor pivot-points + CPR intraday (needs 5m data, next exp).
+### SERIES TOTAL: ~11,600 systems. ZERO beat bot (Sharpe 1.67, dd −11.3%).
