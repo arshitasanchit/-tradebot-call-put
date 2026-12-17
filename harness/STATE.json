@@ -112,6 +112,12 @@
   {
    "name": "ARTIFICIAL-WING RULE (user idea, exp385, FIXED): real wings KHARIDNA REJECTED \u2014 artificial wing = naked strangle + premium-stop 3x loser-leg buyback (exp385: comm +$6,835 / stress +$6,120 vs real IC stress -$6,380). Asli IC live nahi hoga; sirf artificial version paper test ke baad consider.",
    "rule": "IC live implementation = tradebot/ic_paper.py (stop3x loser-leg) ONLY. Real 4-leg condor live/paper me allowed nahi. Naya IC variant test karna ho to pehle exp385-style stress-fill + wing-cost audit pass kare."
+  },
+  {
+   "id": "rule12",
+   "rule": "artificial-wings 0DTE runner: SPY<200DMA par entry SKIP (exp390 S4b: net -5.3%, dd -49%, sharpe +20%, 1-day lag verified)",
+   "source": "exp390_combo.json",
+   "baked": "2026-12-17"
   }
  ],
  "note_exp178": "exp178 RETRO AUDIT: old-chat fail-lines bucketized (457 lines: dd-explosion-thin-edge 30, inverted 21, already-optimal 10, data-NA 9, knife-edge 7, no-edge 5; config 82 REJECT blocks authoritative). 2 un-applied inverted seekhs screened: INV-A Stoch%K>80 FAIL (+4994.22, 12th WR-boost-blows-dd), INV-B Bollinger%B>1 official passer (+5678.58 dd same) par 10y 120-chunk boosted 0 = effect NA -> NO BAKE (11th chhota-delta-noise). Bonus: current baseline 10y +3693.08 (823t, pre2022 -449/post2022 +4142) = exp174 bake re-confirmed.",
