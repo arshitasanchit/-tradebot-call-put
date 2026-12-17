@@ -7808,3 +7808,6 @@ Idea: wings kharido mat — naked strangle becho, CODE wing bane (premium-stop: 
 **p995_h10: stop2_loser_comm +$7,570, worst −$3,739→−$983 (tail 3.8x cut).**
 Kyun jeeta: (1) sirf 2 legs = aadha fill-slippage, (2) wing-ka-paisa sirf tab jab zaroorat, (3) stop exits bharosemand fill pe (stop2_both worst — whipsaw). **VERDICT: user ka artificial-wing idea real IC ko har fill-model me hara diya. IC ki jagah ye version test hota to stack ka IC-hissa zinda rehta. Par per-trade ab bhi patla ($3.8-4.2 < $10) — MAHA-SEEKH #9 lagu: sirf paper-test ke baad hi live consideration.** 2 script bugs khud pakde (entries-key collision h10/h15; hh None tag) — final run verified.
 Rig: harness/exp385_artificial_wings.py; data: harness/data/exp385_artificial_wings.json
+
+### EXP385 LIVE — Artificial IC paper runner LAUNCHED (Dec 17)
+`tradebot/ic_paper.py` Alpaca paper pe live (bot ke saath, order prefix `icpaper-`): 15:00 ET 0.5% OTM 0DTE strangle qty1, stop 3x → loser-leg buyback, 15:55 hard flat, NO overnight. Ye exp381b stack ka paper-proof hai — 2 hafte ka asli-fill data milega → fill ≥ $2/trade to stack confirm. Logs: /tmp/ic_paper.log, /tmp/ic_paper_trades.jsonl.

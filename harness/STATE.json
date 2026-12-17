@@ -622,5 +622,11 @@
  "note_exp352": "exp352 batch-1: honest lens ne lateup_block ko pakda (syn me chhupa tha, honest me -204,699.65); wmorning #41 MEGA-PASS +501,309 confirm; barsfriend +114,969 strong PASS; crashfade/upgap weak PASS. Honest-lens authority 6th confirm. Results: harness/data/exp352_honest_loo_batch1.json",
  "note_exp353": "exp353 batch-2: nr7 #58 FLIP (+34,194 honest nuksaan; exp346 ke RI/slip/sig lenses ne miss kiya) -> UN-BAKED, official improve +5,979.57. m15 MEGA-PASS (+157,058 \u2014 engine ka doosra hero wmorning ke baad). al_hot/streak/be_lock inert. Seekh: har honest-lens naya roop (strad1) purane lens-passed bakes ko bhi re-test mangta hai. Results: harness/data/exp353_honest_loo_batch2.json",
  "note_exp354": "exp354 phase-1: RX mults ka pehla 10y-scale LOO (pehle sirf 60d/4y). BASELINE 715t +7,830.50/dd -1,986.79 (chunk-sum). 7 KEEP (va_breakout +832 best), 5 UN-BAKE CANDIDATES (secret 2.5x worst -415.23; speculative bade mults 10y pe fail pattern = volume-truth confirm). Synthetic lens hi hai \u2014 honest overlay phase-2 me, isliye candidates only, koi un-bake NAHI. Results: harness/data/exp354_a10y_loo.json; driver harness/exp354_a10y_loo.py (resume-safe, 780 staged runs)",
- "launch_kit": "source /tmp/alpaca.env (ya fresh keys export) + export ALPACA_KEY_ID/SECRET + nohup python3 -u run.py --config config.livepaper.yaml > /tmp/tradebot_live.log 2>&1 & (sandbox restart pe ye chalana; creds /tmp/alpaca.env only)"
+ "launch_kit": "source /tmp/alpaca.env (ya fresh keys export) + export ALPACA_KEY_ID/SECRET + nohup python3 -u run.py --config config.livepaper.yaml > /tmp/tradebot_live.log 2>&1 & + PYTHONPATH=$PWD nohup python3 -u tradebot/ic_paper.py > /tmp/ic_paper.log 2>&1 & (dono sandbox restart pe chalana; creds /tmp/alpaca.env only; ic_paper = exp385 artificial IC paper: 15:00 ET entry, 0.5% OTM strangle, stop3x loser-leg, 15:55 flat, NO overnight)",
+ "exp385_live": {
+  "what": "artificial IC paper runner live (tradebot/ic_paper.py)",
+  "rules": "15:00 ET entry 0.5% OTM 0DTE strangle qty1; stop 3x entry premium -> loser-leg buyback; 15:55 hard flat; intraday only, no overnight",
+  "logs": "/tmp/ic_paper.log + /tmp/ic_paper_trades.jsonl + /tmp/ic_paper_state.json",
+  "order_prefix": "icpaper- (bot se alag)"
+ }
 }
