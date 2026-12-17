@@ -7782,3 +7782,15 @@ VIX gates: koi improve nahi karta (vix25skip bhi peeche). exp382 ka overnight-IC
 | H1 botday-else-IC | $22,911 | −$10,992 | 0.65 | zyada |
 **FINAL HONEST RANKING: (1) Bot-only best Sharpe/dd (quality), (2) H2 stack best NET (+$31.9k) par dd 2.6x bigda aur 3 negative saal, (3) IC akela ab bhi chhota-positive (~$700-1,200/saal) — exp379 ka $336k fantasy tha. exp380 ka "IC 6x bot per-trade" ULTA nikla: bot $43/trade vs IC $5.92. MAHA-SEEKH #8: FORMULA AUDIT = backtest ka hissa; payoff me har leg ka paisa aana-jaana dono dikhna chahiye.**
 Rigs: harness/exp384_final_matrix.py, harness/exp384b_corrected.py, harness/exp381b_hybrid_corrected.py; data: exp384_final_matrix.json, exp384b_corrected.json, exp381b_hybrid_corrected.json
+
+## EXP384c — IC FANTASY-REMOVAL ROUND 2: STRESS-FILL PE IC MAR JAATA HAI (Dec 17)
+Model: base (exp384b corrected) / comm (−$2.60 = 4 legs × $0.65) / stress (shorts us 1m bar ke LOW pe fill, longs HIGH pe + comm = worst realistic fill). 2 script-bugs khud pakde-fore the (inverted stress branch, wname order) — final run verified.
+**w10_995_h15 (best variant), 12y:**
+| Level | Net | Avg/trade | WR |
+|---|---|---|---|
+| base | +$8,426 | $5.92 | 52.4% |
+| comm | +$4,724 | $3.32 | 51.3% |
+| **stress** | **−$6,380** ❌ | **−$4.48** | 48.7% |
+SAB variants stress pe negative (best −$4.1k, worst w10_995_h10 −$27.8k). Comm-level pe bhi 4/10 saal negative (2017/22/23/24).
+**VERDICT (FINAL, IC case CLOSED): IC ka edge fill-quality ke pura bharosa hai — mid pe mile to ~$3/condor, taker-fill pe LOSS. 4 legs ka spread+slippage $5.9 ke thin edge ko kha jaata hai. LIVE ME IC ADD NAHI KARNA. Bot akela ($43/trade, mota edge) hi proven hai; stack ka +$14.8k IC-portion live me negative ban sakta hai. Agar kabhi try kare = paper-only, limit-mid fills, 1 condor/din.** MAHA-SEEKH #9: thin-edge strategies (per-trade < $10) ko stress-fill test ke bina live mat lao; 4-leg spread trades me fill-model = backtest ka sabse bada fantasy lever.
+Rig: harness/exp384c_costs.py; data: harness/data/exp384c_costs.json
