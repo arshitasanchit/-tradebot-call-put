@@ -7761,3 +7761,24 @@ User asked: "watchman+IC combo 10y backtest kiya?" Nahi tha — ab kiya. Gate: d
 **VERDICT: GATE FAILED — har variant IC_full se PEECHHE (skip −$42k, half −$21k) AUR dd bhi bigda.** Kyun: low-break ke agle din IV FAT hota hai — premium bada milta hai, aur 0DTE intraday structure (same-day close, wings) bade move ko bhi survive karta hai. Bade move ≠ IC loss; fat premium > extra move. **MAHA-SEEKH #6: engine ka premise SACH hai (bade moves), par us sach ka IC pe fayda NAHI — premise-truth ≠ trade-edge.**
 **FINAL DECISION (revised): IC PURE rakho — koi gate nahi. Engine = alag research line (apne trades, +$17k). Stacked (exp381 H2, $353k) hi best config hai. exp383 paper-runner = pure IC, no filter.**
 Rig: harness/exp383_watchman_gate.py; data: harness/data/exp383_watchman_gate.json
+
+## EXP384/384b — MAHA-SEEKH #8: exp379 IC EDGE 97% FAKE THA (WING-COST FORMULA BUG) (Dec 17)
+**BUG:** exp379 ke IC payoff me long wings ki ENTRY PREMIUM kabhi kata hi nahi gaya (`credit = pm + cm` only; wings ke payoff-adjustments the par cost nahi). 2024 akela proof: exp379-formula +$61,557 vs wing-cost-sahi −$5,002 (fark ~$136/condor). exp379 ka "+$336k/12y" aur exp381 ka "$353k hybrid" INFLATED the. (exp384 v2 ka formula sahi tha — wahi se bug pakda gaya: uske numbers exp379 se 100x alag the.)
+**CORRECTED 12y ladder (wing cost included, exp384b, real 1m premiums 2014-2025):**
+| Variant (best 5) | n | Net | WR | Avg | Worst |
+|---|---|---|---|---|---|
+| w10_995_h15 (0.5% OTM, $10 wings, 15:00) | 1,424 | **+$8,426** | 52.4% | $5.92 | −$631 |
+| w10_99_h15 | 1,288 | +$7,941 | 49.8% | $6.17 | −$701 |
+| w10_995_h10 | 1,602 | +$6,383 | 53.2% | $3.98 | −$665 |
+| w5_99_h15 | 1,288 | +$4,385 | 41.4% | $3.40 | −$299 |
+| w5_99_h10 (exp379 ka "IC") | 1,542 | **−$950** | 36.8% | −$0.60 | −$314 |
+VIX gates: koi improve nahi karta (vix25skip bhi peeche). exp382 ka overnight-IC-loser verdict CONSISTENT stand karta hai (uska code wings katta tha).
+**CORRECTED hybrid (exp381b, union window 2016-2026):**
+| Config | Net | DD | Sharpe | Negative years |
+|---|---|---|---|---|
+| Bot-only (same window) | $17,057 | **−$2,819** | **1.67** | — |
+| IC w10_995 both-entries only | $14,809 | −$8,877 | 0.52 | kuch |
+| H2 stacked (bot + corrected IC) | **$31,866** | −$7,432 | 0.86 | 2017/2022/2023 |
+| H1 botday-else-IC | $22,911 | −$10,992 | 0.65 | zyada |
+**FINAL HONEST RANKING: (1) Bot-only best Sharpe/dd (quality), (2) H2 stack best NET (+$31.9k) par dd 2.6x bigda aur 3 negative saal, (3) IC akela ab bhi chhota-positive (~$700-1,200/saal) — exp379 ka $336k fantasy tha. exp380 ka "IC 6x bot per-trade" ULTA nikla: bot $43/trade vs IC $5.92. MAHA-SEEKH #8: FORMULA AUDIT = backtest ka hissa; payoff me har leg ka paisa aana-jaana dono dikhna chahiye.**
+Rigs: harness/exp384_final_matrix.py, harness/exp384b_corrected.py, harness/exp381b_hybrid_corrected.py; data: exp384_final_matrix.json, exp384b_corrected.json, exp381b_hybrid_corrected.json
