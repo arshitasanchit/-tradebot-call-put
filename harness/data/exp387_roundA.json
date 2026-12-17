@@ -1,0 +1,41 @@
+{
+ "BnH_25y": {
+  "total_return_pct": 379.2,
+  "cagr_pct": 6.0,
+  "max_dd_pct": -56.8,
+  "sharpe": 0.4,
+  "trades": 1
+ },
+ "DUAL_MOM_SPY_IEF_25y": {
+  "total_return_pct": 0.0,
+  "cagr_pct": 0.0,
+  "max_dd_pct": 0.0,
+  "sharpe": 0,
+  "trades": 0
+ },
+ "MA_50_200_CROSS_25y": {
+  "total_return_pct": 429.6,
+  "cagr_pct": 6.39,
+  "max_dd_pct": -33.9,
+  "sharpe": 0.55,
+  "trades": 25
+ },
+ "TURTLE_20_55_25y": {
+  "total_return_pct": 71.2,
+  "cagr_pct": 2.02,
+  "max_dd_pct": -47.9,
+  "sharpe": 0.26,
+  "trades": 165
+ },
+ "SECTOR_ROTATION_9ETF_10y": {
+  "total_return_pct": 23.5,
+  "cagr_pct": 2.08,
+  "max_dd_pct": -45.3,
+  "sharpe": 0.21,
+  "trades": 1446
+ },
+ "_meta": {
+  "round": "A",
+  "wall_s": 9.4
+ }
+}

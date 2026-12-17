@@ -7840,3 +7840,8 @@ PCR: SPY EOD chains (2008-2025) ke volume se APNA put/call ratio banaya (4,514 d
 | PCR vol z>2 hold5/10 | +40-52% | 1.8-2.2% | −35% | ❌ |
 | Zweig-proxy sectors | +2.9% | 0.15% | −1.9% | ❌ (1 trade hi) |
 **EXP386 SERIES FINAL: 18 systems tested, ZERO beats bot (Sharpe 1.67). Honorable: 200DMA (dd-halver), VIX/VIX3M contango (CAGR +1.4pt), PCR-1.2 (≈B&H). MAHA-SEEKH #11: "duniya ke best" ke naam pe bechte hain — honest costs + 1-day lag + apna data pe test karo, 90% naam-ke-vaaste hain.** Rigs: exp386_autopilot/exp386b_round2/exp386c_pcr_breadth.py
+
+### EXP387 — AUTOPILOT HUNT ROUNDS A+B: 4 aur systems, phir se ZERO beats bot (Dec 17)
+MA 50/200 cross: +429.6% 25y (6.39% CAGR, dd −33.9) — honorable #3. Turtle 20/55 +71% ❌. Sector rotation top-2: +23.5% ❌. Abraham ATR trend: +198.5% ❌. Connors 3-5-10: +258% (dd −18.9, dd-reducer only) ❌. RSI2+VIX<20: +58.4% ❌. Power hour: −15.6% ❌. Dual-mom IEF fetch bug — retest pending.
+**HUNT_LOG.md repo-root me bana — autopilot ka running ledger (tested/failed/pending/queue). Series total: 22 systems, ZERO beats bot.**
+Rigs: harness/exp387_hunt.py; data: harness/data/exp387_round{A,B}.json
