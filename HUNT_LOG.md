@@ -197,3 +197,23 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Remaining ~1,665 videos have NO captions (verified 3+ passes on Invidious + YouTube HTML watch page has no captionTracks either - YouTube moved captions behind gated innertube player).
 - Audio->text blocked from sandbox: yt-dlp all clients bot-gated, bgutil PO-token provider (Brainicism repo) successfully minted tokens but IP hard-flagged, HF Spaces/Cobalt/Piped all datacenter-gated.
 - FINAL: 18,926 videos listed, 17,006 transcripts (89.9%). Remaining 1,665 need home-PC STT (harness/yt_stt_local.py ready).
+
+## exp403+404: FULL-CORPUS deep mining (MAHA-SEEKH #14: corpus was vocab-scanned, not mined) — fixed
+- #14 self-caught: 17,006 transcripts were only vocabulary-COUNTED (exp397 scan), never systematically mined sentence-by-sentence. User called it out. Fixed now.
+- exp403: sentence-level strategy extraction over ALL 17,005 transcripts -> 152 strategy-atoms with evidence (harness/data/exp403_mine_atoms.json). Candle 356v, support 229v, breakout 204v, straddle 55v, vwap 44v, rsi 43v, delta 42v, supertrend 17v...
+- Cross-check vs HUNT_LOG: vwap/gap-fill/fib/engulfing/orb/fvg already tested. GENUINELY UNTESTED: supertrend (17v, 0 prior tests) + 9/20 EMA cross with EMA-trailing-stop exits.
+- exp404 results (1bp, train70/OOS30):
+  | System | Train Sh | OOS Sh | OOS DD | Verdict |
+  |---|---|---|---|---|
+  | Supertrend(10,3) L SPY30y | 2.35 | 0.33 | -29.0% | FAIL |
+  | Supertrend(10,2) L/S SPY30y | 2.01 | 0.10 | -46.9% | FAIL |
+  | Supertrend(10,3) L SPX99y | 0.26 | 1.67 | -57.2% | FAIL (train fails; DD catastrophic) |
+  | Supertrend L/S SPX99y | -4.22 | -0.09 | -67.8% | FAIL |
+  | 9/20EMA exit 5EMA SPY30y | -0.89 | 0.51 | -8.5% | FAIL |
+  | 9/20EMA exit 50EMA SPY30y | 1.56 | 0.33 | -15.9% | FAIL |
+  | 9/20EMA exit 50EMA SPX99y | 5.07 | 1.63 | -33.9% | FAIL (OOS 1.63 < 1.67 bar, near-miss; DD -34%) |
+  | 9/20EMA exit 5EMA SPX99y | 4.90 | 0.12 | -29.0% | FAIL |
+  | Supertrend 5m SPY10y | -4.79 | -3.91 | -45.3% | FAIL |
+  | 9/20EMA 5m SPY10y | -0.46 | 0.09 | -7.8% | FAIL |
+- SPX99y near-miss honestly noted: OOS 1.63 vs bar 1.67 AND dd -33.9% vs bot -11.3% — double disqualified. Train Sharpe 5.07 on 1927-1996 = pre-modern regime artifact, not trustworthy.
+### SERIES TOTAL: ~11,617 systems/variants. ZERO beat bot. Corpus mining now genuinely done end-to-end.
