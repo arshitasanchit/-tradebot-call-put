@@ -7811,3 +7811,10 @@ Rig: harness/exp385_artificial_wings.py; data: harness/data/exp385_artificial_wi
 
 ### EXP385 LIVE — Artificial IC paper runner LAUNCHED (Dec 17)
 `tradebot/ic_paper.py` Alpaca paper pe live (bot ke saath, order prefix `icpaper-`): 15:00 ET 0.5% OTM 0DTE strangle qty1, stop 3x → loser-leg buyback, 15:55 hard flat, NO overnight. Ye exp381b stack ka paper-proof hai — 2 hafte ka asli-fill data milega → fill ≥ $2/trade to stack confirm. Logs: /tmp/ic_paper.log, /tmp/ic_paper_trades.jsonl.
+
+## EXP386 — AUTOPILOT HUNT (25 rounds): DUNIYA KE BEST TRADERS KE SYSTEMS HUMARE BOT SE PEECHHE (Dec 17)
+Rounds 1-20: GitHub (awesome-systematic-trading 16k⭐, Vibe-Trading 40k⭐, volatility-trading/Sinclair, smart-money-concepts, shashankvemuri/Finance) + web playbooks (Connors RSI2/Double7s, Raschke Holy Grail, Crabel ORB, Fisher ACD, 0DTE VWAP reversal, TSM, overnight drift, turn-of-month, VIX term structure, PCR, Zweig). Rounds 21-25: batch backtest honest rig pe (1-day lag on close-signals — lookahead bug khud pakda, warna 200DMA 16.7% CAGR ka JHOOTA number aata; 1bp/side costs).
+**RECENT 25y (SPX):** B&H +379% (dd −56.8) | 200DMA +292% (dd −21.3 — return kam par dd AADHA) | TSM12-1 +391% | Connors RSI2 +127% ❌ | Double7s +205% ❌ | Turn-of-month +190% ❌ | Overnight drift −41% (costs) ❌ | Intraday-only −46% ❌ | ORB 10y −37.9% (2,483 trades) ❌ | VWAP-MR 10y −36% ❌
+**99y:** 200DMA 6.92% CAGR vs B&H 6.25% (dd −51.6 vs −86.2) = sirf dd-reducer, alpha nahi. Turn-of-month 99y me 7.6% CAGR par recent25y me 4.03% — era-specific (MAHA-SEEKH pattern #5 wala).
+**VERDICT: 25 rounds me EK bhi strategy bot (Sharpe 1.67) ya stack ko beat nahi kar payi. 200DMA = honorable mention (dd-halver overlay, future research). MAHA-SEEKH #10: naya system aaye to pehle 1-day-lag lookahead check — warna har daily-strategy backtest jhootha hi niklega (200DMA ka 414,000,000% jhooth dekh liya).**
+Rig: harness/exp386_autopilot.py; data: harness/data/exp386_autopilot.json
