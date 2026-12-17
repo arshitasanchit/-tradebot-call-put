@@ -96,7 +96,23 @@
    "evidence": "exp308 torch-audit: Kaufman warnings mapping (timing-rule danger->C14, extrapolation->C9/C12/both-era, volume normalize->b8 K5-H1, survivorship->NA) + B1 Kelly/estimator chains closed + B2 worst-case-first final-sweep closed + B3 adverse-selection governance + B4 348/348 terminal; gaps: B1-B4 fulltexts repo se missing",
    "added_after_exp": 308
   },
-  "RULE-CHUNKKIT (exp370, user-approved FIXED): har parallel backtest STATE-CARRY chunk format me \u2014 harness/chunkkit.py run_state_carry() use karo (boundary state snapshot + workers + built-in EXACT gate). Warmup-only naive chunks BANNED (13x galat nikla). EXACT-gate fail = results invalid."
+  "RULE-CHUNKKIT (exp370, user-approved FIXED): har parallel backtest STATE-CARRY chunk format me \u2014 harness/chunkkit.py run_state_carry() use karo (boundary state snapshot + workers + built-in EXACT gate). Warmup-only naive chunks BANNED (13x galat nikla). EXACT-gate fail = results invalid.",
+  {
+   "name": "WING-COST AUDIT (MAHA-SEEKH #8, exp384b, FIXED): multi-leg payoff me HAR leg ka paisa entry+exit DONO kata jaye \u2014 wing premium include karna mandatory. exp379 ka +$336k isi bug se fake tha (2024 proof: +$61.5k fake vs -$5k sach). Ise chhod kar koi IC/spread backtest VALID nahi.",
+   "rule": "IC/spread backtest me payoff = shorts ka credit - LONGS KI ENTRY PREMIUM - saare intrinsic adjustments. Wing cost kate bina result = INVALID, auto-fail."
+  },
+  {
+   "name": "STRESS-FILL RULE (MAHA-SEEKH #9, exp384c, FIXED): per-trade edge < $10 strategy ko stress-fill test ke bina LIVE nahi lagana. exp384c: IC best-fill +$8.4k, stress-fill -$6.4k \u2014 fill model = sabse bada fantasy lever.",
+   "rule": "Thin-edge (avg/trade < $10) strategy: backtest me stress-fill (shorts@bar-low, longs@bar-high + comm) bhi positive ho tabhi paper test ki permission. 4-leg trades me yeh rule mandatory."
+  },
+  {
+   "name": "IC INTRADAY-ONLY RULE (exp382 proof, FIXED): IC/strangle kabhi OVERNIGHT nahi \u2014 15:55 ET HARD FLAT. exp382: overnight IC 12y me -$21k (85% WR ke bawajood gap risk).",
+   "rule": "0DTE IC/strangle: entry 10:00/15:00 ET, settlement same-day close, 15:55 flat. Koi overnight position allowed nahi \u2014 live ya paper, kahin nahi."
+  },
+  {
+   "name": "ARTIFICIAL-WING RULE (user idea, exp385, FIXED): real wings KHARIDNA REJECTED \u2014 artificial wing = naked strangle + premium-stop 3x loser-leg buyback (exp385: comm +$6,835 / stress +$6,120 vs real IC stress -$6,380). Asli IC live nahi hoga; sirf artificial version paper test ke baad consider.",
+   "rule": "IC live implementation = tradebot/ic_paper.py (stop3x loser-leg) ONLY. Real 4-leg condor live/paper me allowed nahi. Naya IC variant test karna ho to pehle exp385-style stress-fill + wing-cost audit pass kare."
+  }
  ],
  "note_exp178": "exp178 RETRO AUDIT: old-chat fail-lines bucketized (457 lines: dd-explosion-thin-edge 30, inverted 21, already-optimal 10, data-NA 9, knife-edge 7, no-edge 5; config 82 REJECT blocks authoritative). 2 un-applied inverted seekhs screened: INV-A Stoch%K>80 FAIL (+4994.22, 12th WR-boost-blows-dd), INV-B Bollinger%B>1 official passer (+5678.58 dd same) par 10y 120-chunk boosted 0 = effect NA -> NO BAKE (11th chhota-delta-noise). Bonus: current baseline 10y +3693.08 (823t, pre2022 -449/post2022 +4142) = exp174 bake re-confirmed.",
  "note_exp179": "exp179 DEEP RE-AUDIT: 265 seekh-lines manually padhi, 4 suspicious candidates CHECKPOINT se verify kiye (swing-far CALL boost dd-explode CLOSED, Shakuni puts-2x dd-explode CLOSED, QQQ-boost family CLOSED, small-n observe-lists exp176-style 10y-covered). 1 genuinely un-reconciled mila: range_middle_mult 0.5 vs exp115 mid-entries-positive seekh -> screen PASS (official +290.82 dd same) -> 10y 120-chunk PASS (+172.42) -> BAKE #34. Baseline 25t +5897.63/72.0/-17.19.",
@@ -108,7 +124,7 @@
  "note_exp185": "exp185 BUTTON-EYE: button-aware engine screens. E1 DIR-GATE: 21/25 entries blocked -> 4t +1139 = OPPORTUNITY DESTROYED (exp106 ALIGN precedent \u2014 engine entries QUIET/pullback moments pe hote hain, buttons extreme bars pe; hard gate dono ko alag rakh deta). E2 ALIGN-BOOST 1.25: +4663.55 FAIL (Kelly cascade). E3 BOTH: +200 FAIL. NO BAKE. Seekh: button-map observation tool hai, trade-gate nahi \u2014 engine ka apna pullback-cross timing buttons se pehle-sahi hai. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp186": "exp186 CONTROLLER-ALIGN: button kis ke haath me + us par respond test. Stage-A instrument: monsters (top-4=67% paisa) me se 3/4 CALM-state entries se aate hain (hot avg +175.9 vs calm avg +283.1) \u2014 real controller (stretch/vol-clustering) ke saath hamara pullback-cross entry-button PEHLE SE ALIGNED hai. C1 HOT-BOOST-125: FAIL (+3492.04, dd -39.62 EXPLODE, trades 25->18) = 14th dd-explosion confirm \u2014 hot moments pe size-up disaster. NO BAKE: respond-to-button ka sahi roop already baked (calm me full size, hot me brake: dead_zone/high_vol/vol_dry). Hum=market proven instrument-level. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
  "note_exp187": "exp187 DOT-MAP: 12 external buttons ka poora chain (START->CONNECT->PROXY->STATUS). 6 BAKED (gap, breadth, event_days, session-tod, HFT-buttons, gamma-friday), 3 data-NA (DXY, commodities, retail-sentiment), 2 tested-reject (VIX-boost dd-explode, multi-day-trend inverted), 1 quantified abhi: OPEX-week boost FAIL (+4406.38, dd -21.77, 15th dd-explosion confirm). Har MEASURABLE button pe baked response hai; baaki 3 data-pipeline (Alpaca 10y/FRED) ke wait me. NO BAKE. Baseline 25t +5897.63/72.0/-17.19 UNCHANGED, bakes 34.",
- "bakes_note": "exp353: nr7_boost #58 un-baked (strad1-lens FLIP). Active bakes 45/55.",
+ "bakes_note": "exp385: 4 naye FIXED rules bake (wing-cost audit, stress-fill, intraday-only IC, artificial-wing only). rules_fixed ab 11. exp385 live: ic_paper.py paper runner chalu.",
  "official_baseline_note": "official UNTOUCHED 22t +5,731.07/77.3%/-17.19 (0 wm-triggers, EXACT pre+post bake)",
  "ten_year_base": {
   "trades": 4322,
