@@ -7742,3 +7742,11 @@ Final clean run (wing = EXACT ±5 strike, credit>$0.15, same-expiry only — peh
 | 2016–2026 (10y) | Bot + hybrid H2 | ✅ $353k (exp381) |
 **Ek line: premium-selling edge = sirf INTRADAY 0DTE. Overnight hold, koi bhi era, koi bhi variant = nahi. Exp382 (IC runner) ka thesis aur STRONG ho gaya — sirf 10:00-entry same-day-close structure bechna hai, shaam ko kuch hold nahi.**
 Rig: harness/exp382_99y_honest.py; data: harness/data/exp382_99y_honest.json + spx_daily_1927_2026.csv.gz
+
+### EXP382 addendum — ENGINE PREMISES on 99y (Dec 16)
+SPX 1927-2026 daily pe engine ke core daily premises ka era-split:
+- **P5 vol-magnet (low-break vs high-break |next| ratio): 1.98 / 1.93 / 1.44 / 2.48 / 2.98 per era — SAB >1 = 99 saal UNIVERSAL.** (n: 565/894, 592/1269, 664/1258, 450/776, 228/679)
+- **P4 deep gap-down: ratio 1.97 (1,408 gap-down din) — universal.**
+- Direction up_share: 0.50–0.54 har era = coin-flip (7th-99y proof).
+- **Danger days (|ret|>1.5%) share: 1927-49 = 22.5%, 2000-15 = 16.0%, 2016-26 = 11.9% — IC sizing ka era-context.**
+**SYNTHESIS (deep-analysis decision): engine ki PREMISE 99y universal hai, par engine ka RESULT chhota (10y rig $17k); IC ka RESULT bada (12y $336k) par edge sirf 0DTE-era me. Jugad: engine ka vol-magnet premise (low-break din = 2-3x bada agla move) IC ka DANGER-FILTER hai — us din IC chhota/avoid. Ye exp383 ka design: IC runner + engine-premise vol-gate.**
