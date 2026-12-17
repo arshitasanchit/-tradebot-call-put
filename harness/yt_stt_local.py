@@ -23,6 +23,7 @@ NEWS = {"ZeeBusiness", "ETNow", "etnowswadesh", "BusinessToday", "CNBC-TV18", "c
 
 def main():
     batch = int(sys.argv[1]) if len(sys.argv) > 1 else 20
+    model_size = sys.argv[2] if len(sys.argv) > 2 else "small"
     m = json.load(open(MANIFEST))
     done = set(m["have"])
     done |= {f[:-4] for f in os.listdir(OUT) if f.endswith(".txt")}
@@ -38,7 +39,7 @@ def main():
     queue = queue[:batch]
 
     from faster_whisper import WhisperModel
-    model = WhisperModel("small", device="cpu", compute_type="int8")
+    model = WhisperModel(model_size, device="cpu", compute_type="int8")
     ok = fail = 0
     for chan, vid, title in queue:
         audio = os.path.join(OUT, vid + ".m4a")
