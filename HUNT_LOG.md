@@ -179,3 +179,9 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 ## exp399b: floor pivots + CPR intraday (last untested corpus family) — 0 beats
 - SPY 5m 10y, bar-level, 1bp cost, train/OOS 70/30: CPR-trend OOS −0.53 ❌ | CPR-narrow-breakout OOS −0.80 ❌ | R1/S1-breakout OOS −0.61 ❌
 ### FINAL: 124-channel sweep POORA ho gaya. ~11,600 systems tested, ZERO beat bot. Corpus 10,295 transcripts committed.
+
+## exp400: AUDIT + final patch — sweep 100% verified
+- Audit: 7 channels resolve-fail the → HTML jugad se 5 recover (ZeeBusiness, ETNow, etnowswadesh, BusinessToday, smbcapital: +537 videos); 2 (@gettogetherfinance, @SwingTraderAtul) YouTube pe hi 404 = deleted handles, exist nahi karte.
+- Full shortfall audit: 121 channels vs YouTube apne declared video-counts → **ZERO shortfall, sab poore**.
+- Transcript retry pass: +6,043 recover → **FINAL corpus 16,317 transcripts (671MB raw, 3 gzip parts)**. Sirf ~2,172 videos caption-less (verified dono routes se) — true floor.
+### 124-channel sweep: 100% COMPLETE. 18,559 videos listed, 16,317 transcripts, ~2,200 truly unreadable.
