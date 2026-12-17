@@ -1,0 +1,290 @@
+Option Chain Explained | Sensibull Tutorial for Beginners
+This is an option chain. Thousands of
+numbers, rows and rows of strike prices,
+red and green bars, column filled with
+terms like OI, OI change percentage, IV
+and volume.
+And just when you think you have
+understood one number, another one
+changes. Everything is moving,
+everything looks important. But where do
+you even begin?
+If you have ever opened an option chain
+and felt lost, you are not alone. It's
+one of the most complex and confusing
+screens in options trading. Most people
+scroll for a few seconds, feel like
+they're missing something and quietly
+close it.
+Hello everyone, I am Abhijit.
+Every number on the option chain answers
+a simple questions. What does this
+option cost? How many traders are
+holding it?
+And where are the sellers expecting
+markets to stop? In the next few
+minutes, I'll show you how to read
+Sensibull's option chain one column at a
+time, how to trade directly from it, and
+how to set it up your way.
+Let's start.
+To open the option chain, click on the
+analyze at the top and then select
+option chain. By default, it shows
+Nifty.
+To see any other index or stock, click
+the search box and type its name. Your
+recent searches also appear here, so you
+can switch quickly.
+Next to the search box, the chart icon
+opens the underlying's price chart.
+The info gives you a quick summary.
+The day's open, high, low, close, lot
+size, ATM IV, PCR, max pain, upcoming
+events and many other details.
+Next to it is the expiry drop down with
+number of days left to each expiry.
+Each expiry has its own option chain, so
+pick the one you want trade. For this
+demo, we will use Nifty's nearest weekly
+expiry.
+Let's read what's on the table. You're
+looking at the LTP view, the view which
+keeps only the essentials.
+The middle column is strike price, calls
+on the left and puts on the right. Next
+to each strike price is its LTP or last
+traded price, the price at which that
+option was last traded in the market.
+The colors tell you where each strike
+stands against the market. The strike
+highlighted in blue is ATM, at the
+money, the strike closest to the current
+futures price of the expiry, which is
+why our ATM differs from that of NSE,
+which uses spot price as reference.
+For weekly expiries which have no
+futures, we use synthetic futures price
+shown here in the top bar. Yellow rows
+are ITM, in the money options that would
+be worth something if they expire right
+now.
+For calls, strikes below ATM and for
+puts, strikes above it. White rows are
+OTM or out of the money.
+These are the options that would be
+worth nothing if they expired right now.
+That's why they are cheaper. As the
+market moves, the ATM strikes moves with
+it.
+Now that you know where each strike
+stands, let's see where the traders are
+positioned.
+Next to LTP is open interest or OI,
+which tells you how many option
+contracts are still open at each strike.
+On Sensibull, OI is shown in lakhs as
+quantity, the number of contracts
+multiplied by the lot size. NSE shows OI
+as number of contracts, so numbers won't
+match NSE's directly.
+Call OI is red and put OI is green
+because we read OI from option seller's
+side. These bars make OI easy to see.
+The longer the bar, the more the open
+interest. On the far left and the far
+right is OI change percentage.
+How much OI has changed since yesterday?
+How to read OI for support, resistance,
+and why we look at OI from the seller's
+view is a topic of its own.
+We have covered it in our video, What is
+Open Interest and How to Read It? The
+link is in the description.
+Between call and put prices, you will
+see IV or implied volatility.
+It reflects market's expectation of
+upcoming price fluctuations.
+When IV is high, options are expensive.
+Sensibull shows one IV for each strike.
+The same for the call and the put. But
+how do we know if today's IV is high or
+low? That's what IVP here tells you.
+It compares today's ATM IV with that of
+the last 250 trading days. For example,
+an IVP of 70 would mean today's IV is
+higher than that of 70% of those days.
+On Sensibull, you can also see India
+VIX, which is a measure of market's
+expectation of volatility over the near
+term. A high VIX means traders are
+expecting big moves.
+Remember, VIX tells you how big a move
+could be, but not the direction.
+You have read the option chain. Now,
+let's trade from it without leaving this
+screen.
+Moving the cursor over any strike
+reveals a few additional buttons. B is
+for buy and [music] S is for sell. If
+you have logged in with Sensibull, the
+lightning icon is a quick trade button.
+It opens a small order window so you can
+place a trade quickly.
+The chart icon opens the options price
+chart.
+And the down arrow opens a card for the
+contract. It shows probability of
+profit, today's open, high, low, close,
+and the best bid and offer for their
+respective quantities.
+From here, you can also buy, sell, open
+the chart, and add the contract to your
+watchlist.
+Want to trade more than one option at a
+time?
+Click buy or sell each strike. Here I'm
+buying one call and selling another call
+at higher strike. Both trades land in
+this trade window.
+Open it and Sensibull identifies the
+strategy type for most of the commonly
+traded strategies. You can still change
+the strike, lots, or price of each trade
+right here.
+Click analyze to check the trade
+analysis before you place it. You will
+see max profit, max loss, breakeven,
+probability of profit, and the margin
+needed.
+The payoff chart shows projected P and L
+for different nifty levels, both on
+expiry and on target date.
+This is a mini version of strategy
+builder.
+For the full version, click go to full
+strategy builder. When you're ready,
+trade all initiates all the orders
+together or click add to drafts to save
+the trade in your draft portfolio to
+track its performance.
+And if your quantity is above exchanges
+freeze limit, Sensibull automatically
+splits the order into smaller ones. Just
+set the quantity and click trade all.
+At the bottom, you will find three
+different views. We have been in the LTP
+view. The Greeks view is particularly
+set to watch the option Greeks.
+Delta is how much option price moves
+when underlying moves. Gamma is how fast
+delta changes. Theta is how much value
+of option loses each day.
+and Vega is how much option price
+changes when volatility changes.
+There is one toggle that makes this
+number far more useful.
+The Greeks and the prices on the chain
+are for one unit, but you can't trade
+one unit. Option trade in lots and lots
+is a fixed quantity set by the exchange.
+For Nifty, it's 65. Turn on the per lot
+here in the top bar. Every Greek is now
+multiplied by the lot size. So you will
+see it for one lot, what you actually
+trade.
+Look at any strike near the ATM. Its
+delta, theta and Vega jump because each
+one now covers a full lot. For example,
+a delta of 0.5 for one unit becomes
+about 32 for one lot of 65.
+If Nifty moves one point, you gain or
+lose about 32 rupees. A theta of minus
+20 becomes minus 1300. One lot loses
+1300 rupees a day to time decay.
+Vega changes the same way for every one
+point change in IV. One thing to
+remember, per lot only changes the
+option chain table. When you place an
+order, the price you enter is still per
+unit.
+Turn the toggle off to go back to the
+per unit values. All column view shows
+everything at once. A few columns worth
+knowing.
+Bid and offer, the best price a buyer is
+offering and a seller is asking. A small
+gap means the option is easy to buy and
+sell.
+If you see this symbol next to a price,
+the option is illiquid, so be careful.
+There may not be enough buyers and
+sellers to trade at a fair price.
+Intrinsic value, what the option would
+be worth if it expires right now, shown
+with respect to the spot and the futures
+price. And the time value, the rest of
+its price.
+OTM options are all time value.
+Breakeven, the price of the underlying
+needs to reach on expiry for the trade
+to have no profit and no loss.
+And the probability of profit, the
+mathematical chance of a buy trade
+ending in a profit. Once you know which
+columns you like, you can set up the
+option chain your way.
+Click the arrow next to any view. You
+can rename the view or customize it.
+Customize let you turn the column on or
+off. Volume, breakeven, OI change, bid
+offer, or the Greeks right inside the
+LTP view.
+Under premium features, you will find
+per strike PCR, IV change, intrinsic and
+time values and lot other. If you
+already hold position, turn on show
+existing position and you will see them
+right inside the option chain next to
+the live prices.
+Change too much, click reset to default.
+Global settings here apply to every
+view. With show trades as, you can see
+your position in lots or in quantity.
+You can choose how many strikes to see
+above and below the ATM strikes
+separately. 10, 20, 30 or 40. Show 100
+multiples only hides the strikes like
+25,250
+for a cleaner screen.
+And you can set the table font size as
+you find comfortable. Want to do your
+own analysis? Click download as Excel to
+download the option chain in Excel
+format.
+At the bottom, the open with shortcut
+buttons take you straight to the open
+interest page, the IV chart or the live
+option charts for the same underlying.
+Just keep in mind, with your broker
+login, prices are live and the option
+chain shows contracts only for the
+ongoing expiries. Remember this screen?
+Hundreds of numbers, red and green bars.
+Now you know what they're telling you.
+Calls on the left, puts on the right.
+Strikes in the middle. Blue is where
+market is right now. Yellow is in the
+money and OI bars show where the traders
+are positioned.
+And everything you need to trade right
+on the same screen.
+Head to Analyze, then Option Chain and
+try it yourself. If you found this video
+helpful, subscribe to our YouTube
+channel and turn on the bell icon so you
+don't miss our next one.
+If you have any queries, write to us at
+help@sensibull.com.
+Until next time, take care and happy
+trading.

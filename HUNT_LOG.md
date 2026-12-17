@@ -151,3 +151,19 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 | Marci downtrend short (trendline rally) | ❌ | ❌ |
 | Marci mirror long | ❌ | ❌ |
 - SEEKH: discretionary world-class trader ka edge mechanical SPY daily pe translate nahi hota.
+
+## exp397+398: hunt ROUND 6 - 124-CHANNEL YT SWEEP (10,466 videos → 1,672 transcripts) — 0 beats
+- Sweep: 123/124 channels resolved via Invidious jugad, 16-thread parallel: 10,466 videos listed, 8,359 transcript attempts → **1,672 transcripts (34MB)** saved at `harness/data/yt_transcripts/` (baaki 6,687 videos me captions hi nahi — fallback hosts pe bhi 0/8, dead end).
+- Corpus vocabulary: support/resistance 295 vids, order_block/ICT 160, breakout 153, smart_money 121, ORB 75, RSI 60, candle patterns 60, straddle 24, iron fly 16...
+- exp398: corpus ke NEW families tested (1-day lag, 1bp cost, train 70% / OOS 30%, beat bar OOS Sharpe>1.67):
+| Family | Best variant | Train Sh | OOS Sh | OOS DD | Verdict |
+|---|---|---|---|---|---|
+| F5 Donchian 20d breakout | SPY30y long | 0.36 | 0.85 | −16.2% | ❌ |
+| F1 FVG/order-block gap-fill | SPY30y long | 0.42 | 0.69 | −34.1% | ❌ |
+| F4 Fib 38.2% retrace | SPX99y long | 0.26 | 0.41 | −32.5% | ❌ |
+| F2 Engulfing hold-5 | SPY30y long | 0.04 | 0.34 | −28.1% | ❌ |
+| F3 Inside-bar breakout | SPX99y | 0.35 | −0.08 | −31.2% | ❌ |
+| F6 ORB first-15m (SPY 5m 10y) | — | −0.10 | −0.14 | −44.7% | ❌ |
+| Shorts (FVG/engulfing/donchian-short) | — | negative | negative | −60..−99% | ❌ |
+- **MAHA-SEEKH #14 (self-caught):** F3 me `c[i+1]` lookahead tha → fake Sharpe 6.65 (1.4e26× return, absurd). Fix ke baad real Sharpe −0.13/−0.08. Fantasy bug mere code me tha, corpus nahi.
+### SERIES TOTAL: ~11,585 systems/variants. ZERO beat bot (Sharpe 1.67, dd −11.3%).

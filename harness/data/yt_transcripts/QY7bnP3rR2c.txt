@@ -1,0 +1,498 @@
+Call Option Explained: Buy, Sell & Make Profit | Options Trading EP 1
+Hello and welcome to this options
+learning series from Sensibull. So, the
+way this is structured is we'll start
+with absolute basics, calls, puts,
+everything. So, if you're absolutely new
+to options trading, don't worry, this is
+for you. And then we'll introduce layers
+and layers of complexity and slowly
+build
+an option trading tutorial. So, without
+further ado, we'll jump into this. So,
+what will we learn in this? We'll learn
+what are call options. We'll learn how
+to calculate profit and loss on expiry.
+We learn when to buy and sell call
+options and we'll also learn how to make
+money using call [music] options, right?
+One of the problems I have with all the
+option trading learning videos out there
+is that they all say "Okay, option is an
+right to buy, obligation to sell, yeah,
+woah." I don't understand any of this
+boss. Let me Let me give you the most
+important meta in the most simple TLDR.
+You buy a call option if you think the
+stock will go up most of the times,
+right? Star asterisks. And you sell a
+call option if you think stock will go
+down.
+Again, most of the times this is true
+and we'll explain when this is not true
+in this video.
+Everything else in this video is just
+about explaining the various scenarios
+of these two sentences I just said.
+Which Which are the sentences? You buy
+call option if you think the stock will
+go up and you sell call option if you
+think the stock will go down. That's it.
+And that's all you need to learn about
+call options. Everything else is
+secondary, we'll explain.
+But before understanding what's a
+&gt;&gt; [music]
+&gt;&gt; call option, we have to understand
+what's a futures contract because
+futures are the building blocks of
+options. So, to understand options, we
+need to understand futures and I'll give
+you a very simple example to learn this.
+So, let's say that Infosys is trading at
+900 rupees right now.
+And you want to buy Infosys next month
+around 900 rupees from somebody, right?
+Let's say me because I have some Infosys
+stock with me. Now, we have to
+understand what is happening here. You
+have the desire to buy the stock because
+next month, for some reason, you're only
+doing it next month and I want to sell
+it next month for some reason. So, you
+will come to me and say "You know what?
+Next month, 30th, I'll buy Infosys from
+you
+um at 900 rupees." The stock is
+currently trading at 900.
+So, I'll say done.
+So, what is happening underneath this
+transaction? You think the stock price
+will go up. I am worried the stock price
+might go down.
+&gt;&gt; [music]
+&gt;&gt; And right now it's at a reasonable price
+where we both are comfortable.
+And we are happy doing a deal at the
+current price
+because we are, you know, like guarding
+our interests and we agreed, right? So,
+interestingly, stock market is the only
+place, you know, where two people do
+opposite things, but they both think
+they're right. And this is This is one
+more example of that. But anyway, so you
+got the meta and this is a futures
+transaction. We both agree next month
+we'll do it at this price. There are
+several examples like that. Real estate
+transactions are a classic example.
+Okay, next month I'll buy this plot from
+you, bro. And then you'll disappear.
+&gt;&gt; [laughter]
+&gt;&gt; Anyway, but anyway, so no disappearance
+in this case.
+So,
+So, what is an option? Now that you
+understood what's the future, which is
+basically pre-agreed price, we
+&gt;&gt; [music]
+&gt;&gt; somewhere near the current price, we do
+a transaction next month. So, what's an
+option? You want to buy Infosys at 900
+next month and you are worried the
+prices will go up, right? Now here comes
+the twist.
+You come to me and say, "I'll buy
+Infosys at 900 rupees from you next
+month, [music] 30th,
+if I feel like." Right? And that's the
+catch.
+And then obviously I'll be like, "What
+do you mean by you feel like? You feel
+like you'll buy it from me? If you don't
+feel like you won't buy it from me." And
+I'm not going to agree to that.
+But then why did I say no to this thing,
+right? This is what we have to agree. I
+understand.
+I'm That's because I'm like a very smart
+person and I understood what is the
+meaning of I feel like.
+&gt;&gt; [music]
+&gt;&gt; Uh,
+when you say,
+"If you feel like you'll do it." What it
+actually means is
+you have a right to buy Infosys from me
+at 900, right? [music]
+But you might not always come to me to
+buy at 900.
+Which also means
+I have to sell you Infosys at 900 if you
+feel like doing it. But I can't say no.
+Basically, you have choice, I don't have
+choice.
+So,
+when So, then the question becomes when
+will you buy it from me if you feel
+like? I mean, when will you feel like
+becomes the question. You will feel like
+buying Infosys at 900 from me, not if
+Infosys go to a goes to 800 next month,
+right? Because then you won't feel like
+buying Infosys. You'll be like, "Hmm,
+why should I pay 900 to him? Stock is at
+800 now." So, you'll only buy Infosys
+from me next month if it is more than
+900, right? That's when you will feel
+like doing it.
+And if it's at 800, 850, or something,
+you will go buy it at the market at a
+lower price.
+So, basically, if Infosys above 900,
+you'll buy it from me at 900. If it is
+below 900, you'll buy it from somebody
+else at uh
+whatever is the market price.
+So, let's try to understand uh what
+happens in this case in various
+scenarios. Let's say Infosys at 860,
+you'll buy it at 860. If it is at 890,
+you'll buy it at 890. It is at 898,
+you'll buy it at 898. If it is at 900,
+you'll buy it at 900. But, if it is at
+901,
+you will still buy it at 900 from me.
+Why? Because I agreed to that deal,
+right? So, you'll actually make a rupee
+profit because you are getting something
+which is worth 901 at a discounted price
+of 900, and I am making a loss of 1
+rupee.
+Similarly, if it is at 902, you'll still
+buy it from me at 900. You make 2 rupees
+free, I lose 2 rupees.
+&gt;&gt; [music]
+&gt;&gt; If it is at 903, you'll buy it at 900. I
+lose 3 rupees, you make 3 rupees. If it
+is at 904, you make 4, I lose 4. If it's
+at 930, you make 30 profit, I lose 30.
+Why? Because I'm selling it to you at a
+discounted price.
+&gt;&gt; [music]
+&gt;&gt; And similarly, if it goes to 960, you
+know the math. I'm not going to repeat
+this right now. Forget the math.
+So, let's unpack what happens in this
+call option.
+You can buy a stock at a pre-agreed
+price if you feel like doing it.
+&gt;&gt; [music]
+&gt;&gt; In other words, you have the right to
+buy buy stock from me at a pre-agreed
+price, which is at 900 we talked about,
+[music] right?
+And the important point is you don't
+have to buy the stock from me at that
+price, meaning you don't have an
+obligation to buy from me, right?
+It's a right,
+not an obligation. Just like voting
+rights. You can vote if you feel like,
+if you don't feel like, you don't have
+to vote. But again, for voting, please
+do voting because it's very important.
+Anyway, the point is this is an option,
+and that's why it's called a call
+option. It's optional for you. You have
+an option to buy from me if you feel
+like. So now let's try to understand
+some terminology.
+&gt;&gt; [clears throat]
+&gt;&gt; The pre-agreed price at which you buy is
+called the strike price. So Infosys 900
+call is a right to buy Infosys at 900.
+Infosys 910 call is a is a right to buy
+Infosys at 910, right? And in this
+scheme, like we said, the profit is
+yours, loss is mine.
+Basically, I am protecting you from big
+losses. And where else have you heard of
+somebody protecting somebody else from
+big losses?
+Yep.
+&gt;&gt; [music]
+&gt;&gt; Yep. Yep. Yep. That's it. It's an
+insurance. So options basically is like
+an insurance.
+&gt;&gt; [music]
+&gt;&gt; An option buyer is a person who buys
+insurance, basically you, because you
+bought the right to protect your
+damages, right? An option seller is a
+person who sells insurance.
+So now think about it this way, right?
+When you are going to an insurance
+company and say, "Boss, if I get into an
+accident, it might happen. I'll come to
+you if I feel like, and you have to
+protect my big losses."
+That doesn't happen for free, right? The
+moment you go say that to an insurance
+company, you'll be like, "Boss, paise
+nikalo.
+&gt;&gt; [music]
+&gt;&gt; Give me some money."
+And that money is called what? Insurance
+premium.
+&gt;&gt; [music]
+&gt;&gt; Exactly like that [clears throat] in
+options trading, there's something
+called options premium, which is
+basically
+&gt;&gt; [music]
+&gt;&gt; the price of a protection [laughter]
+which an option buyer pays an option
+seller.
+And this is paid in the beginning,
+obviously, just like insurance premium.
+And let's say
+in this case, we'll do
+&gt;&gt; [music]
+&gt;&gt; do some examples. Let's say for whatever
+reason
+I have decided that
+you know
+30 rupees is the premium. So, 30 rupees
+is the
+um
+uh
+option premium which you have to pay me
+if I am going to agree to cover your
+losses, right? So, let's look at some
+scenarios. In scenario one, Infosys go
+to 960.
+&gt;&gt; [music]
+&gt;&gt; So, you will get Infosys at 900 rupees.
+Which means you're getting something
+uh worth 960 at 900 rupees. So, you're
+making a 60 rupee clean profit. And you
+paid me the premium of 30. So, obviously
+your total profit is 60 minus 30 is 30
+rupees.
+And what happens at my side?
+&gt;&gt; [music]
+&gt;&gt; I am selling Infy to you at 900, but
+it's actually worth 960. So, I'm taking
+a 60 rupee hit.
+But I got the premium you gave me. So,
+30 rupees I'm going to offset against
+that. So, my total loss is 60 minus 30,
+30 rupees loss.
+Please note the point here that you made
+exactly 30 profit and I made exactly 30
+loss. Whatever your profit is my loss,
+it's a zero-sum game. Your loss, my
+profit. Your profit,
+uh my loss.
+Now, let's take another scenario.
+Infosys goes to 910.
+And you get Infy at uh obviously 900.
+So, something worth 910 you bought for
+900. You made 10 rupee profit.
+And you paid a premium of 30 rupees. Uh
+so, you are actually losing because 30
+minus 10, 20 rupees you're losing. And
+in this case I make money because
+See, I sold Infy to you at 900, agreed.
+It's worth 910. So, I'm losing 10 rupees
+there, but I actually got your premium
+of 30. So, total I'm making 20 rupees.
+Again, in this scenario also
+your loss is my profit. Your profit is
+my loss. So, I you lost 20 rupees. I
+made 20 rupees. It's a zero-sum game. In
+any option trading transaction, please
+note that whatever one side got loss,
+the other side will have that profit.
+It'll always add up to zero, right?
+So, now I have question what what if
+INFY is at 850?
+&gt;&gt; [music]
+&gt;&gt; You think about what will happen and you
+know, let me know.
+So anyway, let's look at some scenarios.
+&gt;&gt; [clears throat]
+&gt;&gt; If Infosys is at 900 rupees,
+&gt;&gt; [music]
+&gt;&gt; uh what will happen? In this case,
+you get to buy something worth 900 at
+900. So you won't make or lose money and
+I get to sell you something worth 900 at
+900. So I don't make or sell make make
+or lose money either.
+&gt;&gt; [music]
+&gt;&gt; But I have the premium which you gave
+me, so I make 30 rupees full premium
+&gt;&gt; [music]
+&gt;&gt; in the case where Infosys ends at 900.
+If it's worth 900, I'm making full
+premium from you.
+And you're losing the entire premium. So
+I make plus 30, you make minus 30.
+&gt;&gt; [music]
+&gt;&gt; Second scenario.
+Uh let's say 920 Infosys is at
+In that case, my P&amp;L is 20 rupees loss
+on the stock because I sold you 920
+Kamal at 900.
+But I make the 30 rupee premium. So 20
+minus 30, I net net make 10 rupees. And
+you lose 10 rupees. Now now I'm not
+going to do the other side because you
+know one profit is one loss.
+&gt;&gt; [music]
+&gt;&gt; If it's at 930,
+930 minus 900 30 plus 30,
+so I make zero. You also make zero. And
+this price at which this happens is
+called break even price. We'll visit
+that break even price in future. But
+basically
+don't worry about it. It's just a name.
+It doesn't matter.
+Let's say Infosys goes to 950.
+Um I lose 50 rupees because I'm selling
+you something worth 950 at 900, but I
+make the 30 rupee premium. So my loss is
+20 because 30 minus 50, I lose 20
+rupees. You make 20 rupees because you
+made 50 rupees on the stock, but you
+lost lose that 30 rupee [music] premium.
+Similarly at 1,000, I make 100 minus 30
+70 loss. You make 100 minus 30 70
+profit.
+If Infosys goes to let's say 10,000 for
+some reason, right?
+Uh
+you [music]
+Sorry, I actually lose a lot. 10,000
+minus 900, 9,100 rupees I lose. Then I
+get that 30 rupee compensation premium.
+So net net I lose 9,000
+70 and you make 9,070. So the
+interesting thing to notice here is that
+as an option buyer,
+you have
+unlimited profit and limited loss.
+And as an option seller,
+&gt;&gt; [music]
+&gt;&gt; I have limited profit and unlimited
+loss,
+right? This is like a very important
+foundational thing which everyone talks
+about option trading.
+Buyers have unlimited profit, sellers
+have unlimited loss, kind of.
+But here's an interesting thing, sellers
+always make money but we'll come to that
+but usually selling is a better
+business, right? As in the long run.
+But we'll revisit that. For now it's
+just important to know this.
+&gt;&gt; [music]
+&gt;&gt; So now we'll come to the last point
+which is when to buy and when to sell.
+So buy a call option if you think the
+stock price will go up.
+But
+like we just saw,
+even if it goes up, you need not make
+money. Why? Because you have to recover
+the premium paid, no, like
+that's the problem. Like you have to
+recover that premium you paid, which
+means the stock has to move
+significantly. It has to go up a lot.
+And look at it from the selling point of
+view. You can sell a call option if you
+think the stock price will not go up,
+right?
+That is if the stock price doesn't rise,
+you'll always make money on a call
+option.
+Even if the stock price goes up a little
+bit, it's okay. You have that premium so
+you'll still make money.
+&gt;&gt; [music]
+&gt;&gt; So essentially what I'm saying is that
+you can sell
+a call option if the stock stays right
+there, if it goes down, if it goes up a
+little bit, all of the scenario will
+make money.
+So basically in selling there's a lot of
+ways in which you can make money, but in
+buying, there's only one way stock does
+a big move, right?
+Uh
+So, that was a particular kind of option
+with strike price at 900 when the stock
+price was 900. But,
+there could be other kinds of option,
+right? Like the strike strike price is
+950. So,
+like you're saying that, "Okay, um
+I want the right to buy Infosys at 950
+when the stock [clears throat] is at
+900." Uh so, now it's a big move we are
+talking about.
+And from our seller's perspective, it's
+a lot safer to do that kind of bet.
+So, this kind of option happens because
+the option buyer thinks that there's a
+big move coming.
+Although, the big moves are rare, for
+some reason he believes that there's a
+big move coming.
+&gt;&gt; [music]
+&gt;&gt; Right? In In such cases like that. So,
+you're saying that Infosys at 900, but I
+want the right to buy it at 950. In such
+cases,
+the stock price,
+if it doesn't rise dramatically, the
+seller of the option will make money.
+Which means most likely in this example,
+I will make money because it was between
+you and me, right? I'm the seller, you
+are the buyer.
+And most likely, you are going to lose
+money on this transaction. Why? Because
+big moves are not very common in stock
+market despite what people say. So, buy
+this kind of an option only if you think
+the stock will move up massively. And
+sell this kind of an option if you think
+the stock will not move up massively.
+Right?
+Needless to say, most of the time
+sellers win in this kind of scenarios.
+Um so, and that is like this kind of
+option trading. Which kind of uh
+leaves you with a question, right? So,
+why did the buyer agree to take such an
+unlikely far away bet?
+So, that you can think through.
+Uh but, we will uh
+definitely tell you why that happens in
+future episodes, right? [music]
+So, this is our first episode about um
+call options
+&gt;&gt; [music]
+&gt;&gt; in our learn options trading with
+Sensibull
+series.
+Uh, we'll see you again in the next
+lesson, which is about put options.

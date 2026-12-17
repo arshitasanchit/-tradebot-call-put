@@ -1,0 +1,407 @@
+The Safest Nifty Strategy When You Can't Watch the Market All Day | Does It Work?
+This option trading strategy almost
+always works in Nifty and we have seen
+examples of this in our earlier videos.
+Today again, I'm going to create it for
+the month of July and we will also see
+in our upcoming videos whether this
+strategy works in Bank Nifty also or
+not. So again, this is a monthly setup
+and I am on July 1st and we will create
+a monthly non-directional hedged option
+strategy and we'll see what kind of
+returns this strategy can generate. Now,
+expiry is on 28th of July, so I have
+selected 28th of July. Market is at
+around 23,921.
+I go up and maybe I will select
+something close to 30-35 delta. So, 0.34
+is the delta and I will buy one lot of
+24,400 call. Now, when I'm buying this
+24,400 call, it is costing me 186
+rupees. I'll go further up from 24,400
+and I'll try to find out something can
+cover this 186 rupees in two lots. So,
+what I will do I will sell 24,700,
+which is giving me 99.5 rupees. So, I
+will sell two lots of this. So, on call
+side I will buy one lot and I will sell
+two lots of this. I have covered all the
+premium I have paid to the market and I
+have still taken a little bit of credit.
+The trade is safe up to 25,012. Market
+is at 23,921.
+This is one part of the strategy. Let us
+go to the put side also now. On put side
+again, we will select something close to
+30 delta and I will buy 23,600
+and again I will go down by 300-400
+points and will sell 23,300,
+again two lots, right? Now, see the
+dimensions of this strategy. This
+strategy is safe from 22,942, which is
+almost 1,000 points on the lower side
+and 25,060
+on the upside. So, 1,000 points safety
+on the downside, 1,000 points safety on
+the upside. So, overall it's a 2,000
+points wide strategy. We can always
+think that okay, nowadays market is very
+volatile market can definitely make a
+move of 500 to 1,000 points in few days.
+Yes, that is possible. So, accordingly
+adjustment is also possible because we
+are not creating a very high ratio. We
+are creating a ratio of only 1:2. If I
+would have created a ratio of 1:3, 1:4,
+then that would have been difficult to
+adjust. But in that case, we would have
+got a much wider range also. In the end
+of this video, I will also show you if
+you create a ratio of 1:3 or 1:4, what
+kind of range you will get. Welcome to
+another video by The Option School. This
+is your friend Pradeep Singla. You can
+join our YouTube WhatsApp community.
+Link is given in the description. We
+provide pre-market report every morning
+in the community. So, this trade as of
+now is taking 2.39 lakh and many of you
+talk about probability of profit POP, it
+is 76.39%
+in this trade. Now, one thing which is
+very, very important, there is a
+horizontal line. Now, this horizontal
+line describes what will happen to this
+strategy in case market is very range
+bound. This horizontal line is
+describing the premium of 3893. 3893
+means on 2.39 lakh, I am getting a
+profit of around 1.3 to 1.4% in case
+market doesn't become volatile. And in
+case market becomes volatile and breaks
+any of our adjustment points, then
+obviously the game will change. Now,
+what are the two adjustment points in
+this strategy? These two peaks, these
+two peaks of triangles are the
+adjustment points of this strategy. And
+what are these adjustment points? These
+are the strikes which we have sold. So,
+23,300 put is my adjustment point. In
+case market goes below 23,300,
+we need to adjust this position. In case
+market goes above 24,700,
+we need to adjust this position. When we
+are talking about this, 1:2 1:2 ratio
+spread, so combined strategy is known as
+a Batman strategy, which is very popular
+with regular traders and even with
+people who want to invest decent amount
+of money in the market. Now, the next
+question is that, "Okay, it has
+unlimited risk. What will happen in case
+market suddenly goes down? What will
+happen in case market suddenly goes up?"
+So, yes, that is there because sold puts
+and sold calls in number are more than
+purchased puts or purchased calls. So,
+one of the solution of this thing is
+that, "Okay, we buy something weekly."
+Let me show you that. So, we are on 28th
+July expiry. We will buy something for
+7th July, and this is purely for any
+kind of a wild move. Wild move doesn't
+mean that market is moving by 200 300
+points. Wild move is that, "Okay, market
+has gone down by more than 1,000 1,200
+points, or market has gone up by more
+than 1,000 1,200 points." So, whatever
+is my break even point, close to that if
+I can afford, if I can see that, "Okay,
+premiums are not very heavy." So, my
+lower side break even is 22,940. I will
+try something like 22,900. So, 22,900
+is 4 rupees only. I can afford to buy
+this. I will buy this. And similarly on
+upside, it was more than 25,000. So, I
+will go on upside and I will see, "Can I
+buy 25,000?" Yes, I can buy 25,000. Now,
+these two things are done so that there
+is no unlimited loss. Again, please mind
+my words. It is done so that there is no
+unlimited loss. Secondly, it reduces my
+margin drastically. But, I need to do it
+every week. I need to do it every week.
+So, till 7th July, this protection is
+working for me. And on 6th July or on
+7th July, I need to shift it to 14th
+July for these protections. And what
+about payoff diagram? Obviously, my main
+trade is for which expiry? My main trade
+is for 28th July. So, I will shift the
+payoff diagram to 28th July. Right? If
+you see now, this is the trade. Upside,
+it is 100% safe as per this pay off
+diagram, but mind the blue line. The
+blue line is not saying that okay, this
+trade will be always profitable. No, it
+is saying that okay, if 7 July market
+moves up and down, the blue line will
+definitely definitely give us some loss.
+And I can make it much more balanced if
+I can change the call because we have
+purchased, I think, slightly closer
+call. So, what I can do, I can buy a
+25,100 call. With that, it will become a
+very symmetric trade. See this now. It
+becomes more clear, right? This is in
+case you are really afraid that okay,
+market can go here and there, then
+definitely this is advisable. There are
+two three things you can do. You can
+always purchase these protections at
+around 3:15, and maybe morning 9:15 you
+can remove this. That will increase
+little bit of cost, but this, if you're
+doing it in multiple lots, doesn't
+matter much. But for simplicity, I am
+not buying this because every week I
+have to do it, and then the pay off
+diagram, every time I need to change.
+So, I'm removing this buying, and I'm
+removing this 7 July buying also. I'm
+sticking to my original trade, which is
+this, right? Let us move ahead in this
+monthly option trade and see what kind
+of profits can be generated. And since
+we have money, so maybe let us say I'm
+doing it in four lots, which requires
+around 9.5 if I buy protections. This
+will drastically get reduced. It will be
+around 7 lakh rupees. Now, we have spent
+around 10 lakh rupees, so 2% of 10 lakh
+is 20,000 rupees. I would definitely be
+doing something in case I'm making
+20,000 rupees. In case I'm required to
+do any adjustment, definitely I'll do
+those adjustments also. Let's see next
+day. Okay, nothing much has happened.
+I'm already making 7,000 rupees, which
+is okay. Market has slightly gone up.
+Rather, it has gone up by almost 200
+points. Next day. Okay, again market has
+gone up. We started with 23,920, and in
+two days from 23,920, market is 24,347.
+So, that means around 450 points market
+it moved, and the trade is still giving
+me profit. That is the beauty of such a
+wide range strategy. Next day, okay,
+market is stable. It is giving me now
+14,000 rupees profit. It is not at all
+compulsory that okay, I sit in this
+trade till end. If I am getting my
+required profit earlier, I should
+definitely close the trade also if
+possible. Next day, 13,040. Has the
+market touched any of the break even
+points? My break even point on the
+upside is around 24,700.
+Market it is around 24,456.
+So, till I have a gap of around 250
+points on the upside. Next day, okay,
+market has a retrace back. The trade is
+giving me a solid 17,000 rupees. If I
+say it's 10 lakh rupees, it's almost
+1.7%. Maybe the weeks has increased and
+my estimated margin is slightly
+increased. So, that is also very
+important to know. Whenever you are
+trading, always try to keep 10 to 20%
+extra margin in your trade because
+nowadays margin requirement is based on
+volatility weeks of options. If implied
+volatility or weeks increases, margin
+requirement also increases although
+marginally. Next day, okay, market has
+gone down. Margin requirement has gone
+down and our profit and loss has also
+gone down. But as far as our pay off
+diagram, it is clearly signaling that
+okay, I do not require to do any
+adjustment because none of my adjustment
+points are touched. Now again, market
+has gone up. 19,000 rupees profit. Next,
+18,000 rupees profit. 14 July, I am
+again making 19,000 rupees. Now I am
+making 23,000 rupees. Now, one of the
+most logical question is you are saying
+that okay, net credit received is 15,000
+rupees and this net credit is
+represented by this horizontal line.
+Now, if that net credit is 15,000
+rupees, how come I making 23,000 rupees
+when market is still at that horizontal
+line? That is the biggest catch and that
+is what we always talk in all our
+videos. That is a blue line. Blue line
+is giving me more profit, but green
+line, which is a valid line on the
+expiry day, says that okay, on expiry
+market is at these levels, we will get
+15,000 rupees. But, before expiry, we
+are now at 15th of July. So, before
+expiry, blue line can definitely expand
+above the green line. Now, here the
+required profit is there. Now, two
+things can be done. One is we can
+definitely square off the whole trade.
+That is not really really 2.3% is great
+return in these kind of markets. And
+second is if we know how to lock this
+profit. There are ways and means of
+locking this profit also. Most of the
+times traders lose because they do not
+book or lock their profits when profit
+is there, thinking I can make more
+profit. Now, here also the maximum
+profit really showing 93,000. And right
+now my profit is only 23,000. Definitely
+there can be a thought process that
+okay, why should I leave 70,000 on the
+table? No, the 93,000 is not a realistic
+expectation at all. So, two to three
+percent is definitely a realistic
+expectation. At this stage, you should
+definitely know how to lock this profit.
+So, in our courses, we give all the
+complete details, the complete
+framework, how to enter the trade, what
+kind of delta you should choose, how and
+when to adjust the trades, how to lock
+or book the profits. And this complete
+framework we have created for three
+strategies, which are monthly income
+strategies in Nifty, iron fly, iron
+condor, and double calendar spread. Not
+only we have created the framework, we
+have also applied that framework for 12
+continuous months. So, when you see the
+actual application of framework, because
+every month market can show a totally
+new kind of isn't it? So, once you know
+how to apply the framework in different
+different situations, you become very
+confident in using those kind of setups
+profitably. If you wish to enroll for
+any of these courses or all of these
+courses, you can contact us on the
+numbers given on the screen. I'm leaving
+the numbers in the description also.
+Now, this is the level at which we can
+definitely square off the trade or lock
+the profit. But, for learning sake, in
+case we are requiring to do any
+adjustment, let us move ahead and see
+that okay, if any adjustment is
+required. Next day, okay, no adjustment
+so far, 25,000 rupees profits, 26,000
+rupees profit. Next day, 27. Although
+the profit is increasing, but I'm still
+not recommending these kind of positions
+where my loss is not locked. At this
+stage, definitely, there can be one of
+the ways that okay, I go to 28th July
+and I buy something something like
+23,000 put which is giving which is
+costing me only 5 rupees. The downside
+is completely locked and 25,000 call
+because already the prices have gone
+now, maybe 25,050. So, this will lock
+the whole trade, right? At this stage,
+yes. It is very easy to do and it must
+be done if we are continuing with the
+trade. We should not land into a
+situation where from a profit of 25,
+26,000, I land up in a loss of 10,000 or
+even 5,000. Now, my maximum loss is 390
+rupees only. Even this can be reduced.
+So, what how can I reduce it? This 25,
+50, I can make it 25,000, right? Then
+there is zero max loss or I can make it
+25, 50 if I'm very sure that okay,
+market is not going to go anywhere. Even
+on the put side, I can reduce it by 50
+points, right? Don't worry, these are
+not many legs. We have done only 1:2,
+1:2 ratio spread on call side and put
+side and then we have purchased
+protections only for learning sake. We
+are going ahead and seeing the trade
+till expiry what happens to the trade.
+Next day, little bit of reduction in
+profit and expiry is on 28th. See, this
+line always said that okay, my profit
+will be less because I have purchased
+some options. My net credit from 15,000
+has reduced to 12,000. So, again, this
+shows that, "Okay, whenever I'm getting
+a solid profit, I should definitely
+definitely consider booking the profits,
+and then maybe I can shift to some other
+trade also." Many finer details of these
+kind of strategies we are discussing
+with our membership videos. So, we have
+three membership videos, silver, toss
+insights, and toss premium. If you're
+interested in joining any of the
+membership videos, you can just click on
+the join button and listen to the
+details there. If you find any value in
+those membership videos, you can join
+our membership also. As promised in the
+start, let me show you if in case you
+create the strategy as 1:3 1:3 ratio as
+well, rather than 1:2 1:2, it will
+require a little bit of extra margin,
+but break even points will definitely
+widen. So, again, I'm on 28th July
+morning, and I'm buying the same thing
+which I purchased there, 24,400.
+Now, since I'm buying one and selling
+three, so I can go further away.
+Earlier, I had sold 24,700. Now, instead
+of selling 24,700, what I can do, I can
+do sell even 24,850, because I will be
+selling three lots of this. And
+similarly, on put side, even if I buy
+the same strike which I purchased
+earlier, which was 23,600,
+which is 194, I now will be selling
+three lots of, let's say, 23,700. Let me
+complete the trade. I purchased 23,600,
+and I will be selling three lots of
+23,000, sorry. 1 2 3, and similarly,
+this 1 2 and 3. Again, if you see in the
+middle, I have got some credit, which is
+around 3,000 rupees. And now you see the
+break even points. Break even points are
+22,677
+and 25,098.
+So, on the upside, it has not increased
+much, but on the downside, definitely it
+has widened by around 300 to 350 points.
+And in the middle, we are getting 3,000
+rupees credit. Overall, this trade is
+taking a little bit of extra margin,
+which can be reduced by buying weekly
+calls or very very far OTM calls and
+puts. Leaving you with another very
+interesting video. You will definitely
+like it. Do like this video. Do share
+this video to someone to whom you think
+it will be useful and do not do not
+forget to subscribe to the channel and
+click that bell icon so that you do not
+miss on any latest uploads by us. Thanks
+and see you in the next video.
