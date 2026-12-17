@@ -7830,3 +7830,13 @@ User ne sahi challenge kiya ("sab check kiya? itni jaldi?"). 6 hunted-but-untest
 | Zweig breadth thrust | SKIPPED | — | — | breadth_10y.json.gz = SECTOR prices (XLK/XLF), adv/decline data nahi — false-nahi-sikhaane ke liye khula chhoda |
 | PCR contrarian | SKIPPED | — | — | data available nahi tha is round me |
 **Total ab tak: 15 systems tested, 0 beats bot. Sirf 200DMA (dd-halver) + VIX-contango (CAGR +1.4pt, dd −35%) honorable.** Rig: harness/exp386b_round2.py; data: harness/data/exp386b_round2.json
+
+### EXP386c — PCR + ZWEIG, APNE DATA SE (jugad): VERDICT — dono FAIL/marginal (Dec 17)
+PCR: SPY EOD chains (2008-2025) ke volume se APNA put/call ratio banaya (4,514 din, mean 1.53). Zweig-proxy: 9 sector ETFs ka 20DMA breadth (classic NYSE A/D free me nahi mila — Yahoo ^ADV dead, Barchart paid).
+| Variant | 2008-25 net | CAGR | DD | Verdict |
+|---|---|---|---|---|
+| B&H (same window) | (see json) | ~8% | −57% | baseline |
+| PCR vol >1.2 hold 5d | +405% | 8.93% | −48.4% | ⚠️ B&H ke barabar, dd zyada — marginaal |
+| PCR vol z>2 hold5/10 | +40-52% | 1.8-2.2% | −35% | ❌ |
+| Zweig-proxy sectors | +2.9% | 0.15% | −1.9% | ❌ (1 trade hi) |
+**EXP386 SERIES FINAL: 18 systems tested, ZERO beats bot (Sharpe 1.67). Honorable: 200DMA (dd-halver), VIX/VIX3M contango (CAGR +1.4pt), PCR-1.2 (≈B&H). MAHA-SEEKH #11: "duniya ke best" ke naam pe bechte hain — honest costs + 1-day lag + apna data pe test karo, 90% naam-ke-vaaste hain.** Rigs: exp386_autopilot/exp386b_round2/exp386c_pcr_breadth.py
