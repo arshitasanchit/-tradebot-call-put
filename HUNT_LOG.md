@@ -175,3 +175,7 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - All major mechanical families ALREADY TESTED (exp398 + earlier): FVG/order-block, donchian, ORB, engulfing/inside-bar, fib, RSI/BB/MACD grid (exp395 11,378 variants), PCR, calendar. ZERO beats.
 - Not yet tested: floor pivot-points + CPR intraday (needs 5m data, next exp).
 ### SERIES TOTAL: ~11,600 systems. ZERO beat bot (Sharpe 1.67, dd −11.3%).
+
+## exp399b: floor pivots + CPR intraday (last untested corpus family) — 0 beats
+- SPY 5m 10y, bar-level, 1bp cost, train/OOS 70/30: CPR-trend OOS −0.53 ❌ | CPR-narrow-breakout OOS −0.80 ❌ | R1/S1-breakout OOS −0.61 ❌
+### FINAL: 124-channel sweep POORA ho gaya. ~11,600 systems tested, ZERO beat bot. Corpus 10,295 transcripts committed.
