@@ -131,3 +131,12 @@ Remaining honest avenues: (a) bot-leg daily overlay proof (engine re-run needed)
 
 ### SERIES TOTAL: ~67 systems, 7 rounds, ZERO beats bot (Sharpe 1.67).
 WORLD BENCHMARK (honest table): B&H 99y CAGR 6.25/dd −86 | CBOE PUT 35y CAGR 17.05/dd −37 | Bot 12y CAGR ~8.7/dd −11.3/Sharpe 1.67 — bot best risk-adjusted.
+
+## exp394+395: hunt ROUND 4 - MINING + MEGA-GRID (11,500+ variants) — 0 beats
+- exp394: 486 real strategy files mined from GitHub (freqtrade collections, 5.7k+5.6k star repos) → 1,761 distinct indicator-rule atoms → 141 evaluable rules tested on SPY 30y. Best Sharpe 0.66 ❌
+- exp395: **11,378-variant mega-grid** (RSI 14p×20entry×20exit×2dma, MA crosses, BB, TSM, 52w-high, Stoch, CCI, MFI, DIP, VIX-regime) with honest train(1996-2016)/test(2017-2026 OOS) split.
+  - BEAT bar: train Sharpe>1.67 AND OOS>1.67 → **beat_count = 0**
+  - Best train: STOCH9<20_dma1 (0.93); best OOS: RSI3<19 (0.90) — koi bhi 1.0 cross nahi karta
+
+### FINAL SERIES: ~11,550 variants/rules tested. ZERO beat bot (Sharpe 1.67). Indicator-rule space on daily SPY is EMPTY of bot-beaters.
+Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data re-download) + live validation (needs Alpaca key).
