@@ -217,3 +217,8 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
   | 9/20EMA 5m SPY10y | -0.46 | 0.09 | -7.8% | FAIL |
 - SPX99y near-miss honestly noted: OOS 1.63 vs bar 1.67 AND dd -33.9% vs bot -11.3% — double disqualified. Train Sharpe 5.07 on 1927-1996 = pre-modern regime artifact, not trustworthy.
 ### SERIES TOTAL: ~11,617 systems/variants. ZERO beat bot. Corpus mining now genuinely done end-to-end.
+
+## exp405: last testable corpus atoms (levels+volume) — 0 beats; 152-atom FULL audit done
+- PDH breakout L ❌ (oos 0.04) | PDH breakout + volume-spike ❌ (-0.28) | PDH rejection S ❌ (-0.88, dd -71%) | 20d-high + volume-spike ❌ (0.38, only 24 trades) | 5m PDH/PDL breakout ❌ (-0.79)
+- 152-atom audit (harness/data/exp403_atom_audit.csv): 79 param-variants covered by mega-grid, 41 directly tested exp391-405, 15 options-only (chains data gone), 12 education-only, 5 meta/business n/a. 100% accounted.
+### SERIES TOTAL: ~11,622 systems/variants. ZERO beat bot. Corpus study+test cycle CLOSED.
