@@ -254,3 +254,11 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - TOTAL tested 12,062,144 / scored 10,854,008. beat_count 0.
 - Best train: V2of3:WILLR10<-80&ROC63>-0.05&BB20_3.0pb<0.05 → 1.27/OOS 0.69 FAIL. Best OOS: XOR BB15_1.0pb>0.8^RSI8>60 → 1.49/train −0.11 FAIL (regime luck; interesting dd −4.3% but no train edge).
 ### SERIES TOTAL: ~26,803,234 (≈2.68 CRORE) systems/variants tested. ZERO beat bot.
+
+## GITHUB FULL-SWEEP (742-repo search, 740 cloned, 72,306 strategy files) + exp412: NEW-VOCAB round — 6.01M variants — 0 beats
+- Sweep: 8 search queries, stars-sorted, 742 unique repos cloned depth-1 (backtrader, backtesting.py, OctoBot, binance-trading-bot, hikyuu, fastquant, Gekko-Strategies, ai-trader, ...). Vocab mining: 2,482 distinct indicator-call names.
+- NEW indicator classes vs 798-atom pool (usage: repos): PPO/APO (269/108), TEMA/DEMA/TRIMA (127/114/10), OBV (89), TSF/LinReg slope (49), Aroon (46), BOP (35), AD/ADOSC, ADXR, UltOsc, StochRSI, VWMA, HMA, Donchian-mid, Alligator, Ichimoku, Williams fractal, Z-score, Vortex, Fisher, Choppiness, Force, EOM, Coppock, KST, RVI, Chandelier, Correl(close,vol). MAMA + Hilbert-HT family found but NOT faithfully translatable to daily rules (noted, not skipped silently).
+- exp412 (harness/exp412_newvocab.py): 105 new atoms → singles + ALL AND/OR pairs + 1.5M triples + 1.5M quads + NOT/XOR pairs + 2of3 voting = 6,011,025 tested / 4,754,630 scored. beat_count 0.
+- Best train: LRSLOPE10<0&KST&CORRcv<-0.3&COPPOCK → 1.04/OOS 0.36 FAIL. Best OOS: V2of3:ADOSC<0+OBVslope+BOP<0 → 1.48/train 0.52 FAIL.
+- MAHA-SEEKH #16: local var `rng` clobbered the seeded generator in Choppiness block → crash; renamed, rerun.
+### SERIES TOTAL: ~32,814,259 (≈3.28 CRORE) tested. ZERO beat bot.
