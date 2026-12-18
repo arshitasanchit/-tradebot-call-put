@@ -1,9 +1,9 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp414",
+ "last_exp": "exp415",
  "next_exp": "exp413",
- "last_round_name": "exp414-github-batch3",
- "last_round_commit": "11b2146",
+ "last_round_name": "exp415-mql-pine-niche",
+ "last_round_commit": "PENDING",
  "last_housekeeping": "exp383: watchman-gate on IC REJECTED — skip -$42k, half -$21k, dd worse; fat premium > extra move (MAHA-SEEKH #6: premise-truth != trade-edge); IC pure + engine separate = final config",
  "official_baseline": {
   "trades": 94,
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "User-given rounds pending: (1) 5m intraday combo grid (spy_10y_5m.csv, KAGGLE), (2) sextet-OR naye seeds (KAGGLE). Ya naya vocab niche/non-English sources se. Kaggle token ~/.kaggle me setup pending. Series ~38,817,980 tested, 0 beats.",
+ "next_action": "User-given rounds pending: (1) 5m intraday combo grid (spy_10y_5m.csv, KAGGLE), (2) sextet-OR naye seeds (KAGGLE). Kaggle token setup DONE (~/.kaggle, verified). Ya aur niche vocab (Amibroker AFL, NinjaScript, TradingView community scripts). Series ~44,818,821 tested, 0 beats.",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
@@ -627,7 +627,7 @@
   "note": "OFF = +27596.15/-937.19 (4313t)"
  },
  "bakes": 53,
- "last_exp_summary": "exp414 GITHUB BATCH-3: 16 queries -> 720 naye repos mined (4 vocab JSONs committed). SACH: 0 naya indicator class — sab 34 batch-2 me already. GitHub vocab SATURATED (~3,400 repos). Grid redundant, nahi chalaya. Series ~38,817,980 tested, 0 beats, bot undefeated.",
+ "last_exp_summary": "exp415 MQL/PINE NICHE: 393 MetaTrader/TradingView repos mined (pehli baar .mq4/.mq5/.pine), 8 NAYE families (DeMarker, ALMA, BearsPower, BullsPower, OsMA, Gator, SWMA, CoG), 40-atom grid 6,000,841 tested / 4,391,309 scored, beat_count 0. MAHA-SEEKH #20 (pkill self-kill) + 79-repo hole fixed (done reset, full re-mine). Series ~44,818,821 (4.48 crore), 0 beats, bot undefeated.",
  "note_exp334": "exp334 REAL-INTRADAY: data = HF haochen111/LiveOption-Sample (371 din 2025-01..2026-06; stock_minute full-session, option_minute 15:20-15:59 + 5 full crash sessions Apr-2025; option_day EOD). Evidence committed: harness/data/spy_optmin_r2.json.gz (272 din ATM r2 map). CAUSE-KA-CAUSE: PaperBroker premium = base*(1+move*lev) — koi theta decay nahi; real ATM 0DTE 15:30->close median -8..-49pct. Knobs default-OFF: cut1530_bars, cut1530_vix, late_block_bars. NEXT exp335: real-r2 hybrid marking — covered dino pe final-exit segment real r2 se scale karke 10y baseline ki REAL inflation naapo (synthetic +27.8k me se kitna close-run synthetic hai).",
  "note_exp335": "exp335 REALITY-GAP: real_r2_mark knob (default-OFF) covered dino pe final-bar exits ko real mark karta hai = synth-1530-anchor x (1+r2_real(side)). Result: 10y +5,650.92 vs synthetic +27,798.75 (delta -22,148, post-2022 -7,125, worstDD -4,959). Sab se bada sach: no-theta simulator ne poora bake-book tune kiya — close-run riders real me theta se kha jate. CAVEAT: ATM-proxy r2 (deep-ITM kam tut-ta) -> upper bound. NEXT exp336: theta-aware premium model (real 0DTE minute data se calibrated) -> bake-book re-rank us lens se.",
  "note_exp336": "exp336 SHADOW BOOK: spy_theta_close_curve.json (real ATM 0DTE / no-theta-synth ratio, minutes-before-session-end, C 0.72-0.85 / P 0.50-0.65 at close, n=240-245 day-curves). theta_aware/real_r2_mark knobs ab SHADOW mode (out.shadow_net, trade_log shpnl) — zero path divergence. exp335 correction: uske numbers re-path-contaminated the. Overnight carry bug mila — exp337: 0DTE EOD settlement semantics sim me.",

@@ -277,3 +277,12 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - VERDICT: GitHub mainstream indicator vocabulary SATURATED (batch-1 742 + batch-2 1,965 + batch-3 720 = ~3,400 repos covered). Naya grid redundant — nahi chalaya (same classes exp413 honest rig pe already 0 beats). Aage naya vocab sirf niche/non-English/exotic sources se aa sakta hai.
 - SACH note: batch-1 ki 742-repo list file me commit nahi hui thi (sirf KNOWN classes dict me) — batch-3 dedupe batch-2 list se hua, batch-1 overlap KNOWN-class diff se handle.
 ### SERIES TOTAL: ~38,817,980 (≈3.88 CRORE) tested. ZERO beat bot. (mining rounds tested-count me nahi gine jab tak grid na chale)
+
+## exp415: MQL4/5 + PINE NICHE round — 393 repos mined + 6.0M-variant grid — 0 beats
+- Niche sweep (GitHub saturation ilaaj): 8 queries (topic:mql4/mql5/pinescript/tradingview, metatrader, expert advisor, pine script, forex-trading), 393 naye repos, list committed exp415_mqlpine_repolist.txt. MQL/Pine files (.mq4/.mq5/.mqh/.pine) pehla baar mine hue — miner exp415_mine_mql.py.
+- 8 NAYE families mile (py sweeps me kabhi nahi the): DeMarker, ALMA, BearsPower, BullsPower, OsMA, Gator, SWMA, CoG(Ehlers). Vocab JSONs: exp415_mql_pine_vocab_b1/b2.json.
+- MAHA-SEEKH #20 (self-caught): pkill pattern ne apna shell maar diya (pattern khud command-line me tha) — PID-based kill + grep-v-grep discipline. Side-hole: pehla killed run ne 79 repos done-mark kiye the bina mine kiye → done-list reset, poore 393 repos dobara mine (zero-loss).
+- exp415 grid (harness/exp415_grid.py): 40-atom pool, singles + ALL AND/OR pairs + 1.5M triples + 1.5M quads + NOT/XOR + 2of3 voting = 6,000,841 tested / 4,391,309 scored. beat_count 0.
+- Best train: BEARS<-atr&~BULLS-(-BEARS)>atr → 0.82/OOS 0.68 FAIL. Best OOS: V2of3 OSMAslope+COGxUP+GATORsleep → 1.2/train −0.47 FAIL (regime luck, no train edge).
+- Multiple-testing sach: ~6M sampled, top bhi dono bars se door — no candidate. Seekh: MetaTrader/Pine ecosystem ka vocab bhi translate-hot par edge-cold — 4.48 crore pe bot abhi bhi akela.
+### SERIES TOTAL: ~44,818,821 (≈4.48 CRORE) tested. ZERO beat bot.
