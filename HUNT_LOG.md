@@ -270,3 +270,10 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - ⚠️ MAHA-SEEKH #19 (self-caught): ZigZag pivot detection me look-ahead — pivot at day j uses h/l up to j+W, pehla run me last_pivot turant use kar raha tha. Contaminated run: 4,170 fake beats, ZZ_upswing 2.78/3.47 (FAKE). Causal fix (pivot visible W=10 din baad) ke baad: top train 1.12 / top OOS 1.26, beat_count 0. Fake-result trap documented — koi contaminated number series me NAHI gina.
 - Multiple-testing sach: ~6M sampled variants; honest top (V2of3 CMF<0+CMF<-0.1+ZZ_upswing OOS 1.26/train 0.69) bhi dono bars se door — no candidate.
 ### SERIES TOTAL: ~38,817,980 (≈3.88 CRORE) tested. ZERO beat bot. (contaminated first run excluded from evidence, honest re-run counted)
+
+## exp414: GITHUB BATCH-3 round — 720 repos mined — 0 NEW classes (vocab saturation)
+- Search: 16 naye queries (topic:algorithmic-trading, quantitative-finance, backtesting, options-trading, mean-reversion, trading-strategies, technical-analysis, quant, stock screener, candlestick pattern, market breadth, pairs trading, option strategy backtest, ...), stars-sorted, 720 unique naye repos (batch-2 dedupe). List committed exp414_batch3_repolist.txt.
+- Mining: 4 batches (200+197+199+118), 4 vocab JSONs committed (exp414_batch3_vocab_b1..b4). Sab 34 candidates batch-2 candidate-set me ALREADY the — zero naya indicator class.
+- VERDICT: GitHub mainstream indicator vocabulary SATURATED (batch-1 742 + batch-2 1,965 + batch-3 720 = ~3,400 repos covered). Naya grid redundant — nahi chalaya (same classes exp413 honest rig pe already 0 beats). Aage naya vocab sirf niche/non-English/exotic sources se aa sakta hai.
+- SACH note: batch-1 ki 742-repo list file me commit nahi hui thi (sirf KNOWN classes dict me) — batch-3 dedupe batch-2 list se hua, batch-1 overlap KNOWN-class diff se handle.
+### SERIES TOTAL: ~38,817,980 (≈3.88 CRORE) tested. ZERO beat bot. (mining rounds tested-count me nahi gine jab tak grid na chale)
