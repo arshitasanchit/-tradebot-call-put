@@ -143,6 +143,8 @@ add("SQZ_release", (~squeeze_on) & np.roll(squeeze_on, 1))
 add("SQZ_off", ~squeeze_on)
 
 # --- ZigZag swing-state (pivot detection, 10d window) ---
+# MAHA-SEEKH #19 fix: pivot at day j uses h/l up to j+W, so it is only
+# CONFIRMED (visible) W days later. No look-ahead: lp updated from confirmed pivots only.
 W = 10
 is_ph = np.zeros(n, dtype=bool); is_pl = np.zeros(n, dtype=bool)
 for i in range(W, n - W):
@@ -150,13 +152,15 @@ for i in range(W, n - W):
         is_ph[i] = True
     if l[i] == l[i - W:i + W + 1].min():
         is_pl[i] = True
-last_pivot = np.zeros(n)  # 1 = last pivot low (upswing), -1 = last pivot high
+last_pivot = np.zeros(n)  # 1 = last confirmed pivot low (upswing), -1 = last pivot high
 lp = 0
 for i in range(n):
-    if is_pl[max(0, i - W):i + 1].any():
-        lp = 1
-    if is_ph[max(0, i - W):i + 1].any():
-        lp = -1
+    j = i - W
+    if j >= 0:
+        if is_pl[j]:
+            lp = 1
+        if is_ph[j]:
+            lp = -1
     last_pivot[i] = lp
 add("ZZ_upswing", last_pivot > 0)
 add("ZZ_downswing", last_pivot < 0)
