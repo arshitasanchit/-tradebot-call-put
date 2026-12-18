@@ -262,3 +262,11 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Best train: LRSLOPE10<0&KST&CORRcv<-0.3&COPPOCK → 1.04/OOS 0.36 FAIL. Best OOS: V2of3:ADOSC<0+OBVslope+BOP<0 → 1.48/train 0.52 FAIL.
 - MAHA-SEEKH #16: local var `rng` clobbered the seeded generator in Choppiness block → crash; renamed, rerun.
 ### SERIES TOTAL: ~32,814,259 (≈3.28 CRORE) tested. ZERO beat bot.
+
+## exp413: GITHUB BATCH-2 round — 1,965 repos mined + 6.0M-variant grid — 0 beats (MAHA-SEEKH #19: look-ahead saved)
+- Batch-2 sweep: 1,965 repos (list committed exp413_batch2_repolist.txt), clone→mine→rm 200-repo batches (overload protocol), 12 vocab JSONs committed (b1, b1r, b2..b10 + test run). Mining: 2,203 repo-passes, 34 unique new-class candidates.
+- 17 curated classes translated (61-atom pool after fire-filter): ER(Kaufman), TSI, SuperTrend, PivotPoints, CPR, rolling-VWAP, ORB(5/10d), FibRetracement, Squeeze(BB-in-KC), ZigZag swing-state, Envelope, Keltner, CMF, VIDYA, FRAMA, PSAR, Williams %R, HeikinAshi. Excluded already-covered (exp412): UltOsc, HMA, RVI. Excluded noise/hard: wave, elliott, gann, harmonic, zug, renko, trend, volume, efficiency(=er).
+- exp413 grid (harness/exp413_grid.py): singles + ALL AND/OR pairs + 1.5M triples + 1.5M quads + NOT/XOR + 2of3 voting = 6,003,721 tested / 3,825,167 scored. beat_count 0.
+- ⚠️ MAHA-SEEKH #19 (self-caught): ZigZag pivot detection me look-ahead — pivot at day j uses h/l up to j+W, pehla run me last_pivot turant use kar raha tha. Contaminated run: 4,170 fake beats, ZZ_upswing 2.78/3.47 (FAKE). Causal fix (pivot visible W=10 din baad) ke baad: top train 1.12 / top OOS 1.26, beat_count 0. Fake-result trap documented — koi contaminated number series me NAHI gina.
+- Multiple-testing sach: ~6M sampled variants; honest top (V2of3 CMF<0+CMF<-0.1+ZZ_upswing OOS 1.26/train 0.69) bhi dono bars se door — no candidate.
+### SERIES TOTAL: ~38,817,980 (≈3.88 CRORE) tested. ZERO beat bot. (contaminated first run excluded from evidence, honest re-run counted)
