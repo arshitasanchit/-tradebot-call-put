@@ -117,7 +117,8 @@
       "id": "rule12",
       "rule": "artificial-wings 0DTE runner: SPY<200DMA par entry SKIP (exp390 S4b: net -5.3%, dd -49%, sharpe +20%, 1-day lag verified)",
       "source": "exp390_combo.json",
-      "baked": "2026-12-17"
+      "baked": "2026-12-17",
+      "status": "CANDIDATE, default-OFF (MAHA-SEEKH #13: exp390 adopt-bar pe fail hua tha \u2014 cherry-pick proof; bot ke apne daily series pe proof pending, tab tak live runner me OFF)"
     }
   ],
   "note_exp178": "exp178 RETRO AUDIT: old-chat fail-lines bucketized (457 lines: dd-explosion-thin-edge 30, inverted 21, already-optimal 10, data-NA 9, knife-edge 7, no-edge 5; config 82 REJECT blocks authoritative). 2 un-applied inverted seekhs screened: INV-A Stoch%K>80 FAIL (+4994.22, 12th WR-boost-blows-dd), INV-B Bollinger%B>1 official passer (+5678.58 dd same) par 10y 120-chunk boosted 0 = effect NA -> NO BAKE (11th chhota-delta-noise). Bonus: current baseline 10y +3693.08 (823t, pre2022 -449/post2022 +4142) = exp174 bake re-confirmed.",

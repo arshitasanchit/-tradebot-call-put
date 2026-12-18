@@ -25,7 +25,7 @@ ENTRY_H, ENTRY_M = 15, 0
 FLAT_H, FLAT_M = 15, 55
 STOP_MULT = 3.0
 OTM = 0.995
-REGIME_GATE_200DMA = True
+REGIME_GATE_200DMA = False
 
 
 def log_event(event, **kw):
