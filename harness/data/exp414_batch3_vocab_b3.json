@@ -1,0 +1,216 @@
+{
+ "batch": "_b3",
+ "repos_mined": 199,
+ "known_class_hits": 54,
+ "new_class_count": 33,
+ "new_classes": {
+  "er": {
+   "calls": 1451233,
+   "repos": 199
+  },
+  "uo": {
+   "calls": 24287,
+   "repos": 127
+  },
+  "super": {
+   "calls": 10108,
+   "repos": 95
+  },
+  "tsi": {
+   "calls": 27775,
+   "repos": 91
+  },
+  "volume": {
+   "calls": 5132,
+   "repos": 84
+  },
+  "trend": {
+   "calls": 7910,
+   "repos": 71
+  },
+  "orb": {
+   "calls": 4977,
+   "repos": 53
+  },
+  "pivot": {
+   "calls": 2437,
+   "repos": 47
+  },
+  "vwap": {
+   "calls": 678,
+   "repos": 44
+  },
+  "squeeze": {
+   "calls": 513,
+   "repos": 31
+  },
+  "wave": {
+   "calls": 959,
+   "repos": 26
+  },
+  "envelope": {
+   "calls": 1491,
+   "repos": 24
+  },
+  "cpr": {
+   "calls": 731,
+   "repos": 22
+  },
+  "keltner": {
+   "calls": 266,
+   "repos": 20
+  },
+  "fib": {
+   "calls": 2025,
+   "repos": 20
+  },
+  "efficiency": {
+   "calls": 125,
+   "repos": 18
+  },
+  "supertrend": {
+   "calls": 339,
+   "repos": 17
+  },
+  "williams": {
+   "calls": 423,
+   "repos": 16
+  },
+  "ultimate": {
+   "calls": 450,
+   "repos": 14
+  },
+  "hull": {
+   "calls": 267,
+   "repos": 12
+  },
+  "heikin": {
+   "calls": 163,
+   "repos": 11
+  },
+  "cmf": {
+   "calls": 67,
+   "repos": 10
+  },
+  "zigzag": {
+   "calls": 225,
+   "repos": 9
+  },
+  "renko": {
+   "calls": 225,
+   "repos": 8
+  },
+  "parabolic": {
+   "calls": 152,
+   "repos": 7
+  },
+  "vidya": {
+   "calls": 88,
+   "repos": 7
+  },
+  "frama": {
+   "calls": 52,
+   "repos": 7
+  },
+  "gann": {
+   "calls": 148,
+   "repos": 6
+  },
+  "harmonic": {
+   "calls": 45,
+   "repos": 5
+  },
+  "zug": {
+   "calls": 6,
+   "repos": 5
+  },
+  "vigor": {
+   "calls": 99,
+   "repos": 3
+  },
+  "elliott": {
+   "calls": 57,
+   "repos": 2
+  },
+  "openingrange": {
+   "calls": 3,
+   "repos": 2
+  }
+ },
+ "sample_repo_vocab": {
+  "2027-AI-College-Jobs": [
+   "ema",
+   "er",
+   "hma",
+   "uo"
+  ],
+  "AI-for-Trading": [
+   "apo",
+   "atr",
+   "dema",
+   "ema",
+   "er",
+   "force",
+   "hma",
+   "kst",
+   "linreg",
+   "mfi",
+   "pivot",
+   "ppo",
+   "roc",
+   "sar",
+   "sma",
+   "squeeze",
+   "super",
+   "uo",
+   "volume",
+   "zscore"
+  ],
+  "Algorithmic_Delta_Hedging": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "AlphaPy": [
+   "adx",
+   "atr",
+   "dmi",
+   "ema",
+   "eom",
+   "er",
+   "hma",
+   "orb",
+   "ppo",
+   "roc",
+   "rsi",
+   "sma",
+   "squeeze",
+   "super",
+   "uo",
+   "wma",
+   "zscore"
+  ],
+  "AlphaSuite": [
+   "adx",
+   "atr",
+   "bbands",
+   "cci",
+   "cmo",
+   "dema",
+   "donchian",
+   "efficiency",
+   "ema",
+   "er",
+   "hma",
+   "macd",
+   "obv",
+   "pivot",
+   "ppo",
+   "roc",
+   "rsi",
+   "sma",
+   "squeeze",
+   "stoch"
+  ]
+ }
+}
