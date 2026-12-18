@@ -244,3 +244,13 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Seeded rng(99): sextets AND (2M) + quints OR (2M) + quads AND (2M). Tested 6,000,000 / scored 1,821,369.
 - Best train: EMA30>EMA100&STOCH9<15&EMA21>EMA100&CMO5<-60 → 1.27/OOS 0.82 FAIL. Best OOS 1.37/train 0.41 FAIL. beat_count 0.
 - 🏁 SERIES MILESTONE: ~14,741,090 (≈1.47 CRORE) systems/variants tested since hunt start. ZERO beat bot (bar: train Sharpe>1.67 AND OOS>1.67; bot = 1.67/12y, dd −11.3%). Multiple-testing sach: at 1.47 crore tested, a false-positive train/OOS double-pass becomes increasingly likely by chance — bot remains the only system with real 12y live-paper evidence.
+
+## exp411: GAP-FILL round — 12.06M variants across the 6 untested combination types — 0 beats
+- NOT/XOR: sampled pairs A&~B, ~A&B, A|~B, A^B (8M variants incl. all 4 ops per pair).
+- Committee voting: 2-of-3, 2-of-4, 3-of-5 sampled triples/quads/quints (3M).
+- Time filters: DOW, month, expiry-week, month-end-week, quarter-end x all 798 atoms (16.8k).
+- Multi-timeframe: weekly 10/20/30/40wk MA up/down gates x all atoms (6.4k).
+- Entry/exit split: enter-on-A exit-on-B, exhaustive top-200x200 (39.8k) + 1M sampled pairs.
+- TOTAL tested 12,062,144 / scored 10,854,008. beat_count 0.
+- Best train: V2of3:WILLR10<-80&ROC63>-0.05&BB20_3.0pb<0.05 → 1.27/OOS 0.69 FAIL. Best OOS: XOR BB15_1.0pb>0.8^RSI8>60 → 1.49/train −0.11 FAIL (regime luck; interesting dd −4.3% but no train edge).
+### SERIES TOTAL: ~26,803,234 (≈2.68 CRORE) systems/variants tested. ZERO beat bot.
