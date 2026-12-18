@@ -1,227 +1,179 @@
 {
  "batch": "_b1",
- "repos_mined": 200,
- "known_class_hits": 53,
- "new_class_count": 34,
+ "repos_mined": 252,
+ "known_class_hits": 45,
+ "new_class_count": 30,
  "new_classes": {
   "er": {
-   "calls": 1375965,
-   "repos": 200
+   "calls": 291194,
+   "repos": 252
   },
   "uo": {
-   "calls": 13587,
-   "repos": 137
-  },
-  "super": {
-   "calls": 10027,
-   "repos": 106
-  },
-  "tsi": {
-   "calls": 6924,
-   "repos": 89
+   "calls": 1327,
+   "repos": 93
   },
   "volume": {
-   "calls": 6034,
-   "repos": 85
+   "calls": 1041,
+   "repos": 63
   },
   "trend": {
-   "calls": 3292,
-   "repos": 75
+   "calls": 1573,
+   "repos": 61
   },
-  "orb": {
-   "calls": 1612,
+  "super": {
+   "calls": 2990,
    "repos": 54
   },
-  "vwap": {
-   "calls": 898,
-   "repos": 48
+  "tsi": {
+   "calls": 703,
+   "repos": 53
+  },
+  "orb": {
+   "calls": 965,
+   "repos": 42
   },
   "pivot": {
-   "calls": 880,
-   "repos": 43
-  },
-  "envelope": {
-   "calls": 904,
-   "repos": 32
-  },
-  "cpr": {
-   "calls": 995,
-   "repos": 29
-  },
-  "squeeze": {
-   "calls": 501,
-   "repos": 27
-  },
-  "fib": {
-   "calls": 322,
-   "repos": 25
-  },
-  "keltner": {
-   "calls": 355,
-   "repos": 24
+   "calls": 1293,
+   "repos": 33
   },
   "supertrend": {
-   "calls": 355,
-   "repos": 21
+   "calls": 147,
+   "repos": 28
   },
-  "williams": {
-   "calls": 499,
+  "squeeze": {
+   "calls": 362,
+   "repos": 25
+  },
+  "vwap": {
+   "calls": 659,
+   "repos": 25
+  },
+  "fib": {
+   "calls": 239,
    "repos": 20
   },
   "wave": {
-   "calls": 357,
-   "repos": 20
-  },
-  "heikin": {
-   "calls": 356,
-   "repos": 18
-  },
-  "cmf": {
-   "calls": 227,
-   "repos": 16
-  },
-  "ultimate": {
-   "calls": 188,
+   "calls": 400,
    "repos": 15
   },
-  "efficiency": {
-   "calls": 93,
-   "repos": 13
+  "cpr": {
+   "calls": 44,
+   "repos": 14
   },
-  "hull": {
-   "calls": 146,
-   "repos": 13
-  },
-  "parabolic": {
-   "calls": 207,
-   "repos": 9
-  },
-  "renko": {
-   "calls": 228,
-   "repos": 9
+  "envelope": {
+   "calls": 102,
+   "repos": 12
   },
   "zigzag": {
-   "calls": 109,
-   "repos": 8
+   "calls": 140,
+   "repos": 12
   },
-  "vigor": {
-   "calls": 53,
+  "cmf": {
+   "calls": 28,
+   "repos": 11
+  },
+  "keltner": {
+   "calls": 61,
    "repos": 7
   },
-  "vidya": {
-   "calls": 61,
+  "efficiency": {
+   "calls": 81,
+   "repos": 7
+  },
+  "heikin": {
+   "calls": 10,
    "repos": 6
   },
-  "zug": {
+  "ultimate": {
    "calls": 13,
    "repos": 5
   },
-  "gann": {
-   "calls": 48,
+  "williams": {
+   "calls": 13,
    "repos": 5
   },
-  "frama": {
-   "calls": 28,
+  "parabolic": {
+   "calls": 12,
+   "repos": 4
+  },
+  "renko": {
+   "calls": 90,
+   "repos": 4
+  },
+  "vidya": {
+   "calls": 22,
+   "repos": 4
+  },
+  "hull": {
+   "calls": 24,
    "repos": 4
   },
   "harmonic": {
-   "calls": 8,
-   "repos": 4
+   "calls": 205,
+   "repos": 3
   },
-  "openingrange": {
-   "calls": 64,
+  "zug": {
+   "calls": 2,
+   "repos": 2
+  },
+  "gann": {
+   "calls": 553,
    "repos": 1
   },
   "elliott": {
-   "calls": 11,
-   "repos": 1
-  },
-  "rvgi": {
-   "calls": 1,
+   "calls": 184,
    "repos": 1
   }
  },
  "sample_repo_vocab": {
-  "AI-trader": [
+  "007Sancheti_candlestick-animator": [
+   "bollinger",
+   "cmf",
+   "ema",
+   "er",
+   "hma",
+   "obv",
+   "ppo",
+   "rsi",
+   "sma",
+   "squeeze",
+   "trend",
+   "uo",
+   "volume"
+  ],
+  "03Trash-Panda31_quantitative-technical-analysis-engine": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "09TuhinDas_Denim-Trade": [
    "adx",
    "atr",
-   "bbands",
+   "bollinger",
    "cci",
-   "dpo",
-   "efficiency",
    "ema",
    "er",
    "hma",
    "macd",
-   "mfi",
    "obv",
    "roc",
    "rsi",
-   "sar",
-   "sma",
-   "squeeze",
    "stoch",
-   "super",
-   "trend"
+   "volume"
   ],
-  "AlephNull": [
-   "bop",
-   "ema",
-   "er",
-   "hma",
-   "ppo",
-   "roc",
-   "sar",
-   "super",
-   "tsi",
-   "uo",
-   "volume",
-   "vwap",
-   "zscore"
-  ],
-  "AlphaPurify": [
-   "atr",
+  "0x596173736972_Market-Control-Strategy": [
    "ema",
    "er",
    "hma",
    "pivot",
-   "roc",
-   "rsi",
-   "sar",
-   "wma",
-   "zscore"
+   "sma"
   ],
-  "Awesome-QuantDev-Learn": [
-   "atr",
-   "bbands",
+  "0xPCDefenders_PyTrade-Research": [
    "ema",
-   "er",
-   "hma",
-   "macd",
-   "roc",
-   "rsi",
-   "sma",
-   "uo",
-   "vwap",
-   "wma"
-  ],
-  "Binance-Futures-Trading-Bot": [
-   "bollinger",
-   "dema",
-   "ema",
+   "eom",
    "er",
    "fib",
-   "heikin",
-   "hma",
-   "macd",
-   "obv",
-   "ppo",
-   "roc",
-   "rsi",
-   "sma",
-   "stoch",
-   "trend",
-   "uo"
+   "hma"
   ]
  }
 }
