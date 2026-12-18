@@ -228,3 +228,9 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - exp406 (harness/exp406_ghmine.py, data exp406_ghmine.json): 162 parameterized signal variants + 120 sizing variants on top-40 signals (martingale 2^n, anti-martingale 1.5^n, crude Kelly) — 0 beats. Best train WILLR10<-80_dma1 0.93/OOS 0.73. Best sizing: KAMA>sma200 anti-mart OOS 0.74 (dd -27.4%); martingale CAGR 20.4% but Sharpe 0.35 + dd -45.6% — gambling math, rejected.
 - exp407 (harness/exp407_combos.py, data exp407_combos.json): 26,082 pairwise AND/OR combos of all 162 atoms — 19,932 scored — 0 beats. Best train combo 1.28 (fails bar); best OOS 1.11 (CMO14<-50|DPO20, train 0.29 — regime luck, fails).
 ### SERIES TOTAL: ~37,986 systems/variants tested. ZERO beat bot (bar: train Sharpe >1.67 AND OOS >1.67; bot = 1.67/12y, dd -11.3%). Sweep continues: 1 crore is a running series, not one session.
+
+## exp408: SCALE-UP batch rig — 2.69M variants in one run — 0 beats
+- Batch vectorized evaluator (float32, 4k-row chunks): 798-atom fine pool → all singles (798) + ALL pairwise AND/OR (636k) + top-150 triples (551k) + 1.5M seeded random triples AND/OR. Tested 2,688,104 / scored 2,026,859.
+- Best train: TRIX30>0&WILLR14<-90&RSI4<25 → 1.29/OOS 0.44 FAIL. Best OOS: RSI8<60&BB15_1.0pb>0.8&EMA3>EMA50 → 1.42/train -0.17 FAIL (regime luck). beat_count 0.
+- MAHA-SEEKH #15: first run crashed at JSON dump (numpy int64 not serializable) — results print moved before dump, safe serializer added. No result lost twice.
+### SERIES TOTAL: ~2,741,090 systems/variants tested. ZERO beat bot.
