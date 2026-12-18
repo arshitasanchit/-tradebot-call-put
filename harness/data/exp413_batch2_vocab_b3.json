@@ -1,0 +1,177 @@
+{
+ "batch": "_b3",
+ "repos_mined": 197,
+ "known_class_hits": 47,
+ "new_class_count": 30,
+ "new_classes": {
+  "er": {
+   "calls": 188573,
+   "repos": 197
+  },
+  "uo": {
+   "calls": 1234,
+   "repos": 69
+  },
+  "trend": {
+   "calls": 938,
+   "repos": 58
+  },
+  "volume": {
+   "calls": 630,
+   "repos": 48
+  },
+  "tsi": {
+   "calls": 1789,
+   "repos": 46
+  },
+  "super": {
+   "calls": 2513,
+   "repos": 34
+  },
+  "vwap": {
+   "calls": 230,
+   "repos": 28
+  },
+  "pivot": {
+   "calls": 291,
+   "repos": 27
+  },
+  "orb": {
+   "calls": 263,
+   "repos": 25
+  },
+  "fib": {
+   "calls": 1312,
+   "repos": 23
+  },
+  "supertrend": {
+   "calls": 107,
+   "repos": 17
+  },
+  "wave": {
+   "calls": 685,
+   "repos": 13
+  },
+  "squeeze": {
+   "calls": 162,
+   "repos": 11
+  },
+  "zigzag": {
+   "calls": 38,
+   "repos": 9
+  },
+  "elliott": {
+   "calls": 61,
+   "repos": 8
+  },
+  "envelope": {
+   "calls": 31,
+   "repos": 6
+  },
+  "cpr": {
+   "calls": 322,
+   "repos": 5
+  },
+  "efficiency": {
+   "calls": 19,
+   "repos": 4
+  },
+  "keltner": {
+   "calls": 12,
+   "repos": 4
+  },
+  "williams": {
+   "calls": 13,
+   "repos": 4
+  },
+  "renko": {
+   "calls": 55,
+   "repos": 4
+  },
+  "parabolic": {
+   "calls": 10,
+   "repos": 3
+  },
+  "zug": {
+   "calls": 3,
+   "repos": 3
+  },
+  "cmf": {
+   "calls": 7,
+   "repos": 2
+  },
+  "vigor": {
+   "calls": 2,
+   "repos": 1
+  },
+  "vidya": {
+   "calls": 2,
+   "repos": 1
+  },
+  "ultimate": {
+   "calls": 1,
+   "repos": 1
+  },
+  "gann": {
+   "calls": 11,
+   "repos": 1
+  },
+  "heikin": {
+   "calls": 17,
+   "repos": 1
+  },
+  "hull": {
+   "calls": 2,
+   "repos": 1
+  }
+ },
+ "sample_repo_vocab": {
+  "001-VWAP-Mean-Reversion-Research": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "220313_fractal_ema_robot": [
+   "ema",
+   "er",
+   "fractal",
+   "hma"
+  ],
+  "8-21-ema-swing": [
+   "adx",
+   "atr",
+   "dema",
+   "dpo",
+   "elliott",
+   "ema",
+   "er",
+   "fib",
+   "force",
+   "hma",
+   "pivot",
+   "roc",
+   "sar",
+   "tema",
+   "trend",
+   "wave",
+   "zigzag"
+  ],
+  "A-Decade-long-Landscape-of-Advanced-Persistent-Threats": [
+   "ema",
+   "er",
+   "hma",
+   "pivot",
+   "roc",
+   "uo"
+  ],
+  "AI-Enhanced-HFT": [
+   "adx",
+   "atr",
+   "ema",
+   "er",
+   "hma",
+   "roc",
+   "trend"
+  ]
+ }
+}
