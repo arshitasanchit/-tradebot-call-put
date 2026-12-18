@@ -1,0 +1,72 @@
+{
+ "batch": "_b1",
+ "repos_mined": 163,
+ "known_family_hits": 32,
+ "new_family_count": 6,
+ "new_families": {
+  "range": {
+   "calls": 1490,
+   "repos": 37
+  },
+  "ref": {
+   "calls": 1176,
+   "repos": 10
+  },
+  "mtf": {
+   "calls": 49,
+   "repos": 8
+  },
+  "priorday": {
+   "calls": 4,
+   "repos": 3
+  },
+  "zigzag": {
+   "calls": 29,
+   "repos": 2
+  },
+  "wilder": {
+   "calls": 3,
+   "repos": 1
+  }
+ },
+ "all_family_counts": {
+  "range": 1490,
+  "ref": 1176,
+  "ma": 1056,
+  "cross": 243,
+  "atr": 177,
+  "highest": 139,
+  "rsi": 132,
+  "macd": 114,
+  "lowest": 111,
+  "roc": 105,
+  "hma": 83,
+  "dema": 78,
+  "cci": 59,
+  "stdev": 58,
+  "mtf": 49,
+  "linreg": 39,
+  "bbands": 35,
+  "zigzag": 29,
+  "adx": 23,
+  "keltner": 22,
+  "momentum": 19,
+  "vwma": 16,
+  "vortex": 15,
+  "psar": 15,
+  "vwap": 14,
+  "tema": 4,
+  "priorday": 4,
+  "dmi": 3,
+  "ultosc": 3,
+  "donchian": 3,
+  "wilder": 3,
+  "aroon": 2,
+  "mfi": 2,
+  "stoch": 2,
+  "supertrend": 2,
+  "tsf": 1,
+  "obv": 1,
+  "chandelier": 1
+ }
+}
