@@ -234,3 +234,8 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Best train: TRIX30>0&WILLR14<-90&RSI4<25 → 1.29/OOS 0.44 FAIL. Best OOS: RSI8<60&BB15_1.0pb>0.8&EMA3>EMA50 → 1.42/train -0.17 FAIL (regime luck). beat_count 0.
 - MAHA-SEEKH #15: first run crashed at JSON dump (numpy int64 not serializable) — results print moved before dump, safe serializer added. No result lost twice.
 ### SERIES TOTAL: ~2,741,090 systems/variants tested. ZERO beat bot.
+
+## exp409: DEEP-SPACE sampling — 6.0M variants — 0 beats
+- Seeded random sampling from 798-atom pool: quads AND/OR (2M+2M) + quints AND (2M). Tested 6,000,000 / scored 2,221,132 (deep ANDs mostly <50 days on → skipped, still counted tested).
+- Best train: CMO5<-50&EMA21>EMA100&STOCH9<15&EMA30>EMA100 → 1.23/OOS 0.98 FAIL (closest combo yet, both bars missed). Best OOS 1.35/train 0.45 FAIL.
+### SERIES TOTAL: ~8,741,090 systems/variants tested. ZERO beat bot.
