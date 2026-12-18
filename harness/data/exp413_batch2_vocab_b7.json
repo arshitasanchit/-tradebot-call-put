@@ -1,0 +1,151 @@
+{
+ "batch": "_b7",
+ "repos_mined": 199,
+ "known_class_hits": 52,
+ "new_class_count": 28,
+ "new_classes": {
+  "er": {
+   "calls": 328370,
+   "repos": 199
+  },
+  "uo": {
+   "calls": 1536,
+   "repos": 66
+  },
+  "volume": {
+   "calls": 490,
+   "repos": 55
+  },
+  "trend": {
+   "calls": 688,
+   "repos": 52
+  },
+  "tsi": {
+   "calls": 521,
+   "repos": 46
+  },
+  "super": {
+   "calls": 3808,
+   "repos": 42
+  },
+  "pivot": {
+   "calls": 822,
+   "repos": 31
+  },
+  "vwap": {
+   "calls": 698,
+   "repos": 26
+  },
+  "supertrend": {
+   "calls": 662,
+   "repos": 25
+  },
+  "orb": {
+   "calls": 402,
+   "repos": 24
+  },
+  "fib": {
+   "calls": 101,
+   "repos": 15
+  },
+  "squeeze": {
+   "calls": 419,
+   "repos": 14
+  },
+  "zigzag": {
+   "calls": 51,
+   "repos": 12
+  },
+  "keltner": {
+   "calls": 111,
+   "repos": 11
+  },
+  "wave": {
+   "calls": 165,
+   "repos": 10
+  },
+  "williams": {
+   "calls": 29,
+   "repos": 9
+  },
+  "renko": {
+   "calls": 44,
+   "repos": 8
+  },
+  "cpr": {
+   "calls": 86,
+   "repos": 7
+  },
+  "efficiency": {
+   "calls": 12,
+   "repos": 6
+  },
+  "harmonic": {
+   "calls": 55,
+   "repos": 5
+  },
+  "cmf": {
+   "calls": 10,
+   "repos": 5
+  },
+  "gann": {
+   "calls": 7,
+   "repos": 4
+  },
+  "parabolic": {
+   "calls": 8,
+   "repos": 4
+  },
+  "envelope": {
+   "calls": 7,
+   "repos": 4
+  },
+  "elliott": {
+   "calls": 21,
+   "repos": 3
+  },
+  "ultimate": {
+   "calls": 7,
+   "repos": 1
+  },
+  "heikin": {
+   "calls": 1,
+   "repos": 1
+  },
+  "vidya": {
+   "calls": 61,
+   "repos": 1
+  }
+ },
+ "sample_repo_vocab": {
+  "-supertrend-crypto-trader1": [
+   "atr",
+   "ema",
+   "er",
+   "hma",
+   "supertrend"
+  ],
+  "AI-in-Trading-Project-2": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "ANGEL_SMART_API": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "AURIC-Order-flow-Wave-intelligence": [
+   "ema",
+   "er",
+   "fib",
+   "hma",
+   "uo"
+  ],
+  "Algo_Trading_internship": [
+   "ema",
+   "er",
+   "hma"
+  ]
+ }
+}
