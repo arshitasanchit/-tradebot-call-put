@@ -239,3 +239,8 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Seeded random sampling from 798-atom pool: quads AND/OR (2M+2M) + quints AND (2M). Tested 6,000,000 / scored 2,221,132 (deep ANDs mostly <50 days on → skipped, still counted tested).
 - Best train: CMO5<-50&EMA21>EMA100&STOCH9<15&EMA30>EMA100 → 1.23/OOS 0.98 FAIL (closest combo yet, both bars missed). Best OOS 1.35/train 0.45 FAIL.
 ### SERIES TOTAL: ~8,741,090 systems/variants tested. ZERO beat bot.
+
+## exp410: CRORE-CROSS round — 6.0M variants — 0 beats — 🏁 1 CRORE CROSSED
+- Seeded rng(99): sextets AND (2M) + quints OR (2M) + quads AND (2M). Tested 6,000,000 / scored 1,821,369.
+- Best train: EMA30>EMA100&STOCH9<15&EMA21>EMA100&CMO5<-60 → 1.27/OOS 0.82 FAIL. Best OOS 1.37/train 0.41 FAIL. beat_count 0.
+- 🏁 SERIES MILESTONE: ~14,741,090 (≈1.47 CRORE) systems/variants tested since hunt start. ZERO beat bot (bar: train Sharpe>1.67 AND OOS>1.67; bot = 1.67/12y, dd −11.3%). Multiple-testing sach: at 1.47 crore tested, a false-positive train/OOS double-pass becomes increasingly likely by chance — bot remains the only system with real 12y live-paper evidence.
