@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 rng = np.random.default_rng(616)
-DATA = "/kaggle/input/spy-hunt-data/spy_10y_5m.csv"
+DATA = "/kaggle/input/datasets/saanchitkannsra/spy-hunt-data/spy_10y_5m.csv"
 OUT = "/kaggle/working/exp416_5m_grid.json"
 
 d = pd.read_csv(DATA)
