@@ -45,3 +45,10 @@
 | Capital | $10k+ engine | ₹500-7,000 se start possible |
 
 **Master banne ki definition:** 52-weekly-expiry verify + paper-positive + 3 mahine clean log. Tab tak ye DOCUMENTED CANDIDATE hai — aur ye bhi ek SACH hai jo repo me permanent hai.
+
+## KING DAY CALENDAR (FIXED 2026-12-19, SEBI rules verified)
+- **TUESDAY = King Day #1:** NIFTY weekly (NSE). Lot 75. Deep-OTM ₹750-1,500/lot.
+- **THURSDAY = King Day #2:** SENSEX weekly (BSE). Lot 20. Deep-OTM **₹300-600/lot — ₹500 start ka asli rasta**.
+- Monday/Wednesday/Friday/Saturday: KOI EXPIRY NAHI — trade nahi, chutti.
+- BANKNIFTY/FINNIFTY/MIDCPNIFTY: ab MONTHLY-only (last Tuesday) — weekly khatam (SEBI).
+- ~100 king days/saal = 52-day proof target asani se cover hoga.

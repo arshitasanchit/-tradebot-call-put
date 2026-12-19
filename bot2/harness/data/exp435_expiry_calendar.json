@@ -1,0 +1,40 @@
+{
+ "_comment": "KING DAY CALENDAR — Monday-to-Saturday expiry list (2026 rules, SEBI single-weekly rule since 1-Sep-2025). Sources: ezyoptions.com/education/expiry-days, algotest.in/blog/sensex-expiry-day, strota.in/india-expiry-schedule (web-search verified 2026-12-19).",
+ "weekly_king_days": {
+  "TUESDAY": {
+   "instrument": "NIFTY 50 (NSE)",
+   "frequency": "WEEKLY — har Tuesday",
+   "monthly_note": "BANKNIFTY/FINNIFTY/MIDCPNIFTY/NIFTYNXT50 bhi last-Tuesday monthly",
+   "lot_size": 75,
+   "deep_otm_0.5pct_premium_est": "Rs10-25",
+   "min_capital_1lot": "Rs750-1,875",
+   "king_status": "MAIN KING DAY — 52 din/saal, Bot 2 verification target"
+  },
+  "THURSDAY": {
+   "instrument": "SENSEX (BSE)",
+   "frequency": "WEEKLY — har Thursday",
+   "monthly_note": "BSE monthly bhi last-Thursday",
+   "lot_size": "20 (Dec-2026) / 25 (2027+)",
+   "deep_otm_0.5pct_premium_est": "Rs15-30",
+   "min_capital_1lot": "Rs300-600",
+   "king_status": "2nd KING DAY — 52 din/saal, SABSE SASTA start (₹500 possible!)"
+  }
+ },
+ "monday_to_saturday": {
+  "MONDAY": {"expiry": "KOI NAHI", "action": "chutti — sirf data/plan din"},
+  "TUESDAY": {"expiry": "NIFTY weekly (NSE) + NSE-monthly (BANKNIFTY/FINNIFTY/MIDCPNIFTY) + NSE stock-monthly", "action": "KING DAY #1 — Arm-2 deep-OTM + Arm-1 gap-down eligible"},
+  "WEDNESDAY": {"expiry": "KOI NAHI", "action": "chutti"},
+  "THURSDAY": {"expiry": "SENSEX weekly (BSE) + BSE monthly/stock", "action": "KING DAY #2 — sabse sasta (₹500-600/lot)"},
+  "FRIDAY": {"expiry": "KOI NAHI", "action": "chutti"},
+  "SATURDAY": {"expiry": "market band", "action": "SACH-ledger review din"}
+ },
+ "old_vs_new_sach": {
+  "2023": "BANKNIFTY Wednesday-weekly + NIFTY Thursday-weekly + SENSEX Friday = har din king tha",
+  "2024-25": "SEBI ne kaata — sirf 2 weekly bache (NIFTY, SENSEX)",
+  "2026_now": "NIFTY=Tue, SENSEX=Thu — 2 king days/week, ~100/saal = verification sample kaafi bada"
+ },
+ "₹500_reality": {
+  "SENSEX_thursday": "lot 20 × Rs15-25 deep-OTM = Rs300-500 → FIT ✅",
+  "NIFTY_tuesday": "lot 75 × Rs10-20 deep-OTM = Rs750-1,500 → ₹500 se TIGHT, ₹1,000-1,500 better"
+ }
+}
