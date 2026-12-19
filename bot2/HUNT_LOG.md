@@ -177,3 +177,12 @@
 - Ledger: ok=22,844 | nocaps=2,044 | short=76 | dead-fail=294 (~9.8% floor = playbook ka ~12% prediction EXACT match; bina STT impossible).
 - Per-channel (examples): Quantsapp 4,115 | TradeWithVikas29 2,268 | wisetrader2020 1,993 | abhayvarn 1,868 | ThetaGainers 683 | POWER OF STOCKS 436 ... 29 zinda channels, 2 dead handles.
 - Sab commits: batches 1-7 + final. Ab EXP441d = mining round (options/expiry knowledge naye 22,844 transcripts se, wahi 889-rule pipeline).
+
+## exp441d: VAULT MINING — 23,343 transcripts indexed + rules extracted ✅
+- Script: `bot2/harness/exp441d_yt_mine.py` (permanent, resume-safe — ab kabhi dobara nahi banana).
+- Corpus: 23,343 files = **91.6M words** (91,593,617). Channel fix: union field `ch` use hota hai.
+- Outputs: `bot2/harness/data/exp441d_index.json` (per-channel stats + top-500 scored), `exp441d_rules.json` (3,032 rule-sentences), `exp441d_digest.md`.
+- Top channels by transcript count: Quantsapp 3,853 | TradeWithVikas29 2,020 | abhayvarn 1,763 | wisetrader2020 1,629 | TradingwithGroww 1,629 | ShankysTrading 1,214 | NanditaRai 1,184.
+- Top options-density: Quantsapp Greeks series (score 193), straddle-premium-over-stocks (176), ITM/ATM/OTM strike-selection (165), KB Zero-to-Hero (158), Option-Chain+OI (152).
+- 1,546 files not in union (purana 1,672 vault + standalone) — next pass me mapping ho sakti hai.
+- NEXT = exp441e: rule-sentences se concepts N13+ nikalo, 8-test matrix (T1-T8) me merge, phir 2017-2026 king-day premium backtest (exp438 template).
