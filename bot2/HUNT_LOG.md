@@ -215,3 +215,14 @@
 - E5: pin 69%<=1step; OI-gap r=-0.214. E6: multiple sweep 1.5/2/3x all positive — structure robust, 2x best avg, 1.5x best win% (51-62%).
 - CAPITAL SACH: Rs500-2000 locked out; Rs7,000 minimum viable (T5-X4). No more experiments — aur = curve-fitting.
 - Files: exp442_trades.jsonl, exp442B_*, exp442c_*, exp442_results.json.
+
+## exp444 — "Least price of the day" entry test (user idea, GO mila)
+- **Design:** PAIRED — same option, same X4 exit (2x/C2C/15:25), same costs, sirf ENTRY alag. BASE = breakout entry (exp442d trade#1). D1-GOD = din-min premium entry (lookahead, sirf ceiling). D2-10/20/30 = premium 09:15-09:45 avg se 10/20/30% gire to entry (tradeable, no lookahead).
+- **Data:** kaggle primary, 484 king days progress, NIFTY n=233 BASE / BN n=226 BASE.
+- **RESULT — FAIL (dip entry har variant me haar gaya):**
+  - NIFTY: BASE mean +₹441/trade. D2-10 +₹258 (paired diff −₹130, sirf 38% din better), D2-20 +₹158 (diff −₹132), D2-30 +₹150 (diff −₹70).
+  - BANKNIFTY: BASE +₹1,049/trade. D2-20 +₹471 (diff −₹21), D2-30 +₹426 (diff −₹42), D2-10 +₹443 (diff −₹175).
+  - D1-GOD (bhagwan-mode, perfect dip chuna): bhi HAARA — diff −₹92 (NIFTY) / −₹219 (BN). Matlab din ka sabse sasta point pakadne pe bhi breakout-entry se kam milta.
+- **Kyun fail:** dip = option gir raha hai (knife) — girta hua premium aur girta hai; entry late = 2x target ke liye time kam; dip ke din trend signal ke against hota hai.
+- **Verdict:** "Sabse saste price pe kharido" IDEA-ka sach = sasta entry me signal ki taakat nahi hoti. Breakout-entry (system v2) hi behtar. DEAD PLAY #6 registered.
+- Files: exp444.py, data/exp444_trades.jsonl (1,524), data/exp444_results.json, data/exp444_progress.jsonl.

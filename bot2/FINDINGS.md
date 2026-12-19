@@ -92,3 +92,7 @@ _User poocha: "din bhar ek hi trade kyu? market to same hai, Bot1 jaisa conditio
 - **Least-price entry plan:** "din ke sabse saste premium pe kharido — loss kam, profit max." 
 - SACH abhi ka: deep-OTM (₹5-20) sasta option TESTED = FAIL (95% zero hota hai). Par ATM ko "din ke cheapest premium point" pe kharidna (premium-dip entry) ABHI TEST NAHI HUA — ye pending experiment hai, system v2 me abhi breakout-time entry hai.
 - E9 ne dikhaya: ATM premium median ₹38 (min ₹5) — kam price ka fayda dynamic lots me already hai.
+
+### exp444 (user idea TESTED — verdict aa gaya)
+"P DIN KE SABSE SASTE PRICE PE KHARIDO" — TEST HO GAYA. **FAIL.**
+Paired test (same option, same exit, sirf entry alag): dip-entry har variant me breakout-entry se KAM kamaya. Bhagwan-mode (perfect dip chunna) pe bhi haara (NIFTY −₹92/trade, BN −₹219/trade). Kyun: sasta premium = girta hua premium; aur entry late = 2x target ka time kam. SACH: sasta kharidna nahi, SAHI SIGNAL pe kharidna hi paisa hai. Breakout entry (System v2) hi king. DEAD PLAY #6.
