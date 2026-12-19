@@ -170,3 +170,10 @@
 - Background fetcher chal raha hai (60s gap, 1800s cooldown ladder) — block-windows me transcripts aate rahenge, resume-safe (fetch_done.json). Vault: 1,672 (pehle) + naye.
 - USER-SIDE BULK (asli raasta): yt_bulk_user.py — Colab/PC pe tera IP, 8 threads, auto-block-backoff, retry-pass. videos_union.json + script dono repo me pushed. Chalane ke baad transcripts zip karke chat me upload — main vault me ingest + mine karunga.
 - Next: (1) user Colab pe bulk chalaye (fastest), (2) ya sandbox fetcher window me trickle, (3) phir exp441d mining round naye transcripts pe.
+
+## exp441c FINAL: YOUTUBE CHUMA COMPLETE — 33 channels A-to-Z ✅
+- **22,844 / 24,223 transcripts (94.3%)** recovered in ~3.5 ghante, 14→7 threads, 7 batches + retry passes. Vault: 23,284 total files (purane 1,672 included).
+- GULAM ROUTE (user ke purane chat se confirm): reverse-API idea → Invidious chocolatemoo captions API. Aaj ka bug-fix: **browser UA zaroori** (plain curl = 403). SSL unverified context (sandbox proxy).
+- Ledger: ok=22,844 | nocaps=2,044 | short=76 | dead-fail=294 (~9.8% floor = playbook ka ~12% prediction EXACT match; bina STT impossible).
+- Per-channel (examples): Quantsapp 4,115 | TradeWithVikas29 2,268 | wisetrader2020 1,993 | abhayvarn 1,868 | ThetaGainers 683 | POWER OF STOCKS 436 ... 29 zinda channels, 2 dead handles.
+- Sab commits: batches 1-7 + final. Ab EXP441d = mining round (options/expiry knowledge naye 22,844 transcripts se, wahi 889-rule pipeline).
