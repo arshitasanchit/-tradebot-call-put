@@ -108,3 +108,15 @@
 - **DEEP-OTM 0.5%:** NIFTY: 68.3% din dono (CE+PE) ₹1 se saste close — lottery. Bada payout (₹5+): PE 9.7% din, CE 5.9% — crash-bias sach hai. BANKNIFTY: PE 18.2% din ₹5+ — fatter tails. EV = entry premium ke bina nahi nikal sakta (SACH).
 - **Era-check:** NIFTY Tue-era (2025-26, n=68): 61.8% din gire, avg -34 pts — expiry-din recent me bearish regime.
 - **VERDICT (SACH):** 10y genuine test me koi free-lunch nahi. MASTER CANDIDATE status UNCHANGED; expectations reset. Agla unlock: NIFTY-weekly 1-min premium hunt → hi exact P&L ka jawab.
+
+## exp438: GENUINE 1-min PREMIUM BACKTEST on KING DAYS ✅ (2026-12-19) — NIFTY+SENSEX 2022-2026
+- NAYA DATA UNLOCK: GitHub repo Ved-Aghera-15/dhan-nifty-sensex-options-1min (DhanHQ) — NIFTY+SENSEX ATM±10 1-min candles, Nov-2021→Nov-2026, 914+914 din (~620MB releases). Repo me: bot2/harness/data/dhan_rolling/ (tars+extracted, commit nahi — sirf results commit).
+- CRITICAL BUG FIX: rolling-ATM series me strike din-bhar badalta hai — v1 ka -₹2.8k/trade GALAT tha. v2 = per-minute strike lookup se FIXED-STRIKE path reconstruction. (Lesson #24: rolling-series me entry/exit strike match karo, warna P&L fake.)
+- Coverage SACH: NIFTY 124 expiry din (files missing = gaps), SENSEX 87 din. Entry 09:20, exit 15:25, full costs, 1 lot.
+- RESULTS (SACH — sab net-of-costs):
+  - NIFTY gap-down PE (n=48): win 39.6%, total +₹1,584 (≈breakeven; median -₹1,341, best +₹24,205 — sirf tail se jinda)
+  - NIFTY dip CE (n=69): win 15.9%, total -₹18,405 — NEGATIVE
+  - NIFTY straddle (n=124): win 37.9%, total -₹62,546 — theta maarta hai
+  - NIFTY OTM2 CE/PE: -₹33.6k / -₹25.5k — NEGATIVE
+  - SENSEX: sab negative total (T4 PE ≈ ₹0 breakeven, tail-driven)
+- **FINAL SACH (exp438):** King days 2022-2026 pe koi bhi test kiya gaya BUY-side structure (gap-down PE, dip CE, straddle, deep-OTM) **positive expectancy NAHI deta** costs ke baad. 2023 BANKNIFTY +₹98/din outlier confirm nahi hua. MASTER CANDIDATE ke arms ab PROOF-FAILED (day-level + premium-level dono). Sirf raasta bacha: naya angle (sellers nahi — hukum; different entry windows; ya Bot 2 ko new thesis). Fantasy band, SACH aage.
