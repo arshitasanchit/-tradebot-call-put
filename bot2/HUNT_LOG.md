@@ -207,3 +207,11 @@
 - Stage C (zenodo 2017-20, 102 king days, sparse-data limitation): T1 FAIL (-Rs1,109), T3 FAIL.
 - FINAL: sirf T5 breakout-trigger ATM (N20) robust (kaggle 3/3 eras + dhan 2/3 + SENSEX). T1 gapdown-PE = regime-conditional (sirf bear/high-IV). T2/T3/T4/T6 fail. Capital: Rs7,000 minimum (Rs500/2000 locked out).
 - Files: exp441fB_*.jsonl, exp441fC_*.jsonl, exp441f_final_verdict.json.
+
+## exp442: DEEP-DIVE EXPERIMENTS COMPLETE — inventory exhausted ✅
+- E1: T5 exit X4 (2x-target else C2C else 15:25) doubles edge: NIFTY +463/trade, BN flip +1,021 (n=201).
+- E2: X4 robustness — kaggle 6/6 era-cells + dhan 6/6 era-cells POSITIVE (3 instruments).
+- E3: T1 NIFTY+bear50 = +686 (kaggle, n=15) / +1663 (dhan, n=28) — secondary only. E4: T2 bull50 FAIL.
+- E5: pin 69%<=1step; OI-gap r=-0.214. E6: multiple sweep 1.5/2/3x all positive — structure robust, 2x best avg, 1.5x best win% (51-62%).
+- CAPITAL SACH: Rs500-2000 locked out; Rs7,000 minimum viable (T5-X4). No more experiments — aur = curve-fitting.
+- Files: exp442_trades.jsonl, exp442B_*, exp442c_*, exp442_results.json.

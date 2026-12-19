@@ -1,0 +1,12 @@
+{
+ "note": "exp442 complete \u2014 experiment inventory exhausted (core tests, entry/exit variants, regime filters, cross-source, capital ladders, pin/OI, target-multiple sweep). Aur variations = curve-fitting, nahi karenge.",
+ "experiments": {
+  "E1_T5_exit_variants": "X4 (target 2x premium, else C2C, else 15:25) >> A/X2/X3. NIFTY +463 vs +187; BN flip -268 -> +1,021",
+  "E2_T5_X4_robustness": "kaggle 6/6 era-cells positive (NIFTY 380/439/706, BN 1184/973/756); dhan 6/6 positive (NIFTY 1272/4296/3000, SENSEX 618/3243/2909)",
+  "E3_T1_regime": "NIFTY bear50 filter: kaggle +686 (n=15), dhan +1663 (n=28, early era neg). BN/SENSEX weak. Secondary play only",
+  "E4_T2_bull50": "FAIL (-330) \u2014 DIP KA DANA dead",
+  "E5_measurements": "Pin: 69% closes within 1 strike-step of max-OI (44% within 0.5) \u2014 moderate pinning. OI-change vs gap r=-0.214 (weak)",
+  "E6_multiple_sweep": "1.5x/2x/3x ALL positive both instruments (NIFTY 373/463/405, BN 853/1021/926) \u2014 X4 structure robust, 2x marginal best, 1.5x best win-rate (51-62%)"
+ },
+ "capital_sach": "Rs500-2000: locked out (ATM unaffordable, deep-OTM no edge). Rs7,000: viable for T5-X4 stream (kaggle era). 1.5x variant best for small accounts (62% win NIFTY)"
+}
