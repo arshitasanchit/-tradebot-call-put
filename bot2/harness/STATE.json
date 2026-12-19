@@ -1,0 +1,15 @@
+{
+ "_comment": "BOT 2 STATE — India platform (₹1,000-7,000 start). Bot 1 ka bhai, same machine, alag tab.",
+ "bot": 2,
+ "created_from": "Bot 1 (root) full code copy 2026-12-19",
+ "last_exp": "exp426",
+ "next_exp": "exp427",
+ "status": "BORN — code ready, data shared (../harness/data/india_1min, 12y), koi proven India edge NAHI hai abhi",
+ "next_action": "Bot 2 pehla kaam: India pe NAYA architecture idea ya options-premium data hunt (user ke saath). Simple signals + engine dip-buy skeleton dono DEAD (exp424-426). SACH-first.",
+ "india_sach": {
+  "data": "Nifty+BankNifty 1min 2015-2026 (shared, 188MB)",
+  "simple_signals": "DEAD (0.1-0.3bps vs 3-8bps costs)",
+  "engine_dipbuy_port": "NO TRANSFER (gross negative both eras)"
+ },
+ "baseline": "NONE — Bot 2 ka koi baseline nahi, sab khali. Zero fake numbers."
+}
