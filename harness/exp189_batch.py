@@ -19,7 +19,7 @@ os.makedirs(OUT, exist_ok=True)
 JOBS = [p for p in sorted(glob.glob("/tmp/era163_*.csv")) if "bj" not in p]
 
 WORKER = r'''
-import sys, os, json, math, gzip
+import sys, os, json, math, gzip, csv
 sys.path.insert(0, %(repo)r)
 sys.path.insert(0, os.path.join(%(repo)r, 'harness'))
 from verify84b import bars, naive, fracs_for, EV_DAYS, load_vix_spikes
@@ -991,6 +991,29 @@ if DD_GATE or OV.get("ftd"):
 
 if BOOST_SET:
     BOOST_FTD |= BOOST_SET
+
+# exp419 DMA200 gate: block NEW entries on days whose PREVIOUS day close < 200DMA
+# of the 200 closes up to and including prev day (causal — sirf prev-day info).
+# FULL-history daily CSV se precompute (chunk CSV me sirf 21-61 din hain —
+# per-chunk 200DMA impossible; VIX/GEX pattern). env: HARNESS_DMA_CSV.
+DMA200_BLOCK = bool(OV.get("dma200_block", False))
+DMA200_DAYS = set()
+if DMA200_BLOCK:
+    _d2_path = os.environ.get("HARNESS_DMA_CSV", os.path.join(%(repo)r, "harness/data/spy_daily_1996_2026_yahoo.csv.gz"))
+    _d2_op = gzip.open if _d2_path.endswith(".gz") else open
+    with _d2_op(_d2_path, "rt") as _d2f:
+        _d2r = csv.reader(_d2f)
+        _d2hdr = next(_d2r)
+        _d2ci = _d2hdr.index("Close") if "Close" in _d2hdr else 4
+        _d2_dates, _d2_closes = [], []
+        for _d2row in _d2r:
+            if len(_d2row) > _d2ci and _d2row[_d2ci]:
+                _d2_dates.append(_d2row[0])
+                _d2_closes.append(float(_d2row[_d2ci]))
+    for _d2i in range(200, len(_d2_closes)):
+        _d2_avg = sum(_d2_closes[_d2i - 200:_d2i]) / 200.0
+        if _d2_closes[_d2i - 1] < _d2_avg:
+            DMA200_DAYS.add(_d2_dates[_d2i])
 
 if BOOKSCORE_ON:
     day_pos = {dy: i for i, dy in enumerate(days_seq)}
@@ -2193,6 +2216,9 @@ for bar in bars:
                     _rej(ts, "gex")
                     entries_on_gex += 1
                     continue
+            if DMA200_BLOCK and dy in DMA200_DAYS:
+                _rej(ts, "dma200")
+                continue
             _pdg = PDCHG.get(dy)
             _is_upday = _pdg is not None and _pdg >= UPDAY_TH
             if LOGTAIL_BLOCK:
