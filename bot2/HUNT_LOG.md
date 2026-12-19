@@ -157,3 +157,8 @@
 - 12 NAYE concepts (N1-N12): condition-triggered entry (time-algo trap), gap-day 9:35 delay, structural exits (Supertrend/trail/70-30), OI-momentum (Kaggle data me per-minute OI HAI → T8 naya test), 25% tight SL, last-1.5h vol spike, range-trap filter, expiry longer-moves, event IV-crush, Hunmagenius expiry-rotation, ICT note-only, Jane Street opening-engineering caution.
 - Output: exp441b_yt_adeep.md — FINAL 8-test matrix (T1-T8) × entry variants × exit variants × filters, pre-registered (multiple-testing guard).
 - Vault status: EXHAUSTED for options/expiry content.
+
+## exp441b2: MINING ARTIFACTS reset-proof record (user order: sab record pehle)
+- /tmp ke 4 mining artifacts repo me copy: bot2/harness/data/yt_mining/ (opt_files_230, rules_digest_889, top25, snips) — COMMITTED.
+- DATA_MAP.md me #12 (yt_transcripts vault, committed) + #13 (yt_mining) rows add.
+- Ab poora knowledge-chain safe: vault → mining artifacts → exp441_knowledge.md → exp441b_yt_adeep.md → 8-test matrix. Sandbox reset pe bhi kuch nahi ghumega.

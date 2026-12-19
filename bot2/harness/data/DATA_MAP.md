@@ -20,6 +20,9 @@
 | 6 | NIFTY+BANKNIFTY spot 1-min | `harness/data/india_1min/` | 2015-2026, 40 files (sandeepkapri file me dates **dd-mm-yyyy**!) | 188M | **COMMITTED** |
 | 7 | Kaggle spot 1-min | `kaggle_2020_2024/*/nifty_spot`, `banknifty_spot` | 2020-2024 | (part of #2) | no |
 
+| 12 | YouTube transcript VAULT | `harness/data/yt_transcripts/` | 1,672 transcripts (67M), options-heavy 230 | 67M | **COMMITTED** (sab 1672) |
+| 13 | YT mining artifacts (exp441a/b) | `bot2/harness/data/yt_mining/` | 230-file index + 889 rule-sentences + top25/snips | <200K | **COMMITTED** |
+
 ## DERIVED / RESULTS
 
 | # | Dataset | Location | Git |
