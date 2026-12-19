@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp425",
- "next_exp": "exp426",
- "last_round_name": "exp425-india-10y-unlock",
+ "last_exp": "exp426",
+ "next_exp": "exp427",
+ "last_round_name": "exp426-india-engine-port",
  "last_round_commit": "SEE-GIT",
  "last_housekeeping": "exp383: watchman-gate on IC REJECTED — skip -$42k, half -$21k, dd worse; fat premium > extra move (MAHA-SEEKH #6: premise-truth != trade-edge); IC pure + engine separate = final config",
  "official_baseline": {
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "exp425 COMPLETE: India 1min data 2015-2026 committed (Nifty+BankNifty, 188MB), 10y 5m scan = mean-revert tilt real (wr 53-54% both eras) par 0.1-0.3 bps = UNTRADABLE vs India costs. NEXT: (1) bada round — SPY engine dip-buy architecture Nifty port + chunkkit honest backtest (user-go), (2) SPY-side data-class unlocks (IV/OI, 1m bars, QQQ/IWM), (3) LIVE OPS (Alpaca keys). MAHA-SEEKH #22: shift-after-mask bug (next-signal != next-bar). Series ~55.8M, 0 beats.",
+ "next_action": "exp426 COMPLETE: engine dip-buy skeleton Nifty/BankNifty 12y pe NO TRANSFER (gross bhi negative, dono eras, dono entries) — India close-run bounce absent. INDIA STREAM ab scan+port level pe DEAD; asli unlock sirf options-premium-model port ho sakta hai (data nahi hai). NEXT: (1) SPY-side data-class unlocks (IV/OI chain, 1m bars, QQQ/IWM), (2) LIVE OPS relaunch (Alpaca keys user se), (3) naya India idea ho to user se. Series ~55.8M, 0 beats.",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
@@ -658,6 +658,7 @@
   "note_exp420": "AFML meta-labeling pilot: 24 entry-causal feats, PURGED 5-fold CV. LogReg AUC 0.548/tree 0.526 = NO signal; cut-sets profit-beary = winner-beheading. AFML formally applied + closed with positive proof; bridges queued.",
   "note_exp423": "Watchlist batch CLOSED: exp219+exp222 pehle se complete the; aaj ka independent tag-screen unhe reproduce kiya (opbelow/orb/nocsd carriers, monster-free, both-era). Apply-axis exp222 me catastrophic tested. Zero open items.",
   "note_exp424": "INDIA UNLOCK scan: 4 CSV datasets committed (Nifty/BankNifty 5m-60d + daily-2007-2026). S1 n=0 (3x threshold never fired), S3 RSI2<10 no-edge (−0.11/+0.34 bps), S4 gapfade n=13/10 noise. 60d=scan-only. Bot SPY-tuned — Nifty transfer zero-proof ke bina fantasy. Baseline UNTOUCHED. S1-retune (rolling baseline): 3.0/2.0/1.5x sab n=196-718, avg −1.35..+0.49 bps, wr<50% — S1 CLOSED, zero edge confirmed.",
-  "note_exp425": "INDIA 10y UNLOCK: 1min data 2015-2026 dono index committed. Scan: S1/S3/S4 sab magnitude-tiny (0.0-3.4 bps), wr tilt 53-54% stable eras = untradable. MAHA-SEEKH #22 shift-after-mask self-caught+fixed. Baseline UNTOUCHED."
+  "note_exp425": "INDIA 10y UNLOCK: 1min data 2015-2026 dono index committed. Scan: S1/S3/S4 sab magnitude-tiny (0.0-3.4 bps), wr tilt 53-54% stable eras = untradable. MAHA-SEEKH #22 shift-after-mask self-caught+fixed. Baseline UNTOUCHED.",
+  "note_exp426": "Engine-port India: gap_dip+voldead_dip dono index pe gross-negative dono eras — US close-run bounce India me absent. Skeleton-level NO TRANSFER. Baseline UNTOUCHED."
  }
 }

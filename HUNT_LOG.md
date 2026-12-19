@@ -358,3 +358,13 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - VERDICT: Mean-reversion TILT India me real hai (wr 53-54% stable dono eras — SPY bot ki DNA match) par magnitude 0.1-0.3 bps/next-bar = India round-trip costs (brokerage+STT+slippage ~3-8 bps) se 10-30x chhota → UNTRADABLE. SCAN-ONLY, multiple-testing note (12+ combos). No bake, koi claim nahi.
 - SACH for ₹5-7k India start: data ab poora hai, par simple signals se edge NAHI. Agla-level kaam = SPY engine ki dip-buying architecture Nifty pe port + chunkkit honest backtest — bada round, user-go pe.
 - Files: harness/exp425_india_10y_scan.py + exp425_india_10y_scan.json + india_1min/. Baseline UNTOUCHED (SPY bot).
+
+## exp426: SPY ENGINE DIP-BUY PORT → NIFTY/BANKNIFTY (12y) — NO TRANSFER, DEAD (skeleton-level)
+- Trigger: exp425 ne mean-revert TILT dikha tha (wr 53-54%) — SPY engine ki dip-buy architecture Nifty pe port ka test.
+- Honest frame: Nifty options-premium history NAHI → architecture-skeleton INDEX-bps pe test (close-run 0DTE semantics, next-bar-open causal entry, 5bps cost, day-boundary carry, single-pass — chunkkit scope nahi kyonki parallel chunks nahi). Pre-registered: E1 gap_dip (gap −0.5..−0.2%, enter 9:20), E2 voldead_dip (close ≤ day-open −0.3% AND range < rolling-median, 9:45-14:30). Exit = day close.
+- Results (3,957 days, 3,601 trades):
+  - Nifty: gap_dip n=320 gross −8.22/net −13.22 bps wr 41.6%; voldead_dip n=1,371 gross −2.79/net −7.79 bps wr 42.1% — dono eras negative.
+  - BankNifty: gap_dip n=353 gross −1.06/net −6.06 wr 45.9%; voldead_dip n=1,557 gross −0.95/net −5.95 wr 46.4% — GROSS bhi negative.
+- VERDICT: **NO TRANSFER (skeleton-level)** — India intraday dips close tak aur girte hain (US-style close-run bounce ABSENT). exp425 ka wr-tilt next-bar micro-bounce tha, day-hold dip-buy NAHI. AUDIT-R != ENGINE-R ab cross-market bhi (8th confirm). Caveat SACH: ye skeleton test hai, full premium-model port nahi — par pre-registered + dono-era negative gross = koi claim nahi, NO BAKE.
+- SACH for ₹5-7k: India me dip-kharido-aur-roko simple form me nuksaan-dayak hai 12y data pe. India unlock ka honest answer: index-level dip-buying edge ZERO mila ab tak.
+- Files: harness/exp426_engine_port.py + exp426_engine_port.json. Baseline UNTOUCHED (SPY bot).

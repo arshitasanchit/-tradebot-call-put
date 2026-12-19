@@ -1,0 +1,52 @@
+{
+ "nifty": {
+  "days": 2957,
+  "trades": 1691,
+  "gap_dip": {
+   "n": 320,
+   "gross_avg_bps": -8.22,
+   "net_avg_bps": -13.22,
+   "wr": 0.416,
+   "net_pre2021": -20.24,
+   "net_2021p": -8.36,
+   "n_pre2021": 131,
+   "n_2021p": 189
+  },
+  "voldead_dip": {
+   "n": 1371,
+   "gross_avg_bps": -2.79,
+   "net_avg_bps": -7.79,
+   "wr": 0.421,
+   "net_pre2021": -9.66,
+   "net_2021p": -5.8,
+   "n_pre2021": 705,
+   "n_2021p": 666
+  },
+  "combined_net_avg_bps": -8.82
+ },
+ "banknifty": {
+  "days": 2954,
+  "trades": 1910,
+  "gap_dip": {
+   "n": 353,
+   "gross_avg_bps": -1.06,
+   "net_avg_bps": -6.06,
+   "wr": 0.459,
+   "net_pre2021": -3.11,
+   "net_2021p": -8.48,
+   "n_pre2021": 159,
+   "n_2021p": 194
+  },
+  "voldead_dip": {
+   "n": 1557,
+   "gross_avg_bps": -0.95,
+   "net_avg_bps": -5.95,
+   "wr": 0.464,
+   "net_pre2021": -9.82,
+   "net_2021p": -1.83,
+   "n_pre2021": 802,
+   "n_2021p": 755
+  },
+  "combined_net_avg_bps": -5.97
+ }
+}
