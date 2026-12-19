@@ -120,3 +120,9 @@
   - NIFTY OTM2 CE/PE: -₹33.6k / -₹25.5k — NEGATIVE
   - SENSEX: sab negative total (T4 PE ≈ ₹0 breakeven, tail-driven)
 - **FINAL SACH (exp438):** King days 2022-2026 pe koi bhi test kiya gaya BUY-side structure (gap-down PE, dip CE, straddle, deep-OTM) **positive expectancy NAHI deta** costs ke baad. 2023 BANKNIFTY +₹98/din outlier confirm nahi hua. MASTER CANDIDATE ke arms ab PROOF-FAILED (day-level + premium-level dono). Sirf raasta bacha: naya angle (sellers nahi — hukum; different entry windows; ya Bot 2 ko new thesis). Fantasy band, SACH aage.
+
+## exp439b: AUTOPILOT HUNT — Kaggle PE JACKPOT (2026-12-19)
+- User order: saari repos/Reddit/web sweep, kuch na bache.
+- Swept: stratify-mcp (392M bars — hosted service, data download nahi), nfo-ops-lab (data local-only), cloudtraderpro (Drive samples = login-walled, gdown fail), Reddit r/IndiaAlgoTrading (Upstox 16-month dump — recent era, humare paas already).
+- **JACKPOT: Kaggle ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024** — NIFTY+BANKNIFTY options 2020-2024 = missing 2021 Jan-Oct + BANKNIFTY non-2023 years bharega!
+- BLOCKER: Kaggle API key sandbox-reset me udd gayi — user se key mangni padegi (kaggle.json). Baaki saare raste exhaust ho gaye.
