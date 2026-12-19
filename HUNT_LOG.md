@@ -343,3 +343,8 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Scan (harness/exp424_nifty_scan.py, pre-registered, causal next-bar): S1 vol-spike(3x same-interval)+down → n=0 dono indexes (threshold kabhi fire nahi hua — possible tuning bug, scan-stage only); S3 RSI2<10 → Nifty −0.11 bps wr 51.2% (n=586) / BankNifty +0.34 bps wr 51.6% (n=556) = coin-flip no-edge; S4 gap-down ≥0.3% fade open→close → Nifty +7.92 bps wr 38.5% (n=13) / BankNifty +12.51 bps wr 40.0% (n=10) = avg positive par n tiny + wr<50% = noise.
 - VERDICT: 60d scan me koi India edge NAHI mila. SACH: 60d = SCAN only, NOT proof; multiple-testing note lagu. Asli unlock = 10y Nifty/BankNifty 5m history hunt (yfinance 60d cap; Kaggle/GitHub/NSE sources) → phir chunkkit-verified honest test. ₹5-7k reality: chhote lots exist karte hain, par bot SPY-tuned hai — instrument transfer zero-proof ke bina fantasy.
 - Files: harness/data/exp424_nifty_scan_results.json + 4 CSVs. Baseline UNTOUCHED (SPY bot).
+
+## exp424b: S1 RETUNE (rolling-baseline fix) — STILL DEAD
+- Original S1 ka n=0 rolling-median-baseline se fix hua (causal, shift-1, 100-bar window). Ab fire hota hai: 3.0x n=196/206, 2.0x n=469/461, 1.5x n=715/718.
+- Results: avg_bps sab −1.35..+0.49, wr sab 0.42-0.50 (<50% har threshold) — NO EDGE. S1 CLOSED.
+- exp424 final verdict unchanged: 60d India scan me ZERO edge. Files: harness/data/exp424_s1_retune.json.
