@@ -89,12 +89,9 @@ def rows_udiff(raw, dstr):
     return out
 
 
-def process_day(d):
-    ym = f"{d.year}{d.month:02d}"
+def process_day(d, progress):
     dstr = d.strftime("%Y-%m-%d")
-    done = {s: os.path.exists(os.path.join(OUT, str(d.year), f"{s.lower()}_eod_{ym}.csv.gz"))
-            for s in SYMBOLS}
-    if all(done.values()):
+    if dstr in progress:
         return "skip"
     if d >= UDIFF_FROM:
         url = f"https://archives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{d.strftime('%Y%m%d')}_F_0000.csv.zip"
@@ -104,12 +101,14 @@ def process_day(d):
         url = f"https://archives.nseindia.com/content/historical/DERIVATIVES/{d.year}/{MON[d.month-1]}/fo{d.strftime('%d')}{MON[d.month-1]}{d.year}bhav.csv.zip"
         raw = fetch(url)
         rows = rows_old(raw, dstr) if raw else []
+    progress.add(dstr)
     if not rows:
         return "empty"
     by = {s: [r for r in rows if r[1] == s] for s in SYMBOLS}
+    ym = f"{d.year}{d.month:02d}"
     os.makedirs(os.path.join(OUT, str(d.year)), exist_ok=True)
     for s in SYMBOLS:
-        if done[s] or not by[s]:
+        if not by[s]:
             continue
         path = os.path.join(OUT, str(d.year), f"{s.lower()}_eod_{ym}.csv.gz")
         header = "date,symbol,expiry,strike,cp,open,high,low,close,settle,oi,contracts\n"
@@ -126,17 +125,24 @@ def main():
     start = date(int(sys.argv[1]), int(sys.argv[2]), 1) if len(sys.argv) > 2 else date(2015, 1, 1)
     end = date(int(sys.argv[3]), int(sys.argv[4]), 28) if len(sys.argv) > 4 else date.today()
     os.makedirs(OUT, exist_ok=True)
+    prog_path = os.path.join(OUT, f"progress{sys.argv[5] if len(sys.argv)>5 else ''}.json")
+    progress = set()
+    if os.path.exists(prog_path):
+        progress = set(json.load(open(prog_path)))
     stat = {"ok": 0, "empty": 0, "skip": 0}
     d = start
     while d <= end:
         if d.weekday() < 5:
             try:
-                r = process_day(d)
+                r = process_day(d, progress)
                 stat[r] = stat.get(r, 0) + 1
+                if d.weekday() == 4:
+                    json.dump(sorted(progress), open(prog_path, "w"))
             except Exception as e:
                 print(f"ERR {d}: {e}", flush=True)
             time.sleep(DELAY)
         d += timedelta(days=1)
+    json.dump(sorted(progress), open(prog_path, "w"))
     print(json.dumps(stat), flush=True)
 
 
