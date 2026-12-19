@@ -162,3 +162,11 @@
 - /tmp ke 4 mining artifacts repo me copy: bot2/harness/data/yt_mining/ (opt_files_230, rules_digest_889, top25, snips) — COMMITTED.
 - DATA_MAP.md me #12 (yt_transcripts vault, committed) + #13 (yt_mining) rows add.
 - Ab poora knowledge-chain safe: vault → mining artifacts → exp441_knowledge.md → exp441b_yt_adeep.md → 8-test matrix. Sandbox reset pe bhi kuch nahi ghumega.
+
+## exp441c: YOUTUBE CHUMA — 33 USER CHANNELS (listing COMPLETE, transcripts in-progress)
+- User ne 33 channels diye (31 handles + 2 singles). Repo ka YT_JUGAD_PLAYBOOK.md system use kiya (user ka point sahi tha — naya mat banao, existing chalao).
+- LISTING ✅ COMPLETE: 31 handles -> 29 zinda + 2 dead (ruchirguptatradingandinvesting, Trademintt = YouTube pe 0 videos). **24,223 UNIQUE VIDEOS** (videos+shorts+streams tabs, dedupe). Top: Quantsapp 4,115 | TradeWithVikas29 2,268 | wisetrader2020 1,993 | abhayvarn 1,868 | TradingwithGroww 1,686. Union: bot2/harness/yt_chuma/videos_union.json (committed).
+- ROUTE SACH (aaj): listing = yt-dlp flat-playlist (bot-wall ke bahar) ✅ | transcripts = youtube-transcript-api control-test PASS hua tha, par phir IP sticky-block — 600s cooldown se bhi nahi khula. chocolatemoo (pichli baar ka bulk route) = 403 dead. obscura/mirrors/kome = dead.
+- Background fetcher chal raha hai (60s gap, 1800s cooldown ladder) — block-windows me transcripts aate rahenge, resume-safe (fetch_done.json). Vault: 1,672 (pehle) + naye.
+- USER-SIDE BULK (asli raasta): yt_bulk_user.py — Colab/PC pe tera IP, 8 threads, auto-block-backoff, retry-pass. videos_union.json + script dono repo me pushed. Chalane ke baad transcripts zip karke chat me upload — main vault me ingest + mine karunga.
+- Next: (1) user Colab pe bulk chalaye (fastest), (2) ya sandbox fetcher window me trickle, (3) phir exp441d mining round naye transcripts pe.
