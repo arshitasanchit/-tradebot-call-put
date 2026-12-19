@@ -33,7 +33,7 @@ def harvest_atoms(path, marker="keys = sorted"):
     prefix = src.split(marker)[0]
     prefix = prefix.replace(
         'REPO = "/workspace/github__arshitasanchit__-tradebot-call-put"',
-        'REPO = os.environ.get("REPO_OVERRIDE", "/kaggle/input")')
+        f"REPO = {REPO!r}")
     g = {"__name__": "harvest", "os": os, "np": np, "pd": pd, "json": json}
     exec(compile(prefix, path, "exec"), g)
     return g["atoms"]
