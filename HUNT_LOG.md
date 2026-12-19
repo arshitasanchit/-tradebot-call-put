@@ -329,3 +329,10 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - 10y: 2.0x +11,218.17 (−2,097) / 1.5x +12,019.84 (−1,296) — **dono mults dono-era worse, dose-response kill**. Boosted entries losers amplify.
 - VERDICT: **NO BAKE TERMINAL** — AUDIT-R != ENGINE-R 7th confirm; C11 (sizing = highest-risk disguise) re-confirm. IV/HV condition engine ke dip-buying ke liye redundant/inverted.
 - Files: exp422_ivhv_boost.json. Baseline UNTOUCHED.
+
+## exp423: WATCHLIST BATCH FINAL — FULLY CLOSED (zero open items)
+- User order "jo reh gaye sab tests". SACH discovery: batch pehle se COMPLETE (exp219 15-items 14/15 no-bridge; exp222 7-item re-verify + archaeology vairagya NO BAKE; FTD exp278 closed; baaki sab CLOSED/BAKED). STATE.json watchlist list stale thi — aaj update.
+- Independent tag-screen (4,149 10y honest trades): opbelow/orb/nocsd CARRIERS reproduce hue (n=882/551/843, avg +13.11/+18.24/+7.49 vs rest ~0, BOTH-era positive, monster-free) — exp222 ke numbers se EXACT-consistent. div = monster-dominated (top1 51.7%) fail; pma_anti era-fragile fail; doji negative (exp355 match); zsup/brkdn n=2 noise.
+- Apply-axis: carrier-boost exp222 me CATASTROPHIC tested; cuts FAILED (era-FLIP labels). Carriers = descriptive structure, improvement lever nahi.
+- VERDICT: **WATCHLIST FULLY CLOSED** — aaj ka measurement har purane verdict se consistent = reality-check PASS, fantasy ZERO, naya bridge ZERO.
+- Files: exp423_watchlist_screen.json + exp423_watchlist_verdict.json. Baseline UNTOUCHED.
