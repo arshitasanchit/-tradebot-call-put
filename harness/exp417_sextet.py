@@ -18,14 +18,17 @@ OUT = os.environ.get("OUT_OVERRIDE", os.path.join(REPO, "harness/data/exp417_sex
 CH = int(os.environ.get("SEXTET_CH", "400"))
 
 # --- harvest atom dicts from the three new-vocab grid scripts ---
-def find_file(name):
+def find_file(names):
+    if isinstance(names, str):
+        names = [names]
     for root, _d, files in os.walk(REPO):
-        if name in files:
-            return os.path.join(root, name)
-    raise FileNotFoundError(name)
+        for nm in names:
+            if nm in files:
+                return os.path.join(root, nm)
+    raise FileNotFoundError(names)
 
 
-CSV_PATH = find_file("spy_daily_1996_2026_yahoo.csv.gz")
+CSV_PATH = find_file(["spy_daily_1996_2026_yahoo.csv.gz", "spy_daily_30y.csv"])
 harvested = {}
 
 
