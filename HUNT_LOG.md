@@ -348,3 +348,13 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Original S1 ka n=0 rolling-median-baseline se fix hua (causal, shift-1, 100-bar window). Ab fire hota hai: 3.0x n=196/206, 2.0x n=469/461, 1.5x n=715/718.
 - Results: avg_bps sab −1.35..+0.49, wr sab 0.42-0.50 (<50% har threshold) — NO EDGE. S1 CLOSED.
 - exp424 final verdict unchanged: 60d India scan me ZERO edge. Files: harness/data/exp424_s1_retune.json.
+
+## exp425: INDIA 10y+ UNLOCK — DATA WIN, SIGNAL SCAN DEAD
+- UNLOCK (durable): Nifty 1min 2015-01→2026-12 + BankNifty 1min 2015-01→2026-12 (sandeepkapri 2015-2024 + technovusin 2017-2026, overlap dedupe). 188MB raw bytes committed harness/data/india_1min/ (40 files). 5m resample ~220k bars/index.
+- MAHA-SEEKH #22 (self-caught): shift-after-mask bug — df[mask][col].shift(-1) = NEXT-SIGNAL-BAR return, next-time-bar nahi (wr 0.0 impossible giveaway). Correct: df[col].shift(-1)[mask]. exp424b S1 bhi isi class (ret_prev measure) — uska "no-edge" verdict measure-galat tha, exp425 ne 10y pe sahi measure se close kiya.
+- 10y scan results (5m, causal next-bar, era-split):
+  - Nifty: S1 avg −0.13..0.00 bps (wr 52.4-52.8%); S3 RSI2<10 +0.16 bps wr 53.2% (pre2020 0.16 / 2020p 0.17 = stable); S4 gapfade n=415 +3.37 bps wr 50.8%; baseline avg +0.058 bps.
+  - BankNifty: S1 +0.08..0.17 bps (wr 53.9-54.2%); S3 +0.29 bps wr 53.5% (0.34/0.26 both eras); S4 n=542 +2.96 bps wr 50.0%.
+- VERDICT: Mean-reversion TILT India me real hai (wr 53-54% stable dono eras — SPY bot ki DNA match) par magnitude 0.1-0.3 bps/next-bar = India round-trip costs (brokerage+STT+slippage ~3-8 bps) se 10-30x chhota → UNTRADABLE. SCAN-ONLY, multiple-testing note (12+ combos). No bake, koi claim nahi.
+- SACH for ₹5-7k India start: data ab poora hai, par simple signals se edge NAHI. Agla-level kaam = SPY engine ki dip-buying architecture Nifty pe port + chunkkit honest backtest — bada round, user-go pe.
+- Files: harness/exp425_india_10y_scan.py + exp425_india_10y_scan.json + india_1min/. Baseline UNTOUCHED (SPY bot).
