@@ -126,3 +126,15 @@
 - Swept: stratify-mcp (392M bars — hosted service, data download nahi), nfo-ops-lab (data local-only), cloudtraderpro (Drive samples = login-walled, gdown fail), Reddit r/IndiaAlgoTrading (Upstox 16-month dump — recent era, humare paas already).
 - **JACKPOT: Kaggle ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024** — NIFTY+BANKNIFTY options 2020-2024 = missing 2021 Jan-Oct + BANKNIFTY non-2023 years bharega!
 - BLOCKER: Kaggle API key sandbox-reset me udd gayi — user se key mangni padegi (kaggle.json). Baaki saare raste exhaust ho gaye.
+
+## exp440: KAGGLE KEY MILI → DATA HUNT PURA HUA ✅ (10y premium picture COMPLETE)
+- User ne Kaggle API token diya (screenshot se, repo me kabhi nahi). `ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024` download = 1.1GB zip → ~6.7GB CSV.
+- COVERAGE (disk-verified): NIFTY+BANKNIFTY — options+spot+fut, FULL CHAIN 1-min (36k+ rows/din, all strikes), Jan-2020 → Oct-2024, har mahina (2024:10 mahine). 7218 files total.
+- Symbol = `NIFTY08JUL2113200PE` (expiry+strike+type embedded). Location: bot2/harness/data/kaggle_2020_2024/ (not committed).
+- **10y KING DAY DATA MAP — FINAL (SACH):**
+  - NIFTY 1-min premium: 2017-2026 poora (Zenodo 17-20 + Kaggle 20-24 + Dhan 21-26)
+  - BANKNIFTY 1-min premium: 2020-2026 poora (Kaggle 20-24 + Dhan 21-26 + 2023 dup) — Thursday weekly era (2020-24) ~190 expiry days naye testable
+  - SENSEX 1-min: 2021-2026 (Dhan)
+  - EOD 2015-2026 sab. Sirf 2015-16 1-min nahi (monthly era, EOD se hoga).
+- User ka "10 saal genuine A-to-Z har expiry test" ab data-level me POSSIBLE: 2017-2026 = ~9.5 saal 1-min + 2015-16 EOD.
+- Next: exp441 = 2017-2026 full-tenure king-day premium backtest (fixed-strike, pre-registered 4 tests, costs model).

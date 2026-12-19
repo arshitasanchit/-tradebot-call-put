@@ -2,10 +2,10 @@
  "_comment": "BOT 2 STATE — India platform (₹1,000-7,000 start). Bot 1 ka bhai, same machine, alag tab.",
  "bot": 2,
  "created_from": "Bot 1 (root) full code copy 2026-12-19",
- "last_exp": "exp439",
- "next_exp": "exp440",
+ "last_exp": "exp440",
+ "next_exp": "exp441",
  "status": "BOT 2 MASTER FIXED: \"KING DAY\" strategy (2 arms: Gap-down Gaddar + Dip ka Dana) user-ratified — MASTER-CANDIDATE status, 52-expiry-day proof + paper pending. | exp435b: DEEPEST pass done — 6 exchanges (NSE/BSE/MCX/NCDEX/ICEX/METI-GIFT), SEBI official circular proof (monthly sirf Tue/Thu legal), ZERO naye king days — expiry-day research CLOSED.",
- "next_action": "exp439 DONE: Zenodo 2017-2020 NIFTY options 1-min found+downloaded (3137 strike-files, free academic). Data map: 1-min premium 2017-2026 (gap sirf 2015-16), EOD 2015-2026. Next: (1) 2017-2020 king-day backtest, (2) full 10y premium picture, (3) user decide.",
+ "next_action": "exp440 DONE: Kaggle 2020-2024 NIFTY+BANKNIFTY full-chain 1-min downloaded (~6.7GB, Jan2020-Oct2024, har mahina). 10y king-day premium map COMPLETE (NIFTY 17-26, BN 20-26, SENSEX 21-26, EOD 15-26). Next exp441: 2017-2026 full king-day premium backtest (fixed-strike, 4 pre-registered tests, costs model).",
  "india_sach": {
   "data": "Nifty+BankNifty 1min 2015-2026 (shared, 188MB)",
   "simple_signals": "DEAD (0.1-0.3bps vs 3-8bps costs)",
