@@ -82,3 +82,8 @@ _User poocha: "din bhar ek hi trade kyu? market to same hai, Bot1 jaisa conditio
 - 90% din 3 trades bane; exits: 801 C2C, 485 target-hit, 1 EOD.
 - Din-bhar expectation (1 lot): NIFTY ~₹536/din (~₹21K/saal), BN ~₹1,315/din (~₹52K/saal, bada lot = bada capital).
 - FINAL SYSTEM v2: king day pe max 3 breakout trades (fresh 30-min box re-arm), X4 exits. 1-trade limit hata di jata hai — data ne bola.
+
+## UPDATE (E8+E9 — user ke 2 sawaal): sasti premium + pichle din ka market
+- **E9 DYNAMIC LOTS (user sahi):** expiry-day ATM premium median sirf Rs38 (NIFTY) / Rs123 (BN) — min Rs5! Same capital me zyada lot = compounding turbo. Sim (max 3 lots, compound): **Rs7,000 -> NIFTY Rs7.8 lakh / BN Rs19.1 lakh** (2020-24, 646 trades, full costs).
+- **E8 PREV-DAY DIRECTION (Bot1-style):** with-bias NIFTY +447 vs anti +348 (mild), BN ulti (+889 vs +1,095) — **INCONSISTENT = rule nahi banega.** Pichle din ka direction akele kaam nahi karta; asli "identify" breakout khud karta hai.
+- SACH: E9 sim me slippage/execution assume ideal; 3-lot cap conservative; live paper-trade pe verify karna hai.
