@@ -313,3 +313,11 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - VERDICT: **NO-EDGE** — entry-causal features v1 me per-trade outcome ka signal absent; residual = intraday path noise. Bot ki few-huge-winners anatomy: jo filter 1/3 trades kaate, wo tail (winners) behead karta hai. SETU BRIDGE-PENDING: (a) intraday-path features (VWAP/day-HL distance, velocity, bars-into-day), (b) IV features (K5-I2), (c) side-specific models — har bridge naya trial.
 - Multiple-testing sach: 2 models × 4 thresholds = 8 trials is round me; koi bhi AUC>0.55 nahi — selection bias ka risk hi nahi bana.
 - Files: harness/exp420_metalabel.py + exp420_metalabel_results.json. Baseline UNTOUCHED. Discipline: chunkkit (extract = engine chunk pipeline staged; koi standalone sim bina run_state_carry(verify=True) nahi).
+
+## exp421: META-LABELING v2 — INTRADAY-PATH features + side-specific — NO-EDGE TERMINAL (family closed)
+- Bridge (a) from exp420: entry-time path features (VWAP/day-HL distance, vel3/12, bars-into, last3-range, dist-open, ATR14) — sirf CLOSED bars (ts<etime, Pine next-bar-open, look-ahead zero). 3,836 trades (313 no-path skipped).
+- OOS (purged folds): logreg AUC 0.5485 / tree 0.5143 — no signal. Side-strata: CALL 0.5426, PUT **0.5617** (pre-registered 0.56 scan-bar touch).
+- Economic gate (reality-test): PUT filter har threshold pe cut-set PROFIT-bearer — th0.5: 952 cut, cut-pnl +5,079 (cutWR 0.44), net 6,736→2,123. AUC 0.562 = max-of-4 selection + ~2.2SE marginal + economically dead.
+- Impl bugs (khud pakde, fix se pehle): CV positional-vs-meta index collision (n=896 false), side-CV OOB — dono fixed, n=3,836/1,248 verified.
+- VERDICT: **META-LABELING FAMILY TERMINAL** (v1+v2, 20 trials, zero economic-positive). Root: few-huge-winners anatomy — jo filter losses predict kare, wo winners behead karta hai. Agla bridge sirf DATA-CLASS unlock (IV/OI) — price-space CLOSED.
+- Files: harness/exp421_path_meta.py + exp421_path_meta_results.json. Baseline UNTOUCHED. Chunkkit: data-prep only, koi standalone sim nahi.

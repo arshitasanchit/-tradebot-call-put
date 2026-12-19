@@ -1,0 +1,68 @@
+{
+ "exp": "exp421_path_meta_v2",
+ "date": "2026-12-18",
+ "trades": 3836,
+ "base_win_rate": 0.4593,
+ "cv": {
+  "logreg": {
+   "name": "logreg",
+   "ll": 0.6881,
+   "base_ll": 0.6898,
+   "auc": 0.5485,
+   "lift": 0.0017
+  },
+  "tree_d4": {
+   "name": "tree_d4",
+   "ll": 0.7063,
+   "base_ll": 0.6898,
+   "auc": 0.5143,
+   "lift": -0.0164
+  }
+ },
+ "side_specific": {
+  "CALL": {
+   "name": "logreg_CALL",
+   "ll": 0.6894,
+   "base_ll": 0.6899,
+   "auc": 0.5426,
+   "lift": 0.0004
+  },
+  "PUT": {
+   "name": "logreg_PUT",
+   "ll": 0.6854,
+   "base_ll": 0.6898,
+   "auc": 0.5617,
+   "lift": 0.0044
+  }
+ },
+ "best_model": "logreg",
+ "filter_impacts": [
+  {
+   "th": 0.5,
+   "net": 1808.42,
+   "trades": 800,
+   "dd": -649.42,
+   "cut_n": 3036,
+   "cut_wr": 0.447,
+   "cut_pnl": 4927.58
+  },
+  {
+   "th": 0.45,
+   "net": 4218.92,
+   "trades": 2109,
+   "dd": -907.91,
+   "cut_n": 1727,
+   "cut_wr": 0.42,
+   "cut_pnl": 2517.08
+  }
+ ],
+ "pre_registered_trials": 6,
+ "verdict": "NO-EDGE TERMINAL (v2): full-model AUC 0.5485/tree 0.5143; PUT-stratum 0.5617 scan-bar touch par har threshold pe cut-set profit-bearing (th0.5: +5079 cut) \u2014 economics KILL. Meta-labeling family TERMINAL v1+v2 (20 trials documented, zero economic-positive). Root: per-trade residual = path noise + few-huge-winners anatomy. SETU: family ka agla bridge sirf DATA-CLASS unlock (IV/OI) \u2014 price-space CLOSED.",
+ "put_side_impact": {
+  "note": "PUT-stratum AUC 0.5617 pre-registered scan-bar (0.56) touch kiya \u2014 economic gate pe test kiya",
+  "th0.50": "cut 952t, cut-pnl +5079.15 (cutWR 0.44), net 6736->2123",
+  "th0.45": "cut 536t, cut-pnl +4802.87, net ->2399",
+  "th0.40": "cut 224t, cut-pnl +2768.92, net ->4433",
+  "verdict": "har threshold pe cut-set PROFIT-bearer = winner-beheading illusion (B3-E1 family). AUC 0.562 = max-of-4 selection, n=1248 SE~0.028 (~2.2SE) \u2014 marginal, aur economically dead."
+ }
+}
