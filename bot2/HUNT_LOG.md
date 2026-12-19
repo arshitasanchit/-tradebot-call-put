@@ -192,3 +192,12 @@
 - This pass: 5/12 books line-studied (expiry, theta_decay, gap, strike, timing). 12/12 books studied in 2 passes (N25-N36 pass-2).
 - Synthesis: bot2/harness/data/exp441e_knowledge.md — concepts N13-N24 (3:15 cutoff, 9:45 gap-delay entry, first-15min decay burst, pin-zone=OI+straddle, 2PM straddle exit, C2C stop, ATM/ITM-for-scalps, 5-min breakout trigger, OTM-only-on-momentum, theta-rate conflict note, deep-OTM counter-evidence, next-expiry rule) + T1-T8 matrix deltas.
 - SACH: sab opinions, proof nahi — exp441f backtest hi judge.
+
+## exp441f STAGE A: THE EXAM — Kaggle full-chain king-day backtest 2020-2024 ✅
+- exp441f_universal.py (chunked+resume): 482/484 king days ok (243 NIFTY Thu + 241 BN Thu/Wed-era), 5,415 rows, full costs, buy-only, lot-correct.
+- **WINNER (era-robust): T5 = N20 breakout-trigger ATM buy after 09:45 on NIFTY king days** — ALL 3 eras positive (Rs164/170/277 per trade), n=208, win 38%, avg +Rs187/trade, tot +Rs38.9K (1 lot). Rs7,000 start = 208/208 trades fit.
+- T1 gapdown-PE (GAP-DOWN GADDAR): conditional — 2022-23 bear Rs+949/trade but 2020-21 bull negative. Regime filter chahiye.
+- T4 momentum-OTM: 2/3 eras positive, 2024 negative — not robust. T2 dip-CE (DIP KA DANA): FAIL sab variants. T3 straddle: FAIL. T6 lottery: FAIL.
+- Capital SACH: Rs500/2000 se ATM buy possible nahi (0-5 trades fit); Rs7,000 = poora T5 stream.
+- Bugs fixed en route: symbol month = ALPHA (01JUL21) regex; pandas extract(expand=True); NIFTY lot 25/75 correction.
+- Files: exp441f_trades.jsonl, exp441f_progress.jsonl, exp441f_results.json. Stage B next: dhan 2021-26 (NIFTY+SENSEX) same engine; Stage C: zenodo 2017-20.
