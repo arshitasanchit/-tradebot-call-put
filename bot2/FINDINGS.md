@@ -87,3 +87,8 @@ _User poocha: "din bhar ek hi trade kyu? market to same hai, Bot1 jaisa conditio
 - **E9 DYNAMIC LOTS (user sahi):** expiry-day ATM premium median sirf Rs38 (NIFTY) / Rs123 (BN) — min Rs5! Same capital me zyada lot = compounding turbo. Sim (max 3 lots, compound): **Rs7,000 -> NIFTY Rs7.8 lakh / BN Rs19.1 lakh** (2020-24, 646 trades, full costs).
 - **E8 PREV-DAY DIRECTION (Bot1-style):** with-bias NIFTY +447 vs anti +348 (mild), BN ulti (+889 vs +1,095) — **INCONSISTENT = rule nahi banega.** Pichle din ka direction akele kaam nahi karta; asli "identify" breakout khud karta hai.
 - SACH: E9 sim me slippage/execution assume ideal; 3-lot cap conservative; live paper-trade pe verify karna hai.
+
+## PENDING IDEA (user, exp443 ke baad — "let's do it" ka wait)
+- **Least-price entry plan:** "din ke sabse saste premium pe kharido — loss kam, profit max." 
+- SACH abhi ka: deep-OTM (₹5-20) sasta option TESTED = FAIL (95% zero hota hai). Par ATM ko "din ke cheapest premium point" pe kharidna (premium-dip entry) ABHI TEST NAHI HUA — ye pending experiment hai, system v2 me abhi breakout-time entry hai.
+- E9 ne dikhaya: ATM premium median ₹38 (min ₹5) — kam price ka fayda dynamic lots me already hai.
