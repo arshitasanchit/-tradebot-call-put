@@ -1,0 +1,16 @@
+{
+ "stages": {
+  "A_kaggle_2020_24": "NIFTY+BN 482 king days full-chain traded premiums: T5 WINNER all-3-eras (+164/+170/+277 per trade, n=208); T1 conditional (22-23 +949, 20-21 neg); T2/T3/T6 FAIL; BN sab weak",
+  "B_dhan_2021_26": "NIFTY+SENSEX 261 king days rolling-reconstructed: sab tests positive dikha (T1 +1277, T3 +1374, T5 +967) PAR kaggle se CONFLICT \u2014 dhan rolling marks vs kaggle traded prices; dhan ko corroborating-only treat kiya",
+  "C_zenodo_2017_20": "NIFTY 102 king days (monthly-era + weekly Thu, sparse-traded limitation): T1 FAIL (-Rs1,109/trade), T3 FAIL \u2014 2017-20 me gapdown-PE edge NahiT"
+ },
+ "FINAL_VERDICT": {
+  "1_T5_breakout_ATM (N20)": "SIRF YE sabse robust: kaggle 3/3 eras positive, dhan 2/3 positive, SENSEX positive. +Rs187/trade avg after FULL costs. Capital: Rs7,000 minimum",
+  "2_T1_gapdown_PE": "REGIME-CONDITIONAL: 2017-20 FAIL, 2020-21 FAIL, 2022-23 (bear) +Rs949, dhan 24-26 positive. Bear/high-IV regime filter ke bina NO",
+  "3_T2_dip_CE (DIP KA DANA)": "NOT PROVEN (kaggle FAIL vs dhan positive \u2014 conflict)",
+  "4_T3_straddle": "FAIL 2/3 sources",
+  "5_T4/T6": "FAIL/weak",
+  "capital_sach": "Rs500/2000: ATM buys locked out. Rs7,000: full T5 stream. King-day pe kamai ke liye pehle Rs7-15K capital chahiye",
+  "multiple_testing_note": "30+ variants pre-registered the; jo winners nikle wo era-split pass kiye. N17 exit mis-implemented (sign ulta) \u2014 discard, T3 main exits sahi"
+ }
+}

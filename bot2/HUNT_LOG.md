@@ -201,3 +201,9 @@
 - Capital SACH: Rs500/2000 se ATM buy possible nahi (0-5 trades fit); Rs7,000 = poora T5 stream.
 - Bugs fixed en route: symbol month = ALPHA (01JUL21) regex; pandas extract(expand=True); NIFTY lot 25/75 correction.
 - Files: exp441f_trades.jsonl, exp441f_progress.jsonl, exp441f_results.json. Stage B next: dhan 2021-26 (NIFTY+SENSEX) same engine; Stage C: zenodo 2017-20.
+
+## exp441f FINAL: Stage B + C complete — 10y combined verdict ✅
+- Stage B (dhan 2021-26, NIFTY+SENSEX, 261 king days): sab positive dikha par kaggle se CONFLICT (rolling-marks vs traded) → corroborating-only.
+- Stage C (zenodo 2017-20, 102 king days, sparse-data limitation): T1 FAIL (-Rs1,109), T3 FAIL.
+- FINAL: sirf T5 breakout-trigger ATM (N20) robust (kaggle 3/3 eras + dhan 2/3 + SENSEX). T1 gapdown-PE = regime-conditional (sirf bear/high-IV). T2/T3/T4/T6 fail. Capital: Rs7,000 minimum (Rs500/2000 locked out).
+- Files: exp441fB_*.jsonl, exp441fC_*.jsonl, exp441f_final_verdict.json.
