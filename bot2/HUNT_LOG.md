@@ -69,3 +69,10 @@
 - 2 arms: (1) GAP-DOWN GADDAR — bear-put spread gap-down din (12y direction-verified), (2) DIP KA DANA — dip-day OTM CE + expiry-day deep-OTM (₹500-possible, exploratory n=12).
 - Hukumnaama FIXED: buy-only, no-overnight, max-loss-20%, no-revenge, SACH-ledger, full-costs model.
 - STATUS SACH: MASTER-CANDIDATE (poora proof pending — NIFTY-weekly 1-min data hunt → 52 expiry din verify → paper 1-2 mahine → tabhi asli paisa). Bot 1 jaisa "undefeated" banne ki race lambi hai — ye document abhi CANDIDATE keh raha hai, aur yehi SACH hai.
+
+## exp435: KING DAY DEEP RESEARCH — sab instruments (2026-12-19)
+- User order: sirf 2 index nahi — STOCKS, commodity (MCX), currency sab expiry check karo.
+- 6 web-searches. Findings: NSE ~218 stock options MONTHLY, last TUESDAY (NIFTY weekly ke same din) → TUESDAY = MEGA KING (220+ instruments expire, max liquidity). BSE SENSEX50+BANKEX monthly last THURSDAY (same as SENSEX weekly).
+- USDINR: monthly, 2 working days before month-end @12:30pm — FLOATING day, bada lot (USD 1000) → OUT of ₹500-7k scope.
+- MCX (gold/silver/crude/natgas): monthly per-commodity scattered days (crude ~16th, natgas ~23rd) — koi fixed weekday nahi, MCX weekly options 2026 me confirm nahi, lots bade → OUT. Side-note: mid-month expiry days = future research seed.
+- SACH VERDICT: naye fixed king days ka koi legal raasta NAHI bacha (SEBI single-weekly rule) — fantasy nahi, reality: Tuesday MEGA + Thursday KING #2. Calendar+MASTER updated, files: bot2/harness/data/exp435_expiry_calendar.json, bot2/BOT2_MASTER.md.

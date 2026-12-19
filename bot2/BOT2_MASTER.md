@@ -52,3 +52,20 @@
 - Monday/Wednesday/Friday/Saturday: KOI EXPIRY NAHI — trade nahi, chutti.
 - BANKNIFTY/FINNIFTY/MIDCPNIFTY: ab MONTHLY-only (last Tuesday) — weekly khatam (SEBI).
 - ~100 king days/saal = 52-day proof target asani se cover hoga.
+
+## KING DAY CALENDAR — DEEP RESEARCH (exp435, 2026-12-19 web-verified)
+
+Sirf index nahi — SAB expiry instruments check kiye:
+
+| Instrument | Exchange | Frequency | Expiry Day | Bot 2 verdict |
+|---|---|---|---|---|
+| NIFTY 50 | NSE | WEEKLY | har TUESDAY | KING #1 ✅ |
+| ~218 F&O stocks + BANKNIFTY/FINNIFTY/MIDCPNIFTY/NXT50 | NSE | Monthly | last TUESDAY (same din) | Tuesday = MEGA KING (220+ instruments) |
+| SENSEX | BSE | WEEKLY | har THURSDAY | KING #2 ✅ (₹500 fit) |
+| SENSEX50 + BANKEX | BSE | Monthly | last THURSDAY (same din) | Thursday liquidity boost |
+| USDINR (+ currency pairs) | NSE | Monthly | 2 working days before month-end (FLOATING) | OUT — fixed day nahi, lot bada |
+| GOLD/SILVER/CRUDE/NATGAS options | MCX | Monthly | per-commodity scattered (~16th/23rd/month-end) | OUT — lots bade (₹500-7k budget se bahar) |
+
+**FINAL HUKUM:** Bot 2 sirf TUESDAY + THURSDAY trade karega. Baaki din = data/plan/review. Naye fixed king days ka koi legal raasta nahi bacha (SEBI single-weekly rule) — ye FINAL hai, fantasy nahi.
+
+Sources: quantsapp.com/expiry-calendar, quantpower.tech/fo-expiry-calendar, nseindia.com (currency contract specs), algotest.in/blog/mcx-expiry-dates, groww.in/blog/f-and-o-monthly-expiry.
