@@ -22,6 +22,7 @@
 1. **Sirf BUY-side.** Short/SELL-leg margin (₹1.2L+) wale structures Bot 2 me KABHI nahi.
 2. **Overnight NAHI** — sab trades 15:25-15:29 pe band. (Bot 1 ka IC-intraday lesson)
 3. **Sirf expiry din** Arm-2 ke expiry-variant ke liye; Arm-1 gap-down par har din eligible.
+   **3A. TRADE DIN FIXED (exp435b FINAL, SEBI-proof): sirf TUESDAY (MEGA KING — NIFTY weekly + 218 stocks monthly) aur THURSDAY (KING #2 — SENSEX weekly, ₹500 fit).** Mon/Wed/Fri = koi trade NAHI (Arm-1 gap-down bhi in dino pe skip — 2023-era "har din" eligibility 2026 me legal nahi bacha, SEBI single-weekly rule). Teesra koi din LEGALLY possible nahi (SEBI circular May-2025: monthly sirf Tue/Thu). Ye rule todne ki permission KABHI nahi.
 4. **Position-size:** ek trade ka max loss = account ka 20% se zyada nahi. ₹500-account me ek hi lot.
 5. **No doubling after loss, no revenge trade.** Miss hua trade = miss hua, chase nahi.
 6. **SACH ledger:** har trade log hoga (date, entry, exit, PnL, reason). Fake number kabhi nahi.

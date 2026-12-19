@@ -86,3 +86,7 @@
   4. METI: meaningful derivatives calendar nahi → OUT.
   5. GIFT Nifty (NSE IX): institutional-only, retail budget se bahar → OUT.
 - SACH VERDICT: 6 exchanges checked, ZERO naye fixed king days. Hukum UNCHANGED: TUESDAY (MEGA) + THURSDAY (#2). Research CLOSED — dobara expiry-day search = time-waste. Sources 10-12 notes me.
+
+## exp435c: TUESDAY + THURSDAY FIXED ✅ (user order "sabse pehle fix karo")
+- BOT2_MASTER.md Hukumnaama me RULE 3A add: trade din FIXED = sirf Tuesday (MEGA KING) + Thursday (KING #2). Mon/Wed/Fri pe koi trade nahi — Arm-1 gap-down bhi sirf Tue/Thu pe chalega (2026 reality). Todne ki permission kabhi nahi.
+- STATE.json hukumnama updated. Ab Bot 2 ka hukumnaama 7 rules + 3A — poora FIXED.
