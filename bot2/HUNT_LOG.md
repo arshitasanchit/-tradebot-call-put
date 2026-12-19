@@ -99,3 +99,12 @@
 - Har row: date, weekday, spot OHLC (1-min se), prev-trading-day gap %, range %, close-change %, ATM strike + CE/PE close premiums, 0.5%-OTM strike + premiums, OI-era flag.
 - SACH notes: (1) 2024-07 se EOD format ISO+zero-OI — ATM us era me nearest-strike-to-open proxy hai (premium snapshot EOD-close hai, 09:20 entry premium nahi). (2) Bugs pakde aur fix kiye: pandas-3.1.2 dayfirst ISO-corruption, dd-mm-yyyy dates, expiry-format switch, gap = prev-TRADING-day close (pehle prev-expiry-day se nikal raha tha — galat). (3) Sandbox reset ne pehli baar output uda — is baar commit turant.
 - STATUS: backtest-ready dataset TAYAR. Agla: 10y backtest of KING DAY arms on Tue/Thu-only.
+
+## exp437: 10-YEAR KING DAY GENUINE BACKTEST ✅ (2026-12-19) — SACH: mixed, kuch edge nahi mila
+- Script: exp437_kingday_10y_backtest.py; results: exp437_kingday_10y_results.json. 454 NIFTY + 478 BANKNIFTY expiry din. Day-level DIRECTION test (premium-P&L nahi — wo 1-min data mangta hai).
+- **ARM-1 GAP-DOWN GADDAR — 10y me EDGE NAHI MILA (SACH, kadwa):** NIFTY gap-down din (n=69): sirf 46.4% aage gire — BASELINE (54.4%) se KAM! Avg move +13 pts (halka bounce-bias). BANKNIFTY (n=91): 54.9% gira, avg -16 pts — coin-flip. Matlab: "gap-down pe PE lo" ki direction thesis 10y expiry-din pe FAIL.
+- **SACH WARNING:** 2023 1-min test (+₹98/din, n=77) is se takrata hai — wo intraday spread-pricing wala tha, ye crude open→close. Multiple-testing lesson: 2023 result era-specific/overfit ho sakta hai. Arm-1 evidence DOWNGRADED — paper-only status.
+- **ARM-2 DIP — marginal:** NIFTY dip-din (n=311): 55.3% dip se 0.3%+ recover, avg +0.52% (low→close). BANKNIFTY (n=367): 68.7% recover, avg +0.72% — behtar, par costs ka jawab nahi.
+- **DEEP-OTM 0.5%:** NIFTY: 68.3% din dono (CE+PE) ₹1 se saste close — lottery. Bada payout (₹5+): PE 9.7% din, CE 5.9% — crash-bias sach hai. BANKNIFTY: PE 18.2% din ₹5+ — fatter tails. EV = entry premium ke bina nahi nikal sakta (SACH).
+- **Era-check:** NIFTY Tue-era (2025-26, n=68): 61.8% din gire, avg -34 pts — expiry-din recent me bearish regime.
+- **VERDICT (SACH):** 10y genuine test me koi free-lunch nahi. MASTER CANDIDATE status UNCHANGED; expectations reset. Agla unlock: NIFTY-weekly 1-min premium hunt → hi exact P&L ka jawab.
