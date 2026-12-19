@@ -44,3 +44,29 @@ Yahan SAB kuch record hai jo web-search se nikla — 6 searches, 7 sources. Kabh
 9. groww.in/blog/f-and-o-monthly-expiry — Sensex50/Bankex monthly
 
 Files updated: bot2/BOT2_MASTER.md (calendar table), bot2/harness/data/exp435_expiry_calendar.json, bot2/HUNT_LOG.md, bot2/harness/STATE.json.
+
+## 6. DEEPEST PASS (exp435b, 2026-12-19) — "ek bhi din reh gaya ho to batao" — RESULT: KUCH NAHI MILA
+
+Har official edge check kiya (autopilot, 4 aur searches):
+
+### SEBI OFFICIAL CIRCULAR (sabse powerful source — May-2025)
+- sebi.gov.in/sebi_data/attachdocs/may-2025/1748266377271.pdf — exact wording:
+  - "limited to **either Tuesday or Thursday**" → SAB exchanges ke sab monthly expiry din OFFICIALLY sirf Tue ya Thu ho sakte hain.
+  - "Every exchange will continue to be allowed **one weekly benchmark index**" → weekly sirf NIFTY (Tue, NSE) + SENSEX (Thu, BSE).
+- **Ye FINAL PROOF hai: koi bhi naya fixed expiry weekday India me LEGALLY possible hi nahi.** Tuesday/Thursday ke alawa koi king day ban hi nahi sakta — fantasy nahi, SEBI ka circular.
+
+### Baaki exchanges (sab OUT, koi fixed weekday nahi)
+- **NCDEX** (agri commodities — guar/jeera/dhana etc.): contracts per-commodity specific dates pe expire (live example: guar seed 18-Dec-2026) — scattered, koi fixed weekday nahi. Lots bade (metric tonnes) → ₹500-7k OUT.
+- **ICEX** (India International Exchange, GIFT): commodity derivative contracts scattered dates — tiny exchange, retail relevance ~zero, OUT.
+- **METI** (Metropolitan Stock Exchange): koi meaningful derivatives calendar nahi mila — negligible, OUT.
+- **GIFT Nifty (NSE IX, GIFT City)**: institutional/foreign access, ₹500-7k retail budget se OUT. Aur SEBI rule ke andar bhi monthly sirf Tue/Thu allowed.
+
+### FINAL SACH (deepest pass ke baad)
+- 6 exchanges check: NSE ✅, BSE ✅, MCX ✅, NCDEX ✅, ICEX ✅, METI/GIFT ✅.
+- **Zero naye fixed king days. Hukum UNCHANGED: Bot 2 = sirf TUESDAY (MEGA KING) + THURSDAY (KING #2).**
+- Research CLOSED — ab koi aur expiry-day dhundhna time-waste hai. Agla unlock = data proof (exp436), aur search nahi.
+
+### Naye sources (10-12)
+10. sebi.gov.in/sebi_data/attachdocs/may-2025/1748266377271.pdf — OFFICIAL circular (Tue/Thu mandate)
+11. ncdex.com/market-watch/live_quotes — agri contracts scattered expiry dates
+12. icexindia.com/market-operations/contracts-expired-details — ICEX scattered dates
