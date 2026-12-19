@@ -246,3 +246,10 @@
 - **CROSS-SOURCE SACH:** kaggle (NIFTY+BN): W1-10 > BASE. dhan (NIFTY+SENSEX): W1-10 < BASE. **Do sources disagree = rule nahi ban sakta.** kaggle wala edge best-of-3 selection + chhote extra-day n (9/13) ka combination lagta hai.
 - **Verdict:** W1-10 = **FAILED CONFIRM** — System v2 me NAHI ghusega. Breakout entry hi primary rahega. (Aadha-dead: paper-trade observation list me rakh sakte, trade rule nahi.)
 - Files: exp445B.py, data/exp445B_trades.jsonl, data/exp445B_results.json, data/exp445B_progress.jsonl.
+
+## exp445C — ULTA-10 year-by-year breakdown (user poocha: "kaha kaha jeeta, ek bhi loss nahi?")
+- **Saal-level SACH:** ULTA-10 ne 10/10 instrument-saal POSITIVE band kiye (kaggle NIFTY 2020-24, kaggle BN 2020-24, dhan NIFTY 2021-26, dhan SENSEX 2023-26) — koi loss-year nahi.
+- **Trade-level SACH:** har saal 50-70% trades LOSS me (win% 29-52%); profit sirf isliye ki bade winners ne chhote losers cover kiye (asymmetry).
+- **Muqabla SACH:** dhan pe BASE breakout ne HAR SAAL ULTA se zyada kamaya (e.g. NIFTY 2024: ₹2,531 vs ₹1,439; 2025: ₹5,309 vs ₹4,406; SENSEX 2025: ₹4,753 vs ₹4,006).
+- **Verdict unchanged:** ULTA-10 = positive-but-second-best; FAILED CONFIRM khada. Breakout primary.
+- Numbers: data/exp445_results.json + data/exp445B_results.json se year-group; full trades dono jsonl me.
