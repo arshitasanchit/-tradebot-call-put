@@ -226,3 +226,13 @@
 - **Kyun fail:** dip = option gir raha hai (knife) — girta hua premium aur girta hai; entry late = 2x target ke liye time kam; dip ke din trend signal ke against hota hai.
 - **Verdict:** "Sabse saste price pe kharido" IDEA-ka sach = sasta entry me signal ki taakat nahi hoti. Breakout-entry (system v2) hi behtar. DEAD PLAY #6 registered.
 - Files: exp444.py, data/exp444_trades.jsonl (1,524), data/exp444_results.json, data/exp444_progress.jsonl.
+
+## exp445 — "against ko hathiyar banao" (W1-REVERSE + W2-VETO, pre-registered 6 tests)
+- **W1-REVERSE (user idea):** ATM CE premium 09:15-09:45 avg se 10/20/30% gire -> ulta side kharido (CE gire->PE, PE gire->CE). X4 exit, full costs. W2-VETO: breakout trade skip agar signal-time premium already dip pe.
+- **RESULT (484 king days, kaggle primary):**
+  - **W1-10 WINNER-candidate:** NIFTY +₹481/trade vs BASE +₹429 (+12%), BN +₹1,169 vs +₹973 (+20%). Dono instruments positive.
+  - Paired same-days: NIFTY +₹34/trade (49.6% better = coin-flip), BN +₹120/trade (57.4% better). Asli edge = EXTRA days (BASE jahan signal nahi diya, wahan dip ne diya): NIFTY 9 din mean +₹953, BN 13 din mean +₹2,482 — chhota n, par bada.
+  - W1-20/W1-30: kamzor (edge sirf 10% threshold pe). SACH: best-of-3 selection risk — 10% wala confirm chahiye doosre dataset (dhan/SENSEX) pe.
+  - W2-VETO: kuch nahi (vetoed days bhi profit me the BN pe; n=1-11, inconsistent) — DEAD.
+- **Verdict:** W1-10 = PROMISING (rule nahi abhi). Yeh breakout ka REPLACEMENT nahi — extra-signal player hai. Verification pending: stage-B (dhan rolling) pe wahi 10% threshold.
+- Files: exp445.py, data/exp445_trades.jsonl, data/exp445_results.json, data/exp445_progress.jsonl.
