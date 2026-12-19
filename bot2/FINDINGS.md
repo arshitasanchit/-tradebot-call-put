@@ -1,0 +1,74 @@
+# BOT 2 "KING DAY" — FINDINGS TILL DATE (exp424 → exp442)
+_Ye file har bade finding ka master record hai. Update: exp442 ke baad._
+
+## 1. Kya test hua (poora safar)
+
+| Round | Kya kiya | Result |
+|---|---|---|
+| exp437 | Day-level 10y king-day test | Buy-side sab negative (costs ke baad) |
+| exp438 | Premium-level 2022-26, fixed entries | Sab negative — fixed 09:20 entry = bura |
+| exp441a | Web knowledge round | 4 profit engines, SEBI 93% loss study, Zerodha decay split |
+| exp441b | Purane 1,672 YT transcripts mine | N1-N12 concepts + 8-test matrix pre-registered |
+| exp441c | 33 channels se 22,844/24,223 transcripts (94.3%) | Vault 23,343 files — chocolatemoo+UA jugaad |
+| exp441d | Poora vault indexed (91.6M words) | 3,032 rule-sentences |
+| exp441e | Har transcript padha (50,461 sentences) | N1-N36 concepts, 12 topic books |
+| exp441f | **10 SAAL BACKTEST** (3 stages: kaggle 2020-24 full-chain, dhan 2021-26, zenodo 2017-20) | 845 king days, 3 instruments |
+| exp442 | Deep-dive: exit variants, regime filters, cross-source, multiple sweep | X4 exit = game-changer, inventory exhausted |
+
+## 2. FINAL VERDICT (sirf 2 plays zinda)
+
+### 🥇 PLAY #1: BREAKOUT KING (T5-X4) — robust winner
+```
+1. Sirf king day (NIFTY=Tue, SENSEX=Thu in 2026)
+2. 9:15-9:45 box banao
+3. 9:45+ pehla 5-min CLOSE box se bahar → ATM buy (CE upar, PE neeche)
+4. Target = premium 2x (small account: 1.5x, win-rate 51-62%)
+5. Warna C2C (entry-price) pe exit — chhota nuksan (N18)
+6. Warna 15:25 pe square-off. 15:15 ke baad kuch naya nahi (N13)
+```
+- Numbers: **+₹463/trade avg (NIFTY, full costs ke baad)**, 41% win @2x | 62% @1.5x
+- Robustness: kaggle 6/6 era-cells + dhan 6/6 + zenodo direction — **12/12 era-cells positive, 3 instruments**
+- BN pe bhi kaam karta hai X4 ke saath (-₹268 → **+₹1,021/trade**)
+
+### 🥈 PLAY #2: GAP-DOWN GADDAR v2 (T1-bear50) — secondary
+- Gap-down ≤-0.3% + NIFTY 50-DMA ke neeche + sirf NIFTY → ATM PE @09:20, exit 15:25
+- +₹686 (kaggle n=15) / +₹1,663 (dhan n=28) — chhota size, low priority
+- Purana unconditional gapdown-PE 2017-21 me FAIL tha — filter ke bina mat khelna
+
+### ❌ DEAD (kabhi mat khelna — proof-failed)
+- **DIP KA DANA** (dip-CE): kaggle FAIL + bull-filter pe bhi FAIL
+- **Straddle buy** (T3): 2/3 sources FAIL
+- **Deep-OTM lottery / afternoon lottery** (T4/T6): FAIL
+- **BANKNIFTY naked buys**: Stage-A me sab weak (X4 ke saath hi bacha)
+
+## 3. PAISON KA SACH (capital ladder)
+
+| Capital | SACH |
+|---|---|
+| ₹500-2,000 | ❌ Locked out — ATM premium × lot > capital; jo afford hoga wo losing play hai |
+| **₹7,000** | ✅ MINIMUM VIABLE — T5-X4 ka poora stream (208 trades fit) |
+| ₹15,000+ | T5-X4 + T1-bear50 dono, comfort |
+
+- Expectation: ~₹187-463/trade × ~40 king days/saal ≈ ₹7.5K-18K/saal (1 lot)
+- 40-60% trades FAIL hote hai — losing streaks aayenge; 20% max-loss + no-revenge rules ZAROORI
+
+## 4. Measurements (bonus gyan)
+- **Pinning SACH:** 69% expiry-closes max-OI strike ke 1-step andar (44% half-step) — pinning real hai par moderate
+- **OI-change vs gap:** r = -0.214 (weak)
+- **Theta-rate conflict:** sources disagree (morning vs 3:20 decay) — backtest ne X4-exit ko jeetaya, timing-theory nahi
+
+## 5. Key lessons (#17-#24 + naye)
+- #24 rolling-ATM → fixed-strike reconstruct zaroori (dhan data)
+- Kaggle symbol month ALPHA (01JUL21); NIFTY lot 25→75 (Dec-24), BN 25→15 (Jul-23)
+- Dhan rolling-marks vs kaggle traded-prices: kaggle primary, dhan sirf corroborating
+- Zenodo sparse-traded data: sirf fixed-time tests genuine
+- Multiple sweep (1.5/2/3x) sab positive = structure asli, single-number cherry-pick nahi
+
+## 6. Data assets (sab DATA_MAP.md me re-download commands)
+- Kaggle 6.7G (full-chain 2020-24), Zenodo 2.8G (2017-20), Dhan 1.3G (2021-26), EOD 2015-26, spot 1-min 2015-26
+- Vault: 23,343 transcripts + 12 topic books + 50,461 knowledge sentences
+
+## 7. Ab kya bacha (next)
+- exp443: BOT2_MASTER.md me ye 2 plays permanent + paper-trade plan
+- Angel One SmartAPI keys pending (user side) — live paper trading king days pe
+- Bot 1 (SPY) untouched — baseline 94t +2,132.40, Alpaca keys pending
