@@ -1,4 +1,4 @@
-import os, sys, json, time, datetime
+import os, sys, json, time, datetime, re
 REPO='/workspace/github__arshitasanchit__-tradebot-call-put'
 VAULT=os.path.join(REPO,'harness','data','yt_transcripts')
 WORK=os.path.join(REPO,'bot2','harness','yt_chuma')
@@ -45,7 +45,7 @@ def main(max_n,gap):
             json.dump(sorted(done),open(DONEF,'w'))
             print(f'FAIL {vid} {kind} {ch}: {title[:40]}',flush=True)
             if kind=='Block':
-                print('BLOCKED — cooldown 600s',flush=True); time.sleep(600)
+                print('BLOCKED — cooldown 1800s',flush=True); time.sleep(1800)
         time.sleep(gap)
     print(f'FETCH BATCH DONE ok={okc} fail={failc}',flush=True)
 if __name__=='__main__':
