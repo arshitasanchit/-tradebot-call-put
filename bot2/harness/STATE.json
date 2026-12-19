@@ -2,10 +2,10 @@
  "_comment": "BOT 2 STATE — India platform (₹1,000-7,000 start). Bot 1 ka bhai, same machine, alag tab.",
  "bot": 2,
  "created_from": "Bot 1 (root) full code copy 2026-12-19",
- "last_exp": "exp435",
- "next_exp": "exp436",
+ "last_exp": "exp436",
+ "next_exp": "exp437",
  "status": "BOT 2 MASTER FIXED: \"KING DAY\" strategy (2 arms: Gap-down Gaddar + Dip ka Dana) user-ratified — MASTER-CANDIDATE status, 52-expiry-day proof + paper pending. | exp435b: DEEPEST pass done — 6 exchanges (NSE/BSE/MCX/NCDEX/ICEX/METI-GIFT), SEBI official circular proof (monthly sirf Tue/Thu legal), ZERO naye king days — expiry-day research CLOSED.",
- "next_action": "(1) NIFTY-weekly 1-min premium data hunt (52 expiry din ka proof) — asli agla unlock, (2) user-side: Angel One dummy/paper account + SmartAPI key, (3) phir paper trading. NOTE: exp435 deep-research DONE — 218 NSE stocks monthly last-Tuesday (Tuesday=MEGA KING), BSE stocks last-Thursday, currency/MCX OUT of scope (floating/scattered days + bade lots).",
+ "next_action": "exp436 DONE: 10y expiry-day dataset built (NIFTY 454 + BANKNIFTY 478 din, 2015-2026, gap/range/dip + ATM/deep-OTM premiums). Next: (1) is dataset pe KING DAY arms ka 10y backtest (gap-down gaddar + dip-ka-dana, Tue/Thu filter), (2) Angel One SmartAPI key user se, (3) paper trading.",
  "india_sach": {
   "data": "Nifty+BankNifty 1min 2015-2026 (shared, 188MB)",
   "simple_signals": "DEAD (0.1-0.3bps vs 3-8bps costs)",

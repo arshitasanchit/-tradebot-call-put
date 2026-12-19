@@ -90,3 +90,12 @@
 ## exp435c: TUESDAY + THURSDAY FIXED ✅ (user order "sabse pehle fix karo")
 - BOT2_MASTER.md Hukumnaama me RULE 3A add: trade din FIXED = sirf Tuesday (MEGA KING) + Thursday (KING #2). Mon/Wed/Fri pe koi trade nahi — Arm-1 gap-down bhi sirf Tue/Thu pe chalega (2026 reality). Todne ki permission kabhi nahi.
 - STATE.json hukumnama updated. Ab Bot 2 ka hukumnaama 7 rules + 3A — poora FIXED.
+
+## exp436: 10-YEAR EXPIRY-DAY DATASET BUILT ✅ (2026-12-19)
+- User order: pichle 10 saal ka expiry data nikalo — backtest ke liye.
+- Script: bot2/harness/exp436_expiry_dataset.py (v2, resume-safe caches). Output: bot2/harness/data/exp436_expiry_days/ (NIFTY/BANKNIFTY CSV + master.json).
+- NIFTY: 454 expiry din (2015-01-29 → 2026-12-15) — Thu 369, Tue 61, Wed 17, Mon 7. Gap-down(≤-0.3%) = 69 din, dip(≤-0.3%) = 159 din.
+- BANKNIFTY: 478 expiry din — Thu 390, Wed 68, Tue 18, Mon 2. Gap-down = 91, dip = 181.
+- Har row: date, weekday, spot OHLC (1-min se), prev-trading-day gap %, range %, close-change %, ATM strike + CE/PE close premiums, 0.5%-OTM strike + premiums, OI-era flag.
+- SACH notes: (1) 2024-07 se EOD format ISO+zero-OI — ATM us era me nearest-strike-to-open proxy hai (premium snapshot EOD-close hai, 09:20 entry premium nahi). (2) Bugs pakde aur fix kiye: pandas-3.1.2 dayfirst ISO-corruption, dd-mm-yyyy dates, expiry-format switch, gap = prev-TRADING-day close (pehle prev-expiry-day se nikal raha tha — galat). (3) Sandbox reset ne pehli baar output uda — is baar commit turant.
+- STATUS: backtest-ready dataset TAYAR. Agla: 10y backtest of KING DAY arms on Tue/Thu-only.
