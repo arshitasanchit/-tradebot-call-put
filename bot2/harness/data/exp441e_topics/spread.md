@@ -1,0 +1,2502 @@
+# exp441e topic study: spread — top 2500 knowledge sentences
+
+- [16] (Quantsapp|CfX1tVXaNf0) So speculation what I mean is in derivatives, using derivatives you can try to make 00:03:22 Speaker 1 money even in the falling market, even in the rising market, even if the market is in rangebound, there are certain options strategies like short straddle, short strangle iron condor which will give you money even if the market is flat which we will try to discuss in some other video.
+- [13] (hiteshnanwanilive|PXRy9JWwXm0) Pick a far long strangle for the short straddle, meaning if you sell ATM call and put, buy OTM call and put, make it an iron fly.
+- [13] (tradehunter458|cCvbeqnKgxo) So, if I come here at 12:57 and click it, if I come to the 12:57 candle and plot the vertical line, I see that I need to take a long entry here.
+- [13] (tradehunter458|cCvbeqnKgxo) So, on the right side, the normal candles, if I enter at 11:06 , I am planning this vertically here.
+- [13] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, when you sell a straddle and then you hedge it with a strangle, which means that you are buying out of the money call, and you are buying out of the money put, that completes all the four legs of iron butterfly.
+- [12] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) So, what I will do, I will buy a far OTM weekly option for just 5 rupees 60 paisa just to protect my Reliance iron condor.
+- [12] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Now, we kept this calendar till 3:30 expiry, that is 9th of September, and market moved up by 348 points, which was obviously good for calendar because it was a slightly out of the money calendar.
+- [12] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) In this case, what we are seeing, we are able to create a 50 points butterfly, but the max loss is around 798 rupees, which is slightly on a higher side, but we said, "Okay, let us try this." And this trade screenshot is taken at 9:30 a.m.
+- [12] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) So, now I'm going to first day of February 2025, first and second Saturday, Sunday, third was the first day practically at 9:30, I will create one iron fly and let us see what are the results of this iron butterfly.
+- [11] (TRADINGCAFEINDIA|ON_Og_6q48Q) Whenever the market is about to go to an expansion zone, there you can do long iron condors or or long straddles and hedge them from far options.
+- [11] (ThetaGainers|4QFQ3PnohEg) Today we look at Strangle the Ion Condor with Hedge How can you make it after that?
+- [11] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) again July we will be selling August we will be buying so we said 35 to 40 days to expiry so what I have done I have gone to June 23rd if you can see my cursor June 23rd on June 23rd I will try to do July August calendar so I go to uh 31st July whatever is the expiry let's say 31st July and to get better liquidity what I do I will I will shift it the timing by 1 hour so it is now 10:16.
+- [11] (THEOPTIONSCHOOLofficial|x87TkGjAgTo) So, if you're a volatility trader, if you're doing calendars, if you're doing straddles, if you're doing doing strangles, then you will learn how to do risk analysis, how to do risk management, how how to do position management, and how to actually go through go through some what if scenarios.
+- [11] (Quantsapp|3Eb8I1c6dX0) You can create a strangle here, but if you want to hedge it or create a Condor or Butterfly strategy, you can do that too.
+- [11] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) So nothing, nothing will work; any strategy—Iron Condor, Butterfly, Short Strangle, anything you create—will not work on a day when the market goes down or up by 1500 points.
+- [11] (ganeshsharmalive|3R12IWKRFno) And when a large movement comes in the market, all option sellers, whether they are sitting with a straddle, strangle, iron condor, or naked, having sold calls or puts, every option seller will now become uncomfortable in this condition and will try to change their position from those strikes, which we call shifting in open interest.
+- [11] (wisetrader2020|CU0eWQ8QbHA) Okay, if we added a 20%put to hedge a calendar long?
+- [11] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So if market expires exactly at 24,700 the 24,700 September call will become zero but 24700 October call will retain its maximum value and hence it will be a maximum profit uh spot that is the sweetest spot in calendar spread but again I will say we do not trade to make maximum profits we always trade to make rational profits.
+- [11] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) Every time same conditions are followed, 50 points butterfly in uh Nifty, and then we have created it at 9:30 a.m.
+- [11] (Quantsapp|V89o2tek3RE) Let's say if you go ahead and sell 18,400 strike price call option, okay, let's say this strike price call option again, this is a bull call spread.
+- [11] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) kept the trade like that till 13th of November and when we saw that okay the put spread which had only three rupees we booked it and shifted it up by doing this adjustment number three we collected another 11 rupees till November expiry nothing else was required to be done and trade ended in a profit of 3.19%.
+- [11] (Quantsapp|F2twXEUBE0A) Iron Condor vs Short Strangle: Hedging and Adjustments | Quantsapp | Quantsapp
+- [11] (TradingwithGroww|ybRdZNf7zHE) So if you want to hedge a position that you have been given by the market in the near expiry you have to pay a spread to be able to do it in a far expiry.
+- [11] (wisetrader2020|GczirWdUj4o) So, if you have gone net long for 10 lakh rupees, then the first step in calendar long is monthly expiry.
+- [11] (BeingTraderOfficial|waD26XezF0M) When we hedge a strangle, it usually takes the form of an iron condor.
+- [11] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, you must be very clear in in Greeks if you want to understand the intricacies, finer things in these calendar spreads which which will make So, this can become a single strategy which I can always keep on using without fearing that okay because of any kind of upper circuit or lower circuit, I I am 100% sure there is nothing bad happening to my call.
+- [11] (Quantsapp|vlFgObmP1n4) Because the expiry is far away, so theta will be low, and if theta is low, we can carry forward debit spreads.
+- [11] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If while creating the calendar spread, you know what are my delta, theta, Vega values, and what should be the desirable values, only then you will be able to create some adjustments, only then you will be able to book some profits, only then you will be able to decide which strike prices I should book.
+- [11] (THEOPTIONSCHOOLofficial|i1LDdNuDyzE) Short saddle, short strangle, iron condor back testing results for November for December are already published in this group and uh you can you can access this through the playlist.
+- [11] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) So I'm again on Monday 1st December morning 9:30 we will be doing a obviously monthly trade only and this time what I'm trying to make is I'm trying to make a calendar spread and case market doesn't give me a very decent range then maybe I will convert it into a double calendar spread also.
+- [10] (TradingwithGroww|k8BD2xBEvz4) I mean for example let's say calendar is a very complicated strategy right we can see that the closer closer expiry and then you buy the uh you know longer dated expiry.
+- [10] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) In first video we talked about iron condor option strategy, then in second video we talked about short straddle and then very very popular strategy known as short strangle option strategy.
+- [10] (TRADINGCAFEINDIA|ON_Og_6q48Q) If the range of the market increases, then you can sell options far out of money and add hedge and take benefits from strategies like iron condor.
+- [10] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) I tested lot of trades and then I found that okay this is one setup which can be shared but again a disclaimer this is just for educational purposes and if you really want to trade candle spreads it's always better to take guidance from some experts.
+- [10] (BeingTraderOfficial|zs8pNAlx8PE) So, if you lack patience and want to sell options positionally, you can simply start with spreads, or on-the-counter, etc.
+- [10] (ThetaGainers|4QFQ3PnohEg) If the market is crossing above and If you have reached this strike then you should Both have to be closed, one call here Will have to sell puts of this strike and hedge Have to say goodbye to your iron fly.
+- [10] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) And if you have not seen uh our previous video of short straddle and iron condor, I am leaving the links for that here and you can go through those videos.
+- [10] (Quantsapp|5JHTCHh5nrk) Ours was at minus 0.07, okay, that if it goes below that, we will then create buying trades from there and buy the spread.
+- [10] (Quantsapp|SDk738Ft6Xs) Then we've created a combination of buying and selling of put, called as a bear put spread, where we buy an ATM put and we sell an OTM put, which we do it especially when we are expecting a slow move.
+- [10] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I was thinking, "Okay, it's a very good very hedge strategy, and I will never make loss." But then then I realized, "Okay, what kind of a blind area the ratio spread throws at me." Right?
+- [10] (ThetaGainers|km5E6q5X_Cw) If you know the concept, whether it is the calendar spread concept, the iron condor concept , or the straddle-strangle concept, I have always tried that if I explain the concept properly to you, you will handle your things easily.
+- [10] (ThetaGainers|DRvM4GEz4rw) 80 Lots Calendar Spread | Adjustment - 1 | August Month Expiry  | Theta Gainers | ThetaGainers
+- [10] (THEOPTIONSCHOOLofficial|azWn10DgIU0) Basically, if many of you have attended over that calendar spreads, so weekly calendars, weekly short strangles, ratio spreads, calendar ratios, baby butterflies.
+- [10] (THEOPTIONSCHOOLofficial|azWn10DgIU0) And then in short term if you can take care of something like weekly calendar or maybe a short strangle short term short strangle.
+- [10] (ThetaGainers|bkvfWjKkgZY) Budget Day Strategy for 2023 | Calendar spreads | Theta Gainers | ThetaGainers
+- [10] (THEOPTIONSCHOOLofficial|-Yt7eH822p0) And we have conducted an iron butterfly workshop also, in which we have shown you in monthly trades how to enter the trade, what are the strike price to choose, how and when to adjust the trade.
+- [10] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) This is the best case scenario that, "Okay, we have created a calendar spread of both the strike prices 9,000 and market has expired at let us say 8990 or 9,000 or 9,010 type range." This is the best case scenario, right?
+- [9] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, what we have done on 1st September at 9:30 [music] a.m., we have created a weekly weekly calendar wherein we have sold a 9 September call and we have purchased 16 September call.
+- [9] (ThetaGainers|9IodHBgG8Z8) You brought your hedges inside and turned it back from a normal straddle into an iron fly.
+- [9] (ThetaGainers|4QFQ3PnohEg) 2 sigma outside means almost 1000 point gap up gap down if opened You are going to lose only Rs 34000 so one Between the struggle and the iron condor you Nothing special, just did it Have you consoled your mind or not, my friend?
+- [9] (wisetrader2020|9Lfkl7Rqv8E) In which I share how to trade with discipline, capital allocation, risk management, hedging, option strategies, calendar strategies, everything.
+- [9] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) So if I am selling this, first thing I must know that if I am doing this iron butterfly strategy, 500 rupees or 520 rupees is not a great straddle premium.
+- [9] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) Uh Kiran uh you can keep those spreads till expiry also because there is hardly any loss right if you have done it well there is hardly any any serious loss in that hardly 5 10 rupees of risk.
+- [9] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) When we are not putting a stop loss, we are not putting a stop loss and target is that okay, any time if I'm making 50% of profit of whatever is the credit received in iron condor, all of us know that okay, iron condor is a credit strategy.
+- [9] (ThetaGainers|4QFQ3PnohEg) If you liked the video then like the video Like to tell in great detail I have tried it how you You can handle it, I repeat 25 Deltas to be sold on first Monday Rs 500 of last expiry of any month Point is to be bought far away if green area There is no market for Iron Condor.
+- [9] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) I'll close it 2 days before expiry and we all know what is iron butterfly.
+- [9] (ThetaGainers|9vslKli6ht0) A straddle with hedges is basically an Iron Fly.
+- [9] (Quantsapp|9wLKLTuM58c) Learn Option Trading Strategies: Iron Butterfly a Strangle with Hedge.
+- [9] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) If you are creating a put spread which is having a ratio of let us say which is having a strike price of let us say 9000 and 8800.
+- [9] (ThetaGainers|pDT8R6AxYTs) Calendar Spreads | Weekly Option Selling Strategy | Theta Gainers | ThetaGainers
+- [9] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) Now, here I have seen that uh around 9th January morning 9:30, the market has gone into the red zone of the iron butterfly.
+- [9] (wisetrader2020|CU0eWQ8QbHA) It's taking support on the lower band, so the middle band is highly likely before December 25th, and that is 51,300 ; so whatever calendar strategy I mentioned, if it reaches 51,000 by December 25th, then the 2,500 option will become 6,000.
+- [9] (Quantsapp|TaXHyv5ng8o) And once we have done it, we can go ahead and ask Quantsapp bot out there in Telegram various option related data like option chain, option pain, be the strategies part like straddles, strangles, or a bull call spread.
+- [9] (THEOPTIONSCHOOLofficial|fnfUAy3laW0) You're saying almost all of our trades are taken on the first day of the calendar month at morning 9:30.
+- [9] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) Let us now again go back to November beginning which was 3rd of November at 9:30 and today what I'm going to use as a third strategy is calendar spread or rather I should say double calendar spread.
+- [9] (ThetaGainers|iorriHcOpdU) 🤯 Ratio Spread se Expiry Day Income | Live Demo (Nifty/Sensex) | Theta Gainers | ThetaGainers
+- [9] (Quantsapp|lZCT-Fkwdl8) Credit Spread aur Hedged Strangle Strategy (Hindi) | Quantsapp | Quantsapp
+- [9] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, uh decay also is good for weekly butterfly and uh okay, when both the things both the bad things happen for the trade, still it has given a loss of which 1895.
+- [9] (ThetaGainers|-RTF7sMloEM) I am not telling you about calendars because : first of all, if you trade calendars in Nifty, then on the 30th, your lot size is basically 25, and the expiry on the 6th of Feb, I will even show you.
+- [9] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Can we hedge monthly ratio spread with buying weekly OTM to protect additional call?
+- [9] (THEOPTIONSCHOOLofficial|1UXCig_5FbM) Let us say at morning 9:30 on the very first day, we are creating a iron butterfly.
+- [9] (Quantsapp|YEC3PrHVxso) Will sell strike option from November 17,Will not give you unlimited loss anywhere it will not give you limited loss aneware profit whatever strike price you sent or whatever strike price this strategy will make you make the most money at basically your calendar created price.
+- [9] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) A one-day workshop on 13th March, Iron Condor, Iron Butterfly, Short Strangle, Covered Call, all four very practical doable strategies.
+- [9] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Can we add a short strangle 1000 point wide for covering iron condor?
+- [9] (ThetaGainers|6BPIM_FyYkc) Banknifty Expiry Strategy | Calendar Trading | Trading | Theta Gainers | ThetaGainers
+- [9] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) 300 So iron butterfly is when we are selling a straddle.
+- [9] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) This is the basic which you can get anywhere, but okay, iron butterfly is basically selling a straddle and buying two hedges, The both the hedges are at a equal distance, so the overall payoff diagram looks very balanced.
+- [9] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Only good thing is if implied volatility is more, rather than 15, 14, if it is let us say 20, 25, then I would be able to create this butterfly with a much wider range.
+- [9] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If implied volatility would have been more, then we would have been able to create maybe 300 or 400 points butterfly with a risk of 1,000 rupees.
+- [9] (wisetrader2020|711gkQyvxWI) I made a live stream and video saying you have 10 lakhs in a calendar option strategy, buy a call option a month away and keep doing daily option writing, call writing, call writing.
+- [9] (wisetrader2020|711gkQyvxWI) If I talk about calendar options, at least five times multiple, 10 to 50 in call writing.
+- [9] (wisetrader2020|KM3zWsZWBeE) I'm having a spread in every expiry until 17.
+- [9] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) So, what are our only covered call and short strangle on 18th April, Nifty Bank Nifty butterflies on 25th April, calendar spreads, DCS, and multiple CS on 8th of May.
+- [9] (wisetrader2020|ukTzfVb_xO4) Can we hedge calendar long with 20%put, please advise?
+- [8] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) When you set up a broken wing butterfly as a hedge to a sold call, you are still receiving some money.
+- [8] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) If we buy one call and sell three calls of higher strike then it becomes 1 is to three ratio spread.
+- [8] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) Overall, after subtracting the loss of 22K in put ratio spread still the net profit is around 1.43 lakhs.
+- [8] (THEOPTIONSCHOOLofficial|wdSydD8R170) So, there will always be a little bit of estimation based on how the IVs are changing and what will be the most probable price of the purchased put, which is of next month and the decay in that will not be that linear because again there is a gap of a calendar.
+- [8] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) Safe option strategies like iron condor are great assets, but what happens when market gives huge gap ups or gap downs?
+- [8] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) If market stays normal, the core iron condor strategy will generate healthy profit, easily absorbing the tiny cost.
+- [8] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If market further goes down, uh I will then complete my butterfly by 15,800 buy, uh sell one more lot, and 15,600 buy.
+- [8] (ThetaGainers|9IodHBgG8Z8) And if you want to follow any type of Iron Fly, Calendar Spread, or anything in the live market, you can go to Telegram and search for Theta Gainers in the Telegram app on your phone.
+- [8] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) It all depends that, okay, if you're creating a deep in the money if your OTM call calendar has become in the money call calendar, so what happens is they are not uh giving you the benefit of purchased option, but they are definitely subtracting the loss on the sold option.
+- [8] (ThetaGainers|9IodHBgG8Z8) Meaning if by mistake momentum comes and volatility increases even slightly, then the chances of your Iron Fly failing increase significantly.
+- [8] (Quantsapp|N-X_1ZFkI2w) If you look at the Bull Call Spread, the second one, that is having a reward-to-risk of 4.18, the third is a Bull Put Spread, and so on and so forth ; we have received five strategies here .
+- [8] (Quantsapp|N-X_1ZFkI2w) Along with this, since we are buying a Bull Call Spread, you can also see which strike prices you need to buy or sell here.
+- [8] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) The long straddle of December, we have converted them into calendar spreads only.
+- [8] (THEOPTIONSCHOOLofficial|vGKi3TIBkcg) If the total premium of this iron condor goes to let us say 70, I will start getting two rupees premium and I can place that order that okay, I can exit this total iron condor at seven rupees.
+- [8] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) In addition to this, we have uh recorded workshops of mastering iron condors and short strangle plus covered call.
+- [8] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) And for mastering iron condor there are eight videos for short strangle plus cover call it's a actual recording of a webinar which we have done last time.
+- [8] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, it's it's like a short strangle or it's like a iron butterfly.
+- [8] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) So, one such strategy which is inherently hedged and never fails is iron butterfly.
+- [8] (ThetaGainers|9IodHBgG8Z8) Step number one after making an Iron Fly: start with a straddle, just like a straddle with defined risk.
+- [8] (THEOPTIONSCHOOLofficial|mAf_G2euIVI) So, it's always better to keep your toolkit equipped with best of the tools available in the market if you are really serious about the We are conducting a calendar spread workshop on 24th of May in which we are going to show you certain adjustments and certain frameworks for calendar spreads which can create a very positive impact in your calendar spread trading journey.
+- [8] (ThetaGainers|4QFQ3PnohEg) If it was not daily then that thing Trust us just buy and Ion Condor It is not convenient for us to make it Iron Condor has to be understood as here Look here as far as I can see the meaning You will get 1000 if you sucked in this if you If there is no success then you have a loss.
+- [8] (ThetaGainers|9IodHBgG8Z8) If you liked this video, you can share it, subscribe to Theta on YouTube, and spread the video.
+- [8] (ThetaGainers|4QFQ3PnohEg) And That Iron Condor Belongs To almost 1.71 means if you are earning one then You are losing 1.7 and its probability of Profit POP is at 54 for now break even Almost Up Side at 4 and Down Side at 2 Right now, this is about future values.
+- [8] (wisetrader2020|scTxkHagUao) If we have to go to 12, 1300 in Ethereum, then a calendar long or three-step option strategy would be right there, that is, long-term low RSI.
+- [8] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) So, both the things are there, market going down, VIX going up, and then there can be a event, there may not be event, but if both these things are there, we said, "Okay, let us try in past whenever this has happened, will that call butterfly work or not?" Although if I see technically, both the conditions are very good scenario for a call butterfly.
+- [8] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) Now, here if I see this put spread, I am paying 119.5 to buy the put of 26,000, and I am selling 25,800 put in approximately 76 rupees.
+- [8] (wisetrader2020|9Lfkl7Rqv8E) In fact, you would want the market to stay in a range for a few days after such a fall, and then rally, because if it has fallen and you have a fund of 1 lakh, and if the market stays in a range for 10 days before the rally, you used the options calendar strategy for 10 days, so instead of going net long with 1 lakh here, you might go net long with 10 lakhs after 10 days.
+- [8] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) So that will give you an opportunity to scare off your put spread and and and make money and if you do not do anything and market uh later on let us say there is some some swing in the results and market swings in opposite direction so then you have lost that opportunity of booking the profit.
+- [8] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I'm saying if it is really far OTM, let us say you're creating a spread which is Now, I my third point will tell you which ratio spread you should create.
+- [8] (THEOPTIONSCHOOLofficial|9YwMYOOYacY) When I'm deploying something like one lakh rupees, I need to get a profit of somewhere close to two to three thousand rupees so that I'm making two to three percent profit on the deployed capital and iron butterfly always has a very good risk reward one is to 2.4.
+- [8] (ThetaGainers|4QFQ3PnohEg) Here is the reaction of Delta in this grows a lot and the iron condor or Then struggle stradder any vega negative What is the strategy against if You don't have theta in all this If not then why are you working?
+- [8] (THEOPTIONSCHOOLofficial|QD9cbqiVMV4) They work almost evergreen, iron condor, short strangle, and covered call, butterfly, iron butterfly in Nifty and Bank Nifty.
+- [8] (wisetrader2020|t7HG4SdM0Fo) I will show you the event calendar, showing you how many moves occurred when inflation data was released previously, last month, then in August, and in July, right?
+- [8] (Quantsapp|9r30rDtFJDI) So, we were looking at momentum vertically, so first its momentum fell, and then when the momentum has dropped and demand has decreased, its price will also fall.
+- [8] (THEOPTIONSCHOOLofficial|Rh8SasrZAeQ) Now if I buy 23,900 call the whole equation will get disturbed which will become a normal iron condor.
+- [8] (ThetaGainers|RmZlmcGIwxk) If we, yes, next, I mean, I didn't think something like this would be in the proposal, but the new thing that's come up is calendar spreads on expiration day.
+- [8] (Quantsapp|AgSzeOnW38Q) So at the time you need to use these strategies that is calendar call calendar put diagonal call diagonal put short gut short straddler right likewise right.
+- [8] (TradingwithGroww|Rzae3gyhpwc) So they come in every day and they sell stranders or they do iron condors or they sell straddles or whatever.
+- [8] (TradingwithGroww|Rzae3gyhpwc) You know, they're like, "Oh, you've got to do a broken wing butterfly and you have to do it 25 minutes after the market opens." And there's no magic structure and there's no magic time at which to enter.
+- [8] (Quantsapp|5JHTCHh5nrk) We saw the higher range of the average Z-score was 0.7, so if the spread is trading above 0.7, we will short the entire correlation.
+- [8] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) If market goes up or down by 10% in index as soon as I created a ratio spread because markets are always always against me, right?
+- [8] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) And if I'm able to avoid any kind of a loss in my second call which is a naked call, then obviously, the whole trade, second call no loss, 1:1 bull call spread, a decent profit, the whole trade will be into profit.
+- [8] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, it is also combination of short strangle and long strangle, but the way we treat it mostly is through bear call spread and bull put spread.
+- [8] (Quantsapp|SDk738Ft6Xs) So something like a ratio strategy which is a ratio put spread out here when we expect a bearish move in the underlying but we are expecting the theta to decay very fast.
+- [8] (Quantsapp|SDk738Ft6Xs) So when we expect the theta to decay very fast, we can go ahead and try to create a ratio spread.
+- [8] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) I'm leaving you with a Iron Butterfly workshop where I have shown two months of backtesting with very interesting results and from where we have arrived at a conclusion that okay, it always makes sense to book profits.
+- [8] (THEOPTIONSCHOOLofficial|BdS4uxYfJQw) But, a bear call spread requires only about 35,000 in margin compared to 1.35 lakhs required for a naked call sell.
+- [8] (wisetrader2020|CU0eWQ8QbHA) I think I explained the calendar long strategy back then, yes, last year when Ethereum hit 1400.
+- [8] (wisetrader2020|CU0eWQ8QbHA) So step one is calendar long, meaning I bought the monthly expiry directly.
+- [8] (BeingTraderOfficial|s3RkzPyQV2Q) This short straddle will turn into a butterfly.
+- [8] (THEOPTIONSCHOOLofficial|ysb0CKPdrWg) So, if you see one-to-one comparison, much lower theta in bear put spread, that is a daily loss.
+- [8] (SEBIRegisteredNanditaRai|fo-Oq6pJeXM) When you take on positions like straddles, strangles, and vertical spreads, you still have to manage risk.
+- [8] (Quantsapp|UNPFEzowCgw) Short Strangle VS Iron Condor - Which Is Better?
+- [8] (wisetrader2020|oAU5kPM5UOI) So we will analyze on the chart how the market behaves after FOMC , and we will look at an important chart, the event calendar.
+- [8] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Now all other strategies like iron condor, like butterfly, like short strangle, like shop straddle, all these are negative Vega strategies means in case employ volatility increases, they will be giving decent Vega loss.
+- [8] (ThetaGainers|gI5PaDCWJ-c) If you do this hedging, a perfect Iron Condor will be created for you.
+- [8] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) When it is calendar, so whatever is the sold strike price, the same will be the purchase strike price also.
+- [8] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) Next month you can sell 11,100 call, create it a bear call spread and you can recover almost all the money even if the market is going down.
+- [8] (BeingTraderOfficial|waD26XezF0M) If you create an iron condor-like strategy in intraday, such as a strangle.
+- [8] (ThetaGainers|Vq-zpuRUJXY) We can see what else we plan to do at this time Can make trading [music] [Appreciation] [music] Hello everyone so welcome back Theta Gus again and In the last chapter we saw that the most Basic option selling strategy can be This is because we have debit spreads and buying We talked about the third and fourth chapters When I read it, we saw the last chapter.
+- [8] (Quantsapp|W-5QYvjPn_g) Okay, so if you are getting bullish momentum, like I got in Eicher Motors, I will deploy my strategy here with bull call spreads.
+- [8] (Quantsapp|W-5QYvjPn_g) Yes, if vols are high and I am trading close to expiry, then at that point in time we will choose a credit spread here , meaning I can deploy a bull put spread strategy there.
+- [8] (Quantsapp|W-5QYvjPn_g) Then if a bull call spread strategy is to be deployed, how can the selling leg be chosen with the help of open interest ?
+- [8] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) You see, if you're buying a protection of near month, it's okay, but then your plan should be that by the end of this expiry, I should be closing that ratio spread.
+- [8] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) Now, when you are doing a calendar spread what you're doing you're selling an option and you're buying an option of farther expiry.
+- [8] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) So, since he was having 7.25 lakh rupees he created some other positions and he said, "Okay, let me use only 1 lakh rupees in calendar spread to let me use three calendar spreads." And he was very sure that okay, since I have another good amount of money available I can always do some kind of an adjustment, right?
+- [8] (ThetaGainers|Y6UFb7ZkXEA) Will make spread because put buy has to be done Watch us if you like this video for the first time If you are watching then please go through this I have written a Create playlist in playlist Look I have learned till Lesson Four Lesson 1 2 3 4 Lesson One is the tooth and four is the four.
+- [8] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) So, if we see one-to-one comparison, much lower theta in bear put spread, that is a daily loss.
+- [8] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) Since it is low cost and it is a spread, it gives time if market starts remaining flat because theta is low or even in the reversal, trade can be removed at a small loss and original trade obviously will also give profits.
+- [8] (THEOPTIONSCHOOLofficial|Ex61ZQaFeMA) Fourth is okay you can change the strategy strangle to straddle and then later on you can convert it into a bear call spread also.
+- [8] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Ankur says, "Buy at the money call and put and sell put of next month with same strike price." Yes, call and put you can create a call and put calendar spread, but otherwise you can have double triple calendar spreads also only on call side, only on put side also.
+- [8] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) So performance of short straddle and iron condor is already published.
+- [8] (learntradingwithkb|YVZfI91s62k) Identification By Try To Spread Your Wings Or Bank Apart from Nifty There Are Lots Of Other Thing Nifty Is Fin Nifty Are Stocks Are Commodities Are Currencies Are Try To Spread Your Wings Try To Learn The Price Action Of Different Different Things So If You If you are not getting any trade in Nifty then you can get some good stock then you can trade in that.
+- [8] (Quantsapp|j6BsJbiCtPY) But the only thing is there would be an unlimited loss scenario but also we can convert it into an iron condor wherein we can try to short the calls and put and buy far OTM call and put.
+- [8] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Secondly, in spite of pretty bad things happening in the market, the butterfly is not a very very damaging trade if we have done on a uh on a farther expiry.
+- [8] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If you're creating call calendar spread and put calendar spread, obviously Now, suppose I don't want to trade at all in on put side uh seeing the kind of markets we have, the kind of volatility we have, the kind of fear we have.
+- [8] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) And fourth thing, never ever keep your issues spreads till expiry.
+- [8] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) So, once your OTM calendar becomes in the money, then margin requirement increases.
+- [8] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) For a weekly expiry trade, can we add October end call to convert it into a calendar and then manage it as a calendar spread?
+- [8] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) If you see the case we have taken for understanding iron condor in our example, without any adjustment the trade was giving around 2.15% profit on 18th of the month.
+- [8] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) Why iron condor is a better strategy than short strangle?
+- [8] (TradingwithGroww|Gl4G8EDEstg) Never Miss Big Commodity Moves With This Expiry Calendar on Groww | TradingwithGroww
+- [8] (THEOPTIONSCHOOLofficial|wdSydD8R170) So, risk-reward ratio is always better than 1:1 if I'm doing a proper calendar spread.
+- [8] (abhayvarn|_aRshnz7nFo) So those who enter trading or the stock market without learning face losses, and they go on to spread the misconception that you can't make a profit in the stock market; because when I first joined in 2016, I didn't know anything either, and I would enter trades without knowing anything, just thinking it might go up or down based on a hunch.
+- [8] (tradehunter458|a8vjnsssCqU) So, if we draw a vertical line at 6:30 here.
+- [8] (THEOPTIONSCHOOLofficial|HwoK_73iHOo) This is way back in 2012 when this newsletter came and uh and same trade month after month and he was professing always only one trade that was iron condor.
+- [8] (ThetaGainers|a_B3sTTzK08) If you've created a Vega Positive strategy, which looks like this: 3: 3 on the call side, this is a calendar buy.
+- [8] (THEOPTIONSCHOOLofficial|azWn10DgIU0) I have been talking about lot of expiry trades, uh a double broken wing butterfly kind of stuff which is very very short-term trades.
+- [8] (THEOPTIONSCHOOLofficial|azWn10DgIU0) So, uh selection is basically dependent on if you get a good uh juicy premium in iron condor, you go for iron condor.
+- [8] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, what has happened is this has become a iron butterfly because in the middle I have a short straddle.
+- [8] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) So the benefit of breaking the trade is that okay your theta or your decay becomes much better than what it was earlier and then you have spread you have already spreaded your risk.
+- [8] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) If one closes the put ratio spread trade on 7th with a loss of 22K and buy one lot of Nifty ETF then by end of the month trader will make a huge profit in Nifty ETF.
+- [8] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Hedging of long-term calendars basically means how can you create some passive strategy?
+- [8] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, you can say covered short straddle is known as iron butterfly.
+- [8] (learntradingwithkb|cCBYsVKiDtA) They buy, like many people like me buy naked options, they don't hedge, it won't make any difference to them because they don't do calendar splits, so they don't care about the margin benefit.
+- [8] (BeingTraderOfficial|s3RkzPyQV2Q) If you are afraid of max loss, you can convert it into a butterfly.
+- [8] (tradehunter458|cCvbeqnKgxo) I will first mark the candle where I need to enter with a vertical line.
+- [8] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) So performance of short straddle and iron condor is already published.
+- [8] (Quantsapp|cYsjqQ6J_LM) So if we are in the second half or if we are very close to expiry, at that time you can usually go for credit spreads like bull puts.
+- [8] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) Iron condor is when we are selling a strangle.
+- [8] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If I give you an example, suppose I'm creating a put butterfly, I will buy 115,400 put.
+- [8] (wisetrader2020|d337LUnKNnc) So, I generally do this: if the spread is between 10 and 11, I place an order at 10.30, right in the middle.
+- [8] (TRADINGCAFEINDIA|d5YP9rsCNag) You can generally do that with spreads and hedges if you want.
+- [8] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, hopefully you are very clear that, okay, iron butterfly is wherein we have, uh, a straddle sold, and then we are buying a protection on put side, buying a protection on call side.
+- [8] (TradingwithGroww|e5PdHZyaAyQ) Iron Condor: The Improved Version of Short Strangle | TradingwithGroww
+- [8] (TradingwithGroww|k8BD2xBEvz4) Basically you shorted the the weekly straddle and you went long the strangle which is monthly so that you also made a calendar spread in in that way and made an kind of a variation of an iron condor strategy.
+- [8] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) But, if you have some patience, the butterfly will come and sit on your shoulders.
+- [8] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) You need to know your Greeks very well if you want to know how to create a calendar spread, at which strike price we should create a calendar spread, and what we should be doing when market is moving.
+- [8] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) So, always always for any strategy, yes, you should do that, but when the strategy is 1:1, when the strategy is iron butterfly, iron condor, or butterfly condor, you know, our maximum risk is 20 rupees, 10 rupees, 50 rupees.
+- [8] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So before market touches 14,400 maybe you We to add another call spread of 14,300 and 14,500 and buy some more time from the market.
+- [7] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) One of the ways can be, yes, if I'm creating a put butterfly, I can buy a put and then uh market going down, I'm completing the butterfly.
+- [7] (THEOPTIONSCHOOLofficial|LQLYWKcGEog) Vinay Rishi to over membership right now the problem what is the problem if probability of success is very high and then why we should not do we should always keep on doing iron wonder one what can be the problem can somebody tell me mister nifty trader Deepak T is a expert iron Condor trader how much capital required in diamond account as of now is around one leg thirty-five thousand mr.
+- [7] (ThetaGainers|-dHm_o3qmME) 80 Lots Calendar Spread Detailed Analysis | Spread Calendar | Trading | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Then, in any case, we have to make it a ratio spread, so you need to sell double the calls of whatever you have purchased and cover your premium.
+- [7] (tradehunter458|LzsBNH_YPPA) When I enter upon getting a signal, the spread eats it up; should I enter at a specific lot to call it a sniper entry?
+- [7] (ThetaGainers|2_q0ur2W52Y) Risk Management Ki Kahani: 1% Rule Aur Ratio Spread #trading #riskmanagement | ThetaGainers
+- [7] (wisetrader2020|MH6iogmsqTA) Even if you used a calendar long or three-step options strategy, it's still working out well.
+- [7] (ThetaGainers|OIEE0z0nNyM) Iron Fly Adjustment Live: Nifty Up 1500 Points – How I'm Cutting the Loss (Hindi) | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|km5E6q5X_Cw) If you want to do option selling in Nifty, I am even planning to sell puts with spreads.
+- [7] (Quantsapp|P4RHEUp9tAk) RK so even this is decent but at the same time if you are expecting the stock to stay sideways there is a very high possibility that it might shoot up on either side so Los prot it is always well and good I would say okay so I hope bull spread example short butterfly short the only thing we are left out with is barep spread
+- [7] (THEOPTIONSCHOOLofficial|POzg30fJQsA) We all know that for a single lot of calendar spread, selling a near [music] expiry and buying a far expiry, it generally requires around 65,000 to 70,000 rupees >> [music] >> depending upon strikes and depending on type of calendar.
+- [7] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So if I'm doing a call calendar spread, I will sell a call.
+- [7] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, on expiry of 9 September, this calendar gave us a profit of roughly [music] around 1400 rupees.
+- [7] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Uh if we say that okay, iron condor is one of the best strategies, does that mean that okay, it will always give profit?
+- [7] (THEOPTIONSCHOOLofficial|hBwigwUEn7U) Once I square off 24,200, I'm not disturbing the theme of the trade, which is a ratio spread, but I am trying to increase my credit because market has gone down below 24,200.
+- [7] (ThetaGainers|4QFQ3PnohEg) Option of points away or 400 points away Bye do you as a hedge to your who Arran Condor is a very good risk reward.
+- [7] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) I have never seen so many uh problems and on the other side if we say uh iron condor is a strategy for stable markets.
+- [7] (ThetaGainers|4QFQ3PnohEg) Used to be Ah look here max profit is 1 lakh Exact 1 lakh and max loss is 1.7 lakh The first one we saw was a regular ion condor.
+- [7] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Is it breaking candle spread on call side by 200 points?
+- [7] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Uh generally if you if you go by standard textbook definitions also it will say okay you can do an iron condor whenever you feel that okay markets are not directional markets are very very stable or any underlying which is very stable in that you should do an iron condor so that within within that range if market remains you are always always profitable.
+- [7] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) Here we'll see non-directional and then we will select short iron butterfly.
+- [7] (hiteshnanwanilive|PXRy9JWwXm0) Should I create an iron condor for this week's expiry with 23,000 Put and 25,100 Call?
+- [7] (TradingwithGroww|PhvkL2LR0Sg) So, when I don't have any trade, uh to avoid the unnecessary trade, I take iron condor selling.
+- [7] (ThetaGainers|9hJ_TtYGdzQ) Best Iron Condor Strategy In 2025 | Iron Condor Strategy | Theta Gainers
+- [7] (ThetaGainers|4QFQ3PnohEg) Sold a lower priced item because you If your iron fly is on the down side Market and reduce losses there If you want just like last time, it's okay but How long will it take until the center of your ear flies?
+- [7] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) If you combine these two two trades, it will become an iron condor and there are multiple ways of trading iron condor and uh you can always always make some amount of money from this trade.
+- [7] (BeingTraderOfficial|QMv-RGbIW1M) credit spread strategy part 2 ||  option hedging strategy || safest option strategy | BeingTraderOfficial
+- [7] (ThetaGainers|hL80hcvywLY) 35 Lacs Ki Calendar Spread Strategy For Next Week | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|AUuu3qyDqxk) 80 Lots Calendar Spread Detailed Analysis | Spread Calendar | Trading | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|RpkmjxzdksE) Investment required is pretty low, just 20-25,000 only for one set of calendar spread, and they are intrinsically hedged.
+- [7] (TradingwithGroww|Rzae3gyhpwc) um the short VIX puts thing is or if you want to be slightly less you can always do calendars there as well.
+- [7] (Quantsapp|5JHTCHh5nrk) If it goes above that average, you will short symbol A and long symbol B, and similarly, if your G-score is given below that average G-score, then you will buy the spread there, meaning you can long symbol A and what will you do with symbol B?
+- [7] (THEOPTIONSCHOOLofficial|AvC_YIX5r8c) All these frameworks when to enter the trade, when to adjust the trade, when to lock the profit, when to exit the trades, we have explained it very well in our workshops which are on ironfly, iron condor and double.
+- [7] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) 75% of cases, once the ratio spread is created, you find that okay, in initial days only, you start getting good decay because the two calls which are far out of the money will decay much faster than the one call which we have which we have purchased, right?
+- [7] (Quantsapp|3Eb8I1c6dX0) If you want to choose a long iron butterfly, you can select that too .
+- [7] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) If you do a condor only in calls like buy one call, sell two upper calls and buy third call, so one to one, that becomes a condor.
+- [7] (TradingwithGroww|rYzKmlLJJ90) Next time when I ask it to sell iron condor, it should do exactly the same.
+- [7] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Iron condors are very good for long-term trades and steady and consistent profits if you do it properly.
+- [7] (TradingwithGroww|k8BD2xBEvz4) >> When I say sell a particular sell a calendar, I am right now training what has to be done.
+- [7] (ThetaGainers|3Y3hw6Z7ylM) 70 Lots Calendar Spread Detailed Analysis | Spread Calendar | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) One is if market becomes unidirectional, iron fly you should never lose money.
+- [7] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) Let us now see if instead of naked call we engage with bull call spread which means buy one call and sell higher call.
+- [7] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, we said, "Okay, let us select 17,600 call and 17,600 put for selecting, uh, selling strike prices for iron butterfly." And, uh, purchase 300 points up call and purchase 300 points down put.
+- [7] (ThetaGainers|UPzAQz5oA_A) You should enter a classic calendar when volatility is very low and there's an expectation that it will rise, because classic calendar trades perform well when they rise.
+- [7] (ThetaGainers|UPzAQz5oA_A) So, there are two possibilities when you should enter a classic calendar.
+- [7] (THEOPTIONSCHOOLofficial|DURYW_Z-WIc) Low Risk Nifty Option Selling | 1:3 Ratio Spread With Weekly Hedges!
+- [7] (THEOPTIONSCHOOLofficial|V_lPUtELoP4) We have conducted three workshops, one in iron condor, iron fly, and in calendar spread, wherein we have very clearly shown you how to enter the trade, how to adjust the trade, when to adjust the trade, when to lock your profits, how to lock your profits.
+- [7] (THEOPTIONSCHOOLofficial|komLW4INLWs) So in one of the versions you require around 1.5 lakhs in other version 2.5 lakhs and we are trying to build up some scenarios wherein can the capital required be reduced let's see that right uh put profit in my weekly calendar spread that's really really great so you're booking now profits on calendar spreads also great uh combo two days what is that Mr.
+- [7] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Now, this butterfly uh had a max loss possible of 6850 and max profit of 8100 and a good range 31.2% was we have created a pretty pretty wide butterfly.
+- [7] (BeingTraderOfficial|zs8pNAlx8PE) If you want to sell calls, create a call spread.
+- [7] (THEOPTIONSCHOOLofficial|ZbPbzZJvrXQ) This time we have selected a strategy known as iron condor, I will sell a put, I will sell a call, and then I will buy a put and buy a call, keeping my risk very, very limited.
+- [7] (wisetrader2020|FSw7dv1a_vU) After that, you'll hold that calendar long for free.
+- [7] (tradehunter458|vvbN8-sqVQ4) When I enter upon getting a signal, the spread eats it up, so what lot should I enter with to get a so-called sniper entry?
+- [7] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I said, "Oh, this kind of this angle of this trade, I was never able to think." So, my request is please go ahead and share that incident when you had lost because of ratio spread.
+- [7] (Quantsapp|G_4chNuS9as) So, I will change the time frame a bit here and go to the calendar to look at the last 1 hour for today's trading, whatever is going on in the current session, I will check what has been added in the last hour.
+- [7] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) So, if you click here, you will get straightway a short iron fly.
+- [7] (THEOPTIONSCHOOLofficial|_XXhbPYmTDU) If you're taking it in butterfly, obviously the risk will be very less as long as your butterfly is thin.
+- [7] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) How one strategy supports 2nd strategy | Iron condor | Calendar spread| The Option School | THEOPTIONSCHOOLofficial
+- [7] (THEOPTIONSCHOOLofficial|mBDojNUCqZo) butterfly, but then you can always trade in multiple butterflies to take use of these kind of strategies.
+- [7] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) Maybe it can be 30 days to expiry, 1 week, 2 weeks, 3 weeks depending upon what kind of calendar spread you are trading.
+- [7] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Still, it has three more expiries, but the weekly calendar is expiring on 9th itself.
+- [7] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) And then is there a way that okay we can lock in our profits in the butterfly and then there is no issue wherever the market goes we will always have good profits in the butterfly, right?
+- [7] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So in iron condor you sell one call and then you buy one call.
+- [7] (TradingwithGroww|ybRdZNf7zHE) So if IV is getting bid up one point I will continuously sell take the IV up till a point where I can finally cross the spread and start buying and then I will keep buying and I'll reduce the IV.
+- [7] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) 9th September, the same expiry day of the weekly calendar, it is giving me around 1368.
+- [7] (THEOPTIONSCHOOLofficial|26FHXZ_coLE) We have created three courses, iron condor, iron fly and double calendar spread, in which we have given all these final details, how to enter the trade, how and when to adjust the trade, how to exit the trade, how to lock your profit.
+- [7] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) So, if you are a very experienced trader, you can always convert your iron condor into iron butterfly if required or your iron butterfly into iron condor if required.
+- [7] (tradehunter458|p4cVP35M-8g) I mean, I have never seen Gold this bad before, that too vertically.
+- [7] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) Then we are discussing lot of strategies for volatile markets, iron condor butterfly strategies for long-term wealth creation using the same capital, and many two-legged independent strategies which can be used as repair strategies for main strategy, or which can be used independently also.
+- [7] (wisetrader2020|scTxkHagUao) If you enter a calendar strategy here, then you're bound to make a profit.
+- [7] (ThetaGainers|0TjVcPno8rg) If you buy put here then You will benefit as simple as that so I am here I am going to explain the setup of Pay Debit Spread.
+- [7] (THEOPTIONSCHOOLofficial|JqZzF65t-DM) In our three workshops on iron cond, ironfly and calendar spread, we have shown you how to enter these trades, what kind of strikes should be selected, how and when to adjust these trades, how to lock your profit, and how to book profit.
+- [7] (BeingTraderOfficial|zs8pNAlx8PE) If you want to sell puts, create a put spread.
+- [7] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) If a trader just knows this thing that okay, I'm having a lot of premium, I can use that premium to adjust my trades, I think uh you must be always profitable in iron butterfly.
+- [7] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) Generally, if you're not a full-time trader, it is always preferable that you do a monthly monthly calendar spread.
+- [7] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) If you're chasing the butterfly, it will always tire you.
+- [6] (ThetaGainers|jlIslY92_r4) Butterfly Vs Ironfly || Option Trading Strategy || Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|93IgLvYIONo) Calendar Spread Adjustment | Back test  | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|oxetK1dczXA) You will be able to cover most of your losses if you create spreads wisely and you handle them wisely because these markets are tough markets moving 1% 2% every day in any direction.
+- [6] (THEOPTIONSCHOOLofficial|mBDojNUCqZo) These two strategies, iron condor and iron butterfly, these two strategies uh are in inherently having all these four properties of risk management.
+- [6] (TradingwithGroww|Rzae3gyhpwc) I do a broken wing butterfly or something and none of that that changes the distribution of their results.
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Now, in this case in case of a ratio spread of 1:2, that is why 1:2 is always always preferable.
+- [6] (Quantsapp|SDk738Ft6Xs) So what we instead would go ahead and do is we will buy the put option of 15,400 so it will be converted into a butterfly strategy wherein our profit will also be capped and also our losses would be capped at a point.
+- [6] (ThetaGainers|C3n_6Kn6Ma8) Bull Call Spread Options Trading Strategy | Basics of Options | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Even if you see in these two diagrams, probability of profit on on on uh iron butterfly is only 25 26%.
+- [6] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) But iron butterfly, we know, has a very little fixed drawdown.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) If market makes a move of 300 points in any direction, this calendar spread will move to a loss zone, right?
+- [6] (ThetaGainers|hrXGvuRvQWQ) Broken wing butterfly strategy | Nifty November Strategy | Theta Gainers
+- [6] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Okay, now since we are assuming I will show you the butterfly and what are the results for that.
+- [6] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) Each calendar spread took roughly around 30,000 rupees and so my margin available should be 7.25 minus 6.25.
+- [6] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) Even if they have given they are giving you 100% collateral, now you have done a trade like calendar spread wherein you have purchased options worth 30 40,000 rupees.
+- [6] (THEOPTIONSCHOOLofficial|5_8wFjvzyYM) 26th April, we are conducting a iron butterfly workshop from 6:00 p.m.
+- [6] (wisetrader2020|ZlSMGX05fsw) CA Deepak, 300 CE at N, should I book and create an iron butterfly reverse trade at 3000 CE when Ethereum crosses 2970?
+- [6] (ThetaGainers|a_B3sTTzK08) Here too, the strategy is 3: 3: this is a sell and this is a calendar buy.
+- [6] (THEOPTIONSCHOOLofficial|azWn10DgIU0) But if you find that okay, even after doing a 45-day iron condor, you're not getting the required premium at a required width, then obviously, you will not go for iron condor, you will go for maybe a double diagonal spread, or maybe maybe a calendar spread also, right?
+- [6] (learntradingwithkb|cCBYsVKiDtA) So, it will make a difference to those people who hedge by using calendar spread in option buying or by using calendar spread in option selling.
+- [6] (tradehunter458|cCvbeqnKgxo) The timing of this vertical line that I plotted is 12:57.
+- [6] (unknown|xiHHI2Gmi-g) But if you spread it and invest it in 10 months, then you
+- [6] (Quantsapp|vIG1pQPm6uk) Expiry Lock Strategy: PCR aur Credit Spreads (Hindi) | Quantsapp | Quantsapp
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, based on what is the strike price, what is the movement in the market, what is the volatility of current level and second level, based on these things we need to handle those uh calendar spreads.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If you're selling 9,000 this month and buying 9,000 next month, that is a calendar spread.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If you're doing the adjustment in this way, I think most of the time more often than not if if my design is correct right at the beginning, if the design is correct and after that I understand okay when to do and what kind of adjustment I need to do, then these calendar spreads are you can say they can be used all 12 months.
+- [6] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Suppose I have 13,900 sold call and I buy a 14,000 14,200 call spread.
+- [6] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) But if I if I do a bull put spread, even if market stays here only or even if market goes down by 100 or 200 points, then also that bull put spread can give me profit.
+- [6] (ThetaGainers|87xE3q0Nzmg) Calendar Spread Strategy For Low Vix || THETA GAINERS | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, how a broken wing butterfly looks like and what are the challenges in that, what kind of strike prices you can choose.
+- [6] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) You just pick up 4-5% profit and close the trade and then create a new broken wing call butterfly, right?
+- [6] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) So, if we see uh market touches 14,700 or 800, I can add a put calendar there.
+- [6] (THEOPTIONSCHOOLofficial|LMF1_pjiv0Y) And in month end option chain, I will try to create an iron butterfly.
+- [6] (BeingTraderOfficial|vSrUC6uJzhY) credit call spread | call credit spread | spread hedging strategies | option hedging strategies | BeingTraderOfficial
+- [6] (THEOPTIONSCHOOLofficial|LjMt-F8maDE) If I shift it to 24,200 is 53 rupees, I can in fact go up to even 23,800 which will convert my trade into a butterfly with a much better risk reward.
+- [6] (Quantsapp|q_wq0qFRD0E) Put Ratio Backspread Explained | 1 Sell + 2 Buy Strategy | Quantsapp
+- [6] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) In case market further goes down, your loss will be only in 12 to 15 units, whereas if you stay in that put spread or put ratio spread, then the loss will be in 75 units.
+- [6] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) Because again, uh even in a good iron condor, when you start uh the risk reward is 1:1, 50% is to 50%, right?
+- [6] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) If you have made 10 calendars, definitely five six calendars should be squared off.
+- [6] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) Today I am introducing no greed framework a systematic approach to calendar spread option strategy that can possibly give good consistent returns.
+- [6] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) By deploying a month monthly monthly calendar, we benefit from positive theta decay.
+- [6] (ThetaGainers|9IodHBgG8Z8) Iron Fly | The Final Video | All Advance Adjustment || Theta gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) For execution purposes, we have decided to do a ATM calendar, which means selling at the money call of current month and buying at the money call of next month.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) And it has expired within the range, which is the best thing that can happen to calendar.
+- [6] (wisetrader2020|wzKl17Pe-Lw) I made a live stream of a calendar long capital of 10 lakh.
+- [6] (wisetrader2020|MH6iogmsqTA) He was saying calendar long, so he literally took all the calls, putting 20 lakh rupees.
+- [6] (THEOPTIONSCHOOLofficial|vGKi3TIBkcg) And now, suppose I want to complete the iron condor, I will sell a call of let us say 23,400, just 100 points above the purchased call, and I will also select 23,100 put to sell.
+- [6] (ThetaGainers|9IodHBgG8Z8) So this means an Iron Fly created in low premiums suffers a bit just from momentum.
+- [6] (ThetaGainers|2_q0ur2W52Y) You cannot forget the 1%rule because if you forget it, then understand that the ratio spread has ruined you.
+- [6] (Quantsapp|N-X_1ZFkI2w) So, if you look at all the strategies, the lowest loss you see here is appearing in the Bull Put Spread, and the profit is around 25684, meaning it is showing a profit of almost 25600.
+- [6] (ThetaGainers|9IodHBgG8Z8) For example, if India VIX is running below 15, then my opening trade will be a calendar.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) He suggested today morning a trade and he said I'm on the surface this option trade this option spread looks very good and most of the time I'm making it in weekly options, but most of the time I I end up losing.
+- [6] (BeingTraderOfficial|N2gsvbEuZjQ) expiry day trading live | butterfly strategy live | iron fly strategy | no loss option strategy | BeingTraderOfficial
+- [6] (unknown|NSuye4EUMuI) Now after stock spread, its lot size will be 1100, 1100.
+- [6] (ThetaGainers|hBGt0sSiHHQ) Ratio Spread Strategy - Start earning daily through trading | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|NcZB4y0VyXw) So September was very volatile, March, April, May were volatile including everything like uh from from uh almost from 9th August uh 2019 to some 5th August 2020 I did the complete 51 weeks uh back testing in Obstra and what I found is that okay uh still uh in an iron condor you are able to make 24,000 rupees without any adjustment without any adjustment and if you do some adjustments.
+- [6] (ThetaGainers|9IodHBgG8Z8) In both these scenarios, if the VIX of 13%has become 17, then I will book my calendar.
+- [6] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) So, to get the wider range in calendar spread, what we have done, we have done a OTM call calendar as well as an OTM put calendar.
+- [6] (unknown|O1LTtWGL-Ik) And if we talk about this calendar year, in 2024, 246 SMEs came to India who raised 9,500 crores.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) One is a weekly monthly calendar spread, wherein you're selling a weekly option and buying a monthly option.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Even if market falls by 10% goes to 8,400 8,300 then also the ratio spread will not giving me a huge loss.
+- [6] (ThetaGainers|9IodHBgG8Z8) From 17 it went back to 20, then it means your iron fly has almost failed.
+- [6] (ThetaGainers|OIEE0z0nNyM) Because the hedges of an iron fly are usually a bit close.
+- [6] (ThetaGainers|9IodHBgG8Z8) If I don't count that, the IV or VIX—whatever you call it—going from 17 to 20 is presenting you an opportunity to go and make a new Iron Fly.
+- [6] (ThetaGainers|9IodHBgG8Z8) You have another chance; if it goes from 20 to 17, the Iron Fly will give you a very good profit.
+- [6] (ThetaGainers|9IodHBgG8Z8) After that, you can create an Iron Fly again at 23.
+- [6] (THEOPTIONSCHOOLofficial|POzg30fJQsA) And we will be showing you which calendar spread to choose for optimum and >> [music] >> balanced trading, including some backtesting results also.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That would be better whether it is from put side or call side compared to a comparative calendar spread which is giving me a very thin range, which is giving me a very high delta, which is giving me a very low theta.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Even if market moves by 10% 9% that ratio spread will be still bearable.
+- [6] (ThetaGainers|9IodHBgG8Z8) A straddle seller or an iron fly seller.
+- [6] (Quantsapp|gGQAaEAvlGc) Use Result Calendar for upcoming results.
+- [6] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Although it gives a wide range, but the theta decay is minimum in monthly monthly calendar.
+- [6] (ThetaGainers|mTEvVQ3AWf0) Iron Fly Strategy in Hindi | Iron Butterfly Option Selling Strategy For Beginners | Theta Gainers | ThetaGainers
+- [6] (Quantsapp|k-qPm8OG6lU) Calendar Spread a Good Strategy For Expiry Day?
+- [6] (ThetaGainers|9IodHBgG8Z8) You have tried to turn this trade from an iron fly into a straddle.
+- [6] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) We are conducting a calendar spread workshop on 24th of May from 6:00 p.m.
+- [6] (THEOPTIONSCHOOLofficial|POzg30fJQsA) And lastly, as we have seen, weekly monthly calendar spread is [music] much better having higher decay compared to even weekly weekly calendar [music] spread.
+- [6] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) So okay in this uh topic today we will see does iron condor really works or there is a lot of hype around iron condor and no better way to see what are the results for last one year.
+- [6] (ThetaGainers|4QFQ3PnohEg) But in a high value iron Condor [Appreciation] [music] Hello Everyone So Welcome Back to Theta Giners Again And you all know that we did seven episodes.
+- [6] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) Now, it is showing my break even on upper level is 16,838, but if you can tell me what was our uh original iron condor and what what what was the break even point of the original iron condor?
+- [6] (ThetaGainers|4QFQ3PnohEg) This is called an iron condor iron condor You will see the definition on the screen and You will also see a photo of him on the screen Iron condor looks exactly like a hedge Triangle means the triangle that was in it.
+- [6] (ThetaGainers|9IodHBgG8Z8) If you have lost ₹ 10,000 in one lot of Iron Fly, then it is equivalent to an unlimited loss.
+- [6] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Something like monthly, monthly fast calendar spread can be weekly, monthly, ultra fast can be weekly, weekly, ultra fast can be expired trade calendar spreads.
+- [6] (ThetaGainers|9IodHBgG8Z8) Your second stage will be where you convert the straddle back into an Iron Fly.
+- [6] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So to get the wider range in calendar spread what we have done we have done a m call calendar as well as an OTM put calendar.
+- [6] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So I will again go to option chain I will create a put calendar which is uh on a higher side.
+- [6] (abhayvarn|x-UCMITUVaQ) It has different market share in different sectors, so you can see that it has a very good position there too and if we talk about it, it has 31 branches, right, it is spread in 10 countries.
+- [6] (wisetrader2020|9Lfkl7Rqv8E) There was a loss of $ 1600 in this trade because in the options calendar strategy, I was net long in Bitcoin.
+- [6] (Quantsapp|jctPQaFWdNE) Ratio Put Spread Explained | 1 Buy + 2 Sell Strategy | Quantsapp
+- [6] (wisetrader2020|9Lfkl7Rqv8E) Where, should we create an iron fly reverse trade for 3000 CE, if Ethereum goes to 3030 for 3050 CE?
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Now, this participant who is a good friend of me now uh always take a ratio spread of 1:2, 1:3, and that is the major reason uh why he has lost a decent amount of money.
+- [6] (ThetaGainers|4QFQ3PnohEg) Have created a strategy that looks like This is your market right now here This is your loss, this is your profit Simply Understand an Iron Condor Already It has a hedged and adjusted strategy This means that Aaron Condor's MTM The swing is very low.
+- [6] (wisetrader2020|9Lfkl7Rqv8E) Bigger is better when it comes to money, but in the options calendar strategy, you can invest 1 crore, 5 crores, or 10 crores, there's no stress at all.
+- [6] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) Let us see the option chain where the calendar spread can be done.
+- [6] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) We still have some time and then we have a calendar spread and double calendar spread a webinar on 27th of September.
+- [6] (ThetaGainers|4QFQ3PnohEg) Read the hedge version of that, Iron Condor?
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, maybe a calendar spread which is giving me a higher theta and a lower delta and a very low Vega.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) If you are creating a ratio spread of let us say 8,000 and 7,800.
+- [6] (THEOPTIONSCHOOLofficial|9YwMYOOYacY) Iron butterfly per se requires me to sell 50 50 delta call and put.
+- [6] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Now in this calendar spread if you see the amount of money required is hardly 17,000 rupees.
+- [6] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) So obviously if a call calendar spread is requiring 17 18,000 rupees a double calendar spread will be requiring somewhere close to 35,000 rupees.
+- [6] (THEOPTIONSCHOOLofficial|9lV9U8ywFMo) We are conducting a calendar spread workshop on 24th of May from 6:00 p.m.
+- [6] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) This uh mind it this trade is done for a year which is extremely volatile these trade results are for an iron condor which is done without any adjustment.
+- [6] (Quantsapp|QRWCNwgJPlA) How to trade Options with  Spreads on Expiry Day!
+- [6] (THEOPTIONSCHOOLofficial|QU-OtyltFUU) Calendar Spreads | Calendar Spread Strategy | Calendar Spread results | THE OPTION SCHOOL | THEOPTIONSCHOOLofficial
+- [6] (Quantsapp|9r30rDtFJDI) So, for momentum, we will create debit spreads here and we will go towards vertical spreads.
+- [6] (ThetaGainers|9sW4LAVYY4U) Calendar Spread Options Trading Strategy | Low Capital Strategy | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Before 1st June if you say whether iron condor is a great strategy, I would say it's a great strategy but then returns are extremely extremely low.
+- [6] (ThetaGainers|9vslKli6ht0) The Iron Fly is nothing, but as I told you about a straddle, a straddle is a naked straddle.
+- [6] (THEOPTIONSCHOOLofficial|Qpw6Bx4dxLo) One is in iron condor, one is in iron butterfly, one is in double calendar spread in which we have given you exact rules of entry, adjustments, how to adjust, when to adjust, locking the profits and then booking the not only the framework, we have also given you 12 months of step by step simulation also so that whatever framework we are teaching, its application also becomes 100% clear.
+- [6] (BeingTraderOfficial|Qt6qVYBRYtw) safest expiry day strategy | iron fly adjustments live |  safest weekly option selling strategy | BeingTraderOfficial
+- [6] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) So that means if you're a participant who has attended both the workshops, you will be eligible for 50% discount on this calendar spread workshop.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I may get a profit, which is very small, depending upon how far out of the money this ratio spread is, depending upon what are the strike prices, depending upon what kind of premium I am collecting.
+- [6] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) So uh we are going to do a calendar spread and double calendar spread webinar plus a PDF file will be shared with you and this is scheduled on 18th that is Saturday 5:00 p.m.
+- [6] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) 1:2 ratio spread is the basic ratio spread and ratio spreads can be 1:3, 1:4, even 1:10 I have seen.
+- [6] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) And if I am doing 1:2 ratio spread, then I need to divide 173 by two.
+- [6] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Uh our schedule iron condor and butterfly strategy 19th and 20th September 5:00 p.m.
+- [6] (wisetrader2020|R8RYpRh_KCw) Because it won't show up on the event calendar.
+- [6] (ThetaGainers|REA-YxpS14c) Iron Fly Advanced | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) both the days calendar spread is 4:00 p.m.
+- [6] (THEOPTIONSCHOOLofficial|rb9_Ff2xWz8) And let me tell you very honestly, butterfly is not a not a strategy which should be used on expiry day.
+- [6] (ThetaGainers|gI5PaDCWJ-c) Now, after the 1: 1 is formed, how do you adjust this iron condor?
+- [6] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) I'm not saying that okay, this can give you 100% return, but I'm pretty much confident if iron butterfly is done sensibly, it can [clears throat] definitely give us 24 to 30% return with the caveat that okay, we need to know how to protect bad months.
+- [6] (Quantsapp|5JHTCHh5nrk) See, their spread is sometimes at three, sometimes 1.28, 0.02, or 0.04.
+- [6] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) We are conducting a calendar spread workshop on 24th of May from 6:00 p.m.
+- [6] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) If you have purchased a spread, that spread will give you 240 rupees.
+- [6] (Quantsapp|5JHTCHh5nrk) Then the higher range of the Z-score that I see on average is 0.7 , meaning a spread divergence of up to 0.7 occurs.
+- [6] (THEOPTIONSCHOOLofficial|rLPz3H8USHk) If you see here uh the call which I sold at 49.4 4 is now at 67.3 which is responsible for major loss and obviously since market has gone up the call spread from the main strategy also is giving me a small loss but till the time market touches 24,500 or 600 or even 25,000 we are still in a zone where not much loss can happen and we can definitely wait for the markets to initiate our adjustment.
+- [6] (Quantsapp|5JHTCHh5nrk) So, if their spread is trading below -0.7, I will initiate a positive trade there.
+- [6] (wisetrader2020|tVQWr9LEiXA) Let's verify this once from the event calendar as well.
+- [6] (THEOPTIONSCHOOLofficial|AoKLie0xYJU) Now, you might say that I trade iron condors or iron butterflies, and I am already intrinsically hedged.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, that means if you're a participant who has attended both the workshops, you will be eligible for 50% discount on this calendar spread workshop.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Similarly on call side, if market is 9,200, if I'm creating a ratio spread of let us say 9,800 and 10,000.
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, now if I give you an example for 25th November, we can get a good ratio spread, but the width of the spread will not be very, very high in case we want to have a credit ratio spread.
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) If you see today's end of day prices, so this is a ratio spread, wherein we have purchased one call of 18,100 in 206 rupees, and we have sold two calls of 18,350.
+- [6] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) Silver members will definitely get 10% discount and if you are iron condor participant, you can get 25% discount.
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Once I buy another call, my ratio spread from 1:2 two gets converted into 1:1.
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) When you are doing it 1:1, it gets [clears throat] converted to a bull call spread, and once it is a bull call spread, it will give you some profit if we have not given away all the uh profit to the market.
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, 18,100 18,200 50 becomes a bull call spread 2:2 and then you need not worry even if market goes to 19,000 or 19,500.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) I will sell 24,700 in 104 rupees and to complete the calendar, I will buy 30th September trade.
+- [6] (wisetrader2020|rWfUr8Aeuww) Let me check the event calendar once.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) So, but in case market is 9200 and you're creating a ratio spread of let us say 86 and 84, which is pretty far away from the market, then definitely you can think of 1:2 2 or maybe 1:2 even 2.5.
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Then only we are converting into butterfly, but otherwise, I As I said, 75 to 80% of times, you're not required to do that.
+- [6] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) Today in part two of our put ratio spread series, I'm showing what can be the results of put ratio spread and what can be possibly done in case market really goes against the trade.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) As I said, bull put spread means selling OTM put and buying far OTM put.
+- [6] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) So for same amount of credit OTM ratio spreads provide huge safety range.
+- [6] (wisetrader2020|iPodUJAgxMM) Because writing ...writing is involved in a calendar short and writing, ADX is 8.5.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Bear call spread is selling OTM call and buying a cheaper call.
+- [6] (ThetaGainers|tIKw73DlflY) Master the Iron Condor: Adjust for Bearish & Bullish Markets | Theta Gainers | ThetaGainers
+- [6] (Quantsapp|SDk738Ft6Xs) To happen on the bearish side an index index or any stock in an underlying basically further we convert it same I would say a bear put spread into a ratio put spread wherein we just sold one more lot of the sold leg of the OTM put.
+- [6] (THEOPTIONSCHOOLofficial|komLW4INLWs) So if it goes below 161 17 definitely maybe maybe we need to sharpen our skills on calendar spread start looking at those trades right now.
+- [6] (tradehunter458|SGOLQ0Wu9YM) Man, those election comments are running in the vertical line.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) NIFTY CALENDAR Spreads: Here's exactly what happened | Expiry Review?
+- [6] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) If your calendar is far away from the spot, maybe more than 150 points from the spot, then only it will start giving you some amount of loss.
+- [6] (ThetaGainers|SfFt-heW3Js) Iron Fly Deployment with Adjustments | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) Because in our ratio spread video part one when I said profit of 1 to 1.5%, many of our friends said our capital is small.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) And if you take both the recordings, you will be eligible for 50% discount for calendar spread.
+- [6] (ThetaGainers|SyOLB8HUbhs) Double Calendar Spread Strategy 🔥 Kam Capital Safe Trading | Full Setup | Theta Gainers
+- [6] (ThetaGainers|rVwdsR81fpo) Maybe we will learn Iron Fly, Straddle, and everything else.
+- [6] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) So what we conclude that yes definitely weekly option buying can be a good margin optimizer and this is true not only for ratio spread but this is true for any general strategy where we have sold positions.
+- [6] (wisetrader2020|t7HG4SdM0Fo) Come on, let’s look at the event calendar.
+- [6] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) It is a very specific iron butterfly to be done on the expiry day only.
+- [6] (BeingTraderOfficial|ljlITlmg-Hg) strangle vs iron condor | BeingTraderOfficial
+- [6] (THEOPTIONSCHOOLofficial|ictH-0dDPB8) Rajan says created a barefoot spread by buying eighty six foot and selling seventy nine foot oh my god eighty-six and seventy nine you're giving only seventeen rupees dr.
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) So uh one of the guys who have enrolled today he said my only request is if you can clarify my doubt that okay whether uh although I have enrolled for this 1920th webinar but whether iron ger is better or whether iron butterfly is better.
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) If VIX is high, see this this information also uh even even us to me this information comes that okay this revolution comes when we have seen a wick of 70 60 even 80 that that time also these are two strategies which can do wonderfully well and you can create a a a beautiful iron butterfly or maybe a combination of butterflies and a very good iron contour also even when VIX is very very high.
+- [6] (ganeshsharmalive|3R12IWKRFno) In an Iron Condor, he would be selling, but he would also be buying for hedging, right?
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) And your max loss is very similar to what can happen in iron condor.
+- [6] (wisetrader2020|CU0eWQ8QbHA) Even for a distant expiry calendar, look, you're going to learn something very important now, okay?
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) But the disadvantage in iron butterfly the range within which the market should stay or maybe closer to expiry it should come within that range.
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Whereas when we see this iron condor, it is giving me a range of 1,000 points.
+- [6] (ganeshsharmalive|3R12IWKRFno) For example, a straddle, a strangle, or an iron condor .
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) uh sales triangle plus convert to iron bond to iron butterfly these are not adjustment these are extra trades so you need more money for that uh if the break even points adjusted one sigma p is 68% that is okay Mr.
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) For resolving that what what happens is you take bigger risk and then uh instead of having having a 100 point spread you start trading 200 300 400 point spread and then you are increasing the risk.
+- [6] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) So problem of amount of profit although it can give you handsome profit of 4 to 5% 3 to 5% every month but still that problem will always be there that okay you cannot make a killing uh in one or two trades with iron cond the problem is of range range problem can be definitely definitely resolved iron butterfly amount of profit is excellent but the problem is range.
+- [6] (wisetrader2020|CU0eWQ8QbHA) Now, with this calendar long strategy, you keep doing daily option writing, and you won't even reach that 5 lakh loss.
+- [6] (THEOPTIONSCHOOLofficial|rb9_Ff2xWz8) You would put calendar you tried on expiry day.
+- [6] (THEOPTIONSCHOOLofficial|l96HlRmWORQ) I have then sold 25,500 Put, which is 200 points from 25,700 Put, and I have purchased 25,000 Put, keeping a margin of 500 points in the last spread.
+- [6] (wisetrader2020|CpCrZQNQQwU) Umesh sir, hi sir, I have done a bearish condor for today’s expiry.
+- [6] (THEOPTIONSCHOOLofficial|wdSydD8R170) I'll say like many other strategies, calendar spread is a strategy of patience and precision.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) If you subtract both, the difference is 1,500 and hence the width width of iron condor is 1,500 points.
+- [6] (THEOPTIONSCHOOLofficial|mCTuImK3WEQ) So, a ratio spread ratio call spread is made when market is at around 25,575 with an upper break even of 27,201.
+- [6] (TradingwithGroww|rYzKmlLJJ90) It does not have to be iron condor or or a straddle.
+- [6] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) In this real scenario, the naked buy lost over 11,000 rupees while the spread made a profit of around 3,300 rupees.
+- [6] (wisetrader2020|CuZrd9Fuw_Y) You're long at 2098, plus an at-the-money daily bear put spread plus a 900/2000 calendar for April 10th, okay, three weeks away.
+- [6] (wisetrader2020|CuZrd9Fuw_Y) You've created a bear put spread and some options with a longer expiration.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Bull put spread is Now, in in these spreads, as long as your trades are 1:1.
+- [6] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) So if we check, only 4 rupees are there on the call spread side.
+- [6] (THEOPTIONSCHOOLofficial|kSwI66xxKH8) We are getting a huge 1,000 points gap also and once we buy a 25th August same strikes, well, this is a double calendar spread strategy.
+- [6] (wisetrader2020|rWfUr8Aeuww) Brother, after researching the economic calendar, it's okay to neutral 2.5 does sort hold.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) But if I think that okay, market is 9,200 I'm creating a ratio spread of 8,000 and 7,800 and I have done 1:3 also or I have done 8,000 and 7,700 I have done 1:3 also.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) If it is 1,500 points, so in this case, width of this iron condor will be 1,500 points.
+- [6] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) That is a big question because margin required is it generally we say iron butterfly should be done monthly, but then again everybody is interested, can I fetch that kind of a profit if if I say 5% in a month, you say okay, can I fetch 5% in a week?
+- [6] (ThetaGainers|UPzAQz5oA_A) Classic Calendar Spreads | Option Selling Strategy | Theta Gainers | ThetaGainers
+- [6] (BeingTraderOfficial|-Q3UxyXQqMg) bearish view options strategies | call spread strategy | no loss option strategy | hedging strategy | BeingTraderOfficial
+- [6] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) My put spread 23650 buy, 23500 sell.
+- [6] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) My call spread 23900 buy for 29th and 23800 sell for 15th of September.
+- [6] (ThetaGainers|UPzAQz5oA_A) Look, a calendar spread means one that involves two expirations, two expiration dates.
+- [6] (ThetaGainers|UPzAQz5oA_A) So, hedging these spreads will also basically happen from here.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, similarly here, if both the wings are of the same size, that means 100 points and 100 points, so the wing size of iron condor is 100 points.
+- [6] (ThetaGainers|UPzAQz5oA_A) If volatility is above 15, then creating a classic calendar isn't very profitable for you.
+- [6] (ThetaGainers|UPzAQz5oA_A) If you create a classic calendar and market volatility is hovering around 20, 22, or 25, then most likely, our peak volatility is in these areas.
+- [6] (ThetaGainers|DLVXDjDFfmE) Butterfly Strategy | Safe and Low Risk  High Reward Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (ThetaGainers|UPzAQz5oA_A) So, first of all, if volatility is above 15, or above 16, then you should not create a classic calendar at all.
+- [6] (THEOPTIONSCHOOLofficial|DURYW_Z-WIc) Now in in this trade this is a bear put spread, but if market goes up I can really lose decent amount of money which is 7,000 rupees.
+- [6] (ThetaGainers|UPzAQz5oA_A) This means the calendars provided some support here and it has gone up.
+- [6] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) I'm making 11,000 rupees profit and if you see my call calendar, it is now the sold position is 141 rupees.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, if we calculate the total credit is 237 because the sold call and sold put are same as our previous iron condor.
+- [6] (Quantsapp|Uin5gFNHys4) Ratio Call Spread Explained | 1 Buy + 2 Sell Strategy | Quantsapp
+- [6] (Quantsapp|V89o2tek3RE) The benefit of doing a bull call spread would be that you will pay less theta to the market in return, number one.
+- [6] (THEOPTIONSCHOOLofficial|r4X5xfh0jrY) Very similar to this, we have done an iron fly workshop where we are teaching you what is the monthly setup, how to enter the trade, how to do the adjustment, how to exit the trade, how to lock the profits, and we have shown you 12 months of backtesting also.
+- [6] (wisetrader2020|VMjRL_Hfus4) It might not be visible on the screen right now, but when he spreads his wings, his wings span around 5 feet, 5 1/2 feet.
+- [6] (ThetaGainers|VPgyFbGB83Y) How To Trade Calendar Spreads Perfectly | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|VTqqrnDeDU8) uh 0.05 the put spread which we purchased, which has given us a loss, but overall loss has reduced.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) But one thing what we have observed, we are fan of 100 point iron condor because my risk reward is 1:0.72.
+- [6] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) And if in case you have attended both iron butterfly as well as iron condor, so you are eligible for 25% discount on each.
+- [6] (tradehunter458|Vh5VNK2RGiI) There are election comments going on in that vertical live .
+- [6] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) But if you see the adjusted iron condor, it is showing me a risk of 10,000 rupees here, and it's showing me a risk of 11,000 rupees here.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) In 200 point iron condor, my risk reward is 1:0.57.
+- [6] (THEOPTIONSCHOOLofficial|fnfUAy3laW0) Did you like this iron condor in stocks and which other stocks you want us to do backtesting and show you the results in iron condor.
+- [6] (TradingwithGroww|Vs3wSCv4gi8) They went bankrupt playing the spread arbitrage spread position but they went bankrupt because the spread widened.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, generally, iron condor after one adjustment becomes 1:1 means to earn 100 rupees, I am betting 100 rupees.
+- [6] (THEOPTIONSCHOOLofficial|lHjuq8NuDvg) We have done workshop for three monthly Nifty strategies, Iron Condor, Iron Fly and Calendar Spread, and we have shown all the adjustments, how to enter the trade, how to lock the profit, how to book the profit, and we have tested the framework for 12 actual months.
+- [6] (ThetaGainers|WMTzy-xbBRg) Calendar Spread Strategy in Hindi | India VIX Se Entry, Rolling Adjustment & Exit (Part 1) | ThetaGainers
+- [6] (ThetaGainers|htMuQrT6z1g) But if I deploy my entire 10 lakh capital as a spread right here and the market falls, I'll see an MTM loss, and all the plans and knowledge we’ve built will fall apart.
+- [6] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So the difference in decay is the main source of profit which is our profit engine in case of cylinder spread.
+- [6] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) But if you're creating calendar spreads when w is 10 then chances are from 10 it can go to 9.5 or if it goes to 10.5 11 it will give us a profit.
+- [6] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) So, when you he has done three sets of calendar spread you see otherwise the calendar spread requires only 30,000 rupees.
+- [6] (ThetaGainers|EW6P-4x71dQ) Calendar Spread For Whole Year | @Theta Gainers | ThetaGainers
+- [6] (Quantsapp|EcPOtlH4PxQ) Debit vs Credit Spreads aur Straddle Strangle (Hindi) | Quantsapp | Quantsapp
+- [6] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, these are the spreads which can be extremely useful for hedging your stressed out trades, right?
+- [6] (THEOPTIONSCHOOLofficial|rLPz3H8USHk) We have done workshop for three monthly nifty strategies iron bonder, iron fly and calendar spread and we have shown all the adjustments how to enter the trade how to lock the profit how to book the profit and we have tested the framework for 12 actual months.
+- [6] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) So, on 10th of Feb your account on that trading day it will it will show that okay 7.25 minus three calendar spreads 6.25.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) And if in case you have attended both Iron Butterfly as well as Iron Condor, so you are eligible for 25% discount on each.
+- [6] (TradingwithGroww|s-nNC0idizE) Here I have created a vertical line at the point when PC Jewellers was highly oversold at rupees 8.
+- [6] (wisetrader2020|rWfUr8Aeuww) From tomorrow at 2:30 PM, spreads plus reverse writing positions, token range, it requires some effort.
+- [6] (wisetrader2020|YlvMuNueCno) Back then , 95%of the public was blind when FIs and DIs realized that Corona was about to spread worldwide, and Nifty had already shown 7,500, and the public was blind.
+- [6] (wisetrader2020|YlvMuNueCno) When 7,500 was reached, Corona started spreading rapidly.
+- [6] (THEOPTIONSCHOOLofficial|5Ts2JxcvQHI) I can convert this trade into a butterfly by selling 26,100 call, but as of now, I still have time, so I can keep it away from butterfly and maybe I'll sell something like 26,200 and I will buy 26,350.
+- [6] (THEOPTIONSCHOOLofficial|Yr94UP8L7kw) And thirdly, if we have the right kind of adjustment, then I can say even in the middle kind of VIX that okay, even if the VIX is 15 16, that time also calendar spreads can be taken.
+- [6] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) Now, in put ratio spread again, as long as market is moving up, which right now spot is showing us 26181.
+- [6] (SEBIRegisteredNanditaRai|ZC2LtMERwJg) So eventually you guys are in the vertical live.
+- [6] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) Next day if you see, it is giving me 3185 rupees, which is a decent profit on this margin, 1.3% and uh it is again trying to touch the peak of uh ratio spread.
+- [6] (THEOPTIONSCHOOLofficial|oxetK1dczXA) To learn more about spreads, now these spreads can be really you can say face saving, capital saving, everything which can be used for hedging.
+- [6] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) If we can recover, let us say uh 2,500 rupees in one adjustment, then any iron butterfly which is having a maximum loss of 2,500 is a great iron butterfly for me because in any case with one adjustment, I'm going to adjust that.
+- [6] (wisetrader2020|5YQIC_WKVlA) 4650 put, 4660 call, and if we get a spread in this, then 4670 call will surely be available .
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I'm pretty okay in in that case even if I'm creating a ratio spread of 1:2.5.
+- [6] (wisetrader2020|5YQIC_WKVlA) Please check the event calendar once.
+- [6] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, if I'm able to recover 4,000 rupees, that means this butterfly is not going to give me a loss whatever is happening to the market.
+- [6] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Suddenly, if you are if you are adding a bull call spread in a weekly situation, then you can you can add it in in 15 to 20 rupees.
+- [6] (wisetrader2020|5YQIC_WKVlA) Let’s check the event calendar.
+- [6] (wisetrader2020|5YQIC_WKVlA) Let’s go to the event calendar now.
+- [6] (wisetrader2020|FSw7dv1a_vU) Many people have reported that they went calendar long from 1580, 70, 80.
+- [6] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, if market suddenly moves up, this bull call spread will give me around 150 rupees, 160 rupees and my my sold call may not lose that much.
+- [6] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) But in case of a monthly butterfly, if I have a risk of only 3800 rupees, chances are with some adjustments definitely I'm able to recover that and ultimately my iron butterfly will be uh a no-loss iron butterfly.
+- [6] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Another solution can be you can I can I add a deep in the money bull put spread, but only problem with the deep in the money bull put spread is now if market at 11,650, you will try something 11,900 or 12,000 kind of a bull put spread, which will have uh at least 80 to 85 rupees credit, but that bull put spread will give me benefit if I allow my calls to remain like that for another 200 points.
+- [6] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) In diagonal spread, the strike prices are different.
+- [6] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) In calendar spread, the strike prices will be same.
+- [6] (ThetaGainers|htMuQrT6z1g) But instead of openly selling puts, if you use a credit spread, you will know from the beginning that I am going to make 10,000 here and I might lose 11,000 here.
+- [6] (wisetrader2020|FqnnQ44saGI) I'll check this in the event calendar.
+- [6] (wisetrader2020|FqnnQ44saGI) So absolutely, brother, let's also look at the calendar for important events.
+- [6] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) Once we know the mechanism of put ratio spread very well, let us review the results of this strategy for full year to understand how it stands out, what are the possible pitfalls, and how to really handle those pitfalls.
+- [6] (Quantsapp|Zz9V_ysAvVY) 1430 is something where I want to see which strategy was the best okay so the answer is very simple now if you see the calendar script strategy number two it gave you a profit of 1175 this strategy gave you a profit of 3351.
+- [6] (unknown|GBU3bJgRMes) Whether that breakout succeeded or spread.
+- [6] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Calendar spread is something you cannot ignore at all because if you want to improve your profitability percentage and you're already an experienced trader then this is one strategy uh which you must give at least 15 to 20% of your portfolio so that the overall it can take care of decent overall increase in the profitability right and uh what is Mr.
+- [6] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) In the previous example when the initial range was 16,097 after adding the calendar spread the range becomes something like 16,800.
+- [6] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) You are least comfortable with iron condor, then do not give more than 10% to iron condor.
+- [6] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) And you are just okay with, let us say, the double calendar spread, then maybe another 20% can be allocated to that.
+- [6] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) One iron fly, depending upon whatever is the margin, it is showing 1.27 lakh rupees.
+- [6] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) So, this is one of the ways that okay, I have allocated 10 lakh rupees to iron butterfly and in the middle of the month if I'm getting a required good profit, I will I can book or I can book partially also.
+- [6] (THEOPTIONSCHOOLofficial|mAf_G2euIVI) We are conducting a calendar spread workshop on 24th of May from 6:00 p.m.
+- [6] (unknown|0HRbnA4aYnk) removing the margin on expiry day, the calendar spread, lot-size changes, all such things have caused losses.
+- [6] (Quantsapp|HCv5NbFaf_8) Result Calendar: Quarterly Results Schedule (Hindi) | Quantsapp | Quantsapp
+- [6] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) If you see the original iron condor, if you see the original iron condor, it was showing me a risk of 5,132.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) If creating a ratio spread of let us say 10,000 and 10,200.
+- [6] (ThetaGainers|5ebxR6NCNxs) Put Ratio Backspread Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|fhAIoyXVwcc) One all-weather good strategy, especially in such a VIX, is iron condor and we are conducting a live workshop on 29th March from 6:00 p.m.
+- [6] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) And uh our 2-days workshop is where we talk about basic maintenance Greeks, volatile markets, strategies for long term, time spread strategies independently used, toss well cycle ratio spread.
+- [6] (ThetaGainers|1X4K-y2xIjc) Vertical Spreads | In- Depth Explanation on White Board | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|oHE06I7gK9k) Best Iron Condor Adjustment to Increase  Weekly Profit | Theta Gainers | ThetaGainers
+- [6] (tradehunter458|a8vjnsssCqU) I draw another vertical line around 6:30.
+- [6] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) In case of nifty if we are doing 1 is to2 ratio spread which means we are buying one call we are selling two calls the margin required is roughly around 1.5 lakhs and expected profits can be 1 to 1.5%.
+- [6] (Quantsapp|aFB1IERzQQY) Result Calendar: Track Quarterly Results Dates | Quantsapp | Quantsapp
+- [6] (ThetaGainers|a_B3sTTzK08) Because at that time the calendar will not have fallen because the calendar is expecting the budget.
+- [6] (unknown|aaIWncLNImw) Nifty Iron Condor Strategy for Passive Income | Hedged Option Selling
+- [6] (THEOPTIONSCHOOLofficial|HwoK_73iHOo) I always know what trade I will do next based on the calendar." He he just said, "Okay, as soon as the date changes, I will I will change my iron condor." So, every time he will make a 60-day iron condor and 30 days he will close it.
+- [6] (THEOPTIONSCHOOLofficial|HwoK_73iHOo) 60-day iron condor 30 days he will keep it and then close it.
+- [6] (Quantsapp|ali9Opr37uo) Technical Charts Pattern Breakout with Spread Combinations using Quantsapp Charts | Quantsapp
+- [6] (THEOPTIONSCHOOLofficial|azWn10DgIU0) So, you have to very very judiciously use your strike prices that okay, these are the strike prices which I'm getting consumed for iron condor and these are the strike prices which are getting used for structure trades and there can be overlaps, but overlaps should not be a contra overlap.
+- [6] (THEOPTIONSCHOOLofficial|azWn10DgIU0) For for for a normal person who doesn't understand many sides of his allocation can be that okay 40 45% in passive trades and then active trades if he wants to allocate 30% so he may be using only iron condor.
+- [6] (unknown|I2VKxnyDF30) When Bitcoin was 30,000, the spread was
+- [6] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So if you create calendar spread when w is 15 and weeks from 15 goes to 12 then a good calendar spread can also give you a loss.
+- [6] (wisetrader2020|b-rCeLUwOLs) Wait a second, let me check my event calendar.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) And as the name calendar, so we have to choose the same strike price.
+- [6] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) Now if you see in both call and put 249 + 224, the overall premium available is around 470, 475 for iron butterfly.
+- [6] (THEOPTIONSCHOOLofficial|komLW4INLWs) So then maybe we need to create 1 2 3 4 five sessions then accordingly we will see how to do that right spread is the whole issue Mr.
+- [6] (unknown|I2VKxnyDF30) so that you get all the calendar events
+- [6] (ThetaGainers|I4_l9hny42U) Balanced Calendar Spread Strategy | Low Risk Nifty Option Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|wsfkQPaCtFg) Put Calendar Spread | Low Risk, High profit | Intraday | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|bYmLLr7j-Wk) Immediately after converting the trade to bull put spread, the M2M loss was contained.
+- [6] (BeingTraderOfficial|xLkRRQMhsPU) butterfly strategy adjustment | no loss option strategy  | expiry day no loss strategy | BeingTraderOfficial
+- [6] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) If you take one of the recordings, obviously you are eligible for 25% discount, and if you take both the recordings, you will be eligible for 50% discount for calendar spread.
+- [6] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) Can there be general guideline for spread of a strangle?
+- [6] (learntradingwithkb|cCBYsVKiDtA) What they mean by removal of calendar spread is that you guys like what we do is you bought this week's option of this month, okay you bought the weekly option.
+- [6] (ThetaGainers|IaEjcuBNPgg) Iron Fly Option Strategy | Iron Fly Adjustment Strategy by Theta Gainers | Options Trading | ThetaGainers
+- [6] (tradehunter458|cCvbeqnKgxo) Now you can see the same candle where I have plotted the vertical line.
+- [6] (ThetaGainers|2-IE5zCbFlI) Market Trends के हिसाब से Iron Condor Strategy को Adjust कैसे करें | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|cUfJ3-6uHiM) Iron Condor Adjustment to Safeguard in Trending Moves | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) We should be very clear what are the Greek numbers, what is my Vega number, what is my Theta number, what is my Delta number to hold on to my time spread.
+- [6] (wisetrader2020|wzKl17Pe-Lw) Whoever did that would have made a small loss on call writing, and the calendar longs would have multiplied it significantly.
+- [6] (ThetaGainers|cX-V38wxSBM) Weekly Iron Fly In Bitcoin | Iron fly Strategy | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|wdSydD8R170) So, uh if I see very broadly, if I'm making a 26,000 put calendar spread at these rates, it is giving me a protection of roughly around 700 points fall.
+- [6] (wisetrader2020|J71Fg2dXpd8) If a 3120 call has been written and Ethereum is at 3140, 3130, 35, whatever , it has come in the money, so creating an iron fly there is a given, so one should definitely do it there, right?
+- [6] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) I have seen traders doing monthly quarterly calendars where they are selling monthly options and buying quarterly options.
+- [6] (THEOPTIONSCHOOLofficial|cxhX-1Gz4fw) So, either you take the 25% discount if you are iron condor member or you take uh 10% discount in case you are silver member.
+- [6] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) In calendar spread, there is no confusion at all about the strike price of both the months.
+- [6] (wisetrader2020|dBnjVJ38t0Y) Anyway, 1920 Ethereum long from 1580, yes, 1580 is what the calendar longs say.
+- [6] (unknown|s2CginCoAic) arbitrage calendar spreads and whatnot
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Any gap up in the market will immediately make your ratio spread in the money and and troubles will shoot up.
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Similarly, market is 9200, if you're getting a ratio spread of let us say 94 96 94 95 95 97 kind of.
+- [6] (wisetrader2020|oAU5kPM5UOI) Please make a full video on calendar events, or explain it live.
+- [6] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Best method to do that and eat it decay also is create some calendar spreads.
+- [6] (SEBIRegisteredNanditaRai|dlr5xdEJnvU) So, eventually, you all are in the vertical live.
+- [6] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) I have created the iron fly, but whether it has given me the desired results or not, that is something a proper training can teach you.
+- [6] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) Also, on very popular demand, we are doing a workshop on iron butterfly strategy which is happening on 26th of April from 6:00 p.m.
+- [6] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) You have done is a is a calendar spread on the upside what you have purchased 94 28 May and sell 96.
+- [6] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) Only thing we need to see that okay, whatever is the debit in this June calendar spread that we may not lose in case implied volatility suddenly goes down.
+- [6] (TradingwithGroww|dpkei1ImAsc) Straddle vs Strangle vs Iron Condor | Best NIFTY Option Selling Strategy?
+- [6] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) If we can generate a conservative 2% per month return through iron condor using proper adjustments, that adds another 20 to 24% yearly return on the same capital.
+- [6] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If even if I create this butterfly, my maximum loss is 335 rupees.
+- [6] (SEBIRegisteredNanditaRai|t9QAK9x2aSw) Nifty call credit spread is hold, 24 CE () sell.
+- [6] (Quantsapp|JeapIEDPT8c) Theta Trading With Calendar Spread | Calendar Spread Strategy | Quantsapp
+- [6] (ThetaGainers|JiyqcQcJvlQ) Calendar Spread Deployment With Adjustments in trading | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Similarly, if you are creating a ratio spread which is when market is 9,200 you are creating a ratio spread of 10,000 and 10,200.
+- [6] (wisetrader2020|JnC04-G5LhA) Let’s verify this once from the event calendar.
+- [6] (ThetaGainers|ofWlhIQ3cOQ) Secure Ratio Spread Strategy For Intraday | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (ThetaGainers|sh9YLABCgHs) It means for Iron Condor and Strangles Triangle, the market opened flat and went up, so the bullish opened flat and went down.
+- [6] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) In part two of this video, I'll show you how in past iron butterfly trades have behaved, what kind of results are achievable and what kind of things we should be careful while creating these kind of trades.
+- [6] (ThetaGainers|i1zE5fSQrWM) कम Risk ज़्यादा Profit बनाने की POWERFUL Strategy🔥☝️ | Iron Condor Strategy | THETA GAINERS | ThetaGainers
+- [6] (Quantsapp|ebqyn5kNV4k) Call Ratio Backspread Explained | 1 Sell + 2 Buy Strategy | Quantsapp
+- [6] (BeingTraderOfficial|eicbz6IYQgk) option selling hedging strategies | no loss option hedging strategy | put spread adjustment | BeingTraderOfficial
+- [6] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Any gap down in the market will definitely make your ratio spread in the money on put side.
+- [6] (Quantsapp|nLLJPOfSh_s) Calendar Spread Strategy | A Theta Play | Quantsapp
+- [6] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) You are able to create a trade in 30, 40,000 rupees, or even if you see iron butterfly, we are able to create it in in 50, 55,000 rupees.
+- [6] (ThetaGainers|7FmXCkfI05w) Safest Options Selling Strategy | Iron Fly Strategy | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) If market goes up, out of this whatever 50 60 rupees I have given, I will recover some money and my original calendar will also give me money because it is a bullish call calendar.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) There is no respite from the spread and these these can be uh bounces which can be used to trap a lot of traders, but these these can be bounces which can remain there for sufficient long period and maybe maybe there for next 5-6 days also, right?
+- [6] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) So, I'm making 1:3 ratio spread, so I will sell three uh lots of 23,000 call.
+- [6] (Quantsapp|7LzJw46mhEE) so if I see if I show you where is the peak profit in the strategy so the peak profit in this strategy happens where you have created a calendar right at 17 350.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So whenever you are getting a payoff diagram with a calendar spread, so most of the calculations are done based on what is going to happen on the nearest expiry.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Now, whenever you are do doing, let us say a call calendar spread, your best point is that market expire at the level at which you have sold the call.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Otherwise, if you have created this call calendar spread at at the money, you have created it when market is roughly around 8950 or 9000 only, then in that case the second month call option which you have purchased will not give you much of a profit.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, then initially we have created this calendar spread at a debit of 80 rupees.
+- [6] (Quantsapp|KRQHQMyQtMA) “Master Horizontal Spreads | The Secret to Profiting from Time Decay!” | Quantsapp
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) 6% So, generally we have said that, "Okay, 10 rupees is 1%." So, if you're making 60 rupees, it's 6%, but nowadays uh slightly margins have increased, but when you are creating a calendar spread, obviously the margin requirements are also not that high.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Uh That is why traders generally prefer to create calendar spreads for ATM strikes thinking that, "Okay, at the money strike gives me uh maximum bang for my money, right?
+- [6] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) So, these discussions we'll be having on 18th of April, Nifty and Bank Nifty butterflies again excellent trades on 25th of April, and then calendar spreads with multiple calendar spreads on 8th of May.
+- [6] (ThetaGainers|KZNJdYTFoMY) DRS Debit Ratio Spread For August Month Banknifty | Theta Gainers | ThetaGainers
+- [6] (tradehunter458|pW_SkZVnhRc) It has spread on Gold, and Subati sir, yes, it was at 5:40.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, again the problem is for doing proper adjustment, it's mandatory to know at least following Greek values for the What is the Greek value for calendar spread as far as delta, theta, and Vega are concerned.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) In case of diagonal spread, what you will do, maybe you will sell 9,000 call at 120 rupees of this month, and second month you will buy maybe let us say 9,300 call of 100.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If you're selling 9,000 this month and buying let us say some difference say 9,300 next month, that becomes a diagonal calendar spread.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Uh since it's a weekly monthly calendar, 600 points is uh not a bad range, but then no range is a good range, no range is a bad range.
+- [6] (ThetaGainers|kdGIe6J194A) The second thing is I can create an Iron Fly, sell both 36500 call and put.
+- [6] (THEOPTIONSCHOOLofficial|mBDojNUCqZo) Sometimes we are seeing in iron butterfly you are having a risk reward of 1:11 also.
+- [6] (THEOPTIONSCHOOLofficial|mCTuImK3WEQ) We initiated a standard call ratio spread of 1:2, where if the market stayed sideways or went down, our initial maximum profit as shown in the payoff diagram is only 135 rupees.
+- [6] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Generally what we have seen in 60 to 70 rupees you are able to buy a 200 points call spread.
+- [5] (traddervvipul|Llysak_bKPg) Long shuffle, short shuffle, butterfly, condor, and who knows what other spreads.
+- [5] (wisetrader2020|zONtBYL4gE8) Like this, it might continue in a range with bullish buyers or stay flat, and then when the shorts in the system become light, the market might give a vertical rally.
+- [5] (learntradingwithkb|OIsDy8xjbJ4) If you want to do this then what will you do, you will see a pencil like button, you will click on it, in this you will see TR Line, Info Line, Triangle Anchor, VMP, whatever you want to add, Horizontal, Vertical, whatever, you can do it, you suggest any .
+- [5] (TradingwithGroww|Rzae3gyhpwc) And market making's kind of unusual in that it's very easy to make money as a market maker cuz you're collecting the bid ask spread, but it's really hard to keep the money because you're always trading against people who know more than you do.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) So I can create uh scenarios wherein I can increase the range of iron butterfly also and in that case probability of success probability of higher amount of profit is always always increasing with iron butterfly right so which one is better which one is better.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If you have created a fairly out of the money call calendar spread and market moves up and sold call becomes zero, purchased call becomes more than whatever you have uh purchased at.
+- [5] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) By the end of this video, you will see exactly why the smartest money in the room never trades naked calls and why they trade these spreads.
+- [5] (wisetrader2020|rcKukycnxUA) Can we initiate calendar shorts if we get a retrace to the upside afterward?
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) And in addition to that, if I have something which is still working in my favor, because let us say I have few more puts which are which are in my favor, so uh definitely this becomes much better than a simple broken wing butterfly, right?
+- [5] (THEOPTIONSCHOOLofficial|LMF1_pjiv0Y) And secondly, in this iron butterfly strategy, obviously, if the market becomes unidirectional, we have nothing to worry at all.
+- [5] (THEOPTIONSCHOOLofficial|LQLYWKcGEog) Rajan says after listening from you daily this is a group of intelligent traders all of us are getting feeling that we are really into it yes all of your actually intelligent right there is no doubt in that we will adjust it and we should be trading in next one and no ships with it hopefully noisy today but this kind of iron Condor mr.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Only thing is if I'm starting with a bull call spread and instead of market going up, market goes down, then I will not at all be completing the butterfly.
+- [5] (SEBIRegisteredNanditaRai|LoOwAGkHOvQ) BSE update, let's put BSE on the chart, right, because many people are quite worried about BSE, so I am putting BSE on the chart, and a request to all of you, those who are in the vertical live , please join the horizontal live because if you have any questions.
+- [5] (wisetrader2020|96ulo4VUyzM) Yes, if you find the truth bitter, you’ll just say “don’t spread hate” to shut my mouth.
+- [5] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) We solve this problem by using calendar spreads which means selling a short-term option and buying a long-term option of the same strike to offset the risk.
+- [5] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) In this example, we have created a monthly monthly calendar spread which means sell current month and buy next month.
+- [5] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) If you need more on basics of calendar spreads, I'll definitely give an attachment in the description and I am attaching it in above cards also.
+- [5] (THEOPTIONSCHOOLofficial|t_9XPfTZ52s) I'll do a port ratio spread where I have already purchased one port and I'm going to sell few ports so that in case market goes up, I'm not losing anything.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, you can always compare various calendar spreads based on their Greeks, right?
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) First or first step also tells you what you should do so that the option spread you can change a bit and then it can pass through this test, right?
+- [5] (wisetrader2020|MH6iogmsqTA) So, the calendar long strategy is like this.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) As long as the sold call of calendar spread is having some money, I can still continue with the trade next day.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, that time if I can create a bear call spread.
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) Drop a comment telling me if you have ever traded calendar spreads before.
+- [5] (Quantsapp|N-X_1ZFkI2w) But if you want to concentrate on profit here, and you are looking for the most profitable strategy among these, then you will see the Bull Call Spread here.
+- [5] (Quantsapp|N-X_1ZFkI2w) Along with this, if I go to the first strategy, the call ratio backspread, you will see that the risk-to-reward ratio is NA.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Now, only thing is uh few questions we must keep in mind when we are creating a butterfly or an iron butterfly, what should be the widths of wings?
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) That is a decision which you need to take before creating a effective smart butterfly.
+- [5] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) You can still buy our iron condor workshop recording.
+- [5] (THEOPTIONSCHOOLofficial|NxSROw3Mic8) Basic mechanisms, Greeks, strategies for volatile markets, strategies for long-term wealth, time spreads, strategies which can be used independently or as repair trades, ratio spreads, tall swell cycle, case studies in options.
+- [5] (ThetaGainers|OIEE0z0nNyM) So I felt that if the market is moving out of this range, I should try to reduce the loss on this side, and I have taught you this when I made the Iron Fly adjustment video.
+- [5] (TRADINGCAFEINDIA|ON_Og_6q48Q) Or long iron condors these particular strategies work in low IV and low V environments.
+- [5] (SEBIRegisteredNanditaRai|ObBuHPHZOaA) BSE update, let's put BSE on the chart, right, because many people are quite worried about BSE, so I am putting BSE on the chart, and a request to all of you, those who are in the vertical live , please join the horizontal live because if you have any questions.
+- [5] (THEOPTIONSCHOOLofficial|POzg30fJQsA) We have chosen slightly out of the money calendar so that when we do monthly monthly, that also becomes almost at the money.
+- [5] (ThetaGainers|9IodHBgG8Z8) To make an Iron Fly, we have to buy the breakevens.
+- [5] (THEOPTIONSCHOOLofficial|POzg30fJQsA) But please do your own backtesting, your own due diligence before deciding which calendar spread you find to be most rewarding.
+- [5] (THEOPTIONSCHOOLofficial|mNmyajlp4EQ) So, this is a very simple beer call spread, but now in case market remains here or go goes down, obviously this trade is going to give me a good profit, but in case market really shoots up, then this can be a very damaging trade for me.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So even if you are a fresher who is trying to trade calendar spreads, can there be a calendar spread setup which can be used by a person who is not knowing so many Greeks or so many details.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) So if you are far away from the spot, you are giving some space to the market, then you can have a better ratio spread.
+- [5] (THEOPTIONSCHOOLofficial|vGKi3TIBkcg) Suppose if I give you an example, let us say you selected an iron condor.
+- [5] (ThetaGainers|9IodHBgG8Z8) We have to wait to see when it went up, because the Iron Fly will win in a down move, so look at when it went up.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) If you make double calendar the width available will be much better if you make it very strategically.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Now if you see once I have scared off the put calendar uh obviously it's a very uh good call calendar but I want a better range.
+- [5] (ThetaGainers|9IodHBgG8Z8) And the last point: never, ever cut your Iron Fly trade.
+- [5] (THEOPTIONSCHOOLofficial|pA73N_22KPs) But as of now, I would prefer that okay, I square off the whole trade because in low VIX environment, in iron fly strategy, in a fast moving market, if I'm able to extract this kind of return, wisdom says that okay, I should definitely definitely book my trade.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) It's not that okay if I'm entering the center of the calendar uh things will be better.
+- [5] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) And then it's a defined risk strategy, which means that okay, whenever I'm creating this call butterfly, I know what is my maximum risk if things do not go as per my planning.
+- [5] (ThetaGainers|4QFQ3PnohEg) If you don't feel much then simply I would like to tell you that when we Iron condors create and that one Perfection comes in the one who is as we are.
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) But generally that is why traders try to trade calendar spreads when VIX is rock bottom.
+- [5] (unknown|PbHjd0OdS_Y) But if you look at the calendar month
+- [5] (ThetaGainers|4QFQ3PnohEg) This means that Aaron Condor Slowly Slowly With Time Increase your probability of profit ok let's move on until We have nothing to do in Green October We know it fell very fast in the last So we know this market is going to fall anytime.
+- [5] (TradingwithGroww|PhvkL2LR0Sg) And the when the market is favorable, when the market gives the right opportunity, I don't do option selling, I don't do iron condor.
+- [5] (TradingwithGroww|PhvkL2LR0Sg) So if the consolidation is very sharp if it is coming back very means vertically most likely that is going to fail.
+- [5] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) If I would have maintained my previous calendar, it would have been better.
+- [5] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Again I've shown you bear call spread if you are slightly bearish if you are slightly bullish.
+- [5] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) In bull put spread what happens is you are selling a put and then you're buying a lower put and similar kind of uh uh payoff diagrams are there.
+- [5] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) So there are different adjustments through which that that trade gives you decent returns and similarly if you combine beer call spread and bullput spread that is almost the most famous strategy iron counter.
+- [5] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) So if there is a profit in that interesting spread, I will suggest book it.
+- [5] (THEOPTIONSCHOOLofficial|pA73N_22KPs) And now this is not a iron fly trade because iron fly will always have a profit at one peak.
+- [5] (SEBIRegisteredNanditaRai|Qv23bTP3u5A) I will show you, those who are in the live short vertical don't see the full screen, but yes, I will show you here that this morning, there was proper absorption at the lower zones and I gave you the trade from this zone.
+- [5] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) Here we are covering everything basics Greeks volatile market strategies long-term wealth creation strategies time spreads and four two strategies which can be used in multiple ways.
+- [5] (SEBIRegisteredNanditaRai|nkzqHBSierE) So, those who are in the vertical live and have any important query, please join the horizontal live if you have any questions, okay?
+- [5] (Quantsapp|RciuPRvhxI8) So now if I was an option trader I would have initiated something like an iron condor because that will give us a much more safer strategy.
+- [5] (wisetrader2020|AbnYzI8ZNHc) "Get lost, you idiot." Who knows what disease he will spread after drinking all that piss.
+- [5] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) Generally, in these kind of premiums, it is better to avoid a strategy like iron butterfly.
+- [5] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) What I want to show is that in this case the risk is on the upside and if if I [music] can get same kind of a credit by shifting my whole ratio spread on the upside that makes lot of sense because downside in any case there is no risk all the risk is on the upside.
+- [5] (TradingwithGroww|Rzae3gyhpwc) uh there's quite a lot of data crunching, but then it does just a spread trade in those two things.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Generally, uh you avoid creating ratio spreads with a huge debit.
+- [5] (SEBIRegisteredNanditaRai|3DnAuVxtD0s) My only request to those who are in vertical live is that if you have any doubts, confusion, or anything else, you can come to horizontal live and ask questions.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) If we can uh figure that out, I think then ratio spreads can be one of the best strategies to be done.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Because when market moves up, your ratio spread you are not at all getting any clue what to do.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Then the speed with which you can get a profit on market moments in ratio spread, that inherent advantage is gone, right?
+- [5] (THEOPTIONSCHOOLofficial|pjkP3ywFG40) And in these kind of spreads you can always see that okay, even the break even points keep on shifting slightly.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Or if I don't want to do that, when should I convert it into a butterfly?
+- [5] (Quantsapp|SDk738Ft6Xs) So in the previous video we had understood about the bullish strategies of options like a bull call spread, ratio spread and a butterfly and when exactly we can initiate them.
+- [5] (unknown|BQAPVmZC72o) thing pans out in anode vertical before they
+- [5] (THEOPTIONSCHOOLofficial|BdS4uxYfJQw) A bear call spread and a naked call sell, both are bearish trades.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, two puts if you see, this is a bull put spread.
+- [5] (THEOPTIONSCHOOLofficial|mCTuImK3WEQ) If you think a falling market means a boring month for your call ratio spreads, after seeing this video, you will definitely think it again.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Ankur says smart is rocking so today we have uh already indulged into lot of discussion okay let us go ahead and uh have a small uh difference between iron cond and iron butterfly and after that we will we will take this right so uncle says smart edge is rocking Mr.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) If you if you can calculate that and you think oh my god, this is this is very high, then I will not create that ratio spread.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Iron butterfly is when you're selling at the money position and you are buying out of the money positions.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) If you are using only call, that becomes a call condor.
+- [5] (wisetrader2020|CU0eWQ8QbHA) So let me share with you what the calendar long strategy is.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) And if you combine call and put spread, that becomes a iron condor.
+- [5] (THEOPTIONSCHOOLofficial|vGKi3TIBkcg) If it is iron fly, what is the total credit?
+- [5] (wisetrader2020|CU0eWQ8QbHA) So, the strategy I just explained, which this brother asked about—the calendar long one—buy long-term calendars and manage the risk by writing premiums.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) You see, for steady and consistent returns, we need to do iron condors, which are very good for long-term trades.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Iron condor for the sake of making adjustment can always be converted into iron butterfly.
+- [5] (wisetrader2020|CU0eWQ8QbHA) I personally would prefer my calendar long.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) If iron butterfly is giving you a loss, there can be a different method also to adjust it.
+- [5] (THEOPTIONSCHOOLofficial|m3wKRc9KcVs) Then we have sold a lower call completing the bear call spread.
+- [5] (ThetaGainers|gI5PaDCWJ-c) After selecting the range, how to hit and try the Iron Condor.
+- [5] (ThetaGainers|CsHhtVrsIkg) A vertical line means the point after which we need to perform the analysis.
+- [5] (unknown|rTVEGhbgD7Q) Like if you keep the stairs vertical or horizontal and you climb on that lattice work.
+- [5] (SEBIRegisteredNanditaRai|-OVuslKs6e8) My request to those in the vertical live is that if you have any doubts or confusion, you can just come to the horizontal live and ask questions.
+- [5] (ThetaGainers|CsHhtVrsIkg) The vertical line means that I am going to analyze the area after this point.
+- [5] (THEOPTIONSCHOOLofficial|t0MEqFxpIJM) Even if you do not know the name that is not important but we should know that okay if iron condor is converted into something else so what are the adjustments for this something else strategy?
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) In fact, when VIX is rock bottom, this is an opportunity to create calendar spread.
+- [5] (ThetaGainers|UPzAQz5oA_A) I'll fully explain it, taking into account all the scenarios that depend on when you can create classic calendars.
+- [5] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) Even in extra margin, obviously when we have added a put spread, there was more margin required.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Any ratio spread, it can be in Infosys, Reliance, HDFC, HUL, Nifty, Bank Nifty, and when you had a loss, was that the expectation when you when you have created the trade?
+- [5] (ThetaGainers|UPzAQz5oA_A) So this means you absolutely cannot create a classic calendar when market volatility could go down.
+- [5] (ThetaGainers|UPzAQz5oA_A) So, if volatility decreases from there, why should you create a classic calendar?
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) I said okay uh if if my participants do not know the benefits of calendar spread let me explain uh the benefits in today's video and obviously we what we have seen an excellent recovery in market.
+- [5] (unknown|VLR7HiKTQpc) learn this, at least do this much that if you are buying an option, then at least convert it into a forward spread
+- [5] (THEOPTIONSCHOOLofficial|V_lPUtELoP4) So, if I'm using a call ratio spread, maybe I want to use the bearishness of the market so that if market falls, I will immediately get money.
+- [5] (iofshindi|hMdaS8ceKgI) If the market is range-bound and bullish , you need to use a call spread.
+- [5] (SEBIRegisteredNanditaRai|sDHcES-G16U) And anyone who isn't seeing the full screen, if they're in vertical live, please shift to horizontal live, because that's why you might not be seeing the screen.
+- [5] (Quantsapp|W-5QYvjPn_g) Now Shlok ji, once when we talk about vertical spreads.
+- [5] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) Let us see if we would have converted this into an iron butterfly by shifting the total put spread up.
+- [5] (THEOPTIONSCHOOLofficial|hzP2t4RzYhY) On this online workshop we'll be covering basic management, Greeks, online market strategies, strategies for long-term wealth creation, time spreads, independent strategy or repair trades, toss well cycle, and in addition to other case studies a roll over case study also will be covered.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) But once I've stepped into the trade and then market making any big moves here and there, in these kind of spreads, it can be really difficult to identify or really difficult to catch that okay, oh my god, this was my risk.
+- [5] (BeingTraderOfficial|s3RkzPyQV2Q) And if you are afraid of this, I have already mentioned that you can turn it into a butterfly.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) The width of the calendar spread will always be quite low.
+- [5] (THEOPTIONSCHOOLofficial|Yr94UP8L7kw) Calendar spreads are definitely, definitely great trades, but again, we need to take few things in mind before taking spreads.
+- [5] (TradingwithGroww|YvbX_85OtTw) So today I trade a bunch of strategies which is spread across intraday short option, positional short option, index futures positional trend following, stock futures positional trend following, commodity futures positional trend following, intraday cash segment trend following.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) But only issue with these kind of trades can be in case market makes a wild move and it starts moving below this level, which is the adjusted level after adding a calendar spread, then we need to be very careful that okay, when to remove this calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Closed trade means if it is a let's say an iron condor, if it is an iron butterfly, if it's a bear call spread.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) And if possible, can you accumulate some more credit in the trade by maybe selling a extra extra bull put spread which is far out of the money so that if there is a bad reversal, then also I'm not getting trapped.
+- [5] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) Maybe okay, the trades like what we have done in smart edges, maybe maybe some iron condors and all those combo to go in your trades are okay, but normal trades that okay where you're where you're sometimes trying to utilize your Greeks and you're trying to sell some extra puts or sell some extra calls.
+- [5] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) Even if you have done any directional analysis, it has gone wrong, still we can make money in iron condor.
+- [5] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) After iron condor, calendar spread is another extremely efficient strategy.
+- [5] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) After conducting three workshops, one on iron condor, one on iron butterfly, and one on calendar spreads, I am getting lot of questions that sir, I am having X amount of money.
+- [5] (THEOPTIONSCHOOLofficial|wdSydD8R170) Adjustments as in if you have some other trade and you are breaking the break-even point, you're crossing the break-even point, then you need some adjustment trades, so calendar spreads can be great in that.
+- [5] (SEBIRegisteredNanditaRai|_ZOdNouIB2k) So, if anyone is in the vertical live, I just want to tell you one thing: if you have any confusion or doubts, please join in .
+- [5] (SEBIRegisteredNanditaRai|_ZbwsIxEmP4) So those who are in vertical live, please, they should either Shift to horizontal live if they want to ask something or have any query, right?
+- [5] (wisetrader2020|_uvLH_RzOfM) If we do this on ratio spread, it will get even later.
+- [5] (TradingwithGroww|5lNe1V50SL8) How to Sell Options Without Taking Unlimited Risk | Credit Spreads Explained | TradingwithGroww
+- [5] (THEOPTIONSCHOOLofficial|azWn10DgIU0) Not necessary that we will be using all these four strategies because it becomes very difficult if you have some iron condors also with some diagonals and then few structure trades.
+- [5] (THEOPTIONSCHOOLofficial|azWn10DgIU0) And uh from there, if VIX falls, iron condor makes more sense.
+- [5] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) A spread is a two-legged strategy where you buy one option and sell another option at the same time.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) And then, can we combine iron condor trade with something else so that the profitability increases, right?
+- [5] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) So in unidirectional markets generally you are able to make okayish profits in iron butterfly if you know the adjustments well.
+- [5] (learntradingwithkb|cCBYsVKiDtA) Meaning, even if you sold this week's option, you bought next month's option with it, then you have spread the calendar.
+- [5] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) If I am going to use a particular kind of an adjustment, then I can make that kind of iron condor.
+- [5] (Quantsapp|cYsjqQ6J_LM) I wouldn't say don't buy naked options, you can manage your risk accordingly and you can go for it, but what I would suggest is that using spreads would be a bit more beneficial.
+- [5] (SEBIRegisteredNanditaRai|ceCFjvofYDk) If you want to see the entire chart, both horizontal and vertical live are running, so please shift to the live channel.
+- [5] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) So, if you know the iron fly, that doesn't mean you will be able to trade the iron fly profitably in any market conditions.
+- [5] (unknown|pHKHCUB0wPc) And in the vertical of speciality ingredients, if
+- [5] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So, that is why it might be still showing you little bit of extra loss, but then there are ways and means to adjust this iron butterfly.
+- [5] (THEOPTIONSCHOOLofficial|wdSydD8R170) So, if I'm using only calls, so it will be a call calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) Now, when you have shifted to iron butterfly, obviously iron butterfly adjustments will come into place.
+- [5] (tradehunter458|diqnoxNvowE) If you guys are watching the vertical live.
+- [5] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) Let me repeat, we were making some returns through covered call and then we are making some returns through iron condor also using our Nifty margin plus cash equivalent.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I I really got shocked in my first ratio spread when I get a decent loss.
+- [5] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) When we say we are making the strategy only using calls, it it is known as call butterfly.
+- [5] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) We may not be actually trading a iron butterfly like this because we always want that, "Okay, the range within which the market can land, it should be pretty wide." Now, what is the difference between iron condor and iron butterfly?
+- [5] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, if we want to see some numbers, this is an old example of iron butterfly for January.
+- [5] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) All of you, please go through this iron condor strategy and then you write in the comment section when to use what.
+- [5] (Quantsapp|KA3XTUpC8hQ) So we can go ahead and simply initiate a bull call spread when we expect the underlying to move in the upside but in a slow and steady manner and when we know our move is going to take some time.
+- [5] (NiftyLivewithVivek|ers--DZBrDY) See friends, you will see this calendar like this, but we only want to see India's news, so we will select India from here, then only India's news will appear, and we can also select the impact from here.
+- [5] (abhayvarn|7VTonrRYtrc) So if you see, there are three major ones which are One is JLR and the other is vertical business.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) Here I'm not showing you any adjustment, but if you are a trained trader, you must know what are your adjustments for calendar spreads, and calendar spreads are the best trading strategies when VIX is really low.
+- [5] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) Now, Nifty ETF is the asset which we wanted to accumulate before we said, "Okay, we are trading this put ratio spread." This means that we are buying the asset at a much lower price at a huge discount and this was the game.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If market goes up, we will then complete the butterfly by taking the other three legs.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) And if you're if you're trying to create calendar spreads without using any Greeks uh you may be making profit continuously for few few weeks or few months, but uh but the but the approach is not correct.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, I can claim this that if you're doing the right adjustment and if you're checking your Greeks right at the beginning of creating the calendar spread, uh most of the calendar spreads we will we will not lose, right?
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) And in case market goes down, in case our view that okay, market should be bullish goes goes wrong, then we will not be completing the butterfly whatever money we have given to the given for the buying of all we will convert it into a ratio spread and we'll try to extract almost all the money by selling two calls it will become a ratio spread.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Diagonal spread is not taking away much money from me, but then you are creating a spread.
+- [5] (wisetrader2020|iPodUJAgxMM) Because in a calendar short, you have to do option writing.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So then you get eight to nine rolling over opportunities and you can create a decent diagonal spreads, right?
+- [5] (tradehunter458|7yYsDlFxLfc) I have to look at my schedule, content, and calendar before working, brother.
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Even if you're not having a sold call in these kind of markets, instead of doing a buying a call spread, I would like to do a bull put spread.
+- [5] (iofshindi|hMdaS8ceKgI) If the market is not positive and is negative, you should use a put spread there, okay?
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) But bull put spread will give me profit even if market thinks that okay, no no, I'm tired now and I would not want to move further.
+- [5] (TradingwithGroww|ybRdZNf7zHE) So the liquidity which we see on the screen mostly you would say that it is because of the market makers that the spreads are so tight and if the market makers are not there present in the ecosystem.
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) If we set a broken wing call butterfly, what will happen?
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Here the protection is limited protection, but the benefit is if market goes down from these levels, then definitely you hardly lose anything and that whatever we are losing from this broken wing butterfly, that can really really be captured.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Basically, there are three methods if you if you're talking about call butterfly.
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) When you are creating a bull call spread, obviously it's a debit and it's a decent debit.
+- [5] (SEBIRegisteredNanditaRai|8KdJRi8YpFo) For those in the vertical live, if you have any confusion, just join my horizontal live .
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) And and there are ways and means that okay, this broken wing butterfly can be all the loss can also be reduced if we are seeing that okay, market is going in a different direction.
+- [5] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) Now after adding the put spread on the upside the break even has shifted little bit inside but still it is quite far away.
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Even if you're not having any trade as of now, I think setting up a call broken wing butterfly would definitely definitely help to sail through these kind of markets.
+- [5] (unknown|8N1XxMEnpYk) Then one day, a rumor spreads that the
+- [5] (unknown|8N1XxMEnpYk) So, if you see, there was micro-vertical
+- [5] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) Then only I'm going to touch my call side of the calendar.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) And then I will show you a monthly monthly calendar spread, again using the same strikes.
+- [5] (THEOPTIONSCHOOLofficial|vXaDRkExMCM) So in this trade we have taken a bear put spread and then we sold a call and in case market really goes up maybe what we need to do is we need to secure off the purchased put and place a purchased call in picture in case market is going up.
+- [5] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) And in part two of that ratio spread, I have also shown you how to lock your profits in case market initially goes up and then it goes down.
+- [5] (TradingwithGroww|mwtxmTdbxBQ) When should you trade calendar spreads?
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, if I'm bullish about the market, first I will do I will create a bull call spread.
+- [5] (THEOPTIONSCHOOLofficial|wdSydD8R170) If I'm using only puts, it will be a put calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|8YWLz7Pk3es) If I do a reverse of this, then it becomes a call ratio spread and hopefully you have already seen the call ratio spread video which we did earlier.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) So, if you want to enroll for our double calendar spread strategy, you can contact the numbers given on the screen.
+- [5] (unknown|8dRTdrpIJaw) where it suddenly falls into a horizontal or vertical line, and then
+- [5] (ThetaGainers|0TjVcPno8rg) ok where can we place the buying leg Look at the debit spread and put buy.
+- [5] (THEOPTIONSCHOOLofficial|t0MEqFxpIJM) Now let us say whatever this software is giving Let's say this software I click that make short iron condor.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) In that way, I have uh I will again be locking all the possible I will be uh covering all the possible loss in the butterfly, so that it will be again become a positive always profitable butterfly.
+- [5] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, if you have done some wise trades in calendar spreads, they will give you money even in these kinds of markets, right?
+- [5] (THEOPTIONSCHOOLofficial|xDeurEQj2Ic) These kind of trades means I am using a weekly monthly calendar spread but then what is the exact name of the strategy?
+- [5] (abhayvarn|vFV745saLzw) The company is following the January December calendar, so here if we see the profit, then you are seeing the growth in the profit also.
+- [5] (wisetrader2020|96ulo4VUyzM) That's right, if you spread the message , you will grow too.
+- [5] (wisetrader2020|2Yvhh6LAGHA) Because when it falls vertically like this, everyone stays super tense.
+- [5] (tradehunter458|LzsBNH_YPPA) Secondly, if you are trading in Forex, the spread will apply , there is no doubt about that.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, you can first start with a credit spread if you feel that, okay, market can go down.
+- [5] (ThetaGainers|0TjVcPno8rg) is going to work because you told it to Calculations built into the spread It matters a lot when you go into strategy.
+- [5] (SEBIRegisteredNanditaRai|kHkr1chLyjM) So those who are in the vertical live and have any important query, please join the horizontal live if you have any questions, okay?
+- [5] (ThetaGainers|9IodHBgG8Z8) I will cover Iron Fly from the beginning, from scratch—why to build it, when to build it, what should be the setup, what the VIX should be, how and where to adjust it, and how much is possible—meaning, right to the absolute end; that's why I've named this "Iron Fly: The Final Video." After this, there is no need to watch anything else.
+- [5] (ThetaGainers|gI5PaDCWJ-c) So, first of all, if you want to build an Iron Condor, you need a put and you need a call.
+- [5] (wisetrader2020|2Yvhh6LAGHA) If you do this, then...Let's just see what the official calendar is saying.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) You can start with creating a debit spread and then complete the legs.
+- [5] (ThetaGainers|gI5PaDCWJ-c) If you are trading an Iron Condor and if you've seen the ELM video, honestly, if you trade this with one lot, it's not going to matter much.
+- [5] (ThetaGainers|9IodHBgG8Z8) If premiums are low, then what is an Iron Fly like?
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) If you have ever traded in calendar spreads, please write it yes or no in the comments below.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) You have to make lot [clears throat] of decisions in this and when to keep the calendar spread, when to adjust it, when to lock profits, everything we have explained beautifully with our framework rule-based trading course, which is on double calendar spreads.
+- [5] (ThetaGainers|2_q0ur2W52Y) You cannot escape because in a ratio spread, you are shorting V very fast and if it goes against you, it will trouble you.
+- [5] (Quantsapp|N-X_1ZFkI2w) There is a call ratio backspread, call ratio spread, bull call ladder, short put, and modified call butterfly.
+- [5] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, if market further goes down, that calendar spread will also give.
+- [5] (wisetrader2020|iPodUJAgxMM) Shyama Soni, how would the calendar short be, the one you were talking about?
+- [5] (SEBIRegisteredNanditaRai|jCjVjCTsKKo) Those who are in the vertical live, please try to switch to horizontal live if you have any questions, because I can only see chats from the horizontal live.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Sharma, even even in calls, if you are creating a ratio spread in calls also, I have seen most of the people losing money in ratio spread in call side only.
+- [5] (unknown|NSuye4EUMuI) Now, if you want to do it in the calendar month, then it is also fine that you take the whole of July.
+- [5] (ThetaGainers|9IodHBgG8Z8) Whether it's in profit, loss, or cost-to-cost, whatever it is, I will close it and then I will create an iron fly.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If market goes up, I will convert that call thing into a butterfly and I will convert that put thing into a ratio spread.
+- [5] (unknown|O1LTtWGL-Ik) And if I ask a question, how many working days are there in a calendar year?
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If market goes down, I will convert that put thing into a butterfly which is a risk-free profit locked butterfly and I will extract my premium of purchase call by converting it into a ratio spread.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Stress test is something which is very popular in manufacturing industry, but stress test is very popular in option trading spreads also when you are trying to analyze the risk of any particular option trading spread which can be slightly complex spread compared to a simple spread.
+- [5] (unknown|O1LTtWGL-Ik) To make a tree, first grow it straight and then spread it.
+- [5] (ThetaGainers|9IodHBgG8Z8) That if you created an iron fly at the right opportunity.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, we are having a butterfly in Nifty and Bank Nifty workshop, which was long pending.
+- [5] (ThetaGainers|9IodHBgG8Z8) If this has happened, it means your iron fly has become almost successful.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) So, today I would like to see if anybody has ever traded a ratio spread and had a loss in this.
+- [5] (ThetaGainers|9IodHBgG8Z8) And if you have watched my old Iron Fly videos , then it means you know well how to divide that defined risk by five.
+- [5] (ThetaGainers|9IodHBgG8Z8) So, this means in terms of losses, you never really lose anything significant in an Iron Fly.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Uh that is a common understanding that okay, we are when we are having call and put calendar spread, then it's a double calendar spread.
+- [5] (ThetaGainers|9IodHBgG8Z8) Meaning, if volatility keeps increasing, you need to use that scenario to create a greater Iron Fly at a greater premium.
+- [5] (ThetaGainers|9IodHBgG8Z8) Now, after that, how is an iron fly formed?
+- [5] (THEOPTIONSCHOOLofficial|POzg30fJQsA) And then we [music] will check the performance after few days what has happened to each of the calendars.
+- [5] (THEOPTIONSCHOOLofficial|2jwQM3Hq6FU) Call butterfly has basically four legs, but then three parts.
+- [5] (ThetaGainers|9IodHBgG8Z8) Now, I will show you how to create an iron fly ; I will first build a normal iron fly here and then explain what you can do.
+- [5] (tradehunter458|xuImS2Jdl5Y) I have to look at my schedule and calendar before working, brother.
+- [5] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, instead of that it is always always better to create spreads.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Okay, when you have made money in ratio spread or when you have lost money in ratio spread, what was what was for me?
+- [5] (ThetaGainers|9IodHBgG8Z8) When do you have to make it an iron fly again?
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) This is the time when if I know some calendar spread adjustments, I should do calendar spread adjustments, but in this case I've tried to create the trade so that even if the person who doesn't know calendar spread adjustments is still able to manage this trade.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Calendar spreads like which are long duration calendar spreads.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So if you try to trade ultra fast or fast calendar spreads obviously the skill level the knowledge level required is very fast and it is not necessary that they will be more profitable.
+- [5] (ThetaGainers|9IodHBgG8Z8) If after this process the market breaks this breakeven or that breakeven, you might remember my first Iron Fly video.
+- [5] (ThetaGainers|9IodHBgG8Z8) Worst case for an Iron Fly means VIX going up with a movement; if both happen, the Iron Fly is a waste.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So when W is low obviously if you make a single calendar the width available will be less.
+- [5] (ThetaGainers|9IodHBgG8Z8) Now look, the market fell from here; these adjustments you make in an iron fly are meant to benefit you when the market turns back.
+- [5] (ThetaGainers|9IodHBgG8Z8) Watch it again after creating the Iron Fly.
+- [5] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) If I really want to start the trade at this VIX, this is the kind of iron butterfly we will create.
+- [5] (ThetaGainers|9IodHBgG8Z8) I will not make any Iron Fly video after this because I don't know what lies beyond this, brother.
+- [5] (ThetaGainers|rVwdsR81fpo) If you don't remember the rules, I have written down all the Iron Condor rules on the side for you, which we were deploying.
+- [5] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) then only I'm going to touch my call side of the calendar otherwise I'm continuing.
+- [5] (unknown|uvqkL8gZYG4) both and then there is a spread also
+- [5] (ThetaGainers|4QFQ3PnohEg) In a high value oran condor i will speak High value with high profit What happens if the premium is higher?
+- [5] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) Call butterfly has basically four legs, but then three parts.
+- [5] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) Before going for a back testing, let us see a few features of call butterfly.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) So, if you're adding a calendar we must know what to do if market goes beyond the range of the calendar spread also.
+- [5] (THEOPTIONSCHOOLofficial|PXXlBgzvg_8) In jade lizard, we sell a bear call spread and in addition to that, we sell extra put.
+- [5] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) So if we see the last one year it is against the grain of iron condor.
+- [5] (wisetrader2020|9Lfkl7Rqv8E) So then, we have to execute an options calendar strategy on the reverse side, on the bearish side.
+- [5] (SEBIRegisteredNanditaRai|PdERFEnXz2A) So, if there is anyone in the vertical live, I just want to tell you one thing: if you have any confusion, doubt, etc., please join .
+- [5] (TradingwithGroww|PhvkL2LR0Sg) Like, just to keep it keep myself in the market, just to avoid making the mistake, I keep myself in an uh iron condor or something with a very smaller quantity.
+- [5] (ThetaGainers|4QFQ3PnohEg) We saw something in the green area I don't want to do it, even if it's Aaron Condor's.
+- [5] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) You select that okay, it's a non-directional strategy, you're doing a short iron condor.
+- [5] (ThetaGainers|4QFQ3PnohEg) is your ion condor what do we have to do just Only when we go out to the green When we go outside the green, we will take this now.
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) This generally we say calendar spread are the trades when markets move in a very very uh small way.
+- [5] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Now in instead of bull call spread if you're bearish you can have a bare put spread.
+- [5] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Now if you combine the first one which is call calendar spread with the put calendar spread it will become a double calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|9lV9U8ywFMo) So, when you're converting your naked call into sort of a calendar, then not too much money is required, right?
+- [5] (THEOPTIONSCHOOLofficial|9lV9U8ywFMo) Once the month has ended, even if I do not know how to tackle that calendar spread, although there are ways and means to tackle that also, even if I've not done, I know my loss is not very big.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) When you are you are creating a calendar spread on call side also, you're getting a calendar spread on put side also.
+- [5] (SEBIRegisteredNanditaRai|Q8lRVSSMcwM) Only then will my reputation spread far and wide.
+- [5] (unknown|9ooMiYlexwo) spread trading then moved to swing
+- [5] (SEBIRegisteredNanditaRai|9qgE8qofBz4) If you want to see the full chart, there are two lives running, horizontal and vertical, so please shift.
+- [5] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Even if your iron condor is uh totally totally in the money, still there will be no loss at least that is but we are able to get some profit after that also.
+- [5] (unknown|Qi2_xCD8pOg) spreadsheet that I created a long time
+- [5] (unknown|Qi2_xCD8pOg) spreadsheet easy enough then we check
+- [5] (unknown|pHKHCUB0wPc) ownership Which is vertical of speciality ingredients If
+- [5] (unknown|Qi2_xCD8pOg) in the spreadsheet and then you will put
+- [5] (unknown|Qi2_xCD8pOg) spreadsheet for absolutely free after
+- [5] (TradingwithGroww|rYzKmlLJJ90) It is the next day and I think it is a good time to sell iron condor.
+- [5] (SEBIRegisteredNanditaRai|4swVu3cxvIY) Ma'am, if you look at it, the Hindi calendar is the only one valid, we Hearty wishes for Guru Purnima.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Bull call spread if you think that okay you're bullish you can you can anytime keep it.
+- [5] (THEOPTIONSCHOOLofficial|rb9_Ff2xWz8) Then put calendar still have lot of scope Mr.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) If I do this, it means I am adding a put spread to my call calendar.
+- [5] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) We are not saying diagonal spread because diagonal spread if you are expert in calendar spread then that is the next level.
+- [5] (wisetrader2020|iPodUJAgxMM) About the calendar short, it's that...Let me think about the calendar short here, should we even do it?
+- [5] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) So anybody interested uh in joining a full workshop yes double calendar spreads calendar spreads are part of that workshop and then you need not join uh this webinar.
+- [5] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) So once it is identified in the chat so the question doesn't but if you have any comparisons like this was a sort of comparison between iron counter and a calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) This is always important for any ratio spread trade.
+- [5] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) So you need to write in the comment section does iron condor work or not and if you say yes it works then why and if you say no it doesn't work I have a better strategy, I have a better trade uh then you need to write okay why do you think it doesn't work.
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So, always makes uh sense to have little bit of money for calendar spreads.
+- [5] (wisetrader2020|R8RYpRh_KCw) See that spread, that looks smaller, has just one to buy.
+- [5] (TradingwithGroww|ybRdZNf7zHE) These things are still accepted by market makers but if there are holidays announced for reasons that were avoidable for example it throws all of our calculations out the window and market makers are working to earn just the spread.
+- [5] (THEOPTIONSCHOOLofficial|oxetK1dczXA) Now, if you create this kind of a spread, what will happen?
+- [5] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) It would be great if you uh plan of showing adjustments for the loss making uh iron condors was shown.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) I will be doing iron condor adjustment at a later stage, but then I will be avoiding it.
+- [5] (THEOPTIONSCHOOLofficial|hb2opXx20so) If market is rising we can bring up our put spread that will reduce the weight but that will definitely increase more credit and it will give us more space.
+- [5] (tradehunter458|RacnRdfRf7A) Those who are watching the vertical stream, if you want to watch the main stream, then go to the channel and watch it from there, the second stream is also running.
+- [5] (Quantsapp|5JHTCHh5nrk) Spread means when you combine A and B, you will get a spread here.
+- [5] (THEOPTIONSCHOOLofficial|114i6f2BtBM) You say that, "Okay, when bear call spread is giving me profit, I'm taking profit and now my bull put spread is stuck up." So, today uh if market has gone up, so maybe your bull put spread should have given you profit rather than bear call spread.
+- [5] (THEOPTIONSCHOOLofficial|RpkmjxzdksE) Now, calendar spreads, if done in particular way, can be real peace of mind trades.
+- [5] (THEOPTIONSCHOOLofficial|Adrq6tH1lqI) Or maybe if you're more comfortable, I will say best is to try with iron fly.
+- [5] (TradingwithGroww|Rzae3gyhpwc) Whereas I I think that trade is fine if you can limit your risk on each trade doing condors or putting stops in or whatever and you just do it small.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, if I again show you the weekly monthly calendar, this is the weekly monthly calendar.
+- [5] (Quantsapp|5JHTCHh5nrk) So, what we will do is we will buy the spread, and to buy the spread, we will buy symbol A and short symbol B.
+- [5] (THEOPTIONSCHOOLofficial|t0MEqFxpIJM) Now in this iron condor strategy how a sudden unexpected move has changed the strategy and it has got converted into something else as as our adjustment process is very interesting and exciting to see that okay even such a wild moment can be taken care if my adjustment process is correct.
+- [5] (THEOPTIONSCHOOLofficial|114i6f2BtBM) We'll be talking about a lot of basic management Greeks meaning and their actual usage and strategies for volatile markets, some long-term wealth creation strategies, time spreads.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Now, in case the credit ratio spread is created with a credit, then obviously we are talking about call ratio spreads, then obviously downside risk is almost downside risk is absolutely zero.
+- [5] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) Similarly, in our monthly iron butterfly workshop strategy, what we have shown that okay, if you have started with something like this on iron butterfly for a monthly trade, how can you convert into a no loss strategy like this?
+- [5] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) If you see the trade now, this trade is a bullish broken wing iron butterfly.
+- [5] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) So, you can buy both iron condor as well as iron butterfly combo at a decent discount.
+- [5] (Quantsapp|3Eb8I1c6dX0) So, as you can see here, it is suggesting a modified long put condor.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) In case there is a requirement, in case there is a big wild move on the upside, then only ratio call spread can be converted into a butterfly.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) And then obviously, butterfly adjustments can be done to reduce all the risk from the trade.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) But very very important to know when to convert the trade into butterfly so that you see, we are starting with the ratio spread and ratio spread has inherent advantages that okay, the speed of profit is pretty good depending on what kind of investment is done.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Then we will be doing everything related to butterfly only.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Ultimately, when we combine both the things, it is known as iron condor and obviously iron condor is a sum total of two credit spreads, so hence it is a uh credit strategy only.
+- [5] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Butterfly is a is a last kind of a resort when you are not able to do anything else and you need to Now, do not do not want to lose our capital.
+- [5] (tradehunter458|vvbN8-sqVQ4) Secondly, if you are trading in Forex, the spread will apply .
+- [5] (Quantsapp|3Eb8I1c6dX0) Select a put butterfly, and it can also tell you which options to sell or buy and how much profit you could make.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) Now, there is a bigger move in the market and if you see my calendar spread is giving me a decent loss.
+- [5] (THEOPTIONSCHOOLofficial|wdSydD8R170) Whereas most of the new traders are always chasing the price, trying to gamble the direction, etc., but a professional trader is always looking for ways to sell time and how to sell time the best way is time spreads.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Condor, c o n d o r is a name of a bird and so this is the generally you see this is the body of the bird, this green portion and then you have two wings of the bird.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) But, if that out of the money call calendar becomes deep in the money, then definitely the margin requirement will increase.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Now, if let us say I have done a weekly monthly calendar and I am a working professional, I cannot see the market.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, if I go after one day in monthly monthly calendar, see what is the outcome.
+- [5] (Quantsapp|CFvwuEmx52U) Long and Short Volatility and Butterfly Strategy (Marathi) | Quantsapp | Quantsapp
+- [5] (wisetrader2020|CU0eWQ8QbHA) Oops and Loves, this calendar net long is a good spread in this market.
+- [5] (ThetaGainers|gI5PaDCWJ-c) Two lots, only then will an Iron Condor be formed.
+- [5] (wisetrader2020|CU0eWQ8QbHA) So the calendar long strategy is basically that...
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) If you are very precise that okay markets will come to within this range only then iron butterfly will uh reward you like anything.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Thumb rule you should always remember in iron condor and iron butterfly adjustment.
+- [5] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) So it is always better create a ratio spread which is very very far away.
+- [5] (wisetrader2020|CU0eWQ8QbHA) I'm not expecting a sharp crash anymore , which is why calendar long is personally my preference.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) So never convert iron butterfly into iron cond.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) So always you can convert your iron cond but never never convert your iron butterfly to iron ger.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) If you're facing some uh risk, I will say take that loss of iron butterfly because loss of iron butterfly will be very small.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) But if you try to do some adjustments, convert it into iron condor and market again gives a bad move, then the loss can be substantial.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Never try to convert into any iron butterfly into iron counter as an adjustment process.
+- [5] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) If you convert iron butterfly into iron condor, that's not a great trade at all.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) But, this is the safest method if you do not know any other big adjustment methods in calendar which are slightly technical, then this is one of the safest way to start the trade.
+- [5] (wisetrader2020|CpCrZQNQQwU) As there is low liquidity and the bid-ask spread is high, how should we enter/exit as per your plan?
+- [5] (THEOPTIONSCHOOLofficial|oMges5UQhxA) So, if you have not attended the previous webinar, please go ahead and register for that calendar spread webinar also.
+- [5] (wisetrader2020|iPodUJAgxMM) A three-step option strategy is better than a calendar short.
+- [5] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) Let us now move ahead and see how this double calendar spread works and then we will see what are the adjustments required in this.
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) You can you can just one of the best adjustments in this is uh as for the levels of the market you can keep moving your calendar spread and you are always creating some good uh kind of a profit in your trade right Dr.
+- [5] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) So, I should be very careful for the call calendar side of the trade when market is dipping down.
+- [5] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) You might start with the spread, the market moves, you make an adjustment, and then you might need another adjustment a few days later.
+- [5] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Most of the time this question always comes that okay, whether we should do iron butterfly on weekly basis or whether we should be doing iron butterfly on monthly basis.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) And so that I can come to third point, which is the main thing in any option spread, especially in ratio spreads, but otherwise also in any any strategy which you are going to create, always do this stress test first.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Whatever iron condors we are talking about, it is for monthly trades because iron condor is a strategy which is a slightly long-term strategy.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) If I say create a monthly monthly calendar spread, then you can choose so many strikes of selling, so many strikes of buying.
+- [5] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, risk reward is always pretty good in iron butterfly.
+- [5] (tradehunter458|UEvGNVnu2p0) Not in the vertical stream, sir, I was just checking when I would open it today.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) You can buy our Iron Butterfly workshop recording also.
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So if w goes up that is an additional benefit in calendar spread.
+- [5] (ThetaGainers|UPzAQz5oA_A) So, we're going to discuss which calendars you can create and when, within the three types of volatility.
+- [5] (ThetaGainers|UPzAQz5oA_A) Whenever you trade those two strikes, in the next week or the next month in the calendar, you buy or sell the same strikes, sorry, you buy them.
+- [5] (ThetaGainers|UPzAQz5oA_A) So, if both strikes are the same, your spread is called a classic put spread.
+- [5] (ThetaGainers|UPzAQz5oA_A) So, let me give you a brief overview: a classic calendar spread means you'll basically sell a put here.
+- [5] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) Then in case market is not favoring you, how to protect by buying a put spread and where from you need to get that put spread money.
+- [5] (ThetaGainers|UPzAQz5oA_A) So, if you want to make this a classic calendar, what do you need to do?
+- [5] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) At what time you need to remove that calendar and stay only in the put spread, but then again reduce the risk of that put spread so that if there is a reversal in the market, which can anytime happen.
+- [5] (ThetaGainers|UPzAQz5oA_A) Look, if you want to perform calendar trading and use calendar trades, it's crucial to understand volatility, how it plays out.
+- [5] (THEOPTIONSCHOOLofficial|DURYW_Z-WIc) In our workshops and courses we give you exact rules for everything entry, exit, adjustments, how to adjust, what to adjust and we have developed three courses one in iron condor, one in iron fly, one in double calendar spread.
+- [5] (ThetaGainers|UPzAQz5oA_A) So, if you need to make adjustments, you can just go with something like an iron condor type of strategy.
+- [5] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Since we are assuming that iron butterfly was created on Friday evening, after that what has happened today?
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Iron condor, you can always say one of my legs is giving loss, one of my legs is giving profit, but once you have done the complete iron condor, you do not look at individual legs profit or loss.
+- [5] (ThetaGainers|UPzAQz5oA_A) Now, here we can sell an extra credit spread.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Ultimately, it is one trade now, one iron condor whether it is giving loss or profit, and you square off the whole iron condor or you continue with the whole iron condor or maybe you are doing some adjustment, then it's a different thing.
+- [5] (ThetaGainers|UPzAQz5oA_A) You'll learn this when I create an iron condor.
+- [5] (ThetaGainers|UPzAQz5oA_A) Basically, you can do this completely with five lots, including the credit spread sell as well.
+- [5] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Iron butterfly what we are talking about is also a short strategy.
+- [5] (THEOPTIONSCHOOLofficial|D_eYd83Q-xM) Now, if you see this is the trade wherein I have a bear put spread and I have sold extra put also.
+- [5] (THEOPTIONSCHOOLofficial|UVDXCgUaL6A) So, if you're keen in enrolling for the iron fly workshop, we have converted that recorded workshop into a course.
+- [5] (tradehunter458|yWT9pQXBshc) Whoever is watching the vertical stream , if you want to watch the main stream, you can go to the channel and watch it from there.
+- [5] (THEOPTIONSCHOOLofficial|kSwI66xxKH8) So, if you're interested in buying this course or we have two other courses, Iron Condor and Iron Fly also.
+- [5] (THEOPTIONSCHOOLofficial|UVDXCgUaL6A) What big fall, maybe because of the war thing or whatever news, but still if you're seeing, iron butterfly saved the day for us.
+- [5] (wisetrader2020|UXfSHop0HP8) So if someone has spread hatred, won't their offspring die?
+- [5] (wisetrader2020|UXfSHop0HP8) Similarly, if you spread hatred, whether you do it on WhatsApp.
+- [5] (wisetrader2020|lQR9INcJBQU) So if the crowd spreads the word that it's illegal.
+- [5] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) So, if I book both the things, now I'm left with a single calendar only, and I can try to keep the trade up to this level.
+- [5] (THEOPTIONSCHOOLofficial|vGKi3TIBkcg) If you want to trade a ratio spread so there is a provision for creating a ratio spread also.
+- [5] (TradingwithGroww|Dj7Cm_4ZrM4) So it is nothing but a short calendar.
+- [5] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) As a standard principle, generally, you don't do iron butterfly adjustment unless and until any break-even point gets breached.
+- [5] (THEOPTIONSCHOOLofficial|VuuJVsapUMI) So, what exactly is a long call calendar spread?
+- [5] (Quantsapp|W-5QYvjPn_g) Then we will deploy vertical spreads here.
+- [5] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) But then, how to handle that and at a later stage, this this risk reward, how it becomes more favorable, we will see when we will see the back testing of iron condor.
+- [5] (THEOPTIONSCHOOLofficial|E190pNpqcVM) So, whenever you're taking these trades overnight, always, always better to convert it into a butterfly.
+- [5] (Quantsapp|W-5QYvjPn_g) So, when you deploy debit spreads here, you will see the maximum amount of profit being generated.
+- [5] (SEBIRegisteredNanditaRai|q69gDJ5fpG0) So everyone who is on the vertical live, please like the stream, and if you have any major queries, please shift to the horizontal live.
+- [5] (TradingwithGroww|ybRdZNf7zHE) They do come back in line but if any option market maker is stuck in a large Vega position or a large calendar spread, it is very difficult to come out of it profitably.
+- [5] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) Normal adjustment practices say that if your upper break even point is breached uh you are going to lose in this iron condor.
+- [5] (unknown|Wkt9kog5xBQ) we do spread right right if I want to
+- [5] (unknown|Wkt9kog5xBQ) spread if the liquidity is like say less
+- [5] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) You can buy our iron butterfly workshop recording also.
+- [5] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) I will say it's not a big loss, but only thing is uh when you're doing in a weekly butterfly.
+- [5] (Quantsapp|EPTX5B1bS3k) Option Strategies aur Short Iron Butterfly (Hindi) | Quantsapp | Quantsapp
+- [5] (THEOPTIONSCHOOLofficial|komLW4INLWs) Okay, let me show you one simple trade which is as I've always been recommending uh a slight uh difference from what we say is a is a baby butterfly.
+- [5] (THEOPTIONSCHOOLofficial|hb2opXx20so) In this case when VIX is low we have received the premium but it has affected our break even points it has affected the width of the iron condor which is obviously right when V is low premiums are low.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) One thing is the ratio spread is risky and then you are again creating some more wider ratios.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, then I'll say, "Okay, I But, I still want to trade in double calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|1UXCig_5FbM) If you have not seen the basic iron butterfly video, I'm giving you a link on the top right.
+- [5] (wisetrader2020|YlvMuNueCno) Look, I also want to spread awareness and always tell people to stop gambling in the stock market.
+- [5] (wisetrader2020|YlvMuNueCno) If we want to spread awareness, these people have a team.
+- [5] (THEOPTIONSCHOOLofficial|Yr94UP8L7kw) When to trade Calendar Spread Option Trades ?
+- [5] (THEOPTIONSCHOOLofficial|Yr94UP8L7kw) So whenever VIX is low, so first thing we must keep in mind, calendar spreads are great trades when we are taking the trades whenever VIX is low.
+- [5] (THEOPTIONSCHOOLofficial|Yr94UP8L7kw) In case we are taking a calendar spread and market make a big swing, then also it is not very great trade in calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) You can see that video first and then you come to this adjustment process wherein in falling markets we are trying to save our money by adjusting the put ratio spread.
+- [5] (THEOPTIONSCHOOLofficial|1UXCig_5FbM) You can first see that before seeing this creation of iron butterfly.
+- [5] (THEOPTIONSCHOOLofficial|Z-0k1GFWmjo) And I will sell uh two calls to keep my ratio spread.
+- [5] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) So, generally, when it comes to put ratio spread, as soon as market touches this this peak, there can be multiple adjustments which should be which can be done.
+- [5] (tradehunter458|zd5wGv3d-xM) If you are watching the vertical live.
+- [5] (unknown|5Y0I8YEtYxU) calendar, but there are still options if
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) We need to understand before deploying this strategy what are the possible risks in calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) What kind of butterfly we should create?" So, if you create a butterfly in which you know that, "Okay, in case market goes beyond my break even points." These two are the break even points.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) If it's a pass part of a closed trade kind of strategies, um, again I will say iron condor or butterfly or bear call spread where you know your loss is limited, your loss is not unlimited.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) That will become sort of a diagonal spread for you which is giving you all the protection on the upside and in case market goes down on my current month position will start depleting very fast compared to the November and position but then I should be very cautious.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) If market goes up, this bull call spread will give you give you a lot of money.
+- [5] (wisetrader2020|FSw7dv1a_vU) My tech master, brother, please show me how margin is saved in calendar long.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Then you need to definitely roll it over to month end and then convert it into a monthly calendar.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Then you have to create a diagonal diagonal spread.
+- [5] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) So, if you have any stocks, you can definitely ask, and for those watching on the vertical live, the mobile view, if you have any queries, please shift to the horizontal live.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) Now, when to keep the calendar spread, when to remove the calendar spread, when to book profit in the calendar spread?
+- [5] (THEOPTIONSCHOOLofficial|gsnSHYV28cA) So when to do an adjustment, what are the rules for entering the trade, how to do an adjustment, how to lock your profits, all these things are very important and we have created a complete course on iron condor, iron fly and double condor giving all the rules very clearly.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Congrats to you if you're making a lot of money through calendar.
+- [5] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) So, in addition to basics, Greeks, volatile market strategies, long-term wealth creation strategies, time spreads, and independent and repair trades, ratio spreads, toss wells, like we are also using some historical data, some back testing for how the rollover, what we say put for put, call for call.
+- [5] (THEOPTIONSCHOOLofficial|wdSydD8R170) Calendar spread means I'm going to buy the same strike.
+- [5] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) If you are trained or if you have done any of our courses, you know what to do because we have created three different courses, one in iron fly, one in iron condor, one in double calendar spread, in which we have shown you exact entry rules, exact adjustment points, how to adjust, what to adjust, how to lock the profits, when to book the profits.
+- [5] (THEOPTIONSCHOOLofficial|pA73N_22KPs) If you're interested in enrolling for any of our courses, which are all monthly courses, Iron Condor, Iron Fly, and Double Calendar Spread, You can definitely contact us on the numbers given on the screen.
+- [5] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) First two legs, that is buy a call and sell a higher call, creates a bull call spread, which is obviously a bullish trade.
+- [5] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) And then, in any iron condor, there will be two break even points.
+- [5] (SEBIRegisteredNanditaRai|GGVa0fspfBM) Ma'am, your screen—so first, those who are in the Shorts live and want to see the full live, you join the next live, my horizontal live, you join that if you are currently in the vertical live.
+- [5] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) Bull call spread is a debit trade, means it will take away some money from the trader, but sell call will give credit.
+- [5] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) So one simple adjustment can give us a huge benefit in risk reward also and it is not that if I've taken my put spread up, then anyway I have created more loss possibility on put side.
+- [5] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) And see after few days if we convert the trade into iron butterfly, see the payoff diagram.
+- [5] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) Let us say out of three you are more comfortable in iron butterfly, then definitely you should allocate more to iron butterfly.
+- [5] (wisetrader2020|GczirWdUj4o) That's why we are going calendar long, so whenever a big rally comes, multiply a large amount.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) But if you are if you are very close to the market, try to create a ratio spread which is very very shallow.
+- [5] (tradehunter458|40hD_EZIWQI) Because right now, you can see that if I plot a vertical line from the middle, you'll see that the volume bars on the right side are quite prominent.
+- [5] (SEBIRegisteredNanditaRai|_A0k-Aotln4) I have shared the Zerodha link more than three times, I don't know if madam really looks at those ones, so Brother, for those who are on the vertical live, I cannot see the vertical live chats.
+- [5] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) If the trade goes beyond that break-even range, then also you need to know how to adjust this calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|mCTuImK3WEQ) But we said, "Let us not do it as of now because we have not used any extra funds." A, B, in case market reverses from here, we will buy that call to make it a complete bear call spread of uh two lots.
+- [5] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) That is the benefit of long range calendar.
+- [5] (THEOPTIONSCHOOLofficial|HIctEeoO3-4) This is the put butterfly one to one one buy two sell one by.
+- [5] (THEOPTIONSCHOOLofficial|_OYZ6C6br9I) I'm showing you one of the adjustments here, but if you want to know the complete set of adjustments what should be done with iron condor, you can definitely join our course.
+- [5] (THEOPTIONSCHOOLofficial|_OYZ6C6br9I) If you are interested in enrolling for iron condor course or our iron fly course or our double calendar course, you can contact us on the numbers given on the screen.
+- [5] (THEOPTIONSCHOOLofficial|_hXQ9sby6ZE) You might start with a spread, the market moves, you make an adjustment and then you might need another adjustments a few days later.
+- [5] (THEOPTIONSCHOOLofficial|HIctEeoO3-4) I will say if you're a working professional, iron fly is best for you.
+- [5] (THEOPTIONSCHOOLofficial|wdSydD8R170) I always prefer monthly monthly calendars and these calendars are very good independent trades, but they can be great trades for your adjustments also.
+- [5] (tradehunter458|5k9nCm5D1fg) If you search for US market holidays calendar, you will get to know.
+- [5] (THEOPTIONSCHOOLofficial|HIctEeoO3-4) Especially when w is low calendar spread will be more useful to you.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) And what is that smart way to create these butterfly trades and many times it is said that okay when employed volatility is low that time uh you cannot create butterflies, but uh still we can find that okay if our uh risk reward is within the desired range, there is no issue in creating butterflies even when employed volatility is low.
+- [5] (unknown|oo1ZEG32gNA) If it spreads then this system is mine.
+- [5] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) Second issue is if market is moving wildly in both the directions, then it is better to stay in the iron butterfly and then make the adjustments in such a way that, okay, wherever the market goes, you're not going to lose your money.
+- [5] (wisetrader2020|rcKukycnxUA) I was just saying that Ethereum might rise slightly tomorrow on GDP data, and there might be a net short opportunity there, so we can use a calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, again for any strategy, especially for calendar spread, if we are able to maintain markets within the green zone, chances of making profit in that strategy will be very high.
+- [5] (THEOPTIONSCHOOLofficial|HwoK_73iHOo) So, even if one strategy this person if I'm able to share that newsletter he said I did only iron condor and did iron condor for years or donkey's years he was doing only iron condor and a pretty successful person.
+- [5] (THEOPTIONSCHOOLofficial|azWn10DgIU0) Then, many of you have done our workshops, so we have shown you many structure trades or structure trades means we are doing a sort of a double or triple butterfly and protecting it with certain things.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Then we will see what is the smart way of creating a butterfly which is different from creating a straightforward butterfly what we generally do.
+- [5] (THEOPTIONSCHOOLofficial|HwoK_73iHOo) If you can just master one or two strategies and blessing in disguise is so much of volatility that iron condors are becoming very attractive.
+- [5] (unknown|I2VKxnyDF30) when the spread is also a function of
+- [5] (THEOPTIONSCHOOLofficial|azWn10DgIU0) So, broken wing I have told you that uh double butterflies or broken wing butterflies we are using a short-term trade and many times I have shared on in in a Tuesday or a Wednesday video that okay, how can you create a multiple broken wing butterfly, Mr.
+- [5] (THEOPTIONSCHOOLofficial|azWn10DgIU0) You you cannot say that okay, you can create a broken wing butterfly for a very, very long-term short-term trades.
+- [5] (THEOPTIONSCHOOLofficial|azWn10DgIU0) Like if I give you example of Deepak G is very very confident for any kind of iron condor, right?
+- [5] (THEOPTIONSCHOOLofficial|azWn10DgIU0) This is a complete comprehensive two-days workshop right from basics with Greeks and strategy for volatile markets, long-term wealth, time spread.
+- [5] (SEBIRegisteredNanditaRai|bH28XRnGDik) So everyone, those who are on the vertical live, you can also like the stream, and if you have any major queries, please shift to the horizontal live.
+- [5] (SEBIRegisteredNanditaRai|bYIlyV0wj0U) So, all those who are in the vertical live, please, they either Shift to the horizontal live if they have anything to ask or any query, okay?
+- [5] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) Although there are a lot of standard adjustments for different strategies, but you can always think a new kind of adjustment for these strategies like iron fly, iron condor, calendar spread, ratio spread.
+- [5] (tradehunter458|p4cVP35M-8g) He probably went to write it down; I'll mark the date on the calendar , this is when my luck changes.
+- [5] (abhayvarn|bjNmhXqIQvo) And if we talk about its business, then this business It works in three verticals.
+- [5] (unknown|bqchpq1n1Ec) always be uh worried about the spread
+- [5] (wisetrader2020|btFiSvZw4W4) An Iron Fly can be created so that if it doesn't move much on either side, say about a percent, then money can be made from option writing on both sides.
+- [5] (abhayvarn|6SFQS60yjBk) What happens is that in return a commission is fixed, this is your corporate fix for providing you services and you also have a spread on the secondary market, which means you get a buying selling order if in this case no other buying selling order is visible.
+- [5] (ThetaGainers|htMuQrT6z1g) The first question is, "Hey, we are putting on a credit spread." If it is here right now, couldn't it open directly down here overnight?
+- [5] (SEBIRegisteredNanditaRai|fo-Oq6pJeXM) Ma'am, if you tell me the approximate date for the live classes, I'll share the calendar, meaning the update will be posted there.
+- [5] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) What I will do I will create a particular kind of an iron condor and then one by one on that iron condor only I will show you different possible adjustments.
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So I like using it shortterm for uh increasing the profitability and long-term is uh uh that's another benefit that you can create lot of passive strategies with calendar spread.
+- [5] (ThetaGainers|gI5PaDCWJ-c) When we build a normal Iron Condor, we think we'll take a very wide range and the POP will be very high.
+- [5] (ThetaGainers|cUfJ3-6uHiM) Kyunki normal scenario pe agar main bata dunga iron condor to aap normal scenario pe to waise bhi successful ho hi jaega but adverse effect mein kaise wo achha lagega kahan pe aap usko sambhalna chahte ho wahan pe dikhaunga to thodi last tak video dekhna, theek hai?
+- [5] (THEOPTIONSCHOOLofficial|fnfUAy3laW0) So, that gives you a complete clarity on how to take care of your iron condor in different challenging situations of the market because market will never be same.
+- [5] (THEOPTIONSCHOOLofficial|cVPWgYMsd2I) So what exactly is a long call calendar spread?
+- [5] (THEOPTIONSCHOOLofficial|cVPWgYMsd2I) To find that edge, we have back-tested calendar spreads specifically in high VIX scenarios to see if the theory holds up in reality or not.
+- [5] (THEOPTIONSCHOOLofficial|ictH-0dDPB8) Vijay is saying but when FD makes much more sense in this case right where you are getting four thousand rupees for keeping your money for one month and in this case even if you are selling a ten thousand put still is it a risk-free investment it is still water is free Muslim right it is still not a risk-free investment he should keep doing iron condors this you know mr.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, if we use all four legs of call or all four legs of put, it is known as butterfly.
+- [5] (THEOPTIONSCHOOLofficial|cVPWgYMsd2I) And in calendar spread, since it's a long Vega trade, we generally want volatility to stay high.
+- [5] (tradehunter458|IsY69ytNPDg) As long as it was intact, it didn't break; once it broke, it spread, and once it spread, the logic of the trend line ended.
+- [5] (Quantsapp|cYsjqQ6J_LM) Even if you had used spreads, you could have made a decent profit.
+- [5] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) You can still buy our Iron Condor workshop recording.
+- [5] (BeingTraderOfficial|s3RkzPyQV2Q) So, basically, this will then become a butterfly.
+- [5] (SEBIRegisteredNanditaRai|crrSFyL1jrU) Those who are in the vertical live, please try to switch to horizontal live if you have any questions, because I can only see chats from the horizontal live.
+- [5] (wisetrader2020|J71Fg2dXpd8) As soon as the data comes in and if it favors a rate cut, there will be a vertical rally .
+- [5] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Somebody asked me very innocently that sir, you are selling a paid course of iron butterfly and I can easily know a lot of information about iron fly free of cost, then what is there in the paid course?
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, this becomes a put butterfly, very similar to an iron butterfly if we see the payoff diagram.
+- [5] (SEBIRegisteredNanditaRai|mpIpFqZobpg) Okay, WTI crude is forming a short-term bearish butterfly.
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So extreme I told some of the benefits but later on when uh when when I applied my mind and I saw that okay at least these seven benefits plus few other benefits are definitely there if you do calendar spread properly right welcome Mr.
+- [5] (ThetaGainers|rVwdsR81fpo) So, if any of you haven't watched the iron condor adjustment video that I posted after the first video in this series, in which I explained all the adjustments.
+- [5] (THEOPTIONSCHOOLofficial|oxetK1dczXA) Let me show you one example but with an assumption that okay, if you're doing this, you know how to handle these kind of spreads if market do not work.
+- [5] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) Fix Your Call Calendar Spread BEFORE It’s Too Late!
+- [5] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) It's not that okay, if you are entering the center of the calendar, things will be better.
+- [5] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) How to create iron butterfly, what kind of iron butterfly we should create, what are the possible adjustments, what is the whole framework, when to do those adjustments.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) If you want to create a put butterfly, put butterfly would mean selling two strikes, selling two lots of a single strike, buying a lower strike, buying upper strike.
+- [5] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) Because today morning, we received a message from a very close participant who was always participating in our workshop that you have not marketed your iron condor workshop very well, and that is why I have missed it.
+- [5] (THEOPTIONSCHOOLofficial|26FHXZ_coLE) So this is one of the rare call ratio spread in which market never cooperated with us, but ultimately the trade structure and the changes, small, small changes what we made still gave us a fairly good profit in a falling market.
+- [5] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) And then, I will add put side butterfly also.
+- [5] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) Even if you are a full-time trader, maybe one portion of your capital can be deployed in that iron butterfly, which definitely gives you very good returns.
+- [5] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) And if you wish to join our iron butterfly workshop you can contact us on the given numbers.
+- [5] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) If you want to if you are not iron condor participant, you are not a silver member, what you can do is you can become a silver member, join this workshop.
+- [5] (THEOPTIONSCHOOLofficial|xDeurEQj2Ic) And this double condor spread you can use when weeks is higher when weeks is low, but prerequisite is that you should know what will be your adjustment plan.
+- [5] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) So, both are both are calendar spreads but generally when you are buying you see you need to spend less money on less money on buying compared to what you're doing on selling.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Uh that is the general understanding that we are having a uh calendar spread on call and put, then only it becomes a double calendar Any pair, which can be two pairs, which is more than one, makes it a double calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) This happens when we only know the concept of iron fly, but we do not know how to adjust iron fly.
+- [5] (THEOPTIONSCHOOLofficial|dsU0mgZhIvA) So, what I will do, I will modify my iron condor in such a way that okay, if market will go down, I am not at all bothered and still for a very wide range, I can make a very good profit.
+- [5] (THEOPTIONSCHOOLofficial|dsU0mgZhIvA) Now, if you see what I have created, this is known as modified iron condor or modidor.
+- [5] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) Not much margin is required because in your iron condor, you can square off one of your positions which is giving you profit and then add on another strategy.
+- [5] (THEOPTIONSCHOOLofficial|dsU0mgZhIvA) If I have done the same iron condor in a very standard site, obviously, I would have been required to do some adjustments so that any loss on the put side would have been nullified.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) When first time I lost money in ratio spread, it was a big shock for me.
+- [5] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) If you're interested in enrolling for any of our courses, which is iron butterfly or iron ponder or double calendar spread, you can contact the numbers given on the screen.
+- [5] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) Setting up the trade for covered call and then for iron condor.
+- [5] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) And most important component, how to adjust the iron condor when market becomes volatile.
+- [5] (THEOPTIONSCHOOLofficial|r4X5xfh0jrY) If you're interested in enrolling for Iron Fly course or Iron Condor and calendar spread course, you can contact the numbers given on the screen.
+- [5] (THEOPTIONSCHOOLofficial|eHSmuvu5lLI) So this is a call butterfly and if market goes up, it can give me a decent profit.
+- [5] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) So for those on the vertical live, if you have any queries, that's fine.
+- [5] (THEOPTIONSCHOOLofficial|vGKi3TIBkcg) If it is iron condor, what is the total credit?
+- [5] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) When we say when we are making a strategy using only puts, it is known as put butterfly.
+- [5] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) But, when I am using both call as well as put, then it becomes a iron butterfly.
+- [5] (unknown|uvqkL8gZYG4) it's better to spread right you buy one
+- [5] (Quantsapp|KA3XTUpC8hQ) So once I sell it, it becomes like my bull call spread.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) That is when you're initiating an out of the money call calendar.
+- [5] (Quantsapp|KA3XTUpC8hQ) So that was a bull call spread wherein we try to initiate this strategy when we expect the underlying to be slightly bullish but when we expect the move to happen very slowly wherein we are not expecting the move to happen very quickly.
+- [5] (wisetrader2020|ukTzfVb_xO4) Otherwise, at the story level we are at , a calendar long is a good strategy.
+- [5] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, when you should use iron condor strategy, when you should use iron butterfly strategy and which one you feel is more comfortable for you to trade.
+- [5] (ThetaGainers|htMuQrT6z1g) So that’s why, if you keep a credit spread with you, the credit spread also gives you peace of mind.
+- [5] (THEOPTIONSCHOOLofficial|-Yt7eH822p0) But then if you do proper adjustment, at least you can ensure that okay, you are not losing any big money even in a bi-weekly iron fly.
+- [5] (NiftyLivewithVivek|ers--DZBrDY) When we search for the economic calendar on Sensibull, all the news appears there .
+- [5] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) Convert your bull call into a call ratio spread and try to make it a zero loss date even if there is a fall.
+- [5] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) Obviously, when market will fall, put calendar will come into action, and bull call spread will definitely make some losses, right?
+- [5] (ThetaGainers|gI5PaDCWJ-c) Converting an iron condor to an iron fly, how to control it after that, and how to control the iron condor alone, you will see everything in that video.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) You cannot just go ahead and blindly make these strategies because I have seen people getting convinced by a lot of double calendar spreads and then ultimately making heavy losses in markets, right?
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, that's why again and again I'm saying uh your your know-how of Greeks and their adjustments should be sufficiently good if you want to really use these calendar spreads, diagonal spreads, or double calendar spreads, right?
+- [5] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) And if we if we check, put calendar is giving me decent money because market has gone slightly on the downside.
+- [5] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) So one of the best adjustments in this case when market enters into the third zone danger zone is convert the whole trade into broken wing butterfly or butterfly depending on where is the market.
+- [5] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, it's always better in such a situation trade in spreads only and I will recommend calendar spreads are our best trades because what is happening VIX is also going up and markets are moving also.
+- [5] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) We are allowing markets to go up and down, then we are doing the second third leg or then we are completing the butterfly by doing the other legs also.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Beyond that payoff diagrams may not be very useful when you are doing calendar spreads, right?
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) And most of the time, you see unless and until we are talking about diagonals, uh these time spreads most of the time are net debit strategy.
+- [5] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) >> [snorts] >> Now, if you see once I've squared off the put calendar, uh obviously, it's a very uh good call calendar, but I want a better range.
+- [5] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) But at the time you're getting a bull call spread and then you're removing one of the calls, again it is it is a slightly dangerous mindset.
+- [5] (abhayvarn|7VTonrRYtrc) If we look at its four verticals, then which one is your commercial vehicle, after that your passenger vehicle, your Jagger Landrover and whatever you have, it does vehicle financing, that is, Ahua also gives loan etc.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) But, suppose This will This will happen if you have created an out of the money call calendar spread, right?
+- [5] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, if you know how to run these spreads, most of such situations you can get out of.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) You need to be very very careful about uh volatility when you're creating a calendar spread.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Then only uh these calendar spreads you can know the actual depth of these calendar spreads.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Then you may not be creating simple calendar spreads, you may be creating reverse calendar spreads.
+- [5] (wisetrader2020|7cqG51MZzEs) I’m saying, even if you put a fourth-grade dropout in his place, they wouldn’t know anything else; he only knows how to kill, cut, and spread hate .
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) In case of diagonal spread, what you're trying to do is then the diagonal spread becomes slightly directional.
+- [5] (THEOPTIONSCHOOLofficial|yMi7R9dOpaA) And see after few days if we convert the trade into iron butterfly, see the payoff diagram.
+- [5] (hiteshnanwanilive|7qmBkkqNlD4) Trouble spreads fast when you all sit at the exact same spot, so keep that in mind.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Then you are creating a spread.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If you're doing a call uh call diagonal spread, then downside risk is zero and upside risk is is pretty high, right?
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Second choice which is slightly less costly is instead of buying a a call only buy a call spread.
+- [5] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Diagonal is when you're keeping a distance, when you're keeping a spread between your sold call and purchased call.
+- [5] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) Next day, okay, now market has again gone down and when market starts falling like this, definitely a call calendar spread which was out of the money will definitely be challenged.
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So in a call spread what you do you buy a call and you sell a call.
+- [5] (wisetrader2020|-agb3UHv4s0) It’s straightforward: if you spread so much Hindu-Muslim hate, then obviously the Muslims will vote against you.
+- [5] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) So, what can we do uh when we are trading with a iron condor?
+- [4] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) In case my call calendar which is at 25,500 gets breached by more than 150 or 200 points.
+- [4] (THEOPTIONSCHOOLofficial|rRTvtK4mNUE) All these things we have explained very well with 12 months of actual back testing on real data in our workshops which are for calendar spreads, which are for ironfly, which are for iron condor.
+- [4] (Quantsapp|kQgD4sXwYmA) Options Trade Recommended on 10 August 2022 by Mrs.Tina Gadodia for #IGL #bullcallspread | Quantsapp
+- [4] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) Now on 27th of January market is at 26,188 and let's say I try to make a calendar spread.
+- [4] (ThetaGainers|OIEE0z0nNyM) Basically, I placed an Iron Fly from the very beginning, and you won't believe that since the time I placed it, we are up by about 1500 points.
+- [4] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So earlier put calendar is 24,500 market has crossed 25,500.
+- [4] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) It is still not breaching my call calendar by 200 points.
+- [4] (SEBIRegisteredNanditaRai|PaLmkc7iV18) WTI Crude bearish butterfly harmonic pattern about to complete, allowed upside 82.8.
+- [4] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I think many people do not understand the risk, especially in in in these kind of spreads where the ratio is more than 1:1.
+- [4] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) Iron condor butterfly is 2 hours 2 days and calendar spread double calendar spread is 4 hours on one day only.
+- [4] (tradehunter458|37NPjXISkxE) Because of the spread, booking 1: 1.5 gives you a 1: 1 reward.
+- [4] (BeingTraderOfficial|waD26XezF0M) Look, you can keep an iron condor in Jiffy Broking for ₹ 30,000.
+- [4] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, sometimes just converting 1:2 ratio spread into 1:1.5 is sufficient.
+- [4] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) Now let us see this example where 1 is to2 ratio spread is made and a break even point is 1,500 points away from the spot.
+- [4] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) And in this iron condor your investment is important investment which this obstra is showing and this is almost 90% correct that there can be few,000 rupees here and uh there so 41 42,000 rupees investment your max profit is around 4,000 which is around 9.5 to 10% and your loss is also around 3500.
+- [4] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Whatever you earn from iron condor in 3 months, you can do that in iron butterfly in 1 month also.
+- [4] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) In case my call calendar, which is at 25,500, gets breached by more than 150 or 200 points, let us say market closed at 25,700.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, that 1,000 points is the width of iron condor, that is the you can say width of that green box what we have seen in the payoff diagram.
+- [4] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) Can This Nifty Iron Butterfly Survive an 800-Pt Fall?
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) This monthly monthly calendar is giving me 990 rupees.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Same iron condor can have a width of 1,500 points, but wing size is 100 points only.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, in this case, wing size of iron condor is 100 points.
+- [4] (ThetaGainers|gI5PaDCWJ-c) A perfect Iron Condor means I want you to create a 1: 1 Iron Condor.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) 100 into lot size will be the extra requirement for 200 points iron condor.
+- [4] (ThetaGainers|Y6UFb7ZkXEA) Advance Debit Spread | ThetaGainers | Lesson 5 Masterclass 2023 | English Subtitle | ThetaGainers
+- [4] (unknown|Yf4v48VG-CM) $8 spread where else is going to show
+- [4] (THEOPTIONSCHOOLofficial|mAf_G2euIVI) I'm not saying there will be 20 adjustments, but maybe with two to three to four adjustments, which are very simple adjustments, basic level adjustments of calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) All the participants of our iron condor workshop will get 25% discount.
+- [4] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) Margin required for a standard iron butterfly is roughly 70,000 rupees depending upon volatility.
+- [4] (wisetrader2020|711gkQyvxWI) You'll get a tiny loss, just a little bit; and the 10 lakhs in the calendar option, a month away, will double or triple, 49,000.
+- [4] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Maybe maybe another 14,100 14,300 kind of call spread can be created.
+- [4] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) And anybody who is a super smart edge member on covered call and diagonal double diagonal spread workshop will get 40% discount.
+- [4] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, that will that may give me 200 rupees profit and this broken wing butterfly can take away 40 rupees from that.
+- [4] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Compared to a ratio spread which you have done which is which is something like 94 90 96 or or 95 97 kind of thing.
+- [4] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, that becomes a special lizard, which we are going to discuss in this iron condor and lizard strategy, which is on 16th of January.
+- [4] (THEOPTIONSCHOOLofficial|LMF1_pjiv0Y) Nifty Iron Butterfly Strategy | How to Lock Profits & Build ₹1 Lakh/Month!
+- [4] (THEOPTIONSCHOOLofficial|qR76MM0k-jo) This Batman strategy I'm going doing as 1:2 ratio spread.
+- [4] (ThetaGainers|LgI3TLiTBtk) देखो, >> So just the creation what I'm showing you that is 45 DT to 15 DT Iron Condors I'm showing you.
+- [4] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) This trade is giving me 21,000 rupees 700 rupees as a profit, whereas overall loss in my Reliance iron condor is much lesser.
+- [4] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) We initiated the calendar spread with a massive range of,400 points.
+- [4] (wisetrader2020|2Yvhh6LAGHA) Once this high is crossed , 3100, we’ll see a vertical rally.
+- [4] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) One is on iron condor and butterfly, which is on 19th and 20th of September.
+- [4] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) My call calendar is 25,500 and market is touching that.
+- [4] (Quantsapp|N0DQOBomupQ) Clicking on the calendar, I can select October 9.
+- [4] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) I have given you example wherein in put butterfly, the width of wing is 200 points.
+- [4] (tradehunter458|NgMT1pHA6ME) Just Feel 79, those watching the live vertically, I mean the ones watching the screen live, the vertical one, please put your names in the chat box, I don't know because your usernames are different.
+- [4] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) Option Buying Strategy | Calendar Spread Strategy in LOW VIX (2026) | THEOPTIONSCHOOLofficial
+- [4] (unknown|O1LTtWGL-Ik) 87 SMEs have been listed today in this calendar year.
+- [4] (unknown|O1LTtWGL-Ik) And in this calendar year, this average is already running at 45-46 crores.
+- [4] (ThetaGainers|OIEE0z0nNyM) So, what I wanted was to reduce my loss on the right-hand side of my iron fly, because the loss on both sides was actually around 13,000 each.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) The weekly weekly calendar is also giving me 930 940 rupees, right?
+- [4] (ThetaGainers|9IodHBgG8Z8) So, you created another Iron Fly at 20.
+- [4] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) Still, this put spread is in a small debit which is around 50 to 60 rupees debit which is okay.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, we are going with 24,700 for all weekly weekly, weekly monthly, [music] and monthly monthly calendar.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) And this calendar [music] gave us a profit of around uh 1650.
+- [4] (ThetaGainers|9IodHBgG8Z8) Many people will ask, "Sir, the VIX is at 13 right now." Why create an iron fly now?
+- [4] (ThetaGainers|9IodHBgG8Z8) But don't think for a second that this Iron Fly can be placed right now at 13 weeks .
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) >> [music] >> And the widest is monthly monthly calendar, which is giving us 1030.
+- [4] (ThetaGainers|9IodHBgG8Z8) I have a time period; today is 21st August, and I am talking about a 30th September Iron Fly.
+- [4] (THEOPTIONSCHOOLofficial|qR76MM0k-jo) Our silver members qualify for 10% discount and all our iron condor participants will get 25% discount.
+- [4] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) Our next calendar spread workshop is happening on May 24th.
+- [4] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) But again, as I said, for commercial reasons also, we cannot give everybody 50% discount on calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So this is not necessary that I will be starting the calendar spread from 1st July.
+- [4] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So what I will do I will scare off this put calendar because the price available for sold put is only 82 rupees whereas the call is 442.
+- [4] (THEOPTIONSCHOOLofficial|rUq9H28DWQc) We are conducting an iron butterfly workshop on 26th of April.
+- [4] (wisetrader2020|9Lfkl7Rqv8E) See, Deep, put premiums are so low, how to take a counter iron fly reverse trade, 3000 PE is now at 24, and 30 will be 178.
+- [4] (THEOPTIONSCHOOLofficial|fE_yV1oThPY) So in iron condor workshop we have shown how to create the trade, what is the framework and how to do the adjustments, what kind of margins are required and we have shown you 12 back testings and we have recorded these workshop.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) This trade is showing me a good profit of 948.75 rupees, which is definitely good for a calendar.
+- [4] (wisetrader2020|9Lfkl7Rqv8E) There's also a calendar strategy in option writing, so the 3020 put premium is at 30-31.
+- [4] (wisetrader2020|9Lfkl7Rqv8E) Options calendar strategy, I am human, and getting a 30%return on capital stress-free.
+- [4] (THEOPTIONSCHOOLofficial|PXXlBgzvg_8) 2nd Option Trading strategy | Bull Call Spread | #shorts |  #theoptionschool | THEOPTIONSCHOOLofficial
+- [4] (THEOPTIONSCHOOLofficial|PXXlBgzvg_8) You're just taking a 50 points bear call spread.
+- [4] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) A similar crawl to this strategy can be a put calendar spread also which again is very similar in nature and require less than 20,000 rupees.
+- [4] (ThetaGainers|4QFQ3PnohEg) It's here, let's go on March 29, I am Aaran I can make a condor quickly gone ok hyde let's see what's made Sale of 4400 is 39 600 500 points away 500 Point away someone has become absolutely perfect No problem, I'll show you this too Let's look at this while we're inside the green.
+- [4] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) In fact only be call spread bullput spread because we have taken a higher distance of 200 points are requiring more than 20,000 rupees.
+- [4] (THEOPTIONSCHOOLofficial|mBDojNUCqZo) By making 20 rupees per month on a strategy like iron condor, which for 20 rupees can be pretty wide also.
+- [4] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) And another thing we have kept that okay, as soon as I'm able to get 50% of profit, suppose I have picked up 50 rupees as a credit in this iron condor.
+- [4] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) Anybody who has attended a previous workshop of iron butterfly or iron condor will be eligible for 25% discount.
+- [4] (Quantsapp|QPD5OYSbAW8) Vertical spreads / Directional spreads | Module 2 Chapter 4 | Quantsapp
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) Slowly slowly, I moved to 1:2 and now I do a very different kind of ratio spreads.
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) In today's video, we will see how to sail through 1:3 ratio spread on call side.
+- [4] (THEOPTIONSCHOOLofficial|R4UdZmJ3wDs) In addition to iron condor, we have also done iron fly and double calendar spread, which are also explained step-by-step with 12 months of back testing.
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) Also, I'm leaving you uh with a video on 1:2 ratio spread so that you can yourself compare what is the difference between 1:2 ratio spread and 1: 3 ratio spread.
+- [4] (THEOPTIONSCHOOLofficial|RI-x_iDVVXw) Our silver members qualify for 10% discount, and all our iron butterfly participants will get 25% discount.
+- [4] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Suppose you are creating a 95 97 call spread and you have created 1:2.
+- [4] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, I can I can trade uh 8,000 8,000 8,800 8,800 calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|S6_628dPWYM) Low Risk Nifty Put Condor | How 2 Adjustments Locked Zero Loss!
+- [4] (THEOPTIONSCHOOLofficial|t_9XPfTZ52s) Just see how I am going to decide whether I am going to do 1:2 ratio spread or 1:3 or 1:4 or 1:5.
+- [4] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) I will create an iron butterfly at center with 24,700.
+- [4] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Now, the width of this ratio spread, 18,350 minus 18,100, so we have given a width of 250 points.
+- [4] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) We are conducting a calendar spread workshop on 24th of May.
+- [4] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Now, ratio spread generally you go for 1:2.
+- [4] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) The margin requirement for 1 is to2 put ratio spread in nifty is approximately 1.3 lakh rupees.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) But, with 300 400 points movement, my monthly calendar, which is monthly monthly calendar, will not move to the red zone.
+- [4] (THEOPTIONSCHOOLofficial|BdS4uxYfJQw) For making 2% on deployed capital, you need 2,700 rupees profit in naked call, whereas only 700 rupees profit in balanced bear call spread.
+- [4] (THEOPTIONSCHOOLofficial|BdS4uxYfJQw) Now, in this bull call spread, we had a break-even point of 25,852.
+- [4] (THEOPTIONSCHOOLofficial|BdS4uxYfJQw) We added one lower bull call spread and brought the break even point down by 60 points.
+- [4] (THEOPTIONSCHOOLofficial|SVymeAnnwT4) Our silver members qualify for 10% discount and all our iron condor participants will get 25% discount.
+- [4] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Suppose you're creating a bull call spread, you're buying you're buying let us say 9,500 and selling 9,600 and 9,700.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, 100 is the maximum gain for which I'm trading this iron condor.
+- [4] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) It will be a 50-point width iron butterfly in Nifty 50.
+- [4] (BeingTraderOfficial|TPWIkHLb-zs) Simply understand that it takes 2 to 3,000 to create a put spread or call spread in intraday, guys.
+- [4] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) Mostly this kind of iron butterfly will be available at anything between 4 rupees to 6 rupees to 7 rupees.
+- [4] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) So, this is my 1:3 ratio spread.
+- [4] (Quantsapp|04Nw09XoKA8) F&O PE CHARCHA || Episode 20:What is Bull Call Spread?
+- [4] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) Not only we have given you the framework, but we have shown you 12 months of actual simulation for double calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|vXaDRkExMCM) My debit in the put spread is approximately 32 and this call has given me almost 30 rupees one or two rupees this has taken.
+- [4] (tradehunter458|l_Q61aS4Eec) And it will come to 320; it will come because of the spread, booking 1: 1.5, you get a 1: 1 reward.
+- [4] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) By 6th January, market has moved slightly on the upper side, but as of now the iron condor is not giving us any profit or any loss.
+- [4] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) In the process we are getting almost 19 to 20 rupees and now this is our new iron condor.
+- [4] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) We will just bring both the strikes 100 points down so that we are having a very neutral kind of a calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) Now this calendar spread is taking around 68, 69,000 rupees as a margin.
+- [4] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) Here I have spent in buying this put spread, I have spent around 47 rupees.
+- [4] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) Now taken a example from uh past it which is basically a monthly calendar wherein on 1st September created this trade I sold a 24,700 call of month end of 30th September and as the calendar spread changed at 24,700 call of next month which is 28th October.
+- [4] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) The put ratio spread taken on 1st April was profitable on 3rd April.
+- [4] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) It's not 1:2, it is 1:3 ratio spread.
+- [4] (wisetrader2020|UXfSHop0HP8) How much hatred they have spread in the last 10 years.
+- [4] (tradehunter458|DghFKgtyr-M) It's not 70, it's 110 watching, the other one is a vertical live.
+- [4] (THEOPTIONSCHOOLofficial|VTqqrnDeDU8) So, overall, what I have done is I have added a 500 point bear put spread in the trade.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) My risk reward is better in 100 point iron condor.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) And margin required for 300 iron condor is this much.
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, this butterfly gave a loss of 1895.
+- [4] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) 30 minutes, okay, still there only and uh market is very well within our calendar spread.
+- [4] (unknown|Wkt9kog5xBQ) than 100K right usually the be spread
+- [4] (unknown|XTi9SOXFVN8) market over the last 45 days calendar
+- [4] (THEOPTIONSCHOOLofficial|XiWT2UoGzu4) Our silver members qualify for 10% discount and all our iron condor participants will get 25% discount.
+- [4] (ThetaGainers|Y6UFb7ZkXEA) What date is it now 21st October so we Be it either 26th October or 1st November Can but let's go with first November Because you will get better premium and Debit spread is market going down So what we do is we debit the put side.
+- [4] (Quantsapp|Ecb3u7Si8wU) Bull Call Spread Explained in 50 Seconds 🔥 | Best Bullish Option Strategy for Beginners | | Quantsapp
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, this is how uh weekly trade uh with 300 points wings of iron butterfly is traded and how it has been.
+- [4] (wisetrader2020|qoE9qUB8Ues) My Monday Trades - Options Calendar | Stock Market | Crypto | NIFTY | Bitcoin | ETH | Wise Trader | | wisetrader2020
+- [4] (THEOPTIONSCHOOLofficial|0GhtFBSuYjg) Now, my ratio spread is converted into 1:3.
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, 300 points is is an ideal iron butterfly whether you're doing it for weekly or monthly.
+- [4] (unknown|Yf4v48VG-CM) 1015 spread right now on smci making it
+- [4] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) And second workshop, we will be covering four vertical spreads plus combo 42 plus toss toss, both of them are passive income strategies.
+- [4] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) That is already removed, so I cannot keep my bear put spread and keep a risk of 43,000 rupees.
+- [4] (THEOPTIONSCHOOLofficial|5Ts2JxcvQHI) So, I'm keeping a little bit of extra premium on call side by shifting my bear call spread with a gap of 150 points rather than 100 points.
+- [4] (THEOPTIONSCHOOLofficial|pjkP3ywFG40) We need to close it on 23rd Feb by latest because on 24th Feb we will not get the margin benefit of calendar spreads, right?
+- [4] (THEOPTIONSCHOOLofficial|0GhtFBSuYjg) In Iron Condor workshop and in Iron Butterfly workshop, we have shown how to create the trade, how to execute the trade, how to adjust the trade, and we have also shown 12 months of back testing.
+- [4] (wisetrader2020|FSw7dv1a_vU) Even at 1800, sir, Vivek Bhai, let me explain the calendar strategy in 5 minutes.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Market is at around 24,659 and uh we have created a calendar of 24,000 700.
+- [4] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) With a 50 points gap and sometimes even even 100 points gap bull call spread can be added in 15 to 20 rupees.
+- [4] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, ideally the equation is that okay, in case market tanks down from here, my spread will give me 100 150 rupees profit.
+- [4] (TradingwithGroww|ybRdZNf7zHE) So so simply speaking what a retail trader is looking at the bid spreads which is let's say in nifty it is very tight maybe 5 pesa or even 10 pesa.
+- [4] (ThetaGainers|FZRFbOrI7ug) 29th December humne chuna hai hamare is ratio spread ko create karne ke liye.
+- [4] (THEOPTIONSCHOOLofficial|0GhtFBSuYjg) So, in this Iron Condor workshop, we have shown 12 months of back testing for Iron Condor, and we have shown how to adjust the trade properly.
+- [4] (THEOPTIONSCHOOLofficial|5_8wFjvzyYM) All silver members will get 10% discount and all iron condor participants will get 25% discount.
+- [4] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) What can be done for a 12,000 call sold to adjust an iron butterfly?
+- [4] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) Diagonal double diagonal spreads, 26th of December.
+- [4] (THEOPTIONSCHOOLofficial|pA73N_22KPs) So, stick to me for 10-15 minutes and I will show you different variation of this iron butterfly also.
+- [4] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Master Calendar Spreads: 7 Benefits for Monthly Income | Option Selling | Trading Strategy | THEOPTIONSCHOOLofficial
+- [4] (unknown|GCmcthnCt8k) should see a strong 2027 calendar return
+- [4] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) Since market has gone up and we are not booking our profit, we can shift the put spread put spread up by 200 points.
+- [4] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) In the trade we know we had a bull call spread wherein we had purchased 56,500 and sold 57,000.
+- [4] (wisetrader2020|GczirWdUj4o) Calendar spread option strategy #optionstrading #optiontrading | wisetrader2020
+- [4] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) Let us say I am I'm somebody with 10 lakh rupees and I want to trade iron butterfly for 25th November.
+- [4] (THEOPTIONSCHOOLofficial|_OYZ6C6br9I) Overall 7-8 calendar days have passed and there is no big move in the market.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) calendar spread workshop, which is happening on 24th of May.
+- [4] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) And now, this has become a 1:3:2 sort of a butterfly for me.
+- [4] (SEBIRegisteredNanditaRai|aDMez3G2RcQ) Booked 16 gain on bear call spread, I created the position yesterday.
+- [4] (unknown|5mnwWOtgys0) of calendar year 2020 sorry 2022 I
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Anybody who has attended a previous workshop of Iron Butterfly or Iron Condor will be eligible for 25% discount.
+- [4] (unknown|1d4D8rcPZBE) rupee terminal spread over 3 years works
+- [4] (THEOPTIONSCHOOLofficial|hBwigwUEn7U) So, this becomes 1:4 ratio spread.
+- [4] (SEBIRegisteredNanditaRai|5xC-F9OCGyk) Those in the vertical live also, please write—yes, and everyone please like the stream, 81 people are watching and there are only 55 likes.
+- [4] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) We are doing a calendar spread workshop on 24th of May, which is online.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Both the calendar spreads will require around 35,000 rupees.
+- [4] (unknown|I2VKxnyDF30) hasn't become 30; the spread is still 10
+- [4] (THEOPTIONSCHOOLofficial|bYmLLr7j-Wk) So, on 4th November, we have modified the trade from naked put to a bull put spread.
+- [4] (unknown|IDLCzyWMJTc) these are the Nifty 50 best performer by calendar year 24.
+- [4] (hiteshnanwanilive|IEeWIxF4rL0) $ 20 running on Eth Iron Fly, what should I do?
+- [4] (THEOPTIONSCHOOLofficial|bwLaGtjqsKs) So, that becomes 1:2 ratio call spread.
+- [4] (TradingwithGroww|c0YDkmdzPc4) Complete Guide to Ratio Spreads in Options Trading | What 15 Years in the Markets Taught This Trader | TradingwithGroww
+- [4] (THEOPTIONSCHOOLofficial|rRTvtK4mNUE) Low Risk Nifty Calendar Spread | 1 Simple Adjustment to Save the Trade!
+- [4] (ThetaGainers|6ZewWcBKa8c) $ 648, $ 648 and a few cents of a spread.
+- [4] (Quantsapp|Ii7FuEAZFHk) Option Spreads |  Module 2 , Chapter 3 | Quantsapp
+- [4] (ThetaGainers|0TjVcPno8rg) Debit Spreads | Option buying strategy | ThetaGainers | Lesson 4 Masterclass 2023 | English Subtitle | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) 27 So again I'm coming back to my original iron condor.
+- [4] (THEOPTIONSCHOOLofficial|cVPWgYMsd2I) Reality number one, the margin requirement is roughly around 34,000 per lot of calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, weekly monthly calendar on day two, it is giving me 1,023 rupees.
+- [4] (unknown|pHKHCUB0wPc) you understand, we have understood 2 verticals.
+- [4] (THEOPTIONSCHOOLofficial|cxhX-1Gz4fw) In my previous video, I have shown you a ratio spread of 1:3 where we purchased one call and sold three calls.
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Let me now take you for example in our iron fly paid course also, we provide you back testing from February 2025, right?
+- [4] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) So, that becomes 1 is to2 ratio call spread.
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) We are looking for something like 1.5 to 2 to 3% kind of return from iron butterfly on monthly basis.
+- [4] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) And all the participants who have attended our iron condor workshop will get 25% discount.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) And in the previous calendar, the range was only 600 points.
+- [4] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) On June 23rd, I will try to do July August calendar.
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) I'm not saying we made some 32,000 profit, but same markets, same strikes, same iron fly, only because of some good adjustments, we were able to make around 4,800 rupees profit.
+- [4] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) For ratio spread of 1 is to3 the margin requirement will be approximately around 2.7 lakh.
+- [4] (Quantsapp|xBxhPVtnA-I) Bull Put Spread Explained in Hinglish | Best Bullish Credit Strategy | Day 19 | Quantsapp
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) So, what is the difference between a normal iron fly trader and an iron fly trader who knows the actual adjustment process is you can have a loss of 53,000 rupees in this case.
+- [4] (THEOPTIONSCHOOLofficial|komLW4INLWs) So what we have done we have created a sort of a call butterfly and we have created a a put butterfly and at 11,300 we will definitely have small.
+- [4] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) Let's say we are able to make 20% on yearly basis on iron condor with proper adjustments.
+- [4] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) For a 50point spread in Nifty, we only need approximately 35,000 per lot.
+- [4] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Here, what we have done, we have created this butterfly with the range of 200 points on both the sides.
+- [4] (THEOPTIONSCHOOLofficial|JlY5rsai-_E) Nifty Iron Condor: ₹1 Lakh/Month Strategy Test | THEOPTIONSCHOOLofficial
+- [4] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, we have created a 200-points-width butterfly with a risk of 335 rupees only.
+- [4] (THEOPTIONSCHOOLofficial|JqZzF65t-DM) Low Risk NIFTY Option Selling | 1:4 Ratio Spread With Adjustments!
+- [4] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, as shown in this payoff diagram, in this case, we have a butterfly with a wing size of 300 points, which you can see now, the overall range within which it can be profitable has increased.
+- [4] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) In case market goes up from here, suddenly I have already removed my calendar spread, and I can lose 43,000 rupees, which is not a healthy situation.
+- [4] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) So, 1,800 profit is contributed by bull call spread.
+- [4] (ThetaGainers|gI5PaDCWJ-c) But I have given you a demo trade on how to place an iron condor for October 13th.
+- [4] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) Put calendar has given us a good profit, 43K profit and 18K loss, means around 25K in this and obviously roughly around 7K loss, 6 to 7K loss we are getting in the call spread which was obvious because market has not gone up.
+- [4] (tradehunter458|7UxsAKpGYwo) Brother, the spread there is very low; you get a spread around 16.
+- [4] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) Margin required for 1:2 put ratio spread in Nifty is around 1.3 lakhs.
+- [4] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) This makes it a 100 points bull call spread.
+- [4] (unknown|7sjVsZ5xrZM) calendar we have, there is the G-20
+- [4] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, this call spread will give me in case market touches 14,200 will give me around 130 140 rupees depending upon what is the spread.
+- [4] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) Once you have created this trade into a modified iron condor kind of a trade, uh your downside is 100% protected.
+- [4] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) What I'm doing is I'm making a calendar spread of let us say 26,500.
+- [4] (THEOPTIONSCHOOLofficial|mAf_G2euIVI) Now, in this calendar spread, what we are seeing is I have taken 249 from the market, I have given 489 to the market.
+- [4] (THEOPTIONSCHOOLofficial|wdSydD8R170) Since it was a wide calendar spread, it it gave me a huge range of almost 800 900 points.
+- [4] (THEOPTIONSCHOOLofficial|yMi7R9dOpaA) We can shift the put strip put spread up by 200 points.
+- [4] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) We have made a 24,200 butterfly.
+- [4] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) That is why this Sunday, 29th March, I'm conducting an exclusive deep dive workshop entirely focused on mastering the iron condor, and it will be showing adjustments which are far superior to what we have shown in that video.
+- [4] (unknown|LuBY5yAVUf4) equity cash segment spread across 754
+- [4] (THEOPTIONSCHOOLofficial|oxetK1dczXA) I can still add a 16,000 calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|oMges5UQhxA) In addition to that, we have last webinar on calendar spread which is going to happen on 2nd of June.
+- [4] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) But, this kind of market, which has like 800,000 to 1,500 points move within a month, uh can put uh iron condor traders into a little bit of issue.
+- [4] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) And from 1st June since margin is also getting reduced, so we are we are spending hell lot of a time in our workshops also on iron condors, butterflies, diagonal spreads, iron butterflies.
+- [4] (THEOPTIONSCHOOLofficial|q-6a8TLmjGI) So, I will square off this 1:2 ratio spread.
+- [4] (THEOPTIONSCHOOLofficial|NxSROw3Mic8) So, did bull put spread of 180 180.
+- [4] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) We have not made a 24,000 butterfly.
+- [4] (SEBIRegisteredNanditaRai|0m52FHyqVks) Those of you in the vertical live, please write as well, and everyone please like the stream; there are 81 people watching but only 55 likes.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) You can see max profit, max possible loss, and a break-even range of roughly around 530 points in this weekly weekly calendar.
+- [4] (ThetaGainers|9IodHBgG8Z8) So my target was, my target was that as soon as the market perfectly hits 16,500, I will create an iron fly.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Let us see how this weekly monthly calendar spread performed in first 9 days only.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) And this calendar gave us around 3550.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, more than 3500 rupees as a profit for the same tenure for which we had [music] much lesser profit in case of weekly weekly calendar.
+- [4] (wisetrader2020|2kc5al224uw) The large capital needed for option writing , plus the calendar spreads, whatever strategies I used, many times there was a capital constraint, all that was solved in 2014.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, this is monthly monthly [music] calendar where we sold September call and we purchased October call of same strike 24,700.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) This monthly monthly calendar is giving a a huge break-even range of 1030 points.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) The weekly weekly calendar is giving 530 points.
+- [4] (wisetrader2020|9Lfkl7Rqv8E) They'll say, "Brother, we can't do this anymore." So it is absolutely possible that we might see a vertical fall in the market next week, or we might see 27,000.
+- [4] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) The loss is very clearly visible that okay, this is this 20 rupees is the cost of this bull call spread and this can be my maximum loss.
+- [4] (THEOPTIONSCHOOLofficial|9YwMYOOYacY) So 5th and 6th October is although it is sixth day of the calendar, but it is just the third day for the trade.
+- [4] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Now first strategy which I have shown you a call calendar spread which is again costing you less than 20,000 rupees.
+- [4] (THEOPTIONSCHOOLofficial|9lV9U8ywFMo) Our next calendar spread workshop is happening on May 24th.
+- [4] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) So, most of the time call calendar spread you're able to create within 20,000 rupees.
+- [4] (ThetaGainers|Q2xfxeisBUA) I was done sharing but here it is, today I applied the calendar again from 80 lots.
+- [4] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) Although I'm into a decent amount of 4% profit, I can definitely square off the trade, but one thing I must do now, I must square off this calendar spread.
+- [4] (TRADINGCAFEINDIA|QObAp5WdRjA) आई जनरली लुक एट 15 मिनट, फाइव मिनट टाइम फ्रेम फॉर स्विंग्स And I do it with credit spreads.
+- [4] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Now the game changer is not the iron condor, the game changer is the 1st June margin requirement change is done by exchange.
+- [4] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) Roughly you will say 70-75,000 rupees is the margin required to do such a iron butterfly.
+- [4] (learntradingwithkb|0vvZrHTGEyQ) And for this, our stop-loss can be set at a 1: 1 spread, meaning the larger our target, the higher the stop-loss.
+- [4] (tradehunter458|QrYVMTKxTJs) Not 70, it’s 110 watching; the other one is a vertical live.
+- [4] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) So in the worst of the years, which is not the ideal scenario for iron condor, a normal trader with little bit of knowledge of adjustments can pick up something close to 30 to 40% in iron condor.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, this calendar is giving me a much wider range, almost the double range, 600 versus 1,000, right?
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) In all the ratio spread videos, what we have done is we have done a 1:2 ratio spread.
+- [4] (THEOPTIONSCHOOLofficial|wkuv5bZR_Ek) They are J lizard, they are modified iron condors, they are cond to 3% monthly returns everything falls in place.
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) 1:3 ratio spread on call side obviously means I will be buying one call and I will be selling three calls.
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) And otherwise, we will see that in our part two of this video of 1:3 ratio spread.
+- [4] (THEOPTIONSCHOOLofficial|rUq9H28DWQc) Our silver members qualify for 10% discount, and all our iron condor participants will get 25% discount.
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) It proved to be a good month for 1:3 ratio spread.
+- [4] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) I am leaving you with a video on 1:2 ratio spread on call side.
+- [4] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) I can also create uh 9,300 9,300 calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) All our iron condor participants will get 25% discount and all of our silver members are eligible for 10% discount.
+- [4] (THEOPTIONSCHOOLofficial|oxetK1dczXA) So, two spreads means I'm making 7 7,000 14,000 rupees.
+- [4] (THEOPTIONSCHOOLofficial|RI-x_iDVVXw) We are conducting an iron butterfly workshop on 26th of April.
+- [4] (THEOPTIONSCHOOLofficial|RpkmjxzdksE) I will say from uh my last 14 years of experience in option trading, last 3 to 4 years I have extensively worked in these kind of trades, and these trades are known as calendar spreads.
+- [4] (THEOPTIONSCHOOLofficial|xRpPHTa8NO8) Nifty Option Selling: Adjustment That Saved the Month | Put Ratio Spread Part 2 | THEOPTIONSCHOOLofficial
+- [4] (THEOPTIONSCHOOLofficial|t5FdMjPO7fU) We are doing a workshop on 26th of April for this iron butterfly strategy.
+- [4] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Imagine a situation you have not purchased a spread, you would have lost 400 rupees.
+- [4] (THEOPTIONSCHOOLofficial|AvC_YIX5r8c) Low Risk Nifty Option Selling | 1:2 Ratio Spread With Adjustments!
+- [4] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Ratio can be 1:2 or 1:3, depending upon market conditions, depending upon what kind of volatility is there in the market, depending upon what kind of premiums are available, whether we are able to make the spread in credit, or whether it's a very, very small debit.
+- [4] (THEOPTIONSCHOOLofficial|m3wKRc9KcVs) I'm leaving you with a great video on iron condor, which is 50% bear call spread, 50% bull put spread.
+- [4] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) Option Selling Strategy | PUT RATIO SPREAD Strategy  Part 1(2026 Guide) | THEOPTIONSCHOOLofficial
+- [4] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, ratio spread of 1:2 can be converted into a butterfly of 1:2:1.
+- [4] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) All silver members will get 10% discount on the price of workshop and all all of our participants who participated in Iron Condor workshop, they will get 25% discount.
+- [4] (Quantsapp|SDk738Ft6Xs) So it will be created like a ratio put spread wherein you'll directly get to see this is the max profit level which is 15, 583.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Similarly, a bear call spread we have sold a 24,500 call and we have purchased a 24,600 call.
+- [4] (THEOPTIONSCHOOLofficial|SVymeAnnwT4) We are conducting an iron butterfly workshop on 26th of April.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, 24,500 call sold and 24,000 600 call purchased, this is a bear call spread.
+- [4] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) So what we are doing one is to2 ratio spread in a monthly trade and buying one weekly call.
+- [4] (unknown|urw41W8rqbs) second quarter of calendar 2027.
+- [4] (BeingTraderOfficial|TPWIkHLb-zs) So, you can create an Iron Condor for ₹ 4700.
+- [4] (BeingTraderOfficial|TPWIkHLb-zs) So, with India Booking, you can even do butterfly or iron fly in delivery for ₹ 40 to ₹ 42.
+- [4] (BeingTraderOfficial|TPWIkHLb-zs) And in intraday, you can build an iron fly or butterfly for ₹ 4000 to ₹ 4500.
+- [4] (wisetrader2020|CpCrZQNQQwU) It's missing from the calendar, wait, it's August 6th, it should show up on August 7th...7, 10, Canada, Canada, yes, okay.
+- [4] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) So, whatever money you're paying to create this iron butterfly, let us say you're paying 5 rupees, so this 5 rupees will be your maximum loss for this trade.
+- [4] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Or this 40 rupees is the cost of my uh bear put spread and this is my maximum loss.
+- [4] (tradehunter458|D1NoSx44T4g) Will the vertical trendline of Gold be considered, look at it from the bottom on the 15-minute chart.
+- [4] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) Margin required for a standard iron condor is approximately around 70,000 rupees per lot.
+- [4] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) Total loss is 5 rupees since it's a 50-point width butterfly, so total possible profit will be around 45 rupees.
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, they said today market has given a good fall of 200 points and suppose an iron butterfly option strategy was created on Friday, what would have happened to a weekly iron butterfly and what would have happened to a monthly iron butterfly?
+- [4] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) No option seller will like this because I would not like to part away with 102 rupees just because my call calendar is touching its breakeven point.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Now, this is an example of a 200 points wing iron condor.
+- [4] (tradehunter458|Dgo_QQ9vwKY) Did you see the economic calendar for the 27th, sir?
+- [4] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) First in first part we did iron condor and we were able to generate around 30,000 rupees with a margin of 10 lakh rupees.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, there can be a 100 point wing iron condor.
+- [4] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) And in the second part we have seen for the same month we did iron butterfly also and in that also we were very close to 30,000 rupees in another bucket of 10 lakh rupees.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) There can be a 200 point wing iron condor.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) There can There can be a 300 point wing iron condor also.
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Both these factors, which has happened today, a fall of 200 points and increase of weeks by 15%, both these factors are definitely negative, definitely bad for iron butterfly option strategy.
+- [4] (THEOPTIONSCHOOLofficial|V_lPUtELoP4) | Market Against Your 1:2 Ratio Spread?
+- [4] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) So, in my previous calendar we were losing 79 rupees.
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Now, let me show you first what happened to a weekly iron butterfly of 17,600 and 17,000 900 and 17,300.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) 75 kind of iron condors to begin with.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, as of now, this calendar is giving me a range of around 600 points and I'm creating a calendar which is very close to at the money.
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) This is a weekly butterfly and break evens are also broken 7437 and 7763 was the break even.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, as of now for this, we will be focusing more on iron condors with 100 point wing size because one advantage is out of this 100 points, already you have collected 40 45 rupees.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) That is why 100 point iron condor is better.
+- [4] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) We shifted this put spread from 24 200 24100 to 24700 24600 collecting uh total 16 rupees.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) >> [clears throat] >> Now, as we have seen, as the wing size increases, profitability, yes, it increases from 44 rupees, the credit went up to 72 rupees in the same iron condor.
+- [4] (ThetaGainers|gI5PaDCWJ-c) With this, your 1: 1 iron condor will be created easily.
+- [4] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Not not too much, but 100 point iron condor require 70,000 rupees and 200 point might require around around 77,000 rupees.
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) 1/3 of possible loss because still this butterfly has uh Tuesday, Wednesday, Thursday.
+- [4] (Quantsapp|X9j7ha9Vh-s) F&O PE CHARCHA || Episode 21:What is Bear Put Spread?
+- [4] (THEOPTIONSCHOOLofficial|XFTjiAmcUZo) Low Risk Nifty Calendar Spread | 1 Simple Adjustment to Save the Trade!
+- [4] (THEOPTIONSCHOOLofficial|XFTjiAmcUZo) So we have also done a workshop on calendar spreads, iron fly and iron ponder wherein we have shown you 12 months of back testing.
+- [4] (THEOPTIONSCHOOLofficial|XiWT2UoGzu4) We are conducting an iron butterfly workshop on 26th of April.
+- [4] (ThetaGainers|kdGIe6J194A) There is a calendar spread trade in the big account: 17400 call and put sold for the 16th and 17400 call and put bought for September 30th.
+- [4] (ThetaGainers|Y6UFb7ZkXEA) The advantage of this is that the upper side The loss is Rs 3000 in debit spread.
+- [4] (THEOPTIONSCHOOLofficial|knOyjz1gwB0) So, this will melt by 77, but this 308 position can melt by even 200 rupees causing a huge loss in the calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) In case of bear put spread, it's 25,596, whereas in case of naked put, it is 25,336 in the same example.
+- [4] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) Say you have a bleeding put of 23,500 because of fall in the market, you can place a bear put spread of maybe 23,900, 23,600, and it will act as a protective shield for that naked put.
+- [4] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) A saying in nifty bull call spread shifty weekly call 108 to call 11050 with additional income of 10.
+- [4] (unknown|Yf4v48VG-CM) very now 20 $30 spread on smci making
+- [4] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) 200 points fall and 15% increase in weeks happened with this butterfly also.
+- [4] (unknown|udF_w7TbbIk) calendar year 2016, where they launched
+- [4] (wisetrader2020|5YQIC_WKVlA) This is $ 5, there seems to be a bit more spread here, and here too, so this is also fine, $ 5, $ 5, right?
+- [4] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) For one call I would not mind adding even two bull call spreads so that I'm spending some 20-30 rupees on that and I can recover that 20-30 rupees by selling far out of the money put also, but it becomes a whole margin game only, right?
+- [4] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Suppose I'm creating uh 9,000 9,000 calendar spread, and I am creating 9,300 9,300 calendar spread.
+- [4] (wisetrader2020|ZqcThDh1QBc) First, the brotherhood of the country; this Hindu-Muslim hatred that has been spread will eat this country like termites for at least the next 100 years.
+- [4] (THEOPTIONSCHOOLofficial|nKn1AC6_cpE) Now, let us say uh for the month of July, since we are just uh around 35 to 40 days in advance, we can create an iron condor.
+- [4] (THEOPTIONSCHOOLofficial|1UXCig_5FbM) There can be beautiful adjustments in iron butterfly, which will make which will ensure that, "Okay, there is no loss of or very minimal loss, maybe 400-500 rupees." Otherwise, whatever is happening to the market, we are able to cover all this area, and there is no loss at all in the iron butterfly trade.
+- [4] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) No, on both the sides of iron condor maximum loss will remain 2546 only.
+- [4] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) Now, this bull call spread was made in around 70 rupees or 71 rupees.
+- [4] (wisetrader2020|_BCBdc_fcfg) OPTION STRATEGY - Calendar Spread #shorts | wisetrader2020
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) But again, as I said, for commercial reasons also, we cannot give everybody 50% discount on calendar spread.
+- [4] (THEOPTIONSCHOOLofficial|pA73N_22KPs) Nifty Iron Butterfly Strategy for ₹1 Lakh Monthly Income!
+- [4] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) spreads on 24th of May, we will show you
+- [4] (unknown|5mnwWOtgys0) first half of calendar year 22 four
+- [4] (unknown|5mnwWOtgys0) calendar 22 I started decreasing
+- [4] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) So, earlier put calendar is 24,500.
+- [4] (THEOPTIONSCHOOLofficial|azWn10DgIU0) Iron condor of 45 days to 30 days monthly calendars, double calendars, diagonals, double diagonals.
+- [4] (unknown|I2VKxnyDF30) Now, people find this $ 10 spread
+- [4] (THEOPTIONSCHOOLofficial|azWn10DgIU0) So, you must know that out out of the 750 maybe maybe uh 300 belongs to iron condor, maybe 150 belongs to the structure trade, and maybe uh the balance 300 uh belongs to combo two.
+- [4] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Again in this calendar spread also uh 16 rupees profit even in today's market.
+- [4] (tradehunter458|6I27dvwvhKg) Did you see the economic calendar for the 27th, sir?
+- [4] (THEOPTIONSCHOOLofficial|beG8PaMW1D4) Calendar double calendar multiple calendar spreads on 8th of May.
+- [4] (THEOPTIONSCHOOLofficial|xlBJ_06qw3Y) So, this is a bull call spread wherein the difference between the two is roughly around 22 points.
+- [4] (THEOPTIONSCHOOLofficial|iD2_-eJzR-w) This kind of iron butterfly will not require more than 70,000 rupees.
+- [4] (THEOPTIONSCHOOLofficial|cNc-2rGgakQ) 1:2 ratio spread on call side and put
+- [4] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So I have made a 200 point swing of this iron condor so that it gives me a little bit of flexibility in doing my adjustments.
+- [4] (THEOPTIONSCHOOLofficial|ygQXZJD0mW0) I could have made 24,000 butterfly also because market was 24,000, but I need to see the delta.
+- [4] (tradehunter458|ck-UbTkyw6I) The next holiday calendar will be on the 26th.
+- [4] (THEOPTIONSCHOOLofficial|cxhX-1Gz4fw) We are conducting an iron butterfly workshop in which we will be showing how to tackle with iron butterfly and we will be showing you backtesting of all the 12 months continuously, not one by one, not choosing any particular month.
+- [4] (THEOPTIONSCHOOLofficial|cxhX-1Gz4fw) Uh for our silver members, there will be 10% discount and all those iron condor participants who want to participate in this iron butterfly also, there will be 25% discount and kindly please note you can avail only one discount.
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Market is right now at 2334, so you can say practically 500 points on the upside and roughly around 400 500 points on the downside is the break even point for this iron fly.
+- [4] (THEOPTIONSCHOOLofficial|hzP2t4RzYhY) And welcome to all of you who have already joined our iron condor butterfly on 19th, 20th, and calendar spread on 27th.
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Now, this iron fly, which can give me maximum loss of 12,000, is giving me a 7,230 loss.
+- [4] (THEOPTIONSCHOOLofficial|mBDojNUCqZo) Uh we are jointly conducting a iron under iron butterfly workshop uh with NSE Academy on uh 17th and 18th.
+- [4] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) We are conducting an iron butterfly and its adjustments workshop on 26th April.
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Same iron fly with same strikes, we made around 4,800 rupees profit in that trade.
+- [4] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Suppose I'm on 1st April and I want to make iron butterfly for April month.
+- [4] (tradehunter458|mY385BaBakM) You get a spread of around 1.6 over there.
+- [4] (tradehunter458|6gya6LhKFTE) Just Feel 79, those who are watching the live in vertical, I mean, the on-screen live, the portrait one, put your name in the chat box.
+- [4] (THEOPTIONSCHOOLofficial|eI7GO0EtHt0) We are conducting a workshop on 29th March on Iron Condor, another great strategy with limited loss, limited profit.
+- [4] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So it's a it's a huge topic and we can talk on this topic for for even 2 days, but I will try to cover certain basics basic aspects of one of the option strategies under time spread.
+- [4] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) So, net net, the calendar spread has given me 7K profit, and my bull call spread is not giving me any profit because my overall profit is also around 7K.
+- [4] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Advance means you cannot do it for a weekly butterfly and expect that okay, I'm able to create 200 point butterfly with a risk of only 300.
+- [4] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) So similar kind of adjustments we would try to explain in our upcoming calendar spread workshop which is happening on 24th of May.
+- [4] (Quantsapp|7LzJw46mhEE) I will create a calendar at 17 000.
+- [4] (THEOPTIONSCHOOLofficial|ysb0CKPdrWg) In case of bear put spread, it's 25,596, whereas in case of naked put, it is 25,336 in the same example.
+- [4] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) Now, the bull call spread, it is giving me 8,000 profit.
+- [4] (THEOPTIONSCHOOLofficial|hBwigwUEn7U) And this is a call ratio spread of 1:4 means there is a ratio of 1:4 one buying and four selling.
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Had the market moved by 400 500 points in any week, weekly calendar would have given me more loss.
+- [4] (ThetaGainers|0TjVcPno8rg) In debit spread to create Let me tell you a simple thing, it should be 2 lux.
+- [4] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) So, that means this calendar has already given me 1300 rupees profit.
+- [4] (THEOPTIONSCHOOLofficial|qR76MM0k-jo) We are conducting an iron butterfly workshop on 26th of April.
+- [3] (Quantsapp|cPsx52WSSAk) Low Capital Option Selling with Volume PCR Credit Spreads | Quantsapp | Quantsapp
+- [3] (ThetaGainers|LgI3TLiTBtk) Low Risk Option Trading Strategy | Iron Condor Strategy in Stock Market | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|Clgcut8mUCE) Ma'am, your screen—so first of all, those who are in the shorts live and want to see the full live, you join the next live, which is my horizontal live, you join that, those who are in the vertical live right now.
+- [3] (THEOPTIONSCHOOLofficial|dsU0mgZhIvA) Luckily, now the trade is coming into the sweetest zone of iron condor.
+- [3] (hiteshnanwanilive|PXRy9JWwXm0) Make them Iron Fly or Iron Condor.
+- [3] (tradehunter458|RUQLhhepYSs) Many people might not be seeing it, those vertical ones.
+- [3] (ThetaGainers|-RTF7sMloEM) Many people will have a question about why I am not suggesting calendars this time.
+- [3] (SEBIRegisteredNanditaRai|Fst5u92yOrA) Ma'am, I am sure bulls will stop bears from spreading a bloodbath.
+- [3] (Quantsapp|eqMJMKKtzf8) Master Horizontal Spreads | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Many of us know that, but that can can that lizard be converted through a broken wing butterfly and a put?
+- [3] (ThetaGainers|4QFQ3PnohEg) Making condor is not just a solution Have to get out of that unlimited loss The scenario is fine so what am I doing here now?
+- [3] (Quantsapp|5JHTCHh5nrk) Meaning, how much their spread was above or below the average value.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Maybe in another video, we'll talk about some put ratio spreads only.
+- [3] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) Next, okay, it has gone down, so bull call spread which we added has not given us anything, but the put calendar has become better and we are still making some money.
+- [3] (Quantsapp|XkEp9V3Lx6Y) Mastering Options Spreads: Credit Spreads, Debit Spreads, and Iron Condors | Quantsapp
+- [3] (unknown|FgCKESB92S4) NPAs are very low, spreads are high, credit
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) Ma'am, whoever advised you to do vertical live must have had an old score to settle with you.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Maybe one of the reasons given by television channels is that, "Okay, number of deaths have reduced and maybe maybe the coronavirus spread has flattened out in USA." Seems to be a very flimsy reason, and I don't believe in this kind of a up move of the market.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Maybe I need to create a different spread." So, there there can be three four options and you can remove some positions, you can add some positions, you can roll over the sold position, you can roll over the purchased position.
+- [3] (tradehunter458|8u4EIbFxcgM) Many people use both, vertical and horizontal.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Many of you must have done some of our courses wherein we teach you some butterfly adjustments which are which make these trades very very effective.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Next, now let us see weekly monthly calendar spread in which we have sold weekly call and we have purchased [music] a month end call.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Market has gone up a little because I can see that okay it is just going out of the peak of upside peak of the calendar but I am am I okay?
+- [3] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Now it's uh kind of not possible for me to do it, but obviously all of you who have done iron condors with us, who have done our workshop or iron condor, you know how to come out of these trades.
+- [3] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) Means one call is purchased and two calls are sold in call ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) Meanwhile, I'm leaving you with a call ratio spread video which also you will really like.
+- [3] (unknown|C3LN9XqfYzI) Maybe, unfortunately, in the minds of people, this confusion is spreading that Mutual Fund of India or MFEE is a government of India's stake.
+- [3] (wisetrader2020|CuZrd9Fuw_Y) No matter how much hatred you spread, we're still strong.
+- [3] (THEOPTIONSCHOOLofficial|UVDXCgUaL6A) Now, in this video today, I will see whether iron butterfly worked or not.
+- [3] (unknown|E-TFgPHwqEk) Next is look at your calendar and ask
+- [3] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) Now since you know iron condor adjustments very well, you would definitely love this call ratio spread video part one.
+- [3] (THEOPTIONSCHOOLofficial|1UXCig_5FbM) Now, this why I have chosen this uh month basically because this is a very smooth month and non-volatile month, and hence even without adjustment, we can see what kind of returns iron butterfly can generate.
+- [3] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) Next, see now market has gone out of a normal range of the butterfly, but it has not gone out of my blue line.
+- [3] (THEOPTIONSCHOOLofficial|azWn10DgIU0) Maybe maybe I will I will recommend a iron condor and maybe a calendar spread.
+- [3] (tradehunter458|cA8a43df1Oc) Manoj brother, do one thing, you are watching this vertical stream, come to the main stream.
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Now, iron fly basically means you will be selling something at the money.
+- [3] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) My trade is a put calendar now.
+- [3] (tradehunter458|KpP6HcZeeYQ) Maybe the vertical ones will only see two.
+- [3] (tradehunter458|7uZR4VozhNM) No, no, no, there is no such thing as spreads in crypto.
+- [3] (tradehunter458|8u4EIbFxcgM) Meaning, they create an automatic vertical version of whatever we take live.
+- [3] (ThetaGainers|M51L5OXN-E4) Neutral calendar spread Balanced calendar spread neutral calendar spread Okay.
+- [3] (tradehunter458|MZOBeudqjZ4) Right now, I have to do both vertical and direct trades.
+- [3] (ThetaGainers|NqlaqMvPjO8) Maybe Iron Condor is better but
+- [3] (ThetaGainers|9IodHBgG8Z8) Now I need to create an Iron Fly that covers this area and lets me easily set up both these things.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Now what are slow calendar spreads?
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) No, it all depends how WS is behaving, how weeks of July is behaving and accordingly uh the calendar is giving us some profit or increase in profit or reduction in profit.
+- [3] (THEOPTIONSCHOOLofficial|9YwMYOOYacY) Now here I would like to do one adjustment which makes lot of sense whenever we are trading iron fly.
+- [3] (Quantsapp|9kVUGneq5ok) Range Market Options: Iron Condor Setup that Works!
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) Now, uh there is a young guy who is working with me on our uh upcoming uh calendar spread webinar and he came to me today and he said, "Sir, uh what do you mean by an advanced option trading strategy?" I said, why are you asking it?
+- [3] (THEOPTIONSCHOOLofficial|R4UdZmJ3wDs) Most of the premium, whatever was available on the call spread, has already melted.
+- [3] (Quantsapp|5JHTCHh5nrk) Now, whenever their Z-score spread traded in the negative, I first need the value of what their average is .
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Most of us might be knowing it's a combination of bull put spread and bear call spread.
+- [3] (THEOPTIONSCHOOLofficial|114i6f2BtBM) Now, since volatility is coming down, calendar spreads and diagonal spreads will be becoming extremely useful in coming days.
+- [3] (tradehunter458|T0a_LaGqdSk) Mohammad brother, tell me how much spread you pay.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) Now let us explore why I am saying only call ratio spreads and we are totally ignoring put ratio spreads.
+- [3] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) Now let us quickly convert it into a double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Now, as we all know what is the iron butterfly option strategy, iron butterfly strategy says roughly around selling at the money call and at the money put.
+- [3] (ThetaGainers|UPzAQz5oA_A) Okay, guys, so look, today we're going to discuss the classic calendar.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Now, let us see example of an iron condor of a different wing size.
+- [3] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) Now I need to convert it into a calendar.
+- [3] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) Since only four rupees were left in this put spread.
+- [3] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) Now, he created three sets of calendar spreads and three calls were purchased.
+- [3] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) Put ratio spread generally is a slightly bullish strategy and in case market really tanks down, obviously there has to be a loss because the lower side is unlimited loss in put ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|ZNqUaCwU9Zk) One is for iron condor, one is for iron fly, and one is for double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Sir, give some calendar spread in smart edge.
+- [3] (tradehunter458|GKhkKbg6YvM) No, no, no, there's nothing like spreads in crypto.
+- [3] (THEOPTIONSCHOOLofficial|HIctEeoO3-4) Now I can very clearly see market has gone past even my uh put butterfly peak.
+- [3] (ThetaGainers|a_B3sTTzK08) Mostly debit, or a calendar-based debit strategy.
+- [3] (tradehunter458|bWbsg69FlDw) Nikhil brother, are you watching the vertical stream?
+- [3] (ThetaGainers|6ZewWcBKa8c) Meaning, the spread is also quite decent right now.
+- [3] (ThetaGainers|cUfJ3-6uHiM) Normal way mein iron condor ke adjustment kya kya ho sakte hain wo main banaunga aapko, theek hai?
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) Obviously the purpose of the trade is that okay my original iron condor is not looking very safe to me.
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Now, this is a very standard kind of a iron fly, and let us say a trader who doesn't know much of the adjustments have done this, right?
+- [3] (tradehunter458|6gya6LhKFTE) Okay, I am also watching in vertical.
+- [3] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) Now, I'm leaving you with a very similar but equally interesting strategy known as iron condor.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Now, this is the best case scenario for calendar spread, right?
+- [3] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) Nifty Double Calendar Spread | How to Generate Monthly Income in Low VIX!
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Now, another choice which is I I'll I'll rate it slightly better than first choice and second choice is set a broken wing call butterfly.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Okay, see, this is the kind of broken wing call butterfly.
+- [3] (THEOPTIONSCHOOLofficial|LMF1_pjiv0Y) Now, all of you who have done the course of iron fly, you must be knowing what to do now, right?
+- [3] (SEBIRegisteredNanditaRai|LoOwAGkHOvQ) One vertical live and one horizontal live.
+- [3] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) Nifty Calendar Spread Adjustment Strategy | The Option School | THEOPTIONSCHOOLofficial
+- [3] (wisetrader2020|MH6iogmsqTA) Ratio spread chart on TradingView.
+- [3] (ThetaGainers|9IodHBgG8Z8) So this means an Iron Fly is good in high VIX.
+- [3] (THEOPTIONSCHOOLofficial|NcZB4y0VyXw) So two call spreads, bull put spread and beer put spread.
+- [3] (ThetaGainers|9IodHBgG8Z8) Now, the point here remains about the pros and cons of an iron fly.
+- [3] (ThetaGainers|9IodHBgG8Z8) Now, do you need to create another Iron Fly or not?
+- [3] (ThetaGainers|9IodHBgG8Z8) Simple, you bought a call on this side and a put on that side, and the iron fly is formed.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Now, let us check other calendars.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Secondly, monthly monthly calendar offers the widest range [music] and hence easier to manage.
+- [3] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) Now, iron condor is treated as one of the safest safest uh strategies and is it rewarding to trade iron condor regularly?
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Similarly on downside because we want to create call calendar as well as put calendar.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) So that is the benefit of the options calendar strategy.
+- [3] (THEOPTIONSCHOOLofficial|PXXlBgzvg_8) Now, bear call spread side, you're not taking any risk because markets are bullish.
+- [3] (SEBIRegisteredNanditaRai|PdERFEnXz2A) Okay, I will check the vertical live as well.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Similarly bull call spread and be put spread is the reverse of second trade.
+- [3] (THEOPTIONSCHOOLofficial|QN4dC1a11LM) So, all of you who have purchased our iron condor video from us directly or many of you have purchased it from Elearnmarkets also, you must be finding a lot of good trades are available.
+- [3] (THEOPTIONSCHOOLofficial|4gpW2RP014Q) One of the best conservative strategies is iron butterfly, or you can say iron condor.
+- [3] (tradehunter458|4pSGT_pClcY) Oh brother, you are watching the vertical one.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) No sir, we are saying calendar spread and double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|RI-x_iDVVXw) Now, in in bear put spread, my loss is limited.
+- [3] (Quantsapp|Rb84kudRRjY) Right Strike Kaise Chune: Debit vs Credit Spreads (Hindi) | Quantsapp | Quantsapp
+- [3] (TradingwithGroww|Rzae3gyhpwc) Or I lost money on this day, so I don't do a condor.
+- [3] (TradingwithGroww|Rzae3gyhpwc) Now, obviously, this depends on whether the calendar is upward facing or downward facing or whatever, but that's a general rule of thumb.
+- [3] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) Now, that is why now with all the parameters iron butterfly makes very good sense.
+- [3] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) One can get a much larger range of safety in put spread compared to that of call ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|114i6f2BtBM) Ratio spreads, toss well cycle, rollover case studies and we have done some back testing with the question what we have asked you.
+- [3] (Quantsapp|SDk738Ft6Xs) So in this strategy in butterfly, what we have done is we have bought an At the money put option.
+- [3] (tradehunter458|Si_oaZl-ZZ0) Mohit sir, you joined the second stream , the vertical one.
+- [3] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Now, what is happening in iron butterfly?
+- [3] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) One is iron cond, one is iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|CWdp07EzO1U) One is iron condor, one is iron fly, one is double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) Now, this is another very stark feature of calendar spreads, double calendar spreads, that break even points keep on shifting.
+- [3] (ThetaGainers|CsHhtVrsIkg) So I go to the vertical tool here in Draw.
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) Now, this put is below my purchased put converting the trade into a ratio spread on put side.
+- [3] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) One is on iron condor, one is on iron butterfly and one is on double calendar spread.
+- [3] (ThetaGainers|UPzAQz5oA_A) So, at that time, you'll find the liquidity in Bank Nifty slightly lower in calendar strikes, meaning next week or next month.
+- [3] (ThetaGainers|UPzAQz5oA_A) Now, you'll see that this looks like an iron fly.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Similarly, with four legs, we are creating one iron condor.
+- [3] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) So I will again take a monthly calendar spread.
+- [3] (tradehunter458|DjjHR9UyIb4) Once it broke and spread out, the logic behind that trend line was gone.
+- [3] (tradehunter458|DrlV8sQDLKA) Sitaram Tejas brother, there is no spread in that.
+- [3] (wisetrader2020|WiuW97bK_Cw) Spreads on the lowest rated corporate bonds have increased rather considerably.
+- [3] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) Now, this person what he did he created three sets of calendar spreads.
+- [3] (THEOPTIONSCHOOLofficial|ElO19_5cepE) So basically what I have done, I have created one call butterfly on the upside of the market just starting almost with at the money.
+- [3] (THEOPTIONSCHOOLofficial|Ex61ZQaFeMA) So this is purely on iron condor.
+- [3] (THEOPTIONSCHOOLofficial|Yr94UP8L7kw) So whenever VIX is high, it's not advised to take calendar spreads because in case VIX goes down from high, it will be definitely not good for the trade.
+- [3] (THEOPTIONSCHOOLofficial|Z-0k1GFWmjo) One is iron condor, one is Iron Butterfly, and third one is Double Fender Spread.
+- [3] (THEOPTIONSCHOOLofficial|ZbPbzZJvrXQ) One is iron condor, one is iron butterfly, and third one is double calendar spreads.
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, deep in the money bull put spread can be slightly uh dicey, but definitely low cost bull call spread is something which we need to prefer at this stage.
+- [3] (SEBIRegisteredNanditaRai|Ft7H1q0QVT0) So there are many people in the vertical life too.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) Now, ratio spreads can be put ratio spreads.
+- [3] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) Now, we have uh butterfly, and we have uh several lots of butterfly.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) Now let us see what are the margin requirements for ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|HIctEeoO3-4) One is for ironfly, one is for iron condor, one is for double fender spread.
+- [3] (THEOPTIONSCHOOLofficial|aVssVoWlcvc) Similarly, we have conducted a workshop on ironfly, iron condor spreads.
+- [3] (unknown|0HRbnA4aYnk) Right, and make money off that spread.
+- [3] (unknown|I2VKxnyDF30) Now it has tripled, but the spread
+- [3] (unknown|1zblK_4Y6XY) So, I just looked up spreads on Varsity
+- [3] (SEBIRegisteredNanditaRai|IXvOUDvH9rM) Oh, actually, what happened was that I accidentally started a different live stream for the vertical live.
+- [3] (tradehunter458|cCGLmoO7sio) Okay okay okay, sorry sorry, those on vertical screens can't see it.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Now, in this case what I have done is I've created a bull put spread using puts.
+- [3] (SEBIRegisteredNanditaRai|ceCFjvofYDk) Okay, those of you who are in the vertical live, please shift to another live.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Similarly, we can definitely create, uh, using three strikes or four strikes of call, we can create a call butterfly.
+- [3] (SEBIRegisteredNanditaRai|dExQj5W1v28) Okay ma'am, I have closed the vertical live.
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Now, this is the outcome of somebody who is just knowing iron fly and he created it and he doesn't know what to do.
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) Now, this is my iron fly trade.
+- [3] (SEBIRegisteredNanditaRai|JMCPDsDriQg) One vertical live stream is running.
+- [3] (THEOPTIONSCHOOLofficial|eHSmuvu5lLI) One is iron condor, one is iron butterfly, one is double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Now, let us see what kind of profit targets we should aim in uh trades like butterfly and iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Now, we we know about vertical spreads.
+- [3] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) One in iron condor, one in iron butterfly, and one in calendar spreads.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) One of the ways of creating these butterflies is that okay, we go ahead and create all the legs of the butterfly and create that rate which is a safe way, which is a good way of creating butterflies.
+- [3] (THEOPTIONSCHOOLofficial|KXF31XDfxa4) One on iron condor, one on iron fly, one on double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Now, you need to tell me which is more risky, diagonal spread or calendar spread?
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Selva says, "Happy to share that uh reached the break even of our calendar spread webinar.
+- [3] (Quantsapp|-aMfUpdIN5o) Range Market ke Liye Iron Condor Setup (Hindi) | Quantsapp | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Or another method is you create a debit spread.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Remember, in a butterfly, there are two wings, two positions are sold, two positions are purchased with a different gap.
+- [3] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) So whenever you are doing this kind of a strategy where you are having two calendars you must be very very careful that okay what is the value of sold position.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Since I'm bullish, I'm starting with bull call spread.
+- [3] (unknown|8df7Bu0vWV8) You need to fill the data as per the calendar year,
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Or maybe I will be doing some bull call spread adjustments.
+- [3] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) Now, on the screen I have shown you, let us say we have created a iron condor of Reliance.
+- [3] (tradehunter458|LzsBNH_YPPA) Nifty went sideways; for two days, bulls and bears were spreading so much wisdom on YouTube.
+- [3] (ThetaGainers|9IodHBgG8Z8) So, whatever I know so far, I will explain all of that about Iron Fly to you in this.
+- [3] (ThetaGainers|9IodHBgG8Z8) So look, first of all, there should be a motive to create an Iron Fly; you shouldn't just create an Iron Fly randomly for no reason.
+- [3] (THEOPTIONSCHOOLofficial|MZgtrx5UYhQ) So, we have done three workshops, iron condor, iron fly, and double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) The chances that market can come back and it will give me a very good, safe, risk-free, loss-free butterfly are very, very high.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, these these are three ways of legging in the butterfly and removing all the possible risk.
+- [3] (ThetaGainers|9IodHBgG8Z8) The calendar saved you or gave you a profit.
+- [3] (tradehunter458|NgMT1pHA6ME) Okay, I am also watching in vertical.
+- [3] (ThetaGainers|OIEE0z0nNyM) So today, our monthly strategy for December, which I had placed as an Iron Fly.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) Once we see how the ratio spread is created, [music] we will also see the payoff diagram.
+- [3] (SEBIRegisteredNanditaRai|ObBuHPHZOaA) One vertical live, one horizontal live.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) There are two legs in calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) So in this trade roughly uh in this spread what is happening?
+- [3] (ThetaGainers|9IodHBgG8Z8) So this video is about an Iron Fly.
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) One is for iron condor, one is for iron
+- [3] (ThetaGainers|9IodHBgG8Z8) Your first task will be to turn it back into an iron fly.
+- [3] (ThetaGainers|9IodHBgG8Z8) So how will it come back to an iron fly?
+- [3] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) OPTION SELLING | NIFTY IRON BUTTERFLY | IRON BUTTERFLY BACKTEST | THE OPTION SCHOOL | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So it becomes a double calendar.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) Slow calendar doesn't mean that okay slow traders are doing it.
+- [3] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) The strategy name is butterfly.
+- [3] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) So, generally it is also known as one-to-one strategy or call butterfly strategy.
+- [3] (THEOPTIONSCHOOLofficial|PXXlBgzvg_8) One of them definitely is a modified modified version of iron condor, which is known as jade lizard.
+- [3] (TradingwithGroww|P_CcIGUxyK8) Ratio Spreads: Smart Directional Trading with Built-in Protection | TradingwithGroww
+- [3] (ThetaGainers|4QFQ3PnohEg) So as soon as you follow your strategy convert iron into iron fly Your risk reward from Condor is Flip means flip means loss.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) So what we have done we have sold a call of near month and we have purchased a call of other month and creating a calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) So you can do a bull put spread.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) So bear call spread is a bearish trade.
+- [3] (THEOPTIONSCHOOLofficial|9lV9U8ywFMo) There are definitely discounts for participants who have joined our iron fly workshop or iron condor workshop.
+- [3] (THEOPTIONSCHOOLofficial|QN4dC1a11LM) So, now iron condor, iron butterfly, these strategies become really really really good because sufficient VIX is available.
+- [3] (SEBIRegisteredNanditaRai|9qgE8qofBz4) One stream is running horizontally and one vertically .
+- [3] (ThetaGainers|9vslKli6ht0) Sir, can we agree that the Iron Fly is both the most common and the best strategy?
+- [3] (THEOPTIONSCHOOLofficial|4gpW2RP014Q) One of the best conservative strategy I prefer in my accounts is iron butterfly.
+- [3] (unknown|A0aG9ye1de0) Please don't spread any more rumours on this.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) Now this person came to me and he says sir what what is advanced option tra trading strategy or is calendar spread or double calendar spread uh an advanced option trading strategy?
+- [3] (SEBIRegisteredNanditaRai|-ASZcXSqgkE) One is horizontal, one is vertical.
+- [3] (Quantsapp|59cXVAYXkdA) Ratio Spread Explained: | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|RI-x_iDVVXw) Now, what I have done is this is a bear put spread.
+- [3] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) So definitely in our workshops or in any of our iron condor webinars, we we show you the worst iron condor, how we get out of that.
+- [3] (Quantsapp|5JHTCHh5nrk) So let's look at that, which is the spread .
+- [3] (THEOPTIONSCHOOLofficial|RpkmjxzdksE) So all the best and see you there with in the webinar with a very, very knowledgeable webinar on calendar spreads.
+- [3] (SEBIRegisteredNanditaRai|RxcJSeTFjco) To everyone who is in the vertical live , a very big good morning to you all.
+- [3] (wisetrader2020|AhHe6zwG52k) Using that, they spread fake, false news to you.
+- [3] (THEOPTIONSCHOOLofficial|AoKLie0xYJU) One is iron condor, one is iron butterfly, and third one is double calendar spreads.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, in a in order to get a little credit, or some good credit, ratio spread should be created uh well in advance in the series.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, these are the parameters of ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Second method is convert the spread into butterfly.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, [snorts] bull put spread is a bullish strategy and this diagram the left side of the diagram is a bull put spread diagram where we are selling a put and we are buying a lower strike put.
+- [3] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) So this trade is slightly superior to call ratio spread.
+- [3] (Quantsapp|SDk738Ft6Xs) So it is called as a bear put spread.
+- [3] (Quantsapp|SDk738Ft6Xs) So that created a butterfly wherein my losses were also capped.
+- [3] (THEOPTIONSCHOOLofficial|SMWxa20nDs0) So, the three courses are iron condor, iron fly, and calendar spread.
+- [3] (SEBIRegisteredNanditaRai|SpcLTBzjqY0) One vertical and one horizontal.
+- [3] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) Our initial trade-off ratio spread is one call bought and two calls sold.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Similarly, you can create a condor in put also.
+- [3] (ganeshsharmalive|3R12IWKRFno) So, at every strike where he has created an Iron Condor, wherever he has sold, he has also bought right behind it.
+- [3] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) So iron butterfly basically rewards you for your precision.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, this is a balanced iron condor.
+- [3] (THEOPTIONSCHOOLofficial|CWdp07EzO1U) This is not a standard iron condor.
+- [3] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Shrink your iron condor into iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, first thing is what is the width of iron condor?
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, width of iron condor is the difference between the sold call strike and sold put strike.
+- [3] (THEOPTIONSCHOOLofficial|TnW0R47nYcg) So, I have removed the call side and I have added a bull call spread to the trade.
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) This ONE Adjustment Fixes Almost ALL Iron Condor Problems, Even For Working Professionals | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) Once we have completed the iron condor, now we'll let us start running it.
+- [3] (THEOPTIONSCHOOLofficial|UFbYh_r4WkM) People who have attended our Iron Fly workshop, you they know what kind of adjustment are possible.
+- [3] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) So upside we still have a lot of safety and downside because I have added a put spread, that is helping us a lot.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Second thing is what is the wing size of iron condor.
+- [3] (ThetaGainers|UPzAQz5oA_A) So, basically, I believe in creating a calendar split in NiFi.
+- [3] (ThetaGainers|UPzAQz5oA_A) You can create it in the classic calendar.
+- [3] (ThetaGainers|UPzAQz5oA_A) There haven't been any significant changes in your credit spread yet.
+- [3] (ThetaGainers|UPzAQz5oA_A) Now, you'll see that your credit spread is making a profit.
+- [3] (THEOPTIONSCHOOLofficial|D_eYd83Q-xM) So, these strategies are iron condor, iron fly, and calendar spread.
+- [3] (wisetrader2020|UXfSHop0HP8) Sometimes we even get these completely vertical swings.
+- [3] (Quantsapp|V89o2tek3RE) So I'm going ahead with bullput spread.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) So call ratio spreads provide a very good space for slow up [music] of the market and there is no issue in the fall of the market.
+- [3] (tradehunter458|18IBLsQw7tA) Sitaram Tejas brother, there is no spread in it.
+- [3] (THEOPTIONSCHOOLofficial|V_lPUtELoP4) So, see this video very, very carefully and this can solve lot of issues for call ratio spread trade.
+- [3] (unknown|E-TFgPHwqEk) So, the only answer is spread out, like
+- [3] (Quantsapp|W-5QYvjPn_g) We will go ahead and create debit spreads here.
+- [3] (SEBIRegisteredNanditaRai|0Gg2p60QREo) That's your opinion, Rakesh ji, but the vertical live is on for reach.
+- [3] (wisetrader2020|WiuW97bK_Cw) Uh your public calendar shows the meetings and calls that you had with private sector officials and foreign central bankers and uh members of Congress the Treasury Secretary.
+- [3] (SEBIRegisteredNanditaRai|X6teerozE7Y) So, a very, very good morning to everyone who is in Vertical Live.
+- [3] (unknown|EHA3IOxbwFU) The defence vertical is called Vayud.
+- [3] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) So, in addition to calendar spread something else was also created but we are just focusing on this calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) So, let us understand bear put spread.
+- [3] (unknown|YSux7rtMo9k) There'll be a spread because more
+- [3] (THEOPTIONSCHOOLofficial|Ex61ZQaFeMA) There there are adjustments which are very very expert adjustments like you are shifting your strategies like in iron condor you're adding a calendar spread or you're adding a bear call spread or you're adding a bull call spread in your other trades.
+- [3] (tradehunter458|F2op2Vcrzeo) The vertical live is still active.
+- [3] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) So, how one can save a put ratio spread in falling markets?
+- [3] (THEOPTIONSCHOOLofficial|Z-0k1GFWmjo) So, obviously a bull call spread will give me a loss in a bearish market.
+- [3] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) One is iron condor, one is iron butterfly, and third one is double calendar spreads.
+- [3] (Quantsapp|FOHY4OtK4Bs) Options Trading Strategies For Horizontal Spreads | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, add some low-cost bull call spreads.
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, don't think that okay, for one call I can I can add only one bull call spread.
+- [3] (Quantsapp|FdlBkTYL4hs) Trading with Small Capital Using Option Spreads | Quantsapp | Quantsapp
+- [3] (wisetrader2020|ZlSMGX05fsw) That's why you should just build an iron fly.
+- [3] (SEBIRegisteredNanditaRai|3hplgklYmRA) So, good morning everyone who is in the vertical live.
+- [3] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) So, this is leg one of the iron condor.
+- [3] (SEBIRegisteredNanditaRai|3hplgklYmRA) Very, very good morning to everyone who is in the vertical live, right?
+- [3] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) Obviously, we had shown in our iron fly workshop how to do the adjustments, how to lock the profit.
+- [3] (tradehunter458|_IYiQEXoqIc) Okay okay okay, sorry sorry sorry, the vertical viewers can't see it.
+- [3] (tradehunter458|_IbVzUcEsDw) Sir, this vertical stream keeps coming up repeatedly.
+- [3] (SEBIRegisteredNanditaRai|_ZOdNouIB2k) Okay, let me check the vertical live as well.
+- [3] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) So, let me check the vertical live once , so...
+- [3] (Quantsapp|HpZ1MhV6g-Y) Quantsapp: Result Calendar || Quantsapp #Options Analytics Tool | Quantsapp
+- [3] (SEBIRegisteredNanditaRai|HuphPh5HVtM) That is your preference, Rakesh ji, but that vertical live is on for a bit of reach.
+- [3] (THEOPTIONSCHOOLofficial|-Yt7eH822p0) So, this is our iron butterfly.
+- [3] (SEBIRegisteredNanditaRai|agZyAVZBaVA) So to everyone in the vertical live, a very, very good morning to you all.
+- [3] (SEBIRegisteredNanditaRai|5xpQUwsErjw) So, good morning everyone, to all those who are on the vertical live.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Now, as we know butterfly is a four-legged strategy.
+- [3] (unknown|b0sofgWSPdw) Sheet, so you will click on it as Untitled Spread Sheet and you
+- [3] (unknown|1zblK_4Y6XY) So, I was like, "Oh, what is spread?"
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, out of four legs two legs of call are used, two legs of put are used it becomes a iron butterfly.
+- [3] (SEBIRegisteredNanditaRai|IXvOUDvH9rM) Today in the vertical live you had the wrong date...
+- [3] (THEOPTIONSCHOOLofficial|26FHXZ_coLE) So this becomes one is to four the ratio spread.
+- [3] (unknown|IcUayA5zw_s) So, a debt mutual fund can spread your
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So today what I'm going to do in today's video, I will be talking about five different possible adjustments in iron condor strategy.
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) So, right now you are on the vertical live.
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) One is a horizontal live , and one is a vertical live.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So now what has happened is this has got converted into iron butterfly.
+- [3] (SEBIRegisteredNanditaRai|ceCFjvofYDk) One stream is horizontal and one is vertical.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So this is one of the best adjustment that okay you convert your iron condor into iron fly and it becomes a low risk rate.
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) So, now let me show you few examples where you will understand what is iron fly and what is the difference a proper learning in iron fly can make in your trading journey and the difference is huge, right?
+- [3] (SEBIRegisteredNanditaRai|dExQj5W1v28) So hello everyone, like I have just closed the vertical live.
+- [3] (tradehunter458|dURonv3X5xo) People watching the vertical live stream, tell us in the chat box too.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Similarly, a call butterfly can be selling two lots of a single strike, buying a lower call, and buying a higher call.
+- [3] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) So, this is standard butterfly with very similar wings.
+- [3] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) Out of these four techniques, uh which of them can be further converted into a butterfly?
+- [3] (THEOPTIONSCHOOLofficial|dsU0mgZhIvA) One is for iron condor, one is for iron fly, one is for double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) Second X or return number two will come through iron condor on pledged margin.
+- [3] (THEOPTIONSCHOOLofficial|eHSmuvu5lLI) Put butterfly is slightly below the market.
+- [3] (THEOPTIONSCHOOLofficial|JlY5rsai-_E) One is iron condor, one is iron fly and one is double calendar spread.
+- [3] (SEBIRegisteredNanditaRai|6jbEPjU2CpY) So very very good morning everyone, good morning to those in the vertical live as well.
+- [3] (Quantsapp|KA3XTUpC8hQ) So it is called as a bull call spread wherein you are buying an At the money or probably one strike in the money depending on our view, we basically are buying and At the money option and we are selling an out of the money option so that the sold leg is also paying us off for the title.
+- [3] (Quantsapp|KA3XTUpC8hQ) So fourth strategy would be a ratio call spread which one can initiate.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Okay, let us now briefly talk about time spreads, right?
+- [3] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) Okay, again market has gone up a bit, so maybe my profit in put calendar has reduced, and there is a small profit.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Payoff diagrams in calendar spreads or in double diagonals or in diagonals or in double calendar spreads, they are not that useful.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So I have taken a slightly hypothetical basic structure of calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, that is the advantage of this calendar spread that okay, risk is low, but profit can be very very good, right?
+- [3] (wisetrader2020|7Xfk6lOCy6g) So this volatility and these spreads are evidence that Monday is going to be stormy.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, the What is the major pitfall in this calendar spread?
+- [3] (wisetrader2020|7Xfk6lOCy6g) People from the Hindu Committee are saying, "Brother, you are doing a noble job.""You are the true servant of the Hindu religion." Right, the filth spread in society by hypocrites.
+- [3] (THEOPTIONSCHOOLofficial|L-FrqQsX8k4) One is iron condor, one is iron fly, and third is calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Once market has gone up, we have completed the butterfly by selling two calls which are at a higher strike.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So there can be a requirement of additional position also to bring these Greeks in line as an adjustment process in case of these calendar spreads or diagonal spreads, right?
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So we are completing the butterfly trade and we are locking the profit completely.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, in these markets, better than call spread, definitely a bull put spread.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Rao says, "What would be the margin requirement for legging butterfly?" The margin requirement will be same.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, I really like this choice of setting up a broken wing butterfly.
+- [3] (ThetaGainers|0TjVcPno8rg) Spread is important, this is what it means One and more than one lags jahan pe lag Those spreads will be called spreads here.
+- [3] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) So I will add this put spread now.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, instead of just buying a naked call, what I will do, I will create debit I will create a bull call spread.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, a very special kind of a uh iron condor is Z lizard.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, I'm creating only one half of the butterfly.
+- [3] (THEOPTIONSCHOOLofficial|LMF1_pjiv0Y) We have two other courses, iron condor and double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) We have explained all these adjustments and many more advanced adjustments in our double calendar workshop.
+- [3] (unknown|8df7Bu0vWV8) held at any time during the calendar year
+- [3] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) So that calendar has shifted into something else.
+- [3] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) Recently on our channel, I shared a video showing one specific adjustment for the iron condor strategy.
+- [3] (wisetrader2020|96ulo4VUyzM) This Hindu-Muslim discord that you have spread.
+- [3] (tradehunter458|LzsBNH_YPPA) Sir, FTMO has a spread, please guide me a little.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Second is creating creating a credit spread, right?
+- [3] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) Understanding calendar spread is okay but more important is understanding these two golden rules of execution.
+- [3] (ThetaGainers|M51L5OXN-E4) This will work as a iron condor.
+- [3] (unknown|-p8-HsjWhFE) front is and the butterfly doors.
+- [3] (THEOPTIONSCHOOLofficial|Mx2CVA90-6o) condor, and double calendar spread in
+- [3] (SEBIRegisteredNanditaRai|0XAWrUVYtAs) Those who are in Vertical Live, please join the Telegram community.
+- [3] (SEBIRegisteredNanditaRai|2bknAv5IoVU) Whoever has added, in vertical live, horizontal live, right in the chat, who all have added?
+- [3] (unknown|NSuye4EUMuI) Some people also choose to do it on the calendar month.
+- [3] (THEOPTIONSCHOOLofficial|NcZB4y0VyXw) These are bull call spread, beer call spread.
+- [3] (ThetaGainers|9IodHBgG8Z8) The calendar will either save you while VIX is rising because you have kept vega positive, or it will give you a profit.
+- [3] (unknown|-p8-HsjWhFE) like the butterfly doors that go up and
+- [3] (ThetaGainers|9IodHBgG8Z8) Your iron fly will be created well.
+- [3] (ThetaGainers|9IodHBgG8Z8) What are the pros of an iron fly?
+- [3] (unknown|O1LTtWGL-Ik) The tree starts spreading as soon as it comes out of the ground.
+- [3] (THEOPTIONSCHOOLofficial|2jwQM3Hq6FU) The Butterfly Spread | High Reward Low Risk Setup | THEOPTIONSCHOOLofficial
+- [3] (ThetaGainers|OoVDJs46_6Q) To obviously dekho, main hun, main last day pe adjustment nahi karunga; calendars ke under bilkul bekar baat hai.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) This is going to be a very interesting video on calendar spreads.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) To compare all three types of calendars, what we will do, we will create all the three calendars on same date and with same strikes, not changing anything so that proper comparison can be done.
+- [3] (ThetaGainers|9IodHBgG8Z8) So, the iron fly is now created.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) This slide gives us Greeks for this weekly weekly calendar wherein what we see delta is almost neutral.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) ratio [music] spreads can be call ratio spreads also but we will be talking about call ratio spreads [music] only.
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) allowed us to create an iron condor in
+- [3] (THEOPTIONSCHOOLofficial|2jwQM3Hq6FU) So, generally it is also known as one to one strategy or call butterfly strategy.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, let us see what happened to the Greeks of this [music] monthly monthly calendar.
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) we will record few iron condors for
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) you who have enrolled for iron condor
+- [3] (unknown|PSGx1Q5D5Qs) profit and he catches those spreads and
+- [3] (ThetaGainers|9IodHBgG8Z8) Your trade will come back to an iron fly.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So many many variations of calendars are possible.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So in this video I will be starting with a slow calendar spread so that least adjustments are required and still we are able to reach our profit targets.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So that completes the calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) What is the benefit of this double calendar?
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So we must be very very carefully watching the calendar spreads during the market.
+- [3] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) So we will see what has happened to a nifty monthly iron condor in last one year.
+- [3] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) Uh the main problem in those kind of spreads in these kind of markets is whether you are able to execute the trade uh pretty well or not.
+- [3] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) Uh please note, I am talking about butterfly.
+- [3] (ThetaGainers|4QFQ3PnohEg) The ratio is very low so unless You are inside the green area of ​​the Iron Condor.
+- [3] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) So, that strategy will be known as put butterfly strategy where one-to-one trades are taken with the help of puts only.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) Only sir, it would be good to know in what scenarios we should use the calendar option strategy.
+- [3] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) So suppose you're making an IV trade wherein higher IVs are sold and lower IVs are purchased, something like a double calendar spread but market makes a much bigger move.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) There are two variations of the calendar option strategy.
+- [3] (SEBIRegisteredNanditaRai|9V8wFEVRdYo) So everyone, very, very good morning to all those on Vertical Live.
+- [3] (TradingwithGroww|PhvkL2LR0Sg) So, it may be just like a fraction [snorts] of a percentage uh in terms of the money that I'm making in the option selling or in the iron condor trade.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) This is known as beer call spread.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Uh equivalent of bear call spread in bullish is by using some puts.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) Third strategy which I've shown you is a bull call spread.
+- [3] (BeingTraderOfficial|PtG0wq7YVts) double diagonal option strategy | high volatility options strategies |iron condor vs double diagonal | BeingTraderOfficial
+- [3] (ThetaGainers|Q2xfxeisBUA) There is a calendar and I have applied it and posted it here because see.
+- [3] (unknown|9oGcdVP7kAI) have to account for the spread too.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) The name of the [music] strategy is ratio spreads.
+- [3] (THEOPTIONSCHOOLofficial|QaRaRV8ehZU) So, we have done one iron condor workshop and we have done one iron butterfly workshop.
+- [3] (unknown|Qi2_xCD8pOg) TTC spreadsheet once you do you'll land
+- [3] (unknown|Qi2_xCD8pOg) click here for your free spreadsheet
+- [3] (Quantsapp|9r30rDtFJDI) So, we will select a bull call spread here.
+- [3] (unknown|4ao5mt7ROeU) horizontal and vertical integration.
+- [3] (ThetaGainers|9vslKli6ht0) Otherwise, fewer people used the Iron Fly.
+- [3] (unknown|Qi2_xCD8pOg) are all plugged into your spreadsheet
+- [3] (tradehunter458|4pSGT_pClcY) The stream you are watching is the vertical one.
+- [3] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) Previous videos, we have already seen a ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) So for you modified butterfly spread is a advanced strategy.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) So just by seeing uh these patterns you are able to see that yes this is a double calendar spread great hats off to your knowledge sir and even Mr.
+- [3] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) You can see uh I have already shown you the strikes but we have not gone based on the spread we have gone based on uh some of the Greeks.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) So I I'm I'm much more in favor of calendar spreads and double calendar spreads compared to diagonal spreads.
+- [3] (SEBIRegisteredNanditaRai|-ASZcXSqgkE) So here, I don't think we should...Umesh ji, how do we shift from vertical to horizontal live?
+- [3] (Quantsapp|5DLfO1Ad1To) Vertical Spread Option Trading Strategy | Vertical Spreads Explained | Quantsapp
+- [3] (ThetaGainers|A8ucaccWoUg) Safest Option Selling Strategy for beginners | vertical spreads | ThetaGainers
+- [3] (tradehunter458|5ExIMAGprz0) So it's the same thing, you must know this and just keep looking at the calendar.
+- [3] (THEOPTIONSCHOOLofficial|RI-x_iDVVXw) So, I will add one bull call spread to the trade.
+- [3] (Quantsapp|AFUMYF6fiF0) Trend Trading with Diagonal Spreads #tradingstrategy #stocktrading | Quantsapp
+- [3] (tradehunter458|RacnRdfRf7A) This vertical stream is for everyone else.
+- [3] (THEOPTIONSCHOOLofficial|Adrq6tH1lqI) This all of us know is is a bear put spread.
+- [3] (ThetaGainers|RmZlmcGIwxk) So, they've proposed eliminating calendar spreads, which are essentially reducing margins by buying next week's options.
+- [3] (THEOPTIONSCHOOLofficial|Adrq6tH1lqI) So, we have done a workshop on iron condor.
+- [3] (ThetaGainers|RqNZkVIM-8M) Zero Loss Iron Fly Strategy: Myth or Reality?
+- [3] (tradehunter458|AkV69zI_u7o) You can do one thing, you are watching the vertical stream on your phone, right?
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Ratio Spreads | Best ways to trade | Ratio spread adjustments | The Option school | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, ratio spreads can be created for calls, it can be created for puts, or it can be created for call and put both.
+- [3] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) So, in today's video, we will see a weekly iron fly.
+- [3] (unknown|5KCjX6XtjRo) recycler's margin is the spread between
+- [3] (THEOPTIONSCHOOLofficial|Av_BcLtsVcU) So now next step is in our weekly iron butterfly we got our direction correct and we made profits.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, it will get converted into a butterfly spread.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, butterfly definitely gives you a lot of time, lot of thinking process, lot of adjustment is possible so that whatever little bit of risk is left, that also can be mitigated.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, you get some credit from a bear call spread, some credit from a bull put spread.
+- [3] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) So why put ratio spreads are really great trades to be done?
+- [3] (Quantsapp|SDk738Ft6Xs) So this strategy is called as a bear put spread.
+- [3] (Quantsapp|SDk738Ft6Xs) We can make a simple modification to it and convert it into a ratio call spread.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, overall iron condor is also limited loss, limited profit kind of a strategy.
+- [3] (tradehunter458|SGOLQ0Wu9YM) The vertical live setting was a bit off, it’s fine now, don't worry, all good, all good.
+- [3] (tradehunter458|SGOLQ0Wu9YM) You seem to have joined the vertical stream.
+- [3] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) The market is going up, still my calendar spread is giving me a loss; so what?
+- [3] (Quantsapp|SftjgfP_Z_0) Overview of Call Ratio Back Spread | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) Option Trading Strategy in Nifty | Call RATIO SPREAD | OPTION Adjustments | THEOPTIONSCHOOLofficial
+- [3] (tradehunter458|T0a_LaGqdSk) Tell me, how much spread do you pay?
+- [3] (tradehunter458|TBrnktgLHRM) Yes, look, the BTC trade has formed here, the vertical viewers will see it too.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, that's why this is known as iron condor.
+- [3] (SEBIRegisteredNanditaRai|CBPDS2lAlDU) So, a very, very good morning to everyone who is in the live vertical.
+- [3] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) The differences are in iron butterfly there can be a good amount of profits, right?
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, three three types of condors are possible.
+- [3] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) Whenever you will convert your iron butterfly into iron cond you are increasing the risk.
+- [3] (THEOPTIONSCHOOLofficial|CWdp07EzO1U) This is something which is a tweaked iron condor, and this tweaking is done out of our own experience.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, we should be very clear what kind of profit and loss is possible in iron condor.
+- [3] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, iron butterfly option trading strategy, all of us know iron butterfly strategy is a very stable strategy.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Uh many people confuse between width and wing of iron condor.
+- [3] (SEBIRegisteredNanditaRai|Te1PJPDd9i0) Whoever has added it, in vertical live, in horizontal live, write in the chat, who all have added it?
+- [3] (SEBIRegisteredNanditaRai|Te1PJPDd9i0) There are so many questions in the vertical live too.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) This this vertical line is market in this payoff diagram.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) This whole straight line, this is the width of iron condor.
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) So first we'll see how to construct the iron condor.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, first thing is width of iron condor.
+- [3] (tradehunter458|UEvGNVnu2p0) The screen is looking small because you are sitting in vertical mode.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) This vertical line is showing market.
+- [3] (THEOPTIONSCHOOLofficial|UFbYh_r4WkM) We have three workshops, Iron Fly, Iron Condor and Calendar Spread.
+- [3] (ThetaGainers|UPzAQz5oA_A) So, today's topic is basically, what is a classic calendar spread?
+- [3] (ThetaGainers|UPzAQz5oA_A) So, let's learn the classic calendar spread .
+- [3] (ThetaGainers|UPzAQz5oA_A) The classic calendar spread basically involves selling strikes.
+- [3] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, let us see whether that can be done or not and what are the consequences of doing a weekly iron butterfly and what are the consequences of doing a monthly iron butterfly?
+- [3] (ThetaGainers|UPzAQz5oA_A) So, that becomes a classic calendar.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) We will also see what kind of iron condor will it be in case I increase the wing size.
+- [3] (THEOPTIONSCHOOLofficial|DURYW_Z-WIc) We will convert it into a ratio spread.
+- [3] (ThetaGainers|UPzAQz5oA_A) So, in a way, it's the same as with the Iron Condor, same.
+- [3] (ThetaGainers|UPzAQz5oA_A) You'll learn this in the iron condor.
+- [3] (ThetaGainers|UPzAQz5oA_A) So, this was a basic calendar spread, a classic calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|UVDXCgUaL6A) That is the feature with uh iron butterfly.
+- [3] (SEBIRegisteredNanditaRai|0Gg2p60QREo) You have joined the vertical stream.
+- [3] (wisetrader2020|UjmlYNimITY) This Your Calendar longs or the three-step option strategy?
+- [3] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, both the things which happened in the market today are not at all suitable for iron butterfly strategy.
+- [3] (SEBIRegisteredNanditaRai|VMFcXq8zRzM) So, a very, very good morning to everyone, and good morning to those who are in Vertical Live too.
+- [3] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, let us see what kind of losses happened into a weekly iron butterfly and a monthly iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|VTqqrnDeDU8) So, there was a thought process that okay, shall we remove this bear put spread or not?
+- [3] (THEOPTIONSCHOOLofficial|V_lPUtELoP4) So, what I did, I created a trade which is known as call ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) So, now I have shown you three different strategies, iron condor, iron butterfly, and double calendar spread.
+- [3] (tradehunter458|Vh5VNK2RGiI) The vertical live work went a little wrong.
+- [3] (unknown|VlF3LU1Wix4) So, we work in four major business verticals.
+- [3] (unknown|VlF3LU1Wix4) So, we have made more verticals separately.
+- [3] (unknown|Vz7VroP26Co) spread that the bank charges uh so it is
+- [3] (Quantsapp|W-5QYvjPn_g) We will still go with vertical spreads, but here we will create credit spreads.
+- [3] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) This completes the iron condor.
+- [3] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) The toughest possible uh market scenario for an iron condor.
+- [3] (unknown|Wkt9kog5xBQ) be spreads how to do a spread how to L A
+- [3] (unknown|Wkt9kog5xBQ) scop you you or you do a spread you L it
+- [3] (SEBIRegisteredNanditaRai|EEXK6w2g84c) So, there are quite a few questions in the vertical live as well.
+- [3] (unknown|EG4acdv-H-4) spread it across the globe, right?
+- [3] (THEOPTIONSCHOOLofficial|XiWT2UoGzu4) Today's strategy is a version of ratio spread, but we also call it as a Jeep strategy.
+- [3] (THEOPTIONSCHOOLofficial|0GhtFBSuYjg) We had already conducted two workshops, one in Iron Condor and one in Iron Butterfly.
+- [3] (unknown|Y96UV4p2f5I) indifference spread across the rest of
+- [3] (THEOPTIONSCHOOLofficial|5NIZvjQsczU) So, simply saying what he said, I've created three calendar spreads.
+- [3] (unknown|Em_Yyx_sEDs) others lives just by that one butterfly
+- [3] (unknown|YSux7rtMo9k) the risk, what happens is the spread in
+- [3] (tradehunter458|YV3L0jWT2jc) Your spread comes from the forex broker.
+- [3] (tradehunter458|F2op2Vcrzeo) Your spread is covered in a forex broker.
+- [3] (THEOPTIONSCHOOLofficial|5Ts2JxcvQHI) This is the bear call spread of the trade.
+- [3] (wisetrader2020|YlvMuNueCno) So, we, the honest retail traders who live our simple lives, will also have to come together and spread awareness.
+- [3] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) So, today what I will show you an adjustment in put ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|5Ts2JxcvQHI) We have done three workshops, iron condor, iron fly, and calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|Z-0k1GFWmjo) So, we converted that bull call spread into a call ratio spread.
+- [3] (tradehunter458|ZHlBUdXVmu4) Sir, this vertical stream keeps coming up again and again.
+- [3] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) That's why I created a put ratio spread, but market has become bearish.
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, even people with iron condors are asking shall I roll over?
+- [3] (wisetrader2020|FSw7dv1a_vU) The second calendar strategy is done with big money.
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, again, for for one call, I can have two bull call spreads.
+- [3] (wisetrader2020|FSw7dv1a_vU) They've spread a lot of hatred in the name of religion.
+- [3] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) We have compared both the things, a weekly iron butterfly and a monthly iron butterfly option strategy.
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) You can make it a calendar spread also.
+- [3] (unknown|Fof5nQLxnXc) media mostly helped information spread
+- [3] (BeingTraderOfficial|FpSx3AXi24c) ratio spread adjustment | how to manage ratio spread | | being trader | ratio spread management | BeingTraderOfficial
+- [3] (THEOPTIONSCHOOLofficial|1UXCig_5FbM) The point is that iron butterfly can be highly rewarding.
+- [3] (tradehunter458|_-jbtxpV6oA) To everyone watching in vertical mode too, good evening.
+- [3] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) So, these are the four legs in iron condor.
+- [3] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) So, why I'm saying that iron condor is uh something like gold standard for working professionals?
+- [3] (unknown|GCmcthnCt8k) crore rupees spread across two financial
+- [3] (unknown|GVg52KoFgNc) there the whole mess is spread out.
+- [3] (BeingTraderOfficial|GWKl5DYnDas) butterfly option strategy | no loss option strategy | low risk high reward option strategy | | BeingTraderOfficial
+- [3] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) What we will do, we will convert this naked sold call into a calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|0GhtFBSuYjg) Second strategy is Iron Butterfly strategy.
+- [3] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) One is iron condor, one is iron butterfly, and third one is double calendar spreads.
+- [3] (unknown|Gsr6ihsqjKY) So in line with our motto to spread
+- [3] (tradehunter458|_IbVzUcEsDw) Those who are sitting here in our vertical live stream, one second, one second, I am giving it, brother, I am giving it, don't worry, don't worry, don't worry.
+- [3] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) There is a very fine difference between call ladder and call ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, today we'll be talking about a very very good strategy which is butterfly strategy.
+- [3] (THEOPTIONSCHOOLofficial|_hXQ9sby6ZE) We have done workshops in three courses iron corner, iron butterfly and double calendar spread.
+- [3] (wisetrader2020|_uvLH_RzOfM) To simplify this further, see, suppose the price is very volatile, understand this carefully, and sometimes spreads also become high.
+- [3] (TradingwithGroww|HZNzRJ-nIxM) What Makes Calendar Spreads Profitable?
+- [3] (unknown|HhP-NV-Ea9A) related to Iran now, it has also spread
+- [3] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) Those who are watching in the vertical live.
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) We are conducting a calendar spread
+- [3] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) Those in the vertical live who are not able to see the chart properly can join the horizontal live; there you will see the full, clear-cut picture of the chart, okay?
+- [3] (THEOPTIONSCHOOLofficial|HvIpWs7tLgQ) This is a one to one call butterfly.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, today what we will see uh we will talk about butterfly and iron butterfly which can be used in Nifty, it can be used in Bank Nifty, and it can be used in stocks also.
+- [3] (SEBIRegisteredNanditaRai|agZyAVZBaVA) Sorry, you have joined the vertical live.
+- [3] (THEOPTIONSCHOOLofficial|azWn10DgIU0) So, as we start coming down, so these become a favorable strategy compared to an iron condor.
+- [3] (THEOPTIONSCHOOLofficial|azWn10DgIU0) So, many times what I have seen is that okay, we have created a structure trade and we have created iron condor also.
+- [3] (THEOPTIONSCHOOLofficial|azWn10DgIU0) So, whatever is the selling strike in iron condor, the similar kind of selling strike is there in structure trade also and similar kind of selling price is there in combo two also.
+- [3] (unknown|I2VKxnyDF30) spread automatically increases, but look
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, let us let us start quickly and first thing is difference in butterfly and iron butterfly.
+- [3] (unknown|I2VKxnyDF30) So, in a way, you can say the spread has
+- [3] (SEBIRegisteredNanditaRai|b3g-xwLtjns) Those in the vertical live who can't see the chart clearly, you can join the horizontal live, and you will see the entire chart picture clearly there, okay?
+- [3] (tradehunter458|bWbsg69FlDw) Those who are watching the vertical live, and...
+- [3] (SEBIRegisteredNanditaRai|bYIlyV0wj0U) So, due to the weather, there is a lot of viral infection spreading here.
+- [3] (THEOPTIONSCHOOLofficial|bYmLLr7j-Wk) So, we are converting the trade from a naked put to a bull put spread.
+- [3] (Quantsapp|bexVe3O6kAs) Understanding Debit and Credit Spreads (Marathi) | Quantsapp | Quantsapp
+- [3] (TradingwithGroww|briXvsJTHrE) What are spreads in option trading?
+- [3] (THEOPTIONSCHOOLofficial|bwLaGtjqsKs) Zero Cost Wide-Range Option Trading Strategy | Call Ratio Spread | THEOPTIONSCHOOLofficial
+- [3] (tradehunter458|cA8a43df1Oc) Those watching the livestream vertically, brother, like the video and subscribe to the channel.
+- [3] (learntradingwithkb|cCBYsVKiDtA) The third rule that is coming is the removal of calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, two legs of put are used, two legs of call are used and ultimately we are able to do four four legs and this becomes an iron butterfly.
+- [3] (unknown|IcUayA5zw_s) attractive spreads while still giving
+- [3] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) The main live that is running, go back from here, and there will be two lives running, one vertical and one horizontal, so you are in the vertical live, please shift to the horizontal one.
+- [3] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) So, whoever is in the vertical live, please shift to the horizontal live.
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) You have joined the vertical live right now.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, this is an example of iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|26FHXZ_coLE) This trade becomes one is to four ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|cVPWgYMsd2I) With all this background, now let us look at a real example of high-VIX scenario for calendar spread.
+- [3] (Quantsapp|cYsjqQ6J_LM) You can go with a bull call or a bear put spread.
+- [3] (SEBIRegisteredNanditaRai|ItwyYRLNJc0) Use different thumbnails for vertical live.
+- [3] (SEBIRegisteredNanditaRai|ItwyYRLNJc0) So, for those who are on vertical live, where you see the mobile shot screen, I just request you to shift to horizontal live.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So this adjustment number four is that okay you immediately convert the iron condor into iron butterfly.
+- [3] (wisetrader2020|J71Fg2dXpd8) So, basically I created an iron fly, with a call write as well.
+- [3] (THEOPTIONSCHOOLofficial|cxhX-1Gz4fw) That will give you the idea that how that framework works, how the framework of iron fly and iron fly adjustments work and that's a great strategy for specially for working professionals because not many adjustments are required during the month.
+- [3] (tradehunter458|d-x0gmlrsK0) Those who are watching the stream in the vertical, I'm talking to you too.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So, once your trade gets converted into iron butterfly, now you have you have changed the gear.
+- [3] (ThetaGainers|dEEDYOuv4xs) The Butterfly : Best Option Strategy, Low Risk High Reward || Best Adjustments | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) This is a very standard way of doing iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) You cannot say that okay, I have shifted from iron condor to iron butterfly, I will still apply iron condor adjustments.
+- [3] (tradehunter458|dURonv3X5xo) Sir, the screen is appearing vertically .
+- [3] (SEBIRegisteredNanditaRai|dlr5xdEJnvU) So, whoever is in the vertical live and has a question, please join.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So, once the trade gets converted into iron butterfly, I will wear a different hat, I will become a iron butterfly trader and I will adjust according to iron butterfly.
+- [3] (tradehunter458|doTl0UN6wH4) What you are seeing in vertical here, you will see in landscape mode there.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So, I can add few other strategies to that trade and protect my iron condor.
+- [3] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) So, out of these four techniques, which of them can be further converted into butterfly and how?
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) So, I'm I'm having an iron condor, which is already here and it is getting challenged.
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) That is the biggest problem for a normal trader who is trading iron fly.
+- [3] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) We deploy a high probability range bound strategy safe strategy like iron condor.
+- [3] (Quantsapp|JHBaagLGm3I) Volume PCR aur Bull Put Spread: Nifty Weekly (Hindi) | Quantsapp | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|eCdLzKmRm6M) We are conducting a special live workshop on iron condor.
+- [3] (THEOPTIONSCHOOLofficial|eDgXUSN08FE) We have three courses, iron butterfly, iron condor, and double calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) Today, I am going to talk about another great strategy known as iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) One is known as iron butterfly, and one is known as butterfly.
+- [3] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, today we are discussing iron butterfly, and it's a great credit strategy.
+- [3] (Quantsapp|KA3XTUpC8hQ) So that is the time we try to initiate a bull call spread.
+- [3] (Quantsapp|KA3XTUpC8hQ) So now the third strategy is the ratio call spread.
+- [3] (TradingwithGroww|ewnOJxsrFMY) Trading Sideways Markets with Iron Fly📈 | TradingwithGroww
+- [3] (tradehunter458|2OwDxu5kWuo) People watching the live stream in vertical mode, brother, you can also comment there.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, that is why I said, "Okay, let us give you basics of some of the time spread options strategies." Although I don't think this will be sufficient.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) They're also known as horizontal spreads.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, most popular option strategies in time spreads are calendar spreads and double calendar spreads, right?
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, basically, uh what are the finer details of this calendar spread?
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, in these kind of market it makes much more sense to use close strategies, and calendar spreads or time spreads are also sort of close strategies, But, good knowledge of Greeks is a must in creating and adjusting these time spreads.
+- [3] (unknown|7UAMgl8L0n4) WORKING PEOPLE STRATEGY IRON CONDOR !
+- [3] (Quantsapp|KDJwIJ6SggQ) Swing trading using Debit Spreads | Quantsapp | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, whenever you are doing a calendar spread, let us say as of now the example on screen is call calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) So, generally, you see what we say that okay, money in markets is is like a butterfly.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) What what is the biggest pitfall in calendar spread?
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, while creating these positions, while creating these calendar spreads, we need to be extremely extremely careful, right?
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Uh adjustment becomes a very very lethal tool while doing calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, can anybody help me and tell me what is the difference between calendar spread and diagonal spread?
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That that is known as a diagonal spread, right?
+- [3] (wisetrader2020|7cqG51MZzEs) Yes, it's just that you guys can help in...Reaching the right things to people, spreading the right knowledge.
+- [3] (THEOPTIONSCHOOLofficial|L37AJkecj30) Ratio Spreads Strategy (LINK TO JOIN WEBINAR IN DESCRIPTION) The Option School | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That is known as a diagonal spread.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That is the advantage of learning this this this spreads that they are very very universal in approach.
+- [3] (unknown|86-8serzCvg) let's look at the important calendar;
+- [3] (tradehunter458|87Teb0aj6t0) Those on vertical might see it a bit differently.
+- [3] (tradehunter458|87Teb0aj6t0) Yes, one is running vertically .
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, in that case bull put spread will be slightly better choice.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, upward journey to an extent will be taken care by this broken wing butterfly.
+- [3] (unknown|8Cl28ZBOtWg) getting spread on how you can best
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) The biggest advantage compared to uh buying a plain call or buying a bull call spread is here I'm not giving any money.
+- [3] (SEBIRegisteredNanditaRai|8KdJRi8YpFo) Those who are currently in the vertical live.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, please go ahead and click on few more likes so that we can go ahead and see how a broken wing butterfly can be set and whatever prices I'm showing you, they are end of the day prices for today only.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) The kind of strategy which I'm talking is is is you can have a like uh broken wing butterfly with a extra put sold.
+- [3] (unknown|LKAglcm8CHg) which is called 'Ek Geet' and 'Ek Safar' calendar.
+- [3] (THEOPTIONSCHOOLofficial|LMF1_pjiv0Y) You can also join our iron butterfly course.
+- [3] (THEOPTIONSCHOOLofficial|LQLYWKcGEog) You must know these Basic Iron Condors | Trading iron condor strategy | The Option School | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|LnoUYfCJYEI) So, let us understand bear put spread.
+- [3] (THEOPTIONSCHOOLofficial|2XJCfGojgoA) What is this kind of spread known?
+- [3] (wisetrader2020|96ulo4VUyzM) The best part was speaking openly against the hypocrisy spread in the name of religion; that was a huge risk at the time.
+- [3] (SEBIRegisteredNanditaRai|LvywvM0Opw0) Those who are currently on Vertical Live.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, I've created a bearish spread.
+- [3] (wisetrader2020|96ulo4VUyzM) You spread hatred, so that hatred will come back.
+- [3] (tradehunter458|LzsBNH_YPPA) That is a feature of Forex; you cannot trade there without the spread.
+- [3] (wisetrader2020|96ulo4VUyzM) The hatred spread among castes and in the name of religion will have to be paid for with blood.
+- [3] (THEOPTIONSCHOOLofficial|Mx2CVA90-6o) possible adjustments for iron fly, iron
+- [3] (ThetaGainers|9IodHBgG8Z8) You get the benefit of this high volatility in calendars.
+- [3] (SEBIRegisteredNanditaRai|0XAWrUVYtAs) Whoever is in Vertical Live, please do join, the link for the Telegram community is provided.
+- [3] (unknown|O1LTtWGL-Ik) You can see that tall vertical graph.
+- [3] (SEBIRegisteredNanditaRai|2bknAv5IoVU) There are so many questions in the vertical live as well.
+- [3] (ThetaGainers|9IodHBgG8Z8) You have created an iron fly here.
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) only like iron condor, iron fly, or
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) to do an iron condor in a weekly setup.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Weekly vs Monthly Calendar Spreads | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) who have already taken our iron condor
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) To begin with, [music] we have started with a weekly weekly calendar.
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) iron condor course, we will be sharing
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) iron condor possible every time?
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) You please write it in the comments why this happened, why weekly monthly calendar of same strikes [music] gave much more profit than weekly weekly calendar of same strikes.
+- [3] (ThetaGainers|9IodHBgG8Z8) This means how will the Iron Fly be formed now?
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, we have seen all the three calendars.
+- [3] (unknown|PSGx1Q5D5Qs) think in the early days spread I mean
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) There can be slow calendars, there can be fast calendar spreads, there can be ultra fast calendar spreads.
+- [3] (ThetaGainers|9IodHBgG8Z8) This will convert into an Iron Fly.
+- [3] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) Uh I will say deep in the money interesting spreads Kiran.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So what we are doing we are trying to do a July August calendar.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) This is the beauty of slow calendars.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) This is not good because in case market goes up, my put calendar is not going to give me any protection and my call calendar can uh become negative for me.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) Thanks for sharing the calendar options strategy.
+- [3] (THEOPTIONSCHOOLofficial|PWoRvV63GJk) So, we selected this call butterfly wherein one call was purchased, two calls sold, and one another call was purchased.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) You just execute an options calendar strategy somewhere near the bottom where the RSI is low.
+- [3] (unknown|PbHjd0OdS_Y) So whether you look at the calendar
+- [3] (TradingwithGroww|PhvkL2LR0Sg) So, that's how it is spread across.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) calendar spread, beer call spread and bull call spread.
+- [3] (unknown|4ao5mt7ROeU) of those spreads that come in between
+- [3] (ThetaGainers|Q2xfxeisBUA) Try to update on Telegram also calendar, how is it going, how is it not going, how?
+- [3] (SEBIRegisteredNanditaRai|9qgE8qofBz4) Well, those who are on the vertical live, please shift to the other live.
+- [3] (tradehunter458|QXA17ZArO3k) You're looking vertically, right?
+- [3] (unknown|4ao5mt7ROeU) There's a butterfly effect, maybe.
+- [3] (unknown|Qi2_xCD8pOg) small spreads which means this likely
+- [3] (Quantsapp|9r30rDtFJDI) The y-axis is on the vertical side and you will see the x-axis horizontally.
+- [3] (unknown|Qi2_xCD8pOg) yes I want the spreadsheet and it will
+- [3] (unknown|Qi2_xCD8pOg) email with the spreadsheet attached once
+- [3] (unknown|Qi2_xCD8pOg) spreadsheet let me show you how to do
+- [3] (Quantsapp|9r30rDtFJDI) So, you can deploy a strategy like a bull call spread here.
+- [3] (unknown|Qi2_xCD8pOg) spreadsheet and plug these numbers in
+- [3] (unknown|Qi2_xCD8pOg) spreadsheet and continuously do the same
+- [3] (unknown|Qi2_xCD8pOg) Rd aard strategy here on the spreadsheet
+- [3] (ThetaGainers|9vslKli6ht0) The Iron Fly isn't the most common.
+- [3] (unknown|Qi2_xCD8pOg) to get the free spreadsheet by clicking
+- [3] (unknown|Qo84QBo16SQ) this calendar year, the FIs didn't show
+- [3] (tradehunter458|QrYVMTKxTJs) You are on the vertical chart view of the stream , that’s why it’s not visible; go to the channel, Marmik bhai, there is another live stream going on.
+- [3] (tradehunter458|QsnTiXqSiK0) You have joined the vertical stream.
+- [3] (THEOPTIONSCHOOLofficial|A4-mfH7QbH8) We have seen call ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) So there is a question for you, does iron condor work or not?
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) Vijay also says looks like butterfly.
+- [3] (tradehunter458|4wabl6ScwJA) You have joined the vertical stream.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) on things which are obviously more in demand right so a lot of inquiries were there for planner spreads we said okay let us do that so obviously we want to do a webinar which we get uh good enrollments right so we will definitely do it on Greeks also [clears throat and cough] thanks Mr.
+- [3] (Quantsapp|51JZOUnuaMg) Understanding the Iron Butterfly Strategy (Marathi) | Quantsapp | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|R4UdZmJ3wDs) The Iron Condor Setup That Doesn't Need Nonstop Adjustments !
+- [3] (wisetrader2020|R8RYpRh_KCw) Whatever it is, I'm not discussing this much, and I've also shifted the calendars slightly.
+- [3] (Quantsapp|A4B2hf5gHas) Trend Trading with Diagonal Spreads | Quantsapp
+- [3] (tradehunter458|RD89EG5lBMc) Yes, a vertical one is also running.
+- [3] (THEOPTIONSCHOOLofficial|RI-x_iDVVXw) So, what I have created, I have created a bear put spread.
+- [3] (tradehunter458|A9QB8c89fGQ) Those watching in vertical mode didn't even say that the live stream looked different to them.
+- [3] (tradehunter458|AEVM_gzBWWQ) We already know that, so it's the same thing; you should already know this and just keep checking the calendar.
+- [3] (tradehunter458|AEVM_gzBWWQ) Yes, I have set up an automatic vertical live stream; I am using a technical tool, so it runs automatically and goes into the Shorts section.
+- [3] (tradehunter458|AMV5DguLntc) You have entered the vertical live stream, which is why it looks like that to you.
+- [3] (THEOPTIONSCHOOLofficial|114i6f2BtBM) Uh iron condor you should treat as one step.
+- [3] (THEOPTIONSCHOOLofficial|Adrq6tH1lqI) We have done a workshop on iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|RpkmjxzdksE) This is the third webinar in the series on calendar, double calendar, triple calendar, or I will say multi- multiple calendar spreads.
+- [3] (ThetaGainers|RqNZkVIM-8M) [snorts] >> This is what everybody calls zero loss iron fly.
+- [3] (ThetaGainers|RqNZkVIM-8M) मैं उसे इतना परेशान नहीं करता कि उसका जो >> I will treat iron fly as it is.
+- [3] (THEOPTIONSCHOOLofficial|S6_628dPWYM) This is not iron condor, right?
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Ratio spreads are one of the I'll say most underrated strategies, which can have excellent risk reward, and which can have excellent reward only in case we understand the adjustments.
+- [3] (BeingTraderOfficial|AukBMIuGUzk) put spread option strategy | BeingTraderOfficial
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, today I will be talking about call ratio spreads.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, today we are talking about call ratio spreads, and what kind of possible adjustments are there.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, very important, at what point in time you will convert this ratio spread into a bull call spread.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, obviously the butterfly trades are having very very limited risk, right?
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, once you have converted into a butterfly, it will give you a lot of breathing space.
+- [3] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) We have seen call ratio spread also but this trade put ratio spread is slightly better than call ratio spread because of the pricing of various puts.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, it's not that okay, this is same trade as butterfly.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) We will be definitely coming up with a webinar or recorded videos wherein in-depth we will be showing you back testing of how these three kind of adjustments can be done and ratio spreads can be used consistently in any kinds of markets, right?
+- [3] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) We will start doing a put ratio spread.
+- [3] (Quantsapp|3Ez54640C6w) Volume PCR se BankNifty Credit Spread Kaise Banaye (Hindi) | Quantsapp | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, bull put spread and bear call spread, overall this iron condor is created.
+- [3] (wisetrader2020|SmnIx5E1XpM) The public is spreading more than I am.
+- [3] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) This is part two of ratio spreads.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) This is the shape of the iron condor.
+- [3] (ganeshsharmalive|3R12IWKRFno) The answer is that the seller here must have created an Iron Condor.
+- [3] (BeingTraderOfficial|T1XyDmDsM9o) weekly iron fly | monthly ironfly | safest option  strategy | low risk high reward option strategy | BeingTraderOfficial
+- [3] (unknown|TKpp2lQJjGM) becomes the first to spread the good
+- [3] (THEOPTIONSCHOOLofficial|TKzUl_62y9Q) We have three courses, Iron Condor, Iron Fly, Double Condor Spread.
+- [3] (THEOPTIONSCHOOLofficial|TNDB5k7_u7U) There are two very prominent differences in iron condor and iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|CWdp07EzO1U) This has become a standard iron condor.
+- [3] (BeingTraderOfficial|TPWIkHLb-zs) We will check by creating a call spread .
+- [3] (unknown|3Up74s62Dss) common verticals that think about cyber
+- [3] (tradehunter458|TeB1a2ZNJqc) To those watching in vertical too, good evening to all, namaste sir.
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) Today we explore the potential of this high probability iron condor trade with a very good adjustment.
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) We know what is an iron condor.
+- [3] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) We have created a calendar spread.
+- [3] (tradehunter458|UEvGNVnu2p0) You must be watching in vertical mode, that's why it looks like that.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Width of iron condor is call strike minus put strike.
+- [3] (THEOPTIONSCHOOLofficial|D5g3eBe25Y0) Upside risk definitely is there because we have a calendar, but we have not added any extra calls.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) The wing size of iron condor is whatever is the call strike sold minus call strike purchased or put strike sold minus put strike purchased.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) That is known as wing size of the iron condor.
+- [3] (unknown|D9IR8ZL7HOM) the clock spreading its fixed costs over
+- [3] (ThetaGainers|UPzAQz5oA_A) We'll explain this as a trading sentiment and manage it because it's basically like an iron condor.
+- [3] (ThetaGainers|UPzAQz5oA_A) You're going with a negative sentiment and buying a slightly higher amount of calendar because you know volatility will increase.
+- [3] (THEOPTIONSCHOOLofficial|DURYW_Z-WIc) Yes, a similar trade wherein one is to three ratio spread can we done for call side also?
+- [3] (ThetaGainers|UPzAQz5oA_A) That's it, just like with the Iron Condor.
+- [3] (unknown|D_6sQuS1jAI) the market, this increase in spreads for
+- [3] (unknown|D_6sQuS1jAI) they're not designated in the calendar
+- [3] (THEOPTIONSCHOOLofficial|D_eYd83Q-xM) This is a very normal strategy which is known as bear put spread where I have purchased one put and I am selling one put.
+- [3] (THEOPTIONSCHOOLofficial|UVDXCgUaL6A) This is a iron fly strategy, and the adjustments I'm showing you are very simple.
+- [3] (tradehunter458|18IBLsQw7tA) The spread concept is in Forex.
+- [3] (THEOPTIONSCHOOLofficial|UVDXCgUaL6A) These three strategies are iron condor, iron butterfly, and double calendar spread.
+- [3] (tradehunter458|DghFKgtyr-M) You have gone into the vertical chart stream, that is why you can't see it, Marmik brother.
+- [3] (wisetrader2020|UXfSHop0HP8) Whether you spread it anywhere.
+- [3] (Quantsapp|V89o2tek3RE) The opposite of this strategy would be a bear put spread wherein you are buying a put.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) That is the advantage in a iron condor with a bigger wing.
+- [3] (THEOPTIONSCHOOLofficial|VDUF7g1cxAg) is iron ponder and one is calendar
+- [3] (wisetrader2020|VMjRL_Hfus4) Whenever he feels stressed, he spreads his wings.
+- [3] (unknown|VPCRjheHvPE) push bidders past their spreadsheets,
+- [3] (unknown|VPCRjheHvPE) credit default swap spreads reflects
+- [3] (THEOPTIONSCHOOLofficial|VTqqrnDeDU8) We are conducting an iron condor workshop, another very conservative strategy.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) The system the terminal will not say which kind of iron condor.
+- [3] (SEBIRegisteredNanditaRai|Dk0ntJ0oCyo) We have good viewership on our vertical today.
+- [3] (SEBIRegisteredNanditaRai|Dk0ntJ0oCyo) Those who are in the vertical live, please join the Telegram community.
+- [3] (tradehunter458|Vh5VNK2RGiI) You've come and sat in the vertical, probably the one-hour one.
+- [3] (tradehunter458|DrlV8sQDLKA) The spread concept is in Forex.
+- [3] (Quantsapp|1QJ85Zi0sgY) Vertical Spreads for Consistent Profits | Quantsapp
+- [3] (BeingTraderOfficial|VmI73_gnFQ4) best iron condor adjustments | how to adjust iron condor option strategy | option adjustment | BeingTraderOfficial
+- [3] (unknown|E-TFgPHwqEk) my calendar to say was I on song in all
+- [3] (unknown|WHtu6puw7o8) newest vertical ship building and repair
+- [3] (tradehunter458|WTRjKAB5bhw) Those who are watching the vertical live, watching live from a mobile phone , they can ask anything in the chat box .
+- [3] (tradehunter458|WTRjKAB5bhw) Whoever is watching, whether vertically or horizontally.
+- [3] (ThetaGainers|W_3Znj5l8ps) aapke iron fly ke green area ke andar
+- [3] (unknown|Wkt9kog5xBQ) spreads so even in Direction know
+- [3] (unknown|Wkt9kog5xBQ) spread yeah so that was how I we we get
+- [3] (SEBIRegisteredNanditaRai|X6teerozE7Y) This greeting was for those on the vertical live, as I rarely get to see the vertical live.
+- [3] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) So, we shifted the put spread up and brought the sold puttosold call strike.
+- [3] (unknown|XPwdXyX2PQo) to spread out the cost of a large
+- [3] (unknown|EG4acdv-H-4) printing money spreading the use case of
+- [3] (ThetaGainers|Y6UFb7ZkXEA) What do you need to create a debit spread first?
+- [3] (THEOPTIONSCHOOLofficial|ElO19_5cepE) Today, we have discussed double butterfly, but I'm leaving you with an interesting video on iron butterfly.
+- [3] (unknown|Em_Yyx_sEDs) how much of a butterfly effect it's had
+- [3] (unknown|Em_Yyx_sEDs) think of how much of butterfly effect
+- [3] (unknown|Yf4v48VG-CM) tightened up look at the spread guys
+- [3] (unknown|Yf4v48VG-CM) here uh this vertical line is where we
+- [3] (tradehunter458|F2op2Vcrzeo) The spread in Shark is very high, brother.
+- [3] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) We have given a video on put ratio spread.
+- [3] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) Zero Cost Option Trading for Monthly Income | Call Ratio Spread Strategy | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|Z-0k1GFWmjo) So, we started with a trade which is a bull call spread.
+- [3] (THEOPTIONSCHOOLofficial|F30WwwBPhyY) This is a January trade which was let us say initiated in the morning itself and we created a put ratio spread.
+- [3] (SEBIRegisteredNanditaRai|ZC2LtMERwJg) So those who are in the vertical live and have any questions, please join.
+- [3] (tradehunter458|ZHlBUdXVmu4) Those of you sitting in the vertical live stream here, I'm giving you one second, one second, brother.
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, at least I I know that okay, the bleeding of the call will not stop, but at least till the time this bull call spread is there, you will not feel the heat of negative impact.
+- [3] (THEOPTIONSCHOOLofficial|5_8wFjvzyYM) We will be teaching all those things in our iron butterfly session.
+- [3] (unknown|Fof5nQLxnXc) soon spread across the region and social
+- [3] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) You promised to send the PDF file of double calendar spread.
+- [3] (SEBIRegisteredNanditaRai|3hplgklYmRA) Whoever is in the vertical live, there are many comments in the vertical live, let me check.
+- [3] (THEOPTIONSCHOOLofficial|1UXCig_5FbM) That is the biggest advantage, specially for working professionals, in case of iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) This completes our iron condor.
+- [3] (THEOPTIONSCHOOLofficial|_9Gbvuig-d8) | Nifty Iron Butterfly Strategy!
+- [3] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) So, the trade gets converted into a calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) Only caveat here I will say that, okay, you should know how to handle the calendar spread because once you have converted the trade into a call calendar spread, there is a break-even range.
+- [3] (SEBIRegisteredNanditaRai|_A0k-Aotln4) So a very , very good morning to everyone who is in the vertical live.
+- [3] (tradehunter458|_BzT1iFRvs8) So, I am going to plot a vertical line on this line.
+- [3] (unknown|_FbeioKnhQU) begin with and it is easy to spread
+- [3] (unknown|H6g1OF8ZSPU) futures spread, which we've already
+- [3] (tradehunter458|_IbVzUcEsDw) You are watching the vertical one.
+- [3] (tradehunter458|_Vb_URupqdI) Why does your screen look vertical?
+- [3] (THEOPTIONSCHOOLofficial|5dM16NjH4YY) Uh here is a call ratio spread video you should go through to find out best setup for your trading style.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) What is iron butterfly strategy?
+- [3] (unknown|_zSKKOs9KTg) spreads or the gap between what buyers
+- [3] (unknown|5mnwWOtgys0) year say f i not fi but this calendaria
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) from bull call spread, I have made it a
+- [3] (Quantsapp|H_ADtFfd7Nw) Weekly Nifty Credit Spread for Working People (Marathi) | Quantsapp | Quantsapp
+- [3] (SEBIRegisteredNanditaRai|HuphPh5HVtM) You have joined the vertical stream.
+- [3] (SEBIRegisteredNanditaRai|HuphPh5HVtM) Those of you who are in the vertical stream, please join [the other one].
+- [3] (THEOPTIONSCHOOLofficial|HvIpWs7tLgQ) We have done one iron condor workshop, and we have done one iron butterfly workshop.
+- [3] (tradehunter458|5t0j3WyJT1M) Those sitting on the vertical, you can join the main stream, go to the channel and join the other stream.
+- [3] (THEOPTIONSCHOOLofficial|HwoK_73iHOo) You are one of the best iron condor trader in country now.
+- [3] (SEBIRegisteredNanditaRai|5xpQUwsErjw) To all those in the vertical live, there are many comments on the vertical live, let me check.
+- [3] (THEOPTIONSCHOOLofficial|azWn10DgIU0) Uh We tried back testing iron condor.
+- [3] (unknown|I2VKxnyDF30) spread is reached on just one tick.
+- [3] (tradehunter458|b2G6RV4sC_U) Those on the vertical side can also post.
+- [3] (unknown|I2VKxnyDF30) condor, and they are using these types
+- [3] (unknown|I2VKxnyDF30) ratio spread; meaning it’s bullish for
+- [3] (tradehunter458|bWbsg69FlDw) brother, there are some people watching the live here too, those watching on vertical phones, welcome to the live stream as well.
+- [3] (unknown|I2VKxnyDF30) spread trade covers that as well
+- [3] (tradehunter458|6I27dvwvhKg) Yes, it came, your economic calendar arrived, Omi brother.
+- [3] (unknown|bmQ_q7VKm2k) iron condor on ultra large cap stocks.
+- [3] (unknown|1zblK_4Y6XY) spreads or whatever to risk manage your
+- [3] (THEOPTIONSCHOOLofficial|c9jylYFH9Tk) condor, one in iron fly, and one in
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) There is a reason why you are talking about maybe iron condor or whatever strategy.
+- [3] (tradehunter458|IlGpE9XQIL0) The spread is low, the service is good, and it’s globally recognized.
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) Those of you watching in vertical live, please shift to the horizontal live.
+- [3] (tradehunter458|IlGpE9XQIL0) Those watching in vertical didn't even say, "Sir, the vertical live looks different to us." They are just sitting there listening to me talk.
+- [3] (THEOPTIONSCHOOLofficial|cNc-2rGgakQ) condor, and double calendar spread.
+- [3] (ThetaGainers|cUfJ3-6uHiM) To chalo abhi apan start karte hain ki iron condor ko hum adjust kaise kar sakte hain aur main last mein dikhaunga aapko desktop pe test karke back test karke ki jo sabse dangerous move tha starting ke November ka aur jo bhi tha wahan pe iron condor kaise adjust hoga.
+- [3] (ThetaGainers|cUfJ3-6uHiM) Ye ek normal iron condor hai kaise banta hai?
+- [3] (THEOPTIONSCHOOLofficial|cVPWgYMsd2I) Today we are going to do a deep dive pro analysis on trading calendar spreads in a high VIX environment.
+- [3] (ThetaGainers|0TjVcPno8rg) You will get benefit by buying put option It's a simple thing, here we debit Those who are talking about spreads look at the name Don't go at all, I will tell you simply.
+- [3] (SEBIRegisteredNanditaRai|ItwyYRLNJc0) Thank you ma'am, Ashok Leeland, can I do it, you can take a debit spread around.
+- [3] (tradehunter458|ck-UbTkyw6I) This is not news brother, you have to check the calendar.
+- [3] (SEBIRegisteredNanditaRai|crrSFyL1jrU) Those who are in the vertical live, please shift to the horizontal live, everyone, I am telling you all to please shift to.
+- [3] (SEBIRegisteredNanditaRai|crrSFyL1jrU) Those who are in the vertical live, please shift to the horizontal live.
+- [3] (wisetrader2020|J71Fg2dXpd8) The other leg of the iron fly, right?
+- [3] (tradehunter458|dHQrzJ40afo) You must be watching in vertical mode, that's why it looks like that.
+- [3] (unknown|dOtQ8h59o-k) a little higher, the spreads were a little bigger,&nbsp;&nbsp;
+- [3] (unknown|dOtQ8h59o-k) large part due to the spreads being larger.
+- [3] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) What happened to this iron butterfly?
+- [3] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) So, you really like the wide range double butterfly option trading strategy video we have published few days back.
+- [3] (THEOPTIONSCHOOLofficial|dnHLAl-a5As) So, this was the call side butterfly which we created.
+- [3] (unknown|dnPqlybspi0) see the spread in sectors in this list
+- [3] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) Uh either one, two, three, four, which of them can be converted into a butterfly and how?
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, that becomes a call butterfly.
+- [3] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) Yes, it's a diagonal calendar but it's in opposite direction.
+- [3] (THEOPTIONSCHOOLofficial|dsU0mgZhIvA) So, this is the bear call spread portion of my trade.
+- [3] (THEOPTIONSCHOOLofficial|dsU0mgZhIvA) So, this is a very normal iron condor trade.
+- [3] (THEOPTIONSCHOOLofficial|6_gwr--wDXk) You can add on diagonal spreads, you can add on calendar spreads, you can add on ratio spreads to your existing iron condor.
+- [3] (Quantsapp|JLDMXIxkwyk) Weekly Calendar Spread Strategy Samjhe (Hindi) | Quantsapp | Quantsapp
+- [3] (tradehunter458|JbBi19intgY) Why is your screen looking vertical?
+- [3] (SEBIRegisteredNanditaRai|6jbEPjU2CpY) So very very good morning everyone who is in the vertical live.
+- [3] (BeingTraderOfficial|eXDusu-CmLU) ratio spread option strategy | high probability options trading strategies | option selling strategy | BeingTraderOfficial
+- [3] (BeingTraderOfficial|eciu5zl3oBQ) iron condor strategy | low margin option strategy | option selling strategy | best option strategies | BeingTraderOfficial
+- [3] (BeingTraderOfficial|ejvEjf-pFfg) ratio spread option strategy | calendar spread strategy | safest option selling strategy | BeingTraderOfficial
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Using Time Spread Option Strategies in these markets |The Option School| | THEOPTIONSCHOOLofficial
+- [3] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) So, whenever market goes up, our bull call spread starts functioning.
+- [3] (THEOPTIONSCHOOLofficial|KCaIzpPLKP4) Whenever market goes down, our bearish put calendar starts working.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Um many of you must be must be aware of time spreads, right?
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Today's session will be just giving you a basic introduction of what kind of time spreads are there.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That is basically a time spread.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Uh you might have used calendar spreads or even double calendar spreads, but you might may not be knowing the exact names.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, these are very flexible spreads.
+- [3] (ThetaGainers|0TjVcPno8rg) The Safety Purpose I will also tell you now that Naked Option Buying and Debit Spread What is the advantage and disadvantage in between?
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) We we get curved lines in calendar spread whenever you are getting a payoff diagram.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) This is first leg of calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) You can do a put calendar spread also, right?
+- [3] (tradehunter458|2OwDxu5kWuo) Yes, I won't take it in CL, my spread is very dangerous.
+- [3] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) So, let's say one of the ways of creating smart butterfly is that okay, let's say we are bullish about markets.
+- [3] (wisetrader2020|7Xfk6lOCy6g) There is a bit of a spread issue here.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That is the good point of calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Whether I should do a calendar spread or whether I should do a diagonal spread.
+- [3] (tradehunter458|KpP6HcZeeYQ) Those who are watching in vertical.
+- [3] (tradehunter458|KpP6HcZeeYQ) Those on vertical screens will see it too.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, obviously, the diagonal spread can be more dangerous.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, calendar spread is less less risky.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) The best thing in calendar spread is with with with passage of time, you know, these values change.
+- [3] (unknown|8AgRHoGwld8) you can kind of spread that everywhere
+- [3] (SEBIRegisteredNanditaRai|8KdJRi8YpFo) Those who haven't liked it yet, even those in vertical live, I would tell them to like it too, right?
+- [3] (wisetrader2020|96ulo4VUyzM) You cannot spread Hindu-Muslim hatred for so many years and get away without damage.
+- [3] (SEBIRegisteredNanditaRai|LvywvM0Opw0) Those who are on Vertical Live and have some confusion, just join my Horizontal Live.
+- [3] (SEBIRegisteredNanditaRai|0XAWrUVYtAs) Today, we have good viewership on our vertical.
+- [3] (tradehunter458|OC3pwtxsmfM) You have entered the vertical live stream, which is why it looks like that to you.
+- [3] (BeingTraderOfficial|Or-Dp9elUg4) option adjustment strategies  | option strategy  | | iron butterfly adjustments | BeingTraderOfficial
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) [music] And let us now check the monthly monthly calendar of same strikes.
+- [3] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) fly, one is for calendar spread.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) We have seen the calendar spread payoff diagram.
+- [3] (ThetaGainers|9IodHBgG8Z8) This video is the last video on Iron Fly.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) That's exactly what I was talking about , this calendar options strategy.
+- [3] (SEBIRegisteredNanditaRai|9qgE8qofBz4) Why is the screen in vertical mode like a reel?
+- [3] (THEOPTIONSCHOOLofficial|QaRaRV8ehZU) These conservative trading strategies can be iron condor or iron fly.
+- [3] (unknown|0uRcNJ4rZM4) verticals that they will create.
+- [3] (unknown|Qi2_xCD8pOg) know about the spreadsheet and go to
+- [3] (unknown|Qi2_xCD8pOg) spreadsheet so for stops we're going to
+- [3] (unknown|Qi2_xCD8pOg) vertical lines like this green one you
+- [3] (unknown|Qi2_xCD8pOg) over to a spreadsheet so in the time you
+- [3] (unknown|Qi2_xCD8pOg) very small spreads so even though this
+- [3] (unknown|Qi2_xCD8pOg) would look in the spreadsheet and how
+- [3] (unknown|Qi2_xCD8pOg) using a spreadsheet remember the link in
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) uh says looks like butterfly okay any other guesses again Mr.
+- [3] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) We are trying to get an idea whether iron butterfly as a strategy inherently is a good strategy or bad strategy.
+- [3] (tradehunter458|5ExIMAGprz0) Yes, I have set up an automatic vertical live stream.
+- [3] (tradehunter458|Aug-19chiBM) We have another vertical stream running.
+- [3] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) So, what are ratio spreads, and what can be possible adjustments in ratio spreads?
+- [3] (BeingTraderOfficial|AukBMIuGUzk) spread option trading strategies ।
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) The right hand side of iron condor is a bear call spread.
+- [3] (THEOPTIONSCHOOLofficial|B8esvmIcl7k) The most important component of the whole cycle which I'm going to give you in this video is put ratio spread.
+- [3] (tradehunter458|Si_oaZl-ZZ0) To those watching the livestream vertically, Sandeep Kadore sir, I am doing great.
+- [3] (tradehunter458|T0a_LaGqdSk) Whatever broker you guys are trading with right now, just tell me the broker's name and also tell me what spread you are getting there.
+- [3] (tradehunter458|T0a_LaGqdSk) Yes, tell me the broker's name and write next to it how much spread you get.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) What whatever credit I have received in this iron condor, that whole can become zero and that can be my maximum profit.
+- [3] (BeingTraderOfficial|TPWIkHLb-zs) We will show you by creating an iron condor.
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) We are going to explore one of the best adjustments possible in iron condor in today's video, and I'm going to show you a live backtesting also.
+- [3] (THEOPTIONSCHOOLofficial|U2SfKm0L06Y) We will create all the four legs of iron condor, selling a call, buying a call, selling a put and buying a put.
+- [3] (THEOPTIONSCHOOLofficial|0FVJbYBYX-Y) one is iron butterfly, and third one is
+- [3] (ThetaGainers|UPzAQz5oA_A) You can handle it like an iron condor.
+- [3] (tradehunter458|DZhEyjMdY9o) Yes, a vertical one is also running.
+- [3] (Quantsapp|D_sCtQWrKFY) Unlocking Iron Condors with AI Volatility Secrets | Quantsapp
+- [3] (tradehunter458|Dgo_QQ9vwKY) Your economic calendar has arrived.
+- [3] (Quantsapp|V89o2tek3RE) There is bull put spread, modified call, butterfly call.
+- [3] (unknown|VlF3LU1Wix4) These are our four main verticals.
+- [3] (unknown|YLxzHjcUisg) verticals so that's a very good question
+- [3] (unknown|Yf4v48VG-CM) screen you see this vertical line right
+- [3] (unknown|5Y0I8YEtYxU) certainty um around around the calendar.
+- [3] (tradehunter458|ZHlBUdXVmu4) You're watching the vertical one.
+- [3] (unknown|_-Qs4OT6vdI) hunter comes, spreads the bait, and
+- [3] (THEOPTIONSCHOOLofficial|_5ks2ZxTs5U) We will see step-by-step how to construct an iron condor because generally I've seen traders getting very confused about different legs.
+- [3] (THEOPTIONSCHOOLofficial|GmA3WvdpkwQ) We have done three workshops, one in iron condor, one in iron fly, one in calendar spread, where we tell you everything threadbare.
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) how to lock profits in calendar spreads
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) used in combination with iron condor and
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) fly workshop or iron condor workshop.
+- [3] (Quantsapp|aMIK311P6Nk) Vertical, Horizontal, Diagonal Spreads Samjhe (Hindi) | Quantsapp | Quantsapp
+- [3] (ThetaGainers|a_B3sTTzK08) What will it do to the calendar lot?
+- [3] (unknown|0HRbnA4aYnk) a couple of days Zerodha has an issue, a couple of days Finvasia has an issue — so just to spread the risk
+- [3] (unknown|I2VKxnyDF30) by doing call spreads or put spreads;
+- [3] (SEBIRegisteredNanditaRai|6230Q1csBDs) Wednesday , Thursday, Friday, and from Monday, I will give you spreads instead.
+- [3] (unknown|I2VKxnyDF30) spreads and overly complex eight-leg
+- [3] (unknown|6JC-07VqPZY) chat here people saying Costco spread is
+- [3] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) Yogesh ji, are you currently in the vertical live stream?
+- [3] (THEOPTIONSCHOOLofficial|cNc-2rGgakQ) spread, so combined strategy is known as
+- [3] (THEOPTIONSCHOOLofficial|cNc-2rGgakQ) strategies in Nifty, iron fly, iron
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) What is horizontal live and vertical live?
+- [3] (SEBIRegisteredNanditaRai|ceCFjvofYDk) Why, the screen is in vertical mode, like a reel?
+- [3] (tradehunter458|dHQrzJ40afo) You will see it at the bottom right of the stream, not in the vertical stream.
+- [3] (tradehunter458|292a3rc1bBA) Those on both sides can also post vertically.
+- [3] (unknown|dzvH5_3y1Ps) click on the calendar symbol here and what we have to do
+- [3] (unknown|2FBiyidVdHE) We don't have them like calendared in,
+- [3] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, let us first understand what is iron butterfly.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) You can use a combination of puts, or you can use a combination of calls to create these spreads.
+- [3] (unknown|KYcVWXhgKBc) There's nothing huge on the calendar.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That is the good thing about this calendar spread.

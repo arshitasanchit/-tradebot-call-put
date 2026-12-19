@@ -1,0 +1,1734 @@
+# exp441e topic study: theta_decay — top 1732 knowledge sentences
+
+- [14] (Quantsapp|V89o2tek3RE) Now, coming to the non directional strategies for long straddles, the hedge would be to go ahead and sell the OTM calls and puts so that the theta is not getting decayed.
+- [14] (wisetrader2020|oAU5kPM5UOI) If the swing doesn't come, the premium will decay, so exit with discipline using a stop loss, like if you took a trade at 500, and the swing didn't come, exit at 5,000.
+- [14] (intradayartist|1NAgpf5gIOI) If I had bought an ATM option at this candle, my entire stop loss would have been hit due to premium decay during this pullback.
+- [14] (ThetaGainers|S-5ilPPNhLw) This swing above at 23,780, I think there is no problem holding a strangle or straddle; because if you get a good premium in such a lower area on expiry, you can sell them and hold until one o'clock, and after one o'clock, when the premiums have decayed—since time is passing and it is an expiry—then you can buy them.
+- [12] (SEBIRegisteredNanditaRai|Fst5u92yOrA) Ma'am, during expiry, premium decay and other things happen in the first 15 minutes, then the market stays flat to range-bound.
+- [12] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) Once it has opened, let us say gap up by 100 points and after that it stays within 50 to 100 points, you definitely see some amount of decay in the option strangle, right?
+- [12] (ThetaGainers|QhowsVqI2NI) 9:15 Baje Ka Ye GAP Dekho, Phir Trade Karo | Gap Up & Gap Down Strategy | Theta Gainers | ThetaGainers
+- [12] (TradingwithGroww|ybRdZNf7zHE) So if an option is like 7 days to expiry so the morning session might have a higher theta value than the afternoon session.
+- [11] (wisetrader2020|DUQAHzd9fw0) And if premiums decay or it doesn't move, exit at a 500 loss with discipline, your 10 lakh capital becomes 9.5 lakhs.
+- [11] (learnwithmishan|3q6Jv56EFqw) As you can see, I am now making a profit of 3,500, so I will trail it now, and after this, if the market sustains here for too long, I will exit my trade at a profit of 3,000 because decay is quite high on expiry day.
+- [11] (intradayartist|Y-fd-IxSwj0) Now friends, even though it's Nifty expiry today, I'm not seeing any significant premium decay, and since I haven't traded crypto in a long time, I open the BTC chart and spot a resistance zone.
+- [11] (NiftyLivewithVivek|46R4LopXsOc) So, let me trail my SL to this candle now, because if it takes resistance and comes down from here, then our SL could be hit just by time decay during that time.
+- [11] (ThetaGainers|0TjVcPno8rg) Nothing depends, it depends If at support and resistance level If there is a support break then if the week is going on Like expiry Wednesday is going on or Then Mars is moving according to Bach, so you Don't take that trade until next expiry We don't want to eat Theta DK here.
+- [11] (Trader_camohit|bo1Nkmjm4sw) If, due to premium decay in the options, your stop loss gets hit—for example, let's say you placed a stop loss on this candle and the market spikes up—then your stop loss might get triggered here.
+- [11] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) Lot of people say that you sell 45 days before expiry but actual decay There is a reason for that Mr.
+- [11] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If while creating the calendar spread, you know what are my delta, theta, Vega values, and what should be the desirable values, only then you will be able to create some adjustments, only then you will be able to book some profits, only then you will be able to decide which strike prices I should book.
+- [11] (ThetaGainers|4QFQ3PnohEg) won't be able to datchi is made to earn and theta What you need to do to earn Theta earned in the end you have theta no why are you fighting this is Senseless thing is ok so you always try That if you are on 27th, 28th, 29th or Wednesday If on last expiry on Tuesday You are getting profit on Doti 4.
+- [11] (intradayartist|JfM09XGadxc) And even if premium decay happens, it only occurs after 3:20.
+- [11] (ThetaGainers|2PCXlKwzNms) So, if you had sold puts in Nifty, I feel if you sold around 9:30, something would have decayed because there was absolutely no movement in the market on Friday, and you would have easily made something.
+- [11] (TRADINGCAFEINDIA|kK-ayoG1kY0) Number 1 If you have a notebook then write down first First of all whenever you are trading on expiry day try to trade with the next expiry options it means if The market is trading near 42000 and you are getting a nice up move there so if you want to buy CE, then go for 'at the money' but with the next expiry look theta is not your enemy.
+- [11] (learntradingwithkb|opGROajOrhU) So, if you trade with this setup before 12:00 PM, it is possible that you might get hit by decay loss on both sides or your stop loss might get triggered due to the up-and-down movement, and you might get kicked out of the market.
+- [11] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) So what generally they do right in the beginning after initial settlement of 5-10 minutes, they will sell a strangle and anytime they are getting a decent profit in that during the day because of decay, they will square it off and that is how most of the intraday trades are done in short strangle.
+- [11] (Quantsapp|vlFgObmP1n4) Because the expiry is far away, so theta will be low, and if theta is low, we can carry forward debit spreads.
+- [11] (learntradingwithkb|CNH8JRT5b6c) Premium plus time value is made, the more distant is our expiry, like today is Saturday, today is Saturday and our expiry is on Wednesday, how many days are there, Sunday, Monday, Tuesday, there are three days, then it means time value is more in the strike price.
+- [11] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) If I do a short strangle market is let us say 10,700 I can do 10,500 and 10,800 that will be extremely good theta.
+- [11] (TradingwithGroww|ybRdZNf7zHE) You said that the theta decay is higher even at the start of the market time 9:15 to maybe what 10 10:30 and then slows down.
+- [11] (SEBIRegisteredNanditaRai|zBh8bQlJmIM) Even in the next expiry, if there isn't much momentum, then in premiums...A decay was received because there are some chances of getting a decay.
+- [10] (ThetaGainers|DRvM4GEz4rw) 80 Lots Calendar Spread | Adjustment - 1 | August Month Expiry  | Theta Gainers | ThetaGainers
+- [10] (ShankysTrading|HJmp70lfDAw) is a game to watch out and in higher time frame and yeah the decay will be very bad as you know that today's expiry very good day to lose your capital is what I can say you can say that sensex is up and is down morning what I And gold is in a upside moment and BD is in down because 51 is a major resistance for it.
+- [10] (ThetaGainers|bkvfWjKkgZY) Budget Day Strategy for 2023 | Calendar spreads | Theta Gainers | ThetaGainers
+- [10] (TradeWithVikas29|IN4ArWI-cYE) Volatile Market Premium Decay Capture | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [10] (unknown|7S16ZLJXn8c) we give loss to both but they sell put and give so much profit that their loss is offset and then we have some manual adjustments which we are giving you in loss, if it comes in the money then you can convert it in theta by making straddle or martangle
+- [10] (wisetrader2020|iPodUJAgxMM) Now, The problem is that if it doesn't fall and stays in range, or if there is a bounce , there is a risk of premium decay in net short, so against that, some Put writing should be added so that if a bounce comes or it stays flat, I make a profit from put writing.
+- [10] (Quantsapp|j6BsJbiCtPY) If we create a short strangle wherein both our call and put premium is going to get decayed, right?
+- [10] (ThetaGainers|LctO_7T0-4s) Safest Strategy For Budget 2021 | Weekly Option Selling | Theta Gainers | ThetaGainers
+- [10] (learntradingwithkb|m0xvEXoSyKQ) This means that if the value of our theta decreases, then in how many days will our value decrease, it calculates theta, this is the add the money option 21600, its delta is 52, like I told you that in The delta of the money is always 50 56, its theta is 25, its vega is 768 and its gamma is 0.11.
+- [10] (intradayartist|xx8WdFvklG4) But because the market was sideways, I got very good premium decay in this trade, so I closed it at a profit of ₹ 9,200 , and friends, this is what you call proper price action and risk management .
+- [9] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, uh decay also is good for weekly butterfly and uh okay, when both the things both the bad things happen for the trade, still it has given a loss of which 1895.
+- [9] (Quantsapp|V89o2tek3RE) So if you want to go ahead and hedge this and why you will hedge this is because the theta is peaking by roughly RS400 in this strategy.
+- [9] (ThetaGainers|WigQhIHl8tI) NIFTY Weekly Trading | Results After 5 Months | Small Account Trading | Theta Gainers | ThetaGainers
+- [9] (ThetaGainers|XWuUn3KhbaY) Bitcoin Option Selling After the Crash: Straddle With Just $1800 Margin (Hindi) | Theta Gainers | ThetaGainers
+- [9] (POWEROFSTOCKSBySubasish|5pyMPE_5pbw) Because in options buying, you may see a 10 points momentum and think that there is a momentum, then it will fall, do slow and steady momentum, time theta decay will come, and it will fall again.
+- [9] (ThetaGainers|6BPIM_FyYkc) Banknifty Expiry Strategy | Calendar Trading | Trading | Theta Gainers | ThetaGainers
+- [9] (ThetaGainers|GWYhSxKdMLk) Best Breakout Setup For Expiry  | Theta Gainers | Trading | ThetaGainers
+- [9] (ShankysTrading|HJmp70lfDAw) Don't use a call sign that's it will decay or maybe the moment doesn't happen definitely the will because you know that expire candle candle the proper logic.
+- [9] (ThetaGainers|JwgaTVKWKLE) NIFTY Weekly Trading | Results After 16 Week | Theta Gainers | ThetaGainers
+- [9] (Quantsapp|KA3XTUpC8hQ) As on the expiry we are going to make roughly around 5500 but once the underlying starts moving above our index that is the time when we are going to make start decaying in our profits and our losses will keep on increasing.
+- [9] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) But when the option premium is less on the expiry day, even if the market is volatile, your premium will not decay because you will be near to at-the-money or you will get the premium of Rs.20-30 within just 200 points.
+- [9] (ThetaGainers|iorriHcOpdU) 🤯 Ratio Spread se Expiry Day Income | Live Demo (Nifty/Sensex) | Theta Gainers | ThetaGainers
+- [9] (POWEROFSTOCKSBySubasish|LbWHiz2J9DQ) If you don't know what moneyness, strike price, premium, and time decay is, I will place the playlist of options from episode 1 at the end in the end screen, you can watch it.
+- [9] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) So, all these things we need to watch, and we need to further analyze and see that, okay, how intraday straddles Definitely, they do not work on monthly basis, but on weekly options because decay is pretty high, and we must must focus.
+- [9] (SEBIRegisteredNanditaRai|ob5hrP7GXHE) Even though there is still time, full 10 days until expiry, but premiums in options are decaying way too much.
+- [9] (ThetaGainers|pDT8R6AxYTs) Calendar Spreads | Weekly Option Selling Strategy | Theta Gainers | ThetaGainers
+- [9] (NiftyLivewithVivek|OXbuTa42rn0) Meaning, there was already about ₹ 25 to ₹ 30 of time decay in it, because when it opened with a gap up, the premium value increases suddenly, and as the market slowly moved up from there, it kept adjusting its time decay along with it.
+- [9] (BeingTraderOfficial|rieGKXObXaI) So, it makes sense to wait on expiry day, because theta can give us a very good profit, and we have sold the ATM and bought an in-the-money put.
+- [9] (wisetrader2020|AbnYzI8ZNHc) You should keep rolling over every expiry, and at least do call writing or option writing to manage the premium decay.
+- [9] (ThetaGainers|uGoNkUWrPZ8) 3 Rules + 3 Adjustments = Profitable Short Strangle 🎯 | मेरा 3-Step System | Theta Gainers | ThetaGainers
+- [9] (intradayartist|ucP_x1jUKoM) It's 9:00 AM, I'm ready to trade, and since today is expiry day, it's going to be fun to enjoy premium decay through option selling.
+- [9] (THEOPTIONSCHOOLofficial|vS4wRU6vLVU) Now, at 3:30 this has 100 rupees intrinsic value and 50 rupees time value.
+- [9] (learntradingwithkb|CNH8JRT5b6c) Time value means that if an option It has to expire after five days and if our India Wix 12 is running then assume that time value will be 50, meaning if our India Wix 12 is running then assume that time value will be 50 so if our India Wix 16 is done then that The time value will increase from 70 to 0.
+- [9] (ThetaGainers|xWU-1_eAk8s) Expiry Day Option Buying Strategy | Gamma Scalping | Theta Gainers | ThetaGainers
+- [9] (Trader_camohit|yYB5xqjQs6k) Here you can see I am facing a loss of around 11-12 thousand, and if you look here, the market is forming red candles , but the call premium is not decaying that much.
+- [9] (TradingwithGroww|ybRdZNf7zHE) But market makers can sort of model and create theta profiles wherein we can assign a higher theta decay to 1 second value say in the market opening time from 9:15 to 9:151 than say in the afternoon from say 1 101.
+- [9] (TRADINGCAFEINDIA|-r7_LOfh8To) If I had worked with March 20th expiry options on expiry day, it would have been very difficult because when the market turns sideways, theta erosion happens very fast, and the entire capital you invested is put at risk.
+- [9] (abhayvarn|zHVyrlUdq9I) If the expiry is 10 days, then what is theta?
+- [9] (Quantsapp|zoLAarcrjow) In the entire world even if everything&nbsp; remains the same how much premium would be decayed&nbsp;&nbsp; because of passage of time is shown to you by&nbsp; Theta so let me just show you how it will happen&nbsp;&nbsp; so Nifty Futures price is 18150 expiry 80.
+- [8] (wisetrader2020|3kZ8ylktIIg) So the overall equation will be that the net long will give you full profit, the loss from call writing will be nullified by the profit from put writing, and without timing the market, without tension, and without the hassle of premium decay, whenever a big rally comes, you will ride it and won't miss out on it.
+- [8] (ThetaGainers|Vq-zpuRUJXY) We can see what else we plan to do at this time Can make trading [music] [Appreciation] [music] Hello everyone so welcome back Theta Gus again and In the last chapter we saw that the most Basic option selling strategy can be This is because we have debit spreads and buying We talked about the third and fourth chapters When I read it, we saw the last chapter.
+- [8] (TradingwithGroww|Vs3wSCv4gi8) As the expiry near decay, I want to take advantage when I'm a seller.
+- [8] (Quantsapp|W-5QYvjPn_g) The second thing is, if we feel the vols are quite high and we know that they might fall from there, or we are trading very close to our expiry where we will get a lot of theta decay.
+- [8] (POWEROFSTOCKSBySubasish|5pyMPE_5pbw) Because even if you are right, but if the momentum is not in your favour at the right time, definitely the time decay will be against you.
+- [8] (POWEROFSTOCKSBySubasish|5pyMPE_5pbw) And the second thing, I used to focus more on expiry days because if I make the right move on that day, the time value is not much on the expiry day so definitely, if I find the direction, I can make more profit.
+- [8] (SEBIRegisteredNanditaRai|Fst5u92yOrA) Hey, I avoid the same expiry because of decay, Because look at today, the market stayed quiet in one place for so long.
+- [8] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) So, if we see one-to-one comparison, much lower theta in bear put spread, that is a daily loss.
+- [8] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) Since it is low cost and it is a spread, it gives time if market starts remaining flat because theta is low or even in the reversal, trade can be removed at a small loss and original trade obviously will also give profits.
+- [8] (Quantsapp|YH-VB5wHJGE) Then we have time value and then we have the implied volatility component.
+- [8] (NiftyLivewithVivek|Yn5wiCcbU04) But because it took too long, we hit our SL by just a few points due to time decay.
+- [8] (ShankysTrading|Z9BqPY51txU) December the problem is if you had bought a ITM, deep ITM, then there is a problem for you because the decay will be very bad.
+- [8] (abhayvarn|ZoTIP7sRkN4) Due to this, if its price decreases, then in this option chain master class, we explain in full detail what happens, okay, the price of stocks decays its time value, we call it theta decay, okay .
+- [8] (Trader_camohit|2DfQc1WYuL4) So its high was never broken all day, so only one stop loss of yours might have been hit, or maybe not even that, because premium decay was happening little by little.
+- [8] (hiteshnanwanilive|aAkUY09g9jM) >> This is nice; if your SL hits, it's premium decay, and if the trade works, it's Hitesh's magic, wow brother, wow.
+- [8] (BeingTraderOfficial|6fsECQkWV0Q) After 12:00, theta declines very quickly, guys.
+- [8] (BeingTraderOfficial|6fsECQkWV0Q) If your theta declines too much, it's after 12:00, okay?
+- [8] (BeingTraderOfficial|6fsECQkWV0Q) After 12:00, theta starts declining rapidly.
+- [8] (BeingTraderOfficial|6fsECQkWV0Q) So, after this , if you take a trade at 10 or 11:00, you'll see that if the trade either goes in your direction or goes sideways , you'll still be in profit because of the theta.
+- [8] (SEBIRegisteredNanditaRai|6rd_0BXSE98) I think it's better to do a long straddle as there's no direction, no theta decay, what do you say?
+- [8] (ThetaGainers|c9bcctkLV7A) Best Adjustments of "Short Straddle" Option strategy || Theta Gainers | ThetaGainers
+- [8] (ThetaGainers|4QFQ3PnohEg) You will understand better if you have read till now Like the video and subscribe to Theta Gus did not do Okay let's get started so if I If I ask you a normal question then We read Triangle, read Stedel, both naked Naked means that in which you Hedges are not bought by hedges.
+- [8] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) There's a decay on the put side also in in one of our trades also which we have seen we have done that and it has given us very good results even today when market went up then also the results are good even if market has closed flat then also the results are much better than that individual trade, right?
+- [8] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) So the benefit of breaking the trade is that okay your theta or your decay becomes much better than what it was earlier and then you have spread you have already spreaded your risk.
+- [8] (ThetaGainers|cq-LP4K2AHU) Short Straddle Adjustment in Hindi | Nifty Option Selling Strategy | Theta Gainers
+- [8] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Uh the main intent is that short-term expiry option which we have sold will melt away faster as somebody was talking about theta decay compared to long-term expiry option and hence we will have profit.
+- [8] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, main intent is that okay the the the shorter term expiry option which can be a weekly option, which can be a short monthly op- first month option will obviously will have a slightly higher decay compared to the option which we have purchased.
+- [8] (unknown|7S16ZLJXn8c) on every 20 point increase you sell one put, so we implemented this trend following and when this and wave extractor both are combined and because we make money from theta, then it is very easy for us to make money, even if the market goes in trending,
+- [8] (ThetaGainers|4QFQ3PnohEg) Here is the reaction of Delta in this grows a lot and the iron condor or Then struggle stradder any vega negative What is the strategy against if You don't have theta in all this If not then why are you working?
+- [8] (ThetaGainers|fZe6ClmdbZg) Best Short Strangle Management Video || Full Session || Theta Gainers | ThetaGainers
+- [8] (wisetrader2020|JnC04-G5LhA) Ahmed, the premium is decaying at the end of the Gold expiry, so should I exit?
+- [8] (Quantsapp|KA3XTUpC8hQ) If you want to hold your strategy for let's say two or three days from here, especially in a weekly expiry because ultimately even if your target comes in, you are still going to make a loss due to the tetha decay the time value of money which has been happening.
+- [8] (Quantsapp|KA3XTUpC8hQ) And also you initiate a ratio when you expect that slow move in the underlying but not a very big move on the upside, when you know that OK, this is your target, it might come in in this expiry and you know that theta is going to decay now very fast.
+- [8] (ThetaGainers|2_q0ur2W52Y) Why are we doing this only on the expiry day because that is the day when theta is highest.
+- [8] (ThetaGainers|LG3LxG-wFtE) Meme Coins Short Kare 1:10 Risk Reward | Theta Gainers |  @TheCRYPTOGainers ​ | ThetaGainers
+- [8] (Trader_camohit|kk_Zxi7c54A) But if you trade options, your stop loss here will be loose due to time decay.
+- [8] (learntradingwithkb|m0xvEXoSyKQ) Option Greek is ok, Option Greek contains Delta Gamma Vega and Theta, you RH which is open interest, interest is red, there is no need to go into so much detail, four, if you understand Delta Gamma Vega and Theta then it is enough for you, then you Let us understand these in some detail.
+- [8] (BeingTraderOfficial|Lx9XXFGfnn8) Once the day's low target is reached, if the expiry decays , I will benefit.
+- [8] (ThetaGainers|MBwcFpVTgJg) So if you want to eat theta then time It is very important to waste within the market It is very important to waste time only then You can earn in that and with that period that when you are there you should have your Risk management needs to be kept under control When, how much do you earn and how much do you lose?
+- [8] (ThetaGainers|MIF7oq2J9Pw) Straddle, Strangles & Adjustments | Theta Gainers | Short straddle | ThetaGainers
+- [8] (BeingTraderOfficial|nWPrKyZub1w) If I had gotten this trade after 10:00 AM, I would have easily made a quick 10-12,000 gain due to decay.
+- [8] (ThetaGainers|9IodHBgG8Z8) And if you want to follow any type of Iron Fly, Calendar Spread, or anything in the live market, you can go to Telegram and search for Theta Gainers in the Telegram app on your phone.
+- [8] (Trader_camohit|oY2CTvGQ4rA) And I will especially mention that if you sell, you will see very good profits in Bank Nifty because we will keep our time frame at 15 minutes, where you get to see very good time decay.
+- [8] (ThetaGainers|9IodHBgG8Z8) If you liked this video, you can share it, subscribe to Theta on YouTube, and spread the video.
+- [8] (Quantsapp|4wH7f-tV8yU) So talking about 15,800 call, if we hold this option for one more day our option is going to get decayed by 11.45 Rs over here.
+- [8] (Quantsapp|4wH7f-tV8yU) So if you hold this option up till tomorrow day end we are going to definitely lose 11.45 Rs despite Nifty move making anywhere like Nifty going anywhere being at that level itself, still this decay is going to happen.
+- [8] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) Actually, right now, even if we take in-the-money premiums, they are decaying a lot, so eventually, that becomes a higher risk.
+- [8] (TRADINGCAFEINDIA|9mtyQlFhp58) When we talk about Theta, if you enter the market and stay in the trade for 5 to 10 minutes, you will effectively see option prices dropping.
+- [8] (BeingTraderOfficial|s3RkzPyQV2Q) If you apply this near the expiry day, the theta decay is very fast.
+- [8] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So very low cost very high theta and even for a small trade short-term trade you are able to create a range of 300 points and when we do the adjustments we are able to move 300 300 points.
+- [8] (TradingwithGroww|PhvkL2LR0Sg) Because everyday range was very small and the the the weekly options also even if you take the right trade, the premium decay keeps on offsetting your uh the directional move.
+- [8] (BeingTraderOfficial|sx4YJ8Tj8Fw) And until 10:30, there isn't much theta decay in the market, normally speaking for these four days.
+- [8] (ThetaGainers|tv1dB_z118s) Now understand carefully that if we are right even for two days, there will be some decay in the market because the market only has seven or eight days left for its August expiry.
+- [8] (wisetrader2020|uAKoV01odBs) Call writing, option writing is necessary because if the market stays flat, I should get the benefit of premium decay.
+- [8] (learntradingwithkb|CNH8JRT5b6c) You have to do this so that you can take maximum profit, do not see how much is his premium, basically you have to see how much is the delta in his premium, how much is theta, so that if your target is hit or stop loss is hit, then you can manage your risk.
+- [8] (learntradingwithkb|CNH8JRT5b6c) As the time gets shorter and we go to Tuesday, the time value of the strike price will get reduced further because the more time we have, the more our time value, the more our time value, the more expensive the premium is because that's when you saw.
+- [8] (TRADINGCAFEINDIA|-r7_LOfh8To) If the market consolidates after that, and price action shows sideways momentum, then theta decay becomes very rapid, which goes against us as option buyers.
+- [8] (learntradingwithkb|CNH8JRT5b6c) Our premiums on the expiry day are very cheap and on Friday, just like Nifty expires on Thursday and the premiums on Friday are expensive, why are they because there are five days left for it to expire and Thursday is That option has to expire on the same day, the time value decreases, so that's why before the expiry is also important for us.
+- [8] (THEOPTIONSCHOOLofficial|wdSydD8R170) So, there will always be a little bit of estimation based on how the IVs are changing and what will be the most probable price of the purchased put, which is of next month and the decay in that will not be that linear because again there is a gap of a calendar.
+- [8] (BeingTraderOfficial|xqKaio3m2Cc) Meaning, if it goes 25-30 points lower or moves above this, I will exit the position because, look, there will be decay since the market is about to close , and since I am option selling, I have no worries at all.
+- [8] (unknown|yVrM-1FdPRA) &gt;&gt; So the straddle decays but if I just
+- [8] (TradingwithGroww|ybRdZNf7zHE) Now you said that uh and then what we also know from the curve of theta that the option premium is actually I mean the play of theta is maximum towards the very close to the expiry time.
+- [8] (ThetaGainers|RmZlmcGIwxk) Look, if there's an expiry, the time value will be lost.
+- [8] (ThetaGainers|3aKzXoq-sHo) Safest Weekly Option Selling Strategy | Vega Long Strategy | Theta Gainers | ThetaGainers
+- [8] (THEOPTIONSCHOOLofficial|ysb0CKPdrWg) So, if you see one-to-one comparison, much lower theta in bear put spread, that is a daily loss.
+- [8] (Quantsapp|SDk738Ft6Xs) But to avoid the theta decay and all what we can do is we can go ahead and sell a put option of an OTM strike.
+- [8] (Quantsapp|SDk738Ft6Xs) So something like a ratio strategy which is a ratio put spread out here when we expect a bearish move in the underlying but we are expecting the theta to decay very fast.
+- [8] (Quantsapp|SDk738Ft6Xs) So usually theta decay is very fast on the expiry days or when we are very close to the expiry.
+- [8] (Quantsapp|SDk738Ft6Xs) So when we expect the theta to decay very fast, we can go ahead and try to create a ratio spread.
+- [8] (TRADINGCAFEINDIA|3acT9DHO694) Now they can't just sit there thinking, "Nifty's weekly expiry is five days away, so I'll sell both at-the-money calls and puts today because theta erosion there isn't going to be as fast or as profitable." Right?
+- [8] (tradehunter458|zN0qNMsM_k4) The option price starts to erode, meaning price decay sets in, but once you start catching the move within the momentum, there is no tension after that .
+- [8] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) Obviously, short strangle is a decay strategy, it's not a swing strategy.
+- [8] (intradayartist|1NAgpf5gIOI) But after that, because of premium decay, you can see that our stop loss wasn't even hit during the pullbacks.
+- [8] (intradayartist|Sm0rMXTdGGQ) It is almost 2:30 now, and even if the market reverses completely, I won't have a loss in this trade because due to premium decay, the profit is already around 14,000.
+- [7] (ThetaGainers|3dTRxIPJt9s) Expiry Trading Strategy/Plan for July 23rd | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|_smofMj6J5I) Best Breakout Stocks For Next 2 Weeks | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|biL54gZyWVA) Expiry Day Strategy || 12th May 21 || Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|JNzIi8oxIOA) Next Week Trade Plan | Theta Gainers | Expiry 22nd APR 2021 | ThetaGainers
+- [7] (ThetaGainers|TL3wvkvw27M) Expiry Trading Strategy/Plan for July 30th | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|TNrkukjkgsM) Expiry Trading Strategy/Plan for September 24th | Theta Gainers | ThetaGainers
+- [7] (Pratyay_028|TgeOAwlstK8) Bank nifty expiry trading || Premium decay || #shorts #trading | Pratyay_028
+- [7] (ThetaGainers|E-R9JGdlDAM) Weekly Expiry Day Strategy | 14th July 2022 | Theta Gainers | ThetaGainers
+- [7] (unknown|5duf8z1o3NQ) Intrinsic Value vs Time Value Explained | ITM, OTM & ATM Options | Options Trading EP 8
+- [7] (ThetaGainers|EDMCuViNeMM) Banknifty Waiting For Breakout | 20-feb | Theta Gainers  | English Subtitle | ThetaGainers
+- [7] (learntradingwithkb|ULE9UGk-ntE) So if you take deep in the money option then its delta is always high and theta is always high.
+- [7] (BeingTraderOfficial|UPSwKFUE2vI) If the market just passes time, there is no tension because I will get decay, and lastly, once the market shows positive, suppose the market shows green and then tries to move against me, I try to exit by trailing at CTC or with a little bit of profit.
+- [7] (Pratyay_028|UnZGKx7Cyds) Premium decay || nifty 50 expiry trading #shorts | Pratyay_028
+- [7] (ThetaGainers|UrQAk9G1HCI) Picture Perfect Breakout | 6-Mar |Theta Gainers | English Subtitle | ThetaGainers
+- [7] (ThetaGainers|1WJM6Gs-sac) Expiry Trading Strategy/Plan for September 10th | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|W2JOO5kJUlU) Safest Weekly Option Selling Strategy | Theta Gainers | Expiry 24th December 2020 | ThetaGainers
+- [7] (ThetaGainers|WC7VKirM3_8) Next Week Trade Plan | Theta Gainers | Expiry 8th APR 2021 | ThetaGainers
+- [7] (ThetaGainers|WZQAjif8fD8) My Intraday Trading Setup  | Expiry Day Strategy | 12 lakh+ Profit Booked | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|0IKApN5RslY) Nifty Weekly Expiry Strategy | 4th March 2021 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|XLNbVqNI3A8) Expiry day Strategy | 19th November 2020 | Theta Gainers | ThetaGainers
+- [7] (Quantsapp|XkEp9V3Lx6Y) it eventually got decreased right so the thing is where I was paying uh let's say 100 rupees Theta using a bull constraint I can reduce it maybe to 40 or 60.
+- [7] (ThetaGainers|Xp_qeDFsV7w) Expiry Day Strategy || 3rd June 2021 || Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|6-TccJUZ-aE) Bitcoin Crash Today: 13% Down, Fear & Greed at 6 – What I'm Doing Now (Hindi) | Theta Gainers
+- [7] (ThetaGainers|Ya-yJKz5VVk) Expiry Trading Strategy/Plan for August 20th | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, that is much more frustrating rather than market making a move in the second week and there's a reduction in profit, but in this case, now what will happen all the M2Ms are showing negative, and you have to really really really wait for the decay part, and and that needs huge huge amount of patience actually.
+- [7] (wisetrader2020|GaEFNjy_Q1A) Angel Kaush: "When you say big coin, how do I inf based on one and then extra trades, what do you say on the time value of net short long?" Man, I have answered this many times.
+- [7] (intradayartist|--eNWUV2p8M) The market faced resistance at this level twice yesterday and pulled back, so it might drop again, and since the premium is decaying, I was already seeing a profit of 12,300 in this trade.
+- [7] (ThetaGainers|2CR_RMF3PqQ) Expiry Trading Strategy/Plan for September 3rd | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|_7qiK7KGws4) Expiry Day Strategy | 4th May 2022 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|_uWRB5bwlVk) Budget Day Strategy 2022 || Theta Gainers | ThetaGainers
+- [7] (wisetrader2020|_uvLH_RzOfM) If you get stuck and premium decays or whatever, and you don't even get a chance to exit, it causes a dent.
+- [7] (ThetaGainers|HoRt9LmhNV8) Expiry Day Strategy | 7th July 2022 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|2MYDhkl3EEM) This Free Tool Tells You Before You Sell Options (Hindi) | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|HpRDoCLUzcg) Monthly option selling strategy | JuLY 2022 Expiry | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|avWI3z3dyNI) Expiry Day Strategy  | 06-05-2021 |Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|4KcmhWhHFRg) Expiry Trading Strategy/Plan for September 17th | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|4QFQ3PnohEg) Simplest / Safest Monthly Option Strategy| Masterclass lesson 8 | Theta Gainers  | English Subtitle | ThetaGainers
+- [7] (ThetaGainers|6wVbMUTfv-w) Expiry Day Strategy | 22th October 2020 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|cTky522y6OM) Trading Plan For Next Week Expiry | 16th June 2022 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|4QFQ3PnohEg) provide you with a theta gain that On expiry you can earn from here And overall net credit of Rs 1500 here You can see this one on the lot, okay?
+- [7] (ThetaGainers|e4MuQ-KKdqU) Monthly option selling strategy | June 2022 Expiry | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|eaDy-D8MewA) When we buy a naked option, we are not just racing against price, we are racing against time also known as theta decay.
+- [7] (ThetaGainers|ehZ1bGejsmQ) Expiry Day Strategy  | 29-04-2021 |Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|eogDE07LtfI) Expiry Day Strategy | 3rd December 2020 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|4VSiMstJNyA) Bitcoin Option Selling: 100% Return on Margin in 4 Days | Straddle Update | Theta gainers | ThetaGainers
+- [7] (intradayartist|fnItboQUPrI) But right now, I am running a loss of around ₹ 1000 in this trade, and since today is expiry, I might get a good premium decay.
+- [7] (ThetaGainers|g0Hs7I6Grq4) Best Weekly Option Selling Strategy | 3rd Nov Expiry | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) If you only buy options, time decay or theta eats away capital every single day.
+- [7] (Quantsapp|KA3XTUpC8hQ) So that was from the long call side wherein if you are expecting that intraday move and we don't try to buy a call option and hold it for a very long duration of time because ultimately the theta decay is something which is going to hurt us a lot.
+- [7] (ThetaGainers|4VSiMstJNyA) There the theta was 120, which is our monthly trade, and this is a weekly trade with only four days to expiry, and here the theta is 288.
+- [7] (ThetaGainers|hL80hcvywLY) 35 Lacs Ki Calendar Spread Strategy For Next Week | Theta Gainers | ThetaGainers
+- [7] (iofshindi|hMdaS8ceKgI) Due to time decay, if the market is range-bound, buying both calls and puts will always, always, always result in a loss, never a profit, okay?
+- [7] (THEOPTIONSCHOOLofficial|hb2opXx20so) As an option seller, we always want higher premiums before we enter the trade so that we can get a better decay.
+- [7] (ThetaGainers|i1TksEDPZ6I) What Next in #Nifty & #banknifty For June 30 Expiry | Theta Gainers | ThetaGainers
+- [7] (Pratyay_028|iJh6euVAGsM) Nifty expiry trading || premium decay || #shorts | Pratyay_028
+- [7] (hiteshnanwanilive|7qmBkkqNlD4) In the 900 put, it should be ₹ 60, it's trading at 140; this also has ₹ 80 time value, so ₹ 160 total time value in the strangle.
+- [7] (Pratyay_028|jkIwUpb2dbE) Finnifty expiry trading || theta decay|| option trading #trading #shorts | Pratyay_028
+- [7] (ThetaGainers|k2rj2UWnA9s) Expiry Day Strategy | Earn Monthly Income | 1:2 Risk Reward | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|kKy3n3gFLyg) Banknifty Option Selling Strategy | 20th May 2021 Expiry | Theta Gainers | ThetaGainers
+- [7] (intradayartist|LRBvs7kDrs4) You can see here that due to my premium decay and risk management, I only had a loss of 300 rupees in this trade.
+- [7] (wisetrader2020|4sLhVZIjrlA) If you want to avoid premium decay, you have to pay a price for it.
+- [7] (ThetaGainers|l6Rp1L3lqhw) Banknifty Smooth Expiry| 7-Mar |Theta Gainers | English Subtitle | ThetaGainers
+- [7] (ThetaGainers|8AM-FJsOdC0) Banknifty Expiry | 14th March 2024 | Theta Gainers | English Subtitle | ThetaGainers
+- [7] (ThetaGainers|lFj7T4UlFyk) Expiry Trading Strategy/Plan for August 6th | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|2iP96EVYE0Q) Weekly Option Selling Strategy | Theta Gainers | Expiry 3rd December | ThetaGainers
+- [7] (ThetaGainers|ly3L-Pbz9u8) Expiry Day Strategy | 15th October 2020 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|LxaR_t_edcw) Option Selling Master Class | Chapter 3 | Risk Management | Theta Gainers | ThetaGainers
+- [7] (learntradingwithkb|m0xvEXoSyKQ) What will happen to you is that time value will kill you and you will not make profit, that is why I always say that an option buyer should not take out of the money option, so if you want to become a good option buyer then always go for the option.
+- [7] (learntradingwithkb|m0xvEXoSyKQ) In this also we will keep a little safety off margin of time value, so your stop loss should be around 140.
+- [7] (ThetaGainers|8y12_3EplS0) Intraday Trading Strategy for Budget Day 2021 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|-dHm_o3qmME) 80 Lots Calendar Spread Detailed Analysis | Spread Calendar | Trading | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) On the other hand, option buying is quite efficient, doesn't require much margin, but then odds of making money are always low unless and until your direction is correct because theta is always working against you.
+- [7] (ThetaGainers|nbb2jTGACz4) Banknifty Expiry Special   | 27th March 2024 | Theta Gainers | English | ThetaGainers
+- [7] (ThetaGainers|MwmWTif1s6M) Weekly Option Selling Strategy | Theta Gainers | Expiry 25th Feb 2021 | ThetaGainers
+- [7] (ThetaGainers|N1EwDo3fdmU) 1DTE Bitcoin Option Selling Strategy | Strangle Option Strategy | Theta Gainers
+- [7] (ThetaGainers|N9U1hdesZtI) How to select strike prices for option selling | EPISODE 4 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|NBonejEU4Hw) Finnifty Expiry Strategy  | 25 july 2023 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|NktFV0UNYtA) Monthly option selling strategy | February 2021 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|o_UMM_cYOhw) Banknifty Expiry Special   | 21th March 2024 | Theta Gainers | English Subtitle | ThetaGainers
+- [7] (ThetaGainers|Nww1POg7O9c) Silent Expiry For Nifty | 15th March 2024 | Theta Gainers | English Subtitle | ThetaGainers
+- [7] (ThetaGainers|OIEE0z0nNyM) Iron Fly Adjustment Live: Nifty Up 1500 Points – How I'm Cutting the Loss (Hindi) | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|9hJ_TtYGdzQ) Best Iron Condor Strategy In 2025 | Iron Condor Strategy | Theta Gainers
+- [7] (ThetaGainers|pja1YTys3P8) Best Weekly Option Selling Strategy | 16th Dec 2021 Expiry | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|qlIvYsIChFQ) Best Weekly Option Selling Strategy | 17th Feb 2022 Expiry | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|37_FkeT6Qwk) Banknifty Weekly Option Selling Strategy | 6th May 2021 Expiry | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|rBg7ROMtMZ8) Expiry Trading Strategy/Plan for July 16th | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|OXxDKFr061c) When to Short Gold for big targets | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|rYDdhUow71o) Nifty Expiry Day Strategy | 5th November 2020 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|rhvtVbs1_1U) Expiry Day Strategy || 27th May 21 || Theta Gainers | ThetaGainers
+- [7] (BeingTraderOfficial|rieGKXObXaI) And the ATM option we sold, which was around 176, that was entirely theta value.
+- [7] (BeingTraderOfficial|rieGKXObXaI) Since today was expiry, there was going to be no theta value left, so I got a very fast movement on the buying side, which is why I made over 300%profit on my buying position today.
+- [7] (TradeWithVikas29|9zaXBs8dOB4) Nifty option Hedging Premium decay | TradeWithVikas29
+- [7] (ThetaGainers|A-zpeOlgtOY) Best Straddle Adjustments Full 1 Hour Session | 4000 Points Move Adjustment | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|57a1dixbtb4) 6 PM Scalping Strategy | Only 2 Trades a Day | Crypto Scalping Strategy Hindi | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|AUuu3qyDqxk) 80 Lots Calendar Spread Detailed Analysis | Spread Calendar | Trading | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|sOwfEWebdTk) Banknifty Option Selling Strategy | 27th May 2021 Expiry | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|sSVV11YSfXM) Expiry Day Strategy || 20th May 21 || Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) You want to do something like uh iron condom iron cond doesn't make any sense because decay is not at all there and when you're giving long time to the market market can be at totally different different levels from the day you have started the strategy.
+- [7] (ThetaGainers|A_0n3mXhp2Y) Expiry Day Strategy | 16th June 2022 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|58BsqD2-hA4) Banknifty Option Selling Strategy | 3rd June  2021 Expiry | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|Afmh8H3jkCU) Banknifty Option Selling Strategy | 10th June  2021 Expiry | Theta Gainers | ThetaGainers
+- [7] (BeingTraderOfficial|sx4YJ8Tj8Fw) Around 0.5 for ATM, and the theta for both is also approximately the same.
+- [7] (ThetaGainers|5D5UNMOBMFo) Weekly Option Selling Strategy | Theta Gainers | Expiry 18th Feb 2021 | ThetaGainers
+- [7] (BeingTraderOfficial|sx4YJ8Tj8Fw) On Thursday, what happens is that within the first half-hour of the market opening, about 30 to 40%to 50%of your strike price premiums decay.
+- [7] (ThetaGainers|t3zzXmq8rck) Weekly Option Selling Strategy | Theta Gainers | Expiry 26th November | ThetaGainers
+- [7] (ThetaGainers|AmX8DF9aX7c) Expiry Day Strategy | 2nd June 2022 | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|Pkhy909hbKU) Expiry Trading Strategy/Plan for August 13th | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|tUEON9AEwLc) Indian Union Budget Day 2024📈☝️| Union Budget 2024 Trading Strategy | Theta Gainers | ThetaGainers
+- [7] (ganeshsharmalive|Q2VAPalZQh8) How to Read an Option Chain: Intrinsic vs Time Value (2026) | ganeshsharmalive
+- [7] (wisetrader2020|tcXl5mYdmAM) If there is some premium decay in net long, it will be higher.
+- [7] (THEOPTIONSCHOOLofficial|QN4dC1a11LM) In any case, tomorrow's position will become all out of money position at the money position will become zero, but I do expect that okay with tomorrow's expiry we can see a substantial decay even in the 7th October position.
+- [7] (ThetaGainers|BZq07UCckKw) Nifty and Banknifty Data Analysis | Weekly Range | 25th Feb Expiry | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|BdS4uxYfJQw) When we buy a naked option, we are not just racing against price, we are racing against time also known as theta decay or I'll say theta decay tax.
+- [7] (ThetaGainers|ueO1AQS6LMk) Straddle Selling Ke 4 Simple Rules | 45 DTE Monthly Strategy For Beginners (Hindi) | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) And if it is index, you can buy far month call also, which will have much lower decay.
+- [7] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So if it goes up it's extra benefit if it doesn't go up it it stays here only then the theta decay play is always there in this strategy.
+- [7] (ThetaGainers|wpk3rKbDF_s) Expiry Trading Strategy/Plan for August 27th | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|xuB5OXGRAPc) Nifty Expiry Day Strategy | 29th October 2020 | Theta Gainers | ThetaGainers
+- [7] (intradayartist|xx8WdFvklG4) Since Nifty was repeatedly facing resistance at this level, and as you can see, due to premium decay, my profit in this trade is currently around 8,300.
+- [7] (BeingTraderOfficial|yRx1ziHnxKg) Decay happens when you hold the market for too long, but there's no need to hold it for long here.
+- [7] (ThetaGainers|RqDBZ5Zota0) Expiry Day Strategy || 10th June 2021 || Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|3Y3hw6Z7ylM) 70 Lots Calendar Spread Detailed Analysis | Spread Calendar | Theta Gainers | ThetaGainers
+- [7] (ThetaGainers|S-5ilPPNhLw) Union Budget 2024 Trading Strategy 📈💰 | Maximize Profits on Budget Day | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) 75% of cases, once the ratio spread is created, you find that okay, in initial days only, you start getting good decay because the two calls which are far out of the money will decay much faster than the one call which we have which we have purchased, right?
+- [7] (ThetaGainers|yihqmYEi4Zs) 3 Tips to Maximize Your Expiry Day Profits Tomorrow | Theta Gainers | ThetaGainers
+- [7] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) Now at the money call 7500 there is only time value and on expiry day the value is has eroded right.
+- [7] (Quantsapp|ys6Qhf8n3fw) So now let's say 1240 put option which is quoting at a premium of Rs 44.2 and the future's is trading again at 1228.5 Rs So in this scenario the formula is very simple Strike price 1240 minus the spot which is 1228.5 So whatever the difference is, that is going to be my intrinsic value rest everything will go away as it is the time value which is left in that option.
+- [7] (ThetaGainers|z3pDBtWg0VU) Banknifty Expiry Special | 29-FEB |Theta Gainers | English Subtitle | ThetaGainers
+- [7] (ThetaGainers|D7AdgjcsJTw) Expiry Day Strategy || 12th August 2021 || Theta Gainers | ThetaGainers
+- [7] (Quantsapp|SDk738Ft6Xs) So first we learnt about long put which is naked put option buying or when we are expecting a fast move and especially we will try to do something like a long put in an intraday we won't be trying to hold that option for very long due to the theta decay.
+- [7] (learntradingwithkb|zTgf-JmlfSw) If your time value does not come out every time, time DK or premium movement is not there, due to all these things you will lose the money, so you will not be able to manage the risk of that thing if you buy options with a small capital.
+- [6] (ThetaGainers|SsCqn19yCUU) Expiry Day Strategy | Over Night | Theta Gainers | ThetaGainers
+- [6] (wisetrader2020|WIMdkMutNYE) I mean, if it had moved just 1%more, I would have exited at cost, but the premium is decaying, I'm in a loss, man , right?
+- [6] (ThetaGainers|XfUsOUf0ZV4) Option Chain Analysis for Intraday & Positional Trading | Theta Gainers | ThetaGainers
+- [6] (hiteshnanwanilive|Y8XIaSkuf7w) Let's see, OTM Sensex will decay more, keep that in mind.
+- [6] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) And if we see theta decay in a daily basis, it is almost 1/10 to 1/9 of naked put.
+- [6] (SEBIRegisteredNanditaRai|Fst5u92yOrA) The problem is that the market opened with a gap up today as well, but due to theta decay, the premium melted.
+- [6] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) In In this case, when markets move in the initial first 15 days of the month, what happens is obviously the decay has not happened, and most of the strategies will start showing negative M2M.
+- [6] (Trader_camohit|_3LvqgYTlI4) There shouldn't have been such changes in the premium, but this is time decay because today is Nifty expiry.
+- [6] (wisetrader2020|_uvLH_RzOfM) If you do it now thinking 1940 will break, it might turn out it didn't, or it went down, or the premium started decaying.
+- [6] (hiteshnanwanilive|aAkUY09g9jM) >> Direct decay in a single candle again, man, this is ridiculous.
+- [6] (SEBIRegisteredNanditaRai|bH28XRnGDik) Ma'am, there is no decay happening today in the current expiry either.
+- [6] (ThetaGainers|cX-V38wxSBM) Weekly Iron Fly In Bitcoin | Iron fly Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|cq-LP4K2AHU) eventually decay and give you a profit.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, maybe a calendar spread which is giving me a higher theta and a lower delta and a very low Vega.
+- [6] (ThetaGainers|f_L7xwlu2Jg) Weekly Option Buying Strategy For Beginners  |  Theta Gainers | ThetaGainers
+- [6] (NiftyLivewithVivek|h4Iw3tfl-MU) So, our SL might still be off by four or five points because there has been some theta decay.
+- [6] (Trader_camohit|iDkcWihMWDo) But your stop loss gets hit in the premium due to price decay.
+- [6] (learntradingwithkb|m0xvEXoSyKQ) I will tell you as you Know that in at the money option, delta e is 0.5 mostly up to 50, okay, theta is also its normal, okay, so what will happen from this is that when at the money option, you will manage your risk easily, meaning if your strike is your profit book check.
+- [6] (SEBIRegisteredNanditaRai|mICyWV01H5o) For example, if an option's theta is five, then the next day, if everything remains the same, the option will be 5 rupees cheaper.
+- [6] (ThetaGainers|9Bd8uwU550w) Advance Intraday Price Action Masterclass | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|ofWlhIQ3cOQ) Secure Ratio Spread Strategy For Intraday | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (NiftyLivewithVivek|OG0mydbYd8I) It is 0.92, and look, there is about 30 points of theta decay available in this.
+- [6] (ThetaGainers|OKDD93UPNvo) Fin Nifty Expiry Strategy | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) I have given a 0.4 delta, because if there is a decay in larger premiums, it will be more risky for you all, right?
+- [6] (ThetaGainers|9sW4LAVYY4U) Calendar Spread Options Trading Strategy | Low Capital Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|P3O-SQC3OKI) Banknifty Expiry Strategy | Trading | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|rnyxaYswoa8) Now, it's like the next expiry because we protected our trade from theta decay.
+- [6] (THEOPTIONSCHOOLofficial|POzg30fJQsA) And lastly, as we have seen, weekly monthly calendar spread is [music] much better having higher decay compared to even weekly weekly calendar [music] spread.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) No, no, the straddle won't decay right now.
+- [6] (ThetaGainers|uGoNkUWrPZ8) Agar beginning credit 50% decay kar chuka hai, to aapko usko book kar lena hai.
+- [6] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) Ma'am, Jio Finance and HindZinc both have high IV, so can it lead to an IV crush and further decay in premiums?
+- [6] (wisetrader2020|CU0eWQ8QbHA) The timing issue— "Oh, expiry is coming , premium decay"—there's no tension about that.
+- [6] (ThetaGainers|RmZlmcGIwxk) This is why most people are trying to come here and trade every weekly expiry, even for every index, so they get to trade all five expiry days and take advantage of the theta effect.
+- [6] (TradingwithGroww|ybRdZNf7zHE) The value of theta will continuously increase till the time of expiry.
+- [6] (ThetaGainers|DLVXDjDFfmE) Butterfly Strategy | Safe and Low Risk  High Reward Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (ThetaGainers|SvhN3qW4BNQ) Intraday trading setup for march monthly expiry | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|SyOLB8HUbhs) Double Calendar Spread Strategy 🔥 Kam Capital Safe Trading | Full Setup | Theta Gainers
+- [6] (wisetrader2020|DUQAHzd9fw0) And this is for the next 2 hours because if Ethereum stays at 2550 for the next 2 hours, I don't want to get stuck in weekend premium decay.
+- [6] (TRADINGCAFEINDIA|TR_lS2yuies) So, other than Theta, there is another factor that effectively works in the market, which we call IV, or Implied Volatility.
+- [6] (ThetaGainers|TWEUc-LRsxk) Straddle Chart In Delta Exchange | Most Demanding Feature | Bitcoin | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|U8zo_Nt46us) Rolling Straddle Strategy|Theta Gainers | English Subtitle | ThetaGainers
+- [6] (wisetrader2020|3kZ8ylktIIg) If there’s a dip toward 1610 or 1600, then the 1600 call will also see premium decay.
+- [6] (ThetaGainers|UPzAQz5oA_A) Classic Calendar Spreads | Option Selling Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|-A7CU6SVdPY) VWAP Adjustment in Intraday Trading | How to successfully use VWAP | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|EW6P-4x71dQ) Calendar Spread For Whole Year | @Theta Gainers | ThetaGainers
+- [6] (hiteshnanwanilive|UZd_zkUYr34) If the 300 call gets this much decay, then we will make it bounce.
+- [6] (ThetaGainers|UerUgn43KTk) End Of BankNifty Weekly Expiry | BankNifty Monthly Trading Strategy  | Theta Gainers | ThetaGainers
+- [6] (intradayartist|Ug98Qh0cAnw) While it's sideways, the premium decay works in your favor; if you initially set a loss of 10,000, after the sideways movement and decay, your loss might only be around 5,000, because even if the market stays sideways for an hour, it melts like ice.
+- [6] (ThetaGainers|UpYViDV7hzo) Banknifty Intraday Expiry Strategy | Trading | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|UyLFgKhC8fY) Best Risk Management for Intraday Banknifty Trading | Theta Gainers | ThetaGainers
+- [6] (Quantsapp|V89o2tek3RE) The benefit of doing a bull call spread would be that you will pay less theta to the market in return, number one.
+- [6] (ThetaGainers|VPgyFbGB83Y) How To Trade Calendar Spreads Perfectly | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (ThetaGainers|3quB7CyTaq8) Option Trading Free Masterclass | Price Action Basics Explained |  Beginners Guide | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|WG07sYdtBLM) Banknifty Weekly Option Selling Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|1X4K-y2xIjc) Vertical Spreads | In- Depth Explanation on White Board | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|WSw_b5MEzbg) Strategy For Election Day Trading | Intraday | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|5ebxR6NCNxs) Put Ratio Backspread Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (ThetaGainers|3uzWMWOpJoY) 1:10 Risk Reward Trading Strategy | Crypto Futures | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|5oaKfls3YwA) Expiry Day Strategy For Finnifty  | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|5pp6TMGC35g) | Market Fear = Profit Opportunity | VIX Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|-RTF7sMloEM) Best Budget Day Trading Strategy | Theta Gainers #trading #thetagainers #stockmarket #shorts | ThetaGainers
+- [6] (ThetaGainers|1yfmy2C5Yz0) Scalping Strategy With EMA and Supertrend | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|XuQf9OeEZxg) Price Action Trading Techniques | How To Select Strategies To Deploy | Theta Gainers | ThetaGainers
+- [6] (BeingTraderOfficial|Xw9jwVwkSMk) best option buying strategy | option buying with no time decay | best strike price for option buying | BeingTraderOfficial
+- [6] (NiftyLivewithVivek|FmTxs3RePB0) See, the theta decay is only showing 7.25 paise right now.
+- [6] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) Even if market doesn't move much, stays there only, still there will be a decent daily decay in terms of theta, which is very high 432 rupees.
+- [6] (Quantsapp|YEC3PrHVxso) The option will open only with decay, then theta of Saturday and Sunday is also paid on your decay, so what is its solution, its solution is simple, if you get 250 on Friday, then it is a good thing, but if the market gets stuck Somewhere you will have to take some action on this on Friday, okay so this is the first thing that you do what we do.
+- [6] (ThetaGainers|0ITnFy3y21Y) ZERODHA : OTM OPTIONS BUYING PROBLEMS SOLVED | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|G4Z9rqMe8dQ) Finnifty Expiry Strategy for Tomorrow | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|YXsLFELJTfE) Next day again the trade is having a 3500 rupees loss, but obviously when the decay starts then my sold call which is right now at 441.
+- [6] (ThetaGainers|2-IE5zCbFlI) Market Trends के हिसाब से Iron Condor Strategy को Adjust कैसे करें | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|GRFUqj7zgno) Option Trading for Beginners  | Option Chain Analysis | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|ZNJ_b-rxw90) Expiry Day Option Buying  | Trading  | Theta Gainers | ThetaGainers
+- [6] (unknown|6FWS70FLqs0) OTM options are all time value.
+- [6] (THEOPTIONSCHOOLofficial|ZbPbzZJvrXQ) As we reach closer to the expiry, the theta day theta decay becomes higher.
+- [6] (ThetaGainers|27uEMJhk_Kw) My Buy Zone + 3 Ways to Buy Gold | Theta Gainers | ThetaGainers
+- [6] (tradehunter458|6PdUKxeSqUQ) Futures are easier than options for the Indian market; no tension of ITM/OTM decay.
+- [6] (wisetrader2020|ZlSMGX05fsw) Right brother, almost $ 1000, and if I waited a little longer for premium decay, then where there should have been a loss, I'm getting almost a $ 900 profit instead, so this is it.
+- [6] (ThetaGainers|ZnSVMv7jgTc) Best Way of Strangle Adjustment |  Back Test | Theta Gainers | ThetaGainers
+- [6] (abhayvarn|ZoTIP7sRkN4) Okay, if suppose Nifty is passing the time here, then the premium for it will do its own Theta DK, Theta DK will do it slowly- Gradually here it will be possible that it will come down from 5 points to 10 points, moving in a range because if you see the premium is 24400, we had planned around 110, 110, 115, we had planned in this trade.
+- [6] (NiftyLivewithVivek|ZpGBvCEfvgs) It hasn't even broken the low of the previous candle yet, but there has been too much decay in the premium.
+- [6] (intradayartist|Zr3d0V7KLQE) Today is expiry, and for an option seller, there is no bigger day than expiry because you get a very good premium decay today.
+- [6] (ThetaGainers|GvtMkKNqh_s) don't be too greedy here | Banknifty | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|H8z3Es-Rgso) Best Way Of "STRADDLE" Management | Theta Gainers | ThetaGainers
+- [6] (Trader_camohit|_3LvqgYTlI4) Today, if you look at the market, we saw a lot of premium decay because even after moving 20 points above the level where it was showing a 10,000+ profit, it turned into a 31,000 loss.
+- [6] (ThetaGainers|_YJh5jrEgzQ) Most Simple Option Selling Strategy Ever | 11am Strategy | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) I mean, the expiry is on Monday now, so we should see decay today overall, because as I wrote yesterday, the call-side premiums are very high.
+- [6] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Ma'am, Jio Finance and Zomato both have high IV, so can it lead to an IV crush and further decay in premiums?
+- [6] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) this theta means a 433 rupees or if I
+- [6] (ThetaGainers|HO8nz1ovaPk) Breakout Strategy In Banknifty For Tomorrow | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|HW39-ADsoxE) Expiry Day Strategy For Bank Nifty | Theta Gainers | Algo Trading | ThetaGainers
+- [6] (ThetaGainers|aBaoTwtqBpM) Intraday Directional "Straddle" Option selling strategy || Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|a_B3sTTzK08) VIX Vs IV | How to Use Implied Volatility in Our Strategies | Theta Gainers | ThetaGainers
+- [6] (BeingTraderOfficial|6fsECQkWV0Q) Still, you'll get the support of Theta.
+- [6] (BeingTraderOfficial|4DkdCbq9c3U) high theta options strategies | three straddle option selling | option selling | being trader | BeingTraderOfficial
+- [6] (SEBIRegisteredNanditaRai|HuphPh5HVtM) So, there hasn't been much decay because I had you enter from the 24175 to 180 zone, and it's at 165 now, so it hasn't dropped much.
+- [6] (BeingTraderOfficial|6fsECQkWV0Q) Basically, I'm saying you'll get the support of Theta.
+- [6] (SEBIRegisteredNanditaRai|bH28XRnGDik) Yes , I am already watching the current expiry decay.
+- [6] (ThetaGainers|I4_l9hny42U) Balanced Calendar Spread Strategy | Low Risk Nifty Option Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|bRSN0LxTrnI) Election Day Trading With Volatility  | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (ThetaGainers|I8bFP4XBZLY) Directional Setup For Expiry | Theta Gainers | Trading | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) So, do using week weekly positions as a hedge sometimes may not be very advisable because you're going to lose lot of money on weekly positions and decay in weekly positions will be similar to your monthly positions.
+- [6] (ThetaGainers|cUfJ3-6uHiM) Iron Condor Adjustment to Safeguard in Trending Moves | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|4QFQ3PnohEg) But in a high value iron Condor [Appreciation] [music] Hello Everyone So Welcome Back to Theta Giners Again And you all know that we did seven episodes.
+- [6] (ThetaGainers|cXyBHyS1oMw) Zero DTE Expiry Trading  | Theta Gainers | English Subtitle | ThetaGainers
+- [6] (ThetaGainers|75XG-w0ZHdA) 🔥 Sensex Weekly Trading Strategy for Beginners | Low Capital & Lowest Drawdown 📈 | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|IaEjcuBNPgg) Iron Fly Option Strategy | Iron Fly Adjustment Strategy by Theta Gainers | Options Trading | ThetaGainers
+- [6] (ThetaGainers|2MYDhkl3EEM) They start very quickly because time decay works against them, and buyers have to be more of a scalper rather than taking a positional view.
+- [6] (ThetaGainers|7FmXCkfI05w) Safest Options Selling Strategy | Iron Fly Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|7ANo_8k18zg) Strangle option trading strategy for beginners | Intraday and Positional | Theta Gainers | ThetaGainers
+- [6] (wisetrader2020|-IyG_oo_mdE) They will control both houses, we'll talk about all that, what the price action is, and look, premiums are decaying on both sides now.
+- [6] (ThetaGainers|Io1o8ZInE7Q) Monthly Expiry Special | Zero To Hero | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|eUaV8O1kC8s) Option Selling Strategy: Bitcoin Strangle Adjustment in a Trending Market | Theta Gainers
+- [6] (NiftyLivewithVivek|7L-SqUiUahg) Ignore this one for now because I have done option selling with one lot in Sensex, as the expiry is nearby, we might get some benefit from premium decay.
+- [6] (ThetaGainers|7QEWtFCwrgY) Bank Nifty Expiry Day Strategy  | Theta Gainers | ThetaGainers
+- [6] (ShankysTrading|epAiv08QC9E) Power ka nahi hai baat decay nahi ho raha hai wo agar wo three 282 ke niche agar wo gaya put side साइड दैट इज़ 1,27,000 तो यहां पे जप करके मिलेगा एक मजा आएगा।
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, again the problem is for doing proper adjustment, it's mandatory to know at least following Greek values for the What is the Greek value for calendar spread as far as delta, theta, and Vega are concerned.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) We should be very clear what are the Greek numbers, what is my Vega number, what is my Theta number, what is my Delta number to hold on to my time spread.
+- [6] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) That would be better whether it is from put side or call side compared to a comparative calendar spread which is giving me a very thin range, which is giving me a very high delta, which is giving me a very low theta.
+- [6] (Quantsapp|JeapIEDPT8c) Theta Trading With Calendar Spread | Calendar Spread Strategy | Quantsapp
+- [6] (intradayartist|fWq7NPgbsaY) However , I am a bit worried about this trade today because even though it's expiry day, I'm not seeing any decay in the premiums.
+- [6] (THEOPTIONSCHOOLofficial|fhAIoyXVwcc) And if I click this Greek in rupees, delta is very neutral, small theta which is negative, which will give us a loss, and Vega is minus 842.
+- [6] (intradayartist|JfM09XGadxc) But no worries, I am still going to wait for premium decay here because today is expiry, so this premium might go to zero.
+- [6] (ThetaGainers|JiyqcQcJvlQ) Calendar Spread Deployment With Adjustments in trading | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|JuIHQeL80vM) Toughest Expiry With Greatest Reward | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|4VSiMstJNyA) If I stretch it for one more day, I can also get the $ 120 theta.
+- [6] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) If you see Greeks in this, the daily decay that is theta is around 673 rupees.
+- [6] (ThetaGainers|Jw_8uvRPEHY) Finnifty Expiry Strategy | Trading | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|4VSiMstJNyA) And I feel that after two to three days, we can easily see a profit of $ 2200 to $ 2500 here, easily , because look, the theta itself is $ 120, and if the market calms down a bit more and volatility drops further, I feel that we will get a good profit around this, and I will close it.
+- [6] (Quantsapp|K7Kssj72ckg) How much theta —that is, how much premium will decay per day—along with vega, meaning the effect of volatility changes on my premium, and gamma; all these things are available in the option chain, so you can analyze them too.
+- [6] (unknown|7_dm5yh6RQ8) and IV(Implied Volatility) will also decay
+- [6] (ThetaGainers|hBGt0sSiHHQ) Ratio Spread Strategy - Start earning daily through trading | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|hLylxdvlcvU) Price Action Ne Pehle Hi Bata Diya 👀| Theta Gainers | ThetaGainers
+- [6] (iofshindi|hMdaS8ceKgI) So if you are still holding and the market—to put it simply—is range-bound, with Bank Nifty moving up and down within a 70, 80, or 100-point range, and you are still in it, then you will face time decay on both.
+- [6] (ThetaGainers|hRNuVBjQ8Vc) Banknifty Monthly Expiry Se Paise Kamaye | Best Monthly Expiry Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|hXY2pWuxC7g) Banknifty Expiry Strategy | Trading | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|hrXGvuRvQWQ) Broken wing butterfly strategy | Nifty November Strategy | Theta Gainers
+- [6] (ThetaGainers|i1zE5fSQrWM) कम Risk ज़्यादा Profit बनाने की POWERFUL Strategy🔥☝️ | Iron Condor Strategy | THETA GAINERS | ThetaGainers
+- [6] (wisetrader2020|iPodUJAgxMM) You need fast premium decay, that is also found in the next expiry.
+- [6] (wisetrader2020|iZ_S1eilUaU) 4150 is $ 3, this will come even cheaper to $ 2 or so due to premium decay by 5:00 PM; yes, this will also come to around $ 3-$ 34.
+- [6] (Quantsapp|KRQHQMyQtMA) “Master Horizontal Spreads | The Secret to Profiting from Time Decay!” | Quantsapp
+- [6] (hiteshnanwanilive|7qmBkkqNlD4) How much time decay will there be, because the market has turned bullish by 180 points, or 0.70%, but along with that, we will also get the time decay from Saturday and Sunday, right?
+- [6] (ThetaGainers|KZNJdYTFoMY) DRS Debit Ratio Spread For August Month Banknifty | Theta Gainers | ThetaGainers
+- [6] (hiteshnanwanilive|KxlLcSsGoIE) It's Friday, time decay will be high, keep that in mind, let's see how the momentum could be.
+- [6] (ThetaGainers|4kfGvMdPYBA) Intraday "Straddle" Option Selling Strategy | White Board |Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|jLGbdnzrN30) Option Buying Strategy for Election Result Day | Election Trading | Theta Gainers | ThetaGainers
+- [6] (hiteshnanwanilive|KxlLcSsGoIE) If there is time decay, we will cut at 50 points , but the market structure and data building are so beautiful that Nifty should move 150 to 200 points in one shot.
+- [6] (ThetaGainers|jlIslY92_r4) Butterfly Vs Ironfly || Option Trading Strategy || Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|jnU0xW7gnps) How Hedging Works | Theta Gainers | ThetaGainers
+- [6] (hiteshnanwanilive|7qmBkkqNlD4) Having 60 rupees of time value in the 700 call a day before is no big deal, given the India VIX of 17-18 we had just a few days ago.
+- [6] (ThetaGainers|kYahbSjbubQ) Intraday Straddle Strategy | Low Risk Trading Strategy  | Theta Gainers | ThetaGainers
+- [6] (intradayartist|LRBvs7kDrs4) And this was only possible because of risk management and premium decay.
+- [6] (ThetaGainers|87xE3q0Nzmg) Calendar Spread Strategy For Low Vix || THETA GAINERS | ThetaGainers
+- [6] (ThetaGainers|LWk6vHqMmOI) Stock to buy during Muhurat Trading | Muhurat Trading Pt.2 | Theta Gainers #shorts #banknifty | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|l96HlRmWORQ) And if you see theta here, very little theta on 10 lakh rupees, only 104 rupees theta.
+- [6] (ThetaGainers|lFVj2HZgxn8) Banknifty Expiry Strategy | Trading | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|lfoJ6hQDGgk) Finnifty Expiry Special | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) No, you can keep it; I mean, now the expiry is on Monday itself, so you should get decay today overall, because I wrote yesterday that call-side premiums are very high, there was a huge difference; now look, the difference has normalized a bit.
+- [6] (learntradingwithkb|m0xvEXoSyKQ) It will become cheaper because it has less time value because the expiry is getting closer and will become cheaper as soon as Wednesday comes and as soon as Thursday comes, the price of our option becomes very cheap because its time value is very close to its expiry date.
+- [6] (ThetaGainers|2l6JbbbRU9A) Trap Trading Scalping Setup For Intraday | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) By deploying a month monthly monthly calendar, we benefit from positive theta decay.
+- [6] (ThetaGainers|mGjxXuvqRnI) Banknifty Breakout Trading Strategy  | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|mICyWV01H5o) As expiry approaches, theta decreases value faster.
+- [6] (ThetaGainers|mTEvVQ3AWf0) Iron Fly Strategy in Hindi | Iron Butterfly Option Selling Strategy For Beginners | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|mkR6UcTGmsM) Best Budget Day Trading Strategy | Common mistake In Budget Day | Best Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|muyTTJYer80) Expiry Day Option Selling Strategy | Theta Gainers | ThetaGainers
+- [6] (wisetrader2020|nBaXCGNpJrs) Its time value is around 15 points, and if it falls 15 points, it starts giving a profit.
+- [6] (Quantsapp|nLLJPOfSh_s) Calendar Spread Strategy | A Theta Play | Quantsapp
+- [6] (ThetaGainers|93IgLvYIONo) Calendar Spread Adjustment | Back test  | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) Ma'am, it is decaying already in the next expiry.
+- [6] (ThetaGainers|Mt0uebHIu7s) Bitcoin Daily Straddle Option Selling Strategy in Hindi | Crypto Option Selling | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) So that is a caveat that okay markets open and close at same level that is why most of the straddle premiums will definitely decay it's a Friday there is Saturday Sunday also no not a working day.
+- [6] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) Now, if you see here, now here these premiums obviously 13,500 will give a good decay.
+- [6] (ThetaGainers|9IodHBgG8Z8) Iron Fly | The Final Video | All Advance Adjustment || Theta gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) If you If you see from yesterday it has given you almost 20 rupees, but there is hardly any decay from yesterday closing to today morning opening because markets open just 30-40 points plus, so there was not much change in that.
+- [6] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) Obviously, the decay part in weekly options is is much more than the decay part in monthly options.
+- [6] (wisetrader2020|oAU5kPM5UOI) So this 420 put option, which is July 29th right now, the 40 put option which looks like 18 now, if the Gold price stays the same, by tomorrow the premium will decay and be around $ 8.
+- [6] (THEOPTIONSCHOOLofficial|0t6QgA4-C60) So in instead of seeing that okay market will go to 9900 in this case we are seeing even if market goes to 10,400 or 300 you can have a uh good profit right uh what delta is good uh uh not a right forum to explain all delta theta etc so you need to understand uh the intricacies of Greeks and how you can use them maybe you need to attend a workshop so even uh Mr.
+- [6] (ThetaGainers|oHE06I7gK9k) Best Iron Condor Adjustment to Increase  Weekly Profit | Theta Gainers | ThetaGainers
+- [6] (Quantsapp|4wH7f-tV8yU) Like there is intrinsic value as well as the time value which also involves the expiration date.
+- [6] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) Premiums on both call and put sides have decayed, I guess, so there is nothing right now, just consolidation, no volatility at 3 PM.
+- [6] (wisetrader2020|olJCvPj8ApQ) If it stays here, there might be some decay here, but on this side, based on these three lots, you will get about 400-450 points premium, meaning around 1200-1300 dollars.
+- [6] (learntradingwithkb|opGROajOrhU) Meaning, after a while, let's say after some decay, the put premium becomes 14 rupees and the call premium becomes 16 rupees, so the combined premium of both becomes 30 points.
+- [6] (wisetrader2020|pIGwDbYzHWI) The premium you get at 2320 and the protection 2320 will give you if it drops further, 2280 won't give you that because the 2280 put will have more time value, right?
+- [6] (wisetrader2020|pIGwDbYzHWI) You take a slightly more expensive option in terms of time value, but you stay hedged.
+- [6] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) And if we see Greeks, it is giving me a theta of around 381 rupees.
+- [6] (ThetaGainers|OIEE0z0nNyM) Because if it stays here, this will definitely decay, and 25 300 will also start to decay, and our calls will also give us profit.
+- [6] (ThetaGainers|OIEE0z0nNyM) Theta is in its downward curve, so everything will support me.
+- [6] (ThetaGainers|peK0c7fd5UM) Finnifty Expiry Strategy | Theta Gainers | ThetaGainers
+- [6] (wisetrader2020|OKyAhsGiZkk) So let's talk about what the price action is, and look, premiums are decaying on both sides right now.
+- [6] (TRADINGCAFEINDIA|ON_Og_6q48Q) As an option goes towards its expiry, its time value or theta decreases.
+- [6] (ThetaGainers|37U3LUpyp3o) Banknifty Expiry Day Setup | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|q4m1ic6imQY) Monthly Option Selling Strategy | V- Shape Recovery Adjustments | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|q69gDJ5fpG0) Ma'am, decay is not happening today either in the current expiry.
+- [6] (SEBIRegisteredNanditaRai|q69gDJ5fpG0) Yes , I am already watching; I am looking at the current expiry decay.
+- [6] (TRADINGCAFEINDIA|9mtyQlFhp58) As we get closer to expiry, the impact of Theta becomes faster.
+- [6] (ThetaGainers|qDN1jA0KMF0) Expiry day Option Selling Strategy | Advance Level | Theta Gainers | | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|qwO4B6pTaK0) Because OTM strikes decay faster than ITM.
+- [6] (THEOPTIONSCHOOLofficial|rCQe984FHQ4) India VIX Fall | Position sizing & risk management | Theta Decay | THE OPTION SCHOOL | LIVE | THEOPTIONSCHOOLofficial
+- [6] (ThetaGainers|rSVtcot_5k4) Finnifty Expiry Strategy | Theta Gainers | ThetaGainers
+- [6] (TRADINGCAFEINDIA|9mtyQlFhp58) Basically, as I told you, as an options trader, apart from price action , you need to understand the effects of Delta, Gamma, and Theta.
+- [6] (learntradingwithkb|9qZ3gimEQpY) You mean the market did not give any movement but your FL got hit because on that day the delta value is high so on the expiry day we have time decay and premium reaction which is very different for us as compared to other day because suppose you took the trade on Monday only.
+- [6] (TradingwithGroww|rdVa_j_sy0w) okay so you want 75 percent decay in the value exactly exactly okay so we are doing a threes to one reward risk okay to lose 25 points we are ready to uh I mean to make 75 points we are ready to risk 25 points 25 points okay Fair now what we'll do we'll enter at 9 30.
+- [6] (BeingTraderOfficial|rieGKXObXaI) So, the theta in the ATM is in our favor, and there is almost no theta decay in the in-the-money position because its theta value was not very high; it would be quite nominal.
+- [6] (ThetaGainers|4yu-4iBlAiU) Best Expiry Day Strategy | Banknifty | Theta Gainers | ThetaGainers
+- [6] (BeingTraderOfficial|rieGKXObXaI) Because of this, I have no fear of theta decay; in fact, I am going to benefit from it instead.
+- [6] (ThetaGainers|rrLkvZ_WsFI) Bitcoin Next Move 9000 Points | Risk Reward 1:10 | Theta Gainers
+- [6] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Although it gives a wide range, but the theta decay is minimum in monthly monthly calendar.
+- [6] (NiftyLivewithVivek|s23VHB2UgWI) Look, we won't see much profit in selling today because these are fresh contracts and they don't have much time decay, whereas near-expiry contracts give us more benefit in option selling.
+- [6] (BeingTraderOfficial|s3RkzPyQV2Q) Because due to theta, the strike prices of both the call and the put will decrease, and they decrease significantly.
+- [6] (ThetaGainers|sPubV_-KTvw) Directional and Non Directional Setup For Tomorrow expiry  | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|sXh-MKPjHYg) Strangle Strategy for Intraday Trading | Simple Option Selling Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|PVWAkVfETNg) Expiry Day Trending Option Buying Strategy | Trading  |  Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|sh9YLABCgHs) Bank Nifty Breakout Trading Setup | Theta Gainers | ThetaGainers
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) If it breaks 60, 55, then MidCap will start having time decay in it too.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) The straddle is not decaying at all.
+- [6] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Best method to do that and eat it decay also is create some calendar spreads.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) India VIX is rising, so don't expect any straddle decay at all.
+- [6] (wisetrader2020|AnUZSV4gyzA) 2500, If I get something around 10 or 20, the premiums will have decayed quite a bit.
+- [6] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) Since this is the last day of of the expiry, theta decay, as we all know, is maximum for this day.
+- [6] (intradayartist|sovA3qhxFeA) On the chart, you can see that the stop loss was hit, but due to option selling, there was a lot of premium decay, friends.
+- [6] (ThetaGainers|AibiEYUva10) Monthly Option Selling Strategy | October Month Trade | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|tIKw73DlflY) Master the Iron Condor: Adjust for Bearish & Bullish Markets | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|Q2xfxeisBUA) Finnifty Expiry Strategy | Trading | Theta Gainers | ThetaGainers
+- [6] (hiteshnanwanilive|tYSfSe6e0Lg) I am opening slightly larger premiums, up to ₹ 150, so we can avoid time value a bit.
+- [6] (intradayartist|165Q4ltJHdM) But if you look at the premium chart, the day's high level hasn't even been reached yet, and that's the advantage of option selling—you get the benefit of premium decay, and the trade I was in is still showing a loss of around ₹ 800.
+- [6] (ThetaGainers|BOqawjLMXEw) Open Interest : Analysis & Usage in option selling | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|tdjrwxzY4fI) One Minute BTC Scalping Strategy  | Theta Gainers |  @TheCRYPTOGainers ​ | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) So if you look at the writing trade now, it is still running at almost 60 points of profit, and we have received a decent amount of decay in all the premiums, Teja-ji.
+- [6] (TradingwithGroww|QdHr34Ko_4M) So, next day, once the results are announced, these option premiums will tend to decay a lot higher.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Decay means if you are selling something at 100, after one day it has become 98, so there is a 2 rupees decay.
+- [6] (TradingwithGroww|QdHr34Ko_4M) So, there will be a drastic decay in premium post event.
+- [6] (ThetaGainers|u_CEsr1RKEA) Intraday strangle option selling strategy with adjustments | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|BdE1vKDfqr0) Banknifty Weekly Option Selling Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|uhibW3Ip_3g) Best Expiry Trading Setup | Banknifty | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|QgnuyS0GKPA) Breakout Kab Aayega | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|urbBcx_IWMw) Safest Weekly Option Selling Strategy | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|C3n_6Kn6Ma8) Bull Call Spread Options Trading Strategy | Basics of Options | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|v_Bkek-FwMs) Intraday Option Selling Strategy | Plan to Expiry | Theta Gainers | ThetaGainers
+- [6] (POWEROFSTOCKSBySubasish|veiFNocouso) If the option premium have decayed more than 80% then I can think for profit
+- [6] (ThetaGainers|voULngA6ngE) Best Expiry Trading Setup | Banknifty | Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So the difference in decay is the main source of profit which is our profit engine in case of cylinder spread.
+- [6] (SEBIRegisteredNanditaRai|w0r2RJULEmg) We have shifted to the next expiry now, so the premium won't even rise in the next expiry, so that's also a problem, one might get decay.
+- [6] (ThetaGainers|wZcXGU0v7zU) Intraday Trading Strategy - Gap Up & Gap Down || Theta Gainers | ThetaGainers
+- [6] (THEOPTIONSCHOOLofficial|wdSydD8R170) Now, in this case what generally happens is that the nearer expiry decay is faster compared to the farther expiry.
+- [6] (THEOPTIONSCHOOLofficial|wdSydD8R170) Now, if we see the theta, theta part of sold put is 369 rupees and theta part of purchased put is 293 rupees.
+- [6] (THEOPTIONSCHOOLofficial|wdSydD8R170) So, if I shift to next day, okay, market has gone down a bit and this trade is losing 300 rupees, but if you see otherwise, because I'm losing, this trade is giving me now better theta.
+- [6] (learntradingwithkb|CNH8JRT5b6c) Higher the IV, higher is the time value of the option, so it does not make any difference in the premium because the premium will remain the same if there is a call at 21400 and the market is going at 21500.
+- [6] (ganeshsharmalive|3R12IWKRFno) He will let it decay because he used it for hedging.
+- [6] (learntradingwithkb|CNH8JRT5b6c) If so, the premium will remain the same 100 points, which is the difference between the two, but when India Vix increases, the I of the option also increases and when the IV increases, the time value of the option increases.
+- [6] (ThetaGainers|REA-YxpS14c) Iron Fly Advanced | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|RLu-ruGLs2w) Finnifty Expiry Trading Setup | Trading | Theta Gainers | ThetaGainers
+- [6] (ThetaGainers|wsfkQPaCtFg) Put Calendar Spread | Low Risk, High profit | Intraday | Theta Gainers | ThetaGainers
+- [6] (learnwithmishan|xUuYDzfo8e4) There is quite a lot of decay in the market today and there is absolutely no momentum.
+- [6] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) In Jio Finance, it got stuck on two points, the stock got so stuck, I mean not two points, just one point, one to two points of momentum, it means it consolidated in this zone all day, so we saw decay in the premium , right?
+- [6] (BeingTraderOfficial|yRx1ziHnxKg) It offers very fast movement, so there's no chance of decay because if the market starts moving in your favor in 5-7 minutes, then what decay could there be, okay?
+- [6] (learnwithmishan|yScIwrjhgLY) Theta decay does happen, but it happens on expiry days.
+- [6] (unknown|yVrM-1FdPRA) &gt;&gt; But eventually decayed.
+- [6] (ThetaGainers|Rfp48LtkpXI) Identify Good Breakout Vs Fake Breakout | Theta Gainers | ThetaGainers
+- [6] (TradingwithGroww|ybRdZNf7zHE) I'll come to volatility curve and smile a little later but uh again so what we know is that every second towards the expiry your theta theoretically continues to in fact your option premium continues to go down because you're getting closer to your expiry.
+- [6] (TradingwithGroww|ybRdZNf7zHE) Uh so this theta decay that I was referring to was not a zero day to expiry.
+- [6] (TradingwithGroww|ybRdZNf7zHE) Apart from this, we had a very strong what if analysis uh engine which live during trading depending on our positions on the upside downside our theta or exposure would continuously give us our total profit or loss uh at a 1% market move up 2% 5% 10% similar downside u and uh or Vega wall wise IV moving 1% up 2% up 5% up 1% So this heat map sort of it was looked at before market close every day.
+- [6] (Quantsapp|ycLdpnkfDMI) now did you focus Did You observe any change the first Theta that you saw the first Theta DK on Monday that you saw was eleven foreign then it was roughly around minus 14 and then it was roughly around minus 20.
+- [6] (ThetaGainers|ymQrd22nTwk) Expiry Day Option Buying Strategy For Tomorrow | Theta Gainers | Trading | ThetaGainers
+- [6] (Quantsapp|ys6Qhf8n3fw) So now the 33.25 Rs was the extrinsic or I would say the time value of money left in this particular option.
+- [6] (SEBIRegisteredNanditaRai|zBh8bQlJmIM) Because OTM strikes decay faster than ITM.
+- [6] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) So what is the uh decaying portion of a option that is given by ITM OM concept.
+- [6] (ThetaGainers|D9ZubFgO19o) BTC Intraday Option Selling 🚀  | Daily Strangle Strategy | Theta Gainers
+- [6] (Quantsapp|zoLAarcrjow) see my call&nbsp;&nbsp; option went down by 7.7 rupees my put option also&nbsp; went down by 7.7 rupees now the thing is Theta so let's make a note of it by the way before we&nbsp; move ahead okay so What is Theta?
+- [6] (ThetaGainers|SfFt-heW3Js) Iron Fly Deployment with Adjustments | Theta Gainers | ThetaGainers
+- [6] (intradayartist|Sm0rMXTdGGQ) But if I show you my profit, look here, due to the premium decay, I am running a profit of around 4000 in this trade.
+- [6] (BeingTraderOfficial|zs8pNAlx8PE) Because theta is very fast on the expiry day.
+- [6] (wisetrader2020|DH4EbTYd1So) Dips don't matter, expiry doesn't matter , no load of time decay.
+- [5] (SEBIRegisteredNanditaRai|Fst5u92yOrA) It's just that there is the issue of premium decay when we hold positions.
+- [5] (ThetaGainers|2PCXlKwzNms) Alright, so if you liked the video, definitely like it and subscribe to the channel if you are here for the first time, and follow Theta Gainers on Telegram.
+- [5] (SEBIRegisteredNanditaRai|5cdrZXY7Ojs) And when premiums decay, you can have unnecessary losses.
+- [5] (ThetaGainers|UPzAQz5oA_A) And if you want daily analysis of what's happening in the daily market, you can follow Theta Ganus on Telegram.
+- [5] (hiteshnanwanilive|X-X4sZelTa4) If you look, there isn't much time decay happening in the value of the in-the-money calls and puts.
+- [5] (wisetrader2020|YCsog3koc_Q) Because premiums have decayed by then.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Chances are that okay, market even if it wants to go up, it can consolidate for few days and within few days there can be a decent amount of theta decay and after that we can think of rolling it to next month.
+- [5] (abhayvarn|ZoTIP7sRkN4) You can see how important that level was, before that only Theta.
+- [5] (Trader_camohit|2DfQc1WYuL4) And if you are a seller, then as a seller, you would get very good time decay value here.
+- [5] (ThetaGainers|Hb59474DxE4) Let's start now and yes if Is there anyone new who has tried Theta C yet?
+- [5] (ThetaGainers|fKvsWbmXua0) If you are interested then you can contact Theta Gunners on Telegram.
+- [5] (THEOPTIONSCHOOLofficial|fhAIoyXVwcc) Net net, it will be a credit trade, but if you see otherwise Greeks, they are not very good as such because uh theta is negative, Vega is also negative, but only good thing is delta is neutral.
+- [5] (intradayartist|JfM09XGadxc) After waiting for premium decay all day, look at how the decay happened only after I closed the trade.
+- [5] (ThetaGainers|gI5PaDCWJ-c) If you are new to Telegram and haven't joined yet, go to Telegram and search for 'Theta Gainers'.
+- [5] (unknown|7_dm5yh6RQ8) Then their premium started to decay.
+- [5] (unknown|7_dm5yh6RQ8) then there will be no volatility, so option premium will decay.
+- [5] (Quantsapp|KA3XTUpC8hQ) Also we are not facing a loss of an unlimited scenario wherein as we know put option the drawback was unlimited risk long call the drawback was the theta decay.
+- [5] (ThetaGainers|htMuQrT6z1g) This is clearly what I want to explain: when you give the market time and allow theta time to work, it will reward you in a better way.
+- [5] (Quantsapp|KA3XTUpC8hQ) So that is the reason you try to initiate a ratio when you expect the theta to decay very fast.
+- [5] (intradayartist|izqbPocgySo) So I am expecting here that even if the market becomes sideways at this level, I will still make money from the premium decay .
+- [5] (ThetaGainers|jFa1WZmgE4A) If you are only on a theta basis, then on the day the market doesn't feel like giving theta, no matter how well you play, you won't get anything that day.
+- [5] (wisetrader2020|4sLhVZIjrlA) Right, for those who don't know, I updated in my free Telegram group that one shouldn't worry about premium decay if the conviction is that a move should come before the Jackson Hole meeting.
+- [5] (ThetaGainers|MBwcFpVTgJg) It's very tough, okay so I did it this way made it a little different that we Stay tuned to the market and Delta Neutral means that we obviously What are we going to do if we eat theta?
+- [5] (wisetrader2020|oAU5kPM5UOI) So, on a day when volatility is low, premium will decay.
+- [5] (SEBIRegisteredNanditaRai|pqG4r-27Kd8) I am not waiting too long for APL Apollo because we won’t hold options for too long, as you know, option premium is all about intrinsic value and time value.
+- [5] (wisetrader2020|rWfUr8Aeuww) Most probably I'll have to do it after closing the live stream because to fight premium decay, I need to keep some writing positions open.
+- [5] (wisetrader2020|rWfUr8Aeuww) If it stays in a range like this, then some money will be made in writing, right, which will compensate for the premium decay.
+- [5] (Trader_camohit|rvEYsAJuAeo) If you want, you can also make money by selling options with time decay.
+- [5] (hiteshnanwanilive|PXRy9JWwXm0) If time decay ends, it's great.
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Then obviously low cost high high theta decay strategy and uh easy to learn easy adjustment.
+- [5] (TradingwithGroww|PhvkL2LR0Sg) See, on a normal days, even if an option seller is a little bit off of the timing and all, they don't get hit on that because of the premium decay factor.
+- [5] (TradingwithGroww|PhvkL2LR0Sg) Gamma can inflate the option prices massively in minutes, but if the move doesn't arrive quickly, I often tend to lose out on the time decay.
+- [5] (unknown|t4XffQa1jCE) Only then, you can say, there is no scope of premium decay.
+- [5] (TradingwithGroww|QdHr34Ko_4M) But, if the market stays in sideways, it neither moved up nor moved down, then in that case, you we are obviously going to lose money because of theta decay where the option decays slowly.
+- [5] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) I mean, the one I had you short, it has seen a very lovely decay.
+- [5] (TradingwithGroww|QdHr34Ko_4M) Now, if the market stays in sideways move, then in that case, what happens is your call option will tend to decay a lot faster because market is neither moving up nor moving down and your spiked call options premium will slowly tend to decay.
+- [5] (TradingwithGroww|QdHr34Ko_4M) Now, if the market tends to go down, you know, you make good returns because your call option will tend to decay much much higher.
+- [5] (abhayvarn|BdvzQGXC9ng) Well because when the moment comes from both the sides then your trading becomes tough and in this theta was also getting DK.
+- [5] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) Although number of likes increased is is just like the theta of this strategy very very minimal but again thanks thanks to all of you who took pains to uh do that right okay now after seeing the strategy lot of things are coming so I don't know Mr.
+- [5] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) In those cases, uh you can always always look for strategies which are high theta strategies.
+- [5] (SEBIRegisteredNanditaRai|w0r2RJULEmg) Like today, when the Bank Nifty premium decayed, but the spot didn't move, that is why I had you trail.
+- [5] (wisetrader2020|R8RYpRh_KCw) Sir, when can option decay happen?
+- [5] (ThetaGainers|3R270FzJJSI) I will sell the call put strike daily and Now I can earn money by using these theta gains.
+- [5] (POWEROFSTOCKSBySubasish|xrNm-kcez-c) Because if you do positional, then the profit will go because of time decay.
+- [5] (Quantsapp|RciuPRvhxI8) So if we initiate this type of strategy although the risk is limited but ultimately net net you see we are going to make a loss in this strategy all is that so because theta is going to keep on decaying and if the market doesn't move we are going to make a loss in this strategy.
+- [5] (ThetaGainers|3R270FzJJSI) I have shown you how, I showed you this was not a strategy First of all let me clear you up This Was Not a Strategy I Just Tell You Wanted to explain that if you Theta Gain If you want to do it then how should it be performed?
+- [5] (ThetaGainers|CsHhtVrsIkg) If you haven't followed Theta Gains yet , subscribe on YouTube and you can join us on Telegram if you aren't there, because I share daily live updates related to intraday ranges on Telegram, okay?
+- [5] (BeingTraderOfficial|D0UP3Hs4a4Y) delta neutral strategy | option selling strategies | theta long strategy | #optionstrategies | BeingTraderOfficial
+- [5] (abhayvarn|zHVyrlUdq9I) If it is clear then please like and share it and if you want us to make a more detailed video of Theta and also of Vega then do tell by commenting.
+- [5] (Quantsapp|Sebc3NMe3dQ) because ultimately, if the market on monday, lets say for an example is flat, I will get a theta decay for two days, so I played very smart in this case, I shot the put option now let's assume a situation.
+- [5] (BeingTraderOfficial|zs8pNAlx8PE) Yes, you can say that if you apply an iron counter and the market goes sideways all day, you'll see the theta benefit.
+- [5] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) That always always makes sense because uh there is one thing is a theta decay, there is something else also which again not possible to speak on this public platform.
+- [5] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) If you're into weekly trades, little bit of at the money, little bit of in the money is okay because even then uh the decay is very very fast.
+- [5] (SEBIRegisteredNanditaRai|5cdrZXY7Ojs) Because if you hold options, you will see somewhere that the overall theta is also quite elevated.
+- [5] (SEBIRegisteredNanditaRai|5cdrZXY7Ojs) Because if the market stays range-bound on any day, the premiums will decay.
+- [5] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) So, if the VIX has gone up, uh, so the the relative decay which we which we would have otherwise got into any call positions would not be there.
+- [5] (learntradingwithkb|ULE9UGk-ntE) Who is our friend in Theta Time Value and Option Buy?
+- [5] (learntradingwithkb|ULE9UGk-ntE) If Delta is higher, Theta means the time value is higher.
+- [5] (BeingTraderOfficial|UPSwKFUE2vI) We will watch in the middle, let the market go down a bit; if it goes down, we will get a good benefit, and we'll get the decay too, so it's a plus on both sides, everything is in our favor, so no tension.
+- [5] (SEBIRegisteredNanditaRai|EpieN3MtfPs) I mean, if we look at Bank Nifty, we have also received a premium decay.
+- [5] (hiteshnanwanilive|F7mOJv6e048) If the market doesn't fall, the Put will face time decay.
+- [5] (ThetaGainers|Vq-zpuRUJXY) How has he performed in this and now time if you want to use thetawise Or you want to earn only from Theta Yes or you want to earn directionally Stadel's performance so far How and what result will you get, ok?
+- [5] (ThetaGainers|Vq-zpuRUJXY) Theta gain profit end becomes second Directional profit means if I feel like this It seems that after making this the market is here going upwards from then this call The cell is there, I cut it and I just put it.
+- [5] (ThetaGainers|Vq-zpuRUJXY) want and in which we play directionally If we want to do this then first we see this Theta gain wali mein theta gain mein simply I look, I don't want to keep anything.
+- [5] (ThetaGainers|Vq-zpuRUJXY) Gaya Stedal When do you run for theta gain yes when You just need it without any rules and regulations Just run theta and run a sorry steady Do you just want to give me an ass nothing?
+- [5] (ThetaGainers|Vq-zpuRUJXY) Else and done that theta gain is done if you You tweak it and add an asl to it.
+- [5] (iofshindi|FRyN8g8hfKA) So whenever we buy its futures, here our biggest advantage will be that we will not have to pay the money of theta.
+- [5] (learntradingwithkb|FZd0qmkc4Y0) If we look at Thursdays , the theta is higher in many prices.
+- [5] (ThetaGainers|3quB7CyTaq8) I am going to be in this market these days In Range Trader Options Strategy Trading through what they decide let's sell the top call and the bottom call Sold the put and the market remained in the middle of it So we will make profit but how to make profit Will Theta earn by strangulating the premium?
+- [5] (wisetrader2020|G54G0c0qwGY) The risk is that if the swing doesn't happen, the premium decays.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, you book your profits or even if you're not booked the profits, market makes a move, there is a reduction in the profit and you're getting out of that because there is a decay because the movement happens in the later half of the month.
+- [5] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) Right now, in the beginning of the month, if I roll over to November, it will be really really a very uh low decay low theta kind of a roll over.
+- [5] (Trader_camohit|2DfQc1WYuL4) If you were a buyer, yes, I admit your options would have decayed a little here.
+- [5] (intradayartist|Zr3d0V7KLQE) Now I'll wait for the full premium decay, and for now friends, I'm going to get some sleep and will see you directly after closing the trade.
+- [5] (BeingTraderOfficial|6fsECQkWV0Q) See, we should only engage in option selling when we get a significant theta benefit.
+- [5] (unknown|HEKs61EK-5Y) before in the time value lecture, but
+- [5] (BeingTraderOfficial|6fsECQkWV0Q) Because if we don't get the benefit of theta, why would we do option selling?
+- [5] (ThetaGainers|0TjVcPno8rg) I am doing so that we can give a little more detail As many of you as possible can go to If you have read the remaining three chapters so far If you haven't seen them then you can go straight here Look at Theta Gunners channel.
+- [5] (ThetaGainers|Hb59474DxE4) There is no direct trade because the market I'm buying too much, it's clear I told it very clearly and If it also happens in live market then you will know I already see theta in the live market.
+- [5] (ThetaGainers|a_B3sTTzK08) So, for those who are new to YouTube, please subscribe to Theta Gainers if you like my content.
+- [5] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) So yes, we have seen, you know, decay in Jio Finance, okay, as well as in Hindalco, but wait until closing, I will update you, okay?
+- [5] (ThetaGainers|a_B3sTTzK08) Theta's rate, the theta's deque, which would have been the deque of theta before, what would have been that theta's deque now?
+- [5] (ThetaGainers|a_B3sTTzK08) Wednesday or Tuesday night when the overnight theta decay is very high and their premiums will fall drastically.
+- [5] (ThetaGainers|a_B3sTTzK08) If the IVs are increasing, is theta increasing?
+- [5] (ThetaGainers|a_B3sTTzK08) And those who haven't yet subscribed to Theta Greaters, you can do so if you like the content.
+- [5] (ThetaGainers|2MYDhkl3EEM) If we gained, it means theta couldn't do its job.
+- [5] (wisetrader2020|711gkQyvxWI) Now, compared to that, futures are better when the range breaks; there’s no premium decay issue, and it trends in one direction for two-three days.
+- [5] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) Now you have distributed that risk to two positions and when you have distributed that risk to two positions obviously both the positions will help you in case there is a decay the decay will be much faster instead of keeping the trade till end you can get out of the trade in next few days if markets if markets are not moving in one direction that is part one.
+- [5] (ThetaGainers|4QFQ3PnohEg) Going away and he's still out of the money If so then obviously it will become zero and our Time value will lose simple ok so we Are we still able to find a center here?
+- [5] (intradayartist|76z6hVthNAc) Now after a little while, look friends, I've got a very good premium decay.
+- [5] (SEBIRegisteredNanditaRai|dExQj5W1v28) So, maybe if the market sentiments remain positive, we might see decay on Monday.
+- [5] (wisetrader2020|InyUgqdsWLU) The risk is that if the swing doesn't come, then the premium decays.
+- [5] (ThetaGainers|4QFQ3PnohEg) No, if there is no time value then this The value is the original value as much as The market will react as much as the market moves.
+- [5] (ThetaGainers|2PCXlKwzNms) Now look, if you check Theta Gainers, if you haven't joined the Telegram channel and are watching for the first time, then if you join the Theta Gainers channel, basically what will happen?
+- [5] (THEOPTIONSCHOOLofficial|fhAIoyXVwcc) So, when this kind of a situation happens, it's not a normal theta game which most option sellers try to play.
+- [5] (unknown|7_dm5yh6RQ8) Suppose if there is a call and the market is falling, it will also decay.
+- [5] (wisetrader2020|gKx5K69a2o0) Futures gave a profit, it did its job; the premium would decay in the long run .
+- [5] (unknown|7_dm5yh6RQ8) If there is no volatility in the market, then their premium will decay.
+- [5] (abhayvarn|0oIjwKSRLhI) Okay, what do we do in a gives and option seller, we receive the premium, okay, you get it, so when you get some money here already, then your risk here becomes limited, okay and The risk is reduced because you move with the water, move with the market and what is Theta, what does Theta do with you, Theta DK, if there is no movement in the market, then it gives you direct benefit.
+- [5] (ThetaGainers|gul2YVQ_Dvs) If you are new, you can subscribe to Theta Gain.
+- [5] (wisetrader2020|gyTvUM7W5Rk) Right, if it goes sideways, both sides will decay very fast.
+- [5] (ThetaGainers|hDtgQKLUD1Q) How/When To Go For Full Time Trading | Theta Gainers | ThetaGainers
+- [5] (Quantsapp|KA3XTUpC8hQ) Now we can go ahead and get rid of the theta decay factor in long calls as well.
+- [5] (Quantsapp|KA3XTUpC8hQ) So basically when we know that theta is going to decay very fast we try to go ahead and initiate this strategy because we have sold two legs out here.
+- [5] (THEOPTIONSCHOOLofficial|hzP2t4RzYhY) So, how to use this strategy and all of us who are uh most of the time option sellers, we are always looking for uh theta decay.
+- [5] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) In this case, if you think you will get a big profit, you may be getting nice options, but in the end, the premium will decay rapidly.
+- [5] (wisetrader2020|iPodUJAgxMM) And the net short will give some premium decay.
+- [5] (ThetaGainers|jFa1WZmgE4A) So, whenever you are trading, if you consider both delta and theta in your trading, you can progress quite quickly .
+- [5] (ThetaGainers|jFa1WZmgE4A) Then after this, theta will show its magic.
+- [5] (ThetaGainers|jFa1WZmgE4A) After these two areas, if you want to win in both delta and theta, then stay a bit closer, show some courage, and trade accordingly.
+- [5] (ThetaGainers|L5CFrgSK8wY) Start You have to subscribe Telegram join Delta Delta neutral place call and put impression you have monthly Delta neutral video I button you have to Then intraday Delta neutral only sideways trading sideways trading non-directional non-directional We are mostly going to earn by theta.
+- [5] (ThetaGainers|jn-yDYSHzWY) You can share and if you don't follow Theta Gunners Yet On
+- [5] (ThetaGainers|LBSyM7DwzIg) If you go to the Marketplace, you will see it listed as Multicoin Renko Theta Gainers.
+- [5] (wisetrader2020|-IyG_oo_mdE) With futures, even if it rises slowly, there is no time decay issue.
+- [5] (THEOPTIONSCHOOLofficial|kSwI66xxKH8) As the blue line keeps on improving, it is always good for the trader cuz you will be getting a good decay with blue line.
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) So, it is it is basically a method to buy some time from the market and get some extra decay from the put side.
+- [5] (ThetaGainers|kdGIe6J194A) So watch until the end, and those who are new can subscribe to Theta Gainers on YouTube.
+- [5] (ThetaGainers|kdGIe6J194A) So, if anyone wants to practice or watch this same thing live, you can follow Theta Gainers on Telegram.
+- [5] (ThetaGainers|kdGIe6J194A) And if you liked the video, you can subscribe to Theta Gainers on YouTube.
+- [5] (wisetrader2020|4sLhVZIjrlA) Plus, if the put also decays from there, the loss is reduced to a great extent.
+- [5] (THEOPTIONSCHOOLofficial|l96HlRmWORQ) If you want to understand more about delta, theta, vega, you can see our silver membership videos in which we have explained this concept very clearly.
+- [5] (learntradingwithkb|m0xvEXoSyKQ) If the time value of our option decreases, then how much will the price of our option fall?
+- [5] (learntradingwithkb|m0xvEXoSyKQ) If the market wallet IV India increases so much, then how much will the price of our option increase or if our time value decreases, then what will be the effect on the price of our option, all these things help us in understanding .
+- [5] (learntradingwithkb|m0xvEXoSyKQ) Such a miracle does not happen every time, so out of money option is your time because in out of money option, the delta value is nothing, it is very minor because the delta value is not ours because Premium is our out of money, it contains all the time value if the market takes time to hit your target.
+- [5] (SEBIRegisteredNanditaRai|8w4TfCimxAE) You can keep it if you want, but decay will hit, so we will add it again tomorrow.
+- [5] (ThetaGainers|MBwcFpVTgJg) We just want theta If I get more then I will favor bigger premium.
+- [5] (BeingTraderOfficial|nWPrKyZub1w) Many people say that if you do option selling, you earn from decay.
+- [5] (BeingTraderOfficial|nWPrKyZub1w) If the market becomes sideways here, I will earn from the sideways decay too.
+- [5] (TRADINGCAFEINDIA|nz4FYlHbCXk) Again, if you think that both the side have started showing you a premium decay, it was an easy day for the sellers.
+- [5] (learnwithmishan|NOQBHk1HSGQ) But if you look at the price, the market has already decayed to the level where I entered.
+- [5] (wisetrader2020|oAU5kPM5UOI) Then there will be days like this too, as ChatGPT is saying, there will be days when premiums decay, but if you catch three back-to-back wins.
+- [5] (ThetaGainers|9IodHBgG8Z8) And for those who are watching this video for the first time or if this is your first Theta Gainers video, then you can subscribe to Theta Gainers on YouTube.
+- [5] (SEBIRegisteredNanditaRai|ob5hrP7GXHE) I mean, if we look at Bank Nifty, we have also seen premium decay.
+- [5] (Quantsapp|4wH7f-tV8yU) Theta is nothing but how much your option is going to decay if you hold that option for one more day.
+- [5] (THEOPTIONSCHOOLofficial|114i6f2BtBM) Now if I see today and and today is uh uh immaterial as far as swing is concerned, but today definitely makes a uh uh is a good day because there is a decent amount of decay in the position.
+- [5] (SEBIRegisteredNanditaRai|pqG4r-27Kd8) So, I am talking about both positions; I am telling you too that I see some decay in Havells premiums, so it is better to book profits at whatever the premium is when the spot moves to our zones.
+- [5] (hiteshnanwanilive|pqWMwrVZEXE) Wait now, I will tell you if anything happens; right now, the time for premium decay is almost over.
+- [5] (hiteshnanwanilive|pqWMwrVZEXE) There's a reason not to buy expensive, you'll just get stuck in time decay.
+- [5] (hiteshnanwanilive|pqWMwrVZEXE) Until a proper retracement comes, it will keep trapping you and keeping you stuck in decay.
+- [5] (Quantsapp|4wH7f-tV8yU) So now the question is when does theta decay happen?
+- [5] (Quantsapp|4wH7f-tV8yU) Theta decay will keep on happening even when the market is closed.
+- [5] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) Right, if we go in-the-money or at-the-money and the market turns sideways, we see a huge decay.
+- [5] (SEBIRegisteredNanditaRai|qwO4B6pTaK0) If such a reversal comes, you will get good decay, and if the market stays in a range, you will still get decay.
+- [5] (SEBIRegisteredNanditaRai|rWbLQlYz4cw) And after that, it just decayed.
+- [5] (wisetrader2020|rWfUr8Aeuww) Only then will premium decay be managed.
+- [5] (Quantsapp|4wH7f-tV8yU) Theta is nothing but how much our option is going to get decayed if you hold it for one more day.
+- [5] (THEOPTIONSCHOOLofficial|-0I1aQkRz_w) In this case if we see net theta is positive which means with time we will be accumulating decay and accumulating profits.
+- [5] (wisetrader2020|OmXS4xvcscE) So, the question is: >> There's no guarantee, brother, if the move doesn't come, there will be some premium decay.
+- [5] (SEBIRegisteredNanditaRai|OxDxQEYh-hM) You can keep it if you want, but decay will set in, so we can add it back tomorrow.
+- [5] (THEOPTIONSCHOOLofficial|rb9_Ff2xWz8) When you are buyer, you don't want time decay.
+- [5] (BeingTraderOfficial|rieGKXObXaI) So, if the market stayed sideways, we would have profited from theta, but the market made a move.
+- [5] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So if you want to add some quick decay in your portfolio, this is the strategy, right?
+- [5] (wisetrader2020|t7HG4SdM0Fo) Right sir, if a CE pair is bought and there's no move, what percentage of decay should I wait for?
+- [5] (wisetrader2020|AnUZSV4gyzA) So it's good if the premium decays and decays more.
+- [5] (ThetaGainers|tIbfEf3soUI) If yes then please like and subscribe the video do and if you now Till Theta Gunners Do it and share it with your friends too Can and if you're not on Some views if you want daily live updates On intraday basis you [music] [Appreciation] [music] m
+- [5] (TradingwithGroww|BF4eh0_Xy3E) Uh the important thing is because this I applied on the instrument, uh but then if they get into options selling, they'll also get an advantage of uh time decay, which I did not factor here, but then that is an additional advantage they're able to get.
+- [5] (Trader_camohit|Q2TqMvyL4-E) Although there might have been some price decay in options, if you trade in cash, you would have seen a profit here as well.
+- [5] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) So most of the option selling strategies uh expect the market to be range bound so that whatever you have sold there will be a decay in the premium and ultimately you buy it cheaper and uh higher uh sold at higher price, purchased at lower price means you're booking a profit.
+- [5] (THEOPTIONSCHOOLofficial|QN4dC1a11LM) So, VIX stabilizing is a is a good sign and in case from next few trading sessions, VIX remains within its limits, then you see most of the positions even if market is not going here and there, most of the option premiums will decay pretty fast.
+- [5] (TradingwithGroww|td3srID3mRE) So that takes care of your theta DK the extra premium that you pay in long naked calls that doesn't happen in synthetic futures.
+- [5] (TradingwithGroww|BRzUwtmWS4w) Options Theta Decay: What You Need To Know Before BUYING OPTIONS | Options Trading | TradingwithGroww
+- [5] (Quantsapp|3Eb8I1c6dX0) We see that the probability of option writing is the highest, so obviously, if you go into option writing, there are better chances of generating passive income because theta decay works there all the time.
+- [5] (TradingwithGroww|QdHr34Ko_4M) If the market goes down, which is as per your bearish view of the market the view is right and if the market goes down, your call option will tend to decay.
+- [5] (TradingwithGroww|QdHr34Ko_4M) Now, if the market neither moving up nor moving down, then in that case what happens is your call option will still decay because of the time decay process where because neither moving up in your direction or going down, so obviously the overall premium will decay.
+- [5] (ThetaGainers|uGoNkUWrPZ8) Theta fast version mein jab do din bad चालू ho jaye na fast version mein girna, to uska humein profit bahut jaldi se ho sake.
+- [5] (intradayartist|ua5hPjFCXHg) But I felt sad when I saw that after kicking me out, the market stayed completely sideways, and due to good decay in premiums, my target was also hit.
+- [5] (ThetaGainers|QgGXXRbiEm4) Only Short Crypto Futures Strategy | Make Highest Gains | Theta Gainers | ThetaGainers
+- [5] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) If we also notice that since strategy is dependent on uh theta decay there is no risk on the downside or there is row no risk in the sideways markets also only risk is in the upside.
+- [5] (ThetaGainers|v_qLalOIJaA) awakened okay so if those who theta Gus's [music] [Appreciation] [music]
+- [5] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) If market starts moving down, the decay in the current month call will be much better than the second month call.
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) The main thing is theta decay which is our best friend because the short-term options will lose value much faster than the long-term options.
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So short-term options will melt very fast compared to the long-term options where the amount of theta will be much much lesser.
+- [5] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So when VIX is rock bottom, we should trade strategies which are positive because from rock bottom super and whenever it will go up this trade will give you more profit additional profit than your theta decay.
+- [5] (THEOPTIONSCHOOLofficial|wdSydD8R170) The trade is safe for movement of the market up to certain extent and then the decay is playing in our favor.
+- [5] (wisetrader2020|R8RYpRh_KCw) So I think, The move that comes after the result, suppose it goes up, then put options will crash, meaning they will decay instantly, right?
+- [5] (THEOPTIONSCHOOLofficial|x87TkGjAgTo) Then I learned like you know Theta loss kya That you know, yes.
+- [5] (ThetaGainers|3R270FzJJSI) Profit has been given and a lot There are no major draw downs So its meaning is only that if you Give the strategy a chance to roam, now see If you don't give it a chance in Theta Gain So the market will not give you profit.
+- [5] (POWEROFSTOCKSBySubasish|xrNm-kcez-c) If time decay works against you, then it is difficult to earn money.
+- [5] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) Okay ma'am, stock option selling decay is not working after.
+- [5] (wisetrader2020|CU0eWQ8QbHA) If it stays here, then if there is any decay in this, right?
+- [5] (TradingwithGroww|ybRdZNf7zHE) We can take a short Vega bias indicating that >> we want to earn the theta from shorting these options.
+- [5] (TradingwithGroww|ybRdZNf7zHE) Then again a higher uh theta value for the closing session.
+- [5] (ThetaGainers|RmZlmcGIwxk) Because theta has declined, capturing the movement is a very skilled job, and if you do that, you rarely make profits.
+- [5] (TradingwithGroww|Rzae3gyhpwc) Sometimes they I don't know, they think I'm going to sell these options because options decay.
+- [5] (wisetrader2020|CU0eWQ8QbHA) So everyone has their own trading style , but when you put big money at risk, the most important thing is time and secondly, managing premium decay.
+- [5] (TradingwithGroww|Rzae3gyhpwc) Things if nothing goes wrong, you'll probably go to collect theta on those.
+- [5] (wisetrader2020|CpCrZQNQQwU) Meaning, if a big move is coming, there is no tension about premium decay and all that.
+- [5] (wisetrader2020|CpCrZQNQQwU) I want the order at this price, you put that price in, and if gold moves accordingly, the in-the-money options premium calculation—if you know about fair value and time value, intrinsic value—if the option is at intrinsic value, right, and the index is moving in your direction, then the positions get executed.
+- [5] (Quantsapp|SDk738Ft6Xs) So if we hold this particular option for a lot of time, for a lot of days, ultimately it won't even pay us off because already theta decay might hurt us.
+- [5] (Quantsapp|SDk738Ft6Xs) Now the only thing is, although the theta decay is going to benefit us as we have sold something at a higher price each and every day as and when the theta decays, we are going to make a profit out of this that is for sure.
+- [5] (ThetaGainers|CsHhtVrsIkg) If you are brand new and watching these videos for the first time, you can follow Theta Gainers on Telegram.
+- [5] (SEBIRegisteredNanditaRai|zBh8bQlJmIM) If such a reversal comes, you will get a good decay, and even if the market stays in range, you will get decay.
+- [5] (abhayvarn|zHVyrlUdq9I) The most famous one is Theta, second one is what you want to know then Delta and third one is what you want to know then third one is Vega, okay these are the three we need to know, by the way there are two more, one is yours, Rho and one.
+- [5] (Quantsapp|SDk738Ft6Xs) We tried to do ratio when we are expecting the theta to decay very fast and the last one was as.
+- [5] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) Especially because if the market is not moving at all, you are getting a good amount of premium decaying from almost all the options, at least in the combination.
+- [5] (Quantsapp|Sebc3NMe3dQ) I don't buy an option, that time value loss will continue, so what I do is is the put option here, fifteen thousand seven hundred, whose price is hundred and six rupees, so I play it smart this put option I can short the option naked one hundred six rupees, which is its premium right now.
+- [5] (wisetrader2020|DH4EbTYd1So) The advantage is that if it starts moving sideways, there is no issue of time decay.
+- [5] (Quantsapp|zoLAarcrjow) Are you an option trader&nbsp;&nbsp; and do you want to learn to handle Theta in a&nbsp; systematic way then this video is for you.
+- [5] (wisetrader2020|DH4EbTYd1So) Or futures, if you want to ride futures positionally, there's no worry about premium decay.
+- [4] (ThetaGainers|5bxa3XRNl8k) Day 22 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (hiteshnanwanilive|GoQ7aF9I6Jg) How much time value is there in a call at 84,100?
+- [4] (ShankysTrading|HJmp70lfDAw) So now there's a little bit of you know like fluctuation can happen on the call side and yeah with this 349 are able to watch on the top enjoyers are able to missing I think already 50 I don't have any clarity on side maybe it will decay and fluctuation.
+- [4] (Quantsapp|KA3XTUpC8hQ) And the other thing is the sold leg this sold leg which is of 16,000 call constantly it will also keep decaying right.
+- [4] (ThetaGainers|pb3-PevEHH8) My Intraday Trading Strategy For 12th Apr 2023 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|O_gLMPUsaLE) Beginners guide to option selling 2021  | Topics covered | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|t46j0eStUHk) 2 Best Trades for Next Week || Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|uWA4YuTwSBE) 😱 | Full Market Breakdown 2026 | Theta Gainers | ThetaGainers
+- [4] (TradingwithGroww|ybRdZNf7zHE) So we have seen a lot of theta decay from let's say 2 p.m.
+- [4] (ThetaGainers|z86lm5M3Et4) Day 15 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|3bYoXrZn-PY) 38 लाख का Loss… इसलिए अब Naked Selling नहीं करता | Theta Gainers #tradingloss  #optiontrading | ThetaGainers
+- [4] (ThetaGainers|3fzZ_bo29EI) ALGO Trading Day 2 | Trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|T3sliCiAbCM) January First Positional Trade | 2% gain | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Dd57qEXHZFo) Special Announcement at 200k Subscribers | Theta Gainers | ThetaGainers
+- [4] (unknown|T__n_OANVMc) Time value of options | Options Trading EP 7
+- [4] (ThetaGainers|E2DeuDmoUNc) Day 19 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Ebhsuoly7eE) ALGO Trading Day 8 | PNL | Trading | Theta Gainers | ThetaGainers
+- [4] (unknown|5duf8z1o3NQ) value, 12 rupees is the time value.
+- [4] (ThetaGainers|1UHjm_xMxuY) Toughest Months PNL | APR - MAY 2022 | Theta Gainers | ThetaGainers
+- [4] (SEBIRegisteredNanditaRai|-WPNkQe7xAQ) In writing, we got decay, hardly 10 points of decay , I believe, 10 points.
+- [4] (ThetaGainers|3ojN8tI0JSk) ALGO Trading Day 1 | Trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Vq-zpuRUJXY) The way you let this 700 melt, let it melt meaning this theta decays throughout the day How much money does Dicke make?
+- [4] (SEBIRegisteredNanditaRai|0Gg2p60QREo) So, there hasn't been much decay in the premium because I had asked you to add at 24175 to 180 zone, and it's at 165, so it hasn't dropped much.
+- [4] (ThetaGainers|Xm8382a6UDI) Day 7 | 60 Day trading challenge | Intraday trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|XvruwVo9lE4) Day 6 | 60 Day trading challenge | Intraday trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|6Ecx5GpvvWI) Intraday & Positional Trade Review | Nifty BankNifty Analysis | Theta Gainers | 08 November 2021 | ThetaGainers
+- [4] (ThetaGainers|YIc8bO8Q06Q) December 3rd Week Running Trades With Adjustments | Day 2 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Yl1L5bRpM7I) IronFly Adjustment 3 | August Month | Theta Gainers | ThetaGainers
+- [4] (unknown|6FWS70FLqs0) 1300 rupees a day to time decay.
+- [4] (ThetaGainers|ZJH4dLbtllg) Banknifty Weekly Analysis | Sep 3rd Week 2023 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|ZMin5iCaxmQ) 60 Days Trading Challenge | Day 5 | Free Cryptomaty Algos |@cryptomatyofficial | Theta Gainers
+- [4] (ThetaGainers|ZbmT-azfwxg) 1Cr August Monthly Trade | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|ZkSHMniltv4) 0DTE Options Selling on Crypto पूरी Strategy + Live Proof | Theta Gainers | ThetaGainers
+- [4] (hiteshnanwanilive|GoQ7aF9I6Jg) I've asked you many times, how much time value is there in a put at 84,400?
+- [4] (hiteshnanwanilive|GoQ7aF9I6Jg) 84,400 is trading at ₹ 199, so the put has a time value of ₹ 60.
+- [4] (intradayartist|Zr3d0V7KLQE) But see, due to premium decay, I only have a loss of 800 rupees in this trade so far.
+- [4] (intradayartist|Zr3d0V7KLQE) The market has been completely sideways for 4 hours, and just look at the magic of premium decay.
+- [4] (ThetaGainers|_PrMKcE__Ks) Day 18 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (POWEROFSTOCKSBySubasish|_nbw3emXIhE) And more than 25 to 30% premium has been decayed
+- [4] (ThetaGainers|a0aWFTDpJGI) Banknifty Plan For Monday | 1st April  2024 | Theta Gainers | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|a6D2kGAIxkM) 2 Lac to 1cr Crypto Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Hb59474DxE4) A Smooth Monday | 5-Mar |Theta Gainers | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|aWD-ZX8fOBU) Intraday Trading Plan For tomorrow | 9th May 2022 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|IKAQgMX95uQ) Trading Plan For Wednesday | 1st June 2022 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|ILJ1YgNKeN4) Intraday Trading Plan For today | 11th May 2022 | Theta Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|cVPWgYMsd2I) And we had a positive theta of 269 working for us every day.
+- [4] (ThetaGainers|cpGQRKPOnXo) Nifty Option Buying Strategy  | 70% Win Ratio | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|IbKj5EwZoM0) DAY 47 | Hard Day To Trade Loss 37900 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|2PCXlKwzNms) सिर्फ 2 Steps में जाने INTRADAY का TREND 💸📈| Intraday Trading Strategy | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|JdzM0a1k8u4) Day 31 | 60 Day Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|fwCfq3vcU-Y) | Reality Of New Indian Gaming Bill 2025 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|7YBing8C3dY) Algo Update Day 4,5 & 6 | Theta Gainers #thetagainers #intradayoptionselling  #niftytrading | ThetaGainers
+- [4] (ThetaGainers|gS6ikQoa5nY) Day 44 | 60 Day Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|gjIgz73jWEU) Nifty Bank Nifty Analysis and Plan For Next Week | Monthly to15 Min TF Analysis | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|hCssPlXvdmQ) NIFTY Weekly Trading | Last 3 Trades Performance | Theta Gainers
+- [4] (ThetaGainers|i-u5zHOpfIQ) My Intraday Trading Strategy For 27th Dec 2022 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|4gxJfEprl_o) Best Bitcoin Options Strategy 0 DTE | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|jP4RGvxviN4) Worst Month For NIFTY | 10% Down In A Month  | Theta Gainers
+- [4] (ThetaGainers|jcqbSaYZgVQ) Day 21 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|kOLzGqusySw) Sharp Recovery In Banknifty | 22-dec | Theta Gainers  | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|LSsL9WLUkHw) Nifty Analysis For 9th Dec 2021 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|km5E6q5X_Cw) Theta Gainers LIVE | BTC, Gold, and Nifty50 | 22nd August 2026 | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|l96HlRmWORQ) Now definitely, this doesn't become a theta trade at 9.4 VIX.
+- [4] (traddervvipul|Llysak_bKPg) 80%of the option premium is made up of time value and intrinsic value.
+- [4] (ThetaGainers|lkDr9WIqANw) Day 29 | 60 Day Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Lq3KHVml3Ac) Nifty Next Week Range with Data Analysis | 12th November | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|-JTuA6xELiU) Best Strategy For December 2024🔥😲 | Make Profit 💰 | Theta Gainers | Option Selling | ThetaGainers
+- [4] (ThetaGainers|8eFalzktaWw) Trading Banknifty options with 10cr | Profit 8 lacs | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|4tTxqXPW_nY) Intraday Trading | Highest Profit Day | Day 45 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|n4a0dkXJ0gc) Make Or Break Level Of Banknifty | 27-FEB |Theta Gainers | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|n-bGHjctsQU) Day 33 | 60 Day Intraday #Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|96xs-n1Brgk) Banknifty Tuesday Trading Levels  | 26th March 2024 | Theta Gainers | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|nO5ykwkMsO8) 60 Days Trading Challenge | Day 3 | Free Cryptomaty Algos |@cryptomatyofficial | Theta Gainers
+- [4] (ThetaGainers|MrTAB8C1nOU) W Pattern In Banknifty | 19-feb | Theta Gainers  | English Subtitle | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) So, hardly any decay 5-6 rupees and even for this one it started at 443 and it has gone to 423.
+- [4] (ThetaGainers|N-JCo3PzAxw) 60 Days Trading Challenge | Day 28 | Free Cryptomaty Algos |@Cryptomaty | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|oQUM1Fbxa3U) Safest Weekly Strategy | 8th July | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Nv8ICPPgFDY) 60 Days Trading Challenge | Day 2 | Free Cryptomaty Algos |@Cryptomaty | Theta Gainers | ThetaGainers
+- [4] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) Suppose there's a flat opening in the morning, there is also decay, Theta decay of 20 points, this premium will open at ₹ 12, right ?
+- [4] (hiteshnanwanilive|pqWMwrVZEXE) And it has a time value of about 26 or 12 rupees.
+- [4] (ThetaGainers|qdxmpwLYq0g) Basically, it consumes theta decay and has a profit of only around 1 lakh, while the other one has over 2 lakhs.
+- [4] (THEOPTIONSCHOOLofficial|114i6f2BtBM) Decent amount of decay has happened in 10,700 put also.
+- [4] (SEBIRegisteredNanditaRai|rWbLQlYz4cw) The stock is still at 1800 today, but the premium decayed there.
+- [4] (Quantsapp|PJw7mnXEupc) Theta Chapter 3 Module 6 | Quantsapp
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) [music] And as far as theta is concerned, we are getting around 156 rupees per day as a >> [music] >> decay.
+- [4] (ThetaGainers|rpJHNgmo5FE) Day 17 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|ru0rp6u8EAo) 2 Best Trades for Next Week || Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|suoK3bfcSSw) 60 Days Trading Challenge | Day 1 | Free Cryptomaty Algos |@Cryptomaty | Theta Gainers | ThetaGainers
+- [4] (hiteshnanwanilive|tYSfSe6e0Lg) And it is trading at 120 rupees, so there is a time value of 30 rupees in the in-the-money call.
+- [4] (hiteshnanwanilive|tYSfSe6e0Lg) And there's a time value of 30 points in the call.
+- [4] (ThetaGainers|Q56v0OE8sx4) 5 Mistakes & Learnings From My Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|BLXefbNYSPk) Batman Strategy on Bitcoin Options: Huge Range With Just $100 Margin (Hindi) | Theta Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|QD9cbqiVMV4) 17,200 has decayed by you can say 99 rupees and 17,300 has decayed by almost 89 rupees.
+- [4] (ShankysTrading|u_vKY3DF68I) you can go for multiple entries monday what happens one side will go badly decayed finish another will come to 150 hershey knows 150 may be bought is sold at 200.
+- [4] (ThetaGainers|ui1ybkggecg) Day 35 | 60 Day Intraday #Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|ukEbvFx4aNA) Banknifty Levels For Tomorrow| 27-FEB |Theta Gainers | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|Qi9pJNUFWGk) OPTION TRADING BASICS | CHAPTER 2 | THETA GAINERS | ThetaGainers
+- [4] (Quantsapp|vW5TPZ-550A) 5 Hacks To Handle Theta (Hindi) #thetatrading | Quantsapp
+- [4] (ThetaGainers|Qy1I8N2eKes) Nifty In NR7 Range | Theta Gainers  | English Subtitle | ThetaGainers
+- [4] (Pratyay_028|QzkNOvHJ93I) Premium decay market #shorts | Pratyay_028
+- [4] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) My theta is 378 whereas in the previous slide my theta is 33 rupees 10%.
+- [4] (ThetaGainers|wQKI-DFjOk4) Day 24 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|wdSydD8R170) Yes, till yesterday it was giving me 76 rupees theta, now the theta has become 126 rupees, which is which is not bad and market is moving towards this peak.
+- [4] (ThetaGainers|wicu9LtutB4) February Month Positional Option Strategy | 8% target | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|woVqoTZz9GE) Market Analysis For Tomorrow| #nifty and #banknifty  | 14th June 2022 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|5UxZBYHz0CQ) $15,000 LOSS in 30 Days 😳… What We Fixed Next | Optimized Algo | Theta Gainers
+- [4] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) But the stock has consolidated so much within two points, from 257 to 255, that we have seen premium decay.
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) 100 is the intrinsic value and 40 is the time value.
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) The difference between these two 50 + 50 + 60 time values.
+- [4] (ThetaGainers|1E8DXFcPSdo) Breakdown In Banknifty | 21-dec | Theta Gainers  | English Subtitle | ThetaGainers
+- [4] (TradingwithGroww|ybRdZNf7zHE) 1 second time value is the same today, tomorrow, whenever.
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) Every single time right for 7550 all out of the money options have only time value.
+- [4] (Quantsapp|SDk738Ft6Xs) Wherein each and every passing day the Rs79.6 is going to get decayed due to the time value of money due to the theta decay.
+- [4] (BeingTraderOfficial|yszQBz459jI) option theta explained | time value in option  | | option greeks part - 2 | BeingTraderOfficial
+- [4] (wisetrader2020|CuZrd9Fuw_Y) That means there's roughly a 15 point extra time value premium in this.
+- [4] (Quantsapp|SDk738Ft6Xs) Now let's say at the same level, 15,850 around somewhere that we are making a profit of 675 rupees because we have received two days of theta premium over here.
+- [4] (abhayvarn|zHVyrlUdq9I) Need 10 all components, how much is there in it, whose 10 components is it, is it of theta and is it of employed wallet?
+- [4] (abhayvarn|zHVyrlUdq9I) Here we had given a target of 75, so we call it Theta.
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) No profit, no loss because 70 rupees came but the time value is zero.
+- [4] (Quantsapp|zoLAarcrjow) 5 Theta Option Trading  Hacks - Theta Options Strategies #optiontradingstrategies | Quantsapp
+- [4] (intradayartist|Sm0rMXTdGGQ) So, I am closing this trade with full premium decay at a profit of ₹ 16,200.
+- [4] (ThetaGainers|DdrCuKAZ7Yk) Day 14 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|Dj1T9dzHVHc) So we are not finding any decay, but important things to note that okay, this is only 40 rupees, this is only 30 rupees.
+- [4] (ThetaGainers|EV7_ZxBkBmI) DAY 50 | How To Shift Trades From Non-Directional To Directional Trades  | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|UPzAQz5oA_A) So, this means you've recovered ₹ 4,000, and theta has already fallen.
+- [4] (unknown|5duf8z1o3NQ) Infosys option had a time value of 12
+- [4] (ThetaGainers|VElgBhIY8y4) Best Strategy For October 2024🔥😲 | Make Profit 💰 | Theta Gainers | Option Selling | ThetaGainers
+- [4] (unknown|5duf8z1o3NQ) is 20 rupees, and time value is 11.
+- [4] (NiftyLivewithVivek|VoFm7zXpDas) And look at the time decay, it's not much, just 10 points.
+- [4] (NiftyLivewithVivek|VoFm7zXpDas) Previously, it was 10 points, so now theta decay will be zero.
+- [4] (unknown|5duf8z1o3NQ) 900, 40 rupees, and uh time value is 4
+- [4] (NiftyLivewithVivek|VoFm7zXpDas) In that time, the Theta point, which was around ₹ 10, has already melted.
+- [4] (unknown|5duf8z1o3NQ) strikes, the time value of 860 put is 10
+- [4] (ThetaGainers|FG7XwiCtZEs) Trading Banknifty options with 10cr | Theta Gainers #Episode2 | ThetaGainers
+- [4] (ThetaGainers|W57UG_MxU_g) Volatility At It's Peak | 1-Mar |Theta Gainers | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|WbtcSYDoO0E) Option Buying 400% Return | Trading  | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Wws_jMfvkiU) Ethereum Big Target For  June 2025 | Ethereum  | Theta Gainers | ThetaGainers
+- [4] (hiteshnanwanilive|X-X4sZelTa4) Now there is about 10 points of time decay total in this call.
+- [4] (NiftyLivewithVivek|FmTxs3RePB0) This 23,000 put had no time value at all.
+- [4] (ThetaGainers|FyywYu_QfnA) My Intraday Trading Plan For 6th Jan 2023 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|G8eKLxEaQuA) Day 8 | 60 Day trading challenge | Intraday trading | Theta Gainers | ThetaGainers
+- [4] (iofshindi|GBFzvI43tN4) Theta(Time Decey) Buyer's को कंगाल बना देता है✅ | How To Calculate Theta | Option Greeks Part-2 | iofshindi
+- [4] (ThetaGainers|Yqah9aB0P2Y) DAY 46 | Highest Profit +81400 Booked | Trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|44wVMtv_qJY) Day 23 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|GPPgjPTj8-s) IV vs HV समझो 7 minute में | Options Premium ka Asli Secret | Theta Gainers | ThetaGainers
+- [4] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) But somewhere the stock has consolidated so much within a two-point range, from 257 to 255, that we have seen decay in the premium.
+- [4] (ThetaGainers|GTeMuQrDPog) Day 26 | 60 Day Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (abhayvarn|ZoTIP7sRkN4) Okay, it closed above that, see here, at that time the trade was going on around 24000, 4110, okay and by the time of closing, it has now closed at 433, yet its price is still around 1110, meaning what happened, this Nifty increased Theta DK.
+- [4] (ThetaGainers|6XjaFkTBPLM) Day 3 | 60 Day trading challenge | Intraday trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|6ZewWcBKa8c) India’s First Crypto Index #CDX10 | Index Trading Strategy | Theta Gainers | ThetaGainers
+- [4] (intradayartist|GsH3QTPlziA) As soon as I took the trade, the premium decay was so good today that I immediately started seeing a profit of around ₹ 2200.
+- [4] (intradayartist|_22z5m8El_4) That is why I am exiting all positions here with a profit of 8,000, and there has been a very good decay in the premium as well.
+- [4] (ThetaGainers|HHAMHta4DOk) Day 27 | 60 Day Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|_gJ8hpZJSmM) | Nifty 2026 Truth | Theta gainers | ThetaGainers
+- [4] (ThetaGainers|_jSczhHLCiE) Day 12 | 16500 Profit | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (POWEROFSTOCKSBySubasish|_nbw3emXIhE) And 30% premium has been decayed
+- [4] (POWEROFSTOCKSBySubasish|_nbw3emXIhE) And the premium is of hundred and already it has been decayed by 30 or 25%
+- [4] (ThetaGainers|HN6tmgT0EV4) Options Trading For Beginners 2021 by Theta Gainers | Chapter 1 | ThetaGainers
+- [4] (ShankysTrading|HJmp70lfDAw) around 84,150 it can go to 84 and yeah [laughter] 83900 call 83900 call 133 129 Major problem is decay is a major issue.
+- [4] (ThetaGainers|_wy1aXn8JZk) ALGO Trading Day 8 | PNL | Trading | Theta Gainers #shorts #thetagainers | ThetaGainers
+- [4] (hiteshnanwanilive|aAkUY09g9jM) >> It's sideways around 580, do you think it will decay?
+- [4] (ThetaGainers|aHghj0l8olA) My Intraday Trading Strategy For 26th Dec 2022 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|a_B3sTTzK08) Go to Telegram, search for Theta Gainers, and you'll find a channel with 44,000 members.
+- [4] (ThetaGainers|a_B3sTTzK08) Otherwise, create a strategy with a 1: 1 Theta-V ratio.
+- [4] (ThetaGainers|acugrVXQx3c) Nifty Next Week Range with Data Analysis | 22nd October | Theta Gainers | ThetaGainers
+- [4] (SEBIRegisteredNanditaRai|bH28XRnGDik) I am seeing about 20 points of decay there as well.
+- [4] (SEBIRegisteredNanditaRai|-WPNkQe7xAQ) Because even in the writing position I gave, there wasn't much decay; I mean the premium went up to 56, 57, and I don't think we got much more decay than that.
+- [4] (Pratyay_028|6kLxR6oCLi4) Trading in sideways market || premium decay || #shorts | Pratyay_028
+- [4] (ThetaGainers|IS7vCHhiNds) Intraday Trading Plan For Monday | 16th May 2022 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|cUfJ3-6uHiM) To aap usme follow kar sakte ho to Telegram follow karne ke liye aap sirf Theta Gainers likhna apne app pe aur aapko Telegram pe Theta Gainers mil jayega jisme 40,000 plus members hain, theek hai?
+- [4] (ThetaGainers|0jI_vu8BGV0) Option Selling Master Class | Chapter 4 | Control Your Emotions |Theta Gainers | ThetaGainers
+- [4] (SEBIRegisteredNanditaRai|dExQj5W1v28) Hardly, in my opinion, we got a 10-point decay.
+- [4] (ThetaGainers|dNq_CuOU9OM) Day 16 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|dghiUHW4cOc) ALGO Trading Day 8 | PNL | Trading | Theta Gainers #shorts #thetagainers #algoday10 #algo | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|dpSkVgwUCRs) That is something yet to be seen whether from 96 and 89 decay whether we will be able to get less decay in 91 94.
+- [4] (ThetaGainers|eMrkZU1UY8w) Day 2 | 60 Day trading challenge | Intraday trading | Theta Gainers | ThetaGainers
+- [4] (intradayartist|ItYznAVE_R0) As you can see, the market went completely sideways, and as an option seller, I got good premium decay , so I exited half my quantity with a profit of ₹ 5000.
+- [4] (ThetaGainers|7O12uXl2Gu4) Range Market Trading Plan For Banknifty | 20-dec | Theta Gainers  | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|JdE8PqOy6kw) Best Swing Trading For Crypto | 3 Way Confirmation  For Beginners | Theta Gainers
+- [4] (ThetaGainers|f8pDzHeqOlw) January 2025 Banknifty Positional Strategy | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|fKvsWbmXua0) Trading Levels For Monday | 11-Mar |Theta Gainers | English Subtitle | ThetaGainers
+- [4] (intradayartist|JfM09XGadxc) The premium decay I was waiting for all morning happened within 10 minutes, the premium hit zero, and this is what we call trading.
+- [4] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) Theta decay, daily decay 673 rupees versus 12 rupees.
+- [4] (unknown|7_dm5yh6RQ8) the theta of 1 day will go away.
+- [4] (unknown|7_dm5yh6RQ8) the premium of 2 days was decaying, so I have seen one thing in option trading buying,
+- [4] (ThetaGainers|2T3-8MZophU) Best Strategy For November  2024🔥😲 | Make Profit 💰 | Theta Gainers | Option Selling | ThetaGainers
+- [4] (ThetaGainers|hqkXwWfNpYE) ALGO Trading Day 3 | Trading | Theta Gainers | ThetaGainers
+- [4] (NiftyLivewithVivek|iWr5c6jcIY8) The premium helped a bit today, so there was no time decay, and I took 200 points in-the-money.
+- [4] (ThetaGainers|KP6eM1A_ego) Trading Plan For Tuesday | 17th May 2022 | Theta Gainers | ThetaGainers
+- [4] (wisetrader2020|7q_nQRKS5S0) It only has 15 points of extra time value for the full 2 days.
+- [4] (ThetaGainers|KrCBG6JtLvI) Option Selling Master Class | Announcement | 6 chapters | theta gainers | ThetaGainers
+- [4] (hiteshnanwanilive|7qmBkkqNlD4) It's at 220; there is ₹ 80 of time value in this call .
+- [4] (ThetaGainers|kwmtKGIOevg) NSE launched Nifty Next 50 Index  | Theta Gainers | English Subtitle | ThetaGainers
+- [4] (traddervvipul|Llysak_bKPg) Time value plus 117, excellent guys.
+- [4] (learntradingwithkb|m0xvEXoSyKQ) The market does not move only with delta, it also has time value, so you can do one thing, instead of 190, you can put your target as 185.
+- [4] (Quantsapp|4wH7f-tV8yU) Learn Option Greeks - Delta, Theta, Vega, Gamma || Episode #20 Basics of #Futures & #Options (Eng) | Quantsapp
+- [4] (ThetaGainers|MEAQYsezlYg) with just options trading | 48000 Crore Scam ⚠️ | Theta Gainers
+- [4] (ThetaGainers|91vBwElsRZg) Only ₹2000 Capital Requirement In This Algo | Theta Gainers |  @The Crypto Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) It can be done in a maximum, you can say 40,000 rupees margin and fortunately, theta is also in your favor and hence it becomes a very low cost, low risk strategy.
+- [4] (ThetaGainers|MO7UZFpsDIE) December 3rd Week Running Trades With Adjustments | Day 1 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|2z80l7aKFxg) Trading Plan For Wednesday | 18th May 2022 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|Ml7wGNjhG0M) 1 |Theta Gainers #shorts | ThetaGainers
+- [4] (ThetaGainers|ng_QCb1jI8w) 20000 TO 10 Lacs Grow Your Small Trading Account With This Strategy | Theta Gainers | Option Selling | ThetaGainers
+- [4] (ThetaGainers|oCG-M_6914U) Day 30 | 60 Day Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|oP_oYRAzRHw) So come on, those who are completely new to the channel can subscribe to Theta Gainers, and Theta Gainers has reached 197k, just 3000 are left, so subscribe quickly, once it hits 2 lakhs, I am trying to conduct a free webinar, okay?
+- [4] (ThetaGainers|OGI0kad6EzU) Day 32 | 60 Day Intraday Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|9WvmdpU69iE) Only ₹1800 Capital Requirement In This Algo  | AlgoTrading | Theta Gainers | @The Crypto Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Now, it is giving me 360 rupees every day theta.
+- [4] (TRADINGCAFEINDIA|ON_Og_6q48Q) At the same time, a lot of traders were making money with a single concept but as 2022 ended and we entered 2023, most of option sellers don't think that theta decay is of age now.
+- [4] (hiteshnanwanilive|pqWMwrVZEXE) Only decay happened, a small bounce occurred, but decay is also happening; how much will this 25900 one go?
+- [4] (hiteshnanwanilive|pqWMwrVZEXE) In the 850 call option, the time decay should be a full 16 rupees of real premium.
+- [4] (ThetaGainers|q1lo8hhKby0) Day 13 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (SEBIRegisteredNanditaRai|q69gDJ5fpG0) I see a decay of about 20 points there too.
+- [4] (wisetrader2020|qbBOohiPKfg) Yes, I got these about 20%more expensive in terms of time value.
+- [4] (ThetaGainers|qdxmpwLYq0g) It will give you decay repeatedly, and the market promotes 68%decay.
+- [4] (unknown|qmHycfrcfzM) So, 1-1.5% per day on capital used to decay.
+- [4] (ThetaGainers|qs_8OH_Vt7o) Most Safest Strategy To Earn 25%/Year | Theta Gainers | English Subtitle | ThetaGainers
+- [4] (ThetaGainers|qx9VA2Rg03s) DAY 49 | Intraday Trading | Booked +49500  | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|r8JY4HNB8pU) ALGO Trading Day 7 | PNL | Trading | Theta Gainers | ThetaGainers
+- [4] (NiftyLivewithVivek|-kmdDwe6XTQ) The delta and theta for this 24,400 call are both at zero.
+- [4] (THEOPTIONSCHOOLofficial|POzg30fJQsA) So, in this case, we are getting a theta of around 286 rupees.
+- [4] (ThetaGainers|-pr-k52Vmhw) 60 Day Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (hiteshnanwanilive|PXRy9JWwXm0) The time decay is more than ₹ 1000 alone.
+- [4] (ThetaGainers|B27Ub_Pkeeg) Day 1 | 60 Day trading challenge | Intraday trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|5DaOlrB0eDk) How to Start Trading With ₹10000 | Option Trading For Beginner | Theta Gainers | ThetaGainers
+- [4] (hiteshnanwanilive|tYSfSe6e0Lg) It's trading at 115, the put has a time value of 15 points.
+- [4] (THEOPTIONSCHOOLofficial|QD9cbqiVMV4) So, there is a difference of only 10 rupees in the decay part or you can say market going down delta part, whatever part, the price reduction in in two positions have changed by only 10 rupees.
+- [4] (NiftyLivewithVivek|tgflK0AWlOE) It is 93, and the theta decay in this could only be 12 to 13 points.
+- [4] (ThetaGainers|tqnlf9DPaJc) IronFly Adjustment 1 | August Month | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|--ebfuzTzKI) Crypto Trading 2 Lacs to 10 Lacs Trading Challenge | Theta Gainers | ThetaGainers
+- [4] (Quantsapp|tvgo2v43ryI) Delta to Theta Ratio || Quantsapp || #options Symposium 3.0 || Past Highlights || | Quantsapp
+- [4] (ThetaGainers|1De4eqS-XGU) Running Trades And Adjustments | 14th December 2021 | Theta Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|vS4wRU6vLVU) Now, its price is 175 means now its time value has increased by 25 rupees.
+- [4] (ThetaGainers|C8JRnwUmqLA) Intraday Trading Strategy | 26th April 2023 | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|3MrQlWcGawI) 60 Days Trading Challenge | Day 8 | Free Cryptomaty Algos |@Cryptomaty | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|vxf1SuPNViU) 3 Minutes Supertrend Option Selling Strategy | Theta Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) Whether I am in the market to just safeguard my capital whether I'm in the market to make some extra profits for me I will say second strategy is giving me a decay which is 10 times of first strategy.
+- [4] (ThetaGainers|wEVyMJ4Th1E) Option Selling Guide For Beginners | Theta Gainers #nifty50 #banknifty #thetagainers | ThetaGainers
+- [4] (ThetaGainers|1HFzF0HEZj8) 2CR Positional Strategy With 1:3 Risk Reward  | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|RZrwY3ekzlM) Day 11 | 60 Day trading challenge | Intraday trading | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|xAXvrQjA1xI) Crypto : Investment & Future | Pankaj Balani CEO Of Delta Exchange | Podcast EP 1 | Theta Gainers
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) Now this 140 it means options are uh decaying assets right they have some time value which keeps on decaying every day.
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) So out of this 140 100 is the intrinsic value and 40 is the time value.
+- [4] (wisetrader2020|CU0eWQ8QbHA) There is plenty of time, 10 days, so there won't be decay here, but here, based on these three lots, 400-450 points, meaning about $ 1200-$ 1500, will be gained.
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) So time value of 40 will become zero and the final value of this call will become 100.
+- [4] (ThetaGainers|CWuSwXAGuwI) Day 20 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) In case of 7450 the 60 time value will become zero.
+- [4] (ThetaGainers|ypUZR_6wk44) My First Day With System Trading | 2% Profit Booked | Theta Gainers | ThetaGainers
+- [4] (ThetaGainers|CrSXgR-XnwA) DAY 52 | Intraday Trading Booked 5% On Capital  | Theta Gainers | ThetaGainers
+- [4] (Quantsapp|ys6Qhf8n3fw) 5 Rs is the intrinsic value left in it Plus the time value goes to our premium rupees.
+- [4] (abhayvarn|zHVyrlUdq9I) You see the theta component is around 10.
+- [4] (abhayvarn|zHVyrlUdq9I) Theta and the concept of wallet seem to you to be around 10.
+- [4] (abhayvarn|zHVyrlUdq9I) The component of Theta was 10, so 65 + 10.
+- [4] (ThetaGainers|zjlx9Tdhgjs) Day 25 | 60 Day Intraday trading challenge | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|9vslKli6ht0) #Ironfly #Strategy Explained | Theta Gainers                           #shorts #youtubeshorts | ThetaGainers
+- [3] (Quantsapp|nuz4r4rPNSk) #Options Chain: Analyze the impact of changes in IV, Underlyings & Time Decay.
+- [3] (unknown|GYG3SugWz1I) , time decay can hurt your option
+- [3] (traddervvipul|JG9V3fBY4os) >> Put option bounce is Put option track call [clears throat] one of the important part of option which is theta.
+- [3] (ThetaGainers|BFXIa_pGmZE) (FREE Masterclass) | theta gainers | ThetaGainers
+- [3] (TradingwithGroww|ybRdZNf7zHE) >> Okay, we are at the theta discussion.
+- [3] (Quantsapp|V89o2tek3RE) And being in this strategy, you are not worried about theta a lot.
+- [3] (SEBIRegisteredNanditaRai|crrSFyL1jrU) A very fast move came, there is so much decay right now that for in-the-money or at-the-money, I am myself giving you only five delta.
+- [3] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) Actually, there is a lot of decay right now.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) >> [music] >> In case of theta, we find weekly monthly is best compared to weekly weekly or monthly monthly.
+- [3] (ThetaGainers|t3uFKOX6IQc) (Hindi)  | Theta Gainers #IsraelIranWar #GoldPrice #Shorts | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) All the options saw a significant amount of decay.
+- [3] (ThetaGainers|yf4k6vBQuok) Algo Trading in Bitcoin | Maximum Gains | Theta Gainers
+- [3] (intradayartist|1NAgpf5gIOI) And now, let me take you to the put option chart to show you what premium decay is .
+- [3] (THEOPTIONSCHOOLofficial|ZbPbzZJvrXQ) And most of the time, not every time, most of the time this waiting really gives gives us a decent profit because theta decay is there.
+- [3] (ThetaGainers|5GgcNfGmC_w) Banknifty trending market intraday setup | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|b3g-xwLtjns) Actually, there is a lot of decay right now.
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) And the one two days later, I don't recommend it because, look, we're talking about intraday, so theta doesn't decline on Friday at all.
+- [3] (Quantsapp|KA3XTUpC8hQ) All right so we are going to get benefit out of the theta decay from two days.
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) And the time decay in the put will be less because there has been a recovery in India VIX.
+- [3] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) Also, theta decay is in trader's favor.
+- [3] (TRADINGCAFEINDIA|ON_Og_6q48Q) And the next day theta value goes down but the Vega and IVs are coming up.
+- [3] (ThetaGainers|9E2PETrQ01M) All About Option Greeks | Theta Gainers | ThetaGainers
+- [3] (TradingwithGroww|QdHr34Ko_4M) And also, since the decay also plays a vital role with respect to option buying, you can lose all your capital in just one trade.
+- [3] (TradingwithGroww|QdHr34Ko_4M) And obviously, time decay work against you.
+- [3] (Quantsapp|SDk738Ft6Xs) All due to the theta decay which keeps on decaying day by day.
+- [3] (BeingTraderOfficial|zs8pNAlx8PE) And we know that theta decline isn't as good on Fridays.
+- [3] (Quantsapp|V89o2tek3RE) And the theta is killing you day by day.
+- [3] (ThetaGainers|Vq-zpuRUJXY) And whatever decays will be your profit.
+- [3] (ThetaGainers|Y6UFb7ZkXEA) And those who are now in Theta Gas Time is running out so I am not available.
+- [3] (unknown|6FWS70FLqs0) And the time value, the rest of
+- [3] (ThetaGainers|6Wd_i0Sml_c) Bearish Trending day trading setup for Monday  | Theta Gainers | ThetaGainers
+- [3] (Quantsapp|3Eb8I1c6dX0) Because in a sideways market, obviously , there will be time decay due to the sideways movement, and they benefit from that.
+- [3] (intradayartist|--eNWUV2p8M) And finally, look, an hour later the market has almost reached my target, and due to option selling, I also got a very good decay in the premium.
+- [3] (TRADINGCAFEINDIA|HpMk0CZG0do) All these out of the money call option put option, they will start rapidly losing their premiums and we are going to get a very good theta decay.
+- [3] (Trader_camohit|JEZGV0wDcDY) And you will notice that sometimes the index moves up a lot, but your option doesn't, and you lose money due to time decay.
+- [3] (intradayartist|JfM09XGadxc) But man, the market just doesn't seem to have any premium decay today.
+- [3] (wisetrader2020|iPodUJAgxMM) And the trader's challenge is, man, premium decay, right?
+- [3] (ThetaGainers|iaKlPonaqPc) BankNifty Trading Plan For Tomorrow | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|kdGIe6J194A) As you will see, this is the Theta Gainer's Telegram channel, where you will see this trade.
+- [3] (traddervvipul|Llysak_bKPg) Because these at-the-money options have a lot of time value.
+- [3] (intradayartist|MLH0hkKyQMg) And friends, the real game of premium decay has started now.
+- [3] (intradayartist|NzqgBu4IMBo) And this is what is called premium decay.
+- [3] (ThetaGainers|4jIX7v-Tqy8) Bear Trap setup in banknifty  | Theta Gainers | ThetaGainers
+- [3] (unknown|qmHycfrcfzM) Because the most decay happens in at the money.
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) And I'll explain a little about theta.
+- [3] (unknown|7S16ZLJXn8c) And I earn money through theta.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) And the strategy focuses on time decay theory.
+- [3] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) And this difference in time decay is our profit.
+- [3] (SEBIRegisteredNanditaRai|w_PJhTMPox8) Do you have any idea on decay of stock?
+- [3] (learnwithmishan|yKaLti-uYxc) And there has been so much decay in the price that the price is still exactly where we took our entry.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) All strategies which without increasing the risk are high theta strategies should be termed as smart strategies.
+- [3] (ThetaGainers|DtvMpWW9GvQ) Banknifty trading setup for monday  | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|ToHXw1clduk) Banknifty and Nifty Intraday Trading Strategy | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|SmnIx5E1XpM) Everyone is wiped out, finished, zero; now they are praying that everyone else gets wiped out too, that everyone sinks , that all sink like me—I died, so everyone should die—that's why put premiums aren't decaying.
+- [3] (ThetaGainers|ULF0HtkdK8w) How To Control Losses in Intraday Trading | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|Vjt4ZKD8pbI) BEST Swing Trading Strategy for GOLD & Ethereum 🔥 | Renko + Ichimoku Cloud (Hindi) | Theta Gainers | ThetaGainers
+- [3] (NiftyLivewithVivek|VoFm7zXpDas) But our theta decay won't be much.
+- [3] (ThetaGainers|FR-Kpayb-UM) Crypto Price Target For Next Week | Bitcoin & Ethereum |@Cryptomaty | Theta Gainers | ThetaGainers
+- [3] (NiftyLivewithVivek|XP0SLF3ofF0) But there must have been some time decay in the premium.
+- [3] (hiteshnanwanilive|Y8XIaSkuf7w) Anyway, but there will be decay for an hour or an hour and a half during the day.
+- [3] (Quantsapp|YH-VB5wHJGE) I know how much the time value is.
+- [3] (ThetaGainers|FZRFbOrI7ug) Batman Strategy With No Adjustment on Nifty (Hindi) | Theta Gainers | ThetaGainers
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) Because on Mondays, the theta decay is very low.
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) Because theta doesn't decline on Friday, guys.
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) Because you won't get theta decay, guys.
+- [3] (ThetaGainers|a_B3sTTzK08) Because overnight theta will increase significantly on Wednesday night.
+- [3] (SEBIRegisteredNanditaRai|b3g-xwLtjns) As per your volume profile, movement is coming in PE, but still, there is decay in between.
+- [3] (hiteshnanwanilive|bZJ2jICYQ5I) But by not breaking the call's swing, they didn't give time decay to the call holders.
+- [3] (ThetaGainers|cpywP8m6qgQ) Banknifty Wednesday Trading Strategy | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|cbebo4LjDMs) Bajaj Auto, Britannia Trades With Graphs | Nifty BNF Trades | Risk Analysis | Theta Gainers | ThetaGainers
+- [3] (Trader_camohit|JJyYROaVCZQ) Because that is where time decay affects you.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Both will have their own uh different Vega, both will have their different theta, different delta.
+- [3] (intradayartist|JfM09XGadxc) Ever since the craze for option selling grew in the market, I feel like premium decay has practically stopped happening .
+- [3] (Quantsapp|KA3XTUpC8hQ) But the only problem with this thing is there is an element or I would say an option Greek which is named as theta.
+- [3] (Quantsapp|KA3XTUpC8hQ) Basically it will help us in getting the theta decay factor as well but ultimately it is not going to match the risk appetite.
+- [3] (POWEROFSTOCKSBySubasish|h5wFBuEOS1Y) As soon as you start spending time here, our premiums will start decaying.
+- [3] (NiftyLivewithVivek|iWr5c6jcIY8) Because of that, we didn't have to deal with time decay.
+- [3] (ThetaGainers|jn-yDYSHzWY) Banknifty November Month Analysis | Theta Gainers  | English Subtitle | ThetaGainers
+- [3] (ThetaGainers|4utw6IHd5lY) Bull Trap setup in banknifty  | Theta Gainers | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|l96HlRmWORQ) But again, I'm saying this is not a very good theta play.
+- [3] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) But buying naked options isn't the answer either as theta decay eats away our capital every single day.
+- [3] (ThetaGainers|m6fH-BjjvBY) Best Broker For Positional Option Selling | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|54ySh9CS-5U) Basic Rules Of  "ADJUSTMETS" In Any Type Of Strategy | Theta Gainers | ThetaGainers
+- [3] (intradayartist|MLH0hkKyQMg) And this is what we call premium decay.
+- [3] (SEBIRegisteredNanditaRai|ob5hrP7GXHE) Ma'am, premiums are decaying very rapidly.
+- [3] (intradayartist|NzqgBu4IMBo) But the best advantage of option selling is premium decay, which is why I was saved today.
+- [3] (ThetaGainers|p_DFsms1L-U) Create Your Own Intraday Trading Strategy | Theta Gainers | ThetaGainers
+- [3] (Quantsapp|4wH7f-tV8yU) Even at that time the theta is definitely going to decay from the options itself.
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) But the strength of it going to zero, or I would call it the decay of option prices, its pace gradually inclines.
+- [3] (ThetaGainers|PH0m1eWvU2E) Crypto Options Trading India: Bitcoin vs Nifty Option Selling Reality Check | Theta Gainers (Hindi) | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) And theta is >> [music] >> slightly higher than the previous case.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) But as soon as you start buying a call, buying a put uh it starts reducing your theta drastically.
+- [3] (BeingTraderOfficial|sx4YJ8Tj8Fw) And the theta will be quite low.
+- [3] (ThetaGainers|0o__1yprX-U) Crypto Trading Challenge For Next Five Days | Trading Challenge | Theta Gainers
+- [3] (ThetaGainers|5QRiaNz1pr8) Banknifty June Monthly Strategy With Adjustments | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|BXrsrLZZPn8) Bank Nifty Non Directional Strategy For Monday  |  Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|v_qLalOIJaA) Directional Intraday Trading Strategy  | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) Basically it's an option strategy that makes money from the way time decay or we all know theta works.
+- [3] (SEBIRegisteredNanditaRai|w0r2RJULEmg) Especially the way decay is being seen right now.
+- [3] (TradingwithGroww|wjQMnMBsEgI) I don't want too much theta impact.
+- [3] (ThetaGainers|xwgCrItMZyE) Banknifty And  Nifty Trading Strategy For Next Week | Theta Gainers | ThetaGainers
+- [3] (Quantsapp|RciuPRvhxI8) Now, what happens is basically as we have studied the theta decay, the time value of money is going to get decayed.
+- [3] (Quantsapp|SDk738Ft6Xs) Also the sold leg is going to pay us for the theta decay So the call option which we have bought it right, So now the put option which we have bought it that is ultimately going to give us a theta decay a theta loss but the sold leg will pay it off for us Basically the sold leg will also give us day one day profit only due to the theta decay.
+- [3] (TradingwithGroww|Rzae3gyhpwc) But as you know from the black shells equation that literally said options do not decay.
+- [3] (abhayvarn|zHVyrlUdq9I) How much is the component of theta?
+- [3] (BeingTraderOfficial|zs8pNAlx8PE) First, to take advantage of theta decay.
+- [3] (BeingTraderOfficial|zs8pNAlx8PE) Because intraday has a time limit, and I'm telling you honestly, you don't see as much theta decay intraday.
+- [3] (TRADINGCAFEINDIA|TR_lS2yuies) The option premiums here are not decaying.
+- [3] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) Obviously, whatever things I'm saying, it's not that okay, you ignore all your uh Greeks and delta theta golden ratio and all those things.
+- [3] (ThetaGainers|DdJNbMIB3TU) Intraday Trading systems | Finding the best out of it | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) Nice Nifty, only five points decay.
+- [3] (ThetaGainers|Uj1wAy_p_Ko) How To Control Your Strategy With Payoff Graphs | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|EGGe2DFActg) Delta Theta Vega Control Strategy | #thetagainers | ThetaGainers
+- [3] (ThetaGainers|En29SP7s4A4) Bitcoin Price Target On January | Trading Challenge | Theta Gainers | ThetaGainers
+- [3] (learnwithmishan|FQIyNu-KP5M) Did this not undergo cost decay?
+- [3] (SEBIRegisteredNanditaRai|EpieN3MtfPs) But the premiums are decaying way too much.
+- [3] (TradingwithGroww|Vs3wSCv4gi8) I want to take an advantage of the decay.
+- [3] (learnwithmishan|FQIyNu-KP5M) In the joy of your yes, the decay has started.
+- [3] (BeingTraderOfficial|XJU9wpEFzFY) Instead of decaying, the premiums were actually rising.
+- [3] (intradayartist|6HboG5TrVeU) But today, as soon as I took the trade, premium decay started and half of my target in this trade was hit.
+- [3] (intradayartist|Y-fd-IxSwj0) But friends, I saw very little premium decay in this trade, and I didn't get as much profit as I had expected.
+- [3] (ThetaGainers|XUdnRy0PfEA) Bullish And Bearish Levels For Next Week | Niftyfifty | Banknifty | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|YJdMSw2AuWg) In cryptos, you get the benefits of premium decay every day.
+- [3] (ThetaGainers|YyS8Mb5Vdwk) NSE Plans To Extend Trading Hours | Good Or Bad | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|020WWJg7q7U) Futures are necessary because in futures, there's no issue of premium decay.
+- [3] (ThetaGainers|1nHX56ffDlw) Meme Coin Trading Strategy | Make Big Gains | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|ZqcThDh1QBc) Futures will be fine because there is no load of premium decay in it.
+- [3] (Trader_camohit|_3LvqgYTlI4) Due to premium decay, we are seeing this loss here, friends.
+- [3] (ThetaGainers|_IDVjawvx8g) How to Find Large trade orders in ETH| Trade with Confidence | Ethereum | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Due to the consolidation, we have experienced decay here.
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Okay ma'am, stock option selling decay is not working, yeah, options are behaving very badly right now.
+- [3] (intradayartist|HTgkXTNm7yw) But I am an option seller, and in such a sideways market, I get to enjoy premium decay.
+- [3] (ThetaGainers|HkEI9retqxA) My March And April PNL | Theta Gainers | English Subtitle | @AlgoRooms | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|aVssVoWlcvc) But during the series, blue line keeps on expanding because of some decay and because of passing of some days.
+- [3] (ThetaGainers|a_B3sTTzK08) Because the IV is increasing and the theta decay of both of them will increase.
+- [3] (hiteshnanwanilive|GoQ7aF9I6Jg) As you'll see, the time value of these out-of-the-money calls isn't that high.
+- [3] (ThetaGainers|0VFlG42Inl4) Monthly Strategy Adjustments & PNL of All three Account | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Let's suppose options, options are more risky because there is an issue of decay there.
+- [3] (ThetaGainers|cUfJ3-6uHiM) Hello everyone, so welcome back to Theta Gainers again.
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) Because the guys understand the theta dip, that's why I did it first.
+- [3] (SEBIRegisteredNanditaRai|dExQj5W1v28) Because even in the writing trade I provided, there wasn't much decay.
+- [3] (SEBIRegisteredNanditaRai|dRdp0vMm3ns) I was also feeling the same today, that it shouldn't decay.
+- [3] (SEBIRegisteredNanditaRai|eSJnt3Vaf_I) For writing, we have received good decay here as well.
+- [3] (POWEROFSTOCKSBySubasish|2Xy_LxEqf1U) But as time passes, the premiums will decay, and we will get our profit within that.
+- [3] (Quantsapp|JOzXv8ycD7E) Delta, Theta and Vega: Impact on Option Premium (Marathi) | Quantsapp | Quantsapp
+- [3] (BeingTraderOfficial|f6_c5zNnGsE) I am not considering Delta and Theta right now.
+- [3] (unknown|7_dm5yh6RQ8) Otherwise, the premium will decay due to volatility.
+- [3] (unknown|7_dm5yh6RQ8) For example, you can see that here the premium of the call option is decaying.
+- [3] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) In this case, daily theta decay is very low.
+- [3] (intradayartist|gkTts8aVsJQ) Now friends, look, the game of premium decay has started in this trade.
+- [3] (POWEROFSTOCKSBySubasish|h5wFBuEOS1Y) But it crossed on the P side due to time decay.
+- [3] (iofshindi|hMdaS8ceKgI) Because, as I have already explained in my theta video, as time passes, the value of your premium decreases; its time value erodes.
+- [3] (TRADINGCAFEINDIA|ho1RxM0lyOw) Here, the theta has eroded completely, okay?
+- [3] (ThetaGainers|7qTjADH4mY0) Bearish Trending Market Strategy For Banknifty  |  Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|L5ZJ65zPeXg) Best Broker For Option Selling | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|jCjVjCTsKKo) Complete scam and premium decay from SEBI and the world-famous Finance Minister making the market difficult.
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) Otherwise, they both drop somewhere, and the time value in both slowly fades away , but it keeps rising, so this is a good sign.
+- [3] (abhayvarn|0oIjwKSRLhI) Generally the theta keeps on decaying and the value of the premium becomes very less.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Here the aim is that by the time market reaches the sold portion of my call, by that time I get a good decay on the put side.
+- [3] (learnwithmishan|kWYrglmC8xo) But the price has completely decayed and reached back to the same point where it started.
+- [3] (ThetaGainers|l2mZf42Rk0w) How To Pledge Share And Get Margin | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|lQR9INcJBQU) But it's limited, as there is no issue of decay in it, and they yield more profit.
+- [3] (ThetaGainers|lyPwt9C9iIQ) Intraday Trading Strategy For Bank nifty and Nifty | Theta Gainers | Algo Trading | ThetaGainers
+- [3] (ThetaGainers|8yEydEPaNao) FREE INDICATOR , How To Deploy And Use it | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|4sLhVZIjrlA) Free, no premium decay, no hassle.
+- [3] (SEBIRegisteredNanditaRai|mpIpFqZobpg) Hardik, overall it has been profitable a couple of times, but in the last two-three days, we've seen a proper downward move in the market, leading to stock-specific corrections and premium decay.
+- [3] (Quantsapp|4wH7f-tV8yU) Each and every passing day our option will keep on decaying.
+- [3] (intradayartist|MLH0hkKyQMg) But the same issue again; premium decay is not happening much today either.
+- [3] (TradingwithGroww|ngfw4HsJHNU) Delta Aur Theta Options Trading Mai Kya Hote Hai?
+- [3] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) Another reasoning which can be given by any option trader is that okay, because now there are two holidays generally market take care of future decay today also and this may be the opening rate on Monday also.
+- [3] (SEBIRegisteredNanditaRai|0yoXgieUwu4) Otherwise, there is some premium decay there as well.
+- [3] (ThetaGainers|oP_oYRAzRHw) Option Buying Round Figure Strategy For #banknifty | Intraday | Theta Gainers | ThetaGainers
+- [3] (intradayartist|9Qhod78Ep9g) But this Nifty didn't hurt me much today because I got very good premium decay in Nifty.
+- [3] (wisetrader2020|pIGwDbYzHWI) Extra premium is extra time value.
+- [3] (TRADINGCAFEINDIA|ON_Og_6q48Q) I haven't told you a specific number because many things like theta and other greeks affect the market.
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) Now, generally, everyone knows about Theta decay.
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) Now friends, the third part, which can be called the lifeblood of options trading , is Theta impact, i.e., the effect of time on option pricing.
+- [3] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) Even in the money, there is a big decay.
+- [3] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) Logically, decay happens in all contracts.
+- [3] (ThetaGainers|OXXJbYG-VHE) Maruti put selling | Stock option selling | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|rWfUr8Aeuww) I'll open some writing positions to manage the premium decay.
+- [3] (ThetaGainers|Oxy1x7_BPwQ) EMA & RSI Best Pullback Strategy | AlgoTrading | Theta Gainers | @The Crypto Gainers
+- [3] (ThetaGainers|38e-8Y4AgXc) How To Trade In MARKET CRASH📈☝️ | Traders बचकर रहना वरना तबाह हो जाओगे😲 | Theta Gainers | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) Another comparison is about theta.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) I should not say high theta decay strategy.
+- [3] (ThetaGainers|AXQOIfp7sXI) I have made a PDF for this which I have pinned at the top of the Theta Gainers Telegram channel.
+- [3] (BeingTraderOfficial|sx4YJ8Tj8Fw) Because you won't get that much theta decay.
+- [3] (BeingTraderOfficial|-FtJ90ArYJM) Because now, it only has time value left.
+- [3] (ThetaGainers|tIbfEf3soUI) EMA Crossover Trading Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (hiteshnanwanilive|tYSfSe6e0Lg) How do you calculate time value?
+- [3] (Quantsapp|BVCul5D_BYw) Intrinsic Value vs Time Value | Understanding Options Pricing in India | Quantsapp
+- [3] (ThetaGainers|ts2BtezyWSg) Delta Neutral Strategy For Bitcoin | Free Cryptomaty Algos |@Cryptomaty | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|3FS0f9YwrT0) Intraday Strategy For Tomorrow  | Theta Gainers | ThetaGainers
+- [3] (TradingwithGroww|uTQVQ08GDAc) What are delta & theta in options | TradingwithGroww
+- [3] (THEOPTIONSCHOOLofficial|Qpw6Bx4dxLo) In case the decay happens, the blue line starts coming up.
+- [3] (THEOPTIONSCHOOLofficial|vS4wRU6vLVU) Everything is happening for basically time value.
+- [3] (Trader_camohit|R1LdcWonAdI) Option Greeks Explained in Hindi - Delta, Gamma, Theta, Vega FULL DETAIL | Options Trading Secrets | Trader_camohit
+- [3] (ThetaGainers|v7VqvtTHi7I) Bitcoin ETH Solana Price Prediction | for next Month | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|w9E2haioqTQ) How To Do It ?| Trading | Theta Gainers | ThetaGainers
+- [3] (BeingTraderOfficial|R3TxjjWamdo) First, do option selling so that you get some profit from the decay.
+- [3] (THEOPTIONSCHOOLofficial|wdSydD8R170) It doesn't know for the current month is it knows that okay, there will be a decay.
+- [3] (ThetaGainers|wuL6HAfqe8g) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|5YQIC_WKVlA) It won't be like the UM decay game.
+- [3] (learnwithmishan|yKaLti-uYxc) Because there has been a lot of decay here.
+- [3] (Quantsapp|yTmM0Qc-r98) Option Greeks: Delta, Gamma, Theta aur Vega (Hindi) | Quantsapp | Quantsapp
+- [3] (ThetaGainers|RmZlmcGIwxk) SEBI NEW CONSULTATION PAPER📈☝️ | SEBI New Rules For F&O Trading | Theta Gainers | ThetaGainers
+- [3] (TradingwithGroww|ybRdZNf7zHE) For most market participants, theta you can say decays linearly.
+- [3] (Quantsapp|SDk738Ft6Xs) Because we are getting the time value of money.
+- [3] (SEBIRegisteredNanditaRai|yiQE3qVpBuc) Hey , see how much the premium decay is at right now?
+- [3] (ThetaGainers|-4T47YF71aQ) Market Direction For Next Week | Theta Gainers | ThetaGainers
+- [3] (abhayvarn|zHVyrlUdq9I) There is gamma but why do we have to focus on just three because these three are important, we cover all five in the master class, it is not that important, now we know what is delta, what is theta.
+- [3] (Quantsapp|SDk738Ft6Xs) So as we have sold two lots out here so that once the theta decay happens, it is going to benefit us a lot because we have sold two legs in advance.
+- [3] (ThetaGainers|SFpFkQfr-pI) Nifty Delta Neutral Intraday Strategy | Theta Gainers | Auto Execution | ThetaGainers
+- [3] (ThetaGainers|zmy3KFx8omw) India's First Gold Trading Algo | Theta Gainers |  @The Crypto Gainers | ThetaGainers
+- [3] (BeingTraderOfficial|zs8pNAlx8PE) Because we get the benefit of theta decline.
+- [3] (wisetrader2020|SmnIx5E1XpM) Ishaq, the move hasn't come yet, premium decay is happening a bit.
+- [3] (wisetrader2020|DUQAHzd9fw0) There is no premium decay in that, right?
+- [3] (unknown|T__n_OANVMc) So remember this word time value
+- [3] (wisetrader2020|-thWFZ2_Os0) There's no hassle of premium decay.
+- [3] (ThetaGainers|DeV-njMC-y0) Multi Timeframe Scanner For Free | Free Cryptomaty Algos |@Cryptomaty | Theta Gainers | ThetaGainers
+- [3] (learntradingwithkb|ULE9UGk-ntE) That time value will give us loss by D.
+- [3] (ThetaGainers|1WASC0Nl0NI) SEBI New Rules For Algo Trading | Intraday Trading  | Theta Gainers  | English Subtitle | ThetaGainers
+- [3] (ThetaGainers|UPzAQz5oA_A) Normally, apply pressure to Theta and V.
+- [3] (hiteshnanwanilive|UZd_zkUYr34) Nifty is the same; decay is happening in calls.
+- [3] (hiteshnanwanilive|UZd_zkUYr34) It won't happen here; it will just decay all day .
+- [3] (unknown|5duf8z1o3NQ) intrinsic value and time value.
+- [3] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) For writing, we have received good decay here too.
+- [3] (ThetaGainers|VItJB6Wq6c4) How I Select Best Stocks For Option Selling || Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|EItKEq6wwB8) Delta Neutral Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (NiftyLivewithVivek|VoFm7zXpDas) Our calculations are correct, as theta decay has now become zero.
+- [3] (hiteshnanwanilive|F7mOJv6e048) What is the time decay in the put?
+- [3] (ThetaGainers|Vq-zpuRUJXY) Look there are two ways two ways I mean you Let me tell you simply in which we can gain theta.
+- [3] (THEOPTIONSCHOOLofficial|Ex61ZQaFeMA) Obviously the decay will become slower.
+- [3] (learnwithmishan|FQIyNu-KP5M) It has decayed, what else could it be, brother ?
+- [3] (learnwithmishan|FQIyNu-KP5M) My love, with you, my love with you, looking at you, the decay has started.
+- [3] (BeingTraderOfficial|WWYOjm_8br8) The biggest thing is, yes guys, you can do very well with option buying on this system because decay won't affect you much as this strategy will give you targets quite fast.
+- [3] (iofshindi|FRyN8g8hfKA) So first of all you have to understand this thing that as soon as we shift from options to futures, our theta is saved and you know that theta gives the biggest losses to us buyers in options.
+- [3] (iofshindi|FRyN8g8hfKA) There is no problem of theta in it.
+- [3] (ThetaGainers|FYyANknORCo) Intraday Trading Strategy For Beginners📈🔥 | Option Trading for Beginners | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|X2tpUi59dYI) How to Trade on News | Cryoto Trading |@cryptomatyofficial | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|FZRFbOrI7ug) तो अगर आपको ट्रेडर्स क्लब में ज्वाइन होना है तो डिस्क्रिप्शन में आपको ट्रेडर्स क्लब की एक लिंक मिल जाएगी theta gainers.in पे जा के आप उसको एक्सेस कर सकते हो, ज्वाइन हो सकते हो।
+- [3] (NiftyLivewithVivek|FmTxs3RePB0) There would have been a bit of price decay in that too.
+- [3] (wisetrader2020|FqnnQ44saGI) Harsh, call premiums are not decaying.
+- [3] (hiteshnanwanilive|Y8XIaSkuf7w) Now let’s see what time decay happens or what the market does.
+- [3] (unknown|6FWS70FLqs0) delta, theta and Vega jump because each
+- [3] (SEBIRegisteredNanditaRai|Fst5u92yOrA) Like the one I had everyone hold yesterday, there was a very good move in the morning, but the premium opened with decay.
+- [3] (NiftyLivewithVivek|Yn5wiCcbU04) Well friends, there is a lot of time decay in the premiums in today's trade as well.
+- [3] (ThetaGainers|YpGl4oJB2sE) Small Accounts Trading Strategy | How to Grow Small Accounts | NIFTY/BANKNIFTY | Theta Gainers | ThetaGainers
+- [3] (Trader_camohit|GTmDkw5zfg0) So you can see here that due to time decay, the price has already gone to the lower side.
+- [3] (THEOPTIONSCHOOLofficial|ZbPbzZJvrXQ) Indicating that every day theta will be quite good.
+- [3] (NiftyLivewithVivek|46R4LopXsOc) See, our entry was around here , but the market is at the same spot while our premium price has decayed by more than half.
+- [3] (ThetaGainers|Gh1Ov3X-8Ww) Swing Trading VS Day Trading | Which One Is Best For You | Theta Gainers  | English Subtitle | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|-WPNkQe7xAQ) Ma'am, I have shorted today but it is not decaying.
+- [3] (intradayartist|Zr3d0V7KLQE) Now, this trade of mine is running, and over there, see, I am enjoying the premium decay in Nifty.
+- [3] (ThetaGainers|H75naz3lJOg) Hybrid Strategy For Sensex Intraday | Sensex Strategy | Intraday Strategy | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|_7ZPODplm1s) My August Month Trade Adjustments Till Now | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) It means it has consolidated so much in this zone all day that we have seen decay in the premium.
+- [3] (SEBIRegisteredNanditaRai|HILz4SaM07Q) Put side decay is happening, but currently, call side premiums are decaying more.
+- [3] (ShankysTrading|HJmp70lfDAw) The decay is a very important issue right guys.
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) option selling, obviously theta, the
+- [3] (hiteshnanwanilive|aAkUY09g9jM) It is risky, the market isn't forming a bottom, premiums are decaying, India VIX is falling.
+- [3] (intradayartist|HTgkXTNm7yw) For the last few days, there was no premium decay, but look, today there was decent premium decay.
+- [3] (ThetaGainers|Hb59474DxE4) This means that theta gain has occurred appropriately.
+- [3] (hiteshnanwanilive|aAkUY09g9jM) Of course, time decay can happen, of course, the market can break higher, but it's not giving you an entry yet, right brother, simple matter.
+- [3] (Quantsapp|Hm0vRc1ycJI) Nifty Prediction | Vol Drops & Theta Pops: A Writer’s Delight!
+- [3] (ThetaGainers|a_B3sTTzK08) Follow Theta Gainers on Telegram.
+- [3] (SEBIRegisteredNanditaRai|6g7xown8hMY) It went down from where I took it, but, but the premium was decaying.
+- [3] (ThetaGainers|a_B3sTTzK08) Look at the change in theta with the IVs.
+- [3] (ThetaGainers|ahx8jcgaq4g) Banknifty Wednesday Trading Strategy | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) Bank Nifty, as per your volume profile, there is movement in PE, but still, there is decay in between.
+- [3] (Quantsapp|bL6Y91HPTEY) Volatility and Options Theta: Sands of Time | Quantsapp
+- [3] (ThetaGainers|bHH00_cD8FY) Poor Man's Covered Call Adjustments  | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (ThetaGainers|bv4DIg0dhSc) Nifty Strategy For January Month | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Ma'am, no movement now, just decay of premiums and brokerage charges.
+- [3] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Meaning, overall , put premiums have not decayed.
+- [3] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Ma'am , the premiums are just decaying.
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) Call is also giving you a decay.
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) Benefit is now the net premium starts decaying from both the side.
+- [3] (SEBIRegisteredNanditaRai|dExQj5W1v28) We got some decay in the writing.
+- [3] (SEBIRegisteredNanditaRai|dExQj5W1v28) Because there was absolutely no decay seen today.
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) Oh, see the premium decay, how much is it currently?
+- [3] (ThetaGainers|dpfSNPjWHNY) New STT Rules Explained | Every Trader Must Watch This | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|eSJnt3Vaf_I) So for now, we are getting decay in the premium.
+- [3] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) Obviously, it's a time decay strategy because ultimately, options are decaying assets, and with passing time, every time options keep on losing their value.
+- [3] (ThetaGainers|4QFQ3PnohEg) I am a little slow at the end It is very intense in the four and fifth days and Came here exactly at the end time exactly theta d becomes zero Because there is no theta left here Have a normal intrinsic value, you understand?
+- [3] (abhayvarn|0oIjwKSRLhI) How will it give you profit and how will it increase your loss or your range, whatever it is, let us see first of all, three things have become important here, till now we have named three terms, which ones are the first, Vicks Theta and Option Premium, now only this.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Either you start getting more theta or there is a change in Vega or Delta.
+- [3] (Quantsapp|f1dPqfLKacw) Delta, Theta aur Vega: Option Greeks Samjhe (Hindi) | Quantsapp | Quantsapp
+- [3] (BeingTraderOfficial|f6_c5zNnGsE) I have already discussed Delta and Theta.
+- [3] (unknown|7S16ZLJXn8c) much value left in theta, so it is not beneficial, so I saw people making money
+- [3] (tradehunter458|fmdcHwc80jE) Premium decay doesn't happen in crypto, brother.
+- [3] (ThetaGainers|fxCYkNn8HXM) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|gI5PaDCWJ-c) Now, for those who are new and watching this video for the first time, subscribe to Theta Gain on YouTube.
+- [3] (Trader_camohit|Juw7NWs2oHc) So, the premium decay that happens due to the move going against you is seen much less in this.
+- [3] (ThetaGainers|gMpsKjuOwyk) Small account Trading Strategy | weekly Trading | Low Risk Trading Strategy  | Theta Gainers | ThetaGainers
+- [3] (Trader_camohit|Juw7NWs2oHc) Since the delta will be higher, the price decay—suppose you have taken a call.
+- [3] (hiteshnanwanilive|gzKZnqUXpuU) Okay, there's a time decay in crypto, and it's very profitable, brother.
+- [3] (Quantsapp|KA3XTUpC8hQ) But the only benefit in this strategy is that we are getting rid of the theta decay.
+- [3] (Quantsapp|KA3XTUpC8hQ) So ultimately this strategy it will help us in getting rid of the Theta decay.
+- [3] (ThetaGainers|-2B8_QV1C3M) Covered Call For Regular Monthly Income | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|4bvjckmr3qY) How to book profit by algo trading in crypto  | @Theta Gainers #crypto #deltaexchange | ThetaGainers
+- [3] (ThetaGainers|4ghAjIZUTtE) SEBI Rejects Extension in Trading Hours   | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (unknown|7_dm5yh6RQ8) Premium decay is going to happen.
+- [3] (SEBIRegisteredNanditaRai|KBTf2w-1Cmo) So there has been some decay in the premiums as well.
+- [3] (unknown|iZ8gcdNx0j8) How to Increase Accuracy in Stock Market | Using Theta and Delta
+- [3] (ThetaGainers|il4xWfvp0t0) Fin Nifty Option Buying Strategy  | Theta Gainers | ThetaGainers
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) It is also important to see how much decay occurs.
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) How much time value is in this?
+- [3] (ThetaGainers|jFa1WZmgE4A) That's why it's important to pay attention to both delta and theta.
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) That's how it is, in low India VIX, calls have more time value and there's nothing in puts.
+- [3] (ThetaGainers|L5CFrgSK8wY) Intraday से बढ़िया पैसा बनाने वाली Best Strategy  | Delta Neutral Option Strategy | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|LBSyM7DwzIg) Live Swing Trading ETH and Gold Simple Strategy | Theta Gainers  | ThetaGainers
+- [3] (wisetrader2020|4sLhVZIjrlA) Since there is no issue of theta decay in futures.
+- [3] (ThetaGainers|7svFEaXKKH4) How To Use Cryptomaty Al Crypto Algos | Free Cryptomaty Algos |@cryptomaty | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|kdGIe6J194A) Hello everyone, welcome back to Theta Gainers again.
+- [3] (ThetaGainers|kdGIe6J194A) You just have to type Theta Gainers in your Telegram app.
+- [3] (ThetaGainers|km5E6q5X_Cw) It is not running on Theta Gainers.
+- [3] (BeingTraderOfficial|l1uxmq4uJ2E) In four-five minutes, such a drop in premium is a huge deal; personally, the option premium dropped as much as the index was falling because it was decaying.
+- [3] (ThetaGainers|LYszCYayLvw) Range Trading Strategy For Banknifty  | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) Don't take unnecessary risks, You might also face decay, right?
+- [3] (traddervvipul|Llysak_bKPg) They are available cheaply, so according to time value and volatility, you make money in out-of-the-money options.
+- [3] (learntradingwithkb|m0xvEXoSyKQ) Now next is Theta Theta is a time value What I mean by time value is that like I told you that options are two The parts are a premium, a time value, a plus wallet, the wallet t is v, vega.
+- [3] (learntradingwithkb|m0xvEXoSyKQ) Now let's assume that the price of our option is now that it will be expensive on Friday because it has more time value.
+- [3] (learntradingwithkb|m0xvEXoSyKQ) Keep a little safety margin in it because of time value.
+- [3] (ThetaGainers|M51L5OXN-E4) I will balance theta and I will control vega.
+- [3] (ThetaGainers|MBwcFpVTgJg) My Delta Neutral Algo | Full Intraday details | Intraday Trading  | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (unknown|mn4Ojw5Tno8) theta decay here, it’s called a gamma
+- [3] (SEBIRegisteredNanditaRai|mpIpFqZobpg) I also mentioned that the premiums actually had time decay.
+- [3] (unknown|n6IUZ1myDT4) understand the theta decays you don't
+- [3] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) It doesn't require as much margin as like naked option selling and theta is also in your favor.
+- [3] (learnwithmishan|nVxcy5g7hXI) So okay, the trade has already reached our target and there is too much decay here.
+- [3] (BeingTraderOfficial|nWPrKyZub1w) Meaning I am bullish and the market goes against me, but in that condition too, the loss will be small because I will benefit from the decay.
+- [3] (ThetaGainers|9IodHBgG8Z8) Hello everyone, welcome back to Theta Gainers again.
+- [3] (ThetaGainers|nwxm6LD04sI) My Bitcoin Option Selling Trade For November | Theta gainers | ThetaGainers
+- [3] (Quantsapp|4wH7f-tV8yU) So first there are four types of Greeks delta, theta, vega and the gamma.
+- [3] (wisetrader2020|oAU5kPM5UOI) Here there is potential for options to become three, four, five times; the risk of premium decay is obviously there.
+- [3] (NiftyLivewithVivek|NbdziXkvScY) The theta value is also low in this.
+- [3] (wisetrader2020|oAU5kPM5UOI) Premium decay hurts on low volatility days.
+- [3] (ThetaGainers|oP_oYRAzRHw) Those who want to follow the market live , what is happening in the market and what is not, they can follow Theta Gainers on Telegram.
+- [3] (ThetaGainers|9IodHBgG8Z8) So, how do we become theta gainers?
+- [3] (wisetrader2020|-agb3UHv4s0) In options, intrinsic value and time value .
+- [3] (SEBIRegisteredNanditaRai|O-6o8YEzFmA) My profit is still running in PE, but it is decaying a lot .
+- [3] (ThetaGainers|otBrruK1ozc) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|pIGwDbYzHWI) Futures trades are just as good here as options; in fact, futures might be even better because there's no tension about premium decay.
+- [3] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) Obviously, its theta is low as per the numbers.
+- [3] (SEBIRegisteredNanditaRai|pqG4r-27Kd8) So, there is definitely some decay somewhere.
+- [3] (TRADINGCAFEINDIA|ON_Og_6q48Q) See, let me do one thing, I think that theta decay, is an added advantage of an option seller.
+- [3] (TRADINGCAFEINDIA|ON_Og_6q48Q) So I would want that the time value gives me an added advantage But let's say overnight you get a news that a minister is going to announce something The market is opening in that zone itself.
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) One thing we need to understand is how the third part, i.e., Theta, works.
+- [3] (ThetaGainers|qCthtJ1neZU) How to Convert Intraday Trade To Positional For Higher Profits | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) Here, it's about the same because decay is happening everywhere.
+- [3] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) Ma'am, tell us, there is a huge decay in 'in the money' too, we are seeing decay these days, right?
+- [3] (unknown|OX77WaKYWyE) OPTION BUYING STRATEGY LOW THETA DECAY
+- [3] (ThetaGainers|rVwdsR81fpo) Option Selling Traders Club By Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|rWfUr8Aeuww) Now I have to manage premium decay, man.
+- [3] (wisetrader2020|rWfUr8Aeuww) In case the move doesn't come, the premium decay will compensate.
+- [3] (learntradingwithkb|9qZ3gimEQpY) Still, you will start seeing losses in your option price because the time value of that option is decreasing.
+- [3] (BeingTraderOfficial|rieGKXObXaI) Look at the in-the-money option we selected; the theta value was negligible, practically zero.
+- [3] (learnwithmishan|rqUd8Gw5QrA) The problem is that we are seeing a bit of decay here.
+- [3] (Quantsapp|3Eb8I1c6dX0) So here, sideways movement and theta decay are the major contributors in helping an option seller make money.
+- [3] (BeingTraderOfficial|s3RkzPyQV2Q) Because you have sold both calls and puts, and you get a huge benefit from theta.
+- [3] (THEOPTIONSCHOOLofficial|PTML3qHa6zE) So this definitely will be a slow decay because the month has just started.
+- [3] (ThetaGainers|sed29v-AvFI) Ironfly Option Selling Strategy | Basics of Options | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|AXQOIfp7sXI) Intraday Trading Strategy for Bitcoin and ETH| Theta Gainers | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Uh the sold call should give you very high premium a very high decay so that uh uh the trade is profitable.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) It gives me high decay also and it takes care of moves on employed volatility also.
+- [3] (TradingwithGroww|PhvkL2LR0Sg) That's one thing and second thing is IV decay of course.
+- [3] (TradingwithGroww|PhvkL2LR0Sg) Every day basis he's he's get he's getting the heat of the premium decay.
+- [3] (BeingTraderOfficial|sx4YJ8Tj8Fw) But doing it on Tuesday is quite good, and doing it on Wednesday is best because there is a very good theta decay there.
+- [3] (ThetaGainers|tI-SlBodbSE) How To Use RSI Indicator As A Trading Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (ThetaGainers|tQP7LQJQaaQ) Intraday Option Selling Strategy | Theta Gainers | ThetaGainers
+- [3] (Quantsapp|3Eb8I1c6dX0) Second, you will see theta decay, which is time decay.
+- [3] (hiteshnanwanilive|tYSfSe6e0Lg) It is falling well, that is why time decay is happening.
+- [3] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) So every day we expect okay, there will be some decay in option prices, which is known as theta.
+- [3] (wisetrader2020|tcXl5mYdmAM) That's why futures become important, as there's no issue of premium decay in futures.
+- [3] (SEBIRegisteredNanditaRai|tnZX1iZwnpw) So, there has been some decay in the premiums as well .
+- [3] (ThetaGainers|-OEwOy11f5w) Free Intraday Trading Strategy Indicator for NIFTY |  Theta Gainers | ThetaGainers
+- [3] (TradingwithGroww|QdHr34Ko_4M) So, the longer you hold with respect to an option, the higher the decay happens.
+- [3] (SEBIRegisteredNanditaRai|u6xtcBwLMzE) It is a combination of time value and intrinsic value.
+- [3] (ThetaGainers|u_CEsr1RKEA) You just need to search Theta Gainers in your Telegram application.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, what kind of decay is possible?
+- [3] (ThetaGainers|usNTfuyoxdc) India VIX Option Strategy | Intraday trading | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|BpK3E2ZGtbs) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|3MXtMNhi_bc) How I Traded in March During War Time | Real Strategy & Mindset 🔥 | Theta Gainers
+- [3] (THEOPTIONSCHOOLofficial|Qpw6Bx4dxLo) So it has not given us any decay because we have started the strategy in a very, very low VIX environment.
+- [3] (Quantsapp|-qUOjEDCdV0) Options Basics: Moneyness, Premium aur Theta Decay (Hindi) | Quantsapp | Quantsapp
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) P is high theta I low investment.
+- [3] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) But this is the only trade in which theta is positive.
+- [3] (TRADINGCAFEINDIA|5SWrM6ip1DE) So friends, this was the analysis for the whole week where we saw that for this big weekend, big players have actually built good positions on both sides, meaning call side and put side, so they can take the benefit of theta decay.
+- [3] (wisetrader2020|CU0eWQ8QbHA) It could be that it doesn't move tomorrow, stays flat, and the premium could decay gradually; this is the risk .
+- [3] (SEBIRegisteredNanditaRai|w_PJhTMPox8) I am finding decay stocks almost for stock option selling.
+- [3] (THEOPTIONSCHOOLofficial|wdSydD8R170) So, it's it's all a question of what is the difference in the decay between the sold position and the purchased position.
+- [3] (wisetrader2020|R8RYpRh_KCw) So on one side, options will multiply exponentially, and on the other, they will decay instantly, right?
+- [3] (THEOPTIONSCHOOLofficial|wdSydD8R170) My theta is increasing, I'm still okay with the trade.
+- [3] (ShankysTrading|woKvlDt568w) The decay will happen right now.
+- [3] (ShankysTrading|woKvlDt568w) The decay will happen right now.
+- [3] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) Otherwise, there wouldn't have been premium decay.
+- [3] (ThetaGainers|xJjyWi5cO8Q) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (TradingwithGroww|y7Jg6vLkNSU) Option Greeks Explained In Detail: Delta Theta Gamma And Vega | Option Trading For Beginners | TradingwithGroww
+- [3] (learnwithmishan|yKaLti-uYxc) But the decay here has been way too much.
+- [3] (learnwithmishan|yScIwrjhgLY) People will tell you many things like it's theta decay.
+- [3] (unknown|yVrM-1FdPRA) this decay for [laughter] your trader
+- [3] (TradingwithGroww|ybRdZNf7zHE) There are many fantastic models developed uh which can automatically create theta profiles and those can be used to efficiently uh bias your uh volatility smile volatility curves.
+- [3] (ThetaGainers|RqNZkVIM-8M) Tested in Hindi | Option Selling | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|CsHhtVrsIkg) Only Intraday Strategy You Need As A Beginner | Theta Gainers | ThetaGainers
+- [3] (TradingwithGroww|ybRdZNf7zHE) So modeling a theta profile is essentially the same as automatically moving your IV uh according to how much move is priced in in that time period.
+- [3] (ThetaGainers|ycalBVuvJPo) Best Strategy To trade banknifty  | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|yiQE3qVpBuc) See how much of a big decay has been seen in both call and put options right now.
+- [3] (Quantsapp|ys6Qhf8n3fw) Now in time value there are three types of components which come along.
+- [3] (Quantsapp|ys6Qhf8n3fw) So all these three parameters like three components which is time to maturity, volatility and interest rate, they combine and create a time value of money for option.
+- [3] (Quantsapp|ys6Qhf8n3fw) Now coming to the last part which is premium So premium is very simple Intrinsic value plus the time value of money.
+- [3] (Quantsapp|SDk738Ft6Xs) So the theta which is getting decayed, it would be compensated by two legs instead of one.
+- [3] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) Uh sir market is not gone up to the promised that up to that level sir that's why time value is totally zero become zero out of money.
+- [3] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) You see options are basically decaying assets.
+- [3] (tradehunter458|zd5wGv3d-xM) So does it provide exchange rate data from real-time value or is it fixed?
+- [3] (Quantsapp|zoLAarcrjow) What is Theta?&nbsp; Theta is decay in option premium because of passage&nbsp;&nbsp; of time.
+- [3] (ThetaGainers|zIKyxY9wK3E) Intraday Trading Strategy For Banknifty and Nifty | Theta Gainers | ThetaGainers
+- [3] (intradayartist|Sm0rMXTdGGQ) Friends, being an option seller, I am eating up the premium decay there, and here I am eating food to fill my stomach.
+- [3] (ShankysTrading|3haLG2KC9bY) So now this bulb has okay that means all will not decay.
+- [3] (intradayartist|1NAgpf5gIOI) This is what we call premium decay.
+- [3] (unknown|T__n_OANVMc) but you know time value decay is a very
+- [3] (unknown|T__n_OANVMc) days, the decrease in time value will be
+- [3] (unknown|T__n_OANVMc) Time value affects both call and
+- [3] (SEBIRegisteredNanditaRai|Te1PJPDd9i0) We are already seeing decay in the premiums.
+- [3] (learntradingwithkb|ULE9UGk-ntE) Theta is our enemy because Delta means the more movement there is, the more our premium will increase.
+- [3] (unknown|5duf8z1o3NQ) intrinsic value and time value.
+- [3] (unknown|5duf8z1o3NQ) intrinsic value plus time value.
+- [3] (wisetrader2020|3kZ8ylktIIg) The put will also see premium decay.
+- [3] (ThetaGainers|ELmqM-mGKlo) Option Buying and Selling Intraday Strategy For Nifty | Best Risk Reward | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) We have also seen a very good decay.
+- [3] (hiteshnanwanilive|V6rHcN8DvSs) It's just that our put is experiencing time decay .
+- [3] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) Yes, the decay was a bit low, but yes, you are in profit.
+- [3] (unknown|5duf8z1o3NQ) time values from the last two um
+- [3] (SEBIRegisteredNanditaRai|EpieN3MtfPs) Ma'am, the premiums are decaying very fast.
+- [3] (TRADINGCAFEINDIA|VUHBaOmxRyk) There is activity happening on every other front , and that is through IV and theta erosion.
+- [3] (ThetaGainers|VeWGvZrbB7c) How Much Capital You Need For Option Selling | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|3oAWEaqEwV0) Zero To Hero Trade Karne Ka Sahi Tareeka | Sensex Option Trading | Theta Gainers | ThetaGainers
+- [3] (unknown|5duf8z1o3NQ) Time value is the entire option
+- [3] (hiteshnanwanilive|F7mOJv6e048) The Call will stay firm because India VIX is low, but the Put will face more time decay.
+- [3] (hiteshnanwanilive|F7mOJv6e048) Now , the premium also undergoes time decay .
+- [3] (ThetaGainers|Vq-zpuRUJXY) There is a problem with this, someone look now, it happens I am the one with theta gain, now I am the one who runs.
+- [3] (unknown|5duf8z1o3NQ) intrinsic value and time value.
+- [3] (unknown|5duf8z1o3NQ) right, the time value decreases.
+- [3] (ThetaGainers|WBGwNX0K9w4) NIFTY Hybrid Option Selling Strategy | Intraday | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (learnwithmishan|FQIyNu-KP5M) Oh, the decay has started, the decay has started.
+- [3] (learnwithmishan|FQIyNu-KP5M) The decay is happening , that’s a different matter.
+- [3] (Quantsapp|WcepjCyT5uw) Whether the market moves down or goes sideways causing theta decay.
+- [3] (ThetaGainers|FQh34oM8U8g) So you can join Theta Gainers on Telegram.
+- [3] (hiteshnanwanilive|X-X4sZelTa4) Unnecessary time decay, which isn't even there.
+- [3] (iofshindi|FRyN8g8hfKA) There will be no Theta problem.
+- [3] (hiteshnanwanilive|X-X4sZelTa4) So the in-the-money premiums I have opened don't have any major time value or time decay.
+- [3] (Quantsapp|3vAc3cX70Og) Option Strategy: Exploiting Guts, Risk & Decay || Quantsapp | Quantsapp
+- [3] (ThetaGainers|FT2vr-bIIVo) My Next Week Plan To Trade BankNifty In This Volatility | Theta Gainers | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|XrkNVRwXvPU) तो, यह बहुत महत्वपूर्ण है कि ठीक है, हमें उन सभी चीजों का ध्यान रखना होगा कि क्या मैं बाहर निकलने में सक्षम हूं, क्या मुझे क्षय (decay) मिल रहा है, क्या थोड़ी शांति है या नहीं, क्या ट्रेड में बहुत अधिक जोखिम है, क्या मेरी पूंजी की आवश्यकता की गणना सटीक है या नहीं।
+- [3] (POWEROFSTOCKSBySubasish|5pyMPE_5pbw) There will be theta-decay, which is known as the time factor and you will face loss.
+- [3] (TradingwithGroww|3xOnQ0E8zF8) So, his this thing is, "I want to make money from the option decay." So, all he's doing and the it willing to accept the risk so that market is going to reward him for the risk he's taking.
+- [3] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) So, the risk in buying naked puts is huge time decay on daily basis.
+- [3] (unknown|YSux7rtMo9k) Nobody understands time value of
+- [3] (Trader_camohit|G9rz8vIa1Fo) You don't need to give much buffer here, and anyway, since you are selling here, premium decay will already work in your favor.
+- [3] (ThetaGainers|GC-KoW7wUTo) Wednesday Bank Nifty Option Trading Strategy  | Theta Gainers | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|ZbPbzZJvrXQ) Obviously, the theta decay will be much higher from now onwards.
+- [3] (ThetaGainers|ZGkz9CTI2KE) Inside Bar In Banknifty | Theta Gainers  | English Subtitle | ThetaGainers
+- [3] (BeingTraderOfficial|ZygjdSd5sdg) time value in option how to calculate | BeingTraderOfficial
+- [3] (BeingTraderOfficial|ZygjdSd5sdg) intrinsic value and time value of options ।।
+- [3] (unknown|HEKs61EK-5Y) direction, on time value, and whatnot,
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Otherwise, there wouldn't have been premium decay.
+- [3] (SEBIRegisteredNanditaRai|_ZbwsIxEmP4) We got a good decay in selling today.
+- [3] (SEBIRegisteredNanditaRai|HILz4SaM07Q) We got good decay there as well.
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) There is some premium decay in options for it, so that has become a big hassle because it has become so stuck, so stuck that the premium has decayed.
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) buying, the same theta, the time decay
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) Look, on this day, you get a little less theta.
+- [3] (hiteshnanwanilive|aAkUY09g9jM) My only problem here is with the time decay.
+- [3] (hiteshnanwanilive|aAkUY09g9jM) There are chances of time decay which makes it look risky, otherwise, the trade is quite nice.
+- [3] (ThetaGainers|Hb59474DxE4) Theta Gain was going on since morning that is Clear clear on that ok done ok many people Will ask what platform is this basically?
+- [3] (ThetaGainers|a_B3sTTzK08) So welcome back to Theta Gainers.
+- [3] (ThetaGainers|a_B3sTTzK08) What will happen now, theta increased?
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) So yes, we have actually seen heavy decay in Jio Finance right now.
+- [3] (TRADINGCAFEINDIA|HpMk0CZG0do) Now, you are going to lose a huge along with the theta decay, that is number one.
+- [3] (ThetaGainers|2MYDhkl3EEM) The market is stuck in a sideways area, and premiums are dropping on both the call and put sides due to theta decay.
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Now look, even in stock options today, we've had a decay.
+- [3] (ThetaGainers|a_hDAZp_rXE) Trending Move Expected In Banknifty on Tuesday | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|6g7xown8hMY) Okay ma'am, I took crude yesterday, sold it, but the premium was decaying a lot.
+- [3] (intradayartist|78rRBDkj9cY) Because my tooth's stop-loss was hit; it had completely decayed.
+- [3] (ThetaGainers|ac2nVAiBOks) Bank nifty Strategy For Tomorrow | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|bH28XRnGDik) Overall, those who did option writing in call options must have received good decay there.
+- [3] (ThetaGainers|I-YkWPDy_Zo) What Is Algo Trading  | Theta Gainers | English Subtitle | @AlgoRooms | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|bYIlyV0wj0U) We got good decay in selling today.
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) What kind of theta I want from what kind of investment I'm doing?
+- [3] (ThetaGainers|6o3G01indU8) NIFTY Weekly Trading | Small Account Growing Challange | Theta Gainers
+- [3] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Where is your premium decaying ?
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) Put is also giving you a decay.
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) Your decay is much faster in weekly trades.
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) There's a decay on call side also.
+- [3] (ThetaGainers|IbBVdsqIcOc) | Nifty | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|cq-LP4K2AHU) send them here to Theta Gainers to
+- [3] (ThetaGainers|IeLWBj5-c5A) Most Volatile Market | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|dExQj5W1v28) In my opinion, we didn't get much more decay than that in it either.
+- [3] (tradehunter458|diqnoxNvowE) So does it provide exchange rate data from real-time values or is it fixed?
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) There has been a quite significant decay in call options.
+- [3] (wisetrader2020|711gkQyvxWI) You don't have to worry about timing or premium decay in futures.
+- [3] (SEBIRegisteredNanditaRai|eSJnt3Vaf_I) We have seen quite a good decay as well.
+- [3] (wisetrader2020|J71Fg2dXpd8) The decay will be a bit slower in that.
+- [3] (Quantsapp|eZ1n2NKDMDE) Option Greeks for Beginners: Delta, Theta, Vega (Marathi) | Quantsapp | Quantsapp
+- [3] (ShankysTrading|epAiv08QC9E) Put premium has to decay na, decay nahi ho raha hai.
+- [3] (ShankysTrading|epAiv08QC9E) Main matlab put decay nahi हो रहा है.
+- [3] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) Sharma says uh theta decays faster.
+- [3] (BeingTraderOfficial|JNYERHXnLPc) You won't have any issues with theta decay or anything else.
+- [3] (ThetaGainers|J_W5DSshVqM) Range Bound Trading Starts From Tomorrow | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (thetraderoomsss|f36ki-zqJak) Option Greeks Explained In Simple Word- Theta Delta Gamma Vega | Stock Market | @The Trade Room | thetraderoomsss
+- [3] (SEBIRegisteredNanditaRai|JaGEU1lD5nc) There is a lot of decay in premiums.
+- [3] (BeingTraderOfficial|f6_c5zNnGsE) I have already uploaded videos on Delta and Theta.
+- [3] (tradehunter458|fmdcHwc80jE) Premium decay only happens in options trading.
+- [3] (wisetrader2020|gKx5K69a2o0) This is why futures, there is no tension of premium decay with futures.
+- [3] (wisetrader2020|gKx5K69a2o0) There is no burden of premium decay.
+- [3] (unknown|7_dm5yh6RQ8) because you will also get premium decay, Saturday and Sunday holidays are coming,
+- [3] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) So one can wait in the trade without much stress as compared to naked call option where the theta decay was very high.
+- [3] (intradayartist|gkTts8aVsJQ) The premium decayed here, and that is exactly what I wanted.
+- [3] (wisetrader2020|gyTvUM7W5Rk) There will be time value, and due to volatility, premiums shoot up.
+- [3] (Quantsapp|KA3XTUpC8hQ) So theta is time value of money where in each and every passing day this option which we have bought, its value will keep on decreasing, it will keep on decaying.
+- [3] (wisetrader2020|-agb3UHv4s0) How to check Delta, Vega, Theta?
+- [3] (unknown|7_dm5yh6RQ8) Yes, the theta will go away, so what will happen according to that,
+- [3] (iofshindi|hMdaS8ceKgI) Time decay in the call and time decay in the put, so you will suffer a loss on both.
+- [3] (Quantsapp|KA3XTUpC8hQ) So even we are getting the premium out of the theta decay.
+- [3] (wisetrader2020|hx6str6RflY) The risk is that the premium will decay.
+- [3] (SEBIRegisteredNanditaRai|KBTf2w-1Cmo) There is decay in the premiums , but we did get a little bit.
+- [3] (ThetaGainers|2c3nD6RcLj4) My August Month Trade with Logic | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|KEs6tmMirmc) I was also getting that feeling today, that it shouldn't decay.
+- [3] (ThetaGainers|idVYRMhGhBU) My October Month Trade Adjustments | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|Ka_z6NqYKSA) How To Handle Volatility | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|jCjVjCTsKKo) Right now, decay is so high that for in-the-money or at-the-money, I am only giving you five delta trades myself.
+- [3] (ThetaGainers|jFa1WZmgE4A) So, without wasting much time, those who are brand new and watching 'Theta Gainers' videos for the first time, and are related to option selling, they can follow 'Theta Gainers ' on Telegram and YouTube.
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) Why is there so much time value in calls but zero in puts?
+- [3] (ThetaGainers|jFa1WZmgE4A) You can join Theta Gainers on Telegram here.
+- [3] (abhayvarn|0oIjwKSRLhI) Theta is more, which means the premium is going to be more.
+- [3] (ShankysTrading|k7F2OfDPrGg) Somebody will tell that we have to just see option Greek, this one, theta, beta, gamma.
+- [3] (ShankysTrading|k7F2OfDPrGg) So, you don't need any theta, beta, gamma, or any, you know, like IV this way and all.
+- [3] (unknown|kKWplalZzuA) and quite a significant decay has
+- [3] (ThetaGainers|LBSyM7DwzIg) I have placed the Multicoin Renko Theta Gainers here for now.
+- [3] (Quantsapp|kbe0DE_UIjM) Option Selling Strategy beyond Theta Nifty, Banknifty, Finnifty | Quantsapp
+- [3] (wisetrader2020|4sLhVZIjrlA) There is no risk of time premium decay.
+- [3] (ThetaGainers|2g5N5k47JuA) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (abhayvarn|0oIjwKSRLhI) What will everyone say that Theta etc.
+- [3] (SEBIRegisteredNanditaRai|8KdJRi8YpFo) There is premium decay in Sensex.
+- [3] (Quantsapp|l1x9E3Zut3Q) Option Writing Beyond Theta: Analytical Approach (Hindi) | Quantsapp | Quantsapp
+- [3] (traddervvipul|Llysak_bKPg) Yes , sir, I'm not talking about time value .
+- [3] (THEOPTIONSCHOOLofficial|lQHP4rQlLnI) purchase all has not decayed much.
+- [3] (ThetaGainers|lWqOYxQXCjE) Intraday options trading setup for monday  | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|LoOwAGkHOvQ) You will find premium decay in Sensex in the morning.
+- [3] (THEOPTIONSCHOOLofficial|8YWLz7Pk3es) Theta obviously is negative in this state because we are selling two lots but buying three lots.
+- [3] (SEBIRegisteredNanditaRai|8kz-uHqrciQ) You will get it tomorrow, you will get the decay in the morning.
+- [3] (BeingTraderOfficial|m7VjH23uLKU) positional greeks | option greeks in hindi | theta decay | option trading | BeingTraderOfficial
+- [3] (SEBIRegisteredNanditaRai|mICyWV01H5o) The reason for this is theta decay.
+- [3] (SEBIRegisteredNanditaRai|mICyWV01H5o) Theta is the option's time decay factor , which shows how much the option's value drops each day.
+- [3] (ThetaGainers|2f4EEUYsIMg) Intraday Options Trading in Bitcoin Options | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|mpIpFqZobpg) I told you, there has been time decay in the premiums.
+- [3] (THEOPTIONSCHOOLofficial|nDsMsFYsedQ) We all know that odds of making money are pretty good in option selling basically because of theta decay.
+- [3] (Quantsapp|4wH7f-tV8yU) There is only time value of money left in that particular option.
+- [3] (wisetrader2020|MfjMeKy9ZIg) There's no burden of premium decay.
+- [3] (ThetaGainers|nbNaZaxrTTI) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (Quantsapp|4wH7f-tV8yU) So options they are having a time value of money along with them, right?
+- [3] (THEOPTIONSCHOOLofficial|Mx2CVA90-6o) delta, theta, vega, you can join our
+- [3] (ThetaGainers|N5dAnOHehsM) What is Index Management | Theta Gainers | ThetaGainers
+- [3] (Quantsapp|4wH7f-tV8yU) So practically what is second Greek which is theta.
+- [3] (wisetrader2020|oAU5kPM5UOI) They are also working a bit on a strategy builder so that real-time values will be visible.
+- [3] (learnwithmishan|NOQBHk1HSGQ) This is called price divergence; the index hasn't fallen that much, but the price has decayed more.
+- [3] (wisetrader2020|oAU5kPM5UOI) There are writing positions on both sides, so whatever I get from the premium decay, I will get.
+- [3] (THEOPTIONSCHOOLofficial|NcZB4y0VyXw) What I have done is I have increased the speed of decay in my account.
+- [3] (SEBIRegisteredNanditaRai|ob5hrP7GXHE) Yes, Jio has opened slightly down, premium decay.
+- [3] (wisetrader2020|olJCvPj8ApQ) The premium could gradually decay like this ; that is the risk.
+- [3] (wisetrader2020|olJCvPj8ApQ) So, what you have to do is manage the risk of premium decay.
+- [3] (NiftyLivewithVivek|OG0mydbYd8I) Otherwise, there might be some time decay today.
+- [3] (TradingwithGroww|oyGMdGWMP6c) What is Delta, Theta, Gamma and Vega ?
+- [3] (ThetaGainers|9Zmiz8xyPSU) Nifty Weekly Range For Next Week | With Data Explained | Theta Gainers | ThetaGainers
+- [3] (ThetaGainers|OHpSXV6viX0) Most Volatile Market For Intraday Traders| Theta Gainers | English Subtitle | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|pXEPgWQlQ60) So, definitely, weekly monthly has a much higher theta, so it can give me quick profits.
+- [3] (SEBIRegisteredNanditaRai|pqG4r-27Kd8) We won't carry those targets now because, in some way, you have seen decay in the premium.
+- [3] (SEBIRegisteredNanditaRai|pqG4r-27Kd8) The big targets we were expecting, we won't be able to reach those now because there is already some theta decay in the premiums, right?
+- [3] (THEOPTIONSCHOOLofficial|9lV9U8ywFMo) The theta decay will start playing in your favor.
+- [3] (Quantsapp|4wH7f-tV8yU) That is for sure due to the time value of money due to the theta decay.
+- [3] (TRADINGCAFEINDIA|ON_Og_6q48Q) They think that option prices with respect to theta are going to go down.
+- [3] (SEBIRegisteredNanditaRai|q69gDJ5fpG0) Overall, those who did option writing, there is good decay in call options as well.
+- [3] (ThetaGainers|qBymJKxjK6I) Volatile Week Trade Plan For Nifty and Banknifty | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|qbBOohiPKfg) Its time value is higher so it is expensive.
+- [3] (ThetaGainers|qdxmpwLYq0g) In The Money Option Selling Trading Strategy | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|114i6f2BtBM) So, there this we have so many times we have seen and that the decay in the next week options is also pretty pretty good.
+- [3] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) Yes, in-the-money is seeing a lot of decay these days.
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) Theta, which is the third factor, also goes against us.
+- [3] (Quantsapp|4wH7f-tV8yU) So in simple layman's term, what is theta?
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) That is, the influence of Theta.
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) So here, we need to understand the Theta effect.
+- [3] (SEBIRegisteredNanditaRai|ObBuHPHZOaA) You will get premium decay in Sensex in the morning.
+- [3] (wisetrader2020|rcKukycnxUA) Of course, it doesn't consider the time value.
+- [3] (THEOPTIONSCHOOLofficial|POzg30fJQsA) But see the difference in theta.
+- [3] (wisetrader2020|sBTfK29-Ov8) Especially in cryptos, you get premium decay benefits daily.
+- [3] (SEBIRegisteredNanditaRai|sE0BBfNbfeY) That is dependent on the time and Theta .
+- [3] (hiteshnanwanilive|PXRy9JWwXm0) It will fall further and time decay will happen .
+- [3] (ThetaGainers|sh9YLABCgHs) hello everyone welcome to theta gainers again today the market has caused a lot of trouble.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So this is I will say this is highest theta decay strategy.
+- [3] (ThetaGainers|57a1dixbtb4) You might not make money in futures here, but your option would have decayed.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) as a combination to some other strategies wherein it is not reducing your theta.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) It reduces your Vega to an extent but it start reduces your theta drastically.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) This is a trade which is a positive theta and positive Vega.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So the decay part gets your profitability gets it.
+- [3] (TradingwithGroww|PhvkL2LR0Sg) Some of the moves may offset uh the the uh the decay comes in.
+- [3] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) So traders with less capital uh end up buying end up uh with buying of options and buying of options it's very difficult to get uh consistent returns with buying of options because basically options are decaying assets.
+- [3] (SEBIRegisteredNanditaRai|PsuvQOP2riQ) Ma'am, time decay seems quite high.
+- [3] (SEBIRegisteredNanditaRai|PsuvQOP2riQ) Neither buyers nor sellers are able to make a profit due to theta decay.
+- [3] (ThetaGainers|tXC5hWlmVg4) NIFTY Weekly Trading | New Trade Execution | Theta Gainers | ThetaGainers
+- [3] (hiteshnanwanilive|tYSfSe6e0Lg) The call's time value is a bit higher compared to the puts.
+- [3] (THEOPTIONSCHOOLofficial|tbaVN7z2kpA) You are getting a theta benefit also, you are getting a vega benefit also.
+- [3] (wisetrader2020|tcXl5mYdmAM) There is just the risk of premium decay.
+- [3] (SEBIRegisteredNanditaRai|tnZX1iZwnpw) Yes, there is decay in premiums.
+- [3] (ThetaGainers|QFw5EBXqmag) How to Find Multibagger Stocks❓🔥| Simple Strategy for Big Profits‼️💰 | Theta gainers | ThetaGainers
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Time decay means options are decaying assets.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) So, with time there will be some decay in the value of the option.
+- [3] (TradingwithGroww|QdHr34Ko_4M) So, the more you wait for the direction to go in your favor, obviously, the more decay happens, the more money you lose as an option buyer.
+- [3] (ThetaGainers|uGoNkUWrPZ8) unki jaise wo month start hoga na, uska theta decay utna hi tej badhta chala jayega, to humein thoda sa pehle se kaam karna hai, jisse kya hoga ki humein wo theta jo credit hai wo jyada mile.
+- [3] (TradingwithGroww|QdHr34Ko_4M) So, obviously the premium will also slowly decay.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Some things are made for longer time periods because it is dependent on theta decay.
+- [3] (POWEROFSTOCKSBySubasish|vXXU33qohnU) So these premium gets decayed very quickly
+- [3] (THEOPTIONSCHOOLofficial|veYgwYiOQHA) क्योंकि बुल कॉल स्प्रेड में डिके (decay) का हिस्सा नेकेड कॉल खरीदारी की तुलना में उतना नुकसानदेह नहीं होता।
+- [3] (SEBIRegisteredNanditaRai|CBPDS2lAlDU) Our premium hasn't decayed that much because I gave it to you from the dip, okay.
+- [3] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) So the thing which is decaying very fast is sold and the thing which is decaying very slow is purchased obviously.
+- [3] (THEOPTIONSCHOOLofficial|w0n9osMYR0w) One thing is decaying very fast, other thing is decaying very slow.
+- [3] (SEBIRegisteredNanditaRai|w0r2RJULEmg) There is no problem with premium decay or anything.
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) So for that first strategy is very very conservative strategy and obviously uh decay is very less.
+- [3] (ThetaGainers|wXKg99kqFHk) Intraday Option Trading Strategy For Nifty and Sensex | Theta Gainers | ThetaGainers
+- [3] (wisetrader2020|R8RYpRh_KCw) So the decay process will start, it just depends on the intensity of the move.
+- [3] (ShankysTrading|woKvlDt568w) So the decay will happen right now.
+- [3] (TRADINGCAFEINDIA|RUhi2BVoKzU) Theta erosion or basically premium erosion is decreasing there.
+- [3] (wisetrader2020|CU0eWQ8QbHA) Second step is to manage the risk of premium decay in this .
+- [3] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) The option premium has decayed a bit, so that has become a big issue because it got so stuck, it got so stuck that its premium decayed.
+- [3] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) So yes, actually we have seen heavy decay in Jio Finance.
+- [3] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) Due to consolidation, we have seen decay here.
+- [3] (learnwithmishan|yKaLti-uYxc) That is why we are seeing so much decay here.
+- [3] (wisetrader2020|CU0eWQ8QbHA) The important point is there is no tension about premium decay.
+- [3] (Quantsapp|RciuPRvhxI8) So each and every passing day this strategy will keep on decaying.
+- [3] (TradingwithGroww|ybRdZNf7zHE) Uh we know that even the theta decays over the weekends as well, right?
+- [3] (TradingwithGroww|ybRdZNf7zHE) So I think what you're trying to say is that in these kind of cases the directional impact is more than probably the theta decay bet which these guys might get.
+- [3] (TradingwithGroww|ybRdZNf7zHE) So uh a higher theta profile means there is a higher uh sorry a higher theta decay means that there is a higher probability of an IV move in that time period.
+- [3] (TradingwithGroww|ybRdZNf7zHE) maximum Vega position, maximum delta, maximum theta, maximum loss, maximum position, maximum position strike wise.
+- [3] (ThetaGainers|yd0MMzJVTCA) Directional and Non Directional Setup For Tomorrow  | Theta Gainers | ThetaGainers
+- [3] (BeingTraderOfficial|CW_aRNH9YDk) intrinsic value and time value of options | time value in options trading | being trader | in hindi | BeingTraderOfficial
+- [3] (SEBIRegisteredNanditaRai|yiQE3qVpBuc) There has been a huge decay in the call options.
+- [3] (Quantsapp|ys6Qhf8n3fw) The other one is time value of money.
+- [3] (Quantsapp|ys6Qhf8n3fw) So first one is time to maturity So as we all know that options are a wasting asset each and every passing day options price will get reduced due to the time value of money left in it.
+- [3] (Quantsapp|ys6Qhf8n3fw) That is my time value of money left in my option.
+- [3] (Quantsapp|SDk738Ft6Xs) So I would say that the only drawback of it is wherein although my risk is limited, but each and every passing day, my theta decay is going to happen to my put option as well.
+- [3] (Quantsapp|SDk738Ft6Xs) The time value of money is getting decayed.
+- [3] (abhayvarn|zHVyrlUdq9I) What does theta tell us about the time value of money.
+- [3] (abhayvarn|zHVyrlUdq9I) What was the component of Theta at that time?
+- [3] (BeingTraderOfficial|DFHb0x1tDyo) what is theta in options | option theta explained by being trader | how theta affect options | | BeingTraderOfficial
+- [3] (wisetrader2020|zONtBYL4gE8) You will get it at a slightly higher time value.
+- [3] (BeingTraderOfficial|zs8pNAlx8PE) This means that whether the market is doing well or not, we continue to benefit from theta decay.
+- [3] (wisetrader2020|DH4EbTYd1So) Where did the guy talking about premium decay go?
+- [3] (ThetaGainers|-JikT8sXfVo) How I Plan My Intraday Trading Strategy Everyday  | Theta Gainers | ThetaGainers
+- [3] (unknown|T__n_OANVMc) understanding of time value of options
+- [3] (unknown|T__n_OANVMc) you remember exactly time value decay,
+- [3] (unknown|T__n_OANVMc) time value, there's no such [music]
+- [3] (unknown|T__n_OANVMc) to time value, doesn't matter whether
+- [3] (ThetaGainers|UPzAQz5oA_A) Your Theta will provide a little coverage.
+- [3] (hiteshnanwanilive|UZd_zkUYr34) Right now, only time decay is happening in Nifty.
+- [3] (unknown|5duf8z1o3NQ) this case is coming from time value
+- [3] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) So let's see, we are currently getting decay in the premium.
+- [3] (SEBIRegisteredNanditaRai|EpieN3MtfPs) Yes, Jio has opened a bit low, premium decay .
+- [3] (ThetaGainers|EpGnG5KxGRI) Nifty Analysis || Theta Gainers | ThetaGainers
+- [3] (unknown|5duf8z1o3NQ) is intrinsic value plus time value.
+- [3] (ThetaGainers|W9XsPmeB2So) Wheel Option Strategy | The Investors Strategy | Theta Gainers | ThetaGainers
+- [3] (unknown|5duf8z1o3NQ) options have the same time value.
+- [3] (ThetaGainers|X0ObIL6VTz0) Ultimate Guide To Options Trading | Beginner to Advanced Level | MASTER CLASS | Theta Gainers | | ThetaGainers
+- [3] (unknown|5mnwWOtgys0) is a time value stocks key you know
+- [3] (SEBIRegisteredNanditaRai|X6teerozE7Y) There is an attempt to trigger stop-losses by decaying the premium.
+- [3] (THEOPTIONSCHOOLofficial|XrkNVRwXvPU) फिर, पीओपी (POP) और डिके (Decay)।
+- [3] (unknown|HEKs61EK-5Y) underlying, time value, IV, etc.
+- [3] (SEBIRegisteredNanditaRai|_A0k-Aotln4) Our premium hasn't decayed much because I gave it to you from a significant dip.
+- [3] (SEBIRegisteredNanditaRai|_ZbwsIxEmP4) Yes, we got a good decay in selling today, which was for the put option.
+- [3] (THEOPTIONSCHOOLofficial|aAOd3ZIyyZA) time decay is your friend, but in option
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) The maximum amount of theta decay occurs on Wednesday.
+- [3] (hiteshnanwanilive|aAkUY09g9jM) The decay we are getting means the call isn't moving, while the put keeps hitting new lows.
+- [3] (ThetaGainers|a_B3sTTzK08) The theta rate of both of them will increase significantly.
+- [3] (ThetaGainers|a_B3sTTzK08) The theta decay rate will increase rapidly.
+- [3] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) That's why decay, STT, margin increase, and margin rules are all killing the retailers.
+- [3] (ThetaGainers|HvDnTbpI2Ck) | Jio Coin | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|bYIlyV0wj0U) Yes, we got good decay in selling today for the put option.
+- [3] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) There is decay there too, but not as much.
+- [3] (ThetaGainers|cgzuk-Bq9xk) | Theta Gainers Explained | ThetaGainers
+- [3] (ThetaGainers|JSRIpkHfjUA) Weekly Ironfly Option Strategy | Theta Decay  | Theta Gainers
+- [3] (wisetrader2020|7Xfk6lOCy6g) There is no tension about premium decay , what else do you need?
+- [3] (ThetaGainers|4QFQ3PnohEg) What's the reason because you don't have theta?
+- [3] (intradayartist|f8kiRWcQoMY) So, there was no premium decay happening here either.
+- [3] (tradehunter458|fmdcHwc80jE) Sir, does premium decay happen in crypto?
+- [3] (intradayartist|gkTts8aVsJQ) Today, we are not seeing any premium decay on the call side.
+- [3] (hiteshnanwanilive|gzKZnqUXpuU) Time decay in crypto is in options.
+- [3] (SEBIRegisteredNanditaRai|-WPNkQe7xAQ) Yes, I don't know why today, premiums generally decay on Fridays, we get decay on Fridays and Mondays, but we haven't seen the decay today.
+- [3] (wisetrader2020|iPodUJAgxMM) There is no tension of premium decay.
+- [3] (SEBIRegisteredNanditaRai|KBTf2w-1Cmo) We even got profit from the decay.
+- [3] (unknown|in754fXQkWw) on account of the time value of money
+- [3] (ThetaGainers|4hsDt0mtCBs) Weekly Analysis Of Banknifty | Intraday | Theta Gainers | ThetaGainers
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) You absolutely can, but since it's a call, the decay will be higher.
+- [3] (ThetaGainers|kXIQe2Bxtk0) Shocking NSE Circular | Lot Size Changes | Theta Gainers | English Subtitle | ThetaGainers
+- [3] (unknown|kmYXItkzyv8) is that the premium erodes at a much faster rate than the time value
+- [3] (traddervvipul|Llysak_bKPg) Time value is the most important factor.
+- [3] (ThetaGainers|8OP3yrSsGoI) इस Swing Trading Strategy से बनेगा मोटा पैसा🔥☝️ | Theta Gainers | ThetaGainers
+- [3] (SEBIRegisteredNanditaRai|8KdJRi8YpFo) We got a pretty good decay in Sensex yesterday , you know.
+- [3] (unknown|8dRTdrpIJaw) [Laughter] Whenever that theta increases again, I
+- [3] (SEBIRegisteredNanditaRai|8kz-uHqrciQ) Yes, you can carry it forward, you will get a decay.
+- [3] (SEBIRegisteredNanditaRai|mICyWV01H5o) Theta Decay The Silent Killer | How Theta Decay Works In Options Trading | SEBIRegisteredNanditaRai
+- [3] (ThetaGainers|MBwcFpVTgJg) from to end Hello Everyone Welcome Back to Theta Gainers Again and today is the most important video and Many people asked me about this video.
+- [3] (ThetaGainers|MBwcFpVTgJg) Let me make it very clear, this is not a strategy No delta neutral meaning what i Only the delta between the call and put I want to neutralize and in the market wanna stay till my el goes And I want to gain theta from this thing.
+- [3] (Trader_camohit|8yTWUpV9Y68) There must have been some premium decay in that.
+- [3] (ThetaGainers|9IodHBgG8Z8) You can also follow Theta Gainers directly on Instagram.
+- [3] (wisetrader2020|olJCvPj8ApQ) The risk here is premium decay, right?
+- [3] (wisetrader2020|rWfUr8Aeuww) There's no risk of time decay or premium decay in that.
+- [3] (BeingTraderOfficial|A8AQ5UR1s44) intrinsic and time value of options | intrinsic value in hindi | time value in options trading | BeingTraderOfficial
+- [3] (ThetaGainers|57a1dixbtb4) The easiest way is to join the Theta Gain Telegram.
+- [3] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) So it's a it's the only positive Vega trade which I find which is a positive vega trade and a positive theta trade.
+- [3] (hiteshnanwanilive|PXRy9JWwXm0) There will be good time decay tomorrow.
+- [3] (THEOPTIONSCHOOLofficial|Q2E4nnX9uM4) The number one being the theta is maximum for this day.
+- [3] (hiteshnanwanilive|tYSfSe6e0Lg) Okay, fine , because these small premiums will have more time decay.
+- [3] (Quantsapp|3Eb8I1c6dX0) Theta decay works every second, every minute, and because of this theta decay , they make a profit there.
+- [3] (ThetaGainers|tv1dB_z118s) |  August Setup  | Theta Gainers | ThetaGainers
+- [3] (BeingTraderOfficial|QhfEm5SMduQ) time value in options trading | how to calculate theta decay options | option theta | option greeks | BeingTraderOfficial
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) The time value will drop here, as the calls are very expensive.
+- [3] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Theta decay will take its own time to come.
+- [3] (learntradingwithkb|CNH8JRT5b6c) The price of our option moves on the basis of the same price because what is in our option is made of two things, one is premium, second is time value, so the premium is calculated, the difference.
+- [3] (learntradingwithkb|CNH8JRT5b6c) Time Value of Option Pay IV of Option How does Pay IV impact?
+- [3] (THEOPTIONSCHOOLofficial|R2oVnfSm5i0) Now you can create very high theta strategies for weekly monthly combinations but the combination which I showed you was uh sort of a monthly monthly combination.
+- [3] (learntradingwithkb|CNH8JRT5b6c) The time value of the option will increase and our option premium will become expensive.
+- [3] (Quantsapp|RCDnNTGAThQ) | Learn Delta, Theta, Vega, Gamma | (Hindi) | Quantsapp
+- [3] (TRADINGCAFEINDIA|5SWrM6ip1DE) Well friends, whenever a big weekend is coming up, the sellers or the big players, the smart money, build their positions from both sides so that they can get the maximum benefit of theta decay.
+- [3] (wisetrader2020|CU0eWQ8QbHA) So, this, there is a risk of premium decay here, right?
+- [3] (wisetrader2020|CU0eWQ8QbHA) So, what needs to be done here is to manage the risk of premium decay.
+- [3] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) So yes, we have seen, you know, decay in Jio Finance, okay, as well as in HindZinc, but wait till closing, I will update you.
+- [3] (ThetaGainers|S09RnVo_T2U) Safe Option Strategies on Bitcoin//Etherium | Theta Gainers | ThetaGainers
