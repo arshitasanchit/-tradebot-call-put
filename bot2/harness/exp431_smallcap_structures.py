@@ -50,6 +50,7 @@ def main():
 
     res = {"S1_bullcall_spread": [], "S2_bearput_spread_gapdown": [], "S3_otm_ce_dipbuy": [],
            "S4_expiryday_straddle": []}
+    dip_done = set()
     for mp in sorted(glob.glob(os.path.join(OPT_DIR, "banknifty_options_2023_*.csv.gz"))):
         df = pd.read_csv(mp)
         df["day"] = pd.to_datetime(df["Date"]).dt.date
@@ -91,6 +92,23 @@ def main():
                     res["S1_bullcall_spread"].append(
                         LOT * ((atm_ce_out - atm_ce_in) - (x2 - e2))
                         - spread_cost(atm_ce_in, x2, 0, 0))
+            dz5 = (day_rng < rng_med).reindex(spot5.index).fillna(False)
+            sd5 = spot5[spot5["day"] == d]
+            dipm = (sd5["close"] <= so * 0.997) & dz5[sd5.index] \
+                & (sd5.index.hour * 60 + sd5.index.minute >= 585) & (sd5.index.hour * 60 + sd5.index.minute <= 870)
+            if up300 is not None and dipm.any() and d not in dip_done:
+                dip_done.add(d)
+                first_dip = sd5[dipm].index[0]
+                nxt = sd5[sd5.index > first_dip].index[:2]
+                if len(nxt) >= 1:
+                    tstr = nxt[0].strftime("%H:%M:%S")
+                    gu = g[g["strike"] == up300]
+                    eu = gu[(gu["cp"] == "CE") & (gu["Time"] >= tstr)]
+                    xu = gu[(gu["cp"] == "CE") & (gu["Time"] >= "15:20:00") & (gu["Time"] <= "15:29:59")]
+                    if not eu.empty and not xu.empty:
+                        e3, x3 = eu["Close"].iloc[0], xu["Close"].iloc[0]
+                        res["S3_otm_ce_dipbuy"].append(
+                            LOT * (x3 - e3) - (BROK + EXCH * (e3 + x3) + STT_SELL * x3) * (1 + GST))
             gapd = gap.get(d)
             if gapd is not None and gapd <= -0.003 and atm_pe_in and atm_pe_out and dn300 is not None:
                 gd_ = g[g["strike"] == dn300]

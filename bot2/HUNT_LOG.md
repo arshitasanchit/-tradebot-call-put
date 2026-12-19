@@ -42,3 +42,12 @@
 - YT corpus mine (India options tinka, aligned with scans): gap-down x89 (31 files), expiry-day x56 (24), hedge x148 (50) — community bhi gap-down + expiry + hedge pe hai.
 - VERDICT: Sirf S2 candidate bacha — "gap-down din bear-put spread" (intraday 09:20→15:25). 12y intraday data nahi hai islie intraday-level verify IMPOSSIBLE; EOD-proxy verify next round. Multiple-testing note.
 - Files: exp431_smallcap_structures.py + exp431_smallcap_structures.json + exp431_yt_options_mine.json.
+
+## exp432: S2 VERIFY (12y EOD proxy, 450 gap-down din) + S3 FIX — OPTIONS MAP COMPLETE
+- V1 ATM PE overnight after gap-down: +Rs104/din avg, wr 38.2% (n=450) — tail fat dono taraf (−16k/+37k, 1-lot ATM).
+- **V1b put SPREAD (ATM buy/−300 sell) overnight: +Rs62/din avg, wr 44.3%, min −Rs1,942, max +Rs3,371, p5 −Rs1,453 — 12y total +Rs27.9k/1lot, debit-only = AFFORDABLE. S2 ka 2023 profile (+Rs98/din, −2,174/+3,148) se consistent.**
+- V1c ATM CE control: −Rs238/din — direction control PASS (gap-down ke baad puts>calls, 12y).
+- S3 (fix + rerun): dip-day +300 CE buy, n=124, +Rs110/din, wr 31.5%, max loss −Rs1,135 — mild positive, small max-loss (cheap leg). exp431 n=0 wiring-miss ab FIXED.
+- OPTIONS MAP FINAL (Bot 2, 4 rounds exp429-432): theta-sellers jeette (12y, margin-heavy) | buy-side mostly dead | AFFORDABLE CANDIDATES: (1) gap-down bear-put spread [S2/V1b, dono timeframe positive], (2) dip-day OTM CE buy [S3/T3 family, cheap-loss-cap]. Ye CANDIDATES hain, proven bot NAHI — multiple-testing (~18 structures tested), 1-min premium data sirf 2023 ka.
+- NEXT (user-side haath): live-paper (Angel One/broker), ya aur intraday premium years ka data-hunt. Options price-space ka honest exploration COMPLETE.
+- Files: exp432_s2_verify.py + exp432_s2_verify.json; exp431 rerun updated.

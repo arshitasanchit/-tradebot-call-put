@@ -16,7 +16,12 @@
   "max_rs": 3148.38
  },
  "S3_otm_ce_dipbuy": {
-  "n": 0
+  "n": 124,
+  "total_rs": 13607.2,
+  "avg_rs": 109.74,
+  "wr": 0.315,
+  "min_rs": -1134.61,
+  "max_rs": 6210.74
  },
  "S4_expiryday_straddle": {
   "n": 49,
