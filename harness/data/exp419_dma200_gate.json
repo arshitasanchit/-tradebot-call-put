@@ -1,0 +1,39 @@
+{
+  "exp": "exp419_dma200_gate",
+  "candidate": "DMA200 gate: block NEW entries when prev-day SPY close < 200DMA (causal, full-history daily CSV precompute — HARNESS_DMA_CSV, worker knob dma200_block default-off EXACT-safe)",
+  "date": "2026-12-18",
+  "trigger": "user brainstorm 'bot ko better karne wali possibilities' — ranked #4 (rule12/200DMA daily-series proof on bot's own trades; HUNT_LOG idea 'bot ke signals pe 200DMA position-sizer')",
+  "surgery": {
+    "file": "harness/exp189_batch.py",
+    "knob": "dma200_block (bool, default False)",
+    "design": "gated days precomputed from harness/data/spy_daily_1996_2026_yahoo.csv.gz full history: day d gated iff closes[i-1] < mean(closes[i-200:i]) (prev-day close vs 200DMA ending prev day — causal)",
+    "self_caught_bug": "v1 used per-chunk day_stats closes — 60d window (~61 days) / 10y chunk (21 days) me 200DMA kabhi ban hi nahi sakta tha = gate silently never fires = FALSE no-effect. Root-cause fix: full-history CSV precompute (VIX/GEX pattern). MAHA-SEEKH #21 candidate."
+  },
+  "exact_gate": {
+    "official_60d_off": "94t +2132.40 / 57.4% / dd -237.35 (STATE post-exp358 EXACT baseline — reproduced)",
+    "canonical_off": "13t +2073.28 / 76.9% / dd -17.73 (official_stack — reproduced)",
+    "note": "CHECKPOINT ke purane '101t +6203.68' references pre-exp358 history hain; current authoritative baseline = 94t +2132.40"
+  },
+  "official_60d": {
+    "base": "94t +2132.40 dd -237.35",
+    "dma200_on": "92t +1361.18 dd -237.98",
+    "blocked": 2,
+    "blocked_pnl_total": -771.22,
+    "verdict": "dono blocked = WINNERS; prong-1 (official no-harm) FAIL; n=2 noise-band par sign negative"
+  },
+  "y10": {
+    "base": {"trades": 4149, "net": 13315.66, "era": {"pre2022": 5553, "post2022": 7763}, "worst_chunk_dd": -435.73},
+    "dma200": {"trades": 4149 - 72, "net": 10808.38, "era": {"pre2022": 5234, "post2022": 5575}, "worst_chunk_dd": -397.47},
+    "delta": {"net": -2507.28, "blocked": 72, "blocked_avg_pnl": 34.82, "pre": -319, "post": -2188, "dd": "+38 better (−397 vs −436) par moot"}
+  },
+  "bake_bar_5_5": {
+    "p1_official_no_harm": "FAIL (-771.22)",
+    "p2_10y_better": "FAIL (-2507.28)",
+    "p3_both_era": "FAIL (pre -319, post -2188)",
+    "p4_worstdd_no_worse": "PASS (moot)",
+    "p5_tests_hindsight": "n/a — killed at p1-p3"
+  },
+  "verdict": "NO BAKE — 200DMA daily-stat engine ke apne mean-reversion entries par transfer nahi hota: below-200DMA days = wahi days jahan bot ka dip-buying edge rehta hai; blocked 72 trades avg +34.82 PROFITABLE. AUDIT-R != ENGINE-R 6th confirm (daily population stat vs engine-selected population). rule12/200DMA candidate TERMINAL on bot's own series — HUNT_LOG idea 'bot × 200DMA position-sizer' bhi isi data se covered (block = extreme sizer).",
+  "files": ["harness/exp189_batch.py (dma200_block knob)", "harness/data/exp419_dma200_gate.json"],
+  "baseline_untouched": true
+}

@@ -7845,3 +7845,11 @@ PCR: SPY EOD chains (2008-2025) ke volume se APNA put/call ratio banaya (4,514 d
 MA 50/200 cross: +429.6% 25y (6.39% CAGR, dd −33.9) — honorable #3. Turtle 20/55 +71% ❌. Sector rotation top-2: +23.5% ❌. Abraham ATR trend: +198.5% ❌. Connors 3-5-10: +258% (dd −18.9, dd-reducer only) ❌. RSI2+VIX<20: +58.4% ❌. Power hour: −15.6% ❌. Dual-mom IEF fetch bug — retest pending.
 **HUNT_LOG.md repo-root me bana — autopilot ka running ledger (tested/failed/pending/queue). Series total: 22 systems, ZERO beats bot.**
 Rigs: harness/exp387_hunt.py; data: harness/data/exp387_round{A,B}.json
+
+## [exp419] DMA200 GATE — bot ke apne trades pe 200DMA block — NO BAKE TERMINAL (2026-12-18)
+- Trigger: user brainstorm ranked candidate (rule12/200DMA proof on bot's own trades). Surgery: exp189_batch.py worker knob `dma200_block` (default-off EXACT-safe) — gated days FULL-history daily CSV (spy_daily_1996_2026_yahoo.csv.gz) se precompute, causal (prev-day close < 200DMA of closes ending prev day), env HARNESS_DMA_CSV.
+- **MAHA-SEEKH #21 (self-caught)**: v1 per-chunk day_stats se 200DMA banata tha — 60d (~61 din)/10y chunk (21 din) me 200-day window kabhi nahi banta = gate silently never fires = FALSE no-effect. Fix: full-history CSV precompute (VIX/GEX pattern). Doctrine: daily-context features hamesha full-history source se — chunk-local rolling windows false-neutral banate hain.
+- EXACT gate: off 94t +2132.40/57.4%/−237.35 (post-exp358 baseline) + canonical 13t +2073.28/76.9%/−17.73 dono reproduced ✓. (Purane "101t +6203.68" refs = pre-exp358 history.)
+- Official 60d ON: 92t +1361.18 — 2 blocked = WINNERS (−771.22), prong-1 FAIL.
+- 10y 120 chunks: base 4149t +13,315.66 (pre +5,553/post +7,763, worstDD −435.73) vs dma200 4077t +10,808.38 (pre +5,234/post +5,575, worstDD −397.47) = **net −2,507.28, dono era worse**, 72 blocked avg +34.82 PROFITABLE. dd thoda better (−397) par moot (winner-shrinking illusion family).
+- **VERDICT: NO BAKE — TERMINAL.** 200DMA stat below-200DMA days pe bot ke dip-buying edge ko hi kaata (AUDIT-R != ENGINE-R 6th confirm). rule12/200DMA gate + HUNT_LOG idea 'bot × 200DMA position-sizer' CLOSED isi data se (block = extreme sizer). Baseline UNTOUCHED. Files: exp419_dma200_gate.json.
