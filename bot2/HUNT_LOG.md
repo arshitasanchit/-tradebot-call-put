@@ -150,3 +150,10 @@
 - Ravi Bhatt masterclass: expiry din = volatility high = risk+reward dono high; overnight theta ek din ka pura; intraday buying > carry.
 - Internet (cited): SEBI FY22-24 = 93% losers ₹1.8L cr | Zerodha NIFTY decay test = 30% morning/22% midday/~48% AFTERNOON collapse | Ni-Pearson-Poteshman JFE-2005 = expiry closes strike pe cluster (pinning proven, India me 35-45% within-50pts = weak) | 0DTE = MM net gamma predicts intraday vol; last-hour gamma cascades.
 - Output: bot2/harness/data/exp441_knowledge.md — 4 profit engines (theta/gamma/pinning/vol-crush), buyer ke sirf 3 raaste, exp441 test-design: T5 morning-momentum, T6 afternoon-lottery, T7 pin-measure (apne 10y data pe), entry-window slicing + 13:00 time-stop variants.
+
+## exp441b: YOUTUBE VAULT FULL MINING — A-to-Z, kuch na bacha ✅
+- User order: saara YouTube deep-learning, jab tak naya na mile autopilot.
+- 1,672 transcripts scanned → 230 options-heavy → 169 rule-bearing SAB reviewed (889 rule-sentences extracted). 1,442 non-options files = verified noise.
+- 12 NAYE concepts (N1-N12): condition-triggered entry (time-algo trap), gap-day 9:35 delay, structural exits (Supertrend/trail/70-30), OI-momentum (Kaggle data me per-minute OI HAI → T8 naya test), 25% tight SL, last-1.5h vol spike, range-trap filter, expiry longer-moves, event IV-crush, Hunmagenius expiry-rotation, ICT note-only, Jane Street opening-engineering caution.
+- Output: exp441b_yt_adeep.md — FINAL 8-test matrix (T1-T8) × entry variants × exit variants × filters, pre-registered (multiple-testing guard).
+- Vault status: EXHAUSTED for options/expiry content.
