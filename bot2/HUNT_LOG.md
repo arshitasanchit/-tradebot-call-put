@@ -253,3 +253,11 @@
 - **Muqabla SACH:** dhan pe BASE breakout ne HAR SAAL ULTA se zyada kamaya (e.g. NIFTY 2024: ₹2,531 vs ₹1,439; 2025: ₹5,309 vs ₹4,406; SENSEX 2025: ₹4,753 vs ₹4,006).
 - **Verdict unchanged:** ULTA-10 = positive-but-second-best; FAILED CONFIRM khada. Breakout primary.
 - Numbers: data/exp445_results.json + data/exp445B_results.json se year-group; full trades dono jsonl me.
+
+## exp445D — "DONO DUKAN" combo (user idea: breakout + ULTA ek din me dono)
+- **Test:** same din BASE breakout + W1-10 ULTA dono trade (aggregation, no new parameter). Overlap check entry/exit times se.
+- **TWIST (timing):** ULTA signal breakout se PEHLE aata hai (kaggle 455/455 din overlap; dhan 199/210). Matlab "pehli dukan ka profit doosri me lagao" nahi chalega — ULTA ki dukan SUBAH pehle khulti hai, breakout baad me. Saath me chalana = double capital chahiye.
+- **P&L SACH (agar dono chala sako):** kaggle combo ₹1,467/din vs BASE akela ₹695/din (2.1x); dhan combo ₹4,488/din vs ₹2,527/din (1.8x). Combo total: kaggle ₹7.08L vs ₹3.16L; dhan ₹9.90L vs ₹5.31L (2020-26, full costs, lot-fixed).
+- **Kadwa:** kaggle me 54% dino pe DONO trade loss hue (244/455) — combo ke drawdown din gehre hote hai. ULTA akela BASE se kam/din kamata hai, par ADD karne pe total badhta hai (positive expectancy additive).
+- **Verdict:** DONO DUKAN = total-profit me jeet (2x), par (1) capital 2x chahiye (₹7k pe tight), (2) saath-loss din aam hai. Rule-candidate: "capital ho to breakout + ULTA dono, capital kam to sirf breakout". Paper-trade observation me ULTA timing confirm karna hoga (rolling-mark stale limitation).
+- Files: exp445_trades.jsonl + exp445B_trades.jsonl aggregation (inline).
