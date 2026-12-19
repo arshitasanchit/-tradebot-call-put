@@ -25,3 +25,20 @@
 - ₹5-7k REALITY: ATM straddle buy ~Rs8-15k capital; short straddle margin ~Rs1.2L+ — dono is capital se out of reach. Ye structural Sach hai, signal nahi.
 - Multiple-testing note: 4 pre-registered tests, scan-only, 1-year data.
 - Files: bot2/harness/exp429_premium_backtest.py + exp429_premium_backtest.json. Bot 1 UNTOUCHED.
+
+## exp430: 12y EOD VERIFY (straddle family, 2015-2026, 2,459 overnight days) — 2023 PATTERN CONFIRMED
+- E1 short ATM straddle (overnight, front-month): avg +Rs187/din, wr 68.2%, total +Rs4.6L/12y-1lot — par min −Rs41,405/din, p5 −Rs4,466 (negative skew, gap-risk).
+- E2 long: mirror loss. E3 short OTM±200 strangle: +Rs200/din, wr 71.4%, min −Rs39,983, p5 −Rs3,849.
+- E4 expiry-split: n=2 anomaly (front-month detection quirk) — INCONCLUSIVE, data-quirk noted.
+- VERDICT: India me vol-risk-premium SHORT-side me hai (12y confirm), par (a) overnight gap-risk structural (SPY IC-intraday rule ke jaisa lesson), (b) margin Rs1.2L+ = small-capital impossible. Ye India ka "reality" hai — theta sellers jeette hain, buyers harte hain (12y, dono era).
+- MAHA-SEEKH: pkill self-kill repeat (#20) — bracket-trick se avoid; O(n²) day-scan → groupby fix (load discipline).
+- Files: exp430_eod12y_verify.py + exp430_eod12y_verify.json.
+
+## exp431: CHHOTE-CAPITAL (₹5-7k) BUY-SIDE STRUCTURES (2023 1-min) + YT OPTIONS MINE
+- S1 bull-call spread daily: −Rs103/din, wr 41.6% (theta+costs jeet gaye) DEAD.
+- S2 bear-put spread gap-down din: **+Rs98/din avg, wr 44.2%, n=77, max loss −Rs2,174, max win +Rs3,148** — debit-only (~Rs2-4k capital) = AFFORDABLE. Mild positive, 1-saal caveat, n<50% wr.
+- S3 OTM dip-buy: n=0 (script wiring miss — honest note, next round fix).
+- S4 expiry-day straddle buy: −Rs84/din DEAD.
+- YT corpus mine (India options tinka, aligned with scans): gap-down x89 (31 files), expiry-day x56 (24), hedge x148 (50) — community bhi gap-down + expiry + hedge pe hai.
+- VERDICT: Sirf S2 candidate bacha — "gap-down din bear-put spread" (intraday 09:20→15:25). 12y intraday data nahi hai islie intraday-level verify IMPOSSIBLE; EOD-proxy verify next round. Multiple-testing note.
+- Files: exp431_smallcap_structures.py + exp431_smallcap_structures.json + exp431_yt_options_mine.json.

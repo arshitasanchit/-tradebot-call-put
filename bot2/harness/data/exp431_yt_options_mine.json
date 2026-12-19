@@ -1,0 +1,42 @@
+{
+ "straddle_sell": {
+  "mentions": 11,
+  "files": 8,
+  "example": "yVrM-1FdPRA.txt"
+ },
+ "strangle_sell": {
+  "mentions": 5,
+  "files": 4,
+  "example": "XQHqRpwIfdU.txt"
+ },
+ "bull_call_spread": {
+  "mentions": 1,
+  "files": 1,
+  "example": "I2VKxnyDF30.txt"
+ },
+ "bear_put_spread": {
+  "mentions": 1,
+  "files": 1,
+  "example": "I2VKxnyDF30.txt"
+ },
+ "gap_down": {
+  "mentions": 89,
+  "files": 31,
+  "example": "_dL-7CZUGZ8.txt"
+ },
+ "expiry_day": {
+  "mentions": 56,
+  "files": 24,
+  "example": "HUuYdLCcXwo.txt"
+ },
+ "otm_buy": {
+  "mentions": 5,
+  "files": 5,
+  "example": "5duf8z1o3NQ.txt"
+ },
+ "hedge": {
+  "mentions": 148,
+  "files": 50,
+  "example": "Mx2CVA90-6o.txt"
+ }
+}
