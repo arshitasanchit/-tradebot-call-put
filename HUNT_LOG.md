@@ -304,3 +304,12 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - 10y (120 chunks): base 4149t +13,315.66 (pre +5,553/post +7,763, worstDD −435.73) vs dma200 4077t +10,808.38 (pre +5,234/post +5,575, worstDD −397.47) = net −2,507.28, dono era worse, 72 blocked trades avg +34.82 PROFITABLE.
 - VERDICT: **NO BAKE — TERMINAL**. 200DMA daily-stat bot ke mean-reversion population par transfer nahi hota: below-200DMA days = wahi din jahan dip-buying edge rehta hai. AUDIT-R != ENGINE-R 6th confirm. rule12/200DMA + 'bot × 200DMA position-sizer' dono candidates isi data se CLOSED (block = extreme position-sizer).
 - Results: harness/data/exp419_dma200_gate.json. Baseline UNTOUCHED. Tests +2 (60d ON + 10y ON vs EXACT base).
+
+## exp420: META-LABELING PILOT (AFML) — bot ke apne 4,149 trades pe — NO-EDGE (positive proof)
+- Trigger: user brainstorm #2 — AFML (BOOK#6) kabhi apply nahi hua tha. Doctrine followed: primary=bot, meta-model=sirf trade/no-trade; PURGED 5-fold time-series CV (1-day embargo); boosting avoid, logreg+shallow-tree.
+- Data: engine ke apne 120-chunk STATE-CARRY pipeline se 4,149 trades extract (EXACT count ✓, total +13,315.61), 24 ENTRY-CAUSAL features (side/tod/pdchg/entry-flags/dow/prev-VIX/VIX-pctl/DMA200/gap/pcchg). Exit-info (bars/reason/peak) EXCLUDED — look-ahead zero.
+- Result (purged OOS): LogReg log-loss 0.6890 vs base 0.6909 = lift +0.0019, AUC 0.548 ~ coin-flip. Tree-d4: lift −0.0076 (WORSE than base), AUC 0.526. FI diffuse (tod 0.19/m15 0.31/opbelow 0.08 — koi stable dominant feature nahi).
+- Impact sim (scan-stage): har threshold pe cut-set PROFIT carry karta hai (th0.5: 2,681 cut, 44.5% winners, +10,924 cut; net 13,316→2,392; dd −529 better par moot = winner-beheading illusion).
+- VERDICT: **NO-EDGE** — entry-causal features v1 me per-trade outcome ka signal absent; residual = intraday path noise. Bot ki few-huge-winners anatomy: jo filter 1/3 trades kaate, wo tail (winners) behead karta hai. SETU BRIDGE-PENDING: (a) intraday-path features (VWAP/day-HL distance, velocity, bars-into-day), (b) IV features (K5-I2), (c) side-specific models — har bridge naya trial.
+- Multiple-testing sach: 2 models × 4 thresholds = 8 trials is round me; koi bhi AUC>0.55 nahi — selection bias ka risk hi nahi bana.
+- Files: harness/exp420_metalabel.py + exp420_metalabel_results.json. Baseline UNTOUCHED. Discipline: chunkkit (extract = engine chunk pipeline staged; koi standalone sim bina run_state_carry(verify=True) nahi).

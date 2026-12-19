@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp419",
+ "last_exp": "exp420",
  "next_exp": "exp413",
- "last_round_name": "exp419-dma200-gate",
+ "last_round_name": "exp420-metalabel-pilot",
  "last_round_commit": "db841db",
  "last_housekeeping": "exp383: watchman-gate on IC REJECTED — skip -$42k, half -$21k, dd worse; fat premium > extra move (MAHA-SEEKH #6: premise-truth != trade-edge); IC pure + engine separate = final config",
  "official_baseline": {
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "exp419 DONE (dma200 gate NO BAKE TERMINAL). Next options: (1) meta-labeling AFML pilot on bot 10y trade log (user brainstorm #2), (2) IV/HV long-side gate K5-I2 2.0x apply-test (#3), (3) watchlist batch re-verify (#6), (4) live ops bot+IC relaunch (Alpaca keys user se). Series ~55,820,846 tested, 0 beats.",
+ "next_action": "exp420 DONE (meta-labeling pilot NO-EDGE, purged-CV positive proof). Bridge options: (a) intraday-path features at entry (VWAP/day-HL distance, velocity, bars-into-day), (b) IV/HV features K5-I2 apply-test, (c) side-specific meta-models, (d) watchlist batch re-verify, (e) live ops relaunch (Alpaca keys user se). Series ~55.8M+4,149 filter-trialed, 0 beats.",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
@@ -653,6 +653,7 @@
   "order_prefix": "icpaper- (bot se alag)"
  },
  "notes": {
-  "note_exp419": "exp419 dma200_block knob (default-off EXACT-safe): full-history causal 200DMA gate. 60d 2 blocked=-771; 10y 72 blocked avg +34.82, net -2507, dono-era worse = NO BAKE TERMINAL. MAHA-SEEKH #21: chunk-local 200DMA false-neutral trap (200DMA needs 200 prior closes — chunk me kabhi nahi banta) -> full-history CSV precompute. AUDIT-R!=ENGINE-R 6th confirm. rule12 + bot-x-200DMA-sizer CLOSED."
+  "note_exp419": "exp419 dma200_block knob (default-off EXACT-safe): full-history causal 200DMA gate. 60d 2 blocked=-771; 10y 72 blocked avg +34.82, net -2507, dono-era worse = NO BAKE TERMINAL. MAHA-SEEKH #21: chunk-local 200DMA false-neutral trap (200DMA needs 200 prior closes — chunk me kabhi nahi banta) -> full-history CSV precompute. AUDIT-R!=ENGINE-R 6th confirm. rule12 + bot-x-200DMA-sizer CLOSED.",
+  "note_exp420": "AFML meta-labeling pilot: 24 entry-causal feats, PURGED 5-fold CV. LogReg AUC 0.548/tree 0.526 = NO signal; cut-sets profit-beary = winner-beheading. AFML formally applied + closed with positive proof; bridges queued."
  }
 }
