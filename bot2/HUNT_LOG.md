@@ -321,3 +321,13 @@
   6. **PREMIUM:** cheap-premium = sabse kharab (+₹66/₹73), rich = best (+₹1,168) — din ke move ke baad hi premium banta hai (lookahead element).
 - **NAYA CANDIDATE (live, no-lookahead):** entry ke waqt spot-vs-open direction se alignment filter (din abhi tak upar hai to sirf CE signals, neeche to sirf PE) — retrospection version itna strong hai ki live-version test karna hi padega (exp451 candidate).
 - Files: exp450.py, data/exp450_trades.jsonl (2,602), data/exp450_causes.json, data/exp450_progress.jsonl.
+
+## exp451 — LIVE direction-alignment filter (exp450 cause #4 ka no-lookahead version)
+- **Design:** CE sirf jab spot >= open*(1+thr), PE sirf jab spot <= open*(1-thr); thr = 0/0.1%/0.25% pre-registered. BASE vs filtered, X4, full costs.
+- **RESULT — FAIL:**
+  - L1-0: BASE ke barabar-barabar (0 veto — breakout khud hi aligned hota hai; CE break = price upar).
+  - L1-0.1: vetoed 58/57 trades ka BASE mean +₹307/+₹951 (positive!) — skip = NIFTY −₹17.8k, BN −₹54.2k.
+  - L1-0.25: kept mean high (+₹549) par total collapse — vetoed din +₹355/+₹1,106 de rahe the. NIFTY −₹46.2k, BN −₹117.2k.
+- **Kyun fail:** retrospective cause-map pura DIN ka direction janta tha; live version sirf "abhi tak" janta hai — aur veto hone wale counter-trend trades bhi chhota-positive kamate hai. Breakout signal me direction-alignment pehle se built-in hai (upar ka break = taakat).
+- **Verdict:** exp450 ka cause #4 = knowledge, live-rule nahi. Alignment filter DEAD. System v2 unchanged.
+- Files: exp451.py, data/exp451_trades.jsonl (1,485), data/exp451_results.json, data/exp451_progress.jsonl.
