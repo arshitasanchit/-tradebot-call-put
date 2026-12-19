@@ -70,3 +70,53 @@ Sirf index nahi — SAB expiry instruments check kiye:
 **FINAL HUKUM:** Bot 2 sirf TUESDAY + THURSDAY trade karega. Baaki din = data/plan/review. Naye fixed king days ka koi legal raasta nahi bacha (SEBI single-weekly rule) — ye FINAL hai, fantasy nahi.
 
 Sources: quantsapp.com/expiry-calendar, quantpower.tech/fo-expiry-calendar, nseindia.com (currency contract specs), algotest.in/blog/mcx-expiry-dates, groww.in/blog/f-and-o-monthly-expiry.
+
+---
+
+# 🏆 SYSTEM v2 — FINAL TESTED RULES (exp441f + exp442, 10-SAAL BACKTEST VERIFIED)
+_Ye rules 845 king days, 3 data sources, 3 instruments, 2017-2026 pe test ho chuke hai. Koi baad-me badalna = curve-fitting = MANA._
+
+## PLAY #1: BREAKOUT KING (main play — sabse robust, 12/12 era-cells positive)
+```
+DIN: sirf king day (NIFTY=TUESDAY, SENSEX=THURSDAY in 2026)
+STEP 1: 9:15-9:45 ka high = BOX-Upar, low = BOX-Neeche
+STEP 2: 9:45 ke baad pehla 5-min CLOSE jo box se bahar ho:
+        upar close = ATM CE kharido | neeche close = ATM PE kharido
+STEP 3: EXIT (pehla jo lage):
+        (a) premium DOUBLE hua -> becho
+        (b) premium wapas entry-price (C2C) pe aaya -> niklo (chhota nuksan)
+        (c) 15:25 -> square-off (kabhi 15:15 ke baad naya kuch nahi)
+STEP 4: RE-ENTRY (max 3 trades/din):
+        exit ke baad NAYA box = pichle 30 min ka high-low
+        window 09:50-14:30; fir wahi STEP 2-3
+STEP 5: 15:15-15:30 = sab positions band. Din khatam.
+```
+- Tested: +₹441/#1, +₹397/#2, +₹357/#3 per trade (NIFTY 1-lot avg, full costs)
+- Win-rate: 41% @2x target | 62% @1.5x target (chhota account: 1.5x use karo)
+
+## PLAY #2: GAP-DOWN GADDAR v2 (secondary — sirf NIFTY, sirf bear regime)
+```
+SIRF JAB: gap-down <= -0.3% AND NIFTY kal 50-DMA ke NEECHE band hua
+ACTION: 09:20 pe ATM PE buy, exit 15:25 (ya X4 rules)
+```
+- Tested: +₹686 (kaggle) / +₹1,663 (dhan). Bull regime me FAIL — bina filter MAT khelna.
+
+## 💰 POSITION SIZING (dynamic lots — user ka idea, E9 tested)
+```
+LOTS = min(3, floor(capital / (premium x lot_size)))
+Premium sasta ho = zyada lot. Median expiry-day ATM premium: NIFTY Rs38, BN Rs123.
+Sim (2020-24, full costs): Rs7,000 -> Rs7.8 lakh (NIFTY) / Rs19 lakh (BN).
+```
+
+## ❌ DEAD PLAYS (proof-failed — KABHI mat khelna)
+- DIP KA DANA (dip-CE) | Straddle buy | Deep-OTM lottery | Afternoon lottery
+- Prev-day direction se aaj ka side decide karna (E8: inconsistent)
+- BANKNIFTY naked 1-trade (X4 ke saath hi bacha hai)
+
+## 📊 MINIMUM CAPITAL
+- Rs7,000 = minimum viable (poora stream fit)
+- Rs500-2,000 = LOCKED OUT (ATM unaffordable; jo afford hoga wo losing play)
+
+## 📜 PURANE ARMS ka status
+- GAP-DOWN GADDAR v1 (unconditional) -> v2 (bear50 filter only) upgrade
+- DIP KA DANA -> DEAD
