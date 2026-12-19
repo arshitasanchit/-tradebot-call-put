@@ -2,10 +2,10 @@
  "_comment": "BOT 2 STATE — India platform (₹1,000-7,000 start). Bot 1 ka bhai, same machine, alag tab.",
  "bot": 2,
  "created_from": "Bot 1 (root) full code copy 2026-12-19",
- "last_exp": "exp427",
- "next_exp": "exp428",
- "status": "exp428 UNLOCK: BANKNIFTY options premium data 2023 (10.27M rows, 12 monthly gz committed) — Bot 2 ka optionsDX-moment. Premium-level backtest ab possible.",
- "next_action": "exp429: pehla premium-level backtest — 2023 BANKNIFTY data pe Bot 1 architecture (dip-buy/straddle/option-buying YT tinka) ko REAL premiums pe test. Caveat: 1 saal (bull 2023) = scan-only.",
+ "last_exp": "exp428",
+ "next_exp": "exp429",
+ "status": "exp428 COMPLETE: India options data FULL — EOD 12y (9.82M rows, 2015-2026, NSE keyless jugaad) + 1-min 2023 (10.27M rows). Bot 2 data-backend = Bot 1-level.",
+ "next_action": "exp429: pehla honest premium-level backtest — BANKNIFTY 2023 1-min premiums pe (Bot 1 architecture + YT option-buying tinka), EOD 12y pe context/verify. Scan-only (1-min data 1 saal). Multiple-testing note.",
  "india_sach": {
   "data": "Nifty+BankNifty 1min 2015-2026 (shared, 188MB)",
   "simple_signals": "DEAD (0.1-0.3bps vs 3-8bps costs)",
@@ -18,6 +18,12 @@
    "raw": "720MB Drive id 1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F",
    "repo": "12 monthly gz (82MB)",
    "cols": "Date,Ticker,Time,O,H,L,C,CP"
+  },
+  "india_eod_options_2015_2026": {
+   "days": 2248,
+   "rows": 9821798,
+   "size": "126MB gz",
+   "source": "NSE bhavcopy keyless"
   }
  }
 }
