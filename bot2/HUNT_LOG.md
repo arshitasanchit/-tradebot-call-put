@@ -51,3 +51,15 @@
 - OPTIONS MAP FINAL (Bot 2, 4 rounds exp429-432): theta-sellers jeette (12y, margin-heavy) | buy-side mostly dead | AFFORDABLE CANDIDATES: (1) gap-down bear-put spread [S2/V1b, dono timeframe positive], (2) dip-day OTM CE buy [S3/T3 family, cheap-loss-cap]. Ye CANDIDATES hain, proven bot NAHI — multiple-testing (~18 structures tested), 1-min premium data sirf 2023 ka.
 - NEXT (user-side haath): live-paper (Angel One/broker), ya aur intraday premium years ka data-hunt. Options price-space ka honest exploration COMPLETE.
 - Files: exp432_s2_verify.py + exp432_s2_verify.json; exp431 rerun updated.
+
+## exp433: EXPIRY-DAY DEEP RESEARCH (₹500-budget angle) — EXPIRY-DAY SPECIAL HAI, par n=12
+- Detection: BANKNIFTY 2023 = monthly, mahine ka last Wednesday (dataset me expiry col nahi tha — calendar-se derive).
+- Results (2023 1-min, 09:20→15:25, full costs):
+  - X1 deep-OTM 0.5% CE buy (expiry): n=12, +Rs580/din, wr 50% — par SAME structure normal dino pe −Rs93 (n=233)!
+  - X2 deep-OTM 0.5% PE buy (expiry): +Rs1,280/din, wr 33%, max +Rs11,628 (lottery-profile)
+  - X3 ATM CE buy (expiry): +Rs708, wr 50% vs normal −Rs158 — expiry-day bhi special.
+  - X4 0.25% strangle buy (expiry): +Rs2,053/din, wr 67% — best, par n=12!
+- INSIGHT: Expiry-din gamma/volume moves real hain — buy-side jo normal dino pe DEAD hai, wahi expiry-din pe POSITIVE (control-normal vs expiry, dono sides). Ye India ke "expiry-day edge" bolne walon ke saath aligned.
+- ⚠️ SACH: n=12 din = statistically ALMOST NOTHING. 2023 bull-year bias. Multiple-testing note. Ye EXPLORATORY-find hai, candidate bhi nahi abhi — verification ke liye NIFTY-weekly 1-min data (2024+) chahiye jo abhi nahi hai.
+- ₹500 REALITY: deep-OTM 0.5% premium ~Rs20-40 × lot15 = Rs300-600 → X1/X2 BUYABLE at ~₹500. X4 (~₹1-3k) nahi.
+- Files: exp433_expiry_day.py + exp433_expiry_day.json.
