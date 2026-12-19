@@ -261,3 +261,14 @@
 - **Kadwa:** kaggle me 54% dino pe DONO trade loss hue (244/455) — combo ke drawdown din gehre hote hai. ULTA akela BASE se kam/din kamata hai, par ADD karne pe total badhta hai (positive expectancy additive).
 - **Verdict:** DONO DUKAN = total-profit me jeet (2x), par (1) capital 2x chahiye (₹7k pe tight), (2) saath-loss din aam hai. Rule-candidate: "capital ho to breakout + ULTA dono, capital kam to sirf breakout". Paper-trade observation me ULTA timing confirm karna hoga (rolling-mark stale limitation).
 - Files: exp445_trades.jsonl + exp445B_trades.jsonl aggregation (inline).
+
+## exp446 — BOT-1 ke baked rules ko KING DAYS pe port kiya (user order: "if any one identifies market")
+- **Port set (Bot-1 SACH_CARD PASS list se, faithful):** R1 wmorning(winter first-hour block), R2 crashfade(PE on prev-day ≤−3%), R3 upgap(PE on prev-day ≥+2% before 13:00), R4 callblock(CE after 13:30), R5 doji(1-min), R6 no_csd(1-min flip), R7 rsi_block(75/25), R8 round_near(100-pt level ±25 NIFTY/±100 BN). Not-portable documented: m15-combo, barsfriend modules, greek-mults, dow/lunch (Bot-1 rejects).
+- **KAGGLE (459 BASE trades, mean +₹740):**
+  - **R8 round_near = SABSE BADA SIGNAL:** near-round n=340 mean +₹830 vs far n=119 +₹484 (delta +₹345).
+  - R2 crashfade INVERTED: crash-prev-day PE trades n=10 mean +₹3,688 (best trades!) — block karna nuksan. (Bot-1 doji-lesson repeat.)
+  - R3 upgap: n=6 mean −₹292 → block saves (chhota n).
+  - R5 doji n=9 +₹316 delta; R7 rsi_ext n=131 delta −₹68 (block mild-helps); R1 wmorning delta +₹39 (block HURTS); R4 callblock +₹106 (no); R6 no_csd never-triggered.
+- **DHAN CONFIRM (210 BASE trades, mean +₹1,538):** R8 round_near CONFIRMED — near +₹1,807 (n=155) vs far +₹778 (n=55), delta +₹1,029. R3 upgap direction same (n=2). R2 crashfade same-inverted (n=1).
+- **VERDICT: Bot-1 ka ROUND-NEAR (chumbak) rule Bot-2 king days pe dono datasets me identify karta hai — expiry-day spot 100-pt level ke paas ho to breakout trade ~2x behtar (kaggle +₹345, dhan +₹1,029/trade delta).** Ye pinning measurement (69% max-OI ke paas close) se bhi match karta hai. Baaki rules: no/inverted/tiny-n.
+- Files: exp446.py, exp446B.py, data/exp446_features.jsonl (459), data/exp446_results.json, data/exp446B_features.jsonl (210), data/exp446B_results.json.
