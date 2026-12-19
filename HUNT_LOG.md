@@ -336,3 +336,10 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Apply-axis: carrier-boost exp222 me CATASTROPHIC tested; cuts FAILED (era-FLIP labels). Carriers = descriptive structure, improvement lever nahi.
 - VERDICT: **WATCHLIST FULLY CLOSED** — aaj ka measurement har purane verdict se consistent = reality-check PASS, fantasy ZERO, naya bridge ZERO.
 - Files: exp423_watchlist_screen.json + exp423_watchlist_verdict.json. Baseline UNTOUCHED.
+
+## exp424: INDIA UNLOCK SCAN (Nifty + BankNifty 5m/daily, 60d) — SCAN ONLY, NO PROOF
+- Trigger: user pivot — India me ₹5,000-7,000 se option-buying start (Angel One-style, sirf premium). Bot SPY-built; Nifty pe jaane se pehle data-unlock + honest scan.
+- Data unlocked & committed (flattened CSV: timestamp,open,high,low,close,volume): nifty_5m_60d_yahoo.csv (4,497 bars, 2026-09-22→12-18), nifty_daily_2007_2026_yahoo.csv (4,724 rows), banknifty_5m_60d_yahoo.csv (4,497 bars), banknifty_daily_2007_2026_yahoo.csv (4,739 rows).
+- Scan (harness/exp424_nifty_scan.py, pre-registered, causal next-bar): S1 vol-spike(3x same-interval)+down → n=0 dono indexes (threshold kabhi fire nahi hua — possible tuning bug, scan-stage only); S3 RSI2<10 → Nifty −0.11 bps wr 51.2% (n=586) / BankNifty +0.34 bps wr 51.6% (n=556) = coin-flip no-edge; S4 gap-down ≥0.3% fade open→close → Nifty +7.92 bps wr 38.5% (n=13) / BankNifty +12.51 bps wr 40.0% (n=10) = avg positive par n tiny + wr<50% = noise.
+- VERDICT: 60d scan me koi India edge NAHI mila. SACH: 60d = SCAN only, NOT proof; multiple-testing note lagu. Asli unlock = 10y Nifty/BankNifty 5m history hunt (yfinance 60d cap; Kaggle/GitHub/NSE sources) → phir chunkkit-verified honest test. ₹5-7k reality: chhote lots exist karte hain, par bot SPY-tuned hai — instrument transfer zero-proof ke bina fantasy.
+- Files: harness/data/exp424_nifty_scan_results.json + 4 CSVs. Baseline UNTOUCHED (SPY bot).

@@ -1,8 +1,8 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
- "last_exp": "exp423",
- "next_exp": "exp413",
- "last_round_name": "exp421-422-423-bridge-sweep",
+ "last_exp": "exp424",
+ "next_exp": "exp425",
+ "last_round_name": "exp424-india-unlock-scan",
  "last_round_commit": "db841db",
  "last_housekeeping": "exp383: watchman-gate on IC REJECTED — skip -$42k, half -$21k, dd worse; fat premium > extra move (MAHA-SEEKH #6: premise-truth != trade-edge); IC pure + engine separate = final config",
  "official_baseline": {
@@ -15,7 +15,7 @@
  "baseline_change_event": "REVERSED (exp112 ki baseline shift undo ho gayi): exp112 me Nov 30 tak ka fresh fetch liya gaya tha jisme Nov 27 ka extra -140.20 loss trade aa gaya tha (69.2% -> 66.7%). User ne undo ka order diya. Recovery: original window (Nov 25 tak) committed data se trim karke nikala — official stack EXACT +5598.75/69.2%/-17.19/26 reproduce hua. Original Alpaca bytes (Sep 2-3, 2 zero-trade din + Nov 27 partial) lost hain par engine-equivalent window repo me CANONICAL committed hai. Naya data tabhi lein jab user bole.",
  "data_status": "yf_vol_family_10y.json.gz committed (VIX/VIX3M/VVIX/SKEW/SPY daily, 2504d, keyless yahoo chart API query1.finance.yahoo.com/v8/finance/chart, range=10y&interval=1d); odx strad1 feats live",
  "data_note": "10y syn base +13,315.66/-435.73 (4,149t, dd best-ever); honest combined +13,761.13/-2,996.42 (397t); POS_JSON plumb live (run_official pos_over)",
- "next_action": "Bridge sweep DONE (exp421 meta-v2 TERMINAL, exp422 ivhv TERMINAL, exp423 watchlist CLOSED). Price-space + overlay-space + filter-space ab TERMINAL-documented. Agle sirf DATA-CLASS unlocks: (1) options IV/OI chain history (Kaggle/GEX backtest), (2) 1m bars, (3) second-instrument data (QQQ/IWM) — ya LIVE OPS relaunch (Alpaca keys user se). Series ~55.8M tested, 0 beats.",
+ "next_action": "exp424 scan COMPLETE (S1 n=0 tuning-bug, S3 coin-flip, S4 n=13/10 noise — 60d me koi India edge nahi). NEXT: (1) 10y Nifty/BankNifty 5m history hunt (Kaggle/GitHub/NSE — yfinance 60d cap) → chunkkit honest test, (2) S1 threshold 2x/1.5x re-tune scan (cheap), (3) SPY-side DATA-CLASS unlocks abhi bhi khule (options IV/OI chain, 1m bars, QQQ/IWM), (4) LIVE OPS relaunch (Alpaca keys user se). Series ~55.8M tested, 0 beats.",
  "pending_user": [
   "Kaggle parquet re-download (ledger #7, kaggle.json)"
  ],
@@ -656,6 +656,7 @@
  "notes": {
   "note_exp419": "exp419 dma200_block knob (default-off EXACT-safe): full-history causal 200DMA gate. 60d 2 blocked=-771; 10y 72 blocked avg +34.82, net -2507, dono-era worse = NO BAKE TERMINAL. MAHA-SEEKH #21: chunk-local 200DMA false-neutral trap (200DMA needs 200 prior closes — chunk me kabhi nahi banta) -> full-history CSV precompute. AUDIT-R!=ENGINE-R 6th confirm. rule12 + bot-x-200DMA-sizer CLOSED.",
   "note_exp420": "AFML meta-labeling pilot: 24 entry-causal feats, PURGED 5-fold CV. LogReg AUC 0.548/tree 0.526 = NO signal; cut-sets profit-beary = winner-beheading. AFML formally applied + closed with positive proof; bridges queued.",
-  "note_exp423": "Watchlist batch CLOSED: exp219+exp222 pehle se complete the; aaj ka independent tag-screen unhe reproduce kiya (opbelow/orb/nocsd carriers, monster-free, both-era). Apply-axis exp222 me catastrophic tested. Zero open items."
+  "note_exp423": "Watchlist batch CLOSED: exp219+exp222 pehle se complete the; aaj ka independent tag-screen unhe reproduce kiya (opbelow/orb/nocsd carriers, monster-free, both-era). Apply-axis exp222 me catastrophic tested. Zero open items.",
+  "note_exp424": "INDIA UNLOCK scan: 4 CSV datasets committed (Nifty/BankNifty 5m-60d + daily-2007-2026). S1 n=0 (3x threshold never fired), S3 RSI2<10 no-edge (−0.11/+0.34 bps), S4 gapfade n=13/10 noise. 60d=scan-only. Bot SPY-tuned — Nifty transfer zero-proof ke bina fantasy. Baseline UNTOUCHED."
  }
 }
