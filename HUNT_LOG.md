@@ -321,3 +321,11 @@ Remaining honest frontier: 0DTE intraday microstructure (needs 1m options data r
 - Impl bugs (khud pakde, fix se pehle): CV positional-vs-meta index collision (n=896 false), side-CV OOB — dono fixed, n=3,836/1,248 verified.
 - VERDICT: **META-LABELING FAMILY TERMINAL** (v1+v2, 20 trials, zero economic-positive). Root: few-huge-winners anatomy — jo filter losses predict kare, wo winners behead karta hai. Agla bridge sirf DATA-CLASS unlock (IV/OI) — price-space CLOSED.
 - Files: harness/exp421_path_meta.py + exp421_path_meta_results.json. Baseline UNTOUCHED. Chunkkit: data-prep only, koi standalone sim nahi.
+
+## exp422: IV/HV BOOST (K5-I2 long-rule apply) — NO BAKE TERMINAL
+- Trigger: K5-I2 LONG-RULE T4-PARTIAL (net-stoch(VIX,HV20) < -80 = next-5d 2.0x baseline, n=297) — user order "jo reh gaye sab test karo".
+- Surgery: `ivhv_mult` knob (default-off EXACT-safe), causal full-history precompute (VIX + HV20 annualized + stoch10, prev-day only). INFRA: WORKER crossed MAX_ARG_STRLEN → subprocess -c E2BIG → **stdin-spawn fix** (run_local + run_10y). Self-caught: v1 DMA200-only var reference (NameError) — self-contained fix.
+- EXACT: 94t +2132.40 ✓ + canonical 13t +2073.28 ✓. 60d 2.0x: +2126.02 (−6.38 noise).
+- 10y: 2.0x +11,218.17 (−2,097) / 1.5x +12,019.84 (−1,296) — **dono mults dono-era worse, dose-response kill**. Boosted entries losers amplify.
+- VERDICT: **NO BAKE TERMINAL** — AUDIT-R != ENGINE-R 7th confirm; C11 (sizing = highest-risk disguise) re-confirm. IV/HV condition engine ke dip-buying ke liye redundant/inverted.
+- Files: exp422_ivhv_boost.json. Baseline UNTOUCHED.

@@ -7859,3 +7859,8 @@ Rigs: harness/exp387_hunt.py; data: harness/data/exp387_round{A,B}.json
 - OOS: logreg lift +0.0019/AUC 0.548; tree lift −0.0076/AUC 0.526 — NO signal. Impact: har cut-set profit-beearer (th0.5 net 13,316→2,392) = winner-beheading.
 - Root: few-huge-winners anatomy + per-trade residual = intraday path noise; entries khud signal hain (AUDIT-R!=ENGINE-R family). SETU BRIDGE-PENDING (intraday-path feats / IV feats / side-specific). 8 trials documented, zero AUC>0.55.
 - Files: harness/exp420_metalabel.py, exp420_metalabel_results.json. Baseline UNTOUCHED.
+
+## [exp422] IV/HV BOOST (K5-I2 T4-PARTIAL apply) — NO BAKE TERMINAL (2026-12-18)
+- `ivhv_mult` knob (causal full-history VIX/HV20/stoch10 precompute, default-off EXACT-safe). INFRA FIX: WORKER 131.8KB crossed MAX_ARG_STRLEN (E2BIG on subprocess -c) → stdin-spawn (run_local+run_10y); self-caught NameError v1 (DMA200-only vars).
+- 10y: 2.0x +11,218.17 (−2,097) / 1.5x +12,019.84 (−1,296), dono-era worse = dose-response kill. AUDIT-R!=ENGINE-R 7th confirm, C11 re-confirm. K5-I2 long-rule engine-transfer TERMINAL.
+- Files: harness/data/exp422_ivhv_boost.json. Baseline UNTOUCHED (94t +2132.40 + canonical 13t +2073.28 ✓).
