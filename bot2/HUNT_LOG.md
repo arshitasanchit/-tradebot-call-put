@@ -345,3 +345,13 @@
 - **INSTRUMENT:** BN swings NIFTY se ~4-8% bade (point-wise bade, % me similar).
 - **TRACK CODE (practical):** last-30-min high se 0.3% girawat median 0.55-0.6% tak jaati hai (~2x), ~115 min me bottom; uske baad ~93% wapas. Matlab: 0.3% counter-move pe "bottom pakadne" ki jaldi mat karo — median fall 0.55%+ tak chalti hai; bounce ka size fall ke ~93% ke aas-paas expect karo. Ye description hai, trade-rule nahi (trade-test alag pre-registered hoga).
 - Files: exp452.py, data/exp452_swings.jsonl (3,486), data/exp452_results.json, data/exp452_progress.jsonl.
+
+## exp453 — SWING-CODE TRADE RULE backtested unlimited both-side (user order)
+- **Rule (exp452 track-code ka live version):** spot <= rolling-30min-high*(1-0.5%) -> CE; spot >= rolling-30min-low*(1+0.5%) -> PE; X4 exit, sequential, cap-15/day. Variant 0.7%.
+- **RESULT — POSITIVE (dono variants, har saal green):**
+  - **SW-0.5:** 3,021 trades, +₹173/trade, **total +₹5.22L**, win 18.2%, 52.5% profit-days. Saal-wise sab positive (₹60k-147k).
+  - **SW-0.7:** 1,729 trades, +₹226/trade, +₹3.90L, win 19.1%, 49.4% profit-days.
+- **BADA SEEKH — CHOP-DIN SPECIALIST:** swing-rule chop dino pe +₹319 (29% win, 0.5%)/ +₹594 (36% win, 0.7%) kamata, TREND dino pe sirf +₹128-154. Breakout system ka EXACT ULTA (wahan trend +₹540, chop +₹19). Matlab: **breakout = trend-day ka hathiyar, swing-code = chop-day ka hathiyar — complementary pair.**
+- **Muqabla:** unlimited breakout +₹6.49L (mean +249) > swing +₹5.22L (mean +173) — swing-code akele bhi profit-generator hai, par breakout se kam. Dono ka combination (capital ho to) = trend-din breakout + chop-din swing — candidate, capital 2x ka sawal.
+- Caveats: win% 18-19% (asymmetry-driven, sab premium-buy systems jaisa); rolling-30min-high definition trigger-implementation par depend karta hai; T4 (1300-1430) trades sabse zyada (1,608) par mean sabse kam (+₹74) — shaam ka swing-system kamzor.
+- Files: exp453.py, data/exp453_trades.jsonl (4,750), data/exp453_results.json, data/exp453_progress.jsonl.
