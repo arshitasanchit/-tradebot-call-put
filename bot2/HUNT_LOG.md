@@ -279,3 +279,18 @@
 - **FINAL VERDICT: ROUND-NEAR = NO SIGNAL on king days.** Bot-1 ke port-kiye saare rules (R1-R8) me SE KOI bhi king-day market identify nahi karta. R2 crashfade inverted (crash-prev-day PE trades best — block karna nuksan), R3 upgap tiny-n observe, baaki no/tiny-n.
 - **Seekh #25:** threshold = instrument-scale se match hona chahiye (BN/SENSEX 100-pt step pe ±100 = trivially-true); split-report hamesha per-instrument verify karo, aggregate mixed-instrument delta fraud bana sakta hai.
 - Breakout entry (System v2) as-is primary — koi Bot-1 import nahi.
+
+## exp447 — YOUTUBE KI HAR UNTESTED SEEKH KA BACKTEST (pre-registered 10, koi bahana nahi)
+- **A1-N14 (gapdown-PE 9:45 entry):** FAIL — +₹376 (n=22, win 23%) vs locked 9:20 bear50 +₹686. Settlement-wait nuksan deta.
+- **A2-N15 (window 10:00+, decay-burst avoid):** MARGINAL — NIFTY +₹493 vs +₹441 (n=80 subset), BN +₹1,032 vs +₹1,049. Rule nahi.
+- **A3-N17 (straddle + 2PM profit-book):** FAIL — phir bhi negative (−₹34 NIFTY, −₹364 BN). Straddle har exit me dead.
+- **A4-N24 (afternoon = next-expiry buy):** NOT-TESTABLE — kaggle files me sirf near-expiry options hai (0 rows); dhan bhi rolling near-only.
+- **A5-N26 (straddle-VWAP filter):** FAIL as skip-filter — vetoed days bhi POSITIVE the (NIFTY +₹406, BN +₹901). Skip = ₹57k/₹120k total ka nuksan. Video ka claim data me sahi direction dikhata hai (vetoed kam kamate) par positive-EV trade skip karna = paisa jalana.
+- **A6-N29 (candle-low SL):** FAIL — mean gir gaya (+₹116 vs +₹441 NIFTY), win% 16%. Candle-SL winners jaldi kaat deta.
+- **A7-N30 (pure candle-trail):** FAIL — dono NEGATIVE (−₹27, −₹44). Trail-only exit 2x/C2C se kamzor.
+- **A8-N35 (3PM hard exit):** FAIL/marginal — +₹415 vs +₹441, +₹982 vs +₹1,049 (late winners kat-te hai).
+- **A10-N19 (1-strike OTM vs ATM):** FAIL — +₹47 vs +₹441 NIFTY; +₹234 vs +₹1,049 BN. ATM hi raja, OTM har door pe zehar.
+- **A9-N33 (budget-day skip):** n=1 trade (2024-02-01, −₹96) — test nahi ho sakta (tiny-n).
+- **HONEST NOT-TESTABLE:** N32 (IV series data nahi), N34 (system already compliant: no-averaging, fresh-signal re-entry).
+- **GRAND VERDICT: 10 me se 9 test hue — SIRF 0 PASS. YouTube ki bachi-hui seekho me koi hack nahi tha. X4/ATM/9:20/breakout (System v2) har variant se behtar nikla.** YouTube corpus ab FULLY tested: N1-N36 me se jo data me test ho sakta tha, sab ho gaya.
+- Files: exp447.py, data/exp447_trades.jsonl (3,366), data/exp447_results.json, data/exp447_progress.jsonl.
