@@ -144,3 +144,9 @@ ho. Imaandari rule: "kuch reh gaya?" ka jawab yahan se aata hai.*
 - KYA: optionsDX SPY EOD option chains 2010–2015 (6 saal, 72 monthly txt, 727MB raw) — CHECKPOINT exp345 wala unclaimed 2010–2015 unlock COMPLETE.
 - KAISE: mail.tm temp inbox → site-register (logged-in) → cart 6y EOD → order #25230 → logged-in download links → ctx.request (no-CORS) fetch. 7z originals committed: harness/data/odx_eod_2010_2015/*.7z (6 files, ~100MB, magic verified).
 - RECOVERY: 7z repo me hai — py7zr se kahin bhi extract. Schema = 2016–2023 jaisa (IV, Greeks, bid/ask, size, DTE).
+
+## H) BOT 2 India options data (2026-12-19)
+- KYA: BANKNIFTY options premium data 2023 full-year (10.27M rows, 720MB raw CSV).
+- KYUN GitHub pe nahi: raw 720MB > 100MB/file limit.
+- RECOVERY: Drive id 1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F, `pip install gdown && gdown "https://drive.google.com/uc?id=1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F"`. Repo me 12 monthly gz: bot2/harness/data/india_options_2023/.
+- SOURCE: AmaanSk01 GitHub repo ka public Drive link (verified download 2026-12-19).

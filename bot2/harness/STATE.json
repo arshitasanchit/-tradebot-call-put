@@ -4,12 +4,20 @@
  "created_from": "Bot 1 (root) full code copy 2026-12-19",
  "last_exp": "exp427",
  "next_exp": "exp428",
- "status": "exp427 COMPLETE: conditional-pocket space bhi DEAD — India price-space TERMINAL (4 rounds). YT corpus me India tinka hai (nifty x2632, option-buying x88) — deep-mine pending. Options-premium data = asli unlock.",
- "next_action": "Bot 2: (1) YT corpus deep-mine — option-buying/expiry/straddle transcripts se India-specific strategy vocab nikalo (1,672 files ready), (2) India options-premium history hunt (NSE/Kaggle), (3) user idea. Price-space TERMINAL — price-only signals ab dobara MAT test karna.",
+ "status": "exp428 UNLOCK: BANKNIFTY options premium data 2023 (10.27M rows, 12 monthly gz committed) — Bot 2 ka optionsDX-moment. Premium-level backtest ab possible.",
+ "next_action": "exp429: pehla premium-level backtest — 2023 BANKNIFTY data pe Bot 1 architecture (dip-buy/straddle/option-buying YT tinka) ko REAL premiums pe test. Caveat: 1 saal (bull 2023) = scan-only.",
  "india_sach": {
   "data": "Nifty+BankNifty 1min 2015-2026 (shared, 188MB)",
   "simple_signals": "DEAD (0.1-0.3bps vs 3-8bps costs)",
   "engine_dipbuy_port": "NO TRANSFER (gross negative both eras)"
  },
- "baseline": "NONE — Bot 2 ka koi baseline nahi, sab khali. Zero fake numbers."
+ "baseline": "NONE — Bot 2 ka koi baseline nahi, sab khali. Zero fake numbers.",
+ "data_unlocks": {
+  "banknifty_options_2023": {
+   "rows": 10266682,
+   "raw": "720MB Drive id 1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F",
+   "repo": "12 monthly gz (82MB)",
+   "cols": "Date,Ticker,Time,O,H,L,C,CP"
+  }
+ }
 }
