@@ -186,3 +186,9 @@
 - Top options-density: Quantsapp Greeks series (score 193), straddle-premium-over-stocks (176), ITM/ATM/OTM strike-selection (165), KB Zero-to-Hero (158), Option-Chain+OI (152).
 - 1,546 files not in union (purana 1,672 vault + standalone) — next pass me mapping ho sakti hai.
 - NEXT = exp441e: rule-sentences se concepts N13+ nikalo, 8-test matrix (T1-T8) me merge, phir 2017-2026 king-day premium backtest (exp438 template).
+
+## exp441e: DEEP STUDY — full corpus read + synthesis ✅
+- exp441e_deep_study.py: 23,343/23,343 transcripts 100% read (resume-safe), 50,461 knowledge sentences, 12 topic digests (top-2,500 each) at bot2/harness/data/exp441e_topics/.
+- This pass: 5/12 books line-studied (expiry, theta_decay, gap, strike, timing). Remaining 7 staged (straddle, oi_chain, risk, spread, event, psycho, momentum).
+- Synthesis: bot2/harness/data/exp441e_knowledge.md — concepts N13-N24 (3:15 cutoff, 9:45 gap-delay entry, first-15min decay burst, pin-zone=OI+straddle, 2PM straddle exit, C2C stop, ATM/ITM-for-scalps, 5-min breakout trigger, OTM-only-on-momentum, theta-rate conflict note, deep-OTM counter-evidence, next-expiry rule) + T1-T8 matrix deltas.
+- SACH: sab opinions, proof nahi — exp441f backtest hi judge.
