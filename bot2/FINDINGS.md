@@ -72,3 +72,13 @@ _Ye file har bade finding ka master record hai. Update: exp442 ke baad._
 - exp443: BOT2_MASTER.md me ye 2 plays permanent + paper-trade plan
 - Angel One SmartAPI keys pending (user side) — live paper trading king days pe
 - Bot 1 (SPY) untouched — baseline 94t +2,132.40, Alpaca keys pending
+
+## UPDATE (E7 — user ke sawaal se naya experiment): MULTIPLE TRADES per king day ✅
+_User poocha: "din bhar ek hi trade kyu? market to same hai, Bot1 jaisa condition re-read karke 2-3 baar kyu nahi?" — TEST kiya, user SAHI nikla._
+- Rule: exit ke baad NAYA box = pichle 30 min ka high-low; agla signal = 5-min close box ke bahar; window 09:50-14:30; max 3 trades/din; same X4 exits (2x target else C2C else 15:25).
+- Result: **12/12 era-cells POSITIVE**:
+  - NIFTY #1/#2/#3: +441/+397/+357 per trade (eraz: 299/372/681, 213/400/586)
+  - BANKNIFTY #1/#2/#3: +1,049/+1,032/+877 (eraz sab positive)
+- 90% din 3 trades bane; exits: 801 C2C, 485 target-hit, 1 EOD.
+- Din-bhar expectation (1 lot): NIFTY ~₹536/din (~₹21K/saal), BN ~₹1,315/din (~₹52K/saal, bada lot = bada capital).
+- FINAL SYSTEM v2: king day pe max 3 breakout trades (fresh 30-min box re-arm), X4 exits. 1-trade limit hata di jata hai — data ne bola.
