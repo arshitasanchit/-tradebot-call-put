@@ -331,3 +331,8 @@
 - **Kyun fail:** retrospective cause-map pura DIN ka direction janta tha; live version sirf "abhi tak" janta hai — aur veto hone wale counter-trend trades bhi chhota-positive kamate hai. Breakout signal me direction-alignment pehle se built-in hai (upar ka break = taakat).
 - **Verdict:** exp450 ka cause #4 = knowledge, live-rule nahi. Alignment filter DEAD. System v2 unchanged.
 - Files: exp451.py, data/exp451_trades.jsonl (1,485), data/exp451_results.json, data/exp451_progress.jsonl.
+
+## exp450b — USER ka "dono-side unlimited" system = PART-A+PART-B union (re-view, no new run)
+- Union: har breakout pe side-matching option (upar->CE, neeche->PE), unlimited — 2,602 trades, **+₹6.49L total**, har saal green (₹85k-179k), 68% profit-din, avg 5.5 trades/din, worst-din −₹3.2k.
+- PAR max-3 subset: 1,212 trades = +₹6.05L (99% of total, aadhe trades, per-trade +₹499 vs +₹249). Trades 4+ (1,390) = sirf +₹43.8k.
+- Verdict: dono-side chalta hai ✅ par max-3 raja (same paisa, aadha capital/risk). Unlimited = watch-list (capital ₹15k+).
