@@ -13,3 +13,15 @@
 - RESULT: **NIFTY+BANKNIFTY EOD options 2015-01 → 2026-12 = 12 saal, 2,248 din, ~9.82M contract-day rows, 126MB** — ALL committed + pushed. Source NSE-permanent = kabhi nahi marega.
 - VERDICT: Bot 2 ka data-backend ab Bot 1-level: price 12y (1-min) + options EOD 12y + options 1-min (2023). Premium-level backtesting UNLOCKED.
 - Files: bot2/harness/exp428b_nse_bhavcopy.py + data/india_eod_options/ + data/india_options_2023/. Bot 1 UNTOUCHED.
+
+## exp429: PEHLA PREMIUM-LEVEL BACKTEST (BANKNIFTY 2023 1-min real premiums) — NO SMOKING GUN
+- MAHA-SEEKH #23 (self-caught): strike-unfiltered iloc bug — entry/exit `iloc[0]` saare strikes me se pehla row utha raha tha (file-order dependent, ATM nahi) → T3 wr 100% + T1 +118%/day IMPOSSIBLE = SACH-alarm se pakda. Fix: sab ATM-filtered. Fake result repo me NAHI gaya.
+- Results (245 din, lot=15, full 2023 India costs: brokerage Rs20/leg + exch 0.05% + STT-sell 0.0625% + GST, ~Rs55/leg round trip):
+  - T1 ATM straddle LONG 09:20→15:25: avg −Rs204/din, wr 30.6% (theta kha gaya)
+  - T2 ATM straddle SHORT: avg +Rs204/din, wr 69.4% — par left-tail −Rs12,130/din vs max +Rs5,030 = classic negative skew; margin ~Rs1.2-1.5L/lot
+  - T3 dip-buy ATM CE (Bot 1 dip DNA real premiums pe): avg +Rs123, wr 40.6% — marginal
+  - T4 gap-down ≥0.3% ATM PE: avg +Rs115, wr 37.7% — marginal
+- VERDICT: **NO SMOKING GUN** — T2 positive par (a) 1 saal ka data (2023 bull-bias), (b) tail-risk −12k/din, (c) margin Rs1.2L+ = ₹5-7k capital se IMPOSSIBLE, (d) Bot 1 ka edge naked-shorting nahi tha. T3/T4 positive-marginal, n≈133/77, un-tradable sizes.
+- ₹5-7k REALITY: ATM straddle buy ~Rs8-15k capital; short straddle margin ~Rs1.2L+ — dono is capital se out of reach. Ye structural Sach hai, signal nahi.
+- Multiple-testing note: 4 pre-registered tests, scan-only, 1-year data.
+- Files: bot2/harness/exp429_premium_backtest.py + exp429_premium_backtest.json. Bot 1 UNTOUCHED.
