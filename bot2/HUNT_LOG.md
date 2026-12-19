@@ -336,3 +336,12 @@
 - Union: har breakout pe side-matching option (upar->CE, neeche->PE), unlimited — 2,602 trades, **+₹6.49L total**, har saal green (₹85k-179k), 68% profit-din, avg 5.5 trades/din, worst-din −₹3.2k.
 - PAR max-3 subset: 1,212 trades = +₹6.05L (99% of total, aadhe trades, per-trade +₹499 vs +₹249). Trades 4+ (1,390) = sirf +₹43.8k.
 - Verdict: dono-side chalta hai ✅ par max-3 raja (same paisa, aadha capital/risk). Unlimited = watch-list (capital ₹15k+).
+
+## exp452 — UTAR-CHADHAV CODE (user order): zigzag swing anatomy, 484 king days, 2,102 swings
+- **Method:** zigzag detector 5-min closes, thresholds 0.3% & 0.5%; consecutive swing pairs (DOWN->UP n=1,026+334; UP->DOWN n=1,074+349).
+- **SACH CAVEAT:** zigzag me "down ke baad up aata hai" BY DEFINITION hota hai (swing tabhi khatam hota jab price thr% recover kare) — next>=same=100% tautology hai, discovery nahi. Asli info anatomy me hai.
+- **SWING ANATOMY (median, 0.3% thr):** DOWN swing = −0.55% se −0.59% (NIFTY −0.56 / BN −0.58), 23 bars ≈ 115 min; bounce = fall ka ~93% (ratio 0.93), 21 bars. UP swing = +0.55%, 20 bars; drop = ~99% of rise, 25 bars (girawat uchhle se thoda slow — rise->bottom 25 vs fall->bottom 21 bars).
+- **0.5% thr:** DOWN = −0.81 se −1.02%, 30 bars (150 min), bounce 94%; trend-din swings bade (−1.02 vs chop −0.81 — partly circular conditioning).
+- **INSTRUMENT:** BN swings NIFTY se ~4-8% bade (point-wise bade, % me similar).
+- **TRACK CODE (practical):** last-30-min high se 0.3% girawat median 0.55-0.6% tak jaati hai (~2x), ~115 min me bottom; uske baad ~93% wapas. Matlab: 0.3% counter-move pe "bottom pakadne" ki jaldi mat karo — median fall 0.55%+ tak chalti hai; bounce ka size fall ke ~93% ke aas-paas expect karo. Ye description hai, trade-rule nahi (trade-test alag pre-registered hoga).
+- Files: exp452.py, data/exp452_swings.jsonl (3,486), data/exp452_results.json, data/exp452_progress.jsonl.
