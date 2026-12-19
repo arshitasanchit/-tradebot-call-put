@@ -38,3 +38,24 @@ spread, event, psycho, momentum) staged — next passes me.
 - Ye sab trader-opinions hai (YouTube), proof nahi — backtest (exp441f) hi judge.
 - Multiple-testing trap: matrix pehle se pre-registered, koi baad-me curve-fit nahi.
 - 2026 SEBI rules ke baad sirf 2 weekly (NIFTY-Tue, SENSEX-Thu) — wo hi king days.
+
+## N25-N36 (pass 2 — bachi 7 books: straddle, oi_chain, risk, spread, event, psycho, momentum)
+
+| # | Concept | Source | Test impact |
+|---|---|---|---|
+| N25 | 9:20 short-strangle/straddle rule-based selling (5-10 min settle, decay profit pe exit) | TradingwithGroww/UaQdmqK7SG4 | Sell-side T3 inverse reference |
+| N26 | Straddle-vs-VWAP filter: straddle premium VWAP ke neeche = non-directional din | ThetaGainers/2PCXlKwzNms | Directional filter T1/T2/T5 ke liye measurable |
+| N27 | Max-OI call strike = resistance, max-OI put = support (write-holders defend karte hai) | Quantsapp/N-X_1ZFkI2w, abhayvarn/Bqd7IwJOkso | T7/T8 markers |
+| N28 | OI-shifting: bade move pe sellers unwind → momentum accelerate hota hai | ganeshsharmalive/3R12IWKRFno | T8 OI-momentum mechanism |
+| N29 | Scalp SL 10-15 pt (option side), candle-high/low SL; re-entry sirf candle-close ya +10pt bounce pe | hiteshnanwanilive/tYSfSe6e0Lg, rY27kHhOG4Q | SL variants T5/T6 |
+| N30 | Trailing SL = candle high/low pe shift after profit | NanditaRai/TE46vids0ZU | Exit variant |
+| N31 | Bear-put spread (ATM buy + OTM sell) = slow-move tool; debit spreads low-theta, carry-safe | Quantsapp/SDk738Ft6Xs, vlFgObmP1n4 | GAP-DOWN GADDAR arm design confirm |
+| N32 | IV filter: option event se PEHLE sell karo, IV cool hone ke BAAD buy karo | TradingwithGroww/QdHr34Ko_4M | T6 event-variant: post-event entry |
+| N33 | Results/budget day = trade mat karo ya momentum ka wait | NanditaRai/Hr8i9Z9KsWs | Event-day exclusion filter |
+| N34 | No-averaging, no-early-entry (candle close ka wait, FOMO-entry = naksa); fresh signal pe hi re-entry | learntradingwithkb/9qZ3gimEQpY, UCt6YbtSt7Q | Discipline rules (master ke sath merge) |
+| N35 | 3PM profit-booking move: momentum nahi aaya to 3PM tak exit | learnwithmishan/Pf-mexnKWns | Exit variant 15:00 |
+| N36 | Groww ka khud ka backtest claim: 90 expiry-day trades = 1,827 pts (~20/trade) put-support-breakdown pe | TradingwithGroww/GgfbSL4mlH4 | Evidence (unverified) — T2 ka support |
+
+## STUDY STATUS: 12/12 books padhi (top layers) ✅ — full corpus machine-read 100%
+- Har book top-2,500 highest-signal sentences = corpus ka sabse dense gyan layer.
+- SACH: niche layers (lower-scored sentences) bhi vault me safe — exp441f backtest ke baad zaroorat pe dobara mine honge.

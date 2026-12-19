@@ -189,6 +189,6 @@
 
 ## exp441e: DEEP STUDY — full corpus read + synthesis ✅
 - exp441e_deep_study.py: 23,343/23,343 transcripts 100% read (resume-safe), 50,461 knowledge sentences, 12 topic digests (top-2,500 each) at bot2/harness/data/exp441e_topics/.
-- This pass: 5/12 books line-studied (expiry, theta_decay, gap, strike, timing). Remaining 7 staged (straddle, oi_chain, risk, spread, event, psycho, momentum).
+- This pass: 5/12 books line-studied (expiry, theta_decay, gap, strike, timing). 12/12 books studied in 2 passes (N25-N36 pass-2).
 - Synthesis: bot2/harness/data/exp441e_knowledge.md — concepts N13-N24 (3:15 cutoff, 9:45 gap-delay entry, first-15min decay burst, pin-zone=OI+straddle, 2PM straddle exit, C2C stop, ATM/ITM-for-scalps, 5-min breakout trigger, OTM-only-on-momentum, theta-rate conflict note, deep-OTM counter-evidence, next-expiry rule) + T1-T8 matrix deltas.
 - SACH: sab opinions, proof nahi — exp441f backtest hi judge.
