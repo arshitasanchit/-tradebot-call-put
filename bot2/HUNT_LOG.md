@@ -308,3 +308,16 @@
 - **#1 IV-cold 2x-lot booster: FAIL AS EDGE — ye chhupi hui leverage nikli.** Booster total NIFTY +₹198.8k vs 1-lot +₹102.7k (+94%), BN +₹461.8k vs +₹237.0k (+95%) — har saal green. PAR comparison: "hamesha-2x" = +₹205.3k / +₹474.0k — pure leverage SE BHI ZYADA! IV-filter ka apna contribution = hot-30/18 din ke 1x rehne se worst-day thoda soft (−₹634 vs −₹884 NIFTY; −₹1,858 vs −₹3,027 BN) par total kam. SACH: IV-cold koi naya edge nahi — 2x leverage ka knob hai (E9 dynamic-lots me already covered, user capital se control karta hai). WATCH-LIST se DOWN.
 - **Verdict:** Dono watch-items ka verdict aa gaya — koi System v2 me nahi ghusega. Watch-list ab: ULTA-10 (paper-observe), events (paper-observe), dono-dukan (capital-dependent).
 - Files: analysis inline on data/exp447_trades.jsonl + data/exp448_trades.jsonl (IV-MEASURE rows).
+
+## exp450 — UNLIMITED king-day trades: PART-A (calls) vs PART-B (puts) + WIN/LOSS CAUSE MAP (user order)
+- **Setup:** unlimited re-entry trades/din (box=last-30-min, window 09:50-14:30, cap-15 sanity, X4 exit, full costs). 2,602 trades (A: 1,274 / B: 1,328), 484 king days.
+- **PART-A (calls):** mean +₹250/trade, win 17.9%. **PART-B (puts):** mean +₹249, win 18.0%. **Side farak nahi karta — call=put symmetric.**
+- **CAUSE MAP (dono parts me same, ye hi asli secrets hai):**
+  1. **TRADE-NUMBER = sabse tez cause:** #1 +₹702/₹840 (win 36-40%) → #2 +₹469/₹340 → #3 +₹189/₹279 → #7 se NEGATIVE. Trade #4+ = junk. (E7 ka max-3 rule aur bhi strong confirm.)
+  2. **TIME:** 9:50-10:30 slot = king (+₹533/₹616, win 30-31%) → shaam tak +₹67 girta hai.
+  3. **TREND-DAY vs CHOP = sabse bada split:** chop din +₹19/₹67 (win 8-11% = loss-factory); trend din +₹540/₹489 (win 27-30%).
+  4. **DIRECTION-ALIGNMENT (retrospective, lookahead-wala naap):** CE up-din pe +₹755 (40%) vs down-din +₹82 (9%); PE down-din +₹763 (38%) vs up-din +₹6 (6%). Trend ke SAATH = sab paisa, against = zero.
+  5. **GAP (live-usable):** gap-down din CE bhi chamka (+₹519 vs gap-up +₹146) — V-reversal.
+  6. **PREMIUM:** cheap-premium = sabse kharab (+₹66/₹73), rich = best (+₹1,168) — din ke move ke baad hi premium banta hai (lookahead element).
+- **NAYA CANDIDATE (live, no-lookahead):** entry ke waqt spot-vs-open direction se alignment filter (din abhi tak upar hai to sirf CE signals, neeche to sirf PE) — retrospection version itna strong hai ki live-version test karna hi padega (exp451 candidate).
+- Files: exp450.py, data/exp450_trades.jsonl (2,602), data/exp450_causes.json, data/exp450_progress.jsonl.
