@@ -992,10 +992,7 @@ if DD_GATE or OV.get("ftd"):
 if BOOST_SET:
     BOOST_FTD |= BOOST_SET
 
-# exp419 DMA200 gate: block NEW entries on days whose PREVIOUS day close < 200DMA
-# of the 200 closes up to and including prev day (causal — sirf prev-day info).
-# FULL-history daily CSV se precompute (chunk CSV me sirf 21-61 din hain —
-# per-chunk 200DMA impossible; VIX/GEX pattern). env: HARNESS_DMA_CSV.
+# exp419 DMA200 gate: prev-day close < 200DMA(prev200) = gate (full-history CSV; chunk-local impossible, MS#21).
 DMA200_BLOCK = bool(OV.get("dma200_block", False))
 DMA200_DAYS = set()
 if DMA200_BLOCK:
@@ -1011,9 +1008,58 @@ if DMA200_BLOCK:
                 _d2_dates.append(_d2row[0])
                 _d2_closes.append(float(_d2row[_d2ci]))
     for _d2i in range(200, len(_d2_closes)):
-        _d2_avg = sum(_d2_closes[_d2i - 200:_d2i]) / 200.0
-        if _d2_closes[_d2i - 1] < _d2_avg:
+        if _d2_closes[_d2i - 1] < sum(_d2_closes[_d2i - 200:_d2i]) / 200.0:
             DMA200_DAYS.add(_d2_dates[_d2i])
+
+# exp422 IV/HV boost (K5-I2 T4): net=stoch(VIX,10)-stoch(HV20,10)<-80 prevday = 2x bounce (n=297).
+IVHV_MULT = float(OV.get("ivhv_mult", 1.0))
+IVHV_DAYS = set()
+if IVHV_MULT != 1.0:
+    _iv_d, _iv_v = [], []
+    with open(os.path.join(%(repo)r, "harness/data/fred_vixcls.csv")) as _ivf:
+        _ivr = csv.reader(_ivf)
+        next(_ivr)
+        for _ivrow in _ivr:
+            if len(_ivrow) >= 2 and _ivrow[1] not in (".", ""):
+                _iv_d.append(_ivrow[0])
+                _iv_v.append(float(_ivrow[1]))
+    _x4_d, _x4_c = [], []
+    _x4_path = os.environ.get("HARNESS_DMA_CSV", os.path.join(%(repo)r, "harness/data/spy_daily_1996_2026_yahoo.csv.gz"))
+    _x4_op = gzip.open if _x4_path.endswith(".gz") else open
+    with _x4_op(_x4_path, "rt") as _x4f:
+        _x4r = csv.reader(_x4f)
+        _x4h = next(_x4r)
+        _x4ci = _x4h.index("Close") if "Close" in _x4h else 4
+        for _x4row in _x4r:
+            if len(_x4row) > _x4ci and _x4row[_x4ci]:
+                _x4_d.append(_x4row[0])
+                _x4_c.append(float(_x4row[_x4ci]))
+    _hv_list, _rets = [], []
+    for _ii in range(1, len(_x4_c)):
+        _rets.append(_x4_c[_ii] / _x4_c[_ii - 1] - 1.0)
+        if len(_rets) >= 20:
+            _a = _rets[-20:]
+            _m = sum(_a) / 20.0
+            _hv_list.append((_x4_d[_ii], (sum((x - _m) ** 2 for x in _a) / 19.0) ** 0.5 * 15.8745 * 100.0))
+    _ivset = set(_iv_d)
+    _hv_common = [(d, v) for d, v in _hv_list if d in _ivset]
+    _cd = [d for d, _ in _hv_common]
+    _cv = [v for _, v in _hv_common]
+    _vidx = {d: i for i, d in enumerate(_iv_d)}
+    _net_d, _net_v = [], []
+    for _ci in range(9, len(_cd)):
+        _vi = _vidx.get(_cd[_ci])
+        if _vi is None or _vi < 9:
+            continue
+        _hw = _cv[_ci - 9:_ci + 1]
+        _vw = _iv_v[_vi - 9:_vi + 1]
+        _sh = (_cv[_ci] - min(_hw)) / (max(_hw) - min(_hw)) * 100.0 if max(_hw) > min(_hw) else 50.0
+        _sv = (_iv_v[_vi] - min(_vw)) / (max(_vw) - min(_vw)) * 100.0 if max(_vw) > min(_vw) else 50.0
+        _net_d.append(_cd[_ci])
+        _net_v.append(_sv - _sh)
+    for _ni in range(len(_net_d) - 1):
+        if _net_v[_ni] < -80.0:
+            IVHV_DAYS.add(_net_d[_ni + 1])
 
 if BOOKSCORE_ON:
     day_pos = {dy: i for i, dy in enumerate(days_seq)}
@@ -2392,6 +2438,8 @@ for bar in bars:
                     qty = max(1, int(qty * ERG_MULT))
             if KS_MULT != 1.0 and qty > 0:
                 qty = max(1, int(qty * KS_MULT))
+            if IVHV_MULT != 1.0 and dy in IVHV_DAYS and qty > 0:  # exp422
+                qty = max(1, int(qty * IVHV_MULT))
             _open20 = bool(810 <= _hm < 830)
             if _open20 and OPEN20_BLOCK:
                 _rej(ts, "open20")
@@ -2568,7 +2616,7 @@ def parse_out(p):
 
 def run_local(label, over, log_trades=False):
     env = dict(os.environ, EXP189_OVERRIDES=json.dumps({**over, "log_trades": log_trades}))
-    p = subprocess.run([sys.executable, "-c", WORKER], capture_output=True, text=True,
+    p = subprocess.run([sys.executable], input=WORKER, capture_output=True, text=True,
                        env=env, cwd=REPO)
     r = parse_out(p)
     if r is None:
@@ -2593,7 +2641,7 @@ def run_10y(tag, over, par=PAR):
         bj = glob.glob("/tmp/era163_bj_%03d.json" % i)
         env = dict(os.environ, EXP189_OVERRIDES=json.dumps(over),
                    HARNESS_SPY_CSV=csv_path, HARNESS_BREADTH_JSON=bj[0] if bj else "")
-        p = subprocess.run([sys.executable, "-c", WORKER], capture_output=True, text=True,
+        p = subprocess.run([sys.executable], input=WORKER, capture_output=True, text=True,
                            env=env, cwd=REPO)
         r = parse_out(p)
         if r is None:
