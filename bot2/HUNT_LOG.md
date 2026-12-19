@@ -63,3 +63,9 @@
 - ⚠️ SACH: n=12 din = statistically ALMOST NOTHING. 2023 bull-year bias. Multiple-testing note. Ye EXPLORATORY-find hai, candidate bhi nahi abhi — verification ke liye NIFTY-weekly 1-min data (2024+) chahiye jo abhi nahi hai.
 - ₹500 REALITY: deep-OTM 0.5% premium ~Rs20-40 × lot15 = Rs300-600 → X1/X2 BUYABLE at ~₹500. X4 (~₹1-3k) nahi.
 - Files: exp433_expiry_day.py + exp433_expiry_day.json.
+
+## exp434: BOT 2 MASTER RATIFIED — "KING DAY" 👑 (user order, 2026-12-19)
+- User ne finalize kiya: Bot 2 ka master = expiry-day thesis. Naam: KING DAY. File: bot2/BOT2_MASTER.md (poora hukumnaama).
+- 2 arms: (1) GAP-DOWN GADDAR — bear-put spread gap-down din (12y direction-verified), (2) DIP KA DANA — dip-day OTM CE + expiry-day deep-OTM (₹500-possible, exploratory n=12).
+- Hukumnaama FIXED: buy-only, no-overnight, max-loss-20%, no-revenge, SACH-ledger, full-costs model.
+- STATUS SACH: MASTER-CANDIDATE (poora proof pending — NIFTY-weekly 1-min data hunt → 52 expiry din verify → paper 1-2 mahine → tabhi asli paisa). Bot 1 jaisa "undefeated" banne ki race lambi hai — ye document abhi CANDIDATE keh raha hai, aur yehi SACH hai.

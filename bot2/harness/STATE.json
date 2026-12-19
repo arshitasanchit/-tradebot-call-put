@@ -4,8 +4,8 @@
  "created_from": "Bot 1 (root) full code copy 2026-12-19",
  "last_exp": "exp433",
  "next_exp": "exp434",
- "status": "exp433 COMPLETE: expiry-day buy-side POSITIVE (+580..+2,053/din) jabki same structures normal dino pe NEGATIVE — expiry-day special hai. par n=12 din = exploratory-only. ₹500 me deep-OTM buy possible.",
- "next_action": "exp434 candidates: (1) NIFTY-weekly 1-min premium data hunt (2024-2026) expiry-day verify ke liye — ye ab sabse bada unlock, (2) ya user-side live-paper. SACH-first.",
+ "status": "BOT 2 MASTER FIXED: \"KING DAY\" strategy (2 arms: Gap-down Gaddar + Dip ka Dana) user-ratified — MASTER-CANDIDATE status, 52-expiry-day proof + paper pending.",
+ "next_action": "(1) NIFTY-weekly 1-min premium data hunt (52 expiry din ka proof) — asli agla unlock, (2) user-side: Angel One dummy/paper account, (3) phir paper trading.",
  "india_sach": {
   "data": "Nifty+BankNifty 1min 2015-2026 (shared, 188MB)",
   "simple_signals": "DEAD (0.1-0.3bps vs 3-8bps costs)",
@@ -25,5 +25,21 @@
    "size": "126MB gz",
    "source": "NSE bhavcopy keyless"
   }
+ },
+ "master_strategy": {
+  "name": "KING DAY (👑)",
+  "arms": {
+   "arm1_gapdown_gaddar": "bear-put spread on gap-down (12y direction verified)",
+   "arm2_dip_ka_dana": "dip-day OTM CE + expiry-day deep-OTM (2023 verified, 52-day proof pending)"
+  },
+  "status": "MASTER-CANDIDATE (user-ratified 2026-12-19) — poora proof PENDING: NIFTY-weekly 1-min hunt → 52 expiry din verify → paper 1-2 mahine → tab asli",
+  "rules_file": "bot2/BOT2_MASTER.md",
+  "hukumnama": [
+   "buy-only",
+   "no-overnight",
+   "max-loss 20% account",
+   "no-revenge",
+   "SACH ledger har trade"
+  ]
  }
 }

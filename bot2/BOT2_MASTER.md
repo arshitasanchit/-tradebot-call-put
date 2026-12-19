@@ -1,0 +1,47 @@
+# BOT 2 MASTER — "KING DAY" 🎯👑
+### (Bot 2 ka official master strategy — FIXED 2026-12-19, user-ratified)
+
+## Naam
+**KING DAY** — sirf expiry-din trade, baaki dino chutti. 👑
+
+## Strategy (2 candidate arms — dono buy-only, debit-only, margin NAHI chahiye)
+
+### ARM-1: "GAP-DOWN GADDAR" (12y-verified candidate)
+- **Kab:** Spot pichle close se ≥0.3% NICHE khule (gap-down)
+- **Kya:** ATM PE BUY + (ATM−300) PE SELL (bear-put spread), 09:20-09:25 entry, 15:20-15:29 exit
+- **Capital:** ₹1,200-4,000/lot | **Max loss:** spread debit + costs (~₹2,200)
+- **Evidence:** 2023 1-min: +₹98/din (n=77) | 12y EOD proxy: +₹62/din (n=449), tail −₹1,942
+
+### ARM-2: "DIP KA DANA" (expiry-day special, exploratory)
+- **Kab:** DIN KE ANDAR spot day-open se ≥0.3% gire + shaant market (range < rolling-median)
+- **Kya:** ATM+300 CE BUY next-bar, 15:25 exit | Expiry-din variant: 09:20 me deep-OTM 0.5% CE/PE
+- **Capital:** ₹300-1,500/lot | **Max loss:** premium (~₹500-1,135)
+- **Evidence:** 2023 1-min: +₹110/din (n=124, wr 31%) | Expiry-day OTM: +₹580-1,280 (n=12, EXPLORATORY)
+
+## HUKUMNAAMA (FIXED rules — todne ki permission kabhi nahi)
+1. **Sirf BUY-side.** Short/SELL-leg margin (₹1.2L+) wale structures Bot 2 me KABHI nahi.
+2. **Overnight NAHI** — sab trades 15:25-15:29 pe band. (Bot 1 ka IC-intraday lesson)
+3. **Sirf expiry din** Arm-2 ke expiry-variant ke liye; Arm-1 gap-down par har din eligible.
+4. **Position-size:** ek trade ka max loss = account ka 20% se zyada nahi. ₹500-account me ek hi lot.
+5. **No doubling after loss, no revenge trade.** Miss hua trade = miss hua, chase nahi.
+6. **SACH ledger:** har trade log hoga (date, entry, exit, PnL, reason). Fake number kabhi nahi.
+7. Costs model fixed: brokerage ₹20/leg + 0.05% exch + 0.0625% STT-sell + 18% GST.
+
+## STATUS (SACH — jhoot nahi likhenge)
+| | |
+|---|---|
+| Abhi | **MASTER-CANDIDATE** — data-backed par poora proof PENDING |
+| Verified | Arm-1: 12y direction ✅; Arm-2: 2023 only (n=12/124) ⚠️ |
+| Proof baaki | NIFTY-weekly 1-min data (52 expiry din) hunt → verify |
+| Phir | Paper trading 1-2 mahine (₹0 risk) → pass ho tabhi asli paisa |
+| Bot 1 jaisa banne se pehle | ~55 crore variants ka patience chahiye — 2 session/me se nahi hota, LAMBI race hai |
+
+## Kaun banega khaan (comparison — SACH)
+| | Bot 1 (SPY) | Bot 2 (India) |
+|---|---|---|
+| Master | 55 bakes, 12y verified | KING DAY — 2 arms, verification chalu |
+| Data | SPY 30y + options 13y + 1-min | India 12y EOD + 2023 1-min |
+| Sharpe | 1.67/12y ( undefeated) | NOT YET — abhi candidates |
+| Capital | $10k+ engine | ₹500-7,000 se start possible |
+
+**Master banne ki definition:** 52-weekly-expiry verify + paper-positive + 3 mahine clean log. Tab tak ye DOCUMENTED CANDIDATE hai — aur ye bhi ek SACH hai jo repo me permanent hai.
