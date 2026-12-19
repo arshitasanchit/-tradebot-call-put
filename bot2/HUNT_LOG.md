@@ -236,3 +236,13 @@
   - W2-VETO: kuch nahi (vetoed days bhi profit me the BN pe; n=1-11, inconsistent) — DEAD.
 - **Verdict:** W1-10 = PROMISING (rule nahi abhi). Yeh breakout ka REPLACEMENT nahi — extra-signal player hai. Verification pending: stage-B (dhan rolling) pe wahi 10% threshold.
 - Files: exp445.py, data/exp445_trades.jsonl, data/exp445_results.json, data/exp445_progress.jsonl.
+
+## exp445B — W1-REVERSE-10% STAGE-B CONFIRM (dhan: NIFTY+SENSEX 2021-26)
+- **Design:** sirf W1-10 confirm (single pre-registered test, no re-mining) + BASE, dhan rolling ATM±10 (corroborating-only, lesson #24 rolling-stale limitation noted). 261 king days.
+- **RESULT — CONFIRM FAIL (dhan pe W1-10 haara):**
+  - NIFTY: W1-10 +₹2,231/trade (n=129) vs BASE +₹2,490 (n=121); paired diff **−₹502** (W1 sirf 41% din better).
+  - SENSEX: W1-10 +₹1,902 (n=90) vs BASE +₹2,577 (n=89); paired diff **−₹652** (42.7% better).
+  - W1-only extra days: NIFTY n=8 mean +₹5,897 (acha par n chhota), SENSEX n=1 −₹163.
+- **CROSS-SOURCE SACH:** kaggle (NIFTY+BN): W1-10 > BASE. dhan (NIFTY+SENSEX): W1-10 < BASE. **Do sources disagree = rule nahi ban sakta.** kaggle wala edge best-of-3 selection + chhote extra-day n (9/13) ka combination lagta hai.
+- **Verdict:** W1-10 = **FAILED CONFIRM** — System v2 me NAHI ghusega. Breakout entry hi primary rahega. (Aadha-dead: paper-trade observation list me rakh sakte, trade rule nahi.)
+- Files: exp445B.py, data/exp445B_trades.jsonl, data/exp445B_results.json, data/exp445B_progress.jsonl.
