@@ -138,3 +138,8 @@
   - EOD 2015-2026 sab. Sirf 2015-16 1-min nahi (monthly era, EOD se hoga).
 - User ka "10 saal genuine A-to-Z har expiry test" ab data-level me POSSIBLE: 2017-2026 = ~9.5 saal 1-min + 2015-16 EOD.
 - Next: exp441 = 2017-2026 full-tenure king-day premium backtest (fixed-strike, pre-registered 4 tests, costs model).
+
+## exp440b: MASTER DATA MAP record kiya (reset-proof)
+- User order: sabse pehle sara data record karo taki ghum na jaye.
+- bot2/harness/data/DATA_MAP.md = SAARE 11 datasets ka inventory — location, coverage, size, format (bug-notes: rolling-ATM #24, dd-mm-yyyy, ISO-expiry switch), exact re-download commands (Zenodo 10899828 keyless / Kaggle ayushsacri / DhanHQ repo Ved-Aghera-15 / NSE bhavcopy script), git-tracked ya nahi.
+- Total on-disk: ~12.2GB premium+price data = 10y KING DAY stack complete.

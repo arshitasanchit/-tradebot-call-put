@@ -1,0 +1,47 @@
+# BOT 2 — MASTER DATA MAP (exp441 lock-in; reset-proof inventory)
+
+**Purpose:** agar sandbox reset ho jaye, is file se HAR dataset dobara nikal aayega. Har round me update.
+**Rule:** bade data files repo me commit NAHI (sirf READMEs/results) — re-download hamesha is map se.
+
+## 1-min OPTIONS PREMIUM (the 10y KING DAY stack)
+
+| # | Dataset | Location (repo-relative) | Coverage | Size | Git | Source + re-download |
+|---|---|---|---|---|---|---|
+| 1 | Zenodo NIFTY options 1-min | `bot2/harness/data/zenodo_2017_2020/` | 2017-2020, per-strike TXT (2017:362, 2018:505, 2019:663, 2020:1607 files), ~3137 txt + zip | 2.8G | README only | Zenodo record **10899828** (free, keyless): `curl -L -o zen.zip "https://zenodo.org/records/10899828/files/Nifty_Options_Data_2017_2020.zip"` |
+| 2 | Kaggle NIFTY+BANKNIFTY full chain 1-min | `bot2/harness/data/kaggle_2020_2024/` | Jan-2020→Oct-2024, dono indices, options+spot+fut, 7218 CSV, ALL months (2024:10) | 7.7G | README only | Kaggle `ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024`: token `~/.kaggle/access_token` se `kaggle datasets download ...` (zip bhi folder me rakha hai) |
+| 3 | Dhan rolling ATM±10 1-min | `bot2/harness/data/dhan_rolling/` | Nov-2021→Nov-2026, NIFTY+SENSEX, 914+914 din, tars + extracted/rolling/*.json.gz | 1.3G | nothing | GitHub repo **Ved-Aghera-15/dhan-nifty-sensex-options-1min** (DhanHQ) releases — gh/ghapi se tar download |
+| 4 | BANKNIFTY full chain 1-min 2023 | `bot2/harness/data/india_options_2023/` | 2023, 12 monthly gz, 10.27M rows | 82M | **COMMITTED** | Drive id `1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F` (raw 720MB); gz committed so no re-download |
+| 5 | NIFTY+BANKNIFTY EOD options | `bot2/harness/data/india_eod_options/` | 2015-2026 poora, 288+ gz, 9.82M rows | 126M | **COMMITTED** | NSE bhavcopy keyless (script `exp428b_nse_bhavcopy.py`, browser UA + Referer, 1.2s delay) |
+
+## PRICE 1-min (spot)
+
+| # | Dataset | Location | Coverage | Size | Git |
+|---|---|---|---|---|---|
+| 6 | NIFTY+BANKNIFTY spot 1-min | `harness/data/india_1min/` | 2015-2026, 40 files (sandeepkapri file me dates **dd-mm-yyyy**!) | 188M | **COMMITTED** |
+| 7 | Kaggle spot 1-min | `kaggle_2020_2024/*/nifty_spot`, `banknifty_spot` | 2020-2024 | (part of #2) | no |
+
+## DERIVED / RESULTS
+
+| # | Dataset | Location | Git |
+|---|---|---|---|
+| 8 | Expiry-day dataset (454 NIFTY + 478 BN din, gap/range/dip+premiums) | `bot2/harness/data/exp436_expiry_days/` (CSVs+json committed, `_cache/` nahi) | CSVs **COMMITTED** |
+| 9 | exp437 day-level 10y results | `exp437_kingday_10y_results.json` | COMMITTED |
+| 10 | exp438 premium backtest 2022-26 | `exp438_results.json` + `exp438_trades.csv` | COMMITTED |
+| 11 | Expiry calendar 2026 | `exp435_expiry_calendar.json` | COMMITTED |
+
+## FORMATS (bug-se-bachao)
+
+- **Zenodo TXT:** `CE 10200,date(2018/03/13),time(09:16),O,H,L,C,volume` — per-strike file, path `extracted/csv/<year>/<Month>.../`
+- **Kaggle CSV:** `date,time,symbol,open,high,low,close,oi,volume`; symbol `NIFTY08JUL2113200PE` = expiry 08Jul21 + strike 13200 + PE; file `nifty_options_01_01_2020.csv` (DD_MM_YYYY); spot/fut cols without oi/volume
+- **Dhan rolling:** JSON.gz per index-day, series ATM±10 CE/PE, keys timestamp(strike)/close/strike/iv/oi — **ROLLING-ATM: fixed-strike path reconstruct karna zaroori (lesson #24)**
+- **EOD:** pre-2024-07: `Ticker,...,CP`; post-2024-07: expiry ISO + OI=0, ATM = nearest-strike-to-spot-open
+- **india_1min sandeepkapri:** dates dd-mm-yyyy
+
+## 10y SACH MAP (premium-level testability)
+
+- NIFTY 1-min: 2017-2026 (1+2+3) | BANKNIFTY 1-min: 2020-2026 (2+3+4) | SENSEX 1-min: 2021-2026 (3)
+- EOD 2015-2026 sab (#5). Sirf 2015-16 1-min nahi hai (monthly era).
+- KING DAY eras: 2017-Feb-2019 monthly (last-Thursday), Feb-2019→2024 NIFTY weekly **Thursday**, 2020-2024 BANKNIFTY weekly **Thursday**, 2025+ NIFTY weekly **Tuesday**, SENSEX weekly **Thursday** (Sep-2025 se).
+
+## Secrets
+- Kaggle token: `~/.kaggle/access_token` (KABHI repo me nahi). Angel One keys: aaye toh `/tmp` pattern only.
