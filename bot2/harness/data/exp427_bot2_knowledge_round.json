@@ -1,0 +1,272 @@
+{
+ "part_a_corpus_mine": {
+  "yt_keyword_counts": {
+   "nifty": 2632,
+   "intraday": 480,
+   "expiry": 392,
+   "bank nifty": 288,
+   " scalp": 138,
+   "option buying": 88,
+   "vwap": 85,
+   "straddle": 66,
+   "strangle": 30,
+   "supertrend": 23,
+   "banknifty": 22
+  },
+  "yt_files_hit": {
+   "nifty": 396,
+   "intraday": 148,
+   "bank nifty": 100,
+   "expiry": 92,
+   " scalp": 42,
+   "option buying": 34,
+   "straddle": 24,
+   "banknifty": 21,
+   "vwap": 18,
+   "strangle": 17,
+   "supertrend": 4
+  },
+  "books_india_mentions_top": {
+   "book2f_charts_fulltext.txt": 150,
+   "charts_book_fulltext.txt": 150,
+   "charts_fulltext.txt": 150,
+   "book2f_subtle_art_fulltext.txt": 138,
+   "subtle_art_intraday_fulltext.txt": 138,
+   "book2f_stock_investing_fulltext.txt": 92,
+   "stock_investing_individuals_fulltext.txt": 92,
+   "book2f_trade_grow_rich_fulltext.txt": 47,
+   "trade_and_grow_rich_fulltext.txt": 47,
+   "gliner_global_macro_fulltext.txt": 33
+  }
+ },
+ "part_b_pockets": {
+  "nifty": {
+   "0915-1000": {
+    "n": 8283,
+    "net_avg_bps": -4.92,
+    "gross_avg_bps": 0.08,
+    "wr": 0.286,
+    "net_pre2021": -4.98,
+    "net_2021p": -4.85
+   },
+   "1000-1200": {
+    "n": 20316,
+    "net_avg_bps": -4.88,
+    "gross_avg_bps": 0.12,
+    "wr": 0.197,
+    "net_pre2021": -4.82,
+    "net_2021p": -4.94
+   },
+   "1200-1400": {
+    "n": 19580,
+    "net_avg_bps": -4.86,
+    "gross_avg_bps": 0.14,
+    "wr": 0.2,
+    "net_pre2021": -4.76,
+    "net_2021p": -4.96
+   },
+   "1400-1530": {
+    "n": 14685,
+    "net_avg_bps": -5.4,
+    "gross_avg_bps": -0.4,
+    "wr": 0.231,
+    "net_pre2021": -5.63,
+    "net_2021p": -5.18
+   },
+   "vol_deadzone": {
+    "n": 28013,
+    "net_avg_bps": -5.0,
+    "gross_avg_bps": 0.0,
+    "wr": 0.185,
+    "net_pre2021": -5.04,
+    "net_2021p": -4.96
+   },
+   "vol_hot": {
+    "n": 32518,
+    "net_avg_bps": -4.99,
+    "gross_avg_bps": 0.01,
+    "wr": 0.246,
+    "net_pre2021": -4.98,
+    "net_2021p": -5.0
+   },
+   "gapdown": {
+    "n": 9283,
+    "net_avg_bps": -5.03,
+    "gross_avg_bps": -0.03,
+    "wr": 0.251,
+    "net_pre2021": -5.05,
+    "net_2021p": -5.01
+   },
+   "gapup": {
+    "n": 18091,
+    "net_avg_bps": -5.02,
+    "gross_avg_bps": -0.02,
+    "wr": 0.232,
+    "net_pre2021": -5.17,
+    "net_2021p": -4.85
+   },
+   "flat_open": {
+    "n": 33135,
+    "net_avg_bps": -4.97,
+    "gross_avg_bps": 0.03,
+    "wr": 0.201,
+    "net_pre2021": -4.9,
+    "net_2021p": -5.03
+   },
+   "hold1bars": {
+    "n": 60531,
+    "net_avg_bps": -4.99,
+    "gross_avg_bps": 0.01,
+    "wr": 0.218,
+    "net_pre2021": -5.01,
+    "net_2021p": -4.98
+   },
+   "hold3bars": {
+    "n": 60531,
+    "net_avg_bps": -4.85,
+    "gross_avg_bps": 0.15,
+    "wr": 0.329,
+    "net_pre2021": -4.85,
+    "net_2021p": -4.85
+   },
+   "hold6bars": {
+    "n": 60531,
+    "net_avg_bps": -4.81,
+    "gross_avg_bps": 0.19,
+    "wr": 0.384,
+    "net_pre2021": -4.79,
+    "net_2021p": -4.82
+   },
+   "SHORT_rsi2gt90_hold1": {
+    "n": 8586,
+    "net_avg_bps": -5.11,
+    "gross_avg_bps": -0.11,
+    "wr": 0.188,
+    "net_pre2021": -5.12,
+    "net_2021p": -5.1
+   },
+   "COMBO_dz_midday": {
+    "n": 21154,
+    "net_avg_bps": -4.88,
+    "gross_avg_bps": 0.12,
+    "wr": 0.173,
+    "net_pre2021": -4.83,
+    "net_2021p": -4.93
+   }
+  },
+  "banknifty": {
+   "0915-1000": {
+    "n": 8436,
+    "net_avg_bps": -4.88,
+    "gross_avg_bps": 0.12,
+    "wr": 0.327,
+    "net_pre2021": -5.12,
+    "net_2021p": -4.66
+   },
+   "1000-1200": {
+    "n": 20553,
+    "net_avg_bps": -4.72,
+    "gross_avg_bps": 0.28,
+    "wr": 0.265,
+    "net_pre2021": -4.59,
+    "net_2021p": -4.85
+   },
+   "1200-1400": {
+    "n": 19666,
+    "net_avg_bps": -4.76,
+    "gross_avg_bps": 0.24,
+    "wr": 0.27,
+    "net_pre2021": -4.7,
+    "net_2021p": -4.82
+   },
+   "1400-1530": {
+    "n": 14640,
+    "net_avg_bps": -5.29,
+    "gross_avg_bps": -0.29,
+    "wr": 0.296,
+    "net_pre2021": -5.51,
+    "net_2021p": -5.07
+   },
+   "vol_deadzone": {
+    "n": 29218,
+    "net_avg_bps": -4.84,
+    "gross_avg_bps": 0.16,
+    "wr": 0.253,
+    "net_pre2021": -4.82,
+    "net_2021p": -4.86
+   },
+   "vol_hot": {
+    "n": 31782,
+    "net_avg_bps": -4.92,
+    "gross_avg_bps": 0.08,
+    "wr": 0.308,
+    "net_pre2021": -5.0,
+    "net_2021p": -4.85
+   },
+   "gapdown": {
+    "n": 11980,
+    "net_avg_bps": -4.84,
+    "gross_avg_bps": 0.16,
+    "wr": 0.302,
+    "net_pre2021": -5.0,
+    "net_2021p": -4.72
+   },
+   "gapup": {
+    "n": 19450,
+    "net_avg_bps": -5.13,
+    "gross_avg_bps": -0.13,
+    "wr": 0.297,
+    "net_pre2021": -5.21,
+    "net_2021p": -5.04
+   },
+   "flat_open": {
+    "n": 29543,
+    "net_avg_bps": -4.73,
+    "gross_avg_bps": 0.27,
+    "wr": 0.264,
+    "net_pre2021": -4.66,
+    "net_2021p": -4.8
+   },
+   "hold1bars": {
+    "n": 61000,
+    "net_avg_bps": -4.88,
+    "gross_avg_bps": 0.12,
+    "wr": 0.282,
+    "net_pre2021": -4.91,
+    "net_2021p": -4.85
+   },
+   "hold3bars": {
+    "n": 61000,
+    "net_avg_bps": -4.84,
+    "gross_avg_bps": 0.16,
+    "wr": 0.37,
+    "net_pre2021": -5.0,
+    "net_2021p": -4.68
+   },
+   "hold6bars": {
+    "n": 61000,
+    "net_avg_bps": -4.99,
+    "gross_avg_bps": 0.01,
+    "wr": 0.41,
+    "net_pre2021": -5.22,
+    "net_2021p": -4.78
+   },
+   "SHORT_rsi2gt90_hold1": {
+    "n": 8656,
+    "net_avg_bps": -5.01,
+    "gross_avg_bps": -0.01,
+    "wr": 0.256,
+    "net_pre2021": -4.99,
+    "net_2021p": -5.03
+   },
+   "COMBO_dz_midday": {
+    "n": 21933,
+    "net_avg_bps": -4.75,
+    "gross_avg_bps": 0.25,
+    "wr": 0.245,
+    "net_pre2021": -4.66,
+    "net_2021p": -4.84
+   }
+  }
+ }
+}
