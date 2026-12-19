@@ -25,6 +25,7 @@ def find_file(name):
     raise FileNotFoundError(name)
 
 
+CSV_PATH = find_file("spy_daily_1996_2026_yahoo.csv.gz")
 harvested = {}
 
 
@@ -34,6 +35,7 @@ def harvest_atoms(path, marker="keys = sorted"):
     prefix = prefix.replace(
         'REPO = "/workspace/github__arshitasanchit__-tradebot-call-put"',
         f"REPO = {REPO!r}")
+    prefix = prefix.replace('"harness/data/spy_daily_1996_2026_yahoo.csv.gz"', f"{CSV_PATH!r}")
     g = {"__name__": "harvest", "os": os, "np": np, "pd": pd, "json": json}
     exec(compile(prefix, path, "exec"), g)
     return g["atoms"]
@@ -57,9 +59,7 @@ r = None
 print(f"combined pool: {len(keys)} atoms, n={n}", flush=True)
 
 # rebuild r + split from the daily csv the scripts used (same file via REPO env)
-csv = os.path.join(REPO, "harness/data/spy_daily_1996_2026_yahoo.csv.gz")
-if not os.path.exists(csv):
-    csv = find_file("spy_daily_1996_2026_yahoo.csv.gz")
+csv = CSV_PATH
 spy = pd.read_csv(csv)
 spy.columns = [c.lower() for c in spy.columns]
 spy["date"] = pd.to_datetime(spy["date"])
