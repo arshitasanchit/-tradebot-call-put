@@ -143,3 +143,10 @@
 - User order: sabse pehle sara data record karo taki ghum na jaye.
 - bot2/harness/data/DATA_MAP.md = SAARE 11 datasets ka inventory — location, coverage, size, format (bug-notes: rolling-ATM #24, dd-mm-yyyy, ISO-expiry switch), exact re-download commands (Zenodo 10899828 keyless / Kaggle ayushsacri / DhanHQ repo Ved-Aghera-15 / NSE bhavcopy script), git-tracked ya nahi.
 - Total on-disk: ~12.2GB premium+price data = 10y KING DAY stack complete.
+
+## exp441a: DEEP KNOWLEDGE ROUND — "expiry din profit kaise banta hai" (user order: pehle padhai)
+- Repo vault: 1,672 YouTube transcripts mined (expiry/theta/gamma/pin/decay) → 50 top files; books Kaeppel+Gatheral ledgers.
+- YouTube jackpot: **Hunmagenius Method (dzvH5_3y1Ps) = Mahesh Chandra Kaushik** — Honma weekly-candle, NIFTYBEES ETF CASH, no-SL, 12-part capital, 3% target. SACH: khud video me 3x bola options/intraday me USE MAT karo. Sirf 3 kernels humare liye: weekly-candle direction filter, chhota target, capital slicing.
+- Ravi Bhatt masterclass: expiry din = volatility high = risk+reward dono high; overnight theta ek din ka pura; intraday buying > carry.
+- Internet (cited): SEBI FY22-24 = 93% losers ₹1.8L cr | Zerodha NIFTY decay test = 30% morning/22% midday/~48% AFTERNOON collapse | Ni-Pearson-Poteshman JFE-2005 = expiry closes strike pe cluster (pinning proven, India me 35-45% within-50pts = weak) | 0DTE = MM net gamma predicts intraday vol; last-hour gamma cascades.
+- Output: bot2/harness/data/exp441_knowledge.md — 4 profit engines (theta/gamma/pinning/vol-crush), buyer ke sirf 3 raaste, exp441 test-design: T5 morning-momentum, T6 afternoon-lottery, T7 pin-measure (apne 10y data pe), entry-window slicing + 13:00 time-stop variants.
