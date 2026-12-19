@@ -272,3 +272,10 @@
 - **DHAN CONFIRM (210 BASE trades, mean +₹1,538):** R8 round_near CONFIRMED — near +₹1,807 (n=155) vs far +₹778 (n=55), delta +₹1,029. R3 upgap direction same (n=2). R2 crashfade same-inverted (n=1).
 - **VERDICT: Bot-1 ka ROUND-NEAR (chumbak) rule Bot-2 king days pe dono datasets me identify karta hai — expiry-day spot 100-pt level ke paas ho to breakout trade ~2x behtar (kaggle +₹345, dhan +₹1,029/trade delta).** Ye pinning measurement (69% max-OI ke paas close) se bhi match karta hai. Baaki rules: no/inverted/tiny-n.
 - Files: exp446.py, exp446B.py, data/exp446_features.jsonl (459), data/exp446_results.json, data/exp446B_features.jsonl (210), data/exp446B_results.json.
+
+## exp446-FIX — CORRECTION (SACH discipline): R8 round_near artifact tha
+- **Galti:** BN/SENSEX me ±100 threshold = poora 100-pt interval → har trade "near" ban gaya. Pichla "+345/+1029 delta" BN-all-true + SENSEX-all-true se contaminated tha.
+- **NIFTY-only sach (±25, sahi naap):** kaggle near +₹395 (n=114) vs far +₹484 (n=119) = delta **−₹89**; dhan NIFTY near +₹769 (n=66) vs far +₹778 (n=55) = delta **−₹9**. Saal-dar-saal mixed (2021/2023 near jeeta, 2020/2022/2024 door jeeta).
+- **FINAL VERDICT: ROUND-NEAR = NO SIGNAL on king days.** Bot-1 ke port-kiye saare rules (R1-R8) me SE KOI bhi king-day market identify nahi karta. R2 crashfade inverted (crash-prev-day PE trades best — block karna nuksan), R3 upgap tiny-n observe, baaki no/tiny-n.
+- **Seekh #25:** threshold = instrument-scale se match hona chahiye (BN/SENSEX 100-pt step pe ±100 = trivially-true); split-report hamesha per-instrument verify karo, aggregate mixed-instrument delta fraud bana sakta hai.
+- Breakout entry (System v2) as-is primary — koi Bot-1 import nahi.
