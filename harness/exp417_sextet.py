@@ -18,6 +18,13 @@ OUT = os.environ.get("OUT_OVERRIDE", os.path.join(REPO, "harness/data/exp417_sex
 CH = int(os.environ.get("SEXTET_CH", "400"))
 
 # --- harvest atom dicts from the three new-vocab grid scripts ---
+def find_file(name):
+    for root, _d, files in os.walk(REPO):
+        if name in files:
+            return os.path.join(root, name)
+    raise FileNotFoundError(name)
+
+
 harvested = {}
 
 
@@ -32,10 +39,12 @@ def harvest_atoms(path, marker="keys = sorted"):
     return g["atoms"]
 
 
-for name, rel in (("exp412", "harness/exp412_newvocab.py"),
-                  ("exp413", "harness/exp413_grid.py"),
-                  ("exp415", "harness/exp415_grid.py")):
+for name, rel in (("exp412", "exp412_newvocab.py"),
+                  ("exp413", "exp413_grid.py"),
+                  ("exp415", "exp415_grid.py")):
     p = os.path.join(REPO, rel)
+    if not os.path.exists(p):
+        p = find_file(rel)
     a = harvest_atoms(p)
     for k, v in a.items():
         harvested[f"{name}:{k}"] = v
@@ -49,6 +58,8 @@ print(f"combined pool: {len(keys)} atoms, n={n}", flush=True)
 
 # rebuild r + split from the daily csv the scripts used (same file via REPO env)
 csv = os.path.join(REPO, "harness/data/spy_daily_1996_2026_yahoo.csv.gz")
+if not os.path.exists(csv):
+    csv = find_file("spy_daily_1996_2026_yahoo.csv.gz")
 spy = pd.read_csv(csv)
 spy.columns = [c.lower() for c in spy.columns]
 spy["date"] = pd.to_datetime(spy["date"])
