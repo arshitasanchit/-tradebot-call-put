@@ -76,3 +76,13 @@
 - USDINR: monthly, 2 working days before month-end @12:30pm — FLOATING day, bada lot (USD 1000) → OUT of ₹500-7k scope.
 - MCX (gold/silver/crude/natgas): monthly per-commodity scattered days (crude ~16th, natgas ~23rd) — koi fixed weekday nahi, MCX weekly options 2026 me confirm nahi, lots bade → OUT. Side-note: mid-month expiry days = future research seed.
 - SACH VERDICT: naye fixed king days ka koi legal raasta NAHI bacha (SEBI single-weekly rule) — fantasy nahi, reality: Tuesday MEGA + Thursday KING #2. Calendar+MASTER updated, files: bot2/harness/data/exp435_expiry_calendar.json, bot2/BOT2_MASTER.md.
+
+## exp435b: DEEPEST PASS — 6 exchanges, zero naya (2026-12-19)
+- User order: "ek bhi din reh gaya ho to batao" — deepest research autopilot.
+- NAYE MILE (sab record, exp435_research_notes.md section-6 me full):
+  1. SEBI OFFICIAL CIRCULAR (May-2025 PDF, sebi.gov.in) — sab exchanges monthly expiry LEGALLY sirf TUESDAY ya THURSDAY + 1 weekly index per exchange. Ye FINAL PROOF — teesra fixed expiry din ban hi nahi sakta.
+  2. NCDEX (agri — guar/jeera): per-commodity scattered dates (guar 18-Dec-2026), ton-lots → OUT.
+  3. ICEX: scattered dates, tiny exchange → OUT.
+  4. METI: meaningful derivatives calendar nahi → OUT.
+  5. GIFT Nifty (NSE IX): institutional-only, retail budget se bahar → OUT.
+- SACH VERDICT: 6 exchanges checked, ZERO naye fixed king days. Hukum UNCHANGED: TUESDAY (MEGA) + THURSDAY (#2). Research CLOSED — dobara expiry-day search = time-waste. Sources 10-12 notes me.
