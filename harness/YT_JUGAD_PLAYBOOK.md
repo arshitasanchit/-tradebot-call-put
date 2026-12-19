@@ -133,3 +133,16 @@ mkdir -p /tmp/yt_sweep/transcripts
 # handles.json -> resolved.json -> listing -> union -> transcripts (steps 1-6 upar)
 # checkpoints ka pattern: har micro-batch ke baad JSON save, script re-run pe "have" set se skip
 ```
+
+## 2026-12-19 UPDATE — aaj ka route status (exp441c round)
+| Route | Pehle | Aaj |
+|---|---|---|
+| yt-dlp flat-playlist listing (@handle/videos+shorts+streams) | — | **WORKS ✅** (browse endpoint bot-wall ke bahar; innertube search/browse shape badal gaya, aaj khaali) |
+| youtube-transcript-api | IP blocked | **WORKS after 60s+ cooldown + control-test ✅** (dQw4w9WgXcQ PASS) — slow route, 1/60s |
+| yt.chocolatemoo53.com captions (14-thread bulk) | PRIMARY | **DEAD (403)** — instance ne sandbox IP ban kiya |
+| innertube search/browse (old script) | 90s/116 channels | shape changed — videoIds khaali, resolve_url fail |
+| yt-dlp watch-page player API / subtitles | login-gated | ab bhi login-gated |
+| obscura 0.2.9 (stealth) | shell-only | consent-wall pe atka, data nahi |
+| curl channel page | channelId regex | consent/0-bytes |
+New scripts: bot2/harness/yt_chuma/{yt_lists.py,yt_lists2.py,yt_fetch.py,videos_all.jsonl,fetch_done.json,errorbox.jsonl} — checkpoint/resume pattern wahi (have-set skip).
+Batch policy: priority = options/expiry titles + full-videos (>=4min) pehle; 60s gap start, block hone pe 600s cooldown.
