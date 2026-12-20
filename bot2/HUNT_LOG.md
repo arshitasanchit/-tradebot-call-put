@@ -553,3 +553,11 @@ Purana non-king hukum (exp466): breakout max-3 as-is. Ab dip-bounce jodke combin
 - KAGGLE-BN (911 din): breakout ₹879/din + dip-bounce ₹315/din = **combined ₹1,194/din** | loss-din 44.7%, worst −₹8.7k, streak 8 (pehle 78% loss-din, streak 17)
 - DHAN-NIFTY (912 din): ₹427/din + ₹359/din = **combined ₹785/din** | loss-din 45.8%
 - Verdict: **NON-KING FINAL = breakout max-3 + dip-bounce CE (dono)** — 1+1=2 additive, ek doosre ko cancel nahi karte. Streak/loss-din aadhe. Sizing note: worst-day bada (4-5 dip trades + 3 breakout) — capital split zaroori.
+
+## exp474 — WORST-DAY THAPPAD CONTROL (user order: "-9-12k wala thappad na ho") — DAY-STOP -3k ADOPTED ✅
+Combined system (breakout max-3 + dip h15, non-king) pe timeline-sim (entry-times se): day-stop (cum <= -X -> din band) + dip-cap-3 variants. 3 sources:
+- KAG-BN: BASE worst −8.7k → STOP-3k worst **−5.4k**, net 11.03L→10.98L (sirf −0.5%) | DIPCAP3 net −9% ❌
+- DHAN-NIFTY: BASE worst −11.9k → STOP-3k worst **−5.6k**, net 7.27L→6.93L (−4.7%) | DIPCAP3 −19% ❌❌
+- HF-STOCKS: BASE worst −10.2k → STOP-3k worst **−6.6k**, net 5.77L→5.50L (−4.6%) | DIPCAP3 −72% ❌❌❌
+- Verdict: **DIN-KA-STOP −₹3k ADOPTED** (cum din ka PnL −3k ho jaye → us din band, kal phir). Thappad aadha (3/3 sources), kamaai lagbhag wahi (0.5-4.7%). DIP-cap BAN (profit kaat deta hai — dip ki baar-baar entries hi paisa hai). Disclosed: dhan breakout daily-agg, timeline me 10:30 approx; 17th test = sizing-control (signal-filter nahi), 3/3 consistent.
+- Files: exp474.py, data/exp474_results.json.
