@@ -491,3 +491,15 @@ Data scan: SENSEX 1-min options ZINDA mila (dhan rolling, 914 files, 2021-11→2
 - **Stocks 1-min options**: sirf proof-sample (HCLTECH 1 contract Jan-2026). Poora 1-min stocks/currency free me NAHI milta.
 - **ENGINE SACH**: 1-min nahi = breakout engine inpe test IMPOSSIBLE free data se. Jo ab test ho sakta hai: EOD expiry-day studies (king-day premium/gap behavior on 12 stocks + USDINR) — exp469 candidate.
 - Files: exp468_fetch.py, data/stocks_eod/ (12 gz), data/currency_eod/ (3 gz), data/exp468_manifest.jsonl, data/exp468_oldcd_probe.json, data/kaggle_stocks_sample/.
+
+## exp469 — STOCK OPTIONS 1-MIN mil gaya + test (user order: "1 min wala dhundo — API anything")
+- **JACKPOT: HuggingFace `thetrademarkk/india-index-options-1m`** (102k downloads, cc-by-nc, 3,337 parquet): index+STOCK options 1-min chains 2021-2026 + MCX futures (3 symbols). Currency options 1-min = nahi hai.
+- **Downloaded: 11 stocks × monthly expiries (2022→2026), 321 parquet, 403MB** (TATAMOTORS folder absent — demerger rename; NIFTY/BN/SENSEX full chains bhi available, baad ke liye).
+- **ENGINE**: breakout max-3, ATM-at-entry, spot = put-call parity proxy S=K0+CE−PE (K0=max-OI strike; disclosed — stock spot 1-min free nahi), lot 250 uniform (disclosed approx), V.cost full.
+- **RESULT (13,193 trades, 4,936 din, 11 stocks):**
+  - **STOCK KING-DAYS (expiry din): +₹1.74L, ₹767/din, 56.8% win-days, worst −₹1,606** — 10/11 stocks positive (TCS +₹73k, ICICIBANK +₹21k, INFY +₹21k, AXISBANK +₹20k, SBIN +₹17k)
+  - **STOCK NON-KING: ₹20/din (11.4% win-days) — MARE HUE** — 6/11 stocks negative, LT akela (+₹66k) outlier
+  - **KING:NON-KING = 38x on stocks** (indices pe 2-3x tha) — stock expiry-din = asli akhada, baki din = dead
+- CAVEATS (SACH): parity-spot proxy, uniform lot, third-party HF data (official se verify karna), per-stock sample chhota. Verdict ka scale: direction strong, exact numbers approximate.
+- **MASTER-hukum aur PAKKA hua: KING DAY sab jagah — indices (2-3x) aur stocks (38x) dono. Non-king stocks = BAN confirmed.**
+- Files: exp469_fetch.py, exp469_test.py, data/exp469_manifest.jsonl, data/exp469_progress.jsonl, data/exp469_trades.jsonl, data/exp469_results.json, data/hf_stocks_1min/ (untracked).
