@@ -120,3 +120,26 @@ Sim (2020-24, full costs): Rs7,000 -> Rs7.8 lakh (NIFTY) / Rs19 lakh (BN).
 ## 📜 PURANE ARMS ka status
 - GAP-DOWN GADDAR v1 (unconditional) -> v2 (bear50 filter only) upgrade
 - DIP KA DANA -> DEAD
+
+## 👑 BAKED RULES — exp444→453 ka FINAL nikalna (exp454-BAKE, 2026-12-19)
+Sirf wo rules jo pre-registered backtest me PASS hue — baaki sab watch-list/ban me.
+
+### ✅ BAKED (pass hue — ye khelo)
+1. **BREAKOUT KING (trend-din ka hathiyar)** — PLAY #1 jaisa hi: upside breakout -> CE, downside -> PE. Har era-cell positive, king-days pe +₹540/trade trend dino me.
+2. **MAX-3 DONO-SIDE cap (exp450b)** — ek din me max 3 trades, call+put dono allowed. 3 trades = +₹6.05L (99% of unlimited ka profit) aadhe trades me; trade 4+ sirf +7% dete hai. Unlimited = BAN.
+3. **SW-0.5 SWING-CODE (chop-din ka hathiyar, exp453)** — spot 30-min-high se −0.5% -> CE, 30-min-low se +0.5% -> PE; X4 exit. 3,021 trades +₹5.22L, har saal green. **STRICTLY 1 LOT** (3 lot pe worst din −₹13.7k = 91% capital — suicide). Chop-din specialist: chop +₹319-594, trend me kamzor — breakout ka exact complement.
+4. **SIZING (₹15k capital)** — breakout max-3 @ 3 lot (avg +₹3,853/din, worst −₹6,159 = 41% capital), swing @ 1 lot side. Realistic ₹2,000-3,500/din, ~56% din profit. ₹7k se kam = sirf breakout 1 lot.
+
+### ❌ BAN (proof-failed — kabhi mat khelna)
+- **Averaging-down (N34, exp448)** — 291 trades, win 0.0%, −₹687/−₹1,766. ZEHER.
+- **Least-price-of-day entry (exp444)** — GOD-mode lookahead ke saath bhi breakout se haar gaya.
+- **ULTA-10 standalone (exp445B)** — confirm-stage fail; 445C me har saal positive par BASE se second-best har jagah.
+- **Live alignment filter (exp451)** — veto positive trades; direction-cause knowledge hi rahe.
+- **9 YouTube rules (exp447)** — candle-SL, trail, OTM, straddle-2PM, VWAP, 9:45, 3PM-exit, 10:00-window, 1-strike-OTM — sab fail.
+- **Unlimited trades (exp450b)** — profit 99% pehle 3 me, baaki sirf risk.
+
+### 📋 WATCH-LIST (baked nahi — paper pe observe)
+- IV-cold size-booster (N32): IV thanda = bada lot candidate (skip-rule nahi, size-rule).
+- Event-day skip (A9): unjustified — event dino me bhi profit. Skip mat karo.
+- Dono-dukan combo (breakout+swing same din): capital ₹15k+ pe, swing 1 lot.
+- ULTA-10 paper-observe.

@@ -355,3 +355,13 @@
 - **Muqabla:** unlimited breakout +₹6.49L (mean +249) > swing +₹5.22L (mean +173) — swing-code akele bhi profit-generator hai, par breakout se kam. Dono ka combination (capital ho to) = trend-din breakout + chop-din swing — candidate, capital 2x ka sawal.
 - Caveats: win% 18-19% (asymmetry-driven, sab premium-buy systems jaisa); rolling-30min-high definition trigger-implementation par depend karta hai; T4 (1300-1430) trades sabse zyada (1,608) par mean sabse kam (+₹74) — shaam ka swing-system kamzor.
 - Files: exp453.py, data/exp453_trades.jsonl (4,750), data/exp453_results.json, data/exp453_progress.jsonl.
+
+## exp454-BAKE — pass-hue rules permanent bake (user order: "jo rules pass hue woh bake karo")
+- **BAKED (BOT2_MASTER.md me naya "BAKED RULES" section):**
+  1. BREAKOUT KING (trend-din system) — main play.
+  2. MAX-3 dono-side cap (exp450b: 99% profit 3 trades me, unlimited BAN).
+  3. SW-0.5 swing-code (exp453: chop specialist, STRICT 1-lot — 3 lot worst din 91% capital).
+  4. Sizing table (₹15k = breakout 3-lot + swing 1-lot; ₹7k< = breakout 1-lot).
+- **BAN list bhi bake:** N34 averaging (0% win), least-price entry, ULTA-10 standalone, alignment filter, 9 YouTube rules, unlimited trades.
+- **Watch-list (bake nahi):** IV-cold size-booster, event-day-skip-unjustified, dono-dukan combo ₹15k+, ULTA paper-observe.
+- Files: bot2/BOT2_MASTER.md (BAKED RULES section). Koi naya test nahi — sirf records.
