@@ -515,3 +515,12 @@ Pre-registered: pichle N(3/5) din ka combined |move| < T(1%/1.5%) = dead → SKI
 - **CAUSE-streak sach (portfolio-view correction): 17 din lagaatar (2023-05-19→06-16, −₹8,881), 14/17 din chop, worst single −₹1,306. Ilaaj-1 (3-loss pause): −₹1.97L ❌ | Ilaaj-2 (loss-day skip): −₹8.7L ❌.**
 - **FINAL: 15/15 filter-tests FAIL. Chop-detection ka har darwaza band (intraday + multi-day). Chop-chhinta = system ka hissa, ilaaj = SIZING + sabar. Topic PERMANENTLY CLOSED.**
 - Files: exp470.py, data/exp470_results.json.
+
+## exp471 — CHOP-DAY UP-DOWN PATTERN SURGERY (user order: "kitni niche ke baad upar") — KNOWLEDGE raaz, tradeable NAHI
+Method: 1-min sign-runs (k lagataar down/up bars), entry k-th bar ke BAAD wale close pe. Sources: kaggle NIFTY+BN spot 2020-24 + india_1min NIFTY 2021-25 (~4.9L runs).
+- **RAAZ #1 — Giri ke baad bounce ASLI hai**: 5 down-bars ke baad 15-min me mean +0.037% spot, WIN 63.1% (n=10,355). Chop din me 64.3% win, k8+30min = 65.8% win. Har bucket positive.
+- **RAAZ #2 — ASYMMETRY (sabse bada sach)**: UP-run ke baad PE kharido = mean −0.03%, win sirf 36-46%. Matlab: **market girti-hui cheez uthata hai (dip-buy edge), chadhti-hui cheez ko aur chadhne deta hai (momentum edge)**. Humara breakout system sahi side pe khada hai — isliye chop ka ilaaj "reverse karo" kabhi nahi ban sakta.
+- **RAAZ #3 — Chop vs Trend**: bounce har jagah hai; trend me thoda bada (k5 +0.049% next-bar) par chop me zyada CONSISTENT (65% win). Dead-din bhi 5 giri ke baad utha — psychology sach.
+- **PAR TRADEABLE NAHI ❌**: edge 0.03-0.04% spot = ~6-8 NIFTY pts / 15-30 min. Option delta 0.3 pe premium move ₹2-3 vs cost ₹40-50 round-trip. Honest-bar 0.10% bhi cross nahi. Isliye ye dip-buy chop-ilaaj nahi ban sakta — options me cost kha jaata hai.
+- Verdict: pattern-gyaan record (SACH), koi rule change NAHI. Chop ka final jawab wahi: sizing + sabar.
+- Files: exp471.py, data/exp471_results.json.
