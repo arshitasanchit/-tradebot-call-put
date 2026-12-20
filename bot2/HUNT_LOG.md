@@ -395,3 +395,9 @@ Autopsy of all losing trades (swing SW-0.5 3,021 / breakout max-3 1,212) — exi
 
 ## exp458-BAKE — DAY-STOP ₹3,000 permanent (user: "hanji kardo")
 - BOT2_MASTER.md BAKED RULES me #5 add: din ka running loss −₹3,000 -> trading band us din. exp457 proof: −6% total cost, worst-day −₹3,596, 20%-hukumnaama compatible. Override kabhi nahi.
+
+## exp459 — CHUK-FIX comparison: kya disaster-day chuk sudhar ke IMPROVEMENT milta? (user question)
+Pre-registered size-reduction variants (trade-level recompute, V.cost exact, 5yr):
+- **SWING:** BASE 521,731/worst −4,565 | S1 dyn-half-size @−1500 → 493,202/−3,284 | S2 ratchet-half → 490,739/−3,486 | S3 ratchet+stop-3000 → 478,909/−3,229 | baked day-stop-3000 → 491,101/−3,596.
+- **BREAKOUT:** fixes FREE (max-3 rarely reaches −1500: 605k ≈ 605k) — day-stop/half-size breakout ko chhed-ta nahi.
+- **VERDICT: KOI FIX IMPROVEMENT NAHI DETA — sab total GHATAATE hai (−5 se −8%).** Chuk fix = insurance ki keemat, profit-engine upgrade nahi. Best variant S1 (dyn half-size) baked day-stop se marginal behtar (total +2.1k, worst +312) par complexity badalti hai aur hard-cap ki pakki suraksha chali jaati — **baked DAY-STOP ₹3,000 as-is rahega.** Loss-reduction ka ye parametrization khatam: ab is chuk ka koi aur fix test nahi hoga (multiple-testing discipline).
