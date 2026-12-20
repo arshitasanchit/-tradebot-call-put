@@ -441,3 +441,9 @@ Pre-registered vetoes (entry-time-observable only): V-PREM (ep<50 veto), V-TREND
 - Kyun: cause-buckets descriptive hai (kahan paisa banta/khota hai), prescriptive nahi (veto lagane pe trend-jeet bhi kaat-ta hai — exp451/456/463 ka 5th confirmation). Non-king ka best config = breakout max-3 bina kisi veto.
 - **FINAL non-king answer: breakout max-3 (₹579/din, worst −₹2,817) = watch-list ₹25k+ tier. Swing non-king BAN (exp462).** King days aage bhi main focus (₹1,284/din).
 - Files: exp464.py, data/exp464_trades.jsonl (16,834), data/exp464_progress.jsonl (1,922 din), data/exp464_results.json.
+
+## exp464b — aakhri secret gap-fill: "sirf PEHLA trade" cap test (user repeat, truncation engine-exact — exp464 gate se proven)
+- cap-1 (trade#1 only): ₹454/din, loss-days 86.1% — max-3 (₹579) se ₹125/din KAM ❌
+- cap-2: ₹566/din ❌ | cap-1+A1-A2 approx: ₹483/din ❌
+- **Secret #1 ("pehla trade best") bhi descriptive hai — cap-1 lagane pe trade#1 ke baad ke 2 trades ka net-positive contribution (₹125/din) kata jaata hai.**
+- exp464+464b FULL SWEEP complete: 6/6 secret-derived rules FAIL (prem, trend, combo, cap-1, cap-2, cap-1+window). Non-king FINAL = breakout max-3 as-is ₹579/din. Is topic par aur koi test nahi hoga.
