@@ -2,10 +2,10 @@
  "_comment": "BOT 2 STATE — India platform (₹1,000-7,000 start). Bot 1 ka bhai, same machine, alag tab.",
  "bot": 2,
  "created_from": "Bot 1 (root) full code copy 2026-12-19",
- "last_exp": "exp465",
- "next_exp": "exp466",
+ "last_exp": "exp466b",
+ "next_exp": "exp467",
  "status": "BOT 2 MASTER FIXED: \"KING DAY\" strategy (2 arms: Gap-down Gaddar + Dip ka Dana) user-ratified — MASTER-CANDIDATE status, 52-expiry-day proof + paper pending. | exp435b: DEEPEST pass done — 6 exchanges (NSE/BSE/MCX/NCDEX/ICEX/METI-GIFT), SEBI official circular proof (monthly sirf Tue/Thu legal), ZERO naye king days — expiry-day research CLOSED.",
- "next_action": "exp465 OOS EXAM FAIL: zenodo sparse-data pe breakout -192/din, swing -969/din (stale-quote artifacts, worst 6-8x kaggle). Edge 2020-24+2021-26 sources pe positive, 2017-20 sparse pe executable nahi. WARNING: slippage live me ka sawal — paper-trade hi asli test. Pending: Angel One keys.",
+ "next_action": "exp466/466b: 10-saal non-king raaz+sach complete — raaz (trade#1, subah, trend-din, cheap-mid premium dhan-era) 3 sources me replicate, par tradeable vetoes 8/8 FAIL (dhan BASE 425/din best; zen sparse negative). Non-king FINAL = breakout max-3 as-is. Pending: Angel One keys → paper-trade (asli test).",
  "india_sach": {
   "data": "Nifty+BankNifty 1min 2015-2026 (shared, 188MB)",
   "simple_signals": "DEAD (0.1-0.3bps vs 3-8bps costs)",

@@ -456,3 +456,18 @@ Pehli baar baked rules (breakout max-3 + swing SW-0.5) un saalon pe chale jo kab
 - **VERDICT (dono sach saath):** (1) Is data pe edge CONFIRM NAHI hua — OOS exam FAIL. (2) Data-quality itni inferior hai ki ye "edge dead" ka PROOF bhi nahi — ye "sparse-data pe executable nahi" ka proof hai. 2 positive sources (kaggle 2020-24 + dhan 2021-26 full 1-min) vs 1 negative source (zenodo sparse). **Asli test = LIVE paper-trade; agar slippage zenodo jaisa nikla to king-edge 2020-24 wala live me kaam nahi karega — yehi is exam ka sabse bada warning hai.**
 - Lot 25 repo-convention used (cross-era comparable); 2017 coverage sirf Feb-Mar.
 - Files: exp465.py, data/exp465_trades.jsonl (891), data/exp465_results.json.
+
+## exp466 — 10-SAAL non-king raaz+sach (user order: "10 saal may karke do") — 2 naye sources
+Non-king breakout unlimited (exp462 BRK-ALL engine exact, cap 15) on 2 NEW sources:
+- **DHAN 2021-11→2026-11** (rolling ATM±10; files hold 2 din each — dono split by timestamp): 941 ok non-king din, 5,983 trades, +₹2.38L (**₹243/din unlimited**), worst −₹6,821.
+- **ZENODO 2017-20 non-king** (sparse, exp465 adaptation, ARTIFACT CAVEAT): 117 ok din, 806 trades, **−₹2.07L (−₹302/din)** — non-king bhi sparse data pe negative.
+- Anatomy (descriptive — lookahead-labeled, exp463 jaisa): DHAN me bhi **trade#1 (+275 CE/+442 PE per trade), subah A1 (+178/+252), trend-din (+197/+326)** jeet-cause; **chop (−75/−54), trade 4+ (−59/−44), A4 dopahar (−48/−59)** haar-cause = exp463 ke raaz 10-saal tak REPLICATE. Era-nuance: dhan 2021-26 me RICH premium calls pe NEGATIVE (−₹29.6k), cheap/mid positive — kaggle-era ka "rich=jeet" universal nahi. PART-B (puts) ≥ PART-A teeno sources me.
+- exp466 secret-tests (UNLIMITED config, **full-day move = LOOKAHEAD — tradeable nahi**): veto-trend lagta hai improve karta (dhan 513 vs 243, kaggle 1,269 vs 740/din) — par ye lookahead mirage hai, isliye exp466b me tradeable version test hua.
+- Files: exp466.py, data/exp466_dhan_trades.jsonl, exp466_zen_trades.jsonl (+progress, scan-cache uncommitted), data/exp466_results.json.
+
+## exp466b — tradeable veto exam (entry-time, max-3, exp464 pre-registered defs) on naye sources — FAIL
+exp464 ke exact entry-time vetoes (no lookahead) DHAN + ZEN pe:
+- **DHAN 2021-26 (978 din, max-3): BASE ₹425/din | V-TREND ₹224 ❌ | V-PREM ₹411 ❌ | V-COMBO ₹222 ❌**
+- **ZEN 2017-20 (397 din): BASE −₹148/din | V-TREND −₹325 ❌ | V-PREM −₹208 ❌ | V-COMBO −₹372 ❌**
+- **FINAL SACH (8/8 secret-rule tests, 3 sources, 2017→2026): raaz DESCRIPTIVE hai, rule NAHI.** Non-king FINAL = breakout max-3 as-is (kaggle ₹579/din, dhan ₹425/din; zen sparse pe executable nahi). exp464b ka "topic CLOSED" ab 10-saal pe bhi khada hai.
+- Files: exp466b.py, data/exp466b_dhan.jsonl, exp466b_zen.jsonl (+progress), data/exp466b_results.json.
