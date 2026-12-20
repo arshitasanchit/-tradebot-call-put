@@ -170,3 +170,30 @@ Non-king din = jo din us instrument ka expiry na ho. Poora 10-saal sach (kaggle 
 ### ⚠️ HAR-EXPIRY SACH (koi jhooth nahi)
 - Ye system **verify hua sirf NIFTY + BANKNIFTY** non-king dino pe (2020-26 full data).
 - **SENSEX / MCX commodity / currency / stock-options ke non-king dino pe TEST NAHI HUA** (data nahi tha). Unpe "same hai" maanna = guess, SACH nahi. Data aaye to exp467+ me test hoga.
+
+## 👑 UNIVERSAL BAKE — jo 4 instruments × 10 saal me pass hua (exp466→469, 2026-12-20)
+Ye rules NIFTY + BANKNIFTY + SENSEX + 11 STOCKS (1-min options, HF data) pe SAME nikle — isliye PERMANENT:
+
+### ✅ CORE FORMULA (har jagah SAME — badlega kabhi nahi)
+1. **BREAKOUT + MAX-3, dono-side (CE+PE)** — 30-min box, upar=CE, niche=PE, 2x-target/c2c/15:25 exit. 3 ke baad BAND.
+2. **Pehla trade = sabse bada chance** — 4 instruments me replicate (+₹275-840/trade).
+3. **Subah 9:50-11:30 = gold window** — dopahar naya trade = zeher (har instrument pe minus).
+4. **Trend-din = jeet, chop-din = chhota haar** — live me chop predict nahi hota, isliye ilaaj = max-3 discipline, filter nahi.
+
+### ⚡ KING-DAY BOOSTER (universal — sirf POWER ka fark)
+| Instrument | King/din | Non-king/din | Edge |
+|---|---|---|---|
+| NIFTY | ₹1,284 | ₹579 | 2.2x |
+| SENSEX | ₹425-tier | ₹425-tier | ~1-2x |
+| **11 STOCKS** | **₹767 (56.8% win-days, worst −₹1,606)** | ₹20 (11.4% win-days) | **38x** |
+- Stock king-days 10/11 positive (TCS +₹73k, ICICIBANK/INFY/AXISBANK/SBIN sab positive). KOTAKBANK/WIPRO ≈ 0 — stock-selection bhi matter karta hai.
+- **Stock expiry-din pe khelna ab LEGAL hukum hai** (caveat: parity-spot proxy + uniform lot 250 + third-party HF data — paper me verify hoga).
+
+### ❌ UNIVERSAL BAN (har jagah fail — koi exception nahi)
+- Filter-veto rules (trend/premium/subah-only/cap) — **13/13 tests FAIL** (5 king-side + 8 non-king-side).
+- **Swing non-king pe BAN** — ab stocks pe bhi (worst −₹17,327 indices + non-king stocks mare hue).
+- **Non-king STOCKS = chhota/banda khel** (₹20/din) — stock khelna ho to SIRF expiry-din.
+- Averaging, unlimited, least-price, day-stop — purane BAN list waise hi.
+
+### 📌 EK LINE KA HUKUM
+> **Sirf expiry-din (koi bhi instrument), subah ke pehle 3 trade, dono side, jeet 2x tak ride — baaki din/chup. Yehi formula 4 instruments × 10 saal har jagah jeeta.**

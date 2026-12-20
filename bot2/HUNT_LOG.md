@@ -503,3 +503,6 @@ Data scan: SENSEX 1-min options ZINDA mila (dhan rolling, 914 files, 2021-11→2
 - CAVEATS (SACH): parity-spot proxy, uniform lot, third-party HF data (official se verify karna), per-stock sample chhota. Verdict ka scale: direction strong, exact numbers approximate.
 - **MASTER-hukum aur PAKKA hua: KING DAY sab jagah — indices (2-3x) aur stocks (38x) dono. Non-king stocks = BAN confirmed.**
 - Files: exp469_fetch.py, exp469_test.py, data/exp469_manifest.jsonl, data/exp469_progress.jsonl, data/exp469_trades.jsonl, data/exp469_results.json, data/hf_stocks_1min/ (untracked).
+
+## BAKE (user order): UNIVERSAL rules in BOT2_MASTER.md (2026-12-20)
+Core formula (breakout max-3 + pehla-trade + subah + trend-din) 4 instruments pe same — baked permanent. King-booster table (indices 2.2x, stocks 38x) + swing non-king BAN (stocks included) + filter-veto 13/13 fail ban. Ek-line hukum added.
