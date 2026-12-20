@@ -447,3 +447,12 @@ Pre-registered vetoes (entry-time-observable only): V-PREM (ep<50 veto), V-TREND
 - cap-2: ₹566/din ❌ | cap-1+A1-A2 approx: ₹483/din ❌
 - **Secret #1 ("pehla trade best") bhi descriptive hai — cap-1 lagane pe trade#1 ke baad ke 2 trades ka net-positive contribution (₹125/din) kata jaata hai.**
 - exp464+464b FULL SWEEP complete: 6/6 secret-derived rules FAIL (prem, trend, combo, cap-1, cap-2, cap-1+window). Non-king FINAL = breakout max-3 as-is ₹579/din. Is topic par aur koi test nahi hoga.
+
+## exp465 — OUT-OF-SAMPLE EXAM: baked rules on ZENODO 2017-20 (user order) — SACH: FAIL hua
+Pehli baar baked rules (breakout max-3 + swing SW-0.5) un saalon pe chale jo kabhi engine-test nahi hue (115 king-days, 891 trades).
+- **BREAKOUT: −₹21,918 (−₹192/din), 74.6% loss-days** | years: 2018 −₹13.4k, 2019 −₹10.9k, 2020 +₹2.4k
+- **SWING: −₹90,074 (−₹969/din), 69.9% loss-days, worst −₹25,014** | saal sab red
+- **DATA-QUALITY CAVEAT (honest):** Zenodo premiums SPARSE hai (sirf traded minutes, ~40-60 bars/din/strike vs kaggle full 375) — engine ka last-known-premium exit stale-quote lagta hai; worst-days (−₹18k/−₹25k) kaggle-era worst (−₹2.8k/−₹4.6k) se 6-8x bade = fill-artifact chhanak. 2018-19 ATM premiums patli hoti thi.
+- **VERDICT (dono sach saath):** (1) Is data pe edge CONFIRM NAHI hua — OOS exam FAIL. (2) Data-quality itni inferior hai ki ye "edge dead" ka PROOF bhi nahi — ye "sparse-data pe executable nahi" ka proof hai. 2 positive sources (kaggle 2020-24 + dhan 2021-26 full 1-min) vs 1 negative source (zenodo sparse). **Asli test = LIVE paper-trade; agar slippage zenodo jaisa nikla to king-edge 2020-24 wala live me kaam nahi karega — yehi is exam ka sabse bada warning hai.**
+- Lot 25 repo-convention used (cross-era comparable); 2017 coverage sirf Feb-Mar.
+- Files: exp465.py, data/exp465_trades.jsonl (891), data/exp465_results.json.
