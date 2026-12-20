@@ -524,3 +524,14 @@ Method: 1-min sign-runs (k lagataar down/up bars), entry k-th bar ke BAAD wale c
 - **PAR TRADEABLE NAHI ❌**: edge 0.03-0.04% spot = ~6-8 NIFTY pts / 15-30 min. Option delta 0.3 pe premium move ₹2-3 vs cost ₹40-50 round-trip. Honest-bar 0.10% bhi cross nahi. Isliye ye dip-buy chop-ilaaj nahi ban sakta — options me cost kha jaata hai.
 - Verdict: pattern-gyaan record (SACH), koi rule change NAHI. Chop ka final jawab wahi: sizing + sabar.
 - Files: exp471.py, data/exp471_results.json.
+
+## exp472 — DIP-BOUNCE WEAPON (user order: "bhed khula, lanka jalao") — PEHLA POSITIVE HATHIYAR ✅ (replication pending)
+Trade: k>=5 lagataar down 1-min bars → ATM CE kharido next-bar close pe, exit +15/+30min. Real kaggle premiums, FULL V.cost, 30-min dedupe, 2020-24, NIFTY+BN. (~5 saal)
+- **BANKNIFTY k5+h15: n=4,391, NET +₹3.02L, mean +₹68.8/trade, win 54.7%** (≈₹300/din) ⭐
+- NIFTY k5+h30: n=4,555, net +₹80.7k, mean +₹17.7, win 49.4% (≈₹80/din)
+- k5 family ke saare 4 variants dono instruments pe POSITIVE (cherry-pick nahi); k8 (deep-dip) mixed/weaker.
+- **KING-split raaz: BN king-din NEGATIVE (−₹3.1k), non-king +₹3.05L** — dip-bounce = NON-KING hathiyar (expiry-din theta CE ko jala deta hai). King din → KING strategy; non-king din → dip-bounce. Perfect complement.
+- Subah (<=11:30) bhi positive (+₹1.12L BN).
+- Caveats (SACH): (1) ~4-5 entries/din — max-3 cap lagega to profit kat jayega (firsthalf-only test: +₹1.12L — thoda kam par positive); (2) ek hi source — DHAN 2021-26 pe replication pending (exp473) before bake; (3) mean/trade chhota — ₹3-10k capital lagta hai ATM CE lot me, ₹500 me nahi; (4) 16th test — multiple-testing inflation possible, isliye replication zaroori.
+- Verdict: SPOT edge (0.03%) ne costs cross kiye kyunki GAMMA ne amplify kiya. Rule change ABHI NAHI — pehle exp473 replication.
+- Files: exp472.py, data/exp472_results.json, data/exp472_progress.jsonl.

@@ -1,0 +1,82 @@
+{
+ "NIFTY|k5|h15": {
+  "n": 4629,
+  "net": 67208.0,
+  "mean": 14.5,
+  "win%": 51.0,
+  "firsthalf_n": 1763,
+  "firsthalf_net": 37164.0,
+  "king_net": 10830.0,
+  "nonking_net": 56378.0
+ },
+ "NIFTY|k5|h30": {
+  "n": 4555,
+  "net": 80687.0,
+  "mean": 17.7,
+  "win%": 49.4,
+  "firsthalf_n": 1763,
+  "firsthalf_net": 34555.0,
+  "king_net": 11975.0,
+  "nonking_net": 68712.0
+ },
+ "NIFTY|k8|h15": {
+  "n": 486,
+  "net": 14306.0,
+  "mean": 29.4,
+  "win%": 52.5,
+  "firsthalf_n": 185,
+  "firsthalf_net": 2656.0,
+  "king_net": 2504.0,
+  "nonking_net": 11802.0
+ },
+ "NIFTY|k8|h30": {
+  "n": 469,
+  "net": 21065.0,
+  "mean": 44.9,
+  "win%": 51.4,
+  "firsthalf_n": 185,
+  "firsthalf_net": 4202.0,
+  "king_net": 4339.0,
+  "nonking_net": 16726.0
+ },
+ "BANKNIFTY|k5|h15": {
+  "n": 4391,
+  "net": 302128.0,
+  "mean": 68.8,
+  "win%": 54.7,
+  "firsthalf_n": 1767,
+  "firsthalf_net": 112421.0,
+  "king_net": -3143.0,
+  "nonking_net": 305272.0
+ },
+ "BANKNIFTY|k5|h30": {
+  "n": 4320,
+  "net": 252292.0,
+  "mean": 58.4,
+  "win%": 51.3,
+  "firsthalf_n": 1766,
+  "firsthalf_net": 102609.0,
+  "king_net": -2852.0,
+  "nonking_net": 255144.0
+ },
+ "BANKNIFTY|k8|h15": {
+  "n": 431,
+  "net": 15602.0,
+  "mean": 36.2,
+  "win%": 50.6,
+  "firsthalf_n": 196,
+  "firsthalf_net": 105.0,
+  "king_net": -9147.0,
+  "nonking_net": 24749.0
+ },
+ "BANKNIFTY|k8|h30": {
+  "n": 421,
+  "net": 12378.0,
+  "mean": 29.4,
+  "win%": 49.2,
+  "firsthalf_n": 196,
+  "firsthalf_net": 7488.0,
+  "king_net": -3213.0,
+  "nonking_net": 15591.0
+ }
+}
