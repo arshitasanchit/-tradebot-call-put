@@ -57,3 +57,5 @@
 | 16 | Stock-option 1-min SAMPLE | `bot2/harness/data/kaggle_stocks_sample/` | HCLTECH CE 1 contract, Jan-2026, full 1-min | 0.5M | kaggle `djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick` |
 - **SACH**: currency 2024-07 se PEHLE kahin nahi (old-CD probe 0/168 zip). **MCX options = NO free data** (mcxindia.com Akamai 403; kaggle/github = futures-price only). Stocks/currency ka 1-min options FREE me nahi mila (sirf EOD) — breakout 1-min engine inpe possible NAHI, EOD expiry-studies possible.
 - Manifest (resume/verify): `exp468_manifest.jsonl` (~3,900 entries, 0 err).
+
+| 17 | STOCKS OPTIONS 1-MIN (HF trademarkk) | `bot2/harness/data/hf_stocks_1min/` (11 stocks, 321 parquet) | 2022→2026 monthly expiries, full 1-min chains OHLC+OI | 403M | **COMMITTED (exp469)** | HF `thetrademarkk/india-index-options-1m` → `stocks_options/{STOCK}/{expiry}.parquet` (resume fetcher exp469_fetch.py; TATAMOTORS folder absent). Wahan aur bhi: options/{NIFTY,BANKNIFTY,SENSEX} full chains + mcx futures (3 sym). Currency 1-min NAHI hai. |
