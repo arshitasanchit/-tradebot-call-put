@@ -474,3 +474,12 @@ exp464 ke exact entry-time vetoes (no lookahead) DHAN + ZEN pe:
 
 ## BAKE (user order): NON-KING rules FIXED in BOT2_MASTER.md (2026-12-20)
 exp466+466b ke 10-saal sach se: non-king = sirf BREAKOUT MAX-3 dono-side (11/11 saal trades1-3 positive, 4+ negative), SWING BAN, ₹25k+ tier, zeher-gyaan section. Har-expiry caveat: verified sirf NIFTY+BN; SENSEX/MCX/currency/stocks untested.
+
+## exp467 — SENSEX non-king test (user order: "iska data shayad download hua tha, chunk-rule se test karo")
+Data scan: SENSEX 1-min options ZINDA mila (dhan rolling, 914 files, 2021-11→2026-04). MCX/currency/stock-options = NO premium data (macro CSVs only) — unpe test abhi impossible.
+- SENSEX king-day DATA-VERIFIED (ATM-premium-collapse probe): Fri <=2024 | Tue 2025 | Thu >=2025-09. Non-king = baaki din.
+- **RESULT (669 non-king din, 4,177 unlimited trades): +₹2.97L, ₹425/din, worst −₹5,505** — POSITIVE, dhan-NIFTY non-king (₹425/din) se bit-matched tier.
+- **Raaz 3rd instrument pe REPLICATE:** trade#1 (+₹310 CE/+₹471 PE), subah A1 (+₹203-207), trend-din (+₹327-348); chop negative, A4 dopahar puts negative (−₹45). SENSEX nuance: rich premium positive (kaggle-jaisa), 4+ calls +₹7/trade (negligible).
+- **Tradeable vetoes max-3: BASE ₹459 | V-TREND ₹189 ❌ | V-PREM ₹459 (no-op) | V-COMBO ₹189 ❌** — 9th-10th confirmation, filter-pattern universal.
+- **FINAL: non-king system (breakout max-3) ab 3 instruments verified: NIFTY + BANKNIFTY + SENSEX.** MCX/currency/stocks = data-intezaar.
+- Files: exp467.py, data/exp467_trades.jsonl, exp467_vetoes.jsonl, exp467_progress.jsonl, exp467_results.json.
