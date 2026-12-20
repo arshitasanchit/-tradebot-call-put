@@ -1,0 +1,42 @@
+{
+ "DHAN-NIFTY|h15": {
+  "n": 5971,
+  "net": 425587.0,
+  "mean": 71.3,
+  "win%": 52.4,
+  "days": 1229,
+  "per_day": 346.3,
+  "king_net": -3822.0,
+  "nonking_net": 429409.0
+ },
+ "DHAN-NIFTY|h30": {
+  "n": 5879,
+  "net": 498725.0,
+  "mean": 84.8,
+  "win%": 50.8,
+  "days": 1229,
+  "per_day": 405.8,
+  "king_net": 7991.0,
+  "nonking_net": 490734.0
+ },
+ "HF-STOCKS|h15": {
+  "n": 10499,
+  "net": 577019.0,
+  "mean": 55.0,
+  "win%": 51.4,
+  "days": 845,
+  "per_day": 682.9,
+  "king_net": 29183.0,
+  "nonking_net": 547836.0
+ },
+ "HF-STOCKS|h30": {
+  "n": 10304,
+  "net": 516267.0,
+  "mean": 50.1,
+  "win%": 49.8,
+  "days": 846,
+  "per_day": 610.2,
+  "king_net": 36319.0,
+  "nonking_net": 479948.0
+ }
+}

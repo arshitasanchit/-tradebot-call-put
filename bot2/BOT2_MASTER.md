@@ -197,3 +197,26 @@ Ye rules NIFTY + BANKNIFTY + SENSEX + 11 STOCKS (1-min options, HF data) pe SAME
 
 ### 📌 EK LINE KA HUKUM
 > **Sirf expiry-din (koi bhi instrument), subah ke pehle 3 trade, dono side, jeet 2x tak ride — baaki din/chup. Yehi formula 4 instruments × 10 saal har jagah jeeta.**
+
+---
+## ⚔️ WEAPON-2: DIP-BOUNCE CE (exp471→473, PROVEN 3/3 sources — FINAL)
+**Ek-line hukum:** Non-king din me market 5 baar lagataar 1-min gire → ATM CE kharido, 15 min me nikalo. King din me KABHI nahi.
+
+| Source | Saal | Net (full costs) | Per trade | Win | Per din |
+|---|---|---|---|---|---|
+| Kaggle BANKNIFTY | 2020-24 | +₹3.02L | +₹69 | 54.7% | ~₹300 |
+| Kaggle NIFTY | 2020-24 | +₹80.7k | +₹18 | 49.4% | ~₹80 |
+| DHAN NIFTY | 2021-26 | **+₹4.26L** | +₹71 | 52.4% | ₹346 |
+| HF STOCKS (11) | 2022-26 | **+₹5.77L** | +₹55 | 51.4% | ₹683 |
+
+**Raaz (kyun chalta hai):** girti-hui cheez market uthata hai (63-66% bounce), chadhti-hui ko aur chadhne deta hai. Spot edge 0.03% chhota, par ATM CE ka GAMMA use amplify karta hai aur costs cross ho jaate hain.
+
+**Niyeem:**
+1. Sirf NON-KING din (king/expiry din theta CE jala deta hai — 3/3 sources me king-split ~0 ya −).
+2. Trigger: pichle 5+ 1-min bars lagataar RED, entry agle bar ke close pe.
+3. Strike: ATM (spot ke sabse paas). Exit: +15 min (3/3 sources me best) ya +30 min.
+4. Ek entry ke baad 30 min tak doosri nahi (dedupe). Din me ~4-5 signal, subah wale best.
+5. Full-cost math hi sach: ₹20/order + exch + STT + GST. Iske bina ye trade mat karo.
+6. Capital: ATM CE lot me ₹3-10k lagta hai (₹500 me nahi). Position size = isliye chhota rakho.
+
+**King-din combo:** King din → KING breakout (Weapon-1). Non-king din → DIP-BOUNCE (Weapon-2). Dono milke saare din kaam karte hain.

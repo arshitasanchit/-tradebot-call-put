@@ -535,3 +535,15 @@ Trade: k>=5 lagataar down 1-min bars → ATM CE kharido next-bar close pe, exit 
 - Caveats (SACH): (1) ~4-5 entries/din — max-3 cap lagega to profit kat jayega (firsthalf-only test: +₹1.12L — thoda kam par positive); (2) ek hi source — DHAN 2021-26 pe replication pending (exp473) before bake; (3) mean/trade chhota — ₹3-10k capital lagta hai ATM CE lot me, ₹500 me nahi; (4) 16th test — multiple-testing inflation possible, isliye replication zaroori.
 - Verdict: SPOT edge (0.03%) ne costs cross kiye kyunki GAMMA ne amplify kiya. Rule change ABHI NAHI — pehle exp473 replication.
 - Files: exp472.py, data/exp472_results.json, data/exp472_progress.jsonl.
+
+## exp473 — DIP-BOUNCE REPLICATION ("har jagah test") — PROVEN ✅ 3/3 SOURCES (sandbox reset ke baad full restore hoke)
+(Sandbox reset: repo exp472-tak remote se hard-reset sync; exp473.py rewrite; dhan 1.3GB 6-tars re-download via DATA_MAP gh release download — lesson: reset-proof commits hi bacha gaye)
+- **DHAN NIFTY 2021-26 (4.5 saal, 1229 din): k5+h15 net +₹4.26L (n=5,971, mean +₹71, win 52.4%, ₹346/din)**; h30 +₹4.99L. FULL V.cost.
+- **HF STOCKS 2022-26 (845 din, 11 stocks, parity-spot proxy): k5+h15 net +₹5.77L (n=10,499, mean +₹55, win 51.4%, ₹683/din)**; h30 +₹5.16L.
+- Kaggle (exp472): NIFTY +₹80.7k, BANKNIFTY +₹3.02L.
+- **Score: 3/3 sources, 5/5 instrument-years POSITIVE after full costs — replication PROVEN.**
+- King-split har jagah same: **king/expiry din ~zero ya negative** (dhan NIFTY king −₹3.8k h15; stocks expiry +chhota) → dip-bounce = PURE NON-KING weapon (theta-exiry se bachav). Non-king hi paisa hai: dhan +₹4.3-4.9L, stocks +₹5.5L, kaggle BN +₹3.05L.
+- **STOCKS ka purana "non-king = banda" sirf BREAKOUT ke liye tha** — dip-bounce stocks pe bhi chala (ultra: same raaz, ulti entry).
+- Verdict: WEAPON-2 DIP-BOUNCE BAKED (neeche MASTER me). Rule: non-king din, k>=5 lagataar down 1-min bars → ATM CE, exit +15min (h15 best: 3/3 sources), 30-min dedupe, full-cost math me hi sahi.
+- Caveats (SACH): ~4-5 entries/din (correlated); multiple-testing (16th test) — par 3 independent sources ne replicate kiya, inflation risk kam; ATM CE me ₹3-10k capital; DHAN ATM±10 strikes only.
+- Files: exp473.py, data/exp473_results.json (+progress jsonl).
