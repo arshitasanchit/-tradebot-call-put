@@ -506,3 +506,12 @@ Data scan: SENSEX 1-min options ZINDA mila (dhan rolling, 914 files, 2021-11→2
 
 ## BAKE (user order): UNIVERSAL rules in BOT2_MASTER.md (2026-12-20)
 Core formula (breakout max-3 + pehla-trade + subah + trend-din) 4 instruments pe same — baked permanent. King-booster table (indices 2.2x, stocks 38x) + swing non-king BAN (stocks included) + filter-veto 13/13 fail ban. Ek-line hukum added.
+
+## exp470 — DEAD-WEEK DETECTOR (user order: "33-din chhaan ka ilaaj") — 15th & FINAL filter-test — FAIL
+Pre-registered: pichle N(3/5) din ka combined |move| < T(1%/1.5%) = dead → SKIP ya HALF-size. Entry-time observable (no lookahead — kal ka data).
+- **KAGGLE (1,848 inst-din): BASE ₹10.69L | best variant N5_T1.0_SKIP ₹10.68L (−₹1.4k) — sab variants neeche ❌**
+- **DHAN NIFTY (978 din): BASE ₹4.15L | best N5_T1.0_SKIP ₹3.96L (−₹19k) ❌**
+- Bada sach: DEAD dino ka NET **POSITIVE** nikla (kaggle N3: +₹1.33L) — "dead week" bhi paisa deti hai (recovery wins wahi chhupe hai). Chop detect karne se jeet kaati jaati hai.
+- **CAUSE-streak sach (portfolio-view correction): 17 din lagaatar (2023-05-19→06-16, −₹8,881), 14/17 din chop, worst single −₹1,306. Ilaaj-1 (3-loss pause): −₹1.97L ❌ | Ilaaj-2 (loss-day skip): −₹8.7L ❌.**
+- **FINAL: 15/15 filter-tests FAIL. Chop-detection ka har darwaza band (intraday + multi-day). Chop-chhinta = system ka hissa, ilaaj = SIZING + sabar. Topic PERMANENTLY CLOSED.**
+- Files: exp470.py, data/exp470_results.json.
