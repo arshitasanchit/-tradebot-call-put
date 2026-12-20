@@ -147,3 +147,26 @@ Sirf wo rules jo pre-registered backtest me PASS hue — baaki sab watch-list/ba
 - Event-day skip (A9): unjustified — event dino me bhi profit. Skip mat karo.
 - Dono-dukan combo (breakout+swing same din): capital ₹15k+ pe, swing 1 lot.
 - ULTA-10 paper-observe.
+
+## 🏭 NON-KING DAYS — FIXED RULES (exp462→466b bake, 2026-12-20; 10-saal 3-source verify)
+Non-king din = jo din us instrument ka expiry na ho. Poora 10-saal sach (kaggle 2020-24 + dhan 2021-26 full 1-min, zenodo 2017-20 sparse):
+
+### ✅ NON-KING SYSTEM (sirf yehi khelo)
+- **SIRF BREAKOUT, MAX-3, dono-side (CE+PE)** — 30-min box, breakout upar=CE, niche=PE, 2x-target ya cost-to-cost exit. 3 trade ke baad BAND, chup.
+- **Pehle 3 trades ka TOTAL: 11/11 saal POSITIVE** (kaggle+dhan, 2020-26). 4th+ trades ka TOTAL: **11/11 saal NEGATIVE** — isliye max-3 hi zindagi hai.
+- Per-day expectation: **₹425 (dhan-era) se ₹579 (kaggle-era)**, ~78% din loss-din (chhote haar), jeet 6/100 trades par badi.
+
+### ❌ NON-KING BAN
+- **SWING non-king pe BAN** — 11x kharab, worst −₹17,327 catastrophic tail (exp462).
+- 4+ trades, averaging, unlimited — purana BAN list yahan bhi lagu.
+
+### 🧠 ZEHER-GYAAN (rule nahi, knowledge — hard rule banana FAIL hua)
+- Paisa: subah 9:50-11:30 + din ka PEHLA trade (+₹275-512/trade). Haar: chop-din, 4th trade, dopahar A4. Subah-only hard rule ₹571 vs ₹579 — FAIL, isliye max-3 hi final (exp464b).
+- Win-rate sach: ~7-10% per trade, 6/100 pattern — jeet BADI, haar CHHOTI, tabhi total plus.
+
+### 💰 CAPITAL TIER
+- Non-king = **₹25k+ tier** (watch-list): ₹425-579/din, 78% loss-din — chhota capital yahan khel ke king days ka mahina barbaad na ho. ₹15k = sirf KING DAYS (₹1,284/din).
+
+### ⚠️ HAR-EXPIRY SACH (koi jhooth nahi)
+- Ye system **verify hua sirf NIFTY + BANKNIFTY** non-king dino pe (2020-26 full data).
+- **SENSEX / MCX commodity / currency / stock-options ke non-king dino pe TEST NAHI HUA** (data nahi tha). Unpe "same hai" maanna = guess, SACH nahi. Data aaye to exp467+ me test hoga.

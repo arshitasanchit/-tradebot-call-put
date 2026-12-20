@@ -471,3 +471,6 @@ exp464 ke exact entry-time vetoes (no lookahead) DHAN + ZEN pe:
 - **ZEN 2017-20 (397 din): BASE −₹148/din | V-TREND −₹325 ❌ | V-PREM −₹208 ❌ | V-COMBO −₹372 ❌**
 - **FINAL SACH (8/8 secret-rule tests, 3 sources, 2017→2026): raaz DESCRIPTIVE hai, rule NAHI.** Non-king FINAL = breakout max-3 as-is (kaggle ₹579/din, dhan ₹425/din; zen sparse pe executable nahi). exp464b ka "topic CLOSED" ab 10-saal pe bhi khada hai.
 - Files: exp466b.py, data/exp466b_dhan.jsonl, exp466b_zen.jsonl (+progress), data/exp466b_results.json.
+
+## BAKE (user order): NON-KING rules FIXED in BOT2_MASTER.md (2026-12-20)
+exp466+466b ke 10-saal sach se: non-king = sirf BREAKOUT MAX-3 dono-side (11/11 saal trades1-3 positive, 4+ negative), SWING BAN, ₹25k+ tier, zeher-gyaan section. Har-expiry caveat: verified sirf NIFTY+BN; SENSEX/MCX/currency/stocks untested.
