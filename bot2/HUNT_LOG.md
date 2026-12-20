@@ -422,3 +422,14 @@ Engines exact (exp450 breakout / exp456-BASE swing), king-filter removed. King-s
 - **SWING:** ALL ₹7.06L (₹337/din) | KING ₹5.22L (**₹1,228/din**, 47.5%) | NONKING ₹1.85L (₹111/din, 70.5%, **worst −₹17,327!!**) — swing non-king pe 11x kharab + catastrophic tail.
 - **VERDICT:** (1) **KING-DAY EDGE CONFIRMED quantitatively** — expiry-din per-day profit breakout 2.2x / swing 11x non-king se zyada; theta+gamma expiry-din ka asli moat. (2) All-days = zyada TOTAL par diluted efficiency + 70%+ loss-days + bade tails — system survive karta hai (breakout) par king-focus behtar. (3) **SWING = sirf KING-days (BAN non-king, worst −₹17.3k).** (4) Breakout all-days = watch-list ₹25k+ capital tier (positive ₹579/din, worst −₹2,817 theek).
 - Files: exp462.py, data/exp462_trades.jsonl (29,437), data/exp462_progress.jsonl.
+
+## exp463 — PART-A/PART-B cause anatomy on NON-KING days (user order: exp450 ka mirror "g day chor ke baki days pe")
+Source: exp462 BRK-ALL non-king subset (11,753 trades, 1,848 dino). Same pre-registered buckets as exp450.
+- **PART-A (CALLS): +₹3.16L, mean +₹52** — jeet: sirf 324 trades (+₹10.27L!, win avg ₹3,169) | haar: 5,766 (−₹7.11L).
+- **PART-B (PUTS): +₹4.28L, mean +₹76** — jeet: 330 trades (+₹11.91L, win avg ₹3,610) | haar: 5,333 (−₹7.64L). Non-king pe puts calls se behtar (mean +76 vs +52).
+- **JEET KA CAUSE (dono part me same 4 cheez):** (1) din ka PEHLA trade (#1: +₹399-512/trade), (2) SUBAH A1-A2 (₹283-332/trade; A3-A4 negative!), (3) TREND din (+₹224-293), (4) RICH premium (win avg ₹4,650-5,445 — bade premium = asli move ka maal).
+- **HAAR KA CAUSE (dono me same):** (1) CHOP din (−₹73-83/trade, combined −₹5.3L!!), (2) trade 4+ (−₹46-51/trade, combined −₹3.26L!!), (3) dopahar A3-A4 (−₹1.4L combined).
+- **RAJA-SECRETS (non-king edition):** asli paisa = pehle 3 trades × subah × trend-din × rich premium. Baaki sab (chop + dopahar + trade 4+) = −₹8.5L ka zeher jo trend-jeet se duba. Max-3 cap non-king pe ₹3.26L bachata hai.
+- **Filter-test (candidates se):** max-3 + A1-A2-only = ₹571/din vs max-3 ₹579/din — improvement NAHI (window-kaat late A3 win bhi kaat-ta hai). Causes descriptive hi sahi, filter fail (exp451/456 pattern repeat).
+- **King vs non-king cause-gap:** trade#1 king +₹702-840 vs non-king +₹399-512; trend-din king ka payoff ~2x. King-edge har cause-bucket me consistent.
+- Files: exp463.py, data/exp463_results.json.
