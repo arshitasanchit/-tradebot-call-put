@@ -150,3 +150,11 @@ ho. Imaandari rule: "kuch reh gaya?" ka jawab yahan se aata hai.*
 - KYUN GitHub pe nahi: raw 720MB > 100MB/file limit.
 - RECOVERY: Drive id 1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F, `pip install gdown && gdown "https://drive.google.com/uc?id=1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F"`. Repo me 12 monthly gz: bot2/harness/data/india_options_2023/.
 - SOURCE: AmaanSk01 GitHub repo ka public Drive link (verified download 2026-12-19).
+
+---
+## BOT2 DATA LEDGER (exp468-473 — details DATA_MAP.md me, yahan ledger status)
+- KYA: kaggle_2020_2024 (NIFTY/BN 1-min spot+options, 2020-24, untracked ~7GB). KYUN: raw > GitHub limit. RECOVERY: kaggle dataset `indian-nifty-and-banknifty-options-data-2020-2024` (zip bhi repo me `bot2/harness/data/kaggle_2020_2024/*.zip` — 2026-12-20 verified live).
+- KYA: dhan_rolling (NIFTY+SENSEX ATM±10 1-min, 2021-26, 1828 gz, untracked 1.3GB). RECOVERY: `gh release download data-v1 --repo Ved-Aghera-15/dhan-nifty-sensex-options-1min --pattern "dhan_rolling_YYYY.tar"` (2026-12-20 VERIFIED — reset ke baad isi se wapas aaya, tars + extract 1828 files ✓).
+- KYA: zenodo_2017_2020 (NIFTY options 2017-20, sparse). RECOVERY: DATA_MAP.md row 2.
+- KYA: hf_stocks_1min (11 stocks, 321 parquet, 403MB) + stocks_eod (87MB) + currency_eod (36MB) — COMMITTED repo me, reset-proof ✓ (commits 81d73474, e22ebcbc).
+- KYA: Angel One SmartAPI keys (user-side). KYUN nahi aaye ab tak. RECOVERY: /tmp me hi store honge, KABHI commit/push nahi — paper-trade start pe user dega.

@@ -7864,3 +7864,14 @@ Rigs: harness/exp387_hunt.py; data: harness/data/exp387_round{A,B}.json
 - `ivhv_mult` knob (causal full-history VIX/HV20/stoch10 precompute, default-off EXACT-safe). INFRA FIX: WORKER 131.8KB crossed MAX_ARG_STRLEN (E2BIG on subprocess -c) → stdin-spawn (run_local+run_10y); self-caught NameError v1 (DMA200-only vars).
 - 10y: 2.0x +11,218.17 (−2,097) / 1.5x +12,019.84 (−1,296), dono-era worse = dose-response kill. AUDIT-R!=ENGINE-R 7th confirm, C11 re-confirm. K5-I2 long-rule engine-transfer TERMINAL.
 - Files: harness/data/exp422_ivhv_boost.json. Baseline UNTOUCHED (94t +2132.40 + canonical 13t +2073.28 ✓).
+
+---
+# BOT2 SECTION (bot2/ folder — apna HUNT_LOG.md + BOT2_MASTER.md + harness/STATE.json bhi dekho)
+
+## [BOT2 exp466→474] KING-DAY + NON-KING FINAL SYSTEM (2026-12-20, reset-proof proven)
+- Non-king FINAL = **breakout max-3 + DIP-BOUNCE dono saath** (additive: BN ₹1,194/din, NIFTY-dhan ₹785/din; loss-din 78%→45%, streak 17→8).
+- WEAPON-2 dip-bounce: k≥5 lagataar down 1-min → ATM CE → +15min exit. PROVEN 3/3 sources (kaggle BN +₹3.02L, DHAN +₹4.26L, HF-stocks +₹5.77L — full costs, 5 saal). King-din pe BAN (theta).
+- GUARD: din-ka-STOP −₹3k (exp474) — worst-day aadha (−11.9k→−5.6k), kamaai ~wahi. Dip-cap BAN (72% kamaai kaat deta).
+- Chop-detection topic CLOSED (15/15 filters FAIL — exp470). exp471 raaz: girti-hui uthata hai, chadhti-hui aur chadhta hai.
+- Reset-proof LIVE DEMO: session reset hua, repo se hard-reset sync + dhan 1.3GB re-download (DATA_MAP command) + exp473.py rewrite — ZERO loss. Commits: 96346e05→79385a36.
+- Pending: paper-trade (Angel One keys user-side). Records: bot2/HUNT_LOG.md (exp466-474), bot2/BOT2_MASTER.md (WEAPON-1/2 + guard), bot2/harness/STATE.json (GPS).
