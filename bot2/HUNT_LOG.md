@@ -547,3 +547,9 @@ Trade: k>=5 lagataar down 1-min bars → ATM CE kharido next-bar close pe, exit 
 - Verdict: WEAPON-2 DIP-BOUNCE BAKED (neeche MASTER me). Rule: non-king din, k>=5 lagataar down 1-min bars → ATM CE, exit +15min (h15 best: 3/3 sources), 30-min dedupe, full-cost math me hi sahi.
 - Caveats (SACH): ~4-5 entries/din (correlated); multiple-testing (16th test) — par 3 independent sources ne replicate kiya, inflation risk kam; ATM CE me ₹3-10k capital; DHAN ATM±10 strikes only.
 - Files: exp473.py, data/exp473_results.json (+progress jsonl).
+
+## exp473b — NON-KING FINAL DECISION UPDATE (user order: "non-king decision me hathiyar add karo") — DONO SAATH ADDITIVE ✅
+Purana non-king hukum (exp466): breakout max-3 as-is. Ab dip-bounce jodke combined check (checkpoints se, non-king din, common days):
+- KAGGLE-BN (911 din): breakout ₹879/din + dip-bounce ₹315/din = **combined ₹1,194/din** | loss-din 44.7%, worst −₹8.7k, streak 8 (pehle 78% loss-din, streak 17)
+- DHAN-NIFTY (912 din): ₹427/din + ₹359/din = **combined ₹785/din** | loss-din 45.8%
+- Verdict: **NON-KING FINAL = breakout max-3 + dip-bounce CE (dono)** — 1+1=2 additive, ek doosre ko cancel nahi karte. Streak/loss-din aadhe. Sizing note: worst-day bada (4-5 dip trades + 3 breakout) — capital split zaroori.

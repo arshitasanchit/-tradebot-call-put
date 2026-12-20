@@ -219,4 +219,4 @@ Ye rules NIFTY + BANKNIFTY + SENSEX + 11 STOCKS (1-min options, HF data) pe SAME
 5. Full-cost math hi sach: ₹20/order + exch + STT + GST. Iske bina ye trade mat karo.
 6. Capital: ATM CE lot me ₹3-10k lagta hai (₹500 me nahi). Position size = isliye chhota rakho.
 
-**King-din combo:** King din → KING breakout (Weapon-1). Non-king din → DIP-BOUNCE (Weapon-2). Dono milke saare din kaam karte hain.
+**King-din combo:** King din → KING breakout (Weapon-1). Non-king din → **DONO saath: breakout max-3 + DIP-BOUNCE (Weapon-2)** — combined additive: BN ₹1,194/din, NIFTY ₹785/din (dhan), loss-din 78%→45%, streak 17→8. Capital split: dip-bounce ke 4-5 trade chhote rakho (worst-day bada hota hai).
