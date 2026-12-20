@@ -433,3 +433,11 @@ Source: exp462 BRK-ALL non-king subset (11,753 trades, 1,848 dino). Same pre-reg
 - **Filter-test (candidates se):** max-3 + A1-A2-only = ₹571/din vs max-3 ₹579/din — improvement NAHI (window-kaat late A3 win bhi kaat-ta hai). Causes descriptive hi sahi, filter fail (exp451/456 pattern repeat).
 - **King vs non-king cause-gap:** trade#1 king +₹702-840 vs non-king +₹399-512; trend-din king ka payoff ~2x. King-edge har cause-bucket me consistent.
 - Files: exp463.py, data/exp463_results.json.
+
+## exp464 — NON-KING SECRETS APPLIED (user order): cause-secrets ko engine-rules banake backtest
+Pre-registered vetoes (entry-time-observable only): V-PREM (ep<50 veto), V-TREND (|move since 09:20|<0.3% veto), V-COMBO (dono) + BASE-NK anchor. Non-king days only, breakout engine max-3, full costs. Chunk-rule followed (day-isolated chunks + progress-resume + EXACT gate).
+- **EXACT GATE PASS: BASE-NK 5,014 trades / ₹10,69,400 = exp462 max-3 truncation bit-exact ✓**
+- **VERDICT: SAARE secret-filters FAIL.** V-PREM ₹577/din (no-op — sirf 62 trades veto hue), V-TREND ₹501/din (−₹78/din, −₹3.6L/5yr), V-COMBO ₹506/din. BASE as-is ₹579/din best.
+- Kyun: cause-buckets descriptive hai (kahan paisa banta/khota hai), prescriptive nahi (veto lagane pe trend-jeet bhi kaat-ta hai — exp451/456/463 ka 5th confirmation). Non-king ka best config = breakout max-3 bina kisi veto.
+- **FINAL non-king answer: breakout max-3 (₹579/din, worst −₹2,817) = watch-list ₹25k+ tier. Swing non-king BAN (exp462).** King days aage bhi main focus (₹1,284/din).
+- Files: exp464.py, data/exp464_trades.jsonl (16,834), data/exp464_progress.jsonl (1,922 din), data/exp464_results.json.
