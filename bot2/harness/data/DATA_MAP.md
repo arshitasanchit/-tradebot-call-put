@@ -59,3 +59,22 @@
 - Manifest (resume/verify): `exp468_manifest.jsonl` (~3,900 entries, 0 err).
 
 | 17 | STOCKS OPTIONS 1-MIN (HF trademarkk) | `bot2/harness/data/hf_stocks_1min/` (11 stocks, 321 parquet) | 2022→2026 monthly expiries, full 1-min chains OHLC+OI | 403M | **COMMITTED (exp469)** | HF `thetrademarkk/india-index-options-1m` → `stocks_options/{STOCK}/{expiry}.parquet` (resume fetcher exp469_fetch.py; TATAMOTORS folder absent). Wahan aur bhi: options/{NIFTY,BANKNIFTY,SENSEX} full chains + mcx futures (3 sym). Currency 1-min NAHI hai. |
+
+## NEW (options-data import batch, 2026-12-20): NSE/BSE/MCX recovery
+Raw parquet/CSV **commit NAHI** (bade; GitHub 100MB limit). Sirf ye map + chhote audit/manifest commit. Re-download niche source se.
+
+| # | Dataset | Location | Coverage | Rows | Source (re-download) |
+|---|---------|----------|----------|------|----------------------|
+| 18 | NIFTY EOD options | `bot2/harness/data/rissin_nse_options/historical_daily/NIFTY/` | 2001-06-04→2026-06-29 | 8,443,334 / 6,184 din | HF `rissin/nse-options-intraday` |
+| 19 | BANKNIFTY EOD options | `.../historical_daily/BANKNIFTY/` | 2005-06-10→2026-06-29 | 4,122,965 / 5,177 din | HF `rissin/nse-options-intraday` |
+| 20 | SENSEX 1-min (Upstox) | `.../upstox_intraday/SENSEX/` | 2024-10→2026-07-16 | 63,956,178 | HF `rissin/nse-options-intraday` |
+| 21 | NSE stock+index options EOD 2001-2020 | `bot2/harness/data/nse_fobhav_2000_2020/{optstk,optidx}/` (20+20 year-parquet) | 2001-06-04→2020-08-31 | 109,779,299 (439 OPTSTK + 17 OPTIDX sym) | Kaggle `tanay001/nseindia-futures-options-daily` (CC0); extract `/tmp/extract_nse_fobhav.py`; audit `nse_fobhav_2000_2020/audit.json` |
+| 22 | NSE options EOD 2022 | `bot2/harness/data/nse_cmts_2022/` (optstk_2022 + optidx_2022) | 2022-02-01→2022-08-17 | 6,293,250 (201 stocks) + 738,972 idx | Kaggle `akshaypawar7/nse-daily-bhavcopy` (CC0) |
+| 23 | NSE stock options EOD 2016 (Nifty-50 union) | `bot2/harness/data/nse_fo_filtered_2016/optstk_2016.parquet` | 2016-01-01→2016-08-09 | 1,032,825 (35 stocks) | Kaggle `darshshah1010/nifty50-f-and-o-historical-data-filtered` (CC0) |
+| 24 | BSE index options EOD (SENSEX+BANKEX) | `bot2/harness/data/bse_index_options_2024_2026/` | 2024-01-02→2026-12-18 | 432,205 | BSE bhavcopy `https://www.bseindia.com/download/Bhavcopy/Derivative/BhavCopy_BSE_FO_0_0_0_YYYYMMDD_F_0000.CSV` (2023+ pehle HTML/404) |
+| 25 | MCX crude-oil + natural-gas options 1-min | `bot2/harness/data/mcx_options_1min/{crudeoil,naturalgas}/` (40 CSV each) | 2026-09-16→2026-12-10 | ~827K rows each | GitHub `RIDHAMGSHETH/Intraday-tick-by-tick-data-storage` |
+| 26 | FINNIFTY 1-min sample (opt+fut+spot) | `bot2/harness/data/index_options_samples/finnifty-options-futures-spot-1min/` | 2026-10-21 (1 din) | 10,439 opt | sample |
+
+- **Quality flags**: nse_fobhav 30,716 rows (0.028%) NaT-date drop; NIFTY/BANKNIFTY EOD me Jan-1 rows; BSE `manifest.jsonl` me duplicate entries (parquet clean); MCX sirf crude+natgas (gold/silver options abhi bhi NO free source).
+- **Correction to exp468 SACH**: MCX options bilkul "NO free data" nahi — crude-oil + natural-gas 1-min options mil gaye (#25), par gold/silver abhi bhi missing.
+- Cached source zips: `/tmp/nse_daily_bhavcopy.zip`, `/tmp/nse_fobhav_2000_2020.zip`, `/tmp/nifty50_fo_filtered.zip`. BSE downloader: `/tmp/fetch_bse_options.py`.
