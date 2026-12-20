@@ -138,6 +138,11 @@ Sirf wo rules jo pre-registered backtest me PASS hue — baaki sab watch-list/ba
 - **9 YouTube rules (exp447)** — candle-SL, trail, OTM, straddle-2PM, VWAP, 9:45, 3PM-exit, 10:00-window, 1-strike-OTM — sab fail.
 - **Unlimited trades (exp450b)** — profit 99% pehle 3 me, baaki sirf risk.
 
+### ✅ BAKE #5 (exp457, user-ratified): DAY-STOP ₹3,000
+- **Din ka running total −₹3,000 hit -> us din ka trading BAND. Koi naya trade nahi, kal phir.**
+- Proof (exp457 sim, swing+breakout, 5yr): sirf −6% total profit ka kharcha, worst-day −₹4,565 -> −₹3,596, disaster-days (−₹9k+ tak gaye the) pe lock. 20% max-loss hukumnaama ka exact number.
+- Kabhi override NAHI — "bas ek aur trade" = hukum-tod, exp448 averaging zeher yaad rakho.
+
 ### 📋 WATCH-LIST (baked nahi — paper pe observe)
 - IV-cold size-booster (N32): IV thanda = bada lot candidate (skip-rule nahi, size-rule).
 - Event-day skip (A9): unjustified — event dino me bhi profit. Skip mat karo.

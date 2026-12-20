@@ -392,3 +392,6 @@ Autopsy of all losing trades (swing SW-0.5 3,021 / breakout max-3 1,212) — exi
 - **SACH #4: late trades = repair-crew.** Cap-sweep: cap-3 +₹392k / cap-5 +₹421k / cap-8 +₹446k / cap-10 +₹469k / cap-15 (BASE) +₹522k — kam cap = kam total. Aur WORST-DAY cap kam karne pe BURA: cap-10 worst −₹9,276 vs cap-15 −₹4,565 — late trades disaster-din ko recover karte hai; cap ghatane se loss LOCK ho jata hai. Over-trading chuk nahi, recovery-engine hai.
 - **SACH #5 (ek ASLI chuk — sim vs live gap):** disaster dino me din ka running loss −₹9k+ tak gaya tha late-recovery se wapas −₹4.5k pe aaya. LIVE me hukumnaama ka 20% day-stop beech me rok dega → recovery miss. DAY-STOP sim: stop-3000 → total +₹491k (sirf −6%), 19 stop-days, worst-day −₹3,596; stop-5000 → +₹510k, worst −₹6,401. **Day-stop = live-compatible protection, ~6% profit ki keemat — BAKE-CANDIDATE (user confirm baaki).**
 - Files: analysis inline (exp456/exp450 trade files se), results is entry me. Koi naya script nahi.
+
+## exp458-BAKE — DAY-STOP ₹3,000 permanent (user: "hanji kardo")
+- BOT2_MASTER.md BAKED RULES me #5 add: din ka running loss −₹3,000 -> trading band us din. exp457 proof: −6% total cost, worst-day −₹3,596, 20%-hukumnaama compatible. Override kabhi nahi.
