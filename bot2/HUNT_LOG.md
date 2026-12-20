@@ -406,3 +406,11 @@ Pre-registered size-reduction variants (trade-level recompute, V.cost exact, 5yr
 - User ka faisla: profit-max > suraksha. BOT2_MASTER.md me BAKE #5 ab REMOVED-marker ke saath (koi galti se wapas na laga de).
 - Baked rules ab wapas 4 (breakout / max-3 / swing-1lot / sizing). Risk disclosed: worst-day −₹4,565 = 30% of ₹15k.
 - Numbers preserved: day-stop-3000 sim = +₹491,101/worst −3,596 (exp457/459) — wapas lana ho to proof ready.
+
+## exp461 — BUYER/SELLER PROXY test: futures OI+price quadrant at trade entry (user: "karo")
+Data: futures 1-min OI+volume (kaggle 2020-24). State at entry (30-min window, ±0.1% price/OI thresholds, no lookahead): LONG_BUILD / SHORT_COVER / SHORT_BUILD / LONG_UNWIND / NEUTRAL. Annotated saare 4,233 trades (breakout max-3 + swing SW-0.5).
+- **BREAKOUT: saare states POSITIVE** (mean +₹353-653); fight-states (CE in SHORT_BUILD / PE in LONG_BUILD) sirf 15/1212 trades — breakout apne aap OI-aligned hota hai. Koi veto-material nahi.
+- **SWING: saare states POSITIVE** (mean +₹121-230). CE-in-SHORT_BUILD (n=864, mean +₹114) = "fresh sellers ke against CE" bhi net positive.
+- **VERDICT: NO EDGE — OI-state filter/improvement nahi ban sakta.** System har buyer/seller regime me profit karta hai; koi loss-zone quadrant nahi. Step-2 veto sim trigger NAHI hua (pre-registered condition fail).
+- Proxy-sach: asli tick order-flow nahi hai, ye OI-proxy hai — aur wo bhi yahan kuch naya nahi boltа. "Buyer/seller dekh ke shortcut" = nahi mila; jo hai wo already har regime me kaam kar raha hai.
+- Files: exp461.py, data/exp461_trades.jsonl (4,233), data/exp461_results.json.
