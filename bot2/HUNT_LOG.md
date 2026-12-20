@@ -383,3 +383,12 @@ Pre-registered: V1 full-veto / V2 dir-veto @ 0.3% & 0.5% intraday move threshold
 - Baaki 2 candidates bhi same data pe test: T2-window veto FAIL (438k vs 522k, loss-days worse); instrument-split = BN per-trade 3x behtar (+230 vs +78) par BN-only total kam — veto nahi, sizing knowledge.
 - **FINAL: SW-0.5 as-is stays king; autopsy ke 3/3 candidates FAIL — koi naya rule nahi.** Swing ka 82% losing-trades wala structure asymmetric-payoff design hai, bug nahi.
 - Files: exp456.py, data/exp456_trades.jsonl (11,922), data/exp456_results.json, data/exp456_progress.jsonl.
+
+## exp457 — DEEP CHUK-HUNT: losers ki surgery (user: "hum kaha chuk gaye?")
+Autopsy of all losing trades (swing SW-0.5 3,021 / breakout max-3 1,212) — exit-anatomy + cost-split + revenge + cap/day-stop sims.
+- **SACH #1: direction galat nahi tha.** Swing losers me 97% (2,142/2,470) C2C pe exit ratio 0.75-0.999 (premium entry se bas thoda niche, exit ≈ entry). Crash losers sirf 4/2,470 (<0.25 ratio). 15:25 force-exit losers sirf 72 @ avg −₹24. Market rasta nahi diya, maar nahi paada.
+- **SACH #2: loss = 85% price-drib + 15% kharche.** Total swing loss ₹4.51L = ₹3.84L price-drib (avg ₹155/trade) + ₹67k costs (avg ₹27). Har adhoora probe ≈ ₹183 (swing) / ₹134 (breakout).
+- **SACH #3: revenge poison NAHI.** Loss ke baad agla breakout trade bhi +₹224 mean; din ka pehla trade loss ho to bhi din +₹356 average (trades 2-3 recover karte hai).
+- **SACH #4: late trades = repair-crew.** Cap-sweep: cap-3 +₹392k / cap-5 +₹421k / cap-8 +₹446k / cap-10 +₹469k / cap-15 (BASE) +₹522k — kam cap = kam total. Aur WORST-DAY cap kam karne pe BURA: cap-10 worst −₹9,276 vs cap-15 −₹4,565 — late trades disaster-din ko recover karte hai; cap ghatane se loss LOCK ho jata hai. Over-trading chuk nahi, recovery-engine hai.
+- **SACH #5 (ek ASLI chuk — sim vs live gap):** disaster dino me din ka running loss −₹9k+ tak gaya tha late-recovery se wapas −₹4.5k pe aaya. LIVE me hukumnaama ka 20% day-stop beech me rok dega → recovery miss. DAY-STOP sim: stop-3000 → total +₹491k (sirf −6%), 19 stop-days, worst-day −₹3,596; stop-5000 → +₹510k, worst −₹6,401. **Day-stop = live-compatible protection, ~6% profit ki keemat — BAKE-CANDIDATE (user confirm baaki).**
+- Files: analysis inline (exp456/exp450 trade files se), results is entry me. Koi naya script nahi.
