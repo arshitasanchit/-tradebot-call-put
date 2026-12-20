@@ -374,3 +374,12 @@ Autopsy-only (descriptive, in-sample) — koi naya rule bake NAHI hua; candidate
 - **CANDIDATES (pre-registered test baaki, abhi bake nahi):** (1) swing par trend-din-veto (intraday pehchan chahiye), (2) 10:30-11:30 window dono systems weakest, (3) BN swing loss-size bada — sizing tweak.
 - Caveat: in-sample autopsy — jo filter isme dikhe wo OUT-OF-SAMPLE/second-source confirm ke bina bake NAHI hoga (multiple-testing discipline).
 - Files: exp455.py, data/exp455_results.json.
+
+## exp456 — SWING trend-day VETO test (exp455 autopsy candidate #1, user: "karo")
+Pre-registered: V1 full-veto / V2 dir-veto @ 0.3% & 0.5% intraday move threshold (09:20-anchored, no lookahead). BASE = SW-0.5 exact re-run sanity anchor.
+- **Sanity: BASE +₹521,731 / mean +172.7 = exp453 ka exact match ✅**
+- **VERDICT: TREND-VETO FAIL.** V1-0.3 +₹402k, V1-0.5 +₹362k, V2-0.3 +₹472k, V2-0.5 +₹431k — sab BASE (₹522k) se peeche. V1-0.5 per-trade +₹309 (vs +₹173) behtar par total −₹160k kam.
+- **Kyun fail:** autopsy me trend-din LOSS-day avg −₹935 dikha tha, par wahi trend dino swing ke BADE jeet bhi dete hai (bounce-93% catch) — veto dono kaat-ta hai. Trend-day losses edge ki keemat hai.
+- Baaki 2 candidates bhi same data pe test: T2-window veto FAIL (438k vs 522k, loss-days worse); instrument-split = BN per-trade 3x behtar (+230 vs +78) par BN-only total kam — veto nahi, sizing knowledge.
+- **FINAL: SW-0.5 as-is stays king; autopsy ke 3/3 candidates FAIL — koi naya rule nahi.** Swing ka 82% losing-trades wala structure asymmetric-payoff design hai, bug nahi.
+- Files: exp456.py, data/exp456_trades.jsonl (11,922), data/exp456_results.json, data/exp456_progress.jsonl.
