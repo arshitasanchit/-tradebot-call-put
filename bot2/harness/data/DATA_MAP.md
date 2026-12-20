@@ -48,3 +48,12 @@
 
 ## Secrets
 - Kaggle token: `~/.kaggle/access_token` (KABHI repo me nahi). Angel One keys: aaye toh `/tmp` pattern only.
+
+## NEW (exp468, 2026-12-20): STOCKS + CURRENCY options EOD
+| # | Dataset | Location | Coverage | Size | Source (re-download) |
+|---|---|---|---|---|---|
+| 14 | 12-stock OPTIONS EOD chain | `bot2/harness/data/stocks_eod/` (12 year-gz) | 2015-01→2026-12-18, RELIANCE/HDFCBANK/TCS/INFY/ICICIBANK/SBIN/TATASTEEL/TATAMOTORS/AXISBANK/WIPRO/LT/KOTAKBANK, full strike chain | 87M gz (~7.4M rows) | NSE fo-bhavcopy (old + UDiFF) — exp468_fetch.py resume-safe |
+| 15 | CURRENCY OPTIONS EOD (CDO) | `bot2/harness/data/currency_eod/` (3 year-gz) | 2024-07→2026-12-18, USDINR/EURINR/GBPINR/JPYINR + EURUSD/GBPUSD/USDJPY/USDJPY crosses | 36M gz | `https://nsearchives.nseindia.com/archives/cd/bhav/BhavCopy_NSE_CD_0_0_0_YYYYMMDD_F_0000.csv.zip` |
+| 16 | Stock-option 1-min SAMPLE | `bot2/harness/data/kaggle_stocks_sample/` | HCLTECH CE 1 contract, Jan-2026, full 1-min | 0.5M | kaggle `djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick` |
+- **SACH**: currency 2024-07 se PEHLE kahin nahi (old-CD probe 0/168 zip). **MCX options = NO free data** (mcxindia.com Akamai 403; kaggle/github = futures-price only). Stocks/currency ka 1-min options FREE me nahi mila (sirf EOD) — breakout 1-min engine inpe possible NAHI, EOD expiry-studies possible.
+- Manifest (resume/verify): `exp468_manifest.jsonl` (~3,900 entries, 0 err).

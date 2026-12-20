@@ -483,3 +483,11 @@ Data scan: SENSEX 1-min options ZINDA mila (dhan rolling, 914 files, 2021-11→2
 - **Tradeable vetoes max-3: BASE ₹459 | V-TREND ₹189 ❌ | V-PREM ₹459 (no-op) | V-COMBO ₹189 ❌** — 9th-10th confirmation, filter-pattern universal.
 - **FINAL: non-king system (breakout max-3) ab 3 instruments verified: NIFTY + BANKNIFTY + SENSEX.** MCX/currency/stocks = data-intezaar.
 - Files: exp467.py, data/exp467_trades.jsonl, exp467_vetoes.jsonl, exp467_progress.jsonl, exp467_results.json.
+
+## exp468 — MCX/currency/stocks DATA HUNT (user order) — SACH REPORT
+- **STOCK OPTIONS EOD: POORA MILA** — 12 liquid F&O stocks, full chain, 2015-01→2026-12-18 (~7.4M rows, 87M gz, NSE fo-bhavcopy old+UDiFF dono format handle). Resume-safe fetcher, 0 errors.
+- **CURRENCY OPTIONS EOD: MILA (2024-07 se)** — USDINR/EURINR/GBPINR/JPYINR + 3 crosses, ~1.5M rows, 36M gz. Usse pehle ka CD bhavcopy NSE archives pe NAHI hai (probe 0/168).
+- **MCX: BLOCKED** — mcxindia.com Akamai 403; kaggle/github hunt = futures price only, options data ZERO free.
+- **Stocks 1-min options**: sirf proof-sample (HCLTECH 1 contract Jan-2026). Poora 1-min stocks/currency free me NAHI milta.
+- **ENGINE SACH**: 1-min nahi = breakout engine inpe test IMPOSSIBLE free data se. Jo ab test ho sakta hai: EOD expiry-day studies (king-day premium/gap behavior on 12 stocks + USDINR) — exp469 candidate.
+- Files: exp468_fetch.py, data/stocks_eod/ (12 gz), data/currency_eod/ (3 gz), data/exp468_manifest.jsonl, data/exp468_oldcd_probe.json, data/kaggle_stocks_sample/.
