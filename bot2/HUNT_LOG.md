@@ -414,3 +414,11 @@ Data: futures 1-min OI+volume (kaggle 2020-24). State at entry (30-min window, �
 - **VERDICT: NO EDGE — OI-state filter/improvement nahi ban sakta.** System har buyer/seller regime me profit karta hai; koi loss-zone quadrant nahi. Step-2 veto sim trigger NAHI hua (pre-registered condition fail).
 - Proxy-sach: asli tick order-flow nahi hai, ye OI-proxy hai — aur wo bhi yahan kuch naya nahi boltа. "Buyer/seller dekh ke shortcut" = nahi mila; jo hai wo already har regime me kaam kar raha hai.
 - Files: exp461.py, data/exp461_trades.jsonl (4,233), data/exp461_results.json.
+
+## exp462 — ALL-DAYS test (user: "ye system all day may try kar") — breakout + swing on EVERY trading day (2,406 dino, 29,437 trades, 2020-24)
+Engines exact (exp450 breakout / exp456-BASE swing), king-filter removed. King-subset sanity: BRK ₹648,814 = exp450b ✓, SW ₹521,731 = exp453/456 exact ✓.
+- **BREAKOUT unlimited:** ALL +₹13.9L (₹600/din, 61.6% loss-days, worst −₹8,478) | KING ₹6.49L (**₹1,378/din**, 31.8% loss-days, worst −₹3,249) | NONKING ₹7.43L (₹402/din, 69.2%, worst −₹8,478).
+- **BREAKOUT max-3:** ALL +₹16.7L total (zyada total!) par ₹722/din, **71.5% loss-days** | KING ₹6.05L, ₹1,284/din, 44.4% | NONKING ₹10.7L, ₹579/din, **78.4% loss-days**.
+- **SWING:** ALL ₹7.06L (₹337/din) | KING ₹5.22L (**₹1,228/din**, 47.5%) | NONKING ₹1.85L (₹111/din, 70.5%, **worst −₹17,327!!**) — swing non-king pe 11x kharab + catastrophic tail.
+- **VERDICT:** (1) **KING-DAY EDGE CONFIRMED quantitatively** — expiry-din per-day profit breakout 2.2x / swing 11x non-king se zyada; theta+gamma expiry-din ka asli moat. (2) All-days = zyada TOTAL par diluted efficiency + 70%+ loss-days + bade tails — system survive karta hai (breakout) par king-focus behtar. (3) **SWING = sirf KING-days (BAN non-king, worst −₹17.3k).** (4) Breakout all-days = watch-list ₹25k+ capital tier (positive ₹579/din, worst −₹2,817 theek).
+- Files: exp462.py, data/exp462_trades.jsonl (29,437), data/exp462_progress.jsonl.
