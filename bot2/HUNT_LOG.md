@@ -365,3 +365,12 @@
 - **BAN list bhi bake:** N34 averaging (0% win), least-price entry, ULTA-10 standalone, alignment filter, 9 YouTube rules, unlimited trades.
 - **Watch-list (bake nahi):** IV-cold size-booster, event-day-skip-unjustified, dono-dukan combo ₹15k+, ULTA paper-observe.
 - Files: bot2/BOT2_MASTER.md (BAKED RULES section). Koi naya test nahi — sirf records.
+
+## exp455 — LOSS AUTOPSY of baked systems (user order: "losses kahan hue, reason kya miss hua")
+Autopsy-only (descriptive, in-sample) — koi naya rule bake NAHI hua; candidates neeche.
+- **BREAKOUT max-3 (1,212 trades, +₹6.05L):** 870/1212 trades (72%) lose, avg −₹134, worst −₹2,216. Gross win +₹7.21L vs gross loss −₹1.16L — profit = kuch bade jeet, losses chhote-frequent (asymmetry hi engine hai). Loss-days 209/471 (44.4%), **max 7 loss-days streak**. Loss-day profile: chop 150 din avg −₹313, trend 59 din avg −₹460. Chop = loss factory (86.6% chop-trades lose; chop total +₹72k vs trend +₹532k). Time: A2 (10:30-11:30) worst 77.3% loss-share.
+- **SWING SW-0.5 (3,021 trades, +₹5.22L):** 2,470 trades (82%) lose, avg −₹183, worst −₹2,662. Loss-days 202/425 (47.5%), streak 7. **KAUFNAAK: trend-din losses = 130 din avg −₹935 (sum −₹1.22L of −₹1.41L total)** vs chop avg −₹266 — swing ka asli nuksan strong-trend dino pe counter-trade hai. T2 (10:30-11:30) worst 86.1% loss-share. Worst days sab BANKNIFTY.
+- **COMBO day-level:** 417 common dino me dono lost sirf 70 (16.8%), dono won 128 (30.7%); combo worst day −₹2,820; combo total +₹11.27L. Diversification kaam kar rahi hai.
+- **CANDIDATES (pre-registered test baaki, abhi bake nahi):** (1) swing par trend-din-veto (intraday pehchan chahiye), (2) 10:30-11:30 window dono systems weakest, (3) BN swing loss-size bada — sizing tweak.
+- Caveat: in-sample autopsy — jo filter isme dikhe wo OUT-OF-SAMPLE/second-source confirm ke bina bake NAHI hoga (multiple-testing discipline).
+- Files: exp455.py, data/exp455_results.json.
