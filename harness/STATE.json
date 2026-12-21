@@ -1,5 +1,17 @@
 {
  "_comment": "MACHINE-READABLE STATE — HAR ROUND KE END ME UPDATE HOTA HAI (ROUND-CLOSE RULE, CHECKPOINT.md). bootstrap.py isi se fresh chat me resume point batata hai.",
+ "resume_settings": {
+  "active_state": "bot2/harness/STATE.json",
+  "read_order": [
+   "bot2/harness/STATE.json",
+   "RESTORE.md",
+   "bot2/BOT2_MASTER.md",
+   "CHECKPOINT.md"
+  ],
+  "backup_rule": "Har milestone par task branch me commit + push + draft PR; /tmp ya chat par dependent mat raho.",
+  "zero_loss_rule": "Naya data/scripts/results repo me commit karo ya RESTORE.md ledger me KYA/KYUN/RECOVERY/OWNER track karo.",
+  "settings_only": "Baseline/tests user request ke bina skip karo."
+ },
  "last_exp": "exp426",
  "next_exp": "exp427",
  "last_round_name": "exp426-india-engine-port",

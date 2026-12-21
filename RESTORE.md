@@ -121,12 +121,7 @@ close hogi jab item import ho jaye ya user explicitly close kare.
 
 | 9 | Chat backup 6 (1 txt, 1,974 lines — exp313 visual sweep books 5-9, READ campaign complete, kaufman batches 4-6, batch 7 read-complete where commit cut) | 2026-12-10 session me aaya; chats 1-5 pehle se durable the, chat6 raw repo-copy missing thi | **IMPORTED-COMPLETE:** `harness/data/chat_transcripts/chat6_2026-12-09_to_10_exp313-visual-sweep-read-campaign-kaufman-batches.txt` (secret-scan 0 matches pre-commit) | agent | IMPORTED-COMPLETE (2026-12-10) |
 
-**Sweep-status (har session/round ke end me update):** is ledger ke alawa
-koi un-imported item NAHI hai (13-area crosscheck: 4 chat backups (ab repo
-ke `harness/data/chat_transcripts/` me durable), AGENTS,
-CHECKPOINT, JOURNEY, RESTORE, README, harness/README, STATE all-fields,
-config, harness/ scripts+data, books/, git+tests — sab imported). Naya
-session aaye to pehla kaam: ye table refresh + uploads check.
+**Sweep-status (har session/round ke end me update):** Ledger me entries #1, #2, #3 aur #7 abhi OPEN hain; unke recovery paths owner ke saath tracked hain. Bot2 raw-data gaps `bot2/harness/data/DATA_MAP.md` me track hain. Naya session pehla kaam ye table refresh + uploads check kare; baseline/tests settings resume ka hissa nahi hain.
 
 ---
 *Ye file har round ke baad update hoti hai agar koi naya gap khule ya band
