@@ -7871,7 +7871,7 @@ Rigs: harness/exp387_hunt.py; data: harness/data/exp387_round{A,B}.json
 ## [BOT2 exp466→474] KING-DAY + NON-KING FINAL SYSTEM (2026-12-20, reset-proof proven)
 - Non-king FINAL = **breakout max-3 + DIP-BOUNCE dono saath** (additive: BN ₹1,194/din, NIFTY-dhan ₹785/din; loss-din 78%→45%, streak 17→8).
 - WEAPON-2 dip-bounce: k≥5 lagataar down 1-min → ATM CE → +15min exit. PROVEN 3/3 sources (kaggle BN +₹3.02L, DHAN +₹4.26L, HF-stocks +₹5.77L — full costs, 5 saal). King-din pe BAN (theta).
-- GUARD: din-ka-STOP −₹3k (exp474) — worst-day aadha (−11.9k→−5.6k), kamaai ~wahi. Dip-cap BAN (72% kamaai kaat deta).
+- GUARD: din-ka-STOP −₹3k (exp474) REMOVED/not adopted — worst-day kam hua par net profit har source me gira; isliye active rule nahi. Dip-cap BAN (72% kamaai kaat deta).
 - Chop-detection topic CLOSED (15/15 filters FAIL — exp470). exp471 raaz: girti-hui uthata hai, chadhti-hui aur chadhta hai.
 - Reset-proof LIVE DEMO: session reset hua, repo se hard-reset sync + dhan 1.3GB re-download (DATA_MAP command) + exp473.py rewrite — ZERO loss. Commits: 96346e05→79385a36.
 - Pending: paper-trade (Angel One keys user-side). Records: bot2/HUNT_LOG.md (exp466-474), bot2/BOT2_MASTER.md (WEAPON-1/2 + guard), bot2/harness/STATE.json (GPS).
