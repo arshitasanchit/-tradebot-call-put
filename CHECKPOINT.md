@@ -8,16 +8,17 @@ wahin se continue karo.
 Naya house rule: **har kaam ke saath resume-kit bhi sath-sath update hoti
 hai** — taaki koi bhi fresh chat bina kuch puche apne aap ready ho jaye:
 
-1. `harness/STATE.json` UPDATE: last_exp/next_exp, last_round_name+commit,
-   official_baseline numbers (net/WR/dd/trades/bakes/tests), data_status,
-   next_action, pending_user, 10y-watchlist
+1. `STATE.json` (root canonical small GPS) UPDATE: last_exp/next_exp,
+   last_round_name+commit, next_action, pending_user, read_order.
+   Baseline/tests fields are not required for settings-only resume.
 2. Docs update (jo bhi lage): config.example.yaml (bake/reject record),
    CHECKPOINT.md (baked/rejected lists + current state), RESTORE.md (koi
    naya gap khula ya band hua to)
-3. House-style commit (poora data-curve message me) + FULL-URL push
+3. `[mid-round]` prefix ke saath task branch me commit + push; draft PR kholo.
 
 In teeno ke bina round ADHOORA hai. Fresh chat ka pehla command:
-`python harness/bootstrap.py` — ye STATE.json se sab khud utha lega.
+`python harness/bootstrap.py --settings-only` — root STATE.json se resume point
+uthega; baseline/tests settings-only mode me skip hote hain.
 
 ## NAYA CHAT / SANDBOX RESET — FULL RESUME (ek ek tinka wapas)
 
@@ -27,27 +28,15 @@ fallback, ek hi file me).
 
 Repo khud me apna poora setup carry karta hai. Order me:
 
-1. Clone + branch: `git checkout master` (default `main` PURANA hai —
-   saara kaam `master` par pushed hai)
-2. `pip install -r requirements.txt`
-3. Data: `python harness/setup_data.py --from-repo` (repo copies se
-   guaranteed same baseline) — ya keys ho to `--fetch`
-4. Baseline check: `python harness/official_stack.py`
-   → expected: `26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6`
-   (alag aaya to data ya stack galat — pehle note karo. dd units = pct×100.
-   NOTE: 69%-window RECOVER ho chuka hai — canonical data Sep 4..Nov 25,
-   Nov 27+30 ka extra data hata ke; JOURNEY.md me recovery event documented)
-5. `python -m pytest tests/ -q` (sab pass chahiye)
-6. `JOURNEY.md` (pichli saari chat ka poora record — exp1→exp112, har
-   round ke numbers, 69%-era context preserved) + ye file +
-   `harness/README.md` (gotchas + BAKE BAR) parho — continue
+1. Clone/pull current task branch.
+2. `python harness/bootstrap.py --settings-only` — root `STATE.json` pehle padho.
+3. `bot2/harness/STATE.json`, `RESTORE.md`, `CHECKPOINT.md`, `JOURNEY.md` padho.
+4. /tmp me valuable data ho to repo me copy + `[mid-round]` commit karo.
+5. Baseline/tests user request ke bina skip karo.
 
-**PUSH CONVENTION (remotes sandbox me blocked hain — FULL URL use karo):**
-```
-git push https://github.com/arshitasanchit/-tradebot-call-put.git master
-```
-Kaam ki branch sirf `master` hai; commit messages house-style me — round ka
-poora data curve message me (ye hi journey ka backup hai).
+**PUSH CONVENTION:** Current task branch par commit + push aur draft PR kholo.
+WIP/session-end commits ke liye `[mid-round]` prefix use karo. Baseline/tests
+settings resume ka hissa nahi hain.
 
 **DATA DUTY (kabhi mat bhoolna):** jis din Alpaca keys mil jayein aur
 `harness/setup_data.py --fetch` chal jaye, US DIN `harness/data/` ki dono

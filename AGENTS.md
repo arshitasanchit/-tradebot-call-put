@@ -1,5 +1,7 @@
 # AGENTS.md — IS REPO ME KAAM KARNE WALE AGENT KE LIYE STANDING RULES
 
+> **Canonical settings-only resume:** root `STATE.json` + `python harness/bootstrap.py --settings-only`. Baseline/tests skip. Current delivery task branch + draft PR; purane auto-push/master lines historical reference hain.
+
 **Ye file HAR naye chat/session me sabse pehle apne-aap apply hoti hai.**
 In rules ko follow karna mandatory hai — user ko ye samjhana NAHI padega.
 

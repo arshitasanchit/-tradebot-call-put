@@ -123,6 +123,16 @@ close hogi jab item import ho jaye ya user explicitly close kare.
 
 **Sweep-status (har session/round ke end me update):** Ledger me entries #1, #2, #3 aur #7 abhi OPEN hain; unke recovery paths owner ke saath tracked hain. Bot2 raw-data gaps `bot2/harness/data/DATA_MAP.md` me track hain. Naya session pehla kaam ye table refresh + uploads check kare; baseline/tests settings resume ka hissa nahi hain.
 
+## Settings audit gaps (current)
+
+| Kya | Kyun missing/external | Recovery-path | Owner | Status |
+|---|---|---|---|---|
+| `harness/data/exp403_candidates.json` | Documented tha par generate/commit nahi hua | Source data available hone par regenerate; user go ke baad | agent | OPEN |
+| `bot2/harness/data/exp468_manifest.jsonl` | Git history me bhi missing; `exp468_fetch.py` blindly rerun safe nahi | Original datasets se reconstruct ya controlled re-fetch; pehle DATA_MAP verify | agent + user | OPEN |
+| Bot2 `dhan_rolling`, `kaggle_2020_2024`, `zenodo_2017_2020` raw data | Raw folders absent/README-only; bade external datasets | `bot2/harness/data/DATA_MAP.md` ke source commands | agent + user | OPEN-EXTERNAL |
+| Original uploaded chat/YouTube JSON files | Upload area session-ephemeral | User dobara upload kare; raw repo me copy hoga | user | OPEN |
+| `harness/data/exp419_dma200_gate.json` | Malformed entry report hui thi | Git HEAD/source se verify karke correct karein | agent | OPEN |
+
 ---
 *Ye file har round ke baad update hoti hai agar koi naya gap khule ya band
 ho. Imaandari rule: "kuch reh gaya?" ka jawab yahan se aata hai.*

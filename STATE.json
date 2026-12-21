@@ -1,0 +1,19 @@
+{
+  "last_exp": "exp474",
+  "next_exp": "exp475",
+  "last_round_name": "bot2-exp474-settings-resume",
+  "last_round_commit": "2163d17014b2eec4ecf4f6c7dc26a7a747f8d105",
+  "next_action": "Read bot2/harness/STATE.json and RESTORE.md; pending paper-trade Angel One keys user-side; baseline/tests skipped in settings-only mode.",
+  "pending_user": [
+    "Angel One SmartAPI keys for Bot2 paper trading"
+  ],
+  "read_order": [
+    "STATE.json",
+    "bot2/harness/STATE.json",
+    "RESTORE.md",
+    "CHECKPOINT.md",
+    "JOURNEY.md"
+  ],
+  "backup_rule": "Har milestone par task branch me [mid-round] commit + push + draft PR; /tmp ya chat par dependent mat raho.",
+  "zero_loss_rule": "Naya data/scripts/results repo me commit karo ya RESTORE.md ledger me KYA/KYUN/RECOVERY/OWNER track karo."
+}
