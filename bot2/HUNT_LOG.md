@@ -569,3 +569,15 @@ Combined system (breakout max-3 + dip h15, non-king) pe timeline-sim (entry-time
 - Direction: CE +₹1,182.32 (48 trades); PE +₹4,327.80 (58 trades). Exits: 101 cost-to-cost, 5 target-2x.
 - Verdict: **SCAN_ONLY_NOT_BAKE_ELIGIBLE**. One-year 2023 bull bias; 4y/10y chunk audit and independent-source replication PENDING-EXTERNAL. No bake/live deployment claim.
 - Files: `exp475_kingday_banknifty_2023.py`, `data/exp475_kingday_banknifty_2023_results.json`, `data/exp475_kingday_banknifty_2023_trades.jsonl`, `data/exp475_kingday_banknifty_2023_progress.jsonl`.
+
+## exp476 — KING DAY-ONLY CAUSAL REPLICATION OF exp454 BAKED RULES (scan-only)
+- Rule source: exp454-BAKE / `BOT2_MASTER.md` — BREAKOUT KING + MAX-3 (exp450b), SW-0.5 (exp453), existing ₹7k/₹15k sizing table. King-day calendar follows `exp442_variants.king_day`: BANKNIFTY Thursday through 2023-09-05, Wednesday afterward.
+- Coverage: 52 scheduled King Days; 49 ok, 3 nodata (`2023-01-26`, `2023-03-30`, `2023-06-29`). Only committed BANKNIFTY 2023 options + spot; no external multi-GB download.
+- Rules: breakout max-3 with ATM-at-signal and 09:50–14:30 entries; SW-0.5 separate original cap-15, strict 1 lot, entries through 15:15; buy-only/full V.cost; ₹7k = breakout 1 lot + swing 1 lot, ₹15k = breakout 3 lots + swing 1 lot.
+- Causal implementation: sequential bar-close first-hit exits (2x/C2C/15:25), swing rolling high/low uses prior bars. Legacy independent target/C2C searches and same-bar/overnight entries are not used.
+- Components: BREAKOUT 130 trades, 1-lot net −₹388.95 / 3-lot net +₹4,969.01; SW-0.5 226 trades, net −₹11,898.18.
+- COMBO (356 trades): ₹7k tier net **−₹12,287.13**, win 5.34%, worst day −₹3,494.79, max cumulative DD ₹13,200.51; ₹15k tier net **−₹6,929.17**, win 5.34%, worst day −₹4,094.53, max cumulative DD ₹15,808.13.
+- Same-49-valid-day comparison: exp475 variant +₹3,383.57; legacy breakout-max3 ledger +₹73,714.67; legacy SW-0.5 ledger +₹47,846.36. Legacy rows are historical aggregations, not causal reruns; entry-box/exit implementation differences explain why they are not the same result.
+- Verification: all 356 raw entry/exit premiums and sequential first-hit exits passed; structural/sizing/metric invariants passed; resume rerun produced zero duplicates and identical hashes.
+- Verdict: **SCAN_ONLY_NOT_BAKE_ELIGIBLE**. Causal written-rule replication is negative and does not reproduce legacy positive claims; full original Kaggle/Dhan/Zenodo raw data is required for a 10y replication. No new bake/live claim.
+- Files: `exp476_kingday_baked_rules.py`, `data/exp476_kingday_baked_rules_results.json`, `data/exp476_kingday_baked_rules_trades.jsonl`, `data/exp476_kingday_baked_rules_progress.jsonl`.
