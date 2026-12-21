@@ -1,19 +1,38 @@
 {
   "last_exp": "exp474",
   "next_exp": "exp475",
-  "last_round_name": "bot2-exp474-settings-resume",
-  "last_round_commit": "2163d17014b2eec4ecf4f6c7dc26a7a747f8d105",
-  "next_action": "Read bot2/harness/STATE.json and RESTORE.md; pending paper-trade Angel One keys user-side; baseline/tests skipped in settings-only mode.",
+  "last_round_name": "settings-rules-enforcement",
+  "last_round_commit": "55807f5647431d164d4e1272f1fd81d20bb0530a",
+  "next_action": "Follow AGENTS.md and harness/README.md bake-bar rules; pending paper-trade Angel One keys user-side; baseline/tests only on explicit request.",
   "pending_user": [
     "Angel One SmartAPI keys for Bot2 paper trading"
   ],
   "read_order": [
     "STATE.json",
+    "AGENTS.md",
+    "harness/README.md",
     "bot2/harness/STATE.json",
     "RESTORE.md",
     "CHECKPOINT.md",
     "JOURNEY.md"
   ],
   "backup_rule": "Har milestone par task branch me [mid-round] commit + push + draft PR; /tmp ya chat par dependent mat raho.",
-  "zero_loss_rule": "Naya data/scripts/results repo me commit karo ya RESTORE.md ledger me KYA/KYUN/RECOVERY/OWNER track karo."
+  "zero_loss_rule": "Naya data/scripts/results repo me commit karo ya RESTORE.md ledger me KYA/KYUN/RECOVERY/OWNER track karo.",
+  "backtesting_rules": {
+    "bake_bar": [
+      "Scan full official stack with monster-check",
+      "Direction-split; both-direction-win is reject",
+      "Engine verify mandatory; never bake from scan estimate",
+      "Stack-minus-one contribution",
+      "Interaction check",
+      "dd bar: net rises and drawdown not worse",
+      "Rejected wiring disabled-by-default with docs/tests",
+      "Re-baseline after every bake",
+      "4y STATE-CARRY chunk audit; at least 6/10 chunks positive"
+    ],
+    "causal": "No look-ahead; causal features only",
+    "chunks": "Use harness/chunkkit.py run_state_carry(); naive warmup-only chunks banned",
+    "honesty": "Full costs and honest lens; no fake numbers",
+    "execution": "Run backtests/tests only on explicit user request"
+  }
 }
