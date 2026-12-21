@@ -1,9 +1,9 @@
 {
-  "last_exp": "exp474",
-  "next_exp": "exp475",
-  "last_round_name": "settings-rules-enforcement",
-  "last_round_commit": "55807f5647431d164d4e1272f1fd81d20bb0530a",
-  "next_action": "Follow AGENTS.md and harness/README.md bake-bar rules; pending paper-trade Angel One keys user-side; baseline/tests only on explicit request.",
+  "last_exp": "exp475",
+  "next_exp": "exp476",
+  "last_round_name": "bot2-exp475-kingday-scan",
+  "last_round_commit": "86831e8088b705ed52c51d5529662ac433ff5e5a",
+  "next_action": "exp475 BANKNIFTY 2023 King Day scan complete: SCAN_ONLY_NOT_BAKE_ELIGIBLE; review pending 4y/10y chunk audit and independent-source replication; paper-trade Angel One keys user-side; baseline/tests only on explicit request.",
   "pending_user": [
     "Angel One SmartAPI keys for Bot2 paper trading"
   ],
@@ -12,6 +12,7 @@
     "AGENTS.md",
     "harness/README.md",
     "bot2/harness/STATE.json",
+    "bot2/harness/data/exp475_kingday_banknifty_2023_results.json",
     "RESTORE.md",
     "CHECKPOINT.md",
     "JOURNEY.md"

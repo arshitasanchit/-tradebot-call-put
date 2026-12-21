@@ -561,3 +561,11 @@ Combined system (breakout max-3 + dip h15, non-king) pe timeline-sim (entry-time
 - HF-STOCKS: BASE worst −10.2k → STOP-3k worst **−6.6k**, net 5.77L→5.50L (−4.6%) | DIPCAP3 −72% ❌❌❌
 - Verdict: **DIN-KA-STOP −₹3k REMOVED / NOT ADOPTED** (cum din ka PnL −3k ho jaye → us din band). Worst-day kam hua, par net profit har source me gira (0.5-4.7%); isliye active rule me nahi rakha. DIP-cap BAN (profit kaat deta hai — dip ki baar-baar entries hi paisa hai). Disclosed: dhan breakout daily-agg, timeline me 10:30 approx; 17th test = sizing-control (signal-filter nahi), 3/3 consistent.
 - Files: exp474.py, data/exp474_results.json.
+
+## exp475 — BANKNIFTY 2023 KING DAY BREAKOUT SCAN (scan-only, not bake-eligible)
+- Data: 52 data-derived expiry days from `exp436_expiry_days_BANKNIFTY.csv`; committed BankNifty 2023 1-min options + spot.
+- Rules: fixed ATM strike at 09:20, morning breakout, max 3 trades/day, 2x-target/C2C/15:25 sequential bar-close exits, buy-only, full V.cost, one date-wise lot (25/15).
+- Result: 106 trades, net +₹5,510.12, trade win 4.72%, 41 active days, +₹134.39/active day, +₹105.96/processed King Day, win-days 12.2%, worst day −₹1,052.04, max drawdown ₹3,880.76 (cumulative equity).
+- Direction: CE +₹1,182.32 (48 trades); PE +₹4,327.80 (58 trades). Exits: 101 cost-to-cost, 5 target-2x.
+- Verdict: **SCAN_ONLY_NOT_BAKE_ELIGIBLE**. One-year 2023 bull bias; 4y/10y chunk audit and independent-source replication PENDING-EXTERNAL. No bake/live deployment claim.
+- Files: `exp475_kingday_banknifty_2023.py`, `data/exp475_kingday_banknifty_2023_results.json`, `data/exp475_kingday_banknifty_2023_trades.jsonl`, `data/exp475_kingday_banknifty_2023_progress.jsonl`.
