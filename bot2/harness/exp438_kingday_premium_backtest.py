@@ -12,7 +12,9 @@ import pandas as pd
 import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ROLL = os.path.join(REPO, 'bot2', 'harness', 'data', 'dhan_rolling', 'extracted', 'rolling')
+ROLL = os.path.join(REPO, 'bot2', 'harness', 'data', 'dhan_rolling', 'rolling')
+if not os.path.isdir(ROLL):
+    ROLL = os.path.join(REPO, 'bot2', 'harness', 'data', 'dhan_rolling', 'extracted', 'rolling')
 CAL = os.path.join(REPO, 'bot2', 'harness', 'data', 'exp436_expiry_days')
 OUTD = os.path.join(REPO, 'bot2', 'harness', 'data')
 BRK, EXCH, STT, GST = 20.0, 0.0005, 0.000625, 0.18
