@@ -24,6 +24,12 @@
       "offset": 140000000,
       "bytes": 70000000,
       "sha256": "64ea3fec14ab5779520b966bdf5837e3c774b100541274bcee6de7fcd1a9ca31"
+    },
+    {
+      "file": "zenodo_2017_2020_part_003.bin",
+      "offset": 210000000,
+      "bytes": 70000000,
+      "sha256": "02e43a15004c05a2974fee611e5c7de640224800a87356729af586d3b268c244"
     }
   ]
 }
