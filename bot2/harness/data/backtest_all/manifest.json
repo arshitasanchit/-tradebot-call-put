@@ -7,13 +7,14 @@
     "scope": "Tracked files under bot2/harness/data and harness/data on source_branch; raw/backtest datasets, research corpora, derived results and local-only files are separated.",
     "tracked_files": 24950,
     "tracked_bytes": 11042471340,
-    "scope_note": "Total includes packages, committed raw data, experiment results, books and research transcripts; it is not a raw-data-only total.",
+    "scope_note": "Snapshot at base_commit; includes packages, committed raw data, experiment results, books and research transcripts. It is not a raw-data-only or current-branch total.",
     "verification": [
       "hf_stocks_1min overlap: 321/321 tracked files are present in hf_all_1min_package manifest.",
       "local hf_index_1min overlap: 480/480 manifest records are present in hf_all_1min_package manifest.",
       "Kaggle futures package: 2,406/2,406 CSVs packaged in one 18,503,680-byte part; verify-only and temporary restore passed with zero missing/size mismatches.",
       "Early SENSEX report: 3 Dhan archives hash-verified; 0 usable non-empty SENSEX files through 2023-05-14."
-    ]
+    ],
+    "base_commit": "877374f12107b78903eeafa2e92ff8a367f57fce"
   },
   "restore_order": [
     "bot2/harness/data/hf_all_1min_package",
@@ -63,7 +64,7 @@
       "id": "kaggle_futures_1min",
       "category": "Kaggle NIFTY and BANKNIFTY futures 1-minute CSVs",
       "coverage": "Jan 2020–Oct 2024; 1,203 files per index",
-      "status": "packaged_local_untracked",
+      "status": "packaged",
       "path": "bot2/harness/data/kaggle_futures_1min_package",
       "files": 2406,
       "parts": 1,
@@ -71,7 +72,8 @@
       "source_raw_bytes": 76328765,
       "archived_file_bytes": 16647555,
       "source_zip_entries": 7218,
-      "restore": "bot2/harness/data/kaggle_futures_1min_package/restore_kaggle_futures.py"
+      "restore": "bot2/harness/data/kaggle_futures_1min_package/restore_kaggle_futures.py",
+      "delivery": "PR #2"
     },
     {
       "id": "india_eod_options",
@@ -183,7 +185,7 @@
         "bot2/harness/data/back test bank",
         "bot2/harness/data/kaggle_futures_1min_package"
       ],
-      "note": "Branch tracks README only. Options/spot and futures are packaged separately; both packages are local untracked.",
+      "note": "Branch tracks README only. Options/spot and futures are packaged separately; the futures package is committed in PR #2. The source ZIP remains local-only.",
       "futures_packaged_files": 2406
     },
     {
@@ -322,7 +324,7 @@
       "source_zip_entries": 7218,
       "missing_futures_csv_files": 0,
       "restore": "bot2/harness/data/back test bank/restore_backtest_bank.py",
-      "note": "restore_all restores options/spot and futures sequentially. Both packages are local untracked until commit/push.",
+      "note": "restore_all restores options/spot and futures sequentially. The futures package is committed in PR #2; the source ZIP remains local-only.",
       "futures_package": "bot2/harness/data/kaggle_futures_1min_package"
     },
     {
@@ -454,15 +456,6 @@
         "bot2/harness/data/hf_all_1min_package/early_index_report.json"
       ],
       "note": "Copies are in backtest_all; package-side originals remain untracked."
-    },
-    {
-      "id": "kaggle_futures_1min_package_local",
-      "path": "bot2/harness/data/kaggle_futures_1min_package",
-      "worktree": "PR2",
-      "files": 5,
-      "bytes": 20144407,
-      "status": "untracked_local_only",
-      "note": "2,406 futures CSVs packaged and verified; not committed or pushed."
     }
   ],
   "known_gaps": [
@@ -480,13 +473,13 @@
     },
     {
       "id": "kaggle_futures_1min",
-      "status": "packaged_local_untracked",
-      "detail": "Gap closed locally: 2,406 futures CSVs are packaged in kaggle_futures_1min_package and verified. The package is not committed or pushed yet.",
+      "status": "closed_packaged",
+      "detail": "Gap closed: 2,406 futures CSVs are packaged in kaggle_futures_1min_package, verified, and committed on PR #2.",
       "paths": [
         "bot2/harness/data/kaggle_2020_2024/nifty_data/nifty_fut",
         "bot2/harness/data/kaggle_2020_2024/banknifty_data/banknifty_fut"
       ],
-      "recovery": "Run restore_all.py or restore_kaggle_futures.py after the package is delivered; no download is needed from the local ZIP.",
+      "recovery": "Run restore_all.py or restore_kaggle_futures.py; no download is needed from the local ZIP.",
       "path": "bot2/harness/data/kaggle_futures_1min_package"
     },
     {

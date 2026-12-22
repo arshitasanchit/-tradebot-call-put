@@ -22,17 +22,17 @@ python3 "bot2/harness/data/backtest_all/restore_all.py"
 
 Audited branch: `vibe/remove-bot2-day-stop-0a116b`.
 
-- `bot2/harness/data` + `harness/data` mein **24,950 tracked files / 11,042,471,340 bytes** mile. Ye total packages, raw data, experiment results, books aur research transcripts ka hai—sirf raw data ka total nahi.
+- `bot2/harness/data` + `harness/data` mein **24,950 tracked files / 11,042,471,340 bytes** mile (audit snapshot). Ye total packages, raw data, experiment results, books aur research transcripts ka hai—sirf raw data ka total nahi.
 - HF overlap verify hua: `hf_stocks_1min` ke **321/321** files aur local `hf_index_1min` ke **480/480** manifest records `hf_all_1min_package` mein present hain.
 - **Kaggle futures gap local package mein close ho gaya:** `back test bank` ke 4,812 options/spot CSV ke alawa ab `kaggle_futures_1min_package` mein **2,406 futures CSV** hain—**1 part / 18,503,680 bytes**. Verify-only aur temporary restore dono pass hue; zero missing, zero size mismatch.
-- Source ZIP ke saare **7,218 entries** verify hue. ZIP aur naya futures package abhi untracked/local hain; commit ya push nahi kiya.
+- Source ZIP ke saare **7,218 entries** verify hue. Futures package PR #2 par committed/pushed hai; source ZIP abhi main worktree mein local-only hai.
 - `yt_transcripts` branch mein **23,343 files** hain, jabki purana `yt_mining` README **1,672** kehta hai. Counts reconcile karne zaroori hain; inhe same denominator na maano.
 
 ## Ordered backtest data map
 
 1. `bot2/harness/data/hf_all_1min_package/` — HF index/options/MCX-futures/stocks-options 1-minute Parquet; **3,335 source files, 44 parts**.
 2. `bot2/harness/data/back test bank/` — Kaggle options/spot + Dhan rolling; **4,812 CSV + 1,828 gzip, 22 parts**.
-3. `bot2/harness/data/kaggle_futures_1min_package/` — missing Kaggle NIFTY + BANKNIFTY futures 1-minute CSV; **2,406 files, 1 part**. Local untracked package; restore ke liye `restore_kaggle_futures.py`.
+3. `bot2/harness/data/kaggle_futures_1min_package/` — Kaggle NIFTY + BANKNIFTY futures 1-minute CSV; **2,406 files, 1 part**. PR #2 par committed package; restore ke liye `restore_kaggle_futures.py`.
 4. `bot2/harness/data/india_eod_options/` — NIFTY + BANKNIFTY EOD options, **2015–2026; 288 data gzip files**.
 5. `bot2/harness/data/india_options_2023/` — BANKNIFTY full-chain 1-minute, **2023; 12 monthly gzip files**.
 6. `bot2/harness/data/hf_stocks_1min/` — 11 stocks, **321 Parquet files**. File names 2021–2026 span karti hain; DATA_MAP ka 2022–2026 claim verify karna hoga.
@@ -71,7 +71,7 @@ Experiment outputs (`exp*`, `era*`, `nature*`, etc.) apni existing paths par hai
 Full machine-readable list `manifest.json -> known_gaps` mein hai. Key items:
 
 - **Early SENSEX options 2021–2023-05-14 missing.** Dhan archive check mein first non-empty SENSEX file `2023-05-15` hai; report: `early_index_report.json`.
-- **Kaggle futures 1-minute:** 2,406 CSV ab local `kaggle_futures_1min_package` mein packaged aur verified hain. Package abhi untracked hai; deliver hone ke baad `restore_all.py` se restore hoga.
+- **Kaggle futures 1-minute:** 2,406 CSV `kaggle_futures_1min_package` mein packaged, verified aur PR #2 par committed hain. `restore_all.py` se restore hoga.
 - **Zenodo 2017–2020 raw data** PR2 branch mein nahi hai; only README tracked hai.
 - **SPY options 1-min 2014–2025 (~2.1 GB, 12 parquet)** aur **SPY/QQQ/IWM EOD chains 2008–2025 (~2.9 GB)** `BACKUP_MANIFEST.md` ke mutabiq Git mein kabhi nahi the; raw bytes session-temporary the.
 - **MCX options/currency 1-minute** HF source mein nahi; currency EOD alag present hai.
@@ -84,11 +84,10 @@ Ye files audit ke waqt untracked/local worktree mein the; inhe PR2 branch ka tra
 
 - Main worktree `bot2/harness/data/hf_index_1min/`: **481 files / 1,626,171,729 bytes**; 480 data records HF package se overlap karte hain.
 - Main worktree Kaggle ZIP + `download_manifest.jsonl`: **2 files / 1,179,948,868 bytes**; ZIP listing 7,218 entries verify hui.
-- PR2 `kaggle_futures_1min_package/`: **5 files / 20,144,407 bytes** (tar part, manifests aur scripts); 2,406 futures CSV packaged aur verified, but untracked.
 - PR2 `hf_all_1min_package/` ke untracked Dhan early tar folder: **3 files / 187,428,864 bytes**; hashes early report mein hain.
 - PR2 `hf_backup_options_check/`: **2 NIFTY sample files / 64,037 bytes**, early SENSEX data nahi.
 
-Koi raw file move/delete nahi kiya. Ye hub/package updates local untracked files hain; **commit ya push nahi kiya**.
+Koi raw file move/delete nahi kiya. Futures package aur hub PR #2 par commit/push ho chuke hain; source ZIP aur pre-existing untracked files unchanged hain.
 
 ## Rule
 
