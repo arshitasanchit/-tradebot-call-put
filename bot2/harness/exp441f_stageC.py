@@ -9,8 +9,10 @@ import os, re, glob, json
 import pandas as pd
 import numpy as np
 
-REPO = '/workspace/github__arshitasanchit__-tradebot-call-put'
-ZEN = os.path.join(REPO, 'bot2', 'harness', 'data', 'zenodo_2017_2020', 'extracted', 'csv')
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ZEN = os.path.join(REPO, 'bot2', 'harness', 'data', 'zenodo_2017_2020', 'Nifty Options Data')
+if not os.path.isdir(ZEN):
+    ZEN = os.path.join(REPO, 'bot2', 'harness', 'data', 'zenodo_2017_2020', 'extracted', 'csv')
 SPOT = os.path.join(REPO, 'harness', 'data', 'india_1min', 'nifty_1min_2015-01_2024-03_sandeepkapri.csv')
 OUTD = os.path.join(REPO, 'bot2', 'harness', 'data')
 TRADES = os.path.join(OUTD, 'exp441fC_trades.jsonl')

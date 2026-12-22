@@ -626,7 +626,8 @@ something.
 ## Backtesting — test the strategy on past data first
 
 Before paper or live trading, replay historical bars through the exact same
-strategy/risk code used in production:
+strategy/risk code used in production. For Bot2 packaged datasets and step-by-step
+restore commands, see [BACKTEST.md](BACKTEST.md).
 
 ```bash
 # from a CSV (timestamp,open,high,low,close,volume)

@@ -1,0 +1,23 @@
+{
+  "source_file": "dhan_live_expiry_contracts.tar",
+  "source_bytes": 92492288,
+  "source_sha256": "6e27f228e774f4f9774c45804dc4d598b3d743fceedf9daf3c4210d5e0f3fbf2",
+  "chunk_size": 70000000,
+  "part_count": 2,
+  "format": "raw-tar-chunks-v1",
+  "restore": "Concatenate parts in ascending numeric order to restore dhan_live_expiry_contracts.tar; verify source SHA256, then extract the tar.",
+  "parts": [
+    {
+      "file": "dhan_live_expiry_contracts_part_000.bin",
+      "offset": 0,
+      "bytes": 70000000,
+      "sha256": "09a316b94cd29841d9560d110b31fe2491164fb5c388e57aca4b6a412ead2513"
+    },
+    {
+      "file": "dhan_live_expiry_contracts_part_001.bin",
+      "offset": 70000000,
+      "bytes": 22492288,
+      "sha256": "d7b151ee6c76e5503b36a064093e0ec815d3e7863b2e29578b23a4bd0c62fd7c"
+    }
+  ]
+}

@@ -21,7 +21,7 @@ import os, re, json, glob, sys
 import pandas as pd
 import numpy as np
 
-REPO = '/workspace/github__arshitasanchit__-tradebot-call-put'
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 KAG = os.path.join(REPO, 'bot2', 'harness', 'data', 'kaggle_2020_2024')
 OUTD = os.path.join(REPO, 'bot2', 'harness', 'data')
 TRADES = os.path.join(OUTD, 'exp441f_trades.jsonl')

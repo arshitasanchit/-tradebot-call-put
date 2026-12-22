@@ -1,15 +1,15 @@
 # BOT 2 — MASTER DATA MAP (exp441 lock-in; reset-proof inventory)
 
 **Purpose:** agar sandbox reset ho jaye, is file se HAR dataset dobara nikal aayega. Har round me update.
-**Rule:** bade data files repo me commit NAHI (sirf READMEs/results) — re-download hamesha is map se.
+**Rule:** bade raw extracted folders local-only hain; durable copy packaged tar/ZIP parts aur committed datasets hain. Re-restore hamesha is map ke scripts se karo.
 
 ## 1-min OPTIONS PREMIUM (the 10y KING DAY stack)
 
 | # | Dataset | Location (repo-relative) | Coverage | Size | Git | Source + re-download |
 |---|---|---|---|---|---|---|
-| 1 | Zenodo NIFTY options 1-min | `bot2/harness/data/zenodo_2017_2020/` | 2017-2020, per-strike TXT (2017:362, 2018:505, 2019:663, 2020:1607 files), ~3137 txt + zip | 2.8G | README only | Zenodo record **10899828** (free, keyless): `curl -L -o zen.zip "https://zenodo.org/records/10899828/files/Nifty%20Options%20Data.zip" (SAHI URL — purana wala 404 tha; zip 311MB, 4-level nested: outer->year->month->strike-txts; 2026-12-20 verified restore: 2741 txt + 2545 csv)` |
-| 2 | Kaggle NIFTY+BANKNIFTY full chain 1-min | `bot2/harness/data/kaggle_2020_2024/` | Jan-2020→Oct-2024, dono indices, options+spot+fut, 7218 CSV, ALL months (2024:10) | 7.7G | README only | Kaggle `ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024`: token `~/.kaggle/access_token` se `kaggle datasets download ...` (zip bhi folder me rakha hai) |
-| 3 | Dhan rolling ATM±10 1-min | `bot2/harness/data/dhan_rolling/` | Nov-2021→Apr-2026, NIFTY+SENSEX, 914+914 din (1828 gz), tars + rolling/*.json.gz | 1.3G | nothing | GitHub repo **Ved-Aghera-15/dhan-nifty-sensex-options-1min** release `data-v1` — 6 saal-tars `gh release download data-v1 --repo Ved-Aghera-15/dhan-nifty-sensex-options-1min --pattern "dhan_rolling_YYYY.tar"` (2026-12-20 verified restore) |
+| 1 | Zenodo NIFTY options 1-min | `bot2/harness/data/zenodo_2017_2020/` | 2017-2020, per-strike TXT/CSV: 3,137 TXT + 2,545 CSV = 5,682 files | 1.73G extracted | **PACKAGED:** 5 ZIP parts in `hf_all_1min_package` | Zenodo record **10899828** (free, keyless). Restore: `python3 harness/restore_zenodo.py --verify-only` phir `python3 harness/restore_zenodo.py`; raw extracted files commit NAHI |
+| 2 | Kaggle NIFTY+BANKNIFTY full chain 1-min | `bot2/harness/data/kaggle_2020_2024/` | Jan-2020→Oct-2024, dono indices, options+spot+fut, 7,218 CSV | ~7.04G extracted | **PACKAGED:** options/spot in `back test bank`; futures in `kaggle_futures_1min_package` | Source Kaggle `ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024`. Restore: `python3 "bot2/harness/data/backtest_all/restore_all.py"`; source ZIP/token nahi chahiye |
+| 3 | Dhan rolling ATM±10 1-min | `bot2/harness/data/dhan_rolling/` | Nov-2021→2026, NIFTY+SENSEX, 1,828 gz; early SENSEX through 2023-05-14 missing | packaged | **PACKAGED:** `back test bank` main rolling package; alternate/live tar chunks in `hf_all_1min_package` | Original source: GitHub **Ved-Aghera-15/dhan-nifty-sensex-options-1min** release `data-v1`. Restore: `restore_all.py` + `harness/restore_tar_chunks.py` |
 | 4 | BANKNIFTY full chain 1-min 2023 | `bot2/harness/data/india_options_2023/` | 2023, 12 monthly gz, 10.27M rows | 82M | **COMMITTED** | Drive id `1Vc-_sg_zQmda0aYk8kC0HmMauYbMeP2F` (raw 720MB); gz committed so no re-download |
 | 5 | NIFTY+BANKNIFTY EOD options | `bot2/harness/data/india_eod_options/` | 2015-2026 poora, 288+ gz, 9.82M rows | 126M | **COMMITTED** | NSE bhavcopy keyless (script `exp428b_nse_bhavcopy.py`, browser UA + Referer, 1.2s delay) |
 
@@ -34,7 +34,7 @@
 
 ## FORMATS (bug-se-bachao)
 
-- **Zenodo TXT:** `CE 10200,date(2018/03/13),time(09:16),O,H,L,C,volume` — per-strike file, path `extracted/csv/<year>/<Month>.../`
+- **Zenodo TXT:** `CE 10200,date(2018/03/13),time(09:16),O,H,L,C,volume` — per-strike file under `zenodo_2017_2020/Nifty Options Data/`; legacy `extracted/csv` path bhi fallback hai.
 - **Kaggle CSV:** `date,time,symbol,open,high,low,close,oi,volume`; symbol `NIFTY08JUL2113200PE` = expiry 08Jul21 + strike 13200 + PE; file `nifty_options_01_01_2020.csv` (DD_MM_YYYY); spot/fut cols without oi/volume
 - **Dhan rolling:** JSON.gz per index-day, series ATM±10 CE/PE, keys timestamp(strike)/close/strike/iv/oi — **ROLLING-ATM: fixed-strike path reconstruct karna zaroori (lesson #24)**
 - **EOD:** pre-2024-07: `Ticker,...,CP`; post-2024-07: expiry ISO + OI=0, ATM = nearest-strike-to-spot-open
@@ -56,6 +56,7 @@
 | 15 | CURRENCY OPTIONS EOD (CDO) | `bot2/harness/data/currency_eod/` (3 year-gz) | 2024-07→2026-12-18, USDINR/EURINR/GBPINR/JPYINR + EURUSD/GBPUSD/USDJPY/USDJPY crosses | 36M gz | `https://nsearchives.nseindia.com/archives/cd/bhav/BhavCopy_NSE_CD_0_0_0_YYYYMMDD_F_0000.csv.zip` |
 | 16 | Stock-option 1-min SAMPLE | `bot2/harness/data/kaggle_stocks_sample/` | HCLTECH CE 1 contract, Jan-2026, full 1-min | 0.5M | kaggle `djjain21/nse-bse-and-mcx-f-and-o-historical-data-1-min-and-tick` |
 - **SACH**: currency 2024-07 se PEHLE kahin nahi (old-CD probe 0/168 zip). **MCX options = NO free data** (mcxindia.com Akamai 403; kaggle/github = futures-price only). Stocks/currency ka 1-min options FREE me nahi mila (sirf EOD) — breakout 1-min engine inpe possible NAHI, EOD expiry-studies possible.
-- Manifest (resume/verify): `exp468_manifest.jsonl` (~3,900 entries, 0 err).
+- Manifest (resume/verify): `exp468_manifest.jsonl` — **3,518 data-derived records** reconstructed from committed EOD CSVs (`bot2/harness/rebuild_exp468_manifest.py`); original network ledger abhi bhi missing hai.
 
-| 17 | STOCKS OPTIONS 1-MIN (HF trademarkk) | `bot2/harness/data/hf_stocks_1min/` (11 stocks, 321 parquet) | 2022→2026 monthly expiries, full 1-min chains OHLC+OI | 403M | **COMMITTED (exp469)** | HF `thetrademarkk/india-index-options-1m` → `stocks_options/{STOCK}/{expiry}.parquet` (resume fetcher exp469_fetch.py; TATAMOTORS folder absent). Wahan aur bhi: options/{NIFTY,BANKNIFTY,SENSEX} full chains + mcx futures (3 sym). Currency 1-min NAHI hai. |
+| 17 | STOCKS OPTIONS 1-MIN (HF trademarkk) | `bot2/harness/data/hf_stocks_1min/` (11 stocks, 321 parquet) | File names 2021→2026 monthly expiries, full 1-min chains OHLC+OI; partial by symbol/month | 403M | **COMMITTED (exp469)** | HF `thetrademarkk/india-index-options-1m` → `stocks_options/{STOCK}/{expiry}.parquet` (resume fetcher exp469_fetch.py; TATAMOTORS folder absent). Wahan aur bhi: options/{NIFTY,BANKNIFTY,SENSEX} full chains + mcx futures (3 sym). Currency 1-min NAHI hai. |
+| 18 | SPY/QQQ/IWM OPTIONS EOD | `harness/data/spy_eod_chains/` (54 parquet + provenance) | 2008→2025 end-of-day chains | ~1.68G | **PACKAGED** | MIT source `anahatsingh-ui/options-dataset-hist` commit `37f6c456`; verify/restore: `harness/fetch_us_eod.py` + `harness/restore_spy_eod_chains.py` |
