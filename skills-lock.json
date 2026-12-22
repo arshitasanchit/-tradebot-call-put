@@ -1,0 +1,29 @@
+{
+  "skills": {
+    "api-anything": {
+      "commit": "cc78d67140623abdb1193f998cbcc040edb27449",
+      "computedHash": "875569ee41453a544c61a8ec2d0b556bbe37569544c302babcaa7f7ff8347c5e",
+      "installMode": "copy",
+      "skillPath": "skills/api-anything/SKILL.md",
+      "source": "goodnight000/api-anything",
+      "sourceType": "github"
+    },
+    "obscura": {
+      "commit": "0f9348591242e319a7c08f20ac55f96d58a403dc",
+      "computedHash": "d1ed0127cbd9c20f2f0abeb10e6c249d8d89ab9a754da9e09ece50828fa7019a",
+      "installMode": "copy",
+      "skillPath": "skills/obscura/SKILL.md",
+      "source": "h4ckf0r0day/obscura",
+      "sourceType": "github"
+    },
+    "reverse-api-engineer": {
+      "commit": "328823bebceb6a199b29fe28f2536619d6706b47",
+      "computedHash": "e4b71a6fd4e9fc613392334eddb811612519c2fa1e20f8b41039c649fdaa149b",
+      "installMode": "copy",
+      "skillPath": "skills/reverse-api-engineer/SKILL.md",
+      "source": "kalil0321/reverse-api-engineer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
