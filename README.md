@@ -638,6 +638,8 @@ export ALPACA_SECRET_KEY=...
 python3 backtest.py --symbol SPY --days 30
 ```
 
+For Bot 2 India backtests, data restore steps, exact commands, and known gaps, see [BACKTEST.md](BACKTEST.md).
+
 The report shows total trades, win rate, total PnL, final balance, max
 drawdown and the worst losing streak. Backtesting is instant and free — run
 it before committing weeks to paper trading. Remember: past results never
