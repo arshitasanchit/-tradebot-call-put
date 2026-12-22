@@ -1,0 +1,17 @@
+{
+  "source_file": "Nifty Options Data.zip",
+  "source_bytes": 311874449,
+  "source_sha256": "5d2e79dc4a3a58f5091c0950221a370f0ec68117295e0c95bb0986d66e032722",
+  "chunk_size": 70000000,
+  "part_count": 5,
+  "format": "raw-zip-chunks-v1",
+  "restore": "Concatenate parts in ascending numeric order to restore Nifty Options Data.zip; verify source SHA256, then extract the ZIP.",
+  "parts": [
+    {
+      "file": "zenodo_2017_2020_part_000.bin",
+      "offset": 0,
+      "bytes": 70000000,
+      "sha256": "f9b8513a08197a53eebf94d8a127372ad5cec2165f46fa2d0e07abfda3394be1"
+    }
+  ]
+}
