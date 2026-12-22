@@ -1,0 +1,73 @@
+{
+  "source_file": "dhan_rolling_2021_2026.tar",
+  "source_bytes": 653404160,
+  "source_sha256": "0424bc298c28dff2d5e1c615e3cc65ef9c384d2aa143216d34e693ede756d4a6",
+  "source_files": 1828,
+  "source_layout": "dhan_rolling/rolling/*.json.gz",
+  "chunk_size": 70000000,
+  "part_count": 10,
+  "format": "raw-tar-chunks-v1",
+  "restore": "Concatenate parts in ascending numeric order to restore the original tar; verify source SHA256; extract the tar into bot2/harness/data/.",
+  "parts": [
+    {
+      "file": "dhan_rolling_part_000.bin",
+      "offset": 0,
+      "bytes": 70000000,
+      "sha256": "4d3b07bb20c6dc6782fedcf36d360d00255bd87cb0b630f6b2e625fe4707131b"
+    },
+    {
+      "file": "dhan_rolling_part_001.bin",
+      "offset": 70000000,
+      "bytes": 70000000,
+      "sha256": "452b32dfd6d4edcfcae546aceb01296a44af1e85d33048d708de95b16e5354b0"
+    },
+    {
+      "file": "dhan_rolling_part_002.bin",
+      "offset": 140000000,
+      "bytes": 70000000,
+      "sha256": "0b3bf4635b5a5e7626df2a9d51c581d88b16854e8301558c5115b05dd74e5a9e"
+    },
+    {
+      "file": "dhan_rolling_part_003.bin",
+      "offset": 210000000,
+      "bytes": 70000000,
+      "sha256": "1e0df72b880f9c4a1229eaad5974031e3313964996c2184d1147067efc3cc8c1"
+    },
+    {
+      "file": "dhan_rolling_part_004.bin",
+      "offset": 280000000,
+      "bytes": 70000000,
+      "sha256": "eba066d327be58a5f675650e8893ec7542b100f5a01b5c485b7538e2b4d8b60b"
+    },
+    {
+      "file": "dhan_rolling_part_005.bin",
+      "offset": 350000000,
+      "bytes": 70000000,
+      "sha256": "c3fae97bc3fffd467cc5fae436dab5fa743f21ec3999b3217a52780c12edfe06"
+    },
+    {
+      "file": "dhan_rolling_part_006.bin",
+      "offset": 420000000,
+      "bytes": 70000000,
+      "sha256": "8283d180fe4d06a56112279bc4143abf9fab3b0dc18177f19f2b881861212bc0"
+    },
+    {
+      "file": "dhan_rolling_part_007.bin",
+      "offset": 490000000,
+      "bytes": 70000000,
+      "sha256": "88b5b46e51529bc79adab56eed4c8bd5c2f7cf585e1c4c26491f4e152e9fc7f5"
+    },
+    {
+      "file": "dhan_rolling_part_008.bin",
+      "offset": 560000000,
+      "bytes": 70000000,
+      "sha256": "3c0561cf955ce3cad012c4ae2ab35f146a727b07dcf357a80427a02397d63d51"
+    },
+    {
+      "file": "dhan_rolling_part_009.bin",
+      "offset": 630000000,
+      "bytes": 23404160,
+      "sha256": "6a7b6472c5888cbf0f1f96d0368150c90212b07628642aaa70b74b8957d8ddf0"
+    }
+  ]
+}

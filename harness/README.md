@@ -8,20 +8,11 @@ me** (data, keys, APK, live-run, data-limitations — sab ek jagah).
 
 ## Fresh-chat resume steps (order me)
 
-1. Repo clone karo (branch **master** — default branch `main` purana hai):
-   ```
-   gh repo clone arshitasanchit/-tradebot-call-put /workspace/tradebot-call-put
-   cd /workspace/tradebot-call-put && git checkout master
-   ```
-2. `pip install -r requirements.txt` (pytest included)
-3. Data restore:
-   - `python harness/setup_data.py --from-repo` (agar `harness/data/` populated hai — guaranteed same baseline)
-   - warna keys ke saath: `ALPACA_KEY_ID=... ALPACA_SECRET_KEY=... python harness/setup_data.py --fetch` (NAYA data — baseline shift ho sakta hai, step 4 zaroori)
-4. Baseline verify: `python harness/official_stack.py`
-   - Expected (original data): `official_stack: 26 trades net +5598.75 win% 69.2 dd -17.19 boosted 6`
-   - Agar alag aaya (naya data): **ye naya official baseline hai** — CHECKPOINT.md me update karo, purane numbers se compare band
-5. `python -m pytest tests/ -q` — sab pass hone chahiye
-6. `CHECKPOINT.md` padho — OFFICIAL BAKE BAR + poori journey wahin hai
+1. Clone/pull current task branch.
+2. `python harness/bootstrap.py --settings-only` — root `STATE.json` pehle padho.
+3. `AGENTS.md`, `harness/README.md`, `CHECKPOINT.md`, `RESTORE.md` padho.
+4. Backtest/bake ke liye explicit user request honi chahiye; tab OFFICIAL BAKE BAR follow karo.
+5. Baseline/tests settings-only resume me skip hote hain.
 
 ## Files
 

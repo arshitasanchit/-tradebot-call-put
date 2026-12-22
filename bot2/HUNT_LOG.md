@@ -554,10 +554,30 @@ Purana non-king hukum (exp466): breakout max-3 as-is. Ab dip-bounce jodke combin
 - DHAN-NIFTY (912 din): ₹427/din + ₹359/din = **combined ₹785/din** | loss-din 45.8%
 - Verdict: **NON-KING FINAL = breakout max-3 + dip-bounce CE (dono)** — 1+1=2 additive, ek doosre ko cancel nahi karte. Streak/loss-din aadhe. Sizing note: worst-day bada (4-5 dip trades + 3 breakout) — capital split zaroori.
 
-## exp474 — WORST-DAY THAPPAD CONTROL (user order: "-9-12k wala thappad na ho") — DAY-STOP -3k ADOPTED ✅
+## exp474 — WORST-DAY THAPPAD CONTROL (user order: "-9-12k wala thappad na ho") — DAY-STOP -3k REMOVED ❌
 Combined system (breakout max-3 + dip h15, non-king) pe timeline-sim (entry-times se): day-stop (cum <= -X -> din band) + dip-cap-3 variants. 3 sources:
 - KAG-BN: BASE worst −8.7k → STOP-3k worst **−5.4k**, net 11.03L→10.98L (sirf −0.5%) | DIPCAP3 net −9% ❌
 - DHAN-NIFTY: BASE worst −11.9k → STOP-3k worst **−5.6k**, net 7.27L→6.93L (−4.7%) | DIPCAP3 −19% ❌❌
 - HF-STOCKS: BASE worst −10.2k → STOP-3k worst **−6.6k**, net 5.77L→5.50L (−4.6%) | DIPCAP3 −72% ❌❌❌
-- Verdict: **DIN-KA-STOP −₹3k ADOPTED** (cum din ka PnL −3k ho jaye → us din band, kal phir). Thappad aadha (3/3 sources), kamaai lagbhag wahi (0.5-4.7%). DIP-cap BAN (profit kaat deta hai — dip ki baar-baar entries hi paisa hai). Disclosed: dhan breakout daily-agg, timeline me 10:30 approx; 17th test = sizing-control (signal-filter nahi), 3/3 consistent.
+- Verdict: **DIN-KA-STOP −₹3k REMOVED / NOT ADOPTED** (cum din ka PnL −3k ho jaye → us din band). Worst-day kam hua, par net profit har source me gira (0.5-4.7%); isliye active rule me nahi rakha. DIP-cap BAN (profit kaat deta hai — dip ki baar-baar entries hi paisa hai). Disclosed: dhan breakout daily-agg, timeline me 10:30 approx; 17th test = sizing-control (signal-filter nahi), 3/3 consistent.
 - Files: exp474.py, data/exp474_results.json.
+
+## exp475 — BANKNIFTY 2023 KING DAY BREAKOUT SCAN (scan-only, not bake-eligible)
+- Data: 52 data-derived expiry days from `exp436_expiry_days_BANKNIFTY.csv`; committed BankNifty 2023 1-min options + spot.
+- Rules: fixed ATM strike at 09:20, morning breakout, max 3 trades/day, 2x-target/C2C/15:25 sequential bar-close exits, buy-only, full V.cost, one date-wise lot (25/15).
+- Result: 106 trades, net +₹5,510.12, trade win 4.72%, 41 active days, +₹134.39/active day, +₹105.96/processed King Day, win-days 12.2%, worst day −₹1,052.04, max drawdown ₹3,880.76 (cumulative equity).
+- Direction: CE +₹1,182.32 (48 trades); PE +₹4,327.80 (58 trades). Exits: 101 cost-to-cost, 5 target-2x.
+- Verdict: **SCAN_ONLY_NOT_BAKE_ELIGIBLE**. One-year 2023 bull bias; 4y/10y chunk audit and independent-source replication PENDING-EXTERNAL. No bake/live deployment claim.
+- Files: `exp475_kingday_banknifty_2023.py`, `data/exp475_kingday_banknifty_2023_results.json`, `data/exp475_kingday_banknifty_2023_trades.jsonl`, `data/exp475_kingday_banknifty_2023_progress.jsonl`.
+
+## exp476 — KING DAY-ONLY CAUSAL REPLICATION OF exp454 BAKED RULES (scan-only)
+- Rule source: exp454-BAKE / `BOT2_MASTER.md` — BREAKOUT KING + MAX-3 (exp450b), SW-0.5 (exp453), existing ₹7k/₹15k sizing table. King-day calendar follows `exp442_variants.king_day`: BANKNIFTY Thursday through 2023-09-05, Wednesday afterward.
+- Coverage: 52 scheduled King Days; 49 ok, 3 nodata (`2023-01-26`, `2023-03-30`, `2023-06-29`). Only committed BANKNIFTY 2023 options + spot; no external multi-GB download.
+- Rules: breakout max-3 with ATM-at-signal and 09:50–14:30 entries; SW-0.5 separate original cap-15, strict 1 lot, entries through 15:15; buy-only/full V.cost; ₹7k = breakout 1 lot + swing 1 lot, ₹15k = breakout 3 lots + swing 1 lot.
+- Causal implementation: sequential bar-close first-hit exits (2x/C2C/15:25), swing rolling high/low uses prior bars. Legacy independent target/C2C searches and same-bar/overnight entries are not used.
+- Components: BREAKOUT 130 trades, 1-lot net −₹388.95 / 3-lot net +₹4,969.01; SW-0.5 226 trades, net −₹11,898.18.
+- COMBO (356 trades): ₹7k tier net **−₹12,287.13**, win 5.34%, worst day −₹3,494.79, max cumulative DD ₹13,200.51; ₹15k tier net **−₹6,929.17**, win 5.34%, worst day −₹4,094.53, max cumulative DD ₹15,808.13.
+- Same-49-valid-day comparison: exp475 variant +₹3,383.57; legacy breakout-max3 ledger +₹73,714.67; legacy SW-0.5 ledger +₹47,846.36. Legacy rows are historical aggregations, not causal reruns; entry-box/exit implementation differences explain why they are not the same result.
+- Verification: all 356 raw entry/exit premiums and sequential first-hit exits passed; structural/sizing/metric invariants passed; resume rerun produced zero duplicates and identical hashes.
+- Verdict: **SCAN_ONLY_NOT_BAKE_ELIGIBLE**. Causal written-rule replication is negative and does not reproduce legacy positive claims; full original Kaggle/Dhan/Zenodo raw data is required for a 10y replication. No new bake/live claim.
+- Files: `exp476_kingday_baked_rules.py`, `data/exp476_kingday_baked_rules_results.json`, `data/exp476_kingday_baked_rules_trades.jsonl`, `data/exp476_kingday_baked_rules_progress.jsonl`.

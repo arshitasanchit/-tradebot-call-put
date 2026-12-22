@@ -1,0 +1,201 @@
+{
+  "status": "SCAN_ONLY_NOT_BAKE_ELIGIBLE",
+  "instrument": "BANKNIFTY",
+  "year": 2023,
+  "data_sources": {
+    "options": "bot2/harness/data/india_options_2023",
+    "spot": "harness/data/india_1min/BANKNIFTY_1min_2023.csv",
+    "calendar": "bot2/harness/data/exp436_expiry_days/exp436_expiry_days_BANKNIFTY.csv"
+  },
+  "processed_king_days": 52,
+  "valid_king_days": 52,
+  "nodata_king_days": 0,
+  "overall": {
+    "trades": 106,
+    "total_net": 5510.12,
+    "win_rate_pct": 4.72,
+    "active_days": 41,
+    "per_active_day": 134.39,
+    "per_processed_king_day": 105.96,
+    "win_days_pct": 12.2,
+    "worst_day": -1052.04,
+    "per_valid_king_day": 105.96,
+    "max_drawdown": 3880.76
+  },
+  "errors": [],
+  "caveats": [
+    "One-year 2023 bull-year scan only; not a 4y/10y bake.",
+    "Entry and exit use exact bar-close premiums; no slippage or market-impact model.",
+    "Exits are sequential bar-close first-hit (target/C2C/EOD); no future-target look-ahead.",
+    "Fixed ATM strike selected at 09:20; max 3 morning trades; buy-only; one date-wise lot per trade.",
+    "win_days_pct uses active days; per_processed_king_day uses all processed expiry days.",
+    "Expiry dates come from committed exp436 BANKNIFTY calendar; historical weekday conventions vary.",
+    "4y chunk audit and independent-source replication are PENDING-EXTERNAL."
+  ],
+  "direction_split": {
+    "CE": {
+      "trades": 48,
+      "total_net": 1182.32,
+      "win_rate_pct": 4.17,
+      "active_days": 29,
+      "per_active_day": 40.77,
+      "per_processed_king_day": 22.74,
+      "win_days_pct": 6.9,
+      "worst_day": -571.56
+    },
+    "PE": {
+      "trades": 58,
+      "total_net": 4327.8,
+      "win_rate_pct": 5.17,
+      "active_days": 33,
+      "per_active_day": 131.15,
+      "per_processed_king_day": 83.23,
+      "win_days_pct": 9.09,
+      "worst_day": -1052.04
+    }
+  },
+  "era_split": {
+    "pre_2023_09_06": {
+      "trades": 68,
+      "total_net": 5122.27,
+      "win_rate_pct": 4.41,
+      "active_days": 27,
+      "per_active_day": 189.71,
+      "per_processed_king_day": 146.35,
+      "win_days_pct": 11.11,
+      "worst_day": -1052.04
+    },
+    "post_2023_09_06": {
+      "trades": 38,
+      "total_net": 387.85,
+      "win_rate_pct": 5.26,
+      "active_days": 14,
+      "per_active_day": 27.7,
+      "per_processed_king_day": 22.81,
+      "win_days_pct": 14.29,
+      "worst_day": -762.01
+    }
+  },
+  "monthly_chunks_not_4y": {
+    "2023-01": {
+      "trades": 7,
+      "total_net": 6997.54,
+      "win_rate_pct": 14.29,
+      "active_days": 3,
+      "per_active_day": 2332.51,
+      "per_processed_king_day": 1749.38,
+      "win_days_pct": 33.33,
+      "worst_day": -525.51
+    },
+    "2023-02": {
+      "trades": 6,
+      "total_net": -1623.6,
+      "win_rate_pct": 0.0,
+      "active_days": 2,
+      "per_active_day": -811.8,
+      "per_processed_king_day": -405.9,
+      "win_days_pct": 0.0,
+      "worst_day": -1052.04
+    },
+    "2023-03": {
+      "trades": 10,
+      "total_net": 1491.14,
+      "win_rate_pct": 10.0,
+      "active_days": 4,
+      "per_active_day": 372.79,
+      "per_processed_king_day": 298.23,
+      "win_days_pct": 25.0,
+      "worst_day": -271.46
+    },
+    "2023-04": {
+      "trades": 3,
+      "total_net": -904.07,
+      "win_rate_pct": 0.0,
+      "active_days": 2,
+      "per_active_day": -452.03,
+      "per_processed_king_day": -226.02,
+      "win_days_pct": 0.0,
+      "worst_day": -501.14
+    },
+    "2023-05": {
+      "trades": 11,
+      "total_net": -1673.82,
+      "win_rate_pct": 0.0,
+      "active_days": 4,
+      "per_active_day": -418.46,
+      "per_processed_king_day": -418.46,
+      "win_days_pct": 0.0,
+      "worst_day": -635.88
+    },
+    "2023-06": {
+      "trades": 8,
+      "total_net": 3139.42,
+      "win_rate_pct": 12.5,
+      "active_days": 3,
+      "per_active_day": 1046.47,
+      "per_processed_king_day": 627.88,
+      "win_days_pct": 33.33,
+      "worst_day": -277.24
+    },
+    "2023-07": {
+      "trades": 12,
+      "total_net": -921.77,
+      "win_rate_pct": 0.0,
+      "active_days": 4,
+      "per_active_day": -230.44,
+      "per_processed_king_day": -230.44,
+      "win_days_pct": 0.0,
+      "worst_day": -321.98
+    },
+    "2023-08": {
+      "trades": 11,
+      "total_net": -1382.57,
+      "win_rate_pct": 0.0,
+      "active_days": 5,
+      "per_active_day": -276.51,
+      "per_processed_king_day": -276.51,
+      "win_days_pct": 0.0,
+      "worst_day": -398.1
+    },
+    "2023-09": {
+      "trades": 11,
+      "total_net": 983.81,
+      "win_rate_pct": 9.09,
+      "active_days": 4,
+      "per_active_day": 245.95,
+      "per_processed_king_day": 245.95,
+      "win_days_pct": 25.0,
+      "worst_day": -485.79
+    },
+    "2023-10": {
+      "trades": 8,
+      "total_net": 2045.14,
+      "win_rate_pct": 12.5,
+      "active_days": 3,
+      "per_active_day": 681.71,
+      "per_processed_king_day": 511.29,
+      "win_days_pct": 33.33,
+      "worst_day": -349.28
+    },
+    "2023-11": {
+      "trades": 10,
+      "total_net": -1103.99,
+      "win_rate_pct": 0.0,
+      "active_days": 4,
+      "per_active_day": -276.0,
+      "per_processed_king_day": -220.8,
+      "win_days_pct": 0.0,
+      "worst_day": -400.09
+    },
+    "2023-12": {
+      "trades": 9,
+      "total_net": -1537.11,
+      "win_rate_pct": 0.0,
+      "active_days": 3,
+      "per_active_day": -512.37,
+      "per_processed_king_day": -384.28,
+      "win_days_pct": 0.0,
+      "worst_day": -762.01
+    }
+  }
+}

@@ -1,20 +1,21 @@
 # AGENTS.md — IS REPO ME KAAM KARNE WALE AGENT KE LIYE STANDING RULES
 
+> **Canonical settings-only resume:** root `STATE.json` + `python harness/bootstrap.py --settings-only`. Baseline/tests skip. Current delivery task branch + draft PR; purane auto-push/master lines historical reference hain.
+
 **Ye file HAR naye chat/session me sabse pehle apne-aap apply hoti hai.**
 In rules ko follow karna mandatory hai — user ko ye samjhana NAHI padega.
 
 ## 0. SESSION START (sabse pehla kaam, bina puche)
 
 ```
-cd /workspace/tradebot-call-put   # ya fresh clone: gh repo clone arshitasanchit/-tradebot-call-put <dir> && git checkout master
-python harness/bootstrap.py
+cd <repo-dir>   # current task branch
+python harness/bootstrap.py --settings-only
 ```
 
-- `bootstrap.py` khud batayega: kahan pahunche (STATE.json), kya missing
-  hai (RESTORE.md steps), tests, baseline match/new.
-- Iske baad READ ORDER: `harness/STATE.json` → `RESTORE.md` →
-  `JOURNEY.md` (pichli saari chat ka poora record — har round ka number,
-  69%-era context preserved) → `CHECKPOINT.md` → `harness/README.md` →
+- `bootstrap.py --settings-only` root `STATE.json` se resume point batayega;
+  baseline/tests settings-only mode me skip honge.
+- Iske baad READ ORDER: `STATE.json` → `AGENTS.md` → `harness/README.md` →
+  `bot2/harness/STATE.json` → `RESTORE.md` → `CHECKPOINT.md` → `JOURNEY.md` →
   `config.example.yaml`.
 - **Jab tak data missing hai (harness/data/ khali), naya engine experiment
   MAT shuru karo — pehle RESTORE.md section-A ke steps ke liye user se
@@ -24,18 +25,16 @@ python harness/bootstrap.py
 
 Round teeno ke bina ADHOORA hai:
 
-1. **`harness/STATE.json` update** — last_exp/next_exp, last_round_name +
-   commit, official_baseline numbers, data_status, next_action,
-   pending_user, 10y-watchlist (housekeeping-only round me exp numbers
-   mat chhedo — `last_housekeeping` field use karo)
+1. **`STATE.json` (root canonical GPS) update** — last_exp/next_exp,
+   last_round_name + commit, next_action, pending_user, read_order.
+   Baseline/tests fields sirf explicit backtest request par update karo.
 2. **Docs update** — config.example.yaml (bake/reject record),
    CHECKPOINT.md (baked/rejected lists + current state), RESTORE.md
    (koi gap khula/band hua to)
-3. **House-style commit + FULL-URL push:**
-   `git push https://github.com/arshitasanchit/-tradebot-call-put.git master`
-   - Branch sirf **master** (default `main` PURANA hai — use mat chhedo)
-   - Commit message me round ka POORA data-curve likha jata hai (ye hi
-     journey ka backup hai — scripts kabhi bhi wipe ho sakte hain)
+3. **`[mid-round]` task-branch commit + push + draft PR:**
+   - Default branch par auto-push mat karo.
+   - Commit message me round ka data-curve likha jata hai (ye hi journey
+     ka backup hai — scripts kabhi bhi wipe ho sakte hain)
 
 ## 1b. MID-ROUND BACKUP RULE (har round ke ANDAR ka backup — exp221-bridge loss ke baad FIXED)
 
@@ -43,7 +42,7 @@ Session kabhi bhi mar sakta hai. Round ke andar ka kaam bhi GitHub-durable
 hona chahiye — sirf /tmp staged NAHI (exp221-bridge: surgery sirf /tmp me
 thi, session end = poora surgery lost, waise bhi look-ahead-redo tha).
 
-**4 trigger points — har ek ke baad chhota commit + FULL-URL push master:**
+**4 trigger points — har ek ke baad chhota `[mid-round]` commit + task-branch push + draft PR:**
 1. **Surgery + EXACT verify pass** — koi bhi code change (worker/scan/gate)
    default-off wired ho aur official baseline EXACT reproduce ho gaya ho
    → turant commit.

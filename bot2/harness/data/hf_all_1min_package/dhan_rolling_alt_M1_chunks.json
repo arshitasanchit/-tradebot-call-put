@@ -1,0 +1,23 @@
+{
+  "source_file": "dhan_rolling_alt_M1.tar",
+  "source_bytes": 118494208,
+  "source_sha256": "4c666382cd63e09a94cef3ccb17405a355180a6ef2567dc4c6d8ed25d2e877a4",
+  "chunk_size": 70000000,
+  "part_count": 2,
+  "format": "raw-tar-chunks-v1",
+  "restore": "Concatenate parts in ascending numeric order to restore dhan_rolling_alt_M1.tar; verify source SHA256, then extract the tar.",
+  "parts": [
+    {
+      "file": "dhan_rolling_alt_M1_part_000.bin",
+      "offset": 0,
+      "bytes": 70000000,
+      "sha256": "48e0c053a18ff1a53dcd54b37beea82f57a31e7912fdda1d477a2da11eb80aa2"
+    },
+    {
+      "file": "dhan_rolling_alt_M1_part_001.bin",
+      "offset": 70000000,
+      "bytes": 48494208,
+      "sha256": "460c91884195a27f15b1decd5d8fce549048fc0aa9f572b3f2ee745a68275c8b"
+    }
+  ]
+}

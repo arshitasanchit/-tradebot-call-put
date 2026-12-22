@@ -121,12 +121,17 @@ close hogi jab item import ho jaye ya user explicitly close kare.
 
 | 9 | Chat backup 6 (1 txt, 1,974 lines — exp313 visual sweep books 5-9, READ campaign complete, kaufman batches 4-6, batch 7 read-complete where commit cut) | 2026-12-10 session me aaya; chats 1-5 pehle se durable the, chat6 raw repo-copy missing thi | **IMPORTED-COMPLETE:** `harness/data/chat_transcripts/chat6_2026-12-09_to_10_exp313-visual-sweep-read-campaign-kaufman-batches.txt` (secret-scan 0 matches pre-commit) | agent | IMPORTED-COMPLETE (2026-12-10) |
 
-**Sweep-status (har session/round ke end me update):** is ledger ke alawa
-koi un-imported item NAHI hai (13-area crosscheck: 4 chat backups (ab repo
-ke `harness/data/chat_transcripts/` me durable), AGENTS,
-CHECKPOINT, JOURNEY, RESTORE, README, harness/README, STATE all-fields,
-config, harness/ scripts+data, books/, git+tests — sab imported). Naya
-session aaye to pehla kaam: ye table refresh + uploads check.
+**Sweep-status (har session/round ke end me update):** Ledger me entries #1, #2, #3 aur #7 abhi OPEN hain; unke recovery paths owner ke saath tracked hain. Bot2 raw-data gaps `bot2/harness/data/DATA_MAP.md` me track hain. Naya session pehla kaam ye table refresh + uploads check kare; baseline/tests settings resume ka hissa nahi hain.
+
+## Settings audit gaps (current)
+
+| Kya | Kyun missing/external | Recovery-path | Owner | Status |
+|---|---|---|---|---|
+| `harness/data/exp403_candidates.json` | Documented tha par generate/commit nahi hua | Source data available hone par regenerate; user go ke baad | agent | OPEN |
+| `bot2/harness/data/exp468_manifest.jsonl` | Git history me bhi missing; `exp468_fetch.py` blindly rerun safe nahi | Original datasets se reconstruct ya controlled re-fetch; pehle DATA_MAP verify | agent + user | OPEN |
+| Bot2 `dhan_rolling`, `kaggle_2020_2024`, `zenodo_2017_2020` raw data | Raw folders absent/README-only; bade external datasets | `bot2/harness/data/DATA_MAP.md` ke source commands | agent + user | OPEN-EXTERNAL |
+| Original uploaded chat/YouTube JSON files | Upload area session-ephemeral | User dobara upload kare; raw repo me copy hoga | user | OPEN |
+| `harness/data/exp419_dma200_gate.json` | Malformed entry report hui thi | Git HEAD/source se verify karke correct karein | agent | OPEN |
 
 ---
 *Ye file har round ke baad update hoti hai agar koi naya gap khule ya band

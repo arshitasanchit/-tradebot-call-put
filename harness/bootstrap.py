@@ -17,6 +17,7 @@ ROUND-CLOSE RULE (CHECKPOINT.md me codified): har round ke end me
 STATE.json + relevant docs update + push — taaki koi bhi fresh chat
 bina puche sab kuch resume kar le.
 """
+import argparse
 import json
 import os
 import subprocess
@@ -25,6 +26,9 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HARNESS = os.path.join(REPO, "harness")
 STATE_PATH = os.path.join(HARNESS, "STATE.json")
+SETTINGS_STATE_PATH = os.path.join(REPO, "STATE.json")
+if not os.path.exists(SETTINGS_STATE_PATH):
+    SETTINGS_STATE_PATH = STATE_PATH
 TMP_CSV = "/tmp/spy_60d_5m.csv"
 TMP_JSON = "/tmp/breadth_5m.json"
 
@@ -39,6 +43,39 @@ def step(title):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--settings-only", action="store_true")
+    args = parser.parse_args()
+
+    settings_state = {}
+    if os.path.exists(SETTINGS_STATE_PATH):
+        with open(SETTINGS_STATE_PATH) as f:
+            settings_state = json.load(f)
+    if args.settings_only:
+        print("=" * 64)
+        print("SETTINGS-ONLY RESUME")
+        print("=" * 64)
+        if not settings_state:
+            print("STATE.json missing! CHECKPOINT.md padho.")
+            return
+        print(f"last round : {settings_state.get('last_exp', '?')} — "
+              f"{settings_state.get('last_round_name', '?')} "
+              f"(commit {settings_state.get('last_round_commit', '?')})")
+        print(f"next       : {settings_state.get('next_exp', '?')} — "
+              f"{settings_state.get('next_action', '?')}")
+        pending = settings_state.get("pending_user", [])
+        if pending:
+            print("pending (user):")
+            for item in pending:
+                print(f"  - {item}")
+        read_order = settings_state.get("read_order", [])
+        if not read_order:
+            read_order = settings_state.get("resume_settings", {}).get("read_order", [])
+        print("\nREAD ORDER (A-to-Z, isi order me):")
+        for i, path in enumerate(read_order, 1):
+            print(f"  {i}. {path}")
+        return
+
     print("=" * 64)
     print("TRADEBOT BOOTSTRAP — fresh chat self-setup")
     print("=" * 64)
