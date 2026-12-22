@@ -2,6 +2,8 @@
 
 Ye folder Bot2 ke backtest data ka ordered entry point hai. Raw extracted folders local-only hote hain; committed packages aur manifests durable copy hain. Is folder mein duplicate raw data nahi daala gaya.
 
+Har dataset ka exact path, coverage aur restore command: [DATA_LOCATIONS.md](DATA_LOCATIONS.md).
+
 ## Quick start
 
 Repo root se pehle verify-only:
