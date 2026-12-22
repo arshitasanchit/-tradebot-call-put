@@ -112,7 +112,7 @@
         "2025": 40,
         "2026": 66
       },
-      "coverage_note": "DATA_MAP.md says 2022–2026, but 10 tracked files are dated 2021."
+      "coverage_note": "Verified on main: 321 files spanning 2021–2026; DATA_MAP.md already uses 2021→2026."
     },
     {
       "id": "stocks_eod",
@@ -553,8 +553,9 @@
     {
       "id": "early_senseeX_options",
       "status": "missing",
-      "detail": "No verified SENSEX options data through 2023-05-14; first non-empty Dhan SENSEX file is 2023-05-15.",
-      "report": "bot2/harness/data/backtest_all/early_index_report.json"
+      "detail": "No verified SENSEX options data through 2023-05-14; first non-empty Dhan SENSEX file is 2023-05-15. OptionsData.shop public coverage lists paid SENSEX OPT from 2023-11, so it does not close this gap.",
+      "report": "bot2/harness/data/backtest_all/early_index_report.json",
+      "source_note": "https://optionsdata.shop/coverage"
     },
     {
       "id": "zenodo_2017_2020",
@@ -575,9 +576,9 @@
     },
     {
       "id": "spy_options_1min_2014_2025",
-      "status": "license_or_source_blocked",
-      "detail": "SPY 1-minute option chains remain uncommitted because a verified redistribution license/source was not established.",
-      "source_note": "BACKUP_MANIFEST.md"
+      "status": "external_restore_available_license_restricted",
+      "detail": "SPY 1-minute 2014–2025 files are available from syncster-data/historical-market-data for local research restore, but the license is other/research-only; raw parquet is not committed or redistributed. Sequential verified restore: python3 harness/fetch_spy_options_1min.py --verify-only.",
+      "source_note": "harness/data/spy_options_1min_source.json; BACKUP_MANIFEST.md"
     },
     {
       "id": "spy_qqq_iwm_eod_chains_2008_2025",
@@ -589,12 +590,14 @@
     {
       "id": "mcx_currency_1min",
       "status": "unavailable_in_hf_source",
-      "detail": "MCX options and currency 1-minute data are not present in the HF source package; currency EOD data is present separately."
+      "detail": "MCX options and currency 1-minute data are not present in the HF source package. OptionsData.shop lists paid MCX options from 2025-09; djjain21 full NSE/MCX data is contact/paid and its Kaggle upload is a free sample only.",
+      "source_note": "https://optionsdata.shop/coverage; https://github.com/djjain21/NSE-Futures-Options-F-O-Historical-Dataset-1minute-from-2015-2026"
     },
     {
       "id": "options_2015_2016_1min",
       "status": "unavailable_free_source_documented",
-      "detail": "DATA_MAP.md says free 2015–2016 1-minute options data was not found; EOD 2015–2026 data covers that era."
+      "detail": "DATA_MAP.md says free 2015–2016 1-minute options data was not found; EOD 2015–2026 data covers that era. djjain21 claims NSE F&O from Jan 2015, but full data is paid/contact-only and the Kaggle upload is a free sample.",
+      "source_note": "https://github.com/djjain21/NSE-Futures-Options-F-O-Historical-Dataset-1minute-from-2015-2026"
     },
     {
       "id": "youtube_missing_transcripts",
@@ -608,8 +611,8 @@
     },
     {
       "id": "hf_stocks_coverage_claim",
-      "status": "claim_mismatch",
-      "detail": "DATA_MAP.md says hf_stocks_1min is 2022–2026, but tracked file names include 10 files dated 2021 (2021–2026 overall). Verify coverage before claiming full 2022–2026."
+      "status": "closed_corrected",
+      "detail": "Verified 321 tracked files: 2021–2026 (2021: 10, 2022: 87, 2023: 95, 2024: 23, 2025: 40, 2026: 66). DATA_MAP.md already uses 2021→2026."
     },
     {
       "id": "alpaca_raw_bytes",

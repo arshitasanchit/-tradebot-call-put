@@ -101,3 +101,8 @@ Probes (live curl): Nasdaq info API anonymous 200 OK (options endpoint 404 = pat
 Web research (incl. dev.to guide + r/algotrading consensus): free no-key option chains = sirf 2 (Yahoo crumb + CBOE). Dono me CBOE hamare paas already hai (greeks+IV+OI ke saath). Reddit consensus: real-time options ka legal free path = brokerage account (Tradier free, no deposit) — koi no-signup real-time source EXIST nahi karta (OPRA rule).
 skills.sh (agent-skills marketplace): sirf crypto (OKX) skills hain, US-options kuch nahi.
 **CLOSED: no-signup me is se behtar kuch nahi mil sakta. Aage ke liye: Alpaca (already hai) ka delay test kal market-open pe — free.**
+
+## ROUND-8: GAP SOURCE VERIFICATION (Dec 22)
+- SPY 1-min 2014–2025: `syncster-data/historical-market-data` has 12 yearly Parquet files with sizes/SHA256 in `harness/data/spy_options_1min_source.json`. License `other` / research-education only, so raw files are not committed; sequential local restore is `harness/fetch_spy_options_1min.py`.
+- Early SENSEX: OptionsData.shop public coverage lists paid SENSEX OPT from 2023-11; it does not fill 2021–2023-05-14.
+- MCX/currency and 2015–2016: djjain21 GitHub/Kaggle claims broad coverage, but full data is paid/contact-only; the Kaggle upload is a free sample. No verified free full redistribution source.
