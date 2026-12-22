@@ -1,0 +1,113 @@
+{
+  "source_file": "indian-nifty-and-banknifty-options-data-2020-2024.zip",
+  "source_bytes": 1179948714,
+  "source_sha256": "8bad71644d1c6921ba3064d95b1ed8538c4fc341d01522a2f1673f52f325e17d",
+  "chunk_size": 70000000,
+  "part_count": 17,
+  "format": "raw-zip-chunks-v1",
+  "restore": "Concatenate parts in ascending numeric order to restore the original ZIP; verify source SHA256.",
+  "parts": [
+    {
+      "file": "kaggle_2020_2024_part_000.bin",
+      "offset": 0,
+      "bytes": 70000000,
+      "sha256": "b1e84002bce919dad4f038ff9bd9d1329a090a17ba36b762721bdd9a61945a7e"
+    },
+    {
+      "file": "kaggle_2020_2024_part_001.bin",
+      "offset": 70000000,
+      "bytes": 70000000,
+      "sha256": "114c296c30b3c104cdfc61484e891c553135e923847d3d8cb2a14867d3a6083a"
+    },
+    {
+      "file": "kaggle_2020_2024_part_002.bin",
+      "offset": 140000000,
+      "bytes": 70000000,
+      "sha256": "cae9021d6db87c9ba72f01845eb83c16c583404ed6c875cfda735a1175836e90"
+    },
+    {
+      "file": "kaggle_2020_2024_part_003.bin",
+      "offset": 210000000,
+      "bytes": 70000000,
+      "sha256": "bed41065c265c31977f1c52743272fb7d4e8a5b5e406c9377551cf7bddaec256"
+    },
+    {
+      "file": "kaggle_2020_2024_part_004.bin",
+      "offset": 280000000,
+      "bytes": 70000000,
+      "sha256": "0848efbdcc8b9fde5a28a42eeb3af4043877f1652982d9c9c2e387f03f1aa3bb"
+    },
+    {
+      "file": "kaggle_2020_2024_part_005.bin",
+      "offset": 350000000,
+      "bytes": 70000000,
+      "sha256": "c58f16a5971e1c1d9bb8f0a7ef6a17b7dc531a4540152a8bbd393e7a9d2cf3b7"
+    },
+    {
+      "file": "kaggle_2020_2024_part_006.bin",
+      "offset": 420000000,
+      "bytes": 70000000,
+      "sha256": "308f8454af5e7ebd999f789fae2e0015e5041f12268f8a0ed8d4e27fa9b29c8e"
+    },
+    {
+      "file": "kaggle_2020_2024_part_007.bin",
+      "offset": 490000000,
+      "bytes": 70000000,
+      "sha256": "730b1f2a81fc60c94750ebbd0a92031a29e5a2780cfaf2e2548fc07aebc92570"
+    },
+    {
+      "file": "kaggle_2020_2024_part_008.bin",
+      "offset": 560000000,
+      "bytes": 70000000,
+      "sha256": "c6ff986784a20f7a305f8ab3f8613d2878d2db7466380fe98e5f1b181e7cd4e3"
+    },
+    {
+      "file": "kaggle_2020_2024_part_009.bin",
+      "offset": 630000000,
+      "bytes": 70000000,
+      "sha256": "cce942f924cf98bdc79c10ab26d92095c4229c27f5ecf8dc900e82decfcfa846"
+    },
+    {
+      "file": "kaggle_2020_2024_part_010.bin",
+      "offset": 700000000,
+      "bytes": 70000000,
+      "sha256": "65c4385b8dcb37e0781513646c5fcfcfed81cfb488b431849a9167e7e6e376c7"
+    },
+    {
+      "file": "kaggle_2020_2024_part_011.bin",
+      "offset": 770000000,
+      "bytes": 70000000,
+      "sha256": "0f47c8e932e6d9a4cbda783e1c18b31df4ff7e44e1f3193c05ff7238095fef4c"
+    },
+    {
+      "file": "kaggle_2020_2024_part_012.bin",
+      "offset": 840000000,
+      "bytes": 70000000,
+      "sha256": "efe81c1b4227951573b61b3ea19d27fed6c4e3880dc1c70cec4b2d730dfb6fcf"
+    },
+    {
+      "file": "kaggle_2020_2024_part_013.bin",
+      "offset": 910000000,
+      "bytes": 70000000,
+      "sha256": "72b2b1d0d40ff8015edb7c6ba533c9368a28d2de15d2c7dd1474cf46aa14e5ee"
+    },
+    {
+      "file": "kaggle_2020_2024_part_014.bin",
+      "offset": 980000000,
+      "bytes": 70000000,
+      "sha256": "d39e2cf1d7c2f42ec5353c4cb2e716fd736c1d69988fc9220816fcd22949b704"
+    },
+    {
+      "file": "kaggle_2020_2024_part_015.bin",
+      "offset": 1050000000,
+      "bytes": 70000000,
+      "sha256": "74f08e847356240d9428c5e1ff57874ccb86a09b92baf243a0517b5b6eb1d248"
+    },
+    {
+      "file": "kaggle_2020_2024_part_016.bin",
+      "offset": 1120000000,
+      "bytes": 59948714,
+      "sha256": "3363b5fe6a29bddaaf86c8d744eb52e2e4f220b55a6e9267de2486eabdb3639d"
+    }
+  ]
+}
