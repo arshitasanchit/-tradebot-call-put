@@ -1,0 +1,571 @@
+{
+  "format": "bot2-backtest-data-hub-v2",
+  "source_branch": "vibe/remove-bot2-day-stop-0a116b",
+  "root": "bot2/harness/data",
+  "hub": "bot2/harness/data/backtest_all",
+  "audit": {
+    "scope": "Tracked files under bot2/harness/data and harness/data on source_branch; raw/backtest datasets, research corpora, derived results and local-only files are separated.",
+    "tracked_files": 24950,
+    "tracked_bytes": 11042471340,
+    "scope_note": "Total includes packages, committed raw data, experiment results, books and research transcripts; it is not a raw-data-only total.",
+    "verification": [
+      "hf_stocks_1min overlap: 321/321 tracked files are present in hf_all_1min_package manifest.",
+      "local hf_index_1min overlap: 480/480 manifest records are present in hf_all_1min_package manifest.",
+      "Kaggle futures package: 2,406/2,406 CSVs packaged in one 18,503,680-byte part; verify-only and temporary restore passed with zero missing/size mismatches.",
+      "Early SENSEX report: 3 Dhan archives hash-verified; 0 usable non-empty SENSEX files through 2023-05-14."
+    ]
+  },
+  "restore_order": [
+    "bot2/harness/data/hf_all_1min_package",
+    "bot2/harness/data/back test bank",
+    "bot2/harness/data/kaggle_futures_1min_package"
+  ],
+  "datasets": [
+    {
+      "id": "hf_all_1min",
+      "category": "1-minute index, index options, MCX futures and stock options",
+      "coverage": "Source ~2021–2026; option coverage partial",
+      "status": "packaged",
+      "path": "bot2/harness/data/hf_all_1min_package",
+      "files": 3335,
+      "parts": 44,
+      "part_bytes": 4002478080,
+      "source_raw_bytes": 3999678223,
+      "restore": "bot2/harness/data/hf_all_1min_package/restore_hf_all.py"
+    },
+    {
+      "id": "backtest_bank",
+      "category": "Kaggle 2020–2024 options/spot and Dhan rolling options",
+      "coverage": "Kaggle Jan 2020–Oct 2024 options/spot; Dhan 2021–2026",
+      "status": "packaged",
+      "path": "bot2/harness/data/back test bank",
+      "manifest_files": 6640,
+      "csv_files": 4812,
+      "dhan_gzip_files": 1828,
+      "parts": 22,
+      "part_bytes": 1850429440,
+      "source_raw_bytes": 7610784727,
+      "restore": "bot2/harness/data/back test bank/restore_backtest_bank.py",
+      "includes": [
+        {
+          "path": "bot2/harness/data/kaggle_2020_2024",
+          "files": 4812,
+          "coverage": "options + spot; futures in separate package"
+        },
+        {
+          "path": "bot2/harness/data/dhan_rolling",
+          "files": 1828,
+          "coverage": "rolling ATM±10; 2021–2026"
+        }
+      ]
+    },
+    {
+      "id": "kaggle_futures_1min",
+      "category": "Kaggle NIFTY and BANKNIFTY futures 1-minute CSVs",
+      "coverage": "Jan 2020–Oct 2024; 1,203 files per index",
+      "status": "packaged_local_untracked",
+      "path": "bot2/harness/data/kaggle_futures_1min_package",
+      "files": 2406,
+      "parts": 1,
+      "part_bytes": 18503680,
+      "source_raw_bytes": 76328765,
+      "archived_file_bytes": 16647555,
+      "source_zip_entries": 7218,
+      "restore": "bot2/harness/data/kaggle_futures_1min_package/restore_kaggle_futures.py"
+    },
+    {
+      "id": "india_eod_options",
+      "category": "NIFTY and BANKNIFTY EOD options",
+      "coverage": "2015–2026",
+      "status": "committed",
+      "path": "bot2/harness/data/india_eod_options",
+      "files": 293,
+      "data_files": 288,
+      "bytes": 130942132
+    },
+    {
+      "id": "india_options_2023",
+      "category": "BANKNIFTY full-chain 1-minute options",
+      "coverage": "2023",
+      "status": "committed",
+      "path": "bot2/harness/data/india_options_2023",
+      "files": 13,
+      "data_files": 12,
+      "bytes": 85274849
+    },
+    {
+      "id": "hf_stocks_1min",
+      "category": "Stock options 1-minute",
+      "coverage": "File names span 2021–2026; 11 symbols; partial by symbol/month",
+      "status": "committed",
+      "path": "bot2/harness/data/hf_stocks_1min",
+      "files": 321,
+      "bytes": 421443962,
+      "symbols": 11,
+      "year_file_counts": {
+        "2021": 10,
+        "2022": 87,
+        "2023": 95,
+        "2024": 23,
+        "2025": 40,
+        "2026": 66
+      },
+      "coverage_note": "DATA_MAP.md says 2022–2026, but 10 tracked files are dated 2021."
+    },
+    {
+      "id": "stocks_eod",
+      "category": "12-stock EOD options",
+      "coverage": "2015–2026",
+      "status": "committed",
+      "path": "bot2/harness/data/stocks_eod",
+      "files": 12,
+      "bytes": 91165201
+    },
+    {
+      "id": "currency_eod",
+      "category": "Currency options EOD",
+      "coverage": "2024–2026",
+      "status": "committed",
+      "path": "bot2/harness/data/currency_eod",
+      "files": 3,
+      "bytes": 37284441
+    },
+    {
+      "id": "kaggle_stocks_sample",
+      "category": "Stock-option 1-minute sample",
+      "coverage": "January 2026 sample",
+      "status": "committed",
+      "path": "bot2/harness/data/kaggle_stocks_sample",
+      "files": 1,
+      "bytes": 438399
+    },
+    {
+      "id": "india_1min_spot",
+      "category": "NIFTY and BANKNIFTY spot 1-minute",
+      "coverage": "2015–2026",
+      "status": "committed",
+      "path": "harness/data/india_1min",
+      "files": 40,
+      "bytes": 196227873
+    },
+    {
+      "id": "expiry_days",
+      "category": "Derived expiry-day backtest dataset",
+      "coverage": "454 NIFTY + 478 BANKNIFTY days",
+      "status": "committed",
+      "path": "bot2/harness/data/exp436_expiry_days",
+      "files": 3,
+      "bytes": 175293
+    },
+    {
+      "id": "zenodo_2017_2020",
+      "category": "Zenodo NIFTY options 1-minute",
+      "coverage": "2017–2020",
+      "status": "readme_only_external_gap",
+      "path": "bot2/harness/data/zenodo_2017_2020",
+      "files": 1,
+      "bytes": 788,
+      "source": "Zenodo record 10899828",
+      "note": "Only README is tracked on the audited branch; raw files are not a durable repo copy."
+    },
+    {
+      "id": "kaggle_2020_2024",
+      "category": "Kaggle NIFTY+BANKNIFTY full-chain 1-minute source folder",
+      "coverage": "Jan 2020–Oct 2024; options, spot and futures in source ZIP",
+      "status": "readme_only_packaged_in_two_packages",
+      "path": "bot2/harness/data/kaggle_2020_2024",
+      "files": 1,
+      "bytes": 1790,
+      "source_zip_entries": 7218,
+      "packaged_csv_files": 4812,
+      "missing_futures_csv_files": 0,
+      "packaged_in": [
+        "bot2/harness/data/back test bank",
+        "bot2/harness/data/kaggle_futures_1min_package"
+      ],
+      "note": "Branch tracks README only. Options/spot and futures are packaged separately; both packages are local untracked.",
+      "futures_packaged_files": 2406
+    },
+    {
+      "id": "us_spot_intraday",
+      "category": "SPY spot intraday bars",
+      "coverage": "SPY 60-day, 4-year and 10-year 5-minute files",
+      "status": "committed",
+      "paths": [
+        "harness/data/spy_60d_5m.csv",
+        "harness/data/spy_4y_5m.csv",
+        "harness/data/spy_10y_5m.csv"
+      ],
+      "files": 3,
+      "bytes": 18954911
+    },
+    {
+      "id": "spx_1min_2010_2015",
+      "category": "SPX index 1-minute bars",
+      "coverage": "2010-11-15–2015-12-31; volume=0; SPY proxy required",
+      "status": "committed",
+      "path": "harness/data/spx_1min_2010_2015",
+      "files": 6,
+      "bytes": 11235370
+    },
+    {
+      "id": "odx_eod_2010_2015",
+      "category": "SPY EOD option chains",
+      "coverage": "2010–2015; 72 monthly TXT files inside six 7z archives",
+      "status": "committed",
+      "path": "harness/data/odx_eod_2010_2015",
+      "files": 6,
+      "bytes": 102046974
+    },
+    {
+      "id": "us_options_features",
+      "category": "SPY options features and derived curves",
+      "coverage": "Derived features/curves; see CHECKPOINT exp331, exp334, exp345b and exp361",
+      "status": "committed",
+      "paths": [
+        "harness/data/spy_opt_feats.json.gz",
+        "harness/data/spy_optmin_r2.json.gz",
+        "harness/data/spy_odx_eod_feats.json.gz",
+        "harness/data/odx_sample_20200306.csv.gz",
+        "harness/data/spy_prem_curve.json",
+        "harness/data/spy_theta_close_curve.json"
+      ],
+      "files": 6,
+      "bytes": 9884217,
+      "note": "These are features/samples, not a substitute for the missing raw SPY/QQQ/IWM chain archives."
+    },
+    {
+      "id": "india_yahoo_intraday",
+      "category": "NIFTY and BANKNIFTY Yahoo intraday samples",
+      "coverage": "60-day 5-minute samples",
+      "status": "committed",
+      "paths": [
+        "harness/data/nifty_5m_60d_yahoo.csv",
+        "harness/data/banknifty_5m_60d_yahoo.csv"
+      ],
+      "files": 2,
+      "bytes": 753309
+    },
+    {
+      "id": "daily_price_history",
+      "category": "India and US daily price history",
+      "coverage": "Filename ranges include 1927–2026, 2007–2026 and 1996–2026",
+      "status": "committed",
+      "paths": [
+        "harness/data/nifty_daily_2007_2026_yahoo.csv",
+        "harness/data/banknifty_daily_2007_2026_yahoo.csv",
+        "harness/data/spx_daily_1927_2026.csv.gz",
+        "harness/data/spx_hist_1990_2016.csv",
+        "harness/data/spy_daily_1996_2026_yahoo.csv.gz",
+        "harness/data/spy_daily_2010_2026_yahoo.csv.gz"
+      ],
+      "files": 6,
+      "bytes": 1456493
+    },
+    {
+      "id": "volatility",
+      "category": "VIX and volatility features",
+      "coverage": "VIX/VIX3M/VIX6M/VIX9D/VVIX/SKEW and related series",
+      "status": "committed",
+      "paths": [
+        "harness/data/vix3m_10y_yahoo.csv",
+        "harness/data/vix6m_10y_yahoo.csv",
+        "harness/data/vix9d_10y_yahoo.csv",
+        "harness/data/vix_10y_chg.json.gz",
+        "harness/data/vix_daily_1996_2026_yahoo.csv.gz",
+        "harness/data/vix_hist_1990_2016.csv",
+        "harness/data/vix_rsi2_baseline.json.gz",
+        "harness/data/vxx_max_yahoo.csv",
+        "harness/data/vxz_max_yahoo.csv",
+        "harness/data/yf_vol_family_10y.json.gz",
+        "harness/data/h8_iv_baseline.json.gz",
+        "harness/data/fred_vixcls.csv"
+      ],
+      "files": 12,
+      "bytes": 2526928
+    },
+    {
+      "id": "macro_events",
+      "category": "Macro and event data",
+      "coverage": "DXY, WTI, CNN Fear&Greed, FOMC and Pelosi event files",
+      "status": "committed",
+      "paths": [
+        "harness/data/fred_dxy.csv",
+        "harness/data/fred_wti.csv",
+        "harness/data/cnn_fng_daily.json",
+        "harness/data/fomc",
+        "harness/data/pelosi"
+      ],
+      "files": 8,
+      "bytes": 259726
+    },
+    {
+      "id": "breadth",
+      "category": "Sector ETF breadth",
+      "coverage": "12-sector ETF breadth, 5-minute and 10-year files",
+      "status": "committed",
+      "paths": [
+        "harness/data/breadth_5m.json",
+        "harness/data/breadth_10y.json.gz"
+      ],
+      "files": 2,
+      "bytes": 16110187
+    }
+  ],
+  "restore_sources": [
+    {
+      "id": "kaggle_2020_2024_full_restore",
+      "path": "bot2/harness/data/kaggle_2020_2024",
+      "status": "readme_only_on_branch",
+      "package": "bot2/harness/data/back test bank",
+      "package_csv_files": 4812,
+      "source_zip_entries": 7218,
+      "missing_futures_csv_files": 0,
+      "restore": "bot2/harness/data/back test bank/restore_backtest_bank.py",
+      "note": "restore_all restores options/spot and futures sequentially. Both packages are local untracked until commit/push.",
+      "futures_package": "bot2/harness/data/kaggle_futures_1min_package"
+    },
+    {
+      "id": "dhan_rolling_restore",
+      "path": "bot2/harness/data/dhan_rolling",
+      "status": "raw_folder_absent_on_branch",
+      "present_in_branch": false,
+      "package": "bot2/harness/data/back test bank",
+      "package_gzip_files": 1828,
+      "restore": "bot2/harness/data/back test bank/restore_backtest_bank.py",
+      "note": "Restore recreates dhan_rolling/rolling from the package."
+    }
+  ],
+  "research_corpora": [
+    {
+      "id": "yt_mining",
+      "category": "Derived YouTube rule-mining artifacts",
+      "coverage": "230 options-heavy transcript index and 889 rule sentences",
+      "status": "committed_research",
+      "path": "bot2/harness/data/yt_mining",
+      "files": 5,
+      "bytes": 183384
+    },
+    {
+      "id": "yt_corpus",
+      "category": "YouTube corpus archives and manifest",
+      "coverage": "Corpus manifest and four tar.gz parts",
+      "status": "committed_research",
+      "path": "harness/data/yt_corpus",
+      "files": 5,
+      "bytes": 165742178,
+      "manifest_have": 17006,
+      "manifest_tarred_have": 17078
+    },
+    {
+      "id": "yt_transcripts",
+      "category": "YouTube transcript vault",
+      "coverage": "Tracked transcript files; count differs from older README claim",
+      "status": "committed_research_count_mismatch",
+      "path": "harness/data/yt_transcripts",
+      "files": 23343,
+      "bytes": 977121432,
+      "documented_count": 1672
+    },
+    {
+      "id": "yt_missing",
+      "category": "YouTube videos without captions",
+      "coverage": "Runbook documents 1,665 missing transcriptions",
+      "status": "external_gap",
+      "path": "harness/data/yt_missing",
+      "files": 17,
+      "bytes": 557168,
+      "documented_missing_videos": 1665,
+      "paid_job_run": false
+    },
+    {
+      "id": "chat_transcripts",
+      "category": "Chat research archive",
+      "coverage": "Six chat text archives plus README",
+      "status": "committed_research",
+      "path": "harness/data/chat_transcripts",
+      "files": 7,
+      "bytes": 3350948
+    },
+    {
+      "id": "book_research",
+      "category": "Book research and page maps",
+      "coverage": "Book research artifacts; not raw market data",
+      "status": "committed_research",
+      "path": "harness/data/book_pages",
+      "patterns": [
+        "harness/data/book*/",
+        "harness/data/books_library_import.json"
+      ],
+      "files": 225,
+      "bytes": 35578964
+    }
+  ],
+  "worktree_only": [
+    {
+      "id": "hf_index_1min_local",
+      "path": "bot2/harness/data/hf_index_1min",
+      "worktree": "main",
+      "files": 481,
+      "bytes": 1626171729,
+      "status": "untracked_local_only",
+      "note": "480 parquet files plus manifest; all 480 manifest records overlap hf_all_1min_package on PR2."
+    },
+    {
+      "id": "kaggle_zip_local",
+      "path": "bot2/harness/data/kaggle_2020_2024",
+      "worktree": "main",
+      "files": 2,
+      "bytes": 1179948868,
+      "status": "untracked_local_only",
+      "untracked_paths": [
+        "bot2/harness/data/kaggle_2020_2024/indian-nifty-and-banknifty-options-data-2020-2024.zip",
+        "bot2/harness/data/kaggle_2020_2024/download_manifest.jsonl"
+      ],
+      "note": "ZIP listing has 7,218 entries, including 2,406 futures CSVs; ZIP is not tracked on PR2."
+    },
+    {
+      "id": "dhan_early_archives_local",
+      "path": "bot2/harness/data/hf_all_1min_package/dhan_early_sensex",
+      "worktree": "PR2",
+      "files": 3,
+      "bytes": 187428864,
+      "status": "untracked_local_only",
+      "note": "Three Dhan tar archives; hashes are recorded in early_index_report.json; not tracked on source_branch."
+    },
+    {
+      "id": "hf_backup_options_check_local",
+      "path": "bot2/harness/data/hf_all_1min_package/hf_backup_options_check",
+      "worktree": "PR2",
+      "files": 2,
+      "bytes": 64037,
+      "status": "untracked_local_only",
+      "note": "Two NIFTY sample parquet files, not early SENSEX data."
+    },
+    {
+      "id": "early_index_artifacts_local",
+      "path": "bot2/harness/data/hf_all_1min_package/early_index_report.json",
+      "worktree": "PR2",
+      "files": 2,
+      "bytes": 1940,
+      "status": "untracked_local_only",
+      "paths": [
+        "bot2/harness/data/hf_all_1min_package/early_index_manifest.jsonl",
+        "bot2/harness/data/hf_all_1min_package/early_index_report.json"
+      ],
+      "note": "Copies are in backtest_all; package-side originals remain untracked."
+    },
+    {
+      "id": "kaggle_futures_1min_package_local",
+      "path": "bot2/harness/data/kaggle_futures_1min_package",
+      "worktree": "PR2",
+      "files": 5,
+      "bytes": 20144407,
+      "status": "untracked_local_only",
+      "note": "2,406 futures CSVs packaged and verified; not committed or pushed."
+    }
+  ],
+  "known_gaps": [
+    {
+      "id": "early_senseeX_options",
+      "status": "missing",
+      "detail": "No verified SENSEX options data through 2023-05-14; first non-empty Dhan SENSEX file is 2023-05-15.",
+      "report": "bot2/harness/data/backtest_all/early_index_report.json"
+    },
+    {
+      "id": "zenodo_2017_2020",
+      "status": "external_gap",
+      "detail": "Raw Zenodo NIFTY 2017–2020 files are not in the PR2 branch; only README is tracked.",
+      "path": "bot2/harness/data/zenodo_2017_2020"
+    },
+    {
+      "id": "kaggle_futures_1min",
+      "status": "packaged_local_untracked",
+      "detail": "Gap closed locally: 2,406 futures CSVs are packaged in kaggle_futures_1min_package and verified. The package is not committed or pushed yet.",
+      "paths": [
+        "bot2/harness/data/kaggle_2020_2024/nifty_data/nifty_fut",
+        "bot2/harness/data/kaggle_2020_2024/banknifty_data/banknifty_fut"
+      ],
+      "recovery": "Run restore_all.py or restore_kaggle_futures.py after the package is delivered; no download is needed from the local ZIP.",
+      "path": "bot2/harness/data/kaggle_futures_1min_package"
+    },
+    {
+      "id": "spy_options_1min_2014_2025",
+      "status": "not_in_git_tmp_only",
+      "detail": "BACKUP_MANIFEST.md section 2c documents 12 parquet files (~2.1 GB) used for IC/strangle backtests; raw bytes were never committed.",
+      "source_note": "BACKUP_MANIFEST.md"
+    },
+    {
+      "id": "spy_qqq_iwm_eod_chains_2008_2025",
+      "status": "not_in_git_tmp_only",
+      "detail": "BACKUP_MANIFEST.md section 2c documents ~2.9 GB of SPY/QQQ/IWM EOD chains used for GEX/walls/PCR experiments; raw bytes were never committed.",
+      "source_note": "BACKUP_MANIFEST.md"
+    },
+    {
+      "id": "mcx_currency_1min",
+      "status": "unavailable_in_hf_source",
+      "detail": "MCX options and currency 1-minute data are not present in the HF source package; currency EOD data is present separately."
+    },
+    {
+      "id": "options_2015_2016_1min",
+      "status": "unavailable_free_source_documented",
+      "detail": "DATA_MAP.md says free 2015–2016 1-minute options data was not found; EOD 2015–2026 data covers that era."
+    },
+    {
+      "id": "youtube_missing_transcripts",
+      "status": "external_paid_gap",
+      "detail": "yt_missing runbook documents 1,665 videos without captions; the Apify/Whisper job was not run and no paid job was started."
+    },
+    {
+      "id": "youtube_count_reconciliation",
+      "status": "needs_reconciliation",
+      "detail": "PR2 tracks 23,343 yt_transcripts files (977,121,432 bytes), while yt_mining README says 1,672; yt_corpus manifest has have=17,006 and tarred_have=17,078. These may be different corpus versions."
+    },
+    {
+      "id": "hf_stocks_coverage_claim",
+      "status": "claim_mismatch",
+      "detail": "DATA_MAP.md says hf_stocks_1min is 2022–2026, but tracked file names include 10 files dated 2021 (2021–2026 overall). Verify coverage before claiming full 2022–2026."
+    },
+    {
+      "id": "alpaca_raw_bytes",
+      "status": "canonical_copy_present_raw_missing",
+      "detail": "RESTORE.md open item #2: original Alpaca raw bytes were not committed; engine-equivalent canonical repo data exists."
+    },
+    {
+      "id": "exp468_manifest",
+      "status": "documented_missing_metadata",
+      "detail": "RESTORE.md lists bot2/harness/data/exp468_manifest.jsonl as missing from Git history; the path is absent on the audited branch."
+    },
+    {
+      "id": "exp403_candidates",
+      "status": "documented_missing_metadata",
+      "detail": "RESTORE.md lists harness/data/exp403_candidates.json as not generated/committed; the path is absent on the audited branch."
+    }
+  ],
+  "not_raw_backtest_inputs": {
+    "description": "Experiment outputs and book/chat research remain at their existing paths; they are not duplicated as raw market data.",
+    "groups": [
+      {
+        "id": "bot2_experiment_artifacts",
+        "patterns": [
+          "bot2/harness/data/exp*"
+        ],
+        "note": "exp436_expiry_days is separately indexed above."
+      },
+      {
+        "id": "harness_experiment_artifacts",
+        "patterns": [
+          "harness/data/exp*",
+          "harness/data/era*",
+          "harness/data/nature*",
+          "harness/data/var*",
+          "harness/data/scan*"
+        ]
+      },
+      {
+        "id": "book_research",
+        "note": "Indexed under research_corpora; not a market-data input."
+      }
+    ]
+  }
+}
