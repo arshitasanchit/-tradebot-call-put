@@ -1,0 +1,324 @@
+# Bot 2 — Microstructure Indicators
+
+## Status
+
+Optional, default-off module. Genuine historical L2/order-flow backtest result abhi claim nahi kiya gaya hai: ready-made NSE L2 snapshots aur market-wide aggressor-side data abhi data-gated hain.
+
+Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decoders, GDELT 2.0 ka verified raw sample, schema documentation aur fail-closed tests add kiye hain. GDELT sample ek 15-minute global update hai, complete backtest archive nahi. NSE ka official public F&O order/trade sample bhi local verification ke liye mila; uski raw ZIP/extracted records repo mein commit nahi kiye gaye kyunki NSE agreement publication/redistribution ko restrict karta hai. Kisi bhi dataset mein dummy ya invented historical values nahi bhare gaye hain.
+
+## Modules
+
+- `bot2/tradebot/microstructure.py` — canonical input functions, optional entry filter, aur clearly labelled proxies.
+- `bot2/tradebot/microstructure_adapters.py` — Upstox, NSE FAO tabular rows aur GDELT DOC field mappings.
+- `bot2/tradebot/gdelt_v2.py` — GDELT 2.0 61-column schema, raw ZIP/CSV loader, MD5 check aur AvgTone mapping.
+- `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit specification version and quantity units.
+- `bot2/tradebot/nse_sample.py` — pinned official NSE sample ZIP SHA-256/size/member verification, local download, aur ZIP stream decoder; raw sample commit nahi hota.
+- `bot2/tradebot/contract_master.py` — dated contract-identity/lot-size master; explicit exchange trade date ke saath NSE lots ko shares mein convert karta hai, default lot size nahi.
+- `bot2/tradebot/nse_lot_size.py` — official NSE `fo_mktlots` CSV parser, expiry-month master, pinned historical downloader; raw CSV commit nahi hota.
+- `bot2/tradebot/nse_market_activity.py` — official NSE F&O market-activity ZIP verifier/parser; `TRD_QTY / NO_OF_CONT` se exact per-contract lot size nikalta hai, raw ZIP commit nahi hota.
+- `bot2/tradebot/backtest.py` — optional `entry_filter` callback; `None` par existing baseline unchanged.
+- `bot2/tradebot/runner.py` — optional paper/live `entry_filter` callback; `None` par existing behavior unchanged.
+
+## Canonical columns aur current gaps
+
+| Indicator | Required canonical columns | Useful optional columns | Current OHLCV datasets mein missing |
+|---|---|---|---|
+| Order book | `timestamp`, `bids`, `asks`; har level mein `price`, `quantity` | `source`, instrument/sequence metadata | L2 bid/ask levels aur unka snapshot timestamp |
+| Order flow | `timestamp`, `quantity`, aur explicit `aggressor_side` ya `buyer_initiated` | `price`, `trade_id`, `order_id`, `side_method`, contract metadata | Market-wide aggressor/initiation side |
+| News | `timestamp`, aur `sentiment` in `[-1,1]` jab proxy disabled ho | `title`, `text`, `description`, `url`, `sentiment_source` | Timestamped news sentiment values |
+| OHLCV proxy | `timestamp`, `open`, `high`, `low`, `close`, `volume` | — | Is proxy ke liye missing nahi; ye order-flow signal nahi hai |
+
+Artist-23/rissin files mein OHLC, volume/OI aur option metadata ho sakta hai, lekin un columns se L2 depth ya market aggressor side recover nahi hoti. Spot 2026 file bhi OHLCV-only hai. Isliye in files mein naye columns add karke unhe genuine L2/news data nahi kaha ja sakta.
+
+## Adapters
+
+### Upstox Market Data Feed V3
+
+`order_book_from_upstox(feed)` direct feed, `fullFeed/marketFF`, ya single-instrument `feeds` envelope accept karta hai. Multiple instruments ke liye `instrument_key` dena zaroori hai.
+
+| Upstox field | Canonical field |
+|---|---|
+| `currentTs` (epoch milliseconds string) | `timestamp` (UTC datetime) |
+| `marketLevel.bidAskQuote[].bidP`, `.bidQ` | `bids[].price`, `bids[].quantity` |
+| `marketLevel.bidAskQuote[].askP`, `.askQ` | `asks[].price`, `asks[].quantity` |
+| `firstDepth.bidP`, `.bidQ`, `.askP`, `.askQ` | Best-level fallback |
+
+```python
+from tradebot.microstructure_adapters import order_book_from_upstox
+
+snapshot = order_book_from_upstox(feed)
+```
+
+Ye live WebSocket/Protobuf feed ka adapter hai; ye khud historical archive nahi banata. Missing bid/ask, incomplete quote ya missing timestamp par error aata hai.
+
+### Upstox order/trade history
+
+`order_flow_from_upstox_order_history(trades)` in fields ko map karta hai:
+
+- `exchange_timestamp` → `timestamp` (naive broker timestamp ke liye IST assumption explicit hai)
+- `quantity` → `quantity`
+- `average_price` → `price`
+- `transaction_type` → `order_side`
+- `trade_id`, `order_id`, `exchange_order_id`, `trading_symbol`, `instrument_token` → metadata
+
+**Important:** Upstox `transaction_type` user/order ka side hai, market-wide aggressor side nahi. Adapter usse `aggressor_side` nahi banata. Aise record ko `order_flow_features` pass karne par error aata hai; fail-closed behavior intentional hai. Sirf separately supplied genuine `aggressor_side`/`buyer_initiated` preserve hota hai.
+
+### NSE FAO historical orders/trades
+
+Official layout: [NSE Historical Data Order and Trade Specification v1.15](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NSE_Hist_Order_Trade_Data_1.15.pdf); newer version: [v1.19](https://nsearchives.nseindia.com/web/mediaattachment/2026-09/NSE_Hist_Order_Trade_Data_1.19_20260902144045.pdf).
+
+`order_flow_from_nse_fao_trades(rows, epoch_timezone, quantity_unit)` tabular rows accept karta hai:
+
+- `Trade Time (Jiffies)` → `timestamp`; conversion `1 Jan 1980 + jiffies / 65536` seconds.
+- `Trade Price`, `Strike Price` (paise) → rupees `price`, `strike`.
+- `Trade Quantity` → `quantity`; `quantity_unit` (`shares` ya `lots`) mandatory hai kyunki full/trim layouts ka unit different ho sakta hai.
+- `Trade Number`, `Buy Order Number`, `Sell Order Number`, buy/sell algo aur client identity → metadata.
+- `Symbol`, `Instrument`, `Expiry Date`, `Option Type` → contract metadata.
+
+`order_events_from_nse_fao(rows, epoch_timezone, quantity_unit)` order events ke liye `Order Number`, `Transaction Time (Jiffies)`, `Buy / Sell Indicator`, `Activity Type` (`1` entry, `3` cancel, `4` mod), `Volume Original Order Qty`/`Buy/Sell Order Quantity`, `Volume Disclosed`, `Limit Price`/`Buy/Sell Price` aur remaining order flags map karta hai.
+
+Do important limitations:
+
+1. NSE trade record mein buy aur sell dono order numbers hote hain. Isse aggressor side infer nahi ki jati; explicit genuine initiation data ke bina order-flow filter block rahega.
+2. Order events ready-made `bids`/`asks` snapshot nahi hain. `nse_decoder.py` full FAO 111/112-byte orders, 123/124-byte trades aur trim 91/103-byte records decode karta hai. `spec_version` mandatory hai: v1.15 full FAO fields shares kehte hain, jabki v1.19 section 5.5 derivative volumes ko contract units/lots kehta hai. Decoder record length se unit guess nahi karta; delivered specification ke according version pass karein. Complete L2 replay abhi alag validated matching-engine ka kaam hai: fills/cancels/mods, market/IOC/stop orders, iceberg aur auction rules handle karne honge. [nsetick](https://github.com/arnav127/nsetick) (MIT) ek open-source parser/replay reference hai, lekin usme NSE data included nahi hai.
+
+`epoch_timezone` bhi mandatory hai: cited layout epoch define karta hai, lekin timezone ko silently assume karna lookahead risk ban sakta hai. Source-verified timezone pass karein.
+
+Raw fixed-width file se:
+
+```python
+from tradebot.nse_decoder import decode_nse_fao_file
+
+orders = decode_nse_fao_file(
+    "FAO_Orders_DDMMYYYY_01.DAT.gz", "orders", epoch_timezone,
+    spec_version="1.19",
+)
+trades = decode_nse_fao_file(
+    "FAO_Trades_DDMMYYYY_01.DAT.gz", "trades", epoch_timezone,
+    spec_version="1.19",
+)
+```
+
+Decoder canonical order/trade records deta hai, ready-made order-book snapshots nahi. Trim records ke liye `quantity_unit="lots"` hota hai; full records ka unit explicit `spec_version` par depend karta hai.
+
+### Official NSE public sample (verified, local-only raw data)
+
+NSE ke [historical-data page](https://www.nseindia.in/static/market-data/eod-historical-data-subscription) par official `Sample_FOsegment.zip` available hai. Iska pinned SHA-256 `9d3eb704a03935b8a3c831c62a161a6070228dd17cce4f7320f400ab63062f85` hai; ZIP mein 112-byte order aur 124-byte trade records hain. `nse_sample.py` size, SHA-256, ZIP members, member sizes aur CRC verify karke hi stream karta hai.
+
+```bash
+PYTHONPATH=bot2 python3 -m tradebot.nse_sample /path/Sample_FOsegment.zip --download
+```
+
+Raw ZIP/extracted records aur sample-derived output is repo mein commit nahi kiye gaye: [NSE agreement](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NDAL-v.2024-Historical%20Order%20and%20Trade%20Data%20Agreement.docx) publication/reproduction/redistribution ko prior written consent ke bina restrict karta hai. Source metadata: `bot2/harness/data/nse_fao/manifest.json`.
+
+Ye sample order/trade messages deta hai, ready-made L2 snapshots ya explicit market-wide aggressor side nahi. Isse complete L2 replay ya NIFTY backtest coverage claim nahi ki jayegi; sample ke timestamps/symbols bhi backtest se pehle quality-check hone chahiye.
+
+### Dated contract lot-size conversion
+
+v1.19 mein derivative volumes lots/contract units ho sakte hain. Unhe shares mein convert karne ke liye approved contract master ke dated rows chahiye; koi default NIFTY/BANKNIFTY lot size assume nahi kiya jata.
+
+```python
+from tradebot.contract_master import ContractLotSizeMaster
+from tradebot.microstructure_adapters import order_flow_from_nse_fao_trades
+
+master = ContractLotSizeMaster(approved_contract_master_rows)
+converted = order_flow_from_nse_fao_trades(
+    rows,
+    epoch_timezone,
+    "lots",
+    contract_master=master,
+    trade_date=exchange_trade_date,
+)
+```
+
+Har master row mein canonical `symbol`, `instrument`, `expiry`, rupees `strike`, `option_type`, positive integer `lot_size`, `effective_from`, optional `effective_to`, aur source label hona chahiye. Official NSE `Strike Price` paise ko rupees mein normalize kiya jata hai. `trade_date` explicit exchange date ya record ka `trade_date` field hona chahiye; UTC timestamp se date infer nahi ki jati. Quantity aur disclosed quantity dono shares mein convert hote hain, saath mein `lot_size`, `lot_size_source`, `lot_size_trade_date` metadata bhi rehta hai. Missing, future-only, ya overlapping/ambiguous mapping par error aata hai.
+
+`order_flow_features` ab `quantity_unit="lots"` wale trade ko explicit valid `lot_size` ke bina reject karta hai; unconverted lots ko shares ke saath aggregate nahi kiya ja sakta.
+
+### Official NSE market-lot files (verified acquisition)
+
+NSE ke official `fo_mktlots` CSV files se index/stock sections, expiry-month columns aur positive lot sizes parse kiye ja sakte hain. Verified sources: [latest](https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv), [31-10-2023](https://nsearchives.nseindia.com/content/fo/fo_mktlots_31102023.csv), [28-09-2023](https://nsearchives.nseindia.com/content/fo/fo_mktlots_28092023.csv), aur [2019 inline file](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/fo_mktlots%20(2)_3.csv). Pinned hashes: `bot2/harness/data/nse_fao/lot_size_sources.json`.
+
+```python
+from tradebot.nse_lot_size import NseFoMktLotsMaster, download_nse_fo_mktlots
+
+path = download_nse_fo_mktlots("31102023", "/tmp/fo_mktlots_31102023.csv")
+master = NseFoMktLotsMaster.from_csv(
+    path.read_bytes(),
+    effective_from=verified_effective_date,
+    source="https://nsearchives.nseindia.com/content/fo/fo_mktlots_31102023.csv",
+)
+```
+
+Filename/download date ko effective date na banaye: circular/file ke verified effective date ko explicit `effective_from` dena zaroori hai. Zero/blank values unavailable hain; unhe positive lot size nahi banaya jata. Raw CSV files repo mein commit nahi kiye gaye; official terms aur source retain karein. Ye verified files complete 2017–2026 effective-date history nahi hain.
+
+### Official NSE F&O market-activity reports (exact daily lot observations)
+
+NSE ke official market-activity ZIP files mein contract-wise options file `opDDMMYYYY.csv` hoti hai. Usmein `TRD_QTY` traded quantity aur `NO_OF_CONT` number of contracts deta hai, isliye exact lot size `TRD_QTY / NO_OF_CONT` se derive ho sakta hai. `bot2/tradebot/nse_market_activity.py` is ZIP ko SHA-256 se verify karke sirf usi report date ke liye canonical contract rows banata hai; non-integer, duplicate, missing ya invalid values par fail-closed error deta hai.
+
+```python
+from datetime import date
+from tradebot.nse_market_activity import build_contract_lot_size_master
+
+master = build_contract_lot_size_master(
+    "/tmp/fo01042015.zip",
+    date(2015, 4, 1),
+    expected_sha256="verified-file-sha256",
+)
+```
+
+Raw NSE ZIP/extracted files repo mein commit nahi kiye jate. Har downloaded file ka hash verify karna zaroori hai; ek report ke rows ko baaki dino par automatically apply mat karo. Ye exact daily observations hain, reconstructed ya complete historical lot-size archive ka claim nahi.
+
+### GDELT DOC 2.0
+
+Official background: [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/).
+
+`news_from_gdelt(items)` in mappings ko handle karta hai:
+
+- `seendate` (`YYYYMMDDHHMMSS`, UTC) → `timestamp`; `timestamp_basis` record hota hai kyunki ye GDELT ke dekhne ka time ho sakta hai, necessary publication time nahi.
+- `title`, `url`, available `text`/`description` → news metadata.
+- `tone` on GDELT's `-100` to `+100` scale → `sentiment = tone / 100`, with `sentiment_source = "gdelt_tone_scaled"`.
+- Already normalized `sentiment` in `[-1,1]` bhi accepted hai; raw tone ko silently `[-1,1]` nahi माना jata.
+
+GDELT art-list output full article text nahi deta. Lexicon proxy sirf `allow_lexicon_news_proxy=True` par use hoga. API ki rolling coverage window aur desired historical range verify karna zaroori hai; adapter se 2017–2026 archive guarantee nahi milta.
+
+### GDELT 2.0 Event files (verified raw source)
+
+GDELT ke [raw data page](https://gdeltproject.org/data.html) ke according event/graph datasets free/open hain. Actual GDELT 2.0 `/gdeltv2/` file verify kiya gaya: headerless tab-delimited **61 fields**, `AvgTone` field 35, `DATEADDED` field 60 (`YYYYMMDDHHMMSS`, UTC), `SOURCEURL` field 61. `/events/` wala 58-field daily file GDELT 2.0 ke is schema se different hai; use is loader se parse na karein.
+
+```python
+from tradebot.gdelt_v2 import iter_gdelt_v2_events
+
+items = iter_gdelt_v2_events(
+    "bot2/harness/data/gdeltv2/20261223191500.export.CSV.zip",
+    expected_md5="90c7937c5ce8321f1fb0006ea16992d0",
+)
+for item in items:
+    ...
+```
+
+Historical file ke liye verified timestamp aur per-file MD5 dena zaroori hai:
+
+```python
+from tradebot.gdelt_v2 import download_gdelt_v2_event_file
+
+path = download_gdelt_v2_event_file(
+    "20261223191500",
+    "/tmp/20261223191500.export.CSV.zip",
+    expected_md5="90c7937c5ce8321f1fb0006ea16992d0",
+)
+```
+
+Downloader SHA/MD5 mismatch par file retain nahi karta. Ye sirf verified file acquisition hai; poora date-range archive ya NIFTY-specific coverage automatically nahi banta.
+
+`AvgTone / 100` ko `sentiment` banata hai aur `sentiment_source="gdelt_v2_avg_tone_scaled"` retain karta hai. Ye event-level source tone hai, full article-level ML sentiment nahi. Event file mein article title/full text nahi hota; empty text par lexicon proxy neutral score nahi banata. Repo mein added sample sirf **1,136 rows / ek 15-minute global update** hai; NIFTY-specific ya complete historical backtest ke liye poore date-range files download aur coverage verify karne honge. Source manifest: `bot2/harness/data/gdeltv2/manifest.json`; citation: GDELT Project.
+
+## Deep-search source verdict
+
+| Source | Verdict |
+|---|---|
+| NSE Historical Order & Trade Data | Official full order/trade product subscription/SFTP/cloud ke peeche hai. Official public F&O sample ZIP verify hua aur local decoder support add hua; raw sample commit nahi kiya. Ye ready-made L2/aggressor archive nahi hai. |
+| `arnav127/nsetick` | MIT-licensed parser/replay reference aur layout specs verify hue; NSE dataset khud include nahi. |
+| Quantsapp Order Flow | Second-by-second buyer/seller-initiated flow ka claim hai (28 Feb 2024+), lekin login/OTP aur provenance/license verify nahi hue; isliye is PR mein use nahi kiya. |
+| GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample + mandatory-MD5 historical downloader add kiya. |
+| NSE `fo_mktlots` CSV | Official latest/2019/2023 files verify hue; parser, expiry-month master aur pinned downloader add kiye. Effective-date history abhi complete nahi. |
+| NSE F&O market-activity ZIP | Official `opDDMMYYYY.csv` se `TRD_QTY / NO_OF_CONT` exact daily lot observations verify hue; SHA-256 verifier/parser add kiya. Raw files commit nahi kiye; har report ka hash verify karna zaroori. |
+| `ShabbirHasan1/NSE-Data` tick CSV | Actual files ka schema `timestamp,ltp,volume` hai; L2 bid/ask ya aggressor side nahi, isliye missing inputs ke liye use nahi kiya. |
+| NSE order-number aggressor research | arXiv method useful lead hai, lekin official FAO buy/sell field semantics passive/aggressive order ko uniquely define nahi karte; inferred side ko genuine aggressor data nahi mana. |
+| `djjain21` market-depth repo | Tick-depth ka claim hai, lekin full data paid/no clear license aur vendor provenance unverified; use nahi kiya. |
+
+## Canonical input examples
+
+### Order book
+
+```python
+snapshot = {
+    "timestamp": "2026-01-05T10:00:00+05:30",
+    "bids": [{"price": 100.0, "quantity": 150}, {"price": 99.0, "quantity": 50}],
+    "asks": [{"price": 101.0, "quantity": 50}, {"price": 102.0, "quantity": 100}],
+}
+```
+
+`(price, quantity)` tuples bhi accepted hain. Provider ko `as_of` timestamp milta hai aur us time available snapshot return karna chahiye.
+
+### Order flow
+
+```python
+{
+    "timestamp": "2026-01-05T10:00:00+05:30",
+    "quantity": 100,
+    "quantity_unit": "shares",
+    "aggressor_side": "buy",
+}
+```
+
+`buyer_initiated: true/false` bhi accepted hai. `order_side` alone kaafi nahi hai; OHLCV se buyer/seller side infer nahi ki jati. Quantity shares mein honi chahiye; lots ke liye dated contract-master conversion zaroori hai.
+
+### News
+
+```python
+{
+    "timestamp": "2026-01-05T10:00:00+05:30",
+    "title": "Nifty rallies on strong growth",
+    "sentiment": 0.8,
+    "sentiment_source": "provided",
+}
+```
+
+Default mein sirf provided sentiment scores use hote hain. Missing score par filter entry block karta hai. Free lexicon proxy explicitly enable karne ke liye:
+
+```python
+MicrostructureConfig(
+    min_news_sentiment=0.1,
+    allow_lexicon_news_proxy=True,
+)
+```
+
+Lexicon output genuine ML/news sentiment nahi hai; ye sirf free proxy hai. GDELT tone scaling bhi source-tone transformation hai, iska source label output mein retained rahega.
+
+### OHLCV proxy
+
+`ohlcv_pressure_proxy(closed_bars)` volume-weighted close-location pressure deta hai. Ye order-flow indicator nahi, sirf OHLCV proxy hai. Backtest/live call mein sirf closed bars pass karein.
+
+## Usage
+
+Bot 2 runtime se (repo ke `bot2/` folder ya `PYTHONPATH=bot2` ke saath):
+
+```python
+from tradebot.microstructure import MicrostructureConfig, MicrostructureEntryFilter
+from tradebot.backtest import run_backtest
+
+entry_filter = MicrostructureEntryFilter(
+    config=MicrostructureConfig(
+        min_book_imbalance=0.1,
+        min_flow_imbalance=0.2,
+        min_news_sentiment=0.1,
+    ),
+    order_book_provider=lambda as_of: load_snapshot(as_of),
+    trade_provider=lambda as_of: load_trades(as_of),
+    news_provider=lambda as_of: load_news(as_of),
+)
+
+result = run_backtest(bars, strategy=strategy, entry_filter=entry_filter)
+```
+
+Paper/live runner bhi same callback accept karta hai:
+
+```python
+runner = Runner(..., entry_filter=entry_filter)
+```
+
+`MicrostructureConfig()` default disabled hai. Enabled filter mein missing genuine data par entry block hoti hai (fail-closed). Future-dated trades/news `as_of` ke baad exclude hote hain; order-book snapshot ke liye bhi timestamp missing ya `as_of` se future hone par entry block hoti hai.
+
+## Verification
+
+```bash
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+```
+
+Focused tests: 47 passed. Full suite: 177 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV aur GDELT ZIP bhi pinned-hash smoke tests mein verify hue; ye sample-derived backtest result nahi hai.
+
+## Data limitation / next input needed
+
+Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain, complete effective-date history nahi. GDELT downloader har file ka verified MD5 mangta hai; added sample sirf ek 15-minute global update hai, complete timestamped NIFTY news history nahi. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.

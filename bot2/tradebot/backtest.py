@@ -5,7 +5,7 @@ import os
 import time
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
-from typing import List, Optional
+from typing import Callable, List, Optional
 
 from tradebot.broker.paper import PaperBroker
 from tradebot.confluence import ConfluenceConfig, ConfluenceStrategy
@@ -107,6 +107,7 @@ def run_backtest(
     balance: float = 10000.0,
     leverage_proxy: float = 8.0,
     risk: Optional[RiskManager] = None,
+    entry_filter: Optional[Callable] = None,
 ) -> BacktestResult:
     strategy = strategy or ConfluenceStrategy(ConfluenceConfig())
     broker = PaperBroker(starting_balance=balance, leverage_proxy=leverage_proxy, underlying="BT")
@@ -156,7 +157,7 @@ def run_backtest(
                     pos_accum = 0.0
         else:
             direction = strategy.entry_signal(window)
-            if direction and risk.can_enter():
+            if direction and risk.can_enter() and (entry_filter is None or entry_filter(direction, window)):
                 contract = broker.pick_contract("BT", direction)
                 quote = broker.get_option_premium(contract)
                 qty = risk.position_size(quote.premium)

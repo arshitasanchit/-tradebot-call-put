@@ -7,7 +7,7 @@ import tempfile
 import time
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Optional
+from typing import Callable, Optional
 
 from tradebot.broker.base import Broker
 from tradebot.risk import RiskManager, RiskState
@@ -27,6 +27,7 @@ class Runner:
         poll_seconds: int = 20,
         state_path: Optional[str] = None,
         breadth_symbols: tuple = (),
+        entry_filter: Optional[Callable] = None,
     ):
         self.broker = broker
         self.strategy = strategy
@@ -37,6 +38,7 @@ class Runner:
         self.poll_seconds = poll_seconds
         self.state_path = Path(state_path) if state_path else None
         self.breadth_symbols = tuple(breadth_symbols)
+        self.entry_filter = entry_filter
         self.bars = []
         self.stopped = False
         self._position = None
@@ -229,6 +231,9 @@ class Runner:
             return None
         if not self.risk.can_enter():
             log.info("SKIPPED entry halted=%s", self.risk.state.halted_reason)
+            return None
+        if self.entry_filter is not None and not self.entry_filter(direction, self.bars):
+            log.info("SKIPPED entry microstructure_filter")
             return None
 
         contract = self._pick_contract(direction)

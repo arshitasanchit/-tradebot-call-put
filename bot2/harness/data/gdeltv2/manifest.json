@@ -1,0 +1,19 @@
+{
+  "dataset": "GDELT 2.0 Event Database",
+  "file": "20261223191500.export.CSV.zip",
+  "source_url": "https://data.gdeltproject.org/gdeltv2/20261223191500.export.CSV.zip",
+  "source_index": "https://data.gdeltproject.org/gdeltv2/lastupdate.txt",
+  "source_timestamp": "20261223191500",
+  "format": "ZIP containing one headerless tab-delimited event CSV with 61 fields",
+  "rows": 1136,
+  "md5": "90c7937c5ce8321f1fb0006ea16992d0",
+  "sha256": "7682fc8d319f5da0f41de132fe15654015baa35f98dc1064efb8f90163117efa",
+  "key_fields": {
+    "avg_tone": {"position": 35, "scale": "-100 to +100"},
+    "dateadded": {"position": 60, "format": "YYYYMMDDHHMMSS", "timezone": "UTC"},
+    "sourceurl": {"position": 61}
+  },
+  "coverage_note": "One global 15-minute GDELT 2.0 update for adapter/format verification only; not a NIFTY-specific or complete historical backtest dataset.",
+  "citation": "GDELT Project, https://www.gdeltproject.org/",
+  "access_note": "GDELT states that its raw datasets are free and open; retain source citation and verify coverage before using any derived backtest."
+}

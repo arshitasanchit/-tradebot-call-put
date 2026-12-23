@@ -1,0 +1,40 @@
+{
+  "dataset": "NSE F&O market-lot CSV files",
+  "raw_files_committed": false,
+  "sources": {
+    "latest": {
+      "url": "https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv",
+      "size_bytes": 48816,
+      "sha256": "8dd55767192f814b4710c9fa240235651a096570e7f9c6958b057b3840ebeed9"
+    },
+    "31102023": {
+      "url": "https://nsearchives.nseindia.com/content/fo/fo_mktlots_31102023.csv",
+      "size_bytes": 41040,
+      "sha256": "5526afbfe20c7229090e7fcdcdd86a7f86f51356c452cbaab4d2354d71d361d8"
+    },
+    "28092023": {
+      "url": "https://nsearchives.nseindia.com/content/fo/fo_mktlots_28092023.csv",
+      "size_bytes": 43320,
+      "sha256": "68384ea340e8c4f58745ba53e5a81363943c7ec7dbe7feea6852fbb881001472"
+    },
+    "2019_inline": {
+      "url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/fo_mktlots%20(2)_3.csv",
+      "size_bytes": 43416,
+      "sha256": "5d6a3b519bbee768e68b1ae32752b942373b27774dcd2bef71a3930484b86f68"
+    }
+  },
+  "market_activity_reports": {
+    "url_pattern": "https://nsearchives.nseindia.com/archives/fo/mkt/foDDMMYYYY.zip",
+    "contract_file": "opDDMMYYYY.csv",
+    "derivation": "lot_size = TRD_QTY / NO_OF_CONT; exact integer only",
+    "verified_example": {
+      "report_date": "2015-04-01",
+      "size_bytes": 98186,
+      "sha256": "a2bd96d1164f8298de8b751d419bb7fd13bc4beb1dc1048bea2ffde96a3b4882"
+    },
+    "usage": "Use tradebot.nse_market_activity.build_contract_lot_size_master with a verified SHA-256. Rows are valid only for the report date; raw ZIP files are not committed."
+  },
+  "usage": "Download with tradebot.nse_lot_size.download_nse_fo_mktlots, then use NseFoMktLotsMaster.from_csv with an explicitly verified effective_from date and source URL.",
+  "coverage_note": "Only the listed files were verified. A filename date is not automatically an effective date. Zero and blank lot values are unavailable, not zero-lot contracts. The latest file must not be applied to past backtests without a verified effective-date history.",
+  "distribution_note": "Raw NSE CSV files are intentionally not committed; use the official source and its terms."
+}
