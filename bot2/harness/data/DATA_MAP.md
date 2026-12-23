@@ -60,3 +60,10 @@
 
 | 17 | STOCKS OPTIONS 1-MIN (HF trademarkk) | `bot2/harness/data/hf_stocks_1min/` (11 stocks, 321 parquet) | File names 2021→2026 monthly expiries, full 1-min chains OHLC+OI; partial by symbol/month | 403M | **COMMITTED (exp469)** | HF `thetrademarkk/india-index-options-1m` → `stocks_options/{STOCK}/{expiry}.parquet` (resume fetcher exp469_fetch.py; TATAMOTORS folder absent). Wahan aur bhi: options/{NIFTY,BANKNIFTY,SENSEX} full chains + mcx futures (3 sym). Currency 1-min NAHI hai. |
 | 18 | SPY/QQQ/IWM OPTIONS EOD | `harness/data/spy_eod_chains/` (54 parquet + provenance) | 2008→2025 end-of-day chains | ~1.68G | **PACKAGED** | MIT source `anahatsingh-ui/options-dataset-hist` commit `37f6c456`; verify/restore: `harness/fetch_us_eod.py` + `harness/restore_spy_eod_chains.py` |
+
+## MICROSTRUCTURE VERIFICATION SOURCES (2026-12-23)
+| # | Dataset | Location | Coverage | Size | Git | Source + re-download |
+|---|---|---|---|---|---|---|
+| 19 | GDELT 2.0 Event sample | `bot2/harness/data/gdeltv2/` | One global 15-minute update (`20261223191500`), 1,136 rows, 61 fields | 72,553-byte ZIP | **COMMITTED** | `https://data.gdeltproject.org/gdeltv2/20261223191500.export.CSV.zip`; MD5 `90c7937c5ce8321f1fb0006ea16992d0`; manifest in same folder. Format verification only, not a complete NIFTY backtest archive. |
+
+NSE L2/order-flow historical data abhi is map mein committed nahi hai: official NSE order/trade files subscription/SFTP/cloud access ke peeche hain. `arnav127/nsetick` (MIT) parser/replay reference hai, data include nahi.

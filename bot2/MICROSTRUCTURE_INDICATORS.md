@@ -2,14 +2,16 @@
 
 ## Status
 
-Optional, default-off module. Is PR mein genuine historical backtest result claim nahi kiya gaya hai kyunki repo/current datasets mein ready-made L2 order-book snapshots, market-wide buyer/seller-initiated tick order-flow aur timestamped news sentiment values nahi hain.
+Optional, default-off module. Genuine historical L2/order-flow backtest result abhi claim nahi kiya gaya hai: ready-made NSE L2 snapshots aur market-wide aggressor-side data abhi data-gated hain.
 
-Is update mein missing canonical columns ke liye source adapters, schema documentation aur fail-closed tests add kiye hain. Kisi bhi parquet/CSV mein dummy ya invented historical values nahi bhare gaye hain.
+Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decoders, GDELT 2.0 ka verified raw sample, schema documentation aur fail-closed tests add kiye hain. GDELT sample ek 15-minute global update hai, complete backtest archive nahi. Kisi bhi dataset mein dummy ya invented historical values nahi bhare gaye hain.
 
 ## Modules
 
 - `bot2/tradebot/microstructure.py` — canonical input functions, optional entry filter, aur clearly labelled proxies.
-- `bot2/tradebot/microstructure_adapters.py` — Upstox, NSE FAO tabular rows aur GDELT ke official field mappings.
+- `bot2/tradebot/microstructure_adapters.py` — Upstox, NSE FAO tabular rows aur GDELT DOC field mappings.
+- `bot2/tradebot/gdelt_v2.py` — GDELT 2.0 61-column schema, raw ZIP/CSV loader, MD5 check aur AvgTone mapping.
+- `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit quantity units.
 - `bot2/tradebot/backtest.py` — optional `entry_filter` callback; `None` par existing baseline unchanged.
 - `bot2/tradebot/runner.py` — optional paper/live `entry_filter` callback; `None` par existing behavior unchanged.
 
@@ -74,9 +76,20 @@ Official layout: [NSE Historical Data Order and Trade Specification v1.15](https
 Do important limitations:
 
 1. NSE trade record mein buy aur sell dono order numbers hote hain. Isse aggressor side infer nahi ki jati; explicit genuine initiation data ke bina order-flow filter block rahega.
-2. Order events ready-made `bids`/`asks` snapshot nahi hain. L2 reconstruct karne ke liye orders + trades ka replay, fills/cancels/mods aur quantity units handle karne honge. Raw fixed-width DAT decoder aur complete replay is update mein implement nahi kiye gaye hain.
+2. Order events ready-made `bids`/`asks` snapshot nahi hain. `nse_decoder.py` full FAO 111/112-byte orders, 123/124-byte trades aur trim 91/103-byte records decode karta hai; quantities ko `shares`/`lots` ke saath label karta hai. Complete L2 replay abhi alag validated matching-engine ka kaam hai: fills/cancels/mods, market/IOC/stop orders, iceberg aur auction rules handle karne honge. [nsetick](https://github.com/arnav127/nsetick) (MIT) ek open-source parser/replay reference hai, lekin usme NSE data included nahi hai.
 
 `epoch_timezone` bhi mandatory hai: cited layout epoch define karta hai, lekin timezone ko silently assume karna lookahead risk ban sakta hai. Source-verified timezone pass karein.
+
+Raw fixed-width file se:
+
+```python
+from tradebot.nse_decoder import decode_nse_fao_file
+
+orders = decode_nse_fao_file("FAO_Orders_DDMMYYYY_01.DAT.gz", "orders", epoch_timezone)
+trades = decode_nse_fao_file("FAO_Trades_DDMMYYYY_01.DAT.gz", "trades", epoch_timezone)
+```
+
+Decoder canonical order/trade records deta hai, ready-made order-book snapshots nahi. Trim records ke liye `quantity_unit="lots"` hota hai; full FAO records ke liye `shares`.
 
 ### GDELT DOC 2.0
 
@@ -90,6 +103,32 @@ Official background: [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc
 - Already normalized `sentiment` in `[-1,1]` bhi accepted hai; raw tone ko silently `[-1,1]` nahi माना jata.
 
 GDELT art-list output full article text nahi deta. Lexicon proxy sirf `allow_lexicon_news_proxy=True` par use hoga. API ki rolling coverage window aur desired historical range verify karna zaroori hai; adapter se 2017–2026 archive guarantee nahi milta.
+
+### GDELT 2.0 Event files (verified raw source)
+
+GDELT ke [raw data page](https://gdeltproject.org/data.html) ke according event/graph datasets free/open hain. Actual GDELT 2.0 `/gdeltv2/` file verify kiya gaya: headerless tab-delimited **61 fields**, `AvgTone` field 35, `DATEADDED` field 60 (`YYYYMMDDHHMMSS`, UTC), `SOURCEURL` field 61. `/events/` wala 58-field daily file GDELT 2.0 ke is schema se different hai; use is loader se parse na karein.
+
+```python
+from tradebot.gdelt_v2 import iter_gdelt_v2_events
+
+items = iter_gdelt_v2_events(
+    "bot2/harness/data/gdeltv2/20261223191500.export.CSV.zip",
+    expected_md5="90c7937c5ce8321f1fb0006ea16992d0",
+)
+for item in items:
+    ...
+```
+
+`AvgTone / 100` ko `sentiment` banata hai aur `sentiment_source="gdelt_v2_avg_tone_scaled"` retain karta hai. Ye event-level source tone hai, full article-level ML sentiment nahi. Event file mein article title/full text nahi hota; empty text par lexicon proxy neutral score nahi banata. Repo mein added sample sirf **1,136 rows / ek 15-minute global update** hai; NIFTY-specific ya complete historical backtest ke liye poore date-range files download aur coverage verify karne honge. Source manifest: `bot2/harness/data/gdeltv2/manifest.json`; citation: GDELT Project.
+
+## Deep-search source verdict
+
+| Source | Verdict |
+|---|---|
+| NSE Historical Order & Trade Data | Official order-book events/trades available, lekin subscription/SFTP/cloud access required; free ready-made L2 archive nahi mila. |
+| `arnav127/nsetick` | MIT-licensed parser/replay reference aur layout specs verify hue; NSE dataset khud include nahi. |
+| Quantsapp Order Flow | Second-by-second buyer/seller-initiated flow ka claim hai (28 Feb 2024+), lekin login/OTP aur provenance/license verify nahi hue; isliye is PR mein use nahi kiya. |
+| GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample add kiya. |
 
 ## Canonical input examples
 
@@ -176,12 +215,12 @@ runner = Runner(..., entry_filter=entry_filter)
 ## Verification
 
 ```bash
-python3 -m unittest tests.test_bot2_microstructure -v
-python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 23 passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue.
+Focused tests: 32 passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue.
 
 ## Data limitation / next input needed
 
-Genuine historical columns populate karne ke liye approved NSE/broker L2 snapshot ya order+trade dataset, explicit market initiation data, aur timestamped news sentiment dataset chahiye. Is change ka purpose optional infrastructure, schema mapping aur verification hai; ye profit/win-rate guarantee ya genuine historical backtest result nahi deta.
+Genuine historical L2/order-flow columns populate karne ke liye approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. GDELT 2.0 raw files available hain, lekin added sample sirf ek 15-minute global update hai; complete timestamped news history aur NIFTY relevance verify karni hogi. Is change ka purpose optional infrastructure, verified source mapping, raw decoding aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.

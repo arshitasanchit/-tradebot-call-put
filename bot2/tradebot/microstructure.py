@@ -188,6 +188,9 @@ def news_features(
             sources.add(str(item.get("sentiment_source") or "provided"))
         elif allow_lexicon_proxy:
             text = " ".join(str(item.get(key, "")) for key in ("title", "text", "description"))
+            if not text.strip():
+                missing_sentiment += 1
+                continue
             score = lexicon_sentiment(text)
             sources.add("lexicon_proxy")
         else:
