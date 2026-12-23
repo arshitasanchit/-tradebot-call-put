@@ -26,21 +26,39 @@ Ye list un data sources ki hai jo **verify hue hain** ya **official/licensed sou
 - **Coverage:** **2001 → present**, every futures/options contract
 - **Granularity:** **EOD only** — 1-min entry/exit rules ke liye sufficient nahi
 - **Status:** free, official exchange data
+- **Download:** https://www.nseindia.com/reports-and-data
 
 ## 3. Free 1-minute spot/futures data (options nahi)
 
 ### `aeron7/nifty-banknifty-intraday-data` — GitHub
 - **Coverage:** NIFTY/BANKNIFTY **1-minute spot + futures**, **2012+**
-- **License:** MIT (README ke mutabik)
-- **Note:** options data nahi hai; sirf spot/futures backtest ke liye.
+- **License:** MIT
 - **Link:** https://github.com/aeron7/nifty-banknifty-intraday-data
+
+### `ShabbirHasan1/NSE-Data` — GitHub
+- **Coverage:** Nifty 50 stocks, Next 100 Mid-cap stocks, **9 Nifty indices** — **1-minute data 2017–2020**
+- **Also:** Live tick data for Nifty 50 stocks + 12 indices
+- **Source:** Collected via **Alice Blue API** (real broker data)
+- **License:** GPL-3.0
+- **Link:** https://github.com/ShabbirHasan1/NSE-Data
+- **Note:** Sirf spot/index data, options nahi
 
 ## 4. Broker API — account required (keys/tokens yahan share mat karna)
 
+Detailed comparison: https://indfolio.com/blog/nse-historical-data-free
+
+| Broker | Cost | 1-min history | Expired F&O |
+|--------|------|---------------|-------------|
+| **Angel One SmartAPI** | Free | 2016→ | ❌ no endpoint |
+| **Upstox API** | Free | Jan 2022→ | Sirf Plus (6 months) |
+| **Fyers Standard** | Free | 1 year | Daily 2 years |
+| **Fyers Prime** | ₹499/mo | 5+ years | Daily 7+ years |
+| **Dhan Data APIs** | ₹499/mo | 5 years | ✅ ATM±10, 5 years, minute level |
+| **Zerodha Kite** | ₹500/mo | Several years | Futures daily only |
+
 ### Angel One SmartAPI
-- **Status:** free historical data with active Angel One account/API keys
-- **Limitation:** **expired F&O contracts ka historical data available nahi** hai; current/live contracts ke liye hi use ho sakta hai.
 - **Docs:** https://smartapi.angelone.in/docs/MarketData
+- **Limit:** 30 days per request, 80 requests/minute
 
 ## 5. Not verified / strict proof ke liye avoid
 
@@ -55,11 +73,17 @@ Ye list un data sources ki hai jo **verify hue hain** ya **official/licensed sou
 ## 6. Paid/institutional sources (budget allowed ho to)
 
 - **NSE Data & Analytics** — official 1-minute snapshot/historical data, paid/licensed.
+- **Dhan Data APIs** — ₹499/month, 5 years minute data, expired options ATM±10 with OI+IV.
+- **Fyers Prime** — ₹499/month, 5+ years intraday, 7+ years expired F&O daily.
+- **Zerodha Kite** — ₹500/month, several years history.
+- **indianbroker.shop** — NIFTY options 1-min from 2020, Parquet/CSV, paid via UPI. Free sample (3 days) available.
 - `djjain21` dataset — claims authorized-market-data-vendor source, **2015–2026**, full access paid.
 - `optionsdata.shop` / `expirydata.shop` — 1-minute options from **2020**, paid packs.
 
 ## Nishkarash
 
 - **Free verify hue 1-min options data:** `artist-23/nifty-options-data` (NIFTY 2020–2025, NSE cross-checked) + `rissin` (2024→2026, Upstox source).
-- **Free official long history:** NSE **EOD bhavcopy** (EOD only).
-- **10–20 years 1-min options data:** free public source nahi mila; **paid NSE/authorized vendor** zaroori.
+- **Free official long history:** NSE **EOD bhavcopy** (EOD only, 2001→).
+- **Free 1-min spot/index:** `ShabbirHasan1/NSE-Data` (2017–2020, Alice Blue API, GPL-3.0) + `aeron7` (2012+, MIT).
+- **Free broker API (1-min):** Angel One (2016→), Upstox (2022→) — account chahiye, expired options nahi.
+- **10–20 years 1-min options data:** free public source nahi mila; **paid Dhan/Fyers/NSE vendor** zaroori.
