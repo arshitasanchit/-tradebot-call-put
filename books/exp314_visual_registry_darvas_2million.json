@@ -1,6 +1,0 @@
-{
- "book": "darvas_2million",
- "method": "full-page scan -> fulltext OCR already done in exp313; no separate figure images to extract (1 image = 1 page)",
- "note": "106p full-page scan; fulltext via OCR (251.5k chars) ALREADY contains chart labels/titles; no separate embedded figures exist (1 image/page)",
- "verdict": "COMPLETE (text+labels)"
-}

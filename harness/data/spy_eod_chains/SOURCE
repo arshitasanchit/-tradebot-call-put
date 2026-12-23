@@ -1,9 +1,0 @@
-# US EOD options chains source
-
-- Repository: https://github.com/anahatsingh-ui/options-dataset-hist
-- Commit: 37f6c456fe1a4775c875673fb8ef907d5cd2fd66
-- License: MIT, Copyright (c) 2025 Philipp D. Dubach
-- Contents: SPY/QQQ/IWM end-of-day options chains, 2008-2025 preservation mirror.
-- Downloaded files: 59; 54 Parquet data files plus license/readme/decompression notes and dataset description PDF.
-- Verification: every downloaded file matches the source Git tree size and Git blob SHA.
-- `.gitignore` and `dataset_description.tex` from the source tree are intentionally excluded.

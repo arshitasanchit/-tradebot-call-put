@@ -1,7 +1,0 @@
-{"file": "Nifty Options Data.zip", "status": "error", "attempt": 1, "expected_bytes": 311874449, "error": "HTTPError: HTTP Error 403: Forbidden"}
-{"file": "Nifty Options Data.zip", "status": "error", "attempt": 2, "expected_bytes": 311874449, "error": "HTTPError: HTTP Error 403: Forbidden"}
-{"file": "Nifty Options Data.zip", "status": "ok", "attempt": 3, "bytes": 311874449, "md5": "717d15361af52d1d654b4909d998967e", "url": "https://zenodo.org/records/10899828/files/Nifty%20Options%20Data.zip?download=1"}
-{"file": "Nifty Options Data/NiftyOptions 2017.zip", "status": "ok", "bytes": 27582179, "sha256": "3ff9fdc029049be3c9885f01bfa510e1a0f9cd7ddda5a9b961b8d61177c48036", "crc32": "278b8831", "source": "Nifty Options Data.zip"}
-{"file": "Nifty Options Data/NiftyOptions 2018.zip", "status": "ok", "bytes": 58184487, "sha256": "d4b376779c2219f04f07ab822c240eaf5ee06c1920e8f842b5358c616a8dbcf8", "crc32": "90e62713", "source": "Nifty Options Data.zip"}
-{"file": "Nifty Options Data/NiftyOptions 2019.zip", "status": "ok", "bytes": 80089516, "sha256": "4b699125d189872cbc1e49dfcfca6c093552a8c3a4ba3eeab1aa18403870ff30", "crc32": "738d5a91", "source": "Nifty Options Data.zip"}
-{"file": "Nifty Options Data/NiftyOptions 2020.zip", "status": "ok", "bytes": 146017621, "sha256": "865ed0a3d7fb0358c4d460161618fcb6ecede9d3bd9c5123cdcfa8b1dc1b60c3", "crc32": "aee785f0", "source": "Nifty Options Data.zip"}
