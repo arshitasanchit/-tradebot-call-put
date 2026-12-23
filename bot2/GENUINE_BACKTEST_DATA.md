@@ -161,10 +161,14 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 | Broker | Cost | 1-min history | Expired F&O |
 |--------|------|---------------|-------------|
 | Angel One | Free | 2016→ | ❌ |
-| Upstox | Free | Jan 2022→ | Plus (6 months) |
+| **Upstox** | Free | Jan 2022→ | ✅ **Official API: expired contracts + 1-min candles** |
 | Fyers Standard | Free | 1 year | Daily 2 years |
 | Dhan | ₹499/mo | 5 years | ✅ ATM±10 |
 | Zerodha | ₹500/mo | Several years | Futures daily |
+
+**Upstox Expired Instruments API:** https://upstox.com/developer/api-documentation/expired-instruments/
+- Get expired option contracts
+- Get expired historical candle data (1-min, 30-min, daily)
 
 ### Paid Sources
 - **Dhan Data APIs** — ₹499/month
