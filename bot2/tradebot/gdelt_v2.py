@@ -4,7 +4,11 @@ import csv
 import hashlib
 import io
 import re
+import shutil
+import tempfile
+import urllib.request
 import zipfile
+from datetime import datetime
 from pathlib import Path
 from typing import Iterator, Mapping, Sequence
 
@@ -234,6 +238,46 @@ def _verify_md5(path: Path, expected: str | None) -> None:
             digest.update(chunk)
     if digest.hexdigest().lower() != expected.lower():
         raise ValueError("GDELT file MD5 mismatch")
+
+
+def download_gdelt_v2_event_file(
+    timestamp: str,
+    destination: str | Path,
+    *,
+    expected_md5: str,
+) -> Path:
+    if not re.fullmatch(r"\d{14}", str(timestamp)):
+        raise ValueError("GDELT timestamp must be YYYYMMDDHHMMSS")
+    try:
+        datetime.strptime(str(timestamp), "%Y%m%d%H%M%S")
+    except ValueError as exc:
+        raise ValueError("invalid GDELT timestamp") from exc
+    if not re.fullmatch(r"[0-9a-fA-F]{32}", expected_md5 or ""):
+        raise ValueError("a valid expected MD5 is required for GDELT download")
+    target = Path(destination)
+    if target.exists():
+        _verify_md5(target, expected_md5)
+        return target
+    target.parent.mkdir(parents=True, exist_ok=True)
+    temporary = tempfile.NamedTemporaryFile(
+        dir=target.parent,
+        prefix=f".{target.name}.",
+        suffix=".tmp",
+        delete=False,
+    )
+    temporary_path = Path(temporary.name)
+    try:
+        url = f"https://data.gdeltproject.org/gdeltv2/{timestamp}.export.CSV.zip"
+        request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with temporary as handle:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                shutil.copyfileobj(response, handle)
+        _verify_md5(temporary_path, expected_md5)
+        temporary_path.replace(target)
+    finally:
+        if temporary_path.exists():
+            temporary_path.unlink()
+    return target
 
 
 def _rows(handle) -> Iterator[list]:

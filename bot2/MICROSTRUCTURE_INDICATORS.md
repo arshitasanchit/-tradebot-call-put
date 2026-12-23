@@ -14,6 +14,7 @@ Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decod
 - `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit specification version and quantity units.
 - `bot2/tradebot/nse_sample.py` — pinned official NSE sample ZIP SHA-256/size/member verification, local download, aur ZIP stream decoder; raw sample commit nahi hota.
 - `bot2/tradebot/contract_master.py` — dated contract-identity/lot-size master; explicit exchange trade date ke saath NSE lots ko shares mein convert karta hai, default lot size nahi.
+- `bot2/tradebot/nse_lot_size.py` — official NSE `fo_mktlots` CSV parser, expiry-month master, pinned historical downloader; raw CSV commit nahi hota.
 - `bot2/tradebot/backtest.py` — optional `entry_filter` callback; `None` par existing baseline unchanged.
 - `bot2/tradebot/runner.py` — optional paper/live `entry_filter` callback; `None` par existing behavior unchanged.
 
@@ -133,6 +134,23 @@ Har master row mein canonical `symbol`, `instrument`, `expiry`, rupees `strike`,
 
 `order_flow_features` ab `quantity_unit="lots"` wale trade ko explicit valid `lot_size` ke bina reject karta hai; unconverted lots ko shares ke saath aggregate nahi kiya ja sakta.
 
+### Official NSE market-lot files (verified acquisition)
+
+NSE ke official `fo_mktlots` CSV files se index/stock sections, expiry-month columns aur positive lot sizes parse kiye ja sakte hain. Verified sources: [latest](https://nsearchives.nseindia.com/content/fo/fo_mktlots.csv), [31-10-2023](https://nsearchives.nseindia.com/content/fo/fo_mktlots_31102023.csv), [28-09-2023](https://nsearchives.nseindia.com/content/fo/fo_mktlots_28092023.csv), aur [2019 inline file](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/fo_mktlots%20(2)_3.csv). Pinned hashes: `bot2/harness/data/nse_fao/lot_size_sources.json`.
+
+```python
+from tradebot.nse_lot_size import NseFoMktLotsMaster, download_nse_fo_mktlots
+
+path = download_nse_fo_mktlots("31102023", "/tmp/fo_mktlots_31102023.csv")
+master = NseFoMktLotsMaster.from_csv(
+    path.read_bytes(),
+    effective_from=verified_effective_date,
+    source="https://nsearchives.nseindia.com/content/fo/fo_mktlots_31102023.csv",
+)
+```
+
+Filename/download date ko effective date na banaye: circular/file ke verified effective date ko explicit `effective_from` dena zaroori hai. Zero/blank values unavailable hain; unhe positive lot size nahi banaya jata. Raw CSV files repo mein commit nahi kiye gaye; official terms aur source retain karein. Ye verified files complete 2017–2026 effective-date history nahi hain.
+
 ### GDELT DOC 2.0
 
 Official background: [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/).
@@ -161,6 +179,20 @@ for item in items:
     ...
 ```
 
+Historical file ke liye verified timestamp aur per-file MD5 dena zaroori hai:
+
+```python
+from tradebot.gdelt_v2 import download_gdelt_v2_event_file
+
+path = download_gdelt_v2_event_file(
+    "20261223191500",
+    "/tmp/20261223191500.export.CSV.zip",
+    expected_md5="90c7937c5ce8321f1fb0006ea16992d0",
+)
+```
+
+Downloader SHA/MD5 mismatch par file retain nahi karta. Ye sirf verified file acquisition hai; poora date-range archive ya NIFTY-specific coverage automatically nahi banta.
+
 `AvgTone / 100` ko `sentiment` banata hai aur `sentiment_source="gdelt_v2_avg_tone_scaled"` retain karta hai. Ye event-level source tone hai, full article-level ML sentiment nahi. Event file mein article title/full text nahi hota; empty text par lexicon proxy neutral score nahi banata. Repo mein added sample sirf **1,136 rows / ek 15-minute global update** hai; NIFTY-specific ya complete historical backtest ke liye poore date-range files download aur coverage verify karne honge. Source manifest: `bot2/harness/data/gdeltv2/manifest.json`; citation: GDELT Project.
 
 ## Deep-search source verdict
@@ -170,7 +202,11 @@ for item in items:
 | NSE Historical Order & Trade Data | Official full order/trade product subscription/SFTP/cloud ke peeche hai. Official public F&O sample ZIP verify hua aur local decoder support add hua; raw sample commit nahi kiya. Ye ready-made L2/aggressor archive nahi hai. |
 | `arnav127/nsetick` | MIT-licensed parser/replay reference aur layout specs verify hue; NSE dataset khud include nahi. |
 | Quantsapp Order Flow | Second-by-second buyer/seller-initiated flow ka claim hai (28 Feb 2024+), lekin login/OTP aur provenance/license verify nahi hue; isliye is PR mein use nahi kiya. |
-| GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample add kiya. |
+| GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample + mandatory-MD5 historical downloader add kiya. |
+| NSE `fo_mktlots` CSV | Official latest/2019/2023 files verify hue; parser, expiry-month master aur pinned downloader add kiye. Effective-date history abhi complete nahi. |
+| `ShabbirHasan1/NSE-Data` tick CSV | Actual files ka schema `timestamp,ltp,volume` hai; L2 bid/ask ya aggressor side nahi, isliye missing inputs ke liye use nahi kiya. |
+| NSE order-number aggressor research | arXiv method useful lead hai, lekin official FAO buy/sell field semantics passive/aggressive order ko uniquely define nahi karte; inferred side ko genuine aggressor data nahi mana. |
+| `djjain21` market-depth repo | Tick-depth ka claim hai, lekin full data paid/no clear license aur vendor provenance unverified; use nahi kiya. |
 
 ## Canonical input examples
 
@@ -258,12 +294,12 @@ runner = Runner(..., entry_filter=entry_filter)
 ## Verification
 
 ```bash
-python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master -v
-python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 42 passed. Full suite: 172 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; ye sample-derived backtest result nahi hai.
+Focused tests: 47 passed. Full suite: 177 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV aur GDELT ZIP bhi pinned-hash smoke tests mein verify hue; ye sample-derived backtest result nahi hai.
 
 ## Data limitation / next input needed
 
-Genuine historical L2/order-flow columns populate karne ke liye approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin usko redistribute karna/ready-made L2 ya aggressor data kehna galat hoga. GDELT 2.0 raw files available hain, lekin added sample sirf ek 15-minute global update hai; complete timestamped news history aur NIFTY relevance verify karni hogi. Is change ka purpose optional infrastructure, verified source mapping, raw decoding aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.
+Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain, complete effective-date history nahi. GDELT downloader har file ka verified MD5 mangta hai; added sample sirf ek 15-minute global update hai, complete timestamped NIFTY news history nahi. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.

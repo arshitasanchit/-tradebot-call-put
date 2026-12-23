@@ -1,9 +1,16 @@
+import csv
+import hashlib
+import io
+import tempfile
 import unittest
+import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
+from unittest.mock import patch
 
 from bot2.tradebot.gdelt_v2 import (
     GDELT_V2_EVENT_FIELDS,
+    download_gdelt_v2_event_file,
     gdelt_v2_event_from_row,
     load_gdelt_v2_events,
 )
@@ -49,6 +56,40 @@ class GdeltV2Tests(unittest.TestCase):
         features = news_features([event], AS_OF, allow_lexicon_proxy=True)
         self.assertIsNone(features["average_sentiment"])
         self.assertEqual(features["missing_sentiment_count"], 1)
+
+    def test_verified_download_and_timestamp_validation(self):
+        text = io.StringIO()
+        writer = csv.writer(
+            text, delimiter="\t", quoting=csv.QUOTE_NONE, lineterminator="\n"
+        )
+        writer.writerow(make_row())
+        payload_buffer = io.BytesIO()
+        with zipfile.ZipFile(payload_buffer, "w") as archive:
+            archive.writestr("event.csv", text.getvalue())
+        payload = payload_buffer.getvalue()
+        digest = hashlib.md5(payload).hexdigest()
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory) / "event.zip"
+            with patch(
+                "bot2.tradebot.gdelt_v2.urllib.request.urlopen",
+                return_value=io.BytesIO(payload),
+            ) as urlopen:
+                result = download_gdelt_v2_event_file(
+                    "20261223191500", target, expected_md5=digest
+                )
+            self.assertEqual(result, target)
+            request = urlopen.call_args.args[0]
+            self.assertEqual(request.get_header("User-agent"), "Mozilla/5.0")
+            self.assertIn("20261223191500.export.CSV.zip", request.full_url)
+            self.assertEqual(len(load_gdelt_v2_events(target, digest)), 1)
+            with self.assertRaises(ValueError):
+                download_gdelt_v2_event_file(
+                    "bad", target, expected_md5=digest
+                )
+            with self.assertRaises(ValueError):
+                download_gdelt_v2_event_file(
+                    "20261223191500", target, expected_md5="0" * 32
+                )
 
     def test_real_gdelt_v2_sample_and_md5(self):
         events = load_gdelt_v2_events(SAMPLE, expected_md5=SAMPLE_MD5)
