@@ -12,6 +12,7 @@ Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decod
 - `bot2/tradebot/microstructure_adapters.py` — Upstox, NSE FAO tabular rows aur GDELT DOC field mappings.
 - `bot2/tradebot/gdelt_v2.py` — GDELT 2.0 61-column schema, raw ZIP/CSV loader, MD5 check aur AvgTone mapping.
 - `bot2/tradebot/gdelt_geg.py` — GDELT GEG GCNLAPI JSONL/gzip article loader, per-file MD5 downloader, article-level score mapping aur entity validation.
+- `bot2/tradebot/gdelt_gkg.py` — official GDELT GKG 1.0 daily ZIP/nameset parser with pinned SHA-256 downloads, six-value tone validation aur day-only metadata; exact timestamps/article text nahi banata.
 - `bot2/tradebot/times_of_india_headlines.py` — CC0 Times of India headline CSV iterator with optional SHA-256/date/keyword filters; day-only timestamps aur missing sentiment ko invent nahi karta.
 - `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit specification version and quantity units.
 - `bot2/tradebot/nse_sample.py` — pinned official NSE sample ZIP SHA-256/size/member verification, local download, aur ZIP stream decoder; raw sample commit nahi hota.
@@ -284,6 +285,28 @@ for item in iter_gdelt_geg_articles(path, expected_md5="13ca574d766a2dd8b96aada5
 
 `score` ko canonical `sentiment` banata hai aur `sentiment_source="gdelt_geg_gcnlapi_score"` retain karta hai. Earliest records mein score missing ho sakta hai; un records ko neutral/zero sentiment nahi banaya jata, unka `sentiment_source="unavailable"` rehta hai. Entity name, mention count aur salience validate hote hain. Verified local sample: **1,647 rows / 636,167 bytes**, MD5 `13ca574d766a2dd8b96aada5233613d0`; is sample mein NIFTY mention nahi mila. Raw GEG files repo mein commit nahi kiye gaye. Source manifest: `bot2/harness/data/gdelt_geg/manifest.json`.
 
+### GDELT GKG 1.0 daily namesets (verified partial news/tone acquisition)
+
+Official GKG codebook ke according har daily ZIP mein 11 tab-separated fields hote hain: `DATE`, `NUMARTS`, `COUNTS`, `THEMES`, `LOCATIONS`, `PERSONS`, `ORGANIZATIONS`, `TONE`, `CAMEOEVENTIDS`, `SOURCES`, `SOURCEURLS`. `TONE` ke chhe values ka order `tone`, `positive`, `negative`, `polarity`, `activity density`, `self/group density` hai; tone scale **-100…+100** hai. Parser har row ka date, member, row width, positive `NUMARTS`, six numeric tone values aur ranges validate karta hai. Keyword filter optional hai, lekin complete NIFTY coverage guarantee nahi deta.
+
+```python
+from tradebot.gdelt_gkg import download_gdelt_gkg_file, iter_gdelt_gkg_namesets
+
+path = download_gdelt_gkg_file(
+    "2024-01-01",
+    "/tmp/20240101.gkg.csv.zip",
+    expected_sha256="9645ff3b7c2d7817446bb8f696b9fba53d1291a3bb67016ae193fd83992145de",
+)
+rows = iter_gdelt_gkg_namesets(
+    path,
+    "2024-01-01",
+    expected_sha256="9645ff3b7c2d7817446bb8f696b9fba53d1291a3bb67016ae193fd83992145de",
+    keywords=["NIFTY"],
+)
+```
+
+Verified official example: **21,381,087-byte ZIP / 53,795 nameset rows / 57 NIFTY-keyword rows / 6,356 India-related rows / 60,623 source-URL entries**, SHA-256 `9645ff3b7c2d7817446bb8f696b9fba53d1291a3bb67016ae193fd83992145de`; real downloader bhi same hash par pass hua. `DATE` source news media ka publication day hai, exact article timestamp nahi; output mein `timestamp=None` rahta hai. Pehla tone value `/100` karke `sentiment` diya jata hai with `sentiment_source="gdelt_gkg_nameset_tone_scaled"` aur `sentiment_basis="nameset_average_daily_not_article_level"`; headline text ya article-level sentiment invent nahi hota. Raw ZIP commit nahi kiya. Source manifest: `bot2/harness/data/gdelt_gkg/manifest.json`.
+
 ### Times of India CC0 headlines (partial, day-only acquisition)
 
 Hugging Face ka official dataset card/API `community-datasets/times_of_india_news_headlines` ko **CC0-1.0** label karta hai; card ke according **3,297,173 examples / 260,939,306 bytes**, 2001 se mid-2020 tak aur fields `publish_date`, `headline_category`, `headline_text` hain. Raw CSV wahan hosted nahi hai; loader manual Harvard Dataverse download maangta hai aur sandbox mein Dataverse requests HTTP 403 return hue. Isliye raw file fetch/commit nahi ki gayi aur real-file row count/hash claim nahi kiya.
@@ -299,6 +322,7 @@ Hugging Face ka official dataset card/API `community-datasets/times_of_india_new
 | Quantsapp Order Flow | Second-by-second buyer/seller-initiated flow ka claim hai (28 Feb 2024+), lekin login/OTP aur provenance/license verify nahi hue; isliye is PR mein use nahi kiya. |
 | GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample + mandatory-MD5 historical downloader add kiya. |
 | GDELT GEG GCNLAPI | Official article-level neural-sentiment schema aur public v3 file list verify hue; mandatory-MD5 loader/downloader + 1,647-row local sample add kiya. Global/random English coverage hai, complete NIFTY history nahi. |
+| GDELT GKG 1.0 daily namesets | Official daily ZIP/codebook verify hue; pinned-SHA-256 downloader/parser + real 2024-01-01 sample add kiya. Day-only nameset tone/entities/source URLs milte hain; exact article timestamps, headline text, article-level sentiment ya complete NIFTY history nahi. |
 | GDELT DOC 2.0 ArtList | Official documentation ke according default window last 3 months hai aur `seendate` publication time nahi, seen time hai. Live smoke unavailable raha; naya DOC downloader ya complete archive claim nahi kiya. |
 | Times of India News Headlines (CC0) | HF card/API license aur schema verify hue; day-only headlines ka partial parser + metadata add kiya. Raw Dataverse file access-blocked thi, isliye real archive, exact timestamps, sentiment ya complete NIFTY history claim nahi kiya. |
 | NSE `fo_mktlots` CSV | Official latest/2019/2023 files verify hue; parser, expiry-month master aur pinned downloader add kiye. Effective-date history abhi complete nahi. |
@@ -399,12 +423,12 @@ runner = Runner(..., entry_filter=entry_filter)
 ## Verification
 
 ```bash
-python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_gdelt_geg tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size tests.test_bot2_nse_circular_sources tests.test_bot2_nse_udiff_bhavcopy tests.test_bot2_nse_fo_contract tests.test_bot2_times_of_india_headlines -v
-python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/gdelt_geg.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/nse_udiff_bhavcopy.py bot2/tradebot/nse_fo_contract.py bot2/tradebot/times_of_india_headlines.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_gdelt_geg tests.test_bot2_gdelt_gkg tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size tests.test_bot2_nse_circular_sources tests.test_bot2_nse_udiff_bhavcopy tests.test_bot2_nse_fo_contract tests.test_bot2_times_of_india_headlines -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/gdelt_geg.py bot2/tradebot/gdelt_gkg.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/nse_udiff_bhavcopy.py bot2/tradebot/nse_fo_contract.py bot2/tradebot/times_of_india_headlines.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 66 passed. Full suite: 200 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV, GDELT ZIP, GDELT GEG sample (1,647 rows), five NSE circular PDFs, UDiFF bhavcopy ZIP (37,647 rows) aur teen NSE contract-master files (81,400/77,307/78,919 parsed rows; 24,663 UDiFF-overlap contracts mein zero lot mismatch) bhi pinned-hash smoke tests mein verify hue. CC0 TOI parser ke synthetic tests bhi pass hue; raw Dataverse file access-blocked tha, isliye uske liye real archive verification claim nahi hai. Ye sample-derived backtest result nahi hai.
+Focused tests: 70 passed. Full suite: 204 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV, GDELT ZIP, GDELT GEG sample (1,647 rows), GDELT GKG 2024-01-01 sample (53,795 nameset rows; 57 NIFTY-keyword rows; 60,623 source-URL entries), five NSE circular PDFs, UDiFF bhavcopy ZIP (37,647 rows) aur teen NSE contract-master files (81,400/77,307/78,919 parsed rows; 24,663 UDiFF-overlap contracts mein zero lot mismatch) bhi pinned-hash smoke tests mein verify hue. CC0 TOI parser ke synthetic tests bhi pass hue; raw Dataverse file access-blocked tha, isliye uske liye real archive verification claim nahi hai. Ye sample-derived backtest result nahi hai.
 
 ## Data limitation / next input needed
 
-Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain; naya circular catalog five index-derivative revisions verify karta hai. UDiFF parser ne 2024-08-29 ke 37,647 unique contract rows verify kiye; naya contract-master parser ne 2024-04-15, 2024-06-28 aur 2024-08-29 files bhi verify kiye, lekin complete pre-2024-04-15/every-date/contract-day effective-date history abhi missing hai. GDELT v2 downloader har file ka verified MD5 mangta hai; added v2 sample sirf ek 15-minute global update hai. GEG loader article-level score aur entities preserve karta hai, lekin source global/random English coverage hai. CC0 TOI archive day-only/headline-only aur unscored hai; GDELT DOC API ka default window last 3 months hai. Isliye complete timestamped NIFTY news/sentiment history abhi missing hai. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.
+Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain; naya circular catalog five index-derivative revisions verify karta hai. UDiFF parser ne 2024-08-29 ke 37,647 unique contract rows verify kiye; naya contract-master parser ne 2024-04-15, 2024-06-28 aur 2024-08-29 files bhi verify kiye, lekin complete pre-2024-04-15/every-date/contract-day effective-date history abhi missing hai. GDELT v2 downloader har file ka verified MD5 mangta hai; added v2 sample sirf ek 15-minute global update hai. GEG loader article-level score aur entities preserve karta hai, lekin source global/random English coverage hai. GKG loader day-only nameset tone/entities/source URLs deta hai; exact article timestamps, headline text, article-level sentiment ya complete NIFTY history abhi missing hai. CC0 TOI archive day-only/headline-only aur unscored hai; GDELT DOC API ka default window last 3 months hai. Isliye complete timestamped NIFTY news/sentiment history abhi missing hai. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.

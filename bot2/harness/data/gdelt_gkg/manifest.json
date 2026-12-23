@@ -1,0 +1,57 @@
+{
+  "dataset": "GDELT GKG 1.0 daily namesets",
+  "raw_files_committed": false,
+  "source_url_pattern": "https://data.gdeltproject.org/gkg/{YYYYMMDD}.gkg.csv.zip",
+  "codebook": {
+    "url": "https://data.gdeltproject.org/documentation/GDELT-Global_Knowledge_Graph_Codebook.pdf",
+    "size_bytes": 360918,
+    "sha256": "b83083b3a10a1bdaa8dbd0fa443f6b6b42eb7500bbc213174513ae285b171f02"
+  },
+  "verified_example": {
+    "day": "2024-01-01",
+    "url": "https://data.gdeltproject.org/gkg/20240101.gkg.csv.zip",
+    "size_bytes": 21381087,
+    "sha256": "9645ff3b7c2d7817446bb8f696b9fba53d1291a3bb67016ae193fd83992145de",
+    "md5": "3696d13138890d6ca895cc8739a64547",
+    "member": "20240101.gkg.csv",
+    "uncompressed_size_bytes": 70730163,
+    "rows": 53795,
+    "tone_values_per_row": 6,
+    "nifty_keyword_rows": 57,
+    "india_related_rows": 6356,
+    "source_url_entries": 60623
+  },
+  "schema": {
+    "delimiter": "tab",
+    "fields": [
+      "DATE",
+      "NUMARTS",
+      "COUNTS",
+      "THEMES",
+      "LOCATIONS",
+      "PERSONS",
+      "ORGANIZATIONS",
+      "TONE",
+      "CAMEOEVENTIDS",
+      "SOURCES",
+      "SOURCEURLS"
+    ],
+    "tone_order": [
+      "tone",
+      "positive_score",
+      "negative_score",
+      "polarity",
+      "activity_reference_density",
+      "self_group_reference_density"
+    ],
+    "tone_scale": "-100 to +100; common values -10 to +10"
+  },
+  "count_definitions": {
+    "nifty_keyword_rows": "Rows whose raw fields contain case-insensitive NIFTY; this is a keyword count, not a curated NIFTY-only dataset.",
+    "india_related_rows": "Rows containing TAX_ETHNICITY_INDIAN or India#IN in the raw record."
+  },
+  "timestamp_policy": "DATE is the publication day of the source news media, not an exact article/record timestamp. Parser emits publish_date and timestamp=null. Do not use these rows for intraday decisions without a separately validated availability/timestamp model.",
+  "sentiment_policy": "The first TONE value is divided by 100 and labelled gdelt_gkg_nameset_tone_scaled. It is a nameset-average daily transformation, not article-level sentiment and not a complete NIFTY sentiment archive.",
+  "coverage_note": "The 2024-01-01 ZIP was fully downloaded and parsed. HEAD probes for 2019-08-13 and 2023-12-31 returned HTTP 200, but those files were not fully downloaded or coverage-verified. Every date, member, row date and hash must be independently verified; no complete history claim is made.",
+  "usage": "Use tradebot.gdelt_gkg.download_gdelt_gkg_file with an expected SHA-256, then iter_gdelt_gkg_namesets with the matching day. Keyword filters are optional and may miss relevant articles. Raw ZIP files are not committed; follow GDELT Project attribution and terms."
+}
