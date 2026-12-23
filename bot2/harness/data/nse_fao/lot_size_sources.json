@@ -35,6 +35,7 @@
     "usage": "Use tradebot.nse_market_activity.build_contract_lot_size_master with a verified SHA-256. Rows are valid only for the report date; raw ZIP files are not committed."
   },
   "circular_catalog": "lot_size_circular_sources.json",
+  "udiff_bhavcopy_manifest": "udiff_bhavcopy_sources.json",
   "usage": "Download with tradebot.nse_lot_size.download_nse_fo_mktlots, then use NseFoMktLotsMaster.from_csv with an explicitly verified effective_from date and source URL. Circular metadata is in circular_catalog; it is not a complete contract-level history.",
   "coverage_note": "Only the listed files were verified. A filename date is not automatically an effective date. Zero and blank lot values are unavailable, not zero-lot contracts. The latest file must not be applied to past backtests without a verified effective-date history.",
   "distribution_note": "Raw NSE CSV files are intentionally not committed; use the official source and its terms."

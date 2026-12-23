@@ -1,0 +1,30 @@
+{
+  "dataset": "NSE F&O UDiFF bhavcopy contract lot sizes",
+  "raw_files_committed": false,
+  "source_url_pattern": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_{YYYYMMDD}_F_0000.csv.zip",
+  "format": "ZIP containing one 34-column UDiFF CSV with contract identity and NewBrdLotQty",
+  "source_reference": "https://www.nseindia.in/all-reports-derivatives",
+  "schema_reference": "https://nsearchives.nseindia.com/content/new_bhavcopy_format_readme.xlsx",
+  "verified_example": {
+    "trade_date": "2024-08-29",
+    "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20240829_F_0000.csv.zip",
+    "size_bytes": 1310955,
+    "sha256": "0b250acea48d6f0ba7eb802ab3d650dd5015eacee16b184816556a49d6fc5b08",
+    "rows": 37647,
+    "unique_contracts": 37647,
+    "instrument_mapping": {
+      "STO": "OPTSTK",
+      "IDO": "OPTIDX",
+      "STF": "FUTSTK",
+      "IDF": "FUTIDX"
+    },
+    "lot_size_field": "NewBrdLotQty",
+    "date_field": "TradDt",
+    "expiry_field": "XpryDt",
+    "strike_field": "StrkPric",
+    "option_type_field": "OptnTp"
+  },
+  "coverage_note": "NSE's all-reports page states that the old F&O bhavcopy was discontinued w.e.f. 2024-07-08 and directs users to F&O-UDiFF Common Bhavcopy Final. Every downloaded date and file hash must still be verified independently; this does not guarantee complete history before that date or every contract/day.",
+  "usage": "Use tradebot.nse_udiff_bhavcopy.download_nse_udiff_fno with an expected SHA-256, then parse_nse_udiff_fno_contracts or build_contract_lot_size_master. Rows are valid only for their TradDt and are never applied to other dates automatically.",
+  "distribution_note": "Raw NSE ZIP/CSV files are intentionally not committed; use the official source and its terms."
+}
