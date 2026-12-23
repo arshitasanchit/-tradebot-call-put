@@ -23,6 +23,17 @@
       "sha256": "5d6a3b519bbee768e68b1ae32752b942373b27774dcd2bef71a3930484b86f68"
     }
   },
+  "market_activity_reports": {
+    "url_pattern": "https://nsearchives.nseindia.com/archives/fo/mkt/foDDMMYYYY.zip",
+    "contract_file": "opDDMMYYYY.csv",
+    "derivation": "lot_size = TRD_QTY / NO_OF_CONT; exact integer only",
+    "verified_example": {
+      "report_date": "2015-04-01",
+      "size_bytes": 98186,
+      "sha256": "a2bd96d1164f8298de8b751d419bb7fd13bc4beb1dc1048bea2ffde96a3b4882"
+    },
+    "usage": "Use tradebot.nse_market_activity.build_contract_lot_size_master with a verified SHA-256. Rows are valid only for the report date; raw ZIP files are not committed."
+  },
   "usage": "Download with tradebot.nse_lot_size.download_nse_fo_mktlots, then use NseFoMktLotsMaster.from_csv with an explicitly verified effective_from date and source URL.",
   "coverage_note": "Only the listed files were verified. A filename date is not automatically an effective date. Zero and blank lot values are unavailable, not zero-lot contracts. The latest file must not be applied to past backtests without a verified effective-date history.",
   "distribution_note": "Raw NSE CSV files are intentionally not committed; use the official source and its terms."

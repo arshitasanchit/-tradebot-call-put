@@ -15,6 +15,7 @@ Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decod
 - `bot2/tradebot/nse_sample.py` — pinned official NSE sample ZIP SHA-256/size/member verification, local download, aur ZIP stream decoder; raw sample commit nahi hota.
 - `bot2/tradebot/contract_master.py` — dated contract-identity/lot-size master; explicit exchange trade date ke saath NSE lots ko shares mein convert karta hai, default lot size nahi.
 - `bot2/tradebot/nse_lot_size.py` — official NSE `fo_mktlots` CSV parser, expiry-month master, pinned historical downloader; raw CSV commit nahi hota.
+- `bot2/tradebot/nse_market_activity.py` — official NSE F&O market-activity ZIP verifier/parser; `TRD_QTY / NO_OF_CONT` se exact per-contract lot size nikalta hai, raw ZIP commit nahi hota.
 - `bot2/tradebot/backtest.py` — optional `entry_filter` callback; `None` par existing baseline unchanged.
 - `bot2/tradebot/runner.py` — optional paper/live `entry_filter` callback; `None` par existing behavior unchanged.
 
@@ -151,6 +152,23 @@ master = NseFoMktLotsMaster.from_csv(
 
 Filename/download date ko effective date na banaye: circular/file ke verified effective date ko explicit `effective_from` dena zaroori hai. Zero/blank values unavailable hain; unhe positive lot size nahi banaya jata. Raw CSV files repo mein commit nahi kiye gaye; official terms aur source retain karein. Ye verified files complete 2017–2026 effective-date history nahi hain.
 
+### Official NSE F&O market-activity reports (exact daily lot observations)
+
+NSE ke official market-activity ZIP files mein contract-wise options file `opDDMMYYYY.csv` hoti hai. Usmein `TRD_QTY` traded quantity aur `NO_OF_CONT` number of contracts deta hai, isliye exact lot size `TRD_QTY / NO_OF_CONT` se derive ho sakta hai. `bot2/tradebot/nse_market_activity.py` is ZIP ko SHA-256 se verify karke sirf usi report date ke liye canonical contract rows banata hai; non-integer, duplicate, missing ya invalid values par fail-closed error deta hai.
+
+```python
+from datetime import date
+from tradebot.nse_market_activity import build_contract_lot_size_master
+
+master = build_contract_lot_size_master(
+    "/tmp/fo01042015.zip",
+    date(2015, 4, 1),
+    expected_sha256="verified-file-sha256",
+)
+```
+
+Raw NSE ZIP/extracted files repo mein commit nahi kiye jate. Har downloaded file ka hash verify karna zaroori hai; ek report ke rows ko baaki dino par automatically apply mat karo. Ye exact daily observations hain, reconstructed ya complete historical lot-size archive ka claim nahi.
+
 ### GDELT DOC 2.0
 
 Official background: [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/).
@@ -204,6 +222,7 @@ Downloader SHA/MD5 mismatch par file retain nahi karta. Ye sirf verified file ac
 | Quantsapp Order Flow | Second-by-second buyer/seller-initiated flow ka claim hai (28 Feb 2024+), lekin login/OTP aur provenance/license verify nahi hue; isliye is PR mein use nahi kiya. |
 | GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample + mandatory-MD5 historical downloader add kiya. |
 | NSE `fo_mktlots` CSV | Official latest/2019/2023 files verify hue; parser, expiry-month master aur pinned downloader add kiye. Effective-date history abhi complete nahi. |
+| NSE F&O market-activity ZIP | Official `opDDMMYYYY.csv` se `TRD_QTY / NO_OF_CONT` exact daily lot observations verify hue; SHA-256 verifier/parser add kiya. Raw files commit nahi kiye; har report ka hash verify karna zaroori. |
 | `ShabbirHasan1/NSE-Data` tick CSV | Actual files ka schema `timestamp,ltp,volume` hai; L2 bid/ask ya aggressor side nahi, isliye missing inputs ke liye use nahi kiya. |
 | NSE order-number aggressor research | arXiv method useful lead hai, lekin official FAO buy/sell field semantics passive/aggressive order ko uniquely define nahi karte; inferred side ko genuine aggressor data nahi mana. |
 | `djjain21` market-depth repo | Tick-depth ka claim hai, lekin full data paid/no clear license aur vendor provenance unverified; use nahi kiya. |
