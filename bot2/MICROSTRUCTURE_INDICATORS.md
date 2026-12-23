@@ -18,6 +18,7 @@ Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decod
 - `bot2/tradebot/nse_lot_size.py` — official NSE `fo_mktlots` CSV parser, expiry-month master, pinned historical downloader; raw CSV commit nahi hota.
 - `bot2/tradebot/nse_market_activity.py` — official NSE F&O market-activity ZIP verifier/parser; `TRD_QTY / NO_OF_CONT` se exact per-contract lot size nikalta hai, raw ZIP commit nahi hota.
 - `bot2/tradebot/nse_udiff_bhavcopy.py` — official NSE UDiFF F&O bhavcopy ZIP verifier/parser; `NewBrdLotQty` se dated per-contract lot-size master banata hai, raw ZIP commit nahi hota.
+- `bot2/tradebot/nse_fo_contract.py` — official NSE `NSE_FO_contract_DDMMYYYY.csv.gz` verifier/parser; mandatory snapshot date/timezone, NSE-1980 epoch aur paise-strike decoding ke saath dated lot-size master banata hai.
 - `bot2/tradebot/backtest.py` — optional `entry_filter` callback; `None` par existing baseline unchanged.
 - `bot2/tradebot/runner.py` — optional paper/live `entry_filter` callback; `None` par existing behavior unchanged.
 
@@ -190,6 +191,28 @@ master = build_contract_lot_size_master(
 
 Verified official example: **37,647 unique contract rows / 1,310,955-byte ZIP**, SHA-256 `0b250acea48d6f0ba7eb802ab3d650dd5015eacee16b184816556a49d6fc5b08`. NSE ke all-reports page ke according old F&O bhavcopy 2024-07-08 se discontinued hokar UDiFF par switch hua; phir bhi har date/file ka coverage aur hash independently verify karna hoga. Ye complete pre-2024-07-08 history ya har contract/day guarantee nahi deta. Raw ZIP/CSV commit nahi kiye gaye. Source manifest: `bot2/harness/data/nse_fao/udiff_bhavcopy_sources.json`.
 
+### NSE F&O contract-master CSV.GZ (verified acquisition)
+
+Official `NSE_FO_contract_DDMMYYYY.csv.gz` files mein contract identity, expiry, strike, option type, minimum lot aur board lot (`NewBrdLotQty`) milte hain. Verified files 150-column CSV schema use karti hain. URL pattern: `https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_DDMMYYYY.csv.gz`. Parser snapshot date aur source-verified `epoch_timezone` mandatory leta hai; NSE Masters Data specification ke according time fields 1980-01-01 epoch hain, FO strikes paise hain, aur futures strike `-1` hai. Placeholder aur NSETEST dummy rows exclude hote hain; deleted, duplicate, invalid lot/strike/expiry rows fail-closed reject hote hain. `PrtdToTrad` metadata rahta hai, eligibility filter nahi banata kyun verified futures rows bhi `0` hain.
+
+```python
+from tradebot.nse_fo_contract import download_nse_fo_contract_master, build_contract_lot_size_master
+
+path = download_nse_fo_contract_master(
+    "2024-08-29",
+    "/tmp/NSE_FO_contract_29082024.csv.gz",
+    expected_sha256="1c7625e4f5cec2407da337cbed68aaccd277a2c7f2c233ffc151ae1b4936b3df",
+)
+master = build_contract_lot_size_master(
+    path,
+    "2024-08-29",
+    epoch_timezone="UTC",
+    expected_sha256="1c7625e4f5cec2407da337cbed68aaccd277a2c7f2c233ffc151ae1b4936b3df",
+)
+```
+
+Verified official files: **2024-04-15 (81,400 parsed rows)**, **2024-06-28 (77,307)** aur **2024-08-29 (78,919)**. 2024-08-29 par UDiFF ke **24,663 overlapping contracts** mein lot-size mismatch **zero** tha. Circular `FAOP61157` confirm karta hai ki `fo_mktlots.csv`/`Qtyfreeze.csv` 2024-04-15 se discontinu hue; 2024-04-14, 2023-04-15 aur 2015-04-01 URL probes 404 hue. Ye complete pre-2024-04-15 ya har contract/day history guarantee nahi deta; har file ka hash, snapshot date aur timezone independently verify karna hoga. Raw GZIP/CSV/PDF commit nahi kiye gaye. Source manifest: `bot2/harness/data/nse_fao/fo_contract_master_sources.json`.
+
 ### NSE index lot-size circular catalog (verified metadata)
 
 Official NSE circulars se index-derivative lot-size revisions ke exact observations aur effective/transition dates verify kiye gaye hain. Catalog: `bot2/harness/data/nse_fao/lot_size_circular_sources.json`. Ismein FAOP56233, FAOP61415, FAOP64625, FAOP67372 aur FAOP70616 ke pinned PDF size/SHA-256, present/revised lots aur contract-specific transition notes retained hain. Raw PDFs commit nahi kiye gaye.
@@ -273,6 +296,7 @@ for item in iter_gdelt_geg_articles(path, expected_md5="13ca574d766a2dd8b96aada5
 | NSE index lot-size circulars | FAOP56233/61415/64625/67372/70616 ke official PDFs, exact revisions, effective dates aur transition notes verify hue; pinned metadata catalog add kiya. Complete contract-level history abhi missing hai. |
 | NSE F&O market-activity ZIP | Official `opDDMMYYYY.csv` se `TRD_QTY / NO_OF_CONT` exact daily lot observations verify hue; SHA-256 verifier/parser add kiya. Raw files commit nahi kiye; har report ka hash verify karna zaroori. |
 | NSE UDiFF F&O bhavcopy | Official 34-column UDiFF ZIP verify hua; `NewBrdLotQty` se 37,647 unique dated contract rows aur real master lookup pass hue. SHA-256 downloader/parser add kiya; raw files commit nahi kiye. |
+| NSE F&O contract-master CSV.GZ | Official 150-column files 2024-04-15/06-28/08-29 verify hue; NSE-1980 epoch, paise strikes, placeholders/NSETEST handling aur pinned downloader add kiye. 24,663 UDiFF-overlap contracts mein zero lot mismatch; complete earlier/every-date history abhi prove nahi. |
 | `ShabbirHasan1/NSE-Data` tick CSV | Actual files ka schema `timestamp,ltp,volume` hai; L2 bid/ask ya aggressor side nahi, isliye missing inputs ke liye use nahi kiya. |
 | NSE order-number aggressor research | arXiv method useful lead hai, lekin official FAO buy/sell field semantics passive/aggressive order ko uniquely define nahi karte; inferred side ko genuine aggressor data nahi mana. |
 | `djjain21` market-depth repo | Tick-depth ka claim hai, lekin full data paid/no clear license aur vendor provenance unverified; use nahi kiya. |
@@ -366,12 +390,12 @@ runner = Runner(..., entry_filter=entry_filter)
 ## Verification
 
 ```bash
-python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_gdelt_geg tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size tests.test_bot2_nse_circular_sources tests.test_bot2_nse_udiff_bhavcopy -v
-python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/gdelt_geg.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/nse_udiff_bhavcopy.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_gdelt_geg tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size tests.test_bot2_nse_circular_sources tests.test_bot2_nse_udiff_bhavcopy tests.test_bot2_nse_fo_contract -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/gdelt_geg.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/nse_udiff_bhavcopy.py bot2/tradebot/nse_fo_contract.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 58 passed. Full suite: 192 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV, GDELT ZIP, GDELT GEG sample (1,647 rows), five NSE circular PDFs aur UDiFF bhavcopy ZIP (37,647 rows) bhi pinned-hash smoke tests mein verify hue; ye sample-derived backtest result nahi hai.
+Focused tests: 62 passed. Full suite: 196 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV, GDELT ZIP, GDELT GEG sample (1,647 rows), five NSE circular PDFs, UDiFF bhavcopy ZIP (37,647 rows) aur teen NSE contract-master files (81,400/77,307/78,919 parsed rows; 24,663 UDiFF-overlap contracts mein zero lot mismatch) bhi pinned-hash smoke tests mein verify hue; ye sample-derived backtest result nahi hai.
 
 ## Data limitation / next input needed
 
-Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain; naya circular catalog five index-derivative revisions verify karta hai. UDiFF parser ne 2024-08-29 ke 37,647 unique contract rows verify kiye, lekin complete pre-UDiFF/contract-day effective-date history abhi missing hai. GDELT v2 downloader har file ka verified MD5 mangta hai; added v2 sample sirf ek 15-minute global update hai. GEG loader article-level score aur entities preserve karta hai, lekin source global/random English coverage hai aur complete timestamped NIFTY news history nahi deta. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.
+Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain; naya circular catalog five index-derivative revisions verify karta hai. UDiFF parser ne 2024-08-29 ke 37,647 unique contract rows verify kiye; naya contract-master parser ne 2024-04-15, 2024-06-28 aur 2024-08-29 files bhi verify kiye, lekin complete pre-2024-04-15/every-date/contract-day effective-date history abhi missing hai. GDELT v2 downloader har file ka verified MD5 mangta hai; added v2 sample sirf ek 15-minute global update hai. GEG loader article-level score aur entities preserve karta hai, lekin source global/random English coverage hai aur complete timestamped NIFTY news history nahi deta. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.
