@@ -13,7 +13,7 @@ def _layout(specs) -> tuple:
     for name, length, kind in specs:
         result.append((name, offset, length, kind))
         offset += length
-    return tuple(result), offset
+    return tuple(result)
 
 
 _FULL_ORDER_SPECS = [
@@ -105,20 +105,43 @@ def _with_limit_indicator(specs):
     return specs + [("limit_price_indicator", 1, "str")]
 
 
+NSE_SPEC_V1_15 = "1.15"
+NSE_SPEC_V1_19 = "1.19"
+NSE_SPEC_VERSIONS = (NSE_SPEC_V1_15, NSE_SPEC_V1_19)
+
 _LAYOUTS = {
-    ("orders", 111): (*_layout(_FULL_ORDER_SPECS), "shares"),
-    ("orders", 112): (*_layout(_with_limit_indicator(_FULL_ORDER_SPECS)), "shares"),
-    ("orders", 91): (*_layout(_TRIM_ORDER_SPECS), "lots"),
-    ("trades", 123): (*_layout(_with_trade_id_length(_FULL_TRADE_SPECS, 16)), "shares"),
-    ("trades", 124): (*_layout(_with_trade_id_length(_FULL_TRADE_SPECS, 17)), "shares"),
-    ("trades", 103): (*_layout(_TRIM_TRADE_SPECS), "lots"),
+    ("orders", 111): (_layout(_FULL_ORDER_SPECS), "full"),
+    ("orders", 112): (_layout(_with_limit_indicator(_FULL_ORDER_SPECS)), "full"),
+    ("orders", 91): (_layout(_TRIM_ORDER_SPECS), "trim"),
+    ("trades", 123): (_layout(_with_trade_id_length(_FULL_TRADE_SPECS, 16)), "full"),
+    ("trades", 124): (_layout(_with_trade_id_length(_FULL_TRADE_SPECS, 17)), "full"),
+    ("trades", 103): (_layout(_TRIM_TRADE_SPECS), "trim"),
 }
+
+
+def _resolve_layout(kind: str, length: int, spec_version: str):
+    if spec_version not in NSE_SPEC_VERSIONS:
+        raise ValueError(
+            f"unsupported NSE specification version: {spec_version}; "
+            f"choose one of {NSE_SPEC_VERSIONS}"
+        )
+    layout_entry = _LAYOUTS.get((kind, length))
+    if layout_entry is None:
+        raise ValueError(f"unsupported NSE FAO {kind} record length: {length}")
+    fields, variant = layout_entry
+    if variant == "trim" and spec_version != NSE_SPEC_V1_19:
+        raise ValueError("NSE trim FAO records require specification version 1.19")
+    if variant == "full" and spec_version == NSE_SPEC_V1_15:
+        quantity_unit = "shares"
+    else:
+        quantity_unit = "lots"
+    return fields, variant, quantity_unit
 
 
 def _text(raw: bytes, kind: str) -> str:
     value = raw.decode("ascii")
     if kind == "symbol":
-        return value.strip("b ")
+        return value.lstrip("b ").rstrip()
     if kind == "segment":
         return value.rstrip("b ")
     return value.strip()
@@ -144,7 +167,13 @@ def _decode_value(raw: bytes, kind: str):
     raise ValueError(f"unsupported NSE field type: {kind}")
 
 
-def decode_nse_fao_record(record: str | bytes, kind: str, epoch_timezone) -> dict:
+def decode_nse_fao_record(
+    record: str | bytes,
+    kind: str,
+    epoch_timezone,
+    *,
+    spec_version: str,
+) -> dict:
     if kind not in ("orders", "trades"):
         raise ValueError("kind must be orders or trades")
     if isinstance(record, str):
@@ -154,21 +183,22 @@ def decode_nse_fao_record(record: str | bytes, kind: str, epoch_timezone) -> dic
     else:
         raise ValueError("NSE record must be text or bytes")
     raw = raw.rstrip(b"\r\n")
-    layout_entry = _LAYOUTS.get((kind, len(raw)))
-    if layout_entry is None:
-        raise ValueError(f"unsupported NSE FAO {kind} record length: {len(raw)}")
-    fields, expected_length, quantity_unit = layout_entry
+    fields, variant, quantity_unit = _resolve_layout(kind, len(raw), spec_version)
+    expected_length = sum(field_length for _, _, field_length, _ in fields)
     if len(raw) != expected_length:
         raise ValueError("NSE record layout length mismatch")
     result = {
         "source": "nse_fao_fixed_width",
         "record_length": len(raw),
+        "layout_variant": variant,
+        "spec_version": spec_version,
         "quantity_unit": quantity_unit,
     }
     for name, offset, length, field_kind in fields:
         result[name] = _decode_value(raw[offset:offset + length], field_kind)
-    if result.get("record_indicator") not in ("RM", "PO"):
-        raise ValueError("invalid NSE FAO record indicator")
+    allowed_indicators = ("RM",) if spec_version == NSE_SPEC_V1_15 else ("RM", "PO")
+    if result.get("record_indicator") not in allowed_indicators:
+        raise ValueError("invalid NSE FAO record indicator for specification version")
     if result.get("segment") != "FAO":
         raise ValueError("NSE record is not FAO segment")
     if result.get("txn_time_jiffies") is None:
@@ -189,6 +219,8 @@ def decode_nse_fao_records(
     records: Iterable[str | bytes],
     kind: str,
     epoch_timezone,
+    *,
+    spec_version: str,
 ) -> Iterator[dict]:
     for line_number, record in enumerate(records, 1):
         if isinstance(record, str):
@@ -198,7 +230,9 @@ def decode_nse_fao_records(
         if not raw.rstrip(b"\r\n"):
             continue
         try:
-            yield decode_nse_fao_record(raw, kind, epoch_timezone)
+            yield decode_nse_fao_record(
+                raw, kind, epoch_timezone, spec_version=spec_version
+            )
         except (ValueError, UnicodeError) as exc:
             raise ValueError(f"invalid NSE record at line {line_number}: {exc}") from exc
 
@@ -207,8 +241,12 @@ def decode_nse_fao_file(
     path: str | Path,
     kind: str,
     epoch_timezone,
+    *,
+    spec_version: str,
 ) -> Iterator[dict]:
     source = Path(path)
     opener = gzip.open if source.suffix == ".gz" else open
     with opener(source, "rb") as handle:
-        yield from decode_nse_fao_records(handle, kind, epoch_timezone)
+        yield from decode_nse_fao_records(
+            handle, kind, epoch_timezone, spec_version=spec_version
+        )

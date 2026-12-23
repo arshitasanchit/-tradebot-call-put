@@ -4,14 +4,15 @@
 
 Optional, default-off module. Genuine historical L2/order-flow backtest result abhi claim nahi kiya gaya hai: ready-made NSE L2 snapshots aur market-wide aggressor-side data abhi data-gated hain.
 
-Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decoders, GDELT 2.0 ka verified raw sample, schema documentation aur fail-closed tests add kiye hain. GDELT sample ek 15-minute global update hai, complete backtest archive nahi. Kisi bhi dataset mein dummy ya invented historical values nahi bhare gaye hain.
+Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decoders, GDELT 2.0 ka verified raw sample, schema documentation aur fail-closed tests add kiye hain. GDELT sample ek 15-minute global update hai, complete backtest archive nahi. NSE ka official public F&O order/trade sample bhi local verification ke liye mila; uski raw ZIP/extracted records repo mein commit nahi kiye gaye kyunki NSE agreement publication/redistribution ko restrict karta hai. Kisi bhi dataset mein dummy ya invented historical values nahi bhare gaye hain.
 
 ## Modules
 
 - `bot2/tradebot/microstructure.py` — canonical input functions, optional entry filter, aur clearly labelled proxies.
 - `bot2/tradebot/microstructure_adapters.py` — Upstox, NSE FAO tabular rows aur GDELT DOC field mappings.
 - `bot2/tradebot/gdelt_v2.py` — GDELT 2.0 61-column schema, raw ZIP/CSV loader, MD5 check aur AvgTone mapping.
-- `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit quantity units.
+- `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit specification version and quantity units.
+- `bot2/tradebot/nse_sample.py` — pinned official NSE sample ZIP SHA-256/size/member verification, local download, aur ZIP stream decoder; raw sample commit nahi hota.
 - `bot2/tradebot/backtest.py` — optional `entry_filter` callback; `None` par existing baseline unchanged.
 - `bot2/tradebot/runner.py` — optional paper/live `entry_filter` callback; `None` par existing behavior unchanged.
 
@@ -76,7 +77,7 @@ Official layout: [NSE Historical Data Order and Trade Specification v1.15](https
 Do important limitations:
 
 1. NSE trade record mein buy aur sell dono order numbers hote hain. Isse aggressor side infer nahi ki jati; explicit genuine initiation data ke bina order-flow filter block rahega.
-2. Order events ready-made `bids`/`asks` snapshot nahi hain. `nse_decoder.py` full FAO 111/112-byte orders, 123/124-byte trades aur trim 91/103-byte records decode karta hai; quantities ko `shares`/`lots` ke saath label karta hai. Complete L2 replay abhi alag validated matching-engine ka kaam hai: fills/cancels/mods, market/IOC/stop orders, iceberg aur auction rules handle karne honge. [nsetick](https://github.com/arnav127/nsetick) (MIT) ek open-source parser/replay reference hai, lekin usme NSE data included nahi hai.
+2. Order events ready-made `bids`/`asks` snapshot nahi hain. `nse_decoder.py` full FAO 111/112-byte orders, 123/124-byte trades aur trim 91/103-byte records decode karta hai. `spec_version` mandatory hai: v1.15 full FAO fields shares kehte hain, jabki v1.19 section 5.5 derivative volumes ko contract units/lots kehta hai. Decoder record length se unit guess nahi karta; delivered specification ke according version pass karein. Complete L2 replay abhi alag validated matching-engine ka kaam hai: fills/cancels/mods, market/IOC/stop orders, iceberg aur auction rules handle karne honge. [nsetick](https://github.com/arnav127/nsetick) (MIT) ek open-source parser/replay reference hai, lekin usme NSE data included nahi hai.
 
 `epoch_timezone` bhi mandatory hai: cited layout epoch define karta hai, lekin timezone ko silently assume karna lookahead risk ban sakta hai. Source-verified timezone pass karein.
 
@@ -85,11 +86,29 @@ Raw fixed-width file se:
 ```python
 from tradebot.nse_decoder import decode_nse_fao_file
 
-orders = decode_nse_fao_file("FAO_Orders_DDMMYYYY_01.DAT.gz", "orders", epoch_timezone)
-trades = decode_nse_fao_file("FAO_Trades_DDMMYYYY_01.DAT.gz", "trades", epoch_timezone)
+orders = decode_nse_fao_file(
+    "FAO_Orders_DDMMYYYY_01.DAT.gz", "orders", epoch_timezone,
+    spec_version="1.19",
+)
+trades = decode_nse_fao_file(
+    "FAO_Trades_DDMMYYYY_01.DAT.gz", "trades", epoch_timezone,
+    spec_version="1.19",
+)
 ```
 
-Decoder canonical order/trade records deta hai, ready-made order-book snapshots nahi. Trim records ke liye `quantity_unit="lots"` hota hai; full FAO records ke liye `shares`.
+Decoder canonical order/trade records deta hai, ready-made order-book snapshots nahi. Trim records ke liye `quantity_unit="lots"` hota hai; full records ka unit explicit `spec_version` par depend karta hai.
+
+### Official NSE public sample (verified, local-only raw data)
+
+NSE ke [historical-data page](https://www.nseindia.in/static/market-data/eod-historical-data-subscription) par official `Sample_FOsegment.zip` available hai. Iska pinned SHA-256 `9d3eb704a03935b8a3c831c62a161a6070228dd17cce4f7320f400ab63062f85` hai; ZIP mein 112-byte order aur 124-byte trade records hain. `nse_sample.py` size, SHA-256, ZIP members, member sizes aur CRC verify karke hi stream karta hai.
+
+```bash
+PYTHONPATH=bot2 python3 -m tradebot.nse_sample /path/Sample_FOsegment.zip --download
+```
+
+Raw ZIP/extracted records aur sample-derived output is repo mein commit nahi kiye gaye: [NSE agreement](https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NDAL-v.2024-Historical%20Order%20and%20Trade%20Data%20Agreement.docx) publication/reproduction/redistribution ko prior written consent ke bina restrict karta hai. Source metadata: `bot2/harness/data/nse_fao/manifest.json`.
+
+Ye sample order/trade messages deta hai, ready-made L2 snapshots ya explicit market-wide aggressor side nahi. Isse complete L2 replay ya NIFTY backtest coverage claim nahi ki jayegi; sample ke timestamps/symbols bhi backtest se pehle quality-check hone chahiye.
 
 ### GDELT DOC 2.0
 
@@ -125,7 +144,7 @@ for item in items:
 
 | Source | Verdict |
 |---|---|
-| NSE Historical Order & Trade Data | Official order-book events/trades available, lekin subscription/SFTP/cloud access required; free ready-made L2 archive nahi mila. |
+| NSE Historical Order & Trade Data | Official full order/trade product subscription/SFTP/cloud ke peeche hai. Official public F&O sample ZIP verify hua aur local decoder support add hua; raw sample commit nahi kiya. Ye ready-made L2/aggressor archive nahi hai. |
 | `arnav127/nsetick` | MIT-licensed parser/replay reference aur layout specs verify hue; NSE dataset khud include nahi. |
 | Quantsapp Order Flow | Second-by-second buyer/seller-initiated flow ka claim hai (28 Feb 2024+), lekin login/OTP aur provenance/license verify nahi hue; isliye is PR mein use nahi kiya. |
 | GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample add kiya. |
@@ -215,12 +234,12 @@ runner = Runner(..., entry_filter=entry_filter)
 ## Verification
 
 ```bash
-python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder -v
-python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder tests.test_bot2_nse_sample -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 32 passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue.
+Focused tests: 35 passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; ye sample-derived backtest result nahi hai.
 
 ## Data limitation / next input needed
 
-Genuine historical L2/order-flow columns populate karne ke liye approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. GDELT 2.0 raw files available hain, lekin added sample sirf ek 15-minute global update hai; complete timestamped news history aur NIFTY relevance verify karni hogi. Is change ka purpose optional infrastructure, verified source mapping, raw decoding aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.
+Genuine historical L2/order-flow columns populate karne ke liye approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin usko redistribute karna/ready-made L2 ya aggressor data kehna galat hoga. GDELT 2.0 raw files available hain, lekin added sample sirf ek 15-minute global update hai; complete timestamped news history aur NIFTY relevance verify karni hogi. Is change ka purpose optional infrastructure, verified source mapping, raw decoding aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.

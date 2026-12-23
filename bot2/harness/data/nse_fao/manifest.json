@@ -1,0 +1,31 @@
+{
+  "dataset": "NSE Data & Analytics Historical Order & Trade — F&O public sample",
+  "source_page": "https://www.nseindia.in/static/market-data/eod-historical-data-subscription",
+  "source_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/Sample_FOsegment.zip",
+  "agreement_url": "https://nsearchives.nseindia.com/web/sites/default/files/inline-files/NDAL-v.2024-Historical%20Order%20and%20Trade%20Data%20Agreement.docx",
+  "zip": {
+    "size_bytes": 9267715,
+    "sha256": "9d3eb704a03935b8a3c831c62a161a6070228dd17cce4f7320f400ab63062f85"
+  },
+  "members": {
+    "FAO/FAO_Orders_DDMMYYYY_XX.txt": {
+      "kind": "orders",
+      "uncompressed_size_bytes": 33900000,
+      "record_length_bytes": 112,
+      "record_delimiter": "LF"
+    },
+    "FAO/FAO_Trades_DDMMYYYY_XX.txt": {
+      "kind": "trades",
+      "uncompressed_size_bytes": 37500000,
+      "record_length_bytes": 124,
+      "record_delimiter": "LF"
+    }
+  },
+  "specification_versions": {
+    "1.15": "Full FAO volume fields are described as shares in sections 2.1 and 2.2.",
+    "1.19": "Section 5.5 interprets derivative volume fields as contract units; use lots and convert with the applicable contract master lot size."
+  },
+  "access_and_distribution": "The public sample was checked locally for format verification only. Raw ZIP bytes, extracted records, and sample-derived output are intentionally not committed because the NSE agreement restricts publication, reproduction, and redistribution without prior written consent.",
+  "usage": "Fetch and verify locally with PYTHONPATH=bot2 python3 -m tradebot.nse_sample /path/Sample_FOsegment.zip --download. Pass spec_version explicitly to the decoder; do not infer quantity units from record length.",
+  "coverage_note": "Order and trade messages are not ready-made L2 bid/ask snapshots or explicit market-wide aggressor-side data. This sample is not a complete NIFTY historical backtest archive."
+}

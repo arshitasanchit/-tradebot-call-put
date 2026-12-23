@@ -6,6 +6,8 @@ from pathlib import Path
 
 from bot2.tradebot.microstructure import order_flow_features
 from bot2.tradebot.nse_decoder import (
+    NSE_SPEC_V1_15,
+    NSE_SPEC_V1_19,
     decode_nse_fao_file,
     decode_nse_fao_record,
 )
@@ -132,7 +134,9 @@ def trim_trade():
 
 class NseDecoderTests(unittest.TestCase):
     def test_full_order_decodes_official_columns(self):
-        event = decode_nse_fao_record(full_order(), "orders", timezone.utc)
+        event = decode_nse_fao_record(
+            full_order(), "orders", timezone.utc, spec_version=NSE_SPEC_V1_15
+        )
         self.assertEqual(event["timestamp"], AS_OF)
         self.assertEqual(event["order_id"], "0000000000000001")
         self.assertEqual(event["order_side"], "buy")
@@ -146,10 +150,14 @@ class NseDecoderTests(unittest.TestCase):
         self.assertEqual(event["limit_price_indicator"], "Y")
 
     def test_old_full_and_trim_order_layouts(self):
-        old = decode_nse_fao_record(full_order(111), "orders", timezone.utc)
+        old = decode_nse_fao_record(
+            full_order(111), "orders", timezone.utc, spec_version=NSE_SPEC_V1_15
+        )
         self.assertEqual(old["record_length"], 111)
         self.assertNotIn("limit_price_indicator", old)
-        trim = decode_nse_fao_record(trim_order(), "orders", timezone.utc)
+        trim = decode_nse_fao_record(
+            trim_order(), "orders", timezone.utc, spec_version=NSE_SPEC_V1_19
+        )
         self.assertEqual(trim["quantity_unit"], "lots")
         self.assertEqual(trim["quantity"], 2)
         self.assertEqual(trim["order_side"], "sell")
@@ -158,37 +166,79 @@ class NseDecoderTests(unittest.TestCase):
 
     def test_full_trade_versions_do_not_invent_aggressor_side(self):
         for length in (123, 124):
-            trade = decode_nse_fao_record(full_trade(length), "trades", timezone.utc)
-            self.assertEqual(trade["timestamp"], AS_OF)
-            self.assertEqual(trade["price"], 123.45)
-            self.assertEqual(trade["strike"], 101.5)
-            self.assertEqual(trade["quantity"], 100)
-            self.assertEqual(trade["quantity_unit"], "shares")
-            self.assertEqual(trade["buy_order_number"], "0000000000000010")
-            self.assertEqual(trade["sell_order_number"], "0000000000000020")
-            self.assertNotIn("aggressor_side", trade)
-            with self.assertRaises(ValueError):
-                order_flow_features([trade], AS_OF)
+            for spec_version, expected_unit in (
+                (NSE_SPEC_V1_15, "shares"),
+                (NSE_SPEC_V1_19, "lots"),
+            ):
+                trade = decode_nse_fao_record(
+                    full_trade(length),
+                    "trades",
+                    timezone.utc,
+                    spec_version=spec_version,
+                )
+                self.assertEqual(trade["timestamp"], AS_OF)
+                self.assertEqual(trade["price"], 123.45)
+                self.assertEqual(trade["strike"], 101.5)
+                self.assertEqual(trade["quantity"], 100)
+                self.assertEqual(trade["quantity_unit"], expected_unit)
+                self.assertEqual(trade["spec_version"], spec_version)
+                self.assertEqual(trade["buy_order_number"], "0000000000000010")
+                self.assertEqual(trade["sell_order_number"], "0000000000000020")
+                self.assertNotIn("aggressor_side", trade)
+                with self.assertRaises(ValueError):
+                    order_flow_features([trade], AS_OF)
 
     def test_trim_trade_uses_lots(self):
-        trade = decode_nse_fao_record(trim_trade(), "trades", timezone.utc)
+        trade = decode_nse_fao_record(
+            trim_trade(), "trades", timezone.utc, spec_version=NSE_SPEC_V1_19
+        )
         self.assertEqual(trade["quantity_unit"], "lots")
         self.assertEqual(trade["quantity"], 2)
         self.assertEqual(trade["price"], 123.45)
         self.assertNotIn("trade_id", trade)
+
+    def test_current_full_layout_uses_lots_and_pre_open(self):
+        event = decode_nse_fao_record(
+            full_order(), "orders", timezone.utc, spec_version=NSE_SPEC_V1_19
+        )
+        self.assertEqual(event["quantity_unit"], "lots")
+        self.assertEqual(event["layout_variant"], "full")
+        pre_open = b"PO" + full_order()[2:]
+        event = decode_nse_fao_record(
+            pre_open, "orders", timezone.utc, spec_version=NSE_SPEC_V1_19
+        )
+        self.assertEqual(event["record_indicator"], "PO")
+        with self.assertRaises(ValueError):
+            decode_nse_fao_record(
+                pre_open, "orders", timezone.utc, spec_version=NSE_SPEC_V1_15
+            )
+        with self.assertRaises(ValueError):
+            decode_nse_fao_record(
+                trim_order(), "orders", timezone.utc, spec_version=NSE_SPEC_V1_15
+            )
 
     def test_gzip_file_and_invalid_input(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "FAO_Orders_TEST.DAT.gz"
             with gzip.open(path, "wb") as handle:
                 handle.write(full_order() + b"\n")
-            events = list(decode_nse_fao_file(path, "orders", timezone.utc))
+            events = list(
+                decode_nse_fao_file(
+                    path, "orders", timezone.utc, spec_version=NSE_SPEC_V1_15
+                )
+            )
             self.assertEqual(len(events), 1)
             self.assertEqual(events[0]["order_id"], "0000000000000001")
         with self.assertRaises(ValueError):
-            decode_nse_fao_record(b"bad", "orders", timezone.utc)
+            decode_nse_fao_record(
+                b"bad", "orders", timezone.utc, spec_version=NSE_SPEC_V1_15
+            )
         with self.assertRaises(ValueError):
-            decode_nse_fao_record(full_order(), "orders", None)
+            decode_nse_fao_record(
+                full_order(), "orders", None, spec_version=NSE_SPEC_V1_15
+            )
+        with self.assertRaises(TypeError):
+            decode_nse_fao_record(full_order(), "orders", timezone.utc)
 
 
 if __name__ == "__main__":
