@@ -78,6 +78,13 @@
           "coverage": "2021-2026",
           "license": "MIT",
           "url": "https://www.kaggle.com/datasets/shreyashautomation/nifty50-1min-data"
+        },
+        {
+          "name": "adityaghuse/nifty-1-minute-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2017-2022",
+          "url": "https://www.kaggle.com/datasets/adityaghuse/nifty-1-minute-data-from-mar-2017-to-may-2022"
         }
       ]
     },

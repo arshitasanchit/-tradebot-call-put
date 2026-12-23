@@ -43,6 +43,10 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 - **Format:** Per-stock CSV files
 - **Link:** https://www.kaggle.com/datasets/shreyashautomation/nifty50-1min-data
 
+#### Kaggle: `adityaghuse/nifty-1-minute-data`
+- **Coverage:** Nifty 50 index **1-minute**, **March 2017 – May 2022**
+- **Link:** https://www.kaggle.com/datasets/adityaghuse/nifty-1-minute-data-from-mar-2017-to-may-2022
+
 #### Kaggle: `nishanthsalian/indian-stock-index-1minute-data-2008-2020`
 - **Coverage:** NIFTY (2008→) + BANKNIFTY (2010→) **1-minute OHLC**, **2008–2020**
 - **Source:** tradingtuitions.com
