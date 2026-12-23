@@ -1,0 +1,28 @@
+{
+  "dataset": "GDELT Global Entity Graph (GEG) GCNLAPI article sentiment",
+  "raw_files_committed": false,
+  "source_index": "https://data.gdeltproject.org/gdeltv3/geg_gcnlapi/MASTERFILELIST.TXT",
+  "source_url_pattern": "https://data.gdeltproject.org/gdeltv3/geg_gcnlapi/{timestamp}.geg-gcnlapi.json.gz",
+  "official_dataset_note": "GDELT describes a neural-sentiment dataset of more than 103 million English-language articles published from 2016-07-17 through 2019-10-04. The public v3 file list can contain later files; every file's date and coverage must be checked independently.",
+  "verified_example": {
+    "timestamp": "20160717144500",
+    "url": "https://data.gdeltproject.org/gdeltv3/geg_gcnlapi/20160717144500.geg-gcnlapi.json.gz",
+    "size_bytes": 636167,
+    "md5": "13ca574d766a2dd8b96aada5233613d0",
+    "sha256": "a4cb05accf38e53154b6b57c620d30857fd9e281c7cbc779e3312cac626bcdfd",
+    "rows": 1647,
+    "fields": [
+      "date",
+      "url",
+      "lang",
+      "polarity",
+      "magnitude",
+      "score",
+      "entities"
+    ],
+    "coverage_note": "One global English-language sample for schema and acquisition verification only. This sample contains no NIFTY mention and is not a complete NIFTY backtest dataset."
+  },
+  "usage": "Use tradebot.gdelt_geg.download_gdelt_geg_file with the timestamp and expected MD5, then iter_gdelt_geg_articles or load_gdelt_geg_articles. A missing score remains unavailable and is never converted to neutral sentiment.",
+  "coverage_limit": "The source is a global/random English-language sample, not a guaranteed NIFTY-specific or complete historical archive. Downloading the full dataset or querying BigQuery requires separate capacity, access, and coverage verification.",
+  "citation": "GDELT Project, https://blog.gdeltproject.org/announcing-the-global-entity-graph-geg-neural-sentiment-dataset/"
+}

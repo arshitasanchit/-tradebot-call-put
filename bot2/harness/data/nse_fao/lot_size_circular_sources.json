@@ -1,0 +1,92 @@
+{
+  "dataset": "NSE F&O index-derivative market-lot circulars",
+  "catalog_version": 1,
+  "raw_files_committed": false,
+  "coverage_note": "Five official index-derivative circulars verified for provenance and exact lot-size observations. This is not a complete contract-level lot-size history for 2017-2026 and does not cover every stock derivative.",
+  "usage": "Use these records as source metadata and verified observations only. Do not apply a circular revision to every contract automatically; expiry-, contract-, and index-specific transition rules in the official PDF must be checked. Raw PDFs are not committed.",
+  "sources": [
+    {
+      "id": "FAOP56233",
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP56233.pdf",
+      "size_bytes": 90524,
+      "sha256": "3217a1bc6493c1da203e90f2caa62fd6359145b7d51c2b5508e64b2ea7887657",
+      "circular_date": "2023-03-31",
+      "effective_from": "2023-04-28",
+      "effective_scope": "Far-month and subsequent contracts as specified in the circular",
+      "lot_sizes": [
+        {"symbol": "NIFTY", "present_lot_size": 50, "revised_lot_size": 50},
+        {"symbol": "BANKNIFTY", "present_lot_size": 25, "revised_lot_size": 15},
+        {"symbol": "FINNIFTY", "present_lot_size": 40, "revised_lot_size": 40},
+        {"symbol": "MIDCPNIFTY", "present_lot_size": 75, "revised_lot_size": 75}
+      ],
+      "transition_note": "Only the July 2023 far-month contract was revised initially; subsequent contracts from July 2023 onward received revised lots. August 2023 weekly contracts and beyond were also revised. Existing BANKNIFTY long-term options with expiry greater than three months transitioned after the June 2023 contracts."
+    },
+    {
+      "id": "FAOP61415",
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP61415.pdf",
+      "size_bytes": 99534,
+      "sha256": "463b464c998fa067248b6ee9f8be27824722ab9b3795870d4e5f1a27f4ce4a7c",
+      "circular_date": "2024-04-02",
+      "effective_from": "2024-04-26",
+      "effective_scope": "Contracts available for trading from the stated date; index-specific transitions",
+      "lot_sizes": [
+        {"symbol": "NIFTY", "present_lot_size": 50, "revised_lot_size": 25},
+        {"symbol": "BANKNIFTY", "present_lot_size": 15, "revised_lot_size": 15},
+        {"symbol": "FINNIFTY", "present_lot_size": 40, "revised_lot_size": 25},
+        {"symbol": "MIDCPNIFTY", "present_lot_size": 75, "revised_lot_size": 50}
+      ],
+      "transition_note": "NIFTY contracts available for trading from 2024-04-26 received revised lots. The first revised weekly expiry was 2024-05-02 and the first revised monthly expiry was 2024-05-30. Other indices have separate expiry-specific transition rules in the official circular."
+    },
+    {
+      "id": "FAOP64625",
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP64625.pdf",
+      "size_bytes": 104109,
+      "sha256": "ee1169239eed9cc06519537c6af53751e031903fe709b2bf296283412dc028f8",
+      "circular_date": "2024-10-18",
+      "effective_from": "2024-11-20",
+      "effective_scope": "New index derivative contracts introduced from this date; existing contracts transition separately",
+      "lot_sizes": [
+        {"symbol": "NIFTY", "present_lot_size": 25, "revised_lot_size": 75},
+        {"symbol": "BANKNIFTY", "present_lot_size": 15, "revised_lot_size": 30},
+        {"symbol": "FINNIFTY", "present_lot_size": 25, "revised_lot_size": 65},
+        {"symbol": "MIDCPNIFTY", "present_lot_size": 50, "revised_lot_size": 120},
+        {"symbol": "NIFTYNXT50", "present_lot_size": 10, "revised_lot_size": 25}
+      ],
+      "transition_note": "The revision applied to new index derivative contracts introduced from 2024-11-20. Existing weekly and monthly contracts retained their existing lot size until expiry. Existing quarterly and half-yearly contracts transitioned on 2024-12-24 EOD for BANKNIFTY and 2024-12-26 EOD for NIFTY."
+    },
+    {
+      "id": "FAOP67372",
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP67372.pdf",
+      "size_bytes": 99115,
+      "sha256": "d001ec91677b0904daaace74da3c68e98e8694759f5d98ea3661c6557906ba35",
+      "circular_date": "2025-03-28",
+      "effective_from": "2025-04-25",
+      "effective_scope": "Contracts available for trading from the stated date; index-specific transitions",
+      "lot_sizes": [
+        {"symbol": "NIFTY", "present_lot_size": 75, "revised_lot_size": 75},
+        {"symbol": "BANKNIFTY", "present_lot_size": 30, "revised_lot_size": 35},
+        {"symbol": "FINNIFTY", "present_lot_size": 65, "revised_lot_size": 65},
+        {"symbol": "MIDCPNIFTY", "present_lot_size": 120, "revised_lot_size": 140},
+        {"symbol": "NIFTYNXT50", "present_lot_size": 25, "revised_lot_size": 25}
+      ],
+      "transition_note": "The circular came into effect on 2025-04-25. Existing monthly expiries on 2025-04-24, 2025-05-29, and 2025-06-26 retained their lots; the first revised monthly expiry was July 2025. Quarterly contracts available from 2025-04-25 and new contracts generated after the prior EOD followed the circular's transition rules."
+    },
+    {
+      "id": "FAOP70616",
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP70616.pdf",
+      "size_bytes": 207805,
+      "sha256": "0718cf0cc7e6c74105dc946497369270fca807f59912586560c9552cad8050ef",
+      "circular_date": "2025-10-03",
+      "effective_from": "2025-10-28",
+      "effective_scope": "EOD revision with separate existing-contract transition dates",
+      "lot_sizes": [
+        {"symbol": "NIFTY", "present_lot_size": 75, "revised_lot_size": 65},
+        {"symbol": "BANKNIFTY", "present_lot_size": 35, "revised_lot_size": 30},
+        {"symbol": "FINNIFTY", "present_lot_size": 65, "revised_lot_size": 60},
+        {"symbol": "MIDCPNIFTY", "present_lot_size": 140, "revised_lot_size": 120},
+        {"symbol": "NIFTYNXT50", "present_lot_size": 25, "revised_lot_size": 25}
+      ],
+      "transition_note": "The revision came into effect on 2025-10-28 EOD. Existing weekly and monthly contracts retained their lot size until the 2025-12-30 expiry; existing quarterly and half-yearly contracts were revised on 2025-12-30 EOD."
+    }
+  ]
+}

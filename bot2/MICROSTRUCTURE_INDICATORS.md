@@ -11,6 +11,7 @@ Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decod
 - `bot2/tradebot/microstructure.py` — canonical input functions, optional entry filter, aur clearly labelled proxies.
 - `bot2/tradebot/microstructure_adapters.py` — Upstox, NSE FAO tabular rows aur GDELT DOC field mappings.
 - `bot2/tradebot/gdelt_v2.py` — GDELT 2.0 61-column schema, raw ZIP/CSV loader, MD5 check aur AvgTone mapping.
+- `bot2/tradebot/gdelt_geg.py` — GDELT GEG GCNLAPI JSONL/gzip article loader, per-file MD5 downloader, article-level score mapping aur entity validation.
 - `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit specification version and quantity units.
 - `bot2/tradebot/nse_sample.py` — pinned official NSE sample ZIP SHA-256/size/member verification, local download, aur ZIP stream decoder; raw sample commit nahi hota.
 - `bot2/tradebot/contract_master.py` — dated contract-identity/lot-size master; explicit exchange trade date ke saath NSE lots ko shares mein convert karta hai, default lot size nahi.
@@ -169,6 +170,12 @@ master = build_contract_lot_size_master(
 
 Raw NSE ZIP/extracted files repo mein commit nahi kiye jate. Har downloaded file ka hash verify karna zaroori hai; ek report ke rows ko baaki dino par automatically apply mat karo. Ye exact daily observations hain, reconstructed ya complete historical lot-size archive ka claim nahi.
 
+### NSE index lot-size circular catalog (verified metadata)
+
+Official NSE circulars se index-derivative lot-size revisions ke exact observations aur effective/transition dates verify kiye gaye hain. Catalog: `bot2/harness/data/nse_fao/lot_size_circular_sources.json`. Ismein FAOP56233, FAOP61415, FAOP64625, FAOP67372 aur FAOP70616 ke pinned PDF size/SHA-256, present/revised lots aur contract-specific transition notes retained hain. Raw PDFs commit nahi kiye gaye.
+
+Ye catalog provenance aur verified observations deta hai, complete contract-level 2017–2026 history nahi. Har revision ko har contract par automatically apply mat karein; official circular ke expiry-, contract- aur index-specific transition rules check karne honge. Complete stock-derivative history ke liye official contract files ya market-activity reports abhi bhi zaroori hain.
+
 ### GDELT DOC 2.0
 
 Official background: [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/).
@@ -213,6 +220,26 @@ Downloader SHA/MD5 mismatch par file retain nahi karta. Ye sirf verified file ac
 
 `AvgTone / 100` ko `sentiment` banata hai aur `sentiment_source="gdelt_v2_avg_tone_scaled"` retain karta hai. Ye event-level source tone hai, full article-level ML sentiment nahi. Event file mein article title/full text nahi hota; empty text par lexicon proxy neutral score nahi banata. Repo mein added sample sirf **1,136 rows / ek 15-minute global update** hai; NIFTY-specific ya complete historical backtest ke liye poore date-range files download aur coverage verify karne honge. Source manifest: `bot2/harness/data/gdeltv2/manifest.json`; citation: GDELT Project.
 
+### GDELT GEG GCNLAPI article-level sentiment (verified acquisition)
+
+[GDELT ke official GEG announcement](https://blog.gdeltproject.org/announcing-the-global-entity-graph-geg-neural-sentiment-dataset/) ke according ye dataset 103 million se zyada English-language articles ka article-level neural sentiment deta hai (official described coverage: 2016-07-17 se 2019-10-04). Har row mein `date`, `url`, `lang`, `polarity`, `magnitude`, `score` aur `entities` ho sakte hain. Full dataset 5.7GB compressed / 21GB uncompressed hai ya BigQuery mein available hai; isliye ye complete NIFTY archive guarantee nahi deta.
+
+Official v3 file list se per-file acquisition possible hai. Har download par timestamp aur expected MD5 mandatory hai:
+
+```python
+from tradebot.gdelt_geg import download_gdelt_geg_file, iter_gdelt_geg_articles
+
+path = download_gdelt_geg_file(
+    "20160717144500",
+    "/tmp/20160717144500.geg-gcnlapi.json.gz",
+    expected_md5="13ca574d766a2dd8b96aada5233613d0",
+)
+for item in iter_gdelt_geg_articles(path, expected_md5="13ca574d766a2dd8b96aada5233613d0"):
+    ...
+```
+
+`score` ko canonical `sentiment` banata hai aur `sentiment_source="gdelt_geg_gcnlapi_score"` retain karta hai. Earliest records mein score missing ho sakta hai; un records ko neutral/zero sentiment nahi banaya jata, unka `sentiment_source="unavailable"` rehta hai. Entity name, mention count aur salience validate hote hain. Verified local sample: **1,647 rows / 636,167 bytes**, MD5 `13ca574d766a2dd8b96aada5233613d0`; is sample mein NIFTY mention nahi mila. Raw GEG files repo mein commit nahi kiye gaye. Source manifest: `bot2/harness/data/gdelt_geg/manifest.json`.
+
 ## Deep-search source verdict
 
 | Source | Verdict |
@@ -221,7 +248,9 @@ Downloader SHA/MD5 mismatch par file retain nahi karta. Ye sirf verified file ac
 | `arnav127/nsetick` | MIT-licensed parser/replay reference aur layout specs verify hue; NSE dataset khud include nahi. |
 | Quantsapp Order Flow | Second-by-second buyer/seller-initiated flow ka claim hai (28 Feb 2024+), lekin login/OTP aur provenance/license verify nahi hue; isliye is PR mein use nahi kiya. |
 | GDELT 2.0 raw events | Official, free/open, actual file aur 61-field schema verify hua; verified sample + mandatory-MD5 historical downloader add kiya. |
+| GDELT GEG GCNLAPI | Official article-level neural-sentiment schema aur public v3 file list verify hue; mandatory-MD5 loader/downloader + 1,647-row local sample add kiya. Global/random English coverage hai, complete NIFTY history nahi. |
 | NSE `fo_mktlots` CSV | Official latest/2019/2023 files verify hue; parser, expiry-month master aur pinned downloader add kiye. Effective-date history abhi complete nahi. |
+| NSE index lot-size circulars | FAOP56233/61415/64625/67372/70616 ke official PDFs, exact revisions, effective dates aur transition notes verify hue; pinned metadata catalog add kiya. Complete contract-level history abhi missing hai. |
 | NSE F&O market-activity ZIP | Official `opDDMMYYYY.csv` se `TRD_QTY / NO_OF_CONT` exact daily lot observations verify hue; SHA-256 verifier/parser add kiya. Raw files commit nahi kiye; har report ka hash verify karna zaroori. |
 | `ShabbirHasan1/NSE-Data` tick CSV | Actual files ka schema `timestamp,ltp,volume` hai; L2 bid/ask ya aggressor side nahi, isliye missing inputs ke liye use nahi kiya. |
 | NSE order-number aggressor research | arXiv method useful lead hai, lekin official FAO buy/sell field semantics passive/aggressive order ko uniquely define nahi karte; inferred side ko genuine aggressor data nahi mana. |
@@ -313,12 +342,12 @@ runner = Runner(..., entry_filter=entry_filter)
 ## Verification
 
 ```bash
-python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size -v
-python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_gdelt_geg tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master tests.test_bot2_nse_lot_size tests.test_bot2_nse_circular_sources -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/gdelt_geg.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/nse_lot_size.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 47 passed. Full suite: 177 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV aur GDELT ZIP bhi pinned-hash smoke tests mein verify hue; ye sample-derived backtest result nahi hai.
+Focused tests: 55 passed. Full suite: 189 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; official NSE lot-size CSV, GDELT ZIP, GDELT GEG sample (1,647 rows) aur five NSE circular PDFs bhi pinned-hash smoke tests mein verify hue; ye sample-derived backtest result nahi hai.
 
 ## Data limitation / next input needed
 
-Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain, complete effective-date history nahi. GDELT downloader har file ka verified MD5 mangta hai; added sample sirf ek 15-minute global update hai, complete timestamped NIFTY news history nahi. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.
+Genuine historical L2/order-flow columns populate karne ke liye abhi bhi approved NSE/broker order+trade dataset aur explicit market initiation data chahiye. Official NSE public sample local format verification ke liye use ho sakta hai, lekin ready-made L2 ya aggressor data nahi hai. Official market-lot CSV files verified dates tak lot-size acquisition dete hain; naya circular catalog five index-derivative revisions verify karta hai, lekin complete contract-level effective-date history abhi missing hai. GDELT v2 downloader har file ka verified MD5 mangta hai; added v2 sample sirf ek 15-minute global update hai. GEG loader article-level score aur entities preserve karta hai, lekin source global/random English coverage hai aur complete timestamped NIFTY news history nahi deta. Is change ka purpose optional infrastructure, verified source mapping, raw decoding, acquisition aur verification hai; ye profit/win-rate guarantee ya complete genuine historical backtest result nahi deta.
