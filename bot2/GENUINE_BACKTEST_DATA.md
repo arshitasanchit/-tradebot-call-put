@@ -176,6 +176,7 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 - `tejhq/indian-markets` — survivorship-bias-free universe
 - `sajal101agrawal/nse-options-last-5-years` — 5 years options with IV
 - `niftytrader.in` — past option chain data
+- **unfluke.in** — 1-min candles since 2023, free tier available, paid plans
 
 ### Guides
 - Data quality: https://elitealgo.in/nse-historical-options-data/
