@@ -11,7 +11,7 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **Instruments:** NIFTY, BANKNIFTY, SENSEX options (CE/PE)
 - **Fields:** date, timestamp, underlying, expiry, strike, option_type, OHLC, volume, OI, settle_price, source, granularity
 - **Sources:** upstox_expired, nse_bhavcopy, kotak_live
-- **Granularity:** 1min + 1d
+- **Granularity:** 1min + 1d (purana data EOD ho sakta hai)
 - **Link:** https://huggingface.co/datasets/Pavan2pk/nse-options-intraday
 
 #### `artist-23/nifty-options-data` — HuggingFace
@@ -36,7 +36,7 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 
 #### Zenodo: Nifty spot, futures and options 1-minute 2017–2020
 - **Coverage:** Nifty spot + futures + **options**, **1-minute, 2017–2020**
-- **Type:** Trade data (real trades)
+- **Type:** Trade data (real trades), 311.9 MB zip
 - **Link:** https://zenodo.org/records/10899828
 
 #### Kaggle: `vivek603/stock-market-data` — BANKNIFTY Options
@@ -44,6 +44,19 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **Format:** CSV
 - **Fields:** Ticker, Date, Time, OHLC, Volume, OI
 - **Link:** https://www.kaggle.com/datasets/vivek603/stock-market-data
+
+#### MarketCalls: NSE F&O Data Dump 2001–2010
+- **Coverage:** NSE F&O (futures + options), **2001–2010**
+- **Files:** NIFTY_FNO_2001-2010.db (65.6 MB), yearly zips 2001-2009
+- **Source:** Rajandran R (OpenAlgo creator)
+- **Link:** https://www.marketcalls.in/database/backtesters-download-nse-futures-options-historical-data-dump-for-2001-2010.html
+- **Note:** Granularity verify karni padegi
+
+#### TradeCatcher: Free NIFTY/BANKNIFTY Weekly Options
+- **Coverage:** NIFTY + BANKNIFTY weekly options (2013+)
+- **Type:** Trading terminal se extracted, manual backtest ke liye
+- **Caveat:** Data mein small errors ho sakte hain, expiry-wise cleaning zaroori
+- **Link:** https://tradecatcher.blogspot.com/p/options-ieod.html
 
 ### 1-min Spot/Index Data (underlying prices ke liye)
 
@@ -53,6 +66,12 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **License:** **MIT**
 - **Fields:** symbol, timestamp, OHLC, volume, OI
 - **Link:** https://huggingface.co/datasets/xxparthparekhxx/indian-stock-market-minute-data
+
+#### `sandeepkapri/BankNifty-Data` — GitHub
+- **Coverage:** BANKNIFTY **1-minute**, **2015-01-09 → 2026-04-22**
+- **Also:** 15m, 1h, 1d intervals
+- **License:** See LICENSE file
+- **Link:** https://github.com/sandeepkapri/BankNifty-Data
 
 #### `olo-founder/olo-ai-training-data-nse-min-candle` — GitHub
 - **Coverage:** NSE stocks + indices **1-minute OHLCV**, **Nov 2024 → Aug 2026**
@@ -94,9 +113,15 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **Link:** https://huggingface.co/datasets/tejhq/indian-markets
 
 #### `sajal101agrawal/nse-options-last-5-years` — GitHub
-- **Coverage:** 5 years NSE options with IV, RV, earnings dates
-- **Includes:** bhavcopy, backtest scripts
+- **Coverage:** 5 years NSE options with IV, RV, earnings dates, 60M+ contract rows
+- **Includes:** bhavcopy, backtest scripts, self-hosted option chain DB
 - **Link:** https://github.com/sajal101agrawal/nse-options-last-5-years
+
+#### niftytrader.in — NSE Option Historical Data
+- **Coverage:** Past option chain with strike-wise OI, volume, IV, LTP, bid-ask
+- **Instruments:** Nifty 50, Bank Nifty, FinNifty, MidCap Select, all F&O stocks
+- **Access:** Sign-in required for live data (demo visible)
+- **Link:** https://www.niftytrader.in/nse-option-historical-data
 
 ### Broker APIs (account chahiye, keys yahan share mat karna)
 
