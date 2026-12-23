@@ -94,7 +94,9 @@ def _trade_side(trade: Mapping) -> str:
                 return "sell"
             raise ValueError("invalid buyer_initiated value")
         return "buy" if bool(value) else "sell"
-    raise ValueError("trade needs explicit aggressor_side or buyer_initiated")
+    raise ValueError(
+        "trade needs explicit aggressor_side or buyer_initiated; order_side is not market initiation"
+    )
 
 
 def order_flow_features(
@@ -183,7 +185,7 @@ def news_features(
             score = _number(item["sentiment"], "news sentiment")
             if not -1.0 <= score <= 1.0:
                 raise ValueError("news sentiment must be between -1 and 1")
-            sources.add("provided")
+            sources.add(str(item.get("sentiment_source") or "provided"))
         elif allow_lexicon_proxy:
             text = " ".join(str(item.get(key, "")) for key in ("title", "text", "description"))
             score = lexicon_sentiment(text)
@@ -314,6 +316,12 @@ class MicrostructureEntryFilter:
         if config.min_book_imbalance is not None:
             snapshot = self.order_book_provider(as_of) if self.order_book_provider else None
             if snapshot is None:
+                return False
+            try:
+                snapshot_timestamp = _utc(snapshot["timestamp"])
+            except (KeyError, TypeError, ValueError):
+                return False
+            if snapshot_timestamp > as_of:
                 return False
             features = order_book_features(snapshot)
             if not self._allowed(direction, features["bid_ask_imbalance"], config.min_book_imbalance):
