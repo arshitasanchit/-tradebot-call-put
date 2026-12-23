@@ -70,6 +70,14 @@
           "license": "CC BY-NC-SA 4.0",
           "issue": "Non-commercial, 2015 BANKNIFTY interpolation",
           "url": "https://www.kaggle.com/datasets/nishanthsalian/indian-stock-index-1minute-data-2008-2020"
+        },
+        {
+          "name": "shreyashautomation/nifty50-1min-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2021-2026",
+          "license": "MIT",
+          "url": "https://www.kaggle.com/datasets/shreyashautomation/nifty50-1min-data"
         }
       ]
     },

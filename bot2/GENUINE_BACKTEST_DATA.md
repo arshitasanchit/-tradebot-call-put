@@ -37,6 +37,12 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 - **License:** MIT
 - **Link:** https://github.com/aeron7/nifty-banknifty-intraday-data
 
+#### Kaggle: `shreyashautomation/nifty50-1min-data`
+- **Coverage:** Nifty 50 stocks **1-minute OHLCV**, **2021–2026** (5 years)
+- **License:** **MIT**
+- **Format:** Per-stock CSV files
+- **Link:** https://www.kaggle.com/datasets/shreyashautomation/nifty50-1min-data
+
 #### Kaggle: `nishanthsalian/indian-stock-index-1minute-data-2008-2020`
 - **Coverage:** NIFTY (2008→) + BANKNIFTY (2010→) **1-minute OHLC**, **2008–2020**
 - **Source:** tradingtuitions.com
