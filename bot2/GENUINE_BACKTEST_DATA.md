@@ -37,6 +37,13 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 - **License:** MIT
 - **Link:** https://github.com/aeron7/nifty-banknifty-intraday-data
 
+#### Kaggle: `nishanthsalian/indian-stock-index-1minute-data-2008-2020`
+- **Coverage:** NIFTY (2008→) + BANKNIFTY (2010→) **1-minute OHLC**, **2008–2020**
+- **Source:** tradingtuitions.com
+- **License:** CC BY-NC-SA 4.0 (non-commercial)
+- **Caveat:** 2015 BANKNIFTY mein interpolation ki gayi hai
+- **Link:** https://www.kaggle.com/datasets/nishanthsalian/indian-stock-index-1minute-data-2008-2020
+
 ### EOD Options Data (daily only)
 
 #### NSE F&O bhavcopy/archives
@@ -88,6 +95,11 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 - **Coverage:** BANKNIFTY options, **2021 → present**
 - **Issue:** Provenance unknown
 - **Link:** https://www.kaggle.com/datasets/vivek603/stock-market-data
+
+#### `debaonline4u/NSE-Data` — GitHub
+- **Coverage:** Nifty 50 + NSE Next 50 stocks/indices, **1-min to daily**, 6.5 GB
+- **Format:** Google Drive link
+- **Issue:** Provenance unclear ("I found this data in the drive")
 
 ---
 
