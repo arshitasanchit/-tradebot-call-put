@@ -28,6 +28,16 @@ Ye list un data sources ki hai jo **verify hue hain** ya **official/licensed sou
 - **Status:** free, official exchange data
 - **Download:** https://www.nseindia.com/reports-and-data
 
+### `orgalpha/Datasets` — HuggingFace (NSE bhavcopy in Parquet!)
+- **Source:** Official NSE F&O bhavcopy (daily settlement files)
+- **Coverage:** **2001-06-04 → 2026-11-20**, 6,298 trading days, **181M rows**
+- **Type:** Index options (NIFTY, BANKNIFTY) + all stock options
+- **Format:** Parquet (one file per year) — easy to load with pandas
+- **Columns:** date, symbol, instrument, expiry, strike, option_type, OHLC, settle, OI, chg_oi, contracts, turnover, underlying, lot_size
+- **Access:** Public but requires accepting HF conditions (login needed)
+- **Limitation:** EOD data only, no intraday
+- **Link:** https://huggingface.co/datasets/orgalpha/Datasets
+
 ## 3. Free 1-minute spot/futures data (options nahi)
 
 ### `aeron7/nifty-banknifty-intraday-data` — GitHub
@@ -46,6 +56,7 @@ Ye list un data sources ki hai jo **verify hue hain** ya **official/licensed sou
 ## 4. Broker API — account required (keys/tokens yahan share mat karna)
 
 Detailed comparison: https://indfolio.com/blog/nse-historical-data-free
+Data quality guide: https://elitealgo.in/nse-historical-options-data/
 
 | Broker | Cost | 1-min history | Expired F&O |
 |--------|------|---------------|-------------|
@@ -77,13 +88,14 @@ Detailed comparison: https://indfolio.com/blog/nse-historical-data-free
 - **Fyers Prime** — ₹499/month, 5+ years intraday, 7+ years expired F&O daily.
 - **Zerodha Kite** — ₹500/month, several years history.
 - **indianbroker.shop** — NIFTY options 1-min from 2020, Parquet/CSV, paid via UPI. Free sample (3 days) available.
+- **`QuantDev-stack/OptionVault`** — 300+ GB, NSE Options 2018→ 1-min with OHLC+VOL+OI+Greeks, NSE Cash 2018→, MCX 2023→. Paid dataset.
 - `djjain21` dataset — claims authorized-market-data-vendor source, **2015–2026**, full access paid.
 - `optionsdata.shop` / `expirydata.shop` — 1-minute options from **2020**, paid packs.
 
 ## Nishkarash
 
 - **Free verify hue 1-min options data:** `artist-23/nifty-options-data` (NIFTY 2020–2025, NSE cross-checked) + `rissin` (2024→2026, Upstox source).
-- **Free official long history:** NSE **EOD bhavcopy** (EOD only, 2001→).
+- **Free official long history (EOD):** NSE **EOD bhavcopy** (2001→) — seedha download ya `orgalpha/Datasets` Parquet format mein.
 - **Free 1-min spot/index:** `ShabbirHasan1/NSE-Data` (2017–2020, Alice Blue API, GPL-3.0) + `aeron7` (2012+, MIT).
 - **Free broker API (1-min):** Angel One (2016→), Upstox (2022→) — account chahiye, expired options nahi.
-- **10–20 years 1-min options data:** free public source nahi mila; **paid Dhan/Fyers/NSE vendor** zaroori.
+- **10–20 years 1-min options data:** free public source nahi mila; **paid Dhan/Fyers/OptionVault/NSE vendor** zaroori.
