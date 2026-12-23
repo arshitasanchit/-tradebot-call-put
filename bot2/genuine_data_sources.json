@@ -1,0 +1,256 @@
+{
+  "categories": {
+    "genuine": {
+      "description": "100% genuine - license + clear source, backtest ke liye safe",
+      "sources": [
+        {
+          "name": "xxparthparekhxx/indian-stock-market-minute-data",
+          "platform": "HuggingFace",
+          "type": "1-min spot",
+          "coverage": "2008-2026",
+          "rows": "969M",
+          "license": "MIT",
+          "url": "https://huggingface.co/datasets/xxparthparekhxx/indian-stock-market-minute-data"
+        },
+        {
+          "name": "sandeepkapri/BankNifty-Data",
+          "platform": "GitHub",
+          "type": "1-min spot",
+          "coverage": "2015-2026",
+          "license": "See LICENSE",
+          "url": "https://github.com/sandeepkapri/BankNifty-Data"
+        },
+        {
+          "name": "olo-founder/olo-ai-training-data-nse-min-candle",
+          "platform": "GitHub",
+          "type": "1-min spot",
+          "coverage": "2024-2026",
+          "size": "2.55 GB",
+          "license": "See LICENSE",
+          "url": "https://github.com/olo-founder/olo-ai-training-data-nse-min-candle"
+        },
+        {
+          "name": "ShabbirHasan1/NSE-Data",
+          "platform": "GitHub",
+          "type": "1-min spot",
+          "coverage": "2017-2020",
+          "source": "Alice Blue API",
+          "license": "GPL-3.0",
+          "url": "https://github.com/ShabbirHasan1/NSE-Data"
+        },
+        {
+          "name": "aeron7/nifty-banknifty-intraday-data",
+          "platform": "GitHub",
+          "type": "1-min spot+futures",
+          "coverage": "2012+",
+          "license": "MIT",
+          "url": "https://github.com/aeron7/nifty-banknifty-intraday-data"
+        },
+        {
+          "name": "NSE F&O bhavcopy",
+          "platform": "NSE Official",
+          "type": "EOD options",
+          "coverage": "2001-present",
+          "url": "https://www.nseindia.com/reports-and-data"
+        },
+        {
+          "name": "orgalpha/Datasets",
+          "platform": "HuggingFace",
+          "type": "EOD options",
+          "coverage": "2001-2026",
+          "rows": "181M",
+          "source": "NSE bhavcopy",
+          "url": "https://huggingface.co/datasets/orgalpha/Datasets"
+        },
+        {
+          "name": "nishanthsalian/indian-stock-index-1minute-data-2008-2020",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2008-2020",
+          "license": "CC BY-NC-SA 4.0",
+          "issue": "Non-commercial, 2015 BANKNIFTY interpolation",
+          "url": "https://www.kaggle.com/datasets/nishanthsalian/indian-stock-index-1minute-data-2008-2020"
+        },
+        {
+          "name": "shreyashautomation/nifty50-1min-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2021-2026",
+          "license": "MIT",
+          "url": "https://www.kaggle.com/datasets/shreyashautomation/nifty50-1min-data"
+        },
+        {
+          "name": "adityaghuse/nifty-1-minute-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2017-2022",
+          "url": "https://www.kaggle.com/datasets/adityaghuse/nifty-1-minute-data-from-mar-2017-to-may-2022"
+        }
+      ]
+    },
+    "partial": {
+      "description": "Partially genuine - verify karke use karo",
+      "sources": [
+        {
+          "name": "Pavan2pk/nse-options-intraday",
+          "platform": "HuggingFace",
+          "type": "options (mixed EOD+1min)",
+          "coverage": "2001-2026",
+          "rows": "259M",
+          "issue": "Mixed granularity",
+          "url": "https://huggingface.co/datasets/Pavan2pk/nse-options-intraday"
+        },
+        {
+          "name": "artist-23/nifty-options-data",
+          "platform": "HuggingFace",
+          "type": "1-min options",
+          "coverage": "2020-2025",
+          "rows": "34M",
+          "issue": "Last-bar anomaly",
+          "url": "https://huggingface.co/datasets/artist-23/nifty-options-data"
+        },
+        {
+          "name": "rissin/nse-options-intraday",
+          "platform": "HuggingFace",
+          "type": "1-min options",
+          "coverage": "2024-2026",
+          "issue": "License other",
+          "url": "https://huggingface.co/datasets/rissin/nse-options-intraday"
+        },
+        {
+          "name": "Ved-Aghera-15/dhan-nifty-sensex-options-1min",
+          "platform": "GitHub",
+          "type": "1-min options",
+          "coverage": "2021-2026",
+          "source": "DhanHQ API",
+          "issue": "No warranty",
+          "url": "https://github.com/Ved-Aghera-15/dhan-nifty-sensex-options-1min"
+        },
+        {
+          "name": "MarketCalls NSE F&O Dump",
+          "platform": "Website",
+          "type": "F&O dump",
+          "coverage": "2001-2010",
+          "issue": "Granularity unclear",
+          "url": "https://www.marketcalls.in/database/backtesters-download-nse-futures-options-historical-data-dump-for-2001-2010.html"
+        },
+        {
+          "name": "vivek603/stock-market-data",
+          "platform": "Kaggle",
+          "type": "BANKNIFTY options",
+          "coverage": "2021-present",
+          "issue": "Provenance unknown",
+          "url": "https://www.kaggle.com/datasets/vivek603/stock-market-data"
+        },
+        {
+          "name": "debaonline4u/NSE-Data",
+          "platform": "GitHub/Google Drive",
+          "type": "1-min spot",
+          "coverage": "20 years",
+          "size": "6.5 GB",
+          "issue": "Provenance unclear, Google Drive link",
+          "url": "https://github.com/debaonline4u/NSE-Data"
+        },
+        {
+          "name": "darshshah1010/nifty50-f-and-o-historical-data-filtered",
+          "platform": "Kaggle",
+          "type": "EOD F&O (stocks)",
+          "coverage": "2015-2025",
+          "issue": "EOD only, not 1-min",
+          "url": "https://www.kaggle.com/datasets/darshshah1010/nifty50-f-and-o-historical-data-filtered"
+        },
+        {
+          "name": "debashis74017/nifty-50-minute-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2015-2026",
+          "issue": "Provenance questionable (internet + GDrive)",
+          "url": "https://www.kaggle.com/datasets/debashis74017/nifty-50-minute-data"
+        },
+        {
+          "name": "debashis74017/nifty-bank-minute-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2015-2022",
+          "issue": "Provenance questionable",
+          "url": "https://www.kaggle.com/datasets/debashis74017/nifty-bank-minute-data"
+        },
+        {
+          "name": "SantoshSrinivas79/NSE-FNO-Data-bank",
+          "platform": "GitHub",
+          "type": "EOD F&O bhavcopy",
+          "coverage": "Validated daily",
+          "issue": "EOD only, not 1-min",
+          "url": "https://github.com/SantoshSrinivas79/NSE-FNO-Data-bank"
+        },
+        {
+          "name": "debashis74017/stock-market-data-nifty-50-stocks-1-min-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "Nifty 100 stocks",
+          "issue": "Provenance questionable (internet)",
+          "url": "https://www.kaggle.com/datasets/debashis74017/stock-market-data-nifty-50-stocks-1-min-data"
+        }
+      ]
+    },
+    "not_genuine": {
+      "description": "Not genuine - avoid for strict backtest",
+      "sources": [
+        {
+          "name": "Zenodo 2017-2020",
+          "issue": "Page verify nahi hua",
+          "url": "https://zenodo.org/records/10899828"
+        },
+        {
+          "name": "TradeCatcher",
+          "issue": "Errors ho sakte hain",
+          "url": "https://tradecatcher.blogspot.com/p/options-ieod.html"
+        },
+        {
+          "name": "manishbaliii/nifty-options-data",
+          "issue": "No license/source",
+          "url": "https://huggingface.co/datasets/manishbaliii/nifty-options-data"
+        },
+        {
+          "name": "nathamlan2020-create/nsedata",
+          "issue": "Survivorship bias",
+          "url": "https://github.com/nathamlan2020-create/nsedata"
+        },
+        {
+          "name": "thetrademarkk/india-index-options-1m",
+          "issue": "CC-BY-NC-4.0 educational only",
+          "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m"
+        },
+        {
+          "name": "djjain21/NSE-Futures-Options",
+          "issue": "Paid, sample free",
+          "url": "https://github.com/djjain21/NSE-Futures-Options-F-O-Historical-Dataset-1minute-from-2015-2026"
+        },
+        {
+          "name": "Optiondatashop",
+          "issue": "1 day sample only",
+          "url": "https://huggingface.co/datasets/Optiondatashop/nifty-options-1min-historical-data"
+        }
+      ]
+    }
+  },
+  "info_only": {
+    "broker_apis": [
+      {"name": "Angel One", "cost": "Free", "history": "2016+", "expired_fo": false},
+      {"name": "Upstox", "cost": "Free", "history": "2022+", "expired_fo": "Plus only"},
+      {"name": "Fyers Standard", "cost": "Free", "history": "1 year", "expired_fo": "Daily 2 years"},
+      {"name": "Dhan", "cost": "₹499/mo", "history": "5 years", "expired_fo": "ATM±10"},
+      {"name": "Zerodha", "cost": "₹500/mo", "history": "Several years", "expired_fo": "Futures daily"}
+    ],
+    "paid_sources": [
+      {"name": "Dhan Data APIs", "cost": "₹499/month"},
+      {"name": "QuantDev-stack/OptionVault", "size": "300+ GB", "coverage": "2018+"},
+      {"name": "indianbroker.shop", "coverage": "2020+"},
+      {"name": "NSE Data & Analytics", "type": "Official paid"}
+    ],
+    "guides": [
+      {"name": "EliteAlgo Data Quality", "url": "https://elitealgo.in/nse-historical-options-data/"},
+      {"name": "Indfolio Broker Comparison", "url": "https://indfolio.com/blog/nse-historical-data-free"}
+    ]
+  }
+}
