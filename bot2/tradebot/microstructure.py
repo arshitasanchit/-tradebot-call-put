@@ -119,6 +119,14 @@ def order_flow_features(
         quantity = _number(trade.get("quantity", trade.get("size")), "trade quantity")
         if quantity <= 0:
             raise ValueError("trade quantity must be positive")
+        quantity_unit = trade.get("quantity_unit")
+        if quantity_unit == "lots":
+            lot_size = _number(trade.get("lot_size"), "lot size")
+            if lot_size <= 0 or lot_size != int(lot_size):
+                raise ValueError("lot size must be a positive integer")
+            quantity *= lot_size
+        elif quantity_unit not in (None, "shares"):
+            raise ValueError("trade quantity_unit must be shares or lots")
         side = _trade_side(trade)
         signed_quantity = quantity if side == "buy" else -quantity
         cumulative_delta += signed_quantity

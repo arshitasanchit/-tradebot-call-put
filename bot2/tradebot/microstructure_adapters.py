@@ -5,6 +5,8 @@ import re
 from datetime import datetime, timedelta, timezone
 from typing import Iterable, Mapping
 
+from .contract_master import ContractLotSizeMaster
+
 
 _INDIA_TIME = timezone(timedelta(hours=5, minutes=30))
 _GDELT_COMPACT = re.compile(r"^\d{14}$")
@@ -292,20 +294,58 @@ def _nse_option_fields(record) -> dict:
     return {key: value for key, value in fields.items() if value is not None}
 
 
+def _nse_contract_for_lot_size(record) -> dict:
+    contract = _nse_option_fields(record)
+    contract["strike"] = _nse_price(
+        record, ("Strike Price", "strike_price"), ("strike",)
+    )
+    record_date = _get(record, "trade_date", "Trade Date", "trade_date_iso")
+    if record_date is not None:
+        contract["trade_date"] = record_date
+    return contract
+
+
 def _validate_quantity_unit(quantity_unit: str) -> str:
     if quantity_unit not in ("shares", "lots"):
         raise ValueError("quantity_unit must be shares or lots")
     return quantity_unit
 
 
+def _validate_nse_lot_master(quantity_unit: str, contract_master) -> None:
+    if quantity_unit == "lots" and not isinstance(
+        contract_master, ContractLotSizeMaster
+    ):
+        raise ValueError("NSE lots require a ContractLotSizeMaster with dated lot sizes")
+
+
+def _nse_lot_details(record, quantity_unit: str, contract_master, trade_date):
+    if quantity_unit != "lots":
+        return None
+    return contract_master.details(_nse_contract_for_lot_size(record), trade_date)
+
+
+def _nse_add_lot_metadata(record: dict, details) -> None:
+    if details is None:
+        return
+    record["lot_size"] = details["lot_size"]
+    record["lot_size_source"] = details["lot_size_source"]
+    record["lot_size_trade_date"] = details["trade_date"].isoformat()
+
+
 def order_flow_from_nse_fao_trades(
     trades: Iterable[Mapping],
     epoch_timezone,
     quantity_unit: str,
+    *,
+    contract_master=None,
+    trade_date=None,
 ) -> list[dict]:
     quantity_unit = _validate_quantity_unit(quantity_unit)
+    _validate_nse_lot_master(quantity_unit, contract_master)
     result = []
     for trade in trades:
+        details = _nse_lot_details(trade, quantity_unit, contract_master, trade_date)
+        lot_size = details["lot_size"] if details else 1
         record = {
             "timestamp": _nse_timestamp(trade, epoch_timezone),
             "quantity": _nse_quantity(
@@ -313,10 +353,12 @@ def order_flow_from_nse_fao_trades(
                 ("Trade Quantity", "trade_quantity"),
                 ("quantity", "size"),
                 "trade quantity",
-            ),
-            "quantity_unit": quantity_unit,
+            )
+            * lot_size,
+            "quantity_unit": "shares" if details else quantity_unit,
             "source": "nse_fao_historical_trades",
         }
+        _nse_add_lot_metadata(record, details)
         price = _nse_price(trade, ("Trade Price", "trade_price"), ("price",))
         strike = _nse_price(trade, ("Strike Price", "strike_price"), ("strike",))
         if price is not None:
@@ -367,14 +409,20 @@ def order_events_from_nse_fao(
     orders: Iterable[Mapping],
     epoch_timezone,
     quantity_unit: str,
+    *,
+    contract_master=None,
+    trade_date=None,
 ) -> list[dict]:
     quantity_unit = _validate_quantity_unit(quantity_unit)
+    _validate_nse_lot_master(quantity_unit, contract_master)
     result = []
     for order in orders:
         side = _get(order, "Buy / Sell Indicator", "buy_sell_indicator", "order_side")
         activity = _get(order, "Activity Type", "activity_type")
         if side is None or activity is None:
             raise ValueError("NSE order event needs side and activity type")
+        details = _nse_lot_details(order, quantity_unit, contract_master, trade_date)
+        lot_size = details["lot_size"] if details else 1
         record = {
             "timestamp": _nse_timestamp(order, epoch_timezone, order=True),
             "order_id": _get(order, "Order Number", "order_number", "order_id"),
@@ -390,10 +438,12 @@ def order_events_from_nse_fao(
                 ),
                 ("quantity", "size"),
                 "order quantity",
-            ),
-            "quantity_unit": quantity_unit,
+            )
+            * lot_size,
+            "quantity_unit": "shares" if details else quantity_unit,
             "source": "nse_fao_historical_orders",
         }
+        _nse_add_lot_metadata(record, details)
         if record["order_id"] is None:
             raise ValueError("NSE order event needs order number")
         price = _nse_price(
@@ -405,11 +455,16 @@ def order_events_from_nse_fao(
         if strike is not None:
             record["strike"] = strike
         disclosed = _get(order, "Volume Disclosed", "volume_disclosed")
+        disclosed_value = (
+            _number(disclosed, "disclosed quantity")
+            if disclosed is not None
+            else None
+        )
+        if disclosed_value is not None and details:
+            disclosed_value *= lot_size
         optional = {
             "price": price,
-            "disclosed_quantity": _number(disclosed, "disclosed quantity")
-            if disclosed is not None
-            else None,
+            "disclosed_quantity": disclosed_value,
             "trigger_price": _nse_price(
                 order,
                 ("Trigger Price", "trigger_price"),

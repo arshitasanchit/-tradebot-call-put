@@ -13,6 +13,7 @@ Is update mein Upstox/NSE/GDELT source adapters, NSE full/trim fixed-width decod
 - `bot2/tradebot/gdelt_v2.py` — GDELT 2.0 61-column schema, raw ZIP/CSV loader, MD5 check aur AvgTone mapping.
 - `bot2/tradebot/nse_decoder.py` — NSE full/trim FAO fixed-width order/trade decoders with explicit specification version and quantity units.
 - `bot2/tradebot/nse_sample.py` — pinned official NSE sample ZIP SHA-256/size/member verification, local download, aur ZIP stream decoder; raw sample commit nahi hota.
+- `bot2/tradebot/contract_master.py` — dated contract-identity/lot-size master; explicit exchange trade date ke saath NSE lots ko shares mein convert karta hai, default lot size nahi.
 - `bot2/tradebot/backtest.py` — optional `entry_filter` callback; `None` par existing baseline unchanged.
 - `bot2/tradebot/runner.py` — optional paper/live `entry_filter` callback; `None` par existing behavior unchanged.
 
@@ -110,6 +111,28 @@ Raw ZIP/extracted records aur sample-derived output is repo mein commit nahi kiy
 
 Ye sample order/trade messages deta hai, ready-made L2 snapshots ya explicit market-wide aggressor side nahi. Isse complete L2 replay ya NIFTY backtest coverage claim nahi ki jayegi; sample ke timestamps/symbols bhi backtest se pehle quality-check hone chahiye.
 
+### Dated contract lot-size conversion
+
+v1.19 mein derivative volumes lots/contract units ho sakte hain. Unhe shares mein convert karne ke liye approved contract master ke dated rows chahiye; koi default NIFTY/BANKNIFTY lot size assume nahi kiya jata.
+
+```python
+from tradebot.contract_master import ContractLotSizeMaster
+from tradebot.microstructure_adapters import order_flow_from_nse_fao_trades
+
+master = ContractLotSizeMaster(approved_contract_master_rows)
+converted = order_flow_from_nse_fao_trades(
+    rows,
+    epoch_timezone,
+    "lots",
+    contract_master=master,
+    trade_date=exchange_trade_date,
+)
+```
+
+Har master row mein canonical `symbol`, `instrument`, `expiry`, rupees `strike`, `option_type`, positive integer `lot_size`, `effective_from`, optional `effective_to`, aur source label hona chahiye. Official NSE `Strike Price` paise ko rupees mein normalize kiya jata hai. `trade_date` explicit exchange date ya record ka `trade_date` field hona chahiye; UTC timestamp se date infer nahi ki jati. Quantity aur disclosed quantity dono shares mein convert hote hain, saath mein `lot_size`, `lot_size_source`, `lot_size_trade_date` metadata bhi rehta hai. Missing, future-only, ya overlapping/ambiguous mapping par error aata hai.
+
+`order_flow_features` ab `quantity_unit="lots"` wale trade ko explicit valid `lot_size` ke bina reject karta hai; unconverted lots ko shares ke saath aggregate nahi kiya ja sakta.
+
 ### GDELT DOC 2.0
 
 Official background: [GDELT DOC 2.0 API](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/).
@@ -169,11 +192,12 @@ snapshot = {
 {
     "timestamp": "2026-01-05T10:00:00+05:30",
     "quantity": 100,
+    "quantity_unit": "shares",
     "aggressor_side": "buy",
 }
 ```
 
-`buyer_initiated: true/false` bhi accepted hai. `order_side` alone kaafi nahi hai; OHLCV se buyer/seller side infer nahi ki jati.
+`buyer_initiated: true/false` bhi accepted hai. `order_side` alone kaafi nahi hai; OHLCV se buyer/seller side infer nahi ki jati. Quantity shares mein honi chahiye; lots ke liye dated contract-master conversion zaroori hai.
 
 ### News
 
@@ -234,11 +258,11 @@ runner = Runner(..., entry_filter=entry_filter)
 ## Verification
 
 ```bash
-python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder tests.test_bot2_nse_sample -v
-python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
+python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 tests.test_bot2_nse_decoder tests.test_bot2_nse_sample tests.test_bot2_contract_master -v
+python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/contract_master.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 36 passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; ye sample-derived backtest result nahi hai.
+Focused tests: 42 passed. Full suite: 172 passed, 5 subtests passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; ye sample-derived backtest result nahi hai.
 
 ## Data limitation / next input needed
 
