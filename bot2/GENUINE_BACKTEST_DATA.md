@@ -1,8 +1,8 @@
 # Genuine Data for Backtesting — Indian Bot 2
 
-Ye list un data sources ki hai jo research ke baad **genuine/real market data** ke liye mile hain. Har source ke coverage, granularity aur caveats likhe hain. Sirf real data, fantasy nahi.
+Ye list un data sources ki hai jo **verify hue hain** ya **official/licensed source** se aate hain. Har source ke coverage, granularity aur caveats likhe hain. Sirf real data, fantasy nahi.
 
-## 1. Free public 1-minute options data
+## 1. Free public 1-minute options data (verify hue)
 
 ### `artist-23/nifty-options-data` — HuggingFace
 - **Coverage:** NIFTY options **1-minute**, **2020-12-29 → 2025-12-26** (~5 years)
@@ -20,12 +20,6 @@ Ye list un data sources ki hai jo research ke baad **genuine/real market data** 
 - **Caveats:** license `other`; Upstox intraday rows mein `oi`/`settle_price` NaN; redistribute source providers' terms ke according.
 - **Link:** https://huggingface.co/datasets/rissin/nse-options-intraday
 
-### `manishbaliii/nifty-options-data` — HuggingFace
-- **Coverage:** NIFTY options **1-minute**, **2024-10-03 → 2026-09-22**
-- **Fields:** timestamp (IST), trading_symbol, option_type (CE/PE), strike, OHLC, volume, OI, ~19.25M rows
-- **Source note:** appears Upstox expired-options data; source/license card not documented, isliye 100% official claim nahi kar sakta.
-- **Link:** https://huggingface.co/datasets/manishbaliii/nifty-options-data
-
 ## 2. Official free long-history data (EOD only)
 
 ### NSE F&O bhavcopy/archives
@@ -41,12 +35,6 @@ Ye list un data sources ki hai jo research ke baad **genuine/real market data** 
 - **Note:** options data nahi hai; sirf spot/futures backtest ke liye.
 - **Link:** https://github.com/aeron7/nifty-banknifty-intraday-data
 
-### `nathamlan2020-create/nsedata` — GitHub
-- **Coverage:** Nifty 50 index **1-minute from Zerodha Kite, 2015–2026** (2,916 trading days, ~1.09M candles); 33 Nifty 50 stocks **1-minute from Zerodha Kite, 2015–2026** (~1.08M candles each, no gaps, not split-adjusted)
-- **Also:** daily NSE 500 stocks 2005–2026, all NSE mainboard stocks to 2026, US stocks 2000–2026
-- **Caveats:** survivorship bias (delisted companies missing), Yahoo corporate-action issues possible; license not specified; **options data nahi hai**.
-- **Link:** https://github.com/nathamlan2020-create/nsedata
-
 ## 4. Broker API — account required (keys/tokens yahan share mat karna)
 
 ### Angel One SmartAPI
@@ -54,8 +42,10 @@ Ye list un data sources ki hai jo research ke baad **genuine/real market data** 
 - **Limitation:** **expired F&O contracts ka historical data available nahi** hai; current/live contracts ke liye hi use ho sakta hai.
 - **Docs:** https://smartapi.angelone.in/docs/MarketData
 
-## 5. Not fully genuine / strict proof ke liye avoid
+## 5. Not verified / strict proof ke liye avoid
 
+- `manishbaliii/nifty-options-data` — source/license document nahi, unverified third-party data.
+- `nathamlan2020-create/nsedata` — survivorship bias, license nahi, options data nahi.
 - `thetrademarkk/india-index-options-1m` — **CC-BY-NC-4.0, educational use only**, partial coverage, as-is/no warranty.
 - CloudTraderPro / ShoonyaTrader — **AS-IS, no warranty** samples; audit zaroori.
 - OpenChart — direct API tests empty aaye; reliable confirm nahi hua.
@@ -70,6 +60,6 @@ Ye list un data sources ki hai jo research ke baad **genuine/real market data** 
 
 ## Nishkarash
 
-- **Free genuine-ish 1-min options data:** `artist-23/nifty-options-data` (NIFTY 2020–2025) + `rissin` (2024→2026) + `manishbaliii/nifty-options-data` (2024–2026).
+- **Free verify hue 1-min options data:** `artist-23/nifty-options-data` (NIFTY 2020–2025, NSE cross-checked) + `rissin` (2024→2026, Upstox source).
 - **Free official long history:** NSE **EOD bhavcopy** (EOD only).
 - **10–20 years 1-min options data:** free public source nahi mila; **paid NSE/authorized vendor** zaroori.
