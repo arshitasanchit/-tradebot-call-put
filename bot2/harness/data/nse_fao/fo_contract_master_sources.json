@@ -1,0 +1,63 @@
+{
+  "dataset": "NSE F&O contract master CSV.GZ lot sizes",
+  "raw_files_committed": false,
+  "source_url_pattern": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_{DDMMYYYY}.csv.gz",
+  "source_reference": "https://www.nseindia.com/all-reports-derivatives",
+  "format": "GZIP CSV; verified files have 150 columns including FinInstrmNm, TckrSymb, XpryDt, StrkPric, OptnTp, MinLot, NewBrdLotQty and DelFlg",
+  "specification": {
+    "url": "https://nsearchives.nseindia.com/web/mediaattachment/2026-08/NSE-Masters_Data-v1.10_20260814161753.pdf",
+    "size_bytes": 1073633,
+    "sha256": "6aef495427c6acf01168b247026f4e91a6aa3a2d5ff8585494e35593c896ec1f",
+    "verified_rules": "Time fields are seconds from midnight 1980-01-01; FO prices are paise; futures strike is -1; NewBrdLotQty is board-lot quantity."
+  },
+  "circular": {
+    "id": "FAOP61157",
+    "url": "https://nsearchives.nseindia.com/content/circulars/FAOP61157.pdf",
+    "size_bytes": 101016,
+    "sha256": "0cd65b415df4079108cea8fe0346b2c8e8599c6d2954c1d92c85368bfd31580b",
+    "circular_date": "2024-03-15",
+    "effective_date": "2024-04-15",
+    "note": "fo_mktlots.csv and Qtyfreeze.csv were discontinued; NSE_FO_contract_ddmmyyyy.csv.gz is the alternate contract file."
+  },
+  "verified_examples": [
+    {
+      "snapshot_date": "2024-04-15",
+      "url": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_15042024.csv.gz",
+      "size_bytes": 1796591,
+      "sha256": "7bf691f7987dd18741f37aa9cb73b2804de0bb407944a9babefcc891fcd976cb",
+      "raw_rows": 81790,
+      "placeholder_rows_excluded": 372,
+      "nsetest_rows_excluded": 18,
+      "parsed_contract_rows": 81400
+    },
+    {
+      "snapshot_date": "2024-06-28",
+      "url": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_28062024.csv.gz",
+      "size_bytes": 1808975,
+      "sha256": "9caf4039426144731abadb71e33e9998742045a38df64f799197e2e880ec4d5d",
+      "raw_rows": 86999,
+      "placeholder_rows_excluded": 9674,
+      "nsetest_rows_excluded": 18,
+      "parsed_contract_rows": 77307
+    },
+    {
+      "snapshot_date": "2024-08-29",
+      "url": "https://nsearchives.nseindia.com/content/fo/NSE_FO_contract_29082024.csv.gz",
+      "size_bytes": 1907112,
+      "sha256": "1c7625e4f5cec2407da337cbed68aaccd277a2c7f2c233ffc151ae1b4936b3df",
+      "raw_rows": 106040,
+      "placeholder_rows_excluded": 27103,
+      "nsetest_rows_excluded": 18,
+      "parsed_contract_rows": 78919
+    }
+  ],
+  "cross_check": {
+    "snapshot_date": "2024-08-29",
+    "overlapping_contracts_with_udiff": 24663,
+    "lot_size_mismatches": 0,
+    "udiff_source": "udiff_bhavcopy_sources.json"
+  },
+  "coverage_note": "Verified official files span 2024-04-15, 2024-06-28 and 2024-08-29, including both sides of the UDiFF cutover. The 2024-04-14, 2023-04-15 and 2015-04-01 URL probes returned 404. This does not prove complete history before 2024-04-15, every trading date, or every contract/day. Each file hash, snapshot date and source-verified epoch timezone must be checked independently.",
+  "parser": "tradebot.nse_fo_contract requires snapshot_date and epoch_timezone. It decodes the NSE 1980 epoch and paise strikes, excludes placeholder and NSETEST rows, rejects deleted/invalid/duplicate rows, and emits rows valid only for the snapshot date. PrtdToTrad is retained as metadata, not used as an eligibility filter because verified futures rows can have value 0.",
+  "distribution_note": "Raw NSE GZIP/CSV and specification PDFs are intentionally not committed; use the official source and its terms."
+}

@@ -1,0 +1,32 @@
+{
+  "dataset": "Times of India News Headlines",
+  "raw_files_committed": false,
+  "license": "CC0-1.0",
+  "license_basis": "Hugging Face dataset card and API metadata",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "dataset_url": "https://huggingface.co/datasets/community-datasets/times_of_india_news_headlines",
+  "metadata_api": "https://huggingface.co/api/datasets/community-datasets/times_of_india_news_headlines",
+  "official_doi": "https://doi.org/10.7910/DVN/DPQMQH",
+  "card_reported_coverage": {
+    "start": "2001-01-01",
+    "end": "mid-2020 (dataset-card wording; exact maximum date not independently measured)",
+    "examples": 3297173,
+    "dataset_size_bytes": 260939306
+  },
+  "schema": [
+    "publish_date (yyyyMMdd, day precision)",
+    "headline_category",
+    "headline_text"
+  ],
+  "access_status": "Metadata verified; raw CSV not downloaded. The HF loader script requires manual download from Harvard Dataverse. Dataverse API/datafile requests from this sandbox returned HTTP 403; no access-control bypass was attempted.",
+  "parser": "tradebot.times_of_india_headlines iterates a user-supplied header or headerless three-column CSV, optionally verifies SHA-256, filters inclusive dates/keywords, and preserves day precision.",
+  "limitations": [
+    "No exact publication timestamp; timestamp is emitted as null with timestamp_basis=day.",
+    "Headlines only, no article body.",
+    "No sentiment labels; sentiment is emitted as null with sentiment_source=unavailable.",
+    "Single English-language outlet and keyword filtering do not guarantee complete NIFTY-specific coverage.",
+    "Raw-file row counts and hashes were not independently verified because the file was not accessible from the sandbox."
+  ],
+  "usage": "Manually obtain the official dataset, compute its SHA-256, and pass it as expected_sha256 when available. Do not use these day-only, unscored records as genuine exact-time NIFTY sentiment input; the microstructure filter remains fail-closed without separately supplied genuine timestamp and sentiment data.",
+  "verification": "Hugging Face API/card metadata and synthetic parser tests only; no real raw-file smoke or complete-history claim."
+}
