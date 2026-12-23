@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "days": 2508
+ },
+ "arms": {
+  "A1_streak2plus_PUT": {
+   "n": 1126,
+   "sum": 3932.1,
+   "avg": 3.492,
+   "z": 18.6,
+   "era_pre_z": 12.52,
+   "era_post_z": 13.78,
+   "pre_sum": 1873.4,
+   "post_sum": 2058.7,
+   "pos_years": "11/11"
+  },
+  "A1c_streak2plus_CALL": {
+   "n": 1126,
+   "sum": -5283.3,
+   "avg": -4.692,
+   "z": -25.0,
+   "era_pre_z": -17.04,
+   "era_post_z": -18.31,
+   "pre_sum": -2549.0,
+   "post_sum": -2734.3,
+   "pos_years": "0/11"
+  },
+  "A2_streak1_PUT": {
+   "n": 1381,
+   "sum": -5768.4,
+   "avg": -4.177,
+   "z": -27.72,
+   "era_pre_z": -18.88,
+   "era_post_z": -20.37,
+   "pre_sum": -2633.1,
+   "post_sum": -3135.3,
+   "pos_years": "0/11"
+  },
+  "A2c_streak1_CALL": {
+   "n": 1381,
+   "sum": 4111.2,
+   "avg": 2.977,
+   "z": 19.76,
+   "era_pre_z": 12.94,
+   "era_post_z": 14.98,
+   "pre_sum": 1805.1,
+   "post_sum": 2306.1,
+   "pos_years": "11/11"
+  },
+  "A3_rvolHIGH_PUT": {
+   "n": 753,
+   "sum": -297.6,
+   "avg": -0.395,
+   "z": -1.2,
+   "era_pre_z": -0.98,
+   "era_post_z": -0.74,
+   "pre_sum": -162.4,
+   "post_sum": -135.2,
+   "pos_years": "2/10"
+  },
+  "A3c_rvolHIGH_CALL": {
+   "n": 753,
+   "sum": -606.0,
+   "avg": -0.805,
+   "z": -2.45,
+   "era_pre_z": -1.74,
+   "era_post_z": -1.72,
+   "pre_sum": -288.8,
+   "post_sum": -317.2,
+   "pos_years": "3/10"
+  },
+  "A4_widePREV_PUT": {
+   "n": 188,
+   "sum": -291.1,
+   "avg": -1.548,
+   "z": -1.82,
+   "era_pre_z": -2.19,
+   "era_post_z": -0.57,
+   "pre_sum": -220.1,
+   "post_sum": -71.0,
+   "pos_years": "2/11"
+  },
+  "A5_closeLOW25_PUT": {
+   "n": 559,
+   "sum": -543.2,
+   "avg": -0.972,
+   "z": -2.59,
+   "era_pre_z": -1.65,
+   "era_post_z": -2.0,
+   "pre_sum": -237.7,
+   "post_sum": -305.6,
+   "pos_years": "1/11"
+  },
+  "A5c_closeLOW25_CALL": {
+   "n": 559,
+   "sum": -127.6,
+   "avg": -0.228,
+   "z": -0.61,
+   "era_pre_z": -0.67,
+   "era_post_z": -0.2,
+   "pre_sum": -97.1,
+   "post_sum": -30.4,
+   "pos_years": "3/11"
+  },
+  "A6_tom_CALL_overnight": {
+   "n": 599,
+   "sum": -212.2,
+   "avg": -0.354,
+   "z": -1.01,
+   "era_pre_z": -0.45,
+   "era_post_z": -0.98,
+   "pre_sum": -68.4,
+   "post_sum": -143.8,
+   "pos_years": "5/11"
+  },
+  "A6c_tom_CALL_intraday": {
+   "n": 599,
+   "sum": -18.7,
+   "avg": -0.031,
+   "z": -0.11,
+   "era_pre_z": -0.92,
+   "era_post_z": 0.73,
+   "pre_sum": -107.5,
+   "post_sum": 88.7,
+   "pos_years": "6/11"
+  },
+  "A7_breadth7down_PUT": {
+   "n": 602,
+   "sum": -500.0,
+   "avg": -0.831,
+   "z": -2.25,
+   "era_pre_z": -1.63,
+   "era_post_z": -1.54,
+   "pre_sum": -261.9,
+   "post_sum": -238.0,
+   "pos_years": "3/11"
+  },
+  "A7c_breadth7down_CALL": {
+   "n": 602,
+   "sum": -222.4,
+   "avg": -0.369,
+   "z": -1.0,
+   "era_pre_z": -0.62,
+   "era_post_z": -0.8,
+   "pre_sum": -99.3,
+   "post_sum": -123.2,
+   "pos_years": "4/11"
+  },
+  "A8_fri_overnight_CALL": {
+   "n": 503,
+   "sum": -511.6,
+   "avg": -1.017,
+   "z": -2.47,
+   "era_pre_z": -1.19,
+   "era_post_z": -2.26,
+   "pre_sum": -169.7,
+   "post_sum": -341.9,
+   "pos_years": "2/11"
+  },
+  "CTRL_all_CALL_intraday": {
+   "n": 2507,
+   "sum": -1172.1,
+   "avg": -0.468,
+   "z": -3.32,
+   "era_pre_z": -2.23,
+   "era_post_z": -2.46,
+   "pre_sum": -528.6,
+   "post_sum": -643.5,
+   "pos_years": "0/11"
+  },
+  "CTRL_all_CALL_overnight": {
+   "n": 2507,
+   "sum": -1933.5,
+   "avg": -0.771,
+   "z": -4.2,
+   "era_pre_z": -2.49,
+   "era_post_z": -3.5,
+   "pre_sum": -848.8,
+   "post_sum": -1084.8,
+   "pos_years": "0/11"
+  },
+  "CTRL_all_PUT_intraday": {
+   "n": 2507,
+   "sum": -1836.3,
+   "avg": -0.732,
+   "z": -5.21,
+   "era_pre_z": -4.12,
+   "era_post_z": -3.29,
+   "pre_sum": -975.0,
+   "post_sum": -861.3,
+   "pos_years": "0/11"
+  }
+ },
+ "control": {
+  "drift_anatomy_per_year": {
+   "2016": {
+    "overnight_avg%": 0.066,
+    "intraday_avg%": 0.0011
+   },
+   "2017": {
+    "overnight_avg%": 0.0382,
+    "intraday_avg%": 0.0333
+   },
+   "2018": {
+    "overnight_avg%": 0.0516,
+    "intraday_avg%": -0.0712
+   },
+   "2019": {
+    "overnight_avg%": 0.0497,
+    "intraday_avg%": 0.0533
+   },
+   "2020": {
+    "overnight_avg%": 0.0439,
+    "intraday_avg%": 0.0364
+   },
+   "2021": {
+    "overnight_avg%": 0.0416,
+    "intraday_avg%": 0.0566
+   },
+   "2022": {
+    "overnight_avg%": -0.0498,
+    "intraday_avg%": -0.0244
+   },
+   "2023": {
+    "overnight_avg%": 0.0284,
+    "intraday_avg%": 0.0623
+   },
+   "2024": {
+    "overnight_avg%": 0.071,
+    "intraday_avg%": 0.0154
+   },
+   "2025": {
+    "overnight_avg%": 0.0442,
+    "intraday_avg%": 0.0241
+   },
+   "2026": {
+    "overnight_avg%": 0.05,
+    "intraday_avg%": -0.0232
+   }
+  }
+ },
+ "exante_streak_fix": {
+  "_note": "A1/A2 arms mein aaj ki giri bhi condition thi (hindsight-contaminated, INVALID). Ye prev_streak-only ex-ante fix:",
+  "pstreak>=2_PUT": {
+   "n": 503,
+   "sum": -483.6,
+   "avg": -0.961,
+   "z": -2.27,
+   "pos_yrs": "3/11"
+  },
+  "pstreak>=2_CALL": {
+   "n": 503,
+   "sum": -120.0,
+   "avg": -0.239,
+   "z": -0.56
+  },
+  "pstreak==0_PUT": {
+   "n": 1382,
+   "sum": -1016.3,
+   "avg": -0.735,
+   "z": -4.51
+  },
+  "pstreak==0_CALL": {
+   "n": 1382,
+   "sum": -642.1,
+   "avg": -0.465,
+   "z": -2.85,
+   "note": "NEGATIVE - up-day ke baad call bhi lose (theta>drift)"
+  },
+  "pstreak>=3_PUT": {
+   "n": 219,
+   "avg": -1.372,
+   "z": -1.78
+  },
+  "pstreak>=4_PUT": {
+   "n": 89,
+   "avg": -2.258,
+   "z": -1.44
+  },
+  "verdict": "ALL EX-ANTE DEAD. Har bada-z arm hindsight-contaminated tha."
+ },
+ "verdict": "DAY-SCALE HIDDEN-AXIS SCAN: 14+ ex-ante arms, ZERO SIGMA-GATE survivors. Jo bade z aaye wo sab hindsight-selection the. Drift anatomy: overnight +0.04~0.07%/day 10/11 yrs positive (2022 negative), intraday ~0 - market ka drift OVERNIGHT me hai, intraday flat = engine ka intraday-harvest design drift-free hai. Koi chhupa ex-ante day-scale secret NAHI bacha jo engine use na karta ho."
+}

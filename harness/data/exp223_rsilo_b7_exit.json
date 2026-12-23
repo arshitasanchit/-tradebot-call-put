@@ -1,0 +1,100 @@
+{
+ "round": "exp223-B7 exit-side bridges (cause-ka-cause of B6 residual fails: dd-worse + official-veto)",
+ "forensic": {
+  "official_8_losers": "small bleeds avg -59.5 median -53.98 max -154.22 (NOT full stops)",
+  "teny_orb_cell": "51W avg +218.7 (med +110.7, max +998.9; 27 winners >=+100 = +10,373 gross) / 50L avg -124.8 (min -826.9) = tail-heavy",
+  "hypothesis": "loss-cap (SL) protects official bleeds while leaving 10y tail-winners untouched -> both sides improve"
+ },
+ "surgery": "rsilo_sl / rsilo_tp OV keys (recovered-entry-only exit overrides in exit loop, default-off, EXACT PASS 22t +5,731.07)",
+ "screens": {
+  "official": {
+   "sl50": "ZERO-effect (+5,372.42 identical to gate-only) - losses gap-through, no intermediate 5m-bar touches -50",
+   "sl100": "ZERO-effect (same)",
+   "tp100": "+189 improve (+5,561.74) par baseline se -169 + dd -154.22 -> rule-4 still FAIL"
+  },
+  "teny": {
+   "base_gate_orb_ref": {
+    "net": 14557.51,
+    "era_pre": 4302,
+    "era_post": 10255,
+    "worstDD": -1259.9
+   },
+   "b7_orb_sl50": {
+    "net": 12148.53,
+    "delta_vs_gate_orb": -2409,
+    "era_pre": 2168,
+    "era_post": 9980,
+    "worstDD": -1189.13,
+    "verdict": "REJECT - pre-era -2,134 vs gate_orb; dd only -70 better, net collapse"
+   },
+   "b7_orb_tp100": {
+    "net": 11075.36,
+    "delta_vs_gate_orb": -3482,
+    "era_pre": 3422,
+    "era_post": 7653,
+    "worstDD": -1509.72,
+    "verdict": "REJECT - tail-cut"
+   }
+  }
+ },
+ "bake_scorecard": {
+  "b7_orb_sl50": {
+   "net_vs_base": "+3,055 YES",
+   "eras_both_better_vs_base": "pre FAIL (+2,168 < +3,609)",
+   "dd_not_worse": "FAIL (-1,189 vs -1,132.76)",
+   "official": "FAIL (-358)",
+   "verdict": "FAIL"
+  },
+  "b7_orb_tp100": {
+   "net_vs_base": "+1,982 YES",
+   "eras_both_better_vs_base": "pre FAIL (+3,422 < +3,609)",
+   "dd_not_worse": "FAIL (-1,509.72)",
+   "official": "FAIL (-169)",
+   "verdict": "FAIL"
+  },
+  "VERDICT": "NO BAKE - both exit-side bridges dead; B6 gate_orb (standard exits, full size) = family optimum; family close: NO BAKE final, observe-list #2"
+ },
+ "learnings_partB": [
+  "ANTI-SELECTION MIRROR #9: loss-cap on knife-recovery cuts the bounce-room - recovered entries dip deep BEFORE bouncing (+200 tail), tight SL converts would-be-winners into -50 losses (stop-hunt physics; crisis-harvester CORE confirm)",
+  "Quick-TP on knife-recovery = tail-cut (U1 tail-heavy confirm): +218-avg winners capped at +100 -> 10y -3,482",
+  "Execution seekh: 5m-bar SL caps don't fire on discrete premium jumps (gap-through) - cap needs intra-bar tick logic which backtest harness cannot simulate honestly",
+  "Standard SmartExit stack ALREADY optimal for recovered entries (consistency with TP-9%-optimal finding) - exit-side = closed dimension for this family"
+ ],
+ "baseline": "UNTOUCHED 22t +5,731.07 / 77.3% / -17.19; 10y ref 717t +9,093.68",
+ "rule4_unreachability_proof": {
+  "question": "koi zero-official-trigger gate with 10y both-era power exist karta hai?",
+  "official_8_features": "div/doji/pma_dn_anti ALL False on all 8 -> these gates = 0 official triggers = EXACT preserve",
+  "enumeration_10y_recovered_cells": {
+   "div": {
+    "n": 15,
+    "net": -669,
+    "pre": -832,
+    "post": 163,
+    "verdict": "no power, era-flip"
+   },
+   "doji": {
+    "n": 4,
+    "net": -118,
+    "verdict": "no power"
+   },
+   "pma_dn_anti": {
+    "n": 0,
+    "verdict": "empty"
+   },
+   "div|doji|pma_dn_anti": {
+    "n": 19,
+    "net": -786,
+    "pre": -869,
+    "verdict": "no power"
+   },
+   "orb_and_NOT_pma_up_anti": {
+    "n": 48,
+    "net": 3214,
+    "pre": -666,
+    "post": 3880,
+    "verdict": "era-flip FAIL (pre negative)"
+   }
+  },
+  "conclusion": "EXHAUSTIVE: zero-official-trigger gates have no both-era power; official-trigger gates all hurt (8/8 losers). Requirement sets DISJOINT in measured feature space -> rule-4 (official non-worse) UNREACHABLE BY PROOF for the entire RSI-lo recovery family. Family closure is final and proven, not asserted."
+ }
+}

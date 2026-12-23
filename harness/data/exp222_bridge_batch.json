@@ -1,0 +1,136 @@
+{
+ "step": "exp222 ROOT-CAUSE BRIDGES batch: cause-ka-cause se 3 pre-registered bridges",
+ "rows": [
+  {
+   "chunk": 0,
+   "base": 642.64,
+   "var": 1119.18,
+   "delta": 476.54
+  },
+  {
+   "chunk": 1,
+   "base": 1385.65,
+   "var": 1385.65,
+   "delta": 0.0
+  },
+  {
+   "chunk": 2,
+   "base": -538.66,
+   "var": -322.18,
+   "delta": 216.48
+  },
+  {
+   "chunk": 3,
+   "base": 427.26,
+   "var": 427.26,
+   "delta": 0.0
+  },
+  {
+   "chunk": 4,
+   "base": -337.49,
+   "var": -337.49,
+   "delta": 0.0
+  },
+  {
+   "chunk": 5,
+   "base": 1721.41,
+   "var": 1730.5,
+   "delta": 9.09
+  },
+  {
+   "chunk": 6,
+   "base": -402.46,
+   "var": -402.46,
+   "delta": 0.0
+  },
+  {
+   "chunk": 7,
+   "base": 815.79,
+   "var": 841.21,
+   "delta": 25.42
+  },
+  {
+   "chunk": 8,
+   "base": 980.37,
+   "var": 980.37,
+   "delta": 0.0
+  },
+  {
+   "chunk": 9,
+   "base": 930.01,
+   "var": 930.01,
+   "delta": 0.0
+  }
+ ],
+ "better": 4,
+ "worse": 0,
+ "same": 6,
+ "fails_analyzed": [
+  "GEX sign-gate NO BRIDGE",
+  "SANITY catastrophic",
+  "T67 n7 density-bar NO BAKE",
+  "watchlist 7/7 no-bridge"
+ ],
+ "screens_10y": {
+  "B1_t67_size_0p5": {
+   "tag": "e222_t67s0p5",
+   "net": 9918.8,
+   "delta_vs_base": 825.12,
+   "era": {
+    "pre2022": 3746.0,
+    "post2022": 6173.0
+   },
+   "base_era": {
+    "pre": 3609.0,
+    "post": 5484.0
+   },
+   "both_eras_better": true,
+   "dd": -1132.76,
+   "official": "EXACT (no trigger in 60d window)",
+   "audit4y": "4 better / 0 worse / 6 same (bar 6/10 formal fail, ZERO HARM)",
+   "sensitivity": "monotone family: 0.5x +825 < block +1,634 (same 12 trigger chunks)",
+   "verdict": "NO BAKE stands (density bar structural) \u2014 observe-list #1 SOFT variant, zero-harm"
+  },
+  "B2_wl_boost_1p25": {
+   "tag": "e222_wlb125",
+   "net": -1483.94,
+   "delta_vs_base": -10577.62,
+   "era": {
+    "pre2022": -1981.0,
+    "post2022": 497.0
+   },
+   "trades": 313,
+   "official": "11t +2172.66 CATASTROPHIC (22->11 trades, dd -22.46)",
+   "verdict": "REJECT \u2014 boost balance-path destroy karta hai (bigger qty -> balance drain -> subsequent entries reject), sizing-physics 19th confirm"
+  },
+  "B2_wl_boost_1p5": {
+   "tag": "e222_wlb150",
+   "net": -1395.39,
+   "delta_vs_base": -10489.07,
+   "era": {
+    "pre2022": -1936.0,
+    "post2022": 541.0
+   },
+   "trades": 294,
+   "verdict": "REJECT (monotone-bad family, boost CLOSED 19x)"
+  },
+  "B3_gex_extreme_75": {
+   "tag": "e222_gexex75b",
+   "net": 5731.65,
+   "delta_vs_base": -3362.03,
+   "era": {
+    "pre2022": 1639.0,
+    "post2022": 4093.0
+   },
+   "trades": 649,
+   "blocked": 68,
+   "verdict": "REJECT \u2014 extreme short-gamma days = engine TP-tail source (SANITY mirror #7); GEX button fully measured-closed (sign 2-vendor + magnitude)"
+  }
+ },
+ "learnings": [
+  "L-NEW-1: engine CRISIS-HARVESTER hai \u2014 external signals jo STRESS measure karte hain (wild-day, extreme-gamma, falling-knife) wahan engine ke TP-tail-winners hote hain; har block=anti-selection (mirror #7)",
+  "L-NEW-2: boost on PROVEN carriers bhi fail via balance-PATH-dependence (qty badha -> balance drain -> entries reject) \u2014 sizing-family ka naya mechanism, 19th confirm, family CLOSED forever",
+  "L-NEW-3: sirf STATE-based soft interventions (size-reduce falling-knife days) neutral-to-positive: +825 both-eras 0-harm \u2014 par density bar structural, bake nahi",
+  "L-CONFIRM: GEX environment-overlay (sign + magnitude) me separator power ZERO \u2014 vendor-robust"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "NONKING": {
+  "trades": 12636,
+  "days": 4709,
+  "total": 96167.0,
+  "per_day": 20.0,
+  "win_days_pct": 11.4,
+  "worst_day": -3273.0,
+  "mean_trade": 7.6,
+  "per_stock_total": {
+   "AXISBANK": -7286.0,
+   "HDFCBANK": -8781.0,
+   "ICICIBANK": -21312.0,
+   "INFY": 1478.0,
+   "KOTAKBANK": -5762.0,
+   "LT": 66278.0,
+   "RELIANCE": 4863.0,
+   "SBIN": 11031.0,
+   "TATASTEEL": -31576.0,
+   "TCS": 97787.0,
+   "WIPRO": -10552.0
+  }
+ },
+ "KING": {
+  "trades": 559,
+  "days": 227,
+  "total": 174154.0,
+  "per_day": 767.0,
+  "win_days_pct": 56.8,
+  "worst_day": -1606.0,
+  "mean_trade": 311.5,
+  "per_stock_total": {
+   "AXISBANK": 20446.0,
+   "HDFCBANK": 1763.0,
+   "ICICIBANK": 21270.0,
+   "INFY": 20914.0,
+   "KOTAKBANK": -332.0,
+   "LT": 10619.0,
+   "RELIANCE": 8483.0,
+   "SBIN": 16686.0,
+   "TATASTEEL": 1343.0,
+   "TCS": 73058.0,
+   "WIPRO": -97.0
+  }
+ }
+}

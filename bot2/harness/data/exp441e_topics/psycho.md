@@ -1,0 +1,2502 @@
+# exp441e topic study: psycho — top 2500 knowledge sentences
+
+- [19] (wisetrader2020|NI1DgTxYq1Y) If you keep that discipline , that on the day it isn't working out, you exit with minimal loss or at cost-to-cost, and you keep doing it, then this 5:30 to 9:30 window for gold expiry, if you have the discipline of hedging, right?
+- [14] (wisetrader2020|oAU5kPM5UOI) If the swing doesn't come, the premium will decay, so exit with discipline using a stop loss, like if you took a trade at 500, and the swing didn't come, exit at 5,000.
+- [14] (POWEROFSTOCKSBySubasish|X9SyYIp_7o8) It's important that you come for the next day what do you want it, if I trade today then I need the profit today itself let's say, I will say you one psychology point after that we will end the video if more likes come, then we will, say you today's and tomorrow's trade, what can Market Momentum do I will make a video at 9:30 in the Analysis Series.
+- [13] (TradeWithVikas29|KRQbUQTBB0I) Option Chain Me IV(Implied Volatility) | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [12] (abhayvarn|Bqd7IwJOkso) At that time it was around 22400, yours was 87 la, this is also a fear in their mind, that is why they have already wound up their position from here, after that, look here, in the call writing, here you can see 2300, 79 lakhs have been written, so it will act as your immediate resistance, it will act as support for you here, it is of 54 lakhs, but what level can it hold, that one.
+- [12] (POWEROFSTOCKSBySubasish|XpJ5jhRtxPc) This is getting higher, the buyer patience need to be tested If this comes, it will try to retest all the lows By this the buyer's SL is there Generally in these markets which work 24 hours or are widely traded then SL goes a lot, because everyone will know the price action It is making higher high.
+- [11] (wisetrader2020|DUQAHzd9fw0) And if premiums decay or it doesn't move, exit at a 500 loss with discipline, your 10 lakh capital becomes 9.5 lakhs.
+- [11] (thetraderoomsss|RMwUsnJB40c) Whenever you have to see if We are getting Mana Trade, we should also show buying coming from its support level in Bank Nifty, only then you become more profitable in Bank Nifty and your psychology will be better and the target you hit will be hit more time and stop losses will be hit less.
+- [11] (SEBIRegisteredNanditaRai|RqTagQ2UrJI) Thank you so much ma'am, your prediction proves that risk management and patience always give better results.
+- [11] (tradehunter458|Y5wmmoBIKo4) When I went for revenge, I took 0.05, and a big candle formed.
+- [11] (Trader_camohit|IEE9PA1Qb5U) Although this strategy is profitable, friends, those who do not have the patience to trade only on their system —They take trades too early, or they have a habit of overtrading, or they just want to enter a trade as soon as it hits 9:15.
+- [11] (SEBIRegisteredNanditaRai|Iu85Wpx-8cY) Thank you so much ma'am, your prediction proves that risk management and patience always give better results .
+- [11] (tradehunter458|zN0qNMsM_k4) I can help you exit in profit; if you want to learn that method, how to ensure that whenever the price goes above 1: 1 and then reverses and hits the SL, you don't feel regret or ruin your psychology, I can teach you.
+- [11] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) So, you must be very clear in in Greeks if you want to understand the intricacies, finer things in these calendar spreads which which will make So, this can become a single strategy which I can always keep on using without fearing that okay because of any kind of upper circuit or lower circuit, I I am 100% sure there is nothing bad happening to my call.
+- [11] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) However, if a trader got greedy and carried the same trade until the monthly expiry, it would have resulted in a huge loss of 13.25%.
+- [10] (traddervvipul|C3yDSgFQ35U) When I trade again, out of fear of the stop loss, even if I get back the amount of my stop loss, I exit, and then I realize it went four times higher.
+- [10] (wisetrader2020|PX3dNkjckh8) But if you see a crash, then enter call writing with discipline and focus on not incurring a greater loss than this.
+- [10] (wisetrader2020|tyKVaLvJ5Ko) So, you have to maintain that discipline; if the move doesn't come— well, just pick any day, you'll see Gold always gives 40 points between 5:30 and 9.
+- [10] (TradingwithGroww|QdHr34Ko_4M) Always try to sell an option before an event and try to buy an option once this IV cools down, once the overall premium overall panic goes down, overall fear index goes down, then that is the right time to buy an option.
+- [10] (learnwithmishan|D4k2sqUqsZ4) #day96 STOPLOSS HIT STILL CLOSED IN GREEN  #scalping #nifty #tradingpsychology | learnwithmishan
+- [10] (wisetrader2020|QvbTSnyZLXw) Even if you are wrong, you get a chance to exit at cost-to-cost because hedged options multiply, so keep greed under control.
+- [10] (thetraderoomsss|RMwUsnJB40c) So, if you go back due to these two problems, then now I will tell you what should be its entry criteria and exit criteria, so watch carefully, now I will tell you that whenever you are seeing fearful trade, which candles should you choose?
+- [10] (wisetrader2020|tl7xstoIZoI) Mostly I have taken some 1600 puts for Friday's expiry because they were available very cheap, so it's a hedge in case the market falls this week or next , but against all odds and fears, it should rally from here now.
+- [10] (TradeWithVikas29|TYNhxfp5Vpg) Discipline Trader | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [10] (learntradingwithkb|UCt6YbtSt7Q) When such a red candle is forming here, what happens is we develop a 'fear of missing out', thinking, "Oh man, I'll miss this trade , let me take the trade quickly, let me just enter." So in that case, what happens is we don't wait for the candle to close.
+- [10] (ThetaGainers|2PCXlKwzNms) And I feel that when you are trading, instead of blindly looking at just the charts— like if a red candle forms, you sell a call, or if a green candle forms, you sell a put—you should use some data to get better signals and make your decision-making easier with patience.
+- [10] (TRADINGCAFEINDIA|qcUzL6cRvS4) So let's understand the psychology behind this chart pattern and then why exactly we want to enter along with the defined risk and that too along with the meaningful breakouts.
+- [10] (learnwithmishan|2gT9HTJEsrU) #day79 GREED TOOK MY STOPLOSS TODAY  #scalping #stockmarket #optionbuying | learnwithmishan
+- [10] (TradeWithVikas29|2gmprdJxI8Q) Simple Supply Demand Price Action Chart  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [10] (tradehunter458|vvbN8-sqVQ4) Have patience for 2 minutes ; the candle is closing, so where to put the SL will depend on that.
+- [10] (wisetrader2020|jQbrWPdsklo) If you do call writing, then net short...Even if there is a loss in option writing, there is the discipline of reverse writing.
+- [10] (TradeWithVikas29|IN4ArWI-cYE) Volatile Market Premium Decay Capture | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [10] (TradeWithVikas29|93MynMFBXUA) Intraday Trading ke liy konsa oi Data dekhe | Risk Management | Discipline Trader | TradeWithVikas29
+- [10] (ShankysTrading|cJkp1hbxoiQ) So the more clarity candle is a green candle 15 minute previous day previous day low orange dot have patience and the target point 2565 from here SL will be 2274 that is a There we go.
+- [10] (hiteshnanwanilive|KxlLcSsGoIE) Click on Student Login Web App, enter the mobile number you registered with on my app, and along with that, it will ask for an org code, enter this BFWQPF (W) Q, if you enter this, you will see my recorded courses—not the live ones, but the recorded ones like Psychology, Option Chain, Crypto.
+- [10] (wisetrader2020|gKx5K69a2o0) If you started losing in a net short, you could have done some put writing with discipline, then the loss would have remained controlled; in fact , you would be in profit.
+- [10] (learntradingwithkb|9qZ3gimEQpY) That if there is no movement then you will make big losses then always stick your stop loss and exit and time if you stick setup stills and re-enter with discipline.
+- [10] (learntradingwithkb|9qZ3gimEQpY) If your setup stills is telling you that a trade is made then re-enter with discipline on some other expiry and on the option but this option means do not hold it and do not average.
+- [10] (BeingTraderOfficial|zs8pNAlx8PE) So, if you lack patience and want to sell options positionally, you can simply start with spreads, or on-the-counter, etc.
+- [10] (learnwithmishan|vFbgrs3m2J4) FIND YOUR TRADING EDGE FOR BEST RESULTS #day56 #tradingpsychology #scalping | learnwithmishan
+- [10] (unknown|irUWg2ZIfYw) well, so I feel that technical analysis definitely can be used for the long term, it should be used for the long term, and if you are looking at it short term, more than the analysis, it's the discipline and the risk management that will take you to your
+- [9] (hiteshnanwanilive|OoOvsQUy4NI) It faced resistance at 750 and is coming down to 725, a buy will form again on the dip, have some patience.
+- [9] (POWEROFSTOCKSBySubasish|1NWjJNtZQa4) Discipline What I did is at 9:18 I purchased over here, I would have also sold With this risk to reward would I have got this result?
+- [9] (wisetrader2020|DH4EbTYd1So) It will take patience and time, but when you ride a 600, 700, 800-point rally, its results are truly amazing.
+- [9] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) And there is expiry day, there is a strike price, there is a agreed upon price.
+- [9] (wisetrader2020|QvbTSnyZLXw) Vikas Rathore says, "Thanks brother, I left the Indian market at your suggestion, made 3.5 lakhs in 2 days." Look, this is a double-edged sword; if you get greedy here, in 2 days, 3...You shouldn't do naked trading; just stay hedged.
+- [9] (unknown|DemNKMYt4nk) Trading Psychology And Expiry Day Breakout Option Buying ||By- #NK_Sir |#nkstocktalk
+- [9] (wisetrader2020|SmnIx5E1XpM) That on such a big event, if one becomes 20-25, at least then trade that 20-25 lakhs with proper option writing, swing trading, position sizing, and discipline ; that 20-25 lakhs will be your new beginning.
+- [9] (Quantsapp|T80mSVa6jhE) it's giving me idea okay the uncertainty in the before the event that the event is resolved before the announcement of the result a lot of uncertainty has been built up among the market participants i can clearly see the nervousness not in the nervousness but i can see uh the fear that have that that has increased the volatility of this particular stock from almost 27 to 40.
+- [9] (tradehunter458|kVh3NLT4Y9I) The psychology of last night's 11:30 candle .
+- [9] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) If the premium is hardly Rs.300 both the sides combined, if the market moves 100-150 points anytime, even 200 points in the first candle, if anybody would have created a stradle, they will be fearful.
+- [9] (tradehunter458|2xZpEqFMIG0) But if 6 out of 10 of your stop losses are hitting, then you must still have patience.
+- [9] (tradehunter458|2xZpEqFMIG0) The psychology of last night's 11:30 candle...What is it, sir?
+- [9] (wisetrader2020|Hln__y16twk) I've stated the risk; if you keep the discipline of put writing, the risk is about 150k.
+- [9] (learntradingwithkb|vV1vZh3hmAY) number one method trading setup number two mind  your on psychology your emotion number 3 money meaning Money Management Risk Management Then I understood that where I was doing a mistake, what was my mistake.
+- [9] (tradehunter458|m3bUqqWhDVI) I told you two or three ways to minimize it, like if you book 50 %quantity at 1: 1, then even if it returns and hits the stop loss, no money goes out of your pocket, so the fear decreases.
+- [9] (tradehunter458|uQFF42-y3aw) Exactly sir, how to increase patience when scalping on a 1-minute chart?
+- [9] (wisetrader2020|nBaXCGNpJrs) So, how many people followed the discipline I talked about in options strategy: that if the market goes above 24, 20, 30, and stays above the event, they will write aggressive puts and focus on minimizing losses?
+- [9] (tradehunter458|kVh3NLT4Y9I) But if 6 out of 10 of your stop losses are hitting, then you must have patience left in you after that.
+- [9] (tradehunter458|bmMcFV0Z_UA) Liquidity plus candle psychology, sir, your stop losses get hit too often.
+- [9] (wisetrader2020|btFoAzsEKio) The only thing to do is, if Ethereum fails, goes below 2580, or 2600, then call writing will also have to be done with discipline, right?
+- [9] (Trader_camohit|8yTWUpV9Y68) So think for yourself, if one stop loss costs you 2000, is that worth it, or is paying 199 to learn everything correctly and become disciplined worth it; you are wise enough yourself.
+- [9] (ThetaGainers|96xs-n1Brgk) The market is making doji candles I have absolutely agreed and decided that Now he has about one and a half months till some elections.
+- [9] (wisetrader2020|9Lfkl7Rqv8E) In which I share how to trade with discipline, capital allocation, risk management, hedging, option strategies, calendar strategies, everything.
+- [9] (tradehunter458|ct98vduKbSc) Exactly sir, when scalping on a 1-minute chart, how to increase patience?
+- [9] (tradehunter458|zN0qNMsM_k4) It has almost reached 1: 1.3 and is reversing from here, so if the price goes up and hits the stop loss, will your psychology work in your favor?
+- [9] (SEBIRegisteredNanditaRai|eKtRpP6Ma7s) If it sustains above it, let's take 11450 if we go by psychology and OI basis, then in my opinion, we can see a good move here.
+- [9] (wisetrader2020|rWfUr8Aeuww) So to compensate for that, the discipline to maintain is that if Ethereum crosses 2440 or 2450, then I’ll have to do some put writing too.
+- [9] (hiteshnanwanilive|xDkdmCbFXm8) In our courses, you get pure content: support, resistance, psychology, premium adjustments, straddle shifting— complicated things you haven't even heard of, but you understand them in easy language.
+- [9] (THEOPTIONSCHOOLofficial|L-FrqQsX8k4) Only greed I will say is that okay, if market expires somewhere here, I can still make 40,000 rupees.
+- [9] (ThetaGainers|9vslKli6ht0) Fearing a significant movement in the straddle the next day, people bought hedges on both sides to protect it from overnight losses.
+- [9] (learntradingwithkb|-MBUV2x-Sc8) Suppose you are looking at a small quantity, a stop loss of 7000, 8000 losses; If you suddenly jump into a large quantity and your stop loss reaches 70,000-80,000, your psychology will change and you will make a mistake because your mindset has already been trained for small losses and small quantities.
+- [9] (tradehunter458|ijgo0nzkIQw) Went for revenge trading, took 0.05, and a big candle formed.
+- [9] (tradehunter458|kRofkKhlyP8) I told you two or three ways to minimize it; if you book 50%of the quantity at 1: 1, then even if it returns and hits your stop loss, there will be no loss from your pocket, so the fear decreases.
+- [8] (tradehunter458|ct98vduKbSc) Scalping, brother, is already a very complicated thing; if your psychology is poor within that, it will cause even more pain.
+- [8] (tradehunter458|r1arbsamRNw) I've done that one too, then I realized I'm not putting SL on swing high and swing low, maybe because of fear, otherwise that's a mistake.
+- [8] (TradingwithGroww|BF4eh0_Xy3E) If somebody has a lot of patience, and then um can wait for a lot more days to see their trade is going to give money, those people, if they try to do scalping, [music] they will be absolute failure.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Similar in trading, first you have to learn discipline if you trade in one lakh, if you trade in one quantity, trade with SL so that your psychology is not intact.
+- [8] (NiftyLivewithVivek|Mb5O0Ce9Buc) But look, you've seen it many times: I always punch trades at my support or resistance levels, and I'm getting rewarded now because you should trade with patience.
+- [8] (wisetrader2020|MfjMeKy9ZIg) You have to maintain the discipline that if you go wrong, you have to do put writing.
+- [8] (POWEROFSTOCKSBySubasish|BF8qPePmwk8) After making a system to follow after analyzing the results of the backtest and fixing an amount to lose, psychology will work on these written things.
+- [8] (wisetrader2020|NI1DgTxYq1Y) If I wanted, I could have been greedy and thought, "Oh, I'll sell a 3 for 300," or "I'll sell it for 30," or even that, but if you're wrong in the market, you need to respect it.
+- [8] (Quantsapp|BLMc0CgBSvM) Then we understood why it is called as a fear index difference between implied volatility and India VIX.
+- [8] (learnwithmishan|NOQBHk1HSGQ) If it reverses now, I’ll exit at cost-to-cost, because if I don’t book profit after seeing 30 points, that’s either my greed or my stubbornness to wait until the target.
+- [8] (wisetrader2020|zONtBYL4gE8) I always maintain discipline, because once when I didn't maintain discipline, 1 lakh was wiped out of my account; now, discipline has become my muscle memory.
+- [8] (hiteshnanwanilive|sacV827pb9g) That's the problem : if it goes without retracement, then there's the fear that I'll take a heavy one and it might redraw in one candle.
+- [8] (wisetrader2020|5-MMRflU4XI) Hedging, if you’ve written one or two percent away and the position starts losing, there’s a discipline of reverse writing, right?
+- [8] (wisetrader2020|5-MMRflU4XI) Those who are hedging properly, using position sizing and discipline...if they haven't made money, they haven't lost any either, right?
+- [8] (Quantsapp|1ILZr15-xOg) Now, there is one more thing here; when we are learning to trail the stop loss, another thing comes up, which is booking profits or trading in a disciplined manner.
+- [8] (hiteshnanwanilive|pqWMwrVZEXE) I said to myself that if I stay here, at least you won't overtrade on expiry, at the very least.
+- [8] (POWEROFSTOCKSBySubasish|lBmmZJT42BU) After that, his question was, how to overcome fear even after hitting SL?
+- [8] (THEOPTIONSCHOOLofficial|PlD0Cy86FN4) In those options also you never tend to make more than 50 60 rupees because what will happen if you purchase an option worth 100 rupees as soon as it touches 130 140 rupees again our human psychology says yes it makes sense to book my profit.
+- [8] (abhayvarn|D-SAC0AI4dI) Even if the capex is done this much, it will achieve Rs 11.21 lakh crore, still the market will come to life but which has not been achieved last time, that is why there is a little fear of the capex because the promise is very high but it is not achieved.
+- [8] (wisetrader2020|5YQIC_WKVlA) So if there's a 50%premium loss, exit with discipline.
+- [8] (tradehunter458|DQx--OarmTY) So, after all these experiences, a common question in a retail trader's mind is: "Sir, how did the operator know my stop loss?""How did the operator specifically hunt my stop loss?" So guys, this is all a game of psychology.
+- [8] (tradehunter458|DQx--OarmTY) That is why a fake breakout is created there, and then retail traders, because of FOMO—the biggest problem here is your Fear Of Missing Out.
+- [8] (wisetrader2020|QvbTSnyZLXw) The only thing is position sizing discipline; when there’s no event, keep the position small.
+- [8] (learntradingwithkb|l7GKm70J_q8) So to become a scalper, your speed of education should be very fast, your dedication should be good and you should be a discipline trader who follows proper rules and you can buy and sell anything throughout the day.
+- [8] (tradehunter458|1e4f5YdHrMg) Obviously, when the market moves towards the SL, even the best people lose their patience.
+- [8] (BeingTraderOfficial|S8ziCFFsv48) Patience will always lead to good results.
+- [8] (tradehunter458|Si_oaZl-ZZ0) I enjoy explaining when we save stop losses or catch good trades with patience.
+- [8] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) If there's something to fear, the breakout that might happen, I see a reason for that.
+- [8] (TRADINGCAFEINDIA|0CTBSRvxsfY) Some say, "Sir, after the first stop loss hits, we panic and jump into a revenge trade." Right?
+- [8] (learntradingwithkb|UCt6YbtSt7Q) We take the trade out of fear of missing out, and then the candle closes above our green level.
+- [8] (intradayartist|Ug98Qh0cAnw) Should one stick to stop loss or target, or exit in between due to FOMO, or fear the stop loss?
+- [8] (tradehunter458|yAyhcbiBjEQ) Earlier, I used to jump into Ethereum on such red candles out of FOMO, but after watching your live stream, I have gained patience.
+- [8] (learntradingwithkb|VX3s7XMKq0I) Watch the trading setup, all are easy, all are simple but the main thing is That if you strengthen your psychology and follow all the rules, only then you can earn profit in intraday trading and stop loss is hit in every setup.
+- [8] (wisetrader2020|pIGwDbYzHWI) There is no fear in that, because even if I am wrong, the hedged options will multiply, right?
+- [8] (NiftyLivewithVivek|7L-SqUiUahg) Still, if you have any questions or queries, do comment, and thank you all very much for waiting for me for so many days and for your patience and support.
+- [8] (learnwithmishan|tP_GGW4bK1I) Trading Psychology Rules you should always follow in #trading #scalping #tradingpshychology | learnwithmishan
+- [8] (wisetrader2020|-GRV_dAKnX8) For now, this will be my strategy, and I will exit with discipline if there is a 50%premium loss.
+- [8] (tradehunter458|xfN9XUsBQdg) But if I take a trade and then hit a reversal from there and issue an SL, then my psychology will be ruined.
+- [8] (tradehunter458|X6oQPDW37UQ) I would be very happy if a stop loss hits while following discipline.
+- [8] (wisetrader2020|ysO4_MaB_Us) If you know risk management, Then there is no fear or anything like that.
+- [8] (intradayartist|GsH3QTPlziA) Now friends, if you want to improve your trading psychology, there is a TokenIQ event happening in Mumbai.
+- [8] (THEOPTIONSCHOOLofficial|mBDojNUCqZo) It's never never easy to make money, but yes, if you if you go by these calculations, it looks if you're not at all greedy, if you're just taking care of that, okay, I'm making 375 rupees, I have invested 32,000 rupees, 320 rupees is 1%, rest 40-50 rupees I will use for my brokerage, etc., etc.
+- [8] (tradehunter458|XugAem4JCvs) Earlier, I used to jump into Ethereum on such red candles due to FOMO, but after watching your live stream, I have gained patience.
+- [8] (wisetrader2020|7cqG51MZzEs) Look man, before stepping into F&O, understand that risk, risk management, and discipline are extremely crucial here.
+- [8] (wisetrader2020|I9li7ReuamQ) And it's justified because if we talk about crypto security, the fear would be so high that it has never happened in history, the RSI has never been this low at 11.3.
+- [8] (learntradingwithkb|l7GKm70J_q8) Scalp should have a discipline when to stop trading.
+- [8] (Trader_camohit|Zrjc0OQGHxM) When they put a lot of money into one trade and their stop loss gets hit, their psychology gets even worse.
+- [8] (tradehunter458|_BzT1iFRvs8) When your candles start forming in this way, then FOMO wakes up inside you—the Fear Of Missing Out—thinking, "Brother, what if we miss this trend?
+- [8] (unknown|_Crz8qhND7g) If momentum is lost then it is good, because psychology matters.
+- [8] (tradehunter458|_Vb_URupqdI) If price action has a role, then candle psychology will definitely have one too .
+- [8] (tradehunter458|IaaQ8mqWJyU) I have done that one also, then I realized I am not putting SL on swing high or swing low, maybe due to fear, otherwise that is a mistake.
+- [8] (wisetrader2020|-agb3UHv4s0) If it didn't come, then brother, 50%premium loss, exit with discipline.
+- [8] (BeingTraderOfficial|zs8pNAlx8PE) If you lack patience and get scared easily by seeing profits and losses, then you should do positional option selling and hedging.
+- [8] (ShankysTrading|wrSE4JYAqp4) So, you can just have that patience for 1 week and you can just get that, you know, small small 0.01 dollar or maybe if your capital is very good, you can invest and get a good one, okay?
+- [8] (NiftyLivewithVivek|aBv99iJYIsk) See, even if the full SL gets hit, it doesn't matter, but if it goes up from here again, it will impact our psychology.
+- [8] (learntradingwithkb|l7GKm70J_q8) demands Dedication, Discipline and Speed ​​of Execution Scalps _ _ If you get stuck due to fair missing out or you are afraid of taking a trade or you think too much before taking a trade then you cannot make a scalp because of the scalping execution where you have to take quick decisions and trade quickly.
+- [8] (BeingTraderOfficial|zs8pNAlx8PE) V-hedging: If you're selling options positionally, you'll first need a fair amount of patience.
+- [8] (intradayartist|--eNWUV2p8M) If you also want to learn price action and like my trading psychology or plans, the link to my website is in the bio, because trading in this market without experience is like driving a car without learning how.
+- [8] (wisetrader2020|b_Px-WborJU) Now, I'll go live before 11:30 PM, meaning before FOMC, so tradition, reputation, and discipline will be there with slightly larger position sizes.
+- [8] (wisetrader2020|btFiSvZw4W4) And if you have the discipline of hedging.
+- [8] (tradehunter458|JbBi19intgY) If price action plays a role, candle psychology will also play a role.
+- [8] (learntradingwithkb|coxVvtukmI4) That fear of loss is there inside us, which always prevents us from having a successful trade.
+- [8] (BeingTraderOfficial|eEEQU41C4QM) But what if I traded and my stop loss was hit repeatedly, my stop loss was hit most of the time, I made small gains and huge losses; then my psychology wouldn't be fine either.
+- [8] (Trader_camohit|eII5HdiDkFE) And if my one video stops your over-trading, friends, in the future I will also make videos on money psychology and risk management, which you will get to see in the membership.
+- [8] (SEBIRegisteredNanditaRai|eSJnt3Vaf_I) If there is anything to fear, or a breakout that might come, I see one reason for it.
+- [8] (learnwithmishan|eVUTRnRSG_E) On a volatile day, there is always a fear of stop losses being hit.
+- [8] (wisetrader2020|KQqlTiVeaYM) You can still buy Bajaj Finance, Bajaj Finserv, you can buy Tata Motors, you can buy Maruti, you can buy Axis Bank, pick up any bank , you can buy it, you can buy SBI; Bank of Baroda, although it might run a bit late, you will have to keep a lot of patience, but it is available at 40, who knows if it will even be seen at 40 ever again.
+- [8] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) But, if you have some patience, the butterfly will come and sit on your shoulders.
+- [8] (NiftyLivewithVivek|ee2WCu5Z8L8) Okay, until we reach our SL limit, we will wait with patience.
+- [8] (THEOPTIONSCHOOLofficial|f-uPF2YuQTQ) If you're creating call calendar spread and put calendar spread, obviously Now, suppose I don't want to trade at all in on put side uh seeing the kind of markets we have, the kind of volatility we have, the kind of fear we have.
+- [8] (wisetrader2020|ysO4_MaB_Us) If a swing trade doesn't work with discipline, book a 50%loss—fine, you took a risk, it didn't work, exit.
+- [8] (learnwithmishan|g9MStz3nXXQ) Pro Traders Use THIS Rule to Decide Hold vs Exit The Trade #tradingpsychology  #scalping #trading | learnwithmishan
+- [8] (NiftyLivewithVivek|4RvCjgx_U3g) Let's see, if I spot any other price action or get an entry, I will let you know, otherwise, we will just wait with patience.
+- [8] (learnwithmishan|gwfx2cl6UXw) I made the entry at 2:00 PM with patience, and it is 2:30 PM now , and after half an hour, our target has been hit.
+- [8] (NiftyLivewithVivek|hCd2yll4l94) Friends, yesterday we hit our target in the first, and when the SL was hit in the second trade, many people were commenting on yesterday's video about greed or why I took two trades.
+- [8] (ThetaGainers|htMuQrT6z1g) Because when the market is giving buyers a 400-point profit in futures from this territory, they won't feel fear as long as it's near their cost-to-cost area.
+- [8] (ThetaGainers|htMuQrT6z1g) But when you have fear at night about what Trump might say or if there might be a gap down, you cannot calculate it, and that is when panic sets in.
+- [8] (wisetrader2020|nBaXCGNpJrs) If you've made 60, 70, or even 80,000 out of 100,000 today, using the put-writing discipline I discussed yesterday, or in my free Twitter group (which was about a net long, suggesting that the US markets should rise when they open), you've also seen a swing of around 2%.
+- [8] (tradehunter458|vVgRetYh18c) I enjoy telling when we save some stop losses or catch good trades with patience.
+- [8] (Quantsapp|igbAHNkBHqI) Always Obey Trading Discipline: Psychology and Price Action | Quantsapp | Quantsapp
+- [8] (tradehunter458|AkV69zI_u7o) Go in any trade if your setup allows you with proper SL and TP, so no need to fear.
+- [8] (tradehunter458|imAq1GFLpFI) Patience is the main game here as Gold will trap both buyers and sellers, so have confidence in your system and add extra confirmation before entry; it would be better to wait for a pullback even after the trend line breakout.
+- [7] (learntradingwithkb|Y5uIya5aDis) There will be loss and due to this fear many times they do not take the trade and after taking the trade they exit quickly or they are not able to execute their trade properly, they should execute it properly, then if you are a successful option If you want to be, then remove the fear of being wrong in your midst.
+- [7] (TradeWithVikas29|85VW69CWsDc) Nifty 50 Trade For Learning| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (abhayvarn|MaeocbpD69w) Day 5 - Stop Loss Isn’t Optional — It’s Survival #StopLoss #RiskManagement #TradingPsychology | abhayvarn
+- [7] (learnwithmishan|reQcAP3TmCc) DAY 40 30K TO 3 LAKH #tradingpsychology  #scalping #optionbuying | learnwithmishan
+- [7] (TradeWithVikas29|nf82GvDYlwc) Supply Demand Zone Method with Option Hedging | Discipline Trading | Trade With Vikas App  Download | TradeWithVikas29
+- [7] (TradeWithVikas29|4q40LIuq4u0) Trailing Stop-Loss Kaise Lagate hai | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (Pratyay_028|waCTd-mQnbw) How to become discipline trader & great risk management || #shorts | Pratyay_028
+- [7] (TradeWithVikas29|BonbXDI0QrI) Zero Se Trading Roadmap | Discipline Ke Sath | Risk Management | Trading Plan | TradeWithVikas29
+- [7] (TradeWithVikas29|ybrbidVTaww) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (wisetrader2020|OlJaL4v-c-I) If it doesn't work, you can exit with a limited loss through discipline.
+- [7] (TradeWithVikas29|lMKT4dd1HrY) Option Hedging Discipline Trading How to Start  Download App - Trade with Vikas #trading | TradeWithVikas29
+- [7] (TradeWithVikas29|P3HWBU0n120) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (Pratyay_028|PClK_utIK4E) Scalping series || Improve your Trading Psychology with me ||  | Pratyay_028
+- [7] (POWEROFSTOCKSBySubasish|1NWjJNtZQa4) How I Became Discipline In Trading |Trading Experiment Results EP-3 | English Subtitle | | POWEROFSTOCKSBySubasish
+- [7] (tradehunter458|PYy512CDpcU) So guys, if you have closed in green in October, show patience and enter only in high probability trades.
+- [7] (ThetaGainers|CsHhtVrsIkg) If you just watch my video and start trading tomorrow out of greed, thinking you’ll make money because this looks like a great strategy, you will never move forward.
+- [7] (TradeWithVikas29|Q1LVf0FuFW0) How To Trade With Simple Maths | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|Q79vyyhBtXM) Bitcoin Swing Live Trade  Analysis with Discipline and Right Risk Management by Trade With Vikas  | TradeWithVikas29
+- [7] (TradeWithVikas29|QNGtubpY3qk) Live Trade Analysis with Advanced Setup | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradingwithGroww|Qlu5GxPQXdE) Top 4 Trading Questions Answered: Handling drawdowns, revenge trading and more | TradingwithGroww
+- [7] (TradeWithVikas29|DNU3lu-L2JE) How To Define Right Stop Loss | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) So 30th of March was expiry day for this agreement at an agreed upon price.
+- [7] (TradeWithVikas29|xuam1We1_qA) Trendline Intraday Trading Strategy | Risk Management | Discipline | Trade With Vikas | TradeWithVikas29
+- [7] (wisetrader2020|DUQAHzd9fw0) So either you exit at cost or the main trade options multiply, and if neither of these cases happens on a certain day, then exit with discipline.
+- [7] (intradayartist|RC32ci-2Crg) This is what we call discipline, because if discipline is broken, the account won't last long.
+- [7] (Pratyay_028|RJqOKtDX-9Y) Trading with candle psychology #shorts | Pratyay_028
+- [7] (abhayvarn|jO8RjMm55zk) DAY 13 — DRAWDOWNS: THE PHASE THAT SEPARATES TRADERS #trading #disciplinedtrader #intradaytrading | abhayvarn
+- [7] (TradeWithVikas29|RvxlZEjsf3o) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (ThetaGainers|6-TccJUZ-aE) Bitcoin Crash Today: 13% Down, Fear & Greed at 6 – What I'm Doing Now (Hindi) | Theta Gainers
+- [7] (Pratyay_028|rDzifMA6vuU) How to become a Discipline  Trader || option trading scalping series || | Pratyay_028
+- [7] (wisetrader2020|T-K6wyu93yk) ~50 Lacs Profit Today - ITM Puts NIFTY & Steel Stocks - PATIENCE REWARDS !!
+- [7] (thetraderoomsss|UuIC8EiVfWI) If you don't follow the risk-reward ratio in a disciplined way, you'll never be able to trade.
+- [7] (TradeWithVikas29|V0rivINrj94) Liquidity Kya hota hai Trading me | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|V4-F7UY6Ng8) Simple Trading Method with Option Hedging | Risk Management #tradewithvikas #Disciplinetrader | TradeWithVikas29
+- [7] (TradeWithVikas29|VKVeVTtMTL4) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|GHp0_BVRGdw) India's No 1 Trading Institute-Trade with Vikas  #trading #Discipline #Riskmanagement #Optionhedging | TradeWithVikas29
+- [7] (learnwithmishan|yykE6Uddikw) #day102 Patience will reward those who have no greed  #scalping #nifty | learnwithmishan
+- [7] (TradeWithVikas29|Va0iX_Qr7fs) StopLoss Trail Kaise Kare Bade Profit ke LIY| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (BeingTraderOfficial|Vch_Jnks0sU) There is a way and a method to avoid all these things, and if you try to understand it, you can trade without fear once you know that there is no risk to your capital.
+- [7] (Pratyay_028|GWjCINj95Bo) Live market candle psychology || option trading || #shorts #trading | Pratyay_028
+- [7] (TradeWithVikas29|G_N8meomO3w) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (thetraderoomsss|GfntazObfqo) I have explained the seller's psychology, and there aren't many buyers here because you would only buy if you saw a reason to buy.
+- [7] (ThetaGainers|tIbfEf3soUI) month you didn't get to see some money Then the stock in the market increased And then you got to see the profits If you feel like investing then The worm inside you of intraday he won't let you do this thing I will simply tell you that it is a Profitable strategy in long term but in Short term if you are running it You will find many times that your The patience inside will break.
+- [7] (learnwithmishan|0FpiLOl7Kjk) The more India VIX rises, the more fear will increase in people, and if fear increases, people will sell, meaning the market will go down, okay?
+- [7] (TradeWithVikas29|WyJ9dQMdLgQ) Simple Trading Concept  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (wisetrader2020|XFKVF46wB-0) It’s simple, Warren Buffett says that when there is fear in the market, you should buy.
+- [7] (intradayartist|GsH3QTPlziA) By watching this trade war, you can improve your psychology regarding how big traders trade in a live market, and this event is happening on October 24th and 25th; the link for this event is in my bio.
+- [7] (tradehunter458|yrkDWD-lIMI) Using the 921 EMA and some logic along with price action, meaning candlestick psychology, we entered the trend here.
+- [7] (wisetrader2020|7Xfk6lOCy6g) But I tell everyone to keep just this much discipline: if you are buying futures, buy a put.
+- [7] (wisetrader2020|zNNKCvaBXD4) If religion sells any such greed, don't buy it.
+- [7] (TradeWithVikas29|XXwGVqrvtkU) Intraday or Swing Trading Strategy | Risk Management | Discipline Trading  | Trade With Vikas | TradeWithVikas29
+- [7] (thetraderoomsss|2lOftPcOLx8) [clears throat] EMA 9 and 15 EMA EMA market price action liquidity buyer seller psychology trade reversal or trend direction [clears throat] EMA as a support market Cand.
+- [7] (unknown|Xj1iiscwrPM) 7 Most Powerful Candlestick Patterns with Price Action and Psychology | Technical Analysis
+- [7] (TradeWithVikas29|YNPnQRXXOkw) Supply Demand Zone Simple Chart Reading Trading with Discipline and Risk Management  #cryptotrading | TradeWithVikas29
+- [7] (wisetrader2020|YWB4oABI0lY) STOP Using STOP LOSS | Trading Psychology | Tera Emotional Atyachaar | | wisetrader2020
+- [7] (learnwithmishan|YXoyEgYopJ4) #day60 Patience is the key for rule base trading #scalping #tradingpsychology   #stockmarket | learnwithmishan
+- [7] (SEBIRegisteredNanditaRai|HeBcABZYbxM) Sometimes someone says, "Ma'am, the setup was perfect, yet I couldn't enter ." Often, a question comes up that after a loss, I lost control and did revenge trading.
+- [7] (TradeWithVikas29|Yf8Q30vBJCg) How to see Oi data | Option Trading | Discipline Trader | Trade with development | TradeWithVikas29
+- [7] (TradingwithGroww|ybRdZNf7zHE) So what kind of risk management or the execution discipline you guys used to follow and was it sometimes that in your 8 years of your career did you see a big loss?
+- [7] (ThetaGainers|ZGkz9CTI2KE) Bullish spike will be seen whenever You can call this market as such type of market If you are going short then keep a little patience.
+- [7] (learnwithmishan|ZJVz8yN3l_Q) After that, I will explain why I took this trade, but the main thing to learn here is how you should enter and enter without fear, but you should only take one trade a day.
+- [7] (TradeWithVikas29|ZMs7OgP2VXg) How To Start Trading Simple Option Hedging | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (SEBIRegisteredNanditaRai|rWbLQlYz4cw) Then You need a lot of patience; I mean swing trading, short-term trading, and long-term trading are for those who can keep patience and want slow, smooth growth.
+- [7] (learnwithmishan|Z_D0pcYDCH4) #day73 Consistency Over Greed will make you profitable in  #scalping #trading  #tradingpsychology | learnwithmishan
+- [7] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, that is much more frustrating rather than market making a move in the second week and there's a reduction in profit, but in this case, now what will happen all the M2Ms are showing negative, and you have to really really really wait for the decay part, and and that needs huge huge amount of patience actually.
+- [7] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) But then that is also always tricky cuz there is always a fear of reversal.
+- [7] (wisetrader2020|ZlSMGX05fsw) I mean, if you use it as a discipline, you can never make a big loss.
+- [7] (TradeWithVikas29|uNMyuas9xY8) Crypto Option Trading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (BeingTraderOfficial|s3RkzPyQV2Q) So, assume you are getting an approximate range of 400 points, and the probability is 52%, so you shouldn't fear the max loss.
+- [7] (ShankysTrading|ILKAf1C3Wb0) 5 min CPR Trick   5 min Intraday Strategy   1-2-3 Candle Psychology   Nifty50  CPR Intraday  Trading | ShankysTrading
+- [7] (wisetrader2020|_uvLH_RzOfM) Right, but there is this one thing in gold: a regular way to trade expiry is to use the same amount every day, follow the same process, trade those 40 points, and stay disciplined.
+- [7] (TradeWithVikas29|m7UbayJyURY) Option Hedging Adjusment  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|3Rpt8oMpHsI) Profit Trail Kaise Karen  | Risk Management Trading | Trade with Vikas Discipline | Bitcoin Trading | TradeWithVikas29
+- [7] (TradeWithVikas29|qroZrJS_jVY) How to set stop-loss in intraday trading | Risk Management Trading | Discipline Trader | TradeWithVikas29
+- [7] (TheChartistt|m8BCfucfjHM) RISK MANAGEMENT PSYCHOLOGY VIDEO FOR ALL FAIL TRADERS 2026 | TheChartistt
+- [7] (wisetrader2020|b_Px-WborJU) That is the risk, and if it stays in a range, one should exit with discipline.
+- [7] (THEOPTIONSCHOOLofficial|beG8PaMW1D4) He says, "One can never lose money in options if one has patience and is in control of trade.
+- [7] (wisetrader2020|btFoAzsEKio) Fear always lingers after taking a naked trade.
+- [7] (ThetaGainers|c0NyzCtH0ls) So obviously, when it is going into extreme fear, I have made it green so that we think on the buy side.
+- [7] (ThetaGainers|c0NyzCtH0ls) When it becomes very extreme fear, then we go to the buy side.
+- [7] (tradehunter458|cA8a43df1Oc) 70%is the role of your discipline, risk management, and money management.
+- [7] (TradeWithVikas29|nmOZW1YPD3k) Discipline is The Key of Success in Trading #stockmarket #optiontrading #optionhedging | TradeWithVikas29
+- [7] (TradeWithVikas29|0mIx3gywkS4) How to Define Stoploss in Trading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (wisetrader2020|96ulo4VUyzM) The fear is of the long, thick bamboo that will go in after losing the chair.
+- [7] (BeingTraderOfficial|lBSTdq8ajaw) The psychology behind this is, "If it goes down a little, I'll exit." So, don't mess up your psychology like this.
+- [7] (TradeWithVikas29|JusBCkSIdhU) Trading Mein Kitna TAX Lagta Hai| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|th94Tmc9I2A) How to Start Trading with Small capital | Discipline Trading with Risk Management | TradeWithVikas29
+- [7] (wisetrader2020|rcKukycnxUA) Only the 2140 put that I had to take, due to discipline, resulted in a max loss.
+- [7] (TradeWithVikas29|dAdTC38g2D4) Option Hedging with Discipline by Trade With Vikas  | TradeWithVikas29
+- [7] (tradehunter458|dNB2-F9Sbog) So guys, if you have closed in green in October, show patience and enter only in high-probability trades.
+- [7] (TradeWithVikas29|ddwx-LNtrVk) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (intradayartist|uUdZsmtrimg) Aaj ka risk management = ₹10,600 ka reward🔥 Trading is all about discipline, not luck.❤️#trading | intradayartist
+- [7] (TradeWithVikas29|KCbL9-J8KSA) Crypto Bitcoin Live Trade Analysis | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|9OC_jDDiKQ4) Option Trading with Discipline and Option Hedging | Trade with Vikas | Risk Management | TradeWithVikas29
+- [7] (unknown|w1REGlGTj2A) if you appli with discipline in the long
+- [7] (tradehunter458|fAtBpvFJo9U) Scalping Masterclass | Scalping Psychology | Trade Hunter | tradehunter458
+- [7] (tradehunter458|fXE4rLouvAc) I closed before the BTC latest down boom out of fear, but I was holding from the last sell.
+- [7] (TradeWithVikas29|ff5dbYw07s4) How to Control Losses in Trading | Risk Management in Trading | Discipline | Trade With Vikas  | TradeWithVikas29
+- [7] (Trader_camohit|0wERLopsD-E) So, while following your discipline, you need to mark the high and low of the first 30- minute candle that forms.
+- [7] (TradeWithVikas29|9iDhu-Pb6IE) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|qbLm9riUCNw) Live Trade Analysis Volatile Market | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (wisetrader2020|L5cCfpfYijg) ~50 Lacs Profit Today - ITM Puts NIFTY & Steel Stocks - PATIENCE REWARDS !!
+- [7] (tradehunter458|gBb7Jc_orCQ) We entered the trend here using 921 EMA logic and some price action, meaning candlestick psychology.
+- [7] (TradeWithVikas29|LNwWBMDCKsM) Choti Capital se Trading Kaise Start Kre | Risk Management | Risk : Reward | Discipline Trader | TradeWithVikas29
+- [7] (learnwithmishan|ggPf9UyNuYo) PATIENCE IS THE KEY TO SUCCESS IN TRADING #scalping  #nifty #day110 | learnwithmishan
+- [7] (TradeWithVikas29|jW8AcdomT7g) How To Start Trading with Simple Chart Reading | Discipline | Risk Management Trading | #trading  | TradeWithVikas29
+- [7] (TradeWithVikas29|ABm-7oX-rvQ) Loss Day  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (wisetrader2020|gyTvUM7W5Rk) There is also a benefit to sleeping; if you stay awake, you might make a mistake , exit early, or book losses out of fear .
+- [7] (wisetrader2020|gyTvUM7W5Rk) Now they'll watch the elections; the gambler is already having a panic attack , fearing my 5 lakhs might become 50.
+- [7] (NiftyLivewithVivek|h4Iw3tfl-MU) When we work with patience and accept whatever reward we get, we will be able to become net profitable in the long run.
+- [7] (tradehunter458|v99K6BIC0o4) Price Action Trading Psychology || Trading Mindset || Candlestick Psychology | tradehunter458
+- [7] (unknown|hMLXWoy1y2I) Trading Psychology & Risk Management MASTERCLASS | Trading Course (Day 9/10)
+- [7] (TradeWithVikas29|Lh_Sa8_EnKQ) Simple Chart Reading Market Analysis with Live Trade | Risk Management | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (tradehunter458|hWMEib2wN18) Closed it before the latest down boom out of fear, but was holding it from the last sell.
+- [7] (ThetaGainers|htMuQrT6z1g) As soon as the loss accidentally touches 40,000 to 50,000, you get scared, thinking, "I went from a 1 lakh profit to a 50,000 loss." You'll cut everything out of fear, and this is exactly where a small candle won't form.
+- [7] (learnwithmishan|4adxxtPIeWI) #day66 1:1 RR is the key for profitable trading #tradingpsychology  #scalping #stockmarket | learnwithmishan
+- [7] (wisetrader2020|hx6str6RflY) If it stays in range, you can exit with some discipline—if this much premium is lost, exit.
+- [7] (tradehunter458|i600Qfz1u90) The 70%role belongs to your discipline, risk management, and money management.
+- [7] (thetraderoomsss|iCbM5VL5zMg) Candlestick Trading Psychology || EP-3 || The Trade Room - Mayank Raj | thetraderoomsss
+- [7] (wisetrader2020|AhHe6zwG52k) If it doesn't work out, you can exit with a limited loss using discipline.
+- [7] (TradeWithVikas29|15aP_eTDgpI) Option Hedging| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|AsguUzCVx_w) How To Start Trading With Discipline Learning #trading #crypto #cryptohedging | TradeWithVikas29
+- [7] (TradeWithVikas29|j3b_4ZTOQJU) How To Groww Small Capital | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (THEOPTIONSCHOOLofficial|4gpW2RP014Q) When When you sell a call, the fear is that okay, market suddenly shoots up, that call can give me loss.
+- [7] (TRADINGCAFEINDIA|AuH5dwLyyx8) Ive first of all stop loss around 170 set ratio Almost 38 point 66 point is to 1.5 reward patience Oh go please every time I come to the stream made some good gains.
+- [7] (THEOPTIONSCHOOLofficial|B0aGS5PKnRU) So, I'm not saying that okay, everybody in options trading makes money, but yes, if you work in a disciplined way, if you know how to avoid risk, if you know how to mitigate risk.
+- [7] (TradeWithVikas29|vO8t2GGQMmI) Profit Trail kaise kare Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [6] (SEBIRegisteredNanditaRai|O_Rk2oJHUbM) Traders Mistake Series| Ep-12 | Fear after Loss | SEBIRegisteredNanditaRai
+- [6] (TRADINGCAFEINDIA|QJcKeBQPNc4) No, brother, you haven't practiced any strategy, you don't trade with discipline, and you don't follow any risk management.
+- [6] (THEOPTIONSCHOOLofficial|wdSydD8R170) I'll say like many other strategies, calendar spread is a strategy of patience and precision.
+- [6] (abhayvarn|kqoTzSnVqXg) DAY 8 — OVERTRADING: WHEN DOING NOTHING IS A DECISION #overtrading  #disciplinedtrader   #smartmoney | abhayvarn
+- [6] (thetraderoomsss|RMwUsnJB40c) How to get your entry here, we are seeing a very good market, we are seeing the bearings, so how do we have to find out the entry in it, as soon as you see here, this candle has crossed from above, our overall trade is DR trade and by keeping a little fear sideways, this is I had made a police candle but took all this rejection and ran it down and gave Dr.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) Here loss of Rs.22-24000 can be seen which show you a panic scenario, but this loss is Rs.1000 that means if the quantity size is not correct, no doubt, you will feel fear and here there is loss of Rs.25000, we will cover this in the future, it is not a big thing.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) If you follow this then in 2-3 months you will understand how much the psychology can be affected in the market, how fear and greed works, then slowly you will start becoming a trader.
+- [6] (intradayartist|2mBbLw1XdCU) That is why I tell you that patience is the real strategy in this market, which can keep a trader alive, and finally, you can see my risk management.
+- [6] (unknown|HhP-NV-Ea9A) Fear of unknown, because some macro event has
+- [6] (unknown|I2VKxnyDF30) Risk management and discipline are
+- [6] (SEBIRegisteredNanditaRai|yiQE3qVpBuc) Ma'am, PB Fintech is testing my patience, after a profit of ₹ 10,000, it's back to CTC, it will definitely make me a trader.
+- [6] (POWEROFSTOCKSBySubasish|oGCxbyekGag) But In real market, things  can be completely  opposite, when you start trading then only you will know that in trading 60% psychology works, 20% depends on your setup and rest 20 % is your money management.
+- [6] (THEOPTIONSCHOOLofficial|beG8PaMW1D4) So, whatever trade worst of the trades whatever you have done, that can also be taken care if we have that kind of patience that okay, I'm not in this markets for 1 day or 2 day.
+- [6] (TradeWithVikas29|cK36xzyqccE) If your Position Size Right, Then you Achieve Everything in Trading #Discipline #tradewithvikas | TradeWithVikas29
+- [6] (wisetrader2020|hx6str6RflY) So don't be undisciplined by betting on the expiry without knowing the situation.
+- [6] (learnwithmishan|iDhTKlXl2CM) It's fine, even if the 100-200 of you watching can learn something from this— that you can make good money even with two or three lots if your risk-to-reward and psychology are spot on.
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Yes, you people are told that SL should be put in the system so that your psychology is not intact.
+- [6] (unknown|s2CginCoAic) sound risk management, and a discipline
+- [6] (wisetrader2020|lQR9INcJBQU) But still, you have to hedge with discipline.
+- [6] (tradehunter458|18IBLsQw7tA) Please explain candlestick psychology.
+- [6] (learnwithmishan|McLiCU39xqk) Just as you shouldn't sit in fear during a stop loss.
+- [6] (NiftyLivewithVivek|1E0jG9sybMw) Friends, our SL has been triggered today, but no matter, we will stick to our discipline.
+- [6] (TradingwithGroww|BF4eh0_Xy3E) >> [snorts] >> So, even if you read 100 books, until unless somebody experience the greed, fear, and then >> [music] >> um take some impulsive trade and then get a hit, that got to be experienced.
+- [6] (learntradingwithkb|opGROajOrhU) Disciplined entry and stop loss trailing will make the setup effectively work based on trend days or volatile constructs followed by the exception.
+- [6] (wisetrader2020|NEu_UU-Eagk) Once you get that attitude and discipline within you, then whether you trade with 25,000, 1 lakh, or 25 lakhs, it won't matter.
+- [6] (wisetrader2020|4sLhVZIjrlA) Brother, no , for those who are trading systematically with risk management and discipline, being profitable in crypto is no big deal.
+- [6] (SEBIRegisteredNanditaRai|4swVu3cxvIY) There is only knowledge, discipline, and risk management.
+- [6] (SEBIRegisteredNanditaRai|4swVu3cxvIY) My patience and your support as well.
+- [6] (traddervvipul|oj1879ZKfSs) Agreed, absolutely agreed that you need a lot of money to work in equity, because if you sit down to work in equity with ₹ 20,000, how much will you earn from that?
+- [6] (learntradingwithkb|-SiGPRE6x7k) Was it over-leveraging, revenge trading, lack of stop-loss, or poor risk management?
+- [6] (tradehunter458|OC3pwtxsmfM) Yesterday at 11:24, the trade in Nifty tested my patience while holding; yes, Nifty is acting up again today.
+- [6] (intradayartist|Bug6jsMjois) But I believe that a trade missed due to lack of discipline is much cheaper than a trade that results in a loss.
+- [6] (wisetrader2020|CU0eWQ8QbHA) And it is highly reliable; meaning the probability of success is good, you just have to maintain the discipline of daily call writing.
+- [6] (unknown|OVzeSPjJ7Ig) sizing and max loss discipline matters
+- [6] (wisetrader2020|CU0eWQ8QbHA) It is fear, fear-based selling, which will eventually be bought up.
+- [6] (SEBIRegisteredNanditaRai|ObBuHPHZOaA) It includes price action, futures and options, your trading psychology, order flow, and everything including strategy building.
+- [6] (BeingTraderOfficial|1L0ZV1wdxO8) Fifth, you'll have no fear factor because your stop loss will be small.
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) Good morning, earned 3000 from your stream yesterday, but after reaching 10000 capital, greed led to a 8000 loss .
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) If you end the day with a loss after making 900 points in Sensex yesterday, that's wrong; it's your greed.
+- [6] (NiftyLivewithVivek|CnOzwq5smiE) But our SL is fixed, so we don't need to fear anything.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) But our risk management or psychology about SL, we don't manage that.
+- [6] (learnwithmishan|Pf-mexnKWns) It's 2:50, 3 hours have passed since taking this trade, and I've been holding it with patience thinking the target will come now, now, now, but it isn't coming, so I will book it at 24150.
+- [6] (intradayartist|k-Kcu4lokcw) But friends, you can see one thing, I came into the market again today with the same strategy, the same psychology, and the same risk management.
+- [6] (wisetrader2020|CuZrd9Fuw_Y) Trading here is a different experience, provided you understand hedging and trade with discipline.
+- [6] (Quantsapp|1QS_P1jO1HA) Trading Psychology, Discipline aur Price Action (Hindi) | Quantsapp | Quantsapp
+- [6] (iofshindi|QYUdg0seZ2A) Psychology, risk management, and multiple strategies, okay?
+- [6] (tradehunter458|Cyv96fahxcs) If you overtrade and sit glued all day, you can do 12-15 trades a day.
+- [6] (hiteshnanwanilive|QadtW9HLeMc) So, I'd like to talk to you not about trading, charts, technical analysis, SMC, and option chains, but about trading psychology.
+- [6] (wisetrader2020|ukTzfVb_xO4) So trade with hedging , discipline, and wisdom, alright?
+- [6] (unknown|1UZ-_nwjSDY) should fear breaking risk management.
+- [6] (hiteshnanwanilive|Qjw13owYpZM) There's a course on option selling, option hedging strategies, and stock options psychology; I've also discounted some of that.
+- [6] (wisetrader2020|DH4EbTYd1So) I hedged my futures and options with complete discipline this time and was finally rewarded.
+- [6] (TradeWithVikas29|vVm5HDOj3Io) For Join Community cheak long videos Description | Discipline Trading | Crypto Trading | TradeWithVikas29
+- [6] (tradehunter458|DZhEyjMdY9o) No, if you have the time and the patience, you can do it on 15 minutes.
+- [6] (tradehunter458|DZhEyjMdY9o) This is based on the judgment I made using what I've learned from trading for so many years and my knowledge of candlestick psychology.
+- [6] (SEBIRegisteredNanditaRai|oHV2YQF-KzY) Like you're taught trading is about psychology, mind, and risk management.
+- [6] (BeingTraderOfficial|R37uyimnUQ4) The great thing is that it comes with a 100 %money-back policy, so you don't need to fear about what will happen if this course doesn't benefit you.
+- [6] (tradehunter458|RD89EG5lBMc) No, if you have the time and patience, then go for 15 minutes, absolutely no problem.
+- [6] (tradehunter458|RD89EG5lBMc) This is based on the judgment I made using what I've learned from trading for so many years and the psychology of candlesticks that I know.
+- [6] (tradehunter458|Dgo_QQ9vwKY) Brother, if you had patience for 2 hours , then keeping it for 10-20 minutes or half an hour more, what difference would it make?
+- [6] (tradehunter458|Dgo_QQ9vwKY) Took a sell at 3748 at 6.5, and damn it , I booked it at 3725 out of fear, but you booked well, brother, from 48 to 25 is a good target, you took 23 points, what else do you want?
+- [6] (tradehunter458|m3bUqqWhDVI) You fear that it might reverse and hit your stop loss.
+- [6] (ThetaGainers|5pp6TMGC35g) | Market Fear = Profit Opportunity | VIX Strategy | Theta Gainers | ThetaGainers
+- [6] (learntradingwithkb|vV1vZh3hmAY) Stage 1 when rots growing in soil that Was My Struggling Stage From 2010 To 2015 My biggest mistake in five years of struggling phase was that I was looking for the perfect trading setup The I Was Simply Working On The Perfect Trading Setup I Wasn't working Risk On Psychology I was not lacking in management.
+- [6] (tradehunter458|DrlV8sQDLKA) Please explain candlestick psychology .
+- [6] (tradehunter458|5t-817FDUCs) Trading on support and resistance works well, but there is some fear too.
+- [6] (intradayartist|pE9JP2oQmf4) Trading ka asli hero wahi jo stoploss respect kare 💯#TradingLife #Discipline | intradayartist
+- [6] (wisetrader2020|kndWjUJEoyo) So, the discipline here must be that if Bitcoin, let's say, breaks 46 800.
+- [6] (tradehunter458|S04sFR7VXMI) Once I set it, I will leave it, I won't even look at it because my trade has become risk-free, all my targets and stop losses are automated, so why fear?
+- [6] (wisetrader2020|tyKVaLvJ5Ko) The overtrading problem isn't ending, I'm always in a hurry, it's 2 lakhs now, what should I do to have patience?
+- [6] (THEOPTIONSCHOOLofficial|S9TDkbony3Y) Once market start moving up, and you fear that okay, market in this case, suppose market will go above 18,500 or 18,600, what I need to do is I need to buy another call.
+- [6] (THEOPTIONSCHOOLofficial|wkuv5bZR_Ek) So as soon as I get my 2 to 3% 2% of 40,000 rupees is 800 rupees 3% of a 40,000 rupees is 1 1200 rupees 1,300 1400 rupees once I get that I should leave the trade that time I should not be greedy that no no let me let me make a killing and that killing will kill my trade right so when will I do the adjustment what adjustment I will do so maybe I will do an adjustment when market touches 15,800.
+- [6] (wisetrader2020|zONtBYL4gE8) See Deepak, "Hi sir, missed executing profit booking technique on 85000 CE, it went to 3000 now 1000." Deepak brother, the thing is , there's a rule, a discipline; if the option is 3%in-the-money, why do you need to hold 3000 points of premium?
+- [6] (intradayartist|EyNB9Tn6Xes) But friends, what I feared happened: my stop loss was hit.
+- [6] (tradehunter458|6I27dvwvhKg) Brother, if you had patience for 2 hours , then holding for another 30 minutes wouldn't have made a difference, right?
+- [6] (wisetrader2020|zNNKCvaBXD4) Buy the fear SELL the GREED 🔥 #fear #greed #trading g | wisetrader2020
+- [6] (tradehunter458|6I27dvwvhKg) I took a sell at 3748 at 6.5, but damn, I booked it at 3725 out of fear.
+- [6] (wisetrader2020|-GRV_dAKnX8) And this too with discipline; if it halves, if it hits 1 lakh from 1.9.
+- [6] (tradehunter458|TeB1a2ZNJqc) I will make a single video on risk management and trading psychology, or we'll see.
+- [6] (wisetrader2020|t9Ye7R0AZug) By trading properly, hedging, option writing, slow and steady, much more than your monthly salary, provided you have discipline.
+- [6] (tradehunter458|l_Q61aS4Eec) Please provide guidance on candlestick psychology.
+- [6] (intradayartist|Ug98Qh0cAnw) This is called risk management; it's actually the strategy—risk management and psychology, there's no other strategy in the market.
+- [6] (learnwithmishan|6cjogzPw_wA) So if it comes back to 177, we won't be greedy at all.
+- [6] (BeingTraderOfficial|rieGKXObXaI) Because of this, I have no fear of theta decay; in fact, I am going to benefit from it instead.
+- [6] (POWEROFSTOCKSBySubasish|xrNm-kcez-c) It has psychology, money management, risk to reward, strike price.
+- [6] (Trader_camohit|UuGTgZmJmA8) The only fear was that the level from where the buying came, it was a resistance level.
+- [6] (wisetrader2020|FqnnQ44saGI) If you get it from here, I mean roughly around 2250, definitely book it, don't get greedy.
+- [6] (tradehunter458|rQ3Fsf5hz2g) I see the 921 EMA trade forming right before my eyes, yet I can't take the trade due to fear, and that same trade hits the target, and when I do take the trade, it feels like this, please suggest a solution.
+- [6] (SEBIRegisteredNanditaRai|Fst5u92yOrA) Including order flow, market profile, volume profile, trading psychology, price action, strategy building, I mean I cover almost everything in it.
+- [6] (wisetrader2020|zONtBYL4gE8) Who all hedged with discipline?
+- [6] (SEBIRegisteredNanditaRai|Ft7H1q0QVT0) So, we all get good opportunities in the market, but the most important thing is to continue our trading journey with patience while following proper risk management.
+- [6] (thetraderoomsss|UuIC8EiVfWI) If you like this video and it crosses 50,000 likes, then Part 2 will also appear on trading psychology.
+- [6] (learntradingwithkb|l7GKm70J_q8) Like I said, it is very important to have discipline in scalping.
+- [6] (intradayartist|6ss23WXNrOA) I wasn't too greedy because I had to exit that day, so I took a 1: 2 reward ratio.
+- [6] (POWEROFSTOCKSBySubasish|VUNfeyi7Cgw) I will hold and keep it In the end in day when whatever I got that I've got it went 1:3 or 1:4 or 1:5 I don't care we are not focusing on risk to reward We are doing discipline And I will take only one trade in a whole day What will happen due to that ?
+- [6] (POWEROFSTOCKSBySubasish|VUNfeyi7Cgw) It is possible that there will be loss of 50,000 If there is loss of 50,000 then what you will get You will say that Sir what is the benefit there was a loss Yes I have taken loss of 50,000 I have learned discipline I have learnt to control over trading How?
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) It moves this way, so many people lack patience, or they feel that their SL might get hit.
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) We fear that our stop loss might get hit.
+- [6] (wisetrader2020|uBSzrEBRpFA) I could talk more about this, but risk management, money management...And this limited risk, predefined risk, and open for rewards, there are many things I could mention, mostly related to psychology.
+- [6] (learnwithmishan|VdSWTKPaGWM) Watch this video for TRADING PSYCHOLOGY  #scalping #stockmarket #optionbuying | learnwithmishan
+- [6] (wisetrader2020|zONtBYL4gE8) Now, when Bitcoin was at 86,000, Bitcoin and Ethereum at 2815, 27 whatever—all these trades, this morning when Bitcoin was almost 88,000 and Ethereum at 2870, these options...listen carefully, and I even wrote about it in the discipline section, look at how important that discipline is.
+- [6] (unknown|s4hWXHrnS3M) 🔴Power of Risk Management 📊‼️ Trading discipline ‼️Pkr Trading
+- [6] (wisetrader2020|zONtBYL4gE8) So, I executed that discipline, realizing that the put writing was giving a loss.
+- [6] (abhayvarn|7HGhE6m2R5g) What are the 6 regions being planted in the market and if there is a fear of adjectives then all these
+- [6] (wisetrader2020|WIMdkMutNYE) This is why I talk about discipline, that if you have a capital of 1 million , don't use more than 200,000 or 300,000 at most.
+- [6] (TradingwithGroww|ybRdZNf7zHE) So what kind of risk management or the execution discipline you guys used to follow?
+- [6] (wisetrader2020|GaEFNjy_Q1A) If you don't have the patience for 24 hours, then don't do it, there's no compulsion.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) And this scenario will be the scariest because this market is coming down lower than your buying price so you will feel fear here, you will not be afraid here, you can hold for more time because here you will have a loss of hardly Rs.1000 if this goes down by, say, Rs.20-25.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) If you are feeling fear in the market then your position sizing is 110%, definitely wrong.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) Here I may feel fear, in this case it will be fine even if I don't look, but here it is showing me loss of Rs.12000-13000 so I may feel fear here.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) Same happens in your case, you people take wrong position size so, no doubt, if market went up from here then I would have got profit according to 1000 quantity, but if, like in this case market is coming down in reverse, a loss of Rs.19000 is happening, this will create fear in me.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) But if loss is Rs.1000, you can bounce back, you can plan your next trade because it doesn't affect the psychology, fear won't be much, but if quantity size is wrong, like here without looking at amount of money, I bought 1000 quantity just because I can.
+- [6] (ThetaGainers|Gh1Ov3X-8Ww) you start doing revenge trading Yes, it happens many times that your mind Stress keeps increasing in me and this thing There is no swing in swing trading What happens in trading is that you have to You have to give only half an hour and you Decision taken, you are fixed beyond that, SL felt.
+- [6] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) Quantity should be kept low, like I said, here I was thinking about Rs.25-30 upwards and I will get Rs30-40000 but, if I can control it when it goes downside, my psychology is not affected, that means i am in correct state of mind to trade.
+- [6] (tradehunter458|WVbwwn3xItY) Liquidity plus candle psychology .
+- [6] (POWEROFSTOCKSBySubasish|7QAt27-nfT8) I tell you that you come to the market for three months thinking that I am going to have losses, market will take all my money, but chances are very rare that the market will take all your money, if you follow discipline because if the market was going in a straight line 30-40% of the time, maybe if you are in the oppsite direction, you will lose all money.
+- [6] (unknown|Wkt9kog5xBQ) and there risk management the psychology
+- [6] (learnwithmishan|Wo67QS1m--c) ONE THING THAT YOU ARE MISSING AS A TRADER #tradingpsychology #trader #scalping | learnwithmishan
+- [6] (learnwithmishan|7TKF2YkqtzA) How Operator Use Price Manipulation to hunt stoploss #trading #tradingpsychology #stockmarketindia | learnwithmishan
+- [6] (POWEROFSTOCKSBySubasish|7QAt27-nfT8) In the coming time, on psychology and live trading, whenever I go on tour, I will continue the videos for you so that I am also commiting for one year to provide as much learning as possible for you, and you too, like I said, commit that if you have come to this line, you have thought of this work, give 100% efforts for it.
+- [6] (hiteshnanwanilive|X-X4sZelTa4) The giveaway will happen after the 31st; of course, the psychology courses for the July month giveaway are still pending.
+- [6] (tradehunter458|scngROOF-d4) Just have to follow the SL and discipline.
+- [6] (abhayvarn|2hkgBkrWsKQ) DAY 11 — EGO VS DATA: WHY EXIT FEELS HARD #trading #disciplinedtrader #retailtrader | abhayvarn
+- [6] (ThetaGainers|GvtMkKNqh_s) don't be too greedy here | Banknifty | Theta Gainers | ThetaGainers
+- [6] (SEBIRegisteredNanditaRai|XkN6lLY0swE) So, eventually, the truth is that we are not taking revenge on the market.
+- [6] (SEBIRegisteredNanditaRai|n3Y31w5fgXA) Order flow means I teach a combination of price action, order flow, market profile, and trading psychology.
+- [6] (intradayartist|Y-fd-IxSwj0) We just need to keep our discipline and risk management under control.
+- [6] (wisetrader2020|Y-xL_-x9Cwk) So, one rule or discipline would be that approximately 80%of your trades should be option writing, because if you don't talk about thousands of years of market data, then look at hundreds of years of data for any index.
+- [6] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) When the market moves 250 points after opening, people with at-the-money will be the most fearful like "What to do with this leg?
+- [6] (tradehunter458|yrkDWD-lIMI) This is candle psychology, it was a bit of a candle psychology topic.
+- [6] (POWEROFSTOCKSBySubasish|oGCxbyekGag) Once if your psychology will be fine then down the line, when you struggled 5-6 months ago, then within 2-3 months if you fix your psychology, then every trading you are maintaining, taking less losses.
+- [6] (learnwithmishan|ZDmxh7PkwN4) EASY METHOD FOR TRADING PSYCHOLOGY TO HOLD A TRADE  #scalping #stockmarket #tradingpsychology | learnwithmishan
+- [6] (traddervvipul|zeEjNusVV1A) People all over the world are trading with a stop loss, with the right mindset, and with discipline.
+- [6] (tradehunter458|ZHlBUdXVmu4) Working with you has given me some patience when taking trades, and after taking a trade, I stick to it 1: 1.
+- [6] (unknown|n7NJCl0VZ0w) psychology is risk management you see
+- [6] (wisetrader2020|I9li7ReuamQ) So, price action is suddenly bullish despite all the fear.
+- [6] (tradehunter458|37NPjXISkxE) Please provide guidance on candlestick psychology.
+- [6] (wisetrader2020|ZlSMGX05fsw) Yeah man, I want something to come out in the Fed minutes that creates fear in the market , fear.
+- [6] (tradehunter458|37NPjXISkxE) No discipline, no risk management, nothing.
+- [6] (tradehunter458|_-jbtxpV6oA) I will make a single video on risk management and trading psychology, or we'll see.
+- [6] (NiftyLivewithVivek|vudHb8J8M-M) But with risk-reward and discipline, we will eventually become profitable.
+- [6] (unknown|-GahsuucqaU) Master Advanced Chart Reading | Learn Pro-Level Price Action and Psychology
+- [6] (tradehunter458|_IbVzUcEsDw) Working with you has brought some patience when taking trades, and after entering, I hold the trade until 1: 1.
+- [6] (Quantsapp|INHyQiZGiEQ) The Role of Discipline in Risk Management for Trading | Stick to Your Plan | Quantsapp
+- [6] (tradehunter458|_Vb_URupqdI) Sir, does candle psychology play a role in your strategy ?
+- [6] (NiftyLivewithVivek|sjUPL2biMmw) But in my discipline, I had kept my stop loss somewhere here.
+- [6] (tradehunter458|_b3C7cTv_Go) Perfect rules, perfect discipline, awesome results.
+- [6] (tradehunter458|8KqFnua2Cu0) Sir, trading on support and resistance works well, but there is also a bit of fear.
+- [6] (wisetrader2020|oAU5kPM5UOI) As a discipline, I mentioned two years ago, never let this go above 80, right?
+- [6] (wisetrader2020|_uvLH_RzOfM) Email me first, saying, "Brother, I have reached this much." After that, we will create a proper strategy where safety is first and profits are later, because intense greed kicks in, like "I reached 140 from 1 lakh." I reached 30.
+- [6] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) Ma'am, PNB Future is testing my patience; after a ₹ 10,000 profit, it's at CTC, it will surely make me a trader.
+- [6] (THEOPTIONSCHOOLofficial|pA73N_22KPs) Next day, okay, now I'm making ₹20,000 and this is the time when I should not be greedy.
+- [6] (wisetrader2020|scTxkHagUao) But if you maintain position sizing discipline, like, "If I have 10 lakhs, I'll trade with only 2 lakhs," you'll survive with your own discipline.
+- [6] (tradehunter458|a7A2jmdwlqg) The day you understand candle psychology , any strategy you're trading, that strategy will change on its own.
+- [6] (learntradingwithkb|vV1vZh3hmAY) something or something I should do that I mean I have been doing so much work but not doing that thing If I have been doing what I should do then something is missing so see one thing I had put a good habit in 2015 which When I started working on psychology, I started maintaining my trading journal.
+- [6] (tradehunter458|Im4PKt0aRrE) So, if you feel like you've already given the market a lot of time and are wondering how much longer to wait, let me tell you that it took me 3 years, so don't worry, everything happens with patience .
+- [6] (tradehunter458|aBFTfyKMIMw) If Gold breaches 4185, the level could be a good buying opportunity with proper reward and discipline.
+- [6] (wisetrader2020|zNNKCvaBXD4) Similarly, in life, the fear religion gives you—that if you don't do it, you'll wander in 8.4 million lives.
+- [6] (wisetrader2020|8gHH1cjCNAs) Capture them methodically, with discipline and hedging.
+- [6] (learnwithmishan|uJZBfNwjCbE) SENSEX EXPIRY TRADE ANALYSIS AND PSYCHOLOGY || LEARN WITH MISHAN | learnwithmishan
+- [6] (POWEROFSTOCKSBySubasish|k3VSqx2emhA) you understant that you have to do backstage in the setup you have to wait with patience then you will fight back after that phase when you get some setup you saw the setup then also have checked the profitibility of that after that the phase of position sizing will start almost 4-5 years i did fighting on this phase i learnt about market in this phase..
+- [6] (BeingTraderOfficial|-k2CLXRVt5k) I'll recover this loss tomorrow, but if I overtrade, do something like that, engage in revenge trading, then this loss could increase to 2,000, 3,000, or even 4,000 .
+- [6] (wisetrader2020|oAU5kPM5UOI) This is discipline; if it's below 80, you are in control, but 133 means...you can see and measure here, "Hey, I'm sitting at this much risk," okay?
+- [6] (unknown|atje92Kyiy0) The Only Way To Become  Scalpers - Trading Psychology
+- [6] (BeingTraderOfficial|8h7Il6LQ1dw) Trading Psychology & Risk Management | BeingTraderOfficial
+- [6] (wisetrader2020|0Miiu0rvZMo) It might dip a little, to 2000, 2050, and here, those who are greedy or increasing their position size, the crowd that's rushing in—it might shake them out before the next level of the rally begins.
+- [6] (wisetrader2020|b_Px-WborJU) You have to maintain that discipline, otherwise, one candle wipes out all the profit.
+- [6] (wisetrader2020|b_Px-WborJU) So , regarding exiting, brother, keep your own trailing stop loss and maintain your discipline.
+- [6] (wisetrader2020|J71Fg2dXpd8) There is a hedge on both sides, right, so that is discipline, it is a given.
+- [6] (wisetrader2020|J71Fg2dXpd8) If your option strike goes 15-20 points in the money, then just execute the discipline.
+- [6] (tradehunter458|bawRq2sLJ5U) Brother, I am trading with full discipline using my price action.
+- [6] (wisetrader2020|btFoAzsEKio) If you keep your capital positioned correctly, like, "I have a 100,000 account, but I'm trading with only 1-200,000 rupees." Maintain discipline: don't gamble, that you've invested all your capital.
+- [6] (unknown|vdBt0zeRRAY) 40% fall when there is fear on the
+- [6] (wisetrader2020|nUby3dwY888) Dark Psychology: A Parent can be Evil If ⚠️ #Awareness #Mindset | wisetrader2020
+- [6] (unknown|3tXRyoidAxw) about trading psychology risk management
+- [6] (tradehunter458|J8gQEM_9cLE) Brother, I am trading with full discipline using my price action.
+- [6] (unknown|JDgyo3StoRY) candle, but now I shouldn't be greedy,
+- [6] (traddervvipul|JG9V3fBY4os) Was struggling with stop loss discipline but slowly I developed the help of your very good.
+- [6] (Quantsapp|xWoI2Jq7jqU) Tom's our stuff so we are again glad to have him in India and trust me it was a very difficult time for us to go and convince him to come down to India because obviously because of the age factor he was not very keen on travelling down about 16 17 16 hours of flight right so but finally he agreed and he'll be there in Indian if I think about mr.
+- [6] (wisetrader2020|uAKoV01odBs) With discipline And hedge it By buying a lower option.
+- [6] (tradehunter458|cCvbeqnKgxo) So, as soon as a red candle forms, what do many people do out of fear?
+- [6] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) The only fear is that there shouldn't be a gap up.
+- [6] (tradehunter458|JbBi19intgY) Sir, candle psychology plays a role in your strategy.
+- [6] (wisetrader2020|JnC04-G5LhA) I am thinking that many people have reached the "crore club," and if that knowledge reaches them at the right time regarding what to do with a 1 crore capital, many will be saved from losing that money, because controlling greed is a very difficult task.
+- [6] (SEBIRegisteredNanditaRai|cndYujjYHVg) So, trade with confirmation and disciplined risk management.
+- [6] (Trader_camohit|9BzbnvlQYqk) In which I have shown examples of market structure, price action, liquidity concepts, FVG, trading psychology, and live market analysis.
+- [6] (ThetaGainers|cpGQRKPOnXo) Loss of 2500 then 1000 book then 1000 book again Then 1000 books will improve your psychology a lot.
+- [6] (tradehunter458|K1yEv1JJgAM) As I mentioned, risk management, money management, and psychology are all essential.
+- [6] (POWEROFSTOCKSBySubasish|42J_foitsdI) But after that when a scenario of losses comes when scenario of 25% losses starts coming people are confused again What happens because of psychology either they will lose by taking big quantity So when I will tell in the next video when the quantity should be increased then this point will also be clear to you.
+- [6] (learntradingwithkb|cuf0gudmrTk) So as soon as you took the trade, as soon as your trade started getting prolonged, like suppose after 10, 15, 20 minutes of your trade your trade did not reach the target, then what happens is that a fear starts creeping in you," Hey man, this trade is getting prolonged so much...!
+- [6] (unknown|K3FV36YHdRk) trading psychology and risk management
+- [6] (wisetrader2020|9Lfkl7Rqv8E) The straddle discipline, the strangle reverse writing.
+- [6] (POWEROFSTOCKSBySubasish|d9PZBSn-WAs) if i can made 20 lac in a day that doesn't mean you can also make the same amount it doesn't matter if you have 10cr or 20cr in your account market is sufficient hungry and can take all of your money if you are not disciplined..
+- [6] (SEBIRegisteredNanditaRai|dExQj5W1v28) No, no, I explain a combination of price action, order flow , futures, options, and psychology.
+- [6] (wisetrader2020|dG5J9SB0ftg) But we will do it with discipline and risk management.
+- [6] (wisetrader2020|dG5J9SB0ftg) There, I will share all the rules, discipline, hedging, capital allocation, risk management—everything—all rules, discipline, and daily updates will be in that group.
+- [6] (SEBIRegisteredNanditaRai|oVJUpIUCRes) We should all find good opportunities in the market, but the most important thing is to continue our trading journey with patience while following proper risk management.
+- [6] (wisetrader2020|9Lfkl7Rqv8E) As a discipline, you don't want to take the max loss, right?
+- [6] (iofshindi|K3m5-9r5f4k) Risk management and psychology are the only two things that can help you survive.
+- [6] (tradehunter458|drAoS4m-Um8) If gold breaches the 4185 level, it can be a good buying opportunity with proper discipline and discipline.
+- [6] (POWEROFSTOCKSBySubasish|ldUx_UYE31A) But generally, just because people have money, if we tell them that the fees if 25k, 50k, or 100k, they have money, they come but they don't have the patience to earn money because they have not given that much time.
+- [6] (learntradingwithkb|l7GKm70J_q8) In scalping there should be a dedication and a discipline.
+- [6] (THEOPTIONSCHOOLofficial|eDgXUSN08FE) If you trade with patience and disciplined manner, this 24% is definitely definitely possible.
+- [6] (THEOPTIONSCHOOLofficial|eDgXUSN08FE) This is a magic of disciplined trading with hedge strategies and proper right time adjustments.
+- [6] (wisetrader2020|9Lfkl7Rqv8E) That's a different matter; I covered it by earning $ 875 through writing, so if you do it with discipline, it works out .
+- [6] (tradehunter458|4LIHZ-6UVAw) The BTC entry is triggering, I just have to wait for the closing, but the fear is that it might form a very large candle.
+- [6] (wisetrader2020|KM3zWsZWBeE) Yes, we don't compromise on discipline regarding hedging and other things.
+- [6] (hiteshnanwanilive|eZmtdyIwnJI) If it breaks 270, then, yesterday I got your courses and purchased the psychology course.
+- [6] (tradehunter458|4LIHZ-6UVAw) All my automated targets and stop losses are set, so why fear?
+- [6] (Trader_camohit|KSBgkFcfqz0) As soon as you get your 1: 5 target, quietly leave the market, because if you sit after that, you will overtrade.
+- [6] (hiteshnanwanilive|eZmtdyIwnJI) Understand the psychology that breakout means moving out of a range.
+- [6] (hiteshnanwanilive|eZmtdyIwnJI) Did you understand the real psychology behind a breakout?
+- [6] (hiteshnanwanilive|eZmtdyIwnJI) I’ll leave the price of the psychology course at 500 until Monday or this month.
+- [6] (learntradingwithkb|-MBUV2x-Sc8) When you trade with small capital, that is, 2 lakh to 1 lakh, you trade with small quantity, your comfort level is different, your psychology is different because your mindset has been trained that this is the quantity, this is the lot size, I have to take this much loss.
+- [6] (Quantsapp|KeN1Sh4XSvs) So, the condition here is that the psychology behind it is that the market was reaching its resistance.
+- [6] (tradehunter458|KeURDssd52k) Perfect rules, perfect discipline, awesome results.
+- [6] (wisetrader2020|rWfUr8Aeuww) But patience, brother, there is a 2-day time frame for now, we'll see after that.
+- [6] (tradehunter458|fBFxwhK7Hmg) There is momentum in Bitcoin , but my fear is that six or seven green candles are forming continuously.
+- [6] (intradayartist|fWq7NPgbsaY) You can see how long I held this trade with complete patience, and finally, it’s time to close it, so I am closing this trade with a profit of ₹ 7200.
+- [6] (tradehunter458|l_Q61aS4Eec) No discipline , no risk management, nothing.
+- [6] (THEOPTIONSCHOOLofficial|fhAIoyXVwcc) ZERO FEAR IN MARKET GAPS | NO DIRECTION REQUIRED | WEEKLY OPTIONS | THEOPTIONSCHOOLofficial
+- [6] (hiteshnanwanilive|KxlLcSsGoIE) And I have already given you the psychology course at 2500 before.
+- [6] (unknown|fmLqRceJaYU) risk management and psychology.
+- [6] (unknown|fmLqRceJaYU) good psychology and good risk management
+- [6] (unknown|fmLqRceJaYU) rather than psychology, risk management,
+- [6] (wisetrader2020|-thWFZ2_Os0) Because when Nifty was rallying, people felt, "Oh man, you are demotivating us, you aren't letting us do SIPs, look at the 20-year track record, you aren't letting us do SIPs." Now that you have run away, you are crying, "Oh man, we are stuck." So, the public is foolish, people get trapped in greed.
+- [6] (unknown|fmLqRceJaYU) than psychology and risk management.
+- [6] (BeingTraderOfficial|mRTtdKySUqQ) And there will be no fear, brother, because the stop loss is very small.
+- [6] (tradehunter458|gBb7Jc_orCQ) This is candle psychology, it was a bit of a candle psychology topic.
+- [6] (BeingTraderOfficial|gTem8bLvzsA) | Trading Psychology, Risk Management & Discipline | BeingTraderOfficial
+- [6] (SEBIRegisteredNanditaRai|gU3s0EmrJf0) Order Flow, meaning Price Action, Order Flow, Market Profile, Trading Psychology—I teach a combination of all these things.
+- [6] (wisetrader2020|t9Ye7R0AZug) You just need a little bit of discipline with hedging.
+- [6] (learnwithmishan|gwfx2cl6UXw) The point to learn here is patience; it's already 2:00 PM, and this is my first trade of the day.
+- [6] (wisetrader2020|k1IwOZNSqiU) Rest, tradition, prestige, discipline, I will come live around 11:00 am.
+- [6] (wisetrader2020|0xO97be5IyE) If I had been indisciplined here, done averaging, or things like that, this loss could have been 3 lakhs or 2.5 lakhs.
+- [6] (NiftyLivewithVivek|h1aWdQIm_B0) I entered today with a lot of patience, and we have received some results accordingly.
+- [6] (unknown|s2CginCoAic) risk management, but no discipline,
+- [6] (unknown|hBnD6T1M4w8) Path to Profitability: Risk Management & Psychology
+- [6] (unknown|hBnD6T1M4w8) risk management and psychology combined.
+- [6] (tradehunter458|Li1a-M77glk) Exactly sir, your strategy is good, just need to follow SL and discipline.
+- [6] (SEBIRegisteredNanditaRai|LoOwAGkHOvQ) It includes price action, futures, options, your trading psychology, order flow, and everything like strategy building.
+- [6] (hiteshnanwanilive|i4xPC0U52gA) I have offered 25%off on the psychology course, so check that out if you want.
+- [6] (Quantsapp|AgSzeOnW38Q) Forecasted momentum or you can say the fear of a seller.
+- [6] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) We don't need to predict the market direction, we just need to discipline the hedge.
+- [6] (wisetrader2020|rcKukycnxUA) With discipline, with risk management.
+- [6] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) Today I am introducing no greed framework a systematic approach to calendar spread option strategy that can possibly give good consistent returns.
+- [6] (THEOPTIONSCHOOLofficial|114i6f2BtBM) 10,700 has also gone and 10,900 if it has become 5 rupees only, but then the question is can I stay in the trade without any fear?
+- [6] (ThetaGainers|iaxH4KgY4vM) The fear of the entire candle is that The market opened at the same place and closed at the same place.
+- [6] (tradehunter458|ihpZKvzy8sU) There is momentum in Bitcoin, but my fear is that six or seven green candles are forming consecutively.
+- [6] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) Where I teach you the entire combination of price action, order flow , and trading psychology.
+- [6] (learnwithmishan|jk8jOHVhyAs) As you can see, we have waited for our trade with so much patience, and now finally it might hit our target because it's almost 2:50 now .
+- [6] (tradehunter458|imAq1GFLpFI) If you have patience, do not drop below 5 minutes.
+- [6] (unknown|MLrMJ7rlL4U) enter with fear, thinking, "Let's invest 10, 20,000, or 25,000."
+- [6] (intradayartist|165Q4ltJHdM) Even though my trade failed today, my risk management and my trading psychology have not failed.
+- [6] (unknown|j9_qGFZz2nw) risk management and trading psychology
+- [6] (unknown|jVaGvQ4lRGE) Psychology of Market Operators || Advance Price Action Concept
+- [6] (wisetrader2020|zONtBYL4gE8) That's why I want it to either fall, or if it bounces, I will book a 50%premium loss as a matter of discipline.
+- [6] (wisetrader2020|jLP6MjR06i8) "I'll make it 10x, only then something will happen ." So, for that 10x greed, you will have to forget everything from the past .
+- [5] (wisetrader2020|-GRV_dAKnX8) If with discipline and the right method—what is the discipline?
+- [5] (POWEROFSTOCKSBySubasish|xrNm-kcez-c) If you don't know how to trade properly, money management, and if you have greediness.
+- [5] (Trader_camohit|M_n11a_dNBs) Like here, observe the psychology, just as I always provide you with analysis.
+- [5] (POWEROFSTOCKSBySubasish|BF8qPePmwk8) Before developing a trading system, people directly come to the setup and psychology.
+- [5] (tradehunter458|4pSGT_pClcY) The most important thing in trading is patience, exactly; you should know how to wait so that you enter only where the trade sets up.
+- [5] (POWEROFSTOCKSBySubasish|MztQeNNwlXo) There are many points regarding psychology which we will discuss in some other video but the important thing is that your stop-loss should always be according to the size of your pocket.
+- [5] (wisetrader2020|NEu_UU-Eagk) That discipline will then run in your blood.
+- [5] (wisetrader2020|zNNKCvaBXD4) Fear and greed, what does religion sell?
+- [5] (traddervvipul|lHUdjvFCD_o) If you do this, have patience, practice, and stay persistent, then no one can stop you from being successful.
+- [5] (THEOPTIONSCHOOLofficial|NxSROw3Mic8) Now, this is a stage if he continues in his efforts, if he if he continues the great efforts, the discipline he has put himself in, there is a high chance that okay, he will move to next stage.
+- [5] (wisetrader2020|CU0eWQ8QbHA) After all the hard work in the world, even if you make two or three lakhs, with so much discipline and effort, what's the point?
+- [5] (intradayartist|5AwO2Bm9E8U) And if you have been following me for a while, I don't need to tell you about my discipline.
+- [5] (ThetaGainers|5DaOlrB0eDk) But look, to work in the stock market, if you come out of greed and start trading directly, you will get trapped.
+- [5] (tradehunter458|sPRnP46CH6g) Rocky Shinmar brother, if you trade there, your psychology will not work at all.
+- [5] (wisetrader2020|5YQIC_WKVlA) If position sizing is under control, then everyone must maintain their own discipline.
+- [5] (hiteshnanwanilive|pqWMwrVZEXE) All these people asking for help, "I have a loss, help, I have a loss, help," I told you then too, don't overtrade.
+- [5] (wisetrader2020|oAU5kPM5UOI) So , if you remain undisciplined like this , you won't be successful in any field of life.
+- [5] (tradehunter458|RD89EG5lBMc) Brother, join the live stream daily and do it with discipline, then you will definitely become profitable.
+- [5] (BeingTraderOfficial|E28f3n0XvTw) And emotions, psychology , and all these things—you won't understand them until you work with real money.
+- [5] (tradehunter458|-0ri9eo0Lg4) But after trapping it, I left it due to fear of getting trapped.
+- [5] (learntradingwithkb|-SiGPRE6x7k) Avoid fear, greed, and revenge trading.
+- [5] (SEBIRegisteredNanditaRai|n3Y31w5fgXA) Ma'am, it's testing our patience so much lately before giving anything.
+- [5] (TRADINGCAFEINDIA|TR_lS2yuies) It feels great when the market is sideways for half an hour, doing nothing, and then finally moves in your direction while you are sitting with patience.
+- [5] (SEBIRegisteredNanditaRai|Te1PJPDd9i0) Just like you taught, I had patience and then took the trade.
+- [5] (intradayartist|F9umhpnL5bM) And friends, after waiting for a while , you can see how much the market tests your patience.
+- [5] (thetraderoomsss|UuIC8EiVfWI) Why You Keep Losing Money Even When Your Analysis Is Right?||Trading Psychology | thetraderoomsss
+- [5] (learntradingwithkb|vV1vZh3hmAY) Because it is you can improve your on psychology If you try to improve, then you try to improve yourself, which help me improve?
+- [5] (thetraderoomsss|UuIC8EiVfWI) And what happens when we think that our system is bad, or we don't trade correctly, or we are not disciplined?
+- [5] (thetraderoomsss|UuIC8EiVfWI) If you guys respond well to this video, I can tell you a lot about trading psychology.
+- [5] (intradayartist|z0F8zOhF1Zw) Even if I missed this trend today, my psychology is strong enough that I can catch this trend anytime in the future.
+- [5] (learntradingwithkb|VX3s7XMKq0I) No matter what setup is given to you, if your psychology is not strong, you will not be able to make money.
+- [5] (BeingTraderOfficial|Vch_Jnks0sU) After that, you will be completely tension-free and won't fear any losses.
+- [5] (wisetrader2020|711gkQyvxWI) If you traded blindly without any capital allocation discipline, then man , there's no chance to fix the mistake.
+- [5] (BeingTraderOfficial|VjJUPHbKQ7Q) That is why I say that patience will always make you win.
+- [5] (wisetrader2020|Vrv6j4ttrIw) And the market will look at this fear until September.
+- [5] (POWEROFSTOCKSBySubasish|lBmmZJT42BU) When the capital will go gradually, your psychology will also get used.
+- [5] (wisetrader2020|GaEFNjy_Q1A) If you don't have that much patience, then don't do it.
+- [5] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) That's why I say, if your quantity size is not right, you will definitely feel fear.
+- [5] (hiteshnanwanilive|xx_FfvgJ5pA) I have this fear in my mind that Sir, if I become too famous, he might forget me.
+- [5] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) My intention was to give you a feel of the live market, how fear and greed works if the position sizing is wrong.
+- [5] (ThetaGainers|Gh1Ov3X-8Ww) Simply if you are interested in swing trading If you want to choose the wear then you first Think about how much patience you have.
+- [5] (intradayartist|GmfxA-UAOuM) And until a trade is made according to my plan, I have so much patience that I won't take any trades for the next four to five days.
+- [5] (wisetrader2020|XFKVF46wB-0) Because if it has to recover, Bitcoin will do it faster since this is fear-based selling.
+- [5] (POWEROFSTOCKSBySubasish|XMqkbOs-VXU) Then later, after the account is empty, you realize my position sizing wasn't right, or money management was off, or I need to work on my psychology.
+- [5] (POWEROFSTOCKSBySubasish|XMqkbOs-VXU) You will have to follow discipline; only then is this possible.
+- [5] (tradehunter458|2jEt21TquNc) Even after the strategy is confirmed in the live market, the fear doesn't go away, please tell me something.
+- [5] (intradayartist|XZp2BaBfFYk) If those trades were forced, whereas if you take one or two trades a day, your psychology will remain stable.
+- [5] (tradehunter458|Y5wmmoBIKo4) Okay, great, great, yes, yes, Omi, brother, the Indian market now, if you complete one year, you don't make many paise, so this is a game of patience, brother.
+- [5] (SEBIRegisteredNanditaRai|oHV2YQF-KzY) If you're making profits in the remaining trades, then have some patience.
+- [5] (SEBIRegisteredNanditaRai|HeBcABZYbxM) Someone says there was profit, but I couldn't book it, and it finally turned into a loss, and the most common line I see is: "Ma'am, I don't have a strategy problem.""I understand the strategy, but psychology is the biggest problem." That's when I understood that perhaps the overall problem isn't with the charts, but with what's going on in our minds.
+- [5] (wisetrader2020|YlvMuNueCno) But generally, you need to understand the psychology of how FIIs and DIIs think when they see that the whole of India is going crazy.
+- [5] (NiftyLivewithVivek|Yn5wiCcbU04) Alright then, let's wait with patience now.
+- [5] (tradehunter458|pW_SkZVnhRc) I mean, train your psychology in such a way that until it sets up, just chill.
+- [5] (wisetrader2020|ZlSMGX05fsw) Buy the fear and sell the greed.
+- [5] (wisetrader2020|I9li7ReuamQ) Buyers will only come when there is greed.
+- [5] (Trader_camohit|IEE9PA1Qb5U) If your psychology is under your control, then this strategy can be very good for you.
+- [5] (tradehunter458|87Teb0aj6t0) Then you can wait for a better market, because beginners here aren't able to hold patience, thinking, "Brother, what is this?""I wanted to trade.""The market isn't moving right now." So, a lot of reasons like that come up.
+- [5] (wisetrader2020|_uvLH_RzOfM) When money comes in, a massive amount of greed follows.
+- [5] (wisetrader2020|zONtBYL4gE8) And you are disciplined, you are executing, and if you are executing, then who can stop you?
+- [5] (THEOPTIONSCHOOLofficial|m3wKRc9KcVs) What if we could use a strategy that removes the fear of further down move in the market and actually benefits if the market recovers while volatility goes down?
+- [5] (intradayartist|aLNTie3rtC8) He will take it today or tomorrow, even if he followed discipline earlier, let's say, and now he only takes one trade on some days.
+- [5] (SEBIRegisteredNanditaRai|bH28XRnGDik) Then, there is also trading psychology as part of the course.
+- [5] (tradehunter458|0_DUt-LrrMg) If you are disciplined, everything works in the market.
+- [5] (NiftyLivewithVivek|w-qPry2ADBc) Look, I used to do it before too, but I felt more FOMO and fear back then.
+- [5] (POWEROFSTOCKSBySubasish|ldUx_UYE31A) If they want to become one, they must follow discipline and money management.
+- [5] (ThetaGainers|c0NyzCtH0ls) And when it becomes extreme greed, then we see red and go to the selling side.
+- [5] (wisetrader2020|96ulo4VUyzM) When you see fear in the eyes of those devil's pups, the 'fatherly' feeling you get is on another level.
+- [5] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Ma'am, I watched the psychology series video, it's good, but if you could brief it in the live session, please?
+- [5] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) "Ma'am, I want to start over for a disciplined journey.""Okay, Rajiv ji, So, before starting, promise yourself that from now on, you will do strictly rule-based trading." You have to work based on rules.
+- [5] (BeingTraderOfficial|mrPRV1Gijqc) Guys , you can only catch such trades when you have no fear inside you.
+- [5] (wisetrader2020|JnC04-G5LhA) And even then, exited with discipline if it didn't work.
+- [5] (tradehunter458|ck-UbTkyw6I) My psychology says, brother, if it came down on good news, it would have recovered before the closing if it wanted to.
+- [5] (learntradingwithkb|coxVvtukmI4) I was there too when I was training in the beginning, this fear is there in every trade, there is a fear of losing in every trade, so the first thing you have to change within yourself, which you have to implement within yourself, you too can trade successfully this date.
+- [5] (BeingTraderOfficial|zs8pNAlx8PE) And in intraday, if you get nervous seeing profits and losses, it means you lack patience.
+- [5] (SEBIRegisteredNanditaRai|dpc9lbaVqxA) If it wasn't for the patience problem, no one could have stopped me from becoming a millionaire today.
+- [5] (tradehunter458|K96i_UFh6ls) Then your psychology becomes corrupted, your mind becomes a gutter, thinking, " First, I missed out on a profit, and second, I entered a trade I wasn't supposed to.
+- [5] (BeingTraderOfficial|eEEQU41C4QM) I would be afraid after taking a trade, and even if it works, the fear would still be inside me that, "Man, I lost yesterday, I lost the day before, let me book my profit and get out today." Those things, those losses, get set in your mind.
+- [5] (wisetrader2020|KM3zWsZWBeE) Only then, because trading is more about emotional control and discipline.
+- [5] (intradayartist|9Qhod78Ep9g) But I am still going to follow my discipline because often the market scares retail traders like this before hitting the target.
+- [5] (wisetrader2020|KSOgucJ0lNk) It happened exactly that way, so August and September are going to be big, and if you trade it positionally with discipline, you will find a trend.
+- [5] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) That is human psychology that okay, if somebody is is is looking for two rooms, we we say no, no, we can give only one room.
+- [5] (wisetrader2020|zMdRX1Ru5Eg) At the very least, everyone should maintain one discipline here, which is to buy time.
+- [5] (NiftyLivewithVivek|4L_DBCOYtBI) If you can't take risk, then you shouldn't, because it greatly affects your psychology.
+- [5] (intradayartist|f8kiRWcQoMY) If you also want to learn patience and discipline like me, the link to my website is in the bio.
+- [5] (THEOPTIONSCHOOLofficial|4LRFYZdvHns) if I have any kind of fear that, okay,
+- [5] (learntradingwithkb|9ahioKeh3VI) If I have not hit my target in this trade, then if the market goes against me, then there is a fear of loss inside you that if I go wrong in the market, then my trade will be lost, I will lose today.
+- [5] (THEOPTIONSCHOOLofficial|L-FrqQsX8k4) And secondly, when the profit is logged, then you are fearless and you can definitely extend the time period for your trade.
+- [5] (wisetrader2020|zONtBYL4gE8) And for those who, look, I will talk about discipline now, okay, discipline is very important because we were in good profit in cryptos early in the morning; whoever didn't execute the profit-booking technique when this fall came got into trouble.
+- [5] (traddervvipul|oj1879ZKfSs) If you cannot have this much patience.
+- [5] (learntradingwithkb|v-Az_pjIiWc) If your trading psychology is very good, and you know you won't make mistakes, then there's nothing better than manual trading.
+- [5] (SEBIRegisteredNanditaRai|gU3s0EmrJf0) Ma'am, it tests so much patience these days before giving anything.
+- [5] (NiftyLivewithVivek|sjUPL2biMmw) But then taking a second trade, revenge trading, or anything else—two or three months went by with a lot of profit.
+- [5] (wisetrader2020|MH6iogmsqTA) They don't fear that their reputation will be tarnished if they give the wrong judgment.
+- [5] (BeingTraderOfficial|oVMs1QI1X3I) But if you don't follow your rules and stay disciplined, then in the pursuit of making a little extra, you will lose everything you have earned previously.
+- [5] (intradayartist|iqc2UFZh5qA) But even after seeing this pattern, I was disciplined and waiting for my trade because once I have planned something, I don't even listen to myself.
+- [5] (unknown|MLrMJ7rlL4U) Money is made by discipline, but only when discipline
+- [5] (unknown|MLrMJ7rlL4U) Now, if you have discipline and want to take water from a river with a sieve
+- [5] (wisetrader2020|jLP6MjR06i8) Even after trying so hard, I’m facing losses due to overtrading and greed, so should I quit the trading field?
+- [5] (learntradingwithkb|-MBUV2x-Sc8) If you are a good intraday trader, a disciplined intraday trader, and follow proper setups, you can create wealth much faster and much faster than investing.
+- [5] (unknown|BDsfDM8dtQM) should have greed in the market when
+- [5] (learntradingwithkb|MNs1lWeI7qo) They enter a trade due to fear of missing out.
+- [5] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Try to understand when you initially learn anything, you are taught discipline in each and every corner.
+- [5] (tradehunter458|MZOBeudqjZ4) I'd be very happy if you followed discipline and placed a stop-loss.
+- [5] (learnwithmishan|McLiCU39xqk) This is what it means to follow risk-reward and discipline; even when you feel a trade might be wrong, you still take it because your setup is forming—that is what shows your true rules and discipline.
+- [5] (Quantsapp|Mxac7_3GRtw) See, first, we will understand the psychology behind the wedge pattern, look at its types, and then we will discuss how you can use it in real-life practical trading.
+- [5] (POWEROFSTOCKSBySubasish|MztQeNNwlXo) So that's why I'll tell you few points related to the psychology, it's very important if you like the video then press like, let's go I'll show you pictures, it's most important...
+- [5] (POWEROFSTOCKSBySubasish|BF8qPePmwk8) Psychology only works when you have everything written.
+- [5] (POWEROFSTOCKSBySubasish|MztQeNNwlXo) I deliberately talked about so many points on psychology so that you can prepare yourself before.
+- [5] (wisetrader2020|NEu_UU-Eagk) Brother, if you maintain discipline, there is a future in trading.
+- [5] (tradehunter458|-0ri9eo0Lg4) I even tried taking a break right now." Rocky Shinmar, if you trade there, your psychology won't work.
+- [5] (wisetrader2020|NI1DgTxYq1Y) I have set the rules and discipline that every trader should follow; I have clearly explained the exit.
+- [5] (SEBIRegisteredNanditaRai|4swVu3cxvIY) Stay disciplined, keep learning, keep earning, keep growing, and manage your risk; always happy trading to you all.
+- [5] (unknown|vdBt0zeRRAY) greedy when others are fearful, be
+- [5] (THEOPTIONSCHOOLofficial|NcZB4y0VyXw) It's it's like there is a fever you're using a croine and then you're using a stronger protein and then maybe a dooo or maybe then something else also even after that if the if the fear uh the fever persists then maybe we need to go for something like uh some anti antibiotics and stuff like that.
+- [5] (wisetrader2020|zONtBYL4gE8) This discipline always comes in handy.
+- [5] (unknown|Bq3YHUz4tuk) WHEN I LOOK AT THE FEAR IN YOUR EYES, I
+- [5] (unknown|Bq3YHUz4tuk) When I look at the fear in your eyes, I
+- [5] (unknown|Bq3YHUz4tuk) &gt;&gt; WHEN I LOOK AT THE FEAR IN YOUR EYES, I
+- [5] (BeingTraderOfficial|uhlDcFoVMGo) So, after doing your course, it became about having patience, staying calm, and sitting still.
+- [5] (unknown|Bq3YHUz4tuk) WHEN I LOOK AT THE FEAR IN YOUR EYES, I
+- [5] (THEOPTIONSCHOOLofficial|Brb9vuHtAFM) Almost the profits doubled but then there is a word of caution also we should not overtrade.
+- [5] (unknown|1EZM0Ax7l3E) third is greed, where when times were
+- [5] (intradayartist|Bug6jsMjois) Let's see if the same drama unfolds today, or if Nifty does something new and tests our patience.
+- [5] (tradehunter458|4tHKs339GNg) If it were for a different reason, I would have agreed.
+- [5] (BeingTraderOfficial|oVMs1QI1X3I) So, I stay disciplined, even if my position goes into a loss.
+- [5] (unknown|OIXvIvDl2fM) psychology and never stay disciplined to
+- [5] (intradayartist|Bug6jsMjois) Some people tell me that if I maintain so much discipline, I won't be able to trade.
+- [5] (traddervvipul|C3yDSgFQ35U) Traders always ask, brother, what kind of discipline is needed?
+- [5] (BeingTraderOfficial|4wb2FDhWUEs) If you overtrade, you will only end up with losses.
+- [5] (BeingTraderOfficial|-FtJ90ArYJM) But guys, people say don't overtrade, don't do it, but the reality is that the human brain ends up overtrading even when you don't want to.
+- [5] (unknown|ON662PviV8w) If you don't have patience, you will
+- [5] (unknown|OVzeSPjJ7Ig) discipline to step aside when the
+- [5] (wisetrader2020|scTxkHagUao) So , I would suggest not to overleverage, especially if it is a small account, because knowledge and discipline are all important, but if your position sizing is excessive, then you become totally dependent on the market.
+- [5] (tradehunter458|O_Ki908OHww) Your strategy and rules are best to avoid sideways markets, and your strategy is full of patience.
+- [5] (wisetrader2020|ObqRjkpxY0U) There is a lot of fear in cryptos right now, so this is exactly when rallies happen.
+- [5] (wisetrader2020|ObqRjkpxY0U) Markets rally precisely when there is the most fear.
+- [5] (unknown|vdBt0zeRRAY) fearful when others are greedy, the
+- [5] (wisetrader2020|OmXS4xvcscE) Because the way the environment is, if bad data comes, then recessionary fears could increase in the market.
+- [5] (unknown|rTVEGhbgD7Q) For that, with a lot of patience and intense observing what goes on by a particular management over a long period of time, because with just one short term period you can never achieve this.
+- [5] (learnwithmishan|qw2HAlSe1Vk) If you start booking in the middle out of fear , it will ruin your habits.
+- [5] (BeingTraderOfficial|mrPRV1Gijqc) Look, if we keep a little patience and the market moves, then the chances of a jackpot are forming today because the market is at a very important place for us.
+- [5] (learnwithmishan|mLl3oUaDXDo) If we meddle with it too much, it ruins our psychology, and we mess up the trade ourselves.
+- [5] (unknown|5CcxTp3PG24) later after weak rains had raised fears
+- [5] (learntradingwithkb|-SiGPRE6x7k) Because if you look at the trade, psychology is there.
+- [5] (wisetrader2020|zONtBYL4gE8) Many cryptos were up today, everyone was in profit, then they fell, so those who lacked discipline lost all their profit, and those who kept discipline had no issues .
+- [5] (BeingTraderOfficial|k_9IITOnhEE) But look , you will never be able to handle the psychology with paper trading because there will be no emotions in it, and emotions play a huge role in the real market.
+- [5] (wisetrader2020|PX3dNkjckh8) But until then, only those with patience will survive, brother.
+- [5] (NiftyLivewithVivek|CnOzwq5smiE) But if you trade without discipline, it's natural to lose.
+- [5] (NiftyLivewithVivek|CnOzwq5smiE) Otherwise, this is why, when does that trade get lost while you're revenge trading?
+- [5] (NiftyLivewithVivek|CnOzwq5smiE) But when the price moved higher, I became greedy, and that's why I extended my target.
+- [5] (tradehunter458|PalRVvE83jM) If you have patience, you can definitely do it.
+- [5] (tradehunter458|kjPL3mfkrqo) My psychology was simple, bro; if Gold came down on news, it should have recovered before the close.
+- [5] (TradingwithGroww|PhvkL2LR0Sg) One is I since I've been waiting for a long time, of course, there's a lot of uh constant itching that you do to your to your psychology to maintain a mindset.
+- [5] (wisetrader2020|zNNKCvaBXD4) Now if I relate this to religion, religion is also based on fear and greed.
+- [5] (POWEROFSTOCKSBySubasish|1NWjJNtZQa4) yes And the first comes is discipline after that money management Have we done the money management properly?
+- [5] (THEOPTIONSCHOOLofficial|wkuv5bZR_Ek) But what cannot be handled even after proper guidance is greed.
+- [5] (BeingTraderOfficial|-FtJ90ArYJM) Then you think about increasing the trade target a little, and in that condition, you overtrade.
+- [5] (BeingTraderOfficial|k_9IITOnhEE) In the safest way possible, until you fully understand the market and adjust your psychology.
+- [5] (ThetaGainers|Q2xfxeisBUA) If yes then I will try to explain everything but yes hair and fear now call If I explain what has happened then it will take more time.
+- [5] (BeingTraderOfficial|kQc1XlDmX04) If you trade intraday and struggle with FOMO, overtrading, entry points, stop-loss issues, or fear, this is the ultimate solution to all those problems.
+- [5] (unknown|-zyDnjozaMM) side and when we stay disciplined to
+- [5] (unknown|QY7bnP3rR2c) You can buy a stock at a pre-agreed
+- [5] (unknown|QY7bnP3rR2c) buy buy stock from me at a pre-agreed
+- [5] (unknown|QY7bnP3rR2c) &gt;&gt; The pre-agreed price at which you buy is
+- [5] (learntradingwithkb|v-Az_pjIiWc) But if your trading psychology isn't that good, if you can't control your emotions and you make mistakes, then algo trading is very good.
+- [5] (hiteshnanwanilive|QadtW9HLeMc) If you weren't worried about tomorrow's loss, would you be able to be more greedy for today's profit?
+- [5] (learntradingwithkb|-SiGPRE6x7k) Did you exit incorrectly or overtrade?
+- [5] (unknown|1UZ-_nwjSDY) down, and then they work in fear.
+- [5] (tradehunter458|D1NoSx44T4g) Yes brother, when I shifted to a lower time frame, my discipline was ruined in the first month.
+- [5] (wisetrader2020|DH4EbTYd1So) Here, the market fears that if the fraudster goes, his misdeeds will be exposed.
+- [5] (unknown|jaLiMeyG2VI) then the most important thing is Financial Discipline
+- [5] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) A call option is an option granting the right to the buyer of the option to buy the asset on a specific day at an agreed upon price.
+- [5] (tradehunter458|DQx--OarmTY) If you are a trader, a retail trader, it's your psychology versus the operator's psychology.
+- [5] (tradehunter458|DQx--OarmTY) So, if you want to learn and trade the way they do, you have to accept their psychology.
+- [5] (BeingTraderOfficial|-FtJ90ArYJM) Look here, I sold at the top, so even if I wanted to, I couldn't overtrade.
+- [5] (tradehunter458|DZhEyjMdY9o) Syed Arlan Farooqi brother, if you don't have patience, you can close the stream.
+- [5] (tradehunter458|DZhEyjMdY9o) If the strategy isn't used, then there is no question of discipline.
+- [5] (unknown|vdBt0zeRRAY) fearful be fearful when others are
+- [5] (wisetrader2020|R8RYpRh_KCw) If you don't overtrade, your account won't be liquidated.
+- [5] (wisetrader2020|R8RYpRh_KCw) With discipline, we can exit at a limited loss.
+- [5] (SEBIRegisteredNanditaRai|5cdrZXY7Ojs) Some of the scenarios are fundamentally based, so keep patience, and if you find good opportunities for your portfolio from here, you can start adding in installments.
+- [5] (tradehunter458|RD89EG5lBMc) Syed Arlan Farooqui, brother, if you don't have patience, you can close the stream.
+- [5] (tradehunter458|RD89EG5lBMc) If the strategy isn't used , then there will be no talk of discipline.
+- [5] (wisetrader2020|DoOAG5TJYHI) Be sure to watch my video tomorrow on market psychology, because if you don't watch it, you won't understand.
+- [5] (unknown|RNMI0uqz5-8) when capital chases discipline that
+- [5] (NiftyLivewithVivek|myocEmlLNpM) Therefore, always focus on your discipline, and the risk-reward should at least be one to two.
+- [5] (unknown|E2gWlbLW7HM) People also feared, that what if our king debases Denarius even further.
+- [5] (learntradingwithkb|v-Az_pjIiWc) If your psychology isn't strong, but you have a great trading setup.
+- [5] (SEBIRegisteredNanditaRai|RqTagQ2UrJI) Then the fourth module is order flow, and the fifth module is trading psychology.
+- [5] (wisetrader2020|oAU5kPM5UOI) Because if you keep this discipline...
+- [5] (BeingTraderOfficial|S-nlfB2-KoA) Discipline always stops us from following our fixed rules.
+- [5] (BeingTraderOfficial|S-nlfB2-KoA) You should work with this confidence because, look, after losses, you need to bring yourself into discipline even more , as a person's brain normally stops working well after losses.
+- [5] (unknown|EHA3IOxbwFU) And after the terms are agreed, in the
+- [5] (NiftyLivewithVivek|ELhPNnlVM0M) He made this series to show that if you just stay disciplined in trading, you can become a profitable trader.
+- [5] (unknown|pi90R6pVE1c) And when we agreed on a groundbreaking
+- [5] (unknown|03YSvgL1X7Q) discipline to say no when you have to
+- [5] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) But it can also be a very damaging strategy if used casually with greed and without any rules.
+- [5] (ThetaGainers|6-TccJUZ-aE) much fear, you must have always heard
+- [5] (NiftyLivewithVivek|ELhPNnlVM0M) I waited with a lot of patience today, and after several days, we finally achieved our target.
+- [5] (Trader_camohit|EQMChZryzeQ) It will be very good if you understand a bit of psychology.
+- [5] (Trader_camohit|EQMChZryzeQ) So the psychology behind this is to wipe out all the buyers of this day, and if any previous buyers remain, they get cleared out, leading to new selling positions.
+- [5] (NiftyLivewithVivek|myocEmlLNpM) That's why I always say, we should keep our expectations within a limit for whatever profit we make, so we don't get too greedy and can grow our capital gradually.
+- [5] (TradingwithGroww|lxqzBBezeuQ) And now I regret I now I wonder if at that time I would have only asked God that just make me disciplined.
+- [5] (learntradingwithkb|-SiGPRE6x7k) The very first thing to do is to swear that when I start trading again, I will have no fear, no greed, and no revenge.
+- [5] (tradehunter458|nLlemEQgHlY) That’s the biggest mistake, then from the next day, your discipline is gone.
+- [5] (wisetrader2020|oAU5kPM5UOI) Then what's there to be greedy about?
+- [5] (intradayartist|T391Vqa_mEM) In such a situation , a trader thinks twice before taking a trade, fearing the stop-loss might hit again.
+- [5] (intradayartist|F03XYTEgr6g) If you want to create a trade plan like mine and learn to trade with discipline, the link to my website is in my bio.
+- [5] (POWEROFSTOCKSBySubasish|TCT20gll9_A) I am showing this because if you will become a trader tomorrow or go in process, you will understand that there was a trader who used to tell me every time that focus on risk to reward, focus on money management, focus on discipline.
+- [5] (SEBIRegisteredNanditaRai|tdzUCYU5vjg) If I didn't have a patience problem, nothing could have stopped me from becoming a millionaire today.
+- [5] (unknown|TEIgoHya9CU) Fear should arise when you don't know what you're about to do
+- [5] (unknown|TJzL4TBDDqc) and I have the patience for the long
+- [5] (TRADINGCAFEINDIA|TR_lS2yuies) Now, when will you be able to sit with patience?
+- [5] (unknown|22b2TTRZnr0) trading psychology so if those are some
+- [5] (Quantsapp|TdAAky2eCbQ) Second thing, look at the psychology: now, after the rejection, the pressure that was building on the downward side suddenly converted to the positive side .
+- [5] (unknown|vdBt0zeRRAY) when others are fearful and be fearful
+- [5] (BeingTraderOfficial|TkTTgfrmBLA) how to avoid overtrading || being trader || profitable trader psychology || trading strategy | BeingTraderOfficial
+- [5] (unknown|6M9iZQs-NjM) If you work in constant fear, you
+- [5] (NiftyLivewithVivek|sCT_gkJxzKU) But if we get a little extra buffer, it will be better for our psychology.
+- [5] (learntradingwithkb|UCt6YbtSt7Q) Therefore, you should never take a trade in such cases due to fear of missing out.
+- [5] (tradehunter458|UEvGNVnu2p0) When you start following those rule sets, discipline will come automatically and your sentiments will decrease.
+- [5] (intradayartist|uzwCMZWOaIQ) If you also want to learn patience and discipline in trading, the link to my website is in my bio.
+- [5] (unknown|p4Uf3OrKcdg) Patience is surely a virtue when it
+- [5] (POWEROFSTOCKSBySubasish|xrNm-kcez-c) When you will practice it patiently, in a disciplined manner.
+- [5] (Trader_camohit|0DdKIC-OFX4) If we are making a profit, we are on the right track, our psychology will stay correct, everything will be fine.
+- [5] (wisetrader2020|t7HG4SdM0Fo) Brother, I exit with discipline.
+- [5] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) So, the market often tests your patience before giving a reward.
+- [5] (learnwithmishan|kWYrglmC8xo) It is not like we will wait, because if you want to take trading seriously, you have to trade without greed and without fear.
+- [5] (wisetrader2020|UUYVE8lg7Mc) The thing is, if people catch the market right and have a little patience, the rewards are great.
+- [5] (SEBIRegisteredNanditaRai|q69gDJ5fpG0) Then, there is also trading psychology, which is part of the course .
+- [5] (wisetrader2020|jLP6MjR06i8) So if you remain undisciplined like this, you won't be successful in any field of life.
+- [5] (tradehunter458|uQFF42-y3aw) If your psychology is bad within that, then it will hurt you even more.
+- [5] (THEOPTIONSCHOOLofficial|m3wKRc9KcVs) Option selling is a game of patience and knowing exactly which tool to use when is very important.
+- [5] (POWEROFSTOCKSBySubasish|xrNm-kcez-c) After that, your money management and psychology should be in these details.
+- [5] (thetraderoomsss|UuIC8EiVfWI) No matter what strategy you use, if your trading psychology isn't good, you won't be able to make money.
+- [5] (BeingTraderOfficial|nWPrKyZub1w) Because you can only earn if you stay disciplined, and this is a free Telegram channel, guys, you can join it.
+- [5] (thetraderoomsss|UuIC8EiVfWI) How can I explain how important it is to work on your trading psychology, or even if you don't watch this video, watch it carefully.
+- [5] (wisetrader2020|FqnnQ44saGI) If you keep the discipline of reverse writing, the loss becomes negligible.
+- [5] (thetraderoomsss|UuIC8EiVfWI) If you improve your psychology, you'll automatically start following the system.
+- [5] (SEBIRegisteredNanditaRai|Fst5u92yOrA) If you do it professionally, then I don't consider any other business better than this, because if you have that professionalism, that skill, you have that discipline, and you are not getting psychologically emotional in your trades.
+- [5] (thetraderoomsss|UuIC8EiVfWI) If you do this, your trading psychology will gradually become robotic, and you'll treat trading like a business.
+- [5] (unknown|qmHycfrcfzM) Then you see if it is giving comfort to your psychology or not.
+- [5] (SEBIRegisteredNanditaRai|6jbEPjU2CpY) Let's see, the market will now test our patience a bit and then may give a reward because the trade we have taken from the lower zone has proper absorption.
+- [5] (SEBIRegisteredNanditaRai|GBeC8AzJ4o0) So until then, relax and keep patience.
+- [5] (wisetrader2020|VMjRL_Hfus4) You just need to follow some discipline rules, which I explained then.
+- [5] (intradayartist|VSWYehRslwY) But if I get greedy and eat it again, the loss will be mine alone.
+- [5] (tradehunter458|GKhkKbg6YvM) Then Brother, how do I fix my psychology?
+- [5] (BeingTraderOfficial|Vch_Jnks0sU) It troubles us like this, and we retail traders, especially the new ones, exit our positions out of fear.
+- [5] (wisetrader2020|2Yvhh6LAGHA) By when can we book the PE for the swing trade discipline?
+- [5] (BeingTraderOfficial|VjJUPHbKQ7Q) Although the market took quite some time, if you apply patience in the right place, guys , then you will have the complete confidence to hold the trade.
+- [5] (Trader_camohit|mgxr1z5VfzY) When you draw a line like this, you will know and your discipline will work , that yes, I do not have to watch the market after this.
+- [5] (wisetrader2020|711gkQyvxWI) But look now, it went up and then came back down , so rate hike fears are what's driving things right now, right?
+- [5] (NiftyLivewithVivek|wMqVXn2ZrnM) Let me exit, as too much greed isn't good.
+- [5] (wisetrader2020|Vrv6j4ttrIw) But if you have been watching every FOMC—the tradition, the reputation, the discipline—every time, the initial ticks come to the upside.
+- [5] (SEBIRegisteredNanditaRai|2bknAv5IoVU) This Elite, as you taught, exercised patience and then took the trade.
+- [5] (wisetrader2020|GaEFNjy_Q1A) So FIIs also exit in between by giving them a big dose of greed.
+- [5] (unknown|pWEcxHDSkIU) happens, then there is some fear of
+- [5] (BeingTraderOfficial|Vv1FcB1pQR8) Patience always makes you win, guys.
+- [5] (BeingTraderOfficial|Vv1FcB1pQR8) If you stay in a bad trade, patience will only cause you losses.
+- [5] (BeingTraderOfficial|Vv1FcB1pQR8) But if you stay in the right direction, patience will benefit you.
+- [5] (BeingTraderOfficial|mrPRV1Gijqc) When will your psychology be right?
+- [5] (wisetrader2020|WIMdkMutNYE) Whoever followed this discipline might have been hit if they took big position sizes on every trade, but it doesn't mean the world has ended .
+- [5] (tradehunter458|WRaK9hsVTu0) If you have something called patience, then you can definitely do it .
+- [5] (wisetrader2020|GaEFNjy_Q1A) Then it'll be good to start there with discipline, many people are waiting.
+- [5] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) If you see here, in this case you may not feel fear but here you will feel fear because the stakes are higher here, you have purchased higher quantities.
+- [5] (ThetaGainers|Gh1Ov3X-8Ww) The first coin in day trading is full Off stress means if you are a day trader So most of the time it happens that you taking too many decisions too quickly what I told you about earlier What happens in that, sometimes you don't Do you also want to do it as a foamo fear off?
+- [5] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) That's why I say, regardless of how good your trade is, if your quantity size is not right, if money management is not right, you are going to feel fear and greed.
+- [5] (POWEROFSTOCKSBySubasish|WY_YWx4FWjw) Trading Psychology | Mindset After Lossing Full Capital | POWEROFSTOCKSBySubasish
+- [5] (ThetaGainers|Gh1Ov3X-8Ww) There should be both discipline and swing To execute trading Properly otherwise if you do day trading Like many times in swing trading also As soon as you take trades you will leave as a revenge Without any confirmation without any what The rules are your swing trading And the gap between day trading It will disappear and you won't even know it.
+- [5] (Trader_camohit|Wfc8VsWyT4E) Here, you'll see how much patience you need to exercise as the market made such a big move from here and didn't give you a buy point because it already set a buy point yesterday, so it's carrying that forward.
+- [5] (BeingTraderOfficial|GidfICY_2xQ) After that, the ability to follow it, discipline.
+- [5] (BeingTraderOfficial|X5lOFuQDjbw) But if you guys have patience, anything is possible.
+- [5] (wisetrader2020|7Xfk6lOCy6g) Back then, too, it was fear-based selling.
+- [5] (intradayartist|GmfxA-UAOuM) And friends, if you like my simple trading plan and my discipline and want to learn trading from me, the link to my website is in my bio.
+- [5] (BeingTraderOfficial|l1uxmq4uJ2E) I am waiting with patience for where we need to enter.
+- [5] (wisetrader2020|7Xfk6lOCy6g) This is fear-based selling, it has to be a buy.
+- [5] (learntradingwithkb|-SiGPRE6x7k) You have to avoid fear, greed, and revenge trading.
+- [5] (NiftyLivewithVivek|t9HBcinCaBU) Today too, look, I took the entry only after a lot of patience.
+- [5] (unknown|oo1ZEG32gNA) is running profitable, then how do I maintain patience, I feel that if it is a company then it must be doing well,
+- [5] (tradehunter458|0FtHxKUctaQ) Real trader, I couldn't hold positions before, but now my patience is increasing, I am able to hold them, sir .
+- [5] (NiftyLivewithVivek|H3LAx9lYyfs) If you take more trades, your psychology will definitely get disturbed.
+- [5] (tradehunter458|XadwN10WIUI) Everyone who has issues with trading psychology or mindset should buy that book.
+- [5] (wisetrader2020|7Xfk6lOCy6g) If you just keep this one discipline, you come back to good profits.
+- [5] (unknown|ovQp5I2ZIKs) have a risk plan, if your risk is fixed, then there's nothing to fear.
+- [5] (SEBIRegisteredNanditaRai|XkN6lLY0swE) Then, what are we taking revenge for?
+- [5] (wisetrader2020|zONtBYL4gE8) If there is extreme fear, just follow Warren Buffett, what else?
+- [5] (unknown|vQ4An_i09qo) greedy when others are fearful and be
+- [5] (unknown|HEKs61EK-5Y) market, when there's fear in the market,
+- [5] (intradayartist|Y-fd-IxSwj0) Now friends, some people out of greed don't book their profits, and here you can see that after booking profit, the entire Nifty has reversed here.
+- [5] (tradehunter458|0FtHxKUctaQ) Then, from the next day, your discipline is gone.
+- [5] (wisetrader2020|Y-xL_-x9Cwk) Another thing that's been pending for a long time is that I need to create a checklist of rules and discipline in my options trading program.
+- [5] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) Just your psychology should be right that when will the commission come from the setup.
+- [5] (wisetrader2020|kndWjUJEoyo) If that was fear-based, due to this Quantum hack, then it should at least go back to where the liquidation started.
+- [5] (BeingTraderOfficial|Y5g50Xe_VeA) When your psychology is ruined, it becomes very difficult to hold there.
+- [5] (wisetrader2020|tcXl5mYdmAM) Stay only if you have patience, because today only important things will be discussed.
+- [5] (tradehunter458|Y5wmmoBIKo4) Your psychology will only develop if you give the market that much time.
+- [5] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) When the option seller will be fearful when the market will go over at-the-money and they will be in loss, they will either square it off and roll-over or book the loss.
+- [5] (unknown|w1REGlGTj2A) a lot of fear sell away risky assets
+- [5] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) When the range will be smaller, the option sellers will start fearing.
+- [5] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) Option sellers fear when the premium is low.
+- [5] (tradehunter458|2xZpEqFMIG0) We can't enter, the psychology will get ruined, exactly, can we draw a trend line on the downside too, sir?
+- [5] (learnwithmishan|vYnnTB1CPxY) Your psychology must be absolutely right because when the entry is at such a perfect level, there's no point in cutting it early.
+- [5] (unknown|YSux7rtMo9k) disciplined, can avoid FOMO, and, you
+- [5] (wisetrader2020|tvxtKCPZUiA) Man, if only I had kept some patience.
+- [5] (unknown|kjySjMMRyEg) agreed right up until now agreed to
+- [5] (learntradingwithkb|YVZfI91s62k) If you have patience, weigh the trades in the market, secondly try to set the perfect target and thirdly try to diversify yourself.
+- [5] (intradayartist|Yb3D3nGbdGk) And if you also want to develop such a trading psychology, then I teach it for free and I have put all the details in today's story.
+- [5] (SEBIRegisteredNanditaRai|0Gg2p60QREo) We should know that if you are controlling your greed, it's very good.
+- [5] (SEBIRegisteredNanditaRai|HeBcABZYbxM) So, if you have ever struggled with FOMO, revenge trading, fear, greed, overtrading, or any other psychological issue, don't miss this series.
+- [5] (wisetrader2020|YlvMuNueCno) Even if we are in the stock market, the psychology of successful people is similar.
+- [5] (unknown|HhP-NV-Ea9A) of opportunity to buy the fear.
+- [5] (unknown|7oDshjZzW98) And you will never have the patience to
+- [5] (unknown|HhP-NV-Ea9A) When there is a lot of fear, then
+- [5] (NiftyLivewithVivek|Yn5wiCcbU04) Well, since I've waited this long, let's wait with more patience.
+- [5] (ShankysTrading|Z9BqPY51txU) And if you are just taking a trade on the basis of bulb Are trading you daddy >> Yeah, it is a patience game.
+- [5] (unknown|xRuMUvW3T7Q) in-depth when it comes to psychology and
+- [5] (wisetrader2020|Hln__y16twk) I did this when the Fear and Greed index was at a record low.
+- [5] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) Due to fear, people will not buy options.
+- [5] (wisetrader2020|tcXl5mYdmAM) There is a lot of fear in the market, and one should buy the fear .
+- [5] (hiteshnanwanilive|7qmBkkqNlD4) Hitesh bhai, when you start understanding the chart, patience comes naturally.
+- [5] (SEBIRegisteredNanditaRai|HuphPh5HVtM) We should know our ...I mean, if you are controlling your greed, it's very good.
+- [5] (TRADINGCAFEINDIA|Hw453XIVv3I) If you are a trader, you have to work with patience.
+- [5] (unknown|0HRbnA4aYnk) So my perspective is that if you're losing money selling options intraday, it means your system isn't right, your psychology isn't right,
+- [5] (wisetrader2020|I9li7ReuamQ) We always follow our tradition, prestige, and discipline with a live FOMC session.
+- [5] (intradayartist|ZirPD3BkwJM) With full discipline, I immediately closed the short entry I had taken—look here— without any loss.
+- [5] (wisetrader2020|I9li7ReuamQ) One will have to exit with discipline.
+- [5] (tradehunter458|jY4JTiUrblo) >> No, man, then you will have to overcome that fear.
+- [5] (tradehunter458|7uZR4VozhNM) Then Brother, how do I fix my psychology?
+- [5] (wisetrader2020|ZqcThDh1QBc) If they were so strong, they wouldn't invest in greed at the top.
+- [5] (TRADINGCAFEINDIA|xUxVsALD9vU) If so, like this video, follow Trading Cafe India, and keep notifications on so that whenever I take trades in the live market, you can understand the psychology behind those specific trades .
+- [5] (learntradingwithkb|x_c1KxYrykM) When you have greediness, then suppose you have earned Rs.
+- [5] (unknown|yoeA1POKjSk) Three, Nokia has agreed to sell its
+- [5] (unknown|n7NJCl0VZ0w) consider trading psychology at all when
+- [5] (Trader_camohit|IEE9PA1Qb5U) You can add your own discipline rules to it if you want.
+- [5] (tradehunter458|37NPjXISkxE) Look, I would say that if you are making a good profit in the morning, then I believe greed shouldn't come into play after that.
+- [5] (wisetrader2020|_G2QpbrY6Ig) If this data is positive, the market will fear the probability of a rate hike.
+- [5] (tradehunter458|qiod0a5jMDU) Even after the strategy is confirmed in the live market, the fear doesn't go away, give me some advice.
+- [5] (tradehunter458|_IbVzUcEsDw) And the biggest problem you face, like when you deposit or withdraw money via bank transfer and fear your bank account might get frozen, they provide a solution for that too.
+- [5] (tradehunter458|37NPjXISkxE) So, if that greed is coming, it means you are lacking somewhere in your work.
+- [5] (tradehunter458|_Vb_URupqdI) Just like we kept patience in Bitcoin, tell me, did we enter right at the jump?
+- [5] (SEBIRegisteredNanditaRai|_eP3dgyObpQ) Hi Nandita Rai, ChatGPT recommended your channel to me and highlighted the accuracy and disciplined approach in your analysis; after watching your content, I genuinely liked your trading mindset.
+- [5] (tradehunter458|37NPjXISkxE) You only fear a bullet until...
+- [5] (SEBIRegisteredNanditaRai|_eP3dgyObpQ) So until then, relax and keep patience.
+- [5] (SEBIRegisteredNanditaRai|v8H8FN9NkNs) However, for wealth creation, patience, discipline, and a long-term vision are essential.
+- [5] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) The biggest fear is when we lose discipline or lose patience; that is the biggest fear in trading.
+- [5] (NiftyLivewithVivek|sjUPL2biMmw) Basically, until now, see, we haven't overtraded.
+- [5] (BeingTraderOfficial|_qEEIWK-sH4) I couldn't make much money after that, but it's okay, you see, I follow my discipline very strictly.
+- [5] (tradehunter458|IlGpE9XQIL0) So, it's a game of patience when you are trading on Monday .
+- [5] (wisetrader2020|_uvLH_RzOfM) When fear hits the market, then it's just, you know?
+- [5] (unknown|0HRbnA4aYnk) So you have to decide what kind of trader you are, only then can you handle psychology.
+- [5] (tradehunter458|a6vWQAtv05E) If the timeframe is increasing, then patience should also increase.
+- [5] (abhayvarn|yShSA--bHHA) If it makes profit then it's ok for you Why are you getting it, you are also investing money out of greed that we are investing this money, when the company earns money, we will get money in the form of dividend, okay and those shares have their price too, like let's say here.
+- [5] (wisetrader2020|zNNKCvaBXD4) Just like a trader should remove fear in trading, similarly, a person should buy the fear of religion that is sold in their life.
+- [5] (unknown|a8O7hupSrm0) said that you should be greedy when
+- [5] (BeingTraderOfficial|-Ii75M6fHBk) Look, I never fear taking a loss because a loss is part of the game.
+- [5] (hiteshnanwanilive|aAkUY09g9jM) >> Sir, if it feels right, then psychology is also related to execution.
+- [5] (hiteshnanwanilive|aAkUY09g9jM) You tell me or ask questions related to psychology, I am always ready to answer .
+- [5] (unknown|oo1ZEG32gNA) What will you do if greed increases, you will say that I am done.
+- [5] (hiteshnanwanilive|In14ERnnekE) When will the psychology course be free?
+- [5] (NiftyLivewithVivek|myocEmlLNpM) In the month of June that was going on, I also overtraded on one day, and even before that, in the first challenge I started, I overtraded as well.
+- [5] (BeingTraderOfficial|aFILv7ZTsbM) But if you are using an EMA or some study that shows both bullish and bearish signals in between, then people are unable to maintain patience even if they want to.
+- [5] (Trader_camohit|aFTrY_Uuaxc) You will have to face these days where your proper setup was formed, but your entry wasn't triggered; you have to avoid it and not overtrade at all on such days.
+- [5] (THEOPTIONSCHOOLofficial|m3wKRc9KcVs) Today, I will show you a framework that can remove the fear of down move and actually benefit when the market recovers with falling volatility.
+- [5] (NiftyLivewithVivek|pmO8eTytZVE) I waited with a lot of patience today and took the trade after careful thought.
+- [5] (tradehunter458|IpG2maYjf8s) I'm afraid of making profits too, sometimes after big profits, even after losses, fearing the government might ask for tax on the profit I had.
+- [5] (THEOPTIONSCHOOLofficial|aQVhV02eeM0) So patience is required in this strategy because what happens in stock markets when we uh start doing trading we want to do something.
+- [5] (NiftyLivewithVivek|myocEmlLNpM) I have improved this quite a bit, and now I will never break my discipline.
+- [5] (SEBIRegisteredNanditaRai|b3g-xwLtjns) Out of fear, people will not buy options.
+- [5] (NiftyLivewithVivek|bLqMBnGROBg) But after that, see, it also impacts the psychology a bit.
+- [5] (SEBIRegisteredNanditaRai|Iu85Wpx-8cY) Then the fourth module is order flow, fifth is trading psychology , and in the sixth, we merge everything together.
+- [5] (NiftyLivewithVivek|bLqMBnGROBg) If you trade with discipline while managing your risk-reward ratio, the chances of making a profit seem much higher to me compared to trading without any discipline.
+- [5] (BeingTraderOfficial|oVMs1QI1X3I) Never let your psychology get disturbed.
+- [5] (wisetrader2020|J-ApLa2ksk4) I personally fall into that category when the market is testing patience.
+- [5] (wisetrader2020|b_Px-WborJU) If you trade professionally with discipline, then look.
+- [5] (THEOPTIONSCHOOLofficial|beG8PaMW1D4) So, the fears of lockdown and then the fears that okay, people will not be able to pay their dues to the banks and then the banks will suffer.
+- [5] (intradayartist|8wIh_gms_zg) patience ne dilaaya woh trade jo jaldbazi kabhi nahi de sakti.#trading | intradayartist
+- [5] (unknown|vdBt0zeRRAY) you say be greedy when others are
+- [5] (wisetrader2020|J71Fg2dXpd8) So, this discipline has to be followed and anyone who follows this discipline can never have a big loss; it is mathematically impossible.
+- [5] (ThetaGainers|c0NyzCtH0ls) If the market drops a bit more, it might go into extreme fear.
+- [5] (learntradingwithkb|vzOeCLlkXqw) System Don't Do the Revenge Trading What will happen if you do revenge trading ?
+- [5] (BeingTraderOfficial|c8zg0A0IEl0) I say if your psychology is getting messed up, stop trading in the market for a few days after two or three days.
+- [5] (BeingTraderOfficial|c8zg0A0IEl0) So, after entering, we definitely have to show a little patience.
+- [5] (wisetrader2020|zONtBYL4gE8) But those who stay disciplined, it's just a matter of time before this train, which is stopped now, picks up Shatabdi speed.
+- [5] (wisetrader2020|96ulo4VUyzM) The fear is of the long, thick bamboo that will be shoved up your backside once you leave.
+- [5] (wisetrader2020|96ulo4VUyzM) They won't lose, because if they lose, as I said, it’s not about fear.
+- [5] (wisetrader2020|JnC04-G5LhA) When money is made on the upside, greed kicks in.
+- [5] (traddervvipul|chibM9lvX1M) So if you want to become a professional trader, you must bring in the discipline of a professional trader .
+- [5] (learnwithmishan|-sPyIT2HBlY) If you book early, then the thing is, the day it reaches the target, your psychology will get messed up.
+- [5] (traddervvipul|chibM9lvX1M) So, if you acquire proper knowledge, get a complete setup, and learn the discipline, then in my opinion, you can become a professional trader.
+- [5] (tradehunter458|zckzB8soX1k) Then they can wait for a good market, because beginners here aren't able to hold patience, thinking, "Hey, what is this?""I wanted to trade.
+- [5] (unknown|rTVEGhbgD7Q) Whether there is that patience, readiness to play a long game or not.
+- [5] (learnwithmishan|Jneh_uFjeK0) Now, you must have seen many users who, when a trade makes a small profit, cut it here and say, "Let's close the deal here, let's do this." Let me explain a simple psychology.
+- [5] (unknown|kO0HcqcVm3o) there is always this fear, now what will
+- [5] (learntradingwithkb|coxVvtukmI4) If you have already done a trade that you are able to manage such a loss, then if you also want to control your fear of trading, then you will have to do the same thing when you sit at your trading terminal in the morning, then the first thing you should do is just fix.
+- [5] (tradehunter458|xfN9XUsBQdg) If you have patience , you can do it.
+- [5] (ThetaGainers|cpGQRKPOnXo) Can't say you are so into buying You will be successful even if you are a beginner Beginners should keep their psychology very strong.
+- [5] (ThetaGainers|9IodHBgG8Z8) Even if the market reverses, you have plenty of safety, so there's nothing to fear.
+- [5] (tradehunter458|K1yEv1JJgAM) Reading the psychology of these traders is also a crucial aspect if you're going to trade.
+- [5] (unknown|K3FV36YHdRk) psychology so right before we go look at
+- [5] (learntradingwithkb|cuf0gudmrTk) So, you have to make your mindset, your psychology, so strong if you want to be a good option buyer that there is no middle ground.
+- [5] (tradehunter458|d-DXV3Y9DNA) Patience plays the biggest role in trading to improve psychology, but if people don't have that, what can we do?
+- [5] (unknown|K3FV36YHdRk) fearful that I just exit the trade
+- [5] (POWEROFSTOCKSBySubasish|d9PZBSn-WAs) you will left behind until you didn't asked these questions to market that's why i have worked so much in psychology at zero-to-zero program the money you gave is nothing..
+- [5] (learnwithmishan|dAPPDKcqJeg) My plan is not to exit out of fear.
+- [5] (tradehunter458|zd5wGv3d-xM) A video on strategy hopping please, that would be a video on psychology then.
+- [5] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) Even if there is psychology issue then also there will not be much loss
+- [5] (unknown|vdBt0zeRRAY) understanding human psychology when it
+- [5] (tradehunter458|dHQrzJ40afo) When you start following those rule sets, discipline will come automatically and your sentiments will decrease.
+- [5] (wisetrader2020|ysO4_MaB_Us) I will share the checklist of rules and discipline; I will do that, and then we can start again.
+- [5] (tradehunter458|diqnoxNvowE) I used to watch videos, and when I saw their positions, it used to mess with my head—that on the same trade where I lost money or exited early, they would show, "Hey, this is the profit, that is the profit." My entire psychology would get ruined.
+- [5] (iofshindi|K3m5-9r5f4k) If you can imagine, building your psychology wouldn't be as simple as sitting in a room.
+- [5] (iofshindi|K3m5-9r5f4k) My brother, if you want to learn options trading, first learn psychology.
+- [5] (Quantsapp|nxbevYeFqSM) Never Give Up in Trading: Psychology and Discipline | Quantsapp | Quantsapp
+- [5] (learntradingwithkb|K5w2_yX63WU) Fourth point We will talk about psychology, whose psychology should be stronger, option buyer's or option seller's, if your psychology is weak then who will lose money sooner, option buyer or option seller, let's talk about what happens to option sellers .
+- [5] (learntradingwithkb|v-Az_pjIiWc) Even if your psychology isn't strong, the system trades on your behalf.
+- [5] (learntradingwithkb|K5w2_yX63WU) If the option buyer is missing the target, then the heartbeat of the option buyer will be faster, his psychology will be more weak because when we fluctuate from minute to minute, we start seeing good profits suddenly or losses suddenly .
+- [5] (BeingTraderOfficial|t72J5QnaivM) Until you have patience, you won't be able to save a single penny from the market.
+- [5] (learntradingwithkb|K5w2_yX63WU) it happens It should be stronger as compared to the option seller, so if we talk about psychology, the same thing happens in psychology that the psychology of the option buyer should be stronger as compared to the option seller because in the fluctuations of the market, the option buyer can make more mistakes and Because of that, he may incur losses.
+- [5] (learnwithmishan|K7Xwvt-0kAw) Focus on your psychology and your risk appetite, only then will you profit.
+- [5] (THEOPTIONSCHOOLofficial|e9PnY5wQqH4) B agreed for that now there are three different scenarios which I have presented to MU in third case total cost will be ten thousand two hundred if mr.
+- [5] (Trader_camohit|eII5HdiDkFE) Then see how disciplined you become.
+- [5] (Trader_camohit|eII5HdiDkFE) The market will always reward you whenever you are disciplined.
+- [5] (wisetrader2020|KM3zWsZWBeE) The FOMC is a tradition, prestige, and discipline, as always.
+- [5] (SEBIRegisteredNanditaRai|eKtRpP6Ma7s) Ma'am, tell us about the psychology setup, Ma'am, even after knowing everything, we are not able to trade.
+- [5] (wisetrader2020|-thWFZ2_Os0) The only discipline I kept in futures was that since I had taken short positions in the morning, and it stayed down all day .
+- [5] (learnwithmishan|eXjLm__cywM) Follow this psychology and then watch the changes.
+- [5] (NiftyLivewithVivek|KRDQFwH8Vj0) If you're getting questions like this, you should obviously ask because you'll learn about the other person's psychology.
+- [5] (hiteshnanwanilive|eZmtdyIwnJI) So what was the itch that after earning from here to there, they got greedy?
+- [5] (Trader_camohit|0wERLopsD-E) You have to be patient, show up with discipline every day, trade the same way, make a quick profit, and exit .
+- [5] (wisetrader2020|jQbrWPdsklo) There is fear , and if you have the system in your hands, you can do anything.
+- [5] (SEBIRegisteredNanditaRai|f6IwX_RrD74) Then we study trading psychology.
+- [5] (wisetrader2020|KjhlspYcye8) So if you are going to trade with discipline, then hit the like button.
+- [5] (tradehunter458|KpP6HcZeeYQ) Protect your profits and capital if you are in profit today and do not overtrade.
+- [5] (Trader_camohit|fHVhKbPm9ls) You'll have to enter in the exact opposite direction of your psychology.
+- [5] (wisetrader2020|9aKx0PwkQkg) Nobody is telling you out of fear, because if they do, they'll be left alone.
+- [5] (Trader_camohit|0wERLopsD-E) This applies if you made that money without following discipline.
+- [5] (unknown|r019OuDSPa4) See, when too much greed comes to you,
+- [5] (learntradingwithkb|9ahioKeh3VI) Many times you miss the trade or you leave quickly after entering the trade because There is a fear inside you that if I go wrong, then this table trade will give me loss, then the same thing which a successful trader overcomes work on the same thing, that he automatically removes this thing from himself .
+- [5] (NiftyLivewithVivek|4L_DBCOYtBI) Many people may have overtraded today, but it's okay, we've already waited this long.
+- [5] (wisetrader2020|zNNKCvaBXD4) So where there is the fear that if you don't worship God, you will be in big trouble.
+- [5] (tradehunter458|l_Q61aS4Eec) Look , I will tell you that if you are making a good profit in the morning, then I say that greed should not come after that, so if that greed is coming, it means you are lacking somewhere in your work.
+- [5] (intradayartist|nW2y1xv_HZg) If you're a trader, you should have enough patience to ensure that once you've set a target and a stop-loss, you don't have to look at the chart again.
+- [5] (tradehunter458|L6w1_oUXNFk) Then your psychology gets badly ruined, your mind becomes a gutter thinking, one profit was missed.
+- [5] (tradehunter458|l_Q61aS4Eec) One only fears the police until they have an encounter with Bajirao.
+- [5] (POWEROFSTOCKSBySubasish|lBmmZJT42BU) If you are feeling fear in taking one lot, then you are not ready mentally.
+- [5] (BeingTraderOfficial|kCi3-M6zMx8) And the third biggest opportunity is, guys, you will feel less fear, you will get more confidence, and if the biggest movements are to come, the bullish movement will come from here because we trade before the trend forms .
+- [5] (wisetrader2020|gKx5K69a2o0) Provided we take writing trades with discipline when needed.
+- [5] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) And sometimes that required a lot of lot of patience, sometimes that required a lot of brainstorming, discussion, then only these kind of things come to your mind.
+- [5] (tradehunter458|-1YhL0at8Os) Everyone was fearful when gold was falling.
+- [5] (SEBIRegisteredNanditaRai|v-ph3BMPsWs) Ma'am, tell us about the psychology setup, Ma'am; even after knowing everything, I am not able to trade.
+- [5] (unknown|gOY0PLs-24A) 'Be greedy when others are fearful'.
+- [5] (tradehunter458|LQWI2LNo2hA) If you are disciplined, then everything works in the market.
+- [5] (NiftyLivewithVivek|4RvCjgx_U3g) No worries, but we did enter with patience today.
+- [5] (unknown|LV8WyMx84jQ) plan then your trading psychology is not
+- [5] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) And if we follow this process with discipline, very very low chance that anybody can take away money from the trader.
+- [5] (unknown|LV8WyMx84jQ) psychology but before we get into that I
+- [5] (Trader_camohit|0wERLopsD-E) When you control your greed, any strategy in the market will make money for you, friends.
+- [5] (wisetrader2020|oAU5kPM5UOI) It's better that if you can't bring discipline, try to instill it and find ways to do so.
+- [5] (unknown|LV8WyMx84jQ) that matter when it comes to discipline
+- [5] (unknown|n6IUZ1myDT4) when I say financial discipline it
+- [5] (unknown|LV8WyMx84jQ) definitely fear it less right if you're
+- [5] (learntradingwithkb|-MBUV2x-Sc8) But if you suddenly jump to a big quantity or jump from a big capital to a big capital, then your psychology will become completely different because your mindset is used to losses.
+- [5] (tradehunter458|A9QB8c89fGQ) So it is a game of patience when you are trading on Monday .
+- [5] (hiteshnanwanilive|gzKZnqUXpuU) When will you provide a free psychology course?
+- [5] (hiteshnanwanilive|gzKZnqUXpuU) When you don't have a path, your psychology is so strong.
+- [5] (hiteshnanwanilive|gzKZnqUXpuU) If you engage in option selling at times, your psychology gradually improves.
+- [5] (NiftyLivewithVivek|AKfdvLMP9Ck) Even if you find a good trade and your entry is great, it won't matter in the end if you aren't disciplined.
+- [5] (unknown|hBnD6T1M4w8) of these things then you get psychology
+- [5] (tradehunter458|hkCFJypqyK4) Meaning, train your psychology in such a way that until it forms, just chill.
+- [5] (ThetaGainers|LjIhjF6zQ7A) It's gambling, but when a disciplined trader enters the market, they act like a businessman, knowing that if they lose, they should stop there rather than selling everything they own.
+- [5] (wisetrader2020|hx6str6RflY) Trade with discipline, don't go naked because no one knows if it will go up or down.
+- [5] (hiteshnanwanilive|i4xPC0U52gA) Always use a trailing stop-loss; don't be greedy for more.
+- [5] (hiteshnanwanilive|i4xPC0U52gA) Wait, have a little patience; if we want to play a reversal, there will be a call, but it needs to form a base after a movement, it won't happen just like that.
+- [5] (BeingTraderOfficial|zs8pNAlx8PE) In Hindi, if you lack patience, it means you get emotional quickly when you see profits and losses .
+- [5] (wisetrader2020|zONtBYL4gE8) If you are in a job, you have to maintain that kind of discipline.
+- [5] (tradehunter458|Lozv96_k5Q8) We caught this trade after a lot of patience; after some time, our trade will become risk-free.
+- [5] (hiteshnanwanilive|i4xPC0U52gA) If I were to ask for a genuine review of the psychology course in one word here.
+- [5] (hiteshnanwanilive|i4xPC0U52gA) If I get time in the evening, I will definitely come for crypto, but due to SEBI compliance and your giveaway, I have to get everything ready today so I can give you the psychology course and laptop giveaway tomorrow.
+- [5] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) That is not fear; the biggest fear is when we lose our discipline or lose our patience, that is the biggest fear in trading.
+- [5] (learnwithmishan|iDhTKlXl2CM) It’s not that I’m trailing it out of fear after entering; no.
+- [5] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) After that, your psychology says that all the losses that happened today will be covered.
+- [5] (wisetrader2020|tl7xstoIZoI) By the time people realize it after the fear, the market will have already reached much higher.
+- [5] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) How the prices are made, how all the things work, how psychology works I also trade myself that's why it takes time in creating videos In the coming time, we will learn slow and steady Learn this concept first, it is most important for everyone That's all for now, if you like the video then do like and share
+- [5] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) Always remember the core principle we follow here is discipline is greater than direction.
+- [5] (POWEROFSTOCKSBySubasish|iPE_WriaJG0) Then according to your psychology and your temperament you can design the setup
+- [5] (learntradingwithkb|-MBUV2x-Sc8) If you're a disciplined trader, a proper trader, can control yourself, and practice proper trading, you can create wealth with intraday trading.
+- [5] (intradayartist|4b3cV2tylP4) So come on friends, I'm heading out for a nice trip and closing my setup without any greed, and I'll see you in the next new video, until then, bye.
+- [5] (BeingTraderOfficial|Ai2J2eJOOqU) Even after knowing that the market is risky today, if you are able to trade with the same method, just imagine how strong your psychology must be.
+- [5] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) If you're looking for a disciplined approach to grow your capital while keeping your emotions in check, this video can be really useful to you.
+- [5] (unknown|vQ4An_i09qo) fearful when others are greedy.
+- [5] (THEOPTIONSCHOOLofficial|M2DfPMsV4-g) The only difference was the exit discipline.
+- [5] (unknown|AiXDt2S_4nk) system, then the real game is of discipline.
+- [5] (THEOPTIONSCHOOLofficial|x87TkGjAgTo) So, when you're trying to take a revenge from the market, trying to take out your money back from the market, you are in a desperate mode.
+- [5] (unknown|p1_KRMgSjgk) Rupees if you're really disciplined but
+- [5] (tradehunter458|ijgo0nzkIQw) Your psychology will be built only when you give enough time to the market.
+- [5] (tradehunter458|ijgo0nzkIQw) This is true because we watch it so closely, and then our patience runs out.
+- [5] (learnwithmishan|AkWngJ-QIX8) Now, if you want to be right two days out of ten and wrong for eight, then adopt that psychology.
+- [5] (wisetrader2020|AnUZSV4gyzA) The account, daily P&L, daily...Proper discipline, how to form a view on the market, everything is already there, if you watch it live, it will be clear.
+- [5] (POWEROFSTOCKSBySubasish|lBmmZJT42BU) First thing, if you are feeling fear in any trade, then no doubt there is a lot of issue of position sizing.
+- [5] (unknown|j-TOQyqbwRA) when others are greedy and be greedy
+- [5] (THEOPTIONSCHOOLofficial|4gpW2RP014Q) Now, once you sell a call, what is the fear?
+- [5] (unknown|jaLiMeyG2VI) then Financial discipline is very important to continue on that path
+- [5] (NiftyLivewithVivek|jdwaatvtoBQ) Alright, today I got a very good trade and I took this trade after waiting with a lot of patience.
+- [5] (unknown|MLrMJ7rlL4U) So if there is only discipline and no plan
+- [5] (wisetrader2020|jLP6MjR06i8) Instead, if you can’t bring discipline, then try to bring it and find ways to do so.
+- [5] (wisetrader2020|jLP6MjR06i8) Limit yourself, keep only that much money in the account, then what is there to be greedy for?
+- [5] (unknown|MLrMJ7rlL4U) As long as there's a fear of losing in my mind, I can't experience the joy of gaining.
+- [4] (intradayartist|1NAgpf5gIOI) For now, I closed this trade right here with a profit of ₹ 6600, and this, my friends, is what we call discipline.
+- [4] (hiteshnanwanilive|Qn7WZ5yvxuw) Our Trading Psychology course is the only paid one, which is priced at 4000.
+- [4] (TradeWithVikas29|5kkPBQVtUVI) Motivation ❌  Everyday Disciplined work✅ | TradeWithVikas29
+- [4] (hiteshnanwanilive|rY27kHhOG4Q) We have given the psychology course to about 150, actually 160 people.
+- [4] (Pratyay_028|2bNq5djx2p4) Let’s follow discipline in trading #shorts | Pratyay_028
+- [4] (TheChartistt|7rKcrlzbEjE) यह 10 मिनट का VIDEO आपका TRADING PSYCHOLOGY हमेशा के लिए CHANGE कर देगा | | TheChartistt
+- [4] (TradeWithVikas29|94TY7iGUIpE) Discipline se Zero se Trading Sikhne ke liy Download App - Trade with Vikas | TradeWithVikas29
+- [4] (unknown|w1REGlGTj2A) of fear crisis recession right 2000 you
+- [4] (ThetaGainers|4QFQ3PnohEg) There is something wrong The simulators went into this in August, look very raw I am teaching okay, all this takes time Have some patience in learning things my So that you can understand some things, this We have sold the put of Rs 45000 OK!
+- [4] (tradehunter458|jY4JTiUrblo) Hey, 15 minutes is the best , but people don't have that much patience, that's why I work on 5 minutes .
+- [4] (wisetrader2020|jL6VOCtENKo) Rules & Discipline - Options Trading Prgram | Stock Market | Bitcoin | ETH | Nifty | WiseTrader | | wisetrader2020
+- [4] (TradeWithVikas29|MY-Hg7MfJaY) Discipline is key off success in Every Business #trading #tradewithvikas29 | TradeWithVikas29
+- [4] (POWEROFSTOCKSBySubasish|MztQeNNwlXo) So, from gaining 28k, he lost 58k, tomorrow morning he won't be able to take a trade just because of fear that the money will be gone, the market can do anything to him.
+- [4] (TradeWithVikas29|Bj-9qCA0YzY) Discipline Trading Sikhne ke liy Download App - Trade with Vikas #stockmarket #financialeducation | TradeWithVikas29
+- [4] (tradehunter458|4tHKs339GNg) In 50 minutes, you'll get great accuracy, but patience, it's a matter of patience, nothing else.
+- [4] (wisetrader2020|CU0eWQ8QbHA) Use fewer lots, smaller position sizing, maintain disciplined position sizing, and grow from 20 to 30 thousand.
+- [4] (unknown|p1_KRMgSjgk) do the 10% thing yeah right patience and
+- [4] (wisetrader2020|zONtBYL4gE8) So, there is a discipline: whenever an option is 3% or more in-the-money, you have to execute the profit booking technique.
+- [4] (TradeWithVikas29|qi2W3mUsXF0) Start your Trading Journey with Right Education Download App- Trade with Vikas | #trading Discipline | TradeWithVikas29
+- [4] (POWEROFSTOCKSBySubasish|Cg8Y9IQg3lg) Trading Psychology | Decode Trading By Power Of Stocks | EP-6 | English Subtitle | | POWEROFSTOCKSBySubasish
+- [4] (tradehunter458|CjEaystyUB4) 15 minutes would be too much; you will get a good entry, but you will have to wait longer, it will require more patience.
+- [4] (hiteshnanwanilive|PXRy9JWwXm0) Such fear of 40 points is fine; it's a good thing, one should know how to save like this, no problem.
+- [4] (hiteshnanwanilive|PXRy9JWwXm0) Below 950, we are definitely out, and we will just sit and learn, chat, but we won't overtrade, no matter how good the setup looks, we will stop calling/ putting.
+- [4] (TradeWithVikas29|tsotiFV-LSc) Zero se Trading Sikhne ke liy Download App - Trade with Vikas | Become A Discipline Trader | TradeWithVikas29
+- [4] (POWEROFSTOCKSBySubasish|5JMkl6Z31ao) Trading Psychology | Decode Trading By Power Of Stocks | EP-3 | English Subtitle | | POWEROFSTOCKSBySubasish
+- [4] (tradehunter458|qiod0a5jMDU) I trade with the 92 strategy now, I did not overtrade and also recovered some loss.
+- [4] (wisetrader2020|5YQIC_WKVlA) But the patience game was at 1950 itself.
+- [4] (unknown|1UZ-_nwjSDY) Psychology Behind My $60,000+ Gold Trade.
+- [4] (POWEROFSTOCKSBySubasish|QgybpHTlfQ0) Trading Psychology | Decode Trading By Power Of Stocks | EP-1 | English Subtitle | | POWEROFSTOCKSBySubasish
+- [4] (wisetrader2020|5YQIC_WKVlA) Manzoor Ahmed 20, but discipline is what I mentioned—20%of the account size.
+- [4] (hiteshnanwanilive|Qn7WZ5yvxuw) The price of this Trading Psychology course is 4000; today is Janmashtami, so I'll let it be, but I will change it to 4000 from tomorrow, okay.
+- [4] (hiteshnanwanilive|Qn7WZ5yvxuw) Teachers' Day and Janmashtami, let’s keep the psychology course price at 2500 for two days, okay.
+- [4] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) Agreed upon price was 50 lakhs.
+- [4] (Pratyay_028|QwtU1uqOURY) Best part of trading psychology || #shorts | Pratyay_028
+- [4] (learnwithmishan|1fPlMSXkZy0) Day 6🔥Nifty with 3 Lots | Patience Game | Option Trading Challenge #trading #nifty | learnwithmishan
+- [4] (unknown|02UaBh-247k) Why 95% People Fails - Trading Psychology
+- [4] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) Currently at 24350, Ma'am, your analysis of the downside in crude was very good, but I didn't have patience and booked it too early.
+- [4] (tradehunter458|1tN6-g0Y2Oo) 15 minutes would be too much; you will get a good entry, but you will have to wait longer , it will require more patience.
+- [4] (learntradingwithkb|-SiGPRE6x7k) 70%is our mindset and psychology.
+- [4] (unknown|1wJ5xIvLSGg) 3 Steps of Trading Loss Recovery and needed Psychology & Mindset I Lakshya
+- [4] (TradeWithVikas29|E5NLaLRrrYE) | Download App - Trade with Vikas | 📞 9351391129 | Discipline Trader | TradeWithVikas29
+- [4] (learntradingwithkb|E8v1ftnZZQQ) 5 Trading PSYCHOLOGY & DISCIPLINE Rules To Deal With Losses | learntradingwithkb
+- [4] (unknown|SEWKNflu4qA) The Truth About Debt: Why 99% Rich Use It & Others Fear It | ft.
+- [4] (ShankysTrading|61N3tjgEOHE) 375 3718 maybe just come to that point you know like exactly 3730 jumping Have patience.
+- [4] (unknown|TCx11dxwb30) Trading Psychology And The 5 Rules To Follow!
+- [4] (Pratyay_028|TMraI6C-T1k) Trading psychology for option buyers || stock market || | Pratyay_028
+- [4] (TradeWithVikas29|U-W_kWVnLSU) How to Start Trading with Simple Chart Reading | Supply & Demand Strategy | Discipline Trader  | TradeWithVikas29
+- [4] (wisetrader2020|24BZdgS6Xmk) How To Control Emotions In Trading 🧠 Master Trading Psychology #Trading #Discipline #WiseTrader | wisetrader2020
+- [4] (unknown|rUM0rFQU9gU) 5 Lesson From My Trading Journey - Trading Psychology
+- [4] (TradeWithVikas29|USA2lT_nqus) Motivation ❌    Discipline ✅💀 | TradeWithVikas29
+- [4] (learnwithmishan|6cjogzPw_wA) Once it reaches a profit of 15 points, since I have a level at 177, I fear it might face a rejection there.
+- [4] (Pratyay_028|0EF-M6g3APw) Small loss or profit can improve your trading psychology #shorts | Pratyay_028
+- [4] (TradeWithVikas29|2JgWY39iFjY) Master The Liquidity Concepts on Mudrex by Trade With Vikas | Discipline Trader | Mathematical  | TradeWithVikas29
+- [4] (unknown|xiHHI2Gmi-g) So have patience for 4 more months.
+- [4] (Pratyay_028|6iZZbVQHto4) In trading psychology matters more than strategy #shorts | Pratyay_028
+- [4] (hiteshnanwanilive|VE2o3FaJaJE) ID number 220 Next 220 or 30 psychology course completed.
+- [4] (unknown|GCmcthnCt8k) you know, the whole D2C fear probably
+- [4] (POWEROFSTOCKSBySubasish|VUNfeyi7Cgw) How I Became Discipline In Trading |Trading Experiment EP-2 | English Subtitle | | POWEROFSTOCKSBySubasish
+- [4] (wisetrader2020|2Xz_reocQxU) THIS Chart is THE BEST Fear & Greed Index | Stock Market Crash | NIFTY | BANKNIFTY | Wise Trader | | wisetrader2020
+- [4] (wisetrader2020|zNNKCvaBXD4) Greed, the greed for 72 virgins, the greed for attaining salvation.
+- [4] (learnwithmishan|0FpiLOl7Kjk) The level of India VIX where fear is highest among people is 12.
+- [4] (wisetrader2020|GaEFNjy_Q1A) No, don't fall for the 26,000 greed at all.
+- [4] (wisetrader2020|zONtBYL4gE8) 12 is extreme fear, it’s a reading below 20 , right?
+- [4] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) Just imagine, now the market is at 38,600 and here I feel that the market is going to come down, and your prediction is also the same, this is just an example how you can takeover fear and greed.
+- [4] (wisetrader2020|qJwTSRHbkrs) Fear in Markets | US Unemplyment Data | Crypto Crash | Bitcoin | Ethereum | Nifty | WiseTrader| | wisetrader2020
+- [4] (TradeWithVikas29|Wn9S_WunZJI) Laptop 💻 Giveaway 🙏 Discipline Trader | Trade With Vikas | TradeWithVikas29
+- [4] (TradeWithVikas29|WvVC4BPOAJE) Trading Success ka ek Right way your Discipline #trading #optiontrading | TradeWithVikas29
+- [4] (hiteshnanwanilive|X-X4sZelTa4) It was announced that 50 people who opened their accounts in July will get free access to the psychology course.
+- [4] (wisetrader2020|X9Du_yt2kTY) Greed vs Fear In Trading 🧠 #Trading #Psychology #tradingpsychology #nifty | wisetrader2020
+- [4] (wisetrader2020|7Xfk6lOCy6g) Up to 60,000, he kept tweeting, "No tension, keep buying, I am holding, no fear, no panic," and so on.
+- [4] (wisetrader2020|rWfUr8Aeuww) It took 2 months with discipline.
+- [4] (SEBIRegisteredNanditaRai|XkN6lLY0swE) Trading Psychology Series EP 3 | Not Strategy, It's Mindset | Nandita Rai | SEBIRegisteredNanditaRai
+- [4] (Pratyay_028|H7x3vGpTNh4) How I control my tradi g psychology || #shorts | Pratyay_028
+- [4] (wisetrader2020|7Xfk6lOCy6g) That is why I say, brother, buying futures is fine, your trade with an RSI of 12 was good, but you messed up the discipline.
+- [4] (TradeWithVikas29|xKDMewP-B0Y) How to Trade in Crypto Bitcoin Option Trading  | Download App - Trade with Vikas #Crypto #Discipline | TradeWithVikas29
+- [4] (SEBIRegisteredNanditaRai|HeBcABZYbxM) Trading Psychology Series EP 1 | Not Strategy, It's Mindset | Nandita Rai | SEBIRegisteredNanditaRai
+- [4] (TradeWithVikas29|2yuILZfFRAk) Define Risk = Control Psychology, No fear | Trading Sikhne ke liy Download App - Trade with Vikas | TradeWithVikas29
+- [4] (TradeWithVikas29|YcMb3VeBY30) Trading में सफलता का एक मात्र रास्ता Follow Discipline with Right Money Management #trading | TradeWithVikas29
+- [4] (TradeWithVikas29|k3iMHmgtCDA) Discipline Trading  With Supply Demand  | TradeWithVikas29
+- [4] (POWEROFSTOCKSBySubasish|31ns5d7bhLk) Jo discipline follow karenge jo money management follow karenge jo apne aap ko baar baar evolve karenge 100% koi strategy nahi dekhenge aane wale time mein no doubt wo log sustainable ek trader ban sakte hain.
+- [4] (wisetrader2020|Hln__y16twk) Look at the VIX, VIX is up 6%, so there is an environment of fear.
+- [4] (learnwithmishan|ZJVz8yN3l_Q) Okay, so it’s very simple, it’s a game of patience as you can see, a nice 15- point profit here.
+- [4] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) It's not And don't be uh too greedy in this that, "Okay, I I've given away only 50 rupees on the call side, and let me pick up 100 rupees on the put side." That fear is also very genuine that, "Okay, markets can reverse also." We have seen what has happened in 2 weeks.
+- [4] (Trader_camohit|Zrjc0OQGHxM) As soon as you take it to your ego, you will start revenge trading, and the day you revenge traded, friends, you must know you wiped out almost 80%of your capital.
+- [4] (tradehunter458|jY4JTiUrblo) It will work even better on 15 minutes, it just requires a little more patience.
+- [4] (TradeWithVikas29|_ShsjQ4qkZY) Step by Step Trading with Discipline ke Sath Sikhane ke liy Download App -Trade with Vikas  #Trading | TradeWithVikas29
+- [4] (wisetrader2020|IRuN0Ug8Q-M) It's an attempt to take this 5 lakh account to 1 crore or 2 crore by trading with discipline over a period of time.
+- [4] (wisetrader2020|_uvLH_RzOfM) Not now, not at 1915, and there is no greed for 25 points.
+- [4] (wisetrader2020|rcKukycnxUA) I'm thinking of writing a 2140 put , but overexposure and a crash have already happened, so there's fear.
+- [4] (TradeWithVikas29|qnsQmHbXH_0) Download App 'Trade with Vikas' and Start Your Discipline Trading Journey | TradeWithVikas29
+- [4] (TradeWithVikas29|-i7d6wKwZRY) Step by Step Trading Sikhane ke liy Download App- Trade with Vikas | Discipline #tradewithvikas | TradeWithVikas29
+- [4] (TradeWithVikas29|IyGWnceBhTA) #stockmarket #trading #disciplinetrading | TradeWithVikas29
+- [4] (tradehunter458|8u4EIbFxcgM) The 92 EMA trades are immediately visible, yet due to fear, I can't take them, and I assign the same trade target.
+- [4] (TheChartistt|J2zL1qZWXV0) THIS 1 HRS CHART READING VIDEO WILL CHANGE YOUR PSYCHOLOGY  | TheChartistt
+- [4] (wisetrader2020|J71Fg2dXpd8) Because of this discipline, it settled in just $ 150, otherwise think, 150 versus 1650 or 1000, that's a huge difference.
+- [4] (wisetrader2020|btFoAzsEKio) So that discipline sir, I'll talk to all of you , but 70-71%of people also think Ethereum could reach 2700-2800 tomorrow .
+- [4] (TradingwithGroww|0drajMOCVQ4) How to master Trading [5 Psychology hacks] | Trading with Groww | TradingwithGroww
+- [4] (tradehunter458|JLhtqmvl2o0) In fact, you'll need a lot of patience in 15 minutes.
+- [4] (TradingwithGroww|JULxOF9qL9c) 5 Rules To Be More Disciplined In Trading | Trading Psychology | TradingwithGroww
+- [4] (TradeForSure|clXj1eMLjFs) ₹10K vs ₹10L Trader: How Does Trading Psychology Change?
+- [4] (tradehunter458|ct98vduKbSc) I myself was stuck in such a psychology for almost 6 months once.
+- [4] (wisetrader2020|uBSzrEBRpFA) Everyone was terrified during Covid; moratoriums on banks, fears of banks collapsing, Nifty targets at 10,000, and a recession seemed certain.
+- [4] (wisetrader2020|9Lfkl7Rqv8E) In that, the discipline of reverse writing—writing a put as well at 320 or 340—will help manage this loss a bit, that is all.
+- [4] (wisetrader2020|9Lfkl7Rqv8E) Maximum profit is almost $ 200 and loss is $ 2825, so there is a risk of loss, which is why you must maintain the discipline of reverse writing.
+- [4] (tradehunter458|dURonv3X5xo) Come on, gold is coming near the entry, the only fear is the 200 EMA there, that's it.
+- [4] (TradeWithVikas29|dgK0MfVMdFE) Trading Like Discipline Cricketer #cricket #indiavsnewzealand #trading | TradeWithVikas29
+- [4] (iofshindi|K3m5-9r5f4k) Brother, it took me 5 years from 2018 to 2023 to build my psychology.
+- [4] (BeingTraderOfficial|dlzmtBi3M2Q) People overtrade because they look at different timeframes, like setting it to 3 minutes.
+- [4] (intradayartist|-tezvR6PinE) Discipline = Profit 🔑 Today’s result: Profit 6100#intradaytrading | intradayartist
+- [4] (Trader_camohit|eII5HdiDkFE) But I will tell you that by following simple discipline, I started following that strategy with 20,000.
+- [4] (learnwithmishan|eXjLm__cywM) Why I'm NOT Trading | 6 Years of Trading Psychology in 6 Minutes #nifty #tradingpsychology | learnwithmishan
+- [4] (unknown|ejlgvC8HruQ) countries agreed to release 100 million
+- [4] (unknown|fC2-1MkqtLM) 🔴10 profitable Traders Rule that can change your life📊‼️ Emotions V/s Discipline ‼️Pkr Trading
+- [4] (learnwithmishan|fVz-MnjX0bE) #day30 50K TO 5 Lakh Challenge #optionbuying #trading #marketpsychology | learnwithmishan
+- [4] (hiteshnanwanilive|KxlLcSsGoIE) Now the psychology course price is 2500 again, for two days, today and tomorrow.
+- [4] (Trader_camohit|0wERLopsD-E) And another thing, friends, you need to keep in mind is that once you have taken an entry here and it gives you 30 points right there, you should not be greedy here.
+- [4] (Pratyay_028|LECZ5y0hvMU) Trading Psychology || How to improve trading psychology || option trading #trading | Pratyay_028
+- [4] (abhayvarn|9oXk8ZOBSeM) DAY 15 — POSITION SIZING: THE MOST IGNORED SKILL #PositionSizing #TradingPsychology | abhayvarn
+- [4] (TradeWithVikas29|yr3Yyzmu3Ig) Just Focus on Learning and Developing skills with Discipline | Stick with One Strategy | TradeWithVikas29
+- [4] (wisetrader2020|gjOFq-XBmbs) RISK है तो REWARD है #trading #mindset #tradingpsychology | wisetrader2020
+- [4] (POWEROFSTOCKSBySubasish|hrq-YVKVb1I) Trading Psychology | Decode Trading By Power Of Stocks | EP-4 | English Subtitle | | POWEROFSTOCKSBySubasish
+- [4] (THEOPTIONSCHOOLofficial|114i6f2BtBM) So, what I would like to do is fearing a further fall, the way market has gone down, obviously uh all your all the TV anchors will start giving you targets of 10,500, right?
+- [4] (TradeWithVikas29|iML6U6vo8bU) Discipline Se Trading Sikhne ke liy Download App - Trade with Vikas | #Riskmanagement #trading | TradeWithVikas29
+- [4] (learnwithmishan|q3x4Q9EHQTo) #day54 20K TO 2 LAKH OPTION BUYING SERIES #trading #marketpsychology | learnwithmishan
+- [4] (TradeWithVikas29|iWyVCIIVKkg) Step by Step Trading Sikhane ke liy Download App -Trade with Vikas #Disciplinetrader #tradewithvikas | TradeWithVikas29
+- [4] (Pratyay_028|nC-nU3OlJAw) Be discipline & confidence in your trade || option trading || #shorts #trading | Pratyay_028
+- [4] (ThetaGainers|iaxH4KgY4vM) Those who have been sitting for more than 3 years are already ready investors who have so much patience.
+- [4] (unknown|M7m4siEERcQ) How I Grew My Small Trading Account in 6 Months | One Strategy & Discipline Explained
+- [4] (THEOPTIONSCHOOLofficial|kSwI66xxKH8) It is showing me a greed that okay maximum profit is 99,000 rupees and why should I quit at 26,000 rupees?
+- [4] (Pratyay_028|j05leb7bj-A) The Psychology Trap That Destroys Trader  | Pratyay_028
+- [4] (unknown|n7NJCl0VZ0w) This 90-Day Trading Psychology Challenge Made Me Profitable (95% Of Traders Can't Do This...)
+- [4] (wisetrader2020|jLP6MjR06i8) The Biggest Enemy of Trader #discipline  #tradingpsychology | wisetrader2020
+- [4] (wisetrader2020|jLP6MjR06i8) Look at how I took a 1.5 lakh account to 35 lakhs with discipline.
+- [4] (TradeWithVikas29|BAojpycsiME) Supply Demand Zone Trading Strategy | #DisciplineTrader #stockmarket #trading | TradeWithVikas29
+- [4] (BeingTraderOfficial|xqKaio3m2Cc) I hope I get around 30 thousand, that would be even better, but guys, I won't get greedy; getting greedy leads to a lot of trouble.
+- [4] (wisetrader2020|NEu_UU-Eagk) I am telling you, the 90%of people losing in trading are doing so only because of indiscipline.
+- [4] (TradeWithVikas29|NXdk6FL-Z_o) Simple Trike Se Trading kaise kre with Discipline Trading Method | Market Analysis | English Subtitl | TradeWithVikas29
+- [4] (unknown|oo1ZEG32gNA) must have earned 6% profit but you did not follow discipline.
+- [4] (tradehunter458|4tHKs339GNg) You'll get good confirmation in 15 minutes, but you need to have that much patience because a trade won't be made quickly in 15 minutes.
+- [4] (tradehunter458|4wabl6ScwJA) It builds good discipline too, but dependence...look, man, 1: 2 perfect, I'm saying 1: 2.
+- [4] (Pratyay_028|OMrm8pjGOPs) My trading psychology || How to improve trading psychology || option trading #trading | Pratyay_028
+- [4] (unknown|z412kI2q3i4) patience and uh 99% people don't have
+- [4] (Pratyay_028|CN71lBOWPsk) Improve your psychology in trading #shorts | Pratyay_028
+- [4] (Pratyay_028|Oc6s1bLdg7Y) This changed My Trading Psychology  | Pratyay_028
+- [4] (SEBIRegisteredNanditaRai|Cfffs9BMwqA) Trading Psychology Series EP 2 | Not Strategy, It's Mindset | Nandita Rai | SEBIRegisteredNanditaRai
+- [4] (learntradingwithkb|-SiGPRE6x7k) 70%is our psychology, but along with 70 %, we should also have a 30%trading setup.
+- [4] (hiteshnanwanilive|PXRy9JWwXm0) Such fear, such fear of 40 points.
+- [4] (wisetrader2020|zONtBYL4gE8) But with discipline, you can see this $ 5,000 trade book is growing steadily with discipline.
+- [4] (ThetaGainers|5DaOlrB0eDk) 90%of you would be greedy and go for doubling the lakh.
+- [4] (POWEROFSTOCKSBySubasish|QPPOvR00P8A) Trading Psychology | Decode Trading By Power Of Stocks | EP-5 | English Subtitle | | POWEROFSTOCKSBySubasish
+- [4] (wisetrader2020|5YQIC_WKVlA) Keep this discipline of position sizing, it should be limited, because for the next 3 hours we are seeing every day that options multiply.
+- [4] (unknown|QY7bnP3rR2c) See, I sold Infy to you at 900, agreed.
+- [4] (wisetrader2020|5YQIC_WKVlA) I'm seeing a 55%premium loss, so should I hold it or book the loss, what's the discipline?
+- [4] (wisetrader2020|5YQIC_WKVlA) Patience, it's not like we just talked about Gold and look, it hit 4660.
+- [4] (hiteshnanwanilive|Qn7WZ5yvxuw) I’m keeping the psychology course at ₹ 2500 today, for the last time, because it is Janmashtami.
+- [4] (abhayvarn|QqLVz4wCNnM) DAY 4 — LOSS IS NOT THE ENEMY #LossManagement #TradingPsychology #SmartMoney #RetailTrader | abhayvarn
+- [4] (THEOPTIONSCHOOLofficial|vw9hxedQ_Kc) So, uh guys you also need to have little bit of patience and concern that okay, we are also not a a very big organization with 1,000 people, right?
+- [4] (TradeWithVikas29|030njE1UMGY) Discipline Trading Sikhne ke liy Download App - Trade with Vikas | TradeWithVikas29
+- [4] (learntradingwithkb|DqIBgkamKH0) 🎯 ₹50K Capital | Target: ₹10K in One Month Through Disciplined Trading | learntradingwithkb
+- [4] (BeingTraderOfficial|E28f3n0XvTw) His psychology becomes weak ; he borrows money from elsewhere, takes a loan, and thinks that he will recover this loss of 10-20 thousand and get out.
+- [4] (unknown|RaupQnUniH0) here it is increasing agreed but at 2025
+- [4] (unknown|RaupQnUniH0) agreed 49,000 versus HDFC 376,828
+- [4] (SEBIRegisteredNanditaRai|Rg3gKX6sBdI) Trader's Mistake Series |Revenge Trading | Ep -05 | | SEBIRegisteredNanditaRai
+- [4] (TradeWithVikas29|oL0oJ-a7U3Q) Step by step Trading Discipline se Trading Sikhne ke liy Download App - Trade with Vikas | TradeWithVikas29
+- [4] (POWEROFSTOCKSBySubasish|1yS3yo7sKNA) Ah, ah, late, not 500, not 500, I did not see, I think 700 or 500 something, this kind of equity curve was visible, so just imagine the patience that I had to put in this game.
+- [4] (tradehunter458|S04sFR7VXMI) I don't have the patience for a 1: 2 ratio and I try hard, but I end up booking profit a bit early.
+- [4] (THEOPTIONSCHOOLofficial|S8AApp3GjWI) At an agreed upon price, which was 50 lakhs.
+- [4] (wisetrader2020|SRPEi95zhHE) But as a discipline, don't even let it cross 80.
+- [4] (TradeWithVikas29|F7f_fIsMAuA) Capital kaise Grow kre  Trading me | Discipline Ke Sath | Riskmanagement |Trading Plan | Risk&Reward | TradeWithVikas29
+- [4] (hiteshnanwanilive|F7mOJv6e048) The Psychology course is just 4000, brother.
+- [4] (TradeWithVikas29|zpmeeNEncWc) Trading kaise shuru Kare - Download App - Trade with Vikas | Discipline Trading | TradeWithVikas29
+- [4] (learnwithmishan|F8xMY-t9BIY) Day 14 10k to 1 Lakh Option buying Series #trading #marketpsychology #stockmarket | learnwithmishan
+- [4] (intradayartist|6OLmuA3uu90) Setup pe bharosa tha isliye 4 ghante trade hold kiya Discipline wins ❤️ | intradayartist
+- [4] (TradeWithVikas29|6Wb1zEprJaU) How to Start Trading with Simple Chart Reading | Supply & Demand Zone Strategy | Discipline Trading | TradeWithVikas29
+- [4] (BeingTraderOfficial|6ZWJY-3BbsM) You can see 46 45, this market guys made me show a lot of patience, made me wait a lot.
+- [4] (TradingwithGroww|2BK_s5PWdjU) 5 Steps To Improve Your Intraday Trading Strategies | Master Trading Psychology | TradingwithGroww
+- [4] (tradehunter458|z4qA4p_VXyg) In fact, you'll have to have a lot of patience in 15 minutes.
+- [4] (TradingwithGroww|Fi_-l3FHl9A) Trading Psychology: How To Control Your Emotions | Trading For Beginner Masterclass Ep.6 | TradingwithGroww
+- [4] (BeingTraderOfficial|pRFKa2LjOiw) You may have heard from many people that 80%of the game is psychology.
+- [4] (unknown|Fof5nQLxnXc) So on August 26th, Meta agreed to
+- [4] (learntradingwithkb|x_c1KxYrykM) 5000 in a day, but will you have greediness or not?
+- [4] (Trader_camohit|V2DWqfgiHtg) Operator Psychology EXPLAINED | How Intraday Reversals Happen at 50% Levels | Trader_camohit
+- [4] (unknown|GVg52KoFgNc) is 20% research and 80% psychology.
+- [4] (wisetrader2020|GaEFNjy_Q1A) Overall, either it will cross 26,000 and lure the suckers, or it will just give greed.
+- [4] (iofshindi|ufhMU-Mm5LM) 29th Sep 2026 | LIVE CRYPTO TRADING | BTC & Gold Analysis | Xauusd Live Psychology Class | iofshindi
+- [4] (wisetrader2020|GaEFNjy_Q1A) But you can also say that FIIs have been selling greed for the last 6 years.
+- [4] (intradayartist|WAsT985RpaI) Advance Me HAPPY NEW YEAR TRADERS ❤️2026 me aur discipline ke saath milte hain ✅️ | intradayartist
+- [4] (hiteshnanwanilive|X-X4sZelTa4) We have to give away 50 psychology courses to the July users.
+- [4] (POWEROFSTOCKSBySubasish|XMqkbOs-VXU) You stayed disciplined and, let's say, grew it to 30 lakh.
+- [4] (TradeWithVikas29|0GZvjl-XTl8) Download App - Trade with Vikas | 📞 9694197979  | Discipline Trader | TradeWithVikas29
+- [4] (tradehunter458|HSmY9lbstNU) #tradingroadmap #tradingstrategy #tradingpsychology | tradehunter458
+- [4] (intradayartist|YtmZiVmLFZ0) And brother, exactly what I feared happened : my stop-loss was hit on this trade, resulting in a loss of around ₹ 6,500 .
+- [4] (TradeWithVikas29|Z6zgzzAfSok) Simple Trike se #Disciplinetrader #stockmarket #trading | TradeWithVikas29
+- [4] (wisetrader2020|Hln__y16twk) And out of greed, thinking you'll turn 10,000 into 100 million, you'll mess it all up .
+- [4] (hiteshnanwanilive|rY27kHhOG4Q) About 150 to 160 people have received the psychology course.
+- [4] (TradeWithVikas29|ZIrIrQJTXR8) Discipline is key of Success in Trading #stockmarket #trading | TradeWithVikas29
+- [4] (hiteshnanwanilive|rY27kHhOG4Q) Brother, out of 2000 people, only 100 were supposed to be selected for the psychology course.
+- [4] (intradayartist|xJR2IULlw2c) Bhale hi 10 din trade na mile chalega lekin discipline se badke kuch nhi is market me♥️#trading | intradayartist
+- [4] (wisetrader2020|ZrOrtfJO3jE) Discipline in Trading #trading #tradingpsychology | wisetrader2020
+- [4] (TradeWithVikas29|IJBW-0WeVlU) Discipline ke Sath Trading Sikhne ke liy Download App - Trade with Vikas | TradeWithVikas29
+- [4] (unknown|_QPoxJ_ME6w) ⁠How to Trade Without Fear (3 Simple Steps you Need to Know)
+- [4] (SEBIRegisteredNanditaRai|_ZOdNouIB2k) So, their every trade should be 100%, and in case it goes wrong, the psychology starts to get triggered.
+- [4] (wisetrader2020|_uvLH_RzOfM) So, I exited with discipline; there was a 40-point move, in fact, I exited at 35 points, as the puts had doubled.
+- [4] (intradayartist|3AczdD0Ypj8) So, without being greedy, I am closing all my positions with a profit of ₹ 4,900.
+- [4] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) It is a 25-session course where I teach Technical Analysis from very basic to advanced structure with Order Flow, Market Profile, Volume Profile, Trading Psychology, and Strategy Building; I teach everything.
+- [4] (tradehunter458|a6vWQAtv05E) See brother, in 15 minutes you will get good confirmation, but you need to have enough patience because a trade won't set up quickly in 15 minutes.
+- [4] (tradehunter458|a6vWQAtv05E) In 15 minutes, brother, you will get great accuracy, but patience, brother, it’s all about patience and nothing else.
+- [4] (tradehunter458|a7A2jmdwlqg) Patience, bought 39 lakh 26200 call at 32, exited quickly, 17 points profit and loss covered.
+- [4] (wisetrader2020|aAcGRXpPDlE) Market Psychology - Stock Market Crash Series #7 | NIFTY | BANKNIFTY | Wise Trader | wisetrader2020
+- [4] (POWEROFSTOCKSBySubasish|8ehGFSaqpDs) Let's say market Tuesday, Wednesday, Wednesday market already and all 2000 Next topic psychology of option buying which is most important and one more definely trading marketing.
+- [4] (ThetaGainers|a_B3sTTzK08) Imagine how much fear there was in the market that the market could fluctuate at 82%VIX.
+- [4] (tradehunter458|kkGUz6g6NzU) This Video Will Make You Profitable Trader | Trading Psychology of Successful Traders | tradehunter458
+- [4] (tradehunter458|amO3yqfAa30) Trading means Patience #banknifty #nifty #trading #intradaytrading #tradehunter #ytshorts #trending | tradehunter458
+- [4] (unknown|jaLiMeyG2VI) For this, we'll discuss 8 Thumb Rules for Financial Discipline
+- [4] (wisetrader2020|3sJ3SC-7LvU) #trading #tradingpsychology | wisetrader2020
+- [4] (hiteshnanwanilive|bZJ2jICYQ5I) A stress-free 20 points, this is what you call the magic of patience and the right structure.
+- [4] (hiteshnanwanilive|bZJ2jICYQ5I) We waited all day with great difficulty to safely secure those 20-22 points, why do you want to overtrade now?
+- [4] (SEBIRegisteredNanditaRai|yiQE3qVpBuc) It is a 25-session course, where I teach technical analysis, from very basic to advanced structure, with Order Flow, Market Profile, Volume Profile, Trading Psychology, Strategy Building; I teach everything.
+- [4] (thetraderoomsss|byPdIG6fjy0) Focus market by 100 lot hold psychology handle gold 100 lot gold hold strategy [laughter] by I am I am Ahmed.
+- [4] (wisetrader2020|oAU5kPM5UOI) You see how I took a 1.5 lakh account to 35 lakhs with discipline.
+- [4] (abhayvarn|rleFIHEAWls) DAY 6 — VOLATILITY: PANIC VS PREPARATION | Market Volatility #TradingPsychology #SmartMoney | abhayvarn
+- [4] (learntradingwithkb|coxVvtukmI4) 90% people will agree with me biggest stopper is the biggest block that can make you a successful trade, the date is fear, there is a fear inside me.
+- [4] (tradehunter458|ct98vduKbSc) I started this strategy with 600, and the capital has crossed 15,000 just with discipline; tell me, what could be better than this ?
+- [4] (wisetrader2020|9Lfkl7Rqv8E) So, you must keep the discipline of the reverse trading trade; RSI is also around 40, so there is no problem.
+- [4] (THEOPTIONSCHOOLofficial|4BZdQZo3gG8) Yes, this requires uh a lot of patience because nowadays we we are like most of most of the traders are looking for something intraday that okay, I will trade for 60 minutes and earn 60 lakhs and finish the trade and stuff like that.
+- [4] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) Trading Psychology | Decode Trading By Power Of Stocks | EP-2 | English Subtitle |
+- [4] (TheChartistt|oyHQQP0JMvA) TRADING PSYCHOLOGY | THIS 90 DAYS FIXED MY TRADING MIND FOREVER | TheChartistt
+- [4] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Currently at 24350, Ma'am, you did a great analysis of the downside in crude, but I didn't have patience and booked it early.
+- [4] (TradeWithVikas29|q4-YY7VDMJg) Traders Secret 🤫 90% work in Trading - control your Psychology #trading #tradewithvikas | TradeWithVikas29
+- [4] (wisetrader2020|9Lfkl7Rqv8E) Starting with $ 300, $ 300 , and once the swing hits and Bitcoin moves 3%or 4%, you get $ 2,000, so this is a game of patience.
+- [4] (wisetrader2020|9Lfkl7Rqv8E) 296 70 50 That's all, but we don't know for sure what will happen, which is why we must maintain the discipline of writing, right?
+- [4] (learntradingwithkb|raV73oghG8w) Trading Psychology: Why 90% People Fail in Stock Market?
+- [4] (unknown|0tTWepkvaEE) I don't have such patience that I don't do anything for 8
+- [4] (tradehunter458|4LIHZ-6UVAw) I don't have the patience for a 1: 2 ratio, and I try hard, but I end up booking profit early.
+- [4] (wisetrader2020|0tX2z4kfQZY) Best Intraday Trading Psychology 🧠 #Intraday #Trading #nifty #cryptocurrency | wisetrader2020
+- [4] (hiteshnanwanilive|eZmtdyIwnJI) As soon as it’s August 1st, I will make the psychology price 6,000.
+- [4] (wisetrader2020|9aKx0PwkQkg) It’s been 3 months since I started saying that brother, intraday, weekly intraday, weekly, follow the 80/20 money management rule, and maintain some discipline.
+- [4] (wisetrader2020|fi-etQggPxY) Listen This ⚠️ #tradingpsychology #trading | wisetrader2020
+- [4] (wisetrader2020|rWfUr8Aeuww) So three things, we the reason we've seen over 2026 real marketing competition situation, it's energy are we, but it's the difference across the country explanation television see which I ask, because action to the committee target achievement 202, people we will commitment to discipline, to decision, action to show see this objective it on time basis, that's decision.
+- [4] (learntradingwithkb|9fChcA88tvc) Trading Psychology: Why 90% of the traders fail in the market?
+- [4] (hiteshnanwanilive|KxlLcSsGoIE) Second is, the Psychology course access price is set at 2500 for 2 days.
+- [4] (abhayvarn|4OFxF7FEsMg) DAY 7 — FOMO: THE COSTLIEST EMOTION #fomo  #tradingpsychology  #smartmoney  #retailtrader | abhayvarn
+- [4] (Pratyay_028|9m6zM0-st7k) My trading psychology || option trading || #shorts #trading | Pratyay_028
+- [4] (Pratyay_028|4RKgLBuXfCM) Psychology based trading || #shorts | Pratyay_028
+- [4] (unknown|9oGcdVP7kAI) Psychology Behind My $1,40,000+ Gold & Bitcoin Trade
+- [4] (intradayartist|9ql6p6BRJeE) Koi bhi strategy 100% nahi hoti, lekin discipline 100% hona chahiye.#trading | intradayartist
+- [4] (tradehunter458|4TEJOsKiZrY) It will work even better on 15 minutes, but it just requires a bit more patience.
+- [4] (tradehunter458|4TEJOsKiZrY) 15 minutes is the best, but people don't have that much patience, that's why we work on 5 minutes.
+- [4] (abhayvarn|A8Orm58_ipU) DAY 9 — DISCIPLINE: WHY SMART MONEY LOOKS BORING #trading #smartmoney #trader | abhayvarn
+- [4] (hiteshnanwanilive|gzKZnqUXpuU) Sir, you see, this guy made 2.7 million rupees, but he wants a psychology class worth 4,000 rupees for free.
+- [4] (TradeWithVikas29|LffOmD6aefo) Crypto Bitcoin me Trading kaise kre Simple Chart Reading se| Supply & Demand Strategy | Discipline  | TradeWithVikas29
+- [4] (tradehunter458|u9YIDNZ9gLE) Master your Trading Psychology in 10 mins | Trade Hunter | tradehunter458
+- [4] (TradeWithVikas29|LiQ-uCwGfgs) How to Control  Psychology During Live Trading Right Financial Education by Trade With Vikas  | TradeWithVikas29
+- [4] (unknown|yoeA1POKjSk) 2023, the Bombay High Court agreed with
+- [4] (TradeWithVikas29|hppNqFt7Sr0) Discipline Trading Sikhne ke liy Download App - Trade with Vikas | TradeWithVikas29
+- [4] (wisetrader2020|AbnYzI8ZNHc) The purpose is that with 5 lakhs, we will try to trade with discipline and method to grow that account over a period of time—my expectation is between one to two years—to over 1 crore.
+- [4] (hiteshnanwanilive|i4xPC0U52gA) The remaining 50 people whose accounts were opened in July, their psychology codes are still pending.
+- [4] (wisetrader2020|AbnYzI8ZNHc) I need to send out the checklist, rules , and discipline plan; I've drafted about 60-70%of it, just need a few more points.
+- [4] (hiteshnanwanilive|i4xPC0U52gA) Brother, I have set the price of the psychology course back to 2500 for a day or two.
+- [4] (abhayvarn|iBSpWNmfRVk) DAY 2 — WHY SMART MONEY IS NOT AFRAID OF LOSSES #TradingPsychology #LossManagement #SmartMoney | abhayvarn
+- [4] (wisetrader2020|AhHe6zwG52k) Come on, make a new ID and take revenge, son, just born today, October 29th, you devil's pup, little uncle, why do you work so hard against your dad?
+- [4] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) One disciplined trade is worth more than 10 lucky trades.
+- [4] (TradeWithVikas29|qZzJ0hvZscY) Swing Trading Strategy | Crypto Option Trading  | Discipline Trader | Trade With Vikas | TradeWithVikas29
+- [4] (tradehunter458|LzsBNH_YPPA) Let the trade form, keep patience for 2 minutes.
+- [4] (tradehunter458|uQFF42-y3aw) I started this strategy with 600, capital has crossed 15,000 just with discipline, what could be better than this?
+- [3] (tradehunter458|3xZiR7f7H_E) How does psychology work in trading?
+- [3] (unknown|BDsfDM8dtQM) How much panic there is, how much fear
+- [3] (tradehunter458|Im4PKt0aRrE) How to eliminate the fear of losses?
+- [3] (TradingwithGroww|hdgjl62kSlY) How to Day Trade for a Living: A Beginner's Guide to Tools, Money Management and Trading Psychology | TradingwithGroww
+- [3] (unknown|1EZM0Ax7l3E) How to Control Your Greed in Option trading ?
+- [3] (learnwithmishan|22dxTkZIv8w) I am explaining a bit of market psychology to you.
+- [3] (tradehunter458|Im4PKt0aRrE) How to get rid of the fear of losses from the mind?
+- [3] (tradehunter458|0t1-E-341sg) How to remove the fear of losses from the mind?
+- [3] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) I am telling you this is the point of psychology.
+- [3] (THEOPTIONSCHOOLofficial|BdS4uxYfJQw) I am leaving you with a video on no greed framework which follow all these rules.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) I believe that my thoughts on psychology should come from within me.
+- [3] (tradehunter458|Si_oaZl-ZZ0) I gave you a slightly late entry for Bitcoin, but we caught the trade with patience.
+- [3] (POWEROFSTOCKSBySubasish|XMqkbOs-VXU) I am proving myself to be disciplined.
+- [3] (traddervvipul|2zRuL0hel0g) I also fear the market sometimes.
+- [3] (tradehunter458|IpG2maYjf8s) How to work with psychology in trading?
+- [3] (tradehunter458|-1YhL0at8Os) How to solve this impatience problem?
+- [3] (tradehunter458|L6w1_oUXNFk) I am going to bring a video on psychology as well.
+- [3] (tradehunter458|4TEJOsKiZrY) I have patience; I know this happens every year.
+- [3] (wisetrader2020|iPodUJAgxMM) I grew that account by trading with the same discipline.
+- [3] (unknown|NSuye4EUMuI) I totally understand that to stay till the end, a lot of patience is required.
+- [3] (tradehunter458|5ExIMAGprz0) I kept patience; it came on OTT, on Netflix, so I set up a projector at home in HD, used my sound system, and watched it to get a theater-like feel at home.
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) I have talked for an hour and a half about trading fears that don't let you trade and their solutions, and talked about trading and psychology for an hour.
+- [3] (tradehunter458|R2Z8-RkPEMo) I have made five to six videos on trading psychology to date; you can check those out.
+- [3] (hiteshnanwanilive|F7mOJv6e048) I have even purchased and watched the psychology course.
+- [3] (thetraderoomsss|UuIC8EiVfWI) In this video, I'm going to talk to you about trading psychology.
+- [3] (tradehunter458|VmCEXcckONc) I have a very good skill for reading psychology.
+- [3] (POWEROFSTOCKSBySubasish|XpJ5jhRtxPc) I feel fear because I know that a negative trade is going to come.
+- [3] (ShankysTrading|HJmp70lfDAw) I don't have any clarity on Patience.
+- [3] (intradayartist|ZirPD3BkwJM) I did incur a small brokerage fee, but I followed my discipline completely.
+- [3] (tradehunter458|a6vWQAtv05E) I found the psychology of successful traders very impressive.
+- [3] (BeingTraderOfficial|ItIRg5iOYCo) I didn't take a bullish trade; I followed my rules and stayed disciplined.
+- [3] (wisetrader2020|96ulo4VUyzM) I actually even like the fear in these bastards, like, to be honest, I get a godfather feeling that they are terrified.
+- [3] (tradehunter458|Jp2jU1BnjDU) I have made five to six videos on trading psychology to date, you can go check those out.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) I am talking about the psychology course price.
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) I don't want to get anyone to overtrade.
+- [3] (BeingTraderOfficial|gO33zTkUDV0) I have so much discipline within me that you can't even begin to understand it.
+- [3] (hiteshnanwanilive|i4xPC0U52gA) I will do the psychology course tomorrow itself.
+- [3] (unknown|MLrMJ7rlL4U) I mean, there was discipline, but no plan.
+- [3] (unknown|MLrMJ7rlL4U) I said, there's discipline and strategy, but water won't come up just by walking.
+- [3] (BeingTraderOfficial|NlfisYSUYPI) In the beginning, you must not lose patience and keep working hard continuously.
+- [3] (tradehunter458|4tHKs339GNg) I've found the psychology of successful traders very impressive.
+- [3] (TRADINGCAFEINDIA|Oes9SnYeSaE) I sit with you almost every day and how do I manage risk and greed?
+- [3] (ThetaGainers|5DaOlrB0eDk) I will also teach you some live trading in between, and I will keep telling you about psychology, and we will also talk about position sizing and management.
+- [3] (wisetrader2020|CuZrd9Fuw_Y) I won't call him a terrorist , but he is a greedy businessman.
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) I have talked for an hour and a half on revenge trading and over-trading and provided solutions.
+- [3] (SEBIRegisteredNanditaRai|5cdrZXY7Ojs) In the market, having patience is also the most important thing.
+- [3] (NiftyLivewithVivek|RL_-P4GGMhc) I waited with a lot of patience today.
+- [3] (Trader_camohit|EQMChZryzeQ) I hope you understand the psychology behind this strategy, my friends.
+- [3] (hiteshnanwanilive|F7mOJv6e048) I want to take your psychology course.
+- [3] (unknown|UQuxvv9xhNU) It builds a fear in the employer.
+- [3] (thetraderoomsss|UuIC8EiVfWI) Instead, you work on your brain and improve your trading psychology, not the system.
+- [3] (SEBIRegisteredNanditaRai|6jbEPjU2CpY) I teach Technical Analysis with Order Flow, Market Profile, Volume Profile concepts, Trading Psychology, and a combination of all these things, which I use myself.
+- [3] (wisetrader2020|Vrv6j4ttrIw) I'll take revenge, you'll just keep taking revenge your whole life.
+- [3] (ThetaGainers|Gh1Ov3X-8Ww) I have been to you at the same time many times Profit is visible while loss profit is green And in the middle of the raid we are many times Take emotional decisions because of it Our revenge trading lots of orders Brokerage, all these things start increasing So the factor of emotions is there.
+- [3] (wisetrader2020|7Xfk6lOCy6g) It has fallen more because of all this fear, so all the negatives seem somewhat factored in.
+- [3] (wisetrader2020|YJdMSw2AuWg) I will send a checklist of rules and disciplines there.
+- [3] (tradehunter458|Z9vTeYtUTAU) I manage my capital properly so that no trades are made that could upset my psychology.
+- [3] (tradehunter458|Z9vTeYtUTAU) I have a very good skill at reading psychology.
+- [3] (TradingwithGroww|IHoOKOhdVDw) Is discipline the key to success in trading?📈 #trading #shorts | TradingwithGroww
+- [3] (SEBIRegisteredNanditaRai|IXvOUDvH9rM) I mean, it covers everything from basic to advanced, even trading psychology is a part of the course.
+- [3] (wisetrader2020|_uvLH_RzOfM) Now I'll bet it all; in greed, a person sees nothing, brother.
+- [3] (tradehunter458|aBFTfyKMIMw) I just come to learn your psychology and experience, which cannot be found in any YT videos.
+- [3] (tradehunter458|3fZtrD-IMu8) I want to trade, but I have fears.
+- [3] (wisetrader2020|0Miiu0rvZMo) I will say it again, don't harbor any greed or emotions.
+- [3] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) I am in a great psychology problem.
+- [3] (tradehunter458|ct98vduKbSc) I studied my own psychology over these last three-four days.
+- [3] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) In psychology or in historical data it is possible that you might have done it systematically
+- [3] (tradehunter458|drAoS4m-Um8) I just come to learn your psychology and experience, which can't be found in YT videos.
+- [3] (SEBIRegisteredNanditaRai|9V8wFEVRdYo) I guess those psychology sessions must have been merged.
+- [3] (unknown|fJYX_0G9pbU) I'm greedy as [&nbsp;__&nbsp;] Yeah.
+- [3] (unknown|fmLqRceJaYU) I have bad psychology and I have bad
+- [3] (THEOPTIONSCHOOLofficial|LMF1_pjiv0Y) I will book four trades of all the four strikes and will continue with three trades just out of greed that okay can I make some more money?
+- [3] (tradehunter458|AEVM_gzBWWQ) I knew it would take time, I kept patience.
+- [3] (traddervvipul|Llysak_bKPg) It's a little bit, just a little bit of patience.
+- [3] (unknown|4ao5mt7ROeU) I'm funding my account, agreed.
+- [3] (tradehunter458|ijgo0nzkIQw) I went to take a revenge trade from the market.
+- [3] (intradayartist|jIY1kI0BPxs) Isko bolte hai discipline ♥️#trading | intradayartist
+- [3] (learntradingwithkb|MNs1lWeI7qo) In the stock market, patience is the most important thing.
+- [3] (POWEROFSTOCKSBySubasish|MztQeNNwlXo) I'll show you one more mail so you will understand the psychology of a retail trader.
+- [3] (wisetrader2020|NEu_UU-Eagk) Indiscipline and emotions ; emotions cause indiscipline, and indiscipline causes emotions.
+- [3] (TRADINGCAFEINDIA|BFoC2fxPrPc) Many times people ask me what discipline means, or what we basically have to do.
+- [3] (ganeshsharmalive|NyHQpQd_S5k) It overreacts because of fear, greed, stop hunting, or a temporary imbalance in the market, so the market went here or there.
+- [3] (tradehunter458|4wabl6ScwJA) It also kind of messes with your discipline.
+- [3] (tradehunter458|O_Ki908OHww) It will require a bit more patience, but good trades will form.
+- [3] (ThetaGainers|57a1dixbtb4) It can easily turn you into, well, it will bring you into a disciplined mode where you can make your trading a bit easier.
+- [3] (ThetaGainers|5DaOlrB0eDk) I will teach you some live trading in between, and I will keep guiding you on psychology, and we will also talk about position sizing and management.
+- [3] (hiteshnanwanilive|PXRy9JWwXm0) I will only watch limited loss; I have learned disciplined trading from you.
+- [3] (SEBIRegisteredNanditaRai|PsuvQOP2riQ) Ma'am, ever since I joined your stream, I have been able to maintain patience much better while trading.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) I'll get you to reveal your innermost concerns about trading psychology.
+- [3] (wisetrader2020|DH4EbTYd1So) Just keep control over your position size with the same discipline.
+- [3] (tradehunter458|QsnTiXqSiK0) It builds discipline, but it makes you dependent.
+- [3] (wisetrader2020|QvbTSnyZLXw) Just keep the same discipline here as well.
+- [3] (intradayartist|RC32ci-2Crg) In trading, waiting for a pullback is discipline.
+- [3] (BeingTraderOfficial|RLp2TBNUQ0c) It's self-control or self-discipline.
+- [3] (tradehunter458|5t-817FDUCs) Just wait, have some patience, stop with the heat map, heat map, have some patience, brother.
+- [3] (NiftyLivewithVivek|ELhPNnlVM0M) I will wait with complete patience.
+- [3] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) No earning without learning, patience and discipline, very true.
+- [3] (Trader_camohit|F5ebrUuTgA0) It will also control your overtrading and help you become very disciplined.
+- [3] (hiteshnanwanilive|F7mOJv6e048) Put an offer on the Psychology course.
+- [3] (wisetrader2020|FSw7dv1a_vU) Let's follow a little discipline.
+- [3] (wisetrader2020|UUYVE8lg7Mc) It just requires a little patience.
+- [3] (unknown|Fof5nQLxnXc) Now, Meta has agreed to change how
+- [3] (thetraderoomsss|UuIC8EiVfWI) It's better to work on yourself, on your psychology.
+- [3] (tradehunter458|VRx6tndMdsU) Just have some patience, it's a matter of just a day or so.
+- [3] (tradehunter458|GKhkKbg6YvM) I think it's good for beginners because they are going to lose anyway, so they can experience more losses with less money in Forex with the same psychology.
+- [3] (NiftyLivewithVivek|7EIxLHrG98M) It just required waiting with patience, and regarding today's trade, I already had a bullish scenario because, look here, the market spent a lot of time here.
+- [3] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) In both cases, where will you feel more fear?
+- [3] (tradehunter458|-1YhL0at8Os) I have learned a lot , but taking the right entry, discipline...I watched brother's videos and learned from them.
+- [3] (intradayartist|GmfxA-UAOuM) Many people make profits in trading, but very few are able to hold on to them, and the next day, they give that profit back to the market due to greed.
+- [3] (wisetrader2020|XFKVF46wB-0) It hasn't happened yet, but this selling has come out of fear.
+- [3] (tradehunter458|0FtHxKUctaQ) It hit break even, that's also part of our discipline; what else do you need?
+- [3] (tradehunter458|Y0UpfYOl1Do) In that course, I taught the entire crypto market, from basic to advanced, meaning how to do all the calculations, what to do, what not to do, strategies, a little psychology, everything.
+- [3] (POWEROFSTOCKSBySubasish|HUuYdLCcXwo) In the coming time, I will make a psychology video.
+- [3] (SEBIRegisteredNanditaRai|0Gg2p60QREo) It is just testing the patience of the buyers.
+- [3] (SEBIRegisteredNanditaRai|7nf_dlJv47A) I thought we might see a repeat of yesterday since the market was very volatile, and I feared the same today, but it's not as extreme as yesterday.
+- [3] (SEBIRegisteredNanditaRai|HuphPh5HVtM) It's testing the buyers ' patience.
+- [3] (wisetrader2020|ZlSMGX05fsw) I mean, as a discipline, it should be done.
+- [3] (NiftyLivewithVivek|ZpGBvCEfvgs) Let's wait with patience and watch.
+- [3] (learnwithmishan|IDvM9Xc6xKg) Live Psychology, FOREX and Tomorrow Market Anlysis with Mishan || Learn Stock market basics Live | learnwithmishan
+- [3] (THEOPTIONSCHOOLofficial|_XXhbPYmTDU) I'm I'm greedy and looking to make extraordinary money out of the trade.
+- [3] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) In trading, Incurring a loss is not a fear.
+- [3] (intradayartist|_oF8_u4vdg0) Sabko profit chahiye, par patience kisi ko nahi#nifty | intradayartist
+- [3] (tradehunter458|_xeVnwH8SRo) Patience plays the biggest role in trading to improve psychology, but people don't have that, so what can we do?
+- [3] (hiteshnanwanilive|In14ERnnekE) I will soon provide a free psychology course for you.
+- [3] (ThetaGainers|a_B3sTTzK08) IV (V) is also a measure of fear; it indicates how much movement will occur in the market.
+- [3] (TradingwithGroww|bF4GqcOHs48) I wanted to do something which was uh India specific and uh you know in in due course of time I uh once I uh you know got to know about sales trading institutional sales trading as a discipline uh it just fascinated me.
+- [3] (hiteshnanwanilive|bZJ2jICYQ5I) Is the fruit of patience sweet?
+- [3] (wisetrader2020|J71Fg2dXpd8) In option writing, there is certainty: this much profit, nothing more, no greed, just this much, man—now go to sleep.
+- [3] (ThetaGainers|c0NyzCtH0ls) Look here, this is the market's Fear and Greed Index.
+- [3] (BeingTraderOfficial|c8zg0A0IEl0) It completely ruins a person's psychology, brother.
+- [3] (SEBIRegisteredNanditaRai|JiTC64R8BdM) I guess the psychology sessions might be merged.
+- [3] (learnwithmishan|ckByCLJowCc) My psychology was poor in this video.
+- [3] (tradehunter458|ct98vduKbSc) It's a game of patience and a battle of luck here.
+- [3] (SEBIRegisteredNanditaRai|dDgGxrErH48) Ma'am, Nifty IT should be in the red today, there's just the fear of Reliance and private banks.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) Just make sure to keep discipline.
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) In the NY session, your analysis and discipline-based live viewership.
+- [3] (tradehunter458|K96i_UFh6ls) I'm also going to post a video on psychology.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) Not psychology, it was truthful wisdom, priceless and respect.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) Let's do a poll to see how many of you are trading with discipline.
+- [3] (SEBIRegisteredNanditaRai|f6IwX_RrD74) Including order flow , trading psychology, strategy building , I have covered everything...I mean everything is covered, in a very structured way and like you will understand, your mindset regarding the market will also change.
+- [3] (NiftyLivewithVivek|4L_DBCOYtBI) In such a market, we tend to overtrade.
+- [3] (intradayartist|L2ogvP-6M5g) Patience aur discipline hi is market me consistently paisa banane ka eklauta rasta hai.#trading | intradayartist
+- [3] (SEBIRegisteredNanditaRai|gATjR93akvo) Ma'am, it is very difficult to balance between fear and greed.
+- [3] (BeingTraderOfficial|gO33zTkUDV0) I've worked so hard to follow this discipline.
+- [3] (ThetaGainers|gul2YVQ_Dvs) Meaning, what an option seller needs; an option seller needs a little patience and is conservative in their trading style.
+- [3] (hiteshnanwanilive|gzKZnqUXpuU) I'm developing my mindset and patience.
+- [3] (learnwithmishan|AHF5xhr8KqY) In the market, look, patience and psychology are everything.
+- [3] (tradehunter458|AMV5DguLntc) Nifty holding is testing patience, yes Nifty is acting up today too.
+- [3] (tradehunter458|hfvtAc63LJc) Make a video on trading psychology.
+- [3] (wisetrader2020|AbnYzI8ZNHc) It's created to induce greed, to trap the retail suckers.
+- [3] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) Losing discipline and patience in trading is the biggest fear.
+- [3] (NiftyLivewithVivek|iWr5c6jcIY8) Let's continue to wait with patience.
+- [3] (wisetrader2020|iZ_S1eilUaU) It requires a lot of discipline, but otherwise, brother, it’s a king-size life.
+- [3] (tradehunter458|imAq1GFLpFI) It means you are a disciplined trader.
+- [3] (wisetrader2020|jLP6MjR06i8) I’ve tried everything, but I’m just not able to maintain discipline.
+- [3] (unknown|MLrMJ7rlL4U) Otherwise, your psychology will be disrupted.
+- [3] (learntradingwithkb|MNs1lWeI7qo) So watch patiently; the biggest thing is patience.
+- [3] (tradehunter458|4oBUatsKGSQ) Just have some patience, it's a matter of a day or two, Crypto OG.
+- [3] (POWEROFSTOCKSBySubasish|BF8qPePmwk8) Let's discuss psychology at the end.
+- [3] (wisetrader2020|NEu_UU-Eagk) It’s just discipline, you did that right.
+- [3] (Quantsapp|BLMc0CgBSvM) So it is called as a fear index as well.
+- [3] (Trader_camohit|BZIXaYthx4w) People who have incurred huge losses have completely destroyed their psychology.
+- [3] (tradehunter458|NgMT1pHA6ME) Meaning, it has agreed that traders are sitting at both these levels.
+- [3] (tradehunter458|O05WouvZk1s) Meaning, how to do all the calculations, what to do, what not to do, strategies, and a bit of psychology points—everything is there.
+- [3] (tradehunter458|OC3pwtxsmfM) Patience, everything can't be done in just one day, right?
+- [3] (tradehunter458|OIJ47AX2RxY) It's really testing my patience.
+- [3] (unknown|ON662PviV8w) Market आपको नहीं हराता, आपका दिमाग हराता है | Trading Psychology
+- [3] (intradayartist|C4nllrNxcUY) Setup clear ho toh entry bhi fearless hoti hai♥️ | intradayartist
+- [3] (SEBIRegisteredNanditaRai|ObBuHPHZOaA) Oh, have some patience, you will get to know everything.
+- [3] (wisetrader2020|OmXS4xvcscE) Millions are scared; you are the one feeding the fear of the politicians .
+- [3] (wisetrader2020|5-MMRflU4XI) No, this is about discipline, man; everyone has to maintain their own discipline.
+- [3] (unknown|P4j1-IwTjuk) So patience being a significant
+- [3] (NiftyLivewithVivek|CnOzwq5smiE) There's only one person in the world who can teach you not to overtrade: yourself.
+- [3] (NiftyLivewithVivek|CnOzwq5smiE) I've mentioned in several previous videos that fear and greed should be controlled.
+- [3] (wisetrader2020|CpCrZQNQQwU) Just keep a little discipline like this and this happens every day, brother.
+- [3] (wisetrader2020|CuZrd9Fuw_Y) There's an atmosphere of fear, and Pakistan, which actually took two pieces of Pakistan, has been made the master of Pakistan.
+- [3] (wisetrader2020|CuZrd9Fuw_Y) Obviously , there's volatility fear.
+- [3] (wisetrader2020|CuZrd9Fuw_Y) Iran isn't a country to be feared, right?
+- [3] (Quantsapp|CyC2mXHlV7o) India VIX plays a major role in understanding the confidence or fear amongst traders.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) Okay, my third point of psychology, on which I'll say some harsh words, is probably lot sizing.
+- [3] (hiteshnanwanilive|Qjw13owYpZM) Open an account with Sahi for free courses and discounts on premium group and psychology courses.
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) Only the psychology course is paid.
+- [3] (wisetrader2020|QvbTSnyZLXw) It made us wait , tested patience, gave some confidence , it does everything; the market doesn't just give money easily!
+- [3] (SEBIRegisteredNanditaRai|5cdrZXY7Ojs) Look, the overall scenario right now is patience.
+- [3] (BeingTraderOfficial|R37uyimnUQ4) Let's wait for now because there is nothing greater than patience.
+- [3] (POWEROFSTOCKSBySubasish|5kPl8b-I-gk) Intraday Trading Psychology | POWEROFSTOCKSBySubasish
+- [3] (tradehunter458|RD89EG5lBMc) Sir, there is one benefit to your live sessions; discipline has come.
+- [3] (THEOPTIONSCHOOLofficial|RI-x_iDVVXw) My fear is in case market goes up, I can lose this money.
+- [3] (tradehunter458|RUQLhhepYSs) Retail trader psychology is used to fulfill their motives.
+- [3] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) Madam, please give us one or two trades in Crude or NG, otherwise we will overtrade.
+- [3] (SEBIRegisteredNanditaRai|RqTagQ2UrJI) Keep patience and dark time is key of success for tomorrow.
+- [3] (TradingwithGroww|Rzae3gyhpwc) It's like, okay, you're not being greedy, but you want to be five, six times better than Jim Simon was.
+- [3] (NiftyLivewithVivek|S1UXyMq6k4Q) Let's continue to wait with patience.
+- [3] (unknown|1zvCXyImyXc) Please have a little patience for
+- [3] (NiftyLivewithVivek|ELhPNnlVM0M) Otherwise, it affects our psychology a bit.
+- [3] (intradayartist|SqEq6joKoLw) Policy day charts se zyada patience ka test hota hai❤️ | intradayartist
+- [3] (intradayartist|6HboG5TrVeU) Now, seeing this, many people get upset and their psychology gets affected.
+- [3] (SEBIRegisteredNanditaRai|6230Q1csBDs) So again, I will tell you, those interested in learning order flow, those interested in learning technical analysis from basic to advanced structure, you can join the course where I cover important concepts of technical analysis with order flow, market profile, volume profile, along with trading psychology and strategy building.
+- [3] (tradehunter458|TYd6D3118qY) Showing trades live and how it ruins one's psychology, I know that very well.
+- [3] (TRADINGCAFEINDIA|0CTBSRvxsfY) This revenge trading issue is common for the immediate, moderate trader who is just starting to emerge from being a loss-making trader.
+- [3] (THEOPTIONSCHOOLofficial|UFbYh_r4WkM) Now let us see we can still keep the trade but whenever market moves like this uh obviously there is a fear in the mind of the trader.
+- [3] (learnwithmishan|6cjogzPw_wA) Just get rid of the fear inside you once.
+- [3] (wisetrader2020|UXfSHop0HP8) It's your ground Hmm, hmm, Hmm Right, it's a matter of patience.
+- [3] (wisetrader2020|UjmlYNimITY) Only that trader will survive here, who manages position size with discipline.
+- [3] (wisetrader2020|UjmlYNimITY) Stay disciplined, man, discipline.
+- [3] (thetraderoomsss|UuIC8EiVfWI) It's not a lack of discipline, either.
+- [3] (SEBIRegisteredNanditaRai|6jbEPjU2CpY) Let's see, keep a little patience.
+- [3] (SEBIRegisteredNanditaRai|GBeC8AzJ4o0) My course, which is ' Order Flow Pro Course', where I teach you proper technical analysis, from very, very basic to advanced structure with order flow, market profile, volume profile, trading psychology concepts, and strategy building.
+- [3] (SEBIRegisteredNanditaRai|VRtGNgeGfcg) So, they have now said that they are exiting from smaller cities, so this could be a good positive point for cost discipline, right?
+- [3] (BeingTraderOfficial|Vch_Jnks0sU) Normally people lack patience because they are afraid of risk.
+- [3] (wisetrader2020|711gkQyvxWI) In these losing trades, you use the discipline of reverse writing to reduce losses.
+- [3] (tradehunter458|VmCEXcckONc) People's psychology is so bad, brother, I tell you.
+- [3] (BeingTraderOfficial|Vv1FcB1pQR8) It tested our patience a lot yesterday as well.
+- [3] (wisetrader2020|GaEFNjy_Q1A) Should I share the discipline checklist ?
+- [3] (wisetrader2020|GaEFNjy_Q1A) Once I share the rules and discipline section.
+- [3] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) In that profit, no doubt, he would have felt greed and would have sold it, just because quantity is less, the profit or loss is not visible.
+- [3] (POWEROFSTOCKSBySubasish|7QAt27-nfT8) I'll tell you a point, just imagine, I have experienced this myself and I have done these practices, I thought, is the system most important?, or is psychology most important?
+- [3] (POWEROFSTOCKSBySubasish|Wqzyaem04EM) We feel like we shouldn't miss anything ; FOMO kicks in, and because of this, we overtrade.
+- [3] (tradehunter458|2buPQZAPoMw) No, you need patience to hold there too.
+- [3] (intradayartist|GsH3QTPlziA) Let me tell you the solid psychology behind this trade.
+- [3] (unknown|GtSu8fm59j0) Some of my followers are of very greedy
+- [3] (BeingTraderOfficial|XUdYTlp-Zw0) No Trade Today, No Entry Setup, Discipline Over Trading | BeingTraderOfficial
+- [3] (SEBIRegisteredNanditaRai|XkN6lLY0swE) Tell us honestly in the comments, has revenge trading ever turned a small loss into a big one for you?
+- [3] (abhayvarn|XybB2_S1QLk) India VIX | Market Fear Index Analysis | Nifty Volatility & Option Trading | abhayvarn
+- [3] (wisetrader2020|7Xfk6lOCy6g) Look brother, it's a simple logic, the fear is low.
+- [3] (SEBIRegisteredNanditaRai|HSBdmsZuwPk) So, thank you for your patience.
+- [3] (wisetrader2020|YJdMSw2AuWg) Jisu bhai, Ashish this side, please this time with lot size, I will provide a complete checklist on how much the position size should be, and we will do it with full rules and discipline, okay?
+- [3] (NiftyLivewithVivek|-StMHR5uJXs) So, from this perspective, we just have to maintain our discipline.
+- [3] (wisetrader2020|7cqG51MZzEs) So for those who trade with discipline, cryptos are good.
+- [3] (wisetrader2020|YlvMuNueCno) I told you psychology is a very important thing.
+- [3] (tradehunter458|Z9vTeYtUTAU) I'm telling you, people's psychology is so bad.
+- [3] (Quantsapp|ZEFMUPNlpRo) New Traders ke liye Trading Psychology Basics (Hindi) | Quantsapp | Quantsapp
+- [3] (unknown|ZRnzQbASlko) Or they could have been greedy.
+- [3] (POWEROFSTOCKSBySubasish|32MkXl8Cw7s) Option Buyer Vs Option Seller - Real Psychology #learnwithme | POWEROFSTOCKSBySubasish
+- [3] (SEBIRegisteredNanditaRai|7rJbd3-jzIE) In the fifth module, the most important thing is that you have a structure and a strategy, but your psychology isn't right.
+- [3] (wisetrader2020|I9li7ReuamQ) Right, it breaks down all the fears and the market turns fiercely bullish.
+- [3] (Trader_camohit|Zrjc0OQGHxM) Revenge trading is also a part of overtrading.
+- [3] (tradehunter458|7uZR4VozhNM) Okay, come on, a question about psychology has come up.
+- [3] (NiftyLivewithVivek|_8UZOAfn6oc) Look, I have written that rule here, but I am only taking one trade for this series because taking two trades disturbs the psychology.
+- [3] (wisetrader2020|_G2QpbrY6Ig) Let it fall, let it fall, there's no fear of being wrong.
+- [3] (unknown|0HRbnA4aYnk) Second, psychology — can you handle it once the machine is doing it itself for
+- [3] (intradayartist|_ZIGjw4x3zQ) Market se jeetne ke liye smart nahi, disciplined banna padta hai ❤️ | intradayartist
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) It will have a lot of psychology.
+- [3] (POWEROFSTOCKSBySubasish|_nbw3emXIhE) That much more psychology issue comes
+- [3] (wisetrader2020|_uvLH_RzOfM) So, fear sentiments are the strongest.
+- [3] (tradehunter458|Im4PKt0aRrE) People don't have patience, that's why I am just plotting it.
+- [3] (tradehunter458|Im4PKt0aRrE) So, this is what is called patience, brother.
+- [3] (tradehunter458|-0ri9eo0Lg4) I'm asking you to tell them so they can gain a little patience, knowing that yes, it's not my fault, the market itself is having a little problem.
+- [3] (tradehunter458|IpG2maYjf8s) My patience level is exhausted now.
+- [3] (tradehunter458|IpG2maYjf8s) No, today we will test patience like the market.
+- [3] (ThetaGainers|a_B3sTTzK08) In a way, let's say it's about fear.
+- [3] (wisetrader2020|8gHH1cjCNAs) Look, maintain discipline with your position size, right?
+- [3] (SEBIRegisteredNanditaRai|Iu85Wpx-8cY) Keep patience and dark time is the key to success for tomorrow.
+- [3] (intradayartist|bHCxDtGEylU) Nifty bhot patience test kar rhi aajkal💯#trading | intradayartist
+- [3] (SEBIRegisteredNanditaRai|3tE84iNgiDg) Of course, Ma'am, I have patience.
+- [3] (SEBIRegisteredNanditaRai|3tE84iNgiDg) Ma'am, ever since I joined your stream, I've been able to maintain patience much better while trading.
+- [3] (tradehunter458|8u4EIbFxcgM) Is there a problem with the psychology?
+- [3] (wisetrader2020|J71Fg2dXpd8) Now, I have to add the discipline of reverse writing to this as well.
+- [3] (wisetrader2020|btFoAzsEKio) No one can save those who are indisciplined.
+- [3] (ThetaGainers|c0NyzCtH0ls) Many people will notice that I have changed the colors of this extreme greed and fear.
+- [3] (tradehunter458|cCGLmoO7sio) It ruins your psychology, I mean it ruins it badly, but I was still sitting very calmly.
+- [3] (tradehunter458|3xZiR7f7H_E) Please tell me about the best books for technical and psychology, sir.
+- [3] (tradehunter458|JbBi19intgY) Like, did you maintain patience with Bitcoin?
+- [3] (learnwithmishan|ckByCLJowCc) My rule is very simple: don't greed.
+- [3] (tradehunter458|Jp2jU1BnjDU) My win rate is good in the demo, but I get scared taking trades in the real account; that is a psychology problem, you are pinning down the problem correctly.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) Oversold or overbought, etc., but right now, one should strictly follow discipline.
+- [3] (BeingTraderOfficial|cz1l17ObuYY) Look, what is the psychology inside people?
+- [3] (unknown|K3FV36YHdRk) Psychology was Mark Douglas so go find
+- [3] (SEBIRegisteredNanditaRai|dDgGxrErH48) Ma'am, Nifty IT should be in the red today, there's just the fear of Reliance.
+- [3] (iofshindi|K3m5-9r5f4k) My brother, for this you need body language, which is called psychology.
+- [3] (tradehunter458|diqnoxNvowE) That will be a psychology video.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) Look at the discipline here, you will love it.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) It is in the trade book, you are already learning everything in the disciplined option trading program, it is just your responsibility to follow it closely.
+- [3] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Ma'am , please get us one or two trades in Crude or NG, otherwise we will overtrade.
+- [3] (BeingTraderOfficial|eEEQU41C4QM) People say their psychology is not improving, brother.
+- [3] (SEBIRegisteredNanditaRai|eKtRpP6Ma7s) So Lokesh ji , don't worry, I have already...The psychology series, I have already started it.
+- [3] (TheChartistt|eYV3i054JvQ) THE ONLY WAY TO CONTROL EMOTIONS IN TRADING || COMPLETE COURSE ON TRADING PSYCHOLOGY | TheChartistt
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) Look, again, no one understood the psychology.
+- [3] (tradehunter458|9SntpqvACig) So you must have enough patience for that.
+- [3] (Trader_camohit|0wERLopsD-E) Otherwise, you will break your discipline, and in the market, money is only made through discipline.
+- [3] (tradehunter458|fBFxwhK7Hmg) Sir, ever since I joined your live session, I have developed patience .
+- [3] (intradayartist|fdERqvac1o4) Patience and discipline — the real edge in trading.♥️ | intradayartist
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) Okay, on what can I watch the psychology course on a Windows laptop, bro?
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) So I don't want you to overtrade all day and lose it all.
+- [3] (unknown|fmLqRceJaYU) disciplined and a profitable trader with
+- [3] (SEBIRegisteredNanditaRai|fo-Oq6pJeXM) Patience, patience , vision, and courage in the market!
+- [3] (tradehunter458|g-ewmt_5bQc) So you must have that much patience for that.
+- [3] (wisetrader2020|gKx5K69a2o0) Look, it's a game of patience, man.
+- [3] (learntradingwithkb|LS2rI_O13FY) In such cases, in such cases, we fear that we may incur losses and blow very major capital.
+- [3] (learntradingwithkb|gcfe8YlzdSM) Trading Psychology: Tips to Help Control Your Emotions While Trading | learntradingwithkb
+- [3] (intradayartist|gunXwj9fU34) Profits temporary hain, but discipline is what keeps you in the game.♥️#trading | intradayartist
+- [3] (wisetrader2020|0xO97be5IyE) Just like they created God to instill fear.
+- [3] (learnwithmishan|AHF5xhr8KqY) So patience and risk-to-reward will be the most important things here.
+- [3] (NiftyLivewithVivek|h1aWdQIm_B0) Okay, let's wait with patience now.
+- [3] (NiftyLivewithVivek|AKfdvLMP9Ck) Maintaining this discipline is the most important thing.
+- [3] (wisetrader2020|0xO97be5IyE) People get married out of fear, man.
+- [3] (NiftyLivewithVivek|hLtDunN4MZ8) Now we just have to wait with patience.
+- [3] (THEOPTIONSCHOOLofficial|LjMt-F8maDE) So a lot of fear in the market that okay, markets are tanking down, markets are tanking down.
+- [3] (SEBIRegisteredNanditaRai|AOXTMnxOhVI) My goal is to build a large community of profitable and disciplined traders where people do what?
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Man, the psychology course is already available for you, right?
+- [3] (tradehunter458|Lozv96_k5Q8) Losses only happen because of a lack of patience.
+- [3] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) Losing money is not actually fear.
+- [3] (Trader_camohit|iDkcWihMWDo) Provided you are disciplined and you are consistent.
+- [3] (BeingTraderOfficial|Lx9XXFGfnn8) See, a trader should keep their greed within limits, otherwise sometimes you end up losing everything in search of more.
+- [3] (NiftyLivewithVivek|iWr5c6jcIY8) Let's wait with patience for now.
+- [3] (tradehunter458|ifDuHDbk51I) Patience, my friend, you really need this jewel called patience in the game of trading.
+- [3] (unknown|AiXDt2S_4nk) It's the discipline work ethic.
+- [3] (learnwithmishan|MISKapK9nuM) It's just that I'm a bit disciplined.
+- [3] (unknown|MLrMJ7rlL4U) SPLIT Basket - Can Change Your Mindset | A New Approach to Trading Psychology #tradingmindset
+- [3] (tradehunter458|j7-sLsiUv28) Patience means you are going to get bored, Which means you can hold the trade longer.
+- [3] (unknown|MLrMJ7rlL4U) No, just discipline along with a plan is needed.
+- [3] (THEOPTIONSCHOOLofficial|114i6f2BtBM) Our fear, our analysis that okay market will go down has totally totally gone wrong.
+- [3] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) So that you get a good risk to reward and psychology is intact.
+- [3] (wisetrader2020|MSXsTMdrmX8) You just need to be disciplined.
+- [3] (TradingwithGroww|BF4eh0_Xy3E) There is a lot of patience that I put in.
+- [3] (NiftyLivewithVivek|1E0jG9sybMw) Some entries are being made with some fear right now.
+- [3] (learnwithmishan|MfBmj0yNacM) Otherwise, look, it's all about psychology.
+- [3] (intradayartist|Mq8AeRq2XjA) Market me sabse bada weapon — Patience❤️ | intradayartist
+- [3] (unknown|-zyDnjozaMM) have discipline to stick to either of
+- [3] (Quantsapp|BLMc0CgBSvM) So it helps us in identifying how much exactly the participants, how much the market exactly is in fear.
+- [3] (Quantsapp|BLMc0CgBSvM) Now, India VIX is also called as a fear index.
+- [3] (Quantsapp|BLMc0CgBSvM) So the more the fear, the more is the VIX in the market.
+- [3] (Quantsapp|BLMc0CgBSvM) So that fear will lead to increase in the VIX, which is volatility index.
+- [3] (tradehunter458|NOZph2l--2Q) Showing trades live and how it messes up the psychology, I know that very well because I used to sit on that side where you are sitting.
+- [3] (BeingTraderOfficial|Ne-CUecTXEk) Power of patience in trading #trading | BeingTraderOfficial
+- [3] (POWEROFSTOCKSBySubasish|NjoMWksCSnM) Trading is very easy but, the discipline that it needs, money management, the psychology, position sizing...
+- [3] (SEBIRegisteredNanditaRai|NwTRr1It8tw) Strategy building is part of the course as well as your trading psychology.
+- [3] (learntradingwithkb|-SiGPRE6x7k) Only psychology won't be able to give us profit, right?
+- [3] (THEOPTIONSCHOOLofficial|NxSROw3Mic8) Now, discipline, analysis of his good trades, analysis of his bad trades, whether these trades are giving him profit because of design or because of stroke of luck.
+- [3] (POWEROFSTOCKSBySubasish|O6eDOFLersc) because we followed it in a disciplined manner
+- [3] (intradayartist|Bug6jsMjois) So, for now, I'm going to wait with discipline, because discipline is like a gym.
+- [3] (intradayartist|Bug6jsMjois) Just like a body isn't built by working out for a day, discipline isn't built by one day.
+- [3] (unknown|C3LN9XqfYzI) The moment we convert that leverage multiplier into this ecosystem, that fear and greed comes much more aggressively.
+- [3] (BeingTraderOfficial|4wb2FDhWUEs) Right now, honestly, I'm just waiting because, without patience, nobody has ever gained anything in the market, nor can they.
+- [3] (traddervvipul|C3yDSgFQ35U) What is the discipline, brother, tell us.
+- [3] (unknown|ON662PviV8w) biggest job in this market is patience.
+- [3] (learnwithmishan|1MWVlsfwIoM) So, as you can see, it’s a game of patience.
+- [3] (Quantsapp|1ILZr15-xOg) The market pays you because you are disciplined.
+- [3] (hiteshnanwanilive|CWwZjKECz5E) Wait, I will get it done now, have some patience.
+- [3] (learntradingwithkb|CZERW5MBsg8) Their emotions, their discipline .
+- [3] (hiteshnanwanilive|CWwZjKECz5E) We will also do the psychology course giveaway tomorrow.
+- [3] (wisetrader2020|OmXS4xvcscE) One thing is for sure, the way to fight fear is to make money.
+- [3] (SEBIRegisteredNanditaRai|Cfffs9BMwqA) Revenge trading; reading charts is important, but reading yourself is even more important.
+- [3] (unknown|P5weZYKSYMw) You are putting up your money in greed
+- [3] (SEBIRegisteredNanditaRai|PO-WGVdRwyQ) Trading psychology is also a part of the course, right.
+- [3] (NiftyLivewithVivek|CnOzwq5smiE) This means we don't need to fear anything.
+- [3] (unknown|-zyDnjozaMM) exercising the skill set of discipline,
+- [3] (NiftyLivewithVivek|CnOzwq5smiE) No matter how much you observe others, you'll try for a few days, but one day you'll overtrade.
+- [3] (wisetrader2020|CpCrZQNQQwU) Just set your discipline in this.
+- [3] (ThetaGainers|5DaOlrB0eDk) So look at that, it's greed that is dragging us here, greed is what is taking us into F&O.
+- [3] (SEBIRegisteredNanditaRai|PsuvQOP2riQ) You guys really have no patience at all , you just start saying anything.
+- [3] (SEBIRegisteredNanditaRai|1Zldz4q0Rdw) To correct your psychology, you'll have to trade alone.
+- [3] (unknown|QFkHvFJncXM) that is not because of greed or
+- [3] (THEOPTIONSCHOOLofficial|5ZUpVGg34Hs) So we are very greedy people without payment we will not do anything.
+- [3] (unknown|5Y0I8YEtYxU) Um do you fear that you are over
+- [3] (wisetrader2020|CuZrd9Fuw_Y) There's fear in the bond market.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) Let's start with trading psychology.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) So, my first point about trading psychology is that the biggest problem you all have is that you can't accept losses.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) These three points relate to your psychology, in which the pressure of loss has been resolved.
+- [3] (TradingwithGroww|QdHr34Ko_4M) So, IV is kind of a measure of uncertainty or fear.
+- [3] (hiteshnanwanilive|Qjw13owYpZM) There's a fear of buying at the highs.
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) So the Trading Psychology course is something unique; this is something whose content will blow your mind.
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) Only the psychology course is paid.
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) You just need to listen to the psychology course like a podcast and do nothing else.
+- [3] (tradehunter458|QsnTiXqSiK0) It, it kind of messes with your discipline too.
+- [3] (learntradingwithkb|-SiGPRE6x7k) The next step is to improve your mindset and discipline.
+- [3] (SEBIRegisteredNanditaRai|R0OWVSE_Dzc) No over-trading, no revenge trading, no, no over, you know, position sizing; just keep, you know, moving slowly, moving calmly.
+- [3] (tradehunter458|DZhEyjMdY9o) Sir, one benefit of your live stream is that I have become disciplined.
+- [3] (BeingTraderOfficial|R2tqx3tsXW4) Second thing, the way you exercise patience will change.
+- [3] (intradayartist|DdPcI9PKz1E) So friends, look, you need this level of patience to make money in trading, because the thing is, in trading, haste empties your pockets and patience makes you profitable.
+- [3] (BeingTraderOfficial|R37uyimnUQ4) It's a winning trade, so keeping patience here is very important.
+- [3] (Quantsapp|5j7_OjauSh4) Trading Discipline aur Self-Control Kaise Banaye (Hindi) | Quantsapp | Quantsapp
+- [3] (POWEROFSTOCKSBySubasish|5pyMPE_5pbw) People are unable to keep the psychology intact because they don’t know the target.
+- [3] (tradehunter458|DjjHR9UyIb4) No matter how much you tell people to have patience.
+- [3] (tradehunter458|1tN6-g0Y2Oo) You cannot trade out of revenge thinking the market took my money and I will recover it, it will make you bankrupt, a beggar; that doesn't work.
+- [3] (tradehunter458|RUQLhhepYSs) So, that's the only slight fear.
+- [3] (tradehunter458|RUQLhhepYSs) My psychology was ruined for the first time.
+- [3] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) Your live viewership for analysis and discipline during the NY session?
+- [3] (tradehunter458|RpggteQRTBk) So that’s it, just trust the strategy and have some patience.
+- [3] (tradehunter458|5t0j3WyJT1M) To come into profit, I overtraded a bit to recover the brokerage.
+- [3] (intradayartist|EIAreUesOns) It’s because of this patience that I am even giving up on a fourth entry today, as you can see the market is sideways.
+- [3] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) Obviously this kind of adjustment requires lot of patience.
+- [3] (tradehunter458|S04sFR7VXMI) Whoever understands will get it through practice , but you need patience to practice.
+- [3] (tradehunter458|SGOLQ0Wu9YM) You taught me patience is the key.
+- [3] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) So, we should not be very greedy at all in these kinds of trades, right?
+- [3] (TradingwithGroww|SPqLuRZNsRM) The Disciplined Trader: Developing Winning Attitudes For Success | TradingwithGroww
+- [3] (TradingwithGroww|SfRK_MjQSm0) Trading Psychology Kaise Improve Kare?
+- [3] (wisetrader2020|SmnIx5E1XpM) Show me proof where I tempted you with greed.
+- [3] (tradehunter458|63wyIY-xQKo) So it depends on the intensity of the news as to how much fear is being generated.
+- [3] (tradehunter458|T0a_LaGqdSk) Understand a little, Work on psychology...practice will automatically improve your psychology.
+- [3] (tradehunter458|T0a_LaGqdSk) Patience is gone, the day is over, energy is gone, everything is starting to fade, let's stop.
+- [3] (tradehunter458|63wyIY-xQKo) So, the fear in retail traders is what causes the market to move in this way.
+- [3] (BeingTraderOfficial|TFDwRJ2oBTQ) Trading Psychology: Focus on the Process, Not the Money#TradingPsychology #StockMarket | BeingTraderOfficial
+- [3] (hiteshnanwanilive|F7mOJv6e048) We will do the psychology course giveaway in September.
+- [3] (Quantsapp|TdAAky2eCbQ) What is the psychology behind it?
+- [3] (hiteshnanwanilive|F7mOJv6e048) The Psychology course won't be there.
+- [3] (SEBIRegisteredNanditaRai|Tsib1i2-4DE) Where you get trading psychology, strategy building, and absolutely everything; I guide you through it all, okay.
+- [3] (tradehunter458|UEvGNVnu2p0) Please tell us your day routine so we can also maintain discipline.
+- [3] (Quantsapp|FGJ4JMZf2k4) Trading Psychology: Overcoming Your Fears | Quantsapp
+- [3] (ThetaGainers|UPzAQz5oA_A) Many anticipation expectations are set, which causes fear to increase.
+- [3] (learnwithmishan|FXrB3kSX7kU) Okay, so what was feared has happened here.
+- [3] (learnwithmishan|6cjogzPw_wA) Now I just had to execute at that level, and I executed it without any fear.
+- [3] (THEOPTIONSCHOOLofficial|UVDXCgUaL6A) So, the biggest reason why I do not want to invest big capital in options trading is the fear of loss.
+- [3] (BeingTraderOfficial|6fsECQkWV0Q) So, that basically leads to overtrading, and everyone knows what happens to overtraders.
+- [3] (wisetrader2020|UjmlYNimITY) So this discipline is everyone's own.
+- [3] (learnwithmishan|6cjogzPw_wA) The point here is execution; I made the entry, my target was decided, no greed, no FOMO.
+- [3] (tradehunter458|2OjPq3tjLB8) Whenever there's a small loss, I watch your videos for charging up, 'Keep the discipline, to keep the discipline', okay.
+- [3] (wisetrader2020|FqnnQ44saGI) These are some basic disciplines.
+- [3] (tradehunter458|6gya6LhKFTE) Meaning, it has agreed that traders are sitting at both these levels.
+- [3] (SEBIRegisteredNanditaRai|Ft7H1q0QVT0) May your home be filled with happiness, prosperity, and joy, and my wish for you is that this Samvat brings new financial growth, knowledge, discipline, and success to all of us.
+- [3] (SEBIRegisteredNanditaRai|Ft7H1q0QVT0) So, this is what conviction is, and the most important thing to see here is that the reason we were able to make such good returns is just because of patience ; we chose quality stocks, we added quality stocks, and we maintained patience, so overall we have seen good returns in both these Muhurat trading picks, okay.
+- [3] (hiteshnanwanilive|V6rHcN8DvSs) Patience is what's on the horizon.
+- [3] (tradehunter458|2OwDxu5kWuo) Patience means you are going to get bored.
+- [3] (wisetrader2020|VMjRL_Hfus4) The discipline of reverse writing is a basic strategy to minimize that loss.
+- [3] (THEOPTIONSCHOOLofficial|VTqqrnDeDU8) The adjustments I'm showing worked in this specific scenario, but they require a lot of discipline and deep understanding.
+- [3] (tradehunter458|GKhkKbg6YvM) Okay, let's go, a question about psychology has come up.
+- [3] (learnwithmishan|0FpiLOl7Kjk) The more fear there will be among people.
+- [3] (BeingTraderOfficial|Vch_Jnks0sU) So, this is the best way to control your fear and emotions.
+- [3] (BeingTraderOfficial|VjJUPHbKQ7Q) Seeing this Nifty movement, I’m feeling greedy about why I chose Bank Nifty.
+- [3] (SEBIRegisteredNanditaRai|VmSXr_oWVtM) Shubhankar ji, ma'am, there are a lot of books on psychology, actually.
+- [3] (wisetrader2020|Vrv6j4ttrIw) So to session We are see To think CD This this ex this This patience.
+- [3] (learntradingwithkb|-SiGPRE6x7k) So don't work on frequent trading, we need high-probability ones, and maintain patience, as recovering losses takes time.
+- [3] (learntradingwithkb|-SiGPRE6x7k) So you have to maintain patience, and losses will be recovered, but it takes time.
+- [3] (learnwithmishan|WHewiye9Zn4) So, you have to keep that in your psychology.
+- [3] (POWEROFSTOCKSBySubasish|WTA9jElCK9k) Today I'm going to show you in the real market how fear and greed works, how your psychology changes.
+- [3] (tradehunter458|2buPQZAPoMw) So keep patience for the entry.
+- [3] (learnwithmishan|0FpiLOl7Kjk) India VIX, meaning there is fear in the market of it going down.
+- [3] (POWEROFSTOCKSBySubasish|7QAt27-nfT8) So let us discuss some psychology related points, today's topic is on 'Belief'.
+- [3] (NiftyLivewithVivek|WUsDIKPSSBE) It's helping me a lot in building my psychology.
+- [3] (tradehunter458|WVbwwn3xItY) The biggest strategy in trading is discipline.
+- [3] (ThetaGainers|Gh1Ov3X-8Ww) You can wait, you have so much patience That you can wait till the trade comes.
+- [3] (ThetaGainers|Gh1Ov3X-8Ww) and how i'm talking about mine What is the patience level to judge all these things?
+- [3] (traddervvipul|X070MR_LtU0) Patience, believe me, mark my words.
+- [3] (tradehunter458|X6oQPDW37UQ) People just don't have patience, brother.
+- [3] (wisetrader2020|7Xfk6lOCy6g) Right, so the three-step option strategy means it's a daily thing, it's a daily discipline.
+- [3] (POWEROFSTOCKSBySubasish|XMqkbOs-VXU) You just have to follow discipline.
+- [3] (unknown|GtSu8fm59j0) nature , we are of very greedy nature, we
+- [3] (unknown|XTi9SOXFVN8) fear is real but first of all I would
+- [3] (unknown|XTi9SOXFVN8) again I I understand the um the the fear
+- [3] (tradehunter458|XadwN10WIUI) Share the psychology book link in the chat.
+- [3] (NiftyLivewithVivek|HB5vcB0qk9E) We will maintain our discipline and observe.
+- [3] (unknown|HEKs61EK-5Y) of uncertainty or fear in the market.
+- [3] (TheChartistt|XyLauocLDSA) Trading psychology | TheChartistt
+- [3] (SEBIRegisteredNanditaRai|HILz4SaM07Q) It needs lots of patience, the way the market is running right now , it is seriously...Ma'am, new to go-charting, okay.
+- [3] (wisetrader2020|Y-xL_-x9Cwk) Share something about the rules and discipline in the options trading program group, because many people are saying, "Sir, we haven't even started.
+- [3] (BeingTraderOfficial|Y5g50Xe_VeA) Many people have this in their psychology.
+- [3] (tradehunter458|Y5wmmoBIKo4) Sometimes you have to show patience in trading.
+- [3] (POWEROFSTOCKSBySubasish|HUuYdLCcXwo) Profit increases the greed, yes, there was a little profit, I will take more trade.
+- [3] (wisetrader2020|YJdMSw2AuWg) What are the proper rules and discipline to follow regarding position sizing, I will tell you that in that group, right?
+- [3] (POWEROFSTOCKSBySubasish|HaSVulX3gtg) Trading Psychology Key Points | POWEROFSTOCKSBySubasish
+- [3] (SEBIRegisteredNanditaRai|HeBcABZYbxM) That is Trading Psychology, and honestly, I haven't created this series inspired by any book.
+- [3] (THEOPTIONSCHOOLofficial|YXsLFELJTfE) So, a lot of patience it is testing.
+- [3] (SEBIRegisteredNanditaRai|HeBcABZYbxM) Sometimes interesting comments we see in live sessions related to psychology, and sometimes even mistakes from my own trading journey.
+- [3] (wisetrader2020|YlvMuNueCno) So , this thing I'm talking about—the psychology of a successful trader— can't be taught to you by any bookish knowledge, any words, any baba.
+- [3] (NiftyLivewithVivek|Yn5wiCcbU04) Look, many people confuse risk with greed.
+- [3] (unknown|HhP-NV-Ea9A) So that is an environment where fear is
+- [3] (wisetrader2020|7cqG51MZzEs) In paper trading, there is no concept of fear and greed.
+- [3] (unknown|7oDshjZzW98) patience, where you are almost at the
+- [3] (tradehunter458|ZHlBUdXVmu4) Only someone with a lot of patience will be able to do it .
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) So it's better to have some patience and wait for a good trade.
+- [3] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) The fifth module is on trading psychology.
+- [3] (unknown|ZZ4l6EVwo58) discipline, and your psychology.
+- [3] (unknown|0HRbnA4aYnk) So now, as I mentioned in an earlier slide too — confidence, courage and discipline, CCD, these two factors —
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) Patience, no other live streamer would make you hold like this, I know.
+- [3] (wisetrader2020|ZlSMGX05fsw) Teaching us discipline, thanks sir.
+- [3] (THEOPTIONSCHOOLofficial|-Yt7eH822p0) This is what I call it as a patience.
+- [3] (wisetrader2020|ZrOrtfJO3jE) That is why they talk about discipline.
+- [3] (wisetrader2020|I9li7ReuamQ) The atmosphere is full of fear, a very intense atmosphere.
+- [3] (unknown|IDLCzyWMJTc) One is discipline and second is patience.
+- [3] (tradehunter458|_-jbtxpV6oA) The greed has become a bit too much.
+- [3] (BeingTraderOfficial|_9Y7DgJfrVA) They engage in revenge trading against the market.
+- [3] (Trader_camohit|_DErqpV-lzI) So , we will trade live on that, and I will show what kind of psychology we have behind taking a trade.
+- [3] (tradehunter458|_IYiQEXoqIc) Like ...Yes, this ruins the psychology, I mean, it ruins it really badly.
+- [3] (tradehunter458|_IbVzUcEsDw) Only those with a lot of patience will be able to do Forex.
+- [3] (unknown|IOBoaM71MUA) also be conducting psychology classes
+- [3] (SEBIRegisteredNanditaRai|IXvOUDvH9rM) So Ma'am, how do I maintain my patience?
+- [3] (unknown|8N1XxMEnpYk) People have a fear that due to AI,
+- [3] (unknown|_dL-7CZUGZ8) So, is it a good idea to be in cash and keep patience?
+- [3] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) Ma'am, the biggest indicator is patience .
+- [3] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) Losing discipline and patience in trading is the biggest fear.
+- [3] (POWEROFSTOCKSBySubasish|_nbw3emXIhE) The name of Tropic will be on option buying psychology
+- [3] (unknown|IjU9PpqvrI8) fast and fearful that you will feel that it cannot rise, it is gone.
+- [3] (unknown|8N1XxMEnpYk) So, that is the fear that is getting
+- [3] (unknown|8N1XxMEnpYk) So, there is a fear in the market
+- [3] (unknown|8N1XxMEnpYk) So, let's see that fear in numbers whether
+- [3] (tradehunter458|37NPjXISkxE) Same goes for psychology, yes, this is also correct.
+- [3] (NiftyLivewithVivek|8XycqVBsCME) That is why I booked my profit here, because my psychology shouldn't get disturbed.
+- [3] (traddervvipul|3DkvC_SHiSY) Trading Discipline in Stock Market #shorts | traddervvipul
+- [3] (unknown|8dMbxddApQA) What Beginners Do in Losing Streak vs Professional Traders | Trading Psychology
+- [3] (tradehunter458|Im4PKt0aRrE) Many people lose their patience.
+- [3] (hiteshnanwanilive|In14ERnnekE) No matter how many psychology videos I watch, I can't get it right.
+- [3] (BeingTraderOfficial|aFILv7ZTsbM) Now look, why does a lack of patience happen?
+- [3] (BeingTraderOfficial|aFILv7ZTsbM) So, there will naturally be fear.
+- [3] (tradehunter458|IpG2maYjf8s) This is the best book to master psychology, which is the most important point.
+- [3] (tradehunter458|IsY69ytNPDg) No matter how much you tell people to have patience.
+- [3] (ThetaGainers|a_B3sTTzK08) So, because of that fear, everything sank.
+- [3] (learnwithmishan|3l7Jb8jvQNg) MOST TRADERS MAKE THIS SAME MISTAKE #trading #tradingpsychology #trader | learnwithmishan
+- [3] (BeingTraderOfficial|ItIRg5iOYCo) See, there is one kind of psychology and another is dark psychology.
+- [3] (wisetrader2020|b-rCeLUwOLs) Listen to the voice note I sent to the intraday group about rules and discipline; intraday trading is actually a beautiful thing, but it's also very difficult.
+- [3] (wisetrader2020|-agb3UHv4s0) Millions of you are buying things from these rich people, which keeps them going, and their greed keeps growing.
+- [3] (SEBIRegisteredNanditaRai|8kz-uHqrciQ) Patience and discipline are the most important things.
+- [3] (SEBIRegisteredNanditaRai|8kz-uHqrciQ) Patience is equally important in the market.
+- [3] (hiteshnanwanilive|bZJ2jICYQ5I) Tell me now, did I get the fruit of patience in green or not?
+- [3] (wisetrader2020|J-ApLa2ksk4) So, the US VIX volatility index generally represents fear, which is present in the US market but not in the Indian market.
+- [3] (wisetrader2020|J71Fg2dXpd8) That discipline of reverse writing trades keeps you protected.
+- [3] (tradehunter458|8u4EIbFxcgM) The psychology one or the stop-loss one?
+- [3] (SEBIRegisteredNanditaRai|3tE84iNgiDg) Please be patient and disciplined, profits will come to you.
+- [3] (learntradingwithkb|-MBUV2x-Sc8) Just like giving you an expensive and big car affects your psychology.
+- [3] (tradehunter458|bp2lRUTgkBE) Patience, brother, patience; keep your mind calm.
+- [3] (wisetrader2020|btFoAzsEKio) So, everyone has their own discipline, brother.
+- [3] (wisetrader2020|J71Fg2dXpd8) You guys make it from me, the market, and discipline.
+- [3] (ThetaGainers|c0NyzCtH0ls) So, like the market is currently in fear.
+- [3] (tradehunter458|3xZiR7f7H_E) No, today we'll test your patience like the market .
+- [3] (tradehunter458|3xZiR7f7H_E) My patience level is already running out.
+- [3] (TheChartistt|JT7HYeIE81U) Trading psychology | TheChartistt
+- [3] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) That is only for psychology, where we will discuss the real problems and you will get the solution for them.
+- [3] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) On top of that, you are handling people on YouTube, so we can understand how much patience you must need.
+- [3] (traddervvipul|chibM9lvX1M) Second, you have to study technical analysis, and along with that , follow a discipline.
+- [3] (tradehunter458|Jp2jU1BnjDU) Sir, tell us about trading psychology.
+- [3] (wisetrader2020|96ulo4VUyzM) With time, that fear is increasing.
+- [3] (tradehunter458|0t1-E-341sg) People lack patience, so I’m just plotting them, I’ll say it again.
+- [3] (learntradingwithkb|coxVvtukmI4) Remove all the negativity from your today and Just start with positive things around You and Start Being Living on Yourself Your Life: One is to overcome your fear and the other is to believe in yourself, bring confidence in yourself that I can be a trader, do this for a month and see, trust me, there is a change in yourself.
+- [3] (tradehunter458|0t1-E-341sg) So, this is what is called patience, brother.
+- [3] (tradehunter458|ct98vduKbSc) This is a game of patience and a battle of luck.
+- [3] (POWEROFSTOCKSBySubasish|42J_foitsdI) So let's go to their trading journal That's why I am making a video for you guys that you focus on a setup that you like, you go on doing trade continuously, See how psychology works.
+- [3] (learntradingwithkb|cuf0gudmrTk) Number three, you have to work on your psychology.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) We will have to keep some patience.
+- [3] (wisetrader2020|d337LUnKNnc) So whatever it is, with discipline, at least half should be booked, right?
+- [3] (BeingTraderOfficial|49oSUNMdwkw) Speaking of greed, this bait of greed is also being set by traders themselves, showing off Porsches, Lamborghinis, Ferraris, and Rolls-Royces on their Instagram, claiming they earned all this through trading.
+- [3] (unknown|K3FV36YHdRk) trading psychology I won't take up up
+- [3] (tradehunter458|dHQrzJ40afo) Please tell us your daily routine so we can maintain discipline too.
+- [3] (iofshindi|K3m5-9r5f4k) Put your hand on your heart and think that there must have been many trades in which you would have made losses just because of your psychology.
+- [3] (tradehunter458|diqnoxNvowE) That will be a purely psychology-based video.
+- [3] (SEBIRegisteredNanditaRai|dlr5xdEJnvU) That's exactly what I fear, that it might consolidate.
+- [3] (SEBIRegisteredNanditaRai|dpc9lbaVqxA) Patience problem means I exited too early, that's why.
+- [3] (tradehunter458|drAoS4m-Um8) Now, look, there may be some of you who lack patience.
+- [3] (tradehunter458|e8odR2JxwAs) So you need patience, brother, you must have patience.
+- [3] (tradehunter458|e8odR2JxwAs) No, you need the patience to hold there as well.
+- [3] (learnwithmishan|eDJi_ZUj07o) So, it was a complete test of patience in the market today, but that's okay.
+- [3] (learnwithmishan|eDJi_ZUj07o) No, nobody has that much patience; everyone watches the market.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) So, I'm more focused on the market now, and I've started a disciplined options trading program to teach.
+- [3] (learnwithmishan|KHSYs0PEsIM) So, it's not like there’s some magic; it’s just practice and patience.
+- [3] (tradehunter458|4LIHZ-6UVAw) Whoever understands will get it through practice, but you need patience to practice.
+- [3] (intradayartist|9LklAUH_02M) The market continued the morning trend, but I didn't break my discipline and didn't take any other trades out of FOMO, and this is the mark of a good trader— having the guts to close their system even in a loss.
+- [3] (SEBIRegisteredNanditaRai|eSJnt3Vaf_I) Where I will provide you with a proper detailed technical analysis from very basic to advanced structure with order flow, market profile, volume profile, trading psychology, and strategy building as well.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) Their greed is their problem; you do not have to poke your nose.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) The Sangam video was an introduction to the psychology course.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) Wait for a while, have some patience.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) That is exactly what I explain in my classes, the psychology and targets behind how a chart forms.
+- [3] (unknown|KT67fdnqGpg) no amount of fear or greed will trouble
+- [3] (TRADINGCAFEINDIA|9XSjd5WOfBc) So now, let's wait silently with patience for a big move to come.
+- [3] (THEOPTIONSCHOOLofficial|f7a3UB8bQdA) Which is the greed part now entering into the system.
+- [3] (TRADINGCAFEINDIA|9XSjd5WOfBc) So again, we will meet this coming Saturday, where we will try to understand how to work on a trader's psychology.
+- [3] (SEBIRegisteredNanditaRai|KwllzF6LiIY) So, they have now said they are exiting from smaller cities, so this could be a good positive point for cost discipline , right?
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) What to do about the psychology course, man?
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) Run an offer on the psychology course for today.
+- [3] (unknown|fmLqRceJaYU) fear because deep down my subconscious,
+- [3] (unknown|fmLqRceJaYU) Psychology is by far one of the most
+- [3] (unknown|fmLqRceJaYU) The next thing within psychology is
+- [3] (unknown|fmLqRceJaYU) You guys need to be disciplined in order
+- [3] (unknown|fmLqRceJaYU) these, we have to have the discipline to
+- [3] (unknown|fmLqRceJaYU) greedy because they want to make money
+- [3] (tradehunter458|L6w1_oUXNFk) Yes , for building psychology, brother, you will need to practice a bit.
+- [3] (SEBIRegisteredNanditaRai|fo-Oq6pJeXM) Those who have patience and know how to manage risk are making profits.
+- [3] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) Thanks to all of you who have agreed to my request.
+- [3] (unknown|9zNkjcYqvH0) disciplined power generators risk facing
+- [3] (unknown|gOY0PLs-24A) This is for the one's who don't fear stock market at all.
+- [3] (SEBIRegisteredNanditaRai|gU3s0EmrJf0) Please, just have a little patience.
+- [3] (unknown|LKAglcm8CHg) They won't have much patience to segregate their orders.
+- [3] (unknown|LV8WyMx84jQ) are fear and uncertain certainty and
+- [3] (unknown|ggJVKEBIWvI) kind of why it was like revenge on him
+- [3] (unknown|LV8WyMx84jQ) are what determine how disciplined
+- [3] (ThetaGainers|gul2YVQ_Dvs) So, here you need a lot of patience.
+- [3] (tradehunter458|gwLZ2ZiM-VQ) Trader psychology will stop right here.
+- [3] (tradehunter458|gwLZ2ZiM-VQ) So go behind the common psychology.
+- [3] (wisetrader2020|gyTvUM7W5Rk) So, learning how to control risk and how to allocate the money you have—that basic discipline is number one.
+- [3] (hiteshnanwanilive|gzKZnqUXpuU) So, how did you maintain your psychology through all that?
+- [3] (NiftyLivewithVivek|h1aWdQIm_B0) Well friends , the very thing I feared has happened; the market has reversed from here.
+- [3] (wisetrader2020|-thWFZ2_Os0) Okay, maybe you were a bit undisciplined.
+- [3] (tradehunter458|4TEJOsKiZrY) The EMA works, but I can't take the entry due to fear, please help sir.
+- [3] (unknown|hBnD6T1M4w8) Um but psychology is literally just
+- [3] (unknown|LV8WyMx84jQ) fear and those are two things that you
+- [3] (THEOPTIONSCHOOLofficial|hBwigwUEn7U) This is the big big discipline you have to follow.
+- [3] (tradehunter458|AMV5DguLntc) Patience, you can't clear everything in just one day, right?
+- [3] (SEBIRegisteredNanditaRai|hXCWJ4Gl-no) Trading psychology is also a part of the course .
+- [3] (ThetaGainers|LjIhjF6zQ7A) Trader vs Gambler — The Mahabharata Truth #tradingpsychology #stockmarket #trader | ThetaGainers
+- [3] (ThetaGainers|4VSiMstJNyA) The Fear and Greed index was also very low, and liquidity was very scarce.
+- [3] (SEBIRegisteredNanditaRai|AOXTMnxOhVI) So, again I will say, those who want to learn professionally can join the 'Order Flow Pro Course', where I teach you technical analysis from the very basics to advanced structures with Order Flow, Market Profile, Volume Profile, trading psychology, and strategy building concepts.
+- [3] (Quantsapp|-yHM5XgNIME) New Trader vs Market #comedy #investing #disciplinedtrader | Quantsapp
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Okay, the price of the psychology course, is your name Hitesh?
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Now I just need to fix the psychology.
+- [3] (hiteshnanwanilive|i4xPC0U52gA) One word you learned from the psychology course, you have to answer in one or two words.
+- [3] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) Madam, is patience the biggest indicator ?
+- [3] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) So yes, the biggest indicator is patience and discipline.
+- [3] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) So, I believe that whenever you are trading, experiencing a loss—that is not fear.
+- [3] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) Trading psychology is also a part of the course.
+- [3] (learntradingwithkb|iPENa8DImjA) You all know that I was on holidays, so he said that ma'am, maybe I will break the rules and discipline.
+- [3] (learntradingwithkb|iPENa8DImjA) So, the day the market turns upside down or the day your business psychology goes wrong, you will give a huge amount.
+- [3] (wisetrader2020|iPodUJAgxMM) With discipline, no settlement stuff, no extra charges, no costs.
+- [3] (intradayartist|4dAdsVrBYhQ) Now you must be wondering how I trade with such good psychology?
+- [3] (Quantsapp|iZUQ_tl7bBw) Nifty Prediction | Tax Turmoil: Fear Grips Pvt Banks & NBFCs | Option Trading Strategies | Quantsapp
+- [3] (intradayartist|MBTuGady2d4) So let's close my setup quietly right here without being greedy.
+- [3] (intradayartist|4b3cV2tylP4) That is why they say you only make money in this market with patience.
+- [3] (tradehunter458|AkV69zI_u7o) Okay okay, trade with confidence, not with fear.
+- [3] (wisetrader2020|MH6iogmsqTA) Neither you idiots, the hotel owner, nor the police, fearing that the public will surround them and the police station will be overrun.
+- [3] (traddervvipul|4f3egavyARo) You all have shown so much patience.
+- [3] (TRADINGCAFEINDIA|AuH5dwLyyx8) Make sure confirmation price already patience.
+- [3] (unknown|irUWg2ZIfYw) So it's no accident that I think that ex-Marines have a kind of built-in advantage to be traders because they've learned discipline very rigorously.
+- [3] (intradayartist|iwdjpVTq_E4) So , without being greedy, I will now close my system.
+- [3] (learnwithmishan|AkWngJ-QIX8) So it is possible that you might get a very good risk-to-reward in that, but the psychology will be very bad because you will lose five out of ten trades.
+- [3] (TradingwithGroww|jE-fFzyElEM) Whether you are uh doing revenge trading, you're not following your system.
+- [3] (wisetrader2020|jLP6MjR06i8) See, indiscipline mostly comes from keeping past losses in mind.
+- [3] (unknown|MLrMJ7rlL4U) simple plan eliminates the fear of losing.
+- [3] (unknown|-zyDnjozaMM) disciplined to the actions that you guys
+- [3] (unknown|MLrMJ7rlL4U) the fear within you disappears.
+- [3] (unknown|BDsfDM8dtQM) start getting greedy that the market
+- [3] (wisetrader2020|MSXsTMdrmX8) You just need to be disciplined.
+- [3] (TradingwithGroww|BF4eh0_Xy3E) Sometimes people do not have the patience to wait for a trade.
+- [3] (learnwithmishan|McLiCU39xqk) Similarly, you shouldn't sit in greed during a target.
+- [3] (tradehunter458|4pSGT_pClcY) Thank you sir, you have a lot of patience.
+- [3] (tradehunter458|NB7-u9t8CHs) You need a lot of patience in the strategy!
+- [3] (unknown|1EZM0Ax7l3E) Trade for the need, not for the greed.
+- [3] (wisetrader2020|4sLhVZIjrlA) So there's a fear of a rate hike.
+- [3] (wisetrader2020|NEu_UU-Eagk) So, don’t be indisciplined, and emotions won’t come.
+- [3] (unknown|-DHozAiLTBg) good discipline, closed your account,
+- [3] (wisetrader2020|NI1DgTxYq1Y) So, you maintain the discipline, man.
+- [3] (Quantsapp|BLMc0CgBSvM) So there might be a case wherein VIX might not go up, there might not be that fear in minds of the market because they might have just accepted the facts and they are thinking now market might not go in the same direction, so VIX might remain stable or even go down further.
+- [3] (learntradingwithkb|-SiGPRE6x7k) You have to follow the discipline.
+- [3] (Trader_camohit|BZIXaYthx4w) The most important things in the stock market are your psychology and strategy .
+- [3] (SEBIRegisteredNanditaRai|4swVu3cxvIY) This success is happening because of your patience.
+- [3] (unknown|1EZM0Ax7l3E) people in trading is your fear of
+- [3] (unknown|NheeZ94_Ajk) easier on your trading psychology
+- [3] (ganeshsharmalive|NyHQpQd_S5k) So the answer is, it keeps coming because it has become greedy.
+- [3] (Quantsapp|O1T8tMqwduI) Trading aur Investing mein Patience ki Power (Hindi) | Quantsapp | Quantsapp
+- [3] (POWEROFSTOCKSBySubasish|O6eDOFLersc) that means two trades were done in a disciplined manner
+- [3] (POWEROFSTOCKSBySubasish|O6eDOFLersc) your habit or discipline should develop
+- [3] (tradehunter458|OC3pwtxsmfM) You don't have any patience at all.
+- [3] (tradehunter458|OC3pwtxsmfM) Uday bhai, tell us something about psychology.
+- [3] (unknown|-zyDnjozaMM) discipline where the work that you
+- [3] (unknown|OIXvIvDl2fM) trading psychology and discipline to
+- [3] (unknown|OIXvIvDl2fM) or the discipline to stick to those
+- [3] (unknown|OIXvIvDl2fM) lot with your trading psychology
+- [3] (unknown|OIXvIvDl2fM) trading psychology and in what he
+- [3] (unknown|OIXvIvDl2fM) and discipline and be okay and have a
+- [3] (tradehunter458|OLmvOAxiG8o) You can become a full-time trader with discipline and hard work along with everyday learning, but it's very painful and boring.
+- [3] (unknown|ON662PviV8w) You will develop so much fear of the
+- [3] (unknown|-zyDnjozaMM) stay disciplined to the strategy that we
+- [3] (unknown|ON662PviV8w) market, you have discipline, and you
+- [3] (unknown|ON662PviV8w) followed our rules with discipline,
+- [3] (POWEROFSTOCKSBySubasish|CRI_X-eG42k) What was the psychology point and What was the risk?
+- [3] (hiteshnanwanilive|CWwZjKECz5E) We will do the psychology course giveaway tomorrow, and whoever wants the course, get access to the course and open an account with Sahar or Fyers, and open an account with Sahar so you can get the crypto course.
+- [3] (unknown|-zyDnjozaMM) can stay disciplined to that strategy
+- [3] (unknown|57N25Fl1Jmo) has not been agreed by government yet.
+- [3] (unknown|Ca3zsumpaS0) | Why Overtrading Destroys Trading Discipline
+- [3] (SEBIRegisteredNanditaRai|Cfffs9BMwqA) Their problem was, somewhere or other, a lack of discipline.
+- [3] (wisetrader2020|OmXS4xvcscE) Right, you see, the gamblers in the Indian market will face FOMO; there will be greed.
+- [3] (tradehunter458|CjEaystyUB4) You cannot go in for revenge, thinking the market took my money and I will recover it; the market will make you broke, it will make you a beggar.
+- [3] (unknown|-zyDnjozaMM) execute on it with discipline and with
+- [3] (unknown|PSGx1Q5D5Qs) find your psychology and how did you
+- [3] (tradehunter458|PYy512CDpcU) Sir, I trade in gold, how many trades should I take in a day according to discipline?
+- [3] (SEBIRegisteredNanditaRai|PaLmkc7iV18) Oh, Neeraj ji, why are you thinking of revenge trading?
+- [3] (POWEROFSTOCKSBySubasish|1NWjJNtZQa4) the answer is no I have told you this again and again So the first point is discipline Are we disciplined ?
+- [3] (learnwithmishan|Pf-mexnKWns) Now, see, many people's psychology gets messed up here.
+- [3] (wisetrader2020|CpCrZQNQQwU) Your greed should be satisfied there.
+- [3] (POWEROFSTOCKSBySubasish|PoWMz50wxCc) Trading Psychology Important Points | POWEROFSTOCKSBySubasish
+- [3] (SEBIRegisteredNanditaRai|1RAJU9vgXHY) Where you get to learn trading psychology, strategy building, and absolutely everything, like I guide you , okay?
+- [3] (POWEROFSTOCKSBySubasish|QPPOvR00P8A) Welcome to another video in the series of trading decoding In this series, we discuss in detail about psychology Today I will tell you how I became disciplined in trading career.
+- [3] (NiftyLivewithVivek|QRPMttCnaoc) We have to maintain our discipline.
+- [3] (unknown|QY7bnP3rR2c) our interests and we agreed, right?
+- [3] (unknown|-zyDnjozaMM) disciplined to that probability while
+- [3] (unknown|QYKqZQXTaOA) they're moving because of AI fears or
+- [3] (unknown|CxghEAudb7I) being disciplined with it all allowed us
+- [3] (TradingwithGroww|D0B0Pc-3dWM) The Surprising Truth About DISCIPLINE in Trading📈 | TradingwithGroww
+- [3] (wisetrader2020|5YQIC_WKVlA) Whoever kept patience, they are the ones who made money.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) There's no fear of it in my mind.
+- [3] (SEBIRegisteredNanditaRai|-ASZcXSqgkE) Trading psychology is added along with a combination of other things, and using that combination, how we can create the setup you see on my screen.
+- [3] (hiteshnanwanilive|QadtW9HLeMc) This is where my psychology ends.
+- [3] (TradingwithGroww|QdHr34Ko_4M) So, these VIX or IVs, so it plays a vital role because it calculates what is the overall fear that is there in the market.
+- [3] (TradingwithGroww|QdHr34Ko_4M) So, the higher the fear, higher the option premiums.
+- [3] (unknown|-zyDnjozaMM) brush up on my psychology, but also I'm
+- [3] (wisetrader2020|D17zKh9DSoc) The beatings start all over again from here, and all the fears hit the cryptos at once.
+- [3] (hiteshnanwanilive|Qn7WZ5yvxuw) Yes, you can watch the psychology course on a laptop.
+- [3] (tradehunter458|QrYVMTKxTJs) Your psychology automatically starts building up little by little as you try it.
+- [3] (unknown|DU0IMLDnrm4) practice patience and mindfulness
+- [3] (wisetrader2020|QvbTSnyZLXw) The only discipline is to not go naked.
+- [3] (wisetrader2020|QvbTSnyZLXw) You just need to maintain a little bit of discipline.
+- [3] (SEBIRegisteredNanditaRai|5cdrZXY7Ojs) The overall market scenario is currently a situation of patience.
+- [3] (tradehunter458|R2Z8-RkPEMo) Sir, tell us about trading psychology.
+- [3] (ShankysTrading|1cIVU_XjQwE) Shanky Trading Learning 📈 | Building Skills, Discipline & Market Understanding | ShankysTrading
+- [3] (unknown|-DHozAiLTBg) The End Of Emotional Trading - Trading Psychology
+- [3] (intradayartist|DdPcI9PKz1E) patience patience and patience 🙏#trading | intradayartist
+- [3] (intradayartist|DdPcI9PKz1E) What makes money is your patience.
+- [3] (tradehunter458|DghFKgtyr-M) Your psychology develops automatically as you keep trying it out.
+- [3] (unknown|5mnwWOtgys0) kind of the Revenge buying correct
+- [3] (Quantsapp|RKiXL3ZMbEA) Trading Psychology: Emotions Control Kaise Kare (Hindi) | Quantsapp | Quantsapp
+- [3] (wisetrader2020|DoOAG5TJYHI) So, as I mentioned yesterday in my talk about market psychology, this is another tick mark on the checklist, indicating that this criterion has been fulfilled.
+- [3] (BeingTraderOfficial|RLp2TBNUQ0c) So, find a working strategy today, stick to it, and work with discipline.
+- [3] (thetraderoomsss|RMwUsnJB40c) You will not be able to withdraw because your psychology will get spoiled and you will not be able to wait for profit properly, your al will be hit again and again, your account will gradually decrease.
+- [3] (unknown|03YSvgL1X7Q) We become very very fearful and you
+- [3] (learnwithmishan|1fPlMSXkZy0) That is why I have no fear now.
+- [3] (tradehunter458|RpggteQRTBk) There is no such thing as patience.
+- [3] (ThetaGainers|6-TccJUZ-aE) So now the Fear and Greed Index has hit
+- [3] (BeingTraderOfficial|S-nlfB2-KoA) See, the reason behind this, guys, is discipline.
+- [3] (BeingTraderOfficial|S-nlfB2-KoA) We had losses, but we shouldn't try to take revenge on the losses.
+- [3] (ThetaGainers|6-TccJUZ-aE) chaotic time where the Fear and Greed
+- [3] (unknown|1zvCXyImyXc) emotional discipline, and stick to
+- [3] (NiftyLivewithVivek|ELhPNnlVM0M) That is why I am focusing more on discipline now.
+- [3] (THEOPTIONSCHOOLofficial|SKsg9ppA47c) You are all so kind to have happily agreed to this; those who still wish to join can do so.
+- [3] (TradingwithGroww|SO1PEL52H2k) What is Trading Psychology & How To Master It?
+- [3] (NiftyLivewithVivek|ELhPNnlVM0M) We will have to wait with a lot of patience right now.
+- [3] (tradehunter458|Si_oaZl-ZZ0) We caught two trades with patience.
+- [3] (ThetaGainers|6-TccJUZ-aE) fear, you cannot think that I will just
+- [3] (wisetrader2020|SmnIx5E1XpM) The sentiment that is strong in the market is fear.
+- [3] (unknown|SszU70l_3Ew) psychology will be hit again, thinking
+- [3] (TRADINGCAFEINDIA|0CTBSRvxsfY) We need to follow them with discipline.
+- [3] (unknown|03YSvgL1X7Q) anchors will instill fear in you that
+- [3] (tradehunter458|T0a_LaGqdSk) Practice makes psychology perfect.
+- [3] (intradayartist|F03XYTEgr6g) Therefore, there's excitement today, but discipline is even greater.
+- [3] (SEBIRegisteredNanditaRai|TE46vids0ZU) So, there are six modules like market basics, technical analysis, futures and options in detail, order flow, psychology, and strategy building.
+- [3] (unknown|TEp3a-7GUds) psychology in check in order to be a
+- [3] (learnwithmishan|22dxTkZIv8w) You also watch the trade and see how a person's psychology works.
+- [3] (unknown|6JC-07VqPZY) there was something for shorts to fear
+- [3] (unknown|TbOLpnwIZJI) about market trading psychology.
+- [3] (Quantsapp|TdAAky2eCbQ) What is the psychology behind this?
+- [3] (Quantsapp|TdAAky2eCbQ) We also understood the psychology.
+- [3] (unknown|TnibIleJ_hA) automation disciplines, [music]
+- [3] (TheChartistt|FFkEEo6XXnc) Trading psychology | TheChartistt
+- [3] (tradehunter458|UI3dxsMYk0Q) You had a loss today because you overtraded.
+- [3] (BeingTraderOfficial|UPSwKFUE2vI) We will wait a bit more because understand this, no one knows how big the targets in the market will be, but your psychology should be such that once you start seeing profit, you should act so that you walk away with something.
+- [3] (wisetrader2020|FSw7dv1a_vU) The problem is the fear of being kicked.
+- [3] (ThetaGainers|UPzAQz5oA_A) We look at the overall market to see what volatility fears are currently operating.
+- [3] (unknown|FgCKESB92S4) So be greedy for time horizon Not for
+- [3] (wisetrader2020|UUYVE8lg7Mc) So those who have patience are fine.
+- [3] (tradehunter458|2I5Rixw8IoY) The third is trading psychology.
+- [3] (unknown|FgCKESB92S4) created fear that India growth will slow down,
+- [3] (intradayartist|FkqXR_qBSvY) Trading easy lagti hai, par consistent sirf disciplined log hi rehte hai.❤️ | intradayartist
+- [3] (wisetrader2020|UjmlYNimITY) That's why they talk about discipline, what is the definition of discipline?
+- [3] (unknown|Uq3kSVjMPU4) Understand the psychology, sir;
+- [3] (thetraderoomsss|UuIC8EiVfWI) You've probably heard the term "trading psychology" somewhere, in one way or another.
+- [3] (BeingTraderOfficial|-FtJ90ArYJM) This is the biggest benefit and because of this, I have patience and I am able to manage the trade better.
+- [3] (thetraderoomsss|UuIC8EiVfWI) So, you must have the discipline to follow all the rules.
+- [3] (tradehunter458|2OjPq3tjLB8) Thanks, please provide some motivation to be disciplined and sufficient, or not sufficient, game story brother, but Manish, that came for re-entry.
+- [3] (wisetrader2020|-GRV_dAKnX8) This is how this risk can be taken with discipline.
+- [3] (TRADINGCAFEINDIA|FumVElDncCc) So, one had to wait with patience .
+- [3] (SEBIRegisteredNanditaRai|VMFcXq8zRzM) So look, I will say only one thing, for those who wait, those who have patience , because the sentiments are weak.
+- [3] (wisetrader2020|711gkQyvxWI) Whether you traded recklessly, were undisciplined, or whatever else.
+- [3] (unknown|GYG3SugWz1I) The Truth About Trading Psychology | Art Of Option Learning | Trad...
+- [3] (Quantsapp|VgMSpJxn-AM) Traders Paisa Kyun Khote Hain: Psychology (Hindi) | Quantsapp | Quantsapp
+- [3] (unknown|GYG3SugWz1I) understand the whole game of psychology
+- [3] (NiftyLivewithVivek|VoFm7zXpDas) That's why we have to maintain complete patience in trading, whether it's entering or holding the trade.
+- [3] (BeingTraderOfficial|Vv1FcB1pQR8) Today, we might need a little patience.
+- [3] (BeingTraderOfficial|Vv1FcB1pQR8) The market might test our patience.
+- [3] (NiftyLivewithVivek|7EIxLHrG98M) Taking a third trade now would be considered revenge trading.
+- [3] (TradingwithGroww|W58JXVDqeEU) Trading Ki Baat with Kapil Agarwal | How Trading Mindset & Psychology Brings In Profits | TradingwithGroww
+- [3] (wisetrader2020|GaEFNjy_Q1A) You have to move forward with a lot of patience.
+- [3] (tradehunter458|2buPQZAPoMw) So patience is needed, brother, you must have patience.
+- [3] (tradehunter458|2buPQZAPoMw) You have to have patience in two things.
+- [3] (ThetaGainers|Gh1Ov3X-8Ww) You must understand that you have patience.
+- [3] (unknown|Wkt9kog5xBQ) that's a trading psychology book uh is
+- [3] (tradehunter458|7UxsAKpGYwo) Please make a video on psychology, sir.
+- [3] (unknown|GjdHPKz5YGg) follow it with a full discipline.
+- [3] (hiteshnanwanilive|GoQ7aF9I6Jg) The fruit of patience is very strong, it is fun.
+- [3] (POWEROFSTOCKSBySubasish|XMqkbOs-VXU) You just have to keep rules and discipline in mind.
+- [3] (unknown|GtSu8fm59j0) stay away from both greed and fear, do not get too greedy
+- [3] (unknown|GtSu8fm59j0) we are greedy to become a millionaire quickly
+- [3] (NiftyLivewithVivek|H3LAx9lYyfs) That is what you call discipline.
+- [3] (unknown|HEKs61EK-5Y) or uncertainty is higher or fear is
+- [3] (ShankysTrading|2rJHKxo4p5g) What My Students Learn From Me 📚🔥 | Trading, Discipline & Mindset" | ShankysTrading
+- [3] (unknown|HEKs61EK-5Y) option volatility is high or fear is
+- [3] (wisetrader2020|Y-l-bLrVeE4) There was so much greed, brother, in the market at that time.
+- [3] (SEBIRegisteredNanditaRai|HILz4SaM07Q) True ma'am, patience is the key.
+- [3] (wisetrader2020|Y-l-bLrVeE4) There was a terrible greed just like salesmen , and these returns were shown: "Look, compounding returns are made in the market.""You missed out, don't miss out now." And as soon as people entered, boom!
+- [3] (ShankysTrading|HGuPOIOYyGw) The Only ‘Medicine’ for Overtrading 💉 | Discipline IV & Trader Mindset | ShankysTrading
+- [3] (SEBIRegisteredNanditaRai|HILz4SaM07Q) This is how the market tests your patience.
+- [3] (tradehunter458|Y5wmmoBIKo4) Sometimes, patience is tested in the entire trading itself.
+- [3] (hiteshnanwanilive|Y8XIaSkuf7w) Your analysis is very good and disciplined.
+- [3] (wisetrader2020|YJdMSw2AuWg) What are the rules, what is the discipline?
+- [3] (unknown|YLxzHjcUisg) be disciplined about your no matter
+- [3] (unknown|YLxzHjcUisg) and that discipline that you know okay I
+- [3] (unknown|YSux7rtMo9k) don't have this fear of you have the
+- [3] (learntradingwithkb|-SiGPRE6x7k) Start with smaller, safe trades to regain confidence, focus on high-probability setups, be consistent, maintain patience, and take your time.
+- [3] (wisetrader2020|YlvMuNueCno) Understand the psychology of the bigwigs, the players.
+- [3] (intradayartist|YtmZiVmLFZ0) This is called discipline and accepting your mistakes.
+- [3] (wisetrader2020|Hln__y16twk) The fire of revenge must be raging inside you.
+- [3] (unknown|7oDshjZzW98) Now, most investors patience would wear
+- [3] (wisetrader2020|Hln__y16twk) Perhaps even Bhagat Singh didn't speak openly, fearing someone's sentiments might be hurt.
+- [3] (unknown|-DHozAiLTBg) there is a temptation outside, a greed
+- [3] (tradehunter458|ZHlBUdXVmu4) You have to improve your patience.
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) This is called patience; this is called control.
+- [3] (unknown|0HRbnA4aYnk) who have agreed to take this up seriously as an occupation in life, and you're the ones who told us to take it seriously — now please let us continue in it.
+- [3] (unknown|ZZ4l6EVwo58) discipline will tell you what you are
+- [3] (unknown|ZZ4l6EVwo58) for that, you also need the patience of
+- [3] (THEOPTIONSCHOOLofficial|ZePfe_Qai3o) So, now all your skills, all your patience, all your style will definitely get tested.
+- [3] (intradayartist|325-iKSnGJU) That is why, without getting too greedy, I will close this trade right here.
+- [3] (SEBIRegisteredNanditaRai|7rJbd3-jzIE) The fifth module is about trading psychology.
+- [3] (wisetrader2020|ZlSMGX05fsw) There should be discipline, prioritize that.
+- [3] (intradayartist|Zr3d0V7KLQE) This is what you call discipline.
+- [3] (intradayartist|Zr3d0V7KLQE) This is what you call patience.
+- [3] (NiftyLivewithVivek|-StMHR5uJXs) This means you shouldn't overtrade.
+- [3] (unknown|7voYkLm6E4k) amount of greed in me and I decided to
+- [3] (Trader_camohit|Zrjc0OQGHxM) That happens only because of revenge trading.
+- [3] (intradayartist|ZzPqFei0RTQ) You need to remain consistently disciplined, very effectively.
+- [3] (unknown|_-Qs4OT6vdI) trading discipline, sir, because once
+- [3] (Trader_camohit|IEE9PA1Qb5U) You have to choose one from them and follow your discipline and your rules on it.
+- [3] (tradehunter458|37NPjXISkxE) Your psychology isn't strong, brother.
+- [3] (unknown|-DHozAiLTBg) unable to stay disciplined for those
+- [3] (wisetrader2020|_G2QpbrY6Ig) So these are traders, everyone is operating with discipline.
+- [3] (tradehunter458|_IbVzUcEsDw) Sir, you have to check your own...what do you call it, you have to improve your patience, you really have to.
+- [3] (THEOPTIONSCHOOLofficial|_XXhbPYmTDU) That is that is the human psychology.
+- [3] (THEOPTIONSCHOOLofficial|_XXhbPYmTDU) Ultimately, uh you have to create trades which are not very risky, and that is where we need to control the greed.
+- [3] (SEBIRegisteredNanditaRai|IXvOUDvH9rM) Where I teach you from the very basics to advanced structures, you learn Technical Analysis with Order Flow, Trading Psychology, and Strategy Building.
+- [3] (Quantsapp|_ch3LKpaZsY) Trading Psychology for Beginners: Fear aur Greed (Hindi) | Quantsapp | Quantsapp
+- [3] (unknown|_dL-7CZUGZ8) So, it is booked in greed and fear.
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) This leads to trader becoming very anxious, very fearful and a totally totally vicious cycle starts.
+- [3] (unknown|8N1XxMEnpYk) The fear in the IT sector is that
+- [3] (SEBIRegisteredNanditaRai|_eP3dgyObpQ) My course is the' Order Flow Pro Course ', where I teach you proper technical analysis from very, very basic to advanced structure with order flow, market profile, volume profile, trading psychology concepts, and strategy building.
+- [3] (unknown|IdZm5tznAIg) So have patience, exhibit patience.
+- [3] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) So, I believe that whenever you are trading, a loss is not fear.
+- [3] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) Trading psychology is also part of the course.
+- [3] (unknown|8N1XxMEnpYk) The second fear that is being created is
+- [3] (unknown|0HRbnA4aYnk) of peace of mind, saving time — very important — and conviction, courage, discipline come from the backtest that's been done.
+- [3] (unknown|IjU9PpqvrI8) is so fast and fearful that you will feel that I cannot get up,
+- [3] (unknown|IjU9PpqvrI8) the psychology gets spoiled, so I am waiting, no problem, today such things are there,
+- [3] (wisetrader2020|_uvLH_RzOfM) Though, yeah, going down would be better because fear sentiments are very strong during a crash.
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) Yes, it is definitely an atmosphere of fear.
+- [3] (tradehunter458|a3SZ_uii3mw) Those who had incurred huge losses and whose psychology had been damaged were also there.
+- [3] (unknown|8N1XxMEnpYk) a fear that legacy revenues can be deflationary.
+- [3] (unknown|8N1XxMEnpYk) fear that there can be a contraction in
+- [3] (tradehunter458|Im4PKt0aRrE) This is what they call patience, Ayush brother.
+- [3] (unknown|a8O7hupSrm0) others are fearful and all that stuff.
+- [3] (hiteshnanwanilive|aAkUY09g9jM) Who knows, maybe they will, have patience.
+- [3] (BeingTraderOfficial|3JfjOB2UKiw) option selling with patience | option selling rules | option selling for beginners | BeingTraderOfficial
+- [3] (wisetrader2020|aAoP7rp8_pY) Understand the psychology behind it.
+- [3] (tradehunter458|aBFTfyKMIMw) Now, look, some of you might be among those who lack patience.
+- [3] (unknown|8dRTdrpIJaw) have reached this far, I congratulate you for your patience
+- [3] (BeingTraderOfficial|aFILv7ZTsbM) So just wait a little with patience.
+- [3] (tradehunter458|IpG2maYjf8s) Tell us the best books that helped in your journey for technical and psychology.
+- [3] (BeingTraderOfficial|aFILv7ZTsbM) So, they face difficulty in maintaining patience repeatedly and randomly.
+- [3] (tradehunter458|IpG2maYjf8s) The first one, which is best for psychology , is Trade Like a Monk.
+- [3] (THEOPTIONSCHOOLofficial|aQVhV02eeM0) So that kind of patience is required that you need not every time do something in this strategy.
+- [3] (wisetrader2020|8gHH1cjCNAs) Swing trading and options trading are all disciplined.
+- [3] (BeingTraderOfficial|ItIRg5iOYCo) You will see the complete psychology behind it.
+- [3] (ThetaGainers|a_B3sTTzK08) This requires the fear of the entire market.
+- [3] (BeingTraderOfficial|ItIRg5iOYCo) This is the power of discipline .
+- [3] (wisetrader2020|8gHH1cjCNAs) So, there should be a move, but I would say, don't compromise on discipline.
+- [3] (wisetrader2020|b-rCeLUwOLs) Today I set the rules for it, like how to trade, with discipline, and that risk and money management must be followed.
+- [3] (SEBIRegisteredNanditaRai|ItwyYRLNJc0) So, I would like to tell you that who wants to learn order flow, who wants to learn this, you know technical analysis with order flow, market profile, volume profile, trading psychology, strategy building, the strategies that are made by combining all these things, those who want to learn can join the Order Flow Pro course, the details of which are already given in the Telegram community.
+- [3] (BeingTraderOfficial|ItIRg5iOYCo) So, the setup that should be within a trader should be dark psychology.
+- [3] (SEBIRegisteredNanditaRai|8kz-uHqrciQ) So this is all about patience, right?
+- [3] (TRADINGCAFEINDIA|bSQAq6cBc1I) So, as a disciplined trader, there are no more trade opportunities for me from here.
+- [3] (tradehunter458|bWbsg69FlDw) That's the whole point of patience, that is what patience is all about.
+- [3] (wisetrader2020|J-ApLa2ksk4) Sentiment shift means the VIX itself reflects fear and greed.
+- [3] (wisetrader2020|J-ApLa2ksk4) The market is testing patience in its range-bound state.
+- [3] (hiteshnanwanilive|bZJ2jICYQ5I) This is what reading option selling psychology is.
+- [3] (hiteshnanwanilive|bZJ2jICYQ5I) There is only one psychology course, which is still paid, but in the future, we will make this' Trading Psychology Hack ' free too.
+- [3] (wisetrader2020|b_Px-WborJU) This is a daily routine, bring some discipline, brother.
+- [3] (tradehunter458|bawRq2sLJ5U) You can, brother, trade with discipline, why wouldn't you become profitable?
+- [3] (THEOPTIONSCHOOLofficial|beG8PaMW1D4) So, uh again we need to keep a lot of calm and patience as uh very well said by Mr.
+- [3] (wisetrader2020|J71Fg2dXpd8) Now look at how discipline saved me in this failed trade.
+- [3] (wisetrader2020|J71Fg2dXpd8) So, what I did was, as soon as Ethereum started falling—and the discipline I mentioned—what is the discipline here?
+- [3] (tradehunter458|bp2lRUTgkBE) Sir, how do I bring discipline to myself ?
+- [3] (tradehunter458|J8gQEM_9cLE) You can, brother, trade with discipline, why wouldn't you be?
+- [3] (NiftyLivewithVivek|bzzEVYm6XEA) Well friends, what I feared has happened.
+- [3] (unknown|JE1OnYJYMWg) during corrections, or is it disciplined
+- [3] (wisetrader2020|96ulo4VUyzM) There should be fear among the devil’s spawn.
+- [3] (BeingTraderOfficial|c8zg0A0IEl0) The problem will be in my psychology regarding taking losses.
+- [3] (unknown|JY4DK_ZLDqQ) want to stay disciplined to your risk
+- [3] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) Yes, you guys should keep some patience .
+- [3] (wisetrader2020|96ulo4VUyzM) The fear is not about losing the chair.
+- [3] (intradayartist|JfM09XGadxc) That’s why I stick to my discipline.
+- [3] (learnwithmishan|ckByCLJowCc) Your strategy comes first, followed by your psychology, okay?
+- [3] (learntradingwithkb|coxVvtukmI4) There are fears while taking trades.
+- [3] (tradehunter458|3xZiR7f7H_E) The first one, the best in psychology, is Red Like Among.
+- [3] (tradehunter458|Jp2jU1BnjDU) The problem is definitely just psychology.
+- [3] (SEBIRegisteredNanditaRai|K3AF0Yi8QGY) Uncertainty is killing my psychology, what to do?
+- [3] (learntradingwithkb|cuf0gudmrTk) You have to strengthen your psychology.
+- [3] (unknown|K3FV36YHdRk) mindset and your trading psychology so
+- [3] (tradehunter458|d-DXV3Y9DNA) People just don't have patience, man, that's where the problem is.
+- [3] (unknown|K3FV36YHdRk) and your trading psychology so initially
+- [3] (wisetrader2020|d337LUnKNnc) You have to maintain this discipline yourself.
+- [3] (unknown|K3FV36YHdRk) automatically out of that fear it gives
+- [3] (tradehunter458|-0ri9eo0Lg4) You're talking about a funded account; psychology won't work.
+- [3] (unknown|K3FV36YHdRk) trading psychology here at the trading
+- [3] (unknown|K3FV36YHdRk) trading psychology and the tips and
+- [3] (unknown|K3FV36YHdRk) trading psychology so be sure to do that
+- [3] (tradehunter458|dNB2-F9Sbog) Sir, I trade in gold, how many trades should I take in a day according to discipline?
+- [3] (learnwithmishan|d_bmd3Z_rSc) So that fear was there, and I exited.
+- [3] (tradehunter458|dkqPL4Dy8X4) Yes friend, don't spam, have patience, don't spam.
+- [3] (wisetrader2020|-thWFZ2_Os0) Right, there are some disciplines: reverse writing, profit booking techniques.
+- [3] (unknown|dzvH5_3y1Ps) do not be greedy, do not panic and you
+- [3] (Quantsapp|e4CuTe_TaXM) Trading mein Greed aur Overconfidence ka Role (Hindi) | Quantsapp | Quantsapp
+- [3] (learnwithmishan|K7Xwvt-0kAw) Things that last two or four days ruin your psychology.
+- [3] (wisetrader2020|9Lfkl7Rqv8E) The beauty of this is that I am not letting any big loss happen because I am trading with discipline.
+- [3] (tradehunter458|e8odR2JxwAs) So, keep patience for the entry.
+- [3] (unknown|eCsvIQlbn3Q) madness kind of focus on discipline,
+- [3] (unknown|eCsvIQlbn3Q) help you is discipline and method.
+- [3] (learnwithmishan|eDJi_ZUj07o) Now that you have had a loss here, do you have enough patience to not watch the market for the rest of the day?
+- [3] (intradayartist|4DM0r5M_5Vw) We have to take revenge very lovingly, and this Bitcoin trade of mine will take revenge for this Nifty.
+- [3] (SEBIRegisteredNanditaRai|KBTf2w-1Cmo) Uh, ma'am, the latest news is that SEBI agreed to rework the cash system, changes will be done soon, yes yes, very soon in June.
+- [3] (SEBIRegisteredNanditaRai|eKtRpP6Ma7s) Your excellent technical understanding, patience, and precise market levels, by setting aside the market noise, give traders confidence and clarity even in this volatile environment.
+- [3] (unknown|eNoOQ6Uorvg) five states are important, agreed.
+- [3] (TradingwithGroww|KM8ohHzNQFg) Why Rising Stocks Keep Going Up: The Psychology Behind It | TradingwithGroww
+- [3] (wisetrader2020|KQqlTiVeaYM) You need patience for targets in positional holdings.
+- [3] (NiftyLivewithVivek|KRDQFwH8Vj0) This entire video was very good because I had so much patience in taking the trade.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) You bought the psychology course?
+- [3] (NiftyLivewithVivek|KRDQFwH8Vj0) This shouldn't affect our trading psychology.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) The one pending for your psychology course.
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) Wait for a while, have some patience.
+- [3] (unknown|KT67fdnqGpg) showing financial discipline, you are
+- [3] (unknown|ejlgvC8HruQ) of the price represents fear of the
+- [3] (POWEROFSTOCKSBySubasish|fBTMspiqjS4) So both are disciplined or entry execution has been done.
+- [3] (wisetrader2020|fP6Y8jX0auw) The only thing to keep in mind, the only discipline to maintain, is not to go naked.
+- [3] (wisetrader2020|fP6Y8jX0auw) You just have to maintain the same discipline here as well.
+- [3] (hiteshnanwanilive|KxlLcSsGoIE) What is there to say about the psychology course?
+- [3] (unknown|fmLqRceJaYU) very disciplined and consistent at stuff
+- [3] (NiftyLivewithVivek|4L_DBCOYtBI) Therefore, we must exercise as much patience as possible.
+- [3] (wisetrader2020|-IyG_oo_mdE) That is why the world fears us.
+- [3] (unknown|fmLqRceJaYU) trading psychology is just trading with
+- [3] (unknown|fmLqRceJaYU) of hard work and a bunch of discipline
+- [3] (unknown|fmLqRceJaYU) this ends up working within psychology,
+- [3] (unknown|fmLqRceJaYU) trading plan unless we are disciplined.
+- [3] (unknown|fmLqRceJaYU) psychological discipline to be able to
+- [3] (unknown|fmLqRceJaYU) discipline, master your emotions within
+- [3] (unknown|fmLqRceJaYU) undereducated on psychology and risk
+- [3] (unknown|fmLqRceJaYU) your psychology, by maximizing your ris
+- [3] (SEBIRegisteredNanditaRai|gATjR93akvo) There, I teach you proper technical analysis, from very basic to advanced, including concepts like order flow, market profile, volume profile, and trading psychology.
+- [3] (TRADINGCAFEINDIA|9mtyQlFhp58) Well friends, in this video I am not going to talk about any mindset, nor am I going to talk about any hackneyed psychology.
+- [3] (unknown|gKylTRnaFsk) there so the fear now is that you know
+- [3] (unknown|-xkQxR1frkU) the same question I just think patience
+- [3] (BeingTraderOfficial|gTZsRUTfW7M) The market is currently going against us, but we will maintain some patience.
+- [3] (BeingTraderOfficial|gTZsRUTfW7M) The fifth is that your psychology isn't right.
+- [3] (Trader_camohit|gXp57dei6kw) You'll continue to receive videos related to trading psychology.
+- [3] (unknown|gaTIthDzlWs) this discussion, no, I feel a fear of
+- [3] (unknown|LV8WyMx84jQ) disciplined to a trading strategy
+- [3] (unknown|9oGcdVP7kAI) look, FOMO means Fear Of Missing Out.
+- [3] (unknown|gou9lkzHaC0) discipline over how it spent its
+- [3] (unknown|LV8WyMx84jQ) decrease fear and uncertainty so the
+- [3] (unknown|LV8WyMx84jQ) into fear and confidence in order to
+- [3] (tradehunter458|gwLZ2ZiM-VQ) Your psychology, what's in your mind as a trader, is what makes you a fool.
+- [3] (unknown|LV8WyMx84jQ) fear decreases your confidence and your
+- [3] (tradehunter458|gwLZ2ZiM-VQ) Where will trader psychology come to a halt?
+- [3] (unknown|LV8WyMx84jQ) going to be in loads of fear you're
+- [3] (wisetrader2020|gyTvUM7W5Rk) So, you must go with discipline .
+- [3] (Trader_camohit|0wERLopsD-E) You should not be greedy here that you will make more profit.
+- [3] (unknown|LV8WyMx84jQ) decrease that uncertainty and fear is
+- [3] (tradehunter458|4TEJOsKiZrY) Today, Nifty tested my patience a lot, but the target was hit.
+- [3] (unknown|LV8WyMx84jQ) uncertainty and fear and what we're
+- [3] (unknown|LV8WyMx84jQ) get uncertainty and fear all the way
+- [3] (unknown|LV8WyMx84jQ) lack of patience PTI let me explain by
+- [3] (unknown|LV8WyMx84jQ) that you have a lack of patience in your
+- [3] (unknown|LV8WyMx84jQ) don't have the patience to allow one
+- [3] (unknown|hBnD6T1M4w8) do I get good psychology in trading?"
+- [3] (unknown|LV8WyMx84jQ) detrimental effects of lack of patience
+- [3] (unknown|LV8WyMx84jQ) patient patience comes down to your
+- [3] (unknown|hBnD6T1M4w8) good psychology within the market, I
+- [3] (unknown|hBnD6T1M4w8) okay are you going to stay disciplined
+- [3] (unknown|hBnD6T1M4w8) psychology still sucks." Well, it's
+- [3] (NiftyLivewithVivek|AKfdvLMP9Ck) We must maintain discipline first.
+- [3] (NiftyLivewithVivek|hLtDunN4MZ8) We need to have some patience here.
+- [3] (ThetaGainers|4VSiMstJNyA) The Fear and Greed Index was around eight.
+- [3] (wisetrader2020|hPpYpxw_3yM) Trading Psychology is the MOST Important Tool!!
+- [3] (abhayvarn|hUyv2LeSk2g) We call this risk and psychology management, so let's look at that in the next topic.
+- [3] (tradehunter458|AMV5DguLntc) Uday Bhai, please say something about psychology.
+- [3] (unknown|hgkwP4qXHAw) the patience or the ability to endure
+- [3] (unknown|-DHozAiLTBg) develop such a god-level psychology
+- [3] (SEBIRegisteredNanditaRai|AOXTMnxOhVI) There may be many arguments related to content with you, But great contribution towards disciplined traders.
+- [3] (traddervvipul|Llysak_bKPg) Thank you guys for your patience.
+- [3] (NiftyLivewithVivek|APiRly9v6og) We have to maintain our discipline.
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Whoever's name appears, and those from July whose psychology course is pending , give them the psychology course in a day or two, understand?
+- [3] (tradehunter458|Lozv96_k5Q8) Patience, this word in particular, I say, many people don't even like it.
+- [3] (tradehunter458|Lozv96_k5Q8) Patience, the word I use every time— patience.
+- [3] (tradehunter458|Lozv96_k5Q8) People don't have anything called patience.
+- [3] (tradehunter458|Lozv96_k5Q8) That is why, brother, keep having patience.
+- [3] (POWEROFSTOCKSBySubasish|A_BxQ9g_vPk) Trading Psychology And Capital Requirement For Trading | POWEROFSTOCKSBySubasish
+- [3] (hiteshnanwanilive|i4xPC0U52gA) One-word rapid fire for the psychology course, not in a praising way, no "awesome" or "great." Just one word you learned from my psychology course.
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Tell me, which session of the psychology course did you like the best?
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Overall, the Psychology course is a gem of content, a gold mine of psychology.
+- [3] (tradehunter458|i600Qfz1u90) The real strategy is discipline and bias.
+- [3] (intradayartist|iBCIsNPTG18) Yaha dimaag nahi, discipline paisa banata hai 💯 | intradayartist
+- [3] (wisetrader2020|AhHe6zwG52k) Yes, I will send the discipline rules; I was out today and didn't get the time .
+- [3] (unknown|4ao5mt7ROeU) this is one charge that I agreed which I
+- [3] (unknown|-zyDnjozaMM) strategy videos, watching psychology
+- [3] (learntradingwithkb|iPENa8DImjA) The day our psychology gets spoiled, you will make huge losses, so keep your capital as much as you started with.
+- [3] (unknown|LuBY5yAVUf4) margins in the business, patience can
+- [3] (wisetrader2020|iPodUJAgxMM) You just have to maintain this discipline.
+- [3] (wisetrader2020|iPodUJAgxMM) You just have to maintain this discipline.
+- [3] (POWEROFSTOCKSBySubasish|iTaSZyikwKk) Trading Psychology | POWEROFSTOCKSBySubasish
+- [3] (tradehunter458|ifDuHDbk51I) Which means no emotions, no fear, no greed, no feelings.
+- [3] (tradehunter458|ihpZKvzy8sU) Sir, ever since I joined your live sessions, I’ve developed patience.
+- [3] (tradehunter458|ijgo0nzkIQw) Sometimes you have to show patience in a trade.
+- [3] (tradehunter458|4eznNWG579M) You will have to bring this patience.
+- [3] (intradayartist|iqc2UFZh5qA) What matters is that you followed your plan, and this discipline is what surely makes you a profitable trader in the future.
+- [3] (unknown|irUWg2ZIfYw) The second thing is, I would say, is discipline is, you know, good traders just tend to be very disciplined.
+- [3] (unknown|irUWg2ZIfYw) So the market is just waiting that the day you fail money management, the day you fail psychology
+- [3] (unknown|iznk5pCkc1c) it is more about being more disciplined
+- [3] (unknown|j-TOQyqbwRA) So Warren Buffett says be fearful
+- [3] (unknown|MLrMJ7rlL4U) This fear of losing it leads to
+- [3] (unknown|j9_qGFZz2nw) that is the trading psychology that
+- [3] (ShankysTrading|B6605nvBcFw) What to Do in a Volatile Market 📊 | Risk, Discipline & Smart Decisions | ShankysTrading
+- [3] (unknown|MLrMJ7rlL4U) will become easier because you will overcome the fear of loss.
+- [3] (Trader_camohit|MdZnZpfZXMw) There are two types of losses, as I have told you in many trading psychology videos.
+- [3] (unknown|-zyDnjozaMM) able to stay disciplined to our plans
+- [3] (Quantsapp|BLMc0CgBSvM) They are going to feel that fear, right?
+- [3] (wisetrader2020|NI1DgTxYq1Y) So, it's a simple set of rules and discipline.
+- [3] (wisetrader2020|NI1DgTxYq1Y) So, it's a daily thing, but you guys need to maintain your own discipline.
+- [3] (unknown|-zyDnjozaMM) relentlessly and they stay disciplined
+- [3] (unknown|Biw860W1V84) the strike, which is the pre-agreed
+- [3] (unknown|1EZM0Ax7l3E) fear of losses, due to which they
+- [3] (POWEROFSTOCKSBySubasish|O6eDOFLersc) or taking unnecessary trade or overtrade
+- [3] (unknown|1EZM0Ax7l3E) a period of time with good discipline.
+- [3] (unknown|-zyDnjozaMM) stay disciplined to the plans that they
+- [3] (unknown|OIXvIvDl2fM) psychology in order to stay disciplined
+- [3] (unknown|OIXvIvDl2fM) your emotions and trading psychology and
+- [3] (unknown|OIXvIvDl2fM) trading psychology back testing having a
+- [3] (unknown|OIXvIvDl2fM) with my trading psychology at the
+- [3] (unknown|OIXvIvDl2fM) me how to have good trading psychology
+- [3] (unknown|1EZM0Ax7l3E) game of greed, FOMO, and fear, success
+- [3] (unknown|ON662PviV8w) you have the patience to understand the
+- [3] (unknown|ON662PviV8w) rules, and the right discipline.
+- [3] (wisetrader2020|OmXS4xvcscE) There is no fear of recession on the job front.
+- [3] (SEBIRegisteredNanditaRai|PaLmkc7iV18) This is a sign of revenge trading.
+- [3] (ThetaGainers|5DaOlrB0eDk) People come here out of greed so much that there is so much talk about Futures and Options today that even the government has gotten involved, thinking, no, what should we do with F&O?
+- [3] (wisetrader2020|CuZrd9Fuw_Y) What's the psychology behind this?
+- [3] (unknown|QYKqZQXTaOA) quantum fears, they would have been
+- [3] (unknown|D0tzaY_6OBA) the uh news that we've seen is fear,
+- [3] (unknown|D0tzaY_6OBA) to do with uh some of the fear,
+- [3] (wisetrader2020|5YQIC_WKVlA) Time and patience, these are the things that will work on the bullish side, right?
+- [3] (unknown|D0tzaY_6OBA) goes back to the AI and quantum fears.
+- [3] (unknown|1UZ-_nwjSDY) psychology and your heart that whatever
+- [3] (unknown|-zyDnjozaMM) more disciplined, not falling into our
+- [3] (wisetrader2020|QvbTSnyZLXw) The only discipline required is this.
+- [3] (SEBIRegisteredNanditaRai|R0OWVSE_Dzc) With Order Flow, Market Profile, and Volume Profile concepts, strategy building, and trading psychology are also part of the course, you see.
+- [3] (intradayartist|00-35428NKA) Trading me sabse bada edge — Discipline❤️✅️#trading | intradayartist
+- [3] (tradehunter458|R2Z8-RkPEMo) Trading psychology is a very vast topic.
+- [3] (intradayartist|RC32ci-2Crg) lekin discipline zaroor jeet gaya.
+- [3] (TheChartistt|DfdTthc_PyE) | Trading Psychology | TheChartistt
+- [3] (BeingTraderOfficial|RFsAdszLMUU) 😨 #TradingPsychology #Overtrading #StockMarket | BeingTraderOfficial
+- [3] (TradingwithGroww|DpSfQju9zVg) | Trading Psychology | Loss Recovery | TradingwithGroww
+- [3] (BeingTraderOfficial|RLp2TBNUQ0c) To follow all this, self-control and self-discipline are essential.
+- [3] (unknown|E-TFgPHwqEk) discipline, and people are paying their
+- [3] (BeingTraderOfficial|E28f3n0XvTw) You have to work hard, dedicate time, and have patience.
+- [3] (unknown|E2gWlbLW7HM) has mentioned about the merchant's greed and desire for robbery.
+- [3] (tradehunter458|RpggteQRTBk) There's just no patience, brother.
+- [3] (ThetaGainers|S-5ilPPNhLw) Watch the video carefully and with patience.
+- [3] (unknown|1zblK_4Y6XY) human psychology with money, right?
+- [3] (TradingwithGroww|SO1PEL52H2k) | How Can I Improve My Psychology in Trading?
+- [3] (unknown|1zblK_4Y6XY) the collective psychology of our
+- [3] (SEBIRegisteredNanditaRai|Em3mTBEr4X4) Where I teach you proper detailed technical analysis from very basic to advanced structures with order flow, market profile, volume profile, trading psychology, and strategy building too.
+- [3] (unknown|SszU70l_3Ew) with fear, a psychological impact was
+- [3] (unknown|22b2TTRZnr0) discipline enough to the strategy to let
+- [3] (tradehunter458|63wyIY-xQKo) So what news does is, it creates fear, right.
+- [3] (SEBIRegisteredNanditaRai|TE46vids0ZU) You will learn step-by-step from the very basics to advanced, from foundation to advanced, with order flow, market profile, volume profile, and trading psychology; I teach everything practically.
+- [3] (Quantsapp|TdAAky2eCbQ) What is the psychology behind this?
+- [3] (unknown|6M9iZQs-NjM) again, people must be feeling fearful
+- [3] (BeingTraderOfficial|UPSwKFUE2vI) This is what psychology is, guys, and there is no big rocket science behind it, nothing deep or complex at all.
+- [3] (unknown|FgCKESB92S4) properly By being more disciplined By looking at
+- [3] (wisetrader2020|UUYVE8lg7Mc) Those who have patience will stay.
+- [3] (unknown|FgCKESB92S4) fear of a job loss might be there
+- [3] (unknown|UW8ZYTm__cM) rise, the fear factor is rising.
+- [3] (thetraderoomsss|UuIC8EiVfWI) To reach this point, you must have discipline.
+- [3] (unknown|UuSFGB9qdKg) couple psych psychology videos.
+- [3] (learnwithmishan|0FpiLOl7Kjk) The more India VIX rises, the more fear there is in the market of a decline.
+- [3] (unknown|GYG3SugWz1I) for yesterday's fear and today's rise,
+- [3] (unknown|XO5hPtwVh6s) trade deal though has been agreed upon
+- [3] (unknown|HEKs61EK-5Y) times of uncertainty, fear, volatility,
+- [3] (wisetrader2020|7Xfk6lOCy6g) said to make crypto, yes, meaning this is fear-based selling, it should be bought.
+- [3] (unknown|YGfmRrF33d4) had, this has now raised the fears of
+- [3] (unknown|YLxzHjcUisg) many times they have more patience I'm
+- [3] (ThetaGainers|Hb59474DxE4) went upward and what we feared was that What is the market unable to clear?
+- [3] (unknown|HhP-NV-Ea9A) of fear has been created in the world
+- [3] (wisetrader2020|-GRV_dAKnX8) With discipline, professionally, and staying optimistic that yes, the move will come .
+- [3] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) Whoever is serious, whoever is serious about their trading journey, who wants to learn technical analysis combined with order flow, market profile, volume profile, and who wants to learn trading psychology because they struggle with fear, greed, overtrading, or revenge trading.
+- [3] (NiftyLivewithVivek|Yn5wiCcbU04) Whether you call it greed or patience.
+- [3] (unknown|I2VKxnyDF30) trades with good discipline and let your
+- [3] (hiteshnanwanilive|7qmBkkqNlD4) Wait, have some patience, brother.
+- [3] (wisetrader2020|ZlSMGX05fsw) Yes, as a discipline, it should be done, right?
+- [3] (wisetrader2020|ZlSMGX05fsw) This is a good discipline of reversal writing trade.
+- [3] (wisetrader2020|I9li7ReuamQ) Ultimately, all the fear-based buying that has happened should show a full V-shaped recovery.
+- [3] (wisetrader2020|ZrOrtfJO3jE) What is the definition of discipline?
+- [3] (unknown|0HRbnA4aYnk) your courage, conviction and discipline, confidence and conviction come from backtesting and seeing that this works.
+- [3] (Trader_camohit|Zrjc0OQGHxM) The main reason is that you don't know how to do it, you don't have a setup, you aren't accepting losses, you are overtrading, revenge trading, and not focusing on learning at all.
+- [3] (unknown|7voYkLm6E4k) investor mostly fear in hindsight
+- [3] (unknown|7voYkLm6E4k) under extreme pressure or fear or greed
+- [3] (TheChartistt|IUMvl2OGcno) trading psychology from real trader | TheChartistt
+- [3] (unknown|8Cl28ZBOtWg) day for fear that they don't have
+- [3] (unknown|0HRbnA4aYnk) you get into psychology — go out, come in, right — and getting past that.
+- [3] (unknown|8Cl28ZBOtWg) think in large part because of fear that
+- [3] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) So, this stress in trading leads to trader becoming anxious and fearful.
+- [3] (THEOPTIONSCHOOLofficial|_hXQ9sby6ZE) You have to wait with lot of patience and as the market moves, we need to incorporate the changes in the trade.
+- [3] (unknown|IcUayA5zw_s) agreed to pull down the offending
+- [3] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) So yes, the biggest indicator is patience and discipline.
+- [3] (tradehunter458|37NPjXISkxE) You can only become strong in psychology once you have a psychological breakdown .
+- [3] (unknown|Ihy9MECQ0ew) uh the market will have some fear that
+- [3] (TradingwithGroww|_tdjvOptISs) the psychology of swing trading | Trader's Table Ep.
+- [3] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) Yes मैम, there is an atmosphere of fear.
+- [3] (tradehunter458|_xeVnwH8SRo) You need patience, right, patience.
+- [3] (tradehunter458|a7A2jmdwlqg) Welcome, and thank you for having patience.
+- [3] (BeingTraderOfficial|aFILv7ZTsbM) The fifth is that you lack patience.
+- [3] (BeingTraderOfficial|aFILv7ZTsbM) The reason is that deep down, they have a fear of incurring losses.
+- [3] (BeingTraderOfficial|aFILv7ZTsbM) Why does fear happen, brother ?
+- [3] (POWEROFSTOCKSBySubasish|3dIpwvmmrxM) Trading Psychology | Why Normal Doesn’t Make Profits
+- [3] (unknown|0HRbnA4aYnk) for psychology — I once saw, oh, this strike, this week's, should have sold, by
+- [3] (wisetrader2020|8gHH1cjCNAs) This is a major fear for the market.
+- [3] (wisetrader2020|b-rCeLUwOLs) Today, I also sent a voice note in that new group about what rules and discipline intraday traders need to follow.
+- [3] (wisetrader2020|b-rCeLUwOLs) Today I have explained all the rules and discipline.
+- [3] (unknown|b0sofgWSPdw) There is no such greed, I do not have any paid service, all my services are free.
+- [3] (SEBIRegisteredNanditaRai|b3g-xwLtjns) The fifth module is on trading psychology.
+- [3] (unknown|bU5JOxb5TPg) discipline est l'une des choses les
+- [3] (wisetrader2020|J-ApLa2ksk4) The point is that only those with patience and mental strength will be able to survive in this market.
+- [3] (tradehunter458|bWbsg69FlDw) You are not watching with enough patience.
+- [3] (TradingwithGroww|8oQUMnMGnQU) What is revenge trading?📈 #trader #trading #viral #stocks #stockmarket | TradingwithGroww
+- [3] (wisetrader2020|J71Fg2dXpd8) That too with discipline, right?
+- [3] (tradehunter458|bmMcFV0Z_UA) The biggest strategy in trading is discipline.
+- [3] (unknown|bmQ_q7VKm2k) that discipline of investing uh
+- [3] (unknown|bmQ_q7VKm2k) investment routine, a very disciplined
+- [3] (unknown|3tXRyoidAxw) the patience to wait for buyers to start
+- [3] (tradehunter458|JLhtqmvl2o0) You'll have to wait with that much patience for the trade.
+- [3] (POWEROFSTOCKSBySubasish|-KOHTqZ9GR4) We will learn a bit about the psychology of option selling
+- [3] (tradehunter458|cA8a43df1Oc) The real strategy is discipline and bias.
+- [3] (intradayartist|JfM09XGadxc) bhai dekhlo kitna patience lagta hai is market me☹️#trading | intradayartist
+- [3] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) Yes, you told me, you discussed in the live session that you have a psychology issue.
+- [3] (tradehunter458|3xZiR7f7H_E) To master psychology, which is the most important point, this is Once Up on Wall Street.
+- [3] (tradehunter458|Jp2jU1BnjDU) Trading psychology is a very huge topic.
+- [3] (unknown|K3FV36YHdRk) fear because that trade is fluctuating
+- [3] (tradehunter458|0t1-E-341sg) This is what is called patience, Ayush brother.
+- [3] (learntradingwithkb|K5w2_yX63WU) So what happens in this case is that the psychology of the option buyer.
+- [3] (unknown|-DHozAiLTBg) to an hour, you will be disciplined.
+- [3] (SEBIRegisteredNanditaRai|e4uKDU_TT7A) Uncertainty is killing my psychology, what to do?
+- [3] (wisetrader2020|9Lfkl7Rqv8E) You will learn how to do position sizing with discipline.
+- [3] (tradehunter458|e8odR2JxwAs) You have to keep patience in two things.
+- [3] (tradehunter458|K96i_UFh6ls) Yes, you'll need to practice a little to build your psychology.
+- [3] (tradehunter458|K96i_UFh6ls) The most important thing in psychology is what happens to you (homo), or what you do.
+- [3] (BeingTraderOfficial|eEEQU41C4QM) You must not overtrade in the market; the logic for just two trades is simple.
+- [3] (BeingTraderOfficial|eEEQU41C4QM) Whether you have self-discipline or not .
+- [3] (unknown|KCFC_hz_dqQ) blueprint religiously in a disciplined
+- [3] (hiteshnanwanilive|eZmtdyIwnJI) The psychology course was just an introduction.
+- [3] (unknown|KnGweRCmB3Y) taking any revenge, without being angry
+- [3] (unknown|KnGweRCmB3Y) allowed because demo traders don't fear
+- [3] (unknown|fUzFfXTImN0) helps you make money is your discipline
+- [3] (unknown|fmLqRceJaYU) be disciplined and I have to be
+- [3] (unknown|fmLqRceJaYU) to introduce is going to be psychology.
+- [3] (unknown|fmLqRceJaYU) trading with psychology or building your
+- [3] (unknown|fmLqRceJaYU) with discipline working on those good
+- [3] (unknown|fmLqRceJaYU) to stick to our good psychology to not
+- [3] (unknown|fmLqRceJaYU) without psychology and without a risk
+- [3] (unknown|gou9lkzHaC0) disciplined manager versus a big
+- [3] (unknown|gou9lkzHaC0) which kind of patience the group's money
+- [3] (unknown|LV8WyMx84jQ) whenever we're trying to decrease fear
+- [3] (unknown|LV8WyMx84jQ) now that fear is decreasing and as that
+- [3] (unknown|LV8WyMx84jQ) fear and uncertainty that you have
+- [3] (unknown|LV8WyMx84jQ) decrease the uncertainty and fear that
+- [3] (THEOPTIONSCHOOLofficial|h4PLqZgNa8w) time because every month there is a fear
+- [3] (unknown|h9mdsmZLoeM) very disciplined about paying your
+- [3] (unknown|hBnD6T1M4w8) psychology literally just means sticking
+- [3] (unknown|LV8WyMx84jQ) patience throughout that time I've also
+- [3] (unknown|hBnD6T1M4w8) psychology is the biggest and best thing
+- [3] (unknown|hBnD6T1M4w8) like, okay, it's like psychology isn't
+- [3] (unknown|hBnD6T1M4w8) you technically have good psychology.
+- [3] (unknown|LV8WyMx84jQ) you're letting greed and that Rush of
+- [3] (unknown|hBnD6T1M4w8) psychology be better about trading.
+- [3] (unknown|LV8WyMx84jQ) strategies that is because of greed and
+- [3] (unknown|hBnD6T1M4w8) psychology was like a huge thing in
+- [3] (unknown|LV8WyMx84jQ) teach you how to control greed and fear
+- [3] (unknown|LV8WyMx84jQ) someone that has discipline to adopt the
+- [3] (NiftyLivewithVivek|hLtDunN4MZ8) The entry was made with patience; there was some risk, but we got the reward for the risk.
+- [3] (unknown|LhRuq9AcxzE) oversold conditions, the historic fear
+- [3] (unknown|i1NCu96rIRc) to erase years of disciplined saving.
+- [3] (hiteshnanwanilive|i4xPC0U52gA) We will take another trade, brother, just have a little patience.
+- [3] (unknown|-zyDnjozaMM) we also need to have the discipline
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Please get me the psychology course.
+- [3] (unknown|4ao5mt7ROeU) agreed to this and that is why this
+- [3] (hiteshnanwanilive|i4xPC0U52gA) The psychology will definitely be fixed with the psychology course.
+- [3] (hiteshnanwanilive|i4xPC0U52gA) That psychology course is very powerful, brother.
+- [3] (unknown|4ao5mt7ROeU) agreed to this and the other party has
+- [3] (hiteshnanwanilive|i4xPC0U52gA) Your psychology course changed my life.
+- [3] (tradehunter458|Lozv96_k5Q8) What is the importance of patience?
+- [3] (wisetrader2020|0xO97be5IyE) To show the fear of hell, to show the temptation of heaven.
+- [3] (unknown|Ly4-qEkN7BY) the project with agreed quality at a
+- [3] (unknown|AiXDt2S_4nk) patience to read Hindi and understand it.
+- [3] (unknown|-zyDnjozaMM) and sometimes being disciplined and
+- [3] (tradehunter458|ijgo0nzkIQw) Yes, yes, Omi brother, Indian market, it’s been a whole year and haven't made money, so this is a patience game, brother.
+- [3] (learnwithmishan|MISKapK9nuM) You tend to overtrade a little because, obviously, it's a starter kit where overtrading just happens.
+- [3] (intradayartist|iqc2UFZh5qA) You can see my patience and discipline.
+- [3] (learnwithmishan|MISKapK9nuM) You just need to be disciplined.
+- [3] (unknown|-DHozAiLTBg) undisciplined." I haven't been able to
+- [3] (unknown|j-TOQyqbwRA) your discipline just on the fly you know
+- [3] (unknown|MLrMJ7rlL4U) walking with discipline will not fill water.

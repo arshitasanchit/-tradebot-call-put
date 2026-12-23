@@ -1,0 +1,36 @@
+name: yt_sync (YouTube ka Chuma - auto)
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # daily 04:30 UTC
+  workflow_dispatch: {}      # manual button bhi
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yt_sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run incremental sync
+        run: python3 harness/yt_sync.py
+      - name: Commit new corpus
+        run: |
+          git config user.name "yt-sync-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add harness/data/yt_corpus/
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "yt_sync auto: corpus update $(date -u +%F)"
+            git push
+          fi

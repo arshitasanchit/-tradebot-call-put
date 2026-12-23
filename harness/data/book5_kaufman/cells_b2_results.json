@@ -1,0 +1,42 @@
+{
+ "batch": "b2",
+ "created": "2026-12-08",
+ "ilaj_k5b1": {
+  "trigger": "2b-BAKE-BAR-EVERY-PAGE: Kaufman CH2 p118-119 seekh 'system-test kurtosis >7-8 = overfit suspicion' applied to official result -> measured trade-pnl excess kurtosis 40.84 (daily-pnl 17.57) = TRIGGERED",
+  "wheel_1_cause_chain": [
+   "Anatomy: top-5 winners = 80% of net, top-10 = 98%, top-3 = 65%; max win +2105 vs max loss -142 (14.8:1); 60 winners avg +114.6 vs 41 losers avg -16.4 (7:1); median +0.41 vs mean +61.42",
+   "Kaufman's overfit SIGNATURE = 'overwhelming number of profitable trades of SIMILAR SIZE' \u2014 our shape is the OPPOSITE (few huge winners + many tiny premium harvests). High kurtosis here = winner-takes-most fat right tail = the natural trend-with-capped-risk shape Kaufman himself draws at p109 (wheat distribution analogy)",
+   "Cause-of-cause 1: T6 INSTRUMENT-CLASS x T1 PATH-ARCHITECTURE \u2014 8x-leveraged premium harvesting (many small) + let-winners-run captures (few large) is the CONSCIOUS design; losses capped at -142 = risk layer working",
+   "Cause-of-cause 2: T2 SAMPLE-STRUCTURE \u2014 n=101 window: kurtosis estimate dominated by top 1-3 trades; rule designed for fully-invested DAILY returns of long samples",
+   "TERMINAL CAUSE: not a curve-fit signature (anatomy cleared) BUT rule stays live as MONITOR \u2014 window changes can flip the anatomy"
+  ],
+  "wheel_2_seekh": [
+   "SEEKH-1 (process, non-engine): Kaufman kurtosis-overfit screen is now a STANDING REPORTING METRIC \u2014 every official run reports trade-pnl skew + excess kurtosis; red flag only when kurtosis>7-8 AND similar-size-winner clustering (Kaufman's actual signature), not fat-right-tail alone",
+   "SEEKH-2: moments beyond variance need 10x+ samples (T2 re-confirmation #4: exp204/215/221/K5-A1b/b2-V4)",
+   "SEEKH-3: engine gate on kurtosis would be unfavourable-forced (cutting the few big winners = killing the edge) = hankar = BANNED; stays at reporting level"
+  ],
+  "terminal_class": "T2 SAMPLE-STRUCTURE x (T1+T6 payoff architecture) \u2014 VERIFIED-ALIGNED + standing monitor, 0 engine change, 0 bake",
+  "favours": {
+   "new_favourable_cures": 0,
+   "hankar_bakes": 0
+  }
+ },
+ "k5b2_markov": {
+  "p_up_given_up": 0.55,
+  "p_up_given_down": 0.569,
+  "stationary": 0.5587,
+  "verdict": "PROVEN-NO-EDGE market-level (reversal-leaning, no separator)"
+ },
+ "k5b3_spy_moments": {
+  "skew": -0.467,
+  "excess_kurt": 7.259,
+  "verdict": "T4 fat-tails confirm"
+ },
+ "k5b4_sample_error": {
+  "n": 101,
+  "err_pct": 10.0,
+  "verdict": "T2 CONFIRMED"
+ },
+ "bakes": 0,
+ "engine_changes": 0
+}

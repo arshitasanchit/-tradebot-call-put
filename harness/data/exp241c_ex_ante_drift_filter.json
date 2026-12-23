@@ -1,0 +1,34 @@
+{
+ "exp": "exp241c_ex_ante_drift_filter",
+ "user_order": "aisa indicator banao ki missed andha-wins bina loss pakde jayein",
+ "test": "EX-ANTE intraday drift at entry (entry-bar close vs day-open — jo entry ke waqt DIKHTA hai, close pe nahi) — last untested separator on 21,205 missed trades",
+ "results": {
+  "winners_vs_losers_at_entry": {
+   "avg_drift": "+0.022% vs +0.026% (IDENTICAL)",
+   "side_aligned": "50.0% vs 44.9% (coin-flip)",
+   "big_drift_rate": "27.4% vs 26.9%"
+  },
+  "filter_screens": [
+   {
+    "|drift|>=0.3 aligned": "nW 2418 / nL 2082, net +516.08 (4,500 trades me +0.11/trade = noise)",
+    "win%": 53.7
+   },
+   {
+    "|drift|>=0.5": "net +57.58"
+   },
+   {
+    "|drift|>=0.8": "net -165.02"
+   },
+   {
+    "|drift|>=1.0": "net -283.77"
+   }
+  ],
+  "monotonicity": "NON-MONOTONE (0.3 -> 1.0 pehle behtar phir worse) = knife-edge noise, separator nahi"
+ },
+ "verdict": "EX-ANTE SEPARATOR = ZERO (final stone). Entry-time pe missed-wins aur missed-losers indistinguishable (50/50 drift-align, same magnitude profile). Day-drift reasoning post-hoc hai (close pe confirm). 'Win-only, no-loss' capture mathematically impossible — mirror structure. Koi indicator nahi ban sakta; jo structured part harvestable tha wo engine already karta hai (crisis-harvester + fade/orb/opbelow designed-edges). Mirror #21 + 34th selection-confirm ka mechanism-proof complete.",
+ "baseline": {
+  "official": "22t +5812.00/77.3%/-17.19",
+  "ten_y": "522t +18,112.26",
+  "tests": 130
+ }
+}

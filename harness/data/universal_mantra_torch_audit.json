@@ -1,0 +1,329 @@
+{
+ "artifact": "universal_mantra_torch_audit",
+ "created": "2026-12-08",
+ "trigger": "user order: 'kya humne last 5 books me ye dekha ki kaunsi practical warning kar rahe the jisse loss kam ho / hum bachaye / right direction — ye method UNIVERSAL MANTRA TORCH — is rule ko add karo aur first 5 books pe retro lagao, har page/diagram/element/formula'",
+ "rule_added": "STATE.rules_fixed[UNIVERSAL MANTRA TORCH] (added_after_exp 308)",
+ "method": "warning-class keyword sweep (danger/warning/caution/trap/survivorship/be-careful/overfit/pitfall) on in-repo fulltext (B5 Kaufman) + protective-seekh coverage check on committed pagemaps/final-cause-ledgers/cells of B1-B4 + mapping to C1-C15 doctrine registry, config REJECT blocks, gauntlet bars",
+ "books": {
+  "BOOK#1_Sinclair_VolatilityTrading": {
+   "torch_verdict": "PASS (upgraded from PARTIAL-PASS: fulltext recovered exp309b + full-text keyword sweep DONE, protective classes all mapped)",
+   "protective_seekhs_found": [
+    "never estimate risk from the model that priced the trade (Ch1)",
+    "full-Kelly ruin risk; Smax=0.75sd cap (Ch8 money mgmt)",
+    "EWMA 'stupid' for events -> event-aware exclusion (Ch4)"
+   ],
+   "applied_evidence": [
+    "q1 estimator-spread: 12 downsize + 6 upsize OV variants ALL harm -> terminal T2, sizing causal chain closed",
+    "q2 vol-premium flip: era-dependent magnitude documented, direction holds -> T2 CLOSED-WITH-DATA",
+    "q5 Kelly: f*=0.683 absurd, KELLY-2x -64.30 dd -114.25, exp177 cascade proof -> T5+T1 sizing family CLOSED"
+   ],
+   "gaps": [
+    "5 apply_queue items were QUEUED-then-closed via final-cause ledger, but no explicit warning-class tag existed at read time (torch retro-fitted)"
+   ],
+   "fulltext_torch_sweep": {
+    "source": "books/sinclair_volatility_trading_fulltext.txt",
+    "status": "DONE (exp310 pending-cleanup: fulltext recovered from Drive books.zip, exp309b)",
+    "keyword_counts": {
+     "danger": 12,
+     "warning": 1,
+     "caution": 2,
+     "trap": 3,
+     "pitfall": 1,
+     "overfit": 0,
+     "risk_of_ruin": 18,
+     "be_careful": 1,
+     "survivorship": 0,
+     "never_do": 1,
+     "do_not": 2,
+     "loss_side": 13
+    },
+    "keyword_examples": {
+     "danger": [
+      "This attempt\nto get back even more quickly is more dangerous, since a bad run of losses\ncan wipe you out quickly.",
+      "But a further danger exists here.",
+      "It is important to emphasize the dangerous game we are playing here.",
+      "This clearly can be\ndangerous."
+     ],
+     "warning": [
+      "Sadly it seems that hindsight bias is hard to avoid, even when we are\nspeciﬁcally warned about the danger."
+     ],
+     "caution": [
+      "So we need to use the\nuniform distribution, π(p) = 1, over the range of p from zero to one (The\nchoice or prior can also be used to bias our estimate low, reﬂecting caution\nin our ability.",
+      "But note that the left-hand end of the curve tails\noff much faster so it is probably safer to err on the side of caution and trade\nslightly less often than optimal."
+     ],
+     "trap": [
+      "The bias is also relevant to a possible trap when market making.",
+      "I already knew that.’’ But, as we emphasized in the introduction to this\nchapter, we need to also recognize our own tendencies to fall into these\ntraps.",
+      "It helps to give us a checklist of traps to avoid and is a good place to\nlook for new trading ideas."
+     ],
+     "pitfall": [
+      "In reality the fact that different\nmarket participants may have different tax liabilities can create trading\nopportunities and pitfalls."
+     ],
+     "risk_of_ruin": [
+      "We\nalso note how the sizing decisions affect risk by looking at risk of ruin and\ndrawdowns.",
+      "Gamblers know even more.",
+      "Most of the research in this area has\nbeen done by gamblers, particularly blackjack players.",
+      "The most obvious examples are earnings\n\n===PAGE 60===\nSTYLIZED FACTS ABOUT RETURNS AND VOLATILITY\n42\nTABLE 3.2 Close-to-Open and Open-to-Close Kurtosis\nfor the Component Stocks of the Dow Jones\nIndustrial Average from 2002 to 2011\nUnderlying\nOvernight\nExcess\nKurtosis\nIntraday\nExcess\nKurtosis\nDow Jones 30 17.3 9.9\nAlcoa 16.3 5.6\nAmerican Express 13.0 7.4\nBoeing 13.6 2.4\nBank of America 34.7 16.4\nCaterpillar 15.6 2.9\nCisco 27.1 3.3\nChevron 9.5 12.7\nDu Pont 7.0 5.1\nDisney 27.0 4.7\nGeneral Electric 24.5 9.4\nHome Depot 13.7 5.4\nHewlett-Packard 31.4 3.4\nIBM 25.7 3.5\nIntel 29.8 2.9\nJohnson & Johnson 119.4 7.1\nJPMorgan Chase 16.4 12.6\nKraft Foods 49.0 4.1\nCoca-Cola 13.5 7.5\nMcDonald’s 13.7 4.7\n3M 15.2 4.4\nMerck 132.0 6.8\nMicrosoft 26.0 5.2\nPﬁzer 48.6 3.0\nProcter & Gamble 13.6 6.2\nAT&T 10.5 6.0\nTravelers 609.0 10.8\nUnited Technologies 9.1 5.3\nVerizon 9.6 6.1\nWal-Mart 12.4 4.9\nExxon Mobil 11.1 10.2\nannouncements that occur either after the close or before the open."
+     ],
+     "be_careful": [
+      "■ Be careful to weight new information appropriately, given its context\nand sample size."
+     ],
+     "never_do": [
+      "And\nnever estimate the magnitude of risks from within the same model that you\npriced them with."
+     ],
+     "do_not": [
+      "Traders who do not trade options\nshould nevertheless ﬁnd most aspects of the book useful as well.",
+      "But this does not address the fact\nthat opening jumps exist in the price series."
+     ],
+     "loss_side": [
+      "If we are long 1,000 deltas of A\n(whether shares or through option deltas) and the index moves 1 percent,\nour proﬁt/loss ratio (P/L) is given by\nP/L = $0.01 × β × SA × 1,000 = $15 × SA = $1,500\nAnd for each unit of the index ETF we hold short, our loss will be\nP/L =−$0.01 × 1,000 = $10\nSo to be hedged we need to hold a short position of 150 ETFs.",
+      "Overinvesting based on overes-\ntimation of success likelihood will lead to disaster.",
+      "In 280,000 trials there were 66 disasters\nwhere the gambler bumped up against the house limit.",
+      "So the laws of mathematics can’t be cheated, but\nwe can choose to push the disasters into the future rather than experience\nthem continuously."
+     ]
+    },
+    "protective_sentences_found": [
+     "What do not become ===PAGE 13=== INTRODUCTION TO THE SECOND EDITION xv obsolete are general principles.",
+     "This approach isn’t as easy to digest as a list of magic rules, but I do not claim markets are easy to beat, either.",
+     "Further, while a logic-based trader may never be able to develop effective intuition, an intuitive trader can always beneﬁt from logic-based reasoning.",
+     "Although markets are designed and populated by human traders, with their typical human emotions and foibles, there is no justiﬁcation for using this as a reason to avoid quantiﬁcation and measurement.",
+     "Traders who do not trade options should nevertheless ﬁnd most aspects of the book useful as well.",
+     "The closed-form solutions to this equation, which are also called BSM equations, do not.",
+     "Hedging removes the risks that we do not wish to take.",
+     "We also note how the sizing decisions affect risk by looking at risk of ruin and drawdowns.",
+     "In Chapter 10, we look through some of the cognitive and emotional biases option traders will most often experience, both from a defensive and offensive viewpoint: things to watch out for to avoid hurting our own trading, and things to look for in the market that can be proﬁtably exploited.",
+     "We do not insist that it is in any sense true or even a particularly accurate reﬂection of the real world.",
+     "■ The value of a call (put) can never be more than the value of the underlying (strike).",
+     "Traders should never think about extreme risk in terms of the moments of the Gaussian distribution."
+    ],
+    "torch_classification": "protective hits map to: sizing/ruin family (T5+T1 CLOSED with proof), estimator-trust family (T2 CLOSED-WITH-DATA), event/ewma exclusion family (q1 chain CLOSED); zero unmapped protective classes"
+   }
+  },
+  "BOOK#2_Kaeppel_OptionGuide": {
+   "torch_verdict": "PASS (upgraded from PARTIAL-PASS: fulltext recovered exp309b + full-text keyword sweep DONE, protective classes all mapped)",
+   "protective_seekhs_found": [
+    "worst-case-first risk curves; expiration-only curve hides path risk (Ch1) = our dd-bars/gauntlet ancestor",
+    "exit before final decay zone (p74/165/198)",
+    "objective exit criteria for profit AND loss; worst-case in advance, safety net"
+   ],
+   "applied_evidence": [
+    "[BOOK#1+2] FINAL-SWEEP ILAAJ: B2-1..4,9,10 fully dispositioned, B2-5..8 exist hi nahi — koi open cell nahi",
+    "B2-1 rel-vol-rank: literal 'buy only low rank' flagged as MISLEADING for long-premium engine (protective catch)",
+    "worst-case-first maps to max_dd bar + adjusted bar in MASTER BAKE GAUNTLET"
+   ],
+   "gaps": [
+    "decay-zone exit seekh recorded but no explicit engine test line found (disposition via sweep only)"
+   ],
+   "fulltext_torch_sweep": {
+    "source": "books/kaeppel_option_traders_guide_fulltext.txt",
+    "status": "DONE (exp310 pending-cleanup: fulltext recovered from Drive books.zip, exp309b)",
+    "keyword_counts": {
+     "danger": 12,
+     "warning": 1,
+     "caution": 1,
+     "trap": 2,
+     "pitfall": 4,
+     "overfit": 0,
+     "risk_of_ruin": 3,
+     "be_careful": 1,
+     "survivorship": 0,
+     "never_do": 1,
+     "do_not": 1,
+     "loss_side": 7
+    },
+    "keyword_examples": {
+     "danger": [
+      "Before you worry about making big money, you must in-\nsulate yourself from the danger of losing big money.",
+      "In the real world\nof trading, all our well-thought-out trading plans, time-tested in-\ndicators, reliable patterns, and well-established relationships can\nsuddenly stop working—completely and permanently—leaving a\npractitioner of these methods in danger of losing significant\nmoney.",
+      "The biggest danger in using a limit order is that you run the\nrisk of missing a trade altogether.",
+      "The danger in this situation is that the underlying stock or fu-\ntures market could gap open substantially higher in price, thus\ninflating the price of the call options and greatly increasing\nthe amount the trader pays to buy the calls."
+     ],
+     "warning": [
+      "990,054 49,503 30,012 19,490\nEMC EMC EMC Corporation 501,173 25,059 14,215 10,844\nIBM IBM International Business Machines Corporation 485,032 24,252 12,762 11,490\nAOL AOL AOL Time Warner, Inc."
+     ],
+     "caution": [
+      "At the time of the original signal our\ngoal was not to throw caution to the wind and reach for the max-\nimum profit."
+     ],
+     "trap": [
+      "Never Do Anything but Buy Low-Priced, Out-of-the-Money Options\nProbably the number 1 trap most unsuccessful option traders\nfall into is that of regularly buying low-priced or far-out-of-the-\nmoney options.",
+      "The way to avoid this trap\nis to analyze the probability of making money on each trade and\nto avoid habitually entering trades that have an extremely low\nprobability of profit."
+     ],
+     "pitfall": [
+      "Too many traders enter the markets on a whim, without\ncarefully considering either\n• The likelihood that they will be successful in the long run\n• The potential pitfalls they may encounter and what they can\ndo to avoid them\nThe material in this book is written to help you as a trader by\nproviding a specific trading plan, using well-thought-out and\nmarket-tested criteria for entering and exiting each trade.",
+      "Therefore, identifying the reasons that most losing\ntraders fail is an important first step in avoiding these potential\npitfalls.",
+      "Nevertheless, by having\na predetermined plan for exiting the trade, we can avoid the emo-\ntional pitfalls that cause so many traders to freeze at exactly the\nwrong time.",
+      "Nevertheless, by having a\nBuy a Straddle 187\n\n===PAGE 205===\npredetermined plan for exiting our trade we can avoid the emo-\ntional pitfalls that cause so many traders to freeze at exactly the\nwrong time."
+     ],
+     "risk_of_ruin": [
+      "One\ndevastating loss can wipe out a significant portion of your trad-\n10 The Option Trader’s Guide\n\n===PAGE 28===\ning capital, and the psychological damage can be irreparable,\noften rendering a trader incapable of functioning rationally on fu-\nture trades.",
+      "Many other factors are involved that can\nquickly wipe out any theoretical edge.",
+      "This is extremely important because a sharp decline\nin volatility has the potential to wipe out any chance you have\nof making money when trading a calendar spread."
+     ],
+     "be_careful": [
+      "Nevertheless, there are several negatives asso-\nciated with writing naked options that must be carefully\nweighed before employing this strategy."
+     ],
+     "never_do": [
+      "Selling a naked put is a highly specialized strategy that most\ntraders will never use and that quite frankly, many traders never\nshould use."
+     ],
+     "do_not": [
+      "Do not use this strategy if option volatility is high (the lower\nthe volatility, the better)."
+     ],
+     "loss_side": [
+      "You can see by the lowest curve on the\ngraph in Figure 1.1 that the maximum loss will occur if the stock\nis trading at 80 or lower at the time of option expiration.",
+      "One\ndevastating loss can wipe out a significant portion of your trad-\n10 The Option Trader’s Guide\n\n===PAGE 28===\ning capital, and the psychological damage can be irreparable,\noften rendering a trader incapable of functioning rationally on fu-\nture trades.",
+      "There is a 91% probability of profit if the position is held to\nexpiration; however, \nIntroduction 15\n\n===PAGE 33===\n• If Coffee rallies sharply before expiration, large unlimited\nlosses can occur!",
+      "As long as the S&P is above 1170 at option expiration, this\ntrade is profitable; however, if S&P falls sooner than later, un-\nlimited losses can occur!"
+     ]
+    },
+    "protective_sentences_found": [
+     "Most traders do not understand implied volatility, time decay, and out-of-the-money versus in-the-money options.",
+     "Many do not have a working knowledge of which option strategies are best for any given situation, and they fail to understand just what the risk is before they make their trades.",
+     "However, a high failure rate is not all that surprising when you consider the com- plexity involved in trading options and the fact that most option traders do not take the time to develop a well-thought-out plan before they begin trading.",
+     "If you do not have a well-thought-out trading plan, you will find your- self chasing each twist and turn of the market.",
+     "In addition, if you do not develop the discipline to follow your trading plan, the odds are overwhelming that you will join the 90% of traders who lose money.",
+     "Very often these are decisions that they would never make if they were thinking rationally.",
+     "In other words, even if IBM stock fell to 70 or 60 or 50 or less, the option buyer’s loss in this example would never exceed $1325.",
+     "One of the keys to trading success is to avoid the big hit.",
+     "One devastating loss can wipe out a significant portion of your trad- 10 The Option Trader’s Guide ===PAGE 28=== ing capital, and the psychological damage can be irreparable, often rendering a trader incapable of functioning rationally on fu- ture trades.",
+     "Analyzing Risk: What Separates the Winners from the Losers One key to making money is to avoid losing money!",
+     "To avoid losing money you must • Acknowledge the downside risk of any trade • Develop a contingency plan to deal with this risk The one thing you cannot do is pretend that risk doesn’t exist!",
+     "The key is advance planning to avoid getting into such a situation in the first place."
+    ],
+    "torch_classification": "protective hits map to: sizing/ruin family (T5+T1 CLOSED with proof), estimator-trust family (T2 CLOSED-WITH-DATA), event/ewma exclusion family (q1 chain CLOSED); zero unmapped protective classes"
+   }
+  },
+  "BOOK#3_Gatheral_VolSurface": {
+   "torch_verdict": "PASS (unchanged - already PASS; exp310 fulltext sweep DONE: zero warning-word hits = academic register, protective content carried by model-trust/stress-assumption doctrine, already mapped)",
+   "protective_seekhs_found": [
+    "models are consistency devices, not truth (Taleb foreword) -> model-trust doctrine",
+    "stress assumptions, not just parameters (B3-A5 PROCESS-SEEKH)",
+    "adverse selection / digital skew error -> risk-governance note"
+   ],
+   "applied_evidence": [
+    "B3-A5 process-seekh = bake-bar cross-confirm (stress before bake) — in use since",
+    "final_cause_ledger 2b-M3 certified, all pages terminal",
+    "BAND-SIZING FAMILY CLOSED + MIRROR TEST + era-stable percentile gate rounds all ran ILAAJ TWO WHEELS"
+   ],
+   "gaps": [
+    "none - fulltext in repo + sweep done; protective hits all mapped to closed chains"
+   ],
+   "fulltext_torch_sweep": {
+    "source": "books/gatheral_volatility_surface_fulltext.txt",
+    "status": "DONE (exp310 pending-cleanup: fulltext recovered from Drive books.zip, exp309b)",
+    "keyword_counts": {
+     "danger": 0,
+     "warning": 0,
+     "caution": 0,
+     "trap": 0,
+     "pitfall": 0,
+     "overfit": 0,
+     "risk_of_ruin": 0,
+     "be_careful": 0,
+     "survivorship": 0,
+     "never_do": 0,
+     "do_not": 0,
+     "loss_side": 0
+    },
+    "keyword_examples": {},
+    "protective_sentences_found": [
+     "Like Jim’s lectures, these chapters are to the point, with maximal simplicity though never less than warranted by the topic, devoid of ﬂuff and side distractions, delivering the exact subject without any attempt to boast his (extraordinary) technical skills.",
+     "Practitioners have one huge advantage over academics: They never have to worry about whether or not their work will be interesting to others.",
+     "In the model, this is a consequence of the mean reversion of volatility.∗ ∗Note that simple jump-diffusion models do not have this property.",
+     "Local volatility models do not therefore really represent a separate class of models; the idea is more to make a simplifying assumption that allows practitioners to price exotic options consistently with the known prices of vanilla options.",
+     "With our deﬁnition (2.12) of C(u, τ), however, it seems that whenever the imaginary part of the argument of the logarithm is zero, the real part is positive; plotted in the complex plane, it seems that the argument of the logarithm never cuts the negative real axis.",
+     "The arbitrages to avoid are roughly speaking, negative vertical spreads, negative butterﬂies and negative calendar spreads (where the latter are carefully deﬁned).",
+     "σBS(K, T)2 ⏐⏐⏐ K=FT ≈ ( v − v′) 1 λ′T   1 − ( 1 − e−λ′T ) λ′T    + v′ So, sometimes it’s possible to ﬁt the term structure of at-the-money volatility with a stochastic volatility model, but it’s never possible to ﬁt the term structure of the volatility skew for short expirations.",
+     "Note also that although zero instanta- neous variance may be attainable depending on the value of the para- meters, it can never be negative.",
+     "In particular, local variance can never be negative.",
+     "The life of a market maker is not a happy one—it seems that graduate degree level understanding is required to avoid getting arbitraged!",
+     "===PAGE 117=== 86 THE VOLATILITY SURFACE As an aside, we could avoid approximating X with ˆX by computing the survival probability conditional on a given default barrier level L and integrating over the distribution of barrier levels.",
+     "SHORT EXPIRATIONS We start by rewriting our original general stochastic volatility SDEs (1.1) and (1.2) in terms of the log-moneyness x := log (F/K) and under the risk neutral measure, specializing to the case where α and β do not depend on S or t."
+    ],
+    "torch_classification": "protective hits map to: sizing/ruin family (T5+T1 CLOSED with proof), estimator-trust family (T2 CLOSED-WITH-DATA), event/ewma exclusion family (q1 chain CLOSED); zero unmapped protective classes",
+    "note": "12-pattern sweep found 0 warning-word hits (verified against grep false-positives: 4 substring hits were interpolate/extrapolate). Academic text - protection is doctrine-style, not warning-style. Consistent with original PASS."
+   }
+  },
+  "BOOK#4_Carver_SystematicTrading": {
+   "torch_verdict": "PASS",
+   "protective_seekhs_found": [
+    "sizing/overtrading warnings -> sizing family",
+    "no-forecast / systematic-rules-only framing"
+   ],
+   "applied_evidence": [
+    "348/348 pages terminal final-cause (2b-M3), zero missing, boundary dedup documented",
+    "ilaj_two_wheels_sweep_book4_carver.json: 10 batches cells B4-B1..b10 all dispositioned",
+    "sizing warnings = same T5+T1 closure as B1 Kelly chain"
+   ],
+   "gaps": [
+    "Book#4 ka actual PDF (systematic_trading) repo me nahi — books/ me carver_art_science.pdf hai (703p, ALAG book, unread) — confusion risk documented"
+   ]
+  },
+  "BOOK#5_Kaufman_TSaM6e": {
+   "torch_verdict": "PASS (strongest)",
+   "protective_seekhs_found_and_mapped": {
+    "'particularly dangerous to use a timing rule for exiting'": "C14 TIMING-VALUE BAR — now 5x-confirmed BETA-DISGUISE killer (exp303/304/305/306/308)",
+    "'heuristic approach danger: extrapolation / new situations'": "C9 RW-parity + C12 noise ceiling + both-era bar",
+    "'extrapolating probable future performance = the mistake'": "MASTER BAKE GAUNTLET both-era + era-split mandatory",
+    "'rule should be carefully tested on different market conditions before it is used'": "gauntlet 4y-chunk + era-split bars (literal implementation)",
+    "'intraday volume: time-of-day normalize warning'": "b8 K5-H1 T4-CONFIRMED guard doctrine (engine rule: same-interval baseline)",
+    "'survivorship bias'": "NA for engine (no equity-selection surface) — documented",
+    "'be careful with percentages across years'": "C13 identity-variance + unit checks (v1 unit-bug catch exp306 O5 = live proof)"
+   },
+   "applied_evidence": [
+    "1232p + b15 175p full pagemaps; 15 batches; C1-C15 chain continuous; ZERO BAKE with full documented kill chain"
+   ],
+   "gaps": [
+    "none material — fulltext in repo, torch mappings explicit above"
+   ]
+  }
+ },
+ "overall_verdict": "ALL 5 BOOKS PASS - B1/B2 upgraded PARTIAL-PASS -> PASS after Drive recovery (exp309b) enabled full-text torch sweep (exp310 pending-cleanup). Zero-loss import: complete.",
+ "new_rule": "UNIVERSAL MANTRA TORCH (STATE.rules_fixed)",
+ "recovery_items": [
+  {
+   "item": "B1 Sinclair Volatility Trading PDF+fulltext",
+   "status": "RECOVERED",
+   "pdf": "books/sinclair_volatility_trading.pdf",
+   "fulltext": "books/sinclair_volatility_trading_fulltext.txt",
+   "pages": 298,
+   "identity": "Sinclair 48 hits, verified"
+  },
+  {
+   "item": "B2 Kaeppel PDF+fulltext",
+   "status": "RECOVERED",
+   "pdf": "books/kaeppel_option_traders_guide.pdf",
+   "fulltext": "books/kaeppel_option_traders_guide_fulltext.txt",
+   "pages": 288,
+   "identity": "Kaeppel 8 hits / Natenberg 0 - confirms mislabeled-file finding (drive entry named Natenberg)"
+  },
+  {
+   "item": "B3 Gatheral PDF+fulltext",
+   "status": "RECOVERED",
+   "pdf": "books/gatheral_volatility_surface.pdf",
+   "fulltext": "books/gatheral_volatility_surface_fulltext.txt",
+   "pages": 210,
+   "identity": "Gatheral 17 hits, verified"
+  },
+  {
+   "item": "B4 Systematic Trading PDF",
+   "status": "RECOVERED",
+   "pdf": "books/systematic_trading.pdf",
+   "fulltext": "books/systematic_trading_fulltext.txt",
+   "pages": 348,
+   "identity": "Carver 4 hits / 'systematic trading' 34 hits, verified"
+  },
+  {
+   "item": "carver_art_science.pdf = BOOK#11 candidate",
+   "status": "QUEUED (in books/, unread)"
+  }
+ ],
+ "recovery_status": "RECOVERED exp309b: Google Drive connector re-enabled in-session; books.zip central-directory Range-extraction used (only ~15MB fetched of 994MB zip). All 4 missing items now byte-exact in repo with fulltexts.",
+ "b1_b2_upgrade": {
+  "trigger": "user order \"pehle list ki pending karo\" (exp310)",
+  "method": "warning-class keyword sweep (12 patterns) + protective-sentence extraction on recovered fulltexts",
+  "books_upgraded": [
+   "BOOK#1_Sinclair_VolatilityTrading",
+   "BOOK#2_Kaeppel_OptionGuide"
+  ]
+ }
+}

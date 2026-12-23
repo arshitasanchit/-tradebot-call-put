@@ -1,0 +1,1637 @@
+{
+ "stem": "sinclair_volatility_trading",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 298,
+  "fig_pages": 36,
+  "structures": 45,
+  "ocr_covered": 36
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "VOLATILITY | TRADING",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      123.0,
+      38.0,
+      369.3,
+      179.0
+     ],
+     "n_prims": 29,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "FirstExitSampleVol | 18,000 | 16,000 | 14,000 | Frequency | 12,000 | 10,000 | 8,000 | 6,000 | 4,000 | 2,000 | o十 | 1013161922252831343740434649 | VolatilityEstimate | FIGURE 2.4The Distribution of Volatility Estimates Using the Barrier Method | uses a different amount of information; indeed,it is a natural fit for online | estimation, which can be viewed as an almost infinitely large information | set. However, most traders are now sitting in front of computers with this | data streaming past their eyes anyway. Why not use all of it? | To get a visual comparison of the relative convergence speeds, Merrill | (2011) simulated 100,000 20-day paths of a 0.30 volatility stock, with | observation barriers set at O.o1. The dispersion of the measured estimates | 26 | of volatility from the barrier method is shown in Figure 2.4. The standard | MEASUREMENT | deviation of the estimates is O.028. | ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 46,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      95.6,
+      38.3,
+      356.7,
+      195.2
+     ],
+     "n_prims": 35,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Close-to-CloseSampleVol | 9,000 | 8,000 | 7,000 | 6,000 | requency | 5,000 | 4,000 | 3,000 | 2,000 | 1,000 | 0 | 1013161922252831343740434649 | VolatilityEstimate | FIGURE 2.5The Distribution of Volatility Estimates Using the Close-to-Close Method | Bad Points | ■ It is an inefficient use of data and converges very slowly. | Parkinson Estimator | Good Points | ■ Using daily range seems sensible and provides completely separate | 27 | information to using time-based samplings such as closing prices. | VOLATILITY MEASUREMENT | Bad Points | ■ It is really only appropriate for measuring the volatility of a GBM | process. In particular cannot handle trends and jumps. |  It systematically underestimates volatility. | Garman-Klass Estimator | Good Points |  It is up to eight times more efficient than close-to-close estimator. |  It makes the best use of the commonly available price information.",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      66.7,
+      424.3,
+      373.5,
+      582.0
+     ],
+     "n_prims": 52,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Using Higher-Frequency Data | Having gone as far as we choose with estimator selection, we now look at | improving our estimates by using more data in our sample: higher frequency | data. The benefits of doing so are fairly obvious. However we choose our | the closing prices. This is illustrated in Figure 2.6. | Clearly one path is more volatile than the other, but any estimator using | open, high, low, and close will give the same result. Using higher-frequency | data somewhat avoids this issue. | As we sample at higher frequencies, we generally improve the quality of | our measurement because we have increased the number of data points in | our sample without increasing the calendar time we are measuring over. | However, as we go to very high frequencies (exactly what this means is prod- | uct specific, but we generally mean timescales of a minute or less) we lose | the ability to know",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      80.0,
+      39.6,
+      365.5,
+      165.1
+     ],
+     "n_prims": 31,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.3 | 0.25 | 30-Day Volatility | 0.2 | 0.15 | 0.1 | 0.05 | 2/15/2000 | 8/14/2000 | 2/12/2001 | 8/10/2001 | 2/14/2002 | 8/14/2002 | 2/12/2003 | 8/12/2003 | 2/10/2004 | 8/10/2004 | 2/7/2005 | 8/5/2005 | 2/3/2006 | 8/3/2006 | 2/2/2007 | 8/2/2007 | 1/31/2008 | 7/30/2008 | 1/28/2009 | 7/28/2009 | 1/26/2010 | 7/26/2010 | 1/21/2011 | 7/21/2011 | Date | FIGURE 3.1The 30-Day Close-to-Close Volatility for SPY from January 2000 until | December2011 | AutocorrelationofSquaredReturns | 0.25 | 0.2 | 0.15 | 37 | 0.1 | STYLIZED FACTS ABOUT RETURNS AND VOLATILITY | 0.05 | 11 | 13 | 192123252729 | Lag (days) | FIGURE 3.2Autocorrelations for theSquared Returns of theS&P500from1950 | to 2011 | autocorrelation for the S&P 5o0 as a function of various lags over the same | period. They are practically indistinguishable from zero. | Volatility clustering does not depend on the underlying product. It has | been ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.6,
+      39.1,
+      356.3,
+      258.9
+     ],
+     "n_prims": 166,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.3 | 0.25 | ProportionofReturns | 0.2 | a. | 0.05 | -0.1 | -0.05 | 0 | 0.05 | 0.1 | %Returns | FIGURE 3.7 The S&P 500 Daily Percentage Returns (Solid Line) and Those | from a Normal Distribution (Dashed Line) | 41 | TABLE 3.1 | ExcessKurtosisfor aNumber of Markets | STYLIZED FACTS ABOUT RETURNSANDVOLATILIT | Excess | Market | Period | Kurtosis | Gold | 2005-2011 | 5.1 | WTI Oil | 2006-2011 | 2.1 | Nasdaq | 1971-2011 | 9.9 | DAX 30 | 2000-2011 | 4.5 | FTSE 100 | 19842011 | 7.9 | Silver | 2006-2011 | 5.1 | Hang Seng | 1986-2011 | 32.7 | IBM | 1962-2011 | 9.9 | MSFT | 19942011 | 6.4 | 5005 | 2005-2011 | 8.8 | Another thing to note is that most of the kurtosis in stocks comes in the | overnight returns. This is shown in Table 3.2 for the Dow Jones Industrial | Index and its component stocks (the starting date of January 2002 was | chosen so that the stocks were traded in penny increments fo",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      100.8,
+      164.6,
+      364.4,
+      318.7
+     ],
+     "n_prims": 253,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      100.4,
+      380.3,
+      364.0,
+      536.4
+     ],
+     "n_prims": 504,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In Figures 3.8 and 3.9, we show the relationship by plotting daily volume | against daily absolute returns and the daily range for SPY during 2011. | It seems that the volatility-volume linkage is also related to the leverage | effect. Gallant, Rossi, and Tauchen (1993) find that including lagged volume | significantly diminishes the asymmetric response of volatility to return sign. | Andersen (1996) has proposed jointly estimating the dynamics of returns | and volume, but this line of research has not been widely developed. In | 0.08 | 0.07 | Range | 0.06 | Relative Daily | 0.05 | 0.04 | 0.03 | 0.02 | 0.01 | 0 | 0 | 200,000,000 | 400,000,000 | 600,000,000 | 800,000,000 | 44 | DailyVolume | FIGURE 3.8 The SPY Daily Range Against the Daily Volume for 2011; | The Correlation Is 0.85 | 0.07 | 0.06 | AbsoluteDailyReturn | 0.05 | 0.04 | 0.03 | 0.02 | 0.01 | D | 0 | 200,000,000 | 400,000,000 |",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      81.5,
+      374.5,
+      367.0,
+      525.2
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "any case, it seems sensible that traders should take account of volume when | projecting volatility, even just as a final filter to avoid taking false signals. | Distribution of Volatility | A number of studies have suggested that the distribution of volatility is | log-normal (Andersen, Bollerslev, Diebold, and Ebbens 2001;Cizeau et al. | 1997),but at least one (Liu et al. 1999) has indicated that the tail of | the distribution would be better described as a power law. The particular | distribution is probably unimportant. The important thing is that the | distribution is heavily skewed to the right with many more periods of high | volatility that we would expect if the distribution was normal. This is shown | in Figure 3.10, where we show the distribution of 30-day volatility for the | S&P500from1990 to2011. | An equivalent way of stating this is that volatility spends much more time |",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 64,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      100.9,
+      40.6,
+      386.4,
+      191.4
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.14 | 0.12 | 0.1 | Proportion | 0.08 | 0.06 | 0.04 | 0.02 | 0.04 | 0.08 | 2 | 6 | 2. | 0.24 | 0.28 | 0.32 | 0.36 | 4. | 0.44 | 0.48 | 0.52 | .56 | 6. | 0.64 | 0.68 | 2 | 6 | 0.1 | 0.1 | 0 | 0 | 0.7 | 7 | 0 | Volatility | FIGURE 3.11The Distribution of the 30-Day Volatility of the S&P 500 from 1990 | to 2011 during Bear Markets (Underlying below Its 200-Day Moving Average) | 0.2 | 0.18 | 0.16 | 0.14 | Proportion | 0.12 | 46 | 0.1 | 0.08 | 0.06 | 0.04 | 0.02 | 0 | 0.08 | 0.12 | 0.16 | 0.2 | 0.24 | 0.28 | 0.32 | 3. | 0.4 | 0.44 | 8. | 5. | 0.56 | 0.6 | 0.64 | 0.68 | 0.72 | 0.76 | 0.8 | 0 | Volatility | FIGURE 3.12The Distribution of the 30-Day Volatility of the S&P 500 from 1990 | to 2011 during Bear Markets (Underlying below Its 200-Day Moving Average) | with respect to how we measure volatility, and the length of the moving | average we use to define whether the underlying market is in a",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.2,
+      40.6,
+      326.7,
+      206.8
+     ],
+     "n_prims": 192,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.45 | 0.4 | Volatility | 0.35 | 0.3 | Implied | 0.2 | 0.15 | 0.1 | 0.05 | 40 414243444546 47 48 4950 51525354 55 | 142 | 16Time (Days) | Strike | FIGURE 5.1The Implied Volatility Surface for QQQQ on August 1, 2007 | 0.5 | 0.45 | 0.4 | ImpliedVolatility | 0.35 | 0.3 | 68 | 0.25 | 0.2 | IMPLIEDVOLATILITYDYNAMICS | 0.15 | 0.1 | 0.05 | 0 | 40 | 414243444546474849505152535455 | Strike | FIGURE 5.2The Implied Volatility of the August Options as a Function of Strike for | QQQQ on August 1,2007 | technique used to reduce the dimensionality of data sets. For an introduction, | refer to Alexander (2001a). Derman and Kamal (1997) applied PCA to | S&P 500 and Nikkei options. They examined the daily change in the | volatility surface where it was parameterized by delta and time to maturity. | Skiadopoulos, Hodges, and Clelow (2000) applied PCA to changes of S&P | 500 implied volatilities for given m",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      71.4,
+      40.7,
+      368.6,
+      197.3
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "50 | 45 | 40 | 30 | VIX | 25 | ℃ | 10 | 1/2/1990 | 1/2/1991 | 1/2/1992 | 2/1993 | 1/2/1994 | 1995 | 1996 | 1997 | 1998 | 1999 | /2000 | /2001 | /2002 | /2003 | /2004 | /2005 | 2/2006 | 1/2/2007 | 2 | 2 | 1 | 2 | 2 | 2 | 1/2/ | 1/2/ | 1/2/ | 1/2/ | 1/2/ | 12 | 12 | FIGURE 5.5The VIX Implied Volatility Index | be constructed from averaged option implied volatilities but is now based | on the concept of model-free volatility. Figure 5.5 shows the VIX from its | inception at the start of 1990 until the end of July 2007. | So we do the broad analysis of implied volatility by using volatility indices, | n si s no -ie a aq uai pa  an on aa am anq | another example of the messiness inherent in trading. | 71 | Several crude features can be seen immediately: | IMPLIEDVOLATILITY DYNAMICS |  The level of the VIX has two regimes: a high and volatile regime where it | oscillates between 20 and 40, and",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      73.5,
+      39.2,
+      356.4,
+      196.5
+     ],
+     "n_prims": 30,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.36 | 0.34 | 0.32 | ImpliedVolatility | 0.3 | 0.28 | 0.26 | 0.24 | 0.22 | 0.2 | Date | FIGURE 5.8 The AAPL Front-Month Volatility around the Second Quarter 2007 | Earnings Release | although transaction costs limit the applicability of the idea to the more active | stocks. | A direct test of this idea is simple if tedious. Before earnings, we buy the | straddle and hope that the increase in implied volatility and movement of | the underlying compensates us for the time decay in the position. | Buy a front-month straddle 10 days (or as close as possible) before earnings | 75 | are announced and sell on the close of the day before the announcement. | IMPLIED VOLATILITY DYNAMICS |  Normalize results by dividing by the price of the underlying (so the results | are independent of the stock price). | We tested this on a sample of 73 stocks (large capitalization stocks with | continuous prices",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      71.7,
+      40.6,
+      365.0,
+      210.7
+     ],
+     "n_prims": 148,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "5 | 4 | Average P/L (%) | 3 | 2 | 0 | 20 | 40 | 60 | 80 | Dispersion | FIGURE 5.10 | 0 Results of the Long Straddle Strategy as a Function of Analyst Forecast | Dispersion | TABLE 5.1 | Profitability ($) of the Long Straddle Strategy | as aFunction of Fundamentals | Quartile PE Market Cap Dividend Yield Analysts Dispersion | Lowest | 51 | 19 | 52 | 10 | 3 | Second | 5 | 17 | -9 | 23 | 10 | 77 | Third | 21 | 41 | 10 | 22 | 14 | IMPLIED VOLATILITY DYNAMICS | Fourth | 7 | 3 | 31 | 20 | 48 | Next we test the profitability of selling volatility over earnings. Before | earnings we will sell the straddle and hope that the collapse in implied | volatility compensates us for the movement of the underlying. | ■ Sell a front-month straddle the day (or as close as possible) before | earnings are announced and buy it back on the close of the day after the | announcement. |  Normalize results by divid",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      96.1,
+      40.6,
+      386.3,
+      193.4
+     ],
+     "n_prims": 69,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.8 | 0.7 | 0.6 | ImpliedVolatility | 0.5 | 0.4 | 0.3 | 0.2 | 0.1 | 0 | 802 468902 | 96 | 04 | 90 | 108 | 0 | 2 | 4 | 6 | 8 | 20 | Strike | FIGURE 5.12The Implied Volatility and Its Backbone as Functions of Strike | So, for example, if we are using the sticky delta paradigm we would | need to modify the Black-Scholes-Merton (BSM) delta in order to stay | directionally neutral. | Smile Dynamics | 82 | IMPLIEDVOLATILITYDYNAMICS | Next we can examine the nature of the smile.We said earlier that the | smile isn't as significant as the level of volatility. This is true, but it isn't | totally insignificant. There are several academic studies that show that smile | effects are profitably tradable if transaction costs are sufficiently small(e.g., | Goncalves and Guidolin 2005; Jha and Kalimipalli 2006). Also, all traders | need to be able to monitor and understand the smile in order to find the",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      77.2,
+      420.4,
+      363.0,
+      558.6
+     ],
+     "n_prims": 129,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Hodges and Neuberger (1989) recognized that as BSM really prices the | replication strategy rather than the option directly, they could do the same | thing but also incorporate transaction costs. Actually, including transaction | costs was first done by Leland (1985) but, while his results led to pricing the | option with a modified volatility to allow for the costs of hedging, we still | need to continuously adjust the hedge. So this doesn't address the practical | problem of whenbest to hedge. | The most important idea in Hodges and Neuberger's paper is that there | comes a point where the option trader is indifferent (in the utility sense) | to holding the risk associated with the mis-hedged option and the cost | associated with hedging it. If we can specify our level of risk aversion, this | strategy is optimal. They formulated the problem in terms of maximizing | the exponential uti",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 115,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      96.2,
+      40.6,
+      381.8,
+      177.3
+     ],
+     "n_prims": 124,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "1 | 0.9 | 0.8 | 0.7 | Bands | 0.6 | 0.5 | 0.4 | 0.3 | 0.2 | 0.1 | 0 | 0 | 0.1 | 0.2 | 0.30.40.50.60.70.80.9 | CallDelta | FIGURE 6.4 Optimal Hedging Bands for the Short-Call Option as Functions of the | BSM Delta (Dashed Line) | the band, we hedge to bring our delta back to the edge of the band. (This is | only true if we assume that the counterparty in an option trade has no ability | to predict the direction of the underlying. There is some evidence that | hedge the delta of any new option trade to the BSM delta. However, | 100 | subsequent delta rehedging would follow the HN scheme and we would | HEDGING | only hedge if we moved outside the bands. It probably wouldn't be wise | to overhedge the original trade to achieve the same directional risk as the | counterparty, unless you had a clear idea of the magnitude and duration | of the customer's directional trading ability. This would ",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      73.8,
+      40.1,
+      362.2,
+      177.1
+     ],
+     "n_prims": 126,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.9 | 0.8 | 0.7 | Bands | 0.6 | 0.5 | 0.4 | 0.3 | 0.2 | 0.1 | 0 | 0 | 0.1 | 0.20.30.40.50.60.70.80.9 | CallDelta | Asymptotic Method as Functions of the BSM Delta | of shares, as opposed to being proportional to the value of the shares | as in Equation 6.10. Ticket charges and brokerage are examples of such | costs. And it is a matter of some debate whether the bid/ask spread (the | dominant cost) should be modeled this way. We address this later in | situation where the costs are a single fixed charge. This might be the case | 103 | if there is a high trade cost that is set irrespective of the size of the trade. | HEDGING | This would possibly impact a retail customer but will not be relevant to | even a semiprofessional. | The Whalley and Wilmott (WW) method also has some unfortunate | aspects: | The asymmetry of long- and short-gamma positions that came out of the | full HN solution i",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      92.2,
+      40.5,
+      384.8,
+      193.3
+     ],
+     "n_prims": 105,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      99.0,
+      241.9,
+      379.3,
+      376.9
+     ],
+     "n_prims": 71,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      98.7,
+      305.2,
+      232.4,
+      376.8
+     ],
+     "n_prims": 52,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "1.2 | 0.8 | Bands | 0.6 | 0.4 | 0.2 | 0 | -0.2 | 0 | 0.2 | 0.4 | 0.6 | 0.8 | 1.2 | Call Delta | FIGURE 6.6Approximate Long-Call Hedging Bands from the Zakamouline | Asymptotic Method as Functions of the BSM Delta | 1 | 0.9 | 0.8 | 0.7 | Bands | 0.6 | 0.5 | 106 | 0.4 | 0.3 | HEDGING | 0.2 | 0.1 | 0 | 0 | 0.1 | 0.2 | 0.3 | 0.40.50.6 | 0.7 | 0.8 | 0.9 | Call Delta | FIGURE6.7 | Approximate Short-Call Hedging Bands from the Zakamouline | Asymptotic Method as Functions of the BSM Delta | are based on time increments and some are based on price moves. For | example, consider the regular time interval rebalancing method. First we | choose a time period; then we perform a simulation and compute the risk | and return of the strategy. Then we vary the time interval and repeat the | process. Eventually we will obtain an efficient frontier for the strategy. We | do this for each strategy and compare",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      69.0,
+      40.9,
+      371.1,
+      195.7
+     ],
+     "n_prims": 87,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.2 | 0.18 | 0.16 | Mass | 0.14 | 0.12 | Probability | 0.1 | 0.08 | 0.06 | 0.04 | 0.02 | D | 0 | 5 | 10 | 15 | 20 | 25 | k | FIGURE 6.10Two Examples of the Poisson Distribution | trades in any interval, N△t, is Poisson distributed with a constant parameter | . So in this timescale the expected number of trades, , per trading time | is constant. If the stock is busy, trading time flows quickly. If the stock is | quiet then trading time is slow. (The Poisson distribution is illustrated in | Figure 6.10. Note that the distribution is only defined for integer values of | 111 | k and the connective lines were only added to help visualize the shape.) | HEDGING | The market impact, F(n), is defined as the amount the log midprice of | the underlying changes due to a trade of n shares. Or | N△r | △ ln S = sign(n,)F(ln,l) | (6.16) | i=1 | For a Poisson distribution with parameter 入, we have | E[N△",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      172.8,
+      420.5,
+      319.8,
+      505.1
+     ],
+     "n_prims": 186,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "-$1,741 | -$230 | $138 | $423 | $1,984 | The average P/L is a loss of $10.2. This is reasonably close to the | expected value of zero, but there is a wide dispersion of values. No doubt in | one universe there are traders who are justifying their loss of $ 1, 741 to their | manager and others who are concocting a story about how their trading | prowess made $1,984. What is really going on here? What will the actual | distribution of results look like? The central insight in the Black-Scholes- | Merton (BSM) argument is that an option can be replicated by trading the | underlying. Figure 7.1 shows the results of 100 simulations, where we | a a n e  re a s 'ndo s  on Kn ag | portfolio should look like a short-call position. | the payoff from a short-call position struck at 100, with the initial value | corresponding to a vega of $1,00o. But the replication isn't perfect. There | 118 | is s",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      176.1,
+      312.4,
+      315.2,
+      444.8
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "So if we are short this call we do better in the first instance because we | are long more stock as a hedge. This is admittedly an extreme example | but the general principle holds. The timing of a move is important to the | profitability of an option. | Let's now look in more detail at the size and nature of this effect when | we have more realistic sample paths. Take a stock initially trading at $ 100. | Assume rates, dividends, and the drift are zero. Again we buy one-year call | options with a total vega of $1,000, at an implied volatility of 30 percent | and simulate 100 paths where the realized volatility over their lifetime is in | fact 30 percent. Specifically we use GBM, so the stock path is given by | S(t + △t) = S(t)exp | (7.4) | where & is drawn from a standard normal distribution with mean of zero | and standard deviation of one. In Figure 7.4, we hedge weekly. The results |",
+   "torch_tags": [
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 135,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      71.3,
+      59.4,
+      369.8,
+      205.3
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Frequency | 35 | Percentage of Observations | 30 | 25 | 20 | 15 | 10 | ５ | 0 | 18,000 | 16,000 | 14,000 | ,000 | ,000 | 000 | ,000 | 000 | ,000 | 000 | 000 | 000 | 000 | 000 | 000 | 000 | 000 | ,000 | More | 2 | 0 | 6 | 心 | 2 | 4 | 6 | 8 | 0 | 2 | 4 | 6 | 8 | 1 | 1 | 1 | P/L | FIGURE 7.5The P/L Distribution for $1,000 Vega of Initially ATM Options When | Hedged Once a Day | In Figure 7.5, we hedge daily. | From this crude experiment, we can draw some tentative conclusions: | 121 | The average P/L is roughly zero. | DISTRIBUTION OF HEDGED OPTION POSITIONS | The distribution is roughly normal looking. |  The dispersion is inversely proportional to the hedging frequency, more | specifically it is closely approximated by N-1/2 when N is the number of | hedges (see Figure 7.6). | We said earlier that “realized volatility over their lifetime is in fact | 30 percent.\" This wasn't exactly true. ",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      106.5,
+      40.6,
+      381.6,
+      196.0
+     ],
+     "n_prims": 46,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "12,000 | 10,000 | 8,000 | 6,000 | 4,000 | 2,000 | -2,000 | 0 | 50 | 100 | 150 | 200 | 250 | 300 | Time (Days) | FIGURE 7.8 Profit as a Function of Time for a Short Position, Hedged at the Realized | Volatility | but not according to the market. Anyone who has ever tried to explain this | situation to their managers will know that it can be a difficult conversation. | Next we look at what happens when we hedge at the implied volatility. | We go through the same analysis as above, but now all the relevant variables | are evaluated at the implied volatility. The one time step mark to market | 126 | profit is given by | dC(o;) - △(;)dS - r(C(o) - △(;)S)dt = (o² - o²)s²r(o;)dt | (7.15) | 1Equation 7.15 contains no stochastic terms. The profit arrives determin- | istically. | There are no issues with the options being “marked against us.” Whatever | they are marked at, we hedge accordingly. | ",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.4,
+      40.6,
+      388.1,
+      203.2
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "25,000 | 20,000 | 15,000 | 10,000 | 5,000 | -5,000 | 0 | 50 | 100 | 150 | 200 | 250 | 300 | Time (Days) | FIGURE 7.9 | 9Profit as a Function of Time for a Short Position Hedged at | Implied Volatility | running simulations (these can also be extended to cover different stochastic | processes, an implied volatility smile and a position consisting of more than | one option type). | Figures 7.10 and 7.11 shows the results of several such | simulations.We can clearly see some features. | 128 |  Out-of-the-money option positions have far more variance than at the | DISTRIBUTION OF HEDGED OPTION POSITIONS | money options. |  We have less variance if we err on the high side when choosing a hedging | volatility. | 18,000 | 16,000 | 14,000 | Standard Deviation | 12,000 | 10,000 | 8,000 | 6,000 | 4,000 | 2,000 | 0 | 0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | Hedging Volatility | FIGURE 7.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      102.6,
+      40.3,
+      377.6,
+      192.6
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "8,000 | 7,000 | 6,000 | P/L | Cumulative | 5,000 | 4,000 | 3,000 | 2,000 | 1,000 | 0 | 1 | 101 | 201 | 301 | 401 | 501 | 601 | 701 | 801 | 901 | 1,001 | NumberofTrades | FIGURE 8.1An Equity Curve for a Trader Betting 5 Percent of His Bankroll on | Each Trade | 700 | 600 | Cumulative P/L | 500 | 400 | 132 | 300 | MONEYMANAGEMENT | 200 | 1 | 101 | 201 | 301 | 401 | 501 | 601 | 701 | 801 | 9011,001 | NumberofTrades | FIGURE8.2 | 2An Equity Curve for a Trader Betting $5 on Each Trade | The simplest method is to size according to “feel.\" The trade size is | adjusted on an ad hoc basis depending on how good the trader thinks the | individual bet is. This is a terrible idea. This isn't really so different to | picking trades based on feel and it is quite possible that the sizing decisions | can dominate the trade choices themselves. Our entire methodology is | based on the idea that we can syst",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      107.5,
+      43.0,
+      380.5,
+      169.1
+     ],
+     "n_prims": 2010,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      108.6,
+      206.5,
+      380.5,
+      332.8
+     ],
+     "n_prims": 2021,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      108.7,
+      471.8,
+      318.5,
+      501.0
+     ],
+     "n_prims": 191,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "8,000 | 7,000 | P/L | 6,000 | Cumulative  | 5,000 | %bets | 4,000 | $bets | 3,000 | 2,000 | 1,000 | 0 | 10 | 301405000 | 10 | 106 | 001 | Number of Trades | (a) | 300 | 250 | Cumulative P/L | 200 | %bets | 150 | --$bets | 100 | 50 | 134 | 3 | 150 | 10 | 00 | MONEY MANAGEMENT | Number of Trades | (b) | 5,000 | 4,500 | 4,000 | P/L | 3,500 | Cumulative | 3,000 | % bets | 2,500 | 2,000 | $bets | 1,500 | 1,000 | 500 | 0 | 10 | 203010500010 | 00 | Numberof Trades | (c) | FIGURE8.3 | Three More Comparative Equity Curves for the Same Process as in | Figure8.1",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      75.4,
+      40.3,
+      377.3,
+      200.2
+     ],
+     "n_prims": 489,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "16,000 | 14,000 | 12,000 | P/L | 10,000 | Cumulative | Kelly | 8,000 | half Kelly | twice Kelly | 6,000 | 4,000 | 2,000 | 0 | 101 201 301 401 501 601 701 801 901 1,001 | Number of Trades | FIGURE 8.5The Relative Volatility of a P/L Path Generated by Trading at Various | Multiples of the Kelly Ratio | or from more theoretical considerations. We do still insist at this point | that the trades be independent and identically distributed. Again we bet a | fraction, f, of our wealth at the start of each period so that | W, = Wn-1 + fWn-1g(Xn) | (8.7) | 137 | where X, is the random variable giving the result of the nth trade and it has | MONEY MANAGEMENT | the payoff g(X,). After a sequence of n trades our bankroll will be | W, = Wol [(1 + fg(x,)) | (8.8) | i=1 | Now we take logarithms as before: | ln(w,) = Wo ≥ In(1 +fg(x,)) | (8.9) | i=1 | So | E[ln(W,)] = nWoE[ln(1 + fg(X,)] | (8.10) | In(1 ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      70.9,
+      386.9,
+      373.3,
+      557.3
+     ],
+     "n_prims": 357,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": " is the number of shares in the hedging portfolio, so at any time the | value of the hedge is given by △xs. If we were actually short the option, | our aim would be to hedge it so that we maximized the probability that | we could pay off the claim at expiry. Or, at any given time our “wealth\" | is given by the expression in Equation 8.35 and we need to maximize the | probability that our terminal wealth is given by B. The optimal policy in | such a case is given by Equation 8.33, here with wealth x = C(t,S). Making | this substitution we obtain | f*=△S | (8.37) | So this strategy is indeed equivalent to the hedging strategy of the digital | call where we consider the “stock price” to be our wealth, W. Figures 8.11 | and 8.12 show the difference between this dynamic sizing strategy and the | constant Kelly strategy. This assumes that we are trading a stock with a | drift of 22 percent, an",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 165,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      102.7,
+      40.7,
+      378.6,
+      230.0
+     ],
+     "n_prims": 581,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "BrowneRatioandGoal Likelihood | 6 | Browneratio | 1.4 | ProbabilityofSuccess | 2 | 0.8 | 0.6 | 0.4 | 0.2 | 0 | 6 | 88以99999℃忆 | Trading Days | FIGURE 8.12The Browne Ratio and the Probability of Reaching the Goal | TABLE 8.3 | Time Needed for Browne's Strategy to Beat Competing | Strategies by 10 Percent | Bankruptcy | Time to Beat Cash | Time to Beat Stock | 152 | Probability | by 10 Percent (years) | by 10 Percent (years) | 0.05 | 1.3 | 85 | MONEYMANAGEMENT | 0.01 | 14 | 006 | 0.001 | 43 | 2,780 | 0.0001 | 73 | 4,774 | He also shows that the expected time for this strategy to beat any other | is given by | N-1 (1 -α) - N | T= | (8.38) | o(f -f1) | So now we can compare this strategy to Kelly's results given above. | These numbers are far better than for the Kelly strategy. Recall that for | Kelly to beat the stock by 10 percent (at the 95 percent confidence level), it | would take 10,28",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      82.7,
+      367.6,
+      374.1,
+      539.6
+     ],
+     "n_prims": 44,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "TABLE 9.1 | Trade statistics | Underlying | IBM | Total P/L | $7,852 | Average daily P/L | $356.90 | Maximum daily profit | $1,063 | Maximum daily loss | ($896) | Winning days | 16 | Losing days | 6 | Average profit | $620 | Average loss | ($344) | Available haircut | $80,000 | Average haircut | $51,747 | Average return on haircut | 0.007 | Sharpe ratio on used capital | 9.45 | Sharpe ratio on allowable capital | 10.13 | your news feed? If not, then you might want to include this cost. Apply | common sense and remember your overall goal. | Generally the great majority of benefit is gained by collecting statistics at | the daily level. Transaction level data is often more hassle than it is worth | as most daily trades will be delta hedges. These need to be viewed as part | of the overall trade and not as separate transactions. Table 9.1 contains | 167 | the necessary summary statistics an",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      67.7,
+      430.4,
+      367.9,
+      571.1
+     ],
+     "n_prims": 239,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "the capital the managers have allocated to the trade. If this money is not | entirely committed by the trader that reflects lack of opportunity and | indicates breadth limitations of the strategy. This is a real effect. There | isn't much point in a trader reveling in the return on committed capital if | he can only find one or two trades a year. Some traders in banks may not | even have access to haircut amounts. In this case they could use absolute | dollar returns instead of percentage or logarithmic returns. This may be | necessary when trades are backed only by credit lines rather than cash or | equivalents. | Alternatives to the Sharpe Ratio | The general idea is to compute the ratio of a good thing, the return, to a | bad thing, the volatility. But volatility isn't really bad. The volatility of our | account caused by large profits is good. It is just losses that are bad. But | Sh",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 187
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      108.7,
+      448.7,
+      390.8,
+      585.0
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Setting Goals | Now we have the necessary tools and statistics to estimate some reasonable | trading goals. This could be done using analytical formulae based on the | properties of the normal distribution but it is usually far more instructive | to look at the results of some simulations. In Figure 9.8 we look at what | happens when we simulate the results of a quarter of a year. The expected | return is 100 percent on our haircut and we have a Sharpe ratio of 4. One | path achieved a profit of $2,500,000 (on a haircut of $1,000,000) while | another lost $100,000. | We can see that even these (very good) numbers can give some very poor | performance when viewed over such a short period. Even managers with | a good understanding of statistics can lose patience when a “good” trader, | who was presumably given money to trade on the basis of his track record, | treads water or even loses mo",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 192
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219
+  },
+  {
+   "p": 220
+  },
+  {
+   "p": 221
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230
+  },
+  {
+   "p": 231
+  },
+  {
+   "p": 232
+  },
+  {
+   "p": 233
+  },
+  {
+   "p": 234
+  },
+  {
+   "p": 235
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237
+  },
+  {
+   "p": 238
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241
+  },
+  {
+   "p": 242
+  },
+  {
+   "p": 243
+  },
+  {
+   "p": 244
+  },
+  {
+   "p": 245
+  },
+  {
+   "p": 246
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248
+  },
+  {
+   "p": 249,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      85.6,
+      39.8,
+      283.3,
+      183.9
+     ],
+     "n_prims": 61,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "0.8 | 0.7 | Implied Volatility | 0.6 | 0.5 | 0.4 | -TheoreticalSSOvol | 0.3 | MarketSSOvol | 0.2 | 0.1 | 0 | 30 | 50 | 70 | 90 | SSO Strike | FIGURE 13.1Market-Implied Volatilities and Theoretical-Implied Volatilities for SO | Summary | Leveraged ETFs may initially seem simple and uninteresting, but they | are actually fairly complex. Not only do they have exposure to realized | volatility, but they are also products that do not expire. Understanding | this lets us trade them more successfully but also lets us construct various | 237 | volatility dependent spreads. | LEVERAGED ETFS |  Compounding creates a volatility drag for all instruments. | This is exacerbated by leverage. | 1 Leveraged ETFs behave like perpetual power options. | 1To compare options on leveraged ETFs to those on the reference product, | we need to compute the most likely terminal price of the ETF.",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 250
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      53.3,
+      153.4,
+      360.5,
+      256.5
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      53.3,
+      365.0,
+      360.5,
+      468.1
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      52.5,
+      507.1,
+      361.3,
+      610.2
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "The Trade During the afternoon of June 25 we started to sell. We sold a 12 | lot of July 125 calls at 5.1 and bought 500 shares at 124.08 (giving an implied | volatility of 41.2). Later, as the market broke, we sold 50 of the July 125 | straddles at 10.7 and sold 300 shares at 122.27 (implied volatility of 40.85). | At the end of the day we were short $ 1,450 vega, giving us an expected proft | of roughly $16,000. Our hedging band, using the Zakamouline scheme, was | initially 80O shares around the Black-Scholes-Merton (BSM) delta (so we | considered any position within 800 shares of flat to be not worth hedging). | Daily Position | Underlying | Delta | Gamma | Theta | Vega | 122.34 | 106 | -346 | 1,135 | 1.451 | Haircut | $51,015 | Daily P/L | $(121) | Total P/L | $(121) | June26,2007 | AAPL opened slightly higher at 123.97, in line with a slight rally in the | overall market. The stock",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 255,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      72.5,
+      82.9,
+      379.7,
+      189.3
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      71.7,
+      261.8,
+      380.5,
+      340.4
+     ],
+     "n_prims": 25,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      71.7,
+      316.4,
+      380.5,
+      368.2
+     ],
+     "n_prims": 11,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      72.5,
+      437.8,
+      379.7,
+      544.2
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "June28,2007 | This was another very quiet day. No hedging was required. | Daily Position | Underlying | Delta | Gamma | Theta | Vega | 120.56 | -56 | -552 | 1,569 | -1,869 | Haircut | $80,582 | Daily P/L | $7,044 | Total P/L | $7,429 | June29,2007 | There was a slight rally in the stock and some general choppiness, as | iPhone-related chatter seemed to be having some effect. We had to buy in | 400 shares on the rally. | Daily Position | Underlying | Delta | Gamma | Theta | Vega | 122.04 | -298 | -566 | 1,707 | -1,911 | 244 | Haircut | $84,623 | Daily P/L | $(823) | LIFE CYCLE OF A TRADE | Total P/L | $6,606 | July 2, 2007 | There was practically no movement at all in the stock today. Volatility | softened considerably to 34 and we tried to buy some back on the bid. We | were not filled. | Daily Position | Underlying | Delta | Gamma | Theta | Vega | 121.26 | 714 | -654 | 1,446 | -1,683 | ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 256,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      106.2,
+      129.6,
+      307.6,
+      181.4
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "P/L, and we had few other positions in our book. This gave us an issue | with lack of diversification and we had to be more risk-averse, particularly | with the July 4 holiday coming up. Further, we expected volatility to soften | before the holiday, which would make our liquidation easy even if we had | to lift offers. | We bought back our shorts at an average implied volatility of 29. | Daily P/L | $11,783.75 | Total P/L | $18,389.75 | Posttrade Analysis | In seven days, we made $18,390 on an average haircut of $76,805, thus | giving a return on haircut of 23.9 percent (we can neglect the effect of | interest here as it was only about $ 100). We lost money on three days, but | on the first of these we were incurring costs by actively crossing the bid/ask | spread in the options, and on the second day we were happy enough to sell | more on the offer as the implied volatility went slight",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265
+  },
+  {
+   "p": 266
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275
+  },
+  {
+   "p": 276
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278
+  },
+  {
+   "p": 279
+  },
+  {
+   "p": 280
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282
+  },
+  {
+   "p": 283
+  },
+  {
+   "p": 284
+  },
+  {
+   "p": 285
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  },
+  {
+   "p": 289
+  },
+  {
+   "p": 290
+  },
+  {
+   "p": 291
+  },
+  {
+   "p": 292
+  },
+  {
+   "p": 293
+  },
+  {
+   "p": 294
+  },
+  {
+   "p": 295
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

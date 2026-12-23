@@ -1,0 +1,973 @@
+{
+ "start": 100000.0,
+ "final": 265730.86,
+ "ret_pct": 165.73,
+ "chunks": 120,
+ "era": {
+  "pre2022": 52921.24,
+  "post2022": 112809.62
+ },
+ "worst_chunk_net": -6918.34,
+ "rows": [
+  {
+   "chunk": 0,
+   "start": "2016-12-05",
+   "sb": null,
+   "net": -183.86,
+   "trades": 29,
+   "bal_after": 99816.14
+  },
+  {
+   "chunk": 1,
+   "start": "2017-01-05",
+   "sb": null,
+   "net": -139.08,
+   "trades": 25,
+   "bal_after": 99677.06
+  },
+  {
+   "chunk": 2,
+   "start": "2017-02-06",
+   "sb": null,
+   "net": -255.52,
+   "trades": 20,
+   "bal_after": 99421.54
+  },
+  {
+   "chunk": 3,
+   "start": "2017-03-08",
+   "sb": null,
+   "net": -521.1,
+   "trades": 23,
+   "bal_after": 98900.44
+  },
+  {
+   "chunk": 4,
+   "start": "2017-04-06",
+   "sb": null,
+   "net": 162.87,
+   "trades": 23,
+   "bal_after": 99063.31
+  },
+  {
+   "chunk": 5,
+   "start": "2017-05-08",
+   "sb": null,
+   "net": -167.78,
+   "trades": 27,
+   "bal_after": 98895.53
+  },
+  {
+   "chunk": 6,
+   "start": "2017-06-07",
+   "sb": null,
+   "net": 209.14,
+   "trades": 19,
+   "bal_after": 99104.67
+  },
+  {
+   "chunk": 7,
+   "start": "2017-07-07",
+   "sb": null,
+   "net": -1291.71,
+   "trades": 28,
+   "bal_after": 97812.96
+  },
+  {
+   "chunk": 8,
+   "start": "2017-08-07",
+   "sb": null,
+   "net": -227.23,
+   "trades": 27,
+   "bal_after": 97585.73
+  },
+  {
+   "chunk": 9,
+   "start": "2017-09-06",
+   "sb": null,
+   "net": -496.25,
+   "trades": 22,
+   "bal_after": 97089.48
+  },
+  {
+   "chunk": 10,
+   "start": "2017-10-05",
+   "sb": null,
+   "net": 530.99,
+   "trades": 23,
+   "bal_after": 97620.47
+  },
+  {
+   "chunk": 11,
+   "start": "2017-11-03",
+   "sb": null,
+   "net": 139.31,
+   "trades": 21,
+   "bal_after": 97759.78
+  },
+  {
+   "chunk": 12,
+   "start": "2017-12-05",
+   "sb": null,
+   "net": 58.73,
+   "trades": 24,
+   "bal_after": 97818.51
+  },
+  {
+   "chunk": 13,
+   "start": "2018-01-05",
+   "sb": null,
+   "net": -138.99,
+   "trades": 30,
+   "bal_after": 97679.52
+  },
+  {
+   "chunk": 14,
+   "start": "2018-02-06",
+   "sb": null,
+   "net": 1795.3,
+   "trades": 23,
+   "bal_after": 99474.82
+  },
+  {
+   "chunk": 15,
+   "start": "2018-03-08",
+   "sb": null,
+   "net": -1239.24,
+   "trades": 24,
+   "bal_after": 98235.58
+  },
+  {
+   "chunk": 16,
+   "start": "2018-04-09",
+   "sb": null,
+   "net": 1964.5,
+   "trades": 26,
+   "bal_after": 100200.08
+  },
+  {
+   "chunk": 17,
+   "start": "2018-05-08",
+   "sb": null,
+   "net": -8.68,
+   "trades": 22,
+   "bal_after": 100191.4
+  },
+  {
+   "chunk": 18,
+   "start": "2018-06-07",
+   "sb": null,
+   "net": 256.16,
+   "trades": 25,
+   "bal_after": 100447.56
+  },
+  {
+   "chunk": 19,
+   "start": "2018-07-09",
+   "sb": null,
+   "net": 137.06,
+   "trades": 19,
+   "bal_after": 100584.62
+  },
+  {
+   "chunk": 20,
+   "start": "2018-08-07",
+   "sb": null,
+   "net": 160.1,
+   "trades": 27,
+   "bal_after": 100744.72
+  },
+  {
+   "chunk": 21,
+   "start": "2018-09-06",
+   "sb": null,
+   "net": 1018.91,
+   "trades": 28,
+   "bal_after": 101763.63
+  },
+  {
+   "chunk": 22,
+   "start": "2018-10-05",
+   "sb": null,
+   "net": 2506.34,
+   "trades": 23,
+   "bal_after": 104269.97
+  },
+  {
+   "chunk": 23,
+   "start": "2018-11-05",
+   "sb": null,
+   "net": 403.79,
+   "trades": 21,
+   "bal_after": 104673.76
+  },
+  {
+   "chunk": 24,
+   "start": "2018-12-06",
+   "sb": null,
+   "net": 2406.0,
+   "trades": 25,
+   "bal_after": 107079.76
+  },
+  {
+   "chunk": 25,
+   "start": "2019-01-08",
+   "sb": null,
+   "net": -1307.63,
+   "trades": 23,
+   "bal_after": 105772.13
+  },
+  {
+   "chunk": 26,
+   "start": "2019-02-07",
+   "sb": null,
+   "net": 397.0,
+   "trades": 19,
+   "bal_after": 106169.13
+  },
+  {
+   "chunk": 27,
+   "start": "2019-03-11",
+   "sb": null,
+   "net": -334.6,
+   "trades": 19,
+   "bal_after": 105834.53
+  },
+  {
+   "chunk": 28,
+   "start": "2019-04-09",
+   "sb": null,
+   "net": 78.93,
+   "trades": 24,
+   "bal_after": 105913.46
+  },
+  {
+   "chunk": 29,
+   "start": "2019-05-09",
+   "sb": null,
+   "net": 11.3,
+   "trades": 27,
+   "bal_after": 105924.76
+  },
+  {
+   "chunk": 30,
+   "start": "2019-06-10",
+   "sb": null,
+   "net": -210.27,
+   "trades": 18,
+   "bal_after": 105714.49
+  },
+  {
+   "chunk": 31,
+   "start": "2019-07-10",
+   "sb": null,
+   "net": 560.4,
+   "trades": 28,
+   "bal_after": 106274.89
+  },
+  {
+   "chunk": 32,
+   "start": "2019-08-08",
+   "sb": null,
+   "net": 410.79,
+   "trades": 26,
+   "bal_after": 106685.68
+  },
+  {
+   "chunk": 33,
+   "start": "2019-09-09",
+   "sb": null,
+   "net": -62.41,
+   "trades": 27,
+   "bal_after": 106623.27
+  },
+  {
+   "chunk": 34,
+   "start": "2019-10-08",
+   "sb": null,
+   "net": -117.77,
+   "trades": 18,
+   "bal_after": 106505.5
+  },
+  {
+   "chunk": 35,
+   "start": "2019-11-06",
+   "sb": null,
+   "net": -95.52,
+   "trades": 27,
+   "bal_after": 106409.98
+  },
+  {
+   "chunk": 36,
+   "start": "2019-12-06",
+   "sb": null,
+   "net": 104.27,
+   "trades": 19,
+   "bal_after": 106514.25
+  },
+  {
+   "chunk": 37,
+   "start": "2020-01-08",
+   "sb": null,
+   "net": -1939.23,
+   "trades": 26,
+   "bal_after": 104575.02
+  },
+  {
+   "chunk": 38,
+   "start": "2020-02-07",
+   "sb": null,
+   "net": 2529.19,
+   "trades": 32,
+   "bal_after": 107104.21
+  },
+  {
+   "chunk": 39,
+   "start": "2020-03-10",
+   "sb": null,
+   "net": 364.24,
+   "trades": 16,
+   "bal_after": 107468.45
+  },
+  {
+   "chunk": 40,
+   "start": "2020-04-08",
+   "sb": null,
+   "net": 597.73,
+   "trades": 15,
+   "bal_after": 108066.18
+  },
+  {
+   "chunk": 41,
+   "start": "2020-05-08",
+   "sb": null,
+   "net": -2299.0,
+   "trades": 26,
+   "bal_after": 105767.18
+  },
+  {
+   "chunk": 42,
+   "start": "2020-06-09",
+   "sb": null,
+   "net": 23839.51,
+   "trades": 22,
+   "bal_after": 129606.69
+  },
+  {
+   "chunk": 43,
+   "start": "2020-07-09",
+   "sb": null,
+   "net": 1063.8,
+   "trades": 23,
+   "bal_after": 130670.49
+  },
+  {
+   "chunk": 44,
+   "start": "2020-08-07",
+   "sb": null,
+   "net": 1459.72,
+   "trades": 34,
+   "bal_after": 132130.21
+  },
+  {
+   "chunk": 45,
+   "start": "2020-09-08",
+   "sb": null,
+   "net": -1704.29,
+   "trades": 19,
+   "bal_after": 130425.92
+  },
+  {
+   "chunk": 46,
+   "start": "2020-10-07",
+   "sb": null,
+   "net": -328.47,
+   "trades": 24,
+   "bal_after": 130097.45
+  },
+  {
+   "chunk": 47,
+   "start": "2020-11-05",
+   "sb": null,
+   "net": -878.89,
+   "trades": 20,
+   "bal_after": 129218.56
+  },
+  {
+   "chunk": 48,
+   "start": "2020-12-07",
+   "sb": null,
+   "net": -155.15,
+   "trades": 23,
+   "bal_after": 129063.41
+  },
+  {
+   "chunk": 49,
+   "start": "2021-01-07",
+   "sb": null,
+   "net": 6714.38,
+   "trades": 28,
+   "bal_after": 135777.79
+  },
+  {
+   "chunk": 50,
+   "start": "2021-02-08",
+   "sb": null,
+   "net": 15090.16,
+   "trades": 23,
+   "bal_after": 150867.95
+  },
+  {
+   "chunk": 51,
+   "start": "2021-03-10",
+   "sb": null,
+   "net": -264.37,
+   "trades": 26,
+   "bal_after": 150603.58
+  },
+  {
+   "chunk": 52,
+   "start": "2021-04-09",
+   "sb": null,
+   "net": 176.74,
+   "trades": 30,
+   "bal_after": 150780.32
+  },
+  {
+   "chunk": 53,
+   "start": "2021-05-10",
+   "sb": null,
+   "net": 519.52,
+   "trades": 28,
+   "bal_after": 151299.84
+  },
+  {
+   "chunk": 54,
+   "start": "2021-06-09",
+   "sb": null,
+   "net": -154.48,
+   "trades": 19,
+   "bal_after": 151145.36
+  },
+  {
+   "chunk": 55,
+   "start": "2021-07-09",
+   "sb": null,
+   "net": -900.68,
+   "trades": 27,
+   "bal_after": 150244.68
+  },
+  {
+   "chunk": 56,
+   "start": "2021-08-09",
+   "sb": null,
+   "net": -586.87,
+   "trades": 21,
+   "bal_after": 149657.81
+  },
+  {
+   "chunk": 57,
+   "start": "2021-09-08",
+   "sb": null,
+   "net": -5826.82,
+   "trades": 24,
+   "bal_after": 143830.99
+  },
+  {
+   "chunk": 58,
+   "start": "2021-10-07",
+   "sb": null,
+   "net": -1720.42,
+   "trades": 20,
+   "bal_after": 142110.57
+  },
+  {
+   "chunk": 59,
+   "start": "2021-11-05",
+   "sb": null,
+   "net": -413.37,
+   "trades": 26,
+   "bal_after": 141697.2
+  },
+  {
+   "chunk": 60,
+   "start": "2021-12-07",
+   "sb": null,
+   "net": 11224.04,
+   "trades": 20,
+   "bal_after": 152921.24
+  },
+  {
+   "chunk": 61,
+   "start": "2022-01-06",
+   "sb": null,
+   "net": -1391.49,
+   "trades": 31,
+   "bal_after": 151529.75
+  },
+  {
+   "chunk": 62,
+   "start": "2022-02-07",
+   "sb": null,
+   "net": -6918.34,
+   "trades": 18,
+   "bal_after": 144611.41
+  },
+  {
+   "chunk": 63,
+   "start": "2022-03-09",
+   "sb": null,
+   "net": 5726.02,
+   "trades": 26,
+   "bal_after": 150337.43
+  },
+  {
+   "chunk": 64,
+   "start": "2022-04-07",
+   "sb": null,
+   "net": 624.38,
+   "trades": 26,
+   "bal_after": 150961.81
+  },
+  {
+   "chunk": 65,
+   "start": "2022-05-09",
+   "sb": null,
+   "net": 33.9,
+   "trades": 22,
+   "bal_after": 150995.71
+  },
+  {
+   "chunk": 66,
+   "start": "2022-06-08",
+   "sb": null,
+   "net": 27040.08,
+   "trades": 21,
+   "bal_after": 178035.79
+  },
+  {
+   "chunk": 67,
+   "start": "2022-07-11",
+   "sb": null,
+   "net": -549.7,
+   "trades": 27,
+   "bal_after": 177486.09
+  },
+  {
+   "chunk": 68,
+   "start": "2022-08-09",
+   "sb": null,
+   "net": 13515.56,
+   "trades": 27,
+   "bal_after": 191001.65
+  },
+  {
+   "chunk": 69,
+   "start": "2022-09-08",
+   "sb": null,
+   "net": -510.7,
+   "trades": 22,
+   "bal_after": 190490.95
+  },
+  {
+   "chunk": 70,
+   "start": "2022-10-07",
+   "sb": null,
+   "net": -143.84,
+   "trades": 24,
+   "bal_after": 190347.11
+  },
+  {
+   "chunk": 71,
+   "start": "2022-11-07",
+   "sb": null,
+   "net": 84.06,
+   "trades": 25,
+   "bal_after": 190431.17
+  },
+  {
+   "chunk": 72,
+   "start": "2022-12-07",
+   "sb": null,
+   "net": -2892.97,
+   "trades": 20,
+   "bal_after": 187538.2
+  },
+  {
+   "chunk": 73,
+   "start": "2023-01-09",
+   "sb": null,
+   "net": -60.23,
+   "trades": 25,
+   "bal_after": 187477.97
+  },
+  {
+   "chunk": 74,
+   "start": "2023-02-08",
+   "sb": null,
+   "net": 190.17,
+   "trades": 18,
+   "bal_after": 187668.14
+  },
+  {
+   "chunk": 75,
+   "start": "2023-03-10",
+   "sb": null,
+   "net": 417.81,
+   "trades": 24,
+   "bal_after": 188085.95
+  },
+  {
+   "chunk": 76,
+   "start": "2023-04-11",
+   "sb": null,
+   "net": 18983.93,
+   "trades": 25,
+   "bal_after": 207069.88
+  },
+  {
+   "chunk": 77,
+   "start": "2023-05-10",
+   "sb": null,
+   "net": -1265.14,
+   "trades": 24,
+   "bal_after": 205804.74
+  },
+  {
+   "chunk": 78,
+   "start": "2023-06-09",
+   "sb": null,
+   "net": 2462.17,
+   "trades": 24,
+   "bal_after": 208266.91
+  },
+  {
+   "chunk": 79,
+   "start": "2023-07-12",
+   "sb": null,
+   "net": 1276.91,
+   "trades": 25,
+   "bal_after": 209543.82
+  },
+  {
+   "chunk": 80,
+   "start": "2023-08-10",
+   "sb": null,
+   "net": 11851.71,
+   "trades": 25,
+   "bal_after": 221395.53
+  },
+  {
+   "chunk": 81,
+   "start": "2023-09-11",
+   "sb": null,
+   "net": -905.68,
+   "trades": 24,
+   "bal_after": 220489.85
+  },
+  {
+   "chunk": 82,
+   "start": "2023-10-10",
+   "sb": null,
+   "net": -238.55,
+   "trades": 30,
+   "bal_after": 220251.3
+  },
+  {
+   "chunk": 83,
+   "start": "2023-11-08",
+   "sb": null,
+   "net": -652.62,
+   "trades": 22,
+   "bal_after": 219598.68
+  },
+  {
+   "chunk": 84,
+   "start": "2023-12-08",
+   "sb": null,
+   "net": 876.24,
+   "trades": 22,
+   "bal_after": 220474.92
+  },
+  {
+   "chunk": 85,
+   "start": "2024-01-10",
+   "sb": null,
+   "net": -273.94,
+   "trades": 28,
+   "bal_after": 220200.98
+  },
+  {
+   "chunk": 86,
+   "start": "2024-02-09",
+   "sb": null,
+   "net": 1403.58,
+   "trades": 28,
+   "bal_after": 221604.56
+  },
+  {
+   "chunk": 87,
+   "start": "2024-03-12",
+   "sb": null,
+   "net": -406.72,
+   "trades": 25,
+   "bal_after": 221197.84
+  },
+  {
+   "chunk": 88,
+   "start": "2024-04-11",
+   "sb": null,
+   "net": -1218.5,
+   "trades": 31,
+   "bal_after": 219979.34
+  },
+  {
+   "chunk": 89,
+   "start": "2024-05-10",
+   "sb": null,
+   "net": 9726.83,
+   "trades": 27,
+   "bal_after": 229706.17
+  },
+  {
+   "chunk": 90,
+   "start": "2024-06-11",
+   "sb": null,
+   "net": -1068.6,
+   "trades": 28,
+   "bal_after": 228637.57
+  },
+  {
+   "chunk": 91,
+   "start": "2024-07-12",
+   "sb": null,
+   "net": 1378.08,
+   "trades": 25,
+   "bal_after": 230015.65
+  },
+  {
+   "chunk": 92,
+   "start": "2024-08-12",
+   "sb": null,
+   "net": -330.02,
+   "trades": 29,
+   "bal_after": 229685.63
+  },
+  {
+   "chunk": 93,
+   "start": "2024-09-11",
+   "sb": null,
+   "net": -790.58,
+   "trades": 18,
+   "bal_after": 228895.05
+  },
+  {
+   "chunk": 94,
+   "start": "2024-10-10",
+   "sb": null,
+   "net": 89.85,
+   "trades": 18,
+   "bal_after": 228984.9
+  },
+  {
+   "chunk": 95,
+   "start": "2024-11-08",
+   "sb": null,
+   "net": -762.88,
+   "trades": 21,
+   "bal_after": 228222.02
+  },
+  {
+   "chunk": 96,
+   "start": "2024-12-10",
+   "sb": null,
+   "net": 8611.48,
+   "trades": 25,
+   "bal_after": 236833.5
+  },
+  {
+   "chunk": 97,
+   "start": "2025-01-13",
+   "sb": null,
+   "net": -1784.35,
+   "trades": 29,
+   "bal_after": 235049.15
+  },
+  {
+   "chunk": 98,
+   "start": "2025-02-12",
+   "sb": null,
+   "net": 3489.91,
+   "trades": 30,
+   "bal_after": 238539.06
+  },
+  {
+   "chunk": 99,
+   "start": "2025-03-14",
+   "sb": null,
+   "net": 1159.19,
+   "trades": 25,
+   "bal_after": 239698.25
+  },
+  {
+   "chunk": 100,
+   "start": "2025-04-14",
+   "sb": null,
+   "net": -776.02,
+   "trades": 28,
+   "bal_after": 238922.23
+  },
+  {
+   "chunk": 101,
+   "start": "2025-05-14",
+   "sb": null,
+   "net": -548.89,
+   "trades": 26,
+   "bal_after": 238373.34
+  },
+  {
+   "chunk": 102,
+   "start": "2025-06-13",
+   "sb": null,
+   "net": 1802.4,
+   "trades": 19,
+   "bal_after": 240175.74
+  },
+  {
+   "chunk": 103,
+   "start": "2025-07-16",
+   "sb": null,
+   "net": 1370.13,
+   "trades": 29,
+   "bal_after": 241545.87
+  },
+  {
+   "chunk": 104,
+   "start": "2025-08-14",
+   "sb": null,
+   "net": -623.44,
+   "trades": 29,
+   "bal_after": 240922.43
+  },
+  {
+   "chunk": 105,
+   "start": "2025-09-15",
+   "sb": null,
+   "net": -156.2,
+   "trades": 25,
+   "bal_after": 240766.23
+  },
+  {
+   "chunk": 106,
+   "start": "2025-10-14",
+   "sb": null,
+   "net": 3237.51,
+   "trades": 20,
+   "bal_after": 244003.74
+  },
+  {
+   "chunk": 107,
+   "start": "2025-11-12",
+   "sb": null,
+   "net": 119.35,
+   "trades": 31,
+   "bal_after": 244123.09
+  },
+  {
+   "chunk": 108,
+   "start": "2025-12-12",
+   "sb": null,
+   "net": -2297.98,
+   "trades": 29,
+   "bal_after": 241825.11
+  },
+  {
+   "chunk": 109,
+   "start": "2026-01-14",
+   "sb": null,
+   "net": 707.21,
+   "trades": 25,
+   "bal_after": 242532.32
+  },
+  {
+   "chunk": 110,
+   "start": "2026-02-13",
+   "sb": null,
+   "net": 13415.49,
+   "trades": 22,
+   "bal_after": 255947.81
+  },
+  {
+   "chunk": 111,
+   "start": "2026-03-17",
+   "sb": null,
+   "net": 278.05,
+   "trades": 25,
+   "bal_after": 256225.86
+  },
+  {
+   "chunk": 112,
+   "start": "2026-04-16",
+   "sb": null,
+   "net": 3363.58,
+   "trades": 29,
+   "bal_after": 259589.44
+  },
+  {
+   "chunk": 113,
+   "start": "2026-05-15",
+   "sb": null,
+   "net": 272.75,
+   "trades": 30,
+   "bal_after": 259862.19
+  },
+  {
+   "chunk": 114,
+   "start": "2026-06-16",
+   "sb": null,
+   "net": -2463.0,
+   "trades": 18,
+   "bal_after": 257399.19
+  },
+  {
+   "chunk": 115,
+   "start": "2026-07-17",
+   "sb": null,
+   "net": 1016.6,
+   "trades": 24,
+   "bal_after": 258415.79
+  },
+  {
+   "chunk": 116,
+   "start": "2026-08-17",
+   "sb": null,
+   "net": -1161.45,
+   "trades": 24,
+   "bal_after": 257254.34
+  },
+  {
+   "chunk": 117,
+   "start": "2026-09-16",
+   "sb": null,
+   "net": 8737.01,
+   "trades": 26,
+   "bal_after": 265991.35
+  },
+  {
+   "chunk": 118,
+   "start": "2026-10-15",
+   "sb": null,
+   "net": -29.32,
+   "trades": 22,
+   "bal_after": 265962.03
+  },
+  {
+   "chunk": 119,
+   "start": "2026-11-13",
+   "sb": null,
+   "net": -231.17,
+   "trades": 6,
+   "bal_after": 265730.86
+  }
+ ]
+}

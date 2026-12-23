@@ -1,0 +1,107 @@
+{
+ "BnH_30y": {
+  "total_return_pct": 1012.3,
+  "cagr_pct": 8.1,
+  "max_dd_pct": -56.5,
+  "sharpe": 0.5,
+  "trades": 1
+ },
+ "F1_FNG_fear15_buy5d": {
+  "total_return_pct": 8.7,
+  "cagr_pct": 0.27,
+  "max_dd_pct": -9.4,
+  "sharpe": 0.11,
+  "trades": 36,
+  "window_years": 6
+ },
+ "F2_FNG_greed80_long": {
+  "total_return_pct": -3.3,
+  "cagr_pct": -0.11,
+  "max_dd_pct": -4.7,
+  "sharpe": -0.22,
+  "trades": 12,
+  "window_years": 6
+ },
+ "F3_FNG25_200DMA": {
+  "total_return_pct": 21.7,
+  "cagr_pct": 0.64,
+  "max_dd_pct": -6.2,
+  "sharpe": 0.36,
+  "trades": 46,
+  "window_years": 6
+ },
+ "G1_BOLL%b_0.05_buy": {
+  "total_return_pct": 64.6,
+  "cagr_pct": 1.63,
+  "max_dd_pct": -11.4,
+  "sharpe": 0.4,
+  "trades": 322
+ },
+ "G2_BOLL_breakout_ride": {
+  "total_return_pct": -12.7,
+  "cagr_pct": -0.44,
+  "max_dd_pct": -18.1,
+  "sharpe": -0.2,
+  "trades": 390
+ },
+ "G3_KELTNER_trend": {
+  "total_return_pct": -71.2,
+  "cagr_pct": -3.95,
+  "max_dd_pct": -78.4,
+  "sharpe": -0.11,
+  "trades": 235
+ },
+ "G4_W%R14_buy": {
+  "total_return_pct": 102.6,
+  "cagr_pct": 2.31,
+  "max_dd_pct": -11.1,
+  "sharpe": 0.66,
+  "trades": 384
+ },
+ "H1_VIX_ratio1.2_long5d": {
+  "total_return_pct": -15.6,
+  "cagr_pct": -0.55,
+  "max_dd_pct": -29.8,
+  "sharpe": -0.08,
+  "trades": 16
+ },
+ "H2_3downstreak_buy3d": {
+  "total_return_pct": 73.5,
+  "cagr_pct": 1.8,
+  "max_dd_pct": -23.6,
+  "sharpe": 0.35,
+  "trades": 534
+ },
+ "H3_SHORT_RIP_rsi95": {
+  "total_return_pct": -1.4,
+  "cagr_pct": -0.05,
+  "max_dd_pct": -3.0,
+  "sharpe": -0.06,
+  "trades": 2
+ },
+ "H4_5daylow_pullback": {
+  "total_return_pct": 61.3,
+  "cagr_pct": 1.56,
+  "max_dd_pct": -6.8,
+  "sharpe": 0.66,
+  "trades": 332
+ },
+ "H5_TUE_FRI_dow": {
+  "total_return_pct": 18.0,
+  "cagr_pct": 0.54,
+  "max_dd_pct": -38.0,
+  "sharpe": 0.11,
+  "trades": 4512
+ },
+ "H6_REGIME_1.5x": {
+  "total_return_pct": 71.3,
+  "cagr_pct": 1.76,
+  "max_dd_pct": -31.4,
+  "sharpe": 0.21,
+  "trades": 780
+ },
+ "_meta": {
+  "beat_bar": "sharpe>1.67 on >=10y",
+  "rig": "1-day lag, 1bp costs"
+ }
+}

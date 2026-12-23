@@ -1,0 +1,411 @@
+NaviPlan Portfolio Tracker for Mutual Funds, Stocks, Goals
+Hi, I'm Patu from Freefin Calal. I'm
+delighted to announce the launch of
+Na'vi plan, a privacy first portfolio
+tracker uh developed by Naviran Tech run
+by my friend Gokul and uh Freefinkel has
+also collaborated in a very small way in
+terms of recommendations and suggestions
+for the development of this tool. uh the
+tool uh going forward will be available
+uh as an option uh in the portfolio
+tracker segment of freefincal.com.
+So the URL of this tool is
+fin.naviran.in.
+You can see the link in the description.
+You can also see it in the freefinal
+menu. But that's the um uh URL. You can
+just pass it and have a look at it. Uh
+so I'm going to introduce the features
+of this tool now. So basically the idea
+is that you have a portfolio tracker
+which will track your mutual funds which
+will track your stocks and your FDS
+and there is no data that is stored in
+uh any other place except your own PC or
+your own phone. So it's privacy first in
+that way. All the data is stored on your
+device. It's 100% local and you'll have
+to kick things off by um using this menu
+on the dashboard where you have uh an
+import cash statement option. So CAS is
+consolidated account statement. You can
+get it from um the CAMS website. Most
+people know it but you can you can
+always use this link and get it. So
+you'll have to import this statement. So
+uh usually cash statements are password
+protected but just for the sake of this
+video I've removed the password from the
+file. So you can I'm just going to uh
+upload it without the password but
+usually it'll ask you if there is a
+password it'll just ask you for the
+password and you have to enter the
+password. So you can now see that uh I
+have imported all my transactions. This
+is the dummy portfolio. This is not my
+uh uh my cash statement. This is just
+for the purpose of this video. So you
+can see there are 10 folios and there
+are 405 transactions
+and you can just go to the dashboard and
+you can see the uh totally invested
+amount the current value uh the total
+gain and the portfolio XIR of course the
+current value is the value of uh of the
+cash date that is when you got the cash
+file. So that is 4th June. So if you
+want to refresh the market data this is
+what you had to do uh whenever you want
+to use the tool. So you can simply
+refresh the market data and it will
+fetch the correct now and uh latest
+stock prices. So there it is. Now it's
+all refreshed and you can see the
+uh the now date is 12th June which is
+the last business day at the time of
+making this video. So you can see this
+and then it'll give you a breakup of
+your assets asset allocation. There's a
+uh it'll tell you how much you have
+invested and how much you have uh gained
+or lost and uh these are all your
+holdings. All the data is there. Uh this
+is basically from the cash statement
+with the XIR calculated and you can uh
+link it to different goals and this is
+the uh main USB of this tool uh along
+with the fact that it is privacy uh
+first. Um we'll get to there before that
+I just want to show you around and then
+we'll come to the goals. Now what is
+very important is that all the data is
+stored in the indexed uh database of
+your browser. Therefore what you should
+do is to export a backup uh in uh in in
+a JSON format and you can push it to a
+cloud storage location. So if uh if you
+want to look at your portfolio holdings
+at in a different PC or if you want to
+look at it in your mobile uh you started
+using it in a PC and you want to use it
+in your mobile you can simply um go to
+this uh uh fin.navan.in
+uh verify your account and then you can
+simply import your JSON file and all
+your data will be uh will be there. Now
+there are two ways for you to use this.
+uh one is there are people who who don't
+like to look at their portfolio
+frequently. So they'll only look at it
+very occasionally once a month or once
+in a few months and so on. That is the
+right way to do. Uh but such few people
+are few in number. Uh so for them all
+they need to do is import the cash
+statement again. When they do it they
+can simply uh choose to override uh the
+existing portfolio and everything uh
+will be updated and you can refresh the
+market data and so it's all it's all
+good. uh in case for people like me if
+you have given different emails to
+different uh AMC's then you will need
+two or three cash statements for
+corresponding to each email. So in that
+case when you you can upload one cash
+statement after the other and you can
+ask them to merge the data. So then all
+the data will also be updated. Thanks to
+this tool, I found a few errors uh in my
+own um Google Sheets tool that I have on
+free final and I was able to correct
+them thanks to uh Navi plan. So uh
+that's one way to do it. Just use the
+cast whenever you want and you can just
+update the cast. That's very fast and
+easy to do. Or if you want to manually
+add future transactions, then you can
+also add individual transactions using
+this transaction uh menu. who can add
+the uh enter the data and so on. Um in
+future um uh the the developer Google
+wants to add uh automated SIP
+transaction inclusion as well. But that
+is depends on user feedback and so on.
+But as of now the C upload is extremely
+easy and u it's running very smooth. So
+um I mean as of now I don't see the need
+for it. So um so I've talked about what
+you see in the dashboard the import uh
+thing uh the transaction and you can
+also uh get data about your mutual funds
+other mutual funds m and so on. Here you
+can um this is something you can you
+know search for your fund name scheme
+codes and if you if you want to get the
+scheme code for adding transactions and
+so on you can get it here. Of course
+Google has more plans for adding more
+analytics here for each mutual funds and
+so on. So that's uh down the line. Um
+and the biggest plus for me in terms of
+a portfolio tracker the biggest plus is
+as a user because I have used it
+extensively and I've been uh a pain on
+uh Google's neck telling him this is
+wrong that is wrong change this this is
+not convenient and so on all those bugs
+have been uh eradicated and it's all uh
+ready for uh you know uh uh publication
+now and that's why we hence this video
+but the most important uh uh benefit of
+using this tool is updates and patches
+and fixes can be done flawlessly. So, uh
+all you need to do if you want to update
+to the latest version, all you need to
+do is to simply refresh the page. If you
+simply refresh the page, then any
+updates if they are there, they will get
+updated into the front end and you are
+good to go. your data will not get uh
+erased because your data is stored
+locally in your browser and only the
+front end with the new features will get
+changed and then it'll pull back the
+data from your uh index database. Uh so
+in that way it is extremely simple. You
+don't need to install new software. You
+don't need that's all very painful to
+do. Uh this is uh very very simple and
+it still maintains absolutely absolute
+privacy. For example, the cash statement
+uh uploading the cache statement, no
+data goes to any server. Everything
+stays in your PC and uh the the tool
+simply strips off all private data and
+discards it and simply enters your uh
+transaction. So from that point of view,
+it is extremely convenient as well as
+privacy first. That combination of
+convenience and privacy uh first is
+often very hard to achieve uh in
+developing tools. But I think Google has
+managed to do that uh very very well.
+And uh before you we talk about the
+goals, let's take a look at the settings
+here. So this is for the exporting the
+data, you can uh get a full uh data and
+you can also export it as an Excel
+sheet. You can also import it from a
+previous backup, you can also import it.
+And in case your refresh market data in
+for some reason is not working, you can
+simply go to the AMFI website and
+there's a text called naval.ext. You can
+just u you know pull that text and push
+it push it into here and it will update
+the data. This is only as a fallback. Uh
+if the market refresh uh uh option
+available in the tool is not working
+just a fallback. And this is of course
+the clear all data. Everything will get
+cleared including your subscription will
+get cleared if you use this. And there
+is a support email available here as
+well as here. You can uh contact uh um
+uh Google for any issues uh as it is.
+And there's a very nice tour uh of the
+features um uh you know in the in in the
+form of screenshots and descriptions
+here. So you can have a look at that as
+well. That's also available outside the
+account. You can look at it. So I will
+leave you to do that on your own.
+Let's now look at the goals module. So
+you go to goals here and you set up a
+new goal here. So you can choose between
+retirement and other goals like uh
+education uh child's wedding, house,
+travel etc. So let's do retirement. And
+you can set the priority as high, medium
+or low. Uh so if you have multiple
+goals, so in the dashboard the goals
+will be listed according to priority. So
+I'll I'll set the priority to be high. I
+will set the current age as 35. The
+target retirement date is in uh June
+201. So that's 25 years uh from now. So
+that's good. And the current monthly
+expenses let's set it as uh let's say 1
+lakh.
+And inflation before retirement is 6%,
+inflation during retirement is let's say
+set it as also 6%. And uh the planned
+monthly SIP that is the amount I wish to
+invest. So let's say I want to set that
+at 50,000
+and the uh annual increase in the
+investments every year. So let's say I
+want I'll manage 5% increase in
+investments and the years in retirement.
+So how long I expect to be retired. So I
+will retire at the age of 60 in this uh
+scenario and I expect to live until age
+85. So that's 25 years in retirement and
+the uh return after retirement. So let's
+say I somehow try to manage uh 6% on the
+entire portfolio after tax. Um you you
+can choose your own. So some some people
+may find this low, some people may find
+this high. So you can choose whatever is
+uh you're comfortable with. Now the next
+is amount invested so far. You can
+either enter a flat number here or you
+can check this and you can allocate from
+your existing holdings that you have
+just uh you know uh uh downloaded via
+CS. So you can uh select here let's say
+these are not my holdings. This is just
+for example and you can also choose the
+percentage allocation. So if you have
+the same fund for two goals then you can
+choose let's say 50% of the money goes
+to this goal 50% to another goal and so
+on but please ensure that the weights
+are correctly matched. So you can't uh
+have more than 100% allocation and so
+on. So you it's up to you to match the
+weights but I will not get into that
+here because I'm going to do just one
+goal and I'll assume that all the entire
+amount 100% is allocated to this goal.
+So I've chosen three instruments here.
+There are other instruments which you
+can check for other goals and so on. So
+it's up to you. It's very flexible and
+there are multiple ways in which you can
+do this.
+Right? So um now comes the asset
+allocation strategy. So you can choose
+an initial asset allocation of of if you
+uh you know low uh equity, moderate
+equity or high equity. So you can have a
+conservative, moderate and aggressive
+kind of asset allocation strategies. But
+whatever you choose, you can always
+change these uh to whatever you like uh
+below. And the logic used is uh given
+here. So I'll just leave it at moderate.
+Then you choose to rebalance the
+portfolio
+every 12 months. The expected uh equity
+return is 11%. Expected debt return is
+7%. You can change this but I'll just
+leave it uh as it is as of now. Then
+comes the glide path. That is the way in
+which the equity allocation will be
+varied. So I've talked about this
+several times in my articles and videos
+that this is essential to reduce the
+sequence of returns risk and d-risk the
+portfolio gradually as the goal deadline
+uh nears. So you can choose different
+kinds of glide slopes. So for example,
+you can choose a sharp slope. In this
+you can see that the allocation changes
+by a small amount but then it sharply
+reduces to zero close to the gold tenure
+or you can choose a slightly faster
+slope. You can see the graph changing
+below. You can choose a moderate uh kind
+of slope slower slope or a more uh
+gentle kind of variation. So uh you can
+choose whatever you want uh which up to
+you. So I'll choose a gentle kind of
+variation. So it's a much more gradual
+decline. And then you have uh the asset
+allocation table here. Individually you
+can change the asset allocation for each
+year. If you don't like these preset
+options, you can always change it to
+whatever uh you think is appropriate.
+And uh what you have here is the
+rebalance advice given to you down the
+line in the future. But this will keep
+changing due to market conditions and
+how the uh corpus evolves. But you the
+advice that will matter to you is
+basically the current advice. So for
+example, if you set up the goal now,
+there's not much to do now, but after
+one year, the advice at that point in
+time for that year will will be relevant
+to you and you'll rebalance based on
+that and so on if you wish to do so. So
+these are suggestions for rebalancing so
+that your goal will uh you know uh stay
+on track. The goal corpus will stay on
+track and you will have a uh equity
+de-risking uh de-risking uh uh plan uh
+setup. So once you've done do all that
+then you can create the goal and now you
+can see here that the uh monthly SIP
+invested is 50,000 per month. Of course
+we say SIP but the total monthly
+investment is 50,000 per month. for that
+the projected corpus uh taking into
+account the current portfolio value the
+projected SIP and its growth at 5% every
+year over the over 25 years it will land
+up in a corpus of about um 8.87 crores
+but you need a target corpus of 12.87 87
+crores which means that you must
+increase your monthly investment. If you
+are or you must reduce your lifestyle.
+If you are not able to increase the
+monthly investments now don't worry
+about it. Most people will have this
+problem. You can always uh you know aim
+to keep your lifestyle in check in
+future and try to increase your
+investments in future. But this is the
+scenario as it is now. You can see here
+the postretirement analysis here. So for
+your current investment level and the
+projected corpus level uh the money will
+only last up to age 75 or 70 uh 7 about
+age 77 or so before age 78 it will you
+will run out of money. You need the
+money to last until age 85. So that is
+why you have a shortfall of of nearly 4
+crores there. So you can see here the
+annual withdrawal is shown here and the
+uh remaining corpus is shown and how
+long the remaining corpus will last. For
+example, this is 7.7 years which means
+that at this point in time the remaining
+corpus will last for the next 7.7 years
+and so on. So you can have this kind of
+nice insights uh from this goal
+tracking. You can also have a uh the
+rebalancing and the SIP plan shown here
+the the projected and the required uh
+amounts and so on. So you can have the
+glide path whatever you we set up uh and
+you have the advice on the rebalancing
+etc. You can all change this uh go back
+and change this you can go back and edit
+it here and change it and so on. So you
+can do a similar kind of exercise for
+your other goals. So you can create a
+new goal and set set this up and set uh
+tag other investments to uh this goal
+and so on and track your goals very
+efficiently along with your uh
+investments. So uh this is a summary of
+uh the Navi plan mutual fund portfolio
+tracker. Uh please uh go to fin.navan.in
+and um give it a try. Thank you.
+Bye-bye.

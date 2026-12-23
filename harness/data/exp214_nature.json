@@ -1,0 +1,77 @@
+{
+ "exp": 214,
+ "probe": "VIX-CONTEXT PROBE \u2014 FRED VIXCLS prev-day close (data-NA unlock)",
+ "decision_rule": "bridge EXISTS iff koi bucket dono-era same-sign |mean|>=1.0, n>=30",
+ "entries": 41112,
+ "days_no_vix": 68,
+ "buckets": {
+  "vix_lo": {
+   "old": {
+    "n": 8594,
+    "mean": 0.7,
+    "pos": 53.1
+   },
+   "new": {
+    "n": 7928,
+    "mean": 0.9,
+    "pos": 53.3
+   },
+   "both": {
+    "n": 16522,
+    "mean": 0.8,
+    "pos": 53.2
+   }
+  },
+  "vix_mid": {
+   "old": {
+    "n": 5840,
+    "mean": 0.8,
+    "pos": 53.1
+   },
+   "new": {
+    "n": 5202,
+    "mean": 0.7,
+    "pos": 51.4
+   },
+   "both": {
+    "n": 11042,
+    "mean": 0.7,
+    "pos": 52.3
+   }
+  },
+  "vix_hi": {
+   "old": {
+    "n": 6104,
+    "mean": -1.9,
+    "pos": 48.7
+   },
+   "new": {
+    "n": 7444,
+    "mean": -1.6,
+    "pos": 48.6
+   },
+   "both": {
+    "n": 13548,
+    "mean": -1.7,
+    "pos": 48.6
+   }
+  },
+  "vix_spike": {
+   "old": {
+    "n": 890,
+    "mean": -17.8,
+    "pos": 33.7
+   },
+   "new": {
+    "n": 772,
+    "mean": -17.6,
+    "pos": 34.6
+   },
+   "both": {
+    "n": 1662,
+    "mean": -17.7,
+    "pos": 34.1
+   }
+  }
+ }
+}

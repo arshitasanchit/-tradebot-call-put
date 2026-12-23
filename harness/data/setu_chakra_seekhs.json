@@ -1,0 +1,1749 @@
+{
+ "_comment": "SETU CHAKRA SEEKH-INVENTORY (user order): saari seekh-lines CHECKPOINT.md se extracted + status. Status values: BAKED (edge live), APPLIED-REJECT (tested, dead), CLOSED-WITH-PROOF (fixed seekh, protection value), PENDING-EXTERNAL (data wait), ANALYSIS-ONLY (descriptive, no engine-form), UNAPPLIED (bridge candidate).",
+ "counts_total_lines": 277,
+ "lines": [
+  {
+   "exp": "?",
+   "line": 64,
+   "text": "## OFFICIAL BAKE BAR (exp102-103 learnings included)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "?",
+   "line": 74,
+   "text": "exp102 seekh: blocking-type changes poori trajectory cascade karte",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "?",
+   "line": 132,
+   "text": "11. **SEEKH-APPLY RULE (FIXED — user order, exp176 ke baad)**: har ek",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "?",
+   "line": 133,
+   "text": "nayi seekh (learning) pe turant APPLY-EXPERIMENT hoga — seekh sirf",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "?",
+   "line": 134,
+   "text": "document nahi, testable action hai. Seekh ke type ke hisaab se:",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "?",
+   "line": 139,
+   "text": "Har seekh ka apply-experiment official screen + 10y verify se guzrega",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "?",
+   "line": 140,
+   "text": "(bake bar same). Seekh bina apply-experiment ke round-close nahi hoga.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "?",
+   "line": 744,
+   "text": "## Key insights (journey se seekha)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp175",
+   "line": 3133,
+   "text": "Bada seekh**: fails ab \"dead-ends\" nahi — har ek ka CORE written hai. Ye table aage koi bhi similar idea aaye toh turant compare hoga. exp172→173→174 ka chain is rule ki winning proof hai (symptom-fix 10y haara, core-fix 10y jeeta +2889).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp176",
+   "line": 3139,
+   "text": "## exp176 — CAUSE IMPROVE-2: ROOT-CAUSE seekh ka direct application (round-close)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp176",
+   "line": 3141,
+   "text": "User request**: \"is seekh ko apply karke humara cause improve kiya ja sakta hai?\" — haan, do tracks chalaye.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp176",
+   "line": 3158,
+   "text": "### Track B — Wrong-direction audit (seekh ko apne bakes pe ulta lagaya)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp177",
+   "line": 3171,
+   "text": "## exp177 — SEEKH-APPLY: FIXED RULE #11 ka pehla full round (round-close)",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp177",
+   "line": 3173,
+   "text": "User request**: \"har ek seekh pe apply-experiment karenge — ye rule banao, aur aaj ki saari seekhon pe lagao.\"",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp177",
+   "line": 3175,
+   "text": "### Naya FIXED RULE #11 — SEEKH-APPLY RULE (CHECKPOINT BAKE BAR me)",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp177",
+   "line": 3176,
+   "text": "Har nayi seekh pe turant apply-experiment: \"edge hai\" → boost screen (1.25-1.5 Kelly-cap); \"poison hai\" → pocket block (AND); \"direction galat\" → stack-minus-one audit; \"no-edge\" → closed forever. Official screen + 10y verify mandatory. **Seekh bina apply kiye round-close nahi hoga.**",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp177",
+   "line": 3178,
+   "text": "### Aaj ki seekhon ka apply-status (a to z audit)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp177",
+   "line": 3180,
+   "text": "| Seekh | Apply-experiment | Result |",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp177",
+   "line": 3192,
+   "text": "| Screen | Seekh | Official result |",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp177",
+   "line": 3202,
+   "text": "### Verdict: NO BAKE (honest) — par SEEKH-APPLY RULE ki value proof ho gayi",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp177",
+   "line": 3204,
+   "text": "Aaj ki SAARI seekhein ab closed-with-proof hain (koi open-loop seekh nahi bachi). Rule aage har round me enforce hoga.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp177",
+   "line": 3208,
+   "text": "Files**: harness/exp177_seekhapply.py, harness/data/exp177_seekhapply_results.json.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp178",
+   "line": 3210,
+   "text": "## exp178 — RETRO AUDIT (Rule #10 root-cause + Rule #11 seekh-apply, purani chat exp1-156)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp178",
+   "line": 3226,
+   "text": "Config me 82 REJECT blocks = authoritative repo record. Seekh statuses: 36 baked-with-proof, 18 applied-block, 15 closed-forever. Sirf 2 seekhs genuinely un-applied mile: Stochastic %K>80 aur Bollinger %B>1 (dono inverted = boost-side).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp179",
+   "line": 3247,
+   "text": "## exp179 — DEEP RE-AUDIT (user challenge: \"koi seekh apply nahi hui?\" re-check) — BAKE #34 ✅",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp179",
+   "line": 3249,
+   "text": "### Part A: 265 seekh-lines manual audit (harness/data/exp179_seek_lines.txt)",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp179",
+   "line": 3257,
+   "text": "1 genuinely un-reconciled seekh mila**: exp115-era \"50%-aas-paas avoid day\" claim INVERTED tha (mid-entries +152.83 positive) — par baked `range_middle_mult=0.5` (mid me size aadha) kabhi is seekh se reconcile nahi hua.",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp179",
+   "line": 3267,
+   "text": "Kyun kaam kiya: 0.5 mult winners ko hi kaat raha tha (bot ka edge range/mean-reversion me hai — mid entries usi edge ka hissa hain). exp115 seekh sahi thi, mult galat tha.",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp179",
+   "line": 3276,
+   "text": "Deep re-audit ka jawab: haan — ek seekh sach me un-applied thi, aur usne baseline +290.82 badha diya.",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp180",
+   "line": 3280,
+   "text": "## exp180 — FULL-PARTITION AUDIT (4 parts, Part A learning + Part B fail-root-cause, ek run)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp180",
+   "line": 3285,
+   "text": "### PART A — Learnings ka rule#11 status (har part)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp181",
+   "line": 3312,
+   "text": "## exp181 — LEARNING-APPLY (user rule: Part A ki HAR seekh apply, pass -> bake)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp181",
+   "line": 3314,
+   "text": "Har learning ka application — ek bhi na bache:",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp181",
+   "line": 3316,
+   "text": "| # | Learning (part) | Application | Result |",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp181",
+   "line": 3328,
+   "text": "| 11 | **exp179 brake-seekh (generalized)** | **L1 lo_mult 1.0**: +5924.73 (+27.10) **dd −26.91 EXPLODE** | **FAIL — 13th dd-explosion confirm** |",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp181",
+   "line": 3332,
+   "text": "### Verdict: NO BAKE — 3 fresh screens, 10 documented closures, ZERO learning bacha",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp186",
+   "line": 3451,
+   "text": "### Core seekh — \"hum = market\" ka instrument-proof",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp188",
+   "line": 3504,
+   "text": "### Part C: 10y screens — LOOK-AHEAD TRAP (round ka sabse bada seekh)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp189",
+   "line": 3520,
+   "text": "## exp189 — TRIPLE-COMPLETE (seekh A-to-Z + cause-ka-cause + watchlist, ek saath)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp197",
+   "line": 3577,
+   "text": "Seekh (FIXED)**: block-gate candidates me continuous-10y +N cascade-gains AKELA evidence KABHI nahi — bar-6 (official) + bar-9 (4y chunks) dono zaroori; cascade-gains chunk/official views me survive nahi karte to reject. 13th raw-signal≠stack-edge confirm.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp197b",
+   "line": 3584,
+   "text": "Naya FIXED seekh double-proof: continuous-10y cascade-gain akela evidence kabhi bake nahi.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp198",
+   "line": 3589,
+   "text": "Deliverables: `harness/data/book_pages/MASTER_page_learnings.csv` (6371 rows) + 22 per-book `.md` + per-book `.json.gz` (full page data).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp200",
+   "line": 3602,
+   "text": "10 montages vision-tool se analyzed; bache 12 ke diagram learnings OCR-text (exp199) + text-layer + context-pages se extract hue — vision-tool session-budget (20 calls) exhausted; montage PNGs repo me permanent (future re-verify possible).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp200",
+   "line": 3603,
+   "text": "Results: `harness/data/book_pages/VISION_diagram_learnings.md` — pivot_boss CPR/floor-pivots anatomy, Minervini flipbook (Trend Template, base-count lifecycle, VCP, tennis-ball, 3C-cheat), covel crisis-trend trades, Greenblatt special-situations, price_action setup geometry, subtle_art PDL/round-numbers, random_walk size/low-PE premiums.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp200",
+   "line": 3604,
+   "text": "Cross-book seekh**: diagram-rules baked engine se pehle se aligned (CPR-pullback=EMA9×VWAP pullback-cross; VCP=vol gates; fade-headline/exhaustion-gap=emo/fade families). Minervini context-rule (\"pattern utna achha jitna uska trend context\") = 13x \"raw-signal ≠ stack-edge\" ka independent book-proof.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp200b",
+   "line": 3608,
+   "text": "## exp200b — FULL PAGE-LEARNINGS PDF (user order: har page + har diagram ek PDF me, kuch skip nahi)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp200b",
+   "line": 3609,
+   "text": "`harness/book_pdf_report.py` (reportlab canvas, fast) -> `harness/data/book_pages/PAGE_LEARNINGS_FULL.pdf`",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp200b",
+   "line": 3611,
+   "text": "Section A = exp200 VISION diagram-learnings (22/22 books). Section B = per-book full pages (22 books, book-header + stats).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp201",
+   "line": 3616,
+   "text": "PDF ke first 50 pages = cover + vision section + aziz (75p) + candle_bible (168p) + charts_book/Gujral (459p) + darvas start. Har testable learning engine entry-moment (EMA9 pullback-cross, fwd12 bps, 39,519 entries, era-split 2022, MIN_N=30) pe nature-studied (`harness/nature201.py` -> `harness/data/exp201_nature.json`).",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp201",
+   "line": 3622,
+   "text": "Gujral RSI extremes (≤30: −0.7/−1.7; ≥70: −1.1/−0.2 dono-era negative): delta ~1.3bps — threshold ke neeche, block-gate banta to winner-cut risk (exp197 seekh) — sub-threshold reject",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp201",
+   "line": 3625,
+   "text": "Seekh (14th confirm)**: BOOK-derived raw signals bhi stack-edge nahi dete — \"raw-signal ≠ stack-edge\" ab books-layer pe bhi proven. Books ki asli value context/psychology me hai (jo engine me already baked), indicator-level signals me nahi.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp202",
+   "line": 3636,
+   "text": "Seekh (15th confirm — 2nd books-layer)**: index (SPY) pe single-stock book rules (darvas year-range) NA hote hain; baaki momentum/zone rules directionally sahi par edge 0.2-0.4bps = stack already soak chuka.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp203",
+   "line": 3645,
+   "text": "Seekh (16th confirm — 3rd books-layer)**: encyclopedia-level system rules bhi 1-1.2bps se upar nahi jaate; December-weakness ek documented observation hai (future multi-season data me re-check watchlist).",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp204",
+   "line": 3650,
+   "text": "CAUSALITY CATCH (round ki sabse badi seekh)**: pehle pass me rng_expand (day-range ≥1.5x of 20-day mean) ne −3.4/−2.0 dono-era negative diya (delta ~3.1bps = threshold se UPAR — pehla book-derived actionable candidate!) — par audit me pakda ki day_range[d] POORE din ka range tha (entry ke baad ke bars included) = LOOKAHEAD. Causal fix (running range up to entry bar) ke baad: −0.6/0.0 = DEAD. Pura ",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp205",
+   "line": 3661,
+   "text": "Seekh (18th confirm — 4th books-layer): ACD-style opening-range systems index-intraday fade pe kaam nahi karte; books ki \"when NOT to trade\" rules hamare engine me pehle se built-in hain.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp206",
+   "line": 3670,
+   "text": "Seekh (19th confirm — 5th books-layer): pivot_boss ke bar-anatomy rules (wick 35%, outside reversal) bhi engine entries pe dead — candle-anatomy family ab 6x proven non-predictive.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp207",
+   "line": 3678,
+   "text": "Seekh (20th confirm — 6th books-layer): pivot_boss ka CORE trade (Camarilla reversal) bhi index-intraday fade pe sub-threshold — S/R-level family (PDL, camarilla, value-area) ab 3x proven dead on our entries; fade ki asli level = EMA9×VWAP (baked), static overnight levels nahi.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp208",
+   "line": 3691,
+   "text": "Seekh: **21st raw-signal != stack-edge confirm (books-layer 7th)**. January effect direction sahi (Malkiel ka pakka calendar anomaly bhi humare entry-moment pe 0.8bps hi deta hai — seasonality family ab fully closed: Q1-Q4 + Dec + Jan). Weekday family first formal test — Mon best par era-inconsistent, Tue dono-era negative sub-threshold — dow family closed sub-threshold.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp209",
+   "line": 3705,
+   "text": "Seekh: **22nd raw-signal != stack-edge confirm (books-layer 8th)**. Minervini pullback-DEPTH axis (shallow vs deep correction) index pe flat — stage-2 context stock-specific hai, index pe depth koi edge nahi deta (multi-day trend exp187 reject ke saath consistent). Volume-dry-up (base completion) exp204 ka documented closure ab formally quantified. vol_hot slightly negative = inverted-family direc",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp210",
+   "line": 3717,
+   "text": "Seekh: **23rd raw-signal != stack-edge confirm (books-layer 9th)**. Van Tharp \"market type\" (realized-vol regime) exp204 ke VIX-context NA-watchlist ka measurable proxy nikla — bhi flat. Low-vol>high-vol direction hint baked low-vol filter ke saath consistent par magnitude zero.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp213",
+   "line": 3783,
+   "text": "Seekh: \"raw-signal ≠ stack-edge\" ka ek naya variant — kabhi kabhi raw signal entry-moment pe EXIST hi nahi karta (structural zero), instrument-compatibility check probe ke andar hona chahiye.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp214",
+   "line": 3789,
+   "text": "Seekh-apply: seedha worker screen exp215 (exp212 pattern).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp215",
+   "line": 3797,
+   "text": "DEEP SEEKH (nayi rule-seed): nature-probe price-bps screen NECESSARY but NOT SUFFICIENT — probe ke baad instrument-direction check mandatory: kya ye price-edge humari option-side ke saath sign-flip hota hai? Price-bps signal instrument-PnL me invert ho sakta hai.**",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp216",
+   "line": 3800,
+   "text": "## exp216 — SEEKH-APPLY: instrument-direction check (exp215 ki nayi rule ka application) — SIGN-INVERSION CONFIRMED, boost REJECT",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp216",
+   "line": 3801,
+   "text": "Application of exp215 seekh (\"post-probe instrument-direction check mandatory\"): worker trade_log me `side` field add (open_side = dd.value at buy; log-only, default behavior unchanged). 10y bslog run (120 chunks, log_trades) EXACT match +9093.68 / 717t — surgery safe.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp216",
+   "line": 3808,
+   "text": "CONFIRM: 10y ke 68% profit sirf 22 spike-day PUT trades se** — avg 22x normal trade. exp215 ka sign-inversion seekh instrument-level pe PROVEN: negative price-fwd = PUT bullish, engine ka fade-DNA + risk-layer ye alignment pehle se karta hai.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp216",
+   "line": 3811,
+   "text": "Seekh-apply verdict: exp215 ki seekh POORI tarah apply ho gayi — (1) rule instrument-level confirm hua, (2) ek candidate (call-block) structural no-op nikla, (3) doosra (put-boost) 10y me reject. VIX spike signal ka poora decision-tree ab closed: block ❌ (exp215) | call-block no-op | put-boost ❌ (exp216). Signal khud engine ka DESIGNED profit hai — chhedna hi nuksan.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp217",
+   "line": 3814,
+   "text": "## exp217 — SEEKH-APPLY RETRO: 2 nayi layers (sign-inversion + designed-edge) ko BAKE #38 pe retro-apply — VALIDATION PASS (no-op, bake strengthened)",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp217",
+   "line": 3815,
+   "text": "Application: exp216 ki 2 nayi seekhs retro-apply bake #38 (bookscore_block) pe — kya blocked trades direction-skewed hain (refinement possible?). Method: bs0log (bookscore OFF + log, 120 chunks, EXACT +6071.49/784t) vs bslog diff = blocked trades + side field.",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp217",
+   "line": 3818,
+   "text": "Layer-2 seekh ka verdict: bake #38 ab direction-proven + day-type-proven — \"water takes shape\" state ka direct proof: system pehle se dono nayi layers ke hisaab se optimally fitted hai (blocked set me na koi direction-mixing, na koi day-type-mixing, na koi winner cut).",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp218",
+   "line": 3827,
+   "text": "Seekh: data-NA unlock ka full pipeline ab PROVEN repeatable (VIX → DXY/oil): fetch → causal probe → pre-registered rule → direction-layer agar bridge mile. 2 me se 2 unlock \"kuch nahi\" nikla = data ki kami thi, edge ki kami nahi — exp187 ka \"direction ki kami nahi, data ki kami hai\" claim ab quantified.",
+   "status": "CLOSED"
+  },
+  {
+   "exp": "exp219",
+   "line": 3841,
+   "text": "Seekh: bridge-probe pass karna BAKE ke liye zaroori hai par KAAFI nahi — instrument-direction + cascade-effect screen (4y + official blocked-trade PnL) bake-bar ka hissa hai. Ye exp215/216 seekh ka 3rd application.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp220",
+   "line": 3855,
+   "text": "Direction seekh: fear = contrarian-bounce sign SAHI hai (pre +1.16, fear me entries better) — par post-era decay 0.41 = edge khaa gaya, actionable nahi. exp194 emotion-instrument ab data-side se bhi justified-default-off: sentiment signal measurable hai aur weak/dying nikla — na block, na boost bake-bar cross karta hai.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp220",
+   "line": 3857,
+   "text": "Nature-study seekh (round-level): 3 successive unlocks (VIX, DXY+oil, FNG) = 3 \"kuch nahi\" — exp187 ka claim quantified-final: **direction ki kami nahi thi, data ki kami thi, aur jab data aaya to edge bhi thi hi nahi** — jo edge tha (VIX spike PUT, breakdown bounce) wo engine ka designed-edge already hai. External buttons ka poora measurable map ab closed.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp221",
+   "line": 3860,
+   "text": "## exp221 — SEEKH-APPLY BAKE-AUDIT (exp219/220 round ki seekh → 34 active bakes pe lens): AUDIT PASS + seekh UPGRADED, candidate REJECT — NO BAKE",
+   "status": "CLOSED"
+  },
+  {
+   "exp": "exp221",
+   "line": 3861,
+   "text": "Seekh-apply method: exp219/220 ki round-seekh (\"nature-edge jo probe-pass hota hai wo engine ke designed-edge me already hai\") ko audit-lens banaya — kya 2 proven designed-edge zones (VIX-spike PUT, w6b brkdn-bounce PUT) final-stack me survive karte hain ya koi active bake unhe block karta hai? nature221.py: 400 brkdn days + 110 VIX-spike days (fred_vixcls, prev-day +3pt) vs 120 bslog chunks ke 71",
+   "status": "CLOSED"
+  },
+  {
+   "exp": "exp221",
+   "line": 3862,
+   "text": "AUDIT RESULT — SEEKH CONFIRMED + UPGRADED (10y scale pe quantified):**",
+   "status": "CLOSED"
+  },
+  {
+   "exp": "exp222",
+   "line": 3948,
+   "text": "Seekh (round ka gold):** dealer-gamma DATA ab poora exposed (fingerprint suite + 2008-day series), par operator ka SIGN engine ke liye separator nahi — 'water takes shape' ko external-regime overlay bhi nahi chhodta. T7 pehla gate jo dono-eras-better dikha par sample rarity ne bar fail kiya.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3969,
+   "text": "Verdict: BATCH = NO NEW BRIDGE (7/7).** Watchlist do tarah nikli: (1) massive profit-carriers jo engine ALREADY harvest karta hai (opbelow+orb+nocsd = designed-edge zones, ~122% cover — exp221 brkdn-zone seekh ka repeat @batch scale), (2) tiny/era-flipped/no-power. Seekh 3rd baar quantified: nature-edge designed-edge me hota hai; watchlist batch ka kaam ab complete.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3976,
+   "text": "Baseline UNTOUCHED: 22t +5,731.07 / 77.3% / -17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130. Parked: seekh-apply (wl_boost 1.25/1.5 on opbelow/orb/nocsd carriers — batch seekh ka apply-experiment).",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3978,
+   "text": "## exp222-ROOT-CAUSE-BRIDGES round: 4 fails ka cause-ka-cause -> 3 pre-registered bridges TESTED — B1 +825 both-eras 0-harm (NO BAKE, density structural), B2/B3 REJECT; CORE seekh: CRISIS-HARVESTER",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3979,
+   "text": "Root-cause chains (user order: cause ka cause pehle):** (1) GEX-sign fail -> engine trades dono dealer-regimes me net-positive -> gamma-sign ENVIRONMENT measure karta hai, entry-quality nahi -> CORE: environment-overlay me separator power zero (2 vendors se confirm). (2) SANITY fail -> wild days profitable -> extreme = TP-tail source -> CORE: engine CRISIS-HARVESTER (stress = hunting ground). (3) ",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3981,
+   "text": "B2 wl_boost 1.25/1.5 (watchlist seekh apply): CATASTROPHIC REJECT — official 11t +2,172 (22->11 trades!), 10y -1,484 (313t, pre-era -1,981).** NAYA mechanism: boost qty badhata hai -> balance drain -> subsequent entries reject = balance-PATH destruction (sirf tail-cut nahi). Sizing-family 19th confirm, boost family CLOSED FOREVER (19x).",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp222",
+   "line": 3983,
+   "text": "CORE seekh (round ka gold):** Engine CRISIS-HARVESTER hai — jo bhi external signal STRESS measure karta hai (wild-day, extreme-gamma, falling-knife), wahan engine ke TP-tail-winners hain; block = anti-selection (7th mirror). Sirf STATE-based soft interventions (falling-knife size-reduce) neutral-to-positive hote hain, aur wo bhi bake-bar ka density bar cross nahi kar sakte (structural). Environmen",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3984,
+   "text": "Surgery:** T67_SIZE + WL_BOOST + GEX_EXTREME_PCT OV keys (sab default-off, EXACT PASS 22t +5731.07). Staged: exp222_bridge_batch.json (screens + learnings + 4y audit).",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3987,
+   "text": "## exp222-SEEKH-APPLY round: CRISIS-HARVESTER seekh ka FULL application — t67_size family MONOTONE complete (0-harm), non-carrier cut REJECT, \"all learnings applied\" verdict CLOSE",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3988,
+   "text": "Application 1 (CRISIS-HARVESTER seekh → state-based soft family): t67_size sensitivity family 10y me COMPLETE — block (T7) +1,634 > 0.25x +1,225 > 0.5x +825 > 0.75x +424 > base 0.** PERFECTLY MONOTONE (harsher = more gain, linear dose-response) = genuine family, knife-edge NAHI. Har point: dono eras better + dd SAME + official EXACT + 717t. 0.25x: +10,319.00 (pre +3,803 / post +6,516); 0.75x: +9,5",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3989,
+   "text": "Application 2 (watchlist seekh ka doosra ratha — non-carrier soft-size cut): REJECT.** noncarrier_size 0.5x = 10y −93.47 (pre −309 worse, dd −1,171.71 worse); 0.25x = −149.50 (pre −459, dd −1,187.86). Seekh confirm: \"no-power\" tags bhi net-positive mass rakhte hain (pma_up_anti n=384 +559) — kaatna = profit kaatna. **Watchlist seekh ab dono directions measured-closed: boost ❌ catastrophic (balance",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3990,
+   "text": "Loader-arm bug (2nd instance, ROOT-CAUSE caught): noncarrier_size akela set → _wl build nahi hota tha (condition sirf LOG_META/WL_BOOST pe) → pehla dono screens +0.00 EXACT-thi-par-UNARMED.** Fix: arm condition me NONCARRIER_SIZE add + FRESH cache tags (e222_ncb*) se rerun. Seekh: behavior-OV ka pehla run +0.00 = result NAHI, red flag — hamesha trigger-count verify karo (B3 gex_extreme same class)",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3991,
+   "text": "Verdict \"JITNI BHI LEARNINGS APPLY KARO\": COMPLETE.** Inventory: (1) nature-edge-in-designed-edge 3× confirm → boost/cut dono reject = engine stack optimal; (2) boost balance-PATH destruction 19× → reconfirmed; (3) GEX sign+magnitude closed (2 vendors) → koi application bacha nahi; (4) CRISIS-HARVESTER → t67_size monotone family = POSITIVE application (best soft +1,225, block +1,634); (5) sizing-p",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3992,
+   "text": "Surgery: NONCARRIER_SIZE OV key (default-off, EXACT PASS 22t +5,731.07). Staged: exp222_seekh_apply.json (family map + non-carrier screens + verdict). Driver: exp222m_seekh_apply.py.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3995,
+   "text": "## exp222-ROOT-CAUSE-B4 round: non-carrier-cut fail ka cause-ka-cause → adapt bridge B4 TESTED → REJECT/DEAD (seekh deeper confirm: state-at-entry > history)",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3997,
+   "text": "Bridge B4 (pre-registered, UPDAY_ADAPT pattern): NONCARRIER_ADAPT — causal trailing-K realized-PnL detector, cut 0.5x sirf jab tagged population bleeding ho, cold-start disarmed.** Results: k=12/k=6 → 0 triggers (STRUCTURAL DISARM: 21d chunk me ~3.9 tagged trades, k>density impossible — learning: adaptive-K chunk-density scale pe); k=3 → 0 triggers; k=2 → 1 trigger/10y, delta −11.57 (winner cut). ",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 3999,
+   "text": "DEEPER SEEKH (round ka gold):** STATE-BASED-AT-ENTRY (T7 7-falling-bars — structural, entry pe measurable) hi kaam karne wala intervention family hai; HISTORY-based arming (realized trailing) break-even populations pe kabhi fire nahi hota = dead family. CRISIS-HARVESTER seekh ab is se bhi deeper confirm: sirf entry-time measurable STATE, na ki realized history, na ki label.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 4000,
+   "text": "Engineering (loader-arm bug 3rd instance):** _wl build condition me NONCARRIER_ADAPT missing tha → pehle 4 screens (k12/k6/k3/k2) EXACT-par-UNARMED 0.00. Fix + armed rerun. Seekh ab FORMAL: naya behavior-OV jo derived structure (_wl/GEX-map) consume karta hai → pehli baar trigger-count=0 = UNARMED maano, arm-condition fix karo, FRESH tags se rerun karo. Adaptive-K density-scale seekh bhi logged.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 4006,
+   "text": "Honest limitation:** OI one-day snapshot hai — historical OI-series dono Kaggle vendors me NAHI hai (VOL-mode only) → OI-mode backtest possible nahi. GEX chapter backtest-ke-liye pehle se closed (sign 2-vendor + magnitude B3) — OI snapshot us verdict ko change nahi karta (snapshot ≠ separator test). **Seekh confirm: positioning-data ka bhi separator power nahi dikhta — engine dono regimes absorb k",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 4008,
+   "text": "State: Baseline UNTOUCHED 22t +5,731.07 / 77.3% / −17.19, 10y ref +9,093.68, bakes 38 (34 active), tests 130. **KOI pending root-cause/learning nahi; KOI data-possible pending nahi — sirf OLDEST-chat-backup (user) baaki.**",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 4011,
+   "text": "Instrument:** har block-gate ka counterfactual relaxation (official + 10y, fx-wrapper) — 8 screens: rsi_off, callafter_off, sweep_off, voldead_off, truth_off, tp18, tstop36, sl40. (Loader-arm seekh 4th instance: config-params ko OV[\"fx\"] wrapper chahiye — pehla run flat-keys se EXACT-unarmed nikla, cache-wipe + fx se armed rerun.)",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 4013,
+   "text": "🎯 EK giant missed-profit: RSI-lo oversold block = ANTI-SELECTION MIRROR #8.** rsi_lo=0 → 10y +12,804.28 = **+3,710.60 suppressed** (895t vs 717t = 178 extra PUT falling-knife trades, post-era concentrated +5,090 / pre-era −1,379 = ERA-FLIP). Root-cause chain: rsi<25 block → falling-knife continuation entries block → crisis-harvester tail-winners kaate (8th mirror: block-at-extreme = anti-selection",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 4014,
+   "text": "B5 bridges (S2-recovery surgery — second strategy instance rsi_block_lo=0, blocked entries recover; sab default-off, EXACT PASS):** soft05 (half-size allow) +1,467.80 (896t, pre −1,038 ❌, dd −1,392 ❌, official −300 ❌); soft10 +3,272.61 (pre −1,434 ❌ dd ❌ official −601 ❌); adapt-k2/k3 (trailing-oversold-PnL detector) 0-triggers — structural disarm (oversold density 1.5/chunk, k>2 impossible; cross-",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp222",
+   "line": 4015,
+   "text": "Seekh (round ka gold):** engine ke saare protective gates me se sirf EK gate profit suppress karta hai (RSI-lo), aur wo bhi current regime me loss-side hai — matlab baaki 717-trade stack apni protective-gates ke saath OPTIMAL hai; missed-profit ka mamla \"regime-dependent suppressed family\" hai, \"free money\" nahi.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp223",
+   "line": 4022,
+   "text": "run_local trade_log bug (cause-ka-cause):** merge-order `{**over, \"log_trades\": log_trades}` — positional param (default False) ne over-dict ka `log_trades: True` clobber kiya. 10y path unaffected (seedha over pass hota hai). Fix: positional arg. Seekh: wrapper-layer merge-order OV flags ko silently disarm kar sakta hai — har wrapper ke baad trigger-count verify (loader-arm family #6).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4024,
+   "text": "B6 surgery:** `rsilo_gate` OV key (\"\"/\"orb\"/\"opbelow\") — recovery-point pe ORB/opbelow pre-evaluation, orb flags READ-ONLY (consume nahi hote, _wl block naturally set karta hai). **UNARMED-filter trap caught:** gate-akela arming nahi deta tha (_ok False) → 0 triggers = seekh #1 exact repeat; fix: gate-pass khud arm karta hai (full-size). EXACT PASS 22t +5,731.07/77.3/−17.19 har surgery ke baad.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4031,
+   "text": "Part B — learnings applied (if improves):**",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4032,
+   "text": "1. State-at-entry seekh 5th confirmation — ORB confirmation state both-eras winners ko separate karta hai (applied, 10y-verified: pre-era −1,379 raw → +693 era-gain gated).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4033,
+   "text": "2. Current-regime veto seekh (naya): separator cure-history-not-present — official-window rule ka kaam hi yahi hai.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4034,
+   "text": "3. Merge-order wrapper bug class seekh family me add.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4047,
+   "text": "Official:** sl50/sl100 = ZERO-effect (losses gap-through — koi intermediate 5m-bar −50 touch nahi karta; execution seekh: bar-level cap honestly simulate nahi ho sakta); tp100 = +189 improve (+5,561.74) par baseline se −169, dd −154 → rule-4 FAIL.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4051,
+   "text": "Naye seekhs (Part B applied + closed):**",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp223",
+   "line": 4054,
+   "text": "3. Gap-through execution seekh: 5m-bar SL caps discrete premium jumps pe fire nahi hote.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp225",
+   "line": 4106,
+   "text": "Seekh:** profit-absence ka cause-ka-cause = (1) pre-market hours structural (signal design), (2) rejection pools proven-correct blocks (lateup/bs), (3) asli minute-level leak = opening-20-min whipsaw (stop-hunt zone) — ab blocked. Time-anatomy (hour/minute buckets) naya standard tool hai.",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp226",
+   "line": 4122,
+   "text": "Seekh:** (1) UTC-tod gates DST-blind — season-conditional cell banao; (2) worst-dd driver trade-level nahi, CELL-level bridge (trade-targeting = anti-selection mirror #10); (3) season-intersection (month×tod) andha-guard-safe jab full cell flat ho.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp227",
+   "line": 4142,
+   "text": "Seekh #7 (bake-bar formal):** har continuous variable pe threshold-decay scan ab standard lens — edge kahan maut marti hai ye variable-axis pe check hota hai, population-percentage pe nahi. Count-weighted lens rare cells dilute karta hai; dd/threshold-scan = tail-weighted lenses.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp227",
+   "line": 4147,
+   "text": "T7 (t67_s05): UNSAFE** — +13,555.38 (−2,327.91), era pre +4,577 much-worse. Old-base ka +825 bake-interactions se palat gaya → **OFF rahega** (seekh: screens current base pe, old numbers stale hote hain)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp227",
+   "line": 4155,
+   "text": "Seekh:** (1) insurance pieces TOGETHER test hote hain — akela dd-artifact de sakta hai; (2) T7 jaise old-proven bhi current base pe re-verify zaroori.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp228",
+   "line": 4174,
+   "text": "Seekh:** blind map bucket = har future \"kya miss kar rahe\" sawal ka pehla check (±0 = wahan kuch nahi).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp228c",
+   "line": 4217,
+   "text": "Interpretation:** CALL 10y-hold ne +1,800 banaya PAR entry 10-saal-pehle ke bottom pe hui (2016-12-05 @ 220.54) = luck, strategy nahi — entry date 3 mahine pehle/aage hota to COVID-crash drawdown path alag, aur PUT wahi rule pe 37/38 losers. Ride-accounts ka asli seekh wahi hai: no-TP give-back (−2,515 PUT side) + \"kabhi na bechna\" realization-risk. Engine TP+9% ka proof-of-need.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp229",
+   "line": 4219,
+   "text": "## exp229 — exp228-FAMILY SEEKHS APPLIED (user: \"jo jo seekha call and put may, bridge banao\")",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp229",
+   "line": 4221,
+   "text": "Seekhs (6):** blind=0 / side-mirror=0 / give-back=TP-proof / CALL-hold=luck / andha-lens permanent (done) / ek-AKLA transferable cell: **PUT & UTC-hour-18** (n=1,619, −287.2, both-eras-negative).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp229",
+   "line": 4223,
+   "text": "Bridges (2, pre-registered expectation: FAIL per andha-zero seekh):**",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp229",
+   "line": 4229,
+   "text": "NO BAKE.** **NAYA MIRROR #21: frequency-structure ≠ selection-structure** — andha ka WORST cell engine ke liye WINNER-cell hai (34 blocked = −1,446). Selection hi frequency ko palat deta hai. exp228 seekh (koi frequency pocket nahi) ab dono directions se confirmed: block bhi nuksan deta hai, blind bhi zero.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp229",
+   "line": 4231,
+   "text": "Baaki seekhs bridge-able nahi (design-confirmations): blind=0 → kuch harvest nahi; side-mirror → side-gate bekaar; give-back → TP pehle se ON; CALL-hold-luck → entry-date sensitivity koi gate nahi ban sakta.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp230",
+   "line": 4235,
+   "text": "## exp230 — exp228 SEEKHS ka COMPLETE APPLICATION (user: \"ek bar apply bridge if passes\")",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp232",
+   "line": 4266,
+   "text": "## exp232 — exp231 SEEKH APPLY: TIME-STOP STRUCTURE SWEEP (user: \"nayi seekh se naye experiments, dekho improvement\")",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp232",
+   "line": 4277,
+   "text": "gain4 bake-bar:** rule1 ✅ (+285) / rule2 ❌ (era-post −115) / rule3 ✅ (dd same) / rule4 ✅ (official +81) / rule5 ❌ (hump — gain6 < gain4) → **NO BAKE, observe-list**. Pehla exit-param jo itna close aaya; exp231 seekh ka direction-validation (exit-timing responsive hai) par bar cross nahi hua. OV: `fx.time_stop_min_gain_pct=4.0` (default 2.0 UNCHANGED).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp233",
+   "line": 4281,
+   "text": "## exp233 — exp232 SEEKH ka BRIDGE: gain-level refinement (user: \"3 seekh ka bridge ban sakta hai?\")",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp233",
+   "line": 4301,
+   "text": "Seekh:** exit-side ab 3 rounds se consistently wahi jagah signal de raha hai (gain 3.0-3.5) — future bake-bar rounds me pehla forensic candidate; agar kabhi rule-6 ka density-lens exit-screens ke liye adjust hota (same ≠ harm), to gain3.5 pehla re-audit hoga.",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp233",
+   "line": 4324,
+   "text": "Seekh:** (1) bake-bar ka lens intervention-type ke hisaab se hona chahiye — gate-lens exit-params pe zero-effect chunks ko \"fail\" gin-ta hai (structural false-negative); amendment data ko nahi, LENS ko theek karta hai (pre-registered, evidence-backed, LOO-guarded). (2) exp231→232→233 ka chain: loss-forensics seekh → sweep → refinement → bake = poora root-cause-bridge pipeline ka pehla exit-side su",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp235",
+   "line": 4338,
+   "text": "## exp235 — SELECTION-SEEKH RE-APPLY (post-BAKE#44 base) — NO BRIDGE (user: \"is seekh ko apply karo, result dekho\")",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp235",
+   "line": 4339,
+   "text": "Seekh: \"sirf wahi 2.2% chunna jahan operator-aftermath kaam kar raha hai, baaki CHHODNA.\" Direct engine-apply purane base (717t +9,093.68) pe already 3x measured (boost catastrophic / fixed-cut negative / adaptive dead). exp234 seekh (populations flip post-bakes) se current base (522t +18,112.26) pe FRESH re-screen zaroori tha — no surgery, keys default-off.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp235",
+   "line": 4343,
+   "text": "MONOTONE cut-deep=hurt-deep gradient; pre-era bears ALL damage, post-era marginal gain kabhi cover nahi karta. Non-carrier watchlist population (div/doji/zsup/pma_anti tags) NET-POSITIVE mass hai — 4th independent confirm (old fixed-cut, old boost, old adaptive, current gradient). NO BRIDGE; selection-seekh ka engine-apply space current base pe bhi measured-closed — seekh DESCRIPTION hai engine ka",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp235",
+   "line": 4344,
+   "text": "Staged: exp235_seekh_reapply.json + exp235_seekh_reapply.py. Baseline UNTOUCHED: official 22t +5,812.00/77.3%/−17.19, 10y 522t +18,112.26, bakes 44 (40 active), 130 tests.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp237",
+   "line": 4354,
+   "text": "## exp237 — GREEN-SEEKH COMPLETE APPLY (exp236 causes ke saare exit-levers) — NO BAKE (RULE-4 official veto) + OBSERVE #1",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp237",
+   "line": 4361,
+   "text": "Seekh: gain3.5 (#44) ne exit-landscape badla — TP-interaction shift hua; 10y-real improvement mila par current-regime veto karta hai (B6-pattern repeat). OBSERVE-LIST #1: tp10+g375, re-audit on official-regime change.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp239",
+   "line": 4376,
+   "text": "GOLD SEEKH: 10y tp10-gain (+802) aur official-hurt (−262) EK HI BINARY ke do pehlu — \"1.09-touch pe exit vs ride-past\". Continuous knobs (arm/give/floor) binary split nahi kar sakte. Trail family TRIPLE-closed (plain/floor/early-arm-gradient).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp240",
+   "line": 4379,
+   "text": "## exp240 — CONDITIONAL-RIDE BRIDGE (gold-seekh apply) — DEAD (DST-units mirage + n=1 same-trade)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp240",
+   "line": 4380,
+   "text": "User: \"gold seekh ko apply karke bridge?\" — exp238 ka 2-point-failure escape route #3: binary ko STATE-AT-TOUCH se split karna. Surgery: `tp_ride_level_pct` + `tp_ride_band` (default-off, EXACT PASS) — 1.09-touch par session-minute `_sm` band me ho to touch pe exit, warna TP10 ride.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp240",
+   "line": 4384,
+   "text": "DST-corrected local touch-times: winners {105,120,160,190,195,195,355,420,~460,465} vs hurts {230,295,375} — **INTERLEAVED (195W<230H<295H<355W<375H)**. \"Clean separator\" = UTC+DST units-mirage (B6 seekh 3rd confirm, DST nuance ke saath deeper)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp246",
+   "line": 4485,
+   "text": "## exp246 — SEEKH-APPLY: PUT_RANGEFLOOR (dip-bottom guard) — REJECT, look-ahead artifact + ex-ante INVERSION",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp246",
+   "line": 4486,
+   "text": "User: \"andha-avoidance seekh apply karke bake try karo.\" Bucket forensic (FULL-day-range) ne PERFECT monotone dikhaya (0-20: -3402 ... 60-80: +14295, dono eras) — gate banaya (PUT_RANGEFLOOR, entry running-range position < X block, default-off, EXACT PASS).",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp246",
+   "line": 4490,
+   "text": "NAYA SEEKH: **RETROSPECTIVE-RANGE MIRAGE** — forensic definition entry-time computable hona chahiye, warna structure invert ho sakta hai (B6-units family #4: DST-units, trade-units, ab range-units)",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp247",
+   "line": 4494,
+   "text": "## exp247 — SEEKH-APPLY AUDIT: SANITY gate BUG FIX + ex-ante sanity = CLEANEST-EVER zero-harm candidate, NO BAKE (density)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp247",
+   "line": 4495,
+   "text": "exp246 seekh (retrospective-range mirage) ko poore gate-stack pe apply kiya — causal audit: VIX_SPIKE OK (prev-day close), UPDAY OK (pdchg), T67 OK (backward-break). **SANITY me BUG mila**: window chunk-global (all-history hi/lo + window[0] = chunk-first-bar) — sanity_block=True sirf 4t (18/22 wrongly blocked).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4522,
+   "text": "SEEKH (4th confirm @batch-scale): selection-layer = tail-harvester — miss hue profits micro-churn the (+2.82 avg), engine ka paisa selected-cells ke tail me hai (+193 avg win, +2,095 max). Churn-capture = anti-selection, 28x dilution.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4525,
+   "text": "## exp245g-apply — GREEN_CAP surgery: andha missed-green capture (seekh-apply) — NO BAKE (era + dd wall), size-bridge asymptote proof",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4531,
+   "text": "VERDICT: NO BAKE. Seekh confirmed: andha missed-green ka BEST pocket bhi capture-kabil nahi — churn alpha (+1.23/trade) era-dependent hai aur dd-budget me fit nahi hota. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4539,
+   "text": "VERDICT: NO BAKE. Green-capture family ab poora closed: plain (era+dd fail) / size-cut (asymptote proof) / mode-refinement (post residual + vix-dead). Seekh: paper-level capture estimates ko engine gates + path-effects ke against verify karna zaroori hai — forensic net ≠ engine net.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4557,
+   "text": "VERDICT: NO BAKE. r3+r6 ke teeno dedicated bridges (size-cut / mode-refine / dd-pause) ab measured — dd wall cross-impossible har add-on se; green-capture family TRIPLE-closed. Naya seekh: dd-pause \"loss-pause\" ne net bhi badhaya (losing captures drawdown-periods me cluster karte hain = loss-clustering-under-dd fingerprint).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4564,
+   "text": "VERDICT: NO BAKE. Green-capture space COMPLETE — koi ex-ante bridge route bacha nahi (dd-vs-density trade-off curve khud hi wall hai). Naya seekh: dd non-monotone in size on paused sets — dd additive-nahi proof ka 4th member.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4586,
+   "text": "SEEKH: ADAPT-DOMINANCE (capture-local pause equity-dd state ban-ne se pehle fire; equity-side pause additive NAHI) + DD-ASYMPTOTE −805.51 (reactive adapt ke pehle K losses unavoidable) + OFFICIAL-PATH-RESIDUAL (balance-path shift official 20-33 short rakhta hai).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4590,
+   "text": "## exp245g-SEEKH-APPLY — 2025 session",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4591,
+   "text": "Teen seekhs ko bridges me convert kiya: (S2) s.5-below-asymptote grid K1S05/K2S05/K3S05, (S3) K1-official + officials, (S1) formal r6 proof.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp245g",
+   "line": 4596,
+   "text": "Staged: exp245g_seekhapply.json. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19; 130 tests.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp247b",
+   "line": 4610,
+   "text": "SEEKH: SELECTION-ABSORPTION — achhi selection-layer raw micro-signals ko absorb kar leti hai; secret sikhana redundant hai jab machine usse deeper form me already use kare.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp249",
+   "line": 4627,
+   "text": "SEEKH: SCALE-DEPENDENCE — 5-min stop-hunt grab-reclaim = chop/negative; wahi structure day-scale + breadth/regime context me (engine brkdn designed-edge) = +edge. Pattern ke paas context nahi, sirf geometry hai.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp250",
+   "line": 4635,
+   "text": "_seekh: FVG ka signal 3rd-candle TYPE me nahi, TOUCH-DEPTH me hai — shallow dip = level-defense bounce (buy-dip-in-momentum), deep fill = level-lost. Class-independent.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp250b",
+   "line": 4644,
+   "text": "SEEKH: audit-layer spot-edges ko premium-model karke BAKE karna chahiye tha pehle — translation floor ~0.3%/30min ke neeche option-edges dead.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp252",
+   "line": 4655,
+   "text": "## exp252 SEEKH-APPLY (exp251 fails ka cause-ka-cause -> learning apply) — 2025 session",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp252",
+   "line": 4656,
+   "text": "Seekh-2 (SPOT-EDGE vs PREMIUM-REALITY) as PRE-FILTER applied: 5-min fade-module surgery REJECTED pre-build — exp251 fade-tilt +0.0089%/30min 30x below 0.3% translation floor; zero surgery wasted (learning = saved build cost, negative-space application).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp252",
+   "line": 4657,
+   "text": "Seekh-1 (fade-tilt) taken to DAY-SCALE where premium translation survives: 120 chunks aggregated -> 2,508 daily OHLC bars; day-scale double/triple-top/bottom breaks, causal pivots K=5, TOL=0.01, trigger = neckline break, fwd +1/+3/+5d.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp252",
+   "line": 4659,
+   "text": "FADE-TILT VALIDATED AT SCALE: day-scale double-top break = bullish drift 6.3x baseline (5-min me sub-spread tha, day-scale me floor-cross). Seekh-1 CONFIRMED at day-scale.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp252",
+   "line": 4662,
+   "text": "VERDICT: seekh-2 pre-filter = APPLIED SUCCESSFULLY (rejected 30x-below-floor surgery); seekh-1 day-scale = VALIDATED but n-insufficient -> NO BAKE, candidate registered. Baseline UNTOUCHED: 522t +18,112.26 / 22t +5,812.00 / 77.3% / −17.19.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp253",
+   "line": 4669,
+   "text": "CLEAN-TOUCH seekh TRANSFERS to m15 (3rd cross-scale confirm): clean n=1,595 win 97.4% +633R vs sweep n=1,475 win 90.0% +342R — touch-quality separation holds at every scale tested.",
+   "status": "APPLIED (module->exp256 BAKED)"
+  },
+  {
+   "exp": "exp253",
+   "line": 4670,
+   "text": "ARM B (CHoCH alone, SL+time-exit): bull +1,182R vs bear −4,058R — CHoCH is ASYMMETRIC: bullish trend-shift has drift, bearish trend-shift FADES (exp251/252 fade-tilt seekh 3rd confirm). Sequence ka edge CHoCH direction se nahi, RETRACE-ENTRY TIMING se aata hai.",
+   "status": "APPLIED (module->exp256 BAKED)"
+  },
+  {
+   "exp": "exp253",
+   "line": 4672,
+   "text": "PREMIUM-TRANSLATION pre-check (exp250b seekh as pre-filter): winners 0.43%/15min ≈ 2.8x the 0.3%/30min floor -> WINNER SIDE PASSES (unlike exp250b's +0.15%/30min which failed). Loser side = long theta-bleed holds (14h avg) + wide stop = translation risk concentrated in the 6.2% tail.",
+   "status": "APPLIED (module->exp256 BAKED)"
+  },
+  {
+   "exp": "exp254",
+   "line": 4682,
+   "text": "SEEKH: ye exp245 andha-green-mirror ka OPPOSITE nikla — andha ka missed-green micro-churn tha (net ≈ 0), par SCHEME ka missed-green SELECTIVE hai (93.8% win-rate lens) — do disjoint selection-families. Coverage-gap real hai par premium-translation gate abhi khula nahi.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp255",
+   "line": 4689,
+   "text": "DRIVER SEEKH: per-trade expectancy almost EQUAL — engine 0.347%/trade vs scheme 0.318%/trade (engine slightly BETTER quality) — par trades 522 vs 3,070 (5.9x frequency) = total-paper gap. Frequency x positive-expectancy = scheme ka paper-jeet. Engine win% 38.1/payoff 3.04 vs scheme 93.6%/0.42 — opposite risk profiles, same expectancy.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp255",
+   "line": 4690,
+   "text": "HONESTY GATE (3 structural biases favoring scheme): (1) scheme = SPOT fills ZERO spread/theta/slippage, engine = ALL option costs included; (2) scheme stops filled AT stop price — gap-through NOT modeled (engine's own gap-through seekh; scheme worst loss exactly −1R vs engine worst −611/10k); (3) 14h theta-hold losers unpenalized. SPOT-EDGE vs PREMIUM-REALITY seekh governs: paper-975% premium me k",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp256",
+   "line": 4700,
+   "text": "SEEKH (units-mirage family): SPOT-WIN-RATE MIRAGE — 93.8% ka jaadu spot-geometry (tight target/far stop) ka tha; premium me theta+spread+entry-lag ne usse 50.7% kar diya. Scheme premium me 51% coin-flip + slight edge hai, 93.8% machine nahi. exp250b translation-floor seekh ka win-rate-version.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp256b",
+   "line": 4718,
+   "text": "4. M15_DDPAUSE (loss-clustering seekh): ddp10/ddp15 = plain s05 EXACT (0 blocks ≥10% depth); ddp05 blocked 25t, net −369, worstDD UNCHANGED −938.5 → losing m15 entries worst-dd chunk me cluster NAHI karte; worst-dd engine-own path hai.",
+   "status": "APPLIED-REJECT (r3 dd)"
+  },
+  {
+   "exp": "exp259",
+   "line": 4744,
+   "text": "🎯 GOLD SEEKH — ENTRY-PRICE INVERSION: same structure, sirf entry-location badla → sign ULTAT (−559R → +360R). Pattern/structure edge NAHI hai; 0.71-fib retrace entry-price discipline hi edge hai. Geometry bhi ulta: tight-stop (0.29R) far-target (2.45R) — zenchartism ka mirror-image design.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp260",
+   "line": 4752,
+   "text": "🎯 SEEKH — LATE-SHORT ANTI-EDGE: shorting AFTER the fall (below both anchors) = late chase; fade-tilt family 4th confirm. Short-only flip on rising SPY = structural headwind.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp261",
+   "line": 4760,
+   "text": "🎯 GOLD — 2x2 MATRIX COMPLETE: structure-alone −559R | structure+0.71-entry +360R | no-structure+0.705-entry −51R | nothing ~0. EDGE = CONJUNCTION (structure-filter AND entry-price-filter) — dono ek saath, akela koi nahi. Prediction (missing cell ≈ 0) exact confirm.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp262",
+   "line": 4769,
+   "text": "🎯 SEEKH — TEXTBOOK-CANDLE INVERSION: reversal-patterns (star/bear-engulf) mark CONTINUATION, not reversal; single-candle geometry ~zero info on SPY intraday. exp251 geometry-bina-context seekh 2nd confirm (chart-level → candle-level).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp263",
+   "line": 4777,
+   "text": "🎯 SEEKH — 4-FILTER CONJUNCTION STILL NO EDGE: trend + fib-zone + EMA8-confirm + break-entry = 4 filters conjunct, phir bhi negative. Rejection-candle + EMA8 confirmation noise ke aage kuch nahi. Conjunction-matrix (exp261) extend: 4 conjunct filters bhi 2x2 optimum (structure AND entry-price) ko beat nahi karte — filter-COUNT edge nahi, RIGHT 2 filters edge hain.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp264",
+   "line": 4786,
+   "text": "🎯 SEEKH — DEEP-TAIL TARGETS: MSS entries tail-harvest hain — edge rare runner me hai (6.5% hitrate, ~30R winners); tight TP (MSS extreme) tail kaat ke 60% edge destroy kar deta hai. Engine TP+9%-optimal physics + anti-selection mirror #9 consistent (runner ko room do). Ab poora conjunction: entry-filter AND structure AND deep-target.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp265",
+   "line": 4797,
+   "text": "🎯 SEEKH — AUDIT-R ≠ ENGINE-R: standalone causal audit (R-units, SL-first walk) aur in-engine module (balance-path, sizing interactions, SmartExit backstop) alag physics hain. 3-stage survivor chain (exp259 entry → exp264 exit → exp265 module) knock-on se mari. In-engine round ke bina bake-claim adhura hai — bake-bar ka engine-verify MANDATORY step yahi pakadta hai (exp256 spot-WR-mirage seekh ka 2",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp266",
+   "line": 4804,
+   "text": "RESULT (family sweep, pre-registered grid surge{1.2,1.5,2.0}×buf{0.1,0.25}×away{0,0.25}): 10y pe SAB cells negative sumR — best cell s1.2_b0.25_a0.25 n=77 sumR −6.9 win 50.6%; base (1.5/0.25/0.25): 60d n=4 −0.5R, 4y n=15 −3.5R, 10y n=24 −10.3R win 41.7%. Dono directions ~negative; kills SL 40 vs TP 37 coin-flip; koi monotone pocket nahi, koi knife-edge survivor nahi. Spot-R pe hi negative — premiu",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp266",
+   "line": 4806,
+   "text": "🎯 SEEKH — VOLUME-PROFILE LEVELS INFORMATIONAL HAIN, TRADABLE NAHI (SPY 5m): LVN/HVN/POC structure ka har wiring (size-mult, boost, standalone entry) ab 4 alag rounds me dead. Engine ka apna entry-water/tail physics hi edge hai — auction-theory levels pe relentry ka koi premium nahi.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp267",
+   "line": 4816,
+   "text": "🎯 SEEKH — SPOT-R SURVIVAL ≠ PREMIUM VALUE: dono-eras-positive cell bhi economically zero ho sakta hai. R-units ka economic-size check (avg spot-move × leverage) premium-translation se pehle. Structurally-surviving-but-zero = whisper-edge → na bake, na observe-list (exp256 spot-WR-mirage 3rd confirm).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp268",
+   "line": 4825,
+   "text": "VERDICT: ENGINE 264x zyada growth. Reel-mechanism premium me paise hi nahi banata (exp267 seekh ka live-confirm); engine ka baked stack real-premium compounding me bhi edge rakhta hai.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp268",
+   "line": 4826,
+   "text": "🎯 SEEKH — MECHANISM-VS-MECHANISM test: structural-pass + premium-zero claim ko engine ke against paison me khada karo — difference khud bolta hai (264x). Compounding me era-mix matter: post-2022 ne 2/3rd growth diya.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp269",
+   "line": 4835,
+   "text": "🎯 SEEKH — HTF-CANDLE ANATOMY = UP-DRIFT MIRROR: wick-anatomy sirf utna batata hai jo up-drift pehle se deta hai. MANIP_HIGH ka inversion proof hai (anatomy ke against bhi up). exp230-era Po3 family-map REFERENCE-REJECT ab MEASURED-DEAD — Po3/AMD family ab poora quantified (exp110 + exp114 + exp100 + exp269).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp270",
+   "line": 4839,
+   "text": "## exp270 DEEP-TAIL ROOM COMBO (TP x time-stop joint 2D sweep) — seekh-apply round — NO BAKE, observe-list #4",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp270",
+   "line": 4840,
+   "text": "Seekh-source: exp264 DEEP-TAIL TARGETS (runner ko room do) + exp268 tail-physics (top4 = 73.7% R-share). Gap: tp18 fail tha \"bada target time-stop me mar jaata\" aur tstop36 fail tha TP9 ke saath — dono ka JOINT combo kabhi test nahi hua. Ye exp270 tha: bada TP + bada time-stop SAATH.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp270",
+   "line": 4845,
+   "text": "🎯 SEEKH (3): (1) TP x TIME-STOP COUPLED — deep-TP ko time chahiye par extra-time bina deep-TP ke losers ko lamba karta hai; interaction surface ab poora measured. (2) EXIT-PEAK REAL — pehli baar exit-param pe monotone-nahi PEAK (AUDIT-R != ENGINE-R seekh ka 5th confirm: exp264 standalone depth-monotone, in-engine peak). (3) Pre-registration discipline: 4-cell bounded refinement, koi fishing nahi.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp271",
+   "line": 4849,
+   "text": "## exp271 tp15ts18 FAIL-BRIDGE forensics — BRIDGE IMPOSSIBLE (exp237 seekh 2nd confirm at 10y scale)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp271",
+   "line": 4855,
+   "text": "🎯 SEEKH — BRIDGE-DEATH PATTERN: exit-side improvements ka bridge feature-space me exist hi nahi karta — TP9/TP15 dono same entry pe lagte hain, farak entry-ke-BAAD premium path ka hai jo ex-ante unknowable. Entry-side candidates ke paas separator hota hai (structure/gate), exit-side ke paas nahi. exp237 (official) + exp271 (10y) = 2 confirms.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp272",
+   "line": 4864,
+   "text": "🎯 SEEKH (2): (1) BRIDGE-DEATH PATTERN REFINED — exit-side bridge feature-space me exist KARTA hai (bookscore separator genuine: dono monsters sahi bucket, pre-era fix real), par exit-side edge ka NATURE hi monster-lumpy hai — separator milne se tail-fragility nahi jati (U1 tail-mirror). (2) exp262/269 inverted-signal seekh ka pehla POSITIVE engine-application: high-bs din pe late-PUT continuation-",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp273",
+   "line": 4868,
+   "text": "## exp273 VOL-TARGET SIZING (tail-risk sizing seekh apply, try-bake) — REJECTED official veto — CRISIS-HARVESTER 2nd confirm",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp273",
+   "line": 4869,
+   "text": "User order: exp272 seekh (tail-risk sizing = genuine lever) apply karo, try bake. Design: qty mult = (vts_ref/prev-day-VIX)^k cap vts_cap — monster-din chhota, calm-din bada, by-design anti-monster (distributed delta).",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp273",
+   "line": 4873,
+   "text": "🎯 SEEKH — CRISIS-HARVESTER 2nd direct confirm + TAIL-FRAGILITY PARADOX CLOSED: engine monster-dinon se kamata hai (extreme = TP-tail source); tail-dependence EARNING MECHANISM hai, bug nahi. Vol-target/smoothing usi harvest ko kaat-ta hai. Tail-fragility \"fix\" karna = engine khatam karna. Monster-lumpy edge ke saath jeena hi design hai (exp268 lakh-shootout +165.7% isi physics pe) — position: sizi",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp274",
+   "line": 4887,
+   "text": "🎯 SEEKH: BRIDGE-DEATH PATTERN ka PEHLA SURVIVOR — exit-side separator (bookscore) genuine tha, monster-lump sample-artifact tha (forensic bugs); complete-universe + index-wise reconciliation forensic discipline ka payooff. exp262/269 inverted-signal seekh ab engine me BAKED.",
+   "status": "BAKED"
+  },
+  {
+   "exp": "exp275",
+   "line": 4891,
+   "text": "## exp275 GZ0618|T10 PLACE-FIX — user order 'galat jagah/galat subset me lag raha hai toh jagah theek karo' — NO BAKE (era-empty + density), PLACE-FIX SEEKH VALIDATED",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp275",
+   "line": 4896,
+   "text": "VERDICT: NO BAKE — par seekh NEGATIVE nahi, MECHANISM-POSITIVE: 'jagah theek karo' kaam karta hai (BAKE #46 exit-side me proof hua, ab entry-side translation me bhi validate hua), sirf is candidate ki fixed jagah ke apne fatal properties hain (era-empty + density-zero).",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp275",
+   "line": 4897,
+   "text": "🎯 SEEKH — PLACE-FIX SEEKH (VALIDATED, 2nd confirm) + GATE UPGRADE: premium translation floor CONSTANT nahi, vol-conditional hai — external claims ka translation test ab vol-conditional buckets pe hoga (scan-level cheap, upper-bound logic: upper bound fail = real fail a fortiori). SPOT-WR-MIRAGE rule refined: floor per-strategy nahi, per-subset hota hai.",
+   "status": "APPLIED-REJECT"
+  },
+  {
+   "exp": "exp275b",
+   "line": 4907,
+   "text": "🎯 SEEKH (2): (1) UPPER-BOUND ke bina REAL-ANCHOR misleading hai — naive x8 model se buckets dikhte hain, real model se sab zero; translation gates me hamesha real-model kg-factor anchor karo. (2) PLACE-FIX seekh ka scope clear hua: wo REDISTRIBUTION tool hai (BAKE #46 jaisa, engine-internal edge pe) — jiski real translation base hi zero ho (reel premium-structures), uska koi subset bake nahi bana ",
+   "status": "CLOSED"
+  },
+  {
+   "exp": "exp276",
+   "line": 4911,
+   "text": "## exp276 NEW-BASELINE LOSS ANATOMY (loop iteration, user order 'loop till all pass: cause->seekh->apply->fail->cause again') — NO BAKE, loop TERMINATES with proof",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp276",
+   "line": 4917,
+   "text": "🎯 CORE CAUSE (L5, loop TERMINATES): 4-8-bar death zone = PUT-monster-harvest ka PREMIUM — puts +22,792 earn karte hain (incl. +8,668 vix-spike dinon se) aur -36,396 loss-mass pay karte hain; death-zone usi tail-earning ka path-dependent cost hai. TAIL-FRAGILITY PARADOX 3rd confirm (exp272/273 ke baad). Hateable action nahi jo bar survive kare — PROOF OF NO DEEPER LAYER, loop condition (b) met.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp276",
+   "line": 4923,
+   "text": "🎯 CORE CAUSE (L4): CELL-FISHING TRAP — 2D feature-grid (2 side x 5 vix x 5 vixchg) n=2,927 pe cells banata hai jinke sum apne noise se chhote hote hain; har grid me kuch 'dono-era negative' cells CHANCE se nikal aate hain. Non-monotonicity symptom tha, underpower+multiple-testing asli bimari. ye exp274 'second-separator knife-edge' aur exp189 'VIX poison' ka bhi unified explanation hai (same trap,",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp276",
+   "line": 4924,
+   "text": "🎯 NAYA RULE — SIGMA-GATE (bake-bar sub-rule): koi bhi cell-split separator claim se PEHLE (1) per-cell sum/sigma >= 2 (cell ka apna std use karo), (2) multiple-testing correction (>=20 cells -> threshold 2.5 sigma+), (3) neighbor-cells me monotone trend. Teeno fail = noise, gate mat banao. BAKE #46 kyun bacha: bookscore ENGINE-NATIVE causal composite tha (naya proxy nahi) + jackknife 0/15 + 4y + d",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp277",
+   "line": 4929,
+   "text": "## exp277 SIGMA-GATE APPLY (user order 'seekh apply karo, try, result good') — LOSS-SIDE CLEAN VERDICT + ENGINE 3-SIGMA VALIDATED",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp277",
+   "line": 4934,
+   "text": "🎯 SEEKH: SIGMA-GATE ka pehla productive apply — ek hi scan ne (1) loss-side clean-prove kiya, (2) engine ki earning structure ko 3-sigma statistical validation di (dono-eras, bade n), (3) BAKE #46 ke structure (put/plain/late-day facets) ko independently reconfirm kiya. Statistical tool ab bake-bar ka permanent part.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp278",
+   "line": 4938,
+   "text": "## exp278 SEEKH-CHAKRA LOOP (user order: exp1->277 har seekh apply, fail->cause->learn->apply cross-loop till dead-end) — Phase 1-3 first batch",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp278",
+   "line": 4939,
+   "text": "Naam: user ke cross-design (cause->learn->apply->fail->cause->apply->fail->learn->cause->apply) ka official naam = SEEKH-CHAKRA LOOP. Infrastructure: harness/seekh_chakra_ledger.py — CHECKPOINT.md ke saare 172 exp-sections parse -> ledger (10 BAKED / 39 APPLIED-REJECT / 6 CLOSED / 117 analysis-rounds), har seekh ka status tracked. Phases: (1) harvest ledger, (2) un-applied items dhundo, (3) ek-ek ",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp278",
+   "line": 4943,
+   "text": "🎯 SEEKH: SEEKH-CHAKRA ka pehla batch 3/3 items close hua BINA naye engine-change ke — pattern clear: jo external/regime seekhs bache the wo sab poison-ya-noise nikle (anti-direction entries earn karte hain). Engine ka edge internally-generated hai; external regime-gates sirf value destroy karte hain (ab 4 proofs: DD-gate, VIX-poison, Dow-PMA, anatomy).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp278",
+   "line": 4944,
+   "text": "NEXT SEEKH-CHAKRA items (ledger me): cycle-timing gate (no trigger), blocked_days infra (parked), LOG_tail/T6/T7/H1/sanity watchlist originals (older-chat-backup wait), bookscore-ge2 flag (sizing axis closed), official_stack.py reconcile (wait). Baseline UNTOUCHED: 70t +6,187.57 / 55.7% / dd -217.69; 10y +22,620.02 (base10_b46); 130 tests.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp278",
+   "line": 4945,
+   "text": "Staged: seekh_chakra_ledger.json, exp278_pma_dow.json, exp278_dd_ftd.json (harness/data/).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp279",
+   "line": 4955,
+   "text": "VERDICT: TRANSLATION-DEAD (2-line filter FAIL, floor se 17-61x niche) — best arm +0.0181%/t spot vs 0.3%/trade floor = 17x niche; 8x leverage pe bhi ~0.14%/t gross, theta+spread ke baad negative. PREMIUM FIXED-COST FLOOR (exp275 seekh) ka confirm. Engine comparison: hamara engine 10y +22,620.02 (2,927 trades premium-terms) vs ORB ka pura 10y spot-total +9..34% (1x notional, costs se pehle) — impro",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp279b",
+   "line": 4967,
+   "text": "Nayi SEEKH: SIM-ODDS GATE = REGIME GATE = POISON (VIX-poison family ka 6th member) -- jo gate 'calm past se odds' banata hai wo vol-expansion winners ko systematically reject karta hai. Crisis-harvester engines ke liye forward-looking sim-verdicts hamesha anti-correlate karte hain.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp279c",
+   "line": 4977,
+   "text": "SEEKH STRENGTHENED: SIM-ODDS GATE = REGIME GATE = POISON, aur iska inverse 'anti-gate' bhi edge nahi banata -- kyunki low-info base structure (51% win at 1R) ka ceiling hi ~0.02%/t hai. Base edge ke bina gate/inverse-gate dono noise-reshuffling hai.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp280",
+   "line": 4981,
+   "text": "## exp280 SEEKH APPLY (user order: 'jo seekh is repo se [mili], apply kardo, lets see if improves') -- PATTERN ENGINE PE BHI CONFIRM, PAR LEVER ZERO (SIGMA-GATE FAIL)",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp280",
+   "line": 4982,
+   "text": "Apply kiya: day-trader-skill ki seekh (TimeMachine-style sim-odds = low-vol-regime detector jo winners reject karta hai) ko hamare BAKE #46 world pe test kiya. Per-day feature unke EXACT algorithm se: entry = 9:45-bar close, stop = OR-mid, target 1R, 1,000 replays seed-19, pool = prev-59 full sessions, window +-2 -> 1,282 days ke odds, 1,512 engine trades joined (52%).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp280",
+   "line": 4984,
+   "text": "INTERPRETATION (cause-ka-cause): ye NAYA edge nahi -- sim-odds = calm-past vol proxy, aur unfav_puts = puts-on-stress-days = CRISIS-HARVESTER structure ka hi re-description (LAGGED-AGGREGATE REDUNDANCY seekh ka 2nd confirm: feature naya, signal wahi jo engine already conditions on). Tertiles NON-MONOTONE (ter1 most-favorable +3,463 z+1.36 > ter3 +1,335) -> SIGMA-GATE monotone-neighbors FAIL; best ",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp280",
+   "line": 4986,
+   "text": "VERDICT: seekh apply ho gayi, engine pe bhi wahi baat confirm hui -- sim-odds gates (aur inke inverses) hamare crisis-harvester ke liye value add nahi karte (VIX-poison family ka 7th member). day-trader-skill repo se paisa ka lever ZERO nikla, seekhs durable ho gaye (SIM-ODDS=REGIME-GATE=POISON + redundancy confirm). Repo discarded, engine untouched.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp280",
+   "line": 4988,
+   "text": "Staged: exp280_seekh_apply.json (harness/data/).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp281",
+   "line": 4990,
+   "text": "## exp281 SEEKH->IMPROVE APPLY (user order: 'in seekho ko apply karo, lets see if it improves') -- BAKE #46 ka last open axis (bridge-TP) sweep hua, BASELINE OPTIMAL CONFIRM, NO BAKE",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp281",
+   "line": 4991,
+   "text": "Logic: exp277/280 seekhs (crisis-harvester facets, put x stress-days) sizing-ke-sath closed hain, th-axis cliff documented hai (exp272) -- lekin BRIDGE ka tp_pct axis conditional-form me (th=1.0 fix, tp variable) KABHI sweep nahi hua (exp270 unconditional tha, exp272 sirf tp15). Ye genuine open lever tha -> exp281 me 4 configs x 120 chunks official run_10y se sweep kiya (background-resume pattern,",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp281",
+   "line": 4999,
+   "text": "SEEKH: bake-bar step-10 (threshold sensitivity) ab dono param-axes pe quantified -- BAKE #46 ki peak-status ab 5-point curve se PROVEN hai, sirf single-point nahi. Ye bake ko future doubt se protect karta hai.",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp282",
+   "line": 5003,
+   "text": "## exp282 SEEKH-CHAKRA LOOP batch-2 (user order: 'seekh chakra of this recent one? apply') -- PURA BAKED STACK POST-#46 VALIDATED 10/10 + LATENT WORKER BUG FIXED",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp282",
+   "line": 5004,
+   "text": "Chakra method: ledger re-run (178 sections: 12 BAKED / 39 APPLIED-REJECT / 6 CLOSED / 121 analysis), har un-applied GOLD seekh ka status trace. exp239 binary-seekh -> exp240 me DEAD; exp259/264 MSS survivors -> exp265 in-engine FAILED permanent; SIGMA-GATE/cell-fishing -> exp277/280 me applied; AUDIT-R!=ENGINE-R -> bake-bar mandatory step. Batch-2 waits (LOG_tail originals, official_stack reconcil",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp282",
+   "line": 5022,
+   "text": "## LOLIPOP POINT (user-named resume-point) -- SEEKH-CHAKRA YAHAN SE CONTINUE HOGA",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp282",
+   "line": 5023,
+   "text": "User order: 'ha se pehle wala jo output hai waha se hum seekh chakra continue karenge, later; is point ko name do LOLIPOP POINT; yaad rahe seekh chakra yaha se continue hoga.'",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp282",
+   "line": 5024,
+   "text": "LOLIPOP POINT ka exact state: exp282 complete = (1) pura baked stack 10/10 LOO-validated post-BAKE #46 (koi removal candidate nahi), (2) latent worker bug fixed (bookscore_block disable-switch crash, LOG_META order, EXACT +6,187.57 + 130 tests), (3) exp279-281 family closed (day-trader-skill repo base+pipeline+inverse dead, tp-axis swept, sim-odds seekh applied).",
+   "status": "ANALYSIS-ONLY"
+  },
+  {
+   "exp": "exp283",
+   "line": 5036,
+   "text": "YE CRISIS-HARVESTER KA MIRROR PROOF HAI: engine already in bounce-zones ko intraday puts/calls mean-reversion se harvest karta hai (exp278: DD-blocked days pe engine trades +1,554 POSITIVE the -- ab market-level pe bhi confirm). Inverse idea (latch days pe standalone CALL kharidna): avg_r1 +0.209% x 8x = +1.67% premium minus 1-day theta ~1.2% = ~+0.5%/trade x 343 = marginal ~+170, aur 5-day hold t",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp283",
+   "line": 5037,
+   "text": "SEEKH (naya FIXED insight): 'DEAD-AREA = BLEED-ZONE FOR US, BOUNCE-ZONE FOR MARKET' -- engine ke avoidance-signals ko market-crash predictor mat banao; wo entry-geometry ke failure zones hain. Insurance-overlay ideas (put on avoided zones) is liye dead: market wahan girta hi nahi.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp284",
+   "line": 5041,
+   "text": "## exp284 SEEKH APPLY (user order: 'ye seekh overall improve ke liye karo, kuch naya hai') -- ENGINE-LEVEL JOIN: PUTS DEAD-AREA DAYS PE BHI KAAM LETI HAIN, GATE VALUE-DESTROY, NO BAKE",
+   "status": "APPLIED-REJECT (gate value-destroy)"
+  },
+  {
+   "exp": "exp284",
+   "line": 5042,
+   "text": "Hypothesis (exp283 seekh se): dead-area days pe market bounce karti hai -> engine ki PUT entries wahan bleed karengi -> prev-day dead-area gate (causal) se bleed trim hoga = overall improvement candidate. Cheap-first analysis: 4 dead-area detectors (exp283 ports) ke PREV-DAY flags (kal ke close pe known = causal) x BAKE #46 world trade logs (2,927 trades) join, SIGMA-GATE.",
+   "status": "APPLIED-REJECT (gate value-destroy)"
+  },
+  {
+   "exp": "exp284",
+   "line": 5045,
+   "text": "CAUSE-KA-CAUSE (seekh upgraded): exp283 ka bounce DAY-SCALE fwd-drift hai; engine ki puts INTRADAY mean-reversion scalps hain -- bounce-day ke ANDAR ke reversals se kaam leti hain, overnight drift se conflict nahi. Day-scale 'bounce zone' + intraday 'put harvest' co-exist karte hain. YE CRISIS-HARVESTER ka sabse bada validation: puts har regime me kaam le rahi hain -- stress-days (vix 18-24) aur b",
+   "status": "APPLIED-REJECT (gate value-destroy)"
+  },
+  {
+   "exp": "exp284",
+   "line": 5046,
+   "text": "SEEKH UPGRADED (v2): 'Dead-area = bleed-zone for OUR-ENTRY-GEOMETRY, bounce-zone for MARKET (day-scale), AUR intraday-put-harvest-zone for OUR-PUTS.' Ek hi din teen roles khel sakta hai -- scale alag, instrument alag.",
+   "status": "APPLIED-REJECT (gate value-destroy)"
+  },
+  {
+   "exp": "exp285",
+   "line": 5058,
+   "text": "Seekh (FIXED): \"GIRI KA PAISA OVERNIGHT ME HOTA HAI AUR GIRI KA PATA CLOSE PE MILTA HAI - dono ex-ante ke against. Ex-ante gap/VIX/streak/f30 kuch nahi bolte. ENGINE = NAIVE PUT SE 7.5x BEHATAR giri days pe.\" Put-overlay idea ke saare 3 forms ab proven-dead (exp283 overlay, exp284 block-gate, exp285 ex-ante secret).",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp286",
+   "line": 5068,
+   "text": "Seekh (FIXED): \"DAY-SCALE PAR CHHUPA KOI SECRET NAHI BACHA - 3 sweep families (exp285 giri, exp286 hidden-axes, dead-area exp283) ne poora day-scale cover kar diya. Jo bache secrets wo (1) hindsight-only hain, (2) theta ke niche hain, ya (3) engine already 7.5x behtar kaat rha hai. Naya edge sirf NAYE DATA-AXES se aa sakta hai (OI, IV surface, breadth-intraday) - day-scale price/vol/calendar axis ",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp287",
+   "line": 5082,
+   "text": "Seekh (FIXED): \"OVERNIGHT DRIFT REAL HAI PAR UNCAPTURABLE-AS-OVERLAY: gross z+2.52, cost ke baad z+1.16, leverage gap-se khatam, safe size = noise. Options theta = 27x drift. Dono-side-apni game sirf tab chalegi jab overnight capture ka cost-zero instrument ho - jo 10y me nahi mila. Engine ka intraday-only design phir sahi nikla.\"",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp288",
+   "line": 5091,
+   "text": "Seekh (FIXED): \"OVERNIGHT DRIFT PATH-PROTECTED HAI: use sirf wahi kaama sakta hai jo raat ke har dip me baithe rehne ko tayyar hai - stop lagao to drift gaya, stop na lagao to tail teri gardan pe. Free-lunch ka teesra darwaza bhi band (exp287 hold, exp288 stopped-hold). Engine ka intraday-only design 4th baar proof hua.\"",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp289",
+   "line": 5101,
+   "text": "Seekh (FIXED): \"NEW-LOW = DIN KA BAKI HISSA DOWN-DRIFT (calls -1.8/trade dead) - direction sahi, par continuation-edge theta+RT cost floor ke niche; aur engine already 72% overlap me isi ko kaat rha hai. Momentum-continuation ka paisa reversal-harvest se CHHOTA hai.\"",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp290",
+   "line": 5109,
+   "text": "ASYMMETRY SEEKH: new-LOW ke baad mild DOWN-continuation (exp289: calls z-7.6, puts +0.09-0.79) vs new-HIGH ke baad STRONG DOWN-reversal (calls z-5.8 se -9.1). Market upar rip karta hai phir wapas bleed - ultanne ki aadat, rukne ki nahi.",
+   "status": "CLOSED-WITH-PROOF (engine lateup_block proof)"
+  },
+  {
+   "exp": "exp290",
+   "line": 5110,
+   "text": "ENGINE VALIDATION: ye seekh engine ke lateup_block (BAKE layer, LOO -4,887) ka market-level proof hai - engine pehle se is sach pe khada hai. Koi naya switch nahi, koi surgery nahi.",
+   "status": "CLOSED-WITH-PROOF (engine lateup_block proof)"
+  },
+  {
+   "exp": "exp290",
+   "line": 5112,
+   "text": "Seekh (FIXED): \"NAYA HIGH = ULTANNE KA SIGNAL (0/11 yrs calls continuation) - naya low = halka continuation. Intraday: girega to thoda aur girega, ubhrega to wapas girega. Engine ka lateup_block isi ka 10y-proof.\"",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp291",
+   "line": 5115,
+   "text": "## exp291 - NO-LOW SURGERY (user: exp289/290 seekh se engine improve karo)",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp291",
+   "line": 5117,
+   "text": "Kya test hua: seekh (new-low = down-continuation, new-high = reversal) ko engine me lagane ki koshish.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp291",
+   "line": 5123,
+   "text": "Seekh (FIXED): \"PUT KA PAISA NAYE LOW ME HAI - PAR LOW KA AANA-TIME PREDICTABLE NAHI. Bleeder vs late-crisis pehle K bars me alag nahi hote; early-exit winners ko maarta hai. Descriptive z+5.12 cell bhi tradeable edge nahi banta jab signal ka TIMING hi edge ho.\"",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp291b",
+   "line": 5131,
+   "text": "ROOT CAUSE-2: no-low + losing-at-K = mean-reversion-positive condition (market hover, bounce aata hai) - dead-area bounce seekh ka put-side mirror. Exit loss LOCK karta hai.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp291b",
+   "line": 5133,
+   "text": "Seekh (FIXED): \"NO-LOW PUT KA NUKSAN THETA KA SLOW BLEED HAI JISE KOI EXIT-TIMING NAHI KAT SAKTI - early exit ya to late-winners kaata hai (unconditional) ya recover-hone-wale losses lock karta hai (conditional). Put-side improvement ka rasta EXIT nahi, ENTRY-CONTEXT hai (kaunse dino me put lena hi nahi) - aur wo already bookscore/dd-layers me covered hai.\"",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp291c",
+   "line": 5136,
+   "text": "## exp291c - ENTRY-CONTEXT CORNER (user: deep seekh se improvement?)",
+   "status": "CLOSED-WITH-PROOF (FINAL exhaustion)"
+  },
+  {
+   "exp": "exp291c",
+   "line": 5138,
+   "text": "Kya test hua: seekh ka last untested corner - entry-context (exit-side 2 variants pehle hi dead the). Engine trades ko entry-bar ke fresh-high/near-high context pe split kiya.",
+   "status": "CLOSED-WITH-PROOF (FINAL exhaustion)"
+  },
+  {
+   "exp": "exp291c",
+   "line": 5142,
+   "text": "POORA DEEP-SEEKH FAMILY ab mapped: exit-side 2/2 dead (exp291, exp291b), entry-context 2/2 dead (exp291c), spot-level arms (exp285/286/289/290) sab dead ya hindsight.",
+   "status": "CLOSED-WITH-PROOF (FINAL exhaustion)"
+  },
+  {
+   "exp": "exp291c",
+   "line": 5143,
+   "text": "Seekh (FINAL): \"exp283-291b seekh-family IMPROVEMENT-EXHAUSTED hai - har switch-form test hua, ZERO SIGMA-GATE survivors. In seekhs ki value ab sirf PROTECTION hai (future value-destroy ideas ka 10y-proof vaccine) aur VALIDATION (engine ke existing layers - lateup_block, bookscore, dd - sab market-level pe confirm hue). Is family se naya paisa sirf NAYE DATA-AXES se nikal sakta hai (OI/IV/intraday",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp292",
+   "line": 5160,
+   "text": "Pocket dead-zone days = phir se BOUNCE days (exp283 seekh ka 5th confirm: dead-area = bleed-zone for US, bounce-zone for MARKET). Baseline all-days r1 +0.054 vs p2_gate +0.086 — dead-zone din market ke LIYE thoda better hote hain.",
+   "status": "APPLIED (anatomy -> #47 family)"
+  },
+  {
+   "exp": "exp292",
+   "line": 5166,
+   "text": "Seekh**: breadth-mid = mixed-breadth, dead-area nahi — \"pocket\" naam misleading; us din market bounce-priority me hota hai. Engine-faithful ports me data-tz skew forensic zaroori step hai (exp286 hindsight-check rule ka data-layer version).",
+   "status": "APPLIED (anatomy -> #47 family)"
+  },
+  {
+   "exp": "exp293",
+   "line": 5181,
+   "text": "VERDICT: NO BAKE — FOMC family 5/5 DEAD.** Sab z |<1.13| << 2.8 gate. FOMC days SPY pe day-scale/intraday-session-scale koi tradeable drift nahi chhodte (post-statement -0.136% weak-negative bhi gate se 2.5x door, era-mixed). Classic 'FOMC pre-drift' bhi nahi (F1 pre +0.003, 2016-18 era -0.115 vs 2021+ +0.068 = unstable). exp286 seekh ('day-scale price/vol/calendar axis EXHAUSTED') ab FOMC-calenda",
+   "status": "CLOSED-WITH-PROOF (FOMC day-scale dead)"
+  },
+  {
+   "exp": "exp293",
+   "line": 5183,
+   "text": "Seekh**: 'news' member ka sabse testable alpha-claim ( scheduled macro-event timing) 10y SPY pe value ZERO. News-axis ka agla testable form = UNSCHEDULED news (headline flow) — uske liye clean timestamped 10y headline data chahiye jo sandbox me available NAHI (GDELT rate-limited, news aggregators key-only). CPI/NFP release-calendar v1 = BLS 403, alag source dhundna hoga.",
+   "status": "CLOSED-WITH-PROOF (FOMC day-scale dead)"
+  },
+  {
+   "exp": "exp294",
+   "line": 5205,
+   "text": "Seekh (descriptive nugget, untested)**: 'Pelosi sells = market girega' folk-narrative ULTA nikla — uske SELL disclosures ke baad SPY avg +0.51%/1d, +1.05%/3d upar gaya (n=4). 'Congress ko pata hota hai' wali kahani SPY-index level pe is window me koi dar nahi dikhati. Uske APNE tickers (NVDA/AAPL) ka follow-trade alag study hai (single-name, SPY-engine se bahar).",
+   "status": "PENDING-EXTERNAL (House parse)"
+  },
+  {
+   "exp": "exp295",
+   "line": 5214,
+   "text": "## exp295 — SEEKH-APPLY: breadth tz-fix test on baked pocket_block (#35)  [2026-12-06]",
+   "status": "APPLIED-REJECT (tz-fix no-bake)"
+  },
+  {
+   "exp": "exp295",
+   "line": 5216,
+   "text": "User order**: \"apply all these if improves.\" 5 nayi seekhs me se actionable apply-form sirf ek tha: exp292 ki tz-skew seekh. Test = baked #35 ko causal (UTC-fixed) breadth pe chalana. Mechanism: verify84b me HARNESS_BREADTH_UTC=1 env-gated fix (default OFF = legacy byte-identical; default EXACT re-verified +6,187.57 to-the-cent).",
+   "status": "APPLIED-REJECT (tz-fix no-bake)"
+  },
+  {
+   "exp": "exp295",
+   "line": 5224,
+   "text": "Baaki seekhs ka apply-status**: FOMC-zero = no-edge CLOSED forever; pelosi = apply-path House-parse (n chahiye); alternate-route = process-applied; breadth-bounce = premium-translation negative, shield-only.",
+   "status": "CLOSED-WITH-PROOF"
+  },
+  {
+   "exp": "exp296",
+   "line": 5231,
+   "text": "## exp296 — SEEKH-APPLY: pocket_block (#35) leg-anatomy — l3 = carrier, breadth-mid = value-negative  [2026-12-06]",
+   "status": "APPLIED (anatomy carrier/value-neg -> #47)"
+  },
+  {
+   "exp": "exp296",
+   "line": 5233,
+   "text": "User order**: \"jo jo seekh ab seekhi yaha se apply.\" exp295 round ki seekh (#35 skew-dependent) ka apply = anatomy test jo exp292 se pending tha. Surgery: tradebot/smart_exit.py me pocket_l3_block + pocket_breadth_block config fields (default True = byte-identical; OV fx se flip) — legs pehle hardcoded the. 130 tests pass, official EXACT dono leg-off pe IDENTICAL (window me legs fire nahi).",
+   "status": "APPLIED (anatomy carrier/value-neg -> #47)"
+  },
+  {
+   "exp": "exp296",
+   "line": 5240,
+   "text": "ANATOMY SEEKH**: l3 leg = CARRIER (+640 ≈ #35 ka pura value). breadth-mid leg = **value-NEGATIVE (-248)** — aur wahi skewed leg (bp ~5h future-peek, exp295). Mechanism confirm: breadth-leg bounce-days (z+3.32, exp292) block karke winners kaat raha hai. Do problems (skew + negative value) ek hi leg me concentrated; l3 leg causal + carrier.",
+   "status": "APPLIED (anatomy carrier/value-neg -> #47)"
+  },
+  {
+   "exp": "exp296d",
+   "line": 5304,
+   "text": "Seekh**: bridge direction matter karta hai - crisis-gate ulta tha, value calm me thi. Era-decomposition triangle se source isolation. Post 0.00 EXACT delta bhi pass jab mechanism-proof ho (gate ne post me ek bhi trade nahi badla = no-harm).",
+   "status": "BAKED (#47)"
+  },
+  {
+   "exp": "exp297a",
+   "line": 5352,
+   "text": "SEEKH (3)**: (1) NO-EXIT chakra ka pehla proof - 5-round-dead \"structural\" family naye baseline pe naye separator ke saath bake ho gaya. (2) ADAPTIVE percentile gate > static level gate (era-self-adjusting) - hiCALM pattern ka generation-2. (3) Re-audit triggers apne paas hi likhe hote hain (Observe-list) - unhe LIVE maano.",
+   "status": "BAKED (#48)"
+  },
+  {
+   "exp": "exp297b",
+   "line": 5361,
+   "text": "Swing #2 (exp293 family)**: FOMC announcement intraday-window block (repo calendar, DST-aware) - 10y post90: **-3,895.98 REJECT** (engine FOMC-window trades ~+130/t avg goldmine, block catastrophic; top-1 chunk 44.9% = monster-lumpy). Inverse boost bhi fragility+n=30 se fail. SEEKH: scheduled-news window = engine PROFIT zone (sign-inversion 3rd confirm). exp293 PENDING (unlock = OI/IV data-axis).",
+   "status": "APPLIED-REJECT (window block reject)"
+  },
+  {
+   "exp": "exp298",
+   "line": 6112,
+   "text": "SEEKH: all-bars scan edge (+7bps down-bounce) engine entries par transfer nahi hota - AUDIT-R != ENGINE-R 3rd confirm; official n=3 NOISE band",
+   "status": "APPLIED-REJECT (engine surgery no-transfer)"
+  },
+  {
+   "exp": "exp299",
+   "line": 6119,
+   "text": "SEEKH: lagged non-overlap RV -> next-day TR +29% (J5); Brower rule-9 +65% (J6); noise continuation = coin-flip (J8); vol-magnet asymmetry (J4). J7 scan-pass par engine NO-transfer = AUDIT-R != ENGINE-R 4th confirm",
+   "status": "CLOSED-WITH-PROOF (cells informational + J7 withdrawn exp301)"
+  },
+  {
+   "exp": "exp300",
+   "line": 6130,
+   "text": "SEEKH: teeno SETU bridges dead -> TERMINAL CAUSE hankar-0: scan edge tha hi nahi (artifact + beta-disguise). Engine PUTs VIX-fade days profitable = hypothesis ka exact ulta",
+   "status": "CLOSED-WITH-PROOF (chakra closed, BETA-DISGUISE BAR born)"
+  },
+  {
+   "exp": "exp301",
+   "line": 6147,
+   "text": "SEEKH (5 doctrines): C1 INDICATOR CROSS-IMPLEMENTATION CHECK (RSI 100x bug live catch); C2 BETA-DISGUISE BAR; C3 DAILY-CONTEXT REDUNDANCY (book stats engine-population pe test karo, AUDIT-R!=ENGINE-R 5th); C4 FAMILY CONSOLIDATION; C5 BOTH-ERA FOR CALENDAR CLAIMS",
+   "status": "ADOPTED-DOCTRINE (C1-C5 registry)"
+  },
+  {
+   "exp": "exp302",
+   "line": 6174,
+   "text": "SEEKH: KAUFMAN ADJUSTED BAR (grid avg - 1SD >= 0) strictly stronger than 70%-prof bar (L2/L3 flip); equal-return params -> less exposure choose karo (time-in-market rule); unsigned-returns bug = C1 ka pehla live catch",
+   "status": "ADOPTED-DOCTRINE (adjusted bar + time-in-market registry)"
+  },
+  {
+   "exp": "exp303",
+   "line": 6202,
+   "text": "SEEKH: MASTER BAKE GAUNTLET 14-step a-to-z pipeline OFFICIAL - monster-check, direction-split, adjusted bar, beta-disguise, both-era, engine-population, engine-verify, stack-minus-one, interaction, dd bar, 4y chunk, reject wiring, re-audit, ILAAJ",
+   "status": "ADOPTED-DOCTRINE (official pipeline)"
+  },
+  {
+   "exp": "exp303-rule",
+   "line": 6249,
+   "text": "RULE: UNIVERSAL MANTRA (USER RATIFIED) - bake-koshish -> pass=BAKE; fail -> cause -> apply -> cause-till-core; learning -> turant apply -> recursion; approaches exhaust = FINAL FAIL par SETU NO-EXIT BRIDGE-PENDING. Scope: har book page + books ke bahar sab kuch",
+   "status": "ADOPTED-DOCTRINE (AGENTS.md section 9, sabse upar)"
+  },
+  {
+   "exp": "exp304",
+   "line": 6258,
+   "text": "SEEKH: martingale scan illusion (top5 128.8% of net); C10 EXPOSURE-ACCOUNTING RULE (holding>1bar = units*ret daily); C11 sizing overlays = highest-risk disguise class; C12 n<10 = MONITOR",
+   "status": "ADOPTED-DOCTRINE (C10-C12)"
+  },
+  {
+   "exp": "exp305",
+   "line": 6303,
+   "text": "SEEKH: stops 'nearly every case' claim SPY par NOT confirmed (58%); C13 IDENTITY-VARIANCE CHECK (2/2 live catches: stagger self-trigger, vol-stab floor); C14 entry/exit timing = same disguise class (3rd confirm); 12-losses-in-15 monitor",
+   "status": "ADOPTED-DOCTRINE (C13-C14 + monitors)"
+  },
+  {
+   "exp": "exp306",
+   "line": 6356,
+   "text": "SEEKH: mean-variance all-day cov poisons mix risk (co-active -0.778 vs all-day -0.618); vol-targeting = risk-normalizer not alpha; GA allocation LOSES OOS (0.208 vs 0.268); C15 allocation overlays 4th disguise confirm",
+   "status": "ADOPTED-DOCTRINE (C15 + intermittent-cov doctrine)"
+  },
+  {
+   "exp": "exp307",
+   "line": 6407,
+   "text": "SEEKH: pagination-switch without TOC cross-check = 175-page unread hole; audit must cross-check fulltext TOC vs batch boundaries; mantra compliance matrix artifact born",
+   "status": "CLOSED-WITH-PROOF (hole exp308 me fill)"
+  },
+  {
+   "exp": "exp308",
+   "line": 6443,
+   "text": "SEEKH: Fib retracements = RW-parity coincidence (descriptive); gaps DEAD on liquid index; weekday claims era-fragile; adaptive-period overlays (KAMA/VIDYA/McGinley) = BETA-DISGUISE 5th confirm - adaptation = risk-normalizer",
+   "status": "ADOPTED-DOCTRINE (C15 5th + C9 pattern-prevalence synthetic control)"
+  },
+  {
+   "exp": "exp308b",
+   "line": 6501,
+   "text": "RULE: UNIVERSAL MANTRA TORCH - har page/figure/formula pe 3 warning-sawaal: (1) LOSS-KAM? (2) PROTECT/BACHAO? (3) RIGHT-DIRECTION? Warning-class lessons = seekh-jaisa disposition",
+   "status": "ADOPTED-DOCTRINE (STATE.rules_fixed, added_after_exp 308)"
+  },
+  {
+   "exp": "exp309",
+   "line": 6541,
+   "text": "SEEKH: FFD d*=0.25-0.35 (stationarity-memory tradeoff real); purging/embargo leakage 0.082 MSE real; CUSUM-fade scan-kill (monsters 259% of net); bet-sizing overlays ALL FAIL tv bar = C15 6TH CONFIRM; PSR/DSR + entropy machinery CONFIRMED",
+   "status": "ADOPTED-DOCTRINE (C15 6th + AFML machinery confirmed)"
+  },
+  {
+   "exp": "exp309b",
+   "line": 6584,
+   "text": "SEEKH: zero-loss import = byte-exact Range-extraction (EOCD -> central directory -> per-member inflate); mislabeled-file lesson (Natenberg-named zip entry = Kaeppel) - identity asserts mandatory on recovery",
+   "status": "CLOSED-WITH-PROOF (B1-B4 recovered, identity verified)"
+  },
+  {
+   "exp": "exp310-pending-cleanup",
+   "line": 0,
+   "text": "SEEKH: backfill hygiene - pagemap holes (b5/b6 entries=null, b3/b4/b7/b8 seekh+torch missing) user-order audit se pakde gaye; content-based renumbering (old 1561p vs new 1232p fulltext) = metadata me explicit hona chahiye; SETU registry sync = har round-close ka standard step",
+   "status": "CLOSED-WITH-PROOF (b5 74p + b6 60p entries, 326 seekh + 447 torch backfill, registry exp298-309b, B1/B2 torch PASS upgrade)"
+  }
+ ],
+ "top_unapplied_bridge_candidates": [
+  {
+   "id": "U1",
+   "source": "BAKE #48 seekh (exp297a): ADAPTIVE percentile > static level",
+   "target": "MS module (exp265)",
+   "status": "IN-TEST (exp297c swing #4)",
+   "note": "official -28 marginal fail; isolation shows MS net-negative even without friend interference; 10y era/dd evidence running"
+  },
+  {
+   "id": "U2",
+   "source": "BAKE #48 seekh (adaptive pctl)",
+   "target": "FVG-touch module (exp250b, default-off)",
+   "status": "UNAPPLIED",
+   "note": "CAUTION: exp250b fail-cause = premium-translation floor (0.15% spot < 0.3%/30min floor) + dd-clustering; VIX gate fixes timing na translation - bridge form = premium-vehicle change (wider strikes/longer expiry), gate-only bridge likely dead-on-cause"
+  },
+  {
+   "id": "U3",
+   "source": "exp283-291b seekh family (dead-area anatomy)",
+   "target": "engine switches",
+   "status": "CLOSED-WITH-PROOF (exp291c FINAL: improvement-exhausted, value = protection)",
+   "note": "8/8 switch-forms dead; sirf descriptive value"
+  },
+  {
+   "id": "U4",
+   "source": "exp289/290 bp-band joint cells + exp246 high-VIX rangefloor",
+   "target": "pocket/rangefloor joint",
+   "status": "UNAPPLIED",
+   "note": "joint-cell combinations untested on new base10_b48"
+  },
+  {
+   "id": "U5",
+   "source": "exp253/256 m15-scheme regime-conditioning",
+   "target": "BAKED m15-retrace module",
+   "status": "UNAPPLIED",
+   "note": "baked module pe conditioning = new candidate, needs full bake-bar; module already era-robust (pre 93.1%/post 94.6%) - conditioning edge unclear, low priority"
+  },
+  {
+   "id": "U6",
+   "source": "#47 seekh: era-decomposition triangle (source isolation tool)",
+   "target": "har naye 10y fail pe MANDATORY analysis step",
+   "status": "APPLIED-AS-PROCESS (exp296d/297a used)",
+   "note": "ab cause-ka-cause standard tool"
+  }
+ ],
+ "counts_final": {
+  "ANALYSIS-ONLY": 137,
+  "APPLIED-REJECT": 52,
+  "CLOSED-WITH-PROOF": 27,
+  "BAKED": 14,
+  "CLOSED": 5,
+  "APPLIED-REJECT (gate value-destroy)": 4,
+  "APPLIED (module->exp256 BAKED)": 3,
+  "CLOSED-WITH-PROOF (FINAL exhaustion)": 3,
+  "APPLIED (anatomy carrier/value-neg -> #47)": 3,
+  "CLOSED-WITH-PROOF (engine lateup_block proof)": 2,
+  "APPLIED (anatomy -> #47 family)": 2,
+  "CLOSED-WITH-PROOF (FOMC day-scale dead)": 2,
+  "APPLIED-REJECT (tz-fix no-bake)": 2,
+  "APPLIED-REJECT (r3 dd)": 1,
+  "PENDING-EXTERNAL (House parse)": 1,
+  "BAKED (#47)": 1,
+  "BAKED (#48)": 1,
+  "APPLIED-REJECT (window block reject)": 1,
+  "APPLIED-REJECT (engine surgery no-transfer)": 1,
+  "CLOSED-WITH-PROOF (cells informational + J7 withdrawn exp301)": 1,
+  "CLOSED-WITH-PROOF (chakra closed, BETA-DISGUISE BAR born)": 1,
+  "ADOPTED-DOCTRINE (C1-C5 registry)": 1,
+  "ADOPTED-DOCTRINE (adjusted bar + time-in-market registry)": 1,
+  "ADOPTED-DOCTRINE (official pipeline)": 1,
+  "ADOPTED-DOCTRINE (AGENTS.md section 9, sabse upar)": 1,
+  "ADOPTED-DOCTRINE (C10-C12)": 1,
+  "ADOPTED-DOCTRINE (C13-C14 + monitors)": 1,
+  "ADOPTED-DOCTRINE (C15 + intermittent-cov doctrine)": 1,
+  "CLOSED-WITH-PROOF (hole exp308 me fill)": 1,
+  "ADOPTED-DOCTRINE (C15 5th + C9 pattern-prevalence synthetic control)": 1,
+  "ADOPTED-DOCTRINE (STATE.rules_fixed, added_after_exp 308)": 1,
+  "ADOPTED-DOCTRINE (C15 6th + AFML machinery confirmed)": 1,
+  "CLOSED-WITH-PROOF (B1-B4 recovered, identity verified)": 1,
+  "CLOSED-WITH-PROOF (b5 74p + b6 60p entries, 326 seekh + 447 torch backfill, registry exp298-309b, B1/B2 torch PASS upgrade)": 1
+ },
+ "batch3_note": "SEEKH-CHAKRA batch-3 (exp310 pending-cleanup): exp298-exp309b + exp310 ke saare seekhs/doctrines inventory me add - lines 261 -> 277"
+}

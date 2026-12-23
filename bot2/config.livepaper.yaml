@@ -1,0 +1,1632 @@
+# EMA9 / VWAP cross strategy — 3-minute timeframe
+strategy:
+  ema_length: 9
+  stop_loss_pct: 27.0
+  exit_on_ema_breach: true
+  confluence_mode: true
+  max_confirmation_bars: 3
+  smart_exit: true
+  smart_tp_pct: 9.0
+  smart_time_stop_bars: 18
+  trend_adx_min: 20.0
+  trend_require_macd: true
+  skip_first_bar: true
+  rsi_block_hi: 75.0
+  rsi_block_lo: 25.0
+  block_sweep_fades: true
+  # range volume profile: volume-at-price ratio below this = dead price zone
+  # (little traded there). Reverse of the classic lesson: dead-zone entries
+  # ran at 75% win rate here, so they get dead_zone_mult sizing, not a block
+  dead_zone_vap: 0.15
+  # high-vol regime: previous day's range >= this fraction of open = risk-off
+  # day (VIX-20+ equivalent). Those entries get high_vol_mult sizing
+  high_vol_range_pct: 0.011
+  # oldest rule in the book: round numbers. Entries within this many ATR of a
+  # $5-grid round number ran at 66.7% win rate; 0.0 disables the flag
+  round_dist_atr: 0.5
+  # late-day call block (institutional after-pump dump window): new CALL
+  # entries at/after this hour-of-day are skipped (13.5 = 13:30 ET, 0.0 = off).
+  # Calls at 13:30+ ran 0% win rate (n=4) while puts stayed strong; verified
+  # across 12:30-14:30 thresholds, all same sign
+  block_call_after: 13.5
+  # exp174 ENTRY-WATER killer (BAKED bake#33): toxic entry block — entry jis
+  # bar par volume dead-zone (vol_ratio 0.8-1.0 vs 12-bar avg) AND day gap-dip
+  # (-0.5..-0.2%) dono me ho = immediate-water pocket (10y micro-atlas: 47t
+  # net -2933, win 21%). Block karne par official 26t +5598.75/69.2 ->
+  # 25t +5606.81/72.0 (dd -17.19 same) AUR 10y 120-chunk verify +803 ->
+  # +3693 (dono era better). tuple = (lo, hi); empty tuple = off
+  entry_vol_dead_zone: [0.8, 1.0]
+  entry_gap_dip_zone: [-0.5, -0.2]
+  # param-satya truth filter (exp68): each entry bar scores 0-5 on candle
+  # transparency (close location, body direction, volume vs prev, close vs
+  # prev); entries scoring below this threshold are skipped as "opaque"
+  # (conflicting signals). score>=3 requirement: 31 trades, win% 55.3 ->
+  # 61.3, dd unchanged (-17.74); 0 disables the filter
+  min_truth_score: 4
+  # gamma-expiry sizing flag (exp70): weekday numbers (Mon=0) jis din index
+  # options expire — dealer gamma pinning/unpinning din. BAKE-REMOVED #36
+  # (exp189 10y LOO): bina iske 10y +222 (823t same, dono eras better),
+  # official +4.87 no-harm — 17th-20th boost-poison confirms ke consistent:
+  # expiry-day 2.0 boostCascade me nuksaan karta tha. [] disables
+  gamma_expiry_weekdays: []
+  # tpo single-print flag (exp71, volume x delta x tpo stack video):
+  # entry price jis level par pichle 78 bars (ek din) me sirf <=2 baar
+  # cover hua ("single print" - price yahan se tezi se nikal gaya) —
+  # wapas aane par fast rejection zone; entries yahan 66.7% WR (avg
+  # +222 vs +84), boost family 1.5x/2x/3x monotonic, dd UNCHANGED
+  tpo_single_lookback: 78
+  tpo_single_max_time: 2
+  # tight-cross flag (exp73, noise-remover round): EMA9-VWAP separation
+  # trade ki direction me, ATR units me — chhota separation = fresh
+  # cross (cross ke turant baad), bada = move already extended. Fresh
+  # entries 86.7% WR (n=15, avg +190) vs extended 37.5% (avg +48);
+  # sep <= 0.092 ATR par boost lagta hai (tight_cross_mult), 0 disable
+  tight_cross_sep: 0.092
+  # crowd-rush flag (exp74, festival-rush round): pichle 5 bars ka
+  # volume density vs 20-bar average — mandi me bheed ka dhakka-mukki.
+  # Heavy rush (>= 1.386x = 5-bar density 39% above normal) entries
+  # 100% WR (n=5, avg +256) vs normal ~54%; empty mandi (<=0.62) 20%
+  # WR par block reject (net positive). crowd_rush_mult boost, 0
+  # disables
+  crowd_rush_th: 1.386
+  # gap-down-day boost (exp75, IPO round ka proxy scan): din ka open
+  # pichle close se kitna neeche (ATR units) — bada gap-down = heavy
+  # supply absorption din, aise din ke entries 75-85% WR aur bot ke
+  # sabse bade winners (exp65 se known). gap_dn_mult boost, 0 disable
+  gap_dn_boost_th: 0.0
+  # gas+matchstick boost (exp76): compression box (pichle 12 bars ka
+  # high-low range ATR me) tight ho = gas accumulated, aur last 10 bars
+  # ka volume pichle 30 bars se >= ignite_vol_th x ho = matchstick
+  # lagi. Boom effect: aise entries 100% WR (n=6, avg +452) vs tight
+  # box bina ignition 80% (avg +56), loose box 33.3% (avg +34). Dono
+  # conditions same time par honi chahiye, 0 disable
+  gas_box_th: 3.434
+  ignite_vol_th: 1.235
+  # flash-sale flag (exp81): pichle 5 bars me se kisi ek bar ka volume
+  # pichle 20 bars ke average se >= flash_th x ho = "sab ek saath"
+  # one-shot buying (flash sale concept). Aise entries 2x size par net
+  # +4802 vs +4737 baseline, dd EXACTLY -17.20 unchanged (flash trades
+  # me monsters nahi hain). Left neighbor @1.7 dd -20.10 (fail), right
+  # side @2.203/+ neutral — plateau 1.853 se 2.4 tak. 0 disable
+  flash_th: 1.986
+  # full-consciousness filter (exp85, '100 percent brain unlocked' round):
+  # positive flags ka count (flash, gas_ignite, crowd_rush, gap_dn, bos,
+  # breadth bias). Flag-gradient clean monotonic: 0 flags = WR 20% net
+  # negative (bilkul unconscious entries), 3+ flags = WR 100%. min_flags=1
+  # zero-consciousness trades block karta hai: net +4834 vs +4802, WR
+  # 61.3 -> 69.2%, dd -17.19 (same/better) - bake #27. min_flags=2 half
+  # money (WR 92.3% par net +2444) - observe profile. 0 disable
+  min_flags: 1
+  # news/event days (FOMC decisions, CPI, NFP, PCE) - update monthly from
+  # bls.gov schedule and federalreserve.gov calendar; trades on these days
+  # get event_day_mult sizing because event-day trends are the strongest
+  event_days: ["2026-09-16", "2026-10-28", "2026-09-11", "2026-10-13", "2026-11-10", "2026-10-02", "2026-11-06", "2026-10-29", "2026-11-25"]
+  # exp188 parked mechanism (default OFF): day-level entry block — external
+  # CAUSAL day-sets ke liye (prev-day VIX crash etc.). 10y causal edge robust
+  # tha par official window me worse (-800.76) — divergence, isliye park.
+  # Look-ahead rule: sirf prev-day / open-based external features yahan daalo.
+  # blocked_days: []
+
+  # bullseye boost (exp92, 'andhere me teer nahi sirf bullseye' round):
+  # chipak-gayä extreme — price magnet se <= 0.3 ATR par. Aisi entries
+  # 100% WR (n=4-6), koi loss nahi. Engine-side family on bake#29 stack:
+  # 1.5x +5012, 2x +5021, 3x +5039, 5x +5077, 8x +5141, 12x +5214,
+  # 20x +5233 (affordability saturation) — dd EXACTLY -17.19 everywhere.
+  # 5x baked conservative: monotone family 12x tak rising, out-of-sample
+  # tail-risk bounded rakha (bullseye loss abhi dataset me nahi, par live
+  # me ho sakta hai). Threshold stable 0.25-0.35 (no knife-edge).
+  # 0 disable
+  bullseye_th: 0.3
+  # session-POC flag (exp94, order-flow round) - HONEST REJECT after bug
+  # fix, wiring disabled-by-default: din ka volume-by-price POC (0.25 ATR
+  # buckets), entry us level se <= poc_th ATR par = 'POC par wapas aaya'.
+  # Pehla poc bucket loop me float drift tha (x += step accumulation se
+  # keys 104.40000000000148 jaisi ban gayi) aur tie-break max() sabse
+  # pehla (lowest) bucket uthata tha - isliye 'POC' actually biased-low
+  # level tha aur flag galat entries par fire karta tha; us bug se hi
+  # +5843 wala curve aaya tha. Fix: integer step-index + round keys +
+  # tie me close ke nearest max-volume bucket. Fix ke baad engine-side
+  # full bake#30 stack par: poc_off +5076.74/-17.19, 3x SAME, 6x SAME -
+  # flag sirf 2 entries par fire hota hai aur dono affordability-cap par
+  # already max qty par hain (boost = pure no-op). Purana harness-scan
+  # 'WR 75% avg +307' bhi biased-POC se aaya tha, unreliable. Sahi POC
+  # computation par koi engine edge NAHI mila. 0 disable
+  poc_th: 0.0
+  # equal-pool liquidity sweep boost (exp95, 'liquidity ke 3 types' round:
+  # equal highs/lows, trend liquidity, swing lows) - HONEST REJECT, 8th
+  # WR-boost-blows-dd: flag = entry bar ne trade-direction ke equal-pool
+  # (2 pivot highs/lows within liq_th ATR, fractal pivots k=2) ko sweep
+  # karke us side se bahar close kar diya (break-through, no reclaim).
+  # Harness scan (bake#29 stack) me strong dikha: aligned sweep-break
+  # entries WR 85.7% (n=7, avg +232 vs baseline avg +192), sweep+reclaim
+  # WR 73.3% avg +204 vs no-reclaim 63.6% avg +176; equal-sweep+reclaim
+  # aur trend-liquidity sweep ke instances hi n=0. Par engine-side full
+  # bake#30 stack (+5076.74/-17.19) par family FAILS dd bar at EVERY
+  # multiplier: 1.25x +5101/dd -20.15, 1.5x +5134/dd -24.32, 2x +5190/dd
+  # -26.86, 2.5x +5257/dd -26.86 - liq set me ek bada winner (+956) bhi
+  # hai par ek real loser (2026-10-02, -31 boosted) bhi, isliye size
+  # boost = leverage, edge nahi. Swing-sweep B1-vs-B2 separation bhi
+  # bahut weak (bake layak nahi). liq_sweep flag + liq_mult wiring kept
+  # disabled-by-default with tests. 0 disable
+  liq_th: 0.0
+  # PD-deep flag (exp96, 'PDH/PDL sweep -> structure break -> FVG +
+  # engulfing' round) - HONEST REJECT, 9th WR-boost-blows-dd: flag = CALL
+  # entry jab close previous-day LOW ke NEECHE ho (PUT: close > PDH).
+  # Scan me promising: sweep-ke-baad-still-below-PDL entries WR 100% (n=4,
+  # avg +382 vs baseline +192, koi loss nahi) - exp93 ke 'beyond-level-
+  # against-side WR 83.3%' se consistent. Par video ki exact chain (sweep
+  # + structure break) engine entries par n=0, FVG-touch entries n=0,
+  # engulf-only n=2 - wahan kuch bake layak nahi. Engine-side pd_deep on
+  # full bake#30 stack (+5076.74/-17.19) FAILS dd bar at EVERY multiplier:
+  # 1.5x +5653.84/dd -24.32, 2x +5779.18/dd -26.86, 2.5x +5857.60/dd
+  # -26.86 - set me 5 winners hain (2026-11-25 +1639.89 monster bhi) par
+  # ek real loser (2026-10-02, -31.37 at 2.5x) bhi; monster-win peak
+  # upar uthata hai aur us peak se aage ke losses ka dd% aur gehra ho
+  # jaata hai. Net rise = leverage, edge nahi (bar: net rises AND dd not
+  # worse). pd_deep flag + pd_deep_mult wiring kept disabled-by-default
+  # with tests (test_pd_deep_flag incl. disabled check,
+  # test_pd_deep_sizing_boost). true/false gate (bool)
+  pd_deep: false
+  # HTF-sweep flag (exp97, 'temporalidades alignment' round: 1h direction
+  # via liquidity sweep, 5m entry) - HONEST REJECT, 10th
+  # WR-boost-blows-dd: flag = last CLOSED 1h candle (5m bars aggregated)
+  # swept prior 1h low and closed back above (CALL) / mirror for PUT.
+  # Scan me dono dikhava strong tha: 1h bullish sweep ke baad CALL WR
+  # 83.3% (n=6, avg +232) - par same sweep ke baad PUT bhi WR 80% avg
+  # +454! Dono directions jeet rahi hain = ye direction signal nahi,
+  # volatility/monster magnet hai (us set me +956 aur +1254 monsters).
+  # Combined aligned-sweep set avg +163 < baseline avg +195. 1h EMA
+  # aligned vs against: +210 vs +186 - no separation. Sweep-AGAINST
+  # groups me sabse bade winners hain, block karna monster winners
+  # kaat-ta. Engine-side htf_sweep on full bake#30 stack (+5076.74/-17.19)
+  # FAILS dd bar: 1.5x +5645.17/dd -24.33, 2x +5756.93/dd -28.15. Bar:
+  # net rises AND dd not worse - fail. htf_sweep flag + htf_sweep_mult
+  # wiring kept disabled-by-default with tests. true/false gate (bool)
+  htf_sweep: false
+  # LVN-stack flag (exp98, 'volume kahan / delta kaun / TPO kitni der'
+  # stack round) - HONEST REJECT, 11th WR-boost-blows-dd: flag = entry-
+  # side LVN (bucket touched by <=1 of last 30 bars with volume <= 0.5x
+  # median) exists at/below close (CALL) / at/above (PUT). Scan results:
+  # video ka composite stack (LVN + delta outlier + TPO single prints
+  # ek hi level par) engine entries par n=1 (ek +1254 monster) - koi
+  # conclusion nahi; LVN-reject n=2 (ek loss ek win); LVN-reject-with-
+  # delta-stack n=1; near-HVN n=2. Ekmatra separation: 'LVN entry-side
+  # par exists' (n=15, avg +187) vs 'koi LVN nahi' (n=8, avg +93) - par
+  # 15/26 trades (58%) boost karna pure leverage hai; complement block
+  # karna +741 positive money kaat-ta (net +4335, worse). Engine-side
+  # lvn_stack on full bake#30 stack (+5076.74/-17.19) FAILS dd bar:
+  # 1.5x +5601.79/dd -25.53, 2x +5667.87/dd -34.38. lvn_stack flag +
+  # lvn_stack_mult wiring kept disabled-by-default with tests.
+  # true/false gate (bool)
+  lvn_stack: false
+  # HTF-stretch flag (exp99, 'true reversal vs pullback' round) - HONEST
+  # REJECT, 12th WR-boost-blows-dd: flag = price stretched >= stretch_th
+  # ATR away from the 1h EMA (9 closed hourly closes, 5m bars
+  # aggregated), ANY direction. Scan: video ka blowout-exhaustion tell
+  # (2x range + 2x volume candle) engine entries ke aas-paas kabhi nahi
+  # bana - n=0, untestable on 5m SPY. Stretch direction se koi farq
+  # nahi: stretched-toward-mean (fade) WR 88.9% avg +227 vs stretched-
+  # away (chase) WR 77.8% avg +234 - dono same, claim fail; sirf
+  # near-mean (<2 ATR) weak (WR 37.5% avg +116) par usme +956 monster
+  # bhi hai. Stretched set = 18/26 trades (69%) - boost = leverage.
+  # Near-mean block +930 positive kaat-ta (net -741). Engine-side
+  # stretch_th=2.0 on bake#30 baseline (+5076.74/-17.19) FAILS dd bar:
+  # 1.5x +5698.67/dd -24.32, 2x +5888.95/dd -28.15. stretched flag +
+  # stretch_mult wiring kept disabled-by-default with tests. 0 disable
+  stretch_th: 0.0
+  # 15m FVG pullback flag (exp100, '4H candle color + 15m FVG entry'
+  # round) - HONEST REJECT: flag = price inside (±0.25 ATR) a directional
+  # 15m FVG (3-candle gap, 5m bars aggregated, last 4 closed 15m
+  # candles). Scan on full bake#30 stack: video ka core tell 'enter in
+  # the FVG' engine entries par EXACTLY n=0 - koi bhi entry 15m FVG ke
+  # andar nahi hui, untestable. Zone-existence variant (FVG paas ho,
+  # andar nahi) ulta anti-edge nikla: FVG-paas CALL WR 50% avg +122
+  # (n=2) vs bina-FVG CALL WR 88.9% avg +201 (n=9); FVG-paas PUT WR
+  # 50% avg +84 (n=6) vs bina-FVG PUT WR 66.7% avg +281 (n=9). Block
+  # karne par +745 positive kaat-ta (net +4332) - dono tareeke se
+  # fail. fvg15 flag + fvg15_mult wiring kept disabled-by-default with
+  # tests. 0 disable
+  fvg15: false
+  # 4H candle-color alignment flag (exp100, same round) - HONEST
+  # REJECT, 13th WR-boost-blows-dd: flag = last CLOSED true 4H candle
+  # (hour//4 blocks, 5m bars aggregated) ka color direction se match
+  # kare. Scan on full bake#30 stack: aligned set n=7 (WR 85.7% avg
+  # +268) vs against n=19 (WR 63.2% avg +168) - separation dikhta hai
+  # par aligned set mein +1254 monster hai aur call-side aligned sirf
+  # n=1 (useless); against-call khud WR 80% (n=10, +1039 monster)
+  # jeet-ta hai - 4H color call outcomes predict nahi karta, put-side
+  # separation (n=6) sample bahut chhota. Engine-side h4_align on
+  # bake#30 baseline (+5076.74/-17.19) FAILS dd bar: 1.5x
+  # +5131.05/dd -21.11, 2x +5176.78/dd -28.15. h4_align flag +
+  # h4_align_mult wiring kept disabled-by-default with tests. 0 disable
+  h4_align: false
+  # Session-time-block gate (exp101, 'session algorithm: time-blocking'
+  # round) - HONEST REJECT, no bake: gate = entries blocked in (lo, hi)
+  # ET hour windows, list of pairs. Video claim: Asia consolidate,
+  # London fake-move/reversal, NY continuation, golden rule = sirf
+  # London-NY overlap (9:30-12:00 ET proxy for SPY) mein trade karo.
+  # Scan on full bake#30 stack (26 trades, +5076.74/69.2%/-17.19):
+  # overlap 9:30-12:00 n=12 WR 75% avg +203 vs after-12 n=14 WR 64.3%
+  # avg +188 - farq noise-level ka, aur dono groups monsters rakhte
+  # hain (overlap mein +1254, after-12 mein +1039 aur +956).
+  # Overlap-only restriction +2639 kaat-ti (net +2437) - REJECT.
+  # Weak windows 11:00-11:30 (WR 25%, n=4) aur 13:00-13:30 (WR 40%,
+  # n=5) block karne se WR 88.2% hota par net -95 girta (+4982) - net
+  # bar FAIL, WR-boost-blows-dd (WR-only form). Note: forex sessions
+  # SPY par direct map nahi hote - SPY NY-session-only hai, aur
+  # block_call_after=13.5 (baked) late-CALL edge pehle se handle karta
+  # hai. Gate wiring kept disabled-by-default (empty list) with test.
+  # Empty list = disable
+  session_block: []
+  # Stoch-RSI confirmation gate (exp102, 'ICT base trading' chart-
+  # patterns round: confirm entry / double confirmation / flag+StochRSI /
+  # head&shoulders / market-structure+supply / wedge breakdown / lower
+  # highs) - HONEST REJECT, no bake: gate = PUT entry blocked when
+  # Stoch RSI (Wilder RSI-14, 14-window stoch) is FALLING (dk < 0);
+  # call-side untouched. Scan on full bake#30 stack (26 trades,
+  # +5076.74/69.2%/-17.19): combined stochALIGN WR 82.4% avg +225
+  # (n=17) vs stochAGAINST WR 44.4% avg +139 (n=9) LOOKED strong, par
+  # direction-split ne asli picture dikhayi: CALL side NO separation
+  # (aligned WR 83.3% avg +124 vs against WR 80% avg +261 - against
+  # mein +1039 monster); PUT side aligned WR 81.8% avg +280 (n=11,
+  # monsters +956/+1254) vs against 0/4 all losses - PUT-block scan
+  # estimate net +5132, WR 81.8%. ENGINE VERIFY ne dhokha khola:
+  # block trajectory-cascade karta hai (risk-manager state, position
+  # timing, subsequent entries sab badal jaate hain) - 26 ke bajaye 15
+  # trades, net +1891.17, WR 60.0%, dd -18.43 = net AND dd dono bar
+  # FAIL. Scan-side blocking estimates on small n LIE; engine is
+  # ground truth (14th WR-boost-blows-dd family failure). Other tells
+  # us round mein: flag pattern (pole+pullback) engine entries par
+  # n=0; wedge call n=4 WR 50%; H&S n=6 WR 83.3% par +1254 monster
+  # ke saath aur n chhota; LH/HL structure no clean split. Gate +
+  # _stoch_rsi_state helper wiring kept disabled-by-default with
+  # tests. false = disable
+  stoch_rsi_block: false
+
+  # ==================== exp104: candlestick-reading video ====================
+  # "Every Candlestick Tells a Story" ke 7 concepts engine entries par
+  # scan kiye (official stack, baseline +5096.13/69.2%/-17.19 exact
+  # reproduce). Results:
+  #   strength candle dir: n=8 WR 62.5% avg +310 par set me DONO
+  #   monsters (+1039/+1254) - boosting = leverage not edge, reject.
+  #   flat top n=0; flat bottom n=2 (ek +1254 monster), no edge.
+  #   engulfing dir: n=2 0/2 dono losses (n chhota, no bake value).
+  #   pin bar dir: n=2 2/2 avg +173 < overall +196, no edge.
+  #   demand/supply zone retest (indecision-then-strength): n=0 -
+  #   engine entries aise zones par kabhi nahi aate.
+  #   speed comparison: CALL against 7/7 vs align 50% separation dikha
+  #   par PUT side none + monsters dono taraf - volatility-magnet,
+  #   reject. (48-bar up-speed har entry par > down-speed, no gradient.)
+  #   DOJI/indecision (chhoti body, dono taraf wicks): video kehta hai
+  #   do-not-trade, DATA bolti hai ulta - doji-last entries 5/5 WINS
+  #   (CALL 2/2 +424, PUT 3/3 +1381, avg +361 vs overall +196). Sirf
+  #   is concept ko engine verify kiya (baaki sab reject-grade the):
+  #   doji 2x -> +5232.36, 3x -> +5358.26, 4x -> +5484.72, dd sab par
+  #   -17.19 unchanged, 26 trades. Interaction check: bullseye-off
+  #   stack par bhi doji 2x contribution +126.35 (with-bullseye +136.23)
+  #   - independent, kisi aur booster ka sahara nahi. Monotonic curve.
+  #   BAKE at 2.0x (conservative; 3x/4x bhi pass karte hain par n=5
+  #   sample par overfit-leverage risk). doji_body_frac disabled
+  #   default 0.0, doji_mult disabled default 1.0.
+  # ==========================================================================
+  # doji/indecision candle boost (exp104) - BAKE: entry se pehli closed
+  # candle doji ho (body <= 0.25*range, dono wicks >= 0.25*range) toh
+  # size doji_mult x. Engine: net +5096.13 -> +5232.36 (+136.23), dd
+  # -17.19 unchanged, 26 trades, WR unchanged. 0.0 disable
+  doji_body_frac: 0.25
+
+  # ==================== exp107: TTrades top-down analysis video ==============
+  # CSD/0.5-wick/NWOG/prev-day-bias/propulsion concepts engine entries par
+  # scan kiye (baseline +5232.36/69.2%/-17.19 exact reproduce). VERDICTS:
+  #   CSD confirmation claim INVERTED: fresh CSD-in-direction ke saath
+  #   entries n=16 WR 56.2%; CSD ke BINA entries n=10 WR 90.0% (9/10),
+  #   avg +150.67, aur us set me KOI MONSTER NAHI (max +316.1). CSD-block
+  #   reject (set me saare monsters 956/1039/1273 hain - kaat nahi sakte).
+  #   No-CSD BOOST engine-verify hua: direction-split CALL 5/5 +754.14 /
+  #   PUT 4/5 +752.54 dono strong; engine (pre-doji comparison stack)
+  #   1.5x -> +5215.35 (+119.22), 2x -> +5346.95 (+250.82), dd SAB par
+  #   exactly -17.19, 26 trades. Official stack (doji 2x ke saath):
+  #   +5232.36 -> +5598.75 (+366.39) @ 2x; 3x -> +5917.63 (+685.27)
+  #   monotonic. Conservative 2x BAKE (#32). n=10 sample - 10y re-verify
+  #   flag.
+  #   NWOG (week-open gap >= 0.25 ATR): anti 76.9% vs with 61.5% - mild
+  #   separation par dono sides positive net (anti me 956+1039, with me
+  #   1273) = volatility-magnet, reject. Prev-day-close bias: 72.7% vs
+  #   66.7% - negligible, dono positive, reject. 0.5-wick (consequent
+  #   encroachment) retest: n=1 - untestable. Propulsion block: order-
+  #   block+retest ke liye 5m data me samples bahut chhote (exp96 OB
+  #   family already reject ho chuki). HTF wick-then-body anatomy: intraday
+  #   daily-candle proxy me separation nahi mili scan me (not tagged
+  #   separately - prevday/NWOG tags hi daily-bias proxies hain, dono
+  #   reject). Top-down 3-TF framework ka core (h4_align) exp100 me
+  #   already reject, temporalidades exp97 me already reject.
+  # ===========================================================================
+  # CSD (change in state of delivery) fresh-confirmation flag (exp107):
+  # last closed candle opposing-candle series ko cross karke close de
+  # (bullish: down-close candle ke high ke upar; bearish: mirror).
+  # csd_lookback = kitne pichhle bars me opposing candle dhoondhna hai.
+  # Boost condition: CSD FRESH NAHI hai (no-CSD entries 90% WR scan me,
+  # monster-free set). 0 disable
+  csd_lookback: 4
+
+  # ==================== exp108: sweeps & displacements video ================
+  # "Mastering Sweeps & Displacements" ke dono core concepts engine
+  # entries par scan kiye (baseline +5598.75/69.2%/-17.19 exact
+  # reproduce). Sab REJECT:
+  #   Sweep (failure-to-close wick beyond 20-bar extreme, last 5 bars):
+  #   align-direction WR 80% (n=5, avg +334) vs anti 50% (n=4) — video
+  #   ka ILM daava data se match karta DIKHA, par direction-split ne
+  #   toda: separation sirf PUT side (4 trades, 75%, me +956.65 = #3
+  #   monster); CALL side n=1. Sweep family do baar pehle hi reject ho
+  #   chuki (exp95 liquidity pools, exp96 PDH/PDL sweeps) — teesra
+  #   wiring+engine-verify small-n aur monster ke saath unjustified.
+  #   Displacement (body-close beyond 20-bar extreme + FVG behind,
+  #   video ka ORB/continuation daava): n=2 total — PUT +1303.50 (naya
+  #   top monster), CALL -15.44. One-sided, monster-leverage reject.
+  #   15-min 200 EMA: exp106 me hi test ho chuka (anti-EMA claim
+  #   INVERTED, reject). M5/M15 displacement-validate timeframe rule:
+  #   FVG retest entries exp96/exp100 me already reject. ILM/ORB
+  #   models: exp106/107 me covered.
+  # ZERO bakes, ZERO wiring — koi naya config key nahi. Official
+  # baseline unchanged: +5598.75 / 69.2% WR / -17.19 dd / 26 trades.
+  # ===========================================================================
+
+  # ==================== exp109: Umar Ashraf risk-management video ============
+  # "I risk $107 to make $7,500" ke concepts scan + engine test kiye
+  # (baseline exact reproduce). ZERO bakes, par ek BADI HONEST FINDING:
+  #   Per-trade planned risk (stop-loss pct x premium x qty / balance):
+  #   median 20.92%, max 27.00%, min 0.20% — bot 1-2% rule se 10-25x
+  #   bada risk le raha hai. PAR realized losses tiny (worst -18.08,
+  #   R-mult -0.08) kyunki stop 60d me kabhi trigger nahi hota — exits
+  #   TP/time-stop se. Risk-cap curve (engine, same WR 69.2% sab me):
+  #   2% cap -> net +343.63 (93% cut), dd -15.39 (sirf 1.8 better);
+  #   5% -> +950.40/dd -14.89; 10% -> +1934.31/dd -17.74 (dd WORSE).
+  #   Matlab: dd single-trade risk se nahi, cumulative givebacks se
+  #   banta hai — risk-cap paisa kaat ta hai, dd bacha-ta nahi. Ye
+  #   Stage-A (beginner stay-alive) profile hai, edge nahi — real-money
+  #   deployment par user ka size-kar decision, bake nahi.
+  #   Daily loss cap 5% -> 2% -> 1%: EXACT no-op (daily realized losses
+  #   1% kabhi cross hi nahi karte). Bad-green/low-R-win filter: bot ke
+  #   SAB wins low-R hain (+0.01..+0.43R by design, TP 9% premium) —
+  #   wins filter nahi kar sakte. 2:1 R trade selection: TP/SL sab trades
+  #   me identical — koi variance, untestable; SL tightening exp105 me
+  #   no-op proved. Technical-level stop: stop kabhi hit hi nahi hota.
+  #   Journal/R-language/mental-acceptance: human rules, mechanical bot
+  #   N/A. Bankroll-scaling (Stage B): sizing pehle se broker.balance
+  #   par compound hota hai — covered.
+  # ============================================================================
+
+  # ==================== exp110: SMC masterclass video =========================
+  # "MASTER Smart Money Concepts in 49 Minutes" ke concepts causal state-
+  # machine se scan kiye (pivots lb=2 confirm, koi lookahead nahi; baseline
+  # +5598.75/69.2%/-17.19 EXACT reproduce; lb=3 robustness run bhi). ZERO
+  # bakes, ZERO wiring — har structure concept VOLATILITY-MAGNET nikla
+  # (dono direction positive — house rule step-2 reject):
+  #   Market structure trend state (HH/HL vs LH/LL pivots se): TR_align
+  #   n=15 WR 60.0% net +3014.11 vs TR_anti n=11 WR 81.8% net +2584.63 —
+  #   dono POSITIVE, anti side me +956.65 #3 monster, align side me
+  #   +1303.5 top + +1039.37 #2 monster. Structure-bias block = -2585 net
+  #   kaat deta; boost = monster leverage. lb=3 pe bhi same (align +3319.92
+  #   / anti +2278.83, dono positive). Video ka "structure ki direction me
+  #   trade karo" daava data me separation nahi deta.
+  #   BOS (fresh break of structure, last 6 bars): align n=11 WR 54.5%
+  #   net +1902.53 (me -18.08 worst loss + +1303.5 monster) vs anti n=8
+  #   WR 87.5% net +1846.63 (me +956.65 monster). Dono positive — anti WR
+  #   zyada (daava phir inverted). lb=3 same signature.
+  #   CHoCH (change of character): align n=7 WR 57.1% net +1266.68 (me
+  #   +1039.37 #2 monster) vs anti n=4 WR 100% net +1242.55 (me +956.65
+  #   monster). Dono chhote-n, dono monsters pakde — reject.
+  #   Strong high/low proximity (0.5 ATR14 andar): n=4 total (1+1+2) —
+  #   untestable chhota sample.
+  #   Supply/demand zones (momentum candle body >= 2.5x median prior 4,
+  #   preceding candle = zone, entry price zone ke andar): Z_dem n=2 net
+  #   +3.62 (negligible); Z_sup n=2 2/2 wins +434.92 monster-free PAR
+  #   n=2 — exp108 displacement (n=2) jaisa hi honest reject, bake ke
+  #   layak evidence nahi; 10y re-verify observe-list pe.
+  #   Liquidity grab = sweep family — exp95/96/108 me TEEN baar reject ho
+  #   chuka, re-test nahi kiya (covered-reference). FVG = exp79/96/100/106
+  #   se covered. Internal/external structure fractal = exp97 (temporalidades)
+  #   + exp100 (h4_align) se covered.
+  # ============================================================================
+
+  # ==================== exp105: psychology/mental-game video ====================
+  # "How I Beat the Mental Game of Trading" ke 7 mechanical-testable concepts
+  # scan kiye (baseline +5232.36/69.2%/-17.19 exact reproduce). VERDICT: bot
+  # video ka har rule pehle se PASS karta hai — revenge trade (loss ke 15min
+  # andar) n=0, 2-loss days n=0, 3rd+ trades/day n=0, close ke 15min andar
+  # re-entry n=0. 1-loss-day-stop block ka sample hi loss-ke-baad +956.38
+  # doji-boosted win hai - block net kaat deta, REJECT. 2:1 R:R (SL 27 ->
+  # 13.5 -> 9.0) engine par EXACT NO-OP - stop 60d me kabhi trigger nahi
+  # hota, exits TP/time-stop/behaviour se. Contract/journal/desk-leave human
+  # rules - mechanical bot N/A. ZERO bakes, ZERO wiring. Koi naya config key
+  # nahi add hua (exp104 doji hi last baked addition).
+  # ====================================================================================
+
+  # ==================== exp106: Ty Reynolds trading-roadmap video ============
+  # Roadmap video ke mechanical concepts scan kiye (baseline +5232.36/
+  # 69.2%/-17.19 exact reproduce). Sab REJECT, video claims phir INVERTED:
+  #   200 EMA bias ("anti-EMA trades 80% loss rate" daava): DATA - anti200
+  #   n=10 WR 60% net +1825.76 POSITIVE (me +1039 monster), with200 n=16
+  #   WR 75% avg +213 par me +956.65/+1273.88 dono top monsters. Anti-EMA
+  #   block = -1826 net. Boost = monster leverage. Dono reject.
+  #   EMA200 retest entries (0.25 ATR ke andar): n=2 (ek +956.65), n chhota.
+  #   ORB model (first-15min range, 5m close outside, aligned entry):
+  #   ORB_aligned n=3 3/3 wins avg +555 PAR set me +1273.88 = SABSE BADA
+  #   monster - boost = pure monster leverage (WR-boost-blows-dd family,
+  #   step-1 monster-check par hi reject). ORB_anti n=0 - anti block
+  #   no-op. ORB concept already stack me hai (or_break_mult 1.5x baked).
+  #   Day-of-week audit ("Mon/Wed par losses" daava): INVERTED - Mon 5/5
+  #   100% WR +741.93; Wed 50% WR par +2332.90 (monsters 956+1039); Fri
+  #   +1742.93 (+1273 monster); Thu sabse kamzor (60% WR, avg +38.75) par
+  #   bhi POSITIVE. Koi bhi day net-negative NAHI - koi skip-day candidate
+  #   nahi. Tue-Fri-only rule bhi reject (Mon best WR hai).
+  #   FVG variations (standard/inversion/BPR): exp79 (IFVG inverted claim),
+  #   exp96 (FVG n=2), exp100 (FVG-proximity ANTI-edge) me already covered
+  #   - koi naya angle nahi. DXY/USDT.D/BTC.D correlators: harness me data
+  #   nahi (sirf 12-ETF breadth hai) - honest limitation. Red-folder news
+  #   blackout: event_days already baked (event_day_mult 1.5), intraday
+  #   release-time data nahi. 1R=2% sizing model: poora adaptive risk stack
+  #   isse pehle hi baked - restructure = wholesale change, single-60d
+  #   dataset par unjustified. Neutral candle colors / TradingView setup:
+  #   bot ke liye N/A.
+  # ZERO bakes, ZERO wiring. Official baseline unchanged: +5232.36 /
+  # 69.2% WR / -17.19 dd / 26 trades.
+  # ============================================================================
+
+  # ==================== exp127: 6-MONTH PROTOCOL (ready, keys pending) =====
+  # User: '6 months add karlo pichle backtest ke liye' — PROTOCOL BUILT,
+  # fetch keys-intaazar par (yfinance 5m = 60d hard cap, Alpaca keys
+  # pending). Jo bana:
+  #   (1) setup_data.py --fetch --days 126 = EXTENDED 6mo mode — ALAG
+  #       files (spy_6mo_5m.csv + breadth_6mo.json, /tmp + repo dono);
+  #       CANONICAL 60d files kabhi overwrite NAHI hote (69% baseline
+  #       safe); end canonical-end (2026-11-25) tak trim — earlier days
+  #       add hote hain.
+  #   (2) --from-repo6mo = repo 6mo copies /tmp me restore (naya machine).
+  #   (3) verify84b me env-var path override (HARNESS_SPY_CSV /
+  #       HARNESS_BREADTH_JSON, defaults unchanged) — zero-risk.
+  #   (4) 6mo RUN: HARNESS_SPY_CSV=/tmp/spy_6mo_5m.csv
+  #       HARNESS_BREADTH_JSON=/tmp/breadth_6mo.json python
+  #       harness/official_stack.py — TESTED via path-override: identical
+  #       baseline +5598.75/69.2%/-17.19 print hua (proof: override works).
+  # BASELINE-ISOLATION WARNING (exp112 denominator-lesson): 6mo window me
+  # balance-cascade pichle (Jun-Sep) trades se sizing badalta hai — Sep-Nov
+  # ke trades bhi change ho sakte hain. 6mo baseline ALAG number hoga;
+  # official 60d +5598.75 wahi documented rahega. 6mo = aadha stat-power
+  # fix (n 26->~56, WR CI +-17.7% -> +-12%); 10y = poora fix (n ~1130,
+  # CI +-2.7%); entry-universe mismatch aur genre saturation data se
+  # solve NAHI hote (design sawal).
+
+  # ==================== exp126: ROOT-CAUSE AUDIT (kyun bakes nahi mil rahe) =
+  # User asked: 'check karo hum rules ke andar aage kyun nahi badh rahe —
+  # 69.2%/-17.19 ka root cause reverse-engineering se nikalo.' exp108-125 =
+  # 18 rounds ZERO bakes. diag126.py micro-autopsy (26 trades) ke HARD
+  # NUMBERS — 5 root causes:
+  #   (1) MONSTER CONCENTRATION: top-1 +1303.50 = 23.3% of net, top-2 =
+  #       41.8%, top-4 = 66.7%. Baaki 22 trades avg +84.83. Naya flag ke
+  #       saamne do hi raste: monsters pakdo (-> monster-check reject) ya
+  #       +85-avg base par chhota improvement saboon (-> n small, dd bar).
+  #   (2) STAT-POWER CEILING: 26 trades par WR 69.2% ka 95% CI = 51-87%!
+  #       n=4 group par '100% WR' bhi 51-100% CI — bake-proof mathematically
+  #       impossible. Exp113-122 ke n=1-3 groups isiliye sab observe-list.
+  #   (3) DAY COVERAGE: trades sirf 21/58 din (36%) par, avg 1.24/day.
+  #       Entry-context filters (trend/volatility/dead-zone...) pehle hi
+  #       universe ko tight kar chuke; naya concept ko un 21 moments se
+  #       coincide karna padta hai.
+  #   (4) ENTRY-UNIVERSE MISMATCH: engine momentum entries (EMA9/VWAP)
+  #       leta hai; fed videos ~60-70% retest/pullback/zone-reaction entry
+  #       wale — mechanically alag duniya (exp113 INVERTED, 114/117 n=0,
+  #       122 weak).
+  #   (5) GENRE SATURATION + RAISED BAR: SMC/sweep/FVG/ORB/VP families 3-4x
+  #       covered; exp103 ke baad bake bar jaan-boojh kar raised hai
+  #       (monster-check + direction-split + dd-bar) — leverage-improvements
+  #       by-design reject hote hain. Last 2 bakes INVERTED claims se aaye
+  #       (doji, no-CSD) — textbook setups ka juice khatam.
+  #   UNLOCKS (priority): (a) 10y backtest — asli data 100x, doji n=5 /
+  #       no-CSD n=10 / Z_sup n=2 / DIV n=2 re-verify, 32 bakes validation
+  #       (Alpaca keys pending); (b) aur symbols (QQQ/IWM) — N badhe;
+  #       (c) user momentum-compatible concepts feed kare (trend-strength,
+  #       volatility, exit-side) — zone-entry videos n=0 trend jaari.
+
+  # ==================== exp125: Patrick Nill impulse-consolidation ==========
+  # World-championship trader strategy video — ZERO bakes, COVERED-
+  # REFERENCE reject. Video: 15m pe sudden one-direction move -> wait
+  # consolidation (VAH/VAL par bane) -> rectangle -> breakout -> entry
+  # NAHI, pullback ka wait -> pullback candle low pe entry. Coverage:
+  # (1) consolidation + volume breakout = gas-box/ignite family ALREADY
+  # BAKED (gas_box_th 3.434 + ignite_vol_th 1.235 + gas_ignite_mult 2.0);
+  # (2) VAH/VAL edge zone = HVN/LVN exp98 reject (lvn_stack), POC exp94;
+  # (3) impulse = displacement exp108 reject; (4) pullback-tap entry =
+  # retrace family engine entries pe n=0/weak (exp117 golden-zone n=0,
+  # exp113 wickless-tap INVERTED, exp114 AMD n=0) — bot EMA9/VWAP
+  # momentum entries leta hai. Naya angle zero — scan skip. Koi wiring
+  # nahi.
+
+  # ==================== exp124: Cloud AI self-evolving bot promo ============
+  # "Mera cloud trading bot kuch ghanton me itna profit bana deta hai"
+  # video — ZERO bakes, N/A / MARKETING round. Claims: news/tweets se
+  # self-evolve (harness me news data NAHI — untestable, exp106 no-data
+  # precedent; profit screenshot unverifiable, exp116 marketing precedent);
+  # 'simulation pehle, phir real' = bot me ALREADY HAI (PaperBroker paper
+  # mode + real switch — video ka sabse sensible point); 24/7 = already
+  # design goal; crypto/US/India multi-market = scope-badhaav N/A;
+  # episodes/lessons/evolution dashboard = UI N/A (exp112 precedent).
+  # NOTE for future: news-sentiment feed ek din data mile to scan-able —
+  # abhi harness me no data. Scan skip. Koi wiring nahi.
+
+  # ==================== exp123: Win-rate vs R:R video =======================
+  # "90% WR hone par bhi loss ho sakta hai" video — ZERO bakes, COVERED-
+  # REFERENCE reject. Video: 2:1 R:R banao (1 loss, 2 profit); loss fix
+  # karo profit apne aap aayega; WR ke peeche mat bhaago. Coverage:
+  # SL tightening exp105 EXACT no-op (stop 60d me kabhi trigger nahi);
+  # realized-loss profile exp109: worst -18.08, worst R-mult -0.08R
+  # (losses already tiny/fixed — video ke disciplined-trader profile me
+  # bot already hai: 69.2% WR + tiny losses + big wins); TP redesign =
+  # wholesale change unjustified (exp105/111); risk caps = exp109 user
+  # decision (Stage-A). Koi naya testable angle nahi — scan skip.
+
+  # ==================== exp122: Prev-daily 50% equilibrium fade =============
+  # "decoding NQ" strategy video — ZERO bakes, claims FAIL/WEAK dono side.
+  # Video: prev daily candle high/low/50% mark; 50% ke upar + PDH sweep +
+  # candle ke andar sustain = SELL (t: 50%, low); 50% ke neeche + PDL sweep
+  # + sustain = BUY (t: 50%, high); 50% ke aas-paas = avoid.
+  # Coverage: PDH/PDL exp96 (pd_deep dd-blows), prev-day bias exp107
+  # (negligible), sweep 4x, range_middle_mult 1.0 baked (exp179 bake #34:
+  # 0.5 winners kaat raha tha — mid-entries positive exp115-seekh; official
+  # +5606.81 -> +5897.63 dd SAME, 10y +3693.08 -> +3865.50), block_sweep_fades
+  # baked, no-trade filter exp111 precedent.
+  # SCAN (official baseline exact reproduce +5598.75/69.2%/-17.19; causal:
+  # sweep = aaj PDH/PDL touch hua, sustain = close candle ke andar,
+  # mid-zone = 50% +- 10% range):
+  #   Video SELL claim (PD_fadehi): n=4 WR 50% avg +277 PAR +956.65 #3
+  #     monster = 86% of net (bina: +151/3 avg +50) — 50% WR = coin-flip
+  #     + monster-leverage reject.
+  #   Video BUY claim (PD_fadelo): n=3 WR 66.7% avg +14.12 — SABSE WEAK
+  #     group, baseline +215 se door.
+  #   Video 'avoid-mid' claim INVERTED: mid entries +152.83 net (+177.75
+  #     win andar) — block karna = net cut.
+  #   Stability variant (mid tol 20%): fade groups IDENTICAL. Koi wiring
+  #   nahi. scan122.py + scan122b.py harness/.
+
+  # ==================== exp121: Bombing Bulls 15m-ORB variant ===============
+  # "15-min first candle high/low mark karo, 5m pe close range ke bahar =
+  # entry, SL high ke thoda upar, 1:2 R:R" — ZERO bakes, COVERED-REFERENCE
+  # reject. Ye ORB ka close-confirmation variant hai — exp106 ka ORB EXACT
+  # yehi tha (poori M5 close beyond 15-min range): aligned 3/3 par +1273.88
+  # top monster andar = monster-leverage reject. exp111 ne poora ORB map
+  # kiya (ORB_early n=23 +5032.34, ORB_none n=1, ORB_prebreak n=0).
+  # Range-break sizing = or_break_mult 1.5x ALREADY BAKED. SL/target =
+  # exp105 exact no-op (stop kabhi trigger nahi) + TP-side fixed design.
+  # Scan skip at coverage-check. Koi wiring nahi.
+
+  # ==================== exp120: Tom Hougaard School Run Strategy ============
+  # School Run (tradertom.com) — ZERO bakes, COVERED-REFERENCE reject.
+  # Strategy: reference candle (DAX 09:15-09:30 CET open range) mark karo;
+  # first 30 min chaos (institutional blocks) cool hone ke baad range-break
+  # ko trade karo (School Run = trend/breakout); Anti School Run =
+  # counter-trend (liquidity hunt + reversal); Advanced = 4th 5m candle
+  # (10 min pehle). Stop = signal bar extremes; exit = DISCRETIONARY ("I
+  # do not have an exit rule").
+  # Coverage: reference-candle breakout = ORB — exp106 (aligned 3/3 par
+  # +1273.88 top monster = monster-leverage reject), exp111 (skip-day
+  # filter exact no-op n=0); range-break SIZING = or_break_mult 1.5x
+  # ALREADY BAKED stack me; Anti = counter-trend sweep/fade — 4x reject
+  # (exp95/96/108/110); first-30-min session timing = exp101 session
+  # blocking reject; discretionary exit = bot ke fixed TP/exit design ke
+  # against, N/A. Core mechanism stack me already live hai — naya koi
+  # numeric angle nahi (web-verified rules, DAX-family markets; harness
+  # SPY-5m). Scan skip at coverage-check. Koi wiring nahi.
+
+  # ==================== exp119: Spanish SMC loop (sweep-CHoCH-FVG-TP) =======
+  # Spanish SMC video ("Liquidity Sweep, cambio de estructura, FVG, Take
+  # Profit") — ZERO bakes, COVERED-REFERENCE reject. Har component covered:
+  # sweep 4x (exp95/96/108/110), CHoCH exp110 (volatility-magnet, BOS
+  # INVERTED), FVG 4x (exp79/96/100/106), fixed TP = design N/A (exp111/
+  # 105). Composite = covered-components ka combination — exp111 ILM
+  # precedent (re-test nahi hota). Video me koi numeric angle/definition
+  # nahi. Scan skip at coverage-check. Koi wiring nahi.
+
+  # ==================== exp118: Three Doors (open vs yesterday VA) =========
+  # Market-profile day-type video — ZERO bakes. Video: yesterday ka range
+  # + value area (70% business) mark karo; open location se day-type:
+  # DOOR1 open inside VA = balanced, patient | DOOR2 outside VA inside
+  # range = lean, acceptance/rejection decide | DOOR3 outside range = gap,
+  # fill ya run? pehle 30 min se answer.
+  # Coverage: gap_dn baked, PDH/PDL exp96, VA/TPO exp98 (un-baked exp103),
+  # ORB exp106/111 — par open-location day-type classification untested.
+  # SCAN (official baseline exact reproduce +5598.75/69.2%/-17.19; VA =
+  # yesterday's 5m volume profile expand-from-POC 70%, 50 buckets):
+  #   DAY-TYPES 58d: DOOR1 balanced 12 din, DOOR2 lean 20, DOOR3 gap 25
+  #   (SPY me 58 me se 25 gap-open din!)
+  #   DOOR3_run n=10 WR 80% avg +363.04 — SABSE STRONG group in weeks, PAR
+  #     BOTH TOP MONSTERS andar (+1303.50 + +1039.37 = 64% of net);
+  #     bina monster +1287/8 avg +161 below-baseline — MONSTER-CHECK
+  #     REJECT (exp106 ORB precedent: boosting monster-set = leverage).
+  #   Video claim INVERTED: DOOR1 "be patient" — par balanced days 4/4
+  #     WINS +507.48 (block karna = wins cut). DOOR3_fill n=0 (gap-fill
+  #     context me kabhi entry nahi — "first 30 min" rule untestable).
+  #   DOOR2_accept n=10 WR 60% avg +147 (holds +956.65 #3 monster);
+  #   DOOR2_reject n=2 0/2 -9.75 noise-level. DOOR1 direction-split dono
+  #   side 100% (volatility-magnet pattern). Stability variant (VA 30
+  #   buckets): groups IDENTICAL. Koi wiring nahi.
+  # scan118.py + scan118b.py harness/ me worked examples.
+
+  # ==================== exp117: Fibonacci golden zone (0.618-0.79) =========
+  # Fib retracement strategy video (levels 0/0.618/0.705/0.79) — ZERO bakes,
+  # UNTESTABLE at engine entries (exp112 zone-band reject + exp114 AMD
+  # n=0 family). Video: uptrend -> fib swing low->high -> golden zone
+  # (0.618-0.79) me retrace + candle rejection = entry; FVG overlap =
+  # confluence; SL swing low ke niche, target swing high.
+  # Coverage: exp112 ne ISI restored window pe Fib bands (0.382/0.5/0.618/
+  # 0.786) scan kiye the — FIB618_call n=1 untestable. Naya angle = wider
+  # golden band (0.705 mid) + rejection candle + FVG confluence — honestly
+  # scan kiya (causal swing: 60-bar confirmed max-high + preceding min-low,
+  # recency<=40).
+  # SCAN (official baseline exact reproduce +5598.75/69.2%/-17.19):
+  #   GOLDEN (0.618-0.79): n=0 — koi engine entry zone me NAHI girti
+  #     (shallow n=9 retrace 0.618 tak hi nahi pahuncha; deep n=3 zone
+  #     paar; na n=14). Rejection-candle + FVG sub-tags unreachable.
+  #   LOOSE (0.5-0.79): FIB_gold n=1 sirf (anti/PUT +14.72 tiny; call
+  #     side kabhi nahi) — video ka CALL-entry setup 60d me AUR bhi nahi.
+  #   BONUS: FIB_deep (0.79 se aage retrace = trend fail context) n=3
+  #     +1303.50 TOP MONSTER hold karta hai — video ka SL-swing-low
+  #     context deep-retrace me monster-leverage, reject.
+  # exp112 reference + dono variants -> airtight. Koi wiring nahi.
+  # scan117.py + scan117b.py harness/ me worked examples.
+
+  # ==================== exp116: Mia Nakamura CRT/RunRox strategy ============
+  # "$40K August recap + strategy" post + 11 screenshots — ZERO bakes,
+  # COVERED-REFERENCE reject (koi naya testable angle nahi, exp111 ILM
+  # precedent: covered-components ka composite re-test nahi hota).
+  # Full inventory: (1) CRT Model = HTF (1H/4H) liquidity sweep + LTF (5m/
+  # 15m) entry — sweep family 4x reject (exp95/96/108/110); (2) MTF FVG
+  # (7 TFs, extend 8 bars, delete-filled, hide-lower) — FVG family 4x
+  # reject (exp79/96/100/106); (3) FVG midline/C.E. — zone-band variant,
+  # exp112 Fib-zone n=1 precedent; (4) HTF bias 1H-4H — multi-TF exp97/
+  # 100, h4_align exp100, 200-EMA exp106; (5) Market Shift Mode = CHoCH
+  # shift — exp110 volatility-magnet/BOS-inverted; (6) Only-with-Divergence
+  # — exp112 RSI-div n=2 observe-list (aur video me khud OFF); (7) Bounce/
+  # Same-Wave/Entry-Model-2&3 filters — RunRox proprietary, koi numeric
+  # definition screenshots me NAHI (untestable); (8) Open Price line —
+  # exp115 volatility-magnet reject; (9) prop-firm/$40K recap + XAU
+  # (gold) examples — marketing N/A, harness SPY-5m.
+  # Scan skip at coverage-check (exp111 precedent). Koi wiring nahi.
+
+  # ==================== exp115: Open Price indicator (S/R line) =============
+  # "Open Price" indicator video — ZERO bakes, VOLATILITY-MAGNET +
+  # MONSTER-LEVERAGE reject. Day-open pehle se stack me hai (secret_mult
+  # exp90 = pehla reveal close-vs-open); video ka NAYA angle = open price
+  # as S/R + retest/rejection scalping entries — wo honestly scan kiya.
+  # Scan (official baseline exact reproduce +5598.75/69.2%/-17.19):
+  #   day_open = aaj ke pehle bar ka open; touch = wick 0.1 ATR ke andar,
+  #   near = close 0.25 ATR ke andar; flip = close-across last 6 bars.
+  #   Video claim (a) res-retest -> DOWN: PUT n=3 WR 66.7% avg +475 PAR
+  #     +1303.50 TOP MONSTER = 91% of group net (bina monster +122/2) —
+  #     monster-leverage reject.
+  #   Video claim (b) sup-retest/bounce -> UP: CALL n=2 2/2 avg +91.64
+  #     (baseline avg +215 se NEECHE); anti side (PUT) me +956.65 #3
+  #     monster.
+  #   DIRECTION-SPLIT KILL (BAKE BAR step 2): sup-retest context me dono
+  #     side jeet-te hain (call 2/2 +183, put 2/3 +1007); res-retest me
+  #     bhi dono (call 1/2 +213, put 2/3 +1425) = line S/R nahi, ACTIVITY
+  #     magnet hai.
+  #   dist-buckets (open se ATR door): koi gradient nahi — wins/losses
+  #     0.1 se 7.3 ATR tak scattered (|6.1 ATR| par bhi +433 win, |0.1| par
+  #     loss). flip_up n=1 untestable. OP_below n=6 WR 83.3% avg +244 vs
+  #     OP_above n=8 62.5% +152 — observe-list (10y re-verify), bake nahi.
+  # Koi naya flag wire nahi hua (reject at scan — monster-check + both-
+  # directions rule; engine verify exp106 precedent se skip).
+  # scan115.py harness/ me worked example.
+
+  # ==================== exp114: AMD model (Accum-Manipulation-Distribution) =
+  # "Accumulation, Volume Profile, Manipulation, Distribution" video — ZERO
+  # bakes, UNTESTABLE at engine entries (exp104 flat-top n=0 / exp106
+  # zone-retest n=0 family ka 3rd composite-context reject).
+  # Video model: sideways accumulation range -> fixed-range VP -> POC ->
+  # sweep below range low (manipulation) -> push through POC -> wait pullback
+  # -> POC retest from above with bullish reaction = BUY; SL below manip low.
+  # Coverage-check: VP/HVN-LVN exp29/98, sweeps exp95/96/108, POC proxy
+  # exp94 — exact composite naya tha, honestly scan kiya.
+  # scan114.py (pehla run): saare 26 entries AMD_none me — kisi entry ke
+  # waqt 24-bar sideways range (<=3xATR) hi nahi. BUG CAUGHT + FIXED:
+  # scan114.py me sweep check acc-window ke andar hi tha (self-comparison —
+  # kabhi True nahi ho sakta). scan114b.py me range-part/manip-part ALAG
+  # kiye (range = closed[-(R+S):-S], manip = closed[-S:]):
+  #   FIXED (R24,S8,3.0xATR): AMD_none n=3 3/3 +759.33 avg +253 (sirf
+  #     sideways context, sweep/retest NAHI — video ka entry-rule nahi;
+  #     n=3 too small, Z_sup/DIV observe-list precedent) | AMD_notrend n=23
+  #   LOOSE (R36,S12,4.0xATR): AMD_sweep_only n=1 +265.48 | AMD_notrend n=25
+  #   DONO variants me AMD_full n=0, AMD_retest_nosweep n=0,
+  #   AMD_sweep_nearpoc n=0 — sweep+POC-retest entry context engine ke
+  #   EMA9/VWAP-cross momentum entries ke saath KABHI coincide nahi hota.
+  # Airtight: fix + loose dono ke baad bhi n=0. Koi naya flag wire nahi hua.
+  # scan114.py + scan114b.py harness/ me worked examples.
+
+  # ==================== exp113: No Wick Strategy (X Ghost Wickless) =========
+  # "No wick strategy" video — ZERO bakes, core claim INVERTED (5th inverted
+  # video-claim; 3rd wickless/zone-tap family rejection after exp104
+  # flat-top/bottom + exp106 zone-retest).
+  # Scan (official baseline exact reproduce +5598.75/69.2%/-17.19):
+  #   fire-check: exact-wickless 393/4505 bars (8.7%), <=5%-wick 1291 (28.7%)
+  #   NW_sell_align n=8 WR 37.5% avg +19.31 (5 losers; video: tap -> dump)
+  #   NW_buy_align n=3 WR 66.7% avg +112.56 (baseline avg se NEECHE)
+  #   NW_none     n=13 WR 84.6% avg +361.52 — SAARE 4 MONSTERS yahin
+  #     (+956.65/+1039.37/+1303.50/+433.0)
+  #   Strict variant (tol=0, age<=10): buy 0/1 (-15.44), sell 3 n 33.3% —
+  #   inversion robust. Boosting below-average sets = leverage, blocking
+  #   wickless groups cuts net. Koi naya flag wire nahi hua (reject at scan).
+  # Definition: bearish flat-top (top wick <=5% range) + downtrend (close<
+  # EMA20) zone = candle box, tap = entry/last-closed bar re-enters box,
+  # zone age <=15 bars; mirror for bullish flat-bottom.
+  # ==================== exp112: Craig Percoco TradingView tutorial ==========
+  # "How To Use TradingView For Beginners [Full 2026 Tutorial]" — ZERO bakes.
+  # REDO NOTE (undo+redo round): pehli baar scan GALAT window (Nov 30 tak,
+  # 66.7% baseline) pe chala tha; window recovery (Nov 25 tak trim) ke BAAD
+  # restored 69% baseline pe RE-RUN — verdicts EXACT same:
+  #   Video 90% UI/UX = bot N/A; paper trading = bot ka PaperBroker;
+  #   position-size tools exp109; FVG exp79/96/100/106; SMC BOS/CHoCH exp110;
+  #   multi-TF exp97/100; RSI 75/25 gate pehle se baked.
+  #   (1) Fib 0.618 pullback zone: FIB618_call n=1 (+229.06) — untestable,
+  #       zone-band reject.
+  #   (2) RSI-14 divergence: DIV_bull_call n=2 2/2 +268.24 monster-free BUT
+  #       n=2 too small (observe-list, Z_sup precedent). DIV_bull_anti holds
+  #       +956.65 #3 monster — block/boost dono reject.
+  #   fib-extension 1.618 targets = TP-side fixed design, N/A.
+  # Koi naya config key NAHI (sirf reject-record).
+  # ==================== exp111: Ewen Collier ILM + ORB video =================
+  # "A to Z trading strategy" video ke concepts causal scan kiye (baseline
+  # +5598.75/69.2%/-17.19 exact reproduce). ZERO bakes, ZERO wiring.
+  #   ILM (inverted liquidity model) = sweep + FVG + IFVG ka COMBINATION —
+  #   teeno components pehle hi reject: sweep family exp95/96/108 (teen
+  #   baar), FVG exp79/96/100, IFVG exp79/106 — covered-reference, re-test
+  #   nahi kiya. Asia/London session levels: harness me 9:30-15:00 ET
+  #   regular-hours data hai, pre-market session data nahi.
+  #   ORB model exp106 me covered (aligned entries 3/3 par +1273.88 top
+  #   monster ke saath — monster-leverage reject; or_break_mult 1.5x cousin
+  #   pehle se baked).
+  #   VIDEO KA NAYA ANGLE — no-trade filter (open ke 2.5h andar first-15min
+  #   range ka 5m-close breakout nahi to us din no-trade): causal scan me
+  #   ORB_skipday_hit n=0 — 60d me AISI KOI ENTRY HI NAHI jo ye rule block
+  #   karta. Saari 26 entries breakout-wale dinon par: ORB_early n=23
+  #   +5032.34, ORB_none n=1 +265.48 (nobreak-early), ORB_na (first-15min
+  #   range abhi bana nahi) n=2 +300.93. EXACT NO-OP — block-set khali,
+  #   bot ka entry-cadence pehle se is trap se bacha hai. ORB_prebreak n=0.
+  #   Fib 0.5-SD stop / 1.5-2-SD targets: TP/SL design me fixed (TP 9%
+  #   premium, SL 27%) aur stop 60d me kabhi trigger nahi hota (exp105/109
+  #   proved no-op) — untestable. Journal/scaling/mindset: exp105/exp109 se
+  #   covered (sizing pehle se broker.balance par compound hota hai).
+  # ============================================================================
+
+risk:
+  # ==================== ENGINE BAKE-AUDIT (exp103) ====================
+  # Stack-minus-one audit: har baked booster/threshold ko disable karke
+  # FULL engine run (run harness, PaperBroker) vs baseline. Seedha
+  # seekh exp102 se: scan estimates par bake kabhi nahi, sirf engine.
+  # Marginal contribution (net delta vs baseline, dd unchanged -17.19
+  # unless noted):
+  #   flash_th=1.986: +1231.28 | gap_dn 2x: +529.98 | gap_dn_th: +537.34
+  #   chumbak 2.5x: +213.44 | delta_fade 2x: +147.62 | crook 2x: +134.26
+  #   tight_cross 1.5x: +114.90 | gamma 2x: +114.16 | bullseye 5x: +83.39
+  #   gas pair 2x: +82.11 | flash 2x: +82.11 | crowd_rush 2x: +82.86
+  #   operator 2x: +69.64 | min_flags=1: +68.06 (dd -23.90 -> -17.19)
+  #   secret 2.5x: +24.84
+  #   dd-protectors (net cost, dd saved): min_truth_score=3: net -272.73
+  #   par dd -48.38 -> -17.19; block_call_after=13.5: net -154.75 par dd
+  #   -89.69 -> -17.19. Ye filters dd-bar ke liye baked hain, net ke
+  #   liye nahi.
+  #   UN-BAKED (dead weight): tpo_single 2x (net -19.39), consec_loss
+  #   1.5x (exact no-op).
+  # INTERACTION LESSON: chaaron dead-weight mults ek saath hatane par
+  # net +4957.12 gir gaya (individual minus-one sums jhooth) - operator
+  # aur va_breakout old stack par no-op the par tpo-off stack par
+  # +69.64/+100.11 contribute karte hain, isliye KEEP. Har bake ka
+  # contribution STACK-DEPENDENT hai - audit bakes ko re-baseline karna
+  # padta hai. Old official +5076.74 -> NEW official baseline:
+  # +5096.13 / 69.2% WR / -17.19 dd (26 trades).
+  # OFFICIAL BAKE BAR (saari seekh included): CHECKPOINT.md dekho - scan
+  # -> direction-split -> ENGINE VERIFY (scan estimate par bake nahi)
+  # -> stack-minus-one contribution -> interaction check -> dd bar ->
+  # reject wiring disabled + docs -> periodic re-audit.
+  # ===================================================================
+  adaptive_sizing: true
+  adx_lo_th: 25.0
+  adx_hi_th: 30.0
+  adx_lo_mult: 0.5
+  adx_hi_mult: 2.0
+  after_loss_mult: 1.5
+  event_day_mult: 1.5
+  vol_rising_mult: 2.0
+  vol_dry_mult: 0.5
+  or_break_mult: 1.5
+  range_middle_mult: 1.0  # exp179 bake #34 (0.5 = winner-killer, mid-entries positive)
+  chop_mult: 1.25
+  bos_mult: 1.5
+  # breadth_strong_mult: extra size when >=70% of breadth symbols move with us
+  # (sector ETFs list under market.breadth_symbols) - 1.0 disables
+  breadth_strong_mult: 1.25
+  # 1.5x size when entering at a dead price zone (see dead_zone_vap)
+  dead_zone_mult: 1.5
+  # 1.1x size on days following a high-volatility (risk-off) session
+  high_vol_mult: 1.1
+  # chumbak-loha boost (exp86 re-bake, was 1.25x): price $5 round-number
+  # magnet se chipak gaya (dist <= round_dist_atr) = size boost. Magnet
+  # gradient engine-side full stack par: 1.25x +4835, 1.5x +4860, 2x +4920,
+  # 2.5x +4969, 3x +4974 (affordability saturation) — dd har level par
+  # EXACTLY -17.19 (magnet entries me monsters nahi, scan WR 100% n=4
+  # dist<=0.3, near-magnet n=8 WR 75% avg +329 vs baseline avg +155);
+  # 2.5x baked (plateau, saturation se pehle). 0 disable
+  round_near_mult: 2.5
+  # secret-handover boost (exp90, 'market hands over its secrets' round):
+  # din ka pehla reveal (close vs day-open, >= 0.5 ATR trade-direction me)
+  # = market ne apna secret bata diya. Aisi entries WR 81.8% (n=11) vs
+  # against/silent 57.1%; engine-side 2.5x: net +4993 vs +4969, dd EXACTLY
+  # -17.19 (secret set me monsters nahi). Family smooth 1.5x/2x/2.5x,
+  # saturation ke paas. 0/1.0 disable
+  secret_mult: 1.0
+  # bullseye entries 5x (exp92) — curve dekho bullseye_th comment me
+  bullseye_mult: 1.0
+  # doji-last entries 2x (exp104) - 5/5 wins scan, engine +136.23 net
+  # dd unchanged; bullseye-independent contribution. 1.0 disable
+  doji_mult: 1.0
+  # no-CSD entries 2x (exp107) - CSD-confirmation claim INVERTED: bina
+  # fresh CSD ke entries 90% WR (9/10), monster-free set (max +316).
+  # Engine official stack +5232.36 -> +5598.75 (+366.39), dd -17.19
+  # unchanged; 3x bhi pass (+5917.63) par n=10 conservative 2x baked.
+  # 1.0 disable
+  no_csd_mult: 2.0
+  # POC-near boost (exp94) - HONEST REJECT (bug-fix ke baad no-op), 1.0
+  poc_mult: 1.0
+  # equal-pool sweep boost (exp95) - HONEST REJECT (dd blows), 1.0
+  liq_mult: 1.0
+  # PD-deep boost (exp96) - HONEST REJECT (dd blows), 1.0
+  pd_deep_mult: 1.0
+  # HTF-sweep boost (exp97) - HONEST REJECT (dd blows, both-directions-
+  # win = volatility not direction), 1.0
+  htf_sweep_mult: 1.0
+  # LVN-stack boost (exp98) - HONEST REJECT (dd blows, 58%-of-trades
+  # boost = leverage; composite stack n=1), 1.0
+  lvn_stack_mult: 1.0
+  # HTF-stretch boost (exp99) - HONEST REJECT (dd blows, 69%-of-trades
+  # boost = leverage; blowout tell n=0), 1.0
+  stretch_mult: 1.0
+  # exp100 rejects (4H+15m round) - see strategy-section notes above.
+  # fvg15: n=0 samples at entries, boosting = no-op; h4_align: dd bar
+  # FAIL at every level (WR-boost-blows-dd signature).
+  fvg15_mult: 1.0
+  h4_align_mult: 1.0
+
+  # 1.5x extra size after 2+ consecutive losses (Chanakya DAND) - bake
+  # day par net +145, dd -17.57 vs -17.64. ENGINE BAKE-AUDIT (exp103):
+  # aaj ke stack par EXACT no-op (minus-consec run = baseline, same
+  # trades/net/dd) - naye stack par bhi zero contribution, UN-BAKED to
+  # 1.0 (wiring intact, future data par evidence mile to re-enable).
+  # 1.0 disable
+  consec_loss_mult: 1.0
+  consec_loss_th: 2
+  # 2x size on CALL entries right after a "crook" bar (bar breaks the
+  # previous bar's low but closes green - failed down-move, hook-or-crook
+  # round exp66): net +20 on 7 boosted trades, drawdown exactly unchanged;
+  # 3x also positive (+40) with dd unchanged - conservative 2x baked
+  crook_up_mult: 2.0
+  # 2x size when an "operator footprint" bar printed in the last 30 min
+  # (top-decile rolling-200-bar volume + directional body >= 60% of range).
+  # Creator-replication study (exp69): market fades after these bars, but
+  # bot entries in their shadow won 5/5 (+887, avg +177 vs 53.8% clean);
+  # boost family monotonic 1.5x/2x/3x with dd IMPROVING (-17.74 -> -17.34)
+  operator_mult: 2.0
+  # exp70 winners (2x each, stacking capped by affordability):
+  # gamma_expiry = index-expiry day entries — 2.0 mult BAKE-REMOVED #36
+  # (exp189/exp190: 10y LOO removal +222, official no-harm; boost-poison family)
+  gamma_expiry_mult: 2.0
+  delta_fade_mult: 2.0
+  va_breakout_mult: 1.0
+  # tpo single-print entries (exp71): bake day par 2x = +181 (+3435 ->
+  # +3616). ENGINE BAKE-AUDIT (exp103, stack-minus-one on today's full
+  # stack): tpo 2x ab NET -19.39 KHA raha hai (baad ke bakes stack hone
+  # se iske boosted entries ab affordability-cap par doosre flags se
+  # cover ho gaye) - UN-BAKED to 1.0: net +5096.13 vs +5076.74, dd
+  # EXACTLY -17.19 same. Flag/thresholds wired rehte hain (tpo_single_*
+  # calibration), sirf sizing mult off. 1.0 disable
+  tpo_single_mult: 1.0
+  # tight-cross entries 1.5x (exp73): +3616 -> +3964, dd EXACTLY same
+  # -17.22; engine-side family 1.25x/1.5x/2x/3x -> +3872/+3964/+4061/
+  # +4232 — 2x dd 0.01 worse (bar fail), 3x dd -19.88, isliye
+  # conservative 1.5x (bake bar: dd not worse)
+  tight_cross_mult: 1.0
+  # crowd-rush entries 2x (exp74): +3964 -> +4115, dd -17.22 -> -17.20
+  # BETTER; engine-side family 1.5x/2x/3x -> +4054/+4115/+4175, dd
+  # sab me -17.20; thresholds @1.184/@1.6 identical (no knife-edge);
+  # empty-mandi block reject (net -229, 20th WR-vs-money case)
+  # exp191 LOO-sweep (25 bake-artifacts, 10y 120-era): removal 10y
+  # +308 (5763->6071) dd same, official 25t EXACT no-op (mult window
+  # me kabhi fire hi nahi) -> BAKE-REMOVAL #37 (exp190 gamma_fri
+  # precedent: official no-harm + 10y better = removal bake)
+  crowd_rush_mult: 1.0
+  # gap-down-day entries 2x (exp75, engine-side official, full stack):
+  # +4115 -> +4647, dd EXACTLY -17.20 unchanged, 7/31 boosted;
+  # threshold family -5.845/-4.567/-3.195 @2x -> +4645/+4647/+4652
+  # monotonic, dd sab me same — conservative middle threshold
+  gap_dn_mult: 1.0
+  # gas+matchstick entries 2x (exp76): tight compression box + ignition
+  # volume surge dono same time par (engine-side family verify dekho
+  # CHECKPOINT); 0 disable
+  gas_ignite_mult: 2.0
+  # flash-sale entries 2x (exp81, engine-side official, full stack):
+  # +4737 -> +4802, dd EXACTLY -17.20 unchanged, 6/31 boosted;
+  # 1.5x +4764 dd same, 2x best; monopoly (6/6 directional closes)
+  # boost REJECT — dd -21.13 (22/31 trades boosted = leverage, edge nahi)
+  flash_sale_mult: 2.0
+  capital: 10000.0
+  risk_per_trade_pct: 1.0
+  daily_loss_cap_pct: 5.0
+  max_trades_per_day: 10
+  min_premium: 0.10
+
+market:
+  broker: alpaca
+  symbol: SPY
+  expiry: auto
+  timeframe: 3Min
+  poll_seconds: 20
+  state_file: state.json
+  option_multiplier: 100
+  # sector ETFs used to compute market breadth (advancers vs decliners);
+  # requires broker that can fetch bars for other symbols (alpaca/dual)
+  breadth_symbols: [XLK, XLF, XLE, XLV, XLI, XLY, XLP, XLB, XLU, XLRE, IWM, SMH]
+
+paper:
+  starting_balance: 10000.0
+  leverage_proxy: 8.0
+
+alpaca:
+  mode: paper
+
+# Paper + real money side-by-side: set market.broker: dual
+# dual:
+#   paper_mirror: true
+
+# ============================================================
+# BOOK ERA (exp128) - Book 1: "Trading in the Zone" (Mark Douglas)
+# ============================================================
+# BOOK-TEST PROTOCOL (FIXED for all books): book page 1..last fully read,
+# har rule clean test (baseline vs book-mode, old experiments beech me nahi),
+# jo overall better kare wahi apply warna honest reject.
+#
+# EDIT-1 scale-out thirds (p135-136) - REJECTED, disabled:
+#   1/3 qty partial-exit at gain threshold, rest at breakeven stop.
+#   60d: +5250.94 (worse -347.81); 4y chunks: +4522.59 (worse -439.91).
+# scaleout_gain_pct: 0.0        # 0=disabled (reject); test value tha 0.05
+#
+# EDIT-2 planned-risk cap (p87-90) - REJECTED, disabled:
+#   qty capped so planned risk/trade <= cap% of balance (risk.py,
+#   post-boost pre-affordability). 60d: 10%->+2064.80, 15%->+3272.39,
+#   20%->+4443.47 (sab worse); 4y RCAP15: +2795.73 vs +4962.50 (-2166.77).
+# planned_risk_cap_pct: 0.0     # 0=disabled (reject); test value tha 15.0
+#
+# Book 1 remaining rules: probabilistic mindset/SL-guard = inherent;
+# casino/consistency drill = human exercise N/A; daily-trend gate already
+# present (trend_adx_min + MACD); every-edge/large-sample = inherent.
+# Zero bakes from Book 1. Baseline UNCHANGED:
+#   60d: 26 trades +5598.75 / 69.2% WR / -17.19 dd / 32 bakes (30 active) / 110 tests
+#   4y chunks: 351 trades +4962.50 / 34.5% WR / 6/10 positive
+
+# ============================================================
+# BOOK ERA (exp129) - Book 2: "Market Wizards" (Jack Schwager)
+# ============================================================
+# EDIT-3 drawdown size-reduction (ch7 PTJ/Seykota/Schwartz) - REJECTED, disabled:
+#   balance equity-peak se dd_th% niche -> qty x mult.
+#   60d: EXACT baseline (0 fires); 4y: best variant +5118.56 (+156) but 5/10
+#   chunks positive (FAIL fixed bar 6/10+), 2 of 3 variants worse.
+# drawdown_size_dd_th_pct: 0.0   # 0=disabled (reject); tested 5.0/10.0
+# drawdown_size_mult: 0.5        # tested 0.5/0.75
+# Book 2 remaining rules: 1% Hite cap = EDIT-2 family REJECT; scale-in/out =
+# Book 1 EDIT-1 family REJECT; stop-before-entry/conviction-sizing/patience/
+# anti-overfit = engine INHERENT; market-response/off-the-hook = no data/human N/A.
+# Zero bakes from Book 2. Baseline UNCHANGED:
+#   60d: 26 trades +5598.75 / 69.2% WR / -17.19 dd / 32 bakes (30 active) / 110 tests
+#   4y chunks: 351 trades +4962.50 / 34.5% WR / 6/10 positive
+
+# =====================================================================
+# exp130 — BOOK 3: Van K. Tharp, "Super Trader" (256 pages) — EDIT-4
+#   Tharp market-type regime gate (p19/p117/p132) — REJECT (both windows)
+#   Spec: 13-week (65 trading days) rolling window. change = close/close[-65]-1.
+#   |change| < 5.53% -> sideways, else bull/bear. 65d daily ATR% >= 2.87%
+#   -> volatile, else quiet. 6 types. Gate: trade only types in allow-list
+#   (empty = OFF), align mode: bull->call-only / bear->put-only / sideways->block.
+#   Data finding: SPY 2022-2026 has ZERO volatile days (threshold is 2008-era).
+#   60d:  TREND 3 tr +2040.70 (-3558.05), ALIGN 1 tr +987.50 (-4611.25), VOL 0 tr
+#   4y:   TREND 180 tr +324.93 (4/10 chunks) vs baseline +4962.50 (6/10);
+#         ALIGN 22 tr -132.52 (1/10). REJECT both — opportunity destroyed,
+#         trend-day subset WR collapses to 25-30%.
+#   LIVE USE (agar kabhi on karna ho): strategy: section me ye keys (neeche
+#   disabled values documented):
+# exp130 DISABLED-DEFAULT KEYS (strategy: section ke andar daale jaate hain):
+#   market_type_allow: []        # allow-list of 6 types; empty = gate OFF
+#   market_type_align: false     # bull->call only, bear->put only, sideways->block
+#   market_type_regime_json: ""  # precomputed regime JSON path (runner reads daily)
+# =====================================================================
+
+# =====================================================================
+# exp131 — BOOK 4: Andrew Aziz, "How to Day Trade for a Living" (75p FIGS ed.)
+#   EDIT-5a Break of High/Low of Day (p70-71, book stats 78-84%) — REJECT:
+#     60d BOD_put +1303.50 monster = 91% of group net; 4y top-5 wins ~+3391 >
+#     group net +1571 (without them negative); BOD_inside holds both top monsters.
+#     exp106 ORB precedent (monster-leverage, no separation). Scan-stage reject,
+#     no engine code.
+#   EDIT-5b Hammer/Shooting-star reversal entries — REJECT: n=1 (60d),
+#     HAM_anti 4y n=8 monster-dominated (+817.86), STAR_put +103/12tr.
+#   Baaki book: 2:1 R:R = exp105 family; MA-trend/ORB = exp106; Red-to-Green =
+#   exp107; VWAP/rel-vol/candle basics/10-rules = engine INHERENT; tools = N/A.
+#   ZERO bakes. Baseline +5598.75 / 69.2% / -17.19 / 119 tests.
+# =====================================================================
+
+# ------------------------------------------------------------------
+# exp132 - BOOK 5: Ashwani Gujral, "How To Make Money Trading With
+# Charts" (3rd ed., 459p). READ COVERAGE AUDIT 459/459 (CHECKPOINT.md).
+# Clean rules tested scan-side (60d + 4y 10-chunk), ZERO bakes:
+#   1. Ch2 DI+/-DI direction gate: INVERTED - 60d DI_anti n=5 100% WR
+#      +2060.28 (holds +1303.50 top monster); 4y n~37 no separation. REJECT.
+#   2. Ch2 ADX<20 range-block: INVERTED - 60d ADX_lo n=11 +2008.24
+#      (63.6% WR, holds +956.65/+433.00); 4y ADX_lo 6/10 chunks positive.
+#      Engine trend_adx_min=20 ko strengthen karne ka support NAHI. REJECT.
+#   3. Ch3 doji-exit warning: EXIT_DOJI n=6 avg +250 vs EXIT_NDOJI n=20
+#      avg +205 - no split, n small. REJECT.
+#   4. Ch13 8DMA trail: hold>8 bars = ~+5464 of +5599 (monsters hold 15-24
+#      bars) - trail sab cut karta. REJECT (scan-stage, no engine code).
+#   Families referenced: 2%/6% = exp109/exp129; MACD-H div = exp112;
+#   stoch = exp102; patterns = exp102; volume-confirm = INHERENT;
+#   20/50-DMA = exp106 MA-family; sector = N/A; psychology = exp105.
+# Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+# BOOKS ERA COMPLETE: 5/5 books, ZERO dhakosla-bakes.
+# ------------------------------------------------------------------
+
+# ------------------------------------------------------------------
+# exp133 - BOOK 6: "The Candlestick Trading Bible" (KohanFx, 168p).
+# READ COVERAGE AUDIT 168/168. Clean rules scan-tested (60d + 4y):
+#   1. Inside-bar FALSE BREAKOUT (book flagship): 60d 10/11 wins +3037
+#      Lekin 4y n~164 WR ~38% mixed - 60d scan LIE. REJECT.
+#   2. Inside-bar breakout: 60d +1656 = 79% ek monster (+1303.50);
+#      4y no edge. REJECT.
+#   3. Tweezers: 60d monster-check fail (+956.65 = 63% of group);
+#      4y wild mixed. REJECT.
+#   4. Dragonfly/gravestone doji: n=1-2. REJECT.
+#   Families: pin bar=exp131, engulfing=exp104, doji=exp104-BAKE,
+#   MTF=exp97/100, S/R=exp95/96, Fib=exp79/106, risk=exp105/109.
+# Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+# Candlestick-pattern family CANONICALLY CLOSED (5m intraday pe n-too-
+# small/monster-dominated) - 10y data aane tak naya test nahi.
+# ------------------------------------------------------------------
+  # ==================== exp134: Book 7 'The Logical Trader' (Fisher) ==========
+  # 135/135 pages read (PAGE-COVERAGE AUDIT in CHECKPOINT.md). Sirf book ke
+  # apne rules scan kiye (scan134.py: causal tags AUP/ADN, FAIL_A, CPR, ATHRU,
+  # PM, NL, PMA; 60d baseline EXACT + 4y 10-chunk 5+5 parallel drive134.py).
+  # ZERO bakes, ZERO engine wiring:
+  #   A-up/A-down bias: 60d dono directions positive (magnet), 4y mixed. REJECT
+  #   Failed-A fade: 60d n=12 +3074 par top-2 monsters 74% (monster-check
+  #   FAIL); 4y 5/10 chunks. REJECT
+  #   Pivot range CPR (H+L+C)/3 +/- (H-L)/4: 60d both-directions positive;
+  #   4y ATHRU se overlap + single-chunk dominated. REJECT
+  #   A-through-pivot: 60d n=3 + monster; 4y one-chunk dominated. REJECT
+  #   Plus/minus day: 60d dono positive; 4y 5/10 = exp118 day-type precedent. REJECT
+  #   MacroACD +/-9: 60d kabhi fire nahi (NL_mid n=26 = sab); 4y mostly
+  #   negative. REJECT (10y low priority)
+  #   Pivot-MA slope: PMA_up_call 60d 81.8% par 4y n=2 (direction-split kill);
+  #   PMA_dn_anti 4y 8/10 chunks positive (real separation) LEKIN 60d 83%
+  #   monster-dominated => monster-check FAIL => no engine code. 10y
+  #   watchlist add: 'PMA_dn_anti (exp134, 4y 8/10)'.
+  # ORB core = exp106/111 covered (or_break_mult baked); meet-the-call =
+  # exp130 family; 5-10 tick risk/press-hot-streak = exp109/EDIT-2/inherent.
+  # Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+  # BOOKS ERA 7/7 COMPLETE.
+  # ------------------------------------------------------------------
+  # ==================== exp135: Book 8 'Secrets of a Pivot Boss' (Ochoa) ======
+  # 314/314 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md). Candlestick setups
+  # = exp133 CLOSED family; Money Zone POC/VA/virgin-POC = exp94/98/114 +
+  # sweeps; floor pivots/CPR = exp107/115/122 + exp134 same-formula; two-day
+  # value relationships = exp118/134; pivot width = exp130/132; magnet
+  # gap-fill = exp107/sweeps. SAB REFERENCE-REJECT.
+  # NEW scan (scan135.py): Camarilla H3/L3 reversal + H4/L4 breakout
+  # (C +/- 1.1R/4, 1.1R/2). 60d baseline EXACT + 4y 10-chunk 5+5:
+  #   L4 book-aligned PUT: 4y 3/10 chunks positive. REJECT
+  #   L4 anti-book CALL: 60d n=4 100% (+1039 monster 68%) par 4y fire hi
+  #   nahi = small-n LIE. REJECT
+  #   H4 book CALL: data support nahi (anti +956+433 monsters; 4y mixed tiny). REJECT
+  #   H3/L3 reversal: n=0-4, untestable chhota. REJECT
+  #   CAM_inside: 60d 77% monster; 4y 5/10. REJECT
+  # ZERO bakes, ZERO engine wiring. Baseline UNCHANGED +5598.75/69.2%/-17.19.
+  # Level-formula family (floor/CPR/camarilla) 3x scan-stage reject = 10y
+  # tak CLOSED. BOOKS ERA 8/8 COMPLETE.
+  # ------------------------------------------------------------------
+  # ==================== exp136: Book 9 'Mastering the Market Cycle' (Marks) ==
+  # 176/176 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md). Book QUALITATIVE/
+  # MACRO hai - engine ke liye koi naya mechanical rule nahi:
+  #   cycle-position tilt = regime-gate family (exp130 REJECT, exp118/134)
+  #   market-temperature = breadth INHERENT (breadth_strong_mult baked)
+  #   valuation/credit/spreads/sentiment = data NAHI (untestable, DXY precedent)
+  #   probability/asymmetry = engine INHERENT; RE/credit cycles = N/A asset class
+  # ZERO bakes, ZERO wiring, no scan (koi testable rule exist nahi karta).
+  # Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+  # BOOKS ERA 9/9 COMPLETE.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp137: Book 10 'You Can Be a Stock Market
+  # Genius' (Greenblatt, 299p) ========================================
+  # 299/299 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md). Book FUNDAMENTAL
+  # / EVENT-DRIVEN special-situations hai (spinoffs, risk-arb/merger
+  # securities, bankruptcy orphans, restructurings, recaps/stub stocks,
+  # LEAPS/warrants, cash-flow primers) — SPY-5m index-options engine ke
+  # liye koi naya testable mechanical rule NAHI:
+  #   spinoffs/rights-offerings/merger-securities/bankruptcy/recaps =
+  #     per-stock event investing, months-years horizon, SEC-filing data
+  #     NAHI — UNTESTABLE + N/A timeframe (exp136 precedent)
+  #   LEAPS/special-situation options = event-calendar rule, event dates
+  #     data NAHI — UNTESTABLE; LEAPS leverage = long-horizon, exp109
+  #   margin-of-safety = sizing philosophy, engine SL/dd-guarded INHERENT
+  #   Mr. Market extremes = mean-reversion = engine INHERENT (baked edge)
+  # ZERO bakes, ZERO wiring, no scan (koi testable rule exist nahi karta).
+  # Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active).
+  # BOOKS ERA 10/10 COMPLETE.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp138: Book 11 'A Random Walk Down Wall
+  # Street' (Burton Malkiel, 426p) ===================================
+  # 426/426 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md, zero gaps).
+  # Book INDEX-FUND / PHILOSOPHY / long-horizon portfolio book hai.
+  # Malkiel khud SAARE technical systems FAIL declare karta hai (Ch6):
+  #   filter systems  = blocking family (exp102: scan-side blocking LIE)
+  #   Dow theory      = structure/SMC family (exp110, sweeps exp95/96/108)
+  #   relative-strength = direction-gate family (exp106/130/132 INVERTED)
+  #   chart patterns  = candlestick family CLOSED till 10y (exp133);
+  #                     Malkiel ka 548-stock study contrarian result =
+  #                     humare inversions se ALIGN
+  #   price-volume    = order-flow family (exp94/98 REJECT)
+  # Behavioral (avoid herding/overtrading) = bot INHERENT (exp105: revenge
+  # n=0, 2-loss days n=0, max 2 trades/day). MPT/CAPM/beta/Sharpe (Ch8-9),
+  # smart-beta factors + risk-parity (Ch11), fitness manual (Ch12),
+  # decade-horizon CAPE handicapping (Ch13), life-cycle/DCA (Ch14), index
+  # funds (Ch15) = portfolio/personal-finance philosophy — N/A asset class
+  # + timeframe for SPY-5m options scalper, koi 5m-bar mechanical trigger
+  # nahi.
+  # ZERO bakes, ZERO wiring, no scan (koi testable rule exist nahi karta;
+  # exp136/137 precedent). Baseline UNCHANGED +5598.75 / 69.2% / -17.19 /
+  # 32 bakes (30 active) / 119 tests; 4y +4962.50 34.5% 6/10.
+  # BOOKS ERA 11/11 COMPLETE.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp139: Book 12 'How to Make Money in
+  # Stocks' (William J. O'Neil, CANSLIM, 143p condensed) =============
+  # 143/143 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md, zero gaps).
+  # CANSLIM family-map (sab covered/CLOSED/rejected/UNTESTABLE):
+  #   C/A EPS-acceleration = fundamentals data NAHI - UNTESTABLE/N/A
+  #   N + pivot-breakout/pyramid = breakout family (exp106/111/121 REJECT)
+  #   cup-with-handle = chart-pattern family CLOSED till 10y (exp133);
+  #     O'Neil khud: galat regime me patterns "phony, faulty" (p99)
+  #   L RS-rating = direction-gate family INVERTED (exp106/110/130/132)
+  #   I institutional = holdings data NAHI; volume proxy = exp94/98 REJECT
+  #   M follow-through/distribution-days = regime/day-type gates
+  #     (exp118/130/132/134 REJECT); O'Neil khud Dow Theory REJECT (p40)
+  #   7-8% cut-loss = SL-tightening family exp105 EXACT no-op; exp109:
+  #     dd cumulative givebacks se, planned-risk cap REJECT
+  #   never-average-down = bot INHERENT; 30+ sell rules = weeks horizon N/A
+  #   red-dress = behavioral INHERENT (exp105); sell-into-strength = exp128
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 / 69.2%
+  # / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
+  # BOOKS ERA 12/12 COMPLETE.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp140: Book 13 'How I Made $2,000,000 in
+  # the Stock Market' (Nicolas Darvas, Darvas Box, 106p) =============
+  # 106/106 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md). PEHLI book
+  # jisme FULL PIPELINE chala: scan + engine verify + 4y chunk-audit.
+  #   box-breakout entry: n=3 group net +1037.76 BUT 100% monster
+  #     (+1039.37), sans-monster -1.61 = step-1 monster REJECT
+  #   tight trail 10%/15%: EXACT NO-OP (TP 9% pehle exit; exp105/132)
+  #   PYRAMID add-on-strength: scan lie (+1064@+5% n=5) -> engine
+  #     verify: +5% GIRA -653.64, +7% +191.30 (n=1 fluke), +3% -572 ->
+  #     4y chunk-audit: +7% adds 0/10 chunks = identical +4962.50,
+  #     +5% delta +131.58 (~noise, WR drop, risk x2), +3% delta
+  #     -497.53 WORSE. REJECT step-9 (exp102/126 lessons re-proven).
+  # Baki rules = breakout/RS/momentum (INVERTED), price-volume
+  # (exp94/98), trailing (exp132), tight-SL no-op (exp105), daily-
+  # swing timeframe N/A. ZERO bakes, ZERO wiring.
+  # Baseline UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30
+  # active) / 119 tests; 4y +4962.50 34.5% 6/10.
+  # BOOKS ERA 13/13 COMPLETE.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp141: Book 14 'Stock Investing for
+  # Individuals' (ZebraLearn, 361p) ==================================
+  # 361/361 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; ~40 image
+  # spreads near-empty; kuch pages font-cipher, pattern-readable).
+  # Book 100% FUNDAMENTAL/LONG-HORIZON retail-investing guide:
+  #   diversification-vs-concentration (10/25 stocks) = portfolio
+  #     construction N/A (bot 1 position, max 2 trades/day)
+  #   valuation DCF/P-E-bands/EV-EBITDA = fundamentals data NAHI
+  #     UNTESTABLE (exp136-139 precedent); book khud: valuation = art
+  #   statements/ratios/annual-report/IPO-process = educational, no
+  #     5m-bar trigger
+  #   Lynch 'cut weeds water flowers' = behavioral INHERENT (exp105);
+  #     winners-let-run ≈ scale-out family exp128 EDIT-1 REJECT
+  #   valuation-band selling / P/E re-rating = months-years horizon N/A
+  #   equity-research checklist p353-361 = fundamental process, not a
+  #     mechanical signal
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
+  # BOOKS ERA 14/14 COMPLETE.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp142: Book 15 'Trend Following' 5th ed
+  # (Michael W. Covel, 161p condensed research excerpt) ==============
+  # 161/161 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; p91 =
+  # Figure 21.1 chart page, pdfminer-recovered).
+  # Family-map: MA10x100 crossover + CB25-150 channel breakouts
+  #   (Ch23 full specs) = direction-gate INVERTED (exp106/110/130/132)
+  #   + breakout family (exp106/111/121/140) + horizon N/A (avg 40-292
+  #   DAYS/trade daily/weekly bars vs 18-bar intraday time-stop)
+  #   Ch19-21 simulated trend models (Turtle-Donchian/ATR/Bollinger-BO/
+  #   MOP/HOB/LDSPB/Z-Score/Trend-Deviation, monthly) = same closed
+  #   families + horizon N/A
+  #   Kelly/optimal-bet-fraction/risk-basis sizing (Ch24) = exp109
+  #   planned-risk-cap REJECT
+  #   multicentennial/carry/tactical-macro (Ch19-20/26/27) = research,
+  #   horizon N/A
+  # ONE genuinely-new rule: GRAB Trading System (Ch25 p493-501 FULL
+  #   pseudocode) = far-box(X=80) trend gate + near-box(Y=40) FADE
+  #   limit entries + near-res limit exit / far-box stop exit
+  #   (Darvas box-BREAKOUT exp140 ka opposite = box-FADE, engine ke
+  #   mean-reversion edge ki direction me) -> HONEST FULL SCAN:
+  #   overlay 0/26 overlap (standalone system hai);
+  #   standalone sim (harness/scan142b.py, book exits stop-priority
+  #   EOD-force broker-premium-proxy 10% sizing):
+  #     GRAB-A book primary X=80/Y=40: 47 trades net -280.27 WR 29.8%
+  #       = OUTRIGHT LOSS (long -133.75 + short -146.52 dono lose)
+  #     GRAB-B X=140/Y=110: net -1.09 noise
+  #     GRAB-C X=240/Y=120: net +80.46 BUT monster-contaminated (max
+  #       +121.64 = 151% of net; sans-monster negative) + dd 14x net
+  #   -> GRAB REJECT ALL CONFIGS (negative scan, engine verify tak
+  #   nahi pahuncha; exp140 precedent)
+  # ZERO bakes, ZERO wiring. Baseline UNCHANGED +5598.75 / 69.2% /
+  # -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
+  # BOOKS ERA 15/15 (8 mechanical-scanned + 7 fundamental/zero).
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp143: Book 16 'Trading Systems and
+  # Methods' 5th ed (Perry J. Kaufman, Wiley 2013, 1232p) ============
+  # 1232/1232 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; full TOC
+  # mapped; deep-reads Ch16 Day-Trading p757-798 + Ch20 volatility
+  # p876-885). Encyclopedia = closed-families catalog:
+  #   charting/patterns/thrust/CCI = chart-pattern CLOSED (exp133) +
+  #     pivot-points level-formula CLOSED (exp134/135) + breakout
+  #     family (exp106/111/121/140/142)
+  #   swing/PnF/N-day-breakout = daily-horizon N/A + breakout family
+  #   regression/ARIMA/MA/trend-systems/adaptive = direction-gate
+  #     INVERTED (exp106/110/130/132)
+  #   momentum/oscillators = exp102 Stoch-RSI REJECT (RSI blocks
+  #     baked rsi_block 75/25)
+  #   seasonality/weekday/time-of-day = day-type gates REJECT
+  #     (exp106/118/134); time-of-day BAKED block_call_after=13.5
+  #   volume/breadth/MFI/Market-Profile/TPO = exp94/98 REJECT
+  #   spreads/arbitrage/carry = N/A single-underlying
+  #   Fibonacci/Elliott/Gann/news/COT = exp117 + chart-pattern
+  #     CLOSED + data NAHI
+  #   projected-daily-H/L/gaps = level-formula CLOSED + gap boost
+  #     BAKED + PD-fade exp122
+  #   Ch16 DEEP-READ: Taylor 3-day cycle = day-type REJECT; ORB +
+  #     Fisher confirmation = ORB family REJECT (Kaufman khud
+  #     reversal-risk 'shockingly large' likhta hai); pivot-ranges
+  #     DPP/AHL/DPD = level-formula CLOSED; Rudd setups = chart-
+  #     pattern CLOSED
+  #   Ch19 MTF/Elder-triple-screen = exp97/100 REJECT
+  #   Ch20 low-vol entry filter = blocking family (exp102 scan-lie)
+  #     + vol gates BAKED (high_vol_range_pct, dead_zone_vap,
+  #     vol_dry/rising mults) + regime-gate exp130/132
+  #   Ch21 testing/robustness = OFFICIAL BAKE BAR se ALIGN
+  #   Ch23 stops/optimal-f = exp109 + SL no-op exp105
+  #   Ch11 cycle analysis = sirf untested family — koi clean
+  #     mechanical trigger nahi (estimation machinery + blocking-
+  #     gate type + 58d stat-power insufficient exp126) -> 10y
+  #     watchlist note only, abhi test nahi
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 16/16.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp144: Book 17 'The Art & Science of
+  # Technical Analysis' (Adam Grimes, Wiley, 663p) ===================
+  # 663/663 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; deep-reads
+  # Ch6 templates p220-257 + failure-test p193-194 + p218 + climax
+  # p454-455). Saare 8 templates closed/rejected families me:
+  #   FAILURE TEST (level-break + immediate close-back reversal) =
+  #     sweep family 3x REJECT (exp95/96/108) + SMC exp110
+  #   PULLBACK continuation (flags/pennants) = direction-gate
+  #     INVERTED (exp106/110/130/132) + chart-pattern CLOSED exp133
+  #     (Grimes khud: intraday index 3+ legs trend nahi karte =
+  #     range-edge independent confirmation)
+  #   PULLBACK lower-TF = MTF exp97/100
+  #   BREAKOUT before/on/after + complex pullbacks + base-breakouts
+  #     = breakout family exp106/111/121/140/142
+  #   THE ANTI (Raschke stochastic 2-TF momentum) = exp102 + MTF
+  #     exp97/100
+  #   PARABOLIC CLIMAX = book khud climax-entry mana karta hai; uske
+  #     entries = failure-test (sweep CLOSED) ya Anti (exp102)
+  #   momentum divergence = 10y watchlist me already (DIV exp112)
+  #   Wyckoff = exp94/96; risk = exp109; psychology = exp105;
+  #   MA/MACD appendix = trend family
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 17/17.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp145: Book 18 'Trade and Grow Rich'
+  # (Shantharaj & Nayak, Notion Press 2018, 168p) ====================
+  # 168/168 pages read (PAGE-COVERAGE AUDIT CHECKPOINT.md; 3 near-
+  # empty: p1-2 cover + p124 divider). Family-map:
+  #   Dow theory basics = structure exp110 INVERTED
+  #   ADX/DMI trend-reversal = exp132 INVERTED (DI + ADX)
+  #   BB squeeze = volatility-breakout family
+  #   RSI 40-60 zone-regime = regime exp130/132; regular + HIDDEN
+  #     RSI divergences = divergence family (exp112 watchlist DIV)
+  #   trail-SL = trailing exp132; time-based exit = BAKED
+  #     time_stop_bars=18; R:R exit = exp105/123
+  #   2% position sizing = exp109 REJECT
+  #   H&S/cup-handle/flag/triangle = chart-pattern CLOSED exp133
+  #   Flexi-Fixing 25% partial + trail = scale-out exp128 EDIT-1
+  #     REJECT
+  #   pyramiding/adding-positions = exp140 REJECT (engine-verified)
+  #   news examples = data NAHI; interviews/quotes = exp105
+  #     INHERENT/educational; S/R basics = engine INHERENT
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 18/18.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp146: Book 19 'Price Action Trading'
+  # (Indrazith Shantharaj, 115p, image-based PDF) ====================
+  # IMAGE-BASED PDF (Print-to-PDF, zero text layer) — full OCR via
+  # fitz 200dpi + RapidOCR: 115/115 pages, ZERO fails (106k chars).
+  # Duplicate check vs Book 18 (same author): 0.7% similarity = NEW.
+  # Family-map:
+  #   S/R + boxes + trendlines = level-formula CLOSED exp134/135 +
+  #     trend/direction INVERTED exp106/110/130/132
+  #   10 candlestick patterns = CLOSED till 10y exp133
+  #   swing/trend-following (1:2 R:R + 50-75% exit + trail rest) =
+  #     scale-out exp128 REJECT + trail exp132 + R:R exp105/123
+  #   breakout-candle entry (Ch5/6) = breakout family
+  #     exp106/111/121/140/142
+  #   acceptance/rejection + sellers-ran-for-cover = sweep/liquidity
+  #     3x REJECT exp95/96/108
+  #   volume-spike + buying-wick % = volume family (baked
+  #     ghost_vol/ignite_vol/crowd_rush/flash) + wick CLOSED, no
+  #     clean thresholds (discretionary)
+  #   2% intraday risk + daily 5% cap + 2-3 trades/day = exp109
+  #     REJECT/no-op; 10% positional = exp109; psychology = exp105
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 19/19. OCR pipeline proven for future scanned
+  # PDFs.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp147: Book 20 'The Subtle Art of
+  # Intraday Trading' (Indrazith Shantharaj, 2021, 170p) =============
+  # 3rd book same author; text-layer PDF, 170/170 pages ZERO fails.
+  # Duplicate check: 0.8% vs B18, 1.5% vs B19 = NEW. Page-map +
+  # deep-reads Ch5 (10 systems, book's own 10y Banknifty backtests
+  # ~41% acc / PF 1.25-1.4) + Ch9 (4 options strategies). Family-map:
+  #   MA/EMA crossovers = trend INVERTED exp106/110/130/132
+  #   imbalanced open PDH/PDL + acceptance = levels exp96/exp134 +
+  #     day-type CLOSED exp118/134 + TPO exp94/98
+  #   ORB + wick>10-20%-of-body filter = breakout family
+  #     exp106/111/121/140/142 + wick CLOSED exp133 (book itself:
+  #     ORB 'doesn't show good results in current market' p92)
+  #   Stochastics long>80 trend-continuation = exp102 CLOSED +
+  #     direction INVERTED
+  #   initiative-failure fade = sweep 3x REJECT exp95/96/108
+  #   first-candle breakout + RSI 60/40 = breakout + regime
+  #     exp130/132 REJECT
+  #   ABCD pattern + trail = pattern CLOSED exp133 + breakout +
+  #     trail exp132
+  #   % risk sizing + streak formula = exp109; psychology = exp105
+  #   credit/debit spreads, short strangle, iron condor = MULTI-LEG
+  #     instrument structures, signal edge nahi, single-leg SPY
+  #     PaperBroker pe N/A
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 20/20.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp148: Book 21 'Think & Trade Like a
+  # Champion' (Mark Minervini, 2017, 218p) ===========================
+  # 218/218 pages ZERO fails (402k chars, sabse lamba fulltext).
+  # Dup-check chunk-hit vs 20-book library = 0.0% = NEW. 11
+  # sections; mechanical candidates Sec6/7/10 all closed families:
+  #   Stage Analysis + Trend Template (>200MA, 52wk-high) = trend
+  #     regime INVERTED exp106/110/130/132
+  #   VCP contraction + pivot breakout = breakout family
+  #     exp106/111/121/140/142 + volatility-squeeze + pattern
+  #     CLOSED exp133
+  #   RS line = cross-sectional, single-underlying SPY pe N/A
+  #   3-C cheat/cup-handle/double bottom/high-tight-flag = pattern
+  #     CLOSED exp133
+  #   1.25-2.5% risk sizing + 10% max stop = exp109 REJECT
+  #   sell-into-strength = exp128; 8-of-9 climax = exp144 mapping;
+  #     MVP 12-of-15 days = direction INVERTED
+  #   2:1 R:R + journaling + compounding + mindset = exp105
+  #     INHERENT/education
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. BOOKS ERA 21/21.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp149: Book 22 'Trade Like a Stock
+  # Market Wizard' (Mark Minervini, McGraw Hill 2013, 353p) =========
+  # DEMO flipbook (jsPDF, zero text-layer) — OCR fitz150+RapidOCR
+  # 353/353 ZERO fails, 484k chars (sabse bada fulltext). System-
+  # duplicate: same author's earlier SEPA book (Book 21 exp148
+  # supersedes; 2017 evolved edition). Family-map:
+  #   stage analysis + trade-the-trend = trend INVERTED
+  #   SEPA/VCP/pivot/volume-contraction/early-day-reversal =
+  #     breakout family + patterns exp133 + volume baked
+  #   value/earnings fundamentals = exp137 mapping, N/A 5m scalping
+  #   industry groups / leaders = cross-sectional N/A
+  #   10% loss cap + pilot-buy sizing = exp109; psychology = exp105
+  # ZERO bakes, ZERO wiring, no scan (reference). Baseline
+  # UNCHANGED +5598.75 / 69.2% / -17.19 / 32 bakes (30 active) /
+  # 119 tests; 4y +4962.50 6/10. BOOKS ERA 22/22.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp150: VIDEO BATCH ROUND (9 videos) =========
+  # 8 reference-rejects (family-map only, no scan):
+  #   5m-support+1m-breakout = MTF exp97/100 + breakout exp106/111/121/
+  #     140/142 + S/R exp134/135 CLOSED
+  #   COT report = DATA NAHI (weekly futures positioning)
+  #   CHoCH+HTF-zone+FVG = SMC exp110 CLOSED
+  #   sweep+BOS+FVG+Fib-golden-pocket = sweeps 3x exp95/96/108 + SMC +
+  #     Fib/level exp134/135 CLOSED
+  #   neuroscience/patterns = exp105 INHERENT
+  #   morning-checklist (VA/ON-HL/open/naked-POC/news) = TPO exp94/98 +
+  #     day-type exp118/134 CLOSED + news DATA NAHI
+  #   9/20EMA+ADX-rising+regression-channel = trend INVERTED exp106/110/
+  #     130/132 + ADX exp132 INVERTED
+  #   30m-range/10m-close/2m-20EMA = ORB multi-TF breakout+MTF CLOSED
+  # 1 genuinely-new scan: EMT (Exhaustion Mean Theory) — VWAP+9EMA stretch
+  #   -> exhaustion wick candle closes -> next-candle break entry; stop
+  #   beyond wick; target VWAP. scan150.py standalone sim, 3 variants:
+  #   A(0.002,0.33) 116t net -21.86 wr 42.2% dd -10.66
+  #   B(0.0035,0.40) 52t net +166.94 wr 51.9% dd -10.75 (LONG n=34 -11.18
+  #     / SHORT n=18 wr 61.1 +178.12)
+  #   C(0.005,0.50) 29t net -75.83 wr 34.5% dd -10.63
+  #   VERDICT REJECT: both-directions-win FAIL (LONG negative all
+  #   variants), SHORT-only n=18 insufficient; dd-print x100 + shared-
+  #   window bugs fixed in scan150.py (same dd bug scan142b.py me bhi
+  #   fix); 10y watchlist: EMT-SHORT re-test candidate (n=18 chhota)
+  # ZERO bakes, ZERO wiring. Baseline UNCHANGED +5598.75 / 69.2% /
+  # -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
+  # VIDEO ERA 9/9 (8 reference + 1 scanned-reject).
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp151: VIDEO BATCH 2 (11 videos) ============
+  # ALL 11 reference-rejects (family-map only, no scan — koi genuinely-
+  # naya mechanical concept nahi):
+  #   Power of 3 / AMD + daily-open gate + sweep+BOS+FVG = SMC exp110 +
+  #     sweeps 3x exp95/96/108 + level exp134/135 + day-type exp118/134
+  #   Judas de NY (open manipulation + true-CHoCH + Fib 50%) = SMC +
+  #     sweeps + Fib CLOSED
+  #   candle-anatomy education (body/wick) = exp133 CLOSED + exp105
+  #   failed auction fade = breakout family + TPO exp94/98 + sweep-fade
+  #   CRT turtle soup = sweeps 3x exp95/96/108
+  #   daily-open directional entry = direction INVERTED + level CLOSED
+  #   TPO+VP+CVD+heatmap = TPO exp94/98 + orderflow DATA NAHI
+  #   footprint delta divergence = orderflow DATA NAHI + exp133
+  #   200EMA 90° pierce = trend INVERTED exp106/110/130/132
+  #   order-flow philosophy = exp105 INHERENT
+  #   S/R zones + order block basics = exp133 + exp134/135 + SMC exp110
+  # ZERO bakes, ZERO wiring, no scan. Baseline UNCHANGED +5598.75 /
+  # 69.2% / -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50
+  # 6/10. VIDEO ERA 20/20 videos family-mapped.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp152: PROP-FIRM GUIDE video ================
+  # "How To Trade PROP FIRMS and EASILY Get PAID" (tokennq 16:51) —
+  # FULL transcript (yt-dlp auto-subs, 19.2k chars). NO signal rules —
+  # prop-firm account/payout/scaling guide (Lucid Flex, Blue Guardian,
+  # MFFU Builder, Alpha Funded Instant). Risk plan (1%/trade, daily
+  # loss limits, consistency) = exp109 family + exp105 INHERENT;
+  # "eval me bada risk" = prop META, signal edge nahi. REFERENCE-
+  # REJECT, zero scans, zero bakes, no wiring. Baseline UNCHANGED
+  # +5598.75 / 69.2% / -17.19 / 32 bakes (30 active) / 119 tests.
+  # VIDEO ERA 21/21. yt-dlp subtitle pipeline = house standard for
+  # video URLs.
+  # ------------------------------------------------------------------
+  # ------------------------------------------------------------------
+  # ==================== exp153: @nq_cam channel audit ================
+  # 79-video NQ/SMC/ICT channel — 30/79 full transcripts READ
+  # (youtube-transcript-api = house pipeline; IP-block ke baad cool-down
+  # cycles; 49 pending). Channel = EK hi system: Po3/AMD + Key Opens +
+  # IFVG + RB + OTE + SMT + DOL/HR-LR + MMXM. Family-map:
+  #   Po3/OXXC fractal = SMC exp110 + MTF exp97/100 CLOSED (INVERTED)
+  #   Key Opens (time-based, location-not-bias) = day-type exp118/134 +
+  #     level exp134/135 + TPO exp94/98 CLOSED
+  #   IFVG = level/imbalance exp134/135 + SMC exp110
+  #   RB (body-extreme after sweep + displacement) = level exp134/135 +
+  #     wick exp133 + sweeps exp95/96/108
+  #   OTE Fib 62-79% = Fib exp134/135 CLOSED
+  #   SMT NQ/ES = cross-instrument DATA NAHI; MMXM = SMC exp110
+  #   psych videos = exp105 INHERENT
+  # ZERO scans, ZERO bakes. Baseline UNCHANGED +5598.75 / 69.2% /
+  # -17.19 / 32 bakes (30 active) / 119 tests; 4y +4962.50 6/10.
+  # ------------------------------------------------------------------
+
+  # ------------------------------------------------------------------
+  # exp154 — JASON GRAYSTONE channel audit (user dataset, 1098 videos,
+  # 1072 full transcripts, 267.8h) — har video = chapter, book rule
+  # Channel = ek hi trend-continuation system, sab closed families:
+  #   run/pullback + S/R + deceleration candles = trend INVERTED
+  #     (exp106/110/130/132) + level exp134/135
+  #   MA stack 20/50 fan-out entry + target=50EMA = trend_ma + level CLOSED
+  #   candlestick entries (high-test/low-test/tweezer) = exp133 CLOSED
+  #   bounce: structure + 0.618 retracement = Fib CLOSED + exp144 pullback
+  #   ATR stop below low + no-resistance-in-way-of-target + 2.2:1 RR =
+  #     risk/stop-meta exp109 + room-to-move level exp134/135
+  #   double-top entry, close-of-candle next-bar = exp133 + exp106
+  #   psych = exp105 INHERENT; prop/funded = exp152 meta; backtest-method =
+  #     harness META (verify84b/official_stack/4y chunks) already implemented
+  #   246 zero-family videos = lifestyle/financial-freedom shorts, no rules
+  # ZERO genuinely-new mechanical rules — ZERO scans, ZERO bakes.
+  # Baseline verified exact: +5598.75 / 69.2% / -17.19 / 26 trades;
+  # 4y +4962.50 6/10; 119 tests.
+  # Tooling: proxy-rotation jugaad WORKING (fetch_proxied.py, resume-safe);
+  # nq_cam 36/79 read, 43 pending; user extension bulk-export JSON = house
+  # standard for video-dump delivery (fastest no-block path).
+  # ------------------------------------------------------------------
+
+  # ------------------------------------------------------------------
+  # exp155 — 5-CHANNEL audit (user dataset #2, 1909 transcripts, 15.5MB,
+  # zero overlap with exp154) — har channel = ek book, book rule applied:
+  #   Percoco (756) = 15m-structure + 1m BOS/CHoCH entry model + FVG retrace
+  #     + PDH/PDL + risk-units = SMC exp110 INVERTED + MTF exp97/100 +
+  #     level exp134/135 + risk exp109; proprietary indicator = DATA NAHI
+  #   Purab (485, 320 Hindi) = beginner education, no mechanical model — REJECT
+  #   El Sensei (477, Spanish) = order-block + 3-pip SL + next-swing TP =
+  #     SMC exp110 + level exp134/135 + risk exp109; news run-it strategy =
+  #     NEWS DATA NAHI untestable
+  #   Umar Punjabi (134) = SMC + session + prop meta = exp110/118/152/105
+  #   Data Trader (57, 100% strategy) = Heikin Ashi trend filter = trend
+  #     INVERTED exp106/110/130/132 + candlestick exp133; sweeps 3x
+  # ZERO genuinely-new mechanical rules — ZERO scans, ZERO bakes.
+  # Baseline exact: +5598.75 / 69.2% / -17.19 / 26 trades; 4y +4962.50
+  # 6/10; 119 tests. nq_cam part-2: 36/79, 43 pending (proxy-jugaad).
+  # ------------------------------------------------------------------
+
+  # ------------------------------------------------------------------
+  # exp197 — IV-CRUSH CONTEXT (DoltHub volatility_history unlock —
+  # GammaSquid P1 data partial-unlock, no-key SQL-over-HTTP API,
+  # branch=master, per-symbol+date queries only — full scan timeout).
+  # Data: /tmp/spy_iv_history.csv (1325 din 2019-02..2026-12, fetch
+  # parallel-quarterly; commit nahi — refetch-able, 1 quarterly FAIL = retry).
+  # NATURE (harness/nature197.py): fade-edge D-1 IV-rank/IV-HV spread pe
+  # DEAD (era-inconsistent ±0.4bps), sirf IV-crush (iv drop >= 2 vol pts,
+  # 124 din/10y) era-consistent negative (-0.8 old/-1.5 new).
+  # SCREEN (worker gate iv_crush_block, default-off): official 1 entry
+  # blocked = winner kata, -13.83 (n=1 = noise, par bar-6 fail);
+  # 10y continuous +1877.23 dono-era positive — PAR chunk-audit ne pakda:
+  # ye sirf balance-cascade tha — 4y chunk-sum -363.64, 4/10 chunks
+  # improved (bar-9 fail), 1 blocked entry ne -680 winner-chain kata.
+  # REJECT: IV-crush day block = trajectory-fragile, koi direct edge nahi.
+  # 13th "raw-signal != stack-edge" + cascade-gains trap documented
+  # (continuous-10y block-gains chunk/official views me survive nahi karte).
+  # Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19; 10y ref +6071.49
+  # (EXACT match is round me re-proven); 130 tests.
+  # ------------------------------------------------------------------
+
+  # ------------------------------------------------------------------
+  # exp197b — IV-CRUSH SIZING attempt (cause->improvement conversion):
+  # block fail tha, to aadha-size (iv_crush_mult 0.5) try kiya — same
+  # sidecar, default-off. Official -6.92 (bar-6 FAIL); 10y continuous
+  # +917.5 dono-era positive — PAR 4y chunk-audit phir trap: chunk-sum
+  # -200.23, 3/10 improved (bar-9 FAIL), 2026-02-13 me -339 winner-chain.
+  # Core-proof (exp174 pattern-b): crush-day direct edge ~1bps = actionable
+  # threshold se neeche; block AUR sizing dono me continuous-10y gains sirf
+  # balance-cascade artifact. IV-context family CLOSED (nature+block+sizing
+  # teeno tested). 13th raw-signal!=stack-edge + cascade-seekh double-proof.
+  # Baseline UNTOUCHED: 25t +5902.50 / 72.0% / -17.19; 130 tests.
+  # ------------------------------------------------------------------

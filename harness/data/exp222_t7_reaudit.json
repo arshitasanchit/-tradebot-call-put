@@ -1,0 +1,408 @@
+{
+ "step": "exp222 T7 observe-list RE-AUDIT (user order C): trade-level forensics",
+ "run": {
+  "tag": "e222_t67_n7 rerun with trade_log",
+  "chunks": 120,
+  "trades": 704,
+  "net": 10727.46,
+  "era": {
+   "pre2022": 3878.0,
+   "post2022": 6850.0
+  },
+  "exact_reproduce": true
+ },
+ "blocked_trades": [
+  {
+   "ts": "2017-06-23",
+   "pnl": -20.55,
+   "side": "put",
+   "chunk": "2017-06-07"
+  },
+  {
+   "ts": "2018-07-24",
+   "pnl": -6.9,
+   "side": "put",
+   "chunk": "2018-07-09"
+  },
+  {
+   "ts": "2018-08-01",
+   "pnl": 167.12,
+   "side": "put",
+   "chunk": "2018-07-09"
+  },
+  {
+   "ts": "2018-10-15",
+   "pnl": -155.98,
+   "side": "put",
+   "chunk": "2018-10-05"
+  },
+  {
+   "ts": "2018-10-16",
+   "pnl": -291.86,
+   "side": "put",
+   "chunk": "2018-10-05"
+  },
+  {
+   "ts": "2018-10-23",
+   "pnl": 1245.19,
+   "side": "put",
+   "chunk": "2018-10-05"
+  },
+  {
+   "ts": "2018-10-31",
+   "pnl": -132.74,
+   "side": "put",
+   "chunk": "2018-10-05"
+  },
+  {
+   "ts": "2019-02-06",
+   "pnl": -39.87,
+   "side": "put",
+   "chunk": "2019-01-08"
+  },
+  {
+   "ts": "2020-02-12",
+   "pnl": -11.3,
+   "side": "put",
+   "chunk": "2020-02-07"
+  },
+  {
+   "ts": "2020-07-16",
+   "pnl": -184.75,
+   "side": "put",
+   "chunk": "2020-07-09"
+  },
+  {
+   "ts": "2020-07-21",
+   "pnl": -92.9,
+   "side": "put",
+   "chunk": "2020-07-09"
+  },
+  {
+   "ts": "2020-07-22",
+   "pnl": 107.35,
+   "side": "put",
+   "chunk": "2020-07-09"
+  },
+  {
+   "ts": "2020-07-24",
+   "pnl": -89.04,
+   "side": "put",
+   "chunk": "2020-07-09"
+  },
+  {
+   "ts": "2020-07-30",
+   "pnl": -148.44,
+   "side": "put",
+   "chunk": "2020-07-09"
+  },
+  {
+   "ts": "2020-08-05",
+   "pnl": -84.8,
+   "side": "put",
+   "chunk": "2020-07-09"
+  },
+  {
+   "ts": "2022-02-08",
+   "pnl": 1.79,
+   "side": "put",
+   "chunk": "2022-02-07"
+  },
+  {
+   "ts": "2022-02-16",
+   "pnl": -161.95,
+   "side": "put",
+   "chunk": "2022-02-07"
+  },
+  {
+   "ts": "2023-01-06",
+   "pnl": -797.22,
+   "side": "put",
+   "chunk": "2022-12-07"
+  },
+  {
+   "ts": "2023-02-03",
+   "pnl": -61.25,
+   "side": "put",
+   "chunk": "2023-01-09"
+  },
+  {
+   "ts": "2023-02-06",
+   "pnl": -57.96,
+   "side": "put",
+   "chunk": "2023-01-09"
+  },
+  {
+   "ts": "2023-10-24",
+   "pnl": -440.69,
+   "side": "put",
+   "chunk": "2023-10-10"
+  },
+  {
+   "ts": "2023-10-25",
+   "pnl": 5.15,
+   "side": "put",
+   "chunk": "2023-10-10"
+  },
+  {
+   "ts": "2023-10-26",
+   "pnl": -1.89,
+   "side": "put",
+   "chunk": "2023-10-10"
+  },
+  {
+   "ts": "2023-10-27",
+   "pnl": -41.77,
+   "side": "put",
+   "chunk": "2023-10-10"
+  },
+  {
+   "ts": "2025-02-11",
+   "pnl": -17.8,
+   "side": "put",
+   "chunk": "2025-01-13"
+  },
+  {
+   "ts": "2025-11-12",
+   "pnl": -52.74,
+   "side": "put",
+   "chunk": "2025-11-12"
+  },
+  {
+   "ts": "2025-11-13",
+   "pnl": 165.93,
+   "side": "put",
+   "chunk": "2025-11-12"
+  },
+  {
+   "ts": "2025-12-04",
+   "pnl": -102.4,
+   "side": "put",
+   "chunk": "2025-11-12"
+  }
+ ],
+ "blocked_n": 28,
+ "blocked_pnl": -1302.27,
+ "blocked_losers": 22,
+ "blocked_winners": 6,
+ "jackknife": [
+  {
+   "drop": "2017-06-23",
+   "dropped_pnl": -20.55,
+   "remaining": -1281.72
+  },
+  {
+   "drop": "2018-07-24",
+   "dropped_pnl": -6.9,
+   "remaining": -1295.37
+  },
+  {
+   "drop": "2018-08-01",
+   "dropped_pnl": 167.12,
+   "remaining": -1469.39
+  },
+  {
+   "drop": "2018-10-15",
+   "dropped_pnl": -155.98,
+   "remaining": -1146.29
+  },
+  {
+   "drop": "2018-10-16",
+   "dropped_pnl": -291.86,
+   "remaining": -1010.41
+  },
+  {
+   "drop": "2018-10-23",
+   "dropped_pnl": 1245.19,
+   "remaining": -2547.46
+  },
+  {
+   "drop": "2018-10-31",
+   "dropped_pnl": -132.74,
+   "remaining": -1169.53
+  },
+  {
+   "drop": "2019-02-06",
+   "dropped_pnl": -39.87,
+   "remaining": -1262.4
+  },
+  {
+   "drop": "2020-02-12",
+   "dropped_pnl": -11.3,
+   "remaining": -1290.97
+  },
+  {
+   "drop": "2020-07-16",
+   "dropped_pnl": -184.75,
+   "remaining": -1117.52
+  },
+  {
+   "drop": "2020-07-21",
+   "dropped_pnl": -92.9,
+   "remaining": -1209.37
+  },
+  {
+   "drop": "2020-07-22",
+   "dropped_pnl": 107.35,
+   "remaining": -1409.62
+  },
+  {
+   "drop": "2020-07-24",
+   "dropped_pnl": -89.04,
+   "remaining": -1213.23
+  },
+  {
+   "drop": "2020-07-30",
+   "dropped_pnl": -148.44,
+   "remaining": -1153.83
+  },
+  {
+   "drop": "2020-08-05",
+   "dropped_pnl": -84.8,
+   "remaining": -1217.47
+  },
+  {
+   "drop": "2022-02-08",
+   "dropped_pnl": 1.79,
+   "remaining": -1304.06
+  },
+  {
+   "drop": "2022-02-16",
+   "dropped_pnl": -161.95,
+   "remaining": -1140.32
+  },
+  {
+   "drop": "2023-01-06",
+   "dropped_pnl": -797.22,
+   "remaining": -505.05
+  },
+  {
+   "drop": "2023-02-03",
+   "dropped_pnl": -61.25,
+   "remaining": -1241.02
+  },
+  {
+   "drop": "2023-02-06",
+   "dropped_pnl": -57.96,
+   "remaining": -1244.31
+  },
+  {
+   "drop": "2023-10-24",
+   "dropped_pnl": -440.69,
+   "remaining": -861.58
+  },
+  {
+   "drop": "2023-10-25",
+   "dropped_pnl": 5.15,
+   "remaining": -1307.42
+  },
+  {
+   "drop": "2023-10-26",
+   "dropped_pnl": -1.89,
+   "remaining": -1300.38
+  },
+  {
+   "drop": "2023-10-27",
+   "dropped_pnl": -41.77,
+   "remaining": -1260.5
+  },
+  {
+   "drop": "2025-02-11",
+   "dropped_pnl": -17.8,
+   "remaining": -1284.47
+  },
+  {
+   "drop": "2025-11-12",
+   "dropped_pnl": -52.74,
+   "remaining": -1249.53
+  },
+  {
+   "drop": "2025-11-13",
+   "dropped_pnl": 165.93,
+   "remaining": -1468.2
+  },
+  {
+   "drop": "2025-12-04",
+   "dropped_pnl": -102.4,
+   "remaining": -1199.87
+  }
+ ],
+ "jackknife_all_negative": true,
+ "chunk_loo_min": 836.56,
+ "chunk_loo_all_positive": true,
+ "per_chunk": [
+  {
+   "chunk": "2017-06-07",
+   "delta": 20.55,
+   "trades_base": 5,
+   "trades_n7": 4
+  },
+  {
+   "chunk": "2018-07-09",
+   "delta": -160.22,
+   "trades_base": 6,
+   "trades_n7": 4
+  },
+  {
+   "chunk": "2018-10-05",
+   "delta": 178.23,
+   "trades_base": 7,
+   "trades_n7": 6
+  },
+  {
+   "chunk": "2019-01-08",
+   "delta": 39.88,
+   "trades_base": 9,
+   "trades_n7": 8
+  },
+  {
+   "chunk": "2020-02-07",
+   "delta": 11.3,
+   "trades_base": 9,
+   "trades_n7": 8
+  },
+  {
+   "chunk": "2020-07-09",
+   "delta": 178.35,
+   "trades_base": 9,
+   "trades_n7": 8
+  },
+  {
+   "chunk": "2022-02-07",
+   "delta": -0.17,
+   "trades_base": 9,
+   "trades_n7": 8
+  },
+  {
+   "chunk": "2022-12-07",
+   "delta": 797.22,
+   "trades_base": 5,
+   "trades_n7": 4
+  },
+  {
+   "chunk": "2023-01-09",
+   "delta": 60.7,
+   "trades_base": 9,
+   "trades_n7": 8
+  },
+  {
+   "chunk": "2023-10-10",
+   "delta": 436.74,
+   "trades_base": 6,
+   "trades_n7": 5
+  },
+  {
+   "chunk": "2025-01-13",
+   "delta": 17.8,
+   "trades_base": 7,
+   "trades_n7": 6
+  },
+  {
+   "chunk": "2025-11-12",
+   "delta": 53.4,
+   "trades_base": 6,
+   "trades_n7": 5
+  }
+ ],
+ "verdict": "NO BAKE stands (4y density bar formally fails for rare-trigger gate) but observe-list #1 UPGRADED: 28 blocked trades 22L/6W, trade-jackknife fully stable (every leave-one-out blocked-PnL negative), chunk-LOO min +836 positive, both eras better, official EXACT, dd same"
+}

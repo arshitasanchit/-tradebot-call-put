@@ -1,0 +1,1181 @@
+बेस प्राइस से ईटीएफ में ट्रेडिंग में कंपाउंडिंग कैसे करें कक्षा 2 Educational Documentary 
+This video you're watching is a course on
+how to trade and compound ETFs from the base price
+. This is a complete course
+consisting of two classes. The Class 1
+video has already been uploaded.
+You're going to watch the Class 2 video today. Let
+me reiterate
+what I explained in the Class 1 video
+. In the Class 1 video, I explained that the
+738-day simple moving average of
+an ETF is called its base price. The 738-
+day simple moving average of an ETF is equal to
+the base price. What was the theory behind this?
+How do you find the full base price? How
+do you calculate it? How do you
+identify this ETF from a Google Finance sheet?
+I covered all of this in Class 1.
+In Class 1, I explained that
+this line
+is the base price. If an
+ETF is trading above the base price, it
+'s expensive, and if an ETF
+is trading below the base price, it
+'s cheap. I've already covered all these things in Class 1.
+Those who have
+n't seen the Class 1 video
+can watch it first and then watch this video
+.
+The link to the Class 1 video is given in the description of this video
+. A link to the entire course playlist
+is also given in the description of this video . You
+can go and watch it in peace. What are we going to cover in Class 2, i.e. today's class
+? We're going to talk about
+fund management
+. If we trade ETFs,
+how much funding is needed? How much funding
+is required?
+If we want to increase our funds
+over time, we should also use compounding. So, as
+prices rise over time,
+you have to adapt to compounding. That means
+you have to
+gradually
+increase the amount you were investing. Now, followers frequently
+ask, "Sir,
+what is the CAGR of this method?" What is the CAGR of this method?
+So, today we're going to discuss CAGR in today
+'s video. So, before we continue in
+today's video
+, let's talk about CAGR. What is CAGR?
+It's a compound
+annual growth rate. Comparing CAGR to any stock market
+method is like fooling yourself
+. Now, you might ask
+, why is it fooling yourself? It
+'s because the stock market is like a business.
+Does a shopkeeper or a businessman in your
+neighborhood
+calculate their CAGR? Businesses
+experience ups and downs
+. The stock market fluctuates . Now, I
+'ll explain this with a more practical example.
+You'll understand
+why I'm saying today that comparing any
+stock market method to CAGR
+is like fooling yourself,
+because it's not a bank FD. Bank FDs
+remain stable, while businesses fluctuate
+. Consider this a practical example.
+A person observed a research analyst's method
+. That research analyst
+conducted a three-year backtest.
+Had he used this method three years ago
+, he would have said that this method yields a CAGR of 11%. The person
+immediately applied his mind. At that time, the Nifty was very
+high, near its all-time
+high. He then thought, "
+If I had invested in the Nifty three years ago, I
+would have earned a CAGR of 13%."
+He said, "Why should I go for this method?
+Why bother so much? I
+'ll invest in the Nifty." A few days later, the Nifty
+fell. After a few days, the Nifty fell, and
+its CAGR fell to -3%.
+Now, tell me, when
+he compared the CAGR of this method
+to when the Nifty was at its all-time high, he paid 11% and 13% and went into the Nifty.
+But when the Nifty was declining, at -3%,
+he
+wouldn't have been in the market to
+compare the CAGR . When the Nifty fell, say, its
+CAGR fell to -3%, such a person
+would have commented somewhere, asking, "Sir,
+I invested in such and such a Nifty ETF
+." I was on hold for 5 years.
+I saw a 60-70% profit,
+but I didn't book it. Now, my
+entire Nifty ETF is in the red
+. What should I do now? The question
+arises, "What should I do now?
+How long will it take to grow again? How long
+will it take to become profitable?" But these methods
+, in which profits are booked, keep booking
+them. If the CAGR is stable at 11% in
+profit-booking methods
+, it's because the profit has already been booked.
+Once the profit is booked, it
+remains in your pocket. It never goes back.
+If the market falls, the CAGR
+may decrease slightly, but it never goes completely
+negative because
+in these methods, you keep booking profits from time to time
+.
+And when you compare it to the Nifty, when the Nifty
+is at an all-time high, when it's at its highest, you'll
+find all the methods and mutual funds useless.
+You'll think all the methods are failures.
+Nifty is the best. We're stuck
+with Nifty . But when the market
+is down, when the Nifty is down, you'll
+find these methods useful. You found them
+excellent. You were booking regular profits
+. You were getting some money in your pocket. That's why
+I say it's foolish to compare CAGR
+. But
+a research analyst has a responsibility to
+do thorough research and report it. So, in today's video, I've
+backtested the base price,
+trading, and compounding in ETFs for a full
+three years.
+I've calculated its full CAGR. Now,
+I'll explain
+the rules and how I calculated them.
+Stay with me throughout the video.
+Before we proceed,
+let me introduce myself.
+Hello friends. I'm Mahesh Chandra Kaushik. I'm
+a SEBI-registered research analyst.
+I've written nine books on the stock market,
+which have been translated into
+Hindi, English, Gujarati, and Marathi . And I
+'ve been running this YouTube channel since 2012, where I
+upload educational videos for your education, free of charge
+. So, since it's free,
+always keep in mind that
+there's no charge for any of my services or courses
+. If someone
+opens a fake Facebook channel using my photo,
+creates a fake Facebook profile, or creates a fake
+Instagram profile, or
+starts commenting on YouTube,
+asking you to
+join a group,
+sends you a friend request, or shows you an advertisement selling a paid course, or
+offers any inducement, then understand that
+they're not Mahesh Kaushik, they're a fraud,
+a scammer. If I have any skills,
+if I want to earn money, I'll
+do it in the stock market. SEBI
+regulations and YouTube policies
+require us to provide
+a disclosure and disclaimer before making any video : "
+This video is an educational documentary."
+The video you're watching
+is an educational documentary. It
+doesn't promise any guaranteed returns
+. The stock market is risky, and
+you could incur losses. It
+'s business, after all. Businesses fluctuate
+. Instead of profit, you
+may incur losses. And
+don't make any investment decisions
+based on this video .
+Use your own discretion and
+only consult your registered investment advisor.
+All the shares and
+ETFs mentioned in this video
+may be in my personal holdings, or in the personal holdings of my family members.
+Because
+I
+trade using the same methods I teach
+you, all those shares and ETFs may be in
+my personal holdings
+, or in the personal holdings of my family
+members . Now, let's move on to the video
+. Before moving on, let's first
+discuss fund management.
+Whatever the stock market method, it should be in your mind
+: if the stock market falls under this method,
+where will my funds come from? How much will I lose?
+Will I invest funds? How will I invest them? Fund
+management
+requires you to divide your capital into 10 parts. Whatever your capital, let's say
+you have ₹2 lakh.
+Why did I say "workers"? I wrote "10 parts" because
+we run the stock market like a business
+. We run it like a trade. So,
+in business, imagine you
+have a factory. Workers work in the
+factory, and they earn for you
+. Workers work hard, that's why you,
+the factory owner,
+earn money. So, these are 10 parts of capital.
+We have 10 workers in our factory. 10
+workers. And how do these 10 workers come about
+? If your capital is ₹2 lakh,
+dividing it by 10 gives ₹20,000. That means
+we'll invest ₹20,000 in an ETF at one time
+, if our capital is ₹2 lakh, and even ₹20,000.
+What often happens is that newcomers
+ask, "
+If we buy an ETF at the price of
+₹20,000 , then
+15.23 ETFs are available for ₹15.23." People ask, "
+What's available for 15.23 ETFs?" ETFs
+aren't available in points. If they're not available in points, we
+round up to the next integer, 16, and
+take 16 ETFs. I've
+demonstrated this in the backtest I conducted
+. So, first, you
+should keep fund management in mind, and this video
+will also introduce a completely new concept. The new
+concept is that sometimes, when
+the market is in a sharp decline,
+when we backtested the past three years,
+we found a time when all 10 workers
+were working in your stock market. You had 10 parts of your capital
+. All of them
+were invested in the stock market. What should we do then?
+There are two options. Either you
+don't have capital, or you stop working
+. Once the market picks up temporarily,
+your workers will sell their goods and return.
+Workers
+have gone there for free to sell their goods. When
+they sell their goods and return
+to the factory, give them new stock, or
+give them new ETFs. And if the workers are stuck
+, you can also lend yourself money
+. There's a system in place to determine how long it takes to pay
+. I'll explain in this three-year backtest
+that once we needed money,
+we lent ourselves ₹19,000.
+You'll see in the entire backtest that
+we lent ourselves approximately ₹19,000. Once,
+when we ran out of funds,
+we lent ourselves our loan back within
+29 days. We recovered
+the loan ourselves . So, no god of ₹2 lakhs
+came and said, "Your capital is 2 lakhs, so
+you should invest only that much." But there's someone who says, "
+I won't invest more than that."
+So he'll wait a little. He'll
+wait a little, hoping to stop the process
+. But I've put in place a system of credit
+: all 10 workers had gone
+to the field to sell, and we had extra
+goods ready in our factory
+. So, we gave one worker a temporary
+job for 29 days,
+saying, "Brother, if you work for us for 29 days, we'll
+give you a month's salary.
+You also work for us for a while." We increased our staff from 10 to
+11. But why didn't we start with
+11 workers from the beginning ? This happens
+once every three years, when there's a Russian war,
+an American war,
+or a significant decline, and if needed,
+you'll only need to take 10. This
+will allow for proper compounding.
+That's why I'm using only 10 for backtesting. I
+'m also teaching you only 10 when teaching
+. Let's start understanding
+this compounding method.
+I've backtested it for three years.
+I 've posted
+all three years of backtesting on my
+blog. I've also provided the Excel file
+as a link in the description of this video .
+Which link will you find in the video description
+? You'll find the blog link. If
+you look inside the blog, you
+'ll find the Excel file. I'll explain all of this further. I'll show you
+by screen recording.
+I'll also explain how and where
+you'll find what. Let's understand the first rule:
+what it entails.
+I've slightly modified the rules from Class 1.
+What were the rules from Class 1?
+They were theoretical rules. To put them into practice, they
+'ve been slightly modified
+so that
+your capital isn't too entangled. Your capital is
+n't too entangled. The capital of 2 lakh rupees
+represents 10 times the capital, and 10
+workers can work efficiently. Therefore, in
+a practical way, you 'll find
+a slight change in the rules from Class
+1. The changes are very practical.
+You'll also find an explanation as to
+why each change was made. That
+was theoretical. This is practical.
+So, the change becomes automatic in practice
+. In practical, that change
+becomes automatic. Like a car
+. You read the average of a car, saying, "
+The average of this car will be 26." That's a theoretical
+average. What do you do with the machine? Companies
+make cars and
+then lift them into the air. Then they
+spin the tires. After spinning them,
+they count the number of rotations using a machine,
+meaning how many times
+the tires rotated in 1 liter of oil. The tires are rotating in the air.
+When they're actually driven on the road, they'll
+encounter road friction, stones, and
+the potholes of Indian roads. You
+do this and that while sitting inside. If you do this and that,
+then you'll find the real average. Then it's 26.
+Then the real average is 22.
+Similarly,
+a practical example has been given within the Class 1 rule.
+Explain the real average and how
+to trade it in practice.
+So, on the 1st of every month.
+So, the point is that you
+have to make purchases on the 1st of every
+month. Now , God didn't dictate the 1st.
+You can do it on the 5th or
+the 15th of every month, as per your convenience. That means, have a fixed date in mind
+. I've used one date for backtesting
+. If the market is closed on the 1st
+, you'll buy on the 2nd. If it's closed on the 2nd, you'll buy on the 3rd
+. I've created a theoretical date for
+whenever the market is open at the beginning
+of the month. You can
+change this date to suit your convenience
+. In the Google Finance sheet shown
+in Class 1, the three
+ETFs that have fallen the most from their base price
+are Rank 1, Rank 2, and Rank 3. The three ETFs
+appear in order of rank 1, 2, 3.
+I'm not naming any ETFs
+. Let's say these are A, B, and C. So,
+what should you do in the first month?
+If you have a fund worth ₹2 lakh,
+you invest ₹20,000 in all three in the first
+month. That's approximately ₹60,000
+invested. It will
+be slightly above ₹60,000. I told
+you to buy ETFs in whole numbers. So,
+in the first month, you invested
+approximately ₹60,000 in ETFs
+. Now, you're left with a fund of ₹140,000. You
+should invest this ₹140,000. You shouldn't let it sit idle
+. You'll see in the backtest
+that this idol fund,
+when placed in an arbitrage
+fund, earned approximately ₹23,000.
+This is necessary to disclose because we're calculating CAGR.
+We're calculating CAGR
+in a backtest, so it
+'s mandatory to disclose this. No one
+should get caught up in the trap of thinking, "Well, my fund is invested in other
+stocks." They know
+they need to invest again next month.
+They think they'll have enough funds next month
+. If you have this much money available for the next month,
+it's not necessary to
+invest it in debt funds and arbitrage funds in this way.
+However, for teaching, we
+need to explain this, only then
+will there be a realistic comparison of CAGR. Investing in debt funds
+gives us a return of approximately 4 to 5%,
+and investing
+in arbitrage funds
+gives us a return of approximately 6 to 7%. Returns in the stock market are guaranteed.
+No. You should keep this in mind.
+We have to say, based on SEBI regulations and YouTube
+policies, that
+returns in the stock market are not guaranteed. You
+may even incur losses.
+Invest with the advice of your financial advisor.
+I mentioned all this and that at the beginning
+. Listen again. So,
+here I've prioritized arbitrage funds
+. In my backtest, I
+preferred the SBI Arbitrage Fund
+because, firstly, its returns
+are slightly higher than those of debt funds.
+What's the biggest difference?
+I've made a video
+explaining why I invest
+in arbitrage funds instead of bank FDs
+. I'll provide the link to that video in the description of this video
+. You should go and watch it. The biggest difference
+is that the income earned in debt funds
+is added to your income. It's added to your income
+. And if you
+fall within the 30% income tax bracket,
+you'll have to pay 30% income tax
+on the returns you earn .
+But an arbitrage fund is
+considered an equity fund. Like the stock market,
+if you book a short-term profit , you'll only
+have to pay 20% capital gains tax. If you book a profit after one year, you'll
+be exempt from tax up to ₹1 lakh. Therefore,
+I consider this an arbitrage fund, meaning
+that at least the returns after a year
+will be tax-free
+. Even if the return is before the year,
+the tax will be less than in a debt fund. Because
+approximately 20% of the returns are equity funds,
+the income tax is lower. This topic
+isn't the focus of this video. A link to the previous
+video is provided in the description
+. Those who want to learn more
+can check it out later. Now,
+you've noticed this ranking issue here: initially
+, you
+invested ₹20,000 in all three
+A, B, C.
+What should you do next month? I'll explain profit
+booking later. You can see how to book profits. Next month
+, you'll open the sheet and see how to book profits . Now, suppose
+you already hold ETF A. It
+remains in rank A. Only in B,
+D has replaced A. The next month,
+when you open it, B has
+been removed, and D has been added. C is also already in your
+holdings. So, you should invest only in the
+new ETF that has arrived next month
+. How much should you invest? ₹20,000
+. If there was no profit booking in between
+, then if there was profit booking,
+compounding will occur. Now, let's
+consider theoretically that
+you invested the same ₹20,000 in this ETF next month. You
+invested in the new ETF that arrived in ranks 1, 2, 3, but
+no new ones arrived
+.
+Next month, A, B, C are those ETFs
+. So, don't buy any ETF until
+it's been purchased from its last purchase date
+. Be careful here too. Watch the previous video very carefully.
+I keep saying this again and again.
+Followers make this mistake. This is the mistake that happens here. They look
+at the average price instead of the last purchase price
+. They think it
+'s fallen 3% from the average price. No,
+it's fallen 3% from the last purchase. So, do you understand? The first
+purchase was made at 100. The second purchase was made at 96, so
+it's fallen not by 3% of the average of 100 and 96, but by 3% from 96. It
+'s fallen by more than 3.14%. So,
+you can buy it to average it out
+. There's a system for that too.
+Don't just buy it blindly. This
+time, we've changed the system. The profit booking
+system is a little different, and
+the system for buying it is also different.
+Just imagine, it's fallen by more than 3.14%.
+All three of the previous ETFs we own
+are in our holdings. And
+some of them have fallen 6%, some by 5%,
+some by 4%. So, in which
+should we average it? In only one. And
+in which should we average it? In
+the one that has fallen the most . How should I do that
+? There's a method.
+I'm going to explain that method to you later.
+Now, what should I set as my profit target
+? What is the profit target? 6.28%?
+If the trade closes above 6.28%, profit booking is required
+. So, we've made a slight change
+here . This is because
+we understand what you should do in practice. You
+should trail profits.
+You should keep trailing profits. For example,
+if
+your ETF closed above 6.28%,
+you should check again the next day.
+Don't sell at that time.
+Look around the close price the next day.
+Any backtests
+were taken at the close price. Now you might ask, "Sir,
+how is it possible to buy or sell at the close price
+?" The close price is the average price of
+the last half hour in the market
+. So, if you place a trade
+in the last half hour, it
+will be around the close price. It's not at the exact close price
+. But in backtesting, we have
+a constraint. Which price should we choose in a backtest
+? ETFs often
+open very high when they open.
+We can't choose the open price. If we choose a high price in a backtest
+, why would we deliberately
+choose a high price? If you choose a low price, it will say "follow,"
+sir. You've deliberately
+chosen a low price in the backtest. We
+choose a standard closing price in the backtest, and
+you have to stay around the previous close price.
+So, we'll see that you
+open the ETF in the last half hour. The previous day, it
+closed above 6.28%. Now, if it
+goes below 6.28%, no matter how much it
+goes. Here
+'s an example of Hang Seng Bees (HNGSNGBEES), which we backtested. You
+'ll see that Hang Seng Bees closed at 6.22% one day
+. It went down slightly. So,
+how much profit did we lose? We
+lost 0.06%. We booked a profit on that
+. We booked a profit on Hang Seng. But
+if it remains above 6.28%,
+when will we book a profit? We'll do it on the last day of the month
+. Because on the 1st, we
+have to review the sheet again. On the 1st, we
+have to make a new purchase. So, we
+'ll book a profit on the last day of the month.
+You'll see, there was a day like this with Hang Seng Seed
+. A single trade in Hang Seng Seed saw
+us book a 22.12% profit on the last day of the month
+. That means
+we worked hard enough to watch the day.
+If it went below 6.28%, we would
+have booked a little less, but it never went below it; it
+remained above 6.28% the entire month. So,
+the last day was a rule. We
+had to make new purchases on a certain date.
+Only 10% of our capital, that is, our
+worker who is out,
+is earning good profits. So, we
+'re telling him, "Customer demand is good." So,
+we're telling him, "Don't sell now,
+don't sell now, the demand is good." On the last
+day, we told the worker, "It's okay, you
+'ll sell it and come back. Next month, we
+'ll pay you your salary
+and supply you with new stock." So,
+such a profit was booked on Hang Seng Seed at 22.12%
+. So, your profit-
+booking rule is to avoid
+rushing to sell on the same day if the stock closes above
+6.28% . Check again the next day.
+If it starts going above 6.28%, sell. If it doesn't,
+sell on the last day of the month. But
+where does this rule apply? This rule applies only
+to compounding ETF trading from this base price
+. Today, you learned something new.
+Many people ask, "Sir,
+how do you trail profits?" So, let me explain for them.
+If you trade stocks,
+what's the rule for trading stocks? We need profits above 6.28%
+. Now, you saw at the close price
+that your stock had a profit of 7.13%.
+The same rule applies, but with a slight
+change: we'll check back the next day.
+The next day, we'll check to see if
+it's going below 6.28%. We'll check back
+the next day. It started going below 6.28%. It might
+close at 5% the next day. A 4% profit remains.
+Once it closes, sell
+it immediately. Booking a small profit is fine
+. What will happen is that sometimes
+you'll even make a substantial profit.
+But the next day, you noticed that it
+didn't drop below 6.28% . The next day,
+your profit increased from 7.13% to 8.17%.
+Then, use the 1% rule.
+The next day, I'll look at the closing price.
+If it closes below 7.17%, I
+'ll sell the next day. If it closes below 7.17%,
+I'll sell the next day. So, you
+'ll get a little more. You'll
+get a little more than you would have sold
+the same day . And sometimes, it won't close
+below that level, but the stock is in a bull run. The
+next time, it rises to 9.30%
+. 9.30%. Then, the next day, you
+'ll see that it closes 1% below 8.30%
+, so I'll sell. You
+can trail your profit like this for 5, 7, or 10 days. As long as
+the stock remains in a bull run, you'll
+get a good profit. Sometimes
+you can earn 12%, sometimes even 14%.
+This video is an educational documentary.
+It doesn't
+promise any guaranteed returns . You
+could face losses in the stock market. The stock market
+is risky. Make any investment
+decisions using your own discretion and
+with the advice of your financial advisor. So-and-so
+, so-and-so. Now, the same rule
+applies for averaging. You don't have to do intermittent
+averaging. What would averaging
+do in this? If you do intermittent averaging,
+we've divided the fund into 10 parts. So,
+more funds will be spent in that 10 part. So,
+what you need to do to average
+this system is
+to look at the first date of the month, or
+give the entire month on the first date of the month. In the previous part,
+I told the previous class that a monthly
+SIP is sufficient. That's why
+monthly SIPs are the best.
+In the previous part, I explained
+why monthly SIPs are the best. See the previous part in
+Class 1. So, you give it a full month.
+You should check it once a month. Okay,
+if you don't spend the entire month, you still do it in between,
+then there's the system below. I'll explain it
+to you. I'll explain both systems right now.
+Someone has a large amount of funds. They say
+they don't look at the entire month. Sir, I
+'ll do it in the middle.
+If it's fallen by more than 3.14%, then
+I'll explain how to do it.
+If you're doing it in between
+, what did we do in this system? On the first of the month,
+we saw that
+we already held all three ETFs, A, B, and C. No
+new ETFs had entered the rankings for purchase
+. If a new one came in, we
+would prioritize that. Two new ones arrived. One came in at rank one
+. Another came in at rank two, so
+we would prioritize buying the one with rank one. If two new ones came in,
+we would buy the one with rank one first. Two new ones arrived,
+one came in at rank two. One came in at
+rank three, so we would buy the one with rank two first
+. You saw that we already held
+all three ETFs . All three
+had fallen. So what was our rule? What did we explain in class one
+? Anything that had fallen more than 3.14%
+. For example, this one, B, had fallen 4.17%. We
+would buy
+it for averaging
+. I did the backtest in a similar
+way: I bought it on a single date
+for averaging, so that the backtest
+wouldn't be too difficult. You'll see,
+I'll show you the file . If anyone can do
+this much work in Excel , you can try it and see
+how much effort it requires.
+So that the backtest doesn't become too difficult.
+What I did for this was that in the backtest, I
+kept the statement that on a single date, the price that
+had fallen more than 3%, at 3.14%, should
+be bought immediately for averaging. But
+in practice, you
+can modify this a little by
+trailing it like profit booking . How would you do that?
+It's fallen more than 4.17%. We'll check back the next day
+. The next day, if it 's fallen less than
+3.14% , that means it's come back up. That means
+it started increasing. The loss from 3.14%
+to 4.17%, and the next day the loss was only
+-2.89%
+, so we'd immediately buy it for averaging
+. It's a small 1% increase, but
+it might be half a percent more expensive. It won't make much difference.
+If it's expensive , we'll buy
+it immediately for averaging
+. But what happens during a decline
+? A falling stock continues
+to fall. If the next day it loses
+5.23% , a -5.23% loss. So, that same 1% loss is there the next day, right? So,
+the next day, we'll look back and see if it
+was a 5.23% loss the day before.
+If that 1% loss recovers and remains at -4.23%,
+we'll buy it here for averaging.
+From here, it loses even more the next day
+. It loses -8.28%. So, we
+'ll see the next day that if the loss recovers and
+remains
+at -7.28% ,
+we'll buy it for averaging. Those buying in the middle of the month
+should proceed in the same way.
+Don't buy immediately after a 3.14% drop. Then,
+when buying in the middle of the month, you
+should trail it like this . Wherever you
+catch it at the right price. That means,
+wherever the ETF recovers 1%, it's a significant gain. An ETF's 1%
+recovery is a significant achievement, as
+it holds a large number of shares.
+It's the average price of all the shares.
+If a 1% recovery occurs in a declining sector,
+we buy there. But what are the conditions
+for triggering profit booking to
+prepare for a purchase
+? The held ETF
+must be profitable above 6.28%, and
+what are the conditions for triggering a purchase?
+It must be losing more than -3.14%. So, you
+can also buy losses this way. But I
+simply bought the ETF, which had fallen more than 3.14%
+on the 1st, and showed you in the backtest that
+I bought the ETF, which had fallen more than 3.14% on the
+1st , to achieve the average. So,
+you need to keep this rule in mind. Now,
+how do I compound it? We've kept the compounding process
+very simple. Very simple
+. It's simple:
+at the end of the month, you'll see
+how much profit you booked that month. Compounding
+happens every month. How much real profit did you book
+? For example, suppose
+you booked a profit of ₹1,200
+at the end of the month, then give
+yourself ₹600 as a self-
+dividend. For all the hard work you put into the system throughout the month
+, give yourself a self-dividend . Don't drink alcohol. Now, many will say
+, "I'll drink, sir." Don't drink, brother.
+Look at the self-dividend
+. What's the benefit of giving a self-dividend?
+There are two types of followers. Some are happy with that thought,
+and some are saddened by it. They say,
+"Sir, if you give a self-dividend, you
+won't get rich quickly." They'll say, "
+I won't give a self-dividend, sir.
+" They'll say, " Hey, give
+it, brother."
+So, why? He'll say, "Sir, I want to get rich quickly
+. Out of ₹1,200, I
+'m telling you to withdraw ₹600 from your account.
+Buy a nice saree for your wife and gift it to her
+. Now, if that's ₹600, people will say, '
+A cheap saree costs ₹600, sir.' So, it's not necessary
+to make a profit of ₹1,200. It could be ₹12,000
+. Book a ₹6,000 profit. That means
+you've given yourself
+half of the profit booked in a month
+as a self-dividend. That self-dividend
+will also include brokerage charges. In
+this system , any brokerage charges and
+income tax that you have to pay
+will be paid from the self-dividend. In the backtest I
+created, I
+didn't deduct the income tax and brokerage charges; you
+can pay that from this self-dividend. However, I've
+shown in the backtest the approximate
+brokerage charges incurred. How much
+self dividend is left in your hands? You
+will read that it is written in the back test that
+self dividend is left in hand. So many people who
+are in a hurry will go straight to the blog without watching the video
+and will read it directly there, if they
+want to watch the video then they will ask later
+and will comment that sir what
+is dividend left in hand, how did it come in hand, it is not in hand
+brother, it came in pocket, so after deducting
+brokerage, income tax etc. expenses
+, the dividend that is left in hand is said to be ₹600, the remaining growth amount
+which is half dividend is in the growth amount,
+how to do the remaining growth at the end of the month
+The growth amount was divided by 10,
+making it ₹60. Your one lot, which was worth ₹20,000, is now
+worth ₹20,060. Sir, it's significantly reduced. Oh,
+not significantly reduced. Look, at the end of the 3-year backtest,
+your one lot was trading
+at ₹23,228. 6
+paise.
+I did the entire 3-year backtest in the same way
+. I calculated the rank in the same way. I calculated the daily
+rank in the same way. The difficulty in calculating
+the daily rank was that when we started on November 1, 2023, there
+were only 23 such ETFs. Currently, there are 50 ETFs
+with data going back three years.
+To calculate three 3-year DMAs,
+we need ETFs that were trading
+three years prior to 2023.
+There were 23 ETFs that were already listed. As these grew, I
+kept adding them. 24 became 24,
+I took 26. Today, you have 50 ETFs
+. Your list has become even better
+. For example, Nifty 50, I call it
+ETF 50. Today, the list I
+described in Class 1 has 50 ETFs. But
+in the backtest, we had to start with 23.
+Therefore, you will see that even similar ETFs
+keep appearing again and again. But now, the chances of similar
+ETFs appearing again and again are less.
+Because at that time, the competition was in 23 ETFs.
+Today, the competition is in 50 ETFs. So,
+you must have understood the principle of compounding
+. Now, let me
+explain its method to you. In the last three years,
+the market was mostly in decline. So,
+due to the war with Russia and the war with America
+, and the huge decline in the market,
+there was a situation when the entire fund
+was wiped out. The entire money of the arbitrage fund
+was invested in ETFs. After that,
+there was no money left for purchases the following month
+. So, I was only short ₹19,000.
+₹19,344.31
+, which I agreed to lend to myself. If you
+prefer, skip the purchases that month.
+Do it the following month.
+You lend to yourself after profit booking . So, this
+loan lasted 29 days. After 29 days, I repaid the loan
+. What's the rule for repaying the loan?
+When you have enough funds? Look,
+there's a system in place where,
+as soon as profit booking occurs, we
+put all the money into an arbitrage fund.
+To keep the CAGR correct, let me tell you,
+as soon as profit booking occurs, we put all the money into an arbitrage fund
+. We calculate the self-dividend
+only on the last day of the month .
+We calculate the growth amount. So,
+the thing you need to consider is when the value of that fund
+reaches that much. At least
+the amount of the next purchase, for example, suppose you
+are shopping for ₹23,000, then apart from ₹23,000,
+there should be ₹19,000 more on top of that. At least the amount
+of one purchase should be left in hand and
+apart from that, there should be a profit of ₹19,344.31
+which you had lent to yourself, so you
+can withdraw that
+, in my situation, the opportunity to withdraw it came in just 29 days.
+If you look at the back test,
+you will understand the matter of loan in the back test sheet from here
+. Those who read it directly will not understand it
+. Those who read it directly on the blog without
+watching the video will not understand
+what is the matter of loan, how
+did it get repaid?
+For example, to repay the loan, we realized that
+when we had enough funds
+to make a purchase on a certain date of the following month, we
+needed to buy one
+share. Usually,
+a single purchase involves a single share purchase,
+so if the remaining amount is enough to
+repay the entire loan,
+we would have enough funds in the fund. On that day, we
+would repay our loan. We would
+get back our loan, which was ₹19,344.31. Those who
+don't want to repay such loans,
+sometimes such big declines occur, so they
+should not buy again that month. Now,
+what was the final result of the
+3-year backtest using this method
+? The final result was that we
+had withdrawn funds worth ₹2 lakh. At the end of the day,
+the market value of the ETFs we held
+was ₹251,789.85 , and
+the investment amount for
+one ETF lot was approximately ₹23,000.
+I've already told you about compounding.
+These ETF holdings,
+totaling ₹2,51,789
+, were in profit by ₹1,609.14
+. The percentage is wrong.
+These ETF holdings were in profit
+by ₹1,609.14 . So
+, how many people have overall profit portfolios today
+? If we had followed
+this method for three years , our portfolios
+would have been in profit overall. This video
+doesn't promise any kind of guaranteed investment
+.
+I won't say it's an educational
+document. If I didn't promise any kind of guaranteed
+investment, the video
+wouldn't survive. According to YouTube's policy,
+this is mandatory. I explained a backtest
+. I explained the results of the previous backtest.
+Also, keep in mind what SEBI rules state:
+past performance is not indicative of future results .
+So, what are the results of the backtest as of today
+? The entire portfolio is in profit,
+₹1,609.14 . Some ETFs
+have even surpassed
+their profit target of 6.28%
+. Some ETFs
+have already surpassed their profit target. But
+why haven't we sold them? We
+'ve been selling them using
+the trailing profit method, which we
+explained in this method. Therefore,
+we didn't sell them because we wanted to keep the trailing profit
+. So, this portfolio is showing
+a profit of ₹1,609.14 . The profit booked
+over these three years is ₹64,561.12
+. This video
+is an educational documentary.
+No guaranteed returns are promised.
+And from half of this profit, how much did you give yourself
+as self-dividend? ₹32,280.89,
+excluding self-dividends,
+in this backtest. And
+the money that was lying idle
+in the arbitrage fund earned ₹23,036.97 . This video
+is an educational documentary. There
+'s no guarantee of guaranteed returns. It's
+just a matter of saying it.
+What's the point of repeating it? There are rules.
+You have to say it according to the rules. So,
+I've written down this entire backtest on my blog.
+I've explained it to you in writing.
+I've also given you a link to my Google Drive for
+this Excel file of the backtest
+. You can download it from there and
+read it. You can understand it thoroughly. You
+can copy it. You can download it
+. So, I'll
+take you through a screen recording and
+show you how to do all of that on my blog.
+We'll discuss further.
+I've provided this entire 3-year backtest
+on my website, maheshkaushik.com.
+I'll provide the link in the video description
+. The final compounding system for
+ETF trading is based on the base price .
+So, within this entire system, I've
+provided a link to the Class 1 video. Those
+who haven't seen the Class 1 video
+can watch it first. Then,
+I've provided a summary of the Class 1 video. I've
+also provided a link to
+the Google Sheet described in Class 1.
+If you can't copy the Google Sheet, you
+can copy it here. And check out all the Class 1
+rules. For Class 2, I explained the compounding
+rules that had to be implemented.
+If you start with ₹2 lakh for
+a pool of 10 workers, then
+a pool of 10 workers is considered. This means it's
+divided into 10 parts. Each purchase amount
+is ₹20,000
+. To calculate units,
+divide the amount by the closing price of that day.
+If you reach a decimal point, round up
+. Therefore, only amounts slightly above ₹20,000
+are invested. Verification only
+occurs on the first trading day of the month. That means, whatever these
+new selling rules are, new means you
+can also follow the Class 1 rules.
+But in practice, if you
+want to ensure your money doesn't run out quickly and you
+need to manage your funds thoroughly, including compounding,
+then these new rules are
+slightly modified. They're
+designed to ensure your funds
+don't run out quickly. Then, you should act accordingly.
+It will be required. So the rules of sale have been explained.
+It has been said that you should keep the spare money in SBI's arbitrage fund
+. So if you wish, you may not keep it.
+If you do not want to keep it in the arbitrage fund, then you
+may not keep it. You
+can invest the money you have directly from your own pocket
+. But people ask for CAGR. That is why I
+have kept this spare money in the arbitrage fund
+to calculate the correct CAGR etc.
+If you think it is appropriate, then you can keep it. Otherwise, you
+can invest the money directly in it. And
+how will the compounding happen at the end of the month?
+What would a self-dividend be like?
+For the half of the money you
+took as self-dividend, you subtracted brokerage
+and income
+tax from it
+. I've also shown the remaining dividend separately.
+Wherever you need to lend yourself,
+that is, when funds run out,
+you'll see a small amount. In this backtest,
+you'll see that we lend ourselves
+₹19,000 just once in three years, and
+we get it back within 29 days
+. So, I've shown the results of this backtest
+on this blog
+. I've also provided the full Excel sheet
+. Don't worry about the
+lack of an Excel sheet. This isn't just hypothetical.
+Look at the full Excel sheet. First, let me tell you
+that I've shown the backtest for 1,115 days,
+from 1-11-2023 to 20-11-2026
+. And this was the market's worst period.
+You know, the market
+has fallen the most in the last two to three years. We've
+divided our capital into 10 parts.
+We booked a profit of ₹64,561.12, and the last
+remaining holding we have
+is a profit of ₹1,609.14. There's no loss.
+The money we had in the arbitrage fund
+also earned
+₹23,036 . Because
+arbitrage funds offer a 6-7% return,
+the same disclosure disclaimer appears
+, stating that this video doesn't promise guaranteed returns
+. Now, the stock market
+is risky. So, you
+should invest based on the advice of your investment advisor. This
+is just a backtest. This is the result of the last three years
+. It 's not indicative
+of future performance .
+The CAGR calculated here is 10.89%.
+You've taken the dividend and
+added it in. If you haven't added the dividend,
+why wouldn't you add it in? After all, you
+took it from this fund. You took the dividend from what you earned
+. Yet, I've
+separated both. Borrowed money.
+We borrowed it once
+from ourselves on October 1st, and we repaid it on October 29th
+. For 29 days, we simply
+borrowed money from ourselves and
+kept it in this fund. So,
+we received a self-dividend of ₹32,280
+. So, I 've shown all this inside this . Profit booking of ₹64,561
+was done. The arbitrage fund earned ₹23,036. And
+you have to understand all these things in detail.
+Actually, I've explained everything here,
+and you have to understand it in detail. I
+'ve also explained how many times all the borrowings were made.
+When was the profit booked by year
+? How much profit was booked in which year?
+How much was the annual profit and self-dividend
+received? And what does this dividend in hand mean
+? After paying expenses from this self-dividend,
+if you received ₹2,765 in self-dividend in 2023, if you
+started trading in November
+2023, just two months
+after paying brokerage and income tax, then ₹1,455 in hand is
+your income tax. So,
+after paying brokerage,
+the entire self-dividend is left in your hand.
+So, this last holding is
+today, November 20th, which
+is November 24th. I completed the research till November 20th
+, so the holdings on November 20th are in these four
+ETFs.
+You can see that some of them
+are in profit of more than 6%, but
+we are trailing the profit
+and carrying forward the profit. That is why it is like this and this
+₹2,51,000 is the value of today's holding,
+₹1,609 in profit. How many people will have
+their entire holdings, entire portfolio right now?
+It should only be seen in profit. The entire amount,
+not a single negative
+, is also estimated for 15 years. The 15-year estimate suggests
+not increasing the amount by even ₹2 lakh from ₹2 lakh. Take ₹2 lakh once
+and leave. If this continues,
+we'll consider the dividends to be accurate. If the CAGR including dividends
+continues at 10.89%, you
+'ll earn approximately ₹940,000. This means that ₹2 lakh will become approximately ₹10 lakh in 15 years
+. You can also increase it
+in between if you wish
+. If you increase it in between
+, your fund will grow even more in 15 years
+. The link to download the Excel file
+containing the entire backtest
+is given below. You can download the Excel file from
+here. The download link
+is provided here.
+Once downloaded
+, open the Excel file. The Excel file will appear much clearer
+than Google Sheets. So,
+I've downloaded and opened this Excel file
+. I've enabled editing. And
+what is this first sheet in it?
+It's made up of rules. You
+'ll see all the rules in the first sheet. Sir, I've already
+written this rule once, in short, or in the first sheet
+. Then, you'll see all the transactions,
+including when what was purchased, when the closing price was, and how
+much was invested. You can imagine
+how much time it took me to do this backtest
+. I 've shown you 72 transactions spanning three years
+. The rank will be visible. Which
+ETF was ranked on which date. I calculated this
+by looking at the ETF lists
+from six years ago, out of the last six years
+. Look here, only 23 ETFs were eligible.
+23 ETFs were eligible. In today's sheet,
+50 ETFs are eligible. So, this backtest
+will yield good results, as
+I only used 23 ETFs at that time
+. So, similar ETFs kept appearing repeatedly.
+But this time, we'll be comparing 50 ETFs
+. So, the ETFs will change.
+It then became 24, then 25. As new
+ETFs were listed, and for which I
+received three years of data,
+I kept increasing the number of ETFs in the backtest . Now,
+the system for your monthly testing is written, which shows when the monthly
+testing was done
+, what decision was made on
+ranks one, two, and three on the first trading day of every month.
+So , you don't need to do a PhD in this. There
+'s no need to understand it so much. There's
+no exam for it . You just need to understand how I
+conducted this test. There's no need to do a full PhD on this.
+The entire system
+of compounding
+is given here. Half
+the dividend and one-tenth of the other half
+are added to the next installment. On which date, how and what
+compounding happened. The complete accounting of the arbitrage fund
+is given here.
+The complete accounting is given here. The loan
+was taken only once, and that too
+was repaid in 29 days. I've written down
+the entire calculation of the arbitrage fund's
+NAV on the 30th.
+I've also written down
+the summary of the entire backtest, which I wrote
+on my blog, here as well. So
+download it and understand it thoroughly.
+You don't need
+to do a PhD . Once you
+understand the basics of how the system
+is run, how it works.
+Just by doing the backtest, you
+should understand the system
+'s operation and its results .
+With that, I heartily congratulate you
+on passing today's course: How to
+Trade and Compound ETFs from Base Price
+. Now that you
+'ve passed this YouTube course,
+go to your YouTube profile.
+Click on your profile. You'll
+see "My Badges" listed there
+. What are your badges? Now, many people
+don't have the YouTube setting turned on to determine whether they
+should receive badges or not. Those who have
+the setting turned on should go to their profile and
+click on "My Badges." There you will see a page
+about passing the course and
+you will have to share that badge with me as Guru Dakshina.
+I have to do it. I don't care about it.
+I'm just happy that I
+have some great followers who reached the end,
+who completed
+grades one and two. YouTube
+gave them badges. If you skip the video and watch it,
+YouTube won't even give you a badge.
+There are only a few of them.
+Share that badge with me via email. My email
+address is in the video description
+. I'll be happy if you share it there . And if I
+reply to you after sharing it,
+if I reply to you
+, saying, "Brother, I'm
+very happy to acknowledge your achievement. Yours, Mahesh Chandra Kaushik," then
+consider yourself fortunate.
+I get a lot of emails, and I don't respond to them all.
+And if I don't respond to you,
+then consider yourself fortunate, and
+consider me unlucky. What kind of
+teacher am I that you shared a badge with me and
+I couldn't even respond to you
+. And please forgive me. With this, today's class
+is over. Today's course is complete.
+Please comment and tell me how you liked this class and
+what new things you learned from it
+. Please do comment, and
+if anyone asks questions in others' comments,
+and I don't have time, please answer them
+as well. Thank you very much.
+Hello. Hello. Hello.
+Investing in the stock market is subject to market risk
+. Although I, Mahesh Chandra Kaushik,
+am a SEBI-registered research analyst, I
+strive to provide the best information possible
+. No trading or investment system
+in the stock market
+is 100% perfect. Therefore,
+the information shown in this video
+will only result in 100% profit. There is no guarantee of this
+. You may also incur losses
+. Therefore, the information shown in this video
+should be considered for educational purposes only
+, and use it
+at your own discretion. I, the producer of this video,
+will not be held liable for any losses
+. Thank you.

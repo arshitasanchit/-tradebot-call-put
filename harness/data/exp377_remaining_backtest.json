@@ -1,0 +1,123 @@
+{
+  "started": "2026-12-16 22:06:26",
+  "variant_count": 26,
+  "note": "DSR applies (exp371); next-day long/flat unless noted; $10k, fee 0.02%",
+  "qqq_days": 3700,
+  "qqq_range": [
+    "2011-03-23",
+    "2025-12-15"
+  ],
+  "qqq_strategies": {
+    "S0_buy_hold": {
+      "final": 107657.48,
+      "trades": 1
+    },
+    "S1_gex_pos_long": {
+      "final": 38160.26,
+      "trades": 753
+    },
+    "S2_gex_neg_long": {
+      "final": 20882.58,
+      "trades": 752
+    },
+    "S3_call_wall_long": {
+      "final": 9176.35,
+      "trades": 424
+    },
+    "S4_put_wall_long": {
+      "final": 11157.01,
+      "trades": 166
+    },
+    "S5_pcr_oi_lt1_long": {
+      "final": 11696.9,
+      "trades": 14
+    },
+    "S6_gex_pos_and_pcr": {
+      "final": 10844.03,
+      "trades": 10
+    }
+  },
+  "iwm_days": 4509,
+  "iwm_range": [
+    "2008-01-02",
+    "2025-12-15"
+  ],
+  "iwm_strategies": {
+    "S0_buy_hold": {
+      "final": 33886.67,
+      "trades": 1
+    },
+    "S1_gex_pos_long": {
+      "final": 32381.9,
+      "trades": 652
+    },
+    "S2_gex_neg_long": {
+      "final": 8065.38,
+      "trades": 651
+    },
+    "S3_call_wall_long": {
+      "final": 9997.51,
+      "trades": 420
+    },
+    "S4_put_wall_long": {
+      "final": 9170.34,
+      "trades": 222
+    },
+    "S5_pcr_oi_lt1_long": {
+      "final": 10273.21,
+      "trades": 2
+    },
+    "S6_gex_pos_and_pcr": {
+      "final": 10273.21,
+      "trades": 2
+    }
+  },
+  "b_days": 2281,
+  "b_range": [
+    "2016-12-05",
+    "2025-12-31"
+  ],
+  "intraday_strategies": {
+    "P0_long_pm_every_day": {
+      "final": 12976.06,
+      "trades": 1
+    },
+    "P1_am_pcr_lt1_long_pm": {
+      "final": 8187.14,
+      "trades": 337
+    },
+    "P2_am_pcr_gt1_long_pm": {
+      "final": 13850.38,
+      "trades": 338
+    },
+    "P3_am_vol_spike_long_pm": {
+      "final": 9455.49,
+      "trades": 182
+    },
+    "P4_am_pcr_lt1_long_nextday": {
+      "final": 10572.58,
+      "trades": 336
+    }
+  },
+  "whale_proxy_strategies": {
+    "W0_long_next_every_day": {
+      "final": 12976.06,
+      "trades": 1
+    },
+    "W1_day_vol_spike2x_long_next": {
+      "final": 9903.16,
+      "trades": 26
+    },
+    "W2_put_share_lt55_long_next": {
+      "final": 8526.56,
+      "trades": 623
+    },
+    "W3_spike_and_panic_flat_next": {
+      "final": 12967.37,
+      "trades": 27
+    }
+  },
+  "c_days": 2281,
+  "done": "2026-12-16 22:08:32",
+  "wall_s": 125.8
+}

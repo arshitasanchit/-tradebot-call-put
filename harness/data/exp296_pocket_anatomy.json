@@ -1,0 +1,47 @@
+{
+ "exp": "exp296",
+ "idea": "SEEKH-APPLY (exp295 round): pocket_block #35 leg-anatomy \u2014 kaun leg carrier, breadth-leg (skewed) ka alag value",
+ "surgery": "tradebot/smart_exit.py: pocket_l3_block + pocket_breadth_block config fields (default True = byte-identical; OV fx se flip); legs pehle hardcoded the",
+ "official_60d": {
+  "baseline": "70t +6,187.57 / dd -217.69",
+  "nobreadth": "70t +6,187.57 IDENTICAL (no-harm PASS trivially)",
+  "nol3": "70t +6,187.57 IDENTICAL (no-harm PASS trivially)",
+  "note": "official window me pocket legs fire nahi hote default-bp pe"
+ },
+ "ten_y": {
+  "baseline_base10_b46": {
+   "trades": 2927,
+   "net": 22620.02,
+   "pre": 9985,
+   "post": 12635,
+   "worstDD": -938.5
+  },
+  "nobreadth_base10_b46_nobreadth": {
+   "trades": 2936,
+   "net": 22868.38,
+   "pre": 10329,
+   "post": 12540,
+   "worstDD": -1002.29,
+   "delta_net": 248.36,
+   "delta_pre": 344,
+   "delta_post": -95,
+   "delta_dd": -63.8
+  },
+  "nol3_base10_b46_nol3": {
+   "trades": 2936,
+   "net": 21979.82,
+   "pre": 9935,
+   "post": 12045,
+   "worstDD": -938.5,
+   "delta_net": -640.2
+  },
+  "fully_off_loo_exp189": {
+   "net": 21965.36,
+   "delta_net": -654.66
+  }
+ },
+ "anatomy": "l3 leg = CARRIER (+640; l3-off \u2248 #35-fully-off). breadth-mid leg = value-NEGATIVE (-248; off karne pe 10y BETTER) \u2014 aur yehi leg exp295 skew-flag wala hai (bp ~5h future-peek). Breadth-leg blocks bounce-days (exp292: p2-gate days z+3.32 bounce) = winners cut, pre-era me zyada.",
+ "verdict": "FORMAL NO BAKE (post-era -95 + dd -64 worse -> removal-bar fail, gamma_fri precedent 'dono eras better'). USER-WAIVER OPTION: pocket_breadth_block=False bake me +248/10y + official no-harm + live-correctness (skew-flag) ke against dd -64 (7% of -938) + post-era -95. Boss ka call.",
+ "seekh": "Anatomy seekh: '2-leg bake ka har leg alag audit karo' \u2014 pehli baar pata chala #35 ka 1/2 value-negative hai. Skew aur negative-value dono ek hi leg (breadth-mid) me concentrate hain; l3 leg causal + carrier.",
+ "files": "tradebot/smart_exit.py (2 config fields + 2 gates, default-inert), /tmp cache tags base10_b46_nobreadth + base10_b46_nol3"
+}

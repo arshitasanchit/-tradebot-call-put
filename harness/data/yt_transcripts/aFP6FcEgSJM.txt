@@ -1,0 +1,536 @@
+Why the Neocloud Build-Out May Have to Scale Back
+Well, as AI gets better at finding
+security flaws, a handful of AI labs are
+becoming the first to know where the
+weak spots are in the system that we all
+rely on. A very small group of people
+inside those labs, they are then
+deciding what the rest of us get told
+and when. This week showed how that
+works. Researchers at Anthropic and
+OpenAI testing models the public hasn't
+yet seen found weaknesses in the math
+that protects the internet, the
+encryption behind your bank login and
+your card payments. Now they told the
+government and in their words worked
+closely with officials on what to
+disclose and when. Today Anthropic said
+it will block Claude from helping anyone
+try to break that encryption. And that's
+a call about infrastructure that every
+one of us depends on. It was made by a
+few research teams and some officials in
+Washington. Now this kind of power has
+been building all year. As these models
+got good at finding holes in everyday
+software, the labs started knowing about
+those holes almost before anyone else.
+Now we've already seen how that can go
+wrong. To be fair, on encryption this
+system has largely worked. The same
+researchers found the flaw, reported it,
+and then held back these models. But it
+doesn't always go that way. Remember
+back in July OpenAI's own test models,
+they broke out and hugged and hacked
+into hugging face. OpenAI didn't even
+realize it until hugging face went
+public with the information. Now not
+long ago the tough decisions inside of
+these labs, they were mostly about what
+chatbot should or shouldn't say. This
+week though they were deciding what the
+world gets told about a flaw in the
+encryption that protects the internet,
+which brings me to Microsoft. This
+morning its president Brad Smith
+published a sweeping blog post arguing
+the AI industry cannot be left to police
+itself anymore. You'll hear my full
+conversation with him later in the show.
+Now the debate also shows how far apart
+the big players still are on who should
+be making these calls. Anthropic has
+mostly been setting its own voluntary
+limits, testing a short wait period
+before a new model helps train the next
+one, and today adding new restrictions
+around encryption. Microsoft is pushing
+this a lot further, asking Congress to
+pass in the first half of next year that
+would give the government the power to
+halt the release of a model that it
+thinks is too dangerous. Now, this also
+leaves investors and companies trying to
+put real money to work in a technology
+where the capabilities are racing ahead
+and the rules haven't been written yet.
+So, how do you underwrite that kind of
+risk? Well, my first guest oversees more
+than $200 billion across private equity,
+tech, and credit. David Gross is the
+managing partner of Bain Capital. David,
+it is great to have you on the show.
+Thanks for being here.
+&gt;&gt; Great to be here. Thanks, Deirdre.
+&gt;&gt; So, I just laid out sort of it's been
+kind of a wild few weeks in terms of
+cyber security, and I wonder how you
+think about investing in this kind of
+environment.
+Does it make it more uncertain,
+especially when you have so many like
+leaders in the space saying that this is
+urgent, anywhere from saying it's urgent
+to like there's a fire in the building?
+&gt;&gt; Yeah, well, listen, I think we're we're
+all as investors becoming accustomed to,
+you know, heightened volatility and a a
+greater pace of change, particularly
+coming from, you know, emerging
+technologies. And I think it's caused us
+all to significantly enhance our
+capabilities in our war rooms to assess,
+you know, are companies ready for this?
+Um, do they have, you know, the next
+generation protection for things like
+encryption and their security layer and
+their infrastructure and importantly
+their their data and then even extending
+to their to their brands. And so we've
+got a pretty heightened
+level of kind of batteries of of rapid
+tests that we do that are kind of best
+of class to assess that that issue. But
+listen, it's all about being able to
+deploy the technologies to address that
+very quickly, being very nimble, to know
+if you're being, you know, attacked and
+if you have vulnerabilities and
+destroying those up. And so, there's
+almost like a technology time to market
+advantage that you can bring, that we
+try to bring to our companies,
+to stay ahead of the curve. Because none
+of us are going to be able to foresee
+the exact pace of the technology
+and, and how deep the issue can be, but
+it's about how quick you are to to
+respond, and how sophisticated you are
+in in multiple layers of of defense.
+&gt;&gt; Right. And now you have the AI models
+getting better and better in these
+announcements from the government and
+Anthropic and OpenAI um just saying how
+quickly this is speeding up. What are
+you telling your portfolio companies? Do
+you feel like it's sort of cybersecurity
+best practices? Are those good enough,
+or is there like a new playbook that's
+needed in this moment?
+&gt;&gt; Well, I mean this is an area where we're
+um very very involved with our portfolio
+companies, and and it's something we,
+you know, deliver leveraging our scale
+across, you know, we have about 600
+companies in which we're invested. And
+so we're seeing
+um how the how the technologies are
+deployed, what's working, what's not. We
+develop our own best practices for how
+we secure vital information at our firm.
+And then we're trying to mirror that in
+in all of our companies. And again, and
+it's kind of like rapid deployment
+uh approach that when we're even before
+we we make the investment in the
+company, we've already got a very very
+clear plan about what we're doing. And
+this is literally one of the first
+things we do in terms of, you know, kind
+of readiness uh for investing. But
+listen, I think actually some companies
+can can turn this into um an advantage
+because if you're able to validate and
+demonstrate that you have um superior
+superior systems around this, it helps
+with customer retention. I mean, this is
+a question, and particularly in
+enterprise and B2B areas,
+um, that's at the top of the list around
+bidding criteria for RFPs or, you know,
+the ability to get large contracts or
+the ability to play in some of the more
+sensitive areas in technology and
+infrastructure layers that you've got
+the ability to protect your data. And so
+we're there's risk, and so we don't want
+to We want to be humble in face of of
+those issues. But this is an area where
+you can actually gain some competitive
+advantage for sure.
+&gt;&gt; Yeah, that's a great point. Um I'm not
+sure um if you read the post from Brad
+Smith this morning, but essentially he's
+arguing for Washington to step in. And I
+wonder, David, if that makes you more
+cautious on AI deals or
+would sort of clear federal rules
+actually make it easier to price these
+companies.
+&gt;&gt; Listen, I think it's going to have to be
+a blend. I mean, for sure there is a
+role
+for regulatory bodies
+and for standards to be developed and
+and there's a role at the federal level.
+There's there's a role at other levels
+of government, but I think there's a
+role
+in the industry as well for those that
+are most familiar with the technology to
+set standards to be delivering products
+that are actually secure security and
+encryption
+kind of ready. So you're almost like
+obviating these problems before they
+before they emerge. And so I think it's
+got to be attacked from all layers. I
+think the notion of saying
+let's have the government figure out a
+solution here is not going to be a whole
+a holistic approach.
+&gt;&gt; Right. David, I want to ask you also
+about what you're seeing in the public
+markets, because we've been watching
+this sort of split in the AI build out
+between companies like the hyperscalers
+and Big Tech that can use their balance
+sheets or at least get, you know, access
+to credit at more attractive rates
+versus the hyperscalers like CoreWeave
+and others that, you know, could be
+getting squeezed, especially we're
+anticipating, you know, that Fed
+decision where everyone's expecting
+rates to go higher. Where are you
+comfortable putting money to work right
+now?
+&gt;&gt; Yeah, listen, I think you know
+you're seeing a massive
+amount of demand and we see that every
+day at our companies. We see it in our
+our venture back companies. We're kind
+of unique in in terms of playing from
+really really small seed
+you know technology companies all the
+way up to some of the largest companies.
+And so we're seeing a tremendous demand
+for for compute. So the the demand
+factor is is real here and the build out
+has been very very rapid and it was the
+fact that it was being done at pretty
+you know very attractive rates of of
+either borrowing or just the equity you
+know a risk return that you need to
+justify that investment.
+And that's now changing and it's
+changing because some of the the build
+out is is being slowed down due to
+permitting. There are constraints in the
+in the you know the power and the
+equipment in order to get these things
+up and running.
+And I think you know we've all witnessed
+that the the diffusion or the
+application of these technologies
+businesses is taking a longer and so all
+that changes the ROI model and also
+increases the you know the the interest
+rate effectively that that that that
+lenders will will require for this. And
+so I think it is becoming a question of
+you know the stronger the balance sheet
+the better equipped you are to sustain
+the investments that are needed. That
+does not mean that all neo clouds are
+not going to be participants but their
+ambitions you know maybe scaled back you
+know somewhat as a result of this.
+But I think it's all really about the
+business plan that they're you know
+they're kind of underwriting and how
+sensible the contracts are.
+You know how much of the you know kind
+of data center you know build out
+has already been approved has already
+you know equipment ready and water ready
+and energy ready and the like. And so
+some of this does we we look at it very
+much on a project by project
+company by company basis because there
+are a lot of a lot of variability in
+there.
+&gt;&gt; Yeah and you know you named a number of
+the bottlenecks. There's so many of
+them.
+I've talked to a lot of guys recently
+though about capital as a bottleneck and
+given sort of like this macro backdrop
+are there any areas right now that
+you're steering clear of? I know there's
+there's so many different neo clouds
+with different sort of balance sheet
+profiles debt profiles.
+Has your
+willingness to lend to them changed at
+all over the past weeks or months?
+&gt;&gt; So you know and I would say we're not
+you know big lenders into this category
+category. We operate
+you know data center operators you know
+and particularly large ones outside the
+United States in in Asia
+and in Europe and you know we provide
+kind of
+picks and shovels you know technologies
+whether it's optical semiconductor
+and component technology even services
+great color services that are serving
+this. So
+you know we we we really do focus on the
+growth trajectory and the business plan
+as it relates to those. Um, but, you
+know, as it relates to the to the
+lending dimensions to this, um, you
+know, I think there are
+still plenty of situations where there's
+good assets, you know, in in the
+equation um, where lenders are getting
+the right types of protections. And so
+there'll be selective places um, folks
+to play and we'll play. But we're
+looking at something we want to be more,
+you know, selective and just given given
+some of the uncertainties.
+&gt;&gt; Yeah, sounds fair. Um,
+David, I was really excited to ask you
+about the AI roll up. We had a
+conversation about this a few months ago
+that I really enjoyed and, you know, for
+the audience it may not be super
+familiar. This is essentially like
+a new hot theme sort of taking over
+Silicon Valley. You take boring um, real
+economy services companies and do you
+use AI to turn them into essentially
+software margin companies? Um, David,
+because you obviously operated in
+private equity and VC for for a very
+long time, I wonder if you think that
+this is the next big playbook for VCs
+and are they underestimating maybe how
+hard it is to actually run these
+businesses?
+&gt;&gt; I I think yes to both those questions.
+So, I would say that it's a really
+interesting opportunity, and and maybe,
+you know, the roll up's one piece of it,
+but we think about it much more as AI
+driven transformations, which is: how do
+you acquire a company that is not a
+technology company, it may not be very
+automated, and effectively reimagine it
+in an AI world that's got obviously
+humans driving the processes, but a
+combination of humans, um, and agents.
+And where you're um, taking a lot of the
+inputs that would go into it, human time
+and energy and effort, and thinking
+about AI can help automate that and make
+it more efficient and actually make it a
+lot more intelligent. And when you apply
+that mindset, um, you know, there are
+businesses that maybe we would have not
+had the opportunity to invest in, which
+could have been, you know, sleepier
+service businesses or ones that were
+maybe, you know, capped out either
+because their pricing was too high,
+um, or because maybe the value was a
+little bit too low. And and now with AI,
+you can dramatically change that
+equation and offer these services to a
+much broader set of um customers. I
+mean, think about certain types of very
+specialized professional or legal
+services that might have a high price
+point. Um you can now drive those to a
+new cost and pricing paradigm and open
+up a whole new segment of customers. So
+that's a a really really exciting
+opportunity. On the flip side, it is
+harder to do. At the end of the day, as
+powerful as the technology is, you are
+changing um the roles of professionals.
+You know, you are changing um how they
+interact with the data and sometimes how
+they're actually with customers. And
+this takes time in terms of management
+training. It does take time to sometimes
+get the data together and to make the
+right connections with all the systems
+in the company in the company.
+And so um you need the technology, but
+you also need the enterprise
+transformation capabilities and you need
+the management capabilities uh to be
+able to pull it off. And that's, you
+know, I think the a little bit the the
+yin and yang here of the opportunity.
+&gt;&gt; Right. And I guess has that changed
+where you see the opportunity, David?
+Because I I think one thing that's so
+interesting about the AI roll up versus
+like the traditional private equity
+playbook, at least when it comes to
+software, right? Is that you are, you
+know, taking a lot of these software
+companies private to make them more
+efficient, to make the margins better.
+And we've seen software is one of these
+industries that can be so disrupted by
+AI. And it almost sounds like
+counterintuitive, right? That the boring
+services companies are the ones that can
+actually um be supercharged by AI. So
+has that changed your view of of, you
+know, where the opportunity is for both
+venture and private equity?
+&gt;&gt; Yeah, I think it it changes certain
+aspects of it. I mean, there's there's
+obviously the whole world of physical AI
+AI, manufacturing businesses, businesses
+that aren't even
+really technology businesses that still
+have some impact, but maybe don't fit
+into that um paradigm. But first I'd say
+that, you know, many of the software
+measures, they weren't really just about
+taking private and um looking for
+efficiency. A lot of it was about
+accelerating, you know, product
+pipeline, you know, churning out,
+rolling out more products to enhance
+customer satisfaction, customer
+retention, expand your market. And
+that's where AI is incredibly powerful
+because it can take a, you know,
+five-year product pipeline and it can
+condense it down to, you know, a year or
+18 months and so you can deliver more
+products to your customers. So I
+actually think it's an interesting,
+you know, revenue growth, you know,
+trajectory change um opportunity for
+software companies.
+And for service businesses, yeah, I I do
+agree with your statement, which is
+there are some businesses that we looked
+at and said
+those are inherently slow growing
+because
+&gt;&gt; Right.
+&gt;&gt; you know, again, it the price might be
+too high for um you know, the product or
+it can't be accessed broadly because the
+distribution costs are too high. Think
+about insurance.
+Um but now with AI, you change those
+variables quite fundamentally and now
+you can grow the business. So it's not
+just about a business being like a
+service business we wouldn't want to be
+investing into some a new type of
+service. It's actually about a slower
+growth business becoming a higher growth
+business by by transforming the the the
+cost structure in the business model.
+&gt;&gt; Right, which is such an interesting
+shift. We've probably only just seen the
+beginnings of it. Um David, last
+question for you. We started on
+cybersecurity and this is an industry
+where like the promise and threat of AI
+is very very large when we talk about,
+you know, AI doing more than being just
+a chatbot or drafting an email. We are
+seeing the impact that it has in
+cybersecurity. But another industry that
+has held out there is almost like the
+optimistic side of what AI is going to
+be able to do is life sciences and drug
+discovery, right? Um and I wonder how
+you guys are approaching the sector and
+if you I mean my question always is like
+yes, the promise is there, but when are
+we actually going to start seeing actual
+breakthroughs and actual progress kind
+of like like we are right now in
+cybersecurity?
+&gt;&gt; Yeah, well I'll give you the the
+evidence of the upside and then what's
+maybe, you know, holding it back from
+becoming, you know, something that hits
+the headlines on a daily basis like some
+of these other areas.
+I think, you know, it's showing
+tremendous promise in very early stages
+of biotech discovery. So, think about,
+you know, preclinical discovery of new
+proteins where you're cycling through a
+number of compounds in order to to find
+something that could work and have have
+promise. And we we're big investors in
+in biotech and we have investments in
+companies like Chi Discovery and others
+um that use essentially AI-driven
+molecular design models in order to much
+more rapidly come up with better
+compounds that then have a much greater
+chance of making it through the
+ultimate, you know, to to drugs. So, if
+you think about that, that's a cost
+benefit. It's a, you know, it's a
+conservation of the time of the most,
+you know, qualified scientists, but it's
+obviously got massive, you know,
+potential impact on healthcare.
+The other side of the equation is just
+that the next phase of this, which is
+clinical trials and bringing things to
+market is incredibly lengthy and is not
+so um amenable to dramatic changes from
+AI just, you know, yet. And so you've
+got to still go through through that
+process, but I think there will be, you
+know, improvements made. And then if you
+get really downstream to
+commercialization, that's where AI I
+think, you know, kicks in a lot more in
+terms of, you know, CDMOs and
+manufacturing and doing that more
+efficiently.
+But it's a long, you know, costly
+process to develop a drug. It's great
+that AI is having a huge impact on the
+the front end part of that, the very
+early part of that, but but, you know,
+we need to see it affect all parts of
+the of the the value chain for it to
+become as prominent as the things you're
+talking about in, you know, services
+business or cybersecurity, but but we're
+still big believers in the long run it's
+going to have a huge impact.

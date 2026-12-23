@@ -1,0 +1,134 @@
+{
+ "P0_C9_sanity": {
+  "spy_daily_sd_bps": 115.04,
+  "rw_sd_bps": 115.55,
+  "n_days": 2508,
+  "PASS": true
+ },
+ "P1_ffd": {
+  "adf_t_by_d": {
+   "0.0": -0.71,
+   "0.25": -2.99,
+   "0.35": -5.18,
+   "0.5": -12.06,
+   "0.75": -37.64,
+   "1.0": -56.66
+  },
+  "d_star_5pct": 0.25,
+  "memory_proxy_corr_logP_vs_ffd": {
+   "0.0": 1.0,
+   "0.25": 0.993,
+   "0.35": 0.977,
+   "0.5": 0.898,
+   "0.75": 0.386,
+   "1.0": 0.02
+  },
+  "claim": "d* < 1 achieves stationarity; d=1 over-differentiates",
+  "verdict": "CONFIRMED"
+ },
+ "P2_purging_embargo": {
+  "cv_mse_unpurged": 0.917536,
+  "cv_mse_purged_embargoed": 1.0,
+  "leakage_delta_mse": 0.082464,
+  "claim": "unpurged k-fold reports too-good fit on overlapping labels",
+  "verdict": "CONFIRMED (unpurged MSE lower = inflated)"
+ },
+ "P3_triple_barrier": {
+  "spy_share": {
+   "TP": 0.342,
+   "SL": 0.254,
+   "V": 0.404
+  },
+  "rw_share": {
+   "TP": 0.184,
+   "SL": 0.183,
+   "V": 0.634
+  },
+  "symmetric_barriers_deviation_from_50_50": 0.0873,
+  "claim": "symmetric vol-scaled barriers ~ 50/50 absent drift",
+  "verdict": "ASYMMETRY->MONITOR"
+ },
+ "P4_uniqueness_decay": {
+  "avg_uniqueness_10d_overlap": 0.053,
+  "uniqueness_nonoverlap": 1.0,
+  "oldest_decay_weight": 5e-05,
+  "vol_pred_corr_equal": 0.511,
+  "vol_pred_corr_decayed": 0.291,
+  "claim": "decay weights preserve/raise predictive corr of vol",
+  "verdict": "NOT CONFIRMED"
+ },
+ "P5_cusum_events": {
+  "n_events_spy": 362,
+  "n_events_rw": 497,
+  "next1_bps_directional": -17.47,
+  "next1_bps_rw_directional": -1.66,
+  "next5_bps_directional": -26.31,
+  "unconditional_next1_bps": 5.36,
+  "event_momentum_net_bps": -6325.5,
+  "event_momentum_exposure": 0.1444,
+  "event_momentum_tv_bps_day": -3.297,
+  "claim": "CUSUM-sampled events carry next-day drift",
+  "verdict": "MONITOR (no tradable timing value)"
+ },
+ "P6_otr_grid": {
+  "best_sharpe": {
+   "SPY": 0.324,
+   "OU": 0.053,
+   "RW": 0.187
+  },
+  "spy_argmax": "s100_t400",
+  "ou_argmax": "s100_t400",
+  "rw_argmax": "s200_t400",
+  "spy_over_rw_best_ratio": 1.73,
+  "claim": "grid-optimal barriers on a random walk are overfit coincidences (book p222 warning)",
+  "verdict": "RW-COINCIDENCE CONFIRMED -> NO-BAKE"
+ },
+ "P7_bet_sizing": {
+  "cells": {
+   "continuous": {
+    "net_bps": 1359.4,
+    "exposure": 0.991,
+    "timing_val_bps_day": -4.768
+   },
+   "discret_m3": {
+    "net_bps": 1680.1,
+    "exposure": 0.87,
+    "timing_val_bps_day": -3.99
+   },
+   "binary": {
+    "net_bps": 412.0,
+    "exposure": 0.748,
+    "timing_val_bps_day": -3.846
+   }
+  },
+  "beta_disguise_bar": "timing_value >= 0 (C11/C14/C15)",
+  "verdict": "ALL FAIL BETA-DISGUISE (C15 6TH CONFIRM)"
+ },
+ "P8_psr_dsr": {
+  "subject": "SPY buy&hold daily returns 10y (demonstration of formula)",
+  "sr_annualized": 0.74,
+  "skew": -0.354,
+  "kurtosis": 17.811,
+  "T": 2507,
+  "PSR_vs_SR0": 0.9894,
+  "DSR_threshold_SR*_by_N_trials": {
+   "30": 0.131,
+   "130": 0.165,
+   "300": 0.182,
+   "1000": 0.205
+  },
+  "claim": "raw SR overstates; PSR/DSR punish skew/kurt/trials",
+  "verdict": "CONFIRMED (machinery works; baseline must clear SR* for its true trial count)"
+ },
+ "P9_entropy_amihud": {
+  "binary_entropy_bits": 0.9929,
+  "max_binary": 1.0,
+  "five_letter_entropy_bits": 2.3219,
+  "max_5letter": 2.321928094887362,
+  "iid_gaussian_ref_bits": 1.42,
+  "amihud_median": 864.915,
+  "amihud_autocorr": 0.02,
+  "claim": "SPY daily signs near max entropy = weak-form efficiency; binary encoding loses info (5-letter > binary)",
+  "verdict": "CONFIRMED"
+ }
+}

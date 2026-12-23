@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "exp": "exp314",
+  "batch": "b17",
+  "scope": "GAP-FILL batch 1: Kaufman TSM6 CH20 tail (PDF 1167-1220: expert systems/game theory/chaos/fractals/entropy/GA/ANN/ML) + CH21 System Testing COMPLETE (PDF 1221-1300). 134 pages. Hole found by books/exp314_book5_coverage_audit.json",
+  "pages_read": 134,
+  "baseline": 6203.68,
+  "rules": [
+   "C9 sanity first",
+   "C1 cross-impl",
+   "C13 identity-variance",
+   "C10 exposure accounting",
+   "C12 n<10 NOISE->MONITOR",
+   "C7 shock census aligned to exp302 3.5x-ATR10"
+  ],
+  "note": "CH21 is the book's testing-methodology core - validates existing bake protocol (OOS one-shot, plateau>peak, avg-of-tests, few params, shock-adjustment). Bake-candidates deferred per exp314 freeze."
+ },
+ "cells": {
+  "P0": {
+   "claim": "C9 synthetic sanity: rw up-frac ~50%, |t|<3.5, normalized range >1.2, uniform mean ~0.5 (machinery valid)",
+   "synth": {
+    "rw_up_frac": 0.4812,
+    "rw_tstat": 0.04,
+    "rw_range_norm": 1.44,
+    "uni_mean": 0.498
+   },
+   "verdict": "PASS"
+  },
+  "P1": {
+   "claim": "Noise rating selects strategy: high noise -> mean reversion/wait, low noise -> trend (fractal efficiency, p1180); Ehlers: intraday noise favors mean reversion, 2-month window + 1-week walk-forward (p1240)",
+   "synth": "0DTE SPY = high-noise intraday -> engine's mean-reversion tilt + short-window testing is textbook-consistent",
+   "verdict": "PASS (confirms existing)"
+  },
+  "P2": {
+   "claim": "OOS discipline: in-sample tortured freely, OOS one-shot (last period critical, p1232-1233,1296); look-ahead prevention hard rule (p1296)",
+   "synth": "bake protocol already enforces holdout; no change needed",
+   "verdict": "PASS (confirms existing)"
+  },
+  "P3": {
+   "claim": "Robustness = few params (Futures Truth best systems <=4 variables), tested over most data, average of ALL tests > best test as expectation (p1264,1269,1295)",
+   "synth": "bake-bar already prefers plateaus over peaks; engine bakes select plateau params",
+   "verdict": "PASS (confirms existing)"
+  },
+  "P4": {
+   "claim": "Param spikes in optimization = luck, not signal (cotton 80d, p1250); erratic 2D pattern = unstable system, do not trade (p1253)",
+   "synth": "supports exp221-style spike rejections in bake history",
+   "verdict": "PASS (confirms existing)"
+  },
+  "P5": {
+   "claim": "PRICE SHOCKS: favorable-shock inflation understates risk fatally; correction rule: if >50% of big shocks profitable, reverse gains so <=30% favorable (p1286,1288)",
+   "synth": "C7 shock census (exp302 3.5x-ATR10) compatible; AUDIT-RULE candidate: cap favorable-shock credit at 30% in bake evaluation",
+   "verdict": "BAKE-CANDIDATE (deferred; C7-compatible)"
+  },
+  "P6": {
+   "claim": "Drawdown estimation safety: take neighbor-MAX (not neighbor-avg) of dd in param grids (p1258)",
+   "synth": "audit-rule candidate for future param grids: dd conservative aggregation",
+   "verdict": "BAKE-CANDIDATE (deferred)"
+  },
+  "P7": {
+   "claim": "Fading short-term trend in noisy markets is robust (fade PF 1.99 vs crossover long-only 2.07, short side 1.75 vs 0.94, p1278-1279)",
+   "synth": "fade-side/counter-trend rules = candidate family for engine; DEFERRED",
+   "verdict": "BAKE-CANDIDATE (deferred)"
+  },
+  "P8": {
+   "claim": "Stop-loss hurts mean-reversion (lowers win%; only catastrophic stops justified, p1256); profit-taking without stops best on SPY fractals 58% (p1183)",
+   "synth": "engine uses dd-ladder not tight stops - consistent",
+   "verdict": "PASS (confirms existing)"
+  },
+  "P9": {
+   "claim": "% profitable reference bands: trend 30-40%, mean-reversion/arb 75-80% (p1267); engine 59.4% WR = hybrid profile",
+   "synth": "engine sits between trend and MR - consistent with its hybrid regime design",
+   "verdict": "PASS (confirms existing)"
+  }
+ }
+}

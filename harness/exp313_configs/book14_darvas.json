@@ -1,0 +1,100 @@
+{
+ "stem": "darvas",
+ "artifact": "pagemap_book14_darvas",
+ "book": "BOOK#14 How I Made $2,000,000 in the Stock Market - Nicolas Darvas (1960)",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book14_darvas",
+ "pages_total": 106,
+ "note": "PDF page = fulltext ===PAGE n=== (books/darvas_fulltext.txt); box-theory narrative + appendix case studies + Q&A.",
+ "chapters": {
+  "front": [
+   1,
+   9
+  ],
+  "CH1-canadian": [
+   10,
+   16
+  ],
+  "CH2-wallstreet": [
+   17,
+   25
+  ],
+  "CH3-crisis": [
+   26,
+   29
+  ],
+  "CH4-box-theory": [
+   30,
+   36
+  ],
+  "CH5-cables": [
+   37,
+   44
+  ],
+  "CH6-baby-bear": [
+   45,
+   49
+  ],
+  "CH7-works": [
+   50,
+   71
+  ],
+  "time-interview": [
+   72,
+   85
+  ],
+  "case-studies": [
+   86,
+   94
+  ],
+  "stock-index": [
+   95,
+   96
+  ],
+  "box-rules": [
+   97,
+   99
+  ],
+  "qanda": [
+   100,
+   106
+  ]
+ },
+ "cur": {
+  "30": [
+   "CHAPTER FOUR Developing the Box Theory.",
+   "BOX THEORY CORE: price boxes; buy only on breakout to new box top.",
+   "direction"
+  ],
+  "78": [
+   "With his automatic stop-loss accompanying every buy order...",
+   "KEY: automatic stop-loss attached to every entry - mechanical, non-negotiable.",
+   "protect"
+  ],
+  "82": [
+   "Once the daily quotes on a stock showed Darvas the behavior he wanted...",
+   "Daily-quote discipline: act only on pre-defined price behaviour.",
+   "direction"
+  ],
+  "85": [
+   "After Darvas had invested in a stock, he was...",
+   "Hold only while box structure intact; exit on structure break.",
+   "protect"
+  ],
+  "90": [
+   "UNIVERSAL CONTROLS - a little, unknown company...",
+   "Case study: speculative unknowns can power box moves but demand stops.",
+   "protect"
+  ],
+  "99": [
+   "pushes (even a fraction) through the top of its box...",
+   "3-day rule nuance on box-top penetration - breakout confirmation discipline.",
+   "direction"
+  ],
+  "100": [
+   "Q&A section begins.",
+   "Reader Q&A consolidates box-method edge cases.",
+   "direction"
+  ]
+ }
+}

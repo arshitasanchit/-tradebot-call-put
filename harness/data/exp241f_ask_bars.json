@@ -1,0 +1,22 @@
+{
+ "exp": "exp241f_ask_bars",
+ "user_order": "bars se khud poochlo — kya chahte ho, kyu hota hai aisa",
+ "data": "201,663 bar-pairs (210,622 bars, 10y, era163) — direct transition anatomy, koi winner/loser split nahi",
+ "bars_ka_jawab": {
+  "next_bar_same_direction": "49.04% (coin=50%) — BARS MICRO MEAN-REVERTING HAIN: har bar ke baad wapas aane ka halka jhukav",
+  "after_big_green(>=0.06% body)": "49.72%",
+  "after_big_red": "47.94% — RED ke baad reversion ZYADA (bars khud kehte hain: gire hue ko wapas kheencho)",
+  "after_big_bar(>=0.10%)": {
+   "up": "49.53%",
+   "dn": "48.70%"
+  },
+  "volume_ka_zor": "koi nahi (vlo 49.48 / vmid 48.81 / vhi 49.04)",
+  "hour_wise": "48.4% se 50.0% — noise band"
+ },
+ "meaning": "BARS KA JAWAB: 'hum aage NAHI jaana chahte — hum WAPAS aana chahte hain.' 5-min scale pe persistence NIL (continuation < coin). Isliye: (1) blind churn net-zero — jeetne ke liye jo drift chahiye wo bar-scale pe exist nahi karta, sirf DAY-scale/crisis pe; (2) andha ki missed-jeet post-hoc drift thi kyunki bars khud persist nahi karte; (3) engine ka fade-design (down-day fade, brkdn-bounce) bars ki apni ichchha ke SAATH hai — crisis-harvester = mean-reversion ka day-scale version. Ye 5-lens closure ka ROOT-CAUSE-proof hai: signal nahi hai kyunki bars micro-revert hain.",
+ "baseline": {
+  "official": "22t +5812.00/77.3%/-17.19",
+  "ten_y": "522t +18,112.26",
+  "tests": 130
+ }
+}

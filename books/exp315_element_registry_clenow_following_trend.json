@@ -1,0 +1,1665 @@
+{
+ "stem": "clenow_following_trend",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 339,
+  "fig_pages": 105,
+  "structures": 0,
+  "ocr_covered": 105
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Wiley Trading Series | 340 | 320 | 0 | 300 | 20 | NW | M | E | SE | Following | the Trend | Diversified Managed Futures Trading | Andreas F. Clenow | Second Edition | WILEY",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Diversified Trend Following in a Nutshell | The very concept of trend following means that you will never buy at the | bottom and you will never sell at the top. This is not about buying low and | selling high, but rather about buying high and selling higher or shorting low | and covering lower. These strategies will always arrive late to the party and | overstay their welcome, but they always enjoy the fun in between. All trend- | following strategies are the same in concept and the underlying core idea is | that the financial markets tend to move in trends, up, down or sideways, for | extended periods of time. Perhaps not all the time and perhaps not even | most of the time, but the critical assumption is that there will always be | periods where markets continue to move in the same direction for long | enough periods of time to pay for the losing trades and have money left over. | It ",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "1e6 | 3.5 | 3.0 | 2.5 | 2.0 | 1.5 | 1.0 | 0.5 | 0.0 | 2010-11 | 2011-01 | 2011-03 | 2011-05 | 2011-07 | 2011-09 | 2011-11 | 2012-01 | FIGURE 2.1 Open interest moving from month to month. | For someone focused just on a single market, it is possible to stay close | enough to that market to be aware right away when the attention of the trad- | ers switches from one contract to another, but as a systematic trader cover- | ing a large number of markets you need to find a way to automatically detect | such changes. From the perspective of the typical trader, the most liquid | 24 | contract is the only one that really matters. Although there are CTA manag- | THETREND | ers exploiting pricing differences between different delivery months in the | same market, the most common strategies focus solely on the most heavily | traded delivery month. | Figure 2.1 shows the open interest for the S&P 500",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 47,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "e6 | 2010-11 | 2011-01 | 2011-03 | 2011-05 | 2011-07 | 2011-09 | 2011-11 | 2012-01 | FIGURE 2.2 Volume spiking at rollover time. | theory stay with it all the way until it expires, but as you can see in these | figures, very few people ever do that. If your desire is to maintain your posi- | tion in the underlying asset, in this case, the S&P Index, you will want to | have control over your rollover and buy one month and sell the other at the | same time, so that you don't have any open price risk between closing one | contract and opening tl | the other or vice versa. | 25 | What you need is a clear method for when to switch from one contract | FUTURES DATA | to another and a notification of when you need to do the rollover. Common | methods are to use the volume, the open interest or both in combination |      s  u e     | ume. Some prefer to require a couple of consecutive days or hig",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 48,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "3.28 | 3.27 | 3.26 | 3.25 | 3.24 | HOH2 | HOJ2 | HOK2 | HOM2 | HON2 | HOQ2 | FIGURE 2.3Term structure of heating oil. | TABLE 2.1 | Term structure table | Ticker | Name | Last | HOH2 | Heating Oil March 2012 | 3.2367 | HOJ2 | Heating Oil April 2012 | 3.2499 | HOK2 | Heating Oil May 2012 | 3.2598 | 26 | HOM2 | Heating Oil June 2012 | 3.2690 | FOLLOWING THE TREND | HON2 | Heating Oil July 2012 | 3.2771 | HOQ2 | Heating Oil August 2012 | 3.2835 | In this example, the price level of heating oil for each successive month is | os  ar anns  y 'ss ieu a si rm dn s | upwards such as this one is said to be in contango. In some instances the term | structure can take on a downward slope and such a situation is called back- | wardation. These two words are the legacy of a system of deferring payments | for stocks on the London Stock Exchange in the mid-nineteenth century, | which may explain the rat",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "RR 2011 K | 18 | RR 2011 N | 16 | 15 | 14 | 2011-10 | 2011-11 | 2011-12 | 2012-01 | 2012-02 | 2012-03 | 2012-04 | 2012-05 | FIGURE 2.4 Rough rice basis gap. | cannot simply put one contract's price series after another. Doing so would |  introduce artificial gaps in the data where there really are no gaps in the | actual market. What is required to do proper back-testing simulations is a | continuous time series that reflects the actual market behaviour, which does | not necessarily mean that it reflects the actual prices at the time. Consider | 28 | the time series in Figure 2.5, which is a completely unadjusted time series | FOLLOWINGTHETREND | where contract after contract have just been put back to back. The closest | contract has always been selected and held until expiry, when the next | 17.0 | 16.5 | 16.0 | 15.5 | 15.0 | 14.5 | 14.0 | 13.5 | 2011-Oct-03 | 2011-Oct-31 | 2011-Dec-02",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 51,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 85,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 86,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 94,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 95,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 109,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 113,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 115,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 135,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 136,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 137,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 143,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 144,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 145,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 150,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 151,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 156,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 157,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 162,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 163,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 168,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 169,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 175,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 176,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 177,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180
+  },
+  {
+   "p": 181,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 182,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 183,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186
+  },
+  {
+   "p": 187,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 188,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191
+  },
+  {
+   "p": 192,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 193,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 194,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 199,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 200,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 205,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 206
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 210,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 211,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 215,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 216,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 220,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 221,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 226,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 231,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 232,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 233
+  },
+  {
+   "p": 234
+  },
+  {
+   "p": 235,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 238,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 242
+  },
+  {
+   "p": 243,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 244,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 245
+  },
+  {
+   "p": 246
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 249,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 250,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254
+  },
+  {
+   "p": 255
+  },
+  {
+   "p": 256
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 261,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265
+  },
+  {
+   "p": 266
+  },
+  {
+   "p": 267,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 268,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 269,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 270
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275
+  },
+  {
+   "p": 276
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278
+  },
+  {
+   "p": 279
+  },
+  {
+   "p": 280
+  },
+  {
+   "p": 281,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 282
+  },
+  {
+   "p": 283,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 284
+  },
+  {
+   "p": 285,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  },
+  {
+   "p": 289
+  },
+  {
+   "p": 290
+  },
+  {
+   "p": 291
+  },
+  {
+   "p": 292
+  },
+  {
+   "p": 293
+  },
+  {
+   "p": 294
+  },
+  {
+   "p": 295
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298
+  },
+  {
+   "p": 299
+  },
+  {
+   "p": 300
+  },
+  {
+   "p": 301
+  },
+  {
+   "p": 302
+  },
+  {
+   "p": 303
+  },
+  {
+   "p": 304
+  },
+  {
+   "p": 305
+  },
+  {
+   "p": 306
+  },
+  {
+   "p": 307
+  },
+  {
+   "p": 308
+  },
+  {
+   "p": 309
+  },
+  {
+   "p": 310
+  },
+  {
+   "p": 311
+  },
+  {
+   "p": 312
+  },
+  {
+   "p": 313
+  },
+  {
+   "p": 314
+  },
+  {
+   "p": 315
+  },
+  {
+   "p": 316
+  },
+  {
+   "p": 317
+  },
+  {
+   "p": 318
+  },
+  {
+   "p": 319
+  },
+  {
+   "p": 320,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 321
+  },
+  {
+   "p": 322
+  },
+  {
+   "p": 323
+  },
+  {
+   "p": 324
+  },
+  {
+   "p": 325
+  },
+  {
+   "p": 326
+  },
+  {
+   "p": 327
+  },
+  {
+   "p": 328
+  },
+  {
+   "p": 329
+  },
+  {
+   "p": 330
+  },
+  {
+   "p": 331
+  },
+  {
+   "p": 332
+  },
+  {
+   "p": 333
+  },
+  {
+   "p": 334
+  },
+  {
+   "p": 335
+  },
+  {
+   "p": 336
+  },
+  {
+   "p": 337
+  },
+  {
+   "p": 338
+  },
+  {
+   "p": 339
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

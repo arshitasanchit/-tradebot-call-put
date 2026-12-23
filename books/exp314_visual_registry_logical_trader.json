@@ -1,0 +1,6 @@
+{
+ "book": "logical_trader",
+ "method": "full-page scan -> fulltext OCR already done in exp313; no separate figure images to extract (1 image = 1 page)",
+ "note": "135p full-page scan; fulltext OCR 493.2k chars includes chart text",
+ "verdict": "COMPLETE (text+labels)"
+}

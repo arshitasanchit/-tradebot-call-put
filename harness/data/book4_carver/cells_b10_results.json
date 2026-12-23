@@ -1,0 +1,70 @@
+{
+ "book": "Carver - Systematic Trading (BOOK#4)",
+ "batch": "b10",
+ "pages": "318-348 (Glossary end + Appendices A-D) = BOOK END",
+ "baseline_check": {
+  "official": "101t +6203.68 / 59.4% / dd -217.42",
+  "status": "EXACT (B4I_VERIFY earlier this session; no engine changes since)"
+ },
+ "cells": [
+  {
+   "id": "B4-J1",
+   "name": "A-and-B system asymmetry mapped to engine exit structure",
+   "page_origin": "328-329",
+   "result": "Early loss taker (A=20 profit-target-far, B=5 stop-tight) = trend-exploiting, positive-skew; early profit taker (A=5, B=20) = range-bound profitable but negative-skew style. Our measured profile (B4-H1: winners 7.6 bars vs losers 2.9, pnl ratio 6.98, positive skew +2.07) = LOSS-TAKER side of the dial. Carver explicitly does not recommend A-and-B for live trading (teaching device) - no change; BARSFRIEND MR-flavored entry remains a capped satellite (BAKE #48 caps), not a profit-taker conversion",
+   "disposition": "CLOSED-T4-ALIGNED (engine on favourable side of dial). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-J2",
+   "name": "Anti-overfitting protocol audit (artificial-data-first + no-performance scalars + 0.90/0.95 prune)",
+   "page_origin": "331-332",
+   "result": "Carver protocol: (1) EWMAC ratio-4 selected on ARTIFICIAL trend data then confirmed on real; (2) forecast scalars fitted on many-market FORECAST data with NO performance; (3) prune variations with corr > 0.95. Our doctrine: no performance-fitting (bake-bar, favourable-only), multiple-testing audit B4-C1, single-instrument so no prune need. ALIGNED at methodology level; protocol recorded for any future multi-rule design",
+   "disposition": "CLOSED-T4-ALIGNED (methodology registry). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-J3",
+   "name": "Carry rule complete spec registry",
+   "page_origin": "332-336",
+   "result": "Carry = annualised vol-standardised expected return (an annualised SR of the static position); scalar 30; weekly update (noise control); turnover ~10 RT/yr. Our engine: no carry component (SPY options premium structure; SPY dividend/carry not modelled). REGISTRY + FUTURE-RULE-FAMILY note: per ensemble doctrine (B4-I2) a carry-style component would be diversifying, but adding one = new rule = needs its own ILAAJ/BAKE cycle with favourable-only gate - NOT done now (0 engine changes book-wide)",
+   "disposition": "CLOSED-REGISTRY (future-rule-family note, no action). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-J4",
+   "name": "Bootstrap rules registry (block = 10pct history, 100 iterations, bootstrap > single-period/equal-weights)",
+   "page_origin": "337-339",
+   "result": "Block bootstrapping for autocorrelated returns; block length = 10% of history; 100 iterations enough; bootstrap most consistent under regime uncertainty; shrinkage critique (fn166: shrink amount + prior provenance = hard). Registry for any future weight-fitting work; our engine weights are fixed baked values (no fitting layer) -> N.A. today",
+   "disposition": "CLOSED-REGISTRY. NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-J5",
+   "name": "Correlation reference tables 50-57 + x0.7 restated",
+   "page_origin": "339-343",
+   "result": "Full rule-of-thumb correlation set for handcrafting (super-class -> duration); rule correlations: different styles 0.25, same style 0.5; EWMAC variations adjacent 0.90 (explains EWMAC32 downweight in Table 45). Single-instrument engine -> N.A.; recorded as reference for multi-instrument future",
+   "disposition": "CLOSED-REGISTRY. NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-J6",
+   "name": "DM negative-correlation floor + forecast scalar formula",
+   "page_origin": "344-346",
+   "result": "KEY GUARD: diversification multiplier 1/sqrt(W.H.W^T) must FLOOR NEGATIVE correlations at zero ('dangerously inflating the multiplier'); forecast scalar = 10/avg|f| using forecasts only. Engine mapping: our multiplier caps (BAKE #50 AL_HOT_MULT 1.75 < 2.5 cap) serve the same inflation-guard purpose; no negative-corr DM computed in engine (single instrument). EWMA A=2/(1+L), 36d=25d half-life parity noted. Guard recorded for any future multi-component design",
+   "disposition": "CLOSED-REGISTRY + guard noted. NO engine change",
+   "bake": "NO"
+  }
+ ],
+ "ilaj_summary": {
+  "fails_this_batch": 0,
+  "note": "All cells T4-aligned/registry. No fails; ILAAJ wheels not triggered. BOOK READ COMPLETE 348/348",
+  "new_seekhs_baked": "anti-overfit protocol + negative-corr floor + A/B asymmetry dial + carry spec + bootstrap rules (pagemap_b10 registry)"
+ },
+ "integrity": {
+  "bakes_this_batch": 0,
+  "engine_changes": 0,
+  "baseline": "EXACT (101t +6203.68 / 59.4% / dd -217.42)",
+  "zero_miss": "31/31 pages 318-348, both split files read fully (no truncation); BOOK 348/348 COMPLETE"
+ }
+}

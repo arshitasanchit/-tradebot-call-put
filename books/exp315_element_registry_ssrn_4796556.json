@@ -1,0 +1,66 @@
+{
+ "stem": "ssrn_4796556",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 11,
+  "fig_pages": 1,
+  "structures": 1,
+  "ocr_covered": 1
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      76.6,
+      221.2,
+      535.4,
+      362.3
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "A Presentation of The Complete Guide toPortfolio Performance (2024) by P.Francois and G.Hubner | A Presentation of The Complete Guide to Portfolio Performance | Appraise,Analyze,Act | by Pascal Francois (HEC Montréal) and Georges Hubner (HEC Liege, Liege University) | Abstract | The Complete Guide to Portfolio Performance: Appraise, Analyse, Act is a hands-on desk | reference for asset and wealth managers suitable for everyday use. Intuitively organized | and full of concrete examples of the real-world implementation of the concepts discussed | within, the book provides a comprehensive coverage of all important portfolio | performance matters across 18 chapters of actionable and clearly described content. The | authors have provided relevant cross-referencing where appropriate, “Key Takeaways | and Equations\" sections at the end of each chapter, and pointers to additional resources | for",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

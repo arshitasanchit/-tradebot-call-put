@@ -1,0 +1,169 @@
+{
+ "batch": "_b2",
+ "repos_mined": 200,
+ "known_class_hits": 49,
+ "new_class_count": 32,
+ "new_classes": {
+  "er": {
+   "calls": 343419,
+   "repos": 200
+  },
+  "uo": {
+   "calls": 1744,
+   "repos": 70
+  },
+  "volume": {
+   "calls": 1015,
+   "repos": 54
+  },
+  "trend": {
+   "calls": 1096,
+   "repos": 53
+  },
+  "super": {
+   "calls": 5067,
+   "repos": 42
+  },
+  "tsi": {
+   "calls": 1027,
+   "repos": 39
+  },
+  "orb": {
+   "calls": 674,
+   "repos": 29
+  },
+  "vwap": {
+   "calls": 315,
+   "repos": 27
+  },
+  "pivot": {
+   "calls": 1012,
+   "repos": 26
+  },
+  "supertrend": {
+   "calls": 112,
+   "repos": 17
+  },
+  "fib": {
+   "calls": 232,
+   "repos": 15
+  },
+  "squeeze": {
+   "calls": 410,
+   "repos": 13
+  },
+  "wave": {
+   "calls": 529,
+   "repos": 11
+  },
+  "envelope": {
+   "calls": 204,
+   "repos": 8
+  },
+  "keltner": {
+   "calls": 53,
+   "repos": 8
+  },
+  "zigzag": {
+   "calls": 94,
+   "repos": 8
+  },
+  "cpr": {
+   "calls": 44,
+   "repos": 6
+  },
+  "williams": {
+   "calls": 26,
+   "repos": 5
+  },
+  "elliott": {
+   "calls": 64,
+   "repos": 5
+  },
+  "cmf": {
+   "calls": 5,
+   "repos": 4
+  },
+  "parabolic": {
+   "calls": 10,
+   "repos": 4
+  },
+  "zug": {
+   "calls": 4,
+   "repos": 4
+  },
+  "renko": {
+   "calls": 18,
+   "repos": 3
+  },
+  "heikin": {
+   "calls": 4,
+   "repos": 3
+  },
+  "openingrange": {
+   "calls": 20,
+   "repos": 3
+  },
+  "efficiency": {
+   "calls": 4,
+   "repos": 3
+  },
+  "frama": {
+   "calls": 21,
+   "repos": 2
+  },
+  "ultimate": {
+   "calls": 6,
+   "repos": 1
+  },
+  "vidya": {
+   "calls": 19,
+   "repos": 1
+  },
+  "harmonic": {
+   "calls": 12,
+   "repos": 1
+  },
+  "vigor": {
+   "calls": 1,
+   "repos": 1
+  },
+  "gann": {
+   "calls": 6,
+   "repos": 1
+  }
+ },
+ "sample_repo_vocab": {
+  "8am-ORB-Trading-Bot": [
+   "ema",
+   "er",
+   "hma",
+   "ppo"
+  ],
+  "ADF_HurstExponent": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "AI-Gen-Xll-1.6": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "API_homework": [
+   "atr",
+   "ema",
+   "er",
+   "hma",
+   "linreg",
+   "uo",
+   "volume"
+  ],
+  "ATR-Trailing-Stop": [
+   "atr",
+   "ema",
+   "er",
+   "hma"
+  ]
+ }
+}

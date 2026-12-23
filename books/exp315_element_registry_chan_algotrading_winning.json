@@ -1,0 +1,1183 @@
+{
+ "stem": "chan_algotrading_winning",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 225,
+  "fig_pages": 55,
+  "structures": 14,
+  "ocr_covered": 55
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Wiley Trading Series | gorithmic | TRADING | WINNING STRATEGIES AND THEIR RATIONALE | +website | ERNESTP.CHAN | abcBourse.ir | @abcBourse_ir",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "BOX 1.1(Continued | 口 | Apnis aun p  pFaeany upon adus | 142000 | OPENMARKET | ogAng | Buy Trade | nuwtd/asn | uaic | euBIs oN | je8is 0N 279 | euaic | No Signal | jeuBisON | SON | ON | No | 32.23 | 34.21 | LS'00 | 34.97 | LE'66 | 34.14 | EO'SE | 31.28 |  15 min chg | 9up uw 0E  | 27 | 00'001 | 9yp uwt  | Suo uw S  | B uw OT  | SuAep T  | BACKTESTINGANDAUTOMATEDEXECUTION | 00900'0 | 00500'0 | 000000 | OE000 | 0OT000 | 0000°0 | 0.00100 | Adr/asn | 1.235168/13/201211:00:59AM | 田 | Screenshot of FXone. | Pis/a3 | EUR/USDAsk | 1.237 | EZ\" | SEZ'T | 1.234 | EEZ'T | 18 | 19202 | 222324 | 125 26 22 28 12 30 | X口 | 157 04. 0 | 09725 2↓ | 328 | Ana | GBP/USD | auoxadu | Adrasn | FIGURE 1.1 | 2.4 | 10 | IPS | MO7 | 1108 | 118 | abcBourse.ir | @abcBourse_ir",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55,
+   "raster": 4,
+   "structures": [],
+   "fig_ocr": "KEY POINTS | ·Backtesting is useless if it is not predictive of future performance of a | strategy, but pitfalls in backtesting will decrease its predictive power. | · Eliminating pitfalls: | ·A platform that uses the same program for both backtesting and live | executionscaneliminatelook-ahead bias. | all good practices for reducing data-snooping bias, but none is more | definitive than walk-forward testing. | ·Simple models are a simple cure for data-snooping bias. | ·“Why did my model generate a'short' signal for THQl on 2012/7/9? Oh, | that'sbecauseI forgot to adjust its historical prices for a 1:10reverse | stock split!\" | ·“Did your model just buy the stock CMC? Are you sure it didn't forget to | · \"I see that your model is long only. Did you make sure your data don't | havesurvivorshipbias?\" | · “The backtest of your mean-reverting stock-trading model using closing | prices is exc",
+   "torch_tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 56,
+   "raster": 4,
+   "structures": [],
+   "fig_ocr": "10 percent and is statistically significant to within 1 percent?\" Alternative | answer: \"lt means by randomizing the entry dates of my trades, there is | only1 in100randompermutationswhere theAPR isequal toor greater | than 10 percent.\" | ·Whichbacktestplatformtopick? | but I don't know how to program. What trading platform should I use?\" | Pick an institutional special-purpose platform like Deltix, QuantHouse, | Progress Apama, or RTD Tango. | ·“I am an experienced, discretionary, independent trader, and I want to | automate my strategies. What trading platform should I use?\" Pick a retail | special-purpose platform like MetaTrader, NinjaTrader, Trading Blox, Or | TradeStation. | ·\"l am a quant who is great with strategy research using MATLAB. | exchangeapi.com's quant2ib APl for Interactive Brokers, quant2tt for | Trading Technologies, www.pracplay.com for other brokers, or MATFIX for ",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "1500 | 1400 | WaterLevel | 1300 | YearlyMinimum | 1200 | 1100 | 1000 | 900 | 600 | 700 | 800 | 900 | 1000 | 1100 | 1200 | 1300 | Year | FIGURE 2.1MinimumWaterLevels of theNileRiver,622-1284AD | 40 | ALGORITHMICTRADING | prices series that are stationary. By prefabricated I meant those price series | that represent assets traded in the public exchanges or markets. | Fortunately, we can manufacture many more mean-reverting price series | than there are traded assets because we can often combine two or more | individual price series that are not mean reverting into a portfolio whose | net market value (i.e., price) is mean reverting. Those price series that can | be combined this way are called cointegrating, and we will describe the | statistical tests (CADF test and Johansen test) for cointegration, too. Also, | as a by-product of the Johansen test, we can determine the exact weightings |",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 71,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 87,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 91,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      109.7,
+      448.6,
+      322.4,
+      518.4
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "F | 1-p | p | FIGURE3.4 | TwoPossiblePathsofMean",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 98,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 99,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      147.1,
+      545.0,
+      326.1,
+      585.0
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ny1,u(t)(t + 1) + n2y2,u (t)(t + 1) | +1)== | [nl y1,u(t) +|n2l y2,u(t)",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 139,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 145,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 146,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 147,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 148,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 149,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 163,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 176,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      447.4,
+      390.0,
+      597.1
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "entry trades as they occur at today's market open. | BOX7.1 | FunctionforRetrievingEarningsCalendarfromearnings.com | s | thecorrespondingstockhasanearningsannouncementaftertheprevious | day's 4:00 p.m.ET (U.S.market closing time)and before today's 9:30 A.m.ET | yyyymmddformat. | function[earnann]=.. | parseEarningsCalendarFromEarningsDotCom(prevDate,.. | todayDate,allsyms)",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 177,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      33.0,
+      90.0,
+      582.1
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "continued | ea | pr | BOX 7.1 | to | xd | to | pr | to | pa | pa | sy | ti | sy | ti | as | is | pa | is | sy | 王] | ea | pa",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 178,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      33.0,
+      390.0,
+      297.0
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "symA=regexp(todayEarningsFile, patternSym ，'tokens'）; | BOX 7.1 (Continued | timeA=regexp(todayEarningsFile, patternTodayDateTime, . | `tokens'）; | symsA=[symA{:}]; | timeA=[timeA{:}]; | symsA=symsA(1:length(timeA)); | assert(length(symsA)==length(timeA)); | isBMO=~cellfun(^isempty'， regexp(timeA, ‘BMO')); | patternAM='[]+\\d:\\d\\d[ ]+AM';% e.g.′8:0o AM' | isBMO2=~cellfun(`isempty'，regexp(timeA, patternAM)）; | SymsA=symsA(isBMO | isBMO2) ; | [foo， idxA， idxALL]=intersect(symsA， allsyms）; | earnann(idxALL)=l; | end | We need to call this | nrogram | 1 for each day in the backtest for the PEAD",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 179,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 180
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      109.5,
+      448.8,
+      305.1,
+      549.2
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "BestAsk | 1tick | S | >2ticks | B | 1tick | S | BestBid | 7.3 | TickingStrategy.The original spread mustbe greater thar",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185
+  },
+  {
+   "p": 186,
+   "raster": 3,
+   "structures": [
+    {
+     "bbox": [
+      42.1,
+      249.1,
+      390.0,
+      585.5
+     ],
+     "n_prims": 41,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "KEYPOINTS | ·Intraday momentum strategies do not suffer from many of the | disadvantages of interday momentum strategies, but they retain some key | 8 | advantages. | ·“Breakout”\" momentum strategies involve a price exceeding a trading range. | and currencies. | ·Breakout momentum may be caused by the triggering of stop orders. | ·Many kinds of corporate and macroeconomic news induce short-term price | momentum. | ·Index composition changes induce momentum in stocks that are added to | or deleted from the index. | previous close. | bid and ask sizes, an imbalance that is sometimes artificially created by the | high-frequencytradersthemselves. | stopordersthat typicallypopulateroundnumbers near thecurrent market | price.",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 187
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191
+  },
+  {
+   "p": 192,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      418.6,
+      390.0,
+      539.4
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ALGOR | completecodeisinmonteCarloOptimLeverage.m.) | BOX8.1 | We assume that the strategy daily returns are contained in the Nx1 array | ret.WewillusethefirstfourmomentsofrettogenerateaPearsonsystem | distribution，fromwhichanynumberofsimulatedreturnsret_simcanbe | generated. | moments={mean(ret），std(ret），skewmess(ret），kurtosis(ret）}; | [ret_sim,type]=pearsrnd(moments{:}，1ooooo，1）; | Inthe code,ret contains the daily returnsfrom thebacktest of the strat-",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 195,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      113.6,
+      390.0,
+      210.4
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      36.0,
+      269.9,
+      390.0,
+      379.7
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "function with leverage f and a return series R as inputs. | BOX8.2 | An inline function for calculating the compounded growthratebased on | leveragefandreturnperbarofR. | g=inline（`sum(log(l+f*R))/length(R)'，`f'，`R'）; | Plotting g(f)for f=0 tof=23reveals that g(f)does in fact have a maxi- /// optimal f of 19, strikingly close to the Kelly's optimal f of 18.4! | BOX8.3 | Finding the minimum of the negative of the growthrate based on leverage | fand the simulatedreturnsret_sim(sameasfindingthemaximumof the | positivegrowthrate). | minusGsim=@(f）-g(f，ret_sim）; | optimalF=fminbnd(minusGsim，0，24）; | Of course,if you run this program with a different random seed and",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 196,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      467.6,
+      390.0,
+      584.4
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "returns ret instead of the simulated returns ret_sim. | BOX8.4 | Findingtheminimumofthenegativeofthegrowthratebasedonleveragef | andthehistoricalreturnsret. | minusG=@（f）-g（f，ret）; | optimalF=fminbnd(minusG，0，21）; | weobtaintheoptimalfof18.4,whichisagainthesameastheKellyoptimal f.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 197,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      330.1,
+      390.0,
+      424.9
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "notexactlyreproducible.) | BOX8.5 | tocomputemaximumdrawdownswithdifferentleveragesonthesame | simulatedreturnsseriesret_sim. | maxDD=calculateMaxDD(cumprod(1+optimalF/7*ret_sim)-1）; | Of course, setting the leverage equal to this upper bound will only pre-",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      36.0,
+      402.9,
+      390.0,
+      596.7
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "BOX 8.6 | ComputingGrowthRateUsingCPPI | Assumethereturnseriesisret_simandtheoptimal leverageisoptimalF,both | frompreviouscalculations.Alsoassumethemaximumdrawdownallowedis | -D = -0.5. | g_cppi=0; | drawdown=0; | D=0.5; | for t=1:length(ret_sim) | g_cppi=g_cppi+log(1+ ret_sim (t)*D*optimalF*(1+drawdown)）; | drawdown=min(0，(1+drawdown)*(1+ ret_sim (t)）-1); | end | g_cppi=g_cppi/length(ret_sim);",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203
+  },
+  {
+   "p": 204,
+   "raster": 3,
+   "structures": [
+    {
+     "bbox": [
+      42.1,
+      168.6,
+      390.0,
+      592.6
+     ],
+     "n_prims": 49,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "KEY POINTS | ·Maximization of long-term growth rate: | consider using thehalf-Kelly optimal leverage. | simulations to optimize the growth rate instead of relying on Kelly's | formula. | ·Keeping data-snooping bias in mind, sometimes you can just directly | optimize the leverage based on your backtest returns' compounded | 6 | growth rate. | ·Do you want to ensure that your drawdown will not exceed a preset | maximum,yetenjoythehighestpossiblegrowthrate?Useconstant | proportion portfolio insurance. | ·Stop loss: | ·Stoplosswillusually lower thebacktestperformanceof mean-reverting | strategiesbecauseofsurvivorshipbias,butitcanpreventblackswan | events. | ·Stop loss for mean-reverting strategies should be set so that they are | nevertriggeredinbacktests. | · Stop loss for momentum strategies forms a natural and logical part of | such strategies. | ·Risk indicators: | possible leading indic",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219
+  },
+  {
+   "p": 220
+  },
+  {
+   "p": 221
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

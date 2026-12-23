@@ -1,0 +1,35 @@
+{
+ "experiment": "exp245g-bridge3 GREEN_CAP_DDPAUSE (r3-dd dedicated add-on bridge)",
+ "surgery": "green_cap_ddpause X: capture paused while equity < peak*(1-X); 0=off",
+ "results": {
+  "vix+pause05": {
+   "teny": 19174.59,
+   "delta": 1062.33,
+   "pre_d": 727,
+   "post_d": 335,
+   "dd": -811.5,
+   "captures_paused": 5,
+   "note": "pause removed LOSING captures (net up +338) and dd -1084 -> -811.5, base se sirf 18.19 door"
+  },
+  "fear+pause05": {
+   "teny": 19192.32,
+   "delta": 1080.06,
+   "dd": -1429.78,
+   "note": "identical to no-pause - fear captures kabhi drawdown me nahi hue"
+  },
+  "fear+pause10": {
+   "teny": 19192.32,
+   "dd": -1429.78,
+   "note": "same - zero pause events"
+  }
+ },
+ "rules": {
+  "r1": "PASS",
+  "r2": "PASS both eras",
+  "r4": "PASS official EXACT",
+  "r3": "STILL FAIL -811.5 vs -793.31 (18.19 gap, asymptote holds)",
+  "r6": "FAIL vix density (0.85/chunk T7-wall); fear density OK but dd wall"
+ },
+ "verdict": "NO BAKE - dd asymptote ne pause-bridge ko bhi cross nahi hone diya (18.19 gap bacha); r3+r6 dono walls ab teeno dedicated bridges (size/pause/mode) se measured-closed",
+ "baseline": "UNTOUCHED"
+}

@@ -1,0 +1,46 @@
+{
+ "experiment": "exp245g-bridge GREEN_CAP_MODE refinement (era-flip cause apply)",
+ "cause_applied": "era-flip culprit = capture on normal days (pd 0..+1: pre +3788 post -1306); forensic separator = fear-days (vix-spike 104t +717 both-era / pd<-1 276t +358 post +318)",
+ "surgery": "green_cap_mode OV: vix | pddn (pdchg <= -1) | fear (either); default empty = plain",
+ "official": {
+  "vix": "EXACT (0 fires)",
+  "pddn": 6990.79,
+  "fear": 6990.79,
+  "base": 5812.0
+ },
+ "teny": {
+  "vix": {
+   "net": 18112.26,
+   "delta": 0.0,
+   "pre": 7878.37,
+   "post": 10233.89,
+   "dd": -793.31,
+   "note": "EXACT - VIX_BLOCK gate vetoes capture on vix days (dead-on-arrival)"
+  },
+  "pddn": {
+   "net": 19011.42,
+   "delta": 899.16,
+   "pre": 9075.0,
+   "post": 9937.0,
+   "dd": -1238.76
+  },
+  "fear": {
+   "net": 19011.42,
+   "delta": 899.16,
+   "pre": 9075.0,
+   "post": 9937.0,
+   "dd": -1238.76,
+   "note": "= pddn (vix component dead)"
+  }
+ },
+ "rules": {
+  "r1": "PASS pddn/fear (+899)",
+  "r2": "FAIL (post -297 worse)",
+  "r3": "FAIL (dd -1239 vs -793)",
+  "r4": "PASS official",
+  "r6": "borderline (773t, ~6.4/chunk)"
+ },
+ "cause_of_fail": "forensic estimate (post +318) honest engine run me survive nahi hua: (1) vix subset VIX_BLOCK se vetoed, (2) gate vetoes + balance-path effects capture pnl ko badalte hain, (3) capture-candidate identification approximate tha; post-era residual -297 + dd -1239 = same asymptote wall (size-lever se bhi cross nahi hota, exp245g-apply proof)",
+ "verdict": "NO BAKE - refinement-bridge measured, r2+r3 structural; green-capture family FULLY CLOSED (plain/size/mode teeno refinements)",
+ "baseline": "UNTOUCHED"
+}

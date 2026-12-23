@@ -1,0 +1,153 @@
+atom,videos,status
+candle,356,TESTED ❌ exp398
+support,229,TESTED ❌ exp405
+breakout,204,TESTED ❌ exp395/398
+resistance,137,TESTED ❌ exp405
+premium,106,options-only (chains gone) n/a
+liquidity,86,TESTED ❌ exp398
+gap up,77,TESTED ❌ exp398
+demand,62,TESTED ❌ exp404
+gap down,59,TESTED ❌ exp398
+supply,56,TESTED ❌ exp405
+straddle,55,options-only (chains gone) n/a
+vwap,44,TESTED ❌ exp398
+rsi,43,TESTED ❌ exp395 mega-grid
+delta,42,options-only (chains gone) n/a
+strangle,33,options-only (chains gone) n/a
+otm,25,options-only (chains gone) n/a
+atm,23,options-only (chains gone) n/a
+50%,19,param variant — mega-grid covered
+imbalance,19,TESTED ❌ exp398
+fair value,18,TESTED ❌ exp398
+hammer,16,TESTED ❌ exp398
+doji,16,TESTED ❌ exp398
+engulfing,14,TESTED ❌ exp398
+macd,14,TESTED ❌ exp395 mega-grid
+lower low,10,TESTED ❌ breakout family
+super trend,9,concept/education — mechanical nahi (honest n/a)
+pivot,9,options-only (chains gone) n/a
+open interest,8,options-only (chains gone) n/a
+supertrend,8,TESTED ❌ exp404
+trendline,8,TESTED ❌ n/a (subjective)
+iron condor,8,options-only (chains gone) n/a
+20 ema,8,TESTED ❌ exp404
+break down,7,TESTED ❌ breakout family
+5 ema,7,TESTED ❌ exp404
+50 ema,6,TESTED ❌ exp404
+15%,6,param variant — mega-grid covered
+25%,6,param variant — mega-grid covered
+3:15,6,options-only (chains gone) n/a
+itm,5,options-only (chains gone) n/a
+100 point,5,param variant — mega-grid covered
+90%,5,param variant — mega-grid covered
+30%,5,param variant — mega-grid covered
+higher high,5,TESTED ❌ breakout family
+20 sma,4,TESTED ❌ exp395/404
+inside bar,4,concept/education — mechanical nahi (honest n/a)
+200 ema,4,TESTED ❌ exp404
+100%,3,param variant — mega-grid covered
+20%,3,param variant — mega-grid covered
+5ema,3,TESTED ❌ exp404
+9:20,3,options-only (chains gone) n/a
+80%,3,param variant — mega-grid covered
+10%,3,param variant — mega-grid covered
+10 point,3,param variant — mega-grid covered
+150 point,2,param variant — mega-grid covered
+opening high,2,concept/education — mechanical nahi (honest n/a)
+bollinger,2,TESTED ❌ exp391/396
+000 point,2,param variant — mega-grid covered
+500 point,2,param variant — mega-grid covered
+60 point,2,param variant — mega-grid covered
+3:30,2,concept/education — mechanical nahi (honest n/a)
+2 level,2,param variant — mega-grid covered
+iron fly,2,options-only (chains gone) n/a
+70 point,2,param variant — mega-grid covered
+14%,2,param variant — mega-grid covered
+9:45,2,concept/education — mechanical nahi (honest n/a)
+200 sma,2,TESTED ❌ exp395/404
+order block,2,TESTED ❌ exp398
+16%,2,param variant — mega-grid covered
+cpr,2,TESTED ❌ exp399b
+65%,2,param variant — mega-grid covered
+200 level,2,param variant — mega-grid covered
+theta decay,2,options-only (chains gone) n/a
+opening range,2,TESTED ❌ exp398
+5000 level,1,param variant — mega-grid covered
+450 point,1,param variant — mega-grid covered
+10:00,1,concept/education — mechanical nahi (honest n/a)
+96%,1,param variant — mega-grid covered
+91%,1,param variant — mega-grid covered
+3000 level,1,param variant — mega-grid covered
+78 level,1,param variant — mega-grid covered
+78%,1,param variant — mega-grid covered
+780 above,1,concept/education — mechanical nahi (honest n/a)
+2000 point,1,param variant — mega-grid covered
+120 point,1,param variant — mega-grid covered
+950 level,1,param variant — mega-grid covered
+000 level,1,param variant — mega-grid covered
+9 ema,1,TESTED ❌ exp404
+700 level,1,param variant — mega-grid covered
+155 level,1,param variant — mega-grid covered
+95%,1,param variant — mega-grid covered
+800 level,1,param variant — mega-grid covered
+80 point,1,param variant — mega-grid covered
+1 point,1,param variant — mega-grid covered
+220 point,1,param variant — mega-grid covered
+3 ema,1,TESTED ❌ exp404
+30 ema,1,TESTED ❌ exp404
+63%,1,param variant — mega-grid covered
+66%,1,param variant — mega-grid covered
+100 ema,1,TESTED ❌ exp404
+25 level,1,param variant — mega-grid covered
+160 level,1,param variant — mega-grid covered
+100 sma,1,TESTED ❌ exp395/404
+fvg,1,TESTED ❌ exp398
+4100 level,1,param variant — mega-grid covered
+1200 level,1,param variant — mega-grid covered
+4000 level,1,param variant — mega-grid covered
+pdl,1,concept/education — mechanical nahi (honest n/a)
+800 point,1,param variant — mega-grid covered
+750 pts,1,concept/education — mechanical nahi (honest n/a)
+93%,1,param variant — mega-grid covered
+200 point,1,param variant — mega-grid covered
+40 point,1,param variant — mega-grid covered
+sma 21,1,TESTED ❌ exp395/404
+88%,1,param variant — mega-grid covered
+140 point,1,param variant — mega-grid covered
+106 level,1,param variant — mega-grid covered
+previous day high,1,TESTED ❌ exp405
+25 point,1,param variant — mega-grid covered
+39%,1,param variant — mega-grid covered
+911 level,1,param variant — mega-grid covered
+92%,1,param variant — mega-grid covered
+85%,1,param variant — mega-grid covered
+10 ema,1,TESTED ❌ exp404
+50 above,1,concept/education — mechanical nahi (honest n/a)
+2400 level,1,param variant — mega-grid covered
+pcr,1,options-only (chains gone) n/a
+206 level,1,param variant — mega-grid covered
+12%,1,param variant — mega-grid covered
+23%,1,param variant — mega-grid covered
+50 point,1,param variant — mega-grid covered
+666 level,1,param variant — mega-grid covered
+20 point,1,param variant — mega-grid covered
+6 point,1,param variant — mega-grid covered
+22%,1,param variant — mega-grid covered
+34%,1,param variant — mega-grid covered
+28%,1,param variant — mega-grid covered
+640 level,1,param variant — mega-grid covered
+1920 above,1,concept/education — mechanical nahi (honest n/a)
+300 point,1,param variant — mega-grid covered
+previous day low,1,TESTED ❌ exp405
+15 point,1,param variant — mega-grid covered
+9:30,1,concept/education — mechanical nahi (honest n/a)
+25000 level,1,param variant — mega-grid covered
+15 ema,1,TESTED ❌ exp404
+4290 level,1,param variant — mega-grid covered
+29%,1,param variant — mega-grid covered
+opening candle,1,TESTED ❌ exp398
+35%,1,param variant — mega-grid covered
+233 level,1,param variant — mega-grid covered
+60560 level,1,param variant — mega-grid covered
+90 ema,1,TESTED ❌ exp404
+70%,1,param variant — mega-grid covered

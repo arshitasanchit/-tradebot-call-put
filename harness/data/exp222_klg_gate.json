@@ -1,0 +1,40 @@
+{
+ "step": "exp222 kylegraupe independent-series GEX sign-gate robustness",
+ "ref": "base 717t +9093.68 pre+3609 post+5484; dudesurfin short 6170.01 / long 8025.28 NO BRIDGE",
+ "validation": {
+  "overlap_days": 757,
+  "first": "2020-01-02",
+  "last": "2022-12-30",
+  "pearson": 0.9999,
+  "spearman": 0.9959,
+  "sign_agree_pct": 99.7,
+  "klg_long": 418,
+  "staged_long": 416
+ },
+ "runs": {
+  "klg_block_short": {
+   "tag": "e222_klg_block_short",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 626,
+   "net": 9938.54,
+   "era": {
+    "pre2022": 3645.96,
+    "post2022": 6292.58
+   },
+   "worst_chunk_dd": -1087.65
+  },
+  "klg_block_long": {
+   "tag": "e222_klg_block_long",
+   "chunks": 120,
+   "errors": 0,
+   "trades": 579,
+   "net": 9090.85,
+   "era": {
+    "pre2022": 1521.5,
+    "post2022": 7569.35
+   },
+   "worst_chunk_dd": -881.68
+  }
+ }
+}

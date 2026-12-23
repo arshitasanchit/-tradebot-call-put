@@ -1,0 +1,28 @@
+{
+ "entry_context_cells": {
+  "call_freshhi": {
+   "n": 475,
+   "sum": 348.2,
+   "z": 0.57,
+   "note": "calls at fresh highs FINE - engine exit fast enough, no block"
+  },
+  "put_freshhi": {
+   "n": 88,
+   "sum": -719.94,
+   "z": -0.8,
+   "era": "-1.52/+0.73",
+   "note": "direction sahi (fade pe put weak) par GATE FAIL"
+  },
+  "put_mid": {
+   "n": 1280,
+   "sum": 23639.2,
+   "z": 3.83
+  },
+  "call_nearhi": {
+   "n": 293,
+   "sum": -34.6,
+   "z": -0.15
+  }
+ },
+ "verdict": "ENTRY-CONTEXT corner bhi SIGMA-GATE FAIL (put-freshhi z-0.80, era-mixed). Deep-seekh family (exp283-291b) ab poora: exit-side 2/2 dead, entry-context 2/2 dead. Seekhs = shields/validations, switches nahi."
+}

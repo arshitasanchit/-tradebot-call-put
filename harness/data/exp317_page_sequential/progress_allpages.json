@@ -1,0 +1,37 @@
+{
+ "exp": "exp317 v2",
+ "round": "ALL-PAGE SEQUENTIAL BAKE (36,708 pages, har line + figures/structures, fresh tests)",
+ "queue": "ALL 36,708 pages (incl. dups, no filter)",
+ "coverage_elements": {
+  "written lines": "fulltext prose har line",
+  "figure/graph OCR lines": "fig_ocr har line",
+  "structures": "bars/grids/curves/axes census-recorded",
+  "photos/raster": "raster count recorded"
+ },
+ "progress": {
+  "pages_done": 180,
+  "total": 36708,
+  "line_verdicts": {
+   "DOCTRINE": 571,
+   "ENGINE-TESTABLE": 8
+  },
+  "fresh_engine_tests": {
+   "after_loss_mult:NO-BAKE (no be": 5,
+   "dd_size_ladder:NO-BAKE (no be": 3
+  },
+  "candidates_10y": 0
+ },
+ "tests_so_far": [
+  {
+   "knob": "after_loss_mult",
+   "verdict": "NO-BAKE (no be",
+   "count": 5
+  },
+  {
+   "knob": "dd_size_ladder",
+   "verdict": "NO-BAKE (no be",
+   "count": 3
+  }
+ ],
+ "baseline": "101t +6203.68 / 59.4% / -217.42 UNTOUCHED"
+}

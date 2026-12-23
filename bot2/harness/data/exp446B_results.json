@@ -1,0 +1,28 @@
+{
+ "base": {
+  "n": 210,
+  "mean": 1537.7,
+  "total": 322909.0
+ },
+ "R2_crashfade": {
+  "trig_n": 1,
+  "trig_mean": 5373.2,
+  "nont_n": 209,
+  "nont_mean": 1519.3,
+  "delta": 3853.9
+ },
+ "R3_upgap": {
+  "trig_n": 2,
+  "trig_mean": -192.0,
+  "nont_n": 208,
+  "nont_mean": 1554.3,
+  "delta": -1746.3
+ },
+ "R8_round_near": {
+  "trig_n": 155,
+  "trig_mean": 1807.1,
+  "nont_n": 55,
+  "nont_mean": 778.3,
+  "delta": 1028.7
+ }
+}

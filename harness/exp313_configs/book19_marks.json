@@ -1,0 +1,166 @@
+{
+ "stem": "market_cycle",
+ "artifact": "pagemap_book19_marks",
+ "book": "BOOK#19 Mastering the Market Cycle - Howard Marks (2018)",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book19_marks",
+ "pages_total": 176,
+ "note": "PDF page = fulltext ===PAGE n=== (books/market_cycle_fulltext.txt); text extraction is space-light but readable.",
+ "chapters": {
+  "front": [
+   1,
+   9
+  ],
+  "I-study": [
+   10,
+   16
+  ],
+  "II-nature": [
+   17,
+   24
+  ],
+  "III-regularity": [
+   25,
+   28
+  ],
+  "IV-economic": [
+   29,
+   39
+  ],
+  "V-govt": [
+   40,
+   42
+  ],
+  "VI-profits": [
+   43,
+   46
+  ],
+  "VII-psychology": [
+   47,
+   56
+  ],
+  "VIII-risk": [
+   57,
+   75
+  ],
+  "IX-credit": [
+   76,
+   87
+  ],
+  "X-distressed": [
+   88,
+   91
+  ],
+  "XI-realestate": [
+   92,
+   98
+  ],
+  "XII-together": [
+   99,
+   110
+  ],
+  "XIII-cope": [
+   111,
+   129
+  ],
+  "XIV-positioning": [
+   130,
+   140
+  ],
+  "XV-limits": [
+   141,
+   144
+  ],
+  "XVI-success": [
+   145,
+   151
+  ],
+  "XVII-future": [
+   152,
+   156
+  ],
+  "XVIII-essence": [
+   157,
+   166
+  ],
+  "index": [
+   167,
+   173
+  ],
+  "about": [
+   174,
+   175
+  ],
+  "back": [
+   176,
+   176
+  ]
+ },
+ "cur": {
+  "10": [
+   "Why study cycles: the odds change as our position in the cycle changes.",
+   "CORE THESIS: cycle position shifts odds - process is probabilistic timing.",
+   "direction"
+  ],
+  "12": [
+   "risk says we don't know what's going to happen.",
+   "Risk = unknowability of future events, not volatility per se.",
+   "protect"
+  ],
+  "23": [
+   "Cycles' clout is heightened by the inability of investors to remember.",
+   "Memory failure amplifies cycles - recency bias engine.",
+   "protect"
+  ],
+  "47": [
+   "VII The Pendulum of Investor Psychology.",
+   "Psychology pendulum: fear<->greed swings drive overshoot.",
+   "direction"
+  ],
+  "57": [
+   "VIII The Cycle in Attitudes toward Risk.",
+   "Risk appetite cycle: capitulation at lows, euphoria at highs.",
+   "direction"
+  ],
+  "71": [
+   "The less prudence with which others conduct their affairs...",
+   "KEY CONTRARIAN SIGNAL: others' recklessness = your danger; others' fear = opportunity.",
+   "direction"
+  ],
+  "76": [
+   "IX The Credit Cycle - superior investing.",
+   "Credit cycle: window open -> overbuilding -> window slams shut.",
+   "direction"
+  ],
+  "85": [
+   "The bottom line is the willingness of potential providers of capital.",
+   "Capital-provider willingness is the single best cycle gauge.",
+   "direction"
+  ],
+  "98": [
+   "There is a myth that real-estate values only go up.",
+   "Real-estate 'always up' myth debunked - supply cycles dominate.",
+   "protect"
+  ],
+  "106": [
+   "Investors should forget about missing opportunity...",
+   "FOHO warning: fear of hinting opportunity causes the worst buys.",
+   "protect"
+  ],
+  "113": [
+   "It's not what you buy that determines your results, it's when you buy.",
+   "Timing-of-entry dominates selection in cycle returns.",
+   "direction"
+  ],
+  "124": [
+   "suicidal thinking - the key to profiting lay in recognizing...",
+   "Cycle extremes = recognizing others' suicidal euphoria/despair.",
+   "direction"
+  ],
+  "155": [
+   "Cycles will never stop occurring.",
+   "Permanence: cycle rule set never expires; only participants change.",
+   "direction"
+  ]
+ }
+}

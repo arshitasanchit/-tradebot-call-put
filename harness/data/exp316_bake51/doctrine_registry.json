@@ -1,0 +1,54 @@
+{
+ "exp": "exp316",
+ "round": "BAKE #51 OFFICIAL DOCTRINE REGISTRY (user go)",
+ "engine_bakes": {
+  "total": 51,
+  "engine_baked": 50,
+  "active": 48,
+  "new_this_campaign": 0,
+  "note": "BAKE #51 = zero new engine bake (sab candidates gauntlet-se killed)"
+ },
+ "doctrine_registry": [
+  {
+   "id": "DOC-K3",
+   "source": "Kaufman p1288 (exp314)",
+   "rule": "favorable-shock cap <=30%: grid-pick jo family-avg se >30% upar ho = shock-suspect; expectation = avg-of-tests, peak nahi",
+   "where": "bake-bar step 3",
+   "status": "ADOPTED (permanent)"
+  },
+  {
+   "id": "DOC-K4",
+   "source": "Kaufman p1258 (exp314)",
+   "rule": "dd neighbor-MAX: param selection me isolated-peak reject; neighborhood-max robust point pick (exp311 plateau monitor formalized)",
+   "where": "bake-bar step 3",
+   "status": "ADOPTED (permanent; pehla use: ts15 kill exp316 W3)"
+  },
+  {
+   "id": "DOC-K6",
+   "source": "Kaufman p1306 (exp314)",
+   "rule": "filter-robustness: candidate advance se pehle >=2 independent confirmations",
+   "where": "bake-bar step 1",
+   "status": "ADOPTED (permanent)"
+  },
+  {
+   "id": "DOC-K8",
+   "source": "Kaufman p1428-31 (exp314)",
+   "rule": "loss-envelope monitor: baseline 60W/101 (z=1.89, chi2=3.57<3.84); 6+ consecutive losses = regime-alarm -> size pause",
+   "where": "live monitor (engine-neutral)",
+   "status": "ADOPTED (monitor)"
+  },
+  {
+   "id": "DOC-VR25",
+   "source": "risk-mult family screen (exp316 W4)",
+   "rule": "vol_rising_mult 2.5 dono-era positive-par-thin (10y +221/0.87%, same 4322t, worst-chunk dd -948 vs -938); official dd bar fail -> MONITOR, revisit only naye evidence par",
+   "where": "monitor ledger",
+   "status": "RECORDED (no-bake)"
+  }
+ ],
+ "verification": {
+  "tests": "130/130 PASS post-hooks (pytest tests/)",
+  "baseline_official": "101t +6203.68 / 59.4% / -217.42 EXACT x3",
+  "baseline_10y": "+25538.47 / 4322t / 120 chunks"
+ },
+ "hooks_added": "exp189_batch.py: k2_ladder / k9_tp1 / k10_var_th(+time) default-off EXACT-safe (future screens free)"
+}

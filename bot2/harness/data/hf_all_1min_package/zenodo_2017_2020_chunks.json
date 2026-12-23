@@ -1,0 +1,41 @@
+{
+  "source_file": "Nifty Options Data.zip",
+  "source_bytes": 311874449,
+  "source_sha256": "5d2e79dc4a3a58f5091c0950221a370f0ec68117295e0c95bb0986d66e032722",
+  "chunk_size": 70000000,
+  "part_count": 5,
+  "format": "raw-zip-chunks-v1",
+  "restore": "Concatenate parts in ascending numeric order to restore Nifty Options Data.zip; verify source SHA256, then extract the ZIP.",
+  "parts": [
+    {
+      "file": "zenodo_2017_2020_part_000.bin",
+      "offset": 0,
+      "bytes": 70000000,
+      "sha256": "f9b8513a08197a53eebf94d8a127372ad5cec2165f46fa2d0e07abfda3394be1"
+    },
+    {
+      "file": "zenodo_2017_2020_part_001.bin",
+      "offset": 70000000,
+      "bytes": 70000000,
+      "sha256": "aadafb23c712732fcf65b89d04a76226a0c21a10e463b58cabaa6d68c0be3090"
+    },
+    {
+      "file": "zenodo_2017_2020_part_002.bin",
+      "offset": 140000000,
+      "bytes": 70000000,
+      "sha256": "64ea3fec14ab5779520b966bdf5837e3c774b100541274bcee6de7fcd1a9ca31"
+    },
+    {
+      "file": "zenodo_2017_2020_part_003.bin",
+      "offset": 210000000,
+      "bytes": 70000000,
+      "sha256": "02e43a15004c05a2974fee611e5c7de640224800a87356729af586d3b268c244"
+    },
+    {
+      "file": "zenodo_2017_2020_part_004.bin",
+      "offset": 280000000,
+      "bytes": 31874449,
+      "sha256": "3cf15966b9a35f9ce9b18087740f4834bdf834a9d7ccdcc2381f7317328d22b7"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+ "round": "exp231 ANDHA LOSS FORENSICS \u2014 har ek losing trade individually classified (zero skipped)",
+ "total_trades": 23442,
+ "losing_trades": 11624,
+ "per_trade_file": "harness/data/exp231_andha_losses_every_trade.csv",
+ "cause_families": {
+  "SL-gap-through": {
+   "n": 17,
+   "net": -709.21,
+   "era_pre": -601.48,
+   "era_post": -107.73
+  },
+  "SL-standard": {
+   "n": 17,
+   "net": -481.29,
+   "era_pre": -309.62,
+   "era_post": -171.67
+  },
+  "time-stop-bleed": {
+   "n": 11590,
+   "net": -26900.74,
+   "era_pre": -12757.38,
+   "era_post": -14143.36
+  }
+ },
+ "losses_by_year": {
+  "2016": {
+   "n": 89,
+   "net": -106.39
+  },
+  "2017": {
+   "n": 1168,
+   "net": -1246.51
+  },
+  "2018": {
+   "n": 1176,
+   "net": -2818.57
+  },
+  "2019": {
+   "n": 1129,
+   "net": -2162.18
+  },
+  "2020": {
+   "n": 1196,
+   "net": -5065.0
+  },
+  "2021": {
+   "n": 1158,
+   "net": -2269.83
+  },
+  "2022": {
+   "n": 1182,
+   "net": -4504.96
+  },
+  "2023": {
+   "n": 1168,
+   "net": -2476.22
+  },
+  "2024": {
+   "n": 1159,
+   "net": -2208.44
+  },
+  "2025": {
+   "n": 1147,
+   "net": -2905.01
+  },
+  "2026": {
+   "n": 1052,
+   "net": -2328.13
+  }
+ },
+ "losses_by_entry_hour_utc": {
+  "13": {
+   "n": 1161,
+   "net": -2996.08
+  },
+  "14": {
+   "n": 1670,
+   "net": -3905.44
+  },
+  "15": {
+   "n": 1559,
+   "net": -2979.65
+  },
+  "16": {
+   "n": 1665,
+   "net": -2865.61
+  },
+  "17": {
+   "n": 1685,
+   "net": -2876.11
+  },
+  "18": {
+   "n": 1625,
+   "net": -3960.88
+  },
+  "19": {
+   "n": 1654,
+   "net": -6124.3
+  },
+  "20": {
+   "n": 605,
+   "net": -2383.17
+  }
+ },
+ "worst_10_losses": [
+  [
+   -88.79,
+   "call",
+   "2020-03-13T19:55:00+00:00",
+   1,
+   "SL-gap-through"
+  ],
+  [
+   -56.63,
+   "call",
+   "2020-03-11T19:50:00+00:00",
+   2,
+   "SL-gap-through"
+  ],
+  [
+   -47.49,
+   "call",
+   "2020-03-06T20:30:00+00:00",
+   6,
+   "SL-gap-through"
+  ],
+  [
+   -46.66,
+   "call",
+   "2020-03-17T19:45:00+00:00",
+   3,
+   "SL-gap-through"
+  ],
+  [
+   -43.09,
+   "put",
+   "2020-03-23T19:40:00+00:00",
+   4,
+   "SL-gap-through"
+  ],
+  [
+   -42.95,
+   "put",
+   "2025-04-07T13:30:00+00:00",
+   8,
+   "SL-gap-through"
+  ],
+  [
+   -42.11,
+   "put",
+   "2020-03-12T19:55:00+00:00",
+   1,
+   "SL-gap-through"
+  ],
+  [
+   -40.47,
+   "call",
+   "2020-03-20T19:30:00+00:00",
+   13,
+   "SL-gap-through"
+  ],
+  [
+   -38.02,
+   "put",
+   "2020-03-13T18:25:00+00:00",
+   17,
+   "SL-gap-through"
+  ],
+  [
+   -35.28,
+   "put",
+   "2020-11-06T20:35:00+00:00",
+   5,
+   "SL-gap-through"
+  ]
+ ],
+ "avg_loss": -2.417,
+ "median_loss": -1.44,
+ "cause_ka_cause": [
+  "DIRECT cause: underlying 5m-bars ne entry ke against chala (adverse move) \u2014 premium model me ye exit (SL/time-stop) trigger karta hai",
+  "CAUSE-KA-CAUSE: 5m frequency space SYMMETRIC/random hai (exp228: combined -0.50) \u2014 har loss wahi noise hai jo winning side ko mirror me profit deta hai; loss = mirror-side of symmetric zero, koi hidden pocket nahi",
+  "CORE: engine frequency space me trade nahi karta isliye in losses ko selection-layer avoid karti hai (23,442 blind losses vs 522 selected trades +17,614)"
+ ]
+}

@@ -1,0 +1,2502 @@
+# exp441e topic study: risk — top 2500 knowledge sentences
+
+- [19] (wisetrader2020|NI1DgTxYq1Y) If you keep that discipline , that on the day it isn't working out, you exit with minimal loss or at cost-to-cost, and you keep doing it, then this 5:30 to 9:30 window for gold expiry, if you have the discipline of hedging, right?
+- [16] (learnwithmishan|AHF5xhr8KqY) If you look here, there is a level of 71,500 on the Sensex, so we will enter on the 3:00 PM candle where the stop loss will be 15 points, we will take a risk of 1500, and the target will be 4 to 5000 rupees.
+- [14] (wisetrader2020|oAU5kPM5UOI) If the swing doesn't come, the premium will decay, so exit with discipline using a stop loss, like if you took a trade at 500, and the swing didn't come, exit at 5,000.
+- [14] (tradehunter458|ugczxbuYMzE) Was the buy side entry taken in Ethereum at the 9:30 candle closing today correct, or did the SL hit?
+- [14] (learntradingwithkb|FZd0qmkc4Y0) So as you can see ahead, the green candle and after that, this 9:30 candle of mine hit my stop loss.
+- [14] (TradingwithGroww|PhvkL2LR0Sg) And what should be the like strike selection and risk management for expiry day buy.
+- [14] (Quantsapp|V89o2tek3RE) Now, coming to the non directional strategies for long straddles, the hedge would be to go ahead and sell the OTM calls and puts so that the theta is not getting decayed.
+- [14] (intradayartist|1NAgpf5gIOI) If I had bought an ATM option at this candle, my entire stop loss would have been hit due to premium decay during this pullback.
+- [13] (tradehunter458|imAq1GFLpFI) Brother, would a short position be created in Gold at 9:30, and if so, where should the SL be placed?
+- [13] (TradeWithVikas29|KRQbUQTBB0I) Option Chain Me IV(Implied Volatility) | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [13] (Trader_camohit|9VX9pndM3Tk) So, if you look here, when it went to 10% and your green candle entry was formed and the next green candle broke its high, you can immediately enter there and set your target with a small stop loss, and you will see that a 1:45 target is very easily visible in options.
+- [13] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, when you sell a straddle and then you hedge it with a strangle, which means that you are buying out of the money call, and you are buying out of the money put, that completes all the four legs of iron butterfly.
+- [13] (TradingwithGroww|J5mUp1bFtRU) If the stop loss is not triggered, you are going to exit your trade at the EOD at 3:15 p.m.
+- [13] (TradingwithGroww|k8BD2xBEvz4) Let's say that um now I want to buy five strikes away from the ATM um call and put uh of the monthly expiry right so basically I'm buying hedges on the monthly expiry right and if I just say that it'll go and buy this and this is a very complicated strategy Right?
+- [13] (wisetrader2020|AbnYzI8ZNHc) And the Fed minutes are at 12:30, so be careful; after closing the live stream, I will also buy some hedge calls, expecting a move downward, it should go down, the Fed minutes should also be negative.
+- [13] (traddervvipul|vvPfjhP9hCU) 3:12, buy, I will keep the buy with a 56 stop loss; as money comes in, keep booking it, then re-enter again.
+- [13] (learntradingwithkb|QCWL7iZLPXg) I always wait for the two-candle confirmation before taking a trade in 9:55, which is—I was about to say that will be covered in risk management .
+- [12] (abhayvarn|QzxhEYie3SA) What was going on here, the budget is fine, the budget came and there was high wallet for the budget, so it was a positional call, okay, it was a call with hold till expiry, so here we have given a stop loss of 47 for that day, okay its a buy.
+- [12] (POWEROFSTOCKSBySubasish|XpJ5jhRtxPc) This is getting higher, the buyer patience need to be tested If this comes, it will try to retest all the lows By this the buyer's SL is there Generally in these markets which work 24 hours or are widely traded then SL goes a lot, because everyone will know the price action It is making higher high.
+- [12] (tradehunter458|nLlemEQgHlY) I entered on the 3:30 candle, SL hit.
+- [12] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) In this case, what we are seeing, we are able to create a 50 points butterfly, but the max loss is around 798 rupees, which is slightly on a higher side, but we said, "Okay, let us try this." And this trade screenshot is taken at 9:30 a.m.
+- [12] (Trader_camohit|Lc6-bU5N9yM) The 9:15 candle might show your stop loss being hit like this.
+- [12] (SEBIRegisteredNanditaRai|TE46vids0ZU) So booked at trailing SL 165, okay, booked profit 20 points, great, riding call, SL on C2C, expecting Nifty to break day high at least once, done profit ma'am, see 24000 put option 9:15 candle explain, let me check, so currently whoever is here, right, who wants to take more targets.
+- [12] (learntradingwithkb|FZd0qmkc4Y0) The 9:30 candle hit the stop loss.
+- [12] (abhayvarn|QzxhEYie3SA) 4600 can be done, 4570 can be done, okay let's say we made our Asl, 4580 is fine, we made our SL which is 4580, passed time there and took the support which is there build up, so when 4580 we made our SL then How much profit have we protected?
+- [12] (wisetrader2020|ysO4_MaB_Us) Sell the 1630 put for tomorrow's expiry and for hedging, buy a 1590, 1600, or 1580 put, with the same number of lots, so that's put writing.
+- [11] (wisetrader2020|CU0eWQ8QbHA) Okay, if we added a 20%put to hedge a calendar long?
+- [11] (hiteshnanwanilive|Qjw13owYpZM) 56, 57, 3:10, 230, the SL hit, 15 points would have gone down, you should exit around 238.
+- [11] (SEBIRegisteredNanditaRai|RqTagQ2UrJI) So, around 24,320, if it comes, you sell puts of the same expiry —like 24,200 is currently at 43— when it comes to around 50, comfortably short it with a 10-point stop loss.
+- [11] (learntradingwithkb|wz7y9VmyQZk) Low of this candle, if its high is broken then you will take long and if you have made a low on the short side, if it breaks then you will take short and then if you are in Nifty then 10 points should be your target in the option and 10 points should be the stop loss.
+- [11] (SEBIRegisteredNanditaRai|Iu85Wpx-8cY) Thank you so much ma'am, your prediction proves that risk management and patience always give better results .
+- [11] (NiftyLivewithVivek|46R4LopXsOc) So, let me trail my SL to this candle now, because if it takes resistance and comes down from here, then our SL could be hit just by time decay during that time.
+- [11] (hiteshnanwanilive|rY27kHhOG4Q) Re-entries are generally made either after a candle close, where you take larger stop losses because the candle hasn't closed above 250 yet; or, if it goes back up by 10 points from where it hit, you buy it at a higher price when you feel it just came to trigger your stop, so then you plan a re-entry from there.
+- [11] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) Crude, the overall structure of Crude is a 'sell on rise' structure, and you...77...There is an important support at 7730, based on which there is an absorption here, so if you have taken it, no problem, you can plan with a strict stop loss.
+- [11] (hiteshnanwanilive|tYSfSe6e0Lg) 125-26 entry; stop loss and risk, since we are taking a breakout, shouldn't be more than 10 points, and we'll exit after booking 15-20 points.
+- [11] (wisetrader2020|FqnnQ44saGI) If you enter Solana futures at the right entry, hedge with Ethereum puts or Bitcoin puts, and if Solana moves with a 10-20%candle, then just ride it with a trailing stop loss.
+- [11] (SEBIRegisteredNanditaRai|RqTagQ2UrJI) Thank you so much ma'am, your prediction proves that risk management and patience always give better results.
+- [11] (TradingwithGroww|YvbX_85OtTw) So you would go short two lots of Nifty future at around 23,910 level with the initial stop loss of 24,150 level and ride the trend all the way because the trade has gone into profit in your direction and you are going to exit the trade somewhere on 21st September 9:15 a.m.
+- [11] (ThetaGainers|4QFQ3PnohEg) Today we look at Strangle the Ion Condor with Hedge How can you make it after that?
+- [11] (THEOPTIONSCHOOLofficial|x87TkGjAgTo) So, if you're a volatility trader, if you're doing calendars, if you're doing straddles, if you're doing doing strangles, then you will learn how to do risk analysis, how to do risk management, how how to do position management, and how to actually go through go through some what if scenarios.
+- [11] (SEBIRegisteredNanditaRai|oVJUpIUCRes) So, it is currently at 364, and if you have to place a stop loss for the long term, in my opinion, 310 would be a much better support, and there is a very small immediate hurdle here.
+- [11] (wisetrader2020|rcKukycnxUA) Secondly, if you maintain the same position size (100 lots each for put writing and call writing), then the put you buy is a hedging position.
+- [11] (hiteshnanwanilive|i4xPC0U52gA) 7300 If the 7300 put option closes a candle above 525, then with a 7300 put option above 525 candle closing and sustaining, you can enter with a 30-35-40 point stop loss, and you might see targets up to 600 in Sensex.
+- [11] (BeingTraderOfficial|xqKaio3m2Cc) For now, I'll simply hold by setting the trailing stop loss above this candle, because, look, it's 2:00 PM , I need to exit the position quickly, brother.
+- [11] (TradingwithGroww|YvbX_85OtTw) If I sell 10 lots of straddle or strangle, I'm going to buy 12 lots of hedges, not just 10 lots.
+- [11] (TRADINGCAFEINDIA|ON_Og_6q48Q) Whenever the market is about to go to an expansion zone, there you can do long iron condors or or long straddles and hedge them from far options.
+- [11] (tradehunter458|O_Ki908OHww) At the 8:30 candle closing, there was a crossover, then a pullback, and the 9:00 o'clock candle hit your SL.
+- [11] (tradehunter458|b2G6RV4sC_U) I use the 9:15 AM setup, sir, but my SL gets hit often; avoid the 15 EMA, use 21 instead.
+- [11] (abhayvarn|4oVRRVhoEUs) It has been engulfed in a way, it has eaten up, okay now what is the rule of this candle that it says that where a close is happening, it is okay, where a close is happening, here you make an entry, it is okay and where this both candles Where is the low of these two candles, then keep your stop loss there.
+- [11] (tradehunter458|m418hacMvwE) Ayush bhai, morning , 7:55 AM, short BTC in 5-minute candle frame, but SL hit.
+- [11] (wisetrader2020|4sLhVZIjrlA) And...Since there is premium loss in a range-bound market with options, I have shorted in futures and hedged by buying a 2500 call for the day after tomorrow's expiry, Friday at 5:30.
+- [11] (hiteshnanwanilive|bOo7sHv2M4w) As soon as this one-minute candle closes, if it's above 400, we'll place a stop loss at 360-65 and enter this put.
+- [11] (learntradingwithkb|a2M0Sk25OuU) Reversal should be taken or he should be selling from That should be your stop loss then stop that should be your target that should be your target and the stop loss should be candle closing below 20 EMA ok same way a short scenario when to enter the trade When enter in to when the 5EMA crosses below the 20 EMA exactly that would be its open T scenario.
+- [11] (ThetaGainers|5DaOlrB0eDk) Meaning, when you buy Reliance and you bought it at ₹ 3000, and if the market, God forbid, ever drops directly from ₹ 3000 to ₹ 2000, then options were introduced to be used 'as a hedge'; so that you could buy a put on the downside to cover some of your losses and hedge your positions , so that you don't suffer a huge loss.
+- [11] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) So, if we see a structure, selling a straddle means selling a same strike call and put, and then buying out of the money hedges, buying OTM call.
+- [11] (Trader_camohit|bo1Nkmjm4sw) If, due to premium decay in the options, your stop loss gets hit—for example, let's say you placed a stop loss on this candle and the market spikes up—then your stop loss might get triggered here.
+- [11] (wisetrader2020|5YQIC_WKVlA) Must hedge because gold is also in momentum, who knows it might show 4700, so with the hedge, in case a rally comes in Ethereum, Gold, and everywhere, then some Ethereum hedge options will work out, and we will try to exit gold at cost-to-cost.
+- [11] (tradehunter458|5k9nCm5D1fg) Sir, today I took a long entry in Doge (coin) on a 5-minute timeframe at the 1:40 PM candle, and my SL was hit.
+- [11] (tradehunter458|5k9nCm5D1fg) Today, I only hit one SL on BTC of 11 USD, entered near 3:45 on a sell candle .
+- [11] (wisetrader2020|ukTzfVb_xO4) Buy 42600 call for the day after tomorrow's expiry, meaning the 18th, and hedge it with 41000 puts.
+- [11] (hiteshnanwanilive|GoQ7aF9I6Jg) I still want the market to exit, I will keep this in your stop loss from here, the put of 84600 from 140 to 400 150, it is difficult to come first, there will be a breakout of 400, after the out the first target will be 440 450 400, it is very difficult to take a breakout of puts as well and I am taking a breakout only.
+- [11] (Trader_camohit|GTmDkw5zfg0) At 10:45, we wait for the price to reach 166 near this red line of the red candle so we can buy, and our stop loss will be 151.
+- [11] (SEBIRegisteredNanditaRai|Ft7H1q0QVT0) So, it is at 364 here, and if you have to place a stop loss for the long term, then in my opinion, 310 would be a much better support, and there is a very small immediate hurdle here, which is 370.
+- [11] (SEBIRegisteredNanditaRai|Iu85Wpx-8cY) So if it comes around 24,320, then sell the same expiry put, like 24,200 is trading at 43, if it comes around 50, comfortably short it with a 10-point stop loss.
+- [11] (Quantsapp|F2twXEUBE0A) Iron Condor vs Short Strangle: Hedging and Adjustments | Quantsapp | Quantsapp
+- [11] (SEBIRegisteredNanditaRai|-ASZcXSqgkE) If you want to set a stop loss for long-term investment, 1124 is a good support zone , which you can use to plan for the long term.
+- [11] (BeingTraderOfficial|waD26XezF0M) When we hedge a strangle, it usually takes the form of an iron condor.
+- [11] (learntradingwithkb|opGROajOrhU) So, if you trade with this setup before 12:00 PM, it is possible that you might get hit by decay loss on both sides or your stop loss might get triggered due to the up-and-down movement, and you might get kicked out of the market.
+- [11] (hiteshnanwanilive|i4xPC0U52gA) If this 5-minute candle closes above 73430 on Sensex, we should enter by placing a stop loss below the low of this candle.
+- [11] (learnwithmishan|ZyR4d_RnBvg) When the 2:15 candle touched its day low, my indicator touched it too, so I entered directly at 76 and shared the same entry in the premium group: entry at 76, 30-point target, and a simple 10 -point stop loss.
+- [11] (wisetrader2020|zONtBYL4gE8) Yes, if the market is falling and you have done put writing, and the RSI is below 25, then don't do call writing; instead, book the hedge loss in put writing and think about going net long.
+- [11] (BeingTraderOfficial|kCi3-M6zMx8) A 9:15 trade, and that too with a small stop loss before the trend even forms; I am going to show you how we took it today.
+- [11] (THEOPTIONSCHOOLofficial|gYGch0T-g0A) If you simply buy a close to ATM call of 25,800 it will be for 307 max loss is over 23,000 per lot which is 307 multiply by the lot size.
+- [11] (abhayvarn|TJ_LqeGAvo4) You can also take a screenshot, okay there is resistance and support, where is the resistance, then 5311, 5311 and 5337, okay, so here we were telling you to sell with this SL which we told you is the level of selling.
+- [11] (BeingTraderOfficial|waD26XezF0M) But if you create a short straddle naked, right now I haven't hedged, so it will take around ₹ 1 lakh in Angel Broking , guys.
+- [11] (learntradingwithkb|Qupm6ESa61A) That will will be our target and this stop loss bill will be candle closing below a 50, if there is a long thread, then if any candle is below 50 Stop loss will be done and if there is any short trade and if any candle closes above 50 then it will be our stop loss.
+- [11] (learnwithmishan|NOQBHk1HSGQ) But if your 25-point stop loss hits in the morning itself at 9:20 , 9:30, or 10:00.
+- [11] (thetraderoomsss|RMwUsnJB40c) Okay, so keep these things in mind, at least you will have 25 to 30 If it is Rs.1000 then you can trade well in it, so this was our whole criteria, how should you select which strike price, now I will tell you what should be the risk management and entry point and exit point in this, the best of these streets.
+- [11] (tradehunter458|rQ3Fsf5hz2g) Oh, if the 10:05 candle closes below here, even then we would keep the same SL.
+- [11] (SEBIRegisteredNanditaRai|xQYuZNChp7c) Because it was the monthly expiry, so when the buying happened, the momentum wasn't there, but with the volatility, there was a small SL, so it hit, right?
+- [11] (learntradingwithkb|VX3s7XMKq0I) Also candle you will exit from the trade then your stop loss will be 20 A here our was 51 971 so 970 971 20 your 971 will be your stop loss so the next candle also entered the stop loss but did ok so here our I will definitely consider this trade as a confirmed trade because there was a cross over, its low was broken and there our stop loss was hit.
+- [11] (learntradingwithkb|I0dlJuVnEfM) In case any candle broke s4 safety off margin s5 broke v safety off margin its low if you broke it then it will become your short entry target A5 and stop loss will be the high of breakout candle Okay, so now where will your reversal and breakout trades be made in this, let me tell you reversal trade means the assumed price went down and touched s3.
+- [11] (thetraderoomsss|EfyOf6DE9Dg) Let me enter this again with the candle high as the SL, with the same strike price.
+- [11] (tradehunter458|AEVM_gzBWWQ) I realized that even with two to three candles of 5 minutes, if they form a trend line in 1 minute, then we can put a stop loss of one point and get 40-50 points, at least a 1:50 risk-to-reward ratio.
+- [11] (SEBIRegisteredNanditaRai|7IV_WQs8fG0) And if I talk about the stop loss here, we can maintain it at 4790, which is a very strong support, and based on that, one can buy from here.
+- [11] (BeingTraderOfficial|9TcbHH2HpgY) Whenever there is a 100-point stop loss in the index, if you sell at the ATM, its delta is five, guys.
+- [11] (SEBIRegisteredNanditaRai|sFhupJjv5Tk) If you want to place a stop loss, 1124 is a good support zone, which you can use to plan for the long term.
+- [11] (tradehunter458|rQ3Fsf5hz2g) If the 10:05 candle closes below on gold , then where should we keep the SL?
+- [11] (tradehunter458|rQ3Fsf5hz2g) Sir, if the 10:05 candle closes below, where should I keep the SL?
+- [11] (tradehunter458|imAq1GFLpFI) Where should the SL be placed for the 9:30 short position?
+- [11] (tradehunter458|KpP6HcZeeYQ) When I used to short in crypto, I entered on a 30- minute candle, so only one SL would form; but now there are more opportunities on the 5-minute, so more SLs form.
+- [11] (tradehunter458|kRofkKhlyP8) Enter between 7 to 8:00 AM, okay brother , the 7:05 candle took my SL in BTC at 7:20 PM.
+- [11] (tradehunter458|Z9vTeYtUTAU) If the buy candle is at 150, should I buy or avoid because the SL is large?
+- [11] (wisetrader2020|7q_nQRKS5S0) But when you create a net short position or any risk management position like call writing there, you don't need to put up 500 or 1,000 dollars for it.
+- [11] (tradehunter458|zN0qNMsM_k4) I can help you exit in profit; if you want to learn that method, how to ensure that whenever the price goes above 1: 1 and then reverses and hits the SL, you don't feel regret or ruin your psychology, I can teach you.
+- [11] (tradehunter458|qV5Lb4U9X6E) I said it because of the zone and observing the candle behavior, and regarding BTC, if you look, there was a short entry here, if you had placed a 300-point SL somewhere here, then a target was coming out in BTC.
+- [11] (wisetrader2020|pIGwDbYzHWI) Sir, should I hold the 2360 PE sell with hedge and 2320 PE buy, and add 2380 or 2300 PE for extra hedging or extra put writing if you want?
+- [11] (TradingwithGroww|ybRdZNf7zHE) So if you want to hedge a position that you have been given by the market in the near expiry you have to pay a spread to be able to do it in a far expiry.
+- [11] (tradehunter458|VmCEXcckONc) If the buy candle is 1000, should I buy or avoid it , since the SL would be large?
+- [11] (learntradingwithkb|a2M0Sk25OuU) And from there we got one price one movement and now it means if price gives good movement then we can capture that moment ok our target will be 1:2 you can keep 1:2 how will your stop loss be in this setup Your stop loss will be 20 EMA which is 20 EMA if it gets broken then you will exit from the trade so what you can do is calculate the gap between the high and 20 EMA of the closing candle.
+- [11] (tradehunter458|-1YhL0at8Os) Re-entered at 6:45, the 7:00 o'clock candle's wick took out the SL, then gave a move.
+- [11] (BeingTraderOfficial|x6nrCZYSIac) If we go to sell ATM, our SL becomes approximately ₹ 2,175.
+- [11] (Quantsapp|3Eb8I1c6dX0) You can create a strangle here, but if you want to hedge it or create a Condor or Butterfly strategy, you can do that too.
+- [11] (tradehunter458|O_Ki908OHww) Was the buy-side entry I took in Ethereum at the 9 AM candle closing today correct, or did it hit the SL?
+- [11] (learntradingwithkb|3PdKmqT-AJY) Risk Capacity So then don't take a trade Ok now what should be your stop loss in this your target is done What should be the stop loss then your target is 1:3 Ok now what should be your stop loss if you have entered long If you have taken a short entry then high of this inside bar candle should be a break out with safety of margin that should be .
+- [11] (tradehunter458|F2op2Vcrzeo) When this buy candle breaks the high, and according to my rules, I need to keep an SL of 300.
+- [11] (wisetrader2020|ZqcThDh1QBc) This is a dummy account, here Gold, the Gold future is running at 4138, so if I short this, right, I am selling Gold futures, right, let's say 100 lots, so which expiry options should I use to hedge?
+- [11] (thetraderoomsss|RMwUsnJB40c) Whenever you have to see if We are getting Mana Trade, we should also show buying coming from its support level in Bank Nifty, only then you become more profitable in Bank Nifty and your psychology will be better and the target you hit will be hit more time and stop losses will be hit less.
+- [11] (wisetrader2020|kndWjUJEoyo) I am talking about big proprietary desks and hedge funds whose exit plan is to exit if 3-year supports break; what did Ethereum do?
+- [10] (POWEROFSTOCKSBySubasish|hsoKGNxKwgA) I will buy put from Nifty If I don't want to buy put from Nifty I can see that Nifty is expiring Thursday is expiring Bank x, NSC is expiring All these are expiring I will not take it as an investment or hedge I will see it purely as a speculation And see it as a trading How it was promoted?
+- [10] (Quantsapp|MNptLFpeqfg) For that same reason, we will trade moving average nine here as a support and as a stop loss, and if at any point of time the market closes below your moving average nine, then that will be the exit point for the trade.
+- [10] (wisetrader2020|7Xfk6lOCy6g) How about buying a 1350 put for December end and doing daily expiry call writing with a hedge?
+- [10] (tradehunter458|D04gg1pMgu0) But if you buy and place stop losses at the candle's low, they will get hit here.
+- [10] (tradehunter458|vvbN8-sqVQ4) Have patience for 2 minutes ; the candle is closing, so where to put the SL will depend on that.
+- [10] (ShankysTrading|cJkp1hbxoiQ) So the more clarity candle is a green candle 15 minute previous day previous day low orange dot have patience and the target point 2565 from here SL will be 2274 that is a There we go.
+- [10] (TRADINGCAFEINDIA|ON_Og_6q48Q) If the range of the market increases, then you can sell options far out of money and add hedge and take benefits from strategies like iron condor.
+- [10] (tradehunter458|D04gg1pMgu0) Now as this rejection is breaking, this candle is closing, so then I have to enter there on the buying side, my stop loss will go somewhere here.
+- [10] (TradeWithVikas29|IN4ArWI-cYE) Volatile Market Premium Decay Capture | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [10] (tradehunter458|bmMcFV0Z_UA) Yes, it is a logical SL, should we enter on the pullback candle close or before that?
+- [10] (tradehunter458|4LIHZ-6UVAw) >> Like you said, wait for the pullback after a crossover, and enter if the high or low breaks and the candle closes, but even after checking all that, the SL hit .
+- [10] (ThetaGainers|4QFQ3PnohEg) If the market is crossing above and If you have reached this strike then you should Both have to be closed, one call here Will have to sell puts of this strike and hedge Have to say goodbye to your iron fly.
+- [10] (Trader_camohit|IiPNQCGgDlU) Suppose this selling FVG forms, then as the market moves down and enters it, if it forms a red candle, you should enter once its low is broken, and your stop loss will be above that same red candle .
+- [10] (learnwithmishan|D4k2sqUqsZ4) #day96 STOPLOSS HIT STILL CLOSED IN GREEN  #scalping #nifty #tradingpsychology | learnwithmishan
+- [10] (wisetrader2020|YJdMSw2AuWg) On the safe side, put writing plus hedging, and if the account size is large, net long can also be considered.
+- [10] (learntradingwithkb|yy9M2XEYLR4) If it's a long opportunity, the low of the inside bar candle, and if it's a short opportunity, then the high of the inside bar candle should be the stop loss.
+- [10] (tradehunter458|a3SZ_uii3mw) If you plan a short entry here as well, even if you take a short entry on this candle's close, for example, this candle closed here, then where will your stop loss be ?
+- [10] (learntradingwithkb|yy9M2XEYLR4) And if you have a long trade, the low of the inside bar candle is your stop loss.
+- [10] (Trader_camohit|WAPkYJuh7ds) Our second condition is that if a selling setup is formed, the market must enter the lower Supertrend, and as soon as it enters, we should buy our put at the low of whichever candle breaks the low, and place our stop loss above that same candle.
+- [10] (wisetrader2020|_uvLH_RzOfM) So, before expiry, buy hedges for the next day or exit the futures position.
+- [10] (TradingwithGroww|l0cYGrDmNWM) Buy Stocks Before Breakout with Small Stop Loss | TradingwithGroww
+- [10] (BeingTraderOfficial|yRx1ziHnxKg) You can see that after such a big red candle formed, where people would normally be afraid to buy, we entered with a small stop loss, and the market result is in front of you, and the trade is still running.
+- [10] (wisetrader2020|iPodUJAgxMM) Once you add call writing, you can exit one leg, but the point is that if you have these six positions from steps one, two, and three, all are hedged—you have swing trades and option writing too.
+- [10] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) And when we buy OTM hedges, the diagram converts into a central peak, and then on sides it's a horizontal line, which means it will be a limited loss strategy.
+- [10] (tradehunter458|IaaQ8mqWJyU) Sir, there was news today at 6:00, there was a crossover, it retested, broke the local high, I entered a buy, then sudden selling came , SL hit.
+- [10] (Trader_camohit|gXp57dei6kw) What you need to do is, when your green candle turns red, that is, when it turns from green to red, you need to enter on that very candle and place a stop loss at the swing high in case of a sell.
+- [10] (tradehunter458|S04sFR7VXMI) >> Like you said, wait for a pullback after the crossover, and if the high or low breaks and the candle closes, then enter , but even after watching all that, the SL got hit.
+- [10] (intradayartist|5AwO2Bm9E8U) I always tell them that if you enter on such a big candle and keep a huge stop loss, you will lose money.
+- [10] (learntradingwithkb|l7GKm70J_q8) Whenever you enter a trade in scalping, your stop loss should be entered first so that if the trade goes against you, then you will have a proper stop loss .
+- [10] (Trader_camohit|Lc6-bU5N9yM) Only then we need to enter, and we take a stop loss below this green candle.
+- [10] (intradayartist|qX-90y4Zl9c) After the sellers 'stop losses are triggered, I will take a long entry on the breakout.
+- [10] (intradayartist|jWuOhr_2HEM) If I take an entry on this fake breakout now, and if I enter here with a stop loss on the upper side , there is support on the lower side, and shorting near the support would be a bit foolish.
+- [10] (tradehunter458|_-jbtxpV6oA) Watch for market reaction at these levels and after a confirmation candle, enter the trade with an SL in place.
+- [10] (tradehunter458|0t1-E-341sg) Ethereum, brother, give me a chance to enter, don't do this, at least make a red candle, because if I enter here, the stop loss will be too big.
+- [10] (TradeWithVikas29|TYNhxfp5Vpg) Discipline Trader | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [10] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) I was thinking, "Okay, it's a very good very hedge strategy, and I will never make loss." But then then I realized, "Okay, what kind of a blind area the ratio spread throws at me." Right?
+- [10] (TradeWithVikas29|PvLRO7Z7AsE) Oi Data Strategy Nifty  | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [10] (learntradingwithkb|c6kSuIcWJxA) So, when you have taken a long trade, then the inside bar candle on whose breakout you took the long trade, its low will be your stop loss.
+- [10] (learntradingwithkb|yy9M2XEYLR4) If you have a short trade, the high of the inside bar candle should be your stop loss.
+- [10] (Trader_camohit|vIK-_YK2U6c) Then as soon as the high of that green candle is crossed, you have to take your stop loss and exit.
+- [10] (ThetaGainers|S-5ilPPNhLw) If the support breaks below and you sell, then set a stop loss.
+- [10] (tradehunter458|bp2lRUTgkBE) This crossover, pullback, the high-low of the pullback broke here, this was the entry, the stop loss would have gone here, okay; I said it because of the zone and looking at the candle behavior , and secondly, in BTC, if you look, there was a short entry here.
+- [10] (TRADINGCAFEINDIA|ho1RxM0lyOw) Otherwise, there will be many times when you are taking small scalps and making two to five thousand rupees, but the day you feel like, "No, I shouldn't put a stop loss, I will exit manually," that will be the problem.
+- [10] (tradehunter458|ndx5w2BOOt8) Sir, today I also sold gold, I took a sell entry at 5:45, but it hit my SL, a 40-point move, after hitting my SL.
+- [10] (wisetrader2020|kndWjUJEoyo) We shouldn't do naked put writing, so I will hedge it by buying a put about 3-4 %OTM.
+- [10] (Trader_camohit|RBSUrwgsNfc) If the price breaks its low, you have to buy a put, and your stop loss will be above that very red candle.
+- [10] (tradehunter458|ct98vduKbSc) But when I take a trade, my SL hits in a single long candle on the EMA one, but I won't be able to explain that right now .
+- [10] (TradingwithGroww|ybRdZNf7zHE) These risk limits were set in such a tight way that even if you go short, you reach your limit, you quickly had to either cross hedge like I explained across projects or across expireies.
+- [10] (traddervvipul|C3yDSgFQ35U) When I trade again, out of fear of the stop loss, even if I get back the amount of my stop loss, I exit, and then I realize it went four times higher.
+- [10] (learntradingwithkb|cCBYsVKiDtA) If the strike price is not found in the right manner, then again I am saying that the option buyers who buy out-of-money options, buy long options or the option sellers who hedge out-of-money options will face problems because They will have a limit that they cannot use a strike price higher than this in option hedging because the strike price beyond this is not available.
+- [10] (TRADINGCAFEINDIA|ho1RxM0lyOw) It is very important for you to understand, friends, that whenever you see the price at a point based on price action where your stop loss is defined, do not hesitate at all thinking that if the price stretches a little, I will exit manually later.
+- [10] (tradehunter458|l_Q61aS4Eec) Yes, look, the sell signal has arrived, so if you've entered here, I'd say there's no need to keep the stop loss too high for now, place the stop loss at the high of this green candle.
+- [10] (intradayartist|165Q4ltJHdM) Now, many sellers must have built their short positions on this closing, but then a bullish candle came and took out all those sellers 'stop losses.
+- [10] (learnwithmishan|2gT9HTJEsrU) #day79 GREED TOOK MY STOPLOSS TODAY  #scalping #stockmarket #optionbuying | learnwithmishan
+- [10] (TradeWithVikas29|2gmprdJxI8Q) Simple Supply Demand Price Action Chart  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [10] (wisetrader2020|AbnYzI8ZNHc) If you aren't net short, enter, and if you are, and have strong conviction and account size, then hedge your upside with call writing.
+- [10] (wisetrader2020|ZlSMGX05fsw) November 19th, writing a put for today's expiry —the one that has already happened, right—so this put was available at 25 and whatever, I hedged it, and the max profit potential in this intraday put writing was $ 400.
+- [10] (unknown|irUWg2ZIfYw) well, so I feel that technical analysis definitely can be used for the long term, it should be used for the long term, and if you are looking at it short term, more than the analysis, it's the discipline and the risk management that will take you to your
+- [10] (wisetrader2020|QvbTSnyZLXw) Even if you are wrong, you get a chance to exit at cost-to-cost because hedged options multiply, so keep greed under control.
+- [10] (intradayartist|9LklAUH_02M) If Nifty comes down from here and takes out these buyers' stop losses and there’s a fake breakout, then I plan to take a long entry.
+- [10] (ThetaGainers|BFXIa_pGmZE) Just by looking at this candle, I could decide, based on the way we look at charts, "Yeah, there must have been some great buying in the market," and based on this, we might even take a long trade, buying when the next candle breaks the high and placing an SL below it.
+- [10] (Trader_camohit|jHJwdnAF0u4) Now, if the market starts coming down and breaks the low of this green candle, then I will exit from here and accept the stop loss.
+- [10] (tradehunter458|TeB1a2ZNJqc) Okay, watch for market reaction at these levels and after a confirmation candle, enter the trade with an SL in place.
+- [10] (tradehunter458|Im4PKt0aRrE) A red candle formed because if we enter here, the stop loss will be too big.
+- [10] (learntradingwithkb|c6kSuIcWJxA) So, when you have taken a long trade, your stop loss will be the low of that inside bar candle, that will be your stop loss.
+- [10] (learntradingwithkb|9qZ3gimEQpY) That if there is no movement then you will make big losses then always stick your stop loss and exit and time if you stick setup stills and re-enter with discipline.
+- [10] (learntradingwithkb|I0dlJuVnEfM) The high or low of the break out or break down candle means if you are taking a short trade then the high of your break down candle is Your FL will be and if you are taking a long trade then the high low of the breakout candle will be your SL.
+- [10] (wisetrader2020|J71Fg2dXpd8) If there’s any dip, put writing plus hedge is a safe trade, and if you can take an aggressive trade, then net long on the dip will be safe.
+- [10] (learntradingwithkb|yy9M2XEYLR4) Whatever your inside bar candle is, if you are getting a long opportunity from it, then if its low breaks, just set the stop loss at the low.
+- [10] (tradehunter458|DQx--OarmTY) So, if a retail trader is selling and their stop loss is a buy order, then as the market goes lower, it hits a point where the market previously took support, and previous buyers are also sitting below this level, knowing that if the market comes here, they will buy again.
+- [10] (learnwithmishan|KMx12Dl5HHo) #day145 Sensex Volatile Expiry took my stoploss   #trading #scalping | learnwithmishan
+- [10] (intradayartist|xx8WdFvklG4) But because the market was sideways, I got very good premium decay in this trade, so I closed it at a profit of ₹ 9,200 , and friends, this is what you call proper price action and risk management .
+- [10] (wisetrader2020|tl7xstoIZoI) Mostly I have taken some 1600 puts for Friday's expiry because they were available very cheap, so it's a hedge in case the market falls this week or next , but against all odds and fears, it should rally from here now.
+- [10] (traddervvipul|Td0Q98ZrlkI) Option chain read option pulse 5641 support actually market stop loss stop loss market 73,700 game.
+- [10] (Trader_camohit|9BzbnvlQYqk) Otherwise, if the market breaks the low of any red candle that forms, you can enter there with a small stop loss.
+- [10] (Quantsapp|N-X_1ZFkI2w) So, in the same way, we have come to the open interest, and here currently we can see the call writers' positions, meaning the heaviest put is placed at 25,500, and we will keep that as our target because we are trying to plan a strategy in a bullish direction, and our stop loss will be the 25,000 level because it is a very good support for now where put writers have added their most contracts .
+- [10] (wisetrader2020|_uvLH_RzOfM) Before the expiry ends, you either have to buy the next day's hedge position or close the futures, so don't wait until the expiry.
+- [10] (TradeWithVikas29|93MynMFBXUA) Intraday Trading ke liy konsa oi Data dekhe | Risk Management | Discipline Trader | TradeWithVikas29
+- [9] (THEOPTIONSCHOOLofficial|JAN07t8hVTA) This is the basic which you can get anywhere, but okay, iron butterfly is basically selling a straddle and buying two hedges, The both the hedges are at a equal distance, so the overall payoff diagram looks very balanced.
+- [9] (tradehunter458|Y4bnIoO-r0s) After that, the third candle forms and closes near 1240 , so you bring your stop loss and place it at 1120.
+- [9] (tradehunter458|O05WouvZk1s) Brother, Regarding the SL, see here, when you were entering, on this red candle, your entry was at the 75 candle, right?
+- [9] (traddervvipul|vvPfjhP9hCU) Keep the SL at 49 and close the trades at 3:30.
+- [9] (unknown|zm-Cx67lU2M) frame it as - if my drawdown budget is only 10%, optimize the strategy to fit that -
+- [9] (Quantsapp|N-X_1ZFkI2w) We saw it in the open interest, so we will take 25500 here, which becomes my target, and if we talk about stop loss, we saw that the put writers in Nifty were placed at 25000.
+- [9] (Trader_camohit|Lc6-bU5N9yM) Whenever you see a very large candle in any strategy, always remember to keep your stop loss at its 50%mark.
+- [9] (SEBIRegisteredNanditaRai|uIaAz92j_So) For Bank Nifty, if I talk about the maximum stop loss, then 57935 is the range, this is a good support zone.
+- [9] (SEBIRegisteredNanditaRai|zsXHgYb4tBM) So that is why, and there isn't much momentum, just for the 500 to 520 zone, if you want to plan, you can plan with a very small SL.
+- [9] (SEBIRegisteredNanditaRai|b9Lhk-HnFww) This is a sell-on-rise structure with a strict stop loss, and the 23386 to 370 zone is a very good resistance zone.
+- [9] (tradehunter458|sPRnP46CH6g) Look, it broke this candle actually around 4:40 here, so start the SL from here.
+- [9] (tradehunter458|bmMcFV0Z_UA) The SL was hit in the 7:50 candle, right?
+- [9] (tradehunter458|cCvbeqnKgxo) If you are scalping in gold, you need to set an SL of 50 pips and keep a target of 50 pips.
+- [9] (tradehunter458|L6w1_oUXNFk) I took BTC at 10:05 and placed the SL above the 8:50 candle, and the SL got hit.
+- [9] (tradehunter458|GWVlHmgp-v8) If you took the trade at 720 before the candle closed, then place the SL above the low of this red candle, Amit brother .
+- [9] (Trader_camohit|vDW_pqoiE0o) As soon as the price goes below this red candle , I will immediately buy my put here, my stop loss will be right above it, and we will keep our target at 1: 5, friends.
+- [9] (tradehunter458|ugczxbuYMzE) At candle closing, at 8:30 a crossover happened, a pullback occurred, and at 9:00 o'clock, your SL was hit.
+- [9] (tradehunter458|diqnoxNvowE) If your stop loss was here, below the candle low, it was a 7-point stop loss.
+- [9] (THEOPTIONSCHOOLofficial|tlt4wAu4VGI) Can we hedge monthly ratio spread with buying weekly OTM to protect additional call?
+- [9] (learntradingwithkb|wz7y9VmyQZk) Its high was broken at 1030, here too no trade, target was hit, then stop loss was made on both that day and market was very dirty on Thursday, we did not trade means we did not get good trade, now after that let 's talk about Wednesday, this candle is very good for Wednesday.
+- [9] (tradehunter458|T0a_LaGqdSk) Sir, my SL was hit in today's 12:10 candle crossover.
+- [9] (Quantsapp|V89o2tek3RE) So if you want to go ahead and hedge this and why you will hedge this is because the theta is peaking by roughly RS400 in this strategy.
+- [9] (hiteshnanwanilive|CWwZjKECz5E) Just book a 1: 1 scalping gain, or if you don’t, then sit tight with that 35-point SL.
+- [9] (tradehunter458|4LIHZ-6UVAw) Sir, I observed that if I take a 40 SL in Nifty, I get a 1: 2 risk-to-reward at 230, but like Uday sir , if I take a 20 SL, I can scalp at 1: 1 .
+- [9] (POWEROFSTOCKSBySubasish|djC2hSdNo74) If you want to do scalping then, time frame will be 1 minute because there nothing better in scalping than 1 minute We will keep small stop loss and our target is done.
+- [9] (POWEROFSTOCKSBySubasish|EHHj-KKTlME) in SL, if you are doing intraday, option buying maximum Sl will be 50 If this candle can be 100 or 200, We will keep maximum SL 50.
+- [9] (Trader_camohit|iDkcWihMWDo) If the green candle that has formed is more than 30 points, then you should keep your stop loss at the 50%level.
+- [9] (wisetrader2020|AhHe6zwG52k) If it goes below 2340, consider it bearish for the entire next day, but if it stays right here at 2350-60 or goes up to 2370, do put writing at the first opportunity, right, and then get into risk management mode.
+- [9] (tradehunter458|_-jbtxpV6oA) My stop loss is getting too big with your 9:21 strategy, so what should I do ?
+- [9] (NiftyLivewithVivek|tgflK0AWlOE) If you took this trade, you can set your SL above the high of this candle and set a minimum target of 1: 2.
+- [9] (tradehunter458|SYrRB6AYO6E) You could have done it, this entry could have been made on gold because it went above the swing and look at the SL , even if you take 12 points for the low of this candle, then the SL was 11-12 points which is still intact and if you had caught the trade from here, brother, then it has made a running high of 23 pips.
+- [9] (learntradingwithkb|vV1vZh3hmAY) number one method trading setup number two mind  your on psychology your emotion number 3 money meaning Money Management Risk Management Then I understood that where I was doing a mistake, what was my mistake.
+- [9] (tradehunter458|I3GCY4MAKR0) Yesterday at 3:25, an SL was hit in a trade.
+- [9] (wisetrader2020|b-rCeLUwOLs) John Veg, brother, if someone doesn't have a 1780 call writing position right now, can they hedge with 1770 call writing?
+- [9] (wisetrader2020|rcKukycnxUA) So, for immediate risk management, take a position in call writing, either 20:50, 20:60, or 20:40, whatever the premium is around 2025.
+- [9] (learnwithmishan|KHSYs0PEsIM) This 600 level had seen people's stop losses hit before, so now a good breakout is happening at the 600 level, which is right where we entered.
+- [9] (learntradingwithkb|yy9M2XEYLR4) But keep one thing in mind, if you are doing inside bar candles on a 1-minute chart and your stop loss in Bank Nifty goes above 50 points, don't take the trade, it will become very risky.
+- [9] (Trader_camohit|G9rz8vIa1Fo) So, one most important thing, friends: now that your stop loss has been hit here, what you have to wait for is for a green candle to close above my middle 20 EMA line, and after that, if any red candle makes an entry, that is when I have to take my entry.
+- [9] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Aman ji, there is no momentum and it is just unnecessary risk, that's why I suggested an exit; those who don't want to take the risk can exit, those who want to take the risk can sit with an SL above 24200.
+- [9] (hiteshnanwanilive|UZd_zkUYr34) And my stop loss, I mean, this 1-minute green candle that has formed, if it sustains, it will be a very good candle, and my stop loss will be 300.
+- [9] (hiteshnanwanilive|Qn7WZ5yvxuw) If a 5 -minute candle closes above 155, you can look at this call later with a 5-7 point SL, but it's very risky right now .
+- [9] (tradehunter458|m3bUqqWhDVI) I told you two or three ways to minimize it, like if you book 50 %quantity at 1: 1, then even if it returns and hits the stop loss, no money goes out of your pocket, so the fear decreases.
+- [9] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) If you are trading intraday, then 5 minutes or 15 minutes candle, whatever candle you have given, that should be your SL.
+- [9] (NiftyLivewithVivek|NqWpNEkoMEE) See, this is Monday's chart; as soon as I took the trade, I saw a profit of over 2000 in just one candle—look, I took the trade in this very candle and saw a good profit, then I trailed my SL below this candle, but the market couldn't sustain there and came all the way down; anyway , this was the update for these three days.
+- [9] (tradehunter458|1tN6-g0Y2Oo) Where should I have placed the SL for the 3:20 entry?
+- [9] (tradehunter458|kVh3NLT4Y9I) But if 6 out of 10 of your stop losses are hitting, then you must have patience left in you after that.
+- [9] (Trader_camohit|QsnzudwLAIE) If you do this, your stop loss will be smaller, and if you set your target based on the large candle, you can easily get a 1: 6 target.
+- [9] (Trader_camohit|vDW_pqoiE0o) So , for instance, if this candle is 10 points in the option price, you can set your stop loss at 8 or 7 points.
+- [9] (Trader_camohit|qGNwef-Nkak) Again, we are still waiting that whenever any candle goes above 349, we are going to buy a call option and we will keep the stop loss below this same candle.
+- [9] (SEBIRegisteredNanditaRai|kMUcOMwjrc8) And based on that, you just saw that your 83 SL was hit, and after that, the momentum came.
+- [9] (traddervvipul|Llysak_bKPg) If Bank Nifty closes above 20960 on Monday, the stop loss will be around 20910, the stop loss will be 911 to be precise and the first target will be 2125, the first target will be 2130 and as soon as it crosses 30, there will be a breakout for 21300, 21400.
+- [9] (NiftyLivewithVivek|Yn5wiCcbU04) So, when our 1: 1 is complete in this trade, I will trail my SL further and place it below this candle, below this swing.
+- [9] (NiftyLivewithVivek|n-9XNXjwYpk) If the price goes above 370, even if the candle hasn't closed, I will move my SL up to here.
+- [9] (ThetaGainers|9vslKli6ht0) A straddle with hedges is basically an Iron Fly.
+- [9] (SEBIRegisteredNanditaRai|Hr8i9Z9KsWs) If I talk about a stop loss, 2420 can act as a good support for TCS.
+- [9] (tradehunter458|g-ewmt_5bQc) See, the current candle range is 15 points, so I will give you a suggestion ; if this trade sets up, you have to keep the stop loss slightly above the candle.
+- [9] (tradehunter458|IbUMM06ToaM) People will now say, "Sir, we could have entered even on such a big candle close, you didn't let us." By 10:00 AM, the stop loss was four points .
+- [9] (tradehunter458|YQqHWjURWFg) This entry on Gold was possible because it went above the swing, and look at the SL, even if you take it at 12 points below the candle low, the 11-12 point SL is still intact .
+- [9] (wisetrader2020|ZqcThDh1QBc) I would say, take a portion of that money , for the daily gold expiry trading, the (hedged) ones, the pair trades; suppose you withdrew 2 million or 1 million from mutual funds, then use 10% of your small capital for trading, like gold trades or setups in Ethereum and Bitcoin.
+- [9] (tradehunter458|JLhtqmvl2o0) Sir, in a 3-minute time frame, the 445 crossover in gold closed above the 420 candle, and then a 3-minute SL was set in gold.
+- [9] (tradehunter458|m3bUqqWhDVI) Okay brother, the 7:20 PM candle hit my SL in BTC, the 7:05 one.
+- [9] (tradehunter458|hLAqgZknADM) Even if I take this candle's low , a 380-390 SL is fine for a swing today.
+- [9] (tradehunter458|4wabl6ScwJA) Like 1, if I am entering a trade here, I know there is support, so I will check my stop loss and target up to the support.
+- [9] (tradehunter458|4wabl6ScwJA) As soon as it hits 1: 1, I will move the stop loss directly to the entry price, so if it reverses from the support, I won't have any problem.
+- [9] (tradehunter458|z4qA4p_VXyg) Exactly, sir, in gold, the 445 crossover in the 3-minute timeframe closed above the 420 candle, and then an SL was triggered.
+- [9] (learntradingwithkb|-MBUV2x-Sc8) Suppose you are looking at a small quantity, a stop loss of 7000, 8000 losses; If you suddenly jump into a large quantity and your stop loss reaches 70,000-80,000, your psychology will change and you will make a mistake because your mindset has already been trained for small losses and small quantities.
+- [9] (hiteshnanwanilive|IEeWIxF4rL0) If someone wants to take Ethereum at 2460 and give a 12-point stop loss up to 2448, there is no harm in that because BTC has good support.
+- [9] (SEBIRegisteredNanditaRai|rWbLQlYz4cw) If you want to know the stop loss based on a positional view, 390 is a good support.
+- [9] (wisetrader2020|tl7xstoIZoI) So, the 3580 call and maybe a 3480 put to hedge; two to three days is fine for gold because dips should be bought, and if gold forms a good green candle and moves up 3-4-5%, these will multiply .
+- [9] (hiteshnanwanilive|Qjw13owYpZM) If you are trying this call on this support at 25051, stop loss of 238, entry is easily taken.
+- [9] (ThetaGainers|9IodHBgG8Z8) You brought your hedges inside and turned it back from a normal straddle into an iron fly.
+- [9] (tradehunter458|292a3rc1bBA) I use the 9:15 EMA, sir, but my SL gets hit a lot.
+- [9] (BeingTraderOfficial|WWYOjm_8br8) Focus more on the stop loss—the stop loss is only 10 points in the index, meaning if you take it in options, the stop loss will be five points if you are working at the ATM.
+- [9] (learnwithmishan|dhki66phmQI) #day11 Loss Recovered after SL in 30K to 3 lakh #optionbuying  #scalping series | learnwithmishan
+- [9] (Trader_camohit|QsnzudwLAIE) Now if we look here, our entry was made on this small candle, and my stop loss will be just below it, and you will see that we got a 1: 3 target within just one or two candles in 10 minutes.
+- [9] (tradehunter458|5ExIMAGprz0) I realized that even with two or three candles of 5 minutes, if they form a trend line in one minute, then we can put an SL of one point and get 40-50 points at least.
+- [9] (wisetrader2020|t9Ye7R0AZug) Look, anywhere it breaks a range like this, and if a trader waits for the range breakout, right here at this candle, yes, and enters anywhere—2270, 2250, whatever —even with a 10-point stop loss, it won't get hit, right?
+- [9] (tradehunter458|CjEaystyUB4) Where should I have placed the SL for the 3:20 entry?
+- [9] (Trader_camohit|2DfQc1WYuL4) After that, it formed a light green candle of 63 points, and immediately after coming down slightly, it triggered our SL here .
+- [9] (Trader_camohit|2DfQc1WYuL4) Forget 100 points, even if a stop loss has hit, you shouldn't take it; after that, you should only take one entry after a support is formed.
+- [9] (learntradingwithkb|kMyHtjF14hs) Book Or Hedge Your Portflio Before Budget 2024 #trading #financialservices | learntradingwithkb
+- [9] (learnwithmishan|ruZFMPSLe6U) If it comes back from there, then I will take a breakout trade from here, because I felt that if it breaks out of 23,000 at once, then everyone who has their stop loss above it will have their stop loss hit, and we will get a momentum move at once.
+- [9] (hiteshnanwanilive|KxlLcSsGoIE) If someone bought below 170, and now someone has entered at 180-185, if anyone has entered unnecessarily or around the 178 breakout level, then their stop loss should be 160.
+- [9] (tradehunter458|p4cVP35M-8g) Brother, didn't the trade that hit SL in Gold today get nullified by the 1:30 candle?
+- [9] (wisetrader2020|QvbTSnyZLXw) Vikas Rathore says, "Thanks brother, I left the Indian market at your suggestion, made 3.5 lakhs in 2 days." Look, this is a double-edged sword; if you get greedy here, in 2 days, 3...You shouldn't do naked trading; just stay hedged.
+- [9] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) Now if you are a unhedged trader, uh then definitely this is a this is a uh cause of worry because uh this kind of a fall of almost 2% today and we have seen last 2 3 days also during expiry also market suddenly going down.
+- [9] (POWEROFSTOCKSBySubasish|cWgvum3ubus) If you are keeping SL of Rs 40, then according to 1:4, your target is 160 60 points, which will be a little difficult for you to meet So what you have to do is simple, thing to keep strike price of hundred Any set up you used so far.
+- [9] (tradehunter458|rCNTqI-stw8) Brother, SL hit on the 6:30 candle.
+- [9] (Trader_camohit|F5ebrUuTgA0) If now, on a 1-minute timeframe, any red candle closes below this, then as soon as its low breaks, I will immediately take a put entry and place my stop loss at its high.
+- [9] (ThetaGainers|9vslKli6ht0) Fearing a significant movement in the straddle the next day, people bought hedges on both sides to protect it from overnight losses.
+- [9] (NiftyLivewithVivek|WcBf5B_CAmE) Friends, we are two points away from the SL, and this candle is red; even then, our premium has formed a red candle, and the entire 5-minute candle is about to end.
+- [9] (tradehunter458|s6FNg-KFmdk) If you took the trade at 720 before the candle closed, then put your SL above the low of this red candle, Amit Bhai.
+- [9] (tradehunter458|Y4bnIoO-r0s) And in this way, if we keep trailing the stop loss, placing it at the low of every green candle, your stop loss will remain near the low of the last green candle ( meaning around 1380), which gets hit after three red candles.
+- [9] (tradehunter458|_IYiQEXoqIc) 6:00 o'clock candle, two stop losses hit today, so no trade now.
+- [9] (tradehunter458|L6w1_oUXNFk) In gold, it's at the 10:50 candle and the SL is 12 points.
+- [9] (SEBIRegisteredNanditaRai|Fst5u92yOrA) Ma'am, I have tomorrow's expiry put, 80, if I want to hedge it, what should I do?
+- [9] (learnwithmishan|WFnaZeE_onU) When I make an entry, I keep my stop loss at 15 so that if the momentum is very fast, my SL doesn't get hit instantly because 10 points is a very small SL.
+- [9] (learntradingwithkb|0vvZrHTGEyQ) Secondly, if you want, you can place your stop loss at the high of this candle, which will be a small stop loss of 4150.
+- [9] (tradehunter458|ugczxbuYMzE) You can't set such a small stop loss, because a big candle formed here; if you go below it, that's 10 points.
+- [9] (SEBIRegisteredNanditaRai|Tsib1i2-4DE) Before the results, we added TCS right at the dip with a stop loss of 2000, and if you look at TCS today, it is trading with about 1% positivity.
+- [9] (ThetaGainers|S-5ilPPNhLw) If there were no premiums and say it was Bank Nifty expiry with low premiums of 200, then I wouldn't say that, I'd say focus a bit more on buying and work with a trailing SL.
+- [9] (Trader_camohit|JJyYROaVCZQ) Meaning, if the low of this candle is 10, then you have to keep your stop loss at 08.
+- [9] (POWEROFSTOCKSBySubasish|5w498mR3FAA) Stop Loss, This candle swing should be at the bottom Your minimum target should be 1:3 as it is for the long term 1:3 1:4 You can plan according to your risk to reward depending on your holding capacity very nice chart pattern is visible here your stop loss should be below this.
+- [9] (hiteshnanwanilive|PXRy9JWwXm0) 470, if this green candle goes, the SL will be hit everywhere anyway.
+- [9] (SEBIRegisteredNanditaRai|5xpQUwsErjw) You can wait for this candle to close in Bank Nifty because if you need a positional stop loss, the zone of 53,350 and 53,480 is the positional stop loss.
+- [9] (NiftyLivewithVivek|NqWpNEkoMEE) And if we talk about before this, in that one, our SL got hit in just a single candle because the market fell very sharply from here; the market didn't take support anywhere, and look, our SL of ₹ 1600 was hit, which is why I've written 1700 as the SL in the sheet .
+- [9] (NiftyLivewithVivek|NqWpNEkoMEE) On this day, I would totally consider it my own mistake because the market had started to consolidate a bit here; if I had entered somewhere after that and then the SL got hit, that would have been justified, but if you look at the 1 -minute timeframe, all the wicks that formed showed the market was trying to add buyers and take support, and that is where I entered as well.
+- [9] (Trader_camohit|vDW_pqoiE0o) So, we took the entry as soon as this red candle closed; look, I placed the stop loss at 5.21, it hit the target and went beyond that, meaning this entry maintained a risk-reward of up to 1: 8.
+- [9] (Quantsapp|MNptLFpeqfg) So the price will move to the upside, and after this, you will keep checking whether the market is taking support of EMA 21 or not, and at the same time, your EMA 10 will be acting as a stop loss for this particular setup.
+- [9] (tradehunter458|65OP77QgWy4) So, again, I will enter on this candle with my stop loss slightly above the 21 EMA.
+- [9] (tradehunter458|rCNTqI-stw8) My trade was at the 6:30 candle, SL hit , done for the day.
+- [9] (tradehunter458|WVbwwn3xItY) The SL hit on the 7:50 candle, right?
+- [9] (tradehunter458|kVh3NLT4Y9I) Sir, I took an entry in Gold at the 1:15 candle, but the SL got hit.
+- [9] (thetraderoomsss|6FsqMIBY6V4) US break out 5 minute time frame 70 80 point 60 point But confidence buying market Wait, next move 70 80 point 50 point stop loss minimum 80 Target breakout marketer highs after this breakout sustainable 300 round number one time frame.
+- [9] (unknown|HhP-NV-Ea9A) drawdown was there, and then eventual 3 year
+- [9] (tradehunter458|qV5Lb4U9X6E) There was an entry at the 8:10 candle; I am telling you the 12-point SL was hit.
+- [9] (Trader_camohit|UkYz4fU2UR0) After that, your stop loss will be above this same candle or it will be 100 points.
+- [9] (learntradingwithkb|QCWL7iZLPXg) Our target will be .618 and our stop loss will be 17896, so we took our trade here and...You can see this 11:12 candle hit our target.
+- [9] (wisetrader2020|0xO97be5IyE) Jeevan 30 October 2340 long P, tomorrow's plus tomorrow's expiry hedge, yes, this is my trade too , roughly, right?
+- [9] (learntradingwithkb|6KPVfsbt1GU) So, I will take a short trade for the target of S3, in which my stop loss will be the high of this candle.
+- [9] (tradehunter458|VmCEXcckONc) This red candle that has formed, the latest one that has touched, if it breaks the high, but the issue here is that your stop loss itself is 230 pips and the target is coming in lower at 170 pips, so that will be a bit of a problem .
+- [9] (learntradingwithkb|6KPVfsbt1GU) And in the same way, regarding your stop loss, if you are a safe trader and want to keep a small stop loss, use the low of this candle, but if you want a safe stop loss, you can keep 50%of R4 and R3 as your stop loss.
+- [9] (tradehunter458|6TyQFsqBkng) If the momentum shoots up suddenly, and if you get an entry way above your entry point , say 150-200 points in BTC, then what is the use, as the stop loss will turn out to be huge.
+- [9] (NiftyLivewithVivek|xZpjF7dGOcs) Look, right in this candle, as soon as I took my position, I saw a profit of 1700-1800, but I didn't trail my SL because, as I said before, when a big candle forms, there is some retracement .
+- [9] (wisetrader2020|9Lfkl7Rqv8E) In which I share how to trade with discipline, capital allocation, risk management, hedging, option strategies, calendar strategies, everything.
+- [9] (tradehunter458|AkV69zI_u7o) If a green candle closes here and gives an entry, even then it's a 350-point stop loss.
+- [9] (hiteshnanwanilive|rY27kHhOG4Q) If the 77600 put option builds support between 240 and 252, you can try it with a stop loss.
+- [9] (tradehunter458|OC3pwtxsmfM) If you took it on a running candle, it's already up 300 points, you can move your stop loss to break-even.
+- [9] (hiteshnanwanilive|PXRy9JWwXm0) Around this small box, place an SL below it, and buy at 970 for swing scalping purposes.
+- [9] (Trader_camohit|QsnzudwLAIE) If a candle of over 100 points forms in Bank Nifty, you should place your stop loss at the 50%mark.
+- [9] (learntradingwithkb|mxsROx88f5w) So I will take a short trade here at 899, where my stop loss will be the high of this breakout candle.
+- [9] (Trader_camohit|jHJwdnAF0u4) If your next candle closes green, then you will immediately bring this stop loss below it, so your stop loss is set here , and accordingly, you look for a 1: 3 target here, friends.
+- [9] (tradehunter458|jgcjU90Xe3g) I entered at the 7:10 candle and my stop loss hit.
+- [9] (tradehunter458|K96i_UFh6ls) I sold Gold on the 8:00 am candle with a 10-point SL, but only placed one.
+- [9] (wisetrader2020|ukTzfVb_xO4) Can we hedge calendar long with 20%put, please advise?
+- [9] (wisetrader2020|J71Fg2dXpd8) So, if there's any dip towards 3100, then maybe put writing plus hedge can be done even there; it shouldn't be an issue.
+- [9] (tradehunter458|doTl0UN6wH4) I had a trade, SL hit on the 6:30 candle , done for the day.
+- [9] (Trader_camohit|jHJwdnAF0u4) You have to keep the stop loss until 50%of this candle.
+- [9] (tradehunter458|2jEt21TquNc) But the stop loss will go slightly below the low of this green candle, around 250 points to 270, but I will wait then.
+- [9] (wisetrader2020|uAKoV01odBs) A straddle, hedging this expiry at this strike.
+- [9] (hiteshnanwanilive|IEeWIxF4rL0) I gave you a long position from 550 and it came to 800; I had given a 200-point stop loss from 550, in a single candle.
+- [9] (POWEROFSTOCKSBySubasish|ldUx_UYE31A) If the price of the strike price is below 200-300 rupees, then you will keep a maximum SL of 60-80 rupees.
+- [9] (tradehunter458|l_Q61aS4Eec) If this candle closes, a re-entry will form, but there is a 440-point SL.
+- [9] (wisetrader2020|711gkQyvxWI) If you are shorting these futures, then immediately you need the next day's expiry; suppose tomorrow it starts falling and breaks 1840, so if I am shorting futures at 1840 for 100 lots, I will have to pay the hedging cost, then the 1850 call will be available there, which is currently at 1890.
+- [9] (ThetaGainers|cpGQRKPOnXo) Even if the momentum on the next candle If carries out then 20 points if it Grow through delta and move through So if you want to book it then this is Risk management means that We will also have to see the momentum of the strike how are we going to gather it if If we select strike in it then We have to wait for it to gain momentum.
+- [9] (wisetrader2020|t7HG4SdM0Fo) And if tomorrow's expiry stays above 2510, it's full profit, and for hedging, these options are available quite cheaply, so I would hedge by taking the 2470 put, not too far off, with the same number of lots.
+- [9] (POWEROFSTOCKSBySubasish|EHHj-KKTlME) If you see here, this gap opened directly above 70, and there were 1-2 SL hits.
+- [9] (THEOPTIONSCHOOLofficial|2m0OQPdmr9k) When we are not putting a stop loss, we are not putting a stop loss and target is that okay, any time if I'm making 50% of profit of whatever is the credit received in iron condor, all of us know that okay, iron condor is a credit strategy.
+- [9] (wisetrader2020|FqnnQ44saGI) Vivek Gautam says, "Yes sir, the trade is net short." So you mentioned the August 25th expiry, but you also wrote the 2520 call; look, as long as you are hedged.
+- [9] (tradehunter458|S04sFR7VXMI) Sir, I observed that if I took a 40 point SL in Nifty, I got a 1: 2 risk-to-reward at 230, but if I took a 20 point SL like Uday sir, I could scalp at 1: 1.
+- [9] (tradehunter458|rCNTqI-stw8) There is a red candle, a green candle broke its high, but the problem is if you look below the green candle, the 32 EMA is coming, sorry, the stop loss is coming, so it's a bit doubtful for me.
+- [9] (tradehunter458|jgcjU90Xe3g) Entry taken on the 7:10 candle, but hit stop loss.
+- [9] (hiteshnanwanilive|i4xPC0U52gA) Where we are keeping the stop loss, between 95 and 100, if it builds support there and jumps two-three points, we will plan.
+- [9] (Trader_camohit|SmLMr1BDA54) From here, you bought a stock, the market gave some momentum, and then it came back to hit your stop loss, because if you were aiming for 1: 3, you didn't get it here.
+- [9] (hiteshnanwanilive|PXRy9JWwXm0) If anyone wants to plan according to this spot, place an SL below 950; look at this candle, the low is 952.
+- [9] (tradehunter458|IpG2maYjf8s) Sanket bhai, sorry, the stop loss was at the 12:55 candle.
+- [9] (SEBIRegisteredNanditaRai|dDgGxrErH48) The SL is important zone, 24000 212, right now the breakout is at 210, if it breaks and sustains a little below, then it will be a good job, I mean, then we will get a good move down.
+- [9] (tradehunter458|m3bUqqWhDVI) Hello, at 9:30 the close price had gone too high from entry; should I have waited for a retracement or should I have entered directly at the close with such a big SL?
+- [9] (wisetrader2020|7Xfk6lOCy6g) So, for hedging, the puts are reasonably priced now, because if Bitcoin heads toward its lows and a panic candle forms on Monday before recovery, then Ethereum will head back towards 1200, 1300.
+- [9] (tradehunter458|2xZpEqFMIG0) But if 6 out of 10 of your stop losses are hitting, then you must still have patience.
+- [9] (wisetrader2020|7Xfk6lOCy6g) In call writing, we always buy a hedge strike of 50-60 points.
+- [9] (wisetrader2020|FqnnQ44saGI) I would buy a 2460 Tuesday put, hedge it with a 2540 call for the same expiry, 100 points higher.
+- [9] (Trader_camohit|UkYz4fU2UR0) If I tell you, you will keep the high of this candle or 100, but keep in mind not to keep a stop loss of less than 40 points.
+- [9] (hiteshnanwanilive|IEeWIxF4rL0) A buy trade in BTC with a 200-point stop loss, because it's a breakout in BTC, okay, that works.
+- [9] (Quantsapp|lZCT-Fkwdl8) Credit Spread aur Hedged Strangle Strategy (Hindi) | Quantsapp | Quantsapp
+- [9] (learnwithmishan|FwwmmIwWpBo) Today was our Day 12:30 K to 3 Lakh Challenge, and my entry into the Nifty here was above a breakout, with a stop loss of only five or ten points and a target of 30 points.
+- [9] (tradehunter458|QsnTiXqSiK0) As soon as it hits 1: 1, I will move the stop loss directly to the entry price so that even if it reverses from the support, I won't have a problem.
+- [9] (learntradingwithkb|QCWL7iZLPXg) No, if the 386 level breaks out and the signal candle gives a closing below the 386 level, our risk management will be ruined.
+- [9] (wisetrader2020|7Xfk6lOCy6g) I am net long on Bitcoin, you know, with a 46,000 Bitcoin call for Tuesday’s expiry and hedged with Ethereum puts.
+- [9] (tradehunter458|bmMcFV0Z_UA) The 7:50 candle, the SL was hit at the 7:50 candle.
+- [9] (SEBIRegisteredNanditaRai|HuphPh5HVtM) Positionally, the stop loss is forming lower, then there is support at 107.
+- [9] (SEBIRegisteredNanditaRai|dDgGxrErH48) As for Max, if you want to move with a stop loss, then what I can think of right now, I mean, I can see, is that 24,300 is a good resistance as of now.
+- [9] (Trader_camohit|xzprH8eLeOo) Whichever candle's low breaks first, you should buy a put below that same candle and place a 15- point stop loss in Nifty.
+- [9] (wisetrader2020|QvbTSnyZLXw) And suppose there were 100 lots, then the same 100 lots of Monday expiry's near in-the-money option, 2530 , 2540......bought that and will keep writing, and hedge is also cheap, a closer one at 2460 or 2480.
+- [9] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) I told you that whenever a green candle is crossing in the 5-minute timeframe, you can buy and the SL will be below it.
+- [9] (Quantsapp|j9TaFanu_nw) Option Hedging aur 9:15 par Trade Kyun Na Kare (Hindi) | Quantsapp | Quantsapp
+- [9] (learntradingwithkb|VX3s7XMKq0I) I would have got the target but I will not take the trade in such big candles because in such big candles my stop loss would be very big because if I take a trade here at its low then my stop loss would be at least 220 points, such a big risk.
+- [9] (intradayartist|fnItboQUPrI) After reaching almost 80% of the target, Nifty hit my stop loss with some big candles.
+- [9] (tradehunter458|37NPjXISkxE) If this candle closes, a re-entry will form, but it's a 440-point SL.
+- [9] (tradehunter458|kRofkKhlyP8) I told you two or three ways to minimize it; if you book 50%of the quantity at 1: 1, then even if it returns and hits your stop loss, there will be no loss from your pocket, so the fear decreases.
+- [9] (learntradingwithkb|yy9M2XEYLR4) And then, uh, you should take your target at 1: 1 and 1: 2, and your stop loss should be the high of the candle.
+- [9] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) For Bank Nifty, if I talk about the maximum stop loss, 57935 is the range, and this is a good support zone.
+- [9] (hiteshnanwanilive|GoQ7aF9I6Jg) After 250 200 450 450, put of 84,800, first trade 375 to 540, second trade 460 to 560, third trade 465 to 517, fourth trade 40 point 50 point SL, fifth trade here is this view on breakout, keep it, it will go to 700, if you did it then it is good.
+- [9] (Trader_camohit|yNjqWiYnAjk) Within this, if a red candle forms and closes below on a 1-minute timeframe, as soon as its low breaks, I will immediately take a put entry and place my stop loss at its high.
+- [9] (tradehunter458|doTl0UN6wH4) Rocky brother, I traded on the 6:30 candle, SL hit, so I'm done for the day.
+- [9] (SEBIRegisteredNanditaRai|LvywvM0Opw0) A strict stop loss of 78948 is a good resistance zone, because overall, I'm expecting a sell-on-rise structure.
+- [9] (SEBIRegisteredNanditaRai|b3g-xwLtjns) If I talk about a stop loss, 2420 can work as a good support for TCS.
+- [9] (tradehunter458|XadwN10WIUI) If you entered on the 35 candle, there is no question of the SL being hit.
+- [9] (learntradingwithkb|VX3s7XMKq0I) You can mark its high and its high like broken here in 1050 candle, you can trade, here the target of 1 2 would have come, then your trailing stop loss would have been set here, okay and here is the cross over.
+- [9] (SEBIRegisteredNanditaRai|dDgGxrErH48) And if you need a stop loss for Bank Nifty, then the zone from 58300 to 388 is a major resistance for Bank Nifty, isn't it?
+- [9] (Quantsapp|1ILZr15-xOg) So for example, if we have taken 21, then the average of the low of 21 candles and the average of the high of 21 candles is taken to create a range, and based on that, we trail the stop loss.
+- [9] (BeingTraderOfficial|ItIRg5iOYCo) You can see here that the first trade taken at 9:36 hit its stop loss.
+- [9] (POWEROFSTOCKSBySubasish|HVp5nsWWscU) Now, if I take a trade, I will plan to place a 200-point stop loss if it comes below the previous resistance and plan for a 3,000-point target.
+- [9] (tradehunter458|k2-BolEnu9k) Should I take a fixed 12-point SL, or sometimes on big candles, no, 12 is max to max, 14 in the worst case, because when I backtested your strategy yesterday, I sometimes got 8 points.
+- [9] (tradehunter458|doTl0UN6wH4) Actually, if you look at it, this is a valid re-entry; a green candle breaking the high of a red candle, but the problem is if you look below the green candle, the stop loss is coming up directly at 32, so that's a bit doubtful for me.
+- [9] (Trader_camohit|GTmDkw5zfg0) One, the RC must cross, and an exceptional case is that if the price has gone below the RC in the option price, then we have to bring it to the candle that crossed, keep our stop loss at the lowest point, and wait for a 50% retest.
+- [9] (tradehunter458|bWbsg69FlDw) I will give you a very small stop loss of 30-40 pips, just 40 pips, and keep a target of 80 or 100 pips, but this scalp trade will drag on for a long time because the international Gold market hasn't opened yet.
+- [9] (SEBIRegisteredNanditaRai|x6hyL5EVnEg) Before the results, we added TCS right from the dip with a stop loss of 2000, and even today, if you look at TCS, it is trading with a positivity of about 1%.
+- [9] (tradehunter458|zN0qNMsM_k4) It has almost reached 1: 1.3 and is reversing from here, so if the price goes up and hits the stop loss, will your psychology work in your favor?
+- [9] (POWEROFSTOCKSBySubasish|ldUx_UYE31A) If it would have crossed down, we would have sold here with a stop loss of 30-50 rupees as per the strike price.
+- [9] (Quantsapp|9wLKLTuM58c) Learn Option Trading Strategies: Iron Butterfly a Strangle with Hedge.
+- [9] (tradehunter458|bmMcFV0Z_UA) Liquidity plus candle psychology, sir, your stop losses get hit too often.
+- [9] (tradehunter458|rCNTqI-stw8) Rocky brother, I traded on the 6:30 candle, SL hit, so I'm done!
+- [9] (wisetrader2020|vXtFhVqrCY0) So, Saturday's expiry, the 8 th's net short , hedged with a 1930 put option and a 1930 or 40 call option, right?
+- [9] (Trader_camohit|iDkcWihMWDo) If it is an 80-point candle, then we will place our stop loss at its 50%level, friends.
+- [9] (Quantsapp|WcepjCyT5uw) I can place it here with a small stop loss, and if you look at its momentum, even if we expand it a bit, in a few days, if you look here, within about 5-6 days, what was its closing price?
+- [9] (BeingTraderOfficial|x6nrCZYSIac) When you selected far OTM, your view is the same, you are still selling a call, your SL is also the same, so 58*2 Equals ₹ 87 That is your SL.
+- [9] (hiteshnanwanilive|X-X4sZelTa4) If you didn't hit the target in either and didn't scalp, the total stop loss would be 14 plus 4-5, so 18-19, around 20 points.
+- [9] (tradehunter458|87H2bik1OGU) Took an entry on the 7:10 candle, didn't hit stop loss.
+- [9] (tradehunter458|87H2bik1OGU) >> Entered at the 7:10 candle, stop loss got hit.
+- [9] (hiteshnanwanilive|PXRy9JWwXm0) But choose the strike price yourself; if I assume 20-25 points, if you are buying at 975 and placing an SL at 950, that's 25 points in this spot.
+- [9] (tradehunter458|fMDEGeZT_GE) The 10:20 candle was big, brother, the SL would have been big.
+- [9] (tradehunter458|cCvbeqnKgxo) So, if you are going to trade Bitcoin for scalping purposes, I recommend a 100-point SL.
+- [9] (tradehunter458|K96i_UFh6ls) I bought BTC at 105 and placed an SL above the 8:50 candle, and the SL was hit.
+- [9] (BeingTraderOfficial|eEEQU41C4QM) Because you can see for yourself, if a 370 to 400 point movement comes in a one or two-minute candle, if a single candle forms in Bank Nifty, then it becomes very difficult to set a stop loss there , so we will wait patiently, okay?
+- [9] (BeingTraderOfficial|zs8pNAlx8PE) If you're working positionally, I'm telling you that the safest way to hedging is with a 100% strike price gap.
+- [9] (tradehunter458|twHCNF4p_ww) Sir, my SL was hit in the 12:10 candle crossover today.
+- [9] (SEBIRegisteredNanditaRai|pqG4r-27Kd8) And below, if I talk about the SL, then 6930, which is yesterday's Value Area High and the Value Area Low from the day before, like this is a good, good support.
+- [9] (wisetrader2020|CU0eWQ8QbHA) Right, but you can minimize that by adding put writing against it, plus this will give more profit; if call writing plus hedge gives a loss, this will give more profit because 10 lakhs are invested in it.
+- [9] (tradehunter458|Ly-03Cs4KWA) 360, meaning 1: 1, if someone trades here on a green candle closing, then perhaps it's an SL.
+- [9] (ThetaGainers|8OP3yrSsGoI) If you want to use then here if we trade Talking about picking, 465 will be your SL Ok and which entry point will be the entry for you Without taking into account the closing of the weekly You can also take it at the closing of the daily if Here in the market deli upper side there is a good You close on a bullish Greek candle.
+- [9] (learntradingwithkb|9qZ3gimEQpY) Let's say because you have kept a stop loss of 20 points, let's say a stop loss of 20 to 25 points is fine, now what will happen for the rest of the day, if that few Nifty falls 35 40 points, then your SL will be but on the expiry day, if it falls 20 to 22 points, even if the option falls, Nifty comes down, your law stop loss of 20 to 25 points will be hit, if you go deep in the money.
+- [9] (ThetaGainers|8OP3yrSsGoI) completely satisfies and then At this time he had a breakout and breakout The lower level in it will be called ASL and The price of its SL is around Rs 920 and The current running market is Rs 950.
+- [9] (hiteshnanwanilive|F7mOJv6e048) Either take it when it crosses above 125 with a 10-point stop loss at 115, or let a three-four point support form anywhere.
+- [9] (hiteshnanwanilive|Jo9VcKGixuA) We will also keep the 82,500 put option on the watchlist and see if this breakout sustains in the 82,500 put, and if it retests, we can also play the breakout with a small stop loss.
+- [9] (BeingTraderOfficial|eHaJNCCOEAs) how to select strike price for future hedging | future hedging with options | strike price selection | BeingTraderOfficial
+- [9] (tradehunter458|cCGLmoO7sio) 6:00 o'clock candle, two stop losses hit today, so no trade now, yes, Gold trapped many people today.
+- [9] (learntradingwithkb|VX3s7XMKq0I) SI was checked here, RSR SI was below 50, here it was absolutely confirmed trade, stop loss was made, then this candle gave a cross over of 955 candle, but here there is a problem that RAI has just crossed 50.
+- [9] (SEBIRegisteredNanditaRai|PDC4K1zFv1Q) So overall, if I talk about strict support or stop loss, in my opinion, 2550 is a good support, and if I talk about targets, I think we could see levels of 2750 and then 2850 in Asian Paints in the coming days.
+- [9] (tradehunter458|8u4EIbFxcgM) Sir, if the 10: 5 candle closes below, where should I place my SL?
+- [9] (tradehunter458|8u4EIbFxcgM) On hold, if the 105 candle closes below , where would we place the SL?
+- [9] (tradehunter458|8u4EIbFxcgM) Even if the 105 candle had closed below here, we would have kept the same SL.
+- [9] (Trader_camohit|UkYz4fU2UR0) Or if you want to be on the safe side, then keep 50 points, because if the candle is very small, your stop loss could hit due to volatility as market conditions are changing a bit right now .
+- [9] (THEOPTIONSCHOOLofficial|o9r-ugJB63k) And what kind of courage I need to keep that, okay, I need to keep a courage of 30 points, 40 points, or 50 points, and then I'm done with I need to say that, no no, 30 points is maximum, beyond that I should put a stop loss and get out of the straddle.
+- [9] (unknown|HhP-NV-Ea9A) % drawdown, then eventually the return of 3
+- [9] (tradehunter458|lq_Dn-YToOo) Yesterday at 3:25, an SL was hit in a trade.
+- [9] (learnwithmishan|9pEFJKh0ERY) Perfect Lot Size, Target and Stoploss for SENSEX to trade expiry  #trading #scalping #livetrade | learnwithmishan
+- [9] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) I took the first trade and got an SL hit of Rs.30 I took second trade and got a SL of Rs 30 If I am taking third trade by seeing price action If here I make a profit of Rs.60 then no doubt my day will be saved Earlier I had lost Rs.30 each, now I have recovered Rs 60.
+- [9] (SEBIRegisteredNanditaRai|1RAJU9vgXHY) Before the results, we added TCS at a dip with a stop loss of 2000.
+- [9] (learntradingwithkb|QCWL7iZLPXg) The rules remain the same: if a 3 or 5- minute candle closes, we will take a trade, with the 0.618 level as our entry and the 0 level as our stop loss.
+- [9] (wisetrader2020|k1IwOZNSqiU) It's possible the Fed may not raise the rate, or if it does, and the commentary is positive, I'll hedge by buying approximately 3%out-of-the-money calls (2500).
+- [9] (POWEROFSTOCKSBySubasish|ldUx_UYE31A) If it's ATM, your stop loss will be 30-50.
+- [9] (ShankysTrading|3haLG2KC9bY) [clears throat] So now there's a clarity it might drop down from here candle beta then your SL is gone or else there is a chance in 4 hour time frame that is what is nothing it is a triple one 200 EMA we have to be standing first [clears throat] 9% people make a loss 1 EMA.
+- [9] (SEBIRegisteredNanditaRai|3hplgklYmRA) You can wait for this candle to close in Bank Nifty because if you want a positional stop loss, the zone of 63,350 and 480 is the positional stop loss.
+- [9] (Trader_camohit|8yTWUpV9Y68) So think for yourself, if one stop loss costs you 2000, is that worth it, or is paying 199 to learn everything correctly and become disciplined worth it; you are wise enough yourself.
+- [9] (wisetrader2020|-IyG_oo_mdE) Taken a net long position in futures around 2305 to 2310, and hedged them with the November 6th expiry, right?
+- [9] (tradehunter458|L6w1_oUXNFk) I sold in gold at the 8:00 candle with a 10-point SL, but it only gave 1.
+- [8] (intradayartist|f8kiRWcQoMY) If any green candle closes at this level, then all the sellers 'stop losses will be triggered.
+- [8] (Trader_camohit|WAPkYJuh7ds) Then, whichever candle's high is broken, we have to take an entry there and keep the stop loss below that same candle.
+- [8] (NiftyLivewithVivek|H3LAx9lYyfs) A reversal is possible from here, and if it breaks this candle, our SL is bound to get hit .
+- [8] (wisetrader2020|tl7xstoIZoI) Hello Sharma, good evening Maruti; if Ethereum hits 1640-1630, I will exit in profit because of the hedge puts.
+- [8] (NiftyLivewithVivek|iWr5c6jcIY8) If the market takes resistance from here, then our SL will be hit today and the market will go down.
+- [8] (Trader_camohit|vDW_pqoiE0o) And as soon as the high of this red candle is broken, we will enter, and my stop loss will be just below it.
+- [8] (NiftyLivewithVivek|46R4LopXsOc) Look, there is a small gap between this candle and our SL, but even if the market goes up to here, it will hit our SL, and if it has to fall from here, it will.
+- [8] (tradehunter458|jPkJpM_JsJc) Also , took a sell on Gold at 5 minutes around 6 PM, it hit SL then TP.
+- [8] (tradehunter458|a6vWQAtv05E) If the SL is coming out to be 14, always keep it at 12 points in Gold.
+- [8] (Trader_camohit|W2Al64d1YZU) After that, when the market goes down and enters it, and if it forms a red candle, you should take your entry upon the breakout of its low, and your stop loss will be above that same red candle .
+- [8] (tradehunter458|QXA17ZArO3k) If someone trades on this green candle's closing, they're likely to have an SL.
+- [8] (wisetrader2020|-IyG_oo_mdE) And if it gives 40 points on the opposite side, if you are hedged, you can exit cost-to-cost.
+- [8] (tradehunter458|1e4f5YdHrMg) Obviously, when the market moves towards the SL, even the best people lose their patience.
+- [8] (tradehunter458|4TEJOsKiZrY) >> I went long on BTC at 5:55, but the SL was hit.
+- [8] (NiftyLivewithVivek|m_wAj1vpBvc) But I'm going to wait for it because if you look at it now, anyone who comes to sell will definitely have their SL around 24,000.
+- [8] (learntradingwithkb|UCt6YbtSt7Q) Because generally, when we take a breakout or breakdown trade, what is our stop loss?
+- [8] (hiteshnanwanilive|IEeWIxF4rL0) If it doesn't sustain at 47, I'll exit with a 6-point SL.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) If the stop loss is small and you are getting fast momentum, then the risk to reward will be very good.
+- [8] (tradehunter458|l_Q61aS4Eec) Okay , if your BTC short is running, then you should place your SL at 596.
+- [8] (tradehunter458|Z9vTeYtUTAU) Dhananjay, if the market is in flow, can you place an SL below a single candle?
+- [8] (tradehunter458|Al8uGtEf0kA) So, when we are waiting for the profit, and suddenly the moving averages start touching each other, or some candles form that appear to be coming inside the moving average, we start to worry that we might lose the visible profit or that it might drop and hit our stop loss.
+- [8] (learntradingwithkb|cCBYsVKiDtA) You will not be able to buy the option by hedging it till the strike price till which our option is open, there will be a limit only that they can buy the out of money option till that strike price.
+- [8] (BeingTraderOfficial|eEEQU41C4QM) But what if I traded and my stop loss was hit repeatedly, my stop loss was hit most of the time, I made small gains and huge losses; then my psychology wouldn't be fine either.
+- [8] (tradehunter458|O_Ki908OHww) 93.86, so I will enter 93.86 in stop loss.
+- [8] (NiftyLivewithVivek|hCd2yll4l94) Let's see if it takes support here, that would be good, otherwise our SL will be hit today.
+- [8] (tradehunter458|dHQrzJ40afo) So, your short entry was here, and if you look at the SL again, consider it 10 points.
+- [8] (tradehunter458|DZhEyjMdY9o) As soon as this candle closes, I will map it out properly— where to enter, where to place the stop loss, everything.
+- [8] (BeingTraderOfficial|gvVP3OqP2lQ) Do option selling and do it through hedging, then you might see excellent results.
+- [8] (tradehunter458|RpggteQRTBk) And if it hits this stop loss and goes below this blue line, a strong selling momentum could be created there.
+- [8] (tradehunter458|IaaQ8mqWJyU) I have done that one also, then I realized I am not putting SL on swing high or swing low, maybe due to fear, otherwise that is a mistake.
+- [8] (tradehunter458|5ExIMAGprz0) News time, brother, don't even open it, never open it at that time, because this candle that formed, people had bought here, some people even had stop losses, but the stop loss doesn't even hit at such times.
+- [8] (abhayvarn|QzxhEYie3SA) Take, if it is Rs 10 lakh then you can take two lots, this is future trading, after that we come to know when we have to exit, how to do risk management, how to book profit because the target which we are giving.
+- [8] (NiftyLivewithVivek|tgflK0AWlOE) If it gives a little movement, we will bring our SL directly to cost because we have taken profits many times by following this pattern, and look, today we were on the call side and faced this candle against us, and after that, we also saw a good fall in the market.
+- [8] (Trader_camohit|2DfQc1WYuL4) Meaning, if you have seen a profit of ₹ 15, you should have the courage to exit at ₹ 10; because many people, once they see a profit of ₹ 15, are unable to exit at ₹ 10 and then end up exiting only after hitting their stop loss.
+- [8] (NiftyLivewithVivek|aBv99iJYIsk) See, even if the full SL gets hit, it doesn't matter, but if it goes up from here again, it will impact our psychology.
+- [8] (learnwithmishan|KMsQbJihiBM) So if a momentum comes, I will quickly trail my stop loss and move the target up.
+- [8] (tradehunter458|uQFF42-y3aw) But my trades hit the SL in a single long candle on the EMA one, but I can't explain that right now.
+- [8] (tradehunter458|fMDEGeZT_GE) At 8:30 I took a sell entry but hit SL.
+- [8] (tradehunter458|sPRnP46CH6g) Or if you want a tight stop loss, you can just keep it at five because small candles are forming anyway, and with small candles, the risk-to-reward ratio is easily achieved.
+- [8] (hiteshnanwanilive|gzKZnqUXpuU) I've done this many times: place a stop loss at the high of the helping candle and sell.
+- [8] (NiftyLivewithVivek|hCd2yll4l94) Friends, yesterday we hit our target in the first, and when the SL was hit in the second trade, many people were commenting on yesterday's video about greed or why I took two trades.
+- [8] (learnwithmishan|ArhqHDkUZxM) So, I will remember that after my cost-to-cost exit, the trade went to 167 or hit the stop loss.
+- [8] (SEBIRegisteredNanditaRai|6230Q1csBDs) And if we had to set a stop loss, I would tell you...Short around 8,083, plan it there.
+- [8] (BeingTraderOfficial|x6nrCZYSIac) Because look, when you take a max loss of 1%per trade , you will never have a big loss.
+- [8] (thetraderoomsss|wwx3EMckbzg) If it becomes trending, then whenever it pulls back to the EMA, you can do a small scalp with a tight SL.
+- [8] (Quantsapp|V7enEGEjRgg) Similarly, if someone is entering at a swing high here, notice that their stop loss is comparatively larger than the person taking a trade on support, but the problem is that you don't know if this support will sustain or not.
+- [8] (tradehunter458|vvbN8-sqVQ4) So, if you want to sell here, the ideal pullback, its stop loss is this, so you can keep a 300-point stop loss.
+- [8] (wisetrader2020|DH4EbTYd1So) CAR USD, holding until 2600, I will go long in futures with a slight stop loss .
+- [8] (BeingTraderOfficial|zs8pNAlx8PE) V-hedging: If you're selling options positionally, you'll first need a fair amount of patience.
+- [8] (wisetrader2020|CuZrd9Fuw_Y) In a big overnight candle, if you place an SL on both sides, there's bound to be a big swing on one side.
+- [8] (SEBIRegisteredNanditaRai|kHkr1chLyjM) And if you want to hedge, you can buy the 3300 put option or buy the 3200 put option.
+- [8] (tradehunter458|L6w1_oUXNFk) If you want to enter for Part 3 in gold, the SL will be just below this moving average, around here.
+- [8] (wisetrader2020|2Yvhh6LAGHA) Even if the straddle is already in place, you shouldn't keep it since the max loss is already fixed, right?
+- [8] (tradehunter458|_b3C7cTv_Go) If I assume that my SL will always be 250 points in every trade, then that is the same price.
+- [8] (NiftyLivewithVivek|h4Iw3tfl-MU) If it comes down from here, see, I wanted to keep the SL below this candle.
+- [8] (SEBIRegisteredNanditaRai|6g7xown8hMY) But if you want, you can short with a stop loss of 1000.
+- [8] (wisetrader2020|k1IwOZNSqiU) Before that, if I buy hedge options, 150 + 40 lots of futures will become 1190.
+- [8] (tradehunter458|rCNTqI-stw8) Sir, I want to know if you always get a 10-point SL in gold.
+- [8] (intradayartist|2mBbLw1XdCU) Friends, today I took a short entry on this bearish spin bar, but my stop loss was hit within just two candles.
+- [8] (tradehunter458|gBb7Jc_orCQ) BTC short entry at 7:25, just a little above this high near 900 for entry, and something around 900 for your SL.
+- [8] (tradehunter458|DghFKgtyr-M) Good morning Dinesh bhai, good morning, I took a gold entry at 8:50 but it hit the SL and then headed towards the target.
+- [8] (tradehunter458|ct98vduKbSc) Often in pullbacks, the opposite candle doesn't touch, and when it does, the stop loss gets hit.
+- [8] (ThetaGainers|qdxmpwLYq0g) So you must have understood that if we run both of these together, you will get some support in the drawdown, and if I delete this, you will be able to see that its graph is moving in a perfectly straight line.
+- [8] (tradehunter458|VmCEXcckONc) If the market is in flow , can we keep the SL below a single candle?
+- [8] (learnwithmishan|FQIyNu-KP5M) If it hits four, exit at a 4 SL; as for me, I am sticking to the call side.
+- [8] (tradehunter458|_IbVzUcEsDw) If you want to trail the stop loss now, you can do that or you can exit 50%of the quantity .
+- [8] (traddervvipul|2zRuL0hel0g) A very major positional one, fortunately my intraday stop loss for Pfizer is also 4762; I will buy if it goes above 4786.
+- [8] (NiftyLivewithVivek|s-OBuZnzwOo) Well, after hitting our stop loss, the market is forming a strong candle.
+- [8] (NiftyLivewithVivek|-StMHR5uJXs) If this candle's low is broken , our SL is bound to go down.
+- [8] (learnwithmishan|NsjN_3F_V8A) HOW TO MANAGE SECOND TRADE AFTER FIRST STOPLOSS  #scalping #nifty #stockmarket | learnwithmishan
+- [8] (Quantsapp|V89o2tek3RE) And if you have hedged that strategy, whatever you would have made in a plain vanilla long call, a hedge will cost at least 2025 percentage of that.
+- [8] (hiteshnanwanilive|In14ERnnekE) If it goes higher, you'll get a good sell because of the call writers, but if you're buying here, a 300-350 point stop loss for a 600-700 point target isn't a bad trade; you can do it.
+- [8] (abhayvarn|Bqd7IwJOkso) If you are carrying sell position then your SL should be SL of 21,2200.
+- [8] (tradehunter458|d-DXV3Y9DNA) Its stop loss was forming right here, let's say 85, take 100 points, take 150 , so the stop loss should have been hit , why didn't you exit then?
+- [8] (ThetaGainers|gI5PaDCWJ-c) If you do this hedging, a perfect Iron Condor will be created for you.
+- [8] (hiteshnanwanilive|IEeWIxF4rL0) And if it breaks 544, we will go for a small buy and set a small 100- point stop loss in BTC.
+- [8] (BeingTraderOfficial|Lx9XXFGfnn8) And if you keep the stop loss here, maybe it's 1: 1, but if we are trading by selling exactly at the top, our stop loss becomes small and the target, look, the target is always big; we are trading for 100 points.
+- [8] (Quantsapp|1ILZr15-xOg) Now, there is one more thing here; when we are learning to trail the stop loss, another thing comes up, which is booking profits or trading in a disciplined manner.
+- [8] (POWEROFSTOCKSBySubasish|HUuYdLCcXwo) So the intention was that if this stop loss hits, then I got an entry like scalping.
+- [8] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) Suppose my third trade of Rs 30 is also lost and I have lost Rs.90 and 1:2 is my risk to reward After this, if I do the fourth trade So no doubt the market has already spent time to hit 3 SL It may have been 10, 10:30, or 11 o clock After that, if you are taking the fourth trade and also keeping a target of 1:2 You may get 60 points but you won't be able to save today's day today you will lose.
+- [8] (Trader_camohit|jHJwdnAF0u4) After that, as soon as this green candle closed, I trailed my stop loss below it.
+- [8] (learntradingwithkb|VX3s7XMKq0I) Let's take RSI is now 50, okay RSI is now 50 and after a long time now it is 50, its high time you can enter into the trade, you have entered and you can set your target 1:1 1:2 and third When will you do it, I will tell you, like here I have made 20 A, this is our entry point, okay 20 A, stop loss is total 62 points 1:1, if I set 1 2 sorry 1 2 then this is our first target.
+- [8] (Trader_camohit|3EMYY-mj2n4) If you look closely, you can see a small support forming here, and we have placed our stop loss below it.
+- [8] (tradehunter458|j7-sLsiUv28) If you don't depend on that, then at 1: 0, meaning 1: 1, you will exit at break-even, and since you are taking out at least 50%quantity at 1: 1, it means that much is booked, and if it goes down and hits the SL, that will be cut off too because half the quantity will exit at the bottom, so you will reach break-even.
+- [8] (hiteshnanwanilive|bZJ2jICYQ5I) Minimum to minimum, the stop loss is 22 points, so exit only after taking 22 points profit, don't exit before that.
+- [8] (learntradingwithkb|c6kSuIcWJxA) So, if your stop loss is forming more than 100 points in Bank Nifty, then avoid this trade.
+- [8] (NiftyLivewithVivek|TmhJag1QyBo) Obviously, if it goes above this candle, our SL will be triggered.
+- [8] (learntradingwithkb|3PdKmqT-AJY) Breaking below means the low has been broken and if you feel that the momentum of this top market is strong, bullish, then look for the stocks which have broken the high of the inside bar candle, then what will happen is that your Stop losses will be reduced.
+- [8] (POWEROFSTOCKSBySubasish|lBmmZJT42BU) After that, his question was, how to overcome fear even after hitting SL?
+- [8] (Quantsapp|IBuWNclWZQQ) You had to trade here with this stop loss, and after that, you can see the momentum went even higher.
+- [8] (tradehunter458|bp2lRUTgkBE) I said it would be very big, so we'd put a 12-point stop loss or something, the entry was here, but I was the one who told you to avoid it and that was my decision; if you see, your stop loss would have been hit here if you had placed a 12-point stop loss, okay.
+- [8] (unknown|ovQp5I2ZIKs) Because suppose the stop loss is cut at 2:00, then it will be four to five points.
+- [8] (NiftyLivewithVivek|Mb5O0Ce9Buc) It's possible it will extend to the lower support zone, and if it reaches this point, our SL could be triggered.
+- [8] (tradehunter458|ijgo0nzkIQw) Brother, if I use your strategy with my risk management, one trade a day, and the rest, can I get better results?
+- [8] (SEBIRegisteredNanditaRai|mpIpFqZobpg) But eventually, once the stop loss is hit, I have to ask you all to exit, right?
+- [8] (tradehunter458|XhISHfLurok) If you deploy this confirmation criteria into the 9-21 EMA strategy, you will avoid entering the trades where your stop losses would have been hit 6 out of 10 times.
+- [8] (SEBIRegisteredNanditaRai|1RAJU9vgXHY) If you are planning for the short term, then yes, you can keep this stock, you can trail the stop loss at 430, the rest will sustain here above 466.
+- [8] (hiteshnanwanilive|pqWMwrVZEXE) So wherever you buy it later, if you see it sustaining above 85-86, in my opinion, don't give a stop loss bigger than 12 points.
+- [8] (wisetrader2020|3kZ8ylktIIg) In step three, to further reduce the loss—not your current loss , but the potential loss from the call writing plus hedge if a big rally occurs—there is a third step.
+- [8] (TradingwithGroww|s-nNC0idizE) If I assess Nifty trend as up on the monthly, oversold on the weekly, then when I enter it, 250 points below the previous low is going to be my SL.
+- [8] (SEBIRegisteredNanditaRai|rqUQHfGODCE) For those who didn't exit and those who did, I have already said that the 160 zone above 150 is a crucial zone, so place your stop loss above that if you have entered now.
+- [8] (wisetrader2020|taHKqpZMzK0) If you buy a 4-day or 3-day hedge, you'll get $ 25 .
+- [8] (tradehunter458|ekUN8DSaYTY) So , if it closes above the red candle, we can consider this as a stop loss.
+- [8] (wisetrader2020|PX3dNkjckh8) If I sell one lot, I'll buy it and hedge it by buying a call at 48000 for $ 1.
+- [8] (Trader_camohit|kk_Zxi7c54A) But if you trade options, your stop loss here will be loose due to time decay.
+- [8] (Trader_camohit|Lc6-bU5N9yM) Then this red candle broke its low, and your stop loss is here, friends.
+- [8] (tradehunter458|e8odR2JxwAs) If you want to see for Bitcoin with a $ 3 stop loss , then in my opinion, you will have to take a 0.01 lot of BTC there.
+- [8] (Trader_camohit|Lc6-bU5N9yM) This candle forms, and it gave a very small target before hitting your stop loss.
+- [8] (NiftyLivewithVivek|r0ErWhhM69c) Look here, yesterday's closing point could prove to be an important level because if it takes support from here and goes up, our SL will be hit, and if it breaks down, we might get our target .
+- [8] (tradehunter458|b2G6RV4sC_U) So as it came out, if we look at the stop loss from here, 7.83, how far down did it go?
+- [8] (intradayartist|_fQcv1EU4lo) However, shortly after, within the next three candles, Nifty hit my stop loss and it turned out to be a fake breakout.
+- [8] (wisetrader2020|ysO4_MaB_Us) If you know risk management, Then there is no fear or anything like that.
+- [8] (learnwithmishan|M4wUgjARnA0) The stop loss was triggered on the same candle, and then the next candle exploded.
+- [8] (tradehunter458|RpggteQRTBk) And if anyone wants to buy Ethereum from this level, your stop loss should be here at the bottom, 4377, a very small stop loss.
+- [8] (tradehunter458|1U6hv-In9z4) Always keep in mind that whatever capital you are utilizing, whatever capital you have utilized in that trade, if I am utilizing x capital, then I would want to set a stop loss of 5 to 6%of this x.
+- [8] (hiteshnanwanilive|In14ERnnekE) If you can sit with a stop loss on Ethereum at 75, 72, or 73, then stay, otherwise exit at cost where it is running at 85.
+- [8] (unknown|_Crz8qhND7g) So if we do intraday then SL above the Hammer Down candle.
+- [8] (learntradingwithkb|llmkDwvkbgM) Setup What you should do If you buy ₹10 then you will trail it If it comes to ₹20 then stop loss If it comes to ₹10 20 30 then you will trail the stop loss ₹ So that you can take big profits because If you exit in small profit then there is no use of setup because if you tell me one thing, on September 12, ₹ 10 option of Nifty went up to ₹ 2000000.
+- [8] (NiftyLivewithVivek|r3uQnB3wvG8) If it takes resistance from here, our stop loss will be hit.
+- [8] (tradehunter458|g8NEbzqvouk) So if it closes above the red candle, if we consider this stop loss.
+- [8] (Trader_camohit|bo1Nkmjm4sw) The low of this small red candle broke, so you need to enter on that small candle and place your stop loss just below its swing.
+- [8] (tradehunter458|rSg3HNNNZv0) There was a good short entry in Gold Morning, but my trailing SL hit at 1: 3 , then it gave 1: 6.
+- [8] (tradehunter458|A9QB8c89fGQ) You did 4367, yes that's fine, 67 will work, others can also trail the stop loss, four likes are short of 50, finish that topic first, quickly like if anyone has it pending.
+- [8] (learntradingwithkb|UCt6YbtSt7Q) So, if we take a trade with this big candle, our stop loss will become too large.
+- [8] (THEOPTIONSCHOOLofficial|vGKi3TIBkcg) And if I just put a stop loss here, I can put stop loss based on M2M and if I say let us say -50 is my stop loss, I can enter a target also.
+- [8] (learntradingwithkb|QCWL7iZLPXg) And after that, for risk management, Fibonacci is also price action.
+- [8] (NiftyLivewithVivek|46R4LopXsOc) If this candle goes up and breaks the high of the previous candle, I will trail my SL below this candle.
+- [8] (Trader_camohit|aFTrY_Uuaxc) After that, if you look, friends, the market enters it immediately, and as soon as its low breaks—it must have broken on the 1-minute chart—you place your stop loss with a slight buffer, and you will see that a sharp sell-off occurred immediately from there.
+- [8] (Trader_camohit|KSBgkFcfqz0) But if you are seeing such a good trend , keep trailing your stop loss below the green candle, so you can get a very good target.
+- [8] (hiteshnanwanilive|bZJ2jICYQ5I) How much, 160, 180, if you get it at 178, we can buy it from here and leave it with a stop loss of 160 or 158.
+- [8] (wisetrader2020|_uvLH_RzOfM) If I buy 50 lots of futures, I'll buy the hedge for that first.
+- [8] (Quantsapp|V7enEGEjRgg) And as soon as you mark the high of the candle, that high becomes your entry point, and then you can trade with the low as your stop loss.
+- [8] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) So, if you have held it for the long term, you can keep it with a stop loss of 68.
+- [8] (wisetrader2020|FqnnQ44saGI) As long as you are hedged, call writing is also fine.
+- [8] (tradehunter458|OIJ47AX2RxY) No, for entry and exit, if you want a small risk-to-reward ratio and want to set a small stop loss, you can trade on 5 minutes.
+- [8] (Trader_camohit|vcHlJWOCVu8) Accept the SL, and after that, you will see a red candle again here after a while.
+- [8] (wisetrader2020|taHKqpZMzK0) So we need to buy every expiry hedge.
+- [8] (abhayvarn|tJFO-KfGCKU) Start stop loss stops important 23,50 23,50 exit target 23 22,900 22 2,790 or final target 22,650 target 23,000 put or 22,900 put to sell around 23,000 level start if starts falling if starts falling from this level start falling from this level.
+- [8] (tradehunter458|vl_M-BHYQVg) So, if someone entered directly on the breakout, their stop loss would definitely have been hit.
+- [8] (learnwithmishan|yKaLti-uYxc) So, when the first candle closed below, I knew right then that this trade was going to hit the stop loss.
+- [8] (BeingTraderOfficial|eEEQU41C4QM) If you were to enter here now, your same trade would only be 1: 1, because your stop loss has become larger as you couldn't take advantage of that initial movement.
+- [8] (SEBIRegisteredNanditaRai|1Zldz4q0Rdw) So, 75%to 85% of the trade has been profitable and even in the remaining, you guide us to exit before the stop loss minimizes the loss.
+- [8] (TRADINGCAFEINDIA|9XSjd5WOfBc) Basically, the breakout candle, and where the continuation candle after that is visible, I will first place the SL in the system near its base.
+- [8] (NiftyLivewithVivek|-kmdDwe6XTQ) After this, if a strong green candle forms, I will move my SL to CTC and make this trade risk-free.
+- [8] (traddervvipul|oj1879ZKfSs) It will swing back for you, but the stop loss will be 42.25; get out if it hits that.
+- [8] (tradehunter458|r1arbsamRNw) I've done that one too, then I realized I'm not putting SL on swing high and swing low, maybe because of fear, otherwise that's a mistake.
+- [8] (NiftyLivewithVivek|NqWpNEkoMEE) Let's see, if it takes support from here , there's a chance to reach our target, and if it fails, our SL is right below this candle.
+- [8] (ThetaGainers|IbBVdsqIcOc) But actually strangle ke sath problem hi yahi hai ki premium jab aap OTMs bechte ho dono side se to aapke na jo power of hedging hai wo slow pad jaati hai.
+- [8] (tradehunter458|yrkDWD-lIMI) A BTC short entry at 7:25, entry just a bit above its high near 900, and your SL somewhere here near 900.
+- [8] (Trader_camohit|Lc6-bU5N9yM) Now friends, you need to keep one thing in mind: if you want to hold this, the stop loss must be placed below this swing low, and if the first candle formed hits that stop loss, you will have to ignore it.
+- [8] (wisetrader2020|FqnnQ44saGI) If I buy 50 lots, then 15 to 45...It will cost about $ 200 to $ 250; for the put hedge , at least 1/4th position, which is about...Around $ 500.
+- [8] (SEBIRegisteredNanditaRai|O-6o8YEzFmA) If you give one sell trade daily, our viewers will be in profit every day; even with hedging, it would be almost 1 to 1.5 lakh.
+- [8] (ThetaGainers|4QFQ3PnohEg) You will understand better if you have read till now Like the video and subscribe to Theta Gus did not do Okay let's get started so if I If I ask you a normal question then We read Triangle, read Stedel, both naked Naked means that in which you Hedges are not bought by hedges.
+- [8] (NiftyLivewithVivek|-kmdDwe6XTQ) But when this candle formed, I should have trailed my SL somewhere here.
+- [8] (tradehunter458|sPRnP46CH6g) I said, "Why did he suddenly start saying that?" Hello Sir, there was a sell entry in Gold at 12:20, hit SL, the logic was perfect, right Sir?
+- [8] (learntradingwithkb|yy9M2XEYLR4) But one more thing, when you are holding the third lot, waiting until another inside bar candle forms, your stop loss should be at cost-to-cost so that if the market reverses, you don't face a loss.
+- [8] (tradehunter458|_xeVnwH8SRo) Enter here, put the stop loss here—if it's one BTC, put it around 120-150.
+- [8] (SEBIRegisteredNanditaRai|Tsib1i2-4DE) That’s why I’m saying, those who are planning, let’s suppose it formed from this zone, then plan for a small scalp or keep trailing your stop loss.
+- [8] (SEBIRegisteredNanditaRai|JaGEU1lD5nc) Even if a stop loss gets hit during momentum, it is fine.
+- [8] (intradayartist|ysPHSsa0TvY) If you look at the logic carefully, the stop losses of those buyers were there when that bullish engulfing candle appeared, and finally, those buyers 'stop losses were triggered here.
+- [8] (NiftyLivewithVivek|xwRb8t9Lv5c) Before I could move the trade to cost-to-cost, the market reversed slightly, and as the second candle formed, my stop loss was hit.
+- [8] (ThetaGainers|0TjVcPno8rg) Gap up, gap down, whatever happens Let's talk about fully hedged position here And this is the simplest form of Trading is the simplest form of trading If you are a newcomer you need to know this One lot each in live market by applying You should try Atlyst and I recommend you to I guarantee that you will learn it yourself.
+- [8] (ThetaGainers|4VSiMstJNyA) And we will keep watching this gradually , and if the algo I am testing now manages the strangle correctly, hits SL and TP properly, and everything is working well.
+- [8] (learntradingwithkb|mxsROx88f5w) Because after taking a stop loss at 900, I will enter at 899 and my target will be 891.
+- [8] (SEBIRegisteredNanditaRai|Tsib1i2-4DE) Look here, if you are planning for the short term, then yes, you can keep this stock, and you can trail the stop loss to 430; the rest is that it will sustain above 466.
+- [8] (TradingwithGroww|YvbX_85OtTw) You would enter a short signal somewhere around here which is 23913 and when you enter the short trade your initial stop loss is going to be the super trend upper band which is around [music] 24,153.
+- [8] (POWEROFSTOCKSBySubasish|hsoKGNxKwgA) The exchange which has more volume is expired everyday It is not like you pick up all the things and say that it is expiry everyday It will create a lot of confusion People will not see it as hedge Let's say if everyday bank nifty expiry happens Tomorrow morning I have a very good share in the bank HDFC What will I do?
+- [8] (NiftyLivewithVivek|Mb5O0Ce9Buc) You can see that if I had taken a trade after seeing this candle on the call side, the market would have reversed from there, triggering my SL.
+- [8] (POWEROFSTOCKSBySubasish|zSMDeXlJCvk) If you say that no, in the long run, if someone had sold he got the profit here, 2 or 3 Sl will be gone there Then someone must have bought here, he got a profit here.
+- [8] (wisetrader2020|FSw7dv1a_vU) If there isn't one, we'll continue making money through call writing and hedging.
+- [8] (learntradingwithkb|9qZ3gimEQpY) Slow movement means the price of your option will keep falling and on Monday, if there is a small movement downwards, then your SL will not be hit, but what will happen on Thursday, if there is a small movement downwards, then your SL will be hit, that is why you have to face these two problems on expiry.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Because whenever you catch a fast momentum, then the profit of two things is very high One is that you don't need to keep the stop loss high.
+- [8] (tradehunter458|doTl0UN6wH4) Sir, sir, I want to know if you always keep a 10-point SL in gold?
+- [8] (wisetrader2020|I9li7ReuamQ) If this rally continues and hits new highs of 26,500 or 27,000, I'll exit my hedged calls and buy 27,000 puts.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Because the buyers will be added later the SL will hit earlier So here a price will do a lot of momentum, it can be a breakout failure, it can be a reversal but you can see a sharp buying momentum here because a lot of people have SL here first, if it is a good level for the buyers, then the buyers will add it continuously.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) If you catch this momentum, if you trade here, because there are a lot of sellers here have the SL point If it touches, then definitely you can get a big momentum.
+- [8] (NiftyLivewithVivek|Yn5wiCcbU04) But because it took too long, we hit our SL by just a few points due to time decay.
+- [8] (wisetrader2020|rWfUr8Aeuww) Then I'll have to do put writing in proper risk management mode.
+- [8] (tradehunter458|wIxnbkXHfRA) A 100-110 point SL; it’s not always the case that if you have low capital, you use a small SL.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Similar in trading, first you have to learn discipline if you trade in one lakh, if you trade in one quantity, trade with SL so that your psychology is not intact.
+- [8] (tradehunter458|l_Q61aS4Eec) If you want to trade, you can, but you will have to keep the stop loss at the high of the green candle.
+- [8] (Trader_camohit|NK3uuCy8CDE) So, as soon as the low of the green candle breaks, we will immediately buy a put and place our stop loss on the upside.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) That means if it is crossing in single candle here, we have to put SL in the same candle.
+- [8] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) So if you can see the SL of many people in one place, if it breaks, then there is a chance of a big momentum in the same favour.
+- [8] (learntradingwithkb|tVUHpfXKAoo) What will happen from this is that your entries against the market momentum will stop, then your stop loss will be reduced.
+- [8] (TRADINGCAFEINDIA|qBYBynP3UeE) I have taken a breakdown trade, and even in a breakdown trade, my risk is only for one candle, so it is very important that we know how small the stop loss should be wherever we enter.
+- [8] (TRADINGCAFEINDIA|-r7_LOfh8To) And the base of the large candle before that was acting as my stop loss.
+- [8] (tradehunter458|i600Qfz1u90) If you want to scalp, you can keep the SL there according to your plan, no problem.
+- [8] (unknown|_-Qs4OT6vdI) above the VWAP, then your stop loss
+- [8] (learntradingwithkb|wz7y9VmyQZk) If you enter a trade in Nifty then your target of 10 points is 10 points, stop loss is 10 points and as soon as you enter the trade, you get your target and stop loss in the immediate system.
+- [8] (POWEROFSTOCKSBySubasish|dNwVsYTc5ro) Agar let say 50 rupaye ka agar let say stop loss koi lagata hai 10 rupaye mein sell karke, khud sochiye risk to reward kya ho gaya?
+- [8] (intradayartist|1tPeaXw2d1o) If you look at the price action, those who took a trade on the day high breakout will have their stop losses at this neckline.
+- [8] (tradehunter458|DQx--OarmTY) So, after all these experiences, a common question in a retail trader's mind is: "Sir, how did the operator know my stop loss?""How did the operator specifically hunt my stop loss?" So guys, this is all a game of psychology.
+- [8] (tradehunter458|d-DXV3Y9DNA) Tell me, a sell entry formed here, let's say you entered and your stop loss was hit, I'll assume your 200-point stop loss was triggered, but what about all the targets you got after that?
+- [8] (intradayartist|uUdZsmtrimg) Immediately after taking the trade, a very large red candle appeared , so I exited half my quantity here as per risk management.
+- [8] (POWEROFSTOCKSBySubasish|g540X0qtJSY) I hope you understand my point I never have an emotional attachment with any stock If my intention is to buy 10 stocks and I will come down from 10 to 4 stocks So I'll take them out at the stop-loss but the 4 stocks that will go upside They can definitely give me profit much more than the stop loss they are going to give.
+- [8] (tradehunter458|JLhtqmvl2o0) Today, during the 4:45 crossover, I caught the swing before the crossover, so I set a 50-point SL.
+- [8] (learntradingwithkb|yy9M2XEYLR4) I will avoid—ask you to avoid this kind of stop loss in scalping.
+- [8] (abhayvarn|4oVRRVhoEUs) You will enter OK and your stop loss will be here, the low of the candle will be the low of the candle, that will be your stop loss.
+- [8] (tradehunter458|AkV69zI_u7o) Go in any trade if your setup allows you with proper SL and TP, so no need to fear.
+- [8] (learntradingwithkb|c6kSuIcWJxA) If your stop loss in Bank Nifty exceeds 100 points, then avoid that trade.
+- [8] (THEOPTIONSCHOOLofficial|EAeOVqzOOiM) Strangle basically is a combination of out of money call and out of money put and we buy hedges.
+- [8] (tradehunter458|QXA17ZArO3k) Yes, if they traded on this one, the SL would have been placed here as well because the candle's range increased.
+- [8] (TradingwithGroww|Rzae3gyhpwc) Similarly, even if you're short 10 delta options in the front month, you don't want to buy 10 delta options as your hedge because they're still overpriced.
+- [8] (tradehunter458|uQFF42-y3aw) Okay, if one wants to trade in oil, can we use the inverted hammer candle as the SL?
+- [8] (tradehunter458|zd5wGv3d-xM) If your stop loss was here, below the candle's low, it was a seven-point stop loss.
+- [8] (Trader_camohit|Wfc8VsWyT4E) Whenever your sell point appears here, as soon as any candle's low is broken, you must immediately buy and place a stop loss above the candle whose low it broke.
+- [8] (Trader_camohit|W2Al64d1YZU) As soon as the market moves above it, enter immediately and place your stop loss below that same green candle.
+- [8] (tradehunter458|JbBi19intgY) Even if you use a 200 point SL with a 0.05 lot, your SL will go to 7825, a maximum of $ 1, not more than that.
+- [8] (POWEROFSTOCKSBySubasish|lApDvsAPGYw) If I tell you where everyone's SL is, it will be below this next candle or below that one.
+- [8] (learntradingwithkb|1zLVt3PMlbA) So that is why I am saying, if you are short on Nifty, then keep your stop loss a bit tight at 22,000 and keep it in the system.
+- [8] (tradehunter458|-1YhL0at8Os) At least if it reverses and hits the SL, nothing will be lost from your pocket, and if it hits 1: 2, then exit everything.
+- [8] (tradehunter458|_Vb_URupqdI) If we take an SL of 200 points with 0.05 lots, your SL will be 7825.
+- [8] (hiteshnanwanilive|aAkUY09g9jM) >> This is nice; if your SL hits, it's premium decay, and if the trade works, it's Hitesh's magic, wow brother, wow.
+- [8] (ThetaGainers|Vq-zpuRUJXY) If I take SL then no problem, I am here Which is ₹, I will strangle them and earn profit.
+- [8] (wisetrader2020|UjmlYNimITY) So you exit the hedge calls only when the 25,000 invested at least reaches 75,000 to cover the puts.
+- [8] (POWEROFSTOCKSBySubasish|HUuYdLCcXwo) It is possible that if this breakout is made from here, then the stop loss of this can be Rs.
+- [8] (BeingTraderOfficial|s3RkzPyQV2Q) If you are afraid of max loss, you can convert it into a butterfly.
+- [8] (intradayartist|NAug7ZFXV0g) And if a bearish candle closes below this line here, then all the buyers 'stop losses will be triggered, and the market could fall.
+- [8] (TradingwithGroww|s-nNC0idizE) The stop losses are very close by and the stock has less than three to four candles within which if it performs, it's good.
+- [8] (learnwithmishan|mxpsImhQ6uI) And always remember one thing, if you are getting 1: 2, like here the stop loss was 10 points and you are getting 20 points.
+- [8] (Trader_camohit|W2Al64d1YZU) For instance, if the market hits the stop loss and then moves up after a few candles.
+- [8] (NiftyLivewithVivek|ST8vkD8KxeI) After that, when the market took support from this very level, my SL was hit.
+- [8] (learntradingwithkb|mxsROx88f5w) If I trade it using the supply and demand zone, I will take a long opportunity here with a stop loss of 560 and I will take a trade.
+- [8] (tradehunter458|4tHKs339GNg) If the SL is coming out at 14, always keep it at 12 points in gold.
+- [8] (ThetaGainers|CsHhtVrsIkg) When it moves downwards and the option you sold goes below its previous low and forms a large red candle there, you can gradually shift your trailing stop loss to each subsequent swing.
+- [8] (POWEROFSTOCKSBySubasish|g540X0qtJSY) If we see Home first's monthly chart Somewhere my stop loss is around 525 If it goes comes down to 200 points then I will be going to exit this trade If it goes up continuously then I will hold it for at least 1:3 or 1:4 Hit the like button if you like to see my total portfolio.
+- [8] (tradehunter458|ffcuudSY9-4) Okay, so if I mark a short position here based on this, then in my opinion, your stop loss will be the previous swing high/ swing low, so this will be your stop loss of 133, and accordingly, if the target is 133, your target will be here .
+- [8] (tradehunter458|4wabl6ScwJA) Your short entry will be here, the stop loss will be exactly at the high of this swing point, and the 1: 1 target is currently running, and after that, the 1: 2 target will be somewhere down here.
+- [8] (POWEROFSTOCKSBySubasish|fBTMspiqjS4) Next candle onwards if it breaks down, we will take entry here, it will be a stop loss.
+- [8] (traddervvipul|oj1879ZKfSs) Set a stop loss of 107; if it goes below that, exit.
+- [8] (tradehunter458|wIxnbkXHfRA) The crossover to the downside at 8:20 AM, after taking an entry on that pullback, the stop loss was hit.
+- [8] (abhayvarn|pRh9sC8vrOU) Then we will sell ok and where we have to buy then we have to buy in the range of 150 to 240 ok we have to buy in the range of 150 to 240 this range is quite good if we buy then we Our stop loss will be 350, 150, 233,150 and if we sell above then our stop loss will be 430.
+- [8] (hiteshnanwanilive|PXRy9JWwXm0) The trade is still risky, but if you buy at 500, the SL will be smaller.
+- [8] (tradehunter458|dNB2-F9Sbog) If you can take an extra load of 20-30 points, then you can enter because the stop loss won't change.
+- [8] (intradayartist|9Qhod78Ep9g) After staying sideways for a long time, the stop loss finally hit, but the loss is only around 1600.
+- [8] (abhayvarn|QzxhEYie3SA) The target was finalized till 280, 380, okay, like IDBI too, you see, the target of 100 was finalized till 103, 105, 117, okay, so when do you have to exit in this, we use trailing stop loss method, this is the best method, this is the big profit.
+- [8] (tradehunter458|qV5Lb4U9X6E) I had said it would be too large, so we would place a 12-point stop loss, the entry was somewhere here, but I was the one who told you to avoid it, and that was my decision; if you look, your stop loss would have hit here if you had placed a 12-point stop loss, okay.
+- [8] (tradehunter458|292a3rc1bBA) So as it came out, if we look at the stop loss from here, it's 7.83; how much did it go down?
+- [8] (THEOPTIONSCHOOLofficial|QN4dC1a11LM) So, that is why all these trades which are done at extreme ends should be done for next expiry and with a lot of hedging and with the mindset, if required, we need to uh really really take the trade.
+- [8] (tradehunter458|X6oQPDW37UQ) The SL becomes too big after the candle closes.
+- [8] (unknown|zm-Cx67lU2M) For example, in momentum investing strategies, if you want to reduce drawdown, can you take
+- [8] (learnwithmishan|UTIQMV8dpVo) But your level is above, so you can enter on the crossing ; when the market crosses this level, you can set a stop loss below the trend line and set your target of 25 points.
+- [8] (thetraderoomsss|UuIC8EiVfWI) After working hard again, this drawdown , this loss of capital, this loss that you're seeing, again and again, a professional trader considers it as a certain event, thinking, "Yes, it's possible.
+- [8] (wisetrader2020|5-MMRflU4XI) Hedging, if you’ve written one or two percent away and the position starts losing, there’s a discipline of reverse writing, right?
+- [8] (wisetrader2020|5-MMRflU4XI) Those who are hedging properly, using position sizing and discipline...if they haven't made money, they haven't lost any either, right?
+- [8] (learnwithmishan|HhlQWE81k3U) So, after waiting for a long time, I moved my trailing stop loss to 10 points.
+- [8] (SEBIRegisteredNanditaRai|u6xtcBwLMzE) If you find rejection anywhere in this zone between 6893 and 6900, plan a sell-on-rise with a strict stop loss.
+- [8] (tradehunter458|pmHwU6jiaBQ) This move was good; actually, the drop from here was just one candle, but it took the stop losses above first, it hadn't gone up much before that.
+- [8] (Trader_camohit|2DfQc1WYuL4) If you want to take a stop loss, you can also take your target directly, like, "I've got 1 : 3, I will exit." You have to keep trailing along.
+- [8] (tradehunter458|0t1-E-341sg) You can see that Bitcoin got a breakout here on the one-hour timeframe when it hit our SL once; maybe where did we take it here?
+- [8] (SEBIRegisteredNanditaRai|nkzqHBSierE) And if you want to hedge, you can buy the 3300 put option or the 3200 put option.
+- [8] (Trader_camohit|2DfQc1WYuL4) So its high was never broken all day, so only one stop loss of yours might have been hit, or maybe not even that, because premium decay was happening little by little.
+- [8] (tradehunter458|_-jbtxpV6oA) When I am using a 5-minute time frame, if I am using a 5-minute time frame for BTC, the minimum SL I take is 150 and the maximum is 300, so where I enter, I look for the swing point below it, and calculate what it comes to there.
+- [8] (tradehunter458|-0ri9eo0Lg4) Or, if you want a tight stop loss, you can place it here at five points because small candles are forming, so the risk-to-reward ratio works out easily.
+- [8] (tradehunter458|xfN9XUsBQdg) I entered BTC sell at 5:15, Dada, tell me, did the SL hit?
+- [8] (POWEROFSTOCKSBySubasish|a38FAGf3C7w) Sir, if BTC move 2000 point above my buy entry of 75,000 then come back and hit the SL of 300 points should I buy again at 75,000 remaining SL or not?
+- [8] (wisetrader2020|_G2QpbrY6Ig) If there's no trade here, call writing plus hedging could be a good option.
+- [8] (wisetrader2020|CU0eWQ8QbHA) It could even move sideways like this, so only two approaches would be best for traders: either put writing with a hedge or net long.
+- [8] (learntradingwithkb|ttzECFl77Og) Gaya Bank Nifty's breakout rate failed and my stop loss was hit, then it is also a big challenge that even when you are executing the trade, you keep making mistakes and you think that something is wrong.
+- [8] (wisetrader2020|iPodUJAgxMM) So , in step two, I will sell this put, but if I sell this and Ethereum crashes , then 2480 will eat up all the profit, so I will hedge it very tightly, meaning 20-30 points.
+- [8] (tradehunter458|EOOYfEAIiZ4) If it breaks the low of this pullback, we can enter a trade here with a 250-point stop loss and a 500-point target below.
+- [8] (traddervvipul|oj1879ZKfSs) And from here, if you want to set a stop loss and want to buy, then keep a stop loss of 753.
+- [8] (wisetrader2020|-thWFZ2_Os0) But the loss scenario is that if I do put writing and the market drops, I will face a hedged loss.
+- [8] (abhayvarn|zHVyrlUdq9I) In today's topic we will We will learn how to calculate target from option options and how to calculate stop loss and where we should buy, what will be the strike price whether we want to buy call option or not.
+- [8] (tradehunter458|ck-UbTkyw6I) A 1: 2 would have been hit by now; everyone who bought in the morning would have easily reached 1: 2 because it was sideways after that, and the SL wouldn't have been hit after 7:00 either.
+- [8] (Quantsapp|V7enEGEjRgg) That is why, because if you just look at one candle or just support and resistance here and take a bearish trade, the market might turn positive again and hit your stop loss.
+- [8] (learntradingwithkb|opGROajOrhU) After reaching a 1: 1 profit, keep trailing your profit, and only exit when your trailing stop loss is hit.
+- [8] (tradehunter458|O05WouvZk1s) My SL hit in gold on a short at 5:55.
+- [8] (TradingwithGroww|PhvkL2LR0Sg) So, when the low VIX uh time frame, the the best trade is when when the market approaches the trading range, reverse the position keeping the stop loss above the resistance level.
+- [8] (NiftyLivewithVivek|xi99IC8JfRw) If the candle just closes above this, our SL will be safe.
+- [8] (BeingTraderOfficial|Vch_Jnks0sU) But if you...If you exit 50%of your quantity equal to the SL amount when the market moves in your favor.
+- [8] (tradehunter458|9L3aNvB6vlQ) If it breaks the red candle's high, take a new entry, but the stop loss is big now.
+- [8] (NiftyLivewithVivek|fajVyMCJSWU) Even if it comes down to this candle, our SL could get hit.
+- [8] (Trader_camohit|0uibfCGzR-I) So, if you want to trade, you will get an entry on this candle, and a very small SL might be hit if you took the trade.
+- [8] (learntradingwithkb|I0dlJuVnEfM) Here you can take a long trade for the target of next level and your stop loss will be the low of the breakout candle.
+- [8] (TradingwithGroww|EbkLGDc73dQ) So when you enter this you initially start by uh putting some uh lower hedge say 5 7% lower hedge right.
+- [8] (tradehunter458|5k9nCm5D1fg) Today's market isn't like that, if you have the risk appetite to trail, then put the stop loss below this candle's low and trail it.
+- [8] (SEBIRegisteredNanditaRai|HuphPh5HVtM) So, in my opinion, with a strict stop loss of 7950, a sell-on-rise strategy can be planned if we get the opportunity.
+- [8] (abhayvarn|TJ_LqeGAvo4) You can also do 4110, okay, this will be our SL level, if you sell between 360 to 380 in this zone, then you will be safe.
+- [8] (tradehunter458|j7-sLsiUv28) Brother, sometimes after this crossover, the candle breaks the previous high well, yet it goes in that direction and hits the stop loss.
+- [8] (abhayvarn|zHVyrlUdq9I) We will do 80 * 0.5, this will be how much you will get, it will be 40, so your SL will be 40 points and If your target would have been 60 then you would have done 60 * 5, then 30 point sell and 50 point target is fine, so now if the risk reward.
+- [8] (tradehunter458|5t-817FDUCs) Sir, I was long on Gold at 8:15 AM and it hit my stop loss.
+- [8] (Trader_camohit|SmLMr1BDA54) You can see that as soon as the price goes below this red candle that closed here, you have to immediately buy a put and keep the stop loss just above this candle.
+- [8] (Trader_camohit|jHJwdnAF0u4) But if the market is trending and keeps on running, then you should keep trailing your stop loss at the low of the green candle.
+- [8] (intradayartist|sbz-Nn37Voo) So, my plan is that if the market reverses, triggers these sellers 'stop losses, and forms a bearish candle, the morning trend might continue.
+- [8] (tradehunter458|l_Q61aS4Eec) If this candle closes, another re-entry is forming, but look, even after the re-entry, the SL is quite large.
+- [8] (unknown|kmYXItkzyv8) wait till 12:00 then there is a stop loss, so keep sitting after placing the stop loss and keep drinking coffee, if the stop loss
+- [8] (intradayartist|Ug98Qh0cAnw) Should one stick to stop loss or target, or exit in between due to FOMO, or fear the stop loss?
+- [8] (tradehunter458|QrYVMTKxTJs) Sarfaraz Ali bhai, good morning brother , good morning, Dinesh bhai, good morning; you took entry in Gold at 8:50 but hit SL before the market went toward the target, this entry you must have taken here, you should have waited here .
+- [8] (tradehunter458|2OwDxu5kWuo) Look, look, if we had entered on this green candle, the SL would have been hit in just one candle.
+- [8] (ThetaGainers|MBwcFpVTgJg) So if you want to eat theta then time It is very important to waste within the market It is very important to waste time only then You can earn in that and with that period that when you are there you should have your Risk management needs to be kept under control When, how much do you earn and how much do you lose?
+- [8] (BeingTraderOfficial|yRx1ziHnxKg) Look, the advantage of this jackpot method is that my stop losses are very small, and once a red candle starts forming, then there is no tension in the market at all.
+- [8] (tradehunter458|5t0j3WyJT1M) Rocky brother, I told you, on a higher time frame when two or three consecutive candles break the levels and zones, how do you set the SL?
+- [8] (wisetrader2020|ysO4_MaB_Us) Obviously, only after people know me for three or four years and I've built capital will they support me in the hedge fund too.
+- [8] (tradehunter458|WVbwwn3xItY) I am saying exactly the same thing, when your pullback is this big, you can see the retracement of the pullback is 14 pips, 14 points, so brother, if you enter here, where will you put the stop loss?
+- [8] (NiftyLivewithVivek|Rgr55hfmL3U) If someone had seen this big red candle and entered the put here , look, the SL would have already been reached by then.
+- [8] (intradayartist|W01xm7l8T10) The setup I was waiting for since the morning did show a good bullish candle at that level, but the candle was so large that if I had traded there, placed my stop loss below, and aimed for the day's high, there wouldn't have been a good risk-reward ratio.
+- [8] (Quantsapp|KrlcotARLrg) So if we have to pick a target and stop loss here , we have come to open interest.
+- [8] (tradehunter458|Lozv96_k5Q8) But I am looking at it only on the 1-minute that if you want to enter, you can, because the SL is also small.
+- [8] (tradehunter458|Si_oaZl-ZZ0) I enjoy explaining when we save stop losses or catch good trades with patience.
+- [8] (learntradingwithkb|FZd0qmkc4Y0) If I hadn't closed my trade here, my stop loss would have been hit at 9:50.
+- [8] (tradehunter458|IsY69ytNPDg) Definitely, this is certain; whoever bought after seeing this early green candle, putting an SL below, it came down to take their SL.
+- [8] (tradehunter458|beawqUGVwJ4) You weren't supposed to wait for the SL , you should have booked at 1: 1, shifted SL to CTC or slightly below that , even if it hits now, you'd still exit in profit.
+- [8] (tradehunter458|rCNTqI-stw8) We trailed the stop loss because someone asked, "Sir, can we keep it at the high of the red candle?" My original stop loss was here, if you remember.
+- [8] (hiteshnanwanilive|UZd_zkUYr34) Then we will decide, because those who have already taken entry will keep their stop loss in BTC at around 750; I wanted to buy at 950.
+- [8] (learnwithmishan|FEebR8BpWVA) Otherwise, if it were me, my entry point would be here, with a simple 10- point stop loss here, a 15-point stop loss, and a 40-point target in the index, then quietly exit.
+- [8] (TradingwithGroww|c1e0EdkacI8) Darvas Box Strategy Explained | Momentum Trading Entry, Stop Loss & Exit | TradingwithGroww
+- [8] (wisetrader2020|scTxkHagUao) If I'm taking a trade, I'll buy the 1640 put at 75,000, and hedge or pair it by buying the 1660 call and the 25000 call, sir, the ratio will be 75%25%.
+- [8] (tradehunter458|YQqHWjURWFg) Even if you had put it here, at 70.23, it would still get cut, but in Solana, there should be at least a one or one-and-a-half-point SL.
+- [8] (learnwithmishan|McLiCU39xqk) If I show you this long/short tool, look, the 25-point target which is 61, and a 10-point stop loss, and the trade hit its target exactly.
+- [8] (POWEROFSTOCKSBySubasish|dNwVsYTc5ro) 10 rupaye mein agar koi sell kiya hoga, aaj uska stop loss minimum 30 rupaye to rakha hi hoga, nahi to spike mein to aise hi chala jayega.
+- [8] (NiftyLivewithVivek|APiRly9v6og) But no matter, when this strong reversal candle turned green, we took an entry, and then again , when the red candle formed, our stop loss remained.
+- [8] (learntradingwithkb|LS2rI_O13FY) If your analysis is correct, you know that the market will open a gap down gap up and I want to take a BTSC trade but due to your fair factor you cannot take a BTSC trade, so you hatch and hedge position.
+- [8] (Trader_camohit|mgxr1z5VfzY) So here you will see we got an entry because this candle formed without touching, and the price even went up, but then the stop loss was hit .
+- [8] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) So, if you have kept it for the long term, you can hold it with a stop loss of 68.
+- [8] (tradehunter458|scngROOF-d4) The gold trade after 5:00 o'clock, the SL was coming out too big, so in such places, brother, keep a standard 12 -point SL.
+- [8] (abhayvarn|ZcqRhi4DYAY) If you suffer a loss due to any reason, in the first video we have already covered how you can calculate the target stop loss and today we will tell you this, so now see what is ATM, OTM and ITM, first let us understand it then call.
+- [8] (ThetaGainers|Gh1Ov3X-8Ww) Sometimes there are some news which is not at hand and because of that you have many You may see a big loss at times Because if you have said goodbye to something else If the market directly opens the gap down you have to accept that loss Why because obviously your SL you I have that SL Obst in my mind.
+- [8] (Trader_camohit|KSBgkFcfqz0) Then this green candle formed, in which you can see what your stop loss will be.
+- [8] (wisetrader2020|olJCvPj8ApQ) So there will be some hedge loss, and when you see a rally like this, you can add put writing against it as well.
+- [8] (learntradingwithkb|ULE9UGk-ntE) Number Third Rule The Third Rule You Have To Follow Is [Music] That Always Trail Your Profit Always Trail Your Profit What You Have To Do Never Have A Fixed Target Stop Loss Should Be Your Fix Stop Loss Should Be Your Fix Meaning If You Enter By doing this, you have a stop loss of 20 points, then you should trail the butt profit.
+- [8] (wisetrader2020|UXfSHop0HP8) So, if I didn't have any position, I would buy the 4400 call right now at 11-12 and hedge it by buying the 4390 put.
+- [8] (tradehunter458|XadwN10WIUI) This is the proper entry at 7:20; even if the SL gets hit, it's fine, but we must take the proper entry exactly at that spot.
+- [8] (Trader_camohit|0071x0zeO-I) Whenever you see a squeeze in the price followed by a small green candle, and then you see a high histogram with a green candle, it means a breakout has occurred, and you can take a position there with a stop loss at the recent swing low.
+- [8] (SEBIRegisteredNanditaRai|dpc9lbaVqxA) Now if sellers enter here, then in my opinion, we can plan for selling with a stop loss of 532.
+- [8] (tradehunter458|xfN9XUsBQdg) But if I take a trade and then hit a reversal from there and issue an SL, then my psychology will be ruined.
+- [8] (POWEROFSTOCKSBySubasish|2Xy_LxEqf1U) If they see even a slight selling scenario anywhere, a big selling candle will form immediately, and there will be a chance of hitting the SL, so I cannot do that.
+- [8] (wisetrader2020|FqnnQ44saGI) If you are hedging properly, we are talking about Tuesday's expiry anyway.
+- [8] (thetraderoomsss|hizNnGf_Ggw) I had gone long here, and my stop loss was just a small one at this candle's low.
+- [8] (tradehunter458|ct98vduKbSc) Okay, if you want to trade in oil, there is an inverted hammer candle; you can place an SL based on that and trade.
+- [8] (THEOPTIONSCHOOLofficial|02U3I2Qjo0E) So, one such strategy which is inherently hedged and never fails is iron butterfly.
+- [8] (NiftyLivewithVivek|WcBf5B_CAmE) Let's see, if it shows a strong bullish momentum from here, then our SL will definitely be hit.
+- [8] (learntradingwithkb|6KPVfsbt1GU) If you want to keep a small stop loss, you can keep it at the high of this candle.
+- [8] (learntradingwithkb|Tw0ts0lj4XQ) The candle which took the reversal from this level, the one minute candle which took the reversal, you will know the low of your decision candle which will be your stop loss, as soon as it touches the low, you will exit from the trade.
+- [8] (learntradingwithkb|6KPVfsbt1GU) You can keep that midpoint as the stop loss, and if you want to keep a small stop loss, you can keep the high of this breakout candle.
+- [8] (learntradingwithkb|6KPVfsbt1GU) If you want to keep a small stop loss, then the high of this breakout candle.
+- [8] (NiftyLivewithVivek|OXbuTa42rn0) Let's see, if the market takes some support from here, we might see a decent move on the upside up to this level, and if there's a reversal, our trailing SL will be hit.
+- [8] (tradehunter458|vVgRetYh18c) I enjoy telling when we save some stop losses or catch good trades with patience.
+- [8] (tradehunter458|g8NEbzqvouk) Nilesh sir, if Gold closes above this red candle now, won't the stop loss become too large?
+- [8] (learntradingwithkb|Tw0ts0lj4XQ) You will quickly exit your trade and your stop loss will be the reverse of the low of the reversal candle.
+- [8] (tradehunter458|_xeVnwH8SRo) The stop loss was forming right here at 85, let's say 100 points, or even 150 points, so the stop loss should have hit , why didn't you exit then?
+- [8] (tradehunter458|kjPL3mfkrqo) So if an opposite candle forms once, the stop loss can be a bit smaller.
+- [8] (NiftyLivewithVivek|zuMsMeipzPw) When the second candle forms, I will move my SL to CTC.
+- [8] (Trader_camohit|Lc6-bU5N9yM) After that, when any candle breaks its low, you take an entry, place your stop loss just above it, and as you can see, you got a very good target here.
+- [8] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) And sir, for short straddle and strangle, weekly hedging can be done.
+- [8] (ThetaGainers|OoVDJs46_6Q) Premium basis bataya hai ki aapka jabhi bhi premium double double ke gap se chala jaye, gayab ho jaye, matlab agar ye 40 rupaye ka hai aur ye 20 rupaye ke niche ja raha hai, to aapko wo wali side kaat deni hai jo 20 rupaye ke niche ja rahi hai aur aapko upar wali ki side ke hisab se usko cover karna hai aur jo hedges hai, uske baad aapke hedges 200 point away buy kar lene hai, simple.
+- [8] (BeingTraderOfficial|x6nrCZYSIac) If you hedge further OTM, it will be the same thing.
+- [8] (tradehunter458|6PdUKxeSqUQ) Meaning, if it reverses and hits your original stop loss, you've taken 50%profit at 1: 1, and the other 50%will be at a 1: 1 loss , so you'll exit at break even.
+- [8] (learntradingwithkb|9qZ3gimEQpY) Tick ​​to your stop loss and exit on time that if your 50 point option comes to 30 and your 20 point stop loss is hit then you have to exit from it.
+- [8] (abhayvarn|ZcqRhi4DYAY) If you want to be profitable in option trading then it is very important to work on two things, one is to calculate your target and calculate stop loss so that you can have the right risk reward ratio and the second is to select your right strike price and do both these things.
+- [8] (NiftyLivewithVivek|NqWpNEkoMEE) Only if the entry is absolutely precise are there chances of the SL not getting hit, or if you select at-the-money or OTM strike prices, then there are some chances, but you might face difficulty in getting the target.
+- [8] (SEBIRegisteredNanditaRai|6ZFLUXNwc8I) If you want to do some small scalping, then it can be done with a strict stop loss.
+- [8] (THEOPTIONSCHOOLofficial|LJd1N_IY2kk) When you set up a broken wing butterfly as a hedge to a sold call, you are still receiving some money.
+- [8] (TRADINGCAFEINDIA|6fcRt-Vq1UA) Super Candle Strategy ( Entry-Exit-Stoploss ) | TRADINGCAFEINDIA
+- [8] (THEOPTIONSCHOOLofficial|15Wc7NZWdmA) Other trading strategies like short strangle, straddle can definitely lead to more money but huge drawdowns also.
+- [8] (tradehunter458|j7-sLsiUv28) Look, if we entered on this green candle, the SL would have been hit in just one candle.
+- [8] (tradehunter458|S04sFR7VXMI) Now , if this candle just closes below the green one, then it's a fresh entry with a small stop loss.
+- [8] (tradehunter458|AEVM_gzBWWQ) During news time, brother, don't even open it, never open it at that time; because this candle that formed, people bought here, some people even had stop losses, but stop losses don't get hit at such times.
+- [8] (tradehunter458|ySmP-5dxZ4g) If you enter from here for gold, the stop loss is a little big, so I would say a big stop loss, you can put a stop loss of up to 20 points in such a case, but adjust the quantity, brother, don't trade on regular quantity.
+- [8] (NiftyLivewithVivek|Xn_EnAi0p2I) If this is a trap candle, it will come back down, otherwise, the market will reverse and hit our SL.
+- [8] (tradehunter458|Ly-03Cs4KWA) Yes, if you traded this one, the SL would have been hit here too because the candle range increased.
+- [8] (wisetrader2020|lQR9INcJBQU) Everything is moving after 9:00, or 8:30, so you take a hedge option and it becomes 10x or 5x; with hedge options, it's hard to make a loss.
+- [8] (tradehunter458|2buPQZAPoMw) In Bitcoin, if you want to see a $ 3 stop loss, then in my opinion, you will have to take a 0.01 lot of BTC.
+- [8] (Quantsapp|15nQa2ncaKE) Along with that, you can also trade the breakdown of the support here and then trail your stop loss accordingly.
+- [8] (wisetrader2020|btFiSvZw4W4) And if you have the discipline of hedging.
+- [8] (learnwithmishan|6h-fKilTDC8) Even after taking the entry, the market is moving towards the stop loss, but we are only seeing momentum in the index.
+- [8] (wisetrader2020|UbnXSjz8zBs) And if it shows 2400 tonight, then...I will buy futures and hedge by buying a put option on the downside.
+- [8] (POWEROFSTOCKSBySubasish|g540X0qtJSY) So that you guys can also understand how long I am going to hold this If this stock falls below this somewhere around 114 or 120 So I'll take it out around 115 So the stop loss of Devyani international with me is 115.
+- [8] (ThetaGainers|6j9aagTNFJc) There should be a box there and that box He used to say bye on breakout and simply The one who used to put SL after buying And how was that performed further?
+- [8] (NiftyLivewithVivek|h4Iw3tfl-MU) But if it had come this far, it would have hit our full SL limit, so I kept it here below the candles that were forming; well, that decision seems right for now as the market has cleared everyone out below and is now trying to move upward.
+- [8] (Quantsapp|WcepjCyT5uw) With a small stop loss , if you take momentum up to here or even here, that is enough for us.
+- [8] (learntradingwithkb|cCBYsVKiDtA) They buy, like many people like me buy naked options, they don't hedge, it won't make any difference to them because they don't do calendar splits, so they don't care about the margin benefit.
+- [8] (BeingTraderOfficial|Vch_Jnks0sU) Either the market will hit your target of 130, or suppose if the market falls from 110 and starts coming near your SL, you can exit around cost-to-cost.
+- [8] (NiftyLivewithVivek|NqWpNEkoMEE) If I had taken the trade from that candle itself, my SL would have been hit .
+- [8] (intradayartist|Yb3D3nGbdGk) But friends, until Nifty hits the stop losses available above this red candle, I am waiting for the movement.
+- [8] (learntradingwithkb|Tw0ts0lj4XQ) The target will be the stop loss as always which I had in Nifty which is the reversal candle which gave you the reversal.
+- [8] (hiteshnanwanilive|In14ERnnekE) If it goes, it will hit 4315, otherwise exit at 75 with a 10-point stop loss from 85; the trade is risky, okay?
+- [8] (tradehunter458|O_Ki908OHww) So go to sell, 93.86, so your stop loss is 0.11.
+- [8] (SEBIRegisteredNanditaRai|w0r2RJULEmg) It was a call for a quick scalp, I exited after booking the SL.
+- [8] (tradehunter458|j7kRkHYsuUA) So, if you had entered when this breakout was forming here, you definitely would have been trapped and definitely would have hit your stop loss.
+- [8] (tradehunter458|QPEoGaA7lks) In Gold, the SL hit during the sell trend at 4:20.
+- [8] (intradayartist|6ss23WXNrOA) But some people, like me, may have gone long on this candle because the stop losses placed here—many people who had placed trades for breakout short selling—were eaten up by this candle.
+- [8] (POWEROFSTOCKSBySubasish|ldUx_UYE31A) There are stop losses in the previous day high and low, so there is a momentum or if the market is in a range, it will give momentum when it will give a breakout.
+- [8] (NiftyLivewithVivek|UWs_fcm85CQ) If it takes some support here, there’s a chance our target will be hit, otherwise our second stop loss will be triggered.
+- [8] (learnwithmishan|WFnaZeE_onU) The candle is forming quite well, so let's wait two minutes to see what happens and then we will trail our stop loss a little bit.
+- [8] (wisetrader2020|CU0eWQ8QbHA) So there will be some hedge loss, and when you see such a rally coming, you can also add put writing against it .
+- [8] (POWEROFSTOCKSBySubasish|DG4mIaiyYbo) That means what was always in your mind, to short 1 lot I need 1.5 lacs or 1.4 lacs, this never happens if you hedge and take position.
+- [8] (BeingTraderOfficial|zs8pNAlx8PE) If you lack patience and get scared easily by seeing profits and losses, then you should do positional option selling and hedging.
+- [8] (SEBIRegisteredNanditaRai|iikXhq-VxPE) I didn't exit, I have placed a stop loss ; for those who haven't exited, and for those who have, I have already mentioned that the 150-160 zone is a crucial one, so place your stop loss above that if you have entered now.
+- [8] (SEBIRegisteredNanditaRai|VmSXr_oWVtM) If you see a slight dip around 560 or 550, then plan to buy at 580 and stop loss at 560.
+- [8] (wisetrader2020|Hln__y16twk) So, if I were to take a trade now, I would take the 2700 put, use the same strategy, buy about 100 lots for $ 5000, and hedge it by buying a 2760 call.
+- [8] (wisetrader2020|FqnnQ44saGI) If I were in your place, I would buy the 2500 call to hedge.
+- [8] (tradehunter458|MZOBeudqjZ4) The SL is getting too large after the candle closes.
+- [8] (wisetrader2020|711gkQyvxWI) Yes, so by default that’s it, and you have to hedge because if you thought it wouldn't go up but it did, then since you did call writing, you should also do some amount of put writing if it goes up.
+- [8] (wisetrader2020|wzKl17Pe-Lw) If he has 1 lakh, 80%of his allocation will be on the bullish long side, but he'll use 20%for risk management.
+- [8] (tradehunter458|X6oQPDW37UQ) I would be very happy if a stop loss hits while following discipline.
+- [8] (tradehunter458|i600Qfz1u90) You can see now, if it were 5 minutes in BTC, my buy SL would have hit and my sell SL would have hit too.
+- [8] (Trader_camohit|bo1Nkmjm4sw) If you look here, the low of this candle was broken, and we set our stop loss at the high.
+- [8] (tradehunter458|UEvGNVnu2p0) Trail the stop loss to 1 : 1 if you want, Or it's fine if you exit too.
+- [8] (Trader_camohit|WAPkYJuh7ds) Whatever candle touches the upper super trend and closes, after that, as subsequent candles break their highs, I have to make my entry and keep the stop loss below that same candle.
+- [8] (Trader_camohit|Q2TqMvyL4-E) And for the stop loss, if you keep a target of 1:34, it will be achieved very easily because it was achieved easily in the backtest.
+- [8] (TRADINGCAFEINDIA|ho1RxM0lyOw) Let's see, our trailing SL is set, then you see how much the results change.
+- [8] (ShankysTrading|FjqulgIaO58) If the bottom line will be our SL, and whenever if it's just going down from here, from this candle, uh sorry, this line, that will be your trading area, and the SL will be upside, okay?
+- [8] (hiteshnanwanilive|rY27kHhOG4Q) And If it doesn't bounce back from here, then we will take the stop loss and exit it below around ₹ 210.
+- [8] (Trader_camohit|QsnzudwLAIE) So when the market goes above this, you have to make an entry, and you have to keep the stop loss below this same candle.
+- [8] (SEBIRegisteredNanditaRai|7MFI3txePQ8) If you want to do small-scale scalping, then it can only be done with a strict stop loss.
+- [8] (ThetaGainers|7O12uXl2Gu4) In bullish side you have to catch signal less If yes after going above 482 it will be here Khuli came like this and is breaking something like this So you can sell it here with this SL.
+- [8] (tradehunter458|J8gQEM_9cLE) Vidhu Nath ji, at 6:00, BTC buy/sell stop loss hit.
+- [8] (tradehunter458|MZOBeudqjZ4) Gurpreet Bhai, why did the SL go down in the 4:20 sell trade?
+- [8] (tradehunter458|NOZph2l--2Q) What should we do if the setup forms with a very large candle and the stop loss becomes too wide?
+- [8] (wisetrader2020|ZqcThDh1QBc) Okay, for Gold, which expiry hedge should I take with futures, or should I sell?
+- [8] (learntradingwithkb|pusSRMDba9M) Then the market comes down , after that their stop loss gets hit, and then when the trend line breaks again, a fresh breakout is obtained, a correct breakout, then they miss the trade.
+- [8] (ThetaGainers|rVwdsR81fpo) Now, you might remember that according to the rules, if you have sold at 30 delta, what hedge should you buy?
+- [8] (tradehunter458|TeB1a2ZNJqc) When I am using the 5-minute time frame , if I am using the 5-minute time frame for BTC, the minimum SL I will take is 150 and the maximum is 300; so where I enter, I look at the swing point below it, and see how much it calculates to there.
+- [8] (NiftyLivewithVivek|NbdziXkvScY) Otherwise, if it takes support from here, then our trailing SL will be hit.
+- [8] (tradehunter458|cA8a43df1Oc) Right now, you can see if it were 5 minutes in BTC, my buy SL would have hit, and my sell SL would have hit too.
+- [8] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) Pathak says big profit come from unhedged short strangle, but in present situation, that would be foolhardy.
+- [8] (tradehunter458|ifDuHDbk51I) It went up, it went down, 240 points SL went here, the SL hit, I won't argue about that, but you were telling the timing a bit wrong, so I wasn't understanding if it went from sell to buy.
+- [8] (wisetrader2020|7Xfk6lOCy6g) To mitigate this risk, step two is call writing plus hedge, that I am taking a bullish trade but If the market remains range-bound, then do call writing plus hedge.
+- [8] (TRADINGCAFEINDIA|d5YP9rsCNag) So basically, if the high of that failed candle was my stop loss, then where is my buying level?
+- [8] (hiteshnanwanilive|V6rHcN8DvSs) We're looking at this put until the resistance of the calls is broken and our stop loss on Sussex isn't moved.
+- [8] (NiftyLivewithVivek|oHP9uEANWuI) Let's see if it takes support from here, otherwise our SL will be hit.
+- [8] (SEBIRegisteredNanditaRai|n3Y31w5fgXA) Sir , if anyone wants to plan in Sensex, they can do so in the next expiry with a strict stop loss.
+- [8] (learntradingwithkb|yy9M2XEYLR4) So, if your stop loss is getting large, try to avoid it; if it is 40 points, then you can take a trade.
+- [8] (tradehunter458|RacnRdfRf7A) Sir, I took a buy trade in Gold after the 200 EMA, but the SL got hit.
+- [8] (abhayvarn|Bqd7IwJOkso) You can keep SL of 22200 and if you want to keep a bigger SL than this then you can keep 350 of 300 and 350, this should be your final sell position.
+- [8] (BeingTraderOfficial|waD26XezF0M) But because Angel Broking gives margin on short straddles, and also provides margin on naked strangles , and it gives the most margin on hedging anyway.
+- [8] (wisetrader2020|d337LUnKNnc) Actually, the 450 put is still doubled, but it's okay; set a trailing stop loss or exit if you get 40 points.
+- [8] (traddervvipul|vvPfjhP9hCU) I guess, if this call is moving now, keep SL at 56 now and buy whatever you get.
+- [8] (NiftyLivewithVivek|s23VHB2UgWI) I will try to keep my target up to that, and if there is a breakout of this level, my SL will be hit.
+- [8] (TRADINGCAFEINDIA|0CTBSRvxsfY) Some say, "Sir, after the first stop loss hits, we panic and jump into a revenge trade." Right?
+- [8] (tradehunter458|fMDEGeZT_GE) This 9:10 buy came in gold; where can we keep the SL?
+- [8] (intradayartist|EIAreUesOns) >> But this time, after the fake breakout, it took out all the sellers 'stop losses and broke through this trendline.
+- [8] (TRADINGCAFEINDIA|d5YP9rsCNag) You can generally do that with spreads and hedges if you want.
+- [8] (Quantsapp|1ILZr15-xOg) If a rally is about to happen in the market, where the market has the potential to give 200 points, and you exit the market after only 20 points, then to avoid that, we will trail the stop loss here, with the help of which you can ride a trend or ride an entire trend, enjoy it, and book profits gradually.
+- [8] (wisetrader2020|ysO4_MaB_Us) Put writing plus hedge, even if it stays flat, you will still make a profit.
+- [8] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) I have already mentioned it, the trade is on the chart, just see this 24...Entry is around 10, stop loss is if it sustains above 2460 then exit, and if I talk about the targets, the first target is 23950, Second target is 23910.
+- [8] (Trader_camohit|eII5HdiDkFE) And if my one video stops your over-trading, friends, in the future I will also make videos on money psychology and risk management, which you will get to see in the membership.
+- [8] (NiftyLivewithVivek|viXTXX-ZN_0) It is possible our target might hit by then, or if not, we will try to exit somewhere around here based on market behavior, and if the market breaks out, our SL will have to be taken, and look, there is a round number of 23500 above.
+- [8] (POWEROFSTOCKSBySubasish|7cGK_Ouaucg) If it breaks the high, we will buy the option for Rs.30-40 and put the stoploss of Rs.5 or Rs.10.
+- [8] (TRADINGCAFEINDIA|0CTBSRvxsfY) I hope this particular video has given you clarity that here, in this, these particular candles that show a breakout, first they take our SL and then immediately sellers attack, so it becomes clear that some kind of trap is happening, and we were trapped.
+- [8] (tradehunter458|37NPjXISkxE) Okay, if your BTC short is running, then you should keep the SL here at 596.
+- [8] (wisetrader2020|7cqG51MZzEs) Look man, before stepping into F&O, understand that risk, risk management, and discipline are extremely crucial here.
+- [8] (Trader_camohit|Drac0hF29lk) Whichever candle's low breaks, we will immediately buy a put option there and place the stop loss above that same candle.
+- [8] (Trader_camohit|EQMChZryzeQ) The market opened with a gap down and immediately moved lower, hitting all their stop losses before showing a sharp rise.
+- [8] (tradehunter458|37NPjXISkxE) If this candle closes, another re-entry is forming, but look, even after re-entry, the SL is quite large.
+- [8] (tradehunter458|DZhEyjMdY9o) Now, if anyone wants to enter Crude Oil , your entry will be here, and I'll put the stop loss slightly below this, at 04.
+- [8] (hiteshnanwanilive|X-X4sZelTa4) If it finds support in this zone, it will bounce with a six or seven-point stop loss.
+- [8] (learntradingwithkb|l7GKm70J_q8) It is important to note that whenever you enter a trade in scalping, your trade should be entered with a stop loss.
+- [8] (NiftyLivewithVivek|vudHb8J8M-M) If this price action fails, then obviously our SL will be hit.
+- [8] (unknown|_dL-7CZUGZ8) If I have taken a stop loss of 10 rupees, then I have to buy 5,000 shares, then I can have a loss of 50,000.
+- [8] (intradayartist|lS2idlf1ikk) If you look at this support closely, many sellers were active at this level since yesterday, and finally, this candle broke that level, and now the market is retesting and reversing; my stop loss might hit here.
+- [8] (learnwithmishan|eVUTRnRSG_E) On a volatile day, there is always a fear of stop losses being hit.
+- [8] (wisetrader2020|KjhlspYcye8) And the immediate hedge is today's expiry gold net short.
+- [8] (BeingTraderOfficial|kQc1XlDmX04) So, if they trade on the breakout, their stop loss will be placed something like this .
+- [8] (wisetrader2020|rWfUr8Aeuww) Right now, after closing the live stream, I'll take call writing plus hedge trades.
+- [8] (ThetaGainers|CsHhtVrsIkg) If the stop loss is hit, you must exit the trade; if the stop loss has increased from 50 to 60 rupees, then cut the trade immediately, you don't need to re-enter that trade.
+- [8] (Trader_camohit|Zrjc0OQGHxM) When they put a lot of money into one trade and their stop loss gets hit, their psychology gets even worse.
+- [8] (wisetrader2020|zONtBYL4gE8) So, if I have to take a new trade, I will do put writing and I would want to have a loss, a hedged loss, and for it to come down further.
+- [8] (wisetrader2020|ukTzfVb_xO4) So, understand news-based selling and price action; if this liquidation move has occurred and here, Trump Media and our BlackRock and big hedge funds are getting liquidation calls, they want the market to rise a bit so they can lighten their positions, which is what they are doing.
+- [8] (learntradingwithkb|yy9M2XEYLR4) And if your, yes, if the stop loss goes above 40 to 50 points, try to avoid the trade.
+- [8] (THEOPTIONSCHOOLofficial|YBKH30EcbkE) Because buying a naked put as a hedge, when implied volatility has already already increased, it will be a very costly affair.
+- [8] (Quantsapp|IBuWNclWZQQ) But if it is a fake breakout, my stop loss is limited.
+- [8] (tradehunter458|qV5Lb4U9X6E) I got 20 points from here, then I caught a buy trade that went up 15 points, came back down to the entry price, then went straight up 55 points before dropping back and hitting the stop loss.
+- [8] (learntradingwithkb|VX3s7XMKq0I) Watch the trading setup, all are easy, all are simple but the main thing is That if you strengthen your psychology and follow all the rules, only then you can earn profit in intraday trading and stop loss is hit in every setup.
+- [8] (TRADINGCAFEINDIA|TR_lS2yuies) The large candles that form, we set our trailing stop loss near the base of those large candles and then sit comfortably.
+- [8] (BeingTraderOfficial|mrPRV1Gijqc) If you want to lower the margin, you can hedge by taking a far-off strike price.
+- [8] (SEBIRegisteredNanditaRai|tdzUCYU5vjg) Now if sellers enter here, then in my opinion, a plan can be made for selling with a stop loss of 532.
+- [8] (intradayartist|qRqRg9ndtog) Now friends, what happened is Nifty formed a range and gave a breakout, but entering here after the breakout with a stop loss below and a target above is not a good trade because the risk-to-reward ratio isn't good.
+- [8] (NiftyLivewithVivek|NqWpNEkoMEE) Alright friends, if this candle goes up , we will hit our target and I will also be able to trail my SL below the swing here.
+- [8] (learntradingwithkb|CNH8JRT5b6c) You have to do this so that you can take maximum profit, do not see how much is his premium, basically you have to see how much is the delta in his premium, how much is theta, so that if your target is hit or stop loss is hit, then you can manage your risk.
+- [8] (Trader_camohit|EQMChZryzeQ) Once you have created this range, you just need to see if any candle closes or touches within it; as soon as its low is crossed, you should take an entry with a small stop loss.
+- [8] (tradehunter458|hWMEib2wN18) This one, the one that came in as a buy trade; if you are buying here, it's going up to a maximum of 12 points, so you have to set your stop loss at 12 points.
+- [8] (BeingTraderOfficial|IZ5Fwbm3iDs) But this large red candle that has formed gives me some tension that if I go on the buying side, the market might go up and then drop after hitting the stop loss.
+- [8] (tradehunter458|vILrdWWuOjY) To establish an entry criterion, if I enter at this level, my stop loss will be around 12 points, which is what I keep as standard because the swing stop loss is quite large, and after giving a 1: 1 target, it is coming back to the entry price.
+- [8] (wisetrader2020|pIGwDbYzHWI) There is no fear in that, because even if I am wrong, the hedged options will multiply, right?
+- [8] (tradehunter458|Z9vTeYtUTAU) When entering a pullback, place the SL at the candle's low, not below the swing point.
+- [8] (tradehunter458|TYd6D3118qY) If a setup forms with very large candles and the SL is too high, what should one do in such a case?
+- [8] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) So overall, as I told you about the buy-on-dip structure with this stop loss and this support, we have properly received a very good move twice.
+- [8] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) Strategy is not working, market can be volatility It is always better if it closes with 3 stop-loss a day You can close your trading after hitting 3 SL in a day This will help us to preserve our capital.
+- [8] (tradehunter458|L6w1_oUXNFk) I took a sell trade in Gold on the 5- minute chart at 9:00, the SL was hit.
+- [8] (tradehunter458|rjuR-XessZ0) Meaning if it reverses and hits the stop loss, the original one, then you are taking 50%profit at 1: 1, and the other 50%will hit the loss at 1 : 1, so you will exit at break-even.
+- [8] (tradehunter458|ugczxbuYMzE) So go to sell, 93.86, so your stop loss is 0.11.
+- [8] (wisetrader2020|J71Fg2dXpd8) So this is the opportunity: put writing plus hedge, and it's good if there are dips.
+- [8] (BeingTraderOfficial|IZ5Fwbm3iDs) Then there won't be any sellers left in the market, because the buyers ate up everyone's stop loss, they ate it in two candles.
+- [8] (Trader_camohit|_DErqpV-lzI) You have to take a trade when that candle's high breaks, and you have to place the stop loss at its low.
+- [8] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) If you want to do a CE scalp, you can do it with a strict stop loss.
+- [8] (BeingTraderOfficial|BThFKBbowzU) Where the whole world is selling on this support break, I am taking a bullish trade, now we have to see guys whether it hits the target or the stop loss, you will understand this in a while because one thing I told you before, let me put this in Telegram.
+- [8] (hiteshnanwanilive|1Ix4raTIZSc) Not market, not limit, go to trigger price; whatever stop loss you want to set, say it's trading at 53 and I want to set it at 45, then I should set it at 44.90, your SLM price should be 10-15 paise lower.
+- [8] (tradehunter458|NEbtGnxBl1w) If you enter Gold here, the stop loss is a bit large, so I would suggest you can use a stop loss of up to 20 points in such a case, but adjust your quantity, brother; don't trade with your regular quantity.
+- [8] (tradehunter458|X6oQPDW37UQ) Gurpreet brother, why did the SL hit in the 4:00 to 4:20 sell trade?
+- [8] (tradehunter458|YQqHWjURWFg) SL hit on the buy side at 5:25.
+- [8] (tradehunter458|K96i_UFh6ls) I took a sell trade on the 5-minute chart at 9:00 AM, and the SL was set.
+- [8] (POWEROFSTOCKSBySubasish|XpJ5jhRtxPc) Because after making such a big candle, the buyer will be comfortable and put stop loss now.
+- [8] (abhayvarn|zHVyrlUdq9I) If it is more then you can work, then here is our delta and strike price, how to select the target, how to find the stop loss, if you adopt this method, then your chances of profit will increase .
+- [8] (tradehunter458|F2op2Vcrzeo) What actually happened here was that he placed the buy at the right place, but a slightly larger SL of 700, meaning it went down and went up, from there profit booking happened, 1: 2 profit booking happened, 600 points and then from there it fell down with a thud and then went back up.
+- [8] (NiftyLivewithVivek|NqWpNEkoMEE) Even if I had taken it in this candle, there was a chance my SL could have been hit, and perhaps if I had entered after this candle closed, there were still chances of an SL hit.
+- [8] (tradehunter458|Cyv96fahxcs) If anyone enters directly on the breakout, your stop loss is definitely going to get hit.
+- [8] (SEBIRegisteredNanditaRai|OQrw5sDzvRI) The call was on hold, it eventually had a decent opening, but somehow it did not sustain, and after that, the stop loss was eventually hit there.
+- [8] (tradehunter458|Im4PKt0aRrE) You can see that we got a breakout in Bitcoin here on the one-hour timeframe when it hit our SL once, perhaps here, where did we take it?
+- [8] (wisetrader2020|tcXl5mYdmAM) Net long is the first option, second is net short, third is option writing plus hedge, fourth is not aware of crypto trading; I had clarified in the evening when Ethereum was at 1620-30 that I am net long from here.
+- [8] (tradehunter458|8KqFnua2Cu0) Sir, I was long on Gold at 8:15 AM and it hit my stop loss .
+- [8] (tradehunter458|TBrnktgLHRM) At 11:40 in the morning, a crossover formed which also had a pullback, and per my short entry point, 1240 was formed at the close, but the SL got hit .
+- [8] (tradehunter458|O05WouvZk1s) Gold 7:00 sell entry, where should the SL be ?
+- [8] (wisetrader2020|CpCrZQNQQwU) And if I hedge this, if I bought puts at 8840, then I'll need to buy calls worth about $ 250.
+- [8] (intradayartist|pfqowIrVt2w) But friends, if you look closely, Nifty is forming very tiny candles today, and I get the feeling that there are plenty of stop losses available above these small red candles.
+- [8] (NiftyLivewithVivek|tgflK0AWlOE) In this trade, generally, when we trade by looking at this price action and this candle pattern, our SL is placed at the lower point or the higher point of this candle.
+- [8] (tradehunter458|VmCEXcckONc) When entering on a pullback , place the SL below the swing point, not at the candle low.
+- [8] (tradehunter458|-0ri9eo0Lg4) Hello, sir, there was a sell entry in gold at 12:20 , and an SL was entered.
+- [8] (TradingwithGroww|PhvkL2LR0Sg) From the breakout point, if you want to want to take a position, you see you think that, uh, the stop loss is a little wider.
+- [8] (ThetaGainers|3R270FzJJSI) You can only lose ₹ 33000, ok then let's go On this basis we are going to make only this much That we will sell 00100 daily only We have to lose 000 if that SL of 3000 If it doesn't hit then the market will earn us whatever.
+- [8] (ThetaGainers|8OP3yrSsGoI) You can also take entry on early basis Ho you just want to acquaint yourself with stocks To write down stock for For weekly neet hai entry you can visit daily and Firstly you can use both candles and After taking entry at the close of the daily, you You can also put its SL on deli's low.
+- [8] (ThetaGainers|8OP3yrSsGoI) Trailing Your SL That's Not at All a Bad Idea ok I am showing this running If we talk about one more thing in running then Bharti A big green candle was floating inside it.
+- [8] (tradehunter458|KpP6HcZeeYQ) If Crude doesn't hit the stop loss by 12:00, then it might hit the target after 12:00.
+- [8] (thetraderoomsss|RMwUsnJB40c) In such a situation you have to enter and after this you will enter here, your target will be 1:2 and in this way you will keep the stoploss below, you will keep the target of 1:2 and in this also you will see that every gate of yours will be hit in the forest like this.
+- [8] (unknown|_dL-7CZUGZ8) I can buy more quantity, but the overall loss, if my stop loss hits, then it should be 1%.
+- [8] (BeingTraderOfficial|1L0ZV1wdxO8) So, if you look at the current market, which is also expiring today, the stop loss is very small.
+- [8] (ThetaGainers|3R270FzJJSI) Will do on top of this, buy SL somewhere for ₹ 1 Take whatever you want but as soon as MTM is 3000 If SL is seen then this strategy will be cut and I will leave the rest.
+- [8] (Trader_camohit|IiPNQCGgDlU) For instance, if the market hits your stop loss and then moves upward after a few candles, you can identify your FVG for buying and take a trade to the upside.
+- [8] (Trader_camohit|WAPkYJuh7ds) If the setup is forming earlier, then, like the two super trends I have running...As soon as the market touches the first super trend, I will immediately enter on this super trend, and I will keep my stop loss at the lower super trend and set up my trade for a 1: 5 target.
+- [8] (tradehunter458|yWT9pQXBshc) Sir, I took a buy trade in gold after the 200 EMA, but the SL hit.
+- [8] (tradehunter458|wIxnbkXHfRA) Okay sir, I didn't know about the news, so my SL hit, but sir after that, back-to-back four trades hit TP; my TP is always $ 15 and SL is $ 7 to $ 8.
+- [8] (wisetrader2020|UbnXSjz8zBs) So if 2700 comes, I will short futures and hedge by buying a call option for the 29th on the upside.
+- [8] (tradehunter458|cA8a43df1Oc) If you want to scalp, as per your preference, you can keep your SL there, no problem.
+- [8] (SEBIRegisteredNanditaRai|RqTagQ2UrJI) You can maintain a strict stop loss of 2400 for MCX, and otherwise, if you are planning for intraday or short-term, in my opinion, you can wait for now.
+- [8] (learnwithmishan|UTIQMV8dpVo) If you are a first-touch trader, although this is after 11:00 AM, but still, simply place a 10-point stop loss here.
+- [8] (abhayvarn|QzxhEYie3SA) It is going till 60 and how much is your stop loss going at 10, so now what you have to do is you have to go to the demat account, you have to search in the demat account Nifty 24600 and on that day when we will give you then you have to buy the target.
+- [8] (learnwithmishan|AHF5xhr8KqY) So, on that tap and go, I took my very first entry here, which had a 10-point stop loss in the one-lot ID, and after that, I moved to my 11:30 strategy, that I would trade after 11:30.
+- [8] (wisetrader2020|t9Ye7R0AZug) When an expiry ends, for the next day's expiry, yes, you absolutely must keep a hedged position.
+- [8] (learnwithmishan|9PseherRXNY) How to recover loss after one stoploss  #stockmarket #trading  #scalping | learnwithmishan
+- [8] (NiftyLivewithVivek|ee2WCu5Z8L8) Okay, until we reach our SL limit, we will wait with patience.
+- [8] (TradingwithGroww|PhvkL2LR0Sg) So, keeping a stop loss on an option buy trade, especially on an option expiry option expiry day, very unpractical thing.
+- [8] (tradehunter458|ekUN8DSaYTY) Nilesh sir, if gold gives a closing above this red candle, won't the stop loss become too large, sir?
+- [8] (tradehunter458|d-DXV3Y9DNA) Enter here, put the stop loss here—if it is one BTC, then put it around 120-150.
+- [8] (hiteshnanwanilive|rY27kHhOG4Q) No one should buy at 260 and then trigger a stop loss at 220 again.
+- [8] (intradayartist|1NAgpf5gIOI) If I had bought the option , my stop loss would have been hit during this pullback on this candle.
+- [8] (tradehunter458|9SntpqvACig) If this trade sets up, you will have to keep the stop loss slightly above the candle.
+- [8] (learnwithmishan|iDhTKlXl2CM) If I enter here , it might drop 10 points, and by then, my stop loss would have already been triggered.
+- [8] (THEOPTIONSCHOOLofficial|sj-VgutVTOA) Hedging of long-term calendars basically means how can you create some passive strategy?
+- [8] (TRADINGCAFEINDIA|qcUzL6cRvS4) Luckily this particular triangle actually broke again in the similar direction, but there might be chances that after the false breakout, it will give you a breakdown and it will take your stop losses.
+- [8] (intradayartist|1NAgpf5gIOI) But after that, because of premium decay, you can see that our stop loss wasn't even hit during the pullbacks.
+- [8] (tradehunter458|doTl0UN6wH4) Maybe yes, you're right; we trailed the stop loss because someone asked if we could keep it at the red candle's high.
+- [8] (TRADINGCAFEINDIA|8x-3HLJu-90) Even then, if a stop loss isn't being placed based on price action.
+- [8] (tradehunter458|ifDuHDbk51I) I took an entry, a sell entry at 5:45, but it hit my stop loss with a 40-point move, it took out my SL !
+- [8] (SEBIRegisteredNanditaRai|0Gg2p60QREo) So in my opinion, with a strict stop loss at 7950, we can plan for a sell-on-rise if we get the opportunity.
+- [8] (tradehunter458|D04gg1pMgu0) Let's book it, and if we run it, you will see that within three or four candles, your stop loss has been hit.
+- [8] (tradehunter458|uQFF42-y3aw) Often the opposite candle doesn't touch during a pullback, and when it does, the SL gets hit.
+- [8] (learntradingwithkb|c6kSuIcWJxA) And in Nifty, if your stop loss is forming more than 50 points, then avoid this trade; otherwise, you can take all trades in this.
+- [8] (TRADINGCAFEINDIA|8x-3HLJu-90) And as the market started making higher highs after the breakout, I trailed my stop loss closer.
+- [8] (tradehunter458|Li1a-M77glk) The Gold entry after 5:00, The SL was too large, so in such places , brother, set a standard 12-point SL.
+- [8] (TRADINGCAFEINDIA|FumVElDncCc) But since the initial stop loss is large, I always try to see if it gets exhausted; like the first one was exhausted, leading to 66,000 in losses.
+- [8] (hiteshnanwanilive|eZmtdyIwnJI) But if we buy it at 180, a 15- point stop loss down to 165 can easily be hit.
+- [8] (abhayvarn|TJ_LqeGAvo4) SL 2460 which is showing our strong low, this will be our SL ok so this is our buy zone coming out and otherwise if it goes above 24411 then we will If people can buy then these two levels are coming out in Nifty.
+- [8] (ThetaGainers|S-5ilPPNhLw) First half before 11:00 AM, directional trading in the second half with a trailing SL.
+- [8] (learnwithmishan|ruZFMPSLe6U) Watch, many people will enter here and their stop losses will be hit because it will face resistance from here now.
+- [8] (NiftyLivewithVivek|n-9XNXjwYpk) If it shows a reversal to the downside from here, I will shift my SL just above this candle .
+- [8] (tradehunter458|ck-UbTkyw6I) So if an opposite candle forms once, the stop loss could be a bit smaller.
+- [7] (TradeWithVikas29|KCbL9-J8KSA) Crypto Bitcoin Live Trade Analysis | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (learnwithmishan|KhEfJ-IC9Og) Next candle closing stop loss max 15 stop loss or one ratio 2 one ratio three targets videos, learn the mission.
+- [7] (abhayvarn|iskU5pE46-Q) If we sell SL, then this will be the level of our SL.
+- [7] (ThetaGainers|tv1dB_z118s) But if the market drops sharply, that’s why we placed a hedged position so that we never face an unexpected loss.
+- [7] (wisetrader2020|_uvLH_RzOfM) What should the strategy be, when to enter, what should the hedges be, what options, what futures, right?
+- [7] (tradehunter458|YV3L0jWT2jc) If a buy or sell signal appeared on every crossover, all your stop losses would have been hit.
+- [7] (ThetaGainers|4QFQ3PnohEg) Basically what happens if you stall If you sell then hedge buy from its side If you do this, your loss will be covered up.
+- [7] (tradehunter458|qiod0a5jMDU) But the stop loss below this green candle's low will be a bit high, above 250 points up to 270, but I will wait.
+- [7] (wisetrader2020|taHKqpZMzK0) But the best thing is to buy calls first, then hedge puts, then buy futures.
+- [7] (tradehunter458|IbUMM06ToaM) 6- point SL, single candle of 13 points.
+- [7] (wisetrader2020|_uvLH_RzOfM) Even if the move doesn't come in the next half hour or an hour, you'll get a chance to exit at cost-to-cost or with a small hedged loss; you'll have puts for hedging, right?
+- [7] (tradehunter458|gwLZ2ZiM-VQ) Here, here, many people like you and me—at least more than 50%of people—follow support and resistance for their stop losses.
+- [7] (Trader_camohit|xzprH8eLeOo) As soon as the price touches my oversold zone, I will immediately look at the price, and as soon as any candle's high breaks, I will take my entry, set a 15-point SL, and aim for a 1: 4 target.
+- [7] (Trader_camohit|a37XCkBVce4) As soon as this green candle closes, your entry is made at 23,993, so your stop loss is around 23,983.
+- [7] (BeingTraderOfficial|S-nlfB2-KoA) If someone is trapped in a buy, when their stop loss gets hit, we see a fast and big movement in the market.
+- [7] (tradehunter458|ft9sV_KA9mM) 6-point SL, a single candle of 13 points!
+- [7] (tradehunter458|p2gp-fmA3NM) After dragging their stop loss to the extreme , and after the market reaches that extreme SL, the trader says, "I am an investor for the long term." That is also a good way to escape from there.
+- [7] (BeingTraderOfficial|lBSTdq8ajaw) And if you know where to enter, where to place your stop loss, and where to target, it'll be a fun game, and that's what I try to do.
+- [7] (TradeWithVikas29|dAdTC38g2D4) Option Hedging with Discipline by Trade With Vikas  | TradeWithVikas29
+- [7] (TradeWithVikas29|XXwGVqrvtkU) Intraday or Swing Trading Strategy | Risk Management | Discipline Trading  | Trade With Vikas | TradeWithVikas29
+- [7] (BeingTraderOfficial|h69DC0OKsi8) Its stop loss will get hit, and then you will come here to buy .
+- [7] (BeingTraderOfficial|Vch_Jnks0sU) Assuming this, they exit their position before the target is reached or before the stop loss is hit, and later they see that their target was reached, but they had already exited.
+- [7] (NiftyLivewithVivek|waHJu1aLDFE) If I enter on the put side from here, and the market moves higher and places its SL, that's fine, because I've entered near a proper level.
+- [7] (TradingwithGroww|PhvkL2LR0Sg) If I enter at that spot, my structural stop loss is a bit huge, but if I wait for the confirmation, the entry becomes even more worse.
+- [7] (tradehunter458|e8odR2JxwAs) Don't keep the stop loss exactly at CTC, keep it a bit lower, near 4329, below this small candle here.
+- [7] (ThetaGainers|LxaR_t_edcw) Option Selling Master Class | Chapter 3 | Risk Management | Theta Gainers | ThetaGainers
+- [7] (Trader_camohit|NK3uuCy8CDE) Friends, you can see that here too, you are getting a 1: 4 target, and since we are doing quick scalping, there could be quite a few chances of your stop losses being hit.
+- [7] (BeingTraderOfficial|kQc1XlDmX04) When there is a buy stop loss, what happens?
+- [7] (TradingwithGroww|Rzae3gyhpwc) Because when you're buying a put to hedge something, if you didn't have something to hedge, you would never buy that put.
+- [7] (tradehunter458|2buPQZAPoMw) Don't keep the stop loss exactly at CTC, keep it a bit below; place the stop loss near 4329, below this small candle.
+- [7] (POWEROFSTOCKSBySubasish|zSMDeXlJCvk) It's a sell scenario, as the SL was hit but one buy gave good profits, below this there was selling scenario it is giving continuous profits, you just need to follow it SL will keep hitting in between to be safe what you can do is, you bought SL was hit you bought and the SL was hit, that means SL was hit thrice And if you make this range like a box, then in this range I will not trade.
+- [7] (tradehunter458|zd5wGv3d-xM) No entry in Ethereum now; you don't re-enter after the SL is hit, brother.
+- [7] (BeingTraderOfficial|tp9ye5u6xQ8) And I will be able to trade before the movement happens, and I will feel less afraid because the stop loss is small, and there are maximum chances that the market will boom as soon as I enter.
+- [7] (THEOPTIONSCHOOLofficial|kSwI66xxKH8) So, ultimately, we have seen that okay, there is definitely a possibility that if you trade wisely with good hedged defined risk strategies, chances of making decent returns from the market are always there.
+- [7] (wisetrader2020|NI1DgTxYq1Y) If you are wrong, and your calls or hedged calls have recovered your loss to net cost, just exit both peacefully.
+- [7] (ThetaGainers|OIEE0z0nNyM) If it creates volatility, I will get a chance to sell good premiums, bring the hedge closer, I will get all those chances.
+- [7] (tradehunter458|zd5wGv3d-xM) If it breaks the trendline, it will hit the SL and then provide a short entry on the downside.
+- [7] (TradeWithVikas29|V0rivINrj94) Liquidity Kya hota hai Trading me | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TRADINGCAFEINDIA|7thuqNbvfL4) But if I go long at this point, my stop loss is quite large .
+- [7] (tradehunter458|p2gp-fmA3NM) Hey brother, if you call this an SL hit , then I suggest you follow Suhani Ma'am , trades will never hit SL.
+- [7] (BeingTraderOfficial|dj348n3mqdI) And what happens is, if they buy, the market immediately drops back down, and they end up hitting their stop loss early.
+- [7] (TradeWithVikas29|Lh_Sa8_EnKQ) Simple Chart Reading Market Analysis with Live Trade | Risk Management | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (tradehunter458|0FtHxKUctaQ) And when we do enter, I will update you with the SL.
+- [7] (learntradingwithkb|VX3s7XMKq0I) :2, target should be as many points as your stop loss and second target should be 1:3 and at the end, you will keep a third target at the end, that is, till no candle breaks above 5A i.e.
+- [7] (unknown|Wkt9kog5xBQ) you enter and stop loss so when I out my
+- [7] (intradayartist|uUdZsmtrimg) Aaj ka risk management = ₹10,600 ka reward🔥 Trading is all about discipline, not luck.❤️#trading | intradayartist
+- [7] (TRADINGCAFEINDIA|AuH5dwLyyx8) Ive first of all stop loss around 170 set ratio Almost 38 point 66 point is to 1.5 reward patience Oh go please every time I come to the stream made some good gains.
+- [7] (TradeWithVikas29|P7_EgQwGtxc) How to use Price Action Nifty  | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (TradeWithVikas29|Q79vyyhBtXM) Bitcoin Swing Live Trade  Analysis with Discipline and Right Risk Management by Trade With Vikas  | TradeWithVikas29
+- [7] (learnwithmishan|nVxcy5g7hXI) I posted this same trade in my premium group before taking it, stating that I would enter at this level with this stop loss and target.
+- [7] (unknown|kmYXItkzyv8) HEDGE 23 SENSEX 🔥 | Option Seller की Smart Hedge Strategy | Sensex Expiry Trading
+- [7] (TRADINGCAFEINDIA|qcUzL6cRvS4) If the stop losses are actually far away from your entry, it is never going to give you a nice risk reward ratio.
+- [7] (abhayvarn|hUyv2LeSk2g) Before entry, you should find out what your target is, what your stop loss is, and if your risk-reward ratio matches, then enter, otherwise don't.
+- [7] (tradehunter458|dHQrzJ40afo) If I take an entry on the EMA and the SL hits, should I re-enter if I get another opportunity?
+- [7] (tradehunter458|D04gg1pMgu0) Apply it wherever you want, and then calculate to see how many stop losses you avoid.
+- [7] (hiteshnanwanilive|KxlLcSsGoIE) The 178 breakout, even at 178 breakout in Nifty, the stop loss will just be larger.
+- [7] (unknown|0HRbnA4aYnk) When I buy options, I'm hedging my portfolio, right?
+- [7] (hiteshnanwanilive|GoQ7aF9I6Jg) It is very difficult right now, the breakout of puts is going on, your entry is at 335 40, your stop loss is 50 points till 290.
+- [7] (unknown|0HRbnA4aYnk) 60% of volume comes on expiry day, and there's no hedging happening there.
+- [7] (SEBIRegisteredNanditaRai|tdzUCYU5vjg) If you are waiting for the exact final target or stop loss, then my suggestion to you is that looking at the market sentiment , we should exit for now.
+- [7] (TradeWithVikas29|th94Tmc9I2A) How to Start Trading with Small capital | Discipline Trading with Risk Management | TradeWithVikas29
+- [7] (SEBIRegisteredNanditaRai|e4uKDU_TT7A) Your stop loss will also be quite small there; the support will be at 1170, so you can maintain that, okay?
+- [7] (Trader_camohit|SmLMr1BDA54) The market is falling, so you will see that you will get very good targets here, and if any buy signal is forming, then most of the time your stop losses will be hit because the market trend is bearish.
+- [7] (Trader_camohit|Zrjc0OQGHxM) Re-entry is a very good concept; if a stop loss is hit, take it , and if the market comes back again, you can buy there if your setup forms.
+- [7] (BeingTraderOfficial|LjKQ9qfmLUU) Whenever we sell at the top, the market doesn't eat your stop loss and then your target.
+- [7] (BeingTraderOfficial|XN_ZJg3KJY0) Otherwise, if I talk only about stop loss in this video, then I avoid hedging.
+- [7] (learntradingwithkb|Tw0ts0lj4XQ) The low of that candle will be your stop loss and the target will be 30 to 35 points.
+- [7] (learntradingwithkb|NTLqjZBkRwc) Now we have to exit that hedge when either your stop loss is hit, that is, whatever is your stop loss from your trade, if that stop loss is hit, then you will exit from both the legs that you have with your hedge.
+- [7] (learntradingwithkb|Q5nBNjLTGeg) They don't know when to enter, when to set a stop loss, or when to exit, and because of this lack of a plan, they aren't really trading.
+- [7] (tradehunter458|ekUN8DSaYTY) So, let's say even if a pullback happens, we will adjust the stop loss accordingly or enter with half quantity now.
+- [7] (BeingTraderOfficial|TYtoDb8SDGw) If your stop loss gets hit, if everyone's buy stop gets hit, then what will you do?
+- [7] (tradehunter458|4LIHZ-6UVAw) When its stop loss is hit or its target is hit, exit the option.
+- [7] (learntradingwithkb|ULE9UGk-ntE) If you want to earn a good profit from option buying then you have to always set the stop loss and target in the system.
+- [7] (POWEROFSTOCKSBySubasish|NGebQLMGTLs) Live Market | Trailing SL | Price action Trading - 25 Jun | POWEROFSTOCKSBySubasish
+- [7] (POWEROFSTOCKSBySubasish|BF8qPePmwk8) If you see the reports or do analysis weekly, you can invest in it because investment is supposed to be for the long term, so the SL is also very spacious.
+- [7] (learntradingwithkb|opGROajOrhU) If a stop loss is hit for one condition, you must immediately exit the other one as well.
+- [7] (tradehunter458|1e4f5YdHrMg) After entering the sell position, the two biggest problems are: The first problem is that your stop loss will technically become a stop loss here, which is quite high up.
+- [7] (TradeWithVikas29|Q1LVf0FuFW0) How To Trade With Simple Maths | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (BeingTraderOfficial|0TPmro_oLbM) Look , I'll tell you one thing clearly: if you ever take a buy trade, i.e., a bullish trade, do it at the bottom; because if you enter at the bottom, your stop losses will be the smallest and your targets will be the largest, since the market is moving up from the bottom.
+- [7] (tradehunter458|1e4f5YdHrMg) If you enter here, your minimum stop loss will be this much.
+- [7] (TradeWithVikas29|wKFa8UydQLA) Real Breakout kaise Pahchane | Risk Management | Position Size | Tradewithvikas  | TradeWithVikas29
+- [7] (tradehunter458|1e4f5YdHrMg) And if you enter here, your minimum SL will remain this much, which is technical.
+- [7] (SEBIRegisteredNanditaRai|rfidHI1PxrM) So if people create short positions, then big money might move the market and hit stop losses.
+- [7] (learnwithmishan|UTIQMV8dpVo) And the stop loss is set below the candle that crossed it, with a 10-point stop loss and a 25-point target.
+- [7] (tradehunter458|VRx6tndMdsU) If we short this, the SL will be hit.
+- [7] (TradeWithVikas29|ONqZ8Cjw-6M) How to use Price Action Nifty  | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (tradehunter458|kjPL3mfkrqo) On the high breakout, 16 SL is of 14 points.
+- [7] (ThetaGainers|4VSiMstJNyA) So if we look at it percentage-wise , margin-wise, in every way the weekly setup looks a bit okay to me, because if it fails, we will just exit with a stop loss anyway.
+- [7] (POWEROFSTOCKSBySubasish|g540X0qtJSY) If this stop loss will come down the way I am going to tell then I will make sure that I can exit from here.
+- [7] (wisetrader2020|-IyG_oo_mdE) Right now, I have hedged the first step with November 6th expiry puts.
+- [7] (NiftyLivewithVivek|tY97jStsPg0) Based on that, we will manage the trade, and if our SL hits, we will exit the trade.
+- [7] (wisetrader2020|AhHe6zwG52k) But if you buy some puts for hedging.
+- [7] (learnwithmishan|M1pNEtAAIcU) #day54 Placing Stoploss Like This Saves The Day  #scalping #tradingpshychology  #stockmarket | learnwithmishan
+- [7] (BeingTraderOfficial|KqNTkrDc7qs) And if I were to sell here or sell here, I'd probably lose my entire stop loss.
+- [7] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) If you are a buyer, then no doubt your SL will be for sell, if you are a seller, then your SL will be for buying.
+- [7] (BeingTraderOfficial|LjKQ9qfmLUU) Okay, but one thing I should know is that on any day I have a SL day, there's always a jackpot the day after or the day after.
+- [7] (TradeWithVikas29|9zaXBs8dOB4) Nifty option Hedging Premium decay | TradeWithVikas29
+- [7] (tradehunter458|IlGpE9XQIL0) Even if you enter here, the SL isn't increasing too much.
+- [7] (TradingwithGroww|bF4GqcOHs48) So it is hedge funds uh and these are all global hedge funds who register who get a foreign portfolio investor license >> and uh then they access India uh and and you know they they are able to take both long as well as short exposure >> right and then uh what would where would uh the prop test kind of come in?
+- [7] (tradehunter458|-1YhL0at8Os) SS Channel, hello, hello sir, one more question: If a crossover appears on the opposite side before the stop loss is hit, should we exit at the crossover or at the stop loss?
+- [7] (TradeWithVikas29|AsguUzCVx_w) How To Start Trading With Discipline Learning #trading #crypto #cryptohedging | TradeWithVikas29
+- [7] (ThetaGainers|qdxmpwLYq0g) Basically, what this will do is, at whichever premium it sold for the first time, if the SL hits and the market comes back to that same premium, it will sell it again and run this system four times.
+- [7] (tradehunter458|4oBUatsKGSQ) If we short this, the SL will be hit.
+- [7] (SEBIRegisteredNanditaRai|uIaAz92j_So) Okay, I have placed the trade; if it goes up slightly, we can short here with a strict stop loss.
+- [7] (SEBIRegisteredNanditaRai|ZsEieIR9IX8) If you are planning for the short term, you can trail your stop loss.
+- [7] (TradeWithVikas29|FgRWpgYi1zg) Expiry Day Option Hedging Nifty 50 | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (tradehunter458|bp2lRUTgkBE) No brother, the entry was on the 810 candle; I'm saying there was a 12-point SL and it was hit.
+- [7] (tradehunter458|kjPL3mfkrqo) If we enter right now, the stop loss will be too big.
+- [7] (abhayvarn|4oVRRVhoEUs) Okay, if you are making a sell side trade here, your stop loss will be high.
+- [7] (BeingTraderOfficial|k_9IITOnhEE) For example , suppose you want to sell on this day, if you sell here, then naturally the market will hit your SL.
+- [7] (abhayvarn|4oVRRVhoEUs) If you had sold here then you would have been making profit up to this point and your stop would have been What would have been the loss, here your SL would have been entry here SL, here your entry is ok and there your Asl is ok, here your sell side trade is being made, here your buy side trade is being made, this is yours.
+- [7] (tradehunter458|pmHwU6jiaBQ) Later, seeing they want to buy, it hit the buyers 'stop loss first and then did what it was meant to do.
+- [7] (tradehunter458|zN0qNMsM_k4) If your stop loss is hit on the index, then exit your options as well.
+- [7] (wisetrader2020|YCsog3koc_Q) Ashish, please tell me a trade for 1 lakh in futures with a hedge for a breakout.
+- [7] (tradehunter458|EOOYfEAIiZ4) Yes, after dragging their stop loss to the extreme , once the market reaches that extreme SL, the trader says, "I am an investor for the long term." That's also a good way out to escape from there.
+- [7] (ThetaGainers|km5E6q5X_Cw) If I were long here—I mean, just for the sake of it, if I were long at this spot—where would I put my SL?
+- [7] (wisetrader2020|ukTzfVb_xO4) And hedged it by buying a 42,000 put for the 18th expiry.
+- [7] (learnwithmishan|zYagy1FJNwU) But when the trade reverses , you shouldn't think about whether to exit the trade or take the stop loss.
+- [7] (hiteshnanwanilive|X-X4sZelTa4) I gave a 15 -point stop loss on the calls by looking at the market support, and that support is breaking in the market, so I am just waiting for the stop loss.
+- [7] (learnwithmishan|NOQBHk1HSGQ) The biggest problem is that if your stop loss hits right after taking a trade in the morning, you will never be able to stop after one trade.
+- [7] (NiftyLivewithVivek|xwRb8t9Lv5c) But look, the market took resistance from the 22653 level above, turned around from there, and my stop loss was hit.
+- [7] (tradehunter458|K96i_UFh6ls) Gold is in 1050 candle and the SL is 12 points.
+- [7] (SEBIRegisteredNanditaRai|bH28XRnGDik) Meaning if selling absorption forms here, then you can plan for a buy from here as well, but with a strict stop loss because the overall structure is a bit bearish, negative.
+- [7] (tradehunter458|ck-UbTkyw6I) If we enter right now, the stop loss will be too large.
+- [7] (ThetaGainers|a_B3sTTzK08) I'm talking about highly vega negative, like what happens when you create a ratio speed between three sell and one buy hedge.
+- [7] (BeingTraderOfficial|mrPRV1Gijqc) If you buy here, your stop loss will be around here.
+- [7] (TradeWithVikas29|S0fDpdlupl0) Reversal Trading | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (tradehunter458|bawRq2sLJ5U) This was the Gold entry here, if anyone wanted to re-enter with a small SL, they could have.
+- [7] (learnwithmishan|KHSYs0PEsIM) I placed the stop loss below this level and set a 50-point target, which was hit in just two candles.
+- [7] (tradehunter458|fMDEGeZT_GE) Brother, since the previous fall was in momentum, I took a risk with a 30-point SL on the spot, okay.
+- [7] (intradayartist|9LklAUH_02M) And by looking at this bearish candle, you can guess how many people’s stop losses were hit, and I had a loss of ₹ 5400 in this trade.
+- [7] (tradehunter458|kjPL3mfkrqo) But if you enter anywhere here, then where is the stop loss?
+- [7] (wisetrader2020|-thWFZ2_Os0) So today, the moves we saw in Ethereum during the evening expiry, I mean, the moves from $ 1, $ 2, $ 3 hedges, multiplying 10x or 20x, right?
+- [7] (wisetrader2020|9Lfkl7Rqv8E) Only, not good premium to create reverse; need 3000 strike, choose the 320 strike , brother, your target is that whatever max loss can be found in call writing.
+- [7] (Trader_camohit|xzprH8eLeOo) So the 15-point stop loss came somewhere here, and you can see that you easily got the target within these large candles with a 1: 4 ratio.
+- [7] (tradehunter458|4wabl6ScwJA) Sir, when we enter, shouldn't we keep the SL closer to the fresh crossover?
+- [7] (wisetrader2020|ZlSMGX05fsw) In the morning, the net long was saved by hedged puts and then we made profits and shorted the put; now I've shorted the call too.
+- [7] (wisetrader2020|tcXl5mYdmAM) The 1670 put for tomorrow's expiry, and hedge it according to your own risk.
+- [7] (BeingTraderOfficial|KqNTkrDc7qs) Even if we're selling at the top , even a small movement here gives us targets larger than our SL, and we're always open to opportunity.
+- [7] (TradingwithGroww|YvbX_85OtTw) If you are running short option on Nifty and there's a big up move and your stop loss is missed because of limit price protection in your Nifty short option, there is a good chance that your long option system in midcap Nifty is still running and that is in profit.
+- [7] (hiteshnanwanilive|CWwZjKECz5E) Half the people don’t enter, they wait until it’s near the SL.
+- [7] (BeingTraderOfficial|4wb2FDhWUEs) If you're trading in a buy position and place your stop loss anywhere in the middle, a single spike will wipe it out.
+- [7] (Trader_camohit|jXxeKAV1oSU) But if you sell, and when you place a stop loss here, you'll see that your entire premium will be deducted here and move in your favor.
+- [7] (SEBIRegisteredNanditaRai|uB-cAlBCL7Y) Look, my suggestion is always that whenever you plan for IPOs, and if you get an allotment and are seeing a good listing gain, in my opinion, you should either book the profit and close it or trail your stop loss.
+- [7] (tradehunter458|j7-sLsiUv28) If anyone wants to enter, I'll tell you the SL, keep a limit order placed.
+- [7] (learntradingwithkb|opGROajOrhU) Keep trailing your stop loss and don't exit until your trailing stop loss is hit.
+- [7] (learnwithmishan|gwfx2cl6UXw) Brother, go check the Shorts section because if my stop loss hits right after entry, I post a Short for it.
+- [7] (hiteshnanwanilive|IEeWIxF4rL0) BTC target, look, we already got the scalping target of 770-80 or 700-750, that's 220 points, since the stop loss is now only 100 points, but the main target for BTC is 78,000, brother.
+- [7] (Trader_camohit|2DfQc1WYuL4) As soon as the very next candle broke it, I took the trade with the stop loss at its high, and you can see I'm getting a move of 559 points here.
+- [7] (TradeWithVikas29|G_N8meomO3w) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|9iDhu-Pb6IE) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (wisetrader2020|rWfUr8Aeuww) To hedge, since there's a Japan event on the 18th .
+- [7] (tradehunter458|UI3dxsMYk0Q) Our SL is going to 230-240 accordingly, and now this candle is forming here again.
+- [7] (learnwithmishan|yKaLti-uYxc) But I will hold it; the 10-point stop loss I set was placed in a very good spot, below the VWAP.
+- [7] (BeingTraderOfficial|tp9ye5u6xQ8) See, normally in such a market, people keep incurring losses, but if you are still catching the bottom or top and entering, you will only get a small benefit, but there are chances of profit because our stop loss is small and we enter at the bottom, so even a little movement gives us something from the market.
+- [7] (wisetrader2020|5YQIC_WKVlA) But do set a trailing stop loss according to your own plans, so if it drops, you can exit the calls.
+- [7] (traddervvipul|X070MR_LtU0) by IP 1406 1369 breaker 94 1350 protected Jio platforms per 1350 should be protected 1350 final stop loss call 10C Last moment 225 230 240 target 10 second trader 1 minute 10 second for example Max [snorts] please wait simple red be red put be Simple build up build 500 almost 170 points minus reverse.
+- [7] (tradehunter458|lq_Dn-YToOo) Just as a suggestion, if your system tells you to sell, just close your eyes and sell with SL and TP .
+- [7] (unknown|Dr9wzseMKHA) Some results are 70% with a 5% drawdown, 60% with a 3% drawdown.
+- [7] (TradeWithVikas29|RvxlZEjsf3o) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradingwithGroww|Qlu5GxPQXdE) Top 4 Trading Questions Answered: Handling drawdowns, revenge trading and more | TradingwithGroww
+- [7] (BeingTraderOfficial|ItIRg5iOYCo) If we sell at the top, we will get the smallest stop losses here.
+- [7] (TradeWithVikas29|kF2f671ITjI) Chart Reading | Price Action | Nifty Option | Tradewithvikas #optiontrading #nifty50 #optionhedging | TradeWithVikas29
+- [7] (SEBIRegisteredNanditaRai|_ZOdNouIB2k) Who want to hold 23000 477, this is a good support and a good SL that you can take .
+- [7] (SEBIRegisteredNanditaRai|kHkr1chLyjM) Ma'am, if I buy a BSE future, which strike should I take for hedging?
+- [7] (THEOPTIONSCHOOLofficial|azWn10DgIU0) See, these are also hedge trades, but then these short-term trades give you a lot of money and these short-term trades need a lot of attention also.
+- [7] (TradeWithVikas29|uNMyuas9xY8) Crypto Option Trading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (hiteshnanwanilive|In14ERnnekE) This candle must sustain, and keep a stop loss of at least 400.
+- [7] (SEBIRegisteredNanditaRai|Q8lRVSSMcwM) Ma'am, can a scalp trade be taken with an SL of 24240?
+- [7] (learntradingwithkb|NTLqjZBkRwc) That problem will be solved because you will not have to re-enter, you still have the trade that you had taken, so guy, if you face these two problems that you panic and exit quickly or your stop loss is set.
+- [7] (SEBIRegisteredNanditaRai|Dw3pqRj-QUY) Meaning, the average of 1065 to 1068 for the stop loss is the support, stop, stop loss, I mean the resistance zone, right?
+- [7] (learntradingwithkb|zIDOnd-EElg) Are you a intraday trade and you also face these five problems number one whenever you enter the trade Wherever you automatically set stop loss market first comes down takes your stop loss and then the market Caste following your direction targets you Yes and you think that hey man market always How to know my stop loss and first take my stop loss then give my target.
+- [7] (TradingwithGroww|YvbX_85OtTw) Because if my stop loss misses and market goes up, goes against me, the hedges recover some of the losses from the short option position, right?
+- [7] (learntradingwithkb|0vvZrHTGEyQ) This candle closed higher, but it neither hit our stop loss, which is the candle's high, nor our 1: 1 stop loss.
+- [7] (tradehunter458|2OwDxu5kWuo) On a 1-hour candle, the SL is bigger, and the target is also bigger.
+- [7] (BeingTraderOfficial|XJU9wpEFzFY) If Nifty comes here, makes a low, and then moves up, we can sell puts at the bottom with a very small stop loss, or if it reaches the blue line, we can sell calls.
+- [7] (tradehunter458|OLmvOAxiG8o) If you enter now, the stop loss will become too large.
+- [7] (Trader_camohit|IEE9PA1Qb5U) Or what you can do is take the new candle that formed as your new entry candle, and as you can see, this is a very large candle, so you should keep a stop loss of not more than 50%.
+- [7] (intradayartist|Ug98Qh0cAnw) Because in this market, if you are wrong , you should take a small stop loss and exit.
+- [7] (tradehunter458|cA8a43df1Oc) 70%is the role of your discipline, risk management, and money management.
+- [7] (learntradingwithkb|Q5nBNjLTGeg) What they do is, if a stop loss hits or losses occur, they sit in the market all day trying to cover those losses, but they never get covered.
+- [7] (learntradingwithkb|NTLqjZBkRwc) It will go back and we do not take out the trade even at our stop loss and what happens is that the market keeps going in our opposite direction and we keep increasing our losses and blow our capital and at some time If we exit at our stop loss, what does the market do after that?
+- [7] (BeingTraderOfficial|os4zETU1p6k) So, what happens is that if you trade before the movement, your stop losses will be the smallest and your targets will be the largest, so you will avoid the problem of making small gains and big losses.
+- [7] (hiteshnanwanilive|Qjw13owYpZM) Same choice 24,900 call from 285, stop loss below 270, SL placed below 1 minute candle and told at 285.
+- [7] (tradehunter458|Jp2jU1BnjDU) I got 1: 2, and I keep the SL just below the candle.
+- [7] (learnwithmishan|HAIcsecY0i8) DAY 8 Trail Stoploss and Book Profits || Trading with 50K series #scalping #stockmarket | learnwithmishan
+- [7] (tradehunter458|65OP77QgWy4) If we enter in the running move, their stop loss might get hit.
+- [7] (wisetrader2020|scTxkHagUao) Suppose there is a huge fall, then Ethereum will be net short and from here the puts of Bitcoin, yes yes yes yes, hedge puts will also work.
+- [7] (wisetrader2020|_uvLH_RzOfM) So, Destiny brother, first call buy, then put hedge, and third, futures.
+- [7] (learnwithmishan|Vyc4P_O2CRw) DAY 71 Trade with proper stoploss and target  #scalping #stockmarket | learnwithmishan
+- [7] (SEBIRegisteredNanditaRai|VRtGNgeGfcg) Good morning Ravi ji, I missed the TCS buy, BSC hit SL; you could have held BSC if you hadn't closed it.
+- [7] (wisetrader2020|lQR9INcJBQU) So, if I have to take a trade, I will buy this main trade and hedge it.
+- [7] (SEBIRegisteredNanditaRai|rqUQHfGODCE) Exit, because I don't think here I don't know if the stop loss was hit or not.
+- [7] (learntradingwithkb|NTLqjZBkRwc) It is okay and if you feel like it and apart from that if the market If it comes back in your favor then what should you do that if from any particular level or from any point of view you feel that the market is taking a good reversal from here then exit your double hedged position and hedge the position.
+- [7] (thetraderoomsss|6FsqMIBY6V4) 20 lot add max [clears throat] total B slot planned lot same candle high stop loss reverse candle Low breakantity.
+- [7] (POWEROFSTOCKSBySubasish|2Xy_LxEqf1U) Similarly, if the position is managed for a day or two, multiple ways open up on how to manage it, and I always prefer to take the stop loss.
+- [7] (unknown|NSuye4EUMuI) So, if you hedge it, you will sell the futures contract.
+- [7] (tradehunter458|g55iC41_FPY) Fake Breakout kaise hota hai | True concept of Stoploss Hunting | tradehunter458
+- [7] (TradingwithGroww|YvbX_85OtTw) So if you combine this strategy with let's say a short option non-directional strategy, it's going to reduce the drawdown at a account level.
+- [7] (TradeWithVikas29|VKVeVTtMTL4) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (learntradingwithkb|opGROajOrhU) Keep trailing this profit and don't exit until your trailing stop loss is hit.
+- [7] (tradehunter458|nTVZFJBOQlE) If this stop loss hits here, I am thinking we can re-enter on the sell side.
+- [7] (Pratyay_028|t5HjgO-l06A) Day 12 Scalping series || Sensex SL hunting  | Pratyay_028
+- [7] (learnwithmishan|eXjLm__cywM) Always remember, when you think, "Oh, it might run away, let me enter," if I enter here now, it will go down from right here and hit my stop loss.
+- [7] (learntradingwithkb|6KPVfsbt1GU) In this case, your stop loss can be the high of this candle or 50%of S3 to S4 as your safe stop loss.
+- [7] (tradehunter458|rljU4BTwqcc) If the SL was intact, then don't exit.
+- [7] (tradehunter458|6PdUKxeSqUQ) Even if someone caught the buy, let's assume they don't know the logic, how much would their stop loss be?
+- [7] (SEBIRegisteredNanditaRai|X6teerozE7Y) It is the 71 zone, and the stop loss we will maintain is at 25—I mean, in my opinion, the 400 and 430 zone is a good resistance, right?
+- [7] (wisetrader2020|2Yvhh6LAGHA) Absolutely, brother, if you hedge, you will never be disappointed.
+- [7] (wisetrader2020|2Yvhh6LAGHA) Currently, I have a net long position, and if I feel the unemployment data isn't released, then I'll increase my hedging positions, right?
+- [7] (tradehunter458|WTRjKAB5bhw) If you want me to give a strategy where stop losses never hit.
+- [7] (learnwithmishan|ckByCLJowCc) 140, so it closed above this, and I entered on the next candle's retest, because finally, a breakout was coming here, and people's stop losses had already been set.
+- [7] (learnwithmishan|XEHSMja-hHc) 20 Points Profit reversed to 10 point Stoploss in  #nifty #scalping #day106 | learnwithmishan
+- [7] (unknown|UNwZ-0kh3p8) have a trailing stop loss and then exit
+- [7] (tradehunter458|MZOBeudqjZ4) If it goes back in after SL hunting, we can reverse to the buy side.
+- [7] (wisetrader2020|pIGwDbYzHWI) Kishore, if I have written a put and the hedge put buy is in profit, can I book that and take a new hedge?
+- [7] (SEBIRegisteredNanditaRai|-ASZcXSqgkE) 20770 Okay, so let me take your leave now, right, I have already mentioned the trade to you all, the stop loss, see, there is a divergence in the last candle.
+- [7] (tradehunter458|IaaQ8mqWJyU) If you decide to place an SL based on your own whim, thinking you only want this many points , it will never work.
+- [7] (wisetrader2020|dBnjVJ38t0Y) Many people must have had stop losses or exit plans and might have gotten out , so the market is coming down after trapping that liquidity.
+- [7] (SEBIRegisteredNanditaRai|e4uKDU_TT7A) The stop loss for this will be at 2850, which is a very good support, and on the upside, the targets I am expecting are 3100 and 3300, right?
+- [7] (TradeWithVikas29|-BUKeOdN2NU) Reversal Trading | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (wisetrader2020|rcKukycnxUA) Only the 2140 put that I had to take, due to discipline, resulted in a max loss.
+- [7] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) Actually, this is not a setup You must be thinking that every day you will come and trade by making a Straddle by putting a stop loss of Rs.30.
+- [7] (wisetrader2020|PX3dNkjckh8) Even if I were to buy futures, it would be a good trade if I bought them today, but I need to hedge them, right?
+- [7] (hiteshnanwanilive|tYSfSe6e0Lg) The stop loss for 125 to 112-13 seems to be below this candle, but it feels like a very risky game to me here.
+- [7] (wisetrader2020|CU0eWQ8QbHA) >> No, hi brother, please advise if you own a call, buy the future and hedge it with a weekly put and daily call sell at point four delta.
+- [7] (unknown|6npzNWbL9CY) if you buy here at the top, stop loss.
+- [7] (tradehunter458|jPkJpM_JsJc) Whoever has studied the strategy understands how this trade was entered; when I trade pullbacks, my SL always hits, meaning I don't understand which pullback to trade.
+- [7] (learntradingwithkb|I0dlJuVnEfM) Take a reversal Take a reversal from the pivot point touched from here or take a reversal from above Here you will enter short, your target will be the next pivot and your stop loss will be which is before taking the reversal.
+- [7] (TradeWithVikas29|cvnDxzmNXuM) Reversal Chart Reading | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (Trader_camohit|rj5H7oAQGMQ) I will set a target of 1: 3 and keep the stop loss just above this candle.
+- [7] (tradehunter458|DrlV8sQDLKA) In Crude Oil, this green candle broke the high of the red one, SL below this, and a target of something like 1: 2.
+- [7] (wisetrader2020|2kc5al224uw) With these swings, as long as you are hedged, even if the market goes against you, it’ll be fun.
+- [7] (tradehunter458|fMDEGeZT_GE) >> Exit with the SL now, only then will you learn that, man, we shouldn't have taken that trade.
+- [7] (tradehunter458|e8odR2JxwAs) If you want to keep the stop loss there, then exit some quantity.
+- [7] (SEBIRegisteredNanditaRai|HSBdmsZuwPk) The stop loss here for you will be 76, which is a good support now.
+- [7] (wisetrader2020|DH4EbTYd1So) Like if you want to buy Ethereum futures now, buy futures and just hedge with a put three days out.
+- [7] (TradeWithVikas29|73gq0TmyDP4) Option Hedging | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (learntradingwithkb|NTLqjZBkRwc) What I mean by double hedge is that if you have bought one option then you will sell two options against it.
+- [7] (tradehunter458|9L3aNvB6vlQ) If I enter so high after a crossover, won't the SL be large too?
+- [7] (POWEROFSTOCKSBySubasish|HUuYdLCcXwo) 25 and in the type of earning, you said that there was less SL in scalping.
+- [7] (learnwithmishan|7Ds0wx7u744) Today is the monthly expiry of Sensex and we have taken a trade here with 100 quantity, where the stop loss will be 10 points and the target will be 50 points.
+- [7] (Pratyay_028|waCTd-mQnbw) How to become discipline trader & great risk management || #shorts | Pratyay_028
+- [7] (SEBIRegisteredNanditaRai|zBh8bQlJmIM) If absorption forms here, you can plan to buy, but keep a strict stop loss and limited position sizing because the overall structure is a sell-on-rise structure; it is bearish .
+- [7] (tradehunter458|scngROOF-d4) Let's see if a short-side one forms now; the long one in Gold already hit the SL.
+- [7] (tradehunter458|7UxsAKpGYwo) Above limit order, limit SL, so when it goes there, it will enter.
+- [7] (tradehunter458|rjuR-XessZ0) Or even if someone caught the buy, let's assume they don't know the logic, their stop loss would only be eight to ten points anyway.
+- [7] (tradehunter458|EOOYfEAIiZ4) Oh, I entered at 44500 with the small red candle low as SL, so the SL hit on mine but I got 1: 2.
+- [7] (wisetrader2020|7Xfk6lOCy6g) The loss in call writing is hedged because we also bought calls at higher levels, 1500 or 1520, whatever it is; we will hedge with that.
+- [7] (wisetrader2020|t9Ye7R0AZug) In fact, I would say buy the hedge position first, then the call options, and the futures last.
+- [7] (tradehunter458|ct98vduKbSc) Brother , your entry was in the running candle, so it's a straight 300-point SL; there was no chance to put any other SL.
+- [7] (tradehunter458|aBFTfyKMIMw) The stop loss will be placed a bit below this candle, about 9-10 points, and the target will be 1: 2 or the zone.
+- [7] (wisetrader2020|7Xfk6lOCy6g) But the volume in this is 1.9 million; one is 1.0, and the other is almost 2 million; the candle is small but the volume is higher because at the low of 1243 of this small candle, many stop losses were placed at 1250, 1270, 1300, all orders were executed, volume was generated, so a small candle generated high volume.
+- [7] (TradeWithVikas29|kJOZ0ViQAr0) Option Hedging | How To Read Option Chain  | Trade With Vikas | TradeWithVikas29
+- [7] (BeingTraderOfficial|txRNJBu1tbc) Because at the top, you get a small stop loss, and if even a slight movement occurs, you always have the chance to take something away from the market and move your stop loss to cost-to-cost, that’s the advantage you have.
+- [7] (wisetrader2020|Y-xL_-x9Cwk) Okay, you have done call writing and hedged >> call writing at 1950-1960.
+- [7] (hiteshnanwanilive|X-X4sZelTa4) 128 on cost 129 The put buyers are trapped in a breakout and their 10-point stop loss must have hit.
+- [7] (THEOPTIONSCHOOLofficial|x87TkGjAgTo) So, be careful with your positions on Friday if you're if you're in good profits buy some hedge or exit your I exit your trade partially or totally.
+- [7] (tradehunter458|XadwN10WIUI) This green candle had a stop loss slightly below, maybe 7 or 8 points.
+- [7] (tradehunter458|37NPjXISkxE) Yes, a sell signal came at this low, so if you've entered here, I would say no need to keep the stop loss too high for now.
+- [7] (tradehunter458|0FtHxKUctaQ) You all can see that if I had let you enter at the pullback high, your stop loss would have definitely hit.
+- [7] (tradehunter458|37NPjXISkxE) Not 600, bring it a bit lower to 500 or as I said, keep it here, keep the SL at the high of this green candle, keep trailing the SL.
+- [7] (wisetrader2020|Y-xL_-x9Cwk) Write a 1940 call with tomorrow's expiration and hedge it by buying a 2000 call.
+- [7] (Trader_camohit|IEE9PA1Qb5U) Whatever points this candle covers, you need to keep a 50%stop loss here.
+- [7] (BeingTraderOfficial|-FtJ90ArYJM) In rule-based trading, everything is written down beforehand—when to sell, when to buy, where the stop loss will be—everything is fixed.
+- [7] (BeingTraderOfficial|WWYOjm_8br8) And even if a stop loss is hit, it is so small that you will never be afraid to trade.
+- [7] (BeingTraderOfficial|xqKaio3m2Cc) If you buy, the big players 'sell orders will be fulfilled very easily, and perhaps the buyers' stop loss was here, and the final stop loss for today's low will be here for all buyers.
+- [7] (tradehunter458|vILrdWWuOjY) After planning the short entry, where will the stop loss go ?
+- [7] (TradeWithVikas29|IvNtrh8BSsE) Option Hedging Nifty  | Price Action | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (tradehunter458|oiQKjSwuBzI) If I have already taken the entry , should I exit or just take the SL?
+- [7] (NiftyLivewithVivek|APiRly9v6og) Let's enter it and see the long position chart today to see if our target is reached or if the stop loss is set.
+- [7] (wisetrader2020|gyTvUM7W5Rk) But yes, if I have to say the biggest thing in trading, which I always say, is that if a book were written on trading, the first chapter would be on risk management—risk and money management.
+- [7] (tradehunter458|m3bUqqWhDVI) According to 1-minute, you'll have to look at the price action there for the SL.
+- [7] (TradeWithVikas29|vO8t2GGQMmI) Profit Trail kaise kare Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TRADINGCAFEINDIA|FumVElDncCc) Then I will either avoid it or if the stop loss is not well-defined.
+- [7] (BeingTraderOfficial|ZnK2Wx51fAI) Many people follow moving averages, but moving averages will give you such bad trades in a sideways market that it will tell you to sell, then buy, and give so many sell-buy signals that you literally won't be able to handle the stop losses ; it will trigger your stop loss so many times.
+- [7] (tradehunter458|QsnTiXqSiK0) Sir, when we enter, we should keep the SL below the fresh crossover, right?
+- [7] (SEBIRegisteredNanditaRai|VSU7wryxO1I) But let's see, if something forms, then we can plan for a buy-on-dip structure with a strict stop loss.
+- [7] (TradeWithVikas29|Va0iX_Qr7fs) StopLoss Trail Kaise Kare Bade Profit ke LIY| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (tradehunter458|nTVZFJBOQlE) If I exit before the SL, I will inform everyone that yes, I am exiting before the SL.
+- [7] (tradehunter458|DrlV8sQDLKA) If it hits SL , then just exit.
+- [7] (hiteshnanwanilive|Qjw13owYpZM) As you know, all our courses are completely free: option buying, option selling, hedging, price action, SMC, risk management, option buying masterclass, and top 10 setups.
+- [7] (TradeWithVikas29|ybrbidVTaww) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (SEBIRegisteredNanditaRai|u6xtcBwLMzE) Around that, you can maintain a stop loss below this candle, though the 6800 SL is quite far down.
+- [7] (ThetaGainers|tv1dB_z118s) So if that doesn't happen, we always move forward with a hedge.
+- [7] (learnwithmishan|IB2JuWwMWo8) Look here, as soon as we took the entry , the market didn't drop, because I know that if I enter and the market goes below that point, it will hit my stop loss directly, since I try to take very pinpoint entries.
+- [7] (tradehunter458|IsY69ytNPDg) If we plan a short-side trade in Bitcoin here, then the SL is coming out very big.
+- [7] (SEBIRegisteredNanditaRai|oHV2YQF-KzY) That SL is already there, and before you start trading, always check your risk appetite.
+- [7] (wisetrader2020|rcKukycnxUA) In NiFi, you will not find any trade in which the profit potential is $ .5 lakh and against that the loss is $ 500 because there is weekly expiry, the premiums are that much and there is also a margin requirement for hedging, so how much money do I need to earn $ .500?
+- [7] (learnwithmishan|yKaLti-uYxc) So as expected, 110 has been crossed on the put side, so momentum might come on the put side and our stop loss is about to be hit here.
+- [7] (hiteshnanwanilive|xDkdmCbFXm8) With momentum, just set a 15- point stop loss and leave a small quantity.
+- [7] (POWEROFSTOCKSBySubasish|iKsEfsgl7wY) And if the SL is getting hit within the market volatility then it's always better to come tomorrow and start fresh.
+- [7] (SEBIRegisteredNanditaRai|rqUQHfGODCE) So I have properly given the stop loss as well, so we will wait a bit because if we get a rejection, we will hold, and if we get acceptance, then we will definitely exit.
+- [7] (tradehunter458|Al8uGtEf0kA) Again, your stop loss will be the same here, and your target will be 1: 2, a bit lower than the previous one, around 240 to 250 points, and you get both targets on almost a single candle.
+- [7] (hiteshnanwanilive|1Ix4raTIZSc) If I want to exit, I can go to sell directly at market rate or set a stop loss trigger from here too.
+- [7] (NiftyLivewithVivek|8AFKrJKI-pc) Then I moved to Gold because we could only trade one quantity at a time, and I didn't want to do much in Bitcoin, and I always work with small SL.
+- [7] (POWEROFSTOCKSBySubasish|EHHj-KKTlME) I always like to trade in swing, so in this you get big targets Even if you hit SL here.
+- [7] (tradehunter458|AMV5DguLntc) There is no point in forcing a trade and hitting a stop loss; if you avoid such trades, your capital is saved.
+- [7] (learntradingwithkb|3PdKmqT-AJY) Just keep some point of safety of margin, if that safety of margin goes low and high then you should exit with your stop loss.
+- [7] (learntradingwithkb|FZd0qmkc4Y0) As soon as any candle closes below this zero level of 30404, my stop loss will be hit.
+- [7] (BeingTraderOfficial|GidfICY_2xQ) Sellers have placed most of their stop losses here, so if this stop loss is triggered, all sellers will shift to buy positions because when their stop loss hits, a buy trade triggers automatically .
+- [7] (tradehunter458|UI3dxsMYk0Q) Buy, a buy came here, at the time of the buy the previous swing point was intact , if you didn't trade, a small SL went, no worries.
+- [7] (hiteshnanwanilive|1Ix4raTIZSc) For smart orders, where you have to buy at a higher price, I'll explain once more how to set a stop loss after buying.
+- [7] (Trader_camohit|IEE9PA1Qb5U) For the candle that gives us the entry, you must place your stop loss at its high or low, and keep a target of 1: 5.
+- [7] (TradeWithVikas29|DNU3lu-L2JE) How To Define Right Stop Loss | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (BeingTraderOfficial|UsXASZMDpk8) Because if a buy stop loss is triggered, you will place a sell order.
+- [7] (SEBIRegisteredNanditaRai|nkzqHBSierE) Sorry, if you are buying futures, then you can short a call as well; you can short that too for hedging, I mean.
+- [7] (wisetrader2020|DH4EbTYd1So) Bought futures and bought some puts with two or three days of expiry, or hedged with 10, 12, 15, or 20 dollars.
+- [7] (tradehunter458|GVE2REcDuao) At the 640 candle breakout, with a $ 12 SL.
+- [7] (learntradingwithkb|9qZ3gimEQpY) If you go then proper, if you do it with risk management then you can still manage to hero zero but if you are a new trader then it is okay, if you are new to option trading and trade with very small capital then you should not do zero hero, you should avoid zero hero.
+- [7] (hiteshnanwanilive|pqWMwrVZEXE) Now they have hedged higher, meaning the 850 put option OTM is trading at just ₹ 6.
+- [7] (thetraderoomsss|RMwUsnJB40c) The best thing about this is that the stop loss is very small and you can also take the target of 1:2, which is quite good, you get a profit target, so many people have doubts that what is scalping?
+- [7] (TradeWithVikas29|3Rpt8oMpHsI) Profit Trail Kaise Karen  | Risk Management Trading | Trade with Vikas Discipline | Bitcoin Trading | TradeWithVikas29
+- [7] (BeingTraderOfficial|ItIRg5iOYCo) But if I enter here below this blue line, I assume my stop loss is the same and the target is also the same.
+- [7] (unknown|_dL-7CZUGZ8) So, if the gap is filled, then take a small trade, take a small stop loss and exit.
+- [7] (tradehunter458|yAyhcbiBjEQ) Nifty yes, got the target in the next expiry without a 20-point SL.
+- [7] (POWEROFSTOCKSBySubasish|cWgvum3ubus) Because if you buy everything, then think about it You should also plan stop loss because what is my risk per trade?
+- [7] (tradehunter458|AkV69zI_u7o) If we short from here now, how much will the SL be?
+- [7] (BeingTraderOfficial|pRFKa2LjOiw) The strategy and setup will tell you when to enter, what will be your SL in that trade, how much will be the loss, and how many times will the target be achieved.
+- [7] (abhayvarn|MaeocbpD69w) Day 5 - Stop Loss Isn’t Optional — It’s Survival #StopLoss #RiskManagement #TradingPsychology | abhayvarn
+- [7] (thetraderoomsss|byPdIG6fjy0) [clears throat] Prophet or finally support I think minute previous candle high or I think Cand stop loss $4,000 candle.
+- [7] (BeingTraderOfficial|t72J5QnaivM) First, they get you into a fake entry to sell their positions, then they trigger your stop loss and manipulate you to their side, the sell side.
+- [7] (SEBIRegisteredNanditaRai|w0r2RJULEmg) Look, if the SL hits, we will just exit .
+- [7] (tradehunter458|gwLZ2ZiM-VQ) When you are placing the stop loss between this, the low never came.
+- [7] (TradeWithVikas29|WyJ9dQMdLgQ) Simple Trading Concept  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (traddervvipul|vvPfjhP9hCU) If you don't cut this SL and don't re-enter, you won't get these trades.
+- [7] (tradehunter458|9C0pKO9UyfM) But if you didn't know this secret, your stop losses would have hit four to five times in this area just before the entry , causing you to lose confidence and likely never even enter this trade.
+- [7] (TRADINGCAFEINDIA|8x-3HLJu-90) Now, if I see a small consolidation and a consistent trend, I will enter with a very small stop loss because the reversal that came from here is quite large.
+- [7] (learntradingwithkb|opGROajOrhU) Do not exit either the call or the put until your trailing stop loss is hit.
+- [7] (BeingTraderOfficial|eEEQU41C4QM) Look, we will trade only if we get an entry with a small stop loss, or if the market breaks today's high and, without forming any sell entry, goes down from here and then comes back in the middle, we will trade on the retracement.
+- [7] (tradehunter458|p4cVP35M-8g) Since it hit 100, it has started acting up a lot, because do you know what happens to the SL on these candles?
+- [7] (SEBIRegisteredNanditaRai|YId40hXsx3c) But let's see, if something forms, then a buy-on-dip structure can be planned from here with a strict stop loss.
+- [7] (SEBIRegisteredNanditaRai|zBh8bQlJmIM) Also, I am planning, if I see some selling, I can definitely give you a short trade, but that too will be with a strict stop loss.
+- [7] (tradehunter458|WVbwwn3xItY) We will keep a 67-point SL; Arvind bhai, a selling trade is forming on 5 minutes and the candle is breaking the low.
+- [7] (Trader_camohit|8yTWUpV9Y68) I wouldn't suggest that you keep your stop loss at 50%of your candle.
+- [7] (TradeWithVikas29|M0M5K0kVSoI) Simple Price action Trading | Crypto option and Future Trading | Risk Management | Trade withvikas | TradeWithVikas29
+- [7] (TradeWithVikas29|ff5dbYw07s4) How to Control Losses in Trading | Risk Management in Trading | Discipline | Trade With Vikas  | TradeWithVikas29
+- [7] (wisetrader2020|taHKqpZMzK0) If you buy puts daily, the hedge will keep going down to zero.
+- [7] (NiftyLivewithVivek|CnOzwq5smiE) You should never take another trade immediately after your target or SL is reached.
+- [7] (tradehunter458|bmMcFV0Z_UA) So, if you enter here, where will you place the stop loss?
+- [7] (learnwithmishan|qw2HAlSe1Vk) So now, I will trail the stop loss to cost-to-cost so that if we exit, we exit at cost.
+- [7] (wisetrader2020|MH6iogmsqTA) So if tomorrow is bearish, it could be a very bearish day , because what's happening is that as Ethereum continues to fall, the big hedge funds are buying their prices a little more, doing a little cost-averaging, a cost-averaging approach, because they have long-term horizons.
+- [7] (learntradingwithkb|3xWcATvBKXk) Risk Management in Price Action Intraday Strategy for Bank Nifty Part 4.
+- [7] (tradehunter458|KeURDssd52k) If you keep asking such basic questions repeatedly, look, I entered a long, it’s written right here, right, how much percentage the stop loss is.
+- [7] (tradehunter458|eZBhA9rVUl4) Sold above trading, at the 640 candle breakout with a $ 2 SL.
+- [7] (TradingwithGroww|bF4GqcOHs48) See hedge funds run many long short books right to go long you can use the cash market but then to go short you will use the futures market minimize the impact any kind of slippages right is to actually cross a block.
+- [7] (BeingTraderOfficial|mrPRV1Gijqc) If you buy at the bottom and your stop loss is at the bottom, the chances of it getting hit are very low.
+- [7] (BeingTraderOfficial|TYtoDb8SDGw) If you are trading for a long rally, then you are doing the best thing because if you trade a long rally, your stop loss will also be small.
+- [7] (hiteshnanwanilive|OoOvsQUy4NI) Two candles back , the low is 158, leave the stop loss there for now.
+- [7] (BeingTraderOfficial|t72J5QnaivM) Always remember, the 'J' type movement— meaning a slight move up first and then a big move down—that 'J' type movement is always huge, and you get big targets with very small stop losses.
+- [7] (THEOPTIONSCHOOLofficial|hzP2t4RzYhY) So, if you want to see some of our trades and how we hedge them, how we exit, how we adjust, you can become a smart hedge member.
+- [7] (POWEROFSTOCKSBySubasish|X9SyYIp_7o8) So people keep the SL here and even I kept SL at that point at this point you can sort the Future, let's say it's low the we will do put buy, because, by choice it become put buy because your account is low on money I don't trade like this, we see the opportunity and then decide either to buy or sell.
+- [7] (BeingTraderOfficial|s3RkzPyQV2Q) So, assume you are getting an approximate range of 400 points, and the probability is 52%, so you shouldn't fear the max loss.
+- [7] (unknown|zm-Cx67lU2M) recently, though with slightly more drawdown - Nifty 500 momentum investing.
+- [7] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) So, for those who closed from a scalp point of view yesterday, it’s fine, but those who didn't, the final SL we had, that 420 one, was hit.
+- [7] (hiteshnanwanilive|PXRy9JWwXm0) Otherwise, an entry at 500 with a small SL looks okay because this right candle of the put is providing power.
+- [7] (wisetrader2020|pIGwDbYzHWI) Otherwise, if you look at naked futures, if you just buy futures, the max loss should be unlimited.
+- [7] (intradayartist|dQItYPYnXac) If I had taken a long entry here, my stop loss would have been too large and the target to the day high didn't offer a good risk-reward.
+- [7] (tradehunter458|oiQKjSwuBzI) The 1020 candle was big, bro, the SL is wide.
+- [7] (learntradingwithkb|NTLqjZBkRwc) What I mean by hedging is that if I have bought a call, I used to sell the call against it.
+- [7] (ThetaGainers|4QFQ3PnohEg) Now let me show you that if we Buy the hedges, so what in this triangle?
+- [7] (ThetaGainers|4QFQ3PnohEg) Option of points away or 400 points away Bye do you as a hedge to your who Arran Condor is a very good risk reward.
+- [7] (ThetaGainers|4QFQ3PnohEg) Used to be Ah look here max profit is 1 lakh Exact 1 lakh and max loss is 1.7 lakh The first one we saw was a regular ion condor.
+- [7] (ThetaGainers|0TjVcPno8rg) we create a bias and I am going to proceed based on bias And then we will go to the last with position Where to put size entry exit and sl They are going to discuss everything here First let's go to the chart.
+- [7] (learnwithmishan|vzgU5KqU4FM) Trail Stoploss Like a pro trader #day17  Trading with 50k  #scalping #stockmarket | learnwithmishan
+- [7] (TradingwithGroww|YvbX_85OtTw) You are going to enter the short trade and your initial stop will be the super trend upper band and you're going to exit the trade if the initial stop loss which is the super trend upper band gets hit or if the trade moves into profit in your direction then you're going to exit when super trend flips into the buy mode in the one hour chart.
+- [7] (BeingTraderOfficial|JLsG2cJ5Ck8) So, when the big players 'sell orders and your stop loss combine, double selling occurs, and you see more of a downside movement in the market.
+- [7] (tradehunter458|sPRnP46CH6g) It'll just hit the SL, so it's better if I exit the trade.
+- [7] (wisetrader2020|lQR9INcJBQU) Buy the hedge option first, then take the main trade, alright?
+- [7] (TradeWithVikas29|lMKT4dd1HrY) Option Hedging Discipline Trading How to Start  Download App - Trade with Vikas #trading | TradeWithVikas29
+- [7] (abhayvarn|owKKFo6bfVU) This is our technical analysis, in this the complete entry and exit, trailing stop loss is explained to you in detail, so you should not miss this video and you should not miss another video, how to start trading, if you watch these two videos along with them.
+- [7] (TradingwithGroww|Rzae3gyhpwc) Um, so when you're looking to buy options as a hedge, buy them.
+- [7] (Trader_camohit|Drac0hF29lk) Place your SL below this same candle and look for a 1: 4 target.
+- [7] (hiteshnanwanilive|i4xPC0U52gA) Above the previous candle at 145, your stop loss will be at 132.
+- [7] (tradehunter458|kRofkKhlyP8) For 1-minute, the SL will be the same, you'll have to watch the price action there.
+- [7] (unknown|ovQp5I2ZIKs) can also go to SL if we avoid the tail.
+- [7] (learntradingwithkb|VX3s7XMKq0I) Will do, its stop loss is set but I want to show you the real example that SL is also hit, target is also hit, I do not want to show such example in which only target is hit, here our 945 candle confirmed the cross over.
+- [7] (TradeWithVikas29|nmOZW1YPD3k) Discipline is The Key of Success in Trading #stockmarket #optiontrading #optionhedging | TradeWithVikas29
+- [7] (TradeWithVikas29|l0Fkl1m3FEs) Option Chain Main Oi Data Ko Kaise Dekhe | Risk Management | How To Start Trading | | TradeWithVikas29
+- [7] (hiteshnanwanilive|CWwZjKECz5E) The stop loss I gave at 320 is your support.
+- [7] (tradehunter458|EgLwLCExMxA) Something around that, so if you are ready to take such a large stop loss, adjust your position accordingly, adjust your quantity, and enter the trade.
+- [7] (tradehunter458|K96i_UFh6ls) If you want to enter, the SL will be formed slightly below the moving average .
+- [7] (tradehunter458|SGOLQ0Wu9YM) The guy created such a huge candle that it's hard to catch a swing point, with a 16 SL and a 12 target above.
+- [7] (tradehunter458|doTl0UN6wH4) Yes, it varies by price action, but the maximum stop loss we put is 14 points.
+- [7] (tradehunter458|I3GCY4MAKR0) You can scalp on the one-minute chart; for that , you should keep an SL of around 150 points for BTC.
+- [7] (wisetrader2020|KQqlTiVeaYM) You said it right, retailers exit with small profits, but when the stop loss hits, those small profits wipe out the capital; you have to become a big fish in the market, either bring big money.
+- [7] (wisetrader2020|ukTzfVb_xO4) No, whatever it is, if you have a hedged position, as long as you have more money in your account than the maximum possible loss, there is no problem; what does leverage matter?
+- [7] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Whatever candle is breaking out, below that is the stop loss and 1 is to 1 is your target.
+- [7] (tradehunter458|UEvGNVnu2p0) Sir, if I take an entry on EMA and it hits SL, should I re-enter if I get another chance?
+- [7] (BeingTraderOfficial|nUO_NFlyAwk) If you're in the live market, you won't even know when to buy, sell, or where to place a stop loss.
+- [7] (BeingTraderOfficial|VHEbMGBZLjQ) Look, no matter how tough the market is or how sideways it gets, if you have the top-bottom method , you can catch the bottom, and even with a small stop loss, if it gives you even a little movement, there is always a higher chance of getting some benefit .
+- [7] (intradayartist|LRBvs7kDrs4) You can see here that due to my premium decay and risk management, I only had a loss of 300 rupees in this trade.
+- [7] (tradehunter458|vmFLD6KVtNk) If you want me to give you a strategy where stop losses never hit Then you tell me, is that thing really technically possible?
+- [7] (unknown|t4XffQa1jCE) If your view is bullish, then take a hedged put short.
+- [7] (tradehunter458|4oBUatsKGSQ) Meaning, if after entering it accidentally goes up, then to avoid a big loss, the stop loss will hit here, and on the bottom side is the target, that if the trade is moving in our direction, then we have to book the target down here.
+- [7] (POWEROFSTOCKSBySubasish|_NGwGp35S_8) We'll short here, exit here, and then think, "Where should I take the trade?" Then they'll start selling, volatility will hit their stop losses, and they won't get a big trade.
+- [7] (TRADINGCAFEINDIA|-r7_LOfh8To) With such a small stop loss, you can see that as a price action trader, I am getting a great risk-reward ratio even on a 5-minute timeframe.
+- [7] (NiftyLivewithVivek|hCd2yll4l94) Okay friends, it has reached near our SL, and there is a support zone around 24,450 too.
+- [7] (tradehunter458|cCvbeqnKgxo) So, my risk-to-reward ratio will again be one, and I will keep the 50-pip stop loss I set, with a 50-pip target, which gets achieved within that very same candle.
+- [7] (unknown|kmYXItkzyv8) Risk: When you short this pay sum, your SL
+- [7] (TradeWithVikas29|GHp0_BVRGdw) India's No 1 Trading Institute-Trade with Vikas  #trading #Discipline #Riskmanagement #Optionhedging | TradeWithVikas29
+- [7] (TheChartistt|m8BCfucfjHM) RISK MANAGEMENT PSYCHOLOGY VIDEO FOR ALL FAIL TRADERS 2026 | TheChartistt
+- [7] (Trader_camohit|rxjPObfxvvw) You need to set the stop loss at the high of this candle and aim for a 1: 4 target on the downside.
+- [7] (tradehunter458|ck-UbTkyw6I) But if you enter anywhere here, then where is the stop loss?
+- [7] (learntradingwithkb|m0xvEXoSyKQ) In this also we will keep a little safety off margin of time value, so your stop loss should be around 140.
+- [7] (TradeWithVikas29|BonbXDI0QrI) Zero Se Trading Roadmap | Discipline Ke Sath | Risk Management | Trading Plan | TradeWithVikas29
+- [7] (SEBIRegisteredNanditaRai|vABG2LL5Y5E) Ma'am, can a scalp trade be taken with an SL of 24240?
+- [7] (tradehunter458|4pSGT_pClcY) I'm saying 1 minute because it results in a small stop loss.
+- [7] (TradeWithVikas29|4q40LIuq4u0) Trailing Stop-Loss Kaise Lagate hai | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (learntradingwithkb|1zLVt3PMlbA) If you are currently short, keep your stop loss in the system or trail it to cost-to-cost.
+- [7] (learntradingwithkb|1zLVt3PMlbA) So, if you are on the short side right now, keep your stop loss in the system.
+- [7] (TradeWithVikas29|vtvA70zqM-Y) Option Hedging Nifty 50 | IV Crush | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (tradehunter458|lDkYqJfzprQ) The second and third candle gave such a huge breakout, the stop loss would be just 89 points.
+- [7] (tradehunter458|scngROOF-d4) If the SL is hit, don't immediately jump into a buy or sell.
+- [7] (SEBIRegisteredNanditaRai|HILz4SaM07Q) You can maintain a stop loss of 1918, and based on that, like you can plan for...Tell us something for scalping today.
+- [7] (hiteshnanwanilive|GoQ7aF9I6Jg) I have taken entry here on this breakout candle and have kept a stop loss of 400.
+- [7] (THEOPTIONSCHOOLofficial|mBDojNUCqZo) Profits will always be there but generally what happens if my risk management is not good, those profits really are taken away by few bad trades.
+- [7] (ThetaGainers|CsHhtVrsIkg) You will come out green in this, and if you use a trailing stop loss, then understand that you can earn a very long profit.
+- [7] (Trader_camohit|9BzbnvlQYqk) You can see that as soon as the price goes below this red-colored candle that has formed, we will make our put entry, our stop loss will be above it, and we will wait for a 1: 5 target.
+- [7] (tradehunter458|kjPL3mfkrqo) But I thought since 8-10 green candles have formed continuously, there is a possibility of a pullback, and we would get a smaller stop loss on the pullback .
+- [7] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) But, yes, if if I'm glued to the screen, I'm always available on the screen, and I have techniques wherein I can I can immediately change my positions, I can hedge my positions, I can convert my positions, definitely you can make a lot of in lot of money in intraday markets also.
+- [7] (tradehunter458|XadwN10WIUI) Entry on the 35 candle, SL hit.
+- [7] (learnwithmishan|FQIyNu-KP5M) If the SL hits here, I won't enter again.
+- [7] (tradehunter458|Y4bnIoO-r0s) So, as the second candle closes around 1120, you trail your stop loss from 960 and move it to 1040.
+- [7] (tradehunter458|vILrdWWuOjY) If I plan this short side entry here, my stop loss will go somewhere near this swing point.
+- [7] (tradehunter458|gwLZ2ZiM-VQ) Look, once its high broke here, so when you place your stop loss here, this low never came.
+- [7] (learnwithmishan|mku6Cw2GlBQ) So friends, we have taken an entry here in a Nifty scalping trade where our stop loss will be 10 points and the target will be 25 points.
+- [7] (wisetrader2020|5-MMRflU4XI) So, Gold Future, if your account is good, you can short Gold Future right now, right, with a hedge, right?
+- [7] (tradehunter458|l5k8tDO8cRg) Scalping Trade Calculations | Profit Kitna | Stoploss Kitna | tradehunter458
+- [7] (TradeWithVikas29|P3HWBU0n120) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradingwithGroww|td3srID3mRE) >> So when when we take a long trade what will be the stop loss?
+- [7] (TradeWithVikas29|0mIx3gywkS4) How to Define Stoploss in Trading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (abhayvarn|jO8RjMm55zk) DAY 13 — DRAWDOWNS: THE PHASE THAT SEPARATES TRADERS #trading #disciplinedtrader #intradaytrading | abhayvarn
+- [7] (tradehunter458|bWbsg69FlDw) If I had made you enter then, your stop losses would have been hit shortly after.
+- [7] (unknown|VLR7HiKTQpc) take them up at every point, buy call options after taking them up to hedge, and
+- [7] (BeingTraderOfficial|MNl4Nww1NdQ) They will put in some of their money, trigger some of your stop losses, and as new retailers come in here—some fresh retailers will arrive when today's high is broken —they will buy as well.
+- [7] (tradehunter458|5Q-aEmyQ_Sg) If we enter in the air, the SL will be too big; if we enter on a pullback, there won't be any problem.
+- [7] (abhayvarn|BdvzQGXC9ng) If we do this, then our exit level which is from the stop loss will go away.
+- [7] (TradeWithVikas29|ZMs7OgP2VXg) How To Start Trading Simple Option Hedging | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TradeWithVikas29|ABm-7oX-rvQ) Loss Day  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (learntradingwithkb|ULE9UGk-ntE) The profit that will give you daily losses will save you only half a day on the day your sale happens, hence the second and fourth rule you have to follow if you want to get a maximum profit in option by never hedge your position.
+- [7] (SEBIRegisteredNanditaRai|w0r2RJULEmg) Could you please tell me when I should buy them, and what target and stop loss ?
+- [7] (tradehunter458|beawqUGVwJ4) Why did you enter at a random spot after such a big SL?
+- [7] (POWEROFSTOCKSBySubasish|CRI_X-eG42k) Friend one point you guys must have already identified Yesterday market was in a range in 15 minutes, Yesterday also I told that the market can go towards a trending, a good momentum may come Almost Within 10 to 15 minutes Here a Stop Loss Or my trailing stop loss or I took out a small profit?
+- [7] (wisetrader2020|5YQIC_WKVlA) But look, the thumb rule of risk management is that if the options are giving enough profit to cover the main trade loss, you should try to exit at cost-to-cost or even a minor loss.
+- [7] (learntradingwithkb|ULE9UGk-ntE) If I had not put a stop loss there and waited for the market to come down, then I would have taken the exit.
+- [7] (abhayvarn|ZcqRhi4DYAY) 90 do not do these two things, first, they are not able to calculate the target and stop loss properly and second, they are not able to select the strike price properly.
+- [7] (TradeWithVikas29|LNwWBMDCKsM) Choti Capital se Trading Kaise Start Kre | Risk Management | Risk : Reward | Discipline Trader | TradeWithVikas29
+- [7] (POWEROFSTOCKSBySubasish|g540X0qtJSY) If you are buying or planning something after seeing my stocks So make sure to exit if it goes SL.
+- [7] (hiteshnanwanilive|i4xPC0U52gA) We are taking the 7300 put option in Sensex at 440, with a stop loss below 390; it’s clearly a breakout trade.
+- [7] (tradehunter458|p2gp-fmA3NM) Oh, I entered 44500 with a small red candle low as SL, so SL hit on one of mine, but I got 1: 2.
+- [7] (SEBIRegisteredNanditaRai|sbZuIwfA_x0) So here, in my opinion, 130 is a very strong support for the stop loss.
+- [7] (hiteshnanwanilive|Y8XIaSkuf7w) And if you take long trades, I am telling you the risk management for holding.
+- [7] (SEBIRegisteredNanditaRai|K3AF0Yi8QGY) Your stop loss will also be quite small there; the support will be at 1170, which you can maintain.
+- [7] (wisetrader2020|YWB4oABI0lY) STOP Using STOP LOSS | Trading Psychology | Tera Emotional Atyachaar | | wisetrader2020
+- [7] (TradeWithVikas29|jW8AcdomT7g) How To Start Trading with Simple Chart Reading | Discipline | Risk Management Trading | #trading  | TradeWithVikas29
+- [7] (BeingTraderOfficial|kCi3-M6zMx8) The second best opportunity, the second best thing is that where you enter, you will see many times that the market hits your stop loss first, then gives your target.
+- [7] (learntradingwithkb|NTLqjZBkRwc) The second problem is that many times what happens That the market comes down, hits our stop loss and after hitting the stop loss, it turns from below to a particular level and then again goes to our side, but we have already incurred losses, we cannot re-enter again.
+- [7] (POWEROFSTOCKSBySubasish|5pyMPE_5pbw) If you didn’t get it, exit with a stop loss.
+- [7] (tradehunter458|5t-817FDUCs) So, for this green candle, bring the stop loss up to its high at 17180.
+- [7] (SEBIRegisteredNanditaRai|_l-H32qZo1Q) Those who closed from a scalp point of view yesterday are fine, but those who didn't, our final SL at 420 was triggered.
+- [7] (hiteshnanwanilive|GoQ7aF9I6Jg) Those who buy here on liquidity, their SL is generally taken back to the liquidity spot when there's good volume, and there's no volume in the market.
+- [7] (unknown|hMLXWoy1y2I) Trading Psychology & Risk Management MASTERCLASS | Trading Course (Day 9/10)
+- [7] (wisetrader2020|CuZrd9Fuw_Y) Once multiplied by hedged options, it doesn't matter whether you're long or short, or if you're hedged, that's enough.
+- [7] (learnwithmishan|MISKapK9nuM) If I had traded with the trend, I probably would have lost too, because you know that right where we enter, the stop loss gets hit.
+- [7] (BeingTraderOfficial|l1uxmq4uJ2E) Understand, if we buy at the bottom, we get the smallest possible SL.
+- [7] (tradehunter458|2OwDxu5kWuo) If anyone wants to enter Ethereum, I will tell you the SL.
+- [7] (tradehunter458|i600Qfz1u90) The 70%role belongs to your discipline, risk management, and money management.
+- [7] (TRADINGCAFEINDIA|AuH5dwLyyx8) Stop loss stop loss area 260rim target 350 Target 470 to 473ile candles follow candle Risk reward ratio Let me order.
+- [7] (tradehunter458|drAoS4m-Um8) The stop loss will be placed slightly below this candle at 910 points and the target will be 1: 2 or a zone.
+- [7] (tradehunter458|Li1a-M77glk) If the SL hit, don't jump into a sell immediately.
+- [7] (tradehunter458|QsnTiXqSiK0) Like 1, I am entering the trade here, I know there is support here, so I will check my stop loss and target up to the support.
+- [7] (learntradingwithkb|opGROajOrhU) Exit only when the trailing stop loss is hit.
+- [7] (unknown|NSuye4EUMuI) So hedge your entire exposure with 4-5% OTM.
+- [7] (wisetrader2020|kndWjUJEoyo) Sir, if I buy one Bitcoin lot, how many Ethereum lots should I buy for a hedge?
+- [7] (wisetrader2020|9aKx0PwkQkg) At the all-time high, bought 22,750 put at 110, profit still running and stop loss trailed at 148; brother, trail the stop loss, no matter what, the stop loss will eventually be hit.
+- [7] (TradeWithVikas29|xuam1We1_qA) Trendline Intraday Trading Strategy | Risk Management | Discipline | Trade With Vikas | TradeWithVikas29
+- [7] (tradehunter458|OC3pwtxsmfM) There is no fun in force-trading and hitting stop losses; if you avoid those trades, your capital is saved.
+- [7] (tradehunter458|Op4w8wJYcXg) Where it will go, if you enter anywhere below this, your stop loss will be.
+- [7] (POWEROFSTOCKSBySubasish|EHHj-KKTlME) will we buy somewhere around here we will have stop loss If it is sell, then we will buy again.
+- [7] (Trader_camohit|WAPkYJuh7ds) We will keep our stop loss below that same candle, and your target here is going to be 1: 5 to 1: 8.
+- [7] (TradeWithVikas29|qroZrJS_jVY) How to set stop-loss in intraday trading | Risk Management Trading | Discipline Trader | TradeWithVikas29
+- [7] (learntradingwithkb|cuf0gudmrTk) You should always have a fixed number of stop losses or fixed losses, such that after using this much capital , I'm done for the day.
+- [7] (tradehunter458|vVgRetYh18c) Wait, wait, it's fine if you placed a buy stop loss, but the thing is, if a normal spike comes, it will get hit.
+- [7] (tradehunter458|65OP77QgWy4) It went below 1: 1 and eventually hit its stop loss.
+- [7] (traddervvipul|vvPfjhP9hCU) Re-entry is always expensive because if you hold on blue, you don’t need a stop loss.
+- [7] (tradehunter458|diqnoxNvowE) You don't re-enter after your SL is hit, brother!
+- [7] (TradingwithGroww|k8BD2xBEvz4) So, if you can see here the buy SL is put for both the strikes.
+- [7] (TRADINGCAFEINDIA|kIhwFacovg0) But if I go long at this point, my stop loss is quite large.
+- [7] (unknown|kmYXItkzyv8) and what their stop loss should be, because when you sell options,
+- [7] (SEBIRegisteredNanditaRai|qwO4B6pTaK0) Also, I am planning, if I see some selling, I can definitely give you a short trade, but that will also be with a strict stop loss.
+- [7] (Trader_camohit|WAPkYJuh7ds) You have to place your stop loss just above this candle, and you can see that the market easily gave a minimum target of 1: 5 in your direction.
+- [7] (tradehunter458|UYR38BIyKpQ) I keep trailing the SL, which keeps losses very low, and the 1: 2 ratio results in good profit.
+- [7] (TradingwithGroww|k8BD2xBEvz4) No matter what kind of, you know, logic you keep, but if the market moves crazy, >> all of you going to, you know, hit stop loss or, you know, at least exit, right?
+- [7] (tradehunter458|uLZuACdiclU) Why did you enter in a random place after such a big SL?
+- [7] (SEBIRegisteredNanditaRai|kMUcOMwjrc8) That’s why I updated you to exit as the stop loss was triggered, and then I immediately updated that it is good positionally; overall, for the cash market, the stock is good.
+- [7] (TradeWithVikas29|QNGtubpY3qk) Live Trade Analysis with Advanced Setup | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (BeingTraderOfficial|UsXASZMDpk8) If you sell here, I won't change your stop loss, nor will I change your target.
+- [7] (wisetrader2020|YJdMSw2AuWg) In the options trading program, with a 5 lakh account, I'll do put writing plus a hedge, trying to take it from 5 lakh to 5.5 or 6 lakhs.
+- [7] (tradehunter458|m418hacMvwE) So, if we enter here, the stop loss could be too big.
+- [7] (SEBIRegisteredNanditaRai|mbViX41hBV8) If you are planning for the short term, you can trail your stop loss.
+- [7] (abhayvarn|QzxhEYie3SA) By cutting the point 50 points, we reduced it to 10 points 4440, support is being formed here, what we did is to fit the trailing stop loss, okay now we come, the first point is ours, cut the loss, now the second thing.
+- [7] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) Well, I have placed the trade; meaning if it goes a bit higher, we can short here with a strict stop loss.
+- [7] (Trader_camohit|bo1Nkmjm4sw) You should exit your position only if your stop loss is hit in the spot market.
+- [7] (tradehunter458|VRx6tndMdsU) Meaning, if after entering it accidentally goes up, the stop loss will hit to avoid a big loss, and the target is on the lower side; if the trade goes in our direction, we book the target down here .
+- [7] (ThetaGainers|2_q0ur2W52Y) Risk Management Ki Kahani: 1% Rule Aur Ratio Spread #trading #riskmanagement | ThetaGainers
+- [7] (SEBIRegisteredNanditaRai|dpc9lbaVqxA) If you are waiting strictly for the final target or stop loss, my suggestion to you is that, given the market's mood, we should exit for now.
+- [7] (learntradingwithkb|opGROajOrhU) If one SL is hit and there is no movement in the other, then exit the other one as well.
+- [7] (learnwithmishan|6cjogzPw_wA) I kept the stop loss above both these candles and 23,000, forget this 100-point level.
+- [7] (NiftyLivewithVivek|FmTxs3RePB0) It is useful for hedging because if we buy and sell it every day, the charges will be higher.
+- [7] (tradehunter458|F2op2Vcrzeo) If buys and sells happened on every buy and sell crossover, all your stop losses would be gone.
+- [7] (learntradingwithkb|I0dlJuVnEfM) You can combine, like you take a trade on any moving average, if you take a trade from any setup , then you can use it for target stop loss, meaning you can enter the entry point.
+- [7] (Quantsapp|V89o2tek3RE) So I would say that if you are getting started in options, at least start using hedges specifically for traders who go short on options.
+- [7] (TRADINGCAFEINDIA|AuH5dwLyyx8) Candle risk 2 34 First bounce attempt distribution 279 280 direct entry market direction 300 sustain Start stop loss B point stop.
+- [7] (TradeWithVikas29|15aP_eTDgpI) Option Hedging| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (SEBIRegisteredNanditaRai|K3AF0Yi8QGY) The stop loss will be at 2850, which is a very good support, and for the upside , I am expecting targets of 3100 and 3300, right?
+- [7] (THEOPTIONSCHOOLofficial|DURYW_Z-WIc) Low Risk Nifty Option Selling | 1:3 Ratio Spread With Weekly Hedges!
+- [7] (ThetaGainers|S-5ilPPNhLw) So, let me explain how trailing SL works; suppose you sold at this point, meaning you placed an order here and executed a sell order, the market came down, look, the Supertrend also moves down, then after that the Supertrend becomes flat, then it moves down, becomes flat, moves down, and then becomes flat.
+- [7] (learntradingwithkb|NTLqjZBkRwc) You can hedge against that by buying an option that if you have bought the future then buy the butt against it, if you have shorted the future then buy a call against it.
+- [7] (BeingTraderOfficial|kCi3-M6zMx8) Now, if your sell stop loss is hit, what will you place?
+- [7] (BeingTraderOfficial|IZ5Fwbm3iDs) You will get it at the bottom and top, which makes your stop losses smaller, and since many people have the problem of hitting stop loss first and then hitting the target, you will avoid this problem too.
+- [7] (tradehunter458|2buPQZAPoMw) If you want to keep the stop loss there, then exit some quantity.
+- [7] (SEBIRegisteredNanditaRai|j0NmWUFHkt8) The 1270 zone could be a good stop loss , and for now, the 1328 zone could be an immediate resistance zone.
+- [7] (intradayartist|165Q4ltJHdM) If your stop loss and target aren't fixed, you will feel scared seeing such moves even if you don't want to, and you'll be forced to exit your position.
+- [7] (learnwithmishan|uPDgFdQTJDc) Guys, when this strategy worked so beautifully here, but at this place, it gave you a small SL, because your main entry will be on its retest, because I have taught the entry criteria, right, cross and retest , always remember that.
+- [7] (ThetaGainers|6j9aagTNFJc) Nor will he ever double triple in a few years And if you buy those stocks If caught in the flow of your SL, he Stocks can give you huge returns And you can get a huge wealth from it.
+- [7] (wisetrader2020|ysO4_MaB_Us) In the $ 19 Patreon membership, there is all the knowledge about support, resistance, hedging, and everything.
+- [7] (wisetrader2020|Vrv6j4ttrIw) Because if the rally comes, it will be a long one, so keep your hedge strong as a professional trader.
+- [7] (unknown|VLR7HiKTQpc) Third, those who buy after SL hunting their position,
+- [7] (thetraderoomsss|GfntazObfqo) Either they will get a big profit if the market falls, or they will exit at CTC (cost-to-cost); because everyone will trail their stop loss to their cost or lock in some profit.
+- [7] (SEBIRegisteredNanditaRai|q69gDJ5fpG0) Meaning , if selling absorption forms here, you can plan for a buy as well, but with a strict stop loss because the overall structure is a bit bearish and negative .
+- [7] (THEOPTIONSCHOOLofficial|RpkmjxzdksE) Investment required is pretty low, just 20-25,000 only for one set of calendar spread, and they are intrinsically hedged.
+- [7] (BeingTraderOfficial|VjJUPHbKQ7Q) So to avoid that problem, guys, you have to trade at the bottom; because if you trade at the bottom, you will get an entry before the movement happens, so you will trade for bigger targets, meaning your targets will be bigger and your stop losses will automatically be smaller.
+- [7] (BeingTraderOfficial|kQc1XlDmX04) If you want to buy, buy from the bottom because you will get the smallest stop losses at the bottom.
+- [7] (TradeWithVikas29|lzx8zO9IuTM) Price Action Chart Nifty50  | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (tradehunter458|uQFF42-y3aw) For the 35 SL, brother, your entry was in a running candle, so it's a straight 300-point SL ; there was no chance to put any other SL.
+- [7] (wisetrader2020|711gkQyvxWI) If anyone went long on futures or took a bullish position here , their stop loss wouldn't be hit or they wouldn't be in loss, the traffic was one-way upwards, right?
+- [7] (hiteshnanwanilive|UZd_zkUYr34) But still, I want this green candle on which I took the entry to close, so from here, roughly, let's assume 77300 and 77500, so at least a 400-500 target will be there and a $ 300 stop loss.
+- [7] (Quantsapp|V89o2tek3RE) So if you just hedge it, okay, one of the simplest hedge would be you go ahead and sell a call option and convert the strategy into a bull call.
+- [7] (wisetrader2020|711gkQyvxWI) So if you sell futures, you must hedge by buying a call option.
+- [7] (wisetrader2020|711gkQyvxWI) If you buy futures, you must hedge by buying a put option.
+- [7] (wisetrader2020|oAU5kPM5UOI) If you are long on crypto, you can hedge it with gold.
+- [7] (tradehunter458|g8NEbzqvouk) So, even if a pullback forms , we will adjust the stop loss accordingly, or enter with half quantity now.
+- [7] (tradehunter458|-1YhL0at8Os) Like there was a crossover here; if you enter anywhere, this swing will be your stop loss.
+- [7] (TradeWithVikas29|ddwx-LNtrVk) How To Start Trading Simple Chart Reading | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (wisetrader2020|711gkQyvxWI) Or if you are going long, hedge by buying a put.
+- [7] (POWEROFSTOCKSBySubasish|hsoKGNxKwgA) To do hedge If Nifty is going to fall today I will buy some put from Nifty Are you understanding?
+- [7] (SEBIRegisteredNanditaRai|lVx_LFDkn-E) So the stop loss here is that according to me, 130 is a very good strong support .
+- [7] (tradehunter458|18IBLsQw7tA) If Gold hits your SL, then just exit.
+- [7] (Trader_camohit|EQMChZryzeQ) Then, it immediately triggered a sell-off, wiping out all the buyers ' stop losses.
+- [7] (TradeWithVikas29|YNPnQRXXOkw) Supply Demand Zone Simple Chart Reading Trading with Discipline and Risk Management  #cryptotrading | TradeWithVikas29
+- [7] (BeingTraderOfficial|Lx9XXFGfnn8) If you want to buy, do it at the bottom with a small stop loss and take advantage of the longest rally .
+- [7] (abhayvarn|QzxhEYie3SA) So, where can we bring our loss, which is our trailing stop loss, where can we bring it, which was now 44 40, what can we bring, let's assume it is around 4500, this is fine, you We will plan according to our risk or according to the levels and the support that will be seen on the chart.
+- [7] (BeingTraderOfficial|q5wJssG8ttE) When you don't know anything about the market, how to buy and sell, what the market is, what a stop loss is, when you don't know the basics, there's no need.
+- [7] (TradeWithVikas29|m7UbayJyURY) Option Hedging Adjusment  | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (tradehunter458|EOOYfEAIiZ4) People are trading based only on OB, like if it reaches OB, then buy/sell, and if OB breaks, then SL.
+- [7] (TradeWithVikas29|9OC_jDDiKQ4) Option Trading with Discipline and Option Hedging | Trade with Vikas | Risk Management | TradeWithVikas29
+- [7] (TRADINGCAFEINDIA|VUHBaOmxRyk) So I will try to use the low of this developing candle as a stop loss in the system, as the candle is getting a bit strong around 180.
+- [7] (BeingTraderOfficial|-FtJ90ArYJM) Once you enter, you have to follow it until your stop loss is hit.
+- [7] (BeingTraderOfficial|dyK_pvahZoM) But with my method, no matter the time frame, if there is a sell, it’s a sell, and the stop loss remains the same.
+- [7] (learntradingwithkb|MNs1lWeI7qo) If you have taken a short here, then you can use the level above as a stop loss.
+- [7] (tradehunter458|a7A2jmdwlqg) Yes, that spike at the 8 o'clock candle , that's where it took the SL.
+- [7] (hiteshnanwanilive|IEeWIxF4rL0) According to the 5-minute timeframe, my stop loss should actually be below this red candle.
+- [7] (TradeWithVikas29|nf82GvDYlwc) Supply Demand Zone Method with Option Hedging | Discipline Trading | Trade With Vikas App  Download | TradeWithVikas29
+- [7] (TradeWithVikas29|KFxM2GSRFxo) Implied Volatility( IV) in Option Trading | Trade With Vikas | Option Hedging | TradeWithVikas29
+- [7] (tradehunter458|Si_oaZl-ZZ0) It's fine if you set a buy stop loss, but the thing is, if a normal spike comes, it will hit it .
+- [7] (TradeWithVikas29|qbLm9riUCNw) Live Trade Analysis Volatile Market | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (TRADINGCAFEINDIA|JvfvdL8NYSE) You should never hold the trade after SL is हिट।
+- [7] (tradehunter458|XugAem4JCvs) Yes, I got the target in the next expiry without a 20- point SL.
+- [7] (TradingwithGroww|YvbX_85OtTw) Execution risk, for example, in a short if you have a short option position, your stop loss order can get canceled because of limit price protection if price moves beyond a certain threshold within some seconds of time.
+- [7] (BeingTraderOfficial|QMv-RGbIW1M) credit spread strategy part 2 ||  option hedging strategy || safest option strategy | BeingTraderOfficial
+- [7] (TradeWithVikas29|j3b_4ZTOQJU) How To Groww Small Capital | Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (tradehunter458|oiQKjSwuBzI) Brother, there was previous fall momentum, so I took the risk on spot with a 30-point SL, okay.
+- [7] (TradeWithVikas29|pauDQsFtol8) Price Action Supply - Demand ZoneMust Follow Risk Risk Management and Right Risk #stockmarket#twv | TradeWithVikas29
+- [7] (tradehunter458|a6vWQAtv05E) Set it at 4156, I mean I don't know what you're trading , but set the SL at the high of this candle.
+- [7] (tradehunter458|UYR38BIyKpQ) So if it comes to cost-to-cost, it will hit the SL and exit at cost-to-cost break-even.
+- [7] (tradehunter458|gwLZ2ZiM-VQ) To those who do not use stop loss, I would like to say, what if I tell you that this Diwali you have to buy a new car?
+- [7] (hiteshnanwanilive|PXRy9JWwXm0) Not below this candle, but trade it with a stop loss below 300.
+- [7] (NiftyLivewithVivek|ers--DZBrDY) Looks like today, look, a very large candle has formed and due to the spike, our SL has gone to 2418 rupees.
+- [7] (tradehunter458|rljU4BTwqcc) So , if cost to cost comes, then that SL will hit and exit at cost to cost breakeven.
+- [7] (learnwithmishan|MfBmj0yNacM) So let’s quickly move forward and see if our stop loss is hit, if we reach the target, or if we exit at cost.
+- [7] (Quantsapp|1ILZr15-xOg) To cancel out that noise, we used EMAs, the average of highs and lows, and as soon as the market comes in between them , we are adding lots, and at the same time, our stop loss, the line you see which triggers an exit when crossed, is also moving down with us, so our stop loss is automatically trailing here.
+- [7] (TradeWithVikas29|V4-F7UY6Ng8) Simple Trading Method with Option Hedging | Risk Management #tradewithvikas #Disciplinetrader | TradeWithVikas29
+- [7] (hiteshnanwanilive|7qmBkkqNlD4) That's why I say, if you don't want to exit at cost, keep the stop loss very small.
+- [7] (tradehunter458|diqnoxNvowE) If it breaks the trend line, it will hit the SL and then give a short entry on the downside.
+- [7] (TRADINGCAFEINDIA|7thuqNbvfL4) If you try to chase a very long move, the stop loss becomes larger .
+- [7] (unknown|td5TjsqDCKw) when it comes to a stop loss I always go
+- [7] (SEBIRegisteredNanditaRai|KBTf2w-1Cmo) Talking about the stop loss, the zone from 23,980 to 24,000 is a good resistance.
+- [7] (NiftyLivewithVivek|hCd2yll4l94) If it goes above this level, we will exit this trade, or I will trail my SL up to here; because if it goes up again from here, the whole market will go to the upside, and if it has come to retest here and goes down from here, then we can get a good move on the downside as well.
+- [7] (BeingTraderOfficial|c8zg0A0IEl0) Now you might say, "Sir, if you know it , then exit," but I won't exit yet because, brother, I have to give the full stop loss, and then we will apply Plan B without thinking about it, okay?
+- [7] (NiftyLivewithVivek|HB5vcB0qk9E) Let me set the long position chart here, and now let's see if the market gives us a reward or an SL.
+- [7] (learntradingwithkb|vzOeCLlkXqw) If the trade will be successful in the system, you will look for the other opportunity or if you have a free mind, then the third rule you have to follow is to always set your stop loss order.
+- [7] (hiteshnanwanilive|tYSfSe6e0Lg) So, during a loss, see if you can avoid taking the full SL and exit early instead.
+- [7] (TRADINGCAFEINDIA|qBYBynP3UeE) So, it's very important that whenever you work, you need to know whether a key level is being broken and how small a stop loss we can enter with when it breaks.
+- [7] (NiftyLivewithVivek|ers--DZBrDY) Friends, from now on we will decide that whenever there is high-impact news, we will try to avoid trading, or if we do take a trade, we will exit during the news or move our SL to CTC.
+- [7] (TradeWithVikas29|85VW69CWsDc) Nifty 50 Trade For Learning| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (tradehunter458|gwLZ2ZiM-VQ) That is why, if a trader wants to trade, then you must never trade without a stop loss.
+- [7] (Trader_camohit|IEE9PA1Qb5U) So, your stop loss, which was previously going to be below this candle at 50%.
+- [7] (tradehunter458|nLlemEQgHlY) We will enter Bitcoin only if it breaks the high, and when we enter, I will update you on the SL.
+- [7] (NiftyLivewithVivek|3GyGSE0pczY) Look, our SL is at 200.53, and the low of this candle is 254.85.
+- [7] (tradehunter458|lDkYqJfzprQ) Today's red candle, the SL was 126 points, which made for a perfect 1: 2 trade.
+- [7] (tradehunter458|8KqFnua2Cu0) So, for this green candle right now, move your stop loss to its high, at 170-180.
+- [7] (BeingTraderOfficial|k_9IITOnhEE) It shows some profit in your favor, and then it hits your stop loss, or you sell.
+- [7] (SEBIRegisteredNanditaRai|vhudTTxC1Qk) Meaning the average stop loss of 1065 to 1068 is the support, stop, stop loss, or rather the resistance zone.
+- [7] (BeingTraderOfficial|Zsm-CgsBPxg) And whenever an inverted 'J' is formed, then if you sell at the top here, with the smallest stop loss, you can see a very large target.
+- [7] (TRADINGCAFEINDIA|BFoC2fxPrPc) If you are a new trader, always place a stop loss in the system because many times things happen where the market isn't going in my favor.
+- [7] (BeingTraderOfficial|UsXASZMDpk8) If big players have placed positions here, they will eat up the buyers' stop loss and pull them to the sell side.
+- [7] (thetraderoomsss|8MHoWYIX1f4) Selling plan stop loss somewhere target good [sighs and gasps] trade It's break down or is gray zone candle close 20 dot scalp guys stop loss just zone selling zone market is super bearish market.
+- [7] (TradeWithVikas29|ZDKTFf1aPlA) Expiry Day Option Hedging Nifty 50 | Nifty Option | Tradewithvikas #optiontrading #optionhedging | TradeWithVikas29
+- [7] (unknown|s2CginCoAic) trailing stop loss and then only sell
+- [7] (learntradingwithkb|YVZfI91s62k) Whenever the option buyer has to enter a trade, he has to understand both the things that if I have entered the option in this trade then this is my stop loss and this is my target because if you have traded in the market for the last few days.
+- [7] (TradeWithVikas29|id_9Nqo9pWw) Nifty Price Action Trading Strategy | Nifty Option | Tradewithvikas #optiontrading #nifty50 #hedging | TradeWithVikas29
+- [7] (unknown|8dRTdrpIJaw) only did it prevent him from entering the stock market, but the 20% stop loss he had set was reduced, leaving him with only 10% of the remaining loss
+- [7] (TradeWithVikas29|JusBCkSIdhU) Trading Mein Kitna TAX Lagta Hai| Risk Management Trading | Trade with Vikas Discipline | TradeWithVikas29
+- [7] (tradehunter458|k2-BolEnu9k) In what situation should one exit a trade before the SL and TP after entering?
+- [7] (hiteshnanwanilive|Qjw13owYpZM) If it goes down after giving SL of three points, then keep in mind the premium because if there is sudden profit booking then it will go long.
+- [7] (tradehunter458|3ZHPC_AN8qQ) >> In what situation should one exit before SL and TP after entering a trade?
+- [7] (tradehunter458|8u4EIbFxcgM) Your stop loss on this candle was 10 points, and this target was 1: 3.
+- [7] (learnwithmishan|ruZFMPSLe6U) We just touched death and came back, you can see our stop loss was saved by just one point, and what a great breakout we've had, we've seen a profit of 20 points here.
+- [7] (TradingwithGroww|Rzae3gyhpwc) Uh most of my book at least is hedged by using the quarterly puts that we buy uh to just hedge our net exposure uh because we also pledge our uh assets like equity assets uh on the market and then trade over it.
+- [7] (tradehunter458|GWVlHmgp-v8) And it always goes after hitting the SL .
+- [7] (SEBIRegisteredNanditaRai|nkzqHBSierE) Ma'am, if I buy BSE futures, which strike should I take for hedging?
+- [7] (tradehunter458|LzsBNH_YPPA) So if you want to sell here, then the ideal stop loss for this pullback is this.
+- [7] (SEBIRegisteredNanditaRai|fo-Oq6pJeXM) Meaning, there's a momentum of 3-4%, and I gave an SL of 389.
+- [7] (TradingwithGroww|bF4GqcOHs48) Say for example if if if uh you know if if a uh hedge fund has to do a longshot uh strategy they may take the underlying position in in the equities and then if they take the short position in options.
+- [7] (tradehunter458|EOOYfEAIiZ4) Oh brother, if you call this an SL hit, then I suggest you follow Suhani ma'am, your SL will never hit.
+- [7] (Quantsapp|IBuWNclWZQQ) If the stop loss of that box is hit in the market, it means your trailing stop loss has been hit and then you will exit from there.
+- [7] (BeingTraderOfficial|XN_ZJg3KJY0) And in hedging, there's nothing to do because the hedging and the buy leg will already give you profit if the trade goes your way.
+- [7] (POWEROFSTOCKSBySubasish|Wqzyaem04EM) When I take a trade, I have a plan for exit, stop loss, risk-to-reward, and money management.
+- [7] (tradehunter458|Op4w8wJYcXg) The second thing I looked at here was, if I were to enter, what would my stop loss be?
+- [7] (tradehunter458|ck-UbTkyw6I) An entry in Gold could have been made here at the swing point, but I thought since 8-10 candles have been green here, there's a possibility of a pullback, so we might get a smaller stop loss on a pullback.
+- [7] (Trader_camohit|Zrjc0OQGHxM) Then, thoughts enter their mind that wherever you place a stop loss, the market will come, hit it, and then move in your intended direction.
+- [7] (Trader_camohit|GTmDkw5zfg0) Now, let me show you this in a put; you took your trade at the 50%retest, and here you can see that this same red candle hit your stop loss.
+- [7] (tradehunter458|DjjHR9UyIb4) If we plan a short trade in Bitcoin here, the stop loss is very large.
+- [7] (Trader_camohit|Sqa-1275MkY) So, in this, you can also trail your stop loss by taking support from either the 50 MA or 20 EMA.
+- [7] (SEBIRegisteredNanditaRai|tnZX1iZwnpw) Talking about the stop loss, the 23,980 to 24,000 zone is a good resistance.
+- [7] (SEBIRegisteredNanditaRai|1RAJU9vgXHY) Delta turned negative, meaning sellers entered on this particular candle, so it was a good trade from here with a stop loss of 22675.
+- [7] (THEOPTIONSCHOOLofficial|3hk5N3O9zdo) Now, this butterfly uh had a max loss possible of 6850 and max profit of 8100 and a good range 31.2% was we have created a pretty pretty wide butterfly.
+- [7] (TradingwithGroww|ybRdZNf7zHE) So what kind of risk management or the execution discipline you guys used to follow and was it sometimes that in your 8 years of your career did you see a big loss?
+- [7] (tradehunter458|RpggteQRTBk) If anyone is trying for a long, don't take such a large stop loss.
+- [7] (tradehunter458|fmdcHwc80jE) Today's red candle , the SL was 126 points, for which a perfect 1: 2 trade was formed, brother.
+- [6] (tradehunter458|J8gQEM_9cLE) If we had held and trailed the stop loss, we literally could have gotten a target bigger than 1000.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) If we had sold at the price of 52, we would have set a stop loss of 74.
+- [6] (tradehunter458|9SntpqvACig) If we keep a 5%stop loss, it falls inside the moving average, which is our maximum stop loss for crude.
+- [6] (tradehunter458|diqnoxNvowE) If we keep the stop loss at the 21 EMA, man, we won't even get 1: 2.
+- [6] (NiftyLivewithVivek|Mb5O0Ce9Buc) If we had taken this position at 23,900, we would have received this premium of ₹ 53, and half of that would be our SL.
+- [6] (ThetaGainers|CsHhtVrsIkg) If we look at the previous swing, here it is, the previous swing is at 140, which shows 60 rupees, and look here, it quickly took your 60 rupees, and that too twice; your SL hit twice in this spot.
+- [6] (hiteshnanwanilive|F7mOJv6e048) If we pick it up at 112, what will be the SL?
+- [6] (hiteshnanwanilive|In14ERnnekE) If we take a second trade, we have already made profit for a 3,400-point stop loss.
+- [6] (hiteshnanwanilive|Y8XIaSkuf7w) If you bought at 300, it's a 25 point SL.
+- [6] (tradehunter458|J8gQEM_9cLE) If we set a maximum of 12 points there, you can consider an SL of one to 1.5 points here.
+- [6] (abhayvarn|4oVRRVhoEUs) If we see here, if you had made an entry around 2427 then your stop loss would have been 24200 and your target would have been 24200.
+- [6] (tradehunter458|GWVlHmgp-v8) If we take an SL of 300 and capture from here to the high, it's 1300 points.
+- [6] (tradehunter458|_IYiQEXoqIc) If we take an SL of 8 to 9 points at most, then we will get 9 points on the upside , yes, a target of 9 or 10 points is possible.
+- [6] (tradehunter458|cCGLmoO7sio) If we take a max SL of 8 to 9 points, we will get 9 points on the upside.
+- [6] (tradehunter458|2jEt21TquNc) If you are buying above this and it is going 19-20 points higher from here, then what is left to talk about SL there?
+- [6] (hiteshnanwanilive|In14ERnnekE) If you are comfortable with a stop loss below 75, don't keep it below 10 points .
+- [6] (wisetrader2020|9Lfkl7Rqv8E) If we write 3020 (both CE/PE) with a hedge, is that a good idea?
+- [6] (hiteshnanwanilive|CWwZjKECz5E) If you can’t take a 35-point SL after seeing profit, then—I also earned money based on your view, brother.
+- [6] (hiteshnanwanilive|Y8XIaSkuf7w) If you don't want to take an SL, or can only take that much SL, but you want a smaller premium, then you can also focus on the 79000 call option in Sensex.
+- [6] (tradehunter458|XadwN10WIUI) If you had trailed your stop loss after hitting a 1: 1 target for 100 pips here , you likely would have exited at CTC.
+- [6] (tradehunter458|Li1a-M77glk) If we take a trade with a stop loss of about 5-6 points, we can see a good target in the upward direction.
+- [6] (tradehunter458|dHQrzJ40afo) If you entered here as well, this entry was forming here, and you could keep the stop loss near this swing point, 6.
+- [6] (tradehunter458|4pSGT_pClcY) If you are trading on a 5-minute time frame, I ideally keep a stop loss of 10 to 12 points.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) If you can manage, pick it up at 500 and set a stop loss at 460-65, or anywhere below 470.
+- [6] (learnwithmishan|FEebR8BpWVA) If you are entering at 290, your stop loss should remain only and only at 280.
+- [6] (tradehunter458|2OjPq3tjLB8) If you considered this a swing, it would be a 12-point SL; if this, an 8-point SL ; this one was giving a small SL.
+- [6] (SEBIRegisteredNanditaRai|9V8wFEVRdYo) If you are thinking of adding, then 9315 will be a strict stop loss.
+- [6] (POWEROFSTOCKSBySubasish|CkmLcvzjeLc) If you are not hedging then around 1,00,000
+- [6] (POWEROFSTOCKSBySubasish|MztQeNNwlXo) If you are earning 500-1000 then you should sort out Infosys in intraday, only then will the risk management be right.
+- [6] (wisetrader2020|Hln__y16twk) If you did 100 lots, that's $ 2800, if you hedged it then $ 2740 or $ 2750, whatever it is.
+- [6] (tradehunter458|I3GCY4MAKR0) If you are selling here , there is no need to set your SL 300 points above.
+- [6] (BeingTraderOfficial|WWYOjm_8br8) If you are working with a 10-point stop loss and you get 1: 2 immediately, then you get 1 : 2 or 1: 3 trades very smoothly.
+- [6] (tradehunter458|IlGpE9XQIL0) If you go to 15 minutes, the SL will end up being bigger.
+- [6] (hiteshnanwanilive|In14ERnnekE) If you are buying BTC around 13800, keep a 250-point stop loss up to 13550.
+- [6] (SEBIRegisteredNanditaRai|Lq3fq0o7O8o) If you already have a position, you can hold it and set a stop loss at 550.
+- [6] (tradehunter458|_-jbtxpV6oA) If you had kept 400 or 450 here, your SL would have been hit, right?
+- [6] (tradehunter458|9C0pKO9UyfM) If you entered here and trailed your stop loss, you could have easily captured a target of up to 2500 points.
+- [6] (tradehunter458|XhISHfLurok) If you keep trading on every crossover, your stop losses will be hit 6 out of 10 times.
+- [6] (wisetrader2020|_G2QpbrY6Ig) If you hedge it by buying a $ 1700 call, it's trading at $ 7.
+- [6] (learnwithmishan|ZyR4d_RnBvg) If you look at the index, you might feel scared that the 10-point stop loss could get hit.
+- [6] (wisetrader2020|YlvMuNueCno) If you have 50,000 or something, you can do one lot with one-sided hedging.
+- [6] (Trader_camohit|UkYz4fU2UR0) If you kept the stop loss here, you were prepared to lose 42 points.
+- [6] (wisetrader2020|YlvMuNueCno) If you can bear a 100-point move, or even 50, hedge that much.
+- [6] (hiteshnanwanilive|bZJ2jICYQ5I) If you get this 650 call around 178-180 , just take it and put a stop loss below 160, down to 158; if you want to keep a 22-point stop loss, just take it and keep it.
+- [6] (POWEROFSTOCKSBySubasish|EHHj-KKTlME) If you got some entry of 15-20 SL, you can reenter First we understand entry.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) In a strangle/straddle, a stop loss is applied by hedging.
+- [6] (tradehunter458|4pSGT_pClcY) If you trade on a 1-minute time frame, I cannot tell you to use a 30-point stop loss.
+- [6] (tradehunter458|0cJVBRx-3WU) If you considered this as the swing, then a 12-point SL.
+- [6] (tradehunter458|292a3rc1bBA) It took me 6 months to find the hacks on how to avoid the stop losses that get hit.
+- [6] (SEBIRegisteredNanditaRai|aDMez3G2RcQ) If you get any rejection, you must have a strict stop loss above 7280, right?
+- [6] (tradehunter458|5ExIMAGprz0) If you get 1 : 2 faster than expected, you can simply trail your stop loss and go for 1: 3.
+- [6] (unknown|LKQ_Hl4KjQU) If you notice, in the last 10 trading sessions or 7-8 trading sessions, your stop loss was quite a hit in your stock options.
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) If you entered at 100 with an SL of 90, your risk is 10 points.
+- [6] (BeingTraderOfficial|dUvlB6gwFtg) If you ever get large stop losses, then definitely apply this, and you will see that you can take a 1: 3 profit at the same target location.
+- [6] (tradehunter458|5t-817FDUCs) If you want to do it with a 12-point SL, you can.
+- [6] (tradehunter458|TeB1a2ZNJqc) If you had kept 400-450 here, your SL would have been hit.
+- [6] (tradehunter458|a-n-b6Gp8bU) If you place a stop loss of 156 pips here, where will your 1: 2 target be?
+- [6] (tradehunter458|6I27dvwvhKg) If you booked 50%quantity at 1: 1 and trailed the SL, then it's a break even.
+- [6] (hiteshnanwanilive|Qn7WZ5yvxuw) If you get this put at 91-92, you can try the 24,000 put with a stop loss of up to 85 .
+- [6] (Trader_camohit|bo1Nkmjm4sw) If you look here, your entry was at 125.9 and your stop loss is visible around 124.
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) If you look at it this way, you can understand that if you entered at 100 with an SL of 90, your loss in this trade would be 10 points, and if it's a profit, it would be a profit of 30 points.
+- [6] (tradehunter458|GVE2REcDuao) If you sold at 950, keep the SL at nine points and the target at 18 points.
+- [6] (wisetrader2020|711gkQyvxWI) If you take 200x, then for 100 quantity of Ethereum, yes, it’s showing 1164 now, approximately 1 lakh rupees, so if you use leverage, there is potential that I mean, Delta Exchange gives this 200x leverage, but you have to hedge.
+- [6] (tradehunter458|Dgo_QQ9vwKY) If you didn't book 50%quantity and kept the SL above, then 1: 2.
+- [6] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) If you can see drawdown of 10% in any setup
+- [6] (wisetrader2020|7Xfk6lOCy6g) If you trade in futures without a hedge , there is no future, because you work hard for a year, for months, and one such move comes—from 48 to 42, and the account is liquidated.
+- [6] (SEBIRegisteredNanditaRai|dExQj5W1v28) If you want to maintain a stop loss, you can keep an SL of 380.
+- [6] (learnwithmishan|K7Xwvt-0kAw) If you can't take a 10 or 20 point stop loss on one lot, then perhaps you should consider increasing your capital by doing something else.
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) If you haven't, try to pick it up, though the stop loss is a bit large, down to 140.
+- [6] (hiteshnanwanilive|7qmBkkqNlD4) If you are trying this put , your stop loss will be at 135, below 34.
+- [6] (hiteshnanwanilive|IEeWIxF4rL0) If you look near 55 , entry around 60, only a 12-point SL up to 48, if it starts trading below 55 , then Ethereum will become weak anyway , but sometimes you have to give five points extra due to liquidity.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) If, for example, our stop loss was 10 points based on the chart point, then we would only do 10 points; it becomes simple.
+- [6] (tradehunter458|8KqFnua2Cu0) If you want to do it with a 16-point or 12-point SL, you can.
+- [6] (learnwithmishan|AkWngJ-QIX8) It’s not like that; it’s possible my 10 -point stop loss could have been hit before it moved.
+- [6] (THEOPTIONSCHOOLofficial|AoKLie0xYJU) Let us talk about the second and arguably the most important hedging which can protect me from gap ups and gap downs.
+- [6] (wisetrader2020|CU0eWQ8QbHA) If you want to learn hedging techniques , you can trade with 0.1 lots on Delta Exchange.
+- [6] (learntradingwithkb|Mdn8bmdygco) Option Hedging and Strangle Straddle Strategy | learntradingwithkb
+- [6] (tradehunter458|JbBi19intgY) If you keep the stop loss at just 200 points, it'll be easy.
+- [6] (learnwithmishan|9ydc2B7QYqk) Like here, if the entry is on cross and retest at 0.7, what stop loss will I get?
+- [6] (tradehunter458|PYy512CDpcU) If you want to trail the SL, move it to this 21 EMA.
+- [6] (wisetrader2020|Vrv6j4ttrIw) Look, this initial spike, trap, stop losses wiped out, and after that, this move that comes, it confirms it almost by 5-10%, right?
+- [6] (NiftyLivewithVivek|46R4LopXsOc) It is forming an SL of 20 points, and our risk-reward is 2.78.
+- [6] (tradehunter458|O05WouvZk1s) My SL was hit in a Gold trade at 12:25, was the trade correct?
+- [6] (wisetrader2020|Vrv6j4ttrIw) Instead of setting an SL here, buy some out-of-the-money call options, cheap ones for less than $ 50.
+- [6] (ThetaGainers|CsHhtVrsIkg) Other than that, if you are going to stick to 1: 2, you won't be able to go beyond 20 to 40 or 20 to 60 because a trailing stop loss is very important.
+- [6] (learnwithmishan|FqiMBtwI4bk) It trapped people on the reversal and then after taking everyone's stop loss, it went to 23,350 .
+- [6] (ThetaGainers|4QFQ3PnohEg) Iron is the hedged version of Strangle.
+- [6] (tradehunter458|JLhtqmvl2o0) If you trade in 15 minutes, the SL is higher, and the target is bigger.
+- [6] (tradehunter458|4eznNWG579M) It is up to you, in such cases, if you want to trade, I would suggest maintaining a 1: 1 stop loss and profit-to-loss ratio there.
+- [6] (tradehunter458|eZBhA9rVUl4) My SL was hit on the Gold 5- minute sell trade, please explain that a bit.
+- [6] (learnwithmishan|ArhqHDkUZxM) Look here, safe SL, 30 points, 50 points; I started with 30, 50, 40 points, thinking if I set the stop loss there, it would be safe.
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) It moves this way, so many people lack patience, or they feel that their SL might get hit.
+- [6] (wisetrader2020|DH4EbTYd1So) Just 3500, while other brokers would take 1 lakh, 1.5 lakh; in other brokers , even if you hedged, the margin per lot would be 35000, 40000, or 30000.
+- [6] (abhayvarn|4oVRRVhoEUs) Movement of 500 points is given here , so if you look at the risk reward ratio, SL of 70 points and your target up to 500 points is given.
+- [6] (tradehunter458|4pSGT_pClcY) If you trade on a one-hour time frame, I cannot tell you to use a 10-point stop loss.
+- [6] (tradehunter458|0cJVBRx-3WU) If you had kept a standard 12-point SL, it wouldn't have been hit.
+- [6] (tradehunter458|4tHKs339GNg) In the 7:05 trade, I've set the SL at 417, sir, and the target at 1: 2, a 4170.
+- [6] (Trader_camohit|GTmDkw5zfg0) Now your stop loss will be hit on this candle.
+- [6] (tradehunter458|292a3rc1bBA) It would have been a 1:10 trade, 100 points SL and 1100 points running, yes, yes, yes, Gautam brother catches it on the 1-minute.
+- [6] (tradehunter458|SYrRB6AYO6E) My SL hit in gold at 11:40 and 12:20.
+- [6] (tradehunter458|-0ri9eo0Lg4) It came very close to the stop loss here, but when it reached 1: 1, I took it out there again.
+- [6] (tradehunter458|S04sFR7VXMI) Okay sir, okay, Ethereum is long from 1410, sir, please tell me the trailing SL.
+- [6] (Trader_camohit|HZey24nJHfc) If you look here, now in 5 days, our profit on a capital of 1 lakh is left at only 132, and if you look below, you can see how many stop losses we have and how many targets we have.
+- [6] (intradayartist|Sm0rMXTdGGQ) My plan is that the stop losses of the buyers who entered in the morning will be below this candle.
+- [6] (learntradingwithkb|ULE9UGk-ntE) If you want to become a profitable option buyer, then your investment in Nifty in Nifty Stop loss should not be more than 20 to 25 points.
+- [6] (tradehunter458|AEVM_gzBWWQ) If you get 1: 2 earlier than expected, you can simply do one thing, trail your stop loss and go for 1: 3.
+- [6] (tradehunter458|2OjPq3tjLB8) It hit later, but if you had kept a standard 12-point SL, it wouldn't have hit.
+- [6] (tradehunter458|5k9nCm5D1fg) If you have the guts to hold, Preetika ji, then definitely do it; book 50%quantity and put the SL slightly above the entry price for the remaining 50%and just leave it to see how far it goes.
+- [6] (tradehunter458|A9QB8c89fGQ) If you go to the 15-minute, the SL will end up being larger.
+- [6] (learnwithmishan|Pf-mexnKWns) Let's see, if our entry triggers here, then our entry will be at 74 and our stop loss will be of 10 points.
+- [6] (tradehunter458|5t0j3WyJT1M) In gold and BTC, is it a fixed SL or candle-based?
+- [6] (Trader_camohit|Q2TqMvyL4-E) If you look here, see from red to here it was red, after that it turned green, you took an entry here as soon as it opened, after that your stop loss would be approx 50 points here, and if you see, you got such a good target here as well.
+- [6] (POWEROFSTOCKSBySubasish|CkmLcvzjeLc) If you're hedging there is possible that you might require 70,000
+- [6] (POWEROFSTOCKSBySubasish|2Xy_LxEqf1U) Like I had placed an SL of $ 800 here; if I put $ 500 instead of $ 800 now, there is no issue, right?
+- [6] (SEBIRegisteredNanditaRai|eSJnt3Vaf_I) Maybe you don't believe it now, but 78.5 will be its SL, and after multiple failures, it might form now.
+- [6] (abhayvarn|QzxhEYie3SA) It is 103, 105, okay if you are working in intraday and what is the stop loss of 99, so now we come, if you look here, I have explained to you the format of swing intraday call, the target which was being done in this was for intraday.
+- [6] (tradehunter458|6I27dvwvhKg) If you haven't booked 50%quantity and kept the SL above, then 1: 2.
+- [6] (hiteshnanwanilive|V6rHcN8DvSs) If you have easily secured entry at ₹ 315, then if you place a stop loss of ₹ 270, it won't go much.
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) If you got it at 170, then do one thing : keep the stop loss below 150, 20 points, let's not give more than that.
+- [6] (tradehunter458|OIJ47AX2RxY) Market hit the SL by $ 1, went back to sell side, okay?
+- [6] (tradehunter458|b2G6RV4sC_U) It took me 6 months to find the flaw in it—how to avoid the stop losses that get hit?
+- [6] (tradehunter458|ck-UbTkyw6I) In such a rally, you won't understand where to place your SL with only support and resistance levels.
+- [6] (tradehunter458|2buPQZAPoMw) If you only want a $ 3 stop loss.
+- [6] (BeingTraderOfficial|WWYOjm_8br8) Like, if you are working with a stop loss of two, four, or five points, or a 10-point stop loss, and you get 20 points, you got 1: 2, right?
+- [6] (SEBIRegisteredNanditaRai|ZC2LtMERwJg) Joined the elite at 11:00 AM today and the first trade, yes , the stop loss hit in TVS, but I have already given the Adani trade.
+- [6] (tradehunter458|KeURDssd52k) If your stop loss in a trade turns out to be 300 points, the position size will be calculated accordingly.
+- [6] (hiteshnanwanilive|Y8XIaSkuf7w) Let's see if it hits this 20-point Nifty SL or what it does.
+- [6] (wisetrader2020|711gkQyvxWI) If you have hedged in a way that your loss won't exceed 1.5 lakh, then take 200x.
+- [6] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) Let me see, so Anshuman Ji, if you have added a call option, look, I have told you a strict stop loss of 24000.
+- [6] (tradehunter458|dNB2-F9Sbog) If you want to trail your SL, move it to this 21 EMA.
+- [6] (POWEROFSTOCKSBySubasish|Wqzyaem04EM) In the coming time, I will excel at it and scale it, because I don't want my stop loss to get hit by a gap up or gap down.
+- [6] (tradehunter458|2xZpEqFMIG0) If you want to put a 500 stop loss, then simply put a 5-point stop loss.
+- [6] (tradehunter458|EgLwLCExMxA) If you want to take a limited amount of stop loss, for instance, Ethereum is currently trading at 2322.
+- [6] (Trader_camohit|UkYz4fU2UR0) It only gave 139 points and then hit another stop loss for you.
+- [6] (tradehunter458|SYrRB6AYO6E) If your SL was around 300 points, then the reward, brother, I see a 1: 4 or 1: 5, maybe 1200 points reward, even more than that.
+- [6] (wisetrader2020|9aKx0PwkQkg) If you've been following me since 2020, my very first video was on hedging, on risk management for the channel.
+- [6] (tradehunter458|37NPjXISkxE) Move the SL to CTC, keep the SL at 45400 for BTC, for whoever has a short trade running.
+- [6] (SEBIRegisteredNanditaRai|Fst5u92yOrA) If you want, you can set the stop loss at 170, or rather 165.
+- [6] (tradehunter458|SGOLQ0Wu9YM) If you look from here, there's a 13- point SL.
+- [6] (tradehunter458|37NPjXISkxE) Look, the SL is only $ 2; if it cuts, I lose two, so out of 31, I'll still have $ 29 left.
+- [6] (THEOPTIONSCHOOLofficial|eHSmuvu5lLI) If you see max profit is 21,000, max loss is 4,000.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) If you're taking this call at 525, your stop loss should be at 490 , 485, or 480.
+- [6] (tradehunter458|RacnRdfRf7A) Keep the SL at the low of this candle.
+- [6] (tradehunter458|87H2bik1OGU) Look at November 21st at 5:00, sir, it created an 800-point stop loss.
+- [6] (tradehunter458|bp2lRUTgkBE) Let's say I even talked about a trade here, if my stop loss is 350 points and I don't feel confident, then why do it?
+- [6] (NiftyLivewithVivek|NqWpNEkoMEE) Let's see, from here, the market easily could have hit my SL in that very candle .
+- [6] (ganeshsharmalive|3R12IWKRFno) In an Iron Condor, he would be selling, but he would also be buying for hedging, right?
+- [6] (THEOPTIONSCHOOLofficial|9YwMYOOYacY) Now if you see my max loss is 46,000.
+- [6] (hiteshnanwanilive|F7mOJv6e048) Not before that, 30 points, because whether you took it in Nifty or Sensex, you have to wait until the SL.
+- [6] (TRADINGCAFEINDIA|FumVElDncCc) Now look, if I had to give up here, then see, from where I entered, the market went down 12 points, and generally my stop losses are 15-20 points.
+- [6] (learnwithmishan|1MWVlsfwIoM) Move your stop loss to five points and then hold, because since you have received 1: 1, move the stop loss to five points; if you get 1: 2, bring it to cost-to-cost or book your profit.
+- [6] (intradayartist|1NAgpf5gIOI) Now friends, I will wait patiently for either the stop loss or the target, and friends, after waiting for a full 4 hours, my target was finally hit in this trade.
+- [6] (TRADINGCAFEINDIA|8x-3HLJu-90) Looking at the current price action, my stop loss has become quite large.
+- [6] (tradehunter458|ct98vduKbSc) SL booked, part three entry at 4:20.
+- [6] (Trader_camohit|8yTWUpV9Y68) Placed the SL on the upper side, and here you can see a good target of 1: 5.35 you are getting to see here, friends.
+- [6] (NiftyLivewithVivek|cGE2XkeUoJQ) Right now, I am thinking of going back to how I used to trade, taking only one trade per day, and sticking to either my target or my stop loss, and if I see a profit above 3,000, then trailing my stop loss by 1.
+- [6] (BeingTraderOfficial|cXh6OT6nU6M) So for that, I will simply hold my position by placing a proper stop loss below this candle.
+- [6] (SEBIRegisteredNanditaRai|1RAJU9vgXHY) Maintain your stop loss below 430 and then you can hold your trade.
+- [6] (SEBIRegisteredNanditaRai|CBPDS2lAlDU) Right now, if I talk about the max , the stop loss is basically 23300, uh, I mean 23280, consider that.
+- [6] (wisetrader2020|-IyG_oo_mdE) Right, if trading with 1 lakh, then 80% in 2300 call or 2320 call and hedge with 2280 or 2300 put for 20%.
+- [6] (learnwithmishan|McLiCU39xqk) Just as you shouldn't sit in fear during a stop loss.
+- [6] (tradehunter458|DrlV8sQDLKA) Sir, I had shorted Gold at 4178 according to your strategy, but after hitting the SL, it turned bearish, it went bearish.
+- [6] (wisetrader2020|UjmlYNimITY) Or did you do something like, if you have 1 lakh, you bought a 95k put, a 5k hedge?
+- [6] (NiftyLivewithVivek|46R4LopXsOc) So , we can keep our SL here, below this candle.
+- [6] (tradehunter458|e8odR2JxwAs) Then you can consider a $ 3.5 stop loss.
+- [6] (unknown|0HRbnA4aYnk) My first check is — if I see a 10% drawdown,
+- [6] (tradehunter458|Al8uGtEf0kA) Now, if I go to set a stop loss here, such a small 30- point stop loss—does anyone set that in BTC?
+- [6] (NiftyLivewithVivek|OG0mydbYd8I) Meaning, if the market stops here and closes, we will still have a 30-point SL.
+- [6] (NiftyLivewithVivek|-kmdDwe6XTQ) Let's see, I will try to keep the SL below this candle.
+- [6] (Quantsapp|IBuWNclWZQQ) So now I have again got the breakout of the second box, and my stop loss, which was here, where will I move it?
+- [6] (SEBIRegisteredNanditaRai|Iu85Wpx-8cY) Then look, the stop loss here is at 3430.
+- [6] (TradingwithGroww|EbkLGDc73dQ) Let's say if I'm hedging 10% lower and if the market actually comes and hits at my initial list this thing itself.
+- [6] (BeingTraderOfficial|dlzmtBi3M2Q) So let's wait a bit for a retracement because whenever there are large stop losses, you usually get a chance for a retracement in the market, as the candle is very large, so it takes time to resolve and settle, and it forms a retracement.
+- [6] (ThetaGainers|4QFQ3PnohEg) Read the hedge version of that, Iron Condor?
+- [6] (tradehunter458|UYR38BIyKpQ) My SL on BTC was saved just before hitting the 200 EMA.
+- [6] (tradehunter458|4TEJOsKiZrY) The SL was only 250 or 200 points , so it went over 400, above 1: 2, then how is the TP not hit?
+- [6] (tradehunter458|Jp2jU1BnjDU) Or, if you keep a fixed quantity, saying, "Yes brother, I want to trade two lots of Bitcoin in every trade," then whatever SL comes out— sometimes 10, sometimes 13, sometimes 5 , sometimes 11—you have to respect that.
+- [6] (thetraderoomsss|VmOVGTeIrdI) Master Risk Management: The Secret to Long-Term Trading Success|| EP-2 | The Trade Room - Mayank Raj | thetraderoomsss
+- [6] (tradehunter458|Lozv96_k5Q8) Should I wait for the SL now or for the candle closing that you are looking at?
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) So generally what will happen if this SL hits, at 42,800 So imagine that you are a seller and your SL is at 42,800.
+- [6] (wisetrader2020|AbnYzI8ZNHc) One thing that can be done is, if you have sold 50 lots of calls, make the hedging lots 70 or 80.
+- [6] (tradehunter458|VRx6tndMdsU) Place the SL above the high of this red candle.
+- [6] (NiftyLivewithVivek|FmTxs3RePB0) Okay friends, we were just near our SL, and in a single candle, we are now showing profit above the cost-to-cost level.
+- [6] (hiteshnanwanilive|Y8XIaSkuf7w) Single trade, three strike prices, stop loss and target both set, clear-cut entry, clear-cut profit.
+- [6] (Trader_camohit|9sz3QB142fQ) On the 1-minute chart, place your SL below this line and enter the trade as soon as it breaks above it .
+- [6] (tradehunter458|TBrnktgLHRM) My stop loss hit in BTC this morning at 6:30 am.
+- [6] (wisetrader2020|UUYVE8lg7Mc) Keep insurance bought so that if 19k or 20k comes, brother, there are so many tools in F&O that you can easily hedge.
+- [6] (unknown|aaIWncLNImw) Nifty Iron Condor Strategy for Passive Income | Hedged Option Selling
+- [6] (SEBIRegisteredNanditaRai|K3AF0Yi8QGY) Otherwise, if you want to add from a 2-3 months perspective, you can, but you will have to place a strict stop loss at 1420, right?
+- [6] (tradehunter458|0cJVBRx-3WU) Supriya Chaurasia bhai, where would the Gold SL have been for the 6:10 PM pullback entry?
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) If you want to keep holding above this, then keep a trailing stop loss of 180.
+- [6] (wisetrader2020|4sLhVZIjrlA) Like, you're giving a 20-point hedge; if it's 2450, then profit starts below 2432 and it will give you profit for every point.
+- [6] (wisetrader2020|4sLhVZIjrlA) That put writing, technically...is your call hedge.
+- [6] (unknown|I2VKxnyDF30) Risk management and discipline are
+- [6] (Trader_camohit|bo1Nkmjm4sw) My buy is at 139 and my stop loss is at 137.5.
+- [6] (tradehunter458|4tHKs339GNg) Okay, you took entry in this running candle, so how did the SL get hit?
+- [6] (tradehunter458|4tHKs339GNg) Should you take an SL at breakeven after 1 1?
+- [6] (learntradingwithkb|c6kSuIcWJxA) Now you understand that I have set my stop loss—or rather, I have entered my long position and know that my stop loss is 77 points.
+- [6] (tradehunter458|X20prYFqWZo) SL here, buy here, and our target price will be at 1 : 2.
+- [6] (tradehunter458|4wabl6ScwJA) We could have entered here, but the stop loss is at 0.42.
+- [6] (SEBIRegisteredNanditaRai|JiTC64R8BdM) So, for instance, if there is a trap or something below 800, then the stop loss below 800 can be maintained.
+- [6] (tradehunter458|9L3aNvB6vlQ) Sir, I was a bit quick this morning, I didn't wait for the candle closing, so my stop loss got hit.
+- [6] (NiftyLivewithVivek|0h_gLWF5LCw) My stop loss is ₹ 3,000, and against that, I have kept a 1: 2 target on the long position chart for now.
+- [6] (tradehunter458|a7A2jmdwlqg) Your stop loss must have been hit here too, because it went down 1170 points from here, then went up and came back down.
+- [6] (tradehunter458|5ExIMAGprz0) Risk to reward ratio 1:50, uh, in some cases it is possible, but is it practically possible to put a stop loss of one point in the system?
+- [6] (tradehunter458|Lozv96_k5Q8) Just as it goes above this, back into the zone, we can put a 250-point SL and go for a long target in BTC; I am saying this based on liquidity alone.
+- [6] (hiteshnanwanilive|bZJ2jICYQ5I) I’m not talking about 510 points, even if the 22-point SL gets hit now.
+- [6] (THEOPTIONSCHOOLofficial|AoKLie0xYJU) Now, you might say that I trade iron condors or iron butterflies, and I am already intrinsically hedged.
+- [6] (tradehunter458|O05WouvZk1s) Sir , 545 sell entry in BTC, SL hit.
+- [6] (wisetrader2020|9Lfkl7Rqv8E) MS Trading sir, is put writing right for risk management or is it better in call ?
+- [6] (tradehunter458|cA8a43df1Oc) Meaning if a 3000 SL is hit, you will keep a 6000 profit.
+- [6] (wisetrader2020|btFoAzsEKio) In case of capital loss due to hedging, 10,000, sorry, 1 lakh, 70,000 will be 70 to 50, 50 to 30, but 30 helps in getting back to 2 lakh when wind trades save capital and help in staying in the market.
+- [6] (tradehunter458|e8odR2JxwAs) If you only want a $ 23 stop loss, I missed you last evening.
+- [6] (wisetrader2020|-thWFZ2_Os0) Just a tight hedging strategy for call writing?
+- [6] (tradehunter458|5k9nCm5D1fg) It’s a 1/2%stop loss, Arum bhai; it's good if you can manage the risk, otherwise it might cause trouble.
+- [6] (tradehunter458|5k9nCm5D1fg) It has reached their target now, if you haven't booked yet then book 50%and put the SL for the remaining 50%slightly above your entry price.
+- [6] (learnwithmishan|NOQBHk1HSGQ) So, I will remove my stop loss from here and set it back to 10 points, which was my original stop loss —the same 10 points or 1300 risk I had before.
+- [6] (traddervvipul|5slNiw6TGVs) Now move the stop loss to 80, we'll trail it, let's see how long we can trail.
+- [6] (tradehunter458|2OwDxu5kWuo) So , if we get a trade on the 5-minute timeframe, we can trade from here for this target with a small SL.
+- [6] (tradehunter458|2OwDxu5kWuo) Look Sir, 1: 1.5 profit booked, then SL to CTC, and sometimes SL at cost, then it goes back up to break even and then Gold booms.
+- [6] (tradehunter458|LzsBNH_YPPA) Sir, I have a sell-side entry at 3701, with an SL of 3711.
+- [6] (tradehunter458|IsY69ytNPDg) Just catch the low of this candle, use it as a stop loss.
+- [6] (Quantsapp|Hf8EbtaPs8Q) So, in this way, you can already, of course, we have the Open Interest tool, from where we have already told you how you can set a stop loss or a target for whichever side you want to build a trade .
+- [6] (tradehunter458|UEvGNVnu2p0) Look, an entry was forming here too; if you had entered here, this entry was forming here, with the stop loss near this swing point, 6.
+- [6] (Trader_camohit|GTmDkw5zfg0) It also crossed the green candle and here our entry was also formed and everything was perfect, but our stop loss was hit here.
+- [6] (THEOPTIONSCHOOLofficial|HwoK_73iHOo) Not worried about black swan events also because my trade is so much hedged.
+- [6] (tradehunter458|63wyIY-xQKo) Many times the setup gets delayed by one or two candles, and the trend is missed, causing the SL to hit.
+- [6] (tradehunter458|65OP77QgWy4) Now, if I keep the stop loss directly at the 21 EMA, it’s a two-three point stop loss.
+- [6] (POWEROFSTOCKSBySubasish|HUuYdLCcXwo) So I used to plan a scalp there, what will happen with this, a stop loss was less with this.
+- [6] (SEBIRegisteredNanditaRai|HSBdmsZuwPk) So a stop loss below 70 will be great for the long term.
+- [6] (Trader_camohit|UkYz4fU2UR0) Now, if you look here, we got 250 points, and we lost 100 points in stop loss because the market went up from there, so consider our 100-point stop loss hit.
+- [6] (tradehunter458|S04sFR7VXMI) Once I set it, I will leave it, I won't even look at it because my trade has become risk-free, all my targets and stop losses are automated, so why fear?
+- [6] (tradehunter458|DjjHR9UyIb4) My stop loss got hit in Bitcoin, the trend is ongoing, and now a breakout is forming on a trend line.
+- [6] (wisetrader2020|J71Fg2dXpd8) On any dip, put writing plus a hedge, right?
+- [6] (tradehunter458|bp2lRUTgkBE) Man, look at the stop loss, brother, it's 27-28 points; even if we keep it at the moving average, it's 11-12 points, so if you want to trade with 12 points, you can.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) It hasn't closed for 5 minutes yet, so if you are going above 322, set a stop loss.
+- [6] (tradehunter458|cA8a43df1Oc) If you use the 15-minute timeframe and you see a 600-point SL is coming out, then halve the quantity because anyway, if you have a 600 SL, you will keep a 1200 target.
+- [6] (SEBIRegisteredNanditaRai|0yoXgieUwu4) Ma'am, I am planning to short the Nifty around 24150, SL 180, what's your view on this?
+- [6] (tradehunter458|Vh5VNK2RGiI) If you look at this one from here , there's a 13-point SL.
+- [6] (tradehunter458|0409EWXrxy0) Sir, Gold at 5:55 Entry at 5:15, is the SL logical or is there some mistake?
+- [6] (intradayartist|P1dSty9GNcs) My plan now is that the stop losses of the buyers who came in the morning are below this candle, and this is a good demand zone, so I will wait.
+- [6] (ThetaGainers|2_q0ur2W52Y) Max profit is what we have, what we don't have, but max loss is always something we should remember: we should never lose more than 1%.
+- [6] (hiteshnanwanilive|bZJ2jICYQ5I) Just wait a little, look now, they'll come back after getting a 10-point SL hit.
+- [6] (NiftyLivewithVivek|aBv99iJYIsk) It was moving forward by forming small candles in between, so I waited for my target and SL.
+- [6] (Trader_camohit|9sz3QB142fQ) Just to adjust your stop loss or similar, you can slightly change your strike price up or down, which is what I do.
+- [6] (learntradingwithkb|ULE9UGk-ntE) In the second target , I book the quantity at 50, after that my stop loss comes cost to cost, that is, it comes at my buying price of the option.
+- [6] (tradehunter458|GVE2REcDuao) If you've booked 50%quantity of BTC, don't keep the stop loss exactly at the entry point.
+- [6] (learntradingwithkb|c6kSuIcWJxA) So, in this video, I am going to share each and every rule about that scalping setup, how you should trade, what the target should be , and what the stop loss should be.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) On one hand, I’m saying move your SL to cost , keep a 35-point SL, and you will exit with 35 points of profit.
+- [6] (tradehunter458|2jEt21TquNc) Yes sir, is the SL valid according to Gold 6:30 PM Part 3?
+- [6] (SEBIRegisteredNanditaRai|9V8wFEVRdYo) So, for once, suppose if there is a trap below 800 or something happens, then the stop loss below 800 can be maintained.
+- [6] (Trader_camohit|a37XCkBVce4) My entry will be made at this level as soon as this green closes, and then I will place my stop loss 10-12 points below it.
+- [6] (tradehunter458|bp2lRUTgkBE) It went up 15 points, came back to the entry price, then went straight up 55 points from there, came back down, and hit the stop loss.
+- [6] (tradehunter458|DrlV8sQDLKA) Now when it hits 1: 1, you need to bring the stop loss below the entry price.
+- [6] (wisetrader2020|AnUZSV4gyzA) Second option: Call or Put writing, meaning writing on just one side with a hedge.
+- [6] (wisetrader2020|711gkQyvxWI) If you have ₹ lakhs in your account and you've hedged it in such a way that your loss won't exceed ₹ 1.5 lakh.
+- [6] (tradehunter458|dkqPL4Dy8X4) Man, I said you need a minimum eight-point stop loss in Gold; if you had actually used that, just imagine, you would have hit a 35-point, 350-pip target.
+- [6] (SEBIRegisteredNanditaRai|OxDxQEYh-hM) Ma'am, what is the SL, the stop loss for the strangle right now?
+- [6] (learnwithmishan|7Ds0wx7u744) My setup didn't form all day today, and finally, we took a hero trade here with a stop loss of just 10 points, but it kept hovering here for a long time and our target hit 25 points quite nicely.
+- [6] (tradehunter458|_BzT1iFRvs8) Let's say if we consider this stop loss, then a stop loss of 120 pips is coming out here.
+- [6] (tradehunter458|2xZpEqFMIG0) Look at yesterday evening, the trade went a little in our favor at 1: 1, then went down and hit the stop loss.
+- [6] (SEBIRegisteredNanditaRai|_A0k-Aotln4) So I will tell you, if I talk about the max here, the stop loss is basically 23300, Uh, I mean consider 23280.
+- [6] (tradehunter458|GWVlHmgp-v8) Just check what your target is, if it's around 1: 1 from the stop loss and there is enough gap, then do it.
+- [6] (tradehunter458|-0ri9eo0Lg4) Sir, please bring a good setup for scalping as well, multiple trades with small TP and SL.
+- [6] (Trader_camohit|Lc6-bU5N9yM) In that, you have to keep the stop loss at the high or low of that same candle.
+- [6] (wisetrader2020|UjmlYNimITY) It has the potential to roughly go 5x, and if a bigger move comes, I can't say, but hedging is essential here because there's a good chance it could show 2700-2800 over the weekend.
+- [6] (TRADINGCAFEINDIA|0CTBSRvxsfY) Okay, first what I'll do is 279, okay, so I'll put the SL at the entry zone for the remaining quantity and then see if lower lows are formed, we will trail and move forward.
+- [6] (TRADINGCAFEINDIA|FumVElDncCc) So, I worked with a small SL candle in front of it.
+- [6] (tradehunter458|I3GCY4MAKR0) Keep the stop loss slightly above the CTC, just 50 points higher, so if it hits, you only lose 50 points.
+- [6] (SEBIRegisteredNanditaRai|dlr5xdEJnvU) Joined Elite at 11:00 AM and the first trade, yes, the stop loss hit in TVS, but I have already given an Adani trade.
+- [6] (tradehunter458|GKhkKbg6YvM) Man, BTC 10:45 I have given stop loss.
+- [6] (BeingTraderOfficial|VjJUPHbKQ7Q) It will cost 1 lakh rupees, and if you do hedging, it will come down to 70,000 rupees.
+- [6] (tradehunter458|37NPjXISkxE) Keep the stop loss at the high of this green candle for now.
+- [6] (wisetrader2020|_uvLH_RzOfM) Now I need to hedge it, so I’ll need to buy calls worth $ 400 for the 1630, 1600, 14.
+- [6] (Trader_camohit|bo1Nkmjm4sw) My stop loss will be right above this candle.
+- [6] (wisetrader2020|YJdMSw2AuWg) Plus, I am adding put writing against it as a hedge.
+- [6] (tradehunter458|Ly-03Cs4KWA) In BTC, it probably took a stop loss of 421 points here and then went up.
+- [6] (learnwithmishan|WHewiye9Zn4) This is my stop loss below this candle, and this was today's trade.
+- [6] (wisetrader2020|I9li7ReuamQ) Most of mine is here in crypto because the swings, the money, and the benefits of margin, leverage, and hedging with daily expiries here...
+- [6] (tradehunter458|O_Ki908OHww) Meaning your stop loss is 0.11.
+- [6] (hiteshnanwanilive|7qmBkkqNlD4) One, two, three candles, set a very tight stop loss, how tight?
+- [6] (SEBIRegisteredNanditaRai|7rJbd3-jzIE) Maintaining a strict stop loss at 23,900 is a strict one, because the zone after that is a lower zone.
+- [6] (tradehunter458|BuTWEzuqaTY) If you want a small risk-to-reward ratio and a small stop loss, you can trade on 5 minutes or 15 minutes.
+- [6] (learntradingwithkb|ULE9UGk-ntE) Loss should not be more than 40 to 45 points because if you take a bigger stop loss than this then it will take you a lot of time to cover it.
+- [6] (learnwithmishan|M4wUgjARnA0) So on my main ID, I had two stop losses hit on the same trade, and on the 50k ID you see, there's only one because I close the day after one.
+- [6] (wisetrader2020|PX3dNkjckh8) Now, look, if you hedge this 571, the margin requirement is only $ 250.
+- [6] (Trader_camohit|3EMYY-mj2n4) Now if you look here, if I take it at this price that I have entered in the limit, then my stop loss is coming to ₹ 92 accordingly.
+- [6] (hiteshnanwanilive|1Ix4raTIZSc) Look, my stop loss is placed here around 39.90/40 in open orders.
+- [6] (tradehunter458|87H2bik1OGU) No, no, when the trade hits 1: 1, book 50%quantity and move the SL of the remaining 50%to your entry.
+- [6] (SEBIRegisteredNanditaRai|Ft7H1q0QVT0) So, we all get good opportunities in the market, but the most important thing is to continue our trading journey with patience while following proper risk management.
+- [6] (NiftyLivewithVivek|ZpGBvCEfvgs) Look friends, it was just one point away from our SL, and the market has taken a bit of support from there; we are currently around the CTC.
+- [6] (tradehunter458|-1YhL0at8Os) Okay, here at this red candle, Afak brother, first tell me how many points stop loss you set, or is something different going on on your chart?
+- [6] (NiftyLivewithVivek|CnOzwq5smiE) See, SL can be traded; targets can be booked around round numbers and support resistance.
+- [6] (tradehunter458|8KqFnua2Cu0) My stop loss was hit in Gold at 7:30.
+- [6] (ganeshsharmalive|3R12IWKRFno) Seeing such a large open interest means the market maker has created a hedging position here.
+- [6] (wisetrader2020|FqnnQ44saGI) So if Ethereum goes above, let's say 2480 or 2500, then risk management first, forget about profit.
+- [6] (tradehunter458|dHQrzJ40afo) Taking a forced 6-point SL from the previous swing point, and even if you aim for a 1: 2 target, you get the 1: 2 target right here.
+- [6] (ThetaGainers|8OP3yrSsGoI) Pay profit percentage should be kept at 1:3 is a Very good equation or risk reward You can trade it here, it's ok for you And if you want to keep tight SL then your entries Is that to you and not being lower daily?
+- [6] (tradehunter458|0FtHxKUctaQ) We do the same; after going above 1: 1, we also move the SL to CTC.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) Your strike price and your SL are yours, because by the time I look at four things, India VIX is so high that the move will be gone.
+- [6] (BeingTraderOfficial|dlzmtBi3M2Q) Now, the trailing stop loss should be placed above the high of this big candle.
+- [6] (NiftyLivewithVivek|S1UXyMq6k4Q) Once this candle closes, I will move my SL to CTC based on how the next one forms.
+- [6] (abhayvarn|QzxhEYie3SA) Okay, when it went till 4624, then your stop loss was set.
+- [6] (Quantsapp|SDk738Ft6Xs) So in this strategy, what we have done is we have bought and At the money put sold two lots of kind of OTM put option and even bought a further OTM put option to hedge it so that we don't face a loss scenario of an unlimited loss.
+- [6] (tradehunter458|Lozv96_k5Q8) Right now, my concern is that I told some people in the beginning to trail the stop loss to 1: 1 and exit.
+- [6] (SEBIRegisteredNanditaRai|8w4TfCimxAE) Ma'am, what is the SL—I mean stop loss—for this strangle right now?
+- [6] (TradingwithGroww|EbkLGDc73dQ) So obviously my low of the low of this candle would be my SL.
+- [6] (TRADINGCAFEINDIA|8x-3HLJu-90) So, I will work only after placing the stop loss in the system, as my trades generally have a risk of 500-600.
+- [6] (ShankysTrading|3haLG2KC9bY) SL nothing entry SL exactly 58.77% ROI it has given you bulb arrow 58.777% the ROI which bulb arrow gives that's it okay Friday night.
+- [6] (tradehunter458|SYrRB6AYO6E) Where did the SL get hit at 5:15, brother?
+- [6] (tradehunter458|GVE2REcDuao) SL hit in Gold at 7:10 on 5- minute Oanda.
+- [6] (hiteshnanwanilive|Qjw13owYpZM) There's a course on option selling, option hedging strategies, and stock options psychology; I've also discounted some of that.
+- [6] (wisetrader2020|3kZ8ylktIIg) So, step two is call writing plus hedge.
+- [6] (SEBIRegisteredNanditaRai|1RAJU9vgXHY) That's why I'm saying, those who are planning to trade from this zone, let's suppose right now , should plan for a small scalp or keep trailing their stop loss.
+- [6] (tradehunter458|JbBi19intgY) Sir, how much SL will a 0.05 lot make?
+- [6] (tradehunter458|doTl0UN6wH4) So we can place the SL at the high of the red candle, right?
+- [6] (TRADINGCAFEINDIA|FumVElDncCc) The price has moved above this Doji candle, so I’ll trail my stop loss near its base and move it aggressively, candle by candle.
+- [6] (tradehunter458|LzsBNH_YPPA) The candle is closing, so it will depend on that where to place the SL.
+- [6] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) That means if you are able to see drawdown of 40% in any setup
+- [6] (tradehunter458|OLmvOAxiG8o) Like now, when it goes above 40, we can trail this same stop loss and bring it here.
+- [6] (tradehunter458|BuTWEzuqaTY) Market hit SL by $ 1, went back to sell side.
+- [6] (tradehunter458|a7A2jmdwlqg) Sir, stop loss swing high and candle high swing high.
+- [6] (tradehunter458|1U6hv-In9z4) So I have to enter here how much my stop loss is, which is a 120 pips stop loss.
+- [6] (abhayvarn|QzxhEYie3SA) Yes, and in case four, suppose it is 4550, then their SL is also there.
+- [6] (wisetrader2020|b-rCeLUwOLs) So, if you keep 30 lots in this, see, it's showing $ 932 margin, and if you hedge it by buying 30 lots, yes, then $ 350, just $ 350.
+- [6] (unknown|Wkt9kog5xBQ) and there risk management the psychology
+- [6] (tradehunter458|T0a_LaGqdSk) When it comes back down, the 50%quantity profit is booked at 1: 1, so even if the second one hits the stop loss, there's no tension.
+- [6] (SEBIRegisteredNanditaRai|PsuvQOP2riQ) This is the same stop loss for the strangle.
+- [6] (tradehunter458|Ly-03Cs4KWA) So if my stop loss is at 600, it will come to exactly 4000 here as well.
+- [6] (tradehunter458|RpggteQRTBk) Otherwise, your plan would be to enter directly below this low, with a stop loss of 22 points against a target of 22 points.
+- [6] (intradayartist|H2A1YjWiq1I) See how much the market troubled me after I added the quantity, but friends, your brother waited patiently and finally booked a profit of ₹ 13,400 in this trade; so brother, this is called risk management, my work for today is done, now I will enjoy the weekend.
+- [6] (NiftyLivewithVivek|-kmdDwe6XTQ) Placing my SL at this candle would be a bit too high.
+- [6] (tradehunter458|AkV69zI_u7o) So from here, if we put the stop loss at the low of the pullback, it comes to 550 points.
+- [6] (hiteshnanwanilive|F7mOJv6e048) We will exit at 358 with a 32-point stop loss.
+- [6] (SEBIRegisteredNanditaRai|Ra2q0gnfHxo) So those who are holding Bank Nifty, please trail the stop loss to cost, trail it around the cost, because the structure feels like there is no momentum coming right now.
+- [6] (abhayvarn|QzxhEYie3SA) You can also invest Rs 15000, you can invest as per your risk but it should not be more than Rs 30000, otherwise what will happen is that you may suffer a huge loss, we will tell you further how much is the target, how much is the stop loss, you will notice it, okay and If Hero remains zero then how much can you invest in it?
+- [6] (tradehunter458|Ly-03Cs4KWA) You entered the quantity 0.08 here, and what did I say your stop loss is?
+- [6] (NiftyLivewithVivek|4L_DBCOYtBI) So, our target will be hit somewhere around here, and if it moves up, our SL limit could remain at 24,390, perhaps even 24,400.
+- [6] (ThetaGainers|4QFQ3PnohEg) This is called an iron condor iron condor You will see the definition on the screen and You will also see a photo of him on the screen Iron condor looks exactly like a hedge Triangle means the triangle that was in it.
+- [6] (ThetaGainers|4QFQ3PnohEg) There is simple logic to this thing so you Understand this much that before using 0000 The margin that will be charged after selling one lot You are comfortable doing naked at 10 or 12 You could have lost these naked struggles here Hedges have been bought due to which your loss The ratio is that it fell from 10 to 5.
+- [6] (tradehunter458|_b3C7cTv_Go) You say 180 points minimum in BTC, keep the SL at 7 to 12 points, but what if the swing high-low is more than that, should we not keep it above the maximum ?
+- [6] (ThetaGainers|4QFQ3PnohEg) max profit was 99000 ok your max loss was 1.7 lakh Now your loss is 77 Now your loss is 77000, your profit is 1.93 lakh means it has become just opposite.
+- [6] (TRADINGCAFEINDIA|-o2cQO_6Bl8) So, when consolidation happens in this zone and it makes further higher highs, we can trail the SL and bring it near 22900.
+- [6] (tradehunter458|_xeVnwH8SRo) Tell me, a sell entry formed here for 500 points, okay, you entered and the stop loss hit, I'll accept that.
+- [6] (ThetaGainers|0TjVcPno8rg) To go in, you simply follow two methods If chart wise it has gone against then you Cut the trade directly second to yours SL is fixed SL which you get ₹ 18800 whatever It was 1:1 and you cut the trade there.
+- [6] (NiftyLivewithVivek|4Wm8x6tiTSE) So, I have simply asked it: if we have 17 days, one trade per day, with an SL of 1500 and a target of 3500, how many wins do we need, what could our P&L be, and at what point do we break even?
+- [6] (wisetrader2020|_uvLH_RzOfM) Your hedges will become cheaper because once 2040 is reached, you will buy the 2040 or 2030 call and buy the 2030 put.
+- [6] (TradingwithGroww|9d-JFqtXbp8) This Hedge Fund Bet $45 Billion on AI — Then Lost Everything | TradingwithGroww
+- [6] (tradehunter458|4eznNWG579M) Now if we keep a tiny stop loss of 2-3 points on the pivot point, it was bound to be hit.
+- [6] (tradehunter458|I3GCY4MAKR0) Sir, what is the best timeframe for scalping BTC and how much SL should I keep?
+- [6] (tradehunter458|NwHyouTzth4) US Business Software Sir, take entry as per the order book, then according to the risk to reward ratio of 1: 1, when the price comes, keep the stop loss at the entry price or wherever it is.
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) The directional risk to reward is very good and this positional trading is very good in intraday trading First I will show you higher time frame, then we can see in 15 minutes One point is clear, that means we have to identify in the market where SL can be.
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Or if it comes between 42,800 of 100 to 200 points SL, then I will remove it.
+- [6] (TRADINGCAFEINDIA|-r7_LOfh8To) So, the stop loss needs to be shifted according to price action.
+- [6] (tradehunter458|Z_D20xbRcLA) We always take SL up to 10-11 points.
+- [6] (wisetrader2020|_uvLH_RzOfM) So if I have to take 50 lots of futures , I’ll need to increase the hedge position.
+- [6] (unknown|Wkt9kog5xBQ) is about 500,000 then the stop loss for
+- [6] (TRADINGCAFEINDIA|-r7_LOfh8To) The base of the large candle is my stop loss here for now.
+- [6] (tradehunter458|X6oQPDW37UQ) Swapnil Mamne: I booked 300 points in the news today, with a 20 pip SL, made $ 30 on 0.01.
+- [6] (wisetrader2020|CuZrd9Fuw_Y) Trading here is a different experience, provided you understand hedging and trade with discipline.
+- [6] (abhayvarn|QzxhEYie3SA) We have a swing target of 10 to 10, so I explained the format of the call: I give the buy range, give the target, give the stop loss, you do not need to worry about which buy to do today, who to buy today.
+- [6] (TRADINGCAFEINDIA|9mtyQlFhp58) There, I will try to either bring my SL closer or, if there is no effective move for even 15 minutes.
+- [6] (tradehunter458|T0a_LaGqdSk) The candle is big, so the SL will be big, let's trade on the pullback.
+- [6] (tradehunter458|-1YhL0at8Os) Please book 50%quantity at 1: 1, and if you don't want to trail the SL for the remaining 50%, leave it where it is.
+- [6] (NiftyLivewithVivek|aBv99iJYIsk) Yesterday my SL of 1500 was hit, plus 200 in charges made it 1600, and today we have a profit of around 150, so after deducting 100, I have written 50 here.
+- [6] (unknown|NSuye4EUMuI) So, if after 10 stocks, this happens, and the portfolio level SL hits, then you have to sit and accept it.
+- [6] (abhayvarn|4oVRRVhoEUs) Profit is made, okay, and we have already made a video on how to trail, go and watch it, how to trail stop loss and you will get a lot of clarity from it, okay, so we call this, first, multiple candlestick pattern, this is what we call double.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) The insistence on buying, take a 30-40 point SL even if you take five, but when you earn in a trade, earn a straight 150-200, like that.
+- [6] (BeingTraderOfficial|_9Y7DgJfrVA) Then I'm running a small stop loss of ₹ 2,000 and a large target.
+- [6] (tradehunter458|4pSGT_pClcY) Inside which everything is covered: risk management, money management, entry criteria, lot size selection, strategies, complete basic to advanced liquidity, all concepts, levels, and everything else.
+- [6] (tradehunter458|DjjHR9UyIb4) Just take the low of this candle and set it as your stop loss.
+- [6] (POWEROFSTOCKSBySubasish|XMqkbOs-VXU) Meaning, in Bitcoin, if let's say I am keeping a stop loss of ₹ 250 or ₹ 500.
+- [6] (wisetrader2020|4sLhVZIjrlA) Main positions matter, but if a 10-15-20%move comes, the hedged options will multiply and pay out separately.
+- [6] (tradehunter458|IpG2maYjf8s) Took the trade at 6:50, set SL at 7:50, Took it in money, brother.
+- [6] (tradehunter458|TYd6D3118qY) The stop loss will be a bit large here, 148 pips ; I won't say a 1: 2 target, we'll have to exit a bit earlier.
+- [6] (TRADINGCAFEINDIA|-r7_LOfh8To) So this is the particular candle where I first saw the reference level for my SL.
+- [6] (tradehunter458|cA8a43df1Oc) So if I have to take a stop loss of ₹ 3000, that means a 3%stop loss.
+- [6] (tradehunter458|4tHKs339GNg) Place an SL at the high of this candle." Are you talking about a direct entry on gold?
+- [6] (Quantsapp|IBuWNclWZQQ) So you will be placing your stop loss at the resistance.
+- [6] (tradehunter458|XugAem4JCvs) Shinobi bhai, at 8:00 PM, I entered Gold at 3774, SL 3764, TP 9420 dollars.
+- [6] (wisetrader2020|b-rCeLUwOLs) Then the 1780 put would be 70; suppose I'm taking a $ 100,000 trade, then $ 75,000 in the 1780 put for the 16th, and I will pair it, hedge it by buying the $ 100 call, which is trading between $ 12 and $ 13.
+- [6] (ThetaGainers|UPzAQz5oA_A) So, hedging these spreads will also basically happen from here.
+- [6] (tradehunter458|cA8a43df1Oc) So if a 300 -point SL is coming out in that trade on the 5-minute timeframe, then set your position accordingly.
+- [6] (POWEROFSTOCKSBySubasish|HUuYdLCcXwo) That we will do scalping, we will keep the stop loss at a maximum of Rs.
+- [6] (tradehunter458|e8odR2JxwAs) So, if I am trading one lot with a 7-point stop loss, how much am I getting there?
+- [6] (BeingTraderOfficial|4wb2FDhWUEs) We will hold by properly trailing our stop loss below this candle's low.
+- [6] (wisetrader2020|FqnnQ44saGI) Then this max loss will drop down to 1 lakh.
+- [6] (learntradingwithkb|ULE9UGk-ntE) So what would have happened to me if I had not set the stop loss of 202 and I tried to withdraw then I would have incurred more losses.
+- [6] (tradehunter458|WVbwwn3xItY) Sir, these days 90%of people ignore this strategy after one SL hit.
+- [6] (Trader_camohit|2DfQc1WYuL4) Place your stop loss at the high of the same candle.
+- [6] (hiteshnanwanilive|V6rHcN8DvSs) With a small SL, if we find it on a dip, I'll keep an eye on the 77,000 put, which is in the money.
+- [6] (TRADINGCAFEINDIA|QJcKeBQPNc4) No, brother, you haven't practiced any strategy, you don't trade with discipline, and you don't follow any risk management.
+- [6] (THEOPTIONSCHOOLofficial|5MZwrbv8Yj4) Max profit is 41.45 and max loss is 100 minus 41.45 58.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) So a ₹ 39 stop loss means if you sold at 115, what will your stop loss be?
+- [6] (TradingwithGroww|Vs3wSCv4gi8) So return function how much access to the leverage you have like for example renaissance Jim Simons company world famous hedge fund 66% return they have generated for 35 years but if you take the leverage out of the equation they have just generated 4% peranom so they could generate 66% peranom because they were leveraged 12 and a half times that is why they generated 66%.
+- [6] (Trader_camohit|bo1Nkmjm4sw) The high of this candle broke here, so I immediately took my call entry and I will place my stop loss somewhere below this.
+- [6] (wisetrader2020|ZlSMGX05fsw) Right, all of this is completely real-time; you can check, you'll find this post in the Telegram group at 9:40 that I bought the 320 call and hedged it with the 340 put.
+- [6] (wisetrader2020|-thWFZ2_Os0) Properly, keeping a day or two away for expiry with equal risk management is the right way to do it.
+- [6] (NiftyLivewithVivek|bLqMBnGROBg) See, against an SL of 1500, I book 3000 to 3500, which is why our RR is around 2.33.
+- [6] (tradehunter458|GVE2REcDuao) Pakistan 5:55, 6:25 IST...How did the stop loss get hit at 6:25?
+- [6] (tradehunter458|YQqHWjURWFg) Only one entry was forming there; if you put an SL of around 300 points, brother, the reward I see is 1400-1500, or even 1200 points—even more than that.
+- [6] (tradehunter458|2OjPq3tjLB8) Then from there, it went 160 points up, went 111 down, then went up and hit the SL.
+- [6] (learnwithmishan|IB2JuWwMWo8) It reached 50%of the target , but after that, it reversed completely from the 450 level and hit our stop loss.
+- [6] (tradehunter458|2OjPq3tjLB8) My SL hit by 1 point and then it went up.
+- [6] (Quantsapp|KrlcotARLrg) Similarly, if I want to consider a stop loss here, I will set it with the put writers 'heaviest position, which is going to be the level of 5000.
+- [6] (BeingTraderOfficial|JLsG2cJ5Ck8) Taken in Nifty, guys, with a very small stop loss at 9:42; you can see the exchange number and everything.
+- [6] (tradehunter458|NEbtGnxBl1w) Okay, I bought it here, but the stop loss was very long, brother, 750 points , so it went below that from there.
+- [6] (tradehunter458|5k9nCm5D1fg) There was a sell trade on Silver, but I didn't have the courage to take it; even at 0.001, it was showing an SL of $ 200.
+- [6] (tradehunter458|5k9nCm5D1fg) Just on this candle, I clicked my entry price and it says click on stop loss.
+- [6] (abhayvarn|TJ_LqeGAvo4) What will be SL 528 1110 ok this will be 830 830 our SL will be with this zone we said you can plan the sale is ok and good till what will be the target below 52000 52000 If it goes then another 800 point range will open for us.
+- [6] (hiteshnanwanilive|Qn7WZ5yvxuw) Risk management, brother, must be watched before trading whenever you trade; it's a 2.5-hour class.
+- [6] (tradehunter458|5k9nCm5D1fg) You will see swings in between here, here, and here; keep trailing the stop loss at swing breakouts at these levels .
+- [6] (hiteshnanwanilive|F7mOJv6e048) Those who can't take a 10-point SL, exit at cost at 122, simple.
+- [6] (TradingwithGroww|YvbX_85OtTw) On top of that, what I do is I buy more than 1x quantity of my sold strike hedges.
+- [6] (learntradingwithkb|0vvZrHTGEyQ) So, if your target is 75 points , you can place a 1: 1 stop loss above it, so you can place a 75-point stop loss above it.
+- [6] (unknown|Dr9wzseMKHA) So your drawdown increased because momentum increased.
+- [6] (Quantsapp|CfX1tVXaNf0) So that is how participants use 00:05:37 Speaker 1 derivative contracts like futures and options contracts and they use it to trade, they use it to speculate the market and also they use it to hedge their entire of their portfolio.
+- [6] (tradehunter458|Y5wmmoBIKo4) Put in a little money, ₹ 100, which, even if it sinks, will still be fine without a stop loss.
+- [6] (SEBIRegisteredNanditaRai|AOXTMnxOhVI) So, if you want to keep it, you can with a stop loss of 460, or today's opening price or the initial balance low would be a very good stop loss, which is 445.
+- [6] (TRADINGCAFEINDIA|FumVElDncCc) So these panic candles that form generally take out the retail traders 'stop losses.
+- [6] (tradehunter458|5t0j3WyJT1M) Meaning if the SL in BTC is 150 points, then trail it on every 150-point movement.
+- [6] (Trader_camohit|Sqa-1275MkY) On a 1-minute timeframe, even if you hit a stop loss or two, if you catch a good entry, it allows you to capture the entire trend.
+- [6] (tradehunter458|YQqHWjURWFg) The SL might be hit if you set it at 8-9 points, but if you set it at 10 or above 10 points, then the SL is not hit.
+- [6] (tradehunter458|-0ri9eo0Lg4) The maximum SL for Gold is 14.15 points, the maximum max to max.
+- [6] (SEBIRegisteredNanditaRai|XUfoZqZKWnY) Ma'am, if you see, if buying comes from here, you can keep a stop loss below the 22,350 zone, see, it is forming there.
+- [6] (Trader_camohit|Q2TqMvyL4-E) So, if you feel that your stop loss is being hit at 50, or if you are trading Nifty and your 25-point stop loss is hitting repeatedly, you can backtest it by setting it to 30.
+- [6] (SEBIRegisteredNanditaRai|HSBdmsZuwPk) So, if you want to keep an SL, it is 1700.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) So naturally, if the stop loss is 100 points, will we take a 100-point loss?
+- [6] (learntradingwithkb|9G3RFsmWcfA) Option Hedging and Strangle Straddle Strategy | learntradingwithkb
+- [6] (learntradingwithkb|UCt6YbtSt7Q) The high of the candle that gave us the breakdown; meaning this red candle gave us the breakdown, so the high of this candle will be my stop loss.
+- [6] (abhayvarn|TJ_LqeGAvo4) Well, once we gave SL then it is not that we again Cannot trade in it, here again we had SL of 20, small SL in intraday, there was positional call, people with position were holding, those who had taken positional, positional was a call, our positional traders, they were holding and intraday traders.
+- [6] (THEOPTIONSCHOOLofficial|KXF31XDfxa4) Now, once it has favored us, this is the right time when market has already favored me, it is already giving me some profit, I I need to take care of my max loss which because I've done four lots is now around 18,000.
+- [6] (Trader_camohit|W2Al64d1YZU) We will keep our stop loss above that very same red candle.
+- [6] (TradingwithGroww|PhvkL2LR0Sg) So, if you are keeping the stop loss to 40 points or increase the stop loss to 40 points and it is playing around within that range and going back and hitting the target of 20 point doesn't make sense because even if your winning ratio is 50 60% still you will be losing money.
+- [6] (Trader_camohit|Juw7NWs2oHc) Some breakout, or news-based trading, or a strong momentum where a lot of stop losses were placed.
+- [6] (SEBIRegisteredNanditaRai|IXvOUDvH9rM) Right now the overall structure is consolidation; but yes, if it comes around 4380 and some absorption forms here, we can plan for buying, with a strict stop loss.
+- [6] (TradingwithGroww|YvbX_85OtTw) So today in my trading, if my capital is let's say ₹100 for that matter and let's say my historical max drawdown of my system is 10%, which is ₹10 on ₹100, then I assume my capital is only ₹90, not ₹100 when I size position.
+- [6] (wisetrader2020|FqnnQ44saGI) The short's SL is there, 81,000 is 4,000 points up from here.
+- [6] (wisetrader2020|AnUZSV4gyzA) So, considering both possibilities, I'm currently looking at what proportion to hedge and which expiry would be best.
+- [6] (thetraderoomsss|6FsqMIBY6V4) So that same candle high stop loss trade minute candle closing.
+- [6] (tradehunter458|D7lHBd7GOB8) Oh man, you should do partial booking at 1: 1, then there is no regret of the stop loss hitting.
+- [6] (learntradingwithkb|6HGZO8RjsU4) Zero Stop loss and more then 300 points | learntradingwithkb
+- [6] (tradehunter458|6I27dvwvhKg) The entry was at 6:35, the SL got hit.
+- [6] (learnwithmishan|ckByCLJowCc) My entry was a little higher in this candle , and my SL was placed there.
+- [6] (POWEROFSTOCKSBySubasish|2Xy_LxEqf1U) My margin used here is 327, against 17 I can get 640 here, so somewhere this is my profitability 646, if I leave it without putting an SL and all, since there's no SL or anything placed here, it says that if the price mistakenly reaches 3500 (it could happen, a big move might occur), then the amount you've invested will become zero.
+- [6] (learntradingwithkb|6KPVfsbt1GU) If you want to keep a safe stop loss, then you can keep it at 50%of the R3 to R4 range.
+- [6] (tradehunter458|0409EWXrxy0) Your stop loss was coming out to 4 according to Crude and the target was my god, a target of up to 1:78.
+- [6] (SEBIRegisteredNanditaRai|0yoXgieUwu4) Regarding the stop loss, if it starts trading below 2263, then in my opinion, you should close the position.
+- [6] (tradehunter458|6PdUKxeSqUQ) If you set a $ 5 SL, brother, then how did it get hit in gold?
+- [6] (THEOPTIONSCHOOLofficial|NxSROw3Mic8) So, more than 60% accounts are dormant because what people have done they have they have tried their luck with 10 20,000 rupees, lost all the money with some stop losses this and that, and then they say no this is not my cup of tea and they just leave.
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) So, if it is still trading at cost and anyone wants to try, keep in mind you will have to give a 20-point stop loss, down to 175.
+- [6] (SEBIRegisteredNanditaRai|LHOVH3NtTSU) Those who can take a risk from the higher zone, they can plan a sell-on-rise structure with a strict stop loss at the 24,060 zone.
+- [6] (BeingTraderOfficial|6UjHNeQORHY) Still, look, at least our setup is with a very small stop loss, so if you look carefully, it is giving a 1: 2 to 1: 2.5 trade even in this sideways market.
+- [6] (tradehunter458|QXA17ZArO3k) So , if my stop loss is at 600, then an equal amount of $ 4,000 will come here as well.
+- [6] (iofshindi|K3m5-9r5f4k) Risk management and psychology are the only two things that can help you survive.
+- [6] (learntradingwithkb|UCt6YbtSt7Q) Whenever we take a trade with such a big candle, our SL, our stop loss, becomes quite large.
+- [6] (tradehunter458|RacnRdfRf7A) We won't give the market much money; even if we hit a stop loss, it will be tiny, about 40 points, because I’m saying this after seeing the crash over there.
+- [6] (Quantsapp|V89o2tek3RE) Number two thing is if you just see you cut down your losses from 5200 roughly to 4500 the more this hedge is optimized.
+- [6] (ThetaGainers|MBwcFpVTgJg) ok 170 means you have reached SL Simply understand that if someone is on SL If he reaches then the one who is against him will be there.
+- [6] (ThetaGainers|CsHhtVrsIkg) It’s only a ₹ 20 SL where you have to continue, so if I am trading here, I consider at least 1: 2; anything less doesn't work for me, but we will try to trail this.
+- [6] (learntradingwithkb|LS2rI_O13FY) Now you want to hedge it, now you want to hatch it, then you will do the same in this also, the put of 2900 is a little out of the money put.
+- [6] (THEOPTIONSCHOOLofficial|9YwMYOOYacY) My max loss when we started the trade was around 83,000.
+- [6] (wisetrader2020|AnUZSV4gyzA) Short the 4390 put, we will hedge it.
+- [6] (learnwithmishan|6h-fKilTDC8) So, I save the logic and details for those who genuinely want to learn that even if you stick to a daily stop loss of just 10 points, you can still make a consistent profit.
+- [6] (hiteshnanwanilive|In14ERnnekE) Keep an eye on it; as long as it's above 800, it's a buy with a target of up to 14,400, a 600-700 point move, and a 400-point stop loss.
+- [6] (learntradingwithkb|c6kSuIcWJxA) If your stop loss in Nifty exceeds 50 points, then don't take this trade.
+- [6] (POWEROFSTOCKSBySubasish|O6eDOFLersc) then you will get 30-40 rupees SL
+- [6] (SEBIRegisteredNanditaRai|Tsib1i2-4DE) You can plan for the next expiry from here with a very small stop loss since this is quite a hurdle zone.
+- [6] (tradehunter458|XadwN10WIUI) So if you break the pullback low and keep a stop loss of 5 points and a target of 10 points, then it probably went past 1: 1 and then hit CTC.
+- [6] (SEBIRegisteredNanditaRai|6rd_0BXSE98) You can maintain a stop loss, meaning if it breaks and sustains, I mean 2,000 The stop loss is 660.
+- [6] (wisetrader2020|Vrv6j4ttrIw) That's why I mentioned a hedge; I just bought some 1960 calls when it came to 195.
+- [6] (intradayartist|6ss23WXNrOA) Now, for those who had stop losses on this bearish candle, this candle triggered all their stop losses.
+- [6] (SEBIRegisteredNanditaRai|casLvPuc_7w) Since from a scalping point of view it already worked there, volatility is high , and for those who are holding, the proper stop loss is...
+- [6] (THEOPTIONSCHOOLofficial|eDgXUSN08FE) This is a magic of disciplined trading with hedge strategies and proper right time adjustments.
+- [6] (tradehunter458|QrYVMTKxTJs) The SL of 8.27 will definitely be hit.
+- [6] (wisetrader2020|711gkQyvxWI) Suppose you shorted 100 lots, the trade didn't work, if it goes up, the hedge option will be bought, and there will be a risk of 10, 15, or 20 points, with hedging, while the downside is open for 1 million, 2 million, 3 million on 100 lots, right?
+- [6] (TRADINGCAFEINDIA|Hw453XIVv3I) So , along with price action, risk management is also necessary here.
+- [6] (ThetaGainers|cpGQRKPOnXo) So you just have to do this thing A little mind preparation and consistency There is a need and to maintain consistency For this I have setup momentum in it Delta SL Buffer and Money Management Five I tried the things that were needed Now how can you gather here?
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) That means, if you talk in terms of points, you have an SL of 10 points.
+- [6] (wisetrader2020|711gkQyvxWI) Liquidation in 200 x—if you don't hedge, you'll get liquidated even at 1x.
+- [6] (tradehunter458|18IBLsQw7tA) Sir, I shorted gold from 4178 according to your strategy, but it hit my SL and then went bearish.
+- [6] (tradehunter458|O05WouvZk1s) So if you look at this SL, it's coming out to 11 points, so keeping this will also be fine.
+- [6] (ThetaGainers|75XG-w0ZHdA) 🔥 Sensex Weekly Trading Strategy for Beginners | Low Capital & Lowest Drawdown 📈 | Theta Gainers | ThetaGainers
+- [6] (learntradingwithkb|LS2rI_O13FY) What will happen with hedging is that you will know that whatever overnight day trade you take, it will give a limited limited loss, meaning it will be more than If he will not give me loss then you can hold your position according to your risk capacity and if you know that I have to take a risk of only Rs 3000 or Rs 4000 overnight then you can hatch your position.
+- [6] (intradayartist|2mBbLw1XdCU) That is why I tell you that patience is the real strategy in this market, which can keep a trader alive, and finally, you can see my risk management.
+- [6] (tradehunter458|0409EWXrxy0) When this stop loss comes to 1: 1, you have to trail it.
+- [6] (NiftyLivewithVivek|Rgr55hfmL3U) Today is expiration, so even a small move can quickly reach our target or SL.
+- [6] (THEOPTIONSCHOOLofficial|DURYW_Z-WIc) Then my lower break even point is 23,863, which is around 700 from where the spot is and in case market goes below 23863 there can be a unlimited loss I should take care of that also through adjustments and by buying some of the hedges we will see everything in this trade.
+- [6] (NiftyLivewithVivek|OXbuTa42rn0) Let's see, whichever side the market goes, we are not going to face a loss now; if it comes down, we will get this 45-point SL target.
+- [6] (tradehunter458|0409EWXrxy0) So if the price comes here, we will trail the stop loss and then go for 1: 2.
+- [6] (tradehunter458|2xZpEqFMIG0) Sir, I took a sell entry in Gold today at 635, SL at 635.
+- [6] (wisetrader2020|CU0eWQ8QbHA) So, if I hedge, my maximum loss will be hardly 200,000, roughly.
+- [6] (tradehunter458|ct98vduKbSc) SL, if you look from here, take this, it comes out to 19 points.
+- [6] (tradehunter458|a6vWQAtv05E) Oh, you took the entry in the running candle, so how did the SL get hit?
+- [6] (BeingTraderOfficial|_qEEIWK-sH4) So when the market started moving back from there, we hit our trailing stop loss, through which I was able to make a profit of around 9 thousand.
+- [6] (tradehunter458|2xZpEqFMIG0) We took this trade, our SL was here, it went to 1: 1 and then reversed.
+- [6] (learnwithmishan|ckByCLJowCc) So, since our breakout has failed here, it will take away our stop loss.
+- [6] (unknown|LKQ_Hl4KjQU) So you can see that in indecision candles, your SL hits the most.
+- [6] (tradehunter458|ZS_is-niW-w) You apply the 921 strategy to your chart , but whenever the market is sideways, every time a crossover forms there, you feel like you should enter a trade, but your stop loss gets hit.
+- [6] (tradehunter458|K96i_UFh6ls) The SL went to 6:25 for crude oil.
+- [6] (SEBIRegisteredNanditaRai|EpieN3MtfPs) Strict stop loss, meaning this is a good support zone.
+- [6] (wisetrader2020|7Xfk6lOCy6g) Or just take them for tomorrow's Monday expiry, you have to keep some hedge.
+- [6] (wisetrader2020|J71Fg2dXpd8) There is a hedge on both sides, right, so that is discipline, it is a given.
+- [6] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) You might get a scalp move, trail your stop loss to your cost, right?
+- [6] (abhayvarn|QzxhEYie3SA) So whose is whose here, if we see below till 4580, then whose SL has been eaten, that is, who has exited, then in case one, your SL was 4580, then what would have been their SL, then not in case two, case two is 4500, 4570, right.
+- [6] (thetraderoomsss|DsZ0mYyQXec) Master Scalping || How to work on small Stop loss || ~ Mayank Raj | thetraderoomsss
+- [6] (learntradingwithkb|MNs1lWeI7qo) See, if anyone takes a trade in Bank Nifty, they can keep a stop loss of 261 .
+- [6] (POWEROFSTOCKSBySubasish|cWgvum3ubus) if someone says that buying a premium of Rs.200 and he has put SL of Rs 20 inside the option chances are very high that it will hit stop loss and then go upwards because the volatility of Rs 200 can go up and down so fast So if you are buying a premium of Rs.200, 300 then your minimum stop loss should be Rs.40 to Rs.50.
+- [6] (abhayvarn|QzxhEYie3SA) Now if 4655 is reached, then the trailing stop loss of some may be 4650, of others.
+- [6] (tradehunter458|UEvGNVnu2p0) So, our first fresh short entry was here, with a stop loss that was likely not very large at all—just 6, 7, or 8 points —and I assume we could have closed the target around here.
+- [6] (BeingTraderOfficial|R3TxjjWamdo) So it is better that you take a 10- point stop loss, and if you are getting a 15, 20, 25, or 30-point target, you will still be able to survive in a market like this.
+- [6] (tradehunter458|37NPjXISkxE) Place the stop loss at the high of this green candle.
+- [6] (Trader_camohit|WAPkYJuh7ds) Keeping the stop loss below that same candle.
+- [6] (tradehunter458|QsnTiXqSiK0) Your short entry will be here, the stop loss will be exactly at the high of this swing point, and a 1: 1 target is currently running.
+- [6] (NiftyLivewithVivek|Mb5O0Ce9Buc) Then our SL has gone to 1800 three times so far.
+- [6] (SEBIRegisteredNanditaRai|eKtRpP6Ma7s) So, in my opinion, you can book here if you want, or trail your stop loss to 7850.
+- [6] (wisetrader2020|InyUgqdsWLU) Now, the thing here is that gold can act as a hedge for Ethereum, because look, if we see April, the last to last FOMC, Ethereum fell 6%—I am talking about 24 hours—and in those 24 hours, gold rose more than 3%.
+- [6] (learnwithmishan|eVUTRnRSG_E) When it hits the stop loss at 0.5, I will have one stop loss and a second entry.
+- [6] (TradeWithVikas29|9wBDNvxuDSU) | Always follow risk management By Trade With Vikas | TradeWithVikas29
+- [6] (hiteshnanwanilive|Jo9VcKGixuA) Those who still want to try, when it crosses 570, try with an SL of 30-40 points.
+- [6] (tradehunter458|RacnRdfRf7A) So look, if you had a 300-point SL—I saw this later—if you had a 300-point SL, the SL wouldn't have been hit.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) Since the OTM delta is quite low, you don't need to take a stop loss on that.
+- [6] (tradehunter458|-1YhL0at8Os) The SL was only 300 points, then it went to 1, the zone also broke, it was sustaining above it, and all the part three criteria were okay.
+- [6] (learnwithmishan|WFnaZeE_onU) Our current capital is 75,000; if the stop loss hits here, the capital will become 73,700, so it's no problem, okay ?
+- [6] (wisetrader2020|VMjRL_Hfus4) So, put writing plus hedge is the best trade for the next two weeks.
+- [6] (wisetrader2020|R8RYpRh_KCw) My Nifty 50 should be hedged; hedging should always be done.
+- [6] (learnwithmishan|KMsQbJihiBM) So as soon as 11:30 hit at the 186 level, because we come to the market at 11:30, I made an entry at exactly 186, set a 10-point stop loss, and a 25-point target.
+- [6] (tradehunter458|IpG2maYjf8s) My SL keeps hitting when I trade the 921 EMA pullback, what should I do, sir?
+- [6] (wisetrader2020|QvbTSnyZLXw) Now I need to buy $ 40 worth of hedge, so 160.
+- [6] (SEBIRegisteredNanditaRai|JiTC64R8BdM) Up until now, I mean...Ma'am, I didn't set a stop loss in the morning, but I've kept it at 23 now.
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) The stop loss we will have to give is a bit large if you have bought this call at 94 or 95.
+- [6] (wisetrader2020|btFoAzsEKio) Only those who conduct poll results understand the value of hedging.
+- [6] (SEBIRegisteredNanditaRai|SpcLTBzjqY0) Only and only, right, I would give a stop loss of ₹ 5-6 if I gave the trade now .
+- [6] (tradehunter458|Yr4pHES8jAA) So if my stop loss is 98 points, I will keep the target at 200 points.
+- [6] (hiteshnanwanilive|In14ERnnekE) Sorry, if you bought at 85-86, you have to give a 12, 13, 14 point stop loss down to 72.
+- [6] (wisetrader2020|GaEFNjy_Q1A) Suppose a 10%move comes in the opposite direction, then your 20,000 could even make 2 lakhs, which is the hedge.
+- [6] (unknown|3FmcM_ZOe2Q) stop loss within a 24-hour period but if
+- [6] (tradehunter458|DghFKgtyr-M) The SL hit on the buy signal just now, 120 pips.
+- [6] (tradehunter458|GVE2REcDuao) My SL hit on the 5-minute Gold sell trade; please explain why, was the trade okay?
+- [6] (wisetrader2020|CuZrd9Fuw_Y) We can place a stop loss below 25, thinking that if there's a big rally towards 2200, I'll save my 25 point premium.
+- [6] (TRADINGCAFEINDIA|FumVElDncCc) This is the base candle where I will move my trailing stop loss to now.
+- [6] (TRADINGCAFEINDIA|dgRvzOM4vVI) So, the base of the strong candle should be our trailing SL .
+- [6] (ThetaGainers|cq-LP4K2AHU) systematic straddle we learned, its SL
+- [6] (tradehunter458|bmMcFV0Z_UA) This week, a few trades were formed with the Golden BTC 921 strategy on the correct logic, but it hit the SL , and then I added Supertrend confirmation to the strategy, so the strategy's accuracy increased by another 5-10%.
+- [6] (SEBIRegisteredNanditaRai|cndYujjYHVg) So, trade with confirmation and disciplined risk management.
+- [6] (learntradingwithkb|I0dlJuVnEfM) Stop loss will be whatever the break out or breakdown candle is.
+- [6] (thetraderoomsss|8MHoWYIX1f4) Stop loss will be above previous candle high minute.
+- [6] (thetraderoomsss|8MHoWYIX1f4) Stop loss Targetal areas important% pullback same candle stops But market is selling or is selling.
+- [6] (SEBIRegisteredNanditaRai|Ilb_KVmPncA) Those safe traders who want to exit, those who want to take the risk, well, the stop loss is 24700.
+- [6] (ThetaGainers|8OP3yrSsGoI) ho trade because if you pay here a In this way, suppose there is a stock worth ₹ 600 and you Here at the bottom it is about 25 If you are taking ₹10 or some SL here then You can get double or triple that here.
+- [6] (ThetaGainers|3R270FzJJSI) Same 99 is charged here overall profit is 168 It's been around for like the last three years Ok here you will see your MDD That's around 41 and 1:1 Probe of that is profit ratio profit End loss ratio is 1:1 3000 max loss Because you have set it for 14 days streak and 8 day losing streak This simple non-directional setup There is no better profitability Profitability will always be winning.
+- [6] (Trader_camohit|WAPkYJuh7ds) We will keep the stop loss below the candle.
+- [6] (unknown|8dRTdrpIJaw) will automatically come when will your stop loss of 20% be triggered on these shares and when will your base
+- [6] (tradehunter458|dj_NY-A-9lU) Took an entry on Friday at 6:45 but my SL got hit.
+- [6] (SEBIRegisteredNanditaRai|dlr5xdEJnvU) Take it by hedging, it's expiry.
+- [6] (tradehunter458|0FtHxKUctaQ) Right, the spike that came at 7:05, your SL must have been hit within that.
+- [6] (tradehunter458|3ZHPC_AN8qQ) The entry was at 7:25, which just hit its SL.
+- [6] (wisetrader2020|J71Fg2dXpd8) Put writing + hedge, put writing plus hedge is the logical trade.
+- [6] (learntradingwithkb|3aOE3cXMTcc) Stop loss will be the low of the inside bar candle which is the candle.
+- [6] (learntradingwithkb|3aOE3cXMTcc) Then set your stop loss at least to 10 to 12 points.
+- [6] (TradingwithGroww|YvbX_85OtTw) So when I hit a drawdown, when my capital comes down from ₹100 to 99, 98, 97, 91, 90, I'm still not that disturbed because I already accounted that for upfront while sizing my position.
+- [6] (Trader_camohit|Rk3NvLa5Jnc) Similarly, if it goes to 120, you must immediately bring your stop loss to 110.
+- [6] (tradehunter458|cCGLmoO7sio) On the 2:00 o'clock BTC crossover, the stop loss will be at 6 hours.
+- [6] (wisetrader2020|AhHe6zwG52k) This is my main trade for the hedge, I have kept the ratio at 75:25.
+- [6] (abhayvarn|B_enhAqLHuQ) With stop loss of Rs 280 we can take risk once if the market opens above Rs 320-330.
+- [6] (traddervvipul|JG9V3fBY4os) Was struggling with stop loss discipline but slowly I developed the help of your very good.
+- [6] (ShankysTrading|ZMx2Cc3eTlc) you can go for that you know good Nina Mina strategies come like you can say that the buying will be good selling will be good okay so here the SL hunting okay and from Monday to Friday so Monday the timing is you can say that in the morning 6:00 a.m.
+- [6] (SEBIRegisteredNanditaRai|Fst5u92yOrA) Suppose you have bought a 24400 PE, then you can hedge it by selling the 24350 or 300 put options.
+- [6] (learnwithmishan|ArhqHDkUZxM) So the exit reason could be SL hit or C2C SL hit.
+- [6] (SEBIRegisteredNanditaRai|1RAJU9vgXHY) You can plan for the next expiry from here with a very small stop loss because this is a very hurdle zone.
+- [6] (Trader_camohit|8yTWUpV9Y68) You have to place your stop loss at the high of this candle, the second candle, friends.
+- [6] (tradehunter458|T0a_LaGqdSk) Yes, after 1: 1, if the SL hits, our trade becomes risk-free.
+- [6] (SEBIRegisteredNanditaRai|9V8wFEVRdYo) Until now, I mean...Ma'am, I didn't set an SL in the morning, but I have kept it at 23 now.
+- [6] (tradehunter458|DrlV8sQDLKA) Two big candles were formed, that’s where your SL must have hit.
+- [6] (wisetrader2020|3kZ8ylktIIg) Step two is call writing plus hedge.
+- [6] (tradehunter458|Op4w8wJYcXg) So now, even if it takes rejection and touches the 200 EMA, sorry, the 21 EMA again...Even if it hits the stop loss, nothing will be lost from our side.
+- [6] (NiftyLivewithVivek|NqWpNEkoMEE) Then on the next day, the 15th, and yesterday as well, I had an SL hit.
+- [6] (tradehunter458|1U6hv-In9z4) You have invested $ 120 there, within which if you trade, your SL is $ 1 and my risk-to-reward ratio there is 1: 2.
+- [6] (tradehunter458|PYy512CDpcU) Sir, actually our entry point was at 3383, if you can take an extra load of 20-30 points then you can, because the stop loss won't change, Sitaram Tejas.
+- [6] (tradehunter458|SYrRB6AYO6E) My SL got hit in Solana at 5:15.
+- [6] (tradehunter458|1U6hv-In9z4) So I realize there that if my total stop loss is coming out to be 12 to 13 points.
+- [6] (tradehunter458|3xZiR7f7H_E) The SL at 11:11:30 shouldn't have gone.
+- [6] (learnwithmishan|Pf-mexnKWns) The stop loss is now only five points, and I will hold until the same 25-point target.
+- [6] (unknown|1UZ-_nwjSDY) breakouts and your SL was small.
+- [6] (TradingwithGroww|Vs3wSCv4gi8) You can aspire to have as much return as you possible and you can control the risk through diversification through non-correlation and through hedging and you can achieve good results and uh uh that's for my side.
+- [6] (ThetaGainers|Vq-zpuRUJXY) went away and after that in this area now Premiums have become so low that you have The one which has SL of 25 is smaller and the other one which is spike means let me tell you that your Any ₹10 premium you have sold If you invest a premium of Rs 25 then *The means around ₹1 everything has a profitable cycle Look at this, it has made huge profits.
+- [6] (unknown|1UZ-_nwjSDY) should fear breaking risk management.
+- [6] (learntradingwithkb|U9T_wKKVyQ4) Why do I stop trading after just 1 Stoploss hit?
+- [6] (SEBIRegisteredNanditaRai|4Bd0RTg2PPk) So, for those holding Bank Nifty, brother, trail your stop loss to cost, trail it around the cost, because the structure feels like there is no momentum at all.
+- [6] (THEOPTIONSCHOOLofficial|KSSAuMbrp7c) So, if you have seen that, "Okay, how a monthly 1 lakh rupees what kind of capital is required to make a monthly 1 lakh rupees." I think we have done that video for all super smart hedge members.
+- [6] (tradehunter458|O_Ki908OHww) You can't set such a small stop loss because there is a large candle here.
+- [6] (SEBIRegisteredNanditaRai|AOXTMnxOhVI) Since it was monthly expiry, the premium was high, so that's why the SL was hit first.
+- [6] (unknown|0HRbnA4aYnk) if a 10% drawdown hits me psychologically and I have to withdraw
+- [6] (THEOPTIONSCHOOLofficial|Lsoc04wqNTw) We don't need to predict the market direction, we just need to discipline the hedge.
+- [6] (abhayvarn|QzxhEYie3SA) Stock future's stop loss is between 1 to 5 and what is its stop loss at 10 to 20 and future's stop loss is at 1 is ok and invest only one lot if you are working in it then if you have that much capital if option If your capital is up to 5 lakhs, then how much do you have to invest?
+- [6] (learntradingwithkb|cCBYsVKiDtA) So, it will make a difference to those people who hedge by using calendar spread in option buying or by using calendar spread in option selling.
+- [6] (Quantsapp|KA3XTUpC8hQ) So we can have a quick look like on 16,000 onwards that is my level where my maximum profit is roughly around 5000 we are making on the profit whereas on the downside my losses are starting like my max loss starts when the underlying reaches are bought leg level which is 15,850.
+- [6] (tradehunter458|KeURDssd52k) You are saying to keep a 7 to 12-point SL, but if the swing high-low is more than that, then we shouldn't keep it above the maximum, right?
+- [6] (Trader_camohit|a37XCkBVce4) Your entry will be at this level, which is 252, and if you put a 10-point stop loss below, then your stop loss is around 42 .
+- [6] (tradehunter458|OIJ47AX2RxY) Took a sell-side trade last night, set a $ 5.5 SL.
+- [6] (NiftyLivewithVivek|MEAYuyy9z7Q) This means if we see it close to 3400 or even above 3000, we should trail our SL .
+- [6] (wisetrader2020|KM3zWsZWBeE) Yes, we don't compromise on discipline regarding hedging and other things.
+- [6] (tradehunter458|_xeVnwH8SRo) Your 200-point stop loss was hit, but what about the targets you got after that?
+- [6] (TradingwithGroww|PhvkL2LR0Sg) When you're buying something for 100 rupees and putting a stop loss at 50 rupees, the reward cannot be like even 50 rupees reward is not good in an option buying because you option buying you are not going to get 50% accuracy.
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) So, in this way, if the market hits your SL, you will lose around ₹ 10.
+- [6] (unknown|HhP-NV-Ea9A) should always have a drawdown of 10-20
+- [6] (tradehunter458|cA8a43df1Oc) Your SL was 11 points, and it gave a risk-to-reward ratio of up to 1:15 in Ethereum.
+- [6] (tradehunter458|MZOBeudqjZ4) Swapnal Mamne, I booked 300 points in the news today with a 20-pips SL, making $ 30 at 0.01.
+- [6] (tradehunter458|R2Z8-RkPEMo) Then whatever stop loss comes out—sometimes it will be 10, sometimes 13, sometimes five, sometimes 11—you have to respect whatever that is.
+- [6] (SEBIRegisteredNanditaRai|Iu85Wpx-8cY) You can maintain a strict stop loss of 2400 for MCX, and for intraday or short-term planning, I think you should wait for now.
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) So imagine that if I place the order of 10,000 quantity here, then I have two chances, I can put SL or I will put SL at a level that if 42,800 comes, I will remove it.
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) Yes, you people are told that SL should be put in the system so that your psychology is not intact.
+- [6] (thetraderoomsss|1qvDjEFpHiE) The stop loss for people on the same candle is going to be here.
+- [6] (tradehunter458|9SntpqvACig) You have to set the stop loss according to the candle, brother.
+- [6] (tradehunter458|9SntpqvACig) With a 150-point SL, BTC is offering a 1:10 target.
+- [6] (tradehunter458|IlGpE9XQIL0) Yashraj bhai, when it hits 1: 1, trail your stop loss a bit or take out half the quantity.
+- [6] (iofshindi|K3m5-9r5f4k) Well, let me tell you, look, I do a little hedging along with options, but I have just transferred my entire fund to the crypto market because you know that there was a good momentum in the market.
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) there can be logical stop loss You will get a good momentum.
+- [6] (wisetrader2020|CpCrZQNQQwU) You don't get 10x in gold, yes, that happened yesterday, those were hedged options, that's different, but if the main trade goes up 2-3 x, get out.
+- [6] (tradehunter458|0_DUt-LrrMg) You must not have placed the SL, brother, So keep the target here, brother, at 89.66.
+- [6] (tradehunter458|4oBUatsKGSQ) This red candle, place the SL above its high.
+- [6] (Trader_camohit|JJyYROaVCZQ) We have to take an entry from its high and place the stop loss below that same candle.
+- [6] (wisetrader2020|CpCrZQNQQwU) We could buy 40 or 20, but for ease of calculation, let's buy this and hedge with 1960.
+- [6] (unknown|UNwZ-0kh3p8) stop loss that's basically momentum
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) So in this condition, if you have an SL of 10 points, I am assuming that you also have a target of 30 points.
+- [6] (intradayartist|C4LFzRKMmFs) My plan now is that the stop losses for all these sellers sitting near the previous day’s high are above this candle.
+- [6] (wisetrader2020|4sLhVZIjrlA) Prabhveer Singh, just do it, go hedged long with a target of 82.
+- [6] (SEBIRegisteredNanditaRai|aDMez3G2RcQ) Meaning, we might have to maintain an SL up to the 8:30 zone, right?
+- [6] (tradehunter458|YQqHWjURWFg) My SL hit in Gold at 11:40 and 12:20.
+- [6] (tradehunter458|Y0UpfYOl1Do) So if you look at this SL, it's coming out to be 11 points.
+- [6] (wisetrader2020|4sLhVZIjrlA) One call , one put, 75-80%of the money on the side where you have conviction—if it might fall, then put side; if it might rise, then call side—and hedge with 20%of the money.
+- [6] (SEBIRegisteredNanditaRai|4swVu3cxvIY) There is only knowledge, discipline, and risk management.
+- [6] (tradehunter458|4tHKs339GNg) The entry at 7:05 is perfect, place a stop loss and sit.
+- [6] (tradehunter458|diqnoxNvowE) The second entry you had was here, at the high of this green candle, and you could set the stop loss at the low.
+- [6] (learnwithmishan|WIz3ClfdHRw) The target here was 165, with a 10-point stop loss, as we always set.
+- [6] (tradehunter458|4tHKs339GNg) When I went to 1: 1, if you could have trailed, you could have avoided the SL increase.
+- [6] (SEBIRegisteredNanditaRai|9qgE8qofBz4) Strict stop loss, meaning there is a small breakout.
+- [6] (abhayvarn|QzxhEYie3SA) We have got the buy done, okay, we have given its range, we have given this target till 270, 296, 356 and 380, which means is your same target of 50 to 60 here and see the stop loss, we have given the entry of 235, from late it means 214.
+- [6] (BeingTraderOfficial|aFILv7ZTsbM) The fun part is, guys, that if you trade with a small stop loss, even a tiny movement gives you a 1: 2 ratio that the market has already provided.
+- [6] (learnwithmishan|McLiCU39xqk) So, I will keep the stop loss at five points, meaning I will keep a risk of 650, and after that, I am going to hold it for a profit of 2500, sorry, 3000.
+- [6] (tradehunter458|MZOBeudqjZ4) This pullback, the low break of the pullback, and if you look at the stop loss, it's 700 points.
+- [6] (SEBIRegisteredNanditaRai|aDMez3G2RcQ) Well, momentum did come, like a reversal happened, but Look, the max SL I had set didn't even get hit, and a recovery came.
+- [6] (Quantsapp|V7enEGEjRgg) So, the next two candles will either be my stop loss or my target.
+- [6] (abhayvarn|QzxhEYie3SA) The loss that occurs is if the stoploss is between 10 to 30, then its target is bigger and the stop loss is bigger, so we keep our equity at 70 to minimize the risk.
+- [6] (TradingwithGroww|I16k08qxGyc) so when I ran this strategy it could it has given me 4.7 lakhs of profits after slippages and everything so from 2017 to 2022 if we started training live then if you could see from 2019 to 20 everything has changed so 2019 to 20 Monday to Friday except Tuesday 25 stop loss is good on Tuesdays we only use 50 stop loss so Monday to Friday say suppose I've entered at 9 20.
+- [6] (TradingwithGroww|Rzae3gyhpwc) To hedge those, I'd buy options between 3 months and six months.
+- [6] (BeingTraderOfficial|WWYOjm_8br8) Where previously you might get a stop loss of 50 points, here you might get a stop loss of 10 or 15 points—meaning you could get a stop loss up to four times smaller, and if the stop losses are lower, the targets will automatically increase.
+- [6] (tradehunter458|eZBhA9rVUl4) SL hit in Gold at 7:10 on 5- minute Oanda.
+- [6] (tradehunter458|2I5Rixw8IoY) The stop loss might be a bit large, but the trade will also be significant with the trend line breakout and zone breakout here.
+- [6] (learntradingwithkb|H7uwZJv2EPw) So, as the market touches the 5 EMA and reverses, you simply take a call or put , or you can set a stop loss at your 5 EMA and hold off on exiting your trade until the market breaks the 5 EMA.
+- [6] (wisetrader2020|5YQIC_WKVlA) Sir, is selling stop loss at ATM right for options?
+- [6] (Trader_camohit|UkYz4fU2UR0) So, if you keep a minimum of 40 points, then this level will be your stop loss.
+- [6] (Trader_camohit|0uibfCGzR-I) So, as soon as the market moves above this candle, you quietly take the trade by keeping the low of this candle as your stop loss.
+- [6] (tradehunter458|YV3L0jWT2jc) See you tomorrow morning at 10:00, we will continue, I will show you what happened, whether the stop loss was hit or the target, both are possibilities.
+- [6] (TRADINGCAFEINDIA|dIFgz6aWkjw) One Candle StopLoss Strategy  | TRADINGCAFEINDIA
+- [6] (tradehunter458|2OjPq3tjLB8) Supreet Chaurasia brother, for the 6:10 PM entry on Gold, where is the pullback SL?
+- [6] (tradehunter458|5k9nCm5D1fg) That will be a huge stop loss, that big candle.
+- [6] (hiteshnanwanilive|In14ERnnekE) Where it is, you can try to buy with a 10-point stop loss.
+- [6] (tradehunter458|5k9nCm5D1fg) Your SL was 270, and you got a target of 300-350, but we came live a bit late, and by then, the move had already slipped from your hands.
+- [6] (tradehunter458|NN7D3_cNWc8) Take entry as per US business software and order book, then according to risk to reward ratio 1: 1, when the price comes, place the stop loss at the entry price or wherever it is.
+- [6] (tradehunter458|2OjPq3tjLB8) Right where the candle just opened, and I'll tell you what your stop loss will be.
+- [6] (tradehunter458|beawqUGVwJ4) The stop loss was this small, 0.25, almost 1: 3.
+- [6] (tradehunter458|Lozv96_k5Q8) Whoever didn't wait for the candle closing here, their SL got hit here.
+- [6] (tradehunter458|diqnoxNvowE) Once it hits 1: 1, then trail the stop loss.
+- [6] (learnwithmishan|G1r-IWXxBH8) We made an entry here at 230 earlier, but the stop loss was hit after a 10-point target.
+- [6] (THEOPTIONSCHOOLofficial|IZkuMefHPqE) So, do using week weekly positions as a hedge sometimes may not be very advisable because you're going to lose lot of money on weekly positions and decay in weekly positions will be similar to your monthly positions.
+- [6] (SEBIRegisteredNanditaRai|ObBuHPHZOaA) The stop loss will be below this, There is VWAP support as well.
+- [6] (tradehunter458|5t-817FDUCs) Sell is at 68, should I shift the SL to 65?
+- [6] (wisetrader2020|aAoP7rp8_pY) There's so much profit being made on puts for hedging, so I'll buy 10%calls, man.
+- [6] (unknown|OVzeSPjJ7Ig) sizing and max loss discipline matters
+- [6] (tradehunter458|2OwDxu5kWuo) Then keep the SL at 1 : 0.5, that would be better at that time.
+- [6] (tradehunter458|dHQrzJ40afo) Trail the stop loss to 1: 1 if you want.
+- [6] (tradehunter458|5t0j3WyJT1M) Sell from 3970, with a 15-point stop loss.
+- [6] (tradehunter458|NwHyouTzth4) You'll need to enter a 12-point SL in gold.
+- [6] (tradehunter458|5t0j3WyJT1M) You have to keep it at the swing low, brother, but if you put the SL at the swing low here, the SL was going to be 550 points.
+- [6] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) Market 6% then growth of 28% then drawdown of 17%
+- [6] (Trader_camohit|NK3uuCy8CDE) Whenever the low of this red candle is broken, and I will keep the stop loss just above it.
+- [6] (tradehunter458|dj_NY-A-9lU) We can enter above the high of the pull back, but again, it comes down to the stop loss, so considering a 0.4 stop loss, you can buy here above this pull back high.
+- [6] (BeingTraderOfficial|LjKQ9qfmLUU) The target is the same as the market went up from here, approximately 190 points, and even after the stop loss is cut, let's assume where you are sitting .
+- [6] (ThetaGainers|9IodHBgG8Z8) You have to do it when, like now, its max loss is 15,000.
+- [6] (POWEROFSTOCKSBySubasish|2W-6McHQ2W4) Then we can plan over here for buying stop loss should be below this 550
+- [6] (SEBIRegisteredNanditaRai|HILz4SaM07Q) This is a sell-on-rise structure with a strict stop loss at 23386.
+- [6] (tradehunter458|65OP77QgWy4) So now, if I place the stop loss near the 21 EMA and set a trade with a 1: 2 reward ratio there, I would like to show you what happens.
+- [6] (Quantsapp|KA3XTUpC8hQ) So whenever Nifty comes around it our max loss is going to start as on the expiry date.
+- [6] (abhayvarn|67JR3nyMUtM) There will be a 7 minute video in which we will cover its entire fundamentals, how far its EPS can go, where its target can be, where its stop loss can be, then please do tell by commenting and we will discuss it completely .
+- [6] (intradayartist|W7XHRtyHm_E) Sellers were invited repeatedly, and finally, this big candle triggered all the sellers ' stop losses.
+- [6] (unknown|TEIgoHya9CU) let's roughly assume that my risk in selling will be when my stop loss is cut at 400 or 469, then my
+- [6] (THEOPTIONSCHOOLofficial|_OYZ6C6br9I) So, if I'm shifting my call by 100 points, now my max loss on the downside is getting reduced to only 7,000.
+- [6] (BeingTraderOfficial|-Q3UxyXQqMg) bearish view options strategies | call spread strategy | no loss option strategy | hedging strategy | BeingTraderOfficial
+- [6] (tradehunter458|diqnoxNvowE) So, when it touches the target 1 at 1: 1, we should trail our stop loss to our entry price.
+- [6] (hiteshnanwanilive|VE2o3FaJaJE) Target 10.12 point stop loss 10 point profit 209 209.45 Four.
+- [6] (ThetaGainers|MBwcFpVTgJg) Okay, if the market falls from here then its The price has become Rs 390 and its SL has arrived fine.
+- [6] (SEBIRegisteredNanditaRai|ZC2LtMERwJg) Still, if you have taken it, then 8400 is the stop loss and at this zone Absorption has formed here at this zone I personally find it a bit, 24000, I find it difficult for 24000 to break.
+- [6] (wisetrader2020|VMjRL_Hfus4) So, the market is calm right now, so put writing plus hedges should be relatively easy, and definitely keep an eye on gold.
+- [6] (SEBIRegisteredNanditaRai|Dw3pqRj-QUY) If you want to place a stop loss for intraday right now, you can place it at 622.
+- [6] (wisetrader2020|ObqRjkpxY0U) To reduce hedging costs, use closer expiry.
+- [6] (Trader_camohit|NK3uuCy8CDE) You have to follow this strategy such that if your put strategy is running, either it will hit the stop loss or the 1: 4 target.
+- [6] (TradingwithGroww|PhvkL2LR0Sg) So, if you are willing to accept 10,000 loss, do not take trade for like 50,000 rupees and put a 20% stop loss where in you get stopped out at 10,000 loss.
+- [6] (Quantsapp|N-X_1ZFkI2w) Since option open interest here tells us where the writers 'levels are placed, it is comparatively easier to find out how we can place a stop loss or a target, especially since we have chosen the Nifty index; it is very simple and we have discussed this in many videos.
+- [6] (tradehunter458|K96i_UFh6ls) The SL at 8:50 850 850 8:50 was wrong, brother.
+- [6] (tradehunter458|XadwN10WIUI) You will place the SL based on price action.
+- [6] (learnwithmishan|WHewiye9Zn4) You had a 10-point stop loss before placing this trade, right?
+- [6] (learnwithmishan|WFnaZeE_onU) So, here we have made our entry with two lots, and as always, we will keep a 10- point stop loss and a 25-point target here.
+- [6] (tradehunter458|2buPQZAPoMw) So if I am trading one lot with a 7-point stop loss, how much am I getting there?
+- [6] (iofshindi|QYUdg0seZ2A) Psychology, risk management, and multiple strategies, okay?
+- [6] (NiftyLivewithVivek|OXbuTa42rn0) We will keep our SL up to this candle and keep our target double of this.
+- [6] (abhayvarn|QzxhEYie3SA) Trailing stop loss is 4620, it can be 46 for someone, okay now how can anyone have less than this, okay if it has increased so much then no one will have less than this, okay then this is your logic, see now as if it has increased so much.
+- [6] (tradehunter458|IsY69ytNPDg) The SL for our Bitcoin trade has hit, and now a trend line has formed, showing a breakout.
+- [6] (Quantsapp|15nQa2ncaKE) Meaning your entry is at support one with a five to ten point stop loss.
+- [6] (ThetaGainers|6j9aagTNFJc) Used to follow the trend and Used to let the winners run till the last so that What would have happened if his SL was a In some stock he took their 2-4 but The one who was going to give gave it to them at Rs 50.
+- [6] (tradehunter458|diqnoxNvowE) So if a small trade forms with a 5-point SL and 10-point target, we can try.
+- [6] (BeingTraderOfficial|RYa1OcvpCbM) pure hedging option selling strategy || monthly option strategy || zero loss hedging strategy | BeingTraderOfficial
+- [6] (TradingwithGroww|PhvkL2LR0Sg) Theoretically, you can say I can buy at 100 rupees, I can keep a stop loss at 80 rupees, or I can keep a stop loss at 50 rupees, I can get out.
+- [6] (ThetaGainers|MBwcFpVTgJg) whole sleep don't worry Ok now we have reached the market Here is 47500 in hoagie center, ok now this Its premium at the place 300 Its premium also 300 ok now let me ask you back ok if the market falls from here These still have the 3030 SL installed.
+- [6] (Trader_camohit|BZIXaYthx4w) The second or third candle will give you the stop loss.
+- [6] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) Whenever you are doing back test always keep 15% extra for drawdown
+- [6] (TRADINGCAFEINDIA|Hw453XIVv3I) So, I will first put this initial stop loss in the system, and since I have seen losses of 80,000, I will only try to exit the trade once I see larger profits.
+- [6] (intradayartist|6ss23WXNrOA) They took their stop losses on this candle too.
+- [6] (learnwithmishan|AHF5xhr8KqY) So as soon as it tapped the 108 level, if I show you, the stop loss was 15 points.
+- [6] (Trader_camohit|IEE9PA1Qb5U) So here, your SL will be hit immediately on this candle because your stop loss is going to be right at its high.
+- [6] (tradehunter458|18IBLsQw7tA) Two big candles were formed; that must be where your SL got hit.
+- [6] (learntradingwithkb|9qZ3gimEQpY) Today you took stop loss on quantity at 350 and that stop loss goes beyond your risk capacity and what happens after that, you took 350.
+- [6] (Quantsapp|Mxac7_3GRtw) Some people will put the stop loss above the candle.
+- [6] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) Then make sure that it can also give you drawdown of 20 to 30%
+- [6] (thetraderoomsss|2lOftPcOLx8) The slot or enter B slot total stop loss $8,500 position slot or Sorry.
+- [6] (wisetrader2020|dG5J9SB0ftg) There, I will share all the rules, discipline, hedging, capital allocation, risk management—everything—all rules, discipline, and daily updates will be in that group.
+- [6] (learnwithmishan|A9OlMVVHx4c) So, if I see a 1000 point stop loss here.
+- [6] (thetraderoomsss|2lOftPcOLx8) US resistance zone finally previous day high trade system stop loss.
+- [6] (hiteshnanwanilive|OoOvsQUy4NI) Those who cannot take a 20-point stop loss should take a 20-point target and exit.
+- [6] (abhayvarn|QzxhEYie3SA) The target to buy is 103, 105, 109 and 117, so this target is your swing target and this is our intraday target and its stop loss is 99.
+- [6] (tradehunter458|NB7-u9t8CHs) The long trade has been triggered for a while now, it’s above 1: 1, move your stop loss to your entry price.
+- [6] (tradehunter458|d-x0gmlrsK0) Was place sir, I took a trade from 9:10 to 12:00 in the night, its SL was hit.
+- [6] (learntradingwithkb|-SiGPRE6x7k) Was it over-leveraging, revenge trading, lack of stop-loss, or poor risk management?
+- [6] (tradehunter458|2xZpEqFMIG0) The stop loss would have hit here by 8:30 points.
+- [6] (tradehunter458|2xZpEqFMIG0) The stop loss would have hit at 5:15 here, yes.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) So, when we hedge around 100 or 150 points, such a big loss cannot happen.
+- [6] (tradehunter458|L6w1_oUXNFk) The SL hit at 6:25 in Crude Oil .
+- [6] (tradehunter458|18IBLsQw7tA) When it reaches 1: 1, you must bring the stop loss below the entry price because a retracement has already happened.
+- [6] (learnwithmishan|ZJVz8yN3l_Q) That’s not even a small profit if you see that someone who captures 100 points , also sets a 50-point stop loss, so it ends up being 1: 2.
+- [6] (tradehunter458|2xZpEqFMIG0) Sir, I took an entry on the Gold candle, but the SL got hit.
+- [6] (BeingTraderOfficial|AHPoiOYJ9uE) With a small stop loss, you will already get better risk-reward ratios, and what are the results of this trade?
+- [6] (wisetrader2020|YlvMuNueCno) The public has placed a stop loss below this support.
+- [6] (tradehunter458|Lozv96_k5Q8) Wherever you enter, place the stop loss at the 21 EMA.
+- [6] (wisetrader2020|7Xfk6lOCy6g) We can tell that there must have been large stop losses by looking at the daily volume; now look at this candle, it is large, but look at the volume, it's a Friday candle, a big candle.
+- [6] (Trader_camohit|BZIXaYthx4w) You can see this candle closed and it immediately hit your stop loss.
+- [6] (SEBIRegisteredNanditaRai|2zSG2oWUUpw) Then, if you ask for a stop loss, the maximum 24506 zone is the maximum, right?
+- [6] (abhayvarn|QzxhEYie3SA) We will cut the loss, it means what is the trim, our original L was 60 points, now our trailing stoploss is 4440, it is okay, if the ASL of 4440 is formed, then how much is our loss left?
+- [6] (learnwithmishan|eDJi_ZUj07o) Then one stop loss of mine will be at 25900.
+- [6] (wisetrader2020|J4ztMuynptk) That's why I went with call writing as a hedge.
+- [6] (unknown|K3FV36YHdRk) trading psychology and risk management
+- [6] (THEOPTIONSCHOOLofficial|eVn8Ml3Xwu0) Similarly, buying OTM put, again this buying of OTM put will act as a hedge in case of big fall in the market.
+- [6] (TradingwithGroww|Vs3wSCv4gi8) and uh very small stop loss 25%, whenever you buy something, keep a stop loss of 25%.
+- [6] (learntradingwithkb|FZd0qmkc4Y0) So, even though if I had kept the 50%rule, my stop loss would have been hit.
+- [6] (wisetrader2020|MfjMeKy9ZIg) The thing is, look at the max loss, it's showing 4.59 k, let's say it doesn't come down.
+- [6] (wisetrader2020|CU0eWQ8QbHA) So in that case, since you have hedged here and your call is sold here, you will have some loss in call writing.
+- [6] (abhayvarn|7gn1SFxeUDs) Our SL will be your 52800 and Buy's L will be 5250.
+- [6] (Trader_camohit|IEE9PA1Qb5U) You are getting at least a 76-point stop loss here, but once you buy, you can see here, and friends, this is also a positional setup because we are trading on a 15-minute timeframe, so you can carry this position forward.
+- [6] (Trader_camohit|bo1Nkmjm4sw) We will place our stop loss just above this and then wait for a 1: 5 target.
+- [6] (Quantsapp|INHyQiZGiEQ) The Role of Discipline in Risk Management for Trading | Stick to Your Plan | Quantsapp
+- [6] (wisetrader2020|7q_nQRKS5S0) Something like that, so it’s a hedge against the asset class, which I will show you on the screen, and we will analyze the weekly candles a bit with you all.
+- [6] (wisetrader2020|7q_nQRKS5S0) We will buy that and hedge it by buying the 4470 call option.
+- [6] (tradehunter458|37NPjXISkxE) Something like $ 30, $ 30 is booked, and even if the stop loss hits now, how much am I losing?
+- [6] (ThetaGainers|CsHhtVrsIkg) Trailing stop losses are important because sometimes you keep earning 1: 2 or 1: 1; for instance, if the SL is ₹ 20 and you earn 40, that is enough, but what happens is you miss out on those big trending days of 500, 600, or 700 points.
+- [6] (tradehunter458|X20prYFqWZo) We will place the SL below the candle.
+- [6] (wisetrader2020|b_Px-WborJU) So , regarding exiting, brother, keep your own trailing stop loss and maintain your discipline.
+- [6] (NiftyLivewithVivek|CnOzwq5smiE) We can place our SL below this candle to this point.
+- [6] (SEBIRegisteredNanditaRai|VmSXr_oWVtM) So, the momentum we were expecting, one day it dipped due to market uncertainty, but yes, touchwood, our stop loss didn't come.
+- [6] (hiteshnanwanilive|7qmBkkqNlD4) Or if you still want to sit on it, place the stop loss below 140.
+- [6] (wisetrader2020|d337LUnKNnc) Otherwise, if you want to take it here, then any 440 or 450 put option and hedge.
+- [6] (tradehunter458|37NPjXISkxE) No discipline, no risk management, nothing.
+- [6] (NiftyLivewithVivek|NbdziXkvScY) Once it clears this, I will trail my SL above the high of this candle.
+- [6] (tradehunter458|_xeVnwH8SRo) Usually, our minimum is 180 and maximum is 300, but there was no scope here, and since it is Sunday, we kept a small stop loss; it has been hit, so if you haven't exited yet, do it manually.
+- [6] (SEBIRegisteredNanditaRai|3DnAuVxtD0s) Volatility is also high and if you want to keep it, you can also keep a small SL , that is above 25,250, but according to me it should be there only.
+- [6] (tradehunter458|bmMcFV0Z_UA) Yes sir, sir, the trade you are talking about at 7:20, I was also going to take it, but the SL was more than 120 pips, so I avoided it.
+- [6] (hiteshnanwanilive|Y8XIaSkuf7w) You got the Nifty premium at 295, those who were waiting got it, and the stop loss is 275, keep it until 274.
+- [6] (tradehunter458|PYy512CDpcU) You can keep the SL above, but exit 50% of the quantity.
+- [6] (ThetaGainers|OIEE0z0nNyM) So if I ever see a dump like that, and my upper call hedge, the one that is literally giving me nothing right now, falls from 200 and hits a low of 100.
+- [6] (Trader_camohit|RBSUrwgsNfc) Your stop loss will be below that very candle.
+- [6] (tradehunter458|IbUMM06ToaM) Trail your stop loss and place it at the low of this candle now.
+- [6] (tradehunter458|YQqHWjURWFg) Where did the SL hit at 5:15, brother?
+- [6] (intradayartist|Ug98Qh0cAnw) This is called risk management; it's actually the strategy—risk management and psychology, there's no other strategy in the market.
+- [6] (learntradingwithkb|c6kSuIcWJxA) The closing at 9:42 was 43958 and my stop loss was 43882, meaning my total stop loss is 77 points.
+- [6] (hiteshnanwanilive|GoQ7aF9I6Jg) The stop loss of the put will be at the end of the momentum at the last swing.
+- [6] (learnwithmishan|ArhqHDkUZxM) Your minimum remains 10 points, and after that, you can decide what your safe SL was in this trade.
+- [6] (unknown|SszU70l_3Ew) a 2.3-point SL," then my dear, I am
+- [6] (BeingTraderOfficial|8h7Il6LQ1dw) Trading Psychology & Risk Management | BeingTraderOfficial
+- [6] (abhayvarn|QzxhEYie3SA) We had bought around 80, around 80, 70 and his stop loss was 47, okay, what was your target, 129, 148, 16, 63, and this final target went up to 390, okay, and if we show you, see high risk.
+- [6] (abhayvarn|QzxhEYie3SA) The one with 46 who got SL, if he had loss then no loss and how much profit he protected, he protected his profit, 150 pots were taken from 4450 to 4600, one house, his stop loss is getting hit here also, trailing stop loss is 150.
+- [6] (intradayartist|Y-fd-IxSwj0) We just need to keep our discipline and risk management under control.
+- [6] (wisetrader2020|_uvLH_RzOfM) So step one : 50 lots call buy, step two: hedge, right?
+- [6] (Quantsapp|N-X_1ZFkI2w) So, first, we will move towards Open Interest, where we will try to place our stop loss or target based on those levels.
+- [6] (hiteshnanwanilive|PXRy9JWwXm0) Then ...No, if you had taken my trade and followed my risk management, you wouldn’t have lost 1 lakh.
+- [6] (intradayartist|1NAgpf5gIOI) So if their stop losses are triggered here, the target could come immediately, and currently, my position is in a loss of 1100.
+- [6] (tradehunter458|TeB1a2ZNJqc) Should we move the SL to break-even after 1: 1?
+- [6] (tradehunter458|-0ri9eo0Lg4) Where should the SL be in the 5:00 trade?
+- [6] (learntradingwithkb|ULE9UGk-ntE) Target and your stop loss, whether you set it later or not, you must set the stop loss in the system, that is, if suppose I take today's example, I had bought an option on Nifty of 2222, my stop loss was 202, I bought 202 I put a stop loss of Rs.
+- [6] (BeingTraderOfficial|9TcbHH2HpgY) When you look at the points, the stop loss was 100 points in the Bank Nifty index, not in options, in the index.
+- [6] (tradehunter458|_Vb_URupqdI) What will the SL be for 0.05 lots?
+- [6] (hiteshnanwanilive|In14ERnnekE) So, check if you want to take a 300-350 point stop loss in BTC here, though this trade is also risky.
+- [6] (abhayvarn|QzxhEYie3SA) Today's high has been set by Cams, it is ok till 4675, it has reached till 4675, okay, so 4675, now let's assume someone's stop loss is 4580, in case one case one, if someone's stop loss comes to 4580, then let's see.
+- [6] (SEBIRegisteredNanditaRai|PdERFEnXz2A) This is a good support, a good SL for you to take .
+- [6] (intradayartist|1NAgpf5gIOI) This is the candle on which I sold the put option and placed a stop loss above it.
+- [6] (ThetaGainers|Vq-zpuRUJXY) ok but diversification is important This strategy of yours is giving drawdown on 23 You should try to bring something else which offset it and reduce its drawdown The systems would work only when brought to the side.
+- [6] (TRADINGCAFEINDIA|8x-3HLJu-90) Whenever a large candle forms, the base of that large candle will act as our stop loss.
+- [6] (TRADINGCAFEINDIA|8x-3HLJu-90) Whenever a continuation candle or a breakout candle forms, I can keep its base as my SL.
+- [6] (Trader_camohit|bxBjGEM72wM) Your stop loss will be below this candle right here.
+- [6] (TRADINGCAFEINDIA|ON_Og_6q48Q) what I do is look for selling opportunities in similar expiry and use far expiries as hedges.
+- [6] (learntradingwithkb|YVZfI91s62k) What happens when an option seller sells an option, he does not have to fix any target, he has to No need to fix that here When I go and book profit, he does only one thing, he just fixes his stop loss, he tells me today that if I have sold an option for ₹ 100, then its stop loss will be ₹ 100.
+- [6] (unknown|Dr9wzseMKHA) Suppose the drawdown of buy and hold was 40-45% in 2020.
+- [6] (unknown|3tXRyoidAxw) about trading psychology risk management
+- [6] (tradehunter458|1U6hv-In9z4) So if I look at this in terms of how much capital is utilized, I can say that my stop loss is going to 10%and how much is my target going?
+- [6] (SEBIRegisteredNanditaRai|ItwyYRLNJc0) So if we have to see the strict stop loss on intraday basis, then it is of 250 and if it sustains above 250 then the structure is a bit positive.
+- [6] (wisetrader2020|-IyG_oo_mdE) Whether to book profits in futures, take hedges for the next expiry, or shift to in-the-money, we'll see.
+- [6] (traddervvipul|Llysak_bKPg) Those who want to do positional buying, those who want to do intraday buying, if it crosses 20,960 on Monday, we'll place a stop loss of 20,91.
+- [6] (unknown|Dr9wzseMKHA) but you have to be willing to see a 40% drawdown then or a 50% drawdown in the market.
+- [6] (POWEROFSTOCKSBySubasish|4hi7Tik-oUY) if you think logical then Where can SL be in the sense if you are thinking that you will see the the order book order flow, and you will understand don't do this mistake, because imagine if someone has bought 50,000 quantity, 20,000 quantity, 5,000 quantity, because one or two quantity will be bought, their market will not react The bigger quantity SL or the bigger quantity order will be input.
+- [6] (BeingTraderOfficial|R37uyimnUQ4) So, as soon as this candle came today, as soon as this candle hit all the buyers 'stop losses, the market goes down as much as it went up.
+- [6] (wisetrader2020|4sLhVZIjrlA) Right, so if it drops, I'll gain 100-200 points on futures, but if it doesn't drop and rallies, I'll take a small loss on the hedged futures and options premium.
+- [6] (wisetrader2020|_uvLH_RzOfM) This strategy, whether it's 1 lakh, 3 lakhs, or 5 lakhs, is money that if—Even if it's lost ( though it won't be, because it's hedged , everything is covered, there's protection), it shouldn't impact your life.
+- [6] (SEBIRegisteredNanditaRai|4swVu3cxvIY) You can create a buy position here with a stop loss of 2000.
+- [6] (Quantsapp|IBuWNclWZQQ) The support level at the box's resistance is acting as a stop loss.
+- [6] (hiteshnanwanilive|UZd_zkUYr34) There will be a $ 300 stop loss in this; roughly, if it hits, it's acceptable, and if it bounces from here, that's also acceptable.
+- [6] (tradehunter458|Ut3JORLe2G4) You have to plot the entry at the high of the candle that crosses the EMA crossover and the stop loss at the low.
+- [6] (tradehunter458|K96i_UFh6ls) Solana , yes entry has been made in Solana, entry is at 86.38, this is stop loss of 04, end of 4 and target of 8 from there.
+- [6] (SEBIRegisteredNanditaRai|ZC2LtMERwJg) Take it by hedging; it is expiry.
+- [6] (Trader_camohit|Q2TqMvyL4-E) You have to keep a stop loss of 0.01%.
+- [6] (THEOPTIONSCHOOLofficial|5bMkOqI5WJE) You can ask your your trades, not questions about Smart Hedge, but your trades, and we answer all the queries between 4:00 to 6:00.
+- [6] (Trader_camohit|IiPNQCGgDlU) We will place our stop loss above that same red candle.
+- [6] (POWEROFSTOCKSBySubasish|a38FAGf3C7w) Yahan pe maine 300 point ka SL dala hai aur ye 3,000 point gaya hai aur revers a gaya aur 300 point ka mera SL hit ho gaya fir entry de raha hai kya main fir se buy karunga ya nahi karunga aur pehla point hai ki nahi ye jo humne trade plan kiya tha ye kahan ke liye plan किया था?
+- [6] (ThetaGainers|Gh1Ov3X-8Ww) you start doing revenge trading Yes, it happens many times that your mind Stress keeps increasing in me and this thing There is no swing in swing trading What happens in trading is that you have to You have to give only half an hour and you Decision taken, you are fixed beyond that, SL felt.
+- [6] (Quantsapp|V7enEGEjRgg) So, to protect your stop loss and trade safely , a good entry is very important, especially for scalpers.
+- [6] (tradehunter458|QsnTiXqSiK0) We could have entered here, but the stop loss is 0.42.
+- [6] (tradehunter458|2OwDxu5kWuo) Wait, okay, for the 9:45 entry, for us, this one, you can keep the SL near 91.78.
+- [6] (tradehunter458|5t0j3WyJT1M) Trail the stop loss of the remaining 50%to the entry price; if it goes up, we will book higher.
+- [6] (ThetaGainers|CsHhtVrsIkg) You have to take the trade at 12:35, and the swing behind it is your SL.
+- [6] (wisetrader2020|_uvLH_RzOfM) You did call writing and hedged it.
+- [6] (SEBIRegisteredNanditaRai|Dw3pqRj-QUY) The strict stop loss will be the 7296 zone; as long as it's above that, the structure is a bit positive in terms of value area.
+- [6] (abhayvarn|B_enhAqLHuQ) This is our level, it will be fine for us to sell and our stop loss will be 24460.
+- [6] (ThetaGainers|Qy1I8N2eKes) have to sleep Datchi is bullish with bullish sentiments The market is forming an ascending triangle Which is a bullish pattern, its break If out then we will get ascending triangle You can get a profit as per your height Risk Reward You Can Say Stop Loss According to calculations, it seems to be around 1, 2.5 or 3.
+- [6] (SEBIRegisteredNanditaRai|TEkD01WjIcE) You understand why I used hedging, because it was our first expiry of the closing auction session, so we couldn't take much risk.
+- [6] (tradehunter458|0409EWXrxy0) There is a 1: 2 risk-to-reward ratio, so even if the stop loss hits, we recover it in a big trade up to 1: 2 or 1: 3.
+- [6] (BeingTraderOfficial|Vch_Jnks0sU) We fear that our stop loss might get hit.
+- [6] (tradehunter458|0409EWXrxy0) You can do it with 5,000 too, but better practice will be seen at 10,000 because when you see good profits and good stop losses, practice builds up.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) This is your support, so what should your stop loss be, according to you?
+- [6] (tradehunter458|A9QB8c89fGQ) Yashraj brother, when it hits 1: 1, either trail the stop loss slightly or book half the quantity, do whatever you prefer.
+- [6] (tradehunter458|UEvGNVnu2p0) So, your short entry was here, and the SL, again, let's keep it at 10 points.
+- [6] (THEOPTIONSCHOOLofficial|ElO19_5cepE) We take second month expiry to initiate this trade thus giving us wide break even range with a view that one is very comfortable with the whatever maximum drawdown is there.
+- [6] (intradayartist|6ss23WXNrOA) Stop losses were placed, but it was a small candle.
+- [6] (wisetrader2020|2kc5al224uw) Which strike prices did I use to hedge?
+- [6] (wisetrader2020|AhHe6zwG52k) The same applies to those doing net shorts; if it moves up, the hedged calls will give so much that a 30-40%move is huge, man.
+- [6] (BeingTraderOfficial|AHPoiOYJ9uE) You all must also wonder, "Man, how can I get trades with huge risk-reward ratios, like 1:10 or 1:12?" Look, to do that, you have to keep your stop loss small.
+- [6] (tradehunter458|TBrnktgLHRM) You caught a good move in BTC yesterday, sir; I was in that trade too, I trailed it, but my trailing SL hit at 11:30.
+- [6] (ShankysTrading|SAYethx77cI) you can go for that you know good Nina Mina strategies come like you can say that the buying will be good selling will be good okay so here the SL hunting okay and from Monday to Friday so Monday the timing is you can say that in the morning 6:00 a.m.
+- [6] (wisetrader2020|QvbTSnyZLXw) You get more hedging instruments in Nifty with daily expiries.
+- [6] (tradehunter458|RChSyj-KYHQ) This move was good, in fact, the drop from here happened in a single candle, but it had taken out the upper stop losses; it didn't go too high first.
+- [6] (BeingTraderOfficial|XN_ZJg3KJY0) We, because guys, look, whatever the delta is, that much; if your stop loss point is, say, based on this chart our stop loss is 100 points, then we will use 100.
+- [6] (Quantsapp|IBuWNclWZQQ) So, the lower support here was considered his support or his stop loss.
+- [6] (tradehunter458|a6vWQAtv05E) You didn't take the entry, but the SL...the SL at 5:10?
+- [6] (SEBIRegisteredNanditaRai|7nf_dlJv47A) You can maintain a stop loss, meaning if it breaks and sustains below, I mean 2000...
+- [6] (learnwithmishan|eVUTRnRSG_E) Remove this Fib, and this is your entry; when the pullback came, there was a 10-point stop loss that was hit.
+- [6] (SEBIRegisteredNanditaRai|cF4yFJmvAq0) With a stop loss of 263, you can hold it; the target is 272 now, if it crosses 272 then 276, meaning you can plan for a swing.
+- [6] (TradeWithVikas29|H1pP8cdEgWw) | Always follow Risk management | Trade With Vikas | TradeWithVikas29
+- [6] (learnwithmishan|ArhqHDkUZxM) When I look at how the month went at the end of it, I study it in this way—see, do you see this arrow?—I took two entries here, okay, and whatever stop loss was hit in both entries, whatever happened; and I took a third entry here at 99, on which a 50 -point, 100-point target was reached.
+- [6] (tradehunter458|_Vb_URupqdI) What will the SL be for 0.05 lots ?
+- [6] (POWEROFSTOCKSBySubasish|dGLPotAzjlY) Whenever you are doing back test always keep 10 to 15% extra margin for drawdown
+- [6] (SEBIRegisteredNanditaRai|cNRTf1Z4G9Y) Strict stop loss means the SL is above 680, and then we have targets below.
+- [6] (tradehunter458|_Vb_URupqdI) We had been carrying the SL from before, I had set it to 200 points .

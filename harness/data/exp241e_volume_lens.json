@@ -1,0 +1,43 @@
+{
+ "exp": "exp241e_volume_lens",
+ "user_order": "volume etc baaki sab cheezein padh lo — kya connected hai koi signal",
+ "data": "10,599 missed winners vs 10,606 missed losers; volume/range/body from era163 chunk CSVs",
+ "results": {
+  "entry_volume": {
+   "winners": 820930,
+   "losers": 800557,
+   "note": "~2.5% diff = noise band"
+  },
+  "vol_vs_prev3": {
+   "winners": "1.63x",
+   "losers": "1.65x"
+  },
+  "spike_rate(>=1.5x)": {
+   "winners": "19.7%",
+   "losers": "19.5%"
+  },
+  "bar_range": {
+   "winners": "0.1252%",
+   "losers": "0.1228%"
+  },
+  "bar_body": {
+   "winners": "0.0669%",
+   "losers": "0.0667%"
+  },
+  "day_avg_vol": {
+   "winners": 807763,
+   "losers": 805777
+  },
+  "filter_tests": {
+   "spike>=1.5x": "net -309.21",
+   "spike>=2.0x": "net +7.19",
+   "spike>=3.0x": "net +0.36"
+  }
+ },
+ "verdict": "VOLUME LENS = ZERO SIGNAL. Entry-vol, vol-spike, bar-range, bar-body, day-volume — winners/losers sab identical; har threshold pe filter net ~zero. Chunk CSV ke SAB fields ab test ho chuke (timestamp/price/volume). 5-lens closure COMPLETE (tod / drift-at-entry / hour / range-pos+momentum / volume+range+body). Missed-wins me koi connected signal nahi — jeet post-hoc drift hai, entry/volume features ex-ante mute.",
+ "baseline": {
+  "official": "22t +5812.00/77.3%/-17.19",
+  "ten_y": "522t +18,112.26",
+  "tests": 130
+ }
+}

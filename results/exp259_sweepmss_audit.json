@@ -1,0 +1,29 @@
+{
+ "exp": "exp259 ICT/SMC LIQUIDITY-SWEEP->MSS->0.71-FIB LIMIT model (5 new screenshots, 'SIMPLE AND EASY TO USE MODEL')",
+ "scheme": "S1 sweep prior confirmed pivot (K=3 lag) / S2 MSS = close beyond sweep-candle extreme / S3-4 limit at 0.71 fib retrace of sweep-low->MSS-high; TP = MSS extreme (BSL target), SL = sweep extreme (protected low/high)",
+ "method": "10y 5-min -> m15 bars (70,223), causal pivots lag K=3, SL-first conservative same-bar pierce, fill-timeout 40 bars, hold-timeout 200 bars; Arm B = MSS-close entry (no fib) to isolate fib value",
+ "armA_fib_limit": {
+  "n": 2002,
+  "win": 34.2,
+  "avgR": 0.18,
+  "sumR": 360.1,
+  "avgW": 2.448,
+  "avgL": -1.0,
+  "pre": "979t +217.6R",
+  "post": "1023t +142.5R",
+  "density_yr": "165-215/yr 2017-2026 (all years positive presence)"
+ },
+ "armB_mss_close": {
+  "n": 3129,
+  "win": 68.8,
+  "avgR": -0.179,
+  "sumR": -559.2,
+  "avgW": 0.166,
+  "avgL": -0.938,
+  "pre": "-305.3R",
+  "post": "-254.0R"
+ },
+ "geometry": "0.71-entry => TP 2.448R away / SL 0.29R away (tight-stop far-target; OPPOSITE of zenchartism's far-stop tight-target)",
+ "verdict": "2nd external claim EVER to survive 10y causal audit with positive expectancy (sumR +360.1, both eras positive, 120/120-style density) \u2014 par quality zenchartism se kaafi neeche (avgR 0.180 vs 0.318, sumR 360 vs 975). NO immediate bake; in-engine translation test + shootout next if user wants.",
+ "gold_seekh": "ENTRY-PRICE INVERSION: structure (sweep+MSS) akela = ANTI-EDGE (Arm B \u2212559R, 68.8% win still loses); wahi structure + 0.71-fib retrace entry = +360R. Fib-0.71 limit entry ne sign INVERT kiya \u2014 entry-price discipline hi edge hai, pattern nahi. Zenchartism formation-bar-bug seekh ka 2nd confirm (entry LOCATION > entry SIGNAL)."
+}

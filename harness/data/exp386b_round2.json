@@ -1,0 +1,44 @@
+{
+ "BnH_25y": {
+  "total_return_pct": 379.2,
+  "cagr_pct": 6.0,
+  "max_dd_pct": -56.8,
+  "sharpe": 0.4,
+  "trades": 1
+ },
+ "HOLY_GRAIL_25y": {
+  "total_return_pct": 13.8,
+  "cagr_pct": 0.48,
+  "max_dd_pct": -2.8,
+  "sharpe": 0.38,
+  "trades": 27
+ },
+ "FISHER_ACD_25y": {
+  "total_return_pct": -92.7,
+  "cagr_pct": -9.29,
+  "max_dd_pct": -95.5,
+  "sharpe": -0.42,
+  "trades": 2437
+ },
+ "VIX_VIX3M_contango_25y": {
+  "total_return_pct": 240.7,
+  "cagr_pct": 7.38,
+  "max_dd_pct": -34.8,
+  "sharpe": 0.59,
+  "trades": 221
+ },
+ "PAIRS_SPYQQZ_25y": {
+  "total_return_pct": -58.9,
+  "cagr_pct": -3.5,
+  "max_dd_pct": -60.2,
+  "sharpe": -1.05,
+  "trades": 210
+ },
+ "ZWEIG_THRUST_10y": {
+  "error": "Unknown datetime string format, unable to parse: XLK"
+ },
+ "_meta": {
+  "wall_s": 3.2,
+  "note": "exp386b round2: hunted-but-untested 6"
+ }
+}

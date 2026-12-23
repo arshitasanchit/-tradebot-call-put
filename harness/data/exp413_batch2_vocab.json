@@ -1,0 +1,171 @@
+{
+ "batch": "all",
+ "repos_mined": 127,
+ "known_class_hits": 45,
+ "new_class_count": 28,
+ "new_classes": {
+  "er": {
+   "calls": 64794,
+   "repos": 127
+  },
+  "uo": {
+   "calls": 347,
+   "repos": 46
+  },
+  "volume": {
+   "calls": 461,
+   "repos": 31
+  },
+  "trend": {
+   "calls": 763,
+   "repos": 30
+  },
+  "super": {
+   "calls": 652,
+   "repos": 27
+  },
+  "tsi": {
+   "calls": 178,
+   "repos": 26
+  },
+  "orb": {
+   "calls": 427,
+   "repos": 21
+  },
+  "pivot": {
+   "calls": 279,
+   "repos": 16
+  },
+  "supertrend": {
+   "calls": 82,
+   "repos": 15
+  },
+  "squeeze": {
+   "calls": 88,
+   "repos": 12
+  },
+  "vwap": {
+   "calls": 329,
+   "repos": 12
+  },
+  "fib": {
+   "calls": 117,
+   "repos": 10
+  },
+  "wave": {
+   "calls": 86,
+   "repos": 7
+  },
+  "envelope": {
+   "calls": 49,
+   "repos": 6
+  },
+  "zigzag": {
+   "calls": 70,
+   "repos": 6
+  },
+  "cpr": {
+   "calls": 14,
+   "repos": 6
+  },
+  "cmf": {
+   "calls": 13,
+   "repos": 5
+  },
+  "keltner": {
+   "calls": 12,
+   "repos": 3
+  },
+  "heikin": {
+   "calls": 5,
+   "repos": 3
+  },
+  "efficiency": {
+   "calls": 40,
+   "repos": 3
+  },
+  "parabolic": {
+   "calls": 6,
+   "repos": 2
+  },
+  "ultimate": {
+   "calls": 3,
+   "repos": 2
+  },
+  "renko": {
+   "calls": 45,
+   "repos": 2
+  },
+  "vidya": {
+   "calls": 11,
+   "repos": 2
+  },
+  "hull": {
+   "calls": 12,
+   "repos": 2
+  },
+  "williams": {
+   "calls": 3,
+   "repos": 2
+  },
+  "harmonic": {
+   "calls": 45,
+   "repos": 1
+  },
+  "zug": {
+   "calls": 1,
+   "repos": 1
+  }
+ },
+ "sample_repo_vocab": {
+  "007Sancheti_candlestick-animator": [
+   "bollinger",
+   "cmf",
+   "ema",
+   "er",
+   "hma",
+   "obv",
+   "ppo",
+   "rsi",
+   "sma",
+   "squeeze",
+   "trend",
+   "uo",
+   "volume"
+  ],
+  "03Trash-Panda31_quantitative-technical-analysis-engine": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "09TuhinDas_Denim-Trade": [
+   "adx",
+   "atr",
+   "bollinger",
+   "cci",
+   "ema",
+   "er",
+   "hma",
+   "macd",
+   "obv",
+   "roc",
+   "rsi",
+   "stoch",
+   "volume"
+  ],
+  "0x596173736972_Market-Control-Strategy": [
+   "ema",
+   "er",
+   "hma",
+   "pivot",
+   "sma"
+  ],
+  "0xPCDefenders_PyTrade-Research": [
+   "ema",
+   "eom",
+   "er",
+   "fib",
+   "hma"
+  ]
+ }
+}

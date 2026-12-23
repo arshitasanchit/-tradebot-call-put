@@ -1,0 +1,31 @@
+{
+ "exp": "exp248",
+ "title": "SANITY th-ladder (density attempt) \u2014 loosening REJECT, knife-edge sweet-spot confirmed, NO BAKE stands",
+ "user_ask": "timing karlo / years add jab tak density puri ho jaye",
+ "ladder": {
+  "0.04": "0 blocks, EXACT base",
+  "0.03": "2 blocks, +334.29",
+  "0.02": "4 blocks, +1377.37 (dd/official/post EXACT) \u2014 PEAK",
+  "0.015": "12 blocks, -187.46 WORSE (era post -720)",
+  "0.01": "38 blocks, -4873.82 CATASTROPHIC (eras both worse)"
+ },
+ "cause_ka_cause": [
+  "2pct+ band me triggers sirf ultra-wild mornings (2018-02-06, 2020-02-27, 2020-03-09, 2022-02-23) = sab losers",
+  "1-1.5pct band me crash-ride winners aate hain (2020-06-11 +2095 Fed, 2018-10-23 +1298, 2021-01-29 +570, 2026-03-09 +981) \u2014 range blowout ke BAAD unka ride chalu hota hai; loose threshold unhe block karta hai = anti-selection mirror #11",
+  "Edge sirf 2pct band me exist karta hai = density wall ke saath knife-edge bhi \u2014 dono walls structural"
+ ],
+ "backward_years_route": "era163 forward maxed (2026-11); backward (pre-2016-12) 5m price data + breadth/bookscore JSON stack available nahi = degraded apples-to-oranges run, blocked on data source",
+ "verdict": "NO BAKE \u2014 observe #3 evidence updated: full threshold curve ab documented, 0.02 peak knife-edge (0.03 side 0-gain, 0.015 side -187). Re-audit = naye 2pct+ triggers data-growth se (th ladder ko move nahi karenge).",
+ "seekh": "Sweet-spot thin hone ka matlab: candidate ki edge uski rarity me hai \u2014 rarity hi bake ko rok rahi hai (density) aur loosen karna usko anti-selection me badal deta hai. Density wall escape karne ka koi threshold-rasta nahi.",
+ "mechanism_anatomy": {
+  "note": "entry-time path anatomy: losers(@0.02 blocked) vs winners(@0.015/0.01 would-block) \u2014 ex-ante separator ZERO",
+  "losers": "pos_in_rr 0.52/0.31/0.53/0.00, bars_since_high 48/18/15/77, rng 0.026-0.036",
+  "winners": "pos_in_rr 0.86/0.00/0.08/0.33, bars_since_high 5/73/66/64, rng 0.021-0.036",
+  "conclusion": "dono groups entry-time par INDISTINGUISHABLE (pos 0.00 dono taraf, sab metrics overlap) \u2014 range-blowout MILESTONE hai state nahi: wahi anatomy +2,095 bhi de sakta hai aur -611 bhi, farf entry ke BAAD ke path se hota hai jo ex-ante unknowable hai"
+ },
+ "bridge_possibility": {
+  "refinement_classifier": "koi bhi feature-fitter in 8-12 trades pe fit hoga = overfit machine; measured 3 features (pos/since-high/rng) zero separation",
+  "density_cure": "IMPOSSIBLE by construction \u2014 bridge trigger-days nahi badhata (wahi 4-12 din), chunk-distribution same rahegi, 6/10 unreachable rahega. Bridge quality density wall ko cure nahi kar sakti",
+  "only_bridge": "TIME \u2014 naya data, naye 2pct+ triggers (observe #3 re-audit trigger)"
+ }
+}

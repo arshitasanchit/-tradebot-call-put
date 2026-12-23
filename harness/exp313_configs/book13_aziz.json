@@ -1,0 +1,105 @@
+{
+ "stem": "aziz",
+ "artifact": "pagemap_book13_aziz",
+ "book": "BOOK#13 How to Day Trade for a Living - Andrew Aziz (figure-companion pages)",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book13_aziz",
+ "pages_total": 75,
+ "note": "PDF page = fulltext ===PAGE n=== (books/aziz_fulltext.txt); figure/screenshot-heavy companion extract of Aziz's day trading book (75p).",
+ "chapters": {
+  "front": [
+   1,
+   9
+  ],
+  "prep-scan-broker": [
+   10,
+   18
+  ],
+  "candles": [
+   19,
+   27
+  ],
+  "strategies": [
+   28,
+   63
+  ],
+  "case-study1": [
+   64,
+   69
+  ],
+  "case-study2": [
+   70,
+   71
+  ],
+  "case-study3": [
+   72,
+   74
+  ],
+  "rules": [
+   75,
+   75
+  ]
+ },
+ "cur": {
+  "10": [
+   "Stock categories: float, price range; my favorite strategy (Ch7).",
+   "Scan-prep taxonomy: float + price filters precede strategy choice.",
+   "direction"
+  ],
+  "19": [
+   "Figure 6.1 - candlestick examples.",
+   "Candle anatomy reference set.",
+   "direction"
+  ],
+  "28": [
+   "Figure 7.1 - ABCD pattern example.",
+   "ABCD pattern as core intraday setup.",
+   "direction"
+  ],
+  "32": [
+   "Figure 7.5 - Bull Flag formation with volume.",
+   "Bull flag: consolidation + volume contraction entry.",
+   "direction"
+  ],
+  "37": [
+   "Figure 7.10 - Reversal Strategy example.",
+   "Top/bottom reversal setups defined by failure at level.",
+   "direction"
+  ],
+  "44": [
+   "Figure 7.18 - long Moving Average Trend strategy.",
+   "MA-trend strategy: pullback-to-MA entries.",
+   "direction"
+  ],
+  "50": [
+   "Figure 7.24 - long VWAP strategy.",
+   "VWAP as intraday trend filter/entry line.",
+   "direction"
+  ],
+  "53": [
+   "Figure 7.26 - Support or Resistance strategy.",
+   "S&R bounce/break strategy with defined stop.",
+   "direction"
+  ],
+  "57": [
+   "Figure 7.30 - short Red-to-Green strategy.",
+   "Red-to-Green fade short setup.",
+   "direction"
+  ],
+  "59": [
+   "Figure 7.33 - ORB strategy on 5-min.",
+   "Opening Range Breakout: range + breakout entry.",
+   "direction"
+  ],
+  "64": [
+   "Figure 8.1 - watchlist at 6:15am; full case study with profits.",
+   "Pre-market routine: watchlist -> execution case study.",
+   "direction"
+  ],
+  "75": [
+   "Andrew's 10 Rules of Day Trading - Rule 1: day trading is a job.",
+   "DISTILLED DOCTRINE: 10-rule personal constitution; discipline over setups.",
+   "protect"
+  ]
+ }
+}

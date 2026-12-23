@@ -1,0 +1,1175 @@
+{
+ "artifact": "pagemap_book23_covel",
+ "book": "BOOK#23 Trend Following (5th ed) - Michael Covel - research-excerpt volume (161p partial)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 161,
+ "chapter_map": {
+  "front": "p1-2",
+  "c01-02-principles": "p3-12",
+  "c03-performance": "p13-20",
+  "c04-big-events": "p21-52",
+  "c05-thinking": "p53-53",
+  "c07-decision": "p54-54",
+  "c08-scientific": "p55-55",
+  "c09-holy-grails": "p56-57",
+  "c10-principles2": "p58-60",
+  "c19-research-a": "p61-91",
+  "c21-research-b": "p92-97",
+  "c22-evaluating": "p98-100",
+  "c23-blackbox": "p101-114",
+  "c24-risk-mgmt": "p115-123",
+  "c25-grab-bargain": "p124-132",
+  "c26-tactical-macro": "p133-152",
+  "c27-carry-trend": "p153-160",
+  "tail": "p161-161"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/divider: ffirs v 20 March 2017 9:41 PM Trend Following Fifth Edition How to Make a Fortune in Bull, Bear, and",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Trend Following Principles 21 c01 21 16 March 2017 7:39 PM Here is Mulvaney’s philosophy in performance data f",
+   "seekh": "Trend Following Principles 21 c01 21 16 March 2017 7:39 PM Here is Mulvaney’s philosophy in performance data f",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 4,
+   "kya": "34 c02 34 20 March 2017 9:16 PM TABLE 2.1: Monthly Performance Data for Winton Futures Fund (%) Jan Feb Mar Ap",
+   "seekh": "34 c02 34 20 March 2017 9:16 PM TABLE 2.1: Monthly Performance Data for Winton Futures Fund (%) Jan Feb Mar Ap",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Trend Following Principles 39 c02 39 20 March 2017 9:16 PM FIGURE 2.1: Dunn Capital Management: Composite Perf",
+   "seekh": "Trend Following Principles 39 c02 39 20 March 2017 9:16 PM FIGURE 2.1: Dunn Capital Management: Composite Perf",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 6,
+   "kya": "40 Great Trend Followers c02 40 20 March 2017 9:16 PM Year Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec YTD",
+   "seekh": "40 Great Trend Followers c02 40 20 March 2017 9:16 PM Year Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec YTD",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 7,
+   "kya": "Trend Following Principles 41 c02 41 20 March 2017 9:16 PM FIGURE 2.2: Dunn Capital’s Japanese Yen Trade Sourc",
+   "seekh": "Trend Following Principles 41 c02 41 20 March 2017 9:16 PM FIGURE 2.2: Dunn Capital’s Japanese Yen Trade Sourc",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 8,
+   "kya": "Trend Following Principles 43 c02 43 20 March 2017 9:16 PM FIGURE 2.3: Dunn Capital’s British Pound Trade Sour",
+   "seekh": "Trend Following Principles 43 c02 43 20 March 2017 9:16 PM FIGURE 2.3: Dunn Capital’s British Pound Trade Sour",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 9,
+   "kya": "58 Great Trend Followers c02 58 20 March 2017 9:16 PM FIGURE 2.4: Henry South African Rand Trade Source: Barch",
+   "seekh": "58 Great Trend Followers c02 58 20 March 2017 9:16 PM FIGURE 2.4: Henry South African Rand Trade Source: Barch",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 10,
+   "kya": "Trend Following Principles 59 c02 59 20 March 2017 9:16 PM FIGURE 2.5: Henry Japanese Yen Trade Source: Barcha",
+   "seekh": "Trend Following Principles 59 c02 59 20 March 2017 9:16 PM FIGURE 2.5: Henry Japanese Yen Trade Source: Barcha",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 11,
+   "kya": "70 Great Trend Followers c02 70 20 March 2017 9:16 PM FIGURE 2.6: Hypothetical $1,000 Growth Chart for Campbel",
+   "seekh": "70 Great Trend Followers c02 70 20 March 2017 9:16 PM FIGURE 2.6: Hypothetical $1,000 Growth Chart for Campbel",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 12,
+   "kya": "Trend Following Principles 73 c02 73 20 March 2017 9:16 PM TABLE 2.4: Correlation Analysis between Campbell Co",
+   "seekh": "Trend Following Principles 73 c02 73 20 March 2017 9:16 PM TABLE 2.4: Correlation Analysis between Campbell Co",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 13,
+   "kya": "Performance Proof: tradeable returns of trend followers.",
+   "seekh": "Performance proof: real CTAs compound via trend rules.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 14,
+   "kya": "95 c03 95 20 March 2017 9:19 PM TABLE 3.1(b): Trailing Performance and Sharpe Comparison through December 2016",
+   "seekh": "95 c03 95 20 March 2017 9:19 PM TABLE 3.1(b): Trailing Performance and Sharpe Comparison through December 2016",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "100 Performance Proof c03 100 20 March 2017 9:19 PM FIGURE 3.1: Drawdown Chart Source: Dunn Capital Management",
+   "seekh": "100 Performance Proof c03 100 20 March 2017 9:19 PM FIGURE 3.1: Drawdown Chart Source: Dunn Capital Management",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 16,
+   "kya": "Trend Following Principles 101 c03 101 20 March 2017 9:19 PM TABLE 3.2: Drawdown Recovery Chart Size of Drawdo",
+   "seekh": "Trend Following Principles 101 c03 101 20 March 2017 9:19 PM TABLE 3.2: Drawdown Recovery Chart Size of Drawdo",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 17,
+   "kya": "Trend Following Principles 105 c03 105 20 March 2017 9:19 PM TABLE 3.3(a): Correlation: Trend Followers AbrDiv",
+   "seekh": "Trend Following Principles 105 c03 105 20 March 2017 9:19 PM TABLE 3.3(a): Correlation: Trend Followers AbrDiv",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 18,
+   "kya": "106 Performance Proof c03 106 20 March 2017 9:19 PM A Turtle correlation chart paints another picture. The rel",
+   "seekh": "106 Performance Proof c03 106 20 March 2017 9:19 PM A Turtle correlation chart paints another picture. The rel",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "112 Performance Proof c03 112 20 March 2017 9:19 PM TABLE 3.5: May 1997 to February 2015: Drury and BRKA Drury",
+   "seekh": "112 Performance Proof c03 112 20 March 2017 9:19 PM TABLE 3.5: May 1997 to February 2015: Drury and BRKA Drury",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 20,
+   "kya": "Trend Following Principles 113 c03 113 20 March 2017 9:19 PM 0% 11.4% 11.3% 11.2% 11.1% 11.0% 10.9% 10.8% 10.7",
+   "seekh": "Trend Following Principles 113 c03 113 20 March 2017 9:19 PM 0% 11.4% 11.3% 11.2% 11.1% 11.0% 10.9% 10.8% 10.7",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 21,
+   "kya": "Big Events, Crashes, and Panics.",
+   "seekh": "Trend systems profit FROM crashes - short side is structural.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 22,
+   "kya": "Trend Following Principles 123 c04 123 20 March 2017 9:30 PM Figure 4.3 shows the patience trend following had",
+   "seekh": "Trend Following Principles 123 c04 123 20 March 2017 9:30 PM Figure 4.3 shows the patience trend following had",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 23,
+   "kya": "124 Big Events, Crashes, and Panics c04 124 20 March 2017 9:30 PM FIGURE 4.4: Crude Oil Short Trade December C",
+   "seekh": "124 Big Events, Crashes, and Panics c04 124 20 March 2017 9:30 PM FIGURE 4.4: Crude Oil Short Trade December C",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 24,
+   "kya": "Trend Following Principles 125 c04 125 20 March 2017 9:30 PM FIGURE 4.6: British Pound Short Trade British Pou",
+   "seekh": "Trend Following Principles 125 c04 125 20 March 2017 9:30 PM FIGURE 4.6: British Pound Short Trade British Pou",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 25,
+   "kya": "126 Big Events, Crashes, and Panics c04 126 20 March 2017 9:30 PM FIGURE 4.7: Long December 2008 Euribor Trade",
+   "seekh": "126 Big Events, Crashes, and Panics c04 126 20 March 2017 9:30 PM FIGURE 4.7: Long December 2008 Euribor Trade",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 26,
+   "kya": "Trend Following Principles 127 c04 127 20 March 2017 9:30 PM FIGURE 4.8: Long December 2008 EuroSwiss Trade FI",
+   "seekh": "Trend Following Principles 127 c04 127 20 March 2017 9:30 PM FIGURE 4.8: Long December 2008 EuroSwiss Trade FI",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 27,
+   "kya": "128 Big Events, Crashes, and Panics c04 128 20 March 2017 9:30 PM FIGURE 4.10: Short January 2009 Lumber Trade",
+   "seekh": "128 Big Events, Crashes, and Panics c04 128 20 March 2017 9:30 PM FIGURE 4.10: Short January 2009 Lumber Trade",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 28,
+   "kya": "Trend Following Principles 129 c04 129 20 March 2017 9:30 PM FIGURE 4.11: Short January 2009 Robusta Coffee Tr",
+   "seekh": "Trend Following Principles 129 c04 129 20 March 2017 9:30 PM FIGURE 4.11: Short January 2009 Robusta Coffee Tr",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 29,
+   "kya": "130 Big Events, Crashes, and Panics c04 130 20 March 2017 9:30 PM FIGURE 4.12: Long December 2008 U.S. Dollar ",
+   "seekh": "130 Big Events, Crashes, and Panics c04 130 20 March 2017 9:30 PM FIGURE 4.12: Long December 2008 U.S. Dollar",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 30,
+   "kya": "Trend Following Principles 131 c04 131 20 March 2017 9:30 PM FIGURE 4.13: Abraham Trading Compared to the S&P ",
+   "seekh": "Trend Following Principles 131 c04 131 20 March 2017 9:30 PM FIGURE 4.13: Abraham Trading Compared to the S&P",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 31,
+   "kya": "132 Big Events, Crashes, and Panics c04 132 20 March 2017 9:30 PM Conventional capital market theory is based ",
+   "seekh": "132 Big Events, Crashes, and Panics c04 132 20 March 2017 9:30 PM Conventional capital market theory is based",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 32,
+   "kya": "Trend Following Principles 133 c04 133 20 March 2017 9:30 PM FIGURE 4.14: Trend Followers and the S&P Chart, J",
+   "seekh": "Trend Following Principles 133 c04 133 20 March 2017 9:30 PM FIGURE 4.14: Trend Followers and the S&P Chart, J",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 33,
+   "kya": "134 Big Events, Crashes, and Panics c04 134 20 March 2017 9:30 PM FIGURE 4.17: Trend Followers and the Euro Ch",
+   "seekh": "134 Big Events, Crashes, and Panics c04 134 20 March 2017 9:30 PM FIGURE 4.17: Trend Followers and the Euro Ch",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 34,
+   "kya": "Trend Following Principles 135 c04 135 20 March 2017 9:30 PM FIGURE 4.19: Trend Followers and the FTSE Chart, ",
+   "seekh": "Trend Following Principles 135 c04 135 20 March 2017 9:30 PM FIGURE 4.19: Trend Followers and the FTSE Chart,",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 35,
+   "kya": "136 Big Events, Crashes, and Panics c04 136 20 March 2017 9:30 PM FIGURE 4.21: Trend Followers and the DAX, Ja",
+   "seekh": "136 Big Events, Crashes, and Panics c04 136 20 March 2017 9:30 PM FIGURE 4.21: Trend Followers and the DAX, Ja",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 36,
+   "kya": "Trend Following Principles 139 c04 139 20 March 2017 9:30 PM FIGURE 4.22: Enron Stock Chart Source: Barchart.c",
+   "seekh": "Trend Following Principles 139 c04 139 20 March 2017 9:30 PM FIGURE 4.22: Enron Stock Chart Source: Barchart.c",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 37,
+   "kya": "140 Big Events, Crashes, and Panics c04 140 20 March 2017 9:30 PM FIGURE 4.23: Natural Gas Stock Chart Source:",
+   "seekh": "140 Big Events, Crashes, and Panics c04 140 20 March 2017 9:30 PM FIGURE 4.23: Natural Gas Stock Chart Source:",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "Trend Following Principles 141 c04 141 20 March 2017 9:30 PM TABLE 4.2: Trend Followers’ Performance Dunn Capi",
+   "seekh": "Trend Following Principles 141 c04 141 20 March 2017 9:30 PM TABLE 4.2: Trend Followers’ Performance Dunn Capi",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 39,
+   "kya": "142 Big Events, Crashes, and Panics c04 142 20 March 2017 9:30 PM Chesapeake Capital October 2000: –0.62% Nove",
+   "seekh": "142 Big Events, Crashes, and Panics c04 142 20 March 2017 9:30 PM Chesapeake Capital October 2000: –0.62% Nove",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 40,
+   "kya": "144 Big Events, Crashes, and Panics c04 144 20 March 2017 9:30 PM TABLE 4.3: Largest Shareholders in Enron (Pe",
+   "seekh": "144 Big Events, Crashes, and Panics c04 144 20 March 2017 9:30 PM TABLE 4.3: Largest Shareholders in Enron (Pe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "150 Big Events, Crashes, and Panics c04 150 20 March 2017 9:30 PM TABLE 4.4: Trend Following Profits August–Se",
+   "seekh": "150 Big Events, Crashes, and Panics c04 150 20 March 2017 9:30 PM TABLE 4.4: Trend Following Profits August–Se",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 42,
+   "kya": "Trend Following Principles 151 c04 151 20 March 2017 9:30 PM FIGURE 4.24: Trend Followers and 10-Year T-Note, ",
+   "seekh": "Trend Following Principles 151 c04 151 20 March 2017 9:30 PM FIGURE 4.24: Trend Followers and 10-Year T-Note,",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 43,
+   "kya": "152 Big Events, Crashes, and Panics c04 152 20 March 2017 9:30 PM FIGURE 4.26: Trend Followers and German Bund",
+   "seekh": "152 Big Events, Crashes, and Panics c04 152 20 March 2017 9:30 PM FIGURE 4.26: Trend Followers and German Bund",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 44,
+   "kya": "Trend Following Principles 153 c04 153 20 March 2017 9:30 PM FIGURE 4.28: Trend Followers and Swiss Franc, May",
+   "seekh": "Trend Following Principles 153 c04 153 20 March 2017 9:30 PM FIGURE 4.28: Trend Followers and Swiss Franc, May",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 45,
+   "kya": "154 Big Events, Crashes, and Panics c04 154 20 March 2017 9:30 PM FIGURE 4.30: Trend Followers and Yen, May 19",
+   "seekh": "154 Big Events, Crashes, and Panics c04 154 20 March 2017 9:30 PM FIGURE 4.30: Trend Followers and Yen, May 19",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 46,
+   "kya": "Trend Following Principles 159 c04 159 20 March 2017 9:30 PM TABLE 4.5: Niederhoffer Performance52 Date VAMI R",
+   "seekh": "Trend Following Principles 159 c04 159 20 March 2017 9:30 PM TABLE 4.5: Niederhoffer Performance52 Date VAMI R",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 47,
+   "kya": "162 Big Events, Crashes, and Panics c04 162 20 March 2017 9:30 PM FIGURE 4.32: Nikkei 225 September 1994–June ",
+   "seekh": "162 Big Events, Crashes, and Panics c04 162 20 March 2017 9:30 PM FIGURE 4.32: Nikkei 225 September 1994–June",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 48,
+   "kya": "Trend Following Principles 163 c04 163 20 March 2017 9:30 PM In my opinion, luck is far and away the most impo",
+   "seekh": "Trend Following Principles 163 c04 163 20 March 2017 9:30 PM In my opinion, luck is far and away the most impo",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 49,
+   "kya": "Trend Following Principles 165 c04 165 20 March 2017 9:30 PM FIGURE 4.33: Crude Oil Futures, February 1993–Feb",
+   "seekh": "Trend Following Principles 165 c04 165 20 March 2017 9:30 PM FIGURE 4.33: Crude Oil Futures, February 1993–Feb",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 50,
+   "kya": "Trend Following Principles 167 c04 167 20 March 2017 9:30 PM “What’s one and one and one and one and one and o",
+   "seekh": "Trend Following Principles 167 c04 167 20 March 2017 9:30 PM “What’s one and one and one and one and one and o",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 51,
+   "kya": "168 Big Events, Crashes, and Panics c04 168 20 March 2017 9:30 PM TABLE 4.11: Trend Following Performance 1987",
+   "seekh": "168 Big Events, Crashes, and Panics c04 168 20 March 2017 9:30 PM TABLE 4.11: Trend Following Performance 1987",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 52,
+   "kya": "170 Big Events, Crashes, and Panics c04 170 20 March 2017 9:30 PM TIME PERIOD EVENT S&P 500 INDEX PERFORMANCE ",
+   "seekh": "170 Big Events, Crashes, and Panics c04 170 20 March 2017 9:30 PM TIME PERIOD EVENT S&P 500 INDEX PERFORMANCE",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "180 Thinking Outside the Box c05 180 16 March 2017 7:25 PM TABLE 5.1: Babe Ruth versus Dave Kingman Babe Ruth ",
+   "seekh": "180 Thinking Outside the Box c05 180 16 March 2017 7:25 PM TABLE 5.1: Babe Ruth versus Dave Kingman Babe Ruth",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 54,
+   "kya": "212 Decision Making c07 212 20 March 2017 9:32 PM FIGURE 7.1: Process versus Outcome25 Process Used to Make th",
+   "seekh": "212 Decision Making c07 212 20 March 2017 9:32 PM FIGURE 7.1: Process versus Outcome25 Process Used to Make th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 55,
+   "kya": "222 The Scientific Method c08 222 20 March 2017 9:05 PM Kurtosis is a measure of whether the data are peaked o",
+   "seekh": "222 The Scientific Method c08 222 20 March 2017 9:05 PM Kurtosis is a measure of whether the data are peaked o",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 56,
+   "kya": "Holy Grails - another...",
+   "seekh": "No holy grail: single perfect system is a myth; robustness over optimization.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 57,
+   "kya": "234 Holy Grails c09 234 20 March 2017 10:04 PM FIGURE 9.1: Weekly Chart Nikkei 225, 1985–2003 Source:Barchart.",
+   "seekh": "234 Holy Grails c09 234 20 March 2017 10:04 PM FIGURE 9.1: Weekly Chart Nikkei 225, 1985–2003 Source:Barchart.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 58,
+   "kya": "Trend Following Principles 253 c10 253 20 March 2017 10:07 PM If you have a $100,000 account and you’re going ",
+   "seekh": "Trend Following Principles 253 c10 253 20 March 2017 10:07 PM If you have a $100,000 account and you’re going",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 59,
+   "kya": "Trend Following Principles 263 c10 263 20 March 2017 10:07 PM FIGURE 10.1: Trend Following Entry/Exit Example:",
+   "seekh": "Trend Following Principles 263 c10 263 20 March 2017 10:07 PM FIGURE 10.1: Trend Following Entry/Exit Example:",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 60,
+   "kya": "Trend Following Principles 271 c10 271 20 March 2017 10:07 PM Lynx Asset Management, which uses mathematical m",
+   "seekh": "Trend Following Principles 271 c10 271 20 March 2017 10:07 PM Lynx Asset Management, which uses mathematical m",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 61,
+   "kya": "Trend Following Research 385 c19 385 15 March 2017 6:43 PM FIGURE 19.1: A standard price index for tulip bulb ",
+   "seekh": "Trend Following Research 385 c19 385 15 March 2017 6:43 PM FIGURE 19.1: A standard price index for tulip bulb",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 62,
+   "kya": "Trend Following Research 387 c19 387 15 March 2017 6:43 PM FIGURE 19.2: A historical plot of the S&P 500 Index",
+   "seekh": "Trend Following Research 387 c19 387 15 March 2017 6:43 PM FIGURE 19.2: A historical plot of the S&P 500 Index",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 63,
+   "kya": "388 A Multicentennial View of Trend Following c19 388 15 March 2017 6:43 PM FIGURE 19.4: Cumulative (log) perf",
+   "seekh": "388 A Multicentennial View of Trend Following c19 388 15 March 2017 6:43 PM FIGURE 19.4: Cumulative (log) perf",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 64,
+   "kya": "Trend Following Research 389 c19 389 15 March 2017 6:43 PM TABLE 19.1: Performance Statistics for Buy-and-Hold",
+   "seekh": "Trend Following Research 389 c19 389 15 March 2017 6:43 PM TABLE 19.1: Performance Statistics for Buy-and-Hold",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 65,
+   "kya": "390 A Multicentennial View of Trend Following c19 390 15 March 2017 6:43 PM TABLE 19.2: Performance of Trend F",
+   "seekh": "390 A Multicentennial View of Trend Following c19 390 15 March 2017 6:43 PM TABLE 19.2: Performance of Trend F",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 66,
+   "kya": "Trend Following Research 391 c19 391 15 March 2017 6:43 PM FIGURE 19.6: A composite annual inflation rate for ",
+   "seekh": "Trend Following Research 391 c19 391 15 March 2017 6:43 PM FIGURE 19.6: A composite annual inflation rate for",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 67,
+   "kya": "392 A Multicentennial View of Trend Following c19 392 15 March 2017 6:43 PM TABLE 19.3: Performance for Trend ",
+   "seekh": "392 A Multicentennial View of Trend Following c19 392 15 March 2017 6:43 PM TABLE 19.3: Performance for Trend",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 68,
+   "kya": "Trend Following Research 393 c19 393 15 March 2017 6:43 PM FIGURE 19.8: Cumulative performance for the represe",
+   "seekh": "Trend Following Research 393 c19 393 15 March 2017 6:43 PM FIGURE 19.8: Cumulative performance for the represe",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 69,
+   "kya": "394 A Multicentennial View of Trend Following c19 394 15 March 2017 6:43 PM FIGURE 19.9: Average monthly retur",
+   "seekh": "394 A Multicentennial View of Trend Following c19 394 15 March 2017 6:43 PM FIGURE 19.9: Average monthly retur",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 70,
+   "kya": "Trend Following Research 395 c19 395 15 March 2017 6:43 PM FIGURE 19.10: Average monthly returns for trend fol",
+   "seekh": "Trend Following Research 395 c19 395 15 March 2017 6:43 PM FIGURE 19.10: Average monthly returns for trend fol",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 71,
+   "kya": "396 A Multicentennial View of Trend Following c19 396 15 March 2017 6:43 PM FIGURE 19.11: The “CTA Smile”: Qui",
+   "seekh": "396 A Multicentennial View of Trend Following c19 396 15 March 2017 6:43 PM FIGURE 19.11: The “CTA Smile”: Qui",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 72,
+   "kya": "Trend Following Research 397 c19 397 15 March 2017 6:43 PM FIGURE 19.12: The “CTA Smile”: Quintile analysis of",
+   "seekh": "Trend Following Research 397 c19 397 15 March 2017 6:43 PM FIGURE 19.12: The “CTA Smile”: Quintile analysis of",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 73,
+   "kya": "398 A Multicentennial View of Trend Following c19 398 15 March 2017 6:43 PM FIGURE 19.13: The maximum and aver",
+   "seekh": "398 A Multicentennial View of Trend Following c19 398 15 March 2017 6:43 PM FIGURE 19.13: The maximum and aver",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 74,
+   "kya": "Trend Following Research 399 c19 399 15 March 2017 6:43 PM FIGURE 19.14: The relative size of the longest dura",
+   "seekh": "Trend Following Research 399 c19 399 15 March 2017 6:43 PM FIGURE 19.14: The relative size of the longest dura",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 75,
+   "kya": "400 A Multicentennial View of Trend Following c19 400 15 March 2017 6:43 PM TABLE 19.4: Performance for the eq",
+   "seekh": "400 A Multicentennial View of Trend Following c19 400 15 March 2017 6:43 PM TABLE 19.4: Performance for the eq",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 76,
+   "kya": "Trend Following Research 401 c19 401 15 March 2017 6:43 PM FIGURE 19.15: Sharpe ratios for individual asset cl",
+   "seekh": "Trend Following Research 401 c19 401 15 March 2017 6:43 PM FIGURE 19.15: Sharpe ratios for individual asset cl",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 77,
+   "kya": "402 A Multicentennial View of Trend Following c19 402 15 March 2017 6:43 PM Appendix: Included Markets and Rel",
+   "seekh": "402 A Multicentennial View of Trend Following c19 402 15 March 2017 6:43 PM Appendix: Included Markets and Rel",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 78,
+   "kya": "Trend Following Research 403 c19 403 15 March 2017 6:43 PM Sector Market Sector Market Currencies Gilts Japane",
+   "seekh": "Trend Following Research 403 c19 403 15 March 2017 6:43 PM Sector Market Sector Market Currencies Gilts Japane",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 79,
+   "kya": "408 Two Centuries of Trend Following c20 408 15 March 2017 6:44 PM st pt p t n nt n () () (), , = −− − −1 1 1 ",
+   "seekh": "408 Two Centuries of Trend Following c20 408 15 March 2017 6:44 PM st pt p t n nt n () () (), , = −− − −1 1 1",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 80,
+   "kya": "410 Two Centuries of Trend Following c20 410 15 March 2017 6:44 PM 20102000199019801970 0 20 40 60 80 FIGURE 2",
+   "seekh": "410 Two Centuries of Trend Following c20 410 15 March 2017 6:44 PM 20102000199019801970 0 20 40 60 80 FIGURE 2",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 81,
+   "kya": "Trend Following Research 411 c20 411 15 March 2017 6:44 PM TABLE 20.1: Sharpe Ratio and t -Statistic of the Tr",
+   "seekh": "Trend Following Research 411 c20 411 15 March 2017 6:44 PM TABLE 20.1: Sharpe Ratio and t -Statistic of the Tr",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 82,
+   "kya": "Trend Following Research 413 c20 413 15 March 2017 6:44 PM FIGURE 20.2: Global Debt of the U.S. Government (a)",
+   "seekh": "Trend Following Research 413 c20 413 15 March 2017 6:44 PM FIGURE 20.2: Global Debt of the U.S. Government (a)",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 83,
+   "kya": "414 Two Centuries of Trend Following c20 414 15 March 2017 6:44 PM TABLE 20.4: Starting Date of the Central Ba",
+   "seekh": "414 Two Centuries of Trend Following c20 414 15 March 2017 6:44 PM TABLE 20.4: Starting Date of the Central Ba",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 84,
+   "kya": "Trend Following Research 415 c20 415 15 March 2017 6:44 PM TABLE 20.5: Starting Date of the Spot Index Monthly",
+   "seekh": "Trend Following Research 415 c20 415 15 March 2017 6:44 PM TABLE 20.5: Starting Date of the Spot Index Monthly",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 85,
+   "kya": "416 Two Centuries of Trend Following c20 416 15 March 2017 6:44 PM 201020001990198019701960 0 20 40 60 80 100 ",
+   "seekh": "416 Two Centuries of Trend Following c20 416 15 March 2017 6:44 PM 201020001990198019701960 0 20 40 60 80 100",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 86,
+   "kya": "Trend Following Research 417 c20 417 15 March 2017 6:44 PM FIGURE 20.4: Aggregate Performance of the Trend on ",
+   "seekh": "Trend Following Research 417 c20 417 15 March 2017 6:44 PM FIGURE 20.4: Aggregate Performance of the Trend on",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 87,
+   "kya": "418 Two Centuries of Trend Following c20 418 15 March 2017 6:44 PM TABLE 20.8: Sharpe Ratio and t -Statistic o",
+   "seekh": "418 Two Centuries of Trend Following c20 418 15 March 2017 6:44 PM TABLE 20.8: Sharpe Ratio and t -Statistic o",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 88,
+   "kya": "Trend Following Research 419 c20 419 15 March 2017 6:44 PM ∆() *tanh () * (),tabs st s tn=+ ⎛ ⎝⎜ ⎞ ⎠⎟ + ξ (4.1",
+   "seekh": "Trend Following Research 419 c20 419 15 March 2017 6:44 PM ∆() *tanh () * (),tabs st s tn=+ ⎛ ⎝⎜ ⎞ ⎠⎟ + ξ (4.1",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 89,
+   "kya": "420 Two Centuries of Trend Following c20 420 15 March 2017 6:44 PM 2000 2005 2010 2015 490 500 510 FIGURE 20.6",
+   "seekh": "420 Two Centuries of Trend Following c20 420 15 March 2017 6:44 PM 2000 2005 2010 2015 490 500 510 FIGURE 20.6",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 90,
+   "kya": "Trend Following Research 421 c20 421 15 March 2017 6:44 PM 1850 1900 1950 2000 10 20 30 FIGURE 20.7: Ten-Year ",
+   "seekh": "Trend Following Research 421 c20 421 15 March 2017 6:44 PM 1850 1900 1950 2000 10 20 30 FIGURE 20.7: Ten-Year",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 91,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 92,
+   "kya": "Trend Following Research 427 c21 427 15 March 2017 7:20 PM 0.0 0.2 0.4 0.6 0.8 1.0 1.2 MOP HOB LDSPB DMI RSI T",
+   "seekh": "Trend Following Research 427 c21 427 15 March 2017 7:20 PM 0.0 0.2 0.4 0.6 0.8 1.0 1.2 MOP HOB LDSPB DMI RSI T",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 93,
+   "kya": "428 Trend Following c21 428 15 March 2017 7:20 PM MOP HOB LDSPB DMI RSI Turtle-ATR Turtle-Boll. BO Turtle-Donc",
+   "seekh": "428 Trend Following c21 428 15 March 2017 7:20 PM MOP HOB LDSPB DMI RSI Turtle-ATR Turtle-Boll. BO Turtle-Donc",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 94,
+   "kya": "Trend Following Research 429 c21 429 15 March 2017 7:20 PM FIGURE 21.5: Simulated Average Information Ratios f",
+   "seekh": "Trend Following Research 429 c21 429 15 March 2017 7:20 PM FIGURE 21.5: Simulated Average Information Ratios f",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 95,
+   "kya": "Trend Following Research 431 c21 431 15 March 2017 7:20 PM –50% 0% 50% 100% 150% 200% 250% 300% 350% 400% 1998",
+   "seekh": "Trend Following Research 431 c21 431 15 March 2017 7:20 PM –50% 0% 50% 100% 150% 200% 250% 300% 350% 400% 1998",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 96,
+   "kya": "432 Trend Following c21 432 15 March 2017 7:20 PM –50% 0% 50% 100% 150% 200% 250% 300% 350% 400% 1998 1999 200",
+   "seekh": "432 Trend Following c21 432 15 March 2017 7:20 PM –50% 0% 50% 100% 150% 200% 250% 300% 350% 400% 1998 1999 200",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 97,
+   "kya": "Trend Following Research 433 c21 433 15 March 2017 7:20 PM 40% 50% 60% 70% 80% 90% 100% 0% 10% 20% 30% 40% 50%",
+   "seekh": "Trend Following Research 433 c21 433 15 March 2017 7:20 PM 40% 50% 60% 70% 80% 90% 100% 0% 10% 20% 30% 40% 50%",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 98,
+   "kya": "Evaluating Trading Strategies.",
+   "seekh": "Evaluation craft: judge process, sample size, and robustness.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 99,
+   "kya": "438 Evaluating Trading Strategies c22 438 25 February 2017 9:15 PM –1.5 –1.0 –0.5 0.0 PnL 0.5 1. 0 1. 5 2005 2",
+   "seekh": "438 Evaluating Trading Strategies c22 438 25 February 2017 9:15 PM –1.5 –1.0 –0.5 0.0 PnL 0.5 1. 0 1. 5 2005 2",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 100,
+   "kya": "Trend Following Research 443 c22 443 25 February 2017 9:15 PM FIGURE 22.3: Panel A: False Trading Strategies, ",
+   "seekh": "Trend Following Research 443 c22 443 25 February 2017 9:15 PM FIGURE 22.3: Panel A: False Trading Strategies,",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 101,
+   "kya": "Trend Following Research 453 c23 453 15 March 2017 7:25 PM 50 Day Channel Breakout (CB50): C = close of today ",
+   "seekh": "Trend Following Research 453 c23 453 15 March 2017 7:25 PM 50 Day Channel Breakout (CB50): C = close of today",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 102,
+   "kya": "456 Black Box Trend Following—Lifting the Veil c23 456 15 March 2017 7:25 PM 100,000 MA10×100 CB50 S&P 500 BTO",
+   "seekh": "456 Black Box Trend Following—Lifting the Veil c23 456 15 March 2017 7:25 PM 100,000 MA10×100 CB50 S&P 500 BTO",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 103,
+   "kya": "Trend Following Research 457 c23 457 15 March 2017 7:25 PM MA10x100 MA10x100 (with fees) CB50 CB50 (with fees)",
+   "seekh": "Trend Following Research 457 c23 457 15 March 2017 7:25 PM MA10x100 MA10x100 (with fees) CB50 CB50 (with fees)",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 104,
+   "kya": "458 Black Box Trend Following—Lifting the Veil c23 458 15 March 2017 7:25 PM 4,000 FIXED INCOME FX EQUITY COMM",
+   "seekh": "458 Black Box Trend Following—Lifting the Veil c23 458 15 March 2017 7:25 PM 4,000 FIXED INCOME FX EQUITY COMM",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 105,
+   "kya": "Trend Following Research 459 c23 459 15 March 2017 7:25 PM 4,000 FIXED INCOME FX EQUITY COMMODITY Sector Perfo",
+   "seekh": "Trend Following Research 459 c23 459 15 March 2017 7:25 PM 4,000 FIXED INCOME FX EQUITY COMMODITY Sector Perfo",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 106,
+   "kya": "460 Black Box Trend Following—Lifting the Veil c23 460 15 March 2017 7:25 PM MA10x100 FX CB50 FX MA10x100 Fixe",
+   "seekh": "460 Black Box Trend Following—Lifting the Veil c23 460 15 March 2017 7:25 PM MA10x100 FX CB50 FX MA10x100 Fixe",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 107,
+   "kya": "Trend Following Research 461 c23 461 15 March 2017 7:25 PM Performance of Long vs. Short Trades 3,000 5,000 7,",
+   "seekh": "Trend Following Research 461 c23 461 15 March 2017 7:25 PM Performance of Long vs. Short Trades 3,000 5,000 7,",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 108,
+   "kya": "462 Black Box Trend Following—Lifting the Veil c23 462 15 March 2017 7:25 PM MA10x100 MA10x100 Long MA10x100 S",
+   "seekh": "462 Black Box Trend Following—Lifting the Veil c23 462 15 March 2017 7:25 PM MA10x100 MA10x100 Long MA10x100 S",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 109,
+   "kya": "Trend Following Research 463 c23 463 15 March 2017 7:25 PM Stability of Parameters for Moving Average Models 1",
+   "seekh": "Trend Following Research 463 c23 463 15 March 2017 7:25 PM Stability of Parameters for Moving Average Models 1",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 110,
+   "kya": "464 Black Box Trend Following—Lifting the Veil c23 464 15 March 2017 7:25 PM CB25 CB50 CB75 CB100 CB125 CB150 ",
+   "seekh": "464 Black Box Trend Following—Lifting the Veil c23 464 15 March 2017 7:25 PM CB25 CB50 CB75 CB100 CB125 CB150",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 111,
+   "kya": "Trend Following Research 465 c23 465 15 March 2017 7:25 PM CB25 CB50 CB75 CB100 CB125 CB150 Annual Return/Max ",
+   "seekh": "Trend Following Research 465 c23 465 15 March 2017 7:25 PM CB25 CB50 CB75 CB100 CB125 CB150 Annual Return/Max",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 112,
+   "kya": "466 Black Box Trend Following—Lifting the Veil c23 466 15 March 2017 7:25 PM Correlation of CTA Strategies to ",
+   "seekh": "466 Black Box Trend Following—Lifting the Veil c23 466 15 March 2017 7:25 PM Correlation of CTA Strategies to",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 113,
+   "kya": "Trend Following Research 467 c23 467 15 March 2017 7:25 PM Returns During SP500 4 Worst Drawdowns –180% –140% ",
+   "seekh": "Trend Following Research 467 c23 467 15 March 2017 7:25 PM Returns During SP500 4 Worst Drawdowns –180% –140%",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 114,
+   "kya": "468 Black Box Trend Following—Lifting the Veil c23 468 15 March 2017 7:25 PM Returns During SP500 10 Worst Qua",
+   "seekh": "468 Black Box Trend Following—Lifting the Veil c23 468 15 March 2017 7:25 PM Returns During SP500 10 Worst Qua",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 115,
+   "kya": "Risk Management - drawdown control.",
+   "seekh": "Risk chapter: drawdown control defines survivability.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 116,
+   "kya": "Trend Following Research 475 c24 475 28 February 2017 5:20 PM FIGURE 24.2: Simulation of fixed-bet and fixed-f",
+   "seekh": "Trend Following Research 475 c24 475 28 February 2017 5:20 PM FIGURE 24.2: Simulation of fixed-bet and fixed-f",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 117,
+   "kya": "476 Risk Management c24 476 28 February 2017 5:20 PM FIGURE 24.3: Simulation of equity from a fixed-fraction b",
+   "seekh": "476 Risk Management c24 476 28 February 2017 5:20 PM FIGURE 24.3: Simulation of equity from a fixed-fraction b",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 118,
+   "kya": "478 Risk Management c24 478 28 February 2017 5:20 PM Note how for small values of b, R increases with b(P – 1)",
+   "seekh": "478 Risk Management c24 478 28 February 2017 5:20 PM Note how for small values of b, R increases with b(P – 1)",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 119,
+   "kya": "Trend Following Research 479 c24 479 28 February 2017 5:20 PM Some Graphic Relationships Between Luck, Payoff,",
+   "seekh": "Trend Following Research 479 c24 479 28 February 2017 5:20 PM Some Graphic Relationships Between Luck, Payoff,",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 120,
+   "kya": "480 Risk Management c24 480 28 February 2017 5:20 PM FIGURE 24.7: The optimal expected value increases with pa",
+   "seekh": "480 Risk Management c24 480 28 February 2017 5:20 PM FIGURE 24.7: The optimal expected value increases with pa",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 121,
+   "kya": "Trend Following Research 481 c24 481 28 February 2017 5:20 PM FIGURE 24.8: For high payoff, optimal bet fracti",
+   "seekh": "Trend Following Research 481 c24 481 28 February 2017 5:20 PM FIGURE 24.8: For high payoff, optimal bet fracti",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 122,
+   "kya": "484 Risk Management c24 484 28 February 2017 5:20 PM FIGURE 24.9: The Lake Ratio = Blue / Yellow Getting a fee",
+   "seekh": "484 Risk Management c24 484 28 February 2017 5:20 PM FIGURE 24.9: The Lake Ratio = Blue / Yellow Getting a fee",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 123,
+   "kya": "486 Risk Management c24 486 28 February 2017 5:20 PM Value-Basis Position Sizing Dividing $50,000 by $50/share",
+   "seekh": "486 Risk Management c24 486 28 February 2017 5:20 PM Value-Basis Position Sizing Dividing $50,000 by $50/share",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 124,
+   "kya": "Trend Following Research 491 c25 491 15 March 2017 7:32 PM 2,200.00 2,150.00 2,100.00 2,050.00 2,000.00 1,950.",
+   "seekh": "Trend Following Research 491 c25 491 15 March 2017 7:32 PM 2,200.00 2,150.00 2,100.00 2,050.00 2,000.00 1,950.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 125,
+   "kya": "492 How to GRAB a Bargain Trading Futures . . . Maybe c25 492 15 March 2017 7:32 PM FIGURE 25.2: E-Mini S&P 50",
+   "seekh": "492 How to GRAB a Bargain Trading Futures . . . Maybe c25 492 15 March 2017 7:32 PM FIGURE 25.2: E-Mini S&P 50",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 126,
+   "kya": "Trend Following Research 493 c25 493 15 March 2017 7:32 PM Equity - Linear Scale Equity 5000000 4500000 400000",
+   "seekh": "Trend Following Research 493 c25 493 15 March 2017 7:32 PM Equity - Linear Scale Equity 5000000 4500000 400000",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 127,
+   "kya": "494 How to GRAB a Bargain Trading Futures . . . Maybe c25 494 15 March 2017 7:32 PM 38.00 37.00 36.00 35.00 34",
+   "seekh": "494 How to GRAB a Bargain Trading Futures . . . Maybe c25 494 15 March 2017 7:32 PM 38.00 37.00 36.00 35.00 34",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 128,
+   "kya": "Trend Following Research 495 c25 495 15 March 2017 7:32 PM FIGURE 25.5: GRAB System; Parameter Values 40, 80 E",
+   "seekh": "Trend Following Research 495 c25 495 15 March 2017 7:32 PM FIGURE 25.5: GRAB System",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 129,
+   "kya": "Trend Following Research 497 c25 497 15 March 2017 7:32 PM FIGURE 25.6: Near-Box Look-Back: 20 Days. Far-Box L",
+   "seekh": "Trend Following Research 497 c25 497 15 March 2017 7:32 PM FIGURE 25.6: Near-Box Look-Back: 20 Days. Far-Box L",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 130,
+   "kya": "Trend Following Research 499 c25 499 15 March 2017 7:32 PM 260.00 250.00 240.00 230.00 220.00 210.00 200.00 15",
+   "seekh": "Trend Following Research 499 c25 499 15 March 2017 7:32 PM 260.00 250.00 240.00 230.00 220.00 210.00 200.00 15",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 131,
+   "kya": "500 How to GRAB a Bargain Trading Futures . . . Maybe c25 500 15 March 2017 7:32 PM GRAB Trading System Code I",
+   "seekh": "500 How to GRAB a Bargain Trading Futures . . . Maybe c25 500 15 March 2017 7:32 PM GRAB Trading System Code I",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 132,
+   "kya": "Trend Following Research 501 c25 501 15 March 2017 7:32 PM 'Set X = Far box lookback X = 80 'Set Y = Near box ",
+   "seekh": "Trend Following Research 501 c25 501 15 March 2017 7:32 PM 'Set X = Far box lookback X = 80 'Set Y = Near box",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 133,
+   "kya": "Why Tactical Macro Investing Still Makes Sense.",
+   "seekh": "Tactical macro: regime-aware allocation persists as edge.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 134,
+   "kya": "Trend Following Research 511 c26 511 16 March 2017 7:21 PM TABLE 26.2: Monthly Return Statistics for 50/50 Por",
+   "seekh": "Trend Following Research 511 c26 511 16 March 2017 7:21 PM TABLE 26.2: Monthly Return Statistics for 50/50 Por",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 135,
+   "kya": "512 Why Tactical Macro Investing Still Makes Sense c26 512 16 March 2017 7:21 PM HEDGE FUNDS MANAGED FUTURES H",
+   "seekh": "512 Why Tactical Macro Investing Still Makes Sense c26 512 16 March 2017 7:21 PM HEDGE FUNDS MANAGED FUTURES H",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 136,
+   "kya": "Trend Following Research 513 c26 513 16 March 2017 7:21 PM TABLE 26.3: Monthly Return Statistics for Portfolio",
+   "seekh": "Trend Following Research 513 c26 513 16 March 2017 7:21 PM TABLE 26.3: Monthly Return Statistics for Portfolio",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 137,
+   "kya": "514 Why Tactical Macro Investing Still Makes Sense c26 514 16 March 2017 7:21 PM FIGURE 26.1: Mean return of v",
+   "seekh": "514 Why Tactical Macro Investing Still Makes Sense c26 514 16 March 2017 7:21 PM FIGURE 26.1: Mean return of v",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 138,
+   "kya": "Trend Following Research 515 c26 515 16 March 2017 7:21 PM FIGURE 26.2: Standard deviation of varying allocati",
+   "seekh": "Trend Following Research 515 c26 515 16 March 2017 7:21 PM FIGURE 26.2: Standard deviation of varying allocati",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 139,
+   "kya": "516 Why Tactical Macro Investing Still Makes Sense c26 516 16 March 2017 7:21 PM FIGURE 26.3: Risk-adjusted re",
+   "seekh": "516 Why Tactical Macro Investing Still Makes Sense c26 516 16 March 2017 7:21 PM FIGURE 26.3: Risk-adjusted re",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 140,
+   "kya": "Trend Following Research 517 c26 517 16 March 2017 7:21 PM FIGURE 26.5: Kurtosis of 50/50 portfolios of stocks",
+   "seekh": "Trend Following Research 517 c26 517 16 March 2017 7:21 PM FIGURE 26.5: Kurtosis of 50/50 portfolios of stocks",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 141,
+   "kya": "518 Why Tactical Macro Investing Still Makes Sense c26 518 16 March 2017 7:21 PM TABLE 26.4: Performance Stati",
+   "seekh": "518 Why Tactical Macro Investing Still Makes Sense c26 518 16 March 2017 7:21 PM TABLE 26.4: Performance Stati",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 142,
+   "kya": "Trend Following Research 519 c26 519 16 March 2017 7:21 PM FIGURE 26.6: Efficient frontier for portfolios rang",
+   "seekh": "Trend Following Research 519 c26 519 16 March 2017 7:21 PM FIGURE 26.6: Efficient frontier for portfolios rang",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 143,
+   "kya": "520 Why Tactical Macro Investing Still Makes Sense c26 520 16 March 2017 7:21 PM TABLE A-1: Monthly Statistics",
+   "seekh": "520 Why Tactical Macro Investing Still Makes Sense c26 520 16 March 2017 7:21 PM TABLE A-1: Monthly Statistics",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 144,
+   "kya": "Trend Following Research 521 c26 521 16 March 2017 7:21 PM HF(%) Mean(%) StDev(%) Skew Kurt MF(%) Mean(%) StDe",
+   "seekh": "Trend Following Research 521 c26 521 16 March 2017 7:21 PM HF(%) Mean(%) StDev(%) Skew Kurt MF(%) Mean(%) StDe",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 145,
+   "kya": "522 Why Tactical Macro Investing Still Makes Sense c26 522 16 March 2017 7:21 PM FIGURE A-1: Mean return of 50",
+   "seekh": "522 Why Tactical Macro Investing Still Makes Sense c26 522 16 March 2017 7:21 PM FIGURE A-1: Mean return of 50",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 146,
+   "kya": "Trend Following Research 523 c26 523 16 March 2017 7:21 PM FIGURE A-3: Skewness of 50/50 portfolios of stocks,",
+   "seekh": "Trend Following Research 523 c26 523 16 March 2017 7:21 PM FIGURE A-3: Skewness of 50/50 portfolios of stocks,",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 147,
+   "kya": "524 Why Tactical Macro Investing Still Makes Sense c26 524 16 March 2017 7:21 PM Appendix B In this appendix, ",
+   "seekh": "524 Why Tactical Macro Investing Still Makes Sense c26 524 16 March 2017 7:21 PM Appendix B In this appendix,",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 148,
+   "kya": "Trend Following Research 525 c26 525 16 March 2017 7:21 PM TABLE B-3: Monthly Return Statistics for Portfolios",
+   "seekh": "Trend Following Research 525 c26 525 16 March 2017 7:21 PM TABLE B-3: Monthly Return Statistics for Portfolios",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 149,
+   "kya": "526 Why Tactical Macro Investing Still Makes Sense c26 526 16 March 2017 7:21 PM FIGURE B-1: Mean return of 50",
+   "seekh": "526 Why Tactical Macro Investing Still Makes Sense c26 526 16 March 2017 7:21 PM FIGURE B-1: Mean return of 50",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 150,
+   "kya": "Trend Following Research 527 c26 527 16 March 2017 7:21 PM FIGURE B-2: Standard deviation of 50/50 portfolios ",
+   "seekh": "Trend Following Research 527 c26 527 16 March 2017 7:21 PM FIGURE B-2: Standard deviation of 50/50 portfolios",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 151,
+   "kya": "528 Why Tactical Macro Investing Still Makes Sense c26 528 16 March 2017 7:21 PM FIGURE B-3: Skewness of 50/50",
+   "seekh": "528 Why Tactical Macro Investing Still Makes Sense c26 528 16 March 2017 7:21 PM FIGURE B-3: Skewness of 50/50",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 152,
+   "kya": "Trend Following Research 529 c26 529 16 March 2017 7:21 PM FIGURE B-4: Kurtosis of 50/50 portfolios of stocks,",
+   "seekh": "Trend Following Research 529 c26 529 16 March 2017 7:21 PM FIGURE B-4: Kurtosis of 50/50 portfolios of stocks,",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 153,
+   "kya": "Trend Following Research 537 c27 537 15 March 2017 7:34 PM TABLE 27.1: Data Sources and Summary Statistics Mar",
+   "seekh": "Trend Following Research 537 c27 537 15 March 2017 7:34 PM TABLE 27.1: Data Sources and Summary Statistics Mar",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 154,
+   "kya": "Trend Following Research 539 c27 539 15 March 2017 7:34 PM FIGURE 27.1: Excess Return Index and Estimated Carr",
+   "seekh": "Trend Following Research 539 c27 539 15 March 2017 7:34 PM FIGURE 27.1: Excess Return Index and Estimated Carr",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 155,
+   "kya": "Carry and Trend in Lots of Places.",
+   "seekh": "Carry+trend across markets = premium harvesting basket.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 156,
+   "kya": "Trend Following Research 541 c27 541 15 March 2017 7:34 PM TABLE 27.3: Proportion of History in Each Carry and",
+   "seekh": "Trend Following Research 541 c27 541 15 March 2017 7:34 PM TABLE 27.3: Proportion of History in Each Carry and",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 157,
+   "kya": "542 Carry and Trend in Lots of Places c27 542 15 March 2017 7:34 PM Frequency by Category Carry>0 Carry<0 Mark",
+   "seekh": "542 Carry and Trend in Lots of Places c27 542 15 March 2017 7:34 PM Frequency by Category Carry>0 Carry<0 Mark",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 158,
+   "kya": "Trend Following Research 543 c27 543 15 March 2017 7:34 PM Annualized Returns by Quadrant Annualized Return/Vo",
+   "seekh": "Trend Following Research 543 c27 543 15 March 2017 7:34 PM Annualized Returns by Quadrant Annualized Return/Vo",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 159,
+   "kya": "Trend Following Research 545 c27 545 15 March 2017 7:34 PM TABLE 27.5: Full Table of Results by Market, Maximu",
+   "seekh": "Trend Following Research 545 c27 545 15 March 2017 7:34 PM TABLE 27.5: Full Table of Results by Market, Maximu",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 160,
+   "kya": "546 Carry and Trend in Lots of Places c27 546 15 March 2017 7:34 PM Annualized Returns by Category Sharpe Rati",
+   "seekh": "546 Carry and Trend in Lots of Places c27 546 15 March 2017 7:34 PM Annualized Returns by Category Sharpe Rati",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 161,
+   "kya": "Trend Following Research 553 c28 553 15 March 2017 7:39 PM 6.00 5.50 4.50 3.50 2.50 2.00 1. 50 1. 00 0.50 0.00",
+   "seekh": "Trend Following Research 553 c28 553 15 March 2017 7:39 PM 6.00 5.50 4.50 3.50 2.50 2.00 1. 50 1. 00 0.50 0.00",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/trend_following_covel_fulltext.txt); PARTIAL excerpt (book pages ~20-553) with running headers naming source chapter; internal page numbers differ from PDF pages.",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 2,
+   "NO-BAKE": 159
+  },
+  "torch": {
+   "none": 24,
+   "direction": 105,
+   "loss-kam": 23,
+   "protect": 9
+  }
+ },
+ "zero_miss_check": {
+  "total": 161,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

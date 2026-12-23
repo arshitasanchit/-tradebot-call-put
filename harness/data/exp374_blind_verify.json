@@ -1,0 +1,22 @@
+{
+ "part_a_rzy": {
+  "bars": 210622,
+  "cuts_tested": 30,
+  "blind_pass": 30,
+  "leaks": [],
+  "baseline_trades": 1170
+ },
+ "part_b_formulas": {
+  "strategies": [
+   "buy_hold",
+   "tsmom_126",
+   "tsmom_63",
+   "zscore_mr"
+  ],
+  "cuts_tested": 50,
+  "checks": 200,
+  "blind_pass": 200,
+  "leaks": []
+ },
+ "verdict": "BLIND VERIFIED: future-garbage perturbation pe bar-i tak ke decisions bit-exact same (RZY 5m 30/30 cuts, formulas 200/200 checks). Engine ko agle minute ka data NAHI dikhta \u2014 live jaisa hi chalta hai."
+}

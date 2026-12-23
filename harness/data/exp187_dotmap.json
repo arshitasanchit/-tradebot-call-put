@@ -1,0 +1,86 @@
+[
+ {
+  "f": "1. Overnight global futures (GIFT Nifty, DAX, Nikkei)",
+  "start": "Asia/Europe session close",
+  "connect": "SPY open gap + first-hour flow",
+  "proxy": "gap (prev_day_close)",
+  "status": "BAKED (gap_dn_mult 2.0, gap_dn_boost_th)"
+ },
+ {
+  "f": "2. Sector rotation (12 ETF breadth)",
+  "start": "money sector-to-sector move",
+  "connect": "index internals, SPY direction agreement",
+  "proxy": "breadth_pos_frac (fracs_for)",
+  "status": "BAKED (breadth_strong_mult 1.25, brweak blocks)"
+ },
+ {
+  "f": "3. Rates (Treasury yields, Fed path)",
+  "start": "FOMC/CPI/data prints",
+  "connect": "discount rates -> equity multiple + sector rotation",
+  "proxy": "event_days (macro dates)",
+  "status": "PARTIAL (event_days baked; live yields = data-NA, FRED pending)"
+ },
+ {
+  "f": "4. Dollar/FX (DXY)",
+  "start": "Fed divergence, global risk",
+  "connect": "multinationals earnings, commodities, EM flows",
+  "proxy": "NONE",
+  "status": "data-NA (exp106 precedent: DXY notes)"
+ },
+ {
+  "f": "5. Commodities (oil/gold)",
+  "start": "supply shocks, inflation trade",
+  "connect": "inflation expectations -> rates -> equity",
+  "proxy": "NONE",
+  "status": "data-NA"
+ },
+ {
+  "f": "6. News/macro calendar (FOMC, CPI, NFP)",
+  "start": "scheduled prints",
+  "connect": "vol expansion, gap, trend day",
+  "proxy": "event_days + event_day_mult 1.5",
+  "status": "BAKED"
+ },
+ {
+  "f": "7. VIX/vol complex",
+  "start": "option dealers hedge",
+  "connect": "gamma imbalance -> intraday swings",
+  "proxy": "premium sim (PaperBroker)",
+  "status": "TESTED-REJECT (VIX>=15 boost dd -39.2)"
+ },
+ {
+  "f": "8. Options gamma/expiry cycle",
+  "start": "dealer hedging + monthly expiry",
+  "connect": "pinning, OPEX-week flow, Friday unwind",
+  "proxy": "gamma_expiry_weekdays=(4,) baked; OPEX-week = PART B abhi",
+  "status": "PARTIAL -> exp187 Stage B"
+ },
+ {
+  "f": "9. Session microstructure (open/lunch/close auctions)",
+  "start": "exchange auction mechanics",
+  "connect": "first-hour jerk, lunch calm, close imbalance",
+  "proxy": "tod (exp183: 9h/15h jerkiest, 13-14h calm)",
+  "status": "BAKED (block_call_after 13.5)"
+ },
+ {
+  "f": "10. Algo/HFT flow (takers vs walls vs stops)",
+  "start": "microstructure buttons",
+  "connect": "vol clustering, push-fade, stop-runs",
+  "proxy": "vol_ratio, stretch (exp183/184)",
+  "status": "BAKED (vol_rising 2.0, dead_zone, high_vol gate)"
+ },
+ {
+  "f": "11. Retail sentiment/fear-greed",
+  "start": "social flow, FOMO",
+  "connect": "volume spikes, late-session chases",
+  "proxy": "NONE (direct)",
+  "status": "data-NA (proxy vol_ratio indirectly)"
+ },
+ {
+  "f": "12. Multi-day regime (trend/range weeks)",
+  "start": "institutional accumulation cycles",
+  "connect": "day-to-day drift, regime persistence",
+  "proxy": "prev-day direction, ADX",
+  "status": "TESTED-REJECT/INVERTED (trend family exp106/110/130/132)"
+ }
+]

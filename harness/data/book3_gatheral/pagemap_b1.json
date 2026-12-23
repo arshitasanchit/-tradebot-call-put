@@ -1,0 +1,171 @@
+{
+ "book": "book3_gatheral",
+ "batch": "b1",
+ "pages": {
+  "1": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "2": {
+   "kya": "Title: The Volatility Surface, A Practitioner's Guide, Jim Gatheral, foreword by Nassim Nicholas Taleb, Wiley",
+   "seekh": "NO-APPLICABLE (identification page)",
+   "status": "DEEP-READ"
+  },
+  "3": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "4": {
+   "kya": "Further praise: Platen, Haug ('anybody not interested in going beyond Black-Scholes isn't going far'), Davis, Shepepeleva",
+   "seekh": "reference praise; zero-page-miss documented",
+   "status": "DEEP-READ"
+  },
+  "5": {
+   "kya": "Wiley Finance series blurb",
+   "seekh": "NO-APPLICABLE (series page)",
+   "status": "DEEP-READ"
+  },
+  "6": {
+   "kya": "Title page repeat",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "7": {
+   "kya": "Copyright 2006, Wiley, Hoboken",
+   "seekh": "NO-APPLICABLE (copyright; ISBN 0-471-79251-9; 2006-era book, pre-GFC + pre-0DTE era data)",
+   "status": "DEEP-READ"
+  },
+  "8": {
+   "kya": "Dedication: To Yukiko and Ayako",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "9": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "10": {
+   "kya": "TOC p1: Ch1 Stochastic Volatility and Local Volatility; Ch2 Heston; Ch3 Implied Vol Surface; Ch4 Heston-Nandi; Ch5 Adding Jumps",
+   "seekh": "CHAPTER MAP captured (durable)",
+   "status": "DEEP-READ"
+  },
+  "11": {
+   "kya": "TOC p2: Ch6 Default Risk; Ch7 Asymptotics; Ch8 Dynamics of Vol Surface; Ch9 Barrier Options; Ch10 Exotic Cliquets",
+   "seekh": "CHAPTER MAP captured",
+   "status": "DEEP-READ"
+  },
+  "12": {
+   "kya": "TOC p3: Ch11 Volatility Derivatives (variance swaps, VIX, convexity); Bibliography; Index",
+   "seekh": "CHAPTER MAP captured",
+   "status": "DEEP-READ"
+  },
+  "13": {
+   "kya": "List of Figures p1: Fig1.1 SPX log returns 1984-2004 (-22.9% Oct 19 1987); Fig1.2 77yr SPX freq dist vs normal; Fig1.3 Q-Q extreme tails",
+   "seekh": "SEEKH: fat tails structural in 77yr sample — q3 overnight-kurtosis lineage confirm",
+   "status": "DEEP-READ"
+  },
+  "14": {
+   "kya": "List of Figures p2-3: SVI fits, ATM skew vs expiry, Heston vs empirical surface",
+   "seekh": "SEEKH: SVI parameterization = standard vol-surface fit; skew decay shape engine-irrelevant (no chain data) PENDING-EXTERNAL family",
+   "status": "DEEP-READ"
+  },
+  "15": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "16": {
+   "kya": "List of Figures: Merton default vols, cliquet payoffs, barrier ratios",
+   "seekh": "reference; exotic payoffs engine-NA",
+   "status": "DEEP-READ"
+  },
+  "17": {
+   "kya": "List of Figures: Napoleon coupons, variance swap payoff, VXB convexity adjustments",
+   "seekh": "SEEKH: Fig11.1 variance vs vol swap convexity payoff shape (kink at strike) — context for vol-derivatives ch11",
+   "status": "DEEP-READ"
+  },
+  "18": {
+   "kya": "List of Tables: SPX ATM variance/skews Sep 15 2005, Heston fit params, jump fits, VXB convexity Dec 8 2004",
+   "seekh": "SEEKH: Table 11.1 empirical VXB convexity adjustments = realized-vs-implied premium data point",
+   "status": "DEEP-READ"
+  },
+  "19": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "20": {
+   "kya": "Foreword (Taleb) p1: models = consistency tools NOT top-down reality maps; absence-of-arbitrage golden rule; power-law compatible vol fudging",
+   "seekh": "CORE SEEKH (process): 'model = tool for consistency, minimal claims about true distribution' — bake-bar spirit: minimal-claim, positive-proof discipline; supports 2b rules",
+   "status": "DEEP-READ"
+  },
+  "21": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "22": {
+   "kya": "Foreword (Taleb) p2: Gatheral as trader-quant; models shouldn't claim top-down statistical mapping",
+   "seekh": "SEEKH: practitioner-skeptic stance = ILAAJ verify-with-data ethos cross-confirm",
+   "status": "DEEP-READ"
+  },
+  "23": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "24": {
+   "kya": "Preface p1: implied vol depends on strike+expiry = vol surface; pricing over hedging emphasis",
+   "seekh": "SEEKH: 'hedging affects width of return distribution, not expectation; no clever hedging fixes initial mispricing' — aligns book1 Ch6 (hedge=risk-shaping)",
+   "status": "DEEP-READ"
+  },
+  "25": {
+   "kya": "Preface p2: weighted-average-over-scenarios representation of IV; practitioner's guide intent",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "26": {
+   "kya": "Preface p3: book organization — Ch1-5 theory (SV/local/Heston/jumps), Ch6-11 practical (default, asymptotics, dynamics, barriers, cliquets, vol derivatives)",
+   "seekh": "framework map",
+   "status": "DEEP-READ"
+  },
+  "27": {
+   "kya": "Preface p4: local variance = risk-neutral expectation of instantaneous variance (applied repeatedly)",
+   "seekh": "CORE FORMULA SEEKH: E[local var] structure — basis of ch11 variance-swap results; supports vol-premium decomposition (q2 lineage)",
+   "status": "DEEP-READ"
+  },
+  "28": {
+   "kya": "Preface p5: Ch5 jumps — SVJ wins; Ch8 dynamics unrealistic for local-vol models",
+   "seekh": "SEEKH: local-vol dynamics unrealistic = sticky-strike/sticky-delta debate seed; engine has no chain so PENDING-EXTERNAL",
+   "status": "DEEP-READ"
+  },
+  "29": {
+   "kya": "Preface p6: cliquets/Napoleons caused dealers substantial pain; Ch11 quadratic-variation claims most robust results",
+   "seekh": "SEEKH: vol-derivatives = most model-independent corner of quant finance (spanning theorem seed)",
+   "status": "DEEP-READ"
+  },
+  "30": {
+   "kya": "Acknowledgments",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "31": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "32": {
+   "kya": "Ch1 start: SV = volatility varies randomly; SV models self-consistently explain smile; SV price process = Brownian motion subordinated to random clock (trading time = volume/frequency, Clark 1973)",
+   "seekh": "CORE SEEKH: trading-time clock (volume↔volatility) = q9 vol-vol/volume link (book1 q9 corr 0.61 CONFIRMED) — direct theoretical support; engine vol-chop/volume context",
+   "status": "DEEP-READ"
+  }
+ },
+ "coverage": {
+  "from": 1,
+  "to": 32,
+  "deep": 32
+ }
+}

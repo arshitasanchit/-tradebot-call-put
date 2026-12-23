@@ -1,0 +1,66 @@
+{
+ "exp": "exp308",
+ "batch": "b15",
+ "trigger": "exp307 audit CRITICAL FINDING: 175-page unread hole (CH14 Behavioral + CH15 Pattern Recognition + CH16 Day Trading + CH17 Adaptive opening, fulltext PDF 637-811)",
+ "wheel1_read_and_cells": {
+  "pages_read": 175,
+  "pagemap_entries": 175,
+  "cells": "P0-P9 (cells_b15_results.json)",
+  "headline": "P0 sanity PASS (after placeholder-check bugfix); P1 Fib retrace >=38.2% in 70-82% of swings BUT random-walk parity 0.725 = descriptive, coincidence resolved per book's own open question p649; P2 gaps: cont/rev ~50/50 + fade ~0 = gap signal dead on SPY (p773 decay CONFIRMED); P3 weekday regime-fragile NOT CONFIRMED (Tuesday-rev spread <3pt vs unconditional); P4 DeMark projected range CONFIRMED descriptive (levels not signals, C1 cross-impl exact); P5 shock-continuation NOT CONFIRMED -> MONITOR (aligned 5d drift -104bp on C7 census n=12; shocks reverse on SPY, cross-confirms C7/exp302/exp304); P7 first-bar follow-through -1.17bp sub-cost NOT CONFIRMED; P8 news/COT DATA-NA documented; P9 EWO 95% agrees MA60 = C4 family-consolidated, Gann/astro/lunar noise-class",
+  "bugfixes_during": [
+   "C13-adjacent: zigzag shared-extreme bug caught by P1 random-walk control returning 0 retraces (rw_frac=0 exposed the broken alternation) - rewritten with proper up-leg/down-leg extremes",
+   "P7 look-ahead bug: alignment used today's own close direction; fixed to previous-day direction"
+  ]
+ },
+ "wheel2_gauntlet": {
+  "file": "exp308_b15_gauntlet.json",
+  "survivors_by_ir": [
+   "P6_mcginley60 (IR 0.268)",
+   "P6_kama_er20 (IR 0.209)"
+  ],
+  "kills": [
+   "P6_mcginley60: timing -3.407/day BETA-DISGUISE FAIL (adjusted bar also fail -113.2)",
+   "P6_kama_er20: timing -3.839/day BETA-DISGUISE FAIL + both-era FAIL (post-2022 -1118.1) + adjusted bar fail"
+  ],
+  "steps_6_14": "moot after scan-stage kill (exp306 protocol)"
+ },
+ "causes": [
+  {
+   "id": "C15",
+   "event": "5TH CONFIRM (BETA-DISGUISE BAR)",
+   "detail": "adaptive-period overlays (KAMA/VIDYA/McGinley) join the disguise class alongside sizing C11, timing C14, allocation overlays - 5 independent kills now: exp303 fade, exp304 martingale, exp305 wait-entry, exp306 allocation, exp308 adaptive-MA. Adaptation of the calculation period = risk-normalizer, not alpha: every variant's positive IR is just era-concentrated B&H beta (top5 82-106% of net).",
+   "doctrine": "ANY overlay that only reshapes exposure to the same underlying day-stream must clear the timing-value bar (>=0) BEFORE IR is even discussed"
+  },
+  {
+   "id": "C12",
+   "event": "note (rare-event noise ceiling)",
+   "detail": "book's shock-continuation claim (continue ~10 days, downward most profitable) NOT reproduced on SPY 10y: aligned 5d drift -104bp on the C7 census (n=12, 3.5x-ATR10) and -43bp on the book's own 2x-ATR60 list (n=174). Downward shocks bounce +23bp at 5d. Shocks on SPY = reversal risk, confirming C7 standing monitor; no engine change"
+  },
+  {
+   "id": "C4",
+   "event": "note (family consolidation)",
+   "detail": "Elliott's mechanical core (EWO = MA5-MA34) long-state agrees with MA60 trend 95% of on-days -> wave tools consolidate into the trend family; no new bake surface"
+  },
+  {
+   "id": "C9",
+   "event": "note (synthetic-sanity as doctrine-tester)",
+   "detail": "Fibonacci 38.2% respect is RW-parity: the random-walk control answers the book's own 'coincidence vs significance' question (p649) - coincidence. C9 controls are now mandatory for any pattern-prevalence claim"
+  }
+ ],
+ "doctrine_notes": [
+  "gap-edge decay (p773) CONFIRMED on SPY: 231 gaps >=100bp, intraday fade from open -0.6bp, next-day cont/rev ~50/50 - no gap signal on liquid index",
+  "weekday/weekend patterns (Tuesday-rev 54%, Friday XOOOX 64%, Monday open-fade 37%) are per-market and 2000-2011 era-specific; SPY 10y spreads <3pt = regime-fragile doctrine, not rules",
+  "day-trading cost math (p761/763: trend 1/3 winners needs 2:1, 10% unables cut PF 1.66->1.50) = standing cost-bar doctrine for any future intraday cell",
+  "DeMark projected ranges and Kaufman 55%-neutral consensus = descriptive levels, kept out of engine (no signal claim)"
+ ],
+ "monitors": [
+  "C7 shock census stays standing (n=12 @3.5x-ATR10; exp302 alignment verified again)",
+  "P2 gap stats re-census only if data window extends"
+ ],
+ "batch_verdict": "ZERO BAKE",
+ "hole_closure": {
+  "pages_read": 175,
+  "pagemap": "pagemap_b15.json 175/175 contiguous",
+  "status": "CLOSED - BOOK#5 TRULY COMPLETE, mantra 100% (no unread content pages remain per TOC cross-check)"
+ }
+}

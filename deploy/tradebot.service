@@ -1,0 +1,16 @@
+[Unit]
+Description=Tradebot EMA9/VWAP 24/7 options trader
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/tradebot
+ExecStart=/usr/bin/python3 /opt/tradebot/run.py --config /opt/tradebot/config.yaml
+Restart=always
+RestartSec=10
+Environment=ALPACA_KEY_ID=__SET_YOUR_KEY__
+Environment=ALPACA_SECRET_KEY=__SET_YOUR_SECRET__
+
+[Install]
+WantedBy=multi-user.target

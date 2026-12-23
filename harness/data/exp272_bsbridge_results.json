@@ -1,0 +1,66 @@
+{
+ "exp": 272,
+ "name": "BS-TP BRIDGE (bookscore-conditional TP) \u2014 cause-ka-cause round \u2014 NO BAKE (monster-fragility), surgery EXACT-safe documented",
+ "root_cause_chain": {
+  "L1": "exp270 tp15ts18 fail: pre-era -119.99 + per-year 4/7 + 2026 -653.90",
+  "L2": "exp271: changed trades ex-ante indistinguishable (side/VIX/VIX-chg fail) -> bridge impossible THA us feature-set pe",
+  "L3 (cause ka cause)": "log_meta surgery se richer causal features mile (tod/pdchg/bs/brkdn/nocsd) -> bs (bookscore) SPLIT MILA: bs>=+1 changed-trades -1,661.8 / bs<=0 +1,061.7; dono TP15-losers (2018-02-28 bs=1, 2020-06-16 bs=2) aur dono TP15-winners (2021-12-20 bs=-1, 2024-12-18 bs=0) sahi bucket me. Theoretical motive: high-positive bookscore din pe late PUT = continuation-chase (exp262/269 inverted-signal seekh).",
+  "L3-verdict": "separator REAL tha \u2014 exp271 ka 'impossible' sirf feature-gap tha, feature-space me bookscore pehle se engine me tha (BAKE #38)"
+ },
+ "surgery": "smart_exit.py tp_pct_override getattr (default None=config, EXACT-safe) + worker bs_tp_bridge/bs_tp_bridge_th/bs_tp_bridge_tp OV keys default-off + buy_option wrap + bookscore force-compute; commit 13e122d; EXACT PASS 70t +5,958.13 to-the-cent",
+ "results": {
+  "official_60d": {
+   "bs0_th0": {
+    "net": 6514.25,
+    "delta": 556.12,
+    "dd": -214.41,
+    "dd_note": "SAME as base"
+   },
+   "bsp1_th1": {
+    "net": 6187.57,
+    "dd": -217.69
+   },
+   "bsm1_th-1": {
+    "net": 5958.13,
+    "note": "EXACT base (official me bs<=-1 changed trade hi nahi)"
+   }
+  },
+  "ten_y_120chunks": {
+   "base": 20532.72,
+   "bsm1": {
+    "net": 20776.19,
+    "delta": 243.47,
+    "pre": 8597,
+    "post": 12179,
+    "years": "1/0"
+   },
+   "bs0": {
+    "net": 21432.21,
+    "delta": 899.49,
+    "pre": 8597,
+    "post": 12835,
+    "years": "3/2 (2026 -272 residual, 2024 +913)"
+   },
+   "bsp1": {
+    "net": 22620.02,
+    "delta": 2087.3,
+    "pre": 9985,
+    "post": 12635,
+    "years": "5/3 (2026 -653.90, 2018 -112)"
+   }
+  },
+  "th_curve_knife_edge": "th=-1: +243 | th=0: +899 | th=+1: +2,087 | th=+2 (~tp15ts18): +516 -> bs=2 bucket = -1,571 swing (2018/2020 monsters) = THRESHOLD KNIFE-EDGE"
+ },
+ "bakebar": {
+  "bs0": "rules 1-4 PASS (net/dd/dono-eras/official) par MONSTER-CHECK FAIL: edge ka ~78% EK trade (2024-12-18 bs=0, +913); minus wo trade = -14 ~ base. PER-YEAR partial (2026 -272 residual)",
+  "bsm1": "MONSTER-CHECK FAIL 100% (edge = EK trade 2021-12-20 +250)",
+  "bsp1": "MONSTER (2024 +913 inside) + 2026 -653.90 recent-year + knife-edge th (1->2 swing -1,571). FAIL",
+  "verdict": "NO BAKE \u2014 sab cells monster-fragile. Bridge mechanics sahi, separator genuine, par harvest kiya hua edge tail-monster REPOSITIONING hai, distributed edge nahi (U1 tail-mirror)."
+ },
+ "why_still_valuable": [
+  "exp270 ka pre-era fail bridge ne FIX kiya (bs0 pre +243 better, bsp1 pre +1,632 better) aur 2026 -654 -> -272 half \u2014 separator directionally REAL",
+  "Surgery EXACT-safe documented: flip-switch bs_tp_bridge:true + bs_tp_bridge_th (0/1) \u2014 future me jab tail-fragility ka koi solution mile (e.g. position-sizing on tail-risk) to ye ready hai",
+  "BRIDGE-DEATH PATTERN seekh ab REFINED: exit-side bridge feature-space me exist KARTA hai (bookscore), par exit-side edge ka nature hi monster-lumpy hai \u2014 separator milne se fragility nahi jata"
+ ],
+ "baseline": "UNTOUCHED 70t +5,958.13 / 55.7% / dd -214.41; 10y +20,532.72; 130 tests"
+}

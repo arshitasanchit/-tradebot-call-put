@@ -1,0 +1,8 @@
+{
+ "design": "real-life Rs100, 10y, all real costs (spread+theta) included, compounding; engine/combo = native broker paths (measured); scheme-alone-premium = compounding sim from measured s05 trade-returns (approx)",
+ "engine_alone": {"rs100_final": 281.12, "ret_pct": 181.1, "cagr": 10.9, "max_dd_pct": -11.6, "win_pct": 38.1},
+ "scheme_alone_premium": {"rs100_final_approx": 125.69, "ret_pct_approx": 25.7, "cagr_approx": 2.3, "win_pct": 50.7, "note": "s05 half-size sim; full-size ~Rs148"},
+ "combo_engine_module_s05": {"rs100_final": 305.33, "ret_pct": 205.3, "cagr": 11.9, "win_pct": null},
+ "scheme_spot_paper_fantasy": {"rs100_final": 1075.0, "ret_pct": 975.0, "note": "ZERO-cost spot, NOT real"},
+ "verdict": "REAL LIFE: ENGINE AAGE (Rs281 vs scheme Rs126-148); combo best (Rs305) par NO BAKE (dd fail)"
+}

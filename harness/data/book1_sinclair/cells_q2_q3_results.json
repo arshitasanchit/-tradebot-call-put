@@ -1,0 +1,106 @@
+{
+ "q3_overnight_kurtosis": {
+  "verdict": "PASS",
+  "overnight": {
+   "n": 2507,
+   "skew": -2.156,
+   "excess_kurt": 37.11,
+   "ann_vol": 0.1169
+  },
+  "intraday": {
+   "n": 2507,
+   "skew": 0.397,
+   "excess_kurt": 12.75,
+   "ann_vol": 0.1398
+  },
+  "overnight_variance_share": 0.411,
+  "kurtosis_ratio_on/intra": 2.91,
+  "benchmark": "Sinclair Ch3: tails live overnight (JNJ 119 vs 7). SPY index share 41pct vs book 85-90pct single-stock \u2014 documented asset-class diff.",
+  "engine_implication": "overnight-avoidance + gap-risk sizing justified"
+ },
+ "q2_vix_bucket_premium": {
+  "verdict": "PASS-CORE + FLIP-TEST-PENDING-EXTERNAL",
+  "ilaj_history": "FAIL-1 header cause (observation_date/VIXCLS) -> fixed; FAIL-2 units cause (VIX points vs RV decimal -> flat 0.99 artifact) -> fixed with v/100",
+  "mean_RV30_ann": 0.1531,
+  "buckets": {
+   "<20": {
+    "n": 1697,
+    "meanVIX": 15.03,
+    "meanRV": 12.65,
+    "prem_rel": 0.1554,
+    "prem_pts": 2.38
+   },
+   "20-30": {
+    "n": 625,
+    "meanVIX": 23.9,
+    "meanRV": 19.15,
+    "prem_rel": 0.198,
+    "prem_pts": 4.76
+   },
+   "30-40": {
+    "n": 115,
+    "meanVIX": 32.92,
+    "meanRV": 24.77,
+    "prem_rel": 0.2492,
+    "prem_pts": 8.15
+   },
+   "40-50": {
+    "n": 20,
+    "meanVIX": 43.1,
+    "meanRV": 33.93,
+    "prem_rel": 0.2138,
+    "prem_pts": 9.17
+   },
+   ">50": {
+    "n": 19,
+    "meanVIX": 63.13,
+    "meanRV": 49.49,
+    "prem_rel": 0.207,
+    "prem_pts": 13.63
+   }
+  },
+  "benchmark_ch4": "<20:27.75pct, 20-30:19.78, 30-40:13.73, 40-50:9.26, >50:-11.52 FLIP",
+  "findings": [
+   "CORE CONFIRMED: positive vol premium at ALL VIX levels in 10y SPY (2016-2026); VIX overstates forward RV30 everywhere",
+   "PATTERN DIFFERS: prem_rel does NOT decline monotonically \u2014 rises to peak 0.249 at 30-40 then plateaus ~0.21; book's era (1990-2012) had richer low-VIX premium (27.75 vs our 15.5)",
+   "NO NEGATIVE FLIP at >50 in our sample: n=19, all 2020-03 COVID + 2025-04-08; mean VIX 63.1 vs forward RV30 49.5 \u2014 premium stayed +0.21 (book flip came from 2008-type regime absent from our window)",
+   "PREMIUM IN POINTS RISES with level: 2.4 -> 4.8 -> 8.2 -> 9.2 -> 13.6 pts (de-bias must be level-dependent, NOT constant 3.09 pts)",
+   "n>50=19 too small for any bake-grade rule; flip-test needs pre-2016 VIX history -> PENDING-EXTERNAL"
+  ],
+  "engine_implication": "IV de-bias: subtract level-dependent premium (bucket prem_pts table), never a constant; NO VIX>50-buy-vol rule bakeable from this sample"
+ },
+ "q9_volume_vol": {
+  "verdict": "PASS",
+  "corr_absret_volume": 0.6106,
+  "corr_absret_logvolume": 0.537,
+  "corr_sqret_volume": 0.5071,
+  "clark_beta_r2_per_volume": 8.073e-12,
+  "benchmark_ch3": "0.85 per-trade, 0.68 daily abs \u2014 our 0.61 daily abs is in-family (SPY index, 5m-aggregated volume)",
+  "engine_implication": "volume = auxiliary vol confirmation; reporting-level seekh (volume spike as vol-regime corroborator)"
+ },
+ "updated": "2026-12-07 BOOK MANTRA: q3 PASS, q2 PASS-CORE, q9 PASS, q4 PASS",
+ "q4_200dma_regime": {
+  "verdict": "PASS",
+  "window": "SPY 10y, 2308 regime days (causal 200DMA on prior closes)",
+  "above_200dma": {
+   "n": 1865,
+   "ann_ret_pct": 24.37,
+   "ann_vol_pct": 13.39,
+   "median20d_vol_pct": 12.0
+  },
+  "below_200dma": {
+   "n": 443,
+   "ann_ret_pct": -33.35,
+   "ann_vol_pct": 33.12,
+   "median20d_vol_pct": 25.0
+  },
+  "vol_ratio_below_over_above": 2.07,
+  "benchmark_ch3": "median vol 21.6 vs 12.1 (book S&P era) \u2014 direction + magnitude in-family: above-regime ~12pct MATCHES book's 12.1 exactly",
+  "findings": [
+   "REGIME SEPARATOR CONFIRMED: below-200DMA vol is 2.07x above-regime (25.0 vs 12.0 median ann)",
+   "RETURN SPLIT EXTREME: above +24.4pct/yr vs below -33.4pct/yr \u2014 200DMA is a strong return AND vol regime line on SPY 10y",
+   "engine hook: 200DMA (or price-vs-MA) is a legitimate vol-regime/size OV candidate"
+  ],
+  "engine_implication": "regime-aware sizing candidate (q4 engine OV cell later, bake-bar 5/5 gate)"
+ }
+}

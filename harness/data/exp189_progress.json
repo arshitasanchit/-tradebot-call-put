@@ -1,0 +1,250 @@
+{
+ "baseline": {
+  "trades": 25,
+  "net": 5897.63,
+  "dd": -17.19,
+  "boosted": 0,
+  "win": 72.0,
+  "entries_on_blocked": 0
+ },
+ "divergence": {
+  "removed_n": 6,
+  "removed_net": 684.7,
+  "removed_win": 66.7,
+  "removed_by_year": {
+   "2026": [
+    6,
+    684.7
+   ]
+  }
+ },
+ "screens": {
+  "W1_cooldown6": {
+   "trades": 24,
+   "net": 5898.45,
+   "dd": -17.19
+  },
+  "W1_cooldown12": {
+   "trades": 23,
+   "net": 4666.57,
+   "dd": -18.01
+  },
+  "W2_consec125": {
+   "trades": 25,
+   "net": 5897.63,
+   "dd": -17.19
+  },
+  "W2_consec150": {
+   "trades": 25,
+   "net": 5897.63,
+   "dd": -17.19
+  },
+  "W3_p12": {
+   "trades": 25,
+   "net": 5897.63,
+   "dd": -17.19
+  },
+  "W4_dd_gate_block": {
+   "trades": 5,
+   "net": 1543.24,
+   "dd": -17.19
+  },
+  "W5_ftd_boost": {
+   "trades": 25,
+   "net": 5897.63,
+   "dd": -17.19
+  }
+ },
+ "y10_consec125": {
+  "tag": "consec125",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 3772.85,
+  "era": {
+   "pre2022": -513.54,
+   "post2022": 4286.39
+  },
+  "worst_chunk_dd": -1383.64
+ },
+ "y10_consec150": {
+  "tag": "consec150",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 3665.05,
+  "era": {
+   "pre2022": -477.3,
+   "post2022": 4142.35
+  },
+  "worst_chunk_dd": -1395.87
+ },
+ "y10_cooldown6": {
+  "tag": "cooldown6",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 799,
+  "net": 3593.29,
+  "era": {
+   "pre2022": -396.62,
+   "post2022": 3989.91
+  },
+  "worst_chunk_dd": -1182.62
+ },
+ "y10_p12": {
+  "tag": "p12",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 780,
+  "net": 5430.9,
+  "era": {
+   "pre2022": 478.68,
+   "post2022": 4952.22
+  },
+  "worst_chunk_dd": -1132.76
+ },
+ "y10_ddgate_block": {
+  "tag": "ddgate_block",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 714,
+  "net": 5306.47,
+  "era": {
+   "pre2022": 1693.73,
+   "post2022": 3612.74
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_ftd_boost": {
+  "tag": "ftd_boost",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 3865.5,
+  "era": {
+   "pre2022": -501.54,
+   "post2022": 4367.04
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_block_sweep": {
+  "tag": "loo_block_sweep",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 835,
+  "net": 3475.53,
+  "era": {
+   "pre2022": -581.55,
+   "post2022": 4057.08
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_block_call_after": {
+  "tag": "loo_block_call_after",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 1520,
+  "net": -800.86,
+  "era": {
+   "pre2022": -2035.2,
+   "post2022": 1234.34
+  },
+  "worst_chunk_dd": -5663.74
+ },
+ "y10_loo_dead_zone": {
+  "tag": "loo_dead_zone",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 3723.18,
+  "era": {
+   "pre2022": -443.64,
+   "post2022": 4166.82
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_high_vol": {
+  "tag": "loo_high_vol",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 3862.01,
+  "era": {
+   "pre2022": -567.49,
+   "post2022": 4429.5
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_entry_vol_dead": {
+  "tag": "loo_entry_vol_dead",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 869,
+  "net": 886.65,
+  "era": {
+   "pre2022": -2109.15,
+   "post2022": 2995.8
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_gap_dip": {
+  "tag": "loo_gap_dip",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 869,
+  "net": 886.65,
+  "era": {
+   "pre2022": -2109.15,
+   "post2022": 2995.8
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_tight_cross": {
+  "tag": "loo_tight_cross",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 4499.44,
+  "era": {
+   "pre2022": -13.08,
+   "post2022": 4512.52
+  },
+  "worst_chunk_dd": -1363.0
+ },
+ "y10_loo_gamma_fri": {
+  "tag": "loo_gamma_fri",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 4087.57,
+  "era": {
+   "pre2022": -339.21,
+   "post2022": 4426.78
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_event_days": {
+  "tag": "loo_event_days",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 3877.56,
+  "era": {
+   "pre2022": -501.54,
+   "post2022": 4379.1
+  },
+  "worst_chunk_dd": -1378.75
+ },
+ "y10_loo_round_dist": {
+  "tag": "loo_round_dist",
+  "chunks": 120,
+  "errors": 0,
+  "trades": 823,
+  "net": 3862.92,
+  "era": {
+   "pre2022": -513.44,
+   "post2022": 4376.36
+  },
+  "worst_chunk_dd": -1328.87
+ }
+}

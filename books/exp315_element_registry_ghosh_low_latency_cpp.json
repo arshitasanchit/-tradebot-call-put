@@ -1,0 +1,2188 @@
+{
+ "stem": "ghosh_low_latency_cpp",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 507,
+  "fig_pages": 66,
+  "structures": 24,
+  "ocr_covered": 66
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "<packt> | IST EDITION | Building Low Latency | Applications with C++ | Develop a complete low latency trading ecosystem | from scratch using modern C++ | SOURAV GHOSH",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      401.2,
+      546.8,
+      525.8
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Chapter 11, Adding Instrumentation and Measuring Performance, creates a system to measure the | performance of our low latency components at a higher granularity level. We will also add a system | to timestamp order and market data events through our system as they move from component to | component. This chapter concludes by rerunning our electronic trading ecosystem with the | performance measurement system, generating performance data. | techniques that can be used to optimize the performance of our electronic trading components and the | overall ecosystem. It implements some of the performance optimization ideas and benchmarks the | performance improvements. This chapter concludes by presenting a couple of possible future | enhancements to the electronic trading system that was built in this book, and implements and | benchmarks one such idea. | Togetthemostout of thisbook | You need",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "functional and possibly profitable at higher performance latencies but can be significantly more | profitable if latencies are reduced. Examples of such applications would be operating systems (OSes), | webbrowsers, databases,and so on. | A latency-critical application, on the other hand, is one that fails completely if performance latency is | higher than a certain threshold. The point here is that while latency-sensitive applications might only | lose part of their profitability at higher latencies, latency-critical applications fail entirely at high | systems, autonomous vehicles, and some medical appliances. | Measuringlatency | In this section, we will discuss different methods of measuring latency. The real difference between | these methods comes down to what is considered the beginning of the processing task and what is the | end of the processing task. Another approach would be ",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "History of C+ + | CWITH CLASSES | CWITH CLASSES | NEW OFFICIAL | WAS FIRST | WAS REFERENCE | NAME C+ + | IMPLEMENTED | MANUAL | WAS GIVEN | PUBLISHED | 1979 | 1982 | 1984 | COMMERICALLY | RELEASED-THE | 1985 | C++O3GOTRELEASED, | 3RD EDITION | C++98IS0 | FIRSTEDITION | WHICHCONTAINED | OF C++ | STANDARD | MAJOR BUGFIXES | GOTRELEASED | RELEASE | OF C++98 | RELEASE OF | 1989 | C++2.0 | 2003 | 1998 | 1997 | C++OX | GOT RELEASED | 2009 | C++WAS | C++17 | C++20 | RELEASED, | RELEASED, | IS BEING | WHICHWASA | A MAJOR | DEVELOPED | C++11 GOT | SMALL | REVISION | RELEASEDWHICH | IMPROVEMENT | 2011 | WAS A MAJOR | ON C++11 | REVISION | 2014 | 2017 | 2018 | Figure 1.2-Evolution of C++ | Given the already mature state of the C++ programming language, super-fast speed, perfect | combination of high-level abstractions and low-level hardware access and control, huge knowledge | base, and developer c",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      244.5,
+      546.8,
+      703.5
+     ],
+     "n_prims": 67,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "parameter is outside the scope of this book. | -fauto-inc-dec | -fshrink-wrap | -fbranch-count-reg | -fshrink-wrap-separate | -fcombine-stack-adjustments | -fsplit-wide-types | -fcompare-elim | -fssa-backprop | -fcprop-registers | -fssa-phiopt | -fdce | -ftree-bit-ccp | -fdefer-pop | -ftree-ccp | -fdelayed-branch | -ftree-ch | -fdse | -ftree-coalesce-vars | -fforward-propagate | -ftree-copy-prop | -fguess-branch-probability | -ftree-dce | -fif-conversion | -ftree-dominator-opts | -fif-conversion2 | -ftree-dse",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 125,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      60.0,
+      546.8,
+      451.5
+     ],
+     "n_prims": 57,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "-finline-functions-called-once | -ftree-forwprop | -fipa-modref | -ftree-fre | -fipa-profile | -ftree-phiprop | -fipa-pure-const | -ftree-pta | -fipa-reference | -ftree-scev-cprop | -fipa-reference-addressable | -ftree-sink | -fmerge-constants162 | -ftree-slsr | -fmove-loop-invariants | -ftree-sra | -fmove-loop-stores | -ftree-ter | -fomit-frame-pointer | -funit-at-a-time | -freorder-blocks | Table 3.1- GCC optimization flags enabled when -O1 is enabled",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 126,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      197.3,
+      546.8,
+      725.3
+     ],
+     "n_prims": 72,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "opportunities due to previous optimization passes. | -falign-functions -falign-jumps | -foptimize-sibling-calls | -falign-labels -falign-loops | -foptimize-strlen | -fcaller-saves | -fpartial-inlining | -fcode-hoisting | -fpeephole2 | -fcrossjumping | -freorder-blocks-algorithm=stc | -fcse-follow-jumps -fcse-skip-blocks | -freorder-blocks-and-partition -freorder- | functions | -fdelete-null-pointer-checks | -frerun-cse-after-loop | -fdevirtualize -fdevirtualize- | -fschedule-insns -fschedule-insns2 | speculatively | -fexpensive-optimizations | -fsched-interblock -fsched-spec | -ffinite-loops | -fstore-merging | -fgcse -fgcse-1m | -fstrict-aliasing | -fhoist-adjacent-loads | -fthread-jumps | -finline-functions | -ftree-builtin-call-dce | -finline-small-functions | -ftree-loop-vectorize",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 127,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      60.0,
+      546.8,
+      251.3
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      486.8,
+      546.8,
+      711.8
+     ],
+     "n_prims": 32,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "-findirect-inlining | -ftree-pre | -fipa-bit-cp-fipa-cp-fipa-icf | -ftree-slp-vectorize | -fipa-ra -fipa-sra -fipa-vrp | -ftree-switch-conversion-ftree-tail-merge | -fisolate-erroneous-paths-dereference | -ftree-vrp | -flra-remat | -fvect-cost-model=very-cheap | Table 3.2- GCC optimization flags enabled in addition to the ones from -O1 when -O2 is enabled /// -funswitch-loops moves loop invariant branches out of the loop to minimize branching. | -fgcse-after-reload | -fsplit-paths | -fipa-cp-clone -floop-interchange | -ftree-loop-distribution | -floop-unroll-and-jam | -ftree-partial-pre | -fpeel-loops | -funswitch-loops | -fpredictive-commoning | -fvect-cost-model=dynamic | -fsplit-loops | -fversion-loops-for-strides | Table 3.3-GCC optimization flags enabled in addition to the ones from -O2 when -O3 is enabled",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 181
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      484.5,
+      546.8,
+      642.8
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "on the buy and sell sides. | Client A OrderId 1 BUY 20@10.90 | ClientBOrderId5SELL10@11.00 | ClientAOrderId 2BUY 10 @10.80 | ClientCOrderId6Sell5@11.00 | Client B OrderId 3 BUY 5@10.80 | ClientBOrderId7SELL5@11.10 | Client C OrderId 4 BUY 100 @ 10.70 | Table5.1-Initialstateofthelimitorderbookconsistingofsomeorders",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 185,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      150.0,
+      546.8,
+      342.0
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      468.8,
+      546.8,
+      660.0
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "of OrderId=1 at the same price. | ClientA OrderId1BUY 20@10.90 | Client BOrderId 5SELL10@11.00 | ClientAOrderId8BUY10@10.90 | Client C OrderId 6 Sell 5@ 11.00 | ClientAOrderId2BUY10@10.80 | ClientBOrderId7SELL5@11.10 | ClientBOrderId3BUY5@10.80 | ClientBOrderId9SELL10@11.20 | Client C OrderId 4 BUY 100 @ 10.70 | Table5.2-Updatedorderbookwithnewlyaddedorders /// stayswlieler | highlighted: | ClientAOrderId 1BUY 20@10.90 | ClientB OrderId 5 SELL 1 @ 11.00 | ClientAOrderId8BUY 10@10.90 | ClientC OrderId 6Sell5@11.00 | Client AOrderId3BUY5@10.80 | Client B OrderId 7 SELL 5 @11.10 | ClientBOrderId 2BUY20@10.80 | Client B OrderId 9 SELL 10 @ 11.20 | Client C OrderId 4 BUY 100 @ 10.70 | Table5.3-Stateoftheorderbookafterthemodificationofanorder",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 186,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      132.0,
+      546.8,
+      324.0
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "from the order book: | Client A OrderId 1 BUY 20 @10.90 | Client BOrderId5SELL1@11.00 | Client A OrderId8BUY 10@10.90 | ClientC OrderId 6Sell5@11.00 | ClientCOrderId4BUY100@10.90 | ClientBOrderId7SELL5@11.10 | ClientAOrderId3BUY5@10.80 | ClientBOrderId 2BUY20@10.80 | Table5.4-Limitorderbookstateafterthemodificationandcancellationactions",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 187,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      174.0,
+      546.8,
+      365.2
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      474.0,
+      546.8,
+      599.2
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "orderbookiswhereweleftitinthelastsection,asshownhere: | Client AOrderId 1BUY 20@10.90 | ClientBOrderId5SELL1@11.00 | Client AOrderId8BUY10@10.90 | Client C OrderId 6Sell5 @ 11.00 | Client C OrderId 4BUY 100@10.90 | Client B OrderId 7 SELL 5 @ 11.10 | ClientAOrderId3BUY5@10.80 | ClientBOrderId 2BUY 20@10.80 | Table5.5-Startingstateoftheorderbookbeforeanyordermatches /// transaction is shown here: | ClientCOrderId4BUY80@10.90 | Client B OrderId 5SELL 1 @11.00 | ClientAOrderId3BUY5@10.80 | Client C OrderId 6 Sell 5 @ 11.00 | ClientBOrderId2BUY 20@10.80 | Client B OrderId 7SELL 5@11.10 | Table5.6-Orderbookreflectingtheimpactoftheaggressiveorderandpartialexecutions",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 188,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      60.0,
+      546.8,
+      184.5
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ClientCOrderId4BUY80@10.90 | ClientAOrderId3BUY5@10.80 | ClientBOrderId 2BUY20@10.80 | Table5.7-Orderbookafterfullexecutionandrestingquantityfromtheaggressor",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      600.0,
+      546.8,
+      725.3
+     ],
+     "n_prims": 31,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "oosAupduuoaiddHaunoipapppaaooo'toAnupnhpoapioAnamauupolspuodsao | (stock symbol AAPL and numeric security ID 68475) at a price of 175.16. | TAG | FIXNAME | VALUE | DESCRIPTION | 268 | NoMDEntries | 1 | Number of market data updates | 279 | MDUpdateAction | 0 (New) | Type of market data update",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 191,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      60.0,
+      546.8,
+      251.3
+     ],
+     "n_prims": 49,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "269 | MDEntryType | 0 (Bid) | Typeofmarketdataentry | 48 | SecurityID | 68475 (AAPL) | Integer identifier for the trading product | 270 | MDEntryPx | 175.16 | Priceof thismarketdataupdate | 271 | MDEntrySize | 1000 | Quantity of this market data update | Table5.8-Anexampleof a FlXmessage corresponding to ahypothetical market data update",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 192
+  },
+  {
+   "p": 193,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219
+  },
+  {
+   "p": 220
+  },
+  {
+   "p": 221
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230
+  },
+  {
+   "p": 231
+  },
+  {
+   "p": 232
+  },
+  {
+   "p": 233
+  },
+  {
+   "p": 234
+  },
+  {
+   "p": 235
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237
+  },
+  {
+   "p": 238
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241
+  },
+  {
+   "p": 242
+  },
+  {
+   "p": 243
+  },
+  {
+   "p": 244
+  },
+  {
+   "p": 245
+  },
+  {
+   "p": 246,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248
+  },
+  {
+   "p": 249
+  },
+  {
+   "p": 250
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254
+  },
+  {
+   "p": 255
+  },
+  {
+   "p": 256,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265
+  },
+  {
+   "p": 266
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275
+  },
+  {
+   "p": 276
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278
+  },
+  {
+   "p": 279,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 280
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 283
+  },
+  {
+   "p": 284
+  },
+  {
+   "p": 285
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  },
+  {
+   "p": 289
+  },
+  {
+   "p": 290
+  },
+  {
+   "p": 291,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 292
+  },
+  {
+   "p": 293
+  },
+  {
+   "p": 294
+  },
+  {
+   "p": 295
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298
+  },
+  {
+   "p": 299
+  },
+  {
+   "p": 300,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 301
+  },
+  {
+   "p": 302
+  },
+  {
+   "p": 303
+  },
+  {
+   "p": 304
+  },
+  {
+   "p": 305,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 306
+  },
+  {
+   "p": 307
+  },
+  {
+   "p": 308
+  },
+  {
+   "p": 309
+  },
+  {
+   "p": 310
+  },
+  {
+   "p": 311
+  },
+  {
+   "p": 312
+  },
+  {
+   "p": 313
+  },
+  {
+   "p": 314
+  },
+  {
+   "p": 315
+  },
+  {
+   "p": 316,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 317
+  },
+  {
+   "p": 318
+  },
+  {
+   "p": 319
+  },
+  {
+   "p": 320
+  },
+  {
+   "p": 321
+  },
+  {
+   "p": 322
+  },
+  {
+   "p": 323
+  },
+  {
+   "p": 324,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 325
+  },
+  {
+   "p": 326
+  },
+  {
+   "p": 327
+  },
+  {
+   "p": 328
+  },
+  {
+   "p": 329
+  },
+  {
+   "p": 330,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      540.8,
+      546.8,
+      666.0
+     ],
+     "n_prims": 55,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "side, and the new position, as shown here. No changes need to be made to the unreal PnL yet: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | 0 | 10 | 1000.0 | 0.0 | 100.0 | 0.0 | 0.0 | 0.0 | Assuming we get another execution for buying 10 at 90.0, our old position was 10 and the new",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 331,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      132.0,
+      546.8,
+      257.2
+     ],
+     "n_prims": 55,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      382.5,
+      546.8,
+      507.8
+     ],
+     "n_prims": 55,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      615.0,
+      546.8,
+      706.5
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "current market prices (represented by the latest execution price): | position | open_vwap | VWAP | PnL | PIo | new | BUY | SELL | BUY | SELL | real | unreal | 10 | 20 | 1900.0 | 0.0 | 95.0 | 0.0 | 0.0 | -100.0 | Now,let's assume we get a sell execution for selling 10 at 92. Our old position of 20 will be reduced /// 95)*1o--3o.1ntlscase,thetnrealfzedPhLlsalsothesalneslnceueleisalong/posltve1o | positionleft: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | 20 | 10 | 1900.0 | 0.0 | 95.0 | 0.0 | -30.0 | -30.0 | Now,let's assume wereceive another sell execution for selling 20 at 97.This will cause our position /// PnL here is 0 since a vwAp of 97 is the same as the current execution price of 97: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 332,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      60.0,
+      546.8,
+      117.8
+     ],
+     "n_prims": 25,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      225.8,
+      546.8,
+      350.2
+     ],
+     "n_prims": 55,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      440.2,
+      546.8,
+      564.8
+     ],
+     "n_prims": 55,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.2,
+      654.8,
+      546.8,
+      712.5
+     ],
+     "n_prims": 21,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "10 | -10 | 0.0 | 970.0 | 0.0 | 97.0 | -10.0 | 0.0 | Let's assume that we get another sell execution of selling 20 and 94. Here, the short/negative position /// ecutiorpriceor94ortsHewexecutlon,colnpalesittotlevwapplopeltyor95,alldusestleHew | position of-30 toyield(95-94) *30=30: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | -10 | -30 | 0.0 | 2850.0 | 0.0 | 95.0 | -10.0 | 30.0 | Let's assume that there is yet another sell execution of selling 10 at 90.The short/negativeposition /// leTeallzedPhiLdoeshotchangeslncetheposltowasmcTeased,buttheunleailzedPhLIsupdated | using(93.75-90) *40=150: | position | open_vwap | VWAP | PnL | PIO | new | BUY | SELL | BUY | SELL | real | unreal | -30 | -40 | 0.0 | 3750.0 | 0.0 | 93.75 | -10.0 | 150.0 | Finally, let's assume that we receive a buy execution for buying 40 at 88. This execution will flatten /// S0",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 333,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.2,
+      60.0,
+      546.8,
+      151.5
+     ],
+     "n_prims": 42,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "PIO | new | BUY | SELL | BUY | SELL | real | unreal | -40 | 0 | 0.0 | 0.0 | 0.0 | 0.0 | 220.0 | 0.0 | Now, we can move on and discuss the implementation details of this algorithm.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 334
+  },
+  {
+   "p": 335
+  },
+  {
+   "p": 336
+  },
+  {
+   "p": 337
+  },
+  {
+   "p": 338
+  },
+  {
+   "p": 339
+  },
+  {
+   "p": 340
+  },
+  {
+   "p": 341
+  },
+  {
+   "p": 342
+  },
+  {
+   "p": 343
+  },
+  {
+   "p": 344
+  },
+  {
+   "p": 345
+  },
+  {
+   "p": 346
+  },
+  {
+   "p": 347
+  },
+  {
+   "p": 348
+  },
+  {
+   "p": 349
+  },
+  {
+   "p": 350
+  },
+  {
+   "p": 351
+  },
+  {
+   "p": 352
+  },
+  {
+   "p": 353
+  },
+  {
+   "p": 354
+  },
+  {
+   "p": 355
+  },
+  {
+   "p": 356
+  },
+  {
+   "p": 357
+  },
+  {
+   "p": 358
+  },
+  {
+   "p": 359,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 360,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 361,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 362,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 363
+  },
+  {
+   "p": 364
+  },
+  {
+   "p": 365
+  },
+  {
+   "p": 366
+  },
+  {
+   "p": 367
+  },
+  {
+   "p": 368
+  },
+  {
+   "p": 369
+  },
+  {
+   "p": 370
+  },
+  {
+   "p": 371
+  },
+  {
+   "p": 372
+  },
+  {
+   "p": 373,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 374
+  },
+  {
+   "p": 375
+  },
+  {
+   "p": 376
+  },
+  {
+   "p": 377
+  },
+  {
+   "p": 378
+  },
+  {
+   "p": 379
+  },
+  {
+   "p": 380
+  },
+  {
+   "p": 381
+  },
+  {
+   "p": 382
+  },
+  {
+   "p": 383
+  },
+  {
+   "p": 384
+  },
+  {
+   "p": 385
+  },
+  {
+   "p": 386
+  },
+  {
+   "p": 387
+  },
+  {
+   "p": 388
+  },
+  {
+   "p": 389
+  },
+  {
+   "p": 390
+  },
+  {
+   "p": 391
+  },
+  {
+   "p": 392
+  },
+  {
+   "p": 393
+  },
+  {
+   "p": 394
+  },
+  {
+   "p": 395
+  },
+  {
+   "p": 396
+  },
+  {
+   "p": 397
+  },
+  {
+   "p": 398
+  },
+  {
+   "p": 399
+  },
+  {
+   "p": 400
+  },
+  {
+   "p": 401
+  },
+  {
+   "p": 402
+  },
+  {
+   "p": 403
+  },
+  {
+   "p": 404,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 405
+  },
+  {
+   "p": 406
+  },
+  {
+   "p": 407
+  },
+  {
+   "p": 408
+  },
+  {
+   "p": 409
+  },
+  {
+   "p": 410
+  },
+  {
+   "p": 411
+  },
+  {
+   "p": 412,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 413
+  },
+  {
+   "p": 414
+  },
+  {
+   "p": 415
+  },
+  {
+   "p": 416
+  },
+  {
+   "p": 417
+  },
+  {
+   "p": 418
+  },
+  {
+   "p": 419
+  },
+  {
+   "p": 420
+  },
+  {
+   "p": 421
+  },
+  {
+   "p": 422
+  },
+  {
+   "p": 423
+  },
+  {
+   "p": 424
+  },
+  {
+   "p": 425
+  },
+  {
+   "p": 426,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 427,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 428,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 429,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 430,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 431,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 432,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 433,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 434,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 435,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 436
+  },
+  {
+   "p": 437
+  },
+  {
+   "p": 438
+  },
+  {
+   "p": 439
+  },
+  {
+   "p": 440
+  },
+  {
+   "p": 441
+  },
+  {
+   "p": 442
+  },
+  {
+   "p": 443
+  },
+  {
+   "p": 444
+  },
+  {
+   "p": 445
+  },
+  {
+   "p": 446
+  },
+  {
+   "p": 447
+  },
+  {
+   "p": 448
+  },
+  {
+   "p": 449
+  },
+  {
+   "p": 450
+  },
+  {
+   "p": 451,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 452,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 453
+  },
+  {
+   "p": 454
+  },
+  {
+   "p": 455
+  },
+  {
+   "p": 456
+  },
+  {
+   "p": 457
+  },
+  {
+   "p": 458
+  },
+  {
+   "p": 459
+  },
+  {
+   "p": 460
+  },
+  {
+   "p": 461
+  },
+  {
+   "p": 462
+  },
+  {
+   "p": 463
+  },
+  {
+   "p": 464
+  },
+  {
+   "p": 465
+  },
+  {
+   "p": 466
+  },
+  {
+   "p": 467
+  },
+  {
+   "p": 468
+  },
+  {
+   "p": 469
+  },
+  {
+   "p": 470
+  },
+  {
+   "p": 471
+  },
+  {
+   "p": 472
+  },
+  {
+   "p": 473
+  },
+  {
+   "p": 474
+  },
+  {
+   "p": 475
+  },
+  {
+   "p": 476
+  },
+  {
+   "p": 477
+  },
+  {
+   "p": 478
+  },
+  {
+   "p": 479
+  },
+  {
+   "p": 480
+  },
+  {
+   "p": 481
+  },
+  {
+   "p": 482
+  },
+  {
+   "p": 483
+  },
+  {
+   "p": 484
+  },
+  {
+   "p": 485
+  },
+  {
+   "p": 486
+  },
+  {
+   "p": 487
+  },
+  {
+   "p": 488
+  },
+  {
+   "p": 489
+  },
+  {
+   "p": 490
+  },
+  {
+   "p": 491
+  },
+  {
+   "p": 492
+  },
+  {
+   "p": 493
+  },
+  {
+   "p": 494
+  },
+  {
+   "p": 495
+  },
+  {
+   "p": 496
+  },
+  {
+   "p": 497
+  },
+  {
+   "p": 498
+  },
+  {
+   "p": 499
+  },
+  {
+   "p": 500
+  },
+  {
+   "p": 501
+  },
+  {
+   "p": 502
+  },
+  {
+   "p": 503,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 504
+  },
+  {
+   "p": 505,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 506
+  },
+  {
+   "p": 507
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

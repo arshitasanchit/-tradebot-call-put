@@ -1,0 +1,106 @@
+{
+ "round": "exp228c RIDE ACCOUNTS \u2014 always-in, no TP, no time-stop, SL-only exit, instant re-entry, 10y continuous",
+ "bars": 210622,
+ "call_account": {
+  "label": "CALL-ONLY RIDE account",
+  "n": 1,
+  "net": 1799.98,
+  "win_pct": 100.0,
+  "max_dd": 0.0,
+  "year_map": {
+   "2016": 1799.98
+  },
+  "longest_ride": {
+   "bars": 210621,
+   "entry": "2016-12-05T14:00:00+00:00",
+   "exit": "2026-11-25T20:55:00+00:00",
+   "pnl": 1799.98
+  },
+  "biggest_peak_then_gave_back": {
+   "entry": "2016-12-05T14:00:00+00:00",
+   "peak_pnl": 2034.57,
+   "final_pnl": 1799.98
+  },
+  "total_peak_paper_profit": 2034.57,
+  "total_realized": 1799.98,
+  "give_back": 234.59,
+  "open_at_end": {
+   "still_holding": false,
+   "unrealized_pnl": null
+  },
+  "first_trade": {
+   "entry_ts": "2016-12-05T14:00:00+00:00",
+   "exit_ts": "2026-11-25T20:55:00+00:00",
+   "bars": 210621,
+   "pnl": 1799.98,
+   "peak_prem": 21.346,
+   "peak_pnl": 2034.57,
+   "exit_reason": "end-of-data-final-sell"
+  },
+  "last_trade": {
+   "entry_ts": "2016-12-05T14:00:00+00:00",
+   "exit_ts": "2026-11-25T20:55:00+00:00",
+   "bars": 210621,
+   "pnl": 1799.98,
+   "peak_prem": 21.346,
+   "peak_pnl": 2034.57,
+   "exit_reason": "end-of-data-final-sell"
+  }
+ },
+ "call_trades_n": 1,
+ "put_account": {
+  "label": "PUT-ONLY RIDE account",
+  "n": 38,
+  "net": -961.63,
+  "win_pct": 2.6,
+  "max_dd": -1022.37,
+  "year_map": {
+   "2016": -54.99,
+   "2017": -108.46,
+   "2018": -82.71,
+   "2019": -81.69,
+   "2020": -113.47,
+   "2021": -191.89,
+   "2024": -193.45,
+   "2025": -111.84,
+   "2026": -23.13
+  },
+  "longest_ride": {
+   "bars": 46497,
+   "entry": "2021-11-03T19:10:00+00:00",
+   "exit": "2024-01-19T17:50:00+00:00",
+   "pnl": -27.05
+  },
+  "biggest_peak_then_gave_back": {
+   "entry": "2020-01-16T18:45:00+00:00",
+   "peak_pnl": 270.16,
+   "final_pnl": -29.54
+  },
+  "total_peak_paper_profit": 1553.35,
+  "total_realized": -961.63,
+  "give_back": 2514.98,
+  "open_at_end": {
+   "still_holding": false,
+   "unrealized_pnl": null
+  },
+  "first_trade": {
+   "entry_ts": "2016-12-05T14:00:00+00:00",
+   "exit_ts": "2016-12-13T18:15:00+00:00",
+   "bars": 555,
+   "pnl": -27.82,
+   "peak_prem": 1.003,
+   "peak_pnl": 0.29
+  },
+  "last_trade": {
+   "entry_ts": "2026-08-05T13:05:00+00:00",
+   "exit_ts": "2026-11-25T20:55:00+00:00",
+   "bars": 6718,
+   "pnl": 60.74,
+   "peak_prem": 1.884,
+   "peak_pnl": 88.4,
+   "exit_reason": "end-of-data-final-sell"
+  }
+ },
+ "put_trades_n": 38,
+ "verdict": "CALL-ride: 1 trade, 10y continuous hold (2016-12-05 -> 2026-11-25 final-sell), booked 1799.98 (peak paper 2034.57, give-back 234.59) | PUT-ride: 38 trades net -961.63 win 2.6% (paper peak 1553.35, give-back 2514.98) \u2014 final-sell ke baad bhi: CALL ka 10y-hold +1,800 jeeta par ye luck hai (entry 2016-bottom pe hua), PUT wahi rule pe 38 me se ~37 loss \u2014 aur dono me give-back TP ke bina wapas gaya"
+}

@@ -1,0 +1,724 @@
+{
+ "stem": "book2f_market_cycle",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 176,
+  "fig_pages": 30,
+  "structures": 0,
+  "ocr_covered": 30
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "MASTERING | THE | MARKET CYCLE | GETTING THE ODDS | ON YOUR SIDE | Howard Marks | Houghton Mifflin Harcourt | BostonNew York | 2018",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "cycles and wherewe stand in them.Specifically: | Are we close to thebeginningof anupswing,or in thelate stages? | If a particularcyclehasbeen risingforawhile,hasitgone sofarthat we're now in | dangerousterritory? | Dotheyseem appropriatelyrisk-averseorfoolishlyrisk-tolerant? | Is the market overheated (and overpriced),or is it frigid (and thus cheap) because of | what's been going on cyclically? | Takentogether,doesour currentpositioninthe cycleimplythatweshould emphasize | defensivenessoraggressiveness? | Attentiontotheseelementsgivesthe superiorinvestoranedgethatallowshimtowinmore | oftenthanheloses.Heunderstandsthetendenciesorodds;thusheknowssomethingthat | others don't about the color of theballsin the jar.He has a sense for whether the chancesof | winningexceed thechancesoflosing;thusheisabletoinvestmorewhentheyarefavorable | and less when they aren't. Importantly, all these things ",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "that the outlookforreturnsis now tilted in ourfavor.Ourfavorableposition in the cycles | makes gains more likely and losses less so. | Relative | Probability | ofOccurrence | 0 | Return | But when the cycles are at dangerous extremes,the odds are against us,meaning the | likelihoods are less good.There's less chance of gain and more chance of loss. | Relative | Probability | ofOccurrence | 0 | Return | The same is true when our position changes in only a single cycle.For example,regardless of | what's going on with regard to the economy and company profits (that is, as the academics say, | ceteris paribus or“all other thingsbeing equal\"),the outlook for returns willbe better when | investors are depressed and fearful (and thus allow asset prices to fall) and worse when they're | euphoric and greedy (and drive prices upward).",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Ⅱ | TheNature of Cycles | Mostpeople thinkofcycles in terms ofaseries of events.And mostpeopleunderstand that | these eventsregularlyfolloweach otherina usual sequence:upswings arefollowed by | downswings, and then eventually by new upswings. But to have a full understanding of cycles, | that's not enough.The events in the life of a cycle shouldn't beviewed merely aseach being | followed bythe next, but—much more importantly—as each causing the next. | WhenI meetwithOaktreeclients,theyalmostalways ask metohelp themmakesense of | what'sgoingonin theworldorinthemarket.Theyusuallywanttoknow about oneparticular | cycleoranotherandwherewestand init.Iinvariablypullouta sheetofpaperandmake a | drawing to aid the discussion. | There's usually a line that stretches from lower left to upper right.Another line fluctuates up | anddownaroundit.Togethertheylooklikethis. | Time | WhenI started to organ",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "C | h | P | b | g | a | f | Time | a)recoveryfromanexcessivelydepressed lowerextreme or“low\"toward themidpoint, | b) the continued swing past the midpoint toward an upper extreme or \"high,\" | c)the attainment ofa high, | d) the downward correction from the high back toward the midpoint or mean, | e) the continuation of the downward movement past the midpoint, toward a new low, | f) the reaching of a low, | g) once again,recovery from the low back toward the midpoint, | h) and then,again, the continuation of the upward swing past the midpoint, toward | another high. | It'simportant to notefrom the above that there cannotbe said tobe a single“startingpoint\" | the beginning of a cycle...or the end...orany stage in between. | more sophisticated can find that extremely hard. Here's what I wrote on this subject in“Now | It's All Bad?\"(September 2007): | HenryKissingerwas a memberofTcW'sboardwh",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "AsI mentioned earlyon,most of the cyclesthatattractinvestors'attentionconsist of | deal to companies and markets intheshort run,changesinregard to theunderlying trendline | itselfwill provetobeofmuchgreateroverallsignificance.Theoscillationsaroundthetrend | willcancel outinthelongrun(admittedly aftercausingmuchelationordistressinindividual | years),butchanges inthe underlying trendwill makethebiggest difference in ourlong-term | experience. | goingtoquoteextensivelyfromithere. | First,Idescribed a numberof“salutaryseculartrends”thatthe securities marketshad been | ridingoverthepreceding decades.I'll list thembelowbutomit the descriptions that | accompaniedthem inthememo: | macro environment | corporategrowth | the borrowing mentality | popularization of investing | investorpsychology | Thedevelopments enumerated above constituted a strong tailwind behind the economy and | the markets ove",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Fromtime to timewesawbettereconomiesandworse—slowdown and prosperity,recession | and recovery.Markets,too,rose and fell.These fluctuations were attributable to normal | economiccyclesand toexogenousdevelopments(suchastheoilembargoin1973and the | emergingmarket crisis in 1998).TheStandard &Poor's 500 had a few down years inthe period | from 1975 to1999,but none in which it lost more than 7.5%.On the upside,however,16 of | those25years showed returnsabove15%,and seventimesthe annualgainexceeded30%. | Despite the ups and downs,investors profited overall,investing became a national pursuit, and | Warren Buffett, one of America's richest men,got that way by buying common stocks and | whole companies.A serious general uptrend was underway,reaching its zenith in 2007... | Until mid-2007, my 39 years of experience as a money manager had been limited to part of the | Onlywhenyou stepback...canyou",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 54,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 109,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 133,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 134,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 135,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 138,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 139,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 175,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 176,
+   "raster": 4,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

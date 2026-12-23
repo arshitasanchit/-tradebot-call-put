@@ -1,0 +1,29 @@
+{
+ "round": "exp297e-zoomout-10y-graph",
+ "date": "2026-12-07",
+ "method": "user order: 10y graph zoom-out karke har tinka se improvement nikaalo. 120-chunk curve (BAKE #49 baseline) render + visual-analyze + trade-level anatomy (4,322 logged trades) + bounded cells",
+ "graph_findings": {
+  "equity_curve": "2016-17 flat (2017 akela red year -139.39, 596t = sabse zyada trades), 2018-19 moderate, 2020-23 steep climbs, 2024-26 soft but positive",
+  "concentration": "top-10 chunks = 65% of profit, top-20 = 94%; 72/120 positive chunks; tail-harvest structure (selection-layer DNA, exp245/241 proof ke consistent)",
+  "dd_profile": "worst episodes 2020-21 (COVID + post-crash chop), sawtooth = loss-clustering fingerprint (dd-pause asymptote-proof se closed family)",
+  "monthly": "Feb +6,133 aur Jun +5,378 best; May -965 aur Sep -658 sirf 2 red months; Oct/Nov weak-positive",
+  "side": "ALL PUT 10y +24,738.95 (1,566t) vs ALL CALL +588.28 - engine ek PUT-tail-harvester hai; bleed bhi PUT-driven (May PUT -1,168, 2017 PUT -396, worst-5 chunks PUT -757/-569/-512/-432/-304)"
+ },
+ "cells_tested": {
+  "may_put_block (put_block_months=05, naya inert OV)": {
+   "paper_forensic": "May PUT -1,168.50 (134t), era pre -889 / post -280 dono negative (thoda promising)",
+   "official": "EXACT (window me 0 May trades)",
+   "ten_y": "+24,807.35 = -519.67 WORSE (pre +150 better / post -670 worse, 58t path-shift, dd -767 vs -938 better)",
+   "verdict": "NO BAKE - paper-forensic engine-path me survive nahi hua = exp245g seekh 4th confirm (forensic net != engine net)"
+  },
+  "sep_put_block": "paper-level hi era-fail (post +341.8 positive) -> run se pehle dead",
+  "2017_churn": "PUT -396 (138t) = calm-VIX family (rangefloor-vix catastrophic swing #19) - closed",
+  "tail_concentration": "structural DNA - improvement path = tail-protection (BAKE #49 sanity exactly wahi karta hai)"
+ },
+ "new_seekh": "zoom-out graph anatomy engine-path verification ke bina bake-candidate nahi hota - May/Sep jaise seasonal bleeds paper me dikhte hain par path-effects unhe kha jaate hain; graph ka asli improvement-vector = tail-protection (already baked #49)",
+ "baseline": "official EXACT 101t +6,203.68; 10y +25,327.02; 130 tests; 49 bakes",
+ "files": [
+  "harness/data/engine_10y_zoomout.png",
+  "put_block_months OV (inert default)"
+ ]
+}

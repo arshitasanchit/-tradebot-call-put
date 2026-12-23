@@ -1,0 +1,150 @@
+{
+ "exp": "exp420_metalabel_pilot",
+ "date": "2026-12-18",
+ "trades": 4149,
+ "base_win_rate": 0.4664,
+ "cv": {
+  "lr": {
+   "name": "logreg",
+   "ll": 0.689,
+   "base_ll": 0.6909,
+   "auc": 0.5476,
+   "fi": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "lift": 0.0019
+  },
+  "tree": {
+   "name": "tree_d4",
+   "ll": 0.6985,
+   "base_ll": 0.6909,
+   "auc": 0.526,
+   "fi": [
+    0.013336935172043865,
+    0.1909243265444646,
+    0.053925386258597774,
+    0.0,
+    0.3111172912895787,
+    0.0,
+    0.0,
+    0.0,
+    0.01065576144115368,
+    0.0,
+    0.0,
+    0.0,
+    0.08297610428674702,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.025456823138026736,
+    0.014402411033475985,
+    0.07806402918675127,
+    0.05078140284797179,
+    0.0,
+    0.077670082143531,
+    0.09068944665765762
+   ],
+   "lift": -0.0076
+  }
+ },
+ "best_model": "logreg",
+ "feature_importance_top": [
+  {
+   "feat": "side_put",
+   "imp": 0.0
+  },
+  {
+   "feat": "tod",
+   "imp": 0.0
+  },
+  {
+   "feat": "pdchg",
+   "imp": 0.0
+  },
+  {
+   "feat": "pdchg_null",
+   "imp": 0.0
+  },
+  {
+   "feat": "m15",
+   "imp": 0.0
+  },
+  {
+   "feat": "bs",
+   "imp": 0.0
+  },
+  {
+   "feat": "brkdn",
+   "imp": 0.0
+  },
+  {
+   "feat": "rsilo_rec",
+   "imp": 0.0
+  }
+ ],
+ "filter_impacts": [
+  {
+   "th": 0.5,
+   "net": 2391.9,
+   "trades": 1468,
+   "dd": -528.97,
+   "cut_n": 2681,
+   "cut_win_rate": 0.445,
+   "cut_pnl": 10923.71
+  },
+  {
+   "th": 0.45,
+   "net": 3896.78,
+   "trades": 2720,
+   "dd": -657.47,
+   "cut_n": 1429,
+   "cut_win_rate": 0.409,
+   "cut_pnl": 9418.83
+  },
+  {
+   "th": 0.4,
+   "net": 7038.85,
+   "trades": 3341,
+   "dd": -763.53,
+   "cut_n": 808,
+   "cut_win_rate": 0.382,
+   "cut_pnl": 6276.76
+  },
+  {
+   "th": 0.35,
+   "net": 9987.33,
+   "trades": 3890,
+   "dd": -1028.9,
+   "cut_n": 259,
+   "cut_win_rate": 0.386,
+   "cut_pnl": 3328.28
+  }
+ ],
+ "notes": "PURGED 5-fold time-series CV (1-day embargo). Scan-stage dd approx = daily-aggregated equity (chunk-level exact dd sirf engine re-run pe). Koi bake nahi \u2014 sirf pilot evidence. Multiple-testing: threshold grid 4 values = 4 trials; candidate ko bake-bar 5/5 chahiye.",
+ "discipline": "chunkkit: trade-extract = engine 120-chunk STATE-CARRY pipeline (staged, resume-safe); koi standalone sim chunkkit.run_state_carry(verify=True) ke bina nahi.",
+ "verdict": "NO-EDGE (pilot, positive proof): LogReg OOS lift +0.0019 / AUC 0.548 ~ coin-flip; Tree OOS WORSE than base (lift -0.0076). Har threshold pe 'predicted-loser' cut set me zyada PROFIT hai (th0.5: 2,681 cut, 44.5% winners, +10,924 profit cut; net 13,316->2,392). Cause (cause-ka-cause): bot ki few-huge-winners anatomy + entry-causal features v1 me per-trade outcome ka signal ABSENT \u2014 residual = intraday path noise. AUDIT-R!=ENGINE-R family: bot ki entries khud hi signal hain. SETU: BRIDGE-PENDING \u2014 agle bridges: (a) intraday-path features at entry (VWAP/day-HL distance, velocity, bars-into-day), (b) IV features (K5-I2 IV/HV), (c) side-specific models; har bridge = naya trial count."
+}

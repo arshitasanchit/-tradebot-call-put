@@ -1,0 +1,324 @@
+{
+ "stem": "ssrn_3232392",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 20,
+  "fig_pages": 11,
+  "structures": 17,
+  "ocr_covered": 11
+ },
+ "pages": [
+  {
+   "p": 1
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Risk Adjusted Performance Attribution | Exhibit I illustrates how the return is risk adjusted. The far-right vertical line that crosses the x-axis at the | portfolio's beta represents the expected return formula. The top dot is the actual portfolio return (Rp). The | portfolio'sbeta.The differencebetweenthe actual portfolio return and the expected portfolioreturn is | Jensen's alpha. The additional market risk premium resulting from the portfolio's beta greater than or less | than the benchmarkbeta of 1 is the difference between the nominal alpha and Jensen's alpha. | The leftvertical line that crosses the x-axis at the beta of 1,represents the portfolio risk adjusted return | less thebenchmark return that is used in theBrinsonmodel. | Exhibit I | Risk Adjusted Portfolio Return | Return | Portfolio Return Rp | (R - R)(β -1) | RiskAdjusted PortfolioReturn | Jensen's Alpha | Jensen'sAlpha ",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 6,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      450.7,
+      512.9,
+      593.9
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Risk Adjusted Performance Attribution | The two Brinson models used in the industry are BHB and BF,Brinson-Hood-Beebower and Brinson- | Fachler,respectively.BHB and BF areidentical,exceptfortheindividual sector allocation scores.The | followingprovidesasummaryofthemathforeach. | Sector Selection is calculated as the difference in sector returns multiplied by the benchmark sector | Interactioniscalculatedasthedifferenceinsectorreturnsmultipliedbythedifferenceinsectorweights | (PortfolioSectorWeight-BenchmarkSectorWeight) *(PortfolioSector Return-Benchmark Sector | Return). | BHBSectorAllocation is calculated asthe difference in sector weights multiplied by thebenchmark sector | return(PortfolioSectorWeight-BenchmarkSectorWeight)*BenchmarkSectorReturn. | BFSectorAllocationiscalculated asthedifferenceinsectorweightsmultipliedbythedifferenceinthe | benchmarksectorreturnless the overallbenchm",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 7,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      207.8,
+      520.9,
+      434.0
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      464.3,
+      460.3,
+      632.9
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Exhibit Il! | A | B | H | J | K | L | Diff in | Benchmark | Diff in Portfolio | SectorReturn | DiffinPortfolio | and | Diff inWeights | vs.Overall | and Benchmark | Benchmark | *Diff in | Benchmark | Benchmark | Weights | Returns | Returns | Return | Weights | 10 | (C-D) | (E-F) | (C-D)*(E-F) | (F-$F$8) | (D) | 11 | SectorA | 30.0% | 3.0% | 0.9% | -1.7% | 23.0% | 12 | SectorB | 6.0% | -3.0% | -0.2% | -2.7% | 2.0% | 13 | Sector C | -5.0% | 3.0% | -0.2% | 2.4% | 14.0% | 14 | Sector D | -22.0% | -1.0% | 0.2% | -0.6% | 36.0% | 15 | SectorE | -9.0% | 2.0% | -0.2% | 1.4% | 25.0% | The column headings are self-explanatory and will be used in the analysis shown in Exhibit Iv. /// ExhibitIV | A | B | M | N | 0 | P | BFAllocation | BFSelection | BFInteraction | NominalAlpha | 17 | (H*K) | (1*L) | () | (M+N+O) | 18 | Sector A | -0.5% | 0.7% | 0.9% | 1.1% | 19 | Sector B | -0.2% | -0.1% | -0.2% | -0",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      67.9,
+      560.9,
+      250.0
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      397.7,
+      472.1,
+      580.7
+     ],
+     "n_prims": 64,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "F | A | B | E | Q | R | S | T | U | (cell$F$8) | Correlation | withthe | Overall | StdDev | StdDev | Overall | Additional Market | Portfolio | Benchmark | Portfolio | Benchmark | RiskFree | BetaE | Benchmark | RiskAdjusted Return | 25 | Returns | Return | ExcessReturns | ExcessReturns | Rate | (Q*R/S) | Return | E-(SFS8-T)*(U-1) | 26 | SectorA | 12.0% | 0.65 | 9.0% | 4.0% | 1.0% | 1.46 | 10.7% | 7.5% | 27 | SectorB | 5.0% | 0.75 | 7.0% | 2.0% | 1.0% | 2.63 | 10.7% | -10.7% | 28 | SectorC | 16.0% | 0.80 | 10.0% | 5.0% | 1.0% | 1.60 | 10.7% | 10.2% | 29 | SectorD | 9.0% | 0.50 | 6.0% | 1.0% | 1.0% | 3.00 | 10.7% | -10.3% | 30 | SectorE | 14.0% | 0.90 | 5.0% | 3.0% | 1.0% | 1.50 | 10.7% | 9.2% | Total | (weighted | 31 | average) | 11.7% | 0.69 | 7.9% | 2.8% | 1.0% | 1.79 | 4.1% | Eachsector'sactualreturnisde-riskedorriskadjustedfortheamountofbetariskgreaterthanorless /// ExhibitVI | A | B |",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 10,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.6,
+      90.4,
+      460.3,
+      244.5
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      289.4,
+      397.1,
+      472.4
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ExhibitVllI | A | B | M | W | X | Y | Risk Adjusted | Risk Adjusted | 41 | BFAllocation | BFSelection | BFInteraction | Jensen'sAlpha | 42 | SectorA | -0.5% | -0.3% | -0.4% | -1.3% | 43 | Sector B | -0.2% | -0.4% | -1.1% | -1.7% | 44 | SectorC | -0.1% | -0.4% | 0.1% | -0.4% | 45 | SectorD | 0.1% | -7.3% | 4.5% | -2.7% | 46 | SectorE | -0.1% | -0.7% | 0.3% | -0.6% | 47 | Total | -0.8% | -9.1% | 3.3% | -6.6% | Andcannowbecompared tothenominal attributionscorespreviouslycalculated inExhib /// ExhibitVlll | A | B | P | Y | Z | Additional | 49 | NominalAlpha | Jensen'sAlpha | MarketRisk | 50 | SectorA | 1.1% | -1.3% | 2.4% | 51 | Sector B | -0.4% | -1.7% | 1.3% | 52 | Sector C | 0.2% | -0.4% | 0.5% | 53 | Sector D | 0.0% | -2.7% | 2.7% | 54 | SectorE | 0.2% | -0.6% | 0.8% | 55 | Total | 1.1% | -6.6% | 7.6% | On a nominal basis, the portfolio over-performed the benchmark by 1.1%, pl",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      60.4,
+      468.4,
+      560.9,
+      651.1
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ExhibitX | F | A | B | E | R | S | T | AA | (cell$F$8) | AC | StdDev | Overall | FamaRiskAdjusted | PortfolioStdDevPortfolio | BenchmarkExcess | RiskFree | Fama Beta | Benchmark | Return | 25 | Returns | ExcessReturns | Returns | Rate | (R/S) | Return | E-(SFS8-T)*(AA-1) | 26 | SectorA | 12.0% | 9.0% | 4.0% | 1.0% | 2.25 | 10.7% | -0.1% | 27 | SectorB | 5.0% | 7.0% | 2.0% | 1.0% | 3.50 | 10.7% | -19.1% | 28 | SectorC | 16.0% | 10.0% | 5.0% | 1.0% | 2.00 | 10.7% | 6.4% | 29 | SectorD | 9.0% | 6.0% | 1.0% | 1.0% | 6.00 | 10.7% | -39.3% | 30 | SectorE | 14.0% | 5.0% | 3.0% | 1.0% | 1.67 | 10.7% | 7.6% | Total | (weighted | 31 | average) | 11.7% | 7.9% | 2.8% | 1.0% | 2.76 | -5.3% | Justaswesubstitutedthebetariskadjustedreturnsfortheactualreturns,wecansubstitutetheFama",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 13,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.6,
+      90.4,
+      484.2,
+      287.7
+     ],
+     "n_prims": 52,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.6,
+      318.4,
+      484.2,
+      472.6
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.6,
+      546.4,
+      556.9,
+      729.4
+     ],
+     "n_prims": 53,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ExhibitXl | A | B | C | D | AB | F | FamaBetaRisk | Portfolio | BenchmarkAdjustedPortfolio | Benchmark | 33 | Weights | Weights | Returns | Returns | 34 | SectorA | 53.0% | 23.0% | -0.1% | 9.0% | 35 | SectorB | 8.0% | 2.0% | -19.1% | 8.0% | 36 | SectorC | 9.0% | 14.0% | 6.4% | 13.0% | 37 | SectorD | 14.0% | 36.0% | -39.3% | 10.0% | 38 | SectorE | 16.0% | 25.0% | 7.6% | 12.0% | 39 | Total | 100.0% | 100.0% | -5.3% | 10.7% | The total risk adjusted resultsfor attribution are now depicted in Exhibit Xll as follows; /// ExhibitXll | A | B | W | AC | AD | AE | BF | RiskAdjustedBF | RiskAdjustedBF | Fama's | 41 | Allocation | Selection | Interaction | Alpha | 42 | SectorA | -0.5% | -2.1% | -2.7% | -5.3% | 43 | Sector B | -0.2% | -0.5% | -1.6% | -2.3% | 44 | SectorC | -0.1% | -0.9% | 0.3% | -0.7% | 45 | SectorD | 0.1% | -17.7% | 10.8% | -6.8% | 46 | SectorE | -0.1% | -1.1% | 0.4% | -0.8% | 47 |",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 14,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      127.3,
+      234.2,
+      351.2
+     ],
+     "n_prims": 18,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      519.8,
+      546.1,
+      645.2
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ExhibitXIV | CalculationofAdditional | Beta Riskand Non- | Diversification Risk | Premiums | Benchmark | BenchmarkReturn | 10.65% | RiskFreeRate | 1.00% | BenchmarkExcessReturn | 9.65% | Beta-1 | 0.79 | AdditionalBetaRisk | Premium | 7.62% | Fama Beta | 2.76 | Beta | 1.79 | FamaBeta-Beta | 0.97 | BenchmarkExcessReturns | 9.65% | Non-DiversificationRisk | Premium | 9.36% | TotalSystematicandNon- | ★16.98% | SystematicRisk | Thefirststeptocalculatetheadditional /// ExhibitXV | RiskAdjustedAttribution | Analysis | Total | Allocation | Selection | Interaction | NominalAlpha | 1.1% | -0.8% | 1.2% | 0.6% | AdditionalMarketRisk | -7.6% | 0.0% | -10.3% | 2.7% | Jensen'sAlpha | -6.6% | -0.8% | -9.1% | 3.3% | Non-DiversificationRisk | -9.4% | 0.0% | -13.3% | 3.9% | Fama Alpha | -15.9% | -0.8% | -22.4% | 7.2% | Theportfoliomanager madesomepoorstrategic allocationdecisions.Youmayrecall thattheportfo",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      222.2,
+      432.7,
+      515.2
+     ],
+     "n_prims": 36,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Exhibit XVI | RiskAdjustedAttributionAnalysis | SectorA | SectorB | SectorC | SectorD | SectorE | Total | Nominal Alpha Allocation | -0.5% | -0.2% | -0.1% | 0.1% | -0.1% | -0.8% | Total Allocation | -0.5% | -0.2% | -0.1% | 0.1% | -0.1% | -0.8% | NominalAlphaSelection | 0.7% | -0.1% | 0.4% | -0.4% | 0.5% | 1.2% | BetaRiskSelection | -1.0% | -0.3% | -0.8% | -6.9% | -1.2% | -10.3% | FamaBetaSelection | -1.7% | -0.2% | -0.5% | -10.4% | -0.4% | -13.3% | TotalSelection | -2.1% | -0.5% | -0.9% | -17.7% | -1.1% | -22.4% | Nominal Interaction | 0.9% | -0.2% | -0.2% | 0.2% | -0.2% | 0.6% | Beta RiskInteraction | -1.3% | -0.9% | 0.3% | 4.2% | 0.4% | 2.7% | Fama Beta RiskInteraction | -2.3% | -0.5% | 0.2% | 6.4% | 0.1% | 3.9% | TotalInteraction | -2.7% | -1.6% | 0.3% | 10.8% | 0.4% | 7.2% | Fama Alpha | -5.3% | -2.3% | -0.7% | -6.8% | -0.8% | -15.9% | Nominal Alpha | 1.1% | -0.4% | 0.2% | 0.0% | 0.2",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19,
+   "raster": 3,
+   "structures": [],
+   "fig_ocr": "Risk Adjusted Performance Attribution | APPENDIXIMathProof | 1.CalculateRiskAdjustedPortfolioReturn | RpAistheRiskAdjustedportfolio(orfund)return | RpA-Riskadjustedportfolioreturnforsector | Rs-Benchmarkreturnforsector | RPA=R+α | R-Portfolioreturnfor sector | α=R,-Expected R | R-Riskfreerate | ExpectedR=R+(B-R)xβp | B,-Betaforthesectorrelativetooverallbenchmark | RpA=R+R-(R+(B-R)xβ) | Wp-Portfolioweightforsector | RpA=R+(B-R)-(B-R）xβ) | W-Benchmarkweightforsector | B-Overall Benchmarkweight(wtd.ave.of sectors) | RPA=(B-R)(1-β。)+R。 | α-Jensen's alpha | RpA=R-(B-R)(B-1) | 2.Brinson-Fachler attribution analysis usingRiskAdjusted PortfolioReturns | RpA-R=∑（RpA-R）W+∑（W-W)(R-B)+Interaction | Substitute RpA=R。-(B-R)(β。-1)in above equation | RpA-R=∑（R-(B-R)(β-1)-Rg）W+∑(W-W)(R-B)+Interaction | RpA-Re=∑（R-(B-R)xβ+R-R-R）WB+∑(W-W)(RB-B)+Interaction | RpA-R=∑(R-R-(B-R)β。）)W+∑(W。-W)(R-B)+Interaction ",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      96.9,
+      546.1,
+      323.2
+     ],
+     "n_prims": 38,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      313.0,
+      546.1,
+      438.4
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      60.0,
+      428.2,
+      279.0,
+      684.4
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "APPENDIX II Sample Summary Report | Risk Analysis | Actual Return | Benchmark | Difference | Comments | Actual Portfolio Return vs. | Benchmark | 11.70% | 10.65% | 1.05%Nominal Alpha | Less Additional Market Risk | Premium | -7.62% | 0.00% | -7.62%Market(Systematic)Risk | Portfolio BetaRisk | AdjustedReturn | 4.08% | 10.65% | -6.57%Jensen'sAlpha | LessNon-Diversification | Non-Diversification | Risk Premium | -9.36% | 0.00% | -9.36% | (Unsystematic) Risk | PortfolioTotalRisk | Adjusted Return | -5.28% | 10.65% | -15.93% | Fama Beta Alpha | Adjust for Risk | ★1 | 16.98% | 7.62% | 9.36% | Actual PortfolioReturnvs. | ReconciliationtoCAPM | Expected Return | 11.70% | 18.27% | -6.57%Jensen'sAlpha | RiskAdjustedAttribution /// ExpectedReturn | 11.70% | 18.27% | -6.57%Jensen'sAlpha | RiskAdjustedAttribution | Analysis | Total | Allocation | Selection | Interaction | Nominal Alpha | 1.1% | -0.8%",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

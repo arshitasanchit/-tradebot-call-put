@@ -1,0 +1,152 @@
+{
+ "stem": "minervini_champion",
+ "artifact": "pagemap_book24_minervini",
+ "book": "BOOK#24 Think and Trade Like a Champion - Mark Minervini (2017)",
+ "created": "2026-12-09",
+ "outdir": "harness/data/book24_minervini",
+ "pages_total": 218,
+ "note": "PDF page = fulltext ===PAGE n=== (books/minervini_champion_fulltext.txt); SEPA risk-first doctrine + VCP + stage analysis.",
+ "chapters": {
+  "front": [
+   1,
+   21
+  ],
+  "S1-plan": [
+   22,
+   41
+  ],
+  "S2-risk-first": [
+   42,
+   51
+  ],
+  "S3-never-risk-more": [
+   52,
+   64
+  ],
+  "S4-truth": [
+   65,
+   81
+  ],
+  "S5-compound": [
+   82,
+   101
+  ],
+  "S6-buy-pt1": [
+   102,
+   119
+  ],
+  "S7-buy-pt2": [
+   120,
+   141
+  ],
+  "S8-sizing": [
+   142,
+   147
+  ],
+  "S9-sell": [
+   148,
+   167
+  ],
+  "S10-superperformance": [
+   168,
+   179
+  ],
+  "S11-mindset": [
+   180,
+   195
+  ],
+  "about": [
+   196,
+   196
+  ],
+  "index": [
+   197,
+   213
+  ],
+  "ack": [
+   214,
+   214
+  ],
+  "back": [
+   215,
+   218
+  ]
+ },
+ "cur": {
+  "22": [
+   "SECTION 1 Always Go in with a Plan.",
+   "Plan-first doctrine: entry/exit/risk defined before any trade.",
+   "direction"
+  ],
+  "26": [
+   "Your contingency plan should include...",
+   "Contingency playbook: pre-written if-then responses.",
+   "direction"
+  ],
+  "42": [
+   "SECTION 2 Approach Every Trade Risk-First.",
+   "RISK-FIRST: position only sized after loss scenario is accepted.",
+   "protect"
+  ],
+  "44": [
+   "AVOID THE EMOTIONAL STOP-LOSS.",
+   "Emotional stop = no stop; hard stops only.",
+   "protect"
+  ],
+  "55": [
+   "maintain the same 2:1 reward/risk ratio.",
+   "Minimum 2:1 RR constant across position variants.",
+   "direction"
+  ],
+  "65": [
+   "SECTION 4 Know the Truth About Your Trading.",
+   "Honest stats: median outcomes over memory of best trades.",
+   "direction"
+  ],
+  "82": [
+   "SECTION 5 Compound Money, Not Mistakes.",
+   "Compounding math: small losses need big recoveries - avoid deep holes.",
+   "protect"
+  ],
+  "87": [
+   "a bargain - but it could trap you.",
+   "Falling-knife bargain trap: cheap ≠ buyable.",
+   "protect"
+  ],
+  "104": [
+   "Stage 1-4 stock lifecycle model.",
+   "STAGE ANALYSIS: only buy stage-2 advances.",
+   "direction"
+  ],
+  "109": [
+   "Volatility Contraction Pattern (VCP).",
+   "VCP: successive contractions -> pivot breakout entry.",
+   "direction"
+  ],
+  "117": [
+   "the pivot point is where...",
+   "Pivot = tight supply point; volume dry-up precedes launch.",
+   "direction"
+  ],
+  "142": [
+   "Position sizing: 1.25-2.50 percent risk of total equity.",
+   "Sizing band 1.25-2.5% equity risk per position.",
+   "protect"
+  ],
+  "145": [
+   "THE TWO-FOR-ONE RULE.",
+   "Two-for-one: half exit at 2R, trail rest.",
+   "direction"
+  ],
+  "159": [
+   "Climax run or blow-off top (price up 25-50%...).",
+   "Climax/blow-off exhaustion signals distribution.",
+   "protect"
+  ],
+  "175": [
+   "KEY 1: SELL INTO STRENGTH.",
+   "Sell into strength, never into weakness.",
+   "direction"
+  ]
+ }
+}

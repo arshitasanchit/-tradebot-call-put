@@ -1,0 +1,3175 @@
+{
+ "stem": "carver_art_science",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 437,
+  "fig_pages": 75,
+  "structures": 135,
+  "ocr_covered": 75
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "THEARTAND | SCIENCEOF | TRADING | How to combine intuition and | rules when trading globally in | equities, ETFs and crypto | ROBERTCARVER | Hh",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "to tell you any of the details of Strategy X, unless you sign up to my exclusive $5,000 | course. (Just kidding, but as you will shortly see, Strategy X isn't something you will want | to know more about.) Don't worry too much about the units on the y-axis for now; I will | explain those in a moment. | 1.7 | 1.6 | 1.5 | 1.4 | 1.2 | 1.1 | 1.0 | Jan | Jul | Jan | Jul | 2021 |  Jul | 2019 | 2020 | It looks pretty good, mostly going up. (The flat spots are where we don't hold the stock and | are biding our time.) However, as I said a couple of pages ago, you should never trust | someone who writes books on trading. Notice I have truncated the graph so it only covers | three years, from 2019 to 2021. A less honest writer or internet trading guru would have | obscured or redacted the x-axis so this wasn't obvious. I have data for MSFT going back to | 1992, and it's been a few years since 2022,",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 19,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "1.75 | 1.50 | 1.25 | HLhuhy |   | h | 0.50 | 0.25 | 0.00 | 1995 | 2025 | Of course, I could still be cherry-picking. Perhaps Microsoft is unusually suited to this | particular strategy. Or maybe the profits have come easily, given that this is a stock that has | increased substantially in price since 1990. How would we have fared with a different firm? | these are stocks that have also rocketed in value over recent decades. In reality, I wouldn't | have known in advance that this was going to happen, so the experiment is not realistic. It's | even possible I could have selected a stock which subsequently went bankrupt and is no | longer around. | What I really want to know is how a randomly selected stock would have performed trading | Strategy X. We wouldn't have known which stock to pick if we'd actually started trading | this strategy in 1990. We might have got lucky and chosen Micros",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Drawdown, Sortino Ratio, and Profit Factor. Which of these myriad options should we | select? Personally, I like to keep things simple: I want to maximise the amount of money | I have when I finish my trading career. That means getting higher returns, but also | controlling risk. Risk control is important, because a few bad days can wipe out your | To understand the importance of risk control, I need to introduce a second type of financial | experiment. Here we aren't using real companies, just randomly generated numbers. The | disadvantage of this approach is that the numbers may be unrealistic, but on the plus side | our results won't depend on what has happened in the past. Hence, we can be confident we | haven't just been lucky or unlucky. Another benefit of random data is that we can run these | experiments multiple times, to further reduce the role of luck. | Consider the following",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 21,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 22,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 23
+  },
+  {
+   "p": 24,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.4,
+      587.2,
+      524.6,
+      730.2
+     ],
+     "n_prims": 138,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "We can visualise the data like this: | 01 | 02 | 03 | 04 | 05 | 06 | 07 | 80 | 60 | 10 | 11 | 12 | 13 | A | A | A | A | A | A | A | A | A | A | A | A | A | A | B | c | C | C | C | C | C | D | D | D | D | D | D | D | D | D | D",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 25,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.4,
+      60.0,
+      524.6,
+      203.0
+     ],
+     "n_prims": 145,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.4,
+      276.2,
+      524.6,
+      348.2
+     ],
+     "n_prims": 52,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.4,
+      338.6,
+      524.6,
+      410.5
+     ],
+     "n_prims": 52,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.4,
+      530.5,
+      552.0,
+      649.8
+     ],
+     "n_prims": 136,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | A | A | A | A | A | A | A | A | A | A | A | A | A | A | B | B | B | B | B | B | B | B | B | B | D | D | D | D | D | D | D | D | D | D | D | D | Each column is a year of performance,where‘01'is 2001,‘02'is 2002,‘10'is 2010 and s0 /// up with a series like this: | L | 2 | 3 | 4 | 5 | 9 | 7 | 8 | 9 | 10 | 12 D | 16 A | 03A | 24 A | 10 D | 25 A | 06 C | 26 A | 18 A | 07C | 1.1 | 12 | 12 | 14 | 15 | 16 | 1.7 | 18 | 10 | 20 /// 12D | 16A | 03A | LOD | 25A | 06C | 26A | 1oA | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 18 B | 22 B | 18 A | 18 B | 23 B | 10 C | 07 A | 22 B | 07 D | 16 A | Eachboxincludes the stock and the year ofperformance.For example,12Din the firstbox /// calculating a CAGR for each new artificial 20-year history: | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 26,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63
+  },
+  {
+   "p": 64,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 65,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      87.8,
+      524.2,
+      112.5
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Category | Sub-category | Stocks | ETFS | Crypto | Trading cost | Slippage",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 95
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.1,
+      340.1,
+      552.0,
+      364.8
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      367.6,
+      552.0,
+      392.4
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      395.2,
+      552.0,
+      419.9
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      422.8,
+      552.0,
+      447.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      450.4,
+      552.0,
+      475.1
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      477.9,
+      552.0,
+      502.7
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "deviation | % | 10% | 0.5% | 1.0% | 1.5% | 2.0% | 2.5% | 3.5% | 4.5% | 5.5% /// 10% | 0.5% | 1.0% | 1.5% | 2.0% | 2.5% | 3.5% | 4.5% | 5.5% | 15% | 0.4% | 1.1% | 1.9% | 2.6% | 3.4% | 4.9% | 6.4% | 7.9% /// 15% | 0.4% | 1.1% | 1.9% | 2.6% | 3.4% | 4.9% | 6.4% | 7.9% | 20% | 0.0% | 1.0% | 2.0% | 3.0% | 4.0% | 6.0% | 8.0% | 10.0% /// 20% | 0.0% | 1.0% | 2.0% | 3.0% | 4.0% | 6.0% | 8.0% | 10.0% | 25% | -0.6% | 0.6% | 1.9% | 3.1% | 4.4% | 6.9% | 9.4% | 11.9% /// 25% | -0.6% | 0.6% | 1.9% | 3.1% | 4.4% | 6.9% | 9.4% | 11.9% | 30% | -1.5% | 0.0% | 1.5% | 3.0% | 4.5% | 7.5% | 10.5% | 13.5% /// 30% | -1.5% | 0.0% | 1.5% | 3.0% | 4.5% | 7.5% | 10.5% | 13.5% | 40% | -4.0% | -2.0% | 0.0% | 2.0% | 4.0% | 8.0% | 12.0% | 16.0%",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.6,
+      111.5,
+      524.4,
+      136.2
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "standard | usingmedian | uslingcautious | deviation% | SR | SR | Volatility (e.g., VXX) | 75.0% | 30.0% | 18.8%",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 110,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.6,
+      111.5,
+      524.4,
+      136.2
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "standard | usingmedian | uslingcautious | deviation% | SR | SR | S&P500 | 2 × Long | 36.0% | 14.4% | 9.0%",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 111,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.6,
+      111.5,
+      524.4,
+      136.2
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "standard | returnusing | returnusing | deviation% | medianSR | cautiousSR | US government | 2×Short | 8.6% | -3.4% | -4.3%",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 112
+  },
+  {
+   "p": 113,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 114
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.6,
+      99.2,
+      524.4,
+      123.9
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "MedlanSR, | MedianSR, | MedlanSR, | Average | crypto | ETFs | stocks | medianSR | N=60 | 0.24 | 0.13 | 0.19 | 0.18",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.6,
+      75.4,
+      546.4,
+      322.9
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In this part of the book, I will explain the rules required to get to the | point where you can trade a single instrument, using a basic trading | strategy. The strategy will consist of: |  your opening methods: how you decide when to open a position | (chapterfive) | the scientific rules of position sizing (chapter six) | further rules for determining when a position should be closed | (chapterseven) | · how to combine methods and rules into a strategy (chapter eight). | OceanofpDF.com",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.1,
+      183.5,
+      552.0,
+      208.2
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      210.9,
+      552.0,
+      235.7
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      238.4,
+      552.0,
+      263.1
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      265.8,
+      552.0,
+      290.6
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      293.3,
+      552.0,
+      318.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      65.1,
+      320.7,
+      552.0,
+      345.4
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "devlatlon | % | 10% | 5.5% | <1% | <1% | 4.2% | <1% | <1% | <1% | <1% /// 10% | 5.5% | <1% | <1% | 4.2% | <1% | <1% | <1% | <1% | 15% | 14.3% | <1% | <1% | 12.4% | 1.0% | <1% | 4.7% | <1% /// 15% | 14.3% | <1% | <1% | 12.4% | 1.0% | <1% | 4.7% | <1% | 20% | 21.9% | <1% | <1% | 19.3% | 4.2% | <1% | 10.6% | <1% /// 20% | 21.9% | <1% | <1% | 19.3% | 4.2% | <1% | 10.6% | <1% | 25% | 26.1% | <1% | <1% | 24.4% | 8.3% | <1% | 15.9% | 2.2% /// 25% | 26.1% | <1% | <1% | 24.4% | 8.3% | <1% | 15.9% | 2.2% | 50% | 37.4% | 5.5% | <1% | 36.4% | 24.4% | 4.2% | 30.8% | 15.9% /// 50% | 37.4% | 5.5% | <1% | 36.4% | 24.4% | 4.2% | 30.8% | 15.9% | 100% | 43.6% | 21.2% | 5.5% | 43.1% | 36.5% | 19.3% | 40.1% | 30.8%",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180
+  },
+  {
+   "p": 181,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      64.4,
+      141.9,
+      552.0,
+      166.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.4,
+      176.5,
+      552.0,
+      201.2
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.4,
+      200.5,
+      552.0,
+      225.1
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.4,
+      235.1,
+      552.0,
+      259.7
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.4,
+      259.0,
+      552.0,
+      283.7
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.4,
+      293.7,
+      552.0,
+      318.3
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "(D) | (F) | COTTTS | (E ÷F) | AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18.2 | (fractional) /// AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18.2 | (fractional) | AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18 /// AAPL | 20% | $5,000 | 22% | 90% | 80% | $4,000 | $220 | 18 | SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8.33 | (fractional) /// SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8.33 | (fractional) | SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8 /// SPY | 20% | $5,000 | 13.3% | 150% | 100% | $5,000 | $600 | 8 | BTC | 20% | $5,000 | 38% | 53% | 53% | $2,650 | $100K | 0.0265 | (fractional) /// BTC | 20% | $5,000 | 38% | 53% | 53% | $2,650 | $100K | 0.0265 | (fractional) | Note:For AAPL and SPY, two rows are shown,depending on whether we can take fractional positions.",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183
+  },
+  {
+   "p": 184
+  },
+  {
+   "p": 185,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 186,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 187,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 188,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      64.4,
+      -6.8,
+      547.6,
+      731.5
+     ],
+     "n_prims": 152,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "target risk, this will be impossible if the instrument has an annual percentage standard | deviation which is substantially below that target. Assuming our risk target is correct, | we'd ultimately end up with a lower CAGR, and hence less money. | One way out of this conundrum is to use leveraged ETFs. Roughly speaking, if we have | double leverage on an ETF, we expect to double our risk, and also our return. There are | a couple of problems with leveraged ETFs, though, as I discussed in chapter one. Firstly, | the daily reset of leveraged ETFs can damage returns if they are held for long periods. | Secondly, leveraged ETFs have higher costs. With those warnings in mind, let's see | what happens to performance when we trade with leveraged ETFs. | Consider the performance data in Table 24. This shows what happens if we trade the | simple trend method with the strategy outlined in this cha",
+   "torch_tags": [
+    "loss_kam",
+    "direction"
+   ]
+  },
+  {
+   "p": 189
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191
+  },
+  {
+   "p": 192,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      65.6,
+      75.4,
+      546.4,
+      685.1
+     ],
+     "n_prims": 88,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "The trading plan outlined in chapter eight is perfectly adequate, but it | instrument, and with just a single opening method: either the simple | In this part of the book, I explain how to improve this strategy by | diversifying. | Chapter nine explains how to trade multiple instruments from a pool, |     ns o   s no | Chapter ten covers trading with a portfolio of different instruments, | holding multiple positions at any one time. | Chapter eleven details the process of diversifying by adding | additional methods for opening trades. | The grid below shows how these improvements can be combined in | different ways. Each row is a valid strategy. Numbers in brackets show | the relevant chapters. | Single | Pool of | Portfolio of | Single | Additional | instrument | instruments | instruments | method | methods | (8) | (6) | (10) | (8) | (11) | OceanofPDF.com",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 193
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 202,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 203,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 204,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      100.5,
+      524.2,
+      125.3
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "S&P5u0anu.. | ETFS | CAGR | Annuarstandara | SR | deviation | 2xleveragedlong- | SPY& | 10.0% | 17.5% | 0.63 | durationLSbonds | LIRT",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219
+  },
+  {
+   "p": 220
+  },
+  {
+   "p": 221
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228
+  },
+  {
+   "p": 229,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 230,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 231
+  },
+  {
+   "p": 232,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 233,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 234,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 235
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237
+  },
+  {
+   "p": 238
+  },
+  {
+   "p": 239
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241
+  },
+  {
+   "p": 242
+  },
+  {
+   "p": 243
+  },
+  {
+   "p": 244
+  },
+  {
+   "p": 245
+  },
+  {
+   "p": 246
+  },
+  {
+   "p": 247
+  },
+  {
+   "p": 248
+  },
+  {
+   "p": 249
+  },
+  {
+   "p": 250
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 255
+  },
+  {
+   "p": 256
+  },
+  {
+   "p": 257,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      64.4,
+      72.0,
+      552.0,
+      714.9
+     ],
+     "n_prims": 269,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "This part of the book explains how to improve the rules that part two used to manage trade | sizing and position closing. There are three alternatives to choose from, and they are mutually | exclusive: you can only use one at a time. You should, however, read them in order, as each | one builds on concepts introduced in earlier chapters. | ·Chapter twelve explains when and how to adjust position sizing and stop losses when risk | changes. |  Chapter thirteen covers an alternative method for closing trades which does not use stop | losses, and instead uses forecast-based stops. | Chapter fourteen combines these two ideas in a continuous portfolio trading strategy | which adjusts positions as forecast levels and risk change. | As I will explain in each chapter, not all of these improvements are suitable for every trader. | The grid below shows how these modifications can be combined with t",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 258
+  },
+  {
+   "p": 259,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 260,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 266,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      427.5,
+      524.2,
+      452.3
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      456.0,
+      524.2,
+      480.8
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      484.5,
+      524.2,
+      509.3
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      513.0,
+      524.2,
+      537.8
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      541.5,
+      524.2,
+      566.3
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      570.0,
+      524.2,
+      594.8
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "NO | 5%0 | 10% | ZU%0 | 30% | 40% | %nC | method | buffer | 52 | 7 | 1.14 | 1.12 | 1.10 | 1.08 | 1.06 | 1.05 | 1.04 /// 52 | 7 | 1.14 | 1.12 | 1.10 | 1.08 | 1.06 | 1.05 | 1.04 | 36 | 14 | 1.19 | 1.15 | 1.13 | 1.10 | 1.08 | 1.06 | 1.05 /// 36 | 14 | 1.19 | 1.15 | 1.13 | 1.10 | 1.08 | 1.06 | 1.05 | 17 | 30 | 1.32 | 1.26 | 1.21 | 1.15 | 1.12 | 1.10 | 1.08 /// 17 | 30 | 1.32 | 1.26 | 1.21 | 1.15 | 1.12 | 1.10 | 1.08 | 12 | 60 | 1.42 | 1.35 | 1.28 | 1.19 | 1.15 | 1.12 | 1.09 /// 12 | 60 | 1.42 | 1.35 | 1.28 | 1.19 | 1.15 | 1.12 | 1.09 | 10 | 90 | 1.50 | 1.40 | 1.31 | 1.25 | 1.19 | 1.18 | 1.13 /// 10 | 90 | 1.50 | 1.40 | 1.31 | 1.25 | 1.19 | 1.18 | 1.13 | 5 | 180 | 2.06 | 1.84 | 1.67 | 1.54 | 1.40 | 1.26 | 1.21",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 276,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278
+  },
+  {
+   "p": 279
+  },
+  {
+   "p": 280
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 283,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 284,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 285
+  },
+  {
+   "p": 286
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288
+  },
+  {
+   "p": 289,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      100.5,
+      524.2,
+      125.2
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Scenario | Forecast | ACcoumt | mstrumemt | Price | PosTtTon | value | risk | 8 | 5 | $5,000 | 20% | $100 | 12.5",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 290
+  },
+  {
+   "p": 291
+  },
+  {
+   "p": 292,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      165.8,
+      524.2,
+      190.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      194.2,
+      524.2,
+      219.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      222.8,
+      524.2,
+      247.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      251.2,
+      524.2,
+      276.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      279.8,
+      524.2,
+      304.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.8,
+      308.2,
+      524.2,
+      333.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "5%0 | 10% | ZU%0 | 30%0 | 40% | 50%0 | method | buffer | 52 | 7 | 1.40 | 1.39 | 1.32 | 1.30 | 1.28 | 1.25 | 1.20 /// 52 | 7 | 1.40 | 1.39 | 1.32 | 1.30 | 1.28 | 1.25 | 1.20 | 36 | 14 | 1.42 | 1.42 | 1.41 | 1.39 | 1.34 | 1.29 | 1.23 /// 36 | 14 | 1.42 | 1.42 | 1.41 | 1.39 | 1.34 | 1.29 | 1.23 | 17 | 30 | 2.65 | 2.62 | 2.59 | 2.49 | 2.39 | 2.28 | 2.16 /// 17 | 30 | 2.65 | 2.62 | 2.59 | 2.49 | 2.39 | 2.28 | 2.16 | 12 | 60 | 2.83 | 2.79 | 2.73 | 2.62 | 2.48 | 2.31 | 2.13 /// 12 | 60 | 2.83 | 2.79 | 2.73 | 2.62 | 2.48 | 2.31 | 2.13 | 10 | 90 | 2.95 | 2.91 | 2.82 | 2.64 | 2.46 | 2.22 | 2.04 /// 10 | 90 | 2.95 | 2.91 | 2.82 | 2.64 | 2.46 | 2.22 | 2.04 | 5 | 180 | 3.06 | 2.98 | 2.84 | 2.65 | 2.46 | 2.25 | 2.08",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 293
+  },
+  {
+   "p": 294
+  },
+  {
+   "p": 295
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298
+  },
+  {
+   "p": 299
+  },
+  {
+   "p": 300
+  },
+  {
+   "p": 301
+  },
+  {
+   "p": 302
+  },
+  {
+   "p": 303
+  },
+  {
+   "p": 304
+  },
+  {
+   "p": 305
+  },
+  {
+   "p": 306,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      87.8,
+      524.2,
+      112.5
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "MSFT | JPM | WMT | Instrumentrisk | 60% | 30% | 30%",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 307
+  },
+  {
+   "p": 308,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 309,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 310
+  },
+  {
+   "p": 311
+  },
+  {
+   "p": 312
+  },
+  {
+   "p": 313
+  },
+  {
+   "p": 314
+  },
+  {
+   "p": 315
+  },
+  {
+   "p": 316,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 317
+  },
+  {
+   "p": 318
+  },
+  {
+   "p": 319
+  },
+  {
+   "p": 320
+  },
+  {
+   "p": 321
+  },
+  {
+   "p": 322
+  },
+  {
+   "p": 323
+  },
+  {
+   "p": 324
+  },
+  {
+   "p": 325
+  },
+  {
+   "p": 326
+  },
+  {
+   "p": 327
+  },
+  {
+   "p": 328
+  },
+  {
+   "p": 329
+  },
+  {
+   "p": 330
+  },
+  {
+   "p": 331
+  },
+  {
+   "p": 332
+  },
+  {
+   "p": 333
+  },
+  {
+   "p": 334
+  },
+  {
+   "p": 335
+  },
+  {
+   "p": 336
+  },
+  {
+   "p": 337
+  },
+  {
+   "p": 338
+  },
+  {
+   "p": 339
+  },
+  {
+   "p": 340
+  },
+  {
+   "p": 341
+  },
+  {
+   "p": 342
+  },
+  {
+   "p": 343
+  },
+  {
+   "p": 344
+  },
+  {
+   "p": 345
+  },
+  {
+   "p": 346,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.3,
+      299.2,
+      524.7,
+      323.9
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      325.8,
+      524.7,
+      350.5
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      352.4,
+      524.7,
+      377.1
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      379.0,
+      524.7,
+      403.7
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      405.6,
+      524.7,
+      430.3
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      432.2,
+      524.7,
+      456.9
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Hit | one | Two | One | Two | Three | SIX | One | rate | week | weeks | month | months | months | months | year | 20% | -2.5 | -1.7 | -1.2 | -0.87 | -0.71 | -0.50 | -0.35 /// 20% | -2.5 | -1.7 | -1.2 | -0.87 | -0.71 | -0.50 | -0.35 | 30% | -1.7 | -1.1 | -0.85 | -0.57 | -0.45 | -0.34 | -0.21 /// 30% | -1.7 | -1.1 | -0.85 | -0.57 | -0.45 | -0.34 | -0.21 | 40% | -0.86 | -0.55 | -0.42 | -0.30 | -0.23 | -0.17 | -0.13 /// 40% | -0.86 | -0.55 | -0.42 | -0.30 | -0.23 | -0.17 | -0.13 | 45% | -0.39 | -0.32 | -0.24 | -0.13 | -0.12 | -0.06 | -0.05 /// 45% | -0.39 | -0.32 | -0.24 | -0.13 | -0.12 | -0.06 | -0.05 | 50% | 0 | 0 | 0 | 0 | 0 | 0 | 0 /// 50% | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 55% | 0.43 | 0.27 | 0.16 | 0.18 | 0.15 | 0.08 | 0.04",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 347,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.3,
+      124.4,
+      524.7,
+      149.1
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      150.9,
+      524.7,
+      175.6
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      177.5,
+      524.7,
+      202.2
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      204.1,
+      524.7,
+      228.8
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      230.7,
+      524.7,
+      255.4
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.3,
+      257.3,
+      524.7,
+      282.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Hit | one | Two | One | Two | Three | SIX | One | rate | week | weeks | month | months | months | months | year | 30% | -0.15 | -0.16 | -0.11 | -0.09 | -0.07 | -0.06 | -0.04 /// 30% | -0.15 | -0.16 | -0.11 | -0.09 | -0.07 | -0.06 | -0.04 | 40% | 0.82 | 0.47 | 0.31 | 0.20 | 0.19 | 0.14 | 0.11 /// 40% | 0.82 | 0.47 | 0.31 | 0.20 | 0.19 | 0.14 | 0.11 | 45% | 1.2 | 0.74 | 0.48 | 0.36 | 0.30 | 0.20 | 0.15 /// 45% | 1.2 | 0.74 | 0.48 | 0.36 | 0.30 | 0.20 | 0.15 | 50% | 1.5 | 0.95 | 0.64 | 0.43 | 0.39 | 0.26 | 0.19 /// 50% | 1.5 | 0.95 | 0.64 | 0.43 | 0.39 | 0.26 | 0.19 | 55% | 1.8 | 1.2 | 0.81 | 0.58 | 0.46 | 0.31 | 0.22 /// 55% | 1.8 | 1.2 | 0.81 | 0.58 | 0.46 | 0.31 | 0.22 | 60% | 2.1 | 1.4 | 0.97 | 0.65 | 0.51 | 0.36 | 0.25",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 348
+  },
+  {
+   "p": 349
+  },
+  {
+   "p": 350
+  },
+  {
+   "p": 351
+  },
+  {
+   "p": 352
+  },
+  {
+   "p": 353
+  },
+  {
+   "p": 354
+  },
+  {
+   "p": 355
+  },
+  {
+   "p": 356,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.3,
+      136.3,
+      524.7,
+      161.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "calculation | instrument | fromapool | instruments | (chapternine) | chapterten) | Trades (SR for each | 1 | 1 | 1 | instrument)",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 357,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      120.2,
+      189.4,
+      531.7,
+      214.1
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      120.2,
+      227.9,
+      531.7,
+      252.6
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      80.3,
+      278.3,
+      531.7,
+      303.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      80.3,
+      328.6,
+      531.7,
+      353.3
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      120.2,
+      410.5,
+      531.7,
+      435.2
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      120.2,
+      449.0,
+      531.7,
+      473.7
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Length of history | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | SR | months | months | vear | vears | vears | vears | vears | vears | vears /// 10 | 20 | SR | months | months | year | years | years | years | years | years | years | ess | 2.0 | 1.41 | 1.00 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | han /// than | 2.0 | 2.0 | 2.08 | 1.47 | 1.04 | 0.74 | 0.60 | 0.52 | 0.47 | 0.33 | 0.23 | or /// or | more | TADLLE | 4o. /// Length of history | SR | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | months | months | vear | vears | vears | vears | vears | vears | vears /// SR | 10 | 20 | months | months | year | years | years | years | years | years | years | ess | 2.01 | 1.42 | 1.01 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | han",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 358,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      120.2,
+      85.9,
+      531.7,
+      110.6
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      120.2,
+      124.4,
+      531.7,
+      149.1
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      80.3,
+      174.7,
+      531.7,
+      199.4
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      80.3,
+      225.1,
+      531.7,
+      249.8
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      80.3,
+      275.5,
+      531.7,
+      300.2
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      120.2,
+      357.3,
+      531.0,
+      382.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Length of history | SR | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | months | months | vear | vears | vears | vears | vears | vears | vears /// SR | 10 | 20 | months | months | year | years | years | years | years | years | years | ess | 2.02 | 1.43 | 1.01 | 0.71 | 0.58 | 0.51 | 0.45 | 0.32 | 0.23 | han /// tnan | 1.0 | 1.0 | 2.08 | 1.47 | 1.04 | 0.74 | 0.60 | 0.52 | 0.47 | 0.33 | 0.23 | to /// to | 2.0 | 2.0 | 2.31 | 1.63 | 1.15 | 0.82 | 0.67 | 0.58 | 0.52 | 0.37 | 0.26 | or /// or | more | TABLE50: | TODV /// Length of history | SR | 3 | 6 | 1 | 2 | 3 | 5 | 10 | 20 | months | months | ear | vears | vears | vears | vears | vears | vears",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 359
+  },
+  {
+   "p": 360
+  },
+  {
+   "p": 361,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      135.6,
+      85.9,
+      552.0,
+      110.6
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      135.6,
+      124.4,
+      552.0,
+      149.1
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.9,
+      162.8,
+      552.0,
+      187.5
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.9,
+      201.3,
+      552.0,
+      226.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.9,
+      227.9,
+      552.0,
+      252.6
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Length ofhistory | 3 | 6 | 1 | 2 | 3 | 4 | 5 | 10 | 20 | months | months | vear | vears | vears | vears | vears | vears | vears /// 10 | 20 | months | months | year | years | years | years | years | years | years | 2.0 | 1.41 | 1.00 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | unty /// SR | 2.0 | 1.41 | 1.00 | 0.71 | 0.58 | 0.50 | 0.45 | 0.32 | 0.22 | uncertainty | SRlower | -1.3 | -0.62 | -0.15 | 0.19 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 | hound /// SRTower | -1.3 | -0.62 | -0.15 | 0.19 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 | bound | SRtouse | 0.20 | 0.20 | 0.20 | 0.20 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 /// SRtouse | 0.20 | 0.20 | 0.20 | 0.20 | 0.34 | 0.42 | 0.49 | 0.63 | 0.74 | You can see thatit isn't until wehavebeentrading for three vears that weget",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 362
+  },
+  {
+   "p": 363
+  },
+  {
+   "p": 364
+  },
+  {
+   "p": 365
+  },
+  {
+   "p": 366
+  },
+  {
+   "p": 367
+  },
+  {
+   "p": 368
+  },
+  {
+   "p": 369
+  },
+  {
+   "p": 370
+  },
+  {
+   "p": 371
+  },
+  {
+   "p": 372
+  },
+  {
+   "p": 373
+  },
+  {
+   "p": 374
+  },
+  {
+   "p": 375
+  },
+  {
+   "p": 376
+  },
+  {
+   "p": 377
+  },
+  {
+   "p": 378
+  },
+  {
+   "p": 379
+  },
+  {
+   "p": 380
+  },
+  {
+   "p": 381
+  },
+  {
+   "p": 382
+  },
+  {
+   "p": 383
+  },
+  {
+   "p": 384
+  },
+  {
+   "p": 385
+  },
+  {
+   "p": 386
+  },
+  {
+   "p": 387
+  },
+  {
+   "p": 388
+  },
+  {
+   "p": 389
+  },
+  {
+   "p": 390,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      154.5,
+      524.2,
+      179.2
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "cnanges | uevtatronrol | price changes | 23 | 112.3 | =(A23- | =(B23/ | =STDEV(B3:B23) | =16*D23/A23 | 12_00%",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 391,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      87.8,
+      154.5,
+      524.2,
+      179.2
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "cmanges | price changes | 33 | 1790 | =(A33- | =(B33/ | =STDEV(B4:B33) | =19*D33/A33 | 270_4 | 15-60/",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 392
+  },
+  {
+   "p": 393
+  },
+  {
+   "p": 394,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      79.5,
+      494.3,
+      532.5,
+      519.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      573.8,
+      532.5,
+      598.5
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      615.0,
+      532.5,
+      639.8
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      656.3,
+      532.5,
+      681.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      697.5,
+      532.5,
+      722.3
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "A | B | C | D | E | F | G | 1 | Date | Forecast | Price | Daily | Price | Future | Future | ctandard | riek /// orprice | ameau | price | changes | change | 2 | 5/1/2026 | 14.2 | 102.1 | 1.5 | =C9 | =E2-C2 | =F2/D2 | 072 /// 5/172026 | 14.Z | 1UZ.1 | 1.5 | -FZ/DZ | 97.2 | -4.9 | -3.3 | 3 | 6/1/2026 | 12.3 | 99.6 | 1.4 | =C10 | =E3-C3 | =F3/D3 /// 07172026 | 1Z.3 | 99.0 | 1.4 | OT | FE3-C3 | FF3/D3 | 99.3 | -0.3 | -0.2 | 4 | 7/1/2026 | 9.7 | 95.4 | 1.5 | =C11 | =E4-C4 | =F4/D4 | 100 | Q /// 7717Z026 | 'C6 | 1.5 | -E4-C4 | -F47D4 | 100.2 | 4.8 | 3.2",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 395,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      79.5,
+      60.0,
+      532.5,
+      84.8
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      101.3,
+      532.5,
+      126.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      142.5,
+      532.5,
+      167.3
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      183.8,
+      532.5,
+      208.5
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      225.0,
+      532.5,
+      249.8
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      79.5,
+      266.3,
+      532.5,
+      291.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "5 | 8/1/2026 | 8.4 | 92.1 | 1.6 | =C12 | =E5-C5 | =F5/D5 | 101 | Q | 6_1 /// 8.4 | 9Z.1 | 1.o | 12 | FEO-C5 | F/D | 101.9 | 9.8 | 6.1 | 6 | 9/1/2026 | 3.2 | 94.3 | 1.4 | =C13 | =E6-C6 | =F6/D6 | 102 | Q | Q /// 97172026 | .2 | 94.3 | 1.4 | FE0-C6 | FFO/Do | 103.1 | 8.8 | 6.3 | 7 | 10/1/2026 | 3.2 | 94.3 | 1.4 | =C14 | =E7-C7 | =F7/D7 | 08_6 /// 10717Z026 | .2 | 94.3 | AIO= | 一二 | -F/U | 98.6 | 4.3 | 3.1 | 8 | 11/1/2026 | 3.2 | 94.3 | 1.4 | =C15 | =E8-C8 | =F8/D8 | 5 /// 9Z0ZITITT | 3.2 | 94.3 | 1.4 | CTO | FEO-LO | -FO/DO | 93.5 | -0.8 | -0.6 | 9 | 12/1/2026 | -1.2 | 97.2 | 1.5 | =C16 | =E9-C9 | =F9/D9 /// 127172026 | 97.2 | -C10 | -E9-C9 | -F9/D9 | 92.9 | -4.3 | -2.9 | 10 | 13/1/2026 | -2.5 | 99.3 | 1.4 | =C17 | =E10- | =F10/D10 | C1",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 396
+  },
+  {
+   "p": 397
+  },
+  {
+   "p": 398
+  },
+  {
+   "p": 399
+  },
+  {
+   "p": 400,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      64.6,
+      139.1,
+      552.0,
+      163.7
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.6,
+      219.5,
+      552.0,
+      244.1
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.6,
+      244.3,
+      552.0,
+      269.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.6,
+      269.2,
+      552.0,
+      293.8
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.6,
+      294.0,
+      552.0,
+      318.7
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      64.6,
+      318.8,
+      552.0,
+      343.5
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "A | B | D | E | F | G | 1 | Price | Index | Daily | Daily | Risk-normalised | Risk-normalised | Forecast | price | standard | standard | return | returnforindex /// changes | changes | forindex | 2 | 100 | 500.0 /// 2 | 100 | 500.0 | 3 | 99.9 | 508.8 /// 3 | 99.9 | 508.8 | 4 | 98.6 | 504.5 /// 4 | 98.6 | 504.5 | 5 | 98.6 | 509.5 /// 5 | 98.6 | 509.5 | 9 | 98.6 | 511.9",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 401
+  },
+  {
+   "p": 402
+  },
+  {
+   "p": 403
+  },
+  {
+   "p": 404
+  },
+  {
+   "p": 405
+  },
+  {
+   "p": 406
+  },
+  {
+   "p": 407
+  },
+  {
+   "p": 408
+  },
+  {
+   "p": 409
+  },
+  {
+   "p": 410
+  },
+  {
+   "p": 411
+  },
+  {
+   "p": 412
+  },
+  {
+   "p": 413
+  },
+  {
+   "p": 414
+  },
+  {
+   "p": 415
+  },
+  {
+   "p": 416
+  },
+  {
+   "p": 417
+  },
+  {
+   "p": 418
+  },
+  {
+   "p": 419
+  },
+  {
+   "p": 420
+  },
+  {
+   "p": 421
+  },
+  {
+   "p": 422
+  },
+  {
+   "p": 423
+  },
+  {
+   "p": 424
+  },
+  {
+   "p": 425
+  },
+  {
+   "p": 426,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      109.7,
+      335.2,
+      281.9,
+      398.2
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      120.3,
+      435.8,
+      461.8,
+      511.5
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      176.0,
+      576.0,
+      415.7,
+      626.2
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      107.5,
+      663.8,
+      297.7,
+      726.8
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "price.See offer | t class definition,ref1 | R.SeeAverage True Range | tralia, ref1n, ref2, | ref3 | ref4 | rage | True Range, ref1n, ref2, ref3, | ref4 /// n,ref1 | eme volatility, ref1, ref2, ref3, ref4, ref5 | ative growth rate paradox, ref1, ref2 | ition sizing, ref1, ref2 | 2(seealso | position sizing: maximum | 1 shareprice checks | .See | United Kingdom | rage commissions, ref1, ref2, ref3 | S | ket shops, ref1 /// OSID | continuous trading: buffer width cost mitigation | ngE |  position adjustments, ref1, ref2, | ref3,1 | ref4 | 4.1 | ref5 | ffects, ref1, ref2 | ref1 | ref2 | ref3 | ref4 /// GR.See | compoundannual | growthrate | rting, ref1, ref2 | rry-picking, ref1, ref2, ref3, ref4, ref5, ref6",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 427,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      169.7,
+      185.2,
+      338.9,
+      261.0
+     ],
+     "n_prims": 25,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      166.2,
+      274.5,
+      412.7,
+      375.8
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      126.9,
+      376.5,
+      519.8,
+      477.8
+     ],
+     "n_prims": 39,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.5,
+      542.2,
+      538.7,
+      669.0
+     ],
+     "n_prims": 49,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "growthrate | mula, ref1, ref2, | ref3,ref4, ref5 | outcomes, | ref1, ref2, ref3, ref4 | effects,ref1,ref2,ref3,ref4,re5, | ref6 | omparison, ref1, ref2, ref3, ref4, ref5 | evaluation, ref1, ref2, | ,ref3 | 3,ref4,ref5 | al | inds, ref1 /// unds, ref1 | significancetesting, | ref1n, ref2, ref3 | ng. See adjustment trades: continuous trading execution | ost mitigation, ref1, ref2, ref3, ref4 | gthposition sizing,ref1,ref2 | ratio updates,ref1,ref2,ref3,ref4 | lods. See opening method: convergent methods | 6.See | equities:corporateactions | rmula, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9 /// lget | lation formula, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9 | mum trading frequency derivation, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10 | nagement, ref1,ref2 | eting, ref1, ref2 | lation and tracking, ref1, ref2, ref3, ref4, ref5, ref6, ref7 | and exit fe",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 428,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      111.6,
+      70.5,
+      440.8,
+      146.2
+     ],
+     "n_prims": 14,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      104.1,
+      260.2,
+      381.2,
+      323.2
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      162.6,
+      349.5,
+      541.0,
+      463.5
+     ],
+     "n_prims": 29,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.5,
+      451.5,
+      417.3,
+      514.5
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      185.3,
+      553.5,
+      544.1,
+      603.8
+     ],
+     "n_prims": 31,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.5,
+      591.8,
+      541.9,
+      718.5
+     ],
+     "n_prims": 53,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ntralised finance, | ref1n, | ,ref2n,ref3,ref4,ref5,ref6 | nsive stocks, ref1, ref2,ref3 | decentralised finance | al | currency.Seecryptocurrency | ct Market Access, ref1, ref2. See also limit order: market maker strategies | retetrader | ntinuoustradingl | limitations, ref1, ref2, | ref3 /// 1.See | expert advisor | ectivedatapoints.See | 2confidenceinterval:calculationbounds | ghty percent limit rule, ref1 | portfolio exemptions,ref1,ref2,ref3,ref4,ref5,r | ref6n, ref7 | (seealso | uities | corporateactions,ref1, | ref2n,ref3 | ref4n, ref5 /// f2t, ref3, ref4, ref5, ref6, ref7,ref8,ref9(see also commissions and taxes | ariations, ref1, ref2 | arkets,ref1,ref2t | thods,ref1 | n limitations,ref1, ref2,ref3 | rkets,ref1,ref2t, ref3 | applications,ref1 | nership,ref1,ref2n,ref3,ref4 | formance, ref1, ref2, ref3n, ref4, ref5, ref6t, ref7, ref8, ref9, ref10, ref11, ref12, ref13, | 5,ref16,r",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 429,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      110.9,
+      83.3,
+      319.0,
+      171.8
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      165.9,
+      189.8,
+      524.7,
+      265.5
+     ],
+     "n_prims": 35,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      157.8,
+      304.5,
+      542.8,
+      367.5
+     ],
+     "n_prims": 24,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      103.4,
+      381.0,
+      291.1,
+      469.5
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      102.2,
+      481.5,
+      406.7,
+      544.5
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "1.SeeUnitedKingdom | ncial transactions tax, ref1 | d costs.Seealsocostbudget;costmanagement | alculation and budgeting, ref1, ref2, ref3 | acking and verification, ref1, ref2 | 1crash protection,ref1 | ndex | cast /// aling, ref1, ref2n, ref3, ref4, ref5, ref6, ref7, ref8n, ref9 | iding applications, ref1, ref2 | od aggregation, ref1, ref2n, ref3, ref4, ref5n, ref6n, ref7, ref8, ref9n, ref10, ref11 | es as exit signals,ref1,ref2,ref3,ref4, ref5,ref6,ref7,ref8,ref9,ref10,ref11 | ation process,ref1,ref2 | toploss | erequisites,ref1, ref2, | ref3 /// implementation, ref1, | ,ref2 | rizon, ref1,ref2,ref3,ref4 | look-back periods, ref1, ref2, 1 | ref3, ref4, ref5 | ction mapping, ref1, ref2, ref3 | lency relationship,ref1, ref2, r | ref3,ref4, ref5,ref6,ref7,ref8, ref9, ref10,ref11, ref12n, | rizonrelationships,ref1 /// recasting horizon relationships, ref1 | recast scalar,ref1,ref2,ref3 | r",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 430,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      182.3,
+      198.0,
+      528.9,
+      235.5
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      112.8,
+      448.5,
+      313.9,
+      537.0
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      107.2,
+      574.5,
+      318.2,
+      624.8
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      196.5,
+      625.5,
+      455.2,
+      701.2
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "rison, ref1 | ref2 | ref3 | ref4 | ref5 | ref6n, ref7 | ref8 | ulations, ref1, | ref2 | ref3 | ref4 | ref5 | ref6 | (seealso | stop losses: calculating stop /// raged ETFs, ref1. See also exchange traded fund: le | order, ref1, ref2, | ref3 | arket maker strategies, ref1, ref2, ref3, | 3,ref4 | gative slippage benefits, ref1, ref2 | op-loss order execution, ref1n, ref2, ref3, ref4 | r regression, ref1 | E.SeeLondonMetalExchange | HonMetalExchange | nysical trading ring, ref1 /// 1.See | moving | average | C.See | moving | average | crossover | rketorder,ref1, | ref2 | ref3n,ref4 | ref5. | ref6,ref7 | crosoft | ack-testingperformance, | ref1, | ref2, | ref3 | ref4 /// ance, | ref1, ref2, ref3, ref4 | trading example, ref1, ref2, ref3 | liosizinge | example, ref1, ref2 | oss testing, ref1 | (see also stop losses: forecast-based stops | titution example, ref1 | ef2, ref3 | ver, | ref1, | re",
+   "torch_tags": [
+    "loss_kam",
+    "protect"
+   ]
+  },
+  {
+   "p": 431,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      165.1,
+      196.5,
+      457.0,
+      259.5
+     ],
+     "n_prims": 22,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.5,
+      247.5,
+      524.2,
+      336.0
+     ],
+     "n_prims": 31,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      194.6,
+      399.0,
+      344.2,
+      487.5
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      180.1,
+      615.8,
+      382.4,
+      691.5
+     ],
+     "n_prims": 19,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "is relative premia, | ref1 | ethods,ref1,ref2, | ref3 | 1 | ref4 | hods,ref1,ref2, 1 | ref3, ref4, ref5 | orizon calibration, ref1, ref2, | ref3, ref4 | lod combinations,ref1,r | ref2, | ref3 | ref4, ref5, ref6, ref7, | ref8n, ref9 | s | ethod aggregation | evaluation,ref1 | ref2 | ref3 | ref4, | ref5 | ref6 | ref7 | ref8 | ref9 /// multiple method combinations,ref1, | ,ref2, | ,ref3,ref4,ref5, | ,ref6,ref7 | ref8n, ref9 | (see also forecast: | multiple method aggregation | performance evaluation,ref1 | 1,ref2,ref3,ref4,ref5, | ,ref6,re7,ref8,ref9 | quantifyingforecasts,ref1,ref2,ref3 | 3,ref4,ref5,ref6 | (seealsoforecastscalar) | role in trading strategy, ref1 | subjective versus systematic approaches, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, | 3,ref9 | 9,ref10 | ref11, ref12 (see also scientific rules for trade management: versus artistic discretion | overfitting | historicaldat",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 432,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      205.0,
+      260.3,
+      524.7,
+      297.8
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      106.6,
+      298.5,
+      373.9,
+      348.8
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      169.7,
+      501.0,
+      519.7,
+      564.0
+     ],
+     "n_prims": 23,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      163.1,
+      615.8,
+      534.7,
+      678.8
+     ],
+     "n_prims": 27,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      152.5,
+      679.5,
+      405.1,
+      729.8
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "calibration, ref1. | ref2 | ref3 | ref4 | ref5 | ref6 | ref7 | ref8 | ref9 | ref10 | ref11 | rison,！ | ref1, | ref2 | ref3 | ref4 | ref5 | ref6 | ref7 | ref8 | ref9 | ref10 | ref11 | ref12 | levels, ref1 /// ref13 | optimal Kelly criterion levels, ref1 | leeping point adjustments, ref1. | ref2n,ref3, | ref4n,ref5 | ref6 | 1. See relative strength index /// 三-2 | mula,ref1,ref2, | ref3,ref4,ref5,ref6,ref7 | ual | growth rate conversion,ref1,ref2,ref3 | ervals,ref1 | calibration, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10, ref11, ref12 | relationship, ref1 /// thod, | ref1n | ilation, ref1, ref2, | ref3, ref4, ref5 | formancetesting, | ref1, ref2, | ref3, | 5.1 | ref4, ref5, ref6, ref7, ref8, ref9 | rizon calibration, ref1, ref2, | ref3 | ref4, ref5, ref6, ref7, r | ref8, | ref9, | ref10, ref11, ref12 | 4 | tionmapping, | ref1 | ref2 | ref3 | ref4 | ref5 /// 611 | f14 | ra",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 433,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      102.8,
+      70.5,
+      457.5,
+      248.2
+     ],
+     "n_prims": 41,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      144.7,
+      249.0,
+      488.9,
+      388.5
+     ],
+     "n_prims": 47,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      87.5,
+      438.8,
+      539.3,
+      718.5
+     ],
+     "n_prims": 63,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ppage, ref1, ref2, ref3n, ref4, ref5, ref6 | bid-ask spread relationship, | ,ref1 | limit order mitigation strategies, ref1, ref2, ref3, ref4 | R.SeeSharpeRatio | blecoins,ref1, ref2n, ref3, ref4 | king yield, ref1. See also yield carry method. | mp duty. See United Kingdom: stamp duty | ndard deviation, ref1, ref2. See also instrument risk. | indard score.See forecast | itistical significance. See confidence interval: Sharpe Ratio significance testing | ocks.See equities | op gap, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10, ref11, ref12, ref13 | op-loss drag, ref1, ref2, ref3 | oplosses | adjusting for risk changes,ref1, ref2,ref3 /// for risk changes, ref1, ref2, ref3 | ng stop gaps, ref1, ref2, ref3, ref4, ref5 | g stop-loss fractions, ref1, ref2, ref3, ref4, ref5, ref6, ref7, ref8, ref9, ref10 | ersus virtual orders,ref1,ref2,ref3,ref4,ref5,ref6,ref7,ref8,ref9,ref10 ",
+   "torch_tags": [
+    "loss_kam",
+    "protect"
+   ]
+  },
+  {
+   "p": 434,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      176.8,
+      236.2,
+      463.9,
+      286.5
+     ],
+     "n_prims": 19,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      158.1,
+      287.2,
+      300.5,
+      363.0
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      135.9,
+      464.2,
+      414.7,
+      527.2
+     ],
+     "n_prims": 20,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "e balance, ref1 | ref2, | ref3, | ref4 | ref5 | mponents,ref1 | ref2 | ref3 | ref4 | ref5 | ref6,1 | ref7 | ref8 | ref9n, ref10 | Bgers, ref1, ref2, ref3, ref4 | n, | ref1 | ref2 | ref3 /// 1188e15 | SS | cution,ref1,ref2,ref3 | mark updates, ref1, ref2 | op price calculations, ref1, 1 | ref2n | ivation, ref1, ref2 | thod,ref1,ref2,ref3, | 3,ref4 | 1n, ref2, ref3, ref4 | crisis /// ates | ige commissions, ref1, ref2, ref3, ref4, ref5 | market data, ref1, | ref2 | arket,ref1,ref2n,ref3 | quency, ref1, ref2, | ref3, ref4, ref5, ref6, ref7, ref8, | ref9n,ref10.See | ; high-water mark | UnitedStates",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 435,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      175.3,
+      132.8,
+      510.5,
+      170.2
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "ref1,1 | ref2 | ref3 | ref4 | ref5.Seealso | preference | premia: carry. |  opening method: subjective versus systematic approaches. | formanceskepticism, | ref1, | ref2n, | ref3 | ref4 | ref5 | ref6 | (seealso | day_trading",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 436
+  },
+  {
+   "p": 437
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

@@ -1,0 +1,2889 @@
+{
+ "stem": "hilpisch_python_algotrading",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 616,
+  "fig_pages": 115,
+  "structures": 30,
+  "ocr_covered": 115
+ },
+ "pages": [
+  {
+   "p": 1,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "O'REILLY | Python | for Algorithmic | Trading | FromIdeatoCloudDeployment | YvesHilpisch",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3
+  },
+  {
+   "p": 4
+  },
+  {
+   "p": 5
+  },
+  {
+   "p": 6
+  },
+  {
+   "p": 7
+  },
+  {
+   "p": 8
+  },
+  {
+   "p": 9
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11
+  },
+  {
+   "p": 12
+  },
+  {
+   "p": 13
+  },
+  {
+   "p": 14
+  },
+  {
+   "p": 15
+  },
+  {
+   "p": 16
+  },
+  {
+   "p": 17
+  },
+  {
+   "p": 18
+  },
+  {
+   "p": 19
+  },
+  {
+   "p": 20
+  },
+  {
+   "p": 21
+  },
+  {
+   "p": 22
+  },
+  {
+   "p": 23,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Automation | Trading code | Connectingcode | Backtesting code | Strategy code | Financial data | Infrastructure | Figure P-1. The layers of Python for algorithmic trading",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 24
+  },
+  {
+   "p": 25
+  },
+  {
+   "p": 26
+  },
+  {
+   "p": 27
+  },
+  {
+   "p": 28
+  },
+  {
+   "p": 29
+  },
+  {
+   "p": 30
+  },
+  {
+   "p": 31
+  },
+  {
+   "p": 32
+  },
+  {
+   "p": 33
+  },
+  {
+   "p": 34
+  },
+  {
+   "p": 35
+  },
+  {
+   "p": 36
+  },
+  {
+   "p": 37
+  },
+  {
+   "p": 38,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      326.2,
+      528.0,
+      624.8
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Assume an algorithmic trader is interested in trading Bitcoin, the | cryptocurrency with the largest market capitalization. A first step | might be to retrieve data about the historical exchange rate in USD. | Using Quandl data and pandas, such a task is accomplished in less | than a minute. Figure 1-1 shows the plot that results from the | following Python code, which is (omitting some plotting style related | parameterizations) only four lines. Although pandas is not explicitly | imported, the Quandl Python wrapper package by default returns a | (SMA) of 1o0 days, as well as to visualize the raw data alongside the | SMA: | In [3]:%matplotlib inline | from pylab import mpl, plt | plt.style.use('seaborn'）① | mpl.rcParams['savefig.dpi'] = 300 | mpl.rcParams['font.family'] = 'serif' | In [4]: import configparser | C = configparser.ConfigParser() | 2 | c.read('../pyalgo.cfg') ② | Out[4]: ['",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 39
+  },
+  {
+   "p": 40,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "BTC/USD exchange rate | 2000 | Value | SMA | 17500 | 15000 | 12500 | 1000 | 7500 | 5000 | 2500 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Date",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 41
+  },
+  {
+   "p": 42
+  },
+  {
+   "p": 43
+  },
+  {
+   "p": 44
+  },
+  {
+   "p": 45
+  },
+  {
+   "p": 46
+  },
+  {
+   "p": 47,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      84.0,
+      412.5,
+      507.0,
+      643.5
+     ],
+     "n_prims": 46,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Table 1-0 reproduces the major quantitative findings of the study by | Harvey et al. (2016). In the table, factors include traditional ones | (equity, bonds, etc.), dynamic ones (value, momentum, etc.), and | volatility (buying at-the-money puts and calls). The adjusted return | appraisal ratio divides alpha by the adjusted return volatility. For | more details and background, see the original study. | The study's results illustrate that systematic (\"algorithmic\") macro | hedge funds perform best as a category, both in unadjusted and risk- | adjusted terms. They generate an annualized alpha of 4.85% points | over the period studied. These are hedge funds implementing | strategies that are typically global, are cross-asset, and often involve | political and macroeconomic elements. Systematic equity hedge | funds only beat their discretionary counterparts on the basis of the | adjusted ret",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 48
+  },
+  {
+   "p": 49
+  },
+  {
+   "p": 50
+  },
+  {
+   "p": 51
+  },
+  {
+   "p": 52
+  },
+  {
+   "p": 53
+  },
+  {
+   "p": 54
+  },
+  {
+   "p": 55
+  },
+  {
+   "p": 56
+  },
+  {
+   "p": 57
+  },
+  {
+   "p": 58
+  },
+  {
+   "p": 59
+  },
+  {
+   "p": 60
+  },
+  {
+   "p": 61
+  },
+  {
+   "p": 62
+  },
+  {
+   "p": 63
+  },
+  {
+   "p": 64
+  },
+  {
+   "p": 65
+  },
+  {
+   "p": 66
+  },
+  {
+   "p": 67
+  },
+  {
+   "p": 68
+  },
+  {
+   "p": 69
+  },
+  {
+   "p": 70
+  },
+  {
+   "p": 71
+  },
+  {
+   "p": 72
+  },
+  {
+   "p": 73
+  },
+  {
+   "p": 74
+  },
+  {
+   "p": 75
+  },
+  {
+   "p": 76
+  },
+  {
+   "p": 77
+  },
+  {
+   "p": 78
+  },
+  {
+   "p": 79
+  },
+  {
+   "p": 80
+  },
+  {
+   "p": 81
+  },
+  {
+   "p": 82
+  },
+  {
+   "p": 83
+  },
+  {
+   "p": 84
+  },
+  {
+   "p": 85
+  },
+  {
+   "p": 86
+  },
+  {
+   "p": 87
+  },
+  {
+   "p": 88
+  },
+  {
+   "p": 89
+  },
+  {
+   "p": 90
+  },
+  {
+   "p": 91
+  },
+  {
+   "p": 92
+  },
+  {
+   "p": 93
+  },
+  {
+   "p": 94
+  },
+  {
+   "p": 95,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      84.0,
+      429.8,
+      507.0,
+      524.2
+     ],
+     "n_prims": 19,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Chapter 3. Working with | Financial Data | Clearly, data beats algorithms. Without comprehensive data, you | tend to get non-comprehensive predictions. | Rob Thomas (2016) | data, as illustrated in Table 3-1. Although it simplifies the financial | data world, distinguishing data along the pairs historical versus real- | time and structured versus unstructured often proves useful in | technical settings. | Table 3-1. Types of financial data (examples) | Structured | Unstructured | Historical | End-of-day closing prices | Financial news articles | Real-time | Bid/ask prices for FX | Posts on Twitter | This book is mainly concerned with structured data (numerical, | tabular data) of both historical and real-time types. This chapter in | particular focuses on historical, structured data, like end-of-day | closing values for the SAP SE stock traded at the Frankfurt Stock | Exchange. However, ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 96
+  },
+  {
+   "p": 97
+  },
+  {
+   "p": 98
+  },
+  {
+   "p": 99
+  },
+  {
+   "p": 100
+  },
+  {
+   "p": 101
+  },
+  {
+   "p": 102
+  },
+  {
+   "p": 103
+  },
+  {
+   "p": 104
+  },
+  {
+   "p": 105
+  },
+  {
+   "p": 106
+  },
+  {
+   "p": 107
+  },
+  {
+   "p": 108
+  },
+  {
+   "p": 109
+  },
+  {
+   "p": 110
+  },
+  {
+   "p": 111
+  },
+  {
+   "p": 112,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": ">C | ameacmepst | [AALO | AAPLO300630000 | ei0i | AAPL.O APPLEINC  | 30060000C USDC | CAM54 | CCR96 | Updated:07-Ma-202009:56:06 | ValutinVOV | UnteStateNAAGalConldHad | OveriewNews&ResearchPrice&Chars | Estimates | Financials | ESG | Event  ownership | Debt& CreditPeers&Valuation | Dervtives | 360Menu | PRICEPERFORMANCE | NEWS | News | InvestorBriefs | GlobalPres | Open | 304.00 | 07-May-2020 | AAPLO0:300.63 | Prev. Close | 0 30.030000 | 09:22:33 | 3(HKChina:XaisigU$ | RLPC | 303.00 | Bid Ask  | 08:05:38 | Noniehor | TEL... | WWAP | 302.00 | 06:40:23 | UPDATEombis cronairu aptroubeshowrocypah whout teh from | RTRS | Tumover | 06:06:40 i | iOS13.5bta gtsoption toshae MeiclDdurin anemerency cal | HIN.. | 301.00 | Volume | 3063 | 05:52:28 | 海外中文专线5月7日发稿目录 (一) | XIN.. | Shotlnterest | 0.0%  | 300.00 | 0:43一颗冰糖心\"万户致富路—新疆阿克苏苹果产业发展扫描 | \"NIX | YTD | 0 .38%  | 299.20 | Beta(5Y Mothli | 1.16 | 10",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 113
+  },
+  {
+   "p": 114,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "AAPL.O,SPX,BTC= CHT | 00i | MARKETSNEWSCHARTINGCOMPANYA | ANALYTICSPORTFOLIOS&MONTORSSEARCHTOOLSMYLAYOUTS | VINSTRUMENTS | 3/20Tempates  | Clear   | APPLEINC·1D 300.63S&P500INDEX 2848.42 FOREXBTC= 9253.74 | 128.0 | APL.O | Vx0 | 124.00 | .SPX | Vx0 | BTC= | 120.00 | 116.76 | Ad Instumet  | AA'ALI | PRICESERIES | -12.0 | Rebasing | 108.000 | Base Value O0 | 104.00 | OPTIONS | 99.45 | 96.0 | 92.8 | - 8.0 | -84.00 | -80.0 | -76.00 | 72.00 | 68.0 | -64.00 | 60.00 | - 56.0 | - 52.00 | 48.0 | 2020 | M:07 May,20 | Dec | Feb | 06-Nov-2019 - 06-Ma-2020",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 115
+  },
+  {
+   "p": 116,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      330.8,
+      528.0,
+      1206.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "/Users/yves/Python/envs/py38/lib/python3.8/site- | packages/eikon/__init_. | .py | Imports the eikon package as ek. | Sets the app_key. | ② | ③ | Shows the help text for the main module. | Retrieving Historical Structured Data | The retrieval of historical financial time series data is as | straightforward as with the other wrappers used before: | In [39]: symbols = ['AAPL.O'，'MSFT.O'，'GOOG.0'］ | In [40]: data = ek.get_timeseries(symbols,  | 2 | start_date='2020-01-01', | end_date='2020-05-01', | 4 | interval='daily'， | 5 | fields=['*']) | ? | In [41]: data.keys() | Out[41]: MultiIndex([('AAPL.0', | 'HIGH'), | ('AAPL.0', | 'CLOSE'), | ('AAPL.0', | 'LOw'), | ('AAPL.0', | 'OPEN'), | ('AAPL.0', | 'COUNT'), | ('AAPL.O', | 'VOLUME'), | ('MSFT.0', | 'HIGH'), | ('MSFT.O', | 'CLOSE'), | ('MSFT.O', | 'LOw'), | ('MSFT.O', | 'OPEN'), | ('MSFT.O', | 'COUNT'), | ('MSFT.O', | 'VOLUME'), | ('GOOG.0', |",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 117
+  },
+  {
+   "p": 118
+  },
+  {
+   "p": 119
+  },
+  {
+   "p": 120
+  },
+  {
+   "p": 121,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      60.0,
+      528.0,
+      765.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [48]:%%time | data = ek.get_timeseries(symbols[o], | start_date='2020-08-14 15:00:00' | end_date='2020-08-14 15:30:00', | interval='tick'，  | ③ | fields=['*']) | CPU times: user 257 ms, sys: 17.3 ms,total: 274 ms | Wall time: 2.31 S | In [49]: data.info() | 4 | <class'pandas.core.frame.DataFrame'> | DatetimeIndex: 47346 entries,2020-08-14 15:00:00.019000 to | 2020-08-14 | 15:29:59.987000 | Data columns (total 2 columns): | # | Column | Non-Null Count | Dtype | 0 | VALUE | 47311 non-null | float64 | 1 | VOLUME | 47346 non-null | Int64 | dtypes: Int64(1),float64(1) | memory usage: 1.1 MB | In [50]: data.head() | 5 | Out[50]: | VALUE VOLUME | Date | 2020-08-14 15:00:00.019 | 453.2499 | 60 | 2020-08-14 15:00:00.036 | 453.2294 | 3 | 2020-08-14 15:00:00.146 | 453.2100 | 5 | 2020-08-14 15:00:00.146 | 453.2100 | 100 | 2020-08-14 15:00:00.236 | 453.2100 | 2 | In [51]: resampled = data.resample",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 122
+  },
+  {
+   "p": 123
+  },
+  {
+   "p": 124
+  },
+  {
+   "p": 125
+  },
+  {
+   "p": 126
+  },
+  {
+   "p": 127
+  },
+  {
+   "p": 128
+  },
+  {
+   "p": 129
+  },
+  {
+   "p": 130
+  },
+  {
+   "p": 131
+  },
+  {
+   "p": 132
+  },
+  {
+   "p": 133
+  },
+  {
+   "p": 134
+  },
+  {
+   "p": 135
+  },
+  {
+   "p": 136
+  },
+  {
+   "p": 137
+  },
+  {
+   "p": 138
+  },
+  {
+   "p": 139
+  },
+  {
+   "p": 140
+  },
+  {
+   "p": 141
+  },
+  {
+   "p": 142
+  },
+  {
+   "p": 143
+  },
+  {
+   "p": 144
+  },
+  {
+   "p": 145
+  },
+  {
+   "p": 146
+  },
+  {
+   "p": 147
+  },
+  {
+   "p": 148
+  },
+  {
+   "p": 149
+  },
+  {
+   "p": 150
+  },
+  {
+   "p": 151
+  },
+  {
+   "p": 152
+  },
+  {
+   "p": 153
+  },
+  {
+   "p": 154
+  },
+  {
+   "p": 155
+  },
+  {
+   "p": 156
+  },
+  {
+   "p": 157
+  },
+  {
+   "p": 158
+  },
+  {
+   "p": 159
+  },
+  {
+   "p": 160
+  },
+  {
+   "p": 161
+  },
+  {
+   "p": 162,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "EUR/USD| 42 & 252 days SMAs | 1.5 | 一 | price | SMA1 | —SMA2 | 1.3 | 200021202920 | Date",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 163
+  },
+  {
+   "p": 164,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Market Positioning | 1.00 | 0.75 | 0.50 | 0.25 | 0.00 | -0.25 | -0.50 | -0.75 | -1.00 | Date ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 165
+  },
+  {
+   "p": 166,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "300 | 250 | 200 | 150 | 100 | 50 | -0.02 | -0.01 | 0.00 | 0.01 | 0.02 | 0.03",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 167
+  },
+  {
+   "p": 168
+  },
+  {
+   "p": 169,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": ".4 | returns | strategy | 1.3 | .2 | 1.0 | 0.9 | 0.8 | Date",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 170
+  },
+  {
+   "p": 171
+  },
+  {
+   "p": 172,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "cumret | cummax | Date",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 173
+  },
+  {
+   "p": 174
+  },
+  {
+   "p": 175
+  },
+  {
+   "p": 176
+  },
+  {
+   "p": 177,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 178
+  },
+  {
+   "p": 179
+  },
+  {
+   "p": 180
+  },
+  {
+   "p": 181,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 182
+  },
+  {
+   "p": 183,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 184,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 185,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      -27.0,
+      528.0,
+      586.5
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [85]: data.info() | <class 'pandas.core.frame.DataFrame'> | DatetimeIndex: 241 entries,2020-05-05 16:00:00 to 2020-05-05 | 20:00:00 | Data columns (total 6 columns): | # | Column | Non-Null Count | Dtype | 0 | HIGH | 241 | non-null | float64 | 1 | LOW | 241 | non-null | float64 | 2 | OPEN | 241 non-null | float64 | 3 | CLOSE | 241 | 1 non-null | float64 | 4 | COUNT | 241 non-null | float64 | 5 | VOLUME | 241 non-null | float64 | dtypes: float64(6) | memory usage: 13.2 KB | In [86]:data['returns']= np.log(data['CL0SE'］/ | data['CLOSE'］.shift(1)) | In [87]: to_plot = ['returns'] | ③ | In [88]: for m in [1，3，5，7，9］: | data['position_%d' % m] = | np.sign(data['returns'].rolling(m).mean()) | data['strategy_%d' % m] = (data['position_%d' % m].shift(1) | data['returns']) | 5 | to_plot.append('strategy_%d' % m) | ? | In [89]: data[to_plot].dropna().cumsum().apply(np.exp).plot( | title='AAPLin",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 186
+  },
+  {
+   "p": 187,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 188
+  },
+  {
+   "p": 189,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 190
+  },
+  {
+   "p": 191
+  },
+  {
+   "p": 192
+  },
+  {
+   "p": 193,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 194
+  },
+  {
+   "p": 195,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 196
+  },
+  {
+   "p": 197
+  },
+  {
+   "p": 198
+  },
+  {
+   "p": 199,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 200
+  },
+  {
+   "p": 201,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 202
+  },
+  {
+   "p": 203,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 204
+  },
+  {
+   "p": 205
+  },
+  {
+   "p": 206,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 207
+  },
+  {
+   "p": 208
+  },
+  {
+   "p": 209
+  },
+  {
+   "p": 210
+  },
+  {
+   "p": 211
+  },
+  {
+   "p": 212
+  },
+  {
+   "p": 213
+  },
+  {
+   "p": 214
+  },
+  {
+   "p": 215
+  },
+  {
+   "p": 216
+  },
+  {
+   "p": 217
+  },
+  {
+   "p": 218
+  },
+  {
+   "p": 219
+  },
+  {
+   "p": 220
+  },
+  {
+   "p": 221
+  },
+  {
+   "p": 222
+  },
+  {
+   "p": 223
+  },
+  {
+   "p": 224
+  },
+  {
+   "p": 225
+  },
+  {
+   "p": 226,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      123.8,
+      528.0,
+      585.8
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [1]:import os | import random | import numpy as np | from pylab import mpl, plt | plt.style.use('seaborn') | mpl.rcParams['savefig.dpi'] = 300 | mpl.rcParams['font.family'] = 'serif' | In [2]:x = np.linspace(0,10) | ③ | In [3]: def set_seeds(seed=100): | random.seed(seed) | np.random.seed(seed) | set_seeds() ④ | In [4]: y = x + np.random.standard_normal(len(x)) | 5 | In [5]: reg = np.polyfit(x,y，deg=1) | ? | In [6]: reg | Out[6]: array([0.94612934，0.22855261]) | In [7]:plt.figure(figsize=(10,6)) | 8 | plt.plot(x,y，'bo'，label='data') | 9 | plt.plot(x,np.polyval(reg, x)，'r'，lw=2.5, | label='linear regression') | 10 | plt.legend(loc=0);",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 227
+  },
+  {
+   "p": 228,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 229
+  },
+  {
+   "p": 230,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 231
+  },
+  {
+   "p": 232
+  },
+  {
+   "p": 233
+  },
+  {
+   "p": 234
+  },
+  {
+   "p": 235
+  },
+  {
+   "p": 236
+  },
+  {
+   "p": 237,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 238
+  },
+  {
+   "p": 239,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 240
+  },
+  {
+   "p": 241
+  },
+  {
+   "p": 242,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 243
+  },
+  {
+   "p": 244
+  },
+  {
+   "p": 245
+  },
+  {
+   "p": 246
+  },
+  {
+   "p": 247,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 248
+  },
+  {
+   "p": 249
+  },
+  {
+   "p": 250,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 251
+  },
+  {
+   "p": 252,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 253
+  },
+  {
+   "p": 254
+  },
+  {
+   "p": 255
+  },
+  {
+   "p": 256
+  },
+  {
+   "p": 257
+  },
+  {
+   "p": 258,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 259
+  },
+  {
+   "p": 260,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 261
+  },
+  {
+   "p": 262
+  },
+  {
+   "p": 263,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 264
+  },
+  {
+   "p": 265,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 266
+  },
+  {
+   "p": 267
+  },
+  {
+   "p": 268,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      191.3,
+      528.0,
+      825.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [97]: from sklearn.metrics import accuracy_score | In [98]: lm = linear_model.LogisticRegression(C=1e7， solver='lbfgs', | multi_class='auto', | max_iter=1000) | 1 | In [99]: lm.fit(data[cols]，np.sign(data['return'])) | Out[99]: LogisticRegression(C=10000000.0,max_iter=1000) | In [1oo]: data['prediction'] = lm.predict(data[cols]) | ③ | In [101]: data['prediction'].value_counts() | 4 | Out[101]:1.0 | 1983 | -1.0 | 529 | Name: prediction,dtype: int64 | In [102]: hits = np.sign(data['return'].iloc[lags:] * | data['prediction'].iloc[lags:] | ).value_counts() | 5 | In [103]: hits | Out[103]:1.0 | 1338 | -1.0 | 1159 | 0.0 | 12 | dtype: int64 | In [104]: accuracy_score(data['prediction'］, | np.sign(data['return'])) | 6 | Out[104]:0.5338375796178344 | In [1o5]:data['strategy'] = data['prediction'] * data['return'] | In [106]: data[['return'，'strategy']].sum().apply(np.exp)",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 269
+  },
+  {
+   "p": 270,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 271
+  },
+  {
+   "p": 272
+  },
+  {
+   "p": 273,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 274
+  },
+  {
+   "p": 275
+  },
+  {
+   "p": 276,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 277
+  },
+  {
+   "p": 278,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 279
+  },
+  {
+   "p": 280,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 281
+  },
+  {
+   "p": 282
+  },
+  {
+   "p": 283
+  },
+  {
+   "p": 284
+  },
+  {
+   "p": 285,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 286,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      255.0,
+      528.0,
+      813.0
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [144]: Symbol = 'EUR=' | In [145]: data = pd.DataFrame(raw[symbol]) | 2 | In [146]: data.rename(columns={symbol:'price'},inplace=True) | 3 | In[147]:data['return'] = np.log(data['price'］ / | data['price'].shift(1)) | 4 | In [148]: data['direction'] = np.where(data['return'] > 0，1，0) | In [149]: lags = 5 | In [150]: cols = [] | for lag in range(1, lags + 1): @ | col = f'lag_{lag}' | data[col] = data['return'].shift(lag） | cols.append(col) | data.dropna(inplace=True) | In [151]: data.round(4).tail() | 8 | Out[151]: | price return | direction | lag_1 | lag_2 | lag_3 | lag_4lag_5 | Date | 2019-12-24 | 1.1087 | 0.0001 | 0.0007 -0.00380.0008 | -0.00340.0006 | 2019-12-26 | 1.1096 | 0.0008 | 0.00010.0007 -0.0038 | 0.0008 -0.0034",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 287
+  },
+  {
+   "p": 288,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      60.0,
+      528.0,
+      838.5
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [152]: import tensorflow as tf | from keras.models import Sequential | from keras.layers import Dense | 3 | from keras.optimizers import Adam, RMSprop | In [153]: optimizer = Adam(learning_rate=0.0001) | In [154]: def set_seeds(seed=100): | random.seed(seed) | np.random.seed(seed) | tf.random.set_seed(100) | In [155]: set_seeds() | model = Sequential() | 4 | model.add(Dense(64, activation='relu', | input_shape=(lags,))) | 5 | model.add(Dense(64, activation='relu')) | 5 | model.add(Dense(1,activation='sigmoid')) @ | model.compile(optimizer=optimizer, | loss='binary_crossentropy', | metrics=['accuracy'］) | ? | In [156]: cutoff ='2017-12-31' | 7 | In [157]: training_data = data[data.index < cutoff].copy() | 8 | In [158]: mu,std = training_data.mean(),training_data.std() | In [159]:training_data_=(training_data - mu）/ std | 9 | In [16o]: test_data = data[data.index >= cutoff].copy() | 8 |",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 289
+  },
+  {
+   "p": 290,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 291
+  },
+  {
+   "p": 292
+  },
+  {
+   "p": 293,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 294
+  },
+  {
+   "p": 295,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 296
+  },
+  {
+   "p": 297
+  },
+  {
+   "p": 298
+  },
+  {
+   "p": 299,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 300
+  },
+  {
+   "p": 301,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 302
+  },
+  {
+   "p": 303
+  },
+  {
+   "p": 304
+  },
+  {
+   "p": 305
+  },
+  {
+   "p": 306
+  },
+  {
+   "p": 307
+  },
+  {
+   "p": 308
+  },
+  {
+   "p": 309
+  },
+  {
+   "p": 310
+  },
+  {
+   "p": 311
+  },
+  {
+   "p": 312
+  },
+  {
+   "p": 313
+  },
+  {
+   "p": 314
+  },
+  {
+   "p": 315
+  },
+  {
+   "p": 316
+  },
+  {
+   "p": 317
+  },
+  {
+   "p": 318,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      255.0,
+      528.0,
+      477.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "def __init__(self, symbol, start, end, amount, | ftc=0.0，ptc=0.0,verbose=True): | self.symbol = symbol | self.start = start | self.end = end | self.initial_amount = amount | self.amount = amount | self.ftc = ftc | 3 | self.ptc = ptc | 4 | self.units = 0 | self.position = | 0 | 6 | self.trades = 0 | self.verbose = verbose | self.get_data()",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 319
+  },
+  {
+   "p": 320
+  },
+  {
+   "p": 321
+  },
+  {
+   "p": 322
+  },
+  {
+   "p": 323
+  },
+  {
+   "p": 324,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 325
+  },
+  {
+   "p": 326,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      60.0,
+      528.0,
+      585.0
+     ],
+     "n_prims": 16,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "def run_mean_reversion_strategy(self, SMA, threshold): | Backtesting a mean reversion-based strategy. | Parameters | SMA: int | simple moving average in days | threshold:float | absolute value for deviation-based signal relative to SMA | msg = f'\\n\\nRunning mean reversion strategy | | msg | += | f'SMA={SMA} & thr={threshold}' | msg += f'\\nfixed costs {self.ftc} l ' | msg += f'proportional costs {self.ptc}' | print(msg) | ① | print('='* 55) | self.position | 2 | self.trades = 0 | 2 | self.amount = self.initial_amount | 3 | self.data['SMA'] = self.data['price'].rolling(SMA).mean() | 4 | for bar in range(SMA, len(self.data)): | 5 | if self.position == 0: | ? | if （self.data['price'］.iloc[bar]< | self.data['SMA'].iloc[bar] - threshold): | self.place_buy_order(bar, amount=self.amount) | 8 | self.position = 1 | 9 | elif self.position == 1: | 10 | if self.data['price'］.iloc[bar] >= | self.data[",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 327
+  },
+  {
+   "p": 328
+  },
+  {
+   "p": 329
+  },
+  {
+   "p": 330,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      60.0,
+      528.0,
+      388.5
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "def go_long(self, bar,units=None, amount=None): | if self.position == -1: | ② | self.place_buy_order(bar, units=-self.units) | if units:  | 4 | self.place_buy_order(bar, units=units) | 5 | elif amount: | ? | if amount == 'all': | amount = self.amount | 8 | self.place_buy_order(bar，amount=amount) | 6 | def go_short(self, bar, units=None, amount=None): | if self.position == 1: | self.place_sell_order(bar, units=self.units) | if units: | self.place_sell_order(bar, units=units) | elif amount: | if amount == 'all': | amount = self.amount | self.place_sell_order(bar, amount=amount)",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 331,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      525.0,
+      528.0,
+      891.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "for bar in range(SMA, len(self.data)): | if self.position == 0: | ① | if （self.data['price'].iloc[bar]< | self.data['SMA'].iloc[bar] - threshold): | self.go_long(bar, amount=self.initial_amount) | self.position = 1 | elif (self.data['price'].iloc[bar]> | self.data['SMA'].iloc[bar] + threshold): | self.go_short(bar, amount=self.initial_amount) | self.position = -1 | ? | elif self.position == 1: | ?",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 332,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      -123.0,
+      528.0,
+      243.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "if self.data['price'].iloc[bar] >= | self.data['SMA'].iloc[bar]: | 8 | self.place_sell_order(bar, units=self.units) | self.position = 0 | elif self.position == -1: | ? | if self.data['price'].iloc[bar] <= | self.data['SMA'].iloc[bar]: | 2 | self.place_buy_order(bar, units=-self.units) | self.position = 0 | 14 | self.close_out(bar)",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 333
+  },
+  {
+   "p": 334
+  },
+  {
+   "p": 335
+  },
+  {
+   "p": 336
+  },
+  {
+   "p": 337
+  },
+  {
+   "p": 338
+  },
+  {
+   "p": 339
+  },
+  {
+   "p": 340
+  },
+  {
+   "p": 341
+  },
+  {
+   "p": 342
+  },
+  {
+   "p": 343
+  },
+  {
+   "p": 344
+  },
+  {
+   "p": 345
+  },
+  {
+   "p": 346
+  },
+  {
+   "p": 347
+  },
+  {
+   "p": 348
+  },
+  {
+   "p": 349
+  },
+  {
+   "p": 350
+  },
+  {
+   "p": 351
+  },
+  {
+   "p": 352
+  },
+  {
+   "p": 353
+  },
+  {
+   "p": 354
+  },
+  {
+   "p": 355
+  },
+  {
+   "p": 356
+  },
+  {
+   "p": 357
+  },
+  {
+   "p": 358,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      547.5,
+      528.0,
+      711.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "df=pd.DataFrame() | mom= 3 | 2 | min_length | =mom+1 | while True: | data=socket.recv_string() | t=datetime.datetime.now() | sym, value = data.split() | df = df.append(pd.DataFrame({sym: float(value)}，index=[t]))",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 359
+  },
+  {
+   "p": 360
+  },
+  {
+   "p": 361
+  },
+  {
+   "p": 362
+  },
+  {
+   "p": 363
+  },
+  {
+   "p": 364,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 365
+  },
+  {
+   "p": 366,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 367
+  },
+  {
+   "p": 368,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 369
+  },
+  {
+   "p": 370,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 371
+  },
+  {
+   "p": 372
+  },
+  {
+   "p": 373
+  },
+  {
+   "p": 374
+  },
+  {
+   "p": 375
+  },
+  {
+   "p": 376
+  },
+  {
+   "p": 377
+  },
+  {
+   "p": 378
+  },
+  {
+   "p": 379,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 380
+  },
+  {
+   "p": 381,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 382
+  },
+  {
+   "p": 383,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 384
+  },
+  {
+   "p": 385,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 386
+  },
+  {
+   "p": 387,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 388
+  },
+  {
+   "p": 389,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 390
+  },
+  {
+   "p": 391
+  },
+  {
+   "p": 392
+  },
+  {
+   "p": 393,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      -276.8,
+      528.0,
+      618.0
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "pandas DataFrame object with data | In [5]: instrument = 'EUR_USD' | 2 | start ='2020-08-10' | ② | end = '2020-08-12' | ② | granularity = 'M1' | ② | price = 'm' | ② | In [6]: data = api.get_history(instrument,start,end, | granularity, price) | 3 | In [7]: data.info() | 4 | <class'pandas.core.frame.DataFrame'> | DatetimeIndex: 2814 entries,2020-08-10 00:00:00 to 2020-08-11 | 23:59:00 | Data columns (total 6 columns): | # | Column | Non-Null Count | Dtype | 0 | o | 2814 non-null | float64 | 1 | h | 2814 non-null | float64 | 2 | l | 2814 non-null | float64 | 3 | C | 2814 non-null | float64 | 4 | volume | 2814 non-null | int64 | 5 | complete | 2814 non-null | bool | dtypes:bool(1)，float64(4)，int64(1) | memory usage: 134.7 KB | In [8]: data[['c'，'volume']].head() | 5 | Out[8]: | C | volume | time | 2020-08-10 00:00:00 | 1.17822 | 18 | 2020-08-10 00:01:00 | 1.17836 | 32 | 2020-08-10 00:02:00 |",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 394
+  },
+  {
+   "p": 395
+  },
+  {
+   "p": 396
+  },
+  {
+   "p": 397,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 398
+  },
+  {
+   "p": 399
+  },
+  {
+   "p": 400
+  },
+  {
+   "p": 401,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 402
+  },
+  {
+   "p": 403
+  },
+  {
+   "p": 404
+  },
+  {
+   "p": 405
+  },
+  {
+   "p": 406
+  },
+  {
+   "p": 407,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      -78.0,
+      528.0,
+      198.0
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      99.0,
+      507.8,
+      528.0,
+      994.5
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "super(MomentumTrader,self).__init__(conf_file) | self.position=0 | self.instrument=instrument | self.momentum = momentum | 3 | self.bar_length = bar_length | self.units =units | self.raw_data= pd.DataFrame() | self.min_length= self.momentum + 1 /// def on_success(self, time,bid,ask): | Takes actionswhennewtickdataarrives. | print(self.ticks，end=''） | self.raw_data = self.raw_data.append(pd.DataFrame( | {'bid': bid,'ask': ask},index=[pd.Timestamp(time)])) | 3 | self.data = self.raw_data.resample( | self.bar_length, label='right').last().ffill().iloc[:-1] | 4 | self.data['mid'] = self.data.mean(axis=1)  | self.data['returns'] = np.log(self.data['mid'] / | self.data['mid'].shift(1)) | ? | self.data['position'] = np.sign( | self.data['returns'].rolling(self.momentum).mean())",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 408,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      -140.2,
+      528.0,
+      346.5
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "if len(self.data) > self.min_length: | 8 | self.min_length += 1  | 8 | if self.data['position'].iloc[-1] == | if self.position == 0: | 10 | self.create_order(self.instrument, self.units) | elif self.position == -1: | 2 | self.create_order(self.instrument, self.units * 2) | 13 | self.position = 1 | elif self.data['position'].iloc[-1] == -1: | 15 | if self.position == 0: | 16 | self.create_order(self.instrument, -self.units) | 17 | elif self.position == 1: | 18 | self.create_order(self.instrument, -self.units * 2) | self.position = -1 | 20",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 409
+  },
+  {
+   "p": 410
+  },
+  {
+   "p": 411
+  },
+  {
+   "p": 412
+  },
+  {
+   "p": 413
+  },
+  {
+   "p": 414
+  },
+  {
+   "p": 415
+  },
+  {
+   "p": 416
+  },
+  {
+   "p": 417
+  },
+  {
+   "p": 418
+  },
+  {
+   "p": 419
+  },
+  {
+   "p": 420
+  },
+  {
+   "p": 421
+  },
+  {
+   "p": 422
+  },
+  {
+   "p": 423
+  },
+  {
+   "p": 424
+  },
+  {
+   "p": 425
+  },
+  {
+   "p": 426
+  },
+  {
+   "p": 427
+  },
+  {
+   "p": 428,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 429
+  },
+  {
+   "p": 430
+  },
+  {
+   "p": 431
+  },
+  {
+   "p": 432,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 433
+  },
+  {
+   "p": 434
+  },
+  {
+   "p": 435
+  },
+  {
+   "p": 436
+  },
+  {
+   "p": 437,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 438
+  },
+  {
+   "p": 439
+  },
+  {
+   "p": 440
+  },
+  {
+   "p": 441
+  },
+  {
+   "p": 442
+  },
+  {
+   "p": 443
+  },
+  {
+   "p": 444
+  },
+  {
+   "p": 445
+  },
+  {
+   "p": 446
+  },
+  {
+   "p": 447
+  },
+  {
+   "p": 448
+  },
+  {
+   "p": 449
+  },
+  {
+   "p": 450
+  },
+  {
+   "p": 451,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      97.3,
+      253.8,
+      529.0,
+      676.9
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [8]: def run_simulation(f): | c = np.zeros((n，I)) | c[0] = 100 | ② | for i in range(I): | 3 | for t in range(1，n): | o = np.random.binomial(1，p) | 5 | if o >0:( | 6 | c[t，i] =(1 + f) * c[t- 1，i] | else: | 8 | c[t,i] =(1- f) ＊ c[t- 1，i] | 9 | return c | In [9]: c_1 = run_simulation(f) | 10 | In [10]:c_1.round(2) | Out[10]: array([[100. | ，100. | ，100. | 100. | ，100．，100. | ], | '06］ | 110. | 90. | 110. | 90. | ，110. | ], | ‘66］ | 121. | 99. | 121. | 81.，121. | ], | [226.35, 338.13，413.27, | 123.97，123.97，123.97], | [248.99， 371.94, 454.6 | 136.37，136.37，136.37], | [273.89,409.14，409.14，...，122.73，150.01，122.73]]) | In [11]: plt.figure(figsize=(10,6)) | plt.plot(c_1，'b'，lw=0.5) | ? | plt.plot(c_1.mean(axis=1)，''，lw=2.5); | 12",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 452
+  },
+  {
+   "p": 453,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 454
+  },
+  {
+   "p": 455,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 456
+  },
+  {
+   "p": 457
+  },
+  {
+   "p": 458
+  },
+  {
+   "p": 459,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      97.3,
+      121.0,
+      529.0,
+      380.4
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [22]:mu = data['return'].mean(） * 252 | In [23]:mu | 0ut[23]:0.09992181916534204 | In [24]: sigma = data['return'].std(） * 252 ** 0.5 | In[25]:sigma | 0ut[25]:0.14761569775486563 | In [26]:r = 0.0 | In[27]:f =（mu -r） / sigma ** 2 | In[28]:f | 4 | Out[28]：4.585590244019818",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 460,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      97.3,
+      60.0,
+      529.0,
+      596.5
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [29]: equs = [] | In [30]: def kelly_strategy(f): | global equs | equ = 'equity_{:.2f}'.format(f) | equs.append(equ) | cap ='capital_{:.2f}'.format(f) | data[equ] = 1 | data[cap] = data[equ] * f ② | for i,t in enumerate(data.index[1:]): | t_1 = data.index[i] ③ | data.loc[t，cap] = data[cap].loc[t_1] *\\ | math.exp(data['return'].loc[t]) | 4 | data.loc[t，equ]= data[cap].loc[t]-\\ | data[cap].loc[t_1]+\\ | data[equ].loc[t_1] | 5 | data.loc[t，cap] = data[equ].loc[t] * f | In [31]: kelly_strategy(f * 0.5) | 7 | In [32]: kelly_strategy(f * 0.66) | 8 | In [33]: kelly_strategy(f) | 9 | In [34]: print(data[equs].tail()) | equity_2.29 | equity_3.03 | equity_4.59 | Date | 2019-12-23 | 6.628865 | 9.585294 | 14.205748 | 2019-12-24 | 6.625895 | 9.579626 | 14.193019 | 2019-12-27 | 6.626410 | 9.580610 | 14.195229 | 2019-12-30 | 6.538582 | 9.412991 | 13.818934 | 2019-12-31 | 6.582748 | 9.496919 | 14.0056",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 461
+  },
+  {
+   "p": 462,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 463
+  },
+  {
+   "p": 464
+  },
+  {
+   "p": 465
+  },
+  {
+   "p": 466,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 467,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      97.3,
+      185.6,
+      529.0,
+      1021.4
+     ],
+     "n_prims": 13,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [46]: data = pd.DataFrame(raw['c']) | In [47]: data.columns = [instrument,] | In[48]:window = 20 | data['return'］ = np.log(data / data.shift(1)) | 2 | data['vol'] = data['return'］.rolling(window).std() | 3 | data['mom'] = np.sign(data['return'］.rolling(window).mean()) | data['sma'] = data[instrument].rolling(window).mean() | ? | data['min'] = data[instrument].rolling(window).min() | ? | data['max'] = data[instrument].rolling(window).max() | ? | In [49]: data.dropna(inplace=True) | In [50]: lags = 6 | 8 | In [51]: features = ['return'，'vol'，'mom'，'sma'，'min'，'max'］ | 8 | In [52]:cols =[] | for f in features: | for lag in range(1, lags + 1): | col = f'{f}_lag_{lag}' | data[col] = data[f].shift(lag) | 8 | cols.append(col) | In [53]: data.dropna(inplace=True) | In [54]:data['direction'] = np.where(data['return'］ > 0，1，-1) | 6 | In [55]:data[cols].iloc[:lags,:lags] | 10 | Out[55]: | return",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 468
+  },
+  {
+   "p": 469
+  },
+  {
+   "p": 470,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      97.3,
+      -138.8,
+      529.0,
+      702.7
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [59]: model = AdaBoostClassifier(base_estimator=dtc, | n_estimators=n_estimators, | random_state=random_state) | 3 | In [60]: split = int(len(data） * 0.7) | In [61]: train = data.iloc[:split].copy() | In [62]: mu, std = train.mean()，train.std() | In [63]:train_=（train - mu） / std | 4 | In [64]: model.fit(train_[cols],train['direction']) | 5 | Out[64]: AdaBoostClassifier(algorithm='SAMME.R', | base_estimator=DecisionTreeClassifier(ccp_alpha=0.0, | class_weight=None, | criterion='gini', | max_depth=2, | max_features=None, | max_leaf_nodes=None, | min_impurity_decrease=0.0, | min_impurity_split=None, | min_samples_leaf=15, | min_samples_split=2, | min_weight_fraction_leaf=0.0, | presort='deprecated', | random_state=100, | splitter='best'), | learning_rate=1.0,n_estimators=15,random_state=100) | In [65]: accuracy_score(train['direction']， model.predict(train_[cols])) | 6 | Out[65]：0.80508",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 471
+  },
+  {
+   "p": 472
+  },
+  {
+   "p": 473,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 474
+  },
+  {
+   "p": 475
+  },
+  {
+   "p": 476
+  },
+  {
+   "p": 477,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 478
+  },
+  {
+   "p": 479
+  },
+  {
+   "p": 480
+  },
+  {
+   "p": 481,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 482
+  },
+  {
+   "p": 483
+  },
+  {
+   "p": 484
+  },
+  {
+   "p": 485
+  },
+  {
+   "p": 486
+  },
+  {
+   "p": 487
+  },
+  {
+   "p": 488
+  },
+  {
+   "p": 489
+  },
+  {
+   "p": 490
+  },
+  {
+   "p": 491
+  },
+  {
+   "p": 492
+  },
+  {
+   "p": 493
+  },
+  {
+   "p": 494
+  },
+  {
+   "p": 495
+  },
+  {
+   "p": 496
+  },
+  {
+   "p": 497,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 498
+  },
+  {
+   "p": 499,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 500,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 501,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 502
+  },
+  {
+   "p": 503,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 504
+  },
+  {
+   "p": 505,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 506,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 507
+  },
+  {
+   "p": 508,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 509
+  },
+  {
+   "p": 510
+  },
+  {
+   "p": 511
+  },
+  {
+   "p": 512
+  },
+  {
+   "p": 513
+  },
+  {
+   "p": 514
+  },
+  {
+   "p": 515
+  },
+  {
+   "p": 516
+  },
+  {
+   "p": 517
+  },
+  {
+   "p": 518
+  },
+  {
+   "p": 519
+  },
+  {
+   "p": 520
+  },
+  {
+   "p": 521
+  },
+  {
+   "p": 522
+  },
+  {
+   "p": 523
+  },
+  {
+   "p": 524
+  },
+  {
+   "p": 525
+  },
+  {
+   "p": 526
+  },
+  {
+   "p": 527,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      183.8,
+      528.0,
+      410.3
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [73]: def f(x): | return math.exp(x) | In [74]: f(5) | Out[74]： 148.4131591025766 | In [75]: def f(*args): | for arg in args: | print(arg) | return None | 6 | In [76]:f(l) | ['a', 'b', 'c', 'd', 'e']",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 528,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      191.2,
+      528.0,
+      471.8
+     ],
+     "n_prims": 8,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [77]:import random | In [78]: a = random.randint(0,1000) | 2 | In [79]: print(f'Random number is {a}') | 3 | Random numberis 188 | In [8o]: def number_decide(number): | if a < 10: | return \"Number is single digit.\" | elif 10 <= a < 100: | 5 | return \"Number is double digit.\" | else: | 6 | return \"Number is triple digit.\" | In [81]: number_decide(a) | Out[81]: 'Number is triple digit.'",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 529
+  },
+  {
+   "p": 530
+  },
+  {
+   "p": 531
+  },
+  {
+   "p": 532
+  },
+  {
+   "p": 533
+  },
+  {
+   "p": 534
+  },
+  {
+   "p": 535
+  },
+  {
+   "p": 536
+  },
+  {
+   "p": 537
+  },
+  {
+   "p": 538,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      123.8,
+      528.0,
+      695.3
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [122]: np.random.standard_normal(10) | Out[122]: array([-1.06384884，-0.22662171， 1.2615483 ，-0.45626608, | -1.23231112, | -1.51309987， 1.23938439， 0.22411366，-0.84616512, | -1.09923136]) | In [123]: np.random.poisson(0.5，10) | ② | Out[123]:array([0,1，1，0,0，1，0,0,2，0]) | In [124]: np.random.seed(1000) | ③ | In [125]: data = np.random.standard_normal((5,1o0)) | In[126]:data[:，:3]  | 5 | Out[126]: array([[-0.8044583 ， 0.32093155，-0.02548288］, | [-0.39031935，-0.58069634, | 1.94898697], | [-1.11573322,-1.34477121, | 0.75334374], | [0.42400699，-1.56680276, | 0.76499895], | [-1.74866738，-0.06913021， 1.52621653]]) | In [127]: data.mean() | 6 | Out[127]:-0.02714981205311327 | In [128]: data.std() | Out[128]:1.0016799134894265 | In [129]: data = data - data.mean() | 8 | In [130]: data.mean() | 6 | Out[130]：3.552713678800501e-18 | In [131]: data = data / data.std() | 10 | In [132]: data.std() | ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 539
+  },
+  {
+   "p": 540
+  },
+  {
+   "p": 541,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 542
+  },
+  {
+   "p": 543,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 544
+  },
+  {
+   "p": 545,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 546
+  },
+  {
+   "p": 547,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 548,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      99.0,
+      245.2,
+      528.0,
+      518.2
+     ],
+     "n_prims": 12,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "In [142]: x = np.arange(len(data.cumsum())) | In [143]: y = 0.2 * data.cumsum() ** 2 ② | In [144]: rg1 = np.polyfit(x,y，1) | ③ | In [145]: rg3 = np.polyfit(x,y，3) | 4 | In [146]:rg9 = np.polyfit(x,y，9) | In [147]: plt.figure(figsize=(10, 6)） @ | plt.plot(x，y，''，label='data') | plt.plot(x, np.polyval(rg1,x)，'b--'，label='linear') | 8 | plt.plot(x,np.polyval(rg3,x)，'b-.'，label='cubic') | 8 | plt.plot(x,np.polyval(rg9,x)，'b:'，label='9th degree') | 8 | plt.legend(loc=0); | 9",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 549
+  },
+  {
+   "p": 550,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 551
+  },
+  {
+   "p": 552
+  },
+  {
+   "p": 553
+  },
+  {
+   "p": 554
+  },
+  {
+   "p": 555
+  },
+  {
+   "p": 556
+  },
+  {
+   "p": 557
+  },
+  {
+   "p": 558
+  },
+  {
+   "p": 559
+  },
+  {
+   "p": 560,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 561
+  },
+  {
+   "p": 562
+  },
+  {
+   "p": 563,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 564
+  },
+  {
+   "p": 565
+  },
+  {
+   "p": 566
+  },
+  {
+   "p": 567
+  },
+  {
+   "p": 568
+  },
+  {
+   "p": 569
+  },
+  {
+   "p": 570,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 571
+  },
+  {
+   "p": 572
+  },
+  {
+   "p": 573,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 574
+  },
+  {
+   "p": 575
+  },
+  {
+   "p": 576,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "",
+   "torch_tags": [
+    "structure_only"
+   ]
+  },
+  {
+   "p": 577
+  },
+  {
+   "p": 578
+  },
+  {
+   "p": 579
+  },
+  {
+   "p": 580
+  },
+  {
+   "p": 581
+  },
+  {
+   "p": 582
+  },
+  {
+   "p": 583
+  },
+  {
+   "p": 584
+  },
+  {
+   "p": 585
+  },
+  {
+   "p": 586
+  },
+  {
+   "p": 587
+  },
+  {
+   "p": 588
+  },
+  {
+   "p": 589
+  },
+  {
+   "p": 590
+  },
+  {
+   "p": 591
+  },
+  {
+   "p": 592
+  },
+  {
+   "p": 593
+  },
+  {
+   "p": 594
+  },
+  {
+   "p": 595
+  },
+  {
+   "p": 596
+  },
+  {
+   "p": 597
+  },
+  {
+   "p": 598
+  },
+  {
+   "p": 599
+  },
+  {
+   "p": 600
+  },
+  {
+   "p": 601
+  },
+  {
+   "p": 602
+  },
+  {
+   "p": 603
+  },
+  {
+   "p": 604
+  },
+  {
+   "p": 605
+  },
+  {
+   "p": 606
+  },
+  {
+   "p": 607
+  },
+  {
+   "p": 608
+  },
+  {
+   "p": 609
+  },
+  {
+   "p": 610
+  },
+  {
+   "p": 611
+  },
+  {
+   "p": 612
+  },
+  {
+   "p": 613
+  },
+  {
+   "p": 614
+  },
+  {
+   "p": 615,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      60.0,
+      60.0,
+      552.0,
+      801.0
+     ],
+     "n_prims": 17,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "About theAuthor | Dr. Yves J. Hilpisch is founder and CEO of The Python Quants, a | group focusing on the use of open source technologies for financial | data science, artificial intelligence, algorithmic trading, and | computational finance. He is also founder and CEO of The AI | a proprietary strategy execution platform. | In addition to this book, he is the author of the following books: | · Artificial Intelligence in Finance (O'Reilly, 2020) | · Python for Finance (2nd ed., O'Reilly, 2018) | ·Derivatives Analytics with Python (Wiley, 2015) | ·Listed Volatility and Variance Derivatives (Wiley, 2017) | Yves is an adjunct professor of computational finance and lectures on | algorithmic trading at the CQF Program. He is also the director of the | first online training programs leading to university certificates in | Python for Algorithmic Trading and Python for Computational | Finance. |",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 616
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

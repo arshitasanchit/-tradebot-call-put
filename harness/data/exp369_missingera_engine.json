@@ -1,0 +1,26 @@
+{
+ "exp": "exp369 missing-era engine (2010-2015 SPX/10 proxy, MODELED volume, NEUTRAL breadth \u2014 APPROXIMATION, not bake-able)",
+ "variants": {
+  "NO_OV": {
+   "trades": 26,
+   "net": -391.76,
+   "worst_dd": -392.06,
+   "wr": 15.0,
+   "chunks_ok": 30
+  },
+  "BREAK_OV": {
+   "trades": 26,
+   "net": -341.27,
+   "worst_dd": -294.04,
+   "wr": 15.0,
+   "chunks_ok": 30
+  }
+ },
+ "delta_noov_to_breakov": 50.49,
+ "labels": {
+  "price": "REAL (SPX 1-min x0.1)",
+  "volume": "MODELED (84-slot U-shape x Yahoo daily)",
+  "breadth": "NEUTRAL flat (feature-off)",
+  "premise_check": "exp368 corrected break-ratio SPX 2010-15 = 1.29 (era-consistent vs SPY 2016-25 = 1.43)"
+ }
+}

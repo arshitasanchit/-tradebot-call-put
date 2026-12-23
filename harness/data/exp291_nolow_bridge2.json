@@ -1,0 +1,25 @@
+{
+ "conditional_no_low_exit": {
+  "_note": "rule: no-low-in-K AND put-losing-at-K (spot>=entry) -> exit at K; winners-at-K held",
+  "K6": {
+   "exited_n": 262,
+   "exit_sum": -417.8,
+   "same_hold_sum": -149.5,
+   "SAVED": -268.2
+  },
+  "K9": {
+   "exited_n": 251,
+   "exit_sum": -459.9,
+   "same_hold_sum": -167.4,
+   "SAVED": -292.5
+  },
+  "K12": {
+   "exited_n": 245,
+   "exit_sum": -491.8,
+   "same_hold_sum": -163.3,
+   "SAVED": -328.5
+  }
+ },
+ "root_cause2": "no-low + losing-at-K puts RECOVER agar hold karo (hold -149 vs exit -418) - no-low condition mean-reversion-positive hai (dead-area bounce seekh ka mirror). Exit loss LOCK karta hai.",
+ "verdict": "DONO bridges dead (unconditional in-engine: -152..-1,058 on 60d; conditional proxy SAVED -268..-328). exp291 seekh se improvement NAHI nikla - seekh ab protective hai."
+}

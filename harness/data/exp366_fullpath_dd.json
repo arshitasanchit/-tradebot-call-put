@@ -1,0 +1,14 @@
+{
+ "STRAD1_ONLY": {
+  "n_trades": 397,
+  "net_sum": 13761.13,
+  "stitched_dd_pct": -15.78,
+  "events": 397
+ },
+ "STRAD1_COMBO": {
+  "n_trades": 397,
+  "net_sum": 17057.39,
+  "stitched_dd_pct": -11.34,
+  "events": 397
+ }
+}

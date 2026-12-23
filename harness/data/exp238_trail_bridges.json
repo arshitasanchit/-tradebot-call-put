@@ -1,0 +1,85 @@
+{
+ "e238_trA": {
+  "trades": 522,
+  "net": 17822.86,
+  "delta": -289.4,
+  "era_pre": 7449.21,
+  "era_post": 10373.65,
+  "both_eras_better": false,
+  "worst_chunk_dd": -793.31
+ },
+ "e238_trB": {
+  "trades": 522,
+  "net": 17994.96,
+  "delta": -117.3,
+  "era_pre": 7576.02,
+  "era_post": 10418.94,
+  "both_eras_better": false,
+  "worst_chunk_dd": -793.31
+ },
+ "e238_trC": {
+  "trades": 522,
+  "net": 18606.47,
+  "delta": 494.21,
+  "era_pre": 8223.27,
+  "era_post": 10383.2,
+  "both_eras_better": true,
+  "worst_chunk_dd": -793.31
+ },
+ "e238_trD": {
+  "trades": 522,
+  "net": 17913.41,
+  "delta": -198.85,
+  "era_pre": 7449.21,
+  "era_post": 10464.2,
+  "both_eras_better": false,
+  "worst_chunk_dd": -793.31
+ },
+ "context": "exp237 bake-fail (rule-4 official veto -258.58) ka BRIDGE per user order; forensic: only 16/522 trades changed, all PUT, hurt concentrated 2026-09-16 PUT (-262, TP9-exiter that retraced post-1.09); separator by side/hour impossible (hurt ex-ante identical to winners) -> bridge = TRAIL family (give-back cap)",
+ "official": {
+  "trC tp10+arm9.5+g0.5": {
+   "net": 5139.93,
+   "delta": -672.07,
+   "verdict": "RULE-4 VETO FAIL WORSE \u2014 2026-09-16 unarmed (peak<1.095) + NAYA hurt 2026-11-20 (+1323->+968)"
+  }
+ },
+ "cause_ka_cause": "TRAIL DEAD \u2014 structural 2-point satisfiability failure: hurt-trade ka poora ride 1.09-1.095 band me (kisi bhi arm>=9.5 ke liye UNARMED rehta hai); arm 9/9.25 pe arm hota hai par (a) give>=0.25 pe exit peak*(1-g)<1.09 (peak<1.0927 iff g>0.0036) = official phir bhi worse, (b) early-arm 10y RUNNERS ko micro-retrace pe kaat-ta hai (trA arm9 g0.5 = -289, trB arm9 g1.0 = -117 vs plain tp10 +802). Koi (arm,give) pair nahi jo 10y tp10-gain (+802) rakhte hue official >= base de. B6-family structural closure repeat \u2014 tp10+g375 observe #1 remains, trail route CLOSED.",
+ "trail_screens": {
+  "e238_trA": {
+   "trades": 522,
+   "net": 17822.86,
+   "delta": -289.4,
+   "era_pre": 7449.21,
+   "era_post": 10373.65,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e238_trB": {
+   "trades": 522,
+   "net": 17994.96,
+   "delta": -117.3,
+   "era_pre": 7576.02,
+   "era_post": 10418.94,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  },
+  "e238_trC": {
+   "trades": 522,
+   "net": 18606.47,
+   "delta": 494.21,
+   "era_pre": 8223.27,
+   "era_post": 10383.2,
+   "both_eras_better": true,
+   "worst_chunk_dd": -793.31
+  },
+  "e238_trD": {
+   "trades": 522,
+   "net": 17913.41,
+   "delta": -198.85,
+   "era_pre": 7449.21,
+   "era_post": 10464.2,
+   "both_eras_better": false,
+   "worst_chunk_dd": -793.31
+  }
+ }
+}

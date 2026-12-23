@@ -1,0 +1,168 @@
+{
+ "fetched_utc": "2026-12-04T11:59:38.316702+00:00",
+ "spot": 739.1799926757812,
+ "expiries": [
+  "2026-12-04",
+  "2026-12-07",
+  "2026-12-08",
+  "2026-12-09",
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "oi_unlock": true,
+ "totals": {
+  "net_oi_gex": 2188166.0,
+  "net_vol_gex": 2092765.0,
+  "regime_oi": "LONG",
+  "regime_vol": "LONG",
+  "oi_call_put": 284361,
+  "oi_put": 517721,
+  "per_expiry_sign_agreement": "2/6"
+ },
+ "per_expiry": [
+  {
+   "expiry": "2026-12-04",
+   "contracts_with_oi": 106,
+   "net_oi_gex": 0.0,
+   "net_vol_gex": -3556.0,
+   "regime_oi": "LONG",
+   "regime_vol": "SHORT",
+   "sign_agree": false,
+   "zero_gamma_oi": null,
+   "walls_oi": [
+    {
+     "strike": 518.0,
+     "oi_net": -0.0
+    },
+    {
+     "strike": 519.0,
+     "oi_net": 0.0
+    },
+    {
+     "strike": 520.0,
+     "oi_net": -0.0
+    }
+   ]
+  },
+  {
+   "expiry": "2026-12-07",
+   "contracts_with_oi": 51,
+   "net_oi_gex": 1441096.0,
+   "net_vol_gex": 119932.0,
+   "regime_oi": "LONG",
+   "regime_vol": "LONG",
+   "sign_agree": true,
+   "zero_gamma_oi": 731.0,
+   "walls_oi": [
+    {
+     "strike": 747.0,
+     "oi_net": 966539.0
+    },
+    {
+     "strike": 755.0,
+     "oi_net": 526151.0
+    },
+    {
+     "strike": 730.0,
+     "oi_net": -43165.0
+    }
+   ]
+  },
+  {
+   "expiry": "2026-12-08",
+   "contracts_with_oi": 49,
+   "net_oi_gex": 492524.0,
+   "net_vol_gex": -110681.0,
+   "regime_oi": "LONG",
+   "regime_vol": "SHORT",
+   "sign_agree": false,
+   "zero_gamma_oi": 726.0,
+   "walls_oi": [
+    {
+     "strike": 757.0,
+     "oi_net": 543977.0
+    },
+    {
+     "strike": 700.0,
+     "oi_net": -30866.0
+    },
+    {
+     "strike": 760.0,
+     "oi_net": 30128.0
+    }
+   ]
+  },
+  {
+   "expiry": "2026-12-09",
+   "contracts_with_oi": 37,
+   "net_oi_gex": 359656.0,
+   "net_vol_gex": -940900.0,
+   "regime_oi": "LONG",
+   "regime_vol": "SHORT",
+   "sign_agree": false,
+   "zero_gamma_oi": 729.0,
+   "walls_oi": [
+    {
+     "strike": 760.0,
+     "oi_net": 363217.0
+    },
+    {
+     "strike": 750.0,
+     "oi_net": 148326.0
+    },
+    {
+     "strike": 720.0,
+     "oi_net": -143549.0
+    }
+   ]
+  },
+  {
+   "expiry": "2026-12-10",
+   "contracts_with_oi": 10,
+   "net_oi_gex": -233115.0,
+   "net_vol_gex": 1571097.0,
+   "regime_oi": "SHORT",
+   "regime_vol": "LONG",
+   "sign_agree": false,
+   "zero_gamma_oi": 725.0,
+   "walls_oi": [
+    {
+     "strike": 715.0,
+     "oi_net": -224851.0
+    },
+    {
+     "strike": 695.0,
+     "oi_net": -6747.0
+    },
+    {
+     "strike": 725.0,
+     "oi_net": -1158.0
+    }
+   ]
+  },
+  {
+   "expiry": "2026-12-11",
+   "contracts_with_oi": 64,
+   "net_oi_gex": 128005.0,
+   "net_vol_gex": 1456873.0,
+   "regime_oi": "LONG",
+   "regime_vol": "LONG",
+   "sign_agree": true,
+   "zero_gamma_oi": 728.0,
+   "walls_oi": [
+    {
+     "strike": 752.0,
+     "oi_net": 391579.0
+    },
+    {
+     "strike": 728.0,
+     "oi_net": -246981.0
+    },
+    {
+     "strike": 762.0,
+     "oi_net": 187624.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "exp": "exp268 LAKH-SHOOTOUT (user order): exp267 reel-mechanism (GZ0618|T10) vs humara engine (baked combo), dono ko Rs1,00,000, poora 10y, REAL-premium environment (paper nahi - premium-based PnL, compounding)",
+ "honesty_note": "real broker orders sandbox se execute nahi ho sakte - 'real money environment' = native engine broker paths (PaperBroker premium model, exp257 convention) + compounding. Engine arm = native measured (start_balance OV key surgery, EXACT-safe); scheme arm = premium sim (x8 lev, spread/theta EXCLUDED - approx, exp257 convention). Matlab scheme arm ko thoda fayda bhi mila, phir bhi haara.",
+ "sizing": "dono same rule: risk 1% capital / 27% stop = 3.704% deploy per trade; engine apne native multipliers ke saath",
+ "engine_arm": {
+  "start": 100000.0,
+  "final": 265730.86,
+  "ret_pct": 165.73,
+  "trades": 2902,
+  "chunks": 120,
+  "era_pnl": {
+   "pre2022": 52921.24,
+   "post2022": 112809.62
+  },
+  "worst_balance": 97089.48,
+  "worst_point": "chunk 9 (2017-09-06) -9.3% deep se recover",
+  "negative_chunks": "58/120 (48%) - tail-physics: chhote losses, bade winners",
+  "note": "official 60d native 100k-start: 69t +30,391.85 (58.0% WR)"
+ },
+ "scheme_arm": {
+  "start": 100000.0,
+  "final": 100629.57,
+  "ret_pct": 0.63,
+  "trades": 84,
+  "max_dd_pct": -0.95,
+  "note": "GZ0618|T10 (reel ka survivor cell) - 10 SAAL me +0.63% = ZERO"
+ },
+ "verdict": "ENGINE JEET GYA - 2,65,731 vs 1,00,630 (264x difference in growth). Reel-mechanism premium me paise hi nahi banata (exp267 seekh ka direct live-confirm); engine ka apna baked stack (entry-water/tail physics + m15-combo) 10y compounding me +165.7% (CAGR ~10.4%). 58/120 chunks negative par tail-heavy winners ne balance-path upar rakha - WR nahi, expectancy jeetti hai.",
+ "seekh": "MECHANISM vs MECHANISM test ka sahara: jab koi external claim structural-pass kare bhi premium-zero ho, usse engine ke against paison me khada karo - difference khud bolta hai (264x). Compounding me era-mix matter karta hai: post-2022 (m15-era jaisa vol regime) ne 2/3rd growth diya.",
+ "external_claims_tally": {
+  "tested": 10,
+  "baked": 1,
+  "audit_survive_expired": 2,
+  "dead": 7
+ },
+ "baseline": "UNTOUCHED: 70t +5,958.13 / 55.7% / -214.41; 10y +20,532.72; 130 tests",
+ "staged_evidence": [
+  "harness/data/exp268_engine_lakh.json",
+  "harness/data/exp268_scheme_lakh.json"
+ ]
+}

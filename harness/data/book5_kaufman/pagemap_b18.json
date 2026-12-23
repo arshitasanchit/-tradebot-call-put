@@ -1,0 +1,824 @@
+[
+ {
+  "page": 1301,
+  "kya": "CH21 notes end (15-16)",
+  "seekh": "references; boundary",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1302,
+  "kya": "CH22 Adding Reality OPENS: computer use/misuse; extreme events = most underestimated risk + most common catastrophic-loss cause; hindsight inflates expectations",
+  "seekh": "shocks treated as anticipatable after the fact = inflated expectations",
+  "bake_status": "NO-BAKE (confirms C7)"
+ },
+ {
+  "page": 1303,
+  "kya": "two software types: end-of-day offline vs intraday real-time platforms",
+  "seekh": "tooling taxonomy",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1304,
+  "kya": "data cleaning: decimal-point shifts, vendor-combining errors, tick data bad prices (open-outcry era)",
+  "seekh": "visual chart check = cheap data QA",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1305,
+  "kya": "development software prevents look-ahead (tomorrow's price today = classic Excel bug)",
+  "seekh": "look-ahead prevention via platform",
+  "bake_status": "NO-BAKE (confirms bake protocol)"
+ },
+ {
+  "page": 1306,
+  "kya": "integrated vs separate components: combined system justified only if % profitable tests of combo > trend alone (robustness count)",
+  "seekh": "filter must raise robustness %, not just P&L",
+  "bake_status": "BAKE-CANDIDATE (filter-robustness count rule; deferred)"
+ },
+ {
+  "page": 1307,
+  "kya": "build slowly, prove each piece; common failure: ambiguous rules interpreted favorably at code time",
+  "seekh": "rule ambiguity = hidden discretion",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1308,
+  "kya": "underestimating risk is the norm; volatility misjudgment: same NASDAQ size in 2000 vs 1996 = 6x exposure; position risk must scale with vol",
+  "seekh": "vol-scaled sizing mandatory",
+  "bake_status": "NO-BAKE (confirms VIX-based sizing)"
+ },
+ {
+  "page": 1309,
+  "kya": "hindsight: shocks can't be anticipated; backtests treat shocks as normal days; best params are greatest beneficiaries of shocks",
+  "seekh": "selection is shock-biased",
+  "bake_status": "NO-BAKE (confirms C7)"
+ },
+ {
+  "page": 1310,
+  "kya": "shock gallery: Gorbachev abduction, 1992 Labour victory, Gulf War oil charts",
+  "seekh": "shock case studies",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1311,
+  "kya": "Gulf War: oil $30.80->20.50 in a day; most macrotrends short ahead of $10 drop",
+  "seekh": "even informed trends on wrong side",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1312,
+  "kya": "9/11 trades cancelled by exchanges; Brexit, 2016 election charts",
+  "seekh": "shock case studies",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1313,
+  "kya": "Table 22.1 shock summary: 18d/80d trend state, C-to-O and C-to-C shock values, days to erase, reversal %",
+  "seekh": "shock census template",
+  "bake_status": "NO-BAKE (C7 template)"
+ },
+ {
+  "page": 1314,
+  "kya": "holding through shock: 4/7 cases recovered in 2-8 days (71%) IF not wiped out; key = reserves sized for shock losses",
+  "seekh": "reserves > predictions",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1315,
+  "kya": "1987 crash = trendline phase disconnect; 2008 was evolving event, not shock - trenders were short, best year ever",
+  "seekh": "shock vs regime-change distinction",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1316,
+  "kya": "crisis management = special rules triggered by volume/volatility, ended by same criteria",
+  "seekh": "regime-switch trigger design",
+  "bake_status": "NO-BAKE (confirms al_hot regime design)"
+ },
+ {
+  "page": 1317,
+  "kya": "Theory of Runs: roulette runs, 256 coups = trading year; run probabilities table",
+  "seekh": "run-length math",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1318,
+  "kya": "Martingale sizing: stake/max-run determines base bet; run of 8 in simulation",
+  "seekh": "doubling = ruin-bound",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1319,
+  "kya": "Martingale +45.5% with run-8 capitalization; house max-bet = structural ruin; anti-Martingales intro",
+  "seekh": "anti-martingale = opposite profile",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1320,
+  "kya": "runs on real markets 1998-2018 (SPY 5012 days): every market but gold had runs of 13+; up runs long, down runs near-random = upward bias",
+  "seekh": "upward bias is empirical, not theoretical",
+  "bake_status": "NO-BAKE (confirms long-bias)"
+ },
+ {
+  "page": 1321,
+  "kya": "Martingales with trend filter: enter 1 unit on trend turn, double only while trend persists",
+  "seekh": "trend filter tames doubling",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1322,
+  "kya": "SPY/QQQ 120d MA filter test: filter kept strategy out in 2000-02 (QQQ -90%)",
+  "seekh": "filter avoided the worst",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1323,
+  "kya": "anti-Martingales (double on profit); fractional Martingales 1.5x instead of 2x (Furguson)",
+  "seekh": "fractional scaling = less absolute risk",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1324,
+  "kya": "delayed countertrend entry rules; SELECTIVE TRADING: manual overrides for crisis risk, Fed announcements, market disconnect",
+  "seekh": "override = risk mgmt not signal opinion",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1325,
+  "kya": "trend systems: conservation of capital, cuts losses, 30-35% WR; mean-reversion: entry threshold tradeoff (many small vs selective)",
+  "seekh": "WR bands by style",
+  "bake_status": "NO-BAKE (confirms existing)"
+ },
+ {
+  "page": 1326,
+  "kya": "Figs 22.15-22.16: MR entry alternatives, profit vs risk per opportunity",
+  "seekh": "visuals",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1327,
+  "kya": "trend vs MR comparison table: risk drivers, correlation, periods, costs, stops, profit-taking, volatility attitude",
+  "seekh": "canonical style table",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1328,
+  "kya": "Commodex: trend index as OB/OS, 20d MA band stops, 50%/100% profit protective stops/half-liquidation",
+  "seekh": "profit-based de-risking ladder",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1329,
+  "kya": "trend+range combining: don't enter shorts just above support (filters cancel)",
+  "seekh": "confluence filters",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1330,
+  "kya": "silver 1974 mania story; SIMILARITY OF SYSTEMATIC SIGNALS intro (SEC/CFTC concern)",
+  "seekh": "mania pattern repeats (NASQ 90s, gold 2011, AMZN 2015)",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1331,
+  "kya": "11 trend systems similarity study: same-side %, same-day signals, monthly return correlation - all significantly correlated",
+  "seekh": "trend systems = one trade",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1332,
+  "kya": "Table 22.4 same-position % matrix 54-82%",
+  "seekh": "same-side quantification",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1333,
+  "kya": "SPY MA 10-160 correlation matrix 0.15-0.61; same-position days similar to 1978-84 study",
+  "seekh": "period spacing reduces but doesn't remove correlation",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1334,
+  "kya": "4 trend methods at 80d: avg correlations 0.72-0.80; High correlation at best AND worst times -> synchronized exits = violent sell-offs; diversify into different STRATEGIES",
+  "seekh": "crowding risk; strategy-diversification over method-diversification",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1335,
+  "kya": "CH23 Risk Control OPENS: Lo - risk measurable, uncertainty not; systematic risks controllable, market risk (shocks) never eliminated",
+  "seekh": "risk vs uncertainty distinction",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1336,
+  "kya": "risk can't be eliminated, only moved; daily vol = short-term risk proxy; shocks = greatest risk, windfall shocks disarming",
+  "seekh": "shock asymmetry",
+  "bake_status": "NO-BAKE (confirms C7)"
+ },
+ {
+  "page": 1337,
+  "kya": "leverage 20:1 works against you in shocks; reduced returns for larger exposure-reduction = good trade-off",
+  "seekh": "deleverage trade-off endorsed",
+  "bake_status": "NO-BAKE (confirms dd-cap design)"
+ },
+ {
+  "page": 1338,
+  "kya": "utility curves; market maximizes money lost / losing participants (cynical theories)",
+  "seekh": "behavioral color",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1339,
+  "kya": "Bernoulli risk preference; utility of gold trade worked example",
+  "seekh": "utility math",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1340,
+  "kya": "efficient frontier: AROR vs ASTD; rational choice = higher and lefter",
+  "seekh": "MPT recap",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1341,
+  "kya": "frontier curve; tangency point B = max return-to-risk from risk-free R",
+  "seekh": "optimal point = max AROR/ASTD",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1342,
+  "kya": "investors choose off-tangent per personal risk tolerance; common-sense risk mgmt list begins",
+  "seekh": "risk preference personal",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1343,
+  "kya": "common-sense rules: liquidate worst position first, stay consistent with philosophy, plan contingencies, don't be undercapitalized; LIQUIDITY section",
+  "seekh": "execution liquidity basics",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1344,
+  "kya": "Ginter-Richie execution cost formula: f(order size, volatility, volume)",
+  "seekh": "slippage model",
+  "bake_status": "NO-BAKE (confirms C10)"
+ },
+ {
+  "page": 1345,
+  "kya": "systems with more trades/smaller profits hurt more from costs; favor fewest trades in most liquid markets",
+  "seekh": "cost-aware system choice",
+  "bake_status": "NO-BAKE (confirms C10)"
+ },
+ {
+  "page": 1346,
+  "kya": "return/risk measurement zoo intro; Sharpe ratio + spreadsheet",
+  "seekh": "metrics",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1347,
+  "kya": "Table 23.1 Sharpe spreadsheet",
+  "seekh": "worked example",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1348,
+  "kya": "(blank/figure page)",
+  "seekh": "navigational",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1349,
+  "kya": "(blank/figure page)",
+  "seekh": "navigational",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1350,
+  "kya": "information ratio calc walkthrough (9.45 in exceptional month = misleading); omit RF only if no interest income; >20% out-of-market should include RF",
+  "seekh": "IR inflation warning in short samples",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1351,
+  "kya": "IR formula; Sharpe/IR blind to loss ORDER and to surge-vs-even profiles; geometric ratio GR alternative",
+  "seekh": "metric limitations",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1352,
+  "kya": "Treynor (beta-based), Palagi (Sharpe / (maxDD x regression deviation))",
+  "seekh": "metric variants",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1353,
+  "kya": "Palagi details; Schwager Average Maximum Retracement (AMR)",
+  "seekh": "AMR = avg equity drawdown off new highs",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1354,
+  "kya": "drawdown-only measures ~ semivariance; std dev biases in favor of profitable days; largest loss (Sweeney MAE), Calmar",
+  "seekh": "downside-only risk metrics",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1355,
+  "kya": "even robust-section params can dodge shocks by luck -> understated theoretical maxDD; future always brings larger dd; Sortino (MAR, downside-only)",
+  "seekh": "dd-understatement doctrine",
+  "bake_status": "NO-BAKE (confirms bake conservatism)"
+ },
+ {
+  "page": 1356,
+  "kya": "UI (ulcer-like) index; TIME TO RECOVERY: same maxDD, faster recovery wins; decaying performance via slope of returns",
+  "seekh": "recovery-speed metric endorsed",
+  "bake_status": "NO-BAKE (confirms existing)"
+ },
+ {
+  "page": 1357,
+  "kya": "risk > numbers show: 1%/month 50%-loss chance = 50% by month 50; small-sample error +-10% at n=100",
+  "seekh": "long-horizon compounding of tail risk",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1358,
+  "kya": "drawdown probability (DP) and semivariance (SV) as 1-std measures; 16% chance of exceeding, 2.5% of doubling; drawdown ratio DR",
+  "seekh": "dd-based risk ratios",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1359,
+  "kya": "VaR: probability of loss of current positions; bank policy example (0.5% daily cap)",
+  "seekh": "VaR purpose",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1360,
+  "kya": "VaR 95% = 1.65 sd; correlations reduce combined risk (FX/Eurobund -0.27 example)",
+  "seekh": "VaR mechanics",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1361,
+  "kya": "generalized VaR formula; annualization sqrt(252); calculate before close, act if exceeds threshold",
+  "seekh": "VaR as pre-close gate",
+  "bake_status": "BAKE-CANDIDATE (pre-close exposure gate; deferred)"
+ },
+ {
+  "page": 1362,
+  "kya": "generalized VaR probability formula; lognormal vs normal",
+  "seekh": "VaR math",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1363,
+  "kya": "historical VaR (easiest, spreadsheet): sort 100-day portfolio returns, 5th worst = 5% VaR; only valid if past represents future",
+  "seekh": "historical VaR method",
+  "bake_status": "BAKE-CANDIDATE (deferred)"
+ },
+ {
+  "page": 1364,
+  "kya": "historical VaR worked: 100 days, 5th entry -4.73%",
+  "seekh": "worked example",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1365,
+  "kya": "Hindenburg Omen (HLLI-based): new highs AND lows both >=2.8% + NYSE >50d ago + negative McClellan = instability signal",
+  "seekh": "instability signal pattern",
+  "bake_status": "NO-BAKE (N/A 0DTE single-asset)"
+ },
+ {
+  "page": 1366,
+  "kya": "It's the money: under stress ALL markets reverse together (panic); no correlation analysis helps; negative rates 2011-12 = safety-seeking",
+  "seekh": "crisis correlation = 1 doctrine",
+  "bake_status": "NO-BAKE (confirms C7)"
+ },
+ {
+  "page": 1367,
+  "kya": "POSITION SIZING: futures vol parity; 25% deployed = 4x leverage reduction; reserves essential",
+  "seekh": "vol-parity sizing + reserve doctrine",
+  "bake_status": "NO-BAKE (confirms sizing design)"
+ },
+ {
+  "page": 1368,
+  "kya": "sizing = allocation / (20d ATR x big point value); equal vol risk maximizes diversification; risk parity alternative unclear benefit",
+  "seekh": "ATR parity formula",
+  "bake_status": "NO-BAKE (confirms existing)"
+ },
+ {
+  "page": 1369,
+  "kya": "stock sizing via ATR then scaled; annualized vol alternative (closes-only may underestimate)",
+  "seekh": "sizing variants",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1370,
+  "kya": "annualized-vol sizing normalized to 10% target = most popular method; price-based sizing table",
+  "seekh": "sizing variants",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1371,
+  "kya": "low-priced stocks: fixed-$ sizing over-weights them (BAC example)",
+  "seekh": "low-price bias warning",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1372,
+  "kya": "VIX vs 20d SPY ann-vol for sizing: VIX slightly higher, jumps around more, missed 2008 peak vol",
+  "seekh": "VIX = noisy, jumpy",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1373,
+  "kya": "SPY MA test: price-based vs inverse-VIX sizing = nearly same results; chose simpler; VIX abruptness = 25% day-to-day size swings = more chance",
+  "seekh": "SIMPLER SIZING BEATS VIX-REACTIVE SIZING (smoothing caveat: engine uses VIX30 smoothed)",
+  "bake_status": "NO-BAKE (doctrine; note for P6 candidates)"
+ },
+ {
+  "page": 1374,
+  "kya": "initial position risk; tight stops hit often; stop-distance x hit-frequency ~ constant under randomness; stop must beat random to be useful; <=3% single-trade risk heuristic",
+  "seekh": "stops are noise-duels",
+  "bake_status": "NO-BAKE (confirms no-tight-stops)"
+ },
+ {
+  "page": 1375,
+  "kya": "trailing stop types: fixed %, volatility-based (high - 5x10d ATR), lock-in profits",
+  "seekh": "stop taxonomy",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1376,
+  "kya": "dev-stop (Chande-Kroll/Kase): 2d TR, 20d/30bar ATR+STDEV, factors 1.5-3.5 with skew correction",
+  "seekh": "vol-stop construction",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1377,
+  "kya": "dev-stop example 30y bonds; profit-taking: works best in noisy markets, vol-based targets (f x ATR from entry)",
+  "seekh": "profit targets = noise harvest",
+  "bake_status": "NO-BAKE (confirms MR profit-taking)"
+ },
+ {
+  "page": 1378,
+  "kya": "typical f = 3-4 x 20d ATR; scaling out with 3 targets (2.0/3.0/4.0, avg = best pick) offsets data-mining",
+  "seekh": "multi-target scaling-out",
+  "bake_status": "BAKE-CANDIDATE (multi-target exit; deferred)"
+ },
+ {
+  "page": 1379,
+  "kya": "profit-taking risks missing fat tail; trend needs re-entry plan; stops on CLOSING price basis; intraday stops execute on close in high noise",
+  "seekh": "close-based stops in noise",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1380,
+  "kya": "proximity risk: stop clusters = gaps through S/R; big trend systems take 3 days to enter; links to Ch22 signal-similarity",
+  "seekh": "crowding at stops",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1381,
+  "kya": "stop vs profit-taking fit by strategy: stops work for trend, profit-taking for MR/short-term",
+  "seekh": "style-tool matching",
+  "bake_status": "NO-BAKE (confirms existing)"
+ },
+ {
+  "page": 1382,
+  "kya": "managing risk WITHOUT stops: cut size as vol rises; per-market vol-risk adjustment; MAE-based stop just beyond historic MAE or 2.5%",
+  "seekh": "size-reduction over stops",
+  "bake_status": "NO-BAKE (confirms dd/vol-ladder design)"
+ },
+ {
+  "page": 1383,
+  "kya": "averaging into position: loss smaller if trend flips mid-build; worse avg price in steady move; Table 23.8 per-market results",
+  "seekh": "averaging-in tradeoffs",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1384,
+  "kya": "averaging-in per-market personality; waiting for better price: noisy markets favor waiting",
+  "seekh": "entry-timing per market noise",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1385,
+  "kya": "best delays depend on test period; market regimes change; shorter tests adapt",
+  "seekh": "regime-dependence caveat",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1386,
+  "kya": "Table 23.9 pullback ranges + best delays (bonds/S&P/euro/crude 3-4 days)",
+  "seekh": "worked delays",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1387,
+  "kya": "Table: gold 1 day, stocks 4 days; Fig 23.12 waiting improves most markets",
+  "seekh": "worked delays",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1388,
+  "kya": "momentum-timed entry (Raschke First Cross idea): 120d MA trend + RSI(4-8) threshold 25-40 within 5-day window",
+  "seekh": "threshold-timed entries",
+  "bake_status": "BAKE-CANDIDATE (RSI-timed entry; deferred)"
+ },
+ {
+  "page": 1389,
+  "kya": "Table 23.10: RSI-timed entries raise PF (S&P 2.45->3.29, 34.6->41.9% WR, half the trades)",
+  "seekh": "fewer, better trades with timing filter",
+  "bake_status": "BAKE-CANDIDATE (deferred)"
+ },
+ {
+  "page": 1390,
+  "kya": "LEVERAGE section: gold 10:1 example, $25 move = 19% of deposit",
+  "seekh": "leverage arithmetic",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1391,
+  "kya": "margin call mechanics (loss >25% of initial margin); reserves impracticality at min capitalization",
+  "seekh": "margin mechanics",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1392,
+  "kya": "risk = annualized vol of DAILY P&L (not prices); 12% target = 16% chance of -12%, 2.5% of -24%; if actual > target, scale by target/actual = VOLATILITY STABILIZATION preview",
+  "seekh": "target-vol scaling formula",
+  "bake_status": "NO-BAKE (same family as b16 P6)"
+ },
+ {
+  "page": 1393,
+  "kya": "UCITS leverage caps 2.5x; face-value assessment kills short-rate futures for small accounts",
+  "seekh": "regulatory caps",
+  "bake_status": "NO-BAKE (N/A)"
+ },
+ {
+  "page": 1394,
+  "kya": "compounding structures: scaled pyramid vs equal adds vs reflecting pyramid; top-heavy risk",
+  "seekh": "pyramiding risk shapes",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1395,
+  "kya": "add-on timing conditions (basing, momentum, stabilized risk); new-high-profits gating",
+  "seekh": "add-on gates",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1396,
+  "kya": "adding on new-high profits test (5 units): trenders want immediate entry, noisy S&P spreads entries",
+  "seekh": "market-noise decides entry pacing",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1397,
+  "kya": "Table 23.11 results",
+  "seekh": "worked data",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1398,
+  "kya": "Table 23.12 long-only adding on new highs",
+  "seekh": "worked data",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1399,
+  "kya": "averaging DOWN test 1998-2008: ES loses at every delay; losses shrink with delay",
+  "seekh": "averaging down = bleed",
+  "bake_status": "NO-BAKE (confirms no-averaging-down)"
+ },
+ {
+  "page": 1400,
+  "kya": "averaging down 2009-2018 bull: ES still loses mostly; delay shrinks both profits and losses; NEVER average down stance supported",
+  "seekh": "averaging down fails both regimes",
+  "bake_status": "NO-BAKE (confirms no-averaging-down)"
+ },
+ {
+  "page": 1401,
+  "kya": "SELECTING BEST MARKETS: rank trendiness (r2, residuals) with same period as system; low r2 = MR market; CSI intro",
+  "seekh": "market-selection principle",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1402,
+  "kya": "Wilder directional movement: PDM/MDM definitions",
+  "seekh": "indicator math",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1403,
+  "kya": "DM/TR smoothing (14d, 0.133 constant)",
+  "seekh": "indicator math",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1404,
+  "kya": "PDI/MDI, DX, ADX construction",
+  "seekh": "indicator math",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1405,
+  "kya": "ADXR = avg(ADX, ADX[14]); ADX-ADXR distance = OB/OS of trend",
+  "seekh": "indicator math",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1406,
+  "kya": "Figs 23.15-23.16 ADX plots",
+  "seekh": "visuals",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1407,
+  "kya": "Ruggiero ADX rules: >25 trending, <20 consolidating, <45 after high = consolidating, >10 on 3of4 = trend start; >40 strong, >50 extreme, >70 power; CSI formula",
+  "seekh": "ADX thresholds + CSI",
+  "bake_status": "BAKE-CANDIDATE (regime thresholds; deferred)"
+ },
+ {
+  "page": 1408,
+  "kya": "CSI as market-selection/allocation index; Colby 2-day PDI/MDI DJ rules 1928-2000",
+  "seekh": "selection index",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1409,
+  "kya": "strategy selection indicator (net move / vol, ln form); Kaufman Strategy Selection Indicator intro; S&P = gradual up + sharp drops personality",
+  "seekh": "market personality via noise",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1410,
+  "kya": "efficiency ratio ER: noise up as ER->0; emerging markets less noise/more trend (liquidity effect)",
+  "seekh": "noise-liquidity link",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1411,
+  "kya": "scatter: profit factor vs ER across markets - short rates top right (trend), equity indices bottom left (noise); ER = market-strategy matcher",
+  "seekh": "ER as market selector",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1412,
+  "kya": "RISK OF RUIN: formula with trader's advantage P; 60% WR $10k = 66% ruin at 1-unit risk... (worked)",
+  "seekh": "ruin math",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1413,
+  "kya": "ruin with goal G; wins != losses generalization intro",
+  "seekh": "ruin math",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1414,
+  "kya": "unequal win/loss ruin formulas (expected mean return, expected squared return)",
+  "seekh": "ruin math",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1415,
+  "kya": "objective-capital ruin; Vince's spreadsheet-izable version (AvgWin/AvgLoss/ProbWin/MaxRisk)",
+  "seekh": "ruin math practical",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1416,
+  "kya": "Table 23.15: 6 ruin cases - smaller capital or smaller AvgWin or smaller MaxRisk all RAISE ruin risk (Case 6: MaxRisk 25->15% raises ruin 47->63.6%)",
+  "seekh": "counter-intuitive: too-small risk budget w/ small edge = more ruin relative to goal; capital buffers matter",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1417,
+  "kya": "MANAGING EQUITY RISK: add-ons/averaging-down rarely beat full entry at signal; margin+reserve management",
+  "seekh": "position-entry conclusions",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1418,
+  "kya": "reserve dynamics table: reserves/equity swings 50-71% across win/loss cycles; hold position size constant, let reserves flex",
+  "seekh": "reserve-flex doctrine",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1419,
+  "kya": "equity-curve trend trading: exit when equity MA turns down; CAUTION: theoretical systems have smoother equity than live - filter less useful live",
+  "seekh": "equity-filter caveat",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1420,
+  "kya": "Fig 23.19 original vs filtered NAVs; OPTIMAL f intro (Ehlers 2-level)",
+  "seekh": "optimal-f boundary",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1421,
+  "kya": "optimal-f definitions: bias B, expectancy E, odds R, OptF = E/R; linear vs exponential equity",
+  "seekh": "optimal-f vocabulary",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1422,
+  "kya": "Vince/Kelly: maximize growth G(f); geometric mean search f in 0.01-1.0",
+  "seekh": "Kelly math",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1423,
+  "kya": "Kelly fraction f = p - (1-p)/PLR; example 25%; fractional current-equity sizing self-corrects after losses",
+  "seekh": "Kelly mechanics + loss self-correction",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1424,
+  "kya": "optimal-f cautions: uses trade-end values, ignores intra-trade dd; Markowitz 1959 leverage approx; use these methods ONLY TO REDUCE LEVERAGE, not increase",
+  "seekh": "one-way leverage rule",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1425,
+  "kya": "accuracy of stats: small samples mislead; live losing streaks exceed tested max; know if within profile or system-failed",
+  "seekh": "expectation calibration",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1426,
+  "kya": "Table 23.16 probability of loss after N trades by IR; binomial/Pascal intro",
+  "seekh": "loss-run probability tables",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1427,
+  "kya": "Pascal triangle; runs of losses = run-length math (Ch22 link)",
+  "seekh": "run probability",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1428,
+  "kya": "Table 23.17: 5/10/15-trade loss distributions; 13+ losses in 15 trades = 8% -> beyond that, system suspect",
+  "seekh": "loss-run surveillance bands",
+  "bake_status": "NO-BAKE (confirms C12-style monitoring)"
+ },
+ {
+  "page": 1429,
+  "kya": "Table 23.17 data; Poisson/skewed distributions more appropriate (fat tails)",
+  "seekh": "distribution choice",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1430,
+  "kya": "chi-square test: observed 20% vs expected 35% reliability example",
+  "seekh": "goodness-of-fit test",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1431,
+  "kya": "chi-square bands: >10.83 highly significant; example significant -> overfitting suspected",
+  "seekh": "significance thresholds",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1432,
+  "kya": "chi-square on price runs vs random: 55% not significant; runs 4-5 days 11%",
+  "seekh": "runs test result",
+  "bake_status": "NO-BAKE (doctrine)"
+ },
+ {
+  "page": 1433,
+  "kya": "fat-tail runs (20-day) highly significant with asymmetry; price movement not simple randomness",
+  "seekh": "fat-tail runs significant",
+  "bake_status": "NO-BAKE (confirms C7)"
+ },
+ {
+  "page": 1434,
+  "kya": "continuity correction (-0.5); small samples unreliable; IS THE MODEL BROKEN: dd size/duration vs tested profile, expect larger with more data",
+  "seekh": "model-failure detection via dd-envelope",
+  "bake_status": "NO-BAKE (confirms monitoring)"
+ },
+ {
+  "page": 1435,
+  "kya": "CH23 notes 1-7 (Lo, Taleb, Bernstein, Ginter-Richie, Siligardos, Schwager, Sweeney)",
+  "seekh": "references",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1436,
+  "kya": "notes 13-21 (risk parity, Chande-Kroll, Kase, Diamond, Wilder, Colby)",
+  "seekh": "references",
+  "bake_status": "NO-BAKE (navigational)"
+ },
+ {
+  "page": 1437,
+  "kya": "notes 26-32 (Ehlers optimal f, Brown expectancy, Vince, Kelly, Rotella, Elder); CH23 END",
+  "seekh": "references; boundary",
+  "bake_status": "NO-BAKE (navigational)"
+ }
+]

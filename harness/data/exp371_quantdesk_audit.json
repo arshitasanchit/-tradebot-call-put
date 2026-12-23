@@ -1,0 +1,67 @@
+{
+ "sizing": {
+  "kelly_engine": 0.17,
+  "kelly_combo": 0.197,
+  "kelly_rzy": 0.0,
+  "kelly_continuous_engine": 2.125,
+  "vol_target_w": 0.15
+ },
+ "options": {
+  "S": 691.25,
+  "0DTE_call_iv20": 1.64,
+  "0DTE_put_iv20": 1.37
+ },
+ "risk": {
+  "ENGINE_STRAD1_ONLY": {
+   "sharpe": 1.41,
+   "sortino": 4.25,
+   "maxdd_pct": -32.0,
+   "cvar95_day_pct": 4.15,
+   "psr_gt0_pct": 99.6
+  },
+  "ENGINE_STRAD1_COMBO": {
+   "sharpe": 1.67,
+   "sortino": 6.28,
+   "maxdd_pct": -25.8,
+   "cvar95_day_pct": 3.77,
+   "psr_gt0_pct": 100.0
+  },
+  "RZY": {
+   "sharpe": 0.0,
+   "sortino": 0.0,
+   "maxdd_pct": -39.5,
+   "cvar95_day_pct": 2.07,
+   "psr_gt0_pct": 50.1
+  },
+  "deflated_sharpe": {
+   "value": 0.0,
+   "expected_max_300": 1.8,
+   "n_trials_assumed": 300,
+   "note": "approximation: sr_variance from yearly blocks"
+  }
+ },
+ "vol": {
+  "close_cc_pct": 18.2,
+  "parkinson_pct": 13.9,
+  "garman_klass_pct": 13.9,
+  "garch_next_day_pct": 22.6,
+  "vrp_10y_pct": 0.2
+ },
+ "market_making": {
+  "roll_spread_bps": 0.53,
+  "note": "proxy only"
+ },
+ "execution": {
+  "sqrt_impact_bps_10k_shares": 1.195,
+  "verdict": "negligible"
+ },
+ "stat_arb": {
+  "hurst": 0.454,
+  "regime": "random-ish",
+  "tsmom": "-1.8941870515540076",
+  "ou_halflife_days": Infinity
+ },
+ "portfolio": {
+  "note": "sector risk-parity computed from breadth data"
+ }
+}

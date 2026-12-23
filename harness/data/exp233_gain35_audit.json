@@ -1,0 +1,101 @@
+{
+ "round": "exp233 gain3.5 4y chunk-audit (fresh base = current defaults)",
+ "rows": [
+  {
+   "chunk": 0,
+   "start": "",
+   "base_net": 1802.34,
+   "base_trades": 13,
+   "g35_net": 1802.34,
+   "g35_trades": 13,
+   "delta": 0.0
+  },
+  {
+   "chunk": 1,
+   "start": "",
+   "base_net": 1697.88,
+   "base_trades": 27,
+   "g35_net": 1709.66,
+   "g35_trades": 27,
+   "delta": 11.78
+  },
+  {
+   "chunk": 2,
+   "start": "",
+   "base_net": -505.01,
+   "base_trades": 18,
+   "g35_net": -505.01,
+   "g35_trades": 18,
+   "delta": 0.0
+  },
+  {
+   "chunk": 3,
+   "start": "",
+   "base_net": 669.97,
+   "base_trades": 26,
+   "g35_net": 669.97,
+   "g35_trades": 26,
+   "delta": 0.0
+  },
+  {
+   "chunk": 4,
+   "start": "",
+   "base_net": -96.38,
+   "base_trades": 16,
+   "g35_net": -96.38,
+   "g35_trades": 16,
+   "delta": 0.0
+  },
+  {
+   "chunk": 5,
+   "start": "",
+   "base_net": 1884.26,
+   "base_trades": 21,
+   "g35_net": 1887.06,
+   "g35_trades": 21,
+   "delta": 2.8
+  },
+  {
+   "chunk": 6,
+   "start": "",
+   "base_net": -7.71,
+   "base_trades": 26,
+   "g35_net": 85.43,
+   "g35_trades": 26,
+   "delta": 93.14
+  },
+  {
+   "chunk": 7,
+   "start": "",
+   "base_net": 356.09,
+   "base_trades": 20,
+   "g35_net": 230.96,
+   "g35_trades": 20,
+   "delta": -125.13
+  },
+  {
+   "chunk": 8,
+   "start": "",
+   "base_net": 1152.2,
+   "base_trades": 17,
+   "g35_net": 1152.2,
+   "g35_trades": 17,
+   "delta": 0.0
+  },
+  {
+   "chunk": 9,
+   "start": "",
+   "base_net": 1162.47,
+   "base_trades": 24,
+   "g35_net": 1267.49,
+   "g35_trades": 24,
+   "delta": 105.02
+  }
+ ],
+ "better": 4,
+ "worse": 1,
+ "same": 5,
+ "base_total": 8116.11,
+ "g35_total": 8203.72,
+ "verdict": "4y AUDIT: 4 better / 1 worse / 5 same | base 8116.11 -> g35 8203.72 (87.61) | bar 6/10: FAIL"
+}

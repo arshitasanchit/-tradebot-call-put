@@ -1,0 +1,55 @@
+{
+ "rule": "figure-density descending; scanned 1:1 books flagged for page-render treatment",
+ "done": [
+  "charts",
+  "donnelly_currency",
+  "gliner_global_macro",
+  "kissell_science_algotrading",
+  "ghosh_low_latency_cpp",
+  "encyclopedia_trading_strategies",
+  "grimes_technical_analysis",
+  "penman_fsa"
+ ],
+ "done_stats": {
+  "encyclopedia_trading_strategies": "COMPLETE 128/128 sheets, 511 images, zero-miss; 10 TORCH points; final: genetic=random (-11.3 vs -11.1), NN IS +9316 -> OOS -2327, all classic families negative",
+  "grimes_technical_analysis": "COMPLETE 61/61 sheets, ~244 images, zero-miss; torch: per-trade %R accounting template, Actual-vs-ProForma-1%-risk overlay, sizing Monte Carlo (fixed-2000 vs fixed-fractional-2%), random-data bar-stats baseline, pullback-momentum rule, Wyckoff Spring/Upthrust",
+  "penman_fsa": "COMPLETE 127/127 sheets, 760/760 pages, zero-page-miss (batches 1-2 analyze, 3-7 fulltext ground truth after 6/6 analyze hallucinations); 103 TORCH points; spine: value conservation principle + 5-driver identity system + reversal property + CFO-vs-OI diagnostics + value-at-risk profiles from fundamental drivers + expected-vs-required return spread"
+ },
+ "queue": [
+  {
+   "note": "then: grimes_technical_analysis 240figs/663p, kaufman_systems_methods 236/1232, carver_advanced_futures 215/703, carver_smart_portfolios 189/582, lopez_de_prado_afml 169/481, pivot_boss 156/314, clenow 155/339, logical_trader 134, schofield 131, learn_algotrading_python 124, subtle_art_intraday 116, candle_bible 106, darvas 106..."
+  },
+  {
+   "stem": "SCANNED 1:1 books (page-render treatment)",
+   "note": "shreve_stoch_calc2, unknown_ilide_pr0d3c, steenbarger_psychology, stock_market_wizard, market_wizards, penman_fsa"
+  }
+ ],
+ "next": "kaufman_systems_methods 236/1232 (largest remaining; check embedded-image density vs page-render need)",
+ "phase2_exp314": {
+  "date": "2026-12-11 session",
+  "method": "analyze_image service 403-blocked this session -> Plan B: embedded-image extraction + RapidOCR of in-chart text (titles/axes/legends) + caption registry + vector-drawing registry",
+  "figure_registries": {
+   "carver_advanced_futures": 372,
+   "carver_smart_portfolios": 195,
+   "lopez_de_prado_afml": 183,
+   "pivot_boss": 156,
+   "clenow_following_trend": 155,
+   "learn_algotrading_python": 156,
+   "subtle_art_intraday": 116,
+   "candle_bible": 107,
+   "schofield_commodity": 133,
+   "tuckman_fixed_income": "118 vector fig-pages",
+   "darvas_2million": "scan fulltext",
+   "logical_trader": "scan fulltext",
+   "shreve_stoch_calc2": "scan fulltext",
+   "unknown_ilide_pr0d3c": "scan fulltext",
+   "steenbarger_psychology": "scan fulltext",
+   "market_wizards": "scan fulltext",
+   "stock_market_wizard": "scan fulltext"
+  },
+  "total_figure_contents_captured": 1729,
+  "files": "books/exp314_visual_registry_<stem>.json (16 registries)",
+  "superseded_by": "exp315 full-element sweep (COMPLETE)"
+ },
+ "status": "CLOSED exp315"
+}

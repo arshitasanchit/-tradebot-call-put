@@ -1,0 +1,150 @@
+{
+  "exp": "exp297f",
+  "round": "displacement-mining (user order: path-effects har kona pakdo)",
+  "date": "2026-11-28",
+  "method": "difflib.SequenceMatcher on (ts,slice16,side) trade-log keys; direct = -sum(removed pnl); path = total-delta - direct; multiset Counter check for duplicate-key edge cases; added=0 everywhere => NO replacement trades, displacement is same-trade PnL change",
+  "ledger_bake49_full120": {
+    "comparison": "b48_base_tlog vs b48_sanity_tlog (BAKE #49 sanity-gate displacement)",
+    "affected_chunks": 5,
+    "rows": [
+      {
+        "chunk": "2022-02-07",
+        "direct": -59.8,
+        "path": 735.21,
+        "delta": 675.41,
+        "removed": 1,
+        "added": 0,
+        "note": "blocked put 2022-02-24 +59.80; 5 same-key trades pnl-shifted, biggest 2022-02-23 put -617.60 -> +105.88"
+      },
+      {
+        "chunk": "2020-02-07",
+        "direct": 757.38,
+        "path": 6.42,
+        "delta": 763.8,
+        "removed": 2,
+        "added": 0,
+        "note": "COVID mornings blocked, direct dominates"
+      },
+      {
+        "chunk": "2018-02-06",
+        "direct": 18.98,
+        "path": 7.25,
+        "delta": 26.23,
+        "removed": 1,
+        "added": 0
+      },
+      {
+        "chunk": "2022-12-07",
+        "direct": -4.22,
+        "path": 0.73,
+        "delta": -3.49,
+        "removed": 1,
+        "added": 0
+      },
+      {
+        "chunk": "2022-11-07",
+        "direct": 7.43,
+        "path": -375.55,
+        "delta": -368.12,
+        "removed": 1,
+        "added": 0,
+        "note": "blocked call 2022-12-01 -7.43 (loser) but path -375.55: downstream 2022-12-01 call +318.68 -> -48.56"
+      }
+    ],
+    "totals": {
+      "direct": 719.77,
+      "path": 374.06,
+      "delta": 1093.83
+    }
+  },
+  "ledger_mayblock_only": {
+    "comparison": "b48_sanity_tlog vs b48_putblock_tlog (put_block_months=05 displacement, #49 already on both sides)",
+    "affected_chunks": 18,
+    "totals": {
+      "direct": 308.5,
+      "path": -828.17,
+      "delta": -519.67
+    },
+    "top_path_hits": [
+      {
+        "chunk": "2023-04-11",
+        "direct": -10.71,
+        "path": -793.38,
+        "delta": -804.09,
+        "removed": [
+          "2023-05-04 put -69.65",
+          "2023-05-04 put +134.87",
+          "2023-05-08 put -54.53",
+          "2023-05-09 put +0.02"
+        ],
+        "note": "6 same-key trades shifted, sum -858.61"
+      },
+      {
+        "chunk": "2026-04-16",
+        "direct": 28.1,
+        "path": -159.95,
+        "delta": -131.85
+      },
+      {
+        "chunk": "2019-04-09",
+        "direct": 98.36,
+        "path": -87.78,
+        "delta": 10.58
+      }
+    ],
+    "top_path_gains": [
+      {
+        "chunk": "2020-05-08",
+        "direct": 127.66,
+        "path": 145.51,
+        "delta": 273.17
+      },
+      {
+        "chunk": "2025-05-14",
+        "direct": 18.72,
+        "path": 82.46,
+        "delta": 101.18
+      },
+      {
+        "chunk": "2024-04-11",
+        "direct": 34.7,
+        "path": 34.09,
+        "delta": 68.79
+      }
+    ]
+  },
+  "identity_check": {
+    "statement": "base->putblock = #49 delta + mayblock delta",
+    "values": {
+      "bake49_delta": 1093.83,
+      "mayblock_delta": -519.67,
+      "sum": 574.16,
+      "measured_base_to_putblock": 574.16
+    },
+    "result": "EXACT MATCH, zero leakage"
+  },
+  "mechanism_proof": {
+    "finding": "Path-effect = equity->sizing echo on the SAME trades, NOT replacement trades (added=0 in every affected chunk)",
+    "code_evidence": [
+      "tradebot/risk.py AdaptiveRiskManager.position_size(premium, balance): 4 equity-path hooks",
+      "1) _affordability: qty = int(balance / (premium * option_multiplier)) - direct balance dependence",
+      "2) planned_risk_cap_pct: max_qty = cap% * balance / risk_per_qty - direct balance dependence",
+      "3) drawdown_size_dd_th_pct/_mult: balance vs _equity_peak dd -> size scale - path dependence",
+      "4) record_trade_close: _last_trade_loss/_consec_losses -> streak/after-loss mults - history dependence"
+    ],
+    "signature": "chunk62 same-key pnl ratios 1.064/1.085/1.064/1.064 = clean size-scale echo; chunk71 one trade 2022-12-01 call +318.68 -> -48.56 flip from balance shift",
+    "edge_case_resolved": "chunk71 (2022-11-07): difflib said 1 removed, ts-SET match said none -> duplicate (ts,side) keys; Counter multiset match resolves it: removed = 2022-12-01 call x1 (sanity-blocked -7.43)"
+  },
+  "seekh": [
+    "SEEKH (new): PATH-EFFECT = EQUITY->SIZING ECHO. Engine is a path-dependent system: blocking ANY trade shifts the balance trajectory, which re-sizes SUBSEQUENT SAME trades via affordability/risk-cap/dd-mult/streak mults. Displacement is second-order sizing feedback, not a trade-pool effect.",
+    "SEEKH: sign of path-echo depends on WHAT was blocked and WHERE the equity curve sat: blocking a winner (Feb-24 put +59.80) lowered balance downstream but echo came out +735 (losers got smaller); blocking a micro-loser (Dec-01 call -7.43) freed balance and echo was -375 (a big downstream winner got smaller). Direction is NOT predictable ex-ante -> path-echo is noise-shaped, cannot be harvested, only measured.",
+    "SEEKH (5th confirm): PAPER-FORENSIC != ENGINE-NET. May-PUT paper estimate said direct ~+1,168; engine direct on sanity base = +308.50 and path echo -828.17 swamped it. Any trade-list arithmetic on logs ignores the sizing feedback loop and will mispredict engine net.",
+    "SEEKH (correction to exp297e): May-block 'worse -519.67' is vs NEW #49 baseline. Vs pre-#49 base May-block alone was +574.16 better. Both true: #49 (+1,093.83) already harvested the May-bleed tail; on top of #49 the May-block adds nothing (direct +308.50, path -828.17). Overlap, not contradiction - same bleed, two gates, second gate redundant."
+  ],
+  "bake_decision": "NO BAKE (nothing changed in worker this round; pure measurement round). Baseline UNTOUCHED: official 101t +6,203.68 / 59.4% / dd -217.42; 10y b48_sanity_th02 +25,327.02; 130 tests; 49 bakes (48 active).",
+  "cross_refs": [
+    "exp247b (BAKE #49)",
+    "exp297e (zoom-out, May-block cell)",
+    "tradebot/risk.py AdaptiveRiskManager"
+  ]
+}

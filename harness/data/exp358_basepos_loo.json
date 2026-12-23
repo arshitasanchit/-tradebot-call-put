@@ -1,0 +1,112 @@
+{
+ "exp": "exp358 BASE/POS entry-knobs honest 10y LOO (overlay ON, neutral=weaker alt; weaken IMPROVE -> fraud)",
+ "overlay": {
+  "file": "harness/data/strad1_lev_scale.json",
+  "days": 906,
+  "dte1_filter": 1
+ },
+ "baseline": {
+  "trades": 730,
+  "net": 13308.84,
+  "worst_dd": -3304.36,
+  "chunks_ok": 60
+ },
+ "variants": {
+  "gapdn0": {
+   "trades": 709,
+   "net": 13606.01,
+   "worst_dd": -3304.36,
+   "chunks_ok": 60,
+   "delta": 297.17,
+   "verdict": "FRAUD (weaken improve -> un-bake/loosen candidate)"
+  },
+  "truth4": {
+   "trades": 405,
+   "net": 13556.95,
+   "worst_dd": -2996.42,
+   "chunks_ok": 60,
+   "delta": 248.11,
+   "verdict": "FRAUD (weaken improve -> un-bake/loosen candidate)"
+  },
+  "be05": {
+   "trades": 730,
+   "net": 13308.84,
+   "worst_dd": -3304.36,
+   "chunks_ok": 60,
+   "delta": 0.0,
+   "verdict": "KEEP (baked value better)"
+  },
+  "crowd2": {
+   "trades": 730,
+   "net": 13308.84,
+   "worst_dd": -3304.36,
+   "chunks_ok": 60,
+   "delta": 0.0,
+   "verdict": "KEEP (baked value better)"
+  },
+  "doji015": {
+   "trades": 730,
+   "net": 13308.84,
+   "worst_dd": -3304.36,
+   "chunks_ok": 60,
+   "delta": 0.0,
+   "verdict": "KEEP (baked value better)"
+  },
+  "csd2": {
+   "trades": 730,
+   "net": 13249.41,
+   "worst_dd": -3343.2,
+   "chunks_ok": 60,
+   "delta": -59.43,
+   "verdict": "KEEP (baked value better)"
+  },
+  "box25": {
+   "trades": 713,
+   "net": 12966.09,
+   "worst_dd": -3304.36,
+   "chunks_ok": 60,
+   "delta": -342.75,
+   "verdict": "KEEP (baked value better)"
+  },
+  "mult1": {
+   "trades": 730,
+   "net": 12201.35,
+   "worst_dd": -3304.36,
+   "chunks_ok": 60,
+   "delta": -1107.49,
+   "verdict": "KEEP (baked value better)"
+  },
+  "ign1": {
+   "trades": 750,
+   "net": 12077.08,
+   "worst_dd": -3330.19,
+   "chunks_ok": 60,
+   "delta": -1231.76,
+   "verdict": "KEEP (baked value better)"
+  },
+  "flmult1": {
+   "trades": 730,
+   "net": 11951.61,
+   "worst_dd": -3135.55,
+   "chunks_ok": 60,
+   "delta": -1357.23,
+   "verdict": "KEEP (baked value better)"
+  },
+  "fl15": {
+   "trades": 755,
+   "net": 11590.65,
+   "worst_dd": -3624.86,
+   "chunks_ok": 60,
+   "delta": -1718.19,
+   "verdict": "KEEP (baked value better)"
+  },
+  "mf2": {
+   "trades": 412,
+   "net": 10209.84,
+   "worst_dd": -3145.7,
+   "chunks_ok": 60,
+   "delta": -3099.0,
+   "verdict": "KEEP (baked value better)"
+  }
+ }
+}

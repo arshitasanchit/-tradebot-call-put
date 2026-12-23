@@ -1,0 +1,733 @@
+{
+ "stem": "aziz_day_trade",
+ "exp": 315,
+ "method": "full-element census (raster>=120k px + vector clusters>=8 prims) + 170dpi fig-page OCR + TORCH tags",
+ "universal_rule": "har element -> mantra (apply->fail->cause till core; ILAAJ alternatives) + TORCH 4-sawaal",
+ "meta": {
+  "total_pages": 75,
+  "fig_pages": 71,
+  "structures": 5,
+  "ocr_covered": 71
+ },
+ "pages": [
+  {
+   "p": 1
+  },
+  {
+   "p": 2
+  },
+  {
+   "p": 3,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "StockMarket | --COVID-19 | InterestOverTime | Search term | Search term | RelativeSearch | April2019 | August2019 | December2019 | March2020 | Figure 1.l - \"CovID-l9\" and \"stock market\" keyword | Google search trends between April 2019 and April | 2020. As you can see, there is a clear correlation. | As the stock market drop hit the news cycles, people | started searching more and more about the stock | market in Google! | 3",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 4,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "[a SPY--1 Da | 口 | 340 | COVID-19 | 330 | Bear Market | 320 | 2019BullMarket | 310 | 300 | 290 | SPY--1 Du | 280 | 270 | 260 | 2020recession | 250 | due to pandemic | 240 | 230 | 220 | 19 | 20 | FEB | MAR | APR | Figure 1.2 - Comparison between the bull market of | 2019 and the bear market of 2020, as shown by the | change in share value of 5o0 of the largest American | companies. These companies are tracked by the S&P | 500 and are traded in an Exchange-traded fund known | aS the SPDR S&P 50o ETF Trust (ticker: SPY). For | Your information, S&P refers to Standard & Poor's, | one of the companies which used to track this | information.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 5,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "\"I will recommend this book to people who ask me how to begin | day trading.\" | kem60 | ★★★★★Solidinformationfortraders | Reviewed in the United States on November 28, 2016 | Verified Purchase | I'm a very experienced day trader of over 20 years. With the coming of HFT and other changes, it has been | necessary to adjust my methodology. Scanning for stocks in play and trading unknown stocks is an approach 1 | have resisted for my entire career but I think I have to go there now.I won't do it without a solid method/plan | and a hard set of rules. I'm not too proud to look at a \"beginner\" book to figure out how to do this. This book is | exceptional. It gave me what I wanted and I will build on the information using what I already know. The author | is an engineer and being of a methodical/mechanical mindset myself, I was happy with the way he laid it all out. | There is also good informat",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 6,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Social Distancing Guidelines | COVID-19 | 6ft | Peoplewhothinkthestockmarket | istheretomakeyourichovernight | 3,000 ft | Figure 1.4- | Images  of a social distancing | guidelinerelated to CovID-19( | (to protect your | health), and a social distancing guideline related | to those who want to make you rich overnight via | the stock market (to protect your wealth). (For my | non-American friends, 6 feet is about 1.8 meters, | and 3,000 feet is about 900 meters.)",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 7,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " MOH--5 Minute  | Signal:MoHsoldoffheavilybelowVwAP | -51.60 | 51.40 | -51.20 | Stoploss at$50.40 | -51.00 | Entry:sell short at$50.00 | -50.80 | -50.60 | Minute | VWAP | 50.40 | Risk: $0.40 | 50.20 | -50.00 | -49.80 | -49.60 | Reward:$1.20 | 49.40 | 49.20 | 49.00 | 48.80 | -48.60 | Profit target: daily level at $48.82 | -48.40 | 2/16 | 09:30 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | 2/16/2017 09:20 Hi: 49.48 Lo: 48.69 O: 48.85 C: 49.02 V: 177,451 VWAP:49.454 | Figure | Screenshot of my | trade on MOH on | February 16, 2017 showing my entry, exit and stop | loss. As you can see, the profit-to-loss ratio is | 3 to 1.",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 8,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " MOH--5 Minute  | -51.60 | -51.40 | Entry:sellshortat$49.60 | -51.20 | -51.00 | Stoplossat$50.20 | -50.80 | 5 Minute | -50.60 | VWAP | -50.40 | -50.20 | Risk:$0.60 | -50.00 | -49.80 | -49.60 | -49.40 | 49.20 | Reward:$0.80 | 49.00 | 48.80 | -48.60 | Profittarget:dailylevelat$48.82 | 48.40 | 2/16 | 09:30 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | 2/16/2017 09:20 Hi: 49.48 Lo: 48.69 O: 48.85 C: 49.02 V: 177,451 VWAP:49.454 | Figure 3.2 - Screenshot of MoH on February 16,2017. | This is the example of a bad risk/reward. As you | can see, the profit-to-loss ratio is less than 2 to | 1and  is not tradeable. You have missed the | opportunity. | 8",
+   "torch_tags": [
+    "loss_kam"
+   ]
+  },
+  {
+   "p": 9,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "nl FB--1 Day | 182 | NOV | DEC | FEB | 48.8M | Volume(BA | 36.6M | 24.4M | 12.2M | Figure 4.1 - FB daily chart for winter 2020. Days | thatFBhadasignificantrelativevolume | are | marked. Those days were suitable for day trading | FB.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 10
+  },
+  {
+   "p": 11,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Gappers Watch List (Pre-Market Movers): 9:00:00 - 9:04:59 6/01/2020 | 口 | × |  Symbol | Price | Vol | Chg | Chg | Flt | Avg | Close | True | Shrt Flt | ($) | Today | Close | (Shr) | (%) | Sector | SPCE | 18.27 | 1.15M | 1.23 | 7.2 | 175M | 1.30 | 55.79 | Other Services (except Public Administration) | GAN | 23.00 | 171,397 | 1.11 | 5.1 | 57.5M | 1.77 |  0.72Professonal. Scientic, and Technical Services  | CRWD | 90.65 | 118.055 | 2.84 | 3.2 | 113M | 4.45 |  3.19Manufacturing | MT | 121,941 | 0.31 | 3.2 | 1.01B | 0.65 | Manufacturng | GPS | 9.16 | 140,952 | 0.26 | 2.9 | 205M | 0.86 |  21.18Retail Trade | WZ | 183.77 | 172,576 | 4.29 | 2.4 | 155M | 10.07 | 6.22ProfessonalScienticandTechnical Servics | LUV | 32.78 | 437,858 | 0.68 | 2.1 | 507M | 2.07 | 4.25 | Transportation and Warehousing | BYND | 131.00 | 166,490 | 2.71 | 2.1 | 57.3M | 10.31 | 11.64Manufactuing | AAL | 10.72 | 1.23M | 0.2",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 12,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "History: Intraday BullFlag Momentum Scalping Strategy | 口 | × | Time | Symbol | Price | Vol | Rel | Flt | Val5 | (S) | Today | (Shr) | Min | Strategy Name | Vol | Medium-Float Bull Flag | 3:49:26PM8/29 | NIHD | 2.73 | 1.30M | 3.18 | 92.4M | 1.321 | Momentum | Medium-Float Bull Flag | 3:49:01 PM 8/29 | LNTH | 9.70 | 1.44M | 6.25 | 11.3M917.2 | Momentum | 9.67 | Medium-Float Bull Flag | 3:48:53PM8/29 | LNTH | 1.44M | 6.24 | 11.3M | 1.005 | Momentum | Medium-Float Bull Flag | 3:48:18PM8/29 | NIHD | 2.69 | 1.27M | 3.15 | 92.4M | 1.078 | Momentum | Medium-Float Bull Flag | 3:46:51PM8/29 | NIHD | 2.67 | 1.24M | 3.11 | 92.4M | 864.5 | Momentum | 9.66 | Medium-Float Bull Flag | 3:46:32PM8/29 | LNTH | 1.40M | 6.10 | 11.3M764.6 | Momentum | Medium-Float Bull Flag | 3:45:54 PM 8/29 | CSTM | 6.10 | 2.28M | 3.33 | 70.0M | 1,720 | Momentum | Medium-Float Bull Flag | 3:45:27PM8/29 | LNTH | 9.58 | 1.38M",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 13,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "A | History: Bottom Reversal | 口 | A | History: | Top Reversal | 口 | X | Tme | Symbol | Price | Vol | Consec | Rel | Avg | 5Min | Time | Symbol | Price | Consec | Re | Avg | True | 5Min | ($) | Today | Cnds | Vol | RSI(O | ($) | Today | Cnds | Vol | True | RSI(D | 3:51:29 PM | ZG | 34.80 | 648K | 4 | 1.12 | 1.13 | 23.8 | 2:36:54 PM | DATA | 62.00 | 6.17M | 4 | 7.76 | 1.49 | 53.2 | 3:49:21PM | TRI | 41.54 | 733K | 1.25 | 0.48 | 20.7 | 2:27:42PM | SGEN | 47.83 | 535K | 4 | 1.50 | 1.20 | 57.1 | 3:48:13 PM | TRI | 41.55 | 718K | 1.23 | 0.48 | 21.9 | 2:27:35 PM | FISV | 104.19 | 711K | 1.42 | 1.63 | 67.9 | 3:45:45 PM | TRI | 41.56 | 700K | 1.22 | 0.48 | 22.8 | 2:27:35 PM | FISV | 104.19 | 711K | 1.42 | 1.63 | 67.9 | 3:38:37 PM | MCHI | 46.86 | 909K | 1.07 | 0.51 | 18.1 | 2:10:03 PM | DD | 70.422.74M | 2.23 | 0.90 | 73.1 | 3:37:28 PM | MCHI | 46.87 | 885K | 1.05 | 0.51 | 18.6 | 1:46:26 PM | PV",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 14,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      24.0,
+      121.0,
+      392.9,
+      199.8
+     ],
+     "n_prims": 15,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      24.0,
+      210.0,
+      392.7,
+      268.1
+     ],
+     "n_prims": 10,
+     "type": "figure_small"
+    },
+    {
+     "bbox": [
+      24.0,
+      278.3,
+      392.7,
+      342.5
+     ],
+     "n_prims": 9,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Broker | Trading | PDT | Based In | Platform | Restriction | Interactive | TWS | or | DAS | Yes | USA | Brokers | Pro | Lightspeed | Lightspeed | Yes | USA /// Lightspeed | Lightspeed | Yes | USA | Trader | TD | thinkorswim | Yes | USA | Ameritrade | (TOS) | Alliance | DAS Pro | No | Jamaica /// Alliance | DASPro | No | Jamaica | Trader | CMEG | DAS Pro | No | Trinidad and | Tobago",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 15,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "UNH | 157.38 -- 157.43 | UnitedHealth Group Incorporated Comm.. | 口 | 回 | X | UNH | 160.67 - 156.23 | PCL160.73 | N | Last 157.4145 | 3.315 (-2.1%) | Vol2,424,371 | Lv1157.38 | 157.43 | VWAP: 157.45 | S | MMID | BID | SIZE | MMID | ASK | SIZE | NYSE | 157.38 | 2 | NYSE | 157.43 | 2 | NASD | 157.38 | 2 | ACB | 157.45 | BATS | 157.38 | 2 | ARCA | 157.45 | NSDQ | 157.38 | 2 | BYX | 157.46 | ACB | 157.38 | 1 | NSDQ | 157.47 | EDGX | 157.38 | 1 | NASD | 157.47 | ARCA | 157.38 | 1 | EDGX | 157.48 | 2 | IEX | 157.37 | NSDQ | 157.48 | 0 | NSDQ | 157.36 | 2 | ACB | 157.49 | NSDQ | 157.35 | NSDQ | 157.49 | 0 | ACB | 157.35 | ACB | 157.50 | 1 | ACB | 157.34 | 2 | NSDQ | 157.51 | 1 | NSDQ | 157.34 | NSDQ | 157.52 | 2 | ACB | 157.33 | ACB | 157.53 | NSDQ | 157.32 | BATS | 157.53 | MontageAINETAARCA | Figure | 5.1 | Example | of | a | Nasdaq | Level2for | UnitedHealth Group Inc.(ticker:UNH) in the mid",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 16,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "bcsx-5Minute | -45.60 | 45.49 | 45.40 | Adailylevelidentifiedbyme | 45.20 | 45.00 | Previousdayclose | 9EMA | 44.80 | 20EMA | -44.60 | -44.40 | 50SMA | 44.22 | -44.00 | VWAP | -43.80 | -43.60 | -43.40 | 1/19 | 12:30 | 13:00 | 13:30 | 14:00 | 14:30 | 15:00 | 15:30 | 1.9M | Volume | 1.5M | 1.0M | 501.0K | 1/19/2017 | Figure 5.2- Screenshot of the type of chart I use | with myindicators marked on it.Only 2ooSMA is | notshownbecauseit wasmovingoutsideof the | zoomed price range. | 16",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 17,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " TEVA  34.76 -- 34.77  Teva Pharmaceutical Industries Limited American Deposita.. | 口 | X | TEVA | 35.95 - 34.75 |  PCL 37.04 | N | Last 34.765 | 2.275 (-6.1%) | Vol 11,264,049 | Lv134.76 | 34.77 | VWAP: 35.248 | S | MMID | BID | SIZE | MMID | ASK | SIZE | ACB | 34.76 | 2 | ARCA | 34.77 | 4 | ARCA | 34.76 | 2 | ACB | 34.77 | 4 | EDGX | 34.76 | 2 | BATS | 34.77 | 3 | NYSE | 34.76 | 1 | ACB | 34.78 | 5 | BATS | 34.76 | 1 | NASD | 34.78 | 1 | NSDQ | 34.76 | 0 | NYSE | 34.78 | 1 | ACB | 34.75 | 79 | NSDQ | 34.78 | 1 | NSDQ | 34.75 | 10 | NSDQ | 34.79 | 5 | NASD | 34.75 | 10 | BYX | 34.79 | 3 | NQBX | 34.75 | 1 | PSX | 34.79 | 3 | SMRT | 34.75 | EDGX | 34.79 | 2 | ACB | 34.74 | 2 | EDGA | 34.79 | 2 | SMRT | 34.74 | NQBX | 34.79 | 1 | 1 | Montage<INETAARCA/ | Accept Buy 10 TEVA 34.75 -SMRT--10: 49:45- | □ NR  | 100 | 会 | P | 34.75 | 会 | TMP | 口 | PO | SMRTLPref | DAY+ | ANY | CAP | SHRT | CXL ",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 18,
+   "raster": 0,
+   "structures": [
+    {
+     "bbox": [
+      24.0,
+      78.6,
+      311.7,
+      564.9
+     ],
+     "n_prims": 108,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "platform | can | be | found | on | our | W | www.BearBullTraders.com | Chart View | Hotkey | 1 MIN CHART | F1 | 5 MIN CHART | F2 | DAILY | CHART | F4 | WEEKLYCHART | F5 | MONTHLYCHART | F6 | Buying Long | Buy 400 shares at limit Ask+0.05 | Alt+1 | Buy 200 shares at limit Ask+0.05 | Alt+Q | Buy 100 shares at limit Ask+0.05 | Alt+A | Sell 1/2 position at limit Bid-0.05 | Alt+2 | Sell full position at limit Bid-0.05 | Alt+3 | Selling Short | Short 400 shares at limit Bid-0.05 | Alt+4 | Short SSR 400 shares at limit Ask | Alt+5 | Short 200 shares at limit Bid-0.05 | Alt+R | Short SSR 200 shares at limit Ask | Alt+T | Short 100 shares at limit Bid-0.05 | Alt+F | Short SSR 100 shares at limit Ask | Alt+G | Buy to cover 1/2 position at limit | Alt+6 | Ask+0.05 | Buy to cover full position at limit | Alt+7 | Ask+0.05",
+   "torch_tags": [
+    "protect"
+   ]
+  },
+  {
+   "p": 19,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "JbiH | High | Close | Open | Open | Close | Low | Low | 中口 | Figure 6.1 - Candlestick examples. | 19",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 20,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "中口 | Figure 6.2 - Bullish candles. | 20",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 21,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "GUST--5Minute | Averybullishcandlestick.Itmeans | .20 | thatbuyersaremorepowerful | &.10 | &.00 | thansellersandareincontrolof | 7.00 | thepriceaction | 7.40 | 7.30 | 0E:60 | 5250 | 4 | 11:15 | 6/24/2016 | Figure 6.3-A series of bullish candles shows that | bulls (buyers) are in control of the price. | 21",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 22,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Figure 6.4 - Bearish candles. | 22",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 23,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "MLDUS | 10.90 | 10.92 | 10.88 | 10.84 | 10.86 | 10.82 | 10.80 | 10.78 | 10.76 | 10.74 | 10.72 | 10.70 | 10.86 | 10.86 | 105 | 10.62 | 10.60 | 10.58 | 10.56 | 10.54 | 10.52 | 10.50 | 10.48 | 1046 | 10.44 | 10.42 | 10.40 | 10.38 | 10.36 | 01- | 10.32 | 15:50 | 15:55 | 733.6K | 550.2K | 366.8K | -183.4K | /22/2016 | Figure 6.5 -A series of bearish candles shows that | bears (sellers)are in control of the price. | 23",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 24,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "The bulls tried to push | the priceup but they | didn't manage to hold | a significant high. | Thebearstriedtopush | thepricedownbutthey | didn'tmanagetoholda | significantlow. | Figure 6.6 - Buying and selling pressure definition | onspinningtop candlestick. | 24",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 25,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Bullish | Bearish | spinning | spinning | top | top | Bearishreversal | Bullishreversal | Figure 6.7- Formation of spinning top candlesticks | for reversaltrends. | 25",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 26,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Doji | indecision | Buyers tried to push the price up, | Sellerstriedtopushthepricedown, | but did not managetohold it | but did not manage tohold it | Shooting Star Doji | Hammer Doji | Indecision,Sellersmaytakecontrol | Indecision,Buyersmaytakecontrol | Figure 6.8- Examples of Doji candlesticks. | BearsinControl! | BullsinControl! | Sellerspushthepricelower. | Buyerspushthepricehigher. | Hammer Doji | Indecisivebattle | Figure 6.9 | BottomReversalStrategywith | an | indecision hammer candlestick formed as asign of | entry. | 26",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 27,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Shooting Star Doji | Indecisivebattle | BullsinControl! | BearsinControl! | Buyerspushthepricehigher. | Sellerspushthepricelower. | Figure 6.10-Top Reversal Strategy with an | indecision shooting star candlestick formed as a | sign of entry. | 27",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 28,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " OPTT--5Minute | SoldallwhenOPTTmadeanewlowon5-minchart | 12 | 11.5 | OPTT-5M | 10 | B | 9.5 | BuybetweenBand C | -8.5 | Support,Stop Loss | 8.10 | A | Volume!! | 7/22 | 10:00 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 583.9K | 291.9K | 49.0K | 7/22/2016 12:45 Hi: 10.671Lo: 10.45 O:10.54 C:10.55 V: 44,832 | Figure 7.1- Example of an ABCD Pattern. | 28",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 29,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "odsPU-5Minute | 9.79 | -9.5 | 1-9.25 | -9 | - 8.75 | -8.5 | Cte | - 8.25 | -8 | - 7.75 | - 7.5 | - 7.25 | -7 | - 6.75 | -6.5 | A | - 6.25 | Volume! | -6 | 8/29 | 10:15 | 11:00 | 12:00 | 13:00 | 14:00 | -436.6K | 218.3K | 74.1K | 8/29/2016 | Figure 7.2- Example of ABCD Pattern and abcd | pattern. | 29",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 30,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "tinlPCG-1Minute | 9.45 | 9.4 | 9.35 | 9.25 | PCG--1 Nhute | 9.2 | 9.15 | 9.1 | 9.05 | -9 | 8.95 | -8.9 | VWAP | 8.85 | 8.8 | -8.75 | -8.7 | 4/8 | 09:35 | 09:45 | 10:00 | 10:15 | 10:30 | 141.6K | 106.2K | 70.8K | Figure 7.3 - Example of an ABCD Pattern trade on | PCG on April 8, 2020. What should be the entry | price, time of entry, and stop loss price? Email | youranswertoandrew@bearbulltraders.comorto | Aimanataiman@bearbulltraders.com | 30",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "direction"
+   ]
+  },
+  {
+   "p": 31,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " AL--5 Minute | 17.4 | 217.17 | 17. | 16.8 | AAL--5Minute | 16.6 | 16.4 | 16.2 | 16. | 15.8 | 15.6 | VWAP | 15.4 | 15.2 | 15 | 14.8 | 6/15 | 09:0509:30 | 10:00 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:25 | 5.0M | 3.7M | 2.5M | 1.4M | Figure7.4-Exampleof ABCDPatterns onAALon | June15，2020. | 31",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 32,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "06 | LST--5Minute | Consolidationperiod(flag) | Abullishcandlestick(pole) | 09:45 | 0:45 | 6/24/2016 | Figure 7.5- Example of Bull Flag formation with | oneconsolidationperiod. | 32",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 33,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "- 4.08 | - 4.06 | - 4.04 | pole | - 4.02 | - 4 | -3.98 | -3.96 | 2ndflag | 3.92 | -3.90 | pole | -3.88 | -3.86 | 1stconsolidation (flag) | 3.84 | -3.82 | -3.80 | -3.78 | -3.76 | -3.74 | 8/30 | 12:30 | 12:35 | 12:40 | 12:45 | 12:50 | 12:55 | 13:00 | 13:05 | -615.6K | -307.8K | 70.3K | 8/30/2016 | Figure 7.6- Example of Bull Flag formation with | twoconsolidation periodson RIGL. | 33",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 34,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "MHistory: Intraday BullFlag Momentum Scalping Strategy | 口 | × | Time | Symbol | Price | Vol | Rel | Flt | Vol5 |  Strategy Name | (均) | Today | Vol | (Shr) | Min | 12:45:00 PM | CELP | 8.68 | 53.491 | 2.70 | 4.26M | 4,059 | Strong Low-Float Bull Flag Momentum | 12:38:51 PM | RESN | 5.66 | 88.841 | 3.78 | 5.63M | 2,168 | Strong Low-Float Bull Flag Momentum | 12:36:15 PM | RIGL | 3.94 | 42.49M | 120.83 | 89.1M | 4.111 | Medium-Foat Bull Flag Momentum  | 12:34:59 PM | ITEK | 7.16 | 659.979 | 7.18 | 13.2M | 19.3K | Medium-Float Bull Flag Momentum | 12:31:52 PM | RIGL | 3.91 | 41.87M | 120.97 | 89.1M | 3.994 | Medium-Float Bull Flag Momentum | 12:29:30 PM | KPTI | 9.42 | 1.47M | 3.93M | 1.450 | Low-Foat Bull Flag Momentum | 12:29:30 PM | KPTI | 9.39 | 1.47M | 22.72 | 3.93M | 1.445 | Low-Foat Bull Flag Momentum | 12:12:37 PM | AMID | 12.08 | 2.62M | 28.09 | 20.7M | 55.5K | +$10 Strong Bul Hla",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 35,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "-4.08 | Exit | - 4.06 | -4.04 | - 4.02 | -4 | -3.98 | -3.96 | Buy | -3.92 | -3.90 | Stoploss | -3.88 | -3.86 | 3.84 | -3.82 | -3.80 | Volume! | -3.78 | - 3.76 | -3.74 | 8/30 | 12:30 | 12:35 | 12:40 | 12:45 | 12:50 | 12:55 | 13:00 | 13:05 | -615.6K | -307.8K | 70.3K | 8/30/2016 | Figure 7.8 - Entry， stop and exit of a Bull Flag | Strategy on RIGL. | 35",
+   "torch_tags": [
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 36,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " OPTT-2Minute | 2ndconsolidationperiod | 6.5 | -5.5 | 3rdbullishcandlestick | -5 | 2ndbullishcandlestick | - 4.5 | 1stconsolidationperiod (flag) | - 4 | -3.5 | 1stbullishcandlestick(pole) | -3 | - 2.5 | -2 | Volume! | Volume! | -1.5 | 6/1 | 09:40 | 09:50 | 10:00 | 10:10 | 10:20 | 399.1K | 175.6K | 0 | 6/01/2016 | Figure 7.9-Screenshot showing three consolidation | periods in OPTT.Note the volume increases after | eachconsolidationperiod. | 36",
+   "torch_tags": [
+    "direction",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 37,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "OO EBS-5 Minute | - 28.70 | -28.60 | -28.50 | -28.40 | -28.30 | EBS--5Minute | -28.20 | -28.10 | -28.00 | -27.90 | -27.80 | Anindecisioncandle | -27.70 | ata support level | -27.60 | showsthatthetrend | -27.50 | might soon change | -27.40 | -27.30 | -27.20 | 6/27 | 10:45 | 11:00 | 11:15 | 11:30 | 11:45 | 12:00 | 42.3K | -21.2K | -8.8K | 0 | 6/27/2016 | Figure | 7.10-ExampleofaReversal | Strategy | on | EBS.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 38,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "ShootingStarDoji | Indecisivebattle | BullsinControl! | BearsinControl! | Buyerspush thepricehigher. | Sellerspushthepricelower. | Figure7.11 | -TopReversalStrategywithan | indecision shooting star candlestick formed as a | sign of entry. | BearsinControl! | BullsinControl! | Sellers push the price lower. | Buyerspushthepricehigher. | HammerDoji | Indecisivebattle | Figure | 7.12 | BottomReversalStrategywith | an | indecision hammer candlestick formed as a sign of | entry. | 38",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 39,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "G EBS--5 Minute | 28.70 | 28.60 | Resistancelevelof$28.00 | 28.50 | can be profit target. | 28.40 | 28.30 | EBS--5 Minute | 28.20 | 28.10 | 28.00 | 27.90 | An indecision candle | -27.80 | ata support level | Daily support | 27.70 | shows that the trend | 27.60 | level of $27.36 | might soon change. | 27.50 | 27.36 | 27.20 | 6/27 | 10:45 | 11:00 | 11:15 | 11:30 | 11:45 | 12:00 | 42.3K | 21.2K | 8.8K | 6/27/2016 10:50 Hi: 27 15/16 Lo: 27.76 O: 27.91 C: 27.8179 V: 9,849 | Figure 7.13 - Example of a Bottom Reversal Strategy | on EBS. | 39",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 40,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " ALR--5 Minute | 口 | -41.40 | VwAPcanbetheprofit | 41.35 | 41.30 | target | -41.25 | 41.20 | 41.15 | 41.10 | 41.05 | 41.00 | 40.95 | Daily level | 40.90 | of$40.67 | 40.85 | 40.80 | 40.75 | 40.67 | Abullishcandlestick | 40.60 | 6/27 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:00 | 13:30 | 29.8K | Volumeisthehighest | athereversalpoint | 22.4K | 14.9K | 7.5K | 1.3K | 6/27/2016 | Figure 7.14 - Example of a Bottom Reversal Strategy | onALR. | 40",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 41,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "History: Bottom Reversal (m.. | 口 | × | :onsec | Price | Avg | Symbol | Time | Flt (Shr) | Vol10 | Rel | Cndls | (s) | True | Min | Vol | GWRE | 10:57 | 57.49 | 72.45M | 1.50 | 48.7 | 2.35 | PHG | 10:57 | 23.04 | 912.49M | 0.66 | 163.9 | 3.18 | BXP | 10:57 | 10 | 125.53 | 152.55M | 1.91 | 82.6 | 1.68 | ALR | 10:57 | 40.70 | 82.21M | 0.77 | 142.9 | 1.21 | BOFI | 10:57 | 15.51 | 57.57M | 0.65 | 105.6 | 1.63 | IMAX | 10:57 | 27.62 | 58.75M | 0.90 | 77.6 | 1.02 | DIS | 10:57 | 94.19 | 1.49B | 1.41 | 141.8 | 1.45 | COP | 10:57 | 10 | 41.29 | 1.24B | 1.47 | 84.4 | 1.65 | YELP | 10:57 | 26.57 | 54.92M | 1.09 | 138.0 | 1.61 | P | 10:57 | 4 | 11.25 | 188.46M | 0.48 | 245.0 | 1.23 | UHS | 10:57 | -11 | 129.57 | 87.99M | 2.75 | 99.0 | 1.29 | AYI | 10:57 | 234.47 | 43.02M | 5.03 | 172.2 | 1.73 | RNG | 10:57 | 19.04 | 56.45M | 0.60 | 60.7 | 1.98 | YNDX | 10:57 | 10 | 19.78 | 264.00M | 0.81 | 496.1 | ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 42,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "History: V5 Top Reversal | 口 | Symbol  | Time | Consec | Price | Flt | Avg | Vol | Vol | Rel | Cnds | ($) | (Shr) | True | 15 | Today | Vol | KEX | 10:18 | 68.52 | 52.5M | 1.66 | 94.15 | 58.955 | 1.11 | KEX | 10:18 | 68.51 | 52.5M | 1.66 | 93.65 | 58,855 | 1.11 | BBBY | 10:18 | 44.60 | 149M | 1.18 | 1.1K | 5.28M | 21.60 | BBBY | 10:18 | 44.58 | 149M | 1.18 | 1.1K | 5.28M | 21.59 | 10:18 | 44.57 | 149M | 1.18 | 1.1K | 5.28M | 21.59 | BBBY | 10:18 | 44.56 | 149M | 1.18 | 1.1K | 5.28M | 21.59 | BBBY | 10:18 | 44.55 | 149M | 1.18 | 1.1K | 5.27M | 21.59 | BBBY | 10:18 | 44.55 | 149M | 1.18 | 1.1K | 5.27M | 21.59 | BBBY | 10:18 | 44.53 | 149M | 1.18 | 1.1K | 5.27M | 21.58 | BBBY | 10:18 | 44.51 | 149M | 1.18 | 1.1K | 5.27M | 21.58 | BBBY | 10:18 | 44.50 | 149M | 1.18 | 1.1K | 5.27M | 21.57 | BBBY | 10:18 | 44.49 | 149M | 1.18 | 1.1K | 5.27M | 21.57 | THC | 10:17 | 29.04 | 79.8M | 0.95 | 139 | ",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 43,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " BB--5 Minute | ADojicandlesticknearasupportlevel | Stoplosslevel | -44.75 | 44.40 | Shortsellat$44.10 | 44 | -43.75 | 43.5 | -43.25 | 43 | -42.75 | 42.5 | Profittarget:VwAP | -42.25 | 42 | -41.75 | 41.5 | -41.25 | -41 | 6/23 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | 11:00 | 806.6K | 403.3K | 103.2K | 6/23/2016 | Figure 7.17-Example of a TopReversal Strategy on | BBBY. | 43",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 44,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " NUGT--1 Minute | -101 | 100.5 | NUGTI | 100 | Myexit:When9EMA-99.5 | supportbreaks. | -99 | 98.5 | Myentry:Confirmationof | 9EMAasasupportline. | 86 | 6/14 | 15:05 | 15:10 | 15:15 | 15:20 | 15:25 | 21.8K | 10.9K | 6.8K | 0 | 6/14/2016 14:57Hi:99.1384Lo:98.8401O: 98.89 C: 99V:12,020 AVG:98.529 | Figure7.18-ExampleofalongMovingAverageTrend | Strategy on NUGT on a 1-minute chart.",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 45,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "NUGT-5Minute | Myentry:Theconfirmationof | -118 | 9EMAasaresistanceline. | - 116 | - 114 | - 112 | -110 | -108 | -106 | 104 | My exit:Whenmoving | 102 | averagesupportbreaks | -100 | 86- | 6/16 | 11:25 | 12:00 | 13:00 | 14:00 | 212.1K | 106.0K | 71.0K | 6/16/2016 | Figure 7.19 - Example of a short Moving Average | Trend Strategy on NUGT on a 5-minute chart. | 45",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 46,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "QG CELG--5 Minute  | 100.60 | 100.50 | 100.40 | 100.30 | Minute | 100.20 | 100.10 | My Exit:whenmoving | 100.00 | averagesupportbreaks. | -99.90 | 99.80 | 99.70 | MyEntry:theconfirmationof | 99.60 | 9EMA asa supportline. | -99.5 | 6/23 | 11:15 | 11:30 | 11:45 | 12:00 | 12:15 | 12:30 | 12:45 | 132.6K | 99.5K | 66.3K | 28.2K | 6/23/2016 10:50 Hi: 100.03 Lo: 99.51 O: 99.51 C: 100.02 V: 132,644 AVG:99.778 | Figure 7.20 - Example of a Moving Average Trend | Strategy on CELG. | 46",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 47,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "17.60 | 17.50 | 17.40 | 17.30 | -17.20 | EXASMinute | 17.10 | 17.00 | 16.90 | 16.80 | Exit:breakof9EMA | 16.70 | 16.60 | 16.50 | 16.40 | 16.30 | 9ExponentialMovingAverage(9EMA) | 16.20 | 16.10 | 16.00 | 15.90 | Entry:supportof9EMA | 15.80 | 15.70 | 15.60 | 7/28 | 09:35 | 10:00 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:00 | 1.4M | 683.8K | 110.5K | 7/28/2016 | Figure 7.21 - Example of a Moving Average Trend | Strategyon ExAs.",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 48,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "D0 AMAG--5Minute | Myentry:theconfirmationof | -32 | 9EMAasaresistanceline | -31 | -30 | Pricedidbreakabove9EMA,but | -29 | candlestickdidnotcloseabove9EMA | -28 | inute | - 27 | -26 | -25 | -24 | 22 | 1/9 | 10:15 | 11:00 | 12:00 | 13:00 | 13:35 | -481.3K | 104.6K | 0 | 1/09/2017 | Figure 7.22 -Exampleof a Moving Average Trend | Strategy on AMAG. | 48",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 49,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "lo UBER--1 Minute | Pricedidbreakbelow20EMA | andtrendreversed.Exit! | 26.10 | 26 | 25.9 | -25.8 | 25.7 | 25.6 | UBER-1 Mi.ute | 25.5 | 25.43 | 25.3 | 25.2 | -25.1 | 20EMA | 25 | 24.9 | 24.8 | 24.7 | VWAP | 24.6 | 24.5 | Priceheld | 24.4 | 24.3 | theVWAPand20EMA | 24.2 | 24.1 | 11:05 | 11:15 | 11:22 | 11:30 | 11:45 | 12:00 | 12:15 | 12:30 | 12:40 | 256.7K | -192.5K | 128.3K | 61.5K | Figure 7.23- Example of a Moving | gAverageTrend | Strategy on UBER on April 6， 2020. | 49",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 50,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "QO sCTY--5 Minute | 22.25 | 22.125 | $22resistancelevelformyexit | -22 | 21.875 | 21.75 | 21.625 | 21.5 | -21.375 | 21.25 | 21.125 | 21 | 20.875 | 20.75 | ConfirmationofVwAPasasupportlevel | 20.625 | $21 - good entry to buy | 20.5 | 20.375 | 6/24 | 11:00 | 12:00 | 13:00 | 14:00 | 15:00 | 16:00 | 470.4K | 352.8K | 235.2K | 117.6K | 500 | 6/24/2016 09:30 Hi: 20.8 Lo: 20.5 O: 20.6 C: 20.59 V: 432,052 VWAP:20.574 | Figure 7.24 - Example of a long VWAP Strategy on | SCTY. | 50",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 51,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " SCTY--5 Minute | ConfirmationofVwAPasaresistancelevel, | -23.75 | 23.625 | goodentrytoshortSCTYaround$23.25 | -23.5 | 23.375 | 23.25 | 23.125 | Munute | 23 | 22.875 | 22.75 | 22.625 | 22.5 | 22.375 | 22.25 | 22.125 | $22levelprofittaking | -22 | 21.875 | 21.75 | 6/22 | 11:00 | 12:00 | 13:00 | 14:00 | 15:00 | -893.2K | 446.6K | 291.0K | 6/22/2016 10:25 Hi: 23.2 Lo: 23.05 O: 23.1799 C: 23.1725 V: 438,444 VWAP:23.247 | Figure 7.25 - Example of a short VWAP Strategy on | SCTY. | 51",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 52,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " SCTY--1 Day | Price (Candle) | 1Day | Io.o .o .......!. | 3/02/2016 | 52",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 53,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "b sCTY-1 Day | Price(Candle) | Resistance | Resistance | Resistance | Support | Resistance | Support | Support | Support | Support | 13.5M | 3/02/2016 | Figure 7.26 - Example of a Support or Resistance | Strategy on SCTY daily chart. | 53",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 54,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Trade-ldeasPro | File | New | Tools | Windows | Help | Account | 17ms | TUpGappers:9:20:00-9:24:596/21/2016 | 口 | × | Price | Symbol | Gap | Gap | VolToday | Flt | Avg | (S) | True | Company | (S) | (96) | (Shr) | (Shr) | UAL | 45.00 | 1.60 | 3.7 | 63.191 | 336M | 1.53 | UNITEDCONTINE | LEN | 48.30 | 1.64 | 3.5 | 59.372 | 189M | 0.94 | LENNAR | TM | 107.60 | 1.80 | 1.7 | 51.698 | 1.36B | 1.62 | TOYOTAMOTOR | BUD | 128.53 | 2.08 | 1.6 | 99.945 | 784M | 2.52 | ANHEUSER-BUSO | BTI | 124.60 | 1.39 | 1.1 | 120.962 | 894M | 2.24 | BRITISHAMERICA | KMX | 49.05 | -1.58 | -3.1 | 265.779 | 193M | 1.53 | CARMAX | CSAL | 26.85 | -1.31 | -4.7 | 1.984.509 | 136M | 0.64 | COMMUNICAT | LEASING | WERN | 22.12 | -2.56 | -10.4 | 315.191 | 44.6M | 0.70 | WERNERENTERI | < | Figure 7.27 - My Gappers watchlist on June 21，2016 | at 9:20 a.m.showing KMX maybea Stock in Play for | that day. | 54",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 55,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "0KMX-1Day | 54 | 53.5 | -53 | 52.5 | KMX--1Day | 52 | 51.5 | -51 | 50.5 | 50 | 49.5 | 49.15 | 49 | 48.67 | 48.42 | 48 | 47.93 |  47.5 | 10 | 13 | 14 | 15 | 16 | 17 | 20 | 16 | -6.2M | 3.1M | 0 | 6/20/2016 | Figure 7.28 - KMX support or resistance lines on a | daily chart up to June 20，2016. | 55",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 56,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "00KMX-5Minute | Short1,o00sharesatthislevel. | -49.20 | 49.15 | Covered half | -49.10 | Sold all at | atnextlevel | -49.00 | next level | 48.90 | -48.80 | -48.70 | 48.67 | 48.60 | -48.50 | 48.42 | Coveredall atnextlevel | -48.40 | Sold half | -48.30 | -48.20 | -48.10 | Long1,oo0sharesabovethesupport | -48.00 | 47.93 | -47.90 | - 47.80 | 6/21 | 11:00 | 12:00 | 13:00 | 14:00 | 14:45 | -353.9K | -176.9K | -65.5K | 6/21/2016 | Figure 7.29-Example of a Support or Resistance | Strategy on KMX on a 5-minute chart with my trades | for that day marked. | 56",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 57,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " MNK--5 Minute | Price was belowVwAPfor | - 48.80 | 15min after the Open | - 48.60 | - 48.40 | 48.20 | 48.00 | 47.80 | - 47.60 | - 47.40 | - 47.20 | $46.52closepriceforJan18,2017 | -47.00 | -46.80 | -46.60 | -46.52 | Volume! | -46.40 | -46.20 | 1/19 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | 11:00 | -407.6K | -203.8K | -50.6K | 1/19/2017 | Figure7.30-Exampleof ashortsellRed-to-Green | StrategyonMNK.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 58,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "CUDA-5Minute | 26.00 | Open at Jan 10,2017 | Profit target$23.81 | 25.80 | Previous day close price |  25.60 | (Jan09,2017) | 25.40 | PricewasbelowVwAPfor | Minute | 25.20 | 10 min after the Open | -25.00 |  24.80 | - 24.60 | 24.40 | 24.20 | 24 | 23.81 | 23.60 | 1/10 | 10:00 | 11:00 | 12:00 | 13:00 | 14:00 | 15:00 | 383.4K | Volume! | 287.6K | 191.7K | 95.9K | 21.7K | 1/10/2017 | Figure | 7.31 | ExampleofashortRed-to-Green | StrategyonCuDA. | Pre-Market Movers up or down S1: 9:00:00 - 9:04:59 3/09/2017 | 口 | × | Symbol | CS | Float | Sector | ELF | 30.30 | 186.010 | 5.00 | 19.8 | 3.556.310 | 0.90 | 7.49Retail Trade | HZN | 14.00 | 59.961 | -3.02 | -17.7 | 18.08M | 0.58 | 6.54Manufacturing | TLRD | 16.70 | 437,617 | -6.67 | -28.5 | 48.34M | 0.91 | Retail Trade | Figure 7.32 - My Gappers watchlist on March 9, 2017 | at 9 a.m.showing ELF may be a Stock in Play for | that day. | 58",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 59,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " ELF-5Minute | Market 0pen at 9:30 a.m. | - 31.20 | -30.80 | 5-min OpeningRange | -30.60 | - 30.40 | ute | -30.20 | Thebreakout!Iwentshort | -30.00 | VWAP | 0967- | -29.20 | 29 | 28.80 | 28.62 | Dailylevelof$28.62 | -28.40 | 6/E | 09:30 | 10:00 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:00 | - 440.7K | -220.3K | 12.5K | 3/09/2017 | Figure 7.33-Example of the ORB StrategYon ELF 5- | minute chart. | Pre-Market Movers up or down $1: 9:00:00 - 9:04:59 2/15/2017 | 口 | × |  Symbol  | T | Float | rI ISFloat | Sector | SODA | 50.70 | 107,445 | 3.35 | 7.1 | 20.93M | 1.04 |  5.78Manufacturing | PG | 89.44 | 449.389 | 1.58 | 1.8 | 2.56B | 0.79 | 1.37Manufacturing | AIG | 63.10 | 552,600 | -3.79 | -5.7 | 1.03B | 0.81 | 1.45Finance and Insurance | FOSL | 18.71 | 702,161 | -4.16 | -18.2 | 33.89M | 1.1135.88Wholesale Trade | Figure 7.34 - My Gappers watchlist on February 15, | 2017 at 9 a.m.showing P",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 60,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "OPG-5Minute | Daily level of $91.01 | 0716- | -91.10 | 91.01 | Anew5-minlow | - 90.90 | - 90.80 | - 90.70 | - 90.60 | 90.50 | - 90.40 | 90.30 | Thebreakout!Iwentlong | VWAP | - 90.20 | - 90.10 | -90.00 | 5-min Opening Range | 0668- | - 89.80 | - 89.70 | - 89.60 | Market0penat9:30a.m. | -89.5 | 89.40 | 2/15 | 9:30 | 10:00 | 10:30 | 11:00 | 11:30 | 11:50 | -2.6M | 1.3M | 165.5K | 2/15/2017 | Figure 7.35 - Example of the ORB Strategy on PG 5- | minutechart. | 60",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 61,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Ile CL--1 Minute | CCL--1 Minute | 24.38 | -24.25 | 24.13 | 24 | 1-min | 23.88 | 23.75 | 23.63 | Opening | 23.5 | 23.38 | Range | 23.25 | 23.13 | 23 | 22.88 | The breakout! | 22.75 | 22.63 | Short at $23.10 | 22.5 | 22.38 | 22.25 | coveredat$22.50! | 22.13 | -22 | 21.88 | 6/9 | 08:50 | 09:00 | 09:15 | 09:30 | 09:45 | 10:00 | 2.9M | MarketOpen | 2.2M | at 9:30 a.m. | 1.4M | 721.6K | Figure 7.36 - Example of the 1-minute ORB Strategy | onthe1-minutechartofCCLforJune9，2020. | 61",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 62,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "laAMD--1Minute | AMD--1 Minute | 55 | 54.8 | 54.6 | 54.4 | 54.2 | 54 | 53.8 | 53.67 | 53.4 | 1-min | 53.2 | Opening | 53 | AlsoABCD | 52.8 | Range | Pattern! | 52.6 | Breakup | 52.4 | 52.2 | 69 09:25 | 09:30 | 09:35 | 09:40 | 09:45 | 887.0K | 717.2K | 443.5K | 221.8K | Figure 7.37 - Example of the 1-minute ORB Strategy | onthe 1-minute chart of AMDfor June 9，2020. | 62",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 63,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": " AMD--5 Minute | -56.75 | AMD--5Minute | 56.5 | -56.25 | +-56 | 55.75 | -55.5 | 55.25 | 55 | -54.75 | 54.5 | 54.25 | 54 | 53.69 | 53.5 | 53.25 | —5-minOpeningRangeBreakup | 53 | 口中 | 52.75 | 52.5 | 52.25 | -52 | 679 | 09:30 | 10:00 | 10:30 | 11:00 | 11:30 | 12:00 | 12:30 | 13:00 | 13:30 | 3.2M | 2.4M | 1.6M | Figure 7.38 - Example of the 5-minute ORB Strategy | onthe5-minutechartof AMDforJune9，2020. | 63",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 64,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Up Gappers: 9:15:00 - 9:19:59 6/02/2016 | 口 | × |  Symbol  | Price | Gap | Gap | Vol | Flt | Avg | Avg | Today | True |  Company Name  | ($) | (S) | (%) | (Shr) | Vol | SRPT | 18.30 | -3.11 | -14.5 | 77.117 | 36.0M | 1.86 | 9.48M|SAREPTA THERAPEUTICS | XX | 32.58 | 1.53 | 4.9 | 60,106 | 39.2M | 2.25 | 609K CONCORDIA HEALTH CARE | BOX | 11.75 | -1.06 | -8.3 | 135,063 | 42.4M | 0.33 | 1.15MBOXINC | QLIK | 30.25 | 1.28 | 4.4 | 1.22M | 86.6M | 1.06 | 2.17M QLIK TECHNOLOGIES | CIEN | 19.56 | 1.80 | 10.1 | 536.084 | 134M | 0.46 | 2.73M CIENA CORP | ORCL | 39.03 | -1.23 | -3.1 | 97,831 | 3.03B | 0.539.12MORACLE CORP | Figure 8.1- My watchlist at 6:15 a.m.(9:15 a.m. | New York time)- SRPT is on my watchlist. | (1)Observation:Buyers cannot | 20.10 | 20.20 | pushthepriceaboveVwAP. | 20.00 | 19.90 | Sellers are in control. | 19.00 | 19.70 | 19.60 | 19.50 | 19.40 | 19.30 | SRPT--5 Minute | -19.10 | ",
+   "torch_tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 65,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Closed Positions P&L | 口 | X | Symb | Realized | Type | Company Name | SRPT | 650.00 | Short | Sarepta Therapeutics, | Summary | 650.00 | Market Clock | 回 | X | 06/02/1609:41:58 | Default | Figure 8.3 - My profit on June 2，2016 (only twelve | minutes into my trading day). |  Gappers Watch List (Pre-Market Movers): 9:00:00 - 9:04:59 6/12/2020 | 口 | Symbol | Price | Val | Chg | Chg | Flt | Avg | Today | 141145 | Close | Sector | ($) | Close | (Shr) | True | (%) | SPR | 28.69 | 182,946 | 2.52 | 9.6 | 104M | 3.24 | 8.37Manufacturing | AMC | 5.66 | 109,955 | 0.49 | 9.5 | 52.5M | 0.69 | Infomation | CLDX | 9.58 | 868,551 | 0.83 | 9.4 | 17.6M | 0.83 | 1.59Manufacturng | M | 7.34 | 1.38M | 0.58 | 8.6 | 0.98 | Retal Trade | MGM | 19.33 | 555,554 | 1.49 | 8.4 | 469M | 1.77 | 8.16Accommodation and Food Services | APA | 13.85 | 159,774 | 1.06 | 8.3 | 376M | 1.42 | Mining, Quanying, and Ol and Gas Ex",
+   "torch_tags": [
+    "direction"
+   ]
+  },
+  {
+   "p": 66,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "r OXxY--5 Minute | 19.8 | DailyLevelof$19.13 | 19.7 | 19.6 | Alsoactsashighofpre-market | 19.5 | 19.4 | 19.3 | 19.2 | 19.13 | 19 | -18.9 | 18.8 | -18.7 | 118.58 | 18.49 | 18.4 | Lowof pre-market at around $18.49 | 18.3 | 18.2 | 6/17 | 0:0000:6000:600:8000:8000:2000200:9000:9000:90 | 10:30 | 2.0M | 1.5M | 999.1K | 561.2K | Figure 8.5 -oxY price actionin the pre-market | before market Open at 9:30 a.m.(New York time). | 66",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 67,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "l OXY--5 Minute | OXY--5 Mirute | 19.8 | -19.7 | -19.6 | 19.5 | 19.4 | -19.3 | 19.2 | 19.13 | VWAP | -19 | -18.9 | 18.8 | 18.7 | 18.58 | 18.49 | -18.4 | HammerDoji | -18.3 | aboveVwAP | -18.2 | 6/17 | 08:30 | 08:45 | 09:00 | 09:15 | 09:30 | 09:45 | 10:00 | 2.0M | 1.5M | 2871.9K | 499.6K | Figure 8.6-oxY price action at the market Open at | 9:30 a.m.(New York time). | 67",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 68,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": "Irla OXY--5Minute | OXY--5 Minute | 19.8 | 19.7 | 19.6 | Sold | 19.5 | 19.4 | 19.3 | 19.2 | 19.13 | VWAP | 19 | 18.9 | 18.8 | Long | -18.7 | 118.58 | 18.49 | 18.4 | 18.3 | 18.2 | 6/17 | 08:30 | 08:45 | 09:00 | 09:15 | 09:30 | 09:45 | 10:00 | 2.0M | 1.5M | 871.9K | 99.6K | l OxY--1Minute | OXY--1 Minute | 8'61 | 19.7 | 19.6 | 19.5 | Sold | 19.4 | 19.3 | 19.2 | 19.13 | 19 | 18.9 | 18.8 | 18.7 | Long | 18.60 | 18.49 | 18.4 | 6/1209:0009:0509:1009:1509:2009:2509:3009:3509:4009:4509:50 | 09:55 | 799.3K | 599.5K | 399.7K | 199.8K | Figure 8.7-(A)5-minute and (B)1-minute charts | plotting my ORB trades on OxY on June 12，2020. | 68",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 69,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "ClosedPositions P&L | Symb | Realized | Type | CompanyName | Account | OXY | 2421.81 | MarginOccidental Petroleum Corp. | U1588 | IWM | 0.00 | MarginiSharesRussel2000ETF | U4079 | Summary | 2421.81 | 06/12/20 09:39:38 | Figure 8.8 - My profit on June 12, 2020 (only nine | minutes into my trading day). | 69",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 70,
+   "raster": 1,
+   "structures": [
+    {
+     "bbox": [
+      24.0,
+      372.9,
+      408.1,
+      493.9
+     ],
+     "n_prims": 49,
+     "type": "figure_small"
+    }
+   ],
+   "fig_ocr": "Month | Strategy Success | Average R | Rate | per trade | March2020 | 78% | 0.28 | Apri1 2020 | 79% | 0.24 | May 2020 | 84% | 0.63",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 71,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "DIs--1 Minute | HOD | HOD | Touch #1 | Touch #2 | Partial#1 | Partial#2 | 2.5 | Pre-Market | 112 | Entry | StoppedOut | High | 111.5 | 11 | Vollme (BAR) | 47.8K | 273.9K | o | 19.4K | 6/15 | 09:35 | 09:45 | 10:00 | 10:15 | 10:30 | 10:45 | Figure 9.2- Example of one of John's Break of High | ofDaytrades.",
+   "torch_tags": [
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 72,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Pre-Market Movers up or down S1: 9:00:00 - 9:04:59 3/07/2017 | 口 |  Symbol | Float | ISFoat | Sector | MOMO | 28.96 | 1,208,247 | 2.35 | 8.8 | 113.45M | 1.07 | Managem | DISH | 64.25 | 386.878 | 3.02 | 4.9 | 201.27M | 1.08 | 7.80Infomation | FRC | 95.65 | 102,409 | -1.31 | -1.4 | 153.09M | 1.44 | Finance and Insurance | DKS | 50.45 | 455.668 | -2.16 | -4.1 | 87.89M | 1.63 | 7.73Retal Trade | SNAP | 22.53 | 1,625,320 | -1.24 | -5.2 | 775.61M | 4.72 | Infomation | Figure 10.1 - My watchlist at 6 a.m. | (9a.m.New | York time） on March 7， 2017 - DKS is on my | watchlist. | 72",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 73,
+   "raster": 1,
+   "structures": [],
+   "fig_ocr": "Q DKS--5 Minute | Daily level of$53.25 | 2)If resistance,thengoshort | 53.5 | 53.25 | 53 | 1)If aboveVWAP,thengo long， | 52.5 | 52 | iiute | 51.5 | 51 | 50.5 | VWAP | 50 | 49.5 | 1)IfbelowVwAP,thengoshort | 49 | Previousdaycloseof$48.10 | -48.5 | 48.10 | 2)If bounced,then go long | 47.5 | 08:00 | 08:30 | 09:00 | 09:30 | 10:00 | 10:20 | 989.8K | If volume comes in after the Open, then trade. | 763.7K | If low volume,then do not trade. | 494.9K | 3/07/2017 07:20 Hi: 53 Lo: 53 O: 53 C: 53 V: 400 VWAP:52.945 | Figure 10.2-Pre-market 5-minute chart of DKS on | March 7, 2017 with my if-then statements noted. | Market will open at 9:30 a.m.New York time. | 73",
+   "torch_tags": [
+    "loss_kam",
+    "seekh_formula"
+   ]
+  },
+  {
+   "p": 74,
+   "raster": 2,
+   "structures": [],
+   "fig_ocr": " DKS--5Minute | Dailylevelof S53.25 | 53.5 | 5325 | 53 | 52.5 | Market 0pen at9:30a.m. | 52 | Aute |  51.5 | 51 | 50.5 | VWAP | 50 | 49.5 | 49 | Previous day close of $48.10 | 48.5 | 48.10 | 47.5 | 3/7 | 08:00 | 08:30 | 00:60 | 00:60 | 10:00 | 10:20 | 989.8K | 763.7K | 494.9K | 3/07/2017 | < | $$$ | losed Positions P&L | 口 | X | Symb | Realizt | Type | Company Name | DKS | 29.70 | Margin | Dick'sSporting Goods Inc CommonStock | DKS | 275.99 | Short | Dick'sSporting GoodsIncCommonStock | MEET | -20.29 | Short | MeetMe,Inc.-Common Stock | 0 | MOMO | 23.94 | Short | Momo Inc.-AmericanDepositary Shares | MYL | 0 | Short | Mylan N.V.-Common Stock | 0° | Summary | 309.34 | Market Clock | X | 03/07/17 10:42:41 | Figure 10.3 - 5-minute chart of DKS on March 7, | 2017 and my profit for that day (I also traded MEET, | MOMO and MYL but theyare not shown here and are | not relevant tothis example). ",
+   "torch_tags": [
+    "no_kw"
+   ]
+  },
+  {
+   "p": 75
+  }
+ ],
+ "note": "census full-page (every page); OCR on fig/structure pages (text-layer already 100% in fulltexts)"
+}

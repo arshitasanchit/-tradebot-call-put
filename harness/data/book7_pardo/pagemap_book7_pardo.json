@@ -1,0 +1,3199 @@
+{
+ "artifact": "pagemap_book7_pardo",
+ "book": "BOOK#7 The Evaluation and Optimization of Trading Strategies - Robert Pardo (2nd ed, 2008)",
+ "created": "2026-12-08",
+ "exp": "exp311",
+ "pages_total": 450,
+ "chapter_map": {
+  "front": "p1-38",
+  "CH1": "p39-52",
+  "CH2": "p53-84",
+  "CH3": "p85-100",
+  "CH4": "p101-117",
+  "CH5": "p118-142",
+  "CH6": "p143-203",
+  "CH7": "p204-216",
+  "CH8": "p217-242",
+  "CH9": "p243-281",
+  "CH10": "p282-313",
+  "CH11": "p314-345",
+  "CH12": "p346-368",
+  "CH13": "p369-393",
+  "CH14": "p394-414",
+  "notes": "p415-424",
+  "index": "p425-450"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/TOC/preface: OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Front matter/TOC/preface: Table of Contents Praise Title Page Copyright Page Foreword Preface THERE AND BACK AGAIN COMPUTING T",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/TOC/preface: OBJECTIVITY CONSISTENCY EXTENSIBILITY THE BENEFITS OF THE HISTORICAL SIMULATION POSITIVE EXPECTANCY ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/TOC/preface: CHAPTER 5 - The Elements of Strategy Design THE THREE PRINCIPAL COMPONENTS OF A STRATEGY AN OVERVIEW",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/TOC/preface: CHAPTER 7 - Formulation and Specification FORMULATE THE TRADING STRATEGY SPECIFICATION—TRANSLATE THE",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/TOC/preface: HOW DOES THE STRATEGY RESPOND TO OPTIMIZATION? DOES THE STRATEGY DESERVE FURTHER DEVELOPMENT? CHAPTE",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/TOC/preface: CHAPTER 13 - The Many Faces of Overfitting WHAT IS OVERFITTING? THE ABUSE OF HINDSIGHT THE CASE OF T",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Front matter/TOC/preface: Additional Praise for The Evaluation and Optimization of Trading Strategies “The decisive step in sy",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "Front matter/TOC/preface: OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 11,
+   "kya": "Front matter/TOC/preface: Founded in 1807, John Wiley & Sons is the oldest independent publishing company in the United States",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 13,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 14,
+   "kya": "Front matter/TOC/preface: OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "Front matter/TOC/preface: Copyright © 2008 by Robert Pardo. All rights reserved. Published by John Wiley & Sons, Inc., Hoboken",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 16,
+   "kya": "Front matter/TOC/preface: 2007038106 OceanofPDF.com",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 17,
+   "kya": "Front matter/TOC/preface: Foreword My relationship with Bob Pardo goes back to 1996 when he approached my firm, DUNN Capital M",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "Front matter/TOC/preface: I have always been impressed with Bob’s technical toolbox and his innovative ideas. Bob’s focus, ded",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "Front matter/TOC/preface: Preface THERE AND BACK AGAIN The first edition of Design, Testing, and Optimization of Trading Syste",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 20,
+   "kya": "Front matter/TOC/preface: a shock. There is now such a widespread, and somewhat unquestioned, belief in the many virtues of al",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 21,
+   "kya": "Front matter/TOC/preface: It is somewhat troubling then, that the trading public, including those who aspire to professional t",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 22,
+   "kya": "Front matter/TOC/preface: Megahertz. This is a 14,800 percent increase. The number of operations of an Intel 80386 at 25 MHz w",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "Front matter/TOC/preface: the ability to analyze such a research database in a sophisticated manner is unavailable. Why is thi",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 24,
+   "kya": "Front matter/TOC/preface: In 1990, the investment and asset management industries looked antiquated compared to today. Total a",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 25,
+   "kya": "Front matter/TOC/preface: hands of a professional class of trader and the efficiency of the markets has never been higher and ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 26,
+   "kya": "Front matter/TOC/preface: professional trader. Of course, there are also the general-purpose applications such as Excel, Mathe",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 27,
+   "kya": "Front matter/TOC/preface: magnitude and direction of tomorrow’s close change, which auto-adapts to market conditions and has a",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 28,
+   "kya": "Front matter/TOC/preface: THE RISE OF ADVANCED MATHEMATICAL CONCEPTS IN TRADING In the last 15 years, traders have been expose",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 29,
+   "kya": "Front matter/TOC/preface: chairman of D.E. Shaw, which boasts returns above 50 percent this year. He is a firstrate scholar, w",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 30,
+   "kya": "Front matter/TOC/preface: technology when coupled with resources sufficient to harness this technology to trading. The dance c",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 31,
+   "kya": "Front matter/TOC/preface: This is a gigantic, fascinating, and obviously very fruitful field of inquiry. An exploration of the",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 32,
+   "kya": "Front matter/TOC/preface: Let us explore together how these edges are found, polished, optimized, and then employed to produce",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 33,
+   "kya": "Front matter/TOC/preface: Acknowledgments To say that the first edition of this book both occurred at a pivotal point in my li",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 34,
+   "kya": "Front matter/TOC/preface: Thanks to Bill Dunn and Pierre Tullier, who gave me a chance when I really needed one, and who have ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 35,
+   "kya": "Front matter/TOC/preface: INTRODUCTION Why a Second Edition? When Perry Kaufman first asked me to write this book in 1991, the",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 36,
+   "kya": "Front matter/TOC/preface: Furthermore, I still agree with everything that I stated in DTOTS. I still think that I went overboa",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "Front matter/TOC/preface: testing, including CQG, which I use as well as eSignal, CyberTrader, and Fidelity’s Wealth-Lab. And ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 38,
+   "kya": "Front matter/TOC/preface: doesn’t work anymore.” This may be sobering for the many that have made untold millions from variant",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 39,
+   "kya": "CHAPTER 1 On Trading Strategies opens: trading strategies as old as organized markets; formal definition coming.",
+   "seekh": "Strategy = old practice; book makes it formal.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 40,
+   "kya": "The second development was the explosive growth of inexpensive computing power, which, in turn, brought about growth in ",
+   "seekh": "The second development was the explosive growth of inexpensive computing power, which, in turn, brought about growth in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "exceeds that of the professional strategist working in 1990. In addition to those increased capacities, the availability",
+   "seekh": "exceeds that of the professional strategist working in 1990. In addition to those increased capacities, the availability",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 42,
+   "kya": "WHY THIS BOOK WAS WRITTEN: a clear-cut specific road map for the trader who wants to develop strategies properly.",
+   "seekh": "Road-map intent: idea -> test -> optimize -> walk-forward -> trade.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 43,
+   "kya": "craftsmanship in trading strategy development has even led some traders to believe that trading strategies don’t work. B",
+   "seekh": "craftsmanship in trading strategy development has even led some traders to believe that trading strategies don’t work. B",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 44,
+   "kya": "A trading strategy can be evaluated properly only when profit AND risk have been measured precisely and accurately.",
+   "seekh": "KEY RULE: no evaluation without precise risk measurement - profit alone is meaningless.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 45,
+   "kya": "Proper testing helps identify and eliminate causes of failure: poor strategy, improper testing methodology, or incorrect research.",
+   "seekh": "Failure taxonomy: bad idea vs bad method vs bad research - diagnose which before blaming the market.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 46,
+   "kya": "THE GOALS OF THIS BOOK This book will present, explain, clarify, and illustrate: • The many advantages that follow from ",
+   "seekh": "THE GOALS OF THIS BOOK This book will present, explain, clarify, and illustrate: • The many advantages that follow from",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 47,
+   "kya": "THE LAY OF THE LAND Everything created under the sun began as an idea. Most ideas are a bit vague when first conceived. ",
+   "seekh": "THE LAY OF THE LAND Everything created under the sun began as an idea. Most ideas are a bit vague when first conceived.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 48,
+   "kya": "application must include to effectively complete the entire testing cycle from idea to portfolio. A full survey of the p",
+   "seekh": "application must include to effectively complete the entire testing cycle from idea to portfolio. A full survey of the p",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 49,
+   "kya": "Chapter 8: Preliminary Testing outlines the procedures to be employed in the first round, or preliminary stage, of tradi",
+   "seekh": "Chapter 8: Preliminary Testing outlines the procedures to be employed in the first round, or preliminary stage, of tradi",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 50,
+   "kya": "this first stage of testing, it is time to move on to the second round of testing, which is optimization. Chapter 10: Op",
+   "seekh": "this first stage of testing, it is time to move on to the second round of testing, which is optimization. Chapter 10: Op",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 51,
+   "kya": "After a trading strategy has been tested, optimized, and walked forward, it must be evaluated, or judged. It must be jud",
+   "seekh": "After a trading strategy has been tested, optimized, and walked forward, it must be evaluated, or judged. It must be jud",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 52,
+   "kya": "that result from the accidental abuse of proper testing and optimization methods. This chapter also includes an extensiv",
+   "seekh": "that result from the accidental abuse of proper testing and optimization methods. This chapter also includes an extensiv",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 53,
+   "kya": "CHAPTER 2 The Systematic Trading Edge opens: edge defined as a quality or factor that gives superiority.",
+   "seekh": "Edge must be explicitly defined before it can be tested.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 54,
+   "kya": "Of course, the overall aim of any trading strategy is the creation of wealth through trading excellence. Trading excelle",
+   "seekh": "Of course, the overall aim of any trading strategy is the creation of wealth through trading excellence. Trading excelle",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 55,
+   "kya": "Let us take a look, and thereby gain some valuable perspective, at some of the advantages and disadvantages of what is k",
+   "seekh": "Let us take a look, and thereby gain some valuable perspective, at some of the advantages and disadvantages of what is k",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 56,
+   "kya": "Proof of this concept is available by the mere consideration of a short list of some of the household names of the great",
+   "seekh": "Proof of this concept is available by the mere consideration of a short list of some of the household names of the great",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 57,
+   "kya": "Of course, this is highly simplified, but the significant point is that the successful and experienced discretionary tra",
+   "seekh": "Of course, this is highly simplified, but the significant point is that the successful and experienced discretionary tra",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 58,
+   "kya": "When computer scientists first began the development of computer programs to play chess, it was said that a computer wou",
+   "seekh": "When computer scientists first began the development of computer programs to play chess, it was said that a computer wou",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 59,
+   "kya": "Track-record table (Yen $601k, Soybeans $783k, S&P $2.37M with ~20% risk fractions) - systematic trading at scale is real.",
+   "seekh": "Real large-scale system results exist; risk fraction ~20% of profit dollars.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 60,
+   "kya": "VERIFICATION: the process of establishing the truth, accuracy of the strategy by objective testing.",
+   "seekh": "Verification = objective truth-finding, not marketing.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 61,
+   "kya": "An objectively formulated set of trading rules can be translated into computer-executable format.",
+   "seekh": "Objectivity = machine-translatable rules; anything vaguer is untestable.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 62,
+   "kya": "Goal: a strategy with a reasonably high likelihood of producing real-time returns consistent with its historical simulation.",
+   "seekh": "Target = real-time/historical consistency, not maximum backtest profit.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 63,
+   "kya": "Perhaps one of the most important benefits of the historical trading profile is the proper evaluation of returns. Profit",
+   "seekh": "Perhaps one of the most important benefits of the historical trading profile is the proper evaluation of returns. Profit",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 64,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 65,
+   "kya": "Two strategies with equal profit but different risk are NOT equal - risk-adjusted comparison required.",
+   "seekh": "KEY: same profit + different risk = different strategies; always risk-adjust.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 66,
+   "kya": "THE PERFORMANCE PROFILE: a collection of trading performance statistics, analogous to a financial statement.",
+   "seekh": "Judge strategies by full stat profile, not single numbers.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 67,
+   "kya": "performance profile that is also a result of this quantification provides a set of milestones by which real-time trading",
+   "seekh": "performance profile that is also a result of this quantification provides a set of milestones by which real-time trading",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 68,
+   "kya": "Greed typically motivates a premature trading exit (I better grab it while I can).",
+   "seekh": "Emotion taxonomy: greed = premature exits; system removes it.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 69,
+   "kya": "the inconsistent whimsy of the trader promotes consistency in trading. The systematic trading strategy, if followed with",
+   "seekh": "the inconsistent whimsy of the trader promotes consistency in trading. The systematic trading strategy, if followed with",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 70,
+   "kya": "Trader interference (human overrides) degrades systematic performance in theory and practice.",
+   "seekh": "Overrides = edge leak; measure interference separately.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 71,
+   "kya": "Without knowledge of strategy-specific risk it is impossible to properly capitalize the trading strategy.",
+   "seekh": "KEY: risk knowledge -> capital sizing; ignorance = mis-sized account.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 72,
+   "kya": "understand that without a thorough knowledge of strategy-specific risk, it is impossible to intelligently trade with any",
+   "seekh": "understand that without a thorough knowledge of strategy-specific risk, it is impossible to intelligently trade with any",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 73,
+   "kya": "frames in which it has proven itself to be effective. Taking this logic one very important step further, and given the s",
+   "seekh": "frames in which it has proven itself to be effective. Taking this logic one very important step further, and given the s",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 74,
+   "kya": "computer and with no human involvement other than that of its creation, testing, and implementation. THE BENEFITS OF THE",
+   "seekh": "computer and with no human involvement other than that of its creation, testing, and implementation. THE BENEFITS OF THE",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 75,
+   "kya": "The historical simulation is profitable or not - BUT determining if that profit is real is the hard part (overfitting, CH13).",
+   "seekh": "KEY WARNING: a profitable backtest proves nothing until overfitting is excluded.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 76,
+   "kya": "determination to make. This is explored in Chapter 13: The Many Faces of Overfitting. Furthermore, if one uses Walk-Forw",
+   "seekh": "determination to make. This is explored in Chapter 13: The Many Faces of Overfitting. Furthermore, if one uses Walk-Forw",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 77,
+   "kya": "THE PERFORMANCE PROFILE After it has been determined that the trading strategy has a positive and desirable profit expec",
+   "seekh": "THE PERFORMANCE PROFILE After it has been determined that the trading strategy has a positive and desirable profit expec",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 78,
+   "kya": "A MEASURE OF REAL-TIME TRADING PERFORMANCE The second and perhaps even more important application of the performance pro",
+   "seekh": "A MEASURE OF REAL-TIME TRADING PERFORMANCE The second and perhaps even more important application of the performance pro",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 79,
+   "kya": "To optimize a strategy is to make the best or most effective use of it - optimization as adaptation.",
+   "seekh": "Optimization = best-use adaptation, not profit maximization.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 80,
+   "kya": "It is also a function of optimization and Walk-Forward Analysis to adapt a trading strategy to different types of market",
+   "seekh": "It is also a function of optimization and Walk-Forward Analysis to adapt a trading strategy to different types of market",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 81,
+   "kya": "A primary benefit of Walk-Forward Analysis is determining the robustness of the trading strategy.",
+   "seekh": "WFA = robustness meter.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 82,
+   "kya": "2. A high degree of confidence that your strategy will perform in real- time trading as it has in historical simulation ",
+   "seekh": "2. A high degree of confidence that your strategy will perform in real- time trading as it has in historical simulation",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 83,
+   "kya": "• Its performance • Its risk • Its robustness • Its likelihood to produce profit in real-time • A method to evaluate its",
+   "seekh": "• Its performance • Its risk • Its robustness • Its likelihood to produce profit in real-time • A method to evaluate its",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 84,
+   "kya": "Trend-following example: driver = breakout of a volatility band; adaptivity to market type is the design goal.",
+   "seekh": "Strategy should state its market-type assumptions explicitly.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 85,
+   "kya": "CHAPTER 3 The Trading Strategy Development Process opens: development as a complex structured process.",
+   "seekh": "Development = process, not inspiration.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 86,
+   "kya": "Two philosophical approaches: theoretical/reason-first vs empirical/data-first development.",
+   "seekh": "Name your epistemology: theory-driven or data-driven.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 87,
+   "kya": "Scientific method: new theories are formulated and then accepted or rejected as true or false by test.",
+   "seekh": "Falsification discipline: every refinement must face a rejection test.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 88,
+   "kya": "The Path of Empirical Development The onset of this second approach to strategy creation largely results from the develo",
+   "seekh": "The Path of Empirical Development The onset of this second approach to strategy creation largely results from the develo",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 89,
+   "kya": "The sophistication and opaqueness of machine-intelligence software can mask poor research beneath impressive output.",
+   "seekh": "KEY WARNING: opaque ML wrappers can hide garbage - demand transparency.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 90,
+   "kya": "controlled without exception by adhering to its statistical profile. I believe, to a large extent, that most professiona",
+   "seekh": "controlled without exception by adhering to its statistical profile. I believe, to a large extent, that most professiona",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 91,
+   "kya": "FIGURE 3.1 The Scientific Approach to Trading Strategy Development 5. Evaluate the robustness of the trading strategy an",
+   "seekh": "FIGURE 3.1 The Scientific Approach to Trading Strategy Development 5. Evaluate the robustness of the trading strategy an",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 92,
+   "kya": "7. Monitor the trading performance and make sure it agrees with the performance exhibited during historical simulation 8",
+   "seekh": "7. Monitor the trading performance and make sure it agrees with the performance exhibited during historical simulation 8",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 93,
+   "kya": "If formulation lacks precision, is logically inconsistent, or has errors, the whole downstream process fails.",
+   "seekh": "Garbage-in gate: precision of specification precedes all testing.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 94,
+   "kya": "average? In short, have you faithfully and successfully translated the trading idea into a script that you can later use",
+   "seekh": "average? In short, have you faithfully and successfully translated the trading idea into a script that you can later use",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 95,
+   "kya": "Curve-fitting is a legitimate statistical term - fitting a curve to data - distinct from overfitting abuse.",
+   "seekh": "Terminology discipline: curve-fit vs overfit are different things.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 96,
+   "kya": "performance over that discovered in the first round of testing. This performance improvement will show in many ways, but",
+   "seekh": "performance over that discovered in the first round of testing. This performance improvement will show in many ways, but",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 97,
+   "kya": "strategy is most often used by traders. WFA is presented in detail in Chapter 11: Walk-Forward Analysis. Walk-Forward An",
+   "seekh": "strategy is most often used by traders. WFA is presented in detail in Chapter 11: Walk-Forward Analysis. Walk-Forward An",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 98,
+   "kya": "After such exhaustive testing and evaluation trading, the system is the easy part, relatively speaking. The signals and ",
+   "seekh": "After such exhaustive testing and evaluation trading, the system is the easy part, relatively speaking. The signals and",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 99,
+   "kya": "Step 7: Evaluate Real-Time Performance - continuously monitor that live trading matches simulation.",
+   "seekh": "Live/sim parity monitoring is a permanent duty.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 100,
+   "kya": "Such intimate knowledge of the workings of the trading strategy combined with observations of its behavior during differ",
+   "seekh": "Such intimate knowledge of the workings of the trading strategy combined with observations of its behavior during differ",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 101,
+   "kya": "CHAPTER 4 The Strategy Development Platform As we outlined in the previous chapter, the strategy development process is ",
+   "seekh": "The Strategy Development Platform As we outlined in the previous chapter, the strategy development process is",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 102,
+   "kya": "THE SCRIPTING LANGUAGE As I discuss in Chapter 7: Formulation and Specification, there is quite a variance in both the c",
+   "seekh": "THE SCRIPTING LANGUAGE As I discuss in Chapter 7: Formulation and Specification, there is quite a variance in both the c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 103,
+   "kya": "If you cannot or will not learn to navigate the scripting path, fear not. There are programmers and consultants who can ",
+   "seekh": "If you cannot or will not learn to navigate the scripting path, fear not. There are programmers and consultants who can",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 104,
+   "kya": "FIGURE 4.2 S&P 500 Index-CME FIGURE 4.3 S&P 500 Index-CME",
+   "seekh": "FIGURE 4.2 S&P 500 Index-CME FIGURE 4.3 S&P 500 Index-CME",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 105,
+   "kya": "TABLE 4.1 Diagnosing the Rules of a Trading System It often becomes essential, however, when diagnosing more complex str",
+   "seekh": "TABLE 4.1 Diagnosing the Rules of a Trading System It often becomes essential, however, when diagnosing more complex str",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 106,
+   "kya": "In this way, the strategist can hand-check the calculations of the script to confirm accuracy or to find errors. This in",
+   "seekh": "In this way, the strategist can hand-check the calculations of the script to confirm accuracy or to find errors. This in",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 107,
+   "kya": "for each trade and usually a running total. Table 4.3 shows a Trade List of each trade of a trading strategy on Japanese",
+   "seekh": "for each trade and usually a running total. Table 4.3 shows a Trade List of each trade of a trading strategy on Japanese",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 108,
+   "kya": "It is also valuable to be able to review a graphical display of the equity curve produced by the trading strategy in a w",
+   "seekh": "It is also valuable to be able to review a graphical display of the equity curve produced by the trading strategy in a w",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 109,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 110,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 111,
+   "kya": "FIGURE 4.4 SPY Daily Bar Trades",
+   "seekh": "FIGURE 4.4 SPY Daily Bar Trades",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "It is also an attractive feature to examine trading performance on an interval-by-interval basis, such as yearly, quarte",
+   "seekh": "It is also an attractive feature to examine trading performance on an interval-by-interval basis, such as yearly, quarte",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 113,
+   "kya": "OPTIMIZATION The next category of importance in a strategy development tool is its ability to perform optimization. Esse",
+   "seekh": "OPTIMIZATION The next category of importance in a strategy development tool is its ability to perform optimization. Esse",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 114,
+   "kya": "have definitely not kept pace with the extraordinary advances in computer technology. Why is speed important? This shoul",
+   "seekh": "have definitely not kept pace with the extraordinary advances in computer technology. Why is speed important? This shoul",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 115,
+   "kya": "Whereas there are tools that allow for the automation of some Windows processes and applications, experience has demonst",
+   "seekh": "Whereas there are tools that allow for the automation of some Windows processes and applications, experience has demonst",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 116,
+   "kya": "Forward Analysis should not be traded in real time. Successful strategies, of course, have been traded without the benef",
+   "seekh": "Forward Analysis should not be traded in real time. Successful strategies, of course, have been traded without the benef",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 117,
+   "kya": "This chapter was never intended to be an exhaustive feature-and-product survey of trading strategy development tools. Ra",
+   "seekh": "This chapter was never intended to be an exhaustive feature-and-product survey of trading strategy development tools. Ra",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 118,
+   "kya": "CHAPTER 5 The Elements of Strategy Design opens with formal definitions of trading strategy.",
+   "seekh": "Formal definitions first: entry, exit, risk, profit, sizing.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 119,
+   "kya": "Risk, if not managed well, can be very deceptive - it can be the ultimate hiding place of overfitting.",
+   "seekh": "KEY: RISK IS THE ULTIMATE HIDING PLACE OF OVERFITTING - parameter tricks often hide in risk stats.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 120,
+   "kya": "It is also a part of good risk management to acknowledge that if risk is becoming unmanageable—as in excessive or beyond",
+   "seekh": "It is also a part of good risk management to acknowledge that if risk is becoming unmanageable—as in excessive or beyond",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 121,
+   "kya": "AN OVERVIEW OF A TYPICAL TRADING STRATEGY There are two minimum requirements for a trading strategy: a rule to enter the",
+   "seekh": "AN OVERVIEW OF A TYPICAL TRADING STRATEGY There are two minimum requirements for a trading strategy: a rule to enter the",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 122,
+   "kya": "of the position. A sell stop is entered at 1,402.00 (1,410.00 - 8.00 points). This locks in a $3,000 profit, subject to ",
+   "seekh": "of the position. A sell stop is entered at 1,402.00 (1,410.00 - 8.00 points). This locks in a $3,000 profit, subject to",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 123,
+   "kya": "guiding principle when designing a trading strategy. Let us now get into some details, definitions, and examples. Defini",
+   "seekh": "guiding principle when designing a trading strategy. Let us now get into some details, definitions, and examples. Defini",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 124,
+   "kya": "can have rules that make it reverse only under specific conditions. Under other conditions, it will use the new signal t",
+   "seekh": "can have rules that make it reverse only under specific conditions. Under other conditions, it will use the new signal t",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 125,
+   "kya": "1. The Relative Strength Index is below 30 2. The Relative Strength Index was below 30 on the previous bar and is now ab",
+   "seekh": "1. The Relative Strength Index is below 30 2. The Relative Strength Index was below 30 on the previous bar and is now ab",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 126,
+   "kya": "of losing money. Of course, you can make money in trading only by taking positions in the market. One might say that thi",
+   "seekh": "of losing money. Of course, you can make money in trading only by taking positions in the market. One might say that thi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 127,
+   "kya": "A risk stop must be placed when the position is opened to be effective.",
+   "seekh": "Stops work only if placed at entry, not after.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 128,
+   "kya": "Large adverse close-to-open gaps can defeat a risk stop - gap risk is separate from stop risk.",
+   "seekh": "KEY: gap risk > stop risk; stops do not protect through gaps.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 129,
+   "kya": "whim of the strategist. The positive aspect to this form of risk stop is that it is likely to be emotionally comfortable",
+   "seekh": "whim of the strategist. The positive aspect to this form of risk stop is that it is likely to be emotionally comfortable",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 130,
+   "kya": "Let us assume an account size of $100,000. Let us also assume a position size of two contracts per trade and that 1 perc",
+   "seekh": "Let us assume an account size of $100,000. Let us also assume a position size of two contracts per trade and that 1 perc",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 131,
+   "kya": "Historical simulation statistics have variability; maximum drawdown included - single-sample MDD is an estimate.",
+   "seekh": "MDD from one sample underestimates the true tail.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 132,
+   "kya": "Account-size formula example: ($40,000 x 1.5 x 2) + $15,000 = $135,000.",
+   "seekh": "Capitalization = MDD cushion x margin multiplier + buffer.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 133,
+   "kya": "Definition: The portfolio maximum drawdown is the largest drop in portfolio equity measured from the portfolio equity hi",
+   "seekh": "Definition: The portfolio maximum drawdown is the largest drop in portfolio equity measured from the portfolio equity hi",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 134,
+   "kya": "main methods to preserve open equity profit: the trailing stop and the profit, or target, order. The Trailing Stop Defin",
+   "seekh": "main methods to preserve open equity profit: the trailing stop and the profit, or target, order. The Trailing Stop Defin",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 135,
+   "kya": "354.00). If price subsequently goes against the long position and falls through this sell exit trailing stop, the positi",
+   "seekh": "354.00). If price subsequently goes against the long position and falls through this sell exit trailing stop, the positi",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 136,
+   "kya": "A trailing stop is dynamic, moving up or down as the market moves in favor of the trade. A trailing stop must be placed ",
+   "seekh": "A trailing stop is dynamic, moving up or down as the market moves in favor of the trade. A trailing stop must be placed",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 137,
+   "kya": "Not all systems are improved by profit targets - whether PTs help depends on the strategy profile.",
+   "seekh": "KEY: profit targets are strategy-dependent, not universal.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 138,
+   "kya": "Assume a long position of 350.00. The sell target price for this long position is 358.25 (350.00 + 8.25 = 358.25). This ",
+   "seekh": "Assume a long position of 350.00. The sell target price for this long position is 358.25 (350.00 + 8.25 = 358.25). This",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 139,
+   "kya": "The sizing rule is where a rule has the most impact on strategy performance, positive or negative.",
+   "seekh": "Sizing = highest-leverage rule in the whole system.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 140,
+   "kya": "2. A risk per contract of $1,000 3. An account size of $250,000 The trade unit would be seven contracts and is calculate",
+   "seekh": "2. A risk per contract of $1,000 3. An account size of $250,000 The trade unit would be seven contracts and is calculate",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 141,
+   "kya": "Total Equity to Risk = $250,000 × .0714 Total Equity to Risk = $17,850 Number of Contracts = $17,850/$1,000 = 17.65 Numb",
+   "seekh": "Total Equity to Risk = $250,000 × .0714 Total Equity to Risk = $17,850 Number of Contracts = $17,850/$1,000 = 17.65 Numb",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 142,
+   "kya": "Scaling into a position adds incrementally as the market moves profitably.",
+   "seekh": "Pyramiding defined: add only into profit.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 143,
+   "kya": "CHAPTER 6 The Historical Simulation opens: simulation = controlled historical experiment.",
+   "seekh": "Simulation = experiment; treat it with lab discipline.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 144,
+   "kya": "THE ESSENTIAL REPORTS There are many types of reports produced by the historical simulations from different software app",
+   "seekh": "THE ESSENTIAL REPORTS There are many types of reports produced by the historical simulations from different software app",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 145,
+   "kya": "Table 6.3 examines the entry for one trade. From this, we can see that our PTIx strategy entered a long trade on 06/16/1",
+   "seekh": "Table 6.3 examines the entry for one trade. From this, we can see that our PTIx strategy entered a long trade on 06/16/1",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 146,
+   "kya": "TABLE 6.2 Tradz List of PTIx on S&P Futures",
+   "seekh": "TABLE 6.2 Tradz List of PTIx on S&P Futures",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 147,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 148,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 149,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 150,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 151,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 152,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 153,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 154,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 155,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 156,
+   "kya": "TABLE 6.3 Individual Trade of PTIx on S&P Futures",
+   "seekh": "TABLE 6.3 Individual Trade of PTIx on S&P Futures",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 157,
+   "kya": "The Equity Curve",
+   "seekh": "The Equity Curve",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 158,
+   "kya": "This is typically a graphical report that displays the cumulative profit and loss of the trading strategy. It is typical",
+   "seekh": "This is typically a graphical report that displays the cumulative profit and loss of the trading strategy. It is typical",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 159,
+   "kya": "This is a report that provides some essential information about the tradability and robustness of the trading strategy. ",
+   "seekh": "This is a report that provides some essential information about the tradability and robustness of the trading strategy.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 160,
+   "kya": "Bugs are an unpleasant fact of computing life - audit for them continuously.",
+   "seekh": "Assume bugs exist; build cross-checks.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 161,
+   "kya": "Inclusion or omission of trades that would not trigger in actual trading is a major simulation error.",
+   "seekh": "KEY: phantom/missing trades = invalid simulation.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 162,
+   "kya": "The proper profit of this trade done in tick math is $675 (1527.90 - 1525.20 = 2.70 × 250). However, because of incorrec",
+   "seekh": "The proper profit of this trade done in tick math is $675 (1527.90 - 1525.20 = 2.70 × 250). However, because of incorrec",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 163,
+   "kya": "Entry orders based on open +/- value executed on the same bar create sequence ambiguity on daily bars.",
+   "seekh": "Same-bar open-offset entries need intrabar resolution or explicit convention.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 164,
+   "kya": "A daily strategy may consult five-minute bars to determine the proper order sequence.",
+   "seekh": "Intrabar data resolves same-bar ordering conflicts.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 165,
+   "kya": "Execution is not guaranteed if the order price is merely touched - limit-fill assumptions overstate results.",
+   "seekh": "KEY: touched != filled; optimistic limit fills inflate backtests.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 166,
+   "kya": "Slippage comes in multiple forms: price and trade slippage - model each separately.",
+   "seekh": "Slippage taxonomy: entry, exit, size-dependent.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 167,
+   "kya": "Definition: A buy stop order is placed at a price above the current market and becomes a market order to buy when the ma",
+   "seekh": "Definition: A buy stop order is placed at a price above the current market and becomes a market order to buy when the ma",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 168,
+   "kya": "Definition: A sell Market If Touched (MIT) order is placed at a price above the current market and becomes a market orde",
+   "seekh": "Definition: A sell Market If Touched (MIT) order is placed at a price above the current market and becomes a market orde",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 169,
+   "kya": "Conversely, if a strategy is the beneficiary of a significant amount of positive slippage because of resting price limit",
+   "seekh": "Conversely, if a strategy is the beneficiary of a significant amount of positive slippage because of resting price limit",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 170,
+   "kya": "Once again, as with the open, the simulation will take the closing price recorded in the database as the price of the fi",
+   "seekh": "Once again, as with the open, the simulation will take the closing price recorded in the database as the price of the fi",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 171,
+   "kya": "Deduct transaction costs ($25 commission + $100 slippage = $125/trade) from every simulation.",
+   "seekh": "KEY: costs per trade are mandatory; $125/trade example is realistic for futures.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 172,
+   "kya": "Limit moves: exchanges cap daily price movement - simulation must handle locked-limit days.",
+   "seekh": "Locked-limit days = untradeable; model them.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 173,
+   "kya": "sometimes massive and very rapid market movements. It is a point of debate among traders and strategists as to the best ",
+   "seekh": "sometimes massive and very rapid market movements. It is a point of debate among traders and strategists as to the best",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 174,
+   "kya": "Evaluate strategy performance with limit-move/event trades removed to see the true edge.",
+   "seekh": "Event-stripped view separates real edge from disaster-luck.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 175,
+   "kya": "All futures markets have a corresponding, underlying cash or spot market. There is the S&P 500 index on which the S&P in",
+   "seekh": "All futures markets have a corresponding, underlying cash or spot market. There is the S&P 500 index on which the S&P in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 176,
+   "kya": "Consider an illustration. In January 2006, the September 2006 S&P futures contract was the third deferred delivery and b",
+   "seekh": "Consider an illustration. In January 2006, the September 2006 S&P futures contract was the third deferred delivery and b",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 177,
+   "kya": "FIGURE 6.3 S&P 03-2006 Contract Consider the next stage in the life cycle of the S&P futures December 2006 expiration. W",
+   "seekh": "FIGURE 6.3 S&P 03-2006 Contract Consider the next stage in the life cycle of the S&P futures December 2006 expiration. W",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 178,
+   "kya": "As a result, it attracted a little more trading from speculators and spreaders. As a result of this increase in volume a",
+   "seekh": "As a result, it attracted a little more trading from speculators and spreaders. As a result of this increase in volume a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 179,
+   "kya": "however, of the existence of the rollover. There can be circumstances, such as in the energy futures, which have expirat",
+   "seekh": "however, of the existence of the rollover. There can be circumstances, such as in the energy futures, which have expirat",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 180,
+   "kya": "Assembling a continuous contract from the most active front price has rollover artifacts.",
+   "seekh": "Continuous contracts carry rollover seams; know your splice.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 181,
+   "kya": "must be transformed. If used to create daily trading signals, these signal prices will need to be adjusted so as to be u",
+   "seekh": "must be transformed. If used to create daily trading signals, these signal prices will need to be adjusted so as to be u",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 182,
+   "kya": "A back-adjusted continuous contract solves the three major problems for most systems.",
+   "seekh": "Back-adjusted continuous = standard for long backtests.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 183,
+   "kya": "Test-window size must satisfy statistical soundness AND relevancy - they trade off.",
+   "seekh": "KEY: window sizing = statistics vs relevance tension; state your choice.",
+   "bake_status": "TESTED (P8 standard error)",
+   "torch": "protect"
+  },
+  {
+   "page": 184,
+   "kya": "Standard error shrinks as winning trades cluster around the average - sample size drives estimate quality.",
+   "seekh": "Small samples = wide error bars on every stat.",
+   "bake_status": "TESTED (P8 standard error)",
+   "torch": "protect"
+  },
+  {
+   "page": 185,
+   "kya": "to $218. Finally, with a sample of 100 wining trades, the standard error is $10. The expected range then of wins is $200",
+   "seekh": "to $218. Finally, with a sample of 100 wining trades, the standard error is $10. The expected range then of wins is $200",
+   "bake_status": "TESTED (P8 standard error)",
+   "torch": "protect"
+  },
+  {
+   "page": 186,
+   "kya": "then robustness across a wide range of these variables is even more important. Additionally, the performance of the stra",
+   "seekh": "then robustness across a wide range of these variables is even more important. Additionally, the performance of the stra",
+   "bake_status": "TESTED (P8 standard error)",
+   "torch": "direction"
+  },
+  {
+   "page": 187,
+   "kya": "Degrees of freedom = simulation sample size adjusted for the number of conditions and rules.",
+   "seekh": "KEY: every rule/condition spends degrees of freedom.",
+   "bake_status": "TESTED (P8 standard error)",
+   "torch": "direction"
+  },
+  {
+   "page": 188,
+   "kya": "Even 100 days with 1 rule can be statistically sound; rules consume the sample.",
+   "seekh": "DOF math: data minus rules = real sample.",
+   "bake_status": "TESTED (P8 standard error)",
+   "torch": "direction"
+  },
+  {
+   "page": 189,
+   "kya": "TYPES OF MARKETS Even the casual observer of trading markets will be aware that markets go through different phases. The",
+   "seekh": "TYPES OF MARKETS Even the casual observer of trading markets will be aware that markets go through different phases. The",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 190,
+   "kya": "FIGURE 6.6 Chart of Very Strong Bull Market The Bear Market",
+   "seekh": "FIGURE 6.6 Chart of Very Strong Bull Market The Bear Market",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 191,
+   "kya": "Bear markets are declining markets; it will feature prices that are falling for a sustained time. There are also typical",
+   "seekh": "Bear markets are declining markets",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 192,
+   "kya": "The Cyclic Market The cyclic market—also known as a trading range market—is clear to see although less well known to the",
+   "seekh": "The Cyclic Market The cyclic market—also known as a trading range market—is clear to see although less well known to the",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 193,
+   "kya": "FIGURE 6.10 Chart of Cycling Bull Market FIGURE 6.11 Chart of Congestion with top and bottom of range indicated",
+   "seekh": "FIGURE 6.10 Chart of Cycling Bull Market FIGURE 6.11 Chart of Congestion with top and bottom of range indicated",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 194,
+   "kya": "The Congested Market The congested or consolidating market is typically characterized by an absence of trend, volatility",
+   "seekh": "The Congested Market The congested or consolidating market is typically characterized by an absence of trend, volatility",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 195,
+   "kya": "The Efficient Market Hypothesis (Fama) has enjoyed wide academic support; Pardo disputes its absolutes.",
+   "seekh": "EMH as baseline belief; Pardo positions edges against it.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 196,
+   "kya": "or less accurately reflected by the price of the market in short order. Prices are set as quickly, although perhaps not ",
+   "seekh": "or less accurately reflected by the price of the market in short order. Prices are set as quickly, although perhaps not",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 197,
+   "kya": "formal mathematical knowledge. Furthermore, many advanced mathematical methods have been successfully used to extract pr",
+   "seekh": "formal mathematical knowledge. Furthermore, many advanced mathematical methods have been successfully used to extract pr",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 198,
+   "kya": "Modeling assumption: any given set of values has a beginning, middle, end - stationarity assumption.",
+   "seekh": "Stationarity is an assumption, not a fact; regimes break it.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 199,
+   "kya": "Making this case in the necessary detail is an argument beyond the scope of this book. Suffice it to say that I have see",
+   "seekh": "Making this case in the necessary detail is an argument beyond the scope of this book. Suffice it to say that I have see",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 200,
+   "kya": "second application is the length of time a model can be traded in real time before requiring reoptimization. Many tradin",
+   "seekh": "second application is the length of time a model can be traded in real time before requiring reoptimization. Many tradin",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 201,
+   "kya": "narrower confidence bands) than a forecast made five periods out. This will be discussed in more detail in the next sect",
+   "seekh": "narrower confidence bands) than a forecast made five periods out. This will be discussed in more detail in the next sect",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 202,
+   "kya": "A strategy optimized on a steady bull market with stable volatility is fragile when those conditions end.",
+   "seekh": "KEY: regime-fit = fragility; test across regimes.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 203,
+   "kya": "A shorter optimization window requires more frequent reoptimization - more responsive but more fragile.",
+   "seekh": "Window length trades responsiveness vs fragility.",
+   "bake_status": "TESTED (P6 reopt pace)",
+   "torch": "protect"
+  },
+  {
+   "page": 204,
+   "kya": "CHAPTER 7 Formulation and Specification opens: translate idea into exact rules.",
+   "seekh": "Specification = the idea made executable.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 205,
+   "kya": "The strategy must be specified accurately, completely, and consistently.",
+   "seekh": "Three properties of a valid spec: accurate, complete, consistent.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 206,
+   "kya": "After all of the trading formulae and rules have been assembled and organized, it is best to write out the trading strat",
+   "seekh": "After all of the trading formulae and rules have been assembled and organized, it is best to write out the trading strat",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 207,
+   "kya": "analytic ability anywhere from that of Joe Trader to the mindset of a highly trained Ph.D. That being said, let us conti",
+   "seekh": "analytic ability anywhere from that of Joe Trader to the mindset of a highly trained Ph.D. That being said, let us conti",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 208,
+   "kya": "Alex: “On what?” Joe: “It’s hard to say.” Alex: “Well, then, maybe we should leave how much it crosses over for future i",
+   "seekh": "Alex: “On what?” Joe: “It’s hard to say.” Alex: “Well, then, maybe we should leave how much it crosses over for future i",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 209,
+   "kya": "Joe: “That depends.” Alex: “On what?” Joe: “The market.” Alex: “I see. Does this vary from market to market and from yea",
+   "seekh": "Joe: “That depends.” Alex: “On what?” Joe: “The market.” Alex: “I see. Does this vary from market to market and from yea",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 210,
+   "kya": "Joe: “If I get a couple of grand in it, I usually ring the cash register and take profits.” Alex: “Do you mean that you ",
+   "seekh": "Joe: “If I get a couple of grand in it, I usually ring the cash register and take profits.” Alex: “Do you mean that you",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 211,
+   "kya": "of different-length moving average combinations. Do you think this will do it?” Joe: “It’s a start. Let’s see what happe",
+   "seekh": "of different-length moving average combinations. Do you think this will do it?” Joe: “It’s a start. Let’s see what happe",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 212,
+   "kya": "4. Once long, stay long until a sell entry occurs 5. Go short when yesterday the fast moving average was above the slow ",
+   "seekh": "4. Once long, stay long until a sell entry occurs 5. Go short when yesterday the fast moving average was above the slow",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 213,
+   "kya": "Of course, there is no need to understand this C code unless you are a programmer. It is simply included as an illustrat",
+   "seekh": "Of course, there is no need to understand this C code unless you are a programmer. It is simply included as an illustrat",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 214,
+   "kya": "sell (\"SHen\") next bar on open; end; end; END; A script expressing this trading strategy in Metastock looks as follows: ",
+   "seekh": "sell (\"SHen\") next bar on open",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 215,
+   "kya": "MA2_Today = Average(Close, MA2_Period, 0) MA2_Yesterday = Average(Close, MA2_Period, 1) ‘Set Long Entry If MA1_Today > M",
+   "seekh": "MA2_Today = Average(Close, MA2_Period, 0) MA2_Yesterday = Average(Close, MA2_Period, 1) ‘Set Long Entry If MA1_Today > M",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 216,
+   "kya": "As we indicated in Chapter 4: The Strategy Development Platform, it is essential to the success of any trading strategy ",
+   "seekh": "As we indicated in Chapter 4: The Strategy Development Platform, it is essential to the success of any trading strategy",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 217,
+   "kya": "CHAPTER 8 Preliminary Testing opens: first round = verify calculations and trades.",
+   "seekh": "Preliminary testing = correctness before performance.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 218,
+   "kya": "A robust trading strategy is tough and long lasting; four main features of robustness listed.",
+   "seekh": "Robustness = survives varied conditions, not just profits.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 219,
+   "kya": "programmers and trading strategy designers must perform this crucial stage of testing. To determine the accuracy of the ",
+   "seekh": "programmers and trading strategy designers must perform this crucial stage of testing. To determine the accuracy of the",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 220,
+   "kya": "There is generally no reason to check the calculations produced by the functions and indicators supplied by the scriptin",
+   "seekh": "There is generally no reason to check the calculations produced by the functions and indicators supplied by the scriptin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 221,
+   "kya": "TABLE 8.1 Moving Average Values Daily Closes 5-Day Moving Average Close = 62.11 5-Day MA = 62.5880 Close = 61.45 5-Day M",
+   "seekh": "TABLE 8.1 Moving Average Values Daily Closes 5-Day Moving Average Close = 62.11 5-Day MA = 62.5880 Close = 61.45 5-Day M",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 222,
+   "kya": "Close = 61.85 5-Day MA = 61.8139 Close = 61.12 5-Day MA = 61.7379 Close = 62.89 5-Day MA = 61.9899 Close = 62.89 5-Day M",
+   "seekh": "Close = 61.85 5-Day MA = 61.8139 Close = 61.12 5-Day MA = 61.7379 Close = 62.89 5-Day MA = 61.9899 Close = 62.89 5-Day M",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 223,
+   "kya": "TABLE 8.2 Trade List of S&P",
+   "seekh": "TABLE 8.2 Trade List of S&P",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 224,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 225,
+   "kya": "Correct any inaccurate calculations. Modify any incorrect trading rules. Repeat this round of testing with these new for",
+   "seekh": "Correct any inaccurate calculations. Modify any incorrect trading rules. Repeat this round of testing with these new for",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 226,
+   "kya": "continue this check and adjustment process until all calculations and rules are working as intended. When it has been de",
+   "seekh": "continue this check and adjustment process until all calculations and rules are working as intended. When it has been de",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 227,
+   "kya": "First-simulation results should be in general agreement with the strategy's theoretical profile.",
+   "seekh": "Theory-vs-result agreement is the first sanity gate.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 228,
+   "kya": "If performance deviates dramatically from theory, determine the cause before proceeding.",
+   "seekh": "Dramatic surprise = stop and diagnose, never celebrate.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 229,
+   "kya": "restructuring of the trading model. It still can be reason for rejection if the theory suggests different performance in",
+   "seekh": "restructuring of the trading model. It still can be reason for rejection if the theory suggests different performance in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 230,
+   "kya": "Performance is deemed acceptable if it yields a marginal gain or loss vs theory - not extremes.",
+   "seekh": "MARGINAL PERFORMANCE CHECK: too-good first tests are red flags.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 231,
+   "kya": "round of testing. If there is not, however, it may be wise to abandon this trading strategy or at least return to the de",
+   "seekh": "round of testing. If there is not, however, it may be wise to abandon this trading strategy or at least return to the de",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 232,
+   "kya": "Whether the strategy produces extraordinary profits or gut-wrenching losses, rejecting/accepting now is premature.",
+   "seekh": "Extraordinary early results = suspicious, not promising.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 233,
+   "kya": "for a trading strategy and it can be accomplished quickly and with little effort. Whereas this round of testing is neith",
+   "seekh": "for a trading strategy and it can be accomplished quickly and with little effort. Whereas this round of testing is neith",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 234,
+   "kya": "Given that this testing basket will be of limited scope by design, it is that much more important to seek the greatest p",
+   "seekh": "Given that this testing basket will be of limited scope by design, it is that much more important to seek the greatest p",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 235,
+   "kya": "correlation), they are inversely correlated and both can and should be included. A correlation coefficient between -0.5 ",
+   "seekh": "correlation), they are inversely correlated and both can and should be included. A correlation coefficient between -0.5",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 236,
+   "kya": "The availability of price history is a factor in all rounds of testing. Given the limited size of our test basket, howev",
+   "seekh": "The availability of price history is a factor in all rounds of testing. Given the limited size of our test basket, howev",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 237,
+   "kya": "Test basket: 10 years 1997-2006 chosen for data availability and market variety.",
+   "seekh": "Test period must span varied conditions.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 238,
+   "kya": "favorable conditions and negative performance and adverse conditions, it is possible that this is a poor strategy. Such ",
+   "seekh": "favorable conditions and negative performance and adverse conditions, it is possible that this is a poor strategy. Such",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 239,
+   "kya": "TABLE 8.7 Round One Test of RSIct Trading System with Typical to Results",
+   "seekh": "TABLE 8.7 Round One Test of RSIct Trading System with Typical to Results",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 240,
+   "kya": "TABLE 8.8 Round One Test of XTct Trading System Excellent Results",
+   "seekh": "TABLE 8.8 Round One Test of XTct Trading System Excellent Results",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 241,
+   "kya": "Test batch: 25 tests, 5 markets, 10 years, 2-year subperiods.",
+   "seekh": "Multi-market multi-period grid = Pardo's minimum bar.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 242,
+   "kya": "The Results of the Test The results of the 25 different tests are summarized in Tables 8.6, 8.7, and 8.8. As stated earl",
+   "seekh": "The Results of the Test The results of the 25 different tests are summarized in Tables 8.6, 8.7, and 8.8. As stated earl",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 243,
+   "kya": "CHAPTER 9 Search and Judgment opens: optimization stage with search methods.",
+   "seekh": "Search method choice shapes what you find.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 244,
+   "kya": "the principle used during the optimization process in making this selection. The objective function can be simple or com",
+   "seekh": "the principle used during the optimization process in making this selection. The objective function can be simple or com",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 245,
+   "kya": "All optimization processes use some type of search method, be it simple or highly sophisticated. The search method will ",
+   "seekh": "All optimization processes use some type of search method, be it simple or highly sophisticated. The search method will",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 246,
+   "kya": "It is once again, however, a somewhat sad commentary that this wealth of knowledge in the optimization domain has not be",
+   "seekh": "It is once again, however, a somewhat sad commentary that this wealth of knowledge in the optimization domain has not be",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 247,
+   "kya": "After this test cycle is completed, the test procedure advances, that is, it goes to the second potential value for MA2.",
+   "seekh": "After this test cycle is completed, the test procedure advances, that is, it goes to the second potential value for MA2.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 248,
+   "kya": "Grid search drawback: speed - full grids become untenable with multiple parameters.",
+   "seekh": "Grid search = exhaustive but exponential.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 249,
+   "kya": "A reasonable optimization of these parameters would include the following four scan ranges: MA1: 1 to 15 at steps of 2 =",
+   "seekh": "A reasonable optimization of these parameters would include the following four scan ranges: MA1: 1 to 15 at steps of 2 =",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 250,
+   "kya": "This, of course, is entirely impractical and highlights the main drawback of the grid search. Compound this with many ma",
+   "seekh": "This, of course, is entirely impractical and highlights the main drawback of the grid search. Compound this with many ma",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 251,
+   "kya": "Recall that the time required to perform a grid search on this space was untenable. A prioritized step search of this pa",
+   "seekh": "Recall that the time required to perform a grid search on this space was untenable. A prioritized step search of this pa",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 252,
+   "kya": "This scan will in turn produce an optimal value for VB1. Let us assume that it was 260. The fourth step will consist of ",
+   "seekh": "This scan will in turn produce an optimal value for VB1. Let us assume that it was 260. The fourth step will consist of",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 253,
+   "kya": "Prioritized step search benefits: speed AND assessment of the relative impact of each parameter.",
+   "seekh": "Step search doubles as parameter-importance ranking.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 254,
+   "kya": "MA1 P&L 0 $14,000 10 $14,000 20 $14,000 30 $14,000 40 $13,500 50 $14, 500 60 $15,000 70 $13,000 . . . . 500 $12,000 Diff",
+   "seekh": "MA1 P&L 0 $14,000 10 $14,000 20 $14,000 30 $14,000 40 $13,500 50 $14, 500 60 $15,000 70 $13,000 . . . . 500 $12,000 Diff",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 255,
+   "kya": "search can prove to be a large drawback in some cases. This is particularly acute if the step search reveals that each p",
+   "seekh": "search can prove to be a large drawback in some cases. This is particularly acute if the step search reveals that each p",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 256,
+   "kya": "Hill climbing from the prior example: 191,174 evaluations - still large but attainable.",
+   "seekh": "Directed searches cut the space but risk local optima.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 257,
+   "kya": "Figure 9.3 illustrates the start of such an optimization with a selection of five randomly selected starting points repr",
+   "seekh": "Figure 9.3 illustrates the start of such an optimization with a selection of five randomly selected starting points repr",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 258,
+   "kya": "Figure 9.4 illustrates the start of such an optimization with a selection of four evenly spaced starting points, represe",
+   "seekh": "Figure 9.4 illustrates the start of such an optimization with a selection of four evenly spaced starting points, represe",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 259,
+   "kya": "ADVANCED SEARCH METHODS As previously mentioned, there is an extensive literature on advanced search methods. There are ",
+   "seekh": "ADVANCED SEARCH METHODS As previously mentioned, there is an extensive literature on advanced search methods. There are",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 260,
+   "kya": "Any strategist, however, who wishes to explore multiple trading strategies of a complex nature with multiple parameters ",
+   "seekh": "Any strategist, however, who wishes to explore multiple trading strategies of a complex nature with multiple parameters",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 261,
+   "kya": "Simulated annealing: directed search modeled on cooling of molten metals - accepts worse moves early.",
+   "seekh": "SA escapes local optima via temperature schedule.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 262,
+   "kya": "recorded, so that the search process always knows the location and lowest energy level of the best parameter set—the one",
+   "seekh": "recorded, so that the search process always knows the location and lowest energy level of the best parameter set—the one",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 263,
+   "kya": "hot space, however, there is a tendency that even if an area of the optimization space has no better neighbors, the stra",
+   "seekh": "hot space, however, there is a tendency that even if an area of the optimization space has no better neighbors, the stra",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 264,
+   "kya": "Use mutation to reduce the likelihood of getting stuck on a local optimum (genetic algorithms).",
+   "seekh": "GA mutation = anti-local-optimum insurance.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 265,
+   "kya": "genetic information in organic life is not always faithfully reproduced with total accuracy from one generation to the n",
+   "seekh": "genetic information in organic life is not always faithfully reproduced with total accuracy from one generation to the n",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 266,
+   "kya": "Like all directed search methods, that is, those guided by their objective function, the choice of objective function is",
+   "seekh": "Like all directed search methods, that is, those guided by their objective function, the choice of objective function is",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 267,
+   "kya": "optimization space. Their speed decays slightly with time in proportion to an inertial constant. Third, each particle re",
+   "seekh": "optimization space. Their speed decays slightly with time in proportion to an inertial constant. Third, each particle re",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 268,
+   "kya": "advanced search methods excel at quickly finding good enough solutions without the need to explore every candidate in an",
+   "seekh": "advanced search methods excel at quickly finding good enough solutions without the need to explore every candidate in an",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 269,
+   "kya": "A serious problem with direct search methods: they will not always find the true performance peak.",
+   "seekh": "KEY: directed search can miss the global peak - reported optimum is search-dependent.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 270,
+   "kya": "Performance surfaces have multiple peaks surrounded by steep low valleys.",
+   "seekh": "Multi-modal surfaces: single best-found != global best.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 271,
+   "kya": "A search is only as good as its objective function - the OF is the most important choice.",
+   "seekh": "KEY: OF choice dominates search quality.",
+   "bake_status": "TESTED (P5 objective function)",
+   "torch": "direction"
+  },
+  {
+   "page": 272,
+   "kya": "Be careful of what you ask for because you just might get it - the OF literally optimizes itself into your bias.",
+   "seekh": "KEY RULE: the OF gives you exactly what you asked for - including the wrong thing.",
+   "bake_status": "TESTED (P5 objective function)",
+   "torch": "protect"
+  },
+  {
+   "page": 273,
+   "kya": "Desirable strategy properties: relatively even distribution of trades and of trading profits.",
+   "seekh": "Even distribution = robustness signature.",
+   "bake_status": "TESTED (P5 objective function)",
+   "torch": "direction"
+  },
+  {
+   "page": 274,
+   "kya": "Net profit is inadequate as an overall measure of performance.",
+   "seekh": "KEY: net profit alone is an inadequate OF.",
+   "bake_status": "TESTED (P5 objective function)",
+   "torch": "protect"
+  },
+  {
+   "page": 275,
+   "kya": "Perfect profit is a theoretical measure of market potential. It is the total profit produced by buying at every valley a",
+   "seekh": "Perfect profit is a theoretical measure of market potential. It is the total profit produced by buying at every valley a",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 276,
+   "kya": "the strategy is capturing market opportunity. Why? As we have seen, perfect profit is a cumulative measure and is theref",
+   "seekh": "the strategy is capturing market opportunity. Why? As we have seen, perfect profit is a cumulative measure and is theref",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 277,
+   "kya": "PROM formula: pessimistic return on margin adjusts wins/losses by a discount factor.",
+   "seekh": "PROM = pessimism-adjusted ROE - built-in overfitting discount.",
+   "bake_status": "TESTED (P5 objective function)",
+   "torch": "direction"
+  },
+  {
+   "page": 278,
+   "kya": "real time as it did in testing and that the system will lose more frequently in real time as well. It reflects these pes",
+   "seekh": "real time as it did in testing and that the system will lose more frequently in real time as well. It reflects these pes",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 279,
+   "kya": "Now let us look at the PROM of this strategy when the number of wins and losses are rather small. Adjusted Number of Win",
+   "seekh": "Now let us look at the PROM of this strategy when the number of wins and losses are rather small. Adjusted Number of Win",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 280,
+   "kya": "Subtract an exceptional winning run from performance - it may have been caused by unusual events.",
+   "seekh": "KEY: measure the strategy minus its best run before believing it.",
+   "bake_status": "TESTED (P5 objective function)",
+   "torch": "protect"
+  },
+  {
+   "page": 281,
+   "kya": "OceanofPDF.com",
+   "seekh": "OceanofPDF.com",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 282,
+   "kya": "CHAPTER 10 Optimization opens: optimization contra overfitting is the theme.",
+   "seekh": "Optimization's real job = distinguishing signal from fit.",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "direction"
+  },
+  {
+   "page": 283,
+   "kya": "Most traders performing optimization are not doing it correctly.",
+   "seekh": "Assume your optimization is wrong until proven otherwise.",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "protect"
+  },
+  {
+   "page": 284,
+   "kya": "objective function is the Sharpe Ratio. Then, the parameter pair of moving average periods that produced the historical ",
+   "seekh": "objective function is the Sharpe Ratio. Then, the parameter pair of moving average periods that produced the historical",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 285,
+   "kya": "With many strategies, dramatically different parameter sets produce similar performance.",
+   "seekh": "Performance similarity across distant parameters = plateau (good) or flat edge (bad).",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "direction"
+  },
+  {
+   "page": 286,
+   "kya": "Walk-Forward Analysis identifies the parameter set most likely to produce real-time profits.",
+   "seekh": "WFA = parameter selection by OOS, not IS.",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "direction"
+  },
+  {
+   "page": 287,
+   "kya": "The computer will sequence through each possible value of the first moving average, beginning with the first candidate f",
+   "seekh": "The computer will sequence through each possible value of the first moving average, beginning with the first candidate f",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 288,
+   "kya": "No matter the complexity of any of these three components of the optimization process, however, it still follows the sam",
+   "seekh": "No matter the complexity of any of these three components of the optimization process, however, it still follows the sam",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 289,
+   "kya": "Identify the key strategy parameters at the outset; fix the rest at reasonable values.",
+   "seekh": "Optimize few parameters; freeze the rest - DOF discipline.",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "direction"
+  },
+  {
+   "page": 290,
+   "kya": "A parameter is important if scanning it shows dramatic performance change.",
+   "seekh": "Parameter sensitivity scan = importance test.",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "direction"
+  },
+  {
+   "page": 291,
+   "kya": "indicator, rule or formula. In other words, scanning a range of 1 to 1,000 days for a short-term moving average contradi",
+   "seekh": "indicator, rule or formula. In other words, scanning a range of 1 to 1,000 days for a short-term moving average contradi",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "direction"
+  },
+  {
+   "page": 292,
+   "kya": "Scanning at steps that are too small can inadvertently produce spurious performance peaks.",
+   "seekh": "KEY: fine grids manufacture fake optima.",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "protect"
+  },
+  {
+   "page": 293,
+   "kya": "Overly fine scan ranges are a contributing factor to overfitting and all its attendant danger.",
+   "seekh": "Scan granularity is an overfitting dial.",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "protect"
+  },
+  {
+   "page": 294,
+   "kya": "Degrees of freedom = number of data points in calculations plus number of rules.",
+   "seekh": "DOF ledger: calculations + rules vs sample size.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 295,
+   "kya": "It should also contain a range of volatility levels, particularly high and low. There are two guidelines to follow. Incl",
+   "seekh": "It should also contain a range of volatility levels, particularly high and low. There are two guidelines to follow. Incl",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 296,
+   "kya": "objective function or functions must be selected. The only purpose of the objective function is to select the most robus",
+   "seekh": "objective function or functions must be selected. The only purpose of the objective function is to select the most robus",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 297,
+   "kya": "determination regarding the periodic parameter reoptimization that is part of the application of a trading strategy that",
+   "seekh": "determination regarding the periodic parameter reoptimization that is part of the application of a trading strategy that",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 298,
+   "kya": "What will such an optimization process look like? For T-bonds, it will look as follows: Optimize T-bond futures Scan Mov",
+   "seekh": "What will such an optimization process look like? For T-bonds, it will look as follows: Optimize T-bond futures Scan Mov",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 299,
+   "kya": "1/1/1997 to 12/31/1998 1/1/1999 to 12/31/2000 1/1/2001 to 12/31/2002 1/1/2003 to 12/31/2004 1/1/2005 to 12/31/2006 Total",
+   "seekh": "1/1/1997 to 12/31/1998 1/1/1999 to 12/31/2000 1/1/2001 to 12/31/2002 1/1/2003 to 12/31/2004 1/1/2005 to 12/31/2006 Total",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 300,
+   "kya": "One very important aspect of the robustness of a trading strategy is that which is revealed by an exploration of the rob",
+   "seekh": "One very important aspect of the robustness of a trading strategy is that which is revealed by an exploration of the rob",
+   "bake_status": "TESTED (P3 plateau/spike)",
+   "torch": "direction"
+  },
+  {
+   "page": 301,
+   "kya": "manner over: 1. The broadest possible range of parameter sets 2. All the major market types 3. A majority of different h",
+   "seekh": "manner over: 1. The broadest possible range of parameter sets 2. All the major market types 3. A majority of different h",
+   "bake_status": "TESTED (P3 plateau/spike)",
+   "torch": "direction"
+  },
+  {
+   "page": 302,
+   "kya": "The first measure of robust performance is to determine whether the optimization profile has some degree of statistical ",
+   "seekh": "The first measure of robust performance is to determine whether the optimization profile has some degree of statistical",
+   "bake_status": "TESTED (P3 plateau/spike)",
+   "torch": "direction"
+  },
+  {
+   "page": 303,
+   "kya": "If only 5 percent of parameter sets are profitable, the top parameter set is likely a statistical accident.",
+   "seekh": "KEY RULE: low profitable-fraction profiles make the top pick a lottery ticket.",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "protect"
+  },
+  {
+   "page": 304,
+   "kya": "not least, the strategist may find a way to arrive at a somewhat objective measure of the performance of a random strate",
+   "seekh": "not least, the strategist may find a way to arrive at a somewhat objective measure of the performance of a random strate",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 305,
+   "kya": "TABLE 10.3 A Robust Optimization Profile THE DISTRIBUTION OF THE OPTIMIZATION PROFILE Once an optimization profile has p",
+   "seekh": "TABLE 10.3 A Robust Optimization Profile THE DISTRIBUTION OF THE OPTIMIZATION PROFILE Once an optimization profile has p",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "direction"
+  },
+  {
+   "page": 306,
+   "kya": "Robustness measures of the optimization profile: top-parameter percentile, profitable fraction, distribution shape.",
+   "seekh": "Profile-level stats beat single-pick stats.",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "direction"
+  },
+  {
+   "page": 307,
+   "kya": "Positive case: smooth parameter profile with a broad high-performance plateau.",
+   "seekh": "Plateau = robustness; prefer plateau peaks.",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "direction"
+  },
+  {
+   "page": 308,
+   "kya": "Let us first consider our positive case with a smooth parameter profile. Here we see the top parameter (TPS1 on the char",
+   "seekh": "Let us first consider our positive case with a smooth parameter profile. Here we see the top parameter (TPS1 on the char",
+   "bake_status": "TESTED (P3 plateau/spike)",
+   "torch": "direction"
+  },
+  {
+   "page": 309,
+   "kya": "Negative case: spiky optimization space - neighbors of the top parameter perform poorly.",
+   "seekh": "Spiky profile = fragile fit.",
+   "bake_status": "TESTED (P3 plateau/spike)",
+   "torch": "protect"
+  },
+  {
+   "page": 310,
+   "kya": "A performance spike is typically a statistical artifact, not a real edge.",
+   "seekh": "KEY: SPIKES ARE ARTIFACTS - validate against neighbors.",
+   "bake_status": "TESTED (P3 plateau/spike)",
+   "torch": "protect"
+  },
+  {
+   "page": 311,
+   "kya": "3 −$12,000 4 −$8,000 5 −$500 6 $12,500 7 $3,000 8 −$13,000 9 −$8,000 10 $4,000 11 $6,000 12 $6,500 13 $7,000 14 $5,000 1",
+   "seekh": "3 −$12,000 4 −$8,000 5 −$500 6 $12,500 7 $3,000 8 −$13,000 9 −$8,000 10 $4,000 11 $6,000 12 $6,500 13 $7,000 14 $5,000 1",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 312,
+   "kya": "Top parameter with strong neighbors vs one whose neighbors are negative - only the former is trustworthy.",
+   "seekh": "Neighbor check: top pick must sit on a plateau.",
+   "bake_status": "TESTED (P2 opt-curve)",
+   "torch": "direction"
+  },
+  {
+   "page": 313,
+   "kya": "optimization should be expected to produce near peak profit performance. This is the major purpose of optimization. It i",
+   "seekh": "optimization should be expected to produce near peak profit performance. This is the major purpose of optimization. It i",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 314,
+   "kya": "CHAPTER 11 Walk-Forward Analysis opens: the ultimate test of robustness.",
+   "seekh": "WFA = sequential IS-optimize / OOS-trade.",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "direction"
+  },
+  {
+   "page": 315,
+   "kya": "The core question WFA answers: real robust strategy or curve-fit delusion?",
+   "seekh": "WFA exists to kill curve-fit delusions.",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "protect"
+  },
+  {
+   "page": 316,
+   "kya": "Walk-Forward Efficiency (WFE) = out-of-sample / in-sample performance ratio - robustness measure.",
+   "seekh": "KEY METRIC: WFE = OOS/IS; <100% = degradation, quantify it.",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "direction"
+  },
+  {
+   "page": 317,
+   "kya": "A sound trading strategy is likely to exceed in-sample performance if postoptimization market trends and conditions prov",
+   "seekh": "A sound trading strategy is likely to exceed in-sample performance if postoptimization market trends and conditions prov",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 318,
+   "kya": "WFA viewed as an idiot-proof way of optimizing - extensive experience supports it.",
+   "seekh": "Pardo's strongest claim: WFA makes optimization foolproof.",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "direction"
+  },
+  {
+   "page": 319,
+   "kya": "role that in-sample performance plays in a WFA is to provide a basis for comparison of out-of-sample and in-sample perfo",
+   "seekh": "role that in-sample performance plays in a WFA is to provide a basis for comparison of out-of-sample and in-sample perfo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 320,
+   "kya": "on a time-period-by-time-period basis will easily isolate and show the positive or negative impacts of unusual, nonrecur",
+   "seekh": "on a time-period-by-time-period basis will easily isolate and show the positive or negative impacts of unusual, nonrecur",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 321,
+   "kya": "The strategist will typically resort to a priori reasoning to determine the appropriate length for the optimization wind",
+   "seekh": "The strategist will typically resort to a priori reasoning to determine the appropriate length for the optimization wind",
+   "bake_status": "TESTED (P6 reopt pace)",
+   "torch": "direction"
+  },
+  {
+   "page": 322,
+   "kya": "current market conditions. For example, let us assume current market action is a strong bull market with good volatility",
+   "seekh": "current market conditions. For example, let us assume current market action is a strong bull market with good volatility",
+   "bake_status": "TESTED (P6 reopt pace)",
+   "torch": "none"
+  },
+  {
+   "page": 323,
+   "kya": "set of market conditions can persist for many years as well, in which case, the most relevant data may also be large eno",
+   "seekh": "set of market conditions can persist for many years as well, in which case, the most relevant data may also be large eno",
+   "bake_status": "TESTED (P6 reopt pace)",
+   "torch": "none"
+  },
+  {
+   "page": 324,
+   "kya": "time. The strategist, however, can make the best of this by taking advantage of the opportunities this situation present",
+   "seekh": "time. The strategist, however, can make the best of this by taking advantage of the opportunities this situation present",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 325,
+   "kya": "during the various seasons. All markets will have bull and bear cycles as they are affected by alternating patterns of c",
+   "seekh": "during the various seasons. All markets will have bull and bear cycles as they are affected by alternating patterns of c",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 326,
+   "kya": "Volatility can contract sharply and trend can evaporate because of a lack of interest in a market. After T-bills made a ",
+   "seekh": "Volatility can contract sharply and trend can evaporate because of a lack of interest in a market. After T-bills made a",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 327,
+   "kya": "Walk-forward = out-of-sample testing = double-blind testing on unseen data.",
+   "seekh": "OOS must be truly unseen - no peeking, ever.",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "protect"
+  },
+  {
+   "page": 328,
+   "kya": "parameter set can also be walked backward to the five-year period from 1/1/1985 to 12/31/1989. Given that 20 years of da",
+   "seekh": "parameter set can also be walked backward to the five-year period from 1/1/1985 to 12/31/1989. Given that 20 years of da",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 329,
+   "kya": "WFA design factors: data availability, strategy style, pace, relevancy, shelf-life.",
+   "seekh": "WFA parameters must match strategy pace and data reality.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 330,
+   "kya": "AN EXAMPLE OF A WALK-FORWARD TEST To illustrate, consider the following example of a 2-variable parameter scan done with",
+   "seekh": "AN EXAMPLE OF A WALK-FORWARD TEST To illustrate, consider the following example of a 2-variable parameter scan done with",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 331,
+   "kya": "Trading Window Tested: 1/1/2003-6/30/2003 Optimization P&L: $47,390 Annualized Optimization P&L: $11,847 Trading P&L: $2",
+   "seekh": "Trading Window Tested: 1/1/2003-6/30/2003 Optimization P&L: $47,390 Annualized Optimization P&L: $11,847 Trading P&L: $2",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "direction"
+  },
+  {
+   "page": 332,
+   "kya": "A Walk-Forward Analysis, then, is a set of individual, sequential walk- forwards performed on a comprehensive and repres",
+   "seekh": "A Walk-Forward Analysis, then, is a set of individual, sequential walk- forwards performed on a comprehensive and repres",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "direction"
+  },
+  {
+   "page": 333,
+   "kya": "In contrast, with recourse to Walk-Forward Analysis, the strategist, with little effort or risk of error, can form a sol",
+   "seekh": "In contrast, with recourse to Walk-Forward Analysis, the strategist, with little effort or risk of error, can form a sol",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 334,
+   "kya": "statistical analysis of the performance of a trading strategy trading out-of- sample certainly provides a higher degree ",
+   "seekh": "statistical analysis of the performance of a trading strategy trading out-of- sample certainly provides a higher degree",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 335,
+   "kya": "Walk-Forward Analysis to perform at a level lower than would be expected from the true robustness of the trading strateg",
+   "seekh": "Walk-Forward Analysis to perform at a level lower than would be expected from the true robustness of the trading strateg",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 336,
+   "kya": "reoptimize. It does so by systematically refreshing the parameter set of the trading strategy by keeping with a reoptimi",
+   "seekh": "reoptimize. It does so by systematically refreshing the parameter set of the trading strategy by keeping with a reoptimi",
+   "bake_status": "TESTED (P6 reopt pace)",
+   "torch": "direction"
+  },
+  {
+   "page": 337,
+   "kya": "individual walk-forwards or out-of-sample tests, a statistical analysis of all of this, and performance statistics compa",
+   "seekh": "individual walk-forwards or out-of-sample tests, a statistical analysis of all of this, and performance statistics compa",
+   "bake_status": "TESTED (P6 reopt pace)",
+   "torch": "direction"
+  },
+  {
+   "page": 338,
+   "kya": "loaded. An optimization using the two chosen variables is performed. The parameter set for RSI_CT having the best PROM i",
+   "seekh": "loaded. An optimization using the two chosen variables is performed. The parameter set for RSI_CT having the best PROM i",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 339,
+   "kya": "examination of Table 11.2 that the total net profit is $154,350 for all 30 walk-forwards. This trading strategy made mon",
+   "seekh": "examination of Table 11.2 that the total net profit is $154,350 for all 30 walk-forwards. This trading strategy made mon",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 340,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 341,
+   "kya": "TABLE 11.2 Walk-Forward Analysis is Performance Summary",
+   "seekh": "TABLE 11.2 Walk-Forward Analysis is Performance Summary",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 342,
+   "kya": "Blank/figure-only page (no extractable text).",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 343,
+   "kya": "WFE example: IS annualized $10,000 with WFE 135% predicts ~$13,500 real-time.",
+   "seekh": "KEY: WFE converts backtest into a real-time EXPECTATION with error bars.",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "direction"
+  },
+  {
+   "page": 344,
+   "kya": "to make approximately $13,500 (10,000 × 1.35 = 13,500) plus or minus in real-time annualized profits over time. WHAT IS ",
+   "seekh": "to make approximately $13,500 (10,000 × 1.35 = 13,500) plus or minus in real-time annualized profits over time. WHAT IS",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 345,
+   "kya": "A WFA clearly profitable over the full basket of markets is a very sound and robust strategy.",
+   "seekh": "Basket-level WFA profitability = the actual bar.",
+   "bake_status": "TESTED (P1 WFA/WFE)",
+   "torch": "direction"
+  },
+  {
+   "page": 346,
+   "kya": "CHAPTER 12 The Evaluation of Performance opens: judging a proven-robust strategy as an investment.",
+   "seekh": "Evaluation = investment-lens: return, risk, consistency.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 347,
+   "kya": "The risk of trading futures, which are naturally highly leveraged, is on the extreme end of the risk spectrum and even w",
+   "seekh": "The risk of trading futures, which are naturally highly leveraged, is on the extreme end of the risk spectrum and even w",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 348,
+   "kya": "runs a risk of the loss of all of the invested capital and more. Consequently, the return must be greater to compensate ",
+   "seekh": "runs a risk of the loss of all of the invested capital and more. Consequently, the return must be greater to compensate",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 349,
+   "kya": "The other two major forms of identifiable risk of a trading strategy are the risk per trade and the overnight risk. Risk",
+   "seekh": "The other two major forms of identifiable risk of a trading strategy are the risk per trade and the overnight risk. Risk",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 350,
+   "kya": "There are two main points, however, that can be observed in this regard. The first is more straightforward and more read",
+   "seekh": "There are two main points, however, that can be observed in this regard. The first is more straightforward and more read",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 351,
+   "kya": "Mandelbrot: fractal geometry - market returns have fat tails; normal assumptions understate risk.",
+   "seekh": "Fat tails are measurement-relevant, not academic.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 352,
+   "kya": "Understand the market conditions under which the maximum drawdown occurred.",
+   "seekh": "MDD context > MDD number.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 353,
+   "kya": "Maximum drawdown, one may hope, is the largest decline in equity that a trader must live through. MDD can often be of lo",
+   "seekh": "Maximum drawdown, one may hope, is the largest decline in equity that a trader must live through. MDD can often be of lo",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 354,
+   "kya": "These periods of run-up define the optimal trading conditions for the trading strategy. In other words, the type of mark",
+   "seekh": "These periods of run-up define the optimal trading conditions for the trading strategy. In other words, the type of mark",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 355,
+   "kya": "Maximum drawdown is the maximum risk the account must absorb; capital must survive it and keep trading.",
+   "seekh": "KEY: capitalize to survive MDD and continue.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 356,
+   "kya": "to sustain a maximum, or perhaps greater, drawdown and still be in a position to continue trading. At minimum, therefore",
+   "seekh": "to sustain a maximum, or perhaps greater, drawdown and still be in a position to continue trading. At minimum, therefore",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 357,
+   "kya": "RC = $55,000 This RC of $55,000 can sustain a $15,000 drawdown and still afford at $40,000 to make a number of trades wi",
+   "seekh": "RC = $55,000 This RC of $55,000 can sustain a $15,000 drawdown and still afford at $40,000 to make a number of trades wi",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 358,
+   "kya": "this profit represents a RAR of 5 percent per year on dollars invested and at risk of loss. This doesn’t sound quite as ",
+   "seekh": "this profit represents a RAR of 5 percent per year on dollars invested and at risk of loss. This doesn’t sound quite as",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 359,
+   "kya": "Return/Retracement Ratio = annualized profit / maximum drawdown.",
+   "seekh": "RRR = the core risk-adjusted OF candidate.",
+   "bake_status": "TESTED (P5 objective function)",
+   "torch": "direction"
+  },
+  {
+   "page": 360,
+   "kya": "though, shows the vast potential that exists in one market and in one time frame (see Table 12.1).2 Perfect Profit, even",
+   "seekh": "though, shows the vast potential that exists in one market and in one time frame (see Table 12.1).2 Perfect Profit, even",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 361,
+   "kya": "TABLE 12.1 Perfect Profit for Five Markets and Five Time Degrees for Five Years (01/2002-12/2006)",
+   "seekh": "TABLE 12.1 Perfect Profit for Five Markets and Five Time Degrees for Five Years (01/2002-12/2006)",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 362,
+   "kya": "Consistency is one of the most fundamental characteristics of a good strategy.",
+   "seekh": "Consistency bar: year-by-year, not aggregate.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 363,
+   "kya": "Quick consistency check: remove the maximum value from each category and recalculate.",
+   "seekh": "Max-stripped stats = overfitting-resistant summary.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 364,
+   "kya": "Assume that a trading model has a walk-forward profit of $50,000, with a maximum drawdown of $10,000 over the five years",
+   "seekh": "Assume that a trading model has a walk-forward profit of $50,000, with a maximum drawdown of $10,000 over the five years",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 365,
+   "kya": "enjoyed great prosperity in 2001 and declining prosperity in 2002 and 2003. It ran into bad times in 2004 and 2005. It i",
+   "seekh": "enjoyed great prosperity in 2001 and declining prosperity in 2002 and 2003. It ran into bad times in 2004 and 2005. It i",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 366,
+   "kya": "TABLE 12.4 Case 3—Excellent Distribution of Performance Year Profit Drawdown 2001 $8,000 $10,000 2002 $7,000 $3,000 2003",
+   "seekh": "TABLE 12.4 Case 3—Excellent Distribution of Performance Year Profit Drawdown 2001 $8,000 $10,000 2002 $7,000 $3,000 2003",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 367,
+   "kya": "has a favorable decline in drawdowns from 2001 forward. Furthermore, it is positively thriving in 2005 with its best per",
+   "seekh": "has a favorable decline in drawdowns from 2001 forward. Furthermore, it is positively thriving in 2005 with its best per",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 368,
+   "kya": "OceanofPDF.com",
+   "seekh": "OceanofPDF.com",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 369,
+   "kya": "CHAPTER 13 The Many Faces of Overfitting opens: terminology confusion masks a serious confusion of ideas.",
+   "seekh": "Overfitting chapter = the book's core.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 370,
+   "kya": "This problem is not simply one of semantics, however. This confusion in terminology masks a more serious confusion about",
+   "seekh": "This problem is not simply one of semantics, however. This confusion in terminology masks a more serious confusion about",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 371,
+   "kya": "An overfit strategy is by definition unsuitable for producing real-time trading profits.",
+   "seekh": "KEY DEFINITION: overfit = unsuitable for real-time, regardless of backtest.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 372,
+   "kya": "One very big difference between an overfit strategy and a strategy that is the result of flawed research is that an over",
+   "seekh": "One very big difference between an overfit strategy and a strategy that is the result of flawed research is that an over",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 373,
+   "kya": "developed.” It brings to mind the old adage, “Hindsight is twenty-twenty.” There are some, of course, who develop tradin",
+   "seekh": "developed.” It brings to mind the old adage, “Hindsight is twenty-twenty.” There are some, of course, who develop tradin",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 374,
+   "kya": "Profit went up 50 percent because the risk doubled - the strategist does not notice.",
+   "seekh": "KEY EXAMPLE: profit gains from risk increases are illusions.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 375,
+   "kya": "important source of insight and provides an opportunity for potential improvements. How then, in more general terms, is ",
+   "seekh": "important source of insight and provides an opportunity for potential improvements. How then, in more general terms, is",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 376,
+   "kya": "The statistician's forecasting model: abandoning sound statistical theory = exercise in overfitting.",
+   "seekh": "Abandoning theory for fit = classic overfit path.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 377,
+   "kya": "exercise in overfitting. How? The statistician abandoned sound statistical theory in the construction of his forecasting",
+   "seekh": "exercise in overfitting. How? The statistician abandoned sound statistical theory in the construction of his forecasting",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 378,
+   "kya": "to produce robust predictions, just as proper optimization procedures must be followed when building a trading model tha",
+   "seekh": "to produce robust predictions, just as proper optimization procedures must be followed when building a trading model tha",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 379,
+   "kya": "Due largely to these new modeling and mathematical methods, the academic community is more in alignment with the long-st",
+   "seekh": "Due largely to these new modeling and mathematical methods, the academic community is more in alignment with the long-st",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 380,
+   "kya": "Adding a second variable boosted performance 150 percent - so the trader adds two more.",
+   "seekh": "Variable-adding spiral: each addition needs OOS proof.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 381,
+   "kya": "Real-time symptoms of an overfit model: devastating losses - the backtest gives nothing back.",
+   "seekh": "Overfit = guaranteed real-time disappointment.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 382,
+   "kya": "burden. In contrast, the effects of a severe case of overfitting is comparable to what happens to a swift race car when ",
+   "seekh": "burden. In contrast, the effects of a severe case of overfitting is comparable to what happens to a swift race car when",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 383,
+   "kya": "Causes of overfitting: incorrect optimization methods, big win in small trade sample, absence of WFA.",
+   "seekh": "KEY CAUSE LIST: bad optimization + small samples + no WFA.",
+   "bake_status": "TESTED (P4 DOF)",
+   "torch": "protect"
+  },
+  {
+   "page": 384,
+   "kya": "Degrees-of-freedom count example: 62 DOF consumed by rules on a modest sample.",
+   "seekh": "Count your DOF explicitly - 62 spent on rules is a burden.",
+   "bake_status": "TESTED (P4 DOF)",
+   "torch": "protect"
+  },
+  {
+   "page": 385,
+   "kya": "Consider a second data sample consisting of 1,000 days of open, highs, lows, and closes. Deduct 57 degrees of freedom fo",
+   "seekh": "Consider a second data sample consisting of 1,000 days of open, highs, lows, and closes. Deduct 57 degrees of freedom fo",
+   "bake_status": "TESTED (P4 DOF)",
+   "torch": "none"
+  },
+  {
+   "page": 386,
+   "kya": "A moving-average strategy consuming 102 degrees of freedom heavily burdens the data sample.",
+   "seekh": "KEY: simple-seeming strategies can eat 100+ DOF.",
+   "bake_status": "TESTED (P4 DOF)",
+   "torch": "protect"
+  },
+  {
+   "page": 387,
+   "kya": "The importance of the size of the historical sample has been established in previous discussions in this book. It is imp",
+   "seekh": "The importance of the size of the historical sample has been established in previous discussions in this book. It is imp",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 388,
+   "kya": "Standard error of 100 trades = 1/sqrt(100) = 10 percent.",
+   "seekh": "SE formula: 1/sqrt(n) - 100 trades = 10% error bar.",
+   "bake_status": "TESTED (P8 standard error)",
+   "torch": "direction"
+  },
+  {
+   "page": 389,
+   "kya": "This topic has been touched upon in various places throughout this book. It is both easy to describe but not always so e",
+   "seekh": "This topic has been touched upon in various places throughout this book. It is both easy to describe but not always so e",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "none"
+  },
+  {
+   "page": 390,
+   "kya": "Difference between a 91- and 90-period moving average is insignificant (1.1 percent) - fine steps chase noise.",
+   "seekh": "KEY: adjacent-parameter differences < noise = fake precision.",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "protect"
+  },
+  {
+   "page": 391,
+   "kya": "Optimizing 30 to 100 days in steps of 5 is more appropriate than steps of 1.",
+   "seekh": "PRACTICAL RULE: step size ~5 for MA ranges 30-100.",
+   "bake_status": "TESTED (P7 scan granularity)",
+   "torch": "direction"
+  },
+  {
+   "page": 392,
+   "kya": "The Walk-Forward Test as the cure for overfitting, hindsight abuse, and statistical causes.",
+   "seekh": "WFA = the overfitting cure, formally.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 393,
+   "kya": "a profit in the walk-forward. This is its major contribution to the art of trading strategy development. The second impo",
+   "seekh": "a profit in the walk-forward. This is its major contribution to the art of trading strategy development. The second impo",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 394,
+   "kya": "CHAPTER 14 Trading the Strategy opens: idea -> real-time trading is a long path.",
+   "seekh": "Trading live = final exam with new failure modes.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 395,
+   "kya": "2. Maximum Risk 3. Real-time compared to test performance This chapter will address these issues and more. But before di",
+   "seekh": "2. Maximum Risk 3. Real-time compared to test performance This chapter will address these issues and more. But before di",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 396,
+   "kya": "Many who attempt to trade fail because they do not master their own emotional and mental horizons.",
+   "seekh": "Psychology kills systems as often as statistics.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 397,
+   "kya": "Poor Strategy If a trading strategy is performing at a subpar level, below expectations for any reason, it is always pos",
+   "seekh": "Poor Strategy If a trading strategy is performing at a subpar level, below expectations for any reason, it is always pos",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 398,
+   "kya": "There are no real hard and fast guidelines to provide other than to note that the best that any trader can do is to do h",
+   "seekh": "There are no real hard and fast guidelines to provide other than to note that the best that any trader can do is to do h",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 399,
+   "kya": "MAXIMUM RISK: evaluating the risk of catastrophic loss in real time.",
+   "seekh": "Catastrophic-risk assessment is a standing duty.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 400,
+   "kya": "sensitive to the evaluation of its performance based upon current trading conditions. A subjective—or objective, for the",
+   "seekh": "sensitive to the evaluation of its performance based upon current trading conditions. A subjective—or objective, for the",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 401,
+   "kya": "System stop-loss: $10,000 - analogous to a stop on an open position, at strategy level.",
+   "seekh": "Strategy-level stop = kill-switch before account damage.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 402,
+   "kya": "A structural shift in market conditions can be toxic to the strategy.",
+   "seekh": "Regime toxicity monitoring = survival skill.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 403,
+   "kya": "Required Capital = drawdown / fraction: $18,000/40% = $45,000.",
+   "seekh": "Capital formula: DD / allowed-DD-fraction.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 404,
+   "kya": "Without real-time vs historical evaluation, the trader cannot know whether live performance is acceptable.",
+   "seekh": "Continuous live/sim comparison is non-negotiable.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 405,
+   "kya": "The standard deviation of each average value should also be calculated. It may seem like a lot of numbers, but they are ",
+   "seekh": "The standard deviation of each average value should also be calculated. It may seem like a lot of numbers, but they are",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 406,
+   "kya": "conditions the same as that of the test period. What happened? This outcome would suggest a strategy failure for any of ",
+   "seekh": "conditions the same as that of the test period. What happened? This outcome would suggest a strategy failure for any of",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 407,
+   "kya": "Know the profile of wins and their volatility; an unusually large profit often has a specific cause.",
+   "seekh": "Decompose big wins: luck or design?",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 408,
+   "kya": "A graphical view of these trades, runs, and equity swings can be obtained through a review of a bar chart with trades an",
+   "seekh": "A graphical view of these trades, runs, and equity swings can be obtained through a review of a bar chart with trades an",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 409,
+   "kya": "PERFORMANCE QUIRKS Consider three different real-time trading outcomes. In the first case, the trading strategy produces",
+   "seekh": "PERFORMANCE QUIRKS Consider three different real-time trading outcomes. In the first case, the trading strategy produces",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 410,
+   "kya": "The windfall profit: nobody complains, but windfalls are not skill.",
+   "seekh": "Windfalls must be stripped from skill assessment.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 411,
+   "kya": "One can reason both ways. In truth, the huge profits that were the result of these events are the very definition a wind",
+   "seekh": "One can reason both ways. In truth, the huge profits that were the result of these events are the very definition a wind",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 412,
+   "kya": "A good trader knows the difference between luck and skill; skill keeps you trading in bad times.",
+   "seekh": "Luck/skill separation = the final doctrine.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 413,
+   "kya": "Flat production: a run of uneventful wins and losses may signal a dead edge.",
+   "seekh": "Flat equity = possible edge decay; investigate.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 414,
+   "kya": "significant as it is dramatic. It is that great leap from idea to reality that all creators experience. The trader can b",
+   "seekh": "significant as it is dramatic. It is that great leap from idea to reality that all creators experience. The trader can b",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 415,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 416,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 417,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 418,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 419,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 420,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 421,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 422,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 423,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 424,
+   "kya": "Endnotes/citation notes for the chapters.",
+   "seekh": "Citations only.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 425,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 426,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 427,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 428,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 429,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 430,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 431,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 432,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 433,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 434,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 435,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 436,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 437,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 438,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 439,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 440,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 441,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 442,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 443,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 444,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 445,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 446,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 447,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 448,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 449,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 450,
+   "kya": "Back-of-book index entries.",
+   "seekh": "Navigation only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  }
+ ],
+ "zero_miss_check": {
+  "total": 450,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ },
+ "note": "PDF page numbers = fulltext ===PAGE n=== markers (books/pardo_evaluation_fulltext.txt, 450 pages).",
+ "counters": {
+  "bake_status": {
+   "DATA-NA": 28,
+   "NO-BAKE": 366,
+   "TESTED": 56
+  },
+  "torch": {
+   "none": 170,
+   "direction": 173,
+   "protect": 88,
+   "loss-kam": 19
+  }
+ },
+ "tested_note": "TESTED pages mapped to cells P1-P9 (harness/exp311_b7_cells.py); verdicts in cells_b7_results.json + exp311_b7_gauntlet.json (ZERO BAKE)."
+}

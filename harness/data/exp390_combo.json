@@ -1,0 +1,229 @@
+{
+ "exp": "exp390 SACH-1 COMBO: seekh-combine overlays on honest 0DTE 15:00 family (1-day lag, comm incl.)",
+ "variants": {},
+ "detail": {
+  "w10_995_h15": {
+   "BASE_full_size": {
+    "days": 1424,
+    "net": 8426.0,
+    "worst_dd": -4683.0,
+    "sharpe": 0.77,
+    "avg": 5.92,
+    "risk_on_days": 1424
+   },
+   "S4_200DMA_half": {
+    "days": 1424,
+    "net": 8201.5,
+    "worst_dd": -3203.5,
+    "sharpe": 0.88,
+    "avg": 5.76,
+    "risk_on_days": 1424
+   },
+   "S4b_200DMA_skip": {
+    "days": 1424,
+    "net": 7977.0,
+    "worst_dd": -2369.0,
+    "sharpe": 0.92,
+    "avg": 5.6,
+    "risk_on_days": 1136
+   },
+   "S5_contango_half": {
+    "days": 1424,
+    "net": 6748.0,
+    "worst_dd": -4651.0,
+    "sharpe": 0.67,
+    "avg": 4.74,
+    "risk_on_days": 1424
+   },
+   "S6_COMBO_half": {
+    "days": 1424,
+    "net": 6901.0,
+    "worst_dd": -3137.3,
+    "sharpe": 0.78,
+    "avg": 4.85,
+    "risk_on_days": 1424
+   }
+  },
+  "w10_99_h15": {
+   "BASE_full_size": {
+    "days": 1288,
+    "net": 7941.0,
+    "worst_dd": -3524.0,
+    "sharpe": 0.75,
+    "avg": 6.17,
+    "risk_on_days": 1288
+   },
+   "S4_200DMA_half": {
+    "days": 1288,
+    "net": 7139.0,
+    "worst_dd": -3064.0,
+    "sharpe": 0.81,
+    "avg": 5.54,
+    "risk_on_days": 1288
+   },
+   "S4b_200DMA_skip": {
+    "days": 1288,
+    "net": 6337.0,
+    "worst_dd": -3528.0,
+    "sharpe": 0.77,
+    "avg": 4.92,
+    "risk_on_days": 1010
+   },
+   "S5_contango_half": {
+    "days": 1288,
+    "net": 6038.0,
+    "worst_dd": -3428.0,
+    "sharpe": 0.62,
+    "avg": 4.69,
+    "risk_on_days": 1288
+   },
+   "S6_COMBO_half": {
+    "days": 1288,
+    "net": 5780.3,
+    "worst_dd": -3621.7,
+    "sharpe": 0.68,
+    "avg": 4.49,
+    "risk_on_days": 1288
+   }
+  },
+  "w10_995_h10": {
+   "BASE_full_size": {
+    "days": 1602,
+    "net": 6383.0,
+    "worst_dd": -4993.0,
+    "sharpe": 0.32,
+    "avg": 3.98,
+    "risk_on_days": 1602
+   },
+   "S4_200DMA_half": {
+    "days": 1602,
+    "net": 5750.5,
+    "worst_dd": -4667.5,
+    "sharpe": 0.33,
+    "avg": 3.59,
+    "risk_on_days": 1602
+   },
+   "S4b_200DMA_skip": {
+    "days": 1602,
+    "net": 5118.0,
+    "worst_dd": -4670.0,
+    "sharpe": 0.31,
+    "avg": 3.19,
+    "risk_on_days": 1300
+   },
+   "S5_contango_half": {
+    "days": 1602,
+    "net": 4820.5,
+    "worst_dd": -4993.0,
+    "sharpe": 0.26,
+    "avg": 3.01,
+    "risk_on_days": 1602
+   },
+   "S6_COMBO_half": {
+    "days": 1602,
+    "net": 4625.5,
+    "worst_dd": -4667.5,
+    "sharpe": 0.27,
+    "avg": 2.89,
+    "risk_on_days": 1602
+   }
+  },
+  "w10_99_h10": {
+   "BASE_full_size": {
+    "days": 1542,
+    "net": 862.0,
+    "worst_dd": -9703.0,
+    "sharpe": 0.04,
+    "avg": 0.56,
+    "risk_on_days": 1542
+   },
+   "S4_200DMA_half": {
+    "days": 1542,
+    "net": 707.5,
+    "worst_dd": -9106.0,
+    "sharpe": 0.04,
+    "avg": 0.46,
+    "risk_on_days": 1542
+   },
+   "S4b_200DMA_skip": {
+    "days": 1542,
+    "net": 553.0,
+    "worst_dd": -8848.0,
+    "sharpe": 0.03,
+    "avg": 0.36,
+    "risk_on_days": 1241
+   },
+   "S5_contango_half": {
+    "days": 1542,
+    "net": -1113.5,
+    "worst_dd": -10432.0,
+    "sharpe": -0.05,
+    "avg": -0.72,
+    "risk_on_days": 1542
+   },
+   "S6_COMBO_half": {
+    "days": 1542,
+    "net": -496.0,
+    "worst_dd": -9413.7,
+    "sharpe": -0.03,
+    "avg": -0.32,
+    "risk_on_days": 1542
+   }
+  }
+ },
+ "verdict": {
+  "w10_995_h15": {
+   "base": {
+    "days": 1424,
+    "net": 8426.0,
+    "worst_dd": -4683.0,
+    "sharpe": 0.77,
+    "avg": 5.92,
+    "risk_on_days": 1424
+   },
+   "adopt_candidates": {
+    "S4_200DMA_half": {
+     "days": 1424,
+     "net": 8201.5,
+     "worst_dd": -3203.5,
+     "sharpe": 0.88,
+     "avg": 5.76,
+     "risk_on_days": 1424
+    }
+   }
+  },
+  "w10_99_h15": {
+   "base": {
+    "days": 1288,
+    "net": 7941.0,
+    "worst_dd": -3524.0,
+    "sharpe": 0.75,
+    "avg": 6.17,
+    "risk_on_days": 1288
+   },
+   "adopt_candidates": {}
+  },
+  "w10_995_h10": {
+   "base": {
+    "days": 1602,
+    "net": 6383.0,
+    "worst_dd": -4993.0,
+    "sharpe": 0.32,
+    "avg": 3.98,
+    "risk_on_days": 1602
+   },
+   "adopt_candidates": {}
+  },
+  "w10_99_h10": {
+   "base": {
+    "days": 1542,
+    "net": 862.0,
+    "worst_dd": -9703.0,
+    "sharpe": 0.04,
+    "avg": 0.56,
+    "risk_on_days": 1542
+   },
+   "adopt_candidates": {}
+  }
+ }
+}

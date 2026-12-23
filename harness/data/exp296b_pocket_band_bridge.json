@@ -1,0 +1,59 @@
+{
+ "exp": "exp296b",
+ "idea": "BRIDGE round: exp296 ke 2 fails (era-split, dd) ke bridges \u2014 band-split + causal-fidelity check",
+ "forensic": "per-chunk delta (base vs nobreadth): damage 5 chunks me concentrated (2022-05 -149, 2022-08 -108, 2017-08 -75), fayda chunks me (2020-06 +1318 chunk-sum, cascade net +248 hi). Chunk-sum != cascade (known).",
+ "bridge_design": "pocket_breadth_band config (default (0.5,0.65) inert) \u2014 band sub-split: value-negative part alag karo",
+ "bridges_10y": {
+  "baseline": {
+   "net": 22620.02,
+   "pre": 9985,
+   "post": 12635,
+   "worstDD": -938.5,
+   "trades": 2927
+  },
+  "BR1_bandLo_0.5-0.55": {
+   "tag": "base10_b46_bandLo",
+   "net": 23037.86,
+   "delta": 417.84,
+   "pre": 10469,
+   "post": 12569,
+   "worstDD": -938.5,
+   "trades": 2931,
+   "note": "dd EXACT SAME, pre +484, post -66"
+  },
+  "BR2_bandHi_0.55-0.65": {
+   "tag": "base10_b46_bandHi",
+   "net": 22450.53,
+   "delta": -169.49,
+   "worstDD": -1002.29,
+   "trades": 2932,
+   "note": "upper-band blocking = damage source"
+  },
+  "ref_nobreadth": {
+   "net": 22868.38,
+   "delta": 248.36,
+   "worstDD": -1002.29
+  }
+ },
+ "causal_fidelity_live_check": {
+  "utc_bandLo": {
+   "tag": "base10_b46_bandLo_utc",
+   "net": 21429.13,
+   "trades": 2849,
+   "worstDD": -1110.22
+  },
+  "utc_fullband_exp295": {
+   "net": 21440.67
+  },
+  "conclusion": "CAUSAL bp me breadth blocking (koi bhi band) ~ -1,180 value-negative. LIVE jawab: breadth leg OFF in live; l3 leg causal+carrier, wo rahega. bandLo sirf backtest-world optimal hai (legacy skewed bp)."
+ },
+ "bake_bar_check_bandLo": {
+  "official_no_harm": "PASS (EXACT identical 70t +6,187.57)",
+  "ten_y_better": "PASS (+417.84)",
+  "dd_no_worse": "PASS (worstDD EXACT same -938.5)",
+  "era_dono_better": "FAIL marginal (post -66 = 0.5% of post net)",
+  "tests": "130 PASS"
+ },
+ "verdict": "Bridge dd-rule FIX kar gaya (4 rules pass ab, 1 marginal fail era -66). Ab bhi formal bar ke liye user-waiver chahiye. LIVE-form alag hai: live me breadth-leg OFF (causal proof) \u2014 wo kisi bake se independent live-prep decision hai.",
+ "files": "tradebot/smart_exit.py (pocket_breadth_band param, default-inert), /tmp tags base10_b46_bandLo, base10_b46_bandHi, base10_b46_bandLo_utc"
+}

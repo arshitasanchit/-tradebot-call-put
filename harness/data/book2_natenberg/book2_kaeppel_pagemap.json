@@ -1,0 +1,1545 @@
+{
+ "book": "BOOK#2 — file label 'Natenberg Option Volatility & Pricing' but ACTUAL CONTENT = Jay Kaeppel, 'The Option Trader's Guide to Probability, Volatility, and Timing' (Wiley 2002, ISBN 0-471-22619-X). Identity verified: fulltext 'Natenberg'=0 hits, 'Kaeppel'=8 hits, title/copyright pages 2/6/7. Zero-miss discipline: documented here; proceeding with ACTUAL content per BOOK CHAKRA.",
+ "identity_evidence": {
+  "natenberg_hits": 0,
+  "kaeppel_hits": 8,
+  "pages_total": 288,
+  "empty_pages_print_art": [
+   1,
+   3,
+   9,
+   37,
+   53,
+   71,
+   115,
+   147,
+   155,
+   195,
+   227,
+   239,
+   253,
+   267
+  ]
+ },
+ "chapters": {
+  "p1-17": "front matter/title/copyright/dedication/contents/foreword (Thom Hartle)",
+  "p18-36": "Ch1 Introduction — risk curves, worst-case-first, expiration-only curve hides path risk, Case1 Coffee ratio spread, Case2 S&P synthetic",
+  "p38-52": "Ch2 Basics of Options — definitions, intrinsic/extrinsic, ITM/OTM tradeoffs (Tables 2.1-2.4, Figs 2.1-2.9)",
+  "p54-63": "Ch3 Reasons to Trade Options — 3 uses: leverage, hedge, neutral",
+  "p64-70": "Ch4 Option Pricing — BSM inputs, Table 4.1 vol effect, Table 4.2 theoretical vs market (near-money most accurate), Table 4.3 decay grid, theory-vs-reality (bid/ask dominates)",
+  "p72-79": "Ch5 Time Decay — acceleration, Table 5.1 weekly decay, Table 5.2 break-even drift + prob decline",
+  "p80-97": "Ch6 Volatility — historical/implied, relative-vol-rank 2yr decile (1-10), skew, Tables 6.2-6.9 vol-level & vega-maturity effects",
+  "p98-114": "Ch7 Probability — buyer <50% / writer >50%, delta as prob proxy, straddle comparison (Figs 7.4-7.7, Table 7.4), correct/incorrect prob use",
+  "p116-123": "Ch8 Market Timing — 4 situations, x-days-later entry testing, vol-ratio (6d/100d) quiet-market measure, ADX/DMI",
+  "p124-128+": "Ch9 Trading Realities — exercise/assignment, automatic exercise, early-assignment risk in spreads/backspread",
+  "p129-146": "Ch9 end (bid/ask, limits) + Ch10 Important Concepts (traps, keys, ITM-buy/OTM-write)",
+  "p148-154": "Ch11 Strategy Guides Overview — 2x2 matrix (vol-rank x directional/neutral), template per strategy chapter",
+  "p156-167": "Ch12 Buy a Naked Option — delta>=50 rule, >=30 DTE, deep-ITM vol-insulation, Great Paradox, staggered exits, exit before final 2wk decay zone",
+  "p168-181": "Ch13 Buy a Backspread — credit entry, skew edge, never hold to expiry, 2sd targets, low-vol entry",
+  "p182-192+": "Ch14 Calendar Spread — 15% IV disparity rule, rel-vol-rank<6, sell <=45 DTE, delta 35-65 band",
+  "p190-194": "Ch14 end — calendar vol-decline danger, management rules",
+  "p196-207": "Ch15 Buy a Straddle — 74-day rule, rank 1-3, partial+trail exits, overstaying danger",
+  "p208-217": "Ch16 Sell a Vertical Spread — delta<=40 written, <=60 DTE, stop=max-credit, 80% profit target, don't hold last dollar",
+  "p218-226": "Ch17 Sell a Naked Put — willingness-to-own, delta<=-50, gap risk, risk-the-savings rule",
+  "p228-238": "Ch18 Write a Covered Call — high IV only, OTM only, partial-write ratio",
+  "p240-252": "Ch19 Butterfly — 1:2:1, high IV, limit orders, time-premium-based exits, expiration-max illusion",
+  "p254-288": "Ch20 Placing Trades + Epilogue + Appendices",
+  "p257-263": "Ch20 Placing Trades — order scripts per strategy",
+  "p264-266": "Epilogue — situation-strategy map, exit-at-entry discipline",
+  "p268-271": "Appendix A PROVEST framework + full strategy rule table",
+  "p272-281": "Appendix B exchanges/brokers/symbols/volume (2001-era reference)",
+  "p282-288": "Index"
+ },
+ "pages": {
+  "1": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "2": {
+   "kya": "Title page — actual book: Kaeppel, Option Trader's Guide to Probability, Volatility, and Timing",
+   "seekh": "IDENTITY-FIX documented",
+   "status": "DEEP-READ"
+  },
+  "3": {
+   "kya": "empty print page",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "4": {
+   "kya": "half-title",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "5": {
+   "kya": "Wiley Trading Series note",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "6": {
+   "kya": "title page repeat",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "7": {
+   "kya": "copyright ©2002 Jay Kaeppel, ISBN 0-471-22619-X",
+   "seekh": "IDENTITY-FIX evidence",
+   "status": "DEEP-READ"
+  },
+  "8": {
+   "kya": "dedication",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "9": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "10": {
+   "kya": "Contents ch1-3",
+   "seekh": "chapter map",
+   "status": "DEEP-READ"
+  },
+  "11": {
+   "kya": "Contents ch4-6",
+   "seekh": "chapter map",
+   "status": "DEEP-READ"
+  },
+  "12": {
+   "kya": "Contents ch7-10",
+   "seekh": "chapter map",
+   "status": "DEEP-READ"
+  },
+  "13": {
+   "kya": "Contents ch11-14",
+   "seekh": "chapter map",
+   "status": "DEEP-READ"
+  },
+  "14": {
+   "kya": "Contents ch15-18",
+   "seekh": "chapter map",
+   "status": "DEEP-READ"
+  },
+  "15": {
+   "kya": "Contents ch19-20+apps",
+   "seekh": "chapter map: App A PROVEST method criteria",
+   "status": "DEEP-READ"
+  },
+  "16": {
+   "kya": "Foreword: options differ by leverage + time decay; most traders don't understand IV/time decay/OTM-vs-ITM; objective entry AND exit guidelines",
+   "seekh": "supports structured-approach rule",
+   "status": "DEEP-READ"
+  },
+  "17": {
+   "kya": "Foreword end: objectivity + details = value; avoid anecdotal examples",
+   "seekh": "reporting discipline",
+   "status": "DEEP-READ"
+  },
+  "18": {
+   "kya": "Ch1 start: option trading success needs consistent application of key concepts",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "19": {
+   "kya": "focus = HOW to trade options not textbook; no candy-coating",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "20": {
+   "kya": "90%+ option traders lose; structured approach essential; plan before trading",
+   "seekh": "supports 2b rules (plan-first)",
+   "status": "DEEP-READ"
+  },
+  "21": {
+   "kya": "plan each trade's management in advance; examine best/worst case; objective exit criteria for profit AND loss",
+   "seekh": "engine already: tp_pct + time_stop (APPLIED-EXISTING)",
+   "status": "DEEP-READ"
+  },
+  "22": {
+   "kya": "benefits of objective approach: eliminates emotional decisions; plan = road map",
+   "seekh": "process",
+   "status": "DEEP-READ"
+  },
+  "23": {
+   "kya": "3 steps: criteria → confidence → discipline; RISK CURVES: break-even, prob of profit, max risk, profit potential; only questions: what must happen to make money + worst case",
+   "seekh": "engine mirrors: premium-paid vs tp target",
+   "status": "DEEP-READ"
+  },
+  "24": {
+   "kya": "Fig 1.1 IBM 85-call risk curves at 6 dates; time decay shifts curves down/right; larger move needed as time passes",
+   "seekh": "APPLIED-EXISTING: time_stop_bars=18 embodies this",
+   "status": "DEEP-READ"
+  },
+  "25": {
+   "kya": "break-even 98.25 = strike+premium; prob 39%; max risk = premium $1325 limited",
+   "seekh": "engine: tp_pct=9 vs premium paid",
+   "status": "DEEP-READ"
+  },
+  "26": {
+   "kya": "Fig 1.2 expanded range: 173% return possible; right question = worst-case, not how-much-can-I-make",
+   "seekh": "risk-first = bake-bar worstDD rule alignment",
+   "status": "DEEP-READ"
+  },
+  "27": {
+   "kya": "realities list: 'If you increase your trading size after a string of winners, the next trade will be a big loser' — CROSS-BOOK CONFIRMATION of 2b-M1 STREAK RULE (from Sinclair session)",
+   "seekh": "SUPPORTS 2b-M1 (already baked)",
+   "status": "DEEP-READ"
+  },
+  "28": {
+   "kya": "avoid the big hit; plan worst-case in advance; safety net",
+   "seekh": "supports worstDD no-worse bake-bar rule",
+   "status": "DEEP-READ"
+  },
+  "29": {
+   "kya": "winners focus on cutting losses + controlling risk; Case1 intro: Coffee ratio spread 1x700c / 2x750c",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "30": {
+   "kya": "ratio spread at expiration: 91% prob profit, unlimited risk above 8098, max profit $2032 — expiration-only view misleads",
+   "seekh": "path-risk seekh",
+   "status": "DEEP-READ"
+  },
+  "31": {
+   "kya": "ratio spread details: initial credit $413, 67 DTE; pre-expiration curves show the real risk",
+   "seekh": "path-risk seekh",
+   "status": "DEEP-READ"
+  },
+  "32": {
+   "kya": "REAL RISK = sustained move immediately after entry, not final position; advance planning, not reaction",
+   "seekh": "engine: entry regime gates + day-hilo already; worstDD measured",
+   "status": "DEEP-READ"
+  },
+  "33": {
+   "kya": "Case2 S&P synthetic long (long OTM call + short OTM put); 80% prob profit at expiration",
+   "seekh": "path-risk seekh",
+   "status": "DEEP-READ"
+  },
+  "34": {
+   "kya": "synthetic details: Fig 1.6 pre-expiration curves = large open loss if S&P declines soon after entry",
+   "seekh": "path-risk seekh",
+   "status": "DEEP-READ"
+  },
+  "35": {
+   "kya": "note: point is risk-planning, not that synthetics bad; single expiration curve never tells full story",
+   "seekh": "reporting seekh: our trade_log + dd metrics = path-aware",
+   "status": "DEEP-READ"
+  },
+  "36": {
+   "kya": "Ch1 summary: options not point-for-point",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "37": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "38": {
+   "kya": "Ch2 start: vocabulary; options results vary by strike/expiry choice",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "39": {
+   "kya": "definitions: call/put/underlying/buyer/writer/premium (100x quote)/strike",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "40": {
+   "kya": "expiration (3rd Friday), cycles, fair value, ITM/OTM definitions",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "41": {
+   "kya": "ATM (nearest strike), intrinsic value, extrinsic/time premium, time decay ref, long/short, buy-premium",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "42": {
+   "kya": "naked option, spread, historic vol (±X% 12mo), implied vol, overvalued/undervalued (model vs market)",
+   "seekh": "reference; overvalued/undervalued = edge concept used in q2 seekh",
+   "status": "DEEP-READ"
+  },
+  "43": {
+   "kya": "Table 2.1 IBM option grid Jan 5 (strike x expiry prices)",
+   "seekh": "reference table",
+   "status": "DEEP-READ"
+  },
+  "44": {
+   "kya": "Figs 2.1-2.2: ITM 80-call vs ATM 95-call risk curves",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "45": {
+   "kya": "KEY: OTM 115-call = 13 for price of one 80-call, 4x profit on big move BUT needs +24% to break even vs +1.9%; leverage-probability tradeoff",
+   "seekh": "seekh: cheap OTM = low prob — engine trades near-money structure implicitly",
+   "status": "DEEP-READ"
+  },
+  "46": {
+   "kya": "Figs 2.4-2.5: OTM 80-put vs ITM 115-put",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "47": {
+   "kya": "put side same tradeoff: 80-put needs -17.5% BE, 115-put -1.9%",
+   "seekh": "seekh symmetric",
+   "status": "DEEP-READ"
+  },
+  "48": {
+   "kya": "Table 2.2 intrinsic/extrinsic: 85-call 31% time premium, 90-call 81%, 95-call 100%; expiration value = intrinsic only",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "49": {
+   "kya": "time premium = compensation to writer for unlimited risk; volatile underlying → writer demands more (insurance analogy)",
+   "seekh": "seekh: vol-premium link (aligns q2 IV de-bias)",
+   "status": "DEEP-READ"
+  },
+  "50": {
+   "kya": "Figs 2.8-2.9: 95-call and 100-call curves; further OTM = lower prob of profit",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "51": {
+   "kya": "Tables 2.3-2.4: BE analysis (+6.2%/27%, +8.4%/21%, +11.8%/13%) and expected returns incl. -100% on unchanged; 90-call best risk/reward balance",
+   "seekh": "seekh: prob table method",
+   "status": "DEEP-READ"
+  },
+  "52": {
+   "kya": "Ch2 summary: analyze risk-vs-reward of several trades, choose per objective",
+   "seekh": "process",
+   "status": "DEEP-READ"
+  },
+  "53": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "54": {
+   "kya": "Ch3 start: 3 primary uses of options intro",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "55": {
+   "kya": "3 uses: (1) leverage direction, (2) hedge existing position, (3) neutral situations",
+   "seekh": "framework",
+   "status": "DEEP-READ"
+  },
+  "56": {
+   "kya": "leverage example: 100 shares vs 2x95-calls; Table 3.1 returns",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "57": {
+   "kya": "Table 3.1: option +149% on +20% but -100% on unchanged/-10%/-20%; Figs 3.1-3.2",
+   "seekh": "seekh: option buyer pays for convexity with prob",
+   "status": "DEEP-READ"
+  },
+  "58": {
+   "kya": "hedging via puts or covered calls; covered call = limited downside protection only",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "59": {
+   "kya": "covered call example: $450/6wk ≈ 19.1% annualized income; Table 3.2",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "60": {
+   "kya": "covered call caps upside, cushions downside slightly; Fig 3.3-3.4",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "61": {
+   "kya": "neutral: calendar spread example (buy Apr 95 / sell Feb 95, net 3.75)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "62": {
+   "kya": "calendar = profit if unchanged, loss on big move either way; Figs 3.5-3.6",
+   "seekh": "seekh: short-vol shape",
+   "status": "DEEP-READ"
+  },
+  "63": {
+   "kya": "Ch3 summary",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "64": {
+   "kya": "Ch4 start: market price = supply/demand; bid-ask spread factors (volume/volatility/price level); active options = tighter spreads",
+   "seekh": "seekh: liquidity/spread — engine PaperBroker premium sim context",
+   "status": "DEEP-READ"
+  },
+  "65": {
+   "kya": "fair value history; BSM + binomial; inputs A-E (underlying, strike, rates, days, VOL); A-D known, E estimated",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "66": {
+   "kya": "BSM example: 99/100/5%/33d/vol30 → call 3.32, put 3.92; Table 4.1 vol 10→50 price effect",
+   "seekh": "reference table",
+   "status": "DEEP-READ"
+  },
+  "67": {
+   "kya": "Table 4.2: theoretical vs market — near-the-money options have smallest diff (most volume, most accurately priced)",
+   "seekh": "seekh: near-money = cleanest pricing → engine's premium fills most defensible at ATM",
+   "status": "DEEP-READ"
+  },
+  "68": {
+   "kya": "Table 4.2 full grid calls+puts diffs",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "69": {
+   "kya": "Table 4.3: 95-call price grid over price x days — decay visible",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "70": {
+   "kya": "theory vs reality: ask 5.00 vs fair 4.25 — pay up or skip; in real world bid/ask matters more than theoretical value",
+   "seekh": "seekh: edge must survive spread — aligns Ch6 Sinclair hedge-tax seekh",
+   "status": "DEEP-READ"
+  },
+  "71": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "72": {
+   "kya": "Ch5: time premium decays at accelerating rate; ITM = intrinsic+time, OTM = all time",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "73": {
+   "kya": "3 certainties: death, taxes, all time premium lost at expiration; buy premium = decay against you; sell = for you",
+   "seekh": "core seekh",
+   "status": "DEEP-READ"
+  },
+  "74": {
+   "kya": "Table 5.1 weekly decay: -5.9% → -29.0% final week (acceleration); Figs 5.1-5.2",
+   "seekh": "seekh: decay acceleration — engine's 18-bar time stop avoids final-week gamma/decay zone",
+   "status": "DEEP-READ"
+  },
+  "75": {
+   "kya": "implications: buyer needs move to compensate; break-even drifts away each week",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "76": {
+   "kya": "Figs 5.3-5.4: curves shift down/right weekly",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "77": {
+   "kya": "sooner-rather-than-later: 120→140 in 1wk = $1406 vs at expiry $1156",
+   "seekh": "seekh: early move worth more — supports tp logic",
+   "status": "DEEP-READ"
+  },
+  "78": {
+   "kya": "Figs 5.5-5.8; Table 5.2 preview",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "79": {
+   "kya": "Table 5.2: BE moves 121.06→128.55, prob 43%→34% over 9 weeks",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "80": {
+   "kya": "Ch6: volatility = most important concept; buy cheap vol, sell expensive vol, spreads = buy cheap + sell expensive; 3 topics: historical/implied/relative",
+   "seekh": "core seekh",
+   "status": "DEEP-READ"
+  },
+  "81": {
+   "kya": "historical vol = stdev of returns (20d example); swings widely; Fig 6.1A",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "82": {
+   "kya": "implied = forward-looking from market prices; Fig 6.1B with 500d MA + 1.5sd bands to spot high/low vol",
+   "seekh": "seekh: MA+band vol-regime view (aligns q4 200DMA regime work)",
+   "status": "DEEP-READ"
+  },
+  "83": {
+   "kya": "implied calc: solve model for E given market price F; example vol 56.20",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "84": {
+   "kya": "vol skew: each strike/expiry own IV; per-expiry IV falls with strike (IBM example); average IV falls with expiry (term structure)",
+   "seekh": "seekh: skew+term-structure — aligns q6 IVTS work",
+   "status": "DEEP-READ"
+  },
+  "85": {
+   "kya": "daily IV proxies: (a) ATM call+put average nearest month >2wks; (b) all options average; (c) ATM ±2-3 strikes all months = most consistent; consistency of method > method choice",
+   "seekh": "seekh: IV aggregation method; consistency matters",
+   "status": "DEEP-READ"
+  },
+  "86": {
+   "kya": "relative volatility = current IV vs its own 2yr history",
+   "seekh": "core concept",
+   "status": "DEEP-READ"
+  },
+  "87": {
+   "kya": "RELATIVE VOL RANK: sort 2yr daily IV readings, decile 1-10; rank1 = 90%+ readings higher (cheap); rank10 = expensive",
+   "seekh": "CORE SEEKH — 2-year percentile-decile vol rank; candidate pure-data cell on VIX",
+   "status": "DEEP-READ"
+  },
+  "88": {
+   "kya": "IBM ~50 vs Merrill ~45: same raw level, opposite ranks (IBM high end, ML low end) — strategy must follow rank not raw level",
+   "seekh": "seekh: raw level misleads; rank decides",
+   "status": "DEEP-READ"
+  },
+  "89": {
+   "kya": "Fig 6.4 implied vs relative vol table stocks+commodities",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "90": {
+   "kya": "low rank → buy premium, avoid writing; high rank → sell premium, avoid buying; filtering out bad trades = how you find good ones",
+   "seekh": "CORE SEEKH — vol-rank gate",
+   "status": "DEEP-READ"
+  },
+  "91": {
+   "kya": "skew opportunities: buy cheap-strike vol, sell expensive-strike vol; e.g. long ATM put + short OTM put (OTM put richer vol)",
+   "seekh": "seekh: skew spreads",
+   "status": "DEEP-READ"
+  },
+  "92": {
+   "kya": "why vol matters: same April 90 call = 8.80 at vol30 vs 13.44 at vol55 (Tables 6.2-6.3)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "93": {
+   "kya": "buying at high vol: BE +9.9% prob 32% vs low vol: BE +4.7% prob 41% (Figs 6.6-6.7, Table 6.4)",
+   "seekh": "seekh: high-vol entry = lower prob quantified",
+   "status": "DEEP-READ"
+  },
+  "94": {
+   "kya": "vol changes hit longer-dated options harder (vega ~ maturity)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "95": {
+   "kya": "Tables 6.5-6.8: Feb90 -2.79 pts vs Jul90 -6.34 pts for vol 55→30",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "96": {
+   "kya": "Table 6.9 % price lost by strike/expiry: OTM short-term loses most % (JAN 110-120 = -100%)",
+   "seekh": "seekh: vega+decay interaction table",
+   "status": "DEEP-READ"
+  },
+  "97": {
+   "kya": "writers: short LONG-dated to harvest vol decline; buyers: avoid long-dated at high vol (vega risk regardless of direction)",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "98": {
+   "kya": "Ch7: buyer <50% prob, writer >50% prob mathematically; tradeoff = convexity vs prob",
+   "seekh": "core seekh",
+   "status": "DEEP-READ"
+  },
+  "99": {
+   "kya": "compare risk/reward across trades; be AWARE of tradeoff; habit: buy ITM, write OTM; warning both directions",
+   "seekh": "process",
+   "status": "DEEP-READ"
+  },
+  "100": {
+   "kya": "bullish 3 ways: stock, 90-call, write 10x75-puts; Figs 7.1-7.3",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "101": {
+   "kya": "90-call: 1/10 capital, point-for-point above 98.88, max loss $988",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "102": {
+   "kya": "naked put margin formula: 20% stock - OTM amount, min 10%; margin rises if stock falls; assignment = buy $7500/contract vs $940 initial",
+   "seekh": "seekh: margin asymmetry — risk not static",
+   "status": "DEEP-READ"
+  },
+  "103": {
+   "kya": "75-put BE 73.62, prob 95%; negatives: margin escalation, forced buyback high, assignment $75k vs $9.4k margin",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "104": {
+   "kya": "Tables 7.1-7.2: BE + returns incl -11000 on down-30 for naked puts",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "105": {
+   "kya": "question = which trade fits YOUR risk tolerance, not which is best",
+   "seekh": "process",
+   "status": "DEEP-READ"
+  },
+  "106": {
+   "kya": "DELTA 3 views: (1) ~prob of expiring ITM (approx), (2) point-sensitivity, (3) share-equivalent; not static",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "107": {
+   "kya": "Table 7.3 delta grid; ITM call delta 83 ≈ 83% prob; delta-neutral = net delta ~0 but drifts — needs rebalancing",
+   "seekh": "reference; delta-neutral drift aligns Sinclair Ch6",
+   "status": "DEEP-READ"
+  },
+  "108": {
+   "kya": "put deltas; delta-neutral example",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "109": {
+   "kya": "probability analysis: estimate prob of reaching BE by target date using historical vol; straddle comparison MSFT 50-straddle vs 55/45 straddle",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "110": {
+   "kya": "50-straddle: BE 59.09/41.04, prob outside 22.71%, 2sd targets 63.89/34.36 profits $2056/$2755",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "111": {
+   "kya": "55/45-straddle: BE 60.08/39.81, prob outside 17.28%, profits $2772/$3996",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "112": {
+   "kya": "tradeoff: 55/45 lower prob but higher payoff; max-loss band 45-55 vs single point 50; occasional straddle vs regular straddle → different strike choice",
+   "seekh": "seekh: frequency of strategy changes optimal strike selection",
+   "status": "DEEP-READ"
+  },
+  "113": {
+   "kya": "WRONG prob uses: (1) not assessing prob before entry, (2) trusting initial prob after entry — once entered, manage by dollars not prob; delta-33 call = 1:3 BE chance explains OTM-buyer failure",
+   "seekh": "CORE SEEKH: post-entry management by dollars — engine SmartExit does this",
+   "status": "DEEP-READ"
+  },
+  "114": {
+   "kya": "delta as prob estimate + historical vol for BE-reach prob = pre-entry tools",
+   "seekh": "process",
+   "status": "DEEP-READ"
+  },
+  "115": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "116": {
+   "kya": "Ch8: market timing matters; 4 situations (direction+timeframe / direction no-timeframe / big move unknown direction / range)",
+   "seekh": "framework",
+   "status": "DEEP-READ"
+  },
+  "117": {
+   "kya": "2 keys: correct expectation (makes money) + proper strategy given vol (how much); naked buys need timing edge; TEST: entry criterion → measure move x days later across windows",
+   "seekh": "CORE SEEKH: x-days-later forward-return testing = exactly our fwd-return bucket method (q2/q3)",
+   "status": "DEEP-READ"
+  },
+  "118": {
+   "kya": "specific timeframe (5d) reduces vol/decay concerns; long holds must respect IV level + decay",
+   "seekh": "seekh: short-horizon entries less vol-sensitive",
+   "status": "DEEP-READ"
+  },
+  "119": {
+   "kya": "trend-following without timeframe → MUST minimize time decay; high-vol entries eventually eaten by decay/vol decline",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "120": {
+   "kya": "unknown-direction = straddle; trend/consolidate cycle",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "121": {
+   "kya": "proprietary oscillator >90/<10 = trend-likely signal; 6/7 signals profitable via straddle (AOL example)",
+   "seekh": "reference (proprietary, not reproducible)",
+   "status": "DEEP-READ"
+  },
+  "122": {
+   "kya": "quiet-market measures: ADX, HIST VOL RATIO 6d/100d, days since x-day high/low",
+   "seekh": "CORE SEEKH: short/long vol-ratio as regime measure — candidate pure-data cell on SPY",
+   "status": "DEEP-READ"
+  },
+  "123": {
+   "kya": "range strategies: ADX DMI>75 overbought → covered call writing windows",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "124": {
+   "kya": "Ch9: theory vs reality chasm; operational constraints matter; exercise/assignment mechanics",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "125": {
+   "kya": "exercise/assignment lottery; automatic exercise at 1/8 ITM (OCC); short ITM near expiry = close early",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "126": {
+   "kya": "early assignment risk in spreads — deep-ITM short leg can be assigned, throws off expected results; not catastrophic but must be planned",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "127": {
+   "kya": "backspread early-exercise example starts",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "128": {
+   "kya": "(b4 ends at 128; p128 content = backspread example continuation)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "129": {
+   "kya": "Table 9.1 IBM bid/ask grid all strikes/expiries",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "130": {
+   "kya": "bid-ask cost example: 10 contracts sell at bid = -375 (-7.7%) even 'break-even' at market; Table 9.2 typical spreads (<1: .0625-.25; 1-10: .25-.375; >10: .375-1.00); limit orders",
+   "seekh": "CORE SEEKH: spread cost quantified — engine premium sim must respect spread; 'get in at your price, get out at market'",
+   "status": "DEEP-READ"
+  },
+  "131": {
+   "kya": "limit order tradeoff: save $250 vs risk missing the whole move (7.12→14.25)",
+   "seekh": "seekh: limit-entry = lower cost, higher miss-risk",
+   "status": "DEEP-READ"
+  },
+  "132": {
+   "kya": "gap-open horror: expected pay 7000, paid 17000; limit order would have prevented; no right answer — depends on risk profile/prob/confidence",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "133": {
+   "kya": "Ch9 summary: option spread can be 16% of option price vs 0.4% of stock; realistic expectations + mental toughness",
+   "seekh": "seekh: option spread % much bigger than stock",
+   "status": "DEEP-READ"
+  },
+  "134": {
+   "kya": "Ch10: valid reasons recap (leverage/hedge/neutral)",
+   "seekh": "recap",
+   "status": "DEEP-READ"
+  },
+  "135": {
+   "kya": "option pricing recap; time decay recap",
+   "seekh": "recap",
+   "status": "DEEP-READ"
+  },
+  "136": {
+   "kya": "volatility recap: high IV → more time premium + vol-fall risk; low IV → less premium + vol-rise upside; all time premium evaporates at expiry",
+   "seekh": "recap",
+   "status": "DEEP-READ"
+  },
+  "137": {
+   "kya": "used-car/blue-book analogy; probability recap; market timing = wild card, overrated by traders; neutral strategies avoid direction forecast",
+   "seekh": "seekh: traders overrate timing",
+   "status": "DEEP-READ"
+  },
+  "138": {
+   "kya": "HOW TO LOSE: trap#1 habitually buying low-priced far-OTM options = long-shot bets; analyze prob per trade, skip low-prob",
+   "seekh": "CORE SEEKH: OTM-buying trap",
+   "status": "DEEP-READ"
+  },
+  "139": {
+   "kya": "trap#2 ignoring time premium levels/decay; short-dated options dangerous (decay acceleration)",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "140": {
+   "kya": "trap#3 assuming timing overcomes all; trap#4 scanning universe without focus; narrow by vol-rank first (low-rank list for buying, high-rank for writing)",
+   "seekh": "seekh: vol-rank pre-filter",
+   "status": "DEEP-READ"
+  },
+  "141": {
+   "kya": "limited-risk/unlimited-profit myth: IBM 95-call +6pts in 2wk = +$183 vs -6pts = -$425 — short-term downside risk > upside in the premium zone",
+   "seekh": "CORE SEEKH: asymmetric near-zone P/L",
+   "status": "DEEP-READ"
+  },
+  "142": {
+   "kya": "keys to success list; buy options composed mostly of intrinsic value (ITM)",
+   "seekh": "seekh: ITM-buying secret",
+   "status": "DEEP-READ"
+  },
+  "143": {
+   "kya": "further OTM = more leverage + lower prob; 50:1@5% prob vs 10:1@50% prob → 10:1 better; write options mostly/all time premium (OTM)",
+   "seekh": "CORE SEEKH: leverage-prob math",
+   "status": "DEEP-READ"
+  },
+  "144": {
+   "kya": "write OTM when IV high to maximize premium collected; vol collapse after writing = early profit opportunity",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "145": {
+   "kya": "identify handful of strategies; learn pros/cons; most fail by dabbling",
+   "seekh": "process",
+   "status": "DEEP-READ"
+  },
+  "146": {
+   "kya": "focus on active option volume = liquidity = tight spreads = near fair value",
+   "seekh": "seekh",
+   "status": "DEEP-READ"
+  },
+  "147": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "148": {
+   "kya": "Ch11: strategy selection = 2nd key element; one-trick ponies fail; PROVEST method ref (App A)",
+   "seekh": "context",
+   "status": "DEEP-READ"
+  },
+  "149": {
+   "kya": "2 key elements: VOLATILITY (buy vs sell premium) + DIRECTION OPINION (directional vs neutral); Table 11.1 matrix",
+   "seekh": "CORE FRAMEWORK: 2x2 strategy matrix",
+   "status": "DEEP-READ"
+  },
+  "150": {
+   "kya": "matrix usage example: bullish + low vol-rank → naked call/backspread",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "151": {
+   "kya": "strategy chapters structure: bar chart + IV graph + option grid + risk curves + position management + exit rules",
+   "seekh": "template",
+   "status": "DEEP-READ"
+  },
+  "152": {
+   "kya": "Table 11.2 AOL option grid with deltas/IVs; Fig 11.2 Toys R Us IV (24-month relative vol rank = 3)",
+   "seekh": "reference; 24-month rank label",
+   "status": "DEEP-READ"
+  },
+  "153": {
+   "kya": "risk curve + position-management considerations; exit criteria as guidelines",
+   "seekh": "process",
+   "status": "DEEP-READ"
+  },
+  "154": {
+   "kya": "NOTE: guidelines ≠ only way; structured disciplined approach beats ad hoc; objective rules prevent major mistakes even if not max profit",
+   "seekh": "CORE: rule-based discipline — direct support of our 130-test harness approach",
+   "status": "DEEP-READ"
+  },
+  "155": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "156": {
+   "kya": "Ch12 BUY NAKED OPTION: purpose = maximize timing call; key factors: direction belief, low vol, enough delta+time to minimize decay",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "157": {
+   "kya": "4 mistakes: timing-only, always OTM, buying high IV, short-dated; enemies: poor timing, decay, IV decline",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "158": {
+   "kya": "RULES: buy only when significant move expected; delta>=50 calls / <=-50 puts; higher IV → deeper ITM + shorter term; >=30 DTE",
+   "seekh": "CORE STRATEGY RULES (naked buying)",
+   "status": "DEEP-READ"
+  },
+  "159": {
+   "kya": "2 keys: catalyst for imminent move + structure that survives decay/IV decline; low-IV entry raises prob",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "160": {
+   "kya": "(continues into b6) deep-ITM example: only 1.69 pts time premium in 65-put",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "161": {
+   "kya": "Table 12.1 JDSU puts grid with deltas/IVs",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "162": {
+   "kya": "deep-ITM put: vol-fall can cost at most 1.69 pts (time premium only) = IV-decline insulation",
+   "seekh": "SEEKH: intrinsic-heavy option = vol-decline insulated",
+   "status": "DEEP-READ"
+  },
+  "163": {
+   "kya": "buying naked = <50% prob at expiration by construction (time premium) — explains 90% failure rate; delta -72, BE 50.12, prob 44%",
+   "seekh": "CORE SEEKH: <50% prob identity",
+   "status": "DEEP-READ"
+  },
+  "164": {
+   "kya": "worst-case planning: stop-loss OR invalidation-level exit (rally above 64 = thesis wrong → exit)",
+   "seekh": "SEEKH: thesis-invalidation exit (engine: SmartExit/time-stop analog)",
+   "status": "DEEP-READ"
+  },
+  "165": {
+   "kya": "staggered profit-taking: sell 1 on oversold, rest by 2wks-before-expiry (decay acceleration zone); example: partial +$750 in 3 days",
+   "seekh": "SEEKH: exit BEFORE final-2wk decay zone — aligns time_stop_bars=18",
+   "status": "DEEP-READ"
+  },
+  "166": {
+   "kya": "trade result: +$3088 (104%) staggered exits; hindsight note: OTM would have made more but risk-first chosen",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "167": {
+   "kya": "KEY POINTS: options = staying power for top/bottom picking; THE GREAT PARADOX: maximize single-trade profit = buy far OTM; maximize long-run profit = AVOID Lesson A",
+   "seekh": "CORE SEEKH: Great Paradox — one-liner of q5 cap-boundary seekh",
+   "status": "DEEP-READ"
+  },
+  "168": {
+   "kya": "Ch13 BACKSPREAD: sell ATM/ITM + buy more OTM (ratio); ideally at credit; low vol entry",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "169": {
+   "kya": "backspread situations: (A) after steep move expecting reversal, (B) timing without timeframe; credit = protection if wrong",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "170": {
+   "kya": "use longer-dated options in backspreads; vol-rise = windfall; risk = unchanged/IV-fall; MAJORITY OF RISK AT EXPIRATION → never hold to expiry",
+   "seekh": "SEEKH: backspread risk concentrated at expiry — exit before",
+   "status": "DEEP-READ"
+  },
+  "171": {
+   "kya": "Toys R Us example: write 5x12.5c + buy 11x17.5c at credit; skew edge: write higher-IV option than bought (51.88 vs 47.83)",
+   "seekh": "SEEKH: skew-spread edge = sell rich vol, buy cheap vol",
+   "status": "DEEP-READ"
+  },
+  "172": {
+   "kya": "backspread benefits: courage to pick top/bottom, time for call to work, vol-rise profit",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "173": {
+   "kya": "trade economics: credit $212, BE 10.04/19.30 at 3 months",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "174": {
+   "kya": "max risk $2266 ONLY at expiry at 17.5; primary risk = narrow-range drift",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "175": {
+   "kya": "backspread vs naked: backspread loses less on continued decline, can profit on collapse",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "176": {
+   "kya": "vol scenarios at 19.00: vol40 = -490, vol60 = +180, vol80 = +795 — enter backspreads at LOW vol",
+   "seekh": "SEEKH: vega asymmetry quantified",
+   "status": "DEEP-READ"
+  },
+  "177": {
+   "kya": "backspread management subjective; assignment risk on written leg as it goes deep ITM; knowns: credit $212, max risk $2268 at expiry",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "178": {
+   "kya": "decision: never hold to expiry; 2sd 90-day move = ±5.64 pts → exit targets 10.04/21.33",
+   "seekh": "SEEKH: 2sd statistical exit targets",
+   "status": "DEEP-READ"
+  },
+  "179": {
+   "kya": "if stock collapses later → exit at ~BE (protection demonstrated)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "180": {
+   "kya": "position management: exit at either target or 3 months; importance of recognizing weak spot + worst-case planning",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "181": {
+   "kya": "result: +$1443 in 13 days; KEY POINT: never hold backspread to expiry — pre-expiry exit removes max loss",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "182": {
+   "kya": "Ch14 CALENDAR SPREAD: sell near-month, buy far-month same strike; KEY: sell option at >=15% higher IV than bought",
+   "seekh": "CORE STRATEGY RULE: 15% IV-disparity threshold",
+   "status": "DEEP-READ"
+  },
+  "183": {
+   "kya": "calendar = neutral; width of profit range set by IV disparity; higher sold-IV = higher prob",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "184": {
+   "kya": "calendar rules: rel-vol-rank <6 ideal 1-2 (vol-rise = windfall on long leg); sell <=45 DTE; deltas 35-65 or within 1 strike of ATM",
+   "seekh": "CORE STRATEGY RULES (calendar)",
+   "status": "DEEP-READ"
+  },
+  "185": {
+   "kya": "AOL ideal setup: Feb 50p IV 62.02 vs Apr 50p IV 53.06 = 17% skew; overall rel-vol-rank = 1",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "186": {
+   "kya": "25 DTE on sold option = decay works for you quickly; trading range (31-62 for 4 months) = favorable",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "187": {
+   "kya": "profit range width = IV disparity; key element = vol difference, range = bonus; futures-calendar warning: same underlying month only",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "188": {
+   "kya": "(Futures note + risk curves) bought 10 Apr 50p/3.60, sold 10 Feb 50p/1.65 = $1995 debit, max profit ~$2230",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "189": {
+   "kya": "(continues) break-even points key on calendar risk curves",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "190": {
+   "kya": "calendar management: exit if short-leg time premium <0.125 or open loss >$1000 (prob 26%); BE 45.34-56.64",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "191": {
+   "kya": "calendar result: +$1300 held to near expiry; KEY: enter calendar when sold-IV >=15% above bought-IV",
+   "seekh": "KEY POINT",
+   "status": "DEEP-READ"
+  },
+  "192": {
+   "kya": "VOL-DECLINE DEADLY TO CALENDARS: long leg (far) more vega → vol fall deflates long leg; vol83→BE 39.61-61.9; vol43 → profit range narrows to 47.25-53.50",
+   "seekh": "CORE SEEKH: calendar vol-fall = near-zero profit range; enter at LOW vol rank only",
+   "status": "DEEP-READ"
+  },
+  "193": {
+   "kya": "vol curves explanation for calendar (83/63/43)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "194": {
+   "kya": "vol decline → probability dramatically reduced; never enter calendar at rel-vol-rank 6-10",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "195": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "196": {
+   "kya": "Ch15 BUY STRADDLE: purpose = low vol + quiet market + big move expected; straddle/strangle terms interchangeable; LOWEST prob strategy (2x decay)",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "197": {
+   "kya": "only reason = big move expected, direction unknown; keys: catalyst, low IV, adequate time; mistake = too-short-dated; buy >=60 DTE",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "198": {
+   "kya": "74-DAY RULE: buy >=74 DTE so can hold 60 days without entering final-2wk decay zone; exit before last 2 weeks unless one leg deep ITM; make delta-neutral",
+   "seekh": "CORE STRATEGY RULE (74-day) — aligns time_stop discipline",
+   "status": "DEEP-READ"
+  },
+  "199": {
+   "kya": "high-IV straddle = double decay + vol-collapse risk; buy at rel-vol-rank 1-3; Reader's Digest rank 1, 3-pt range 3 months → breakout candidate",
+   "seekh": "SEEKH: quiet-range + low-vol = straddle setup",
+   "status": "DEEP-READ"
+  },
+  "200": {
+   "kya": "RDX trade: 6x Apr40c @2.50 + 6x Apr40p @3.12 = $3375 risk; decay visible in curves",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "201": {
+   "kya": "106 DTE chosen; delta-neutral (net -6); BE 34.24/45.72; probs 26%/21% → ~1:4 at expiry",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "202": {
+   "kya": "Table 15.1 RDX option grid",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "203": {
+   "kya": "27% prob of profit; max risk $3375; worst-case planning",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "204": {
+   "kya": "stop-loss choices: risk all / exit before final 2wks / dollar stop; chose -$1700 (half); profit plan: sell half if either option doubles, trail half of peak open profit, exit all at 3x",
+   "seekh": "SEEKH: partial+trail exit structure",
+   "status": "DEEP-READ"
+  },
+  "205": {
+   "kya": "alternative fixed target $675; result +$1050 in 14 days (put leg 3.12→7.12)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "206": {
+   "kya": "biggest danger = overstaying; profits available briefly; objective exit criteria at entry = the advantage",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "207": {
+   "kya": "KEY POINTS: straddle needs low vol + time; take partial profits early; psychologically hard (stare at loss for weeks); too-quick stop often a mistake on straddles",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "208": {
+   "kya": "Ch16 SELL VERTICAL SPREAD: purpose = decay+high vol without naked risk; 60%+ of OTM options expire worthless = writer edge",
+   "seekh": "CORE SEEKH: 60% OTM-expiry stat",
+   "status": "DEEP-READ"
+  },
+  "209": {
+   "kya": "vertical rules: high/declining IV; sell at/beyond support/resistance; delta<=40 written leg; <=60 DTE; sell higher-IV than bought",
+   "seekh": "CORE STRATEGY RULES (vertical)",
+   "status": "DEEP-READ"
+  },
+  "210": {
+   "kya": "high-IV writing = expensive options + vol-decline profit; naive mistake = buying options at high IV; if high IV + directional view → sell vertical other side",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "211": {
+   "kya": "IBM rel-vol-rank 10 + support 80.06; Feb 80p delta -33, 49 DTE = 67% expiry-worthless prob",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "212": {
+   "kya": "Table 16.1 IBM puts grid",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "213": {
+   "kya": "trade: sell 6x Feb80p 4.62 / buy 6x Feb75p 3.37 = credit $725, max risk $1875, BE 78.82, prob 68%",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "214": {
+   "kya": "reward:risk 1:2.5 → NEVER let reach max loss; stop at open loss = credit ($725) → ratio becomes 1:1",
+   "seekh": "CORE SEEKH: stop = max profit for credit spreads",
+   "status": "DEEP-READ"
+  },
+  "215": {
+   "kya": "stop placement via risk curve (77.50) + support level (80.06) between; profit at 80% of max ($580)",
+   "seekh": "SEEKH: 80% profit target",
+   "status": "DEEP-READ"
+  },
+  "216": {
+   "kya": "guideline: risk <= max profit; major S/R between current price and stop",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "217": {
+   "kya": "result +$600 in 3 weeks; hold-last-dollar analysis: remaining reward $125 vs risk $2375 — exit; KEY: don't hold for last dollar when writing",
+   "seekh": "CORE SEEKH",
+   "status": "DEEP-READ"
+  },
+  "218": {
+   "kya": "Ch17 SELL NAKED PUT: purpose = accumulate stock below market; 3 outcomes; specialized, most shouldn't use",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "219": {
+   "kya": "naked put = effective buy price strike-premium (85-3=77 vs market 85); for value investors who WANT the stock; if unsure → don't",
+   "seekh": "SEEKH: willingness-to-own filter",
+   "status": "DEEP-READ"
+  },
+  "220": {
+   "kya": "naked put rules: high IV; strike at/below support; delta 0 to -50; <=60 DTE",
+   "seekh": "CORE STRATEGY RULES (naked put)",
+   "status": "DEEP-READ"
+  },
+  "221": {
+   "kya": "IBM example: rel-vol-rank 10, Apr 85p delta -27 @3.60; margin formula (((S*20%)-(S-K))*100) = $1095 vs $8500 assignment",
+   "seekh": "reference: margin escalation",
+   "status": "DEEP-READ"
+  },
+  "222": {
+   "kya": "Table 17.1 IBM puts grid",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "223": {
+   "kya": "naked put: max profit $360, max risk unlimited, prob 84%; rules checklist all met",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "224": {
+   "kya": "two worst cases: rally (capped profit, fine) vs crash (assigned + big open loss, e.g. -30 gap on earnings); buyback costly",
+   "seekh": "SEEKH: gap risk = naked-short tail",
+   "status": "DEEP-READ"
+  },
+  "225": {
+   "kya": "managing assigned stock: 'risk the amount you saved' rule — stop = effective price minus savings (70.24)",
+   "seekh": "SEEKH: risk-the-savings rule",
+   "status": "DEEP-READ"
+  },
+  "226": {
+   "kya": "result: +$360 (put expired worthless)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "227": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "228": {
+   "kya": "Ch18 WRITE COVERED CALL: purpose = income/hedge; most commonly MISUSED strategy; best = income+some protection; worst = caps upside, limited protection",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "229": {
+   "kya": "write only at high IV; not a market-timing strategy; OTM writes maximize decay benefit",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "230": {
+   "kya": "write delta<=50, <60 DTE after rally pause expected; CA rel-vol-rank 10 after rally",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "231": {
+   "kya": "CA Feb 35c delta 48, 29 DTE @2.50 = $250 protection; right/wrong time recognition",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "232": {
+   "kya": "trade: long 100 CA + short 1 Feb 35c; BE lowered 33.69→31.39 (7.8% protection); upside capped at $380; prob 65%",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "233": {
+   "kya": "two risks: crash beyond premium (protection ends) and rally through strike (called away); decisions: sell/hold/roll-down; rally: let called/buyback/roll-up; 'free money' myth",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "234": {
+   "kya": "stop 29 (range breakdown) + buyback call simultaneously (avoid naked short call); held to expiry",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "235": {
+   "kya": "result: stock +$221 + option +$160 = $380, still hold stock (bought back call); KEY: covered call only at high IV, OTM only",
+   "seekh": "KEY POINT",
+   "status": "DEEP-READ"
+  },
+  "236": {
+   "kya": "(result table)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "237": {
+   "kya": "PARTIAL COVERED CALL: 1000 shares + 10 calls = profit capped at $3866; write <1:1 ratio (8 calls) → still premium income + upside retained ($5020 and growing)",
+   "seekh": "SEEKH: partial-write ratio keeps upside — direct analog of cap-boundary sizing seekh",
+   "status": "DEEP-READ"
+  },
+  "238": {
+   "kya": "(continues) reward-to-risk tradeoff of partial writes",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "239": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "240": {
+   "kya": "Ch19 BUTTERFLY: 1:2:1 ratio; high prob of profit mathematically; needs range + high IV + <60 DTE",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "241": {
+   "kya": "butterfly keys: trading range with S/R, high IV (middle strike = written, decay = profit), <60 DTE; trending/broken-out = poor candidate",
+   "seekh": "strategy spec",
+   "status": "DEEP-READ"
+  },
+  "242": {
+   "kya": "mistakes: market orders, set-and-forget, commissions; limit order essential; exit-at-market can eat profit",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "243": {
+   "kya": "Intel: rel-vol-rank 10, S/R 29.81/47.15; 1:2:1 Feb 27.5/32.5/37.5 calls, debit $81.25/spread; net delta 0; DAY ORDER ONLY (never open orders on butterflies)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "244": {
+   "kya": "Table 19.1 Intel calls grid",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "245": {
+   "kya": "5:10:5 = $406 risk; decay effect: profit range narrows weekly but max profit rises",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "246": {
+   "kya": "DON'T be mesmerized by max profit at expiration (needs exact middle-strike close); BE 28.30/36.70; prob between = 50%",
+   "seekh": "SEEKH: expiration-max illusion",
+   "status": "DEEP-READ"
+  },
+  "247": {
+   "kya": "expiry follow-up scenarios: assignments at 30/35/40 closes → stock positions Monday; plan exit before expiry",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "248": {
+   "kya": "exit before expiry (bid-ask on 3 legs eats profit); exit at first good opportunity; contingency: close if written-leg time premium <=0.25 (stock falls) or <=0.125 (rallies)",
+   "seekh": "SEEKH: time-premium-based exits",
+   "status": "DEEP-READ"
+  },
+  "249": {
+   "kya": "vol scenarios: vol39 → +$1386, vol73 → +$868 a week before expiry; arbitrary $500 target set",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "250": {
+   "kya": "higher target = lower prob",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "251": {
+   "kya": "vol fell 60→50 helped; assignment monitoring daily near expiry",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "252": {
+   "kya": "result +$778 (Feb 9, week before expiry); KEY: range or vol-decline = butterfly profit; exit at first satisfactory profit",
+   "seekh": "KEY POINT",
+   "status": "DEEP-READ"
+  },
+  "253": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "254": {
+   "kya": "Ch20 PLACING TRADES: order placement critical; option spread orders complex; broker terminology differences; online vs phone",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "255": {
+   "kya": "order considerations list begins",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "256": {
+   "kya": "(continues to b9)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "257": {
+   "kya": "Ch20 order examples: backspread entry/exit phone+online scripts",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "258": {
+   "kya": "calendar spread order scripts (spread order with limit)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "259": {
+   "kya": "straddle order scripts (straddle as single unit at market/limit)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "260": {
+   "kya": "vertical spread order scripts (2-part limit spread)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "261": {
+   "kya": "naked put + covered call order scripts",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "262": {
+   "kya": "butterfly 3-part spread order script (limit 13/16)",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "263": {
+   "kya": "Ch20 summary: broker protocols differ; double-check formats",
+   "seekh": "reference",
+   "status": "DEEP-READ"
+  },
+  "264": {
+   "kya": "EPILOGUE: time decay + volatility = core; options positions craftable to objective; consistency > luck",
+   "seekh": "recap",
+   "status": "DEEP-READ"
+  },
+  "265": {
+   "kya": "real money = emotion; plan worst-case BEFORE entry; narrow strategies to a handful; situation→strategy mapping (low vol+bottom-pick=backspread; high vol=sell vertical; range+low vol=calendar; breakout= straddle; want stock+high vol=naked put)",
+   "seekh": "CORE: situation-strategy map",
+   "status": "DEEP-READ"
+  },
+  "266": {
+   "kya": "profits appear briefly then vanish; exit criteria at entry = critical",
+   "seekh": "SEEKH",
+   "status": "DEEP-READ"
+  },
+  "267": {
+   "kya": "empty",
+   "seekh": "NO-APPLICABLE",
+   "status": "DEEP-READ"
+  },
+  "268": {
+   "kya": "App A PROVEST: probability, volatility, expiration, skew, timing framework",
+   "seekh": "CORE FRAMEWORK",
+   "status": "DEEP-READ"
+  },
+  "269": {
+   "kya": "Table A.1 PROVEST definitions (PRO=delta prob, V=IV rank, E=time decay, S=skew edge, T=timing conditions)",
+   "seekh": "CORE FRAMEWORK",
+   "status": "DEEP-READ"
+  },
+  "270": {
+   "kya": "Table A.2 summary: naked(delta>50/low vol/careful final 2wk), straddle(delta-neutral/low vol/74+days/consolidation)",
+   "seekh": "CORE STRATEGY TABLE",
+   "status": "DEEP-READ"
+  },
+  "271": {
+   "kya": "Table A.2 cont: backspread(low vol/long-dated/skew+), calendar(35-65 delta/low vol/<=45d/15% skew rule), vertical(high vol/<=60d/delta<=40/S-R), naked put(very high vol/<=60d/oversold), covered call(very high vol/<=60d/overbought), butterfly(high vol/<=60d <=30 ideal/middle-strike skew/ S-R)",
+   "seekh": "CORE STRATEGY TABLE — complete rule set per strategy",
+   "status": "DEEP-READ"
+  },
+  "272": {
+   "kya": "App B exchanges (CBOE/AMEX/PHLX/PSE; CBOT/CME/COMEX/NYBOT/NYMEX)",
+   "seekh": "dated reference (2001)",
+   "status": "DEEP-READ"
+  },
+  "273": {
+   "kya": "Table B.3 brokers+commissions (2001-era)",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "274": {
+   "kya": "Table B.4 futures brokers; Table B.5 resources (OCC, OIC, essextrading)",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "275": {
+   "kya": "option root symbols (AOL example 3 roots); CBOE quote lookup steps; option volume stats intro",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "276": {
+   "kya": "Table B.6 AOL option symbols list (part 1)",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "277": {
+   "kya": "Table B.6 cont",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "278": {
+   "kya": "Table B.6 cont",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "279": {
+   "kya": "Table B.6 cont",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "280": {
+   "kya": "Table B.6 cont + LEAPS",
+   "seekh": "dated reference",
+   "status": "DEEP-READ"
+  },
+  "281": {
+   "kya": "Table B.7 CBOE avg daily option volume Apr 2001 (MSFT 57.9k/day top; MSFT/CSCO/EMC/IBM/AOL...)",
+   "seekh": "reference: liquidity hierarchy 2001",
+   "status": "DEEP-READ"
+  },
+  "282": {
+   "kya": "INDEX a-h",
+   "seekh": "index",
+   "status": "DEEP-READ"
+  },
+  "283": {
+   "kya": "INDEX c-h cont",
+   "seekh": "index",
+   "status": "DEEP-READ"
+  },
+  "284": {
+   "kya": "(index continuation)",
+   "seekh": "index",
+   "status": "DEEP-READ"
+  },
+  "285": {
+   "kya": "(index continuation)",
+   "seekh": "index",
+   "status": "DEEP-READ"
+  },
+  "286": {
+   "kya": "(index continuation)",
+   "seekh": "index",
+   "status": "DEEP-READ"
+  },
+  "287": {
+   "kya": "(index continuation)",
+   "seekh": "index",
+   "status": "DEEP-READ"
+  },
+  "288": {
+   "kya": "(index end)",
+   "seekh": "index",
+   "status": "DEEP-READ"
+  }
+ },
+ "top_engine_seekhs": {
+  "1_relative_vol_rank": "2yr decile rank of IV decides buy-vs-sell premium (p87-90). PURE-DATA CELL B2-1 run: on SPY, HIGH rank days carry fwd returns (rank10 fwd20 +2.73% vs rank4 -0.40%); literal 'buy only at low rank' would mislead a long-premium engine on SPY. Consistent with q2 (premium positive all levels).",
+  "2_x_days_later_testing": "p117: test entry criteria by measuring move x days later across windows = exactly our fwd-return bucket method (q2/q3/q9 lineage). CONFIRMED.",
+  "3_great_paradox": "p167: max single-trade profit = far OTM; max long-run profit = avoid it. Cross-confirms q5 cap-boundary sizing seekh (upsize broke engine).",
+  "4_exit_before_final_decay_zone": "p74/165/198: decay accelerates final 2 weeks; 74-day rule; exit before expiry zone. Engine time_stop_bars=18 + tp15 already embody. APPLIED-EXISTING.",
+  "5_manage_by_dollars_not_prob": "p113: post-entry, initial prob meaningless — manage by dollars. Engine SmartExit (trail/floor/tp/time) = exactly this. APPLIED-EXISTING.",
+  "6_60pct_otm_expire_worthless": "p208: 60%+ of OTM options expire worthless = writer's structural edge; buyer must be paid by convexity. Context for engine long-premium economics.",
+  "7_streak_rule_crossbook": "p27: 'increase size after win streak → next trade big loser' = cross-book confirmation of baked 2b-M1 STREAK RULE.",
+  "8_spread_cost": "p130-133: option bid-ask can be 16% of option price; edge must survive spread. PaperBroker premium sim context; documented.",
+  "9_provest_matrix": "p268-271: full per-strategy rule table (delta bands, vol-rank gates, DTE caps, skew rules). Reference artifact for any future strategy cells."
+ },
+ "apply_queue": [
+  {
+   "cell": "B2-1 rel-vol-rank 2yr decile",
+   "status": "DONE — PASS-CORE, no OV (would mislead SPY long-premium)"
+  },
+  {
+   "cell": "B2-2 6d/100d vol-ratio deciles",
+   "status": "DONE — PROVEN-NO-EDGE (non-monotone)"
+  }
+ ],
+ "coverage": {
+  "pages_total": 288,
+  "deep_read": 288,
+  "empty_print_pages": [
+   1,
+   3,
+   9,
+   37,
+   53,
+   71,
+   115,
+   147,
+   155,
+   195,
+   227,
+   239,
+   253,
+   267
+  ],
+  "status": "COMPLETE"
+ },
+ "figure_coverage": {
+  "status": "COMPLETE (figure-ledger sweep 2026-12-07)",
+  "figures_enumerated": 119,
+  "tables_enumerated": 45,
+  "figure_pages_detected": 76,
+  "visual_montage_pass": "m1 (p74/76/81/87/88/89) + m2 (p92/100/109/118/119/121) + m3 (p151/159/186/199/212/220) analyzed",
+  "artifact": "harness/data/book2_natenberg/figure_ledger.json"
+ }
+}

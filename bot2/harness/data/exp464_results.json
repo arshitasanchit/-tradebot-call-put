@@ -1,0 +1,64 @@
+{
+ "BASE-NK": {
+  "n": 5014,
+  "total": 1069400.0,
+  "mean": 213.3,
+  "per_day": 579.0,
+  "lossday_%": 78.4,
+  "worst": -2817.0,
+  "years": {
+   "2020": 342295.0,
+   "2021": 282372.0,
+   "2022": 107217.0,
+   "2023": 149293.0,
+   "2024": 188221.0
+  }
+ },
+ "V-COMBO": {
+  "n": 3407,
+  "total": 708017.0,
+  "mean": 207.8,
+  "per_day": 506.0,
+  "lossday_%": 83.2,
+  "worst": -3335.0,
+  "years": {
+   "2020": 248494.0,
+   "2021": 164590.0,
+   "2022": 57504.0,
+   "2023": 82857.0,
+   "2024": 154573.0
+  }
+ },
+ "V-PREM": {
+  "n": 4952,
+  "total": 1057827.0,
+  "mean": 213.6,
+  "per_day": 577.0,
+  "lossday_%": 79.0,
+  "worst": -2817.0,
+  "years": {
+   "2020": 334124.0,
+   "2021": 282402.0,
+   "2022": 106177.0,
+   "2023": 147779.0,
+   "2024": 187345.0
+  }
+ },
+ "V-TREND": {
+  "n": 3461,
+  "total": 712051.0,
+  "mean": 205.7,
+  "per_day": 501.0,
+  "lossday_%": 83.0,
+  "worst": -3335.0,
+  "years": {
+   "2020": 251683.0,
+   "2021": 164362.0,
+   "2022": 57504.0,
+   "2023": 83239.0,
+   "2024": 155264.0
+  }
+ },
+ "sanity": "BASE-NK 5014 trades / 1069400 = exp462 max-3 truncation EXACT match (gate pass)",
+ "verdict": "SAARE secret-filters FAIL: V-PREM 577/din (no-op), V-TREND 501/din (-78), V-COMBO 506/din. Non-king best = breakout max-3 as-is (579/din). Causes descriptive, prescriptive nahi (exp447/451/456/463 pattern)."
+}

@@ -1,0 +1,200 @@
+{
+ "batch": "_b10",
+ "repos_mined": 165,
+ "known_class_hits": 53,
+ "new_class_count": 33,
+ "new_classes": {
+  "er": {
+   "calls": 114832,
+   "repos": 165
+  },
+  "uo": {
+   "calls": 806,
+   "repos": 65
+  },
+  "trend": {
+   "calls": 1653,
+   "repos": 62
+  },
+  "volume": {
+   "calls": 1214,
+   "repos": 44
+  },
+  "super": {
+   "calls": 1397,
+   "repos": 41
+  },
+  "tsi": {
+   "calls": 612,
+   "repos": 34
+  },
+  "pivot": {
+   "calls": 739,
+   "repos": 27
+  },
+  "orb": {
+   "calls": 291,
+   "repos": 24
+  },
+  "vwap": {
+   "calls": 212,
+   "repos": 23
+  },
+  "fib": {
+   "calls": 385,
+   "repos": 19
+  },
+  "supertrend": {
+   "calls": 160,
+   "repos": 16
+  },
+  "wave": {
+   "calls": 494,
+   "repos": 14
+  },
+  "squeeze": {
+   "calls": 282,
+   "repos": 14
+  },
+  "cpr": {
+   "calls": 246,
+   "repos": 12
+  },
+  "elliott": {
+   "calls": 124,
+   "repos": 8
+  },
+  "zigzag": {
+   "calls": 45,
+   "repos": 8
+  },
+  "envelope": {
+   "calls": 74,
+   "repos": 8
+  },
+  "cmf": {
+   "calls": 56,
+   "repos": 7
+  },
+  "gann": {
+   "calls": 75,
+   "repos": 7
+  },
+  "efficiency": {
+   "calls": 71,
+   "repos": 7
+  },
+  "williams": {
+   "calls": 31,
+   "repos": 5
+  },
+  "keltner": {
+   "calls": 64,
+   "repos": 5
+  },
+  "renko": {
+   "calls": 28,
+   "repos": 4
+  },
+  "frama": {
+   "calls": 23,
+   "repos": 3
+  },
+  "vidya": {
+   "calls": 24,
+   "repos": 3
+  },
+  "heikin": {
+   "calls": 11,
+   "repos": 3
+  },
+  "ultimate": {
+   "calls": 10,
+   "repos": 3
+  },
+  "parabolic": {
+   "calls": 25,
+   "repos": 2
+  },
+  "hull": {
+   "calls": 7,
+   "repos": 2
+  },
+  "harmonic": {
+   "calls": 133,
+   "repos": 2
+  },
+  "openingrange": {
+   "calls": 21,
+   "repos": 2
+  },
+  "zug": {
+   "calls": 1,
+   "repos": 1
+  },
+  "rvgi": {
+   "calls": 10,
+   "repos": 1
+  }
+ },
+ "sample_repo_vocab": {
+  "AdaptiveSupertrend": [
+   "atr",
+   "ema",
+   "er",
+   "hma",
+   "supertrend",
+   "trend"
+  ],
+  "Algo-Trading-6": [
+   "adx",
+   "atr",
+   "bollinger",
+   "cmf",
+   "ema",
+   "er",
+   "fractal",
+   "hma",
+   "kijun",
+   "macd",
+   "obv",
+   "parabolic",
+   "rsi",
+   "stoch",
+   "supertrend",
+   "trend",
+   "uo",
+   "vwap",
+   "wave",
+   "williams"
+  ],
+  "Algorithmic-Trading-Bot": [
+   "atr",
+   "ema",
+   "er",
+   "hma",
+   "orb",
+   "roc",
+   "supertrend",
+   "uo"
+  ],
+  "Algorithmic-Trading-Program": [
+   "ema",
+   "er",
+   "hma"
+  ],
+  "AlphaFlow": [
+   "adx",
+   "atr",
+   "dpo",
+   "ema",
+   "er",
+   "hma",
+   "rsi",
+   "sma",
+   "super",
+   "trend",
+   "uo"
+  ]
+ }
+}

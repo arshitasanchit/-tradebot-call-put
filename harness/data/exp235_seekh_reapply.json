@@ -1,0 +1,41 @@
+{
+ "round": "exp235 selection-seekh re-apply on post-#44 base (user: seekh ko apply karo, result dekho)",
+ "base_ref": {
+  "trades": 522,
+  "net": 18112.26,
+  "pre": 7878,
+  "post": 10234,
+  "dd": -793.31
+ },
+ "screens": {
+  "e235_nc05": {
+   "trades": 522,
+   "net": 17256.86,
+   "delta": -855.4,
+   "era_pre": 6919.74,
+   "era_post": 10337.12,
+   "both_eras_better": false,
+   "worst_chunk_dd": -773.71
+  },
+  "e235_nc025": {
+   "trades": 522,
+   "net": 16843.96,
+   "delta": -1268.3,
+   "era_pre": 6451.02,
+   "era_post": 10392.94,
+   "both_eras_better": false,
+   "worst_chunk_dd": -773.71
+  },
+  "e235_nc075": {
+   "trades": 522,
+   "net": 17689.72,
+   "delta": -422.54,
+   "era_pre": 7403.31,
+   "era_post": 10286.41,
+   "both_eras_better": false,
+   "worst_chunk_dd": -773.71
+  }
+ },
+ "prior_art": "purane base pe: boost catastrophic (balance-path), noncarrier fixed-cut 0.5x -93/0.25x -150, adaptive trailing dead (0-1 triggers); current-base re-test exp234 population-flip seekh se",
+ "verdict": "REJECT all 3 arms - MONOTONE cut-deep=hurt-deep gradient on CURRENT post-#44 base: 0.75x -422.54 (pre 7403 worse/post 10286 better) / 0.5x -855.40 (pre 6920/post 10337) / 0.25x -1268.30 (pre 6451/post 10393). Pre-era bears ALL damage; post-era marginal gain never covers it. Seekh re-confirmed on current base: non-carrier population (div/doji/zsup/pma_anti tags) is NET-POSITIVE mass - cutting it = profit-kaat (4th independent confirm: old-base fixed-cut, old-base boost, old-base adaptive, current-base gradient). NO BRIDGE. Selection-seekh ka engine-apply space ab CURRENT base pe bhi fully measured-closed - engine ka 522-trade selection already optimal; seekh ka kaam description hai, naya lever nahi."
+}

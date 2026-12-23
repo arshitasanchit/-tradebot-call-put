@@ -1,0 +1,266 @@
+{
+ "meta": {
+  "batch": "b6 (p433-490 CH8 Trend Systems)",
+  "data": "SPY 10y 5m -> 2508 daily bars (first-open/max-high/min-low/last-close/sum-volume, pure csv/math)",
+  "convention": "signal windows END YESTERDAY (data through i-1); fwd return from close of day i; Kaufman p446 independently prescribes this exact convention",
+  "baselines": {
+   "fwd5": {
+    "mean_bps": 25.9,
+    "count": 2503
+   },
+   "fwd20": {
+    "mean_bps": 106.6,
+    "count": 2488
+   },
+   "fwd60": {
+    "mean_bps": 322.5,
+    "count": 2448
+   },
+   "abs_fwd20": {
+    "mean_bps": 343.5,
+    "count": 2488
+   }
+  },
+  "hankar": 0,
+  "engine_changes": 0,
+  "bakes": 0
+ },
+ "cells": {
+  "K5-F1": {
+   "claim": "CH8 p437-439 Table 8.2: signal from trendline DIRECTION (fewer false signals, better than price-cross on AMZN 10y)",
+   "result": {
+    "claim": "CH8 p437-439 Table 8.2: signal from trendline DIRECTION (fewer false signals, better than price-cross on AMZN 10y)",
+    "tl_rising": {
+     "fwd5": [
+      21.7,
+      1809
+     ],
+     "fwd20": [
+      76.0,
+      1805
+     ]
+    },
+    "tl_falling": {
+     "fwd5": [
+      37.5,
+      653
+     ],
+     "fwd20": [
+      186.9,
+      642
+     ]
+    }
+   },
+   "verdict": "INVERTED (era) but RELATIVE-CONFIRM -> TERMINAL T1+T5",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "SMA40 rising fwd5 21.7/fwd20 76.0 BELOW baseline (25.9/106.6); falling 37.5/186.9 ABOVE \u2014 4th independent member of the SPY short-horizon trend-persistence inversion family (E1/E5/D1/C3). Cause: T1 drift-era + dip-buying flows.",
+    "wheel2_seekh": "Kaufman's RELATIVE claim (trendline-direction fewer false signals than price-cross) is a different statement than absolute edge \u2014 tested separately in F2. Fading the falling-trend side = hankar-block (regime risk).",
+    "terminal": "T1 x T5 TERMINAL (inversion monitor updated, 4th member)"
+   }
+  },
+  "K5-F2": {
+   "claim": "CH8 p437: price-cross entry (close above/below trendline) \u2014 short-term-favoured alternative",
+   "result": {
+    "claim": "CH8 p437: price-cross entry (close above/below trendline) \u2014 short-term-favoured alternative",
+    "above_ma40": {
+     "fwd5": [
+      21.3,
+      1741
+     ],
+     "fwd20": [
+      75.8,
+      1739
+     ]
+    },
+    "below_ma40": {
+     "fwd5": [
+      37.0,
+      722
+     ],
+     "fwd20": [
+      177.4,
+      709
+     ]
+    }
+   },
+   "verdict": "RELATIVE-CONFIRMED (trendline >= price-cross both sides: 21.7>21.3, 37.5>37.0 fwd5) but ABSOLUTE NO-EDGE -> T5",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "price-cross above 21.3/75.8 vs below 37.0/177.4 \u2014 same inversion; trendline vs price-cross spread is ~0.4bps = negligible on SPY.",
+    "wheel2_seekh": "Kaufman's entry-method comparison holds directionally (trendline marginally better, as on his AMZN test) but neither method carries absolute fwd edge on drift-era SPY index. Engine already uses conservative causal windows; no migration.",
+    "terminal": "T5 TERMINAL (relative claim documented as CONFIRMED-directionally, absolute edge absent)"
+   }
+  },
+  "K5-F3": {
+   "claim": "CH8 p440 Table 8.3 + p443: delayed entries got better prices 75% of time but SMALLER total profits (missed fast breakouts); S&P favoured next-close entry",
+   "result": {
+    "claim": "CH8 p440 Table 8.3 + p443: delayed entries got better prices 75% of time but SMALLER total profits (missed fast breakouts); S&P favoured next-close entry",
+    "immediate_fwd5_bps": 33.1,
+    "immediate_n": 75,
+    "delayed2d_fwd5_bps": 30.1
+   },
+   "verdict": "T4-ALIGNED (directional confirm) + T2 (n=75) \u2014 no change",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "fresh SMA40 turn-up signals (n=75): immediate-entry fwd5 33.1 bps vs delayed-2d 30.1 bps \u2014 immediate better, matching Kaufman's own 'entering sooner is better' general rule; his Table 8.3 S&P-next-close nuance not reproduced on fwd5 window.",
+    "wheel2_seekh": "Engine already enters on signal without artificial delay \u2014 doctrine validated, zero change needed. n=75 below T2 minimum for any stronger claim.",
+    "terminal": "T4-ALIGNED + T2 SAMPLE (documented, closed)"
+   }
+  },
+  "K5-F4": {
+   "claim": "CH8 p456 Volatility System (Bookstaber): close moves > 2*ATR20 = trend; 'after a price shock the following movement is in the direction of the shock'; few trades high reliability",
+   "result": {
+    "claim": "CH8 p456 Volatility System (Bookstaber): close moves > 2*ATR20 = trend; 'after a price shock the following movement is in the direction of the shock'; few trades high reliability",
+    "up_shock": {
+     "fwd5": [
+      -70.9,
+      6
+     ],
+     "fwd20": [
+      -44.9,
+      6
+     ]
+    },
+    "down_shock": {
+     "fwd5": [
+      15.1,
+      34
+     ],
+     "fwd20": [
+      44.9,
+      33
+     ]
+    }
+   },
+   "verdict": "INVERTED + TINY SAMPLE -> TERMINAL T2 x T5",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "up-shock (close > +2*ATR20, n=6!) fwd5 -70.9 bps \u2014 OPPOSITE of Kaufman's 'shock followed by movement in shock direction'; down-shock (n=34) +15.1 ~ drift. Sample far below T2 minimum.",
+    "wheel2_seekh": "Cause-of-cause: (a) T2 \u2014 2*ATR20 daily shocks are near-extreme-tail events on SPY (6 in 10y up-shocks); (b) T6 class \u2014 Volatility System was designed for commodity futures where shocks start supply-driven trends; on equity index, large up-shocks mean-revert (exhaustion) \u2014 consistent with inversion family.",
+    "terminal": "T2 x T5 TERMINAL (no inference possible at n=6; direction also inverted \u2014 doubly closed)"
+   }
+  },
+  "K5-F5": {
+   "claim": "CH8 p452 squeeze: Bollinger bandwidth compression -> trade breakout; 'compression has a history of success as a filter' (cross-checks K5-C1 inside-day compression)",
+   "result": {
+    "claim": "CH8 p452 squeeze: Bollinger bandwidth compression -> trade breakout; 'compression has a history of success as a filter' (cross-checks K5-C1 inside-day compression)",
+    "squeeze": {
+     "abs_fwd20": [
+      281.5,
+      270
+     ],
+     "fwd20": [
+      118.4,
+      270
+     ]
+    }
+   },
+   "verdict": "SQUEEZE-BREAKOUT CLAIM FAILS on SPY -> TERMINAL T5 (+ C1 cross-confirm)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "Bollinger bandwidth lowest-decile days (n=270): abs_fwd20 281.5 bps vs baseline 343.5 \u2014 compressed regimes are followed by SMALLER-than-average moves, not breakouts. Kaufman's 'compression has a history of success' does not transfer to SPY daily.",
+    "wheel2_seekh": "Cross-confirms K5-C1 (inside-day -> fwd5 abs 148.0 vs 167.7): SPY volatility CLUSTERS \u2014 quiet follows quiet. Squeeze logic (compression -> expansion) is a commodity/mean-reversion-vol claim. Favourable use: quiet regime = engine's existing low-vol behaviour is already correctly calibrated; no breakout-anticipation gate to add.",
+    "terminal": "T5 TERMINAL (vol-clustering confirmation, 2nd independent: C1 + F5)"
+   }
+  },
+  "K5-F6": {
+   "claim": "CH8 p476-477 Golden/Death Cross 50/200; 200d MA = stock-market direction benchmark; (also Sinclair Book1 queued 200DMA vol-regime separator)",
+   "result": {
+    "claim": "CH8 p476-477 Golden/Death Cross 50/200; 200d MA = stock-market direction benchmark; (also Sinclair Book1 queued 200DMA vol-regime separator)",
+    "above_200dma": {
+     "fwd20": [
+      84.0,
+      1850
+     ],
+     "fwd60": [
+      274.8,
+      1810
+     ]
+    },
+    "below_200dma": {
+     "fwd20": [
+      196.8,
+      438
+     ],
+     "fwd60": [
+      499.9,
+      438
+     ]
+    }
+   },
+   "verdict": "INVERTED -> TERMINAL T1+T5 (5th family member)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "below-200d-SMA days (n=438) fwd20 196.8 / fwd60 499.9 vs above-200d 84.0 / 274.8 \u2014 Golden-Cross doctrine (avoid declines via 200d filter) INVERTED on fwd returns for SPY 10y: the below-200d regime delivered the BIGGER forward drift (V-recovery era).",
+    "wheel2_seekh": "Cause: T1 \u2014 2016-2026 SPY includes V-shaped recoveries where below-200d periods were the highest-fwd-return entries; Kaufman's evidence is long-only-with-flat + avoiding 2008-style crashes (drawdown-side benefit), which our engine handles via AdaptiveRiskManager not regime filters. Sinclair Book1 queued 200DMA item was VOL-regime (median vol 21.6 vs 12.1), not returns \u2014 remains open as its own vol-focused cell.",
+    "terminal": "T1 x T5 TERMINAL (returns-side; vol-side item remains queued separately)"
+   }
+  },
+  "K5-F7": {
+   "claim": "CH8 p484-486 MA sequences: smooth progression of trend changes across periods = reliable; majority consensus = current trend",
+   "result": {
+    "claim": "CH8 p484-486 MA sequences: smooth progression of trend changes across periods = reliable; majority consensus = current trend",
+    "consensus_ge7_up": {
+     "fwd20": [
+      65.4,
+      1560
+     ]
+    },
+    "consensus_le3_dn": {
+     "fwd20": [
+      219.6,
+      488
+     ]
+    },
+    "tercile_low": {
+     "fwd20": [
+      219.6,
+      488
+     ]
+    },
+    "tercile_mid": {
+     "fwd20": [
+      116.3,
+      389
+     ]
+    },
+    "tercile_high": {
+     "fwd20": [
+      65.4,
+      1560
+     ]
+    }
+   },
+   "verdict": "MONOTONE-INVERTED -> TERMINAL T1+T5 (6th family member)",
+   "ilaj_two_wheels": {
+    "wheel1_cause": "MA-consensus (count of rising MAs among 5..50): high-consensus (>=7 up, n=1560) fwd20 65.4 < mid 116.3 < low-consensus (<=3, n=488) 219.6 \u2014 monotone DECREASING: the more MAs agree trend is up, the WORSE the next 20d on SPY.",
+    "wheel2_seekh": "Kaufman's progression-reliability doctrine is about signal TIMING quality (avoid erratic flip signals), not fwd-return prediction \u2014 those are compatible: consensus-verify may reduce false flips while carrying zero fwd edge. Engine's confirmation-style entries already embody the flip-reduction benefit; adding a consensus gate would only import the inverted return-profile. hankar-block on any fade.",
+    "terminal": "T1 x T5 TERMINAL (inversion monitor, 6th member; timing-quality interpretation documented)"
+   }
+  }
+ },
+ "summary": {
+  "cells": 7,
+  "T4_CONFIRMED": [],
+  "T4_ALIGNED": [
+   "K5-F3"
+  ],
+  "relative_confirms": [
+   "K5-F2 (trendline >= price-cross, Kaufman's A-vs-B claim)"
+  ],
+  "T5_terminal": [
+   "K5-F2(abs)",
+   "K5-F4(T2xT5)",
+   "K5-F5"
+  ],
+  "T1xT5_terminal": [
+   "K5-F1",
+   "K5-F6",
+   "K5-F7"
+  ],
+  "inversion_family": "K5-F1/F6/F7 join E1/E2/E5/D1/C3 \u2014 SIX independent SPY-daily short-horizon trend-persistence inversions; Kaufman p470 himself: emini S&P 'extreme short-term noise'",
+  "cross_confirms": [
+   "F5+C1 vol clustering",
+   "F3 entry-sooner doctrine",
+   "F2 relative entry-method claim"
+  ],
+  "bakes": 0,
+  "engine_changes": 0,
+  "hankar": 0
+ }
+}

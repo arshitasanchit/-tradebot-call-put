@@ -1,0 +1,382 @@
+{
+ "exp": "exp317",
+ "round": "PAGE-BY-PAGE SEQUENTIAL BAKE start (user order)",
+ "queue_total": 5717,
+ "processed": 36,
+ "book1": "sinclair_volatility_trading 34/34 pages",
+ "classes": {
+  "NO-ENGINE-ABLE": 19,
+  "DOCTRINE": 17
+ },
+ "method": "har page: fulltext text -> seekh sentences (caption-filtered) -> classify ENGINE-TESTABLE/DOCTRINE/NO-ENGINE-ABLE -> single-variable screen ek-ek karke",
+ "note": "Sinclair ke seekh = vol-estimator/implied-vol doctrine (options-structure; SPY 0DTE engine-knob form nahi) -> DOCTRINE-RECORDED",
+ "results_sample": [
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 1,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 45,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "This means that this close-to-close volatility estimate was using the same",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 46,
+   "tags": [
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "\u25a0 It systematically underestimates volatility.",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 48,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "Clearly one path is more volatile than the other, but any estimator using",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 55,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 59,
+   "tags": [
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 62,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 63,
+   "tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "any case, it seems sensible that traders should take account of volume when",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 64,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 84,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "500 implied volatilities for given maturity buckets, using both strike and",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 87,
+   "tags": [
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "So we do the broad analysis of implied volatility by using volatility indices,",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 91,
+   "tags": [
+    "protect",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 93,
+   "tags": [
+    "protect",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 98,
+   "tags": [
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "So, for example, if we are using the sticky delta paradigm we would",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 114,
+   "tags": [
+    "loss_kam",
+    "protect",
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "associated with hedging it. If we can specify our level of risk aversion, this",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 115,
+   "tags": [
+    "loss_kam",
+    "protect",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "only hedge if we moved outside the bands. It probably wouldn\u2019t be wise",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 118,
+   "tags": [
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "dominant cost) should be modeled this way. We address this later in",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 121,
+   "tags": [
+    "loss_kam",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 126,
+   "tags": [
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 132,
+   "tags": [
+    "loss_kam",
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "portfolio should look like a short-call position.",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 134,
+   "tags": [
+    "protect",
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "So if we are short this call we do better in the \ufb01rst instance because we",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 135,
+   "tags": [
+    "protect",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 140,
+   "tags": [
+    "protect",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "Next we look at what happens when we hedge at the implied volatility.",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 142,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 150,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 164,
+   "tags": [
+    "protect",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "value of the hedge is given by \u2206xS. If we were actually short the option,",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 165,
+   "tags": [
+    "direction",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "These numbers are far better than for the Kelly strategy. Recall that for",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 180,
+   "tags": [
+    "loss_kam",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 186,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 191,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "trading goals. This could be done using analytical formulae based on the",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 249,
+   "tags": [
+    "loss_kam",
+    "seekh_formula"
+   ],
+   "class": "DOCTRINE",
+   "seekh": "volatility, but they are also products that do not expire. Understanding",
+   "verdict": "DOCTRINE-RECORDED (no single-variable engine form)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 254,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 255,
+   "tags": [
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  },
+  {
+   "book": "sinclair_volatility_trading",
+   "page": 256,
+   "tags": [
+    "loss_kam",
+    "seekh_formula"
+   ],
+   "class": "NO-ENGINE-ABLE",
+   "seekh": "",
+   "verdict": "NO-ENGINE-ABLE (page prose, no mappable rule)"
+  }
+ ]
+}

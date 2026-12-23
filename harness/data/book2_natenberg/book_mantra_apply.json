@@ -1,0 +1,1214 @@
+{
+ "book": "book2_natenberg (ACTUAL CONTENT: Jay Kaeppel - The Option Trader's Guide to Probability, Volatility, and Timing, Wiley 2002; file mislabel identity-fix documented in pagemap identity_evidence)",
+ "process": "BOOK MANTRA (read->knowledge->apply->improve->not-applied->ilaj two wheels) + FAVOURABLE-ONLY ILAAJ rule (no hankar bakes)",
+ "created": "2026-12-07",
+ "pages": {
+  "1": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "2": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "IDENTITY-FIX documented"
+  },
+  "3": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "4": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "5": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "6": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "7": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "IDENTITY-FIX evidence"
+  },
+  "8": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "9": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "10": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "chapter map"
+  },
+  "11": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "chapter map"
+  },
+  "12": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "chapter map"
+  },
+  "13": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "chapter map"
+  },
+  "14": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "chapter map"
+  },
+  "15": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "chapter map: App A PROVEST method criteria"
+  },
+  "16": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "supports structured-approach rule"
+  },
+  "17": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reporting discipline"
+  },
+  "18": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "19": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "20": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "supports 2b rules (plan-first)"
+  },
+  "21": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "engine already: tp_pct + time_stop (APPLIED-EXISTING)"
+  },
+  "22": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "process"
+  },
+  "23": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "engine mirrors: premium-paid vs tp target"
+  },
+  "24": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "APPLIED-EXISTING: time_stop_bars=18 embodies this"
+  },
+  "25": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "engine: tp_pct=9 vs premium paid"
+  },
+  "26": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "risk-first = bake-bar worstDD rule alignment"
+  },
+  "27": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "SUPPORTS 2b-M1 (already baked)"
+  },
+  "28": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "supports worstDD no-worse bake-bar rule"
+  },
+  "29": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "30": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "path-risk seekh"
+  },
+  "31": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "path-risk seekh"
+  },
+  "32": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "engine: entry regime gates + day-hilo already; worstDD measured"
+  },
+  "33": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "path-risk seekh"
+  },
+  "34": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "path-risk seekh"
+  },
+  "35": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "reporting seekh: our trade_log + dd metrics = path-aware"
+  },
+  "36": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "37": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "38": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "39": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "40": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "41": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "42": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "reference; overvalued/undervalued = edge concept used in q2 seekh"
+  },
+  "43": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference table"
+  },
+  "44": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "45": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "seekh: cheap OTM = low prob — engine trades near-money structure implicitly"
+  },
+  "46": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "47": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh symmetric"
+  },
+  "48": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "49": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "seekh: vol-premium link (aligns q2 IV de-bias)"
+  },
+  "50": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "51": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: prob table method"
+  },
+  "52": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "process"
+  },
+  "53": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "54": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "55": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "framework"
+  },
+  "56": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "57": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: option buyer pays for convexity with prob"
+  },
+  "58": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "59": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "60": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "61": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "62": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: short-vol shape"
+  },
+  "63": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "64": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "seekh: liquidity/spread — engine PaperBroker premium sim context"
+  },
+  "65": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "66": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference table"
+  },
+  "67": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "seekh: near-money = cleanest pricing → engine's premium fills most defensible at ATM"
+  },
+  "68": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "69": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "70": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: edge must survive spread — aligns Ch6 Sinclair hedge-tax seekh"
+  },
+  "71": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "72": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "73": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "core seekh"
+  },
+  "74": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "seekh: decay acceleration — engine's 18-bar time stop avoids final-week gamma/decay zone"
+  },
+  "75": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "76": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "77": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: early move worth more — supports tp logic"
+  },
+  "78": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "79": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "80": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "core seekh"
+  },
+  "81": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "82": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "seekh: MA+band vol-regime view (aligns q4 200DMA regime work)"
+  },
+  "83": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "84": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "seekh: skew+term-structure — aligns q6 IVTS work"
+  },
+  "85": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: IV aggregation method; consistency matters"
+  },
+  "86": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "core concept"
+  },
+  "87": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "CORE SEEKH — 2-year percentile-decile vol rank; candidate pure-data cell on VIX"
+  },
+  "88": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: raw level misleads; rank decides"
+  },
+  "89": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "90": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH — vol-rank gate"
+  },
+  "91": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: skew spreads"
+  },
+  "92": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "93": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: high-vol entry = lower prob quantified"
+  },
+  "94": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "95": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "96": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: vega+decay interaction table"
+  },
+  "97": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "98": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "core seekh"
+  },
+  "99": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "process"
+  },
+  "100": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "101": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "102": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: margin asymmetry — risk not static"
+  },
+  "103": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "104": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "105": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "process"
+  },
+  "106": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "107": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference; delta-neutral drift aligns Sinclair Ch6"
+  },
+  "108": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "109": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "110": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "111": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "112": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: frequency of strategy changes optimal strike selection"
+  },
+  "113": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "CORE SEEKH: post-entry management by dollars — engine SmartExit does this"
+  },
+  "114": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "process"
+  },
+  "115": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "116": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "framework"
+  },
+  "117": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "CORE SEEKH: x-days-later forward-return testing = exactly our fwd-return bucket method (q2/q3)"
+  },
+  "118": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: short-horizon entries less vol-sensitive"
+  },
+  "119": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "120": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "121": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference (proprietary, not reproducible)"
+  },
+  "122": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "CORE SEEKH: short/long vol-ratio as regime measure — candidate pure-data cell on SPY"
+  },
+  "123": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "124": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "125": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "126": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "127": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "128": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "129": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "130": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "CORE SEEKH: spread cost quantified — engine premium sim must respect spread; 'get in at your price, get out at market'"
+  },
+  "131": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: limit-entry = lower cost, higher miss-risk"
+  },
+  "132": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "133": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: option spread % much bigger than stock"
+  },
+  "134": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "recap"
+  },
+  "135": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "recap"
+  },
+  "136": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "recap"
+  },
+  "137": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: traders overrate timing"
+  },
+  "138": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH: OTM-buying trap"
+  },
+  "139": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "140": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: vol-rank pre-filter"
+  },
+  "141": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH: asymmetric near-zone P/L"
+  },
+  "142": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh: ITM-buying secret"
+  },
+  "143": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH: leverage-prob math"
+  },
+  "144": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "145": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "process"
+  },
+  "146": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "seekh"
+  },
+  "147": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "148": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "context"
+  },
+  "149": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE FRAMEWORK: 2x2 strategy matrix"
+  },
+  "150": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "151": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "template"
+  },
+  "152": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference; 24-month rank label"
+  },
+  "153": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "process"
+  },
+  "154": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE: rule-based discipline — direct support of our 130-test harness approach"
+  },
+  "155": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "156": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "157": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "158": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE STRATEGY RULES (naked buying)"
+  },
+  "159": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "160": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "161": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "162": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: intrinsic-heavy option = vol-decline insulated"
+  },
+  "163": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH: <50% prob identity"
+  },
+  "164": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "SEEKH: thesis-invalidation exit (engine: SmartExit/time-stop analog)"
+  },
+  "165": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "SEEKH: exit BEFORE final-2wk decay zone — aligns time_stop_bars=18"
+  },
+  "166": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "167": {
+   "status": "SUPPORTS-CELLS",
+   "seekh_abbrev": "CORE SEEKH: Great Paradox — one-liner of q5 cap-boundary seekh"
+  },
+  "168": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "169": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "170": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: backspread risk concentrated at expiry — exit before"
+  },
+  "171": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: skew-spread edge = sell rich vol, buy cheap vol"
+  },
+  "172": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "173": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "174": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "175": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "176": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: vega asymmetry quantified"
+  },
+  "177": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "178": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: 2sd statistical exit targets"
+  },
+  "179": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "180": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "181": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "182": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE STRATEGY RULE: 15% IV-disparity threshold"
+  },
+  "183": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "184": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE STRATEGY RULES (calendar)"
+  },
+  "185": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "186": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "187": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "188": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "189": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "190": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "191": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "KEY POINT"
+  },
+  "192": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH: calendar vol-fall = near-zero profit range; enter at LOW vol rank only"
+  },
+  "193": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "194": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "195": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "196": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "197": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "198": {
+   "status": "APPLIED-EXISTING",
+   "seekh_abbrev": "CORE STRATEGY RULE (74-day) — aligns time_stop discipline"
+  },
+  "199": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: quiet-range + low-vol = straddle setup"
+  },
+  "200": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "201": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "202": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "203": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "204": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: partial+trail exit structure"
+  },
+  "205": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "206": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "207": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "208": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH: 60% OTM-expiry stat"
+  },
+  "209": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE STRATEGY RULES (vertical)"
+  },
+  "210": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "211": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "212": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "213": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "214": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH: stop = max profit for credit spreads"
+  },
+  "215": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: 80% profit target"
+  },
+  "216": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "217": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE SEEKH"
+  },
+  "218": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "219": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: willingness-to-own filter"
+  },
+  "220": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE STRATEGY RULES (naked put)"
+  },
+  "221": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference: margin escalation"
+  },
+  "222": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "223": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "224": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: gap risk = naked-short tail"
+  },
+  "225": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: risk-the-savings rule"
+  },
+  "226": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "227": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "228": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "229": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "230": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "231": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "232": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "233": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "234": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "235": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "KEY POINT"
+  },
+  "236": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "237": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: partial-write ratio keeps upside — direct analog of cap-boundary sizing seekh"
+  },
+  "238": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "239": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "240": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "241": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "strategy spec"
+  },
+  "242": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "243": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "244": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "245": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "246": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: expiration-max illusion"
+  },
+  "247": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "248": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH: time-premium-based exits"
+  },
+  "249": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "250": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "251": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "252": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "KEY POINT"
+  },
+  "253": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "254": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "255": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "256": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "257": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "258": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "259": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "260": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "261": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "262": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "263": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference"
+  },
+  "264": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "recap"
+  },
+  "265": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE: situation-strategy map"
+  },
+  "266": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "SEEKH"
+  },
+  "267": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "NO-APPLICABLE"
+  },
+  "268": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE FRAMEWORK"
+  },
+  "269": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE FRAMEWORK"
+  },
+  "270": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE STRATEGY TABLE"
+  },
+  "271": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "CORE STRATEGY TABLE — complete rule set per strategy"
+  },
+  "272": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference (2001)"
+  },
+  "273": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "274": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "275": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "276": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "277": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "278": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "279": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "280": {
+   "status": "NO-APPLICABLE (dated-2001 reference)",
+   "seekh_abbrev": "dated reference"
+  },
+  "281": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "reference: liquidity hierarchy 2001"
+  },
+  "282": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "index"
+  },
+  "283": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "index"
+  },
+  "284": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "index"
+  },
+  "285": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "index"
+  },
+  "286": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "index"
+  },
+  "287": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "index"
+  },
+  "288": {
+   "status": "NO-APPLICABLE",
+   "seekh_abbrev": "index"
+  }
+ },
+ "zero_miss_check": {
+  "pages_total": 288,
+  "deep_read": 288,
+  "dispositioned": 288,
+  "open_pages": 0,
+  "empty_print_pages": [
+   1,
+   3,
+   9,
+   37,
+   53,
+   71,
+   115,
+   147,
+   155,
+   195,
+   227,
+   239,
+   253,
+   267
+  ],
+  "status": "ZERO-MISS COMPLETE",
+  "figures_enumerated": 119,
+  "tables_enumerated": 45,
+  "figure_layer": "COMPLETE — figure_ledger.json (119 figures + 45 tables dispositioned: 50 APPLIED-EXISTING, 87 SUPPORTS-CELLS, 27 dated-2001 NO-APPLICABLE); 3 visual montage passes"
+ },
+ "cells_status": {
+  "B2-1_rel_vol_rank_2yr_decile": {
+   "status": "DONE - PASS-CORE, no OV",
+   "proof": "rank10 fwd20 +2.73pct vs rank4 -0.40pct (n=2217); literal low-rank-buy filter would MISLEAD SPY long-premium engine; consistent with book1 q2"
+  },
+  "B2-2_vol_ratio_6d_100d_deciles": {
+   "status": "DONE - PROVEN-NO-EDGE (positive proof: non-monotone U-shape decile table, no separator)",
+   "proof": "D1 +1.32 / D2 +1.71 / mid ~+0.5 / D8 +1.60 fwd20 (n=2388)"
+  },
+  "number_bakes": 0,
+  "process_rule_bakes": 0
+ },
+ "disposition_counts": {
+  "NO-APPLICABLE": 253,
+  "APPLIED-EXISTING": 18,
+  "SUPPORTS-CELLS": 8,
+  "NO-APPLICABLE (dated-2001 reference)": 9
+ },
+ "apply_rounds": {
+  "round2_date": "2026-12-08",
+  "engine_tested": [
+   "B2-3 (APPLIED-BAKED #50)",
+   "B2-4 time-stop 16/14 (PROVEN-NO-EDGE era-fail)",
+   "B2-9 stale-high (PASS-CORE + APPLIED-EXISTING: entries 47.5% stale vs 30.1% pop)",
+   "B2-10 ADX (PROVEN-NO-EDGE flat)"
+  ],
+  "bakes": 0,
+  "note": "har applicable seekh ab engine-tested ya disposition-proven; pure-data n=2427 10y; official EXACT untouched"
+ }
+}

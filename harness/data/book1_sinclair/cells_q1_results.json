@@ -1,0 +1,38 @@
+{
+ "q1_estimator_spread": {
+  "verdict": "PURE-DATA SIGNAL CONFIRMED + ENGINE-OV PROVEN-NO-EDGE (positive proof)",
+  "pure_data": {
+   "method": "Parkinson(20d)/CloseClose(20d) spread on SPY 10y daily H/L/C",
+   "fwd20_vol_by_decile": {
+    "D1_low_spread": 0.2209,
+    "D2_D10_range": "0.133-0.154",
+    "D10_high_spread": 0.1339
+   },
+   "bottom5pct_fwd": 0.2569,
+   "top5pct_fwd": 0.1356,
+   "on_var_share_D1_to_D10": "0.482 -> 0.338 monotone decline",
+   "seekh_confirmed": "LOW spread = overnight/gap-dominant variance = forward-vol danger regime (joins q3 tails-overnight)"
+  },
+  "engine_cells": {
+   "ov_added": "ess_w/ess_th/ess_size_mult in harness WORKER (default-off EXACT-safe; causal window ends yesterday)",
+   "official_101t": {
+    "off_check": "+6203.68 EXACT match, 0 ess entries",
+    "downsize_12_variants": "ALL harm net (best th0.70/m0.75 still -525); gated days = engine WINNERS (15 gated trades avg +218/t)",
+    "upsize_6_variants": "ALL harm badly (-2100 to -4326) via path/cap effects (trades skip hote hai)",
+    "th070_m075_10y": {
+     "net": 25532.86,
+     "vs_base": -5.61,
+     "era_pre": 11824,
+     "era_post": 13709,
+     "worstDD": -938.13
+    }
+   },
+   "bake_bar_5_5": {
+    "official_exact_no_harm": "FAIL",
+    "result": "NO BAKE"
+   }
+  },
+  "cause_analysis": "Signal DATA mein real hai, par engine ka edge profile low-spread days ko pehle se profitably harvest karta hai (high fwd vol = premium inflation = engine wins). Sizing OV dono directions mein harm \u2014 seekh ka 'danger regime -> size down' assumption is engine ke edge ke against hai.",
+  "disposition": "APPLIED-VERIFIED (data) + PROVEN-NO-EDGE (engine sizing) \u2014 OV hook default-off repo mein preserved (future reporting/audit use), 41 pages q1 closed"
+ }
+}

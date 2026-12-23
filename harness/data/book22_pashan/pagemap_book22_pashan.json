@@ -1,0 +1,847 @@
+{
+ "artifact": "pagemap_book22_pashan",
+ "book": "BOOK#22 Price Action Trading - Indrazith Shantharaj (2020)",
+ "created": "2026-12-09",
+ "exp": "exp313 (read-only sweep; cells/gauntlet/ILAAJ deferred to baking round)",
+ "pages_total": 115,
+ "chapter_map": {
+  "front": "p1-8",
+  "CH1-indicators": "p9-17",
+  "CH2-intro": "p18-22",
+  "CH3-sr": "p23-33",
+  "CH4-candles": "p34-50",
+  "CH5-strategies": "p51-61",
+  "CH6-accept-reject": "p62-80",
+  "CH7-volume": "p81-91",
+  "CH8-4pillars": "p92-99",
+  "CH9-living": "p100-103",
+  "CH10-without-quitting": "p104-111",
+  "final": "p112-115"
+ },
+ "entries": [
+  {
+   "page": 1,
+   "kya": "Front matter/divider: PRICE ACTION TRADING INDRAZITH SHANTHARAJ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 2,
+   "kya": "Front matter/divider: PRICEACTIONTRADING A Simple Stock Market Trading Book for Beginners Applicable to Intraday Trading, ",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 3,
+   "kya": "Blank page.",
+   "seekh": "No content.",
+   "bake_status": "DATA-NA",
+   "torch": "none"
+  },
+  {
+   "page": 4,
+   "kya": "Front matter/divider: Dedication This book is dedicated Mr. Keshav Kumar. B Who is my mentor and Give the strength to boun",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 5,
+   "kya": "Front matter/divider: Disclaimer This book is sold with the understanding that the author is not engaged in rendering lega",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 6,
+   "kya": "Front matter/divider: Table of Contents Preface Acknowledgements Chapter 1 - Why I Ditched Technical Indicators? Chapter 2",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 7,
+   "kya": "Front matter/divider: Preface After writing three books on the stock market, I thought I would never write one more on the",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 8,
+   "kya": "Front matter/divider: Acknowledgments Many helped in the preparation of this book. I would like to thank all my Trading Gu",
+   "seekh": "Context only.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 9,
+   "kya": "Chapter 1 Why I Ditched Technical Indicators? Let me clarify one thing in the beginning. This book is not abou",
+   "seekh": "Chapter 1 Why I Ditched Technical Indicators? Let me clarify one thing in the beginning. This book is not abou",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 10,
+   "kya": "secret project for the U.S government (as he worked on the Aadhar project in India). I need to write a separat",
+   "seekh": "secret project for the U.S government (as he worked on the Aadhar project in India). I need to write a separat",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 11,
+   "kya": "and shared how much money he had lost. It was a significant amount (at least for the people who had started th",
+   "seekh": "and shared how much money he had lost. It was a significant amount (at least for the people who had started th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 12,
+   "kya": "So it is better to remember, as the name suggests, indicators...",
+   "seekh": "Indicators derive from price; price action is the primary source.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 13,
+   "kya": "p/ .2u5 z67 1.23560a j-1 Thepricehasreached200 DMA,butitbrokethelevel :51:38:U105:301 Image 1.2 - Failure of 2",
+   "seekh": "p/ .2u5 z67 1.23560a j-1 Thepricehasreached200 DMA,butitbrokethelevel :51:38:U105:301 Image 1.2 - Failure of 2",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 14,
+   "kya": "psychology will be reflected at certain key levels in price. One can name them as pivotal points, support & re",
+   "seekh": "psychology will be reflected at certain key levels in price. One can name them as pivotal points, support & re",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 15,
+   "kya": "s along with the price. There will always be some delay compared to the price (it is commonsense as most of th",
+   "seekh": "s along with the price. There will always be some delay compared to the price (it is commonsense as most of th",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 16,
+   "kya": "Price Action Trading Resistance Trend line Entrycomes here(120.7) Decisive Breakout\" Image 1.5 - Entry based o",
+   "seekh": "Price Action Trading Resistance Trend line Entrycomes here(120.7) Decisive Breakout\" Image 1.5 - Entry based o",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 17,
+   "kya": "Price Action Vs.lndicator Price PriceAction Trader Indicator Price Indicators Trader X The next question is wh",
+   "seekh": "Price Action Vs.lndicator Price PriceAction Trader Indicator Price Indicators Trader X The next question is wh",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 18,
+   "kya": "Chapter 2 A Quick Intro to Price Action Trading What is Price Action? 'Price Action' means price fluctuations ",
+   "seekh": "Chapter 2 A Quick Intro to Price Action Trading What is Price Action? 'Price Action' means price fluctuations",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 19,
+   "kya": "Traders use only Price and Volume.",
+   "seekh": "PA definition: price + volume, no derived indicators.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 20,
+   "kya": "Traders need to spend some time getting a fair idea on price action trading as it will not generate any buy or",
+   "seekh": "Traders need to spend some time getting a fair idea on price action trading as it will not generate any buy or",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 21,
+   "kya": "shooting. His main ambition in life was to win an Olympic gold medal for his country. By 1936, he was already ",
+   "seekh": "shooting. His main ambition in life was to win an Olympic gold medal for his country. By 1936, he was already",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 22,
+   "kya": "Surprisingly, Takacs didn't give up his training, and once again, he was eligible for the 1948 London Olympics",
+   "seekh": "Surprisingly, Takacs didn't give up his training, and once again, he was eligible for the 1948 London Olympics",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 23,
+   "kya": "Chapter 3 Never Underestimate Support and Resistance As explained earlier, two things play a crucial role in p",
+   "seekh": "Chapter 3 Never Underestimate Support and Resistance As explained earlier, two things play a crucial role in p",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 24,
+   "kya": "Try to connect more number of Peaks (a minimum of...).",
+   "seekh": "Trend line validity = more touches (>=2-3 peaks).",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 25,
+   "kya": "U3Dollar/apsnese VnttiGaaiDa Thisis nota . validtrendline Theprice hasnot respected the trendline 1 55:H0-530 ",
+   "seekh": "U3Dollar/apsnese VnttiGaaiDa Thisis nota . validtrendline Theprice hasnot respected the trendline 1 55:H0-530",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 26,
+   "kya": "Once again, the trend line which is drawn in image 3.3 is invalid. Because the slope of the trend line is more",
+   "seekh": "Once again, the trend line which is drawn in image 3.3 is invalid. Because the slope of the trend line is more",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 27,
+   "kya": "In image 3.4, whenever the price corrected to 58-59 levels, buyers accumulated the stock, and hence it bounced",
+   "seekh": "In image 3.4, whenever the price corrected to 58-59 levels, buyers accumulated the stock, and hence it bounced",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 28,
+   "kya": "TELCRF10-Cbx AResistancetrend line 19:22-11.1U1-5:301 Image 3.6 - A Resistance Trend line example in Intel Cor",
+   "seekh": "TELCRF10-Cbx AResistancetrend line 19:22-11.1U1-5:301 Image 3.6 - A Resistance Trend line example in Intel Cor",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 29,
+   "kya": "CAHARABANKS NGE st5. e AResistance Box 19:29:161UF5:301 Image 3.7 - A Resistance Box example in Canara Bank Li",
+   "seekh": "CAHARABANKS NGE st5. e AResistance Box 19:29:161UF5:301 Image 3.7 - A Resistance Box example in Canara Bank Li",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 30,
+   "kya": "L31F.35 C52135 -0.62 1-L12 9.0 in AngledResistance trendline 944:05 (UF5:301 Image 3.8 - Angled Resistance Tre",
+   "seekh": "L31F.35 C52135 -0.62 1-L12 9.0 in AngledResistance trendline 944:05 (UF5:301 Image 3.8 - Angled Resistance Tre",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 31,
+   "kya": "The above image shows an example of an angled support trend line. Whenever the price corrected towards the ang",
+   "seekh": "The above image shows an example of an angled support trend line. Whenever the price corrected towards the ang",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 32,
+   "kya": "RSD870U01D-SE Support trendline BreakofSupport Line resultedinabigmove downside 车 Image 3.10 - Break of Suppor",
+   "seekh": "RSD870U01D-SE Support trendline BreakofSupport Line resultedinabigmove downside 车 Image 3.10 - Break of Suppor",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 33,
+   "kya": "CTUOIDISE 03.6004.051181.73C040 -6.151-0.0 BreakofResistanceLine resulted ina big move Resistance trendline 21",
+   "seekh": "CTUOIDISE 03.6004.051181.73C040 -6.151-0.0 BreakofResistanceLine resulted ina big move Resistance trendline 21",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 34,
+   "kya": "Chapter 4 10 Candlestick Patterns to Step-up Your Trading I will repeat once again. Two things are crucial in ",
+   "seekh": "Chapter 4 10 Candlestick Patterns to Step-up Your Trading I will repeat once again. Two things are crucial in",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 35,
+   "kya": "Engulfing candles tend to signal a reversal...",
+   "seekh": "Engulfing at S/R = reversal trigger with structure stop.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 36,
+   "kya": "CEATLTD.ONSE BullishEngulfing Pattern Image 4.2 - Bullish Engulfing Pattern in CEAT LTD FEEREAG-GP 10-C052x Bu",
+   "seekh": "CEATLTD.ONSE BullishEngulfing Pattern Image 4.2 - Bullish Engulfing Pattern in CEAT LTD FEEREAG-GP 10-C052x Bu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 37,
+   "kya": "trend line. The price rallied on the upside after displaying the bullish engulfing pattern. Bearish Engulfing ",
+   "seekh": "trend line. The price rallied on the upside after displaying the bullish engulfing pattern. Bearish Engulfing",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 38,
+   "kya": "SDATOEDA-1NSE 0257.3g n245.29.L2x5.0 C296,0 -L6p (-0.ao) BearishEngulfing Pattern 142:180T0-5:30) Image 4.5- B",
+   "seekh": "SDATOEDA-1NSE 0257.3g n245.29.L2x5.0 C296,0 -L6p (-0.ao) BearishEngulfing Pattern 142:180T0-5:30) Image 4.5- B",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 39,
+   "kya": "Hammer Pattern When a stock price trades significantly lower than the open price, it bounces back due to the s",
+   "seekh": "Hammer Pattern When a stock price trades significantly lower than the open price, it bounces back due to the s",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 40,
+   "kya": "y0 Hammer Pattern 2049:45(F5:3 Image 4.8 - Hammer Pattern in Nifty Images 4.7 and 4.8 are examples of a hammer",
+   "seekh": "y0 Hammer Pattern 2049:45(F5:3 Image 4.8 - Hammer Pattern in Nifty Images 4.7 and 4.8 are examples of a hammer",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 41,
+   "kya": "LOGGCOMPANYDC 6.32 H.7.LS0,-.9% 18.a Hanging man Pattern 1000 11300 71.00 8000 KIOI 1] Image 4.9 - Hanging Man",
+   "seekh": "LOGGCOMPANYDC 6.32 H.7.LS0,-.9% 18.a Hanging man Pattern 1000 11300 71.00 8000 KIOI 1] Image 4.9 - Hanging Man",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 42,
+   "kya": "It indicates that the buyers have lost their strength to push the price to the upside. Hence, there is a highe",
+   "seekh": "It indicates that the buyers have lost their strength to push the price to the upside. Hence, there is a highe",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 43,
+   "kya": "MARUTI SUEURI -- Bullish Haramiat support Image 4.12 - Bullish Harami in Maruti DLF-LTD-1D-NSE 0148.70H151.95L",
+   "seekh": "MARUTI SUEURI -- Bullish Haramiat support Image 4.12 - Bullish Harami in Maruti DLF-LTD-1D-NSE 0148.70H151.95L",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 44,
+   "kya": "Morning Star Pattern A morning star pattern consists of three candlesticks, which occur in a downtrend and oft",
+   "seekh": "Morning Star Pattern A morning star pattern consists of three candlesticks, which occur in a downtrend and oft",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 45,
+   "kya": "TTASTEELLTOI NSE 570.00 10.00 40.00 6-6.06 MorningStar 3.00 Pattern 0.8I 16.0 410.00 0:22:24 Image 4.15 - Morn",
+   "seekh": "TTASTEELLTOI NSE 570.00 10.00 40.00 6-6.06 MorningStar 3.00 Pattern 0.8I 16.0 410.00 0:22:24 Image 4.15 - Morn",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 46,
+   "kya": "Evening Star Image 4.16 - Evening Star Pattern BrtihPound.5Dear-ONDa U90 Evening Star Pattern L5000 50000 2211",
+   "seekh": "Evening Star Image 4.16 - Evening Star Pattern BrtihPound.5Dear-ONDa U90 Evening Star Pattern L5000 50000 2211",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 47,
+   "kya": "Similar to Morning Star, this pattern also consists of a 1-2-3 formation but in the opposite direction. It ind",
+   "seekh": "Similar to Morning Star, this pattern also consists of a 1-2-3 formation but in the opposite direction. It ind",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 48,
+   "kya": "In Dragonfly Doji, the situation is precisely the opposite. In this case, sellers tried to push the price down",
+   "seekh": "In Dragonfly Doji, the situation is precisely the opposite. In this case, sellers tried to push the price down",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 49,
+   "kya": "s ( - o s sn bars. bars, the color of the body doesn't matter much. A longer tail is crucial as it shows the r",
+   "seekh": "s ( - o s sn bars. bars, the color of the body doesn't matter much. A longer tail is crucial as it shows the r",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 50,
+   "kya": "remaining time. It's always better to plan a trade after the completion of the candlestick pattern. It's alway",
+   "seekh": "remaining time. It's always better to plan a trade after the completion of the candlestick pattern. It's alway",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 51,
+   "kya": "Chapter 5 Price Action Trading Strategies Do you know why the racing horses' eyes are covered with blinkers or",
+   "seekh": "Chapter 5 Price Action Trading Strategies Do you know why the racing horses' eyes are covered with blinkers or",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 52,
+   "kya": "Horses have eyes at the sides of their face, which means they have peripheral vision. It can easily provoke th",
+   "seekh": "Horses have eyes at the sides of their face, which means they have peripheral vision. It can easily provoke th",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 53,
+   "kya": "Sideways zone / Downswing - swing trade setup.",
+   "seekh": "Swing setup: range boundary + confirmation candle entry.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 54,
+   "kya": "Identify a range-bound stock or index as the first step. For a long trade, look for bullish candlestick patter",
+   "seekh": "Identify a range-bound stock or index as the first step. For a long trade, look for bullish candlestick patter",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 55,
+   "kya": "SidewaysZone Target Entry ValidSupport 7S Trendline BullishHarami atsupport Image 5.4 - Swing Trading *Long′ t",
+   "seekh": "SidewaysZone Target Entry ValidSupport 7S Trendline BullishHarami atsupport Image 5.4 - Swing Trading *Long′ t",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 56,
+   "kya": "Valid Resistance Trendline Pinbar+ BearishHarami Sideways Zone rEntry Image 5.5 - Swing Trading‘Short’ trade e",
+   "seekh": "Valid Resistance Trendline Pinbar+ BearishHarami Sideways Zone rEntry Image 5.5 - Swing Trading‘Short’ trade e",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 57,
+   "kya": "In both cases, the price is in a sideways trend. There was a good resistance trend line, and the price display",
+   "seekh": "In both cases, the price is in a sideways trend. There was a good resistance trend line, and the price display",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 58,
+   "kya": "LOEWSCOEF ID-Che BD Smallpullback Prior Trend is Up Hammerat support Exit50-75%atTarget& carryrestwith trail S",
+   "seekh": "LOEWSCOEF ID-Che BD Smallpullback Prior Trend is Up Hammerat support Exit50-75%atTarget& carryrestwith trail S",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 59,
+   "kya": "(\"hammer' in 5.7 and “bullish engulfing' in 5.8). A trader can plan a long trade above the high of the confirm",
+   "seekh": "(\"hammer' in 5.7 and “bullish engulfing' in 5.8). A trader can plan a long trade above the high of the confirm",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 60,
+   "kya": "RIDER SYSTENIC-ID CbeBEI (64.81 054.6t L65.3 cs4.mt -g.14 c-8.s Prior Trend isDown PinBarat Resistance Target ",
+   "seekh": "RIDER SYSTENIC-ID CbeBEI (64.81 054.6t L65.3 cs4.mt -g.14 c-8.s Prior Trend isDown PinBarat Resistance Target",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 61,
+   "kya": "A breakout trade opportunity is nothing but...",
+   "seekh": "Breakout entry = stock crossing defined resistance with volume.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 62,
+   "kya": "Chapter 6 Price Acceptance and Price Rejection Irrespective of your reputation， experience, and educational qu",
+   "seekh": "Chapter 6 Price Acceptance and Price Rejection Irrespective of your reputation， experience, and educational qu",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 63,
+   "kya": "U3/Deliar / ndan Re tOa ClearBuying fromSmart Money! Crucial SupportBox Image 6.2 - Support Trading Plan (b) N",
+   "seekh": "U3/Deliar / ndan Re tOa ClearBuying fromSmart Money! Crucial SupportBox Image 6.2 - Support Trading Plan (b) N",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 64,
+   "kya": "U3/Dlia/ ind Reetea CrucialSupportBox 11:27U1-5:30 Image 6.3 - Support Trading Plan - Result Price Acceptance ",
+   "seekh": "U3/Dlia/ ind Reetea CrucialSupportBox 11:27U1-5:30 Image 6.3 - Support Trading Plan - Result Price Acceptance",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 65,
+   "kya": "There is a clear resistance trend line, and it looks like the price is taking resistance at the moment. But if",
+   "seekh": "There is a clear resistance trend line, and it looks like the price is taking resistance at the moment. But if",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 66,
+   "kya": "CETUDIDISE 3.60t0435L1801.73C046.151-0.6 Sellers clearly failed and the Resistance Trend Line buyersarepowerfu",
+   "seekh": "CETUDIDISE 3.60t0435L1801.73C046.151-0.6 Sellers clearly failed and the Resistance Trend Line buyersarepowerfu",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 67,
+   "kya": "CUDISE 3.e0tg4 L.1o1.F3Cag -0.151-0.6 Resistance Trend Line RESULT! 110.1 156 IMI Strong Buying 2245:33IF>5:30",
+   "seekh": "CUDISE 3.e0tg4 L.1o1.F3Cag -0.151-0.6 Resistance Trend Line RESULT! 110.1 156 IMI Strong Buying 2245:33IF>5:30",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 68,
+   "kya": "Image 6.8 - Case Study 1 (PA-1) Case study-1 shows the USD-INR Daily chart. There is a good resistance trend l",
+   "seekh": "Image 6.8 - Case Study 1 (PA-1) Case study-1 shows the USD-INR Daily chart. There is a good resistance trend l",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 69,
+   "kya": "U.3.Dliar/ Inda Ree tea ic1.38 235.cr.3e c5.55 05 Image 6.10 - Case Study 1 Result As I said earlier, only ‘En",
+   "seekh": "U.3.Dliar/ Inda Ree tea ic1.38 235.cr.3e c5.55 05 Image 6.10 - Case Study 1 Result As I said earlier, only ‘En",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 70,
+   "kya": "Pimx Buyersfailed to pushthe price upside and also strong selling atswing highs Support Trend Line Price isat ",
+   "seekh": "Pimx Buyersfailed to pushthe price upside and also strong selling atswing highs Support Trend Line Price isat",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 71,
+   "kya": "Plnx Buyers failed to push the priceupside and ako strong selling at swing highs Support TrendLine Buying isne",
+   "seekh": "Plnx Buyers failed to push the priceupside and ako strong selling at swing highs Support TrendLine Buying isne",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 72,
+   "kya": "Pux Buyersfalled topushthe priceupsideanid alsostrong selting at swing highs RESULTI Image 6.13 - Case Study 2",
+   "seekh": "Pux Buyersfalled topushthe priceupsideanid alsostrong selting at swing highs RESULTI Image 6.13 - Case Study 2",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 73,
+   "kya": "TAACOHSUCTANCYSINSE i18 284 2.00 c2o12.062.451. Buyersclearlyfailedto tradeaboveresistance 0U00 I00000 Image 6",
+   "seekh": "TAACOHSUCTANCYSINSE i18 284 2.00 c2o12.062.451. Buyersclearlyfailedto tradeaboveresistance 0U00 I00000 Image 6",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 74,
+   "kya": "TATACONSUCTANCYSINSE 12912.80 28649 202.00 c2904.003.55.1-.n) Nowitisclearthat sellersare in full control 1000",
+   "seekh": "TATACONSUCTANCYSINSE 12912.80 28649 202.00 c2904.003.55.1-.n) Nowitisclearthat sellersare in full control 1000",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 75,
+   "kya": "TAACONSUCTANCYE 100000 Targetachieved. Itisbetter to'EXIT' Doyou knowwhy? Image 6.16 - Case Study 3 Result Ima",
+   "seekh": "TAACONSUCTANCYE 100000 Targetachieved. Itisbetter to'EXIT' Doyou knowwhy? Image 6.16 - Case Study 3 Result Ima",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 76,
+   "kya": "SaP CHX NPTY POCK FUmURES ICONTHUGUS CIRRDNT COHTAACTI TRDT S NSE Buyersfailedtopushthe Sellersaredominant pri",
+   "seekh": "SaP CHX NPTY POCK FUmURES ICONTHUGUS CIRRDNT COHTAACTI TRDT S NSE Buyersfailedtopushthe Sellersaredominant pri",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 77,
+   "kya": "SaP CHX ErTYOC PUTURES COTNOSCURRDT CONTRACT FEORTSMSE 015632.83-1083.55 (1389.08 015833.08 -E15 0-4.066 Clear",
+   "seekh": "SaP CHX ErTYOC PUTURES COTNOSCURRDT CONTRACT FEORTSMSE 015632.83-1083.55 (1389.08 015833.08 -E15 0-4.066 Clear",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 78,
+   "kya": "SaP CHX RTYPOCK FUmURES ICONTHUGUS CURRDT COHTAACT I FROT) 15-N RESULT Bt Image 6.19 - Case Study 4 Result Ima",
+   "seekh": "SaP CHX RTYPOCK FUmURES ICONTHUGUS CURRDT COHTAACT I FROT) 15-N RESULT Bt Image 6.19 - Case Study 4 Result Ima",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 79,
+   "kya": "Image 6.20 presents an interesting scenario with a 5-min chart of Bank nifty. Banknifty showed a gap down open",
+   "seekh": "Image 6.20 presents an interesting scenario with a 5-min chart of Bank nifty. Banknifty showed a gap down open",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 80,
+   "kya": "Hence, a trader can plan a 'Long' trade above the breakout candle's high, keeping a stop-loss below the breako",
+   "seekh": "Hence, a trader can plan a 'Long' trade above the breakout candle's high, keeping a stop-loss below the breako",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 81,
+   "kya": "Chapter 7 What if I Say Most Traders Use VOLUME in a Wrong Way? In price action trading, only two things are i",
+   "seekh": "Chapter 7 What if I Say Most Traders Use VOLUME in a Wrong Way? In price action trading, only two things are i",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 82,
+   "kya": "When the price is increasing along with an increasing...",
+   "seekh": "Price-volume confirmation rule for trend health.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 83,
+   "kya": "U.3Dollar/CanadianDoular-rxci M .H9 ObservePRICEvsVOLUME relationship Bullish Harami oddns trendline 06:1:5UT-",
+   "seekh": "U.3Dollar/CanadianDoular-rxci M .H9 ObservePRICEvsVOLUME relationship Bullish Harami oddns trendline 06:1:5UT-",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 84,
+   "kya": "Result M 941A4 Notagood idea toopt foralong tradehere IncreaseinVolumewhenthe priceisfalling! Image 7.3 - Volu",
+   "seekh": "Result M 941A4 Notagood idea toopt foralong tradehere IncreaseinVolumewhenthe priceisfalling! Image 7.3 - Volu",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 85,
+   "kya": "U.3.Dliar/tdn eee ictg Fs.498 _RL35g C75 4SC-0;e:+a613%) Can opt fora Breakout Trade Increase in Price+Increas",
+   "seekh": "U.3.Dliar/tdn eee ictg Fs.498 _RL35g C75 4SC-0",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 86,
+   "kya": "Image 7.5 shows an example of a short trade in Tata Motors. The prior trend is down; there is a healthy bounce",
+   "seekh": "Image 7.5 shows an example of a short trade in Tata Motors. The prior trend is down",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 87,
+   "kya": "Image 7.6 - Price-Volume co-relationship in USD-CAD In image 7.6, the price has gone up from Oct to Dec end. B",
+   "seekh": "Image 7.6 - Price-Volume co-relationship in USD-CAD In image 7.6, the price has gone up from Oct to Dec end. B",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 88,
+   "kya": "FaCEDOOK siC1OCboe B2X 02 =7.3 (2. ..60 .5 wl.13.34009 Price has gone up Where is theincrease in the volume? 0",
+   "seekh": "FaCEDOOK siC1OCboe B2X 02 =7.3 (2. ..60 .5 wl.13.34009 Price has gone up Where is theincrease in the volume? 0",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 89,
+   "kya": "Image 7.9 - Price-Volume co-relationship in LIC Now a simple chart to test your understanding. Observe image 7",
+   "seekh": "Image 7.9 - Price-Volume co-relationship in LIC Now a simple chart to test your understanding. Observe image 7",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 90,
+   "kya": "The price candle corresponding to the ‘A' volume spike contains a buying wick of 40%; hence there are 40% buye",
+   "seekh": "The price candle corresponding to the ‘A' volume spike contains a buying wick of 40%",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 91,
+   "kya": "Spike 3 - Again there is no buying wick and also the price fell later. Hence, I mark this spike as bearish. Sp",
+   "seekh": "Spike 3 - Again there is no buying wick and also the price fell later. Hence, I mark this spike as bearish. Sp",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 92,
+   "kya": "Chapter 8 The 4 Pillars of Successful Trading Most traders give more importance only to ‘Technical Analysis’ a",
+   "seekh": "Chapter 8 The 4 Pillars of Successful Trading Most traders give more importance only to ‘Technical Analysis’ a",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 93,
+   "kya": "In simple words, whatever you learned in the previous chapter is a small aspect of technical analysis. Technic",
+   "seekh": "In simple words, whatever you learned in the previous chapter is a small aspect of technical analysis. Technic",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 94,
+   "kya": "For Intraday Traders: Risk only 2% per trade.",
+   "seekh": "2% intraday risk cap; 10% positional capital cap.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 95,
+   "kya": "Positional Traders: Deploy 10% of your capital per trade. Intraday Traders - Risk only 2% of your capital per ",
+   "seekh": "Positional Traders: Deploy 10% of your capital per trade. Intraday Traders - Risk only 2% of your capital per",
+   "bake_status": "NO-BAKE",
+   "torch": "loss-kam"
+  },
+  {
+   "page": 96,
+   "kya": "reading specific niche books on trading, or taking a particular Trading course. n n s no acknowledging them is",
+   "seekh": "reading specific niche books on trading, or taking a particular Trading course. n n s no acknowledging them is",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 97,
+   "kya": "book the loss as he thinks a rebound is just around the corner. Price is now 96, and he is still living in the",
+   "seekh": "book the loss as he thinks a rebound is just around the corner. Price is now 96, and he is still living in the",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 98,
+   "kya": "T.V./mobile: If possible, avoid watching T.V. or using mobiles before going to sleep. As per the latest studie",
+   "seekh": "T.V./mobile: If possible, avoid watching T.V. or using mobiles before going to sleep. As per the latest studie",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 99,
+   "kya": "that case, you can make money in trading in the long run, if you execute the plan in all market conditions.",
+   "seekh": "that case, you can make money in trading in the long run, if you execute the plan in all market conditions.",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 100,
+   "kya": "Chapter 9: Trading for a Living - a vast difference.",
+   "seekh": "Full-time trading needs capital + track record, not desire.",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 101,
+   "kya": "taken away. I can give a few hints: If you are good at photography, upload your good photos online. Many porta",
+   "seekh": "taken away. I can give a few hints: If you are good at photography, upload your good photos online. Many porta",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 102,
+   "kya": "which impacts trading decisions. Hence, it is better to clear all your pending loans before starting to think ",
+   "seekh": "which impacts trading decisions. Hence, it is better to clear all your pending loans before starting to think",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 103,
+   "kya": "ASmallCaution One of the most significant advantages and disadvantages of full-time d o ,so , i anybody. Usual",
+   "seekh": "ASmallCaution One of the most significant advantages and disadvantages of full-time d o ,so , i anybody. Usual",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 104,
+   "kya": "Chapter 10 How to Make Money in Trading Without Quitting Your 9-5 Job Ask any established trader what their mo",
+   "seekh": "Chapter 10 How to Make Money in Trading Without Quitting Your 9-5 Job Ask any established trader what their mo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 105,
+   "kya": "Opportunities do exist in all the timeframes. Any intelligent person will pick the suitable timeframe, wait fo",
+   "seekh": "Opportunities do exist in all the timeframes. Any intelligent person will pick the suitable timeframe, wait fo",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 106,
+   "kya": "Case-1: Equity. With 3.30 lakh, 0ne can buy 203 shares. Profit made due to 5% upside movement is Rs.16,443 (20",
+   "seekh": "Case-1: Equity. With 3.30 lakh, 0ne can buy 203 shares. Profit made due to 5% upside movement is Rs.16,443 (20",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 107,
+   "kya": "Please note this explanation is not intended to encourage trading in options. F&O trading carries the highest ",
+   "seekh": "Please note this explanation is not intended to encourage trading in options. F&O trading carries the highest",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 108,
+   "kya": "SKILLLEVEL Profits in Trading You changethetradingsystem TIME Profiletraders.in Tip-3 - Take an oath not to ch",
+   "seekh": "SKILLLEVEL Profits in Trading You changethetradingsystem TIME Profiletraders.in Tip-3 - Take an oath not to ch",
+   "bake_status": "NO-BAKE",
+   "torch": "direction"
+  },
+  {
+   "page": 109,
+   "kya": "None of the parents like to see their kids failing in any exams. Hence, they take all the measures to ensure t",
+   "seekh": "None of the parents like to see their kids failing in any exams. Hence, they take all the measures to ensure t",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 110,
+   "kya": "It is not wrong to get one good trade to make more profits, but a person will lose many small opportunities to",
+   "seekh": "It is not wrong to get one good trade to make more profits, but a person will lose many small opportunities to",
+   "bake_status": "NO-BAKE",
+   "torch": "protect"
+  },
+  {
+   "page": 111,
+   "kya": "Trading is important; making money in life is also vital, but this life is always precious than all of them. W",
+   "seekh": "Trading is important - making money in life is also vital, but this life is always precious than all of them. W",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 112,
+   "kya": "Final Words I genuinely hope that you have gained some useful knowledge on Price Action Trading. I hope it wil",
+   "seekh": "Final Words I genuinely hope that you have gained some useful knowledge on Price Action Trading. I hope it wil",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 113,
+   "kya": "Price Action Trading Course If you need more clarity on Price Action Trading, or if you want to see more examp",
+   "seekh": "Price Action Trading Course If you need more clarity on Price Action Trading, or if you want to see more examp",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 114,
+   "kya": "Intraday Trading Course Intraday Trading is the most debated and misunderstood topic in the trading community.",
+   "seekh": "Intraday Trading Course Intraday Trading is the most debated and misunderstood topic in the trading community.",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  },
+  {
+   "page": 115,
+   "kya": "The same explanation goes with intraday trading. There is no point in debating whether intraday trading is pro",
+   "seekh": "The same explanation goes with intraday trading. There is no point in debating whether intraday trading is pro",
+   "bake_status": "NO-BAKE",
+   "torch": "none"
+  }
+ ],
+ "note": "PDF page = fulltext ===PAGE n=== (books/price_action_trading_shantharaj_fulltext.txt); some pages are chart-screenshot OCR noise.",
+ "counters": {
+  "bake_status": {
+   "NO-BAKE": 114,
+   "DATA-NA": 1
+  },
+  "torch": {
+   "none": 50,
+   "direction": 43,
+   "protect": 17,
+   "loss-kam": 5
+  }
+ },
+ "zero_miss_check": {
+  "total": 115,
+  "contiguous": true,
+  "all_have_seekh": true,
+  "all_have_torch": true
+ }
+}

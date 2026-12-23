@@ -1,0 +1,72 @@
+{
+ "NIFTY": {
+  "BASE": {
+   "n": 233,
+   "mean": 440.6,
+   "total": 102667.0,
+   "win%": 40.3
+  },
+  "L1-0": {
+   "n": 233,
+   "mean": 440.6,
+   "total": 102667.0,
+   "win%": 40.3,
+   "vetoed_n": 0,
+   "vetoed_BASE_mean": null,
+   "gain_vs_BASE": 0.0
+  },
+  "L1-0.1": {
+   "n": 175,
+   "mean": 484.8,
+   "total": 84840.0,
+   "win%": 43.4,
+   "vetoed_n": 58,
+   "vetoed_BASE_mean": 307.4,
+   "gain_vs_BASE": -17827.0
+  },
+  "L1-0.25": {
+   "n": 103,
+   "mean": 548.7,
+   "total": 56512.0,
+   "win%": 46.6,
+   "vetoed_n": 130,
+   "vetoed_BASE_mean": 355.0,
+   "gain_vs_BASE": -46155.0
+  }
+ },
+ "BANKNIFTY": {
+  "BASE": {
+   "n": 226,
+   "mean": 1048.7,
+   "total": 237008.0,
+   "win%": 35.4
+  },
+  "L1-0": {
+   "n": 226,
+   "mean": 1048.7,
+   "total": 237008.0,
+   "win%": 35.4,
+   "vetoed_n": 0,
+   "vetoed_BASE_mean": null,
+   "gain_vs_BASE": 0.0
+  },
+  "L1-0.1": {
+   "n": 169,
+   "mean": 1081.5,
+   "total": 182778.0,
+   "win%": 34.3,
+   "vetoed_n": 57,
+   "vetoed_BASE_mean": 951.4,
+   "gain_vs_BASE": -54229.0
+  },
+  "L1-0.25": {
+   "n": 120,
+   "mean": 998.1,
+   "total": 119774.0,
+   "win%": 30.8,
+   "vetoed_n": 106,
+   "vetoed_BASE_mean": 1106.0,
+   "gain_vs_BASE": -117234.0
+  }
+ }
+}

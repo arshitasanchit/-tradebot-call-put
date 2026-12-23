@@ -1,0 +1,55 @@
+{
+ "_comment": "exp207 PDF-P7 nature: Camarilla L3/H3 reversal zones vs engine entry-moment fwd12 bps (causal), era-split 2022",
+ "entries_scored": 41102,
+ "cam_near_L3": {
+  "old": {
+   "n": 2546,
+   "mean": 0.6,
+   "pos": 53.7
+  },
+  "new": {
+   "n": 2140,
+   "mean": -1.0,
+   "pos": 48.2
+  },
+  "both": {
+   "n": 4686,
+   "mean": -0.2,
+   "pos": 51.2
+  }
+ },
+ "cam_near_H3": {
+  "old": {
+   "n": 3458,
+   "mean": -0.4,
+   "pos": 50.8
+  },
+  "new": {
+   "n": 2534,
+   "mean": -0.4,
+   "pos": 50.4
+  },
+  "both": {
+   "n": 5992,
+   "mean": -0.4,
+   "pos": 50.6
+  }
+ },
+ "cam_mid": {
+  "old": {
+   "n": 14524,
+   "mean": -0.1,
+   "pos": 51.7
+  },
+  "new": {
+   "n": 15900,
+   "mean": 0.1,
+   "pos": 51.6
+  },
+  "both": {
+   "n": 30424,
+   "mean": 0.0,
+   "pos": 51.6
+  }
+ }
+}

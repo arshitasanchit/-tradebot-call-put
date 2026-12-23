@@ -1,0 +1,250 @@
+{
+ "book": "Carver - Systematic Trading (BOOK#4)",
+ "batch": "b10",
+ "pages": "318-348 (Glossary end + Appendices A-D + Acknowledgements) = BOOK END",
+ "coverage": {
+  "pages_total_this_batch": 31,
+  "pages_deep": 31,
+  "zero_miss": true,
+  "baseline_check": "EXACT verified earlier this session (B4I_VERIFY); no engine changes since"
+ },
+ "figures": [],
+ "tables": [
+  {
+   "id": "Table 49",
+   "page": 332,
+   "content": "EWMAC forecast scalars per lookback pair (10.6/7.5/5.3/3.75/2.65/1.87) - derived with NO performance data"
+  },
+  {
+   "id": "Tables 50-55",
+   "page": 341,
+   "content": "Rule-of-thumb instrument correlation reference tables (super-class/class/sub-class/region/duration)"
+  },
+  {
+   "id": "Tables 56-57",
+   "page": 342,
+   "content": "Trading-rule correlations (styles 0.25, same-style 0.5) + EWMAC variation matrix (adjacent 0.90)"
+  }
+ ],
+ "footnotes": {
+  "range": "163-169",
+  "notable": [
+   "163 spot-vs-future carry preferred but rarely available",
+   "164 Jobson-Korkie non-parametric bootstrap",
+   "166 shrinkage critique (shrink amount + prior provenance hard)",
+   "169 EWMA 36d = 25d SMA half-life parity"
+  ]
+ },
+ "formulas": [
+  "A-and-B system: profit target A deviations, trailing stop B deviations (price-point sigma); loss-taker A=20,B=5; profit-taker A=5,B=20",
+  "EWMAC: decay A = 2/(L+1); forecast = scalar x (Efast-Eslow)/sigma_price_points; cap +-20",
+  "carry: raw carry = annualised net expected return / annualised sigma; scalar 30; weekly update; turnover ~10",
+  "bootstrap: block length = 10pct of history; ~100 iterations sufficient",
+  "forecast scalar = 10 / avg|f| (forecasts only, no performance)",
+  "diversification multiplier = 1/sqrt(W x H x W^T); NEGATIVE correlations floored at zero",
+  "EWMA vol: A = 2/(1+L); 36d EWMA = 25d SMA half-life"
+ ],
+ "top_engine_seekhs": [
+  "1_anti_overfit_protocol (ratio-4 selected on ARTIFICIAL data, confirmed on real; scalars fitted without performance)",
+  "2_negative_corr_floor (DM formula floors negative correlations at zero - guard against multiplier inflation)",
+  "3_ab_system_asymmetry (A>B trend/positive-skew, B>A range/negative-skew - horizon-vs-style dial)",
+  "4_carry_rule_complete (annualised-SR rule, scalar 30, weekly noise control)",
+  "5_bootstrap_rules (block=10pct history, 100 iterations, bootstrap most consistent)"
+ ],
+ "page_entries": [
+  {
+   "page": 318,
+   "content": "Glossary S-Z: standard deviation (annualise x16), STANDARDISED COST formula restated (2C/(16xICV)), static/dynamic, staunch systems trader, subsystem position, survivorship bias (missing bankrupt firms = overstated past profitability), technical rules, trading capital/rules/subsystem/system",
+   "seekh": "Survivorship bias definition (T2 family); standardised cost formalised",
+   "disposition": "T2/registry"
+  },
+  {
+   "page": 319,
+   "content": "Glossary: trading subsystem/system definitions (semi-auto = ad-hoc subsystems vary over time), trend following (tends to have POSITIVE SKEW), turnover (round trips/yr), unpredictable risk, variation (parameter change only)",
+   "seekh": "Trend = positive-skew strategy class; variation-vs-rule distinction",
+   "disposition": "T3/registry"
+  },
+  {
+   "page": 320,
+   "content": "Glossary end: volatility look-back, volatility scalar (= blocks at forecast +10 full capital), volatility standardisation, volatility target (annual/daily /16, percentage)",
+   "seekh": "Framework vocabulary closed",
+   "disposition": "registry"
+  },
+  {
+   "page": 321,
+   "content": "APPENDICES divider",
+   "seekh": "Reading map",
+   "disposition": "registry"
+  },
+  {
+   "page": 322,
+   "content": "Appendix A Resources: cognitive bias reading (Kahneman COMPULSORY, Shefrin); rule-ideas reading (Mallaby COMPULSORY, Ilmanen, When Genius Failed COMPULSORY for negative-skew = LTCM low-vol leverage disaster, Rogue Trader straddles, Greatest Trade Ever = positive-skew win, Black Swan optional)",
+   "seekh": "Reading map ratifies our skew-doctrine: LTCM/Leeson = negative-skew+leverage+low-vol disasters; Paulson = positive-skew",
+   "disposition": "T3"
+  },
+  {
+   "page": 323,
+   "content": "Resources cont: fitting reading (Fooled by Randomness COMPULSORY for backtest believers); rule sources (Kaufman 'bible', Schwager x2 COMPULSORY for rule ideas, Market Wizards optional); Kelly reading (Fortune's Formula COMPULSORY); spread-bet intro book",
+   "seekh": "Kaufman 6th ed already in our library (113MB) - future BOOK CHAKRA candidate; Taleb = multiple-testing doctrine ally",
+   "disposition": "registry"
+  },
+  {
+   "page": 324,
+   "content": "Resources: ETF books; futures intro; FREE DATA SOURCES list: quandl (API), finance.yahoo.com (API - we use it), Bloomberg free endpoint, eoddata, IVOLATILITY.COM (OPTION PRICES source), oanda FX, OECD macro, Ken French data library",
+   "seekh": "ivolatility.com = potential source for PE-SMILE/IV-chain PENDING-EXTERNAL cells; Ken French = value data",
+   "disposition": "T7/data-source (PENDING-EXTERNAL enabler)"
+  },
+  {
+   "page": 325,
+   "content": "Resources: broker selection criteria (price from expected annual fee model, product/leverage access; platform flashiness irrelevant); IB = only amateur-accessible automated broker recommended",
+   "seekh": "Broker-fee estimation method",
+   "disposition": "deployment-gate note"
+  },
+  {
+   "page": 326,
+   "content": "Resources: social trading STRONGLY advise against; automation avenues: Excel/VB with IB, commercial platforms (NinjaTrader/TradeStation/MetaTrader), own code (Carver: Python via IB C++ API wrapper); backtest tech criteria: expanding-OOS/walk-forward, multi-instrument fitting, CONSERVATIVE COST ESTIMATES",
+   "seekh": "Automation criteria: walk-forward + conservative costs = our doctrine; own-code path = ours",
+   "disposition": "T4/aligned"
+  },
+  {
+   "page": 327,
+   "content": "Resources end: own-code most work but most flexible/powerful; python snippets on book website",
+   "seekh": "Registry close of Appendix A",
+   "disposition": "registry"
+  },
+  {
+   "page": 328,
+   "content": "Appendix B: A-and-B system spec - parameters A,B; standard position = $100k / instrument value vol; LONG/SHORT always (reversal); profit target = A deviations from entry; trailing stop = B deviations from high/low; early LOSS taker A=20,B=5; early PROFIT taker A=5,B=20; not recommended for actual trading",
+   "seekh": "A/B asymmetry = horizon dial; loss-taker (A>B) exploits trends, profit-taker (B>A) range-bound but negative-skew style",
+   "disposition": "T3 (B4-J1)"
+  },
+  {
+   "page": 329,
+   "content": "A-and-B characteristics: A>B -> stops hit more often, trends exploited; B>A -> profits taken often, large adverse losses = profitable only range-bound; larger B -> slower trends profitable; smaller B -> faster trends; semi-auto stop rule = A-and-B stop component; EWMAC spec begins: forecast = EWMA crossover / recent sigma x forecast scalar (E|f|=10)",
+   "seekh": "Stop-tightness <-> trend-speed matching formalised",
+   "disposition": "T3/T4"
+  },
+  {
+   "page": 330,
+   "content": "EWMAC spec: lookback pairs 2:8,4:16,8:32,16:64,32:128,64:256; decay A=2/(L+1) (pandas span); EWMA recursive formula; L>=2; raw crossover = Efast - Eslow",
+   "seekh": "EWMA mechanics formalised",
+   "disposition": "registry"
+  },
+  {
+   "page": 331,
+   "content": "EWMAC: sigma adjustment in PRICE POINTS; forecast scalar per pair (Table 49 next); capped +-20; RATIO 4 selected on ARTIFICIAL trend data first (anti-overfitting protocol), real-data check confirmed; adjacent pairs corr 0.90 -> intervening pairs > 0.95 prune cutoff (ch6); beyond 64:256 holding too long, law of active management kills performance",
+   "seekh": "ANTI-OVERFITTING PROTOCOL: parameter selection on artificial data, confirm on real; 0.90/0.95 prune rule",
+   "disposition": "T2/T4 (methodology aligned)"
+  },
+  {
+   "page": 332,
+   "content": "TABLE 49 forecast scalars: EWMAC 2,8=10.6, 4,16=7.5, 8,32=5.3, 16,64=3.75, 32,128=2.65, 64,256=1.87 (via appendix-D technique, many markets, NO performance data used); CARRY rule begins: annualised vol-standardised expected return assuming prices unchanged; per-asset-class net expected return; equities cash: dividend yield - funding cost",
+   "seekh": "Scalar table (no-performance fitting exemplar); carry spec structure",
+   "disposition": "registry (B4-J2/J3)"
+  },
+  {
+   "page": 333,
+   "content": "Carry spec: equities CFD, FX cash (interest differential), spread bet (spot vs bet level / time to maturity); futures NON-NEAREST (preferred): price differential annualised by contract distance",
+   "seekh": "Carry per-class formulas",
+   "disposition": "registry"
+  },
+  {
+   "page": 334,
+   "content": "Carry: futures nearest-contract approximation (same expected return first two contracts); forecast calculation universal: net expected return (price units, annualised) / annualised sigma (x16) = raw carry; forecast scalar 30; capped +-20",
+   "seekh": "Carry = annualised SR measure; scalar 30 via appendix-D (no performance)",
+   "disposition": "registry"
+  },
+  {
+   "page": 335,
+   "content": "Carry scalar derivation: raw carry = annualised SR of the static position; scalar 30 from many-market appendix-D data; turnover: check forecast WEEKLY to avoid spurious noise; rule-of-thumb turnover 10",
+   "seekh": "Weekly-update noise control; carry turnover ~10",
+   "disposition": "registry"
+  },
+  {
+   "page": 336,
+   "content": "Carry footnote 163 (spot-vs-future preferred but rarely available); Appendix B close",
+   "seekh": "Registry close",
+   "disposition": "registry"
+  },
+  {
+   "page": 337,
+   "content": "Appendix C: BOOTSTRAPPING 101 - 6 steps (random subset -> correlations/means -> optimise -> record weights -> repeat -> average weights); simple random-draw vs BLOCK bootstrapping (consecutive returns preserve time-series correlation)",
+   "seekh": "Bootstrap mechanics; block bootstrap for autocorrelated returns",
+   "disposition": "T2/registry (B4-J4)"
+  },
+  {
+   "page": 338,
+   "content": "Bootstrap choices: block length: longer = more sensible results, small benefit (+0.05 SR multi-year vs month at 2 decades data); rule of thumb block = 10pct of history length; iterations: 100 vs 200 nearly no difference; bootstrap WINS vs single-period and equal-weights overall (most consistent); single-period can win with strong structure; equal weights when inputs similar; you never know which regime you're in",
+   "seekh": "Block=10pct-history rule; 100 iterations; bootstrap = most consistent choice under uncertainty",
+   "disposition": "T2/registry"
+  },
+  {
+   "page": 339,
+   "content": "Bootstrap benefits probably understated (artificial data less noisy than real); shrinkage methods caveat fn166 (how much to shrink + prior provenance = hard; bootstrap easy, no calibration); RULE-OF-THUMB CORRELATION TABLES begin: TABLE 50 super-asset classes (rates-equities 0.1, commodities-vol 0.1, equities-vol 0.6 short-VIX basis)",
+   "seekh": "Shrinkage vs bootstrap; Table 50 anchor (vol as short-position convention)",
+   "disposition": "registry"
+  },
+  {
+   "page": 340,
+   "content": "TABLE 51 asset classes (bonds-STIR 0.5, agri-metal 0.2, agri-energy 0.25, metal-energy 0.35); TABLE 52 sub-classes (grains-softs 0.4, oil-gas 0.25, precious-base 0.5)",
+   "seekh": "Correlation reference tables",
+   "disposition": "registry"
+  },
+  {
+   "page": 341,
+   "content": "TABLE 53 EM/DM (bonds 0.35, equities 0.50, vol 0.50, FX 0.15); TABLE 54 within-region (bonds/equities/FX/vol same region 0.75, commodities same sub-class 0.70, same country diff industry 0.70, same industry diff firms 0.80)",
+   "seekh": "Correlation reference tables",
+   "disposition": "registry"
+  },
+  {
+   "page": 342,
+   "content": "TABLE 55 bond duration curve (2y-5y 0.80, 2y-10y 0.65, 20y-30y 0.90); static portfolios use raw instrument correlations; DYNAMIC systems x0.7 (restated); TABLE 56 rule correlations (different styles 0.25, same style 0.5); TABLE 57 EWMAC variation correlations (adjacent 0.90)",
+   "seekh": "Full correlation reference set; x0.7 and rule-corr anchors",
+   "disposition": "registry (B4-J5)"
+  },
+  {
+   "page": 343,
+   "content": "TABLE 57 full EWMAC variation correlation matrix; footnotes 164-166 (non-parametric bootstrap Jobson-Korkie; renormalisation; shrinkage critique)",
+   "seekh": "Registry close of Appendix C",
+   "disposition": "registry"
+  },
+  {
+   "page": 344,
+   "content": "Appendix D: FORECAST RESCALING - scalar = 10 / avg|forecast| from backtest FORECASTS ONLY (no performance); avg|f| should be similar across instruments/periods else rule badly specified / not vol-normalised; DIVERSIFICATION MULTIPLIER formula 1/sqrt(W x H x W^T) for both forecast and instrument level; NEGATIVE CORRELATIONS FLOORED AT ZERO to avoid dangerously inflating multiplier",
+   "seekh": "Scalar formula; DM formula; NEGATIVE-CORR FLOOR guard",
+   "disposition": "T4/registry (B4-J6)"
+  },
+  {
+   "page": 345,
+   "content": "Spreadsheet recipes: DM via MMULT/TRANSPOSE; price vol from 25d MA of daily pct returns (STDEV); EWMA vol: A = 2/(1+L); default L=36 -> A=0.054 (same half-life as 25d SMA); recursive squared-returns EWMA then sqrt",
+   "seekh": "EWMA A=2/(1+L); 36d=25d half-life equivalence",
+   "disposition": "registry"
+  },
+  {
+   "page": 346,
+   "content": "Appendix D close; footnotes 167-169 (transpose; 36d chosen for half-life parity)",
+   "seekh": "Registry close",
+   "disposition": "registry"
+  },
+  {
+   "page": 347,
+   "content": "ACKNOWLEDGEMENTS: 7 years at AHL = craft source; Thomas Smith draft review; family",
+   "seekh": "Provenance: AHL/Man Group systematic craft",
+   "disposition": "NO-ENGINE-CONTENT"
+  },
+  {
+   "page": 348,
+   "content": "Publisher page (Harriman House offers, codes st51/st25, volow.co) - BOOK ENDS",
+   "seekh": "BOOK END marker",
+   "disposition": "NO-ENGINE-CONTENT"
+  }
+ ],
+ "apply_queue": [
+  "B4-J1 A-and-B asymmetry mapping",
+  "B4-J2 anti-overfit protocol audit",
+  "B4-J3 carry-rule registry",
+  "B4-J4 bootstrap rules registry",
+  "B4-J5 correlation tables registry",
+  "B4-J6 DM negative-corr guard + scalar formula"
+ ]
+}

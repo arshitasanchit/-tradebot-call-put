@@ -1,0 +1,89 @@
+{
+ "_comment": "exp206 PDF-P6 nature: Pivot Boss wick-close-position + outside-bar vs engine entry-moment fwd12 bps (causal), era-split 2022",
+ "entries_scored": 41112,
+ "close_top35": {
+  "old": {
+   "n": 16368,
+   "mean": -0.1,
+   "pos": 51.6
+  },
+  "new": {
+   "n": 16708,
+   "mean": -0.1,
+   "pos": 50.7
+  },
+  "both": {
+   "n": 33076,
+   "mean": -0.1,
+   "pos": 51.1
+  }
+ },
+ "close_mid": {
+  "old": {
+   "n": 3266,
+   "mean": 0.1,
+   "pos": 52.4
+  },
+  "new": {
+   "n": 2963,
+   "mean": 0.4,
+   "pos": 53.3
+  },
+  "both": {
+   "n": 6229,
+   "mean": 0.2,
+   "pos": 52.8
+  }
+ },
+ "close_bot35": {
+  "old": {
+   "n": 904,
+   "mean": 0.8,
+   "pos": 51.9
+  },
+  "new": {
+   "n": 903,
+   "mean": -0.5,
+   "pos": 51.9
+  },
+  "both": {
+   "n": 1807,
+   "mean": 0.2,
+   "pos": 51.9
+  }
+ },
+ "outside_bar": {
+  "old": {
+   "n": 2807,
+   "mean": -0.0,
+   "pos": 51.1
+  },
+  "new": {
+   "n": 3023,
+   "mean": 0.4,
+   "pos": 51.6
+  },
+  "both": {
+   "n": 5830,
+   "mean": 0.2,
+   "pos": 51.4
+  }
+ },
+ "normal_bar": {
+  "old": {
+   "n": 17731,
+   "mean": -0.1,
+   "pos": 51.9
+  },
+  "new": {
+   "n": 17551,
+   "mean": -0.1,
+   "pos": 51.0
+  },
+  "both": {
+   "n": 35282,
+   "mean": -0.1,
+   "pos": 51.5
+  }
+ }
+}

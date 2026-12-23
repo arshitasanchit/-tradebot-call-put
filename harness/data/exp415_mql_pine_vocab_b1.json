@@ -1,0 +1,93 @@
+{
+ "batch": "_b1",
+ "repos_mined": 197,
+ "known_family_hits": 43,
+ "new_family_count": 8,
+ "new_families": {
+  "demarker": {
+   "calls": 13,
+   "repos": 8
+  },
+  "alma": {
+   "calls": 13,
+   "repos": 8
+  },
+  "bearspower": {
+   "calls": 10,
+   "repos": 7
+  },
+  "bullspower": {
+   "calls": 10,
+   "repos": 7
+  },
+  "osma": {
+   "calls": 10,
+   "repos": 7
+  },
+  "swma": {
+   "calls": 11,
+   "repos": 7
+  },
+  "gator": {
+   "calls": 7,
+   "repos": 6
+  },
+  "cog": {
+   "calls": 7,
+   "repos": 5
+  }
+ },
+ "all_family_counts": {
+  "ma": 2656,
+  "cross": 678,
+  "atr": 598,
+  "pivot": 496,
+  "highest": 449,
+  "lowest": 428,
+  "rsi": 360,
+  "change": 312,
+  "stdev": 176,
+  "stoch": 173,
+  "cci": 128,
+  "macd": 124,
+  "bbands": 112,
+  "custom": 107,
+  "barssince": 103,
+  "percentrank": 94,
+  "roc": 87,
+  "mfi": 66,
+  "dmi": 59,
+  "linreg": 57,
+  "tr": 51,
+  "vwap": 48,
+  "rising": 43,
+  "envelope": 40,
+  "hma": 38,
+  "psar": 35,
+  "ao": 30,
+  "momentum": 29,
+  "vwma": 29,
+  "adx": 27,
+  "falling": 27,
+  "willr": 26,
+  "correlation": 22,
+  "supertrend": 20,
+  "fractal": 16,
+  "variance": 16,
+  "cmo": 14,
+  "ichimoku": 13,
+  "demarker": 13,
+  "alma": 13,
+  "alligator": 12,
+  "median": 11,
+  "swma": 11,
+  "bearspower": 10,
+  "bullspower": 10,
+  "osma": 10,
+  "force": 8,
+  "rvi": 7,
+  "gator": 7,
+  "cog": 7,
+  "keltner": 7
+ }
+}

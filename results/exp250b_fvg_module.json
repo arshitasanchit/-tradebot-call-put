@@ -1,0 +1,43 @@
+{
+ "exp": "exp250b CLEAN-TOUCH CALL MODULE (bridge build + bake attempt)",
+ "surgery": "FVG_TOUCH_ON/SIZE/MAX OV keys (default-off, EXACT PASS 22t +5812.00); causal 5-min bull-FVG zone tracking, clean-touch (min-low > zone-mid) CALL entry, max/day cap, same SmartExit stack, double-entry guards on both engine buy sites",
+ "base": {
+  "official": "22t +5812.00 dd -17.19",
+  "y10": "522t +18112.26 pre +7878 post +10234 dd -793.31"
+ },
+ "screens": [
+  {
+   "cfg": "ft_on",
+   "y10": "+24244.85 (+6132)",
+   "era": "+7634(-244)/+16610(+6376)",
+   "dd": "-3476.39 (4.4x worse)",
+   "official": "+3476.24 (-2336)",
+   "trades": "4495"
+  },
+  {
+   "cfg": "ft_s05",
+   "y10": "+20430.22 (+2318)",
+   "era": "+7202(-676)/+13228(+2994)",
+   "dd": "-2126.85",
+   "official": "n/a",
+   "trades": "4499"
+  },
+  {
+   "cfg": "ft_max1",
+   "y10": "+19677.63 (+1565)",
+   "era": "+3943(-3935!)/+15734(+5500)",
+   "dd": "-2728.39",
+   "official": "+4073.46 (-1738)",
+   "trades": "2781"
+  }
+ ],
+ "verdict": "NO BAKE \u2014 r1 official ALL FAIL (best -1738), r2 pre-era ALL FAIL, r3 dd ALL FAIL (best -2127 vs floor -793). r6 density likely PASSES (4495 trades) but 1/4 insufficient.",
+ "cause_ka_cause": [
+  "OPTIONS-TRANSLATION FAILURE: audit edge was +0.15% SPOT move (85% win); option premium + spread + theta on 5-min holding destroys it (official module trades net-negative)",
+  "PATH-DISPLACEMENT: 4495 module trades shift balance path -> base 522 trades displaced; pre-era worse in ALL configs",
+  "DD-CLUSTERING: FVGs form in volatile bursts -> module trades cluster -> consecutive drawdowns",
+  "REGIME-ASYMMETRY: post-2022 module strong (+6376 @on), pre weak/negative \u2014 85% win edge is a modern-microstructure era effect"
+ ],
+ "seekh": "SPOT-EDGE vs PREMIUM-REALITY: spot-level edges under ~0.3%/30min do not survive option-premium translation at 5-min holding times (spread+theta floor); audit-layer wins must be premium-modeled BEFORE module surgery",
+ "baseline": "UNTOUCHED 22t +5812.00 / 77.3% / -17.19; y10 +18112.26; 130 tests; surgery default-off EXACT-safe in repo"
+}

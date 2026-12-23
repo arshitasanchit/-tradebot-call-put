@@ -1,0 +1,70 @@
+{
+ "book": "Carver - Systematic Trading (BOOK#4)",
+ "batch": "b9",
+ "pages": "283-317 (CH14 COMPLETE + CH15 COMPLETE + Epilogue + Glossary A-S)",
+ "baseline_check": {
+  "official": "101t +6203.68 / 59.4% / dd -217.42",
+  "status": "EXACT verified via B4I_VERIFY run (no override)"
+ },
+ "cells": [
+  {
+   "id": "B4-I1",
+   "name": "Table 43 rule-speed/cost audit vs our system",
+   "page_origin": "294-295",
+   "result": "Carver's canonical table: fastest EWMAC variation (2,8) = 54 RT/yr with max std cost 0.0024 SR; even that is 8x SLOWER than our 432 RT/yr, and its cost budget (0.0024) is ~equal to our full speed-limit per-trip budget (0.0024-0.008pct basis = B4-G1). Third independent confirmation: no documented rule variation in the book operates anywhere near our speed on cost-bearing instruments. Reinforces B4-G1/G2/H7 terminal gate",
+   "disposition": "CLOSED-BENCHMARK (gate reinforcement, final). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-I2",
+   "name": "FDM + constrained weights audit (Tables 44-48)",
+   "page_origin": "296-301",
+   "result": "Carver production FDMs: forecast 1.31, instrument 1.89 - both < 2.5 cap; our max active mult 1.75 (BAKE #50) consistent. Constraint-forced design: 4-block rule forced Euro Stoxx min 20pct weight, equities group 30pct vs handcrafted 25pct = constraints enter optimisation as DESIGN inputs (deployment-gate principle). Ensemble doctrine: >=3 rule variations, same pre-cost SR assumed, no cherry-picking evidence - ALIGNED with our no-fitting doctrine",
+   "disposition": "CLOSED-T4-ALIGNED + deployment-gate note. NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-I3",
+   "name": "x0.7 dynamic-system correlation adjustment",
+   "page_origin": "299-300",
+   "result": "Table 46 footnote: subsystem correlations = instrument correlations x 0.7 (recommended ch11 for dynamic systems) - the ch11 seekh now seen in production use. Engine: single instrument, no subsystem-correlation layer -> N.A.; recorded for multi-instrument future",
+   "disposition": "CLOSED-REGISTRY. NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-I4",
+   "name": "Vol-target pessimism-chain production cross-check",
+   "page_origin": "297, 313",
+   "result": "Carver's own production chain: bootstrap SR 0.53 -> x0.75 (Table 14) = 0.40 achievable -> Table 25 col A -> 20pct vol target; glossary Kelly: SR 0.5 -> 50pct, Half-Kelly 25pct. Our chain (B4-F3): measured 1.29 -> x0.75 = 0.97 -> Half-Kelly ~48pct. SAME structure, our SR higher but pre-cost (B4-G1 makes live SR the binding question). Deployment-gate family consistency CONFIRMED",
+   "disposition": "CLOSED-REPORTING (deployment-gate family). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-I5",
+   "name": "EPILOGUE doctrine audit vs our discipline (p307-308 + skew glossary p316)",
+   "page_origin": "307-308, 316",
+   "result": "7 qualities mapped: (1) HUMBLE/pessimistic = B4-D1 70-75pct band; (2) SCEPTICAL = B4-C1 multiple-testing audit; (3) PESSIMISTIC SR ceilings: diversified ~1.0, semi-auto 0.5, allocator 0.4 - our measured 1.29 EXCEEDS the ceiling -> honest note: sim is pre-cost and cost-free; after-cost reality governed by B4-G1 gate (do NOT read 1.29 as live expectation); (4) steady-gains = negative-skew tell: our profile is the OPPOSITE (many small losses 41, fewer bigger wins 60, 6.98x pnl ratio) = positive-skew side per glossary p316; (5) THRIFT/speed-limit = B4-G1/G2; (6) HALF-KELLY = B4-F3; (7) DILIGENT-CREATING/LAZY-RUNNING, don't meddle = our baseline-untouchable + favourable-only rules ARE this doctrine. Book-level doctrine alignment: COMPLETE",
+   "disposition": "CLOSED-T4-ALIGNED (doctrine-level, book-defining). NO engine change",
+   "bake": "NO"
+  },
+  {
+   "id": "B4-I6",
+   "name": "SR-view adjustments live example + vol-scaling dominance (CH14 end)",
+   "page_origin": "283-291",
+   "result": "Oct 2008 live adjustments: bounded Table 12 col B (0.83/1.17 factors), renormalisation, view inversion within 10 days; KEY QUOTE: 'MOST of the equity selling caused by price-vol increases rather than changes to instrument weights' = VOL-SCALING DOMINANCE: in crisis, risk reduction comes from vol-targeting not views. Our engine IS vol-targeted (VTS/AL family) -> architecture-level alignment; inertia absorbed compound adjustments (10pct band). Also 290pct-inertia blocked the 1-block crude trade (b8 diary) - consistent",
+   "disposition": "CLOSED-T4-ALIGNED (architecture validation). NO engine change",
+   "bake": "NO"
+  }
+ ],
+ "ilaj_summary": {
+  "fails_this_batch": 0,
+  "note": "All cells benchmark/T4/registry with zero fails; ILAAJ wheels not triggered. Book-level doctrine alignment now COMPLETE (epilogue = our rules restated)",
+  "new_seekhs_baked": "rule-speed-cost table + ensemble-over-selection + vol-scaling-dominance + epilogue doctrine + constraint-forced-weights (pagemap_b9 registry)"
+ },
+ "integrity": {
+  "bakes_this_batch": 0,
+  "engine_changes": 0,
+  "baseline": "EXACT (101t +6203.68 / 59.4% / dd -217.42, B4I_VERIFY run)",
+  "zero_miss": "35/35 pages 283-317, both split files read fully (no truncation)"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "experiment": "exp195 PRE-MARKET ILM STUDY (Alpaca keys live -> exp111 watchlist unlock)",
+ "data": {
+  "file": "/tmp/spy_10y_full_5m.csv",
+  "bars": 462460,
+  "range": "2016-12-05 -> 2026-12-02",
+  "note": "PRE-MARKET included (09:00 UTC = 4:00 ET) \u2014 purane canonical (14:00+) se 2.2x data. Fetch: /tmp/exp195_fetch.py (keys /tmp/alpaca.env)"
+ },
+ "results": {
+  "prehigh_break_fade (PRE-high toota, wapas neeche aaya)": {
+   "OLD": "-5.08bps/35.5% (n=363)",
+   "NEW": "-7.24bps/37.5% (n=357)",
+   "verdict": "ERA-STABLE NEGATIVE \u2014 failed-breakout fade zone, mean-reversion nature confirm"
+  },
+  "prehigh_break_cont (continuation)": {
+   "OLD": "+0.08 (n=536)",
+   "NEW": "-0.84 (n=498)",
+   "verdict": "ZERO continuation edge \u2014 exp184 stops-khane pattern ka pre-market confirm"
+  },
+  "prelow_is_day_low (ILM claim)": {
+   "OLD": "0.4% (n=1277)",
+   "NEW": "0.5% (n=1233)",
+   "verdict": "INVERTED! ILM claim (pre-low = day support) 99.5% cases me FALSE \u2014 market pre-low 99.5% baar todti hai (21st inversion)"
+  },
+  "open_in_pre_range": {
+   "OLD": "+1.33/53.3%",
+   "NEW": "-0.02/53.3%",
+   "verdict": "era-decayed dead"
+  },
+  "open_above/below pre-range": {
+   "OLD": "n=4",
+   "NEW": "n=2/3",
+   "verdict": "impossible events \u2014 SPY 99.7% pre-range ke andar hi khulti hai (pre-market range = gap absorb kar leta hai)"
+  },
+  "pre_range_narrow": {
+   "n": "104/20",
+   "verdict": "selection-bias (abs-move) \u2014 directional signal nahi"
+  }
+ },
+ "verdict": "NO BAKE (Stage A only) \u2014 naya ERA-STABLE candidate mila: PREHIGH-BREAK-FADE zone (failed pre-high breakout ke baad -5..-7bps drift).",
+ "seekh": "exp111 ILM watchlist CLOSED with data: pre-low day-support claim INVERTED (0.4-0.5%). PREHIGH-BREAK-FADE context exp196 stack-test candidate hai \u2014 engine me lagane ke liye chunk-data rebuild hoga pre-market ke saath (data fetched, /tmp/spy_10y_full_5m.csv). FRED key bhi live (/tmp/fred.env).",
+ "rules": "Bake bar unchanged. Rule #10/#11 lagu."
+}

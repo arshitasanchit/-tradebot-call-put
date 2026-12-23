@@ -1,0 +1,47 @@
+{
+ "book": "book5_kaufman",
+ "batch": "b1",
+ "pages": "1-93",
+ "baseline_check": "EXACT 101t +6203.68 / 59.4% / dd -217.42 (B4J_VERIFY; no engine changes this batch)",
+ "cells": [
+  {
+   "cell": "K5-A1",
+   "seekh": "Kaufman Efficiency Ratio (ER): noise measure independent of volatility; high-noise favours MR, low-noise favours trend; fractal across timeframes",
+   "apply": "QUEUED pure-data scan: SPY 10y ER distribution + our 4322 trades' ER context; candidate regime/size OV only if favourable",
+   "ilaj": "not yet run - queued; will run with ILAAJ two wheels on fail"
+  },
+  {
+   "cell": "K5-A2",
+   "seekh": "Preface doctrines: specific->general (no fine-tuning), accept-risk (risk relocates), capitalize-against-panic, gap observations",
+   "apply": "T4-ALIGNED: our structural set-ups + DD-gates + premium-normalised sizing already implement these; gap-up/down cross-check queued (K5-A3)",
+   "ilaj": "no fail"
+  },
+  {
+   "cell": "K5-A3",
+   "seekh": "Kaufman: gap-up-on-earnings closes higher; gap-down closes near/above open",
+   "apply": "QUEUED verification against our measured gap data (exp282: gap_dn +3.33bps 58.1% bounce etc); pure-data",
+   "ilaj": "queued"
+  },
+  {
+   "cell": "K5-A4",
+   "seekh": "9 system-development guidelines (premise-first, simplest-form, verify, transparent, omission-check, question-good-results, no-shortcuts, start-at-end, tenacity)",
+   "apply": "T4-ALIGNED process doctrine; guideline-6 external validation of bake-bar; documented",
+   "ilaj": "no fail"
+  },
+  {
+   "cell": "K5-A5",
+   "seekh": "'Equal damage in overstating costs as underestimating' - overstated costs can reject a working method",
+   "apply": "DEPLOYMENT-GATE extension: B4-A1/B4-G1 live-cost band documented (not baked either direction); consistent with favourable-only",
+   "ilaj": "no fail - gate family extended"
+  }
+ ],
+ "ilaj_summary": {
+  "fails": 0,
+  "queued": 2,
+  "aligned": 3
+ },
+ "integrity": {
+  "zero_engine_change": true,
+  "bakes": 0
+ }
+}
