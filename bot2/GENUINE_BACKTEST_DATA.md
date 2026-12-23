@@ -100,6 +100,23 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 - **Coverage:** Nifty 50 + NSE Next 50 stocks/indices, **1-min to daily**, 6.5 GB
 - **Format:** Google Drive link
 - **Issue:** Provenance unclear ("I found this data in the drive")
+- **Link:** https://github.com/debaonline4u/NSE-Data
+
+#### Kaggle: `darshshah1010/nifty50-f-and-o-historical-data-filtered`
+- **Coverage:** Nifty50 stocks F&O (FUTSTK + OPTSTK), **2015–2025**
+- **Granularity:** EOD (daily OHLCV + OI)
+- **Issue:** EOD only, 1-min nahi
+- **Link:** https://www.kaggle.com/datasets/darshshah1010/nifty50-f-and-o-historical-data-filtered
+
+#### Kaggle: `debashis74017/nifty-50-minute-data`
+- **Coverage:** Nifty 50 index **1-minute**, **2015–2026**
+- **Issue:** "Collected from internet and google drive, I don't own these datasets"
+- **Link:** https://www.kaggle.com/datasets/debashis74017/nifty-50-minute-data
+
+#### Kaggle: `debashis74017/nifty-bank-minute-data`
+- **Coverage:** Nifty Bank index **1-minute**, **2015–2022**
+- **Issue:** Same uploader, provenance questionable
+- **Link:** https://www.kaggle.com/datasets/debashis74017/nifty-bank-minute-data
 
 ---
 

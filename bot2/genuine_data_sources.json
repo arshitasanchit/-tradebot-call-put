@@ -135,6 +135,30 @@
           "size": "6.5 GB",
           "issue": "Provenance unclear, Google Drive link",
           "url": "https://github.com/debaonline4u/NSE-Data"
+        },
+        {
+          "name": "darshshah1010/nifty50-f-and-o-historical-data-filtered",
+          "platform": "Kaggle",
+          "type": "EOD F&O (stocks)",
+          "coverage": "2015-2025",
+          "issue": "EOD only, not 1-min",
+          "url": "https://www.kaggle.com/datasets/darshshah1010/nifty50-f-and-o-historical-data-filtered"
+        },
+        {
+          "name": "debashis74017/nifty-50-minute-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2015-2026",
+          "issue": "Provenance questionable (internet + GDrive)",
+          "url": "https://www.kaggle.com/datasets/debashis74017/nifty-50-minute-data"
+        },
+        {
+          "name": "debashis74017/nifty-bank-minute-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "2015-2022",
+          "issue": "Provenance questionable",
+          "url": "https://www.kaggle.com/datasets/debashis74017/nifty-bank-minute-data"
         }
       ]
     },
