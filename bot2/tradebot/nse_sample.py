@@ -141,7 +141,11 @@ def download_nse_fao_sample(
     temporary_path = Path(temporary.name)
     try:
         with temporary as handle:
-            with urllib.request.urlopen(NSE_FAO_SAMPLE_URL, timeout=60) as response:
+            request = urllib.request.Request(
+                NSE_FAO_SAMPLE_URL,
+                headers={"User-Agent": "Mozilla/5.0"},
+            )
+            with urllib.request.urlopen(request, timeout=60) as response:
                 shutil.copyfileobj(response, handle)
         verify_nse_fao_sample(
             temporary_path,

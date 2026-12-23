@@ -238,7 +238,7 @@ python3 -m unittest tests.test_bot2_microstructure tests.test_bot2_gdelt_v2 test
 python3 -m py_compile bot2/tradebot/microstructure.py bot2/tradebot/microstructure_adapters.py bot2/tradebot/gdelt_v2.py bot2/tradebot/nse_decoder.py bot2/tradebot/nse_sample.py bot2/tradebot/backtest.py bot2/tradebot/runner.py
 ```
 
-Focused tests: 35 passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; ye sample-derived backtest result nahi hai.
+Focused tests: 36 passed. Bot 2 backtest aur runner smoke checks bhi default/block/allow paths par pass hue. Official NSE sample ke 300,000 orders aur 300,000 trades local format verification mein parse hue; ye sample-derived backtest result nahi hai.
 
 ## Data limitation / next input needed
 

@@ -1,9 +1,11 @@
 import hashlib
+import io
 import tempfile
 import unittest
 import zipfile
 from datetime import timezone
 from pathlib import Path
+from unittest.mock import patch
 
 from bot2.tradebot.nse_decoder import NSE_SPEC_V1_15, NSE_SPEC_V1_19
 from bot2.tradebot.nse_sample import (
@@ -74,6 +76,27 @@ class NseSampleTests(unittest.TestCase):
                     expected_members=members,
                 ),
                 path,
+            )
+
+    def test_downloader_uses_browser_user_agent_and_verifies_bytes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source, members, digest = self.make_sample(directory)
+            target = Path(directory) / "downloaded.zip"
+            with patch(
+                "bot2.tradebot.nse_sample.urllib.request.urlopen",
+                return_value=io.BytesIO(source.read_bytes()),
+            ) as urlopen:
+                result = download_nse_fao_sample(
+                    target,
+                    expected_sha256=digest,
+                    expected_size=None,
+                    expected_members=members,
+                )
+            self.assertEqual(result, target)
+            request = urlopen.call_args.args[0]
+            self.assertEqual(request.get_header("User-agent"), "Mozilla/5.0")
+            self.assertEqual(
+                hashlib.sha256(target.read_bytes()).hexdigest(), digest
             )
 
     def test_hash_and_member_mismatch_fail_closed(self):
