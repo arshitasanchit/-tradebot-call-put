@@ -118,6 +118,16 @@ Sab sources ko teen categories mein divide kiya gaya hai:
 - **Issue:** Same uploader, provenance questionable
 - **Link:** https://www.kaggle.com/datasets/debashis74017/nifty-bank-minute-data
 
+#### `SantoshSrinivas79/NSE-FNO-Data-bank` — GitHub
+- **Coverage:** Validated NSE F&O bhavcopy, SQLite database
+- **Issue:** Bhavcopy = EOD, 1-min nahi
+- **Link:** https://github.com/SantoshSrinivas79/NSE-FNO-Data-bank
+
+#### Kaggle: `debashis74017/stock-market-data-nifty-50-stocks-1-min-data`
+- **Coverage:** Nifty 100 stocks **1-minute** + 55 technical indicators
+- **Issue:** "Collected from internet, I don't own these datasets"
+- **Link:** https://www.kaggle.com/datasets/debashis74017/stock-market-data-nifty-50-stocks-1-min-data
+
 ---
 
 ## NOT GENUINE — Avoid for strict backtest

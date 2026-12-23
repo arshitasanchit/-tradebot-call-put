@@ -159,6 +159,22 @@
           "coverage": "2015-2022",
           "issue": "Provenance questionable",
           "url": "https://www.kaggle.com/datasets/debashis74017/nifty-bank-minute-data"
+        },
+        {
+          "name": "SantoshSrinivas79/NSE-FNO-Data-bank",
+          "platform": "GitHub",
+          "type": "EOD F&O bhavcopy",
+          "coverage": "Validated daily",
+          "issue": "EOD only, not 1-min",
+          "url": "https://github.com/SantoshSrinivas79/NSE-FNO-Data-bank"
+        },
+        {
+          "name": "debashis74017/stock-market-data-nifty-50-stocks-1-min-data",
+          "platform": "Kaggle",
+          "type": "1-min spot",
+          "coverage": "Nifty 100 stocks",
+          "issue": "Provenance questionable (internet)",
+          "url": "https://www.kaggle.com/datasets/debashis74017/stock-market-data-nifty-50-stocks-1-min-data"
         }
       ]
     },
