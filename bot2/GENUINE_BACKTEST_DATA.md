@@ -19,7 +19,26 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **Source:** Upstox historical API + NSE bhavcopy
 - **Link:** https://huggingface.co/datasets/rissin/nse-options-intraday
 
+#### `Ved-Aghera-15/dhan-nifty-sensex-options-1min` — GitHub
+- **Coverage:** NIFTY + SENSEX options **1-minute**, **Nov 2021 → Nov 2026**
+- **Source:** DhanHQ Data API (expired options + live capture)
+- **Verification:** SHA256SUMS provided
+- **Caveat:** "No warranty", data may contain gaps — verify before use
+- **Link:** https://github.com/Ved-Aghera-15/dhan-nifty-sensex-options-1min
+
+#### Zenodo: Nifty spot, futures and options 1-minute 2017–2020
+- **Coverage:** Nifty spot + futures + **options**, **1-minute, 2017–2020**
+- **Type:** Trade data (real trades)
+- **Link:** https://zenodo.org/records/10899828
+
 ### 1-min Spot/Index Data (underlying prices ke liye)
+
+#### `xxparthparekhxx/indian-stock-market-minute-data` — HuggingFace
+- **Coverage:** Indian stocks **1-minute**, **969M rows**, **2008 → 2026**
+- **Source:** NSE via Upstox
+- **License:** **MIT**
+- **Fields:** symbol, timestamp, OHLC, volume, OI
+- **Link:** https://huggingface.co/datasets/xxparthparekhxx/indian-stock-market-minute-data
 
 #### `ShabbirHasan1/NSE-Data` — GitHub
 - **Coverage:** Nifty 50 stocks, 9 Nifty indices — **1-minute 2017–2020**
@@ -48,6 +67,11 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **Coverage:** 2001 → 2026, 181M rows
 - **Type:** Index + stock options, EOD
 - **Link:** https://huggingface.co/datasets/orgalpha/Datasets
+
+#### `tejhq/indian-markets` — HuggingFace
+- **Coverage:** NSE + BSE stocks, survivorship-bias-free universe
+- **Includes:** Corporate actions, back-adjusted prices, symbol history
+- **Link:** https://huggingface.co/datasets/tejhq/indian-markets
 
 ### Broker APIs (account chahiye, keys yahan share mat karna)
 
