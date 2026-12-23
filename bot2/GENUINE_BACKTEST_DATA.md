@@ -6,6 +6,14 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 
 ### 1-min Options Data (breakout/swing rules ke liye)
 
+#### `Pavan2pk/nse-options-intraday` — HuggingFace ⭐
+- **Coverage:** **259M rows**, **2001-06-04 → 2026-07-21**
+- **Instruments:** NIFTY, BANKNIFTY, SENSEX options (CE/PE)
+- **Fields:** date, timestamp, underlying, expiry, strike, option_type, OHLC, volume, OI, settle_price, source, granularity
+- **Sources:** upstox_expired, nse_bhavcopy, kotak_live
+- **Granularity:** 1min + 1d
+- **Link:** https://huggingface.co/datasets/Pavan2pk/nse-options-intraday
+
 #### `artist-23/nifty-options-data` — HuggingFace
 - **Coverage:** NIFTY options **1-minute**, **2020-12-29 → 2025-12-26**
 - **Instruments:** NIFTY CE/PE, ATM±10 strikes, WEEK + MONTH expiries
@@ -31,6 +39,12 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **Type:** Trade data (real trades)
 - **Link:** https://zenodo.org/records/10899828
 
+#### Kaggle: `vivek603/stock-market-data` — BANKNIFTY Options
+- **Coverage:** BANKNIFTY options, **March 2021 → present**
+- **Format:** CSV
+- **Fields:** Ticker, Date, Time, OHLC, Volume, OI
+- **Link:** https://www.kaggle.com/datasets/vivek603/stock-market-data
+
 ### 1-min Spot/Index Data (underlying prices ke liye)
 
 #### `xxparthparekhxx/indian-stock-market-minute-data` — HuggingFace
@@ -39,6 +53,12 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **License:** **MIT**
 - **Fields:** symbol, timestamp, OHLC, volume, OI
 - **Link:** https://huggingface.co/datasets/xxparthparekhxx/indian-stock-market-minute-data
+
+#### `olo-founder/olo-ai-training-data-nse-min-candle` — GitHub
+- **Coverage:** NSE stocks + indices **1-minute OHLCV**, **Nov 2024 → Aug 2026**
+- **Format:** Daily CSV in ZIP archives, 419 archives, ~2.55 GB
+- **License:** See LICENSE file
+- **Link:** https://github.com/olo-founder/olo-ai-training-data-nse-min-candle
 
 #### `ShabbirHasan1/NSE-Data` — GitHub
 - **Coverage:** Nifty 50 stocks, 9 Nifty indices — **1-minute 2017–2020**
@@ -72,6 +92,11 @@ Ye wo data sources hain jo Bot 2 ke rules (breakout, swing, king day logic) test
 - **Coverage:** NSE + BSE stocks, survivorship-bias-free universe
 - **Includes:** Corporate actions, back-adjusted prices, symbol history
 - **Link:** https://huggingface.co/datasets/tejhq/indian-markets
+
+#### `sajal101agrawal/nse-options-last-5-years` — GitHub
+- **Coverage:** 5 years NSE options with IV, RV, earnings dates
+- **Includes:** bhavcopy, backtest scripts
+- **Link:** https://github.com/sajal101agrawal/nse-options-last-5-years
 
 ### Broker APIs (account chahiye, keys yahan share mat karna)
 
