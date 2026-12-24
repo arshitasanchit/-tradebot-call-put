@@ -26,6 +26,8 @@ class CandleConfluenceConfig:
     min_aligned_indicators: int = 5
     forward_bars: int = 3
     cost_bps_per_side: float = 0.0
+    break_even_component: bool = False
+    break_even_exit: bool = False
 
     def __post_init__(self) -> None:
         for name in (
@@ -49,11 +51,19 @@ class CandleConfluenceConfig:
         if (
             isinstance(self.min_aligned_indicators, bool)
             or not isinstance(self.min_aligned_indicators, int)
-            or not 1 <= self.min_aligned_indicators <= 5
+            or not 1 <= self.min_aligned_indicators <= 6
         ):
-            raise ValueError("min_aligned_indicators must be an integer between 1 and 5")
+            raise ValueError("min_aligned_indicators must be an integer between 1 and 6")
         if not math.isfinite(self.cost_bps_per_side) or self.cost_bps_per_side < 0:
             raise ValueError("cost_bps_per_side must be finite and non-negative")
+        if not isinstance(self.break_even_component, bool):
+            raise ValueError("break_even_component must be boolean")
+        if not self.break_even_component and self.min_aligned_indicators > 5:
+            raise ValueError("min_aligned_indicators=6 requires break_even_component")
+        if not isinstance(self.break_even_exit, bool):
+            raise ValueError("break_even_exit must be boolean")
+        if (self.break_even_component or self.break_even_exit) and 2 * self.cost_bps_per_side / 10000 >= 1:
+            raise ValueError("break-even features require round-trip cost below 100%")
 
 
 def _clamp(value: float, minimum: float = -1.0, maximum: float = 1.0) -> float:
@@ -139,6 +149,10 @@ def _base_record(bar: Bar) -> dict:
         "candle_score": None,
         "volume_score": None,
         "edge_proxy": None,
+        "break_even_score": None,
+        "break_even_price": None,
+        "break_even_confirmed": False,
+        "break_even_basis": None,
         "red_overpower": None,
         "green_overpower": None,
         "overpower": "neutral",
@@ -209,6 +223,22 @@ def _features_at(
     midpoint = (support + resistance) / 2
     half_range = (resistance - support) / 2
     level_score = _clamp((bar.close - midpoint) / half_range)
+    break_even_score = None
+    break_even_price = None
+    break_even_confirmed = False
+    break_even_basis = None
+    if config.break_even_component:
+        round_trip_cost = 2 * config.cost_bps_per_side / 10000.0
+        direction = 1 if bar.close >= bar.open else -1
+        break_even_price = bar.open * (1 + direction * round_trip_cost)
+        break_even_basis = "current_bar_open_cost_adjusted_proxy"
+        if bar.close == bar.open:
+            break_even_score = 0.0
+        elif direction == 1:
+            break_even_score = _clamp((bar.high - break_even_price) / atr, 0.0, 1.0)
+        else:
+            break_even_score = -_clamp((break_even_price - bar.low) / atr, 0.0, 1.0)
+        break_even_confirmed = break_even_score != 0
     components = {
         "candle": candle_score,
         "volume": volume_score,
@@ -216,6 +246,8 @@ def _features_at(
         "trend": trend_score,
         "level": level_score,
     }
+    if config.break_even_component:
+        components["break_even"] = break_even_score
     edge_proxy = sum(components.values()) / len(components)
     green_overpower = max(0.0, edge_proxy)
     red_overpower = max(0.0, -edge_proxy)
@@ -255,6 +287,10 @@ def _features_at(
             "candle_score": candle_score,
             "volume_score": volume_score,
             "edge_proxy": edge_proxy,
+            "break_even_score": break_even_score,
+            "break_even_price": break_even_price,
+            "break_even_confirmed": break_even_confirmed,
+            "break_even_basis": break_even_basis,
             "red_overpower": red_overpower,
             "green_overpower": green_overpower,
             "overpower": overpower,
@@ -291,6 +327,30 @@ def candle_confluence_features(
     return candle_confluence_series(bars, config)[-1]
 
 
+def _find_break_even_exit(
+    bars: Sequence[Bar],
+    entry_index: int,
+    scheduled_exit_index: int,
+    direction: int,
+    break_even_price: float,
+    round_trip_cost: float,
+) -> tuple[int, float] | None:
+    start_index = entry_index + (1 if round_trip_cost == 0 else 0)
+    for index in range(start_index, scheduled_exit_index + 1):
+        bar = bars[index]
+        if direction == 1:
+            if bar.open >= break_even_price:
+                return index, bar.open
+            if bar.high >= break_even_price:
+                return index, break_even_price
+        else:
+            if bar.open <= break_even_price:
+                return index, bar.open
+            if bar.low <= break_even_price:
+                return index, break_even_price
+    return None
+
+
 def backtest_candle_confluence(
     bars: Sequence[Bar], config: CandleConfluenceConfig | None = None
 ) -> dict:
@@ -309,12 +369,29 @@ def backtest_candle_confluence(
         entry_index = index + 1
         if entry_index >= len(bars):
             continue
-        exit_index = entry_index + config.forward_bars - 1
-        if exit_index >= len(bars):
+        scheduled_exit_index = entry_index + config.forward_bars - 1
+        if scheduled_exit_index >= len(bars):
             continue
         direction = 1 if candle["signal"] == "green" else -1
         entry_price = bars[entry_index].open
-        exit_price = bars[exit_index].close
+        break_even_price = entry_price * (1 + direction * round_trip_cost)
+        exit_index = scheduled_exit_index
+        exit_price = bars[scheduled_exit_index].close
+        exit_reason = "forward_bars"
+        exit_price_basis = "scheduled_close"
+        if config.break_even_exit:
+            break_even_hit = _find_break_even_exit(
+                bars,
+                entry_index,
+                scheduled_exit_index,
+                direction,
+                break_even_price,
+                round_trip_cost,
+            )
+            if break_even_hit is not None:
+                exit_index, exit_price = break_even_hit
+                exit_reason = "break_even"
+                exit_price_basis = "open_or_level_touch"
         gross_return = direction * (exit_price - entry_price) / entry_price
         net_return = gross_return - round_trip_cost
         trades.append(
@@ -324,9 +401,15 @@ def backtest_candle_confluence(
                 "entry_index": entry_index,
                 "entry_timestamp": _timestamp(bars[entry_index].timestamp),
                 "entry_price": entry_price,
+                "scheduled_exit_index": scheduled_exit_index,
+                "scheduled_exit_timestamp": _timestamp(bars[scheduled_exit_index].timestamp),
+                "scheduled_exit_price": bars[scheduled_exit_index].close,
+                "break_even_price": break_even_price,
                 "exit_index": exit_index,
                 "exit_timestamp": _timestamp(bars[exit_index].timestamp),
                 "exit_price": exit_price,
+                "exit_reason": exit_reason,
+                "exit_price_basis": exit_price_basis,
                 "direction": "green" if direction == 1 else "red",
                 "edge_proxy": candle["edge_proxy"],
                 "gross_return_pct": gross_return * 100,
@@ -338,6 +421,8 @@ def backtest_candle_confluence(
 
     wins = [trade for trade in trades if trade["net_return_pct"] > 0]
     losses = [trade for trade in trades if trade["net_return_pct"] <= 0]
+    break_even_exits = sum(trade["exit_reason"] == "break_even" for trade in trades)
+    break_even_trades = sum(abs(trade["net_return_pct"]) <= 1e-8 for trade in trades)
     cumulative = 0.0
     cumulative_return_curve = [0.0]
     peak = 0.0
@@ -368,8 +453,14 @@ def backtest_candle_confluence(
         "cost_bps_per_side": config.cost_bps_per_side,
         "round_trip_cost_bps": 2 * config.cost_bps_per_side,
         "forward_bars": config.forward_bars,
+        "break_even_component_enabled": config.break_even_component,
+        "break_even_exit_enabled": config.break_even_exit,
+        "break_even_exits": break_even_exits,
+        "break_even_trades": break_even_trades,
+        "break_even_net_tolerance_pct": 1e-8,
+        "break_even_price_rule": "long=entry*(1+round_trip_cost); short=entry*(1-round_trip_cost)",
         "entry_rule": "signal at closed bar; enter at next bar open",
-        "exit_rule": "close of entry bar + forward_bars - 1",
+        "exit_rule": "scheduled close of entry bar + forward_bars - 1; optional earlier break-even touch",
         "trade_records": trades,
     }
 
@@ -482,12 +573,16 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("--min-edge-proxy", type=float, default=0.35)
     parser.add_argument("--min-aligned-indicators", type=int, default=5)
     parser.add_argument("--cost-bps-per-side", type=float, default=0.0)
+    parser.add_argument("--break-even-component", action="store_true")
+    parser.add_argument("--break-even-exit", action="store_true")
     args = parser.parse_args(argv)
     config = CandleConfluenceConfig(
         forward_bars=args.forward_bars,
         min_edge_proxy=args.min_edge_proxy,
         min_aligned_indicators=args.min_aligned_indicators,
         cost_bps_per_side=args.cost_bps_per_side,
+        break_even_component=args.break_even_component,
+        break_even_exit=args.break_even_exit,
     )
     bars = load_bars_csv(args.csv)
     candles = candle_confluence_series(bars, config)
