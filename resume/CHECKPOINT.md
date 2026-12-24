@@ -115,6 +115,19 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Bot status **NOT_READY_NOT_APPROVED**.
 - Delivered through PR #1 commit `0907cff43512af53887b4a018f6f4b680d077843` and PR #17 commit `0cbd6f3c8f4e20068ebfe5e6ab6bd0a5b94e6dbf`; all 5 remote files matched byte-for-byte.
 
+## 2026-12-24 — Deep-OTM leveraged option buying research screen
+
+- Searched GitHub/web sources for deep-OTM and low-premium option buying; inspected rules, original logs, PR evidence and high-WR claims.
+- Recomputed four NIFTY original trade logs and ran p123 unchanged source offline against its cache twice with identical output hashes; inspected Bhairava as a claim/audit only. This was not an independent full-period NSE option-chain backtest, and no live trade was executed.
+- **No verified high-WR deep-OTM buying candidate was found.** #6 expiry-lottery: 108 trades / 16.6667% WR / −₹30,974.29. #7 writer-flow: 1,320 trades / 38.6364% WR / +₹8,376.53 but max DD ₹218,965.23 and deep-OTM classification unproven. #8 p123: 155 executed / 324 skipped (67.6409%) / 37.4194% WR / −$14,435.00. #9 Bhairava's 100% claim is selected-session audit evidence, not independent proof. #10/#11 are not deep OTM and are negative.
+- p123 drawdown methodologies remain separate: source-reported −$14,550.60 / −14.55%; independent stable exit-date ordering −$14,502.60 / −14.50%; position-order −$15,506.00.
+- Bhairava CSV-recomputed audit fields are not independent proof: 1-lot ₹33,643.56, 20k ₹196,058.72, 24-lot ₹823,535.50; actual exit-based diagnostic ₹32,629.07 net / ₹115.00 worst, with 15/37 field mismatches and 15 non-traded rows separately listed.
+- Added the deep-OTM evidence gate to `AGENTS.md`: raw exit-based logs, all sessions including non-traded days, skip rate, PF/net/max DD/worst trade/loss frequency, costs and OOS where available; selected-session/peak-price claims and WR alone are not proof; no universal 200-loss tolerance.
+- Registered candidates #6–#11 and screened/rejected sources in `STRATEGY_REGISTER.md`; all remain research-only with multi-instrument gate **NOT MET**. Bot remains `NOT_READY_NOT_APPROVED`.
+- Evidence: `backtest/deep_otm/`; staged JSON: `harness/data/deep_otm_research.json`; memory: `memory/2026-12-24/deep-otm-research.md`.
+- Verification: `python3 backtest/deep_otm/recompute_metrics.py` → **VERIFIED: deep-OTM research metrics, year-wise results, and source hashes match**.
+- Substantive delivery: PR #1 commit `d5f379847c784dd44725527b0051cb93364f73d4`; PR #17 commit `391e047506d64092db29b8e84cb7009f8b9beeeb`; all 42 files verified byte-for-byte on both branches. This metadata update records the exact resume-point.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

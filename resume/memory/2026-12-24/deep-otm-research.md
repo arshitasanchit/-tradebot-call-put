@@ -63,3 +63,9 @@
 A future candidate requires genuine traded option prices, strike/delta/distance, expiry, full session coverage including non-traded days, skip rate, actual exit-based P&L after costs, PF, net, max DD, worst trade, loss frequency and OOS evidence where available. Selected-session audits and peak-price claims are not proof. There is no universal “200 losses” tolerance; risk must be based on capital, maximum loss per trade and drawdown budget.
 
 Next action: obtain authorized full-period NSE deep-OTM option chains and run causal, costed, fail-closed tests on at least two genuinely different instruments, preferably four, with consistent results and OOS/holdout validation. Until then all candidates #6–#11 remain research-only, multi-instrument gate **NOT MET**, and bot status remains `NOT_READY_NOT_APPROVED`.
+
+## Delivery and resume
+
+- Substantive commit: PR #1 `d5f379847c784dd44725527b0051cb93364f73d4`; PR #17 `391e047506d64092db29b8e84cb7009f8b9beeeb`.
+- Both branches had all 42 substantive files verified byte-for-byte after commit.
+- `STATE.json` now points to `deep-otm-leveraged-option-buying-research-screen`; next action is genuine multi-instrument deep-OTM option-chain validation, not bot deployment.
