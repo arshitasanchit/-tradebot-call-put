@@ -1,0 +1,19 @@
+{
+  "last_exp": "deep-otm-leveraged-option-buying-research-screen",
+  "next_exp": "genuine-multi-instrument-deep-otm-option-chain-validation",
+  "last_round_commit": "d5f379847c784dd44725527b0051cb93364f73d4",
+  "last_round_branch": "vibe/rulebook-72a178",
+  "next_action": "Deep-OTM research screen complete: no verified high-WR deep-OTM buying candidate was found. Candidates #6-#11 are registered with original-log recomputation, p123 unchanged-source offline cached rerun, and Bhairava claim audit; this was not an independent full-period NSE option-chain backtest and no live trade was executed. Next step: obtain authorized genuine full-period NSE deep-OTM option chains (expiry, strike, lot multiplier, unit premium, liquidity, margin and costs), then run causal fail-closed tests on at least two genuinely different instruments, preferably four, including all sessions/non-traded days, skip rates, actual exit-based P&L after costs, PF/net/max DD/worst trade/loss frequency and OOS/holdout validation. Require consistent cross-instrument direction and broad WR/net/DD behaviour; never hide a failing instrument. Selected-session audits, peak-price claims and WR alone are not proof; there is no universal 200-loss tolerance. All candidates #6-#11 remain research-only and the multi-instrument/bot-ready gate is NOT MET. Bot remains NOT_READY_NOT_APPROVED; no bot development, deployment or live trading is approved.",
+  "pending_user": "Provide or authorize genuine full-period NSE deep-OTM option-chain data and confirm the first 2-4 research instruments for causal multi-instrument validation; real-money trading remains not approved until every gate passes.",
+  "data_status": "Deep-OTM evidence imported: four NIFTY original trade logs recomputed; p123 unchanged-source offline cached rerun completed twice with identical output hashes; Bhairava selected-session claim audit inspected. No independent full-period NSE option-chain backtest is claimed. Full-period genuine NSE deep-OTM chains, Bhairava raw causal replay data, and p123 full coverage beyond the small offline cache remain external-data restore items in RESTORE.md. Raw multi-GB archives are not committed.",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "multi_instrument_gate": "minimum_2_preferably_4_consistent_results_required; candidates_1_to_11_not_met",
+  "rulebook": "AGENTS.md",
+  "strategy_register": "STRATEGY_REGISTER.md",
+  "memory_index": "memory/README.md",
+  "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end.",
+  "last_round_commit_pr17": "391e047506d64092db29b8e84cb7009f8b9beeeb",
+  "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
+  "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved",
+  "deep_otm_research": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate; candidates_6_to_11_registered; evidence_and_restore_ledgers_updated"
+}

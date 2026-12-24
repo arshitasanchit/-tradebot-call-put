@@ -1,0 +1,68 @@
+{
+  "strategy": "weekly-atr-band-strangle",
+  "source_repository": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/tree/main/strategies/weekly-atr-band-strangle",
+  "source_files": {
+    "backtest": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/main/strategies/weekly-atr-band-strangle/backtest.py",
+    "strategy": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/main/strategies/weekly-atr-band-strangle/strategy.json",
+    "costs": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/main/strategies/costs.py",
+    "original_trade_log": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/main/strategies/weekly-atr-band-strangle/trade_logs/weekly_atr_short_strangle_2021-10-01_2026-09-30.csv"
+  },
+  "independent_period": {
+    "start": "2021-10-01",
+    "end": "2024-10-31",
+    "reason": "Bounded genuine-data rerun. NIFTY F1 futures are restored only through 2024-10-31; 2024-11-01 through 2026-09-30 is not independently rerun."
+  },
+  "rules": {
+    "entry": "First session after the previous actual weekly expiry; 11:15 IST; nearest listed weekly contract",
+    "entry_price": "Open of the 11:15 option bar",
+    "weekly_atr": "Wilder ATR over 5 completed Monday-Friday weeks from near-month futures daily bars; futures session bars are 09:15 <= time < 15:30",
+    "atr_weeks": 5,
+    "atr_multiplier": 1.25,
+    "atm": "Median parity forward K + CE - PE over the three strikes nearest spot at entry, rounded to 50",
+    "strikes": "Nearest listed call at/above ATM + 1.25 ATR and put at/below ATM - 1.25 ATR",
+    "floor_delta": 0.05,
+    "floor_delta_model": "Black-76 IV inverted from each option price; calendar time to 15:30 on expiry; r=0; first outward strike with absolute delta <= 0.05",
+    "vix_filter": "Skip when previous India VIX close > 30",
+    "stop": "2.5x credit; 3.0x when previous VIX close > 18; STOP_CHECK=high",
+    "legs": "Two short legs only: short CE and short PE; WING_STRIKES=0",
+    "holding": "Walk every session through expiry; exit at last positive close through 15:30 on expiry day",
+    "out_of_band_expiry": "Only qualifying out-of-the-money strikes beyond the stored band may use 0.05 and are flagged as estimates",
+    "quantity": 65,
+    "num_lots": 1,
+    "orders": 4
+  },
+  "cost_model": {
+    "brokerage_per_order": 20.0,
+    "gst_on_brokerage": 0.18,
+    "slippage_per_fill": 3.1,
+    "slippage_reference_lot": 67.1569,
+    "stt_sell_option_rates": [
+      {"rate": 0.0005, "before": "2023-04-01"},
+      {"rate": 0.000625, "from": "2023-04-01", "before": "2024-10-01"},
+      {"rate": 0.001, "from": "2024-10-01", "before": "2026-04-01"},
+      {"rate": 0.0015, "from": "2026-04-01"}
+    ],
+    "exchange_option_rates": [
+      {"rate": 0.000535, "before": "2024-10-01"},
+      {"rate": 0.0003553, "from": "2024-10-01"}
+    ],
+    "sebi_rate": 0.000001,
+    "stamp_buy_option_rate": 0.00003,
+    "gst_on_exchange_and_sebi": 0.18
+  },
+  "capital": {
+    "source_strategy_json": "Full option-selling margin, approximate per_lot=140000 at NIFTY ~25000",
+    "source_config_constants_not_used_in_original_pnl": {
+      "pre_2025": 75000,
+      "2025": 120000,
+      "with_wings": 65000
+    }
+  },
+  "data_provenance": {
+    "options": "Hugging Face thetrademarkk/india-index-options-1m, options/NIFTY/<expiry>.parquet; 179 weekly files, SHA256 verified",
+    "spot": "Hugging Face thetrademarkk/india-index-options-1m, index/NIFTY.parquet; SHA256 613864738250107807354c17c7092986960220ac3062b830c65cc5f9ec16fcf7",
+    "futures": "Restored Kaggle ayushsacri/indian-nifty-and-banknifty-options-data-2020-2024 nifty_fut files through 2024-10-31; package part_000.tar SHA256 aae26047bbf9cd792a79612f3e5996064b3075228d0b26af727a6bee99276879",
+    "vix": "Hugging Face average-developer/stocks-INDIAVIX-1D-candles daily OHLC, decoded and independently checked against NSE-derived Kaggle series; this is not the original lake's intraday VIX series"
+  },
+  "honesty": "Independent rerun, not a byte-identical reproduction of the original data lake and not live-trading proof. Missing inputs fail closed; no missing futures, VIX, strikes, or prices are fabricated."
+}

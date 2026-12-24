@@ -1,0 +1,198 @@
+{
+  "strategy": "expiry-morning-range-condor",
+  "period": {
+    "start": "2021-10-01",
+    "end": "2026-09-30"
+  },
+  "original_trade_log": {
+    "trades": 107,
+    "wins": 87,
+    "losses": 20,
+    "win_rate_pct": 81.31,
+    "net_pnl": 30725.91,
+    "mean_pnl": 287.16,
+    "median_pnl": 582.42,
+    "worst_pnl": -5037.61,
+    "max_drawdown": 7570.49,
+    "profit_factor": 1.9644,
+    "exit_reasons": {
+      "target": 86,
+      "time": 21
+    }
+  },
+  "independent_raw_oi": {
+    "full_covered_result": {
+      "trades": 69,
+      "wins": 55,
+      "losses": 14,
+      "win_rate_pct": 79.71,
+      "net_pnl": 16872.41,
+      "mean_pnl": 244.53,
+      "median_pnl": 497.47,
+      "worst_pnl": -5037.61,
+      "max_drawdown": 7578.92,
+      "profit_factor": 1.8038,
+      "exit_reasons": {
+        "target": 56,
+        "time": 13
+      }
+    },
+    "common_dates": 67,
+    "common_date_independent": {
+      "trades": 67,
+      "wins": 54,
+      "losses": 13,
+      "win_rate_pct": 80.6,
+      "net_pnl": 16967.87,
+      "mean_pnl": 253.25,
+      "median_pnl": 497.47,
+      "worst_pnl": -5037.61,
+      "max_drawdown": 7578.92,
+      "profit_factor": 1.8359,
+      "exit_reasons": {
+        "target": 55,
+        "time": 12
+      }
+    },
+    "common_date_original_log": {
+      "trades": 67,
+      "wins": 54,
+      "losses": 13,
+      "win_rate_pct": 80.6,
+      "net_pnl": 16965.36,
+      "mean_pnl": 253.21,
+      "median_pnl": 497.47,
+      "worst_pnl": -5037.61,
+      "max_drawdown": 7570.49,
+      "profit_factor": 1.8359,
+      "exit_reasons": {
+        "target": 55,
+        "time": 12
+      }
+    },
+    "candidate_sessions": 261,
+    "skip_reasons": {
+      "no_options_data": 12,
+      "open_outside_previous_range": 108,
+      "pcr_filter": 72
+    }
+  },
+  "independent_oi_forward_filled": {
+    "full_covered_result": {
+      "trades": 96,
+      "wins": 78,
+      "losses": 18,
+      "win_rate_pct": 81.25,
+      "net_pnl": 28431.88,
+      "mean_pnl": 296.17,
+      "median_pnl": 588.72,
+      "worst_pnl": -5037.61,
+      "max_drawdown": 7578.92,
+      "profit_factor": 2.0187,
+      "exit_reasons": {
+        "target": 78,
+        "time": 18
+      }
+    },
+    "common_dates": 95,
+    "common_date_independent": {
+      "trades": 95,
+      "wins": 78,
+      "losses": 17,
+      "win_rate_pct": 82.11,
+      "net_pnl": 29124.14,
+      "mean_pnl": 306.57,
+      "median_pnl": 588.94,
+      "worst_pnl": -5037.61,
+      "max_drawdown": 7578.92,
+      "profit_factor": 2.0701,
+      "exit_reasons": {
+        "target": 78,
+        "time": 17
+      }
+    },
+    "common_date_original_log": {
+      "trades": 95,
+      "wins": 78,
+      "losses": 17,
+      "win_rate_pct": 82.11,
+      "net_pnl": 28911.38,
+      "mean_pnl": 304.33,
+      "median_pnl": 582.42,
+      "worst_pnl": -5037.61,
+      "max_drawdown": 7570.49,
+      "profit_factor": 2.0669,
+      "exit_reasons": {
+        "target": 77,
+        "time": 18
+      }
+    },
+    "candidate_sessions": 261,
+    "skip_reasons": {
+      "no_options_data": 12,
+      "open_outside_previous_range": 108,
+      "pcr_filter": 45
+    }
+  },
+  "notes": [
+    "Independent rerun is not a live-trading proof and does not guarantee future results.",
+    "HF open_interest contains zero-filled samples; the filled variant carries the last observed nonzero OI per contract forward. Raw and filled variants are both included.",
+    "Full-period comparisons are limited by missing/incomplete option sessions; common-date metrics are the cleaner comparison."
+  ],
+  "original_dates_not_reproduced": [
+    {
+      "date": "2025-07-17",
+      "reason": "pcr_filter"
+    },
+    {
+      "date": "2026-05-26",
+      "reason": "pcr_filter"
+    },
+    {
+      "date": "2026-06-09",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-06-16",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-07-14",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-07-21",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-07-28",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-08-04",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-08-11",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-08-25",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-09-01",
+      "reason": "no_options_data"
+    },
+    {
+      "date": "2026-09-22",
+      "reason": "no_options_data"
+    }
+  ],
+  "independent_dates_not_in_original": [
+    {
+      "date": "2021-11-25",
+      "net_pnl": -692.26
+    }
+  ]
+}

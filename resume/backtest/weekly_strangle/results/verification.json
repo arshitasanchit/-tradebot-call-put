@@ -1,0 +1,209 @@
+{
+  "independent": {
+    "trades": 159,
+    "wins": 131,
+    "losses": 28,
+    "wr": 82.38993710691824,
+    "net": 42358.38,
+    "mean": 266.4,
+    "median": 516.88,
+    "worst": -3716.25,
+    "max_dd": 4107.5,
+    "gross": 59466.87,
+    "slippage": 1908.0,
+    "brokerage": 15009.6,
+    "taxes": 190.89,
+    "profit_factor": 1.9668,
+    "exit_reasons": {
+      "expiry": 131,
+      "stop 2.5x credit": 23,
+      "stop 3x credit": 5
+    }
+  },
+  "original_period": {
+    "trades": 159,
+    "wins": 131,
+    "losses": 28,
+    "wr": 82.38993710691824,
+    "net": 36570.08,
+    "mean": 230.0,
+    "median": 516.8,
+    "worst": -7766.41,
+    "max_dd": 7766.41,
+    "gross": 53680.24,
+    "slippage": 1908.0,
+    "brokerage": 15009.6,
+    "taxes": 192.56,
+    "profit_factor": 1.7513,
+    "exit_reasons": {
+      "expiry": 130,
+      "stop 2.5x credit": 24,
+      "stop 3x credit": 5
+    }
+  },
+  "original_full": {
+    "trades": 241,
+    "wins": 195,
+    "losses": 46,
+    "wr": 80.91286307053942,
+    "net": 39348.16,
+    "mean": 163.27,
+    "median": 597.84,
+    "worst": -19206.64,
+    "max_dd": 29102.44,
+    "gross": 65349.36,
+    "slippage": 2892.0,
+    "brokerage": 22750.4,
+    "taxes": 358.8,
+    "profit_factor": 1.3581,
+    "exit_reasons": {
+      "expiry": 195,
+      "stop 2.5x credit": 38,
+      "stop 3x credit": 8
+    }
+  },
+  "common": 156,
+  "common_independent": {
+    "trades": 156,
+    "wins": 129,
+    "losses": 27,
+    "wr": 82.6923076923077,
+    "net": 41839.77,
+    "mean": 268.2,
+    "median": 521.71,
+    "worst": -3716.25,
+    "max_dd": 4475.05,
+    "gross": 58625.12,
+    "slippage": 1872.0,
+    "brokerage": 14726.4,
+    "taxes": 186.95,
+    "profit_factor": 1.9789,
+    "exit_reasons": {
+      "expiry": 129,
+      "stop 2.5x credit": 22,
+      "stop 3x credit": 5
+    }
+  },
+  "common_original": {
+    "trades": 156,
+    "wins": 129,
+    "losses": 27,
+    "wr": 82.6923076923077,
+    "net": 36893.69,
+    "mean": 236.5,
+    "median": 516.84,
+    "worst": -7766.41,
+    "max_dd": 7766.41,
+    "gross": 53680.24,
+    "slippage": 1872.0,
+    "brokerage": 14726.4,
+    "taxes": 188.15,
+    "profit_factor": 1.7808,
+    "exit_reasons": {
+      "expiry": 129,
+      "stop 2.5x credit": 22,
+      "stop 3x credit": 5
+    }
+  },
+  "independent_only_dates": [
+    "2021-11-01",
+    "2021-12-31",
+    "2023-06-30"
+  ],
+  "original_only_dates": [
+    "2021-10-29",
+    "2022-01-03",
+    "2023-06-28"
+  ],
+  "year_wise": {
+    "2021": {
+      "trades": 13,
+      "wins": 10,
+      "losses": 3,
+      "wr": 76.92307692307692,
+      "net": 2793.0,
+      "mean": 214.85,
+      "median": 542.85,
+      "worst": -1703.49,
+      "max_dd": 2781.82,
+      "gross": 4192.5,
+      "slippage": 156.0,
+      "brokerage": 1227.2,
+      "taxes": 16.29,
+      "profit_factor": 1.6759,
+      "exit_reasons": {
+        "expiry": 10,
+        "stop 2.5x credit": 3
+      }
+    },
+    "2022": {
+      "trades": 51,
+      "wins": 43,
+      "losses": 8,
+      "wr": 84.31372549019608,
+      "net": 18075.7,
+      "mean": 354.43,
+      "median": 568.82,
+      "worst": -1929.24,
+      "max_dd": 3489.02,
+      "gross": 23564.13,
+      "slippage": 612.0,
+      "brokerage": 4814.4,
+      "taxes": 62.03,
+      "profit_factor": 2.3683,
+      "exit_reasons": {
+        "expiry": 43,
+        "stop 2.5x credit": 4,
+        "stop 3x credit": 4
+      }
+    },
+    "2023": {
+      "trades": 52,
+      "wins": 42,
+      "losses": 10,
+      "wr": 80.76923076923077,
+      "net": 8251.78,
+      "mean": 158.69,
+      "median": 424.33,
+      "worst": -1933.04,
+      "max_dd": 2712.74,
+      "gross": 13835.24,
+      "slippage": 624.0,
+      "brokerage": 4908.8,
+      "taxes": 50.67,
+      "profit_factor": 1.6931,
+      "exit_reasons": {
+        "expiry": 42,
+        "stop 2.5x credit": 10
+      }
+    },
+    "2024": {
+      "trades": 43,
+      "wins": 36,
+      "losses": 7,
+      "wr": 83.72093023255815,
+      "net": 13237.9,
+      "mean": 307.86,
+      "median": 721.3,
+      "worst": -3716.25,
+      "max_dd": 3716.25,
+      "gross": 17875.0,
+      "slippage": 516.0,
+      "brokerage": 4059.2,
+      "taxes": 61.9,
+      "profit_factor": 1.9089,
+      "exit_reasons": {
+        "expiry": 36,
+        "stop 2.5x credit": 6,
+        "stop 3x credit": 1
+      }
+    }
+  },
+  "skips": [
+    {
+      "date": "2022-02-25",
+      "expiry": "2022-03-03",
+      "reason": "skipped: previous VIX close 31.98 > MAX_VIX 30"
+    }
+  ]
+}

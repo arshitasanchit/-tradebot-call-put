@@ -1,0 +1,1103 @@
+{
+  "option_files": [
+    {
+      "path": "options/NIFTY/2021-05-27.parquet",
+      "bytes": 3624537,
+      "sha256": "46aef7e94628ea3c180e4deb4998a19fab2d1082fce0529cc5ba6bca7313e26e",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-05-27.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-06-03.parquet",
+      "bytes": 2986431,
+      "sha256": "a3175f18b38fe8240b43c789077501b44ed6ce7a7867f3fcfda795e942cb58f7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-06-03.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-06-10.parquet",
+      "bytes": 2791470,
+      "sha256": "4d999fcb88cca51bf6256aab98187d635f1560228cd0120a07ce4157072fd54c",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-06-10.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-06-17.parquet",
+      "bytes": 2327157,
+      "sha256": "5502473b4d5c3aadbf8e74568f649e56edfd83e1801d1dd347ac0a206fd8200d",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-06-17.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-06-24.parquet",
+      "bytes": 3936263,
+      "sha256": "5ffc3d44b1fc24fb4f583403226e9dc9ce4f6226b1cb8ee40e960f55aded8f98",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-06-24.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-07-01.parquet",
+      "bytes": 2748970,
+      "sha256": "30acbc2b26cdb27f55b2ef8217613d58de16f3aa9d4d45097ea0a27cc46442ef",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-07-01.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-07-08.parquet",
+      "bytes": 2465067,
+      "sha256": "114e3a8e82097e9169dc25dd8ba08e311fd42d1fcca95fb624151ece53edd427",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-07-08.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-07-15.parquet",
+      "bytes": 2231920,
+      "sha256": "4a206ff095a32345d5215498504a5a34a8c1e151bca460676590c08b9340b8f3",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-07-15.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-07-22.parquet",
+      "bytes": 2282917,
+      "sha256": "907154cc4f0147c37a1fb1611a34f97519129c4d16b00887a3ab0da6692c001c",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-07-22.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-07-29.parquet",
+      "bytes": 2924041,
+      "sha256": "b331a76157547b36df3f08385d5108149146037417d70c7464608734a2b6fe12",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-07-29.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-08-05.parquet",
+      "bytes": 2826449,
+      "sha256": "b16e2b9c8e402a81269b6c9d9dee5854b3e56da4525a391de9ee524aa120127f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-08-05.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-08-12.parquet",
+      "bytes": 2959802,
+      "sha256": "41276766ce0a3e33b4b8bd12e3828022f912b17670ef71dfeae61817d857fd2b",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-08-12.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-08-18.parquet",
+      "bytes": 2519521,
+      "sha256": "b3b4cfa533848679a228cf7da079fb351c54f54348301ae590387f46035745c7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-08-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-08-26.parquet",
+      "bytes": 3145921,
+      "sha256": "bb3ea843801623160a1ec3e9c68535b0f9b052a28d1d151e7e9691b6f19711d7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-08-26.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-09-02.parquet",
+      "bytes": 3031658,
+      "sha256": "06086673d9cdb774b3a5acbb222bd35c923914696f1c1b6c54858c753039a101",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-09-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-09-09.parquet",
+      "bytes": 3243573,
+      "sha256": "0d71028d7dde9c17a0d9e8e1a48345084a16db7dda8ffc5359d2e8e6ba918e74",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-09-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-09-16.parquet",
+      "bytes": 2507479,
+      "sha256": "bc669ec3ba20d6ae1be734b9dbc54434a0c660c2c6c33a63f1adb6c38f745128",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-09-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-09-23.parquet",
+      "bytes": 3294068,
+      "sha256": "fd340e952c30655e818798f020435bbedd31dd0891d8ff5362a99ec48a75be28",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-09-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-09-30.parquet",
+      "bytes": 4578014,
+      "sha256": "5722bb71e7666cfe3b2ce2ed329434ad950bed0734f3fb83ae7cdeb6b4bac7e3",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-09-30.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-10-07.parquet",
+      "bytes": 3435846,
+      "sha256": "0ca916d9349991d5ec4c43527f1047986c929ae8d76cea7fe590c1ef1ede96e3",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-07.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-10-14.parquet",
+      "bytes": 3235055,
+      "sha256": "ee0676607645398aa583006206efd1e9eeb91a59d3ba4ad836d3e561eaddfff6",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-14.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-10-21.parquet",
+      "bytes": 3006785,
+      "sha256": "40157c53b918d2be52daca87597fb226e22b63e652b84e2bd9013701c7724b36",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-21.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-10-28.parquet",
+      "bytes": 4513540,
+      "sha256": "454b3ee097f4f19d2985f24420bf70a676c4fb6ea33081dbc4fddf051a0e41c8",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-10-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-11-11.parquet",
+      "bytes": 2732465,
+      "sha256": "98bfc7b4b5dd8fe17dab898c22bd2161df65b155c04859533c36f017952886b9",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-11-11.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-11-18.parquet",
+      "bytes": 3120198,
+      "sha256": "9835db5afbf5d34f29f84eeca2237251bd7504fc3f2987c850d07e124c9ce126",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-11-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-11-25.parquet",
+      "bytes": 3769165,
+      "sha256": "1770c7b625e89af13799c97ca44288288f41fc403de2ee41adc8b9d7a87c75f2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-11-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-02.parquet",
+      "bytes": 4101901,
+      "sha256": "9fe9993bd76111bfe072862a9b8d06ee5e8256459eb6dddc25a8ba678c1a2ea4",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-09.parquet",
+      "bytes": 3814843,
+      "sha256": "b052768bb573a639dec2cd1a0128d40464c117e0a9628fd83757e06607b081a5",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-16.parquet",
+      "bytes": 3426111,
+      "sha256": "5ab2d396f204730c01d640ff6f0a44e02fdb1f0c8a85c3143ad11f69311e4df0",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-23.parquet",
+      "bytes": 3899623,
+      "sha256": "9a580f41a1288f9c30024ecd91b782049cbc59f220c0f808da481ed1da74a06f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2021-12-30.parquet",
+      "bytes": 4480859,
+      "sha256": "e87ac8d2ebf61e74c69b10a2995ae9381f08bf9300c0622170fbc15120e780ff",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2021-12-30.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-01-06.parquet",
+      "bytes": 3537695,
+      "sha256": "f0b8b564708388e285a1922ec0fab7e4cccb48363ec1499d86b347c0c587bb66",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-01-06.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-01-13.parquet",
+      "bytes": 3683167,
+      "sha256": "105b88e3d613db0d881866975d87ee6389ff9ab12be3fb20d78968cea342c8b6",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-01-13.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-01-20.parquet",
+      "bytes": 3463111,
+      "sha256": "ad64add42d80cb8ebb64e87275444eb4294ac36e30b0c8b543dfadcfef7eb081",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-01-20.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-01-27.parquet",
+      "bytes": 4526163,
+      "sha256": "b39d962fdd1ea34256b62be7872dab24cdf0f254e14063026e7df6b63892b6ec",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-01-27.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-02-03.parquet",
+      "bytes": 4521437,
+      "sha256": "a660da848778e0edd0575556908dce3409d1f89001b17f5c77e06e2240227dbb",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-02-03.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-02-10.parquet",
+      "bytes": 4165670,
+      "sha256": "504d1f0b8068bbf13eed0f6cd2cf13e8313a83c1ef430045bc8a47804368ad60",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-02-10.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-02-17.parquet",
+      "bytes": 4436432,
+      "sha256": "5d35171fb5ac85e4ee421ab417e5c901decd0d09cafed0b08d4152e6a71ba16f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-02-17.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-02-24.parquet",
+      "bytes": 5275074,
+      "sha256": "8fe0be76d038fa46766fac9bf7095f846c6f32676d3af6bb1057e0a4f85898f0",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-02-24.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-03-03.parquet",
+      "bytes": 4410877,
+      "sha256": "96addf63c79550c34feeed57fd1107b43f96a62d17989b7e9ca70964163c0242",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-03-03.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-03-10.parquet",
+      "bytes": 4614242,
+      "sha256": "776b298593a9bf4781388a9b680846392cfccd19c1dc3c884f73c9aa74d6b981",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-03-10.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-03-17.parquet",
+      "bytes": 4865848,
+      "sha256": "269ec668c79f5271df85f67e36352f83781c60009ff30900725dd8722cd15dcf",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-03-17.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-03-24.parquet",
+      "bytes": 3972694,
+      "sha256": "40f40135b1d63de6749819bb1ee2295fd1ccb13a4caf9c8d096189a8fa20124f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-03-24.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-03-31.parquet",
+      "bytes": 5304807,
+      "sha256": "9b860009f07e45fb9e130460ad7ce68dfe59673f13b2ae1ec4101d69223764ce",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-03-31.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-04-07.parquet",
+      "bytes": 4257553,
+      "sha256": "2edfb0e7180a6a825685d4567c286e3d02eaad471b6607943cded9e52f67f715",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-04-07.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-04-13.parquet",
+      "bytes": 3541116,
+      "sha256": "d8ad6fc3172bf02e0a027d3284c733af845257abcb54b2dea5dc7dcbeba7f3aa",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-04-13.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-04-21.parquet",
+      "bytes": 3100157,
+      "sha256": "e8641f392fa89ec9c4fc82242728921cd3961ac33b6905b988b3f5e5a15d9d9a",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-04-21.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-04-28.parquet",
+      "bytes": 4638151,
+      "sha256": "3bfa75d3373426d8423fa84165b1ef5e925e1ba30525f45a1e2d3b74d3b2b092",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-04-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-05-05.parquet",
+      "bytes": 3704395,
+      "sha256": "d57a712d17ef8b1b40c8642bed6283ad47afc5ad9e589a8adcf97bb9de1f9e69",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-05-05.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-05-12.parquet",
+      "bytes": 4166883,
+      "sha256": "04ca35782fc09aec210ded8412bf1edd7d459716ccc6e05109775181725c14ce",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-05-12.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-05-19.parquet",
+      "bytes": 4423029,
+      "sha256": "cd3b5c1571ddf5eb40ac5c795165d08c9c0cc0b4dd882a00eb9e01b5cc1979d1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-05-19.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-05-26.parquet",
+      "bytes": 5047545,
+      "sha256": "00870606a45f391ae1d2a01c11c5a20056e01e271eab362ceab1e8dc1b6ff79c",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-05-26.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-06-02.parquet",
+      "bytes": 4249082,
+      "sha256": "a66d6bd8b005d33938900746ece016cf8fdcad3aa0031a28b00b03d16eb26b35",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-06-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-06-09.parquet",
+      "bytes": 3945322,
+      "sha256": "fdb034b98951c047c7dc085fb5ca0a4b86ffb113961a41b740def0f48f408ae2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-06-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-06-16.parquet",
+      "bytes": 4222066,
+      "sha256": "f30098c49e0ce1ecf556d281e6c355bc42cecb9715dec80d40587f08735354f3",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-06-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-06-23.parquet",
+      "bytes": 4373120,
+      "sha256": "0c10fcd5495e3efab7d1f9189a3779a45555769b62d000ce73452fcfaa72b17f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-06-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-06-30.parquet",
+      "bytes": 4991958,
+      "sha256": "854b7413b38729fe790a3be7b9e542046511c20fbc69550e503bc01ae36a6f17",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-06-30.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-07-07.parquet",
+      "bytes": 3952266,
+      "sha256": "22a58acc59279923e4b2434fbbb49743414ce5e3808235a559f59be730d80779",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-07-07.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-07-14.parquet",
+      "bytes": 3702984,
+      "sha256": "04efad2bdc32121a3f97ba9331d91d63ef6d541e65501197aa203bba8db9c391",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-07-14.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-07-21.parquet",
+      "bytes": 3541272,
+      "sha256": "a49162ca7ecbbba938e7f93e7b0e8ae522bae07461e0d0e02d26901f8c07c85f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-07-21.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-07-28.parquet",
+      "bytes": 4204712,
+      "sha256": "df6e1008eb0670d62a9fb946fcab5e008833a44f0f9874ce0529aacc633e40ba",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-07-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-08-04.parquet",
+      "bytes": 4026741,
+      "sha256": "2667729a6e1c0ca5a54a0f9b96cbd211b1ed8e3e65f8fe6badde8f9c9f1e45a0",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-08-04.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-08-11.parquet",
+      "bytes": 3642849,
+      "sha256": "6d1e67a15b9487370d9157da41212462ec5430e9327681fbb17c978e3a046a9a",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-08-11.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-08-18.parquet",
+      "bytes": 2845950,
+      "sha256": "d3d5d811cbe89f389714c5783ab37aa5ab27c1aa95011da4ee22bc0963a29002",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-08-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-08-25.parquet",
+      "bytes": 4127370,
+      "sha256": "ae1626f6044aa88caed612d0e1fc7cfe22467e6292f01f596b628f874e60d865",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-08-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-09-01.parquet",
+      "bytes": 3664896,
+      "sha256": "ccf86102c09e52061569cf2fc7957026145cc9dd72b8115f9487a3d6901677d4",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-09-01.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-09-08.parquet",
+      "bytes": 3546741,
+      "sha256": "6785c20d820cd078d6a52684894d059f9dec479c8fb2169ddc23db3f0c2a209f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-09-08.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-09-15.parquet",
+      "bytes": 3667240,
+      "sha256": "672bb4cedecabbd6c5f7e7bc974ca13a4bdb889a55feaf3d837fb8a1944d18e8",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-09-15.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-09-22.parquet",
+      "bytes": 4122359,
+      "sha256": "e14bed8297f2e76d21f810064d16cb4d2c5a2230f2ff00869935f3fb3bd30e22",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-09-22.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-09-29.parquet",
+      "bytes": 5001619,
+      "sha256": "f3d8219ecf55c3b980628b4318407b8fce39fb61ff0fc38f43d300e6fb354edd",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-09-29.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-10-06.parquet",
+      "bytes": 4033777,
+      "sha256": "a5a0fec4196227110a62ce4763bf8a5419e4e9c0b09fe54b0b024a97280625b1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-10-06.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-10-13.parquet",
+      "bytes": 3575254,
+      "sha256": "69cafb5e89ef594c242b05599fe4415370c5c6ad4e24f42d925281f1e437fc3e",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-10-13.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-10-20.parquet",
+      "bytes": 3926800,
+      "sha256": "a1454a6275079b6433f321df9f1d9034da9dd449cbcc1b5a0e9f2249346b3fac",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-10-20.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-10-27.parquet",
+      "bytes": 3354290,
+      "sha256": "741924fa39521f0bb2e12be92a5e61d65de08b2f426e9e55b765a1ed7f2af2d7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-10-27.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-11-03.parquet",
+      "bytes": 2973711,
+      "sha256": "bc0dcb73286b3185588ba9c5077707475e2c59c909e356ae2585d46cc1a3d534",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-11-03.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-11-10.parquet",
+      "bytes": 3051097,
+      "sha256": "1116c2f60a8aeeed2b6b64a6d166416ed80dc703f64b322cf3696e1a1bb4ea4e",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-11-10.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-11-17.parquet",
+      "bytes": 3002485,
+      "sha256": "cf33c573715013b1403259575b35a582d8635f5aaad8e909e573fdeda2bbfef1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-11-17.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-11-24.parquet",
+      "bytes": 3566794,
+      "sha256": "ef57923ee8c1039534f77eddcac71246d490fc2e5fbe4c63cec7418bcade0f67",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-11-24.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-12-01.parquet",
+      "bytes": 3198125,
+      "sha256": "85617ef9e1e3deb39e9f0c1871f216746bbdca76a195398a3e73e93cf28cb11f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-12-01.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-12-08.parquet",
+      "bytes": 3392532,
+      "sha256": "f008d3346b4328e3afeca3e8f7102f9aa50f77717019e7e6e1d51aa075fa2142",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-12-08.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-12-15.parquet",
+      "bytes": 3270930,
+      "sha256": "b1cf4f5f3ac6516ea38d90bbc6311e8294941be2aac849b0de327b733b554f94",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-12-15.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-12-22.parquet",
+      "bytes": 3431070,
+      "sha256": "7fcdd165536f46753cd783f19eb5709f2de756678772cf6502e79d23d1c870d1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-12-22.parquet"
+    },
+    {
+      "path": "options/NIFTY/2022-12-29.parquet",
+      "bytes": 4470298,
+      "sha256": "0010b22d12ac4e0d3aad4cc37e0a3e5a6ce29df99c6d5387a0309da4a0b0f1f8",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2022-12-29.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-01-05.parquet",
+      "bytes": 3670914,
+      "sha256": "316ad329fa86d3c9884d48b16e1cf8aff309d5d04b5de432fa91c02e488036b7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-01-05.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-01-12.parquet",
+      "bytes": 3568993,
+      "sha256": "2acaa767a0abe42859585b2ebc7beb3d970b46b4fc2e03bd40ac3349b0ade9ea",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-01-12.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-01-19.parquet",
+      "bytes": 3548047,
+      "sha256": "115b15368439c913228559b56ab6d26e5b78819be4ef633d7dcdbff7f0ae32f4",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-01-19.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-01-25.parquet",
+      "bytes": 3453758,
+      "sha256": "78aa885290e9db3f3cdf3fbd6fda8e2bb0df42ae533f9413ceda2410129c61c2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-01-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-02-02.parquet",
+      "bytes": 3944293,
+      "sha256": "70b95c968d9ea3ad2d915b2dd65c194cbc96daadb3a2d76bc2f2626ed0478be2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-02-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-02-09.parquet",
+      "bytes": 3969847,
+      "sha256": "9f2577ac8433c6550d44140bc3ff70fee9f77f4a6cfeb55f7725ea27201ab8b5",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-02-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-02-16.parquet",
+      "bytes": 3185244,
+      "sha256": "9101c25620bfcec0e8afd909ab0f95c0a5b3d4d5254b5aeb9efb995331d4b0c2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-02-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-02-23.parquet",
+      "bytes": 3718752,
+      "sha256": "5ac84071ed49d9128a19afcb28c0ff2947a5dc309d55b74cb35a1ccee209570e",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-02-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-03-02.parquet",
+      "bytes": 3537429,
+      "sha256": "70c8ea80da4ae03cfb85a15d4a3373e43d60e530b6ab09bd070b7b09f87f64db",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-03-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-03-09.parquet",
+      "bytes": 2841957,
+      "sha256": "0c928350da95561e7b0bd644951dafe590bd90524f7210921cebcd644c8a4a28",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-03-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-03-16.parquet",
+      "bytes": 3375775,
+      "sha256": "d45ba2b7b734766300a1feea2eed8918f16ae1546927c5d0c95029a4c21a3a61",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-03-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-03-23.parquet",
+      "bytes": 3789776,
+      "sha256": "e0ac20c3178d604d67af01f3e0e5b1f839b77fada665365b8edc5f5aaef0cccd",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-03-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-03-29.parquet",
+      "bytes": 3851632,
+      "sha256": "8245143f782f285e009ac6fa673be3e5c7432d48be68b41a840819d165cbab74",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-03-29.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-04-06.parquet",
+      "bytes": 2767943,
+      "sha256": "a2544de746754c3b088f868aa81d2d4796d156e4341c3395393d5cc1098749e7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-04-06.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-04-13.parquet",
+      "bytes": 2535029,
+      "sha256": "2711c43b80d769d9e1268616328060e1ea99065a35656f6b4b0db50a0a6c8d5f",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-04-13.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-04-20.parquet",
+      "bytes": 2728808,
+      "sha256": "4ad2ecf458c52ff9ec75e2af8f55b357bd0f614bbf0b8face9d137f85df052d1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-04-20.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-04-27.parquet",
+      "bytes": 3536748,
+      "sha256": "abf577311e5f6b3d8f5f2d5b55956bac7b7491666e91bc4dedfa9af253b8c0ca",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-04-27.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-05-04.parquet",
+      "bytes": 2736617,
+      "sha256": "bb3d92f9ba6953e9e44752ca7d582757a549f3cfafdf9d0f1745926a140912fc",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-05-04.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-05-11.parquet",
+      "bytes": 2953705,
+      "sha256": "b941401f6980275b081aa7a2a196ce3f6787ec45c2ff57fa1aaab1448a86e078",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-05-11.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-05-18.parquet",
+      "bytes": 3133687,
+      "sha256": "138ba5ed57059d19da44967cf8f90160e14689cff60923348b706fd5441884ae",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-05-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-05-25.parquet",
+      "bytes": 3712382,
+      "sha256": "162752d9d3e0fa0ca7c44553d95139632f42897121584c6d0cdb4bcc9dea6e9d",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-05-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-06-01.parquet",
+      "bytes": 3370549,
+      "sha256": "ddced4aad8c3323fc2648d1b8a089ef3615c2fae34d5812ba6e57e1a9e619511",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-06-01.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-06-08.parquet",
+      "bytes": 3114582,
+      "sha256": "26aedab4cf8727c240ebfb1ec402f3d3d340477dc5e46160995c56a88bbd2e44",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-06-08.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-06-15.parquet",
+      "bytes": 2959781,
+      "sha256": "82b9ec5e31814136fec909cf590184dc5e69631e917e1b0325b5f2ff05b24df3",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-06-15.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-06-22.parquet",
+      "bytes": 3028151,
+      "sha256": "435935f842611d7a943bddf200f38dde1575a7b789741e797976d53ea604c2e6",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-06-22.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-06-28.parquet",
+      "bytes": 3527778,
+      "sha256": "fddbe04a3816e616d57513225b8723a5d8335858579bef5a6e1f880a834a1310",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-06-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-07-06.parquet",
+      "bytes": 3182760,
+      "sha256": "751736131363ee4e1a496568fb2eb2c3c75109dfd1f963b2ce30792e524e7704",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-07-06.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-07-13.parquet",
+      "bytes": 3503242,
+      "sha256": "e202c6396ad55c09f4f729c940732f18696526bd04ebf2d0560ccb2cb5c51074",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-07-13.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-07-20.parquet",
+      "bytes": 3413900,
+      "sha256": "25c1172bd176372a4cfa4253fd2768421361bcc1cca642b7b0e20e2e5f9c97b9",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-07-20.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-07-27.parquet",
+      "bytes": 4235922,
+      "sha256": "4d8defcf30495cd5a6d609db8da8f13e6eaa0146209aa598c8d641099a33bb54",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-07-27.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-08-03.parquet",
+      "bytes": 3600561,
+      "sha256": "78abdf7f6a452b3438dab4e0f3023c611b2a41f61d6ab6f9034165071fe9ba9b",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-08-03.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-08-10.parquet",
+      "bytes": 3376684,
+      "sha256": "f19d881e79fdd752f84af624e36eecf4f9c4d17253233e8b5f9bdd96c6440356",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-08-10.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-08-17.parquet",
+      "bytes": 2822687,
+      "sha256": "ccaf8d30e6d78759b4c00b1ae66c083e02d7639b6bdc432804f49a52e9e6adb8",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-08-17.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-08-24.parquet",
+      "bytes": 2673294,
+      "sha256": "0665c61df6f4d2f080230ce899908408a527ac389b384350e130a7d04f954e57",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-08-24.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-08-31.parquet",
+      "bytes": 3598347,
+      "sha256": "de181cbf66a2d31c5e2f04d63f6f50f5391db44001816128fefc204e6b241dc2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-08-31.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-09-07.parquet",
+      "bytes": 3039511,
+      "sha256": "2c7ccca9b79674993d18e587dd88640f6dff0bead567f1b84597ded5c7c1fbcd",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-09-07.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-09-14.parquet",
+      "bytes": 3471989,
+      "sha256": "8f38ad32cfb9b7438e66c1698e9f2e41e8bbbcb480491a1a47c9274f1aec35d9",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-09-14.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-09-21.parquet",
+      "bytes": 3074805,
+      "sha256": "1e83505c4ebc4f82967226619966373da28fa14945c962878c51c71375f232ac",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-09-21.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-09-28.parquet",
+      "bytes": 3690901,
+      "sha256": "8278f840b3e17d0e9673abf46aefdeedc5a44cf2fcf39bf76c2900013d972609",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-09-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-10-05.parquet",
+      "bytes": 3098213,
+      "sha256": "0ab397fa8d0cc3f6d88e7c3c507d65217e7cb8bd583d772a31092cccc7a9a1d6",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-10-05.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-10-12.parquet",
+      "bytes": 3013933,
+      "sha256": "64cbc6ca079b46489197a56e5b50869421891cc29489110bf9255c3b7450bfb2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-10-12.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-10-19.parquet",
+      "bytes": 3193314,
+      "sha256": "fe571fec4c40e2c81a5b00c15a81ff53f39693229590bdeef55a41ccdd8d607b",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-10-19.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-10-26.parquet",
+      "bytes": 3614523,
+      "sha256": "aa7d24acf273a2e15734b37ce564af9cec8033b4729803016a1cc57a73eb6999",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-10-26.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-11-02.parquet",
+      "bytes": 3420995,
+      "sha256": "c4973bc7bcc1f4c94f3443c78d023de7e06d69c0bbc15e1b9b1639de45ca68d2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-11-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-11-09.parquet",
+      "bytes": 2539790,
+      "sha256": "51b3aed17805ebccfe0fd3c8140a0ebcef45adcd32142a7c2712fc46f6a76c74",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-11-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-11-16.parquet",
+      "bytes": 2109812,
+      "sha256": "96917e6945e3f8e2d85217e8d564eda8664f95e4b81aeec8ea8ad512bcf9b90d",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-11-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-11-23.parquet",
+      "bytes": 2202425,
+      "sha256": "1b80c48f9ed67648ed81e7a5158494e0ef07ea94b51c5daf964ff5fdd1c4336c",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-11-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-11-30.parquet",
+      "bytes": 2514868,
+      "sha256": "156117f1cfa35aac8b41cc4eea48feda19c04dd155c444c38359938c2025e563",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-11-30.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-12-07.parquet",
+      "bytes": 2732025,
+      "sha256": "b1067095c606d09a293f65bd60a396ed3d8dcf12abb52998ae89ed1d9364e3fc",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-12-07.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-12-14.parquet",
+      "bytes": 3089961,
+      "sha256": "9a1533683dfa7009fc3fd04ea9e58335ac2d664d5bf18a3b8898cb28add88fc1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-12-14.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-12-21.parquet",
+      "bytes": 3206678,
+      "sha256": "ea882d2fd481a902816d435d5009e03cf47c34ffef01cf4398132641e0ba7618",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-12-21.parquet"
+    },
+    {
+      "path": "options/NIFTY/2023-12-28.parquet",
+      "bytes": 4700893,
+      "sha256": "afc826198ed386459f5f38ad5daa984b6a55093ffdf4d16e1c40489159fd87fd",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2023-12-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-01-04.parquet",
+      "bytes": 5139509,
+      "sha256": "c7e4da3130309c2695b134e3027e3ba40767f7b99359c0f9fe78fc0bc37f5dbf",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-01-04.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-01-11.parquet",
+      "bytes": 2942506,
+      "sha256": "4bf5e777a73524e22941ba40ac3e3166e0dd1548429954451071a45d45d88c63",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-01-11.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-01-18.parquet",
+      "bytes": 3033731,
+      "sha256": "39a80d3efc9c1cf22c31b1d904ef5790317af7a7472551abc1c84c817d16ceaf",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-01-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-01-25.parquet",
+      "bytes": 4475729,
+      "sha256": "df1728a4851b8062832c39b978c1505cd3c393ff48865e7f47ea1f447f2f5b14",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-01-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-02-01.parquet",
+      "bytes": 2973613,
+      "sha256": "ea990328eda5bfaeb2285ea832e57312ff76c03a9fe2f662ecf6ab8145ae7153",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-02-01.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-02-08.parquet",
+      "bytes": 3454535,
+      "sha256": "e032b1d8bb36ae3a7f4dc51fff2484a92695bf43e0a2448a63efd9eb10174d6d",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-02-08.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-02-15.parquet",
+      "bytes": 3322689,
+      "sha256": "9a00735f3a4241c1f35e9dcbc161682ac10f4f676577e4a40593e7daf593b041",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-02-15.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-02-22.parquet",
+      "bytes": 3156245,
+      "sha256": "7f5bf8dd5d5d04c47791b26b1ddf9e0a1824e460c4a056dc41adb9d7586d2c5c",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-02-22.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-02-29.parquet",
+      "bytes": 4010853,
+      "sha256": "010cd5225720597c60662960884573797487bf0f55a14c03396449fd58ddfce2",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-02-29.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-03-07.parquet",
+      "bytes": 3324095,
+      "sha256": "e7e642d0be3d5758bd9ddc3af3255ac6d752c8df0597dd5bb6c0124298500db1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-03-07.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-03-14.parquet",
+      "bytes": 2713653,
+      "sha256": "ac96d81bcb0d8f2bde9a9c0da267e1a5fccacd10c43c85079686b2f1bf9424ef",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-03-14.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-03-21.parquet",
+      "bytes": 3129417,
+      "sha256": "0ad423f4e2eb9388c0bc25cded6381644259015baac3887b5eb8e3ba16cedc5b",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-03-21.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-03-28.parquet",
+      "bytes": 3621864,
+      "sha256": "b994b2986c412331cb8d5b2449dd7c46eb7425b2449bc8e0b463893bff150f13",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-03-28.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-04-04.parquet",
+      "bytes": 2314760,
+      "sha256": "16fe3940b1ca2c0f754311a431139b882c7fed4a21b62c3d05cbdf807f74a608",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-04-04.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-04-10.parquet",
+      "bytes": 2554780,
+      "sha256": "c150fb001d3b9597c0c5cf4393a37fc0b7741394f86cd19645500f9220201693",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-04-10.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-04-18.parquet",
+      "bytes": 2400874,
+      "sha256": "6813181d80af70fb4daa5a5ece5432dbb7f95822b64ca7201bf8e049b12df76c",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-04-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-04-25.parquet",
+      "bytes": 3368976,
+      "sha256": "54319b55cfafde10a28fa173b71571c1ce9329ace6aba8fcd9e377cb3f5074ca",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-04-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-05-02.parquet",
+      "bytes": 2768318,
+      "sha256": "7c786857f99583e2d795d0f1982c3f24fa5cd864d0894d0eeaa359de6f545bb5",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-05-02.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-05-09.parquet",
+      "bytes": 2945916,
+      "sha256": "7bb81a8790c03c6dd4d19219932476d5f028108bf9ba8a06d68e50ab57edddb7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-05-09.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-05-16.parquet",
+      "bytes": 3436005,
+      "sha256": "1d2800343fa110c0b1e5e2d896506867a128c4436a5e243d0434feca056b3821",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-05-16.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-05-23.parquet",
+      "bytes": 2944231,
+      "sha256": "8a3459965cc46e6909445156ef58d63b263f11fee4b147a147d83b94818fba70",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-05-23.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-05-30.parquet",
+      "bytes": 3366274,
+      "sha256": "7aa0b68ff53f2384cf8940036faa3243cf48733477bc4406eb18e94973283cb3",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-05-30.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-06-06.parquet",
+      "bytes": 4106902,
+      "sha256": "bd044059810f0663929ede7f6c64a04c0b43604c76b75f709922e5e4c7eb7b68",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-06-06.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-06-13.parquet",
+      "bytes": 3921111,
+      "sha256": "8fcc7e6ff3a99831813e3ba7d8cef02ec7e1cfb37652364d65820388a643c5f8",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-06-13.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-06-20.parquet",
+      "bytes": 3007132,
+      "sha256": "22a70b5034ee12cf98f34243c8df813ac0b405a3c1216dc718d1585f4e354411",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-06-20.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-06-27.parquet",
+      "bytes": 4369680,
+      "sha256": "24a6777c967e09846c9ac9213c032f2ea9806ad95a81336f1e1b01e3d6ba69af",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-06-27.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-07-04.parquet",
+      "bytes": 3557508,
+      "sha256": "e4319d12ee19496b0089138923a68f993dd5e00f40bef716ecbdbd5bfe7b5624",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-07-04.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-07-11.parquet",
+      "bytes": 3264115,
+      "sha256": "ad2e6b150dd4ce17ae497ce47eb859266e17d5c0203db6bd5e2b5f3e47d1eb4e",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-07-11.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-07-18.parquet",
+      "bytes": 2687267,
+      "sha256": "42236d5d505b029220128c27927744b9dd2362c33b4c595cf2c73e1436fc0525",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-07-18.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-07-25.parquet",
+      "bytes": 4717190,
+      "sha256": "c575abd45eb68630266e85dbb2bea9b836703f71278b6b29dc33705179179c79",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-07-25.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-08-01.parquet",
+      "bytes": 3656759,
+      "sha256": "cc08cf713572107dd9b006b03f224f0abe88bd1094ca58680299bf2f3ba03628",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-08-01.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-08-08.parquet",
+      "bytes": 3708764,
+      "sha256": "d94bdafe84187e74c3d9127302a3e760c510673878e4dd625568aef600c9d5f7",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-08-08.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-08-14.parquet",
+      "bytes": 3310008,
+      "sha256": "d8e5b85d622534470665e718fc010b502a9f9fd35ea1bdd79777e2c62debe286",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-08-14.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-08-22.parquet",
+      "bytes": 3000579,
+      "sha256": "cacc751ed37cda0a99f5a63d84ad0fd87fe1b8d3c58c6845025f74661260c1a1",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-08-22.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-08-29.parquet",
+      "bytes": 4329836,
+      "sha256": "8a9a3d61aa61927f6e20d8059b1393df935a0b2080ca3876564958487aac2fb5",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-08-29.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-09-05.parquet",
+      "bytes": 3132424,
+      "sha256": "b658a79a2fbad841f064a7d94bb83259db2c44c8414907447a518da9952312bc",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-09-05.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-09-12.parquet",
+      "bytes": 3333721,
+      "sha256": "475a55ba0b6bdd63aeda690972650d16b30afebbd06f964ea8d5e7768f5b66c6",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-09-12.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-09-19.parquet",
+      "bytes": 3440006,
+      "sha256": "3ec931b02c617853bcafa6e96bace498fb5a68da62930adde5fb0e4024b62dff",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-09-19.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-09-26.parquet",
+      "bytes": 4760982,
+      "sha256": "2d20eb09a49d631769d6d04b39a87c008d460427e650014a3398ec554d82de15",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-09-26.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-10-03.parquet",
+      "bytes": 3245872,
+      "sha256": "12229420c73e5ff1428a83878f3c2a31a05f3def822d1a59f48b68609badb40e",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-10-03.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-10-10.parquet",
+      "bytes": 3707996,
+      "sha256": "036e5c8c61a1f0852b742eac7c4b73cfcb41011b4de9c6ecdca8e4aaa7049302",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-10-10.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-10-17.parquet",
+      "bytes": 3644864,
+      "sha256": "4afde72d45f8a83da1a1a066b8528d9fb7b530b5960f7f57f89a4c5440f1267e",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-10-17.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-10-24.parquet",
+      "bytes": 3506058,
+      "sha256": "d59772fc26e6e4c022d73cd6e7bde57ae51df17142dc1a82125a7ee1a1960fe0",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-10-24.parquet"
+    },
+    {
+      "path": "options/NIFTY/2024-10-31.parquet",
+      "bytes": 4452462,
+      "sha256": "fb2a3db71b91372134e0d7c56b6ad611973e7ce7b89df8ecc187daa87bacad51",
+      "url": "https://huggingface.co/datasets/thetrademarkk/india-index-options-1m/resolve/main/options/NIFTY/2024-10-31.parquet"
+    }
+  ],
+  "option_file_count": 179,
+  "compact_evidence": {
+    "data/IndiaVIX_HF_decoded.csv": {
+      "bytes": 61464,
+      "sha256": "c662e3ae84fccd0f86e92b32d9e83bb9de5c96446ea79ac2762e152fae6dd5a9"
+    },
+    "data/original_trade_log.csv": {
+      "bytes": 66731,
+      "sha256": "b317836490615d33e738c189a9dfb7c082ab9d8682e8581f8455b95d059e311c"
+    },
+    "results/independent_results.json": {
+      "bytes": 164391,
+      "sha256": "f4573de88973ea7ccf95c2e0301a53914d1a5c146a8ef3f7378bda07512b5bb3"
+    },
+    "results/independent_trades.csv": {
+      "bytes": 48630,
+      "sha256": "5e6f16a16eaa03649242912d0b2761952d0284c47a8d5d388bbc4e93333c4331"
+    },
+    "results/comparison_summary.json": {
+      "bytes": 1839,
+      "sha256": "cb0562995792ce46d568314112a34c72623b70d56b57447ef4ada47a67c835fe"
+    }
+  },
+  "raw_data_not_committed": true,
+  "notes": "Hashes identify the exact public inputs used for the bounded rerun. Raw parquet and futures archives are restore-only and are not duplicated into the resume repository."
+}

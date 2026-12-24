@@ -1,0 +1,21 @@
+{
+  "format": "kaggle-futures-1min-v1",
+  "source_zip": "indian-nifty-and-banknifty-options-data-2020-2024.zip",
+  "source_zip_bytes": 1179948714,
+  "source_zip_sha256": "8bad71644d1c6921ba3064d95b1ed8538c4fc341d01522a2f1673f52f325e17d",
+  "source_zip_entries": 7218,
+  "file_count": 2406,
+  "source_raw_bytes": 76328765,
+  "archived_file_bytes": 16647555,
+  "part_count": 1,
+  "total_part_bytes": 18503680,
+  "max_part_bytes": 94371840,
+  "parts": [
+    {
+      "file": "part_000.tar",
+      "size": 18503680,
+      "sha256": "aae26047bbf9cd792a79612f3e5996064b3075228d0b26af727a6bee99276879",
+      "file_count": 2406
+    }
+  ]
+}

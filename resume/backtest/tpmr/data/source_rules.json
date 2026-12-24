@@ -1,0 +1,44 @@
+{
+  "strategy": "NIFTY Trend-Pullback Mean Reversion (TPMR)",
+  "source_repository": "https://github.com/vnkthere2u/Nifty-Algo-Engine",
+  "source_files": {
+    "backtest": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/nifty_algo/backtest.py",
+    "strategy": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/nifty_algo/strategy.py",
+    "indicators": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/nifty_algo/indicators.py",
+    "bars": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/nifty_algo/bars.py",
+    "config": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/nifty_algo/config.py",
+    "research": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/docs/RESEARCH.md",
+    "original_summary": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/nifty_algo/backtest_summary.json",
+    "original_trades": "https://github.com/vnkthere2u/Nifty-Algo-Engine/blob/main/nifty_algo/backtest_trades.csv"
+  },
+  "rules": {
+    "instrument": "NIFTY 50 index; execution described by source as NIFTY futures or deep-ITM options, but futures basis and rollover are not modelled",
+    "decision_time_ist": "15:25",
+    "snapshot": "One row per day using 1-minute bars from 09:15 up to, but not including, 15:25; prior history uses full-session rows in full mode",
+    "regime": "Close > SMA(50) of daily closes",
+    "setup_A": "Wilder RSI(2) < 10",
+    "setup_B": "IBS = (Close - Low) / (High - Low) < 0.15",
+    "entry": "BUY at the 15:25 snapshot when regime and (setup A or setup B); long only; one position at a time",
+    "exit": "At a later 15:25 snapshot when close > previous day's high, or after 10 trading days",
+    "disaster_stop": "8 × ATR(14), checked against later day's open gap and low",
+    "closing_atr_stop": 0.0,
+    "minimum_history_rows": 60,
+    "feature_window_rows": 250,
+    "cost": "0.0004 × entry price in index points per trade, as implemented by the source backtest",
+    "lot_size": 65,
+    "lots": 1,
+    "source_paper_capital_per_trade": 100000.0
+  },
+  "data": {
+    "source": "https://github.com/technovusin/nifty50-historical-data",
+    "layout": "1min/NIFTY50_1min_<year>.csv for 2017–2025; 1min/NIFTY50_1min_2026-<month>.csv for 2026",
+    "timestamp": "IST wall-clock time",
+    "regular_session_filter": "09:15 <= timestamp time <= 15:29",
+    "research_start": "2017-04-03",
+    "research_end": "2026-11-06",
+    "November_cutoff": "2026-11-06 15:29:59; full-November input is not used because it adds two later trades",
+    "validated_regular_session_bars": 888302,
+    "raw_data_committed": false
+  },
+  "honesty": "Independent source-code rerun on the named public dataset. Exact reproduction is not live-trading proof. Futures basis, rollover, and actual exchange/broker margin are not modelled."
+}

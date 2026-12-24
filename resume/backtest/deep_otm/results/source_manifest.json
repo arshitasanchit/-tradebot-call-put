@@ -1,0 +1,187 @@
+{
+  "research_date": "2026-12-24",
+  "external_sources": [
+    {
+      "id": "expiry-lottery-option-buy",
+      "repo": "sachin80d/all-common-nifty-strategy-backtests",
+      "commit": "f604428801c86eeb5807e729c1ed82e035f24f4a",
+      "strategy_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/tree/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/expiry-lottery-option-buy",
+      "trade_log_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/expiry-lottery-option-buy/trade_logs/expiry_day_hero_zero_otm_buy_2021-10-01_2026-09-30.csv"
+    },
+    {
+      "id": "writer-flow-otm-buy",
+      "repo": "sachin80d/all-common-nifty-strategy-backtests",
+      "commit": "f604428801c86eeb5807e729c1ed82e035f24f4a",
+      "strategy_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/tree/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/writer-flow-otm-buy",
+      "trade_log_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/writer-flow-otm-buy/trade_logs/atm_option_writing_flow_ratio_bias_2021-10-01_2026-09-30.csv"
+    },
+    {
+      "id": "filtered-opening-range-option-buy",
+      "repo": "sachin80d/all-common-nifty-strategy-backtests",
+      "commit": "f604428801c86eeb5807e729c1ed82e035f24f4a",
+      "strategy_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/tree/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/filtered-opening-range-option-buy",
+      "trade_log_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/filtered-opening-range-option-buy/trade_logs/orb_option_buying_30min_filtered_2021-10-01_2026-09-30.csv"
+    },
+    {
+      "id": "swing-high-break-call",
+      "repo": "sachin80d/all-common-nifty-strategy-backtests",
+      "commit": "f604428801c86eeb5807e729c1ed82e035f24f4a",
+      "strategy_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/tree/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/swing-high-break-call",
+      "trade_log_url": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/blob/f604428801c86eeb5807e729c1ed82e035f24f4a/strategies/swing-high-break-call/trade_logs/swing_structure_breakout_call_buy_2021-10-01_2026-09-30.csv"
+    },
+    {
+      "id": "p123_options_backtesting",
+      "repo": "craigmediaservices/p123_options_backtesting",
+      "commit": "79a687c885aca61b7311fb84cd46f661c22db096",
+      "url": "https://github.com/craigmediaservices/p123_options_backtesting/tree/79a687c885aca61b7311fb84cd46f661c22db096"
+    },
+    {
+      "id": "bhairava-1dte-monday-555",
+      "repo": "ca-manmohan/bhairava-1dte-monday-555",
+      "commit": "4cb16121fcf9bd97007f493777b5392062a8d2fb",
+      "url": "https://github.com/ca-manmohan/bhairava-1dte-monday-555/tree/4cb16121fcf9bd97007f493777b5392062a8d2fb"
+    }
+  ],
+  "files": [
+    {
+      "path": "source/bhairava_README.md",
+      "bytes": 10155,
+      "sha256": "ff23e0015f6690c46945b1b05b5c036866c04e185426f829973d638bb03e1a0b"
+    },
+    {
+      "path": "source/bhairava_all_sessions_audit.csv",
+      "bytes": 8984,
+      "sha256": "e4ee3d10ada8dcf22a793825da73e3113be6bb876ed1e16e9dccf9d40eb501b0"
+    },
+    {
+      "path": "source/bhairava_engine.py",
+      "bytes": 6331,
+      "sha256": "881e2c803978a1342b31aba9e51d2f3e11be0ae1fce5fdf7cd60ae84cae58e97"
+    },
+    {
+      "path": "source/bhairava_non_traded_audit.csv",
+      "bytes": 2601,
+      "sha256": "6ccc743e2be147d45a1a5e5f0f5786bcd8cf0264f8b596c8cb4434ddf925db6f"
+    },
+    {
+      "path": "source/expiry-lottery-option-buy_backtest.py",
+      "bytes": 4442,
+      "sha256": "77817fecfb968a33468a7e44c180cfbc4114d16c53149ff2777be5c7817a229d"
+    },
+    {
+      "path": "source/expiry-lottery-option-buy_strategy_exact.json",
+      "bytes": 1796,
+      "sha256": "673b458be05b648cf5076202edf782af6278f4b96675319d26ff2106a9433808"
+    },
+    {
+      "path": "source/expiry_lottery.csv",
+      "bytes": 14323,
+      "sha256": "5413a30ece2346065d132d54fea925d280dc418d035f3a434e223fbbe1c312a0"
+    },
+    {
+      "path": "source/filtered-opening-range-option-buy_backtest.py",
+      "bytes": 9588,
+      "sha256": "e193cfe4ce72302a4a7dc870cdb774785e5f67fcac5b9da820811142bfe6321f"
+    },
+    {
+      "path": "source/filtered-opening-range-option-buy_strategy_exact.json",
+      "bytes": 3023,
+      "sha256": "93f1958bc5454801567007c3a815ef2c86591aacfde502153b72ccc93676e699"
+    },
+    {
+      "path": "source/filtered_orb.csv",
+      "bytes": 116804,
+      "sha256": "30eb78f4c0c600f8b30458bcf625dda167c5a73d51b8301fec24e0031c4b043d"
+    },
+    {
+      "path": "source/p123_aggregate_stats.csv",
+      "bytes": 1258,
+      "sha256": "89dcedb6c9cefd6eaaa46958add3d1b6c5cfdddf7b22f79aef967765a5219688"
+    },
+    {
+      "path": "source/p123_backtest_summary.csv",
+      "bytes": 50238,
+      "sha256": "7574676efa159d6b571c5306a768d40c4ffe440fd631901a0862846bca829242"
+    },
+    {
+      "path": "source/p123_cache/expirations.parquet",
+      "bytes": 19375,
+      "sha256": "558042141ee683e58a7047880dbca2369e5c32d4913ee565d77fa2c4bb3eccce"
+    },
+    {
+      "path": "source/p123_cache/quotes.parquet",
+      "bytes": 250375,
+      "sha256": "d3dbaab8b803e24fa0a43f4551e889389ac21bd1726e9b26dc52d0f83f6fb22d"
+    },
+    {
+      "path": "source/p123_cache/strikes.parquet",
+      "bytes": 54261,
+      "sha256": "391957f27b7892ea8f5eccde193aa7568a8207582773275ec872331006da348d"
+    },
+    {
+      "path": "source/p123_input_positions.csv",
+      "bytes": 26594,
+      "sha256": "70deb5f3fc93dcf4adbc6f1dc7cf936aa4d6aee583bf6ab7bc1f4991cb192e04"
+    },
+    {
+      "path": "source/p123_main.py",
+      "bytes": 9520,
+      "sha256": "b6f0e7bd2394c0b577eac541533aa427c65fe474f0e0b287518bf9d3da5c0f2b"
+    },
+    {
+      "path": "source/p123_metrics.py",
+      "bytes": 16098,
+      "sha256": "8d0503ca6f6032ecc85667864d4a56fa3f64cc447fc4a8f8a0d2365d42b675b5"
+    },
+    {
+      "path": "source/p123_reporter.py",
+      "bytes": 15595,
+      "sha256": "ccccb8c97aa8cbe5fd3b327ebda081b64521accf258ece7d5abacd505560a46b"
+    },
+    {
+      "path": "source/p123_requirements.txt",
+      "bytes": 155,
+      "sha256": "cc7ff3c4f7f2148ea9183ac4509e59f62bd87d149a69f17a87d949685f89e3aa"
+    },
+    {
+      "path": "source/p123_returns_timeseries.csv",
+      "bytes": 14932,
+      "sha256": "54df3ec9929d92640780b2710f408b2b450e88c76d791fff1c5ce65e3e0ea97d"
+    },
+    {
+      "path": "source/p123_skipped_positions.csv",
+      "bytes": 24273,
+      "sha256": "b19046998878616cd13621bb872843649ea43ef87c4b4864cc9fe0eb29bef4a8"
+    },
+    {
+      "path": "source/swing-high-break-call_backtest.py",
+      "bytes": 6610,
+      "sha256": "de1b8f60e8d4ac66c253c6027298b66321e451fd0f40fd749e92a13658ad25d2"
+    },
+    {
+      "path": "source/swing-high-break-call_strategy_exact.json",
+      "bytes": 1825,
+      "sha256": "7f90a7e512d5759b1dd1f82f36506d7ab1d57a63383ea73f8186cdd9c7cf3576"
+    },
+    {
+      "path": "source/swing_break_call.csv",
+      "bytes": 51867,
+      "sha256": "ba7ae83a38274decc5c178d5daacc56e435a0a82e1eeaa1a7394c14772869588"
+    },
+    {
+      "path": "source/writer-flow-otm-buy_backtest.py",
+      "bytes": 7301,
+      "sha256": "d6c92fdee4e349d099f6cd3bfcb92826640143699fde7f672f127f295d9cbf31"
+    },
+    {
+      "path": "source/writer-flow-otm-buy_strategy_exact.json",
+      "bytes": 2712,
+      "sha256": "56e6f748cd32483dde1314747b3cfab889268973b549e85492ed02e6de3c99a5"
+    },
+    {
+      "path": "source/writer_flow_otm.csv",
+      "bytes": 183261,
+      "sha256": "9f30e000af234558ba79dc61243f5b9429c6471c79908015bee89b757f142eaf"
+    }
+  ]
+}

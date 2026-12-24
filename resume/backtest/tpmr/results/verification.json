@@ -1,0 +1,278 @@
+{
+  "compact_trade_log_identical": true,
+  "summary_json_identical": true,
+  "compact_trade_log_sha256": "18ad904161116fc1503e96d35dbd6ee3751f9deaf3ba0085d00b1e7f89b97bbb",
+  "summary_sha256": "ae7327b477e581dd77ef2c634f9e486e3d29563f0284b37268de100d4e6620e1",
+  "regular_session_bars": 888302,
+  "analysis": {
+    "lot_size": 65,
+    "overall": {
+      "trades": 153,
+      "wins": 111,
+      "losses": 42,
+      "wr": 72.54901960784314,
+      "net_pts": 6059.72802,
+      "net_inr": 393882.32,
+      "mean_pts": 39.6061,
+      "median_pts": 80.927,
+      "worst_pts": -1120.0604,
+      "worst_inr": -72803.92,
+      "max_dd_pts": 1931.6973,
+      "max_dd_inr": 125560.32,
+      "profit_factor": 1.5692,
+      "exit_reasons": {
+        "TARGET: close > prev high": 150,
+        "TIME: held 10 days": 3
+      }
+    },
+    "year_wise": {
+      "2017": {
+        "trades": 11,
+        "wins": 7,
+        "losses": 4,
+        "wr": 63.63636363636363,
+        "net_pts": -317.10548,
+        "net_inr": -20611.86,
+        "mean_pts": -28.8278,
+        "median_pts": 47.8914,
+        "worst_pts": -281.5053,
+        "worst_inr": -18297.85,
+        "max_dd_pts": 770.2446,
+        "max_dd_inr": 50065.9,
+        "profit_factor": 0.6124,
+        "exit_reasons": {
+          "TARGET: close > prev high": 11
+        }
+      },
+      "2018": {
+        "trades": 18,
+        "wins": 11,
+        "losses": 7,
+        "wr": 61.111111111111114,
+        "net_pts": -132.09052,
+        "net_inr": -8585.88,
+        "mean_pts": -7.3384,
+        "median_pts": 39.977,
+        "worst_pts": -342.5492,
+        "worst_inr": -22265.7,
+        "max_dd_pts": 367.9962,
+        "max_dd_inr": 23919.75,
+        "profit_factor": 0.8663,
+        "exit_reasons": {
+          "TARGET: close > prev high": 18
+        }
+      },
+      "2019": {
+        "trades": 19,
+        "wins": 13,
+        "losses": 6,
+        "wr": 68.42105263157895,
+        "net_pts": 57.62092,
+        "net_inr": 3745.36,
+        "mean_pts": 3.0327,
+        "median_pts": 39.6166,
+        "worst_pts": -503.2547,
+        "worst_inr": -32711.56,
+        "max_dd_pts": 525.2523,
+        "max_dd_inr": 34141.4,
+        "profit_factor": 1.056,
+        "exit_reasons": {
+          "TARGET: close > prev high": 18,
+          "TIME: held 10 days": 1
+        }
+      },
+      "2020": {
+        "trades": 11,
+        "wins": 11,
+        "losses": 0,
+        "wr": 100.0,
+        "net_pts": 1579.50452,
+        "net_inr": 102667.79,
+        "mean_pts": 143.5913,
+        "median_pts": 158.4959,
+        "worst_pts": 0.9623,
+        "worst_inr": 62.55,
+        "max_dd_pts": 0.0,
+        "max_dd_inr": 0.0,
+        "profit_factor": null,
+        "exit_reasons": {
+          "TARGET: close > prev high": 11
+        }
+      },
+      "2021": {
+        "trades": 18,
+        "wins": 14,
+        "losses": 4,
+        "wr": 77.77777777777777,
+        "net_pts": 1727.54198,
+        "net_inr": 112290.23,
+        "mean_pts": 95.9746,
+        "median_pts": 140.4546,
+        "worst_pts": -811.8406,
+        "worst_inr": -52769.64,
+        "max_dd_pts": 1055.9643,
+        "max_dd_inr": 68637.68,
+        "profit_factor": 2.4953,
+        "exit_reasons": {
+          "TARGET: close > prev high": 17,
+          "TIME: held 10 days": 1
+        }
+      },
+      "2022": {
+        "trades": 15,
+        "wins": 9,
+        "losses": 6,
+        "wr": 60.0,
+        "net_pts": -229.15824,
+        "net_inr": -14895.29,
+        "mean_pts": -15.2772,
+        "median_pts": 35.3322,
+        "worst_pts": -505.6569,
+        "worst_inr": -32867.7,
+        "max_dd_pts": 673.3065,
+        "max_dd_inr": 43764.92,
+        "profit_factor": 0.8166,
+        "exit_reasons": {
+          "TARGET: close > prev high": 15
+        }
+      },
+      "2023": {
+        "trades": 16,
+        "wins": 13,
+        "losses": 3,
+        "wr": 81.25,
+        "net_pts": 475.095,
+        "net_inr": 30881.18,
+        "mean_pts": 29.6934,
+        "median_pts": 89.2387,
+        "worst_pts": -626.6658,
+        "worst_inr": -40733.28,
+        "max_dd_pts": 1040.9668,
+        "max_dd_inr": 67662.84,
+        "profit_factor": 1.4324,
+        "exit_reasons": {
+          "TARGET: close > prev high": 16
+        }
+      },
+      "2024": {
+        "trades": 20,
+        "wins": 16,
+        "losses": 4,
+        "wr": 80.0,
+        "net_pts": 2194.22872,
+        "net_inr": 142624.87,
+        "mean_pts": 109.7114,
+        "median_pts": 211.8431,
+        "worst_pts": -1042.7673,
+        "worst_inr": -67779.87,
+        "max_dd_pts": 1042.7673,
+        "max_dd_inr": 67779.87,
+        "profit_factor": 2.1667,
+        "exit_reasons": {
+          "TARGET: close > prev high": 20
+        }
+      },
+      "2025": {
+        "trades": 18,
+        "wins": 13,
+        "losses": 5,
+        "wr": 72.22222222222223,
+        "net_pts": 810.28182,
+        "net_inr": 52668.32,
+        "mean_pts": 45.0157,
+        "median_pts": 111.2505,
+        "worst_pts": -1120.0604,
+        "worst_inr": -72803.92,
+        "max_dd_pts": 1120.0604,
+        "max_dd_inr": 72803.92,
+        "profit_factor": 1.4817,
+        "exit_reasons": {
+          "TARGET: close > prev high": 18
+        }
+      },
+      "2026": {
+        "trades": 7,
+        "wins": 4,
+        "losses": 3,
+        "wr": 57.142857142857146,
+        "net_pts": -106.1907,
+        "net_inr": -6902.4,
+        "mean_pts": -15.1701,
+        "median_pts": 71.9158,
+        "worst_pts": -306.8854,
+        "worst_inr": -19947.55,
+        "max_dd_pts": 306.8854,
+        "max_dd_inr": 19947.55,
+        "profit_factor": 0.8572,
+        "exit_reasons": {
+          "TARGET: close > prev high": 6,
+          "TIME: held 10 days": 1
+        }
+      }
+    },
+    "year_wise_drawdown_convention": "Cumulative net P&L reset at the start of each entry year; initial equity peak is zero",
+    "in_sample_2017_2022": {
+      "trades": 92,
+      "wins": 65,
+      "losses": 27,
+      "wr": 70.65217391304348,
+      "net_pts": 2686.31318,
+      "net_inr": 174610.36,
+      "mean_pts": 29.1991,
+      "median_pts": 64.2291,
+      "worst_pts": -811.8406,
+      "worst_inr": -52769.64,
+      "max_dd_pts": 1729.2708,
+      "max_dd_inr": 112402.6,
+      "profit_factor": 1.5127,
+      "exit_reasons": {
+        "TARGET: close > prev high": 90,
+        "TIME: held 10 days": 2
+      }
+    },
+    "out_of_sample_2023_plus": {
+      "trades": 61,
+      "wins": 46,
+      "losses": 15,
+      "wr": 75.40983606557377,
+      "net_pts": 3373.41484,
+      "net_inr": 219271.96,
+      "mean_pts": 55.3019,
+      "median_pts": 112.2472,
+      "worst_pts": -1120.0604,
+      "worst_inr": -72803.92,
+      "max_dd_pts": 1931.6973,
+      "max_dd_inr": 125560.32,
+      "profit_factor": 1.6241,
+      "exit_reasons": {
+        "TARGET: close > prev high": 60,
+        "TIME: held 10 days": 1
+      }
+    },
+    "original_log": {
+      "trades": 153,
+      "wins": 111,
+      "losses": 42,
+      "wr": 72.54901960784314,
+      "net_pts": 6059.72802,
+      "net_inr": 393882.32,
+      "mean_pts": 39.6061,
+      "median_pts": 80.927,
+      "worst_pts": -1120.0604,
+      "worst_inr": -72803.92,
+      "max_dd_pts": 1931.6973,
+      "max_dd_inr": 125560.32,
+      "profit_factor": 1.5692,
+      "exit_reasons": {
+        "TARGET: close > prev high": 150,
+        "TIME: held 10 days": 3
+      }
+    },
+    "risk_capital": {
+      "max_drawdown_inr_per_lot": 125560.32,
+      "two_times_max_drawdown_inr_per_lot": 251120.65,
+      "source_capital_per_trade": 100000.0,
+      "note": "Source research recommends at least 2x approximate max drawdown per lot; exchange/broker margin and loss buffer are additional and are not supplied by the source"
+    }
+  }
+}
