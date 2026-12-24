@@ -11,4 +11,8 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 
 ## Rule
 
-Har naye session/milestone ke liye `memory/YYYY-MM-DD/<slug>.md` banao aur is index me link add karo. Har milestone ke baad entry update + repo commit.
+- **Har chat message process hote hi current memory log + is index update karo.**
+- **Active work ke during bhi approx 1 minute ke short interval par update karo.**
+- Resume-point change par `STATE.json`, `CHECKPOINT.md`, `RESTORE.md` bhi saath update karo.
+- Har milestone/session-end par turant repo commit/push/PR update; session end chahe adhoora ho to `[mid-round] WIP`.
+- Naye session ke liye `memory/YYYY-MM-DD/<slug>.md` banao aur is index me link add karo.

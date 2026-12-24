@@ -83,14 +83,17 @@ Har session-start aur round-close par 5-sawaal sweep:
 
 Teesra state nahi: ya repo-durable, ya ledger me. Secret scan har commit se pehle.
 
-## 8. MEMORY FOLDER RULE
+## 8. MEMORY FOLDER RULE — CONTINUOUS UPDATE
 
 Har cheez jo hum kar rahe hain `memory/` folder me log hogi:
 
 - `memory/README.md` = index.
 - `memory/YYYY-MM-DD/<slug>.md` = har session/milestone ka detailed log.
+- **Har chat message process hote hi current memory log + index update karo.**
+- **Active work ke during bhi approx 1 minute ke short interval par memory update karo**, kyunki session kabhi bhi discontinue ho sakta hai.
+- Jab resume-point change ho to `STATE.json`, `CHECKPOINT.md`, `RESTORE.md` bhi saath update karo — gaps har jagah update.
+- Har milestone ke baad entry update + repo commit/push/PR update turant. Session end chahe adhoora ho to `[mid-round] WIP` + exact resume-point.
 - Naya session pehle memory index padhega → pta chalega kya kiya tha, kya pending hai.
-- Har milestone ke baad memory entry update + repo commit.
 
 ## 9. GIT DELIVERY RULE
 

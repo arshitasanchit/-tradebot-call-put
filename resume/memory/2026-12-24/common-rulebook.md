@@ -10,6 +10,7 @@
 6. Storage layers: REPO (`AGENTS.md`, `CHECKPOINT.md`, `RESTORE.md`, `JOURNEY.md`, `harness/data/`), `STATE.json`, `/tmp` scratch.
 7. MID-ROUND BACKUP 4 triggers + `[mid-round]` commits.
 8. ZERO-LOSS IMPORT 5-sawaal sweep + `RESTORE.md` UNIMPORTABLE LEDGER.
+9. CONTINUOUS MEMORY UPDATE: har chat message process hote hi + active work ke ~1 minute interval par `memory/` update; resume-point change par `STATE.json`/`CHECKPOINT.md`/`RESTORE.md` saath update; session-end par turant durable commit.
 
 ## Files banaye
 

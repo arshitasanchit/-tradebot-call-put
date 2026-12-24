@@ -7,5 +7,6 @@
   "pending_user": "Review the rulebook and the draft PRs; approve any merge",
   "data_status": "2020-2024 results and compact settlements committed; raw NIFTY remains in arshitasanchit/-tradebot-call-put; 2025 Dhan data pending",
   "rulebook": "AGENTS.md",
-  "memory_index": "memory/README.md"
+  "memory_index": "memory/README.md",
+  "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end."
 }
