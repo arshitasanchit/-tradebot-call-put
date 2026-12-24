@@ -5,7 +5,7 @@ import csv
 import html
 import json
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Sequence
@@ -26,7 +26,9 @@ class CandleConfluenceConfig:
     min_aligned_indicators: int = 5
     forward_bars: int = 3
     cost_bps_per_side: float = 0.0
-    break_even_component: bool = False
+    win_rate_component: bool = False
+    win_rate_lookback: int = 100
+    win_rate_threshold_pct: float = 90.0
     break_even_exit: bool = False
 
     def __post_init__(self) -> None:
@@ -38,6 +40,7 @@ class CandleConfluenceConfig:
             "level_lookback",
             "atr_period",
             "forward_bars",
+            "win_rate_lookback",
         ):
             value = getattr(self, name)
             if isinstance(value, bool) or not isinstance(value, int) or value < 1:
@@ -56,18 +59,28 @@ class CandleConfluenceConfig:
             raise ValueError("min_aligned_indicators must be an integer between 1 and 6")
         if not math.isfinite(self.cost_bps_per_side) or self.cost_bps_per_side < 0:
             raise ValueError("cost_bps_per_side must be finite and non-negative")
-        if not isinstance(self.break_even_component, bool):
-            raise ValueError("break_even_component must be boolean")
-        if not self.break_even_component and self.min_aligned_indicators > 5:
-            raise ValueError("min_aligned_indicators=6 requires break_even_component")
+        if not isinstance(self.win_rate_component, bool):
+            raise ValueError("win_rate_component must be boolean")
+        if not self.win_rate_component and self.min_aligned_indicators > 5:
+            raise ValueError("min_aligned_indicators=6 requires win_rate_component")
         if not isinstance(self.break_even_exit, bool):
             raise ValueError("break_even_exit must be boolean")
-        if (self.break_even_component or self.break_even_exit) and 2 * self.cost_bps_per_side / 10000 >= 1:
-            raise ValueError("break-even features require round-trip cost below 100%")
+        if not math.isfinite(self.win_rate_threshold_pct) or not 0 <= self.win_rate_threshold_pct <= 100:
+            raise ValueError("win_rate_threshold_pct must be between 0 and 100")
+        if self.break_even_exit and 2 * self.cost_bps_per_side / 10000 >= 1:
+            raise ValueError("break-even exit requires round-trip cost below 100%")
 
 
 def _clamp(value: float, minimum: float = -1.0, maximum: float = 1.0) -> float:
     return max(minimum, min(maximum, value))
+
+
+def _overpower_label(edge_proxy: float, threshold: float) -> str:
+    if edge_proxy > 0 and edge_proxy >= threshold:
+        return "green"
+    if edge_proxy < 0 and -edge_proxy >= threshold:
+        return "red"
+    return "neutral"
 
 
 def _utc(value: datetime) -> datetime:
@@ -149,10 +162,12 @@ def _base_record(bar: Bar) -> dict:
         "candle_score": None,
         "volume_score": None,
         "edge_proxy": None,
-        "break_even_score": None,
-        "break_even_price": None,
-        "break_even_confirmed": False,
-        "break_even_basis": None,
+        "win_rate_score": None,
+        "win_rate_pct": None,
+        "win_rate_samples": 0,
+        "win_rate_active": False,
+        "win_rate_threshold_pct": None,
+        "win_rate_basis": None,
         "red_overpower": None,
         "green_overpower": None,
         "overpower": "neutral",
@@ -177,6 +192,7 @@ def _features_at(
     fast_ema: Sequence[float | None],
     slow_ema: Sequence[float | None],
     atr_series: Sequence[float | None],
+    win_rate_values: Sequence[dict | None] | None = None,
 ) -> dict:
     bar = bars[index]
     warmup = max(
@@ -188,6 +204,11 @@ def _features_at(
     )
     if index + 1 < warmup:
         return _not_ready(bar, "warmup")
+    win_rate = win_rate_values[index] if win_rate_values is not None else None
+    if config.win_rate_component and (
+        win_rate is None or win_rate.get("samples", 0) < config.win_rate_lookback
+    ):
+        return _not_ready(bar, "win_rate_warmup")
     atr = atr_series[index]
     if atr is None or atr <= 0:
         return _not_ready(bar, "atr_unavailable")
@@ -223,22 +244,18 @@ def _features_at(
     midpoint = (support + resistance) / 2
     half_range = (resistance - support) / 2
     level_score = _clamp((bar.close - midpoint) / half_range)
-    break_even_score = None
-    break_even_price = None
-    break_even_confirmed = False
-    break_even_basis = None
-    if config.break_even_component:
-        round_trip_cost = 2 * config.cost_bps_per_side / 10000.0
-        direction = 1 if bar.close >= bar.open else -1
-        break_even_price = bar.open * (1 + direction * round_trip_cost)
-        break_even_basis = "current_bar_open_cost_adjusted_proxy"
-        if bar.close == bar.open:
-            break_even_score = 0.0
-        elif direction == 1:
-            break_even_score = _clamp((bar.high - break_even_price) / atr, 0.0, 1.0)
-        else:
-            break_even_score = -_clamp((break_even_price - bar.low) / atr, 0.0, 1.0)
-        break_even_confirmed = break_even_score != 0
+    win_rate_score = None
+    win_rate_pct = None
+    win_rate_samples = 0
+    win_rate_active = False
+    win_rate_threshold_pct = None
+    win_rate_basis = None
+    if config.win_rate_component:
+        win_rate_pct = float(win_rate["win_rate_pct"])
+        win_rate_samples = int(win_rate["samples"])
+        win_rate_active = win_rate_pct > config.win_rate_threshold_pct
+        win_rate_threshold_pct = config.win_rate_threshold_pct
+        win_rate_basis = "prior_closed_forward_baseline_trades"
     components = {
         "candle": candle_score,
         "volume": volume_score,
@@ -246,17 +263,18 @@ def _features_at(
         "trend": trend_score,
         "level": level_score,
     }
-    if config.break_even_component:
-        components["break_even"] = break_even_score
+    if config.win_rate_component:
+        base_edge_proxy = sum(components.values()) / len(components)
+        base_overpower = _overpower_label(base_edge_proxy, config.min_edge_proxy)
+        if win_rate_active and base_overpower != "neutral":
+            win_rate_score = 1.0 if base_overpower == "green" else -1.0
+        else:
+            win_rate_score = 0.0
+        components["win_rate"] = win_rate_score
     edge_proxy = sum(components.values()) / len(components)
     green_overpower = max(0.0, edge_proxy)
     red_overpower = max(0.0, -edge_proxy)
-    if edge_proxy > 0 and edge_proxy >= config.min_edge_proxy:
-        overpower = "green"
-    elif edge_proxy < 0 and -edge_proxy >= config.min_edge_proxy:
-        overpower = "red"
-    else:
-        overpower = "neutral"
+    overpower = _overpower_label(edge_proxy, config.min_edge_proxy)
     aligned_indicators = [
         name
         for name, score in components.items()
@@ -264,9 +282,12 @@ def _features_at(
     ]
     aligned_count = len(aligned_indicators)
     all_aligned = overpower != "neutral" and aligned_count == len(components)
+    win_rate_allowed = not config.win_rate_component or win_rate_active
     signal = (
         overpower
-        if overpower != "neutral" and aligned_count >= config.min_aligned_indicators
+        if overpower != "neutral"
+        and aligned_count >= config.min_aligned_indicators
+        and win_rate_allowed
         else None
     )
     record = _base_record(bar)
@@ -287,10 +308,12 @@ def _features_at(
             "candle_score": candle_score,
             "volume_score": volume_score,
             "edge_proxy": edge_proxy,
-            "break_even_score": break_even_score,
-            "break_even_price": break_even_price,
-            "break_even_confirmed": break_even_confirmed,
-            "break_even_basis": break_even_basis,
+            "win_rate_score": win_rate_score,
+            "win_rate_pct": win_rate_pct,
+            "win_rate_samples": win_rate_samples,
+            "win_rate_active": win_rate_active,
+            "win_rate_threshold_pct": win_rate_threshold_pct,
+            "win_rate_basis": win_rate_basis,
             "red_overpower": red_overpower,
             "green_overpower": green_overpower,
             "overpower": overpower,
@@ -304,27 +327,67 @@ def _features_at(
     return record
 
 
+def _baseline_win_rate_values(
+    bars: Sequence[Bar], config: CandleConfluenceConfig
+) -> list[dict | None]:
+    baseline_config = replace(
+        config,
+        win_rate_component=False,
+        min_aligned_indicators=5,
+        break_even_exit=False,
+    )
+    baseline_candles = candle_confluence_series(bars, baseline_config)
+    baseline = _backtest_with_candles(bars, baseline_config, baseline_candles)
+    ordered = sorted(
+        baseline["trade_records"],
+        key=lambda trade: (trade["exit_index"], trade["entry_index"]),
+    )
+    values: list[dict | None] = [None] * len(bars)
+    eligible: list[dict] = []
+    cursor = 0
+    for index in range(len(bars)):
+        while cursor < len(ordered) and ordered[cursor]["exit_index"] <= index:
+            eligible.append(ordered[cursor])
+            cursor += 1
+        if len(eligible) >= config.win_rate_lookback:
+            window = eligible[-config.win_rate_lookback :]
+            wins = sum(trade["net_return_pct"] > 0 for trade in window)
+            values[index] = {
+                "win_rate_pct": wins / len(window) * 100,
+                "samples": len(window),
+            }
+    return values
+
+
 def candle_confluence_series(
-    bars: Sequence[Bar], config: CandleConfluenceConfig | None = None
+    bars: Sequence[Bar],
+    config: CandleConfluenceConfig | None = None,
+    win_rate_values: Sequence[dict | None] | None = None,
 ) -> list[dict]:
     config = config or CandleConfluenceConfig()
     _validate_bars(bars)
+    if config.win_rate_component and win_rate_values is None:
+        win_rate_values = _baseline_win_rate_values(bars, config)
+    if win_rate_values is not None and len(win_rate_values) != len(bars):
+        raise ValueError("win_rate_values must match bars length")
     closes = [bar.close for bar in bars]
     fast_ema = ema(closes, config.trend_fast_period)
     slow_ema = ema(closes, config.trend_slow_period)
     atr_series = _atr_series(bars, config.atr_period)
     return [
-        _features_at(bars, index, config, fast_ema, slow_ema, atr_series)
+        _features_at(bars, index, config, fast_ema, slow_ema, atr_series, win_rate_values)
         for index in range(len(bars))
     ]
 
 
 def candle_confluence_features(
-    bars: Sequence[Bar], config: CandleConfluenceConfig | None = None
+    bars: Sequence[Bar],
+    config: CandleConfluenceConfig | None = None,
+    win_rate_values: Sequence[dict | None] | None = None,
 ) -> dict:
     if not bars:
         raise ValueError("at least one bar is required")
-    return candle_confluence_series(bars, config)[-1]
+    return candle_confluence_series(bars, config, win_rate_values)[-1]
 
 
 def _find_break_even_exit(
@@ -351,11 +414,9 @@ def _find_break_even_exit(
     return None
 
 
-def backtest_candle_confluence(
-    bars: Sequence[Bar], config: CandleConfluenceConfig | None = None
+def _backtest_with_candles(
+    bars: Sequence[Bar], config: CandleConfluenceConfig, candles: Sequence[dict]
 ) -> dict:
-    config = config or CandleConfluenceConfig()
-    candles = candle_confluence_series(bars, config)
     trades = []
     signals = 0
     next_allowed = 0
@@ -412,6 +473,9 @@ def backtest_candle_confluence(
                 "exit_price_basis": exit_price_basis,
                 "direction": "green" if direction == 1 else "red",
                 "edge_proxy": candle["edge_proxy"],
+                "win_rate_pct": candle.get("win_rate_pct"),
+                "win_rate_samples": candle.get("win_rate_samples", 0),
+                "win_rate_active": candle.get("win_rate_active", False),
                 "gross_return_pct": gross_return * 100,
                 "net_return_pct": net_return * 100,
                 "round_trip_cost_bps": 2 * config.cost_bps_per_side,
@@ -453,7 +517,14 @@ def backtest_candle_confluence(
         "cost_bps_per_side": config.cost_bps_per_side,
         "round_trip_cost_bps": 2 * config.cost_bps_per_side,
         "forward_bars": config.forward_bars,
-        "break_even_component_enabled": config.break_even_component,
+        "win_rate_component_enabled": config.win_rate_component,
+        "win_rate_lookback": config.win_rate_lookback,
+        "win_rate_threshold_pct": config.win_rate_threshold_pct,
+        "win_rate_basis": (
+            f"prior_{config.win_rate_lookback}_closed_forward_baseline_trades"
+            if config.win_rate_component
+            else None
+        ),
         "break_even_exit_enabled": config.break_even_exit,
         "break_even_exits": break_even_exits,
         "break_even_trades": break_even_trades,
@@ -463,6 +534,16 @@ def backtest_candle_confluence(
         "exit_rule": "scheduled close of entry bar + forward_bars - 1; optional earlier break-even touch",
         "trade_records": trades,
     }
+
+
+def backtest_candle_confluence(
+    bars: Sequence[Bar],
+    config: CandleConfluenceConfig | None = None,
+    win_rate_values: Sequence[dict | None] | None = None,
+) -> dict:
+    config = config or CandleConfluenceConfig()
+    candles = candle_confluence_series(bars, config, win_rate_values)
+    return _backtest_with_candles(bars, config, candles)
 
 
 def render_confluence_svg(candles: Sequence[dict], max_candles: int = 80) -> str:
@@ -573,7 +654,9 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("--min-edge-proxy", type=float, default=0.35)
     parser.add_argument("--min-aligned-indicators", type=int, default=5)
     parser.add_argument("--cost-bps-per-side", type=float, default=0.0)
-    parser.add_argument("--break-even-component", action="store_true")
+    parser.add_argument("--win-rate-component", action="store_true")
+    parser.add_argument("--win-rate-lookback", type=int, default=100)
+    parser.add_argument("--win-rate-threshold-pct", type=float, default=90.0)
     parser.add_argument("--break-even-exit", action="store_true")
     args = parser.parse_args(argv)
     config = CandleConfluenceConfig(
@@ -581,12 +664,14 @@ def main(argv: Sequence[str] | None = None) -> None:
         min_edge_proxy=args.min_edge_proxy,
         min_aligned_indicators=args.min_aligned_indicators,
         cost_bps_per_side=args.cost_bps_per_side,
-        break_even_component=args.break_even_component,
+        win_rate_component=args.win_rate_component,
+        win_rate_lookback=args.win_rate_lookback,
+        win_rate_threshold_pct=args.win_rate_threshold_pct,
         break_even_exit=args.break_even_exit,
     )
     bars = load_bars_csv(args.csv)
     candles = candle_confluence_series(bars, config)
-    result = backtest_candle_confluence(bars, config)
+    result = _backtest_with_candles(bars, config, candles)
     payload = {
         "metadata": {
             "data_basis": "OHLCV_proxy",

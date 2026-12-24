@@ -118,33 +118,74 @@ class CandleConfluenceTests(unittest.TestCase):
         for previous, current in zip(result["trade_records"], result["trade_records"][1:]):
             self.assertGreaterEqual(current["signal_index"], previous["exit_index"])
 
-    def test_break_even_component_is_sixth_causal_component(self):
+    def test_win_rate_component_is_sixth_causal_component(self):
         for direction in (1, -1):
-            bars = make_bars(direction)
+            bars = make_bars(direction, count=90)
             config = make_config(
-                cost_bps_per_side=1,
-                break_even_component=True,
+                win_rate_component=True,
+                win_rate_lookback=20,
                 min_aligned_indicators=6,
             )
             full = candle_confluence_series(bars, config)
             prefix = candle_confluence_series(bars[:6], config)
             self.assertEqual(full[:6], prefix)
             latest = full[-1]
-            self.assertIn("break_even", latest["components"])
+            self.assertEqual(latest["status"], "ready")
+            self.assertIn("win_rate", latest["components"])
+            self.assertEqual(latest["win_rate_samples"], 20)
+            self.assertGreater(latest["win_rate_pct"], 90)
+            self.assertTrue(latest["win_rate_active"])
             self.assertEqual(latest["aligned_count"], 6)
-            self.assertEqual(latest["break_even_basis"], "current_bar_open_cost_adjusted_proxy")
-            self.assertGreater(latest["break_even_score"] * direction, 0)
-            expected_price = bars[-1].open * (1 + direction * 0.0002)
-            self.assertAlmostEqual(latest["break_even_price"], expected_price)
+            self.assertEqual(latest["win_rate_basis"], "prior_closed_forward_baseline_trades")
+            self.assertGreater(latest["win_rate_score"] * direction, 0)
+
+    def test_win_rate_component_requires_history_and_strict_threshold(self):
+        short_bars = make_bars(count=40)
+        short_config = make_config(
+            win_rate_component=True,
+            win_rate_lookback=100,
+            min_aligned_indicators=6,
+        )
+        short_records = candle_confluence_series(short_bars, short_config)
+        self.assertTrue(any(record["reason"] == "win_rate_warmup" for record in short_records))
+        self.assertTrue(all(record["signal"] is None for record in short_records))
+
+        bars = make_bars(count=90)
+        config = make_config(
+            win_rate_component=True,
+            win_rate_lookback=20,
+            win_rate_threshold_pct=100,
+            min_aligned_indicators=6,
+        )
+        records = candle_confluence_series(bars, config)
+        ready = [record for record in records if record["status"] == "ready"]
+        self.assertTrue(ready)
+        self.assertTrue(all(not record["win_rate_active"] for record in ready))
+        self.assertEqual(backtest_candle_confluence(bars, config)["trades"], 0)
+
+    def test_external_win_rate_values_are_causal_and_length_checked(self):
+        bars = make_bars(count=90)
+        config = make_config(
+            win_rate_component=True,
+            win_rate_lookback=20,
+            min_aligned_indicators=6,
+        )
+        values = [None] * len(bars)
+        for index in range(20, len(bars)):
+            values[index] = {"win_rate_pct": 100, "samples": 20}
+        records = candle_confluence_series(bars, config, values)
+        self.assertEqual(records[19]["reason"], "win_rate_warmup")
+        self.assertEqual(records[20]["win_rate_pct"], 100)
+        self.assertTrue(records[20]["win_rate_active"])
+        with self.assertRaises(ValueError):
+            candle_confluence_series(bars, config, values[:-1])
 
     def test_break_even_price_and_exit_are_directional(self):
         for direction in (1, -1):
             bars = make_bars(direction)
             config = make_config(
                 cost_bps_per_side=1,
-                break_even_component=True,
                 break_even_exit=True,
-                min_aligned_indicators=6,
             )
             result = backtest_candle_confluence(bars, config)
             first = result["trade_records"][0]
@@ -158,9 +199,7 @@ class CandleConfluenceTests(unittest.TestCase):
     def test_zero_cost_break_even_does_not_exit_on_entry_bar(self):
         config = make_config(
             cost_bps_per_side=0,
-            break_even_component=True,
             break_even_exit=True,
-            min_aligned_indicators=6,
         )
         first = backtest_candle_confluence(make_bars(), config)["trade_records"][0]
         self.assertEqual(first["break_even_price"], first["entry_price"])
@@ -188,7 +227,7 @@ class CandleConfluenceTests(unittest.TestCase):
                 load_bars_csv(path)
 
     def test_svg_and_standalone_cli_write_json_and_transparent_overlay(self):
-        bars = make_bars(count=40)
+        bars = make_bars(count=200)
         records = candle_confluence_series(bars, make_config())
         svg = render_confluence_svg(records)
         self.assertIn("<svg", svg)
@@ -215,7 +254,9 @@ class CandleConfluenceTests(unittest.TestCase):
                         "0.1",
                         "--cost-bps-per-side",
                         "1",
-                        "--break-even-component",
+                        "--win-rate-component",
+                        "--win-rate-lookback",
+                        "20",
                         "--break-even-exit",
                         "--min-aligned-indicators",
                         "6",
@@ -226,10 +267,12 @@ class CandleConfluenceTests(unittest.TestCase):
             self.assertFalse(payload["metadata"]["order_flow_genuine"])
             self.assertEqual(payload["backtest"]["forward_bars"], 2)
             self.assertEqual(payload["backtest"]["round_trip_cost_bps"], 2)
-            self.assertTrue(payload["backtest"]["break_even_component_enabled"])
+            self.assertTrue(payload["backtest"]["win_rate_component_enabled"])
+            self.assertEqual(payload["backtest"]["win_rate_lookback"], 20)
+            self.assertEqual(payload["backtest"]["win_rate_threshold_pct"], 90)
             self.assertTrue(payload["backtest"]["break_even_exit_enabled"])
             self.assertGreater(payload["backtest"]["break_even_exits"], 0)
-            self.assertIsNotNone(payload["candles"][-1]["break_even_score"])
+            self.assertIsNotNone(payload["candles"][-1]["win_rate_score"])
             self.assertIn("fill-opacity", svg_path.read_text())
 
 
