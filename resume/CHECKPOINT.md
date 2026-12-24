@@ -23,6 +23,16 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Last-30 holdout (2026-01-27..2026-12-01): rupee **86.67% WR, net +₹5,366.92**; train 93.11% WR. Regime-dependent result; live edge prove nahi.
 - Full scripts/results: `backtest/options_lab/`; detailed table: `backtest/options_lab/RESULTS.md`.
 
+## 2026-12-24 — Candidate #2 expiry-morning-range-condor independent backtest
+
+- Source rules aur original 107-trade log inspect kiye; independent runner banaya with exact range/PCR/leg/target/time-exit/cost logic.
+- Coverage: **261 candidate sessions; 157 Kaggle / 92 HF / 12 missing source files**. Eight 2024 Nov–Dec HF files extracted from existing part_010; four additional HF files downloaded with SHA256 verification.
+- HF OI zero-filled samples ko donon variants mein preserve kiya: raw literal result **69 trades / 79.71% WR / +₹16,872.41**; disclosed forward-filled result **96 trades / 81.25% WR / +₹28,431.88, max DD ₹7,578.92**.
+- Common-date comparison (**95 dates**): independent **82.11% WR / +₹29,124.14** versus original **82.11% WR / +₹28,911.38**; difference **+₹212.76**.
+- 12 original dates not reproduced: two PCR-borderline dates and ten missing/incomplete options sessions; one extra independent date `2021-11-25` retained and documented.
+- Verification: refactor rerun identical; `backtest/expiry_condor/aggregate_results.py` recomputation **PASS**.
+- Full scripts/results/coverage: `backtest/expiry_condor/`; memory log: `memory/2026-12-24/expiry-condor-backtest.md`.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

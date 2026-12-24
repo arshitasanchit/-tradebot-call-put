@@ -1,0 +1,55 @@
+{
+  "strategy": "expiry-morning-range-condor",
+  "source_repository": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/tree/main/strategies/expiry-morning-range-condor",
+  "period": {
+    "start": "2021-10-01",
+    "end": "2026-09-30"
+  },
+  "rules": {
+    "range_minutes": 30,
+    "entry_time_ist": "09:45",
+    "range_window_ist": "09:15 <= bar < 09:45",
+    "previous_day_open_filter": "previous spot low <= current first spot open <= previous spot high",
+    "pcr_window": "latest option OI bar before 09:45",
+    "pcr_min": 0.7,
+    "pcr_max": 1.4,
+    "buffer_points": 50,
+    "wing_points": 100,
+    "strike_rounding": "Python round(high/50)*50 + 50 and Python round(low/50)*50 - 50",
+    "legs": [
+      {"name": "SC", "offset": 0, "right": "CE", "sign": -1},
+      {"name": "LC", "offset": 100, "right": "CE", "sign": 1},
+      {"name": "SP", "offset": 0, "right": "PE", "sign": -1},
+      {"name": "LP", "offset": -100, "right": "PE", "sign": 1}
+    ],
+    "entry_price": "first available option bar open at or after 09:45; missing any leg skips session",
+    "credit_filter": "SC + SP - LC - LP > 0",
+    "target": "60% of entry credit captured; target position value = 0.4 * credit",
+    "stop_loss": false,
+    "time_exit_ist": "14:30",
+    "lot_mode": "fixed",
+    "quantity": 65,
+    "orders": 8
+  },
+  "cost_model": {
+    "brokerage_per_order": 20.0,
+    "gst_on_brokerage": 0.18,
+    "slippage_per_fill": 1.62,
+    "slippage_reference_lot": 66.6,
+    "stt_sell_option_rates": [
+      {"rate": 0.0005, "before": "2023-04-01"},
+      {"rate": 0.000625, "from": "2023-04-01", "before": "2024-10-01"},
+      {"rate": 0.001, "from": "2024-10-01", "before": "2026-04-01"},
+      {"rate": 0.0015, "from": "2026-04-01"}
+    ],
+    "exchange_option_rates": [
+      {"rate": 0.000535, "before": "2024-10-01"},
+      {"rate": 0.0003553, "from": "2024-10-01"}
+    ],
+    "sebi_rate": 0.000001,
+    "stamp_buy_option_rate": 0.00003,
+    "gst_on_exchange_and_sebi": 0.18
+  },
+  "capital_note": "strategy.json lists approximate hedged margin per_lot=65000; it was not used in the original P&L calculation and the original log margin field is constant 65000.",
+  "data_treatment": "Kaggle OI is used as stored. HF zero OI samples are preserved in the raw variant; the forward-filled variant carries the last observed nonzero OI per contract forward. Partial Dhan rolling chains were not used for condor PCR."
+}

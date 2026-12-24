@@ -28,3 +28,11 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - **2017–2026 index points: 369 trades, 92.95% WR, net +1,607.87 points**.
 - Last-30 rupee holdout: **86.67% WR, net +₹5,366.92**; 2022 net negative aur 2026 holdout degraded = regime-dependent.
 - Detailed results: `backtest/options_lab/RESULTS.md`.
+
+## Candidate #2 expiry-morning-range-condor (2026-12-24)
+
+- Original log: **107 trades, 81.31% WR, net +₹30,725.91, max DD ₹7,570.49**.
+- Independent HF-OI-forward-filled covered result: **96 trades, 81.25% WR, net +₹28,431.88, max DD ₹7,578.92**.
+- Common 95 dates: **82.11% WR** on both sides; independent **+₹29,124.14** versus original **+₹28,911.38**.
+- Raw-OI sensitivity: **69 trades, 79.71% WR, +₹16,872.41**. Missing/incomplete sessions and HF OI cleaning prevent a claim of exact full-period reproduction or live edge.
+- Detailed results and data gaps: `backtest/expiry_condor/RESULTS.md` and `backtest/expiry_condor/results/data_coverage.json`.

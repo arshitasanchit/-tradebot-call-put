@@ -1,11 +1,11 @@
 {
-  "last_exp": "options-lab-exact-backtest-2017-2026",
-  "next_exp": "shortlisted-candidates-backtest",
-  "last_round_commit": "74379acfb47a9c03057c5fc9f616506632e04e2e",
+  "last_exp": "expiry-morning-range-condor-independent-backtest",
+  "next_exp": "weekly-atr-band-strangle-independent-backtest",
+  "last_round_commit": "1ec9427b560ee2bae1349008997a778e427b323d",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Review options-lab exact backtest results; then backtest candidate #2 expiry-morning-range-condor or #3 weekly-atr-band-strangle on the same genuine data. Do not treat shortlist WR as live edge.",
-  "pending_user": "Choose the next candidate and approve the updated PRs",
-  "data_status": "2017-2019 Zenodo monthly index-point; 2020-2024 Kaggle exact; 2025-2026 HF/Dhan 93 usable sessions/86 trades; 2024 Nov-Dec and 10 recent expiry days missing",
+  "next_action": "Candidate #2 independent backtest is complete with raw and HF-OI-forward-filled variants. Review the updated PRs and common-date comparison; then backtest candidate #3 weekly-atr-band-strangle only after user direction. Do not treat shortlist WR or this rerun as live-trading proof.",
+  "pending_user": "Review and approve the updated PRs; choose whether to continue with candidate #3",
+  "data_status": "Candidate #1: 2017-2019 Zenodo monthly index-point; 2020-2024 Kaggle exact; 2025-2026 HF/Dhan 93 usable sessions/86 trades. Candidate #2: 261 candidate sessions, 157 Kaggle/92 HF/12 missing source files; 96 filled-variant trades and 95 common dates; 12 original dates not reproduced; HF OI forward-fill is disclosed.",
   "rulebook": "AGENTS.md",
   "memory_index": "memory/README.md",
   "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end."

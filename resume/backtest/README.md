@@ -9,6 +9,7 @@
 - `data/backtest_bank_manifest.json` — old repository data package manifest with hashes.
 - `data/nifty_expiry_days.csv` — expiry-day file list used for extraction.
 - `data/settlements/settlements_YEAR.csv` — compact expiry-day PE settlement rows; full EOD dumps duplicate nahi kiye.
+- `expiry_condor/` — candidate #2 independent expiry-morning-range-condor backtest, raw/filled OI variants, comparison and coverage ledger.
 
 ## Aggregate results ko verify karna
 
