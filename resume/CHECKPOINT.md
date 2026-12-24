@@ -34,6 +34,19 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Full scripts/results/coverage: `backtest/expiry_condor/`; memory log: `memory/2026-12-24/expiry-condor-backtest.md`.
 - Delivery: PR #1 commit `89b00db3759c765a7851ebf7106e133ae372d334`; PR #17 commit `020f11edfefd2772298295b1a5d6942185814c33` (GitHub API unsigned commits because local signing is broken). Remote key-file hashes matched. PR #17 `test` CI was pending at last check.
 
+## 2026-12-24 — Candidate #3 weekly-atr-band-strangle bounded independent rerun
+
+- Source rules and original 241-trade log inspected; independent engine implemented with 11:15 entry, five-week Wilder futures ATR, parity-forward ATM, Black-76 delta floor, VIX filter, high-based 2.5x/3.0x stops, expiry walk, and source costs.
+- Bounded genuine-data coverage: **2021-10-01 through 2024-10-31**. 179 HF weekly option files hash-verified; Kaggle F1 futures restored through 2024-10-31; independent daily HF VIX used and disclosed as not the original intraday series.
+- Independent result: **159 trades, 131 wins / 28 losses, 82.39% WR, net +₹42,358.38, max DD ₹4,107.50, worst −₹3,716.25**. One fail-closed skip: `2022-02-25` previous VIX 31.98 > 30.
+- Year-wise: 2021 13 trades / +₹2,793.00; 2022 51 / +₹18,075.70; 2023 52 / +₹8,251.78; 2024 through October 43 / +₹13,237.90.
+- Original full baseline remains **241 trades / 80.91% WR / +₹39,348.16 / max DD ₹29,102.44**. Original same-period subset: 159 trades / 82.39% / +₹36,570.08.
+- Common-date comparison (**156 dates**): both **82.69% WR**; independent **+₹41,839.77** versus original **+₹36,893.69**, difference **+₹4,946.08**. 120/156 common-date net P&Ls match exactly; differences are retained and explained by ATR/VIX/source-chain gaps.
+- Full #3 period through 2026-09-30 is **not** claimed: genuine F1 futures after 2024-10-31 remain missing. No missing futures, VIX, strikes, or prices were fabricated; zero estimated expiry exits in this independent run.
+- Instrument/capital: NIFTY 50 weekly options, two short legs CE+PE without wings, fixed qty 65. Source approximate margin ₹1,40,000/lot; ₹5,000–₹15,000 cannot trade one lot.
+- Scripts/evidence: `backtest/weekly_strangle/`; staged comparison: `harness/data/weekly_strangle_comparison.json`; memory log: `memory/2026-12-24/weekly-strangle-backtest.md`.
+- Verification: `python3 backtest/weekly_strangle/aggregate_results.py` → **VERIFIED: stored summaries, skips, and common-date metrics match**.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

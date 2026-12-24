@@ -36,3 +36,11 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Common 95 dates: **82.11% WR** on both sides; independent **+₹29,124.14** versus original **+₹28,911.38**.
 - Raw-OI sensitivity: **69 trades, 79.71% WR, +₹16,872.41**. Missing/incomplete sessions and HF OI cleaning prevent a claim of exact full-period reproduction or live edge.
 - Detailed results and data gaps: `backtest/expiry_condor/RESULTS.md` and `backtest/expiry_condor/results/data_coverage.json`.
+
+## Candidate #3 weekly-atr-band-strangle (2026-12-24)
+
+- Independent bounded rerun (2021-10-01 through 2024-10-31): **159 trades, 82.39% WR, net +₹42,358.38, max DD ₹4,107.50**.
+- Year-wise net: 2021 +₹2,793.00; 2022 +₹18,075.70; 2023 +₹8,251.78; 2024 through October +₹13,237.90.
+- Original full log: **241 trades, 80.91% WR, +₹39,348.16, max DD ₹29,102.44**. Common 156 dates: both 82.69% WR; independent +₹41,839.77 versus original +₹36,893.69.
+- Full period through 2026-09-30 is not claimed because genuine F1 futures after 2024-10-31 are missing. Independent daily VIX and HF chain differences are disclosed; no live edge is claimed.
+- Detailed results: `backtest/weekly_strangle/RESULTS.md`; staged evidence: `harness/data/weekly_strangle_comparison.json`.

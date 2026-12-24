@@ -1,11 +1,11 @@
 {
-  "last_exp": "expiry-morning-range-condor-independent-backtest",
-  "next_exp": "weekly-atr-band-strangle-independent-backtest",
-  "last_round_commit": "020f11edfefd2772298295b1a5d6942185814c33",
-  "last_round_branch": "vibe/resume-bundle-72a178",
-  "next_action": "Candidate #2 independent backtest and delivery are complete. Review PR #1 and PR #17; PR #17 test CI was pending at last check. After user review, backtest candidate #3 weekly-atr-band-strangle. Do not treat shortlist WR or this rerun as live-trading proof.",
-  "pending_user": "Review the updated PRs and choose whether to monitor PR #17 CI and continue with candidate #3",
-  "data_status": "Candidate #1: 2017-2019 Zenodo monthly index-point; 2020-2024 Kaggle exact; 2025-2026 HF/Dhan 93 usable sessions/86 trades. Candidate #2: 261 candidate sessions, 157 Kaggle/92 HF/12 missing source files; 96 filled-variant trades and 95 common dates; 12 original dates not reproduced; HF OI forward-fill is disclosed.",
+  "last_exp": "weekly-atr-band-strangle-independent-backtest",
+  "next_exp": "Nifty-Algo-Engine-TPMR-candidate-4",
+  "last_round_commit": "737629b080cc2d3a46c2d1585be6f74cc106e57f",
+  "last_round_branch": "vibe/rulebook-72a178",
+  "next_action": "Candidate #3 independent bounded rerun (2021-10-01..2024-10-31) is complete and verified: 159 trades, 82.39% WR, + INR 42358.38, max DD INR 4107.50; one VIX skip. Review PR #1 and PR #17 and the disclosed data limitations. Candidate #4 Nifty-Algo-Engine TPMR and #5 PSAR remain shortlist only; do not claim full 2021-2026 #3 reproduction or live edge. F1 futures after 2024-10-31 are still missing for a full #3 rerun.",
+  "pending_user": "Review the candidate #3 results and updated PRs; choose whether to monitor PR #17 CI and whether to continue with candidate #4",
+  "data_status": "Candidate #3: 179 HF weekly option files hash-verified; Kaggle F1 futures through 2024-10-31; independent daily HF VIX; 160 scheduled weeks, 159 trades, 1 VIX skip (2022-02-25); 156 common dates with original; 120/156 common-date net P&Ls exact. Full #3 period through 2026-09-30 not rerun because genuine F1 futures after 2024-10-31 are missing.",
   "rulebook": "AGENTS.md",
   "memory_index": "memory/README.md",
   "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end."
