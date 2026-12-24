@@ -440,7 +440,7 @@ Bani: 2026-12-17 | Total repo: 1,313 files / 1,286 MB | phone-backup-core: 895 f
 
 ### 2c) Git me KABHI nahi thi (sirf /tmp me — sources se re-download)
 
-- SPY options 1-min 2014-2025: 12 parquet files, 2.1 GB (`/tmp/data_hunt/spy_opt_1m/`) — IC/strangle backtests ka source
+- SPY options 1-min 2014-2025: 12 parquet files (~2.18 GB) (`/tmp/data_hunt/spy_opt_1m/`) — IC/strangle backtests ka source. Local verified restore: `python3 harness/fetch_spy_options_1min.py --verify-only` phir `python3 harness/fetch_spy_options_1min.py`. Source `syncster-data/historical-market-data` (license `other`, research/education only); raw files commit/redistribute NAHI.
 - SPY/QQQ/IWM EOD option chains 2008-2025: 2.9 GB (`/tmp/data_hunt/spy_eod_chains/`) — GEX/walls/PCR exps ka source
 - 60d + 10y engine data: `harness/bootstrap.py` REPO COPY se restore ho jaata hai (ye safe hai)
 
@@ -449,7 +449,7 @@ Bani: 2026-12-17 | Total repo: 1,313 files / 1,286 MB | phone-backup-core: 895 f
 | Data | Source |
 |---|---|
 | books PDFs | Public internet (open library sources) |
-| SPY 1m options parquet | Data-hunt source (CHECKPOINT exp375-377 notes me links) |
+| SPY 1m options parquet | https://huggingface.co/datasets/syncster-data/historical-market-data — `harness/fetch_spy_options_1min.py` (local research only; license `other`) |
 | EOD chains | Wahi (data-hunt notes) |
 | optionsDX 2010-2015 EOD | optionsDX free order flow (`harness/odx_download_obscura.py` rig repo me hai) |
 | SPY 10y 5m csv | Yahoo/fetch rig (`harness/` me fetch scripts) |

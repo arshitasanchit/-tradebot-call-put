@@ -1,0 +1,83 @@
+{
+  "format": "spy-options-1min-local-restore-v1",
+  "source_repo": "syncster-data/historical-market-data",
+  "source_url": "https://huggingface.co/datasets/syncster-data/historical-market-data",
+  "license": "other",
+  "license_note": "Research/education only, provided as-is. Local research restore only; do not commit or redistribute downloaded parquet files.",
+  "destination": "/tmp/data_hunt/spy_opt_1m",
+  "files": [
+    {
+      "path": "2014.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2014.parquet",
+      "bytes": 27464014,
+      "sha256": "3d87e7d522fa1218ea597a98dfb2c3815797b288d1997cfd60c2a999eea815db"
+    },
+    {
+      "path": "2015.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2015.parquet",
+      "bytes": 69369032,
+      "sha256": "f60f0a3270b5eded3975f55f9305af24965f125ff45e87070ed122170a81db04"
+    },
+    {
+      "path": "2016.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2016.parquet",
+      "bytes": 79677782,
+      "sha256": "cceae18c5be3358a8349f6bd1d664364d6efdf249d9e5aab8870ccb82a7f38be"
+    },
+    {
+      "path": "2017.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2017.parquet",
+      "bytes": 65172968,
+      "sha256": "fe33f22ba8435079e3e3c286330dbb53e3d2bf8f6b3b1b624706e8f6c3413dac"
+    },
+    {
+      "path": "2018.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2018.parquet",
+      "bytes": 117762199,
+      "sha256": "7ac61be4256eddf75850ae0eab2705a9bbde63bc4d477b8f2d6e9a761be5cfd7"
+    },
+    {
+      "path": "2019.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2019.parquet",
+      "bytes": 131667065,
+      "sha256": "7302de9f7e0e134dea755df41e9c690972a3478d37adc8386d595d422118eeae"
+    },
+    {
+      "path": "2020.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2020.parquet",
+      "bytes": 249820679,
+      "sha256": "2f99424b8751cc4f2daaf70ef53f51045ec08df85bdeafdacfc17207fb2ef23c"
+    },
+    {
+      "path": "2021.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2021.parquet",
+      "bytes": 212106974,
+      "sha256": "d3492d74388b8cf9837ae35435dd4f1dad3313864c5462332bf528f2bae3c5da"
+    },
+    {
+      "path": "2022.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2022.parquet",
+      "bytes": 331893052,
+      "sha256": "0f88f98f0d666430dd06980fa6c86779af9e0a3e3a77a2a5e932bffa13baf661"
+    },
+    {
+      "path": "2023.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2023.parquet",
+      "bytes": 286453800,
+      "sha256": "39bf203fcfa67a91c02e028caf31f9763bfaf9f1d378e3c65ad4cb27d2284b61"
+    },
+    {
+      "path": "2024.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2024.parquet",
+      "bytes": 268637112,
+      "sha256": "3e6887e1efcdd267f86693a0cccf5a0cdf6cff67384374ff4ed34bba3bb55e91"
+    },
+    {
+      "path": "2025.parquet",
+      "url": "https://huggingface.co/datasets/syncster-data/historical-market-data/resolve/main/data/options/1m/SPY/2025.parquet",
+      "bytes": 340008648,
+      "sha256": "028d26f65c498e29dd7090baebf22b9557d0b98a03ba4bbc2f96814ccfb1781c"
+    }
+  ],
+  "total_bytes": 2180033325
+}
