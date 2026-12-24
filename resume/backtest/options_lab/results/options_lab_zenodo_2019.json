@@ -1,0 +1,333 @@
+{
+  "year": "2019",
+  "source": "Zenodo record 10899828 NIFTY options 1-min via old repo hf_all_1min_package",
+  "strategy": "options-lab expiry-put 0.75% OTM, 11:00 parity forward, nearest strike, 15:00-15:30 parity settlement; index points because Zenodo has no OI lot field; file last date used as contract expiry",
+  "files_seen": 1326,
+  "files_used": 1314,
+  "rows_kept": 284148,
+  "trades": [
+    {
+      "date": "2019-01-31",
+      "forward": 10722.825,
+      "strike": 10650.0,
+      "credit": 3.3,
+      "settlement": 10831.5425,
+      "intrinsic": 0.0,
+      "gross_unit": 3.3,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-02-28",
+      "forward": 10831.65,
+      "strike": 10750.0,
+      "credit": 6.0,
+      "settlement": 10792.402884615385,
+      "intrinsic": 0.0,
+      "gross_unit": 6.0,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-03-28",
+      "forward": 11508.225,
+      "strike": 11400.0,
+      "credit": 1.8,
+      "settlement": 11565.089655172414,
+      "intrinsic": 0.0,
+      "gross_unit": 1.8,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-04-25",
+      "forward": 11765.425,
+      "strike": 11700.0,
+      "credit": 3.9,
+      "settlement": 11645.463888888888,
+      "intrinsic": 54.536111111112405,
+      "gross_unit": -50.636111111112406,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": false
+    },
+    {
+      "date": "2019-05-30",
+      "forward": 11907.25,
+      "strike": 11800.0,
+      "credit": 2.65,
+      "settlement": 11941.335714285715,
+      "intrinsic": 0.0,
+      "gross_unit": 2.65,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-06-27",
+      "forward": 11894.875,
+      "strike": 11800.0,
+      "credit": 3.7,
+      "settlement": 11838.103703703704,
+      "intrinsic": 0.0,
+      "gross_unit": 3.7,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-07-25",
+      "forward": 11315.974999999999,
+      "strike": 11250.0,
+      "credit": 3.8,
+      "settlement": 11250.399137931034,
+      "intrinsic": 0.0,
+      "gross_unit": 3.8,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-08-29",
+      "forward": 10963.699999999999,
+      "strike": 10900.0,
+      "credit": 11.4,
+      "settlement": 10944.044,
+      "intrinsic": 0.0,
+      "gross_unit": 11.4,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-09-26",
+      "forward": 11575.900000000001,
+      "strike": 11500.0,
+      "credit": 9.95,
+      "settlement": 11569.960344827587,
+      "intrinsic": 0.0,
+      "gross_unit": 9.95,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-10-31",
+      "forward": 11919.875,
+      "strike": 11850.0,
+      "credit": 6.25,
+      "settlement": 11879.85948275862,
+      "intrinsic": 0.0,
+      "gross_unit": 6.25,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-11-28",
+      "forward": 12104.900000000001,
+      "strike": 12000.0,
+      "credit": 1.7,
+      "settlement": 12149.690517241379,
+      "intrinsic": 0.0,
+      "gross_unit": 1.7,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    },
+    {
+      "date": "2019-12-26",
+      "forward": 12203.875,
+      "strike": 12100.0,
+      "credit": 0.65,
+      "settlement": 12131.112068965516,
+      "intrinsic": 0.0,
+      "gross_unit": 0.65,
+      "lot": null,
+      "gross_pnl": null,
+      "cost": null,
+      "net_pnl": null,
+      "won": true
+    }
+  ],
+  "skipped": [
+    [
+      "2019-02-14",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-02-21",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-03-07",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-03-14",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-03-20",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-04-04",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-04-11",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-04-18",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-05-02",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-05-09",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-05-16",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-05-23",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-06-06",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-06-13",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-06-20",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-07-04",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-07-11",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-07-18",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-08-01",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-08-08",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-08-14",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-08-22",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-09-05",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-09-12",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-09-19",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-10-03",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-10-10",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-10-17",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-10-24",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-11-07",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-11-14",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-11-21",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-12-05",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-12-12",
+      "no_matching_expiry_contract"
+    ],
+    [
+      "2019-12-19",
+      "no_matching_expiry_contract"
+    ]
+  ],
+  "index_points_metrics": {
+    "trades": 12,
+    "wins": 11,
+    "losses": 1,
+    "win_rate_pct": 91.67,
+    "net": 0.56,
+    "mean": 0.05,
+    "median": 3.5,
+    "worst": -50.64,
+    "max_drawdown": 50.64,
+    "profit_factor": 1.0111
+  },
+  "rupee_metrics": {}
+}

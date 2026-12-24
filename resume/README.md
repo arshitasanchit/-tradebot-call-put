@@ -19,7 +19,8 @@ Is repository ka purpose current NIFTY expiry-day short-put work ko ek self-cont
 1. `STRATEGY.md` — exact expiry-put rules, assumptions, lot sizes.
 2. `backtest/RESULTS.md` — verified 2020–2024 aggregate results aur conclusion.
 3. `backtest/README.md` — scripts, data restore aur rerun instructions.
-4. `chats/` — dono original chat transcripts, secret-scan ke baad.
+4. `backtest/options_lab/RESULTS.md` — candidate #1 exact backtest 2017–2026 with coverage and holdout.
+5. `chats/` — dono original chat transcripts, secret-scan ke baad.
 
 ## Current verified snapshot
 

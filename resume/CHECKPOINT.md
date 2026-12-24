@@ -14,6 +14,15 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Continuous memory-update rule add kiya: har chat message process hote hi + active work ke ~1 minute interval par `memory/` update; resume-point change par `STATE.json`/`CHECKPOINT.md`/`RESTORE.md` saath update; session-end par turant durable commit.
 - Delivery: new repo branch `vibe/rulebook-72a178`; purani repo existing draft PR #17 branch `vibe/resume-bundle-72a178` me same bundle add kiya.
 
+## 2026-12-24 — Options-lab exact backtest 2017–2026
+
+- Candidate #1 options-lab expiry-put 0.75% OTM ko exact parity-forward, nearest-strike, 15:00–15:30 parity-settlement, dated lot aur quoted costs ke saath backtest kiya.
+- Coverage: 2017–2019 Zenodo monthly index-point; 2020–2024 Kaggle full-chain; 2025–2026 HF + Dhan union (**93 usable sessions, 86 trades, 7 skipped**). 2024 Nov–Dec missing; 2026 ke 10 expiry days ka source nahi mila.
+- Aggregate index 2017–2026: **369 trades, 92.95% WR, net +1,607.87 points, max DD 306.18**.
+- Aggregate rupee 2020–2026: **335 trades, 92.54% WR, net +₹83,709.49, max DD ₹17,298.38, worst −₹11,800.90**.
+- Last-30 holdout (2026-01-27..2026-12-01): rupee **86.67% WR, net +₹5,366.92**; train 93.11% WR. Regime-dependent result; live edge prove nahi.
+- Full scripts/results: `backtest/options_lab/`; detailed table: `backtest/options_lab/RESULTS.md`.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.
