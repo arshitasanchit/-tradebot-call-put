@@ -1,0 +1,320 @@
+[
+  {
+    "date": "2020-01-02",
+    "strike": 12150.0,
+    "pnl": 47.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-01-09",
+    "strike": 12100.0,
+    "pnl": 92.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-01-16",
+    "strike": 12250.0,
+    "pnl": 27.500000000000004,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-01-23",
+    "strike": 12050.0,
+    "pnl": 60.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-01-30",
+    "strike": 11950.0,
+    "pnl": 45.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-02-06",
+    "strike": 12000.0,
+    "pnl": 137.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-02-13",
+    "strike": 12050.0,
+    "pnl": 20.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-02-20",
+    "strike": 12050.0,
+    "pnl": 50.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-02-27",
+    "strike": 11500.0,
+    "pnl": 365.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-03-05",
+    "strike": 11250.0,
+    "pnl": 407.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-03-12",
+    "strike": 9650.0,
+    "pnl": -460.00000000001825,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-03-19",
+    "strike": 8000.0,
+    "pnl": 5855.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-03-26",
+    "strike": 8600.0,
+    "pnl": 5650.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-04-01",
+    "strike": 8250.0,
+    "pnl": 2375.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-04-09",
+    "strike": 8850.0,
+    "pnl": 2757.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-04-16",
+    "strike": 8850.0,
+    "pnl": 1620.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-04-23",
+    "strike": 9200.0,
+    "pnl": 802.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-04-30",
+    "strike": 9750.0,
+    "pnl": 844.9999999999999,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-05-07",
+    "strike": 9150.0,
+    "pnl": 850.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-05-14",
+    "strike": 9150.0,
+    "pnl": 84.99999999999997,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-05-21",
+    "strike": 9050.0,
+    "pnl": 265.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-05-28",
+    "strike": 9350.0,
+    "pnl": 462.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-06-04",
+    "strike": 10000.0,
+    "pnl": 900.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-06-11",
+    "strike": 9950.0,
+    "pnl": -1825.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-06-18",
+    "strike": 9800.0,
+    "pnl": 792.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-06-25",
+    "strike": 10250.0,
+    "pnl": 840.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-07-02",
+    "strike": 10450.0,
+    "pnl": 790.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-07-09",
+    "strike": 10700.0,
+    "pnl": 645.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-07-16",
+    "strike": 10600.0,
+    "pnl": 812.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-07-23",
+    "strike": 11100.0,
+    "pnl": 317.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-07-30",
+    "strike": 11200.0,
+    "pnl": -4590.000000000018,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-08-06",
+    "strike": 11100.0,
+    "pnl": 977.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-08-13",
+    "strike": 11250.0,
+    "pnl": 262.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-08-20",
+    "strike": 11250.0,
+    "pnl": 235.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-08-27",
+    "strike": 11500.0,
+    "pnl": 165.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-09-03",
+    "strike": 11450.0,
+    "pnl": 117.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-09-10",
+    "strike": 11300.0,
+    "pnl": 192.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-09-17",
+    "strike": 11500.0,
+    "pnl": 335.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-09-24",
+    "strike": 10850.0,
+    "pnl": -1912.5000000000362,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-10-01",
+    "strike": 11300.0,
+    "pnl": 170.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-10-08",
+    "strike": 11800.0,
+    "pnl": 242.49999999999997,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-10-15",
+    "strike": 11850.0,
+    "pnl": -8169.999999999982,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-10-22",
+    "strike": 11850.0,
+    "pnl": 935.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-10-29",
+    "strike": 11600.0,
+    "pnl": 785.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-11-05",
+    "strike": 12000.0,
+    "pnl": 750.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-11-12",
+    "strike": 12600.0,
+    "pnl": 630.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-11-19",
+    "strike": 12800.0,
+    "pnl": -1239.9999999999636,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-11-26",
+    "strike": 12750.0,
+    "pnl": 662.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-12-03",
+    "strike": 13050.0,
+    "pnl": 692.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-12-10",
+    "strike": 13350.0,
+    "pnl": 555.0,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-12-17",
+    "strike": 13600.0,
+    "pnl": 292.5,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-12-24",
+    "strike": 13600.0,
+    "pnl": 447.49999999999994,
+    "exit_reason": "settlement"
+  },
+  {
+    "date": "2020-12-31",
+    "strike": 13850.0,
+    "pnl": 362.5,
+    "exit_reason": "settlement"
+  }
+]

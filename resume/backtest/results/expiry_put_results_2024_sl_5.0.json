@@ -1,0 +1,248 @@
+[
+  {
+    "date": "2024-01-04",
+    "strike": 21500.0,
+    "pnl": 112.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-01-11",
+    "strike": 21500.0,
+    "pnl": 140.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-01-18",
+    "strike": 21300.0,
+    "pnl": 375.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-01-25",
+    "strike": 21100.0,
+    "pnl": 919.9999999999999,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-02-01",
+    "strike": 21650.0,
+    "pnl": 1967.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-02-08",
+    "strike": 21650.0,
+    "pnl": -1704.9999999999998,
+    "exit_reason": "sl_5.0"
+  },
+  {
+    "date": "2024-02-15",
+    "strike": 21700.0,
+    "pnl": 345.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-02-22",
+    "strike": 21750.0,
+    "pnl": 622.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-02-29",
+    "strike": 21750.0,
+    "pnl": 1072.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-03-07",
+    "strike": 22300.0,
+    "pnl": 220.00000000000003,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-03-14",
+    "strike": 21900.0,
+    "pnl": 222.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-03-21",
+    "strike": 21900.0,
+    "pnl": -822.5000000000001,
+    "exit_reason": "sl_5.0"
+  },
+  {
+    "date": "2024-03-28",
+    "strike": 22200.0,
+    "pnl": 417.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-04-04",
+    "strike": 22200.0,
+    "pnl": 432.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-04-10",
+    "strike": 22550.0,
+    "pnl": 247.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-04-18",
+    "strike": 22050.0,
+    "pnl": -5197.499999999999,
+    "exit_reason": "sl_5.0"
+  },
+  {
+    "date": "2024-04-25",
+    "strike": 22200.0,
+    "pnl": 427.50000000000006,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-05-02",
+    "strike": 22500.0,
+    "pnl": 201.25000000000003,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-05-09",
+    "strike": 22000.0,
+    "pnl": -735.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-05-16",
+    "strike": 22000.0,
+    "pnl": 405.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-05-23",
+    "strike": 22550.0,
+    "pnl": 387.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-05-30",
+    "strike": 22400.0,
+    "pnl": 335.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-06-06",
+    "strike": 22700.0,
+    "pnl": 638.75,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-06-13",
+    "strike": 23200.0,
+    "pnl": 148.75,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-06-20",
+    "strike": 23350.0,
+    "pnl": 170.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-06-27",
+    "strike": 23700.0,
+    "pnl": 182.5,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-07-04",
+    "strike": 24150.0,
+    "pnl": 133.75,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-08-01",
+    "strike": 24800.0,
+    "pnl": 90.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-08-08",
+    "strike": 23950.0,
+    "pnl": 573.75,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-08-14",
+    "strike": 23950.0,
+    "pnl": 135.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-08-22",
+    "strike": 24650.0,
+    "pnl": 56.25,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-08-29",
+    "strike": 24900.0,
+    "pnl": -518.75,
+    "exit_reason": "sl_5.0"
+  },
+  {
+    "date": "2024-09-05",
+    "strike": 25000.0,
+    "pnl": 91.25,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-09-12",
+    "strike": 24800.0,
+    "pnl": 111.25,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-09-19",
+    "strike": 25300.0,
+    "pnl": 96.25,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-09-26",
+    "strike": 25850.0,
+    "pnl": 326.25,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-10-03",
+    "strike": 25300.0,
+    "pnl": -1160.0000000000002,
+    "exit_reason": "sl_5.0"
+  },
+  {
+    "date": "2024-10-10",
+    "strike": 24900.0,
+    "pnl": 175.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-10-17",
+    "strike": 24650.0,
+    "pnl": 80.0,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-10-24",
+    "strike": 24200.0,
+    "pnl": 71.25,
+    "exit_reason": "settlement_fallback"
+  },
+  {
+    "date": "2024-10-31",
+    "strike": 24100.0,
+    "pnl": 101.25,
+    "exit_reason": "settlement_fallback"
+  }
+]

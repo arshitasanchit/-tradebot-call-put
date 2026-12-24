@@ -1,0 +1,320 @@
+[
+  {
+    "date": "2020-01-02",
+    "strike": 12150.0,
+    "pnl": 42.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-01-09",
+    "strike": 12100.0,
+    "pnl": 87.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-01-16",
+    "strike": 12250.0,
+    "pnl": 25.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-01-23",
+    "strike": 12050.0,
+    "pnl": 57.49999999999999,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-01-30",
+    "strike": 11950.0,
+    "pnl": 40.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-02-06",
+    "strike": 12000.0,
+    "pnl": 132.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-02-13",
+    "strike": 12050.0,
+    "pnl": 17.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-02-20",
+    "strike": 12050.0,
+    "pnl": 32.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-02-27",
+    "strike": 11500.0,
+    "pnl": 357.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-03-05",
+    "strike": 11250.0,
+    "pnl": 380.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-03-12",
+    "strike": 9650.0,
+    "pnl": -3362.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-03-19",
+    "strike": 8000.0,
+    "pnl": 5747.499999999999,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-03-26",
+    "strike": 8600.0,
+    "pnl": 5125.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-04-01",
+    "strike": 8250.0,
+    "pnl": 1445.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-04-09",
+    "strike": 8850.0,
+    "pnl": 2742.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-04-16",
+    "strike": 8850.0,
+    "pnl": 1600.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-04-23",
+    "strike": 9200.0,
+    "pnl": 785.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-04-30",
+    "strike": 9750.0,
+    "pnl": 799.9999999999999,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-05-07",
+    "strike": 9150.0,
+    "pnl": 822.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-05-14",
+    "strike": 9150.0,
+    "pnl": 107.49999999999997,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-05-21",
+    "strike": 9050.0,
+    "pnl": 240.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-05-28",
+    "strike": 9350.0,
+    "pnl": 457.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-06-04",
+    "strike": 10000.0,
+    "pnl": 700.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-06-11",
+    "strike": 9950.0,
+    "pnl": -1295.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-06-18",
+    "strike": 9800.0,
+    "pnl": 787.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-06-25",
+    "strike": 10250.0,
+    "pnl": 805.0000000000001,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-07-02",
+    "strike": 10450.0,
+    "pnl": 782.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-07-09",
+    "strike": 10700.0,
+    "pnl": 627.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-07-16",
+    "strike": 10600.0,
+    "pnl": 802.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-07-23",
+    "strike": 11100.0,
+    "pnl": 309.99999999999994,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-07-30",
+    "strike": 11200.0,
+    "pnl": -4320.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-08-06",
+    "strike": 11100.0,
+    "pnl": 960.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-08-13",
+    "strike": 11250.0,
+    "pnl": 250.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-08-20",
+    "strike": 11250.0,
+    "pnl": 225.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-08-27",
+    "strike": 11500.0,
+    "pnl": 150.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-09-03",
+    "strike": 11450.0,
+    "pnl": 105.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-09-10",
+    "strike": 11300.0,
+    "pnl": 182.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-09-17",
+    "strike": 11500.0,
+    "pnl": 32.500000000000014,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-09-24",
+    "strike": 10850.0,
+    "pnl": -267.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-10-01",
+    "strike": 11300.0,
+    "pnl": 162.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-10-08",
+    "strike": 11800.0,
+    "pnl": 197.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-10-15",
+    "strike": 11850.0,
+    "pnl": -5900.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-10-22",
+    "strike": 11850.0,
+    "pnl": 835.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-10-29",
+    "strike": 11600.0,
+    "pnl": 732.4999999999999,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-11-05",
+    "strike": 12000.0,
+    "pnl": 742.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-11-12",
+    "strike": 12600.0,
+    "pnl": 617.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-11-19",
+    "strike": 12800.0,
+    "pnl": 105.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-11-26",
+    "strike": 12750.0,
+    "pnl": 655.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-12-03",
+    "strike": 13050.0,
+    "pnl": 667.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-12-10",
+    "strike": 13350.0,
+    "pnl": 540.0,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-12-17",
+    "strike": 13600.0,
+    "pnl": 282.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-12-24",
+    "strike": 13600.0,
+    "pnl": 437.5,
+    "exit_reason": "time_15:00:00"
+  },
+  {
+    "date": "2020-12-31",
+    "strike": 13850.0,
+    "pnl": 350.0,
+    "exit_reason": "time_15:00:00"
+  }
+]

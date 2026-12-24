@@ -1,0 +1,68 @@
+{
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "variants": {
+    "baseline": {
+      "trades": 249,
+      "wins": 228,
+      "losses": 21,
+      "zero": 0,
+      "win_rate_pct": 91.57,
+      "net_pnl": 47286.25,
+      "profit_factor": 1.7647,
+      "max_drawdown": 13390.0,
+      "worst_trade": -11402.5
+    },
+    "time_15:00:00": {
+      "trades": 249,
+      "wins": 224,
+      "losses": 25,
+      "zero": 0,
+      "win_rate_pct": 89.96,
+      "net_pnl": 43538.75,
+      "profit_factor": 1.8232,
+      "max_drawdown": 12435.0,
+      "worst_trade": -10690.0
+    },
+    "sl_5.0": {
+      "trades": 249,
+      "wins": 214,
+      "losses": 35,
+      "zero": 0,
+      "win_rate_pct": 85.94,
+      "net_pnl": 42326.25,
+      "profit_factor": 1.6794,
+      "max_drawdown": 11017.5,
+      "worst_trade": -7730.0
+    }
+  },
+  "position_sizing": {
+    "baseline_x_0.5": {
+      "trades": 249,
+      "wins": 228,
+      "losses": 21,
+      "zero": 0,
+      "win_rate_pct": 91.57,
+      "net_pnl": 23643.13,
+      "profit_factor": 1.7647,
+      "max_drawdown": 6695.0,
+      "worst_trade": -5701.25
+    },
+    "baseline_x_0.25": {
+      "trades": 249,
+      "wins": 228,
+      "losses": 21,
+      "zero": 0,
+      "win_rate_pct": 91.57,
+      "net_pnl": 11821.56,
+      "profit_factor": 1.7647,
+      "max_drawdown": 3347.5,
+      "worst_trade": -2850.62
+    }
+  }
+}
