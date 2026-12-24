@@ -151,6 +151,24 @@
       "bytes": 196227873
     },
     {
+      "id": "india_1min_spot_long_nifty",
+      "category": "NIFTY50 spot 1-minute long history",
+      "coverage": "2015-01–2024-03",
+      "status": "committed",
+      "path": "harness/data/india_1min/nifty_1min_2015-01_2024-03_sandeepkapri.csv",
+      "files": 1,
+      "bytes": 51305261
+    },
+    {
+      "id": "india_1min_spot_long_banknifty",
+      "category": "BANKNIFTY spot 1-minute long history",
+      "coverage": "2015-01–2024-03",
+      "status": "committed",
+      "path": "harness/data/india_1min/banknifty_1min_2015-01_2024-03_sandeepkapri.csv",
+      "files": 1,
+      "bytes": 54047104
+    },
+    {
       "id": "expiry_days",
       "category": "Derived expiry-day backtest dataset",
       "coverage": "454 NIFTY + 478 BANKNIFTY days",

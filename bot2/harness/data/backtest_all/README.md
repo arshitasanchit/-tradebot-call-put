@@ -39,6 +39,12 @@ python3 bot2/harness/rebuild_exp468_manifest.py
 
 Baaki committed datasets: `india_eod_options`, `india_options_2023`, `hf_stocks_1min`, `stocks_eod`, `currency_eod`, `india_1min`, `exp436_expiry_days` aur related EOD/spot files apni existing repo paths par hain. Exact inventory aur byte counts `manifest.json` me hain.
 
+### Direct-use long spot history (no restore needed)
+- `harness/data/india_1min/nifty_1min_2015-01_2024-03_sandeepkapri.csv` — NIFTY50 1-min, Jan 2015–Mar 2024 (~51 MB).
+- `harness/data/india_1min/banknifty_1min_2015-01_2024-03_sandeepkapri.csv` — BANKNIFTY 1-min, Jan 2015–Mar 2024 (~54 MB).
+
+Columns: `Instrument,Date,Time,Open,High,Low,Close`. Ye committed files hain; inke liye restore ya download nahi chahiye.
+
 ## Local-only raw files
 
 Raw extracted folders commit nahi kiye jate:
