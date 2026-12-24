@@ -106,6 +106,14 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Agar ek poora lot + margin + costs capital se upar ho to scenario **paper-trading-only** rahega. Bot status **NOT_READY_NOT_APPROVED**.
 - Delivered through PR #1 commit `4192c26f0626f750d9a5c7d001f81beeb2cb1a46` and PR #17 commit `ed85ea2bab99f790afb20b8fb5f690d358199ec3`; all 5 remote files matched byte-for-byte.
 
+## 2026-12-24 — High-notional / low-premium leverage concept
+
+- User ne is concept ko pehle test karne ka rule fix karne ko kaha.
+- Isko **research/backtest hypothesis** ke roop mein record kiya; real-money live trading abhi approved NAHI.
+- High lot notional + low unit premium high leverage/kam premium outlay de sakta hai, par guaranteed profit/kam risk NAHI. Opposite move poora premium + costs lost kar sakta hai.
+- Har test mein integer lot cost, applicable margin, costs, max loss/tail reserve, liquidity, genuine data aur multi-instrument consistency required; missing data fail closed.
+- Bot status **NOT_READY_NOT_APPROVED**. Delivery through existing PR #1 and PR #17.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

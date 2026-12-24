@@ -110,6 +110,17 @@ Under the standard one-lot/backtest assumptions, **none of the five strategies c
 4. **Risk before leverage:** do not select an instrument solely for high lot value, low unit price or maximum leverage. Evaluate risk-adjusted capital efficiency, liquidity, maximum loss, tail reserve and data quality. Unbounded-loss positions require an explicit tail reserve.
 5. **Bot gate:** finalized rules + minimum two instrument tests (preferably four) with same/consistent results + out-of-sample/holdout + costs + capital/risk validation + complete data coverage + independent verification. No bot development, deployment or live-ready claim before this gate.
 
+### High-notional / low-premium leverage concept — research hypothesis
+
+User requested that this concept be tested first. It is recorded as a **research/backtest hypothesis only**, not a live-trading approval:
+
+- A candidate screen may include contracts with high underlying lot notional value and low unit premium because this can create high leverage and a low premium outlay.
+- This does **not** guarantee profit or low risk. P&L for a unit premium move is `integer lots × lot multiplier × premium change`; the opposite move can lose the entire premium plus costs.
+- Worked example: 1 lot = 100 units and premium = ₹0.10/unit means one whole lot costs ₹10 before charges. A move to ₹0.20 can make ₹10/lot; a move to ₹0 can lose ₹10/lot.
+- Underlying lot value and option premium do not move at the same rate; strike, expiry, IV, delta/gamma and liquidity also matter.
+- Every test must still pass integer-lot capital, applicable margin, costs, maximum-loss/tail-reserve, liquidity, genuine-data and multi-instrument consistency gates. Missing required data fails closed.
+- Real-money trading remains **NOT_READY_NOT_APPROVED** until all bot-ready gates pass.
+
 ### Current gate status
 
 | Candidate | Current evidence | Multi-instrument gate |

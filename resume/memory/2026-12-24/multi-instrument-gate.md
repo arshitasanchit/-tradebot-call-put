@@ -43,3 +43,9 @@ User asked to consider starting with ₹1,000–₹5,000 and buying/selling sub-
 - PR #1 commit `4192c26f0626f750d9a5c7d001f81beeb2cb1a46` — https://github.com/arshitasanchit/Call-put-resume-/pull/1
 - PR #17 commit `ed85ea2bab99f790afb20b8fb5f690d358199ec3` — https://github.com/arshitasanchit/-tradebot-call-put/pull/17
 - All 5 clarification files were fetched from both remote branches and matched local bytes exactly. Bot status remains `NOT_READY_NOT_APPROVED`.
+
+## High-notional / low-premium leverage concept
+
+User requested that the high-lot-notional-value / low-unit-premium leverage concept be fixed as the first concept to test. It is recorded as a **research/backtest hypothesis only**, not real-money live-trading approval. High leverage and low premium outlay do not guarantee profit or low risk; the opposite premium move can lose the entire premium plus costs. Every candidate must still pass integer-lot capital, applicable margin, costs, maximum-loss/tail-reserve, liquidity, genuine-data and multi-instrument consistency gates. Missing required data fails closed. Bot status remains **NOT_READY_NOT_APPROVED**.
+
+Delivery of this rule: through existing PR #1 and PR #17.
