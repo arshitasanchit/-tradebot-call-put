@@ -39,3 +39,10 @@ Twelve original dates were not reproduced: PCR filter on 2025-07-17 and 2026-05-
 Scripts/results/docs: `backtest/expiry_condor/`. Staged comparison: `harness/data/expiry_condor_comparison.json`.
 
 Next action: deliver through existing PR #1 (`arshitasanchit/Call-put-resume-`, branch `vibe/rulebook-72a178`) and PR #17 (`arshitasanchit/-tradebot-call-put`, branch `vibe/resume-bundle-72a178`), then candidate #3 only after user direction. Do not claim live edge or guaranteed profit.
+
+## Delivery record
+
+- PR #1: https://github.com/arshitasanchit/Call-put-resume-/pull/1 — API commit `89b00db3759c765a7851ebf7106e133ae372d334`.
+- PR #17: https://github.com/arshitasanchit/-tradebot-call-put/pull/17 — API commit `020f11edfefd2772298295b1a5d6942185814c33`.
+- Remote comparison JSON, independent script and STATE content matched local hashes. PR descriptions were updated.
+- Local commit signing remained broken, so these are transparent unsigned GitHub API commits. PR #17 `test` check run `159402958789` / workflow `51575079680` was pending at last check; PR #1 has no check runs.
