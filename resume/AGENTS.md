@@ -6,10 +6,11 @@
 
 1. `AGENTS.md` — ye common rulebook.
 2. `STATE.json` — exact resume-point: `last_exp`, `next_exp`, `last_round_commit`, `next_action`.
-3. `CHECKPOINT.md` — project diary: kya test hua, result, pass/fail, seekh.
-4. `RESTORE.md` — missing/imported/unimportable data aur recovery paths.
-5. `memory/README.md` — har session/milestone ka memory index.
-6. `harness/data/` — staged raw/results JSON evidence.
+3. `STRATEGY_REGISTER.md` — sab strategies ke tests, coverage, results, capital aur next steps ka central register.
+4. `CHECKPOINT.md` — project diary: kya test hua, result, pass/fail, seekh.
+5. `RESTORE.md` — missing/imported/unimportable data aur recovery paths.
+6. `memory/README.md` — har session/milestone ka memory index.
+7. `harness/data/` — staged raw/results JSON evidence.
 
 Naya session chat copy-paste karke resume NAHI karega; repo se uthega.
 
@@ -46,6 +47,7 @@ Jab user kahe ki setting already on hai: pehle existing settings inspect karo au
 ### Layer 1 — REPO (permanent)
 
 - `AGENTS.md` = fixed common rulebook.
+- `STRATEGY_REGISTER.md` = central strategy/test/result register; har naye test ke baad update hona chahiye.
 - `CHECKPOINT.md` = project diary / har experiment ka record.
 - `RESTORE.md` = import status + UNIMPORTABLE LEDGER + recovery.
 - `JOURNEY.md` = baseline numbers aur journey history.
@@ -116,3 +118,11 @@ Har round ke end:
 2. `CHECKPOINT.md` + `RESTORE.md` update.
 3. `memory/` entry update.
 4. Results/scripts repo me commit, branch push, PR update.
+5. `STRATEGY_REGISTER.md` bhi update karo taaki sab strategies ke tests/results ek jagah register rahen.
+
+## 12. STRATEGY REGISTER RULE
+
+- Har nai strategy, backtest, variant, holdout ya data-validation ka entry `STRATEGY_REGISTER.md` me register karo.
+- Har entry me test type, exact data coverage, result, capital assumption, limitation aur next action likhna zaroori hai.
+- Purane original/independent/raw/filled/aligned variants ko preserve karo; sirf best number overwrite NAHI karo.
+- Naya session pehle `STRATEGY_REGISTER.md` padhega; phir detailed evidence aur `STATE.json` se resume karega.

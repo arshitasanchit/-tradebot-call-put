@@ -72,6 +72,14 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Instrument/capital: one fixed 65-unit NIFTY near-month futures lot, always long/short. Observed margin estimates ₹118,942–₹205,209; source approximate ₹195,000/lot. Risk-based 2× max DD is about ₹6.09 lakh per lot plus actual margin/buffer. ₹5,000–₹15,000 cannot trade one lot.
 - Memory: `memory/2026-12-24/psar-backtest.md`. Bundle and verification complete; delivered through PR #1 commit `6fc4df2417ffc5286abc1c3cb592dbbd9d9ee6eb` and PR #17 commit `3f4bcf6258f36dd092fb4be0169d48faec04d182`; all 28 remote files matched byte-for-byte.
 
+## 2026-12-24 — Central strategy register
+
+- Created `STRATEGY_REGISTER.md` as the single durable index for all five candidates: source, test type, data coverage, headline results, capital assumptions, limitations, evidence paths and next actions.
+- Registered #1 options-lab, #2 expiry-morning-range-condor, #3 weekly-atr-band-strangle, #4 TPMR and #5 PSAR without removing their original/independent/raw/filled/aligned variants.
+- Added the ongoing rule to `AGENTS.md`: every new strategy/test/variant/holdout/data validation must update the central register, memory and resume state; best-result-only overwrites are forbidden.
+- Register also records the ₹20,000 capital answer: no standard one-lot live deployment under current assumptions; paper trading or a separately researched smaller instrument would be a different test.
+- Memory: `memory/2026-12-24/strategy-register.md`. Delivery through existing PR #1 and PR #17.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

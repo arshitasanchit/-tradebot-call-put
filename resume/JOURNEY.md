@@ -1,5 +1,7 @@
 # JOURNEY.md — BASELINE NUMBERS + JOURNEY
 
+Central strategy/test register: `STRATEGY_REGISTER.md`.
+
 ## Historical Bot-1 reference (purani repo se)
 
 - **22t +5,731.07 / 77.3% / −17.19**

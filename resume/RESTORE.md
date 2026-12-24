@@ -17,6 +17,7 @@ Har item ya to repo-durable hai ya is ledger me tracked hai. Secret scan ke bina
 | Candidate #3 independent scripts, compact trades/results, source rules, hashes and comparison ledger | `backtest/weekly_strangle/`, `harness/data/weekly_strangle_comparison.json` | IMPORTED |
 | Candidate #4 TPMR unchanged source code, compact original/rerun logs, input hashes, cutoff validator and year-wise analysis | `backtest/tpmr/`, `harness/data/tpmr_comparison.json` | IMPORTED |
 | Candidate #5 PSAR source rules, bounded aligned/raw trade logs, NSE roll manifest, coverage ledger and comparison evidence | `backtest/psar/`, `harness/data/psar_comparison.json` | IMPORTED |
+| Central register for all five strategies, tests, coverage, results, capital and ongoing update rule | `STRATEGY_REGISTER.md`, `memory/2026-12-24/strategy-register.md` | IMPORTED |
 
 ## Not duplicated — recovery path
 

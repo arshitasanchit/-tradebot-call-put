@@ -1,5 +1,7 @@
 # Backtest resume guide
 
+Sab strategies ke tests/results ka central index root me `STRATEGY_REGISTER.md` me rahega.
+
 ## Files
 
 - `expiry_put_backtest.py` — yearly expiry-put backtest.
