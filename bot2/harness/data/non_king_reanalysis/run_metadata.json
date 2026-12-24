@@ -1,0 +1,17 @@
+{
+  "mode": "EXISTING_LOG_REANALYSIS only; no FRESH_BACKTEST and no raw package restore",
+  "expiry_calendar": "exp436 actual NIFTY/BANKNIFTY expiry dates; exp467 data-verified SENSEX weekdays; HF stock expiry-day from logged king flag",
+  "variants": [
+    "BREAKOUT_ONLY",
+    "WEAPON_ONLY",
+    "BREAKOUT_PLUS_WEAPON_NO_STOP",
+    "BREAKOUT_PLUS_WEAPON_STOP3K"
+  ],
+  "weapon_rules": "k>=5 consecutive red 1-min bars; next-bar-close ATM CE; +15-minute exit; 30-minute cooldown; no DIPCAP3, averaging, or explicit trade cap",
+  "stop3k": "After cumulative daily combined pnl <= -3000, skip remaining trades that day; triggering trade is retained; same-time BREAKOUT before WEAPON",
+  "combined_valid_days": "Intersection of component valid days",
+  "hf_stock_symbols_in_manifest": 210,
+  "hf_stocks_with_logs": 11,
+  "hf_stocks_not_run": 199,
+  "rows": 884
+}

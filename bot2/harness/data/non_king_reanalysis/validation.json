@@ -1,0 +1,36 @@
+{
+  "KAGGLE_BREAKOUT_MAX3_VS_EXP464_BASE_NK": {
+    "exact_trade_match": true,
+    "trades": 5014,
+    "note": "Compared on identical exp464 BASE-NK dates; exp436 actual expiry calendar is used for final report, so final totals can differ."
+  },
+  "DHAN_MAX3_TRUNCATION_VS_EXP466B_BASE": {
+    "common_days": 941,
+    "exact_daily_matches": 941,
+    "net_difference": 0.0,
+    "max_absolute_daily_difference": 0.0
+  },
+  "SENSEX_MAX3_TRUNCATION_VS_EXP467_BASE": {
+    "common_days": 669,
+    "exact_daily_matches": 669,
+    "net_difference": 0.0,
+    "max_absolute_daily_difference": 0.0
+  },
+  "HF_STOCKS_WEAPON_NONKING_H15": {
+    "trades": 10204,
+    "net": 547836.1,
+    "committed_expected_net_rounded": 547836.0
+  },
+  "KAGGLE_WEAPON_OLD_CALENDAR_VALIDATION": {
+    "NIFTY": {
+      "trades": 3699,
+      "net": 56377.8,
+      "committed_expected_net_rounded": 56378.0
+    },
+    "BANKNIFTY": {
+      "trades": 3541,
+      "net": 305271.6,
+      "committed_expected_net_rounded": 305272.0
+    }
+  }
+}
