@@ -1,0 +1,32 @@
+# RESTORE.md — IMPORT / RECOVERY LEDGER
+
+Har item ya to repo-durable hai ya is ledger me tracked hai. Secret scan ke bina koi data commit NAHI hoga.
+
+## Imported complete
+
+| Item | Location | Status |
+|---|---|---|
+| Chat 1 full transcript | `chats/chat1.txt` | IMPORTED — secret scan placeholders only |
+| Chat 2 full transcript | `chats/chat2.txt` | IMPORTED — secret scan placeholders only |
+| Backtest scripts | `backtest/*.py` | IMPORTED |
+| Per-trade results 2020–2024 | `backtest/results/`, `harness/data/expiry_put_results/` | IMPORTED |
+| Aggregate results | `backtest/results/aggregate.json`, `harness/data/expiry_put_aggregate.json` | IMPORTED |
+| Compact expiry-day PE settlements | `backtest/data/settlements/` | IMPORTED |
+| Data manifest + expiry-day list | `backtest/data/` | IMPORTED |
+
+## Not duplicated — recovery path
+
+- Raw multi-GB NIFTY packaged data purani repo `arshitasanchit/-tradebot-call-put` ke `bot2/harness/data/back test bank/` me rahega. Restore: `backtest/restore_nifty_year.py` with `TRADEBOT_REPO` pointing to blob-less clone.
+- Full EOD dumps duplicate NAHI kiye; compact expiry-day PE settlement CSVs included hain. Recovery: purani repo `india_eod_options` / NSE bhavcopy se.
+- 2025 Dhan rolling data abhi import/validate NAHI hua; format Kaggle CSV se different hai.
+
+## UNIMPORTABLE LEDGER
+
+| Kya | Kyun nahi import hua | Recovery-path | Owner | Status |
+|---|---|---|---|---|
+| Raw NIFTY/EOD multi-GB datasets | GitHub file-size limits + repo bloat | Purani repo data packages + `backtest/restore_nifty_year.py` | agent | OPEN — old repo me durable |
+| 2025 Dhan rolling data | Naya dataset abhi validate nahi hua | `gh release download data-v1 --repo Ved-Aghera-15/dhan-nifty-sensex-options-1min` pattern se purani repo RESTORE me documented | agent | PENDING-EXTERNAL |
+| User-side API keys/tokens/cookies | Secrets never commit/push/chat me | User local environment me hi rakhna | user | CLOSED-BY-POLICY |
+| /tmp scratch chunks/logs | Session-ephemeral | Scripts + staged JSON repo me hain; cache se rebuild | agent | OPEN — rebuildable |
+
+Sweep-status: is ledger ke alawa koi un-imported valuable item nahi. Har session/round ke end sweep refresh karna mandatory hai.

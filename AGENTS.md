@@ -3,6 +3,10 @@
 **Ye file HAR naye chat/session me sabse pehle apne-aap apply hoti hai.**
 In rules ko follow karna mandatory hai — user ko ye samjhana NAHI padega.
 
+## Resume bundle common rulebook (2026-12-24)
+
+Expiry-put resume work ke liye `resume/AGENTS.md`, `resume/STATE.json`, aur `resume/memory/README.md` bhi apply karo. Naye common rules `resume/AGENTS.md` me add honge; ye root file bot-1 ke existing rules ka authoritative record rahega.
+
 ## 0. SESSION START (sabse pehla kaam, bina puche)
 
 ```

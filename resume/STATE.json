@@ -1,0 +1,11 @@
+{
+  "last_exp": "resume-bundle-and-common-rulebook",
+  "next_exp": "2025-dhan-rolling-validation",
+  "last_round_commit": "056ecdb8b0ca7fbea90e1e20c20a93c08618749b",
+  "last_round_branch": "vibe/rulebook-72a178",
+  "next_action": "Review and merge the common-rulebook draft PR; then validate 2025 Dhan rolling data using bounded parallel chunks and resume-safe caching.",
+  "pending_user": "Review the rulebook and the draft PRs; approve any merge",
+  "data_status": "2020-2024 results and compact settlements committed; raw NIFTY remains in arshitasanchit/-tradebot-call-put; 2025 Dhan data pending",
+  "rulebook": "AGENTS.md",
+  "memory_index": "memory/README.md"
+}

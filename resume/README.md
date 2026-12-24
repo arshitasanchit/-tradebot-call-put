@@ -2,6 +2,12 @@
 
 Is repository ka purpose current NIFTY expiry-day short-put work ko ek self-contained resume bundle dena hai, taaki new session mein chats copy-paste karne ki zaroorat na pade.
 
+## Rulebook & resume
+
+- Pehle `AGENTS.md` (common rulebook), `STATE.json` (exact resume-point) aur `memory/README.md` padho.
+- Naye rules `AGENTS.md` me add honge; har kaam ka detailed log `memory/YYYY-MM-DD/` me rahega.
+- `CHECKPOINT.md` = diary, `RESTORE.md` = import/recovery ledger, `harness/data/` = staged evidence.
+
 ## Repositories
 
 - Ye repository: `arshitasanchit/Call-put-resume-` — current resume bundle aur backtest artifacts.
