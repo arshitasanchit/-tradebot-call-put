@@ -103,7 +103,8 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - User ke ₹1,000–₹5,000 aur sub-lot example ko clarify kiya: standard exchange contracts par **fractional lots assume NAHI** kiye jayenge.
 - Worked example: 1 lot = 100 units aur premium ₹10/unit ho to 1 poora lot ₹1,000 ka hoga; ₹10,000 one-lot contract ke liye ₹1,000–₹5,000 se 1 lot bhi nahi aa sakta.
 - ₹1 unit move par P&L = `integer lots × lot multiplier × ₹1` before costs. Higher lot value se profit aur loss dono badh sakte hain; guaranteed higher percentage return NAHI.
-- Agar ek poora lot + margin + costs capital se upar ho to scenario **paper-trading-only** rahega. Bot status **NOT_READY_NOT_APPROVED**. Delivery through existing PR #1 and PR #17.
+- Agar ek poora lot + margin + costs capital se upar ho to scenario **paper-trading-only** rahega. Bot status **NOT_READY_NOT_APPROVED**.
+- Delivered through PR #1 commit `4192c26f0626f750d9a5c7d001f81beeb2cb1a46` and PR #17 commit `ed85ea2bab99f790afb20b8fb5f690d358199ec3`; all 5 remote files matched byte-for-byte.
 
 ## Resume point
 
