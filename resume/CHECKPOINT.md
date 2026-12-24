@@ -70,7 +70,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Validation: **720/835 exact trade-key matches**, **758/835 timestamp/side matches**. This is close but not byte-identical reproduction; timestamp convention materially changes results.
 - Coverage ledger: nine F1 and fourteen spot partial/non-standard sessions; two F1 days are truncated at 12:30. Fifteen primary trades touch partial F1 sessions. No missing bars were fabricated; do not call this a complete fail-closed backtest.
 - Instrument/capital: one fixed 65-unit NIFTY near-month futures lot, always long/short. Observed margin estimates ₹118,942–₹205,209; source approximate ₹195,000/lot. Risk-based 2× max DD is about ₹6.09 lakh per lot plus actual margin/buffer. ₹5,000–₹15,000 cannot trade one lot.
-- Memory: `memory/2026-12-24/psar-backtest.md`. Bundle and verification complete; delivery through existing PR #1 and PR #17.
+- Memory: `memory/2026-12-24/psar-backtest.md`. Bundle and verification complete; delivered through PR #1 commit `6fc4df2417ffc5286abc1c3cb592dbbd9d9ee6eb` and PR #17 commit `3f4bcf6258f36dd092fb4be0169d48faec04d182`; all 28 remote files matched byte-for-byte.
 
 ## Resume point
 

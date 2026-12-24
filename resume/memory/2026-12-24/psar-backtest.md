@@ -52,3 +52,10 @@ Raw no-shift sensitivity: 833 trades, 326 wins / 507 losses, 39.1357% WR, net +�
 ## Resume point
 
 Source, adapter, manifests, trades, year-wise analysis and verification are packaged under `backtest/psar/`; compact evidence is staged in `harness/data/psar_comparison.json`; delivery is through existing PR #1 and PR #17. A full-period rerun remains blocked on genuine F1 futures after 2024-10-31 and the original lake/timestamp convention.
+
+## Delivery verification
+
+- PR #1: `arshitasanchit/Call-put-resume-` branch `vibe/rulebook-72a178`, code commit `6fc4df2417ffc5286abc1c3cb592dbbd9d9ee6eb` — https://github.com/arshitasanchit/Call-put-resume-/pull/1
+- PR #17: `arshitasanchit/-tradebot-call-put` branch `vibe/resume-bundle-72a178`, code commit `3f4bcf6258f36dd092fb4be0169d48faec04d182` — https://github.com/arshitasanchit/-tradebot-call-put/pull/17
+- All 28 delivered files were fetched from both remote branches and matched the local bytes exactly. Fresh primary/raw runs reproduced both CSVs byte-for-byte; coverage JSON and the stdlib aggregator also passed.
+- PR #17 CI was `IN_PROGRESS` at the last check; no continuous CI monitoring was started.
