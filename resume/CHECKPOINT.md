@@ -88,7 +88,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Small capital (₹2,000/₹5,000/₹20,000) ke liye actual `quantity × price/premium + margin + costs + loss buffer` calculate karna hoga; fractional lots assume NAHI honge.
 - Instrument selection sirf high leverage/lot value/low price par NAHI hoga; risk-adjusted capital efficiency, liquidity, max loss, tail reserve aur data quality dekhni hogi.
 - Candidates #1–#5 abhi multi-instrument gate **NOT MET** hain; unka status research-only rahega. Bot-ready gate complete hone tak bot NAHI banana.
-- Memory: `memory/2026-12-24/multi-instrument-gate.md`. Delivery through existing PR #1 and PR #17.
+- Memory: `memory/2026-12-24/multi-instrument-gate.md`. Delivered through PR #1 commit `f8dcc3bcee200e0c311a5353cccd634dc6ae14c6` and PR #17 commit `6831c73c7c7cb755244409151ee5cc8ab5441bba`; all 8 remote files matched byte-for-byte. Bot remains NOT READY.
 
 ## Resume point
 

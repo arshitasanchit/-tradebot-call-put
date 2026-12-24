@@ -21,3 +21,9 @@ Candidates #1–#5 remain single-underlying/index research and **do not meet the
 ## Resume point
 
 Next strategy work must first identify two suitable instruments with genuine contract data and executable small-capital specifications, then test and register both. Do not start bot development until the gate passes.
+
+## Delivery verification
+
+- PR #1: `arshitasanchit/Call-put-resume-`, branch `vibe/rulebook-72a178`, commit `f8dcc3bcee200e0c311a5353cccd634dc6ae14c6` — https://github.com/arshitasanchit/Call-put-resume-/pull/1
+- PR #17: `arshitasanchit/-tradebot-call-put`, branch `vibe/resume-bundle-72a178`, commit `6831c73c7c7cb755244409151ee5cc8ab5441bba` — https://github.com/arshitasanchit/-tradebot-call-put/pull/17
+- All 8 gate/rulebook files were fetched from both remote branches and matched local bytes exactly. Bot status remains `NOT_READY_NOT_APPROVED`.
