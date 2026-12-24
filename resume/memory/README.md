@@ -11,6 +11,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [options-lab-exact-backtest.md](2026-12-24/options-lab-exact-backtest.md) | Candidate #1 exact backtest 2017–2026, data coverage, aggregate and holdout |
 | 2026-12-24 | [expiry-condor-backtest.md](2026-12-24/expiry-condor-backtest.md) | Candidate #2 independent condor backtest, raw/filled OI variants, common-date comparison and data gaps |
 | 2026-12-24 | [weekly-strangle-backtest.md](2026-12-24/weekly-strangle-backtest.md) | Candidate #3 bounded independent strangle backtest, year-wise results, source-data limitations and resume point |
+| 2026-12-24 | [tpmr-backtest.md](2026-12-24/tpmr-backtest.md) | Candidate #4 TPMR source-code rerun, exact 153-trade reproduction, data cutoff validation and rupee risk analysis |
 
 ## Rule
 

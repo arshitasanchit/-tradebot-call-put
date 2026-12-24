@@ -1,11 +1,11 @@
 {
-  "last_exp": "weekly-atr-band-strangle-independent-backtest",
-  "next_exp": "Nifty-Algo-Engine-TPMR-candidate-4",
-  "last_round_commit": "737629b080cc2d3a46c2d1585be6f74cc106e57f",
+  "last_exp": "Nifty-Algo-Engine-TPMR-source-rerun",
+  "next_exp": "psar-always-in-futures-candidate-5",
+  "last_round_commit": "0d5e4919044eb8d5e3840bba3ab5e558dbc4eb67",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Candidate #3 independent bounded rerun (2021-10-01..2024-10-31) is complete and verified: 159 trades, 82.39% WR, + INR 42358.38, max DD INR 4107.50; one VIX skip. Review PR #1 and PR #17 and the disclosed data limitations. Candidate #4 Nifty-Algo-Engine TPMR and #5 PSAR remain shortlist only; do not claim full 2021-2026 #3 reproduction or live edge. F1 futures after 2024-10-31 are still missing for a full #3 rerun.",
-  "pending_user": "Review the candidate #3 results and updated PRs; choose whether to monitor PR #17 CI and whether to continue with candidate #4",
-  "data_status": "Candidate #3: 179 HF weekly option files hash-verified; Kaggle F1 futures through 2024-10-31; independent daily HF VIX; 160 scheduled weeks, 159 trades, 1 VIX skip (2022-02-25); 156 common dates with original; 120/156 common-date net P&Ls exact. Full #3 period through 2026-09-30 not rerun because genuine F1 futures after 2024-10-31 are missing.",
+  "next_action": "Candidate #4 TPMR is complete and exactly verified: 153 trades, 72.5% WR, +6059.7 points / +INR 393882.32 per 65-unit lot, max DD INR 125560.32; compact trade log and summary JSON match original byte-for-byte on 888302 public bars. Review year-wise report and updated PRs. Risk-based capital estimate is about INR 251120.65 per lot (2x max DD) plus actual margin/buffer; futures basis/rollover and exact margin are not modelled. Candidate #5 PSAR remains shortlist only. Deliver bundle through existing PR #1 and PR #17; do not claim live-trading proof.",
+  "pending_user": "Review candidate #4 results and updated PRs; choose whether to monitor PR #17 CI and continue with candidate #5",
+  "data_status": "Candidate #4: 20 public NIFTY 1min files / 57740838 bytes; exact 888302 regular-session bars through 2026-11-06 cutoff; unchanged source-code rerun produced byte-identical 153-trade compact CSV and identical summary JSON. Raw CSVs not committed; year-wise rupee analysis and restore tools included.",
   "rulebook": "AGENTS.md",
   "memory_index": "memory/README.md",
   "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end."

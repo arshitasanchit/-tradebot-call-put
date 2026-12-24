@@ -11,6 +11,7 @@
 - `data/settlements/settlements_YEAR.csv` — compact expiry-day PE settlement rows; full EOD dumps duplicate nahi kiye.
 - `expiry_condor/` — candidate #2 independent expiry-morning-range-condor backtest, raw/filled OI variants, comparison and coverage ledger.
 - `weekly_strangle/` — candidate #3 bounded independent weekly-ATR-strangle backtest, year-wise results, source rules, hashes and restore helpers.
+- `tpmr/` — candidate #4 Nifty-Algo-Engine TPMR source-code rerun, exact 153-trade reproduction, year-wise rupee analysis and data-cutoff validation.
 
 ## Aggregate results ko verify karna
 

@@ -47,6 +47,20 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Scripts/evidence: `backtest/weekly_strangle/`; staged comparison: `harness/data/weekly_strangle_comparison.json`; memory log: `memory/2026-12-24/weekly-strangle-backtest.md`.
 - Verification: `python3 backtest/weekly_strangle/aggregate_results.py` → **VERIFIED: stored summaries, skips, and common-date metrics match**.
 
+## 2026-12-24 — Candidate #4 Nifty-Algo-Engine TPMR exact source-code rerun
+
+- Source rules inspected: daily 15:25 IST TPMR, SMA50 regime, RSI(2)<10 or IBS<0.15 entry, previous-high/time exit, 8×ATR disaster stop, source cost and 65-unit lot.
+- Public `technovusin/nifty50-historical-data` input validated: **888,302 unique regular-session bars**, 2017-04-03 through the explicit 2026-11-06 cutoff; 20 files / 57,740,838 bytes, raw CSVs not committed.
+- Full-November input was correctly excluded because it adds two later trades; the research cutoff produces the original window.
+- Independent source-code rerun: **all 153 compact trades byte-identical and summary JSON identical** to the original. SHA256 compact log `18ad904161116fc1503e96d35dbd6ee3751f9deaf3ba0085d00b1e7f89b97bbb`; summary `ae7327b477e581dd77ef2c634f9e486e3d29563f0284b37268de100d4e6620e1`.
+- Result: **153 trades, 111 wins / 42 losses, 72.5% WR, +6,059.7 points, +₹393,882.32 per 65-unit lot, PF 1.57, max DD 1,931.7 points / ₹125,560.32, worst −1,120.1 points / −₹72,803.92**.
+- In-sample 2017–2022: 92 trades / 70.7% WR / PF 1.51. Out-of-sample 2023+: 61 / 75.4% / PF 1.62.
+- Year-wise rupee results, drawdowns and worst trades are in `backtest/tpmr/RESULTS.md`; year-wise DD resets at each entry year.
+- Capital: source research recommends at least 2× approximate max DD per lot = **~₹2.51 lakh** plus actual exchange/broker margin and buffer. Source `capital_per_trade=100000` is paper notional only; exact margin was not supplied and was not invented.
+- Instrument: NIFTY index signals; source execution via NIFTY futures or deep-ITM options, with futures basis/rollover not modelled.
+- Verification: `python3 backtest/tpmr/aggregate_results.py` → **VERIFIED: exact trade log, summary, year-wise metrics, and risk calculations match**.
+- Bundle: `backtest/tpmr/`; staged evidence: `harness/data/tpmr_comparison.json`; memory: `memory/2026-12-24/tpmr-backtest.md`.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

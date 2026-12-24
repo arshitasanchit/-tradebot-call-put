@@ -44,3 +44,11 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Original full log: **241 trades, 80.91% WR, +₹39,348.16, max DD ₹29,102.44**. Common 156 dates: both 82.69% WR; independent +₹41,839.77 versus original +₹36,893.69.
 - Full period through 2026-09-30 is not claimed because genuine F1 futures after 2024-10-31 are missing. Independent daily VIX and HF chain differences are disclosed; no live edge is claimed.
 - Detailed results: `backtest/weekly_strangle/RESULTS.md`; staged evidence: `harness/data/weekly_strangle_comparison.json`.
+
+## Candidate #4 Nifty-Algo-Engine TPMR (2026-12-24)
+
+- Exact source-code rerun on **888,302 verified public NIFTY bars** through the 2026-11-06 research cutoff: **153 trades, 111/42, 72.5% WR, +6,059.7 points, PF 1.57**.
+- Compact rerun trade log and summary JSON are byte-identical to the original; in-sample 2017–2022 70.7% WR / PF 1.51, out-of-sample 2023+ 75.4% / PF 1.62.
+- At 65 units: **+₹393,882.32 per lot**, max DD **₹125,560.32**, worst trade **−₹72,803.92**. Source risk guidance: at least ~**₹2.51 lakh per lot** plus actual margin/buffer.
+- Year-wise rupee table and cutoff validation: `backtest/tpmr/RESULTS.md`; staged evidence: `harness/data/tpmr_comparison.json`.
+- Futures basis/rollover and actual exchange/broker margin are not modelled; exact reproduction is not live-trading proof.
