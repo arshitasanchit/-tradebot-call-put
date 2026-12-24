@@ -1,9 +1,9 @@
 {
   "last_exp": "central-strategy-register-created",
   "next_exp": "psar-always-in-futures-candidate-5-full-period",
-  "last_round_commit": "ed1f9706c3a3e89b8f9a0b7d3e3b1bb776dacb27",
+  "last_round_commit": "4ce2c08169242c699f872fb5ccf920bbde7279c2",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Central STRATEGY_REGISTER.md is complete for all five candidates: it records source, test type, exact coverage, headline results, capital assumptions, limitations, evidence paths and next actions. AGENTS.md now requires every new strategy/test/variant/holdout/data validation to update this register, memory and resume state without overwriting prior variants. Candidate #5 bounded PSAR evidence remains delivered through PR #1 and PR #17. Next research blocker: genuine F1 futures after 2024-10-31 and original-lake timestamp data for a full-period PSAR rerun; do not substitute spot or claim live-trading proof. Deliver this register update through existing PR #1 and PR #17.",
+  "next_action": "Central STRATEGY_REGISTER.md is complete for all five candidates: it records source, test type, exact coverage, headline results, capital assumptions, limitations, evidence paths and next actions. AGENTS.md now requires every new strategy/test/variant/holdout/data validation to update this register, memory and resume state without overwriting prior variants. Candidate #5 bounded PSAR evidence remains delivered through PR #1 and PR #17. Next research blocker: genuine F1 futures after 2024-10-31 and original-lake timestamp data for a full-period PSAR rerun; do not substitute spot or claim live-trading proof. Register delivered through PR #1 (commit 4ce2c08169242c699f872fb5ccf920bbde7279c2) and PR #17 (commit 4ab0da6b29c38f93ccae0cf30040acd657fc4f89); all 10 remote files matched byte-for-byte.",
   "pending_user": "Review the central strategy register and updated PRs; provide an authorized genuine full-period F1 source if a full PSAR rerun is required, and choose whether to monitor PR #17 CI",
   "data_status": "All five strategy candidates are registered in STRATEGY_REGISTER.md with their test/coverage/result limitations. Candidate #5 uses restored Kaggle F1 through 2024-10-31, public NIFTY spot only for basis/roll validation, and 37 hash-manifested NSE roll checks; raw market archives are not committed.",
   "rulebook": "AGENTS.md",

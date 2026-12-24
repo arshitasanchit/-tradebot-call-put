@@ -78,7 +78,7 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Registered #1 options-lab, #2 expiry-morning-range-condor, #3 weekly-atr-band-strangle, #4 TPMR and #5 PSAR without removing their original/independent/raw/filled/aligned variants.
 - Added the ongoing rule to `AGENTS.md`: every new strategy/test/variant/holdout/data validation must update the central register, memory and resume state; best-result-only overwrites are forbidden.
 - Register also records the ₹20,000 capital answer: no standard one-lot live deployment under current assumptions; paper trading or a separately researched smaller instrument would be a different test.
-- Memory: `memory/2026-12-24/strategy-register.md`. Delivery through existing PR #1 and PR #17.
+- Memory: `memory/2026-12-24/strategy-register.md`. Delivered through PR #1 commit `4ce2c08169242c699f872fb5ccf920bbde7279c2` and PR #17 commit `4ab0da6b29c38f93ccae0cf30040acd657fc4f89`; all 10 remote files matched byte-for-byte.
 
 ## Resume point
 

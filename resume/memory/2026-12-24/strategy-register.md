@@ -24,3 +24,9 @@ The register also records the ₹20,000 answer: none of the five standard one-lo
 ## Resume point
 
 Use `STRATEGY_REGISTER.md` as the central index for future strategy work. Candidate #5 full-period F1 data remains the next external data blocker; no live-trading proof is claimed.
+
+## Delivery verification
+
+- PR #1: `arshitasanchit/Call-put-resume-`, branch `vibe/rulebook-72a178`, commit `4ce2c08169242c699f872fb5ccf920bbde7279c2` — https://github.com/arshitasanchit/Call-put-resume-/pull/1
+- PR #17: `arshitasanchit/-tradebot-call-put`, branch `vibe/resume-bundle-72a178`, commit `4ab0da6b29c38f93ccae0cf30040acd657fc4f89` — https://github.com/arshitasanchit/-tradebot-call-put/pull/17
+- All 10 register/rulebook files were fetched from both remote branches and matched local bytes exactly.
