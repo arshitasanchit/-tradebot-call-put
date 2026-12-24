@@ -24,8 +24,8 @@ Har ready closed bar `i` par:
 - Momentum score: current close minus `momentum_period`-bars-pahle ka close, ATR se normalize aur clamped.
 - Trend score: fast EMA minus slow EMA, ATR se normalize aur clamped.
 - Level score: current close ke position ko previous `level_lookback` bars ke support/resistance range ke midpoint aur half-range se normalize karke clamped. Support, resistance, aur ATR-distance bhi record hote hain.
-- `edge_proxy`: candle, volume, momentum, trend, aur level scores ka equal-weight average. `win_rate_component` enabled hone par six components ka average hota hai.
-- Win-rate component (optional): `win_rate_lookback` (default 100) previous closed **forward-only baseline trades** ka overall win rate use karta hai. Sirf wo trades count hote hain jo current bar tak close ho chuke hon; future trades kabhi use nahi hote. Kam history par record `not_ready/win_rate_warmup` rahta hai. Strict `win_rate_pct > win_rate_threshold_pct` (default 90) hone par hi component active hota hai; wo base five-component overpower direction ko confirm karta hai. Threshold na meet hone par score zero aur signal fail-closed rahta hai.
+- `edge_proxy`: candle, volume, momentum, trend, aur level scores ka equal-weight average. `loss_rate_component` enabled hone par six components ka average hota hai.
+- Loss-rate component (optional): `loss_rate_lookback` (default 100) previous closed **forward-only baseline trades** ko green/buyer aur red/seller separately track karta hai; `net_return_pct <= 0` loss mana jata hai. Green/buyer loss strict `> loss_rate_threshold_pct` (default 55) par seller/red winning ka negative score, aur red/seller loss strict `>55%` par buyer/green winning ka positive score banta hai. Dono active, dono inactive, ya kisi direction ki history kam par signal fail-closed rahta hai. Sirf current bar tak close ho chuke trades use hote hain.
 - Positive `edge_proxy` green overpower, negative red overpower, threshold ke neeche neutral. `aligned_indicators` batata hai kaunse components us direction ke saath hain. Poori 6-component sync ke liye `min_aligned_indicators=6` use karein.
 
 Warmup, zero ATR, zero volume baseline, ya flat prior level range par record `not_ready` rahta hai aur signal nahi deta. Future bars ka data kisi pehle candle ke features mein use nahi hota.
@@ -58,13 +58,13 @@ PYTHONPATH=. python3 -m tradebot.candle_confluence \
   --min-edge-proxy 0.35 \
   --min-aligned-indicators 6 \
   --cost-bps-per-side 1 \
-  --win-rate-component \
-  --win-rate-lookback 100 \
-  --win-rate-threshold-pct 90 \
+  --loss-rate-component \
+  --loss-rate-lookback 100 \
+  --loss-rate-threshold-pct 55 \
   --break-even-exit
 ```
 
-Baseline five-component/forward-only run ke liye `--win-rate-component` aur `--break-even-exit` omit karein; default `min_aligned_indicators=5` rahta hai. Win-rate history ke liye baseline forward-only trades use hote hain, taake bootstrap aur lookahead dono avoid hon.
+Baseline five-component/forward-only run ke liye `--loss-rate-component` aur `--break-even-exit` omit karein; default `min_aligned_indicators=5` rahta hai. Loss-rate history ke liye baseline forward-only trades direction-wise use hote hain, taake bootstrap aur lookahead dono avoid hon.
 
 JSON mein `candles` (har bar ke OHLCV, indicator scores, red/green overpower, alignment, signal) aur `backtest` (trade records aur sample metrics) hote hain. SVG transparent candle overlay deta hai; har candle ka tooltip volume ratio, momentum, trend, level, aur edge proxy retain karta hai.
 
@@ -82,9 +82,9 @@ from tradebot.candle_confluence import (
 config = CandleConfluenceConfig(
     forward_bars=3,
     cost_bps_per_side=1.0,
-    win_rate_component=True,
-    win_rate_lookback=100,
-    win_rate_threshold_pct=90.0,
+    loss_rate_component=True,
+    loss_rate_lookback=100,
+    loss_rate_threshold_pct=55.0,
     min_aligned_indicators=6,
 )
 bars = load_bars_csv("/tmp/bars.csv")
@@ -93,7 +93,7 @@ result = backtest_candle_confluence(bars, config)
 svg = render_confluence_svg(records)
 ```
 
-Day-independent runners `candle_confluence_series`/`backtest_candle_confluence` mein optional `win_rate_values` bhi pass kar sakte hain: bars ke length ke barabar sequence, har entry mein prior closed baseline trades ka `win_rate_pct` aur `samples`. Isse cross-day history carry karte hue bhi har din ke features causal rahte hain.
+Day-independent runners `candle_confluence_series`/`backtest_candle_confluence` mein optional `loss_rate_values` bhi pass kar sakte hain: bars ke length ke barabar sequence, har entry mein `green_loss_pct`, `red_loss_pct`, `green_samples`, aur `red_samples`. Isse cross-day direction-wise history carry karte hue bhi har din ke features causal rahte hain.
 
 ## Verification
 
@@ -102,16 +102,16 @@ python3 -m unittest tests.test_bot2_candle_confluence -v
 python3 -m pytest -q
 ```
 
-Focused standalone tests: 10 passed. Full regression suite: 191 passed, 5 subtests passed. Tests cover causal features, next-open entry, prior-trade win-rate history, strict threshold and insufficient-history behavior, long/short break-even exits, zero-cost behavior, and CLI JSON/SVG output.
+Focused standalone tests: 11 passed. Full regression suite: 192 passed, 5 subtests passed. Tests cover causal features, next-open entry, direction-specific prior-trade loss history, strict 55% threshold and insufficient-history behavior, long/short break-even exits, zero-cost behavior, and CLI JSON/SVG output.
 
-Genuine-data retest: [xxparthparekhxx/indian-stock-market-minute-data](https://huggingface.co/datasets/xxparthparekhxx/indian-stock-market-minute-data), NIFTYBEES ETF 1-minute OHLCV, source calendar + weekday + 09:15–15:30 IST filtering. The cost-0 five-component baseline matched the previous year-wise results exactly. Win-rate history used prior 100 closed forward-only baseline trades with cross-day carry; only trades closed by the current bar were eligible. Across 1,196 days, the causal history ranged from 25% to 62%, so the strict `>90%` component never activated:
+Genuine-data retest: [xxparthparekhxx/indian-stock-market-minute-data](https://huggingface.co/datasets/xxparthparekhxx/indian-stock-market-minute-data), NIFTYBEES ETF 1-minute OHLCV, source calendar + weekday + 09:15–15:30 IST filtering. The cost-0 five-component baseline matched the previous year-wise results exactly. Loss history used prior 100 closed forward-only baseline trades per direction with cross-day carry; only trades closed by the current bar were eligible. Across 1,188 days, green/buyer and red/seller loss rates both ranged from 37% to 72%:
 
-| Year | Baseline trades | Baseline win rate | WR>90 active candles | New signals | New trades |
+| Year | Loss-rate active candles | New signals | Trades (green/red) | Sum of net returns | Average edge |
 |---|---:|---:|---:|---:|---:|
-| 2022 | 8,697 | 45.95% | 0 | 0 | 0 |
-| 2023 | 8,244 | 43.34% | 0 | 0 | 0 |
-| 2024 | 8,102 | 46.31% | 0 | 0 | 0 |
-| 2025 | 8,237 | 46.75% | 0 | 0 | 0 |
-| 2026 (partial) | 7,501 | 48.06% | 0 | 0 | 0 |
+| 2022 | 42,760 | 3,537 | 2,418 (1,746/672) | -0.8784% | -0.0363 bps |
+| 2023 | 34,878 | 2,753 | 1,916 (1,334/582) | -0.4442% | -0.0232 bps |
+| 2024 | 43,582 | 3,606 | 2,513 (1,985/528) | -1.7378% | -0.0692 bps |
+| 2025 | 45,867 | 3,456 | 2,423 (1,252/1,171) | +1.4490% | +0.0598 bps |
+| 2026 (partial) | 34,464 | 2,849 | 1,897 (1,222/675) | +2.0513% | +0.1081 bps |
 
-The zero-new-trade result is the strict filter's measured outcome on this sample, not proof that the indicator can never activate. These are underlying-ETF OHLCV proxy measurements, not option P&L, genuine order flow, out-of-sample proof, or a profitable-edge claim.
+Sum of net returns is not compounded equity. Buyer/green and seller/red are strategy-direction proxies, not genuine order-flow initiation. These are underlying-ETF OHLCV proxy measurements, not option P&L, genuine order flow, out-of-sample proof, or a profitable-edge claim.

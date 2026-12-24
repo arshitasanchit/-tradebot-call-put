@@ -55,6 +55,29 @@ def make_bars(direction=1, count=12):
     return bars
 
 
+def make_loss_rate_bars(count=1000):
+    bars = []
+    price = 1000.0
+    start = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    for index in range(count):
+        direction = 1 if (index // 40) % 2 == 0 else -1
+        step = 0.5 if direction == 1 else 0.1
+        open_ = price
+        close = price + direction * step
+        bars.append(
+            Bar(
+                timestamp=start + timedelta(minutes=index),
+                open=open_,
+                high=max(open_, close) + 0.2,
+                low=min(open_, close) - 0.2,
+                close=close,
+                volume=100 + index * 20,
+            )
+        )
+        price = close
+    return bars
+
+
 def write_csv(path, bars, include_volume=True):
     with Path(path).open("w", newline="") as handle:
         writer = csv.writer(handle)
@@ -118,65 +141,112 @@ class CandleConfluenceTests(unittest.TestCase):
         for previous, current in zip(result["trade_records"], result["trade_records"][1:]):
             self.assertGreaterEqual(current["signal_index"], previous["exit_index"])
 
-    def test_win_rate_component_is_sixth_causal_component(self):
-        for direction in (1, -1):
+    def test_loss_rate_component_is_sixth_causal_component(self):
+        cases = ((1, 40, 60, "green"), (-1, 60, 40, "red"))
+        for direction, green_loss, red_loss, expected_direction in cases:
             bars = make_bars(direction, count=90)
             config = make_config(
-                win_rate_component=True,
-                win_rate_lookback=20,
+                loss_rate_component=True,
+                loss_rate_lookback=20,
+                loss_rate_threshold_pct=55,
                 min_aligned_indicators=6,
             )
-            full = candle_confluence_series(bars, config)
-            prefix = candle_confluence_series(bars[:6], config)
+            values = [None] * len(bars)
+            for index in range(20, len(bars)):
+                values[index] = {
+                    "green_loss_pct": green_loss,
+                    "red_loss_pct": red_loss,
+                    "green_samples": 20,
+                    "red_samples": 20,
+                }
+            full = candle_confluence_series(bars, config, values)
+            prefix = candle_confluence_series(bars[:6], config, values[:6])
             self.assertEqual(full[:6], prefix)
             latest = full[-1]
             self.assertEqual(latest["status"], "ready")
-            self.assertIn("win_rate", latest["components"])
-            self.assertEqual(latest["win_rate_samples"], 20)
-            self.assertGreater(latest["win_rate_pct"], 90)
-            self.assertTrue(latest["win_rate_active"])
+            self.assertIn("loss_rate", latest["components"])
+            self.assertEqual(latest["green_loss_samples"], 20)
+            self.assertEqual(latest["red_loss_samples"], 20)
+            self.assertEqual(latest["loss_rate_direction"], expected_direction)
+            self.assertTrue(latest["loss_rate_active"])
             self.assertEqual(latest["aligned_count"], 6)
-            self.assertEqual(latest["win_rate_basis"], "prior_closed_forward_baseline_trades")
-            self.assertGreater(latest["win_rate_score"] * direction, 0)
+            self.assertEqual(latest["loss_rate_basis"], "prior_closed_forward_baseline_trades_by_direction")
+            self.assertGreater(latest["loss_rate_score"] * direction, 0)
+            self.assertEqual(latest["signal"], "green" if direction == 1 else "red")
 
-    def test_win_rate_component_requires_history_and_strict_threshold(self):
-        short_bars = make_bars(count=40)
-        short_config = make_config(
-            win_rate_component=True,
-            win_rate_lookback=100,
+    def test_baseline_loss_history_is_direction_specific(self):
+        config = CandleConfluenceConfig(
+            forward_bars=2,
+            min_edge_proxy=0.1,
+            cost_bps_per_side=1,
+            loss_rate_component=True,
+            loss_rate_lookback=20,
+            loss_rate_threshold_pct=55,
             min_aligned_indicators=6,
         )
-        short_records = candle_confluence_series(short_bars, short_config)
-        self.assertTrue(any(record["reason"] == "win_rate_warmup" for record in short_records))
-        self.assertTrue(all(record["signal"] is None for record in short_records))
-
-        bars = make_bars(count=90)
-        config = make_config(
-            win_rate_component=True,
-            win_rate_lookback=20,
-            win_rate_threshold_pct=100,
-            min_aligned_indicators=6,
-        )
-        records = candle_confluence_series(bars, config)
+        records = candle_confluence_series(make_loss_rate_bars(), config)
         ready = [record for record in records if record["status"] == "ready"]
         self.assertTrue(ready)
-        self.assertTrue(all(not record["win_rate_active"] for record in ready))
-        self.assertEqual(backtest_candle_confluence(bars, config)["trades"], 0)
+        self.assertTrue(
+            any(
+                record["loss_rate_direction"] == "green" and record["red_loss_pct"] > 55
+                for record in ready
+            )
+        )
+        self.assertTrue(
+            all(
+                record["green_loss_samples"] == 20 and record["red_loss_samples"] == 20
+                for record in ready
+            )
+        )
 
-    def test_external_win_rate_values_are_causal_and_length_checked(self):
+    def test_loss_rate_component_requires_history_and_strict_threshold(self):
         bars = make_bars(count=90)
         config = make_config(
-            win_rate_component=True,
-            win_rate_lookback=20,
+            loss_rate_component=True,
+            loss_rate_lookback=20,
+            loss_rate_threshold_pct=55,
+            min_aligned_indicators=6,
+        )
+        missing = candle_confluence_series(bars, config, [None] * len(bars))
+        self.assertTrue(any(record["reason"] == "loss_rate_warmup" for record in missing))
+        self.assertTrue(all(record["signal"] is None for record in missing))
+
+        for green_loss, red_loss in ((55, 55), (60, 60)):
+            values = [None] * len(bars)
+            for index in range(20, len(bars)):
+                values[index] = {
+                    "green_loss_pct": green_loss,
+                    "red_loss_pct": red_loss,
+                    "green_samples": 20,
+                    "red_samples": 20,
+                }
+            records = candle_confluence_series(bars, config, values)
+            ready = [record for record in records if record["status"] == "ready"]
+            self.assertTrue(ready)
+            self.assertTrue(all(not record["loss_rate_active"] for record in ready))
+            self.assertEqual(backtest_candle_confluence(bars, config, values)["trades"], 0)
+
+    def test_external_loss_rate_values_are_causal_and_length_checked(self):
+        bars = make_bars(count=90)
+        config = make_config(
+            loss_rate_component=True,
+            loss_rate_lookback=20,
             min_aligned_indicators=6,
         )
         values = [None] * len(bars)
         for index in range(20, len(bars)):
-            values[index] = {"win_rate_pct": 100, "samples": 20}
+            values[index] = {
+                "green_loss_pct": 40,
+                "red_loss_pct": 60,
+                "green_samples": 20,
+                "red_samples": 20,
+            }
         records = candle_confluence_series(bars, config, values)
-        self.assertEqual(records[19]["reason"], "win_rate_warmup")
-        self.assertEqual(records[20]["win_rate_pct"], 100)
-        self.assertTrue(records[20]["win_rate_active"])
+        self.assertEqual(records[19]["reason"], "loss_rate_warmup")
+        self.assertEqual(records[20]["green_loss_pct"], 40)
+        self.assertEqual(records[20]["loss_rate_direction"], "green")
+        self.assertTrue(records[20]["loss_rate_active"])
         with self.assertRaises(ValueError):
             candle_confluence_series(bars, config, values[:-1])
 
@@ -227,7 +297,7 @@ class CandleConfluenceTests(unittest.TestCase):
                 load_bars_csv(path)
 
     def test_svg_and_standalone_cli_write_json_and_transparent_overlay(self):
-        bars = make_bars(count=200)
+        bars = make_loss_rate_bars()
         records = candle_confluence_series(bars, make_config())
         svg = render_confluence_svg(records)
         self.assertIn("<svg", svg)
@@ -254,8 +324,8 @@ class CandleConfluenceTests(unittest.TestCase):
                         "0.1",
                         "--cost-bps-per-side",
                         "1",
-                        "--win-rate-component",
-                        "--win-rate-lookback",
+                        "--loss-rate-component",
+                        "--loss-rate-lookback",
                         "20",
                         "--break-even-exit",
                         "--min-aligned-indicators",
@@ -267,12 +337,12 @@ class CandleConfluenceTests(unittest.TestCase):
             self.assertFalse(payload["metadata"]["order_flow_genuine"])
             self.assertEqual(payload["backtest"]["forward_bars"], 2)
             self.assertEqual(payload["backtest"]["round_trip_cost_bps"], 2)
-            self.assertTrue(payload["backtest"]["win_rate_component_enabled"])
-            self.assertEqual(payload["backtest"]["win_rate_lookback"], 20)
-            self.assertEqual(payload["backtest"]["win_rate_threshold_pct"], 90)
+            self.assertTrue(payload["backtest"]["loss_rate_component_enabled"])
+            self.assertEqual(payload["backtest"]["loss_rate_lookback"], 20)
+            self.assertEqual(payload["backtest"]["loss_rate_threshold_pct"], 55)
             self.assertTrue(payload["backtest"]["break_even_exit_enabled"])
             self.assertGreater(payload["backtest"]["break_even_exits"], 0)
-            self.assertIsNotNone(payload["candles"][-1]["win_rate_score"])
+            self.assertIsNotNone(payload["candles"][-1]["loss_rate_score"])
             self.assertIn("fill-opacity", svg_path.read_text())
 
 
