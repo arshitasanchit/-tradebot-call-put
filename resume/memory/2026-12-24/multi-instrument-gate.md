@@ -1,0 +1,23 @@
+# Multi-instrument, small-capital and bot gate
+
+Date: 2026-12-24
+
+## Rule set before bot work
+
+User requested that future strategy testing must cover multiple instruments, support independent stock-options evaluation, and consider starting with small capital such as ₹2,000 or ₹5,000. The request was recorded as a strategy-finalization rule only; **no bot was built, approved or deployed**.
+
+## Durable rules added
+
+- Minimum **two genuinely different instruments** must be tested with the same finalized strategy rules, with separate results and combined robustness in `STRATEGY_REGISTER.md`.
+- Index/NIFTY-only results cannot be generalized to stock options. Stock-options tests require genuine expiry, strike, lot multiplier, unit price/premium, margin, liquidity and cost data.
+- Actual capital must be calculated as `quantity × unit price/premium + applicable margin + brokerage/taxes + loss buffer`. Small-capital scenarios are valid only if exchange/broker quantity and margin permit them; fractional lots are not assumed.
+- Instrument selection must not be based only on maximum leverage, high lot value or low unit price. Risk-adjusted capital efficiency, liquidity, maximum loss, tail reserve and data quality are required.
+- Bot-ready requires finalized rules, at least two instrument tests, out-of-sample/holdout validation, costs, capital/risk validation, complete data coverage and independent verification. Until then the status is **NOT READY / NOT APPROVED**.
+
+## Current status
+
+Candidates #1–#5 remain single-underlying/index research and **do not meet the multi-instrument gate**. Their research results remain registered, but none is marked bot-ready or live-ready.
+
+## Resume point
+
+Next strategy work must first identify two suitable instruments with genuine contract data and executable small-capital specifications, then test and register both. Do not start bot development until the gate passes.

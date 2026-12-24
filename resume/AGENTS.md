@@ -126,3 +126,12 @@ Har round ke end:
 - Har entry me test type, exact data coverage, result, capital assumption, limitation aur next action likhna zaroori hai.
 - Purane original/independent/raw/filled/aligned variants ko preserve karo; sirf best number overwrite NAHI karo.
 - Naya session pehle `STRATEGY_REGISTER.md` padhega; phir detailed evidence aur `STATE.json` se resume karega.
+
+## 13. MULTI-INSTRUMENT / SMALL-CAPITAL / BOT GATE
+
+- Har nai strategy ko final/manya hone se pehle **minimum 2 genuinely different instruments** par same rules test karna zaroori hai. Har instrument ka separate result aur combined robustness `STRATEGY_REGISTER.md` me register karna.
+- Index/NIFTY-only result ko stock options ya kisi dusre underlying par generalize NAHI karna. Stock options ke liye genuine contract data, expiry, strike, lot multiplier, unit price/premium, margin, liquidity aur costs verify karna zaroori hai.
+- Har instrument ke liye actual capital calculation karna: **quantity × unit price/premium + applicable margin + brokerage/taxes + loss buffer**. ₹2,000, ₹5,000 ya ₹20,000 scenario tabhi valid hai jab exchange/broker allowed quantity aur margin usme fit ho. Fractional lots assume NAHI karna.
+- Instrument selection sirf maximum leverage, high lot value ya low unit price dekhkar NAHI karna. Risk-adjusted capital efficiency, liquidity, maximum loss, tail reserve aur data quality dekhna zaroori hai. Leverage ko alone pass/fail metric NAHI banana.
+- Bot-ready gate: strategy rules finalized + minimum 2 instrument tests + out-of-sample/holdout + costs + capital/risk validation + data coverage + independent verification. Isse pehle bot NAHI banana, deploy karna ya live-ready claim karna.
+- Candidates #1–#5 abhi single-underlying/index research hain; multi-instrument gate abhi pass nahi kiya gaya. Unka status research-only rahega.

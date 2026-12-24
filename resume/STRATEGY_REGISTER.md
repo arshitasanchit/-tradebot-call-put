@@ -100,6 +100,26 @@ Under the standard one-lot/backtest assumptions, **none of the five strategies c
 3. **#2/#3:** complete missing data and repeat validation before upgrading status.
 4. **#5 PSAR:** do not prioritize for live use until full F1 coverage, complete sessions and timestamp reconciliation are available.
 
+## Multi-instrument and small-capital gate — before any bot
+
+**Bot status: NOT READY / NOT APPROVED.** The following gate must pass before strategy finalization or bot development:
+
+1. **Minimum two instruments:** test the same finalized rules on at least two genuinely different instruments. Record separate results and combined robustness; an index-only result cannot be generalized to stock options.
+2. **Independent stock-options eligibility:** use genuine contract data for expiry, strike, lot multiplier, unit price/premium, margin, liquidity and costs. Missing contract fields fail closed.
+3. **Actual capital calculation:** `quantity × unit price/premium + applicable margin + brokerage/taxes + loss buffer`. ₹2,000, ₹5,000 and ₹20,000 scenarios are valid only when the exchange/broker permits the quantity and margin. Fractional lots are never assumed.
+4. **Risk before leverage:** do not select an instrument solely for high lot value, low unit price or maximum leverage. Evaluate risk-adjusted capital efficiency, liquidity, maximum loss, tail reserve and data quality. Unbounded-loss positions require an explicit tail reserve.
+5. **Bot gate:** finalized rules + minimum two instrument tests + out-of-sample/holdout + costs + capital/risk validation + complete data coverage + independent verification. No bot development, deployment or live-ready claim before this gate.
+
+### Current gate status
+
+| Candidate | Current evidence | Multi-instrument gate |
+|---|---|---|
+| #1 options-lab | NIFTY expiry options research | **NOT MET — second instrument test pending** |
+| #2 condor | NIFTY expiry options research | **NOT MET — second instrument test pending** |
+| #3 strangle | NIFTY weekly options research | **NOT MET — second instrument test pending** |
+| #4 TPMR | NIFTY index signals / futures or deep-ITM execution research | **NOT MET — independent instrument validation pending** |
+| #5 PSAR | NIFTY futures research | **NOT MET — independent instrument validation pending** |
+
 ## New-test registration template
 
 ```text
@@ -107,9 +127,12 @@ Date:
 Strategy / variant:
 Test type (independent / unchanged-source / trade-log recomputation):
 Data source and exact coverage:
-Result (trades, wins/losses, WR, net, max DD, worst trade):
-Capital / margin assumption:
+Instrument 1 and instrument 2 (underlying, expiry, strike, lot multiplier, unit price):
+Result per instrument and combined robustness (trades, wins/losses, WR, net, max DD, worst trade):
+Actual quantity × price/premium + margin + costs + loss buffer:
+Small-capital scenario and whether exchange/broker quantity is permitted:
 Limitations and skipped sessions:
 Evidence path / verification command:
+Multi-instrument gate passed? Bot-ready gate passed?
 Next action:
 ```

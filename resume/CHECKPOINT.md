@@ -80,6 +80,16 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Register also records the ₹20,000 capital answer: no standard one-lot live deployment under current assumptions; paper trading or a separately researched smaller instrument would be a different test.
 - Memory: `memory/2026-12-24/strategy-register.md`. Delivered through PR #1 commit `4ce2c08169242c699f872fb5ccf920bbde7279c2` and PR #17 commit `4ab0da6b29c38f93ccae0cf30040acd657fc4f89`; all 10 remote files matched byte-for-byte.
 
+## 2026-12-24 — Multi-instrument / small-capital / bot gate
+
+- User ke naye rule ko strategy-finalization gate ke roop me record kiya; abhi bot NAHI banaya, deploy kiya ya live-ready claim kiya.
+- Har future strategy ke liye **minimum 2 genuinely different instruments** par same rules test karna mandatory hai; har instrument ka separate result aur combined robustness register me rahega.
+- Stock-options ke liye genuine expiry/strike/lot multiplier/unit price/margin/liquidity/cost data zaroori hai; index-only result ko stock options par generalize NAHI karna.
+- Small capital (₹2,000/₹5,000/₹20,000) ke liye actual `quantity × price/premium + margin + costs + loss buffer` calculate karna hoga; fractional lots assume NAHI honge.
+- Instrument selection sirf high leverage/lot value/low price par NAHI hoga; risk-adjusted capital efficiency, liquidity, max loss, tail reserve aur data quality dekhni hogi.
+- Candidates #1–#5 abhi multi-instrument gate **NOT MET** hain; unka status research-only rahega. Bot-ready gate complete hone tak bot NAHI banana.
+- Memory: `memory/2026-12-24/multi-instrument-gate.md`. Delivery through existing PR #1 and PR #17.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.
