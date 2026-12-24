@@ -15,6 +15,7 @@ Sab strategies ke tests/results ka central index root me `STRATEGY_REGISTER.md` 
 - `weekly_strangle/` — candidate #3 bounded independent weekly-ATR-strangle backtest, year-wise results, source rules, hashes and restore helpers.
 - `tpmr/` — candidate #4 Nifty-Algo-Engine TPMR source-code rerun, exact 153-trade reproduction, year-wise rupee analysis and data-cutoff validation.
 - `psar/` — candidate #5 PSAR bounded available-bar source-code rerun, aligned/raw variants, NSE-verified roll manifest, year-wise results, timestamp sensitivity and partial-session ledger.
+- `deep_otm/` — deep-OTM research screen for candidates #6–#11, exact source files/logs, original-log recomputation, p123 offline cached rerun, Bhairava claim audit, source hashes and year-wise results.
 
 ## Aggregate results ko verify karna
 
@@ -31,6 +32,14 @@ Candidate #5 PSAR evidence ko verify karne ke liye:
 ```bash
 python3 backtest/psar/aggregate_results.py
 ```
+
+Deep-OTM evidence ko verify karne ke liye:
+
+```bash
+python3 backtest/deep_otm/recompute_metrics.py
+```
+
+Expected output: `VERIFIED: deep-OTM research metrics, year-wise results, and source hashes match`.
 
 ## Raw NIFTY expiry data restore karna
 

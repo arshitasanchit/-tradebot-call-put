@@ -1,6 +1,6 @@
 # Call-Put Resume
 
-Is repository ka purpose current NIFTY expiry-day short-put work ko ek self-contained resume bundle dena hai, taaki new session mein chats copy-paste karne ki zaroorat na pade.
+Is repository ka purpose current NIFTY expiry-day short-put work aur deep-OTM research screen ko ek self-contained resume bundle dena hai, taaki new session mein chats copy-paste karne ki zaroorat na pade.
 
 ## Rulebook & resume
 
@@ -24,6 +24,7 @@ Is repository ka purpose current NIFTY expiry-day short-put work ko ek self-cont
 4. `backtest/options_lab/RESULTS.md` — candidate #1 exact backtest 2017–2026 with coverage and holdout.
 5. `chats/` — dono original chat transcripts, secret-scan ke baad.
 6. `backtest/psar/RESULTS.md` — candidate #5 PSAR bounded rerun, year-wise results, capital guidance aur data-coverage limitations.
+7. `backtest/deep_otm/RESULTS.md` — deep-OTM research screen, candidates #6–#11, recomputed logs, claim audit aur rejected sources.
 
 ## Current verified snapshot
 
@@ -31,6 +32,7 @@ Is repository ka purpose current NIFTY expiry-day short-put work ko ek self-cont
 - 15:00 exit: **224 wins / 25 losses**, **89.96% WR**, net **+₹43,538.75**, max DD **₹12,435**.
 - 5× premium stop: **214 wins / 35 losses**, **85.94% WR**, net **+₹42,326.25**, max DD **₹11,017.50**.
 - Conclusion: koi universal stop-loss nahi mila. Position sizing drawdown reduce karne ka cleanest way hai bina win rate change kiye.
+- Deep-OTM screen (2026-12-24): koi verified high-WR deep-OTM buying candidate nahi mila. #6 negative expectancy, #7 high drawdown/classification uncertain, #8 negative US-stock rerun with 67.6409% skip rate, #9 selected-session claim not proof, #10/#11 not deep OTM and negative. Bot remains `NOT_READY_NOT_APPROVED`.
 
 ## Data policy
 

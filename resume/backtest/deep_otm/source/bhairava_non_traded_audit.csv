@@ -1,0 +1,16 @@
+date,day_open,day_high,day_low,day_close,range_pts,range_pct,net_change_pts,net_change_pct,is_traded,market_regime,why_strategy_stayed_cash
+2026-02-09,25693.7,26079.85,25693.7,25867.3,386.15,1.5,173.6,0.68,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-03-09,24450.45,24450.45,23697.85,24028.05,752.6,3.08,-422.4,-1.73,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-03-23,23114.5,23226.9,22472.1,22512.65,754.8,3.27,-601.85,-2.6,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-04-06,22713.1,22997.65,22529.2,22968.25,468.45,2.06,255.15,1.12,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-05-11,24176.15,24358.35,23801.25,23815.85,557.1,2.3,-360.3,-1.49,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-05-18,23643.5,23695.4,23261.25,23649.95,434.15,1.84,6.45,0.03,False,DOJI / DUAL-ABSORPTION (Net change < 25 pts),Neither group capitulated; Both sides absorbed each other
+2026-05-25,23719.3,24067.4,23636.65,24031.7,430.75,1.82,312.4,1.32,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-06-01,23664.2,23727.65,23358.15,23382.6,369.5,1.56,-281.6,-1.19,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-06-08,23366.7,23366.7,23028.3,23123.0,338.4,1.45,-243.7,-1.04,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-06-15,23622.9,24325.9,23622.9,23853.9,703.0,2.98,231.0,0.98,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-06-22,24013.1,24209.45,24013.1,24102.9,196.35,0.82,89.8,0.37,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-07-06,24270.85,24666.45,24270.85,24430.35,395.6,1.63,159.5,0.66,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-07-27,23767.45,24011.1,23138.2,23995.95,872.9,3.67,228.5,0.96,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge
+2026-08-10,24570.65,24756.35,24511.3,24583.8,245.05,1.0,13.15,0.05,False,DOJI / DUAL-ABSORPTION (Net change < 25 pts),Neither group capitulated; Both sides absorbed each other
+2026-09-07,23897.7,24077.4,23738.05,23779.15,339.35,1.42,-118.55,-0.5,False,SLOW GRIND (No velocity shock),Balance broke slowly (dB/dt < 0.05); No 15m gamma surge

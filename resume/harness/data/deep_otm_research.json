@@ -1,0 +1,570 @@
+{
+  "research": "Deep OTM Leveraged Option Buying",
+  "research_date": "2026-12-24",
+  "status": "research_screen_complete_no_verified_high_wr_deep_otm_buying_candidate",
+  "bot_status": "NOT_READY_NOT_APPROVED",
+  "method": "Source inspection, original trade-log recomputation, and unchanged-source offline cached rerun; no independent full-period NSE option-chain backtest claimed.",
+  "candidates": {
+    "expiry-lottery-option-buy": {
+      "trades": 108,
+      "wins": 18,
+      "losses": 90,
+      "flat": 0,
+      "wr": 16.6667,
+      "net": -30974.29,
+      "gross_profit": 42747.21,
+      "gross_loss": 73721.5,
+      "profit_factor": 0.5798,
+      "max_drawdown": 30974.29,
+      "worst": -1342.12,
+      "best": 4721.17,
+      "test_type": "original_trade_log_recomputation",
+      "classification": "direct cheap OTM / expiry-day lottery buying",
+      "status": "rejected_negative_expectancy",
+      "date_min": "2021-10-14",
+      "date_max": "2026-09-22",
+      "exit_reasons": {
+        "5x target": 15,
+        "time": 93
+      },
+      "entry_px_min": 1.05,
+      "entry_px_max": 10.0,
+      "entry_px_median": 5.824999999999999,
+      "margin_min": 136.0,
+      "margin_max": 1300.0,
+      "margin_median": 757.0,
+      "qty_values": [
+        "130"
+      ],
+      "year_wise": {
+        "2021": {
+          "trades": 6,
+          "wins": 0,
+          "losses": 6,
+          "wr": 0.0,
+          "net": -3833.24,
+          "max_drawdown": 3833.24,
+          "worst": -1010.66
+        },
+        "2022": {
+          "trades": 22,
+          "wins": 6,
+          "losses": 16,
+          "wr": 27.2727,
+          "net": -314.56,
+          "max_drawdown": 6641.89,
+          "worst": -1251.32
+        },
+        "2023": {
+          "trades": 25,
+          "wins": 7,
+          "losses": 18,
+          "wr": 28.0,
+          "net": -1910.88,
+          "max_drawdown": 5944.89,
+          "worst": -1205.79
+        },
+        "2024": {
+          "trades": 16,
+          "wins": 3,
+          "losses": 13,
+          "wr": 18.75,
+          "net": 273.45,
+          "max_drawdown": 3908.0,
+          "worst": -1082.21
+        },
+        "2025": {
+          "trades": 24,
+          "wins": 0,
+          "losses": 24,
+          "wr": 0.0,
+          "net": -20858.92,
+          "max_drawdown": 20858.92,
+          "worst": -1342.12
+        },
+        "2026": {
+          "trades": 15,
+          "wins": 2,
+          "losses": 13,
+          "wr": 13.3333,
+          "net": -4330.14,
+          "max_drawdown": 7317.14,
+          "worst": -1316.1
+        }
+      }
+    },
+    "writer-flow-otm-buy": {
+      "trades": 1320,
+      "wins": 510,
+      "losses": 810,
+      "flat": 0,
+      "wr": 38.6364,
+      "net": 8376.53,
+      "gross_profit": 2716197.05,
+      "gross_loss": 2707820.52,
+      "profit_factor": 1.0031,
+      "max_drawdown": 218965.23,
+      "worst": -17381.04,
+      "best": 32132.81,
+      "test_type": "original_trade_log_recomputation",
+      "classification": "OTM buying but near-the-money flow; deep OTM not proven",
+      "status": "research_only_high_drawdown",
+      "date_min": "2021-10-01",
+      "date_max": "2026-09-30",
+      "exit_reasons": {
+        "leg stop": 482,
+        "leg stop at cost": 13,
+        "leg target": 98,
+        "time": 727
+      },
+      "entry_px_min": 4.6,
+      "entry_px_max": 369.6,
+      "entry_px_median": 73.6,
+      "margin_min": 299.0,
+      "margin_max": 47678.0,
+      "margin_median": 8817.0,
+      "qty_values": [
+        "130",
+        "65"
+      ],
+      "year_wise": {
+        "2021": {
+          "trades": 68,
+          "wins": 27,
+          "losses": 41,
+          "wr": 39.7059,
+          "net": 27695.02,
+          "max_drawdown": 35704.8,
+          "worst": -7509.15
+        },
+        "2022": {
+          "trades": 261,
+          "wins": 110,
+          "losses": 151,
+          "wr": 42.1456,
+          "net": 19172.6,
+          "max_drawdown": 103115.04,
+          "worst": -12836.34
+        },
+        "2023": {
+          "trades": 263,
+          "wins": 93,
+          "losses": 170,
+          "wr": 35.3612,
+          "net": -93538.84,
+          "max_drawdown": 114344.23,
+          "worst": -7760.8
+        },
+        "2024": {
+          "trades": 273,
+          "wins": 114,
+          "losses": 159,
+          "wr": 41.7582,
+          "net": 191006.7,
+          "max_drawdown": 73808.46,
+          "worst": -10683.69
+        },
+        "2025": {
+          "trades": 260,
+          "wins": 99,
+          "losses": 161,
+          "wr": 38.0769,
+          "net": -12518.78,
+          "max_drawdown": 74650.54,
+          "worst": -10243.8
+        },
+        "2026": {
+          "trades": 195,
+          "wins": 67,
+          "losses": 128,
+          "wr": 34.359,
+          "net": -123440.17,
+          "max_drawdown": 150456.99,
+          "worst": -17381.04
+        }
+      }
+    },
+    "filtered-opening-range-option-buy": {
+      "trades": 796,
+      "wins": 331,
+      "losses": 465,
+      "flat": 0,
+      "wr": 41.5829,
+      "net": -205661.73,
+      "gross_profit": 782826.84,
+      "gross_loss": 988488.57,
+      "profit_factor": 0.7919,
+      "max_drawdown": 241349.36,
+      "worst": -5639.32,
+      "best": 11568.88,
+      "test_type": "original_trade_log_recomputation",
+      "classification": "not deep OTM; delta 0.45-0.72",
+      "status": "rejected_not_deep_otm_and_negative",
+      "date_min": "2021-10-01",
+      "date_max": "2026-09-30",
+      "exit_reasons": {
+        "premium stop": 37,
+        "spot back to OR mid": 350,
+        "spot target": 244,
+        "time": 136,
+        "trail": 29
+      },
+      "entry_px_min": 62.95,
+      "entry_px_max": 495.8,
+      "entry_px_median": 168.89999999999998,
+      "margin_min": 4092.0,
+      "margin_max": 32227.0,
+      "margin_median": 10978.5,
+      "qty_values": [
+        "65"
+      ],
+      "year_wise": {
+        "2021": {
+          "trades": 41,
+          "wins": 23,
+          "losses": 18,
+          "wr": 56.0976,
+          "net": 10476.07,
+          "max_drawdown": 23061.54,
+          "worst": -3259.64
+        },
+        "2022": {
+          "trades": 156,
+          "wins": 65,
+          "losses": 91,
+          "wr": 41.6667,
+          "net": -61849.63,
+          "max_drawdown": 70740.1,
+          "worst": -5009.66
+        },
+        "2023": {
+          "trades": 160,
+          "wins": 62,
+          "losses": 98,
+          "wr": 38.75,
+          "net": -45568.32,
+          "max_drawdown": 56625.48,
+          "worst": -3997.39
+        },
+        "2024": {
+          "trades": 155,
+          "wins": 64,
+          "losses": 91,
+          "wr": 41.2903,
+          "net": -12092.28,
+          "max_drawdown": 37132.22,
+          "worst": -5620.7
+        },
+        "2025": {
+          "trades": 162,
+          "wins": 71,
+          "losses": 91,
+          "wr": 43.8272,
+          "net": -23316.31,
+          "max_drawdown": 30596.03,
+          "worst": -4096.76
+        },
+        "2026": {
+          "trades": 122,
+          "wins": 46,
+          "losses": 76,
+          "wr": 37.7049,
+          "net": -73311.26,
+          "max_drawdown": 80749.18,
+          "worst": -5639.32
+        }
+      }
+    },
+    "swing-high-break-call": {
+      "trades": 374,
+      "wins": 152,
+      "losses": 222,
+      "flat": 0,
+      "wr": 40.6417,
+      "net": -6003.07,
+      "gross_profit": 325954.1,
+      "gross_loss": 331957.17,
+      "profit_factor": 0.9819,
+      "max_drawdown": 42751.75,
+      "worst": -5060.41,
+      "best": 9459.14,
+      "test_type": "original_trade_log_recomputation",
+      "classification": "not deep OTM; delta 0.5",
+      "status": "rejected_not_deep_otm_and_negative",
+      "date_min": "2021-10-05",
+      "date_max": "2026-09-29",
+      "exit_reasons": {
+        "1:2 target": 78,
+        "below C": 166,
+        "time": 130
+      },
+      "entry_px_min": 36.65,
+      "entry_px_max": 301.35,
+      "entry_px_median": 110.475,
+      "margin_min": 2382.0,
+      "margin_max": 19588.0,
+      "margin_median": 7181.0,
+      "qty_values": [
+        "65"
+      ],
+      "year_wise": {
+        "2021": {
+          "trades": 18,
+          "wins": 6,
+          "losses": 12,
+          "wr": 33.3333,
+          "net": -8333.14,
+          "max_drawdown": 9901.3,
+          "worst": -3671.01
+        },
+        "2022": {
+          "trades": 65,
+          "wins": 24,
+          "losses": 41,
+          "wr": 36.9231,
+          "net": -4760.98,
+          "max_drawdown": 21982.87,
+          "worst": -4568.38
+        },
+        "2023": {
+          "trades": 83,
+          "wins": 41,
+          "losses": 42,
+          "wr": 49.3976,
+          "net": 21130.11,
+          "max_drawdown": 9675.8,
+          "worst": -3743.8
+        },
+        "2024": {
+          "trades": 82,
+          "wins": 25,
+          "losses": 57,
+          "wr": 30.4878,
+          "net": -31141.53,
+          "max_drawdown": 42297.82,
+          "worst": -5060.41
+        },
+        "2025": {
+          "trades": 82,
+          "wins": 33,
+          "losses": 49,
+          "wr": 40.2439,
+          "net": 13744.81,
+          "max_drawdown": 13415.17,
+          "worst": -3849.99
+        },
+        "2026": {
+          "trades": 44,
+          "wins": 23,
+          "losses": 21,
+          "wr": 52.2727,
+          "net": 3357.66,
+          "max_drawdown": 15596.48,
+          "worst": -4962.71
+        }
+      }
+    },
+    "p123_options_backtesting": {
+      "trades": 155,
+      "wins": 58,
+      "losses": 97,
+      "flat": 0,
+      "wr": 37.4194,
+      "net": -14435.0,
+      "gross_profit": 15696.4,
+      "gross_loss": 30131.4,
+      "profit_factor": 0.5209,
+      "max_drawdown": 15506.0,
+      "worst": -1455.6,
+      "best": 2259.2,
+      "test_type": "unchanged_source_offline_cached_rerun",
+      "status": "rejected_negative_and_high_skip_rate",
+      "input_positions": 479,
+      "executed": 155,
+      "skipped": 324,
+      "skip_rate_pct": 67.6409,
+      "premium_paid": 177741.75,
+      "proceeds": 163306.75,
+      "cost_min": 148.95,
+      "cost_max": 1997.1,
+      "cost_median": 1166.6,
+      "date_min": "2020-11-23",
+      "date_max": "2025-11-17",
+      "year_wise": {
+        "2020": {
+          "trades": 1,
+          "wins": 1,
+          "losses": 0,
+          "wr": 100.0,
+          "net": 42.8,
+          "max_drawdown": 0.0,
+          "worst": 42.8
+        },
+        "2021": {
+          "trades": 42,
+          "wins": 15,
+          "losses": 27,
+          "wr": 35.7143,
+          "net": -3232.1,
+          "max_drawdown": 3567.8,
+          "worst": -832.6
+        },
+        "2022": {
+          "trades": 26,
+          "wins": 9,
+          "losses": 17,
+          "wr": 34.6154,
+          "net": -3810.4,
+          "max_drawdown": 3971.1,
+          "worst": -1052.6
+        },
+        "2023": {
+          "trades": 35,
+          "wins": 14,
+          "losses": 21,
+          "wr": 40.0,
+          "net": -894.4,
+          "max_drawdown": 2130.7,
+          "worst": -1455.6
+        },
+        "2024": {
+          "trades": 30,
+          "wins": 12,
+          "losses": 18,
+          "wr": 40.0,
+          "net": -2544.3,
+          "max_drawdown": 4017.3,
+          "worst": -866.8
+        },
+        "2025": {
+          "trades": 21,
+          "wins": 7,
+          "losses": 14,
+          "wr": 33.3333,
+          "net": -3996.6,
+          "max_drawdown": 4578.7,
+          "worst": -1002.0
+        }
+      },
+      "skip_reason_groups": {
+        "no_expirations_available": 60,
+        "no_expirations_in_90_150_dte": 7,
+        "no_tradable_strikes_liquidity_filter": 122,
+        "premium_exceeds_limit": 135
+      },
+      "recomputed_exit_date_order_max_drawdown_dollars": -14502.6,
+      "recomputed_exit_date_order_max_drawdown_pct_on_100000_capital": -14.5,
+      "source_reported_max_drawdown_dollars": -14550.6,
+      "source_reported_max_drawdown_pct_on_100000_capital": -14.55,
+      "drawdown_method_note": "Source portfolio stats use pandas quicksort on exit dates; independent stable date ordering can differ when multiple positions exit on the same date.",
+      "position_order_max_drawdown_dollars": -15506.0,
+      "source_commit": "79a687c885aca61b7311fb84cd46f661c22db096",
+      "run_command": "python main.py --input data/input/shorting313_clean.csv --offline",
+      "repeat_run_output_hashes_match": true
+    },
+    "bhairava-1dte-monday-555": {
+      "test_type": "claim_and_audit_inspection_not_independent_backtest",
+      "status": "unverified_rejected_as_proof",
+      "claimed_readme": "100% WR (37/37), 0.00% max drawdown, +980.3% ROI on INR 20,000",
+      "audit_rows": 37,
+      "non_traded_audit_rows": 15,
+      "non_traded_marked_false": 15,
+      "csv_recomputed_audit_fields": {
+        "pnl_1lot": {
+          "wins": 37,
+          "losses": 0,
+          "net": 33643.56,
+          "worst": 421.56
+        },
+        "pnl_20k": {
+          "wins": 37,
+          "losses": 0,
+          "net": 196058.72,
+          "worst": 690.62
+        },
+        "pnl_24lot": {
+          "wins": 37,
+          "losses": 0,
+          "net": 823535.5,
+          "worst": 10577.5
+        }
+      },
+      "actual_exit_based_diagnostic": {
+        "formula": "(exit_px - start_px) * 75 - 65",
+        "wins": 37,
+        "losses": 0,
+        "net": 32629.07,
+        "worst": 115.0,
+        "warning": "Diagnostic only; selected sessions and inconsistent audit fields are not independent verification."
+      },
+      "pts_captured_vs_exit_entry_mismatch_count": 15,
+      "tier_counts": {
+        "ATM Fallback": 3,
+        "Near-OTM 1 (ATM +- 50 Fallback)": 4,
+        "OTM 2 (ATM +- 100)": 30
+      }
+    }
+  },
+  "screened_sources": [
+    {
+      "source": "ramanauday1561/commodities-trading PR #72",
+      "url": "https://github.com/ramanauday1561/commodities-trading/pull/72",
+      "status": "negative_evidence_not_independent_rerun",
+      "reason": "PR reports 11-year 1 OTM skip-expiry-day result of -0.48 points (-Rs31); live 2-year result is not independent."
+    },
+    {
+      "source": "pappala8/zero-hero",
+      "url": "https://github.com/pappala8/zero-hero",
+      "status": "specification_only",
+      "reason": "Documentation specifies research gates but the inspected tree has no implementation or results."
+    },
+    {
+      "source": "kinseyecommerce-alt/victor- PR #64",
+      "url": "https://github.com/kinseyecommerce-alt/victor-/pull/64",
+      "status": "rule_only_no_result_evidence_inspected",
+      "reason": "PR adds OTM buying grammar but the inspected PR body contains no verified deep-OTM performance result."
+    },
+    {
+      "source": "lambdaclass/options_portfolio_backtester",
+      "url": "https://github.com/lambdaclass/options_portfolio_backtester",
+      "status": "framework_not_standalone_nse_strategy",
+      "reason": "deep_otm_put is a SPY tail-hedge preset and requires external data; it is not a standalone NSE buying strategy."
+    },
+    {
+      "source": "socials-zanskar/nubra-zero-hero-strategy-template",
+      "url": "https://github.com/socials-zanskar/nubra-zero-hero-strategy-template",
+      "status": "template_no_trades_by_default",
+      "reason": "Template returns no trades by default and contains no backtest evidence."
+    },
+    {
+      "source": "mrigtrade/nifty_otm_option_screener",
+      "url": "https://github.com/mrigtrade/nifty_otm_option_screener",
+      "status": "screener_not_buying_proof",
+      "reason": "Screener contains unverified option-selling claims, not deep-OTM buying evidence."
+    },
+    {
+      "source": "Aditya0049/NIFTY-OPTIONS-TRADING-AI",
+      "url": "https://github.com/Aditya0049/NIFTY-OPTIONS-TRADING-AI",
+      "status": "option_selling_not_buying",
+      "reason": "README describes ATM option selling with 60.89% WR, not deep-OTM buying."
+    },
+    {
+      "source": "tanmayy20/bull-gan-backtest",
+      "url": "https://github.com/tanmayy20/bull-gan-backtest",
+      "status": "multi_leg_us_stock_structure",
+      "reason": "Multi-leg stock-replacement structure, not a pure deep-OTM buying strategy."
+    },
+    {
+      "source": "Cao-YMGG/Zero-or-Hero",
+      "url": "https://github.com/Cao-YMGG/Zero-or-Hero",
+      "status": "not_verified_here",
+      "reason": "SPY paper-trading repository; not an independently verified NSE deep-OTM backtest."
+    },
+    {
+      "source": "M0-AR/price-action-zero-to-hero-live-benchmark-2026",
+      "url": "https://github.com/M0-AR/price-action-zero-to-hero-live-benchmark-2026",
+      "status": "equities_not_options",
+      "reason": "Price-action equity benchmark, not an options-buying strategy."
+    }
+  ]
+}

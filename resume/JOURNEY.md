@@ -64,3 +64,11 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - Nine F1 and fourteen spot sessions are partial/non-standard; 15 primary trades touch partial F1 sessions. Full period through 2026-09-30 remains blocked on genuine F1 data after 2024-10-31; no live edge is claimed.
 - Instrument/capital: one fixed 65-unit NIFTY near-month futures lot. Observed margin estimates ₹118,942–₹205,209; 2× max DD risk reference **₹608,715.10 per lot** plus actual margin/buffer. ₹5,000–₹15,000 cannot trade one lot.
 - Detailed results: `backtest/psar/RESULTS.md`; staged evidence: `harness/data/psar_comparison.json`; memory: `memory/2026-12-24/psar-backtest.md`.
+
+## Deep-OTM leveraged option buying research screen (2026-12-24)
+
+- Searched and inspected GitHub/web sources for deep-OTM and low-premium option buying; recomputed four NIFTY original trade logs and ran p123 unchanged source offline against its cache twice with identical output hashes.
+- **No verified high-WR deep-OTM buying candidate was found.** #6 expiry-lottery: 108 trades, 16.6667% WR, −₹30,974.29. #7 writer-flow: 1,320 trades, 38.6364% WR, +₹8,376.53 but max DD ₹218,965.23 and deep-OTM classification unproven. #8 p123: 155 executed / 324 skipped, 37.4194% WR, −$14,435.00. #9 Bhairava's 100% claim is selected-session audit evidence, not independent proof. #10/#11 are not deep OTM and are negative.
+- This was source inspection, original-log recomputation, an unchanged-source offline cached rerun, and a claim audit—not an independent full-period NSE option-chain backtest. No live trade was executed.
+- Deep-OTM evidence gate added to `AGENTS.md`: raw exit-based logs, all sessions including non-traded days, skip rate, PF/net/max DD/worst trade/loss frequency, costs and OOS where available are required; WR alone and selected-session/peak-price claims are not proof.
+- Full evidence: `backtest/deep_otm/`; staged JSON: `harness/data/deep_otm_research.json`; detailed memory log: `memory/2026-12-24/deep-otm-research.md`.

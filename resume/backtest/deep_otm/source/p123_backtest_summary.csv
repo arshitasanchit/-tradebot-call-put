@@ -1,0 +1,480 @@
+position_id,symbol,entry_date,exit_date,stock_return_pct,put_total_cost,put_pnl,combined_return_pct,hedge_effectiveness,num_rolls,num_profit_takes,skipped,skip_reason
+0,AA,2023-09-05,2023-09-11,-6.3678,1121.85,199.8,-5.4268,11.3265,0,0,False,
+1,AA,2023-10-02,2023-10-09,-7.0059,898.15,282.7,-5.9411,12.7861,0,0,False,
+2,AA,2023-12-18,2023-12-26,7.6972,1699.8,-663.6,5.6823,0.0,0,0,False,
+3,AA,2024-01-29,2024-02-05,-6.1064,955.8,716.4,-4.0408,32.0968,0,0,False,
+4,AA,2024-09-16,2024-09-23,-0.3795,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+5,AAL,2022-10-17,2022-10-24,1.626,1862.3,-622.6,-0.4382,0.0,0,0,False,
+6,AAON,2025-04-14,2025-04-21,-4.1515,0.0,0.0,0.0,0.0,0,0,True,"Premium $2253.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+7,ACAD,2021-05-17,2021-05-24,2.3018,0.0,0.0,0.0,0.0,0,0,True,"Premium $2306.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+8,ACHC,2024-06-03,2024-06-10,-0.4196,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+9,ACHC,2025-01-06,2025-01-13,-0.6035,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+10,ACHC,2025-03-31,2025-04-07,-11.8689,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+11,ADPT,2021-01-19,2021-01-25,-2.4124,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+12,ADPT,2021-02-16,2021-02-22,-4.7517,1501.3,-152.6,-5.3086,24.5338,0,0,False,
+13,AES,2023-10-23,2023-10-30,9.3979,1232.55,-440.1,7.9352,0.0,0,0,False,
+14,AFRM,2022-05-23,2022-05-31,23.8095,0.0,0.0,0.0,0.0,0,0,True,"Premium $3695.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+15,AFRM,2022-06-27,2022-07-05,-28.8712,0.0,0.0,0.0,0.0,0,0,True,"Premium $4306.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+16,AFRM,2022-09-12,2022-09-19,-16.4409,0.0,0.0,0.0,0.0,0,0,True,"Premium $3200.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+17,AFRM,2022-12-05,2022-12-12,-21.4261,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+18,AFRM,2023-03-27,2023-04-03,6.6667,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+19,AFRM,2023-05-08,2023-05-15,11.2334,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+20,AFRM,2023-07-17,2023-07-24,4.893,0.0,0.0,0.0,0.0,0,0,True,"Premium $2444.35 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+21,AFRM,2023-08-28,2023-09-05,20.2762,0.0,0.0,0.0,0.0,0,0,True,"Premium $3360.05 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+22,AFRM,2023-11-06,2023-11-13,-0.7583,0.0,0.0,0.0,0.0,0,0,True,"Premium $2979.75 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+23,AGIO,2020-12-28,2021-01-04,-4.9061,1282.6,24.8,-4.4535,2.7928,0,0,False,
+24,AGL,2022-02-07,2022-02-14,20.113,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+25,AGL,2022-03-07,2022-03-14,-0.4548,0.0,0.0,0.0,0.0,0,0,True,"Premium $2256.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+26,AGL,2023-03-06,2023-03-13,-9.0654,1272.15,205.7,-7.9466,8.2743,0,0,False,
+27,AGL,2023-04-17,2023-04-24,-13.4184,1506.5,112.0,-12.3883,2.8792,0,0,False,
+28,AGL,2024-02-12,2024-02-20,2.3222,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+29,AGL,2024-04-01,2024-04-08,-22.439,0.0,0.0,0.0,0.0,0,0,True,"Premium $3517.70 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+30,AGL,2024-04-22,2024-04-29,-7.3665,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+31,AI,2022-05-16,2022-05-23,4.1954,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+32,AL,2021-10-04,2021-10-11,0.7186,822.6,-265.2,-0.8286,0.0,0,0,False,
+33,ALB,2024-02-20,2024-02-26,-1.7199,1681.95,-536.4,-3.0445,85.1428,0,0,False,
+34,ALB,2024-04-01,2024-04-08,-5.1591,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+35,ALB,2024-05-06,2024-05-13,0.4828,1006.95,-191.4,-0.006,0.0,0,0,False,
+36,ALB,2024-08-26,2024-09-03,-4.3392,1242.6,354.8,-3.2565,22.399,0,0,False,
+37,ALNY,2021-01-11,2021-01-19,13.0049,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+38,ALNY,2023-08-21,2023-08-28,1.7622,821.3,-257.6,1.0492,0.0,0,0,False,
+39,AMC,2021-10-18,2021-10-25,-11.1901,1822.6,504.8,-7.2831,27.6451,0,0,False,
+40,AMC,2021-11-08,2021-11-15,-5.0141,0.0,0.0,0.0,0.0,0,0,True,"Premium $2662.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+41,AMC,2022-02-14,2022-02-22,-7.8067,0.0,0.0,0.0,0.0,0,0,True,"Premium $2946.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+42,AMC,2022-05-31,2022-06-06,-21.1429,0.0,0.0,0.0,0.0,0,0,True,"Premium $4809.75 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+43,AMC,2022-06-21,2022-06-27,-1.3333,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+44,AMC,2023-02-27,2023-03-06,4.1997,0.0,0.0,0.0,0.0,0,0,True,"Premium $9884.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+45,AMC,2024-02-12,2024-02-20,8.6758,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+46,AMC,2024-04-22,2024-04-29,4.0625,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+47,ANGI,2022-05-16,2022-05-23,-2.5794,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+48,APLS,2022-06-21,2022-06-27,2.7908,0.0,0.0,0.0,0.0,0,0,True,"Premium $3003.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+49,APLS,2022-09-06,2022-09-12,11.492,0.0,0.0,0.0,0.0,0,0,True,"Premium $4103.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+50,APLS,2022-10-03,2022-10-10,-13.7414,0.0,0.0,0.0,0.0,0,0,True,"Premium $4002.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+51,APLS,2023-08-14,2023-08-21,-6.5857,0.0,0.0,0.0,0.0,0,0,True,"Premium $3605.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+52,APLS,2023-10-16,2023-10-23,-3.9649,0.0,0.0,0.0,0.0,0,0,True,"Premium $3084.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+53,APLS,2024-01-02,2024-01-08,-0.885,0.0,0.0,0.0,0.0,0,0,True,"Premium $3603.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+54,APLS,2025-05-05,2025-05-12,-12.4908,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+55,APPN,2021-01-19,2021-01-25,20.2047,1171.0,-102.0,18.3552,0.0,0,0,False,
+56,APPN,2021-03-15,2021-03-22,-12.2781,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+57,APPN,2021-06-01,2021-06-07,0.8646,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+58,APPN,2022-02-28,2022-03-07,-8.846,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+59,AR,2024-02-20,2024-02-26,7.4276,894.75,-454.5,6.0058,0.0,0,0,False,
+60,ARMK,2022-04-25,2022-05-02,-3.7184,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+61,ARWR,2021-02-08,2021-02-16,-0.6805,1781.3,-262.6,-1.9514,215.2457,0,0,False,
+62,ASAN,2023-08-28,2023-09-05,-0.3673,0.0,0.0,0.0,0.0,0,0,True,"Premium $2389.10 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+63,ASAN,2023-10-02,2023-10-09,-9.3494,1626.05,232.9,-8.1729,8.0117,0,0,False,
+64,ASAN,2024-02-12,2024-02-20,-5.2041,1811.7,156.6,-4.5277,8.5294,0,0,False,
+65,ASAN,2024-04-29,2024-05-06,4.8121,1576.9,-293.8,3.9109,0.0,0,0,False,
+66,ASTS,2025-09-22,2025-09-29,6.832,0.0,0.0,0.0,0.0,0,0,True,"Premium $3125.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+67,ATRA,2021-05-17,2021-05-24,-6.9892,0.0,0.0,0.0,0.0,0,0,True,"Premium $2809.10 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+68,ATRA,2022-12-05,2022-12-12,-6.9474,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+69,ATRA,2023-04-24,2023-05-01,-10.0,0.0,0.0,0.0,0.0,0,0,True,"Premium $6893.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+70,AVAV,2025-04-14,2025-04-21,-2.152,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+71,AVT,2023-08-21,2023-08-28,2.5541,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+72,AZEK^25,2022-04-25,2022-05-02,-3.3937,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+73,AZTA,2023-03-27,2023-04-03,4.1266,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+74,BALL,2022-08-22,2022-08-29,-6.0312,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+75,BALL,2023-10-30,2023-11-06,7.7895,605.2,-410.4,6.6043,0.0,0,0,False,
+76,BBIO,2021-02-08,2021-02-16,-1.8424,801.3,-17.6,-1.8619,6.9292,0,0,False,
+77,BBIO,2021-07-06,2021-07-12,-0.7643,1501.95,-78.9,-1.0895,53.6733,0,0,False,
+78,BBIO,2021-12-20,2021-12-27,-69.8545,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+79,BBIO,2022-03-14,2022-03-21,28.8863,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+80,BBIO,2022-05-23,2022-05-31,-1.9815,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+81,BBIO,2024-12-02,2024-12-09,6.6269,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+82,BBIO,2024-12-30,2025-01-06,0.7527,0.0,0.0,0.0,0.0,0,0,True,"Premium $6118.45 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+83,BBIO,2025-02-18,2025-02-24,5.0857,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+84,BBIO,2025-03-24,2025-03-31,0.3989,0.0,0.0,0.0,0.0,0,0,True,"Premium $2152.15 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+85,BG,2025-06-16,2025-06-23,3.8937,353.25,-119.0,3.5714,0.0,0,0,False,
+86,BHVN.1^22,2021-02-01,2021-02-08,1.7717,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+87,BHVN.1^22,2021-05-24,2021-06-01,9.775,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+88,BHVN.1^22,2021-08-23,2021-08-30,4.3272,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+89,BHVN.1^22,2021-12-20,2021-12-27,10.8285,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+90,BHVN.1^22,2022-01-31,2022-02-07,2.4358,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+91,BILL,2020-11-23,2020-11-30,8.5377,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+92,BILL,2021-04-12,2021-04-19,2.9321,941.0,-282.0,1.055,0.0,0,0,False,
+93,BILL,2021-08-23,2021-08-30,37.9967,931.0,-597.0,33.6645,0.0,0,0,False,
+94,BILL,2022-02-07,2022-02-14,2.3956,1801.0,-467.0,0.3387,0.0,0,0,False,
+95,BIO,2024-09-03,2024-09-09,-0.6446,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+96,BLUE^25,2021-03-01,2021-03-08,-8.0599,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+97,BPMC^25,2024-11-04,2024-11-11,12.5358,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+98,BPMC^25,2025-03-03,2025-03-10,-10.149,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+99,BURL,2022-12-27,2023-01-03,3.2319,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+100,BYND,2021-01-19,2021-01-25,0.5171,771.0,-212.0,-0.9337,0.0,0,0,False,
+101,BYND,2022-01-10,2022-01-18,-5.1825,1411.95,108.6,-4.3548,10.1972,0,0,False,
+102,CAR,2023-11-06,2023-11-13,-7.6285,841.3,357.4,-6.6037,11.6265,0,0,False,
+103,CAR,2024-01-29,2024-02-05,-7.808,941.3,517.4,-6.1445,19.163,0,0,False,
+104,CAR,2024-05-06,2024-05-13,2.963,1201.95,-273.9,2.1112,0.0,0,0,False,
+105,CC,2024-03-11,2024-03-25,5.2591,723.45,-536.9,3.5969,0.0,0,0,False,
+106,CCL,2021-11-08,2021-11-15,-9.5822,489.9,229.2,-7.7918,16.0168,0,0,False,
+107,CCL,2021-12-13,2021-12-20,-5.3815,733.2,-158.4,-6.1404,19.7015,0,0,False,
+108,CCL,2022-10-24,2022-10-31,11.2207,0.0,0.0,0.0,0.0,0,0,True,"Premium $2577.75 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+109,CCL,2023-01-09,2023-01-17,14.5788,1869.45,-999.9,10.6549,0.0,0,0,False,
+110,CCL,2023-05-08,2023-05-15,-2.8571,1416.1,-61.2,-2.9149,6.2069,0,0,False,
+111,CCXI^22,2021-05-03,2021-05-10,-76.655,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+112,CELH,2021-12-27,2022-01-03,-0.2007,1741.95,-213.9,-1.0713,475.3406,0,0,False,
+113,CELH,2022-05-16,2022-05-23,6.014,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+114,CELH,2022-07-05,2022-07-11,19.7423,1442.6,-165.2,18.107,0.0,0,0,False,
+115,CFLT,2022-06-27,2022-07-05,-4.6751,0.0,0.0,0.0,0.0,0,0,True,"Premium $2570.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+116,CFLT,2022-10-03,2022-10-10,3.8994,0.0,0.0,0.0,0.0,0,0,True,"Premium $3007.80 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+117,CFLT,2022-10-24,2022-10-31,5.0118,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+118,CFLT,2023-04-03,2023-04-10,-5.077,0.0,0.0,0.0,0.0,0,0,True,"Premium $2407.80 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+119,CFLT,2024-06-17,2024-06-24,-2.6273,1829.1,86.8,-2.294,8.5517,0,0,False,
+120,CFLT,2024-08-19,2024-08-26,-2.5057,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+121,CFLT,2024-10-07,2024-10-14,9.7168,0.0,0.0,0.0,0.0,0,0,True,"Premium $2767.35 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+122,CHPT,2022-07-25,2022-08-01,9.2619,0.0,0.0,0.0,0.0,0,0,True,"Premium $2691.35 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+123,CHPT,2022-09-12,2022-09-19,-1.2907,1997.1,156.8,-0.6131,48.6956,0,0,False,
+124,CHWY,2022-06-06,2022-06-13,-5.5012,0.0,0.0,0.0,0.0,0,0,True,"Premium $2965.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+125,CHWY,2022-10-10,2022-10-17,-5.0497,0.0,0.0,0.0,0.0,0,0,True,"Premium $2685.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+126,CLF,2025-03-17,2025-03-24,-7.8469,0.0,0.0,0.0,0.0,0,0,True,"Premium $2910.05 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+127,COIN,2022-09-12,2022-09-19,-12.9782,0.0,0.0,0.0,0.0,0,0,True,"Premium $2626.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+128,COIN,2023-04-17,2023-04-24,-12.1573,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+129,COIN,2023-05-08,2023-05-15,4.4723,0.0,0.0,0.0,0.0,0,0,True,"Premium $3363.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+130,COIN,2023-06-26,2023-07-03,19.8036,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+131,COMP,2022-03-28,2022-04-04,-3.1537,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+132,CPNG,2022-06-21,2022-06-27,7.9602,0.0,0.0,0.0,0.0,0,0,True,"Premium $2533.65 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+133,CRWV,2025-09-02,2025-09-08,-7.9789,0.0,0.0,0.0,0.0,0,0,True,"Premium $3282.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+134,CTLT^24,2023-05-01,2023-05-08,-28.8711,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+135,CTLT^24,2023-05-22,2023-05-30,1.9543,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+136,CTLT^24,2023-10-16,2023-10-23,-10.5105,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+137,CTLT^24,2023-11-20,2023-11-27,-0.2268,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+138,CVNA,2021-06-01,2021-06-07,4.1832,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+139,CVNA,2022-02-28,2022-03-07,-28.3646,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+140,CYTK,2024-06-10,2024-06-17,1.9205,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+141,CYTK,2024-10-07,2024-10-14,-3.1921,0.0,0.0,0.0,0.0,0,0,True,"Premium $3294.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+142,CYTK,2025-01-27,2025-02-03,-4.998,0.0,0.0,0.0,0.0,0,0,True,"Premium $2005.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+143,CYTK,2025-02-24,2025-03-03,-8.4941,0.0,0.0,0.0,0.0,0,0,True,"Premium $3014.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+144,CZR,2022-07-25,2022-08-01,5.9058,1833.9,-610.8,3.2847,0.0,0,0,False,
+145,CZR,2022-10-10,2022-10-17,-1.393,0.0,0.0,0.0,0.0,0,0,True,"Premium $2525.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+146,D,2024-01-08,2024-01-16,-3.7597,325.2,29.6,-3.6538,2.0109,0,0,False,
+147,DCT^23,2021-07-19,2021-07-26,5.283,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+148,DJT,2024-10-07,2024-10-14,50.2677,0.0,0.0,0.0,0.0,0,0,True,"Premium $10695.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+149,DJT,2025-04-21,2025-04-28,23.095,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+150,DKNG,2022-07-18,2022-07-25,2.1624,0.0,0.0,0.0,0.0,0,0,True,"Premium $2413.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+151,DKNG,2022-10-31,2022-11-07,-23.9974,0.0,0.0,0.0,0.0,0,0,True,"Premium $2423.70 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+152,DKNG,2022-11-21,2022-11-28,-3.5064,0.0,0.0,0.0,0.0,0,0,True,"Premium $3090.35 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+153,DKNG,2023-11-06,2023-11-13,1.7004,886.5,-193.0,1.1058,0.0,0,0,False,
+154,DKNG,2024-01-22,2024-01-29,1.6949,1256.5,-333.0,0.7937,0.0,0,0,False,
+155,DNA,2023-01-17,2023-01-23,-9.7297,0.0,0.0,0.0,0.0,0,0,True,"Premium $4444.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+156,DNA,2023-04-10,2023-04-17,-2.2388,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+157,DNLI,2023-11-06,2023-11-13,-27.1729,1930.4,2259.2,-19.6302,23.771,0,0,False,
+158,DNLI,2024-02-12,2024-02-20,-8.5588,0.0,0.0,0.0,0.0,0,0,True,"Premium $3513.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+159,DOW,2025-08-18,2025-08-25,7.2961,1864.05,-727.6,5.2139,0.0,0,0,False,
+160,DOW,2025-10-27,2025-11-03,-5.64,1389.75,745.5,-3.5215,35.2482,0,0,False,
+161,ED,2023-03-13,2023-03-20,5.8013,256.95,-123.9,5.2957,0.0,0,0,False,
+162,ESTC,2020-11-23,2020-11-30,6.6572,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+163,ESTC,2021-01-19,2021-01-25,3.9421,561.0,48.0,4.0937,0.0,0,0,False,
+164,ESTC,2022-08-29,2022-09-06,0.7159,1141.95,116.1,1.14,0.0,0,0,False,
+165,EXAS,2023-03-06,2023-03-13,-8.1471,1562.6,-35.2,-7.8268,1.5884,0,0,False,
+166,EXAS,2024-06-24,2024-07-01,-5.1248,0.0,0.0,0.0,0.0,0,0,True,"Premium $2120.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+167,FATE,2021-09-20,2021-09-27,-5.3378,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+168,FATE,2021-12-20,2021-12-27,8.8927,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+169,FMC,2024-02-05,2024-02-12,-13.4833,903.9,187.2,-12.6458,3.8566,0,0,False,
+170,FMC,2025-08-25,2025-09-02,-4.6952,770.85,100.8,-4.3287,5.8639,0,0,False,
+171,FSLR,2021-04-26,2021-05-03,-12.7277,443.3,385.4,-10.3043,17.023,0,0,False,
+172,FSLR,2025-07-07,2025-07-14,-11.2022,1261.3,582.4,-9.2908,14.2049,0,0,False,
+173,FSLY,2021-03-15,2021-03-22,-5.7211,811.3,7.4,-5.3844,0.8525,0,0,False,
+174,FSLY,2021-10-18,2021-10-25,8.1325,658.6,-253.2,6.4666,0.0,0,0,False,
+175,FYBR,2023-05-01,2023-05-08,-12.8546,779.1,611.8,-10.6547,15.069,0,0,False,
+176,GAP,2022-01-31,2022-02-07,-2.6136,0.0,0.0,0.0,0.0,0,0,True,No expirations in 90-150 DTE range
+177,GH,2021-08-30,2021-09-07,6.9956,641.0,-327.0,4.1048,0.0,0,0,False,
+178,GH,2021-11-29,2021-12-06,-16.6065,781.0,268.0,-13.1733,14.9387,0,0,False,
+179,GH,2021-12-20,2021-12-27,-3.2099,1521.3,-372.6,-4.697,57.3231,0,0,False,
+180,GH,2022-02-07,2022-02-14,-0.4026,0.0,0.0,0.0,0.0,0,0,True,"Premium $2101.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+181,GH,2022-05-31,2022-06-06,-9.0761,0.0,0.0,0.0,0.0,0,0,True,"Premium $3403.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+182,GH,2025-08-11,2025-08-18,7.8191,1845.2,-810.4,5.7224,0.0,0,0,False,
+183,GKOS,2025-11-03,2025-11-10,-4.8927,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+184,GLFE,2022-03-14,2022-03-21,-2.2222,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+185,GLFE,2022-05-16,2022-05-23,0.6536,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+186,GLFE,2022-10-31,2022-11-07,-14.4412,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+187,GME,2022-03-28,2022-04-04,9.8697,1811.0,-237.0,7.4255,0.0,0,0,False,
+188,GME,2022-05-31,2022-06-06,-1.392,0.0,0.0,0.0,0.0,0,0,True,"Premium $5941.30 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+189,GME,2022-07-18,2022-07-25,-75.8621,0.0,0.0,0.0,0.0,0,0,True,"Premium $4261.30 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+190,GME,2022-09-19,2022-09-26,-12.9698,0.0,0.0,0.0,0.0,0,0,True,"Premium $3380.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+191,GME,2022-11-21,2022-11-28,-3.2633,0.0,0.0,0.0,0.0,0,0,True,"Premium $5012.15 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+192,GME,2023-01-17,2023-01-23,-4.8316,0.0,0.0,0.0,0.0,0,0,True,"Premium $3570.45 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+193,GME,2023-02-21,2023-02-27,-8.0638,0.0,0.0,0.0,0.0,0,0,True,"Premium $3401.45 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+194,GME,2024-04-29,2024-05-06,26.6047,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+195,GME,2024-06-03,2024-06-10,-27.9174,0.0,0.0,0.0,0.0,0,0,True,"Premium $12245.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+196,GME,2024-09-09,2024-09-16,-12.0052,0.0,0.0,0.0,0.0,0,0,True,"Premium $3377.05 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+197,GME,2025-03-24,2025-03-31,-15.5819,0.0,0.0,0.0,0.0,0,0,True,"Premium $2409.75 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+198,GNRC,2023-01-03,2023-01-09,-0.1753,0.0,0.0,0.0,0.0,0,0,True,"Premium $2131.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+199,GTLB,2022-12-12,2022-12-19,5.6344,0.0,0.0,0.0,0.0,0,0,True,"Premium $2163.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+200,GTLB,2023-03-06,2023-03-13,-19.8728,0.0,0.0,0.0,0.0,0,0,True,"Premium $2653.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+201,GTLB,2023-10-09,2023-10-16,1.6641,1325.2,-210.4,1.0422,0.0,0,0,False,
+202,GTLB,2025-04-28,2025-05-05,-2.8801,0.0,0.0,0.0,0.0,0,0,True,"Premium $2045.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+203,GTLB,2025-06-30,2025-07-07,1.0081,1490.85,-416.7,-0.0063,0.0,0,0,False,
+204,GTLB,2025-07-28,2025-08-04,-11.1134,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+205,GTLB,2025-08-18,2025-08-25,2.4534,1490.85,-326.7,1.5697,0.0,0,0,False,
+206,GTLS,2022-02-28,2022-03-07,13.9517,1081.3,-127.6,12.9002,0.0,0,0,False,
+207,GTLS,2022-05-02,2022-05-09,-1.9808,951.0,-82.0,-2.3354,24.5509,0,0,False,
+208,HCP^25,2022-10-03,2022-10-10,-0.8338,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+209,HOOD,2022-09-06,2022-09-12,12.9066,0.0,0.0,0.0,0.0,0,0,True,"Premium $2077.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+210,HOOD,2022-10-03,2022-10-10,7.9641,149.3,-26.6,6.1766,0.0,0,0,False,
+211,HQY,2022-10-17,2022-10-24,4.4857,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+212,HTZ,2023-05-01,2023-05-08,-1.7889,1000.35,-62.7,-1.9253,11.0,0,0,False,
+213,HTZ,2023-08-14,2023-08-21,-0.2882,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+214,IAC,2023-01-09,2023-01-17,4.5509,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+215,IBRX,2021-12-27,2022-01-03,-13.4181,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+216,ICUI,2024-02-12,2024-02-20,3.921,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+217,ILMN,2023-03-06,2023-03-13,-3.3959,521.0,3.0,-3.3042,0.4005,0,0,False,
+218,INSM,2025-04-21,2025-04-28,-3.2801,0.0,0.0,0.0,0.0,0,0,True,"Premium $2463.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+219,INSM,2025-06-02,2025-06-09,5.7923,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+220,INSP,2024-09-09,2024-09-16,-4.3093,0.0,0.0,0.0,0.0,0,0,True,"Premium $2081.30 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+221,INTC,2023-03-13,2023-03-20,11.4435,480.15,-212.3,10.5496,0.0,0,0,False,
+222,INTC,2025-01-21,2025-01-27,-5.5379,1217.7,435.6,-4.3071,19.836,0,0,False,
+223,INTC,2025-03-17,2025-03-24,1.208,1050.4,35.2,1.2641,0.0,0,0,False,
+224,INTC,2025-08-18,2025-08-25,6.25,970.4,-268.8,5.4132,0.0,0,0,False,
+225,IONQ,2025-09-02,2025-09-08,2.571,0.0,0.0,0.0,0.0,0,0,True,"Premium $2021.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+226,IONQ,2025-11-03,2025-11-10,-6.1748,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+227,IONS,2024-12-09,2024-12-16,-5.5384,0.0,0.0,0.0,0.0,0,0,True,"Premium $3605.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+228,IOT,2023-08-28,2023-09-05,21.7939,1867.8,-1455.6,16.0399,0.0,0,0,False,
+229,IOT,2024-04-29,2024-05-06,5.6978,1987.15,-866.8,3.3616,0.0,0,0,False,
+230,IOT,2024-07-01,2024-07-08,9.4345,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+231,IRM,2023-08-28,2023-09-05,3.7061,203.25,-69.0,3.4579,0.0,0,0,False,
+232,ITCI^25,2022-09-06,2022-09-12,1.0867,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+233,ITCI^25,2022-10-03,2022-10-10,2.3856,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+234,ITCI^25,2022-11-07,2022-11-14,3.5673,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+235,ITCI^25,2023-09-11,2023-09-18,-6.8954,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+236,ITCI^25,2024-03-25,2024-04-01,-0.5604,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+237,JOBY,2025-11-03,2025-11-10,-7.9552,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+238,JWN^25,2022-03-07,2022-03-14,-5.3476,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+239,KMX,2022-05-09,2022-05-16,-1.1189,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+240,KNF,2025-11-10,2025-11-17,-2.35,1923.9,-847.8,-4.1408,84.1071,0,0,False,
+241,LCID,2022-09-19,2022-09-26,-12.5156,0.0,0.0,0.0,0.0,0,0,True,"Premium $2314.40 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+242,LCID,2023-03-27,2023-04-03,-4.2169,0.0,0.0,0.0,0.0,0,0,True,"Premium $4257.75 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+243,LCID,2023-05-01,2023-05-08,-2.3929,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+244,LCID,2023-07-03,2023-07-10,8.2153,0.0,0.0,0.0,0.0,0,0,True,"Premium $3341.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+245,LCID,2023-07-31,2023-08-07,-11.1406,0.0,0.0,0.0,0.0,0,0,True,"Premium $2281.65 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+246,LCID,2023-10-02,2023-10-09,-10.2334,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+247,LCID,2024-02-05,2024-02-12,7.5269,0.0,0.0,0.0,0.0,0,0,True,"Premium $5241.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+248,LCID,2025-03-24,2025-03-31,-7.7551,0.0,0.0,0.0,0.0,0,0,True,"Premium $4714.35 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+249,LHCG^23,2021-12-13,2021-12-20,-3.4564,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+250,LINE,2025-10-06,2025-10-13,-5.1416,1310.85,33.3,-4.8842,1.713,0,0,False,
+251,LMND,2022-03-21,2022-03-28,-4.4118,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+252,LNWO,2023-10-16,2023-10-23,-3.5983,0.0,0.0,0.0,0.0,0,0,True,No expirations in 90-150 DTE range
+253,LOGC,2021-12-27,2022-01-03,-10.1284,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+254,LUV,2024-04-22,2024-04-29,-10.2069,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+255,LVS,2022-07-05,2022-07-11,-4.2044,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+256,LYFT,2021-02-08,2021-02-16,9.079,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+257,LYFT,2021-11-08,2021-11-15,-1.8155,334.95,119.1,-1.0581,40.5102,0,0,False,
+258,LYFT,2021-12-27,2022-01-03,-1.2517,594.6,-95.2,-1.7347,43.2728,0,0,False,
+259,LYFT,2022-09-12,2022-09-19,-11.2761,0.0,0.0,0.0,0.0,0,0,True,"Premium $2049.45 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+260,LYFT,2022-10-24,2022-10-31,7.8693,0.0,0.0,0.0,0.0,0,0,True,"Premium $2470.65 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+261,LYFT,2023-01-03,2023-01-09,8.3186,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+262,LYFT,2023-03-20,2023-03-27,0.6546,1729.5,51.0,0.7805,0.0,0,0,False,
+263,LYV,2021-05-17,2021-05-24,5.21,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+264,MARA,2025-03-10,2025-03-17,-14.0799,0.0,0.0,0.0,0.0,0,0,True,"Premium $4941.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+265,MARA,2025-04-14,2025-04-28,11.6712,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+266,MDB,2021-04-12,2021-04-19,5.725,921.0,-7.0,5.5281,0.0,0,0,False,
+267,MDB,2021-05-24,2021-06-01,1.8112,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+268,MDB,2022-03-21,2022-03-28,3.8666,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+269,MDB,2022-06-06,2022-06-13,-8.8044,0.0,0.0,0.0,0.0,0,0,True,"Premium $2271.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+270,MDB,2022-08-29,2022-09-06,-30.1853,0.0,0.0,0.0,0.0,0,0,True,"Premium $2761.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+271,MDB,2022-12-12,2022-12-19,4.4145,0.0,0.0,0.0,0.0,0,0,True,"Premium $2461.30 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+272,MDGL,2024-12-30,2025-01-06,3.1613,1361.0,-607.0,1.1447,0.0,0,0,False,
+273,MDGL,2025-01-27,2025-02-03,7.1908,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+274,MDGL,2025-03-17,2025-03-24,-1.74,1451.0,-187.0,-2.1838,30.7061,0,0,False,
+275,MDGL,2025-08-11,2025-08-18,2.977,1471.0,-1002.0,0.0641,0.0,0,0,False,
+276,MGM,2021-02-08,2021-02-16,2.2044,693.25,-4.0,2.0982,0.0,0,0,False,
+277,MPW,2023-10-30,2023-11-06,7.8156,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+278,MPW,2024-04-01,2024-04-08,-12.766,0.0,0.0,0.0,0.0,0,0,True,"Premium $4913.40 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+279,MQ,2023-04-03,2023-04-10,-0.9217,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+280,MRNA,2023-09-18,2023-09-25,-12.8585,1456.95,498.6,-10.938,11.3177,0,0,False,
+281,MRNA,2024-02-26,2024-03-04,1.0354,1166.6,-169.2,0.5663,0.0,0,0,False,
+282,MRNA,2024-12-02,2024-12-09,3.3233,0.0,0.0,0.0,0.0,0,0,True,"Premium $2645.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+283,MRNA,2025-01-06,2025-01-13,-24.3182,0.0,0.0,0.0,0.0,0,0,True,"Premium $2485.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+284,MRNA,2025-01-27,2025-02-03,-6.5084,0.0,0.0,0.0,0.0,0,0,True,"Premium $2376.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+285,MRNA,2025-02-24,2025-03-03,-7.9693,0.0,0.0,0.0,0.0,0,0,True,"Premium $2757.15 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+286,MRNA,2025-03-10,2025-03-17,-1.1648,0.0,0.0,0.0,0.0,0,0,True,"Premium $3307.15 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+287,MRNA,2025-05-27,2025-06-02,0.4853,0.0,0.0,0.0,0.0,0,0,True,"Premium $3744.75 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+288,MRSN^26,2021-08-09,2021-08-16,-2.2077,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+289,MRSN^26,2021-08-30,2021-09-07,1.766,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+290,MRSN^26,2021-12-27,2022-01-03,0.7987,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+291,MRSN^26,2022-04-04,2022-04-11,-0.9281,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+292,MRTX^24,2021-05-03,2021-05-10,-10.7257,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+293,MRTX^24,2022-05-23,2022-05-31,-37.2049,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+294,MSTR,2024-08-26,2024-09-03,-10.8831,0.0,0.0,0.0,0.0,0,0,True,"Premium $4741.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+295,MSTR,2024-09-16,2024-09-23,7.6339,0.0,0.0,0.0,0.0,0,0,True,"Premium $3616.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+296,MSTR,2024-12-16,2024-12-23,-15.7389,0.0,0.0,0.0,0.0,0,0,True,"Premium $5561.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+297,NCLH,2021-05-03,2021-05-10,-8.948,975.9,313.2,-6.9133,18.7097,0,0,False,
+298,NCLH,2021-12-13,2021-12-20,-6.7271,1045.2,-78.4,-6.7725,6.9504,0,0,False,
+299,NCLH,2022-10-17,2022-10-24,11.0698,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+300,NCLH,2024-07-01,2024-07-08,-6.5957,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+301,NCLH,2024-08-26,2024-09-03,0.4005,1158.3,-149.6,0.0111,0.0,0,0,False,
+302,NCLH,2025-06-09,2025-06-16,-9.0909,1273.0,284.0,-8.1129,7.8889,0,0,False,
+303,NCNO,2022-03-07,2022-03-14,-12.6393,0.0,0.0,0.0,0.0,0,0,True,"Premium $2042.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+304,NET,2021-10-11,2021-10-18,23.85,426.0,-165.0,21.94,0.0,0,0,False,
+305,NET,2022-02-07,2022-02-14,1.177,1371.3,-272.6,-0.1294,0.0,0,0,False,
+306,NET,2022-06-27,2022-07-05,-13.1625,0.0,0.0,0.0,0.0,0,0,True,"Premium $2853.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+307,NET,2022-12-12,2022-12-19,-2.6126,0.0,0.0,0.0,0.0,0,0,True,"Premium $2223.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+308,NFE,2024-10-07,2024-10-14,-9.5144,0.0,0.0,0.0,0.0,0,0,True,"Premium $5626.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+309,NFE,2025-03-24,2025-03-31,-24.1071,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+310,NFE,2025-05-05,2025-05-12,21.5488,0.0,0.0,0.0,0.0,0,0,True,"Premium $8753.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+311,NKLAQ^25,2022-05-31,2022-06-06,-5.035,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+312,NKTR,2021-02-01,2021-02-08,-11.0288,0.0,0.0,0.0,0.0,0,0,True,"Premium $2104.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+313,NOV,2022-10-10,2022-10-17,-0.4357,1450.4,-260.8,-1.2613,203.7485,0,0,False,
+314,NTRA,2022-01-31,2022-02-07,6.11,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+315,NTRA,2022-05-23,2022-05-31,4.5685,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+316,NTRA,2023-08-07,2023-08-14,9.5388,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+317,NTRA,2024-08-12,2024-08-19,7.3273,0.0,0.0,0.0,0.0,0,0,True,"Premium $2251.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+318,NTRA,2025-02-03,2025-02-10,1.3964,1581.3,-322.6,0.4416,0.0,0,0,False,
+319,NVRO^25,2022-02-14,2022-02-22,-8.4443,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+320,NVTAQ^24,2021-08-30,2021-09-07,8.8083,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+321,NVTAQ^24,2021-12-20,2021-12-27,-8.8202,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+322,NVTAQ^24,2022-02-28,2022-03-07,-21.8303,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+323,NWL,2022-12-12,2022-12-19,-2.8422,819.95,142.6,-2.3167,16.3158,0,0,False,
+324,OGS,2021-03-08,2021-03-15,1.4678,1001.3,-832.6,-3.8768,0.0,0,0,False,
+325,ONEM^23,2021-04-05,2021-04-12,0.8625,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+326,ONEM^23,2021-06-01,2021-06-07,-9.4839,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+327,OPEN,2022-04-18,2022-04-25,-19.8395,0.0,0.0,0.0,0.0,0,0,True,"Premium $3159.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+328,OPEN,2022-08-08,2022-08-15,8.2759,0.0,0.0,0.0,0.0,0,0,True,"Premium $3196.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+329,OPEN,2022-11-28,2022-12-05,-15.2709,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+330,ORA,2022-07-05,2022-07-11,-0.24,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+331,ORA,2023-03-13,2023-03-20,-5.9077,422.6,294.8,-4.9875,14.5365,0,0,False,
+332,OSCR,2021-12-13,2021-12-20,-25.0923,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+333,OSH^23,2021-10-25,2021-11-01,1.4766,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+334,OSH^23,2022-02-14,2022-02-22,-20.7361,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+335,PEN,2022-09-06,2022-09-12,23.1214,1621.3,-1052.6,19.0239,0.0,0,0,False,
+336,PLAN^22,2021-02-08,2021-02-16,5.4713,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+337,PLAN^22,2021-04-12,2021-04-19,2.27,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+338,PLUG,2021-09-20,2021-09-27,6.3587,886.55,-397.6,3.928,0.0,0,0,False,
+339,PLUG,2021-10-11,2021-10-18,14.3803,729.9,-415.8,11.3249,0.0,0,0,False,
+340,PLUG,2022-05-31,2022-06-06,-3.321,0.0,0.0,0.0,0.0,0,0,True,"Premium $2059.80 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+341,PLUG,2023-07-10,2023-07-17,15.0801,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+342,PLUG,2023-10-16,2023-10-23,-18.4532,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+343,PLUG,2023-12-04,2023-12-11,-13.0435,0.0,0.0,0.0,0.0,0,0,True,"Premium $5252.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+344,PLUG,2024-01-29,2024-02-05,29.5322,0.0,0.0,0.0,0.0,0,0,True,"Premium $5362.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+345,PLUG,2024-03-04,2024-03-11,3.2134,148.95,-5.4,2.4393,0.0,0,0,False,
+346,PLUG,2024-05-06,2024-05-13,-6.4286,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+347,PODD,2023-10-23,2023-10-30,-5.8869,0.0,0.0,0.0,0.0,0,0,True,"Premium $3271.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+348,POR,2024-04-22,2024-04-29,-0.2558,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+349,PSKY,2022-11-21,2022-11-28,5.4662,0.0,0.0,0.0,0.0,0,0,True,No expirations in 90-150 DTE range
+350,PSKY,2023-01-09,2023-01-17,4.5905,0.0,0.0,0.0,0.0,0,0,True,No expirations in 90-150 DTE range
+351,PSKY,2023-09-18,2023-09-25,-9.0064,0.0,0.0,0.0,0.0,0,0,True,No expirations in 90-150 DTE range
+352,PSKY,2023-11-06,2023-11-13,-8.0214,0.0,0.0,0.0,0.0,0,0,True,No expirations in 90-150 DTE range
+353,PTON,2021-09-13,2021-09-20,-10.7944,416.0,225.5,-8.4995,18.3782,0,0,False,
+354,QBTS,2025-07-07,2025-07-14,-9.7546,0.0,0.0,0.0,0.0,0,0,True,"Premium $4039.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+355,QBTS,2025-11-03,2025-11-10,-19.535,0.0,0.0,0.0,0.0,0,0,True,"Premium $6656.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+356,RARE,2021-08-09,2021-08-16,4.2108,861.3,-37.6,3.8142,0.0,0,0,False,
+357,RARE,2021-08-30,2021-09-07,8.1589,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+358,RARE,2021-11-01,2021-11-08,-0.2632,901.3,-372.6,-2.3647,846.8135,0,0,False,
+359,RBLX,2023-03-06,2023-03-13,-6.4392,0.0,0.0,0.0,0.0,0,0,True,"Premium $2062.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+360,RBLX,2023-05-15,2023-05-22,3.0891,1445.85,-286.2,2.1875,0.0,0,0,False,
+361,RBLX,2023-10-02,2023-10-09,2.8305,1283.15,-294.8,1.8317,0.0,0,0,False,
+362,RCL,2021-12-13,2021-12-20,-5.0616,621.3,7.4,-4.8093,0.9893,0,0,False,
+363,RCL,2022-10-17,2022-10-24,6.9783,0.0,0.0,0.0,0.0,0,0,True,"Premium $2673.90 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+364,RCM^24,2022-12-05,2022-12-12,5.2361,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+365,RCM^24,2023-03-27,2023-04-03,4.7222,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+366,RETA^23,2020-12-28,2021-01-04,-8.6123,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+367,RETA^23,2021-05-24,2021-06-01,17.6976,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+368,RH,2024-05-06,2024-05-13,6.0683,671.0,-102.0,5.5671,0.0,0,0,False,
+369,RH,2024-07-01,2024-07-08,-1.9427,1721.3,-222.6,-2.3164,23.4316,0,0,False,
+370,RH,2024-09-16,2024-09-23,4.695,1281.0,-362.0,3.4595,0.0,0,0,False,
+371,RH,2024-10-21,2024-10-28,-9.3224,1321.0,293.0,-8.2206,8.6227,0,0,False,
+372,RH,2025-04-28,2025-05-05,2.5884,0.0,0.0,0.0,0.0,0,0,True,"Premium $3081.30 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+373,RIVN,2022-09-12,2022-09-19,2.6441,1383.9,31.2,2.6217,0.0,0,0,False,
+374,RIVN,2023-04-03,2023-04-10,-6.2827,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+375,RIVN,2023-09-05,2023-09-11,1.4243,1879.8,-219.6,0.5943,0.0,0,0,False,
+376,RIVN,2023-10-02,2023-10-09,-23.5687,0.0,0.0,0.0,0.0,0,0,True,"Premium $2179.45 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+377,RIVN,2024-03-11,2024-03-18,-13.0536,0.0,0.0,0.0,0.0,0,0,True,"Premium $2555.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+378,RIVN,2024-05-06,2024-05-13,-1.5686,0.0,0.0,0.0,0.0,0,0,True,"Premium $3299.40 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+379,RIVN,2025-01-06,2025-01-13,-17.765,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+380,RIVN,2025-03-24,2025-03-31,1.6477,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+381,RIVN,2025-07-21,2025-07-28,0.9342,0.0,0.0,0.0,0.0,0,0,True,"Premium $2077.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+382,RIVN,2025-08-25,2025-09-02,1.9157,1265.85,-342.2,0.9788,0.0,0,0,False,
+383,RNG,2022-11-14,2022-11-21,-9.9294,1894.55,200.9,-8.6183,7.2843,0,0,False,
+384,ROKU,2022-09-19,2022-09-26,-16.1814,0.0,0.0,0.0,0.0,0,0,True,"Premium $2062.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+385,ROKU,2023-03-20,2023-03-27,-2.0204,0.0,0.0,0.0,0.0,0,0,True,"Premium $2228.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+386,RUN,2022-02-28,2022-03-07,1.1972,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+387,RUN,2022-05-09,2022-05-16,-7.3073,0.0,0.0,0.0,0.0,0,0,True,"Premium $2546.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+388,RUN,2023-04-03,2023-04-10,-10.3691,0.0,0.0,0.0,0.0,0,0,True,"Premium $2795.10 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+389,S,2022-06-21,2022-06-27,11.9611,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+390,S,2022-12-12,2022-12-19,-10.2081,0.0,0.0,0.0,0.0,0,0,True,"Premium $2313.00 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+391,S,2023-01-03,2023-01-09,-9.9267,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+392,S,2024-06-17,2024-06-24,-0.8161,1273.65,-447.3,-1.9119,142.0004,0,0,False,
+393,S,2024-10-14,2024-10-21,-2.618,1568.45,-146.9,-2.9054,15.9155,0,0,False,
+394,SAM,2022-05-02,2022-05-09,-1.8781,1431.0,278.0,-1.0957,39.4325,0,0,False,
+395,SDGR,2021-03-22,2021-03-29,-8.7647,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+396,SEM,2022-05-16,2022-05-23,-3.9453,0.0,0.0,0.0,0.0,0,0,True,"Premium $2660.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+397,SFIX,2021-09-27,2021-10-04,-8.4643,1158.6,388.8,-5.87,26.0869,0,0,False,
+398,SITM,2023-05-22,2023-05-30,12.8737,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+399,SKLZ,2021-10-25,2021-11-01,8.5714,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+400,SKLZ,2022-03-21,2022-03-28,-4.4025,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+401,SLAB,2022-05-02,2022-05-09,0.992,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+402,SLAB,2022-09-19,2022-09-26,-3.3876,981.3,37.4,-3.1203,4.3387,0,0,False,
+403,SLAB,2024-04-01,2024-04-08,-7.4747,801.3,207.4,-6.569,9.6645,0,0,False,
+404,SMAR^25,2021-08-23,2021-08-30,6.7391,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+405,SMAR^25,2021-12-06,2021-12-13,8.9504,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+406,SMAR^25,2022-09-06,2022-09-12,12.635,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+407,SMAR^25,2023-03-20,2023-03-27,0.942,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+408,SMCI,2024-10-14,2024-10-21,-1.6295,0.0,0.0,0.0,0.0,0,0,True,"Premium $2384.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+409,SMCI,2024-11-25,2024-12-02,4.8716,0.0,0.0,0.0,0.0,0,0,True,"Premium $4906.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+410,SMCI,2025-02-10,2025-02-18,34.2105,0.0,0.0,0.0,0.0,0,0,True,"Premium $3956.50 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+411,SMCI,2025-03-17,2025-03-24,-4.3814,0.0,0.0,0.0,0.0,0,0,True,"Premium $3470.85 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+412,SMCI,2025-04-28,2025-05-05,-9.4143,0.0,0.0,0.0,0.0,0,0,True,"Premium $3109.15 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+413,SNAP,2020-11-23,2020-11-30,-2.293,970.6,42.8,-1.9646,9.9074,0,0,False,
+414,SNAP,2021-04-12,2021-04-19,-3.7255,724.95,108.6,-3.0325,15.4701,0,0,False,
+415,SNAP,2021-07-26,2021-08-02,-3.8063,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+416,SPCE,2021-08-09,2021-08-16,-22.4545,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+417,SPCE,2021-09-20,2021-09-27,-1.2584,1516.55,-289.1,-2.6561,129.0626,0,0,False,
+418,SPCE,2022-03-21,2022-03-28,2.0496,1808.95,-317.4,0.5171,0.0,0,0,False,
+419,SPLK^24,2020-12-28,2021-01-04,-5.927,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+420,SPLK^24,2022-03-07,2022-03-14,-6.0509,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+421,SRPT,2022-01-31,2022-02-07,4.7872,1651.95,-491.4,2.261,0.0,0,0,False,
+422,SRPT,2024-12-02,2024-12-09,-2.7576,0.0,0.0,0.0,0.0,0,0,True,"Premium $2011.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+423,SWK,2023-10-30,2023-11-06,6.722,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+424,TDOC,2021-06-01,2021-06-07,-3.9579,486.0,-19.5,-3.9596,3.202,0,0,False,
+425,TEM,2025-08-11,2025-08-18,20.5799,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+426,TEM,2025-10-06,2025-10-13,2.2115,1922.6,-5.2,2.0874,0.0,0,0,False,
+427,TOST,2023-08-14,2023-08-21,-9.7682,1243.45,373.1,-8.2535,12.161,0,0,False,
+428,TOST,2024-02-05,2024-02-12,5.1115,1693.0,-556.0,3.4414,0.0,0,0,False,
+429,TRIP,2021-01-04,2021-01-11,17.1717,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+430,TSPH,2022-03-21,2022-03-28,-12.0741,0.0,0.0,0.0,0.0,0,0,True,No expirations in 90-150 DTE range
+431,TWLO,2022-09-19,2022-09-26,-6.4838,1562.6,454.8,-4.6821,23.9368,0,0,False,
+432,TWLO,2022-10-10,2022-10-17,-13.6322,0.0,0.0,0.0,0.0,0,0,True,"Premium $2402.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+433,TWLO,2022-10-24,2022-10-31,2.1208,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+434,TWLO,2023-01-03,2023-01-09,1.88,1983.9,-178.8,1.2044,0.0,0,0,False,
+435,TWLO,2023-11-13,2023-11-20,6.8559,681.9,-361.8,5.7139,0.0,0,0,False,
+436,TXG,2021-03-22,2021-03-29,-5.8001,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+437,TXG,2021-10-11,2021-10-18,-1.8507,661.0,-137.0,-2.6249,47.9021,0,0,False,
+438,TXG,2022-06-27,2022-07-05,-5.6218,0.0,0.0,0.0,0.0,0,0,True,"Premium $4753.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+439,TXG,2022-08-01,2022-08-08,7.0568,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+440,TXG,2023-02-21,2023-02-27,-3.9668,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+441,TXG,2023-09-05,2023-09-11,-10.7891,928.25,268.5,-9.4567,9.3068,0,0,False,
+442,U,2021-10-11,2021-10-18,4.4221,391.0,-197.0,2.8745,0.0,0,0,False,
+443,UAL,2021-09-27,2021-10-04,4.5445,385.95,-51.9,4.0889,0.0,0,0,False,
+444,UAL,2024-03-25,2024-04-01,6.5483,549.2,-202.4,5.8968,0.0,0,0,False,
+445,UAL,2024-04-22,2024-04-29,1.8126,525.2,1.6,1.7937,0.0,0,0,False,
+446,UBER,2021-03-15,2021-03-22,-5.1367,685.95,149.1,-4.1557,16.0323,0,0,False,
+447,UBER,2021-04-05,2021-04-12,1.6351,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+448,UGI,2023-09-05,2023-09-11,-4.5726,447.15,-14.3,-4.5507,1.1304,0,0,False,
+449,UPWK,2022-05-02,2022-05-09,-7.0877,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+450,VAL,2025-01-06,2025-01-13,1.635,1205.2,-230.4,0.9665,0.0,0,0,False,
+451,VFC,2023-08-14,2023-08-21,-1.0827,1209.75,-94.5,-1.3396,28.6362,0,0,False,
+452,VFC,2023-11-20,2023-11-27,-4.5797,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+453,VFC,2024-01-29,2024-02-05,-3.5673,1987.65,550.2,-1.9535,42.2581,0,0,False,
+454,VIR,2021-03-22,2021-03-29,-5.3495,0.0,0.0,0.0,0.0,0,0,True,"Premium $2551.95 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+455,VIR,2021-04-26,2021-05-03,-2.3689,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+456,VIR,2021-05-24,2021-06-01,-5.8188,0.0,0.0,0.0,0.0,0,0,True,"Premium $2802.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+457,VIR,2021-11-29,2021-12-06,8.6568,1442.6,74.8,8.364,0.0,0,0,False,
+458,VIR,2022-01-18,2022-01-24,-13.3704,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+459,W,2022-06-27,2022-07-05,-25.2248,0.0,0.0,0.0,0.0,0,0,True,"Premium $3042.60 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+460,W,2022-12-05,2022-12-12,-9.3668,0.0,0.0,0.0,0.0,0,0,True,"Premium $4274.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+461,W,2023-01-09,2023-01-17,16.2183,0.0,0.0,0.0,0.0,0,0,True,"Premium $3725.20 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+462,W,2023-03-27,2023-04-03,-0.1739,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+463,W,2023-05-08,2023-05-15,-13.4933,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+464,W,2024-01-22,2024-01-29,-1.7139,0.0,0.0,0.0,0.0,0,0,True,"Premium $2804.55 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
+465,WDC,2024-01-22,2024-01-29,2.7148,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+466,WEWKQ^24,2022-08-15,2022-08-22,-21.288,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+467,WEWKQ^24,2023-01-03,2023-01-09,-4.6667,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+468,WHR,2024-06-03,2024-06-10,-6.7273,682.6,204.8,-6.0689,8.1399,0,0,False,
+469,WKHS,2023-05-08,2023-05-15,-15.4771,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+470,WORK^21,2020-11-23,2020-11-30,47.4576,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+471,WYNN,2022-07-25,2022-08-01,1.3417,1162.6,-173.2,0.613,0.0,0,0,False,
+472,XLRN^21,2021-05-17,2021-05-24,4.7185,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+473,XM^23,2022-01-31,2022-02-07,8.3696,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+474,Z,2021-12-06,2021-12-13,0.9575,0.0,0.0,0.0,0.0,0,0,True,No tradable strikes found (liquidity filter)
+475,Z,2022-02-14,2022-02-22,7.0056,781.95,-120.9,6.0007,0.0,0,0,False,
+476,ZEN^22,2021-04-05,2021-04-12,1.5345,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+477,GLFE,2022-12-05,2025-11-24,0.5787,0.0,0.0,0.0,0.0,0,0,True,No expirations available
+478,IONS,2025-11-24,2025-11-24,-51.9649,0.0,0.0,0.0,0.0,0,0,True,"Premium $2453.25 exceeds limit $2000.00 (method: total_budget, open: $0.00)"
