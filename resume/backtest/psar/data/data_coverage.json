@@ -1,0 +1,219 @@
+{
+  "window": {
+    "start": "2021-10-01 00:00:00",
+    "end": "2024-10-31 23:59:59"
+  },
+  "f1": {
+    "rows_regular": 285535,
+    "unique_timestamps": 285535,
+    "days_with_bars": 763,
+    "min_timestamp": "2021-10-01T09:15:00",
+    "max_timestamp": "2024-10-31T15:29:00",
+    "partial_or_nonstandard_sessions": [
+      {
+        "date": "2021-11-04",
+        "regular_bars": 0,
+        "first": null,
+        "last": null
+      },
+      {
+        "date": "2022-01-13",
+        "regular_bars": 373,
+        "first": "2022-01-13T09:15:00",
+        "last": "2022-01-13T15:29:00"
+      },
+      {
+        "date": "2022-06-28",
+        "regular_bars": 373,
+        "first": "2022-06-28T09:15:00",
+        "last": "2022-06-28T15:29:00"
+      },
+      {
+        "date": "2023-03-28",
+        "regular_bars": 374,
+        "first": "2023-03-28T09:15:00",
+        "last": "2023-03-28T15:29:00"
+      },
+      {
+        "date": "2023-06-23",
+        "regular_bars": 333,
+        "first": "2023-06-23T09:15:00",
+        "last": "2023-06-23T15:29:00"
+      },
+      {
+        "date": "2023-09-12",
+        "regular_bars": 373,
+        "first": "2023-09-12T09:15:00",
+        "last": "2023-09-12T15:29:00"
+      },
+      {
+        "date": "2023-10-26",
+        "regular_bars": 372,
+        "first": "2023-10-26T09:15:00",
+        "last": "2023-10-26T15:29:00"
+      },
+      {
+        "date": "2024-03-02",
+        "regular_bars": 106,
+        "first": "2024-03-02T09:15:00",
+        "last": "2024-03-02T12:30:00"
+      },
+      {
+        "date": "2024-05-18",
+        "regular_bars": 106,
+        "first": "2024-05-18T09:15:00",
+        "last": "2024-05-18T12:30:00"
+      }
+    ]
+  },
+  "spot": {
+    "rows_regular": 285618,
+    "unique_timestamps": 285618,
+    "days_with_bars": 764,
+    "min_timestamp": "2021-10-01T09:15:00",
+    "max_timestamp": "2024-10-31T15:29:00",
+    "partial_or_nonstandard_sessions": [
+      {
+        "date": "2021-11-04",
+        "regular_bars": 43,
+        "first": "2021-11-04T14:47:00",
+        "last": "2021-11-04T15:29:00"
+      },
+      {
+        "date": "2022-01-27",
+        "regular_bars": 374,
+        "first": "2022-01-27T09:15:00",
+        "last": "2022-01-27T15:29:00"
+      },
+      {
+        "date": "2022-03-07",
+        "regular_bars": 372,
+        "first": "2022-03-07T09:15:00",
+        "last": "2022-03-07T15:29:00"
+      },
+      {
+        "date": "2022-09-22",
+        "regular_bars": 374,
+        "first": "2022-09-22T09:15:00",
+        "last": "2022-09-22T15:28:00"
+      },
+      {
+        "date": "2022-10-31",
+        "regular_bars": 374,
+        "first": "2022-10-31T09:15:00",
+        "last": "2022-10-31T15:28:00"
+      },
+      {
+        "date": "2022-11-03",
+        "regular_bars": 374,
+        "first": "2022-11-03T09:15:00",
+        "last": "2022-11-03T15:28:00"
+      },
+      {
+        "date": "2022-12-15",
+        "regular_bars": 374,
+        "first": "2022-12-15T09:15:00",
+        "last": "2022-12-15T15:28:00"
+      },
+      {
+        "date": "2023-01-06",
+        "regular_bars": 374,
+        "first": "2023-01-06T09:15:00",
+        "last": "2023-01-06T15:28:00"
+      },
+      {
+        "date": "2023-02-02",
+        "regular_bars": 374,
+        "first": "2023-02-02T09:15:00",
+        "last": "2023-02-02T15:28:00"
+      },
+      {
+        "date": "2023-04-11",
+        "regular_bars": 374,
+        "first": "2023-04-11T09:15:00",
+        "last": "2023-04-11T15:28:00"
+      },
+      {
+        "date": "2023-04-25",
+        "regular_bars": 374,
+        "first": "2023-04-25T09:15:00",
+        "last": "2023-04-25T15:28:00"
+      },
+      {
+        "date": "2023-04-26",
+        "regular_bars": 374,
+        "first": "2023-04-26T09:15:00",
+        "last": "2023-04-26T15:28:00"
+      },
+      {
+        "date": "2024-03-02",
+        "regular_bars": 107,
+        "first": "2024-03-02T09:15:00",
+        "last": "2024-03-02T12:30:00"
+      },
+      {
+        "date": "2024-05-18",
+        "regular_bars": 106,
+        "first": "2024-05-18T09:15:00",
+        "last": "2024-05-18T12:30:00"
+      }
+    ]
+  },
+  "f1_only_dates": [],
+  "spot_only_dates": [
+    "2021-11-04"
+  ],
+  "weekdays_absent_from_both_sources_not_classified_as_holidays": [
+    "2021-10-15",
+    "2021-11-05",
+    "2021-11-19",
+    "2022-01-26",
+    "2022-03-01",
+    "2022-03-18",
+    "2022-04-14",
+    "2022-04-15",
+    "2022-05-03",
+    "2022-08-09",
+    "2022-08-15",
+    "2022-08-31",
+    "2022-10-05",
+    "2022-10-24",
+    "2022-10-26",
+    "2022-11-08",
+    "2023-01-26",
+    "2023-03-07",
+    "2023-03-30",
+    "2023-04-04",
+    "2023-04-07",
+    "2023-04-14",
+    "2023-05-01",
+    "2023-06-29",
+    "2023-08-15",
+    "2023-09-19",
+    "2023-10-02",
+    "2023-10-24",
+    "2023-11-14",
+    "2023-11-27",
+    "2023-12-25",
+    "2024-01-22",
+    "2024-01-26",
+    "2024-03-08",
+    "2024-03-25",
+    "2024-03-29",
+    "2024-04-11",
+    "2024-04-17",
+    "2024-05-01",
+    "2024-05-20",
+    "2024-06-17",
+    "2024-07-17",
+    "2024-08-15",
+    "2024-10-02"
+  ],
+  "original_trade_dates_absent_from_f1": [],
+  "notes": [
+    "A standard regular session has 375 one-minute bars from 09:15 through 15:29.",
+    "Partial sessions are retained as observed; no bars or prices were fabricated.",
+    "Weekdays absent from both sources are listed without assuming whether each was an exchange holiday.",
+    "The original lake and this Kaggle/spot vendor pair are not byte-identical; timestamp alignment is an explicit variant assumption."
+  ]
+}

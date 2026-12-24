@@ -1,0 +1,839 @@
+{
+  "scope": {
+    "start": "2021-10-01",
+    "end": "2024-10-31",
+    "original_full_period": "2021-10-01..2026-09-30",
+    "primary_variant": "unchanged PSAR source with local Kaggle F1/spot adapter and inferred +1-minute legacy timestamp alignment through 2022-11-30",
+    "raw_variant": "unchanged PSAR source with local Kaggle F1/spot adapter and no timestamp shift",
+    "roll_calendar": "37 monthly last-trading-day candidates cross-checked against public NSE bhavcopy; labels and hashes in roll_calendar_manifest.json"
+  },
+  "original_full": {
+    "trades": 1338,
+    "wins": 523,
+    "losses": 815,
+    "zero": 0,
+    "wr_pct": 39.0882,
+    "net_pnl": 696044.96,
+    "mean_net": 520.213,
+    "median_net": -2459.93,
+    "worst_net": -37504.17,
+    "best_net": 75754.44,
+    "max_dd": 301325.44,
+    "gross_pnl": 1530615.02,
+    "slippage": 297517.68,
+    "brokerage": 63153.6,
+    "taxes": 473898.78,
+    "profit_factor": 1.1403,
+    "exit_reasons": {
+      "SAR reverse": 1277,
+      "monthly roll": 60,
+      "end of test": 1
+    },
+    "margin_min": 118942.0,
+    "margin_max": 206350.0,
+    "margin_mean": 166560.37
+  },
+  "original_bounded": {
+    "trades": 835,
+    "wins": 329,
+    "losses": 506,
+    "zero": 0,
+    "wr_pct": 39.4012,
+    "net_pnl": 252316.05,
+    "mean_net": 302.1749,
+    "median_net": -2095.85,
+    "worst_net": -37504.17,
+    "best_net": 58679.3,
+    "max_dd": 301325.44,
+    "gross_pnl": 673918.76,
+    "slippage": 185670.6,
+    "brokerage": 39412.0,
+    "taxes": 196520.11,
+    "profit_factor": 1.0865,
+    "exit_reasons": {
+      "SAR reverse": 798,
+      "monthly roll": 37
+    },
+    "margin_min": 118942.0,
+    "margin_max": 205209.0,
+    "margin_mean": 151898.73
+  },
+  "primary": {
+    "trades": 835,
+    "wins": 328,
+    "losses": 507,
+    "zero": 0,
+    "wr_pct": 39.2814,
+    "net_pnl": 246233.09,
+    "mean_net": 294.8899,
+    "median_net": -2095.85,
+    "worst_net": -37504.17,
+    "best_net": 58679.28,
+    "max_dd": 304357.55,
+    "gross_pnl": 667834.88,
+    "slippage": 185670.6,
+    "brokerage": 39412.0,
+    "taxes": 196519.19,
+    "profit_factor": 1.0843,
+    "exit_reasons": {
+      "SAR reverse": 798,
+      "monthly roll": 37
+    },
+    "margin_min": 118942.0,
+    "margin_max": 205209.0,
+    "margin_mean": 151898.24
+  },
+  "raw_sensitivity": {
+    "trades": 833,
+    "wins": 326,
+    "losses": 507,
+    "zero": 0,
+    "wr_pct": 39.1357,
+    "net_pnl": 172763.89,
+    "mean_net": 207.3996,
+    "median_net": -2095.85,
+    "worst_net": -37504.17,
+    "best_net": 58679.28,
+    "max_dd": 331177.2,
+    "gross_pnl": 593420.77,
+    "slippage": 185225.88,
+    "brokerage": 39317.6,
+    "taxes": 196113.4,
+    "profit_factor": 1.0587,
+    "exit_reasons": {
+      "SAR reverse": 796,
+      "monthly roll": 37
+    },
+    "margin_min": 118942.0,
+    "margin_max": 205209.0,
+    "margin_mean": 151920.61
+  },
+  "primary_minus_original_bounded_net": -6082.96,
+  "primary_wr_minus_original_bounded_pp": -0.1198,
+  "primary_max_dd_minus_original_bounded": 3032.11,
+  "match": {
+    "primary_exact_trade_keys": 720,
+    "primary_exact_trade_keys_denominator": 835,
+    "primary_timestamp_side_matches": 758,
+    "primary_timestamp_side_denominator": 835,
+    "raw_exact_trade_keys": 482,
+    "raw_timestamp_side_matches": 521,
+    "common_entry_dates": 603,
+    "common_date_original_net": 252316.05,
+    "common_date_primary_net": 246033.12,
+    "common_date_difference": -6282.93,
+    "primary_only_entry_dates": [
+      "2023-02-08"
+    ],
+    "original_only_entry_dates": []
+  },
+  "primary_year_wise": {
+    "2021": {
+      "trades": 69,
+      "wins": 32,
+      "losses": 37,
+      "zero": 0,
+      "wr_pct": 46.3768,
+      "net_pnl": 128854.29,
+      "mean_net": 1867.4535,
+      "median_net": -2463.86,
+      "worst_net": -11373.52,
+      "best_net": 42688.82,
+      "max_dd": 42647.17,
+      "gross_pnl": 160895.54,
+      "slippage": 15342.84,
+      "brokerage": 3256.8,
+      "taxes": 13441.61,
+      "profit_factor": 1.5933,
+      "exit_reasons": {
+        "SAR reverse": 66,
+        "monthly roll": 3
+      },
+      "margin_min": 129278.0,
+      "margin_max": 144922.0,
+      "margin_mean": 137791.48
+    },
+    "2022": {
+      "trades": 271,
+      "wins": 107,
+      "losses": 164,
+      "zero": 0,
+      "wr_pct": 39.4834,
+      "net_pnl": -130013.04,
+      "mean_net": -479.7529,
+      "median_net": -2832.22,
+      "worst_net": -37504.17,
+      "best_net": 54218.41,
+      "max_dd": 216554.64,
+      "gross_pnl": -5404.19,
+      "slippage": 60259.56,
+      "brokerage": 12791.2,
+      "taxes": 51558.09,
+      "profit_factor": 0.892,
+      "exit_reasons": {
+        "SAR reverse": 259,
+        "monthly roll": 12
+      },
+      "margin_min": 118942.0,
+      "margin_max": 147665.0,
+      "margin_mean": 134650.3
+    },
+    "2023": {
+      "trades": 265,
+      "wins": 106,
+      "losses": 159,
+      "zero": 0,
+      "wr_pct": 40.0,
+      "net_pnl": 156585.61,
+      "mean_net": 590.8891,
+      "median_net": -1314.38,
+      "worst_net": -14117.79,
+      "best_net": 42539.13,
+      "max_dd": 99888.08,
+      "gross_pnl": 288991.83,
+      "slippage": 58925.4,
+      "brokerage": 12508.0,
+      "taxes": 60972.82,
+      "profit_factor": 1.2521,
+      "exit_reasons": {
+        "SAR reverse": 253,
+        "monthly roll": 12
+      },
+      "margin_min": 132181.0,
+      "margin_max": 171015.0,
+      "margin_mean": 146789.04
+    },
+    "2024": {
+      "trades": 230,
+      "wins": 83,
+      "losses": 147,
+      "zero": 0,
+      "wr_pct": 36.087,
+      "net_pnl": 90806.23,
+      "mean_net": 394.8097,
+      "median_net": -2858.27,
+      "worst_net": -13588.56,
+      "best_net": 58679.28,
+      "max_dd": 142722.56,
+      "gross_pnl": 223351.7,
+      "slippage": 51142.8,
+      "brokerage": 10856.0,
+      "taxes": 70546.67,
+      "profit_factor": 1.1033,
+      "exit_reasons": {
+        "SAR reverse": 220,
+        "monthly roll": 10
+      },
+      "margin_min": 166354.0,
+      "margin_max": 205209.0,
+      "margin_mean": 182339.55
+    }
+  },
+  "original_bounded_year_wise": {
+    "2021": {
+      "trades": 69,
+      "wins": 32,
+      "losses": 37,
+      "zero": 0,
+      "wr_pct": 46.3768,
+      "net_pnl": 128854.39,
+      "mean_net": 1867.4549,
+      "median_net": -2463.82,
+      "worst_net": -11373.51,
+      "best_net": 42688.79,
+      "max_dd": 42647.16,
+      "gross_pnl": 160895.64,
+      "slippage": 15342.84,
+      "brokerage": 3256.8,
+      "taxes": 13441.61,
+      "profit_factor": 1.5933,
+      "exit_reasons": {
+        "SAR reverse": 66,
+        "monthly roll": 3
+      },
+      "margin_min": 129278.0,
+      "margin_max": 144922.0,
+      "margin_mean": 137791.48
+    },
+    "2022": {
+      "trades": 271,
+      "wins": 107,
+      "losses": 164,
+      "zero": 0,
+      "wr_pct": 39.4834,
+      "net_pnl": -130210.8,
+      "mean_net": -480.4827,
+      "median_net": -2832.17,
+      "worst_net": -37504.17,
+      "best_net": 54218.4,
+      "max_dd": 216707.6,
+      "gross_pnl": -5601.96,
+      "slippage": 60259.56,
+      "brokerage": 12791.2,
+      "taxes": 51558.08,
+      "profit_factor": 0.8918,
+      "exit_reasons": {
+        "SAR reverse": 259,
+        "monthly roll": 12
+      },
+      "margin_min": 118942.0,
+      "margin_max": 147665.0,
+      "margin_mean": 134650.32
+    },
+    "2023": {
+      "trades": 265,
+      "wins": 107,
+      "losses": 158,
+      "zero": 0,
+      "wr_pct": 40.3774,
+      "net_pnl": 159989.07,
+      "mean_net": 603.7323,
+      "median_net": -1314.37,
+      "worst_net": -14117.74,
+      "best_net": 42539.19,
+      "max_dd": 99750.22,
+      "gross_pnl": 292395.72,
+      "slippage": 58925.4,
+      "brokerage": 12508.0,
+      "taxes": 60973.25,
+      "profit_factor": 1.2583,
+      "exit_reasons": {
+        "SAR reverse": 253,
+        "monthly roll": 12
+      },
+      "margin_min": 132181.0,
+      "margin_max": 171015.0,
+      "margin_mean": 146789.76
+    },
+    "2024": {
+      "trades": 230,
+      "wins": 83,
+      "losses": 147,
+      "zero": 0,
+      "wr_pct": 36.087,
+      "net_pnl": 93683.39,
+      "mean_net": 407.3191,
+      "median_net": -2858.24,
+      "worst_net": -13588.53,
+      "best_net": 58679.3,
+      "max_dd": 139824.37,
+      "gross_pnl": 226229.36,
+      "slippage": 51142.8,
+      "brokerage": 10856.0,
+      "taxes": 70547.17,
+      "profit_factor": 1.1069,
+      "exit_reasons": {
+        "SAR reverse": 220,
+        "monthly roll": 10
+      },
+      "margin_min": 166354.0,
+      "margin_max": 205209.0,
+      "margin_mean": 182340.45
+    }
+  },
+  "raw_year_wise": {
+    "2021": {
+      "trades": 69,
+      "wins": 31,
+      "losses": 38,
+      "zero": 0,
+      "wr_pct": 44.9275,
+      "net_pnl": 125441.57,
+      "mean_net": 1817.9938,
+      "median_net": -2455.29,
+      "worst_net": -11373.52,
+      "best_net": 42688.82,
+      "max_dd": 42630.03,
+      "gross_pnl": 157482.74,
+      "slippage": 15342.84,
+      "brokerage": 3256.8,
+      "taxes": 13441.53,
+      "profit_factor": 1.5737,
+      "exit_reasons": {
+        "SAR reverse": 66,
+        "monthly roll": 3
+      },
+      "margin_min": 129278.0,
+      "margin_max": 144922.0,
+      "margin_mean": 137791.67
+    },
+    "2022": {
+      "trades": 269,
+      "wins": 106,
+      "losses": 163,
+      "zero": 0,
+      "wr_pct": 39.4052,
+      "net_pnl": -200069.52,
+      "mean_net": -743.7529,
+      "median_net": -2828.72,
+      "worst_net": -37504.17,
+      "best_net": 50240.47,
+      "max_dd": 243374.29,
+      "gross_pnl": -76405.5,
+      "slippage": 59814.84,
+      "brokerage": 12696.8,
+      "taxes": 51152.38,
+      "profit_factor": 0.8365,
+      "exit_reasons": {
+        "SAR reverse": 257,
+        "monthly roll": 12
+      },
+      "margin_min": 118942.0,
+      "margin_max": 147775.0,
+      "margin_mean": 134591.28
+    },
+    "2023": {
+      "trades": 265,
+      "wins": 106,
+      "losses": 159,
+      "zero": 0,
+      "wr_pct": 40.0,
+      "net_pnl": 156585.61,
+      "mean_net": 590.8891,
+      "median_net": -1314.38,
+      "worst_net": -14117.79,
+      "best_net": 42539.13,
+      "max_dd": 99888.08,
+      "gross_pnl": 288991.83,
+      "slippage": 58925.4,
+      "brokerage": 12508.0,
+      "taxes": 60972.82,
+      "profit_factor": 1.2521,
+      "exit_reasons": {
+        "SAR reverse": 253,
+        "monthly roll": 12
+      },
+      "margin_min": 132181.0,
+      "margin_max": 171015.0,
+      "margin_mean": 146789.04
+    },
+    "2024": {
+      "trades": 230,
+      "wins": 83,
+      "losses": 147,
+      "zero": 0,
+      "wr_pct": 36.087,
+      "net_pnl": 90806.23,
+      "mean_net": 394.8097,
+      "median_net": -2858.27,
+      "worst_net": -13588.56,
+      "best_net": 58679.28,
+      "max_dd": 142722.56,
+      "gross_pnl": 223351.7,
+      "slippage": 51142.8,
+      "brokerage": 10856.0,
+      "taxes": 70546.67,
+      "profit_factor": 1.1033,
+      "exit_reasons": {
+        "SAR reverse": 220,
+        "monthly roll": 10
+      },
+      "margin_min": 166354.0,
+      "margin_max": 205209.0,
+      "margin_mean": 182339.55
+    }
+  },
+  "coverage": {
+    "window": {
+      "start": "2021-10-01 00:00:00",
+      "end": "2024-10-31 23:59:59"
+    },
+    "f1": {
+      "rows_regular": 285535,
+      "unique_timestamps": 285535,
+      "days_with_bars": 763,
+      "min_timestamp": "2021-10-01T09:15:00",
+      "max_timestamp": "2024-10-31T15:29:00",
+      "partial_or_nonstandard_sessions": [
+        {
+          "date": "2021-11-04",
+          "regular_bars": 0,
+          "first": null,
+          "last": null
+        },
+        {
+          "date": "2022-01-13",
+          "regular_bars": 373,
+          "first": "2022-01-13T09:15:00",
+          "last": "2022-01-13T15:29:00"
+        },
+        {
+          "date": "2022-06-28",
+          "regular_bars": 373,
+          "first": "2022-06-28T09:15:00",
+          "last": "2022-06-28T15:29:00"
+        },
+        {
+          "date": "2023-03-28",
+          "regular_bars": 374,
+          "first": "2023-03-28T09:15:00",
+          "last": "2023-03-28T15:29:00"
+        },
+        {
+          "date": "2023-06-23",
+          "regular_bars": 333,
+          "first": "2023-06-23T09:15:00",
+          "last": "2023-06-23T15:29:00"
+        },
+        {
+          "date": "2023-09-12",
+          "regular_bars": 373,
+          "first": "2023-09-12T09:15:00",
+          "last": "2023-09-12T15:29:00"
+        },
+        {
+          "date": "2023-10-26",
+          "regular_bars": 372,
+          "first": "2023-10-26T09:15:00",
+          "last": "2023-10-26T15:29:00"
+        },
+        {
+          "date": "2024-03-02",
+          "regular_bars": 106,
+          "first": "2024-03-02T09:15:00",
+          "last": "2024-03-02T12:30:00"
+        },
+        {
+          "date": "2024-05-18",
+          "regular_bars": 106,
+          "first": "2024-05-18T09:15:00",
+          "last": "2024-05-18T12:30:00"
+        }
+      ]
+    },
+    "spot": {
+      "rows_regular": 285618,
+      "unique_timestamps": 285618,
+      "days_with_bars": 764,
+      "min_timestamp": "2021-10-01T09:15:00",
+      "max_timestamp": "2024-10-31T15:29:00",
+      "partial_or_nonstandard_sessions": [
+        {
+          "date": "2021-11-04",
+          "regular_bars": 43,
+          "first": "2021-11-04T14:47:00",
+          "last": "2021-11-04T15:29:00"
+        },
+        {
+          "date": "2022-01-27",
+          "regular_bars": 374,
+          "first": "2022-01-27T09:15:00",
+          "last": "2022-01-27T15:29:00"
+        },
+        {
+          "date": "2022-03-07",
+          "regular_bars": 372,
+          "first": "2022-03-07T09:15:00",
+          "last": "2022-03-07T15:29:00"
+        },
+        {
+          "date": "2022-09-22",
+          "regular_bars": 374,
+          "first": "2022-09-22T09:15:00",
+          "last": "2022-09-22T15:28:00"
+        },
+        {
+          "date": "2022-10-31",
+          "regular_bars": 374,
+          "first": "2022-10-31T09:15:00",
+          "last": "2022-10-31T15:28:00"
+        },
+        {
+          "date": "2022-11-03",
+          "regular_bars": 374,
+          "first": "2022-11-03T09:15:00",
+          "last": "2022-11-03T15:28:00"
+        },
+        {
+          "date": "2022-12-15",
+          "regular_bars": 374,
+          "first": "2022-12-15T09:15:00",
+          "last": "2022-12-15T15:28:00"
+        },
+        {
+          "date": "2023-01-06",
+          "regular_bars": 374,
+          "first": "2023-01-06T09:15:00",
+          "last": "2023-01-06T15:28:00"
+        },
+        {
+          "date": "2023-02-02",
+          "regular_bars": 374,
+          "first": "2023-02-02T09:15:00",
+          "last": "2023-02-02T15:28:00"
+        },
+        {
+          "date": "2023-04-11",
+          "regular_bars": 374,
+          "first": "2023-04-11T09:15:00",
+          "last": "2023-04-11T15:28:00"
+        },
+        {
+          "date": "2023-04-25",
+          "regular_bars": 374,
+          "first": "2023-04-25T09:15:00",
+          "last": "2023-04-25T15:28:00"
+        },
+        {
+          "date": "2023-04-26",
+          "regular_bars": 374,
+          "first": "2023-04-26T09:15:00",
+          "last": "2023-04-26T15:28:00"
+        },
+        {
+          "date": "2024-03-02",
+          "regular_bars": 107,
+          "first": "2024-03-02T09:15:00",
+          "last": "2024-03-02T12:30:00"
+        },
+        {
+          "date": "2024-05-18",
+          "regular_bars": 106,
+          "first": "2024-05-18T09:15:00",
+          "last": "2024-05-18T12:30:00"
+        }
+      ]
+    },
+    "f1_only_dates": [],
+    "spot_only_dates": [
+      "2021-11-04"
+    ],
+    "weekdays_absent_from_both_sources_not_classified_as_holidays": [
+      "2021-10-15",
+      "2021-11-05",
+      "2021-11-19",
+      "2022-01-26",
+      "2022-03-01",
+      "2022-03-18",
+      "2022-04-14",
+      "2022-04-15",
+      "2022-05-03",
+      "2022-08-09",
+      "2022-08-15",
+      "2022-08-31",
+      "2022-10-05",
+      "2022-10-24",
+      "2022-10-26",
+      "2022-11-08",
+      "2023-01-26",
+      "2023-03-07",
+      "2023-03-30",
+      "2023-04-04",
+      "2023-04-07",
+      "2023-04-14",
+      "2023-05-01",
+      "2023-06-29",
+      "2023-08-15",
+      "2023-09-19",
+      "2023-10-02",
+      "2023-10-24",
+      "2023-11-14",
+      "2023-11-27",
+      "2023-12-25",
+      "2024-01-22",
+      "2024-01-26",
+      "2024-03-08",
+      "2024-03-25",
+      "2024-03-29",
+      "2024-04-11",
+      "2024-04-17",
+      "2024-05-01",
+      "2024-05-20",
+      "2024-06-17",
+      "2024-07-17",
+      "2024-08-15",
+      "2024-10-02"
+    ],
+    "original_trade_dates_absent_from_f1": [],
+    "notes": [
+      "A standard regular session has 375 one-minute bars from 09:15 through 15:29.",
+      "Partial sessions are retained as observed; no bars or prices were fabricated.",
+      "Weekdays absent from both sources are listed without assuming whether each was an exchange holiday.",
+      "The original lake and this Kaggle/spot vendor pair are not byte-identical; timestamp alignment is an explicit variant assumption."
+    ]
+  },
+  "coverage_qualified": {
+    "status": "NOT_COMPLETE \u2014 available-bar rerun; missing/truncated bars are not fabricated",
+    "partial_f1_sessions": 9,
+    "partial_spot_sessions": 14,
+    "trades_touching_partial_f1_sessions": 15,
+    "trades": [
+      {
+        "entry_time": "2021-11-03 12:31:00",
+        "exit_time": "2021-11-08 09:16:00",
+        "side": "short",
+        "entry_px": 17879.13,
+        "exit_px": 17947.85,
+        "net_pnl": -4933.69,
+        "partial_f1_dates_touched": [
+          "2021-11-04"
+        ]
+      },
+      {
+        "entry_time": "2022-01-12 09:16:00",
+        "exit_time": "2022-01-13 13:17:00",
+        "side": "long",
+        "entry_px": 18199.0,
+        "exit_px": 18238.52,
+        "net_pnl": 2098.56,
+        "partial_f1_dates_touched": [
+          "2022-01-13"
+        ]
+      },
+      {
+        "entry_time": "2022-01-13 13:17:00",
+        "exit_time": "2022-01-13 15:16:00",
+        "side": "short",
+        "entry_px": 18238.52,
+        "exit_px": 18296.67,
+        "net_pnl": -4250.0,
+        "partial_f1_dates_touched": [
+          "2022-01-13"
+        ]
+      },
+      {
+        "entry_time": "2022-01-13 15:16:00",
+        "exit_time": "2022-01-14 09:16:00",
+        "side": "long",
+        "entry_px": 18296.67,
+        "exit_px": 18218.28,
+        "net_pnl": -5565.9,
+        "partial_f1_dates_touched": [
+          "2022-01-13"
+        ]
+      },
+      {
+        "entry_time": "2022-06-24 09:16:00",
+        "exit_time": "2022-06-29 09:16:00",
+        "side": "long",
+        "entry_px": 15650.1,
+        "exit_px": 15701.1,
+        "net_pnl": 2872.54,
+        "partial_f1_dates_touched": [
+          "2022-06-28"
+        ]
+      },
+      {
+        "entry_time": "2023-03-27 09:47:00",
+        "exit_time": "2023-03-28 10:29:00",
+        "side": "long",
+        "entry_px": 17060.33,
+        "exit_px": 17010.1,
+        "net_pnl": -3722.28,
+        "partial_f1_dates_touched": [
+          "2023-03-28"
+        ]
+      },
+      {
+        "entry_time": "2023-03-28 10:29:00",
+        "exit_time": "2023-03-29 09:51:00",
+        "side": "short",
+        "entry_px": 17010.1,
+        "exit_px": 17031.71,
+        "net_pnl": -1862.07,
+        "partial_f1_dates_touched": [
+          "2023-03-28"
+        ]
+      },
+      {
+        "entry_time": "2023-06-22 13:46:00",
+        "exit_time": "2023-06-23 09:15:00",
+        "side": "long",
+        "entry_px": 18902.44,
+        "exit_px": 18789.0,
+        "net_pnl": -7880.98,
+        "partial_f1_dates_touched": [
+          "2023-06-23"
+        ]
+      },
+      {
+        "entry_time": "2023-06-23 09:15:00",
+        "exit_time": "2023-06-27 09:15:00",
+        "side": "short",
+        "entry_px": 18789.0,
+        "exit_px": 18744.24,
+        "net_pnl": 2402.66,
+        "partial_f1_dates_touched": [
+          "2023-06-23"
+        ]
+      },
+      {
+        "entry_time": "2023-09-06 15:00:00",
+        "exit_time": "2023-09-12 09:50:00",
+        "side": "long",
+        "entry_px": 19622.77,
+        "exit_px": 20027.4,
+        "net_pnl": 25779.14,
+        "partial_f1_dates_touched": [
+          "2023-09-12"
+        ]
+      },
+      {
+        "entry_time": "2023-09-12 09:50:00",
+        "exit_time": "2023-09-13 11:39:00",
+        "side": "short",
+        "entry_px": 20027.4,
+        "exit_px": 20090.48,
+        "net_pnl": -4623.07,
+        "partial_f1_dates_touched": [
+          "2023-09-12"
+        ]
+      },
+      {
+        "entry_time": "2023-10-20 09:15:00",
+        "exit_time": "2023-10-26 14:50:00",
+        "side": "short",
+        "entry_px": 19549.6,
+        "exit_px": 18887.23,
+        "net_pnl": 42539.13,
+        "partial_f1_dates_touched": [
+          "2023-10-26"
+        ]
+      },
+      {
+        "entry_time": "2023-10-26 14:50:00",
+        "exit_time": "2023-10-26 15:15:00",
+        "side": "long",
+        "entry_px": 18887.23,
+        "exit_px": 18858.0,
+        "net_pnl": -2408.11,
+        "partial_f1_dates_touched": [
+          "2023-10-26"
+        ]
+      },
+      {
+        "entry_time": "2024-03-01 09:15:00",
+        "exit_time": "2024-03-04 09:39:00",
+        "side": "long",
+        "entry_px": 22203.0,
+        "exit_px": 22481.75,
+        "net_pnl": 17565.69,
+        "partial_f1_dates_touched": [
+          "2024-03-02"
+        ]
+      },
+      {
+        "entry_time": "2024-05-16 14:52:00",
+        "exit_time": "2024-05-21 14:20:00",
+        "side": "long",
+        "entry_px": 22354.7,
+        "exit_px": 22616.0,
+        "net_pnl": 16429.89,
+        "partial_f1_dates_touched": [
+          "2024-05-18"
+        ]
+      }
+    ]
+  },
+  "capital": {
+    "instrument": "NIFTY near-month index futures; one fixed 65-unit lot; always long or short with 30-minute PSAR reversals",
+    "source_approximate_margin_per_lot": 195000,
+    "source_margin_formula": "0.12 * entry_px * qty; estimate only, not actual broker margin",
+    "primary_observed_margin_min": 118942.0,
+    "primary_observed_margin_max": 205209.0,
+    "margin_only_reference": "About INR 2.05 lakh at the highest observed entry, plus actual exchange/broker margin and buffer",
+    "risk_based_2x_max_dd": 608715.1,
+    "risk_based_note": "INR 608715.10 per lot using 2x primary max DD, plus actual margin/buffer; not a guarantee",
+    "small_capital_answer": "INR 5,000\u201315,000 cannot trade one NIFTY futures lot; no fractional-lot assumption"
+  }
+}

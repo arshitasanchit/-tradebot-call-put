@@ -1,0 +1,890 @@
+[
+  {
+    "trade_date": "2021-10-28",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/OCT/fo28OCT2021bhav.csv.zip",
+    "bytes": 847852,
+    "sha256": "bb577efdad439309b4bfd9974a88b117341cff7677e66247ff44cd262306027c",
+    "contracts": [
+      {
+        "expiry": "2021-10-28",
+        "close": "17882.75",
+        "settle": "17857.25"
+      },
+      {
+        "expiry": "2021-11-25",
+        "close": "17913.1",
+        "settle": "17913.1"
+      },
+      {
+        "expiry": "2021-12-30",
+        "close": "17987.4",
+        "settle": "17987.4"
+      }
+    ],
+    "selected_expiry": "2021-10-28"
+  },
+  {
+    "trade_date": "2021-11-25",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/NOV/fo25NOV2021bhav.csv.zip",
+    "bytes": 819166,
+    "sha256": "fa0c76507d005a6b64a48b9a980acc113e0b2d4e031d638d35070c34c9fbe65c",
+    "contracts": [
+      {
+        "expiry": "2021-11-25",
+        "close": "17526.6",
+        "settle": "17536.25"
+      },
+      {
+        "expiry": "2021-12-30",
+        "close": "17588.95",
+        "settle": "17588.95"
+      },
+      {
+        "expiry": "2022-01-27",
+        "close": "17657.55",
+        "settle": "17657.55"
+      }
+    ],
+    "selected_expiry": "2021-11-25"
+  },
+  {
+    "trade_date": "2021-12-30",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2021/DEC/fo30DEC2021bhav.csv.zip",
+    "bytes": 803773,
+    "sha256": "815591b85dd1f202bb6d8a4cce0d70ea000472cd40dc0d7688c75f4a2ebe434d",
+    "contracts": [
+      {
+        "expiry": "2021-12-30",
+        "close": "17201.7",
+        "settle": "17203.95"
+      },
+      {
+        "expiry": "2022-01-27",
+        "close": "17267.95",
+        "settle": "17267.95"
+      },
+      {
+        "expiry": "2022-02-24",
+        "close": "17317.45",
+        "settle": "17317.45"
+      }
+    ],
+    "selected_expiry": "2021-12-30"
+  },
+  {
+    "trade_date": "2022-01-27",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/JAN/fo27JAN2022bhav.csv.zip",
+    "bytes": 888008,
+    "sha256": "ebc1b2e8896233e4fcbfddd318798a14b82ba17b35cc93ae598fb00c2c52e2a0",
+    "contracts": [
+      {
+        "expiry": "2022-01-27",
+        "close": "17097.35",
+        "settle": "17110.15"
+      },
+      {
+        "expiry": "2022-02-24",
+        "close": "17149.55",
+        "settle": "17149.55"
+      },
+      {
+        "expiry": "2022-03-31",
+        "close": "17190.1",
+        "settle": "17190.1"
+      }
+    ],
+    "selected_expiry": "2022-01-27"
+  },
+  {
+    "trade_date": "2022-02-24",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/FEB/fo24FEB2022bhav.csv.zip",
+    "bytes": 873686,
+    "sha256": "086facb4b4dc7f4ee1a9401623e7195df881d651e0b6e7228dc541647dc69e69",
+    "contracts": [
+      {
+        "expiry": "2022-02-24",
+        "close": "16262.5",
+        "settle": "16247.95"
+      },
+      {
+        "expiry": "2022-03-31",
+        "close": "16272.7",
+        "settle": "16272.7"
+      },
+      {
+        "expiry": "2022-04-28",
+        "close": "16330.05",
+        "settle": "16330.05"
+      }
+    ],
+    "selected_expiry": "2022-02-24"
+  },
+  {
+    "trade_date": "2022-03-31",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/MAR/fo31MAR2022bhav.csv.zip",
+    "bytes": 854277,
+    "sha256": "8fad4e973c98ab411394bd1569441da7ce4c09c98a3158f130ebdfbcfc140e28",
+    "contracts": [
+      {
+        "expiry": "2022-03-31",
+        "close": "17467",
+        "settle": "17464.75"
+      },
+      {
+        "expiry": "2022-04-28",
+        "close": "17544.45",
+        "settle": "17544.45"
+      },
+      {
+        "expiry": "2022-05-26",
+        "close": "17571.05",
+        "settle": "17571.05"
+      }
+    ],
+    "selected_expiry": "2022-03-31"
+  },
+  {
+    "trade_date": "2022-04-28",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/APR/fo28APR2022bhav.csv.zip",
+    "bytes": 855728,
+    "sha256": "85ce1cc314edb661dbd5f8efac24fe267389a2357832057ddd46ab9f96050ca0",
+    "contracts": [
+      {
+        "expiry": "2022-04-28",
+        "close": "17256.2",
+        "settle": "17245.05"
+      },
+      {
+        "expiry": "2022-05-26",
+        "close": "17260.35",
+        "settle": "17260.35"
+      },
+      {
+        "expiry": "2022-06-30",
+        "close": "17287.35",
+        "settle": "17287.35"
+      }
+    ],
+    "selected_expiry": "2022-04-28"
+  },
+  {
+    "trade_date": "2022-05-26",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/MAY/fo26MAY2022bhav.csv.zip",
+    "bytes": 851576,
+    "sha256": "8e1ab6f8ae572d116198ff47e8b8463025c354a02d1afdbdbc11e111735d4de6",
+    "contracts": [
+      {
+        "expiry": "2022-05-26",
+        "close": "16159.05",
+        "settle": "16170.15"
+      },
+      {
+        "expiry": "2022-06-30",
+        "close": "16168.1",
+        "settle": "16168.1"
+      },
+      {
+        "expiry": "2022-07-28",
+        "close": "16183.75",
+        "settle": "16183.75"
+      }
+    ],
+    "selected_expiry": "2022-05-26"
+  },
+  {
+    "trade_date": "2022-06-30",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/JUN/fo30JUN2022bhav.csv.zip",
+    "bytes": 803212,
+    "sha256": "9ee54dab05733baf997d533d2cf1e60ca2d52f40bcdb260a16db08d4808d3754",
+    "contracts": [
+      {
+        "expiry": "2022-06-30",
+        "close": "15786.35",
+        "settle": "15780.25"
+      },
+      {
+        "expiry": "2022-07-28",
+        "close": "15744.35",
+        "settle": "15744.35"
+      },
+      {
+        "expiry": "2022-08-25",
+        "close": "15792.1",
+        "settle": "15792.1"
+      }
+    ],
+    "selected_expiry": "2022-06-30"
+  },
+  {
+    "trade_date": "2022-07-28",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/JUL/fo28JUL2022bhav.csv.zip",
+    "bytes": 810303,
+    "sha256": "707b93ef1ab5b4718e9a91e99b61378827534d9f0698e9b02d58436fd8450917",
+    "contracts": [
+      {
+        "expiry": "2022-07-28",
+        "close": "16923.65",
+        "settle": "16929.6"
+      },
+      {
+        "expiry": "2022-08-25",
+        "close": "16955.2",
+        "settle": "16955.2"
+      },
+      {
+        "expiry": "2022-09-29",
+        "close": "17000.05",
+        "settle": "17000.05"
+      }
+    ],
+    "selected_expiry": "2022-07-28"
+  },
+  {
+    "trade_date": "2022-08-25",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/AUG/fo25AUG2022bhav.csv.zip",
+    "bytes": 800092,
+    "sha256": "bb888ef1258c891cfc39709c733b0006b54d58f2387f7bc2c9006edcedf109e2",
+    "contracts": [
+      {
+        "expiry": "2022-08-25",
+        "close": "17531.5",
+        "settle": "17522.45"
+      },
+      {
+        "expiry": "2022-09-29",
+        "close": "17588.4",
+        "settle": "17588.4"
+      },
+      {
+        "expiry": "2022-10-27",
+        "close": "17656.1",
+        "settle": "17656.1"
+      }
+    ],
+    "selected_expiry": "2022-08-25"
+  },
+  {
+    "trade_date": "2022-09-29",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/SEP/fo29SEP2022bhav.csv.zip",
+    "bytes": 797456,
+    "sha256": "05c84aa0b63b61fab125d6274a5be9f13ddd005cc40070dd18b1876805e5b41d",
+    "contracts": [
+      {
+        "expiry": "2022-09-29",
+        "close": "16814",
+        "settle": "16818.1"
+      },
+      {
+        "expiry": "2022-10-27",
+        "close": "16833.3",
+        "settle": "16833.3"
+      },
+      {
+        "expiry": "2022-11-24",
+        "close": "16887.5",
+        "settle": "16887.5"
+      }
+    ],
+    "selected_expiry": "2022-09-29"
+  },
+  {
+    "trade_date": "2022-10-27",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/OCT/fo27OCT2022bhav.csv.zip",
+    "bytes": 775308,
+    "sha256": "290d2790a9d53078fce6a9ed0e28beba93f2d718ab8fc3cf5eb8b255fe161bab",
+    "contracts": [
+      {
+        "expiry": "2022-10-27",
+        "close": "17721.7",
+        "settle": "17736.95"
+      },
+      {
+        "expiry": "2022-11-24",
+        "close": "17789.2",
+        "settle": "17789.2"
+      },
+      {
+        "expiry": "2022-12-29",
+        "close": "17848",
+        "settle": "17848"
+      }
+    ],
+    "selected_expiry": "2022-10-27"
+  },
+  {
+    "trade_date": "2022-11-24",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/NOV/fo24NOV2022bhav.csv.zip",
+    "bytes": 759076,
+    "sha256": "35ff4c6acf3870f8f95081bff05fa45e725db51d82f83aeb665dc539f51eb2a3",
+    "contracts": [
+      {
+        "expiry": "2022-11-24",
+        "close": "18460.2",
+        "settle": "18484.1"
+      },
+      {
+        "expiry": "2022-12-29",
+        "close": "18626.15",
+        "settle": "18626.15"
+      },
+      {
+        "expiry": "2023-01-25",
+        "close": "18716.3",
+        "settle": "18716.3"
+      }
+    ],
+    "selected_expiry": "2022-11-24"
+  },
+  {
+    "trade_date": "2022-12-29",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2022/DEC/fo29DEC2022bhav.csv.zip",
+    "bytes": 696225,
+    "sha256": "6ef2dffa751e3a7eee7cdc8be8e716e0fdfe59d31023557823a09872b1fa503c",
+    "contracts": [
+      {
+        "expiry": "2022-12-29",
+        "close": "18182.05",
+        "settle": "18191"
+      },
+      {
+        "expiry": "2023-01-25",
+        "close": "18292.25",
+        "settle": "18292.25"
+      },
+      {
+        "expiry": "2023-02-23",
+        "close": "18362.4",
+        "settle": "18362.4"
+      }
+    ],
+    "selected_expiry": "2022-12-29"
+  },
+  {
+    "trade_date": "2023-01-25",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/JAN/fo25JAN2023bhav.csv.zip",
+    "bytes": 683367,
+    "sha256": "d805164e518d3cea64b80def69f4f3dc8c2d8062db230a0838a02a3dd08f6075",
+    "contracts": [
+      {
+        "expiry": "2023-01-25",
+        "close": "17888.5",
+        "settle": "17891.95"
+      },
+      {
+        "expiry": "2023-02-23",
+        "close": "17985.9",
+        "settle": "17985.9"
+      },
+      {
+        "expiry": "2023-03-29",
+        "close": "18074.45",
+        "settle": "18074.45"
+      }
+    ],
+    "selected_expiry": "2023-01-25"
+  },
+  {
+    "trade_date": "2023-02-23",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/FEB/fo23FEB2023bhav.csv.zip",
+    "bytes": 680975,
+    "sha256": "a2d0fe47170c7ef50798858f5d3b8c265f786317607fedc1185c45fb29a07a3a",
+    "contracts": [
+      {
+        "expiry": "2023-02-23",
+        "close": "17512.05",
+        "settle": "17511.25"
+      },
+      {
+        "expiry": "2023-03-29",
+        "close": "17623",
+        "settle": "17623"
+      },
+      {
+        "expiry": "2023-04-27",
+        "close": "17724.4",
+        "settle": "17724.4"
+      }
+    ],
+    "selected_expiry": "2023-02-23"
+  },
+  {
+    "trade_date": "2023-03-29",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/MAR/fo29MAR2023bhav.csv.zip",
+    "bytes": 662974,
+    "sha256": "fcccaf3f41010c5af1e6733dc3055483965b51fbf44115a1034ac8b3b2bd7f73",
+    "contracts": [
+      {
+        "expiry": "2023-03-29",
+        "close": "17064.1",
+        "settle": "17080.7"
+      },
+      {
+        "expiry": "2023-04-27",
+        "close": "17213.1",
+        "settle": "17213.1"
+      },
+      {
+        "expiry": "2023-05-25",
+        "close": "17264.85",
+        "settle": "17264.85"
+      }
+    ],
+    "selected_expiry": "2023-03-29"
+  },
+  {
+    "trade_date": "2023-04-27",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/APR/fo27APR2023bhav.csv.zip",
+    "bytes": 678051,
+    "sha256": "7c429be536f5d7cb8152286acc8636f541501e3c9fa2d953c82a6d38c3867c14",
+    "contracts": [
+      {
+        "expiry": "2023-04-27",
+        "close": "17908.1",
+        "settle": "17915.05"
+      },
+      {
+        "expiry": "2023-05-25",
+        "close": "17991.75",
+        "settle": "17991.75"
+      },
+      {
+        "expiry": "2023-06-29",
+        "close": "18044.8",
+        "settle": "18044.8"
+      }
+    ],
+    "selected_expiry": "2023-04-27"
+  },
+  {
+    "trade_date": "2023-05-25",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/MAY/fo25MAY2023bhav.csv.zip",
+    "bytes": 689357,
+    "sha256": "504b35114a62f0c0b21f32bc4cff83bb36a2758f1d09d9858dadaddbc4afbca4",
+    "contracts": [
+      {
+        "expiry": "2023-05-25",
+        "close": "18322.25",
+        "settle": "18321.15"
+      },
+      {
+        "expiry": "2023-06-29",
+        "close": "18420.25",
+        "settle": "18420.25"
+      },
+      {
+        "expiry": "2023-07-27",
+        "close": "18481.25",
+        "settle": "18481.25"
+      }
+    ],
+    "selected_expiry": "2023-05-25"
+  },
+  {
+    "trade_date": "2023-06-27",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/JUN/fo27JUN2023bhav.csv.zip",
+    "bytes": 741168,
+    "sha256": "d6510ced97c21be542f25155c376d821c351a0d8253e44a4e47f88f75439d644",
+    "contracts": [
+      {
+        "expiry": "2023-06-29",
+        "close": "18811.2",
+        "settle": "18811.2"
+      },
+      {
+        "expiry": "2023-07-27",
+        "close": "18919.3",
+        "settle": "18919.3"
+      },
+      {
+        "expiry": "2023-08-31",
+        "close": "19006.1",
+        "settle": "19006.1"
+      }
+    ],
+    "selected_expiry": "2023-06-29"
+  },
+  {
+    "trade_date": "2023-07-27",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/JUL/fo27JUL2023bhav.csv.zip",
+    "bytes": 787373,
+    "sha256": "59c81eb92e8b491c5c1ddb0edbcdc63399e01ae2168a1ba8cc40e574b9660629",
+    "contracts": [
+      {
+        "expiry": "2023-07-27",
+        "close": "19646.9",
+        "settle": "19659.9"
+      },
+      {
+        "expiry": "2023-08-31",
+        "close": "19811.4",
+        "settle": "19811.4"
+      },
+      {
+        "expiry": "2023-09-28",
+        "close": "19929.7",
+        "settle": "19929.7"
+      }
+    ],
+    "selected_expiry": "2023-07-27"
+  },
+  {
+    "trade_date": "2023-08-31",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/AUG/fo31AUG2023bhav.csv.zip",
+    "bytes": 758158,
+    "sha256": "813f33f9f92024ff3b3453fb4830aace94944ecba8284a75c583c4e98c834dc3",
+    "contracts": [
+      {
+        "expiry": "2023-08-31",
+        "close": "19252",
+        "settle": "19253.8"
+      },
+      {
+        "expiry": "2023-09-28",
+        "close": "19414.25",
+        "settle": "19414.25"
+      },
+      {
+        "expiry": "2023-10-26",
+        "close": "19516.7",
+        "settle": "19516.7"
+      }
+    ],
+    "selected_expiry": "2023-08-31"
+  },
+  {
+    "trade_date": "2023-09-28",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/SEP/fo28SEP2023bhav.csv.zip",
+    "bytes": 753189,
+    "sha256": "b3e97c15fd5f7039663c657b773a917683eaf97ccf2880b686069b5dce8f8c29",
+    "contracts": [
+      {
+        "expiry": "2023-09-28",
+        "close": "19522.95",
+        "settle": "19523.55"
+      },
+      {
+        "expiry": "2023-10-26",
+        "close": "19637.1",
+        "settle": "19637.1"
+      },
+      {
+        "expiry": "2023-11-30",
+        "close": "19761.45",
+        "settle": "19761.45"
+      }
+    ],
+    "selected_expiry": "2023-09-28"
+  },
+  {
+    "trade_date": "2023-10-26",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/OCT/fo26OCT2023bhav.csv.zip",
+    "bytes": 764960,
+    "sha256": "360672cdd02c674d6ad4c38a7ea8aa4fe6b731386b989003ac3d3b59c400c1db",
+    "contracts": [
+      {
+        "expiry": "2023-10-26",
+        "close": "18856.7",
+        "settle": "18857.25"
+      },
+      {
+        "expiry": "2023-11-30",
+        "close": "18972.6",
+        "settle": "18972.6"
+      },
+      {
+        "expiry": "2023-12-28",
+        "close": "19079.3",
+        "settle": "19079.3"
+      }
+    ],
+    "selected_expiry": "2023-10-26"
+  },
+  {
+    "trade_date": "2023-11-30",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/NOV/fo30NOV2023bhav.csv.zip",
+    "bytes": 791286,
+    "sha256": "2734647b8ce88f99a6ace4499a27e7a683bffe30d1f221b88f3c53f61e509711",
+    "contracts": [
+      {
+        "expiry": "2023-11-30",
+        "close": "20129.4",
+        "settle": "20133.15"
+      },
+      {
+        "expiry": "2023-12-28",
+        "close": "20270.6",
+        "settle": "20270.6"
+      },
+      {
+        "expiry": "2024-01-25",
+        "close": "20389.1",
+        "settle": "20389.1"
+      }
+    ],
+    "selected_expiry": "2023-11-30"
+  },
+  {
+    "trade_date": "2023-12-28",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2023/DEC/fo28DEC2023bhav.csv.zip",
+    "bytes": 854874,
+    "sha256": "1226a400b71a505bc1bbc695eb490b74fccbbe49fc7fdb0473e4d30b3275a917",
+    "contracts": [
+      {
+        "expiry": "2023-12-28",
+        "close": "21774.7",
+        "settle": "21778.7"
+      },
+      {
+        "expiry": "2024-01-25",
+        "close": "21942.3",
+        "settle": "21942.3"
+      },
+      {
+        "expiry": "2024-02-29",
+        "close": "22067.2",
+        "settle": "22067.2"
+      }
+    ],
+    "selected_expiry": "2023-12-28"
+  },
+  {
+    "trade_date": "2024-01-25",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2024/JAN/fo25JAN2024bhav.csv.zip",
+    "bytes": 888759,
+    "sha256": "57559f7e72893ee2c635976d2d8f0b0d0c4bac8d383a5a5b5e77dd9b976149ef",
+    "contracts": [
+      {
+        "expiry": "2024-01-25",
+        "close": "21325.45",
+        "settle": "21352.6"
+      },
+      {
+        "expiry": "2024-02-29",
+        "close": "21488.55",
+        "settle": "21488.55"
+      },
+      {
+        "expiry": "2024-03-28",
+        "close": "21617.9",
+        "settle": "21617.9"
+      }
+    ],
+    "selected_expiry": "2024-01-25"
+  },
+  {
+    "trade_date": "2024-02-29",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2024/FEB/fo29FEB2024bhav.csv.zip",
+    "bytes": 782959,
+    "sha256": "3fbcec13752a101957bec82855612ec1d26c9349a190cceca19b4708cd715388",
+    "contracts": [
+      {
+        "expiry": "2024-02-29",
+        "close": "21957.4",
+        "settle": "21982.8"
+      },
+      {
+        "expiry": "2024-03-28",
+        "close": "22160.5",
+        "settle": "22160.5"
+      },
+      {
+        "expiry": "2024-04-25",
+        "close": "22283.5",
+        "settle": "22283.5"
+      }
+    ],
+    "selected_expiry": "2024-02-29"
+  },
+  {
+    "trade_date": "2024-03-28",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2024/MAR/fo28MAR2024bhav.csv.zip",
+    "bytes": 646789,
+    "sha256": "fa89f380bc92ae8a2c0977296ce3a34cb3908aba46be14624d1e5a67e067339b",
+    "contracts": [
+      {
+        "expiry": "2024-03-28",
+        "close": "22342.3",
+        "settle": "22326.9"
+      },
+      {
+        "expiry": "2024-04-25",
+        "close": "22488.2",
+        "settle": "22488.2"
+      },
+      {
+        "expiry": "2024-05-30",
+        "close": "22635.1",
+        "settle": "22635.1"
+      }
+    ],
+    "selected_expiry": "2024-03-28"
+  },
+  {
+    "trade_date": "2024-04-25",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2024/APR/fo25APR2024bhav.csv.zip",
+    "bytes": 643490,
+    "sha256": "d26983b43c9172e7359ba803ba2e0a1c285757379dc4b1ba2e5f182587cffc22",
+    "contracts": [
+      {
+        "expiry": "2024-04-25",
+        "close": "22583.6",
+        "settle": "22570.35"
+      },
+      {
+        "expiry": "2024-05-30",
+        "close": "22653.95",
+        "settle": "22653.95"
+      },
+      {
+        "expiry": "2024-06-27",
+        "close": "22757",
+        "settle": "22757"
+      }
+    ],
+    "selected_expiry": "2024-04-25"
+  },
+  {
+    "trade_date": "2024-05-30",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2024/MAY/fo30MAY2024bhav.csv.zip",
+    "bytes": 682073,
+    "sha256": "53ced0b778304c726c7e0d23e9e31f6d3748c01e2792a928241d8a17d930d399",
+    "contracts": [
+      {
+        "expiry": "2024-05-30",
+        "close": "22482.5",
+        "settle": "22488.65"
+      },
+      {
+        "expiry": "2024-06-27",
+        "close": "22627.35",
+        "settle": "22627.35"
+      },
+      {
+        "expiry": "2024-07-25",
+        "close": "22775.95",
+        "settle": "22775.95"
+      }
+    ],
+    "selected_expiry": "2024-05-30"
+  },
+  {
+    "trade_date": "2024-06-27",
+    "url": "https://nsearchives.nseindia.com/content/historical/DERIVATIVES/2024/JUN/fo27JUN2024bhav.csv.zip",
+    "bytes": 772595,
+    "sha256": "db6dacd8a766f9219306692577b4ca3fd72a3f97bc1c8ba83f628dcc843b0fe1",
+    "contracts": [
+      {
+        "expiry": "2024-06-27",
+        "close": "24038.05",
+        "settle": "24044.5"
+      },
+      {
+        "expiry": "2024-07-25",
+        "close": "24095.85",
+        "settle": "24095.85"
+      },
+      {
+        "expiry": "2024-08-29",
+        "close": "24194.3",
+        "settle": "24194.3"
+      }
+    ],
+    "selected_expiry": "2024-06-27"
+  },
+  {
+    "trade_date": "2024-07-25",
+    "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20240725_F_0000.csv.zip",
+    "bytes": 1359216,
+    "sha256": "6d2307893f6ac75945152f4d6db424463a6cdda183ef328186620bbca5f3804f",
+    "contracts": [
+      {
+        "expiry": "2024-07-25",
+        "close": "24405.25",
+        "settle": "24406.10"
+      },
+      {
+        "expiry": "2024-08-29",
+        "close": "24455.40",
+        "settle": "24455.40"
+      },
+      {
+        "expiry": "2024-09-26",
+        "close": "24580.85",
+        "settle": "24580.85"
+      }
+    ],
+    "selected_expiry": "2024-07-25"
+  },
+  {
+    "trade_date": "2024-08-29",
+    "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20240829_F_0000.csv.zip",
+    "bytes": 1310955,
+    "sha256": "0b250acea48d6f0ba7eb802ab3d650dd5015eacee16b184816556a49d6fc5b08",
+    "contracts": [
+      {
+        "expiry": "2024-09-26",
+        "close": "25265.20",
+        "settle": "25265.20"
+      },
+      {
+        "expiry": "2024-10-31",
+        "close": "25381.95",
+        "settle": "25381.95"
+      },
+      {
+        "expiry": "2024-08-29",
+        "close": "25169.90",
+        "settle": "25151.95"
+      }
+    ],
+    "selected_expiry": "2024-08-29"
+  },
+  {
+    "trade_date": "2024-09-26",
+    "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20240926_F_0000.csv.zip",
+    "bytes": 1257888,
+    "sha256": "20b516d9693114a9c6c4eca6aea72a79f962280fb2e093a1cb565e973b8fb98f",
+    "contracts": [
+      {
+        "expiry": "2024-09-26",
+        "close": "26226.50",
+        "settle": "26216.05"
+      },
+      {
+        "expiry": "2024-11-28",
+        "close": "26402.35",
+        "settle": "26402.35"
+      },
+      {
+        "expiry": "2024-10-31",
+        "close": "26308.85",
+        "settle": "26308.85"
+      }
+    ],
+    "selected_expiry": "2024-09-26"
+  },
+  {
+    "trade_date": "2024-10-31",
+    "url": "https://nsearchives.nseindia.com/content/fo/BhavCopy_NSE_FO_0_0_0_20241031_F_0000.csv.zip",
+    "bytes": 1356496,
+    "sha256": "caa13803d932dac3a254459c5f4f173f0eaa260efcd9e8d49dae158e5ab22f44",
+    "contracts": [
+      {
+        "expiry": "2024-10-31",
+        "close": "24203.30",
+        "settle": "24205.35"
+      },
+      {
+        "expiry": "2024-11-28",
+        "close": "24388.30",
+        "settle": "24388.30"
+      },
+      {
+        "expiry": "2024-12-26",
+        "close": "24543.05",
+        "settle": "24543.05"
+      }
+    ],
+    "selected_expiry": "2024-10-31"
+  }
+]

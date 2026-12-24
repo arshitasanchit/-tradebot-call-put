@@ -21,6 +21,7 @@ Is repository ka purpose current NIFTY expiry-day short-put work ko ek self-cont
 3. `backtest/README.md` — scripts, data restore aur rerun instructions.
 4. `backtest/options_lab/RESULTS.md` — candidate #1 exact backtest 2017–2026 with coverage and holdout.
 5. `chats/` — dono original chat transcripts, secret-scan ke baad.
+6. `backtest/psar/RESULTS.md` — candidate #5 PSAR bounded rerun, year-wise results, capital guidance aur data-coverage limitations.
 
 ## Current verified snapshot
 

@@ -1,11 +1,11 @@
 {
-  "last_exp": "Nifty-Algo-Engine-TPMR-source-rerun",
-  "next_exp": "psar-always-in-futures-candidate-5",
-  "last_round_commit": "0d5e4919044eb8d5e3840bba3ab5e558dbc4eb67",
+  "last_exp": "psar-always-in-futures-bounded-available-bar-rerun",
+  "next_exp": "psar-always-in-futures-candidate-5-full-period",
+  "last_round_commit": "3343414639fca877296b56bb124663d40a270e35",
   "last_round_branch": "vibe/rulebook-72a178",
-  "next_action": "Candidate #4 TPMR is complete and exactly verified: 153 trades, 72.5% WR, +6059.7 points / +INR 393882.32 per 65-unit lot, max DD INR 125560.32; compact trade log and summary JSON match original byte-for-byte on 888302 public bars. Review year-wise report and updated PRs. Risk-based capital estimate is about INR 251120.65 per lot (2x max DD) plus actual margin/buffer; futures basis/rollover and exact margin are not modelled. Candidate #5 PSAR remains shortlist only. Deliver bundle through existing PR #1 and PR #17; do not claim live-trading proof.",
-  "pending_user": "Review candidate #4 results and updated PRs; choose whether to monitor PR #17 CI and continue with candidate #5",
-  "data_status": "Candidate #4: 20 public NIFTY 1min files / 57740838 bytes; exact 888302 regular-session bars through 2026-11-06 cutoff; unchanged source-code rerun produced byte-identical 153-trade compact CSV and identical summary JSON. Raw CSVs not committed; year-wise rupee analysis and restore tools included.",
+  "next_action": "Candidate #5 bounded PSAR source-code rerun is complete for 2021-10-01 through 2024-10-31: primary aligned available-bar result 835 trades, 39.2814% WR, +INR 246233.09 net, max DD INR 304357.55; original bounded subset 835 trades, 39.4012% WR, +INR 252316.05. 720/835 exact trade-key matches and 758/835 timestamp/side matches; raw no-shift sensitivity is +INR 172763.89. Nine F1 and fourteen spot sessions are partial/non-standard; 15 primary trades touch partial F1 sessions, so this is not a complete fail-closed or byte-identical backtest. Bundle and verification are complete; deliver through existing PR #1 and PR #17. Full period through 2026-09-30 remains blocked on genuine F1 futures after 2024-10-31 and original-lake timestamp data; do not substitute spot or claim live-trading proof.",
+  "pending_user": "Review candidate #5 bounded results and PR updates; provide an authorized genuine full-period F1 source if a full rerun is required, and choose whether to monitor PR #17 CI",
+  "data_status": "Candidate #5: restored Kaggle F1 1203 CSVs through 2024-10-31; public NIFTY spot reused only for basis/roll validation; 37 roll dates checked against hash-manifested public NSE bhavcopy files. Primary uses an inferred +1-minute legacy timestamp alignment through 2022-11-30; raw sensitivity retained. Raw market archives are not committed.",
   "rulebook": "AGENTS.md",
   "memory_index": "memory/README.md",
   "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end."

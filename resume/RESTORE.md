@@ -16,6 +16,7 @@ Har item ya to repo-durable hai ya is ledger me tracked hai. Secret scan ke bina
 | Candidate #2 independent scripts, raw/filled results, original comparison log and coverage ledger | `backtest/expiry_condor/`, `harness/data/expiry_condor_comparison.json` | IMPORTED |
 | Candidate #3 independent scripts, compact trades/results, source rules, hashes and comparison ledger | `backtest/weekly_strangle/`, `harness/data/weekly_strangle_comparison.json` | IMPORTED |
 | Candidate #4 TPMR unchanged source code, compact original/rerun logs, input hashes, cutoff validator and year-wise analysis | `backtest/tpmr/`, `harness/data/tpmr_comparison.json` | IMPORTED |
+| Candidate #5 PSAR source rules, bounded aligned/raw trade logs, NSE roll manifest, coverage ledger and comparison evidence | `backtest/psar/`, `harness/data/psar_comparison.json` | IMPORTED |
 
 ## Not duplicated — recovery path
 
@@ -26,6 +27,7 @@ Har item ya to repo-durable hai ya is ledger me tracked hai. Secret scan ke bina
 - Candidate #2 partial Dhan rolling chains full-chain PCR ke liye sufficient NAHI hain; unhe invent karke use NAHI kiya.
 - Candidate #3 raw HF parquet and Kaggle futures archives are not duplicated; `backtest/weekly_strangle/data/input_manifest.json` + restore helpers are the recovery path. Genuine F1 futures after 2024-10-31 are still required for a full #3 rerun.
 - Candidate #4 raw NIFTY 1-minute CSVs are not duplicated; `backtest/tpmr/data/input_manifest.json` contains URLs and SHA256 hashes, and `tools/prepare_research_data.py` rebuilds the exact 888,302-bar research window.
+- Candidate #5 raw Kaggle futures package and public spot CSVs are not duplicated. Restore the Kaggle package with `backtest/weekly_strangle/tools/kaggle_futures_package/`; `backtest/psar/data/input_manifest.json` records the F1 file hashes and spot URLs/hashes. The 37 NSE roll-verification files are represented by `backtest/psar/data/roll_calendar_manifest.json`, not committed as raw archives.
 
 ## UNIMPORTABLE LEDGER
 
@@ -39,5 +41,7 @@ Har item ya to repo-durable hai ya is ledger me tracked hai. Secret scan ke bina
 | Candidate #2 HF zero-filled OI samples | Raw values are preserved, but literal PCR skips many original dates | Both raw and last-observed-nonzero forward-filled variants are included; exact original lake rerun still required for byte-identical validation | agent | OPEN — validation limitation |
 | Candidate #3 genuine NIFTY F1 futures after 2024-10-31 and original-lake intraday VIX | Restored public futures package ends 2024-10-31; independent daily VIX is not byte-identical to the original lake | Restore authorized futures/VIX source, then rerun the full period; do not substitute spot or fabricate ATR/VIX | agent | OPEN — external data required |
 | Candidate #4 actual futures margin, basis and rollover execution costs | Source backtest models index points and a fixed cost fraction only; no authoritative current margin/rollover dataset was supplied | Obtain authorized broker/exchange margin and futures roll data before live-capital or execution claims | agent | OPEN — external data required |
+| Candidate #5 genuine F1 futures after 2024-10-31 and original-lake timestamp convention | Restored public F1 package ends 2024-10-31; Kaggle/spot vendor bars are not byte-identical to the original lake and include partial sessions | Restore authorized full-period F1/original-lake data, then rerun and reconcile all fills; do not substitute spot or fabricate missing bars | agent | OPEN — external data required |
+| Candidate #5 partial F1 sessions (nine listed in `backtest/psar/data/data_coverage.json`) and 15 coverage-qualified trades | Required 1-minute bars are incomplete/truncated in the restored public package | Obtain complete authorized F1 sessions; until then label results available-bar/coverage-qualified, not a complete genuine backtest | agent | OPEN — external data required |
 
 Sweep-status: is ledger ke alawa koi un-imported valuable item nahi. Har session/round ke end sweep refresh karna mandatory hai.

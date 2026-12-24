@@ -1,0 +1,64 @@
+{
+  "id": "psar-always-in-futures",
+  "source_repository": "https://github.com/sachin80d/all-common-nifty-strategy-backtests",
+  "source_folder": "https://github.com/sachin80d/all-common-nifty-strategy-backtests/tree/main/strategies/psar-always-in-futures",
+  "source_files": {
+    "backtest.py": {
+      "sha256": "59078dbf346f36150662859f070f9a45cc7f98f4e6e0a8ac699e6b84605a5b54",
+      "bytes": 5421
+    },
+    "parabolic_sar_stop_and_reverse_2021-10-01_2026-09-30.csv": {
+      "sha256": "b9f5657d8eee75da9955472ca660202f81ccb2f9d23b624b66cadfffa649d44b",
+      "bytes": 176411
+    },
+    "fut_common.py": {
+      "sha256": "9993e5ec00f95e96d25862fcc132ced82e522caeabc6463509f78b3cf79daf61",
+      "bytes": 17300
+    },
+    "costs.py": {
+      "sha256": "1ac3753d7a4ddd36fab88a68410d48c17b57c7b9c6d415fdc62ad94c33f978a3",
+      "bytes": 3084
+    },
+    "strategy.json": {
+      "sha256": "4cff901a262a3e55b317d0df8cb0c7d7f1b36b32cd003a5c3ba8f6a539df601e",
+      "bytes": 1745
+    }
+  },
+  "parameters": {
+    "symbol": "NIFTY near-month futures (NIFTY_F1)",
+    "bar_minutes": 30,
+    "af_start": 0.02,
+    "af_step": 0.02,
+    "af_max": 0.2,
+    "warmup_days": 10,
+    "roll_time": "15:15",
+    "lot_mode": "fixed",
+    "qty": 65,
+    "session_filter": "09:15 <= time < 15:30"
+  },
+  "execution": [
+    "Wilder SAR on 30-minute bars; SAR for a bar is fixed from prior bars",
+    "Reverse at first 1-minute touch/cross of SAR; gap through SAR fills at that minute open",
+    "Monthly roll at 15:15; reopen next session first trade on SAR side",
+    "Close open position at end of test"
+  ],
+  "costs": {
+    "brokerage_per_order": 20.0,
+    "gst": 0.18,
+    "slippage_per_fill": 115.92,
+    "ref_lot": 67.7715,
+    "taxes": "source costs.py statutory futures rates"
+  },
+  "capital": {
+    "kind": "Futures margin",
+    "per_lot_approximate": 195000,
+    "basis": "approximate exchange margin at NIFTY ~25,000",
+    "margin_pct": 0.12
+  },
+  "original_log": {
+    "file": "parabolic_sar_stop_and_reverse_2021-10-01_2026-09-30.csv",
+    "sha256": "b9f5657d8eee75da9955472ca660202f81ccb2f9d23b624b66cadfffa649d44b",
+    "bytes": 176411
+  },
+  "honesty": "Bounded available-bar rerun only; not full-period, byte-identical, or live-trading proof."
+}

@@ -52,3 +52,13 @@ Full tables: `backtest/RESULTS.md`. Session evidence: `memory/2026-12-24/expiry-
 - At 65 units: **+₹393,882.32 per lot**, max DD **₹125,560.32**, worst trade **−₹72,803.92**. Source risk guidance: at least ~**₹2.51 lakh per lot** plus actual margin/buffer.
 - Year-wise rupee table and cutoff validation: `backtest/tpmr/RESULTS.md`; staged evidence: `harness/data/tpmr_comparison.json`.
 - Futures basis/rollover and actual exchange/broker margin are not modelled; exact reproduction is not live-trading proof.
+
+## Candidate #5 PSAR always-in futures (2026-12-24)
+
+- Bounded available-bar source-code rerun (2021-10-01 through 2024-10-31): **835 trades, 328 wins / 507 losses, 39.2814% WR, net +₹246,233.09, max DD ₹304,357.55**.
+- Original bounded subset: **835 trades, 39.4012% WR, +₹252,316.05, max DD ₹301,325.44**. Primary difference: **−₹6,082.96**; 720/835 exact trade-key matches and 758/835 timestamp/side matches.
+- Year-wise primary net: 2021 +₹128,854.29; 2022 −₹130,013.04; 2023 +₹156,585.61; 2024 through October +₹90,806.23.
+- Raw no-shift sensitivity: **833 trades, 39.1357% WR, +₹172,763.89, max DD ₹331,177.20**. Timestamp convention materially affects the result.
+- Nine F1 and fourteen spot sessions are partial/non-standard; 15 primary trades touch partial F1 sessions. Full period through 2026-09-30 remains blocked on genuine F1 data after 2024-10-31; no live edge is claimed.
+- Instrument/capital: one fixed 65-unit NIFTY near-month futures lot. Observed margin estimates ₹118,942–₹205,209; 2× max DD risk reference **₹608,715.10 per lot** plus actual margin/buffer. ₹5,000–₹15,000 cannot trade one lot.
+- Detailed results: `backtest/psar/RESULTS.md`; staged evidence: `harness/data/psar_comparison.json`; memory: `memory/2026-12-24/psar-backtest.md`.

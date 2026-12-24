@@ -61,6 +61,17 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Verification: `python3 backtest/tpmr/aggregate_results.py` → **VERIFIED: exact trade log, summary, year-wise metrics, and risk calculations match**.
 - Bundle: `backtest/tpmr/`; staged evidence: `harness/data/tpmr_comparison.json`; memory: `memory/2026-12-24/tpmr-backtest.md`.
 
+## 2026-12-24 — Candidate #5 PSAR bounded available-bar rerun
+
+- Source rules and original 1,338-trade log inspected; original bounded subset through 2024-10-31 is 835 trades / 39.4012% WR / +₹252,316.05 / max DD ₹301,325.44.
+- Restored genuine Kaggle F1 data through 2024-10-31 and public NIFTY spot for basis/roll validation; no full-period F1 source through 2026-09-30 was found. Spot was not substituted for futures.
+- Thirty-seven monthly roll last-trading-day candidates were checked against public NSE bhavcopy files with URL/byte/SHA256 manifest. Holiday label versus last-trading-day differences are preserved.
+- Primary unchanged-source adapter uses an inferred +1-minute legacy timestamp alignment through 2022-11-30; raw no-shift sensitivity is also retained. Primary: **835 trades, 328 wins / 507 losses, 39.2814% WR, +₹246,233.09 net, max DD ₹304,357.55**. Raw: 833 trades / 39.1357% WR / +₹172,763.89.
+- Validation: **720/835 exact trade-key matches**, **758/835 timestamp/side matches**. This is close but not byte-identical reproduction; timestamp convention materially changes results.
+- Coverage ledger: nine F1 and fourteen spot partial/non-standard sessions; two F1 days are truncated at 12:30. Fifteen primary trades touch partial F1 sessions. No missing bars were fabricated; do not call this a complete fail-closed backtest.
+- Instrument/capital: one fixed 65-unit NIFTY near-month futures lot, always long/short. Observed margin estimates ₹118,942–₹205,209; source approximate ₹195,000/lot. Risk-based 2× max DD is about ₹6.09 lakh per lot plus actual margin/buffer. ₹5,000–₹15,000 cannot trade one lot.
+- Memory: `memory/2026-12-24/psar-backtest.md`. Bundle and verification complete; delivery through existing PR #1 and PR #17.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

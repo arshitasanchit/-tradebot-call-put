@@ -12,6 +12,7 @@
 - `expiry_condor/` — candidate #2 independent expiry-morning-range-condor backtest, raw/filled OI variants, comparison and coverage ledger.
 - `weekly_strangle/` — candidate #3 bounded independent weekly-ATR-strangle backtest, year-wise results, source rules, hashes and restore helpers.
 - `tpmr/` — candidate #4 Nifty-Algo-Engine TPMR source-code rerun, exact 153-trade reproduction, year-wise rupee analysis and data-cutoff validation.
+- `psar/` — candidate #5 PSAR bounded available-bar source-code rerun, aligned/raw variants, NSE-verified roll manifest, year-wise results, timestamp sensitivity and partial-session ledger.
 
 ## Aggregate results ko verify karna
 
@@ -22,6 +23,12 @@ python3 backtest/aggregate_results.py
 ```
 
 Output `backtest/results/aggregate.json` se match hona chahiye.
+
+Candidate #5 PSAR evidence ko verify karne ke liye:
+
+```bash
+python3 backtest/psar/aggregate_results.py
+```
 
 ## Raw NIFTY expiry data restore karna
 
