@@ -90,6 +90,13 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Candidates #1–#5 abhi multi-instrument gate **NOT MET** hain; unka status research-only rahega. Bot-ready gate complete hone tak bot NAHI banana.
 - Memory: `memory/2026-12-24/multi-instrument-gate.md`. Delivered through PR #1 commit `f8dcc3bcee200e0c311a5353cccd634dc6ae14c6` and PR #17 commit `6831c73c7c7cb755244409151ee5cc8ab5441bba`; all 8 remote files matched byte-for-byte. Bot remains NOT READY.
 
+## 2026-12-24 — Multi-instrument rule refinement
+
+- User ke clarification ke according ab rule hai: **minimum 2 instruments, preferably 4**; zyada instruments better robustness denge.
+- Har tested instrument par **same/consistent result** required hai—direction, WR/net/DD ke broad behaviour aur differences explain hona zaroori. Exact identical rupee P&L required NAHI hai.
+- Har instrument ka result register me rahega; kisi bhi failing instrument ko chhupa NAHI karna. Bot-ready gate minimum 2 (preferably 4) consistent instrument tests par depend karega.
+- Candidates #1–#5 abhi bhi gate **NOT MET** hain; bot status **NOT READY / NOT APPROVED** rahega. Delivery through existing PR #1 and PR #17.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

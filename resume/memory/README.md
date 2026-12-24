@@ -14,7 +14,7 @@ Har cheez jo hum kar rahe hain, yahan log hoti hai taaki naya session chat se na
 | 2026-12-24 | [tpmr-backtest.md](2026-12-24/tpmr-backtest.md) | Candidate #4 TPMR source-code rerun, exact 153-trade reproduction, data cutoff validation and rupee risk analysis |
 | 2026-12-24 | [psar-backtest.md](2026-12-24/psar-backtest.md) | Candidate #5 PSAR bounded available-bar rerun, NSE-verified roll calendar, timestamp sensitivity and partial-session ledger |
 | 2026-12-24 | [strategy-register.md](2026-12-24/strategy-register.md) | Central register for all five strategies, tests, coverage, results, capital and ongoing registration rule |
-| 2026-12-24 | [multi-instrument-gate.md](2026-12-24/multi-instrument-gate.md) | Minimum two-instrument rule, stock-options eligibility, actual small-capital calculations and bot-ready gate |
+| 2026-12-24 | [multi-instrument-gate.md](2026-12-24/multi-instrument-gate.md) | Minimum two instruments, preferably four, consistent cross-instrument results, stock-options eligibility, small-capital calculations and bot-ready gate |
 
 ## Rule
 

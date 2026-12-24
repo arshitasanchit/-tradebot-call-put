@@ -8,7 +8,7 @@ Is repository ka purpose current NIFTY expiry-day short-put work ko ek self-cont
 - Naye rules `AGENTS.md` me add honge; har kaam ka detailed log `memory/YYYY-MM-DD/` me rahega.
 - `CHECKPOINT.md` = diary, `RESTORE.md` = import/recovery ledger, `harness/data/` = staged evidence.
 - `STRATEGY_REGISTER.md` = sab strategies ke tests, coverage, results, capital aur next steps ka central register.
-- Bot-ready gate: minimum 2 instruments par validation, actual lot/margin/loss-buffer calculation aur strategy finalization ke baad hi bot banana; abhi bot NOT READY hai.
+- Bot-ready gate: minimum 2 instruments (preferably 4) par same/consistent result, actual lot/margin/loss-buffer calculation aur strategy finalization ke baad hi bot banana; abhi bot NOT READY hai.
 
 ## Repositories
 

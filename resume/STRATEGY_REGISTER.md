@@ -104,21 +104,21 @@ Under the standard one-lot/backtest assumptions, **none of the five strategies c
 
 **Bot status: NOT READY / NOT APPROVED.** The following gate must pass before strategy finalization or bot development:
 
-1. **Minimum two instruments:** test the same finalized rules on at least two genuinely different instruments. Record separate results and combined robustness; an index-only result cannot be generalized to stock options.
+1. **Minimum two instruments, preferably four:** test the same finalized rules on at least two genuinely different instruments, ideally four. Record separate results and cross-instrument consistency/combined robustness. Results must be same/consistent in direction and broad WR/net/DD behaviour; exact identical rupee P&L is not required, but differences must be explained. More instruments provide better robustness; never hide a failing instrument. An index-only result cannot be generalized to stock options.
 2. **Independent stock-options eligibility:** use genuine contract data for expiry, strike, lot multiplier, unit price/premium, margin, liquidity and costs. Missing contract fields fail closed.
 3. **Actual capital calculation:** `quantity × unit price/premium + applicable margin + brokerage/taxes + loss buffer`. ₹2,000, ₹5,000 and ₹20,000 scenarios are valid only when the exchange/broker permits the quantity and margin. Fractional lots are never assumed.
 4. **Risk before leverage:** do not select an instrument solely for high lot value, low unit price or maximum leverage. Evaluate risk-adjusted capital efficiency, liquidity, maximum loss, tail reserve and data quality. Unbounded-loss positions require an explicit tail reserve.
-5. **Bot gate:** finalized rules + minimum two instrument tests + out-of-sample/holdout + costs + capital/risk validation + complete data coverage + independent verification. No bot development, deployment or live-ready claim before this gate.
+5. **Bot gate:** finalized rules + minimum two instrument tests (preferably four) with same/consistent results + out-of-sample/holdout + costs + capital/risk validation + complete data coverage + independent verification. No bot development, deployment or live-ready claim before this gate.
 
 ### Current gate status
 
 | Candidate | Current evidence | Multi-instrument gate |
 |---|---|---|
-| #1 options-lab | NIFTY expiry options research | **NOT MET — second instrument test pending** |
-| #2 condor | NIFTY expiry options research | **NOT MET — second instrument test pending** |
-| #3 strangle | NIFTY weekly options research | **NOT MET — second instrument test pending** |
-| #4 TPMR | NIFTY index signals / futures or deep-ITM execution research | **NOT MET — independent instrument validation pending** |
-| #5 PSAR | NIFTY futures research | **NOT MET — independent instrument validation pending** |
+| #1 options-lab | NIFTY expiry options research | **NOT MET — 2–4 instrument consistency tests pending** |
+| #2 condor | NIFTY expiry options research | **NOT MET — 2–4 instrument consistency tests pending** |
+| #3 strangle | NIFTY weekly options research | **NOT MET — 2–4 instrument consistency tests pending** |
+| #4 TPMR | NIFTY index signals / futures or deep-ITM execution research | **NOT MET — 2–4 instrument consistency tests pending** |
+| #5 PSAR | NIFTY futures research | **NOT MET — 2–4 instrument consistency tests pending** |
 
 ## New-test registration template
 
@@ -127,8 +127,8 @@ Date:
 Strategy / variant:
 Test type (independent / unchanged-source / trade-log recomputation):
 Data source and exact coverage:
-Instrument 1 and instrument 2 (underlying, expiry, strike, lot multiplier, unit price):
-Result per instrument and combined robustness (trades, wins/losses, WR, net, max DD, worst trade):
+Instruments tested (minimum 2, preferably 4; list underlying, expiry, strike, lot multiplier, unit price for each):
+Result per instrument and cross-instrument consistency (trades, wins/losses, WR, net, max DD, worst trade; explain differences):
 Actual quantity × price/premium + margin + costs + loss buffer:
 Small-capital scenario and whether exchange/broker quantity is permitted:
 Limitations and skipped sessions:

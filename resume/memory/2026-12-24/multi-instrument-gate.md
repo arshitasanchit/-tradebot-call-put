@@ -8,11 +8,11 @@ User requested that future strategy testing must cover multiple instruments, sup
 
 ## Durable rules added
 
-- Minimum **two genuinely different instruments** must be tested with the same finalized strategy rules, with separate results and combined robustness in `STRATEGY_REGISTER.md`.
+- Minimum **two genuinely different instruments, preferably four**, must be tested with the same finalized strategy rules, with separate results and cross-instrument consistency/combined robustness in `STRATEGY_REGISTER.md`. Results must be same/consistent in direction and broad WR/net/DD behaviour; exact identical rupee P&L is not required, but differences must be explained. More instruments provide better robustness; never hide a failing instrument.
 - Index/NIFTY-only results cannot be generalized to stock options. Stock-options tests require genuine expiry, strike, lot multiplier, unit price/premium, margin, liquidity and cost data.
 - Actual capital must be calculated as `quantity × unit price/premium + applicable margin + brokerage/taxes + loss buffer`. Small-capital scenarios are valid only if exchange/broker quantity and margin permit them; fractional lots are not assumed.
 - Instrument selection must not be based only on maximum leverage, high lot value or low unit price. Risk-adjusted capital efficiency, liquidity, maximum loss, tail reserve and data quality are required.
-- Bot-ready requires finalized rules, at least two instrument tests, out-of-sample/holdout validation, costs, capital/risk validation, complete data coverage and independent verification. Until then the status is **NOT READY / NOT APPROVED**.
+- Bot-ready requires finalized rules, at least two instrument tests (preferably four) with same/consistent results, out-of-sample/holdout validation, costs, capital/risk validation, complete data coverage and independent verification. Until then the status is **NOT READY / NOT APPROVED**.
 
 ## Current status
 
@@ -20,10 +20,16 @@ Candidates #1–#5 remain single-underlying/index research and **do not meet the
 
 ## Resume point
 
-Next strategy work must first identify two suitable instruments with genuine contract data and executable small-capital specifications, then test and register both. Do not start bot development until the gate passes.
+Next strategy work must first identify two to four suitable instruments with genuine contract data and executable small-capital specifications, then test and register all of them with cross-instrument consistency. Do not start bot development until the gate passes.
 
 ## Delivery verification
 
 - PR #1: `arshitasanchit/Call-put-resume-`, branch `vibe/rulebook-72a178`, commit `f8dcc3bcee200e0c311a5353cccd634dc6ae14c6` — https://github.com/arshitasanchit/Call-put-resume-/pull/1
 - PR #17: `arshitasanchit/-tradebot-call-put`, branch `vibe/resume-bundle-72a178`, commit `6831c73c7c7cb755244409151ee5cc8ab5441bba` — https://github.com/arshitasanchit/-tradebot-call-put/pull/17
 - All 8 gate/rulebook files were fetched from both remote branches and matched local bytes exactly. Bot status remains `NOT_READY_NOT_APPROVED`.
+
+## Refinement — minimum 2, preferably 4, consistent results
+
+User clarified that the minimum remains two instruments, but four is better. The strategy must produce same/consistent results across the tested instruments; exact identical rupee P&L is not required because instruments behave differently. Every instrument's metrics and differences must be registered, more instruments improve robustness, and no failing instrument may be hidden. This refinement does not change the bot status: **NOT READY / NOT APPROVED**.
+
+Delivery of this refinement: through existing PR #1 and PR #17.

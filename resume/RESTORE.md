@@ -18,7 +18,7 @@ Har item ya to repo-durable hai ya is ledger me tracked hai. Secret scan ke bina
 | Candidate #4 TPMR unchanged source code, compact original/rerun logs, input hashes, cutoff validator and year-wise analysis | `backtest/tpmr/`, `harness/data/tpmr_comparison.json` | IMPORTED |
 | Candidate #5 PSAR source rules, bounded aligned/raw trade logs, NSE roll manifest, coverage ledger and comparison evidence | `backtest/psar/`, `harness/data/psar_comparison.json` | IMPORTED |
 | Central register for all five strategies, tests, coverage, results, capital and ongoing update rule | `STRATEGY_REGISTER.md`, `memory/2026-12-24/strategy-register.md` | IMPORTED |
-| Multi-instrument, stock-options eligibility, small-capital calculation and bot-ready gate | `AGENTS.md` section 13, `STRATEGY_REGISTER.md`, `memory/2026-12-24/multi-instrument-gate.md` | IMPORTED |
+| Multi-instrument (minimum 2, preferably 4, consistent results), stock-options eligibility, small-capital calculation and bot-ready gate | `AGENTS.md` section 13, `STRATEGY_REGISTER.md`, `memory/2026-12-24/multi-instrument-gate.md` | IMPORTED |
 
 ## Not duplicated — recovery path
 
