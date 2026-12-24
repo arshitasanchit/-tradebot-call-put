@@ -32,4 +32,6 @@ Next strategy work must first identify two to four suitable instruments with gen
 
 User clarified that the minimum remains two instruments, but four is better. The strategy must produce same/consistent results across the tested instruments; exact identical rupee P&L is not required because instruments behave differently. Every instrument's metrics and differences must be registered, more instruments improve robustness, and no failing instrument may be hidden. This refinement does not change the bot status: **NOT READY / NOT APPROVED**.
 
-Delivery of this refinement: through existing PR #1 and PR #17.
+- PR #1 commit `85ecd36f2befc920d2749a86a6186ecf5163a34b` — https://github.com/arshitasanchit/Call-put-resume-/pull/1
+- PR #17 commit `4dfd1c0a6ae9433b4a2f5ff6b2768f02fa830d4a` — https://github.com/arshitasanchit/-tradebot-call-put/pull/17
+- All 8 refinement files were fetched from both remote branches and matched local bytes exactly. Bot status remains `NOT_READY_NOT_APPROVED`.

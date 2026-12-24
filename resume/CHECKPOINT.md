@@ -95,7 +95,8 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - User ke clarification ke according ab rule hai: **minimum 2 instruments, preferably 4**; zyada instruments better robustness denge.
 - Har tested instrument par **same/consistent result** required hai—direction, WR/net/DD ke broad behaviour aur differences explain hona zaroori. Exact identical rupee P&L required NAHI hai.
 - Har instrument ka result register me rahega; kisi bhi failing instrument ko chhupa NAHI karna. Bot-ready gate minimum 2 (preferably 4) consistent instrument tests par depend karega.
-- Candidates #1–#5 abhi bhi gate **NOT MET** hain; bot status **NOT READY / NOT APPROVED** rahega. Delivery through existing PR #1 and PR #17.
+- Candidates #1–#5 abhi bhi gate **NOT MET** hain; bot status **NOT READY / NOT APPROVED** rahega.
+- Delivered through PR #1 commit `85ecd36f2befc920d2749a86a6186ecf5163a34b` and PR #17 commit `4dfd1c0a6ae9433b4a2f5ff6b2768f02fa830d4a`; all 8 remote files matched byte-for-byte.
 
 ## Resume point
 

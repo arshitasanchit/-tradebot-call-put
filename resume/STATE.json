@@ -1,7 +1,7 @@
 {
   "last_exp": "multi-instrument-consistency-rule-refined",
   "next_exp": "multi-instrument-stock-options-strategy-validation",
-  "last_round_commit": "02ca0ea6b936ec9d82542f874987c2757586b538",
+  "last_round_commit": "85ecd36f2befc920d2749a86a6186ecf5163a34b",
   "last_round_branch": "vibe/rulebook-72a178",
   "next_action": "Multi-instrument rule refined: future strategy tests require a minimum of two genuinely different instruments, preferably four, with same/consistent results and cross-instrument robustness. Exact identical rupee P&L is not required, but direction, WR/net/DD behaviour and differences must be explained and registered; more instruments improve robustness and no failing instrument may be hidden. Stock-options tests still require genuine contract data and actual quantity × price/premium + margin + costs + loss buffer calculations. Candidates #1-#5 currently do not meet the gate and remain research-only. No bot has been built, approved, deployed or marked live-ready. Next step: identify two to four suitable instruments with genuine contract specifications and a permitted small-capital scenario, then test and register all of them with consistency analysis. Candidate #5 full-period F1 data after 2024-10-31 remains a separate data blocker. Deliver this refinement through existing PR #1 and PR #17.",
   "pending_user": "Confirm two to four instruments and the small-capital scenario; require consistent cross-instrument results and do not request bot development until the gates pass. Provide authorized full-period F1 data if the PSAR full-period rerun is required",
@@ -11,5 +11,6 @@
   "rulebook": "AGENTS.md",
   "strategy_register": "STRATEGY_REGISTER.md",
   "memory_index": "memory/README.md",
-  "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end."
+  "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end.",
+  "last_round_commit_pr17": "4dfd1c0a6ae9433b4a2f5ff6b2768f02fa830d4a"
 }
