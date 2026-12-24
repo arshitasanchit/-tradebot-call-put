@@ -98,6 +98,13 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Candidates #1–#5 abhi bhi gate **NOT MET** hain; bot status **NOT READY / NOT APPROVED** rahega.
 - Delivered through PR #1 commit `85ecd36f2befc920d2749a86a6186ecf5163a34b` and PR #17 commit `4dfd1c0a6ae9433b4a2f5ff6b2768f02fa830d4a`; all 8 remote files matched byte-for-byte.
 
+## 2026-12-24 — Small-capital / integer-lot clarification
+
+- User ke ₹1,000–₹5,000 aur sub-lot example ko clarify kiya: standard exchange contracts par **fractional lots assume NAHI** kiye jayenge.
+- Worked example: 1 lot = 100 units aur premium ₹10/unit ho to 1 poora lot ₹1,000 ka hoga; ₹10,000 one-lot contract ke liye ₹1,000–₹5,000 se 1 lot bhi nahi aa sakta.
+- ₹1 unit move par P&L = `integer lots × lot multiplier × ₹1` before costs. Higher lot value se profit aur loss dono badh sakte hain; guaranteed higher percentage return NAHI.
+- Agar ek poora lot + margin + costs capital se upar ho to scenario **paper-trading-only** rahega. Bot status **NOT_READY_NOT_APPROVED**. Delivery through existing PR #1 and PR #17.
+
 ## Resume point
 
 Authoritative exact next step: `STATE.json` → `next_action`. Detailed session logs: `memory/2026-12-24/`.

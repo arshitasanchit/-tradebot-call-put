@@ -35,3 +35,9 @@ User clarified that the minimum remains two instruments, but four is better. The
 - PR #1 commit `85ecd36f2befc920d2749a86a6186ecf5163a34b` — https://github.com/arshitasanchit/Call-put-resume-/pull/1
 - PR #17 commit `4dfd1c0a6ae9433b4a2f5ff6b2768f02fa830d4a` — https://github.com/arshitasanchit/-tradebot-call-put/pull/17
 - All 8 refinement files were fetched from both remote branches and matched local bytes exactly. Bot status remains `NOT_READY_NOT_APPROVED`.
+
+## Small-capital / fractional-lot clarification
+
+User asked to consider starting with ₹1,000–₹5,000 and buying/selling sub-lots when one lot has a higher value. Clarified that standard exchange option contracts use integer lots; fractional lots are not assumed. Added a worked example: 1 lot = 100 units and premium = ₹10/unit means one whole lot costs ₹1,000 before charges; ₹1,000–₹5,000 cannot buy 0.1/0.5 lot, and a ₹10,000 one-lot contract cannot be bought with ₹1,000–₹5,000. A ₹1 unit move changes P&L by `integer lots × lot multiplier × ₹1` before costs. Higher lot value can increase both profit and loss and does not guarantee a higher percentage return. Capital below one whole lot plus margin and costs is paper-trading-only. Bot status remains **NOT_READY_NOT_APPROVED**.
+
+Delivery of this clarification: through existing PR #1 and PR #17.
