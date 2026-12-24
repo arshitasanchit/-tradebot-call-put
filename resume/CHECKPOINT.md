@@ -112,7 +112,8 @@ Scope: `arshitasanchit/Call-put-resume-`. Bot-1 ki purani detailed history puran
 - Isko **research/backtest hypothesis** ke roop mein record kiya; real-money live trading abhi approved NAHI.
 - High lot notional + low unit premium high leverage/kam premium outlay de sakta hai, par guaranteed profit/kam risk NAHI. Opposite move poora premium + costs lost kar sakta hai.
 - Har test mein integer lot cost, applicable margin, costs, max loss/tail reserve, liquidity, genuine data aur multi-instrument consistency required; missing data fail closed.
-- Bot status **NOT_READY_NOT_APPROVED**. Delivery through existing PR #1 and PR #17.
+- Bot status **NOT_READY_NOT_APPROVED**.
+- Delivered through PR #1 commit `0907cff43512af53887b4a018f6f4b680d077843` and PR #17 commit `0cbd6f3c8f4e20068ebfe5e6ab6bd0a5b94e6dbf`; all 5 remote files matched byte-for-byte.
 
 ## Resume point
 

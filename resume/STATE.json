@@ -1,7 +1,7 @@
 {
   "last_exp": "high-notional-low-premium-leverage-research-rule",
   "next_exp": "multi-instrument-stock-options-strategy-validation",
-  "last_round_commit": "4192c26f0626f750d9a5c7d001f81beeb2cb1a46",
+  "last_round_commit": "0907cff43512af53887b4a018f6f4b680d077843",
   "last_round_branch": "vibe/rulebook-72a178",
   "next_action": "Multi-instrument rule refined: future strategy tests require a minimum of two genuinely different instruments, preferably four, with same/consistent results and cross-instrument robustness. Exact identical rupee P&L is not required, but direction, WR/net/DD behaviour and differences must be explained and registered; more instruments improve robustness and no failing instrument may be hidden. Stock-options tests still require genuine contract data and actual quantity × price/premium + margin + costs + loss buffer calculations. Candidates #1-#5 currently do not meet the gate and remain research-only. No bot has been built, approved, deployed or marked live-ready. Next step: identify two to four suitable instruments with genuine contract specifications and a permitted small-capital scenario, then test and register all of them with consistency analysis. Candidate #5 full-period F1 data after 2024-10-31 remains a separate data blocker. Deliver this refinement through existing PR #1 and PR #17. Small-capital rule clarified: quantity must be integer lots × lot multiplier; fractional lots are not assumed. ₹1,000–₹5,000 is real-trading-valid only when one whole lot plus applicable margin and costs fits; otherwise the scenario is paper-trading-only. Higher lot value can increase both profit and loss and does not guarantee a higher percentage return. User requested the high-notional/low-premium leverage concept be tested first. It is registered as a research/backtest hypothesis only, with integer-lot capital, applicable margin, costs, maximum-loss/tail-reserve, liquidity, genuine-data and multi-instrument consistency gates. No live trading or bot development is approved.",
   "pending_user": "Provide genuine contract data and confirm the first 2–4 research instruments for the high-notional/low-premium leverage hypothesis; real-money trading remains not approved until all gates pass.",
@@ -12,7 +12,7 @@
   "strategy_register": "STRATEGY_REGISTER.md",
   "memory_index": "memory/README.md",
   "memory_update": "After every processed chat message and about every 1 minute during active work; update memory log/index and STATE.json when the resume-point changes; commit/push PR immediately on milestone or session end.",
-  "last_round_commit_pr17": "ed85ea2bab99f790afb20b8fb5f690d358199ec3",
+  "last_round_commit_pr17": "0cbd6f3c8f4e20068ebfe5e6ab6bd0a5b94e6dbf",
   "small_capital_rule": "integer_lots_only; fractional_lots_not_assumed; capital_below_one_lot_plus_margin_and_costs_is_paper_trading_only",
   "leverage_concept_rule": "high_notional_low_premium_research_hypothesis_first; not_a_profit_guarantee; live_trading_not_approved"
 }
